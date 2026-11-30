@@ -1,0 +1,29 @@
+# Plan de implementación P1 — Manual Digital
+
+## Alcance
+- Normalizar los documentos de gestión y reglas internas.
+- Auditar portal, CSS, JS, módulos y fuentes documentales.
+- Actualizar portal y estilos compartidos dentro del alcance visual.
+- Mejorar títulos y navegación sin reescribir contenido técnico no cotejado con la fuente.
+- Dejar las verificaciones de despliegue y cotejo visual de fuentes para beta.
+
+## Hallazgos
+- Portal: tarjetas con CSS inline, color/sombra azul, títulos numéricos genéricos.
+- CSS: falta consistencia sobria, navegación compacta y manejo responsive específico de imágenes y módulos.
+- JS: accordion básico sin estado accesible/aria.
+- Documentos fuente: PDF pesado; no se pudo verificar visualmente su contenido mediante la sesión de conector.
+
+## Pasos
+1. Crear documentación normativa, tareas, auditoría, plan y checkpoints.
+2. Crear respaldo lógico mediante revisión del SHA y contenido de cada archivo previo; comparar los cambios contra la versión base.
+3. Rediseñar portal y CSS centralizado.
+4. Ajustar navegación, títulos, imágenes, QR y enlaces cuando el cotejo fuente permita identificar destinos fiables.
+5. CodeReview y pruebas estáticas de HTML/CSS/JS y enlaces.
+6. Registrar resultados, pendientes beta y checkpoint final.
+
+## Criterios de aceptación
+- No alterar `main`; trabajar en rama dedicada.
+- CSS centralizado, sin bloques duplicados ni estilos inline de presentación en portal.
+- Interfaz compacta, tonalidad neutral, contraste y navegación móvil.
+- Los enlaces y anchors deben validarse; fuente PDF y videos requieren revisión beta.
+- Registrar limitaciones y pruebas sin declarar verificaciones no realizadas.
