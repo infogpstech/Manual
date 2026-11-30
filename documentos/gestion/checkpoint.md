@@ -279,3 +279,17 @@
 - **Commit plan:** b8fd3574cc2aaa5a0b4fb315c1bff69fea150e32
 - **Pruebas:** ejecución Actions/artefacto pendientes.
 - **Siguiente:** verificar ejecución y recuperar output para cotejo.
+
+
+## MAN-CP-SRC2-002 — Extracción verificada e inicio de auditoría documental
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S05
+- **Tarea:** MAN-SRC-002
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Run:** 46527226555; job 142231345988; artifact 15430556642 (132 MB; 271 archivos).
+- **Resultado:** texto extraído y recuperado de las siete partes DOCX y PDF de 115 páginas. Extracción comprobada; lectura visual íntegra de medios y cotejo editorial no terminados.
+- **Hallazgos:** fragmentación/solapamiento de partes; numeración y títulos inconsistentes; terminología y errores lingüísticos por normalizar; cotejo de tablas/figuras pendiente; contenido sobre circuitos críticos requiere revisión de compatibilidad, autorización, salvaguardas y pruebas.
+- **Documentos de control:** Auditoría.md, Plan_implementacion_SRC2.md, Tareas_activas.md y CHANGESLOGS.md.
+- **Pruebas:** ZIP y archivos de extracción comprobados; no se realizó cotejo completo HTML ni navegador.
+- **Pendientes:** mapa de correspondencia fuente-HTML, revisión de figuras/tablas, auditoría de contenido y plan de correcciones.
+- **Siguiente:** cotejo por módulo y priorización de discrepancias, sin alterar fuentes originales.
