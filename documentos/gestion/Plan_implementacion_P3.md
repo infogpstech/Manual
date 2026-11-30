@@ -50,3 +50,9 @@ No declarar pruebas de navegador o deployment si no se ejecutan. Registrar limit
 - Se retiró la lista de temas del módulo 1 y se renombró el primer acordeón como «Control documental y presaberes»; se preservó el control de versiones y el contenido técnico.
 - **Validación estática:** los diez archivos presentan exactamente un layout, un sidebar, un control móvil y una región TOC; todos cargan ambos scripts. Módulo 1 ya no contiene el encabezado/lista de tabla de contenido.
 - **Limitación:** no se ejecutó navegador real ni despliegue; por tanto, la validación visual, el comportamiento real del fetch entre páginas y los breakpoints deben confirmarse en beta.
+
+
+## Code Review y verificación posterior
+- Se corrigió un error de escape doble en las expresiones regulares del archivo `navigation.js` detectado durante la revisión.
+- Se validó la sintaxis del archivo mediante compilación JS y el reconocimiento de rutas de los módulos 1 y 10.
+- La validación estática no sustituye la prueba de navegador real. MAN-UX-004 queda implementada y en estado de beta funcional pendiente.
