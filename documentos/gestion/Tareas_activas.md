@@ -43,3 +43,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Implementación:** panel lateral global generado desde los títulos reales de los diez módulos; enlaces profundos por tema; apertura automática de acordeones; menú móvil desplegable/cerrable; tabla de contenido retirada del módulo 1 y encabezado renombrado. Respaldos exactos de CSS, JS y diez módulos en `documentos/gestion/respaldo_MAN-UX-004/`.
 - **Pruebas realizadas:** diez módulos verificados con un panel lateral, botón móvil, contenedor de lectura y carga de `main.js` + `navigation.js`; ausencia de la tabla de contenido en módulo 1; revisión de hashes y rutas relativas en código.
 - **Pendientes:** prueba visual y funcional en navegador real, validación de responsive en dispositivos y revisión de enlaces profundos tras despliegue.
+
+
+## MAN-UX-005 — Normalización y auditoría visual de imágenes
+- **Fase:** P4 — Presentación editorial e imágenes
+- **Estado:** Auditoría inicial registrada; plan y mockup en preparación
+- **Requisitos:** normalizar las imágenes técnicas en todos los módulos; mantener proporción original; establecer altura máxima global y ancho automático; permitir que el texto fluya alrededor de la imagen; evitar que las imágenes horizontales ocupen todo el ancho y que queden demasiado bajas; preservar tamaño suficiente para leer detalles; mantener iconos de advertencia fuera de estas reglas.
+- **Hallazgos:** estilo actual centrado y de ancho completo; altura 75vh en escritorio y sin límite en móvil; 65 imágenes aproximadamente, incluidas advertencias; grupos consecutivos de imágenes en módulos 2–5 y 7; módulos 6, 8 y 10 no contienen imágenes técnicas.
+- **Plan:** Plan_implementacion_P4.md
+- **Mockup:** documentos/gestion/mockups/auditoria_visual_imagenes.html — vista de las imágenes reales agrupadas por módulo y apartado, con propuesta de distribución de texto/figura.
+- **Criterios de aceptación:** altura máxima global uniforme; width:auto; height:auto; object-fit:contain; texto fluye alrededor sin solapar; imágenes horizontales limitadas en ancho y con altura suficiente; secuencias conservan orden; iconos warning excluidos; vista móvil apilada; imágenes permanecen junto a su explicación.
+- **Pendientes:** generar mockup, inspeccionar visualmente todos los módulos, respaldar CSS y páginas afectadas, implementar, comparar, CodeReview y pruebas responsive.
