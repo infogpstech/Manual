@@ -77,3 +77,6 @@
 
 | 2026-11-30 | modulos/modulo1.html, modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html, modulo9.html | MAN-UX-005 | Añadidos 71 textos alternativos descriptivos a figuras técnicas y alt vacío a 10 iconos warning decorativos. Ocho figuras sin descripción por falta de inspección visual. |
 | 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado resultado de accesibilidad, comparación de cambios y pendientes de lectura binaria y prueba responsive. |
+
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-006/ | MAN-UX-005 | Añadidas siete copias exactas previas a la normalización alt; comprobadas contra sus blobs de origen. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado cotejo de fuentes auxiliares, resultados y limitaciones de la inspección de imágenes. |
