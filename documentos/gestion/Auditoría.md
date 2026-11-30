@@ -190,3 +190,14 @@ El conector devuelve contenido vacío al solicitar los archivos grandes m2_empal
 - Code Review de alcance: al eliminar los atributos alt de las versiones anterior y nueva, el resto del contenido de cada archivo es idéntico. No cambiaron texto, orden, rutas ni contenido de imágenes.
 - Pruebas posteriores: JS 3/3 PASS; CSS balanceado; 89 imágenes; 81 con atributo alt; 8 pendientes; 0 rutas locales de imagen rotas.
 - Sigue pendiente la prueba de navegador y responsive. El hallazgo de posible descontextualización de m2_prevencion_de_corto_circuito_4.png no se ha corregido hasta cotejar la fuente.
+
+### Cotejo complementario con fuentes disponibles — 2026-11-30
+- Se materializaron y revisaron visualmente el PDF de referencia “Modulo 1.pdf” (17 páginas) y las presentaciones “Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx” (14 diapositivas) y “Modulo1_Presentacion_3_Pre_Instalacion.pptx” (12 diapositivas).
+- El PDF confirma la secuencia y contenido de recepción, testigos del tablero, funciones eléctricas, inspección interior/exterior, comunicación al cliente y consideraciones preinstalación.
+- Correspondencias confirmadas: página 8 del PDF con testigos y controles de cabina (imágenes HTML m1_inspeccion_de_vehiculo_11.png y m1_inspeccion_de_vehiculo_12.png); página 13 con baterías en serie/paralelo (m1_inspeccion_de_vehiculo_8.png); páginas 14–15 con medición de voltaje, probador de línea, selección de relé y tipos de cables.
+- La página 11 del PDF confirma que el apartado de inspección exterior utiliza fotografías de carrocería y componentes externos. Las dos imágenes HTML de ese apartado no se pudieron recuperar como archivos independientes; no se da por verificada su correspondencia exacta.
+- El material disponible no contiene una coincidencia exacta que resuelva la ubicación de m2_prevencion_de_corto_circuito_4.png. La imagen muestra un tablero con testigos resaltados, pero sigue colocada en un apartado de uso de destornillador. Se mantiene como hallazgo pendiente, sin moverla especulativamente.
+- Este material es una referencia parcial del módulo 1; no sustituye el cotejo con el PDF maestro “Manual Borrador.pdf” ni valida los módulos 4, 5 y 7 frente a su fuente original.
+
+### Respaldo exacto MAN-UX-006
+Se crearon siete copias exactas de los HTML previos a la normalización alt en documentos/gestion/respaldo_MAN-UX-006/. La comparación binaria/textual con los blobs de origen confirmó coincidencia exacta en los siete: módulos 1, 2, 3, 4, 5, 7 y 9.
