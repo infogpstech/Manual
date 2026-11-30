@@ -644,3 +644,7 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 2. Registrar nuevas tareas de desarrollo para desinstalación, reactivación y diagnóstico completo, conservando el orden y todos los subapartados de fuente.
 3. Recuperar y cotejar las 23 imágenes/tablas del bloque X; no redibujar ni reescribir valores sin cotejo.
 4. No declarar concluida la auditoría documental hasta terminar la matriz y cotejar Partes II–VI y figuras.
+### MAN-SRC-003 — ampliación de matriz a Partes I–VI
+- Se extrajeron los índices y apartados de las Partes I–VI y se incorporaron a la matriz los fundamentos GPS, modelos, formularios, recepción, preinstalación, desmontaje, arnés, relés, señales, terminales, periféricos y estrategias de corte.
+- La fuente presenta numeración inconsistente (p. ej. 2.3 repetido y numeración reiniciada en las secciones posteriores). La matriz conserva identificadores descriptivos para evitar renumeración inferida.
+- La matriz queda como mapa de trazabilidad inicial, no como aprobación. Falta cotejo granular de cada párrafo, figura, tabla y formulario.
