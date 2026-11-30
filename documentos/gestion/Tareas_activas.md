@@ -100,3 +100,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Mantener ocho imágenes sin descripción hasta poder inspeccionarlas: dos del módulo 3, cinco del módulo 4 y una del módulo 7.
 - Restringir los cambios a atributos alt; verificar que no cambien rutas, orden ni contenido técnico.
 - Snapshot previo: commit aea0f637b635fd11fa33ca94e8ad4fadeae0ff03.
+
+### Resultado subtarea de accesibilidad MAN-UX-005 — 2026-11-30
+- **Implementado:** alt descriptivo en 71 figuras inspeccionadas y alt vacío en 10 iconos warning decorativos.
+- **Pendiente:** ocho figuras sin alt por falta de acceso visual; no se inventaron descripciones.
+- **Archivos:** módulos 1, 2, 3, 4, 5, 7 y 9 actualizados.
+- **Comparación:** tras retirar los atributos alt, el contenido anterior y nuevo es idéntico en los siete archivos.
+- **Pruebas:** 89 imágenes, 81 con alt, 8 pendientes; JS 3/3 PASS; CSS balanceado; 0 rutas de imagen rotas.
+- **Pendiente transversal:** navegador desktop/móvil, capturas, lectura de ocho binarios y revisión de posible imagen de tablero descontextualizada.
