@@ -31,3 +31,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Criterios de aceptación:** estructura propuesta; rutas revisadas y corregidas; enlaces, recursos, módulos y navegación funcionales; publicación y rutas base comprobadas; sin pérdida de archivos; pruebas documentadas.
 - **Pendientes:** auditoría del árbol; mapa origen-destino; plan de migración; respaldos/checkpoint; implementación, CodeReview y pruebas.
 
+
+
+## MAN-UX-004 — Navegación global mediante panel lateral
+- **Fase:** P3 — Rediseño de maquetado y navegación
+- **Estado:** Auditoría completada; implementación pendiente
+- **Requisitos:** trasladar la tabla de contenido del módulo 1 a un panel lateral izquierdo compartido por los diez módulos; presentar temas agrupados por módulo; al seleccionar un tema, abrir la página que lo contiene y posicionar el área principal en ese tema; retirar la tabla de contenido del contenido del módulo 1 sin eliminar el control de versiones ni los presaberes; permitir uso en escritorio y móvil.
+- **Hallazgos:** módulos independientes sin shell compartido; temas en acordeones y secciones directas; IDs inconsistentes; JS sin navegación global ni manejo de hash; CSS sin sidebar responsive.
+- **Plan:** Plan_implementacion_P3.md
+- **Criterios de aceptación:** sidebar visible en escritorio; navegación temática entre módulos; apertura automática del acordeón o desplazamiento a secciones directas; estado activo/ARIA; panel móvil desplegable y cerrable; acceso por teclado; funcionamiento con hash y carga directa; no perder contenido técnico.
+- **Pendientes:** respaldo íntegro, implementación, comparación, CodeReview y pruebas estáticas/locales.
