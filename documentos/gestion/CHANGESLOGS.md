@@ -47,3 +47,8 @@
 
 | 2026-11-30 | Code Review MAN-UX-005 | Global | Validación estática favorable; CSS balanceado, scripts compilados, 10 módulos integrados, 79 imágenes técnicas y 80 rutas de archivos comprobadas; comparación con respaldos sin cambios fuera del alcance. |
 | 2026-11-30 | Auditoría visual MAN-UX-005 | Global | Identificados rótulos embebidos en algunas imágenes; quedan para revisión editorial basada en fuentes. La aceptación visual completa sigue pendiente. |
+
+
+| 2026-11-30 | modulos/modulo2.html | MAN-UX-005 / Fase 1 | Reubicada m1_modelos_de_gps_y_sus_funciones_5.png: el conector GV300 de 16 pines estaba debajo del bloque GV75W y ahora acompaña el apartado de conectores/pinout de la serie GV300. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Ampliado el plan con protocolo de verificación por imagen y seis fases de auditoría editorial y visual. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado hallazgo confirmado en módulo 2, corrección aplicada y limitación temporal de acceso al PDF fuente. |
