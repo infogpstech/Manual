@@ -368,3 +368,9 @@
 - MAN-UX-012: verificado estáticamente el cambio JS para conservar icono y etiqueta «Contenido» en portada; el botón de módulos conserva su estado visual. Breakpoints y capas CSS inspeccionados. No se ejecutó Chromium ni se generaron capturas de la web por falta de copia local íntegra del sitio; no se afirma aprobación visual.
 - Próximo: revisar figuras restantes de módulo 2 y cotejar documentos del fabricante; continuar módulo 3 párrafo a párrafo y formularios/figuras; obtener entorno navegable para las pruebas responsive y funcionales.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. No se modificó main.
+### MAN-CP-SRC2-006 — cotejo parcial de módulo 3 — 2026-11-30
+- Módulo 3: inspección del HTML completo y cotejo contra el índice de Parte I, secciones V y VI. Correspondencias: orden de trabajo, recepción, cliente, identidad, inspección interior/exterior, encendido/testigos, voltaje, baterías y selección de relé.
+- Diferencias: el paso fuente «Asegurar el área de trabajo» no se localizó; orden de apartados reestructurado y numeración salta del 4 al 6; «Información del dispositivo GPS» aparece aislado; el bloque de funciones eléctricas depende parcialmente de imágenes/formulario.
+- Marcado: hay bloques dentro de párrafos y encabezados h4 que contienen texto largo/subtemas; se requiere normalización semántica y editorial. No se modificó el HTML.
+- Figuras: imágenes 7, 8 y 10 inspeccionadas; imágenes 21 y 22 continúan sin contenido binario legible desde el conector y carecen de alt.
+- Próximo: resolver las dos imágenes exteriores, terminar cotejo granular y seguir módulo 4. Pruebas visuales reales de móvil y panel lateral siguen pendientes.
