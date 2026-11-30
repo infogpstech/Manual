@@ -664,3 +664,5 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - No se cambió módulo 3 en esta pasada: se requiere cotejar los formularios e imágenes originales y confirmar texto fuente para completar el paso de aseguramiento de área sin inventar procedimientos.
 
 - **Ajuste de revisión del parche móvil:** se retiró `touch-action:none` de body porque podía bloquear el desplazamiento táctil del propio panel en navegadores móviles. Se conserva `overflow:hidden` para bloquear el fondo; el desplazamiento interno del sidebar debe validarse en navegador real.
+
+- **Corrección aplicada en módulo 3:** se separó el texto introductorio, el encabezado h3, el contenedor de flujo y el párrafo explicativo; antes existían elementos de bloque (h3/div) dentro de un p, HTML inválido que el navegador reinterpreta automáticamente. Respaldo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo3_antes_correccion_semantica.html. No se modificó el contenido técnico.
