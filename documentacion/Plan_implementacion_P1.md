@@ -27,3 +27,34 @@
 - Interfaz compacta, tonalidad neutral, contraste y navegación móvil.
 - Los enlaces y anchors deben validarse; fuente PDF y videos requieren revisión beta.
 - Registrar limitaciones y pruebas sin declarar verificaciones no realizadas.
+
+## Propuesta preliminar de arquitectura P2 — Organización del repositorio
+> La migración no debe ejecutarse hasta verificar el árbol real, dependencias y configuración de publicación. Los nombres siguientes son una propuesta.
+
+```
+/
+├── index.html                 # portal (raíz si lo requiere el hosting)
+├── assets/
+│   ├── css/                   # estilos
+│   ├── js/                    # scripts
+│   ├── images/                 # imágenes y logos
+│   └── media/                  # recursos multimedia
+├── modulos/                   # HTML de temas
+├── presentaciones/             # material complementario
+├── documentos/
+│   ├── fuentes/                # PDFs y referencias
+│   └── gestion/                # normas, tareas, auditoría, changelog, planes/checkpoints
+└── README.md                   # guía del repositorio
+```
+
+### Reglas de migración
+1. Mantener en raíz archivos exigidos por plataforma o configuración, justificando excepciones.
+2. Clasificar antes de mover; no borrar ni consolidar activos sin trazabilidad.
+3. Elaborar matriz origen → destino y lista de archivos que contienen referencias.
+4. Actualizar HTML (href/src), CSS (url/import), JS, descargas, anchors, navegación, multimedia y configuración.
+5. Revisar rutas relativas según ubicación y evitar duplicación.
+6. No cambiar contenido técnico como efecto incidental.
+7. Ejecutar pruebas de enlaces/rutas, revisión estructural y beta; comprobar ruta base.
+8. Migrar por lotes con checkpoint reversible y preservar archivos.
+9. Ajustar README y mantenimiento a la estructura final.
+
