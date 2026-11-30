@@ -74,3 +74,6 @@
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-005 | Actualizada inspección acumulada a 71/79 figuras; registrados ocho archivos no recuperables y una posible imagen de tablero fuera de contexto. |
 | 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Registrados resultados de inspección ampliada, correcciones puntuales y pruebas posteriores. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md, checkpoint.md | MAN-UX-005 | Actualizado estado y creado MAN-CP-P4-008 con commits de corrección, respaldo Git y pendientes de aceptación. |
+
+| 2026-11-30 | modulos/modulo1.html, modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html, modulo9.html | MAN-UX-005 | Añadidos 71 textos alternativos descriptivos a figuras técnicas y alt vacío a 10 iconos warning decorativos. Ocho figuras sin descripción por falta de inspección visual. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado resultado de accesibilidad, comparación de cambios y pendientes de lectura binaria y prueba responsive. |
