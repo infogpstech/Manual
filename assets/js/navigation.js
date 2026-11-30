@@ -5,13 +5,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   const layout = document.querySelector(".manual-layout");
   const currentMatch = window.location.pathname.match(/modulo(\d+)\.html$/i);
   const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
-  if (!sidebar || !toc || !currentModule) return;
+  if (!sidebar || !toc || !toggle || !layout) return;
 
   const moduleFiles = Array.from({ length: 10 }, (_, index) => index + 1);
   const pages = await Promise.all(moduleFiles.map(async (number) => {
     if (number === currentModule) return { number, document };
+    const path = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
     try {
-      const response = await fetch(`modulo${number}.html`);
+      const response = await fetch(path);
       if (!response.ok) throw new Error("No disponible");
       return { number, document: new DOMParser().parseFromString(await response.text(), "text/html") };
     } catch {
@@ -26,7 +27,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     group.className = "toc-group";
     const title = document.createElement("a");
     title.className = "toc-module";
-    title.href = `modulo${number}.html`;
+    title.href = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
     title.textContent = `${number}. ${heading ? heading.textContent.trim() : `Módulo ${number}`}`;
     group.appendChild(title);
     const list = document.createElement("ul");
@@ -36,7 +37,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       button.id = id;
       const item = document.createElement("li");
       const link = document.createElement("a");
-      link.href = `modulo${number}.html#${id}`;
+      link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
       link.textContent = button.textContent.trim().replace(/\s+/g, " ");
       item.appendChild(link);
       list.appendChild(item);
@@ -49,13 +50,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     sidebar.classList.remove("is-open");
     layout.classList.remove("nav-open");
     toggle.setAttribute("aria-expanded", "false");
-    toggle.textContent = "☰ Contenido";
+    toggle.textContent = currentModule ? "☰ Contenido" : "Tabla de contenido";
   };
   toggle.addEventListener("click", () => {
     const open = sidebar.classList.toggle("is-open");
     layout.classList.toggle("nav-open", open);
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.textContent = open ? "✕ Cerrar contenido" : "☰ Contenido";
+    toggle.textContent = open ? "✕ Cerrar contenido" : (currentModule ? "☰ Contenido" : "Tabla de contenido");
   });
   toc.addEventListener("click", (event) => {
     const link = event.target.closest("a");
@@ -72,7 +73,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   function navigateToHash() {
     if (!location.hash) return;
     const id = decodeURIComponent(location.hash.slice(1));
-    let target = document.getElementById(id);
+    const target = document.getElementById(id);
     if (!target) return;
     if (target.classList.contains("panel")) {
       const button = target.previousElementSibling;
@@ -102,5 +103,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
   window.addEventListener("hashchange", () => { navigateToHash(); updateActiveLink(); });
-  if (location.hash) setTimeout(() => { navigateToHash(); updateActiveLink(); }, 80);
+  window.addEventListener("popstate", () => { navigateToHash(); updateActiveLink(); });
+  if (location.hash) { navigateToHash(); updateActiveLink(); }
 });
