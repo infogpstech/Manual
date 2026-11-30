@@ -250,3 +250,18 @@
 - **Pruebas:** imagen original descargada desde GitHub y revisada visualmente; referencia HTML comprobada; respaldo creado antes de los cambios. No se ejecutó navegador real.
 - **Pendientes:** localizar DOCX por nombre alternativo o confirmar que no está versionado; inspeccionar primera página del PDF maestro; prueba visual responsive.
 - **main:** no se modificó.
+
+## MAN-CP-UX-009 — Portada con panel lateral de contenido
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S04
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Tarea:** MAN-UX-009
+- **Fase:** Ajuste de portada y navegación inicial
+- **Resumen:** se eliminaron las tarjetas/botones de acceso directo a módulos. La portada conserva la imagen original de los vehículos y presenta un único control «Tabla de contenido». Al activarlo, se despliega un panel lateral con introducción y tabla temática de los diez módulos.
+- **Archivos:** index.html, assets/css/style.css, assets/js/navigation.js y documentos de gestión.
+- **Respaldos:** respaldo_MAN-UX-009/index.html.bak, style.css.bak y navigation.js.bak.
+- **Commits de implementación:** 11fe1dc5707d8cab86c28de08a33cfd49f159772; a563b71c30ad77500ce3fe7d9495147625cbc261; 237eaa70e6b64416e72d5da727580efa599d9432.
+- **Pruebas:** revisión estática de estructura, selectores y rutas relativas. No se ejecutó navegador real; no se declara validación visual ni funcional.
+- **Pendientes:** comprobar carga de los diez módulos desde el índice, apertura/cierre del panel, enlaces profundos, Escape y adaptación móvil/escritorio.
+- **Siguiente:** ejecutar prueba visual y funcional de portada y navegación lateral.
+- **main:** sin modificaciones.
