@@ -148,3 +148,5 @@
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 / MAN-SRC-002 | Registrada auditoría estática móvil del panel y ampliación de hallazgos del módulo 3. |
 
 | 2026-11-30 | assets/css/style.css | MAN-UX-012 | Retirado touch-action:none de body para no bloquear el scroll táctil del panel; se mantiene overflow hidden del fondo. Respaldo previo creado. |
+
+| 2026-11-30 | modulos/modulo3.html | MAN-SRC-002 | Corregida estructura semántica del bloque introductorio: se separaron párrafos, encabezado y contenedor de flujo. Respaldo previo creado; contenido técnico sin cambios. |
