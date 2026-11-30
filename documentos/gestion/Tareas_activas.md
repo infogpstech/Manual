@@ -249,3 +249,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Hallazgo confirmado:** módulo 8 no cubre el diagnóstico de Parte VII/X: la fuente incluye causas, pruebas, consumo GPS/parasitario, batería/alternador, fallas de instalación/cliente, tablas y 23 imágenes; la web solo muestra dos filas de fallas.
 - **Hallazgo confirmado:** módulo 6 cubre parcialmente VII.1; módulo 7 cubre parcialmente VII.2.6–2.9; módulo 9 cubre parcialmente VII.7.11. El módulo 4 no sustituye las pruebas/aceptación 8.1–8.9.
 - **Nueva acción requerida:** construir matriz maestra de trazabilidad requisito por requisito y planificar recuperación de VIII, IX y X sin omitir subsecciones, tablas ni figuras.
+### MAN-SRC-003 — Matriz maestra de trazabilidad de Parte VII
+- **Estado:** creada en fase inicial; Parte VII registrada requisito por requisito.
+- **Archivo:** `documentos/gestion/Matriz_trazabilidad_fuentes_web.md`.
+- **Pendiente:** ampliar a Partes I–VI, verificar recursos externos y añadir referencias de página/figura/tabla exactas; actualizar estados tras cada corrección.
