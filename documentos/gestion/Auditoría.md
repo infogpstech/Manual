@@ -286,3 +286,13 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - CSS actualizado con botón compacto, título centrado y layout de portada en una columna con imagen centrada; reglas responsive añadidas.
 - **Verificación estática:** 8 comprobaciones aprobadas: label, icono SVG, título, subtítulo, tres textos removidos, regla compacta y regla de centrado.
 - **Limitación:** no se ejecutó navegador real; la prueba visual móvil/escritorio y la verificación funcional del panel lateral quedan pendientes de beta.
+
+
+
+## MAN-UX-011 — Auditoría inicial del centrado del título — 2026-11-30
+- **Archivo HTML:** `index.html`. El encabezado principal está compuesto por `<h1>Manual de capacitación<br><span>Técnica</span></h1>`; el salto de línea es explícito y el segundo renglón se encuentra dentro de un span.
+- **Archivo CSS:** `assets/css/style.css`. Las reglas específicas MAN-UX-010 aplican `text-align:center`, `margin:0 auto`, `max-width:none` al h1; `.cover-copy` usa `text-align:center`, ancho completo y margen automático; `.cover-page` utiliza una columna y alineación centrada. En móvil existe una media query que ajusta el tamaño de fuente.
+- **Resultado estático:** la implementación contiene reglas explícitas para centrar el título y sus dos líneas. No se observa en el fragmento inspeccionado una regla posterior que vuelva a alinear el h1 a la izquierda.
+- **Limitación:** la inspección de código no demuestra el centrado visual real ni permite descartar efectos de viewport, fuentes, zoom o estilos de navegador. No se dispone de prueba de navegador/capturas en esta auditoría.
+- **Hallazgo/acción:** mantener la tarea abierta para prueba visual en escritorio, tablet y móvil. Si la alineación es correcta, documentar evidencia y cerrar sin cambios CSS; si falla, respaldar y corregir únicamente la regla responsable.
+- **Plan:** `Plan_implementacion_UX011.md`.
