@@ -1,0 +1,59 @@
+name: Extraccion de fuentes del manual
+on:
+  push:
+    branches:
+      - redesign/manual-ux-2026-11-30
+    paths:
+      - ".github/workflows/extraccion-fuentes.yml"
+  workflow_dispatch:
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install python-docx pymupdf
+      - name: Extract DOCX and PDF
+        run: |
+          python - <<'PY'
+          import os, zipfile, fitz
+          from docx import Document
+          root='documentos/fuentes'
+          out='extraccion'
+          os.makedirs(out,exist_ok=True)
+          def save_docx(path):
+              d=Document(path); lines=[]
+              for p in d.paragraphs:
+                  if p.text.strip(): lines.append(p.text)
+              for ti,t in enumerate(d.tables,1):
+                  lines.append(f'\\n[TABLA {ti}]')
+                  for row in t.rows: lines.append(' | '.join(c.text.replace('\\n',' / ') for c in row.cells))
+              lines.append(f'\\n[IMAGENES DOCX: {len([n for n in zipfile.ZipFile(path).namelist() if n.startswith("word/media/")])}]')
+              name=os.path.basename(path)
+              open(os.path.join(out,name+'.txt'),'w',encoding='utf-8').write('\\n'.join(lines))
+              with zipfile.ZipFile(path) as z:
+                  for n in z.namelist():
+                      if n.startswith('word/media/'):
+                          dest=os.path.join(out,name+'_media',os.path.basename(n));os.makedirs(os.path.dirname(dest),exist_ok=True)
+                          open(dest,'wb').write(z.read(n))
+          for fn in sorted(os.listdir(root)):
+              path=os.path.join(root,fn)
+              if fn.lower().endswith('.docx'): save_docx(path)
+              elif fn.lower().endswith('.pdf'):
+                  doc=fitz.open(path); lines=[]
+                  for i,page in enumerate(doc,1):
+                      lines.append(f'\\n===== PAGINA {i} =====\\n'+page.get_text())
+                  open(os.path.join(out,fn+'.txt'),'w',encoding='utf-8').write('\\n'.join(lines))
+                  for i,page in enumerate(doc,1):
+                      if i<=40:
+                          pix=page.get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False)
+                          dest=os.path.join(out,fn+'_paginas',f'{i:03}.png');os.makedirs(os.path.dirname(dest),exist_ok=True);pix.save(dest)
+          print('Extraccion completada:', os.listdir(out))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fuentes-extraidas
+          path: extraccion/
+          retention-days: 5
