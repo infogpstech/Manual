@@ -668,3 +668,10 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Corrección aplicada en módulo 3:** se separó el texto introductorio, el encabezado h3, el contenedor de flujo y el párrafo explicativo; antes existían elementos de bloque (h3/div) dentro de un p, HTML inválido que el navegador reinterpreta automáticamente. Respaldo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo3_antes_correccion_semantica.html. No se modificó el contenido técnico.
 
 - **Ajuste responsive de accesibilidad:** se corrigió el estado aria-hidden para que el sidebar permanezca accesible cuando está visible en escritorio y se oculte solo cuando está cerrado en móvil; al cambiar a escritorio se limpia el estado de menú móvil y se restaura el sidebar visible. Respaldo: documentos/gestion/respaldo_MAN-UX-012-20261130/navigation_antes_aria_desktop.js.
+
+### MAN-SRC-004 — módulo 5: corrección editorial puntual y hallazgos pendientes
+- Se corrigieron cinco expresiones con errores ortográficos o gramaticales inequívocos: «al los cables», «guardas pláticas», «mucha importación», «heridas en la manos», errores de capitalización OCR en «consulte/suelten», una instrucción redundante sobre el estado de las herramientas y la frase «que lector».
+- Se conservó el vocabulario técnico «guardas plásticas (tubings)» y no se modificaron recomendaciones eléctricas ni de seguridad.
+- Respaldo exacto previo: `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_correccion_editorial.html`.
+- Hallazgos aún abiertos: numeración visible 6, 8, 9 y 8.1 (no normalizar sin cotejo con la fuente); encabezado «Otras Herramientas» seguido de imágenes sin descripción individual; «Otros materiales utilizados» aparece sin desarrollo; bloques de texto extensos mezclan subtítulos y párrafos sin jerarquía semántica uniforme; revisar el bloque de riesgos de desconexión y la imagen de testigos señalada en auditoría anterior.
+- No se añadió contenido técnico nuevo. La validación realizada es textual/estática; no se ejecutó navegador ni se cotejó con la fuente maestra.
