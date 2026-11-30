@@ -47,10 +47,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-005 — Normalización y auditoría visual de imágenes
 - **Fase:** P4 — Presentación editorial e imágenes
-- **Estado:** Auditoría inicial registrada; plan y mockup en preparación
+- **Estado:** Normalización inicial implementada; mockup y auditoría de activos disponibles; revisión visual exhaustiva y beta responsive pendientes
 - **Requisitos:** normalizar las imágenes técnicas en todos los módulos; mantener proporción original; establecer altura máxima global y ancho automático; permitir que el texto fluya alrededor de la imagen; evitar que las imágenes horizontales ocupen todo el ancho y que queden demasiado bajas; preservar tamaño suficiente para leer detalles; mantener iconos de advertencia fuera de estas reglas.
 - **Hallazgos:** estilo actual centrado y de ancho completo; altura 75vh en escritorio y sin límite en móvil; 65 imágenes aproximadamente, incluidas advertencias; grupos consecutivos de imágenes en módulos 2–5 y 7; módulos 6, 8 y 10 no contienen imágenes técnicas.
 - **Plan:** Plan_implementacion_P4.md
-- **Mockup:** documentos/gestion/mockups/auditoria_visual_imagenes.html — vista de las imágenes reales agrupadas por módulo y apartado, con propuesta de distribución de texto/figura.
+- **Mockup:** `documentos/gestion/mockups/auditoria_visual_imagenes.html` — inventario visual de las 79 figuras técnicas de los diez módulos, con título de sección, contexto inmediato, dimensiones y orientación.
 - **Criterios de aceptación:** altura máxima global uniforme; width:auto; height:auto; object-fit:contain; texto fluye alrededor sin solapar; imágenes horizontales limitadas en ancho y con altura suficiente; secuencias conservan orden; iconos warning excluidos; vista móvil apilada; imágenes permanecen junto a su explicación.
-- **Pendientes:** generar mockup, inspeccionar visualmente todos los módulos, respaldar CSS y páginas afectadas, implementar, comparar, CodeReview y pruebas responsive.
+- **Implementación:** reglas CSS globales con altura máxima 340 px en escritorio y 280 px en móvil, ancho automático, límite de ancho 56% para figuras individuales en escritorio, texto fluido alrededor, grupos consecutivos en secuencia y apilado móvil. Nuevo `assets/js/image-layout.js` cargado en los diez módulos. Respaldos exactos de CSS y diez HTML en `documentos/gestion/respaldo_MAN-UX-005/`.
+- **Verificación estática:** 79 imágenes técnicas y 10 iconos warning contabilizados; 80 archivos referenciados existen; scripts JS y mockup compilan; diez módulos cargan el script de distribución.
+- **Pendientes:** revisar las 79 figuras en mockup con navegador, confirmar posición semántica y legibilidad de diagramas, probar escritorio/móvil, completar CodeReview y comparación final.
