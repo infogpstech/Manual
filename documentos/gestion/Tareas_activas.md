@@ -47,7 +47,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-005 — Normalización y auditoría visual de imágenes
 - **Fase:** P4 — Presentación editorial e imágenes
-- **Estado:** Normalización inicial implementada; mockup y auditoría de activos disponibles; revisión visual exhaustiva y beta responsive pendientes
+- **Estado:** Normalización inicial implementada y revisión estática favorable; auditoría visual exhaustiva y beta responsive pendientes
 - **Requisitos:** normalizar las imágenes técnicas en todos los módulos; mantener proporción original; establecer altura máxima global y ancho automático; permitir que el texto fluya alrededor de la imagen; evitar que las imágenes horizontales ocupen todo el ancho y que queden demasiado bajas; preservar tamaño suficiente para leer detalles; mantener iconos de advertencia fuera de estas reglas.
 - **Hallazgos:** estilo actual centrado y de ancho completo; altura 75vh en escritorio y sin límite en móvil; 65 imágenes aproximadamente, incluidas advertencias; grupos consecutivos de imágenes en módulos 2–5 y 7; módulos 6, 8 y 10 no contienen imágenes técnicas.
 - **Plan:** Plan_implementacion_P4.md
