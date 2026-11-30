@@ -119,3 +119,6 @@
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-UX-011 | Registrada tarea independiente para verificar el centrado del título principal de portada en escritorio, tablet y móvil. |
 | 2026-11-30 | documentos/gestion/Plan_implementacion_UX011.md | MAN-UX-011 | Añadido plan de auditoría, verificación visual responsive, corrección controlada y criterios de aceptación del título en dos líneas. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-011 | Registrada inspección estática del h1 y reglas CSS; centrado declarado en código, prueba visual real pendiente. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadido cotejo textual inicial del módulo 1 y hallazgos preliminares de módulos 2–10; se registró discrepancia de pinout en módulo 4 y contradicción de relé en módulo 7 para validación, sin modificar HTML. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-002 | Actualizado el avance de cotejo modular y priorización de discrepancias técnicas y posibles brechas de cobertura. |
