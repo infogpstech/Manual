@@ -662,3 +662,5 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - La explicación de baterías en paralelo es ambigua; debe expresarse según tensión nominal de cada batería y configuración comprobada, no inferir por cantidad de baterías.
 - La recepción exige comprobar freno de estacionamiento y neutro, pero el texto no diferencia vehículos con freno electrónico, transmisión automática, híbridos/EV ni procedimientos de encendido OEM.
 - No se cambió módulo 3 en esta pasada: se requiere cotejar los formularios e imágenes originales y confirmar texto fuente para completar el paso de aseguramiento de área sin inventar procedimientos.
+
+- **Ajuste de revisión del parche móvil:** se retiró `touch-action:none` de body porque podía bloquear el desplazamiento táctil del propio panel en navegadores móviles. Se conserva `overflow:hidden` para bloquear el fondo; el desplazamiento interno del sidebar debe validarse en navegador real.
