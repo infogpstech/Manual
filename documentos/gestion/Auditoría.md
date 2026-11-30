@@ -269,3 +269,11 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 | Desinstalación/reactivación y casos especiales | Se observan temas en la fuente; extensión/ubicación precisa pendiente de cotejo completo | Módulos 8–10 | Cotejo pendiente |
 
 **Reglas para el siguiente cotejo:** usar concordancia de título/fragmento y evidencia de contenido, no solo tamaño de HTML; revisar tablas e imágenes por separado; documentar brechas antes de mover contenido. Para contenido de inmovilización, circuitos de encendido, audio/micrófono o mecanismos de acceso, la auditoría priorizará consentimiento/autorización, compatibilidad y seguridad, sin convertir los hallazgos en instrucciones de intervención encubierta o de desactivación vehicular.
+
+
+## MAN-UX-010 — Auditoría previa de portada — 2026-11-30
+- En `index.html`, el control de TOC tiene el texto extenso «Tabla de contenido»; el estilo del botón usa padding 10px 15px, y no incluye iconografía hamburger.
+- La portada incluye texto adicional «MANUAL DE FORMACIÓN TÉCNICA», eyebrow «GUÍA DE CAPACITACIÓN» y caption «Vehículos de referencia para la capacitación técnica».
+- El h1 actual no se divide en dos líneas ni usa el texto de encabezado requerido; la descripción actual tampoco coincide con el subtítulo solicitado.
+- El CSS contiene reglas específicas para botón y portada que pueden modificarse de forma acotada sin afectar la navegación de los módulos.
+- Respaldos exactos pre-cambio: respaldo_MAN-UX-010/index.html.bak y style.css.bak.
