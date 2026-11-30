@@ -485,3 +485,34 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - Se detectó una segunda incidencia funcional en el panel de la portada: el botón .portal-toc-toggle tiene z-index 50 mientras que la capa de fondo .portal-layout.nav-open:after tiene z-index 55. Al abrir el panel, la capa puede quedar por encima del propio botón e interceptar el toque; el panel se cierra al tocar el fondo, pero no mediante el mismo botón.
 - Corrección estática aplicada en assets/css/style.css: en estado abierto, .portal-layout.nav-open .portal-toc-toggle eleva su z-index a 65, por encima del fondo (55) y del panel lateral (60), para permitir el cierre directo desde el control.
 - Requiere prueba táctil real para confirmar que el botón permanece visible, alcanzable y no tapa contenido del panel en 320–430 px ni en escritorio.
+### MAN-SRC-002 — módulo 4: arnés, empalmes, terminales y entrega — revisión estática detallada — 2026-11-30
+**Alcance:** lectura completa de modulos/modulo4.html (cuatro acordeones, texto, advertencias, enlaces internos y 16 referencias de imagen), cotejo del pinout GV300 con las tablas y figuras de Parte I ya revisadas. Las imágenes sin alt no pudieron inspeccionarse visualmente en esta pasada porque el conector devolvió contenido binario vacío; no se asignan descripciones inventadas.
+
+#### Corrección realizada con respaldo
+- Se corrigió «Pin 12 (Naranja): Conexión al botón de pánico» a «Pin 13 (Naranja)». La tabla fuente 3 y el esquema GV300 revisado identifican el pin 13 naranja como entrada negativa del botón de pánico; pin 12 naranja/negro corresponde a entrada 1 sin uso. Módulo 2 también ubica el pánico en pin 13.
+- Antes de editar se creó respaldo íntegro: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo4_antes_correccion_pinout.html. La corrección se limitó a la referencia del pin; no se alteró el resto del protocolo.
+
+#### Hallazgos de contenido y estructura
+1. Los encabezados visibles son 10, 12, 13 y 20. No aparecen 11 ni 14–19 en este módulo. Debe compararse con el índice maestro y el reparto entre módulos para determinar si son secciones trasladadas o numeración incorrecta; no renumerar por inferencia.
+2. La sección 10 contiene una secuencia básica de planificación, agrupación, terminales y protección. No desarrolla varios detalles que la fuente de arnés incluye (cálculo de recorrido completo, extensiones, calibre por función, tendido, fijación, separación de calor/humedad/bordes móviles y ubicación discreta); revisar si están en otros apartados antes de clasificar como omisión.
+3. El texto denomina «GV300W y GV310LAU» a la serie, pero el pinout citado parece derivarse del conector GV300. Se requiere verificar si la asignación es idéntica para ambas variantes y sus revisiones; evitar generalizar el mismo pinout sin ficha de cada modelo.
+4. El bloque de pánico se corrigió a pin 13. El pin 14 azul se vincula al pin 86 del relé de bloqueo y pin 3 blanco a ignición; esas funciones requieren validación por modelo/revisión, esquema de arnés y tipo de salida (no asumir que un pin tiene la misma función en toda variante).
+5. Se presenta «Empalme Wester Short» y más adelante se prescribe «Western Union» como estándar. Son denominaciones que no deben tratarse como equivalentes sin aclarar técnica, geometría y uso. La expresión «Wester short» parece error de escritura; normalizar tras confirmar la técnica realmente mostrada en las imágenes.
+6. El texto recomienda torsionar conductores, usar empalmes tipo T y cinta aislante, pero no define límites de aplicación, tipo de cable, protección mecánica ni cuándo corresponde usar terminal sellado/termocontráctil según ambiente. Requiere revisión técnica para no presentar una sola técnica como universal.
+7. En el apartado de terminales se llama «remachado» a la operación de crimpado y se recomienda usar un probador de línea para expandir una terminal tipo unión. Este último procedimiento no está justificado por la función normal de un probador de línea y puede dañar la herramienta o el terminal; debe retirarse o sustituirse por herramienta adecuada después de validación técnica.
+8. La recomendación de crimpar el cable de mayor calibre para que presione al menor calibre no es una regla universal de crimpado. La combinación de calibres y terminal debe estar aprobada por el fabricante del terminal y la herramienta; no validar la recomendación sin especificación.
+9. Para conexiones al chasis, el texto indica metal con metal y terminales de anillo/horquilla, pero debe añadirse un criterio de protección contra corrosión y sujeción mecánica compatible con el fabricante, sin comprometer el contacto eléctrico.
+10. El texto sobre borne de batería propone recortar una terminal redonda para adaptarla al tornillo. Esta adaptación puede reducir área de contacto o resistencia mecánica; requiere validación y no debe mantenerse como método recomendado general.
+11. La sección 20 «Estándares de Calidad y Protocolo de Entrega» solo contiene tres fotografías requeridas (toma de energía, corte de motor y tierra chasis). El encabezado promete un protocolo de entrega más amplio, pero no se observa lista de comprobación, prueba final, documentación, firma o aceptación en ese panel.
+12. La advertencia contra soldadura presenta afirmaciones absolutas sobre fragilización y vibración y prescribe Western Union/terminales remachables como norma. Debe verificarse contra estándar de reparación automotriz y fabricante; no se debe formular como prohibición universal sin referencia técnica.
+
+#### Imágenes y accesibilidad
+- El módulo contiene 16 etiquetas img; cinco imágenes de contenido no tienen atributo alt: m2_empalmes_3.png, m2_empalmes_6.png, m2_uso_de_terminales_remachables_2.png, m2_uso_de_terminales_remachables_4.png y m2_uso_de_terminales_remachables_7.png. No se inventaron descripciones porque no se pudo recuperar su contenido visual.
+- La imagen de advertencia usa alt vacío, correcto si es decorativa y el texto de advertencia adyacente comunica toda la información.
+- Se identifican saltos grandes en numeración de secciones; deben contrastarse con el índice de la fuente y navegación del índice global.
+
+#### Estado del módulo 4
+- Corrección del pin de pánico aplicada y respaldada.
+- Cotejo textual y estático realizado; validación técnica de las funciones GV300W/GV310LAU, técnicas de empalme/crimpado, adaptaciones de terminal y advertencia de soldadura pendiente.
+- Alt de cinco imágenes y contenido visual de estas imágenes pendientes de recuperar.
+- No se declara completo el módulo ni se considera aprobada la sección de calidad/entrega.
