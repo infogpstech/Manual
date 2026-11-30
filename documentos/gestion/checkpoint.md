@@ -165,3 +165,16 @@
 - **Pruebas:** JS 3/3 PASS; CSS balanceado; 89 etiquetas img, 87 sin alt; 0 rutas locales de imagen rotas.
 - **Limitaciones:** sin navegador real, sin capturas responsive y sin cotejo completo de Manual Borrador.pdf.
 - **Siguiente:** resolver los ocho archivos no recuperables; verificar la ubicación de la imagen del tablero; añadir alt descriptivos tras cotejo individual; obtener entorno local y ejecutar pruebas visuales desktop/móvil; Code Review y checkpoint final.
+
+## MAN-CP-P4-009 — Inicio de normalización de texto alternativo
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S01
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Commit base / snapshot Git:** aea0f637b635fd11fa33ca94e8ad4fadeae0ff03
+- **Fase:** P4 — Accesibilidad de figuras técnicas
+- **Tarea:** MAN-UX-005
+- **Objetivo:** añadir descripciones alt específicas a las 71 figuras visualmente verificadas y alt vacío a los 10 iconos warning decorativos. Mantener sin descripción inventada las ocho imágenes que no pudieron recuperarse.
+- **Alcance previsto:** modulos/modulo1.html–modulo10.html; solo atributos alt de imágenes, sin cambiar orden, contenido técnico, rutas ni distribución.
+- **Respaldo:** cada blob anterior permanece recuperable en el snapshot Git del commit base indicado; se registrarán los SHA de los archivos antes de actualizarlos.
+- **Pruebas previstas:** comprobar 89 etiquetas img, 81 con atributo alt (71 descriptivos + 10 vacíos), ocho pendientes, rutas íntegras y diffs limitados a atributos alt.
+- **Siguiente:** implementar textos alternativos, comparar cambios y repetir pruebas estáticas.
