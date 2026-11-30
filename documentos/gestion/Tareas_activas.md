@@ -261,3 +261,5 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-SRC-002 — módulo 3
 - **Estado:** revisión estática ampliada; correcciones de contenido pendientes de cotejo visual y formularios.
 - **Hallazgos:** paso de aseguramiento del área no localizado; numeración 4→6; campo «Información del dispositivo GPS» aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
+
+- **MAN-SRC-002 / módulo 3:** corregida estructura HTML inválida del bloque introductorio (h3 y div dentro de p); respaldo creado. Continúa pendiente el cotejo de formularios, imágenes, numeración y contenido técnico.
