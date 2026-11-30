@@ -98,3 +98,81 @@
 3. No completar huecos inventando valores, comandos, pinouts o procedimientos.
 4. Toda instrucción sobre relés, bloqueo, sistemas híbridos, medición energizada y circuitos críticos requiere documentación OEM y aprobación técnica.
 5. Actualizar cada fila con referencia exacta de fuente, sección web, evidencia visual y estado de aceptación.
+
+## Partes I–VI — mapa inicial de trazabilidad
+
+> Estado preliminar basado en la estructura y el texto extraído de los DOCX. Las coincidencias por tema no significan equivalencia completa. Cada fila requiere cotejo párrafo por párrafo, figuras, tablas y formularios.
+
+### Parte I — fundamentos, modelos y herramientas
+
+| ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
+|---|---|---|---|---|
+| I.Intro | Dedicatoria, agradecimientos e introducción | Portada y módulo 1 | Pendiente de cotejo | Verificar tratamiento editorial y contenido introductorio |
+| I.1.1–1.4 | Sistema GPS, fundamentos, componentes del vehículo, navegación vs rastreo | Módulo 1 | Parcial | Reconciliar explicación satelital, GNSS y comunicación celular |
+| I.2.1 | Siete competencias/conocimientos para instalación | Módulo 1 y otros | Parcial | Comprobar que estén todas las siete competencias y no se pierdan |
+| I.3 | Glosario de términos | Módulo 1 | Parcial | Unificar definiciones, términos y numeración |
+| II.1 | Clasificación/capacidades | Módulo 2 | Parcial | Incluir cuatro capacidades y diferencias por modelo |
+| II.1.1 | Unidades descontinuadas y reemplazo técnico | Módulo 2 | Parcial | Añadir protocolo ante unidades obsoletas |
+| II.2.1 | Funcionalidades | Módulo 2 | Parcial | Cotejar lista y límites por modelo |
+| II.2.2 | Guía de conexión rápida | Módulo 2 | Parcial | Recuperar flujo de verificación, aislamiento de cables no usados y precauciones |
+| II.2.3 | Pines de uso común y tablas de GV300 | Módulo 2 y módulo 4 | Parcial / validación | Mantener tablas/figuras y verificar modelo/revisión; pin de pánico pin 13 corregido en M4 |
+| II.2.4–2.5 | GV58LAU y GV75W | Módulo 2 | Parcial / validación | Verificar pinout, versiones, cableado y advertencias contra fichas OEM |
+| III | Herramientas y equipamiento técnico, uso y precaución | Módulo 5 | Parcial | Cotejar herramienta por herramienta, función, uso correcto y precaución |
+
+### Parte II — protocolo, formularios y recepción (continuación editorial del material fuente)
+
+| ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
+|---|---|---|---|---|
+| IV.1.1 | Formulario de Orden de Trabajo | Módulo 3 | Parcial | Comparar todos los campos y datos requeridos |
+| IV.1.2 | Formulario de Tracklink | Módulo 3 | Pendiente de cotejo | Confirmar formulario, campos y evidencia |
+| V.1 | Aproximación inicial, saludo, presentación y solicitud de llaves | Módulo 3 | Parcial | Cotejar secuencia y textos exactos |
+| V.2 | Confirmación de identidad del vehículo | Módulo 3 | Parcial | Confirmar campos/validación |
+| V.3 | Asegurar área de trabajo | Módulo 3 | No localizado | Recuperar procedimiento |
+| V.4–V.8 | Inspección interior, encendido, testigos, funciones y aspectos | Módulo 3 | Parcial | Verificar checklist y figuras de inspección |
+| V.9–V.10 | Inspección física interior/exterior | Módulo 3 | Parcial | Cotejar cada punto y formularios/fotos |
+| V.11 | Comunicación de resultados, observaciones, contacto y firma | Módulo 3 | Parcial | Verificar que reporte, contacto y firma estén completos |
+| V.12 | Inicio del procedimiento de instalación | Módulo 3 | Pendiente de cotejo | Comprobar transición formal a instalación |
+
+### Parte III — preinstalación y desmontaje inicial
+
+| ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
+|---|---|---|---|---|
+| VI.1 | Identificación de voltaje de operación | Módulo 3 | Parcial | Confirmar criterios de 12/24 V y vehículos especiales |
+| VI.2–2.1 | Verificación de baterías y voltaje en cabina | Módulo 3 | Parcial | Cotejar mediciones, conexiones serie/paralelo y seguridad |
+| VI.3 | Selección del relé adecuado | Módulos 3 y 7 | Parcial / validación | Confirmar bobina/contactos, corriente, polaridad y aplicación |
+| VI.4.1–4.3 | Coaxial, fibra óptica y conductores comunes | Módulos 5 y 7 | Parcial | Precisar identificación sin manipulación ni pruebas no autorizadas |
+| VI.4.4 | Higiene y limpieza durante/después de instalación | Módulo 4/5, fragmentos | Parcial | Incorporar retirada de residuos, cinta y adhesivos ajenos a la instalación |
+| VII.1.1–1.6 | Técnicas de desmontaje, herramientas, clips, fuerza gradual, conectores y almacenamiento | Módulo 6 y módulo 5 | Parcial | Desarrollar todos los pasos y advertencias OEM |
+
+### Parte IV — arnés, empalmes, terminales y señales
+
+| ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
+|---|---|---|---|---|
+| VII.2.2 | Conexiones principales del arnés | Módulo 4 | Parcial | Cotejar positivo, tierra, ignición y entradas/salidas |
+| VII.2.3 | Extensión del arnés | Módulo 4 | Pendiente de cotejo | Verificar longitudes, calibres y métodos |
+| VII.2.3 (distribución) | Tendido, distribución y aseguramiento | Módulo 4 | Parcial | Añadir ruta, protección, sujeción y holgura |
+| VII.2.5 | Elección de cables y terminales | Módulo 4 | Parcial / validación | Confirmar calibres y terminales por corriente/aplicación |
+| VII.2.6–2.8 | Configuración, pines y corte de ignición | Módulo 7 | Parcial / validación | Resolver contradicción 85/86 y validar diagramas |
+| VII.2.9 | Relé para motocicletas | Módulo 7 | Parcial / validación | Cotejar las tres estrategias fuente y circuitos por modelo |
+| VII.3–4 | Empalmes y encintado | Módulo 4 | Parcial | Diferenciar técnicas, usos y protección final |
+| VII.5.1–5.4 | Terminales hembra, crimpado y conexiones especiales | Módulo 4 | Parcial / validación | Validar terminal/herramienta/calibre y no usar probador como expansor |
+| VII.5.5 | Botón de pánico | Módulos 2 y 4 | Parcial | Completar funcionamiento temporal, conexión y prueba |
+| VII.6.1–6.5 | Identificación de cables, corte, extremos, Smart Key/Push Button | Módulos 7 y 8 | Parcial / validación | Sustituir pruebas destructivas y cotejar diagramas por modelo |
+
+### Parte V — casos de corte e instalación avanzada
+
+| ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
+|---|---|---|---|---|
+| VII.6.5.1 | Señal directa al botón de encendido; señal única/doble/positiva | Módulo 7 | Parcial | Recuperar variantes y validar por vehículo |
+| VII.6.5.2 | Corte a bomba; tipos de bomba y consideraciones | Módulo 7 | Ausente/parcial | Desarrollar solo con diagramas OEM y aprobación técnica |
+| VII.6.5.3 | Corte de ignición, relé vs fusible, BCM | Módulo 7 | Parcial / validación | Cotejar todos los subapartados y no recomendar cortes universales |
+| VII.6.5.4 | Bloqueo de arranque | Módulo 7, mención breve | Parcial | Recuperar procedimiento y condiciones seguras |
+| VII.6.5.5 | Apagado remoto de motocicletas: ignición, ahogador, bomba y bobina | Módulo 7, parcial | Parcial | Recuperar cada estrategia y validar por modelo |
+| VII.6.5.6 | Vehículos no aptos para bloqueo (CX-9, CX-90, S05) | Módulos 9/10, no localizado | Ausente | Incluir advertencias por modelo y año con fuente |
+| VII.6.6 | Terminales tipo unión | Módulo 4 | Parcial | Comparar técnica y aplicación |
+| VII.6.7–6.8 | Cable de alimentación y señal de ignición | Módulos 4 y 7 | Parcial | Recuperar procedimientos, puntos de conexión y mediciones |
+| VII.6.9 | Apertura de seguros | Módulo 7 | Parcial | Validar tipo de señal, BCM y estados del vehículo |
+| VII.6.10 | Periféricos adicionales (micrófono/altavoz) | Módulo 2, parcial | Parcial | Recuperar conexiones, pines y programación por GPS |
+
+## Nota de interpretación
+La extracción de DOCX presenta errores de numeración y referencias (por ejemplo, apartados 2.3 repetidos y secciones posteriores con numeración reiniciada). La matriz conserva IDs descriptivos y no corrige la numeración fuente por suposición. Cada discrepancia debe resolverse con el DOCX original y el PDF, incluyendo imágenes/tablas.
