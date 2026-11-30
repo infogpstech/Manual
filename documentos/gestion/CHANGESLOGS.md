@@ -108,3 +108,9 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_SRC2.md, Tareas_activas.md, checkpoint.md | MAN-SRC-002 | Añadida matriz preliminar de correspondencia de cobertura temática DOCX-web y priorización de cotejo granular; sin cambios al contenido técnico del manual. |
+
+
+| 2026-11-30 | index.html | MAN-UX-010 | Control de contenido renombrado a «Contenido» con icono hamburger; portada retitulada y subtítulo actualizado; retirados tres textos solicitados. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-010 | Botón compacto, título centrado y portada de una columna con reglas adaptables. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-010/ | MAN-UX-010 | Respaldos previos de index.html y style.css creados antes de implementación. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-010 | Registradas comprobaciones estáticas; prueba visual de navegador pendiente. |
