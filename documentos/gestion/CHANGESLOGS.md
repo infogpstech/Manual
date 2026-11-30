@@ -80,3 +80,4 @@
 
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-006/ | MAN-UX-005 | Añadidas siete copias exactas previas a la normalización alt; comprobadas contra sus blobs de origen. |
 | 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado cotejo de fuentes auxiliares, resultados y limitaciones de la inspección de imágenes. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-P4-012 | Registrada verificación final: rama de trabajo 207 commits adelante, main intacta, 71 alt descriptivos, 10 decorativos y 8 pendientes. |
