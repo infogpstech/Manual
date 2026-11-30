@@ -101,3 +101,7 @@
 
 | 2026-11-30 | .github/workflows/extraccion-fuentes.yml | MAN-SRC-002 | Incorporado flujo inicial de Actions para extraer DOCX/PDF y generar artefacto temporal de cinco días; ejecución y recuperación pendientes. |
 | 2026-11-30 | documentos/gestion/Plan_implementacion_SRC2.md, Tareas_activas.md, checkpoint.md, Auditoría.md | MAN-SRC-002 | Registrados plan, tarea, auditoría de acceso y checkpoint inicial de recuperación documental. |
+
+
+| 2026-11-30 | .github/workflows/extraccion-fuentes.yml | MAN-SRC-002 | Ajustado el extractor para sortear errores CRC de medios y extraer el XML/texto DOCX sin depender de validación de ZIP de esos medios; Actions completó y generó artifact verificable. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, Plan_implementacion_SRC2.md | MAN-SRC-002 | Confirmada extracción de siete DOCX y PDF; registradas observaciones preliminares de estructura, nomenclatura, numeración, solapamiento y riesgos de revisión técnica. Auditoría/cotejo siguen en curso. |
