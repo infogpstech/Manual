@@ -2,19 +2,22 @@ OBJETIVO DEL PROYECTO:
 Proporcionar una plataforma digital centralizada y accesible para la capacitación técnica de instaladores de dispositivos GPS. El manual busca estandarizar los procesos de instalación, garantizar la seguridad del personal y del vehículo, y mejorar la calidad del servicio técnico.
 
 CARACTERÍSTICAS PRINCIPALES:
-- Interfaz de usuario intuitiva mediante un diseño de acordeón para facilitar la navegación por temas.
+- Interfaz de navegación con panel lateral izquierdo que agrupa los temas de los diez módulos y permite saltar directamente al contenido seleccionado.
 - Contenido técnico exhaustivo que abarca desde fundamentos de GPS hasta técnicas avanzadas de corte de ignición.
 - Formato de texto justificado para una lectura profesional y descansada.
 - Integración visual de diagramas y fotografías técnicas en las secciones correspondientes.
 - Protocolos de seguridad críticos destacados para la prevención de accidentes.
 
 ESTRUCTURA DEL PROYECTO:
-- /index.html: El archivo principal que contiene todo el manual técnico, estructura HTML, estilos CSS y lógica JavaScript para la interactividad.
-- /images/: Directorio que almacena todos los recursos visuales, diagramas y capturas técnicas referenciadas en el manual.
-- Manual Borrador I & II .pdf: Documentos fuente utilizados para la extracción inicial del contenido.
+- /index.html: portal de entrada y selector de módulos.
+- /modulos/: diez páginas HTML del manual.
+- /assets/css/ y /assets/js/: estilos y lógica compartidos, incluida la navegación lateral global.
+- /assets/images/: recursos visuales del manual.
+- /documentos/fuentes/: documentos PDF de referencia.
+- /documentos/gestion/: normas, tareas, auditorías, planes, checkpoints y changelog.
 
 FUNCIONAMIENTO GENERAL:
-El manual opera como una aplicación web estática (SPA). Al abrir index.html en cualquier navegador moderno, el usuario visualiza una tabla de contenido y una serie de botones expandibles (acordeones). Cada botón representa un módulo o sección temática. Al hacer clic, se despliega el contenido detallado que incluye texto técnico, listas de pasos, notas de seguridad e imágenes ilustrativas.
+El manual opera como un sitio web estático. Desde index.html se selecciona un módulo; dentro de cada módulo, el panel lateral izquierdo presenta los temas agrupados por módulo. Al seleccionar un tema, se abre la página correspondiente y se posiciona el área principal en el contenido; los acordeones se expanden automáticamente cuando corresponde.
 
 DETALLES TÉCNICOS RELEVANTES:
 - El diseño es responsivo, adaptándose a diferentes tamaños de pantalla (móviles, tablets y PC).
