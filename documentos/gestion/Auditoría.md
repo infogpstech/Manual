@@ -322,3 +322,51 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - Enlaces, anchors y lectura responsive: pendiente de beta.
 - Cambios de contenido: ninguno aplicado en esta pasada.
 - Próximo paso: cotejar módulo 2 contra el apartado II de Parte I y las figuras/tablas asociadas, conservando una lista individual de hallazgos y evidencia.
+
+
+## MAN-SRC-002 — Cotejo granular y hallazgos técnicos preliminares en módulos 2–10 — 2026-11-30
+**Estado:** revisión estructural y lectura de fragmentos; no equivale a auditoría completa de estos módulos. No se modificaron los HTML.
+
+### Módulo 2 — Sistemas GPS y modelos
+- La fuente Parte I incluye clasificación de equipos, unidades descontinuadas, modelos vigentes, guía de conexión rápida, pines comunes y modelos GV58LAU/GV75W. El módulo web contiene secciones de unidades descontinuadas, modelos GV300, GV58LAU y GV75W.
+- La fuente DOCX presenta una tabla de 16 pines con funciones y colores; el texto web describe varios pines, pero no desarrolla textualmente las funciones de los pines 4, 5, 7, 12, 15 y 16. Puede existir información en figuras/infografías; se debe inspeccionar cada figura antes de clasificarlo como omisión.
+- El apartado de unidades descontinuadas en web contiene repetición textual («retirados del catálogo para nuevas instalaciones en instalaciones nuevas») y carece, en el fragmento visible, del protocolo de reemplazo que aparece en la fuente. Confirmar cuerpo completo y corregir redacción después del cotejo.
+- La advertencia web que recomienda retirar el conector del GV75W y hacer conexiones directas no debe aceptarse como regla general sin validar modelo, revisión del equipo y documentación del fabricante.
+- El bloque del botón de pánico amplía la fuente; revisar consistencia entre «no polarizado», tipo de señal y conexión descrita, así como la ubicación/ocultamiento y su accesibilidad autorizada.
+- El módulo incorpora un resumen CAN/LIN que requiere cotejo con la fuente técnica y revisión de seguridad eléctrica; no se ha aprobado su precisión en esta pasada.
+
+### Módulo 3 — Preparación, recepción e inspección
+- La estructura web incluye preparación de materiales, formulario de orden, recepción, aproximación al cliente, inspección interior/exterior y comunicación de resultados, en correspondencia general con Partes I–III.
+- La fuente contiene apartados específicos de inspección interior/exterior, comunicación, identificación de voltaje, batería y tipos de cable. Se requiere revisar uno por uno texto, numeración, formularios, fotografías y tablas antes de declarar cobertura.
+- La advertencia de transmisión manual (neutro y freno de estacionamiento) está presente en el texto web inspeccionado; debe conservarse y validarse en su contexto.
+- La lectura de esta pasada fue parcial; no se declara auditado el módulo 3.
+
+### Módulo 4 — Arnés, conexiones, empalmes y encintado
+- La fuente Parte III/IV contiene ensamble del arnés, conexiones principales, extensiones, tendido, selección de cables/terminales, relés, empalmes, encintado y terminales remachables. El módulo web cubre parte de estos temas; falta cotejo completo de cada subapartado e imagen.
+- **Discrepancia técnica de alta prioridad confirmada:** el texto de `modulos/modulo4.html` indica «Pin 12 (Naranja): Conexión al botón de pánico». La tabla de pines de la fuente DOCX identifica el botón de pánico en el pin 13 (naranja), mientras que el pin 12 aparece como entrada 1 (naranja con negro, sin uso en esa tabla). El módulo 2 también describe el botón de pánico en el pin 13. La referencia del módulo 4 debe bloquearse para corrección hasta verificar contra la ficha oficial del modelo GV300 y la figura correspondiente.
+- Revisar también consistencia entre la nomenclatura «relay/relé/relee», nombres de empalmes y los pasos de preparación/aislamiento. No se aplicó cambio.
+
+### Módulo 5 — Herramientas y seguridad
+- El texto web incluye desarmadores, probador de línea, cutter, pelacables, remachadora, materiales y medidas de seguridad. La fuente Parte I/II contiene apartados de herramientas con estructura repetida de función, uso correcto y precaución.
+- Pendiente cotejar todas las herramientas y precauciones una por una; revisar si faltan herramientas/medios de protección y si cada uso descrito coincide con la fuente y las especificaciones del fabricante.
+- La inspección previa detectó una figura de puntas de desarmador ubicada dentro del encabezado «Probador de línea»; la reubicación y el alt descriptivo ya constan en el historial MAN-UX-005, pero falta aceptación visual y cotejo de fuente.
+
+### Módulos 6, 8, 9 y 10 — Brecha potencial de cobertura
+- Tamaños observados de HTML: módulo 6 ≈ 3.3 KB; módulo 8 ≈ 2.1 KB; módulo 9 ≈ 2.3 KB; módulo 10 ≈ 2.4 KB, incluyendo navegación y estructura común.
+- Módulo 6 presenta únicamente una explicación breve de desmontaje y prevención de daños.
+- Módulo 8 presenta una tabla muy reducida de fallas («Sin GPS» y «No reporta»).
+- Módulo 9 presenta una advertencia de alto voltaje y un caso de interferencia por parabrisas térmico.
+- Módulo 10 presenta particularidades resumidas de fabricantes VAG, Toyota/Lexus y BMW/Mini.
+- La Parte VII contiene material amplio sobre requisitos/normas de instalación, pruebas posteriores, documentación, monitoreo, ocultamiento, protección del arnés, reinstalación de paneles, aceptación, desinstalación, restauración, reactivación y diagnóstico. Es una brecha potencial de alta prioridad: debe trazarse capítulo por capítulo contra los diez módulos antes de afirmar qué contenido falta o dónde corresponde.
+
+### Módulo 7 — Relés y señales
+- La página contiene explicaciones del relé de cinco pines, señales de alimentación, apertura e ignición. La lectura textual detecta una **contradicción interna**: primero se describe el pin 85 como tierra y el 86 como activación positiva; más adelante se indica una configuración con pin 85 a positivo y pin 86 a la salida negativa del GPS.
+- Esta contradicción requiere revisión contra los diagramas originales, la hoja técnica del relé y el modelo de GPS antes de cualquier corrección. No se debe elegir una de las dos versiones por inferencia.
+- Por tratarse de circuitos de seguridad/funcionamiento vehicular, la revisión debe validar compatibilidad, autorización, salvaguardas, estado seguro, reversibilidad y pruebas; no se aprobarán instrucciones que puedan provocar una intervención insegura.
+
+### Próxima secuencia obligatoria
+1. Terminar módulo 2: cada párrafo, tabla, pinout e imagen.
+2. Terminar módulo 3: cada sección, formulario, figura y numeración.
+3. Terminar módulos 4 y 5, resolviendo discrepancias con fuente técnica verificable.
+4. Continuar módulos 6–10 con matriz de capítulo/subcapítulo.
+5. Repetir la revisión transversal de imágenes y tablas y documentar el estado completo de cobertura.
