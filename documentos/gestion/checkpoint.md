@@ -428,3 +428,7 @@
 ### MAN-CP-SRC2-012 — ampliación de revisión del módulo 3
 - Hallazgos: falta paso explícito de asegurar área; numeración 4→6; campo de dispositivo GPS aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
 - No se modificó el módulo 3; pendiente cotejo exacto con formularios y figuras fuente.
+
+### MAN-CP-UX-012-006 — protección de scroll táctil interno
+- Revisión de riesgo del cambio móvil detectó que `touch-action:none` en body podía impedir el desplazamiento interno del panel. Se retiró y se mantuvo solo `overflow:hidden` para el fondo. Respaldo: documentos/gestion/respaldo_MAN-UX-012-20261130/style_antes_ajuste_touch_scroll.css.
+- Pendiente comprobar scroll táctil interno y fondo en dispositivo/navegador real.
