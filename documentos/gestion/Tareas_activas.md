@@ -74,3 +74,5 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 - Fase 3 — módulos 4 y 5: en curso. Dos discrepancias confirmadas y corregidas: diagrama de relé para motocicleta (módulo 4 → módulo 7) y lámina de puntas de desarmador (módulo 5 → apartado Desarmadores).
 - Próximo: terminar revisión individual de las demás figuras de módulos 4 y 5 y validar los cambios de secuencia.
+
+- Módulo 4: además del diagrama, la fotografía del interruptor corta corriente de motocicleta estaba en la secuencia Wester Short. Ambas se trasladaron al módulo 7 y ahora aparecen agrupadas bajo el apartado de relé para motocicletas. La tercera imagen de esa serie queda pendiente de inspección por limitación de lectura del conector.
