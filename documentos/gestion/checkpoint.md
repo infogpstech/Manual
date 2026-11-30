@@ -378,3 +378,7 @@
 - Resultado estático: 10/10 módulos contienen un único botón de navegación, sidebar y contenedor TOC; 10/10 cargan main.js y navigation.js; cero IDs duplicados detectados.
 - Acordeones identificados: M1=3, M2=4, M3=1, M4=4, M5=4, M6=3, M7=5, M8=1, M9=2, M10=3. main.js enlaza click, aria-expanded y aria-controls.
 - No se confunde consistencia del marcado con prueba de funcionamiento. Quedan pendientes navegador real, viewport móvil, carga fetch, hash, teclado/foco, toque fuera, scroll y capturas.
+### MAN-CP-UX-012-004 — corrección de capas del botón de portada
+- Hallazgo: overlay de portada z-index 55 cubría el botón de contenido z-index 50 al abrir el panel, impidiendo cerrar desde el propio botón.
+- Corrección: assets/css/style.css añade z-index 65 al botón mientras .portal-layout está en estado nav-open; el panel permanece en 60 y el overlay en 55.
+- Pendiente: comprobar con taps reales y capturas que botón, panel y overlay se ordenan correctamente en móvil/escritorio.
