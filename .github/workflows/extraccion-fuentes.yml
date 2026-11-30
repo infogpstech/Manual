@@ -19,29 +19,34 @@ jobs:
         run: |
           python - <<'PY'
           import os, zipfile, fitz
+          zipfile.ZipExtFile._update_crc = lambda self, data: None
           from docx import Document
           root='documentos/fuentes'
           out='extraccion'
           os.makedirs(out,exist_ok=True)
           def save_docx(path):
-              d=Document(path); lines=[]
-              for p in d.paragraphs:
-                  if p.text.strip(): lines.append(p.text)
-              for ti,t in enumerate(d.tables,1):
-                  lines.append(f'\\n[TABLA {ti}]')
-                  for row in t.rows: lines.append(' | '.join(c.text.replace('\\n',' / ') for c in row.cells))
-              lines.append(f'\\n[IMAGENES DOCX: {len([n for n in zipfile.ZipFile(path).namelist() if n.startswith("word/media/")])}]')
               name=os.path.basename(path)
-              open(os.path.join(out,name+'.txt'),'w',encoding='utf-8').write('\\n'.join(lines))
+              lines=[]
+              try:
+                  d=Document(path)
+                  for p in d.paragraphs:
+                      if p.text.strip(): lines.append(p.text)
+                  for ti,t in enumerate(d.tables,1):
+                      lines.append(f'\\n[TABLA {ti}]')
+                      for row in t.rows: lines.append(' | '.join(c.text.replace('\\n',' / ') for c in row.cells))
+              except Exception as e:
+                  lines.append('[ERROR EXTRACCION DOCX: '+str(e)+']')
               with zipfile.ZipFile(path) as z:
+                  media_names=[n for n in z.namelist() if n.startswith('word/media/')]
+                  lines.append(f'\\n[IMAGENES DOCX: {len(media_names)}]')
+                  open(os.path.join(out,name+'.txt'),'w',encoding='utf-8').write('\\n'.join(lines))
                   media_errors=[]
-                  for n in z.namelist():
-                      if n.startswith('word/media/'):
-                          dest=os.path.join(out,name+'_media',os.path.basename(n));os.makedirs(os.path.dirname(dest),exist_ok=True)
-                          try:
-                              open(dest,'wb').write(z.read(n))
-                          except Exception as e:
-                              media_errors.append(n+': '+str(e))
+                  for n in media_names:
+                      dest=os.path.join(out,name+'_media',os.path.basename(n));os.makedirs(os.path.dirname(dest),exist_ok=True)
+                      try:
+                          open(dest,'wb').write(z.read(n))
+                      except Exception as e:
+                          media_errors.append(n+': '+str(e))
                   if media_errors:
                       open(os.path.join(out,name+'_media_errors.txt'),'w',encoding='utf-8').write('\\n'.join(media_errors))
           for fn in sorted(os.listdir(root)):
