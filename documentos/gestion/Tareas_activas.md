@@ -185,3 +185,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 | Desinstalación/reactivación y casos especiales | Se observan temas en la fuente; extensión/ubicación precisa pendiente de cotejo completo | Módulos 8–10 | Cotejo pendiente |
 
 **Reglas para el siguiente cotejo:** usar concordancia de título/fragmento y evidencia de contenido, no solo tamaño de HTML; revisar tablas e imágenes por separado; documentar brechas antes de mover contenido. Para contenido de inmovilización, circuitos de encendido, audio/micrófono o mecanismos de acceso, la auditoría priorizará consentimiento/autorización, compatibilidad y seguridad, sin convertir los hallazgos en instrucciones de intervención encubierta o de desactivación vehicular.
+
+
+## MAN-UX-010 — Ajuste editorial y compacto de portada
+- **Estado:** implementación en curso.
+- **Requisitos:** botón de contenido corto «Contenido», icono hamburger de tres líneas y estilo compacto; título centrado en dos líneas «Manual de capacitación» / «Técnica»; retiro de «Guía de capacitación», «Manual de formación técnica» y leyenda de vehículos; subtítulo «Manual de Capacitación de técnico instalador de sistemas GPS».
+- **Respaldos previos:** documentos/gestion/respaldo_MAN-UX-010/index.html.bak y style.css.bak.
+- **Plan:** MAN-UX-010 en Plan_implementacion_P1.md.
+- **Pendientes:** implementación, CodeReview, pruebas estáticas y beta visual.
