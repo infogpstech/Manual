@@ -170,3 +170,18 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Contraste de cobertura:** la fuente extraída presenta capítulos extensos de recepción/preinstalación/instalación, pruebas y cierre, desinstalación, reactivación y diagnóstico. La correspondencia exacta de estos últimos capítulos con el sitio actual debe determinarse en el siguiente cotejo; la presencia en la fuente no prueba su publicación web.
 - **Hallazgo de prioridad alta para auditoría:** documentar una matriz de correspondencia DOCX/PDF ↔ módulos HTML, identificando capítulo/subcapítulo, texto, figuras/tablas, estado (completo/parcial/no localizado) y observaciones, antes de efectuar migraciones o reescrituras.
 - **No se editaron** los HTML ni las fuentes durante este cotejo estructural.
+
+
+## Matriz de contraste inicial — MAN-SRC-002 (cobertura preliminar, 2026-11-30)
+| Fuente/tema | Evidencia en fuente recuperada | Web a cotejar | Estado / prioridad |
+|---|---|---|---|
+| Introducción, presaberes, fundamentos y modelos | Parte I incluye introducción, presaberes, GPS, conceptos, modelos y funciones | Módulo 1 y secciones iniciales del módulo 2 | Cotejo pendiente |
+| Herramientas y protocolo | Partes I–II incluyen herramientas, uso/precauciones y proceso general | Módulo 5; procedimientos de módulos 2–3 | Cotejo pendiente |
+| Recepción e inspección | Parte III incluye inspección interior/exterior, observaciones y comunicación | Módulo 3 | Cotejo pendiente |
+| Arnés, relés y conexiones | Parte IV incluye selección/configuración de componentes y prácticas de conexión | Módulos 4 y 7 | Cotejo de contenido y figuras pendiente |
+| Sistemas de encendido/vehículos Smart Key | Parte V aborda escenarios de arquitectura de encendido y variantes | Módulo 7 y módulo 9 | Revisión técnica y seguridad; no aprobar como instrucciones de bloqueo |
+| Compatibilidad y casos no aptos | Parte VI explicita límites de compatibilidad y riesgos de intervención | Módulo 9 | Prioridad alta: reforzar advertencias y criterios de exclusión |
+| Pruebas, diagnóstico, cierre, accesorios y mantenimiento | Parte VII contiene material extenso de comprobación y resolución de fallas | Módulos 6, 8, 9, 10 o secciones existentes; asignación exacta por validar | Prioridad alta: revisar posible cobertura parcial |
+| Desinstalación/reactivación y casos especiales | Se observan temas en la fuente; extensión/ubicación precisa pendiente de cotejo completo | Módulos 8–10 | Cotejo pendiente |
+
+**Reglas para el siguiente cotejo:** usar concordancia de título/fragmento y evidencia de contenido, no solo tamaño de HTML; revisar tablas e imágenes por separado; documentar brechas antes de mover contenido. Para contenido de inmovilización, circuitos de encendido, audio/micrófono o mecanismos de acceso, la auditoría priorizará consentimiento/autorización, compatibilidad y seguridad, sin convertir los hallazgos en instrucciones de intervención encubierta o de desactivación vehicular.
