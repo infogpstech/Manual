@@ -38,3 +38,9 @@
 | 2026-11-30 | Verificación MAN-UX-004 | Global | Se verificó estructura en los diez módulos y retirada del índice en módulo 1; prueba de navegador y deployment pendientes. |
 
 | 2026-11-30 | assets/js/navigation.js | Global | Corrección de escapes duplicados en expresiones regulares de identificación de módulo y normalización de títulos; sintaxis JS y rutas de prueba verificadas. |
+
+| 2026-11-30 | assets/css/style.css | Global | Normalización de figuras técnicas: altura máxima 340 px escritorio / 280 px móvil, ancho automático, proporción preservada, flotación con límite de ancho y secuencias adaptables. |
+| 2026-11-30 | assets/js/image-layout.js | Nuevo | Distribuye figuras individuales alternando lados y agrupa imágenes consecutivas para preservar secuencias; no afecta iconos de advertencia. |
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Global | Se añadió la carga de image-layout.js para habilitar la distribución editorial de imágenes. |
+| 2026-11-30 | documentos/gestion/mockups/auditoria_visual_imagenes.html | Nuevo | Mockup de inspección de las 79 imágenes técnicas, con contexto por tema, dimensiones y orientación. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-005/ | Nuevo | Copias exactas de style.css y diez módulos previas a los cambios de MAN-UX-005. |
