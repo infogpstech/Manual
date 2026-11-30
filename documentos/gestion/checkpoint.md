@@ -75,3 +75,16 @@
 - **Pruebas:** sintaxis JS del layout y mockup validada; diez módulos verificados con el script; 80 rutas de imágenes comprobadas contra assets/images; muestras visuales inspeccionadas en módulos 2, 3, 4 y 7.
 - **Pendientes:** inspección completa de las 79 imágenes en navegador, validar posición contextual, pruebas de responsive, CodeReview final y comparación con respaldos.
 - **Siguiente:** abrir mockup servido, revisar módulos 2–5 y 7 imagen por imagen; registrar incidencias de contenido y ubicación antes de ajustes adicionales.
+
+
+- **Sesión:** MAN-20261130-S01
+- **Checkpoint:** MAN-CP-P4-002
+- **Fase:** P4 — Code Review y comparación
+- **Tarea:** MAN-UX-005
+- **Estado:** Normalización inicial implementada; Code Review estático favorable. Auditoría visual completa y beta en navegador pendientes.
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Archivos:** assets/css/style.css, assets/js/image-layout.js, modulos/modulo1.html–modulo10.html, documentos/gestion/mockups/auditoria_visual_imagenes.html, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_P4.md.
+- **Pruebas:** JS y mockup compilan; CSS balanceado; diez módulos integran el script; 79 imágenes técnicas dentro de .img-container; 80 archivos referenciados existen; comparación de CSS y módulos contra respaldos favorable.
+- **Incidencias:** algunas imágenes tienen rótulos internos; revisar fuente original antes de editar. No se realizó prueba visual de navegador.
+- **Pendientes:** recorrer las 79 figuras en el mockup, validar posición y legibilidad, probar móvil/escritorio y cerrar hallazgos visuales.
+- **Siguiente:** revisión visual exhaustiva del mockup servido y ajuste puntual de imágenes cuya posición o tamaño no corresponda al tema.
