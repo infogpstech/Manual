@@ -51,9 +51,9 @@ main{max-width:1440px;margin:24px auto;padding:0 18px}.module{background:#fff;bo
     const heading=document.createElement("h3");
     const parent=source.closest(".img-container");
     const panel=parent?.closest(".panel");
-    const sectionTitle=panel?.previousElementSibling?.innerText?.trim().replace(/\\s+/g," ");
+    const sectionTitle=panel?.previousElementSibling?.innerText?.trim().replace(/\s+/g," ");
     const previous=parent?.previousElementSibling,next=parent?.nextElementSibling;
-    const getText=el=>el?.innerText?.trim().replace(/\\s+/g," ").slice(0,650)||"";
+    const getText=el=>el?.innerText?.trim().replace(/\s+/g," ").slice(0,650)||"";
     heading.textContent=(sectionTitle||"Módulo "+n)+" · Figura "+(index+1);
     const figure=document.createElement("figure"),img=document.createElement("img");
     const src=source.getAttribute("src");img.src=new URL(src,url).href;img.alt=source.getAttribute("alt")||"Imagen técnica del módulo "+n;
@@ -61,10 +61,7 @@ main{max-width:1440px;margin:24px auto;padding:0 18px}.module{background:#fff;bo
     const ratio=document.createElement("div");ratio.className="ratio";img.addEventListener("load",()=>{loaded++;ratio.textContent=img.naturalWidth+" × "+img.naturalHeight+" px · "+(img.naturalWidth>img.naturalHeight?"Horizontal":img.naturalWidth<img.naturalHeight?"Vertical":"Cuadrada");status.textContent=loaded+" de "+total+" imágenes cargadas"+(failed?" · "+failed+" fallidas":"");});
     img.addEventListener("error",()=>{failed++;ratio.textContent="No se pudo cargar el archivo";status.textContent=loaded+" cargadas · "+failed+" fallidas";});
     figure.append(img,caption,ratio);
-    const parent=source.closest(".img-container");
-    let previous=parent?.previousElementSibling,next=parent?.nextElementSibling;
-    const getText=el=>el?.innerText?.trim().replace(/\s+/g," ").slice(0,900)||"";
-    let context=getText(previous)||getText(next)||"No se encontró texto inmediato; revisar ubicación respecto al tema.";
+    const context=[getText(previous),getText(next)].filter(Boolean).join(" · ")||"No se encontró texto inmediato; revisar ubicación respecto al tema.";
     const contextEl=document.createElement("p");contextEl.className="context";contextEl.textContent=context;
     sample.append(heading,figure,contextEl);body.append(sample);
    });
