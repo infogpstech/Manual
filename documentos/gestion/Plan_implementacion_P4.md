@@ -95,3 +95,11 @@ documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero e
 - Corrección 2: la fotografía del empalme del botón de pánico (m2_boton_de_panico_3.png) estaba agrupada con ejemplos de ubicación física; se movió junto a la explicación de cableado.
 - Las figuras restantes mantienen una relación visual coherente con el texto inmediato, según inspección del HTML y de los archivos gráficos. Esto no sustituye la comparación con el PDF original, que continúa bloqueada por la lectura binaria.
 - La revisión responsive y el cotejo literal de etiquetas/datos del PDF quedan pendientes.
+
+### Resultado Fase 2 — Módulo 3 (preparación y recepción)
+- Se inspeccionaron las 19 figuras técnicas referenciadas y su contexto HTML. Se visualizaron los recursos accesibles; dos imágenes exteriores (archivos 21 y 22) no entregaron contenido en la respuesta base64 del conector, por lo que su integridad visual queda pendiente, sin presumir que estén dañadas.
+- Hallazgo: m1_inspeccion_de_vehiculo_7.png muestra el diagrama de posiciones de ignición LOCK/ACC/IGN/START. Estaba después del comienzo de la sección de identificación del voltaje y de la explicación de baterías en serie, separada del procedimiento de encendido que la cita como Imagen C1.
+- Corrección: se trasladó el diagrama inmediatamente antes del encabezado “III. Identificación del Voltaje de operación”, junto al cierre del procedimiento de encendido.
+- Las imágenes de materiales/consumibles, terminales, formularios, baterías en serie/paralelo, relé, testigos, funciones eléctricas, inspección interior/exterior y comunicación con el cliente mantienen una relación temática plausible con sus secciones.
+- Fuentes consultadas para contraste contextual: archivo de biblioteca “Modulo 1.pdf” (texto extraído, secciones de recepción, procedimiento de encendido y voltaje) y presentaciones del Módulo 1. El DOCX mencionado no aparece en el árbol Git del repositorio ni en el listado de archivos DOC/DOCX de la biblioteca accesible en esta sesión; el cotejo documental completo queda pendiente de localizar ese archivo.
+- No se considera cerrada la revisión responsive ni la validación de los dos archivos de imagen que no pudieron visualizarse.
