@@ -58,3 +58,6 @@
 
 | 2026-11-30 | modulos/modulo3.html | MAN-UX-005 / Fase 2 | Reubicado el diagrama m1_inspeccion_de_vehiculo_7.png (Imagen C1: LOCK/ACC/IGN/START) desde la sección de voltaje/baterías al final del procedimiento de encendido. |
 | 2026-11-30 | Auditoría MAN-UX-005 | Fase 2 | Revisadas 19 figuras técnicas del módulo 3; una ubicación corregida; dos archivos no pudieron visualizarse por respuesta vacía del conector. Fuentes auxiliares: Modulo 1.pdf y presentaciones. DOCX aún no localizado. |
+
+| 2026-11-30 | modulos/modulo4.html y modulos/modulo7.html | MAN-UX-005 / Fase 3 | Trasladado el diagrama m2_empalmes_1.png, correspondiente al relé de motocicleta, desde Wester Short (módulo 4) al apartado de relé para motocicletas (módulo 7). |
+| 2026-11-30 | modulos/modulo5.html | MAN-UX-005 / Fase 3 | Reubicada m1_herramientas_necesarias_2.png, lámina de tipos de puntas de desarmador, al apartado Desarmadores. |
