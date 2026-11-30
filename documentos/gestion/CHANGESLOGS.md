@@ -29,3 +29,10 @@
 | 2026-11-30 | documentacion/Tareas_activas.md | Global | Registro MAN-UX-003 para organización estructural y actualización integral de rutas. |
 | 2026-11-30 | documentacion/Plan_implementacion_P1.md | Global | Propuesta preliminar de arquitectura P2 y reglas de migración segura. |
 | 2026-11-30 | checkpoint.md | Registro | MAN-CP-P1-003: checkpoint estructural, sin mover archivos. |
+
+
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Global | Se incorporó panel lateral izquierdo con índice temático agrupado por módulo, enlaces profundos y menú adaptable para móvil. Se retiró la tabla de contenido interna del módulo 1. |
+| 2026-11-30 | assets/css/style.css | Global | Se agregaron reglas para layout de dos columnas, sidebar sticky, estados de navegación y panel móvil con backdrop. |
+| 2026-11-30 | assets/js/navigation.js | Global | Nuevo generador de índice global a partir de los títulos de cada página; asignación de IDs deterministas, navegación por hash, apertura de acordeones y control de menú móvil. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-004/ | Global | Se guardaron copias exactas de CSS, JS y los diez módulos antes de la implementación. |
+| 2026-11-30 | Verificación MAN-UX-004 | Global | Se verificó estructura en los diez módulos y retirada del índice en módulo 1; prueba de navegador y deployment pendientes. |
