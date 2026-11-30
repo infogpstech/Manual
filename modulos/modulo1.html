@@ -9,7 +9,13 @@
   <link href="../assets/css/style.css" rel="stylesheet"/>
  </head>
  <body>
-  <div class="container">
+  <div class="manual-layout">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
    <header>
     <nav>
      <a href="../index.html">
@@ -91,116 +97,7 @@
         </tr>
        </tbody>
       </table>
-      <h2>
-       Tabla de Contenido
-      </h2>
-      <ol>
-       <li>
-        <a href="#intro_manual_borrador_i" onclick="openSection('intro_manual_borrador_i')">
-         Cubierta y Tabla de Contenido
-        </a>
-       </li>
-       <li>
-        <a href="#m1_introduccion" onclick="openSection('m1_introduccion')">
-         Introducción Técnica
-        </a>
-       </li>
-       <li>
-        <a href="#m1_terminos_y_conceptos_claves" onclick="openSection('m1_terminos_y_conceptos_claves')">
-         Glosario de Términos y Conceptos Claves
-        </a>
-       </li>
-       <li>
-        <a href="#m1_modelos_de_gps_y_sus_funciones" onclick="openSection('m1_modelos_de_gps_y_sus_funciones')">
-         Arquitectura de Hardware: Modelos de GPS
-        </a>
-       </li>
-       <li>
-        <a href="#m1_fundamentos_electronica" onclick="openSection('m1_fundamentos_electronica')">
-         Fundamentos de Electrónica Vehicular
-        </a>
-       </li>
-       <li>
-        <a href="#m1_herramientas_necesarias" onclick="openSection('m1_herramientas_necesarias')">
-         Herramientas y Equipo de Medición
-        </a>
-       </li>
-       <li>
-        <a href="#m1_inspeccion_de_vehiculo" onclick="openSection('m1_inspeccion_de_vehiculo')">
-         Protocolo de Inspección y Recepción del Vehículo
-        </a>
-       </li>
-       <li>
-        <a href="#m2_i_medidas_de_seguridad" onclick="openSection('m2_i_medidas_de_seguridad')">
-         Medidas de Seguridad Personal y Vehicular
-        </a>
-       </li>
-       <li>
-        <a href="#m2_tecnicas_de_prevencion_de_accidentes" onclick="openSection('m2_tecnicas_de_prevencion_de_accidentes')">
-         Prevención de Accidentes
-        </a>
-       </li>
-       <li>
-        <a href="#m2_prevencion_de_corto_circuito" onclick="openSection('m2_prevencion_de_corto_circuito')">
-         Prevención de Cortocircuito y Manejo de Herramientas
-        </a>
-       </li>
-       <li>
-        <a href="#m2_ensamble_del_arnes_electrico" onclick="openSection('m2_ensamble_del_arnes_electrico')">
-         Ensamble del Arnés Eléctrico
-        </a>
-       </li>
-       <li>
-        <a href="#m2_configuracion_del_relee" onclick="openSection('m2_configuracion_del_relee')">
-         Configuración y Conexión de Relés (Corte de Ignición)
-        </a>
-       </li>
-       <li>
-        <a href="#m2_empalmes" onclick="openSection('m2_empalmes')">
-         Técnicas de Empalme y Encintado
-        </a>
-       </li>
-       <li>
-        <a href="#m2_uso_de_terminales_remachables" onclick="openSection('m2_uso_de_terminales_remachables')">
-         Uso de Terminales Remachables
-        </a>
-       </li>
-       <li>
-        <a href="#m2_boton_de_panico" onclick="openSection('m2_boton_de_panico')">
-         Instalación de Periféricos: Botón de Pánico y Sensores
-        </a>
-       </li>
-       <li>
-        <a href="#m2_identificacion_de_los_cables" onclick="openSection('m2_identificacion_de_los_cables')">
-         Identificación Avanzada de Conductores y Señales
-        </a>
-       </li>
-       <li>
-        <a href="#m3_can_bus" onclick="openSection('m3_can_bus')">
-         Electrónica Automotriz Moderna: Redes CAN/LIN
-        </a>
-       </li>
-       <li>
-        <a href="#m3_casos_especiales" onclick="openSection('m3_casos_especiales')">
-         Casos Especiales: Híbridos y Start-Stop
-        </a>
-       </li>
-       <li>
-        <a href="#m3_diagnostico" onclick="openSection('m3_diagnostico')">
-         Diagnóstico Técnico y Resolución de Fallas
-        </a>
-       </li>
-       <li>
-        <a href="#m3_calidad" onclick="openSection('m3_calidad')">
-         Estándares de Calidad y Protocolo de Entrega
-        </a>
-       </li>
-       <li>
-        <a href="#m4_casos_reales" onclick="openSection('m4_casos_reales')">
-         Experiencia de Campo y Casos Reales
-        </a>
-       </li>
-      </ol>
+      
      </div>
      <div class="text-block">
       <h3>
@@ -563,7 +460,9 @@
     </p>
    </footer>
   </div>
+  </div>
   <script src="../assets/js/main.js">
   </script>
+  <script src="../assets/js/navigation.js"></script>
  </body>
 </html>
