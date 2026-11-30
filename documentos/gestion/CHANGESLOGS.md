@@ -55,3 +55,6 @@
 
 | 2026-11-30 | modulos/modulo2.html | MAN-UX-005 / Fase 1 | Reubicada m2_boton_de_panico_3.png: la fotografía de empalme quedó junto a la explicación de conexión del pulsador, separada de las imágenes de ubicaciones físicas. |
 | 2026-11-30 | Auditoría MAN-UX-005 | Fase 1 | Revisión visual de las 13 figuras técnicas del módulo 2; dos ubicaciones incorrectas corregidas y documentadas. Cotejo del PDF y responsive siguen pendientes. |
+
+| 2026-11-30 | modulos/modulo3.html | MAN-UX-005 / Fase 2 | Reubicado el diagrama m1_inspeccion_de_vehiculo_7.png (Imagen C1: LOCK/ACC/IGN/START) desde la sección de voltaje/baterías al final del procedimiento de encendido. |
+| 2026-11-30 | Auditoría MAN-UX-005 | Fase 2 | Revisadas 19 figuras técnicas del módulo 3; una ubicación corregida; dos archivos no pudieron visualizarse por respuesta vacía del conector. Fuentes auxiliares: Modulo 1.pdf y presentaciones. DOCX aún no localizado. |
