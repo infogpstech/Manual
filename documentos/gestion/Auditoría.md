@@ -44,3 +44,11 @@
 | 2026-11-30 | modulos/modulo1.html | Eliminada la lista de contenido interna; se conserva control de versiones y presaberes. | Evita duplicación del índice y libera el contenido del módulo. | Verificado por inspección |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-004/ | Respaldos exactos de style.css, main.js y diez páginas HTML. | Reversibilidad y comparación post-cambio. | Creado |
 | 2026-11-30 | Navegación global | Validación estructural: diez páginas con un shell/sidebar/toggle/TOC y ambos scripts; hash y apertura de acordeón revisados en código. | Integridad del layout y rutas. | Parcial; navegador real pendiente |
+
+
+### Code Review MAN-UX-004 — 2026-11-30
+- **Blocking issue detectado:** expresiones regulares de detección de nombre de módulo y normalización de espacios tenían escapes duplicados al generar el archivo JS. Esto impedía detectar el número del módulo y normalizar correctamente los títulos.
+- **Corrección:** se normalizaron las expresiones a `/modulo(\\d+)\\.html$/i` y `/\\s+/g`; se retiró una función slug no utilizada.
+- **Revisión posterior:** sintaxis JavaScript validada mediante compilación de `new Function`; regex de rutas comprobada con módulo 1 y 10; regex de espacios confirmada. Sin errores de sintaxis detectados.
+- **No bloqueante:** no se dispone de prueba real de navegador/deployment en esta fase; verificar visualmente sidebar, fetch de módulos y comportamiento táctil durante beta.
+- **Resultado:** favorable para revisión estática; pendiente validación de navegador antes de declarar aceptación final.
