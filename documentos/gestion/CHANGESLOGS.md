@@ -97,3 +97,7 @@
 | 2026-11-30 | assets/js/navigation.js | Inicialización y rutas | Se habilitó la generación de la tabla de contenido desde index.html y se ajustaron las rutas de módulos según la página de origen. |
 | 2026-11-30 | assets/css/style.css | Portada | Se añadieron estilos del panel lateral desplegable, capa de fondo y adaptación móvil. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-009/ | Respaldos | Se guardaron copias exactas de index.html, style.css y navigation.js previas a MAN-UX-009. |
+
+
+| 2026-11-30 | .github/workflows/extraccion-fuentes.yml | MAN-SRC-002 | Incorporado flujo inicial de Actions para extraer DOCX/PDF y generar artefacto temporal de cinco días; ejecución y recuperación pendientes. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_SRC2.md, Tareas_activas.md, checkpoint.md, Auditoría.md | MAN-SRC-002 | Registrados plan, tarea, auditoría de acceso y checkpoint inicial de recuperación documental. |
