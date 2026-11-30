@@ -265,3 +265,17 @@
 - **Pendientes:** comprobar carga de los diez módulos desde el índice, apertura/cierre del panel, enlaces profundos, Escape y adaptación móvil/escritorio.
 - **Siguiente:** ejecutar prueba visual y funcional de portada y navegación lateral.
 - **main:** sin modificaciones.
+
+
+## MAN-CP-SRC2-001 — Inicio de extracción automatizada
+- **Sesión:** MAN-20261130-S02
+- **Fecha:** 2026-11-30
+- **Fase:** Recuperación documental
+- **Tarea:** MAN-SRC-002
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Estado:** Workflow inicial incorporado; aún pendiente verificar ejecución y artefacto.
+- **Commit workflow:** f3878b194567eece9d6870f56da4c3ce9cd4f371
+- **Commit registro de tarea:** 78a34793e565d2fa5cccf20d4a407a7f31b5cf34
+- **Commit plan:** b8fd3574cc2aaa5a0b4fb315c1bff69fea150e32
+- **Pruebas:** ejecución Actions/artefacto pendientes.
+- **Siguiente:** verificar ejecución y recuperar output para cotejo.
