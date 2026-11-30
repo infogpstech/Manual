@@ -226,3 +226,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Plan:** Plan_implementacion_UX012.md.
 - **Criterios:** menú completo, controles accesibles, panel desplazable, enlaces y hashes funcionales, sin recortes/solapamientos, capturas y resultados reproducibles.
 - **Pendientes:** ejecutar pruebas reales en móvil/escritorio, revisar consola y red, verificar carga de los diez módulos y documentar evidencia por ancho.
+### MAN-SRC-002 — avance de módulo 4 (2026-11-30)
+- **Estado:** revisión estática detallada realizada; corrección puntual aplicada; validación técnica y visual pendiente.
+- **Corrección:** botón de pánico GV300 actualizado de pin 12 a pin 13, según tabla/figura fuente y módulo 2. Respaldo previo en `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo4_antes_correccion_pinout.html`.
+- **Pendientes:** validar pinout por variante/revisión; revisar recomendaciones de empalmes y terminales, el uso del probador para expandir terminales, la adaptación de terminal de batería y la advertencia de soldadura; inspeccionar cinco imágenes sin alt; cotejar numeración y sección de entrega.
