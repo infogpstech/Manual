@@ -35,3 +35,18 @@ Habilitar lectura verificable de documentos DOCX y PDF almacenados en `documento
 - Actions run confirmado, resultado descargable y extracción de DOCX/PDF verificada.
 - Evidencia de extracción organizada y diferencias documentadas.
 - CodeReview del flujo y registro de pruebas/limitaciones.
+
+
+## Actualización — resultado de extracción y continuación
+### Fase 3 — Verificación (resultado)
+- Run 46527226555 y artifact 15430556642 verificados. ZIP recuperado (271 archivos; 8 TXT, PDF y partes I–VII).
+- Extracción textual de las siete partes DOCX y PDF de 115 páginas confirmada. La extracción no certifica integridad visual de todos los medios ni lectura de tablas complejas.
+
+### Fase 4 — Auditoría y cotejo (iniciada)
+1. Elaborar mapa de estructura y solapamiento de las partes con el manual web.
+2. Cotejar HTML por capítulos y registrar discrepancias, omisiones, duplicados, errores lingüísticos, inconsistencias de términos y elementos visuales.
+3. Revisar datos técnicos, tablas y figuras con evidencia documental y fuentes de fabricante/validación interna; no inferir valores de texto extraído ambiguo.
+4. Revisar especialmente contenido que afecta sistemas de seguridad/circuitos críticos: autorización, compatibilidad, salvaguardas, pruebas, restauración y escenarios donde no debe aplicarse.
+5. Definir edición por lotes con respaldo/checkpoint y pruebas; preservar fuente original.
+
+**Hallazgos iniciales confirmados:** estructura de capítulos y numeración fragmentadas; mezcla de terminología; solapamiento entre partes; material técnico/figuras requiere cotejo. Auditoría aún no concluida.
