@@ -85,3 +85,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Inspección visual:** 22 activos accesibles revisados en esta pasada. m2_empalmes_3.png, m2_empalmes_6.png y m2_configuracion_del_relee_4.png siguen pendientes porque el conector devuelve contenido vacío.
 - **Limitaciones:** no se ejecutó navegador real ni capturas responsive porque no se pudo clonar/obtener una copia local del repositorio desde el entorno (fallo de resolución DNS a GitHub). El PDF fuente principal continúa ilegible desde el conector.
 - **Siguiente:** obtener acceso local íntegro, terminar revisión imagen por imagen y cotejo fuente; después corregir el marcado de módulos 3 y 5 y completar atributos alt descriptivos con respaldo, pruebas de navegador y Code Review.
+
+### Continuación MAN-UX-005 — revisión visual y correcciones — 2026-11-30
+- **Inspección acumulada:** 71/79 figuras técnicas inspeccionadas: módulo 2 = 13/13; módulo 3 = 17/19; módulo 4 = 10/15; módulo 5 = 25/25; módulo 7 = 6/7.
+- **Pendientes de lectura binaria:** m1_inspeccion_de_vehiculo_21.png, m1_inspeccion_de_vehiculo_22.png, m2_empalmes_3.png, m2_empalmes_6.png, m2_uso_de_terminales_remachables_2.png, m2_uso_de_terminales_remachables_4.png, m2_uso_de_terminales_remachables_7.png y m2_configuracion_del_relee_4.png.
+- **Hallazgo nuevo:** m2_prevencion_de_corto_circuito_4.png muestra un tablero con testigos resaltados y está colocada en el bloque de uso de destornillador/protección de superficies del módulo 5. Revisar fuente y decidir ubicación antes de moverla.
+- **Correcciones aplicadas:** módulo 5: figura de puntas de desarmador separada del h4 de Probador de línea y alt descriptivo añadido; módulo 3: Imagen C1 separada del párrafo y alt descriptivo añadido.
+- **Pruebas posteriores:** JS 3/3 PASS; CSS balanceado; 89 imágenes, 87 sin alt, cero referencias locales de imagen rotas.
+- **Pendiente transversal:** 79 figuras no quedan aprobadas hasta terminar las ocho pendientes y cotejar la fuente; falta prueba real de navegador, capturas desktop/móvil, zoom de formularios/diagramas y Code Review integral.
