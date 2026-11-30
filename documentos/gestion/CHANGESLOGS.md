@@ -63,3 +63,8 @@
 | 2026-11-30 | modulos/modulo5.html | MAN-UX-005 / Fase 3 | Reubicada m1_herramientas_necesarias_2.png, lámina de tipos de puntas de desarmador, al apartado Desarmadores. |
 
 | 2026-11-30 | modulos/modulo4.html y modulos/modulo7.html | MAN-UX-005 / Fase 3 | Trasladada también m2_empalmes_2.png (interruptor corta corriente de motocicleta) al módulo 7, agrupada con el diagrama del relé para motocicletas. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-005 | Añadida auditoría complementaria: 89 imágenes sin alt, marcado de figuras en módulos 3 y 5, recuento actualizado y limitaciones de inspección binaria/navegador. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Añadidos hallazgos de accesibilidad y estructura, resultados de pruebas estáticas y tareas pendientes de inspección visual y responsive. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-UX-005 | Actualizado estado con inventario por módulo, hallazgos confirmados, pruebas ejecutadas y limitaciones. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-P4-007 | Registrado checkpoint de auditoría complementaria sobre commit 44a25ff66fa9e666982ba53ab48d34dfd54a10b8. |
