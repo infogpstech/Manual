@@ -133,3 +133,22 @@ documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero e
 
 ### Restricción de aceptación
 La revisión estática favorable no equivale a aceptación visual. La tarea permanece en curso hasta completar la inspección de las 79 figuras, la verificación responsive en navegador y el cotejo de fuente disponible.
+
+## Resultado de inspección ampliada por módulos — 2026-11-30
+- Módulo 3: 17/19 figuras inspeccionadas; dos imágenes exteriores no recuperables desde el conector.
+- Módulo 4: 10/15 figuras inspeccionadas; cinco archivos de terminales/empalmes no recuperables.
+- Módulo 5: 25/25 figuras técnicas inspeccionadas. Se detectó posible descontextualización de m2_prevencion_de_corto_circuito_4.png (tablero con testigos en una sección de uso de destornillador); no mover hasta cotejar fuente.
+- Módulo 7: 6/7 figuras inspeccionadas; el diagrama grande de la variante L200 no se pudo recuperar.
+- Módulo 2: 13/13 figuras según checkpoint previo.
+- Total acumulado: 71/79 figuras técnicas inspeccionadas; ocho pendientes por respuesta binaria vacía.
+
+### Correcciones puntuales
+- módulo 5: imagen de puntas de desarmador reubicada como figura independiente entre el texto de Desarmadores y el encabezado Probador de línea; alt descriptivo añadido.
+- módulo 3: figura Imagen C1 separada del párrafo; alt descriptivo añadido.
+- Respaldo por historial Git: blobs anteriores c3ab62424332dba2f2ef5c27b9b1c97ee44aa20e (módulo 5) y 6ac15680cdbde80e52c724e8462148353f04775a (módulo 3).
+
+### Validación posterior
+- JavaScript: 3/3 compilaciones correctas.
+- CSS: balance de llaves correcto.
+- Imágenes: 89 etiquetas; 87 aún sin alt; cero referencias de imagen rotas.
+- El navegador real no se pudo ejecutar debido a la ausencia de copia local del repositorio y fallo DNS al intentar clonar GitHub. No se generaron capturas ni se aprueba responsive.
