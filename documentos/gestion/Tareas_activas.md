@@ -124,3 +124,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - CSS responsive: dos columnas en escritorio; una columna en móvil; imagen sin recorte.
 - Respaldos previos exactos: index.html y assets/css/style.css en documentos/gestion/respaldo_MAN-UX-007/.
 - Pendiente: comprobar visualmente en navegador real los tamaños, contraste, alineación y adaptación a móvil; validar que la figura se lea correctamente en pantallas pequeñas.
+
+### MAN-SRC-001 — Recuperación y validación de fuentes maestras — 2026-11-30
+- **Estado:** recuperación parcial; búsqueda del DOCX pendiente.
+- **Hallazgo:** `Modulo 1.pdf` corresponde a material anterior y no es la fuente para portada. La imagen correcta de vehículos ya existía en `assets/images/intro_manual_borrador_i_2.png` y fue inspeccionada visualmente.
+- **Restaurado:** `Manual Borrador I.pdf` y `Manual Borrador II.pdf` desde sus blobs históricos exactos, ubicados en `documentos/fuentes/historico/` para conservar trazabilidad sin mezclarlos con la fuente maestra.
+- **Fuente actual:** `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` permanecen en el repositorio.
+- **DOCX:** no aparece en los commits encontrados ni en los árboles de los commits inspeccionados; no se puede concluir que fue borrado. Buscar por nombres alternativos y otras ramas/remotos si aparecen.
+- **Portada:** `index.html` apunta a `assets/images/intro_manual_borrador_i_2.png`; se eliminó la ilustración SVG equivocada y se adaptó CSS para el formato horizontal.
+- **Pendiente:** obtener/recuperar DOCX original si existe, cotejar PDF maestro y ejecutar prueba visual real en escritorio/móvil.
