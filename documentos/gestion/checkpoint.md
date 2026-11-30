@@ -419,3 +419,12 @@
 - Matriz extendida a Partes I–VI, además del bloque Parte VII previo. Incluye requisitos fuente y destinos web localizados, estado parcial/ausente/validación y acciones pendientes.
 - Se registra que la fuente presenta errores de numeración y referencias; no se normalizará por inferencia.
 - Próximo: cotejar cada fila con texto, figuras, tablas y formularios originales; validar especialmente señales/cortes y seguridad; revisar recursos visuales y completar el mapa antes de proponer reorganización.
+
+### MAN-CP-UX-012-005 — mejoras de accesibilidad del panel móvil
+- Se respaldaron navigation.js y style.css antes de editar.
+- navigation.js: aria-hidden, foco inicial, ciclo Tab/Shift+Tab, Escape con retorno de foco, aviso cuando falla la carga de módulos.
+- style.css: bloqueo de scroll de fondo en móvil mientras el panel está abierto.
+- Inspección estática de breakpoints y capas; prueba visual/táctil en navegador todavía no ejecutada.
+### MAN-CP-SRC2-012 — ampliación de revisión del módulo 3
+- Hallazgos: falta paso explícito de asegurar área; numeración 4→6; campo de dispositivo GPS aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
+- No se modificó el módulo 3; pendiente cotejo exacto con formularios y figuras fuente.
