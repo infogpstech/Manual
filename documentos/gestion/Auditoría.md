@@ -89,3 +89,12 @@
 - Se implementó un primer patrón editorial: figura individual flotante a izquierda/derecha en pantallas amplias; grupos consecutivos presentados juntos; imágenes centradas y apiladas en pantallas estrechas.
 - Se estableció altura máxima de 340 px en escritorio y 280 px en móvil, con `width:auto`, `height:auto`, `max-width:100%` y `object-fit:contain`; las figuras individuales limitan su ancho al 56% del área de lectura en escritorio.
 - **Limitación:** se hizo inspección visual directa de muestras de los módulos 2, 3, 4 y 7; la revisión exhaustiva de las 79 figuras debe completarse recorriendo el mockup en navegador. No se afirma validación visual completa.
+
+
+### Code Review y comparación MAN-UX-005 — 2026-11-30
+- **Blocking issues:** no se detectaron en la revisión estática. Las expresiones JS compilan y el CSS mantiene balance de llaves.
+- **Non-blocking:** no se ejecutó el mockup en un navegador real ni se verificó el comportamiento de carga en GitHub Pages; la auditoría visual completa sigue pendiente.
+- **Observaciones editoriales:** algunas figuras contienen rótulos dentro del propio archivo, como «IMAGEN 3», «IMAGEN B1» y «Imagen C1». No deben confundirse con captions HTML; requieren revisar el original y decidir si se reemplazan por una imagen limpia o se corrigen en la fuente, no ocultarlos con CSS.
+- **Comparación con respaldos:** el contenido original de `style.css` se conserva íntegro como prefijo y solo se añadieron reglas MAN-UX-005; los diez módulos son idénticos a sus respaldos salvo la incorporación del script `image-layout.js`.
+- **Validaciones:** 10/10 módulos cargan `image-layout.js`; 79/79 imágenes técnicas están dentro de `.img-container`; 80/80 nombres de imagen referenciados existen en `assets/images/`; JS del layout y mockup compilan; balance de llaves CSS = 0.
+- **Resultado:** revisión estática favorable; no equivale a aceptación visual final.
