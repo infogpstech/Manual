@@ -168,3 +168,10 @@ La revisión estática favorable no equivale a aceptación visual. La tarea perm
 - Comparación contra blobs previos: tras retirar los atributos alt de ambas versiones, el contenido restante de cada HTML es idéntico.
 - Resultado estático: 89 etiquetas img; 71 descriptivas, 10 vacías, 8 pendientes; JavaScript 3/3 compilado; CSS balanceado; cero rutas de imagen rotas.
 - No equivale a validación responsive; navegador real y capturas siguen pendientes.
+
+## Cotejo con fuentes auxiliares y respaldo — 2026-11-30
+- Se revisaron el PDF “Modulo 1.pdf” y dos presentaciones de recepción/preinstalación. La revisión confirmó correspondencias de imágenes y secuencia en los apartados de testigos, funciones eléctricas, baterías y voltaje.
+- La página de inspección exterior confirma el tema de las imágenes de carrocería, pero no la correspondencia binaria exacta de los dos archivos pendientes.
+- No se resolvió la ubicación de m2_prevencion_de_corto_circuito_4.png; sigue pendiente cotejarla con el manual maestro.
+- Se crearon siete respaldos exactos en respaldo_MAN-UX-006 y se compararon contra los blobs previos: 7/7 exactos.
+- El PDF maestro “Manual Borrador.pdf” y las fuentes de los módulos 4, 5 y 7 siguen pendientes de cotejo.
