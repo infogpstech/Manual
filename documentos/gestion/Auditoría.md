@@ -516,3 +516,35 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - Cotejo textual y estático realizado; validación técnica de las funciones GV300W/GV310LAU, técnicas de empalme/crimpado, adaptaciones de terminal y advertencia de soldadura pendiente.
 - Alt de cinco imágenes y contenido visual de estas imágenes pendientes de recuperar.
 - No se declara completo el módulo ni se considera aprobada la sección de calidad/entrega.
+### MAN-SRC-002 — módulo 5: herramientas y seguridad — revisión detallada — 2026-11-30
+**Alcance:** lectura del HTML completo de módulo 5: cuatro acordeones, advertencias, 27 imágenes, contenido de herramientas, EPP, prevención de accidentes, cortocircuitos, identificación de cables y desmontaje de plásticos.
+
+#### Corrección de seguridad aplicada con respaldo
+- El texto original combinaba una regla general de no desconectar batería con otra que recomendaba realizar la instalación sin desconectarla siempre que fuera posible. Ambas formulaciones podían interpretarse como autorización general para trabajar con circuitos energizados, sin distinguir el sistema intervenido.
+- Se sustituyeron por una instrucción condicionada al procedimiento del fabricante: no desconectar de forma automática, pero tampoco trabajar energizado si el procedimiento requiere aislamiento. Se advierte expresamente no realizar pruebas energizadas en SRS/airbag ni en líneas sensibles con herramientas no autorizadas.
+- Respaldo íntegro previo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_revision_seguridad.html. La modificación se limitó a los dos párrafos de seguridad eléctrica.
+
+#### Hallazgos de cobertura, secuencia y redacción
+1. Los encabezados visibles son 6, 8, 9 y 8.1; el 8.1 aparece después del 9 y repite el número 8. Debe cotejarse con el índice maestro para restablecer secuencia y jerarquía sin renumerar por inferencia.
+2. En herramientas se describen desarmadores, probador de línea, cutter, pelacables y remachadora, pero «Otras Herramientas» queda como encabezado sin desarrollo textual. El contenido visual incluye ratchet, llaves y palancas; verificar si la fuente lista más herramientas o materiales que no se describen.
+3. El apartado de probador de línea enumera mediciones de corriente, identificación de tierra y detección de fallas. Debe precisarse que una lámpara de pruebas no es apropiada para todos los circuitos electrónicos; usar multímetro o herramienta indicada por fabricante en módulos electrónicos, sensores y líneas de comunicación. No aplicar cargas de prueba a circuitos SRS/airbag.
+4. La instrucción sobre el uso de desarmadores como palanca en seguros plásticos puede provocar daños; diferenciar destornillador de herramienta de extracción de molduras y priorizar útiles plásticos adecuados.
+5. La sección de seguridad personal menciona guantes y gabardina/overol, pero no especifica cuándo se requiere protección ocular, calzado, iluminación, control de herramientas ni manejo de bordes cortantes. Comparar con el protocolo de seguridad corporativo y fuente.
+6. La prevención de cortocircuitos mezcla protección de herramientas, uso de probador, técnicas de destornillador, identificación de cables y desmontaje de molduras. Conviene dividirlo en subtítulos y listas semánticas para facilitar consulta, sin eliminar detalles.
+7. La imagen m2_prevencion_de_corto_circuito_4.png muestra testigos del tablero, pero está insertada entre ejemplos de técnica de destornillador/protección de superficies. La relación con el párrafo inmediato no es clara; confirmar ubicación o pie de imagen con la fuente original antes de moverla.
+8. La sección de coaxial/fibra óptica incluye conectores BNC/F y SC/LC/ST como ejemplos generales, pero no advierte que en vehículos los conectores y métodos de identificación pueden ser específicos. No identificar cables solo por color, grosor o tacto; confirmar con documentación del vehículo.
+9. El texto de fibra óptica indica que suele ser de colores vivos y que puede sentirse delicada/flexible. No usar manipulación táctil como método de identificación; inspeccionar marcas y documentación sin doblar, desconectar ni probar con herramientas eléctricas.
+10. En el desmontaje de plásticos se sugiere aplicar lubricante en aerosol a clips rígidos. No se especifica compatibilidad con plásticos, acabados ni componentes eléctricos; retirar esa recomendación o acotarla a producto autorizado y procedimiento validado.
+11. El texto dice que conectores de luces/controles deben desconectarse con vehículo apagado, pero no detalla precauciones para SRS, tiempos de espera, procedimientos de fabricante ni reconexión. Mantener advertencia explícita de no manipular conectores de airbag sin procedimiento autorizado.
+12. El panel de prevención termina con instrucción de reportar daños al superior, pero no presenta un flujo de registro, evidencia fotográfica o detención del trabajo. Comparar con protocolo de recepción/orden de trabajo.
+
+#### Imágenes y accesibilidad
+- Se encontraron 27 imágenes; todas las etiquetas img del módulo incluyen atributo alt (incluidas imágenes decorativas con alt vacío).
+- La imagen de testigos del tablero está fuera de contexto inmediato, según inspección visual y ubicación del HTML; requiere verificación contra el material fuente.
+- La estructura de las imágenes está repartida entre bloques textuales y contenedores independientes; comprobar en móvil que el orden visual coincide con la secuencia explicativa y que no se separa una imagen del párrafo que describe.
+
+#### Estado del módulo 5
+- Corrección de los dos textos de batería aplicada y respaldada.
+- Revisión estática de contenido, estructura y referencias de imagen realizada.
+- Queda pendiente validar las advertencias de medición en circuitos electrónicos, coaxiales/fibra, SRS, lubricante en clips y herramientas de prueba con documentación del fabricante y seguridad de taller.
+- No se declara completa la auditoría técnica del módulo.
