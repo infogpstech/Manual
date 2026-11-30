@@ -370,3 +370,43 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 3. Terminar módulos 4 y 5, resolviendo discrepancias con fuente técnica verificable.
 4. Continuar módulos 6–10 con matriz de capítulo/subcapítulo.
 5. Repetir la revisión transversal de imágenes y tablas y documentar el estado completo de cobertura.
+
+## MAN-UX-012 — Auditoría visual y funcional integral en dispositivos móviles — 2026-11-30
+**Estado:** registrada; auditoría estática inicial en curso. La prueba visual con navegador/dispositivo real sigue pendiente.
+
+### Alcance obligatorio
+- Portada: título en dos líneas, marca, imagen, botón «Contenido» e icono de tres líneas.
+- Botones de navegación en los diez módulos: área táctil, legibilidad, foco, estados, consistencia y ausencia de desbordamiento.
+- Panel lateral: apertura/cierre con botón, cierre por selección, toque fuera y Escape; desplazamiento interno; capas y fondo; dimensiones en pantallas estrechas.
+- Índice: carga de los diez módulos, agrupación de temas, enlaces internos/externos, estado activo, hash, carga directa y botón atrás/adelante.
+- Acordeones: apertura desde el índice, teclado, estado ARIA y coexistencia con el panel lateral.
+- Lectura: tablas, imágenes, formularios, listas, bloques de advertencia y pie de página; comprobar zoom, scroll horizontal y ausencia de elementos cortados.
+- Pruebas en anchos de referencia 320, 360, 390, 430, 768, 850, 1024 y 1440 px; orientación vertical/horizontal y zoom del navegador.
+- Revisar consola, errores de red, recursos faltantes y rendimiento de la generación del índice.
+
+### Hallazgo estático confirmado
+- assets/js/navigation.js: closeMenu() reemplazaba el contenido completo del botón de portada por «Tabla de contenido». Esto eliminaba el SVG de tres líneas y el texto «Contenido» tras cerrar el panel con Escape, clic exterior o selección de enlace. La apertura también alternaba el contenido completo del botón.
+- Se aplicó una corrección controlada para conservar el SVG y la etiqueta visible «Contenido» en portada y actualizar el nombre accesible mediante aria-label. En páginas de módulos se conserva el texto de estado «☰ Contenido» / «✕ Cerrar contenido».
+- La corrección requiere prueba de navegador en portada y módulos antes de considerarse aceptada.
+
+### Riesgos y puntos que requieren prueba real
+- La carga de los otros nueve HTML se ejecuta en paralelo y los errores se silencian; un fallo de red puede producir un índice incompleto sin aviso visible.
+- El panel móvil usa position: fixed, overflow: auto y una capa ::after; se debe probar que el scroll queda dentro del panel, que el fondo no recibe interacción y que el panel no queda tapado por el botón sticky.
+- El listener de cierre por clic exterior debe probarse con enlaces, controles, scroll y taps dentro del panel para descartar cierres involuntarios.
+- Debe probarse que el foco de teclado no quede detrás del panel y que Escape restaure el estado accesible; la implementación actual no gestiona explícitamente el foco ni el bloqueo de scroll del documento.
+- Debe comprobarse el rendimiento de diez peticiones simultáneas en conexiones móviles lentas y el comportamiento cuando una o más páginas no responden.
+
+### Criterios de aceptación
+- Botón de portada siempre muestra solo «Contenido» junto al icono de tres líneas, antes, durante y después de abrir/cerrar.
+- Panel abre/cierra de forma consistente por todos los medios previstos y no se cierra al interactuar dentro.
+- Los diez módulos y todos los temas aparecen; no hay enlaces rotos, hashes sin destino ni acordeones que queden cerrados al navegar.
+- Panel desplazable, contenido principal legible, sin solapamientos ni scroll horizontal involuntario.
+- Estados ARIA, teclado y foco coherentes.
+- Capturas y resultados de cada ancho de prueba documentados; errores corregidos y regresión verificada.
+
+### Plan de ejecución
+1. Inspección de HTML/CSS/JS de portada y diez módulos.
+2. Corregir defectos funcionales reproducibles con respaldo y cambio mínimo.
+3. Ejecutar pruebas visuales y funcionales en navegador en anchos indicados.
+4. Revisar consola/red y rendimiento; repetir pruebas tras cada corrección.
+5. Documentar capturas, resultados PASS/FAIL y defectos abiertos; no cerrar MAN-UX-012 hasta completar evidencia real.
