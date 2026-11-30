@@ -14,7 +14,7 @@ main{max-width:1440px;margin:24px auto;padding:0 18px}.module{background:#fff;bo
 .module-meta{font-size:.86rem;color:#697078;margin:0 0 14px}
 .sample{border:1px solid #e0e3e5;border-radius:8px;padding:14px;margin:14px 0;min-height:210px;display:flow-root;background:#fff}
 .sample h3{font-size:1rem;margin:0 0 8px;color:#394149}.sample p{margin:0 0 8px;max-width:100%}
-.sample figure{float:left;width:auto;max-width:48%;margin:0 18px 12px 0;padding:8px;background:#f6f7f8;border:1px solid #e0e3e5;border-radius:6px}
+.sample figure{float:left;width:auto;max-width:56%;margin:0 18px 12px 0;padding:8px;background:#f6f7f8;border:1px solid #e0e3e5;border-radius:6px}
 .sample figure img{display:block;width:auto;height:auto;max-width:100%;max-height:340px;object-fit:contain;margin:auto}
 .sample figure figcaption{font-size:.75rem;color:#697078;margin-top:6px;overflow-wrap:anywhere}
 .sample .context{color:#4c5359}.pill{display:inline-block;border-radius:20px;background:#eceff1;padding:2px 8px;font-size:.75rem;margin-right:5px}
@@ -48,7 +48,13 @@ main{max-width:1440px;margin:24px auto;padding:0 18px}.module{background:#fff;bo
    images.forEach((source,index)=>{
     total++;
     const sample=document.createElement("article");sample.className="sample";
-    const heading=document.createElement("h3");heading.textContent="Figura "+(index+1);
+    const heading=document.createElement("h3");
+    const parent=source.closest(".img-container");
+    const panel=parent?.closest(".panel");
+    const sectionTitle=panel?.previousElementSibling?.innerText?.trim().replace(/\\s+/g," ");
+    const previous=parent?.previousElementSibling,next=parent?.nextElementSibling;
+    const getText=el=>el?.innerText?.trim().replace(/\\s+/g," ").slice(0,650)||"";
+    heading.textContent=(sectionTitle||"Módulo "+n)+" · Figura "+(index+1);
     const figure=document.createElement("figure"),img=document.createElement("img");
     const src=source.getAttribute("src");img.src=new URL(src,url).href;img.alt=source.getAttribute("alt")||"Imagen técnica del módulo "+n;
     const caption=document.createElement("figcaption");caption.textContent=src.split("/").pop();
