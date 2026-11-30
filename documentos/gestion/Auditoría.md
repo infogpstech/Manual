@@ -212,4 +212,4 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Accesibilidad:** alt descriptivo y dimensiones responsivas; evitar recortes de contenido del formulario.
 - **Riesgo observado:** la ilustración original tiene formato vertical y resolución moderada; el texto fino no debe tratarse como contenido de lectura en portada ni ampliarse artificialmente.
 - **Respaldos previos:** index.html = e8ab5a28ea1ea8e9881cad1c1ab07356d3afcc84; assets/css/style.css = 803ee6ebf172dc2b0dc14ae15be9f5571fde0a08. Copias exactas guardadas en documentos/gestion/respaldo_MAN-UX-007/.
-- **Alcance de implementación:** añadir el recurso de portada extraído de la primera ilustración, modificar solo el encabezado de index.html y agregar reglas CSS limitadas a la portada.
+- **Alcance de implementación:** añadir una recreación SVG vectorial basada en la composición de la primera ilustración, modificar solo el encabezado de index.html y agregar reglas CSS limitadas a la portada.
