@@ -61,3 +61,5 @@
 
 | 2026-11-30 | modulos/modulo4.html y modulos/modulo7.html | MAN-UX-005 / Fase 3 | Trasladado el diagrama m2_empalmes_1.png, correspondiente al relé de motocicleta, desde Wester Short (módulo 4) al apartado de relé para motocicletas (módulo 7). |
 | 2026-11-30 | modulos/modulo5.html | MAN-UX-005 / Fase 3 | Reubicada m1_herramientas_necesarias_2.png, lámina de tipos de puntas de desarmador, al apartado Desarmadores. |
+
+| 2026-11-30 | modulos/modulo4.html y modulos/modulo7.html | MAN-UX-005 / Fase 3 | Trasladada también m2_empalmes_2.png (interruptor corta corriente de motocicleta) al módulo 7, agrupada con el diagrama del relé para motocicletas. |
