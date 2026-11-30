@@ -110,3 +110,5 @@
 **Límite de esta fase:** se identificó una ubicación incorrecta mediante inspección directa de la imagen y su contexto HTML. No se declara cotejo documental final con el PDF porque el archivo fuente no pudo leerse desde el conector.
 
 | 2026-11-30 | 2 — Sistemas GPS | m2_boton_de_panico_3.png | La fotografía muestra el empalme/aislamiento de los conductores del botón. Estaba agrupada con imágenes de ubicaciones físicas sugeridas (debajo del volante), lejos de la explicación de conexión eléctrica. | Movida junto al párrafo que explica el empalme de la terminal de pánico y la conexión a negativo. | Corregido en e3fc4f0 |
+
+| 2026-11-30 | 3 — Preparación y recepción | m1_inspeccion_de_vehiculo_7.png | El diagrama representa LOCK/ACC/IGN/START y está citado como Imagen C1 en el procedimiento de encendido, pero aparecía después del inicio de identificación del voltaje y de la explicación de baterías en serie. | Movido al cierre del procedimiento de encendido, inmediatamente antes del encabezado de identificación del voltaje. | Corregido en 25a2b3c |
