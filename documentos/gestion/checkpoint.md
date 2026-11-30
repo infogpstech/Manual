@@ -382,3 +382,9 @@
 - Hallazgo: overlay de portada z-index 55 cubría el botón de contenido z-index 50 al abrir el panel, impidiendo cerrar desde el propio botón.
 - Corrección: assets/css/style.css añade z-index 65 al botón mientras .portal-layout está en estado nav-open; el panel permanece en 60 y el overlay en 55.
 - Pendiente: comprobar con taps reales y capturas que botón, panel y overlay se ordenan correctamente en móvil/escritorio.
+### MAN-CP-SRC2-007 — módulo 4 revisado y pinout corregido — 2026-11-30
+- Revisión estática detallada de modulos/modulo4.html: cuatro secciones, advertencia de soldadura, 16 imágenes y enlaces internos.
+- Corrección aplicada: pin de pánico GV300 de 12 a 13 (naranja), sustentada en tabla 3/figura del conector de Parte I y coincidencia con módulo 2. Respaldo íntegro previo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo4_antes_correccion_pinout.html.
+- Hallazgos: numeración visible 10/12/13/20; dudas de aplicabilidad de pinout GV300W/GV310LAU; diferencia Wester Short/Western Union; técnica no validada de expandir terminal con probador de línea; regla de calibres no sustentada; adaptación de terminal de batería; afirmaciones absolutas sobre soldadura; sección de calidad/entrega incompleta respecto a su título.
+- Cinco imágenes de contenido sin alt no se describen porque el conector no devolvió bytes visuales; quedan pendientes.
+- Próximo: módulo 5 cotejo técnico/seguridad y módulo 6; continuar revisión por apartados y registrar hallazgos antes de cambios.
