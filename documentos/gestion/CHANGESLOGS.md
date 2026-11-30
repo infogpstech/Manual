@@ -142,3 +142,7 @@
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-002 | Registrada necesidad de matriz maestra requisito por requisito y desarrollo de secciones faltantes VIII, IX y X. |
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-003 | Creada matriz requisito por requisito de Parte VII: instalación, pruebas posteriores, desinstalación, reactivación y revisiones por falla; clasificadas brechas web y acciones pendientes. |
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-003 | Ampliada la matriz con apartados de Partes I–VI: fundamentos, modelos, formularios, recepción, preinstalación, desmontaje, arnés, relés, señales, cortes y periféricos. |
+
+| 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Mejorada accesibilidad/operación del panel lateral móvil: foco inicial y cíclico, Escape con retorno de foco, aria-hidden y aviso ante fallos de carga del índice. Respaldo previo creado. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-012 | Añadido bloqueo del desplazamiento de fondo cuando el panel lateral móvil está abierto y estilo de aviso de carga parcial. Respaldo previo creado. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 / MAN-SRC-002 | Registrada auditoría estática móvil del panel y ampliación de hallazgos del módulo 3. |
