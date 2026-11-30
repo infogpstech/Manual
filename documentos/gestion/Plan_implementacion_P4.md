@@ -110,3 +110,26 @@ documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero e
 - La fase 3 continúa: faltan cotejar visualmente el resto de figuras, confirmar secuencias y verificar contra el documento fuente.
 
 - Hallazgo adicional módulo 4: m2_empalmes_2.png muestra el interruptor corta corriente de motocicleta y también estaba ubicado junto a la secuencia Wester Short. Se trasladó al módulo 7, junto al diagrama de relé para motocicletas. La imagen 3 de la misma serie no pudo visualizarse desde el conector y queda pendiente de identificación; no se reubicó por suposición.
+
+## Auditoría complementaria — revisión estática y visual de fase 3 — 2026-11-30
+
+### Resultados adicionales
+- Inventario actualizado tras los traslados entre módulos: módulo 4 = 15 figuras técnicas + 1 warning; módulo 7 = 7 figuras técnicas. Total general = 79 figuras técnicas + 10 warnings.
+- Se confirmó que las 89 etiquetas img de los módulos carecen de atributo alt. Las 79 figuras técnicas requieren descripciones alternativas específicas; los 10 iconos warning deben clasificarse como decorativos o informativos según su función y marcarse correctamente.
+- Se detectó marcado inválido en módulo 5: la imagen de puntas de desarmador se insertó dentro de un h4 abierto para “Probador de línea”. Debe quedar como figura hermana del encabezado y asociada al apartado “Desarmadores”.
+- Se detectó un bloque de imagen dentro de un párrafo en módulo 3 (Imagen C1); normalizar la estructura para no depender del autocierre del parser HTML.
+- Se inspeccionaron visualmente 22 activos gráficos accesibles. Tres archivos grandes no pudieron recuperarse íntegros desde el conector: m2_empalmes_3.png, m2_empalmes_6.png y m2_configuracion_del_relee_4.png.
+- Los 80 nombres de imagen únicos referenciados por los módulos existen en el árbol; no se detectaron rutas locales de imagen rotas.
+- Los tres scripts JavaScript compilan en V8 y el CSS tiene balance de llaves correcto.
+
+### Tareas pendientes de esta fase
+1. Obtener una copia local íntegra del repositorio o los tres archivos binarios pendientes.
+2. Terminar la inspección individual de las 79 figuras y su contexto; no inferir contenido por el nombre del archivo.
+3. Cotejar las figuras con Manual Borrador.pdf cuando la fuente sea legible.
+4. Corregir el marcado de módulo 5 y módulo 3 después de conservar el contenido exacto previo como respaldo.
+5. Añadir textos alternativos descriptivos a las figuras técnicas y alt vacío a iconos puramente decorativos; confirmar cada descripción contra la imagen.
+6. Ejecutar navegador real en escritorio y móvil, obtener capturas por módulo y revisar desbordamientos, legibilidad y secuencias.
+7. Actualizar inventario, repetir Code Review y comparar contra respaldos antes de cerrar MAN-UX-005.
+
+### Restricción de aceptación
+La revisión estática favorable no equivale a aceptación visual. La tarea permanece en curso hasta completar la inspección de las 79 figuras, la verificación responsive en navegador y el cotejo de fuente disponible.
