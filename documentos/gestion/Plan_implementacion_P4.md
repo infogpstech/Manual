@@ -152,3 +152,10 @@ La revisión estática favorable no equivale a aceptación visual. La tarea perm
 - CSS: balance de llaves correcto.
 - Imágenes: 89 etiquetas; 87 aún sin alt; cero referencias de imagen rotas.
 - El navegador real no se pudo ejecutar debido a la ausencia de copia local del repositorio y fallo DNS al intentar clonar GitHub. No se generaron capturas ni se aprueba responsive.
+
+## Fase complementaria — texto alternativo de imágenes
+1. Añadir descripciones específicas a las 71 figuras verificadas visualmente, describiendo el contenido observable sin inferir datos no visibles.
+2. Marcar los 10 iconos warning como decorativos con alt vacío, dado que el texto adyacente comunica el mensaje.
+3. Mantener pendientes las ocho figuras que no pudieron recuperarse; no inventar descripciones a partir del nombre del archivo.
+4. Confirmar que cada cambio se limite a atributos alt y que las rutas y el orden no varíen.
+5. Repetir inventario de 89 etiquetas, conteo de alt, rutas y Code Review.
