@@ -216,3 +216,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Módulos 6 y 8–10:** brecha potencial de cobertura respecto a la Parte VII; requiere mapa granular de capítulos y no debe cerrarse como omisión hasta terminar la comparación.
 - **Módulo 7:** registrada contradicción interna en asignación descriptiva de pines 85/86 del relé; requiere validación documental y de fabricante.
 - **Siguiente:** terminar el cotejo granular en orden, sin saltar secciones ni elementos visuales.
+
+## MAN-UX-012 — Auditoría visual y funcional integral en dispositivos móviles
+- **Fase:** Auditoría responsive, navegación y accesibilidad.
+- **Estado:** Registrada; inspección estática iniciada; prueba real pendiente.
+- **Alcance:** portada y diez módulos; botones, panel lateral, índice, enlaces, acordeones, estados ARIA, teclado, foco, scroll, tablas, imágenes y contenido.
+- **Matriz visual:** 320, 360, 390, 430, 768, 850, 1024 y 1440 px; orientación vertical/horizontal y zoom.
+- **Hallazgo inicial:** el cierre del panel de portada sustituía el contenido del botón, eliminando el icono y la etiqueta «Contenido». Corrección inicial aplicada en assets/js/navigation.js; aceptación pendiente de navegador.
+- **Plan:** Plan_implementacion_UX012.md.
+- **Criterios:** menú completo, controles accesibles, panel desplazable, enlaces y hashes funcionales, sin recortes/solapamientos, capturas y resultados reproducibles.
+- **Pendientes:** ejecutar pruebas reales en móvil/escritorio, revisar consola y red, verificar carga de los diez módulos y documentar evidencia por ancho.
