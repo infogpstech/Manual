@@ -159,3 +159,24 @@ El conector devuelve contenido vacío al solicitar los archivos grandes m2_empal
 - IDs duplicados detectados en los diez módulos: 0.
 - Enlaces locales analizados en los diez módulos: 139; referencias a archivos inexistentes: 0.
 - No se ejecutó navegador local ni se generaron capturas: el entorno dispone de Chromium, pero no pudo obtener el repositorio por falta de resolución DNS de GitHub y no hay una copia de trabajo local montada. No se declara prueba responsive ni aceptación visual en navegador.
+
+### Resultados de inspección visual ampliada — módulos 3, 4, 5 y 7 — 2026-11-30
+
+- **Módulo 3:** 17 de 19 figuras pudieron inspeccionarse. Las imágenes de materiales consumibles, terminales, adhesivo, formularios de orden, batería en serie/paralelo, relés, testigos, funciones de cabina, interior, herramientas y comunicación con el cliente guardan correspondencia temática con el texto inmediato. Las imágenes m1_inspeccion_de_vehiculo_21.png y m1_inspeccion_de_vehiculo_22.png no devolvieron contenido desde el conector y quedan pendientes.
+- **Módulo 4:** 10 de 15 figuras pudieron inspeccionarse. Las imágenes accesibles de empalmes, torsión, encintado, arnés, botón de pánico y terminales remachables tienen relación con los procedimientos cercanos. Quedan sin inspección m2_empalmes_3.png, m2_empalmes_6.png, m2_uso_de_terminales_remachables_2.png, m2_uso_de_terminales_remachables_4.png y m2_uso_de_terminales_remachables_7.png.
+- **Módulo 5:** se inspeccionaron visualmente las 25 figuras técnicas. Herramientas, puntas de desarmador, guantes, protección, prevención de cortocircuito, técnicas de desmontaje y paneles/conectores guardan correspondencia general con los apartados. Hallazgo pendiente: m2_prevencion_de_corto_circuito_4.png muestra un tablero de instrumentos con testigos resaltados, pero aparece entre las instrucciones de uso de destornillador y protección de superficies. Su ubicación no coincide claramente con el texto; verificar contra fuente antes de moverla, con posible correspondencia con el apartado de testigos del módulo 3.
+- **Módulo 7:** 6 de 7 figuras pudieron inspeccionarse. Las imágenes accesibles de relé, terminales 30/85/86/87/87a, configuración de corte y mando corta corriente de motocicleta corresponden al apartado de relés. m2_configuracion_del_relee_4.png sigue pendiente por respuesta vacía del conector.
+- **Módulo 2:** se conserva el registro previo de 13 figuras técnicas inspeccionadas y dos ubicaciones corregidas (GV300 y empalme del botón de pánico).
+- **Total:** 71 de 79 figuras técnicas han podido inspeccionarse visualmente; 8 siguen pendientes por imposibilidad de recuperar el contenido binario. Los 10 iconos warning se contabilizan aparte y no se incluyen en las 79 figuras técnicas.
+
+### Legibilidad y composición — observaciones que requieren prueba de navegador
+- m1_inspeccion_de_vehiculo_5.png contiene un formulario con múltiples campos y texto pequeño; el límite CSS de altura puede reducirlo demasiado para lectura móvil. Se requiere comprobar zoom/ampliación o una presentación que permita leer el formulario.
+- m1_inspeccion_de_vehiculo_12.png es una infografía de controles de cabina con numerosas etiquetas y líneas de llamada cercanas a los bordes; verificar que no se recorte ni pierda legibilidad en móvil.
+- Diagramas de relés y terminales requieren ancho suficiente para distinguir numeración y rótulos. No se declara su legibilidad responsive sin una prueba real de navegador.
+
+### Correcciones puntuales aplicadas después de registrar hallazgos
+- modulos/modulo5.html: se movió m1_herramientas_necesarias_2.png fuera del encabezado h4 y se dejó como figura del apartado “Desarmadores”, antes del encabezado “Probador de línea”. Se añadió un alt descriptivo basado en el contenido visual.
+- modulos/modulo3.html: se cerró el párrafo antes de la figura de Imagen C1 y se abrió otro después; se añadió un alt que describe LOCK, accesorios, ignición y START.
+- Respaldo de reversión: se conservaron los blobs previos en el historial Git de la rama: módulo 5 = c3ab62424332dba2f2ef5c27b9b1c97ee44aa20e; módulo 3 = 6ac15680cdbde80e52c724e8462148353f04775a. Los commits de corrección son 7e03c30737292726be0c79dd1a04943c4cdf0f80 y fe5319bb03189f4599f6bf68bd34625343631c20.
+- Verificación posterior: JS 3/3 compila; CSS balanceado; 89 etiquetas img; 2 imágenes ya tienen alt descriptivo y 87 siguen sin alt; 0 referencias locales de imagen rotas. Los cambios de HTML se limitaron a los bloques auditados.
+- No se ha ejecutado navegador real ni se han generado capturas responsive; la aceptación visual final permanece pendiente.
