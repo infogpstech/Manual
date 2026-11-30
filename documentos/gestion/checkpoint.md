@@ -338,3 +338,16 @@
 - **Pendientes:** continuar cotejo granular fuente↔HTML de los diez módulos; revisar texto, tablas, imágenes y secuencias por separado; construir matriz por capítulo/subcapítulo con evidencia; terminar ocho figuras sin inspección de MAN-UX-005; validar responsive y centrado en navegador.
 - **Siguiente:** iniciar cotejo exhaustivo del módulo 1 con Parte I y PDF, registrar cada correspondencia, discrepancia, omisión potencial y elemento visual; continuar secuencialmente sin saltar módulos ni capítulos.
 - **Estado de rama protegida:** no se modificó `main`.
+
+
+## MAN-CP-SRC2-004 — Cotejo inicial de módulos y discrepancias de alta prioridad
+- **Fecha:** 2026-11-30; sesión MAN-20261130-S06.
+- **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-SRC-002; MAN-UX-005 continúa pendiente; MAN-UX-011 registrada.
+- **Avance:** se comparó texto de Parte I/PDF con módulo 1 y se registraron diferencias. Se revisó estructura y fragmentos de módulos 2–10; se identificaron brechas potenciales y discrepancias técnicas que requieren verificación.
+- **Hallazgos prioritarios:** módulo 4 asigna el botón de pánico al pin 12, mientras la tabla fuente lo identifica en el pin 13; módulo 7 presenta descripciones contradictorias de pines 85/86; módulos 6 y 8–10 tienen cobertura muy reducida frente a temas extensos de Parte VII, pendiente de correspondencia granular.
+- **Archivos de control:** Auditoría.md, Tareas_activas.md, CHANGESLOGS.md, checkpoint.md.
+- **Pruebas:** extracción del artefacto verificada; lectura textual y estructura HTML inspeccionadas; no se ejecutó navegador ni se modificó contenido técnico.
+- **Pendientes:** completar módulo 2 figura por figura; módulos 3–5 párrafo por párrafo; cotejar módulos 6–10 con Parte VII; revisar tablas y figuras de fuentes; pruebas visuales y responsive.
+- **Siguiente:** continuar el cotejo completo de módulo 2, incluyendo pinout y figuras, y registrar la evidencia antes de pasar al módulo 3.
+- **Rama protegida:** sin modificaciones.
