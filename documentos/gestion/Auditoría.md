@@ -115,3 +115,5 @@
 
 | 2026-11-30 | 4 — Arnés y empalmes / 7 — Señales y relés | m2_empalmes_1.png | El diagrama muestra una configuración de relé para motocicleta (30, 85, 86, 87 y 87a), pero estaba dentro del apartado Wester Short, que explica un empalme de conductores. | Retirado del módulo 4 y ubicado en el módulo 7, bajo “Relay para algunos modelos de motocicletas”, entre la descripción del caso y la explicación del funcionamiento del diagrama. | Corregido en b1bffec / 296d047 / 170502e |
 | 2026-11-30 | 5 — Seguridad y herramientas | m1_herramientas_necesarias_2.png | La imagen muestra tipos de puntas de desarmador; aparecía después de la explicación del probador de línea y antes de la navaja/cutter. | Movida al apartado “Desarmadores”, inmediatamente antes de “Probador de línea”. | Corregido en 277de71 |
+
+| 2026-11-30 | 4 — Arnés y empalmes / 7 — Señales y relés | m2_empalmes_2.png | La imagen muestra el interruptor corta corriente de una motocicleta y estaba agrupada con el texto e imágenes del empalme Wester Short. | Trasladada al módulo 7, junto al diagrama de relé de motocicleta y su explicación. | Corregido en bad29b6 / b9d51be |
