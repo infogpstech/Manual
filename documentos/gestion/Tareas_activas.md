@@ -133,3 +133,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **DOCX:** no aparece en los commits encontrados ni en los árboles de los commits inspeccionados; no se puede concluir que fue borrado. Buscar por nombres alternativos y otras ramas/remotos si aparecen.
 - **Portada:** `index.html` apunta a `assets/images/intro_manual_borrador_i_2.png`; se eliminó la ilustración SVG equivocada y se adaptó CSS para el formato horizontal.
 - **Pendiente:** obtener/recuperar DOCX original si existe, cotejar PDF maestro y ejecutar prueba visual real en escritorio/móvil.
+
+## MAN-UX-009 — Portada con tabla de contenido desplegable — 2026-11-30
+- **Estado:** implementación aplicada; validación en navegador pendiente.
+- **Requisito:** eliminar los botones/tarjetas de acceso a módulos de la portada. Mantener un único control «Tabla de contenido» que abra un panel lateral con la introducción y el índice temático.
+- **Implementación:** index.html conserva título, marca e imagen original de cinco vehículos; elimina la cuadrícula de tarjetas y añade el control desplegable y panel lateral. El panel presenta una introducción breve con enlace al módulo introductorio y el índice de los diez módulos con sus temas.
+- **Navegación:** assets/js/navigation.js genera el índice tanto desde la portada como desde páginas de módulos, usando rutas relativas según el contexto. Se conserva el comportamiento de cierre, Escape, selección y navegación por hash.
+- **Estilos:** assets/css/style.css añade el panel flotante, fondo de cierre y adaptación móvil para la portada.
+- **Respaldos previos:** documentos/gestion/respaldo_MAN-UX-009/index.html.bak, style.css.bak y navigation.js.bak.
+- **Pendiente:** probar en navegador que las diez páginas cargan, que el panel se abre/cierra y que los enlaces profundos navegan correctamente en escritorio y móvil.
