@@ -322,3 +322,19 @@
 - **Pruebas:** 8/8 comprobaciones estáticas. Sin prueba real de navegador.
 - **Pendientes:** validar visualmente y funcionalmente portada/panel en navegador real, móvil y escritorio.
 - **main:** no se modificó.
+
+
+## MAN-CP-UX-011-001 — Registro de auditoría y nueva tarea de portada
+- **Fecha:** 2026-11-30.
+- **Sesión:** MAN-20261130-S06.
+- **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tareas:** MAN-SRC-002 (auditoría documental en curso), MAN-UX-005 (auditoría de imágenes pendiente) y MAN-UX-011 (centrado del título).
+- **Recuperación de fuentes:** verificado GitHub Actions run 46527226555, job 142231345988 y artifact 15430556642 (`fuentes-extraidas`, 132,427,924 bytes; 271 archivos; no expirado al momento de la consulta). El artefacto contiene texto extraído del PDF de 115 páginas y siete DOCX I–VII, además de imágenes de páginas/medios.
+- **Hallazgos documentales:** se confirma estructura extensa de la fuente para recepción, preinstalación, arnés, conexiones, relés, periféricos, pruebas, cierre, desinstalación, reactivación y diagnóstico. La comparación estructural muestra que los módulos 6, 8, 9 y 10 del sitio son considerablemente breves respecto a los temas amplios de las fuentes; se registra como brecha potencial que requiere cotejo de cada apartado, no como omisión definitivamente demostrada.
+- **Seguridad editorial:** los apartados sobre bloqueo/inmovilización y circuitos críticos requieren validación de compatibilidad, autorización, salvaguardas y restauración antes de cualquier reescritura o publicación.
+- **MAN-UX-011:** registrada tarea y plan para verificar título «Manual de capacitación / Técnica» centrado en escritorio, tablet y móvil. La inspección estática confirma reglas de centrado, pero no sustituye la prueba visual.
+- **Archivos de control:** `Tareas_activas.md`, `Auditoría.md`, `Plan_implementacion_UX011.md`, `CHANGESLOGS.md`, `checkpoint.md`.
+- **Pruebas:** inspección estática de `index.html` y CSS; verificación de estado del run, job y artefacto; extracción local del ZIP para confirmar presencia de ocho archivos de texto (PDF + DOCX I–VII). No se ejecutó navegador real ni cotejo editorial línea por línea de todos los módulos.
+- **Pendientes:** continuar cotejo granular fuente↔HTML de los diez módulos; revisar texto, tablas, imágenes y secuencias por separado; construir matriz por capítulo/subcapítulo con evidencia; terminar ocho figuras sin inspección de MAN-UX-005; validar responsive y centrado en navegador.
+- **Siguiente:** iniciar cotejo exhaustivo del módulo 1 con Parte I y PDF, registrar cada correspondencia, discrepancia, omisión potencial y elemento visual; continuar secuencialmente sin saltar módulos ni capítulos.
+- **Estado de rama protegida:** no se modificó `main`.
