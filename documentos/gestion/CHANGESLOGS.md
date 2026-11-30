@@ -68,3 +68,9 @@
 | 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Añadidos hallazgos de accesibilidad y estructura, resultados de pruebas estáticas y tareas pendientes de inspección visual y responsive. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-UX-005 | Actualizado estado con inventario por módulo, hallazgos confirmados, pruebas ejecutadas y limitaciones. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-P4-007 | Registrado checkpoint de auditoría complementaria sobre commit 44a25ff66fa9e666982ba53ab48d34dfd54a10b8. |
+
+| 2026-11-30 | modulos/modulo5.html | MAN-UX-005 | Reubicada la figura de puntas de desarmador fuera del encabezado h4 de Probador de línea y añadido texto alternativo descriptivo. |
+| 2026-11-30 | modulos/modulo3.html | MAN-UX-005 | Separada la figura Imagen C1 del párrafo que la contenía y añadido texto alternativo descriptivo. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-005 | Actualizada inspección acumulada a 71/79 figuras; registrados ocho archivos no recuperables y una posible imagen de tablero fuera de contexto. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Registrados resultados de inspección ampliada, correcciones puntuales y pruebas posteriores. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md, checkpoint.md | MAN-UX-005 | Actualizado estado y creado MAN-CP-P4-008 con commits de corrección, respaldo Git y pendientes de aceptación. |
