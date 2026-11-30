@@ -239,3 +239,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Módulo 6:** revisión completa del HTML; tres subsecciones, sin imágenes/tablas. Hallazgos: instrucciones de fuerza demasiado generales y ausencia de precauciones específicas SRS/airbag/alta tensión; probable brecha de cobertura frente a desmontaje/restauración de Parte VII. No se modificó.
 - **Módulo 7:** revisión completa del HTML. Contradicción 85/86 confirmada; método de cortar cable para identificar ignición considerado inseguro; procedimiento de simulación de pestillo, recomendaciones de inmovilización y configuraciones L200/motocicleta requieren validación OEM. No se modificó por ser contenido de seguridad crítica.
 - **Pendiente:** cotejar capítulos fuente completos, obtener diagramas/fichas de modelo y relé y validación técnica autorizada antes de corregir el módulo 7.
+### MAN-SRC-002 — avance de módulos 8–10 (2026-11-30)
+- **Módulo 8:** HTML completo revisado. Solo hay una tabla de dos fallas («Sin GPS» y «No reporta»); diagnóstico insuficiente y sin flujo de comprobación. Brecha de cobertura alta; no se modificó.
+- **Módulo 9:** HTML completo revisado. Solo advertencia HV y una mención de parabrisas térmico; falta desarrollo seguro y casos documentados. No se modificó.
+- **Módulo 10:** HTML completo revisado. Tres notas genéricas VAG/Toyota-BMW sin modelo/año/fuente OEM; afirmaciones temporales y eléctricas requieren validación por modelo. No se modificó.
+- **Estado global:** módulos 6–10 revisados estáticamente; la matriz de cobertura con Partes II–VII y anexos continúa pendiente. No declarar auditoría completa.
