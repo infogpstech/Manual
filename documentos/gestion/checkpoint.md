@@ -99,3 +99,13 @@
 - Alcance: inspección de HTML e imágenes reales del módulo 2; no equivale todavía a cotejo del PDF.
 - Bloqueo de fuente: GitHub devuelve contenido vacío al solicitar Manual Borrador.pdf en base64; manual_incompleto.pdf pesa 1 byte.
 - Siguiente: terminar inventario imagen por imagen del módulo 2 y continuar con el módulo 3; mantener registro individual de hallazgos.
+
+## MAN-CP-P4-004 — Fase 1 de auditoría visual por imagen completada
+- Fecha: 2026-11-30
+- Rama: redesign/manual-ux-2026-11-30
+- Módulo: 2 — Sistemas GPS
+- Revisión visual: 13 figuras técnicas inspeccionadas.
+- Correcciones: conector GV300 de 16 pines reubicado al apartado GV300; foto de empalme del botón de pánico reubicada junto a las instrucciones de cableado.
+- Commits: e20499272723fdc1a27fa29994ecd402697a24d7 y e3fc4f06056057070aa42ced0f346d7cd062edb9.
+- Pendiente transversal: cotejo con Manual Borrador.pdf y prueba responsive.
+- Siguiente fase: módulo 3 — Preparación.
