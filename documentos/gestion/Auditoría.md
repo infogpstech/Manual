@@ -201,3 +201,15 @@ El conector devuelve contenido vacío al solicitar los archivos grandes m2_empal
 
 ### Respaldo exacto MAN-UX-006
 Se crearon siete copias exactas de los HTML previos a la normalización alt en documentos/gestion/respaldo_MAN-UX-006/. La comparación binaria/textual con los blobs de origen confirmó coincidencia exacta en los siete: módulos 1, 2, 3, 4, 5, 7 y 9.
+
+### MAN-UX-007 — portada de inicio con primera imagen de la fuente — auditoría previa — 2026-11-30
+
+- **Archivos revisados:** index.html, assets/css/style.css, PDF de fuente “Modulo 1.pdf”, página 1.
+- **Fuente de la imagen:** primera ilustración incrustada en la página 1 del PDF; corresponde al formulario/orden de instalación y facturación con bloques de cliente, vehículo, instalación y tipo de servicio.
+- **Disponibilidad DOCX:** no se localizó un DOCX maestro en la biblioteca; el PDF es la fuente accesible utilizada para esta tarea.
+- **Estado actual:** index.html presenta únicamente logotipo, título y subtítulo en el encabezado inicial; no muestra una imagen de portada. La hoja CSS contiene estilos generales de portal, contenedor e imágenes, sin una composición de portada principal.
+- **Decisión de diseño:** conservar el contenido visual de la primera ilustración sin deformarlo, mostrarlo como imagen destacada en la portada inicial y mantener el título del manual y una breve descripción legibles. En escritorio se utilizará una composición de portada de dos columnas; en móvil, una sola columna con imagen adaptable.
+- **Accesibilidad:** alt descriptivo y dimensiones responsivas; evitar recortes de contenido del formulario.
+- **Riesgo observado:** la ilustración original tiene formato vertical y resolución moderada; el texto fino no debe tratarse como contenido de lectura en portada ni ampliarse artificialmente.
+- **Respaldos previos:** index.html = e8ab5a28ea1ea8e9881cad1c1ab07356d3afcc84; assets/css/style.css = 803ee6ebf172dc2b0dc14ae15be9f5571fde0a08. Copias exactas guardadas en documentos/gestion/respaldo_MAN-UX-007/.
+- **Alcance de implementación:** añadir el recurso de portada extraído de la primera ilustración, modificar solo el encabezado de index.html y agregar reglas CSS limitadas a la portada.
