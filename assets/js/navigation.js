@@ -46,17 +46,21 @@ document.addEventListener("DOMContentLoaded", async () => {
     toc.appendChild(group);
   });
 
+  const updateToggleState = (open) => {
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Cerrar panel de contenido" : "Abrir panel de contenido");
+    if (currentModule === 0) return;
+    toggle.textContent = open ? "✕ Cerrar contenido" : "☰ Contenido";
+  };
   const closeMenu = () => {
     sidebar.classList.remove("is-open");
     layout.classList.remove("nav-open");
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.textContent = currentModule ? "☰ Contenido" : "Tabla de contenido";
+    updateToggleState(false);
   };
   toggle.addEventListener("click", () => {
     const open = sidebar.classList.toggle("is-open");
     layout.classList.toggle("nav-open", open);
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.textContent = open ? "✕ Cerrar contenido" : (currentModule ? "☰ Contenido" : "Tabla de contenido");
+    updateToggleState(open);
   });
   toc.addEventListener("click", (event) => {
     const link = event.target.closest("a");
