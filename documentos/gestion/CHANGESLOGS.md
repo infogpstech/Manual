@@ -131,3 +131,5 @@
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Verificados estáticamente los diez módulos: un botón, sidebar y contenedor TOC por página; scripts compartidos presentes y sin IDs duplicados. Registrados recuentos de acordeones; pruebas reales pendientes. |
 | 2026-11-30 | assets/css/style.css | MAN-UX-012 | Ajustada la capa del botón de portada en estado abierto (z-index 65) para que permanezca por encima del overlay y pueda cerrar el panel directamente; prueba táctil pendiente. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Registrado hallazgo de superposición entre overlay y botón del panel de portada; se documentó corrección CSS y aceptación pendiente de prueba real. |
+| 2026-11-30 | modulos/modulo4.html | MAN-SRC-002 | Corregida la asignación del botón de pánico GV300 de pin 12 a pin 13, de acuerdo con la tabla/figura fuente. Se creó respaldo previo íntegro. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Documentada revisión detallada del módulo 4: pinout, numeración, técnicas de empalme/crimpado, recomendaciones de terminales, sección de entrega y cinco imágenes sin alt pendientes de inspección. |
