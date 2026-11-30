@@ -142,3 +142,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estilos:** assets/css/style.css añade el panel flotante, fondo de cierre y adaptación móvil para la portada.
 - **Respaldos previos:** documentos/gestion/respaldo_MAN-UX-009/index.html.bak, style.css.bak y navigation.js.bak.
 - **Pendiente:** probar en navegador que las diez páginas cargan, que el panel se abre/cierra y que los enlaces profundos navegan correctamente en escritorio y móvil.
+
+
+## MAN-SRC-002 — Recuperación y extracción automatizada de fuentes DOCX/PDF
+- **Fase:** Recuperación documental / auditoría de fuentes
+- **Estado:** En ejecución; flujo automatizado inicial incorporado, ejecución y recuperación de artefactos pendientes.
+- **Requisitos:** extraer texto y tablas de DOCX, texto por página de PDF, recopilar imágenes embebidas DOCX y vistas de PDF (hasta 40 páginas por archivo para revisión visual); generar artefacto temporal sin alterar fuentes.
+- **Auditoría previa:** GitHub Contents/Blob con encoding base64 no devolvió bytes utilizables; Fetch de binarios rechazó UTF-8. Se comprobó la presencia de DOCX I–VII en documentos/fuentes. No se presume que las fuentes sean ilegibles.
+- **Implementación inicial:** workflow GitHub Actions en `.github/workflows/extraccion-fuentes.yml`, limitado a la rama de trabajo y al push del archivo de flujo o activación manual. Artifact de 5 días. Python, python-docx y PyMuPDF.
+- **Riesgos/limitaciones:** ejecución de Actions puede estar deshabilitada o restringida; la extracción de texto no garantiza reconocimiento de texto en PDF escaneados. El artefacto no se debe publicar permanentemente ni editar fuente.
+- **Pruebas:** pendiente confirmar run, extracción, artefacto y revisar resultados. Si falla, diagnosticar logs y adaptar método sin rebajar criterios.
+- **Siguiente:** recuperar artifact, revisar DOCX I–VII y PDF maestro, y continuar MAN-UX-005 cotejo de imágenes/contexto.
