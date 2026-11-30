@@ -231,3 +231,10 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 | index.html | La portada presentaba tarjetas y accesos directos a cada módulo, contrarios al patrón solicitado. | La portada funcionaba como un selector de módulos en lugar de una portada con navegación contextual. | Se retiraron las tarjetas y se añadió un único control «Tabla de contenido» que despliega el panel lateral. | Estructura HTML revisada; navegador real pendiente. |
 | index.html | El panel lateral de los módulos no estaba disponible desde la portada. | El visitante no podía consultar desde el inicio la introducción y el índice temático completo. | Se incorporó panel lateral con introducción y tabla de contenido generada desde los diez módulos. | Rutas y selectores revisados; carga fetch en navegador pendiente. |
 | assets/js/navigation.js | El script finalizaba cuando la URL no correspondía a un módulo. | El generador de tabla no podía ejecutarse en index.html. | Se habilitó la inicialización en portada y rutas relativas a modulos/. | Revisión estática; prueba de navegador pendiente. |
+
+
+## Auditoría de recuperación de fuentes — MAN-SRC-002 — 2026-11-30
+- Los siete DOCX de partes I–VII están presentes en `documentos/fuentes/` en la rama de trabajo.
+- GitHub fetch_file en modo base64 devolvió contenido vacío; fetch_blob intentó decodificar bytes binarios como UTF-8 y falló; API Contents no acepta respuesta binaria en el conector.
+- **Acción iniciada:** flujo GitHub Actions para extraer texto de párrafos/tablas DOCX, medios incrustados, texto por página PDF y vistas de páginas PDF limitadas a 40 páginas por documento; artefacto temporal con retención de cinco días.
+- **Estado:** implementación del flujo y documentación commitadas; run y recuperación aún no verificados. No declarar los documentos leídos hasta validar artifact.
