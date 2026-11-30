@@ -180,3 +180,13 @@ El conector devuelve contenido vacío al solicitar los archivos grandes m2_empal
 - Respaldo de reversión: se conservaron los blobs previos en el historial Git de la rama: módulo 5 = c3ab62424332dba2f2ef5c27b9b1c97ee44aa20e; módulo 3 = 6ac15680cdbde80e52c724e8462148353f04775a. Los commits de corrección son 7e03c30737292726be0c79dd1a04943c4cdf0f80 y fe5319bb03189f4599f6bf68bd34625343631c20.
 - Verificación posterior: JS 3/3 compila; CSS balanceado; 89 etiquetas img; 2 imágenes ya tienen alt descriptivo y 87 siguen sin alt; 0 referencias locales de imagen rotas. Los cambios de HTML se limitaron a los bloques auditados.
 - No se ha ejecutado navegador real ni se han generado capturas responsive; la aceptación visual final permanece pendiente.
+
+### Resultado de accesibilidad — MAN-UX-005 — 2026-11-30
+- Se añadieron descripciones alternativas específicas a las 71 figuras técnicas inspeccionadas visualmente.
+- Se asignó alt vacío a los 10 iconos warning, tratados como decorativos porque el texto adyacente comunica la advertencia.
+- Se mantienen ocho figuras sin alt porque no fue posible recuperar su contenido visual: m1_inspeccion_de_vehiculo_21.png, m1_inspeccion_de_vehiculo_22.png, m2_empalmes_3.png, m2_empalmes_6.png, m2_uso_de_terminales_remachables_2.png, m2_uso_de_terminales_remachables_4.png, m2_uso_de_terminales_remachables_7.png y m2_configuracion_del_relee_4.png.
+- Resultado: 89 etiquetas img; 71 alt descriptivos, 10 alt vacíos y 8 pendientes.
+- Archivos modificados: modulos/modulo1.html, modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html y modulo9.html. Módulos 6, 8 y 10 no contienen imágenes.
+- Code Review de alcance: al eliminar los atributos alt de las versiones anterior y nueva, el resto del contenido de cada archivo es idéntico. No cambiaron texto, orden, rutas ni contenido de imágenes.
+- Pruebas posteriores: JS 3/3 PASS; CSS balanceado; 89 imágenes; 81 con atributo alt; 8 pendientes; 0 rutas locales de imagen rotas.
+- Sigue pendiente la prueba de navegador y responsive. El hallazgo de posible descontextualización de m2_prevencion_de_corto_circuito_4.png no se ha corregido hasta cotejar la fuente.
