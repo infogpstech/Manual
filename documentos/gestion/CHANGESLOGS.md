@@ -81,3 +81,8 @@
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-006/ | MAN-UX-005 | Añadidas siete copias exactas previas a la normalización alt; comprobadas contra sus blobs de origen. |
 | 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado cotejo de fuentes auxiliares, resultados y limitaciones de la inspección de imágenes. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-P4-012 | Registrada verificación final: rama de trabajo 207 commits adelante, main intacta, 71 alt descriptivos, 10 decorativos y 8 pendientes. |
+
+| 2026-11-30 | index.html | MAN-UX-007 | Sustituido el encabezado inicial simple por una portada principal con identidad TRACKLINK, título, descripción, llamada al índice y figura destacada basada en la primera ilustración del PDF. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-007 | Añadidos estilos acotados para portada de dos columnas en escritorio y una columna en móvil, con imagen adaptable sin recorte. |
+| 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Añadida ilustración SVG vectorial basada en la primera imagen de la página 1 del PDF: orden de instalación con datos del cliente, vehículo e instalación. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-007/ | MAN-UX-007 | Guardadas copias exactas previas de index.html y assets/css/style.css para comparación y reversión. |
