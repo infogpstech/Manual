@@ -159,3 +159,12 @@ La revisión estática favorable no equivale a aceptación visual. La tarea perm
 3. Mantener pendientes las ocho figuras que no pudieron recuperarse; no inventar descripciones a partir del nombre del archivo.
 4. Confirmar que cada cambio se limite a atributos alt y que las rutas y el orden no varíen.
 5. Repetir inventario de 89 etiquetas, conteo de alt, rutas y Code Review.
+
+## Resultado de fase de texto alternativo — 2026-11-30
+- 71 figuras técnicas verificadas visualmente recibieron alt descriptivo específico.
+- 10 iconos warning recibieron alt vacío por ser decorativos y contar con texto adyacente.
+- Ocho figuras permanecen sin alt por falta de inspección visual: dos del módulo 3, cinco del módulo 4 y una del módulo 7.
+- Siete módulos actualizados; módulos 6, 8 y 10 no contienen imágenes.
+- Comparación contra blobs previos: tras retirar los atributos alt de ambas versiones, el contenido restante de cada HTML es idéntico.
+- Resultado estático: 89 etiquetas img; 71 descriptivas, 10 vacías, 8 pendientes; JavaScript 3/3 compilado; CSS balanceado; cero rutas de imagen rotas.
+- No equivale a validación responsive; navegador real y capturas siguen pendientes.
