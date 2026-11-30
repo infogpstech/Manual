@@ -25,3 +25,7 @@
 | 2026-11-30 | modulo1-10.html | Títulos acortados. |
 | 2026-11-30 | main.js | Estado ARIA de acordeones y apertura de sección. |
 | 2026-11-30 | Pruebas | Inspección de código y commits; sin ejecución browser/CLI/deployment. Validación beta pendiente. |
+
+| 2026-11-30 | documentacion/Tareas_activas.md | Global | Registro MAN-UX-003 para organización estructural y actualización integral de rutas. |
+| 2026-11-30 | documentacion/Plan_implementacion_P1.md | Global | Propuesta preliminar de arquitectura P2 y reglas de migración segura. |
+| 2026-11-30 | checkpoint.md | Registro | MAN-CP-P1-003: checkpoint estructural, sin mover archivos. |
