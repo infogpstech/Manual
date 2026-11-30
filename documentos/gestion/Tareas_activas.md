@@ -67,3 +67,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 - Fase 1 — módulo 2: revisión visual de las 13 figuras técnicas completada; dos imágenes reubicadas (conector GV300 y empalme del botón de pánico).
 - Fase 2 — módulo 3: siguiente.
+
+- Fase 2 — módulo 3: inspección de 19 figuras técnicas; una ubicación incorrecta corregida (diagrama de ignición, Imagen C1). Dos imágenes exteriores no pudieron inspeccionarse por respuesta vacía del conector; pendientes de validación.
+- Se localizaron fuentes auxiliares de módulo 1 en la biblioteca (PDF y presentaciones), pero no se encontró el DOCX indicado en el repositorio ni en el listado de DOC/DOCX de la biblioteca. Solicitarlo/adjuntarlo cuando esté disponible para cotejo completo.
+- Fase 3 — módulos 4 y 5: siguiente.
