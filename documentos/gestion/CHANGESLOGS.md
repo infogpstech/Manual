@@ -86,3 +86,4 @@
 | 2026-11-30 | assets/css/style.css | MAN-UX-007 | Añadidos estilos acotados para portada de dos columnas en escritorio y una columna en móvil, con imagen adaptable sin recorte. |
 | 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Añadida ilustración SVG vectorial basada en la primera imagen de la página 1 del PDF: orden de instalación con datos del cliente, vehículo e instalación. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-007/ | MAN-UX-007 | Guardadas copias exactas previas de index.html y assets/css/style.css para comparación y reversión. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-007 | Precisada la descripción del recurso visual: es una recreación SVG vectorial basada en la composición de la primera ilustración del PDF, no un recorte raster exacto. |
