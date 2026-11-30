@@ -17,3 +17,15 @@
 - **Pruebas:** inspección de código y commits; no ejecutado CLI/browser ni deployment.
 - **Pendientes:** validar fuente documental, corregir TOC y anchors en profundidad, ajustar imagen por referencia fuente, identificar QRs y links YouTube para reemplazo, ejecutar pruebas locales y beta responsiva.
 - **Siguiente:** verificación de enlaces y cotejo fuente; finalizar implementación tras pruebas.
+
+- **Sesión:** MAN-20261130-S01
+- **Checkpoint:** MAN-CP-P1-003
+- **Fase:** P1 / definición de P2
+- **Tareas:** MAN-UX-001, MAN-UX-002, MAN-UX-003
+- **Estado:** registrada tarea para reorganizar carpetas y actualizar todas las referencias de rutas. Arquitectura preliminar documentada; no se han movido archivos.
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Archivos:** documentacion/Tareas_activas.md, documentacion/Plan_implementacion_P1.md, checkpoint.md, CHANGESLOGS.md
+- **Pruebas:** revisión de documentos de control; sin migración ni pruebas de rutas.
+- **Pendientes:** auditoría del árbol, dependencias y publicación; matriz origen-destino y plan P2.
+- **Siguiente:** auditar árbol completo y elaborar plan P2 de rutas y validación.
+
