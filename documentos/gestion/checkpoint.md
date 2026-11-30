@@ -29,3 +29,13 @@
 - **Pendientes:** auditoría del árbol, dependencias y publicación; matriz origen-destino y plan P2.
 - **Siguiente:** auditar árbol completo y elaborar plan P2 de rutas y validación.
 
+
+- **Sesión:** MAN-20261130-S01
+- **Checkpoint:** MAN-CP-P2-001
+- **Fase:** P2 — Migración estructural
+- **Tarea:** MAN-UX-003
+- **Estado:** traslado físico iniciado: imágenes, módulos, presentaciones y documentación organizados; CSS/JS trasladados. Rutas del portal y de módulos ajustadas parcialmente/completadas en archivos HTML; validación general pendiente.
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Pruebas:** commits de migración realizados; sin prueba integral de navegador ni verificación automática de enlaces.
+- **Pendientes:** rutas de presentación, README y referencias documentales; revisar árbol, enlaces, recursos, estilos y despliegue.
+- **Siguiente:** audit de referencias restantes, README y pruebas estructurales.
