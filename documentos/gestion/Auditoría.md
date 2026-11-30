@@ -247,3 +247,10 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Hallazgos de auditoría:** (1) numeración inconsistente, fragmentada y con páginas/índices aparentemente residuales; (2) errores ortográficos y terminología no uniformada; (3) duplicación y discontinuidad entre partes; (4) tablas, pinouts y figuras requieren cotejo contra HTML y archivos de imagen; (5) el contenido sobre sistemas de corte/bloqueo y circuitos de vehículos requiere revisión técnica, compatibilidad, autorización explícita, salvaguardas y tratamiento seguro antes de publicarse como guía práctica.
 - **Limitación:** extracción textual comprobada, no verificación visual completa de todas las figuras/tablas; medios con errores CRC pueden tener recuperación parcial. No se declara auditoría editorial ni técnica final.
 - **Siguiente fase:** cotejo por módulo web, registro de discrepancias priorizadas y plan de revisión/edición reversible.
+
+
+## MAN-SRC-002 — contraste de estructura documental y módulos web — 2026-11-30
+- **Inspección estructural:** los diez HTML del sitio fueron consultados. Los módulos 1–5 y 7 contienen cuerpo de contenido considerable; módulos 6, 8, 9 y 10 tienen archivos muy reducidos (aprox. 3.3 KB, 2.1 KB, 2.3 KB y 2.4 KB, respectivamente, con shell/navegación incluido), por lo que se deben verificar contra los capítulos de fuente que deberían representar, sin asumir que la brevedad es una omisión definitiva.
+- **Contraste de cobertura:** la fuente extraída presenta capítulos extensos de recepción/preinstalación/instalación, pruebas y cierre, desinstalación, reactivación y diagnóstico. La correspondencia exacta de estos últimos capítulos con el sitio actual debe determinarse en el siguiente cotejo; la presencia en la fuente no prueba su publicación web.
+- **Hallazgo de prioridad alta para auditoría:** documentar una matriz de correspondencia DOCX/PDF ↔ módulos HTML, identificando capítulo/subcapítulo, texto, figuras/tablas, estado (completo/parcial/no localizado) y observaciones, antes de efectuar migraciones o reescrituras.
+- **No se editaron** los HTML ni las fuentes durante este cotejo estructural.
