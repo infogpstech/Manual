@@ -108,3 +108,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Comparación:** tras retirar los atributos alt, el contenido anterior y nuevo es idéntico en los siete archivos.
 - **Pruebas:** 89 imágenes, 81 con alt, 8 pendientes; JS 3/3 PASS; CSS balanceado; 0 rutas de imagen rotas.
 - **Pendiente transversal:** navegador desktop/móvil, capturas, lectura de ocho binarios y revisión de posible imagen de tablero descontextualizada.
+
+### Fuentes y respaldos — MAN-UX-005 — 2026-11-30
+- Revisados PDF “Modulo 1.pdf” y presentaciones de recepción y preinstalación; se confirmaron correspondencias de las imágenes de testigos, controles de cabina, baterías y voltaje.
+- Las dos imágenes del apartado de inspección exterior mantienen correspondencia temática con la página 11 del PDF, pero sus archivos individuales siguen sin poder abrirse.
+- La ubicación de m2_prevencion_de_corto_circuito_4.png continúa pendiente de cotejo con el PDF maestro.
+- Se crearon siete respaldos exactos en respaldo_MAN-UX-006 y se comprobó coincidencia 7/7.
