@@ -58,3 +58,18 @@
 8. Migrar por lotes con checkpoint reversible y preservar archivos.
 9. Ajustar README y mantenimiento a la estructura final.
 
+
+
+## MAN-UX-010 — Ajuste editorial y compacto de portada (2026-11-30)
+### Requisitos
+- Control inicial rotulado únicamente «Contenido», con icono de tres líneas horizontales (hamburger) y padding compacto.
+- Título de portada centrado, dispuesto en dos líneas: «Manual de capacitación» / «Técnica».
+- Eliminar «Guía de capacitación», «Manual de formación técnica» y la leyenda «Vehículos de referencia para la capacitación técnica».
+- Subtítulo bajo el título: «Manual de Capacitación de técnico instalador de sistemas GPS».
+### Plan de revisión
+1. Respaldo exacto de index.html y style.css.
+2. Ajustar marcado semántico de la portada, icono (SVG inline accesible) y textos.
+3. Estilos compactos para botón, jerarquía y título centrado en dos líneas; adaptar a móvil.
+4. Revisión estática de textos removidos, etiqueta, icono, contraste, estructura y responsive CSS.
+5. Code review y comparación con respaldo; registrar limitaciones de prueba visual real.
+6. Actualizar auditoría, tarea, changelog y checkpoint.
