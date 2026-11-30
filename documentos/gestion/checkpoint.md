@@ -63,3 +63,15 @@
 - **Pruebas:** sintaxis JS compilada; detección de módulo 1 y 10 verificada; patrón de espacios revisado.
 - **Pendientes:** validación visual y funcional real en escritorio/móvil y verificación de fetch entre páginas.
 - **Siguiente:** ejecutar beta de navegación y resolver cualquier incidencia.
+
+
+- **Sesión:** MAN-20261130-S01
+- **Checkpoint:** MAN-CP-P4-001
+- **Fase:** P4 — Normalización editorial de imágenes
+- **Tarea:** MAN-UX-005
+- **Estado:** Reglas de tamaño y distribución implementadas en CSS/JS; mockup de auditoría creado; 79 figuras técnicas y 10 iconos warning inventariados. Revisión visual completa pendiente.
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Archivos:** assets/css/style.css, assets/js/image-layout.js, modulos/modulo1.html–modulo10.html, documentos/gestion/Plan_implementacion_P4.md, documentos/gestion/mockups/auditoria_visual_imagenes.html, documentos/gestion/respaldo_MAN-UX-005/*.
+- **Pruebas:** sintaxis JS del layout y mockup validada; diez módulos verificados con el script; 80 rutas de imágenes comprobadas contra assets/images; muestras visuales inspeccionadas en módulos 2, 3, 4 y 7.
+- **Pendientes:** inspección completa de las 79 imágenes en navegador, validar posición contextual, pruebas de responsive, CodeReview final y comparación con respaldos.
+- **Siguiente:** abrir mockup servido, revisar módulos 2–5 y 7 imagen por imagen; registrar incidencias de contenido y ubicación antes de ajustes adicionales.
