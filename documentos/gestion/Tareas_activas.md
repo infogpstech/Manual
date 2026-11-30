@@ -269,3 +269,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Cambios:** cinco correcciones de redacción evidentes en instrucciones de herramientas, uso de guantes/gabacha y texto de seguridad; sin cambios técnicos.
 - **Respaldo:** `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_correccion_editorial.html`.
 - **Pendientes:** confirmar numeración de apartados 6/8/9/8.1 contra fuente; completar o retirar con criterio editorial los encabezados sin desarrollo; revisar semántica de subtítulos, texto de probador de línea y bloque de riesgos; mantener pendientes los puntos de seguridad que requieran validación OEM.
+
+### MAN-SRC-005 — módulo 4: revisión estructural complementaria
+- **Estado:** inspección de encabezados e inventario de imágenes ejecutados; cambios de contenido pendientes.
+- **Hallazgos:** numeración 10/12/13/20 con saltos no verificados contra la fuente; cinco de 16 imágenes sin alt, asociadas a empalme, encintado y terminales.
+- **Pendientes:** inspeccionar visualmente los cinco activos, redactar alt solo con evidencia visual, cotejar secuencia y contenido técnico con la fuente. No renumerar ni alterar recomendaciones de cableado por inferencia.
