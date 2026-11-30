@@ -226,3 +226,11 @@
 - **Respaldos:** index.html previo e8ab5a28ea1ea8e9881cad1c1ab07356d3afcc84; CSS previo 803ee6ebf172dc2b0dc14ae15be9f5571fde0a08. Copias exactas en documentos/gestion/respaldo_MAN-UX-007/.
 - **Validación estática:** referencia a SVG presente; alt descriptivo presente; ancla del CTA y destino coinciden; diez tarjetas de módulos conservadas; SVG tiene viewBox y etiqueta de cierre; CSS conserva íntegro el contenido previo y agrega reglas de portada.
 - **Pendiente:** prueba en navegador real y capturas desktop/móvil; la limitación de entorno de navegador continúa vigente.
+### Verificación posterior MAN-UX-007 — 2026-11-30
+- **Estado de rama al validar:** redesign/manual-ux-2026-11-30, commit 15a68ff0cbdcd0ac6b06a5dc7190142d6608c067.
+- **main:** da34f3ba9d74379eb037f2c60972ab6edcc26551; intacta.
+- **Comparación:** 220 commits adelante, 0 detrás de main.
+- **Code Review de alcance:** los diez enlaces de módulos se conservaron idénticos; el CSS anterior se conserva íntegro y solo se anexan estilos de portada; el CTA enlaza al índice existente; el SVG tiene estructura raíz y texto alternativo asociado en HTML.
+- **Respaldos:** ambos archivos previos existen y sus contenidos corresponden a los tamaños y snapshots originales.
+- **Aclaración:** el gráfico de portada es una recreación vectorial basada en la primera ilustración del PDF; no es el archivo raster extraído del PDF.
+- **No aprobado todavía:** diseño responsive visual final, porque no se pudo ejecutar un navegador real ni generar capturas en este entorno.
