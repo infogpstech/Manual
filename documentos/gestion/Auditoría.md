@@ -441,3 +441,36 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - En páginas de módulos el botón sigue alternando «☰ Contenido» y «✕ Cerrar contenido».
 - El CSS define breakpoint móvil hasta 850 px para los módulos y hasta 700 px para algunos estilos de portada; el panel se mantiene fixed y scrollable. No se puede declarar resultado visual sin navegador/capturas.
 - Sigue pendiente comprobar con interacción real el cierre por toque exterior, Escape, selección de tema, foco, scroll interno, cambio de orientación, y el comportamiento cuando falla alguna de las diez peticiones fetch.
+### MAN-SRC-002 — módulo 3: recepción, inspección y preinstalación — cotejo parcial — 2026-11-30
+**Fuentes cotejadas:** estructura de capítulos de Parte I, sección V (recepción, páginas de contenido 23–32) y sección VI (preinstalación, páginas 32–35), frente a modulos/modulo3.html. Se inspeccionó el cuerpo HTML completo disponible; las imágenes 7, 8 y 10 se revisaron visualmente. Las imágenes 21 y 22 siguen sin poder leerse desde el conector (contenido binario vacío). Esta pasada no equivale a aceptación completa del módulo.
+
+#### Correspondencias localizadas
+- Preparación de materiales: el módulo web enumera GPS, orden de trabajo, herramientas, consumibles, relé y pulsador. La fuente contempla preparación logística/materiales en el índice; falta cotejo con el capítulo/parte que desarrolla los materiales.
+- Orden de trabajo: el módulo contiene explicación, formulario ilustrado, datos del dispositivo y precaución para completar la orden. Corresponde al apartado IV 1.1 y a la recepción.
+- Recepción y trato al cliente: se incluyen disponibilidad del vehículo, autorización para moverlo, saludo/presentación, explicación del proceso, acompañamiento y solicitud de llave.
+- Inspección: se encuentran identidad del vehículo, transmisión, freno de estacionamiento, encendido, testigos, funciones eléctricas, inspección física interior/exterior, registro de anomalías y comunicación/firma del cliente.
+- Preinstalación: aparecen identificación del sistema 12/24 V, baterías en serie/paralelo y selección de relé según voltaje.
+- Imagen C1: muestra posiciones LOCK, accesorios, ignición y START; coincide temáticamente con la explicación de encendido. Imagen 8 muestra baterías en serie y paralelo. Imagen 10 muestra dos relés identificados como 24 VDC; la ilustración no aporta un ejemplo visual equivalente de 12 V.
+
+#### Diferencias de estructura y cobertura
+1. La fuente incluye explícitamente «Asegurar el área de trabajo» como paso 3 de recepción. No se localizó un procedimiento equivalente en el cuerpo de módulo 3; debe confirmarse si se trasladó a otro módulo o si falta.
+2. La fuente ordena aproximación al cliente, confirmación de identidad, asegurar área, inspección interior, encendido y testigos. El módulo web reordena los apartados: presenta disponibilidad, luego aproximación, y agrupa identidad/encendido dentro de «Procedimiento estándar de Inspección». La secuencia no se conserva de forma explícita y la numeración visible salta del punto 4 al 6.
+3. El contenido de confirmación de identidad aparece como subapartado dentro de un bloque extenso, no como sección autónoma. La comprobación de puerta, transmisión y freno sí se encuentra en el texto.
+4. La sección de inspección interior se concentra en plásticos, parabrisas, tapizados/alfombras, asientos y herramientas/llanta de repuesto. La inspección exterior cubre carrocería, faros, retrovisores, insignias y llantas. Debe cotejarse cada punto contra el desarrollo completo de la fuente y el formulario.
+5. La fuente contiene «Aspectos y funcionalidades» y «Verificación de testigos» como apartados separados. En web aparecen ambos, pero el texto «Verificación de funciones eléctricas» no enumera todos los componentes a revisar: el listado parece depender de la imagen 14/15 y del formulario. Revisar las imágenes y asegurar que cada control se pueda identificar y registrar.
+6. El texto «Información del dispositivo GPS» aparece como párrafo aislado, sin explicación ni campos visibles asociados en HTML. Verificar si el formulario ilustrado contiene la información necesaria o si falta desarrollar el apartado.
+7. El bloque de preinstalación de módulo 3 no muestra el apartado de tipos de cables de arneses que figura en el índice de Parte I; puede corresponder al módulo 4, por lo que no se clasifica todavía como omisión global.
+
+#### Hallazgos de marcado, redacción y accesibilidad
+- Hay etiquetas de bloque dentro de párrafos (por ejemplo, h3/div.flow-container dentro de p) y encabezados h4 que contienen texto de párrafo completo y varios subtemas. Aunque el navegador puede reparar el árbol automáticamente, la estructura semántica y la lectura con tecnologías de asistencia pueden resultar inconsistentes; separar encabezados, párrafos y listas en una corrección editorial.
+- El encabezado «Formulario de Orden de Trabajo» contiene a continuación «Datos de la orden de instalación» dentro del mismo h4; varios pasos de recepción también están agrupados en un único encabezado h4. Debe normalizarse la jerarquía sin perder contenido.
+- Se observan errores y estilo inconsistente en el texto: «faLTEn», «ordenes», «relay», uso irregular de mayúsculas, listas escritas como guiones dentro de párrafos y puntuación ausente. Corregir después de cerrar cotejo de cobertura.
+- Las imágenes 21 y 22 de inspección exterior carecen de alt y el conector devuelve contenido binario vacío para ambas; no se inventan descripciones. Se mantienen pendientes de inspección visual.
+- La imagen 10 presenta relés de 24 VDC; debe quedar claro en texto que es un ejemplo de 24 V y que la selección debe corresponder al voltaje real del vehículo y a la especificación del relé, sin inferir que todos los vehículos usan ese tipo.
+
+#### Estado del módulo 3
+- Cobertura de recepción/preinstalación: correspondencia general alta; revisión granular todavía parcial.
+- Falta confirmar el procedimiento de seguridad del área de trabajo y completar el cotejo de controles/funciones del vehículo.
+- Figuras 21 y 22 pendientes de lectura visual; el resto de imágenes debe compararse con las fuentes y formularios originales antes de aprobación.
+- Marcado HTML y redacción requieren normalización, pero no se aplicaron cambios en esta pasada.
+- Próximo: recuperar visualmente las dos imágenes exteriores, completar cotejo de formularios y apartados de fuente, y continuar con módulo 4.
