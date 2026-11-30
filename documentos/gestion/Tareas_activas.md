@@ -35,9 +35,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-004 — Navegación global mediante panel lateral
 - **Fase:** P3 — Rediseño de maquetado y navegación
-- **Estado:** Auditoría completada; implementación pendiente
+- **Estado:** Implementado en los diez módulos; validación estructural completada, prueba visual de navegador pendiente
 - **Requisitos:** trasladar la tabla de contenido del módulo 1 a un panel lateral izquierdo compartido por los diez módulos; presentar temas agrupados por módulo; al seleccionar un tema, abrir la página que lo contiene y posicionar el área principal en ese tema; retirar la tabla de contenido del contenido del módulo 1 sin eliminar el control de versiones ni los presaberes; permitir uso en escritorio y móvil.
 - **Hallazgos:** módulos independientes sin shell compartido; temas en acordeones y secciones directas; IDs inconsistentes; JS sin navegación global ni manejo de hash; CSS sin sidebar responsive.
 - **Plan:** Plan_implementacion_P3.md
 - **Criterios de aceptación:** sidebar visible en escritorio; navegación temática entre módulos; apertura automática del acordeón o desplazamiento a secciones directas; estado activo/ARIA; panel móvil desplegable y cerrable; acceso por teclado; funcionamiento con hash y carga directa; no perder contenido técnico.
-- **Pendientes:** respaldo íntegro, implementación, comparación, CodeReview y pruebas estáticas/locales.
+- **Implementación:** panel lateral global generado desde los títulos reales de los diez módulos; enlaces profundos por tema; apertura automática de acordeones; menú móvil desplegable/cerrable; tabla de contenido retirada del módulo 1 y encabezado renombrado. Respaldos exactos de CSS, JS y diez módulos en `documentos/gestion/respaldo_MAN-UX-004/`.
+- **Pruebas realizadas:** diez módulos verificados con un panel lateral, botón móvil, contenedor de lectura y carga de `main.js` + `navigation.js`; ausencia de la tabla de contenido en módulo 1; revisión de hashes y rutas relativas en código.
+- **Pendientes:** prueba visual y funcional en navegador real, validación de responsive en dispositivos y revisión de enlaces profundos tras despliegue.
