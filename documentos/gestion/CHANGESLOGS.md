@@ -44,3 +44,6 @@
 | 2026-11-30 | modulos/modulo1.html–modulo10.html | Global | Se añadió la carga de image-layout.js para habilitar la distribución editorial de imágenes. |
 | 2026-11-30 | documentos/gestion/mockups/auditoria_visual_imagenes.html | Nuevo | Mockup de inspección de las 79 imágenes técnicas, con contexto por tema, dimensiones y orientación. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-005/ | Nuevo | Copias exactas de style.css y diez módulos previas a los cambios de MAN-UX-005. |
+
+| 2026-11-30 | Code Review MAN-UX-005 | Global | Validación estática favorable; CSS balanceado, scripts compilados, 10 módulos integrados, 79 imágenes técnicas y 80 rutas de archivos comprobadas; comparación con respaldos sin cambios fuera del alcance. |
+| 2026-11-30 | Auditoría visual MAN-UX-005 | Global | Identificados rótulos embebidos en algunas imágenes; quedan para revisión editorial basada en fuentes. La aceptación visual completa sigue pendiente. |
