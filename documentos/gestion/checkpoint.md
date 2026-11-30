@@ -148,3 +148,20 @@
 - **Pruebas:** JavaScript 3/3 compilado en V8; CSS balanceado; 80 rutas únicas de imágenes existentes; 0 rutas de imagen rotas; 0 IDs duplicados; 139 enlaces locales analizados y 0 destinos de archivo inexistentes.
 - **Limitaciones:** no fue posible clonar el repositorio por fallo de resolución DNS en el entorno; no se ejecutó Chromium/Playwright ni se generaron capturas. No se declara validación responsive. El PDF fuente principal sigue sin poder leerse desde el conector.
 - **Siguiente:** obtener copia local y binarios íntegros; terminar revisión de las 79 figuras; corregir HTML de módulos 3 y 5; incorporar alt descriptivos; ejecutar pruebas visuales desktop/móvil y Code Review antes de cerrar la tarea.
+
+## MAN-CP-P4-008 — Correcciones de marcado y revisión visual ampliada
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S01
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Fase:** P4 — Auditoría editorial y visual de imágenes
+- **Tarea:** MAN-UX-005
+- **Commits de código:** 7e03c30737292726be0c79dd1a04943c4cdf0f80 (módulo 5) y fe5319bb03189f4599f6bf68bd34625343631c20 (módulo 3).
+- **Respaldo de reversión:** blobs anteriores módulo 5 c3ab62424332dba2f2ef5c27b9b1c97ee44aa20e y módulo 3 6ac15680cdbde80e52c724e8462148353f04775a.
+- **Estado:** dos correcciones puntuales aplicadas; tarea sigue abierta.
+- **Corrección módulo 5:** imagen de puntas de desarmador quedó fuera del h4 y antes del encabezado Probador de línea; se añadió alt descriptivo.
+- **Corrección módulo 3:** Imagen C1 separada del párrafo; se añadió alt descriptivo.
+- **Inspección visual acumulada:** 71/79 figuras técnicas inspeccionadas; ocho imágenes no recuperables desde el conector.
+- **Hallazgo pendiente:** m2_prevencion_de_corto_circuito_4.png (tablero/testigos) aparece en la sección de destornillador; cotejar fuente antes de mover.
+- **Pruebas:** JS 3/3 PASS; CSS balanceado; 89 etiquetas img, 87 sin alt; 0 rutas locales de imagen rotas.
+- **Limitaciones:** sin navegador real, sin capturas responsive y sin cotejo completo de Manual Borrador.pdf.
+- **Siguiente:** resolver los ocho archivos no recuperables; verificar la ubicación de la imagen del tablero; añadir alt descriptivos tras cotejo individual; obtener entorno local y ejecutar pruebas visuales desktop/móvil; Code Review y checkpoint final.
