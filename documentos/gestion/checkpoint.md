@@ -178,3 +178,17 @@
 - **Respaldo:** cada blob anterior permanece recuperable en el snapshot Git del commit base indicado; se registrarán los SHA de los archivos antes de actualizarlos.
 - **Pruebas previstas:** comprobar 89 etiquetas img, 81 con atributo alt (71 descriptivos + 10 vacíos), ocho pendientes, rutas íntegras y diffs limitados a atributos alt.
 - **Siguiente:** implementar textos alternativos, comparar cambios y repetir pruebas estáticas.
+
+## MAN-CP-P4-010 — Texto alternativo implementado en figuras verificadas
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S01
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Fase:** P4 — Accesibilidad de figuras técnicas
+- **Tarea:** MAN-UX-005
+- **Snapshot previo:** 6d4f035a802f493f13aa0286e47ca35218a553a1
+- **Archivos modificados:** modulos/modulo1.html, modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html y modulo9.html.
+- **Respaldo Git previo:** módulo 1 43d86e6022f68fd300131fdfd3741d1d3412d61c; módulo 2 d7fcd2f05f563218d26d932e5bc34918922fda31; módulo 3 8b8117167642d452dbe8bef2b4012a04af7256d6; módulo 4 1e3ca9bd315150cda744ca5c763f9a59aa41caff; módulo 5 e5a9848e65b4edfb592bfce01cf06ae117df6fa5; módulo 7 e03c2d3162dc844dcb20fcd330c3af3225336738; módulo 9 9af9adc4cd4f2bf67a7de42350912d048fc59c84.
+- **Estado:** 71 alt descriptivos y 10 alt vacíos aplicados; ocho imágenes pendientes de inspección y alt.
+- **Code Review:** comparación de cada HTML contra su blob previo favorable; eliminando alt de ambas versiones, el resto del archivo coincide.
+- **Pruebas:** JS 3/3 PASS; CSS balanceado; 89 imágenes, 81 con alt y 8 pendientes; cero rutas de imagen rotas.
+- **Pendientes:** obtener ocho imágenes íntegras, validar el tablero ubicado en módulo 5, prueba real de navegador/responsive y cierre de MAN-UX-005.
