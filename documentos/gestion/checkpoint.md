@@ -192,3 +192,14 @@
 - **Code Review:** comparación de cada HTML contra su blob previo favorable; eliminando alt de ambas versiones, el resto del archivo coincide.
 - **Pruebas:** JS 3/3 PASS; CSS balanceado; 89 imágenes, 81 con alt y 8 pendientes; cero rutas de imagen rotas.
 - **Pendientes:** obtener ocho imágenes íntegras, validar el tablero ubicado en módulo 5, prueba real de navegador/responsive y cierre de MAN-UX-005.
+
+## MAN-CP-P4-011 — Cotejo de fuentes auxiliares y respaldo exacto
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S01
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Estado:** fase de alt implementada parcialmente y respaldada; tarea MAN-UX-005 continúa abierta.
+- **Fuentes revisadas:** Modulo 1.pdf (17 páginas), Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx (14 diapositivas) y Modulo1_Presentacion_3_Pre_Instalacion.pptx (12 diapositivas).
+- **Cotejo:** confirmadas correspondencias de testigos/controles, baterías y voltaje. El PDF confirma el tema de inspección exterior, pero no la correspondencia exacta de los dos archivos HTML no recuperables.
+- **Hallazgo pendiente:** m2_prevencion_de_corto_circuito_4.png muestra un tablero con testigos resaltados en el bloque de destornillador; no mover sin cotejo con Manual Borrador.pdf.
+- **Respaldos:** documentos/gestion/respaldo_MAN-UX-006 contiene copias exactas previas a la fase alt de módulos 1, 2, 3, 4, 5, 7 y 9; comprobación 7/7 exacta.
+- **Pendientes:** ocho imágenes sin alt por falta de inspección visual; fuente maestra; navegador real/capturas desktop y móvil; revisión de legibilidad y cierre MAN-UX-005.
