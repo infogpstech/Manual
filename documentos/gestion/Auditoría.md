@@ -98,3 +98,13 @@
 - **Comparación con respaldos:** el contenido original de `style.css` se conserva íntegro como prefijo y solo se añadieron reglas MAN-UX-005; los diez módulos son idénticos a sus respaldos salvo la incorporación del script `image-layout.js`.
 - **Validaciones:** 10/10 módulos cargan `image-layout.js`; 79/79 imágenes técnicas están dentro de `.img-container`; 80/80 nombres de imagen referenciados existen en `assets/images/`; JS del layout y mockup compilan; balance de llaves CSS = 0.
 - **Resultado:** revisión estática favorable; no equivale a aceptación visual final.
+
+
+## Auditoría de ubicación por imagen — MAN-UX-005 / Fase 1
+
+| Fecha | Módulo | Imagen | Hallazgo | Acción | Estado |
+|---|---|---|---|---|---|
+| 2026-11-30 | 2 — Sistemas GPS | m1_modelos_de_gps_y_sus_funciones_5.png | La imagen muestra el conector de 16 pines GV300, con terminales numeradas 1–8 y 9–16. Estaba colocada después del bloque de GV75W y de su advertencia de conector, por lo que quedaba asociada visualmente al modelo equivocado. | Movida inmediatamente después de la imagen general del GV310LAU/pinout y antes del desglose de funciones de pines GV300. | Corregido en e204992 |
+| 2026-11-30 | 2 — Sistemas GPS | m1_modelos_de_gps_y_sus_funciones_11.png | La imagen muestra el equipo GV75W y su tabla de cableado; su ubicación sigue al texto de GV75W y a la advertencia correspondiente. | Sin cambio. | Correspondencia visual provisional; cotejo PDF pendiente |
+
+**Límite de esta fase:** se identificó una ubicación incorrecta mediante inspección directa de la imagen y su contexto HTML. No se declara cotejo documental final con el PDF porque el archivo fuente no pudo leerse desde el conector.
