@@ -213,3 +213,14 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Riesgo observado:** la ilustración original tiene formato vertical y resolución moderada; el texto fino no debe tratarse como contenido de lectura en portada ni ampliarse artificialmente.
 - **Respaldos previos:** index.html = e8ab5a28ea1ea8e9881cad1c1ab07356d3afcc84; assets/css/style.css = 803ee6ebf172dc2b0dc14ae15be9f5571fde0a08. Copias exactas guardadas en documentos/gestion/respaldo_MAN-UX-007/.
 - **Alcance de implementación:** añadir una recreación SVG vectorial basada en la composición de la primera ilustración, modificar solo el encabezado de index.html y agregar reglas CSS limitadas a la portada.
+
+### Corrección de fuente de portada y recuperación documental — MAN-SRC-001 / MAN-UX-007 — 2026-11-30
+
+- **Aclaración de fuente:** `Modulo 1.pdf` es material de una versión anterior y su primera página muestra una orden de trabajo. No es la fuente válida para la portada principal solicitada.
+- **Fuente correcta localizada en el repositorio:** `assets/images/intro_manual_borrador_i_2.png`, imagen original horizontal con cinco vehículos alineados. Se inspeccionó visualmente y coincide con la descripción del usuario.
+- **Portada corregida:** `index.html` ahora referencia directamente el PNG original; se retiró `assets/images/portada_orden_trabajo.svg`, la recreación equivocada de la orden de trabajo. CSS ajustado para imagen horizontal.
+- **PDFs históricos recuperados:** `Manual Borrador I.pdf` (blob `60b2ca325e36007d5d90df14514214547404542f`) y `Manual Borrador II.pdf` (blob `83c679ce6bbd59bce5535ac03589343b3ac1ef0b`) restaurados exactamente en `documentos/fuentes/historico/`. Se conservaron como versiones históricas, no como fuente maestra actual.
+- **PDF maestro actual:** `documentos/Manual Borrador.pdf` continúa presente. También existe su copia en `documentos/fuentes/Manual Borrador.pdf`.
+- **DOCX:** búsqueda de historial por `Manual Borrador.docx`, por commits que mencionen `docx` y revisión de los árboles de los commits identificados no devolvió ningún DOCX. No hay evidencia suficiente para afirmar que fue borrado; podría haber tenido otro nombre o no haber sido subido al repositorio. Recuperación pendiente.
+- **Respaldos:** `documentos/gestion/respaldo_MAN-UX-008/index.html.bak` y `style.css.bak` creados antes de corregir la portada.
+- **Pendiente:** cotejar la primera página del PDF maestro con la imagen localizada y continuar la búsqueda del Word por nombre alternativo o historial adicional. Prueba de navegador responsive sigue pendiente.
