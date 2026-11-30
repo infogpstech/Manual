@@ -374,3 +374,7 @@
 - Marcado: hay bloques dentro de párrafos y encabezados h4 que contienen texto largo/subtemas; se requiere normalización semántica y editorial. No se modificó el HTML.
 - Figuras: imágenes 7, 8 y 10 inspeccionadas; imágenes 21 y 22 continúan sin contenido binario legible desde el conector y carecen de alt.
 - Próximo: resolver las dos imágenes exteriores, terminar cotejo granular y seguir módulo 4. Pruebas visuales reales de móvil y panel lateral siguen pendientes.
+### MAN-CP-UX-012-003 — verificación estructural de navegación en diez módulos
+- Resultado estático: 10/10 módulos contienen un único botón de navegación, sidebar y contenedor TOC; 10/10 cargan main.js y navigation.js; cero IDs duplicados detectados.
+- Acordeones identificados: M1=3, M2=4, M3=1, M4=4, M5=4, M6=3, M7=5, M8=1, M9=2, M10=3. main.js enlaza click, aria-expanded y aria-controls.
+- No se confunde consistencia del marcado con prueba de funcionamiento. Quedan pendientes navegador real, viewport móvil, carga fetch, hash, teclado/foco, toque fuera, scroll y capturas.
