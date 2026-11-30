@@ -129,3 +129,6 @@
 - Hallazgo 2: lámina de puntas de desarmador estaba después de probador de línea en módulo 5. Reubicada al apartado Desarmadores.
 - Commits relevantes: b1bffec5663f3cd3abcf88d7a751678463b4d92a, 296d047c77e407190430161e9f6099437c41bd31, 170502e9a1e3f1c72ba3b80baafa18a4c62e94d4, 277de71379a27f0af9390ccaf294472a03dc2112.
 - La revisión de fase 3 no está cerrada; quedan imágenes por inspeccionar y cotejo fuente.
+
+- Hallazgo adicional: fotografía del corta corriente de motocicleta (m2_empalmes_2.png) también retirada de la secuencia Wester Short y colocada junto al diagrama en módulo 7.
+- La imagen m2_empalmes_3.png no pudo inspeccionarse desde el conector; queda pendiente. No se alteró.
