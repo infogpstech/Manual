@@ -39,3 +39,14 @@ MAN-UX-004 — Incorporar tabla de contenido global en panel lateral izquierdo p
 
 ## Validación
 No declarar pruebas de navegador o deployment si no se ejecutan. Registrar limitaciones de verificación visual cuando aplique.
+
+
+## Registro de ejecución — 2026-11-30
+- Se completó la auditoría inicial y se registraron los hallazgos en Auditoría.md.
+- Se generaron respaldos íntegros de los diez módulos, CSS y JS en `documentos/gestion/respaldo_MAN-UX-004/`.
+- Se implementó la estructura lateral compartida en `modulos/modulo1.html` a `modulo10.html`.
+- `assets/js/navigation.js` construye la tabla global a partir de los títulos .accordion reales, crea enlaces profundos por módulo y tema, gestiona el hash y abre automáticamente el panel correspondiente.
+- `assets/css/style.css` incorpora el layout de dos columnas y el panel móvil con cierre por selección, clic fuera y tecla Escape.
+- Se retiró la lista de temas del módulo 1 y se renombró el primer acordeón como «Control documental y presaberes»; se preservó el control de versiones y el contenido técnico.
+- **Validación estática:** los diez archivos presentan exactamente un layout, un sidebar, un control móvil y una región TOC; todos cargan ambos scripts. Módulo 1 ya no contiene el encabezado/lista de tabla de contenido.
+- **Limitación:** no se ejecutó navegador real ni despliegue; por tanto, la validación visual, el comportamiento real del fetch entre páginas y los breakpoints deben confirmarse en beta.
