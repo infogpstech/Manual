@@ -155,3 +155,6 @@
 
 | 2026-11-30 | modulos/modulo5.html | MAN-SRC-004 | Corregidos cinco errores ortográficos/gramaticales evidentes sin alterar contenido técnico; respaldo previo creado. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-004 | Registrados hallazgos pendientes de numeración, encabezados sin desarrollo y jerarquía semántica del módulo 5. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-005 | Registrada revisión estructural del módulo 4: saltos de numeración y cinco imágenes sin alt; no se modificó contenido técnico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-005 | Añadidas acciones para inspeccionar activos gráficos y cotejar la secuencia del módulo 4 con la fuente. |
