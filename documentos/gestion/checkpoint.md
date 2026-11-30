@@ -234,3 +234,19 @@
 - **Respaldos:** ambos archivos previos existen y sus contenidos corresponden a los tamaños y snapshots originales.
 - **Aclaración:** el gráfico de portada es una recreación vectorial basada en la primera ilustración del PDF; no es el archivo raster extraído del PDF.
 - **No aprobado todavía:** diseño responsive visual final, porque no se pudo ejecutar un navegador real ni generar capturas en este entorno.
+
+## MAN-CP-SRC-001 — Recuperación de fuentes y corrección de portada
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S03
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Commit de recuperación inicial:** e2349a7bffbf202dc9f8d41856f5d9615ec20fbd
+- **Tarea:** MAN-SRC-001 / MAN-UX-007
+- **Resultado:** restaurados los PDFs históricos `Manual Borrador I.pdf` y `Manual Borrador II.pdf` desde blobs originales en `documentos/fuentes/historico/`. El PDF maestro `documentos/Manual Borrador.pdf` permanece disponible.
+- **DOCX:** no se encontró `Manual Borrador.docx`, ninguna coincidencia de commits para `docx`, ni DOCX en los árboles inspeccionados. No se afirma que haya sido borrado; puede haber tenido otro nombre o no haber sido versionado.
+- **Imagen original localizada:** `assets/images/intro_manual_borrador_i_2.png`; inspección visual confirma cinco vehículos alineados en composición horizontal.
+- **Corrección aplicada:** `index.html` usa la imagen original; `assets/css/style.css` adapta el formato horizontal; `assets/images/portada_orden_trabajo.svg` fue eliminado.
+- **Respaldos:** `documentos/gestion/respaldo_MAN-UX-008/index.html.bak` y `style.css.bak`.
+- **Commits:** restauración PDF e2349a7bffbf202dc9f8d41856f5d9615ec20fbd; portada HTML 640859430d9bca33e9c0fa224c89a9302f7357fa; CSS e89965b4932e99d858773a85948169d5cbe6000a; eliminación SVG c44bba3709ad94ed45c5f6f9c14f4b96b224da02; changelog 6c2f0914f62d2a0c2ff05f1f1dcccc446657e5e2; auditoría 328210daa22d3e19200cef2340f1d48374729500.
+- **Pruebas:** imagen original descargada desde GitHub y revisada visualmente; referencia HTML comprobada; respaldo creado antes de los cambios. No se ejecutó navegador real.
+- **Pendientes:** localizar DOCX por nombre alternativo o confirmar que no está versionado; inspeccionar primera página del PDF maestro; prueba visual responsive.
+- **main:** no se modificó.
