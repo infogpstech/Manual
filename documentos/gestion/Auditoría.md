@@ -612,3 +612,35 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - Los módulos 8, 9 y 10 contienen respectivamente 1, 2 y 3 acordeones. No se encontraron imágenes de contenido en 8 y 10; módulo 9 contiene solo icono decorativo de advertencia.
 - Los encabezados y tablas de módulos 8–10 deben probarse en anchos estrechos; la tabla de diagnóstico de módulo 8 tiene dos columnas y puede requerir desplazamiento/estilo responsive. No se ejecutó navegador ni prueba visual real.
 - La auditoría visual móvil sigue abierta; no se declaran validados panel lateral, acordeones ni tablas.
+### MAN-SRC-002 — trazabilidad directa contra Parte VII: mapa de cobertura de cierre — 2026-11-30
+**Fuente revisada:** extracción completa de `Manual Borrador_parte VII.docx.txt` (secciones VII, VIII, IX y X) y comparación con módulos web 4–10. Este mapa permite clasificar con mayor certeza las brechas antes consideradas potenciales.
+
+#### Sección VII — Instalación
+- 7. Requisitos y normas para la Instalación de GPS y Accesorios: incluye seguridad del vehículo, identificación de circuitos, alimentación, tierra, empalmes, protección/ruta de cableado, ubicación GPS, antena, accesorios, relés/bloqueo, vehículos no convencionales, pruebas finales y condición final. El contenido web está disperso entre módulos 3–7 y no existe una sección única de aceptación; debe mapearse cada requisito a su ubicación web.
+- 8. Pruebas posteriores a la instalación: 8.1 pruebas manuales; 8.2 conexión y puesta en marcha; 8.3 documentación y orden de trabajo (Tracklink, ControlCar, datos de instalación y periféricos); 8.4 pruebas con monitoreo; 8.5 ocultamiento y aseguramiento; 8.6 protección de unidad/arnés; 8.7 reinstalación de paneles; 8.8 verificación post instalación; 8.9 requisitos de instalación en norma. El módulo web no presenta este bloque completo: el módulo 4 solo conserva tres fotografías bajo «Estándares de Calidad y Protocolo de Entrega» y módulos 6–10 no desarrollan esta lista. Brecha confirmada de cobertura.
+
+#### Sección VIII — Desinstalación
+- Fuente incluye 1.1/1.2 localización del equipo; 1.3 identificación de conexiones y accesorios; 1.4 recomendaciones de desinstalación; 1.5 restauración de circuitos; 1.6 consulta con técnico/monitoreo; 1.7 pruebas posteriores; 1.8 registro en orden de trabajo; 1.9 documentación fotográfica; 1.10 notificación a monitoreo; 1.11 cierre.
+- No se encontró módulo web dedicado a desinstalación ni un procedimiento equivalente en los módulos 1–10 revisados. **Brecha confirmada** frente a la estructura fuente; se requiere decidir ubicación y recuperar todos los subapartados sin omitir restauración eléctrica ni cierre administrativo.
+
+#### Sección IX — Reactivación
+- Fuente distingue procedimiento de reactivación, unidad descontinuada, unidad vigente y consideraciones finales. No se localizó módulo web dedicado ni equivalencia textual completa. **Brecha confirmada**; debe crearse contenido o mapearse si existe en otro recurso del sitio.
+
+#### Sección X — Revisiones por falla
+- La fuente contiene fallas de dispositivo (no ubica: unidad descontinuada/dañada/sin alimentación; ubica con saltos/retrasos: programación, cobertura/comunicaciones o falla física), fallas de instalación, problemas reportados por cliente, vehículo que no enciende, movimiento sin encendido, botón de pánico, descarga de batería, consumo GPS/parasitario, pruebas comparativas, alimentación a ignición, sistema de carga/alternador y otras causas.
+- Módulo 8 solo tiene dos filas («Sin GPS» y «No reporta») y no reproduce el diagnóstico escalonado, causas, mediciones, criterios de cierre ni tablas de referencia de la fuente. **Brecha confirmada y de alta prioridad**.
+- La fuente contiene varias tablas y 23 imágenes para este bloque; no aparecen integradas en módulo 8. Debe recuperarse cada tabla, ejemplo de cálculo, procedimiento de medición y figura, verificando fórmulas/unidades y referencias antes de publicar.
+
+#### Módulos 6–10: clasificación actualizada
+- M6 Desmontaje: representa parcialmente sección VII.1, pero omite parte de los subapartados 1.1–1.6 (identificación de clips/tornillos, almacenamiento, conectores y secuencia detallada) y la relación con 8.7 de reinstalación. Brecha parcial confirmada.
+- M7 Señales y relés: representa parte de VII.2.6–2.9 y temas de VI.6, pero no integra todos los requisitos de seguridad, comprobaciones finales ni la documentación de la fuente. Las contradicciones de pinout y procedimientos de corte requieren resolución con la fuente y OEM.
+- M8 Diagnóstico: brecha confirmada respecto a X y 8.1–8.4.
+- M9 Casos especiales: cubre parcialmente vehículos híbridos/Start-Stop (VII.7.11) y un ejemplo de parabrisas térmico; no incluye requisitos completos de vehículos no convencionales ni procedimientos de seguridad.
+- M10 Fabricantes: contenido complementario no equivalente a las secciones fuente. Requiere fuentes OEM; no sustituye los requisitos de vehículos no convencionales.
+- M4/M5 también deben absorber trazabilidad de VII.2 (arnés, empalmes, terminales) y VI.4.4 higiene/limpieza; el bloque de entrega de M4 no sustituye VIII/IX/X.
+
+#### Acciones necesarias derivadas
+1. Crear matriz maestra requisito por requisito de VII.7, VII.8.1–8.9, VIII.1.1–1.11, IX y X, indicando sección web destino, evidencia fuente, estado (completo/parcial/ausente) y responsable de validación.
+2. Registrar nuevas tareas de desarrollo para desinstalación, reactivación y diagnóstico completo, conservando el orden y todos los subapartados de fuente.
+3. Recuperar y cotejar las 23 imágenes/tablas del bloque X; no redibujar ni reescribir valores sin cotejo.
+4. No declarar concluida la auditoría documental hasta terminar la matriz y cotejar Partes II–VI y figuras.
