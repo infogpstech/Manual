@@ -39,3 +39,15 @@
 - **Pruebas:** commits de migración realizados; sin prueba integral de navegador ni verificación automática de enlaces.
 - **Pendientes:** rutas de presentación, README y referencias documentales; revisar árbol, enlaces, recursos, estilos y despliegue.
 - **Siguiente:** audit de referencias restantes, README y pruebas estructurales.
+
+
+- **Sesión:** MAN-20261130-S01
+- **Checkpoint:** MAN-CP-P3-001
+- **Fase:** P3 — Maquetado global y navegación lateral
+- **Tarea:** MAN-UX-004
+- **Estado:** Implementado en diez módulos; índice temático global en panel izquierdo, navegación por hash, apertura automática de temas y menú móvil. Tabla de contenido retirada del módulo 1; control de versiones y presaberes conservados.
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Archivos:** modulos/modulo1.html–modulo10.html, assets/css/style.css, assets/js/navigation.js, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Plan_implementacion_P3.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/respaldo_MAN-UX-004/*.
+- **Pruebas:** estructura de navegación comprobada en los diez HTML; scripts y rutas relativas presentes; ausencia de tabla de contenido en módulo 1 verificada; revisión estática de navegación/hash.
+- **Pendientes:** prueba visual/funcional en navegador real y validación responsive posterior al despliegue.
+- **Siguiente:** ejecutar beta de escritorio/móvil, corregir incidencias si aparecen y completar MAN-UX-004.
