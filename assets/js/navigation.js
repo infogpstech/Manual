@@ -40,7 +40,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       const link = document.createElement("a");
       link.href = `modulo${number}.html#${id}`;
       link.textContent = button.textContent.trim().replace(/\\s+/g, " ");
-      if (number === currentModule) link.setAttribute("aria-current", "location");
       item.appendChild(link);
       list.appendChild(item);
     });
@@ -93,6 +92,16 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
     requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "start" }));
   }
-  window.addEventListener("hashchange", navigateToHash);
-  if (location.hash) setTimeout(navigateToHash, 80);
+  function updateActiveLink() {
+    toc.querySelectorAll("a[aria-current]").forEach(link => link.removeAttribute("aria-current"));
+    if (!location.hash) return;
+    const active = toc.querySelector(`a[href$="#${CSS.escape(decodeURIComponent(location.hash.slice(1)))}"]`);
+    if (active) active.setAttribute("aria-current", "location");
+  }
+  layout.addEventListener("click", event => {
+    if (layout.classList.contains("nav-open") && !sidebar.contains(event.target) && event.target !== toggle) closeMenu();
+  });
+  document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
+  window.addEventListener("hashchange", () => { navigateToHash(); updateActiveLink(); });
+  if (location.hash) setTimeout(() => { navigateToHash(); updateActiveLink(); }, 80);
 });
