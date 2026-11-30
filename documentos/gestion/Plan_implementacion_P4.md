@@ -64,3 +64,27 @@ Las imágenes técnicas deben acompañar el texto al que pertenecen, permitir le
 - Comparación: CSS original conservado como prefijo y diez HTML modificados únicamente con la nueva referencia al script. Respaldos íntegros disponibles.
 - Incidencia editorial no bloqueante: algunos archivos contienen rótulos embebidos («IMAGEN 3», «IMAGEN B1», «Imagen C1»). Revisar fuente antes de reemplazar o editar.
 - Pendiente de aceptación: recorrer mockup y validar visualmente cada imagen en navegador real; ejecutar pruebas escritorio/móvil y revisar posición contextual.
+
+
+## Ampliación del plan — Auditoría de correspondencia editorial por imagen
+
+La revisión de MAN-UX-005 se amplía para validar no solo el aspecto visual, sino la fidelidad entre cada imagen, el texto que la explica y el documento fuente.
+
+### Protocolo obligatorio por imagen
+1. Registrar módulo, tema, posición actual, nombre de archivo y texto inmediatamente anterior y posterior.
+2. Identificar qué representa visualmente la imagen (equipo, conector, herramienta, paso, esquema, advertencia o ejemplo).
+3. Localizar en el manual fuente el apartado y paso equivalente. Comparar etiquetas, modelos, colores, pines, secuencias y cualquier dato técnico visible.
+4. Clasificar: correcta; ubicación incorrecta; imagen no correspondiente; secuencia incompleta/desordenada; fuente insuficiente para verificar; o requiere revisión técnica.
+5. Corregir solo con evidencia suficiente. Conservar respaldo y registrar antes/después.
+6. Volver a comprobar que el flujo de lectura y la secuencia no se hayan alterado.
+
+### Fases de auditoría
+- Fase 1 — Sistemas GPS (módulo 2): inventario y cotejo de cada figura de equipos, conectores, pinout y botón de pánico. Detectar y corregir imágenes fuera de su apartado.
+- Fase 2 — Preparación (módulo 3): cotejar formularios, recepción del vehículo, batería, herramientas y secuencias de inspección.
+- Fase 3 — Instalación y seguridad (módulos 4 y 5): cotejar empalmes, terminales, materiales, herramientas, prevención de cortocircuitos y desmontaje.
+- Fase 4 — Señales y relés (módulo 7): cotejar diagramas de relés, configuración estándar, variante Mitsubishi L200 y aplicaciones en motocicletas.
+- Fase 5 — Módulos sin figuras técnicas (1, 6, 8, 9 y 10): confirmar que no haya imágenes omitidas, desplazadas o mal clasificadas.
+- Fase 6 — Validación transversal: revisar 79 figuras, agrupaciones, dimensiones, lectura móvil y desktop; cerrar incidencias.
+
+### Restricción de evidencia de fuente
+documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero el conector de GitHub devuelve contenido vacío al solicitarlo como base64 y no permite extraer su texto o páginas en esta sesión. manual_incompleto.pdf mide 1 byte y no es una fuente legible. Hasta que el PDF principal pueda inspeccionarse, las decisiones basadas en contenido se etiquetarán como verificación estructural/visual del HTML, no como cotejo confirmado con el PDF. No se inventarán correspondencias con la fuente.
