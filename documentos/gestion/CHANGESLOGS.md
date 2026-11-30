@@ -87,3 +87,9 @@
 | 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Añadida ilustración SVG vectorial basada en la primera imagen de la página 1 del PDF: orden de instalación con datos del cliente, vehículo e instalación. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-007/ | MAN-UX-007 | Guardadas copias exactas previas de index.html y assets/css/style.css para comparación y reversión. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-007 | Precisada la descripción del recurso visual: es una recreación SVG vectorial basada en la composición de la primera ilustración del PDF, no un recorte raster exacto. |
+
+| 2026-11-30 | documentos/fuentes/historico/Manual Borrador I.pdf, documentos/fuentes/historico/Manual Borrador II.pdf | MAN-SRC-001 | Restaurados mediante sus blobs originales del historial Git; se conservaron como fuentes históricas separadas para evitar confundirlas con la versión maestra actual. |
+| 2026-11-30 | index.html | MAN-UX-007 | Corregida la portada para utilizar la imagen original de vehículos alineados `assets/images/intro_manual_borrador_i_2.png`; retiradas la orden de trabajo recreada y su referencia. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-007 | Adaptado el tamaño de la imagen horizontal original para escritorio y móvil. |
+| 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Eliminada la ilustración incorrecta de orden de trabajo que no corresponde a la portada del manual. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-008/ | MAN-UX-007 | Guardadas copias exactas de index.html y style.css antes de corregir la imagen de portada. |
