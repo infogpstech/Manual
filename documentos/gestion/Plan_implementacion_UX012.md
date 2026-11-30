@@ -12,7 +12,7 @@ Verificar de manera exhaustiva que la portada y los diez módulos sean legibles 
 6. **Aceptación:** registrar evidencia por viewport y dispositivo. Mantener abierta la tarea si falta una captura o una prueba funcional.
 
 ## Corrección inicial
-En assets/js/navigation.js, evitar sustituir textContent del botón de portada: esa operación elimina el SVG y la etiqueta. Se conserva «Contenido» y el icono, usando aria-label para indicar el estado. En módulos se mantiene la etiqueta visual de apertura/cierre.
+En assets/js/navigation.js, evitar sustituir textContent del botón de portada: esa operación elimina el SVG y la etiqueta. Se conserva «Contenido» y el icono, usando aria-label para indicar el estado. En módulos se mantiene la etiqueta visual de apertura/cierre. En assets/css/style.css, elevar el botón de portada a z-index 65 mientras el panel está abierto, para mantenerlo por encima del overlay (55) y permitir cerrarlo directamente; el panel lateral permanece en z-index 60.
 
 ## Matriz mínima
 | Vista | Anchos | Verificaciones |
