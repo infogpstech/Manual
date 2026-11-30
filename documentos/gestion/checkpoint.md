@@ -120,3 +120,12 @@
 - Fuentes auxiliares consultadas: “Modulo 1.pdf” y presentaciones de Módulo 1 en la biblioteca.
 - El DOCX mencionado por el usuario no está actualmente visible en el árbol del repositorio ni en el listado de DOC/DOCX de la biblioteca. Cotejo integral con DOCX pendiente de disponer del archivo.
 - Siguiente fase: módulos 4 y 5.
+
+## MAN-CP-P4-006 — Fase 3 en curso
+- Fecha: 2026-11-30
+- Rama: redesign/manual-ux-2026-11-30
+- Módulos: 4, 5 y 7 (traslado entre módulos por correspondencia temática).
+- Hallazgo 1: diagrama de relé para motocicleta estaba en la sección Wester Short del módulo 4. Reubicado en módulo 7, sección de relé para motocicletas.
+- Hallazgo 2: lámina de puntas de desarmador estaba después de probador de línea en módulo 5. Reubicada al apartado Desarmadores.
+- Commits relevantes: b1bffec5663f3cd3abcf88d7a751678463b4d92a, 296d047c77e407190430161e9f6099437c41bd31, 170502e9a1e3f1c72ba3b80baafa18a4c62e94d4, 277de71379a27f0af9390ccaf294472a03dc2112.
+- La revisión de fase 3 no está cerrada; quedan imágenes por inspeccionar y cotejo fuente.
