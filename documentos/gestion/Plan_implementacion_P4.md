@@ -108,3 +108,5 @@ documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero e
 - Módulo 4: diagrama de relé para motocicleta estaba mal ubicado dentro de la explicación del empalme Wester Short. Se trasladó al módulo 7, sección “Relay para algunos modelos de motocicletas”, junto al texto que explica su configuración. Se dividió el bloque de texto para que el diagrama quede entre la descripción del caso y su funcionamiento.
 - Módulo 5: la lámina de puntas de desarmador estaba desplazada debajo de la explicación del probador de línea. Se reubicó en el apartado “Desarmadores”.
 - La fase 3 continúa: faltan cotejar visualmente el resto de figuras, confirmar secuencias y verificar contra el documento fuente.
+
+- Hallazgo adicional módulo 4: m2_empalmes_2.png muestra el interruptor corta corriente de motocicleta y también estaba ubicado junto a la secuencia Wester Short. Se trasladó al módulo 7, junto al diagrama de relé para motocicletas. La imagen 3 de la misma serie no pudo visualizarse desde el conector y queda pendiente de identificación; no se reubicó por suposición.
