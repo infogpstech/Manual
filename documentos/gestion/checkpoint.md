@@ -132,3 +132,19 @@
 
 - Hallazgo adicional: fotografía del corta corriente de motocicleta (m2_empalmes_2.png) también retirada de la secuencia Wester Short y colocada junto al diagrama en módulo 7.
 - La imagen m2_empalmes_3.png no pudo inspeccionarse desde el conector; queda pendiente. No se alteró.
+
+## MAN-CP-P4-007 — Auditoría complementaria de estructura y activos
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S01
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Commit base auditado:** 44a25ff66fa9e666982ba53ab48d34dfd54a10b8
+- **Fase:** P4 — Normalización editorial y auditoría visual de imágenes
+- **Tarea:** MAN-UX-005
+- **Estado:** auditoría estática y visual complementaria ejecutada; sin cambios en código. La tarea permanece abierta.
+- **Hallazgos:** 89/89 imágenes sin alt; marcado inválido en módulo 5 (figura de desarmadores dentro del h4 de Probador de línea); Imagen C1 en módulo 3 dentro de párrafo; inventario por módulo desactualizado tras dos traslados al módulo 7.
+- **Inventario:** 79 figuras técnicas + 10 iconos warning; módulo 4 = 15 figuras; módulo 7 = 7 figuras.
+- **Inspección visual:** 22 archivos gráficos accesibles inspeccionados en esta pasada; tres archivos grandes no entregaron contenido íntegro (m2_empalmes_3.png, m2_empalmes_6.png, m2_configuracion_del_relee_4.png).
+- **Archivos documentales:** Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md y CHANGESLOGS.md.
+- **Pruebas:** JavaScript 3/3 compilado en V8; CSS balanceado; 80 rutas únicas de imágenes existentes; 0 rutas de imagen rotas; 0 IDs duplicados; 139 enlaces locales analizados y 0 destinos de archivo inexistentes.
+- **Limitaciones:** no fue posible clonar el repositorio por fallo de resolución DNS en el entorno; no se ejecutó Chromium/Playwright ni se generaron capturas. No se declara validación responsive. El PDF fuente principal sigue sin poder leerse desde el conector.
+- **Siguiente:** obtener copia local y binarios íntegros; terminar revisión de las 79 figuras; corregir HTML de módulos 3 y 5; incorporar alt descriptivos; ejecutar pruebas visuales desktop/móvil y Code Review antes de cerrar la tarea.
