@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup — Auditoría visual de imágenes del manual</title>
+<style>
+:root{font-family:system-ui,Segoe UI,Arial,sans-serif;color:#24282c;background:#f2f3f4;line-height:1.55}
+*{box-sizing:border-box}body{margin:0}.top{background:#fff;border-bottom:1px solid #d9dcdf;padding:24px clamp(16px,4vw,48px);position:sticky;top:0;z-index:5}
+h1{font-size:clamp(1.3rem,2vw,1.9rem);margin:0 0 6px}.sub{color:#5e656b;margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+button{border:1px solid #c9cdd1;background:#fff;padding:8px 12px;border-radius:6px;cursor:pointer;font:inherit}
+main{max-width:1440px;margin:24px auto;padding:0 18px}.module{background:#fff;border:1px solid #d9dcdf;border-radius:10px;margin:18px 0;overflow:hidden}
+.module>summary{padding:15px 18px;font-weight:700;cursor:pointer;background:#f8f9fa}.module-body{padding:18px}
+.module-meta{font-size:.86rem;color:#697078;margin:0 0 14px}
+.sample{border:1px solid #e0e3e5;border-radius:8px;padding:14px;margin:14px 0;min-height:210px;display:flow-root;background:#fff}
+.sample h3{font-size:1rem;margin:0 0 8px;color:#394149}.sample p{margin:0 0 8px;max-width:100%}
+.sample figure{float:left;width:auto;max-width:48%;margin:0 18px 12px 0;padding:8px;background:#f6f7f8;border:1px solid #e0e3e5;border-radius:6px}
+.sample figure img{display:block;width:auto;height:auto;max-width:100%;max-height:340px;object-fit:contain;margin:auto}
+.sample figure figcaption{font-size:.75rem;color:#697078;margin-top:6px;overflow-wrap:anywhere}
+.sample .context{color:#4c5359}.pill{display:inline-block;border-radius:20px;background:#eceff1;padding:2px 8px;font-size:.75rem;margin-right:5px}
+.ratio{color:#697078;font-size:.78rem}
+@media(max-width:700px){.top{position:static}.sample figure{float:none;max-width:100%;margin:0 auto 12px;text-align:center}.sample figure img{max-height:280px;max-width:100%}.module-body{padding:12px}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>Mockup de auditoría visual — imágenes del manual</h1>
+<p class="sub">Vista de inspección con los activos reales de cada módulo. La composición de muestra limita la altura, conserva proporciones y permite que el texto fluya alrededor de la figura en escritorio; en móvil se apila.</p>
+<div class="toolbar"><button id="openAll">Expandir módulos</button><button id="closeAll">Contraer módulos</button><span id="status" class="sub">Cargando módulos e imágenes…</span></div>
+</header>
+<main id="modules"></main>
+<script>
+(async()=>{
+ const root=document.getElementById("modules"),status=document.getElementById("status");
+ let total=0,loaded=0,failed=0;
+ for(let n=1;n<=10;n++){
+  const section=document.createElement("details");section.className="module";section.open=n<=3;
+  const summary=document.createElement("summary");summary.textContent="Módulo "+n+" — cargando…";section.append(summary);
+  const body=document.createElement("div");body.className="module-body";section.append(body);root.append(section);
+  try{
+   const url=new URL("../../../modulos/modulo"+n+".html",location.href);
+   const response=await fetch(url);if(!response.ok)throw new Error("HTTP "+response.status);
+   const html=await response.text(),doc=new DOMParser().parseFromString(html,"text/html");
+   const moduleTitle=doc.querySelector("header h1")?.textContent.trim()||("Módulo "+n);
+   const images=[...doc.querySelectorAll(".img-container img:not(.warning-icon)")];
+   summary.textContent=moduleTitle+" — "+images.length+" imágenes técnicas";
+   const meta=document.createElement("p");meta.className="module-meta";meta.textContent=images.length+" figuras encontradas · "+(images.length?"Revisar contexto, tamaño, orientación y secuencias.":"No contiene figuras técnicas insertadas.");body.append(meta);
+   images.forEach((source,index)=>{
+    total++;
+    const sample=document.createElement("article");sample.className="sample";
+    const heading=document.createElement("h3");heading.textContent="Figura "+(index+1);
+    const figure=document.createElement("figure"),img=document.createElement("img");
+    const src=source.getAttribute("src");img.src=new URL(src,url).href;img.alt=source.getAttribute("alt")||"Imagen técnica del módulo "+n;
+    const caption=document.createElement("figcaption");caption.textContent=src.split("/").pop();
+    const ratio=document.createElement("div");ratio.className="ratio";img.addEventListener("load",()=>{loaded++;ratio.textContent=img.naturalWidth+" × "+img.naturalHeight+" px · "+(img.naturalWidth>img.naturalHeight?"Horizontal":img.naturalWidth<img.naturalHeight?"Vertical":"Cuadrada");status.textContent=loaded+" de "+total+" imágenes cargadas"+(failed?" · "+failed+" fallidas":"");});
+    img.addEventListener("error",()=>{failed++;ratio.textContent="No se pudo cargar el archivo";status.textContent=loaded+" cargadas · "+failed+" fallidas";});
+    figure.append(img,caption,ratio);
+    const parent=source.closest(".img-container");
+    let previous=parent?.previousElementSibling,next=parent?.nextElementSibling;
+    const getText=el=>el?.innerText?.trim().replace(/\s+/g," ").slice(0,900)||"";
+    let context=getText(previous)||getText(next)||"No se encontró texto inmediato; revisar ubicación respecto al tema.";
+    const contextEl=document.createElement("p");contextEl.className="context";contextEl.textContent=context;
+    sample.append(heading,figure,contextEl);body.append(sample);
+   });
+  }catch(error){summary.textContent="Módulo "+n+" — error al cargar";body.textContent=String(error);}
+ }
+ document.getElementById("openAll").onclick=()=>document.querySelectorAll(".module").forEach(x=>x.open=true);
+ document.getElementById("closeAll").onclick=()=>document.querySelectorAll(".module").forEach(x=>x.open=false);
+ status.textContent="Inventario listo: "+total+" imágenes técnicas detectadas. Las dimensiones se muestran al cargar cada imagen.";
+})();
+</script>
+</body></html>
