@@ -117,3 +117,45 @@
 | 2026-11-30 | 5 — Seguridad y herramientas | m1_herramientas_necesarias_2.png | La imagen muestra tipos de puntas de desarmador; aparecía después de la explicación del probador de línea y antes de la navaja/cutter. | Movida al apartado “Desarmadores”, inmediatamente antes de “Probador de línea”. | Corregido en 277de71 |
 
 | 2026-11-30 | 4 — Arnés y empalmes / 7 — Señales y relés | m2_empalmes_2.png | La imagen muestra el interruptor corta corriente de una motocicleta y estaba agrupada con el texto e imágenes del empalme Wester Short. | Trasladada al módulo 7, junto al diagrama de relé de motocicleta y su explicación. | Corregido en bad29b6 / b9d51be |
+
+## Auditoría complementaria MAN-UX-005 — revisión de estructura, accesibilidad y activos — 2026-11-30
+
+| Archivo / alcance | Líneas | Hallazgo | Impacto | Estado |
+|---|---:|---|---|---|
+| modulos/modulo1.html | 439 | El icono warning no tiene atributo alt. | Accesibilidad para lectores de pantalla. | Confirmado |
+| modulos/modulo2.html | 70–349 | Las 15 etiquetas img del módulo carecen de alt (13 figuras técnicas y 2 iconos warning). | Las figuras no tienen descripción alternativa accesible. | Confirmado |
+| modulos/modulo3.html | 73–312 | Las 22 etiquetas img carecen de alt (19 figuras técnicas y 3 iconos warning). | Las figuras no tienen descripción alternativa accesible. | Confirmado |
+| modulos/modulo4.html | 104–267 | Las 16 etiquetas img carecen de alt (15 figuras técnicas y 1 icono warning). | Las figuras no tienen descripción alternativa accesible. | Confirmado |
+| modulos/modulo5.html | 46–298 | Las 27 etiquetas img carecen de alt (25 figuras técnicas y 2 iconos warning). | Las figuras no tienen descripción alternativa accesible. | Confirmado |
+| modulos/modulo7.html | 77–171 | Las 7 etiquetas img carecen de alt; todas son figuras técnicas. | Diagramas y fotografías sin descripción alternativa. | Confirmado |
+| modulos/modulo9.html | 36 | El icono warning no tiene atributo alt. | Accesibilidad. | Confirmado |
+| modulos/modulo5.html | 45–49 | El contenedor de la lámina de puntas de desarmador está insertado entre la apertura y el cierre de un h4 que debería titular “Probador de línea”. El bloque div dentro del encabezado produce marcado HTML inválido y deja el texto “Probador de línea” sin estructura de encabezado fiable. | Jerarquía semántica y asociación de la imagen con el apartado Desarmadores. | Requiere corrección puntual |
+| modulos/modulo3.html | 183–185 | La figura de la Imagen C1 aparece dentro de un párrafo en el código fuente. El navegador puede autocerrar el párrafo al encontrar el div. | Marcado no válido y diferencias potenciales entre DOM fuente y DOM interpretado. | Requiere normalización |
+| documentos/gestion/Auditoría.md | tabla de inventario MAN-UX-005 | Los conteos de módulos 4 y 7 no reflejan los dos traslados recientes: el módulo 4 conserva 15 figuras técnicas y el módulo 7 contiene 7. | La trazabilidad del inventario por módulo queda desactualizada aunque el total global continúe siendo 79. | Corregido en este registro |
+
+### Recuento verificado en el estado actual de la rama
+- Módulo 1: 0 figuras técnicas / 1 warning.
+- Módulo 2: 13 figuras técnicas / 2 warning.
+- Módulo 3: 19 figuras técnicas / 3 warning.
+- Módulo 4: 15 figuras técnicas / 1 warning.
+- Módulo 5: 25 figuras técnicas / 2 warning.
+- Módulo 6: 0 / 0.
+- Módulo 7: 7 figuras técnicas / 0 warning.
+- Módulo 8: 0 / 0.
+- Módulo 9: 0 / 1 warning.
+- Módulo 10: 0 / 0.
+- Total: 79 figuras técnicas, 10 iconos warning y 89 etiquetas img. Las 89 etiquetas carecen de alt. Se localizaron 84 archivos en assets/images; 80 rutas únicas son referenciadas por las páginas de módulos y no se detectaron rutas locales inexistentes. Los cuatro archivos de imagen no referenciados por módulos son los dos recursos introductorios y los dos logos; el logo del portal sí se usa desde index.html.
+
+### Inspección visual directa de esta pasada
+Se inspeccionaron directamente 22 archivos gráficos accesibles y su contexto HTML, principalmente de los módulos 2, 3, 4, 5 y 7. Entre las correspondencias observadas: conector GV300 de 16 pines; esquema de ignición LOCK/ACC/IGN/START; relé y distribución de pines; esquema de relé de motocicleta; interruptor corta corriente de motocicleta; empalmes, torsión y encintado; puntas de desarmador y herramientas de medición/protección. Esta muestra no equivale a la revisión de las 79 figuras.
+
+### Activos que siguen sin inspección visual
+El conector devuelve contenido vacío al solicitar los archivos grandes m2_empalmes_3.png, m2_empalmes_6.png y m2_configuracion_del_relee_4.png. No se presume que estén dañados ni se aprueba su contenido; quedan pendientes de inspección mediante descarga local o un mecanismo de lectura de binarios que conserve el archivo íntegro. El PDF principal Manual Borrador.pdf sigue sin poder leerse desde el conector, por lo que no se declara cotejo contra la fuente original.
+
+### Pruebas ejecutadas y limitaciones
+- Compilación sintáctica en V8 de assets/js/main.js, assets/js/navigation.js y assets/js/image-layout.js: PASS.
+- Balance de llaves de assets/css/style.css: 0; sin cierres negativos.
+- Comprobación estática de las 89 referencias img: 80 rutas únicas existentes; 0 referencias locales de imagen rotas.
+- IDs duplicados detectados en los diez módulos: 0.
+- Enlaces locales analizados en los diez módulos: 139; referencias a archivos inexistentes: 0.
+- No se ejecutó navegador local ni se generaron capturas: el entorno dispone de Chromium, pero no pudo obtener el repositorio por falta de resolución DNS de GitHub y no hay una copia de trabajo local montada. No se declara prueba responsive ni aceptación visual en navegador.
