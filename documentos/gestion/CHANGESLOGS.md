@@ -114,3 +114,8 @@
 | 2026-11-30 | assets/css/style.css | MAN-UX-010 | Botón compacto, título centrado y portada de una columna con reglas adaptables. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-010/ | MAN-UX-010 | Respaldos previos de index.html y style.css creados antes de implementación. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-010 | Registradas comprobaciones estáticas; prueba visual de navegador pendiente. |
+
+
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-UX-011 | Registrada tarea independiente para verificar el centrado del título principal de portada en escritorio, tablet y móvil. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_UX011.md | MAN-UX-011 | Añadido plan de auditoría, verificación visual responsive, corrección controlada y criterios de aceptación del título en dos líneas. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-011 | Registrada inspección estática del h1 y reglas CSS; centrado declarado en código, prueba visual real pendiente. |
