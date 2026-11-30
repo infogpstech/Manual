@@ -52,3 +52,6 @@
 | 2026-11-30 | modulos/modulo2.html | MAN-UX-005 / Fase 1 | Reubicada m1_modelos_de_gps_y_sus_funciones_5.png: el conector GV300 de 16 pines estaba debajo del bloque GV75W y ahora acompaña el apartado de conectores/pinout de la serie GV300. |
 | 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Ampliado el plan con protocolo de verificación por imagen y seis fases de auditoría editorial y visual. |
 | 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado hallazgo confirmado en módulo 2, corrección aplicada y limitación temporal de acceso al PDF fuente. |
+
+| 2026-11-30 | modulos/modulo2.html | MAN-UX-005 / Fase 1 | Reubicada m2_boton_de_panico_3.png: la fotografía de empalme quedó junto a la explicación de conexión del pulsador, separada de las imágenes de ubicaciones físicas. |
+| 2026-11-30 | Auditoría MAN-UX-005 | Fase 1 | Revisión visual de las 13 figuras técnicas del módulo 2; dos ubicaciones incorrectas corregidas y documentadas. Cotejo del PDF y responsive siguen pendientes. |
