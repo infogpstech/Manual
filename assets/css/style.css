@@ -100,3 +100,9 @@
 .cover-brand{justify-content:center;margin-bottom:20px}
 .cover-visual{max-width:820px;width:100%;margin:0 auto}
 @media(max-width:760px){.cover-page{gap:18px}.cover-copy h1{font-size:clamp(1.85rem,8vw,2.65rem)}.portal-toc-toggle{padding:5px 9px}}
+
+/* Evita el desplazamiento del documento mientras el índice lateral móvil está abierto. */
+@media(max-width:850px){
+ body.manual-menu-open{overflow:hidden;touch-action:none}
+ .toc-load-warning{padding:10px;border-left:3px solid #8a6d3b;background:#faf7ef;color:#51452f;font-size:.9rem}
+}
