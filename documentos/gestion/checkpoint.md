@@ -440,3 +440,13 @@
 ### MAN-CP-UX-012-007 — estado ARIA responsive del panel
 - Se detectó que aria-hidden=true al inicializar ocultaba semánticamente el panel también en escritorio, donde permanece visible. Se corrigió según breakpoint y se añadió limpieza del estado móvil al cambiar a escritorio. Respaldo: documentos/gestion/respaldo_MAN-UX-012-20261130/navigation_antes_aria_desktop.js.
 - Pruebas reales con lector de pantalla y cambio de orientación siguen pendientes.
+
+### MAN-CP-SRC4-001 — corrección editorial puntual del módulo 5
+- **Fecha:** 2026-11-30
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Tarea:** MAN-SRC-004 / MAN-UX-001
+- **Estado:** aplicadas cinco correcciones ortográficas/gramaticales evidentes en módulo 5; no se modificaron recomendaciones eléctricas ni contenido de seguridad.
+- **Archivos:** `modulos/modulo5.html`; respaldo exacto `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_correccion_editorial.html`; auditoría, tareas y changelog actualizados.
+- **Pruebas:** coincidencia de los cinco textos objetivo antes de la edición; respaldo creado antes de modificar; cambios limitados a esos fragmentos.
+- **Pendientes:** cotejar numeración 6/8/9/8.1 con fuente maestra; resolver encabezados sin desarrollo; revisar estructura semántica y contenido técnico contra fuente; prueba visual real pendiente.
+- **Siguiente:** continuar auditoría detallada del módulo 5 y seguir con el cotejo de contenido/figuras sin completar huecos por inferencia.
