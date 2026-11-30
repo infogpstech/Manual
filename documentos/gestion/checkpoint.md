@@ -311,3 +311,14 @@
 - Auditoría previa y plan registrados; respaldo de index.html y style.css creado en respaldo_MAN-UX-010.
 - Implementación y validación aún pendientes al momento de este checkpoint.
 - main no se modifica.
+
+
+## MAN-CP-UX-010-002 — Implementación editorial de portada
+- **Fecha:** 2026-11-30; sesión MAN-20261130-S04; rama redesign/manual-ux-2026-11-30.
+- **Tarea:** MAN-UX-010; fase: implementación y revisión estática.
+- **Resultado:** botón «Contenido» con icono hamburger; título centrado en dos líneas; subtítulo actualizado y tres textos retirados. CSS compacto y adaptable.
+- **Archivos:** index.html, assets/css/style.css, documentos/gestion/Auditoría.md, Tareas_activas.md, Plan_implementacion_P1.md, CHANGESLOGS.md, checkpoint.md; respaldos index.html.bak y style.css.bak.
+- **Commits de implementación:** 0f29b127e3135ee340fe5f6d3ab495f5e8a81fee (HTML), 4abbc43d695be7ec6e4d958a3a0de9169912601c (CSS).
+- **Pruebas:** 8/8 comprobaciones estáticas. Sin prueba real de navegador.
+- **Pendientes:** validar visualmente y funcionalmente portada/panel en navegador real, móvil y escritorio.
+- **main:** no se modificó.
