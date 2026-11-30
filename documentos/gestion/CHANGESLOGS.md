@@ -125,3 +125,5 @@
 
 | 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Corregido el cambio de texto que reemplazaba el contenido completo del botón de portada al abrir/cerrar el panel; se conserva el icono SVG y la etiqueta «Contenido», con estado accesible mediante aria-label. Prueba real pendiente. |
 | 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, Plan_implementacion_UX012.md | MAN-UX-012 | Registrada auditoría móvil/funcional de portada, botones, panel lateral, índice, acordeones, enlaces, foco, scroll y matriz responsive; documentados hallazgos estáticos y pruebas pendientes. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Ampliado cotejo del módulo 2 con Parte I y tablas fuente; inspeccionadas visualmente figuras GV300 (pinout), GV58LAU y GV75W. Registradas brechas de guía rápida, protocolo de equipos obsoletos y afirmaciones técnicas sin respaldo suficiente. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Añadida revisión estática del JavaScript y CSS de navegación móvil; la corrección del botón de portada está aplicada, pero la aceptación visual/funcional sigue pendiente. |
