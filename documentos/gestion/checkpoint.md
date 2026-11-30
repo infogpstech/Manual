@@ -293,3 +293,13 @@
 - **Pruebas:** ZIP y archivos de extracción comprobados; no se realizó cotejo completo HTML ni navegador.
 - **Pendientes:** mapa de correspondencia fuente-HTML, revisión de figuras/tablas, auditoría de contenido y plan de correcciones.
 - **Siguiente:** cotejo por módulo y priorización de discrepancias, sin alterar fuentes originales.
+
+
+## MAN-CP-SRC2-003 — matriz de cobertura preliminar
+- **Fecha:** 2026-11-30; rama redesign/manual-ux-2026-11-30.
+- **Avance:** contraste estructural entre los siete DOCX recuperados y diez módulos web; matriz preliminar añadida a Auditoría.md, Plan_implementacion_SRC2.md y Tareas_activas.md.
+- **Temas identificados:** fundamentos/modelos, herramientas, recepción, arnés y conexiones, escenarios Smart Key/compatibilidad, pruebas y diagnóstico, desinstalación/reactivación y casos especiales. No se declara cobertura completa ni ausencia definitiva de contenido; cada sección requiere cotejo detallado y visual.
+- **Prioridad:** módulos breves 6, 8, 9 y 10 frente a los capítulos extensos de fuente; comprobar asignación y contenido en vez de inferir por tamaño.
+- **Seguridad:** revisión de procedimientos de bloqueo/inmovilización, acceso a circuitos y dispositivos de audio condicionada a compatibilidad, autorización, consentimiento y controles de seguridad; evitar convertir el cotejo en guía de intervención no autorizada.
+- **Archivos de control actualizados:** Auditoría.md, Plan_implementacion_SRC2.md, Tareas_activas.md. Fuente intacta y main sin modificar.
+- **Siguiente:** cotejo granular de módulos 6/8/9/10, asignación de capítulos/figuras, matriz de omisiones y redundancias; posteriormente revisar módulos 1–5 y 7.
