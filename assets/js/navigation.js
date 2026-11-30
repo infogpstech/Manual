@@ -68,6 +68,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       event.preventDefault();
       history.pushState(null, "", targetUrl.hash);
       navigateToHash();
+      updateActiveLink();
     }
   });
   function navigateToHash() {
