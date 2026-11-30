@@ -71,3 +71,6 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Fase 2 — módulo 3: inspección de 19 figuras técnicas; una ubicación incorrecta corregida (diagrama de ignición, Imagen C1). Dos imágenes exteriores no pudieron inspeccionarse por respuesta vacía del conector; pendientes de validación.
 - Se localizaron fuentes auxiliares de módulo 1 en la biblioteca (PDF y presentaciones), pero no se encontró el DOCX indicado en el repositorio ni en el listado de DOC/DOCX de la biblioteca. Solicitarlo/adjuntarlo cuando esté disponible para cotejo completo.
 - Fase 3 — módulos 4 y 5: siguiente.
+
+- Fase 3 — módulos 4 y 5: en curso. Dos discrepancias confirmadas y corregidas: diagrama de relé para motocicleta (módulo 4 → módulo 7) y lámina de puntas de desarmador (módulo 5 → apartado Desarmadores).
+- Próximo: terminar revisión individual de las demás figuras de módulos 4 y 5 y validar los cambios de secuencia.
