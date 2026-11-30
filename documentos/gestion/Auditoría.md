@@ -481,3 +481,7 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - main.js asigna aria-expanded y aria-controls a los acordeones y responde al evento click; los botones nativos permiten activación por teclado. La función openSection abre el panel y actualiza el acordeón asociado.
 - No se ha probado todavía la navegación generada en vivo, los diez fetch simultáneos, el hash, la interacción táctil, el scroll del panel, el foco, el comportamiento de historial ni la presentación visual en viewport real.
 - Conclusión: consistencia estructural estática 10/10; aceptación funcional/visual pendiente.
+### MAN-UX-012 — hallazgo de capas del panel de portada
+- Se detectó una segunda incidencia funcional en el panel de la portada: el botón .portal-toc-toggle tiene z-index 50 mientras que la capa de fondo .portal-layout.nav-open:after tiene z-index 55. Al abrir el panel, la capa puede quedar por encima del propio botón e interceptar el toque; el panel se cierra al tocar el fondo, pero no mediante el mismo botón.
+- Corrección estática aplicada en assets/css/style.css: en estado abierto, .portal-layout.nav-open .portal-toc-toggle eleva su z-index a 65, por encima del fondo (55) y del panel lateral (60), para permitir el cierre directo desde el control.
+- Requiere prueba táctil real para confirmar que el botón permanece visible, alcanzable y no tapa contenido del panel en 320–430 px ni en escritorio.
