@@ -56,3 +56,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Implementación:** reglas CSS globales con altura máxima 340 px en escritorio y 280 px en móvil, ancho automático, límite de ancho 56% para figuras individuales en escritorio, texto fluido alrededor, grupos consecutivos en secuencia y apilado móvil. Nuevo `assets/js/image-layout.js` cargado en los diez módulos. Respaldos exactos de CSS y diez HTML en `documentos/gestion/respaldo_MAN-UX-005/`.
 - **Verificación estática:** 79 imágenes técnicas y 10 iconos warning contabilizados; 80 archivos referenciados existen; scripts JS y mockup compilan; diez módulos cargan el script de distribución.
 - **Pendientes:** revisar las 79 figuras en mockup con navegador, confirmar posición semántica y legibilidad de diagramas, probar escritorio/móvil, completar CodeReview y comparación final.
+
+
+## MAN-UX-005 — Auditoría de correspondencia por imagen
+- Estado: En curso; ejecución por fases.
+- Fase 1: módulo 2 inspeccionado parcialmente; se corrigió la ubicación de m1_modelos_de_gps_y_sus_funciones_5.png, que representa el conector GV300 de 16 pines y estaba junto al apartado GV75W.
+- Fases siguientes: módulo 3; módulos 4 y 5; módulo 7; módulos sin imágenes técnicas; revisión transversal responsive.
+- Cotejo con fuente: pendiente de acceso legible a Manual Borrador.pdf. El segundo PDF de fuentes tiene 1 byte y no puede utilizarse.
+- Criterio: no declarar una imagen como correcta solo por existir o cargar; comprobar tema, contenido visual, secuencia y referencia fuente.
