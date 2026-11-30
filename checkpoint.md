@@ -8,10 +8,12 @@
 
 ## Registro
 - **Sesión:** MAN-20261130-S01
-- **Checkpoint:** MAN-CP-P1-001
+- **Checkpoint:** MAN-CP-P1-002
 - **Fase:** P1 — Rediseño y normativa
-- **Tarea:** MAN-UX-001 / MAN-UX-002
-- **Estado:** Implementación inicial de normas y portal/CSS
+- **Tareas:** MAN-UX-001 y MAN-UX-002
+- **Estado:** Documentación de normas implementada; portal, CSS compartido, encabezados de módulos y comportamiento ARIA de acordeones mejorados. Implementación parcial de P1.
 - **Rama:** redesign/manual-ux-2026-11-30
-- **Pendientes:** cotejo del PDF fuente, anchors y QR/video; beta móvil y escritorio.
-- **Siguiente:** pruebas estáticas, CodeReview y completar la mejora visual de módulos.
+- **Archivos:** index.html, style.css, main.js, modulo1.html–modulo10.html, Auditoría.md, CHANGESLOGS.md, documentos/Normas_repositorio.md, documentos/Plan_implementacion_P1.md, documentacion/Tareas_activas.md.
+- **Pruebas:** inspección de código y commits; no ejecutado CLI/browser ni deployment.
+- **Pendientes:** validar fuente documental, corregir TOC y anchors en profundidad, ajustar imagen por referencia fuente, identificar QRs y links YouTube para reemplazo, ejecutar pruebas locales y beta responsiva.
+- **Siguiente:** verificación de enlaces y cotejo fuente; finalizar implementación tras pruebas.
