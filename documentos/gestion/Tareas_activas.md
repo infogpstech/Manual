@@ -195,3 +195,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Implementación:** index.html y assets/css/style.css actualizados; cambios comparados conceptualmente con respaldos exactos.
 - **Pruebas estáticas:** 8/8 comprobaciones de requisitos satisfechas.
 - **Pendiente:** prueba visual/funcional real del panel en móvil y escritorio.
+
+
+
+## MAN-UX-011 — Verificación del centrado del título principal
+- **Fase:** Auditoría visual y validación responsive de portada.
+- **Estado:** Registrada; auditoría estática inicial realizada; prueba visual pendiente.
+- **Requisito solicitado:** el título debe presentarse centrado en dos líneas: «Manual de capacitación» y «Técnica».
+- **Alcance:** portada `index.html`; reglas `.cover-page`, `.cover-copy` y `.cover-copy h1` en `assets/css/style.css`.
+- **Criterios de aceptación:** ambas líneas comparten eje central; alineación respecto a la portada en escritorio, tablet y móvil; sin desbordamiento, recorte ni desplazamiento; mantener jerarquía y legibilidad; no duplicar reglas ni modificar elementos ajenos.
+- **Auditoría inicial:** HTML contiene el h1 con salto de línea explícito y span para «Técnica». CSS define `text-align:center`, `margin:0 auto`, contenedor centrado y media query móvil. La evidencia estática confirma intención de centrado, pero no demuestra el resultado visual en navegador.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX011.md`.
+- **Pendientes:** prueba visual en escritorio, tablet y móvil; comprobar el eje común de ambas líneas, escalado, interlineado y ausencia de desplazamiento. Corregir solo si la prueba detecta una diferencia.
