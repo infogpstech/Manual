@@ -296,3 +296,29 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Limitación:** la inspección de código no demuestra el centrado visual real ni permite descartar efectos de viewport, fuentes, zoom o estilos de navegador. No se dispone de prueba de navegador/capturas en esta auditoría.
 - **Hallazgo/acción:** mantener la tarea abierta para prueba visual en escritorio, tablet y móvil. Si la alineación es correcta, documentar evidencia y cerrar sin cambios CSS; si falla, respaldar y corregir únicamente la regla responsable.
 - **Plan:** `Plan_implementacion_UX011.md`.
+
+
+## MAN-SRC-002 — Cotejo granular del módulo 1 con Parte I y PDF — 2026-11-30
+**Alcance de esta pasada:** contenido textual y estructura del módulo 1; fuentes cotejadas: `Manual Borrador_parte I.docx.txt` y `Manual Borrador.pdf.txt` extraídos del artefacto verificado. No se modificó el HTML ni las fuentes originales.
+
+### Correspondencias localizadas
+- El módulo 1 contiene control de versiones, presaberes, configuración SMS, comparación GPS/rastreador, conceptos de GNSS/GSM/LTE/LBS, glosario, magnitudes eléctricas, Ley de Ohm, señales BAT+/IGN, señales analógicas/digitales/PWM y fusibles.
+- Parte I contiene el bloque de presaberes, conceptos y competencias, modelos GPS, herramientas, protocolo, recepción, preinstalación e instalación. Estos últimos bloques se distribuyen en otros módulos web y deben cotejarse en sus respectivos turnos; no se consideran ausentes del manual por no estar en módulo 1.
+- Los temas de GNSS, transmisión móvil, IMEI/ICCID, APN y términos operativos tienen correspondencia parcial en el contenido visible del módulo 1.
+
+### Hallazgos y discrepancias verificables
+1. **Introducción:** Parte I contiene una introducción editorial independiente. En el cuerpo inspeccionado del módulo 1 aparece el encabezado «Introducción», pero el texto visible pasa al control de versiones y al presaber; no se localizó el texto introductorio equivalente. Confirmar si fue omitido intencionalmente o si debe reincorporarse.
+2. **Fundamentos GPS:** la fuente explica el cálculo de posición por diferencias de tiempo entre señales satelitales y la sincronización de tiempo. El módulo web explica GNSS y posicionamiento híbrido, pero no se localizó una explicación equivalente de la medición temporal/sincronización. Cotejo pendiente de contexto técnico y nivel didáctico.
+3. **Componentes del sistema:** la fuente distingue módulo receptor, antena GNSS, antena GSM/LTE y plataforma. El módulo web describe estos componentes de forma distribuida dentro de su explicación de arquitectura; revisar si la descripción y la función de cada elemento quedan completas y sin confundir antena GNSS con módem celular.
+4. **Competencias previas:** la fuente enumera siete competencias (electricidad, sistemas del vehículo, herramientas, diagramas, seguridad, comunicación/documentación y diagnóstico). El módulo web contiene una explicación general de electrónica y sistemas del vehículo, pero no se localizó una lista equivalente completa. Verificar si las competencias se trasladaron a módulos de herramientas/recepción o si falta un resumen en presaberes.
+5. **Glosario:** la fuente contiene definiciones operativas para instalación, desinstalación, reinstalación, traspaso, revisión por falla, revisión preventiva, bloqueo, apertura, botón de pánico, ubicación y pruebas. La web incluye términos adicionales (p. ej. homologación) y redacciones distintas. Se detectan numeraciones repetidas/saltos en el bloque web (14, 16, 17, 17, 18) y términos que deben armonizarse con la fuente. No corregir numeración ni definiciones hasta completar cotejo de todos los términos y determinar el glosario maestro.
+6. **Terminología:** alternancia entre «GPS», «rastreador», «tracker», «relay/relé», «switch/interruptor» y expresiones de inglés/español. Registrar para normalización transversal, sin reemplazos masivos antes de validar nombres de modelos y etiquetas de fabricantes.
+7. **Configuración SMS:** la web presenta comandos de ejemplo AT para APN, servidor y frecuencia que no aparecen como bloque equivalente en el índice inicial de Parte I. Validar contra fuente PDF completa y manuales de fabricante antes de conservarlos como instrucción genérica; deben identificarse como ejemplos dependientes del modelo/firmware si se confirman.
+8. **Señales críticas:** la web contiene la indicación «No usar para reporte de ignición» asociada a PWM y recomienda Add-a-Fuse. La fuente de presaberes no contiene ese mismo resumen. Validar exactitud y contexto en capítulos técnicos y documentación del fabricante antes de editar o ampliar.
+
+### Estado de aceptación del módulo 1
+- Texto y estructura: cotejo parcial; no aprobado todavía.
+- Tablas y elementos visuales: revisión específica pendiente.
+- Enlaces, anchors y lectura responsive: pendiente de beta.
+- Cambios de contenido: ninguno aplicado en esta pasada.
+- Próximo paso: cotejar módulo 2 contra el apartado II de Parte I y las figuras/tablas asociadas, conservando una lista individual de hallazgos y evidencia.
