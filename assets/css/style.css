@@ -103,6 +103,6 @@
 
 /* Evita el desplazamiento del documento mientras el índice lateral móvil está abierto. */
 @media(max-width:850px){
- body.manual-menu-open{overflow:hidden;touch-action:none}
+ body.manual-menu-open{overflow:hidden}
  .toc-load-warning{padding:10px;border-left:3px solid #8a6d3b;background:#faf7ef;color:#51452f;font-size:.9rem}
 }
