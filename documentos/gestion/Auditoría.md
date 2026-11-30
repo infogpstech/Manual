@@ -21,3 +21,15 @@
 | 2026-11-30 | modulo1-10.html | Encabezados largos/genéricos. | Navegación y legibilidad. | Parcial |
 | 2026-11-30 | documentos/Manual Borrador.pdf | Fuente pesada no inspeccionada visualmente desde esta sesión. | Cotejo de contenido e imágenes pendiente. | Beta |
 | 2026-11-30 | documentos/manual.pdf | Archivo de 1 byte en el árbol. | Fuente ilegible. | Pendiente |
+
+
+## Auditoría MAN-UX-004 — Navegación global y panel lateral — 2026-11-30
+| Fecha | Archivo | Hallazgo | Dependencias / impacto | Estado |
+|---|---|---|---|---|
+| 2026-11-30 | modulos/modulo1.html | La tabla de contenido está dentro del acordeón inicial «Cubierta y Tabla de Contenido» y mezclada con el control de versiones y presaberes. | Duplica contenido, ocupa espacio de lectura y no ofrece navegación persistente. | Pendiente de separar sin eliminar el control documental ni los presaberes |
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Las páginas son independientes y carecen de estructura compartida de navegación lateral. | Requiere un shell de navegación consistente y rutas relativas entre módulos. | Pendiente |
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | La mayoría de los temas se representan con botones .accordion y paneles .panel; módulos 6 y 10 contienen apartados directos sin paneles. | Un índice que solo busque .panel no puede localizar todos los temas. | Pendiente: admitir paneles y secciones directas |
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Los botones de acordeón no tienen identificadores estables propios; los identificadores existentes pertenecen a paneles y algunos apartados directos carecen de id. | Enlaces profundos y navegación entre páginas pueden fallar si no se asignan destinos estables. | Pendiente |
+| 2026-11-30 | assets/js/main.js | El script solo inicializa acordeones y la función openSection(id); no procesa enlaces globales, hash inicial ni navegación móvil. | No puede dirigir al usuario desde un índice global hasta el tema de otra página. | Pendiente |
+| 2026-11-30 | assets/css/style.css | No hay layout de dos columnas, sidebar fijo/colapsable ni reglas responsive para panel de navegación. | La navegación solicitada no está soportada por el diseño actual. | Pendiente |
+| 2026-11-30 | index.html | El portal funciona como selector de módulos, separado de las páginas de contenido. | Debe mantenerse como punto de entrada y no confundirse con el índice temático lateral. | Sin cambio funcional previsto |
