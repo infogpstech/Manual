@@ -7,7 +7,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
   if (!sidebar || !toc || !toggle || !layout) return;
 
-  sidebar.setAttribute("aria-hidden", "true");
+  const isMobileNav = () => window.matchMedia("(max-width: 850px)").matches;
+  sidebar.setAttribute("aria-hidden", isMobileNav() ? "true" : "false");
 
   const moduleFiles = Array.from({ length: 10 }, (_, index) => index + 1);
   const pages = await Promise.all(moduleFiles.map(async (number) => {
@@ -67,7 +68,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     sidebar.classList.remove("is-open");
     layout.classList.remove("nav-open");
     document.body.classList.remove("manual-menu-open");
-    sidebar.setAttribute("aria-hidden", "true");
+    sidebar.setAttribute("aria-hidden", isMobileNav() ? "true" : "false");
     updateToggleState(false);
     if (restoreFocus) toggle.focus();
   };
@@ -150,6 +151,17 @@ document.addEventListener("DOMContentLoaded", async () => {
         event.preventDefault();
         first.focus();
       }
+    }
+  });
+  window.addEventListener("resize", () => {
+    if (!isMobileNav()) {
+      sidebar.classList.remove("is-open");
+      layout.classList.remove("nav-open");
+      document.body.classList.remove("manual-menu-open");
+      sidebar.setAttribute("aria-hidden", "false");
+      updateToggleState(false);
+    } else if (!sidebar.classList.contains("is-open")) {
+      sidebar.setAttribute("aria-hidden", "true");
     }
   });
   window.addEventListener("hashchange", () => { navigateToHash(); updateActiveLink(); });
