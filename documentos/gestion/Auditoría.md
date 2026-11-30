@@ -33,3 +33,14 @@
 | 2026-11-30 | assets/js/main.js | El script solo inicializa acordeones y la función openSection(id); no procesa enlaces globales, hash inicial ni navegación móvil. | No puede dirigir al usuario desde un índice global hasta el tema de otra página. | Pendiente |
 | 2026-11-30 | assets/css/style.css | No hay layout de dos columnas, sidebar fijo/colapsable ni reglas responsive para panel de navegación. | La navegación solicitada no está soportada por el diseño actual. | Pendiente |
 | 2026-11-30 | index.html | El portal funciona como selector de módulos, separado de las páginas de contenido. | Debe mantenerse como punto de entrada y no confundirse con el índice temático lateral. | Sin cambio funcional previsto |
+
+
+## Auditoría de verificación MAN-UX-004 — 2026-11-30
+| Fecha | Archivo | Hallazgo / comprobación | Impacto | Resultado |
+|---|---|---|---|---|
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Se incorporó una estructura compartida con sidebar, botón móvil y región de navegación en cada página. | Navegación consistente en todos los módulos. | Implementado; estructura estática verificada |
+| 2026-11-30 | assets/js/navigation.js | Genera grupos por módulo y enlaces a temas detectados desde botones .accordion; asigna IDs deterministas, gestiona hash, apertura de paneles, selección activa y cierre móvil. | Navegación temática entre páginas y enlaces profundos. | Implementado; revisión de código pendiente de prueba de navegador |
+| 2026-11-30 | assets/css/style.css | Añadidos layout de dos columnas, sidebar sticky, estados de enlace y menú móvil con backdrop. | Lectura adaptable a escritorio y móvil. | Implementado; prueba visual pendiente |
+| 2026-11-30 | modulos/modulo1.html | Eliminada la lista de contenido interna; se conserva control de versiones y presaberes. | Evita duplicación del índice y libera el contenido del módulo. | Verificado por inspección |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-004/ | Respaldos exactos de style.css, main.js y diez páginas HTML. | Reversibilidad y comparación post-cambio. | Creado |
+| 2026-11-30 | Navegación global | Validación estructural: diez páginas con un shell/sidebar/toggle/TOC y ambos scripts; hash y apertura de acordeón revisados en código. | Integridad del layout y rutas. | Parcial; navegador real pendiente |
