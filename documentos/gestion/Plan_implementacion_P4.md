@@ -88,3 +88,10 @@ La revisión de MAN-UX-005 se amplía para validar no solo el aspecto visual, si
 
 ### Restricción de evidencia de fuente
 documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero el conector de GitHub devuelve contenido vacío al solicitarlo como base64 y no permite extraer su texto o páginas en esta sesión. manual_incompleto.pdf mide 1 byte y no es una fuente legible. Hasta que el PDF principal pueda inspeccionarse, las decisiones basadas en contenido se etiquetarán como verificación estructural/visual del HTML, no como cotejo confirmado con el PDF. No se inventarán correspondencias con la fuente.
+
+### Resultado Fase 1 — Módulo 2 (revisión visual de las 13 figuras técnicas)
+- Se revisaron las figuras de equipos descontinuados, modelos en uso, conector/pinout GV300, GV58LAU, GV75W y botón de pánico.
+- Corrección 1: el conector GV300 de 16 pines (archivo m1_modelos_de_gps_y_sus_funciones_5.png) estaba junto al bloque GV75W; se reubicó al apartado GV300.
+- Corrección 2: la fotografía del empalme del botón de pánico (m2_boton_de_panico_3.png) estaba agrupada con ejemplos de ubicación física; se movió junto a la explicación de cableado.
+- Las figuras restantes mantienen una relación visual coherente con el texto inmediato, según inspección del HTML y de los archivos gráficos. Esto no sustituye la comparación con el PDF original, que continúa bloqueada por la lectura binaria.
+- La revisión responsive y el cotejo literal de etiquetas/datos del PDF quedan pendientes.
