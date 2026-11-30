@@ -153,3 +153,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Riesgos/limitaciones:** ejecución de Actions puede estar deshabilitada o restringida; la extracción de texto no garantiza reconocimiento de texto en PDF escaneados. El artefacto no se debe publicar permanentemente ni editar fuente.
 - **Pruebas:** pendiente confirmar run, extracción, artefacto y revisar resultados. Si falla, diagnosticar logs y adaptar método sin rebajar criterios.
 - **Siguiente:** recuperar artifact, revisar DOCX I–VII y PDF maestro, y continuar MAN-UX-005 cotejo de imágenes/contexto.
+
+
+### MAN-SRC-002 — actualización de recuperación y primera auditoría de fuentes (2026-11-30)
+- **Estado:** extracción verificada y auditoría documental inicial en curso.
+- **Run:** GitHub Actions 46527226555; commit del flujo a130849276afc7ec79a7733e923cf78e4ba4ff68; artifact `fuentes-extraidas` (15430556642; 132 MB; retención de cinco días).
+- **Lectura:** texto recuperado de siete DOCX I–VII y PDF maestro (115 páginas, extracción de 225,595 caracteres). El ZIP contiene 271 archivos, con textos separados para cada DOCX y PDF.
+- **Hallazgos iniciales:** las partes I–VII se complementan con material repetido y extensiones; existe discrepancia en numeración y estructura (apartados 6.5, 6.6–6.10 y 8.x; títulos/capítulos y subsecciones inconsistentes). Se detectan errores tipográficos recurrentes, términos alternados (relay/relé, switch/interruptor, push button/Push Button), y duplicación/fragmentación entre partes. La extracción del PDF permitió lectura textual, pero no sustituye el cotejo visual de figuras ni tablas.
+- **Prioridad editorial:** establecer una estructura única de capítulos y numeración; armonizar nomenclatura y correcciones lingüísticas; validar tablas/pinouts y diagramas; identificar redundancias y contenido que requiere validación técnica/seguridad y autorización antes de reescritura.
+- **Seguridad/alcance:** el texto incluye procedimientos para interrupción/bloqueo del funcionamiento vehicular y acceso a circuitos. La auditoría registrará riesgos y criterios de autorización, compatibilidad, reversión y pruebas; no reproducirá públicamente instrucciones accionables de intervención sobre circuitos críticos.
+- **Pendiente:** cotejo modular contra HTML actual, figuras y tablas; revisar OCR/errores de extracción, y plan de edición controlada.
