@@ -75,6 +75,7 @@
 .portal-sidebar{display:none;position:fixed;z-index:60;left:max(12px,calc((100vw - 1160px)/2));top:76px;bottom:16px;width:min(360px,calc(100vw - 24px));max-height:none;box-shadow:0 12px 34px #00000024}
 .portal-sidebar.is-open{display:block}
 .portal-layout.nav-open:after{content:"";position:fixed;inset:0;background:#0007;z-index:55}
+.portal-layout.nav-open .portal-toc-toggle{z-index:65}
 .portal-sidebar .sidebar-intro{padding:0 0 16px;margin:0 0 16px;border-bottom:1px solid var(--border)}
 .portal-sidebar .sidebar-intro h2{margin-top:0}
 .portal-sidebar .sidebar-intro p{font-size:.9rem;color:var(--muted);margin:0 0 8px}
