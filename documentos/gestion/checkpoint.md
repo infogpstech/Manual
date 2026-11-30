@@ -450,3 +450,14 @@
 - **Pruebas:** coincidencia de los cinco textos objetivo antes de la edición; respaldo creado antes de modificar; cambios limitados a esos fragmentos.
 - **Pendientes:** cotejar numeración 6/8/9/8.1 con fuente maestra; resolver encabezados sin desarrollo; revisar estructura semántica y contenido técnico contra fuente; prueba visual real pendiente.
 - **Siguiente:** continuar auditoría detallada del módulo 5 y seguir con el cotejo de contenido/figuras sin completar huecos por inferencia.
+
+### MAN-CP-SRC5-001 — auditoría estructural del módulo 4
+- **Fecha:** 2026-11-30
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Tarea:** MAN-SRC-005 / MAN-UX-005
+- **Estado:** revisión estática de encabezados e imágenes completada; no se modificó el HTML del módulo.
+- **Hallazgos:** cuatro apartados con numeración 10/12/13/20; cinco de 16 imágenes sin alt: m2_empalmes_3.png, m2_empalmes_6.png, m2_uso_de_terminales_remachables_2.png, m2_uso_de_terminales_remachables_4.png y m2_uso_de_terminales_remachables_7.png.
+- **Archivos:** Auditoría.md, Tareas_activas.md, CHANGESLOGS.md.
+- **Pruebas:** inventario estático de encabezados y etiquetas img; sin inspección visual de los cinco binarios ni cotejo con fuente.
+- **Pendientes:** inspección visual, textos alternativos precisos, cotejo de numeración y revisión técnica contra la fuente maestra.
+- **Siguiente:** continuar con la inspección de módulos y activos gráficos, priorizando los que aún carecen de alt.
