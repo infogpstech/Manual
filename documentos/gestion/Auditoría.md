@@ -675,3 +675,9 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - Respaldo exacto previo: `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_correccion_editorial.html`.
 - Hallazgos aún abiertos: numeración visible 6, 8, 9 y 8.1 (no normalizar sin cotejo con la fuente); encabezado «Otras Herramientas» seguido de imágenes sin descripción individual; «Otros materiales utilizados» aparece sin desarrollo; bloques de texto extensos mezclan subtítulos y párrafos sin jerarquía semántica uniforme; revisar el bloque de riesgos de desconexión y la imagen de testigos señalada en auditoría anterior.
 - No se añadió contenido técnico nuevo. La validación realizada es textual/estática; no se ejecutó navegador ni se cotejó con la fuente maestra.
+
+### MAN-SRC-005 — módulo 4: arnés y conexiones — revisión estructural complementaria
+- Se inspeccionaron los cuatro encabezados desplegables: 10. Ensamble del Arnés Eléctrico; 12. Técnicas de Empalme y Encintado; 13. Uso de Terminales Remachables; 20. Estándares de Calidad y Protocolo de Entrega. La secuencia visible presenta saltos 10→12→13→20; no se renumera sin confirmar la estructura de la fuente.
+- El módulo contiene 16 imágenes; cinco carecen de atributo alt: `m2_empalmes_3.png`, `m2_empalmes_6.png`, `m2_uso_de_terminales_remachables_2.png`, `m2_uso_de_terminales_remachables_4.png` y `m2_uso_de_terminales_remachables_7.png`.
+- Las cinco imágenes están asociadas respectivamente a la demostración del empalme Wester Short, encintado del arnés, remachado de terminales y conexiones a chasis/batería. Esta relación contextual no basta para redactar descripciones visuales precisas; deben inspeccionarse los archivos gráficos antes de añadir alt.
+- No se modificó módulo 4. Se mantiene pendiente la inspección de imágenes, cotejo con fuente y verificación de secuencia. Las referencias a calibre, conexiones a batería/chasis y empalmes deben permanecer sin cambios hasta cotejo técnico.
