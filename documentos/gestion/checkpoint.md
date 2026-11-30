@@ -203,3 +203,13 @@
 - **Hallazgo pendiente:** m2_prevencion_de_corto_circuito_4.png muestra un tablero con testigos resaltados en el bloque de destornillador; no mover sin cotejo con Manual Borrador.pdf.
 - **Respaldos:** documentos/gestion/respaldo_MAN-UX-006 contiene copias exactas previas a la fase alt de módulos 1, 2, 3, 4, 5, 7 y 9; comprobación 7/7 exacta.
 - **Pendientes:** ocho imágenes sin alt por falta de inspección visual; fuente maestra; navegador real/capturas desktop y móvil; revisión de legibilidad y cierre MAN-UX-005.
+
+## MAN-CP-P4-012 — Verificación final de estado de rama
+- **Fecha:** 2026-11-30
+- **Rama de trabajo:** redesign/manual-ux-2026-11-30
+- **Commit auditado antes de este checkpoint:** b4d0b7da26ed349342aa806a50169633496effac
+- **Rama base main:** da34f3ba9d74379eb037f2c60972ab6edcc26551 (sin cambios).
+- **Comparación:** la rama de trabajo está 207 commits adelante y 0 detrás de main; no se modificó main.
+- **Inventario final:** 89 imágenes; 71 alt descriptivos; 10 alt vacíos decorativos; 8 imágenes pendientes de inspección/alt; cero rutas de imagen rotas.
+- **Respaldo:** 7 archivos exactos en respaldo_MAN-UX-006.
+- **Estado de MAN-UX-005:** sigue abierto por las ocho imágenes no recuperables, la posible descontextualización de m2_prevencion_de_corto_circuito_4.png, el cotejo del PDF maestro y la falta de pruebas de navegador/capturas responsive.
