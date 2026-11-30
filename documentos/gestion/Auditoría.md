@@ -238,3 +238,12 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - GitHub fetch_file en modo base64 devolvió contenido vacío; fetch_blob intentó decodificar bytes binarios como UTF-8 y falló; API Contents no acepta respuesta binaria en el conector.
 - **Acción iniciada:** flujo GitHub Actions para extraer texto de párrafos/tablas DOCX, medios incrustados, texto por página PDF y vistas de páginas PDF limitadas a 40 páginas por documento; artefacto temporal con retención de cinco días.
 - **Estado:** implementación del flujo y documentación commitadas; run y recuperación aún no verificados. No declarar los documentos leídos hasta validar artifact.
+
+
+## MAN-SRC-002 — verificación de extracción y auditoría documental inicial — 2026-11-30
+- **Verificación:** run 46527226555 (Actions), job 142231345988, artifact `fuentes-extraidas` ID 15430556642, 132,427,924 bytes; recuperación del ZIP comprobada. 271 archivos dentro, incluidos ocho TXT de extracción: PDF y partes DOCX I–VII.
+- **PDF:** 115 páginas; texto extraído (225,595 caracteres). **DOCX:** las siete partes recuperadas (texto extraído entre ~12.5k y 103.7k caracteres por parte; extracción completa confirmada por archivos TXT).
+- **Resultado de estructura:** la Parte I contiene presaberes, modelos GPS, herramientas, protocolo, recepción, preinstalación e instalación; las partes II–VI amplían herramientas, recepción, arnés, empalmes, señal/circuitos y métodos; la Parte VII amplía requisitos, pruebas, cierre, desinstalación, reactivación y diagnóstico de fallas. La segmentación de archivos no corresponde a capítulos autónomos, pues se solapan y repiten títulos.
+- **Hallazgos de auditoría:** (1) numeración inconsistente, fragmentada y con páginas/índices aparentemente residuales; (2) errores ortográficos y terminología no uniformada; (3) duplicación y discontinuidad entre partes; (4) tablas, pinouts y figuras requieren cotejo contra HTML y archivos de imagen; (5) el contenido sobre sistemas de corte/bloqueo y circuitos de vehículos requiere revisión técnica, compatibilidad, autorización explícita, salvaguardas y tratamiento seguro antes de publicarse como guía práctica.
+- **Limitación:** extracción textual comprobada, no verificación visual completa de todas las figuras/tablas; medios con errores CRC pueden tener recuperación parcial. No se declara auditoría editorial ni técnica final.
+- **Siguiente fase:** cotejo por módulo web, registro de discrepancias priorizadas y plan de revisión/edición reversible.
