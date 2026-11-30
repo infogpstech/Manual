@@ -67,3 +67,25 @@
 | 2026-11-30 | modulos/modulo2.html–modulo5.html, modulo7.html | inventario | Inventario estático detecta 15, 22, 18, 5 y 5 etiquetas de imagen respectivamente (incluidos iconos warning); módulos 6, 8 y 10 no registran imágenes; módulos 1 y 9 solo iconos warning. | assets/images | Mockup debe incluir todos los activos técnicos y distinguir iconos decorativos. | Pendiente de inspección visual |
 | 2026-11-30 | assets/js/navigation.js | generación TOC | La navegación no controla presentación de imágenes ni debe asumir esa responsabilidad. | scripts compartidos | Mantener separación de responsabilidades; evitar mezclar auditoría visual con TOC. | Sin cambios previstos |
 | 2026-11-30 | HTML de los módulos | estructura de contenido | .img-container contiene una imagen y se intercala con .text-block; algunas secuencias están separadas de su explicación inmediata. | HTML y CSS | Flotación puede habilitar texto alrededor, pero la asociación imagen-instrucción debe verificarse por tema. | Requiere mockup y auditoría por módulo |
+
+
+### Auditoría visual preliminar y verificación de activos MAN-UX-005 — 2026-11-30
+| Módulo | Figuras técnicas | Iconos warning | Revisión / hallazgos visuales preliminares |
+|---|---:|---:|---|
+| 1 | 0 | 1 | Sin imágenes técnicas; icono de advertencia excluido de la normalización. |
+| 2 | 13 | 2 | Incluye comparativas de equipos GPS, conectores, pinout y botón de pánico. Algunas imágenes compuestas tienen rótulos incrustados como «IMAGEN 3» y «IMAGEN B1»; no son textos añadidos por CSS y requieren decisión editorial independiente. |
+| 3 | 19 | 3 | Incluye consumibles, terminales, formatos de recepción, esquemas de llave y baterías. Hay grupos consecutivos que deben conservarse como secuencias; algunas imágenes son altas y otras panorámicas. |
+| 4 | 17 | 1 | Incluye fotografía de botón de pánico, esquemas y fotografías de empalmes; los esquemas con texto deben conservar ancho suficiente y permanecer asociados a la instrucción. |
+| 5 | 25 | 2 | Mayor densidad de imágenes: herramientas, seguridad y prevención de cortocircuitos; requiere inspección específica de grupos y contexto en el mockup. |
+| 6 | 0 | 0 | Sin imágenes técnicas. |
+| 7 | 5 | 0 | Fotografías verticales de relés y diagramas de conexión; se requiere mantener detalle legible y relación con los pasos explicativos. |
+| 8 | 0 | 0 | Sin imágenes técnicas. |
+| 9 | 0 | 1 | Sin imágenes técnicas; icono warning excluido. |
+| 10 | 0 | 0 | Sin imágenes técnicas. |
+| **Total** | **79** | **10** | **89 etiquetas img; 79 figuras técnicas.** |
+
+- Se verificó que los 80 nombres de archivo usados por los módulos (79 figuras técnicas y el recurso warning) existen en `assets/images/`; no se detectaron rutas de imagen inexistentes. De los 84 archivos del directorio, los cuatro restantes no son referenciados como imágenes en las páginas de módulos.
+- Se creó el mockup `documentos/gestion/mockups/auditoria_visual_imagenes.html`, que carga los diez módulos y presenta cada figura técnica con el título de sección, texto cercano, nombre de archivo y dimensiones/orientación detectadas por el navegador. Debe abrirse servido desde el repositorio/deployment o un servidor local para que funcionen los fetch relativos.
+- Se implementó un primer patrón editorial: figura individual flotante a izquierda/derecha en pantallas amplias; grupos consecutivos presentados juntos; imágenes centradas y apiladas en pantallas estrechas.
+- Se estableció altura máxima de 340 px en escritorio y 280 px en móvil, con `width:auto`, `height:auto`, `max-width:100%` y `object-fit:contain`; las figuras individuales limitan su ancho al 56% del área de lectura en escritorio.
+- **Limitación:** se hizo inspección visual directa de muestras de los módulos 2, 3, 4 y 7; la revisión exhaustiva de las 79 figuras debe completarse recorriendo el mockup en navegador. No se afirma validación visual completa.
