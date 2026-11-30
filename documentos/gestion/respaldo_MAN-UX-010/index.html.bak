@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual de Capacitación Técnica GPS | TRACKLINK</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="manual-layout portal-layout">
+    <button class="manual-nav-toggle portal-toc-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">Tabla de contenido</button>
+    <aside class="manual-sidebar portal-sidebar" id="manual-sidebar" aria-label="Introducción y tabla de contenido">
+      <section class="sidebar-intro">
+        <h2>Introducción</h2>
+        <p>Este manual reúne los procedimientos y conocimientos necesarios para la recepción, inspección, preparación, instalación y diagnóstico de dispositivos GPS en vehículos.</p>
+        <a href="modulos/modulo1.html">Leer introducción</a>
+      </section>
+      <h2>Tabla de contenido</h2>
+      <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+    </aside>
+    <main class="container portal-container">
+      <header class="cover-page">
+        <div class="cover-copy">
+          <div class="cover-brand">
+            <img alt="Logotipo TRACKLINK" src="assets/images/logo_tracklink.png" class="manual-logo">
+            <span>MANUAL DE FORMACIÓN TÉCNICA</span>
+          </div>
+          <p class="cover-eyebrow">GUÍA DE CAPACITACIÓN</p>
+          <h1>Manual de Capacitación Técnica GPS</h1>
+          <p class="portal-subtitle">Procedimientos de recepción, inspección, instalación y diagnóstico de dispositivos GPS en vehículos.</p>
+        </div>
+        <figure class="cover-visual">
+          <img src="assets/images/intro_manual_borrador_i_2.png" alt="Imagen original de portada: cinco vehículos alineados para el Manual de Capacitación Técnica.">
+          <figcaption>Vehículos de referencia para la capacitación técnica.</figcaption>
+        </figure>
+      </header>
+      <footer>Manual de Capacitación Técnica GPS · TRACKLINK</footer>
+    </main>
+  </div>
+  <script src="assets/js/navigation.js" defer></script>
+</body>
+</html>
