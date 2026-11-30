@@ -76,3 +76,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Próximo: terminar revisión individual de las demás figuras de módulos 4 y 5 y validar los cambios de secuencia.
 
 - Módulo 4: además del diagrama, la fotografía del interruptor corta corriente de motocicleta estaba en la secuencia Wester Short. Ambas se trasladaron al módulo 7 y ahora aparecen agrupadas bajo el apartado de relé para motocicletas. La tercera imagen de esa serie queda pendiente de inspección por limitación de lectura del conector.
+
+### Actualización de auditoría — MAN-UX-005 — 2026-11-30
+- **Estado:** En curso. Auditoría complementaria estática ejecutada; no se cierra fase ni se declara aceptación visual.
+- **Inventario actualizado:** módulo 2: 13 figuras + 2 warning; módulo 3: 19 + 3; módulo 4: 15 + 1; módulo 5: 25 + 2; módulo 7: 7 + 0. Total 79 figuras técnicas + 10 warning.
+- **Hallazgos confirmados:** 89/89 etiquetas img carecen de alt; módulo 5 tiene una figura de desarmadores insertada dentro del h4 de “Probador de línea”; módulo 3 contiene el bloque de Imagen C1 dentro de un párrafo en el código fuente; el inventario anterior no reflejaba los dos traslados de imágenes del módulo 4 al 7.
+- **Pruebas estáticas:** JS 3/3 compila en V8; CSS balanceado; 80 rutas únicas de imagen existentes; cero rutas locales de imagen rotas; cero IDs duplicados; 139 enlaces locales revisados y cero destinos de archivo inexistentes.
+- **Inspección visual:** 22 activos accesibles revisados en esta pasada. m2_empalmes_3.png, m2_empalmes_6.png y m2_configuracion_del_relee_4.png siguen pendientes porque el conector devuelve contenido vacío.
+- **Limitaciones:** no se ejecutó navegador real ni capturas responsive porque no se pudo clonar/obtener una copia local del repositorio desde el entorno (fallo de resolución DNS a GitHub). El PDF fuente principal continúa ilegible desde el conector.
+- **Siguiente:** obtener acceso local íntegro, terminar revisión imagen por imagen y cotejo fuente; después corregir el marcado de módulos 3 y 5 y completar atributos alt descriptivos con respaldo, pruebas de navegador y Code Review.
