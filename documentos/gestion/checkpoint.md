@@ -109,3 +109,14 @@
 - Commits: e20499272723fdc1a27fa29994ecd402697a24d7 y e3fc4f06056057070aa42ced0f346d7cd062edb9.
 - Pendiente transversal: cotejo con Manual Borrador.pdf y prueba responsive.
 - Siguiente fase: módulo 3 — Preparación.
+
+## MAN-CP-P4-005 — Fase 2 de auditoría editorial por imagen
+- Fecha: 2026-11-30
+- Rama: redesign/manual-ux-2026-11-30
+- Módulo: 3 — Preparación y recepción
+- Inspección: 19 figuras técnicas referenciadas; 17 pudieron inspeccionarse visualmente desde el conector en esta pasada, dos quedaron pendientes por respuesta vacía.
+- Hallazgo corregido: diagrama de ignición LOCK/ACC/IGN/START estaba desplazado dentro de la sección de voltaje/baterías; se reubicó junto al procedimiento de encendido.
+- Commit de corrección: 25a2b3c555227f1d0619f26316a1e1e5093ee011.
+- Fuentes auxiliares consultadas: “Modulo 1.pdf” y presentaciones de Módulo 1 en la biblioteca.
+- El DOCX mencionado por el usuario no está actualmente visible en el árbol del repositorio ni en el listado de DOC/DOCX de la biblioteca. Cotejo integral con DOCX pendiente de disponer del archivo.
+- Siguiente fase: módulos 4 y 5.
