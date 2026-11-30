@@ -351,3 +351,15 @@
 - **Pendientes:** completar módulo 2 figura por figura; módulos 3–5 párrafo por párrafo; cotejar módulos 6–10 con Parte VII; revisar tablas y figuras de fuentes; pruebas visuales y responsive.
 - **Siguiente:** continuar el cotejo completo de módulo 2, incluyendo pinout y figuras, y registrar la evidencia antes de pasar al módulo 3.
 - **Rama protegida:** sin modificaciones.
+
+## MAN-CP-UX-012-001 — Ampliación de auditoría móvil y corrección inicial de navegación
+- **Fecha:** 2026-11-30.
+- **Sesión:** MAN-20261130-S07.
+- **Rama:** redesign/manual-ux-2026-11-30.
+- **Tareas:** MAN-SRC-002 (cotejo documental en curso), MAN-UX-005 (auditoría visual de imágenes en curso), MAN-UX-011 (centrado del título; navegador pendiente), MAN-UX-012 (auditoría móvil y funcional).
+- **Hallazgo confirmado:** el cierre del panel en portada cambiaba toggle.textContent, eliminando el SVG de tres líneas y sustituyendo «Contenido» por «Tabla de contenido». Se modificó assets/js/navigation.js para preservar el contenido del botón de portada y actualizar aria-label; los módulos conservan su etiqueta de estado.
+- **Riesgos registrados:** carga de índice incompleto sin aviso ante errores fetch; foco/scroll de fondo no gestionados explícitamente; panel fijo y capa de fondo requieren prueba táctil real.
+- **Módulo 2:** cotejo de texto de la sección de modelos contra Parte I; confirmadas correspondencias de clasificación, unidades descontinuadas, GV300, GV58LAU y GV75W. Se detecta texto duplicado en «Unidades Descontinuadas», ausencia de un desarrollo textual de la guía rápida y de la descripción individual de todos los pines; algunas funciones pueden estar en imágenes, por lo que la conclusión queda condicionada a inspección de figuras/tablas. Fuente menciona un protocolo de reporte a central/superior ante unidad obsoleta que no aparece en el texto web revisado. El texto fuente también contiene error «GV50Lau» al referirse al GV58LAU, que debe corregirse en una edición controlada si se confirma.
+- **Pruebas:** inspección estática de navegación JS, CSS y HTML de portada/módulos 1–2; no se ejecutó navegador móvil ni captura real.
+- **Pendientes:** validar corrección de botón en navegador; probar menú en 320–430 px y tablet/escritorio; comprobar panel, teclado, foco, hashes, diez módulos, red y scroll; inspeccionar imágenes GV300 y diagramas; cotejar pinouts/figuras; continuar auditoría granular sin saltar capítulos.
+- **No se declara cerrada** ninguna de las tareas anteriores ni completa la auditoría documental/visual.
