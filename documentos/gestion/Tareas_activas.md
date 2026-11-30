@@ -114,3 +114,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Las dos imágenes del apartado de inspección exterior mantienen correspondencia temática con la página 11 del PDF, pero sus archivos individuales siguen sin poder abrirse.
 - La ubicación de m2_prevencion_de_corto_circuito_4.png continúa pendiente de cotejo con el PDF maestro.
 - Se crearon siete respaldos exactos en respaldo_MAN-UX-006 y se comprobó coincidencia 7/7.
+
+### MAN-UX-007 — Portada visual del manual — 2026-11-30
+- **Estado:** implementación aplicada; validación visual de navegador pendiente.
+- Fuente: primera ilustración del PDF disponible “Modulo 1.pdf”, página 1 (orden de instalación/facturación).
+- No se localizó DOCX maestro en la biblioteca; se usó el PDF disponible.
+- Se añadió assets/images/portada_orden_trabajo.svg como recreación vectorial limpia de la composición original, conservando las secciones cliente, vehículo, instalación y tipo de servicio. No es un recorte raster exacto de la página.
+- index.html ahora presenta marca, título, descripción, figura destacada y acceso directo al índice.
+- CSS responsive: dos columnas en escritorio; una columna en móvil; imagen sin recorte.
+- Respaldos previos exactos: index.html y assets/css/style.css en documentos/gestion/respaldo_MAN-UX-007/.
+- Pendiente: comprobar visualmente en navegador real los tamaños, contraste, alineación y adaptación a móvil; validar que la figura se lea correctamente en pantallas pequeñas.
