@@ -36,3 +36,5 @@
 | 2026-11-30 | assets/js/navigation.js | Global | Nuevo generador de índice global a partir de los títulos de cada página; asignación de IDs deterministas, navegación por hash, apertura de acordeones y control de menú móvil. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-004/ | Global | Se guardaron copias exactas de CSS, JS y los diez módulos antes de la implementación. |
 | 2026-11-30 | Verificación MAN-UX-004 | Global | Se verificó estructura en los diez módulos y retirada del índice en módulo 1; prueba de navegador y deployment pendientes. |
+
+| 2026-11-30 | assets/js/navigation.js | Global | Corrección de escapes duplicados en expresiones regulares de identificación de módulo y normalización de títulos; sintaxis JS y rutas de prueba verificadas. |
