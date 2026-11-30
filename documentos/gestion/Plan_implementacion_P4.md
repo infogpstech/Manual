@@ -47,3 +47,13 @@ Las imágenes técnicas deben acompañar el texto al que pertenecen, permitir le
 6. Móvil no presenta columnas flotantes estrechas ni desbordamientos.
 7. Iconos de advertencia mantienen su tamaño original.
 8. No se altera ni elimina contenido técnico.
+
+
+## Resultado de implementación inicial — 2026-11-30
+- Mockup creado: `documentos/gestion/mockups/auditoria_visual_imagenes.html`.
+- Inventario confirmado: 79 figuras técnicas + 10 iconos warning; los 80 archivos de imagen referenciados existen en `assets/images/`.
+- Reglas CSS añadidas al final de `assets/css/style.css`: max-height 340 px escritorio / 280 px móvil, ancho y alto automáticos, object-fit contain, max-width 56% para figura flotante en pantallas amplias; entre 851–1100 px las figuras se centran para evitar que el espacio de lectura reduzca demasiado su tamaño; en móvil se apilan.
+- Nuevo `assets/js/image-layout.js`: figuras individuales flotan alternando izquierda/derecha; grupos de figuras consecutivas se agrupan y conservan secuencia. Se excluyen iconos warning porque no están dentro de `.img-container`.
+- Los diez módulos cargan el nuevo script. No se modificaron textos ni archivos de imagen.
+- Se inspeccionaron muestras reales de módulos 2, 3, 4 y 7; se identificaron rótulos embebidos en algunas imágenes del módulo 2 para revisión editorial separada.
+- **Estado de aceptación:** implementación estática hecha; falta recorrer el mockup completo en navegador y verificar el resultado visual de cada imagen.
