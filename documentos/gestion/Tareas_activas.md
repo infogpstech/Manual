@@ -253,3 +253,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** creada en fase inicial; Parte VII registrada requisito por requisito.
 - **Archivo:** `documentos/gestion/Matriz_trazabilidad_fuentes_web.md`.
 - **Pendiente:** ampliar a Partes I–VI, verificar recursos externos y añadir referencias de página/figura/tabla exactas; actualizar estados tras cada corrección.
+### MAN-UX-012 — panel lateral móvil: mejora funcional aplicada
+- **Estado:** cambios de código aplicados con respaldo; prueba real en navegador pendiente.
+- **Archivos:** assets/js/navigation.js, assets/css/style.css.
+- Añadido bloqueo de scroll de fondo, gestión de foco (entrada, ciclo Tab/Shift+Tab y retorno con Escape/cierre), atributo aria-hidden y aviso de módulos que no cargan.
+- Respaldos: documentos/gestion/respaldo_MAN-UX-012-20261130/navigation_antes_mejoras_panel_movil.js, documentos/gestion/respaldo_MAN-UX-012-20261130/style_antes_mejoras_panel_movil.css.
+### MAN-SRC-002 — módulo 3
+- **Estado:** revisión estática ampliada; correcciones de contenido pendientes de cotejo visual y formularios.
+- **Hallazgos:** paso de aseguramiento del área no localizado; numeración 4→6; campo «Información del dispositivo GPS» aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
