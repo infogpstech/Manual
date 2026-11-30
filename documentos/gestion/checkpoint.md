@@ -88,3 +88,14 @@
 - **Incidencias:** algunas imágenes tienen rótulos internos; revisar fuente original antes de editar. No se realizó prueba visual de navegador.
 - **Pendientes:** recorrer las 79 figuras en el mockup, validar posición y legibilidad, probar móvil/escritorio y cerrar hallazgos visuales.
 - **Siguiente:** revisión visual exhaustiva del mockup servido y ajuste puntual de imágenes cuya posición o tamaño no corresponda al tema.
+
+
+## MAN-CP-P4-003 — Inicio de auditoría editorial por imagen
+- Fecha: 2026-11-30
+- Rama: redesign/manual-ux-2026-11-30
+- Tarea: MAN-UX-005
+- Estado: Fase 1 iniciada. Se detectó y corrigió una imagen del conector GV300 de 16 pines que estaba ubicada junto al apartado GV75W.
+- Commit de corrección: e20499272723fdc1a27fa29994ecd402697a24d7
+- Alcance: inspección de HTML e imágenes reales del módulo 2; no equivale todavía a cotejo del PDF.
+- Bloqueo de fuente: GitHub devuelve contenido vacío al solicitar Manual Borrador.pdf en base64; manual_incompleto.pdf pesa 1 byte.
+- Siguiente: terminar inventario imagen por imagen del módulo 2 y continuar con el módulo 3; mantener registro individual de hallazgos.
