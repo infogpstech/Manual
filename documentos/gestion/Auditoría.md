@@ -474,3 +474,10 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - Figuras 21 y 22 pendientes de lectura visual; el resto de imágenes debe compararse con las fuentes y formularios originales antes de aprobación.
 - Marcado HTML y redacción requieren normalización, pero no se aplicaron cambios en esta pasada.
 - Próximo: recuperar visualmente las dos imágenes exteriores, completar cotejo de formularios y apartados de fuente, y continuar con módulo 4.
+### MAN-UX-012 — verificación estructural de los diez módulos — 2026-11-30
+- Inspección estática de modulos/modulo1.html a modulo10.html: 10/10 contienen exactamente un botón manual-nav-toggle, un panel manual-sidebar y un contenedor manual-toc.
+- Los diez módulos cargan main.js y navigation.js; no se encontraron IDs duplicados en el marcado HTML estático de ninguno de los diez archivos.
+- Inventario de acordeones: M1=3, M2=4, M3=1, M4=4, M5=4, M6=3, M7=5, M8=1, M9=2, M10=3. El recuento es estructural, no una prueba de que cada enlace generado navegue correctamente.
+- main.js asigna aria-expanded y aria-controls a los acordeones y responde al evento click; los botones nativos permiten activación por teclado. La función openSection abre el panel y actualiza el acordeón asociado.
+- No se ha probado todavía la navegación generada en vivo, los diez fetch simultáneos, el hash, la interacción táctil, el scroll del panel, el foco, el comportamiento de historial ni la presentación visual en viewport real.
+- Conclusión: consistencia estructural estática 10/10; aceptación funcional/visual pendiente.
