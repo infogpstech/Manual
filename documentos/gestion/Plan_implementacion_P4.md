@@ -103,3 +103,8 @@ documentos/fuentes/Manual Borrador.pdf está presente (13,957,866 bytes), pero e
 - Las imágenes de materiales/consumibles, terminales, formularios, baterías en serie/paralelo, relé, testigos, funciones eléctricas, inspección interior/exterior y comunicación con el cliente mantienen una relación temática plausible con sus secciones.
 - Fuentes consultadas para contraste contextual: archivo de biblioteca “Modulo 1.pdf” (texto extraído, secciones de recepción, procedimiento de encendido y voltaje) y presentaciones del Módulo 1. El DOCX mencionado no aparece en el árbol Git del repositorio ni en el listado de archivos DOC/DOCX de la biblioteca accesible en esta sesión; el cotejo documental completo queda pendiente de localizar ese archivo.
 - No se considera cerrada la revisión responsive ni la validación de los dos archivos de imagen que no pudieron visualizarse.
+
+### Hallazgos preliminares — Fase 3 (módulos 4 y 5)
+- Módulo 4: diagrama de relé para motocicleta estaba mal ubicado dentro de la explicación del empalme Wester Short. Se trasladó al módulo 7, sección “Relay para algunos modelos de motocicletas”, junto al texto que explica su configuración. Se dividió el bloque de texto para que el diagrama quede entre la descripción del caso y su funcionamiento.
+- Módulo 5: la lámina de puntas de desarmador estaba desplazada debajo de la explicación del probador de línea. Se reubicó en el apartado “Desarmadores”.
+- La fase 3 continúa: faltan cotejar visualmente el resto de figuras, confirmar secuencias y verificar contra el documento fuente.
