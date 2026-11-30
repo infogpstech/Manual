@@ -303,3 +303,11 @@
 - **Seguridad:** revisión de procedimientos de bloqueo/inmovilización, acceso a circuitos y dispositivos de audio condicionada a compatibilidad, autorización, consentimiento y controles de seguridad; evitar convertir el cotejo en guía de intervención no autorizada.
 - **Archivos de control actualizados:** Auditoría.md, Plan_implementacion_SRC2.md, Tareas_activas.md. Fuente intacta y main sin modificar.
 - **Siguiente:** cotejo granular de módulos 6/8/9/10, asignación de capítulos/figuras, matriz de omisiones y redundancias; posteriormente revisar módulos 1–5 y 7.
+
+
+## MAN-CP-UX-010-001 — Inicio de ajuste de portada
+- Fecha: 2026-11-30; sesión MAN-20261130-S04; rama redesign/manual-ux-2026-11-30.
+- Tarea: MAN-UX-010; fase: auditoría/implementación editorial.
+- Auditoría previa y plan registrados; respaldo de index.html y style.css creado en respaldo_MAN-UX-010.
+- Implementación y validación aún pendientes al momento de este checkpoint.
+- main no se modifica.
