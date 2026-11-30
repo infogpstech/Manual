@@ -163,3 +163,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Prioridad editorial:** establecer una estructura única de capítulos y numeración; armonizar nomenclatura y correcciones lingüísticas; validar tablas/pinouts y diagramas; identificar redundancias y contenido que requiere validación técnica/seguridad y autorización antes de reescritura.
 - **Seguridad/alcance:** el texto incluye procedimientos para interrupción/bloqueo del funcionamiento vehicular y acceso a circuitos. La auditoría registrará riesgos y criterios de autorización, compatibilidad, reversión y pruebas; no reproducirá públicamente instrucciones accionables de intervención sobre circuitos críticos.
 - **Pendiente:** cotejo modular contra HTML actual, figuras y tablas; revisar OCR/errores de extracción, y plan de edición controlada.
+
+
+## MAN-SRC-002 — contraste de estructura documental y módulos web — 2026-11-30
+- **Inspección estructural:** los diez HTML del sitio fueron consultados. Los módulos 1–5 y 7 contienen cuerpo de contenido considerable; módulos 6, 8, 9 y 10 tienen archivos muy reducidos (aprox. 3.3 KB, 2.1 KB, 2.3 KB y 2.4 KB, respectivamente, con shell/navegación incluido), por lo que se deben verificar contra los capítulos de fuente que deberían representar, sin asumir que la brevedad es una omisión definitiva.
+- **Contraste de cobertura:** la fuente extraída presenta capítulos extensos de recepción/preinstalación/instalación, pruebas y cierre, desinstalación, reactivación y diagnóstico. La correspondencia exacta de estos últimos capítulos con el sitio actual debe determinarse en el siguiente cotejo; la presencia en la fuente no prueba su publicación web.
+- **Hallazgo de prioridad alta para auditoría:** documentar una matriz de correspondencia DOCX/PDF ↔ módulos HTML, identificando capítulo/subcapítulo, texto, figuras/tablas, estado (completo/parcial/no localizado) y observaciones, antes de efectuar migraciones o reescrituras.
+- **No se editaron** los HTML ni las fuentes durante este cotejo estructural.
