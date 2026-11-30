@@ -93,3 +93,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Correcciones aplicadas:** módulo 5: figura de puntas de desarmador separada del h4 de Probador de línea y alt descriptivo añadido; módulo 3: Imagen C1 separada del párrafo y alt descriptivo añadido.
 - **Pruebas posteriores:** JS 3/3 PASS; CSS balanceado; 89 imágenes, 87 sin alt, cero referencias locales de imagen rotas.
 - **Pendiente transversal:** 79 figuras no quedan aprobadas hasta terminar las ocho pendientes y cotejar la fuente; falta prueba real de navegador, capturas desktop/móvil, zoom de formularios/diagramas y Code Review integral.
+
+### Subtarea MAN-UX-005 — accesibilidad de imágenes
+- **Estado:** en implementación.
+- Añadir alt descriptivos a las 71 figuras inspeccionadas; alt vacío a 10 iconos warning decorativos.
+- Mantener ocho imágenes sin descripción hasta poder inspeccionarlas: dos del módulo 3, cinco del módulo 4 y una del módulo 7.
+- Restringir los cambios a atributos alt; verificar que no cambien rutas, orden ni contenido técnico.
+- Snapshot previo: commit aea0f637b635fd11fa33ca94e8ad4fadeae0ff03.
