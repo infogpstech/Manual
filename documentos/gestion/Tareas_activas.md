@@ -64,3 +64,6 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Fases siguientes: módulo 3; módulos 4 y 5; módulo 7; módulos sin imágenes técnicas; revisión transversal responsive.
 - Cotejo con fuente: pendiente de acceso legible a Manual Borrador.pdf. El segundo PDF de fuentes tiene 1 byte y no puede utilizarse.
 - Criterio: no declarar una imagen como correcta solo por existir o cargar; comprobar tema, contenido visual, secuencia y referencia fuente.
+
+- Fase 1 — módulo 2: revisión visual de las 13 figuras técnicas completada; dos imágenes reubicadas (conector GV300 y empalme del botón de pánico).
+- Fase 2 — módulo 3: siguiente.
