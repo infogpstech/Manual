@@ -108,3 +108,5 @@
 | 2026-11-30 | 2 — Sistemas GPS | m1_modelos_de_gps_y_sus_funciones_11.png | La imagen muestra el equipo GV75W y su tabla de cableado; su ubicación sigue al texto de GV75W y a la advertencia correspondiente. | Sin cambio. | Correspondencia visual provisional; cotejo PDF pendiente |
 
 **Límite de esta fase:** se identificó una ubicación incorrecta mediante inspección directa de la imagen y su contexto HTML. No se declara cotejo documental final con el PDF porque el archivo fuente no pudo leerse desde el conector.
+
+| 2026-11-30 | 2 — Sistemas GPS | m2_boton_de_panico_3.png | La fotografía muestra el empalme/aislamiento de los conductores del botón. Estaba agrupada con imágenes de ubicaciones físicas sugeridas (debajo del volante), lejos de la explicación de conexión eléctrica. | Movida junto al párrafo que explica el empalme de la terminal de pánico y la conexión a negativo. | Corregido en e3fc4f0 |
