@@ -394,3 +394,8 @@
 - Hallazgos: encabezados 6/8/9/8.1 desordenados; «Otras Herramientas» vacío; posible figura de testigos del tablero fuera de contexto; instrucciones sobre probador, fibra/coaxial, SRS, lubricante de clips y manipulación de conectores requieren mayor precisión.
 - Todas las imágenes contienen atributo alt; queda pendiente validar semántica/orden visual en móvil.
 - Próximo: continuar módulo 6 y mapear su cobertura con Parte VII; después revisar módulos restantes, sin cerrar auditoría técnica hasta resolver fuentes y evidencia.
+### MAN-CP-SRC2-009 — módulos 6 y 7 auditados estáticamente — 2026-11-30
+- Módulo 6: HTML revisado completo; tres subsecciones sin imágenes/tablas. Falta cotejo textual final con Parte VII; advertencias SRS/airbag/alta tensión y procedimiento no forzado deben reforzarse.
+- Módulo 7: HTML revisado completo. Contradicción de pin 85/86 confirmada; riesgo por método de corte de cable para identificar ignición; validación OEM necesaria para L200 2025, relés, inmovilización, BCM y motocicletas. Sin cambios al contenido por seguridad crítica.
+- UX: módulo 6 tiene acordeón dentro de section.text-block y panel sin ID; probar TOC/hash en navegador. La prueba móvil real sigue sin ejecutarse.
+- Próximo: cotejar módulos 8–10 con fuente; seguir trazabilidad de Partes VI–VII y realizar auditoría de navegación móvil en navegador cuando se disponga de entorno de prueba.
