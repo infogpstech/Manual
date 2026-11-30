@@ -230,3 +230,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** revisión estática detallada realizada; corrección puntual aplicada; validación técnica y visual pendiente.
 - **Corrección:** botón de pánico GV300 actualizado de pin 12 a pin 13, según tabla/figura fuente y módulo 2. Respaldo previo en `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo4_antes_correccion_pinout.html`.
 - **Pendientes:** validar pinout por variante/revisión; revisar recomendaciones de empalmes y terminales, el uso del probador para expandir terminales, la adaptación de terminal de batería y la advertencia de soldadura; inspeccionar cinco imágenes sin alt; cotejar numeración y sección de entrega.
+### MAN-SRC-002 — avance de módulo 5 (2026-11-30)
+- **Estado:** revisión estática detallada realizada; corrección de seguridad aplicada; validación técnica pendiente.
+- **Corrección:** se reemplazaron dos recomendaciones generales sobre mantener/desconectar batería por una instrucción condicionada al procedimiento del fabricante, que evita tanto desconexión automática como trabajo energizado cuando se exige aislamiento. Se incluyó advertencia sobre SRS/airbag y líneas sensibles. Respaldo: `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_revision_seguridad.html`.
+- **Hallazgos:** numeración 6/8/9/8.1 fuera de secuencia; «Otras Herramientas» sin desarrollo; posible imagen de testigos fuera de contexto; precauciones insuficientes para probador de línea, fibra/coaxial, SRS y desmontaje; revisar sugerencia de lubricante en clips.
+- **Pendientes:** cotejar cada herramienta y advertencia con fuente y procedimientos autorizados; validar el orden de imágenes en móvil; no cerrar el módulo.
