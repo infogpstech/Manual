@@ -122,3 +122,6 @@
 
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadido cotejo textual inicial del módulo 1 y hallazgos preliminares de módulos 2–10; se registró discrepancia de pinout en módulo 4 y contradicción de relé en módulo 7 para validación, sin modificar HTML. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-002 | Actualizado el avance de cotejo modular y priorización de discrepancias técnicas y posibles brechas de cobertura. |
+
+| 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Corregido el cambio de texto que reemplazaba el contenido completo del botón de portada al abrir/cerrar el panel; se conserva el icono SVG y la etiqueta «Contenido», con estado accesible mediante aria-label. Prueba real pendiente. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, Plan_implementacion_UX012.md | MAN-UX-012 | Registrada auditoría móvil/funcional de portada, botones, panel lateral, índice, acordeones, enlaces, foco, scroll y matriz responsive; documentados hallazgos estáticos y pruebas pendientes. |
