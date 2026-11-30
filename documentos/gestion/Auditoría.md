@@ -410,3 +410,34 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 3. Ejecutar pruebas visuales y funcionales en navegador en anchos indicados.
 4. Revisar consola/red y rendimiento; repetir pruebas tras cada corrección.
 5. Documentar capturas, resultados PASS/FAIL y defectos abiertos; no cerrar MAN-UX-012 hasta completar evidencia real.
+### Continuación MAN-SRC-002 — módulo 2: inspección de figuras y cotejo de modelos — 2026-11-30
+**Alcance de esta pasada:** texto del apartado II de Parte I (líneas extraídas 141–175 y tablas 1–5) frente a todo el texto disponible de modulos/modulo2.html; inspección visual directa de las figuras 5, 6, 8 y 11. El resto de figuras conserva el estado de inspección previa registrado en MAN-UX-005.
+
+#### Correspondencias confirmadas
+- La figura 5 del sitio muestra físicamente el conector GV300 con pines 1–8 y 9–16; la figura 6 reproduce el esquema de funciones EARP/EARN/PWR/IN2/IN1/OUT1/AD1/IN3/AD2 y MICP/AGND/IGN/RXD/TXD/GND/AD3/OUT3/OUT2. Estas figuras sí contienen información de los 16 pines que no aparece desarrollada por completo en la lista textual web.
+- La tabla fuente 2 y la figura del conector coinciden en que el pin 12 corresponde a IN1/entrada 1 (naranja con negro) y el pin 13 a IN2/entrada 2 (naranja); la tabla fuente 3 identifica el pin 13 naranja como entrada negativa del botón de pánico. El módulo 2 también asigna el botón de pánico al pin 13. Se confirma que la referencia al pin 12 localizada en módulo 4 es inconsistente con esta tabla y figura; aún debe validarse la revisión exacta del hardware antes de editar.
+- La figura 8 del GV58LAU muestra seis conductores: naranja IN1/OUT3, amarillo OUT2, verde OUT1, blanco IGN, negro GND y rojo VIN. La tabla fuente 4 asocia esos colores a pánico, apertura, bloqueo, ignición, negativo y positivo, respectivamente. El módulo 2 coincide en el código de colores, aunque debe aclarar que el significado operativo de entradas/salidas depende de la configuración y del modelo/firmware.
+- La figura 11 del GV75W muestra más conductores/funciones que los cuatro enumerados en el texto web: VIN rojo, GND negro, IN1 amarillo, IGN blanco, OUT verde, LATCH_OUT azul, TXD morado, RXD gris y conductores USB. La fuente DOCX solo enumera en su tabla 5 rojo, negro y blanco, por lo que no ofrece respaldo textual completo para el resto. El azul de la figura aparece como LATCH_OUT, no debe renombrarse automáticamente como bloqueo de motor sin ficha del fabricante y confirmación de la configuración.
+
+#### Brechas y errores editoriales confirmados
+1. El bloque web «Unidades Descontinuadas» contiene una repetición literal («para nuevas instalaciones en instalaciones nuevas») y no reproduce el protocolo de reporte a central de monitoreo y a un superior que sí aparece en Parte I.
+2. La fuente incluye cuatro capacidades concretas (rutas/geocercas, alertas de velocidad/hábitos, voz/periféricos y sensores). El módulo web solo presenta una introducción general y no desarrolla este listado de capacidades.
+3. La fuente contiene la subsección «2.2. Guía de Conexión Rápida», con cotejo de arnés e infografía antes de energizar, explicación de pines 1–16, advertencia de que no todas las funciones se usan y necesidad de aislar cables no utilizados/configurar algunas funciones. El sitio tiene texto general de conector y listas parciales, pero no presenta el bloque completo equivalente en el cuerpo textual. Las figuras cubren parte del pinout; no sustituyen las precauciones y el flujo de comprobación.
+4. El texto fuente termina la sección GV58LAU con «modelo GV50Lau», error tipográfico/inconsistencia de modelo en el propio DOCX. La web no reproduce ese rótulo erróneo, pero debe uniformarse el nombre GV58LAU en la fuente editorial si se edita.
+5. La fuente explica la evolución del GV58LAU: versiones iniciales sin conector desmontable y versiones modernas con arnés directo. Ese detalle no aparece en el texto web inspeccionado.
+6. La web afirma que el GV75W presenta una falla en el conector y recomienda eliminarlo para realizar conexiones directas. Esa recomendación no aparece en Parte I ni queda respaldada por las figuras consultadas. Se mantiene como afirmación técnica no verificada y de riesgo; no se debe presentar como procedimiento general sin boletín/ficha oficial que identifique versión, lote y método autorizado.
+7. El texto web del GV58LAU recomienda conectar primero el negativo antes de cualquier otra conexión de potencia/señal. La fuente no establece esa secuencia. Debe verificarse contra el manual del equipo y el procedimiento eléctrico aplicable; no se valida como regla universal.
+8. El apartado CAN/LIN del módulo 2 no se encuentra en el capítulo II de Parte I revisado. Debe documentarse como contenido añadido y verificar técnicamente las afirmaciones sobre BCM y señales antes de conservarlo como recomendación general.
+
+#### Estado del módulo 2
+- Texto de modelos: cotejo detallado realizado en esta pasada; se identificaron correspondencias y brechas arriba descritas.
+- Pinout: figuras 5 y 6 inspeccionadas; no se clasifica como omisión de pines 4, 5, 7, 12, 15 y 16, porque el esquema visual los incluye. Falta validar cada asignación/color con documentación oficial de revisión exacta.
+- GV58LAU/GV75W: figuras 8 y 11 inspeccionadas; discrepancias de alcance y nomenclatura registradas.
+- Aprobación editorial/técnica: pendiente; no se cambió el HTML ni la fuente.
+- Siguiente: terminar revisión de las restantes figuras del módulo 2 y sus captions/alt; continuar con la siguiente sección de fuente y luego módulo 3, sin saltar subsecciones.
+
+### MAN-UX-012 — inspección estática adicional de navegación
+- Se confirmó en el JS actualizado que la portada mantiene el nodo SVG y el span «Contenido»; el aria-label describe abrir/cerrar el panel y no se reemplaza el contenido del botón.
+- En páginas de módulos el botón sigue alternando «☰ Contenido» y «✕ Cerrar contenido».
+- El CSS define breakpoint móvil hasta 850 px para los módulos y hasta 700 px para algunos estilos de portada; el panel se mantiene fixed y scrollable. No se puede declarar resultado visual sin navegador/capturas.
+- Sigue pendiente comprobar con interacción real el cierre por toque exterior, Escape, selección de tema, foco, scroll interno, cambio de orientación, y el comportamiento cuando falla alguna de las diez peticiones fetch.
