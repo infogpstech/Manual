@@ -277,3 +277,12 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - El h1 actual no se divide en dos líneas ni usa el texto de encabezado requerido; la descripción actual tampoco coincide con el subtítulo solicitado.
 - El CSS contiene reglas específicas para botón y portada que pueden modificarse de forma acotada sin afectar la navegación de los módulos.
 - Respaldos exactos pre-cambio: respaldo_MAN-UX-010/index.html.bak y style.css.bak.
+
+
+### MAN-UX-010 — Resultado de revisión estática — 2026-11-30
+- Implementado control de portada «Contenido» con SVG de tres líneas horizontales; texto y icono semánticamente separados, icono decorativo oculto a lector de pantalla.
+- Portada: h1 centrado en dos líneas («Manual de capacitación» y «Técnica»); subtítulo reemplazado por «Manual de Capacitación de técnico instalador de sistemas GPS».
+- Eliminados los textos «GUÍA DE CAPACITACIÓN», «MANUAL DE FORMACIÓN TÉCNICA» y el caption de vehículos.
+- CSS actualizado con botón compacto, título centrado y layout de portada en una columna con imagen centrada; reglas responsive añadidas.
+- **Verificación estática:** 8 comprobaciones aprobadas: label, icono SVG, título, subtítulo, tres textos removidos, regla compacta y regla de centrado.
+- **Limitación:** no se ejecutó navegador real; la prueba visual móvil/escritorio y la verificación funcional del panel lateral quedan pendientes de beta.
