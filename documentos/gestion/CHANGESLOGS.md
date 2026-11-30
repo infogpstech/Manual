@@ -152,3 +152,6 @@
 | 2026-11-30 | modulos/modulo3.html | MAN-SRC-002 | Corregida estructura semántica del bloque introductorio: se separaron párrafos, encabezado y contenedor de flujo. Respaldo previo creado; contenido técnico sin cambios. |
 
 | 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Sincronizado aria-hidden con el breakpoint: sidebar accesible en escritorio y oculto solo cuando está cerrado en móvil; añadido reset al cambiar de tamaño. Respaldo previo creado. |
+
+| 2026-11-30 | modulos/modulo5.html | MAN-SRC-004 | Corregidos cinco errores ortográficos/gramaticales evidentes sin alterar contenido técnico; respaldo previo creado. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-004 | Registrados hallazgos pendientes de numeración, encabezados sin desarrollo y jerarquía semántica del módulo 5. |
