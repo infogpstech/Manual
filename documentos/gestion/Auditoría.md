@@ -224,3 +224,10 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **DOCX:** búsqueda de historial por `Manual Borrador.docx`, por commits que mencionen `docx` y revisión de los árboles de los commits identificados no devolvió ningún DOCX. No hay evidencia suficiente para afirmar que fue borrado; podría haber tenido otro nombre o no haber sido subido al repositorio. Recuperación pendiente.
 - **Respaldos:** `documentos/gestion/respaldo_MAN-UX-008/index.html.bak` y `style.css.bak` creados antes de corregir la portada.
 - **Pendiente:** cotejar la primera página del PDF maestro con la imagen localizada y continuar la búsqueda del Word por nombre alternativo o historial adicional. Prueba de navegador responsive sigue pendiente.
+
+## Auditoría MAN-UX-009 — Portada y acceso al contenido — 2026-11-30
+| Archivo | Hallazgo | Impacto | Acción aplicada | Verificación |
+|---|---|---|---|---|
+| index.html | La portada presentaba tarjetas y accesos directos a cada módulo, contrarios al patrón solicitado. | La portada funcionaba como un selector de módulos en lugar de una portada con navegación contextual. | Se retiraron las tarjetas y se añadió un único control «Tabla de contenido» que despliega el panel lateral. | Estructura HTML revisada; navegador real pendiente. |
+| index.html | El panel lateral de los módulos no estaba disponible desde la portada. | El visitante no podía consultar desde el inicio la introducción y el índice temático completo. | Se incorporó panel lateral con introducción y tabla de contenido generada desde los diez módulos. | Rutas y selectores revisados; carga fetch en navegador pendiente. |
+| assets/js/navigation.js | El script finalizaba cuando la URL no correspondía a un módulo. | El generador de tabla no podía ejecutarse en index.html. | Se habilitó la inicialización en portada y rutas relativas a modulos/. | Revisión estática; prueba de navegador pendiente. |
