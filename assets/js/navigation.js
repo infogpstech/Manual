@@ -3,12 +3,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   const toc = document.getElementById("manual-toc");
   const toggle = document.getElementById("manual-nav-toggle");
   const layout = document.querySelector(".manual-layout");
-  const currentMatch = window.location.pathname.match(/modulo(\\d+)\\.html$/i);
+  const currentMatch = window.location.pathname.match(/modulo(\d+)\.html$/i);
   const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
   if (!sidebar || !toc || !currentModule) return;
 
-  const slug = (value) => value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
-    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const moduleFiles = Array.from({ length: 10 }, (_, index) => index + 1);
   const pages = await Promise.all(moduleFiles.map(async (number) => {
     if (number === currentModule) return { number, document };
@@ -39,7 +37,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const item = document.createElement("li");
       const link = document.createElement("a");
       link.href = `modulo${number}.html#${id}`;
-      link.textContent = button.textContent.trim().replace(/\\s+/g, " ");
+      link.textContent = button.textContent.trim().replace(/\s+/g, " ");
       item.appendChild(link);
       list.appendChild(item);
     });
