@@ -93,3 +93,7 @@
 | 2026-11-30 | assets/css/style.css | MAN-UX-007 | Adaptado el tamaño de la imagen horizontal original para escritorio y móvil. |
 | 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Eliminada la ilustración incorrecta de orden de trabajo que no corresponde a la portada del manual. |
 | 2026-11-30 | documentos/gestion/respaldo_MAN-UX-008/ | MAN-UX-007 | Guardadas copias exactas de index.html y style.css antes de corregir la imagen de portada. |
+| 2026-11-30 | index.html | Portada | Se retiró la cuadrícula de accesos directos y se añadió el control «Tabla de contenido» con panel lateral de introducción e índice temático. |
+| 2026-11-30 | assets/js/navigation.js | Inicialización y rutas | Se habilitó la generación de la tabla de contenido desde index.html y se ajustaron las rutas de módulos según la página de origen. |
+| 2026-11-30 | assets/css/style.css | Portada | Se añadieron estilos del panel lateral desplegable, capa de fondo y adaptación móvil. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-009/ | Respaldos | Se guardaron copias exactas de index.html, style.css y navigation.js previas a MAN-UX-009. |
