@@ -666,3 +666,5 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Ajuste de revisión del parche móvil:** se retiró `touch-action:none` de body porque podía bloquear el desplazamiento táctil del propio panel en navegadores móviles. Se conserva `overflow:hidden` para bloquear el fondo; el desplazamiento interno del sidebar debe validarse en navegador real.
 
 - **Corrección aplicada en módulo 3:** se separó el texto introductorio, el encabezado h3, el contenedor de flujo y el párrafo explicativo; antes existían elementos de bloque (h3/div) dentro de un p, HTML inválido que el navegador reinterpreta automáticamente. Respaldo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo3_antes_correccion_semantica.html. No se modificó el contenido técnico.
+
+- **Ajuste responsive de accesibilidad:** se corrigió el estado aria-hidden para que el sidebar permanezca accesible cuando está visible en escritorio y se oculte solo cuando está cerrado en móvil; al cambiar a escritorio se limpia el estado de menú móvil y se restaura el sidebar visible. Respaldo: documentos/gestion/respaldo_MAN-UX-012-20261130/navigation_antes_aria_desktop.js.
