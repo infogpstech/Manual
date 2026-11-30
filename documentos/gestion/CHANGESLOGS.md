@@ -140,3 +140,4 @@
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Registrada inspección estática adicional de módulos 8–10; tabla de diagnóstico y acordeones quedan pendientes de prueba visual móvil real. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadido mapa de trazabilidad directa contra Parte VII: se confirman brechas de cobertura en pruebas posteriores, desinstalación, reactivación y diagnóstico; se identifican subapartados, tablas e imágenes que deben recuperarse. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-002 | Registrada necesidad de matriz maestra requisito por requisito y desarrollo de secciones faltantes VIII, IX y X. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-003 | Creada matriz requisito por requisito de Parte VII: instalación, pruebas posteriores, desinstalación, reactivación y revisiones por falla; clasificadas brechas web y acciones pendientes. |
