@@ -406,3 +406,8 @@
 - Mapa preliminar: M6 cobertura parcial probable; M7 contradicciones/seguridad prioritaria; M8 diagnóstico muy escaso; M9 casos especiales insuficientes; M10 particularidades OEM genéricas. No declarar omisiones definitivas hasta completar cotejo de fuente.
 - UX: M8=1, M9=2, M10=3 acordeones; M8 tiene tabla de dos columnas. Prueba visual real en móvil sigue pendiente.
 - Próximo: completar matriz de trazabilidad contra Partes II–VII, anexos, figuras y tablas; continuar validación de navegación y preparar auditoría de cobertura global.
+### MAN-CP-SRC2-011 — trazabilidad Parte VII y brechas confirmadas
+- Se revisó la extracción completa de Parte VII (secciones VII, VIII, IX y X) y se contrastó con los módulos 4–10.
+- Brechas confirmadas: no hay módulo web equivalente completo para VIII Desinstalación ni IX Reactivación; módulo 8 no contiene el diagnóstico detallado de X (solo dos fallas/acciones frente a diagnóstico de dispositivo, instalación, cliente, batería/consumo, alternador, mediciones, tablas e imágenes); las pruebas posteriores 8.1–8.9 no están reproducidas como bloque de aceptación.
+- M6 cubre parcialmente VII.1; M7 parcialmente VII.2.6–2.9; M9 parcialmente VII.7.11; M4 no sustituye la sección de pruebas y aceptación.
+- Acción siguiente: construir matriz requisito por requisito con estado, destino web y evidencia; planificar recuperación de VIII, IX, X, incluyendo las 23 imágenes/tablas del bloque de diagnóstico.
