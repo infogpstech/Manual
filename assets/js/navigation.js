@@ -1,0 +1,98 @@
+document.addEventListener("DOMContentLoaded", async () => {
+  const sidebar = document.getElementById("manual-sidebar");
+  const toc = document.getElementById("manual-toc");
+  const toggle = document.getElementById("manual-nav-toggle");
+  const layout = document.querySelector(".manual-layout");
+  const currentMatch = window.location.pathname.match(/modulo(\\d+)\\.html$/i);
+  const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
+  if (!sidebar || !toc || !currentModule) return;
+
+  const slug = (value) => value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const moduleFiles = Array.from({ length: 10 }, (_, index) => index + 1);
+  const pages = await Promise.all(moduleFiles.map(async (number) => {
+    if (number === currentModule) return { number, document };
+    try {
+      const response = await fetch(`modulo${number}.html`);
+      if (!response.ok) throw new Error("No disponible");
+      return { number, document: new DOMParser().parseFromString(await response.text(), "text/html") };
+    } catch {
+      return { number, document: null };
+    }
+  }));
+
+  pages.forEach(({ number, document: page }) => {
+    if (!page) return;
+    const heading = page.querySelector("header h1");
+    const group = document.createElement("section");
+    group.className = "toc-group";
+    const title = document.createElement("a");
+    title.className = "toc-module";
+    title.href = `modulo${number}.html`;
+    title.textContent = `${number}. ${heading ? heading.textContent.trim() : `Módulo ${number}`}`;
+    group.appendChild(title);
+    const list = document.createElement("ul");
+    list.className = "toc-list";
+    page.querySelectorAll(".accordion").forEach((button, index) => {
+      const id = `tema-m${number}-${index + 1}`;
+      button.id = id;
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = `modulo${number}.html#${id}`;
+      link.textContent = button.textContent.trim().replace(/\\s+/g, " ");
+      if (number === currentModule) link.setAttribute("aria-current", "location");
+      item.appendChild(link);
+      list.appendChild(item);
+    });
+    group.appendChild(list);
+    toc.appendChild(group);
+  });
+
+  const closeMenu = () => {
+    sidebar.classList.remove("is-open");
+    layout.classList.remove("nav-open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.textContent = "☰ Contenido";
+  };
+  toggle.addEventListener("click", () => {
+    const open = sidebar.classList.toggle("is-open");
+    layout.classList.toggle("nav-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.textContent = open ? "✕ Cerrar contenido" : "☰ Contenido";
+  });
+  toc.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (!link) return;
+    closeMenu();
+    const targetUrl = new URL(link.href, window.location.href);
+    if (targetUrl.pathname === window.location.pathname && targetUrl.hash) {
+      event.preventDefault();
+      history.pushState(null, "", targetUrl.hash);
+      navigateToHash();
+    }
+  });
+  function navigateToHash() {
+    if (!location.hash) return;
+    const id = decodeURIComponent(location.hash.slice(1));
+    let target = document.getElementById(id);
+    if (!target) return;
+    if (target.classList.contains("panel")) {
+      const button = target.previousElementSibling;
+      if (button && button.classList.contains("accordion")) {
+        button.classList.add("active");
+        button.setAttribute("aria-expanded", "true");
+        target.style.display = "block";
+      }
+    } else if (target.classList.contains("accordion")) {
+      const panel = target.nextElementSibling;
+      if (panel && panel.classList.contains("panel")) {
+        target.classList.add("active");
+        target.setAttribute("aria-expanded", "true");
+        panel.style.display = "block";
+      }
+    }
+    requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "start" }));
+  }
+  window.addEventListener("hashchange", navigateToHash);
+  if (location.hash) setTimeout(navigateToHash, 80);
+});
