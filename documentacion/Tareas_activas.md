@@ -20,3 +20,14 @@
 
 ## Gestión del registro
 No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md` y siguientes, manteniendo este índice de archivos.
+
+## MAN-UX-003 — Organización estructural del repositorio y rutas
+- **Fase:** P2 — Arquitectura de archivos y rutas
+- **Estado:** Planificada; pendiente de auditoría detallada del árbol y migración
+- **Requisito inicial:** reorganizar la raíz del repositorio para evitar acumulación de HTML, CSS, JS, documentación, imágenes y recursos sin clasificación; actualizar referencias internas y rutas de todos los archivos afectados para que funcionen con la nueva estructura.
+- **Requisitos derivados:** separar portal, módulos, estilos/scripts, recursos multimedia, documentos fuente y documentación de gestión; definir arquitectura estable; inventariar referencias absolutas/relativas, anchors, enlaces a módulos, imágenes, video, CSS/JS, rutas de descarga y configuración de publicación; conservar nombres y contenido de activos sin evidencia de duplicación; evitar romper URL de publicación, enlaces externos, rutas GitHub y flujos de despliegue.
+- **Auditoría pendiente:** mapear archivos y dependencias; identificar obsoletos, duplicados y referencias a raíz; revisar configuración de hosting y publicación; definir excepciones para archivos que hosting requiere en raíz.
+- **Plan:** plan específico P2 antes de mover; migración por grupos, corrección integral de rutas, validación automática de enlaces y rutas, prueba estructural y reversibilidad.
+- **Criterios de aceptación:** estructura propuesta; rutas revisadas y corregidas; enlaces, recursos, módulos y navegación funcionales; publicación y rutas base comprobadas; sin pérdida de archivos; pruebas documentadas.
+- **Pendientes:** auditoría del árbol; mapa origen-destino; plan de migración; respaldos/checkpoint; implementación, CodeReview y pruebas.
+
