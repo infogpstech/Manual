@@ -57,3 +57,10 @@ Las imágenes técnicas deben acompañar el texto al que pertenecen, permitir le
 - Los diez módulos cargan el nuevo script. No se modificaron textos ni archivos de imagen.
 - Se inspeccionaron muestras reales de módulos 2, 3, 4 y 7; se identificaron rótulos embebidos en algunas imágenes del módulo 2 para revisión editorial separada.
 - **Estado de aceptación:** implementación estática hecha; falta recorrer el mockup completo en navegador y verificar el resultado visual de cada imagen.
+
+
+## Code Review y comparación con respaldos
+- Revisión estática favorable: sintaxis de image-layout.js y script del mockup validada; CSS con balance de llaves; diez páginas cargan el script; todos los contenedores de imágenes técnicos se encuentran dentro de .img-container.
+- Comparación: CSS original conservado como prefijo y diez HTML modificados únicamente con la nueva referencia al script. Respaldos íntegros disponibles.
+- Incidencia editorial no bloqueante: algunos archivos contienen rótulos embebidos («IMAGEN 3», «IMAGEN B1», «Imagen C1»). Revisar fuente antes de reemplazar o editar.
+- Pendiente de aceptación: recorrer mockup y validar visualmente cada imagen en navegador real; ejecutar pruebas escritorio/móvil y revisar posición contextual.
