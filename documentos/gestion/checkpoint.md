@@ -213,3 +213,16 @@
 - **Inventario final:** 89 imágenes; 71 alt descriptivos; 10 alt vacíos decorativos; 8 imágenes pendientes de inspección/alt; cero rutas de imagen rotas.
 - **Respaldo:** 7 archivos exactos en respaldo_MAN-UX-006.
 - **Estado de MAN-UX-005:** sigue abierto por las ocho imágenes no recuperables, la posible descontextualización de m2_prevencion_de_corto_circuito_4.png, el cotejo del PDF maestro y la falta de pruebas de navegador/capturas responsive.
+
+## MAN-CP-P4-013 — Portada visual basada en la primera imagen del manual
+- **Fecha:** 2026-11-30
+- **Sesión:** MAN-20261130-S02
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Tarea:** MAN-UX-007
+- **Fuente inspeccionada:** “Modulo 1.pdf”, página 1, primera ilustración: orden de instalación/facturación con secciones de datos del cliente, vehículo, instalación y tipo de servicio.
+- **DOCX:** no se encontró un DOCX maestro en la biblioteca; se utilizó el PDF accesible.
+- **Implementación:** index.html presenta portada inicial con logotipo, título, descripción, CTA al índice y figura destacada; assets/css/style.css incorpora composición responsive; assets/images/portada_orden_trabajo.svg es una recreación vectorial basada en la composición de la primera ilustración, no un recorte exacto del original.
+- **Commits de código:** f993c8197ea51592932cceeadf44cffd6c377ea5 (SVG), faabb192bd7a34934d64b43224e9206f007114ec (HTML inicial), 687389afb83bb91ff298362a90c19ec04b3282ed (CSS), 1f68f8f45e89477f1e3b2a0d7b5175c9548b6367 (ancla del índice).
+- **Respaldos:** index.html previo e8ab5a28ea1ea8e9881cad1c1ab07356d3afcc84; CSS previo 803ee6ebf172dc2b0dc14ae15be9f5571fde0a08. Copias exactas en documentos/gestion/respaldo_MAN-UX-007/.
+- **Validación estática:** referencia a SVG presente; alt descriptivo presente; ancla del CTA y destino coinciden; diez tarjetas de módulos conservadas; SVG tiene viewBox y etiqueta de cierre; CSS conserva íntegro el contenido previo y agrega reglas de portada.
+- **Pendiente:** prueba en navegador real y capturas desktop/móvil; la limitación de entorno de navegador continúa vigente.
