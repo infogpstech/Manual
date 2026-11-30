@@ -576,3 +576,39 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - La estructura HTML de módulos 6–10 mantiene el patrón compartido de navegación (verificación estática 10/10 ya registrada). En módulo 6 se detecta un acordeón dentro de section.text-block y panel sin id propio; main.js lo puede inicializar por relación adyacente, pero la navegación por hash solo puede apuntar a IDs existentes. Probar la generación de TOC y la apertura de este acordeón en móvil.
 - Módulos 8, 9 y 10 son muy breves y contienen una o más tablas/advertencias/casos sin desarrollo suficiente aparente; no se concluye omisión hasta cruzar con Partes VI–VII.
 - La prueba visual real en navegador y la comprobación táctil de panel/índice siguen pendientes; la inspección estática no sustituye capturas ni pruebas.
+### MAN-SRC-002 — módulo 8: configuración y diagnóstico — revisión del HTML — 2026-11-30
+- El módulo contiene una sola sección (19. Diagnóstico Técnico y Resolución de Fallas) y una tabla de dos filas: «Sin GPS» → verificar orientación de antena/cielo; «No reporta» → verificar LED celular y saldo SIM.
+- La tabla no incluye una secuencia de diagnóstico ni distingue falta de posicionamiento GNSS, falta de comunicación celular, falta de alimentación, configuración de APN/servidor, SIM no registrada, cobertura, antena/cable, estado del equipo o intervalo de reporte.
+- «Sin GPS» no se resuelve necesariamente con orientar la antena al cielo: depende de ubicación/instalación, antena integrada/externa, vista de cielo, alimentación, estado GNSS y modelo. «No reporta» tampoco se reduce a LED y saldo; debe diferenciar registro de red, señal, SIM, APN, servidor, datos y plataforma.
+- No hay referencias a seguridad de diagnóstico, mediciones, herramientas, registro de evidencias ni confirmación posterior de reparación. No hay imágenes ni formularios.
+- La brevedad frente al alcance del título «Diagnóstico y resolución de fallas» y al material de diagnóstico/postinstalación de Parte VII representa una brecha de cobertura muy probable; se debe completar el mapa fuente y reconstruir el contenido sin inventar procedimientos.
+- Estado: HTML revisado completo; no se modificó por falta de trazabilidad de procedimientos y modelos.
+
+### MAN-SRC-002 — módulo 9: casos especiales — revisión del HTML — 2026-11-30
+- El módulo contiene dos secciones: «18. Casos Especiales: Híbridos y Start-Stop» con una sola advertencia de alto voltaje y «21. Experiencia de Campo y Casos Reales» con un único caso de interferencia por parabrisas térmico.
+- La advertencia «Nunca toque cables NARANJA» es una simplificación. El color naranja se usa para identificar cableado de alto voltaje en muchos híbridos/EV, pero la identificación y el procedimiento seguro deben basarse en documentación del fabricante, desconexión/aislamiento y verificación de ausencia de tensión por personal capacitado. No manipular conectores, cables o componentes HV.
+- La sección no explica zonas HV, componentes típicos, señalización, EPP, distancias, procedimiento de emergencia, límites de trabajo ni qué hacer al detectar daño. No debe enseñar al instalador GPS a intervenir en el sistema HV.
+- El caso de parabrisas térmico se menciona en una sola frase; faltan método de reconocimiento, impacto posible en antena GNSS, alternativas de ubicación, validación de recepción y restricciones del fabricante del GPS/vehículo.
+- No se incluyen casos Start-Stop desarrollados, imágenes, diagramas ni referencias a procedimientos OEM. La cobertura frente al título y al índice fuente parece incompleta; pendiente cotejo con Parte VII y anexos.
+- Estado: HTML revisado completo; no se modificó contenido de seguridad HV.
+
+### MAN-SRC-002 — módulo 10: fabricantes — revisión del HTML — 2026-11-30
+- El módulo tiene tres apartados: Grupo VAG, Toyota/Lexus y BMW/Mini; cada uno contiene un único párrafo general, sin modelos/años/mercado, referencias de fabricante, diagramas, condiciones de prueba ni procedimiento de instalación.
+- VAG: la afirmación sobre conexión directa a batería y sensor de corriente/estado de reposo es general. Debe distinguir punto de conexión autorizado, sensor IBS/BMS, corriente parasitaria y temporización de sleep por modelo. No debe concluirse que toda conexión directa impide el reposo.
+- Toyota/Lexus: la advertencia de no usar la batería auxiliar de 12 V de un híbrido para arrancar otro vehículo requiere precisión; distinguir entre alimentar/arrancar el propio híbrido mediante punto auxiliar de emergencia y usarlo como fuente para arrancar otro automóvil. Añadir referencia al manual del modelo.
+- BMW/Mini: la afirmación de que la mayoría de circuitos ACC permanecen activos 15–20 minutos no tiene fuente ni aplica necesariamente a todos los modelos. Debe especificarse modelo/año/estado de cierre y medir según procedimiento oficial.
+- No hay información sobre procedimientos específicos de conexión, puntos de alimentación autorizados, CAN, redes de comunicación, modo sleep, gestión de energía, fusibles ni advertencias de garantía. La cobertura por fabricante es muy reducida y requiere fuentes OEM.
+- Estado: HTML revisado completo; no se modificó por falta de referencias de modelo y fabricante.
+
+### MAN-SRC-002 — mapa preliminar de cobertura de módulos 6–10
+- M6 desmontaje: tres subsecciones breves, sin imágenes. Cobertura parcial probable frente a desmontaje, protección y reinstalación de Partes VI–VII.
+- M7 señales/relés: contenido extenso pero con contradicciones y procedimientos de riesgo; necesita validación técnica prioritaria.
+- M8 diagnóstico: solo dos fallas y dos acciones generales; brecha de cobertura alta frente al diagnóstico de postinstalación y monitoreo.
+- M9 casos especiales: advertencia HV y una mención de parabrisas térmico; desarrollo insuficiente para híbridos/Start-Stop y casos reales.
+- M10 fabricantes: tres notas genéricas sin modelos, fuentes OEM ni procedimientos verificables.
+- Este mapa es preliminar: no declarar omisiones definitivas hasta cotejar capítulos, subcapítulos, anexos, imágenes y tablas de Partes II–VII contra cada módulo.
+
+### MAN-UX-012 — revisión estática adicional de módulos 8–10
+- Los módulos 8, 9 y 10 contienen respectivamente 1, 2 y 3 acordeones. No se encontraron imágenes de contenido en 8 y 10; módulo 9 contiene solo icono decorativo de advertencia.
+- Los encabezados y tablas de módulos 8–10 deben probarse en anchos estrechos; la tabla de diagnóstico de módulo 8 tiene dos columnas y puede requerir desplazamiento/estilo responsive. No se ejecutó navegador ni prueba visual real.
+- La auditoría visual móvil sigue abierta; no se declaran validados panel lateral, acordeones ni tablas.
