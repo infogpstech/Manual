@@ -263,3 +263,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Hallazgos:** paso de aseguramiento del área no localizado; numeración 4→6; campo «Información del dispositivo GPS» aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
 
 - **MAN-SRC-002 / módulo 3:** corregida estructura HTML inválida del bloque introductorio (h3 y div dentro de p); respaldo creado. Continúa pendiente el cotejo de formularios, imágenes, numeración y contenido técnico.
+
+### MAN-SRC-004 — módulo 5: corrección editorial acotada
+- **Estado:** corrección ortográfica/gramatical aplicada; revisión de estructura y cotejo fuente pendientes.
+- **Cambios:** cinco correcciones de redacción evidentes en instrucciones de herramientas, uso de guantes/gabacha y texto de seguridad; sin cambios técnicos.
+- **Respaldo:** `documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_correccion_editorial.html`.
+- **Pendientes:** confirmar numeración de apartados 6/8/9/8.1 contra fuente; completar o retirar con criterio editorial los encabezados sin desarrollo; revisar semántica de subtítulos, texto de probador de línea y bloque de riesgos; mantener pendientes los puntos de seguridad que requieran validación OEM.
