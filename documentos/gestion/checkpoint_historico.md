@@ -657,3 +657,20 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-SRC11-007 — herramientas y preparación logística
+- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
+- **Avance:** cotejadas Parte I líneas 176–224 y Parte II líneas 1–132 con M5; búsqueda estática de multímetro/probador en los diez HTML.
+- **Hallazgos:** M5 incluye cinco categorías de herramientas, pero no desarrolla multímetro ni inventario logístico; fuente tiene método de corriente incompleto y ambigüedad sobre uso de probador incandescente.
+- **Pendientes:** inspeccionar los 33 medios de Parte II, mapear kit logístico, validar instrumentos y revisar herramientas avanzadas de README contra fuentes.
+- **Sin cambios:** ningún HTML ni archivo de fuente modificado.
+
+
+
+
+
+
+
