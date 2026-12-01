@@ -193,3 +193,20 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Retorno al índice desde M10 | No se observa enlace equivalente | Pendiente UX | Homologar el patrón de navegación después de definir el destino global correcto |
 
 **Límite de evidencia:** esta ampliación deriva de la inspección del HTML y de los temas ya indexados en la matriz. No asigna páginas, figuras ni números de párrafo DOCX porque esos rangos exactos todavía deben cotejarse visualmente/textualmente en los documentos fuente. Las afirmaciones de fabricante y de alto voltaje permanecen bloqueadas para edición hasta contar con referencias OEM/autorizadas.
+
+
+### Diagnóstico de descarga de batería — trazabilidad adicional (MAN-SRC-009)
+
+| Elemento complementario localizado | Evidencia web actual | Estado | Acción |
+|---|---|---|---|
+| Diferencia entre batería interna del GPS y batería del vehículo | No localizado en M8 | Ausente | Confirmar especificaciones y comportamiento por modelo/firmware en fuente primaria y fichas técnicas |
+| Estados de energía/carga de batería interna; umbral 20 % | No localizado en M8 | Ausente / validación OEM | No generalizar; verificar cada modelo y configuración |
+| Cálculo ilustrativo 0,58 mA y consumo acumulado | No localizado en M8 | Ausente / validación de medición | Confirmar método, condiciones, modelo y variabilidad; no presentarlo como consumo nominal universal |
+| Inspección de alimentación, masa, ignición y empalmes | M8 no lo contempla | Ausente | Cotejar pasos fuente y asegurar diagnóstico no destructivo |
+| Comparación de consumo con GPS conectado/desconectado | M8 no lo contempla | Ausente | Validar protocolo reproducible y posibles efectos de despertar módulos |
+| Prueba temporal de alimentación bajo ignición | M8 no lo contempla | Ausente / validación técnica | Evaluar compatibilidad del equipo, funciones perdidas y autorización de servicio |
+| Diagnóstico externo de batería y consumo parasitario | M8 no lo contempla | Ausente | Separar claramente el alcance del servicio GPS del diagnóstico general del vehículo |
+| Medición de tensión/corriente de carga y alternador | M8 no lo contempla | Ausente / OEM | Usar especificación del vehículo; no universalizar rangos convencionales |
+| Criterio de descarte «±0,60 mA» | No existe en M8 | Pendiente de validación | No adoptar hasta definición metrológica, condiciones y evidencia; parece insuficiente como regla aislada |
+
+**Procedencia:** el detalle proviene del archivo de biblioteca `Texto pegado.txt`, no de una cita de página confirmada de los DOCX del repositorio. Se mantiene como material auxiliar hasta verificar su origen y versión.
