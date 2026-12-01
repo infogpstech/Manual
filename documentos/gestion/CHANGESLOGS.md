@@ -164,3 +164,6 @@
 
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-007 | Registrada auditoría prioritaria del módulo 7: contradicción 85/86, variantes de relé, prueba de corte riesgosa, simulación de pestillo y advertencias sobre inmovilización. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-007 | Añadidas tareas de validación técnica por modelo y revisión de procedimientos de seguridad del módulo 7. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-008 | Ampliada auditoría de módulos 8–10: brecha de diagnóstico, advertencia HV sin procedimiento, afirmaciones OEM genéricas y enlaces de retorno por verificar. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-008 | Registrado cotejo pendiente de diagnóstico, seguridad HV, particularidades por modelo/año y navegación de retorno. |
