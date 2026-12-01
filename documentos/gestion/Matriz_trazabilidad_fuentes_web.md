@@ -646,3 +646,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Script | Comportamiento | Revisión pendiente |
 |---|---|---|
 | `image-layout.js` | agrupa contenedores `.img-container` consecutivos y alterna floats individuales dentro de panel/text-block | DOM/viewport: orden de lectura, captions, secuencias, interrupciones y floats |
+
+
+### MAN-UX-AUD-031 — M3 / seguridad del área de trabajo
+| Fuente | Evidencia | Estado en M3 | Requisito derivado |
+|---|---|---|---|
+| `Modulo 1.pdf`, página impresa 25, sección 3 e infografía | Cinco controles: estacionamiento, apertura de puertas, ausencia de tránsito peatonal, ausencia de trabajos simultáneos y capacidad de encendido | No existe paso dedicado ni lista equivalente en `modulos/modulo3.html` | Incorporar control previo y recurso visual en la secuencia correcta; cotejar con fuente primaria completa antes de editar |
