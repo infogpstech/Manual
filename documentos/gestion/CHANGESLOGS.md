@@ -682,3 +682,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004 | Se registra matriz preliminar de correspondencia de las figuras de Parte I; casos ambiguos (pinout/conectores, logos, multímetro) quedan abiertos sin asignaciones especulativas. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004A | Se verifican visualmente correspondencias de M2: conectores GV300, modelos GV300/GV310/GV58/GV75, colores de arnés, advertencias y logotipo; se corrige asociación errónea y quedan recursos ambiguos en estado pendiente. |
