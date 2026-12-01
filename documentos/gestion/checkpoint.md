@@ -576,3 +576,11 @@
 - **Hallazgos:** discrepancia ©2026 fuente vs 2025 web; presaberes y glosario no trazados uno a uno; «triangulación» GNSS requiere precisión; siete competencias parcialmente representadas; comandos SMS/A-GPS/LBS/PWM/Add-a-Fuse añadidos sin procedencia confirmada; numeración de glosario inconsistente.
 - **Archivos:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
 - **Siguiente:** continuar cotejo de modelos y pines (Parte I líneas 139–175 y Parte II), después herramientas (Parte I/II) y formularios/recepción (Parte III).
+
+
+### MAN-CP-SRC11-006 — modelos, pinouts y medios de Parte I
+- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
+- **Avance:** cotejadas líneas 139–175 de Parte I y 14 imágenes legibles contra M2.
+- **Hallazgos:** etiqueta de GV300 parece indicar 8–32 V mientras texto/M2 indican 8–36 V; GV58 muestra entradas/salidas programables que M2 asigna a funciones fijas; GV75W muestra 11 conductores y M2 solo documenta cuatro; IP67 y retiro de conector requieren ficha/procedimiento OEM; secuencia GND primero sin respaldo fuente.
+- **Sin cambios:** M2 y los pinouts permanecen intactos hasta validación.
+- **Siguiente:** continuar auditoría de herramientas (Parte I/II) y formularios/recepción (Parte III), con imágenes y tablas.
