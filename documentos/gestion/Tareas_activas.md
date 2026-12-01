@@ -659,3 +659,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Mantener atributos ARIA, clases, texto, orden y relaciones botón/panel.
 - Respaldos M1–M10 registrados en MAN-UX-SEM-112.
 - Pruebas: 30/30 acordeones type=button; 10/10 toggles siguen type=button; cero botones objetivo sin type.
+
+
+### MAN-UX-SEM-082 — resultado type explícito
+- Estado: corrección estática completada.
+- 30/30 botones accordion ahora declaran type="button".
+- 10/10 manual-nav-toggle ya tenían type="button" y se conservaron.
+- Conteos M1–M10: 3,4,1,4,4,3,5,1,2,3 acordeones.
+- Sin cambios JS, ARIA, textos o clases.

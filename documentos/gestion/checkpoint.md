@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-083 — inicialización de navegación bloqueada por fetch
-- Fecha: 2026-12-01. Revisión de orden de ejecución en `assets/js/navigation.js`.
-- El callback `DOMContentLoaded` es async y ejecuta `await Promise.all` para obtener los nueve módulos restantes antes de registrar los listeners del botón toggle, TOC, clic exterior, teclado, resize, hashchange y popstate.
-- Aunque cada fetch tiene catch y el script muestra un aviso si falla, los controles de navegación no reciben listeners hasta que todas las solicitudes resuelven o rechazan. Una solicitud lenta o pendiente puede retrasar la apertura/cierre del menú y el manejo de teclado/hash.
-- **Impacto:** posible demora de interacción inicial, especialmente con conexión lenta o recursos de módulos pesados. No se midió en runtime; hallazgo de secuencia de código.
-- **Estado:** análisis estático; sin cambios JS. Siguiente: separar la inicialización inmediata de controles del fetch del índice y renderizar el TOC progresivamente o con timeout controlado; medir con red lenta en navegador.
-
-
 ### MAN-CP-UX-AUD-084 — Pages deployment y límite de pruebas de navegador
 - Fecha: 2026-12-01. GitHub Actions run `46705837660` para commit `3787fc127be8aa5cc514ee7b650638af9302dc0d` terminó con conclusión `success` (build/deploy de GitHub Pages).
 - El workflow ejecutado se denomina «pages build and deployment»; su éxito acredita publicación, no pruebas UX, HTML, accesibilidad ni JavaScript.
@@ -273,3 +265,13 @@
 - Respaldos M1–M10 registrados en Auditoría.md y Plan_implementacion_UX020.md.
 - Estado: checkpoint de inicio; sin cambios HTML.
 - Siguiente: aplicar type=button a los 30 acordeones y verificar los 40 controles objetivo.
+
+
+### MAN-CP-UX-AUD-113 — type=button implementado
+- Fecha: 2026-12-01. Commit de inicio: ff5afd79b19c7aa0e6bc655067c91a315b4343ba. Rama: redesign/manual-ux-2026-11-30.
+- Se añadió type="button" a 30 acordeones de M1–M10.
+- Los diez botones manual-nav-toggle ya tenían type="button" y no se modificaron.
+- Conteos por módulo: M1 3, M2 4, M3 1, M4 4, M5 4, M6 3, M7 5, M8 1, M9 2, M10 3.
+- Pruebas estáticas: 30/30 acordeones y 10/10 toggles con type=button.
+- Sin cambios de JS, ARIA, clases o contenido.
+- Siguiente: Code Review y continuar con la siguiente prioridad UX.

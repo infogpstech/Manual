@@ -35,3 +35,10 @@ Añadir type="button" únicamente a cada botón con clase accordion. No cambiar 
 
 ## Aceptación
 30/30 acordeones y 10/10 toggles con type=button; sin cambios de contenido ni comportamiento.
+
+## Resultado de implementación — 2026-12-01
+- Se añadió type="button" a los 30 acordeones.
+- Los diez toggles conservaron su type="button" previo.
+- Conteos por módulo verificados: 3,4,1,4,4,3,5,1,2,3 (total 30).
+- 30/30 acordeones y 10/10 toggles con type=button.
+- No se modificaron textos, ARIA, clases ni JS.

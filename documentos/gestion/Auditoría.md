@@ -1842,3 +1842,12 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Decisión: añadir type="button" únicamente a los 30 botones accordion. No cambiar texto, clases, atributos ARIA, listeners ni estructura de paneles.
 - Respaldos M1–M10: b939d21de19aac9f56b43b831e785221cc12a1b4; 6eb1d955974f9ed15b13165ea72ada6bc3136184; 89693c744f57834b02424634efcf5ea83c12a497; 04226575ff952760a2ab09d2b6284ae4dcc64f92; b1b14c3a26a888b2bc04274f48b6ffdc21bb1afc; a251d200296adcf079f3333d678717625ad72da0; 80ae224210b243b4299221f91c7a080eaf3694c9; c2a0da06b73a1a6bfe06ffb6184dc879fee20011; a325245bb299218732a5fe322827d3835d279325; 7b38a69e25e4979742772e259c5116a6c339d775.
 - Estado: auditoría completada; sin cambios HTML en este commit.
+
+
+### MAN-UX-SEM-113 — implementación type=button
+- Se añadió type="button" a los 30 botones accordion en M1–M10.
+- Los diez botones manual-nav-toggle ya tenían type="button" y permanecen sin cambios.
+- Conteos por módulo: M1 3, M2 4, M3 1, M4 4, M5 4, M6 3, M7 5, M8 1, M9 2, M10 3; total 30.
+- Pruebas estáticas: 30/30 acordeones type=button; 10/10 toggles type=button; cero controles objetivo sin tipo.
+- No se modificaron etiquetas, ARIA, clases, scripts ni contenido.
+- Browser test real no requerido para el atributo, pero regresión interactiva global sigue pendiente.
