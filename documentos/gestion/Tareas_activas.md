@@ -812,3 +812,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Aceptación:** matriz completa, inspección visual individual, destino respaldado por texto fuente, recursos existentes y alt text coherentes, registro de exclusiones y revisión estática después de cada cambio.
 - **Dependencias:** artifact fuentes-extraidas ID 15430556642; inventario assets/images; módulos M1–M5 y sus continuaciones.
 - **Auditoría:** MAN-UX-IMG-MATRIX-004 en Auditoría.md. Respaldo de documentación creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/.
+
+
+### Avance MAN-UX-IMG-MATRIX-004A — correspondencias M2 verificadas visualmente
+- Se confirma que m1_modelos_de_gps_y_sus_funciones_5.png ya contiene las dos vistas de conector 1–8 y 9–16; no falta una segunda vista independiente.
+- Se confirman las correspondencias image6→asset _6 (GV310LAU/pinout), image4→asset _4 (GV75W), image5→asset _3 (GV300W/GV310LAU/GV58LAU), image11→asset _8 (GV58LAU/colores), image12→asset _11 (GV75W/colores), image2→logo_tracklink.png y image9/image10→warning_icon.png.
+- La imagen image3 de familia GPS se cubre de forma distribuida con assets _1 y _2. La imagen image7 (vista ampliada GV300W/pinout) tiene cobertura parcial en asset _3, sin reproducción individual confirmada.
+- Pendientes: image1.jpeg (vehículos), hdphoto1.wdp, image7 (si requiere figura individual), image13 (multímetro) e image14 (foto específica del probador). La matriz sigue abierta; no se declara completa.
+- Corrección incorporada en Auditoría.md: image8 es el conector y image9/image10 son advertencias.
