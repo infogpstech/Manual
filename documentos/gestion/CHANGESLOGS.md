@@ -469,3 +469,6 @@
 
 
 | 2026-12-01 | `assets/js/main.js`, index/M1–M10 y scripts | MAN-CP-UX-AUD-094 / MAN-UX-A11Y-094 | Se confirma que openSection solo está definida, sin llamadas actuales; se ajusta su clasificación a deuda preventiva, no defecto runtime. |
+
+
+| 2026-12-01 | Artifact GitHub Pages local, index/M1–M10 y recursos; Plan UX013 | MAN-CP-UX-AUD-095 / MAN-UX-TEST-095 | Smoke test HTTP: 11/11 páginas y 144/144 referencias locales con HTTP 200. Sin fallos de recursos en artifact; interacción/browser pendiente. |

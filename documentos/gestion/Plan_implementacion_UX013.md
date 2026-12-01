@@ -57,3 +57,10 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 - **CSS:** parser `tinycss2`: cero errores de parseo en `assets/css/style.css`.
 - **JavaScript:** `node --check`: los tres scripts compartidos pasan comprobación sintáctica.
 - Esto mejora la validación estática A/B, pero no acredita comportamiento de navegador, accesibilidad, responsive ni ausencia de errores de runtime.
+
+
+### Smoke test HTTP del artifact local — 2026-12-01
+- Se sirvió el artifact de GitHub Pages desde un servidor HTTP local de pruebas (sin Chromium). Se solicitaron index.html y M1–M10: 11/11 respuestas HTTP 200.
+- Se extrajeron 144 referencias locales href/src de esas páginas y se solicitaron: 144/144 HTTP 200, cero fallos.
+- El artifact base corresponde al commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare contra la rama actual confirmó que entre ambos solo cambiaron documentos de gestión, por lo que HTML/CSS/JS son iguales.
+- Esto valida la disponibilidad de recursos en el artifact servido localmente; no valida la publicación pública, JS interactivo, responsive ni navegación real.

@@ -1659,3 +1659,7 @@ Además de `navigation.js`, `main.js` contiene `openSection(id)` que fuerza `scr
 
 ### MAN-UX-A11Y-094 — alcance real de openSection
 Búsqueda en index, M1–M10 y scripts encontró solo la definición de `openSection` en `main.js`, sin llamadas actuales. Se corrige el alcance de MAN-UX-A11Y-093: es deuda preventiva/dead code, no fallo runtime reproducido. El camino activo que fuerza smooth sin reduced-motion sigue siendo `navigation.js:navigateToHash`.
+
+
+### MAN-UX-TEST-095 — smoke test HTTP de recursos
+En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/11) y las 144 referencias locales `href/src` devolvieron HTTP 200 (144/144). Cero fallos de recursos en el artifact. No es prueba de dominio público ni de JavaScript/interacción/responsive; Chromium sigue bloqueado. Sin cambios.

@@ -1173,3 +1173,12 @@ Corregir ambos puntos de entrada; CSS media query por sí sola no neutraliza el 
 |---|---|---|
 | `main.js:openSection` | Una definición, cero invocaciones en HTML/JS actual | Sin uso actual; decisión de mantenimiento pendiente |
 | `navigation.js:navigateToHash` | Scroll suave en flujo activo | Reduced-motion pendiente |
+
+
+## MAN-CP-UX-AUD-095 — smoke test HTTP local
+| Elemento | Solicitados | HTTP 200 | Fallos |
+|---|---:|---:|---:|
+| index + M1–M10 | 11 | 11 | 0 |
+| Referencias locales href/src | 144 | 144 | 0 |
+
+Artifact local del commit eed0e2e; compare confirma que HTML/CSS/JS no cambiaron respecto a rama actual. No valida runtime JS ni publicación pública.

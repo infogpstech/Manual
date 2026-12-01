@@ -501,3 +501,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-A11Y-094 — resolver función openSection sin uso
 - **Estado:** definición sin invocaciones encontradas.
 - En revisión de código, decidir conservar y adaptar a reduced-motion o retirar la función si no forma parte de API pública/uso externo. No priorizar como defecto de usuario reproducido.
+
+
+### MAN-UX-TEST-095 — smoke test de rutas completado
+- **Estado:** archivos HTML y recursos del artifact local responden 200 (11 páginas y 144 referencias).
+- Mantener pendiente prueba de navegador real y consola; no reabrir fallos de archivo estático salvo evidencia nueva en entorno público.
