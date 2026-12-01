@@ -772,3 +772,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Respaldos:** `documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-IMG/`.
 - **Criterios de aceptación:** introducción completa visible; contenido M1 cotejado con fuente; cada imagen identificada por hash, descripción, sección fuente y destino; cero imágenes movidas por suposición; imágenes legibles sin recorte ni desbordamiento; texto no tapado ni cortado en anchos móviles y escritorio.
 - **Pruebas:** comparación inversa con respaldos; validación de estructura/IDs/enlaces/src; rutas locales existentes; pruebas responsive y teclado en navegador antes de cerrar la tarea. Beta se ejecutará únicamente al agotarse todas las tareas de implementación.
+
+
+### MAN-UX-INTRO-IMG-001 — avance de implementación
+- Se restauró la introducción completa del PDF maestro p. 5 en M1 mediante una sección visible anterior al primer acordeón (commit `f0154bb2cd4a4cae7ff2438feacfb36ac84ceec3`).
+- Verificación estática: texto fuente inicial y final presentes, posición correcta, cero IDs duplicados.
+- **No cerrar:** faltan presaberes, imágenes, cotejo del resto de módulos, pruebas de navegador y revisión final.
