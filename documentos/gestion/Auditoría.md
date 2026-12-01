@@ -1174,3 +1174,9 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Inspección directa de `navigation.js`: en páginas de módulo, `updateToggleState()` sustituye `toggle.textContent` al abrir/cerrar. El botón no contiene SVG en esas páginas, por lo que actualmente cambia a texto «✕ Cerrar contenido»/«☰ Contenido», no preserva iconografía como en la portada (donde la función retorna antes de modificar contenido). No se confirmó fallo funcional, pero existe inconsistencia visual/semántica entre portada y módulos.
 - También `aria-expanded` se inicializa false por HTML y el sidebar se configura `aria-hidden` según viewport; en escritorio el botón está oculto y `aria-expanded` puede permanecer false aunque sidebar no esté oculto. Revisar estados y markup compartido.
 - Acción: unificar botón con icono SVG/elemento persistente y estado accesible sincronizado; evitar reemplazar contenido del control. Sin cambios de código.
+
+
+### MAN-UX-AUD-030 — procesamiento de imágenes por script
+- Se revisó `assets/js/image-layout.js`: agrupa contenedores de imágenes consecutivos en secuencias y alterna float izquierda/derecha para contenedores aislados. La agrupación se basa en los hijos directos `.img-container` de `.panel`/`.text-block`; elementos intercalados (texto, captions u otros bloques) interrumpen agrupación y la alternancia se reinicia por parent.
+- No se determinó un fallo concreto en código mediante análisis estático. Riesgo de orden de lectura/visual y flotación por contenido no agrupado; comprobar con DOM y viewport, incluidos paneles que se abren/cerran.
+- Acción: revisar orden visual y de lectura, captions/figuras y limpieza de floats; no editar aún.
