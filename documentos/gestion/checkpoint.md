@@ -1,15 +1,3 @@
-### MAN-CP-UX-AUD-016 — auditoría CSS estática
-- **Fecha:** 2026-11-30. Revisión de reglas CSS responsive, figuras, tablas, panel y preferencias de movimiento.
-- **Hallazgos:** tablas sin overflow wrapper explícito; accordion sin regla específica de wrap para textos extensos; figuras flotantes/secuencias requieren comprobación visual; `prefers-reduced-motion` en CSS no asegura que `scrollIntoView({behavior:'smooth'})` del JS respete la preferencia; contraste no probado.
-- **Sin cambios CSS.** No se ha ejecutado browser, test Android, zoom ni auditoría WCAG.
-- **Siguiente:** comprobar comportamiento real y contrastar tablas/títulos/figuras en viewport móvil/desktop; revisar JS para reduced-motion y enlaces.
-
-
-
-
-
-
-
 ### MAN-CP-UX-AUD-017 — revisión de alt e IDs
 - **Fecha:** 2026-11-30. Revisión de las etiquetas img e IDs de M1–M10, diferenciando alt ausente y alt vacío.
 - **Confirmado:** ocho imágenes sin atributo alt (M3:2, M4:5, M7:1). Diez warning_icon con alt vacío, apropiado si son decorativos y la advertencia se expresa en texto. No se detectaron IDs duplicados.
@@ -271,3 +259,11 @@
 - La nomenclatura de modelos, pines y procedimiento no se valida como técnicamente correcta solo por consistencia interna; sigue pendiente revisión OEM/fuente documental.
 - No se pudo cotejar integralmente Partes II–VII por falta de extracción legible del DOCX. Inspección estática; no pruebas de navegador. Sin cambios HTML/CSS/JS.
 - **Resultado:** etapa de revisión terminológica y referencias cruzadas completada con hallazgos previos reconfirmados; siguiente etapa: auditoría de cobertura pedagógica, límites y secuencia de contenidos, revisando lagunas/duplicaciones entre módulos y fuentes legibles.
+
+
+### MAN-CP-UX-AUD-046 — revisión de cobertura y secuencia pedagógica (M1–M5)
+- **Fecha:** 2026-12-01. Lectura estática de los contenidos de M1–M5, sin cotejo DOCX integral.
+- Revisada la progresión: presaberes y conceptos (M1), modelos/funciones y arquitectura (M2), recepción y preparación (M3), ensamble/conexiones (M4), seguridad/herramientas (M5). La secuencia entre preparación de seguridad, recepción, cableado y herramientas requiere evaluación global con la fuente editorial recuperada; hallazgos puntuales de M3/M5 ya están registrados.
+- No se confirma un nuevo hallazgo formal independiente en esta pasada; no se duplican incidencias de secuencia/numeración previamente registradas. Cobertura/orden global permanece pendiente de cotejo de fuente legible.
+- Inspección estática, sin navegador ni pruebas funcionales; no se modifica HTML/CSS/JS.
+- **Siguiente:** continuar auditoría de cobertura/continuidad de contenidos de M6–M10, validar relación entre secciones y detectar omisiones comprobables sin duplicar hallazgos existentes.
