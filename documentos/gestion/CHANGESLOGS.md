@@ -397,3 +397,6 @@
 
 
 | 2026-12-01 | `index.html`, M1–M10, `assets/js/*.js`, `assets/css/style.css`; matriz | MAN-CP-UX-AUD-070 / MAN-UX-TEST-070 | UX013 estática: 0 IDs duplicados; 89 imágenes y 8 alt informativos ausentes; 30 botones sin type; 16 hashes sin destino; saltos de headings en seis módulos; tres JS compilan sintácticamente y CSS tiene llaves balanceadas. Sin cambios de código; navegador y validadores completos pendientes. |
+
+
+| 2026-12-01 | `assets/css/style.css`, `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-071 / MAN-UX-TEST-071 | Revisión responsive/foco: breakpoints presentes, tablas sin overflow explícito, scroll JS smooth no condicionado a reduced-motion y cierres por exterior/enlace sin restauración de foco. Sin cambios CSS/JS; pruebas de navegador pendientes. |

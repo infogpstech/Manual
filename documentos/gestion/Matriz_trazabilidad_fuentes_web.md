@@ -909,3 +909,16 @@ La presentación se consultó mediante extractos de texto indexados. No se decla
 | CSS compartido | Llaves balanceadas | Ejecutar validador CSS y pruebas responsive |
 
 La comprobación de JS usa compilación sintáctica, no ejecución. La comprobación CSS solo cuenta llaves. No se declara validación HTML5, WCAG ni prueba de navegador.
+
+
+## MAN-CP-UX-AUD-071 — responsive y menú móvil
+| Área | Estado estático | Pendiente |
+|---|---|---|
+| Breakpoints | 700, 760, 850 y 851–1100 px definidos | Pruebas reales a anchos del plan UX013 |
+| Layout móvil | Sidebar sustituido por panel fijo en <=850 px | Verificar overlay, foco, scroll y dimensiones |
+| Imágenes | max-width:100% | Revisar diagramas en pantalla estrecha |
+| Tablas | width:100%, sin overflow-x explícito localizado | Probar 320/375 px y aplicar solución contextual |
+| Reduced motion | Media query CSS presente; JS fuerza smooth explícito | Condicionar scrollIntoView a preferencia del usuario |
+| Restauración de foco | Escape/toggle sí; clic exterior/enlace no | Unificar cierre y validar teclado/lector de pantalla |
+
+No se ejecutó prueba visual ni de navegador.

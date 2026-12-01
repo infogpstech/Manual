@@ -336,3 +336,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Normalizar jerarquía de encabezados en M2/M3/M4/M5/M7/M8 sin alterar textos técnicos ni navegación.
 - Obtener/ejecutar un validador HTML5 y CSS autorizado; la revisión regex/llaves actual no sustituye esos validadores.
 - Mantener pruebas de navegador para navegación, responsive, foco, teclado, Escape, click exterior, reduced-motion y consola como pendientes; no declarar UX013 completada.
+
+
+### MAN-UX-TEST-071 — responsive, reduced-motion y foco del menú
+- **Estado:** hallazgos estáticos; implementación pendiente.
+- Ajustar navegación JS para respetar `prefers-reduced-motion` al invocar scrollIntoView.
+- Restaurar foco al toggle al cerrar el menú móvil por clic exterior y definir el comportamiento de foco tras seleccionar un enlace sin interferir con navegación/hash.
+- Revisar contención de foco y semántica del panel móvil (no asumir diálogo modal sin implementar roles/estados coherentes).
+- Probar tablas y contenido largo a 320/375 px; definir overflow horizontal solo donde sea necesario sin recortar diagramas ni texto.
+- Validar con navegador real en 320, 375, 768, 851 y 1280 px, teclado, Escape, clic exterior, lector de pantalla y preferencias de movimiento.

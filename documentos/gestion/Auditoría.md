@@ -1508,3 +1508,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 | CSS | Llaves balanceadas | No equivale a parseo/validación CSS |
 
 **Conclusión:** no se encontraron IDs duplicados ni errores sintácticos en los tres scripts. Persisten hallazgos semánticos y de navegación. La fase no se considera validación HTML5 ni aceptación UX; no se ejecutaron navegador, pruebas táctiles, responsive, lector de pantalla ni validación de consola. Sin cambios en código.
+
+
+### MAN-UX-TEST-071 — revisión estática responsive/foco
+- `style.css`: breakpoints 700, 760, 850 y 851–1100 px; layout lateral en escritorio y panel fijo en móvil <=850 px. Imágenes limitadas a ancho del contenedor. Las tablas tienen ancho 100 %, sin regla explícita localizada de overflow-x.
+- `style.css` define reduced-motion para scroll CSS/transiciones; `navigation.js` usa `scrollIntoView` con `behavior:"smooth"` explícito, por lo que la preferencia no queda respetada de forma garantizada.
+- `navigation.js`: Escape y toggle cierran restaurando foco; click exterior y selección de enlace cierran sin hacerlo. El trap de Tab se limita a los extremos de la lista y no valida foco que escape por otras rutas.
+- **Impacto:** potencial incumplimiento de preferencia de movimiento, pérdida de contexto de teclado al cerrar por exterior/enlace y posible desbordamiento de tablas en pantallas estrechas.
+- **Estado:** hallazgos estáticos confirmados; sin cambios. Pruebas reales responsive/teclado/lector de pantalla pendientes.
