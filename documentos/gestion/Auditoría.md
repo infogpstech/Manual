@@ -1275,3 +1275,7 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** dificulta consultar, referenciar y mantener el glosario y reduce la calidad editorial.
 - **Acción requerida:** corregir numeración consecutiva y erratas, revisar consistencia terminológica/formato contra fuente legible antes de implementar.
 - **Estado:** hallazgo editorial estático confirmado; pendiente. No se modificó HTML/CSS/JS.
+### MAN-CP-UX-AUD-049 — consolidación de prioridades y dependencias
+- Fecha: 2026-12-01. Prioridades, dependencias, lotes y criterios de aceptación consolidados en `documentos/gestion/Consolidacion_prioridades_UX.md`.
+- P0 seguridad/exactitud; P1 fuentes y UX funcional; P2 editorial/recursos; P3 refinamiento visual.
+- DOCX II–VII sin lectura íntegra verificable y navegador no ejecutado. Auditoría abierta; sin cambios funcionales.

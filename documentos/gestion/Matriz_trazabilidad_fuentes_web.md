@@ -706,3 +706,7 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Archivo / ubicación | Evidencia | Estado | Requisito derivado |
 |---|---|---|---|
 | `modulos/modulo1.html`, glosario | Número 15 omitido, número 17 repetido en dos entradas, ordinal/formato inconsistente y errata «aLTErnativo» en LBS | Inconsistencia editorial estática | Normalizar consecutividad y redacción cotejando la fuente antes de editar |
+
+
+## MAN-CP-UX-AUD-049 — mapa de prioridad y dependencia
+Consolidación en `Consolidacion_prioridades_UX.md`. Se mantiene abierto el cotejo DOCX II–VII, validación OEM/técnica y pruebas de navegador; no se presume aceptación.

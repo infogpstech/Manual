@@ -259,3 +259,11 @@
 - Se reconfirmó la lista de hallazgos y dependencias: no se duplican incidencias. No se declara auditoría integral cerrada debido al cotejo incompleto de DOCX II–VII, pruebas de navegador pendientes, validación visual de imágenes y revisión OEM/técnica.
 - Compare GitHub: rama de trabajo con 663 commits ahead y 1 behind respecto a main en la comparación consultada; base main SHA `ea538e965c6e4d250b698b8281b37019390afdb2`. No se sincronizó ni modificó main.
 - **Siguiente:** elaborar consolidación de prioridades, dependencias, lotes de corrección y criterios de verificación para la fase posterior; permanecer en auditoría hasta desbloquear fuentes/validaciones.
+
+
+### MAN-CP-UX-AUD-049 — consolidación de prioridades y lotes
+- Fecha: 2026-12-01. Rama `redesign/manual-ux-2026-11-30`.
+- Consolidación en `Consolidacion_prioridades_UX.md` y `Tareas_activas_6.md`.
+- P0 seguridad/exactitud; P1 fuente/UX; P2 editorial/recursos; P3 visual.
+- Auditoría abierta: DOCX II–VII, revisión OEM y navegador pendientes.
+- Sin cambios HTML/CSS/JS. Próximo: recuperar fuentes legibles y cotejar fragmentos verificables.

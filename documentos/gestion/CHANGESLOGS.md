@@ -331,3 +331,6 @@
 | 2026-12-01 | modulos/modulo6.html–modulo10.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-047 | Revisión estática de cobertura M6–M10, reconfirmación de hallazgos previos, sin cambios funcionales. |
 
 | 2026-12-01 | documentos/gestion/Tareas_activas_5.md, checkpoint.md | MAN-CP-UX-AUD-048 | Consolidación preliminar de etapas, dependencias y bloqueadores; auditoría no se declara cerrada. |
+
+
+| 2026-12-01 | Consolidacion_prioridades_UX.md; Tareas_activas_6.md; Auditoría.md; Matriz_trazabilidad_fuentes_web.md; checkpoint.md | MAN-CP-UX-AUD-049 | Consolidación de prioridades, dependencias, lotes y criterios; auditoría abierta, sin cambios funcionales. |
