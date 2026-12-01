@@ -35,3 +35,7 @@ No añadir ubicaciones de micrófono, pinouts, valores eléctricos, métodos de 
 - Comparación inversa: al retirar exclusivamente los bloques añadidos, los archivos coinciden exactamente con los blobs originales registrados en el checkpoint.
 - Revisión estática: 0 IDs duplicados; M3 15 IDs y M4 8 IDs; balance de etiquetas sin errores. No se alteraron IDs, CSS, JS, imágenes ni navegación.
 - Estado: implementación completada; build Pages y prueba real de navegador responsive/teclado pendientes. No cerrar MAN-UX-EDT-141 hasta registrar esas verificaciones.
+
+
+## Verificación GitHub Pages — MAN-CP-UX-AUD-151
+GitHub Actions run 46740883106 concluyó `success` para el commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787, que contiene los cambios M3/M4. El commit documental 226253dbfa938eb07dc04968a1b34ca26396d298 no altera HTML. Prueba real responsive/teclado en navegador pendiente.

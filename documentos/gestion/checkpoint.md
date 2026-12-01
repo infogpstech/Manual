@@ -139,3 +139,11 @@
 - Se mantienen condiciones «cuando aplique». No se añaden métodos de prueba ni requisitos externos a la fuente.
 - Comparación inversa contra respaldo cb10dc735cd2bd3e010e082a5e8247b8af39cf01: PASS. 8 IDs, 0 duplicados, 0 desbalances de etiquetas; CSS/JS/medios/navegación intactos.
 - Pages y navegador real pendientes; MAN-UX-EDT-142 permanece abierta hasta verificaciones.
+
+
+### MAN-CP-UX-AUD-151 — GitHub Pages y estado de M3/M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- GitHub Pages run 46740883106, commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787: build/deploy SUCCESS.
+- El commit 226253dbfa938eb07dc04968a1b34ca26396d298 añade únicamente documentación; no cambia los módulos.
+- MAN-UX-EDT-141 y MAN-UX-EDT-142: implementación y revisión estática completadas; Pages SUCCESS; prueba real de navegador responsive/teclado sigue pendiente.
+- Sin prueba visual afirmada. main permanece intacta.

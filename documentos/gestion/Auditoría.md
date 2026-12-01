@@ -2337,3 +2337,9 @@ Se incorpora en M4 sección 20 «Estándares de Calidad y Protocolo de Entrega»
 **Respaldo y revisión:** M4 original blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01. Al retirar únicamente el bloque nuevo, el archivo coincide exactamente con el respaldo. Se verifican 8 IDs, 0 duplicados, 0 desbalances de etiquetas, cinco encabezados de bloque y 27 elementos de lista. CSS, JS, imágenes, IDs y navegación no se modifican.
 
 **Estado:** revisión estática favorable; GitHub Pages y prueba real de navegador responsive/teclado pendientes.
+
+
+### MAN-CP-UX-AUD-151 — verificación de GitHub Pages M3/M4
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit de código:** 3a3ad3205a936cd668036052b94b1f65ab3fb787.
+
+GitHub Actions run 46740883106 «pages build and deployment»: conclusión `success` para el commit que contiene las modificaciones de M3/M4 y el checklist 8.8. El commit posterior 226253dbfa938eb07dc04968a1b34ca26396d298 solo actualiza documentación, sin modificar código web. La comparación contra el commit base 562809f8ce38682efa168a821d0979414c6b4412 confirma que el diff funcional se limita a M3 y M4, y los demás cambios corresponden a trazabilidad/planes/checkpoints. No se ejecutó prueba real en navegador, responsive ni teclado; permanece pendiente.

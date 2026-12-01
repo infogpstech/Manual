@@ -168,3 +168,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - Contiene cinco bloques y 27 puntos; no se repite en M3/M6/M8.
 - M6 mantiene el desarrollo completo de higiene/limpieza; M8 conserva diagnóstico; M3 conserva registro documental.
 - Comparación inversa y revisión estática PASS; Pages/browser pendientes.
+
+
+### MAN-CP-UX-AUD-151 — build Pages
+- GitHub Pages run 46740883106: build/deploy SUCCESS para commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787.
+- Prueba real responsive/teclado pendiente; no se afirma inspección visual.

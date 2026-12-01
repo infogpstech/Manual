@@ -27,3 +27,7 @@ El checklist de Parte VII §8.8 quedó incorporado una sola vez en M4 sección 2
 **Respaldo:** blob original M4 cb10dc735cd2bd3e010e082a5e8247b8af39cf01. **Comparación inversa:** PASS al retirar el bloque agregado. **Revisión estática:** 8 IDs, 0 duplicados, 0 desbalances de etiquetas; 5 headings y 27 items. Sin cambios CSS/JS/medios/navegación.
 
 **Estado:** implementación y revisión estática completadas; GitHub Pages y prueba real responsive/teclado pendientes.
+
+
+## Verificación GitHub Pages — MAN-CP-UX-AUD-151
+GitHub Actions run 46740883106 concluyó `success` para el commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787, que contiene el checklist 8.8 y las ampliaciones M3/M4. Prueba real responsive/teclado en navegador pendiente.
