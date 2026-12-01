@@ -176,3 +176,20 @@
 
 ## Nota de interpretación
 La extracción de DOCX presenta errores de numeración y referencias (por ejemplo, apartados 2.3 repetidos y secciones posteriores con numeración reiniciada). La matriz conserva IDs descriptivos y no corrige la numeración fuente por suposición. Cada discrepancia debe resolverse con el DOCX original y el PDF, incluyendo imágenes/tablas.
+
+
+## Ampliación de trazabilidad — módulos 8–10 (2026-11-30)
+
+| Requisito / tema a cotejar | Evidencia actual en web | Estado | Acción de trazabilidad |
+|---|---|---|---|
+| Diagnóstico de pérdida de posicionamiento GNSS | M8: «Sin GPS» y orientación de antena hacia el cielo | Parcial | Localizar en fuente todas las causas (equipo, alimentación, antena, ubicación, cobertura y comunicación) y asociar cada prueba a un resultado esperado |
+| Diagnóstico de falta de reporte | M8: LED celular y saldo SIM | Parcial | Cotejar pruebas de SIM, cobertura, APN, registro en red, servidor y plataforma; registrar secuencia y criterios de escalamiento de la fuente |
+| Diagnóstico de saltos/retrasos de ubicación | No hay apartado explícito en M8 | Pendiente de cotejo | Contrastar con X.1.2 y registrar cada causa y prueba de fuente, sin asumir equivalencias |
+| Fallas posteriores a corte/instalación y relé | M7 contiene procedimientos y riesgos ya registrados | Validación técnica | Relacionar X.2/X.2.1/X.2.4 con diagrama y procedimiento OEM; no reutilizar pruebas destructivas como diagnóstico general |
+| Sistemas híbridos, Start-Stop y alto voltaje | M9: advertencia de cables naranjas; sin procedimiento completo | Parcial / validación OEM | Cotejar los casos de fuente y añadir solo límites de intervención y derivación autorizada; no incluir instrucciones HV improvisadas |
+| Parabrisas térmico y recepción GNSS | M9: una frase de experiencia de campo | Parcial | Localizar evidencia/fotos fuente y completar solo lo documentado sobre ubicación de antena y comprobación de señal |
+| Particularidades VAG, Toyota/Lexus y BMW/Mini | M10: tres notas genéricas sin referencia de modelo/año | Validación OEM | Asociar cada afirmación a vehículo, año, sistema y documento de fabricante; retirar generalizaciones no sustentadas |
+| Retorno al índice desde M8/M9 | Enlaces a #intro_manual_borrador_i; el destino no existe en esos HTML y navigation.js no intercepta estos enlaces fuera del TOC | Pendiente de prueba funcional | Definir destino correcto según diseño global y comprobar carga, hash, scroll y teclado en navegador |
+| Retorno al índice desde M10 | No se observa enlace equivalente | Pendiente UX | Homologar el patrón de navegación después de definir el destino global correcto |
+
+**Límite de evidencia:** esta ampliación deriva de la inspección del HTML y de los temas ya indexados en la matriz. No asigna páginas, figuras ni números de párrafo DOCX porque esos rangos exactos todavía deben cotejarse visualmente/textualmente en los documentos fuente. Las afirmaciones de fabricante y de alto voltaje permanecen bloqueadas para edición hasta contar con referencias OEM/autorizadas.
