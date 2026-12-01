@@ -627,6 +627,3 @@
 
 
 | 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX036.md, checkpoint.md | MAN-CP-UX-AUD-148 / MAN-UX-EDT-141 | Se añaden criterios de tendido/protección y fijación GPS en M4 y campos de registro de instalación en M3 desde Parte VII. Comparación inversa y revisión estática PASS; Pages/browser pendientes. |
-
-
-| 2026-12-01 | modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX037.md, checkpoint.md | MAN-CP-UX-AUD-149 / MAN-UX-EDT-142 | Checkpoint de inicio para incorporar el checklist 8.8 una sola vez en M4 sección 20. Se registra respaldo exacto; sin cambios HTML. |
