@@ -27,3 +27,7 @@ Comparación exacta contra respaldo; estructura de tabla; IDs únicos; parser HT
 M8 incorpora un flujo inicial de seis pasos y una tabla de ocho síntomas con primeras verificaciones seguras. Se mantiene el diagnóstico en fase de triage; no se incluyen pasos eléctricos de fusibles, relés, cortes, restauración de circuitos, corriente en serie, alimentación temporal por ignición ni pruebas de batería.
 
 Revisión estática: 5 IDs, 0 duplicados, 0 desbalances de etiquetas; tabla con 9 filas HTML. CSS/JS/medios/navegación intactos. GitHub Pages y prueba real de navegador responsive/teclado pendientes.
+
+
+## Verificación GitHub Pages — MAN-CP-UX-AUD-154
+GitHub Actions run 46742053769 concluyó `success` para el commit 16fc2c17847c038eb76d9da43443361f0fa00438. La prueba real responsive/teclado en navegador sigue pendiente.

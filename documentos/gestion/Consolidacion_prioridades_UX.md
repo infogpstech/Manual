@@ -179,3 +179,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - M8 incorpora flujo de triage y tabla de ocho síntomas con acciones iniciales seguras.
 - No se incluyen procedimientos eléctricos detallados ni valores de medición; esos temas quedan sujetos a validación técnica.
 - Revisión estática PASS; GitHub Pages y navegador real pendientes.
+
+
+### MAN-CP-UX-AUD-154 — M8 Pages
+- GitHub Pages run 46742053769: build/deploy SUCCESS para el commit de M8.
+- Prueba real de navegador responsive/teclado pendiente.

@@ -18,8 +18,11 @@
 
 
 ## Resultado MAN-UX-EDT-143 — triage no invasivo M8
+- **GitHub Pages:** build/deploy SUCCESS, run 46742053769 para el commit 16fc2c17847c038eb76d9da43443361f0fa00438. La prueba real responsive/teclado en navegador sigue pendiente.
 - **Estado:** implementación completada y revisión estática PASS; GitHub Pages en ejecución; prueba real de navegador responsive/teclado pendiente.
 - **M8:** se añadió el flujo inicial de seis pasos y se amplió la tabla de fallas de dos a ocho síntomas, con primera verificación segura y derivación a monitoreo/procedimiento autorizado.
 - **Límites:** no se incluyeron pasos de fusibles, relés, corte, restauración de circuitos, medición de corriente, alimentación temporal por ignición ni procedimientos de batería.
 - **Revisión estática:** 5 IDs, 0 duplicados, 0 desbalances de etiquetas; tabla con 9 filas HTML (1 encabezado + 8 síntomas). No se modificaron CSS, JS, imágenes, IDs ni navegación.
 - **Commit:** 16fc2c17847c038eb76d9da43443361f0fa00438.
+
+- **GitHub Pages:** build/deploy SUCCESS, run 46742053769 para el commit 16fc2c17847c038eb76d9da43443361f0fa00438. La prueba real responsive/teclado en navegador sigue pendiente.

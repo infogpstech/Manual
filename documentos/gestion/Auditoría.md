@@ -2363,3 +2363,7 @@ Se incorpora en M8 un flujo inicial de seis pasos (confirmación/registro del s�
 No se publican procedimientos de fusibles, relés, cortes, restauración de circuitos, medición de corriente en serie, alimentación temporal por ignición ni pruebas de batería. Se conserva el límite de no atribuir automáticamente la falla al GPS.
 
 **Respaldo:** M8 original blob edd42d335e336298392c93bc72ee5c87fc104ff9. Revisión estática: 5 IDs, 0 duplicados, 0 desbalances de etiquetas, tabla con 9 filas (encabezado + 8 síntomas). CSS/JS/medios/navegación intactos. GitHub Pages y navegador real pendientes.
+
+
+### MAN-CP-UX-AUD-154 — GitHub Pages M8
+GitHub Actions run 46742053769 «pages build and deployment» concluyó `success` para el commit 16fc2c17847c038eb76d9da43443361f0fa00438, que contiene la ampliación de M8. La revisión real de navegador responsive/teclado no se ejecutó y permanece pendiente.

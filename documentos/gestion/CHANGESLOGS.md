@@ -642,3 +642,6 @@
 
 
 | 2026-12-01 | modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-153 / MAN-UX-EDT-143 | Se añade flujo de triage no invasivo y tabla de ocho síntomas con primeras verificaciones seguras; no se publican procedimientos eléctricos detallados. Revisión estática PASS; Pages/browser pendientes. |
+
+
+| 2026-12-01 | GitHub Pages run 46742053769; modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-154 / MAN-UX-EDT-143 | Build/deploy Pages SUCCESS para M8; prueba real responsive/teclado pendiente. |
