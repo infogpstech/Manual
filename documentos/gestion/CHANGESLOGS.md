@@ -688,3 +688,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-CUT-METHODS-005 | Se detecta que M7/M9 no contienen los métodos fuente de apagado 6.5.1–6.5.5 de Parte V; se registra recuperación pendiente con revisión técnica de seguridad obligatoria. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PARTV-IMG-006 | Se inicia matriz visual de 31 medios de Parte V; se registran diagramas de relé, fusileras, cableado, motocicletas y QR como casos que requieren cotejo individual, sin asignaciones especulativas. |
