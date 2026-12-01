@@ -1,0 +1,25 @@
+# Tareas activas — continuación
+
+Este archivo continúa `Tareas_activas.md`, cuyo tamaño supera el límite de 10,000 caracteres establecido en las normas. No sustituye ni elimina los registros anteriores.
+
+## MAN-SRC-011 — auditoría verificable de fuentes maestras y trazabilidad completa
+- **Fase:** auditoría documental detallada (sin edición de contenido del manual).
+- **Estado:** en curso. Se recuperó y verificó el artefacto de extracción de las siete partes DOCX y PDF de 115 páginas; se abrió la auditoría de Parte VII con hallazgos por rangos de líneas.
+- **Evidencia:** GitHub Actions run `46527226555`; artifact `15430556642`; SHA-256 `e859bcc48fc45cfbbc5549e73f953e3a7cef1b499806532390c9468009436325`. Blobs de fuente confirmados en la rama: PDF `2fb4f9e24421a53108803d5e1a4c140c560a8def`; DOCX Parte VII `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`.
+- **Requisitos iniciales:** cumplir NORMAS_DESARROLLO.md; no modificar HTML durante auditoría; registrar archivo, líneas, hallazgo, dependencia e impacto; convertir hallazgos en tareas; respaldar antes de editar; comparar; Code Review; pruebas; changelog y checkpoint.
+- **Requisitos derivados:** cotejar cada capítulo/subcapítulo, párrafo, tabla, formulario, imagen y pie de figura de Partes I–VII contra el destino web; registrar página PDF y línea DOCX cuando estén disponibles; verificar versión/procedencia de PDF y DOCX; inspeccionar los 23 medios de Parte VII; identificar discrepancias entre fuentes; mantener separadas evidencia, hipótesis y aprobación técnica.
+- **Parte VII confirmada:** periféricos (líneas 1–56), normas de instalación (57–141), pruebas posteriores (142–366), desinstalación (367–464), reactivación (465–481), diagnóstico (482–661), batería/consumo/alternador (662–901), tablas (903–924) y 23 imágenes (926).
+- **Hallazgos críticos:** (1) criterios de ocultamiento/confidencialidad del micrófono sin requisitos explícitos de consentimiento/aviso a ocupantes ni marco de tratamiento de audio; (2) discrepancia de alcance entre DOCX Parte VII y PDF de 115 páginas en el diagnóstico ampliado de batería; (3) contradicción interna del criterio ±0,60 mA; (4) prueba comparativa duplicada; (5) desconexión de batería 24–48 h no universal; (6) módulos web 8–10 incompletos respecto a la fuente; (7) anchors de retorno rotos en M8/M9.
+- **Tareas derivadas:**
+  1. MAN-SRC-011-A: validar la versión maestra aprobada (PDF vs DOCX), reconciliar títulos, páginas, secciones y diferencias.
+  2. MAN-SRC-011-B: inspeccionar y mapear uno por uno los 23 medios de Parte VII, incluidos tablas/diagramas y relación con párrafos.
+  3. MAN-SRC-011-C: completar matriz de Partes I–VII por requisito, no solo por tema; incluir evidencia de texto, tabla, imagen y destino web.
+  4. MAN-SRC-011-D: auditar privacidad/consentimiento/avisos/retención y accesos del micrófono; no proponer instrucciones para vigilancia encubierta.
+  5. MAN-SRC-011-E: validación técnica de descarga de batería, consumo, batería interna, pruebas de corriente, prueba temporal, batería y alternador por modelo/OEM.
+  6. MAN-SRC-011-F: corregir navegación M8/M9/M10 solo después de cerrar auditoría y crear respaldo; probar enlaces con navegador.
+  7. MAN-SRC-011-G: diseñar recuperación de contenido faltante en M8–M10, sin publicar valores o procedimientos no aprobados.
+- **Pendientes:** inspección visual de los 23 medios; cotejo detallado de Partes I–VI; confirmación de cuál fuente es normativa; prueba real responsive y navegación; validación técnica autorizada de circuitos y procedimientos.
+- **Criterio de cierre:** cobertura completa y trazable de cada elemento fuente, diferencias resueltas o explícitamente bloqueadas, hallazgos priorizados, revisión técnica cuando aplique, y evidencias de pruebas. No marcar completa por haber leído solo el texto extraído.
+
+## Regla de continuidad
+Al cerrar cada bloque, registrar resultados y continuar automáticamente con el siguiente bloque de auditoría que tenga evidencia disponible. No cambiar contenido técnico mientras la fase de auditoría permanezca abierta.
