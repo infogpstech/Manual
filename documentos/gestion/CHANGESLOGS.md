@@ -329,3 +329,5 @@
 | 2026-12-01 | modulos/modulo1.html–modulo5.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-046 | Revisión estática de cobertura y secuencia pedagógica M1–M5; sin hallazgo formal nuevo ni cambios funcionales. |
 
 | 2026-12-01 | modulos/modulo6.html–modulo10.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-047 | Revisión estática de cobertura M6–M10, reconfirmación de hallazgos previos, sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Tareas_activas_5.md, checkpoint.md | MAN-CP-UX-AUD-048 | Consolidación preliminar de etapas, dependencias y bloqueadores; auditoría no se declara cerrada. |
