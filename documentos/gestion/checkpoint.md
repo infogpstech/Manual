@@ -538,3 +538,13 @@
 - **Pendiente inmediato:** inspección visual de los 23 medios de Parte VII y cotejo requisito por requisito de Parte VII contra los HTML; después continuar Partes I–VI, sin omitir párrafos, tablas, formularios ni figuras.
 - **Bloqueos:** definir fuente editorial aprobada (PDF vs DOCX); aprobación de privacidad/consentimiento para micrófono; validación OEM de datos de batería/alternador y pruebas de corriente; navegador real no ejecutado.
 - **Próximo:** seguir con inventario y revisión visual de imágenes de Parte VII y registrar resultados; no cerrar la auditoría ni implementar contenido hasta completar fase de análisis.
+
+
+
+### MAN-CP-SRC11-002 — inspección visual inicial de los 23 medios de Parte VII
+- **Fecha:** 2026-11-30.
+- **Estado:** hoja de contacto completa y revisión visual individual de los 23 medios; mapeo exacto a párrafos y validación técnica pendientes.
+- **Hallazgos:** micrófono en zonas de techo/visera con riesgo de interferencia con airbags; requisito de consentimiento y aviso de audio no explicitado. Puntas metálicas en conectores con riesgo de deformación/corto. Secuencia de prueba de fusibles incompleta en condiciones. Tabla de amperajes y elementos protegidos demasiado general. Algunos medios (15, 17, 19) carecen de contexto suficiente para ser ejemplo normativo.
+- **Documentación:** Auditoría.md y Matriz_trazabilidad_fuentes_web.md actualizados; Tareas_activas_2.md ampliado; changelog actualizado.
+- **Sin cambios de producto:** no se modificó HTML, CSS, JS ni fuente original; no se añadieron alt ni se sustituyeron imágenes.
+- **Siguiente:** mapear orden de inserción y relación imagen-párrafo; continuar cotejo exhaustivo de los párrafos 1–141 de Parte VII y después el resto del documento.
