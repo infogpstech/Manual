@@ -120,3 +120,9 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente: `Modulo 1.pdf`, página impresa 28, advertencia de «Verificación de Funciones Eléctricas».
 - M3 indica revisar los componentes y registrarlos en la orden, pero omite reportar su estado al cliente, superior o encargado.
 - Recuperar esta instrucción en la advertencia asociada a la ilustración. Confirmado que la ilustración funcional sí está presente en M3. Sin cambios funcionales durante la auditoría.
+
+
+## MAN-UX-AUD-037 — corregir numeración de inspección interior
+- Fuente: `Modulo 1.pdf`, página impresa 30, secciones 9.1 y 9.2.
+- M3 pasa de «I. Condiciones Generales del Interior» a «III. Revisión de Herramientas», sin subsección II. Normalizar numeración (previsiblemente II) después de verificar el resto del módulo.
+- Sin cambios funcionales durante la auditoría.
