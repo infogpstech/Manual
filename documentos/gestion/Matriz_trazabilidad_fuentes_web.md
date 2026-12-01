@@ -664,3 +664,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Fuente | Evidencia | Estado en M3 | Requisito derivado |
 |---|---|---|---|
 | `Modulo 1.pdf`, página impresa 31, sección 10.2 e infografía | Parabrisas delantero/trasero, VIN, faros, defensas, guardafangos, copas, retrovisores, insignias, paneles/esquinas con daños, llantas y luces de freno/reversa | El texto actual menciona carrocería, faros, retrovisores, insignias y llantas/repuesto; faltan controles explícitos de varios elementos visuales | Completar lista exterior y registro de anomalías en la orden |
+
+
+### MAN-UX-AUD-034 — protocolo de higiene y limpieza
+| Fuente | Evidencia | Estado en M1–M10 | Requisito derivado |
+|---|---|---|---|
+| `Modulo 1.pdf`, página impresa 37, apartado 4.4 | Higiene durante el trabajo y limpieza final antes de entregar el vehículo, con protección de superficies, orden de herramientas y retiro de residuos | No se encontró el apartado ni equivalentes en los diez módulos | Recuperar el protocolo completo y ubicarlo al cierre de la secuencia de instalación/entrega |
