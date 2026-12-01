@@ -502,3 +502,14 @@
 - M8/M9 usan #intro_manual_borrador_i sin destino local; falta verificar el destino correcto del índice global y realizar prueba de navegador. M10 carece de retorno equivalente.
 - Los DOCX de Partes I–VII y el PDF se localizaron en documentos/fuentes. Aún faltan referencias exactas de página, párrafo, tabla y figura para cerrar cada fila; no se inventaron referencias.
 - **Próximo:** continuar cotejo granular de la matriz con fuente primaria, empezando por Parte VII/X y los casos de diagnóstico; después revisar anexos y elementos visuales. Mantener bloqueadas las instrucciones de alto voltaje, relés y particularidades OEM hasta validación autorizada.
+
+
+### MAN-CP-SRC9-001 — diagnóstico de descarga de batería
+- **Fecha:** 2026-11-30.
+- **Rama:** redesign/manual-ux-2026-11-30.
+- **HTML inspeccionado:** `modulos/modulo8.html`; el panel 19 contiene solo dos fallas genéricas y no cubre descarga de batería.
+- **Material adicional:** `Texto pegado.txt` de la Biblioteca, 380 líneas; incluye un borrador detallado de descarga de batería, consumo GPS, batería interna, consumo parasitario, batería automotriz y alternador. La procedencia frente a los DOCX/PDF versionados no está confirmada.
+- **Riesgos detectados:** criterio «±0,60 mA» sin fundamento reproducible; umbral de 20 % no confirmado por modelo/firmware; medición en serie puede alterar el estado del vehículo; alimentación temporal bajo ignición afecta funciones; rangos eléctricos orientativos no universales.
+- **Cambios de código:** ninguno. Solo se actualizaron auditoría, tareas y matriz.
+- **Pruebas:** lectura estática; no se realizaron mediciones reales, pruebas de navegador ni validación OEM.
+- **Siguiente:** cotejar este material con el DOCX Parte VII y el PDF originales, confirmar versión/páginas/figuras, luego diseñar el módulo 8 sin adoptar umbrales no validados.
