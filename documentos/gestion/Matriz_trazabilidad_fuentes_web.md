@@ -670,3 +670,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Fuente | Evidencia | Estado en M1–M10 | Requisito derivado |
 |---|---|---|---|
 | `Modulo 1.pdf`, página impresa 37, apartado 4.4 | Higiene durante el trabajo y limpieza final antes de entregar el vehículo, con protección de superficies, orden de herramientas y retiro de residuos | No se encontró el apartado ni equivalentes en los diez módulos | Recuperar el protocolo completo y ubicarlo al cierre de la secuencia de instalación/entrega |
+
+
+### MAN-UX-AUD-035 — portada / centrado del título
+| Elemento | Estado estático | Riesgo | Verificación pendiente |
+|---|---|---|---|
+| `index.html` H1 y `assets/css/style.css` `.cover-copy h1` | Dos líneas explícitas; regla final centra y elimina max-width; varias reglas anteriores repiten propiedades y media queries | Regresiones por cascada y mantenimiento difícil | Consolidar reglas tras auditoría y validar visualmente escritorio/tablet/móvil |
