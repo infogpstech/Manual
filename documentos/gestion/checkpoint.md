@@ -299,3 +299,9 @@
 - **Hallazgo:** `navigation.js` y `main.js` solicitan `scrollIntoView` con behavior smooth y no consultan explícitamente preferencia reduced-motion. CSS no sustituye la opción JS explícita.
 - **Acción:** respetar `prefers-reduced-motion` en helper de scroll y verificar navegación/accordion en ambos modos.
 - **Sin cambios JS;** inspección estática.
+
+
+### MAN-CP-UX-AUD-019 — asociación de acordeones
+- **Fecha:** 2026-11-30. Comprobación textual aproximada de asociación accordion/panel en M1–M10.
+- **Resultado:** 29 controles, ninguno con pareja cuestionable detectada por regex (M1:3, M2:4, M3:1, M4:4, M5:4, M6:3, M7:5, M8:1, M9:2, M10:3).
+- **Limitación:** no confirma DOM válido, apertura/cierre, foco ni browser test. Sin cambios.
