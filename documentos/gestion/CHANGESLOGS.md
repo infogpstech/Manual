@@ -267,3 +267,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-020 | Jerarquía semántica h1–h6 inconsistente y headings de sección con texto largo; sin cambios HTML. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-021 | TOC generado solo por accordion; M3 concentra etapas largas en una sola entrada, navegación granular limitada. Sin cambios. |
