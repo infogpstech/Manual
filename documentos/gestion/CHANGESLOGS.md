@@ -312,3 +312,5 @@
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-038 | M5: se detectó que el acordeón 8.1 aparece después del 9; hallazgo estructural confirmado por inspección estática. Sin cambios funcionales. |
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Tareas_activas_4.md, checkpoint.md | Revisión cruzada M4–M10 | Reconfirmación estática de hallazgos previos; no se duplica ningún ID ni se modifica código funcional. |
+
+| 2026-12-01 | index.html, modulos/modulo9.html, modulos/modulo10.html, assets/js/navigation.js, assets/js/image-layout.js, documentos/gestion/checkpoint.md | Revisión de navegación e imágenes (MAN-CP-UX-AUD-040) | Relectura estática; riesgos conocidos reconfirmados, sin nuevo hallazgo ni cambios funcionales. Validación real de navegación y presentación pendiente. |
