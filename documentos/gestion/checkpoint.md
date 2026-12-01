@@ -261,3 +261,10 @@
 - **Hallazgos:** imágenes 21/22 sin alt; lista exterior (carrocería, faros, retrovisores, insignias, llantas y repuesto) concatenada; informe/contacto/firma en párrafo; el flujo inicial adelanta instalación y comandos antes de finalizar la recepción; falta un registro claro de autorización/traspaso.
 - **Sin cambios:** no se editó M3; imágenes requieren inspección visual y el orden requiere cotejo con fuente continua.
 - **Continuación:** completar matriz de cobertura de Partes II–VI y visuales, resolver trazabilidad, revisar consistencia entre módulos, recursos, referencias y pruebas; mantener validaciones técnicas/OEM bloqueadas.
+
+
+### MAN-CP-UX-AUD-014 — inventario estructural M1–M10
+- **Fecha:** 2026-11-30; análisis estático de los diez módulos de la rama de trabajo.
+- **Resultados:** M3 22 imágenes/2 sin alt; M4 16/5 sin alt; M7 7/1 sin alt. M6, M8, M9 y M10 tienen estructura relativamente escasa (M6 3 acordeones/2 headings; M8 1 acordeón; M9 2 acordeones; M10 3 acordeones), requiriendo cotejo de cobertura, no necesariamente expansión por conteo.
+- **Nota de método:** el conteo de imágenes en M1 es incompleto o no corresponde al patrón de extracción; verificar antes de usar como resultado definitivo. Conteos no equivalen a prueba visual.
+- **Sin cambios de código/contenido.** Continúa auditoría de fuente y consistencia global; browser/mobile real y verificación de enlaces siguen pendientes.
