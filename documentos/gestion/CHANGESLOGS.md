@@ -167,3 +167,5 @@
 
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-008 | Ampliada auditoría de módulos 8–10: brecha de diagnóstico, advertencia HV sin procedimiento, afirmaciones OEM genéricas y enlaces de retorno por verificar. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-008 | Registrado cotejo pendiente de diagnóstico, seguridad HV, particularidades por modelo/año y navegación de retorno. |
+
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-008 | Añadida trazabilidad específica para diagnóstico GNSS/celular, alto voltaje, parabrisas térmico, notas OEM y enlaces de retorno de módulos 8–10; páginas/figuras exactas quedan pendientes de cotejo. |
