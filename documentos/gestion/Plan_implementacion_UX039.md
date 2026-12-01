@@ -22,3 +22,7 @@ No publicar métodos de corte, conexiones Push Start, relés, pines, colores, vo
 
 ## Verificación
 Comparación inversa contra respaldo, IDs únicos, balance de etiquetas, revisión de jerarquía, Code Review de límites técnicos, GitHub Pages y navegador real cuando sea posible.
+
+
+## Verificación GitHub Pages — MAN-CP-UX-AUD-157
+GitHub Actions run 46742798746 concluyó `success` para el commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe. La prueba real responsive/teclado en navegador sigue pendiente.

@@ -21,3 +21,7 @@ No incorporar valores, tiempos de reposo, características DC/DC, instrucciones 
 
 ## Verificación
 Comparación inversa, 0 IDs duplicados, balance de etiquetas, headings y contenido anterior fuera de los tres párrafos preservado; Code Review, Pages y navegador real cuando sea posible.
+
+
+## Resultado de implementación — MAN-CP-UX-AUD-158
+M10 reemplaza las afirmaciones de gestión de energía/sleep VAG, DC/DC y arranque auxiliar Toyota/Lexus y tiempo de 15–20 minutos BMW/Mini por advertencias generales de consulta OEM por modelo/año/versión, sin generalizar comportamientos ni introducir procedimientos. Comparación inversa contra el respaldo: PASS; 7 IDs, 0 duplicados, 0 desbalances de etiquetas. GitHub Pages y navegador real pendientes.

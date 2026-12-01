@@ -2385,3 +2385,14 @@ Auditoría de M10 y cotejo con fuentes Partes V–VII. M10 afirma: (10.1) que mu
 Parte V solo menciona una configuración de bomba de combustible temporizada en algunos vehículos europeos (Audi/VW/Mercedes/BMW), sin respaldar las afirmaciones de sleep o el intervalo 15–20 minutos. Parte VI §6.5.6 advierte que determinados vehículos de alta gama requieren método de bloqueo comprobado, pero no respalda el dato DC/DC ni instrucciones de arranque auxiliar. Parte VII §11 exige evaluación de factibilidad y consulta de método autorizado cuando falte información.
 
 **Decisión:** reemplazar afirmaciones concretas no verificadas por advertencias generales de consulta OEM por modelo/año/versión y no generalización. No introducir instrucciones eléctricas nuevas. Respaldo M10: blob 1b85816a3525fa4df7f8284d0270ea34745cf688. Sin cambios HTML en este checkpoint.
+
+
+### MAN-CP-UX-AUD-157 — implementación y Pages de factibilidad M9
+**Fecha:** 2026-12-01. **Commit de código:** 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+
+M9 incorpora evaluación de factibilidad antes de intervenir, criterios de suspensión y categorías de revisión adicional. No se añadieron métodos de bloqueo, pinouts, valores, conexiones Push Start ni procedimientos HV. Comparación inversa contra blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a PASS; 6 IDs, 0 duplicados y 0 desbalances de etiquetas. GitHub Pages run 46742798746: SUCCESS. Navegador real pendiente.
+
+### MAN-CP-UX-AUD-158 — normalización editorial de M10
+**Fecha:** 2026-12-01. **Commit de código:** 5828ffa0c760f8d182377117331f84cae02bf0d3.
+
+Se reemplazan las afirmaciones no respaldadas de VAG (gestión de energía/sensor de corriente/sleep), Toyota/Lexus (DC/DC y arranque auxiliar) y BMW/Mini (15–20 minutos de accesorios) por cautelas generales de consulta OEM por modelo/año/versión y no generalización. Comparación inversa contra blob 1b85816a3525fa4df7f8284d0270ea34745cf688 PASS; 7 IDs, 0 duplicados y 0 desbalances de etiquetas. No se añaden procedimientos técnicos. Pages y navegador real pendientes.

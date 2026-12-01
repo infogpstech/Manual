@@ -189,3 +189,16 @@
 - Parte V solo contiene referencia a bomba temporizada en algunos vehículos europeos; Parte VI §6.5.6 exige método comprobado para vehículos de alta gama; Parte VII §11 exige detener y consultar si falta información.
 - Respaldo exacto M10: blob 1b85816a3525fa4df7f8284d0270ea34745cf688.
 - Sin cambios HTML. Siguiente: sustituir afirmaciones no verificadas por criterios generales de validación OEM, sin agregar procedimientos.
+
+
+### MAN-CP-UX-AUD-157 — M9 factibilidad y Pages
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+- M9 incorpora evaluación de factibilidad y límites de suspensión/escalamiento; sin métodos de bloqueo ni procedimientos HV.
+- Comparación inversa PASS; 6 IDs, 0 duplicados, 0 desbalances de etiquetas.
+- GitHub Pages run 46742798746: SUCCESS. Navegador real pendiente.
+
+### MAN-CP-UX-AUD-158 — normalización M10
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 5828ffa0c760f8d182377117331f84cae02bf0d3.
+- Se sustituyen tres afirmaciones de fabricante sin respaldo OEM por criterios generales de consulta documental específica y no generalización.
+- Comparación inversa PASS; 7 IDs, 0 duplicados, 0 desbalances de etiquetas. Sin nuevos procedimientos técnicos.
+- GitHub Pages y navegador real pendientes.

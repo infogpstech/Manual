@@ -8,7 +8,7 @@
 
 ## MAN-UX-EDT-143 — ampliar triage no invasivo de M8
 - **Fase:** UX038 — diagnóstico por síntoma y límites de intervención.
-- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Estado:** implementación completada y revisión estática PASS; GitHub Pages SUCCESS; navegador real pendiente.
 - **Alcance:** ampliar M8 con el flujo general de diagnóstico y una tabla de síntomas/primera acción segura, basada en la Parte VII. Mantener las intervenciones eléctricas detalladas fuera de alcance.
 - **Hallazgos:** M8 contiene solo dos filas («Sin GPS» y «No reporta»). La fuente incluye flujo de identificación, inspección, pruebas manuales, consulta con monitoreo y determinación de causa, además de síntomas de arranque, periféricos, ignición, botón de pánico, relay y batería.
 - **Riesgos:** la fuente incluye procedimientos eléctricos que requieren revisión técnica: circuitos de corte/relé/fusibles, restauración de circuitos, corriente parasitaria con multímetro en serie, prueba temporal de alimentación por ignición y pruebas de batería. También presenta numeración duplicada «2.4» y un criterio de ±0,60 mA que no debe convertirse en límite universal.
@@ -40,9 +40,22 @@
 
 ## MAN-UX-EDT-145 — normalizar afirmaciones de fabricantes sin respaldo OEM
 - **Fase:** UX040 — validación documental de particularidades por fabricante.
-- **Estado:** auditoría y respaldo completados; corrección editorial pendiente.
+- **Estado:** corrección editorial implementada y revisión estática PASS; GitHub Pages en ejecución; navegador real pendiente.
 - **Alcance:** revisar M10 secciones VAG, Toyota/Lexus y BMW/Mini; retirar afirmaciones específicas no respaldadas por las fuentes del proyecto y sustituirlas por criterios generales de consulta OEM por modelo/año/versión.
 - **Hallazgos:** VAG: no se localizó fuente OEM para gestión de energía/sensor de corriente/sleep; Parte V solo menciona bomba temporizada en algunos vehículos europeos, no esa afirmación. Toyota/Lexus: no se localizó fuente para DC/DC ni instrucción de arranque auxiliar. BMW/Mini: no se localizó fuente para el intervalo 15–20 minutos de accesorios. Parte VI §6.5.6 solo respalda que ciertos vehículos de alta gama requieren método de bloqueo comprobado, no esos detalles.
 - **Restricciones:** no añadir valores, tiempos, procedimientos de batería, arranque auxiliar ni comportamientos eléctricos específicos sin manual/boletín OEM por modelo/año/versión/mercado.
 - **Respaldo:** modulo10.html blob SHA 1b85816a3525fa4df7f8284d0270ea34745cf688 (commit base 61ba35d91de85e16a7cd24e0879c18119f8aeafe).
 - **Plan:** documentos/gestion/Plan_implementacion_UX040.md.
+
+
+## Resultado MAN-UX-EDT-144 — factibilidad M9
+- **Implementación:** M9 incorpora evaluación previa de factibilidad, cinco pasos de revisión y criterios para híbridos/eléctricos, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama.
+- **Seguridad:** se establece detener y escalar cuando no hay documentación o método validado; no se publican cortes, relés, pinouts, voltajes ni procedimientos HV.
+- **Comparación inversa:** M9 coincide exactamente con el respaldo al retirar el bloque añadido. Respaldo blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a.
+- **Revisión estática:** 6 IDs, 0 duplicados, 0 desbalances de etiquetas. Pages SUCCESS, run 46742798746, commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe. Navegador real pendiente.
+
+## Resultado MAN-UX-EDT-145 — normalización de M10
+- **Implementación:** se reemplazan tres afirmaciones no respaldadas por advertencias generales de consulta OEM y no generalización por marca.
+- **Se retiraron:** afirmación de sensor de corriente/sleep VAG, DC/DC y arranque auxiliar Toyota/Lexus, y tiempo fijo 15–20 minutos BMW/Mini.
+- **Comparación inversa:** al restaurar los tres párrafos anteriores, M10 coincide exactamente con el respaldo blob 1b85816a3525fa4df7f8284d0270ea34745cf688.
+- **Revisión estática:** 7 IDs, 0 duplicados, 0 desbalances de etiquetas. GitHub Pages y navegador real pendientes.
