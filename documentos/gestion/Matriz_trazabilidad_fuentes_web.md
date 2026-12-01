@@ -676,3 +676,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Elemento | Estado estático | Riesgo | Verificación pendiente |
 |---|---|---|---|
 | `index.html` H1 y `assets/css/style.css` `.cover-copy h1` | Dos líneas explícitas; regla final centra y elimina max-width; varias reglas anteriores repiten propiedades y media queries | Regresiones por cascada y mantenimiento difícil | Consolidar reglas tras auditoría y validar visualmente escritorio/tablet/móvil |
+
+
+### MAN-UX-AUD-036 — M3 / comunicación de hallazgos eléctricos
+| Fuente | Evidencia | Estado en M3 | Requisito derivado |
+|---|---|---|---|
+| `Modulo 1.pdf`, página impresa 28, advertencia de sección 7 | Revisar componentes eléctricos, reportar a cliente/superior/encargado y registrar en orden | Se conservan revisión y registro; falta la comunicación al responsable | Restituir la instrucción de informar los hallazgos antes de la instalación |
