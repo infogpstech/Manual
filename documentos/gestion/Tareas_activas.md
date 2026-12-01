@@ -831,3 +831,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Aceptación:** cobertura fuente trazable; estructura y navegación coherentes; procedimiento revisado por seguridad; figuras asignadas según inspección visual; respaldo exacto, comparación inversa, revisión estática y checkpoint.
 - **Respaldos:** M7 y M9 en documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/ (blobs originales 8528e30a87b3c39cb6c3cc044be77feefb50db56 y bef3fddd9d9c16334f266d02fc1c73a805a8ebb6).
 - **Auditoría:** MAN-UX-CUT-METHODS-005 en Auditoría.md.
+
+
+## MAN-UX-PARTV-IMG-006 — cotejar y ubicar figuras del DOCX Parte V
+- **Fase:** auditoría de recursos visuales.
+- **Estado:** abierta; contacto visual e inventario preliminar realizados.
+- **Objetivo:** relacionar los 31 medios del DOCX Parte V con los assets existentes y las secciones correctas de M7/M9 u otros módulos, identificando recursos sin uso, QR, duplicados y figuras que requieren exclusión.
+- **Hallazgos iniciales:** M7 referencia 7 imágenes. Los diagramas fuente de relé image4/image18/image23 no son intercambiables por similitud; las fotografías de fusileras y cableado requieren cotejo con sus apartados; los QR requieren validar destino y permisos; el asset m2_empalmes_2 no es la misma fotografía que image26.
+- **Restricciones:** no asignar por nombre ni orden de archivo; no publicar QR con destino desconocido; no reemplazar diagramas de relay/ignición sin validar terminales, polaridad y aplicación; no reconstruir fotografías ni pinouts.
+- **Aceptación:** matriz fuente→asset→módulo/sección completa, verificación visual individual, contexto confirmado, alt text y derechos revisados; cambios respaldados, revisados y registrados.
+- **Auditoría:** MAN-UX-PARTV-IMG-006 en Auditoría.md. Respaldos de documentación previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006/.
