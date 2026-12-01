@@ -679,3 +679,6 @@
 
 
 | 2026-12-01 | modulos/modulo5.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-TOOLS-003A | Se añade descripción segura del multímetro digital en M5, con advertencia para no usar escalas de resistencia/corriente en circuitos energizados; comparación exacta y revisión estática PASS. Figura original image13.png permanece pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004 | Se registra matriz preliminar de correspondencia de las figuras de Parte I; casos ambiguos (pinout/conectores, logos, multímetro) quedan abiertos sin asignaciones especulativas. |
