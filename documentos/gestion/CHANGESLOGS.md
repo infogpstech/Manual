@@ -318,3 +318,5 @@
 | 2026-12-01 | presentaciones/Capacitacion_Tecnica_GPS.html:172,185,255,271,297,313,327,358,383,411,426; presentaciones/Plantilla.html:181,192; Auditoría.md; Matriz_trazabilidad_fuentes_web.md; Tareas_activas_5.md; checkpoint.md | MAN-UX-AUD-039 | Se registran rutas relativas de imágenes que apuntan a un directorio raíz inexistente; los recursos equivalentes están versionados en assets/images. Sin corrección funcional durante auditoría. |
 
 | 2026-12-01 | index.html, modulos/modulo1.html–modulo10.html, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-AUD-042 | Revisión estática de enlaces internos, anclas y duplicados de ID: sin nueva incidencia; enlaces hash a introducción reconfirmados como MAN-UX-AUD-015. |
+
+| 2026-12-01 | index.html, modulos/modulo1.html–modulo10.html, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-AUD-043 | Inspección estática de enlaces externos y retorno: no se detectaron nuevos hallazgos. Sin cambios funcionales. |
