@@ -433,3 +433,6 @@
 
 
 | 2026-12-01 | M1–M10, `assets/js/main.js`; matriz | MAN-CP-UX-AUD-082 / MAN-UX-SEM-082 | Confirmados 30/30 acordeones con panel inmediato; cero asociaciones estructurales incorrectas. Persisten 9 paneles sin ID y sin aria-controls generado. Sin cambios. |
+
+
+| 2026-12-01 | `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-083 / MAN-UX-PERF-083 | Revisión del orden de inicialización: Promise.all de fetch precede al registro de listeners del menú y navegación; se registra riesgo de demora con solicitudes lentas. Sin cambios JS; medición en navegador pendiente. |

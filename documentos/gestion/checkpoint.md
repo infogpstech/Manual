@@ -538,3 +538,11 @@
 - Resultado: 30 botones accordion; los 30 están seguidos inmediatamente por un elemento `.panel`. No se detectaron asociaciones botón/panel incorrectas en esta pasada.
 - Se mantienen 9 paneles sin ID (M6:3, M7:3, M10:3), por lo que la estructura existe pero `main.js` no puede asignar `aria-controls` a esos nueve casos.
 - **Estado:** comprobación estática favorable para asociación estructural; sin cambios HTML/JS. Siguiente: asignar IDs únicos y comprobar relación ARIA después de corrección en navegador.
+
+
+### MAN-CP-UX-AUD-083 — inicialización de navegación bloqueada por fetch
+- Fecha: 2026-12-01. Revisión de orden de ejecución en `assets/js/navigation.js`.
+- El callback `DOMContentLoaded` es async y ejecuta `await Promise.all` para obtener los nueve módulos restantes antes de registrar los listeners del botón toggle, TOC, clic exterior, teclado, resize, hashchange y popstate.
+- Aunque cada fetch tiene catch y el script muestra un aviso si falla, los controles de navegación no reciben listeners hasta que todas las solicitudes resuelven o rechazan. Una solicitud lenta o pendiente puede retrasar la apertura/cierre del menú y el manejo de teclado/hash.
+- **Impacto:** posible demora de interacción inicial, especialmente con conexión lenta o recursos de módulos pesados. No se midió en runtime; hallazgo de secuencia de código.
+- **Estado:** análisis estático; sin cambios JS. Siguiente: separar la inicialización inmediata de controles del fetch del índice y renderizar el TOC progresivamente o con timeout controlado; medir con red lenta en navegador.

@@ -1053,3 +1053,13 @@ Los fragmentos hash no forman parte de esta comprobación; ver MAN-CP-UX-AUD-078
 | Paneles sin ID | 9 (M6:3, M7:3, M10:3) |
 
 La adyacencia es correcta; la relación ARIA sigue incompleta por falta de IDs.
+
+
+## MAN-CP-UX-AUD-083 — secuencia de inicialización del TOC
+| Etapa actual | Comportamiento | Riesgo |
+|---|---|---|
+| DOMContentLoaded async | Espera Promise.all de fetch de módulos | Menú no tiene listeners mientras espera |
+| Después de fetch | Registra toggle, click, teclado, resize, hash/popstate | Interacción inicial puede retrasarse |
+| Error fetch | catch devuelve null y se muestra role=status | Manejo de error presente, sin timeout explícito |
+
+Pendiente desacoplar controles y validar con red lenta.

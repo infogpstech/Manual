@@ -1609,3 +1609,7 @@ Se verificaron 144 referencias locales `href/src` en `index.html` y M1–M10 con
 
 ### MAN-UX-SEM-082 — asociación acordeón/panel
 Se comprobaron los 30 botones `.accordion` de M1–M10: todos tienen un elemento `.panel` inmediatamente después; no se detectó asociación incorrecta. Nueve paneles carecen de ID (M6/M7/M10), hallazgo que impide que `main.js` genere `aria-controls`. Sin cambios; ver MAN-UX-SEM-063.
+
+
+### MAN-UX-PERF-083 — inicialización diferida por carga de módulos
+En `navigation.js`, el callback `DOMContentLoaded` espera `Promise.all` de fetch de los módulos antes de registrar listeners de toggle, TOC, teclado, resize, hashchange y popstate. El catch evita rechazo no controlado, pero no evita que una solicitud lenta retrase la interacción inicial. **Impacto potencial:** menú y navegación no responden hasta completar todas las cargas. No se midió tiempo real. Sin cambios JS.
