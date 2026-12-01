@@ -2078,3 +2078,10 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Cada original se copia sin transformación a `extraccion/web_assets/`; el manifiesto TSV registra nombre, bytes, SHA-256 y estado de copia/error.
 - Se conserva la extracción DOCX/PDF, el artifact `fuentes-extraidas` y su retención de cinco días.
 - La ejecución por push se activará al modificar el propio workflow. La revisión visual queda pendiente del artifact.
+
+
+### MAN-UX-A11Y-130 — corrección del formato TSV
+- Run MAN-129: 46725421732 completó success y copió los 84 PNG (34.8 MB).
+- La inspección del artifact detectó que el manifiesto contenía los separadores `\\t` y `\\n` como texto literal en lugar de tabuladores/saltos de línea reales. Los datos y hashes podían recuperarse, pero el archivo no era TSV estándar.
+- Se corrige el workflow para construir el manifiesto con `chr(9)` y `chr(10)`, evitando problemas de escape en YAML/Python.
+- Se regenerará el artifact y se validará con lector TSV estándar y SHA-256 84/84 antes de inspeccionar.

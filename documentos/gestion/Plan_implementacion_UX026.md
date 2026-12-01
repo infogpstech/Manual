@@ -41,3 +41,9 @@ Artifact contiene los 84 PNG con manifiesto SHA-256; revisión visual clasifica 
 - Se mantiene el manifiesto TSV con tamaño, SHA-256 y estado.
 - No se modifican los originales; artifact temporal con retención de cinco días.
 - Ejecución y revisión visual pendientes.
+
+
+## Corrección de manifiesto — MAN-130
+- Se detectó que el manifiesto del run 46725421732 tenía separadores escapados literalmente, aunque los 84 PNG y sus hashes se copiaron correctamente.
+- El workflow ahora genera tabuladores y saltos de línea reales con `chr(9)` y `chr(10)`.
+- Se repetirá extracción; aceptación exige 84 filas TSV parseables y 84/84 hashes válidos.

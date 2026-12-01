@@ -1,13 +1,3 @@
-### MAN-CP-UX-AUD-100 — Code Review de navegación M3
-- Fecha: 2026-12-01. Commit revisado: 10a53e9c67bb9a8fbe5f3379728942f12031d70b.
-- Se revisó el diff de M3, navigation.js y style.css; los cambios funcionales se mantienen dentro del alcance.
-- Confirmados diez IDs/data-toc-label únicos, sublista TOC solo para M3 y apertura del panel ancestro en hash interno.
-- Se corrigió un cambio documental accidental en MAN-UX-SEM-082: permanecen nueve paneles sin ID pendientes. Se corrigieron los criterios de aceptación del plan/tarea a diez subtemas.
-- **Resultado:** Code Review favorable tras correcciones documentales; sin cambios adicionales de código.
-- **Pendiente:** prueba real de clicks, hash, historial, teclado, foco, scroll y responsive en entorno autorizado.
-- **Siguiente:** continuar con el siguiente lote UX priorizado y mantener la prueba de navegador como pendiente explícita.
-
-
 ### MAN-CP-UX-AUD-101 — inicio de asignación de IDs ARIA
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 47afa429646082482247189f94dee19226ee89f5.
 - Auditoría: M6 tiene 3/3 paneles sin ID; M7 tiene 3/5 sin ID y dos existentes; M10 tiene 3/3 sin ID. Total nueve faltantes.
@@ -297,3 +287,11 @@
 - No se modificaron imágenes originales ni HTML.
 - Push del workflow activará la extracción; run/artifact pendientes.
 - Siguiente: verificar ejecución, recuperar artifact y revisar los 84 PNG por grupos.
+
+
+### MAN-CP-UX-AUD-130 — corrección de manifiesto de imágenes
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 85760d8da9cb837cbe4e1f310d7fee86aa6ddff6.
+- Run 46725421732 exportó 84 PNG y finalizó success; tamaño total 34,768,748 bytes.
+- Hallazgo: los separadores del manifiesto eran secuencias `\\t`/`\\n` literales, no delimitadores TSV. Los hashes eran recuperables, pero el formato no era estándar.
+- Se corrige el workflow usando chr(9)/chr(10). No se alteran imágenes ni HTML.
+- Siguiente: regenerar artifact y validar 84 filas TSV y SHA-256 antes de inspección.

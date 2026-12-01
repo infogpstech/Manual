@@ -569,3 +569,6 @@
 
 
 | 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Plan_implementacion_UX026.md, Tareas_activas.md, checkpoint.md | MAN-CP-UX-AUD-129 / MAN-UX-A11Y-129 | El workflow exporta dinámicamente los 84 PNG del manual con manifiesto SHA-256 para inspección visual temporal. |
+
+
+| 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Plan_implementacion_UX026.md, checkpoint.md | MAN-CP-UX-AUD-130 / MAN-UX-A11Y-130 | Se corrige el escape de tabuladores/saltos de línea del manifiesto TSV de imágenes. |

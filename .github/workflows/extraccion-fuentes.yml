@@ -78,12 +78,12 @@ jobs:
               try:
                   shutil.copy2(source,dest)
                   with open(source,'rb') as f: digest=hashlib.sha256(f.read()).hexdigest()
-                  manifest.append(f'{name}\\t{os.path.getsize(source)}\\t{digest}\\tCOPIADA')
+                  manifest.append(chr(9).join((name,str(os.path.getsize(source)),digest,'COPIADA')))
               except Exception as e:
-                  error=str(e).replace('\\t',' ').replace('\\n',' ')
-                  manifest.append(f'{name}\\t0\\t-\\tERROR: {error}')
+                  error=str(e).replace(chr(9),' ').replace(chr(10),' ')
+                  manifest.append(chr(9).join((name,'0','-',f'ERROR: {error}')))
           with open(os.path.join(out,'web_assets_manifest.tsv'),'w',encoding='utf-8') as f:
-              f.write('archivo\\ttamano_bytes\\tsha256\\testado\\n'+'\\n'.join(manifest))
+              f.write(chr(9).join(('archivo','tamano_bytes','sha256','estado'))+chr(10)+chr(10).join(manifest))
           print('PNG web exportados:',len(web_assets))
           print('Extraccion completada:', os.listdir(out))
           PY
