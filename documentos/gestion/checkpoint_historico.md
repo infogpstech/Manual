@@ -1643,3 +1643,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Respaldos M1–M10 registrados en Auditoría.md y Plan_implementacion_UX017.md.
 - Estado: checkpoint de inicio; sin cambios HTML.
 - Siguiente: aplicar los diez IDs de header y corregir los 19 enlaces, validar destinos y preservar los links al portal.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-104 — enlaces de retorno corregidos
+- Fecha: 2026-12-01. Commit de inicio: d4063f6b620e7174cb03bd25de5ffaf58d4690d1. Rama: redesign/manual-ux-2026-11-30.
+- Se añadió id="inicio-modulo" a los diez headers.
+- Se corrigieron y estandarizaron 19 enlaces inferiores (16 rotos y 3 válidos de M1) a #inicio-modulo con etiqueta "Volver al inicio del módulo".
+- Los diez enlaces superiores al portal ../index.html se conservaron.
+- Pruebas estáticas: 10/10 headers, 19/19 enlaces inferiores, 10/10 enlaces al portal; cero referencias href al fragmento antiguo.
+- Sin cambios al contenido técnico.
+- Browser test real pendiente.
+- Siguiente: Code Review y continuar con la siguiente tarea P1 de UX/semántica.

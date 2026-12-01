@@ -717,3 +717,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se amplía el alt de `m1_inspeccion_de_vehiculo_12.png` para incluir los rótulos visibles omitidos.
 - No se modifica imagen, contenido técnico, src ni estructura.
 - Plan: `documentos/gestion/Plan_implementacion_UX028.md`.
+
+
+
+### MAN-UX-IMG-135 — reparar rutas de imágenes de presentaciones
+- **Estado:** implementación estática realizada; Code Review pendiente.
+- Se corrigen 11 rutas en `Capacitacion_Tecnica_GPS.html` y 2 en `Plantilla.html`, usando `../assets/images/`.
+- Pruebas estáticas: 13/13 destinos existentes; cero prefijos antiguos; contenido, alt, IDs y enlaces preservados.
+- Plan: `documentos/gestion/Plan_implementacion_UX029.md`.
+- Navegador real pendiente.

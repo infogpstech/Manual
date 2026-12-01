@@ -2143,3 +2143,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - GitHub Pages run 46728047756: build/deploy success.
 - **Resultado:** Code Review favorable. No requiere cambios adicionales.
 - Lector de pantalla y vista a escala móvil siguen pendientes de navegador autorizado.
+
+
+### MAN-UX-IMG-135 — implementación de rutas de imágenes en presentaciones
+- Respaldos de inicio: `presentaciones/Capacitacion_Tecnica_GPS.html` blob SHA `1554c1a404ed27b1e8b994b6a2972ac40089a8ba`; `presentaciones/Plantilla.html` blob SHA `020d97192811589dadfd2f861b31c187e7edad8c`.
+- Capacitacion_Tecnica_GPS.html: 11 referencias antiguas `../images/` (2 logotipos y 9 imágenes didácticas).
+- Plantilla.html: 2 referencias antiguas al logotipo.
+- Las 13 referencias tienen archivo equivalente existente en `assets/images/`; no existe directorio raíz `images/`.
+- Se reemplazó únicamente el prefijo por `../assets/images/`; nombres de archivo y demás atributos quedan intactos.
+- Pruebas estáticas: 13/13 rutas nuevas existen en el árbol Git; 0/13 prefijos antiguos; atributos alt, IDs, hrefs y texto visible preservados; al revertir el prefijo, ambos HTML coinciden con sus respaldos.
+- Code Review y Pages build/deploy pendientes.

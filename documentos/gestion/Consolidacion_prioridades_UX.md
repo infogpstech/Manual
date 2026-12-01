@@ -125,3 +125,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-133 completa el alt del diagrama de habitáculo M3 sin cambiar imagen ni contenido técnico.
 - Discrepancia GV58LAU derivada a validación técnica P0; señales GV75W, pinout GV310LAU, relés y formularios siguen pendientes de cotejo.
 - La legibilidad rasterizada a escala móvil requiere navegador autorizado.
+
+
+### MAN-CP-UX-AUD-135 — rutas de presentaciones
+- MAN-UX-AUD-039: 13 referencias corregidas estáticamente; 13/13 destinos existen bajo `assets/images/`.
+- No se modifican recursos originales ni contenido didáctico.
+- Validación visual de navegador pendiente.
