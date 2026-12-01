@@ -1,9 +1,3 @@
-### MAN-CP-SRC2-008 — módulo 5 revisado y advertencia de batería precisada — 2026-11-30
-- Revisión estática de módulo 5: cuatro secciones, 27 imágenes, advertencias y procedimientos de herramientas/seguridad.
-- Corrección aplicada en dos párrafos: las decisiones de desconexión/aislamiento dependen del procedimiento del fabricante; no se desconecta automáticamente ni se trabaja energizado si se exige aislamiento. Se advierte no probar circuitos SRS/airbag o líneas sensibles con herramientas no autorizadas. Respaldo íntegro previo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_revision_seguridad.html.
-- Hallazgos: encabezados 6/8/9/8.1 desordenados; «Otras Herramientas» vacío; posible figura de testigos del tablero fuera de contexto; instrucciones sobre probador, fibra/coaxial, SRS, lubricante de clips y manipulación de conectores requieren mayor precisión.
-- Todas las imágenes contienen atributo alt; queda pendiente validar semántica/orden visual en móvil.
-- Próximo: continuar módulo 6 y mapear su cobertura con Parte VII; después revisar módulos restantes, sin cerrar auditoría técnica hasta resolver fuentes y evidencia.
 ### MAN-CP-SRC2-009 — módulos 6 y 7 auditados estáticamente — 2026-11-30
 - Módulo 6: HTML revisado completo; tres subsecciones sin imágenes/tablas. Falta cotejo textual final con Parte VII; advertencias SRS/airbag/alta tensión y procedimiento no forzado deben reforzarse.
 - Módulo 7: HTML revisado completo. Contradicción de pin 85/86 confirmada; riesgo por método de corte de cable para identificar ignición; validación OEM necesaria para L200 2025, relés, inmovilización, BCM y motocicletas. Sin cambios al contenido por seguridad crítica.
