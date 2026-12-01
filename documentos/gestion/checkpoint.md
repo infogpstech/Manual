@@ -267,3 +267,11 @@
 - P0 seguridad/exactitud; P1 fuente/UX; P2 editorial/recursos; P3 visual.
 - Auditoría abierta: DOCX II–VII, revisión OEM y navegador pendientes.
 - Sin cambios HTML/CSS/JS. Próximo: recuperar fuentes legibles y cotejar fragmentos verificables.
+
+
+### MAN-CP-UX-AUD-050 — exploración alternativa de fuente legible
+- **Fecha:** 2026-12-01. Continuación automática tras MAN-CP-UX-AUD-049.
+- Se intentó recuperar DOCX II–VII y PDF maestro mediante GitHub contents/base64, raw URL y búsqueda/lectura de Library. GitHub devolvió contenido binario vacío o error de lectura por tamaño/compatibilidad; el PDF maestro reportado en el árbol tiene 13,957,866 bytes y DOCX Parte II 23,084,740 bytes.
+- Se encontró en Library `Modulo 1.pdf` (17 páginas) y se inspeccionó texto de páginas 1–5; el fragmento comienza en la página impresa 21 y aborda protocolo de trabajo/recepción. No se considera equivalente ni reemplazo de las Partes II–VII.
+- No se atribuye este fragmento a otra parte sin verificación; no se cerró bloqueo de fuente ni se cotejó integralmente.
+- Sin cambios funcionales. Siguiente: continuar buscando fragmentos fuente recuperables y relacionarlos únicamente cuando su procedencia sea verificable; mantener revisión OEM y navegador pendientes.

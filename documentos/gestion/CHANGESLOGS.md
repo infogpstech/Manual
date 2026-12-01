@@ -334,3 +334,6 @@
 
 
 | 2026-12-01 | Consolidacion_prioridades_UX.md; Tareas_activas_6.md; Auditoría.md; Matriz_trazabilidad_fuentes_web.md; checkpoint.md | MAN-CP-UX-AUD-049 | Consolidación de prioridades, dependencias, lotes y criterios; auditoría abierta, sin cambios funcionales. |
+
+
+| 2026-12-01 | documentos/gestion/checkpoint.md; Library: `Modulo 1.pdf` páginas 1–5 (fragmento) | MAN-CP-UX-AUD-050 | Intentos alternativos de recuperación de DOCX/PDF maestros fallaron; fragmento de PDF de 17 páginas inspeccionado sin atribución ni equivalencia asumida. Auditoría continúa. |

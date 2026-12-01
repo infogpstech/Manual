@@ -12,3 +12,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–5.
 - **Siguiente:** desbloquear fuente editorial y cotejo trazable; no editar contenido técnico sin respaldo y validación.
 
 Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente bloque verificable.
+
+## MAN-CP-UX-AUD-050 — búsqueda alternativa de fuente legible
+- Intentos: GitHub contents/base64, raw URL y búsqueda/lectura Library; archivos maestros grandes/incompatibles con canal disponible.
+- Fragmento `Modulo 1.pdf` de Library (17 páginas): páginas 1–5 leídas; contenido parcial de protocolo/recepción, no se presume equivalencia de las partes II–VII.
+- **Estado:** bloqueo documental sigue abierto; sin cambios funcionales.
+- **Siguiente:** buscar fragmentos recuperables y validar procedencia, continuar auditoría sin inferencias.
