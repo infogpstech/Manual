@@ -1114,3 +1114,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - El panel lateral y los encabezados de contenido forman un orden de headings potencialmente confuso para navegación por lector de pantalla. Separar landmarks y estructurar headings de forma consistente (sidebar headings no deben distorsionar la jerarquía del contenido principal).
 - La extracción detecta saltos; no prueba necesariamente todos los errores DOM ni evaluación WCAG.
 - Sin cambios a HTML; browser/lector de pantalla pendientes.
+
+
+### MAN-UX-AUD-021 — granularidad del índice lateral de temas
+- `navigation.js` genera el índice de temas solo a partir de botones `.accordion`; subtítulos y encabezados internos no reciben entradas de TOC salvo que sean controles accordion.
+- M3 agrupa un flujo extenso de recepción e inspección dentro de un único accordion; el índice lateral ofrece una entrada para todo el bloque y no acceso directo a etapas internas. M5/M7 y otros módulos pueden presentar subtemas dentro de un bloque similar; medir por módulo durante la revisión.
+- La navegación granular depende de hashes/IDs de accordion, no de encabezados internos. Esto dificulta saltar a partes largas, especialmente móvil y lector de pantalla, aunque no es necesariamente un defecto en módulos breves.
+- Acción: diseñar anchors/TOC internos selectivos para bloques largos, sin saturar el índice y sin crear módulos según fragmentos fuente. Validar orientación/scroll.
+- Sin cambios JS/HTML.
