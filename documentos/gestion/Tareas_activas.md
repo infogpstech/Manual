@@ -820,3 +820,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - La imagen image3 de familia GPS se cubre de forma distribuida con assets _1 y _2. La imagen image7 (vista ampliada GV300W/pinout) tiene cobertura parcial en asset _3, sin reproducción individual confirmada.
 - Pendientes: image1.jpeg (vehículos), hdphoto1.wdp, image7 (si requiere figura individual), image13 (multímetro) e image14 (foto específica del probador). La matriz sigue abierta; no se declara completa.
 - Corrección incorporada en Auditoría.md: image8 es el conector y image9/image10 son advertencias.
+
+
+## MAN-UX-CUT-METHODS-005 — recuperar y validar métodos de apagado de Parte V
+- **Fase:** auditoría de cobertura editorial y revisión técnica de seguridad.
+- **Estado:** auditada; implementación pendiente.
+- **Hallazgo:** la fuente Parte V contiene 6.5.1–6.5.5 (Push Start, bomba de combustible, ignición, bloqueo de arranque y motocicletas); M7 no contiene esos apartados y M9 solo aporta criterios generales de casos especiales.
+- **Alcance:** determinar la distribución correcta entre M7 y M9; cotejar el texto fuente con los contenidos publicados; recuperar únicamente los apartados autorizados tras revisión técnica de seguridad. La matriz de imágenes de Parte V se gestiona por separado y en paralelo.
+- **Revisión de seguridad obligatoria:** identificar instrucciones de corte/empalme, pruebas sobre vehículos encendidos, intervención de BCM/CDI, circuito de bomba, señal positiva/negativa y Push Start; conservar límites y advertencias; no incorporar instrucciones genéricas que permitan cortar conductores sin diagramas y validación del modelo. No inventar pinouts, voltajes ni procedimientos.
+- **Aceptación:** cobertura fuente trazable; estructura y navegación coherentes; procedimiento revisado por seguridad; figuras asignadas según inspección visual; respaldo exacto, comparación inversa, revisión estática y checkpoint.
+- **Respaldos:** M7 y M9 en documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/ (blobs originales 8528e30a87b3c39cb6c3cc044be77feefb50db56 y bef3fddd9d9c16334f266d02fc1c73a805a8ebb6).
+- **Auditoría:** MAN-UX-CUT-METHODS-005 en Auditoría.md.
