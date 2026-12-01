@@ -1,17 +1,3 @@
-### MAN-CP-SRC11-012 — M3, segunda pasada editorial
-- **Fecha:** 2026-11-30. Rama redesign/manual-ux-2026-11-30.
-- **Avance:** reinspección textual de HTML de M3, recepción, encendido, voltaje, testigos, funciones e inspección interior.
-- **Hallazgos:** encabezados h4 mezclan título y contenido; listas concatenadas en párrafos; numeración 4→6; VIN ausente; Smart Key y encendido no condicionados a OEM; «tacómetro» usado como indicador de voltaje; brillo del tester como orientación; explicación de paralelo ambigua; lista de funciones no es checklist de estados/evidencia; interior parcialmente cotejado.
-- **Sin cambios:** M3 y archivos de contenido intactos.
-- **Siguiente:** inspección completa de cada grupo de función, imágenes/figuras de la Parte III y fuentes restantes, reconstruyendo continuidad entre fragmentos. Cerrar matriz de cobertura antes de editar módulos.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-013 — revisión final de M3: exterior y comunicación
 - **Fecha:** 2026-11-30. Se revisó el final de M3, inspección exterior, comunicación de resultados, firma y punto de inicio.
 - **Hallazgos:** imágenes 21/22 sin alt; lista exterior (carrocería, faros, retrovisores, insignias, llantas y repuesto) concatenada; informe/contacto/firma en párrafo; el flujo inicial adelanta instalación y comandos antes de finalizar la recepción; falta un registro claro de autorización/traspaso.
@@ -294,3 +280,10 @@
 - **Registro:** añadido a Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_5.md y CHANGESLOGS.md.
 - **Estado:** pendiente de corrección y verificación local/visual. No se modificó HTML/CSS/JS.
 - **Siguiente:** continuar inventario de recursos gráficos y rutas de otras páginas; no dar por finalizado el cotejo de fuentes DOCX II–VII.
+
+### MAN-CP-UX-AUD-042 — revisión de enlaces internos y anclas
+- **Fecha:** 2026-12-01. Revisión estática en rama `redesign/manual-ux-2026-11-30`.
+- Se recorrieron enlaces internos de portal y M1–M10: no se detectaron destinos de archivo relativos faltantes en estos archivos.
+- Se reconfirmaron 16 enlaces con hash `#intro_manual_borrador_i` desde M2, M3, M4, M5, M7 y M9 que no apuntan a un destino local en esas páginas; corresponden al hallazgo previo MAN-UX-AUD-015. No duplicar registro.
+- Los diez módulos y portal no presentan IDs duplicados en HTML estático. Los IDs generados dinámicamente por navegación son asignados a botones acordeón y no se comprobaron mediante navegador.
+- Sin hallazgo nuevo en esta pasada; no cambios funcionales. Próximo: cotejar navegación de retorno y enlaces externos, luego retomar disponibilidad de fuente editorial DOCX.
