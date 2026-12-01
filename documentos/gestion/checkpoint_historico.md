@@ -1870,3 +1870,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - GitHub Pages y navegador real pendientes; MAN-UX-EDT-143 permanece abierta hasta build y pruebas.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-154 — build Pages M8
+- GitHub Pages run 46742053769: build/deploy SUCCESS para commit 16fc2c17847c038eb76d9da43443361f0fa00438.
+- M8: flujo de triage y tabla de ocho síntomas desplegados correctamente.
+- Prueba real de navegador responsive/teclado pendiente. MAN-UX-EDT-143 sigue abierta hasta completar QA visual autorizado.
+
+

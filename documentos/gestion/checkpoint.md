@@ -1,11 +1,5 @@
 
 
-### MAN-CP-UX-AUD-154 — build Pages M8
-- GitHub Pages run 46742053769: build/deploy SUCCESS para commit 16fc2c17847c038eb76d9da43443361f0fa00438.
-- M8: flujo de triage y tabla de ocho síntomas desplegados correctamente.
-- Prueba real de navegador responsive/teclado pendiente. MAN-UX-EDT-143 sigue abierta hasta completar QA visual autorizado.
-
-
 ### MAN-CP-UX-AUD-155 — inicio de evaluación de factibilidad M9
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 05b46cca11f3b0aeaf87363504b079e0aae31eff.
 - Tarea MAN-UX-EDT-144 / UX039. Alcance: factibilidad previa para vehículos especiales y límites de intervención.
@@ -265,3 +259,11 @@
 - Respaldo exacto de M3 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-037/modulos__modulo3.html (blob original 872a952e33f6ddd63cdeb271bdc863b09f134190).
 - Plan UX043 y auditoría detallada registrados. No se modifica código en este commit.
 - Siguiente: cambiar solo el ordinal III→II, comparar contra respaldo y ejecutar revisión estática.
+
+
+### MAN-CP-UX-AUD-037 — corrección y revisión estática M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en el checkpoint documental siguiente.
+- Se corrige «III. Revisión de Herramientas» a «II. Revisión de Herramientas», de acuerdo con PDF p.30 §9.2.
+- Comparación inversa PASS; 0 IDs duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-037 implementada y revisada. QA responsive/teclado real pendiente para la etapa global final.
+- Siguiente: continuar con MAN-UX-AUD-036 (comunicación de fallas eléctricas) y MAN-UX-AUD-032/033 (inspección interior/exterior), sin duplicar registros existentes.

@@ -2683,3 +2683,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Impacto: ordinal visible incorrecto; no afecta el contenido técnico, IDs ni navegación global.
 - Alcance mínimo: sustituir solo «III. Revisión de Herramientas» por «II. Revisión de Herramientas». No reescribir el párrafo ni modificar imágenes, IDs, atributos, CSS o JS.
 - Dependencias: ninguna; fuente PDF incluida en artifact fuentes-extraidas (artifact 15526130421).
+
+### Verificación MAN-UX-AUD-037 — ordinal de herramientas M3
+- Se sustituye únicamente «III. Revisión de Herramientas» por «II. Revisión de Herramientas», conforme a la sección fuente 9.2 del PDF p.30.
+- Comparación inversa contra el respaldo exacto: PASS; restaurar III devuelve el archivo byte por byte.
+- Verificación estática: secuencia interna I/II, 0 IDs duplicados (15 IDs únicos), HTML balanceado (114/114); no se alteran imágenes, estructura, CSS, JS ni navegación.
+- Code Review estático: 0 blocking issues, 0 non-blocking issues y 0 nitpicks.
+- No se ejecutó navegador real ni Beta; QA global queda pendiente.

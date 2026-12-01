@@ -141,3 +141,6 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - No se creó un nuevo ID porque los problemas encontrados ya tienen registro previo; evitar duplicados.
 - DOCX Partes II–VII continúan sin extracción textual verificable por GitHub; el cotejo completo sigue condicionado a recuperar una fuente legible/aprobada.
 - Sin cambios HTML/CSS/JS.
+
+- **Resultado:** ordinal corregido de III a II, según PDF p.30 §9.2; comparación inversa PASS; 0 IDs duplicados; HTML balanceado; Code Review favorable.
+- **Commit funcional:** pendiente de registrar en el checkpoint de cierre inmediato.
