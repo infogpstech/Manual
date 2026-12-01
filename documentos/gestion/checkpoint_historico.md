@@ -1443,3 +1443,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Resultado:** estructura base de página y metadatos consistentes en 11/11 archivos.
 - **Límite:** no confirma orden real de lectura, anuncio por lector de pantalla, visibilidad/foco ni conformidad WCAG. Sin cambios.
 - **Siguiente:** validar landmarks y nombres accesibles en lector de pantalla tras resolver issues de foco/encabezados.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-086 — consolidación del estado del plan UX013
+- Fecha: 2026-12-01. Se actualizó `Plan_implementacion_UX013.md` con estado real de lotes A–F.
+- A/B parcialmente ejecutados con análisis estático; C/D/E revisados estáticamente pero sin runtime; F pendiente hasta correcciones y entorno de prueba.
+- Se documenta bloqueo de Chromium local por política organizacional y se distingue Pages build/deploy de pruebas UX.
+- No se declara aceptación HTML5, WCAG, responsive ni navegador. Sin cambios funcionales.
+- Siguiente: continuar auditoría estática restante y preparar backlog de correcciones; luego conseguir entorno autorizado para UX013-C–F.

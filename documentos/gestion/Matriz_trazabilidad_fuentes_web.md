@@ -1392,3 +1392,16 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Manifiesto | SHA-256/tamaño/estado | Trazabilidad |
 | Workflow | workflow_dispatch y push al cambiar workflow | Commit en rama activa trigger |
 | Alt | No asignar aún | Requiere inspección visual |
+
+
+## MAN-CP-UX-AUD-116 — imágenes inspeccionadas
+| Módulo | Imagen | Contenido visual | Alt propuesto |
+|---|---|---|---|
+| M3 | m1_inspeccion_de_vehiculo_21.png | Vista frontal de vehículo con puntos de inspección | Vista frontal de una camioneta con etiquetas que señalan las partes exteriores que deben revisarse durante la inspección del vehículo. |
+| M3 | m1_inspeccion_de_vehiculo_22.png | Vista posterior con puntos de inspección | Vista posterior de una camioneta con etiquetas que identifican los componentes y paneles que deben revisarse durante la inspección exterior. |
+| M4 | m2_empalmes_3.png | Pasos de empalme Wester corto | Secuencia ilustrada del empalme Wester corto: se pelan los extremos de dos cables, se cruzan y se enrollan los conductores hasta formar la unión. |
+| M4 | m2_empalmes_6.png | Flecha sobre empalme en caja de fusibles | Caja de fusibles bajo el tablero; una flecha verde señala un empalme expuesto en uno de los cables del arnés. |
+| M4 | m2_uso_de_terminales_remachables_2.png | Conector azul de relé y nota L200 | Conector azul de un relé con cables de varios colores y una nota manuscrita sobre las conexiones de bloqueo de una L200. |
+| M4 | m2_uso_de_terminales_remachables_4.png | Conector de empalme prensado | Detalle de un conector de empalme prensado que une dos conductores del arnés debajo del tablero. |
+| M4 | m2_uso_de_terminales_remachables_7.png | Batería y bornes | Vista superior de la batería del vehículo, con los bornes positivo y negativo conectados y el arnés de cables junto a ella. |
+| M7 | m2_configuracion_del_relee_4.png | Duplicado de conector azul de relé | Mismo alt que M4 terminales 2; archivos idénticos SHA-256. |

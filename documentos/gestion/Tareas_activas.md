@@ -674,3 +674,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - El diff añade exclusivamente type="button" a los 30 acordeones.
 - Los diez toggles no se modificaron y conservan type="button".
 - Sin cambios en ARIA, clases, textos, IDs ni JavaScript.
+
+
+### MAN-UX-IMG-073 — estado tras inspección visual
+- Estado: ocho imágenes inspeccionadas; alt propuestos y pendientes de aplicar en HTML.
+- Run de extracción 46716821513 completado; ocho PNG y manifiesto SHA-256 recuperados.
+- Se identificó duplicado exacto entre M4 m2_uso_de_terminales_remachables_2.png y M7 m2_configuracion_del_relee_4.png; el alt será igual en ambos.
+- No se ha reemplazado ni movido ninguna imagen.

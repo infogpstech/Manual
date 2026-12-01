@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-086 — consolidación del estado del plan UX013
-- Fecha: 2026-12-01. Se actualizó `Plan_implementacion_UX013.md` con estado real de lotes A–F.
-- A/B parcialmente ejecutados con análisis estático; C/D/E revisados estáticamente pero sin runtime; F pendiente hasta correcciones y entorno de prueba.
-- Se documenta bloqueo de Chromium local por política organizacional y se distingue Pages build/deploy de pruebas UX.
-- No se declara aceptación HTML5, WCAG, responsive ni navegador. Sin cambios funcionales.
-- Siguiente: continuar auditoría estática restante y preparar backlog de correcciones; luego conseguir entorno autorizado para UX013-C–F.
-
-
 ### MAN-CP-UX-AUD-087 — parser HTML/CSS y syntax check JS
 - Fecha: 2026-12-01. Se procesó el artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare contra rama actual confirma que solo variaron archivos de gestión, no los archivos del sitio.
 - `lxml/libxml2 HTMLParser(recover=False)`: 0 errores de parseo en index.html y M1–M10. Límite: no es parser/validador HTML5 de conformidad.
@@ -276,3 +268,12 @@
 - Plan: Plan_implementacion_UX021.md.
 - Estado: checkpoint de inicio; sin cambios de código/workflow en este commit.
 - Siguiente: actualizar workflow, ejecutar extracción, descargar artifact e inspeccionar visualmente los ocho PNG antes de redactar alt.
+
+
+### MAN-CP-UX-AUD-116 — inspección visual de imágenes sin alt
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 78da443f32c95a52ef95002c202da40ff3630279.
+- Workflow run 46716821513 terminó correctamente; artifact fuentes-extraidas descargado y ocho PNG extraídos con manifiesto SHA-256.
+- Inspección visual de las ocho imágenes completada. Descripciones propuestas en Plan_implementacion_UX022.md y Auditoría.md.
+- M4 m2_uso_de_terminales_remachables_2.png y M7 m2_configuracion_del_relee_4.png son byte-idénticos; mismo alt propuesto.
+- No se modificó ningún HTML ni imagen en este commit.
+- Siguiente: añadir los ocho atributos alt y verificar que sean precisos y no cambien otros atributos.

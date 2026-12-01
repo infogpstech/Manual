@@ -1867,3 +1867,26 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Se revisó .github/workflows/extraccion-fuentes.yml: ya extrae DOCX/PDF y publica artifact fuentes-extraidas por cinco días; workflow_dispatch existe, pero no hay acción connector para dispatch directo.
 - Se ampliará el workflow para copiar únicamente los ocho PNG al artifact, con manifiesto SHA-256, permiso contents:read y timeout de job de 30 minutos. El trigger push del propio workflow ejecutará la extracción en la rama de trabajo.
 - No se asignarán alt hasta inspeccionar visualmente los ocho archivos.
+
+
+### MAN-UX-IMG-116 — inspección visual de ocho imágenes sin alt
+- Run de extracción: 46716821513, conclusión success; artifact fuentes-extraidas (146 MB). Se extrajeron los ocho PNG seleccionados y web_assets_manifest.tsv; los hashes/tamaños coinciden con los archivos copiados.
+- Inspección visual completada:
+  1. M3 m1_inspeccion_de_vehiculo_21.png: vista frontal de camioneta con etiquetas de puntos de inspección exterior.
+  2. M3 m1_inspeccion_de_vehiculo_22.png: vista posterior de camioneta con etiquetas de componentes/paneles exteriores.
+  3. M4 m2_empalmes_3.png: secuencia ilustrada para realizar empalme Wester corto, desde pelar y cruzar conductores hasta enrollar/ajustar la unión.
+  4. M4 m2_empalmes_6.png: caja de fusibles bajo tablero; flecha verde señala empalme expuesto en cable del arnés.
+  5. M4 m2_uso_de_terminales_remachables_2.png: conector azul de relé, cables multicolor y nota manuscrita sobre conexiones de bloqueo L200.
+  6. M4 m2_uso_de_terminales_remachables_4.png: conector de empalme prensado que une dos conductores bajo el tablero.
+  7. M4 m2_uso_de_terminales_remachables_7.png: vista superior de batería con bornes positivo/negativo y arnés junto a ella.
+  8. M7 m2_configuracion_del_relee_4.png: misma fotografía que la imagen 5.
+- Las imágenes 5 y 8 son byte-idénticas (SHA-256 cb44a0b5bf8d357707c3057efb145d313bd9af2e4cc26a7d59165dc3f392d629); se propone el mismo alt en ambos usos. El texto alternativo describe lo que realmente aparece, no afirma que sea una terminal de remache.
+- Alt propuestos:
+  - M3 21: "Vista frontal de una camioneta con etiquetas que señalan las partes exteriores que deben revisarse durante la inspección del vehículo."
+  - M3 22: "Vista posterior de una camioneta con etiquetas que identifican los componentes y paneles que deben revisarse durante la inspección exterior."
+  - M4 empalmes 3: "Secuencia ilustrada del empalme Wester corto: se pelan los extremos de dos cables, se cruzan y se enrollan los conductores hasta formar la unión."
+  - M4 empalmes 6: "Caja de fusibles bajo el tablero; una flecha verde señala un empalme expuesto en uno de los cables del arnés."
+  - M4 terminales 2 / M7 relé 4: "Conector azul de un relé con cables de varios colores y una nota manuscrita sobre las conexiones de bloqueo de una L200."
+  - M4 terminales 4: "Detalle de un conector de empalme prensado que une dos conductores del arnés debajo del tablero."
+  - M4 terminales 7: "Vista superior de la batería del vehículo, con los bornes positivo y negativo conectados y el arnés de cables junto a ella."
+- Estado: inspección visual y propuestas completadas; implementación HTML pendiente.
