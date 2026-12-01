@@ -759,3 +759,16 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Comparación contra respaldo exacto: el cambio funcional se limita al nuevo acordeón 6.4.
 - Sin cambios de seguridad eléctrica. Prueba responsive/teclado real pendiente de entorno autorizado.
 - Plan: `documentos/gestion/Plan_implementacion_UX032.md`.
+
+
+## MAN-UX-INTRO-IMG-001 — restaurar introducción y correspondencia de imágenes
+- **Fase:** implementación editorial y visual, previa a Beta.
+- **Estado:** en curso; auditoría inicial registrada en `Auditoría.md`.
+- **Objetivo 1 — Introducción:** incorporar en M1, visible al abrir la página y sin depender de un acordeón, los cuatro párrafos originales de «INTRODUCCIÓN» (PDF maestro, p. 5); conservar el texto fuente, encabezado semántico y lectura fluida en móvil/escritorio.
+- **Objetivo 2 — Presaberes:** cotejar DOCX Parte I y PDF pp. 6–8 con el HTML M1; recuperar secciones omitidas y corregir jerarquía/ordinales solo con respaldo documental.
+- **Objetivo 3 — Imágenes:** inspeccionar los 14 medios gráficos recuperados de Parte I; asignar cada figura a sección/módulo según contenido y contexto; incorporar las faltantes y reubicar las incorrectas. No publicar medios con marca de agua o derechos no confirmados.
+- **Objetivo 4 — alcance completo:** continuar matriz de trazabilidad de imágenes de las siete partes DOCX y PDF frente a los diez módulos. No declarar finalizada la auditoría general con una muestra parcial.
+- **Archivos iniciales:** `modulos/modulo1.html`, `assets/css/style.css`, módulos destino que determine el cotejo, y documentación de trazabilidad.
+- **Respaldos:** `documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-IMG/`.
+- **Criterios de aceptación:** introducción completa visible; contenido M1 cotejado con fuente; cada imagen identificada por hash, descripción, sección fuente y destino; cero imágenes movidas por suposición; imágenes legibles sin recorte ni desbordamiento; texto no tapado ni cortado en anchos móviles y escritorio.
+- **Pruebas:** comparación inversa con respaldos; validación de estructura/IDs/enlaces/src; rutas locales existentes; pruebas responsive y teclado en navegador antes de cerrar la tarea. Beta se ejecutará únicamente al agotarse todas las tareas de implementación.
