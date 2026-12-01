@@ -2634,3 +2634,13 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 - image14.png (procedimiento de recepción) e image15.png (identificación del vehículo) no tienen equivalentes exactos en M3. El texto cubre parte de la secuencia, pero no se ha confirmado que las infografías estén incorporadas.
 - image19.png (llave/control), image20.jpeg (pedal de freno), image22.jpeg (selector) e image24.jpeg (botón Smart Key) son imágenes de apoyo independientes. No se localizó equivalencia exacta entre las figuras publicadas inspeccionadas; la cobertura textual no sustituye estas fotografías.
 - image27–image30 contienen collages de comprobaciones y controles; los assets `m1_inspeccion_de_vehiculo_14.png` y `_15.png` cubren varias funcionalidades, pero no se ha confirmado equivalencia completa de todos los elementos.
+
+
+### MAN-UX-RECEPTION-IMG-009B — inspección de medios vectoriales y WDP
+Se convirtieron copias de trabajo de los formatos que no podían previsualizarse directamente, sin alterar los originales:
+- image18.wmf: muestra una mano accionando la llave y el tablero de instrumentos; aporta apoyo visual al procedimiento de encendido, pero no tiene una figura equivalente individual confirmada en M3.
+- image21.emf: muestra la mano accionando el selector de cambios; no se localizó una fotografía equivalente específica en M3.
+- hdphoto1.wdp: fotografía de un relé automotriz; la imagen publicada m2_configuracion_del_relee_1.png es otro relé (Bosch), por lo que no se considera la misma fotografía.
+- hdphoto2.wdp: triángulo de advertencia; coincide visualmente con warning_icon.png y es redundante como asset separado.
+- hdphoto3.wdp: copia de la hoja de recepción anotada; coincide con image12/image13 y m1_inspeccion_de_vehiculo_5.png.
+**Decisión:** no añadir assets duplicados. image18.wmf, image21.emf y hdphoto1.wdp quedan como figuras fuente no representadas de forma exacta; su incorporación dependerá de pertinencia, permisos y capacidad de carga binaria. hdphoto2/3 quedan cubiertos por recursos existentes.
