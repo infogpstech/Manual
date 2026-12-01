@@ -792,3 +792,19 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-016 — auditoría CSS estática
+- **Fecha:** 2026-11-30. Revisión de reglas CSS responsive, figuras, tablas, panel y preferencias de movimiento.
+- **Hallazgos:** tablas sin overflow wrapper explícito; accordion sin regla específica de wrap para textos extensos; figuras flotantes/secuencias requieren comprobación visual; `prefers-reduced-motion` en CSS no asegura que `scrollIntoView({behavior:'smooth'})` del JS respete la preferencia; contraste no probado.
+- **Sin cambios CSS.** No se ha ejecutado browser, test Android, zoom ni auditoría WCAG.
+- **Siguiente:** comprobar comportamiento real y contrastar tablas/títulos/figuras en viewport móvil/desktop; revisar JS para reduced-motion y enlaces.
+
+
+
+
+
+
+
