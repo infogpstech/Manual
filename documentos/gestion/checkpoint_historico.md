@@ -1382,3 +1382,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Flujo:** presentación 2 establece 11 pasos específicos de recepción/inspección. M3 tiene un flujo de seis pasos bajo «Protocolo de Inspección y Recepción», pero incluye «Identificación de Señales y Puntos de Tierra» e «Instalación Eléctrica y Soldadura», que pertenecen a etapas posteriores. Además, el texto subsecuente enumera 1,2,3,4,6,7,8,9,10, sin apartado 5 explícito. Puede ser un flujo general reubicado o un esquema heredado; requiere decisión editorial, no renumerar por inferencia.
 - **Caso de discrepancia:** presentación 1 incluye actividad donde placa de orden y vehículo no coinciden y pregunta si debe iniciar instalación; M3 ordena comparar y verificar, pero no desarrolla explícitamente el criterio de detener/escalar ante discrepancia en el bloque revisado.
 - **Estado:** diferencias editoriales registradas; no se modificó M3. Siguiente: aclarar alcance del flujo, completar identidad (año/VIN) y criterio ante discrepancia con responsable editorial/técnico.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-080 — contenedores de texto vacíos
+- Fecha: 2026-12-01. Búsqueda estática de contenedores `.text-block` sin contenido en M1–M10.
+- M2: un bloque vacío en línea 300, inmediatamente después de la imagen `m1_modelos_de_gps_y_sus_funciones_11.png`.
+- M5: dos bloques vacíos, líneas 166 y 289; uno sigue a la imagen de prevención de accidentes y otro a la secuencia de imágenes de desmontaje.
+- No se localizaron encabezados, enlaces o botones vacíos ni imágenes sin src en esta comprobación.
+- **Impacto:** marcado/espaciado innecesario y ruido estructural; posible residuo de edición. No se elimina hasta verificar que no funciona como separador intencional.
+- **Estado:** análisis estático; sin cambios HTML. Siguiente: revisar efecto visual y retirar únicamente si no cumple función de espaciado.

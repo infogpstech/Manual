@@ -35,3 +35,12 @@ Registrar controles y listeners de navegación antes de esperar cualquier petici
 
 ## Aceptación
 El menú funciona mientras se cargan los módulos; un fetch lento/fallido no bloquea los demás grupos; hay timeout y estado visible; orden 1–10 preservado; foco y navegación previos no se regresionan.
+
+## Resultado de implementación — 2026-12-01
+- DOMContentLoaded es síncrono; listeners esenciales se registran antes de iniciar loadTOC.
+- Se generan diez grupos placeholder ordenados y se rellenan progresivamente.
+- Timeout individual 10 s con AbortController/Promise.race; fallos aislados y avisos locales.
+- Estado de carga y resumen usan role=status; aria-busy se actualiza.
+- Hash/foco del módulo actual se resuelve al completar su grupo; sub-TOC M3, foco y reduced-motion preservados.
+- Harness simulado: controles activos con fetch pendiente, menú abre, timeout/error aislados y ocho grupos cargados; PASS.
+- Sintaxis V8 PASS. Browser/red lenta real pendiente.

@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", async () => {
+document.addEventListener("DOMContentLoaded", () => {
   const sidebar = document.getElementById("manual-sidebar");
   const toc = document.getElementById("manual-toc");
   const toggle = document.getElementById("manual-nav-toggle");
@@ -9,70 +9,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const isMobileNav = () => window.matchMedia("(max-width: 850px)").matches;
   sidebar.setAttribute("aria-hidden", isMobileNav() ? "true" : "false");
-
-  const moduleFiles = Array.from({ length: 10 }, (_, index) => index + 1);
-  const pages = await Promise.all(moduleFiles.map(async (number) => {
-    if (number === currentModule) return { number, document };
-    const path = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
-    try {
-      const response = await fetch(path);
-      if (!response.ok) throw new Error("No disponible");
-      return { number, document: new DOMParser().parseFromString(await response.text(), "text/html") };
-    } catch {
-      return { number, document: null };
-    }
-  }));
-
-  const unavailable = pages.filter(page => !page.document).map(page => page.number);
-  if (unavailable.length) {
-    const notice = document.createElement("p");
-    notice.className = "toc-load-warning";
-    notice.setAttribute("role", "status");
-    notice.textContent = `No se pudieron cargar los módulos: ${unavailable.join(", ")}. Compruebe la conexión e inténtelo de nuevo.`;
-    toc.appendChild(notice);
-  }
-
-  pages.forEach(({ number, document: page }) => {
-    if (!page) return;
-    const heading = page.querySelector("header h1");
-    const group = document.createElement("section");
-    group.className = "toc-group";
-    const title = document.createElement("a");
-    title.className = "toc-module";
-    title.href = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
-    title.textContent = `${number}. ${heading ? heading.textContent.trim() : `Módulo ${number}`}`;
-    group.appendChild(title);
-    const list = document.createElement("ul");
-    list.className = "toc-list";
-    page.querySelectorAll(".accordion").forEach((button, index) => {
-      const id = `tema-m${number}-${index + 1}`;
-      button.id = id;
-      const item = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
-      link.textContent = button.textContent.trim().replace(/\s+/g, " ");
-      item.appendChild(link);
-      if (number === 3) {
-        const subheadings = page.querySelectorAll(".panel h3[id][data-toc-label], .panel h4[id][data-toc-label]");
-        if (subheadings.length) {
-          const sublist = document.createElement("ul");
-          sublist.className = "toc-sublist";
-          subheadings.forEach(heading => {
-            const subitem = document.createElement("li");
-            const sublink = document.createElement("a");
-            sublink.href = `${link.href.split("#")[0]}#${heading.id}`;
-            sublink.textContent = heading.dataset.tocLabel;
-            subitem.appendChild(sublink);
-            sublist.appendChild(subitem);
-          });
-          item.appendChild(sublist);
-        }
-      }
-      list.appendChild(item);
-    });
-    group.appendChild(list);
-    toc.appendChild(group);
-  });
 
   const updateToggleState = (open) => {
     toggle.setAttribute("aria-expanded", String(open));
@@ -208,7 +144,133 @@ document.addEventListener("DOMContentLoaded", async () => {
       if (sidebar.contains(document.activeElement)) toggle.focus();
     }
   });
+  if (currentModule === 0 && location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))) {
+    navigateToHash(true);
+  }
+
+  const loadingNotice = document.createElement("p");
+  loadingNotice.className = "toc-load-warning";
+  loadingNotice.setAttribute("role", "status");
+  loadingNotice.textContent = "Cargando índice de módulos...";
+  toc.setAttribute("aria-busy", "true");
+  toc.appendChild(loadingNotice);
+
+  async function loadModule(number) {
+    if (number === currentModule) return { number, document, error: null };
+    const path = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
+    const controller = typeof AbortController === "function" ? new AbortController() : null;
+    let timeoutId;
+    try {
+      const request = (async () => {
+        const response = await fetch(path, controller ? { signal: controller.signal } : {});
+        if (!response.ok) throw new Error("No disponible");
+        return await response.text();
+      })();
+      const timeout = new Promise((resolve, reject) => {
+        timeoutId = window.setTimeout(() => {
+          if (controller) controller.abort();
+          const error = new Error("Tiempo de espera agotado");
+          error.name = "TimeoutError";
+          reject(error);
+        }, 10000);
+      });
+      const html = await Promise.race([request, timeout]);
+      return { number, document: new DOMParser().parseFromString(html, "text/html"), error: null };
+    } catch (error) {
+      const reason = error && (error.name === "AbortError" || error.name === "TimeoutError")
+        ? "tiempo de espera agotado"
+        : "no disponible";
+      return { number, document: null, error: reason };
+    } finally {
+      if (timeoutId !== undefined) window.clearTimeout(timeoutId);
+    }
+  }
+
+  async function loadTOC() {
+    const moduleFiles = Array.from({ length: 10 }, (_, index) => index + 1);
+    const entries = new Map();
+    moduleFiles.forEach(number => {
+      const group = document.createElement("section");
+      group.className = "toc-group";
+      const title = document.createElement("a");
+      title.className = "toc-module";
+      title.href = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
+      title.textContent = `${number}. Módulo ${number}`;
+      const list = document.createElement("ul");
+      list.className = "toc-list";
+      group.appendChild(title);
+      group.appendChild(list);
+      toc.appendChild(group);
+      entries.set(number, { title, list });
+    });
+
+    const results = await Promise.all(moduleFiles.map(async number => {
+      const result = await loadModule(number);
+      const entry = entries.get(number);
+      if (!result.document) {
+        const item = document.createElement("li");
+        item.className = "toc-load-warning";
+        item.textContent = `Índice no disponible (${result.error}).`;
+        entry.list.appendChild(item);
+        return result;
+      }
+      const page = result.document;
+      const heading = page.querySelector("header h1");
+      entry.title.textContent = `${number}. ${heading ? heading.textContent.trim() : `Módulo ${number}`}`;
+      page.querySelectorAll(".accordion").forEach((button, index) => {
+        const id = `tema-m${number}-${index + 1}`;
+        button.id = id;
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
+        link.textContent = button.textContent.trim().replace(/\s+/g, " ");
+        item.appendChild(link);
+        if (number === 3) {
+          const subheadings = page.querySelectorAll(".panel h3[id][data-toc-label], .panel h4[id][data-toc-label]");
+          if (subheadings.length) {
+            const sublist = document.createElement("ul");
+            sublist.className = "toc-sublist";
+            subheadings.forEach(heading => {
+              const subitem = document.createElement("li");
+              const sublink = document.createElement("a");
+              sublink.href = `${link.href.split("#")[0]}#${heading.id}`;
+              sublink.textContent = heading.dataset.tocLabel;
+              subitem.appendChild(sublink);
+              sublist.appendChild(subitem);
+            });
+            item.appendChild(sublist);
+          }
+        }
+        entry.list.appendChild(item);
+      });
+      if (number === currentModule && location.hash) {
+        navigateToHash(true);
+        updateActiveLink();
+      }
+      return result;
+    }));
+
+    loadingNotice.remove();
+    toc.setAttribute("aria-busy", "false");
+    const unavailable = results.filter(result => !result.document).map(result => result.number);
+    if (unavailable.length) {
+      const notice = document.createElement("p");
+      notice.className = "toc-load-warning";
+      notice.setAttribute("role", "status");
+      notice.textContent = `No se pudieron cargar los índices de los módulos: ${unavailable.join(", ")}. Puede abrir cada módulo directamente.`;
+      toc.appendChild(notice);
+    }
+  }
+
   window.addEventListener("hashchange", () => { navigateToHash(true); updateActiveLink(); });
   window.addEventListener("popstate", () => { navigateToHash(true); updateActiveLink(); });
-  if (location.hash) { navigateToHash(true); updateActiveLink(); }
+  loadTOC().catch(() => {
+    loadingNotice.remove();
+    toc.setAttribute("aria-busy", "false");
+    const notice = document.createElement("p");
+    notice.className = "toc-load-warning";
+    notice.setAttribute("role", "status");
+    notice.textContent = "No se pudo cargar el índice. Puede abrir los módulos desde la portada.";
+    toc.appendChild(notice);
+  });
 });

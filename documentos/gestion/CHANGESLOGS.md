@@ -509,3 +509,6 @@
 
 
 | 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX019.md, checkpoint.md | MAN-CP-UX-AUD-109 / MAN-UX-PERF-109 | Checkpoint de inicio para desacoplar controles del fetch; carga progresiva, timeout por módulo y avisos. Sin cambios JS. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX019.md, checkpoint.md | MAN-CP-UX-AUD-110 / MAN-UX-PERF-110 | Controles TOC inicializan antes del fetch; carga progresiva por módulo, timeout 10 s, avisos locales y estado role=status. Harness y sintaxis PASS; browser test pendiente. |

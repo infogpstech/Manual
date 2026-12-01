@@ -1811,3 +1811,14 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Al terminar de construir el grupo del módulo actual, volver a resolver hash y foco sin esperar a los otros módulos. Preservar reduced-motion, manejo de foco, apertura de paneles y sub-TOC M3.
 - Respaldo: navigation.js blob cb77a0e197792c854ebfb2bb5fb22ca4f3afa81f.
 - Estado: auditoría y diseño completados; sin cambios JS en este commit.
+
+
+### MAN-UX-PERF-110 — implementación de TOC no bloqueante
+- Se convirtió el callback DOMContentLoaded en síncrono y se registraron primero toggle, TOC, clic exterior, Escape, resize, hashchange y popstate.
+- Después se inicia loadTOC() de forma asíncrona; el menú y sus controles funcionan antes de recibir cualquier respuesta fetch.
+- Se crean diez grupos placeholder en orden 1–10 y se rellenan progresivamente conforme responde cada módulo.
+- Cada fetch usa timeout individual de 10 segundos con AbortController y Promise.race. Un fallo/timeout deja enlace directo al módulo y aviso local; se agrega resumen role=status al final.
+- El estado de carga también usa role=status y aria-busy en el TOC.
+- El hash/foco del módulo actual se resuelve al terminar su grupo, sin esperar a los demás; se preservan sub-TOC M3, foco y reduced-motion.
+- **Prueba harness:** con diez fetch pendientes, toggle y listeners estaban registrados y el menú abrió; placeholders 1–10 visibles. Al simular un timeout, un error de red y ocho respuestas exitosas, ocho grupos se poblaron, dos quedaron con aviso, se mostró resumen role=status y aria-busy pasó a false.
+- Sintaxis V8 PASS. No se ejecutó navegador real ni medición de red en navegador.

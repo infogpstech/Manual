@@ -1337,3 +1337,17 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Error | role=status tras completar todos | aviso local por módulo y resumen |
 | Hash inicial | se resuelve tras todos los fetch | resolver al construir grupo del módulo actual |
 | Foco/reduced-motion | implementados | preservar |
+
+
+## MAN-CP-UX-AUD-110 — resultado de TOC no bloqueante
+| Prueba | Resultado |
+|---|---|
+| Controles antes del primer fetch | PASS |
+| Menú abre con fetch pendiente | PASS |
+| Grupos placeholder en orden | 1–10 PASS |
+| Timeout individual 10 s | Simulado PASS; AbortController ejecutado |
+| Error de red aislado | PASS |
+| Otras respuestas progresan | 8/10 grupos poblados mientras dos fallan |
+| Estado role=status / aria-busy | PASS |
+| Sintaxis V8 | PASS |
+| Browser/red lenta real | Pendiente |

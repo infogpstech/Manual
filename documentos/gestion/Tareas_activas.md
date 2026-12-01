@@ -632,3 +632,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Preservar reduced-motion, manejo de foco, apertura de paneles y sub-TOC M3.
 - Respaldo: navigation.js cb77a0e197792c854ebfb2bb5fb22ca4f3afa81f.
 - Pruebas: sintaxis, orden listeners-before-fetch, test simulado con fetch pendiente, timeout y error por módulo; browser real pendiente.
+
+
+### MAN-UX-PERF-083 — resultado de implementación
+- Estado: refactor estático y harness simulado completados; browser test real pendiente.
+- DOMContentLoaded ya no espera fetch; controles/listeners se registran antes de loadTOC.
+- TOC progresivo con diez grupos placeholder en orden 1–10.
+- Timeout por módulo de 10 segundos; errores aislados con aviso local y resumen role=status.
+- Harness: diez fetch pendientes y controles activos; menú abre; timeout de un módulo, error de red en otro y ocho respuestas exitosas; ocho grupos cargados y dos avisos; aria-busy false al finalizar.
+- Sintaxis V8 PASS.
+- Pendiente: navegador real con red lenta y verificación de interacción.

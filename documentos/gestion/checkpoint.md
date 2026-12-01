@@ -1,12 +1,3 @@
-### MAN-CP-UX-AUD-080 — contenedores de texto vacíos
-- Fecha: 2026-12-01. Búsqueda estática de contenedores `.text-block` sin contenido en M1–M10.
-- M2: un bloque vacío en línea 300, inmediatamente después de la imagen `m1_modelos_de_gps_y_sus_funciones_11.png`.
-- M5: dos bloques vacíos, líneas 166 y 289; uno sigue a la imagen de prevención de accidentes y otro a la secuencia de imágenes de desmontaje.
-- No se localizaron encabezados, enlaces o botones vacíos ni imágenes sin src en esta comprobación.
-- **Impacto:** marcado/espaciado innecesario y ruido estructural; posible residuo de edición. No se elimina hasta verificar que no funciona como separador intencional.
-- **Estado:** análisis estático; sin cambios HTML. Siguiente: revisar efecto visual y retirar únicamente si no cumple función de espaciado.
-
-
 ### MAN-CP-UX-AUD-081 — verificación de rutas locales HTML
 - Fecha: 2026-12-01. Se comprobaron 144 referencias locales href/src en index.html y M1–M10 contra el árbol actual de la rama.
 - Resultado: 144 destinos existentes; 0 rutas de archivo locales rotas.
@@ -268,3 +259,14 @@
 - Plan: Plan_implementacion_UX019.md.
 - Estado: checkpoint de inicio; sin cambios JS.
 - Siguiente: refactorizar inicialización, ejecutar harness de fetch pendiente/lento/fallido y revisar diff.
+
+
+### MAN-CP-UX-AUD-110 — TOC no bloqueante implementado
+- Fecha: 2026-12-01. Commit de inicio: 42b948dea24963a189954acf14d01ef1cf10ce6e. Rama: redesign/manual-ux-2026-11-30.
+- DOMContentLoaded ahora es síncrono; listeners de toggle, TOC, Escape, clic exterior, resize, hashchange y popstate se registran antes de fetch.
+- loadTOC inicia después; diez grupos placeholder mantienen orden 1–10 y se rellenan progresivamente.
+- Timeout individual 10 s con AbortController/Promise.race; cada fallo conserva enlace directo y aviso local; resumen role=status y aria-busy.
+- Hash/foco del módulo actual se resuelve al completar su grupo; sub-TOC M3, reduced-motion y foco accesible preservados.
+- Harness: diez fetch pendientes, controles activos y menú abierto; un timeout, un error de red y ocho respuestas exitosas; ocho grupos cargados, dos avisos, resumen role=status, aria-busy false.
+- Sintaxis V8 PASS. Browser/red lenta real pendiente.
+- Siguiente: Code Review del refactor y continuar con backlog UX.
