@@ -2327,3 +2327,13 @@ Se añaden en M4 dos subsecciones basadas en Parte VII §7.6–7.7: distribució
 **Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** c27be2dcf99386a7b709f9122b955d5e83c129ed.
 
 Se audita M4 sección 20 «Estándares de Calidad y Protocolo de Entrega»: actualmente contiene únicamente el bloque «Fotos de Certificación» con tres elementos (toma de energía, corte de motor y tierra chasis). La Parte VII §8.8 define un checklist de cinco bloques y no se encontró una copia completa en M1–M10. Se decide documentar la propuesta de incorporarlo una sola vez en M4 sección 20, manteniendo las explicaciones temáticas en sus módulos y evitando duplicar el checklist. Respaldo M4: blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01. Sin cambios HTML en este checkpoint.
+
+
+### MAN-CP-UX-AUD-150 — implementación del checklist único 8.8
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit de implementación:** be42bd44d32db158ce4baa97ad37340b2263bcd4.
+
+Se incorpora en M4 sección 20 «Estándares de Calidad y Protocolo de Entrega», después de «Fotos de Certificación», el checklist de Parte VII §8.8 con cinco bloques: pruebas manuales (6 puntos), dispositivo/componentes (6), reinstalación de paneles (5), inspección visual (5), herramientas/limpieza (5); total 27 puntos. Se conserva la condición «cuando aplique» para bloqueo, apertura, botón de pánico y periféricos. No se añaden métodos de prueba ni criterios fuera de la fuente.
+
+**Respaldo y revisión:** M4 original blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01. Al retirar únicamente el bloque nuevo, el archivo coincide exactamente con el respaldo. Se verifican 8 IDs, 0 duplicados, 0 desbalances de etiquetas, cinco encabezados de bloque y 27 elementos de lista. CSS, JS, imágenes, IDs y navegación no se modifican.
+
+**Estado:** revisión estática favorable; GitHub Pages y prueba real de navegador responsive/teclado pendientes.

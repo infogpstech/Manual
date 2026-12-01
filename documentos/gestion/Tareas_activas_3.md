@@ -65,3 +65,13 @@
 - **Respaldo:** modulo4.html blob SHA cb10dc735cd2bd3e010e082a5e8247b8af39cf01, commit base c27be2dcf99386a7b709f9122b955d5e83c129ed.
 - **Restricciones:** no repetir las casillas en M3/M6/M8 ni añadir métodos de prueba nuevos; conservar el contenido didáctico en sus módulos y usar solo los puntos de 8.8. El bloque de herramientas/limpieza será resumen de control, no reemplazo del desarrollo de M6.
 - **Plan:** documentos/gestion/Plan_implementacion_UX037.md.
+
+
+## Resultado MAN-UX-EDT-142 — checklist único 8.8
+- **Estado:** checklist implementado en M4 sección 20; revisión estática PASS; GitHub Pages y navegador real pendientes.
+- **Contenido:** cinco bloques y 27 puntos: pruebas manuales (6), dispositivo/componentes (6), reinstalación de paneles (5), inspección visual (5), herramientas/limpieza (5).
+- **Ubicación:** después de «Fotos de Certificación» dentro de «20. Estándares de Calidad y Protocolo de Entrega».
+- **Comparación inversa:** al retirar el bloque agregado, M4 coincide exactamente con el respaldo blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01.
+- **Revisión estática:** 8 IDs existentes, 0 duplicados, 0 desbalances de etiquetas; se añadieron 5 encabezados y 27 ítems. No se modificaron CSS, JS, imágenes, IDs ni navegación.
+- **Commit:** be42bd44d32db158ce4baa97ad37340b2263bcd4.
+- **Pendiente:** Pages y prueba de navegador responsive/teclado; mantener tarea abierta hasta registrar resultado.

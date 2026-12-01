@@ -19,3 +19,11 @@ No añadir métodos de prueba, valores eléctricos, pinouts, pasos de relés, pr
 
 ## Verificación
 Comparar con el respaldo; verificar cinco bloques y todos los puntos de origen; IDs únicos y balance de etiquetas; Code Review de duplicación y trazabilidad; GitHub Pages y navegador real cuando el entorno lo permita.
+
+
+## Resultado de implementación — MAN-CP-UX-AUD-150
+El checklist de Parte VII §8.8 quedó incorporado una sola vez en M4 sección 20, después de «Fotos de Certificación». Incluye cinco bloques y 27 puntos. No se replicó en M3, M6 ni M8. M6 mantiene su desarrollo de higiene/limpieza; M8 mantiene diagnóstico; M3 conserva registro documental.
+
+**Respaldo:** blob original M4 cb10dc735cd2bd3e010e082a5e8247b8af39cf01. **Comparación inversa:** PASS al retirar el bloque agregado. **Revisión estática:** 8 IDs, 0 duplicados, 0 desbalances de etiquetas; 5 headings y 27 items. Sin cambios CSS/JS/medios/navegación.
+
+**Estado:** implementación y revisión estática completadas; GitHub Pages y prueba real responsive/teclado pendientes.

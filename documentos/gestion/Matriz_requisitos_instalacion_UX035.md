@@ -61,3 +61,7 @@ La auditoría se basa en contenido textual y estructura de headings/acordeones. 
 
 ## Actualización de cobertura — MAN-CP-UX-AUD-148
 M4 ya incorpora los criterios textuales de Parte VII §7.6–7.7 para tendido/protección del cableado y ubicación/fijación del GPS. M3 ya enumera los campos de registro de instalación de Parte VII §8.3. La matriz permanece como documento de trazabilidad; no se añadieron instrucciones técnicas fuera de la fuente.
+
+
+## Actualización — MAN-CP-UX-AUD-150
+El checklist 8.8 quedó incorporado una sola vez en M4 sección 20. Consta de cinco bloques y 27 puntos. La sección 8.9 continúa tratándose como fuente de criterios editoriales, no como una segunda lista. No se replicó el checklist en otros módulos.

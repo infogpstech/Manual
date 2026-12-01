@@ -1511,3 +1511,10 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 - M3: se enumeran IMEI, SIM, funciones instaladas, observaciones y condiciones particulares (§8.3).
 - M4 §13 tierra/terminales se conserva sin duplicación.
 - Comparación inversa y revisión estática PASS; build Pages/browser pendientes.
+
+
+## MAN-CP-UX-AUD-150 — checklist 8.8 implementado
+- El checklist de Parte VII §8.8 se incorpora una sola vez en M4 sección 20, después de «Fotos de Certificación».
+- Cinco bloques, 27 puntos; se conservan las condiciones «cuando aplique».
+- No se replica en M3/M6/M8; M6 mantiene explicación de limpieza, M8 diagnóstico y M3 registro.
+- Comparación inversa PASS; 8 IDs, 0 duplicados y 0 desbalances de etiquetas. Pages/browser pendientes.

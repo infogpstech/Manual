@@ -630,3 +630,6 @@
 
 
 | 2026-12-01 | modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX037.md, checkpoint.md | MAN-CP-UX-AUD-149 / MAN-UX-EDT-142 | Checkpoint de inicio para incorporar el checklist 8.8 una sola vez en M4 sección 20. Se registra respaldo exacto; sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX037.md, checkpoint.md | MAN-CP-UX-AUD-150 / MAN-UX-EDT-142 | Se incorpora el checklist 8.8 una sola vez en M4 sección 20: cinco bloques, 27 puntos. Comparación inversa y revisión estática PASS; Pages/browser pendientes. |

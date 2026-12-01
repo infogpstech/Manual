@@ -130,3 +130,12 @@
 - Respaldo exacto M4: blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01.
 - Propuesta: incorporar 8.8 una sola vez en M4 sección 20, con sus cinco bloques; no copiar casillas a M3/M6/M8.
 - Sin cambios HTML. Siguiente: añadir checklist fiel a la fuente y verificar que las cinco secciones estén completas y no se dupliquen.
+
+
+### MAN-CP-UX-AUD-150 — checklist único 8.8
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: be42bd44d32db158ce4baa97ad37340b2263bcd4.
+- Se incorpora el checklist de Parte VII §8.8 en M4 sección 20, después de «Fotos de Certificación».
+- Cinco bloques y 27 puntos: pruebas manuales 6; dispositivo/componentes 6; reinstalación de paneles 5; inspección visual 5; herramientas/limpieza 5.
+- Se mantienen condiciones «cuando aplique». No se añaden métodos de prueba ni requisitos externos a la fuente.
+- Comparación inversa contra respaldo cb10dc735cd2bd3e010e082a5e8247b8af39cf01: PASS. 8 IDs, 0 duplicados, 0 desbalances de etiquetas; CSS/JS/medios/navegación intactos.
+- Pages y navegador real pendientes; MAN-UX-EDT-142 permanece abierta hasta verificaciones.

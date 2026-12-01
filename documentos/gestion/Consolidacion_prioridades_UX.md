@@ -161,3 +161,10 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - M3 incorpora campos mínimos de registro de instalación desde Parte VII §8.3 (IMEI, SIM, funciones, observaciones y condiciones particulares).
 - Respaldo y comparación inversa PASS; sin cambios CSS/JS/medios/IDs.
 - Build Pages y navegador real pendientes; MAN-UX-EDT-141 permanece abierta.
+
+
+### MAN-CP-UX-AUD-150 — checklist post instalación
+- El checklist de Parte VII §8.8 quedó incorporado una sola vez en M4 sección 20, después de las fotos de certificación.
+- Contiene cinco bloques y 27 puntos; no se repite en M3/M6/M8.
+- M6 mantiene el desarrollo completo de higiene/limpieza; M8 conserva diagnóstico; M3 conserva registro documental.
+- Comparación inversa y revisión estática PASS; Pages/browser pendientes.
