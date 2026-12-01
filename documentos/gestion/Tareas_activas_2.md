@@ -57,3 +57,10 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Hallazgos:** fuente ©2026 vs tabla/footer M1 ©2025; falta reproducir/decidir dedicatoria, agradecimientos e introducción; definición de triangulación debe precisarse; siete competencias no están trazadas una por una; glosario web difiere del fuente y tiene numeración 14→16 y 17 duplicado.
 - **Contenido sin fuente identificada:** comandos SMS genéricos, A-GPS/LBS detallado, magnitudes/PWM y regla «Use siempre Add-a-Fuse»; buscar procedencia en Partes II–VII/fichas OEM.
 - **Pendientes:** verificar concepto de «polling», tratamiento de datos de instalación, inmovilización remota y afirmación de apagado seguro; no editar M1 hasta cerrar auditoría global.
+
+
+### MAN-SRC-011-F — modelos GPS, pinouts e imágenes de Parte I (avance)
+- **Estado:** cotejadas líneas 139–175 y hoja visual de 14 imágenes legibles contra M2.
+- **Discrepancias críticas:** rango de alimentación GV300W/GV310LAU texto 8–36 V vs etiquetas visuales que parecen indicar 8–32 V; GV58 tiene IO programables pero M2 los presenta como funciones fijas; GV75W imagen muestra 11 conductores y M2 solo documenta cuatro; recomendación de eliminar conector sin respaldo OEM; IP67 no confirmado por texto fuente; conexión GND primero sin fuente.
+- **Pendientes:** verificar fichas OEM por modelo/revisión, mapear imagen a pinout y funciones, revisar los 14 medios individualmente, y validar todas las funciones que requieren programación.
+- **No se modificó M2 ni se alteró ningún pinout.
