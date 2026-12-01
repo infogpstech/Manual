@@ -543,3 +543,21 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | `assets/js/navigation.js` | `scrollIntoView` usa smooth explícito | Consultar `prefers-reduced-motion` y adaptar behavior |
 | `assets/js/main.js` | `openSection` también usa smooth explícito | Aplicar helper compartido o lógica equivalente |
 | CSS | reduce smooth en html, no controla opciones JS explícitas | Test de preferencia y navegación |
+
+
+### MAN-UX-AUD-019 — asociación accordion/panel
+| Módulo | Acordeones | Pairs cuestionables (análisis aproximado) |
+|---|---:|---:|
+| M1 | 3 | 0 |
+| M2 | 4 | 0 |
+| M3 | 1 | 0 |
+| M4 | 4 | 0 |
+| M5 | 4 | 0 |
+| M6 | 3 | 0 |
+| M7 | 5 | 0 |
+| M8 | 1 | 0 |
+| M9 | 2 | 0 |
+| M10 | 3 | 0 |
+| Total | 29 | 0 |
+
+*Comprobación textual aproximada, no prueba DOM/browser.
