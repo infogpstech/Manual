@@ -1405,3 +1405,12 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | M4 | m2_uso_de_terminales_remachables_4.png | Conector de empalme prensado | Detalle de un conector de empalme prensado que une dos conductores del arnés debajo del tablero. |
 | M4 | m2_uso_de_terminales_remachables_7.png | Batería y bornes | Vista superior de la batería del vehículo, con los bornes positivo y negativo conectados y el arnés de cables junto a ella. |
 | M7 | m2_configuracion_del_relee_4.png | Duplicado de conector azul de relé | Mismo alt que M4 terminales 2; archivos idénticos SHA-256. |
+
+
+## MAN-CP-UX-AUD-117 — resultado alt
+| Módulo | Alt añadidos | src modificados | Alt vacíos |
+|---|---:|---:|---:|
+| M3 | 2 | 0 | 0 |
+| M4 | 5 | 0 | 0 |
+| M7 | 1 | 0 | 0 |
+| **Total** | **8** | **0** | **0** |

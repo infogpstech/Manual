@@ -59,7 +59,7 @@ Desbloquear fuente (Lote A), iniciar cotejo trazable por fragmentos recuperables
 | P1 | Corregir 16 enlaces «Volver al Índice» | Completado estáticamente: 19 enlaces unificados en MAN-104; browser pendiente | Validación navegador |
 | P1 | Asignar ID a 9 paneles y type=button a 30 acordeones/10 toggles | Completado estáticamente en MAN-102/MAN-113; runtime aria-controls pendiente | Navegador/lector de pantalla |
 | P1 | Corregir foco del menú, reduced-motion y orden de inicialización previo al fetch | Implementado y harness simulado aprobado en MAN-097/107/110; browser pendiente | Pruebas de teclado y red lenta |
-| P1 | Añadir alt a 8 imágenes informativas | Ocho PNG inspeccionados visualmente; propuestas listas en MAN-116 | Aplicar alt y verificar 8/8 |
+| P1 | Añadir alt a 8 imágenes informativas | Ocho alt aplicados y verificados estáticamente en MAN-117 | Browser/lector de pantalla |
 | P2 | Normalizar headings en M2/M3/M4/M5/M7/M8 | Saltos y encabezados extensos | Mapa semántico editorial |
 | P2 | Revisar tablas a 320/375 px y contraste de estados secundarios | Sin pruebas visuales/browser | Navegador autorizado |
 | P2 | Evaluar 3 bloques vacíos y 2 activos sin referencia HTML | No se ha confirmado función/uso externo | Inspección visual y rastreo CSS/JS |

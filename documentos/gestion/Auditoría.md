@@ -1890,3 +1890,12 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
   - M4 terminales 4: "Detalle de un conector de empalme prensado que une dos conductores del arnés debajo del tablero."
   - M4 terminales 7: "Vista superior de la batería del vehículo, con los bornes positivo y negativo conectados y el arnés de cables junto a ella."
 - Estado: inspección visual y propuestas completadas; implementación HTML pendiente.
+
+
+### MAN-UX-IMG-117 — implementación de alt
+- Se añadieron ocho atributos alt basados en la inspección visual documentada en MAN-UX-IMG-116.
+- M3: dos imágenes de inspección exterior del vehículo.
+- M4: secuencia de empalme Wester corto, caja de fusibles con empalme señalado, conector azul de relé con nota L200, conector de empalme prensado y batería con bornes.
+- M7: conector azul de relé con nota L200; archivo idéntico al utilizado en M4 y con el mismo alt.
+- Pruebas estáticas: 8/8 imágenes objetivo con alt no vacío; src sin cambios; cero imágenes objetivo sin alt.
+- No se alteraron tamaños, clases, orden, enlaces ni texto técnico.

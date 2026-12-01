@@ -530,3 +530,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-116 / MAN-UX-IMG-116 | Se inspeccionan ocho PNG mediante artifact; se documentan alt precisos y duplicado exacto entre M4/M7. |
+
+
+| 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, modulos/modulo7.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-117 / MAN-UX-IMG-117 | Se añaden alt descriptivos a ocho imágenes informativas de M3/M4/M7; src y demás atributos preservados. |

@@ -681,3 +681,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run de extracción 46716821513 completado; ocho PNG y manifiesto SHA-256 recuperados.
 - Se identificó duplicado exacto entre M4 m2_uso_de_terminales_remachables_2.png y M7 m2_configuracion_del_relee_4.png; el alt será igual en ambos.
 - No se ha reemplazado ni movido ninguna imagen.
+
+
+### MAN-UX-IMG-073 — resultado de implementación
+- Estado: alt aplicados y verificación estática completada.
+- Ocho imágenes objetivo tienen alt descriptivo no vacío.
+- Los src y demás atributos se conservaron.
+- El duplicado exacto M4/M7 tiene el mismo alt en ambos usos.
+- Pendiente: prueba visual de accesibilidad/lector de pantalla en navegador.

@@ -33,3 +33,10 @@ Añadir únicamente el atributo alt a los ocho elementos img. No cambiar src, or
 
 ## Aceptación
 Ocho imágenes informativas con alt concreto, fiel a su contenido visual y coherente con el contexto.
+
+## Resultado de implementación — 2026-12-01
+- Se añadieron los ocho alt propuestos tras inspección visual.
+- Verificación: M3 2/2, M4 5/5, M7 1/1; total 8/8.
+- Todos los alt son no vacíos; src y demás atributos se conservaron.
+- Duplicado M4/M7 conserva alt idéntico.
+- Lector de pantalla/navegador real pendiente.

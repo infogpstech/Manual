@@ -1,12 +1,3 @@
-### MAN-CP-UX-AUD-087 — parser HTML/CSS y syntax check JS
-- Fecha: 2026-12-01. Se procesó el artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare contra rama actual confirma que solo variaron archivos de gestión, no los archivos del sitio.
-- `lxml/libxml2 HTMLParser(recover=False)`: 0 errores de parseo en index.html y M1–M10. Límite: no es parser/validador HTML5 de conformidad.
-- `tinycss2`: 0 errores de parseo en `assets/css/style.css`.
-- `node --check`: 3 scripts JS pasan sintaxis (`main.js`, `navigation.js`, `image-layout.js`).
-- **Estado:** validación estática A/B ampliada; no se ejecutó runtime por bloqueo de Chromium local. Sin cambios funcionales.
-- Siguiente: conservar validador HTML5 y pruebas de runtime como pendientes; completar revisión semántica/visual y mantener C–F bloqueadas hasta entorno autorizado.
-
-
 ### MAN-CP-UX-AUD-088 — consolidación de backlog MAN-069–087
 - Fecha: 2026-12-01. Se actualizó `Consolidacion_prioridades_UX.md` con el estado de fuentes, validación estática y bloqueo de navegador, y se priorizaron hallazgos recientes.
 - Se separaron P0 técnicos/OEM, P1 de cobertura editorial y UX funcional, P2 semántica/recursos y P3 regresión/pulido.
@@ -277,3 +268,13 @@
 - M4 m2_uso_de_terminales_remachables_2.png y M7 m2_configuracion_del_relee_4.png son byte-idénticos; mismo alt propuesto.
 - No se modificó ningún HTML ni imagen en este commit.
 - Siguiente: añadir los ocho atributos alt y verificar que sean precisos y no cambien otros atributos.
+
+
+### MAN-CP-UX-AUD-117 — alt de ocho imágenes implementados
+- Fecha: 2026-12-01. Commit de inicio: 58673f2ad6e31e3c7665b2672ed59477a636d2e2. Rama: redesign/manual-ux-2026-11-30.
+- Se añadieron ocho atributos alt basados en inspección visual.
+- M3: 2/2; M4: 5/5; M7: 1/1. Total 8/8.
+- src y demás atributos sin cambios; duplicado M4/M7 tiene alt idéntico.
+- Pruebas estáticas PASS: 8/8 alt no vacíos, cero imágenes objetivo sin alt.
+- Lector de pantalla/browser real pendiente.
+- Siguiente: Code Review y continuar con el siguiente hallazgo del backlog.
