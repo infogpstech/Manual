@@ -297,3 +297,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Módulo 10:** validar cada afirmación VAG, Toyota/Lexus y BMW/Mini por modelo/año y documento OEM; revisar especialmente sleep, baterías auxiliares y tiempos de actividad.
 - **Navegación:** comprobar el destino #intro_manual_borrador_i de los enlaces de M8/M9 y añadir retorno coherente en M10 si el diseño lo requiere.
 - **Aceptación:** cotejo fuente por párrafo/tabla, referencias precisas, revisión técnica autorizada y pruebas de navegador/responsive. No cerrar los módulos hasta completar evidencia.
+
+
+### MAN-SRC-009 — Módulo 8: diagnóstico de descarga de batería
+- **Estado:** brecha confirmada en HTML; pendiente determinar la fuente primaria del material complementario `Texto pegado.txt`.
+- Verificar su correspondencia exacta con Parte VII DOCX/PDF, versión, páginas, tablas e imágenes.
+- Comparar por separado: diagnóstico GPS, consumo de batería interna, consumo parasitario del vehículo, batería automotriz, sistema de carga y diagnóstico externo.
+- Revisar y no publicar el criterio «±0,60 mA» como descarte: carece de definición reproducible y fundamento documentado.
+- Validar por modelo/firmware el umbral del 20 % y la lógica de carga interna de GV310LAU, GV58LAU y GV75W.
+- Revisar seguridad de medición en serie, uso de pinza DC, tiempo de reposo, estrategia de carga inteligente y prueba temporal bajo ignición.
+- No editar M8 hasta que el cotejo de fuente, la estructura y la aprobación técnica estén completos.
