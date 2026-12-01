@@ -2467,3 +2467,13 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 - Code Review estático: 0 blocking issues detectados; 0 non-blocking issues detectados; 0 nitpicks detectados dentro del alcance.
 - No se afirma prueba de navegador ni build Pages. La verificación visual responsive/teclado permanece para QA final.
 - Estado de MAN-UX-PRESABERES-002: implementación y revisión estática completadas; pendiente QA de navegador global.
+
+
+## MAN-UX-TOOLS-003 — cotejo de herramientas y figuras de Parte I — 2026-12-01
+| Archivo / recurso | Líneas / sección | Hallazgo | Dependencias | Impacto |
+|---|---|---|---|---|
+| modulos/modulo5.html | 30–118; panel m1_herramientas_necesarias | M5 presenta desarmadores, probador de línea y herramientas manuales. La sección no incluye el multímetro digital ni una figura de este instrumento, aunque el DOCX Parte I, capítulo III, lo presenta como la primera herramienta especializada. | DOCX Parte I capítulo III; recursos image13.png (multímetro) y image14.jpeg (probador de línea); assets m1_herramientas_necesarias_1.png–_6.png. | Cobertura visual/textual incompleta en el apartado de herramientas. |
+| assets/images/ | Inventario de assets | Seis recursos m1_herramientas_necesarias_1.png–_6.png existen y M5 los referencia: el primero es probador de línea; los restantes cubren desarmadores y herramientas manuales. No se encontró un archivo con nombre de multímetro ni una referencia de imagen de multímetro en los diez módulos. | M5 HTML y listado real de assets/images en la rama. | La figura de multímetro fuente no está integrada en el sitio; no debe sustituirse por una imagen de herramienta distinta. |
+| modulos/modulo3.html | 180–210 | M3 describe medición de voltaje con multímetro y probador de línea en la inspección del vehículo, pero la figura de multímetro pertenece temáticamente al apartado de herramientas de M5; no se debe duplicar sin justificación. | M3 preparación/inspección; M5 herramientas; DOCX Parte I capítulos III y V. | Riesgo de dispersar la misma herramienta en secciones no correspondientes. |
+
+**Alcance autorizado:** recuperar la presentación del multímetro digital en M5 y asociar la figura original image13.png solo cuando el recurso pueda incorporarse sin alterar su integridad. La imagen image14.jpeg representa un probador de línea, ya cubierto por el recurso existente m1_herramientas_necesarias_1.png; se mantiene como referencia comparativa, no se duplica. La descripción funcional debe cotejarse y redactarse sin reproducir indicaciones de medición potencialmente peligrosas sin revisión técnica; en particular, no añadir instrucciones de medición de corriente en serie ni pruebas sobre circuitos energizados. No se modifica M3 en esta tarea.
