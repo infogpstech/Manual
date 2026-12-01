@@ -526,3 +526,12 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Reduced motion | CSS limita smooth en html, JS `scrollIntoView` conserva smooth | Revisar JS según media preference |
 | Contraste | Sin comprobación automatizada | WCAG con herramienta real |
 | Panel lateral | fixed/backdrop/scroll-lock | Android/browser, foco y scroll |
+
+
+### MAN-UX-AUD-017 — alt y IDs
+| Tipo | Resultado |
+|---|---|
+| Imágenes con atributo alt ausente | 8 (M3:2, M4:5, M7:1) |
+| Iconos de advertencia con alt vacío | 10; probablemente decorativos, validar redundancia del texto |
+| IDs duplicados | No detectados en M1–M10 por análisis estático |
+| Conteo de imágenes M1 | Extracción previa incompleta; cifra descartada |
