@@ -531,3 +531,10 @@
 - Los fragmentos `#...` se evaluaron por separado; permanecen los 16 enlaces «Volver al Índice» sin destino local registrados en CP-078.
 - **Límite:** comprobación estática del árbol; no valida carga HTTP, mayúsculas/minúsculas del servidor, permisos, MIME ni comportamiento del navegador.
 - **Estado:** revisión estática de rutas completada; sin cambios. Siguiente: conservar este resultado como línea base y validar en navegador durante UX013-C.
+
+
+### MAN-CP-UX-AUD-082 — asociación estructural de acordeones
+- Fecha: 2026-12-01. Se verificó en M1–M10 la estructura de cada botón `.accordion` y su elemento hermano inmediato.
+- Resultado: 30 botones accordion; los 30 están seguidos inmediatamente por un elemento `.panel`. No se detectaron asociaciones botón/panel incorrectas en esta pasada.
+- Se mantienen 9 paneles sin ID (M6:3, M7:3, M10:3), por lo que la estructura existe pero `main.js` no puede asignar `aria-controls` a esos nueve casos.
+- **Estado:** comprobación estática favorable para asociación estructural; sin cambios HTML/JS. Siguiente: asignar IDs únicos y comprobar relación ARIA después de corrección en navegador.

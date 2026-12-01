@@ -418,3 +418,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-NAV-081 — prueba de navegación en navegador
 - **Estado:** integridad estática de archivos favorable (144/144); runtime pendiente.
 - Mantener pruebas de carga HTTP, MIME, navegación entre módulos, recarga y fallos de fetch en UX013-C. No reabrir correcciones de rutas de archivo salvo que el navegador revele fallos.
+
+
+### MAN-UX-SEM-082 — completar relación ARIA de acordeones
+- **Estado:** estructura adyacente 30/30 correcta; nueve IDs pendientes.
+- Asignar IDs estables y únicos a los nueve paneles sin ID en M6/M7/M10; mantener la adyacencia botón/panel.
+- Validar que cada botón exponga `aria-controls` correcto y que `aria-expanded` cambie al abrir/cerrar.

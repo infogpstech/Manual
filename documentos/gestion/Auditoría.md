@@ -1605,3 +1605,7 @@ No se detectaron encabezados, enlaces o botones vacíos ni imágenes sin src. Lo
 
 ### MAN-UX-NAV-081 — integridad de rutas locales
 Se verificaron 144 referencias locales `href/src` en `index.html` y M1–M10 contra el árbol de la rama: 144 destinos existen, sin rutas locales de archivo rotas. Los fragmentos se excluyeron y se mantienen como hallazgo separado MAN-UX-NAV-078. No se validó carga en navegador/servidor. Sin cambios.
+
+
+### MAN-UX-SEM-082 — asociación acordeón/panel
+Se comprobaron los 30 botones `.accordion` de M1–M10: todos tienen un elemento `.panel` inmediatamente después; no se detectó asociación incorrecta. Nueve paneles carecen de ID (M6/M7/M10), hallazgo que impide que `main.js` genere `aria-controls`. Sin cambios; ver MAN-UX-SEM-063.

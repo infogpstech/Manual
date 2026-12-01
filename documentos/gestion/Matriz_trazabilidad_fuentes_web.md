@@ -1042,3 +1042,14 @@ Hallazgo estático; confirmar función de espaciado antes de eliminar.
 | index.html + M1–M10 | 144 | 144 | 0 |
 
 Los fragmentos hash no forman parte de esta comprobación; ver MAN-CP-UX-AUD-078. La verificación no sustituye una prueba HTTP/browser.
+
+
+## MAN-CP-UX-AUD-082 — estructura de acordeones
+| Criterio | Resultado |
+|---|---:|
+| Botones accordion M1–M10 | 30 |
+| Seguidos por panel inmediato | 30/30 |
+| Asociación estructural incorrecta detectada | 0 |
+| Paneles sin ID | 9 (M6:3, M7:3, M10:3) |
+
+La adyacencia es correcta; la relación ARIA sigue incompleta por falta de IDs.

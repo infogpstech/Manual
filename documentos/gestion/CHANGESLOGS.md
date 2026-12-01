@@ -430,3 +430,6 @@
 
 
 | 2026-12-01 | `index.html`, M1–M10; árbol Git | MAN-CP-UX-AUD-081 / MAN-UX-NAV-081 | Verificación de 144 rutas locales href/src: 144 destinos existentes, 0 rotas. Fragmentos hash excluidos y registrados por separado. Sin cambios. |
+
+
+| 2026-12-01 | M1–M10, `assets/js/main.js`; matriz | MAN-CP-UX-AUD-082 / MAN-UX-SEM-082 | Confirmados 30/30 acordeones con panel inmediato; cero asociaciones estructurales incorrectas. Persisten 9 paneles sin ID y sin aria-controls generado. Sin cambios. |
