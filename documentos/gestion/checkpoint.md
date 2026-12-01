@@ -376,3 +376,11 @@
 - GitHub devolvió status checks vacíos y cero workflow runs asociados. No hay evidencia de CI ejecutado ni de aprobación automatizada.
 - El workflow actual no se activa con cambios ordinarios HTML/CSS/JS; únicamente manual o al modificar su propio YAML.
 - Sin cambios funcionales. Siguiente: ampliar la auditoría de contenido/recursos y preparar las tareas UX013 con validadores externos reproducibles cuando estén disponibles.
+
+
+### MAN-CP-UX-AUD-065 — recuperación de presentaciones del Módulo 1
+- Fecha: 2026-12-01. Library search localizó tres presentaciones PPTX del Módulo 1 y `Modulo 1.pdf`.
+- Los extractos indexados corroboran protocolo/orden, recepción/inspección, seguridad del área, pertenencias/evidencia, preinstalación, batería, voltaje 12/24 V, relé y tipos de cable.
+- Las presentaciones se consultaron por fragmentos de texto; no se completó inspección visual integral de todas las diapositivas. La información técnica sensible sigue bloqueada para validación experta.
+- Búsquedas dirigidas a II–VII no localizaron fuentes adicionales; esto no demuestra inexistencia fuera de Library.
+- No se modificó HTML. Siguiente: profundizar cotejo de presentación 2/3 contra M3/M5/M7 y seguir recuperación de fuentes II–VII.

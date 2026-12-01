@@ -379,3 +379,6 @@
 
 
 | 2026-12-01 | Commit `59db77d1f9e60e8d6768157307fee393c14c3b6c`; GitHub Actions | MAN-CP-UX-AUD-064 / MAN-UX-CI-064 | Consulta CI: sin status checks ni workflow runs asociados; no existe evidencia de validación automatizada para el commit. Sin cambios de código. |
+
+
+| 2026-12-01 | Library: tres PPTX de Módulo 1 y `Modulo 1.pdf`; matriz | MAN-CP-UX-AUD-065 / MAN-SRC-065 | Recuperadas fuentes complementarias de Módulo 1: protocolo/orden, recepción/inspección y preinstalación. No se localizaron fuentes II–VII en búsquedas dirigidas. Sin cambios en HTML. |

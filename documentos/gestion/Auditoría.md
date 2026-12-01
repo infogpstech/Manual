@@ -1434,3 +1434,17 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Se consultaron ejecuciones de workflow asociadas al commit: no se devolvieron ejecuciones.
 - Esto es consistente con la configuración localizada: el workflow existente se dispara manualmente o cuando se modifica el propio YAML, no por cambios HTML/CSS/JS/documentación ordinaria.
 - **Resultado:** no hay evidencia de CI ejecutado para esta rama/commit. No interpretar la ausencia de checks como aprobación. No se realizaron cambios funcionales.
+
+
+### MAN-SRC-065 — recuperación de presentaciones fuente del Módulo 1
+**Fuentes localizadas en Library:**
+- `Modulo1_Presentacion_1_Protocolo_y_Orden.pptx` (1,672,743 bytes).
+- `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx` (8,811,538 bytes).
+- `Modulo1_Presentacion_3_Pre_Instalacion.pptx` (4,136,556 bytes).
+- `Modulo 1.pdf` (6,494,549 bytes).
+
+**Resultado de lectura:** los extractos recuperados de las presentaciones corroboran contenido complementario para Módulo 1: secuencia de recepción e inspección (11 pasos), comprobación del área de trabajo, inspección interior/exterior, registro de pertenencias/daños, batería y configuraciones serie/paralelo, identificación 12/24 V, selección de relé y tipos de cable. La presentación 3 explicita la postura de no desconectar batería como procedimiento general; el tema sigue sujeto a validación técnica antes de editar.
+
+**Límite:** las búsquedas de Library dirigidas a módulos/partes II–VII devolvieron únicamente estos tres PPTX del Módulo 1 y el PDF del Módulo 1; no se localizaron fuentes equivalentes de los módulos restantes. La lectura PPTX disponible fue por fragmentos indexados, no inspección visual completa de todas las diapositivas.
+
+**Estado:** recuperación parcial mejorada para Módulo 1; bloqueo de fuentes II–VII continúa. No se modificó contenido del manual.

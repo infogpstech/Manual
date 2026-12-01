@@ -105,3 +105,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Commit revisado: `59db77d1f9e60e8d6768157307fee393c14c3b6c`; status checks vacío y sin workflow runs asociados.
 - No declarar aprobación automatizada. El workflow actual no corre ante cambios ordinarios de interfaz.
 - **Siguiente:** continuar auditoría de contenido/recursos y preparar validación reproducible UX013.
+
+
+## MAN-CP-UX-AUD-065 — fuentes PPTX Módulo 1
+- Localizados 3 PPTX: protocolo/orden, recepción/inspección y preinstalación; más `Modulo 1.pdf`. Extractos corroboran temas y secuencia; lectura visual completa pendiente.
+- Fuentes II–VII no localizadas en búsquedas dirigidas de Library.
+- **Siguiente:** cotejar presentaciones 2/3 con M3/M5/M7 y continuar búsqueda de fuentes restantes. Sin cambios HTML.

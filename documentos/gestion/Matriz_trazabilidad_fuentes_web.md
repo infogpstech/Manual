@@ -837,3 +837,14 @@ Total: 30 acordeones sin type explícito; 9 paneles sin ID (M6/M7/M10). Diez tog
 
 ## MAN-CP-UX-AUD-064 — evidencia CI
 Commit `59db77d1f9e60e8d6768157307fee393c14c3b6c`: estado combinado sin checks y sin workflow runs asociados. No hay aprobación automatizada disponible; el workflow actual no se activa con cambios ordinarios de módulos.
+
+
+## MAN-CP-UX-AUD-065 — fuentes complementarias recuperadas
+| Archivo de Library | Tamaño | Contenido corroborado | Cobertura |
+|---|---:|---|---|
+| `Modulo1_Presentacion_1_Protocolo_y_Orden.pptx` | 1,672,743 B | Orden de trabajo, identidad de vehículo, registro | Módulo 1 |
+| `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx` | 8,811,538 B | Recepción, área, inspección interior/exterior, evidencia | Módulo 1 |
+| `Modulo1_Presentacion_3_Pre_Instalacion.pptx` | 4,136,556 B | Baterías, voltaje 12/24 V, relé, cables, seguridad/limpieza | Módulo 1 |
+| `Modulo 1.pdf` | 6,494,549 B | Fuente PDF parcial revisada anteriormente | Módulo 1 |
+
+Búsquedas dirigidas a partes II–VII no localizaron presentaciones/documentos adicionales; el alcance de Library no prueba que no existan en otra ubicación. PPTX consultados por fragmentos de texto indexados, no todas las diapositivas visualmente.
