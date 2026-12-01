@@ -121,3 +121,12 @@
 - M4 sección 13 (terminales/tierra) preservada sin duplicación.
 - Comparación inversa contra blobs originales: PASS; 0 IDs duplicados; 0 errores de balance de etiquetas en revisión estática; sin cambios CSS/JS/medios/IDs existentes.
 - Build Pages y navegador real pendientes. MAN-UX-EDT-141 permanece abierta hasta completar verificaciones.
+
+
+### MAN-CP-UX-AUD-149 — inicio del checklist único 8.8
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: c27be2dcf99386a7b709f9122b955d5e83c129ed.
+- Tarea MAN-UX-EDT-142 / UX037. Se audita M4 sección 20 y la Parte VII §8.8.
+- M4 sección 20 contiene tres fotos de certificación; no existe checklist completo en los módulos.
+- Respaldo exacto M4: blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01.
+- Propuesta: incorporar 8.8 una sola vez en M4 sección 20, con sus cinco bloques; no copiar casillas a M3/M6/M8.
+- Sin cambios HTML. Siguiente: añadir checklist fiel a la fuente y verificar que las cinco secciones estén completas y no se dupliquen.
