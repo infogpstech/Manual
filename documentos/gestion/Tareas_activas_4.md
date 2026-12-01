@@ -36,3 +36,13 @@
 - **Restricciones:** no añadir métodos de bloqueo, conexiones Push Start, cortes de bomba, pinouts, voltajes específicos ni modelos restringidos sin validación OEM; separar aptitud para ubicación GPS de aptitud para bloqueo; no intervenir HV/propulsión.
 - **Respaldo:** modulo9.html blob SHA 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a (commit base 05b46cca11f3b0aeaf87363504b079e0aae31eff).
 - **Plan:** documentos/gestion/Plan_implementacion_UX039.md.
+
+
+## MAN-UX-EDT-145 — normalizar afirmaciones de fabricantes sin respaldo OEM
+- **Fase:** UX040 — validación documental de particularidades por fabricante.
+- **Estado:** auditoría y respaldo completados; corrección editorial pendiente.
+- **Alcance:** revisar M10 secciones VAG, Toyota/Lexus y BMW/Mini; retirar afirmaciones específicas no respaldadas por las fuentes del proyecto y sustituirlas por criterios generales de consulta OEM por modelo/año/versión.
+- **Hallazgos:** VAG: no se localizó fuente OEM para gestión de energía/sensor de corriente/sleep; Parte V solo menciona bomba temporizada en algunos vehículos europeos, no esa afirmación. Toyota/Lexus: no se localizó fuente para DC/DC ni instrucción de arranque auxiliar. BMW/Mini: no se localizó fuente para el intervalo 15–20 minutos de accesorios. Parte VI §6.5.6 solo respalda que ciertos vehículos de alta gama requieren método de bloqueo comprobado, no esos detalles.
+- **Restricciones:** no añadir valores, tiempos, procedimientos de batería, arranque auxiliar ni comportamientos eléctricos específicos sin manual/boletín OEM por modelo/año/versión/mercado.
+- **Respaldo:** modulo10.html blob SHA 1b85816a3525fa4df7f8284d0270ea34745cf688 (commit base 61ba35d91de85e16a7cd24e0879c18119f8aeafe).
+- **Plan:** documentos/gestion/Plan_implementacion_UX040.md.

@@ -2375,3 +2375,13 @@ GitHub Actions run 46742053769 «pages build and deployment» concluyó `success
 M9 actual contiene únicamente una advertencia de no tocar cables naranjas de alto voltaje y un caso sobre interferencia por parabrisas térmico. Parte VII §11 exige evaluación adicional para motocicletas, camiones, autobuses, vehículos refrigerados, híbridos, eléctricos y de alta gama; si no existe información técnica suficiente, se debe detener y consultar el método autorizado. Parte VI §6.5.6 distingue aptitud de instalación GPS y aptitud de bloqueo, y establece que no debe improvisarse un método de inmovilización sin respaldo. Parte V §6.5.1–6.5.2 contiene procedimientos Push Start y corte a bomba con riesgos y restricciones que no se trasladarán sin validación técnica/OEM.
 
 **Decisión:** añadir solo una evaluación general de factibilidad y criterios de suspensión/escalamiento; no publicar conexiones, cortes, pinouts, voltajes, modelos restringidos ni procedimientos de alto voltaje. Respaldo M9: blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a. Sin cambios HTML en este checkpoint.
+
+
+### MAN-CP-UX-AUD-156 — inicio de normalización de M10
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+
+Auditoría de M10 y cotejo con fuentes Partes V–VII. M10 afirma: (10.1) que muchos modelos VAG tienen gestión de energía y que la conexión directa a batería puede impedir el modo sleep por detección del sensor de corriente; (10.2) que Toyota/Lexus híbridos usan convertidor DC/DC y que no se debe arrancar otro vehículo desde la batería 12V; (10.3) que la mayoría de circuitos de accesorios BMW/Mini permanecen activos 15–20 minutos. No se localizó respaldo OEM específico para esas afirmaciones.
+
+Parte V solo menciona una configuración de bomba de combustible temporizada en algunos vehículos europeos (Audi/VW/Mercedes/BMW), sin respaldar las afirmaciones de sleep o el intervalo 15–20 minutos. Parte VI §6.5.6 advierte que determinados vehículos de alta gama requieren método de bloqueo comprobado, pero no respalda el dato DC/DC ni instrucciones de arranque auxiliar. Parte VII §11 exige evaluación de factibilidad y consulta de método autorizado cuando falte información.
+
+**Decisión:** reemplazar afirmaciones concretas no verificadas por advertencias generales de consulta OEM por modelo/año/versión y no generalización. No introducir instrucciones eléctricas nuevas. Respaldo M10: blob 1b85816a3525fa4df7f8284d0270ea34745cf688. Sin cambios HTML en este checkpoint.
