@@ -688,3 +688,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Fuente | Evidencia | Estado en M3 | Requisito derivado |
 |---|---|---|---|
 | `Modulo 1.pdf`, página impresa 30, secciones 9.1 y 9.2 | Dos apartados consecutivos: condiciones generales y revisión de herramientas | M3 rotula los apartados I y III; falta II | Corregir el salto de numeración y verificar consistencia global |
+
+
+### MAN-UX-AUD-038 — M5 / orden de subsecciones
+| Elemento | Evidencia | Estado | Requisito derivado |
+|---|---|---|---|
+| `modulos/modulo5.html`, acordeones 9 y 8.1 | «9. Prevención de Accidentes» precede a «8.1. Prevención de Cortocircuito y Manejo de Herramientas» | Secuencia jerárquica desordenada en el marcado | Reordenar o renumerar conforme a la jerarquía real y comprobar el índice/TOC |
