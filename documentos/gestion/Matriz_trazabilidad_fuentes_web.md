@@ -732,3 +732,15 @@ Las presentaciones de Módulo 1 se usaron como apoyo temático. No resuelven las
 | Library `Modulo 1.pdf`, p. impresa 37 | `modulos/modulo3.html` | No se encontró apartado equivalente | Higiene y limpieza ausente; confirmar destino editorial |
 
 La correspondencia es temática y parcial, no una declaración de equivalencia completa. Se debe confirmar la autoridad y numeración de la fuente antes de trasladar contenido.
+
+
+## MAN-CP-UX-AUD-054 — ubicación de contenido reubicado en módulos adyacentes
+| Tema de la fuente PDF | Módulo web donde se encontró | Evidencia | Estado |
+|---|---|---|---|
+| Desconexión de batería | Módulo 5 | `modulos/modulo5.html`, línea 159 | Existe versión reubicada con matiz distinto; requiere armonización técnica |
+| Coaxial, fibra óptica y cables sensibles/SRS | Módulo 5 | `modulos/modulo5.html`, aprox. líneas 215–237 | Reubicado; revisar consistencia técnica/visual |
+| Arnés, conexiones y relé | Módulo 4 | `modulos/modulo4.html`, apartados de arnés/relé | Relacionado, no se halló explicación explícita de sistema 12/24 V |
+| Higiene y limpieza | Módulos 2, 4 y 5 revisados | Sin apartado coincidente localizado | Posible ausencia global; ampliar búsqueda antes de concluir |
+| Voltaje operativo/baterías/selección de relé | Módulos 2, 4 y 5 revisados | No se encontró bloque equivalente completo | Confirmar si existe en otro módulo o está omitido |
+
+La búsqueda por términos y encabezados no sustituye la lectura integral; los resultados negativos se mantienen como “no localizado” y no como ausencia definitiva.

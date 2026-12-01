@@ -297,3 +297,11 @@
 - Hallazgo `MAN-SRC-M1-003`: coincidencia temática parcial en recepción/inspección; el módulo web no contiene el bloque de consideraciones preinstalación pp. 32–36, la nota de batería, Smart Key específico, advertencias de cable/SRS ni higiene p. 37.
 - No se editó HTML. Antes de implementar, confirmar autoridad de la fuente y mapeo correcto de sección/módulo.
 - Próximo: continuar comparación con los módulos web adyacentes (2, 4 y 5) y validar si el contenido se encuentra reubicado; después resolver destino editorial sin duplicar información.
+
+
+### MAN-CP-UX-AUD-054 — revisión de módulos adyacentes
+- Fecha: 2026-12-01. Se revisaron M2, M4 y M5 para determinar si el contenido del bloque PDF de preinstalación está reubicado.
+- Se encontró en M5 advertencia sobre desconexión de batería (línea 159) y contenido coaxial/fibra/SRS (aprox. líneas 215–237). M4 contiene contenido de arnés/relé, sin bloque localizado de 12/24 V. M2 no arrojó coincidencias relevantes en la búsqueda.
+- Se detectó diferencia entre el criterio de batería del PDF y el texto web M5; requiere armonización autorizada. Higiene/limpieza y bloque completo de voltaje/baterías/relé no localizados en los módulos revisados.
+- Hallazgo anterior se precisa: contenido de cables y batería está reubicado en M5, no ausente en todo el manual web. No se modificó código.
+- Siguiente: revisar la correspondencia de las imágenes/rutas de M5 y la estructura de M4; ampliar búsqueda de higiene y voltaje en M6–M10.

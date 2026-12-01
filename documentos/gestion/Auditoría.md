@@ -1319,3 +1319,15 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 6. **Numeración/estructura distinta:** el PDF agrupa la preparación en sección VI después del protocolo de recepción; el módulo web 3 concluye la preparación/recepción en el punto 10 y vuelve al índice. Se requiere decidir la ubicación correcta y la división entre módulos antes de incorporar contenido.
 
 **Impacto:** posible omisión de instrucciones operativas, advertencias de seguridad y contenido formativo en la versión web. **Dependencia:** confirmar que `Modulo 1.pdf` es fuente autorizada para el bloque del módulo web 3 y determinar el mapeo editorial definitivo. **Estado:** hallazgo de auditoría; no se modificó `modulos/modulo3.html`.
+
+
+### MAN-SRC-M1-004 — verificación de contenido reubicado en módulos web adyacentes
+**Archivos revisados:** `modulos/modulo2.html`, `modulos/modulo4.html`, `modulos/modulo5.html` (rama de trabajo).
+
+- **Módulo 2:** no se encontraron términos ni apartados coincidentes con consideraciones preinstalación, desconexión de batería, Smart Key, cable coaxial/fibra o higiene en la búsqueda realizada.
+- **Módulo 4 (Arnés y conexiones):** contiene referencias al relé y a conexiones/arnés, pero no se encontró desarrollo de identificación de voltaje 12/24 V, verificación de baterías, coaxial/fibra, advertencia SRS ni limpieza.
+- **Módulo 5 (Seguridad y herramientas):** sí contiene contenido reubicado que coincide temáticamente con la fuente PDF: advertencia sobre desconexión de batería (línea 159), identificación de coaxial/fibra y cables sensibles/SRS (aprox. líneas 215–237). Por tanto, estos temas no deben clasificarse como ausentes en todo el manual web; están ubicados en otro módulo.
+- **Diferencia sustantiva sobre batería:** el módulo 5 presenta una recomendación condicionada: no desconectar como regla automática, consultar procedimiento del fabricante y aislar solo si corresponde. La fuente PDF de Módulo 1 dice que no recomienda desconectar durante la instalación y justifica mantener energizado el sistema para identificar líneas. Se requiere armonización técnica/editorial autorizada; no reemplazar una versión por otra sin decisión documentada.
+- **Contenido aún sin ubicación confirmada:** no se encontró una sección equivalente de higiene/limpieza en los módulos 2, 4 o 5; tampoco un bloque explícito y completo de verificación de sistema 12/24 V y selección de relé que reproduzca el bloque PDF. El módulo 4 sí trata relés, pero no se encontró la explicación de voltaje operativo en esa pasada.
+
+**Conclusión de auditoría:** la brecha del módulo 3 es en parte una diferencia de distribución modular, no necesariamente una omisión global. Debe resolverse el mapa de contenidos antes de mover o duplicar texto. No se modificaron archivos funcionales.

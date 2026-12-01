@@ -346,3 +346,6 @@
 
 
 | 2026-12-01 | `modulos/modulo3.html` líneas 175–305; Library `Modulo 1.pdf` pp. impresas 27–37; matriz | MAN-CP-UX-AUD-053 / MAN-SRC-M1-003 | Cotejo fuente-web: se detecta ausencia en módulo web 3 del bloque preinstalación pp. 32–36, advertencia de batería, detalle Smart Key, advertencias de tipos de cable/SRS e higiene p. 37. No se modificó HTML; mapeo editorial requiere confirmación. |
+
+
+| 2026-12-01 | `modulos/modulo2.html`, `modulos/modulo4.html`, `modulos/modulo5.html`; matriz | MAN-CP-UX-AUD-054 / MAN-SRC-M1-004 | Búsqueda cruzada de contenido reubicado: batería y tipos de cable/SRS se localizaron en M5; M4 trata arnés/relés; higiene y bloque explícito 12/24 V no localizados en los módulos revisados. Se documentó diferencia de criterio sobre desconexión de batería. Sin cambios funcionales. |

@@ -38,3 +38,10 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Comparación: Library `Modulo 1.pdf` pp. 27–37 vs. `modulos/modulo3.html` líneas 175–305.
 - Hallazgo: M3 contiene recepción/inspección parcialmente coincidente, pero no se encontró el bloque preinstalación (voltaje, baterías, relé, tipos de cable), advertencia de batería, detalle Smart Key, advertencias SRS ni higiene/limpieza.
 - **Pendiente:** revisar módulos web 2, 4 y 5 para descartar que el contenido esté reubicado. Confirmar fuente y destino antes de corregir. Sin cambios HTML.
+
+
+## MAN-CP-UX-AUD-054 — rastreo de contenido reubicado
+- Revisados M2, M4 y M5: batería y coaxial/fibra/SRS aparecen en M5; arnés/relés en M4; M2 sin coincidencias relevantes en búsqueda.
+- Se registró diferencia entre la recomendación sobre batería del PDF y la versión condicionada de M5. Requiere decisión técnica autorizada.
+- Higiene/limpieza y bloque completo de 12/24 V no localizados en M2/M4/M5; ampliar a M6–M10 antes de declarar ausencia.
+- **Siguiente:** revisar estructura/recursos de M4/M5 y buscar higiene/voltaje en M6–M10. Sin cambios funcionales.
