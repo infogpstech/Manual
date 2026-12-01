@@ -421,3 +421,6 @@
 
 
 | 2026-12-01 | M1–M9, `index.html`, `assets/css/style.css`; matriz | MAN-CP-UX-AUD-078 / MAN-UX-NAV-078 | Se confirma que 16 de 19 enlaces «Volver al Índice» no resuelven localmente; el portal no contiene los IDs de destino y CSS conserva selector sin elemento. Sin cambios; destino canónico pendiente. |
+
+
+| 2026-12-01 | PPTX Presentación 1 diap. 1–6, Presentación 2 diap. 2–8, `modulos/modulo3.html`; matriz | MAN-CP-UX-AUD-079 / MAN-SRC-079 | Cotejo de recepción: lista de identidad no explicita año/VIN; flujo de seis pasos de M3 mezcla recepción con instalación y omite numeración 5; falta criterio explícito ante discrepancia. Sin cambios HTML. |

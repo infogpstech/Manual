@@ -1583,3 +1583,11 @@ El h2 del sidebar precede al h1 del contenido en los diez módulos. La correcci�
 
 ### MAN-UX-NAV-078 — enlaces de retorno sin destino
 Se localizaron 19 enlaces `#intro_manual_borrador_i`: tres en M1 resuelven; 16 en M2/M3/M4/M5/M7/M8/M9 no tienen destino local. El portal index no contiene ese ID ni `contenido-manual`; el selector CSS `#contenido-manual` no corresponde a un elemento existente. No se debe enlazar a ese fragmento hasta crear un destino real. Definir si el retorno va al portal `../index.html` o a un ancla de módulo y unificar etiqueta/destino. Sin cambios.
+
+
+### MAN-SRC-079 — secuencia documental y flujo de recepción en M3
+**Fuentes:** presentación 1, diapositivas 1–6; presentación 2, diapositivas 2–8; `modulos/modulo3.html`.
+- La fuente enumera marca, modelo, color, año, placa y VIN para identificar el vehículo. M3 compara marca, modelo, placa y color; año/VIN no aparecen en la lista textual de verificación (aunque existan campos de formulario), por lo que la instrucción queda parcial.
+- Presentación 2 describe 11 pasos de recepción/inspección. El flujo de seis pasos que M3 coloca bajo «Protocolo de Inspección y Recepción» incorpora identificación de señales y puntos de tierra e instalación eléctrica/soldadura, etapas que exceden la recepción. El cuerpo de M3 después enumera apartados 1,2,3,4,6,7,8,9,10; no se localizó apartado 5.
+- Presentación 1 contiene ejercicio de discrepancia de placa y detención/reporte; M3 pide comparar y verificar, pero el bloque revisado no explicita qué hacer cuando los datos no coinciden.
+- **Impacto:** secuencia confusa, omisión de campos de identidad en la instrucción y falta de respuesta explícita ante discrepancia documental. **Estado:** auditoría; requiere definición editorial. Sin cambios.

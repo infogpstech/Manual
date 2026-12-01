@@ -1013,3 +1013,14 @@ El h2 del sidebar antecede al h1 principal en M1–M10; validar con landmarks/le
 | Portal index | — | No tiene `intro_manual_borrador_i` ni `contenido-manual` |
 
 Total: 19 enlaces; 16 sin destino. Definir destino canónico antes de corregir.
+
+
+## MAN-CP-UX-AUD-079 — trazabilidad documental/recepción
+| Fuente | Requisito | M3 | Estado |
+|---|---|---|---|
+| Presentación 1, diap. 4–5 | Orden y datos cliente/vehículo/instalación/técnico | Texto y formularios ilustrados | Generalmente presente |
+| Presentación 1, diap. 5 | Marca, modelo, color, año, placa y VIN | Lista textual: marca, modelo, placa, color | Parcial; año/VIN no explícitos |
+| Presentación 1, diap. 6 | Detener/reportar discrepancia de placa | Comparar y verificar; no se desarrolla respuesta | Parcial |
+| Presentación 2, diap. 2 | Flujo de 11 pasos de recepción | Flujo distinto de seis pasos y subsecciones 1,2,3,4,6,7,8,9,10 | Diferencia editorial |
+| Presentación 2, diap. 2–8 | Recepción e inspección hasta autorización de instalación | M3 cubre la mayoría de bloques, con omisiones registradas en CP-067/074 | Parcial |
+

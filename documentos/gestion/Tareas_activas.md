@@ -398,3 +398,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Si se elige el portal, usar ruta relativa correcta `../index.html` sin fragmento inexistente. Si se elige ancla, crearla y verificarla primero.
 - Corregir los 16 enlaces en M2/M3/M4/M5/M7/M8/M9; conservar y revisar los tres enlaces de M1.
 - Retirar o corregir el selector CSS `#contenido-manual` solo cuando exista una tarea de estilo autorizada; no crear un ID ficticio.
+
+
+### MAN-SRC-079 — coherencia del flujo de recepción y verificación de identidad
+- **Estado:** hallazgos editoriales confirmados; implementación pendiente.
+- Definir si el flujo de seis pasos de M3 es un flujo general de instalación o de recepción. Si es general, reubicar/renombrar en la sección correcta; si es de recepción, reemplazarlo por la secuencia de 11 pasos de la fuente aprobada.
+- Confirmar numeración 1,2,3,4,6,7,8,9,10 y determinar si falta apartado 5 o si los títulos se renumeraron parcialmente.
+- Ampliar la lista de identificación para incluir año y VIN cuando corresponda, según formulario y procedimiento vigente.
+- Añadir criterio claro de detener y reportar cuando los datos de orden y vehículo no coincidan, con responsable y registro.
+- Respaldar M3 antes de editar; mantener separada la validación técnica de los procedimientos eléctricos.
