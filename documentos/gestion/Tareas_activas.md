@@ -735,3 +735,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - No se reescriben definiciones: el PDF fuente p. 8 contiene 14 términos y no es equivalente al glosario web de 18 entradas.
 - Plan: `documentos/gestion/Plan_implementacion_UX030.md`.
 - Revisión de términos añadidos y validación terminológica pendiente.
+
+
+### MAN-UX-IMG-072 — avance de auditoría MAN-139
+- **Estado:** inventario estático y trazabilidad de destinos actualizados; inspección visual de binarios y decisión de reutilización siguen pendientes por limitación de acceso a fuentes.
+- Confirmado en árbol actual: 84 PNG en assets/images/; los recursos sin referencia HTML previamente detectados son intro_manual_borrador_i_1.png y tracklink_logo.png. Ninguno se asigna a limpieza/coaxial sin inspección.
+- M3: imagen 8 corresponde temáticamente a baterías serie/paralelo; imagen 10 a relés 24 V. Los métodos de voltaje permanecen en texto sin figura específica verificada.
+- M5: imágenes 7/9/10 cubren temas de arnés/conector/cables trenzados; no se confirma figura comparativa coaxial/fibra óptica.
+- El PDF presentaciones/Modulo 1.pdf existe en el árbol; el PPTX citado en auditorías previas no está versionado en la rama actual. El conector no entrega blobs binarios no UTF-8, por lo que no se inspeccionaron nuevos PNG/PDF en esta sesión.
+- **Sin cambios funcionales ni de imágenes.** No crear/reutilizar recursos sin evidencia visual y derechos/fuente confirmados.
+- Plan actualizado: documentos/gestion/Plan_implementacion_UX031.md.
+- **Siguiente:** recuperar las páginas/diapositivas en formato legible y realizar inspección visual antes de editar M3/M5 o incorporar higiene/limpieza final.

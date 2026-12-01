@@ -1437,3 +1437,21 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Estado | `openMenu/closeMenu` sincronizan clases y atributos ARIA | Confirmar secuencia de eventos y estado final |
 | CSS | Reglas específicas de portal para display, posición y z-index | Auditar cascada completa y stacking context |
 | Resultado | Incidencia reportada por usuario; análisis estático preliminar | Reproducción runtime/navegador autorizado |
+
+
+## MAN-CP-UX-AUD-139 — inventario y límites de inspección visual
+| Elemento | Evidencia verificada en árbol actual | Estado / decisión |
+|---|---|---|
+| Assets PNG | 84 archivos en assets/images/ | Inventario estático confirmado; no inspección visual nueva |
+| M3 imagen 8 | Referencia en bloque de baterías serie/paralelo | Correspondencia temática previa; conservar |
+| M3 imagen 10 | Referencia en bloque de selección de relé | Correspondencia temática previa; conservar |
+| Métodos de voltaje | Texto en M3, sin recurso específico verificado | Figura pendiente; no reutilizar por conjetura |
+| M5 imágenes 7/9/10 | Referencias asociadas a arnés, conector y cables trenzados | No equivalen automáticamente a comparativa coaxial/fibra |
+| Coaxial/fibra | PDF fuente citado en auditoría; activo web exacto no identificado | Pendiente de inspección de página/PNG |
+| Higiene/limpieza | PPTX diap. 11–12 y PDF p.37 citados en auditoría | Brecha editorial previa; recuperar fuente visual/textual antes de redactar |
+| intro_manual_borrador_i_1.png | Archivo presente y sin referencia HTML localizada | No clasificar ni reutilizar sin abrirlo |
+| tracklink_logo.png | Archivo presente; logotipo | No candidato didáctico; conservar hasta rastreo completo |
+| PPTX de preinstalación | No aparece en el árbol Git actual | Fuente no recuperable desde rama; buscar copia verificable |
+| presentaciones/Modulo 1.pdf | Archivo presente | Contenido binario no inspeccionable mediante el fetch UTF-8 disponible |
+
+**Límite:** el inventario de rutas/nombres no demuestra contenido visual. No se hicieron cambios de activos ni HTML. Plan: Plan_implementacion_UX031.md.

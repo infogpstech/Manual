@@ -598,3 +598,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-138 / MAN-UX-EDT-138 | Code Review favorable del glosario M1; secuencia 1–18 y errata corregidas; Pages build/deploy success. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, Matriz_trazabilidad_fuentes_web.md, Plan_implementacion_UX031.md, checkpoint.md | MAN-CP-UX-AUD-139 / MAN-UX-IMG-072 | Se actualiza el inventario estático de figuras de preinstalación y limpieza; se documenta la ausencia del PPTX en la rama y el límite de inspección binaria. Sin cambios funcionales ni de recursos. |

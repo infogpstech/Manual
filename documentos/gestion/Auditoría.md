@@ -2197,3 +2197,16 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - GitHub Pages run 46729186813: build/deploy success.
 - **Resultado:** Code Review favorable. No requiere cambios adicionales.
 - Pendiente editorial separado: cotejar los cuatro términos añadidos y diferencias de definiciones con fuente aprobada; no se cierra la revisión terminológica integral.
+
+
+### MAN-CP-UX-AUD-139 — continuación de trazabilidad visual de preinstalación y limpieza
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 0b17e79e2d56c6cf183e6fc9a9ff36f6dd4ae4ce.
+
+- Se retoma MAN-UX-IMG-072 como siguiente actividad indicada por MAN-CP-UX-AUD-138.
+- El árbol Git actual confirma 84 PNG en assets/images/; las imágenes 8 y 10 de M3 están colocadas en los bloques de baterías serie/paralelo y selección de relé. Los métodos de verificación de voltaje continúan sin figura específica verificada.
+- M5 contiene recursos de arnés/conector/cables trenzados (imágenes 7/9/10), pero no se confirma una figura comparativa coaxial/fibra óptica.
+- Los recursos intro_manual_borrador_i_1.png y tracklink_logo.png siguen sin referencia HTML localizada según inventario previo. No se puede deducir su contenido/uso desde sus nombres; no se asignan ni eliminan.
+- presentaciones/Modulo 1.pdf existe en el árbol. El PPTX Modulo1_Presentacion_3_Pre_Instalacion.pptx citado en auditorías históricas no está versionado en el árbol actual.
+- El conector GitHub rechaza los blobs PNG/PDF/PPTX binarios al intentar decodificarlos como UTF-8. No se obtuvo inspección visual nueva ni hash visual de candidatos. No se cambió HTML, CSS, JS ni ningún activo.
+- **Riesgo:** añadir/reutilizar una figura sin inspección podría asociarla a un procedimiento incorrecto; incorporar limpieza final sin cotejar la fuente podría omitir instrucciones o alterar el flujo de entrega.
+- **Resultado:** avance de inventario y trazabilidad; la tarea permanece abierta. Plan UX031 creado. No se presenta como prueba completada.
