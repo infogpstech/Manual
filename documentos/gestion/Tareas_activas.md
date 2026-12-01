@@ -885,3 +885,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se confirma image25.png → m1_inspeccion_de_vehiculo_11.png (testigos) e image26.png → m1_inspeccion_de_vehiculo_12.png (habitáculo).
 - No se localizan equivalentes exactos para image14 (proceso de recepción), image15 (identidad del vehículo), image19 (llave/control), image20 (pedal), image22 (selector) e image24 (botón Smart Key). Los collages image27–30 tienen cobertura parcial en assets _14/_15, pendiente comparación completa.
 - El formulario anotado image11 contiene datos de muestra que deben confirmarse como ficticios antes de cualquier redistribución del archivo original.
+
+
+### Avance MAN-UX-RECEPTION-IMG-009B — formatos WMF/EMF/WDP inspeccionados
+- Se convirtieron copias de trabajo de image18.wmf e image21.emf y hdphoto1.wdp–hdphoto3.wdp para inspección visual; los originales no fueron alterados.
+- image18.wmf muestra llave y tablero; image21.emf muestra selector de cambios; hdphoto1.wdp es una fotografía distinta de relé; hdphoto2.wdp es advertencia ya cubierta; hdphoto3.wdp es la hoja de recepción duplicada y ya cubierta por asset _5.
+- Los recursos exactos no representados permanecen como pendientes; no se crean assets duplicados ni se cambia el contenido de M3.
