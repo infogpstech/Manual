@@ -1,15 +1,3 @@
-### MAN-CP-GOV-002 — Manual fuente unificado, fragmentos no modulares
-- **Fecha:** 2026-11-30. Aclaración explícita del usuario: Partes I–VII son fragmentaciones para carga en GitHub; no equivalen necesariamente a módulos.
-- Método: cotejar el manual como obra continua, mapear secciones/páginas/figuras por contenido y continuidad, no por nombre de archivo; no reorganizar módulos web siguiendo el fragmentado.
-- Registrar cruces, lagunas, duplicaciones y orden original entre fragmentos; la estructura pedagógica se determina a partir del manual completo.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-012 — M3, segunda pasada editorial
 - **Fecha:** 2026-11-30. Rama redesign/manual-ux-2026-11-30.
 - **Avance:** reinspección textual de HTML de M3, recepción, encendido, voltaje, testigos, funciones e inspección interior.
@@ -298,3 +286,11 @@
 - **Limitación:** revisión estática únicamente; no se ejecutaron pruebas de teclado, lector de pantalla, tamaños móviles/escritorio ni carga de red.
 - **Sin cambios funcionales:** HTML/CSS/JS permanecen intactos.
 - **Siguiente:** continuar inspección cruzada de recursos gráficos y comprobar cobertura de referencias de imágenes contra los archivos presentes; mantener pendiente la extracción íntegra y aprobada de DOCX Partes II–VII.
+
+### MAN-CP-UX-AUD-041 — rutas de imágenes en páginas de presentación
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Hallazgo:** MAN-UX-AUD-039 confirma rutas `../images/` no resolubles en `presentaciones/Capacitacion_Tecnica_GPS.html` y `presentaciones/Plantilla.html`; el árbol contiene los recursos equivalentes bajo `assets/images/`.
+- **Evidencia:** inspección estática de las etiquetas `img` y del árbol recursivo Git; 11 referencias en la capacitación y 2 en la plantilla.
+- **Registro:** añadido a Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_5.md y CHANGESLOGS.md.
+- **Estado:** pendiente de corrección y verificación local/visual. No se modificó HTML/CSS/JS.
+- **Siguiente:** continuar inventario de recursos gráficos y rutas de otras páginas; no dar por finalizado el cotejo de fuentes DOCX II–VII.
