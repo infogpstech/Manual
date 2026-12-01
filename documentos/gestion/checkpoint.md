@@ -333,3 +333,10 @@
 - Saltos de encabezado detectados en M2, M3, M4, M5, M7 y M8; 16 enlaces locales `#intro_manual_borrador_i` sin destino en su propio archivo (M2 3, M3 1, M4 4, M5 4, M7 1, M8 1, M9 2). Sin IDs duplicados.
 - Análisis estático; pruebas de navegador/teclado pendientes. No se modificó HTML.
 - Siguiente: determinar destino correcto de “Volver al Índice” (índice global vs. inicio del módulo), auditar enlaces entre páginas y documentar plan de corrección semántica sin romper navegación global.
+
+
+### MAN-CP-UX-AUD-059 — enlaces de archivo locales
+- Fecha: 2026-12-01. Se verificaron enlaces a archivos en M1–M10 contra el árbol de la rama.
+- `../assets/css/style.css` y `../index.html` existen en los diez módulos; no se detectaron enlaces de archivo rotos.
+- Los 16 fragmentos locales “Volver al Índice” siguen pendientes (MAN-CP-UX-AUD-058). No se modificó HTML.
+- Siguiente: auditar rutas de scripts, navegación global y accesibilidad de botones/accordions; luego consolidar plan de correcciones UX.

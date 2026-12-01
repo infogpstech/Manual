@@ -789,3 +789,7 @@ Total auditado M1–M10: 89 referencias img, todas con ruta existente; 8 imágen
 | IDs duplicados | M1–M10 | Búsqueda estática | Ninguno localizado |
 
 La validación es estática; pendiente prueba real de navegación, foco y lector de pantalla.
+
+
+## MAN-CP-UX-AUD-059 — enlaces a archivos locales M1–M10
+Los enlaces de archivo `../assets/css/style.css` y `../index.html` existen en los diez módulos revisados. No se localizaron enlaces de archivo rotos. Los fragmentos locales inválidos “Volver al Índice” continúan abiertos en MAN-CP-UX-AUD-058.

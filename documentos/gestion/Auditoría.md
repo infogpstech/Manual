@@ -1379,3 +1379,14 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Limitación:** análisis regex/estático; no reemplaza pruebas de navegación con navegador ni verificación de los destinos globales.
 
 **Impacto:** accesibilidad y navegación por teclado/lector de pantalla; experiencia de retorno al índice. **Estado:** hallazgos, sin modificaciones.
+
+
+### MAN-UX-NAV-059 — verificación de enlaces a archivos entre módulos
+**Archivos:** `modulos/modulo1.html`–`modulos/modulo10.html`.
+
+- Se comprobaron los enlaces a archivos locales de cada módulo contra el árbol de la rama.
+- Los diez módulos incluyen `../assets/css/style.css` y `../index.html`; ambos destinos existen.
+- No se detectaron enlaces a archivos locales inexistentes en esta revisión.
+- Este resultado no invalida los 16 enlaces de fragmento local sin destino registrados en MAN-UX-SEM-058; son problemas distintos.
+
+**Estado:** verificación estática de destinos de archivo aprobada para los módulos revisados; prueba de navegador pendiente.

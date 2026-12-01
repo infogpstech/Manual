@@ -69,3 +69,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Saltos de encabezado en M2/M3/M4/M5/M7/M8.
 - 16 enlaces `#intro_manual_borrador_i` sin destino local en M2/M3/M4/M5/M7/M8/M9; no hay IDs duplicados.
 - **Siguiente:** definir destino global/local de “Volver al Índice” y auditar enlaces entre páginas. Navegador pendiente; sin cambios HTML.
+
+
+## MAN-CP-UX-AUD-059 — enlaces locales a archivos
+- CSS compartido e índice principal existen en los diez módulos; cero enlaces de archivo rotos.
+- Los fragmentos “Volver al Índice” siguen pendientes según MAN-CP-UX-AUD-058.
+- **Siguiente:** revisar scripts, navegación global y accesibilidad de botones/acordeones. Sin cambios HTML.

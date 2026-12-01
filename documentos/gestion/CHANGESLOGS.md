@@ -361,3 +361,6 @@
 
 
 | 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-058 / MAN-UX-SEM-058 | Auditoría estática de encabezados y anclas: saltos de nivel en M2/M3/M4/M5/M7/M8 y 16 enlaces locales “Volver al Índice” sin destino en M2/M3/M4/M5/M7/M8/M9. Sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; árbol del repositorio | MAN-CP-UX-AUD-059 / MAN-UX-NAV-059 | Verificación estática de enlaces a archivos locales: CSS compartido e índice principal existen en los diez módulos; sin enlaces de archivo rotos. Los fragmentos locales permanecen pendientes. |
