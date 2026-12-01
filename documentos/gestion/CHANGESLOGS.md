@@ -199,3 +199,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-D | Añadidas filas de trazabilidad de periféricos y normas generales, con destino web, estado y validaciones pendientes. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-D | Registrado avance de cotejo de líneas 1–141 y requisitos derivados para periféricos, privacidad, seguridad y pruebas. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-004 | Guardado cotejo de periféricos y requisitos generales de instalación; sin cambios de contenido web. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-E | Iniciado cotejo de Parte I contra M1: control documental, introducción, fundamentos GNSS, siete competencias, glosario y contenido añadido sin fuente identificada. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-E | Añadidas filas de trazabilidad de Parte I para presaberes, componentes, competencias y glosario. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-E | Registrado primer bloque de auditoría de Parte I y tareas de validación de procedencia/terminología. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-005 | Guardado inicio de cotejo Partes I–VI con discrepancias documentales y terminológicas de M1.
