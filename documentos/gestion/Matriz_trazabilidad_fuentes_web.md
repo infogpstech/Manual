@@ -1209,3 +1209,16 @@ Diff delimitado: una llamada de scroll modificada por archivo. Sin pruebas de na
 | CSS TOC | Sin estilo de sublista | Sangría, borde guía y tipografía secundaria |
 
 Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
+
+## MAN-CP-UX-AUD-099 — resultado de subnavegación M3
+| Comprobación | Resultado |
+|---|---|
+| Headings con ID/data-toc-label | 10 (2 h3 + 8 h4) |
+| IDs duplicados en M3 | 0 |
+| Sublista TOC | Generación limitada a M3 |
+| Hash a heading interno | Abre panel ancestro antes del scroll |
+| Sintaxis navigation.js | PASS (V8) |
+| Llaves CSS | Balanceadas |
+| Contenido visible | Sin cambios |
+
+El conteo inicial de CP098 se rectifica: eran ocho h4, no siete; el total implementado es diez subtemas.

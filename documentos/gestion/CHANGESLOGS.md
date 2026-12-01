@@ -477,3 +477,5 @@
 
 | 2026-12-01 | assets/js/main.js, assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, checkpoint.md | MAN-CP-UX-AUD-097 / MAN-UX-A11Y-097 | Se aplica reduced-motion en los dos puntos de scroll; openSection se conserva. Sintaxis V8 y simulación reduce/no-preference aprobadas; navegador real pendiente. |
 | 2026-12-01 | modulos/modulo3.html, assets/js/navigation.js, assets/css/style.css, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX015.md, checkpoint.md | MAN-CP-UX-AUD-098 / MAN-UX-NAV-098 | Checkpoint de inicio para añadir navegación a subtemas de M3. Se registran respaldos y alcance; sin cambios de código. |
+
+| 2026-12-01 | modulos/modulo3.html, assets/js/navigation.js, assets/css/style.css, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX015.md, checkpoint.md | MAN-CP-UX-AUD-099 / MAN-UX-NAV-099 | Se implementan diez enlaces a subtemas internos de M3 y apertura del panel contenedor en hash; CSS secundario. Sintaxis y verificaciones estáticas aprobadas; browser test pendiente. |

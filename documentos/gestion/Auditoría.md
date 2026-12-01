@@ -1691,3 +1691,11 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Alcance: solo M3, navigation.js y style.css. No dividir el acordeón ni reescribir contenido técnico.
 - Respaldos: modulo3.html blob 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js blob 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css blob 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
 - Estado: auditoría y plan completados; sin cambios de código en este commit.
+
+### MAN-UX-NAV-099 — implementación de subnavegación M3
+- Se asignaron IDs estables y data-toc-label a diez headings del panel M3: dos h3 y ocho h4. Rectificación de conteo: el registro inicial MAN-CP-UX-AUD-098 indicó siete h4; la lectura completa del HTML confirma ocho.
+- navigation.js ahora genera una sublista de diez enlaces bajo el acordeón principal de M3. La sublista solo se agrega al módulo 3.
+- navigateToHash localiza el panel ancestro del destino y lo abre antes del desplazamiento, por lo que funcionan los enlaces internos a headings.
+- style.css incorpora sangría, borde guía y tamaño secundario para la sublista.
+- No se cambió el texto visible, la numeración, el orden de secciones, imágenes ni el acordeón principal.
+- Pruebas estáticas: diez IDs y etiquetas presentes; sin IDs duplicados; script JS compila en V8; llaves CSS balanceadas. No se ejecutó navegador real.

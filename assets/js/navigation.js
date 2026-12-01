@@ -52,6 +52,22 @@ document.addEventListener("DOMContentLoaded", async () => {
       link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
       link.textContent = button.textContent.trim().replace(/\s+/g, " ");
       item.appendChild(link);
+      if (number === 3) {
+        const subheadings = page.querySelectorAll(".panel h3[id][data-toc-label], .panel h4[id][data-toc-label]");
+        if (subheadings.length) {
+          const sublist = document.createElement("ul");
+          sublist.className = "toc-sublist";
+          subheadings.forEach(heading => {
+            const subitem = document.createElement("li");
+            const sublink = document.createElement("a");
+            sublink.href = `${link.href.split("#")[0]}#${heading.id}`;
+            sublink.textContent = heading.dataset.tocLabel;
+            subitem.appendChild(sublink);
+            sublist.appendChild(subitem);
+          });
+          item.appendChild(sublist);
+        }
+      }
       list.appendChild(item);
     });
     group.appendChild(list);
@@ -102,12 +118,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     const id = decodeURIComponent(location.hash.slice(1));
     const target = document.getElementById(id);
     if (!target) return;
-    if (target.classList.contains("panel")) {
-      const button = target.previousElementSibling;
+    const containingPanel = target.classList.contains("panel") ? target : target.closest(".panel");
+    if (containingPanel) {
+      const button = containingPanel.previousElementSibling;
       if (button && button.classList.contains("accordion")) {
         button.classList.add("active");
         button.setAttribute("aria-expanded", "true");
-        target.style.display = "block";
+        containingPanel.style.display = "block";
       }
     } else if (target.classList.contains("accordion")) {
       const panel = target.nextElementSibling;

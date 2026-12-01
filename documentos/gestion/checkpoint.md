@@ -1,14 +1,3 @@
-### MAN-CP-UX-AUD-069 — cotejo de preinstalación, cableado sensible y limpieza
-- Fecha: 2026-12-01. Cotejadas diapositivas 4–12 de `Modulo1_Presentacion_3_Pre_Instalacion.pptx` y extractos de `Modulo 1.pdf` con M3, M5 y M7.
-- **Voltaje/relé:** M3 contiene inspección de baterías serie/paralelo, verificación en cabina y selección de relé (aprox. líneas 184–207); no es una omisión. El probador de línea aparece como referencia visual de intensidad luminosa, pero M3 lo expresa como indicio de voltaje mayor/menor. No equivale a medición cuantitativa; requiere revisión técnica antes de mantener esa inferencia.
-- **Batería:** M5 presenta una regla matizada: no desconectar automáticamente y decidir según procedimiento del fabricante/circuito; también advierte no trabajar energizado cuando el procedimiento exija aislamiento. La diapositiva 4 de PPTX usa un encabezado más absoluto («NO DESCONECTAR… COMO PROCEDIMIENTO GENERAL») y atribuye la necesidad de mantener energía a ciertas identificaciones. Registrar como diferencia editorial/técnica a armonizar, no como ausencia. No sustituir el procedimiento OEM.
-- **Cables:** M5 cubre coaxial, fibra óptica, cables comunes y advertencias de conectores amarillos/cables trenzados (aprox. líneas 215–237). M7 vuelve a desarrollar identificación de señales/cables y mediciones, por lo que existe solapamiento entre módulos. La repetición puede ser intencional (prevención vs. procedimiento), pero debe delimitarse para evitar contradicciones.
-- **Riesgo M7:** se localiza una instrucción de cortar el cable sospechoso e intentar encender el vehículo como prueba de confirmación de ignición. Se mantiene bloqueada para validación técnica; no se recomienda ejecutarla ni convertirla en instrucción general. Revisar además afirmaciones de señales Push Start y valores eléctricos por modelo.
-- **Higiene:** M5 sí describe organización y almacenamiento de piezas durante desmontaje, pero no cubre la lista completa de higiene ni la limpieza final de la fuente. La instrucción de colocar piezas retiradas en asiento trasero debe distinguirse de la prohibición de dejar tornillos/clips/conectores sueltos sobre asientos/tablero. El procedimiento completo de limpieza y entrega sigue sin localizarse.
-- **Estado:** auditoría de contenido; sin cambios HTML ni técnicos. Fuentes PPTX consultadas mediante extractos indexados, no inspección visual integral. Validación experta/OEM pendiente para instrucciones eléctricas.
-- **Siguiente:** completar el cotejo visual de figuras y secuencias de diapositivas 4–12, revisar duplicaciones M5/M7 y preparar tareas editoriales separadas de los puntos bloqueados por seguridad. Continuar UX013 con validadores estáticos reproducibles sin declarar pruebas de navegador no ejecutadas.
-
-
 ### MAN-CP-UX-AUD-070 — validación estática UX013-A/B
 - Fecha: 2026-12-01. Se ejecutaron comprobaciones estáticas sobre index.html, M1–M10, los tres scripts JS compartidos y style.css.
 - **HTML/semántica:** 89 imágenes en M1–M10; 8 informativas sin alt (M3:2, M4:5, M7:1). 30 botones accordion sin type explícito. No se detectaron IDs duplicados. Se confirmaron 16 hashes locales sin destino en M2/M3/M4/M5/M7/M8/M9.
@@ -260,3 +249,14 @@
 - Plan: Plan_implementacion_UX015.md.
 - Estado: checkpoint de inicio; no se modifica código en este commit.
 - Siguiente: implementar el TOC secundario y apertura del panel contenedor, probar IDs, destinos y sintaxis.
+
+### MAN-CP-UX-AUD-099 — implementación de navegación profunda M3
+- Fecha: 2026-12-01. Commit de inicio: 974cb594d37793d23caf9e6ae4bbe856c3a0189a. Rama: redesign/manual-ux-2026-11-30.
+- Se asignaron IDs estables y data-toc-label a diez headings del panel M3 (dos h3 y ocho h4). Se corrige el conteo de CP098, que indicó siete h4.
+- navigation.js genera diez subenlaces bajo el acordeón principal, solo para M3.
+- navigateToHash abre el panel ancestro cuando el hash apunta a un heading interno.
+- style.css agrega sangría y jerarquía visual a .toc-sublist.
+- Sin cambios de texto visible, numeración, imágenes ni orden de contenido.
+- Pruebas: diez IDs/labels presentes, cero IDs duplicados, V8 syntax PASS, CSS braces PASS.
+- Browser test real, teclado, historial y viewports siguen pendientes de entorno autorizado.
+- Siguiente: Code Review del diff y continuar el backlog UX priorizado.
