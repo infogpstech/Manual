@@ -1647,3 +1647,7 @@ El workflow `.github/workflows/extraccion-fuentes.yml` permite `workflow_dispatc
 
 ### MAN-SRC-091 — inventario de fuentes originales II–VII
 El árbol Git confirma los DOCX II–VII y `Manual Borrador.pdf` en `documentos/fuentes/`, con tamaños entre 12.2 y 24.0 MB. Por tanto, no están ausentes: permanecen sin extracción/lectura verificable por limitación del conector. El workflow existente debe generar el artifact de texto y medios. Se aclaró el estado en la consolidación de prioridades.
+
+
+### MAN-UX-NAV-092 — índice lateral sin subtemas en M3
+El TOC se genera únicamente desde `.accordion`. M3 tiene un solo acordeón que contiene todo el protocolo, 11 bloques de texto y 22 imágenes; las subsecciones h3/h4 internas no se incluyen en el índice. El usuario solo puede saltar al inicio del bloque, no a inspección interior/exterior, funciones o comunicación. M8 también tiene un acordeón, pero es breve. **Impacto:** navegación profunda limitada en M3. Sin cambios; definir acordeones por etapa o anchors de headings internos.

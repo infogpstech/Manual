@@ -482,3 +482,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Ejecutar workflow de extracción autorizado y obtener artifact de texto y medios.
 - Cotejar DOCX II–VII y PDF con M2–M10; registrar ubicación y figura por página/slide.
 - No solicitar al usuario volver a cargar archivos que ya están en el repositorio, salvo que la extracción autorizada no esté disponible.
+
+
+### MAN-UX-NAV-092 — mejorar navegación interna de M3
+- **Estado:** hallazgo estructural confirmado; diseño pendiente.
+- Evaluar dividir el panel único de M3 en subsecciones plegables coherentes con el flujo de recepción/inspección, o ampliar el generador TOC para headings internos.
+- Mantener orden y texto fuente; no duplicar contenido. Asignar IDs únicos y accesibles y validar hash/aria-expanded/foco.
+- Probar navegación larga en móvil y escritorio cuando haya entorno autorizado.

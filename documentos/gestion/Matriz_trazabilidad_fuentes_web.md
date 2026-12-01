@@ -1148,3 +1148,12 @@ No se alteró workflow ni se creó commit artificial.
 | Manual Borrador.pdf | Sí | 13,957,866 B | Pendiente |
 
 La limitación es extracción binaria, no inexistencia. Workflow `extraccion-fuentes.yml` definido.
+
+
+## MAN-CP-UX-AUD-092 — profundidad del índice
+| Módulo | Acordeones | Contenido por acordeón | Acceso desde TOC |
+|---|---:|---|---|
+| M3 | 1 | 11 bloques de texto y 22 imágenes en un panel | Solo al inicio del protocolo; sin subtemas |
+| M8 | 1 | Una tabla breve | Un enlace suficiente por tamaño actual |
+
+El TOC actual se genera desde `.accordion` y no recoge headings internos.

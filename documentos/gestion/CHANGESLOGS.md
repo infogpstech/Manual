@@ -460,3 +460,6 @@
 
 
 | 2026-12-01 | `documentos/fuentes/`, consolidación de prioridades; matriz | MAN-CP-UX-AUD-091 / MAN-SRC-091 | Inventario Git confirma DOCX II–VII y PDF presentes; se corrige estado: fuentes existentes pero sin extracción verificable. Pendiente ejecutar workflow autorizado. |
+
+
+| 2026-12-01 | `assets/js/navigation.js`, `modulos/modulo3.html`; matriz | MAN-CP-UX-AUD-092 / MAN-UX-NAV-092 | Se registra navegación poco profunda en M3: un solo acordeón contiene todo el protocolo y el TOC no indexa headings internos. Sin cambios. |
