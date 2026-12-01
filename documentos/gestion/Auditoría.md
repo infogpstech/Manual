@@ -1224,3 +1224,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** riesgo de regresión al editar estilos de portada y dificultad para identificar qué regla controla cada viewport. No se confirma un defecto visual mediante análisis estático.
 - **Acción requerida:** consolidar en una sola regla base y ajustes responsive mínimos, conservando el eje central de ambas líneas; validar escritorio, tablet y móvil con navegador y capturas antes de cerrar MAN-UX-011.
 - **Estado:** observación estática confirmada; no se modificó CSS/HTML. Validación visual real pendiente.
+
+
+### MAN-UX-AUD-036 — advertencia incompleta al revisar funciones eléctricas
+- **Archivo afectado:** `modulos/modulo3.html`, apartado «Verificación de Funciones Eléctricas».
+- **Fuente cotejada:** `Modulo 1.pdf`, página impresa 28 (página 8 del archivo), advertencia bajo la ilustración de funciones del habitáculo.
+- **Hallazgo:** la fuente indica revisar cada componente eléctrico, reportar el estado al cliente, a un superior o al encargado, y registrarlo en la orden de trabajo. El texto de M3 conserva la revisión y el registro en la orden, pero omite explícitamente la comunicación del resultado a las personas responsables.
+- **Impacto:** el procedimiento no establece el paso de comunicar al cliente o responsable los componentes eléctricos que ya presentan fallas antes de iniciar la instalación.
+- **Acción requerida:** restituir la instrucción de reportar los hallazgos al cliente, superior o encargado, además de documentarlos en la orden. Mantener la advertencia vinculada a la ilustración de controles del vehículo.
+- **Estado:** diferencia textual confirmada; sin cambios HTML/CSS/JS. La ilustración de funciones eléctricas sí está incluida en M3 mediante las imágenes correspondientes, por lo que no se registra como imagen faltante.
