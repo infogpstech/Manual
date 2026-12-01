@@ -103,3 +103,9 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente: `Modulo 1.pdf`, página impresa 31, sección 10.2 e infografía.
 - M3 incluye carrocería, faros, retrovisores, insignias y llantas, pero no explicita revisión de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con rayones/golpes y luces de freno/reversa.
 - Completar lista exterior y registro en orden de trabajo, después de cotejar con la fuente primaria completa. Sin cambios funcionales en auditoría.
+
+
+## MAN-UX-AUD-034 — recuperar protocolo de higiene y limpieza
+- Fuente: `Modulo 1.pdf`, página impresa 37, apartado 4.4.
+- No se encontró el contenido ni medidas equivalentes en M1–M10. Faltan las reglas de higiene durante el trabajo y el protocolo de limpieza/verificación antes de devolver el vehículo.
+- Incorporar el apartado en la secuencia fuente, sin resumir las medidas de cuidado de superficies y retiro de residuos. Sin cambios funcionales en auditoría.
