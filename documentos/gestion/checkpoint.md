@@ -1,8 +1,3 @@
-### MAN-CP-SRC2-009 — módulos 6 y 7 auditados estáticamente — 2026-11-30
-- Módulo 6: HTML revisado completo; tres subsecciones sin imágenes/tablas. Falta cotejo textual final con Parte VII; advertencias SRS/airbag/alta tensión y procedimiento no forzado deben reforzarse.
-- Módulo 7: HTML revisado completo. Contradicción de pin 85/86 confirmada; riesgo por método de corte de cable para identificar ignición; validación OEM necesaria para L200 2025, relés, inmovilización, BCM y motocicletas. Sin cambios al contenido por seguridad crítica.
-- UX: módulo 6 tiene acordeón dentro de section.text-block y panel sin ID; probar TOC/hash en navegador. La prueba móvil real sigue sin ejecutarse.
-- Próximo: cotejar módulos 8–10 con fuente; seguir trazabilidad de Partes VI–VII y realizar auditoría de navegación móvil en navegador cuando se disponga de entorno de prueba.
 ### MAN-CP-SRC9-001 — diagnóstico de descarga de batería
 - **Fecha:** 2026-11-30.
 - **Rama:** redesign/manual-ux-2026-11-30.
@@ -383,3 +378,14 @@
 - **Resultado:** DOCX devolvió contenido vacío por acceso binario; Library search no localizó originales. Hay extractos y revisiones previas, pero no se acredita cotejo exhaustivo de cada página/figura del DOCX original.
 - **Bloqueo:** recuperar fuentes en formato accesible para finalizar auditoría completa. No afirmar cierre total hasta revisar material fuente restante.
 - **Sin cambios a HTML/fuentes.**
+
+
+### MAN-CP-UX-AUD-026 — panel móvil y foco
+- **Fecha:** 2026-12-01. Lectura directa del código de navegación móvil.
+- **Hallazgo:** panel fijo/backdrop/trap manual sin semántica de diálogo declarada; cierre por click exterior no restaura foco. Revisión estática.
+- **Acción:** revisar role/modal y foco; validar lector de pantalla y browser real. Sin cambios.
+
+### MAN-CP-UX-AUD-027 — scroll y reduced-motion
+- **Fecha:** 2026-12-01. Confirmación directa en `navigation.js` y `main.js` de `scrollIntoView` smooth explícito.
+- **Hallazgo:** la preferencia CSS reduced-motion no modifica la opción explícita JS.
+- **Acción:** helper compartido o condición para reduced-motion. Sin cambios.
