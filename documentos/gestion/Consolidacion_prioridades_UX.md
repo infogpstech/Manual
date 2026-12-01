@@ -205,3 +205,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-163 — M6 Pages
 - GitHub Pages run 46744136947: build/deploy SUCCESS para el commit M6.
 - Prueba real responsive/teclado pendiente.
+
+
+### MAN-CP-UX-AUD-164 — precisión Pages M6
+- Run 46744136947 SUCCESS sobre b059ea0..., descendiente que contiene el cambio M6 61588526...
+- El run directo de 615885... fue cancelado; no atribuir el éxito a ese run.

@@ -32,3 +32,7 @@ Comparación inversa PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. No s
 
 ## Verificación GitHub Pages — MAN-CP-UX-AUD-163
 GitHub Actions run 46744136947 concluyó `success` para el commit 61588526cfedc667cd3fcfbe404b8b47a175eb61. La prueba real responsive/teclado en navegador sigue pendiente.
+
+
+## Precisión de despliegue
+El run 46744136947 concluyó SUCCESS para el commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518, que incluye el cambio funcional M6 61588526cfedc667cd3fcfbe404b8b47a175eb61. El run directo del commit de código fue cancelado; el build exitoso corresponde al commit descendiente.

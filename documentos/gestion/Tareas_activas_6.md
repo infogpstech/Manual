@@ -37,5 +37,5 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 
 
 ## Verificación GitHub Pages — MAN-UX-EDT-146
-- Build/deploy SUCCESS, run 46744136947, commit de código 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+- Build/deploy SUCCESS, run 46744136947, commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518 (incluye el código M6 del commit 61588526cfedc667cd3fcfbe404b8b47a175eb61).
 - Prueba real responsive/teclado en navegador pendiente.

@@ -2426,3 +2426,7 @@ Se corrigió la distribución de registros de tareas: Tareas_activas_4.md se res
 
 ### MAN-CP-UX-AUD-163 — GitHub Pages M6
 GitHub Actions run 46744136947 «pages build and deployment» concluyó `success` para el commit 61588526cfedc667cd3fcfbe404b8b47a175eb61, que contiene la corrección de desmontaje M6. La prueba real responsive/teclado en navegador no se ejecutó y permanece pendiente.
+
+
+### MAN-CP-UX-AUD-164 — precisión de referencia del build M6
+Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el commit `b059ea0bcc2106bfc318d85a73fd99bde8a0d518`, que incluye como ancestro el cambio funcional M6 `61588526cfedc667cd3fcfbe404b8b47a175eb61`. El commit `615885...` tuvo un run anterior cancelado; el build SUCCESS corresponde al commit desplegado `b059...`. No cambia el resultado del código, solo se precisa el SHA del despliegue.

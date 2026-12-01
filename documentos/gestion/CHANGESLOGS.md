@@ -670,3 +670,6 @@
 
 
 | 2026-12-01 | GitHub Pages run 46744136947; modulos/modulo6.html, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-163 / MAN-UX-EDT-146 | Build/deploy Pages SUCCESS para M6; prueba real responsive/teclado pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-CP-UX-AUD-164 | Se precisa que Pages run 46744136947 desplegó b059ea0..., que incluye el cambio M6 61588526...; el run directo de 615885... fue cancelado. |

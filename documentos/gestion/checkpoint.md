@@ -239,3 +239,9 @@
 - GitHub Pages run 46744136947: build/deploy SUCCESS para commit 61588526cfedc667cd3fcfbe404b8b47a175eb61.
 - M6: corrección de desmontaje y acordeón de almacenamiento desplegados correctamente.
 - Prueba real responsive/teclado pendiente.
+
+
+### MAN-CP-UX-AUD-164 — corrección de referencia Pages M6
+- Run 46744136947 concluyó SUCCESS para el commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
+- Ese commit incluye como ancestro el cambio funcional M6 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+- El run asociado directamente al commit 615885... fue cancelado; el build SUCCESS es el run del commit b059...
