@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-078 — destino de enlaces «Volver al Índice»
-- Fecha: 2026-12-01. Se rastrearon las 19 referencias `href="#intro_manual_borrador_i"` en M1–M10 y el destino del portal index.
-- M1 contiene el ID `intro_manual_borrador_i` y sus 3 enlaces resuelven localmente. M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1) y M9 (2) suman 16 enlaces sin destino en su propio documento.
-- El portal `index.html` no contiene ID `contenido-manual` ni `intro_manual_borrador_i`; el selector CSS `#contenido-manual` existe pero no tiene elemento correspondiente. Por tanto, no debe proponerse `../index.html#contenido-manual` sin crear/verificar ese destino.
-- **Decisión pendiente:** determinar si «Volver al Índice» debe abrir el portal principal `../index.html`, dirigir a la introducción del módulo o usar un ancla estable nueva. La etiqueta actual sugiere índice principal, pero no se cambia sin definir destino único.
-- **Estado:** hallazgo de navegación confirmado; sin cambios HTML/CSS. Siguiente: definir destino canónico, actualizar enlaces de forma atómica y validar navegación/historial.
-
-
 ### MAN-CP-UX-AUD-079 — secuencia de recepción y orden de trabajo
 - Fecha: 2026-12-01. Cotejadas visualmente las seis diapositivas de `Modulo1_Presentacion_1_Protocolo_y_Orden.pptx` y las diapositivas 2–8 de presentación 2 con M3.
 - **Orden/formulario:** presentación 1 detalla datos de cliente, vehículo, instalación y técnico; M3 contiene explicación e imágenes de formulario. Correspondencia general localizada.
@@ -264,3 +256,12 @@
 - Escape/toggle conservan restauración; aviso role=status y reduced-motion preservados.
 - Pruebas: V8 syntax PASS; comprobaciones estáticas PASS. Browser/teclado real pendiente.
 - Siguiente: Code Review y continuar con tareas P1 restantes.
+
+
+### MAN-CP-UX-AUD-108 — Code Review foco TOC
+- Fecha: 2026-12-01. Commit revisado: 41a3c711a166d9f507ce3ad333c09a3b5a688dea.
+- Code Review favorable; focusElement se probó con elementos simulados: agrega tabindex=-1 solo a destino no naturalmente enfocable y aplica preventScroll.
+- TOC mismo módulo, hash inicial, hashchange y popstate llaman navigateToHash(true).
+- reduced-motion, role=status, Escape/toggle, clic exterior y resize preservados.
+- Sintaxis V8 PASS. Browser/teclado/lector de pantalla real pendiente.
+- Siguiente: continuar con el siguiente hallazgo P1 de rendimiento/UX: desacoplar controles del TOC de la carga fetch de módulos.

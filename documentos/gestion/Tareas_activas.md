@@ -612,3 +612,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Resize a móvil también corrige foco si estaba dentro del sidebar que se oculta.
 - Escape/toggle siguen restaurando foco al toggle; role=status y reduced-motion se mantienen.
 - Sintaxis V8 PASS. Browser/teclado real pendiente.
+
+
+### MAN-UX-NAV-075 — Code Review
+- Estado: revisión estática favorable.
+- Se probó focusElement con elementos simulados: tabindex=-1 solo para destino no naturalmente enfocable y focus({preventScroll:true}).
+- Se verificaron las llamadas de foco para TOC, hash inicial, hashchange y popstate.
+- role=status, reduced-motion, Escape/toggle y clic exterior se preservan.
+- Browser/teclado/lector de pantalla real pendiente.

@@ -1314,3 +1314,14 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Escape/toggle | Mantiene restauración al toggle |
 | role=status / reduced-motion | Preservados |
 | Sintaxis V8 | PASS |
+
+
+## MAN-CP-UX-AUD-108 — Code Review foco TOC
+| Prueba | Resultado |
+|---|---|
+| Sintaxis V8 | PASS |
+| focusElement con destino no enfocable | tabindex=-1 y preventScroll |
+| focusElement con destino enfocable | focus sin modificar tabindex |
+| TOC/hash/popstate | Rutas configuradas para mover foco |
+| reduced-motion / role=status | Preservados |
+| Browser/teclado real | Pendiente |

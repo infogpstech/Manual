@@ -46,3 +46,10 @@ El foco nunca queda en el sidebar oculto después de navegación TOC; destino co
 - Escape/toggle, role=status y reduced-motion se conservan.
 - Sintaxis V8 y comprobaciones estáticas: PASS.
 - Browser/teclado real pendiente.
+
+
+## Code Review — 2026-12-01
+- Diff de navigation.js revisado; cambios limitados al manejo de foco y rutas asociadas.
+- Prueba simulada de focusElement aprobada para elementos naturalmente enfocables y no enfocables.
+- Sintaxis V8 PASS; llamadas de hash, popstate y TOC verificadas.
+- Code Review favorable. Navegador real pendiente.

@@ -1786,3 +1786,15 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Al cambiar a viewport móvil, si el foco estaba dentro del sidebar que pasa a ocultarse, se mueve al toggle.
 - Escape/toggle siguen restaurando foco al toggle; el aviso role=status por fallo de fetch se conserva; reduced-motion continúa aplicado.
 - Pruebas estáticas: compilación V8 PASS y verificaciones de rutas de foco/atributos PASS. No se ejecutó navegador real.
+
+
+### MAN-UX-NAV-108 — Code Review de foco TOC
+- Se revisó el diff del commit 41a3c711a166d9f507ce3ad333c09a3b5a688dea.
+- navigateToHash(true) se invoca en TOC mismo módulo, hash inicial, hashchange y popstate.
+- Destino panel → botón accordion; heading/destino → foco al destino, con tabindex=-1 cuando no es naturalmente enfocable.
+- Scroll conserva prefers-reduced-motion y focus usa preventScroll.
+- Clic exterior enfoca control pulsado; si el foco quedaría en sidebar oculto, usa toggle. Escape/toggle mantienen restauración; resize a móvil también evita foco oculto.
+- Se preserva role=status en fallo de fetch.
+- Prueba adicional: focusElement extraído del código se ejecutó con elementos simulados; elemento no enfocable recibió tabindex=-1 y focus({preventScroll:true}); elemento enfocable recibió foco sin cambio de tabindex. Sintaxis V8 PASS.
+- **Resultado:** Code Review favorable; sin cambios adicionales de código.
+- **Límite:** hash/recarga/atrás/adelante, teclado y lector de pantalla requieren navegador real autorizado.
