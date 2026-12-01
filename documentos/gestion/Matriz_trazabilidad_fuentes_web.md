@@ -575,3 +575,10 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | M7 | h1→h3; h4→h5; estructura variable | Normalizar nivel y título/cuerpo |
 | M8 | h1→h4 | Ajustar tabla y encabezados |
 | M9/M10 | Estructura escasa | Cotejar headings y contenido accordion |
+
+
+### MAN-UX-AUD-021 — granularidad del TOC
+| Caso | Hallazgo | Acción |
+|---|---|---|
+| M3 | Un accordion agrupa recepción, inspección, comunicación y transición; TOC ofrece una sola entrada | Añadir anclas/TOC selectivo a subpasos tras reordenar |
+| Módulos con subtemas internos | TOC JS solo extrae `.accordion`, no headings internos | Identificar bloques largos y anclas útiles, evitar sobrecarga |
