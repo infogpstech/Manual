@@ -37,3 +37,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-018 — reduced motion
 - `navigation.js` y `main.js` usan `scrollIntoView` smooth explícito; no consultan `prefers-reduced-motion`. Añadir lógica y verificar normal/reducido. No se modificó JS.
+
+
+## MAN-UX-AUD-019 — accordion/panel
+- Comprobación textual aproximada: 29 acordeones en M1–M10, no se detectó asociación control/panel cuestionable. Confirmar DOM y comportamiento con browser real. Sin cambios.
