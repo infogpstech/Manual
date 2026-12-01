@@ -1,15 +1,3 @@
-### MAN-CP-UX-AUD-018 — movimiento reducido en navegación
-- **Fecha:** 2026-11-30. Se inspeccionaron llamadas JS a scroll suave.
-- **Hallazgo:** `navigation.js` y `main.js` solicitan `scrollIntoView` con behavior smooth y no consultan explícitamente preferencia reduced-motion. CSS no sustituye la opción JS explícita.
-- **Acción:** respetar `prefers-reduced-motion` en helper de scroll y verificar navegación/accordion en ambos modos.
-- **Sin cambios JS;** inspección estática.
-
-
-
-
-
-
-
 ### MAN-CP-UX-AUD-019 — asociación de acordeones
 - **Fecha:** 2026-11-30. Comprobación textual aproximada de asociación accordion/panel en M1–M10.
 - **Resultado:** 29 controles, ninguno con pareja cuestionable detectada por regex (M1:3, M2:4, M3:1, M4:4, M5:4, M6:3, M7:5, M8:1, M9:2, M10:3).
@@ -263,3 +251,11 @@
 - M7 concentra procedimientos y detalles técnicos de relés y señales; los riesgos/inconsistencias identificados en revisiones anteriores siguen pendientes de revisión técnica y fuente OEM. No se considera verificada la seguridad/validez de esas instrucciones.
 - Sin cotejo integral de fuentes DOCX II–VII; sin navegador. No se modifica HTML/CSS/JS.
 - **Resultado:** pasada de cobertura de M6–M10 completada, se reconfirman hallazgos existentes. Próxima fase: consolidación del mapa de cobertura, agrupación de hallazgos por dependencia/prioridad y revisión de duplicados/consistencia de registro antes de cerrar la auditoría.
+
+
+### MAN-CP-UX-AUD-048 — consolidación preliminar de etapas y dependencias
+- **Fecha:** 2026-12-01. Revisión de estado de Auditoría, Matriz, tareas activas y checkpoints.
+- Etapas revisadas en esta continuidad: recursos gráficos y rutas, anchors/links internos, enlaces externos/retorno, consistencia terminológica, cobertura y secuencia M1–M10.
+- Se reconfirmó la lista de hallazgos y dependencias: no se duplican incidencias. No se declara auditoría integral cerrada debido al cotejo incompleto de DOCX II–VII, pruebas de navegador pendientes, validación visual de imágenes y revisión OEM/técnica.
+- Compare GitHub: rama de trabajo con 663 commits ahead y 1 behind respecto a main en la comparación consultada; base main SHA `ea538e965c6e4d250b698b8281b37019390afdb2`. No se sincronizó ni modificó main.
+- **Siguiente:** elaborar consolidación de prioridades, dependencias, lotes de corrección y criterios de verificación para la fase posterior; permanecer en auditoría hasta desbloquear fuentes/validaciones.
