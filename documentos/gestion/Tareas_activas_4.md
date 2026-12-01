@@ -53,3 +53,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-022 — ARIA accordion
 - Paneles sin ID detectados: M6 3/3; M7 3/5; M10 3/3. `main.js` no asigna `aria-controls` si falta ID. Añadir IDs y validar. Sin cambios HTML/JS.
+
+
+## MAN-UX-AUD-023 — tablas
+- M1 (4 columnas) y M8 (2 columnas) presentan encabezados y cuerpo semánticos; CSS no tiene wrapper/estrategia de overflow. Probar móvil/zoom y ajustar. Sin cambios.
