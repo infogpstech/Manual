@@ -2186,3 +2186,14 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - GitHub Pages run 46729186813: build/deploy success.
 - **Resultado:** Code Review favorable. No requiere cambios adicionales.
 - Pendiente editorial separado: cotejar los cuatro términos añadidos y diferencias de definiciones con fuente aprobada; no se cierra la revisión terminológica integral.
+
+
+### MAN-UX-EDT-138 — Code Review del glosario M1
+- Commit revisado: `a5acbcee9ae8ae72e9e6c89b6910c71c4e681da3`.
+- Blocking issues: 0. Non-blocking de código: 0. Nitpicks: 0.
+- Numeración de 18 entradas consecutiva 1–18; la errata `aLTErnativo` ya no aparece.
+- Comparación inversa de los tres cambios de texto coincide exactamente con el respaldo: dos ordinales y una errata.
+- Definiciones, estructura, IDs, hrefs y src preservados.
+- GitHub Pages run 46729186813: build/deploy success.
+- **Resultado:** Code Review favorable. No requiere cambios adicionales.
+- Pendiente editorial separado: cotejar los cuatro términos añadidos y diferencias de definiciones con fuente aprobada; no se cierra la revisión terminológica integral.

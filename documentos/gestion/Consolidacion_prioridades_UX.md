@@ -141,3 +141,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-138 — cierre editorial acotado del glosario
 - Numeración 1–18 y errata corregidas; Code Review favorable y Pages build/deploy success.
 - No se reescribieron definiciones; los términos añadidos y diferencias frente al PDF Parte I p. 8 siguen pendientes de cotejo editorial.
+
+
+### MAN-CP-UX-AUD-138 — cierre editorial acotado del glosario
+- Numeración 1–18 y errata corregidas; Code Review favorable y Pages build/deploy success.
+- No se reescribieron definiciones; los términos añadidos y diferencias frente al PDF Parte I p. 8 siguen pendientes de cotejo editorial.
