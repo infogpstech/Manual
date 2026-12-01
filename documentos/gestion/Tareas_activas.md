@@ -413,3 +413,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** tres bloques vacíos localizados; cambio pendiente.
 - Verificar si los `.text-block` vacíos de M2 línea 300 y M5 líneas 166/289 generan espaciado requerido o son residuos de edición.
 - Si son redundantes, eliminarlos con respaldo y comparación; preservar la separación visual con CSS/márgenes existentes, sin introducir estilos no relacionados.
+
+
+### MAN-UX-NAV-081 — prueba de navegación en navegador
+- **Estado:** integridad estática de archivos favorable (144/144); runtime pendiente.
+- Mantener pruebas de carga HTTP, MIME, navegación entre módulos, recarga y fallos de fetch en UX013-C. No reabrir correcciones de rutas de archivo salvo que el navegador revele fallos.

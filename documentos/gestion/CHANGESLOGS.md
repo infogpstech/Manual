@@ -427,3 +427,6 @@
 
 
 | 2026-12-01 | `modulos/modulo2.html`, `modulos/modulo5.html`; matriz | MAN-CP-UX-AUD-080 / MAN-UX-SEM-080 | Se detectan tres contenedores `.text-block` vacíos (M2:1, M5:2); se registra posible residuo/espaciador. Sin cambios HTML. |
+
+
+| 2026-12-01 | `index.html`, M1–M10; árbol Git | MAN-CP-UX-AUD-081 / MAN-UX-NAV-081 | Verificación de 144 rutas locales href/src: 144 destinos existentes, 0 rotas. Fragmentos hash excluidos y registrados por separado. Sin cambios. |

@@ -523,3 +523,11 @@
 - No se localizaron encabezados, enlaces o botones vacíos ni imágenes sin src en esta comprobación.
 - **Impacto:** marcado/espaciado innecesario y ruido estructural; posible residuo de edición. No se elimina hasta verificar que no funciona como separador intencional.
 - **Estado:** análisis estático; sin cambios HTML. Siguiente: revisar efecto visual y retirar únicamente si no cumple función de espaciado.
+
+
+### MAN-CP-UX-AUD-081 — verificación de rutas locales HTML
+- Fecha: 2026-12-01. Se comprobaron 144 referencias locales href/src en index.html y M1–M10 contra el árbol actual de la rama.
+- Resultado: 144 destinos existentes; 0 rutas de archivo locales rotas.
+- Los fragmentos `#...` se evaluaron por separado; permanecen los 16 enlaces «Volver al Índice» sin destino local registrados en CP-078.
+- **Límite:** comprobación estática del árbol; no valida carga HTTP, mayúsculas/minúsculas del servidor, permisos, MIME ni comportamiento del navegador.
+- **Estado:** revisión estática de rutas completada; sin cambios. Siguiente: conservar este resultado como línea base y validar en navegador durante UX013-C.

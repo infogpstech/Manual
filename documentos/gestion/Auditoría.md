@@ -1601,3 +1601,7 @@ Se localizaron 19 enlaces `#intro_manual_borrador_i`: tres en M1 resuelven; 16 e
 | M5 | 289 | Después de imágenes 14–16 de desmontaje | `.text-block` vacío |
 
 No se detectaron encabezados, enlaces o botones vacíos ni imágenes sin src. Los bloques podrían actuar como separadores, pero no contienen contenido; verificar presentación antes de retirar. Sin cambios.
+
+
+### MAN-UX-NAV-081 — integridad de rutas locales
+Se verificaron 144 referencias locales `href/src` en `index.html` y M1–M10 contra el árbol de la rama: 144 destinos existen, sin rutas locales de archivo rotas. Los fragmentos se excluyeron y se mantienen como hallazgo separado MAN-UX-NAV-078. No se validó carga en navegador/servidor. Sin cambios.

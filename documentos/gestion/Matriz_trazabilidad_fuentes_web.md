@@ -1034,3 +1034,11 @@ Total: 19 enlaces; 16 sin destino. Definir destino canónico antes de corregir.
 | M1/M3/M4/M6/M7/M8/M9/M10 | 0 | — |
 
 Hallazgo estático; confirmar función de espaciado antes de eliminar.
+
+
+## MAN-CP-UX-AUD-081 — rutas locales
+| Alcance | Referencias href/src | Destinos existentes | Rutas rotas |
+|---|---:|---:|---:|
+| index.html + M1–M10 | 144 | 144 | 0 |
+
+Los fragmentos hash no forman parte de esta comprobación; ver MAN-CP-UX-AUD-078. La verificación no sustituye una prueba HTTP/browser.
