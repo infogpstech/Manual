@@ -794,10 +794,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-TOOLS-003 — recuperar el multímetro digital en M5
 - **Fase:** cotejo editorial y recuperación de figura.
-- **Estado:** auditada; implementación pendiente de incorporación segura del recurso original.
-- **Hallazgo:** el DOCX Parte I, capítulo III, incluye el multímetro digital como primera herramienta; M5 muestra el probador de línea y herramientas manuales, pero omite el multímetro y su figura. La imagen de probador ya está cubierta por el asset existente.
-- **Alcance:** incorporar el multímetro en el apartado «Herramientas y Equipo de Medición» de M5, usando la figura original image13.png; mantener el probador de línea actual y evitar duplicar image14.jpeg.
-- **Restricciones:** no modificar M3; no añadir procedimientos de medición de corriente en serie ni instrucciones sobre circuitos energizados; cualquier contenido funcional debe revisarse por seguridad técnica. No reconstruir ni reemplazar la imagen fuente con una imagen distinta.
-- **Bloqueo operativo:** la fuente está disponible dentro del artifact extraído, pero el flujo GitHub disponible no ofrece transferencia directa de bytes locales hacia un asset binario. Resolver la ruta de incorporación antes de editar M5; mientras tanto, no crear una referencia a un archivo inexistente.
-- **Aceptación:** asset original íntegro versionado; referencia válida desde M5; figura con texto alternativo descriptivo; descripción segura cotejada con DOCX; respaldo, comparación inversa, revisión estática y checkpoint.
+- **Estado:** subfase textual 003A en implementación; subfase visual 003B pendiente.
+- **Hallazgo:** el DOCX Parte I, capítulo III, incluye el multímetro digital como primera herramienta; M5 muestra el probador de línea y herramientas manuales, pero omite el multímetro y su figura.
+- **Alcance 003A:** añadir una descripción general segura del multímetro digital en «Herramientas y Equipo de Medición» de M5; mantener el probador de línea y herramientas existentes.
+- **Alcance 003B:** incorporar la figura original image13.png cuando se confirme su procedencia/derechos y se resuelva la transferencia del archivo binario. No duplicar image14.jpeg, ya cubierta por el probador existente.
+- **Restricciones:** no modificar M3; no añadir medición de corriente en serie, instrucciones de puntas/terminales ni pruebas sobre circuitos energizados; no reconstruir ni sustituir la figura original.
+- **Aceptación 003A:** descripción cotejada, sin procedimiento peligroso, respaldo, comparación inversa y revisión estática. **Aceptación 003B:** recurso original íntegro, derechos verificados, referencia válida y alt descriptivo.
 - **Auditoría:** MAN-UX-TOOLS-003 en Auditoría.md. Respaldo exacto de M5: documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-003/modulos__modulo5.html (blob e09da122aa34692ce3a8252077be9fc3196543c6).
