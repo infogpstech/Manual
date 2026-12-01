@@ -276,3 +276,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-023 | Dos tablas M1/M8 semánticamente marcadas, pero sin estrategia explícita de overflow móvil; prueba pendiente. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-024 | Rangos fuente repetidos en distintos bloques de matriz; consolidar vista actual sin borrar historial. Sin cambios. |
