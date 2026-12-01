@@ -468,3 +468,15 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 
 ### MAN-GOV-002 — Nota de alcance sobre archivos fragmentados
 Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual original y no se deben interpretar como módulos independientes. La correspondencia debe realizarse por tema, título, paginación y continuidad, no por número de archivo. Un módulo web puede contener información proveniente de varios fragmentos y un fragmento puede abarcar temas de más de un módulo. El índice y la estructura pedagógica del manual completo, no los límites de los archivos, determinan la estructura web.
+
+
+### MAN-SRC-011-M — M3: estructura, recepción, voltaje y funciones
+| Elemento | Hallazgo | Acción pendiente |
+|---|---|---|
+| HTML semántico | h4 encapsula texto descriptivo y listas concatenadas en p | Convertir en headings/p/listas semánticas tras cotejo completo |
+| Numeración | Secuencia 4→6; niveles de encabezado inconsistentes | Reconstruir índice global del manual fuente continuo |
+| Identidad | VIN no localizado como campo cotejado | Incorporar checklist de identificación validado |
+| Encendido | Smart Key y pedal/transmisión sin variantes OEM | Procedimiento condicionado por manual del fabricante |
+| Voltaje | «Tacómetro» incorrecto; brillo tester no cuantitativo; paralelo ambiguo | Corregir mediante fuente validada y advertencias de medición |
+| Funciones | Lista/figuras no transformadas en checklist de estados/evidencia | Cotejar y ordenar grupos y estados de prueba |
+| Interior | Párrafos/líneas concatenados; cobertura parcial | Cotejar pertenencias, polarizado, asiento, kit y repuesto |
