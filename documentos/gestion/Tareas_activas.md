@@ -721,7 +721,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-IMG-135 — reparar rutas de imágenes de presentaciones
-- **Estado:** implementación estática realizada; Code Review pendiente.
+- **Estado:** completada; 13 rutas corregidas, pruebas estáticas y Code Review favorables (MAN-135/136); Pages build/deploy success. Visualización real pendiente.
 - Se corrigen 11 rutas en `Capacitacion_Tecnica_GPS.html` y 2 en `Plantilla.html`, usando `../assets/images/`.
 - Pruebas estáticas: 13/13 destinos existentes; cero prefijos antiguos; contenido, alt, IDs y enlaces preservados.
 - Plan: `documentos/gestion/Plan_implementacion_UX029.md`.

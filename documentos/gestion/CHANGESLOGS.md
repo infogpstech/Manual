@@ -586,3 +586,6 @@
 
 
 | 2026-12-01 | Capacitacion_Tecnica_GPS.html, Plantilla.html, Auditoría.md, Plan_implementacion_UX029.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-135 / MAN-UX-IMG-135 | Se corrigen 13 rutas de imágenes rotas en las dos presentaciones para apuntar a assets/images. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX029.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-136 / MAN-UX-IMG-136 | Code Review favorable de 13 rutas de imágenes en presentaciones; GitHub Pages build/deploy success. |

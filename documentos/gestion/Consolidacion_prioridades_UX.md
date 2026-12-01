@@ -128,6 +128,6 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 
 
 ### MAN-CP-UX-AUD-135 — rutas de presentaciones
-- MAN-UX-AUD-039: 13 referencias corregidas estáticamente; 13/13 destinos existen bajo `assets/images/`.
+- MAN-UX-AUD-039: completada estáticamente y Code Review favorable (MAN-135/136); 13/13 destinos existen y Pages build/deploy success. Visualización real pendiente.
 - No se modifican recursos originales ni contenido didáctico.
 - Validación visual de navegador pendiente.

@@ -2153,3 +2153,16 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Se reemplazó únicamente el prefijo por `../assets/images/`; nombres de archivo y demás atributos quedan intactos.
 - Pruebas estáticas: 13/13 rutas nuevas existen en el árbol Git; 0/13 prefijos antiguos; atributos alt, IDs, hrefs y texto visible preservados; al revertir el prefijo, ambos HTML coinciden con sus respaldos.
 - Code Review y Pages build/deploy pendientes.
+
+
+### MAN-UX-IMG-136 — Code Review de rutas de presentaciones
+- Commit revisado: `f7f0b096316c7e62ff0cf5dab2be8a41c6513203`.
+- Blocking issues: 0. Non-blocking funcionales: 0. Nitpicks: 0.
+- Capacitacion_Tecnica_GPS.html: 11/11 rutas ahora apuntan a `../assets/images/`.
+- Plantilla.html: 2/2 rutas ahora apuntan a `../assets/images/`.
+- Las 13 rutas resuelven a archivos versionados; los 13 recursos originales se conservan.
+- Al revertir únicamente el prefijo en ambos archivos, el contenido coincide exactamente con los respaldos.
+- Texto, alt, IDs, hrefs, clases y estructura preservados.
+- GitHub Pages run 46728537038: build/deploy success.
+- **Resultado:** Code Review favorable; no requiere cambios adicionales.
+- Visualización real en navegador de las presentaciones sigue pendiente de entorno autorizado.

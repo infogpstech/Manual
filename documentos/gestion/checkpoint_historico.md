@@ -1656,3 +1656,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Sin cambios al contenido técnico.
 - Browser test real pendiente.
 - Siguiente: Code Review y continuar con la siguiente tarea P1 de UX/semántica.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-105 — Code Review de enlaces de retorno
+- Fecha: 2026-12-01. Commit revisado: 7e7f770396c306d98b1cd5757e485b9c2da89196.
+- Code Review favorable: diez headers con id="inicio-modulo", 19 enlaces inferiores al destino y diez enlaces superiores al portal preservados.
+- M1 se estandarizó junto con M2/M3/M4/M5/M7/M8/M9; M6/M10 reciben el ancla para uniformidad.
+- Sin cambios de contenido técnico ni de navegación lateral.
+- Browser test real pendiente para scroll y restauración de posición.
+- Siguiente: continuar con el siguiente hallazgo P1 del backlog UX.

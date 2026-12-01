@@ -26,3 +26,11 @@ Corregir las rutas relativas de imágenes en las dos presentaciones para que apu
 
 ## Límites
 La existencia de archivos y la resolución relativa se prueban estáticamente; la visualización real de las presentaciones requiere navegador autorizado.
+
+
+## Code Review — MAN-136
+- Commit revisado: `f7f0b096316c7e62ff0cf5dab2be8a41c6513203`.
+- Blocking issues: 0; non-blocking funcionales: 0; nitpicks: 0.
+- 13/13 rutas nuevas resuelven; texto, alt, IDs, hrefs y orden preservados.
+- GitHub Pages run 46728537038: build/deploy success.
+- Resultado: favorable; validación visual real pendiente.
