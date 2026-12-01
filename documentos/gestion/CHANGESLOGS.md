@@ -373,3 +373,6 @@
 
 
 | 2026-12-01 | `.github/workflows/extraccion-fuentes.yml`, `assets/js/navigation.js`, árbol del repositorio; plan UX013 | MAN-CP-UX-AUD-062 / MAN-UX-TEST-062 | Se verificó que no existe suite/configuración de pruebas UI y que el workflow disponible solo extrae fuentes. Se precisaron riesgos de foco y reduced-motion. Se creó plan de validación sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`, `assets/js/main.js`; matriz | MAN-CP-UX-AUD-063 / MAN-UX-SEM-063 | Inspección semántica: 30 acordeones sin type explícito, 10 toggles sin type y 9 paneles sin ID en M6/M7/M10; relación aria-controls incompleta. Sin cambios funcionales. |

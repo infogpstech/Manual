@@ -816,3 +816,20 @@ Los diez módulos cargan cuatro recursos relativos cada uno (una hoja CSS y tres
 | Foco menú móvil | Cierre exterior no restaura foco; trap parcial | Hallazgo confirmado por código; CP-026 |
 
 Plan siguiente: `documentos/gestion/Plan_implementacion_UX013.md`.
+
+
+## MAN-CP-UX-AUD-063 — botones y paneles accesibles
+| Módulo | Acordeones sin `type="button"` | Paneles sin ID |
+|---|---:|---:|
+| M1 | 3 | 0 |
+| M2 | 4 | 0 |
+| M3 | 1 | 0 |
+| M4 | 4 | 0 |
+| M5 | 4 | 0 |
+| M6 | 3 | 3 |
+| M7 | 5 | 3 |
+| M8 | 1 | 0 |
+| M9 | 2 | 0 |
+| M10 | 3 | 3 |
+
+Total: 30 acordeones sin type explícito; 9 paneles sin ID (M6/M7/M10). Diez toggles de navegación también carecen de type explícito. Actualmente no se localizó un form contenedor; el type se recomienda para evitar comportamiento submit futuro. Paneles sin ID impiden generar aria-controls.

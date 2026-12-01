@@ -1418,3 +1418,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Por tanto, la frase “pruebas automatizadas disponibles” en el checkpoint 057 no está respaldada por infraestructura de pruebas identificada; se corrige su interpretación: las comprobaciones realizadas hasta ahora fueron estáticas y manuales mediante inspección del repositorio.
 - Confirmación directa de riesgos ya registrados: `navigation.js` usa `scrollIntoView({behavior:"smooth"})` sin consultar `prefers-reduced-motion`; el cierre por clic exterior llama `closeMenu()` sin restaurar foco; el control de foco solo intercepta Tab cuando el foco está exactamente en el primer/último elemento, no constituye un diálogo modal completamente robusto.
 - **Estado:** hallazgos documentados; no se modificó código. Plan de validación UX013 creado.
+
+
+### MAN-UX-SEM-063 — tipo de botón y relación acordeón/panel
+**Archivos:** `modulos/modulo1.html`–`modulos/modulo10.html`.
+- Se identificaron 30 botones de acordeón sin atributo `type="button"` (3,4,1,4,4,3,5,1,2,3 por módulo). También los diez controles de apertura de navegación carecen de `type` explícito.
+- Actualmente no se localizó un formulario que envuelva esos controles; por ello no se demuestra un envío accidental en el estado actual. Sin embargo, el comportamiento predeterminado HTML es `submit` si un botón queda dentro de un formulario en una modificación futura. Hallazgo preventivo de prioridad baja/media.
+- Confirmación corregida de IDs de panel: M6 (3), M7 (3) y M10 (3) tienen paneles sin ID. M1–M5 y M8–M9 tienen ID en todos los paneles revisados. La comprobación anterior de MAN-UX-SEM-058 no detectaba todos los tipos de etiqueta de panel; esta inspección amplia confirma el hallazgo previo MAN-CP-UX-AUD-022.
+- En los paneles sin ID, `main.js` no asigna `aria-controls` porque solo lo configura cuando `panel.id` existe. Deben asignarse IDs estables y únicos y comprobar relación control/panel.
+- No se modificó HTML/JS; validación estática únicamente.

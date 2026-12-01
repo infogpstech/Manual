@@ -93,3 +93,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Confirmados riesgos de foco y reduced-motion en navigation.js; relacionados con CP-026/027.
 - Plan: `documentos/gestion/Plan_implementacion_UX013.md`.
 - **Siguiente:** seleccionar herramienta de validación HTML y estrategia de prueba reproducible; ejecutar auditoría estática primero. Sin cambios funcionales.
+
+
+## MAN-CP-UX-AUD-063 — botones y paneles
+- 30 acordeones y 10 toggles sin type explícito; no se detectó form contenedor actual (prevención).
+- 9 paneles sin ID en M6/M7/M10; aria-controls no se genera para ellos. Confirmado CP-022.
+- **Siguiente:** inspeccionar estructura de paneles y definir IDs estables antes de corregir; ejecutar validador HTML. Sin cambios.

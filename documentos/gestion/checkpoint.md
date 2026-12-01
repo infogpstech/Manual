@@ -362,3 +362,10 @@
 - Se confirma en código que navegación usa scroll smooth sin consultar reduced-motion y que cierre por clic exterior no restaura foco; el trap de Tab es parcial. Hallazgos relacionados con CP-026/027.
 - Plan creado: `documentos/gestion/Plan_implementacion_UX013.md`. No se modificó código funcional.
 - Siguiente: completar el inventario de dependencias/recursos, elegir validador HTML y estrategia de pruebas autorizada, después ejecutar UX013-A y UX013-B. No declarar navegador hasta ejecutar realmente.
+
+
+### MAN-CP-UX-AUD-063 — semántica de botones y paneles
+- Fecha: 2026-12-01. Inspección de controles en M1–M10 y relación con `main.js`.
+- 30 acordeones y 10 toggles de navegación no declaran `type="button"`; no se localizó form contenedor actual, por lo que se registra como prevención de regresión.
+- Nueve paneles carecen de ID: M6 (3), M7 (3), M10 (3). `main.js` no asigna `aria-controls` cuando el panel no tiene ID. Se confirma el hallazgo previo CP-022; una pasada regex anterior limitada a div no detectó los demás tipos de panel.
+- No se modificó código. Siguiente: revisar etiquetas reales de panel en M6/M7/M10, planificar IDs estables y completar validación semántica HTML con herramienta adecuada.
