@@ -123,9 +123,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-037 — corregir numeración de inspección interior
-- Fuente: `Modulo 1.pdf`, página impresa 30, secciones 9.1 y 9.2.
-- M3 pasa de «I. Condiciones Generales del Interior» a «III. Revisión de Herramientas», sin subsección II. Normalizar numeración (previsiblemente II) después de verificar el resto del módulo.
-- Sin cambios funcionales durante la auditoría.
+- Fuente primaria: `Manual Borrador.pdf`, página impresa 30, secciones 9.1 «Condiciones Generales del Interior» y 9.2 «Revisión de Herramientas».
+- M3 pasa de «I. Condiciones Generales del Interior» a «III. Revisión de Herramientas», sin subsección II. La fuente confirma que se trata del segundo subapartado; la numeración romana correcta en M3 es «II».
+- Alcance: cambiar únicamente el ordinal III→II, conservando el texto del encabezado, su ubicación y la estructura existente.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## MAN-UX-AUD-038 — normalizar secuencia de prevención de accidentes en M5

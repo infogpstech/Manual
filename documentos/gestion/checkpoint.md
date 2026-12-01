@@ -1,13 +1,5 @@
 
 
-### MAN-CP-UX-AUD-153 — triage no invasivo M8
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 16fc2c17847c038eb76d9da43443361f0fa00438.
-- M8 incorpora flujo inicial de seis pasos y tabla con ocho síntomas/primeras verificaciones seguras.
-- Se excluyen procedimientos eléctricos detallados, fusibles, relés, cortes, restauración, corriente en serie, alimentación por ignición y pruebas de batería.
-- Revisión estática: 5 IDs, 0 duplicados, 0 desbalances de etiquetas; 9 filas HTML (encabezado + 8 síntomas).
-- GitHub Pages y navegador real pendientes; MAN-UX-EDT-143 permanece abierta hasta build y pruebas.
-
-
 ### MAN-CP-UX-AUD-154 — build Pages M8
 - GitHub Pages run 46742053769: build/deploy SUCCESS para commit 16fc2c17847c038eb76d9da43443361f0fa00438.
 - M8: flujo de triage y tabla de ocho síntomas desplegados correctamente.
@@ -264,3 +256,12 @@
 - M3 mantiene la secuencia de encabezados h2 1–8; cuatro data-toc-label coinciden con sus encabezados visibles. Comparación inversa, IDs, balance HTML y Code Review estático PASS.
 - MAN-UX-EDT-147 completada en código y revisión estática. QA responsive/teclado real permanece en la etapa global final.
 - Próxima tarea no bloqueada: continuar la auditoría editorial de M3/M4 y el cotejo de imágenes de Parte II; MAN-UX-RECEPTION-IMG-009 queda abierta hasta autorización de derechos y carga binaria verificable.
+
+
+### MAN-CP-UX-AUD-037-START — inicio de corrección de ordinal interior M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 04c9520d7ba312eb175de540c21ed3f1f065070e.
+- Se recupera MAN-UX-AUD-037 ya registrada en Tareas_activas_4.md; no se crea un ID duplicado.
+- Fuente PDF p.30 confirma 9.1 Condiciones Generales del Interior y 9.2 Revisión de Herramientas; M3 usa I y III, por lo que el ordinal correcto es II.
+- Respaldo exacto de M3 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-037/modulos__modulo3.html (blob original 872a952e33f6ddd63cdeb271bdc863b09f134190).
+- Plan UX043 y auditoría detallada registrados. No se modifica código en este commit.
+- Siguiente: cambiar solo el ordinal III→II, comparar contra respaldo y ejecutar revisión estática.

@@ -2674,3 +2674,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Verificación estática: secuencia de encabezados h2 1–8; 15 IDs únicos, 0 duplicados; etiquetas HTML balanceadas (114 aperturas y 114 cierres); sin cambios en imágenes, CSS, JS ni estructura.
 - Code Review estático: 0 blocking issues, 0 non-blocking issues y 0 nitpicks dentro del alcance.
 - No se declara prueba visual real de navegador. La tarea queda implementada y revisada; QA responsive/teclado global permanece pendiente.
+
+
+### MAN-UX-AUD-037 — verificación de numeración interior M3
+- Archivo: modulos/modulo3.html, sección «7. Inspección Física del Interior del Vehículo».
+- Hallazgo: después de «I. Condiciones Generales del Interior» aparece «III. Revisión de Herramientas», sin subsección II.
+- Fuente primaria verificada: Manual Borrador.pdf, página impresa 30. La sección 9.1 corresponde a Condiciones Generales del Interior y 9.2 corresponde a Revisión de Herramientas. La secuencia interna debe ser I/II en el HTML.
+- Impacto: ordinal visible incorrecto; no afecta el contenido técnico, IDs ni navegación global.
+- Alcance mínimo: sustituir solo «III. Revisión de Herramientas» por «II. Revisión de Herramientas». No reescribir el párrafo ni modificar imágenes, IDs, atributos, CSS o JS.
+- Dependencias: ninguna; fuente PDF incluida en artifact fuentes-extraidas (artifact 15526130421).

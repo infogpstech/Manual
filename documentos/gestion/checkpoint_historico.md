@@ -1858,3 +1858,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Sin cambios HTML. Siguiente: incorporar flujo de triage no invasivo y tabla por síntoma, luego comparar y revisar.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-153 — triage no invasivo M8
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 16fc2c17847c038eb76d9da43443361f0fa00438.
+- M8 incorpora flujo inicial de seis pasos y tabla con ocho síntomas/primeras verificaciones seguras.
+- Se excluyen procedimientos eléctricos detallados, fusibles, relés, cortes, restauración, corriente en serie, alimentación por ignición y pruebas de batería.
+- Revisión estática: 5 IDs, 0 duplicados, 0 desbalances de etiquetas; 9 filas HTML (encabezado + 8 síntomas).
+- GitHub Pages y navegador real pendientes; MAN-UX-EDT-143 permanece abierta hasta build y pruebas.
+
+
