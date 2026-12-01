@@ -387,3 +387,20 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | README.txt | Checklist de objetivos y estado del proyecto | Todas las 18 secciones están marcadas [x], pero hay brechas auditadas y pruebas no ejecutadas | Estado de checklist no acreditado; revisar contra evidencia |
 | README.txt | Responsive/navegación/10 módulos | No se ejecutó navegador real en esta sesión | Pruebas pendientes |
 | Validación OEM | Datos eléctricos, pinouts, relés, SRS, HV y batería | No hay herramienta web disponible en sesión | Pendiente de ficha oficial/aprobación técnica |
+
+
+
+### MAN-SRC-011-I — recepción, inspección y preinstalación
+| Fuente | Requisito | M3 | Estado / acción |
+|---|---|---|---|
+| Parte II 133–143 | Protocolo, OT y formulario Tracklink | OT y formulario Tracklink | Parcial; confirmar formulario ControlCar por otra fuente/módulo |
+| Parte II 144–168 | Recepción, identidad, área, encendido, testigos, funciones | Una sección extensa | Parcial; numeración distinta y pasos 5/8 no trazados claramente |
+| Parte III 1–10 / PDF p.30 | Inspección interior: paneles, parabrisas, tapicería, asientos, kit y repuesto | M3 resumido | Desglosar ítems y registro |
+| Parte III 11–18 | Inspección exterior y OT | M3 con dos imágenes sin alt | Falta verificar todos los campos y asociar imágenes |
+| Parte III 19–28 / PDF p.32 | Observaciones, contacto, firma, inicio | M3 incluye observación/firma | Falta teléfono de contacto; revisar privacidad y trazabilidad |
+| Parte III 29–44 / PDF p.32 | Voltaje, baterías y relé | M3 incluye | Error «tacómetro»; brillo de probador no es medición precisa; validar OEM |
+| Parte III 33 | Política de no desconectar batería | M3 no contiene frase | Registrar política y excepciones OEM/SRS/HV |
+| Parte III 46–66 | Coaxial, fibra, cable común, SRS | M3 no incluye; M5 parcial | Método visual/táctil insuficiente; usar diagramas OEM y excluir circuitos críticos |
+| Parte III 67–86 / PDF p.37 | Higiene y limpieza durante/después | No aparece en M3 | Brecha confirmada; checklist de limpieza y devolución |
+| M3, estructura | Jerarquía y numeración | Un acordeón, h4 largos, numeración 1–4, 6–10 | Reestructurar tras cerrar auditoría |
+| M3, imágenes | 22 imágenes, dos sin alt | image21: dos relés; image22: diagrama coaxial/fibra | Alt descriptivo y validación técnica pendientes |
