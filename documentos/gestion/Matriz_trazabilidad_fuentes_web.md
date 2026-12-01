@@ -1272,3 +1272,15 @@ main.js asigna aria-controls durante DOMContentLoaded. No se modificó JS. Brows
 | **Total** | **16 rotos + 3 válidos** | | **19 por estandarizar** |
 
 Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módulo". El enlace superior conserva su función de volver al portal principal.
+
+
+## MAN-CP-UX-AUD-105 — Code Review de enlaces de retorno
+| Revisión | Resultado |
+|---|---|
+| Headers con destino único | 10/10 |
+| Enlaces inferiores al inicio de módulo | 19/19 |
+| Enlaces al portal principal | 10/10 conservados |
+| Fragmentos antiguos | 0 |
+| Texto de retorno | Uniforme y preciso |
+| Contenido técnico | Sin cambios |
+| Browser test | Pendiente |

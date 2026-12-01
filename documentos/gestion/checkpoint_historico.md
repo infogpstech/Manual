@@ -1326,3 +1326,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Comunicación:** diapositiva 13 se corresponde con M3: informar observaciones, solicitar contacto, firma y autorización de inicio.
 - **Estado:** revisión visual de fuente completada; no se modificó M2/M3 ni imágenes. PNG web no se inspeccionaron individualmente.
 - **Siguiente:** revisar en M2 los criterios restantes de seguridad del área y definir si el paso de pertenencias/evidencia requiere ampliar M3; mantener pendiente validación de transmisión y Smart Key por fuente OEM.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-075 — navegación global, rutas y ciclo de hash
+- Fecha: 2026-12-01. Revisión estática completa de `assets/js/navigation.js`, index.html y M1–M10.
+- **Rutas:** en index el script construye enlaces `modulos/moduloN.html`; dentro de un módulo usa `moduloN.html` relativo a `/modulos/`. Los diez destinos existen en el árbol. El fetch maneja respuesta no OK/excepción y presenta aviso `role=status` con módulos no cargados.
+- **Hash/historial:** genera IDs deterministas para acordeones, procesa hash inicial, `hashchange` y `popstate`; usa `pushState` y llama manualmente a navegación para hash de la página actual. Revisión de código, no prueba real de recarga/atrás/adelante.
+- **Hallazgo de foco:** al seleccionar un enlace del TOC, el manejador llama `closeMenu()` sin restaurar foco. Si el destino es un acordeón de la misma página, el sidebar móvil se oculta y el foco puede permanecer en el enlace oculto; la función desplaza la vista pero no enfoca el destino. Clic exterior también cierra sin restaurar foco si el elemento pulsado no recibe foco.
+- **Estado:** las rutas están presentes y los manejadores de hash/historial están implementados; interacción/fetch real sigue sin validar. Sin cambios JS.
+- **Siguiente:** diseñar cierre accesible con foco trasladado al destino en navegación interna (o al toggle si corresponde), comprobar hash directo, recarga, atrás/adelante y fetch fallido con navegador real. No modificar la rama base.

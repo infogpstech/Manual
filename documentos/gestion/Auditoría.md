@@ -1750,3 +1750,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Los diez enlaces superiores "← Volver al Índice Principal" conservan ../index.html.
 - Verificación estática: 10/10 headers con ancla; 19/19 enlaces inferiores al destino canónico; 10/10 enlaces al portal intactos; cero referencias residuales a #intro_manual_borrador_i en href.
 - No se modificó texto técnico ni navegación lateral. No se ejecutó navegador real.
+
+
+### MAN-UX-NAV-105 — Code Review de enlaces de retorno
+- Se revisó el diff del commit 7e7f770396c306d98b1cd5757e485b9c2da89196.
+- Los diez módulos reciben un único id="inicio-modulo" en su header.
+- Los 19 enlaces inferiores apuntan a ese destino y muestran la etiqueta acordada. Los diez enlaces superiores al portal permanecen en ../index.html.
+- Se confirma que M1 también fue estandarizado aunque sus tres enlaces anteriores eran funcionales; así queda una única semántica en M1–M10.
+- No se detectan cambios al contenido técnico, al TOC ni a los acordeones.
+- **Resultado:** Code Review favorable; diff coherente con MAN-UX-NAV-078.
+- **Límite:** no se ejecutó navegador real para verificar desplazamiento/scroll restoration.

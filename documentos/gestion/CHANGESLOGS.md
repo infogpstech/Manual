@@ -494,3 +494,6 @@
 
 
 | 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-104 / MAN-UX-NAV-104 | Se estandarizan 19 enlaces de retorno al inicio de cada módulo; 10 anclas de header y 10 enlaces al portal preservados. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-105 / MAN-UX-NAV-105 | Code Review favorable de enlaces de retorno; se confirma destino uniforme en 10 módulos y preservación del portal. Browser test pendiente. |

@@ -583,3 +583,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los 19 enlaces inferiores (16 rotos y 3 previamente válidos en M1) apuntan a #inicio-modulo y usan la etiqueta "↑ Volver al inicio del módulo".
 - Los diez enlaces superiores al portal conservan ../index.html.
 - Pruebas: 10/10 headers, 19/19 enlaces de retorno, 10/10 enlaces al portal, cero href antiguos.
+
+
+### MAN-UX-NAV-078 — Code Review
+- Estado: revisión de diff favorable.
+- Confirmados diez destinos de header, 19 enlaces de retorno uniformes y diez enlaces al portal preservados.
+- No se detectaron cambios fuera del alcance.
+- Browser test real pendiente; no declarar aceptación runtime.

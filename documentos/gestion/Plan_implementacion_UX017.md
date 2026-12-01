@@ -40,3 +40,10 @@ Corregir 16 enlaces de retorno rotos y estandarizar los tres enlaces válidos de
 
 ## Aceptación
 Los enlaces de retorno llevan al inicio del módulo de forma uniforme; el enlace de cabecera sigue llevando al portal; 19/19 destinos existen; no se altera contenido.
+
+## Code Review — 2026-12-01
+- Diff revisado: M1–M10 únicamente para cambios de destino/etiqueta y ancla del header.
+- 10/10 headers contienen el destino; 19/19 enlaces inferiores apuntan a él; 10/10 enlaces superiores al portal permanecen intactos.
+- M1 se estandarizó junto con los módulos que tenían fragmentos rotos.
+- Sin cambios en contenido técnico.
+- Code Review favorable. Browser test real pendiente.
