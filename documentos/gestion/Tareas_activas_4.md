@@ -49,3 +49,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-021 — granularidad TOC
 - El TOC lateral se construye a partir de accordion; M3 reúne recepción/inspección/comunicación en una única entrada. Evaluar anchors selectivos por subtema, sin sobrecargar ni fragmentar el manual. No se modificó JS/HTML.
+
+
+## MAN-UX-AUD-022 — ARIA accordion
+- Paneles sin ID detectados: M6 3/3; M7 3/5; M10 3/3. `main.js` no asigna `aria-controls` si falta ID. Añadir IDs y validar. Sin cambios HTML/JS.
