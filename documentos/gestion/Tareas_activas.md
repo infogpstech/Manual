@@ -778,3 +778,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se restauró la introducción completa del PDF maestro p. 5 en M1 mediante una sección visible anterior al primer acordeón (commit `f0154bb2cd4a4cae7ff2438feacfb36ac84ceec3`).
 - Verificación estática: texto fuente inicial y final presentes, posición correcta, cero IDs duplicados.
 - **No cerrar:** faltan presaberes, imágenes, cotejo del resto de módulos, pruebas de navegador y revisión final.
+
+
+## MAN-UX-PRESABERES-002 — completar jerarquía fuente de presaberes en M1
+- **Fase:** recuperación editorial basada en fuente.
+- **Estado:** implementación en curso.
+- **Hallazgo:** M1 omite los apartados I.1.1–I.1.4 del DOCX Parte I, aunque contiene material suplementario posterior.
+- **Alcance:** incorporar fielmente definición del sistema de rastreo, fundamentos de funcionamiento, componentes del sistema en el vehículo y diferenciación de usos, antes del material suplementario ya existente.
+- **Restricciones:** no eliminar ni reescribir el contenido SMS/GPS vs. rastreador; no añadir instrucciones de instalación, valores eléctricos ni procedimientos no presentes en la fuente.
+- **Aceptación:** los cuatro apartados aparecen en orden; texto contrastado con DOCX; contenido anterior permanece; IDs únicos; estructura HTML balanceada; comparación contra respaldo sin cambios ajenos a la tarea; revisión estática favorable.
+- **Respaldo:** `documentos/gestion/respaldo/2026-12-01_MAN-UX-PRESABERES-002/modulos__modulo1.html`, blob original `d43cc6d5cd886573de047c7fa82b4ed67e538f44`.
+- **Auditoría:** MAN-UX-PRESABERES-002 en `Auditoría.md`.
+- **Beta:** no forma parte de esta tarea; las pruebas globales de navegador se reservan para la fase final.
