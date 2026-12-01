@@ -608,3 +608,11 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | 806–829 (autodescarga) | 2 | Consolidar, conservar advertencias de validación |
 | 830–855 (consumo parasitario) | 2 | Consolidar, preservar cautelas de medición |
 | 856–880 (sistema de carga) | 2 | Consolidar, preservar validación OEM |
+
+
+### MAN-UX-AUD-025 — limitación de cotejo de fuente
+| Fuente | Estado de acceso en esta sesión | Evidencia disponible | Acción |
+|---|---|---|---|
+| DOCX Partes II–VI en GitHub | fetch_file devuelve texto vacío; binario no expuesto | SHA/ruta y hallazgos/extractos previos | Materializar/convertir a PDF o extracción legible para cotejo exhaustivo |
+| Biblioteca de archivos | búsquedas no localizaron DOCX/PDF originales | Presentaciones auxiliares | No usar presentaciones como sustituto; recuperar fuente original |
+| Visuales/figuras originales | acceso parcial | Algunos recortes/figuras revisados anteriormente | Inspección visual individual y alt/captions |
