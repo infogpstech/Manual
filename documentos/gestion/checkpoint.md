@@ -1,13 +1,3 @@
-### MAN-CP-UX-AUD-019 — asociación de acordeones
-- **Fecha:** 2026-11-30. Comprobación textual aproximada de asociación accordion/panel en M1–M10.
-- **Resultado:** 29 controles, ninguno con pareja cuestionable detectada por regex (M1:3, M2:4, M3:1, M4:4, M5:4, M6:3, M7:5, M8:1, M9:2, M10:3).
-- **Limitación:** no confirma DOM válido, apertura/cierre, foco ni browser test. Sin cambios.
-
-
-
-
-
-
 ### MAN-CP-UX-AUD-020 — jerarquía semántica de encabezados
 - **Fecha:** 2026-11-30. Extracción de headings h1–h6 de los diez HTML.
 - **Hallazgo:** sidebar h2 «Contenido del manual» precede h1 principal; M2/M3/M4/M7 saltan h1→h3; M5/M8 h1→h4; M7 utiliza h5; M3 h4 contienen texto explicativo; M6/M9/M10 tienen estructura de encabezados escasa.
@@ -641,3 +631,14 @@
 - Referencias locales `href/src`: 144/144 HTTP 200; cero fallos.
 - **Límite:** smoke test de archivos en artifact local; no prueba el dominio público, ejecución JS, interacción, responsive, foco, consola ni accesibilidad. Chromium sigue bloqueado por política.
 - **Estado:** smoke test de rutas/recursos completado; sin cambios de código.
+
+
+### MAN-CP-UX-AUD-096 — inicio de implementación reduced-motion
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`. **Commit base:** `8e9757921bb288a97d7444b8af550adc9e8b00c9`.
+- Estado GitHub verificado: rama con 716 commits ahead y 1 behind respecto a main; no se modifica ni sincroniza main.
+- Auditoría de `main.js` y `navigation.js` completada. Se confirma que navigation.js es el camino activo de hash/TOC; openSection no tiene llamadas internas localizadas.
+- **Decisión:** conservar openSection como función global de compatibilidad y adaptar su scroll junto con navigateToHash.
+- **Respaldos exactos:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
+- **Plan:** `Plan_implementacion_UX014.md`.
+- **Estado:** checkpoint de inicio; no se modifica código en este commit.
+- **Siguiente:** implementar el cambio mínimo en ambos scripts y ejecutar pruebas de sintaxis y comportamiento simulado.

@@ -506,3 +506,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-TEST-095 — smoke test de rutas completado
 - **Estado:** archivos HTML y recursos del artifact local responden 200 (11 páginas y 144 referencias).
 - Mantener pendiente prueba de navegador real y consola; no reabrir fallos de archivo estático salvo evidencia nueva en entorno público.
+
+
+### MAN-UX-A11Y-093 — unificar desplazamiento y reduced-motion
+- **Estado:** implementación iniciada tras MAN-CP-UX-AUD-096.
+- **Decisión:** conservar `openSection(id)` como función global de compatibilidad; no se localizaron llamadas internas, pero no se descartan consumidores externos.
+- **Alcance:** actualizar únicamente el argumento `behavior` de `scrollIntoView` en `main.js:openSection` y `navigation.js:navigateToHash`: `auto` con preferencia reduce y `smooth` en caso contrario.
+- **Respaldos:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
+- **Pruebas:** sintaxis JS, simulación de ambas preferencias y comparación de diff. Browser test real sigue pendiente.

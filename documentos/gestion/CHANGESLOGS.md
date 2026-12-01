@@ -472,3 +472,5 @@
 
 
 | 2026-12-01 | Artifact GitHub Pages local, index/M1–M10 y recursos; Plan UX013 | MAN-CP-UX-AUD-095 / MAN-UX-TEST-095 | Smoke test HTTP: 11/11 páginas y 144/144 referencias locales con HTTP 200. Sin fallos de recursos en artifact; interacción/browser pendiente. |
+
+| 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX014.md, checkpoint.md | MAN-CP-UX-AUD-096 / MAN-UX-A11Y-096 | Checkpoint de inicio para reduced-motion. Se decide conservar openSection como compatibilidad y adaptar ambos puntos de scroll. Sin cambios JS en este commit. |

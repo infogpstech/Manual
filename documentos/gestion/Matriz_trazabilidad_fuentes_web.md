@@ -1182,3 +1182,13 @@ Corregir ambos puntos de entrada; CSS media query por sí sola no neutraliza el 
 | Referencias locales href/src | 144 | 144 | 0 |
 
 Artifact local del commit eed0e2e; compare confirma que HTML/CSS/JS no cambiaron respecto a rama actual. No valida runtime JS ni publicación pública.
+
+
+## MAN-CP-UX-AUD-096 — alcance de movimiento reducido
+| Archivo | Función | Carga | Acción |
+|---|---|---|---|
+| `assets/js/navigation.js` | `navigateToHash` | index y M1–M10 | Cambiar behavior según matchMedia |
+| `assets/js/main.js` | `openSection` | M1–M10 | Conservar global y cambiar behavior según matchMedia |
+| `index.html` | Navegación | Solo navigation.js | No crear dependencia de main.js |
+
+Respaldo previo: main.js `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js `f53bd7f9faaba5a1ca964a657293b986f7b61295`.

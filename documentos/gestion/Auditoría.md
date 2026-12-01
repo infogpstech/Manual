@@ -1663,3 +1663,13 @@ Búsqueda en index, M1–M10 y scripts encontró solo la definición de `openSec
 
 ### MAN-UX-TEST-095 — smoke test HTTP de recursos
 En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/11) y las 144 referencias locales `href/src` devolvieron HTTP 200 (144/144). Cero fallos de recursos en el artifact. No es prueba de dominio público ni de JavaScript/interacción/responsive; Chromium sigue bloqueado. Sin cambios.
+
+
+### MAN-UX-A11Y-096 — auditoría y alcance final de movimiento reducido
+- **Fecha:** 2026-12-01. Se revisaron íntegramente `assets/js/main.js` y `assets/js/navigation.js`, además del orden de carga en index y M1–M10.
+- `navigation.js:navigateToHash` es el punto activo que ejecuta `scrollIntoView({behavior:"smooth"})` desde la navegación por TOC/hash.
+- `main.js:openSection(id)` es una función global sin llamadas internas localizadas. No se elimina porque su exposición global puede servir como punto de compatibilidad externo no documentado.
+- Index carga solo `navigation.js`; los módulos cargan `main.js` antes de `navigation.js`. Por tanto, no se introduce dependencia desde navigation.js hacia main.js.
+- **Cambio autorizado:** consultar `window.matchMedia("(prefers-reduced-motion: reduce)")` de forma independiente en ambos scripts; seleccionar `auto` para reduce y `smooth` en caso contrario. No modificar el resto de los flujos.
+- **Respaldo:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
+- **Estado:** auditoría completa; sin cambios de código en este checkpoint. Inicio de implementación documentado en `Plan_implementacion_UX014.md`.
