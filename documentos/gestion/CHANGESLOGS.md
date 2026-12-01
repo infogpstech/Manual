@@ -694,3 +694,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PARTV-IMG-006A | Se decodifican cuatro códigos QR del DOCX Parte V y se recuperan sus destinos de YouTube; su inserción queda pendiente de verificar contenido, disponibilidad y autorización. |
+
+
+| 2026-12-01 | modulos/modulo5.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-TOOLS-DETAIL-007 | Se añaden instrucciones de uso correcto y precauciones para desarmadores, cutter, pelacables y remachadora; comparación exacta contra respaldo y revisión estática PASS. |
