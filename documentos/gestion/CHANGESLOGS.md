@@ -439,3 +439,6 @@
 
 
 | 2026-12-01 | GitHub Actions Pages run 46705837660; artifact github-pages; Plan UX013 | MAN-CP-UX-AUD-084 / MAN-UX-TEST-084 | Pages build/deploy exitoso para commit 3787fc1…; intento de navegador local bloqueado por política organizacional. No se ejecutaron pruebas UX ni se sortearon restricciones. |
+
+
+| 2026-12-01 | `index.html`, M1–M10; matriz | MAN-CP-UX-AUD-085 / MAN-UX-A11Y-085 | Se confirma estructura base en 11/11 páginas: lang es, viewport, title único, main/header/footer/aside y nav etiquetado. Sin cambios; orden de lectura asistiva pendiente. |

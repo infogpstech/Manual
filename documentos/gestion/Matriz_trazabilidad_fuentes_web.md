@@ -1074,3 +1074,15 @@ Pendiente desacoplar controles y validar con red lenta.
 | UX013-C/D | Navegación, viewport, foco, teclado y consola | Pendiente de entorno autorizado |
 
 No interpretar el deployment como aprobación funcional.
+
+
+## MAN-CP-UX-AUD-085 — estructura semántica base
+| Elemento | Páginas con presencia |
+|---|---:|
+| `lang="es"` | 11/11 |
+| Meta viewport | 11/11 |
+| Título | 11/11 (únicos) |
+| `main`, `header`, `footer`, `aside` | 11/11 cada uno |
+| `nav aria-label` | 11/11 |
+
+Verificación estática; lector de pantalla/browser pendiente.

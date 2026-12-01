@@ -437,3 +437,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** bloqueado por política del entorno de navegador local; deployment de Pages sí completó.
 - Ejecutar pruebas de navegación, hash, historial, fetch, viewports, teclado, foco, Escape, clic exterior y consola solo cuando exista un navegador/host autorizado.
 - No intentar eludir la política que bloquea localhost ni declarar resultados basados en el deployment.
+
+
+### MAN-UX-A11Y-085 — validar landmarks en lector de pantalla
+- **Estado:** estructura base presente en 11/11 páginas.
+- Comprobar orden de landmarks, títulos de regiones, navegación por encabezados y nombres accesibles en navegador/lector de pantalla; no repetir cambios de estructura si la prueba confirma el resultado.

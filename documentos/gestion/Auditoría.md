@@ -1619,3 +1619,7 @@ En `navigation.js`, el callback `DOMContentLoaded` espera `Promise.all` de fetch
 - GitHub Pages run `46705837660`, commit `3787fc127be8aa5cc514ee7b650638af9302dc0d`: build/deploy concluido con éxito. Esto no ejecuta validaciones UX ni tests de interfaz.
 - Se intentó abrir el artifact estático en Chromium local; el navegador bloqueó `127.0.0.1` por política de la organización. La carga desde archivo local tampoco permitió completar la prueba.
 - No se realizaron pruebas de navegador. No se sortearon las restricciones. UX013-C/D siguen pendientes de entorno autorizado.
+
+
+### MAN-UX-A11Y-085 — estructura base de páginas
+Index y M1–M10: 11/11 con `lang=es`, viewport, título, un `main`, `header`, `footer`, `aside` etiquetado y `nav aria-label="Temas por módulo"`. Estructura estática favorable; orden de lectura y anuncios de lector de pantalla no probados. Sin cambios.

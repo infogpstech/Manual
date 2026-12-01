@@ -555,3 +555,11 @@
 - Chromium bloqueó el origen local `127.0.0.1` con el mensaje «Your organization doesn’t allow you to view this site»; el intento con archivo local no permitió completar la carga/automatización. No se sortearon las restricciones del entorno.
 - **Resultado:** prueba de navegador no ejecutada; no se reportan mediciones de viewport, navegación, foco, teclado ni consola. UX013-C/D permanecen pendientes de un entorno de navegador autorizado.
 - **Estado:** deployment de Pages exitoso; validación UX sin ejecutar. Sin cambios funcionales.
+
+
+### MAN-CP-UX-AUD-085 — landmarks y metadatos básicos
+- Fecha: 2026-12-01. Revisión estática de index.html y M1–M10.
+- Las once páginas declaran `lang="es"`, meta viewport, title único, un `main`, un `header`, un `footer` y un `aside` con etiqueta accesible; el nav global declara `aria-label="Temas por módulo"`.
+- **Resultado:** estructura base de página y metadatos consistentes en 11/11 archivos.
+- **Límite:** no confirma orden real de lectura, anuncio por lector de pantalla, visibilidad/foco ni conformidad WCAG. Sin cambios.
+- **Siguiente:** validar landmarks y nombres accesibles en lector de pantalla tras resolver issues de foco/encabezados.
