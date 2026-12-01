@@ -369,3 +369,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Completar la lista de inspección interior (empaques de puertas, techo y palanca) y la posición P para automáticos tras revisión del procedimiento.
 - Resolver Smart Key únicamente con fuente OEM o responsable técnico; no inferir el número de pulsaciones.
 - Inspeccionar los PNG web 16–19 y 21–22 antes de ajustar alt o reubicar figuras.
+
+
+### MAN-UX-NAV-075 — foco después de navegación desde TOC
+- **Estado:** hallazgo estático confirmado; implementación pendiente.
+- Al navegar a un acordeón del mismo módulo desde el TOC móvil, trasladar foco de forma accesible al control/destino después de cerrar el sidebar, evitando dejar foco en un elemento oculto.
+- Definir comportamiento de foco para navegación a otro módulo y clic exterior; no forzar retorno al toggle si el usuario ya ha enfocado otro control.
+- Probar hash directo, recarga, atrás/adelante, enlaces entre módulos y fetch fallido; verificar el aviso `role=status`.

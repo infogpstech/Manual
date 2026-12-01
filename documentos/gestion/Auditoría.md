@@ -1555,3 +1555,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 | Diap. 13 — comunicación y firma | M3: informar, solicitar contacto, firma e inicio | Presente |
 
 No se modificó contenido. No se validó procedimiento Smart Key ni transmisión con fuente OEM.
+
+
+### MAN-UX-NAV-075 — navegación global y gestión del foco
+- La construcción de rutas en `navigation.js` coincide con la estructura actual: index apunta a `modulos/modulo1.html`–`modulo10.html`; desde módulos apunta a los archivos vecinos. Los diez archivos existen.
+- El script maneja respuesta fetch fallida con aviso `role=status`; implementa hash inicial, `hashchange`, `popstate` y `pushState` para enlaces internos. No se ejecutaron escenarios reales.
+- **Hallazgo:** el click en un enlace del TOC cierra el menú con `closeMenu()` sin restaurar ni transferir foco. Para un enlace del mismo módulo, el sidebar móvil puede ocultarse mientras el foco sigue en su enlace; el destino recibe scroll, pero no foco. Requiere corrección accesible y prueba.
+- **Estado:** revisión estática; sin cambios JS. Hash directo, recarga, historial y fallo de fetch pendientes en navegador.

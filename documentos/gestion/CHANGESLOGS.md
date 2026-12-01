@@ -409,3 +409,6 @@
 
 
 | 2026-12-01 | PPTX Módulo 1 diapositivas 5–13; M2/M3; matriz | MAN-CP-UX-AUD-074 / MAN-SRC-074 | Cotejo visual de recepción: área de trabajo, pertenencias/evidencia e inspección interior parciales; testigos, funciones, exterior y comunicación presentes; se mantiene falta de P automático y conflicto Smart Key. Sin cambios HTML. |
+
+
+| 2026-12-01 | `assets/js/navigation.js`, index.html, M1–M10; matriz | MAN-CP-UX-AUD-075 / MAN-UX-NAV-075 | Revisión de navegación: rutas generadas apuntan a diez módulos existentes; hash/historial/fetch-error están codificados. Se detecta foco potencialmente retenido en enlace oculto al navegar a acordeón del mismo módulo. Sin cambios JS; runtime pendiente. |

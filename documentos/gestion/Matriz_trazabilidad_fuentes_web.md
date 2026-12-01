@@ -959,3 +959,14 @@ La inspección visual de los ocho PNG y el rastreo de referencias CSS/JS a los d
 | Funciones eléctricas, diap. 10 | M3 imágenes 14/15 | Presente temáticamente |
 | Inspección exterior, diap. 12 | M3 imágenes 21/22 y texto | Presente; alt pendiente |
 | Comunicación, diap. 13 | M3 | Presente |
+
+
+## MAN-CP-UX-AUD-075 — navegación global y foco
+| Criterio | Evidencia estática | Estado |
+|---|---|---|
+| Rutas index → M1–M10 | `modulos/moduloN.html`; los diez destinos existen | Presente |
+| Rutas módulo → otros módulos | `moduloN.html` relativo a /modulos; destinos existen | Presente |
+| Error fetch | catch y aviso `role=status` | Implementado en código; no probado en runtime |
+| Hash inicial/change/popstate | listeners y función navigateToHash | Implementado en código; no probado en navegador |
+| Foco tras click TOC mismo módulo | Sidebar se cierra sin restaurar/transferir foco; destino solo recibe scroll | Hallazgo pendiente |
+
