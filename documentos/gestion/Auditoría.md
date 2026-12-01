@@ -2037,3 +2037,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - No hay atributos disabled ni aria-disabled en index/M1–M10; la hoja no define estilo :disabled. No se inventa un estado visual deshabilitado.
 - Los bordes base #d8dadd son separadores decorativos; no se usan como indicador único de foco/estado.
 **Limitaciones:** el contraste se calcula sobre colores declarados, no sobre capturas/composición renderizada. Falta revisión visual de texto incrustado en imágenes y prueba de navegador/lector de pantalla.
+
+
+### MAN-UX-RESP-126 — implementación de tabla M1 y contraste hover
+- M1: la tabla de cuatro columnas queda dentro de `.table-scroll.table-scroll--wide`, región accesible con nombre y tabindex=0.
+- CSS: overflow-x auto, overscroll-behavior-inline contain, momentum scrolling y min-width 520px para la tabla ancha; foco visible de 2px.
+- `.module-card:hover` conserva fondo y cambia únicamente border-color a #7d8389; contraste calculado 3.57:1 sobre #f6f7f7.
+- M8 no se modifica y conserva su tabla fluida de dos columnas.
+- Pruebas estáticas PASS: texto M1 idéntico, IDs/hrefs/src preservados, una sola tabla dentro de wrapper; M8 no envuelta; CSS braces balanceados; no hay reglas duplicadas.
+- Contraste tras cambio: hover tarjeta 3.57:1; combinaciones restantes conservan ratios documentados en MAN-125.
+- Pages build/deploy y Code Review pendientes. Prueba real 320/375/768/851/1280 y lector de pantalla pendiente.

@@ -1,13 +1,3 @@
-### MAN-CP-UX-AUD-096 — inicio de implementación reduced-motion
-- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`. **Commit base:** `8e9757921bb288a97d7444b8af550adc9e8b00c9`.
-- Estado GitHub verificado: rama con 716 commits ahead y 1 behind respecto a main; no se modifica ni sincroniza main.
-- Auditoría de `main.js` y `navigation.js` completada. Se confirma que navigation.js es el camino activo de hash/TOC; openSection no tiene llamadas internas localizadas.
-- **Decisión:** conservar openSection como función global de compatibilidad y adaptar su scroll junto con navigateToHash.
-- **Respaldos exactos:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
-- **Plan:** `Plan_implementacion_UX014.md`.
-- **Estado:** checkpoint de inicio; no se modifica código en este commit.
-- **Siguiente:** implementar el cambio mínimo en ambos scripts y ejecutar pruebas de sintaxis y comportamiento simulado.
-
 ### MAN-CP-UX-AUD-097 — implementación reduced-motion
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: ac7a755df1f53ac301836ad59f7d0bca53e8f4e9.
 - Se actualizaron únicamente assets/js/main.js y assets/js/navigation.js: ambos consultan prefers-reduced-motion antes de desplazarse.
@@ -297,3 +287,13 @@
 - Browser/lector de pantalla no disponible; se mantiene como pendiente transversal.
 - Estado: auditoría y plan completados; sin cambios CSS/HTML en este commit.
 - Siguiente: implementar wrapper M1 y ajuste de hover; probar estructura y ratios estáticos.
+
+
+### MAN-CP-UX-AUD-126 — implementación responsive/contraste
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 6154c7254a4050087acc886fafcc30b2abee7b1d.
+- M1: tabla 4 columnas envuelta en región accesible `.table-scroll`, tabindex=0, aria-label y ancho mínimo 520px; overflow horizontal solo cuando se necesita.
+- M8: tabla 2 columnas sin wrapper ni cambios.
+- Hover de tarjeta: border-color #7d8389; ratio 3.57:1 frente a #f6f7f7 (antes 2.72:1).
+- Pruebas estáticas PASS: texto visible, IDs, hrefs y src M1 preservados; una tabla dentro de wrapper; M8 intacta; CSS braces balanceados.
+- Pages build/deploy y Code Review pendientes; browser/lector de pantalla real pendiente.
+- Siguiente: Code Review, build/deploy y continuar con el siguiente hallazgo verificable.

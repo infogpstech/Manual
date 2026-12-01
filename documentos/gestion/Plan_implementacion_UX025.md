@@ -34,3 +34,11 @@ Texto principal 14.82:1; muted 5.47:1; enlaces 11.38:1; hover 17.75:1; acordeón
 
 ## Aceptación
 M1 tiene scroll horizontal accesible en ancho reducido; M8 no recibe scroll innecesario; hover de tarjeta alcanza al menos 3:1; no se declara aceptación visual sin navegador.
+
+
+## Resultado de implementación — MAN-126
+- M1: wrapper horizontal accesible aplicado a la tabla de cuatro columnas; ancho mínimo 520px y foco visible.
+- M8: tabla de dos columnas sin wrapper, sin cambios.
+- Hover de tarjeta: borde #7d8389, ratio 3.57:1 frente al fondo #f6f7f7.
+- Texto visible, IDs, hrefs y src de M1 preservados; CSS braces balanceados; sin reglas duplicadas.
+- Browser/lector de pantalla y Pages build pendientes.

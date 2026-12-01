@@ -1541,3 +1541,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Referencias locales `href/src`: 144/144 HTTP 200; cero fallos.
 - **Límite:** smoke test de archivos en artifact local; no prueba el dominio público, ejecución JS, interacción, responsive, foco, consola ni accesibilidad. Chromium sigue bloqueado por política.
 - **Estado:** smoke test de rutas/recursos completado; sin cambios de código.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-096 — inicio de implementación reduced-motion
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`. **Commit base:** `8e9757921bb288a97d7444b8af550adc9e8b00c9`.
+- Estado GitHub verificado: rama con 716 commits ahead y 1 behind respecto a main; no se modifica ni sincroniza main.
+- Auditoría de `main.js` y `navigation.js` completada. Se confirma que navigation.js es el camino activo de hash/TOC; openSection no tiene llamadas internas localizadas.
+- **Decisión:** conservar openSection como función global de compatibilidad y adaptar su scroll junto con navigateToHash.
+- **Respaldos exactos:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
+- **Plan:** `Plan_implementacion_UX014.md`.
+- **Estado:** checkpoint de inicio; no se modifica código en este commit.
+- **Siguiente:** implementar el cambio mínimo en ambos scripts y ejecutar pruebas de sintaxis y comportamiento simulado.
