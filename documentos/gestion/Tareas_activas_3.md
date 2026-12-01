@@ -80,3 +80,7 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 
 ### MAN-UX-AUD-016 — responsive
 - Inspeccionar tablas y títulos largos, layout de figuras y panel en navegador real, revisar reduced motion en JavaScript y efectuar contraste/accessibility test. No dar aceptación por inspección CSS solamente.
+
+
+## Continuación — Tareas_activas_4.md
+Se abre la cuarta continuación para mantener este archivo por debajo de 10,000 caracteres. Continúa los archivos de tareas anteriores y registra MAN-UX-AUD-014–016 y próximos pasos en `Tareas_activas_4.md`.
