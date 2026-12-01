@@ -478,19 +478,16 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-090 — ejecutar extracción de fuentes II–VII
-- **Estado:** extracción ejecutada y verificada mediante artifact `fuentes-extraidas`, ID 15526130421; 7 DOCX con texto extraído, 223 medios DOCX, PDF con texto y 40 páginas renderizadas, 8 PNG web y manifiesto TSV.
-- Archivo ZIP recuperado: 140 MiB; 280 entradas; SHA-256 `f0e44a537446c75d1db232f9c276a20c5492662c583f104bfc87e60f6536f820`.
-- **Subfase de extracción completada.** La comparación fuente→M2–M10 continúa en MAN-SRC-091 y MAN-SRC-096; no se marca cerrada la tarea de cotejo completa.
-- No se modificó el workflow ni las fuentes originales.
+- **Estado:** workflow existente, ejecución bloqueada por falta de acción dispatch en herramientas actuales.
+- Ejecutar `.github/workflows/extraccion-fuentes.yml` mediante GitHub Actions UI/API autorizada y descargar artifact `fuentes-extraidas`.
+- Comparar cada DOCX/PDF y sus medios con M2–M10; registrar páginas, párrafos y figuras con trazabilidad.
 - No modificar el workflow ni crear cambios artificiales solo para dispararlo.
 
 
-### MAN-SRC-091 — extracción y cotejo de fuentes existentes II–VII
-- **Estado:** extracción recuperada; cotejo integral por módulo/figura sigue abierto.
-- Artifact verificado: ID 15526130421; incluye texto DOCX I–VII, PDF texto/páginas 1–40, medios DOCX y exportación de 8 PNG web.
-- Inventario: Parte I 15 medios; II 33; III 60; IV 36; V 31; VI 25; VII 23 (223 total); PDF 40 páginas PNG.
-- Cotejar DOCX II–VII y PDF con M2–M10; registrar párrafo/figura/página y resolver discrepancias con validación técnica/OEM cuando aplique.
-- No solicitar al usuario volver a cargar archivos que ya están en el repositorio.
+### MAN-SRC-091 — extracción de fuentes existentes II–VII
+- **Estado:** originales confirmados en el repositorio; contenido aún no recuperado.
+- Ejecutar workflow de extracción autorizado y obtener artifact de texto y medios.
+- Cotejar DOCX II–VII y PDF con M2–M10; registrar ubicación y figura por página/slide.
 - No solicitar al usuario volver a cargar archivos que ya están en el repositorio, salvo que la extracción autorizada no esté disponible.
 
 

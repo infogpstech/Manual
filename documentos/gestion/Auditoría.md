@@ -2289,3 +2289,9 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 | Requisitos generales, sección 7 | 13 grupos: seguridad, identificación, alimentación, GND, empalmes, tendido, GPS, antena, accesorios, relés/bloqueo, no convencionales, pruebas y condición final | M2/M4/M5/M7/M9/M10 | Criterios distribuidos entre módulos; no existe checklist único completo. Parte de los puntos se solapan con 8.8 «Verificación Post Instalación» de Parte VII. Proponer checklist único evitando duplicación. |
 
 **Decisión:** auditoría inicial completada; sin cambios HTML. No se transcriben ubicaciones sensibles ni instrucciones de audio/micrófono hasta confirmar autorización, privacidad y política de servicio. No se añaden pinouts ni procedimientos de sensores sin documentación OEM. MAN-SRC-091 permanece abierta para cotejo integral de medios y contenido; MAN-SRC-096 queda abierta para revisión técnica/editorial y propuesta de checklist.
+
+
+### MAN-CP-UX-AUD-145 — inicio de matriz de cobertura de requisitos generales
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 61e044a6d996bdbc9e180cd4f7169448138fdc69.
+
+Se inicia MAN-SRC-097 / UX035. Auditoría estructural de M1–M10 realizada mediante headings y acordeones; fuente Parte VII extraída y revisada en secciones 7, 8.8 y 8.9. La sección 7 define 13 grupos; 8.8 contiene un checklist final de cinco bloques (pruebas manuales, dispositivo/componentes, reinstalación de paneles, inspección visual, herramientas/limpieza); 8.9 desarrolla requisitos de aceptación y se solapa con la sección 7. La propuesta deberá conservar 8.8 como checklist operativo y no duplicar casillas en módulos; mapear enseñanza detallada a los módulos temáticos y registrar brechas. Sin cambios HTML.

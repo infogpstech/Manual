@@ -615,3 +615,6 @@
 
 
 | 2026-12-01 | fuentes-extraidas.zip (artifact 15526130421); Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Tareas_activas_3.md, Plan_implementacion_UX034.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-144 / MAN-SRC-090/091/096 | Se verifica extracción de 7 DOCX, 223 medios, PDF texto y 40 páginas PNG; se cotejan periféricos y requisitos generales de Parte VII con módulos 2/4/5/7/9/10. Sin cambios funcionales. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Parte VII secciones 7/8.8/8.9, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX035.md, checkpoint.md | MAN-CP-UX-AUD-145 / MAN-SRC-097 | Inicio de auditoría estructural para mapear 13 grupos de requisitos. Se registra que 8.8 es el checklist operativo y 8.9 se solapa con sección 7. Sin cambios HTML. |

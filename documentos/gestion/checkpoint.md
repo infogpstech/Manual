@@ -86,3 +86,11 @@
 - No se modificó HTML ni se añadieron pinouts. Procedimientos de audio, sensores, relés/bloqueos y privacidad requieren revisión técnica/OEM/editorial.
 - MAN-SRC-090: subfase de extracción completada. MAN-SRC-091 y MAN-SRC-096 continúan abiertas para cotejo y validación.
 - Plan UX034 creado; siguiente: revisar propuesta de checklist general y continuar matriz de cobertura por fuente/módulo/figura.
+
+
+### MAN-CP-UX-AUD-145 — inicio de matriz de requisitos de instalación
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 61e044a6d996bdbc9e180cd4f7169448138fdc69.
+- Tarea MAN-SRC-097 / UX035; auditoría estructural de M1–M10 y revisión de Parte VII secciones 7, 8.8 y 8.9.
+- Sección 7 contiene 13 grupos; 8.8 es el checklist final en cinco bloques; 8.9 desarrolla criterios de aceptación y se solapa con sección 7.
+- Regla editorial: 8.8 queda como checklist operativo único; no copiar casillas en los módulos. Mapear contenido formativo a módulos temáticos.
+- Sin cambios HTML. Siguiente: completar matriz fuente→módulo, marcar cobertura y proponer distribución sin duplicaciones.
