@@ -700,3 +700,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 |---|---|---|---|
 | `presentaciones/Capacitacion_Tecnica_GPS.html`, líneas 172, 185, 255, 271, 297, 313, 327, 358, 383, 411 y 426 | `../images/tracklink_logo.png` y nueve imágenes didácticas bajo `../images/` | No existe `images/` en la raíz de la rama; los archivos equivalentes se encuentran en `assets/images/` | Corregir las once rutas a `../assets/images/` y verificar carga local/visual |
 | `presentaciones/Plantilla.html`, líneas 181 y 192 | Dos referencias a `../images/tracklink_logo.png` | Ruta relativa sin archivo correspondiente en el árbol | Corregir ambas rutas al recurso versionado en `assets/images/` |
+
+
+### MAN-UX-AUD-040 — glosario de M1
+| Archivo / ubicación | Evidencia | Estado | Requisito derivado |
+|---|---|---|---|
+| `modulos/modulo1.html`, glosario | Número 15 omitido, número 17 repetido en dos entradas, ordinal/formato inconsistente y errata «aLTErnativo» en LBS | Inconsistencia editorial estática | Normalizar consecutividad y redacción cotejando la fuente antes de editar |
