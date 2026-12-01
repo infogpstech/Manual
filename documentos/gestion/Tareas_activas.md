@@ -642,3 +642,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Harness: diez fetch pendientes y controles activos; menú abre; timeout de un módulo, error de red en otro y ocho respuestas exitosas; ocho grupos cargados y dos avisos; aria-busy false al finalizar.
 - Sintaxis V8 PASS.
 - Pendiente: navegador real con red lenta y verificación de interacción.
+
+
+### MAN-UX-PERF-083 — Code Review
+- Estado: revisión estática y harness favorables.
+- Se confirma que listeners y controles se registran antes del primer fetch.
+- Carga progresiva, timeout de 10 s, errores aislados, enlaces directos y avisos role=status revisados.
+- No se detectaron regresiones en foco, reduced-motion ni sub-TOC M3.
+- Browser test real con red lenta pendiente.

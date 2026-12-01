@@ -44,3 +44,10 @@ El menú funciona mientras se cargan los módulos; un fetch lento/fallido no blo
 - Hash/foco del módulo actual se resuelve al completar su grupo; sub-TOC M3, foco y reduced-motion preservados.
 - Harness simulado: controles activos con fetch pendiente, menú abre, timeout/error aislados y ocho grupos cargados; PASS.
 - Sintaxis V8 PASS. Browser/red lenta real pendiente.
+
+
+## Code Review — 2026-12-01
+- Diff revisado; listeners antes del fetch y carga progresiva confirmados.
+- Harness de diez peticiones pendientes y resolución mixta (timeout/error/éxito) aprobado.
+- Timeout 10 s, abort, clearTimeout, role=status y aria-busy revisados.
+- Code Review favorable. Navegador real con red lenta pendiente.

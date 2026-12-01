@@ -1351,3 +1351,16 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Estado role=status / aria-busy | PASS |
 | Sintaxis V8 | PASS |
 | Browser/red lenta real | Pendiente |
+
+
+## MAN-CP-UX-AUD-111 — Code Review TOC no bloqueante
+| Revisión | Resultado |
+|---|---|
+| Listeners antes de fetch | PASS |
+| loadTOC llamado tras inicialización | PASS |
+| Orden de placeholders 1–10 | PASS |
+| Timeout y abort por módulo | PASS en harness |
+| Error aislado y enlaces directos | PASS |
+| Promise.race/clearTimeout | Revisado |
+| role=status / aria-busy | PASS |
+| Browser con red lenta | Pendiente |

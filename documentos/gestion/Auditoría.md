@@ -1822,3 +1822,14 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - El hash/foco del módulo actual se resuelve al terminar su grupo, sin esperar a los demás; se preservan sub-TOC M3, foco y reduced-motion.
 - **Prueba harness:** con diez fetch pendientes, toggle y listeners estaban registrados y el menú abrió; placeholders 1–10 visibles. Al simular un timeout, un error de red y ocho respuestas exitosas, ocho grupos se poblaron, dos quedaron con aviso, se mostró resumen role=status y aria-busy pasó a false.
 - Sintaxis V8 PASS. No se ejecutó navegador real ni medición de red en navegador.
+
+
+### MAN-UX-PERF-111 — Code Review del TOC no bloqueante
+- Se revisó el diff del commit 3237bfea58f8c686824c38fd6ec95dca87237f37.
+- DOMContentLoaded ya no es async ni contiene await antes de registrar los listeners; loadTOC se invoca al final.
+- Diez grupos placeholder se crean en orden 1–10 y se rellenan por módulo al resolver cada fetch.
+- Cada fetch tiene timeout independiente de 10 s; un error/timeout queda aislado, conserva el enlace directo y añade aviso local.
+- Se revisó el manejo de Promise.race, clearTimeout y abort; el resumen role=status y aria-busy se mantienen.
+- Harness simulado confirmó controles activos con diez fetch pendientes, menú operativo, timeout de un módulo, error de red en otro y ocho respuestas exitosas.
+- **Resultado:** Code Review favorable; sin cambios adicionales de código.
+- **Límite:** falta prueba real con red lenta, navegación y consola en navegador autorizado.

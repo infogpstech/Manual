@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-081 — verificación de rutas locales HTML
-- Fecha: 2026-12-01. Se comprobaron 144 referencias locales href/src en index.html y M1–M10 contra el árbol actual de la rama.
-- Resultado: 144 destinos existentes; 0 rutas de archivo locales rotas.
-- Los fragmentos `#...` se evaluaron por separado; permanecen los 16 enlaces «Volver al Índice» sin destino local registrados en CP-078.
-- **Límite:** comprobación estática del árbol; no valida carga HTTP, mayúsculas/minúsculas del servidor, permisos, MIME ni comportamiento del navegador.
-- **Estado:** revisión estática de rutas completada; sin cambios. Siguiente: conservar este resultado como línea base y validar en navegador durante UX013-C.
-
-
 ### MAN-CP-UX-AUD-082 — asociación estructural de acordeones
 - Fecha: 2026-12-01. Se verificó en M1–M10 la estructura de cada botón `.accordion` y su elemento hermano inmediato.
 - Resultado: 30 botones accordion; los 30 están seguidos inmediatamente por un elemento `.panel`. No se detectaron asociaciones botón/panel incorrectas en esta pasada.
@@ -270,3 +262,12 @@
 - Harness: diez fetch pendientes, controles activos y menú abierto; un timeout, un error de red y ocho respuestas exitosas; ocho grupos cargados, dos avisos, resumen role=status, aria-busy false.
 - Sintaxis V8 PASS. Browser/red lenta real pendiente.
 - Siguiente: Code Review del refactor y continuar con backlog UX.
+
+
+### MAN-CP-UX-AUD-111 — Code Review TOC no bloqueante
+- Fecha: 2026-12-01. Commit revisado: 3237bfea58f8c686824c38fd6ec95dca87237f37.
+- Code Review favorable; listeners registrados antes del fetch, grupos placeholder progresivos y timeout individual de 10 s revisados.
+- Harness: controles operativos con fetch pendiente; timeout/error aislados; ocho módulos cargados; avisos role=status y aria-busy validados.
+- foco, reduced-motion y sub-TOC M3 preservados.
+- Sintaxis V8 PASS. Browser/red lenta real pendiente.
+- Siguiente: continuar con el siguiente hallazgo P1 semántico; type=button en 30 acordeones y 10 toggles.
