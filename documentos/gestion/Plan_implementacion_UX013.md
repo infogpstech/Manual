@@ -49,3 +49,11 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 **Bloqueo de entorno:** Chromium local no permite acceder a localhost por política de la organización. No se intentó eludir la restricción. El éxito del workflow GitHub Pages confirma build/deploy, no aceptación UX.
 
 **Criterio para continuar:** cerrar la auditoría estática y las tareas atómicas; después obtener un entorno de navegador autorizado para ejecutar C–F. No declarar UX013 finalizada mientras falten validadores HTML/CSS y pruebas reales.
+
+
+### Resultados de parser local — 2026-12-01
+- Se analizó el artifact de GitHub Pages generado en commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`. Comparación con la rama actual `fd5b03021047fdbbd49697b869282137b99f4218`: solo cambiaron seis archivos de gestión/documentación; HTML/CSS/JS del sitio permanecieron iguales.
+- **HTML:** parser de `lxml/libxml2` con `recover=False`: cero errores de parseo en index.html y M1–M10. No es un validador HTML5 y no sustituye comprobación de conformidad.
+- **CSS:** parser `tinycss2`: cero errores de parseo en `assets/css/style.css`.
+- **JavaScript:** `node --check`: los tres scripts compartidos pasan comprobación sintáctica.
+- Esto mejora la validación estática A/B, pero no acredita comportamiento de navegador, accesibilidad, responsive ni ausencia de errores de runtime.

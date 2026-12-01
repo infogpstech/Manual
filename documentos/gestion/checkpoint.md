@@ -571,3 +571,12 @@
 - Se documenta bloqueo de Chromium local por política organizacional y se distingue Pages build/deploy de pruebas UX.
 - No se declara aceptación HTML5, WCAG, responsive ni navegador. Sin cambios funcionales.
 - Siguiente: continuar auditoría estática restante y preparar backlog de correcciones; luego conseguir entorno autorizado para UX013-C–F.
+
+
+### MAN-CP-UX-AUD-087 — parser HTML/CSS y syntax check JS
+- Fecha: 2026-12-01. Se procesó el artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare contra rama actual confirma que solo variaron archivos de gestión, no los archivos del sitio.
+- `lxml/libxml2 HTMLParser(recover=False)`: 0 errores de parseo en index.html y M1–M10. Límite: no es parser/validador HTML5 de conformidad.
+- `tinycss2`: 0 errores de parseo en `assets/css/style.css`.
+- `node --check`: 3 scripts JS pasan sintaxis (`main.js`, `navigation.js`, `image-layout.js`).
+- **Estado:** validación estática A/B ampliada; no se ejecutó runtime por bloqueo de Chromium local. Sin cambios funcionales.
+- Siguiente: conservar validador HTML5 y pruebas de runtime como pendientes; completar revisión semántica/visual y mantener C–F bloqueadas hasta entorno autorizado.

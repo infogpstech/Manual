@@ -1099,3 +1099,13 @@ Verificación estática; lector de pantalla/browser pendiente.
 | F Regresión | Pendiente |
 
 Detalle en `Plan_implementacion_UX013.md`.
+
+
+## MAN-CP-UX-AUD-087 — resultados de parsers
+| Herramienta | Alcance | Resultado | Límite |
+|---|---|---|---|
+| lxml/libxml2 HTMLParser recover=False | index + M1–M10 | 0 errores de parseo | No es validador HTML5 |
+| tinycss2 | style.css | 0 errores de parseo | No prueba responsive/estilos computados |
+| node --check | main.js, navigation.js, image-layout.js | 3/3 sin errores sintácticos | No ejecuta runtime |
+
+El artifact HTML/CSS/JS coincide con la rama actual; los commits intermedios solo actualizaron gestión.

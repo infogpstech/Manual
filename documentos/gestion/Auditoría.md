@@ -1627,3 +1627,7 @@ Index y M1–M10: 11/11 con `lang=es`, viewport, título, un `main`, `header`, `
 
 ### MAN-UX-TEST-086 — consolidación del plan UX013
 Se añadió estado de ejecución por lote A–F en `Plan_implementacion_UX013.md`: A/B parciales; C/D/E estáticos; F pendiente. Se deja explícito que Pages build/deploy no es prueba UX y que Chromium local está bloqueado por política organizacional. Sin cambios funcionales.
+
+
+### MAN-UX-TEST-087 — parser estático de HTML/CSS y sintaxis JS
+Artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare con la rama actual confirma que desde ese commit solo cambiaron seis archivos de gestión. Resultados: lxml/libxml2 HTMLParser (recover=False) 0 errores en index y M1–M10; tinycss2 0 errores CSS; `node --check` pasa en los tres JS compartidos. Lxml no es validador HTML5; tinycss2 parsea CSS, no valida diseño/compatibilidad; node check no ejecuta scripts. Runtime/navegador sigue bloqueado.

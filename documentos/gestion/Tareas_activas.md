@@ -448,3 +448,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** plan actualizado; auditoría estática en curso.
 - Completar inventario estático y convertir hallazgos en tareas atómicas; mantener A/B como parciales hasta validador HTML/CSS completo.
 - Ejecutar C–F únicamente en entorno de navegador autorizado. No cerrar plan ni declarar aceptación UX antes de pruebas.
+
+
+### MAN-UX-TEST-087 — cerrar validación sintáctica y completar conformidad
+- **Estado:** parser HTML tolerante, CSS parser y sintaxis JS sin errores; aceptación completa pendiente.
+- Obtener validador HTML5 de conformidad y registrar errores/warnings por archivo.
+- Ejecutar runtime y consola en navegador autorizado; no confundir parser sintáctico con pruebas de interacción.
