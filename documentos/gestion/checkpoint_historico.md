@@ -435,3 +435,24 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - navigation.js: aria-hidden, foco inicial, ciclo Tab/Shift+Tab, Escape con retorno de foco, aviso cuando falla la carga de módulos.
 - style.css: bloqueo de scroll de fondo en móvil mientras el panel está abierto.
 - Inspección estática de breakpoints y capas; prueba visual/táctil en navegador todavía no ejecutada.
+
+
+## Archivado automático — 2026-11-30
+
+### MAN-CP-SRC2-012 — ampliación de revisión del módulo 3
+- Hallazgos: falta paso explícito de asegurar área; numeración 4→6; campo de dispositivo GPS aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
+- No se modificó el módulo 3; pendiente cotejo exacto con formularios y figuras fuente.
+
+
+
+### MAN-CP-UX-012-006 — protección de scroll táctil interno
+- Revisión de riesgo del cambio móvil detectó que `touch-action:none` en body podía impedir el desplazamiento interno del panel. Se retiró y se mantuvo solo `overflow:hidden` para el fondo. Respaldo: documentos/gestion/respaldo_MAN-UX-012-20261130/style_antes_ajuste_touch_scroll.css.
+- Pendiente comprobar scroll táctil interno y fondo en dispositivo/navegador real.
+
+
+
+### MAN-CP-SRC2-013 — corrección semántica inicial del módulo 3
+- Se corrigió HTML inválido que contenía h3 y div dentro de p en el bloque introductorio; se separaron elementos de bloque sin alterar el sentido del texto. Respaldo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo3_antes_correccion_semantica.html.
+- Continúa pendiente revisar imágenes 21/22, formularios, secuencia/numeración y criterios de seguridad/voltaje. No se cierra el módulo.
+
+
