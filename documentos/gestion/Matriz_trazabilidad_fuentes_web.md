@@ -598,3 +598,13 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 |---|---|---:|---|---|
 | M1 | Control de versiones | 4 | thead/th y tbody/td presentes | Overflow/compresión móvil |
 | M8 | Fallas comunes | 2 | thead/th y tbody/td presentes | Overflow móvil y cobertura muy breve |
+
+
+### MAN-UX-AUD-024 — matriz y duplicación de rangos
+| Rango | Apariciones | Acción |
+|---|---:|---|
+| 367–464 (desinstalación) | 2 | Mantener una fila consolidada; conservar contexto histórico/nota separado |
+| 465–481 (reactivación) | 2 | Consolidar estado actual y notas de revisión |
+| 806–829 (autodescarga) | 2 | Consolidar, conservar advertencias de validación |
+| 830–855 (consumo parasitario) | 2 | Consolidar, preservar cautelas de medición |
+| 856–880 (sistema de carga) | 2 | Consolidar, preservar validación OEM |
