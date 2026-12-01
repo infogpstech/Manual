@@ -314,3 +314,5 @@
 | 2026-12-01 | documentos/gestion/Auditoría.md, Tareas_activas_4.md, checkpoint.md | Revisión cruzada M4–M10 | Reconfirmación estática de hallazgos previos; no se duplica ningún ID ni se modifica código funcional. |
 
 | 2026-12-01 | index.html, modulos/modulo9.html, modulos/modulo10.html, assets/js/navigation.js, assets/js/image-layout.js, documentos/gestion/checkpoint.md | Revisión de navegación e imágenes (MAN-CP-UX-AUD-040) | Relectura estática; riesgos conocidos reconfirmados, sin nuevo hallazgo ni cambios funcionales. Validación real de navegación y presentación pendiente. |
+
+| 2026-12-01 | presentaciones/Capacitacion_Tecnica_GPS.html:172,185,255,271,297,313,327,358,383,411,426; presentaciones/Plantilla.html:181,192; Auditoría.md; Matriz_trazabilidad_fuentes_web.md; Tareas_activas_5.md; checkpoint.md | MAN-UX-AUD-039 | Se registran rutas relativas de imágenes que apuntan a un directorio raíz inexistente; los recursos equivalentes están versionados en assets/images. Sin corrección funcional durante auditoría. |
