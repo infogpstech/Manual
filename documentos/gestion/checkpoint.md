@@ -94,3 +94,13 @@
 - Sección 7 contiene 13 grupos; 8.8 es el checklist final en cinco bloques; 8.9 desarrolla criterios de aceptación y se solapa con sección 7.
 - Regla editorial: 8.8 queda como checklist operativo único; no copiar casillas en los módulos. Mapear contenido formativo a módulos temáticos.
 - Sin cambios HTML. Siguiente: completar matriz fuente→módulo, marcar cobertura y proponer distribución sin duplicaciones.
+
+
+### MAN-CP-UX-AUD-146 — matriz de cobertura de requisitos de instalación
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 31ae406c6ed998fd0256cf00f55254d7872b8a3f.
+- MAN-SRC-097 / UX035: matriz fuente→M1–M10 completada para los 13 grupos de Parte VII sección 7.
+- Resultado: 11 grupos parciales; instalación del GPS y antena con cobertura insuficiente; relés/bloqueo presentes con reserva técnica/OEM.
+- Parte VII 8.8: cinco bloques de checklist final; no hay copia equivalente completa en la web. M4 sección 20 solo enumera tres fotos de certificación.
+- Propuesta: incorporar 8.8 una sola vez en M4 sección 20; usar 8.9 como criterio editorial, sin duplicarlo como checklist. Mantener documentación en M3, limpieza en M6 y diagnóstico en M8.
+- Sin cambios HTML; sin validación OEM ni inspección visual completa de medios.
+- Entregable: Matriz_requisitos_instalacion_UX035.md. Siguiente: revisión editorial y aprobación técnica para fases A–D.

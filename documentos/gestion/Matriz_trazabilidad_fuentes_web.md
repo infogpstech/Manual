@@ -1495,3 +1495,12 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | 18 Datos de Orden de Trabajo | 14 Datos de instalación | Alcance diferente; requiere decisión editorial |
 
 **Resultado:** fuente PDF p.8 y DOCX Parte I contienen 14 entradas; web contiene 18. No se modifica texto hasta aprobación editorial.
+
+
+## MAN-CP-UX-AUD-146 — matriz de los 13 requisitos generales de instalación
+- Fuente: Parte VII sección 7; secciones 8.8 y 8.9.
+- Entregable de cobertura detallada: `documentos/gestion/Matriz_requisitos_instalacion_UX035.md`.
+- Mapeo M1–M10: 11 requisitos con cobertura parcial; instalación GPS y antena insuficientes; relés/bloqueo presente con reserva técnica/OEM.
+- 8.8: cinco bloques de checklist final; no existe copia web equivalente completa. M4 sección 20 solo enumera tres fotografías. Recomendación: incorporar 8.8 una sola vez en M4 sección 20.
+- 8.9: criterios de aceptación que se solapan con sección 7 y 8.8; no duplicar como segundo checklist. Documentación en M3, limpieza en M6, diagnóstico en M8.
+- Sin cambios HTML. Sin validación OEM ni inspección visual completa de imágenes.

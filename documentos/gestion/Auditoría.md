@@ -2295,3 +2295,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 **Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 61e044a6d996bdbc9e180cd4f7169448138fdc69.
 
 Se inicia MAN-SRC-097 / UX035. Auditoría estructural de M1–M10 realizada mediante headings y acordeones; fuente Parte VII extraída y revisada en secciones 7, 8.8 y 8.9. La sección 7 define 13 grupos; 8.8 contiene un checklist final de cinco bloques (pruebas manuales, dispositivo/componentes, reinstalación de paneles, inspección visual, herramientas/limpieza); 8.9 desarrolla requisitos de aceptación y se solapa con la sección 7. La propuesta deberá conservar 8.8 como checklist operativo y no duplicar casillas en módulos; mapear enseñanza detallada a los módulos temáticos y registrar brechas. Sin cambios HTML.
+
+
+### MAN-CP-UX-AUD-146 — matriz de cobertura de los 13 requisitos de instalación
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 31ae406c6ed998fd0256cf00f55254d7872b8a3f.
+
+Se completó el cotejo de los 13 grupos de Parte VII sección 7 con los headings y acordeones de M1–M10. Resultado: 11 grupos con cobertura parcial; grupo 7 (instalación del GPS) y grupo 8 (antena GPS) con cobertura insuficiente; grupo 10 (relés/bloqueo) presente con reserva técnica/OEM. La matriz documenta correspondencia y brecha individual por requisito.
+
+**Hallazgo de checklist:** Parte VII 8.8 contiene cinco bloques de verificación final; no se encontró una copia equivalente en la web. M4 sección 20 «Estándares de Calidad y Protocolo de Entrega» actualmente solo contiene tres fotografías de certificación. Se recomienda alojar 8.8 una sola vez en M4 sección 20; 8.9 se tratará como fuente de criterios que complementa la sección 7, sin publicarlo como segunda lista. M3 conserva documentación; M6 limpieza; M8 diagnóstico; M5 seguridad; M7 relés; M9/M10 casos especiales.
+
+Sin cambios HTML. No se añadieron procedimientos ni valores técnicos. La auditoría no incluye inspección visual completa de imágenes ni validación OEM. La matriz y secuencia editorial quedan en documentos de gestión para aprobación.

@@ -146,3 +146,11 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-138 — cierre editorial acotado del glosario
 - Numeración 1–18 y errata corregidas; Code Review favorable y Pages build/deploy success.
 - No se reescribieron definiciones; los términos añadidos y diferencias frente al PDF Parte I p. 8 siguen pendientes de cotejo editorial.
+
+
+### MAN-CP-UX-AUD-146 — cobertura de requisitos generales de instalación
+- Matriz de 13 requisitos de Parte VII sección 7 completada contra M1–M10.
+- 11 requisitos presentan cobertura parcial; ubicación del GPS y antena insuficientes; relés/bloqueo tienen contenido pero requieren validación técnica/OEM.
+- 8.8 es el checklist final de cinco bloques y no se encontró equivalente completo en la web. M4 sección 20 solo contiene tres fotos de certificación; se recomienda incorporar allí el checklist una sola vez.
+- 8.9 se solapa con sección 7 y 8.8; usar como fuente de criterios, no como segundo checklist. Mantener contenido temático en M3/M5/M6/M7/M8/M9/M10.
+- Sin cambios HTML. Fases A–D de UX035 definidas en la matriz.

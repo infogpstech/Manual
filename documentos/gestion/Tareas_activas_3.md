@@ -26,9 +26,12 @@
 
 ## MAN-SRC-097 — matriz de cobertura de los 13 requisitos generales de instalación
 - **Fase:** UX035 — trazabilidad editorial de requisitos y checklist de instalación.
-- **Estado:** auditoría de módulos y fuente completada; matriz y propuesta editorial en elaboración.
+- **Estado:** matriz de cobertura y propuesta editorial completadas; implementación pendiente de aprobación editorial y validaciones técnicas/OEM.
 - **Requisitos iniciales:** asignar cada uno de los 13 grupos de la Parte VII, sección 7, a los módulos web actuales; diferenciar cobertura existente, parcial y ausente; definir cómo conservar el checklist 8.8 sin duplicarlo.
 - **Fuente principal:** Manual Borrador_parte VII.docx, sección 7, 8.8 «Verificación Post Instalación» y 8.9 «Requisitos de una instalación en norma».
 - **Módulos auditados:** M1–M10; estructura revisada mediante encabezados y acordeones actuales.
 - **Restricciones:** no crear otro checklist paralelo; no repetir en módulos las casillas del 8.8; no alterar procedimientos de circuitos críticos, relés, periféricos o vehículos especiales sin validación técnica/OEM; conservar documentación y pruebas en el flujo existente.
+- **Hallazgos:** cobertura parcial en 11 grupos, insuficiente en instalación GPS y antena; relés/bloqueos presentes con reserva técnica. M4 sección 20 contiene solo tres fotografías de certificación, no el checklist 8.8.
+- **Decisión:** 8.8 será el único checklist final, recomendado en M4 sección 20; 8.9 se usa como fuente de criterios y no se duplica como segunda lista.
+- **Entregable:** documentos/gestion/Matriz_requisitos_instalacion_UX035.md.
 - **Plan:** documentos/gestion/Plan_implementacion_UX035.md.
