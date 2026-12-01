@@ -23,3 +23,11 @@ Este archivo continúa `Tareas_activas.md`, cuyo tamaño supera el límite de 10
 
 ## Regla de continuidad
 Al cerrar cada bloque, registrar resultados y continuar automáticamente con el siguiente bloque de auditoría que tenga evidencia disponible. No cambiar contenido técnico mientras la fase de auditoría permanezca abierta.
+
+
+
+### MAN-SRC-011-B — inspección visual de Parte VII (avance)
+- **Estado:** revisión visual inicial de los 23 medios completada mediante hoja de contacto e inspección individual; relación exacta imagen–párrafo y aprobación técnica pendientes.
+- **Hallazgos prioritarios:** imágenes 1–2 ubican micrófono en revestimiento superior, una junto a etiqueta de airbag; revisar airbags frontales/de cortina y privacidad/consentimiento. Imágenes 12–13 muestran puntas metálicas en conectores, con riesgo de deformación/corto. Imagen 20 presenta comprobación de fusibles sin condiciones completas de herramienta/circuito. Imagen 22 asocia amperajes con sistemas de forma general y no debe entenderse como tabla universal.
+- **Otros pendientes:** validar pinout del parlante (imagen 5), orientación/pinout GV58LAU (imagen 14), imagen de dispositivo envuelto sin contexto (15), foto de instalación (16), componente de puerta sin pie (17), e ilustración de cableado de encendido (19).
+- **No realizado:** no se redactaron textos alternativos definitivos, no se movieron/reemplazaron imágenes y no se editó HTML.
