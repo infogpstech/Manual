@@ -208,6 +208,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Plan:** `documentos/gestion/Plan_implementacion_UX011.md`.
 - **Pendientes:** prueba visual en escritorio, tablet y móvil; comprobar el eje común de ambas líneas, escalado, interlineado y ausencia de desplazamiento. Corregir solo si la prueba detecta una diferencia.
 
+- **Revisión estática adicional 2026-12-01:** la cascada final de `style.css` mantiene `text-align:center` y `max-width:none` para el H1; el HTML conserva las dos líneas solicitadas. Se detectaron declaraciones repetidas en líneas 53–65 y 97–102 (MAN-UX-AUD-035). No se confirma resultado visual; siguen pendientes capturas y validación real en escritorio, tablet y móvil.
+
 
 ### MAN-SRC-002 — avance de cotejo modular (2026-11-30)
 - **Módulo 1:** cotejo textual inicial de Parte I/PDF registrado en Auditoría.md; se detectaron diferencias de introducción, fundamentos GPS, competencias, glosario, numeración y terminología. Estado parcial, sin cambios al HTML.
