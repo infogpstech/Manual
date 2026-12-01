@@ -640,3 +640,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Hallazgo | Acción |
 |---|---|
 | `updateToggleState` reemplaza `textContent` en módulo, destruyendo cualquier iconografía/markup; portada preserva SVG al retornar. Estado ARIA desktop y mobile no sincronizado de forma idéntica | Uniformar botón con icono persistente y estado ARIA consistente en todos los puntos de entrada |
+
+
+### MAN-UX-AUD-030 — image-layout.js
+| Script | Comportamiento | Revisión pendiente |
+|---|---|---|
+| `image-layout.js` | agrupa contenedores `.img-container` consecutivos y alterna floats individuales dentro de panel/text-block | DOM/viewport: orden de lectura, captions, secuencias, interrupciones y floats |
