@@ -658,3 +658,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Fuente | Evidencia | Estado en M3 | Requisito derivado |
 |---|---|---|---|
 | `Modulo 1.pdf`, página impresa 26, apartado 4 e infografía | Ocho componentes interiores; pertenencias visibles del cliente; registro de daños/faltantes/anomalías en orden y evidencia fotográfica | M3 incluye una revisión física parcial posterior, sin lista completa de inspección inicial ni pertenencias/evidencia fotográfica explícita | Separar inspección visual inicial de revisión física posterior; incorporar alcance y registro fotográfico con ubicación correcta |
+
+
+### MAN-UX-AUD-033 — M3 / inspección física exterior
+| Fuente | Evidencia | Estado en M3 | Requisito derivado |
+|---|---|---|---|
+| `Modulo 1.pdf`, página impresa 31, sección 10.2 e infografía | Parabrisas delantero/trasero, VIN, faros, defensas, guardafangos, copas, retrovisores, insignias, paneles/esquinas con daños, llantas y luces de freno/reversa | El texto actual menciona carrocería, faros, retrovisores, insignias y llantas/repuesto; faltan controles explícitos de varios elementos visuales | Completar lista exterior y registro de anomalías en la orden |
