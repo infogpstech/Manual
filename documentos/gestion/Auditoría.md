@@ -2554,3 +2554,12 @@ La inspección visual comparativa corrigió y precisó las correspondencias prel
 | image13.png, image14.png, image24.png | warning_icon.png y otros recursos comunes | Iconos de bloqueo/advertencia en el contacto visual; no hay equivalencia de uso confirmada para cada uno. | Verificar propósito en el texto circundante y evitar duplicación. |
 
 **Inventario:** 31 medios visuales en Parte V; contacto visual creado para inspección. M7 referencia actualmente 7 imágenes. Esta diferencia no demuestra por sí sola que falten 24 imágenes: varios recursos pueden ser QR, duplicados, material auxiliar o corresponder a otras secciones. Se requiere cotejo uno a uno y verificación de contexto.
+
+
+### MAN-UX-PARTV-IMG-006A — decodificación de códigos QR fuente
+Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos de YouTube, pero el contenido, vigencia y autorización de uso de cada recurso no han sido verificados:
+- image10.png → https://www.youtube.com/watch?v=gukqmK_ywoU&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=6
+- image11.png → https://youtu.be/Cn7qpCiL9WU?si=B57HKXcJMvaLt-jK
+- image12.png → https://www.youtube.com/watch?v=qtF-RcteLsk&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=2
+- image29.png → https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6
+**Decisión:** no insertar los QR ni sus enlaces todavía. Se requiere comprobar que cada vídeo sigue disponible, corresponde al tema cercano del manual y está autorizado para distribución interna. Conservar los enlaces exactos como evidencia de origen, sin acortar ni reescribir destinos.
