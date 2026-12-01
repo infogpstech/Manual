@@ -1233,3 +1233,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** el procedimiento no establece el paso de comunicar al cliente o responsable los componentes eléctricos que ya presentan fallas antes de iniciar la instalación.
 - **Acción requerida:** restituir la instrucción de reportar los hallazgos al cliente, superior o encargado, además de documentarlos en la orden. Mantener la advertencia vinculada a la ilustración de controles del vehículo.
 - **Estado:** diferencia textual confirmada; sin cambios HTML/CSS/JS. La ilustración de funciones eléctricas sí está incluida en M3 mediante las imágenes correspondientes, por lo que no se registra como imagen faltante.
+
+
+### MAN-UX-AUD-037 — salto en la numeración de subsecciones de inspección interior
+- **Archivo afectado:** `modulos/modulo3.html`, apartado «7. Inspección Física del Interior del Vehículo».
+- **Fuente cotejada:** `Modulo 1.pdf`, página impresa 30 (página 10 del archivo), secciones 9.1 y 9.2.
+- **Hallazgo:** M3 presenta «I. Condiciones Generales del Interior» y luego «III. Revisión de Herramientas», sin subsección II. La fuente organiza el contenido como 9.1 Condiciones Generales del Interior y 9.2 Revisión de Herramientas. No existe en el bloque fuente una segunda subsección intermedia que justifique el salto romano.
+- **Impacto:** la numeración transmite la impresión de que falta contenido y dificulta referenciar el procedimiento durante la capacitación.
+- **Acción requerida:** corregir «III» por «II» o normalizar las subsecciones con una numeración coherente, tras comprobar que no exista una subsección II en otra parte del módulo.
+- **Estado:** error estructural confirmado por inspección del bloque completo de M3 y cotejo con la fuente; sin cambios funcionales.
