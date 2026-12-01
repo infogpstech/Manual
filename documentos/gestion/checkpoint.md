@@ -472,3 +472,13 @@
 - **Pruebas:** lectura completa de modulo5.html y modulo6.html; inventario de encabezados, imágenes y contenedores vacíos. No se ejecutó navegador ni se cotejó el PDF maestro.
 - **Nota:** se intentó preparar una normalización semántica automatizada del módulo 5, pero las coincidencias exactas fueron insuficientes; la operación se canceló antes de crear respaldo o modificar archivos.
 - **Siguiente:** corregir módulo 5 con cambios manuales de alcance pequeño, después de localizar la fuente; cotejar módulo 6 y continuar con módulo 7.
+
+### MAN-CP-SRC7-001 — auditoría prioritaria del módulo 7
+- **Fecha:** 2026-11-30
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Estado:** auditoría estática de relés y señales completada; no se modificó contenido técnico.
+- **Inventario:** cinco encabezados desplegables; siete imágenes; una sin alt (`m2_configuracion_del_relee_4.png`).
+- **Hallazgos críticos:** contradicción en polaridad/conexión 85/86; configuración básica y variante L200 2025 difieren; prueba de corte de cable sospechoso; simulación de cierre con destornillador en pestillo; afirmación ambigua de corte de arranque como estrategia más segura en carretera; recomendaciones de intervención Push Start no universales.
+- **Pendiente:** validación con diagrama y procedimiento OEM por vehículo, referencia del relé, aprobación del responsable técnico y revisión de seguridad. No implementar cambios por inferencia.
+- **Pruebas:** lectura estática de HTML, encabezados, contexto de imágenes y texto. Sin prueba eléctrica, cotejo del PDF maestro ni navegador.
+- **Siguiente:** continuar revisión de módulos 8–10 y ampliar trazabilidad de las discrepancias de seguridad para resolverlas antes de publicar.
