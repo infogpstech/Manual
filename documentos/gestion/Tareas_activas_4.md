@@ -126,3 +126,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente: `Modulo 1.pdf`, página impresa 30, secciones 9.1 y 9.2.
 - M3 pasa de «I. Condiciones Generales del Interior» a «III. Revisión de Herramientas», sin subsección II. Normalizar numeración (previsiblemente II) después de verificar el resto del módulo.
 - Sin cambios funcionales durante la auditoría.
+
+
+## MAN-UX-AUD-038 — normalizar secuencia de prevención de accidentes en M5
+- Revisar los acordeones numerados 9 y 8.1: el subapartado 8.1 aparece después de la sección 9.
+- Definir su ubicación dentro de la sección 8 o normalizar la numeración de acuerdo con el contenido completo.
+- Comprobar que el índice automático y los enlaces sigan el orden correcto.
+- Pendiente de implementación: no tocar HTML/CSS/JS mientras continúe la auditoría.
