@@ -1166,3 +1166,10 @@ El TOC actual se genera desde `.accordion` y no recoge headings internos.
 | `main.js:openSection` | `scrollIntoView({behavior:"smooth"})` | No consultada |
 
 Corregir ambos puntos de entrada; CSS media query por sí sola no neutraliza el parámetro explícito.
+
+
+## MAN-CP-UX-AUD-094 — uso de openSection
+| Elemento | Hallazgo | Estado |
+|---|---|---|
+| `main.js:openSection` | Una definición, cero invocaciones en HTML/JS actual | Sin uso actual; decisión de mantenimiento pendiente |
+| `navigation.js:navigateToHash` | Scroll suave en flujo activo | Reduced-motion pendiente |

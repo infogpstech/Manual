@@ -1655,3 +1655,7 @@ El TOC se genera únicamente desde `.accordion`. M3 tiene un solo acordeón que 
 
 ### MAN-UX-A11Y-093 — movimiento suave en openSection
 Además de `navigation.js`, `main.js` contiene `openSection(id)` que fuerza `scrollIntoView({behavior:"smooth"})` sin consultar `prefers-reduced-motion`. La corrección debe cubrir ambos puntos de entrada, preferiblemente con helper común. `main.js` asigna `aria-controls` solo cuando el panel tiene ID; nueve paneles no lo reciben. Sin cambios JS.
+
+
+### MAN-UX-A11Y-094 — alcance real de openSection
+Búsqueda en index, M1–M10 y scripts encontró solo la definición de `openSection` en `main.js`, sin llamadas actuales. Se corrige el alcance de MAN-UX-A11Y-093: es deuda preventiva/dead code, no fallo runtime reproducido. El camino activo que fuerza smooth sin reduced-motion sigue siendo `navigation.js:navigateToHash`.

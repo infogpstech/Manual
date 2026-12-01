@@ -496,3 +496,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Revisar `navigation.js:navigateToHash` y `main.js:openSection`; aplicar el mismo criterio para movimiento reducido y desplazamiento suave.
 - No duplicar lógica incompatible; validar hash inicial, TOC y llamada openSection con preferencia reduce y no-preference.
 - Resolver IDs de panel en la misma tarea ARIA o en una tarea atómica coordinada.
+
+
+### MAN-UX-A11Y-094 — resolver función openSection sin uso
+- **Estado:** definición sin invocaciones encontradas.
+- En revisión de código, decidir conservar y adaptar a reduced-motion o retirar la función si no forma parte de API pública/uso externo. No priorizar como defecto de usuario reproducido.
