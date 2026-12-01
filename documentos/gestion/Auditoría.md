@@ -1163,3 +1163,8 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 ### MAN-UX-AUD-027 — Preferencia de movimiento y scroll
 - Confirmado en lectura directa de `navigation.js` y `main.js`: navegación por hash y `openSection` llaman `scrollIntoView({behavior:'smooth'})`; CSS `prefers-reduced-motion` solo neutraliza smooth-scroll CSS y no las opciones explícitas JS.
 - Acción: centralizar scroll y respetar `prefers-reduced-motion: reduce` tanto en hash como `openSection`; validar comportamiento. Sin cambios.
+
+
+### MAN-UX-AUD-028 — enlace para saltar al contenido
+- Revisión estática de M1–M10: los diez módulos cuentan con `<main>`, navegación y footer, pero no se detectó enlace de salto (skip link) al contenido principal. Esto obliga a usuarios de teclado/lector a atravesar navegación repetida en cada página.
+- Acción: añadir enlace visible al recibir foco (p. ej. «Saltar al contenido») con destino estable al `main`, comprobar foco y scroll, sin romper el layout. No se modificó HTML/CSS.
