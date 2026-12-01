@@ -328,3 +328,12 @@
 - MAN-UX-PARTV-IMG-006 quedó registrada en Auditoría.md y Tareas_activas.md. Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006/.
 - No se modificaron módulos ni assets. No se ejecutó QA navegador ni Beta.
 - Próximo: completar cotejo visual de imágenes por sección fuente 6.5.1–6.5.5, relacionarlas con los assets m2_* existentes y separar los recursos que pertenecen a otras partes del manual.
+
+
+### MAN-CP-UX-PARTV-IMG-006A — destinos QR extraídos
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se decodificaron los QR de image10.png, image11.png, image12.png e image29.png del DOCX Parte V. Los cuatro resuelven a enlaces de YouTube; los destinos exactos constan en Auditoría.md.
+- No se insertaron en el manual porque falta verificar disponibilidad, contenido real de cada video y autorización de distribución interna.
+- Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006A/.
+- MAN-UX-PARTV-IMG-006 continúa abierta; no se alteraron assets ni módulos.
+- Siguiente: cotejar las imágenes fotográficas y diagramas de Parte V con los assets publicados y validar los cuatro videos antes de decidir si se conservan los QR.
