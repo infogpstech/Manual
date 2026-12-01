@@ -1086,3 +1086,16 @@ No interpretar el deployment como aprobación funcional.
 | `nav aria-label` | 11/11 |
 
 Verificación estática; lector de pantalla/browser pendiente.
+
+
+## MAN-CP-UX-AUD-086 — estado consolidado UX013
+| Lote | Estado |
+|---|---|
+| A HTML | Parcial; sin validador HTML5 |
+| B JS/CSS | Parcial; sintaxis JS y llaves CSS solamente |
+| C Navegación | Estático; navegador bloqueado |
+| D Móvil/teclado | Estático; sin viewport/interacciones |
+| E Accesibilidad | Parcial estático; sin lector de pantalla/WCAG completo |
+| F Regresión | Pendiente |
+
+Detalle en `Plan_implementacion_UX013.md`.

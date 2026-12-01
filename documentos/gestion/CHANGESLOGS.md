@@ -442,3 +442,6 @@
 
 
 | 2026-12-01 | `index.html`, M1–M10; matriz | MAN-CP-UX-AUD-085 / MAN-UX-A11Y-085 | Se confirma estructura base en 11/11 páginas: lang es, viewport, title único, main/header/footer/aside y nav etiquetado. Sin cambios; orden de lectura asistiva pendiente. |
+
+
+| 2026-12-01 | `documentos/gestion/Plan_implementacion_UX013.md`, checkpoint, auditoría y matriz | MAN-CP-UX-AUD-086 / MAN-UX-TEST-086 | Se añadió seguimiento A–F y se diferenciaron análisis estático, deployment y pruebas no ejecutadas. Sin cambios funcionales. |

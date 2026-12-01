@@ -33,3 +33,19 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 - No editar HTML/CSS/JS hasta terminar auditoría del archivo afectado, convertir hallazgos en tareas, respaldar el original y registrar checkpoint de inicio.
 - No modificar `main`; no declarar pruebas de navegador si no se ejecutan.
 - La elección e instalación de herramientas debe respetar el entorno autorizado del proyecto; no añadir dependencias solo para ocultar errores existentes.
+
+
+## Seguimiento de ejecución — 2026-12-01
+
+| Lote | Avance | Evidencia / límite |
+|---|---|---|
+| UX013-A — HTML | Parcial | Análisis estático: IDs duplicados 0, 144 rutas locales válidas, 16 hashes locales rotos, 8 imágenes sin alt, 30 botones sin type, 9 paneles sin ID. No se ejecutó validador HTML5. |
+| UX013-B — JS/CSS | Parcial | Tres scripts pasan compilación sintáctica; CSS con llaves balanceadas. No se ejecutó parser/linter CSS ni pruebas de runtime. |
+| UX013-C — navegación | Parcial estático | Rutas, hash, popstate, fetch error y foco revisados en código. Prueba de navegador bloqueada por política del entorno. |
+| UX013-D — móvil/teclado | Estático | Breakpoints y flujo de foco revisados; no se midieron viewports ni se ejecutaron interacciones reales. |
+| UX013-E — accesibilidad | Parcial estático | Headings, alt, ARIA, landmarks y muestreo de contraste registrados. Sin lector de pantalla ni auditoría WCAG completa. |
+| UX013-F — regresión | Pendiente | No hay cambios funcionales de UX en esta fase; iniciar después de aprobar tareas/correcciones y disponer de entorno de prueba. |
+
+**Bloqueo de entorno:** Chromium local no permite acceder a localhost por política de la organización. No se intentó eludir la restricción. El éxito del workflow GitHub Pages confirma build/deploy, no aceptación UX.
+
+**Criterio para continuar:** cerrar la auditoría estática y las tareas atómicas; después obtener un entorno de navegador autorizado para ejecutar C–F. No declarar UX013 finalizada mientras falten validadores HTML/CSS y pruebas reales.

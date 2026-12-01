@@ -1623,3 +1623,7 @@ En `navigation.js`, el callback `DOMContentLoaded` espera `Promise.all` de fetch
 
 ### MAN-UX-A11Y-085 — estructura base de páginas
 Index y M1–M10: 11/11 con `lang=es`, viewport, título, un `main`, `header`, `footer`, `aside` etiquetado y `nav aria-label="Temas por módulo"`. Estructura estática favorable; orden de lectura y anuncios de lector de pantalla no probados. Sin cambios.
+
+
+### MAN-UX-TEST-086 — consolidación del plan UX013
+Se añadió estado de ejecución por lote A–F en `Plan_implementacion_UX013.md`: A/B parciales; C/D/E estáticos; F pendiente. Se deja explícito que Pages build/deploy no es prueba UX y que Chromium local está bloqueado por política organizacional. Sin cambios funcionales.

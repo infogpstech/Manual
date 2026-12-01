@@ -442,3 +442,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-A11Y-085 — validar landmarks en lector de pantalla
 - **Estado:** estructura base presente en 11/11 páginas.
 - Comprobar orden de landmarks, títulos de regiones, navegación por encabezados y nombres accesibles en navegador/lector de pantalla; no repetir cambios de estructura si la prueba confirma el resultado.
+
+
+### MAN-UX-TEST-086 — seguimiento UX013
+- **Estado:** plan actualizado; auditoría estática en curso.
+- Completar inventario estático y convertir hallazgos en tareas atómicas; mantener A/B como parciales hasta validador HTML/CSS completo.
+- Ejecutar C–F únicamente en entorno de navegador autorizado. No cerrar plan ni declarar aceptación UX antes de pruebas.
