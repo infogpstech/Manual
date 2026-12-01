@@ -209,3 +209,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-F | Añadida trazabilidad de modelos GV300, GV58 y GV75W y de imágenes/pinouts de Parte I. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-F | Registrados hallazgos críticos de pinout/rango eléctrico y validación OEM para M2. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-006 | Guardado avance de auditoría de modelos y recursos visuales de Parte I.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-G | Añadido cotejo de herramientas y preparación logística Partes I–II frente a M5; registradas omisiones de multímetro/kit y riesgos de medición. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-G | Añadida trazabilidad de multímetro, probador, herramientas manuales y kit logístico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-G | Registrado avance de herramientas y tareas para inspección de medios y validación de instrumentos. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-007 | Guardado cotejo de herramientas y preparación logística de Partes I–II.
