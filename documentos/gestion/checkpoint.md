@@ -319,3 +319,10 @@
 - **Fecha:** 2026-11-30. Comprobación textual aproximada de asociación accordion/panel en M1–M10.
 - **Resultado:** 29 controles, ninguno con pareja cuestionable detectada por regex (M1:3, M2:4, M3:1, M4:4, M5:4, M6:3, M7:5, M8:1, M9:2, M10:3).
 - **Limitación:** no confirma DOM válido, apertura/cierre, foco ni browser test. Sin cambios.
+
+
+### MAN-CP-UX-AUD-020 — jerarquía semántica de encabezados
+- **Fecha:** 2026-11-30. Extracción de headings h1–h6 de los diez HTML.
+- **Hallazgo:** sidebar h2 «Contenido del manual» precede h1 principal; M2/M3/M4/M7 saltan h1→h3; M5/M8 h1→h4; M7 utiliza h5; M3 h4 contienen texto explicativo; M6/M9/M10 tienen estructura de encabezados escasa.
+- **Acción:** separar estructura del sidebar y contenido, normalizar headings semánticos, convertir texto de encabezados largos en cuerpo/listas y cotejar módulos escasos. Validar con lector de pantalla/browser.
+- **Sin cambios HTML.** Análisis estático, no WCAG test.
