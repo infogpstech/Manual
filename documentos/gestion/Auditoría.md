@@ -1073,3 +1073,14 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - `navigation.js` intercepta únicamente enlaces generados dentro del TOC; el enlace de retorno del contenido no se intercepta ni resuelve el hash inexistente. La navegación de retorno falla o queda sin destino.
 - Se verificaron las referencias externas de archivo (href/src relativo) de los diez módulos frente al árbol; no se reportaron recursos inexistentes, con el hallazgo de anchors separado. La verificación no incluye ejecución/browser ni recursos externos de red.
 - **Acción:** sustituir el destino por ruta real del índice, preferiblemente `../index.html` desde módulos o ancla existente; verificar desde cada página y en móvil. Sin edición aún.
+
+
+### MAN-UX-AUD-016 — revisión estática CSS responsive y layout de figuras
+- Se inspeccionó la hoja CSS global, breakpoint 850px del panel, breakpoint 700px del portal y estilos MAN-UX-005 para figuras flotantes/secuencias.
+- **Panel móvil:** CSS fija sidebar y backdrop; bloqueo scroll de fondo implementado. No se puede acreditar desplazamiento interno, foco, cobertura del overlay o contraste sin prueba real.
+- **Tablas:** `.control-table` y tablas de módulo no tienen wrapper/estrategia de overflow horizontal explícita en CSS global; riesgo de ancho excedente en móvil. Debe comprobarse tabla por tabla.
+- **Acordeones:** título usa flex y ancho 100%, pero no existe CSS de control explícito de wrap/overflow del texto interno; inspeccionar títulos largos en viewport estrecho y zoom.
+- **Figuras:** float hasta 56% ancho desktop, centrado en rango 851–1100px y stack en móvil; secuencias flex con ajuste. Potencial impacto en texto de párrafos, altura, carga de imagen, orden visual y captions; revisar con cada módulo y figuras con orientación/rotulación.
+- **Contraste:** no se efectuó análisis formal de contraste/axe; colores CSS parecen neutrales pero no se declara aprobación WCAG.
+- **Movimiento:** `prefers-reduced-motion` desactiva transición y scroll suave. Verificar movimiento generado por JS `scrollIntoView` en ese modo; el JS puede mantener smooth sin consultar preferencia.
+- **Estado:** revisión estática, no browser/viewport/device test; no cambios CSS.
