@@ -394,3 +394,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Hallazgos: numeración visible 10/12/13/20; dudas de aplicabilidad de pinout GV300W/GV310LAU; diferencia Wester Short/Western Union; técnica no validada de expandir terminal con probador de línea; regla de calibres no sustentada; adaptación de terminal de batería; afirmaciones absolutas sobre soldadura; sección de calidad/entrega incompleta respecto a su título.
 - Cinco imágenes de contenido sin alt no se describen porque el conector no devolvió bytes visuales; quedan pendientes.
 - Próximo: módulo 5 cotejo técnico/seguridad y módulo 6; continuar revisión por apartados y registrar hallazgos antes de cambios.
+
+
+### MAN-CP-SRC2-008 — módulo 5 revisado y advertencia de batería precisada — 2026-11-30
+- Revisión estática de módulo 5: cuatro secciones, 27 imágenes, advertencias y procedimientos de herramientas/seguridad.
+- Corrección aplicada en dos párrafos: las decisiones de desconexión/aislamiento dependen del procedimiento del fabricante; no se desconecta automáticamente ni se trabaja energizado si se exige aislamiento. Se advierte no probar circuitos SRS/airbag o líneas sensibles con herramientas no autorizadas. Respaldo íntegro previo: documentos/gestion/respaldo_MAN-SRC2-20261130/modulo5_antes_revision_seguridad.html.
+- Hallazgos: encabezados 6/8/9/8.1 desordenados; «Otras Herramientas» vacío; posible figura de testigos del tablero fuera de contexto; instrucciones sobre probador, fibra/coaxial, SRS, lubricante de clips y manipulación de conectores requieren mayor precisión.
+- Todas las imágenes contienen atributo alt; queda pendiente validar semántica/orden visual en móvil.
+- Próximo: continuar módulo 6 y mapear su cobertura con Parte VII; después revisar módulos restantes, sin cerrar auditoría técnica hasta resolver fuentes y evidencia.
