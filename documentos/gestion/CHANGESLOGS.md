@@ -700,3 +700,6 @@
 
 
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-RECEPTION-008 | Se completa recepción M3 con solicitud de documentos, aseguramiento del área y distinción entre llave mecánica y Smart Key; comparación exacta y revisión estática PASS. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009 | Se inventarían 33 medios de Parte II, se previsualizan 28 y se registra matriz preliminar de herramientas, formularios, recepción e inspección; cinco formatos WMF/EMF/WDP quedan pendientes. |
