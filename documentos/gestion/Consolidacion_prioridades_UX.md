@@ -113,3 +113,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-A11Y-076: contraste de interfaz muestreado; falta inspección de texto/etiquetas incrustadas en 84 PNG.
 - Se amplía artifact temporal para exportar los 84 PNG con manifiesto SHA-256; no se modificarán los originales.
 - Browser/lector de pantalla sigue bloqueado; se inspeccionará legibilidad intrínseca de los archivos, no la representación renderizada.
+
+
+### MAN-CP-UX-AUD-132 — botón Contenido de portada
+- Auditoría estática y harness determinista PASS; no se reproduce causa de cierre inmediato ni conflicto CSS.
+- Sin cambios de código; navegador autorizado sigue siendo dependencia para reproducir el reporte.

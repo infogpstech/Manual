@@ -2100,3 +2100,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - **Riesgo de regresión:** afectar menú lateral de los módulos, foco, Escape, clic exterior, carga asíncrona del TOC y comportamiento responsive.
 - **Estado:** auditoría estática preliminar; no se ha reproducido en navegador ni se ha modificado código. La organización bloqueó previamente Chromium/localhost; se respetará esa restricción.
 - **Siguiente:** completar inspección de reglas genéricas y líneas exactas, crear respaldos íntegros y harness aislado antes de cualquier modificación.
+
+
+### MAN-UX-NAV-132 — resultado de auditoría estática y harness del botón Contenido
+- Revisión de `index.html`: `#manual-nav-toggle`, `#manual-sidebar`, `#manual-toc` y `.manual-layout.portal-layout` existen una sola vez; el script `assets/js/navigation.js` está enlazado con `defer`.
+- Revisión de `navigation.js`: selectores coinciden con los IDs/clases; listener de click del botón llama a `openMenu/closeMenu`; el listener delegado del layout excluye explícitamente los clicks cuyo target está dentro del botón. Click en SVG/span interno no debe cerrar inmediatamente.
+- Revisión de estado: `openMenu` aplica `is-open` y `nav-open`, actualiza `aria-hidden=false` y `aria-expanded=true`, y enfoca el primer enlace. `closeMenu` retira clases y sincroniza ARIA; Escape y click exterior tienen rutas de cierre.
+- Revisión CSS: `.portal-sidebar` inicia con `display:none`; `.portal-sidebar.is-open` tiene mayor especificidad y declara `display:block`. La capa `.portal-layout.nav-open:after` usa z-index 55, panel 60 y botón abierto 65. No se encontró una regla posterior que anule la visibilidad del panel.
+- Harness determinista de flujo (lógica de apertura/cierre y propagación replicada): PASS para click en botón, click en descendiente SVG, cierre por segundo click, click exterior, sincronización ARIA y restauración de foco.
+- No se detectó una causa estática que explique la incidencia; no se atribuye el fallo a propagación ni a z-index sin reproducción real.
+- No se modificó código. Sigue pendiente probar el DOM/CSS renderizado en navegador autorizado, incluyendo consola y errores de carga del script.

@@ -36,3 +36,13 @@ Corregir el botón «Contenido» de `index.html` cuando no despliega la barra la
 - No suponer la causa únicamente por inspección estática: el listener delegado y la propagación deben verificarse con un harness.
 - No eliminar funciones de teclado, foco, Escape, clic exterior, carga progresiva del índice ni reduced-motion.
 - El bloqueo organizacional previo de Chromium/localhost debe respetarse; no se sorteará. Las pruebas estáticas/harness no se presentarán como prueba de navegador.
+
+
+## Resultado de auditoría estática — MAN-132
+- IDs y contenedor en index: 1/1 de cada uno; script diferido presente.
+- Selectores JS alineados con HTML.
+- La lógica de click excluye el botón y sus descendientes del cierre por propagación.
+- CSS: display:none → display:block al añadir `.is-open`; especificidad y z-index no muestran conflicto evidente.
+- Harness determinista de flujo de eventos: PASS para abrir, cerrar, descendiente SVG, click exterior, ARIA y foco.
+- **Conclusión:** causa no reproducida estáticamente; no se aplica parche especulativo.
+- **Pendiente:** navegador autorizado para confirmar visibilidad computada, click/touch real, consola y red. El build de Pages no sustituye esta prueba.

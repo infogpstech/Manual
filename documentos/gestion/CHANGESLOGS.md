@@ -575,3 +575,5 @@
 
 
 | 2026-12-01 | `index.html`, `assets/js/navigation.js`, `assets/css/style.css`; documentos de gestión | MAN-CP-UX-AUD-131 / MAN-UX-NAV-131 | Se registra incidencia: el botón «Contenido» de la portada no despliega la barra lateral. Auditoría estática preliminar; sin cambios funcionales. |
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX027.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-132 / MAN-UX-NAV-132 | Auditoría estática y harness del botón Contenido PASS; causa runtime no reproducida; sin cambios de código. |
