@@ -384,3 +384,11 @@
 - Las presentaciones se consultaron por fragmentos de texto; no se completó inspección visual integral de todas las diapositivas. La información técnica sensible sigue bloqueada para validación experta.
 - Búsquedas dirigidas a II–VII no localizaron fuentes adicionales; esto no demuestra inexistencia fuera de Library.
 - No se modificó HTML. Siguiente: profundizar cotejo de presentación 2/3 contra M3/M5/M7 y seguir recuperación de fuentes II–VII.
+
+
+### MAN-CP-UX-AUD-066 — rectificación de cobertura M3
+- Fecha: 2026-12-01. Relectura directa de M3 líneas 175–306 y cotejo con presentaciones 2/3 y PDF de Módulo 1.
+- **Corrección importante:** M3 sí contiene voltaje 12/24 V, baterías serie/paralelo, verificación en cabina y selección del relé (184–207), además de testigos/funciones e inspección/comunicación (211–306). Se rectifica el diagnóstico de CP-053, que había clasificado esos bloques como ausentes.
+- Batería y cables sensibles se tratan también en M5/M7; revisar consistencia/duplicación. Higiene/limpieza continúa como posible omisión, no confirmada.
+- Brillo del probador de línea como indicio de voltaje requiere validación técnica. Smart Key continúa pendiente.
+- Sin cambios HTML. Siguiente: cotejar detalle de M3 con diapositivas de presentación 2, revisar exactitud de M3/M5 y confirmar higiene/limpieza en fuentes y módulos restantes.

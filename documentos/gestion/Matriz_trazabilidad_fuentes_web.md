@@ -848,3 +848,19 @@ Commit `59db77d1f9e60e8d6768157307fee393c14c3b6c`: estado combinado sin checks y
 | `Modulo 1.pdf` | 6,494,549 B | Fuente PDF parcial revisada anteriormente | Módulo 1 |
 
 Búsquedas dirigidas a partes II–VII no localizaron presentaciones/documentos adicionales; el alcance de Library no prueba que no existan en otra ubicación. PPTX consultados por fragmentos de texto indexados, no todas las diapositivas visualmente.
+
+
+## MAN-CP-UX-AUD-066 — rectificación de cobertura de M3
+| Contenido | Ubicación real en M3 | Resultado corregido |
+|---|---|---|
+| Identificación de voltaje 12/24 V | Líneas 184–185 | Presente |
+| Baterías serie/paralelo | Líneas 186–197 | Presente |
+| Verificación de voltaje en cabina | Líneas 198–201 | Presente; indicación de probador requiere revisión técnica |
+| Selección de relé | Líneas 202–207 | Presente |
+| Testigos y funciones | Líneas 211–234 | Presente, parcialmente mediante imágenes |
+| Inspección y comunicación | Líneas 238–306 | Presente |
+| Nota de desconexión de batería | M5 línea 159–160 | Reubicada, requiere armonización con fuente |
+| Coaxial/fibra/SRS | M5 líneas 214–237; M7 líneas 240–253 | Reubicado y parcialmente repetido |
+| Higiene/limpieza | No localizada en módulos revisados | Posible omisión, no confirmada |
+
+Se corrige la conclusión de CP-053: no afirmar que M3 carece del bloque de preinstalación; la versión web sí lo contiene.

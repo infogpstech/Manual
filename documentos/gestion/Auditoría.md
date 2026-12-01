@@ -1448,3 +1448,15 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 **Límite:** las búsquedas de Library dirigidas a módulos/partes II–VII devolvieron únicamente estos tres PPTX del Módulo 1 y el PDF del Módulo 1; no se localizaron fuentes equivalentes de los módulos restantes. La lectura PPTX disponible fue por fragmentos indexados, no inspección visual completa de todas las diapositivas.
 
 **Estado:** recuperación parcial mejorada para Módulo 1; bloqueo de fuentes II–VII continúa. No se modificó contenido del manual.
+
+
+### MAN-SRC-066 — corrección del cotejo de preinstalación y recepción en M3
+**Revisión directa ampliada:** `modulos/modulo3.html` líneas 175–207 y 211–234, 238–306; fuentes `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx`, `Modulo1_Presentacion_3_Pre_Instalacion.pptx` y `Modulo 1.pdf`.
+
+- **Corrección de MAN-SRC-M1-003 / MAN-CP-UX-AUD-053:** el módulo web 3 SÍ contiene el bloque de preinstalación en líneas 184–207: identificación de 12/24 V, inspección de baterías en serie/paralelo, verificación de voltaje en cabina y selección del relé. La conclusión previa de que ese bloque no estaba en M3 fue incorrecta y queda sustituida por este registro.
+- M3 también incluye verificación de testigos y funciones eléctricas (líneas 211–234), inspección interior/exterior y comunicación al cliente (238–306). La presentación 2 contiene una secuencia de 11 pasos y detalla funciones que en M3 se representan en parte mediante imágenes; verificar si la explicación textual cubre el nivel de detalle requerido, no asumir ausencia total.
+- La advertencia de batería y la identificación de coaxial/fibra/cables sensibles se localizan en M5; M7 contiene además advertencias de cables de comunicación. Debe evaluarse consistencia y duplicación, no trasladar contenido automáticamente.
+- No se encontró aún una sección explícita de higiene/limpieza en M3 ni en M2/M4–M10 revisados; se mantiene como posible omisión global, pendiente búsqueda integral.
+- **Riesgos técnicos no resueltos:** la fuente y M3 presentan el brillo del probador de línea como indicio de voltaje (M3 línea 201); requiere revisión técnica antes de mantenerlo como método de selección. La discrepancia Smart Key de la fuente sigue pendiente de resolver.
+
+**Estado:** rectificación documental; no se modificó HTML. La trazabilidad de la corrección se conserva sin borrar hallazgos previos.

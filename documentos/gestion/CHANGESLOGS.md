@@ -382,3 +382,6 @@
 
 
 | 2026-12-01 | Library: tres PPTX de Módulo 1 y `Modulo 1.pdf`; matriz | MAN-CP-UX-AUD-065 / MAN-SRC-065 | Recuperadas fuentes complementarias de Módulo 1: protocolo/orden, recepción/inspección y preinstalación. No se localizaron fuentes II–VII en búsquedas dirigidas. Sin cambios en HTML. |
+
+
+| 2026-12-01 | `modulos/modulo3.html` líneas 175–306; M5/M7; fuentes PPTX/PDF Módulo 1 | MAN-CP-UX-AUD-066 / MAN-SRC-066 | Rectificación de cotejo: M3 sí contiene voltaje 12/24 V, baterías, verificación en cabina, relé, testigos, funciones, inspección y comunicación. Se sustituye conclusión incorrecta de CP-053; sin cambios HTML. |

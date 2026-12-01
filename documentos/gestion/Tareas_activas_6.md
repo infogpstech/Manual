@@ -111,3 +111,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Localizados 3 PPTX: protocolo/orden, recepción/inspección y preinstalación; más `Modulo 1.pdf`. Extractos corroboran temas y secuencia; lectura visual completa pendiente.
 - Fuentes II–VII no localizadas en búsquedas dirigidas de Library.
 - **Siguiente:** cotejar presentaciones 2/3 con M3/M5/M7 y continuar búsqueda de fuentes restantes. Sin cambios HTML.
+
+
+## MAN-CP-UX-AUD-066 — rectificación de cobertura M3
+- M3 sí contiene voltaje 12/24 V, baterías serie/paralelo, verificación de cabina y selección de relé (184–207), además de testigos, funciones, inspección y comunicación (211–306). Rectifica CP-053.
+- Batería/cables sensibles reubicados también en M5/M7; armonizar sin duplicar. Higiene/limpieza posible omisión pendiente. Probador de línea y Smart Key requieren validación técnica.
+- **Siguiente:** cotejar presentación 2 con detalle M3 y continuar revisión de contenido técnico sin modificarlo.
