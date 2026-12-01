@@ -40,7 +40,7 @@
 
 ## MAN-UX-EDT-145 — normalizar afirmaciones de fabricantes sin respaldo OEM
 - **Fase:** UX040 — validación documental de particularidades por fabricante.
-- **Estado:** corrección editorial implementada y revisión estática PASS; GitHub Pages en ejecución; navegador real pendiente.
+- **Estado:** corrección editorial implementada y revisión estática PASS; GitHub Pages SUCCESS (run 46743132684); navegador real pendiente.
 - **Alcance:** revisar M10 secciones VAG, Toyota/Lexus y BMW/Mini; retirar afirmaciones específicas no respaldadas por las fuentes del proyecto y sustituirlas por criterios generales de consulta OEM por modelo/año/versión.
 - **Hallazgos:** VAG: no se localizó fuente OEM para gestión de energía/sensor de corriente/sleep; Parte V solo menciona bomba temporizada en algunos vehículos europeos, no esa afirmación. Toyota/Lexus: no se localizó fuente para DC/DC ni instrucción de arranque auxiliar. BMW/Mini: no se localizó fuente para el intervalo 15–20 minutos de accesorios. Parte VI §6.5.6 solo respalda que ciertos vehículos de alta gama requieren método de bloqueo comprobado, no esos detalles.
 - **Restricciones:** no añadir valores, tiempos, procedimientos de batería, arranque auxiliar ni comportamientos eléctricos específicos sin manual/boletín OEM por modelo/año/versión/mercado.
@@ -59,3 +59,5 @@
 - **Se retiraron:** afirmación de sensor de corriente/sleep VAG, DC/DC y arranque auxiliar Toyota/Lexus, y tiempo fijo 15–20 minutos BMW/Mini.
 - **Comparación inversa:** al restaurar los tres párrafos anteriores, M10 coincide exactamente con el respaldo blob 1b85816a3525fa4df7f8284d0270ea34745cf688.
 - **Revisión estática:** 7 IDs, 0 duplicados, 0 desbalances de etiquetas. GitHub Pages y navegador real pendientes.
+
+- **GitHub Pages:** build/deploy SUCCESS, run 46743132684 para el commit 5828ffa0c760f8d182377117331f84cae02bf0d3. La prueba real responsive/teclado en navegador sigue pendiente.

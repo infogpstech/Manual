@@ -2396,3 +2396,7 @@ M9 incorpora evaluación de factibilidad antes de intervenir, criterios de suspe
 **Fecha:** 2026-12-01. **Commit de código:** 5828ffa0c760f8d182377117331f84cae02bf0d3.
 
 Se reemplazan las afirmaciones no respaldadas de VAG (gestión de energía/sensor de corriente/sleep), Toyota/Lexus (DC/DC y arranque auxiliar) y BMW/Mini (15–20 minutos de accesorios) por cautelas generales de consulta OEM por modelo/año/versión y no generalización. Comparación inversa contra blob 1b85816a3525fa4df7f8284d0270ea34745cf688 PASS; 7 IDs, 0 duplicados y 0 desbalances de etiquetas. No se añaden procedimientos técnicos. Pages y navegador real pendientes.
+
+
+### MAN-CP-UX-AUD-159 — GitHub Pages M10
+GitHub Actions run 46743132684 «pages build and deployment» concluyó `success` para el commit 5828ffa0c760f8d182377117331f84cae02bf0d3, que contiene la normalización editorial de M10. El commit documental c49b22611859968e0fa8198374ae6b0f7390dea7 no altera HTML. La prueba real de navegador responsive/teclado sigue pendiente.

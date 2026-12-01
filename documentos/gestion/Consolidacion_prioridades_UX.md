@@ -189,3 +189,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-157/158 — M9 y M10
 - M9: factibilidad general implementada; Pages SUCCESS (run 46742798746); navegador real pendiente.
 - M10: afirmaciones sin respaldo OEM sustituidas por cautelas de consulta específica; comparación inversa y revisión estática PASS; Pages pendiente.
+
+
+### MAN-CP-UX-AUD-159 — M10 Pages
+- GitHub Pages run 46743132684: build/deploy SUCCESS para el commit de M10.
+- Prueba real de navegador responsive/teclado pendiente.

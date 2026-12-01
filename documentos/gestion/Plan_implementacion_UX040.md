@@ -25,3 +25,7 @@ Comparación inversa, 0 IDs duplicados, balance de etiquetas, headings y conteni
 
 ## Resultado de implementación — MAN-CP-UX-AUD-158
 M10 reemplaza las afirmaciones de gestión de energía/sleep VAG, DC/DC y arranque auxiliar Toyota/Lexus y tiempo de 15–20 minutos BMW/Mini por advertencias generales de consulta OEM por modelo/año/versión, sin generalizar comportamientos ni introducir procedimientos. Comparación inversa contra el respaldo: PASS; 7 IDs, 0 duplicados, 0 desbalances de etiquetas. GitHub Pages y navegador real pendientes.
+
+
+## Verificación GitHub Pages — MAN-CP-UX-AUD-159
+GitHub Actions run 46743132684 concluyó `success` para el commit 5828ffa0c760f8d182377117331f84cae02bf0d3. La prueba real responsive/teclado en navegador sigue pendiente.

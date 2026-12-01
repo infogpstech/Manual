@@ -655,3 +655,6 @@
 
 | 2026-12-01 | modulos/modulo9.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX039.md, checkpoint.md | MAN-CP-UX-AUD-157 / MAN-UX-EDT-144 | Se implementa evaluación de factibilidad M9 sin procedimientos de bloqueo/HV; comparación y revisión estática PASS; Pages SUCCESS. |
 | 2026-12-01 | modulos/modulo10.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX040.md, checkpoint.md | MAN-CP-UX-AUD-158 / MAN-UX-EDT-145 | Se retiran afirmaciones de fabricante sin respaldo OEM y se sustituyen por cautelas generales; comparación y revisión estática PASS; Pages pendiente. |
+
+
+| 2026-12-01 | GitHub Pages run 46743132684; modulos/modulo10.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX040.md, checkpoint.md | MAN-CP-UX-AUD-159 / MAN-UX-EDT-145 | Build/deploy Pages SUCCESS para la normalización de M10; prueba real responsive/teclado pendiente. |
