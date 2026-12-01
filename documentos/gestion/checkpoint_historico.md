@@ -1667,3 +1667,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Sin cambios de contenido técnico ni de navegación lateral.
 - Browser test real pendiente para scroll y restauración de posición.
 - Siguiente: continuar con el siguiente hallazgo P1 del backlog UX.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-106 — inicio de corrección de foco TOC
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: cd04ce15d613689ec6751b1ace638526cdd39e67.
+- Auditoría navigation.js: abrir menú enfoca primer enlace; Escape/toggle restaura foco al toggle; clic exterior no restaura; navegación TOC cierra sidebar pero deja foco en enlace oculto; hash inicial/popstate tampoco enfocan destino.
+- Decisión: enfocar botón accordion cuando el hash apunta al panel; enfocar heading/destino en otros casos, añadiendo tabindex=-1 solo si hace falta.
+- Mantener clic exterior sin restauración, Escape/toggle con restauración y aviso role=status.
+- Respaldo: navigation.js c4c2c163b1f7ee7c815a0ca1c50a5dff0385e79f.
+- Plan: Plan_implementacion_UX018.md.
+- Estado: checkpoint de inicio; sin cambios JS.
+- Siguiente: implementar el foco tras cierre del sidebar y verificar rutas de hash, recarga, historial y error de fetch mediante pruebas estáticas/simuladas.

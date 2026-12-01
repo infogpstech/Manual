@@ -2166,3 +2166,12 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - GitHub Pages run 46728537038: build/deploy success.
 - **Resultado:** Code Review favorable; no requiere cambios adicionales.
 - Visualización real en navegador de las presentaciones sigue pendiente de entorno autorizado.
+
+
+### MAN-UX-EDT-137 — corrección acotada del glosario M1
+- Respaldo: `modulos/modulo1.html`, blob `4fa1344f4ef3ff9a2d82d9f6158cea9616b3bdfe`.
+- El glosario HTML contiene 18 entradas; la secuencia omitía 15 y repetía 17. Se corrige a 1–18: «Pruebas manuales» pasa a 15 y «Pruebas» a 16; «Orden de Trabajo» conserva 17 y «Datos de Orden de Trabajo» conserva 18.
+- Errata `aLTErnativo` corregida a `alternativo`.
+- Cotejo de fuente: el PDF fuente disponible (Parte I, p. 8) contiene 14 términos con redacción/orden distintos. No es una equivalencia completa del glosario web de 18 entradas; por eso no se reescriben ni eliminan definiciones. Los términos añadidos y diferencias terminológicas permanecen pendientes de validación editorial.
+- Pruebas estáticas: secuencia 1–18 continua; errata anterior 0; nueva forma 1; texto restante, IDs, hrefs, src y estructura preservados.
+- Alcance exclusivamente editorial/ordinal; sin cambios técnicos.

@@ -589,3 +589,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Plan_implementacion_UX029.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-136 / MAN-UX-IMG-136 | Code Review favorable de 13 rutas de imágenes en presentaciones; GitHub Pages build/deploy success. |
+
+
+| 2026-12-01 | modulo1.html, Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-137 / MAN-UX-EDT-137 | Se corrige secuencia 1–18 y errata en glosario M1; definiciones se mantienen por diferencias con fuente PDF p. 8. |

@@ -131,3 +131,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-AUD-039: completada estáticamente y Code Review favorable (MAN-135/136); 13/13 destinos existen y Pages build/deploy success. Visualización real pendiente.
 - No se modifican recursos originales ni contenido didáctico.
 - Validación visual de navegador pendiente.
+
+
+### MAN-CP-UX-AUD-137 — glosario M1
+- Numeración del glosario corregida a 1–18 y errata evidente corregida.
+- El PDF fuente p. 8 solo contiene 14 términos y difiere del HTML; no se reescriben definiciones ni se eliminan términos añadidos sin aprobación editorial.
