@@ -2491,3 +2491,19 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 - Verificación estática: heading/ID único; 0 IDs duplicados; etiquetas HTML balanceadas; recurso de probador existente preservado; no se creó una referencia a la figura ausente.
 - Code Review estático favorable: 0 blocking issues, 0 non-blocking issues, 0 nitpicks dentro del alcance.
 - La subfase visual MAN-UX-TOOLS-003B sigue abierta por incorporación de image13.png y verificación de derechos. No se afirma QA de navegador ni build Pages.
+
+
+## MAN-UX-IMG-MATRIX-004 — matriz de correspondencia de figuras DOCX Parte I — 2026-12-01
+| Fuente | Destino observado | Estado / hallazgo | Dependencias / riesgo |
+|---|---|---|---|
+| Parte I image1.jpeg (vehículos) | No se localiza referencia inequívoca en M1–M5 | Pendiente de verificar si corresponde a portada/imagen de contexto o si debe excluirse. | No insertar sin propósito editorial y autorización de uso. |
+| Parte I image2.jpeg (logotipo Tracklink) | Existen logo_tracklink.png y tracklink_logo.png en assets | Duplicidad de variantes/nombres; falta determinar cuál corresponde a la fuente y dónde se usa. | Riesgo de duplicar marcas y archivos. |
+| Parte I image3.png/image5.png (familia y modelos GPS) | M2 usa imágenes m1_modelos_de_gps_y_sus_funciones_1–_8 y _11 | Correspondencia general aparente; requiere cotejo individual por sección y figura, no por nombre. | No reordenar hasta validar visualmente cada figura. |
+| Parte I image6.png/image7.png (etiquetas y pinout GV300) | M2 usa figuras _6 y _5 en secciones de pines/conector | Correspondencia parcial; debe verificarse cuál es la etiqueta lateral y cuál es el diagrama del conector. | Riesgo de asignar pinout a modelo equivocado. |
+| Parte I image8.png/image9.png (vistas de conector 16 pines) | M2 solo contiene una figura con alt de conector 16 pines (asset _5) | Pendiente confirmar si la figura publicada es una composición que ya representa ambas vistas o si falta una vista fuente. No se concluye omisión sin inspección comparativa. | El pinout no puede alterarse ni reconstruirse. |
+| Parte I image10.png (advertencia) | warning_icon.png aparece en módulos | Equivalencia temática probable; falta verificar si es la misma figura y si su uso corresponde a la fuente. | No duplicar sin necesidad. |
+| Parte I image11.png/image12.png (GV58LAU/leyenda de cableado) | M2 asset _8 y contenido de GV58LAU | Correspondencia aparente; verificar figura y ubicación exacta. | Evitar mezclar diagramas de modelos. |
+| Parte I image13.png (multímetro) | No existe asset ni referencia en M1–M10; MAN-UX-TOOLS-003B | Pendiente por derechos y transferencia binaria. | No enlazar archivo inexistente. |
+| Parte I image14.jpeg (probador de línea) | M5 usa m1_herramientas_necesarias_1.png | Cobertura temática existente; no duplicar hasta comprobar si la imagen es la misma o una alternativa autorizada. | Evitar duplicación visual. |
+
+**Criterio de cierre:** matriz completa con revisión visual individual de cada figura, sección destino, correspondencia de modelo y derechos/autoría. Los casos ambiguos quedan como pendientes y no se resuelven por similitud de nombre.
