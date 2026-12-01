@@ -282,3 +282,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-025 | Se documentó limitación de acceso a DOCX originales II–VI y bloqueo para cierre exhaustivo de cotejo. Sin cambios de contenido. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-026/027 | Revisión directa de semántica/foco del panel móvil y confirmación de scroll JS sin reduced-motion. Sin cambios de código. |
