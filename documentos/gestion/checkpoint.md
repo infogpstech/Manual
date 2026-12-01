@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-091 — inventario real de fuentes del repositorio
-- Fecha: 2026-12-01. Se consultó el árbol Git completo de la rama de trabajo.
-- Se confirma que los originales II–VII existen en `documentos/fuentes/`: DOCX II (23,084,740 B), III (19,950,742 B), IV (22,324,821 B), V (23,977,682 B), VI (22,243,863 B), VII (12,177,399 B), además de `Manual Borrador.pdf` (13,957,866 B).
-- **Corrección de estado:** las fuentes II–VII no están ausentes; el problema es que el conector no permite extraer/leer estos binarios de forma útil. La vía definida es `extraccion-fuentes.yml`, pero falta ejecutar el dispatch.
-- Se añadió el inventario y la aclaración a `Consolidacion_prioridades_UX.md`.
-- **Siguiente:** ejecutar workflow de extracción por UI/API autorizada, descargar artifact y comparar texto/medios con M2–M10.
-
-
 ### MAN-CP-UX-AUD-092 — profundidad del índice lateral en M3
 - Fecha: 2026-12-01. Se cotejó la lógica de TOC (`navigation.js` consulta solo `.accordion`) con la estructura de M1–M10.
 - M3 contiene un único acordeón para todo el bloque «7. Protocolo de Inspección y Recepción del Vehículo», con subsecciones internas, 11 bloques de texto y 22 imágenes. El TOC lateral solo ofrece ese único enlace y no permite saltar a los subtemas internos.
@@ -284,3 +276,14 @@
 - Pruebas PASS: texto visible normalizado idéntico en los seis HTML; IDs/data-toc-label preservados; tags heading balanceados; 10/10 headings M3 siguen detectables; CSS sin cambios.
 - Code Review y prueba runtime de navegador/lector de pantalla pendientes.
 - Siguiente: Code Review del diff y ejecutar validaciones automáticas disponibles.
+
+
+### MAN-CP-UX-AUD-121 — Code Review de headings
+- Fecha: 2026-12-01. Commit revisado: 7103856e7747aa32ab7a9daf241ef865aab0ae2c. Rama: redesign/manual-ux-2026-11-30.
+- Code Review favorable: cero blocking issues, cero nitpicks que requieran cambios.
+- M2/M3/M4/M5/M7/M8 con jerarquía normalizada; texto visible, IDs y data-toc-label preservados.
+- Cero saltos de nivel en secuencia de headings de main; cero IDs duplicados; 10/10 headings de M3 siguen en sub-TOC.
+- GitHub Pages build/deploy run 46722001446 terminó success.
+- Navegador real y lector de pantalla pendientes como validación transversal UX013; no se declara prueba runtime.
+- MAN-UX-SEM-077 queda completada en implementación y Code Review; queda la validación transversal pendiente.
+- Siguiente: continuar con siguiente tarea P2 verificable, MAN-UX-SEM-080 (bloques vacíos) y activos sin referencia.

@@ -542,3 +542,6 @@
 
 
 | 2026-12-01 | modulos/modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html, modulo8.html, assets/js/navigation.js, Auditoría.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX023.md, checkpoint.md | MAN-CP-UX-AUD-120 / MAN-UX-SEM-120 | Se normaliza jerarquía h1–h4 en seis módulos, se separan descripciones/subtítulos de headings en M3 y se conserva su sub-TOC. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX023.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-121 / MAN-UX-SEM-121 | Code Review favorable de normalización semántica; GitHub Pages build/deploy success; navegador/lector de pantalla queda pendiente. |

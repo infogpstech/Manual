@@ -1945,3 +1945,18 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Pruebas estáticas PASS: texto visible idéntico en los seis HTML; IDs y data-toc-label preservados; tags heading balanceados; 10/10 headings M3 siguen identificables para el sub-TOC; no se modificó CSS.
 - M3 mantiene el orden original de lectura; las descripciones se trasladaron fuera del elemento heading sin reescritura.
 - Code Review y validación de navegador/lector de pantalla pendientes.
+
+
+### MAN-UX-SEM-121 — Code Review de normalización semántica
+- Revisión del commit: 7103856e7747aa32ab7a9daf241ef865aab0ae2c.
+- **Blocking issues:** ninguno detectado en diff.
+- **Non-blocking:** prueba real de navegación por headings y lector de pantalla pendiente por falta de navegador/lector autorizado.
+- **Nitpicks:** ninguno que requiera cambio; el CSS global ya distingue h1–h4 y no contiene reglas de nivel específicas de módulo.
+- M2/M4/M5/M8: los encabezados principales quedan h2 debajo del h1 del módulo.
+- M3: las secciones principales quedan h2 y los subtítulos h3; las dos descripciones introductorias pasan a párrafos; el texto visible no se reescribe. Los diez IDs/data-toc-label se conservan.
+- M7: niveles h2/h3/h4 respetan la relación de sección, subsección y procedimiento subordinado.
+- navigation.js ahora consulta h2/h3/h4 en el sub-TOC M3; no se cambia la lógica de creación ni navegación de enlaces.
+- Comparación contra blobs de respaldo: solo tags heading, separación de nodos de texto en M3 y selector TOC. No hay cambios de CSS ni contenido técnico.
+- Pruebas: texto visible normalizado idéntico; IDs/data-toc-label idénticos; tags balanceados; cero saltos de nivel en secuencia de headings de main; cero IDs duplicados; diez headings M3 detectables.
+- GitHub Pages build/deploy run 46722001446: success.
+- **Resultado:** Code Review favorable. La tarea puede avanzar; la validación runtime queda registrada como pendiente transversal UX013.

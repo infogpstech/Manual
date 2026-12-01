@@ -61,3 +61,14 @@ La jerarquía semántica no presenta saltos en los seis módulos; los textos té
 - Los diez headings con data-toc-label de M3 continúan detectables; selector ahora incluye h2/h3/h4.
 - No se modificó CSS ni el contenido técnico.
 - Pruebas estáticas PASS. Code Review y runtime/browser pendientes.
+
+
+## Code Review — MAN-121
+- Commit revisado: 7103856e7747aa32ab7a9daf241ef865aab0ae2c.
+- Blocking issues: 0. Non-blocking: browser/lector de pantalla pendiente. Nitpicks que requieran cambio: 0.
+- Secuencia de headings revisada en los seis módulos: sin saltos de nivel en main.
+- IDs duplicados: 0. IDs y data-toc-label preservados.
+- Sub-TOC M3: diez headings detectables por selector h2/h3/h4.
+- Texto visible: comparación normalizada idéntica contra respaldos.
+- GitHub Pages build/deploy run 46722001446: success.
+- Resultado: favorable; no requiere cambios adicionales de código.
