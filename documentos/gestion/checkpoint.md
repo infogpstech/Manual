@@ -1,18 +1,3 @@
-### MAN-CP-SRC11-004 — periféricos y normas generales de Parte VII
-- **Fecha:** 2026-11-30. **Rama:** `redesign/manual-ux-2026-11-30`.
-- **Avance:** cotejadas líneas 1–141 de Parte VII contra módulos 2, 4, 5, 7, 9 y 10.
-- **Hallazgos:** falta procedimiento completo para parlante, buzzer y sensores; texto de sensor de temperatura incompleto; privacidad/consentimiento de micrófono no resuelta; posibles ubicaciones en zona de airbags; checklist final web incompleto; relés/bloqueo con validación crítica pendiente.
-- **Archivos:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
-- **Sin cambios de código:** no se modificaron módulos, estilos, scripts ni fuentes.
-- **Siguiente:** iniciar cotejo exhaustivo de Partes I–VI y continuar la matriz con párrafos, figuras, tablas y formularios, sin omisiones.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-005 — inicio de auditoría de Parte I
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejo inicial de Parte I líneas 87–138 contra M1; no se modificó contenido.
@@ -332,3 +317,15 @@
 - **Pruebas:** cotejo de texto e imagen de página PDF; revisión estática de M3. Sin navegador real.
 - **Limitación:** el DOCX Parte III sigue devolviendo contenido vacío desde GitHub; el hallazgo se basa en el PDF auxiliar y no cierra el cotejo integral.
 - **Siguiente:** revisar las figuras y controles de funciones del vehículo en las páginas 26–31; continuar con herramientas y fuentes de Partes II–III, registrando omisiones individualmente.
+
+
+### MAN-CP-UX-AUD-032 — cotejo de inspección visual interior en M3
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-UX-AUD-032.
+- **Fuente:** `Modulo 1.pdf`, página impresa 26 (página 6 del archivo), apartado 4 e infografía.
+- **Hallazgo:** M3 contiene una inspección física parcial posterior, pero omite el alcance de inspección visual inicial de ocho componentes interiores, la revisión de pertenencias visibles del cliente y el registro fotográfico explícito de anomalías/daños/faltantes en la orden.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificaron HTML/CSS/JS ni fuentes.
+- **Pruebas:** lectura de texto e inspección visual de página PDF; contraste estático con M3. Sin navegador real.
+- **Limitación:** el DOCX Parte III sigue devolviendo contenido vacío desde GitHub; el hallazgo se apoya en PDF auxiliar.
+- **Siguiente:** cotejar las funciones del vehículo y los testigos de las páginas 28–29, y después la inspección física exterior de páginas 30–31.
