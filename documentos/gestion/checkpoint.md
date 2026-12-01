@@ -268,3 +268,10 @@
 - **Resultados:** M3 22 imágenes/2 sin alt; M4 16/5 sin alt; M7 7/1 sin alt. M6, M8, M9 y M10 tienen estructura relativamente escasa (M6 3 acordeones/2 headings; M8 1 acordeón; M9 2 acordeones; M10 3 acordeones), requiriendo cotejo de cobertura, no necesariamente expansión por conteo.
 - **Nota de método:** el conteo de imágenes en M1 es incompleto o no corresponde al patrón de extracción; verificar antes de usar como resultado definitivo. Conteos no equivalen a prueba visual.
 - **Sin cambios de código/contenido.** Continúa auditoría de fuente y consistencia global; browser/mobile real y verificación de enlaces siguen pendientes.
+
+
+### MAN-CP-UX-AUD-015 — revisión estática de enlaces
+- **Fecha:** 2026-11-30. Se contrastaron rutas href/src y anchors en los diez módulos contra árbol de rama y `index.html`.
+- **Hallazgo:** 16 enlaces `#intro_manual_borrador_i` sin destino en M2–M9 (M2:3, M3:1, M4:4, M5:4, M7:1, M8:1, M9:2). `navigation.js` no intercepta estos enlaces de retorno de contenido, solo links del TOC.
+- **Resultado:** no se detectaron recursos relativos de archivo inexistentes en el tree. No equivale a verificación de navegador/network.
+- **Sin cambios a HTML.** Siguiente: revisar destinos de retorno, links, hash y navegación dinámica en entorno de prueba, además de cobertura de contenido.
