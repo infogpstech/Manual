@@ -1099,3 +1099,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - El JS solicita desplazamiento suave explícitamente sin consultar `prefers-reduced-motion`; el CSS desactiva `html` smooth scroll y transiciones, pero no controla explícitamente el parámetro de comportamiento de estas llamadas.
 - **Riesgo de accesibilidad:** usuarios que solicitan movimiento reducido podrían recibir scroll animado al abrir temas o navegar por hash. Resolver con helper que consulta media preference o behavior auto y probar en modo normal/reducido.
 - No se modificó JS. Revisión estática únicamente.
+
+
+### MAN-UX-AUD-019 — asociación estática de acordeones y paneles
+- Se comprobó por inspección estática la asociación inmediata accordion→panel esperada por `main.js` en M1–M10.
+- Resultado: 29 acordeones totales; el extractor no detectó pares cuestionables (cada control parece seguido por un panel en estructura textual). Conteos: M1 3, M2 4, M3 1, M4 4, M5 4, M6 3, M7 5, M8 1, M9 2, M10 3.
+- Este resultado no valida comportamiento de apertura, cierre, focus, altura, contenido dinámico ni compatibilidad DOM real; parser/regex aproximado y browser tests pendientes.
+- Sin cambios de código.
