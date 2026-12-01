@@ -236,3 +236,7 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-K | Añadida trazabilidad de Partes IV–VI y estado bloqueado para procedimientos de corte/inmovilización. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-K | Registrados riesgos críticos y validaciones OEM pendientes para relés, corte, motocicletas y periféricos. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-010 | Guardado cotejo de Partes IV–VI; no se modificó contenido técnico del manual.
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-L | Cotejadas páginas 21–37 de Parte III contra M3; documentadas omisiones de VIN, batería serie/paralelo e higiene, conflicto Smart Key y flujo mezclado. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-L | Añadida matriz detallada de recepción, formularios, inspección, preinstalación y limpieza. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-L | Registradas omisiones y validaciones pendientes de Parte III; no se modificó M3. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-011 | Guardado cotejo de Parte III páginas 21–37 y hallazgos contra M3.
