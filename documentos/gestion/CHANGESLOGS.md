@@ -226,3 +226,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-I | Añadidas filas de trazabilidad de recepción, inspección y preinstalación; documentadas brechas de M3. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-I | Registrado avance de Parte II–III y tareas para formularios, medios y validación de mediciones. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-008 | Guardado cotejo de recepción, inspección y preinstalación; M3 sin cambios.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-J | Añadido cotejo de desmontaje, arnés, tendido, calibres y relé de Parte III; registrados conflictos 85/86 y L200 2025. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-J | Añadidas filas de trazabilidad para desmontaje, arnés, calibre y configuración de relé. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-J | Registradas brechas de M4/M6/M7 y validaciones técnicas obligatorias. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-009 | Guardado cotejo de desmontaje, arnés y relé; sin cambios de HTML.
