@@ -801,3 +801,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Restricciones:** no modificar M3; no añadir medición de corriente en serie, instrucciones de puntas/terminales ni pruebas sobre circuitos energizados; no reconstruir ni sustituir la figura original.
 - **Aceptación 003A:** descripción cotejada, sin procedimiento peligroso, respaldo, comparación inversa y revisión estática. **Aceptación 003B:** recurso original íntegro, derechos verificados, referencia válida y alt descriptivo.
 - **Auditoría:** MAN-UX-TOOLS-003 en Auditoría.md. Respaldo exacto de M5: documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-003/modulos__modulo5.html (blob e09da122aa34692ce3a8252077be9fc3196543c6).
+
+
+## MAN-UX-IMG-MATRIX-004 — completar matriz visual de figuras de Parte I
+- **Fase:** auditoría editorial de recursos visuales.
+- **Estado:** abierta; matriz preliminar registrada.
+- **Objetivo:** cotejar individualmente las 14 imágenes raster y el recurso WDP de Parte I contra las imágenes publicadas, su texto circundante y el destino correcto en los módulos.
+- **Alcance:** determinar fuente→asset→módulo/sección, duplicados, recursos sin referencia, equivalencias y derechos/autoría. Verificar especialmente image8/image9 (conector GV300), logotipos duplicados y figuras de modelos GPS.
+- **Restricciones:** no asignar figuras por nombre; no reconstruir pinouts; no duplicar imágenes existentes; no publicar recursos con marcas de agua o derechos inciertos; no crear enlaces a assets inexistentes.
+- **Aceptación:** matriz completa, inspección visual individual, destino respaldado por texto fuente, recursos existentes y alt text coherentes, registro de exclusiones y revisión estática después de cada cambio.
+- **Dependencias:** artifact fuentes-extraidas ID 15430556642; inventario assets/images; módulos M1–M5 y sus continuaciones.
+- **Auditoría:** MAN-UX-IMG-MATRIX-004 en Auditoría.md. Respaldo de documentación creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/.
