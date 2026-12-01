@@ -566,3 +566,39 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-SRC11-002 — inspección visual inicial de los 23 medios de Parte VII
+- **Fecha:** 2026-11-30.
+- **Estado:** hoja de contacto completa y revisión visual individual de los 23 medios; mapeo exacto a párrafos y validación técnica pendientes.
+- **Hallazgos:** micrófono en zonas de techo/visera con riesgo de interferencia con airbags; requisito de consentimiento y aviso de audio no explicitado. Puntas metálicas en conectores con riesgo de deformación/corto. Secuencia de prueba de fusibles incompleta en condiciones. Tabla de amperajes y elementos protegidos demasiado general. Algunos medios (15, 17, 19) carecen de contexto suficiente para ser ejemplo normativo.
+- **Documentación:** Auditoría.md y Matriz_trazabilidad_fuentes_web.md actualizados; Tareas_activas_2.md ampliado; changelog actualizado.
+- **Sin cambios de producto:** no se modificó HTML, CSS, JS ni fuente original; no se añadieron alt ni se sustituyeron imágenes.
+- **Siguiente:** mapear orden de inserción y relación imagen-párrafo; continuar cotejo exhaustivo de los párrafos 1–141 de Parte VII y después el resto del documento.
+
+
+
+
+
+
+
+
+
+### MAN-CP-SRC11-003 — cotejo de procedimientos Parte VII (8.1–X)
+- **Fecha:** 2026-11-30. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Avance:** leídas y cotejadas las líneas 142–901 del DOCX Parte VII y las páginas PDF 104–115 para desinstalación, reactivación y diagnóstico.
+- **Hallazgos:** probador incandescente sin límites de aplicación suficientes; estados LED no ligados a modelo/firmware; privacidad de IMEI/SIM/fotos y canales de monitoreo; desinstalación VIII y reactivación IX ausentes en web; M8 insuficiente frente a X.1–X.3.4b; numeración duplicada 2.4 y punto de lista vacío en fuente; referencia al pin 85 requiere cotejo con M7.
+- **Archivos actualizados:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
+- **Sin cambios:** ningún HTML/CSS/JS ni fuente original modificado.
+- **Siguiente:** auditar líneas 1–141 de Parte VII y seguir con Partes I–VI; no omitir imágenes ni tablas.
+
+
+
+
+
+
+
+
+
