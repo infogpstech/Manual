@@ -349,3 +349,6 @@
 
 
 | 2026-12-01 | `modulos/modulo2.html`, `modulos/modulo4.html`, `modulos/modulo5.html`; matriz | MAN-CP-UX-AUD-054 / MAN-SRC-M1-004 | Búsqueda cruzada de contenido reubicado: batería y tipos de cable/SRS se localizaron en M5; M4 trata arnés/relés; higiene y bloque explícito 12/24 V no localizados en los módulos revisados. Se documentó diferencia de criterio sobre desconexión de batería. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo6.html`–`modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-055 / MAN-SRC-M1-005 | Rastreo de higiene/limpieza y contenido preinstalación: M7 contiene +12 V, relés y referencias coaxial/fibra; M10 referencias 12 V por fabricante; higiene/limpieza no localizada en búsqueda M6–M10. Sin cambios funcionales. |

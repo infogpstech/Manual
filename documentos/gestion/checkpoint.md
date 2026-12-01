@@ -305,3 +305,10 @@
 - Se detectó diferencia entre el criterio de batería del PDF y el texto web M5; requiere armonización autorizada. Higiene/limpieza y bloque completo de voltaje/baterías/relé no localizados en los módulos revisados.
 - Hallazgo anterior se precisa: contenido de cables y batería está reubicado en M5, no ausente en todo el manual web. No se modificó código.
 - Siguiente: revisar la correspondencia de las imágenes/rutas de M5 y la estructura de M4; ampliar búsqueda de higiene y voltaje en M6–M10.
+
+
+### MAN-CP-UX-AUD-055 — rastreo de módulos 6–10
+- Fecha: 2026-12-01. Se revisaron encabezados y términos relevantes en M6–M10.
+- M7 contiene +12 V, relés y referencias coaxial/fibra (posible duplicación con M5); M10 contiene referencias 12 V por fabricante/modelo, no un procedimiento completo de voltaje. M6/M8/M9 sin coincidencias relevantes en esta búsqueda.
+- Higiene/limpieza no localizada en M2 ni M4–M10 durante el rastreo actual; se mantiene como posible omisión, no como conclusión definitiva.
+- No se modificó código. Siguiente: revisar duplicación de cable coaxial/fibra M5/M7 y auditar visualmente estructura/alt de recursos M3/M5.

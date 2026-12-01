@@ -1331,3 +1331,16 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Contenido aún sin ubicación confirmada:** no se encontró una sección equivalente de higiene/limpieza en los módulos 2, 4 o 5; tampoco un bloque explícito y completo de verificación de sistema 12/24 V y selección de relé que reproduzca el bloque PDF. El módulo 4 sí trata relés, pero no se encontró la explicación de voltaje operativo en esa pasada.
 
 **Conclusión de auditoría:** la brecha del módulo 3 es en parte una diferencia de distribución modular, no necesariamente una omisión global. Debe resolverse el mapa de contenidos antes de mover o duplicar texto. No se modificaron archivos funcionales.
+
+
+### MAN-SRC-M1-005 — búsqueda de higiene/voltaje y contenido relacionado en módulos 6–10
+**Archivos revisados:** `modulos/modulo6.html` a `modulos/modulo10.html`.
+
+- **Módulo 6:** encabezado “Desmontaje”; no se localizaron referencias a higiene/limpieza, desconexión de batería ni preinstalación/voltaje en la búsqueda.
+- **Módulo 7:** “Señales y relés”; contiene secciones de alimentación +12 V, relé y referencias a coaxial/fibra óptica (aprox. líneas 242–248). El contenido de coaxial/fibra ya se localizó en M5; revisar si existe duplicación parcial y definir la fuente/ubicación principal. No se encontró una sección completa de selección de relé por sistema 12/24 V.
+- **Módulo 8:** “Configuración y diagnóstico”; no se localizaron los términos de higiene/limpieza o preinstalación buscados.
+- **Módulo 9:** “Casos especiales”; no se localizaron los términos de higiene/limpieza o preinstalación buscados.
+- **Módulo 10:** “Fabricantes”; hay referencias a 12 V, aparentemente dentro de información de fabricante/modelo, no un procedimiento completo de verificación de voltaje/baterías.
+- **Higiene/limpieza:** no se encontró un apartado equivalente en M6–M10; sumado a M2/M4/M5, permanece como posible omisión global respecto de la fuente PDF, sujeta a lectura integral y confirmación de autoridad de fuente.
+
+**Estado:** búsqueda de términos y encabezados completada en M6–M10; no sustituye revisión línea por línea. No se modificó código.

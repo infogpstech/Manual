@@ -744,3 +744,15 @@ La correspondencia es temática y parcial, no una declaración de equivalencia c
 | Voltaje operativo/baterías/selección de relé | Módulos 2, 4 y 5 revisados | No se encontró bloque equivalente completo | Confirmar si existe en otro módulo o está omitido |
 
 La búsqueda por términos y encabezados no sustituye la lectura integral; los resultados negativos se mantienen como “no localizado” y no como ausencia definitiva.
+
+
+## MAN-CP-UX-AUD-055 — rastreo de contenido en módulos 6–10
+| Módulo | Contenido relacionado localizado | Brecha / observación |
+|---|---|---|
+| M6 Desmontaje | Sin coincidencias de higiene/limpieza o preinstalación en búsqueda | Sin ubicación localizada |
+| M7 Señales y relés | +12 V, relé, coaxial/fibra (aprox. líneas 242–248) | Cableado/relés relacionado; posible duplicación de coaxial/fibra con M5; no hay bloque 12/24 V completo localizado |
+| M8 Configuración y diagnóstico | Sin coincidencias de términos buscados | Sin ubicación localizada |
+| M9 Casos especiales | Sin coincidencias de términos buscados | Sin ubicación localizada |
+| M10 Fabricantes | Referencias a 12 V en contexto de fabricante/modelo | No equivale a procedimiento de identificación de voltaje |
+
+Higiene/limpieza no localizada en M2 ni M4–M10 durante la búsqueda actual. Mantener como posible omisión hasta cotejo integral con fuentes autorizadas.

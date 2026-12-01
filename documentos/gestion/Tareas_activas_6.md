@@ -45,3 +45,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Se registró diferencia entre la recomendación sobre batería del PDF y la versión condicionada de M5. Requiere decisión técnica autorizada.
 - Higiene/limpieza y bloque completo de 12/24 V no localizados en M2/M4/M5; ampliar a M6–M10 antes de declarar ausencia.
 - **Siguiente:** revisar estructura/recursos de M4/M5 y buscar higiene/voltaje en M6–M10. Sin cambios funcionales.
+
+
+## MAN-CP-UX-AUD-055 — rastreo M6–M10
+- M7 contiene +12 V, relés y coaxial/fibra; posible duplicación con M5. M10 contiene 12 V en contexto de fabricante/modelo. M6/M8/M9 sin coincidencias en búsqueda.
+- Higiene/limpieza no localizada en M2/M4–M10; mantener como posible omisión hasta cotejo integral.
+- **Siguiente:** revisar duplicación M5/M7 y auditar estructura/alt de recursos M3/M5. Sin cambios funcionales.
