@@ -1153,3 +1153,13 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Por tanto, las revisiones anteriores se basan en extractos, páginas/recortes, transcripciones y hallazgos registrados que sí estuvieron accesibles, y no acreditan un cotejo visual/textual exhaustivo de cada figura, tabla y página de los fragmentos DOCX II–VI en esta sesión.
 - **Bloqueo para cierre de auditoría completa:** obtener versiones accesibles de las fuentes (PDF legible/convertido, DOCX materializado o extracción de texto/figuras) y continuar cotejo página por página. No inventar equivalencias ni marcar filas como verificadas sin evidencia.
 - No se modificó fuente ni contenido web.
+
+
+### MAN-UX-AUD-026 — Accesibilidad del panel lateral como diálogo móvil
+- El menú móvil se presenta como panel fijo con fondo oscurecido y captura de foco mediante un trap manual, pero no declara semántica de diálogo (`role=dialog`/`aria-modal`) ni una relación accesible explícita entre el overlay y el panel. La experiencia se comporta modal visualmente; validar su anunciación y navegación por lector de pantalla.
+- El trap manual se limita a enlaces, botones y tabindex positivo/neutral; verificar también controles y elementos interactivos adicionales que puedan incorporarse. El foco se mueve al primer enlace al abrir y se restaura al cerrar con botón/Escape, pero el cierre por overlay/click fuera no restaura foco.
+- Acción: evaluar una semántica modal accesible apropiada, mantener cierre/Escape y foco, y comprobar teclado, lector de pantalla y desktop. No se editó código.
+
+### MAN-UX-AUD-027 — Preferencia de movimiento y scroll
+- Confirmado en lectura directa de `navigation.js` y `main.js`: navegación por hash y `openSection` llaman `scrollIntoView({behavior:'smooth'})`; CSS `prefers-reduced-motion` solo neutraliza smooth-scroll CSS y no las opciones explícitas JS.
+- Acción: centralizar scroll y respetar `prefers-reduced-motion: reduce` tanto en hash como `openSection`; validar comportamiento. Sin cambios.
