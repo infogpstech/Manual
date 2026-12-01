@@ -231,3 +231,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-J | Añadidas filas de trazabilidad para desmontaje, arnés, calibre y configuración de relé. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-J | Registradas brechas de M4/M6/M7 y validaciones técnicas obligatorias. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-009 | Guardado cotejo de desmontaje, arnés y relé; sin cambios de HTML.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-K | Registrada auditoría de corte Push Start, bomba, ignición, BCM, motocicletas, vehículos no aptos, terminales, alimentación, apertura, antena y micrófono. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-K | Añadida trazabilidad de Partes IV–VI y estado bloqueado para procedimientos de corte/inmovilización. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-K | Registrados riesgos críticos y validaciones OEM pendientes para relés, corte, motocicletas y periféricos. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-010 | Guardado cotejo de Partes IV–VI; no se modificó contenido técnico del manual.
