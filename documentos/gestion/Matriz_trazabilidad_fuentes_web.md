@@ -1426,3 +1426,14 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Diff fuera de alcance | Ninguno |
 | Code Review | Favorable |
 | Lector de pantalla | Pendiente |
+
+
+## MAN-CP-UX-AUD-131 — incidencia de navegación de portada
+| Elemento | Evidencia actual | Verificación pendiente |
+|---|---|---|
+| Botón | `index.html` contiene `#manual-nav-toggle` y `aria-controls=manual-sidebar` | Activación por click/touch y target en SVG/span |
+| Panel | `#manual-sidebar` existe | Confirmar visibilidad computada al añadir `is-open` |
+| Inicialización | `navigation.js` usa DOMContentLoaded y comprueba cuatro elementos | Harness de inicialización y ausencia de salida temprana |
+| Estado | `openMenu/closeMenu` sincronizan clases y atributos ARIA | Confirmar secuencia de eventos y estado final |
+| CSS | Reglas específicas de portal para display, posición y z-index | Auditar cascada completa y stacking context |
+| Resultado | Incidencia reportada por usuario; análisis estático preliminar | Reproducción runtime/navegador autorizado |

@@ -572,3 +572,6 @@
 
 
 | 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Plan_implementacion_UX026.md, checkpoint.md | MAN-CP-UX-AUD-130 / MAN-UX-A11Y-130 | Se corrige el escape de tabuladores/saltos de línea del manifiesto TSV de imágenes. |
+
+
+| 2026-12-01 | `index.html`, `assets/js/navigation.js`, `assets/css/style.css`; documentos de gestión | MAN-CP-UX-AUD-131 / MAN-UX-NAV-131 | Se registra incidencia: el botón «Contenido» de la portada no despliega la barra lateral. Auditoría estática preliminar; sin cambios funcionales. |

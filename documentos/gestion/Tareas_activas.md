@@ -695,3 +695,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los src y demás atributos se conservaron.
 - El duplicado exacto M4/M7 tiene el mismo alt en ambos usos.
 - Pendiente: prueba visual de accesibilidad/lector de pantalla en navegador.
+
+
+### MAN-UX-NAV-131 — botón «Contenido» no despliega la barra lateral de la portada
+- **Fase:** UX027 — auditoría y corrección de navegación del portal.
+- **Estado:** registrada; auditoría inicial en curso; sin cambios funcionales.
+- **Incidencia reportada:** al visitar la página de inicio del portal y pulsar «Contenido», no se despliega la barra lateral.
+- **Requisitos iniciales:** el botón debe alternar la visibilidad del panel; conservar estado ARIA, foco, cierre con Escape/clic exterior y soporte móvil/escritorio.
+- **Requisitos derivados de auditoría:** revisar la inicialización DOMContentLoaded, selectores requeridos, propagación click toggle→layout, clases `is-open`/`nav-open`, cascada de display/z-index y sincronización de aria-hidden/aria-expanded. No atribuir causa hasta reproducirla.
+- **Archivos candidatos:** `index.html`, `assets/js/navigation.js`, `assets/css/style.css`.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX027.md`.
+- **Pruebas exigidas:** harness determinista del evento click y estados, node --check, comparación contra respaldo; navegador real responsive cuando exista entorno autorizado.
+- **Pendiente:** completar auditoría línea por línea, identificar causa, registrar respaldos y checkpoint de implementación antes de tocar código.

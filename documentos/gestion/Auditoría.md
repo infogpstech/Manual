@@ -2085,3 +2085,18 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - La inspección del artifact detectó que el manifiesto contenía los separadores `\\t` y `\\n` como texto literal en lugar de tabuladores/saltos de línea reales. Los datos y hashes podían recuperarse, pero el archivo no era TSV estándar.
 - Se corrige el workflow para construir el manifiesto con `chr(9)` y `chr(10)`, evitando problemas de escape en YAML/Python.
 - Se regenerará el artifact y se validará con lector TSV estándar y SHA-256 84/84 antes de inspeccionar.
+
+
+## MAN-CP-UX-AUD-131 / MAN-UX-NAV-131 — incidencia del botón Contenido en la portada
+**Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`. **Commit base:** `1ac7aa8e94079b4181aefbc7b755464722f55bd0`.
+
+- **Reporte:** en la página de inicio, el botón «Contenido» no despliega la barra lateral.
+- **HTML — `index.html`:** el botón `#manual-nav-toggle` declara `aria-controls="manual-sidebar"` y `aria-expanded="false"`; el panel `#manual-sidebar` y el contenedor `.manual-layout.portal-layout` existen. El script `assets/js/navigation.js` se carga con `defer`.
+- **JavaScript — `assets/js/navigation.js`:** la inicialización ocurre en DOMContentLoaded; exige sidebar, TOC, toggle y layout. Registra click en toggle y click delegado en layout. `openMenu` añade `is-open`/ `nav-open`, actualiza atributos ARIA y enfoca el primer enlace. `closeMenu` retira clases y sincroniza ARIA. En la portada `currentModule=0`, por lo que `updateToggleState` conserva el texto «Contenido».
+- **CSS — `assets/css/style.css`:** existen reglas específicas para ocultar `.portal-sidebar`, mostrar `.portal-sidebar.is-open`, capa de fondo `.portal-layout.nav-open:after` y posicionamiento del botón/panel. Debe verificarse el orden completo de cascada y los estilos genéricos heredados.
+- **Hipótesis a verificar, no conclusiones:** propagación del click hacia el listener de layout; diferencias de target cuando se pulsa el SVG/span; conflicto de cascada/visibilidad/z-index; estado de inicialización o selección DOM. El listener de layout contiene una exclusión `toggle.contains(event.target)`, por lo que el cierre inmediato no debe afirmarse sin reproducirlo.
+- **Impacto:** bloquea el acceso al índice de módulos desde la portada, tanto en la navegación táctil como con puntero si el fallo es general.
+- **Dependencias:** estructura del portal en index, estilos compartidos y script de navegación usado también por módulos.
+- **Riesgo de regresión:** afectar menú lateral de los módulos, foco, Escape, clic exterior, carga asíncrona del TOC y comportamiento responsive.
+- **Estado:** auditoría estática preliminar; no se ha reproducido en navegador ni se ha modificado código. La organización bloqueó previamente Chromium/localhost; se respetará esa restricción.
+- **Siguiente:** completar inspección de reglas genéricas y líneas exactas, crear respaldos íntegros y harness aislado antes de cualquier modificación.

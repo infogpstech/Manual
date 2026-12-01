@@ -295,3 +295,12 @@
 - Hallazgo: los separadores del manifiesto eran secuencias `\\t`/`\\n` literales, no delimitadores TSV. Los hashes eran recuperables, pero el formato no era estándar.
 - Se corrige el workflow usando chr(9)/chr(10). No se alteran imágenes ni HTML.
 - Siguiente: regenerar artifact y validar 84 filas TSV y SHA-256 antes de inspección.
+
+
+### MAN-CP-UX-AUD-131 — inicio de incidencia de navegación de portada
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 1ac7aa8e94079b4181aefbc7b755464722f55bd0.
+- Se registra MAN-UX-NAV-131: el botón «Contenido» de index.html no despliega la barra lateral.
+- Auditoría estática inicial: HTML contiene botón, panel y contenedor; navigation.js registra listeners de toggle/layout y controla clases/ARIA; CSS contiene reglas de visibilidad/posición del panel.
+- No se confirma todavía la causa. Propagación del click, cascada CSS, inicialización y z-index quedan como hipótesis por reproducir.
+- No se modificó código. Normas del proyecto y rama protegida main permanecen intactas.
+- Siguiente: completar auditoría línea por línea, probar el flujo con harness, respaldar los archivos candidatos y registrar checkpoint de implementación antes de corregir.
