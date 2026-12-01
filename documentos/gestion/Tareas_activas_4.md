@@ -65,3 +65,9 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-025 — acceso a fuente
 - DOCX II–VI devuelve texto vacío por acceso binario; búsqueda Library no recuperó originals. Cotejo previo basado en extractos/recortes. Recuperar fuente accesible y revisar página/figura/tabla antes de declarar auditoría exhaustiva cerrada. No se modificó contenido.
+
+
+## MAN-UX-AUD-026/027 — modal móvil y movimiento
+- Panel móvil visualmente modal (backdrop/trap), pero sin semántica de diálogo declarada; revisar role/modal, anuncio y foco en cierre por overlay.
+- Confirmado: JS smooth-scroll explícito no respeta actualmente reduced-motion de CSS; corregir helper de scroll tras completar audit/verificar respaldo.
+- No se hicieron cambios de código. Pruebas reales de lector de pantalla y browser siguen pendientes.
