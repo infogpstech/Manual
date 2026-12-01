@@ -850,7 +850,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-TOOLS-DETAIL-007 — completar uso correcto y precauciones de herramientas M5
 - **Fase:** recuperación editorial basada en fuente.
-- **Estado:** auditada; implementación en curso.
+- **Estado:** implementación y revisión estática completadas; QA de navegador pendiente.
 - **Hallazgo:** M5 resume la función de desarmadores, cutter, pelacables y remachadora, pero omite los bloques de uso correcto y precauciones que figuran en DOCX Parte II.
 - **Alcance:** añadir instrucciones breves y ordenadas de uso correcto y precauciones para las cuatro herramientas, antes de la sección «Otras Herramientas».
 - **Restricciones:** usar solo la fuente; no añadir procedimientos eléctricos ni técnicas nuevas. Conservar todas las descripciones e imágenes actuales. No incluir instrucciones de corte de cables con cuchilla; enfatizar cortes superficiales y alejados del cableado interno, protección de superficies, selección correcta de herramienta/calibre y control de calidad de crimpeado.
