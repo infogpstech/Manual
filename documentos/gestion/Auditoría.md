@@ -1216,3 +1216,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** el manual web omite un protocolo de cuidado y entrega del vehículo que forma parte de la calidad del servicio y prevención de daños/suciedad.
 - **Acción requerida:** incorporar el apartado completo en la secuencia adecuada, diferenciando limpieza durante la instalación y limpieza antes de la entrega; preservar advertencias sobre productos adecuados para cada superficie.
 - **Estado:** omisión confirmada por comparación de fuente y búsqueda en M1–M10; sin cambios HTML/CSS/JS. Cotejo limitado al PDF auxiliar; DOCX Parte III sigue inaccesible.
+
+
+### MAN-UX-AUD-035 — reglas repetidas para el título principal de portada
+- **Archivos afectados:** `assets/css/style.css` (declaraciones en las líneas 53–65 y 97–102) e `index.html` (H1 de portada).
+- **Hallazgo:** el título `.cover-copy h1` y el subtítulo reciben reglas en más de un bloque; existen valores previos de anchura/tamaño/alineación y después reglas globales y media queries que los vuelven a definir. La cascada final declara `text-align:center`, `max-width:none` y `margin:0 auto`; el HTML separa «Manual de capacitación» y «Técnica» con salto de línea y `span`. Por inspección estática, la regla final mantiene el centrado en el rango general y el breakpoint móvil modifica el tamaño, pero las declaraciones repetidas dificultan mantener y verificar la presentación.
+- **Impacto:** riesgo de regresión al editar estilos de portada y dificultad para identificar qué regla controla cada viewport. No se confirma un defecto visual mediante análisis estático.
+- **Acción requerida:** consolidar en una sola regla base y ajustes responsive mínimos, conservando el eje central de ambas líneas; validar escritorio, tablet y móvil con navegador y capturas antes de cerrar MAN-UX-011.
+- **Estado:** observación estática confirmada; no se modificó CSS/HTML. Validación visual real pendiente.
