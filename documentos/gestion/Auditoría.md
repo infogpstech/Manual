@@ -1138,3 +1138,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - M8 tiene solo dos pares de falla/acción, brecha de cobertura diagnóstica ya registrada en auditorías de contenido; este hallazgo confirma el formato tabular, no su suficiencia.
 - Acción: probar viewport/zoom; wrapper con overflow-x o presentación responsive que preserve asociaciones fila/columna y encabezados.
 - Sin cambios HTML/CSS.
+
+
+### MAN-UX-AUD-024 — consistencia interna de la matriz de trazabilidad
+- Se inspeccionaron IDs de filas de la matriz: 273 filas/tablas extraídas por patrón; cinco rangos de Parte VII (367–464, 465–481, 806–829, 830–855 y 856–880) aparecen duplicados en dos bloques. Estos rangos se reutilizan como resumen/actualización y podrían ser referencias deliberadas, pero no se indica claramente que sean duplicados de consolidación.
+- La matriz contiene múltiples bloques de ampliación que recapitulan rangos previos (p. ej. tabla inicial, ampliación de Parte VII, actualización C y actualización D); puede dificultar localizar el estado vigente y ver el alcance sin duplicar.
+- Acción: conservar evidencia histórica, pero separar matriz consolidada única de notas de auditoría/actualizaciones; definir estado actual, última revisión, evidencia y bloqueos por ID; no borrar historia.
+- Se registra como mejora documental, no discrepancia de contenido técnico.
