@@ -2625,3 +2625,12 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 | image18.wmf, image21.emf, hdphoto1–3.wdp | Sin previsualización en la matriz actual. | Formatos vectoriales/propietarios no inspeccionados. | Convertir/inspeccionar en entorno compatible antes de decidir su destino. |
 
 **Inventario:** 33 medios fuente; 28 previsualizados en contacto visual, 5 no previsualizados por WMF/EMF/WDP. La matriz es preliminar y no autoriza mover, eliminar ni duplicar recursos. M3/M5/M7 conservan sus imágenes actuales hasta completar cotejo.
+
+
+### MAN-UX-RECEPTION-IMG-009A — confirmación visual de formularios y testigos
+- image11.jpeg coincide visualmente con el asset publicado `m1_inspeccion_de_vehiculo_4.png` (orden de instalación/facturación anotada). La imagen incluye datos de ejemplo aparentemente ficticios; antes de cualquier nueva publicación o redistribución debe confirmarse que no contiene datos personales reales.
+- image12.png e image13.png son duplicados visuales del mismo formulario de recepción anotado; coinciden con `m1_inspeccion_de_vehiculo_5.png`. No hace falta crear dos assets separados.
+- image25.png (testigos del tablero) coincide temáticamente con `m1_inspeccion_de_vehiculo_11.png`; image26.png (diagrama del habitáculo) coincide con `m1_inspeccion_de_vehiculo_12.png`.
+- image14.png (procedimiento de recepción) e image15.png (identificación del vehículo) no tienen equivalentes exactos en M3. El texto cubre parte de la secuencia, pero no se ha confirmado que las infografías estén incorporadas.
+- image19.png (llave/control), image20.jpeg (pedal de freno), image22.jpeg (selector) e image24.jpeg (botón Smart Key) son imágenes de apoyo independientes. No se localizó equivalencia exacta entre las figuras publicadas inspeccionadas; la cobertura textual no sustituye estas fotografías.
+- image27–image30 contienen collages de comprobaciones y controles; los assets `m1_inspeccion_de_vehiculo_14.png` y `_15.png` cubren varias funcionalidades, pero no se ha confirmado equivalencia completa de todos los elementos.
