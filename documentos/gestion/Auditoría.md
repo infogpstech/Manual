@@ -1145,3 +1145,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - La matriz contiene múltiples bloques de ampliación que recapitulan rangos previos (p. ej. tabla inicial, ampliación de Parte VII, actualización C y actualización D); puede dificultar localizar el estado vigente y ver el alcance sin duplicar.
 - Acción: conservar evidencia histórica, pero separar matriz consolidada única de notas de auditoría/actualizaciones; definir estado actual, última revisión, evidencia y bloqueos por ID; no borrar historia.
 - Se registra como mejora documental, no discrepancia de contenido técnico.
+
+
+### MAN-UX-AUD-025 — disponibilidad de fuentes binarias para cotejo final
+- Se intentó recuperar contenido de los DOCX fuente Partes II–VI desde la rama GitHub mediante fetch_file. Los resultados de los archivos DOCX devolvieron contenido textual vacío (aunque SHA y URL están disponibles); el conector no expone su contenido binario como texto.
+- Las búsquedas en la biblioteca de archivos no localizaron los DOCX/PDF fuente originales; devolvieron presentaciones de capacitación, que no sustituyen el manual fuente.
+- Por tanto, las revisiones anteriores se basan en extractos, páginas/recortes, transcripciones y hallazgos registrados que sí estuvieron accesibles, y no acreditan un cotejo visual/textual exhaustivo de cada figura, tabla y página de los fragmentos DOCX II–VI en esta sesión.
+- **Bloqueo para cierre de auditoría completa:** obtener versiones accesibles de las fuentes (PDF legible/convertido, DOCX materializado o extracción de texto/figuras) y continuar cotejo página por página. No inventar equivalencias ni marcar filas como verificadas sin evidencia.
+- No se modificó fuente ni contenido web.
