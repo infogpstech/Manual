@@ -347,3 +347,13 @@
 - Comparación inversa: PASS; retirar los cuatro bloques agregados restaura byte por byte el respaldo. Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, seis imágenes existentes preservadas. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
 - Auditoría, Tareas_activas y CHANGESLOGS actualizados. No se afirma QA de navegador ni build Pages.
 - Próximo: continuar con la revisión editorial de los contenidos de recepción del vehículo en DOCX Parte II frente a M3 y su matriz de imágenes. Mantener QA/Beta para la fase final.
+
+
+### MAN-CP-UX-RECEPTION-008 — cierre de recepción del vehículo M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Tarea MAN-UX-RECEPTION-008: M3 solicita llaves/control y documentos de identificación del vehículo; incorpora el aseguramiento del área de trabajo; distingue el procedimiento de encendido con llave mecánica y Smart Key según DOCX Parte II.
+- Commit funcional: 983a17eeae5af89225a95ffaa54a24f0de42e04b; blob M3 b8fbcc451c257f4f72717790eb32787bea5bc7bd.
+- Respaldo exacto M3: effac4bb0a0086f22d79bf775b9fd8a3912ff59b en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-008/.
+- Comparación inversa PASS; al retirar las tres modificaciones, M3 restaura byte por byte el respaldo. Verificación estática: 0 IDs duplicados, HTML balanceado, figuras de inspección y contenido existente preservados. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
+- Auditoría, tareas y CHANGESLOGS actualizados. No se ejecutó QA de navegador ni Beta.
+- Próximo: continuar cotejo editorial de DOCX Parte II e imágenes de recepción frente a M3; mantener pendientes de Parte V y seguridad de métodos de apagado.
