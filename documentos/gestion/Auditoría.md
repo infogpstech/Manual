@@ -826,3 +826,33 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - M9/M10 no incorporan procedimientos completos de desinstalación/reactivación ni diagnóstico.
 
 **Resultado:** cotejo de texto de Parte VII ampliado a 1–901 y tablas 903–924; inspección de recursos visuales inicial completada. No se editó el sitio. Sigue pendiente validar referencias cruzadas, tablas/imágenes contra su posición exacta y resolver versión aprobada PDF/DOCX.
+
+
+
+### MAN-SRC-011-D — periféricos y requisitos generales de instalación (Parte VII, líneas 1–141)
+
+**Líneas 1–56 — periféricos**
+- Micrófono (1–16): el texto incluye soldadura/aislamiento, dos ubicaciones en techo, ocultamiento y reglas de confidencialidad. La web menciona soporte de audio en modelos GPS (M2) y enumera micrófonos en planificación del arnés (M4), pero no incorpora un marco explícito de consentimiento de las personas captadas, aviso al conductor/ocupantes, alcance de captación, acceso, uso, retención y eliminación del audio. Riesgo de privacidad alto. Las ubicaciones deben validarse además contra airbags de cortina/frontales y cableado OEM; no se autoriza ocultamiento como objetivo por sí mismo.
+- Parlante (17–37): describe función bidireccional, compatibilidad GV300W/GV310LAU, alimentación, tierra, señales blanco/pin 9 y azul/pin 10, recomendación de soldadura y montaje. M2 solo menciona compatibilidad de audio de forma general; M4 menciona periféricos pero no reproduce el procedimiento completo. La imagen 5 añade rojo/pin 11 y negro/pin 6: cotejar pinout completo y revisión de arnés con ficha oficial; el texto contiene una oración extensa con puntuación incorrecta (19) y exige revisar que el parlante no interfiera con componentes ni accesos.
+- Buzzer (38–46): describe función y conexión negro a GND, rojo a salida programable pin 7/café. No se encontró desarrollo equivalente completo en M2/M4; validar carga eléctrica, tipo de salida y compatibilidad del buzzer antes de publicar.
+- Sensor de temperatura (47–52): requiere módulo adicional y configuración; la frase de conexión está incompleta: «La conexión con el arnés del será descrita según la programación del dispositivo GPS» (52). La web no presenta procedimiento completo; requiere diagrama y ficha del módulo/sensor.
+- Sensor de nivel de combustible (53–56): compatibilidad general GV300W/GV310LAU, variabilidad por sensor, remisión a documentación específica y calibración. La web no desarrolla esta integración de forma suficiente; no inventar conexiones ni calibración.
+
+**Líneas 57–141 — requisitos y normas generales**
+- Seguridad (59–64): prohíbe intervenir sistemas críticos, modificar frenos/dirección/airbags y exponer equipos a calor/agua/golpes. M5 y M9 incluyen advertencias parciales; falta un criterio claro de parada/escalamiento y de consulta OEM antes de desmontar zonas con airbags o componentes de seguridad.
+- Identificación de circuitos (65–67): requiere confirmar línea y comportamiento con vehículo apagado/ignición/encendido. M5/M7 cubren fragmentos, pero M7 mantiene instrucciones de prueba y pinout pendientes de validación; no se debe generalizar por color.
+- Alimentación y tierra (68–77): capacidad, estabilidad, no tomar de sensores críticos y contacto metal-metal. M4 cubre conexión principal, pero se debe cotejar protección/fusible, capacidad, caída de tensión y el punto de masa por vehículo.
+- Empalmes (78–84) y tendido (85–92): M4 cubre empalmes y distribución; faltan comprobar todas las condiciones de tensión mecánica, holgura, aplastamiento, protección de aristas, calor, vibración y acceso a diagnóstico.
+- Unidad GPS (93–99) y antena (100–106): M1/M2 presentan dispositivos/antenas; la ubicación debe mantener recepción, acceso y seguridad. «Oculto» no debe desplazar requisitos de OEM, airbags, acceso futuro ni privacidad.
+- Accesorios (107–115): M2/M4 incluyen algunos periféricos, pero falta verificar compatibilidad por modelo, pines, polaridad, fijación, protección y pruebas para cada accesorio.
+- Relés/bloqueo (116–123): M7 contiene configuraciones, pero conserva contradicción 85/86 y prácticas riesgosas ya registradas en MAN-SRC-007. La fuente dice no improvisar ni instalar cuando exista riesgo, y exige recuperación del funcionamiento normal; estos criterios deben prevalecer sobre diagramas no validados.
+- Vehículos no convencionales (124–126): M9 tiene advertencia HV breve y M10 notas genéricas de fabricante; no existe flujo de evaluación adicional ni criterio formal de detención y consulta OEM.
+- Pruebas finales (127–138) y condición final (139–141): M4 contiene «Estándares de Calidad y Protocolo de Entrega» con tres fotos (energía, corte, tierra), pero no refleja toda la lista de pruebas GNSS, funciones, accesorios, reinstalación, ruidos y condición original. Requiere ampliar checklist después de cerrar la auditoría.
+
+**Calidad editorial de fuente**
+- Línea 19: oración extensa con dos ideas separadas por coma; revisar puntuación.
+- Línea 52: frase incompleta por omisión del nombre del arnés/módulo.
+- Línea 141: oración demasiado extensa, con mayúscula tras coma y mezcla de criterio final con instrucción de corrección; separar y puntuar.
+- Nomenclatura inconsistente en el documento: «relay/relé», GV310Lau/GV310LAU, Controlcar/ControlCar, GNSS/GPS; crear glosario y regla editorial sin alterar pinouts.
+
+**Estado:** se completó el cotejo textual inicial de líneas 1–141 con M2, M4, M5, M7, M9 y M10. Faltan confirmar fichas de fabricante, posición exacta de imágenes y aprobación de privacidad. No se modificó contenido web.
