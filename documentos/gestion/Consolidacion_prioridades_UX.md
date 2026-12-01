@@ -200,3 +200,8 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - M6 §6.2 corregido para desmontaje gradual; conectores descritos con vehículo apagado, sin tirar de cables.
 - Acordeón 6.5 añadido para almacenamiento y reporte de daños.
 - Comparación inversa y revisión estática PASS; Pages pendiente.
+
+
+### MAN-CP-UX-AUD-163 — M6 Pages
+- GitHub Pages run 46744136947: build/deploy SUCCESS para el commit M6.
+- Prueba real responsive/teclado pendiente.

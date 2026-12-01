@@ -34,3 +34,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Revisión estática:** 9 IDs, 0 duplicados, 0 desbalances de etiquetas; sin cambios CSS, JS, imágenes, IDs existentes ni navegación.
 - **Restricción:** no se añadió recomendación de desconectar batería ni procedimientos eléctricos.
 - **Commit:** 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+
+
+## Verificación GitHub Pages — MAN-UX-EDT-146
+- Build/deploy SUCCESS, run 46744136947, commit de código 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+- Prueba real responsive/teclado en navegador pendiente.

@@ -28,3 +28,7 @@ Comparación inversa, IDs únicos, balance de etiquetas, jerarquía de acordeone
 M6 §6.2 ahora indica presión suave, uniforme y gradual, liberando clips alrededor del panel y revisando fijaciones ocultas si no cede. El manejo de conectores incluye apagar el vehículo, revisar orientación/seguro, usar referencia fotográfica y no tirar de los cables. Se añadió acordeón 6.5 para almacenamiento ordenado y reporte de daños.
 
 Comparación inversa PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. No se añadió desconexión de batería ni instrucciones eléctricas. Pages pendiente.
+
+
+## Verificación GitHub Pages — MAN-CP-UX-AUD-163
+GitHub Actions run 46744136947 concluyó `success` para el commit 61588526cfedc667cd3fcfbe404b8b47a175eb61. La prueba real responsive/teclado en navegador sigue pendiente.

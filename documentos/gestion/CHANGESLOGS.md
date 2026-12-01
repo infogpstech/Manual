@@ -667,3 +667,6 @@
 
 
 | 2026-12-01 | Tareas_activas_3.md, Tareas_activas_4.md, Tareas_activas_5.md, Tareas_activas_6.md, Auditoría.md, checkpoint.md | MAN-CP-UX-AUD-162 | Se restaura Tareas_activas_4 al original, se normaliza Tareas_activas_3 y se distribuyen las tareas recientes en continuaciones 5 y 6, eliminando duplicados y preservando registros. |
+
+
+| 2026-12-01 | GitHub Pages run 46744136947; modulos/modulo6.html, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-163 / MAN-UX-EDT-146 | Build/deploy Pages SUCCESS para M6; prueba real responsive/teclado pendiente. |

@@ -233,3 +233,9 @@
 - Tareas_activas_3.md normalizado a 6,096 caracteres, con MAN-UX-EDT-141/142 una sola vez.
 - Nuevos archivos: Tareas_activas_5.md (5,382 caracteres) y Tareas_activas_6.md (4,274 caracteres) para UX038–UX041.
 - Duplicados eliminados; registros preservados. Sin cambios HTML.
+
+
+### MAN-CP-UX-AUD-163 — build Pages M6
+- GitHub Pages run 46744136947: build/deploy SUCCESS para commit 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+- M6: corrección de desmontaje y acordeón de almacenamiento desplegados correctamente.
+- Prueba real responsive/teclado pendiente.

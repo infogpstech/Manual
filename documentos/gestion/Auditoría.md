@@ -2422,3 +2422,7 @@ Comparación inversa contra M6 blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e PAS
 **Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Base:** b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
 
 Se corrigió la distribución de registros de tareas: Tareas_activas_4.md se restauró exactamente desde su blob original 9a1c9e135ae2235c9ea2848aee6f2c21c946d00e (9,827 caracteres); Tareas_activas_3.md se reconstruyó desde su versión base y se añadieron una sola vez MAN-UX-EDT-141/142 (6,096 caracteres); las tareas MAN-UX-CONT-089 y UX038/UX039 se distribuyeron entre Tareas_activas_5.md (5,382 caracteres) y Tareas_activas_6.md (4,274 caracteres). Se eliminaron secciones duplicadas y se preservaron los registros. No se modificó contenido de módulos en este commit.
+
+
+### MAN-CP-UX-AUD-163 — GitHub Pages M6
+GitHub Actions run 46744136947 «pages build and deployment» concluyó `success` para el commit 61588526cfedc667cd3fcfbe404b8b47a175eb61, que contiene la corrección de desmontaje M6. La prueba real responsive/teclado en navegador no se ejecutó y permanece pendiente.
