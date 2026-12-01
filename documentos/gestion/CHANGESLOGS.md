@@ -320,3 +320,6 @@
 | 2026-12-01 | index.html, modulos/modulo1.html–modulo10.html, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-AUD-042 | Revisión estática de enlaces internos, anclas y duplicados de ID: sin nueva incidencia; enlaces hash a introducción reconfirmados como MAN-UX-AUD-015. |
 
 | 2026-12-01 | index.html, modulos/modulo1.html–modulo10.html, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-AUD-043 | Inspección estática de enlaces externos y retorno: no se detectaron nuevos hallazgos. Sin cambios funcionales. |
+
+
+| 2026-12-01 | modulos/modulo1.html, documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_5.md, checkpoint.md | MAN-UX-AUD-040 / MAN-CP-UX-AUD-044 | Registrada inconsistencia de numeración y errata en glosario M1; revisión intermodular estática sin cambios funcionales. |
