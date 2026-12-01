@@ -2572,3 +2572,12 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 | modulos/modulo5.html | 38–104 | M5 describe las cuatro herramientas, pero omite la mayoría de los apartados de uso correcto y precauciones: selección de tamaño/cavidad, fuerza controlada, prevención de cortes a arneses y conductores, inspección de filamentos y calidad del crimpeado. | M5 blob cdc34271f74f29273bce366b814ca4bfd3cdc565. | La explicación actual identifica las herramientas, pero no comunica los cuidados básicos de uso que sí están en la fuente. |
 
 **Alcance autorizado:** añadir bloques breves de «Uso correcto» y «Precauciones» para desarmadores, cutter, pelacables y remachadora, basados únicamente en la fuente. Mantener la descripción existente y los recursos visuales. No añadir técnicas nuevas ni instrucciones eléctricas. Reforzar la advertencia de no cortar profundamente guardas/arneses sin conocer la ubicación del cableado, no usar herramientas metálicas sobre acabados visibles sin protección, no dañar filamentos y no reutilizar terminales crimpeados. La sección del multímetro queda fuera de esta tarea.
+
+
+### Verificación MAN-UX-TOOLS-DETAIL-007 — 2026-12-01
+- Implementación funcional en M5: commit inicial `d9602de1af204e228323fd00f19d7f8b9ce24728`; corrección del bloque específico de pelacables: `47584f0f5c8674529c7a6b0d86ad8586a96a9b9d`; blob final M5 `b6117bed414812f3879e522b51dc37dec3d2d249`.
+- Se incorporan bloques separados de uso correcto y precauciones para desarmadores, cutter, pelacables y remachadora. La descripción del pelacables fue corregida para referirse al calibre/grosor del cable y al retiro controlado del aislamiento; la remachadora mantiene selección de cavidad según calibre y terminal.
+- Comparación inversa: retirar los cuatro bloques agregados restaura exactamente el respaldo M5 `cdc34271f74f29273bce366b814ca4bfd3cdc565` (PASS).
+- Verificación estática: 0 IDs duplicados; etiquetas HTML balanceadas; seis imágenes existentes preservadas; no se añadieron procedimientos eléctricos ni rutas de imágenes.
+- Code Review estático: 0 blocking issues, 0 non-blocking issues y 0 nitpicks dentro del alcance.
+- No se afirma QA real de navegador ni build Pages. Pendiente QA global al cierre de implementación.
