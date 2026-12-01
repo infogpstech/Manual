@@ -1256,3 +1256,19 @@ main.js ya asigna aria-controls cuando el panel inmediato tiene ID. La correcci�
 | **Total** | **11** | **11** | **9** | **0** |
 
 main.js asigna aria-controls durante DOMContentLoaded. No se modificó JS. Browser/lector de pantalla pendiente.
+
+
+## MAN-CP-UX-AUD-103 — enlaces de retorno
+| Módulo | Enlaces retorno | Destino actual | Estado |
+|---|---:|---|---|
+| M1 | 3 | #intro_manual_borrador_i | Válido, pero se estandariza |
+| M2 | 3 | #intro_manual_borrador_i | 3 rotos |
+| M3 | 1 | #intro_manual_borrador_i | 1 roto |
+| M4 | 4 | #intro_manual_borrador_i | 4 rotos |
+| M5 | 4 | #intro_manual_borrador_i | 4 rotos |
+| M7 | 1 | #intro_manual_borrador_i | 1 roto |
+| M8 | 1 | #intro_manual_borrador_i | 1 roto |
+| M9 | 2 | #intro_manual_borrador_i | 2 rotos |
+| **Total** | **16 rotos + 3 válidos** | | **19 por estandarizar** |
+
+Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módulo". El enlace superior conserva su función de volver al portal principal.

@@ -488,3 +488,6 @@
 
 
 | 2026-12-01 | modulos/modulo6.html, modulos/modulo7.html, modulos/modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX016.md, checkpoint.md | MAN-CP-UX-AUD-102 / MAN-UX-SEM-102 | Se asignan nueve IDs a paneles M6/M7/M10; 11/11 relaciones botón/panel quedan identificables para aria-controls. Sin cambios JS. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-103 / MAN-UX-NAV-103 | Checkpoint de inicio para estandarizar enlaces de retorno al inicio del módulo; se define #inicio-modulo y etiqueta clara. Sin cambios HTML en este commit. |

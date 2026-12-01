@@ -565,3 +565,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - 11/11 botones y paneles continúan adyacentes; main.js asigna aria-controls a partir del ID del panel.
 - Pruebas: M6 3/3, M7 5/5, M10 3/3 paneles con ID; cero duplicados.
 - No se modificó JavaScript.
+
+
+### MAN-UX-NAV-078 — destino canónico de enlaces de retorno
+- Estado: destino decidido; implementación iniciada tras MAN-CP-UX-AUD-103.
+- Añadir id="inicio-modulo" al header de M1–M10.
+- Estandarizar los 19 enlaces back-to-top (16 rotos y 3 válidos de M1) a href="#inicio-modulo" y etiqueta "↑ Volver al inicio del módulo".
+- Mantener el enlace superior "← Volver al Índice Principal" hacia ../index.html.
+- No cambiar navegación lateral, acordeones ni contenido técnico.
+- Respaldos: blobs M1–M10 registrados en MAN-UX-NAV-103.
+- Pruebas: 10/10 headers con ID único; 19/19 enlaces al destino; cero fragmentos rotos; sin cambios en links al portal. Browser test real pendiente.
