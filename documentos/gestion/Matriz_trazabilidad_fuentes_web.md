@@ -997,3 +997,19 @@ Muestreo parcial; no es auditoría WCAG completa ni cubre todos los estados.
 | M8 | h1 25 → h4 35 | Revisar jerarquía |
 
 El h2 del sidebar antecede al h1 principal en M1–M10; validar con landmarks/lector de pantalla antes de decidir cambios.
+
+
+## MAN-CP-UX-AUD-078 — destinos de retorno
+| Archivo | Enlaces `#intro_manual_borrador_i` | Destino local |
+|---|---:|---|
+| M1 | 3 | Existe; resuelven |
+| M2 | 3 | No existe |
+| M3 | 1 | No existe |
+| M4 | 4 | No existe |
+| M5 | 4 | No existe |
+| M7 | 1 | No existe |
+| M8 | 1 | No existe |
+| M9 | 2 | No existe |
+| Portal index | — | No tiene `intro_manual_borrador_i` ni `contenido-manual` |
+
+Total: 19 enlaces; 16 sin destino. Definir destino canónico antes de corregir.

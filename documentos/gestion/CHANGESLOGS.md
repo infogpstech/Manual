@@ -418,3 +418,6 @@
 
 
 | 2026-12-01 | M2/M3/M4/M5/M7/M8; matriz | MAN-CP-UX-AUD-077 / MAN-UX-SEM-077 | Se precisan líneas de saltos h1–h6 y encabezados extensos en M3; se registra orden sidebar h2 antes de h1 principal. Sin cambios HTML; mapa semántico y validación asistiva pendientes. |
+
+
+| 2026-12-01 | M1–M9, `index.html`, `assets/css/style.css`; matriz | MAN-CP-UX-AUD-078 / MAN-UX-NAV-078 | Se confirma que 16 de 19 enlaces «Volver al Índice» no resuelven localmente; el portal no contiene los IDs de destino y CSS conserva selector sin elemento. Sin cambios; destino canónico pendiente. |

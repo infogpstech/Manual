@@ -1579,3 +1579,7 @@ Se calcularon relaciones de contraste de colores principales en `style.css`: tex
 | M8 | h1 → h4 | línea 25 a 35 |
 
 El h2 del sidebar precede al h1 del contenido en los diez módulos. La corrección debe considerar landmarks y orden de lectura, sin rebajar encabezados indiscriminadamente. Sin cambios HTML.
+
+
+### MAN-UX-NAV-078 — enlaces de retorno sin destino
+Se localizaron 19 enlaces `#intro_manual_borrador_i`: tres en M1 resuelven; 16 en M2/M3/M4/M5/M7/M8/M9 no tienen destino local. El portal index no contiene ese ID ni `contenido-manual`; el selector CSS `#contenido-manual` no corresponde a un elemento existente. No se debe enlazar a ese fragmento hasta crear un destino real. Definir si el retorno va al portal `../index.html` o a un ancla de módulo y unificar etiqueta/destino. Sin cambios.

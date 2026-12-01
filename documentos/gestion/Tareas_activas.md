@@ -390,3 +390,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Separar texto descriptivo y subtítulos que actualmente están dentro de elementos h4 (M3 líneas 101, 141, 237, 275 y 295).
 - Normalizar M5/M8, donde se salta directamente de h1 a h4, y los saltos h1→h3 de M2/M3/M4/M7.
 - Validar outline, navegación por encabezados y orden de lectura con lector de pantalla; no modificar títulos técnicos sin cotejo editorial.
+
+
+### MAN-UX-NAV-078 — destino canónico de «Volver al Índice»
+- **Estado:** 16 enlaces rotos confirmados; destino semántico pendiente.
+- Definir si el control vuelve al portal principal o al inicio/índice del módulo; unificar la etiqueta para que describa la acción.
+- Si se elige el portal, usar ruta relativa correcta `../index.html` sin fragmento inexistente. Si se elige ancla, crearla y verificarla primero.
+- Corregir los 16 enlaces en M2/M3/M4/M5/M7/M8/M9; conservar y revisar los tres enlaces de M1.
+- Retirar o corregir el selector CSS `#contenido-manual` solo cuando exista una tarea de estilo autorizada; no crear un ID ficticio.
