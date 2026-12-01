@@ -33,3 +33,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-017 — accesibilidad de imágenes
 - Ocho imágenes técnicas/documentales carecen de alt (M3:2, M4:5, M7:1); inspeccionar antes de describir. Diez iconos de warning con alt vacío se consideran decorativos si redundantes al texto. IDs duplicados no detectados en módulos. Conteo M1 anterior descartado como incompleto.
+
+
+## MAN-UX-AUD-018 — reduced motion
+- `navigation.js` y `main.js` usan `scrollIntoView` smooth explícito; no consultan `prefers-reduced-motion`. Añadir lógica y verificar normal/reducido. No se modificó JS.
