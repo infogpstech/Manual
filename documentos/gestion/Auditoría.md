@@ -1538,3 +1538,20 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Inventario de `assets/images/`: 84 imágenes; 82 aparecen referenciadas desde index.html/M1–M10. Activos sin referencia HTML localizada: `intro_manual_borrador_i_1.png`, `tracklink_logo.png`. No se concluye que sean prescindibles; revisar CSS, JS y documentación histórica antes de eliminarlos.
 - Imágenes informativas sin alt: M3: `m1_inspeccion_de_vehiculo_21.png` (línea 281), `m1_inspeccion_de_vehiculo_22.png` (284); M4: `m2_empalmes_3.png` (126), `m2_empalmes_6.png` (152), `m2_uso_de_terminales_remachables_2.png` (204), `m2_uso_de_terminales_remachables_4.png` (219), `m2_uso_de_terminales_remachables_7.png` (228); M7: `m2_configuracion_del_relee_4.png` (157).
 - Los activos no se abrieron visualmente, por lo que la redacción de alt queda pendiente hasta inspección individual. No se modificó HTML ni se borraron recursos.
+
+
+### MAN-SRC-074 — correspondencia visual de recepción e inspección
+**Fuente:** `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx`, diapositivas 5–13; destinos M2/M3.
+
+| Fuente | Correspondencia web | Resultado |
+|---|---|---|
+| Diap. 5 — área de trabajo: estacionamiento, puertas, tránsito/personas, inactividad, encendido | M2: espacio alrededor del vehículo y apertura de puertas; M3: disponibilidad/condición para encender | Parcial; no se encontró lista equivalente completa |
+| Diap. 6 — lista de inspección interior | M3: texto y figuras 16–19 | Parcial; texto no explicita empaques, techo ni palanca |
+| Diap. 7 — pertenencias, daños/faltantes y evidencia | M3: flujo menciona registro fotográfico/firma; orden y anomalías se registran | Parcial; falta procedimiento explícito de inventario/evidencia |
+| Diap. 8 — freno parking, transmisión neutral/P, freno/embrague, encendido y testigos | M3: neutral para mecánicos, freno/embrague y testigos | Parcial; P automático no explícito y Smart Key sigue contradictorio en PDF |
+| Diap. 9 — testigos | M3: imagen 11 y registro de testigos | Presente |
+| Diap. 10 — funciones eléctricas | M3: imágenes 14/15 y registro de funciones | Presente temáticamente |
+| Diap. 11–12 — inspección física interior/exterior | M3: imágenes 16–19 y 21–22, texto de revisión | Parcial en detalle interior; exterior presente, alt faltante en 21/22 |
+| Diap. 13 — comunicación y firma | M3: informar, solicitar contacto, firma e inicio | Presente |
+
+No se modificó contenido. No se validó procedimiento Smart Key ni transmisión con fuente OEM.

@@ -946,3 +946,16 @@ Las figuras fuente se inspeccionaron visualmente; los PNG web no se abrieron en 
 | Imágenes informativas sin alt | 8: M3 (2), M4 (5), M7 (1) |
 
 La inspección visual de los ocho PNG y el rastreo de referencias CSS/JS a los dos activos no utilizados quedan pendientes. No se eliminó ningún archivo.
+
+
+## MAN-CP-UX-AUD-074 — recepción e inspección visual
+| Fuente | Ubicación web | Estado |
+|---|---|---|
+| Área de trabajo, diap. 5 | M2/M3 | Parcial; cotejar los cinco criterios |
+| Inspección interior, diap. 6/11 | M3 texto + imágenes 16–19 | Parcial; faltan detalles textuales |
+| Pertenencias/daños/evidencia, diap. 7 | M3 flujo general y orden de trabajo | Parcial; no hay procedimiento explícito |
+| Encendido/transmisión, diap. 8 | M3 | Parcial; falta P para automáticos; Smart Key pendiente OEM |
+| Testigos, diap. 9 | M3 imagen 11 | Presente |
+| Funciones eléctricas, diap. 10 | M3 imágenes 14/15 | Presente temáticamente |
+| Inspección exterior, diap. 12 | M3 imágenes 21/22 y texto | Presente; alt pendiente |
+| Comunicación, diap. 13 | M3 | Presente |

@@ -406,3 +406,6 @@
 
 
 | 2026-12-01 | `assets/images/`, M3/M4/M7, index.html; matriz | MAN-CP-UX-AUD-073 / MAN-UX-IMG-073 | Inventario: 84 activos, 82 referenciados y 2 sin referencia HTML localizada; identificadas las 8 imágenes informativas sin alt por archivo/línea. Sin cambios de recursos; inspección visual y rastreo CSS/JS pendientes. |
+
+
+| 2026-12-01 | PPTX Módulo 1 diapositivas 5–13; M2/M3; matriz | MAN-CP-UX-AUD-074 / MAN-SRC-074 | Cotejo visual de recepción: área de trabajo, pertenencias/evidencia e inspección interior parciales; testigos, funciones, exterior y comunicación presentes; se mantiene falta de P automático y conflicto Smart Key. Sin cambios HTML. |

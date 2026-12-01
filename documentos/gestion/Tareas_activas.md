@@ -360,3 +360,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Inspeccionar las ocho imágenes informativas sin alt listadas en MAN-UX-IMG-073 y redactar descripciones concretas que comuniquen el propósito/contenido visual, sin inventar detalles.
 - Verificar si `intro_manual_borrador_i_1.png` y `tracklink_logo.png` se usan desde CSS, JS, documentación o material de marca antes de decidir conservar, mover o eliminar.
 - Realizar respaldo antes de cambios de HTML/activos y validar rutas/alt tras la edición.
+
+
+### MAN-SRC-074 — recepción: área, pertenencias y evidencia
+- **Estado:** cotejo visual completado; ajuste editorial pendiente.
+- Comparar M2 con los cinco criterios de seguridad del área de diapositiva 5 y completar solo los que falten con evidencia de fuente.
+- Evaluar ampliar M3 para documentar pertenencias visibles, daños/faltantes y evidencia fotográfica previa a la intervención; diferenciarlo del paso genérico ya existente de registro fotográfico/firma.
+- Completar la lista de inspección interior (empaques de puertas, techo y palanca) y la posición P para automáticos tras revisión del procedimiento.
+- Resolver Smart Key únicamente con fuente OEM o responsable técnico; no inferir el número de pulsaciones.
+- Inspeccionar los PNG web 16–19 y 21–22 antes de ajustar alt o reubicar figuras.
