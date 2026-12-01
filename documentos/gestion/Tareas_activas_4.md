@@ -41,3 +41,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-019 — accordion/panel
 - Comprobación textual aproximada: 29 acordeones en M1–M10, no se detectó asociación control/panel cuestionable. Confirmar DOM y comportamiento con browser real. Sin cambios.
+
+
+## MAN-UX-AUD-020 — jerarquía headings
+- Auditoría estática h1–h6 detecta sidebar h2 antes del h1 principal, saltos de niveles (M2/M3/M4/M7 h1→h3; M5/M8 h1→h4), uso h5 en M7 y texto de contenido embebido en heading M3. Normalizar, separar sidebar/landmark y comprobar lector de pantalla. No se modificó HTML.
