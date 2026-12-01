@@ -1,0 +1,31 @@
+# Tareas activas — continuación 4
+
+Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta continuación evita superar el límite normativo de 10,000 caracteres.
+
+## MAN-UX-AUD-014 — inventario estructural M1–M10
+- Conteo estático de encabezados, acordeones, imágenes y atributos alt en los diez módulos.
+- M3: 22 imágenes, 2 sin alt; M4: 16, 5 sin alt; M7: 7, 1 sin alt.
+- M6, M8, M9 y M10 presentan estructura relativamente escasa y requieren cotejo de cobertura (no expansión automática).
+- Conteos son preliminares; el parser de imágenes de M1 produjo conteo incompleto.
+- Sin cambios a módulos.
+
+## MAN-UX-AUD-015 — enlaces de retorno
+- 16 enlaces con hash `#intro_manual_borrador_i` no encontrado: M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1), M9 (2).
+- navegación.js intercepta TOC, pero no estos links.
+- Verificación estática no detectó archivos relativos ausentes en árbol; falta browser/network test.
+- Acción: reemplazar por destino existente y verificar.
+
+## MAN-UX-AUD-016 — responsive CSS
+- Tablas: falta wrapper/overflow explícito global; revisar una por una.
+- Acordeones: revisar wrapping y overflow de títulos largos.
+- Figuras: validar float/secuencia y orden de lectura.
+- reduced-motion: JS smooth-scroll no consulta preferencia de forma explícita.
+- Contraste, teclado, lector de pantalla, scroll y viewport real pendientes.
+- No se modificó CSS ni JS.
+
+## Continuidad de auditoría
+- Auditar el manual como una sola fuente continua, sin asignar módulos por nombres de fragmentos.
+- Cotejar el restante de Parte II–VI y figuras, formularios, tablas y referencias; completar matriz global.
+- Resolver contradicciones técnicas con fuente OEM/validación interna; no inventar ni editar procedimientos riesgosos.
+- Corregir links/alt/estructura editorial únicamente después de confirmar destino/imagen y respaldo.
+- Auditoría real de Android, navegador escritorio, zoom, lector de pantalla y WCAG sigue pendiente por ausencia de entorno de prueba.
