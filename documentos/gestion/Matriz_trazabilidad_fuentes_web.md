@@ -616,3 +616,15 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | DOCX Partes II–VI en GitHub | fetch_file devuelve texto vacío; binario no expuesto | SHA/ruta y hallazgos/extractos previos | Materializar/convertir a PDF o extracción legible para cotejo exhaustivo |
 | Biblioteca de archivos | búsquedas no localizaron DOCX/PDF originales | Presentaciones auxiliares | No usar presentaciones como sustituto; recuperar fuente original |
 | Visuales/figuras originales | acceso parcial | Algunos recortes/figuras revisados anteriormente | Inspección visual individual y alt/captions |
+
+
+### MAN-UX-AUD-026 — Panel móvil: semántica modal/foco
+| Observación | Acción |
+|---|---|
+| Panel fijo con backdrop y trap de foco manual, pero sin semántica de diálogo/modal declarada; cierre por overlay no restaura foco | Revisar role/modal, anuncio lector, conjunto de foco, restauración en todos los cierres y pruebas reales; no dar por validado solo por análisis estático |
+
+### MAN-UX-AUD-027 — reduced motion en scroll JS
+| Script | Hallazgo | Acción |
+|---|---|---|
+| `navigation.js` | hash-scroll con `scrollIntoView` smooth explícito | Respetar `prefers-reduced-motion` |
+| `main.js` | `openSection` con smooth explícito | Compartir helper/condición de scroll |
