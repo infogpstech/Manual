@@ -97,3 +97,9 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente: `Modulo 1.pdf`, página impresa 26, apartado 4 e infografía.
 - M3 no cubre como control previo los ocho componentes enumerados, las pertenencias visibles del cliente ni el registro fotográfico obligatorio de anomalías/daños/faltantes en la orden.
 - Diferenciar inspección visual inicial de revisión física posterior; incorporar lista y evidencia fotográfica tras cotejar la secuencia completa. Sin cambios funcionales en esta fase.
+
+
+## MAN-UX-AUD-033 — completar inspección física exterior
+- Fuente: `Modulo 1.pdf`, página impresa 31, sección 10.2 e infografía.
+- M3 incluye carrocería, faros, retrovisores, insignias y llantas, pero no explicita revisión de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con rayones/golpes y luces de freno/reversa.
+- Completar lista exterior y registro en orden de trabajo, después de cotejar con la fuente primaria completa. Sin cambios funcionales en auditoría.
