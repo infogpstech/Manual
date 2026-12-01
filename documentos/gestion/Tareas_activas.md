@@ -782,7 +782,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-PRESABERES-002 — completar jerarquía fuente de presaberes en M1
 - **Fase:** recuperación editorial basada en fuente.
-- **Estado:** implementación en curso.
+- **Estado:** implementación y revisión estática completadas; QA real pendiente.
 - **Hallazgo:** M1 omite los apartados I.1.1–I.1.4 del DOCX Parte I, aunque contiene material suplementario posterior.
 - **Alcance:** incorporar fielmente definición del sistema de rastreo, fundamentos de funcionamiento, componentes del sistema en el vehículo y diferenciación de usos, antes del material suplementario ya existente.
 - **Restricciones:** no eliminar ni reescribir el contenido SMS/GPS vs. rastreador; no añadir instrucciones de instalación, valores eléctricos ni procedimientos no presentes en la fuente.
