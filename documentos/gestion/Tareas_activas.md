@@ -590,3 +590,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Confirmados diez destinos de header, 19 enlaces de retorno uniformes y diez enlaces al portal preservados.
 - No se detectaron cambios fuera del alcance.
 - Browser test real pendiente; no declarar aceptación runtime.
+
+
+### MAN-UX-NAV-075 — foco después de navegación desde TOC
+- Estado: auditoría completada; implementación iniciada tras MAN-CP-UX-AUD-106.
+- Enfocar destino después de cerrar sidebar en navegación TOC del mismo módulo.
+- Para hash a panel, enfocar botón accordion previo; para heading/destino no naturalmente enfocable, añadir tabindex=-1 y enfocarlo sin scroll adicional.
+- Aplicar al hash inicial, recarga, hashchange y popstate, incluyendo navegación entre módulos.
+- Mantener Escape/toggle restaurando foco al toggle y clic exterior sin forzar retorno.
+- Preservar aviso role=status ante fallos de fetch.
+- Respaldo: navigation.js c4c2c163b1f7ee7c815a0ca1c50a5dff0385e79f.
+- Pruebas: sintaxis JS, simulación de destino panel/heading, inspección de llamadas focus; browser real pendiente.

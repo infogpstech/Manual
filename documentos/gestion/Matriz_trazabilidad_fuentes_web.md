@@ -1284,3 +1284,16 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Texto de retorno | Uniforme y preciso |
 | Contenido técnico | Sin cambios |
 | Browser test | Pendiente |
+
+
+## MAN-CP-UX-AUD-106 — flujo de foco TOC
+| Evento | Comportamiento actual | Comportamiento previsto |
+|---|---|---|
+| Abrir menú | Foco al primer enlace | Mantener |
+| Escape/toggle cerrar | Foco vuelve al toggle | Mantener |
+| Clic exterior | closeMenu() sin restauración | Mantener foco del control pulsado |
+| TOC mismo módulo | Sidebar cierra; foco queda en enlace oculto | Enfocar botón/destino resuelto |
+| TOC otro módulo | Recarga; hash se resuelve sin foco | Enfocar destino al cargar |
+| Hash inicial/recarga | Abre panel y desplaza | Abrir, desplazar y enfocar |
+| Atrás/adelante | Abre/desplaza | Abrir, desplazar y enfocar |
+| Fetch fallido | Aviso role=status | Mantener aviso y su accesibilidad |

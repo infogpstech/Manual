@@ -1760,3 +1760,17 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - No se detectan cambios al contenido técnico, al TOC ni a los acordeones.
 - **Resultado:** Code Review favorable; diff coherente con MAN-UX-NAV-078.
 - **Límite:** no se ejecutó navegador real para verificar desplazamiento/scroll restoration.
+
+
+### MAN-UX-NAV-106 — auditoría de foco tras navegación TOC
+- Fecha: 2026-12-01. Archivo: assets/js/navigation.js.
+- openMenu() mueve foco al primer enlace; Escape y el botón toggle llaman closeMenu(true) y devuelven foco al toggle.
+- El clic exterior llama closeMenu() sin restaurar foco; se conserva este comportamiento para no quitar foco al control pulsado.
+- El clic en un enlace TOC llama closeMenu() antes de navegar. En el mismo módulo, después de pushState se ejecuta navigateToHash() sin mover foco; el foco puede quedar en un enlace dentro del sidebar que acaba de ocultarse en móvil.
+- En enlaces a otro módulo, el documento se recarga y el hash inicial se resuelve, pero navigateToHash() tampoco enfoca el destino.
+- navigateToHash() abre paneles para hashes a panel/botón y ahora también para headings hijos (M3), pero solo desplaza la vista.
+- Los errores de fetch sí generan un aviso role=status; no debe perderse ni ocultarse al implementar foco.
+- **Decisión:** al resolver navegación TOC/hash, enfocar el destino lógico después de cerrar el sidebar: botón accordion si el hash apunta al panel; destino mismo si es heading u otro elemento. Añadir tabindex=-1 solo a destinos no naturalmente enfocables y usar focus({preventScroll:true}).
+- Aplicar a clic del TOC mismo módulo, carga inicial con hash, hashchange y popstate. No restaurar foco al toggle en clic exterior; mantener Escape/toggle con restauración.
+- Respaldo: navigation.js blob c4c2c163b1f7ee7c815a0ca1c50a5dff0385e79f.
+- Estado: auditoría y diseño completados; sin cambios JS en este commit.

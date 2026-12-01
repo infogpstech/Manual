@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-076 — contraste de colores de texto principales
-- Fecha: 2026-12-01. Se calcularon relaciones de contraste de muestras de colores declarados en `assets/css/style.css` mediante fórmula WCAG sRGB.
-- Texto principal #25282b sobre fondo #f3f4f5: 13.46:1; texto sobre superficie blanca: 14.82:1; texto muted #646a70 sobre blanco: 5.47:1; heading #3f454b sobre blanco: 9.70:1; enlace #333b42 sobre blanco: 11.38:1; texto blanco sobre botón #454b50: 8.84:1; texto de advertencia #51452f sobre #faf7ef: 8.75:1.
-- Muestras calculadas superan 4.5:1 para texto normal. No se verificaron todos los estados hover/focus/disabled, colores dinámicos, imágenes, ni cada combinación de componentes.
-- **Estado:** muestreo estático favorable; no equivale a auditoría WCAG completa ni reemplaza inspección visual/lector de pantalla. Sin cambios CSS.
-- **Siguiente:** completar verificación de contraste de estados interactivos y componentes secundarios; después pruebas de teclado/lector de pantalla cuando haya navegador real.
-
-
 ### MAN-CP-UX-AUD-077 — detalle de jerarquía de encabezados
 - Fecha: 2026-12-01. Se registraron ubicaciones y niveles de los saltos h1–h6 detectados en seis módulos.
 - M2: h1 línea 25 → h3 línea 62.
@@ -262,3 +254,14 @@
 - Sin cambios de contenido técnico ni de navegación lateral.
 - Browser test real pendiente para scroll y restauración de posición.
 - Siguiente: continuar con el siguiente hallazgo P1 del backlog UX.
+
+
+### MAN-CP-UX-AUD-106 — inicio de corrección de foco TOC
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: cd04ce15d613689ec6751b1ace638526cdd39e67.
+- Auditoría navigation.js: abrir menú enfoca primer enlace; Escape/toggle restaura foco al toggle; clic exterior no restaura; navegación TOC cierra sidebar pero deja foco en enlace oculto; hash inicial/popstate tampoco enfocan destino.
+- Decisión: enfocar botón accordion cuando el hash apunta al panel; enfocar heading/destino en otros casos, añadiendo tabindex=-1 solo si hace falta.
+- Mantener clic exterior sin restauración, Escape/toggle con restauración y aviso role=status.
+- Respaldo: navigation.js c4c2c163b1f7ee7c815a0ca1c50a5dff0385e79f.
+- Plan: Plan_implementacion_UX018.md.
+- Estado: checkpoint de inicio; sin cambios JS.
+- Siguiente: implementar el foco tras cierre del sidebar y verificar rutas de hash, recarga, historial y error de fetch mediante pruebas estáticas/simuladas.
