@@ -226,7 +226,7 @@ document.addEventListener("DOMContentLoaded", () => {
         link.textContent = button.textContent.trim().replace(/\s+/g, " ");
         item.appendChild(link);
         if (number === 3) {
-          const subheadings = page.querySelectorAll(".panel h3[id][data-toc-label], .panel h4[id][data-toc-label]");
+          const subheadings = page.querySelectorAll(".panel h2[id][data-toc-label], .panel h3[id][data-toc-label], .panel h4[id][data-toc-label]");
           if (subheadings.length) {
             const sublist = document.createElement("ul");
             sublist.className = "toc-sublist";

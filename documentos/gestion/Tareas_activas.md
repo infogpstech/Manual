@@ -385,7 +385,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-SEM-077 — normalización semántica de headings
-- **Estado:** auditoría de seis módulos y navegación completada; plan aprobado; implementación pendiente.
+- **Estado:** implementación estática completada en MAN-120; Code Review y validación runtime pendientes.
 - Normalizar jerarquía h1/h2/h3/h4 en M2/M3/M4/M5/M7/M8 sin modificar textos técnicos.
 - M2: convertir siete h3 de secciones principales a h2.
 - M3: convertir encabezados de secciones principales a h2; mantener «Formulario de Tracklink» como h3 subordinado; separar descripciones y subtítulos que hoy están dentro de siete encabezados.

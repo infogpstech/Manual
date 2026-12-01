@@ -52,3 +52,12 @@ Los blobs anteriores a la implementación, recuperables en la rama:
 
 ## Aceptación
 La jerarquía semántica no presenta saltos en los seis módulos; los textos técnicos se conservan; el sub-TOC M3 mantiene sus diez enlaces; pruebas estáticas y Code Review favorables.
+
+
+## Resultado de implementación — MAN-120
+- Se aplicó el mapa semántico en los seis módulos y se amplió el selector del sub-TOC M3.
+- La comparación de texto visible normalizado contra los blobs de respaldo fue idéntica en los seis HTML.
+- Todos los IDs y data-toc-label permanecen en el mismo orden y con los mismos valores.
+- Los diez headings con data-toc-label de M3 continúan detectables; selector ahora incluye h2/h3/h4.
+- No se modificó CSS ni el contenido técnico.
+- Pruebas estáticas PASS. Code Review y runtime/browser pendientes.

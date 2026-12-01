@@ -40,9 +40,9 @@
      - Pin 87a: Salida normalmente cerrada (NC). Cuando el relay está desactivado, este pin está conectado al pin 30, permitiendo el flujo de corriente por defecto.
      - Pin 85: Tierra (negativo). Este pin se conecta a tierra y permite que el relay funcione adecuadamente cuando recibe señal de activación.
      - Pin 86: Activación del relay (positivo). Recibe una señal de corriente para activar el relay y cambiar el estado de los pines 87 y 87a.
-      <h3>
+      <h2>
        Operación Detallada del Relé (Relay) de 5 Pines
-      </h3>
+      </h2>
       <p>
        El relé es un interruptor electromecánico fundamental para el corte de ignición. Su funcionamiento se basa en una bobina que, al ser energizada, genera un campo magnético que mueve un contacto físico.
       </p>
@@ -129,9 +129,9 @@
      Funcionamiento:
      En este caso en particular podemos observar que el pin 85 y pin 30 ya no comparten un puente, lo que significa que la alimentación bobina debe ser independiente, recomendablemente un positivo constante. Otra observación es la inversión de los pines 30 y 87a los cuales la dirección cambia, donde el pin 30 solía ser la corriente que entraba al relay ahora es la que sale, y lo mismo para el pin 87a.
      Es importante tener en cuenta que tanto la señal que entra al relay como la señal de salida deben de ser correctamente señalizadas para no confundir los cables que salen del llavín con la señal que va al encendido, esto se puede realizar con solo retirar un poco del aislante de uno de los cables que salen de los pines 30 y 87a.
-      <h3>
+      <h2>
        Estrategias de Inmovilización
-      </h3>
+      </h2>
       <ul>
        <li>
         <strong>
@@ -185,21 +185,21 @@
     </button>
     <div class="panel" id="m2_identificacion_de_los_cables">
      <div class="text-block">
-      <h3>
+      <h2>
        Identificación Técnica de Conductores y Señales
-      </h3>
+      </h2>
       <p>
        La correcta identificación de las líneas eléctricas y de señal es un paso crítico para garantizar una instalación segura, funcional y profesional. El técnico debe utilizar siempre equipo de medición adecuado (multímetro digital o probador de línea automotriz) y seguir estrictamente los protocolos para prevenir fallos en los sistemas electrónicos del vehículo.
       </p>
-      <h4>
+      <h3>
        1. Identificación del Cable de Alimentación Positiva Constante (+12V)
-      </h4>
+      </h3>
       <p>
        Es fundamental localizar un conductor que suministre un voltaje constante de 12V directamente desde la batería o un punto de distribución principal. Se debe asegurar que este voltaje no desaparezca ni inmediatamente ni varios minutos después de apagar el vehículo (evitando líneas con retardo o temporizadas).
       </p>
-      <h5>
+      <h4>
        Procedimiento recomendado para vehículos con sistema de cierre centralizado (Central Lock):
-      </h5>
+      </h4>
       <ol>
        <li>
         Apagar el vehículo y retirar la llave del interruptor de encendido.
@@ -251,18 +251,18 @@
         Líneas de red CAN (CAN Bus) o sistemas de comunicación multiplexada.
        </li>
       </ul>
-      <h4>
+      <h3>
        2. Identificación del Cable de Apertura de Seguros
-      </h4>
+      </h3>
       <p>
        Muchos vehículos modernos incorporan sistemas de Central Lock avanzados donde la señal de apertura de seguros puede variar sustancialmente dependiendo de si el vehículo se encuentra encendido o apagado.
       </p>
       <p>
        Para identificar correctamente el cable de apertura funcional con el vehículo apagado, debe realizarse el mismo procedimiento de simulación de cierre y espera (Sleep Mode) utilizado para localizar la alimentación constante.
       </p>
-      <h5>
+      <h4>
        Procedimiento de verificación de doble estado:
-      </h5>
+      </h4>
       <p>
        Una vez que haya identificado el cable funcional con el vehículo apagado, realice la siguiente validación:
       </p>
@@ -280,9 +280,9 @@
       <p>
        Si el cable deja de funcionar cuando el vehículo está encendido, será necesario repetir el procedimiento de búsqueda con el vehículo en marcha para identificar la segunda línea de apertura necesaria para este estado.
       </p>
-      <h5>
+      <h4>
        Consideraciones importantes sobre la conexión:
-      </h5>
+      </h4>
       <ul>
        <li>
         <strong>
@@ -310,9 +310,9 @@
        </strong>
        Durante las pruebas de apertura con el vehículo encendido, es posible que la alarma del vehículo se active mientras el vehículo permanece apagado. En esos casos, únicamente será necesario presionar dos veces el botón de apertura de seguros del control remoto para desactivar nuevamente la alarma.
       </p>
-      <h4>
+      <h3>
        3. Identificación de Señales en el Interruptor de Encendido (Llavín)
-      </h4>
+      </h3>
       <p>
        Para la correcta conexión de las funciones de ignición y bloqueo de motor, identifique los siguientes cables en el interruptor principal:
       </p>
@@ -355,9 +355,9 @@
      </div>
     </div>
     <section class="text-block">
-     <h3>
+     <h2>
       Procedimientos de Identificación de Señales
-     </h3>
+     </h2>
      <button class="accordion" type="button">
       7.1. Identificación de Ignición (IGN)
      </button>

@@ -539,3 +539,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX023.md, checkpoint.md | MAN-CP-UX-AUD-119 / MAN-UX-SEM-077 | Auditoría de jerarquía de headings en M2/M3/M4/M5/M7/M8; se documenta normalización sin reescritura de contenido y preservación del sub-TOC M3. |
+
+
+| 2026-12-01 | modulos/modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html, modulo8.html, assets/js/navigation.js, Auditoría.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX023.md, checkpoint.md | MAN-CP-UX-AUD-120 / MAN-UX-SEM-120 | Se normaliza jerarquía h1–h4 en seis módulos, se separan descripciones/subtítulos de headings en M3 y se conserva su sub-TOC. |

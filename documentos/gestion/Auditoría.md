@@ -1932,3 +1932,16 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 **Dependencia de navegación:** navigation.js líneas 228–243 genera diez subenlaces de M3 desde headings con id y data-toc-label en paneles. La consulta actual es `.panel h3[id][data-toc-label], .panel h4[id][data-toc-label]`; incluir h2 es necesario al promover las dos secciones h3 a h2.
 **CSS:** style.css define jerarquía visual global h1/h2/h3/h4; no contiene reglas específicas de heading para módulos ni exige conservar niveles incorrectos. No se requiere cambio CSS.
 **Restricciones:** conservar literalmente textos, IDs y data-toc-label; no modificar contenido técnico ni procedimientos eléctricos. No hay cotejo editorial/OEM disponible para reescribir títulos.
+
+
+### MAN-UX-SEM-120 — resultado de normalización de headings
+- M2: 7 secciones principales pasan de h3 a h2.
+- M3: 2 headings principales h3→h2; 7 headings principales h4→h2; «Formulario de Tracklink» h4→h3. Se separan siete subtítulos a h3 y dos descripciones introductorias a párrafos.
+- M4: 3 secciones principales h3→h2.
+- M5: 7 secciones de herramientas/materiales h4→h2.
+- M7: 4 secciones principales h3→h2, 3 subsecciones h4→h3 y 3 subapartados h5→h4.
+- M8: «Tabla de Fallas Comunes» h4→h2.
+- navigation.js amplía el selector del sub-TOC M3 a h2/h3/h4.
+- Pruebas estáticas PASS: texto visible idéntico en los seis HTML; IDs y data-toc-label preservados; tags heading balanceados; 10/10 headings M3 siguen identificables para el sub-TOC; no se modificó CSS.
+- M3 mantiene el orden original de lectura; las descripciones se trasladaron fuera del elemento heading sin reescritura.
+- Code Review y validación de navegador/lector de pantalla pendientes.

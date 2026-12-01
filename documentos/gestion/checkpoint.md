@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-090 — disponibilidad de extracción de fuentes II–VII
-- Fecha: 2026-12-01. Se revisó `.github/workflows/extraccion-fuentes.yml`.
-- El workflow extrae DOCX/PDF de `documentos/fuentes/`, texto y medios, y publica artifact `fuentes-extraidas`; está configurado con `workflow_dispatch` y push solo cuando cambia el propio archivo del workflow en la rama de trabajo.
-- Las herramientas GitHub disponibles en esta sesión permiten lectura y cambios de repositorio, pero no exponen acción de dispatch de workflow. No se modificó el workflow ni se hizo un commit artificial para dispararlo.
-- **Impacto:** no se puede ejecutar la extracción de fuentes II–VII desde esta sesión; continúa la limitación documentada en A.
-- **Siguiente:** solicitar/usar un canal autorizado para ejecutar manualmente el workflow y descargar `fuentes-extraidas`; luego cotejar los DOCX/PDF con M2–M10 y medios visuales.
-
-
 ### MAN-CP-UX-AUD-091 — inventario real de fuentes del repositorio
 - Fecha: 2026-12-01. Se consultó el árbol Git completo de la rama de trabajo.
 - Se confirma que los originales II–VII existen en `documentos/fuentes/`: DOCX II (23,084,740 B), III (19,950,742 B), IV (22,324,821 B), V (23,977,682 B), VI (22,243,863 B), VII (12,177,399 B), además de `Manual Borrador.pdf` (13,957,866 B).
@@ -281,3 +273,14 @@
 - navigation.js debe incluir h2 en el selector de sub-TOC M3 para conservar los diez enlaces. CSS no requiere cambios.
 - Estado: auditoría y plan completados; no se modificó código.
 - Siguiente: implementar los cambios semánticos delimitados y ejecutar pruebas estáticas/diff.
+
+
+### MAN-CP-UX-AUD-120 — implementación semántica de headings
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 045f454baeff707203540cc24d054bc5fce4a0b8.
+- Se normalizaron encabezados en M2/M3/M4/M5/M7/M8 conforme al plan UX023.
+- M3: siete headings de sección promovidos a h2; siete subtítulos separados a h3; «Formulario de Tracklink» queda h3. Las dos descripciones largas se separaron en párrafos.
+- M2: 7 h3→h2. M4: 3 h3→h2. M5: 7 h4→h2. M7: 4 h3→h2, 3 h4→h3, 3 h5→h4. M8: 1 h4→h2.
+- navigation.js incluye h2 en el selector del sub-TOC M3.
+- Pruebas PASS: texto visible normalizado idéntico en los seis HTML; IDs/data-toc-label preservados; tags heading balanceados; 10/10 headings M3 siguen detectables; CSS sin cambios.
+- Code Review y prueba runtime de navegador/lector de pantalla pendientes.
+- Siguiente: Code Review del diff y ejecutar validaciones automáticas disponibles.
