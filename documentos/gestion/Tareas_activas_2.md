@@ -41,3 +41,12 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Reactivación:** IX está ausente como flujo web; diferenciar unidad vigente/descontinuada, autoridad, compatibilidad y registro.
 - **Diagnóstico:** M8 solo contiene dos filas frente a las fallas X.1–X.3.4b. Fuente tiene numeración duplicada 2.4 y un punto de lista vacío; se menciona pin 85 en diagnóstico que debe cotejarse con M7.
 - **Siguiente:** continuar la auditoría de la primera parte de Parte VII (líneas 1–141) y mapear todos los medios; luego continuar Partes I–VI.
+
+
+
+### MAN-SRC-011-D — periféricos y requisitos generales de instalación (avance)
+- **Estado:** cotejadas las líneas 1–141 de Parte VII contra M2, M4, M5, M7, M9 y M10.
+- **Brechas:** procedimiento completo de parlante, buzzer, sensor de temperatura y combustible no está publicado; requisitos generales de seguridad, alimentación, tierra, tendido, antena, accesorios y aceptación están repartidos o parciales.
+- **Riesgos:** micrófono sin consentimiento/aviso de ocupantes ni política de audio; ubicaciones superiores deben verificarse contra airbags; imagen de sondeo de conectores y uso de probador incandescente requieren límites; relés/bloqueo continúan bloqueados por contradicciones y validación OEM.
+- **Editorial fuente:** frase incompleta de sensor de temperatura (línea 52), frase extensa en parlante (19) y cierre de normas con puntuación deficiente (141).
+- **Siguiente:** seguir con el cotejo de Partes I–VI requisito por requisito, y continuar revisando imágenes/tablas de cada parte.
