@@ -1741,3 +1741,12 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - **Etiqueta canónica:** "↑ Volver al inicio del módulo". Se estandarizarán los 19 enlaces, incluidos los tres funcionales de M1.
 - Respaldos: M1 51446f4188d0d9e626b831a55058bad96f0f7aa4; M2 d3acf55dfe4ea8251b3b6b25ecfb6e8ca290bd32; M3 e2d8fe8b445c7eeeb23d45dc4a074ed7e7010d6d; M4 8c90cdbe299b30d57b2770b34f26e6d1f03f50c3; M5 5b6f1db4d4b1f0edb8f27c985e194a2535e05f7e; M6 354a8466a28de07ab83b97fcf60440199f6efbf0; M7 c3b0133cbba949a228151b8864bd3707105a7296; M8 25476828928eac614a90b8e045059f59a9bb9b60; M9 e235a5298bce7586a6b067bdb007c2046e1f3178; M10 caf65ced21aa8950f2bff0695bd1b6483aa4e6ea.
 - Estado: auditoría y decisión completadas; sin cambios HTML en este commit.
+
+
+### MAN-UX-NAV-104 — implementación de destinos de retorno
+- Se añadió id="inicio-modulo" al header de M1–M10.
+- Se actualizaron los 19 enlaces inferiores: 16 que tenían el fragmento roto y tres de M1 que ya funcionaban con un destino anterior.
+- Todos los enlaces inferiores apuntan ahora a #inicio-modulo y muestran "↑ Volver al inicio del módulo".
+- Los diez enlaces superiores "← Volver al Índice Principal" conservan ../index.html.
+- Verificación estática: 10/10 headers con ancla; 19/19 enlaces inferiores al destino canónico; 10/10 enlaces al portal intactos; cero referencias residuales a #intro_manual_borrador_i en href.
+- No se modificó texto técnico ni navegación lateral. No se ejecutó navegador real.

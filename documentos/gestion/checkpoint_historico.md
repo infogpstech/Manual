@@ -1312,3 +1312,17 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Se detallaron las 8 imágenes informativas sin atributo alt: M3 líneas 281 (`m1_inspeccion_de_vehiculo_21.png`) y 284 (`m1_inspeccion_de_vehiculo_22.png`); M4 líneas 126 (`m2_empalmes_3.png`), 152 (`m2_empalmes_6.png`), 204 (`m2_uso_de_terminales_remachables_2.png`), 219 (`m2_uso_de_terminales_remachables_4.png`) y 228 (`m2_uso_de_terminales_remachables_7.png`); M7 línea 157 (`m2_configuracion_del_relee_4.png`).
 - No se inspeccionaron visualmente los ocho PNG en esta pasada; no se redactan alt por inferencia del nombre de archivo.
 - **Estado:** inventario estático; sin eliminación ni cambios de alt. Siguiente: inspeccionar individualmente los ocho PNG, redactar alt descriptivo basado en contenido visual y verificar los dos activos no referenciados antes de cualquier limpieza.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-074 — cotejo visual recepción e inspección
+- Fecha: 2026-12-01. Inspeccionadas visualmente diapositivas 5–13 de `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx` y cotejadas con M2/M3.
+- **Área de trabajo:** diapositiva 5 presenta vehículo estacionado, apertura de puertas, ausencia de tránsito/personas, inactividad y capacidad de encendido. M2 contiene indicaciones de espacio alrededor del vehículo y apertura de puertas; la correspondencia es parcial, ya que no se localizaron todos los cinco criterios como lista equivalente.
+- **Interior/pertenencias:** diapositiva 6 enumera tablero, paneles/cubiertas, empaques de puertas, asientos/alfombrado, consola, techo, palanca y parabrisas. M3 imágenes 16–19 ilustran habitáculo, tablero/asientos y elementos de herramientas; el texto no explicita empaques, techo ni palanca. Diapositiva 7 añade pertenencias, daños/faltantes y evidencia; M3 tiene el paso genérico «Registro Fotográfico y Firma de Conformidad» y registro de anomalías, pero no desarrolla inventario de pertenencias ni evidencia fotográfica como procedimiento.
+- **Encendido:** diapositiva 8 exige transmisión en neutral o P según tipo. M3 solo explicita neutral para mecánicos; CP-067 permanece vigente. La fuente PDF mantiene discrepancia Smart Key (una/dos pulsaciones); no se resuelve por la presentación visual.
+- **Testigos/funciones:** diapositivas 9–10 se corresponden temáticamente con M3 imágenes 11, 14 y 15 y su texto de registro; no se clasifican como ausentes.
+- **Interior/exterior:** diapositiva 11 se corresponde parcialmente con M3 imágenes 16–19 y texto; diapositiva 12 con imágenes 21–22 y texto de carrocería/luces/componentes externos. Las dos imágenes exteriores siguen sin alt (MAN-UX-IMG-073).
+- **Comunicación:** diapositiva 13 se corresponde con M3: informar observaciones, solicitar contacto, firma y autorización de inicio.
+- **Estado:** revisión visual de fuente completada; no se modificó M2/M3 ni imágenes. PNG web no se inspeccionaron individualmente.
+- **Siguiente:** revisar en M2 los criterios restantes de seguridad del área y definir si el paso de pertenencias/evidencia requiere ampliar M3; mantener pendiente validación de transmisión y Smart Key por fuente OEM.

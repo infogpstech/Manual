@@ -491,3 +491,6 @@
 
 
 | 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-103 / MAN-UX-NAV-103 | Checkpoint de inicio para estandarizar enlaces de retorno al inicio del módulo; se define #inicio-modulo y etiqueta clara. Sin cambios HTML en este commit. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-104 / MAN-UX-NAV-104 | Se estandarizan 19 enlaces de retorno al inicio de cada módulo; 10 anclas de header y 10 enlaces al portal preservados. |
