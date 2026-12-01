@@ -1503,3 +1503,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Corrección de estado:** las fuentes II–VII no están ausentes; el problema es que el conector no permite extraer/leer estos binarios de forma útil. La vía definida es `extraccion-fuentes.yml`, pero falta ejecutar el dispatch.
 - Se añadió el inventario y la aclaración a `Consolidacion_prioridades_UX.md`.
 - **Siguiente:** ejecutar workflow de extracción por UI/API autorizada, descargar artifact y comparar texto/medios con M2–M10.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-092 — profundidad del índice lateral en M3
+- Fecha: 2026-12-01. Se cotejó la lógica de TOC (`navigation.js` consulta solo `.accordion`) con la estructura de M1–M10.
+- M3 contiene un único acordeón para todo el bloque «7. Protocolo de Inspección y Recepción del Vehículo», con subsecciones internas, 11 bloques de texto y 22 imágenes. El TOC lateral solo ofrece ese único enlace y no permite saltar a los subtemas internos.
+- M8 también tiene un solo acordeón, pero su contenido es breve (una tabla); no se clasifica igual de prioritario.
+- **Impacto:** navegación profunda limitada y desplazamiento largo dentro de M3, especialmente en móvil.
+- **Estado:** hallazgo UX confirmado por estructura/código; sin cambios. Siguiente: definir si se divide M3 en acordeones por etapas o si el TOC incorpora encabezados internos con IDs estables, cuidando no duplicar contenido ni alterar el orden fuente.

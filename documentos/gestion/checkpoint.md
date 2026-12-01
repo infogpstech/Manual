@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-092 — profundidad del índice lateral en M3
-- Fecha: 2026-12-01. Se cotejó la lógica de TOC (`navigation.js` consulta solo `.accordion`) con la estructura de M1–M10.
-- M3 contiene un único acordeón para todo el bloque «7. Protocolo de Inspección y Recepción del Vehículo», con subsecciones internas, 11 bloques de texto y 22 imágenes. El TOC lateral solo ofrece ese único enlace y no permite saltar a los subtemas internos.
-- M8 también tiene un solo acordeón, pero su contenido es breve (una tabla); no se clasifica igual de prioritario.
-- **Impacto:** navegación profunda limitada y desplazamiento largo dentro de M3, especialmente en móvil.
-- **Estado:** hallazgo UX confirmado por estructura/código; sin cambios. Siguiente: definir si se divide M3 en acordeones por etapas o si el TOC incorpora encabezados internos con IDs estables, cuidando no duplicar contenido ni alterar el orden fuente.
-
-
 ### MAN-CP-UX-AUD-093 — reduced-motion también en openSection
 - Fecha: 2026-12-01. Se amplió la revisión de movimiento a `assets/js/main.js`.
 - La función global `openSection(id)` también llama `panel.scrollIntoView({behavior:"smooth", block:"start"})` sin consultar `prefers-reduced-motion`. Por tanto, el hallazgo de CP-071 no se limita a `navigation.js`.
@@ -287,3 +279,13 @@
 - Navegador real y lector de pantalla pendientes como validación transversal UX013; no se declara prueba runtime.
 - MAN-UX-SEM-077 queda completada en implementación y Code Review; queda la validación transversal pendiente.
 - Siguiente: continuar con siguiente tarea P2 verificable, MAN-UX-SEM-080 (bloques vacíos) y activos sin referencia.
+
+
+### MAN-CP-UX-AUD-122 — inicio de limpieza de contenedores vacíos
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: e0356c7322283d5c29a6caa4dc1a62329148a8b4.
+- Auditoría MAN-UX-SEM-080 completada: tres bloques `.text-block` vacíos, M2 línea 300 y M5 líneas 166/289.
+- CSS existente confirma margen 12px y clearfix; bloques no contienen contenido ni aportan función. Los márgenes de imagen y back-to-top mantienen separación tras retirarlos.
+- Respaldos M2/M5 y hashes de activos registrados en Auditoría.md y Plan_implementacion_UX024.md.
+- tracklink_logo.png tiene cuatro usos en dos presentaciones, pero ruta rota; no es huérfano y queda en MAN-UX-AUD-039. intro_manual_borrador_i_1.png no tiene referencias activas; se conserva.
+- Estado: auditoría/plan completados; sin cambios HTML en este commit.
+- Siguiente: eliminar solo los tres contenedores y ejecutar comparación estática.

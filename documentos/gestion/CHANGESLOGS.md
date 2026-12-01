@@ -545,3 +545,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Plan_implementacion_UX023.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-121 / MAN-UX-SEM-121 | Code Review favorable de normalización semántica; GitHub Pages build/deploy success; navegador/lector de pantalla queda pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Tareas_activas.md, Plan_implementacion_UX024.md, checkpoint.md | MAN-CP-UX-AUD-122 / MAN-UX-SEM-080 | Auditoría confirma tres contenedores vacíos redundantes; se documenta uso real/rutas rotas de tracklink_logo y conservación de activo sin referencias. |

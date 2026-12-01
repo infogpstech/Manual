@@ -1960,3 +1960,25 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Pruebas: texto visible normalizado idéntico; IDs/data-toc-label idénticos; tags balanceados; cero saltos de nivel en secuencia de headings de main; cero IDs duplicados; diez headings M3 detectables.
 - GitHub Pages build/deploy run 46722001446: success.
 - **Resultado:** Code Review favorable. La tarea puede avanzar; la validación runtime queda registrada como pendiente transversal UX013.
+
+
+### MAN-UX-SEM-080 — auditoría de contenedores vacíos y activos sin referencia
+**Respaldos (blob SHA):**
+- modulos/modulo2.html: 9f1eddc84869067b0fa7b3e48a9ba32941a7be60
+- modulos/modulo5.html: bbe944894028125ea4d1ddc103b6a3d866b16bbc
+- assets/images/intro_manual_borrador_i_1.png: 5fa839ee32a4824a3bf0deff6cd08198eee15549 (35,379 bytes)
+- assets/images/tracklink_logo.png: edb1904e3faba5bbe11601f6a2dd030dad4ce012 (2,883 bytes)
+**Contenedores vacíos confirmados:**
+| Archivo | Línea | Elemento | Contexto |
+|---|---:|---|---|
+| modulos/modulo2.html | 300 | `<div class="text-block"></div>` vacío | Después de la última imagen del panel de modelos GV; antes del cierre del panel. |
+| modulos/modulo5.html | 166 | `<div class="text-block"></div>` vacío | Después de imagen de prevención de accidentes; antes de back-to-top. |
+| modulos/modulo5.html | 289 | `<div class="text-block"></div>` vacío | Después de imagen de desmontaje del tablero; antes de back-to-top. |
+- Los tres elementos contienen solo espacios/saltos de línea y no tienen hijos, texto, atributos adicionales ni contenido oculto.
+- style.css aplica `.text-block { margin: 12px 0; }` y clearfix mediante `.panel:after,.text-block:after`; los bloques vacíos agregan margen y clearfix sin aportar contenido.
+- En M5, back-to-top ya dispone de `margin:20px 0`; la imagen anterior conserva su margen base. No se requiere CSS nuevo.
+**Activos:**
+- `tracklink_logo.png` sí tiene cuatro referencias HTML en Capacitacion_Tecnica_GPS.html y Plantilla.html (dos por archivo), con ruta `../images/tracklink_logo.png`. El directorio raíz `images/` no existe; el activo está en `assets/images/`. No es un activo huérfano; el defecto de ruta pertenece a MAN-UX-AUD-039.
+- `intro_manual_borrador_i_1.png` no tiene referencias en index, módulos M1–M10, CSS, JS ni las dos presentaciones activas; aparece solo en registros de auditoría/gestión. No hay evidencia suficiente para eliminarlo ni atribuirle una función actual. Se conserva.
+- Se inspeccionaron los 60 archivos de texto versionados (HTML/CSS/JS/Markdown/TXT/YML) para localizar ambas cadenas; no se encontraron usos activos adicionales.
+**Decisión:** eliminar únicamente los tres contenedores vacíos; no modificar, mover ni borrar imágenes. Corregir la ruta del logo queda fuera de alcance y continúa en MAN-UX-AUD-039.
