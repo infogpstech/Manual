@@ -378,3 +378,10 @@
 - **Hallazgo:** rangos 367–464, 465–481, 806–829, 830–855 y 856–880 aparecen en más de un bloque. Se mantienen notas de ampliación que recapitulan contenido; falta distinguir claramente matriz consolidada de historial de auditoría.
 - **Acción:** mantener una matriz consolidada por ID/estado/evidencia, preservando notas históricas por separado.
 - **Sin cambios de matriz.**
+
+
+### MAN-CP-UX-AUD-025 — límite de fuentes
+- **Fecha:** 2026-11-30. Se intentó fetch de DOCX Parte II–VI por GitHub y búsquedas de Library.
+- **Resultado:** DOCX devolvió contenido vacío por acceso binario; Library search no localizó originales. Hay extractos y revisiones previas, pero no se acredita cotejo exhaustivo de cada página/figura del DOCX original.
+- **Bloqueo:** recuperar fuentes en formato accesible para finalizar auditoría completa. No afirmar cierre total hasta revisar material fuente restante.
+- **Sin cambios a HTML/fuentes.**
