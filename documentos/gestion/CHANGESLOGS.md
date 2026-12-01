@@ -158,3 +158,6 @@
 
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-005 | Registrada revisión estructural del módulo 4: saltos de numeración y cinco imágenes sin alt; no se modificó contenido técnico. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-005 | Añadidas acciones para inspeccionar activos gráficos y cotejar la secuencia del módulo 4 con la fuente. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-006 | Registrada auditoría editorial/estructural de módulos 5 y 6: frase interrumpida por figura, jerarquía de subtítulos, bloques vacíos y cobertura breve del desmontaje. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-006 | Añadidas tareas de cotejo de fuente y mejora semántica para módulos 5 y 6; sin cambios en los HTML. |
