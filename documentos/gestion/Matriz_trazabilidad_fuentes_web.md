@@ -682,3 +682,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Fuente | Evidencia | Estado en M3 | Requisito derivado |
 |---|---|---|---|
 | `Modulo 1.pdf`, página impresa 28, advertencia de sección 7 | Revisar componentes eléctricos, reportar a cliente/superior/encargado y registrar en orden | Se conservan revisión y registro; falta la comunicación al responsable | Restituir la instrucción de informar los hallazgos antes de la instalación |
+
+
+### MAN-UX-AUD-037 — M3 / numeración de inspección interior
+| Fuente | Evidencia | Estado en M3 | Requisito derivado |
+|---|---|---|---|
+| `Modulo 1.pdf`, página impresa 30, secciones 9.1 y 9.2 | Dos apartados consecutivos: condiciones generales y revisión de herramientas | M3 rotula los apartados I y III; falta II | Corregir el salto de numeración y verificar consistencia global |
