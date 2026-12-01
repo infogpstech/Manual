@@ -296,3 +296,5 @@
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-030 | Inspección de `image-layout.js`; funcionamiento estático descrito y pruebas visuales pendientes. Sin cambios. |
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-031 | Cotejo de M3 con PDF auxiliar, página impresa 25: se registró omisión del paso «Asegurar el área de trabajo» y sus cinco verificaciones. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-032 | Cotejo de M3 con PDF auxiliar, página impresa 26: cobertura parcial de inspección interior; faltan componentes, pertenencias y evidencia fotográfica explícita. Sin cambios funcionales. |
