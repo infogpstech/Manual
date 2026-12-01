@@ -274,3 +274,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** inspección de encabezados e inventario de imágenes ejecutados; cambios de contenido pendientes.
 - **Hallazgos:** numeración 10/12/13/20 con saltos no verificados contra la fuente; cinco de 16 imágenes sin alt, asociadas a empalme, encintado y terminales.
 - **Pendientes:** inspeccionar visualmente los cinco activos, redactar alt solo con evidencia visual, cotejar secuencia y contenido técnico con la fuente. No renumerar ni alterar recomendaciones de cableado por inferencia.
+
+### MAN-SRC-006 — módulos 5 y 6: estructura y cobertura
+- **Módulo 5:** reconstruir la frase cortada por la ubicación de una imagen; convertir subtemas en encabezados semánticos; revisar contenedores vacíos y encabezados sin desarrollo; validar el texto de identificación visual/táctil de cables.
+- **Módulo 6:** cotejar los tres apartados existentes con la fuente; ampliar solo si la fuente respalda el contenido. Revisar criterios de parada, fijaciones, conectores, organización de piezas y comprobación final. No incorporar procedimientos universales no documentados.
+- **Estado:** hallazgos registrados; no se modificó contenido en esta pasada.
