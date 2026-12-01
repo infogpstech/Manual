@@ -68,3 +68,7 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 ### MAN-SRC-011-N — M3, exterior y comunicación
 - Se completó la lectura del tramo final de M3: inspección exterior, comunicación, firma y comienzo de instalación. Registrar imágenes sin alt y problemas de secuencia/semántica.
 - Continuar auditoría de fuentes y módulos, cobertura y calidad visual, sin modificar contenido técnico hasta validar el origen.
+
+
+### MAN-UX-AUD-014 — siguiente fase
+- Revisar consistencia estructural de diez módulos y enlaces/recursos, verificar conteos visuales, cotejar cobertura con fuente continua y definir correcciones editoriales seguras. No inferir aceptación de pruebas no realizadas.
