@@ -878,3 +878,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Restricciones:** no reemplazar formularios oficiales sin validar vigencia; no publicar imágenes con datos personales; no mover ni duplicar assets por similitud temática; no convertir formatos vectoriales/propietarios de forma destructiva.
 - **Aceptación:** matriz completa y visualmente validada, ubicación por sección, alt text, permisos y vigencia confirmados; cambios con respaldo, comparación inversa y revisión estática.
 - **Auditoría:** MAN-UX-RECEPTION-IMG-009 en Auditoría.md. Respaldos previos de la documentación en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009/.
+
+
+### Avance MAN-UX-RECEPTION-IMG-009A — formularios y testigos
+- Se confirma image11.jpeg → m1_inspeccion_de_vehiculo_4.png; image12.png e image13.png son duplicados y corresponden a m1_inspeccion_de_vehiculo_5.png.
+- Se confirma image25.png → m1_inspeccion_de_vehiculo_11.png (testigos) e image26.png → m1_inspeccion_de_vehiculo_12.png (habitáculo).
+- No se localizan equivalentes exactos para image14 (proceso de recepción), image15 (identidad del vehículo), image19 (llave/control), image20 (pedal), image22 (selector) e image24 (botón Smart Key). Los collages image27–30 tienen cobertura parcial en assets _14/_15, pendiente comparación completa.
+- El formulario anotado image11 contiene datos de muestra que deben confirmarse como ficticios antes de cualquier redistribución del archivo original.
