@@ -2449,3 +2449,12 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 - Se incorporaron en `modulos/modulo1.html` los cuatro párrafos íntegros de la introducción del PDF maestro, p. 5, dentro de una sección semántica visible antes del primer acordeón. No se reescribió ni resumió el texto fuente.
 - Verificación estática posterior: sección presente; frase inicial y cierre de fuente presentes; ubicada antes del primer acordeón; 0 IDs duplicados. El conteo global de párrafos M1 incluye los párrafos previos y no se usa como conteo aislado de la introducción.
 - La prueba visual real en navegador y la revisión responsive siguen pendientes; la tarea no se cierra.
+
+
+## MAN-UX-PRESABERES-002 — cotejo de presaberes M1 con DOCX Parte I — 2026-12-01
+| Archivo | Líneas / sección | Hallazgo | Dependencias | Impacto |
+|---|---|---|---|---|
+| modulos/modulo1.html | 113–247; acordeón «1. Control documental y presaberes» | El encabezado de presaberes existe, pero el HTML omite las secciones fuente 1.1 «¿Qué es el Sistema de Rastreo GPS?», 1.2 «Fundamentos de Funcionamiento», 1.3 «Componentes del Sistema en el Vehículo» y 1.4 «Diferenciación de Usos». El contenido comienza directamente con ejemplos SMS y material suplementario, sin desarrollar esos cuatro apartados fuente. | DOCX «Manual Borrador_parte I.docx.txt», secciones I, 1.1–1.4; estructura actual del panel M1. | Brecha de cobertura formativa y pérdida de secuencia conceptual inicial. La incorporación debe conservar el material adicional ya existente y no alterar procedimientos eléctricos. |
+| documentos/gestion/respaldo/2026-12-01_MAN-UX-PRESABERES-002/modulos__modulo1.html | Archivo completo | Respaldo exacto previo a la implementación; blob original `d43cc6d5cd886573de047c7fa82b4ed67e538f44`. | MAN-UX-PRESABERES-002 | Permite comparación inversa y reversión controlada. |
+
+**Alcance autorizado:** incorporar únicamente el texto fuente 1.1–1.4 dentro del panel de presaberes, antes del material suplementario actual. Mantener sin cambios la tabla de versiones, SMS, GPS vs. rastreador, glosario y demás módulos. No añadir afirmaciones técnicas nuevas.
