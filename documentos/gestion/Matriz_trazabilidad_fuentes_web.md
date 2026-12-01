@@ -1192,3 +1192,11 @@ Artifact local del commit eed0e2e; compare confirma que HTML/CSS/JS no cambiaron
 | `index.html` | Navegación | Solo navigation.js | No crear dependencia de main.js |
 
 Respaldo previo: main.js `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
+
+## MAN-CP-UX-AUD-097 — resultado de reduced-motion
+| Archivo | Cambio | Verificación |
+|---|---|---|
+| assets/js/navigation.js | navigateToHash consulta matchMedia y usa auto/smooth | Compilación V8; simulación reduce/no-preference |
+| assets/js/main.js | openSection conserva su API global y consulta matchMedia | Compilación V8; simulación reduce/no-preference |
+
+Diff delimitado: una llamada de scroll modificada por archivo. Sin pruebas de navegador real.

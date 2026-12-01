@@ -514,3 +514,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Alcance:** actualizar únicamente el argumento `behavior` de `scrollIntoView` en `main.js:openSection` y `navigation.js:navigateToHash`: `auto` con preferencia reduce y `smooth` en caso contrario.
 - **Respaldos:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
 - **Pruebas:** sintaxis JS, simulación de ambas preferencias y comparación de diff. Browser test real sigue pendiente.
+
+### MAN-UX-A11Y-093 — resultado de implementación
+- Estado: implementación estática completada; validación de navegador pendiente.
+- Ambos puntos de entrada (navigation.js:navigateToHash y main.js:openSection) seleccionan auto con prefers-reduced-motion: reduce y smooth sin esa preferencia.
+- openSection se conserva como función global de compatibilidad.
+- Pruebas: ambos scripts compilan en V8; simulación reduce/no-preference pasa.
+- Pendiente: validar hash, TOC y desplazamiento en navegador autorizado; no declarar aceptación runtime.

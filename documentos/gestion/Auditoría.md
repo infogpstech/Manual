@@ -1673,3 +1673,11 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - **Cambio autorizado:** consultar `window.matchMedia("(prefers-reduced-motion: reduce)")` de forma independiente en ambos scripts; seleccionar `auto` para reduce y `smooth` en caso contrario. No modificar el resto de los flujos.
 - **Respaldo:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
 - **Estado:** auditoría completa; sin cambios de código en este checkpoint. Inicio de implementación documentado en `Plan_implementacion_UX014.md`.
+
+### MAN-UX-A11Y-097 — implementación de reduced-motion
+- Fecha: 2026-12-01. Se modificaron únicamente las dos llamadas scrollIntoView auditadas.
+- navigation.js:navigateToHash: behavior es auto si prefers-reduced-motion: reduce y smooth en caso contrario.
+- main.js:openSection(id): se conserva la función global y aplica la misma selección de comportamiento.
+- Comparación: un reemplazo exacto en cada archivo; no se alteraron hash, apertura de paneles, listeners, foco, sidebar ni CSS.
+- Pruebas: compilación sintáctica V8 de ambos archivos sin errores; simulación reduce → auto y no-preference → smooth.
+- No se ejecutó navegador real. Runtime, teclado y scroll real siguen pendientes de entorno autorizado.

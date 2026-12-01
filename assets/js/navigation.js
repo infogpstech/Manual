@@ -117,7 +117,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         panel.style.display = "block";
       }
     }
-    requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "start" }));
+    requestAnimationFrame(() => { const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; target.scrollIntoView({ behavior, block: "start" }); });
   }
   function updateActiveLink() {
     toc.querySelectorAll("a[aria-current]").forEach(link => link.removeAttribute("aria-current"));

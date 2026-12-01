@@ -33,3 +33,11 @@ No modificar hash, apertura de paneles, foco, listeners, sidebar, CSS ni conteni
 
 ## Aceptación
 Ambos caminos respetan reduced-motion; no se elimina la función global; diff mínimo; sintaxis y pruebas simuladas aprobadas; documentación y checkpoint actualizados.
+
+## Resultado de implementación — 2026-12-01
+- main.js:openSection y navigation.js:navigateToHash consultan prefers-reduced-motion.
+- Reduce selecciona auto; sin reduce selecciona smooth.
+- La función global openSection se conserva.
+- Compilación sintáctica V8 de ambos archivos: PASS.
+- Simulación de preferencias: reduce → auto; no-preference → smooth: PASS.
+- No se ejecutó browser test real; permanece pendiente de entorno autorizado.
