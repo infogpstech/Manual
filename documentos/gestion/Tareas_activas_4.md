@@ -109,3 +109,8 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente: `Modulo 1.pdf`, página impresa 37, apartado 4.4.
 - No se encontró el contenido ni medidas equivalentes en M1–M10. Faltan las reglas de higiene durante el trabajo y el protocolo de limpieza/verificación antes de devolver el vehículo.
 - Incorporar el apartado en la secuencia fuente, sin resumir las medidas de cuidado de superficies y retiro de residuos. Sin cambios funcionales en auditoría.
+
+
+## MAN-UX-AUD-035 — consolidación pendiente de estilos del título de portada
+- La inspección estática confirma que la regla final centra el H1 y que el HTML conserva las dos líneas solicitadas, pero `.cover-copy h1` y el subtítulo se redefinen en varios bloques CSS (líneas 53–65 y 97–102).
+- Consolidar reglas sin cambiar el resultado visual y validar con navegador/capturas en escritorio, tablet y móvil. Sin edición funcional durante auditoría.
