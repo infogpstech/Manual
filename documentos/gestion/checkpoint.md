@@ -1,13 +1,3 @@
-### MAN-CP-UX-AUD-098 — inicio de navegación profunda M3
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 468432a84bf1540060c3e5984fbdccc2dce7fd85.
-- Se verificó que el último commit es MAN-UX-A11Y-097; la rama continúa separada de main y main no se modifica.
-- Auditoría de M3, navigation.js y style.css: un acordeón contiene dos h3 y siete h4; el TOC solo indexa acordeones; los headings internos no tienen IDs estables.
-- Se define añadir nueve destinos internos, etiquetas data-toc-label y sublista TOC para M3; navigateToHash abrirá el panel ancestro antes del scroll.
-- Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
-- Plan: Plan_implementacion_UX015.md.
-- Estado: checkpoint de inicio; no se modifica código en este commit.
-- Siguiente: implementar el TOC secundario y apertura del panel contenedor, probar IDs, destinos y sintaxis.
-
 ### MAN-CP-UX-AUD-099 — implementación de navegación profunda M3
 - Fecha: 2026-12-01. Commit de inicio: 974cb594d37793d23caf9e6ae4bbe856c3a0189a. Rama: redesign/manual-ux-2026-11-30.
 - Se asignaron IDs estables y data-toc-label a diez headings del panel M3 (dos h3 y ocho h4). Se corrige el conteo de CP098, que indicó siete h4.
@@ -299,3 +289,14 @@
 - GitHub Pages build/deploy run 46724558028: success.
 - Validación real de viewports y lector de pantalla pendiente; no se declara aceptación runtime.
 - Siguiente: continuar con revisión de accesibilidad visual de gráficos/texto incrustado y cerrar pendientes transversales solo con entorno autorizado.
+
+
+### MAN-CP-UX-AUD-128 — inicio de inspección visual de imágenes
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: ea83d0034c22a56c4123233d33457969f212704d.
+- Inventario: 84 PNG, 34,768,748 bytes.
+- Contraste CSS de interfaz revisado; falta inspección de textos y etiquetas incrustadas en recursos gráficos.
+- Workflow actual copia ocho PNG; plan UX026 lo ampliará temporalmente a 84 con manifiesto SHA-256 y retención de cinco días.
+- No se modificarán ni eliminarán originales; el artifact servirá solo para inspección.
+- Browser/lector de pantalla real sigue pendiente.
+- Estado: auditoría y plan completados; sin cambios en workflow en este commit.
+- Siguiente: ampliar extracción y ejecutar workflow en la rama de trabajo.

@@ -2061,3 +2061,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Texto, imágenes, links e IDs M1 preservados; CSS balanceado y sin reglas duplicadas.
 - GitHub Pages build/deploy run 46724558028: success.
 - **Resultado:** Code Review favorable. No requiere cambios adicionales de código.
+
+
+### MAN-UX-A11Y-128 — preparación de inspección visual de imágenes con texto
+- El inventario de `assets/images/` contiene 84 PNG, 34,768,748 bytes en total.
+- La auditoría de color CSS ya cubre estados de interfaz; quedan gráficos y texto incrustado en imágenes, que requieren inspección de los originales.
+- El workflow `.github/workflows/extraccion-fuentes.yml` (blob e4458224038fe1da4569e4bd7dcd5cb92385fd8b) actualmente copia ocho PNG seleccionados y genera manifiesto SHA-256. Se ampliará temporalmente la extracción a los 84 PNG para inspección completa.
+- El artifact existente incluye extracción DOCX/PDF y medios; sumar 34.8 MB de PNG mantiene el alcance razonable. El artifact se conserva cinco días y no altera archivos fuente.
+- Plan de inspección: crear hojas de contacto por módulo/categoría, revisar individualmente diagramas con texto, tablas incrustadas, etiquetas de cables, advertencias y gráficos; registrar legibilidad a escala, contraste y contexto.
+- No se editarán, recomprimirán, reemplazarán ni eliminarán imágenes durante la inspección. Las recomendaciones se separarán de cambios que requieren aprobación técnica/editorial.
+- No se puede confirmar legibilidad a 320/375 px sin navegador; se registrará como límite de la inspección de archivo.

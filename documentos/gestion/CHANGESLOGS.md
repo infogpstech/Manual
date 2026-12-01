@@ -563,3 +563,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Plan_implementacion_UX025.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-127 / MAN-UX-A11Y-127 | Code Review favorable de tabla responsive y contraste; GitHub Pages build/deploy success; viewport/lector de pantalla pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX026.md, checkpoint.md | MAN-CP-UX-AUD-128 / MAN-UX-A11Y-128 | Se prepara extracción temporal de 84 PNG para auditar legibilidad y contraste de textos incrustados. |
