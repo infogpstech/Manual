@@ -2591,3 +2591,12 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 | modulos/modulo3.html | 175–240 | M3 sí incluye confirmación de identidad, verificación general del vehículo, testigos, funciones eléctricas y aspectos/funcionalidades con figuras; estos bloques se conservan. | M3 actual y DOCX Parte II. | Evitar duplicar contenido ya cubierto. |
 
 **Alcance autorizado:** complementar la aproximación con solicitud de documentos, añadir un bloque breve de aseguramiento del área antes de inspeccionar y distinguir el encendido con llave mecánica y Smart Key. No solicitar retener documentos originales ni agregar datos no previstos. En Smart Key, seguir la indicación de la fuente (freno y embrague si corresponde) sin improvisar pasos de activación. Conservar el contenido existente de inspección y testigos.
+
+
+### Verificación MAN-UX-RECEPTION-008 — 2026-12-01
+- Implementación en M3: commit `983a17eeae5af89225a95ffaa54a24f0de42e04b`; blob final `b8fbcc451c257f4f72717790eb32787bea5bc7bd`.
+- Se añade solicitud de llaves/control y documentos de identificación del vehículo; un paso de aseguramiento del área de trabajo; y la distinción entre encendido con llave mecánica y Smart Key.
+- Comparación inversa: PASS; al revertir exactamente las tres modificaciones, M3 coincide byte por byte con el respaldo `effac4bb0a0086f22d79bf775b9fd8a3912ff59b`.
+- Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, imágenes de inspección existentes preservadas y contenido de testigos/funciones eléctricas mantenido.
+- Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
+- No se afirma prueba de navegador ni build Pages; QA global queda pendiente.
