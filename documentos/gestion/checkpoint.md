@@ -326,3 +326,9 @@
 - **Hallazgo:** sidebar h2 «Contenido del manual» precede h1 principal; M2/M3/M4/M7 saltan h1→h3; M5/M8 h1→h4; M7 utiliza h5; M3 h4 contienen texto explicativo; M6/M9/M10 tienen estructura de encabezados escasa.
 - **Acción:** separar estructura del sidebar y contenido, normalizar headings semánticos, convertir texto de encabezados largos en cuerpo/listas y cotejar módulos escasos. Validar con lector de pantalla/browser.
 - **Sin cambios HTML.** Análisis estático, no WCAG test.
+
+
+### MAN-CP-UX-AUD-021 — índice lateral y granularidad
+- **Fecha:** 2026-11-30. Revisión de selector de temas en navigation.js y granularidad de M3.
+- **Hallazgo:** el TOC solo extrae botones accordion. M3 agrupa recepción, inspección y comunicación en un único bloque, por lo que no permite navegación directa a subetapas internas.
+- **Acción:** evaluar anchors internos selectivos para bloques largos; no sobrecargar índice ni mapear archivos fuente a módulos por fragmentación. Sin cambios.
