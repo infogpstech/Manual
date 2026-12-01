@@ -1122,3 +1122,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - La navegación granular depende de hashes/IDs de accordion, no de encabezados internos. Esto dificulta saltar a partes largas, especialmente móvil y lector de pantalla, aunque no es necesariamente un defecto en módulos breves.
 - Acción: diseñar anchors/TOC internos selectivos para bloques largos, sin saturar el índice y sin crear módulos según fragmentos fuente. Validar orientación/scroll.
 - Sin cambios JS/HTML.
+
+
+### MAN-UX-AUD-022 — paneles de accordion sin ID / relación aria-controls
+- Se inspeccionó cada botón accordion y el panel inmediato siguiente en M1–M10, comprobando ID del panel para que `main.js` pueda asignar `aria-controls`.
+- **Confirmado:** M6, los 3 paneles sin ID; M7, 3 de 5 paneles sin ID; M10, 3 paneles sin ID. M1–M5, M8 y M9 paneles identificados en esta revisión.
+- `main.js` solo asigna `aria-controls` si panel.id existe; los paneles sin ID no tienen relación programática de control. El script `navigation.js` sí asigna IDs a los botones accordion para TOC, pero no al panel.
+- Acción: asignar IDs únicos estables a paneles faltantes y asociar `aria-controls`; revisar consistencia de `aria-expanded`, navegación y hash.
+- Sin cambios HTML/JS; análisis estático.
