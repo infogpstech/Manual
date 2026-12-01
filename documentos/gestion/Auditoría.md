@@ -1242,3 +1242,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** la numeración transmite la impresión de que falta contenido y dificulta referenciar el procedimiento durante la capacitación.
 - **Acción requerida:** corregir «III» por «II» o normalizar las subsecciones con una numeración coherente, tras comprobar que no exista una subsección II en otra parte del módulo.
 - **Estado:** error estructural confirmado por inspección del bloque completo de M3 y cotejo con la fuente; sin cambios funcionales.
+
+
+### MAN-UX-AUD-038 — orden incorrecto de subsecciones en prevención de accidentes (M5)
+- **Ubicación:** `modulos/modulo5.html`, acordeones consecutivos alrededor de las líneas 150–177.
+- **Hallazgo:** el acordeón «9. Prevención de Accidentes» aparece antes de «8.1. Prevención de Cortocircuito y Manejo de Herramientas». La secuencia visible retrocede de 9 a 8.1 y mezcla un nivel de sección con un subapartado posterior.
+- **Impacto:** la numeración dificulta seguir el orden del procedimiento y puede generar referencias incorrectas durante la capacitación.
+- **Acción requerida:** revisar la jerarquía y el orden de los acordeones; ubicar 8.1 dentro de la sección 8 correspondiente o renumerar según la estructura final, verificando también el índice generado.
+- **Estado:** confirmado por inspección estática del HTML; no se modificó código funcional ni se realizó prueba de navegador.
