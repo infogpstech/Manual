@@ -376,3 +376,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Al navegar a un acordeón del mismo módulo desde el TOC móvil, trasladar foco de forma accesible al control/destino después de cerrar el sidebar, evitando dejar foco en un elemento oculto.
 - Definir comportamiento de foco para navegación a otro módulo y clic exterior; no forzar retorno al toggle si el usuario ya ha enfocado otro control.
 - Probar hash directo, recarga, atrás/adelante, enlaces entre módulos y fetch fallido; verificar el aviso `role=status`.
+
+
+### MAN-UX-A11Y-076 — contraste y accesibilidad visual
+- **Estado:** muestreo de colores principales favorable; revisión parcial.
+- Completar contraste de estados hover, focus, active, disabled, avisos y componentes secundarios; revisar gráficos/texto incrustado en imágenes.
+- Validar en navegador y lector de pantalla tras resolver encabezados, alt, ARIA, foco y movimiento reducido.

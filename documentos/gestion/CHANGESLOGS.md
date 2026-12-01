@@ -412,3 +412,6 @@
 
 
 | 2026-12-01 | `assets/js/navigation.js`, index.html, M1–M10; matriz | MAN-CP-UX-AUD-075 / MAN-UX-NAV-075 | Revisión de navegación: rutas generadas apuntan a diez módulos existentes; hash/historial/fetch-error están codificados. Se detecta foco potencialmente retenido en enlace oculto al navegar a acordeón del mismo módulo. Sin cambios JS; runtime pendiente. |
+
+
+| 2026-12-01 | `assets/css/style.css`; matriz | MAN-CP-UX-AUD-076 / MAN-UX-A11Y-076 | Muestreo de contraste de colores principales: todas las combinaciones revisadas superan 4.5:1; quedan estados y componentes secundarios por verificar. Sin cambios CSS; no se declara WCAG completo. |

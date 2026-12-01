@@ -1562,3 +1562,7 @@ No se modificó contenido. No se validó procedimiento Smart Key ni transmisión
 - El script maneja respuesta fetch fallida con aviso `role=status`; implementa hash inicial, `hashchange`, `popstate` y `pushState` para enlaces internos. No se ejecutaron escenarios reales.
 - **Hallazgo:** el click en un enlace del TOC cierra el menú con `closeMenu()` sin restaurar ni transferir foco. Para un enlace del mismo módulo, el sidebar móvil puede ocultarse mientras el foco sigue en su enlace; el destino recibe scroll, pero no foco. Requiere corrección accesible y prueba.
 - **Estado:** revisión estática; sin cambios JS. Hash directo, recarga, historial y fallo de fetch pendientes en navegador.
+
+
+### MAN-UX-A11Y-076 — muestreo de contraste
+Se calcularon relaciones de contraste de colores principales en `style.css`: texto #25282b/#f3f4f5 13.46:1; #25282b/blanco 14.82:1; muted #646a70/blanco 5.47:1; heading #3f454b/blanco 9.70:1; link #333b42/blanco 11.38:1; blanco/#454b50 8.84:1; advertencia #51452f/#faf7ef 8.75:1. Las combinaciones muestreadas superan 4.5:1. No se evaluaron todos los estados/colores ni se realizó auditoría WCAG completa. Sin cambios CSS.

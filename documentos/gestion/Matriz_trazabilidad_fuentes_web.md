@@ -970,3 +970,17 @@ La inspección visual de los ocho PNG y el rastreo de referencias CSS/JS a los d
 | Hash inicial/change/popstate | listeners y función navigateToHash | Implementado en código; no probado en navegador |
 | Foco tras click TOC mismo módulo | Sidebar se cierra sin restaurar/transferir foco; destino solo recibe scroll | Hallazgo pendiente |
 
+
+
+## MAN-CP-UX-AUD-076 — muestreo de contraste CSS
+| Combinación | Ratio | Resultado de muestra |
+|---|---:|---|
+| #25282b / #f3f4f5 | 13.46:1 | Supera 4.5:1 |
+| #25282b / #ffffff | 14.82:1 | Supera 4.5:1 |
+| #646a70 / #ffffff | 5.47:1 | Supera 4.5:1 |
+| #3f454b / #ffffff | 9.70:1 | Supera 4.5:1 |
+| #333b42 / #ffffff | 11.38:1 | Supera 4.5:1 |
+| #ffffff / #454b50 | 8.84:1 | Supera 4.5:1 |
+| #51452f / #faf7ef | 8.75:1 | Supera 4.5:1 |
+
+Muestreo parcial; no es auditoría WCAG completa ni cubre todos los estados.
