@@ -343,3 +343,10 @@
 - **Fecha:** 2026-11-30. Revisión de selector de temas en navigation.js y granularidad de M3.
 - **Hallazgo:** el TOC solo extrae botones accordion. M3 agrupa recepción, inspección y comunicación en un único bloque, por lo que no permite navegación directa a subetapas internas.
 - **Acción:** evaluar anchors internos selectivos para bloques largos; no sobrecargar índice ni mapear archivos fuente a módulos por fragmentación. Sin cambios.
+
+
+### MAN-CP-UX-AUD-022 — ID de paneles y ARIA
+- **Fecha:** 2026-11-30. Revisión estática de botones accordion y paneles inmediatos.
+- **Hallazgo:** paneles sin ID en M6 (3), M7 (3 de 5), M10 (3); `main.js` asigna `aria-controls` solo si ID de panel existe. En estos casos la relación de control no se genera.
+- **Acción:** añadir IDs estables y únicos y verificar ARIA en apertura/cierre, TOC/hash y lector de pantalla.
+- **Sin cambios HTML/JS.**
