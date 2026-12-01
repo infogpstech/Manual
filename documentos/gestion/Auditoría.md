@@ -1250,3 +1250,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** la numeración dificulta seguir el orden del procedimiento y puede generar referencias incorrectas durante la capacitación.
 - **Acción requerida:** revisar la jerarquía y el orden de los acordeones; ubicar 8.1 dentro de la sección 8 correspondiente o renumerar según la estructura final, verificando también el índice generado.
 - **Estado:** confirmado por inspección estática del HTML; no se modificó código funcional ni se realizó prueba de navegador.
+
+
+### MAN-UX-AUD — revisión cruzada M4–M10 (sin nuevo hallazgo)
+- Se releyeron los bloques visibles de M4, M6, M7, M8, M9 y M10, incluidos títulos de acordeones, jerarquía de encabezados, contenido textual, cantidad de imágenes y atributos `alt`.
+- Se reconfirmaron hallazgos ya registrados: M4 pinout GV300 y secuencia 10→12→13→20; M6 estructura breve y paneles sin ID; M7 contradicción 85/86 y paneles sin ID; M8 diagnóstico reducido a dos pares falla/acción; M9 advertencia HV/caso de parabrisas térmico sin procedimiento completo; M10 notas de fabricante sin referencia OEM específica.
+- No se duplican hallazgos ya existentes ni se asigna un nuevo ID. La revisión es estática; no sustituye cotejo documental ni pruebas en navegador.
+- **Siguiente:** resolver la extracción verificable de DOCX Partes II–VII y continuar la matriz de cobertura de cada módulo contra la fuente aprobada.
