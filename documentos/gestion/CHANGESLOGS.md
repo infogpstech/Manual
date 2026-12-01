@@ -323,3 +323,5 @@
 
 
 | 2026-12-01 | modulos/modulo1.html, documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_5.md, checkpoint.md | MAN-UX-AUD-040 / MAN-CP-UX-AUD-044 | Registrada inconsistencia de numeración y errata en glosario M1; revisión intermodular estática sin cambios funcionales. |
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, documentos/gestion/NORMAS_DESARROLLO.md (lectura), checkpoint.md | MAN-CP-UX-AUD-045 | Auditoría estática terminológica y de referencias cruzadas completada; sin nuevo hallazgo duplicado ni cambios funcionales. |
