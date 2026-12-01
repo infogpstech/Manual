@@ -1,15 +1,3 @@
-### MAN-CP-UX-AUD-017 — revisión de alt e IDs
-- **Fecha:** 2026-11-30. Revisión de las etiquetas img e IDs de M1–M10, diferenciando alt ausente y alt vacío.
-- **Confirmado:** ocho imágenes sin atributo alt (M3:2, M4:5, M7:1). Diez warning_icon con alt vacío, apropiado si son decorativos y la advertencia se expresa en texto. No se detectaron IDs duplicados.
-- **Corrección de método:** conteo anterior de imágenes M1 era incompleto; se retira como cifra fiable.
-- **Sin cambios.** Alt-text requiere inspección visual de recursos; browser test pendiente.
-
-
-
-
-
-
-
 ### MAN-CP-UX-AUD-018 — movimiento reducido en navegación
 - **Fecha:** 2026-11-30. Se inspeccionaron llamadas JS a scroll suave.
 - **Hallazgo:** `navigation.js` y `main.js` solicitan `scrollIntoView` con behavior smooth y no consultan explícitamente preferencia reduced-motion. CSS no sustituye la opción JS explícita.
@@ -267,3 +255,11 @@
 - No se confirma un nuevo hallazgo formal independiente en esta pasada; no se duplican incidencias de secuencia/numeración previamente registradas. Cobertura/orden global permanece pendiente de cotejo de fuente legible.
 - Inspección estática, sin navegador ni pruebas funcionales; no se modifica HTML/CSS/JS.
 - **Siguiente:** continuar auditoría de cobertura/continuidad de contenidos de M6–M10, validar relación entre secciones y detectar omisiones comprobables sin duplicar hallazgos existentes.
+
+
+### MAN-CP-UX-AUD-047 — revisión de cobertura M6–M10
+- **Fecha:** 2026-12-01. Lectura estática de M6–M10.
+- M6 (desmontaje), M8 (diagnóstico), M9 (casos especiales) y M10 (fabricantes) son muy breves en comparación con su función formativa. Esta insuficiencia y el contenido asociado ya se encuentran reflejados en hallazgos previos; se evita duplicarlos.
+- M7 concentra procedimientos y detalles técnicos de relés y señales; los riesgos/inconsistencias identificados en revisiones anteriores siguen pendientes de revisión técnica y fuente OEM. No se considera verificada la seguridad/validez de esas instrucciones.
+- Sin cotejo integral de fuentes DOCX II–VII; sin navegador. No se modifica HTML/CSS/JS.
+- **Resultado:** pasada de cobertura de M6–M10 completada, se reconfirman hallazgos existentes. Próxima fase: consolidación del mapa de cobertura, agrupación de hallazgos por dependencia/prioridad y revisión de duplicados/consistencia de registro antes de cerrar la auditoría.
