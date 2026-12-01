@@ -673,3 +673,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-CP-UX-AUD-164 | Se precisa que Pages run 46744136947 desplegó b059ea0..., que incluye el cambio M6 61588526...; el run directo de 615885... fue cancelado. |
+
+
+| 2026-12-01 | modulos/modulo1.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PRESABERES-002 | Se recuperan en M1 los apartados fuente 1.1–1.4 de presaberes desde DOCX Parte I; respaldo exacto, comparación inversa y revisión estática registrados; QA de navegador pendiente. |
