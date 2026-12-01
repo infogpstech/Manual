@@ -722,3 +722,13 @@ Consolidación en `Consolidacion_prioridades_UX.md`. Se mantiene abierto el cote
 | Library: `Modulo 1.pdf` | 37 | Imagen renderizada | Higiene y limpieza numerada 4.4 dentro del apartado de tipos de cables | Corrección editorial estructural pendiente |
 
 Las presentaciones de Módulo 1 se usaron como apoyo temático. No resuelven las discrepancias técnicas detectadas. No se presume que esta fuente corresponda a las partes II–VII del documento maestro.
+
+
+## MAN-CP-UX-AUD-053 — brechas de cobertura fuente → módulo web
+| Fuente | Destino revisado | Cobertura encontrada | Brecha / decisión pendiente |
+|---|---|---|---|
+| Library `Modulo 1.pdf`, pp. impresas 27–32 | `modulos/modulo3.html`, líneas 175–305 | Coincidencia temática en procedimiento de encendido, recepción, inspección y comunicación | Smart Key específico no reflejado; verificar si el PDF es la fuente autorizada y resolver contradicción interna |
+| Library `Modulo 1.pdf`, pp. impresas 32–36 | `modulos/modulo3.html`, después de línea 305 | No se encontró bloque de consideraciones preinstalación | Identificación de voltaje, baterías, relé, tipos de cables y advertencias faltan en este destino; confirmar si deben pertenecer a otro módulo |
+| Library `Modulo 1.pdf`, p. impresa 37 | `modulos/modulo3.html` | No se encontró apartado equivalente | Higiene y limpieza ausente; confirmar destino editorial |
+
+La correspondencia es temática y parcial, no una declaración de equivalencia completa. Se debe confirmar la autoridad y numeración de la fuente antes de trasladar contenido.

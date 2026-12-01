@@ -343,3 +343,6 @@
 
 
 | 2026-12-01 | Library `Modulo 1.pdf` pp. 9–17, imágenes renderizadas; matriz de trazabilidad | MAN-CP-UX-AUD-052 / MAN-SRC-M1-002 | Cotejo visual: se confirma numeración 10.2 sin 10.1 visible, jerarquía inadecuada de 4.4, discrepancia Smart Key y hallazgos técnicos sobre voltaje/SRS. Sin correcciones; validación OEM y fuente editable pendientes. |
+
+
+| 2026-12-01 | `modulos/modulo3.html` líneas 175–305; Library `Modulo 1.pdf` pp. impresas 27–37; matriz | MAN-CP-UX-AUD-053 / MAN-SRC-M1-003 | Cotejo fuente-web: se detecta ausencia en módulo web 3 del bloque preinstalación pp. 32–36, advertencia de batería, detalle Smart Key, advertencias de tipos de cable/SRS e higiene p. 37. No se modificó HTML; mapeo editorial requiere confirmación. |

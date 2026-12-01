@@ -290,3 +290,10 @@
 - Se amplió el hallazgo de voltaje/probador de línea y la advertencia SRS/conectores amarillos; requieren revisión técnica/OEM.
 - Matriz actualizada con trazabilidad por página. No se modificó contenido fuente/web. Auditoría continúa.
 - Siguiente: continuar cotejo de apartados disponibles del Módulo 1 y localizar fuentes restantes; no dar por resueltos los bloqueantes técnicos.
+
+
+### MAN-CP-UX-AUD-053 — cotejo fuente PDF frente a módulo web 3
+- Fecha: 2026-12-01. Se comparó Library `Modulo 1.pdf` pp. impresas 27–37 con `modulos/modulo3.html` líneas 175–305.
+- Hallazgo `MAN-SRC-M1-003`: coincidencia temática parcial en recepción/inspección; el módulo web no contiene el bloque de consideraciones preinstalación pp. 32–36, la nota de batería, Smart Key específico, advertencias de cable/SRS ni higiene p. 37.
+- No se editó HTML. Antes de implementar, confirmar autoridad de la fuente y mapeo correcto de sección/módulo.
+- Próximo: continuar comparación con los módulos web adyacentes (2, 4 y 5) y validar si el contenido se encuentra reubicado; después resolver destino editorial sin duplicar información.

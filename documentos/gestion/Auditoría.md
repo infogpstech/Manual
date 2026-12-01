@@ -1306,3 +1306,16 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 6. **Correspondencia visual:** las páginas 29–32 muestran controles de funciones, interior/exterior y comunicación; las páginas 33–37 muestran baterías, voltaje, relé, tipos de cable e higiene. No se detectó ausencia total de ilustraciones principales, pero no se validaron resolución de origen, derechos/licencias ni correspondencia por modelo.
 
 **Estado:** cotejo visual de páginas 27–37 realizado. Hallazgos registrados, no corregidos. Bloqueantes técnicos: Smart Key, posición de transmisión, voltaje/probador y advertencias SRS. Editoriales: 10.2 sin 10.1 visible y 4.4 mal jerarquizado.
+
+
+### MAN-SRC-M1-003 — cotejo fuente PDF frente a módulo web 3
+**Archivos:** Library `Modulo 1.pdf`, páginas impresas 27–37; repositorio `modulos/modulo3.html`, líneas aproximadas 175–305.
+
+1. **Cobertura incompleta de consideraciones preinstalación:** la fuente PDF inicia “VI. CONSIDERACIONES PRE-INSTALACIÓN” en la página impresa 32 y desarrolla identificación de voltaje, baterías, medición en cabina, selección de relé, tipos de cables y advertencias hasta la página 36. El módulo web 3 termina después de “10. Inicio del Procedimiento de Instalación” (línea 305) y no contiene ese bloque.
+2. **Advertencia sobre batería ausente:** el PDF incluye en página 32 la nota de no recomendar desconectar la batería como procedimiento general y explica posibles efectos. No se encontró ese bloque en el módulo web 3.
+3. **Detalle de Smart Key omitido:** el PDF contiene instrucciones específicas para Smart Key y una discrepancia interna entre una y dos pulsaciones. El bloque de encendido web (líneas 175–184) solo describe el procedimiento genérico con llave y no refleja la variante Smart Key.
+4. **Tipos de cables y advertencias de seguridad ausentes:** las páginas 35–36 del PDF describen coaxial, fibra óptica, cables comunes, advertencias SRS y cables trenzados. No se encontró el contenido equivalente en el módulo web 3.
+5. **Higiene y limpieza ausente:** el apartado 4.4 de la página 37 del PDF no tiene correspondencia en el módulo web 3.
+6. **Numeración/estructura distinta:** el PDF agrupa la preparación en sección VI después del protocolo de recepción; el módulo web 3 concluye la preparación/recepción en el punto 10 y vuelve al índice. Se requiere decidir la ubicación correcta y la división entre módulos antes de incorporar contenido.
+
+**Impacto:** posible omisión de instrucciones operativas, advertencias de seguridad y contenido formativo en la versión web. **Dependencia:** confirmar que `Modulo 1.pdf` es fuente autorizada para el bloque del módulo web 3 y determinar el mapeo editorial definitivo. **Estado:** hallazgo de auditoría; no se modificó `modulos/modulo3.html`.

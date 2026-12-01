@@ -32,3 +32,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - `MAN-SRC-M1-002`: 4.4 Higiene está mal jerarquizado bajo Tipos de Cables; 10.2 aparece sin 10.1; el diagrama Smart Key confirma 2 pulsaciones frente a 1 en el párrafo; voltaje/probador y SRS requieren validación técnica.
 - Matriz de trazabilidad actualizada por página.
 - Estado: auditoría, sin correcciones. Siguiente: continuar cotejo y búsqueda de fuentes restantes.
+
+
+## MAN-CP-UX-AUD-053 — brechas de cobertura fuente-web
+- Comparación: Library `Modulo 1.pdf` pp. 27–37 vs. `modulos/modulo3.html` líneas 175–305.
+- Hallazgo: M3 contiene recepción/inspección parcialmente coincidente, pero no se encontró el bloque preinstalación (voltaje, baterías, relé, tipos de cable), advertencia de batería, detalle Smart Key, advertencias SRS ni higiene/limpieza.
+- **Pendiente:** revisar módulos web 2, 4 y 5 para descartar que el contenido esté reubicado. Confirmar fuente y destino antes de corregir. Sin cambios HTML.
