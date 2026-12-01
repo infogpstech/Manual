@@ -3,34 +3,6 @@
 - Módulo 7: HTML revisado completo. Contradicción de pin 85/86 confirmada; riesgo por método de corte de cable para identificar ignición; validación OEM necesaria para L200 2025, relés, inmovilización, BCM y motocicletas. Sin cambios al contenido por seguridad crítica.
 - UX: módulo 6 tiene acordeón dentro de section.text-block y panel sin ID; probar TOC/hash en navegador. La prueba móvil real sigue sin ejecutarse.
 - Próximo: cotejar módulos 8–10 con fuente; seguir trazabilidad de Partes VI–VII y realizar auditoría de navegación móvil en navegador cuando se disponga de entorno de prueba.
-### MAN-CP-SRC5-001 — auditoría estructural del módulo 4
-- **Fecha:** 2026-11-30
-- **Rama:** redesign/manual-ux-2026-11-30
-- **Tarea:** MAN-SRC-005 / MAN-UX-005
-- **Estado:** revisión estática de encabezados e imágenes completada; no se modificó el HTML del módulo.
-- **Hallazgos:** cuatro apartados con numeración 10/12/13/20; cinco de 16 imágenes sin alt: m2_empalmes_3.png, m2_empalmes_6.png, m2_uso_de_terminales_remachables_2.png, m2_uso_de_terminales_remachables_4.png y m2_uso_de_terminales_remachables_7.png.
-- **Archivos:** Auditoría.md, Tareas_activas.md, CHANGESLOGS.md.
-- **Pruebas:** inventario estático de encabezados y etiquetas img; sin inspección visual de los cinco binarios ni cotejo con fuente.
-- **Pendientes:** inspección visual, textos alternativos precisos, cotejo de numeración y revisión técnica contra la fuente maestra.
-- **Siguiente:** continuar con la inspección de módulos y activos gráficos, priorizando los que aún carecen de alt.
-
-
-
-
-### MAN-CP-SRC6-001 — auditoría de continuidad de módulos 5 y 6
-- **Fecha:** 2026-11-30
-- **Rama:** redesign/manual-ux-2026-11-30
-- **Estado:** revisión estática de continuidad y alcance completada; no se modificaron los HTML.
-- **Módulo 5:** identificados cuatro subtítulos que requieren jerarquía semántica; frase dividida alrededor de una imagen; contenedores vacíos; dos encabezados sin desarrollo; afirmación sobre identificación visual/táctil de cables requiere matiz y cotejo.
-- **Módulo 6:** tres apartados breves (herramientas, procedimiento general y prevención de daños), sin figuras; faltan validar contra fuente los criterios de parada, protección de conectores, fijaciones y comprobación final.
-- **Archivos:** Auditoría.md, Tareas_activas.md, CHANGESLOGS.md.
-- **Pruebas:** lectura completa de modulo5.html y modulo6.html; inventario de encabezados, imágenes y contenedores vacíos. No se ejecutó navegador ni se cotejó el PDF maestro.
-- **Nota:** se intentó preparar una normalización semántica automatizada del módulo 5, pero las coincidencias exactas fueron insuficientes; la operación se canceló antes de crear respaldo o modificar archivos.
-- **Siguiente:** corregir módulo 5 con cambios manuales de alcance pequeño, después de localizar la fuente; cotejar módulo 6 y continuar con módulo 7.
-
-
-
-
 ### MAN-CP-SRC7-001 — auditoría prioritaria del módulo 7
 - **Fecha:** 2026-11-30
 - **Rama:** redesign/manual-ux-2026-11-30
@@ -40,6 +12,7 @@
 - **Pendiente:** validación con diagrama y procedimiento OEM por vehículo, referencia del relé, aprobación del responsable técnico y revisión de seguridad. No implementar cambios por inferencia.
 - **Pruebas:** lectura estática de HTML, encabezados, contexto de imágenes y texto. Sin prueba eléctrica, cotejo del PDF maestro ni navegador.
 - **Siguiente:** continuar revisión de módulos 8–10 y ampliar trazabilidad de las discrepancias de seguridad para resolverlas antes de publicar.
+
 
 
 
@@ -60,12 +33,14 @@
 
 
 
+
 ### MAN-CP-SRC8-002 — trazabilidad detallada y revisión de navegación
 - Se amplió Matriz_trazabilidad_fuentes_web.md con requisitos específicos para pérdida GNSS, falta de reporte, saltos/retrasos, fallas de relé, sistemas HV/híbridos, parabrisas térmico y notas OEM VAG/Toyota/BMW.
 - Se inspeccionó assets/js/navigation.js: el listener de enlaces del TOC no intercepta los enlaces «Volver al Índice» dentro del contenido. Los hashes no encontrados no se resuelven mediante navigateToHash. Se registra como pendiente funcional; no se modificó el script.
 - M8/M9 usan #intro_manual_borrador_i sin destino local; falta verificar el destino correcto del índice global y realizar prueba de navegador. M10 carece de retorno equivalente.
 - Los DOCX de Partes I–VII y el PDF se localizaron en documentos/fuentes. Aún faltan referencias exactas de página, párrafo, tabla y figura para cerrar cada fila; no se inventaron referencias.
 - **Próximo:** continuar cotejo granular de la matriz con fuente primaria, empezando por Parte VII/X y los casos de diagnóstico; después revisar anexos y elementos visuales. Mantener bloqueadas las instrucciones de alto voltaje, relés y particularidades OEM hasta validación autorizada.
+
 
 
 
@@ -85,6 +60,7 @@
 
 
 
+
 ### MAN-CP-SRC10-001 — comprobación de disponibilidad de fuentes primarias
 - **Fecha:** 2026-11-30.
 - **Rama:** redesign/manual-ux-2026-11-30.
@@ -92,6 +68,7 @@
 - **Limitación:** la lectura de GitHub disponible en esta sesión no decodifica esos documentos binarios. La búsqueda en Biblioteca encuentra `Texto pegado.txt`, pero no permite probar que corresponda a la versión archivada del DOCX/PDF.
 - **Decisión:** no se fabrican referencias de página ni se da por validado el material complementario. MAN-SRC-009 sigue abierto; M8 no se modifica.
 - **Siguiente:** conseguir extracción legible de Parte VII/PDF, cotejar por título y contenido las secciones de descarga de batería, tablas y figuras; después continuar con el resto de la matriz de módulos.
+
 
 
 
@@ -117,6 +94,7 @@
 
 
 
+
 ### MAN-CP-SRC11-002 — inspección visual inicial de los 23 medios de Parte VII
 - **Fecha:** 2026-11-30.
 - **Estado:** hoja de contacto completa y revisión visual individual de los 23 medios; mapeo exacto a párrafos y validación técnica pendientes.
@@ -124,6 +102,7 @@
 - **Documentación:** Auditoría.md y Matriz_trazabilidad_fuentes_web.md actualizados; Tareas_activas_2.md ampliado; changelog actualizado.
 - **Sin cambios de producto:** no se modificó HTML, CSS, JS ni fuente original; no se añadieron alt ni se sustituyeron imágenes.
 - **Siguiente:** mapear orden de inserción y relación imagen-párrafo; continuar cotejo exhaustivo de los párrafos 1–141 de Parte VII y después el resto del documento.
+
 
 
 
@@ -143,6 +122,7 @@
 
 
 
+
 ### MAN-CP-SRC11-004 — periféricos y normas generales de Parte VII
 - **Fecha:** 2026-11-30. **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Avance:** cotejadas líneas 1–141 de Parte VII contra módulos 2, 4, 5, 7, 9 y 10.
@@ -150,6 +130,7 @@
 - **Archivos:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
 - **Sin cambios de código:** no se modificaron módulos, estilos, scripts ni fuentes.
 - **Siguiente:** iniciar cotejo exhaustivo de Partes I–VI y continuar la matriz con párrafos, figuras, tablas y formularios, sin omisiones.
+
 
 
 
@@ -166,6 +147,7 @@
 
 
 
+
 ### MAN-CP-SRC11-006 — modelos, pinouts y medios de Parte I
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas líneas 139–175 de Parte I y 14 imágenes legibles contra M2.
@@ -177,12 +159,14 @@
 
 
 
+
 ### MAN-CP-SRC11-007 — herramientas y preparación logística
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas Parte I líneas 176–224 y Parte II líneas 1–132 con M5; búsqueda estática de multímetro/probador en los diez HTML.
 - **Hallazgos:** M5 incluye cinco categorías de herramientas, pero no desarrolla multímetro ni inventario logístico; fuente tiene método de corriente incompleto y ambigüedad sobre uso de probador incandescente.
 - **Pendientes:** inspeccionar los 33 medios de Parte II, mapear kit logístico, validar instrumentos y revisar herramientas avanzadas de README contra fuentes.
 - **Sin cambios:** ningún HTML ni archivo de fuente modificado.
+
 
 
 
@@ -200,6 +184,7 @@
 
 
 
+
 ### MAN-CP-SRC11-008 — recepción, inspección y preinstalación
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas Parte II líneas 133–168 y Parte III líneas 1–86 contra M3; localizadas páginas PDF 30, 32 y 37.
@@ -207,6 +192,7 @@
 - **Imágenes:** dos imágenes M3 sin alt inspeccionadas: dos relés con tensiones nominales diferentes y diagrama coaxial/fibra; contenido técnico por validar.
 - **Sin cambios:** M3, CSS, JS y fuentes no modificados.
 - **Siguiente:** continuar inspección visual de medios Parte II–III y cotejo de preinstalación/arnés/relé.
+
 
 
 
@@ -224,6 +210,7 @@
 
 
 
+
 ### MAN-CP-SRC11-010 — corte, relés, motocicletas y periféricos
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** leídas Partes IV–VI; cotejo inicial contra M4/M7/M9/M10.
@@ -231,6 +218,7 @@
 - **Bloqueo:** no editar ni publicar procedimientos de corte/inmovilización hasta validación OEM, política de operación segura y aprobación técnica.
 - **Sin cambios:** no se modificó M4, M7, M9, M10 ni fuentes.
 - **Siguiente:** inspección visual de diagramas de Partes IV–VI y continuar cotejo de recursos gráficos de Partes II–III.
+
 
 
 
@@ -247,10 +235,12 @@
 
 
 
+
 ### MAN-CP-GOV-002 — Manual fuente unificado, fragmentos no modulares
 - **Fecha:** 2026-11-30. Aclaración explícita del usuario: Partes I–VII son fragmentaciones para carga en GitHub; no equivalen necesariamente a módulos.
 - Método: cotejar el manual como obra continua, mapear secciones/páginas/figuras por contenido y continuidad, no por nombre de archivo; no reorganizar módulos web siguiendo el fragmentado.
 - Registrar cruces, lagunas, duplicaciones y orden original entre fragmentos; la estructura pedagógica se determina a partir del manual completo.
+
 
 
 
@@ -267,11 +257,13 @@
 
 
 
+
 ### MAN-CP-SRC11-013 — revisión final de M3: exterior y comunicación
 - **Fecha:** 2026-11-30. Se revisó el final de M3, inspección exterior, comunicación de resultados, firma y punto de inicio.
 - **Hallazgos:** imágenes 21/22 sin alt; lista exterior (carrocería, faros, retrovisores, insignias, llantas y repuesto) concatenada; informe/contacto/firma en párrafo; el flujo inicial adelanta instalación y comandos antes de finalizar la recepción; falta un registro claro de autorización/traspaso.
 - **Sin cambios:** no se editó M3; imágenes requieren inspección visual y el orden requiere cotejo con fuente continua.
 - **Continuación:** completar matriz de cobertura de Partes II–VI y visuales, resolver trazabilidad, revisar consistencia entre módulos, recursos, referencias y pruebas; mantener validaciones técnicas/OEM bloqueadas.
+
 
 
 
@@ -287,11 +279,13 @@
 
 
 
+
 ### MAN-CP-UX-AUD-015 — revisión estática de enlaces
 - **Fecha:** 2026-11-30. Se contrastaron rutas href/src y anchors en los diez módulos contra árbol de rama y `index.html`.
 - **Hallazgo:** 16 enlaces `#intro_manual_borrador_i` sin destino en M2–M9 (M2:3, M3:1, M4:4, M5:4, M7:1, M8:1, M9:2). `navigation.js` no intercepta estos enlaces de retorno de contenido, solo links del TOC.
 - **Resultado:** no se detectaron recursos relativos de archivo inexistentes en el tree. No equivale a verificación de navegador/network.
 - **Sin cambios a HTML.** Siguiente: revisar destinos de retorno, links, hash y navegación dinámica en entorno de prueba, además de cobertura de contenido.
+
 
 
 
@@ -306,11 +300,13 @@
 
 
 
+
 ### MAN-CP-UX-AUD-017 — revisión de alt e IDs
 - **Fecha:** 2026-11-30. Revisión de las etiquetas img e IDs de M1–M10, diferenciando alt ausente y alt vacío.
 - **Confirmado:** ocho imágenes sin atributo alt (M3:2, M4:5, M7:1). Diez warning_icon con alt vacío, apropiado si son decorativos y la advertencia se expresa en texto. No se detectaron IDs duplicados.
 - **Corrección de método:** conteo anterior de imágenes M1 era incompleto; se retira como cifra fiable.
 - **Sin cambios.** Alt-text requiere inspección visual de recursos; browser test pendiente.
+
 
 
 
@@ -324,10 +320,12 @@
 
 
 
+
 ### MAN-CP-UX-AUD-019 — asociación de acordeones
 - **Fecha:** 2026-11-30. Comprobación textual aproximada de asociación accordion/panel en M1–M10.
 - **Resultado:** 29 controles, ninguno con pareja cuestionable detectada por regex (M1:3, M2:4, M3:1, M4:4, M5:4, M6:3, M7:5, M8:1, M9:2, M10:3).
 - **Limitación:** no confirma DOM válido, apertura/cierre, foco ni browser test. Sin cambios.
+
 
 
 
@@ -339,10 +337,12 @@
 
 
 
+
 ### MAN-CP-UX-AUD-021 — índice lateral y granularidad
 - **Fecha:** 2026-11-30. Revisión de selector de temas en navigation.js y granularidad de M3.
 - **Hallazgo:** el TOC solo extrae botones accordion. M3 agrupa recepción, inspección y comunicación en un único bloque, por lo que no permite navegación directa a subetapas internas.
 - **Acción:** evaluar anchors internos selectivos para bloques largos; no sobrecargar índice ni mapear archivos fuente a módulos por fragmentación. Sin cambios.
+
 
 
 ### MAN-CP-UX-AUD-022 — ID de paneles y ARIA
@@ -350,6 +350,7 @@
 - **Hallazgo:** paneles sin ID en M6 (3), M7 (3 de 5), M10 (3); `main.js` asigna `aria-controls` solo si ID de panel existe. En estos casos la relación de control no se genera.
 - **Acción:** añadir IDs estables y únicos y verificar ARIA en apertura/cierre, TOC/hash y lector de pantalla.
 - **Sin cambios HTML/JS.**
+
 
 
 ### MAN-CP-UX-AUD-023 — tablas
