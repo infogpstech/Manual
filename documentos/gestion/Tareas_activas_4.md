@@ -61,3 +61,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-024 — consolidación de matriz
 - La matriz repite rangos 367–464, 465–481, 806–829, 830–855 y 856–880 en bloques de ampliación. Separar una vista consolidada del historial, preservando registros. No se modificó la matriz.
+
+
+## MAN-UX-AUD-025 — acceso a fuente
+- DOCX II–VI devuelve texto vacío por acceso binario; búsqueda Library no recuperó originals. Cotejo previo basado en extractos/recortes. Recuperar fuente accesible y revisar página/figura/tabla antes de declarar auditoría exhaustiva cerrada. No se modificó contenido.
