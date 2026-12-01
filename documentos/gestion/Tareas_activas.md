@@ -841,3 +841,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Restricciones:** no asignar por nombre ni orden de archivo; no publicar QR con destino desconocido; no reemplazar diagramas de relay/ignición sin validar terminales, polaridad y aplicación; no reconstruir fotografías ni pinouts.
 - **Aceptación:** matriz fuente→asset→módulo/sección completa, verificación visual individual, contexto confirmado, alt text y derechos revisados; cambios respaldados, revisados y registrados.
 - **Auditoría:** MAN-UX-PARTV-IMG-006 en Auditoría.md. Respaldos de documentación previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006/.
+
+
+### Avance MAN-UX-PARTV-IMG-006A — destinos QR recuperados
+- Se decodificaron cuatro QR de Parte V (image10, image11, image12 e image29). Los cuatro contienen enlaces de YouTube.
+- Los destinos exactos están registrados en Auditoría.md. No se insertan aún: falta verificar disponibilidad, contenido temático y autorización de distribución.
