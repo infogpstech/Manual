@@ -582,3 +582,12 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 |---|---|---|
 | M3 | Un accordion agrupa recepción, inspección, comunicación y transición; TOC ofrece una sola entrada | Añadir anclas/TOC selectivo a subpasos tras reordenar |
 | Módulos con subtemas internos | TOC JS solo extrae `.accordion`, no headings internos | Identificar bloques largos y anclas útiles, evitar sobrecarga |
+
+
+### MAN-UX-AUD-022 — paneles sin ID
+| Módulo | Paneles sin ID | Acción |
+|---|---:|---|
+| M6 | 3/3 | IDs únicos y relación `aria-controls` |
+| M7 | 3/5 | IDs únicos y relación `aria-controls` |
+| M10 | 3/3 | IDs únicos y relación `aria-controls` |
+| M1–M5, M8–M9 | 0 detectados | Validación browser pendiente |
