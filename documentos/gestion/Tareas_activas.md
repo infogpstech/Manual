@@ -345,3 +345,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Revisar contención de foco y semántica del panel móvil (no asumir diálogo modal sin implementar roles/estados coherentes).
 - Probar tablas y contenido largo a 320/375 px; definir overflow horizontal solo donde sea necesario sin recortar diagramas ni texto.
 - Validar con navegador real en 320, 375, 768, 851 y 1280 px, teclado, Escape, clic exterior, lector de pantalla y preferencias de movimiento.
+
+
+### MAN-UX-IMG-072 — figuras faltantes de preinstalación
+- **Estado:** auditoría visual de fuentes completada; decisión de edición pendiente.
+- Localizar si existe recurso web equivalente al esquema de coaxial/fibra óptica de PDF p.35; revisar todos los activos sin uso y sus nombres antes de proponer reutilización.
+- Evaluar si se incorpora figura de métodos de verificación de voltaje (tablero/toma/probador) en M3; no reutilizar ni crear imagen sin confirmar pertinencia y derechos/fuente.
+- Completar bloque y recursos de higiene/limpieza final en el destino editorial aprobado, a partir de PDF p.37 y PPTX diapositivas 11–12.
+- Inspeccionar visualmente cada PNG candidato y comprobar contexto, calidad, alt y responsive antes de cambiar HTML.

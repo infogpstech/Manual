@@ -922,3 +922,16 @@ La comprobación de JS usa compilación sintáctica, no ejecución. La comprobac
 | Restauración de foco | Escape/toggle sí; clic exterior/enlace no | Unificar cierre y validar teclado/lector de pantalla |
 
 No se ejecutó prueba visual ni de navegador.
+
+
+## MAN-CP-UX-AUD-072 — trazabilidad visual de preinstalación
+| Fuente | Elemento visual | Correspondencia web | Estado |
+|---|---|---|---|
+| PPTX diap. 5 | Baterías serie/paralelo | M3 imagen 8 | Localizada |
+| PPTX diap. 6 | Métodos de voltaje (tablero, toma, probador) | M3 solo texto; imagen específica no localizada | Pendiente |
+| PPTX diap. 7 | Selección de relé | M3 imagen 10 | Localizada |
+| PDF p.35 | Coaxial/fibra óptica y esquema comparativo | M5 texto; figura equivalente no localizada | Parcial |
+| PDF p.36 | Conector amarillo/cables trenzados | M5 imágenes 9/10 | Correspondencia temática |
+| PPTX diap. 11–12 / PDF p.37 | Higiene y limpieza final | Sin bloque ni figuras equivalentes M1–M10 | Brecha confirmada |
+
+Las figuras fuente se inspeccionaron visualmente; los PNG web no se abrieron en esta pasada. No se realizaron cambios de recursos.

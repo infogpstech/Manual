@@ -1516,3 +1516,19 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - `navigation.js`: Escape y toggle cierran restaurando foco; click exterior y selección de enlace cierran sin hacerlo. El trap de Tab se limita a los extremos de la lista y no valida foco que escape por otras rutas.
 - **Impacto:** potencial incumplimiento de preferencia de movimiento, pérdida de contexto de teclado al cerrar por exterior/enlace y posible desbordamiento de tablas en pantallas estrechas.
 - **Estado:** hallazgos estáticos confirmados; sin cambios. Pruebas reales responsive/teclado/lector de pantalla pendientes.
+
+
+### MAN-UX-IMG-072 — correspondencia visual de figuras preinstalación
+**Fuentes visuales inspeccionadas:** PPTX diapositivas 4–12 y PDF impreso pp. 35–37 (PDF pp. 15–17). Se renderizaron las diapositivas y páginas para comparación visual.
+
+| Fuente | Figura/contenido | Destino web | Resultado |
+|---|---|---|---|
+| PPTX diap. 5 | Diagramas y fotografías de baterías serie/paralelo | M3 `m1_inspeccion_de_vehiculo_8.png` | Correspondencia temática localizada |
+| PPTX diap. 6 | Tablero, toma de encendedor y probador de línea | M3 texto líneas aprox. 198–201; sin imagen específica localizada | Figura equivalente pendiente; referencia `m1_inspeccion_de_vehiculo_9.png` no existe en el árbol |
+| PPTX diap. 7 | Selección del relé 12/24 V | M3 `m1_inspeccion_de_vehiculo_10.png` | Correspondencia temática localizada |
+| PDF p.35 | Fotografía de coaxial y esquema coaxial/fibra óptica | M5 texto de identificación; imágenes actuales 7/9/10 tratan arnés, conector amarillo y cables trenzados | Texto presente; figura comparativa equivalente no localizada |
+| PDF p.36 | Conector amarillo y cables entrelazados | M5 imágenes `_9.png` y `_10.png` | Correspondencia temática según alt y secuencia |
+| PPTX diap. 11 / PDF p.37 | Higiene, protectores, herramientas, no dejar piezas, no alimentos/bebidas y retiro de residuos | M1–M10 | No se localizó bloque ni figura equivalente |
+| PPTX diap. 12 / PDF p.37 | Limpieza final y revisión de tablero, puertas, asientos, alfombras, consola y paneles | M1–M10 | Brecha confirmada |
+
+**Límite:** las fuentes se inspeccionaron visualmente; los PNG web no se abrieron individualmente en esta pasada. No se afirma identidad exacta de imágenes basándose solo en alt. No se modificaron recursos.

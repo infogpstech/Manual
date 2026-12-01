@@ -400,3 +400,6 @@
 
 
 | 2026-12-01 | `assets/css/style.css`, `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-071 / MAN-UX-TEST-071 | Revisión responsive/foco: breakpoints presentes, tablas sin overflow explícito, scroll JS smooth no condicionado a reduced-motion y cierres por exterior/enlace sin restauración de foco. Sin cambios CSS/JS; pruebas de navegador pendientes. |
+
+
+| 2026-12-01 | PPTX Módulo 1 diapositivas 4–12, PDF pp. 35–37, M3/M5; matriz | MAN-CP-UX-AUD-072 / MAN-UX-IMG-072 | Inspección visual de fuentes: se correlacionan baterías, relés, conectores amarillos y cables trenzados; se detecta falta de figura específica de métodos de voltaje y de esquema coaxial/fibra en web, además de brecha de higiene/limpieza. PNG web no inspeccionados; sin cambios de recursos. |
