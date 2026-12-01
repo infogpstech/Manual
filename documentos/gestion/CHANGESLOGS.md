@@ -327,3 +327,5 @@
 | 2026-12-01 | modulos/modulo1.html–modulo10.html, documentos/gestion/NORMAS_DESARROLLO.md (lectura), checkpoint.md | MAN-CP-UX-AUD-045 | Auditoría estática terminológica y de referencias cruzadas completada; sin nuevo hallazgo duplicado ni cambios funcionales. |
 
 | 2026-12-01 | modulos/modulo1.html–modulo5.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-046 | Revisión estática de cobertura y secuencia pedagógica M1–M5; sin hallazgo formal nuevo ni cambios funcionales. |
+
+| 2026-12-01 | modulos/modulo6.html–modulo10.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-047 | Revisión estática de cobertura M6–M10, reconfirmación de hallazgos previos, sin cambios funcionales. |
