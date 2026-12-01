@@ -1207,3 +1207,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** el técnico puede realizar una inspección exterior parcial y dejar sin registrar daños o componentes que la fuente considera relevantes antes de la instalación.
 - **Acción requerida:** completar la lista de verificación exterior según los elementos identificados en la fuente, separar identidad/VIN de condición física cuando corresponda y asociar el registro de hallazgos a la orden de trabajo.
 - **Estado:** discrepancia de cobertura confirmada por texto e infografía; sin cambios HTML/CSS/JS. Cotejo limitado al PDF auxiliar; DOCX Parte III aún inaccesible.
+
+
+### MAN-UX-AUD-034 — omisión completa de higiene y limpieza del vehículo
+- **Alcance:** módulos M1–M10; la secuencia fuente corresponde al cierre de «Consideraciones pre-instalación» en el bloque revisado de M3.
+- **Fuente cotejada:** `Modulo 1.pdf`, página impresa 37 (página 17 del archivo), apartado «4.4 Higiene y Limpieza Durante y Después de la Instalación».
+- **Hallazgo:** la fuente establece medidas durante el trabajo (manos limpias/guantes, protectores de superficies, herramientas organizadas, no apoyar tornillos o clips sobre el vehículo, no consumir alimentos/bebidas y retirar residuos) y una revisión final de limpieza (retirar residuos y herramientas, limpiar huellas/suciedad, revisar tablero/puertas/asientos/alfombras/consola/paneles desmontados, retirar adhesivos y devolver superficies en condiciones similares). La búsqueda literal y contextual de los diez módulos no encontró este apartado ni sus medidas equivalentes.
+- **Impacto:** el manual web omite un protocolo de cuidado y entrega del vehículo que forma parte de la calidad del servicio y prevención de daños/suciedad.
+- **Acción requerida:** incorporar el apartado completo en la secuencia adecuada, diferenciando limpieza durante la instalación y limpieza antes de la entrega; preservar advertencias sobre productos adecuados para cada superficie.
+- **Estado:** omisión confirmada por comparación de fuente y búsqueda en M1–M10; sin cambios HTML/CSS/JS. Cotejo limitado al PDF auxiliar; DOCX Parte III sigue inaccesible.
