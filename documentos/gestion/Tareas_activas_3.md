@@ -34,3 +34,11 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 - **Brechas:** M6 no cubre todas las precauciones de desmontaje; M4 cubre parcialmente arnés/tendido; M7 mantiene contradicciones de relé.
 - **Riesgos críticos:** pin 85 definido como masa y luego puenteado a pin 30; L200 2025 indica «no puente 30–86» pero la configuración previa usa 30–85; corte puede apagar vehículo si está encendido; ubicaciones por zona no son universales; calibres 16/22 y color café requieren validación por corriente/modelo.
 - **Pendientes:** inspeccionar diagramas de relé y las imágenes del arnés; validar polaridad de bobina y diodo/resistencia del relé, esquema L200 2025 y norma de calibres; no cambiar M4/M6/M7 hasta aprobación técnica.
+
+
+### MAN-SRC-011-K — corte, relés, motocicletas y periféricos (avance)
+- **Estado:** leídas Partes IV–VI; cotejo inicial contra M4/M7/M9/M10 realizado.
+- **Riesgos críticos:** prueba de corte con motor en marcha; corte de bomba/ignición/Push Start/BCM/CDI; prueba sobre CDI en marcha; simulación de pestillo con desarmador; fusible fijo de 10A o superior; punta de probador entre filamentos; contradicciones de pin 85/86.
+- **Hallazgos adicionales:** antena GNSS no mejora cobertura celular 2G; lista de vehículos no aptos requiere año/versión/fuente; M7 no cubre todas las alternativas de Partes IV–VI.
+- **Estado de publicación:** procedimientos de bloqueo/corte quedan bloqueados hasta validación OEM, política de seguridad y aprobación técnica.
+- **Siguiente:** inspeccionar diagramas e imágenes de Partes IV–VI y continuar cotejo visual de 33 imágenes de Parte II y 36+ de Parte III; luego completar matriz de cobertura de Partes I–VI.
