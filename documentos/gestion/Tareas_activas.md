@@ -846,3 +846,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### Avance MAN-UX-PARTV-IMG-006A — destinos QR recuperados
 - Se decodificaron cuatro QR de Parte V (image10, image11, image12 e image29). Los cuatro contienen enlaces de YouTube.
 - Los destinos exactos están registrados en Auditoría.md. No se insertan aún: falta verificar disponibilidad, contenido temático y autorización de distribución.
+
+
+## MAN-UX-TOOLS-DETAIL-007 — completar uso correcto y precauciones de herramientas M5
+- **Fase:** recuperación editorial basada en fuente.
+- **Estado:** auditada; implementación en curso.
+- **Hallazgo:** M5 resume la función de desarmadores, cutter, pelacables y remachadora, pero omite los bloques de uso correcto y precauciones que figuran en DOCX Parte II.
+- **Alcance:** añadir instrucciones breves y ordenadas de uso correcto y precauciones para las cuatro herramientas, antes de la sección «Otras Herramientas».
+- **Restricciones:** usar solo la fuente; no añadir procedimientos eléctricos ni técnicas nuevas. Conservar todas las descripciones e imágenes actuales. No incluir instrucciones de corte de cables con cuchilla; enfatizar cortes superficiales y alejados del cableado interno, protección de superficies, selección correcta de herramienta/calibre y control de calidad de crimpeado.
+- **Aceptación:** cuatro herramientas con bloques de uso correcto y precauciones; contenido cotejado; imágenes existentes preservadas; IDs únicos y HTML balanceado; comparación exacta contra respaldo; revisión estática favorable.
+- **Respaldo M5:** documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-DETAIL-007/modulos__modulo5.html, blob original cdc34271f74f29273bce366b814ca4bfd3cdc565.
+- **Auditoría:** MAN-UX-TOOLS-DETAIL-007 en Auditoría.md.
