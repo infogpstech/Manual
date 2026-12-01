@@ -194,3 +194,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-C | Desglosada trazabilidad de Parte VII por rangos 144–924; identificadas brechas de pruebas, cierre, desinstalación, reactivación y diagnóstico. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-C | Registrado cotejo detallado de Parte VII y acciones derivadas para M4/M6/M7/M8/M9/M10. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-003 | Guardado avance de cotejo de pruebas, desinstalación, reactivación y diagnóstico; HTML sin modificaciones. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-D | Registrado cotejo de periféricos y requisitos generales de instalación de Parte VII líneas 1–141; añadidas brechas de audio/privacidad, pinouts, sensores, seguridad, relés y aceptación. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-D | Añadidas filas de trazabilidad de periféricos y normas generales, con destino web, estado y validaciones pendientes. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-D | Registrado avance de cotejo de líneas 1–141 y requisitos derivados para periféricos, privacidad, seguridad y pruebas. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-004 | Guardado cotejo de periféricos y requisitos generales de instalación; sin cambios de contenido web. |
