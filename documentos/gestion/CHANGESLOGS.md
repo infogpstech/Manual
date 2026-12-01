@@ -706,3 +706,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009A | Se confirman correspondencias de formularios, testigos y mapa de habitáculo; se identifican infografías y fotografías de recepción/Smart Key sin equivalentes exactos y se marca revisión de datos de muestra. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009B | Se inspeccionan copias convertidas de WMF/EMF/WDP; se identifican duplicados cubiertos y tres medios sin equivalente exacto, sin modificar originales. |
