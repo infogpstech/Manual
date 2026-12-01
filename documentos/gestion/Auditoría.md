@@ -1859,3 +1859,11 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Conteos confirmados: 30 acordeones, 10 toggles. Los toggles ya tenían type="button" y no aparecen modificados.
 - No se alteraron ARIA, clases, texto, IDs, estructura panel ni JavaScript.
 - **Resultado:** Code Review favorable; no se requieren cambios adicionales.
+
+
+### MAN-UX-SRC-115 — habilitar inspección verificable de imágenes web
+- El inventario de M1–M10 identificó ocho imágenes informativas sin alt: dos en M3 y seis en M4/M7 según los src auditados.
+- El conector GitHub entrega metadata de los PNG, pero no bytes utilizables para inspección; el directorio contiene 84 assets (34,768,748 bytes). Los ocho PNG seleccionados suman aproximadamente 14 MB.
+- Se revisó .github/workflows/extraccion-fuentes.yml: ya extrae DOCX/PDF y publica artifact fuentes-extraidas por cinco días; workflow_dispatch existe, pero no hay acción connector para dispatch directo.
+- Se ampliará el workflow para copiar únicamente los ocho PNG al artifact, con manifiesto SHA-256, permiso contents:read y timeout de job de 30 minutos. El trigger push del propio workflow ejecutará la extracción en la rama de trabajo.
+- No se asignarán alt hasta inspeccionar visualmente los ocho archivos.

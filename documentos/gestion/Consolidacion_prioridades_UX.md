@@ -56,10 +56,10 @@ Desbloquear fuente (Lote A), iniciar cotejo trazable por fragmentos recuperables
 | P0 | Retirar o sustituir la prueba de cortar cable sospechoso e intentar arrancar en M7 | Instrucción riesgosa localizada en auditoría | Aprobación técnica/OEM |
 | P1 | Completar recepción: año/VIN, discrepancia documental, pertenencias/evidencia, lista interior y posición P | Presentaciones 1–2 vs M3, cobertura parcial | Aprobación editorial y seguridad de maniobra |
 | P1 | Añadir higiene y limpieza final y evaluar figura coaxial/fibra y métodos de voltaje | Fuente M1 PPTX/PDF; no se localizó bloque/figuras equivalentes | Definir destino editorial y revisar imágenes |
-| P1 | Corregir 16 enlaces «Volver al Índice» | Destino actual ausente en siete módulos | Definir destino canónico |
-| P1 | Asignar ID a 9 paneles y type=button a 30 acordeones/10 toggles | Hallazgo semántico confirmado | Respaldo y validación ARIA |
-| P1 | Corregir foco del menú, reduced-motion y orden de inicialización previo al fetch | MAN-071/075/083 | Pruebas de teclado y red lenta |
-| P1 | Añadir alt a 8 imágenes informativas | Imágenes web aún no inspeccionadas individualmente | Inspección visual de PNG |
+| P1 | Corregir 16 enlaces «Volver al Índice» | Completado estáticamente: 19 enlaces unificados en MAN-104; browser pendiente | Validación navegador |
+| P1 | Asignar ID a 9 paneles y type=button a 30 acordeones/10 toggles | Completado estáticamente en MAN-102/MAN-113; runtime aria-controls pendiente | Navegador/lector de pantalla |
+| P1 | Corregir foco del menú, reduced-motion y orden de inicialización previo al fetch | Implementado y harness simulado aprobado en MAN-097/107/110; browser pendiente | Pruebas de teclado y red lenta |
+| P1 | Añadir alt a 8 imágenes informativas | Pendiente; 8 PNG no pudieron visualizarse por el canal GitHub. MAN-115 ampliará el artefacto de extracción para inspección | Inspección visual de PNG |
 | P2 | Normalizar headings en M2/M3/M4/M5/M7/M8 | Saltos y encabezados extensos | Mapa semántico editorial |
 | P2 | Revisar tablas a 320/375 px y contraste de estados secundarios | Sin pruebas visuales/browser | Navegador autorizado |
 | P2 | Evaluar 3 bloques vacíos y 2 activos sin referencia HTML | No se ha confirmado función/uso externo | Inspección visual y rastreo CSS/JS |

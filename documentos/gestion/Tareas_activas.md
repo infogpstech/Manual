@@ -339,7 +339,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-TEST-071 — responsive, reduced-motion y foco del menú
-- **Estado:** hallazgos estáticos; implementación pendiente.
+- **Estado:** reduced-motion y foco implementados estáticamente; validación de navegador pendiente.
 - Ajustar navegación JS para respetar `prefers-reduced-motion` al invocar scrollIntoView.
 - Restaurar foco al toggle al cerrar el menú móvil por clic exterior y definir el comportamiento de foco tras seleccionar un enlace sin interferir con navegación/hash.
 - Revisar contención de foco y semántica del panel móvil (no asumir diálogo modal sin implementar roles/estados coherentes).
@@ -356,7 +356,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-IMG-073 — completar alt y verificar activos huérfanos
-- **Estado:** inventario estático completado; inspección visual pendiente.
+- **Estado:** inventario estático completado; inspección visual pendiente. Se prepara extracción verificable de los ocho PNG mediante MAN-UX-SRC-115.
 - Inspeccionar las ocho imágenes informativas sin alt listadas en MAN-UX-IMG-073 y redactar descripciones concretas que comuniquen el propósito/contenido visual, sin inventar detalles.
 - Verificar si `intro_manual_borrador_i_1.png` y `tracklink_logo.png` se usan desde CSS, JS, documentación o material de marca antes de decidir conservar, mover o eliminar.
 - Realizar respaldo antes de cambios de HTML/activos y validar rutas/alt tras la edición.
@@ -372,7 +372,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-NAV-075 — foco después de navegación desde TOC
-- **Estado:** hallazgo estático confirmado; implementación pendiente.
+- **Estado:** implementación estática/harness completada; prueba real de navegador pendiente.
 - Al navegar a un acordeón del mismo módulo desde el TOC móvil, trasladar foco de forma accesible al control/destino después de cerrar el sidebar, evitando dejar foco en un elemento oculto.
 - Definir comportamiento de foco para navegación a otro módulo y clic exterior; no forzar retorno al toggle si el usuario ya ha enfocado otro control.
 - Probar hash directo, recarga, atrás/adelante, enlaces entre módulos y fetch fallido; verificar el aviso `role=status`.
@@ -393,7 +393,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-NAV-078 — destino canónico de «Volver al Índice»
-- **Estado:** 16 enlaces rotos confirmados; destino semántico pendiente.
+- **Estado:** destino corregido estáticamente en MAN-UX-NAV-104; validación de navegador pendiente.
 - Definir si el control vuelve al portal principal o al inicio/índice del módulo; unificar la etiqueta para que describa la acción.
 - Si se elige el portal, usar ruta relativa correcta `../index.html` sin fragmento inexistente. Si se elige ancla, crearla y verificarla primero.
 - Corregir los 16 enlaces en M2/M3/M4/M5/M7/M8/M9; conservar y revisar los tres enlaces de M1.
@@ -421,13 +421,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-SEM-082 — completar relación ARIA de acordeones
-- **Estado:** estructura adyacente 30/30 correcta; nueve IDs pendientes.
+- **Estado:** nueve IDs, 30 type=button y 10 relaciones preparadas; validación runtime de aria-controls pendiente.
 - Asignar IDs estables y únicos a los nueve paneles sin ID en M6/M7/M10; mantener la adyacencia botón/panel.
 - Validar que cada botón exponga `aria-controls` correcto y que `aria-expanded` cambie al abrir/cerrar.
 
 
 ### MAN-UX-PERF-083 — desacoplar controles del fetch de TOC
-- **Estado:** riesgo de bloqueo de inicialización confirmado por lectura de código; rendimiento real no medido.
+- **Estado:** controles desacoplados, carga progresiva y harness simulado completados; medición real en navegador pendiente.
 - Registrar inmediatamente los listeners esenciales de toggle, Escape/cierre y navegación antes de esperar los fetch de módulos.
 - Evaluar carga progresiva del TOC y timeout/aviso por módulo, evitando bloquear el menú por una sola respuesta lenta.
 - Medir en navegador con red lenta y una ruta de módulo fallida; verificar que el panel abre y cierra mientras carga el índice.

@@ -524,3 +524,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX020.md, checkpoint.md | MAN-CP-UX-AUD-114 / MAN-UX-SEM-114 | Code Review favorable de type=button en 30 acordeones; 10 toggles conservados. |
+
+
+| 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX021.md, checkpoint.md | MAN-CP-UX-AUD-115 / MAN-UX-SRC-115 | Se prepara artifact verificable con ocho PNG sin alt y manifiesto SHA-256; permisos de solo lectura y timeout. El push del workflow disparará extracción. |

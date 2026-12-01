@@ -6,9 +6,12 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   extract:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,7 +21,7 @@ jobs:
       - name: Extract DOCX and PDF
         run: |
           python - <<'PY'
-          import os, zipfile, fitz
+          import os, zipfile, fitz, shutil, hashlib
           zipfile.ZipExtFile._update_crc = lambda self, data: None
           from docx import Document
           root='documentos/fuentes'
@@ -61,6 +64,31 @@ jobs:
                       if i<=40:
                           pix=page.get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False)
                           dest=os.path.join(out,fn+'_paginas',f'{i:03}.png');os.makedirs(os.path.dirname(dest),exist_ok=True);pix.save(dest)
+          # Copia acotada de los PNG web pendientes de inspección visual.
+          web_assets = [
+              'm1_inspeccion_de_vehiculo_21.png',
+              'm1_inspeccion_de_vehiculo_22.png',
+              'm2_empalmes_3.png',
+              'm2_empalmes_6.png',
+              'm2_uso_de_terminales_remachables_2.png',
+              'm2_uso_de_terminales_remachables_4.png',
+              'm2_uso_de_terminales_remachables_7.png',
+              'm2_configuracion_del_relee_4.png',
+          ]
+          web_out=os.path.join(out,'web_assets')
+          os.makedirs(web_out,exist_ok=True)
+          manifest=[]
+          for name in web_assets:
+              source=os.path.join('assets','images',name)
+              if os.path.isfile(source):
+                  dest=os.path.join(web_out,name)
+                  shutil.copy2(source,dest)
+                  with open(source,'rb') as f: digest=hashlib.sha256(f.read()).hexdigest()
+                  manifest.append(f'{name}\t{os.path.getsize(source)}\t{digest}\tCOPIADA')
+              else:
+                  manifest.append(f'{name}\t0\t-\tNO_ENCONTRADA')
+          with open(os.path.join(out,'web_assets_manifest.tsv'),'w',encoding='utf-8') as f:
+              f.write('archivo\ttamano_bytes\tsha256\testado\n'+'\n'.join(manifest))
           print('Extraccion completada:', os.listdir(out))
           PY
       - uses: actions/upload-artifact@v4

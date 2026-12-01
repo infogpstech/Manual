@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-085 — landmarks y metadatos básicos
-- Fecha: 2026-12-01. Revisión estática de index.html y M1–M10.
-- Las once páginas declaran `lang="es"`, meta viewport, title único, un `main`, un `header`, un `footer` y un `aside` con etiqueta accesible; el nav global declara `aria-label="Temas por módulo"`.
-- **Resultado:** estructura base de página y metadatos consistentes en 11/11 archivos.
-- **Límite:** no confirma orden real de lectura, anuncio por lector de pantalla, visibilidad/foco ni conformidad WCAG. Sin cambios.
-- **Siguiente:** validar landmarks y nombres accesibles en lector de pantalla tras resolver issues de foco/encabezados.
-
-
 ### MAN-CP-UX-AUD-086 — consolidación del estado del plan UX013
 - Fecha: 2026-12-01. Se actualizó `Plan_implementacion_UX013.md` con estado real de lotes A–F.
 - A/B parcialmente ejecutados con análisis estático; C/D/E revisados estáticamente pero sin runtime; F pendiente hasta correcciones y entorno de prueba.
@@ -273,3 +265,14 @@
 - Code Review favorable: 30 acordeones reciben type="button"; diez toggles ya tipados permanecen intactos.
 - Diff sin cambios de ARIA, clases, textos, IDs, estructura ni JS.
 - Siguiente: continuar con el siguiente hallazgo P1 del backlog, inspección visual de imágenes informativas sin alt.
+
+
+### MAN-CP-UX-AUD-115 — inicio de extracción de PNG para inspección
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 65364d21ebdd4ffc6642e43df0a5fc615e595b02.
+- Se actualizan estados de tareas ya implementadas: reduced-motion/foco, enlaces de retorno, IDs/type de acordeones y TOC no bloqueante quedan como implementación estática/harness completada; navegador real sigue pendiente.
+- MAN-UX-IMG-073 permanece pendiente porque el canal GitHub no entrega bytes PNG inspeccionables. Se inventariaron 84 assets (34,768,748 bytes); se seleccionaron ocho PNG sin alt.
+- Se revisó workflow extraccion-fuentes.yml: publica artifact temporal, tiene workflow_dispatch y trigger push sobre el propio archivo; no hay acción connector de dispatch.
+- Se define copiar solo los ocho PNG al artifact, crear manifiesto SHA-256, añadir contents:read y timeout de 30 minutos. El commit disparará el workflow por su trigger push.
+- Plan: Plan_implementacion_UX021.md.
+- Estado: checkpoint de inicio; sin cambios de código/workflow en este commit.
+- Siguiente: actualizar workflow, ejecutar extracción, descargar artifact e inspeccionar visualmente los ocho PNG antes de redactar alt.

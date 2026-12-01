@@ -1381,3 +1381,14 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Otros atributos/estructura | Sin cambios |
 | Diff | Solo 30 atributos añadidos |
 | Code Review | Favorable |
+
+
+## MAN-CP-UX-AUD-115 — extracción de imágenes para inspección
+| Recurso | Cantidad | Acción |
+|---|---:|---|
+| Assets en assets/images | 84 | Inventario metadata |
+| Tamaño total | 34,768,748 bytes | No se copia todo al artifact |
+| PNG sin alt | 8 | Copia acotada al artifact |
+| Manifiesto | SHA-256/tamaño/estado | Trazabilidad |
+| Workflow | workflow_dispatch y push al cambiar workflow | Commit en rama activa trigger |
+| Alt | No asignar aún | Requiere inspección visual |
