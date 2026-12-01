@@ -80,3 +80,8 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 ## MAN-UX-AUD-029 — consistencia del botón lateral
 - `navigation.js` modifica textContent del botón en páginas de módulos, lo que reemplaza markup/icono; portada mantiene SVG. Estado aria-expanded inicial/desktop requiere revisar sincronización.
 - Proponer icono persistente y actualización de label/estado sin destruir markup. Sin cambios.
+
+
+## MAN-UX-AUD-030 — disposición automática de imágenes
+- `image-layout.js` manipula contenedores directos de panel/text-block; agrupa consecutivos en secuencia y aplica floats alternos a imágenes aisladas.
+- No se comprobó defectuoso, pero requiere validación de orden visual/lectura y comportamiento responsive. Sin cambios.
