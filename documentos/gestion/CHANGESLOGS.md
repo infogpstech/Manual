@@ -310,3 +310,5 @@
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-037 | Cotejo estructural de inspección interior en M3: numeración I → III sin II. Sin cambios funcionales. |
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-038 | M5: se detectó que el acordeón 8.1 aparece después del 9; hallazgo estructural confirmado por inspección estática. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Tareas_activas_4.md, checkpoint.md | Revisión cruzada M4–M10 | Reconfirmación estática de hallazgos previos; no se duplica ningún ID ni se modifica código funcional. |
