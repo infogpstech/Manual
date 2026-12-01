@@ -318,3 +318,13 @@
 - Se inspeccionó contacto visual de los 31 medios de Parte V. Incluyen diagramas de relé, fusileras, cableado, motocicletas, QR y advertencias; no se ha realizado aún correspondencia individual con módulos/assets.
 - No se modificó código ni se incorporaron imágenes. La integración queda sujeta a revisión de seguridad técnica porque la fuente describe intervenciones en circuitos de encendido, combustible, BCM, CDI y Push Start que no deben generalizarse.
 - Próximo: revisar el texto de cada subapartado 6.5.1–6.5.5 con criterio de seguridad, decidir distribución M7/M9 y cotejar las imágenes de Parte V antes de implementación. No ejecutar Beta.
+
+
+### MAN-CP-UX-PARTV-IMG-006 — inicio de cotejo de imágenes Parte V
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se creó e inspeccionó contacto visual de los 31 medios extraídos de Manual Borrador_parte V.docx.
+- M7 referencia actualmente siete imágenes: cinco de configuración de relé y dos relacionadas con empalmes/motocicleta. La presencia de 31 medios fuente no implica que deban insertarse todos; hay QR, diagramas, advertencias, fotos de casos y posibles duplicados.
+- Se observó que image4, image18 e image23 son diagramas de relay con diferencias de terminales/textos; no se consideran equivalentes sin validación técnica. Las imágenes de fusileras, cableado y motocicletas se dejan pendientes de correspondencia individual. Los QR no se publicarán sin validar destino y permisos.
+- MAN-UX-PARTV-IMG-006 quedó registrada en Auditoría.md y Tareas_activas.md. Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006/.
+- No se modificaron módulos ni assets. No se ejecutó QA navegador ni Beta.
+- Próximo: completar cotejo visual de imágenes por sección fuente 6.5.1–6.5.5, relacionarlas con los assets m2_* existentes y separar los recursos que pertenecen a otras partes del manual.
