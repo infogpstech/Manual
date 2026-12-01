@@ -634,3 +634,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Alcance | Hallazgo | Acción |
 |---|---|---|
 | M1–M10 | Sin enlace de salto al contenido principal detectado; navegación global precede al contenido | Añadir skip link visible en foco y validar navegación teclado/lector |
+
+
+### MAN-UX-AUD-029 — botón toggle
+| Hallazgo | Acción |
+|---|---|
+| `updateToggleState` reemplaza `textContent` en módulo, destruyendo cualquier iconografía/markup; portada preserva SVG al retornar. Estado ARIA desktop y mobile no sincronizado de forma idéntica | Uniformar botón con icono persistente y estado ARIA consistente en todos los puntos de entrada |
