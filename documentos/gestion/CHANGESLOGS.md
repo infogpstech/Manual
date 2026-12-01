@@ -618,3 +618,9 @@
 
 
 | 2026-12-01 | modulos/modulo1.html–modulo10.html, Parte VII secciones 7/8.8/8.9, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX035.md, checkpoint.md | MAN-CP-UX-AUD-145 / MAN-SRC-097 | Inicio de auditoría estructural para mapear 13 grupos de requisitos. Se registra que 8.8 es el checklist operativo y 8.9 se solapa con sección 7. Sin cambios HTML. |
+
+
+| 2026-12-01 | Matriz_requisitos_instalacion_UX035.md, Matriz_trazabilidad_fuentes_web.md, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX035.md, checkpoint.md, Consolidacion_prioridades_UX.md | MAN-CP-UX-AUD-146 / MAN-SRC-097 | Matriz de 13 requisitos contrastada con M1–M10. Se propone 8.8 como checklist único en M4 sección 20; 8.9 como criterios de referencia sin segunda lista. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX036.md, checkpoint.md | MAN-CP-UX-AUD-147 / MAN-UX-EDT-141 | Checkpoint de inicio; se registran brechas de tendido/protección GPS y campos de orden de trabajo, y se respaldan M3/M4 por blob SHA. Sin cambios HTML en este commit. |
