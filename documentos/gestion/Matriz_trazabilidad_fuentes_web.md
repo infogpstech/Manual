@@ -359,3 +359,17 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Parte I, texto 171–175 e imagen 12 | GV75W impermeable y pinout | M2 afirma IP67 y recomienda eliminar conector | Validación OEM crítica | Confirmar IP67 y prohibir modificación de conector sin instrucción del fabricante |
 | M2, advertencia de conexión | Conectar negativo primero | No se localizó en texto Parte I | Sin fuente | Validar secuencia por modelo/OEM |
 | Parte I, imagen 14 | Probador incandescente | M5/M7 y procedimientos de prueba | Riesgo | Limitar uso por circuito y herramienta aprobada |
+
+
+
+### MAN-SRC-011-G — herramientas y preparación logística
+| Fuente | Contenido | Web | Estado | Acción |
+|---|---|---|---|---|
+| Parte I, 179–199 | Multímetro: VDC, ohmios, continuidad, corriente | M1/M3/M7 solo menciones; M5 sin sección de multímetro | Parcial | Crear contenido solo con método seguro, escalas, entrada, fusible y límites |
+| Parte I, 200–224 | Probador LED/incandescente y precauciones | M5 probador de línea; M7/M3 pruebas | Parcial / contradicción | Resolver uso de foco incandescente frente a riesgos SRS/BCM/ECU/CAN |
+| Parte II, 1–29 | Desarmadores | M5 | Parcial | Cotejar tipos, tamaños, palanca y protección de superficies |
+| Parte II, 30–59 | Cutter | M5 | Parcial | Cotejar dirección/profundidad y riesgos a arnés/fibra/CAN/SRS |
+| Parte II, 60–89 | Pelacables | M5 | Parcial | Cotejar calibre, filamentos y longitud de pelado |
+| Parte II, 90–118 | Crimpadora/remachadora | M5 | Parcial | Cotejar matriz/terminal/calibre, retención y protección |
+| Parte II, 119–132 | Kit e inventario logístico | M5 encabezado «Otros materiales utilizados» sin desarrollo | Ausente/parcial | Incorporar checklist si la fuente aprobada lo confirma |
+| README / alcance del proyecto | Herramientas avanzadas (osciloscopio, scanner, Power Probe, cautín, pistola calor, pinza amperimétrica) | No localizadas como desarrollo en M5 ni menciones en todos los HTML, salvo referencias dispersas | Fuente pendiente | Buscar en Partes III–VII u otras fuentes autorizadas; no asumir cobertura |
