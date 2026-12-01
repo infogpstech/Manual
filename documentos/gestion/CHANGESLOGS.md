@@ -240,3 +240,4 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-L | Añadida matriz detallada de recepción, formularios, inspección, preinstalación y limpieza. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-L | Registradas omisiones y validaciones pendientes de Parte III; no se modificó M3. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-011 | Guardado cotejo de Parte III páginas 21–37 y hallazgos contra M3.
+| 2026-11-30 | documentos/gestion/Auditoría.md / Matriz_trazabilidad_fuentes_web.md / Tareas_activas_3.md | MAN-GOV-002 | Aclarado que Partes I–VII son fragmentos de carga del manual completo, no equivalencias con módulos; cotejo y trazabilidad por contenido. |
