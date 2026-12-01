@@ -288,3 +288,6 @@
 
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-028 | Revisión de landmarks en M1–M10: ausencia de skip link. Sin cambios HTML/CSS. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-029 | Inspección del toggle de navegación: sustitución de textContent en módulos y estado ARIA desigual; no se modificó código. |
