@@ -461,3 +461,14 @@
 - **Pruebas:** inventario estático de encabezados y etiquetas img; sin inspección visual de los cinco binarios ni cotejo con fuente.
 - **Pendientes:** inspección visual, textos alternativos precisos, cotejo de numeración y revisión técnica contra la fuente maestra.
 - **Siguiente:** continuar con la inspección de módulos y activos gráficos, priorizando los que aún carecen de alt.
+
+### MAN-CP-SRC6-001 — auditoría de continuidad de módulos 5 y 6
+- **Fecha:** 2026-11-30
+- **Rama:** redesign/manual-ux-2026-11-30
+- **Estado:** revisión estática de continuidad y alcance completada; no se modificaron los HTML.
+- **Módulo 5:** identificados cuatro subtítulos que requieren jerarquía semántica; frase dividida alrededor de una imagen; contenedores vacíos; dos encabezados sin desarrollo; afirmación sobre identificación visual/táctil de cables requiere matiz y cotejo.
+- **Módulo 6:** tres apartados breves (herramientas, procedimiento general y prevención de daños), sin figuras; faltan validar contra fuente los criterios de parada, protección de conectores, fijaciones y comprobación final.
+- **Archivos:** Auditoría.md, Tareas_activas.md, CHANGESLOGS.md.
+- **Pruebas:** lectura completa de modulo5.html y modulo6.html; inventario de encabezados, imágenes y contenedores vacíos. No se ejecutó navegador ni se cotejó el PDF maestro.
+- **Nota:** se intentó preparar una normalización semántica automatizada del módulo 5, pero las coincidencias exactas fueron insuficientes; la operación se canceló antes de crear respaldo o modificar archivos.
+- **Siguiente:** corregir módulo 5 con cambios manuales de alcance pequeño, después de localizar la fuente; cotejar módulo 6 y continuar con módulo 7.
