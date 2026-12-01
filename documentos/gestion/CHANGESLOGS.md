@@ -697,3 +697,6 @@
 
 
 | 2026-12-01 | modulos/modulo5.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-TOOLS-DETAIL-007 | Se añaden instrucciones de uso correcto y precauciones para desarmadores, cutter, pelacables y remachadora; comparación exacta contra respaldo y revisión estática PASS. |
+
+
+| 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-RECEPTION-008 | Se completa recepción M3 con solicitud de documentos, aseguramiento del área y distinción entre llave mecánica y Smart Key; comparación exacta y revisión estática PASS. |
