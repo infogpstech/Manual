@@ -1,17 +1,3 @@
-### MAN-CP-SRC11-005 — inicio de auditoría de Parte I
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Avance:** cotejo inicial de Parte I líneas 87–138 contra M1; no se modificó contenido.
-- **Hallazgos:** discrepancia ©2026 fuente vs 2025 web; presaberes y glosario no trazados uno a uno; «triangulación» GNSS requiere precisión; siete competencias parcialmente representadas; comandos SMS/A-GPS/LBS/PWM/Add-a-Fuse añadidos sin procedencia confirmada; numeración de glosario inconsistente.
-- **Archivos:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
-- **Siguiente:** continuar cotejo de modelos y pines (Parte I líneas 139–175 y Parte II), después herramientas (Parte I/II) y formularios/recepción (Parte III).
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-006 — modelos, pinouts y medios de Parte I
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas líneas 139–175 de Parte I y 14 imágenes legibles contra M2.
@@ -329,3 +315,15 @@
 - **Pruebas:** lectura de texto e inspección visual de página PDF; contraste estático con M3. Sin navegador real.
 - **Limitación:** el DOCX Parte III sigue devolviendo contenido vacío desde GitHub; el hallazgo se apoya en PDF auxiliar.
 - **Siguiente:** cotejar las funciones del vehículo y los testigos de las páginas 28–29, y después la inspección física exterior de páginas 30–31.
+
+
+### MAN-CP-UX-AUD-033 — cotejo de inspección exterior en M3
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-UX-AUD-033.
+- **Fuente:** `Modulo 1.pdf`, página impresa 31 (página 11 del archivo), sección 10.2 e infografía.
+- **Hallazgo:** el texto de M3 no explicita la revisión de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con daños y luces de freno/reversa que aparecen en la fuente.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificaron HTML/CSS/JS ni fuentes.
+- **Pruebas:** cotejo textual y visual de página PDF con apartado exterior de M3; sin navegador real.
+- **Limitación:** DOCX Parte III sigue inaccesible desde GitHub; se usa PDF auxiliar.
+- **Siguiente:** completar revisión de páginas 28–29 sobre testigos y funciones; luego cotejar transición al bloque VI de preinstalación (páginas 32–37).
