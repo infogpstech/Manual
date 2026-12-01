@@ -1189,3 +1189,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** el flujo web no transmite de forma explícita las condiciones del área antes de iniciar la inspección. La omisión puede dejar sin verificar el espacio de trabajo, el acceso a puertas y la interferencia de otras actividades.
 - **Acción requerida:** incorporar el paso en el lugar correspondiente del flujo, conservando las cinco verificaciones y la infografía/figura de la fuente; cotejar su ubicación y redacción con la secuencia completa antes de editar.
 - **Estado:** hallazgo documental confirmado; sin cambios en HTML/CSS/JS. La fuente DOCX Parte III sigue sin poder leerse mediante GitHub, por lo que este cotejo se limita al PDF auxiliar disponible.
+
+
+### MAN-UX-AUD-032 — cobertura incompleta de inspección visual interior en M3
+- **Archivo afectado:** `modulos/modulo3.html`, sección «Protocolo de Inspección y Recepción del Vehículo».
+- **Fuente cotejada:** `Modulo 1.pdf`, página impresa 26 (página 6 del archivo), apartado «4. Protocolo de inspección visual interior del vehículo» e infografía.
+- **Hallazgo:** la fuente define una inspección visual previa que incluye ocho componentes (tablero de instrumentos, paneles/cubiertas, empaques de puertas, asientos y alfombrado, consola/revestimientos, tapicería del techo, palanca de cambios y parabrisas interior); además exige revisar pertenencias visibles del cliente y documentar toda anomalía, daño o faltante en la orden con evidencia fotográfica. M3 contiene una revisión física posterior de plásticos, parabrisas, tapizados/alfombras y herramientas, pero no reproduce el alcance completo ni el control de pertenencias y evidencia fotográfica de esta inspección inicial.
+- **Impacto:** la recepción puede quedar sin un registro sistemático de componentes interiores, objetos del cliente y evidencia de condiciones preexistentes antes de intervenir.
+- **Acción requerida:** separar la inspección visual inicial de la inspección física posterior, incluir los componentes/objetos indicados y hacer explícito el registro fotográfico de anomalías en la orden de trabajo; conservar la relación con la fuente visual.
+- **Estado:** omisión documental confirmada por texto e imagen; sin cambios HTML/CSS/JS. Cotejo limitado al PDF auxiliar disponible; DOCX Parte III aún inaccesible desde GitHub.
