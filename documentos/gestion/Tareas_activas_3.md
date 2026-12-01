@@ -35,3 +35,13 @@
 - **Decisión:** 8.8 será el único checklist final, recomendado en M4 sección 20; 8.9 se usa como fuente de criterios y no se duplica como segunda lista.
 - **Entregable:** documentos/gestion/Matriz_requisitos_instalacion_UX035.md.
 - **Plan:** documentos/gestion/Plan_implementacion_UX035.md.
+
+
+## MAN-UX-EDT-141 — completar criterios de tendido GPS y registro de instalación
+- **Fase:** UX036 — ampliación editorial de requisitos no críticos respaldados por Parte VII.
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Alcance:** M4, añadir criterios de tendido/protección del cableado y fijación/ubicación del GPS basados en Parte VII §7, puntos 6 y 7; M3, enumerar datos mínimos de registro basados en Parte VII §8.3.
+- **Hallazgos:** M4 ya planifica ubicación para calcular longitud, pero no desarrolla ruta, sujeción, holgura y exposición ambiental; M4 ya aborda terminales de chasis y contacto metálico, por lo que no se duplicará; M3 describe la orden de trabajo, pero no enumera los campos de IMEI, SIM, funciones instaladas y observaciones.
+- **Respaldos previos:** modulo3.html blob SHA 96196b4985c0036f831562b8489dd6993e2b1477; modulo4.html blob SHA d4e5876d1f2097e914269c9d26768298b7fd3f36 (commit base 562809f8ce38682efa168a821d0979414c6b4412).
+- **Restricciones:** usar solo criterios textuales de la fuente; no añadir valores, pinouts, procedimientos de corte, ubicación de micrófono ni instrucciones OEM; no modificar imágenes, CSS, JS, IDs o navegación.
+- **Plan:** documentos/gestion/Plan_implementacion_UX036.md.

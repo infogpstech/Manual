@@ -2305,3 +2305,9 @@ Se completó el cotejo de los 13 grupos de Parte VII sección 7 con los headings
 **Hallazgo de checklist:** Parte VII 8.8 contiene cinco bloques de verificación final; no se encontró una copia equivalente en la web. M4 sección 20 «Estándares de Calidad y Protocolo de Entrega» actualmente solo contiene tres fotografías de certificación. Se recomienda alojar 8.8 una sola vez en M4 sección 20; 8.9 se tratará como fuente de criterios que complementa la sección 7, sin publicarlo como segunda lista. M3 conserva documentación; M6 limpieza; M8 diagnóstico; M5 seguridad; M7 relés; M9/M10 casos especiales.
 
 Sin cambios HTML. No se añadieron procedimientos ni valores técnicos. La auditoría no incluye inspección visual completa de imágenes ni validación OEM. La matriz y secuencia editorial quedan en documentos de gestión para aprobación.
+
+
+### MAN-CP-UX-AUD-147 — inicio de ampliación editorial M3/M4
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 562809f8ce38682efa168a821d0979414c6b4412.
+
+Auditoría de M3/M4 frente a Parte VII §7.6, §7.7 y §8.3. M4 sección 10 planifica ubicación del GPS y agrupación funcional del arnés, pero no desarrolla tendido/sujeción/protección ni fijación y condiciones de ubicación del equipo. M4 sección 13 ya aborda terminales de anillo/horquilla, contacto directo con metal del chasis y efecto de recubrimientos; se conserva sin duplicar. M3 describe la orden de trabajo y contiene el rótulo «Información del dispositivo GPS», pero no enumera de forma textual IMEI, SIM, funciones instaladas, observaciones y condiciones particulares. Respaldo previo: M3 blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 blob d4e5876d1f2097e914269c9d26768298b7fd3f36. Sin cambios HTML en este checkpoint.

@@ -23,16 +23,3 @@ Mapear los 13 grupos de requisitos de la Parte VII, sección 7, contra los módu
 
 ## Restricciones
 No modificar HTML en esta fase. No publicar nuevos procedimientos técnicos ni crear listas redundantes. La matriz y propuesta editorial se documentarán primero para revisión.
-
-
-## Resultado de la matriz (MAN-CP-UX-AUD-146)
-La matriz completa está en `documentos/gestion/Matriz_requisitos_instalacion_UX035.md`. Se mapearon los 13 grupos de la sección 7 a M1–M10: 11 parciales, 2 insuficientes (instalación GPS y antena); relés/bloqueo tiene contenido específico, sujeto a validación técnica/OEM.
-
-### Decisión sobre checklist
-La fuente 8.8 tiene cinco bloques y no existe una copia completa equivalente en los módulos. M4 sección 20 actualmente contiene únicamente tres fotografías de certificación. Se recomienda incorporar 8.8 una sola vez en M4 sección 20, conservando sus cinco bloques; no copiar casillas a M3/M6/M8. La sección 8.9 se utilizará como fuente de criterios para completar contenido temático, no como segunda lista de control. M3 conserva documentación; M6 limpieza; M8 diagnóstico; M5 seguridad; M7 señales/relés; M9/M10 casos especiales.
-
-### Estado
-- Auditoría y matriz documental: completadas.
-- Cambios HTML: ninguno.
-- Pendiente: aprobación editorial del emplazamiento del checklist y validaciones técnicas/OEM para antenas, periféricos, relés/bloqueos y vehículos especiales.
-- Limitación: no se realizó inspección visual exhaustiva de todos los medios ni validación OEM.

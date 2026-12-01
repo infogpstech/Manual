@@ -104,3 +104,11 @@
 - Propuesta: incorporar 8.8 una sola vez en M4 sección 20; usar 8.9 como criterio editorial, sin duplicarlo como checklist. Mantener documentación en M3, limpieza en M6 y diagnóstico en M8.
 - Sin cambios HTML; sin validación OEM ni inspección visual completa de medios.
 - Entregable: Matriz_requisitos_instalacion_UX035.md. Siguiente: revisión editorial y aprobación técnica para fases A–D.
+
+
+### MAN-CP-UX-AUD-147 — inicio de ampliación editorial M3/M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 562809f8ce38682efa168a821d0979414c6b4412.
+- Tarea MAN-UX-EDT-141 / UX036. Alcance: M4 tendido/protección y ubicación/fijación GPS; M3 campos de registro de instalación.
+- Fuente: Parte VII §7.6, §7.7 y §8.3. M4 §13 ya cubre parcialmente tierra/chasis; no duplicar.
+- Respaldos exactos previos: M3 blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 blob d4e5876d1f2097e914269c9d26768298b7fd3f36.
+- Sin cambios funcionales en este commit. Siguiente: añadir solo criterios explícitos de fuente y comparar contra los blobs de respaldo.
