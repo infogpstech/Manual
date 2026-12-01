@@ -808,3 +808,19 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-017 — revisión de alt e IDs
+- **Fecha:** 2026-11-30. Revisión de las etiquetas img e IDs de M1–M10, diferenciando alt ausente y alt vacío.
+- **Confirmado:** ocho imágenes sin atributo alt (M3:2, M4:5, M7:1). Diez warning_icon con alt vacío, apropiado si son decorativos y la advertencia se expresa en texto. No se detectaron IDs duplicados.
+- **Corrección de método:** conteo anterior de imágenes M1 era incompleto; se retira como cifra fiable.
+- **Sin cambios.** Alt-text requiere inspección visual de recursos; browser test pendiente.
+
+
+
+
+
+
+
