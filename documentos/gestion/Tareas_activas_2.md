@@ -50,3 +50,10 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Riesgos:** micrófono sin consentimiento/aviso de ocupantes ni política de audio; ubicaciones superiores deben verificarse contra airbags; imagen de sondeo de conectores y uso de probador incandescente requieren límites; relés/bloqueo continúan bloqueados por contradicciones y validación OEM.
 - **Editorial fuente:** frase incompleta de sensor de temperatura (línea 52), frase extensa en parlante (19) y cierre de normas con puntuación deficiente (141).
 - **Siguiente:** seguir con el cotejo de Partes I–VI requisito por requisito, y continuar revisando imágenes/tablas de cada parte.
+
+
+### MAN-SRC-011-E — Parte I: presaberes y glosario (avance)
+- **Estado:** cotejo inicial de líneas 87–138 del DOCX Parte I contra M1 realizado; auditoría completa de Parte I aún pendiente.
+- **Hallazgos:** fuente ©2026 vs tabla/footer M1 ©2025; falta reproducir/decidir dedicatoria, agradecimientos e introducción; definición de triangulación debe precisarse; siete competencias no están trazadas una por una; glosario web difiere del fuente y tiene numeración 14→16 y 17 duplicado.
+- **Contenido sin fuente identificada:** comandos SMS genéricos, A-GPS/LBS detallado, magnitudes/PWM y regla «Use siempre Add-a-Fuse»; buscar procedencia en Partes II–VII/fichas OEM.
+- **Pendientes:** verificar concepto de «polling», tratamiento de datos de instalación, inmovilización remota y afirmación de apagado seguro; no editar M1 hasta cerrar auditoría global.
