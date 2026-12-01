@@ -177,3 +177,10 @@
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-010 | Registrada la confirmación de existencia de PDF y DOCX I–VII en GitHub y la limitación de lectura binaria; se mantiene bloqueado el cotejo de Parte VII. |
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-010 | Documentada la verificación de blobs fuente y la imposibilidad de validar el contenido interno/procedencia de Texto pegado.txt desde la lectura disponible. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC10-001 | Guardado el estado exacto de acceso a fuentes primarias y el siguiente paso de cotejo sin referencias inventadas. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011 | Añadido cotejo verificable de Parte VII tras recuperar artifact 15430556642; hallazgos detallados por rangos DOCX, discrepancia PDF/DOCX, privacidad de micrófono, diagnóstico de batería, tablas e imágenes. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011 | Ampliada trazabilidad de Parte VII a rangos específicos 1–926; documentadas brechas de pruebas, desinstalación, reactivación, diagnóstico y tablas. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011 | Creada continuación de tareas por superar Tareas_activas.md el límite de 10,000 caracteres; registradas siete sub-tareas de cotejo, privacidad, validación técnica y navegación. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_SRC3.md | MAN-SRC-011 | Creado plan de auditoría exhaustiva de fuentes maestras y trazabilidad, sin modificar contenido del manual durante esta fase. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-001 | Registrada extracción verificada, checksum, blobs fuente, hallazgos iniciales de Parte VII y próximos bloques de auditoría. |
