@@ -592,3 +592,6 @@
 
 
 | 2026-12-01 | modulo1.html, Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-137 / MAN-UX-EDT-137 | Se corrige secuencia 1–18 y errata en glosario M1; definiciones se mantienen por diferencias con fuente PDF p. 8. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-138 / MAN-UX-EDT-138 | Code Review favorable del glosario M1; secuencia 1–18 y errata corregidas; Pages build/deploy success. |

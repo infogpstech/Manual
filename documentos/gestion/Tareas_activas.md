@@ -730,7 +730,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-EDT-137 — corregir numeración y errata del glosario M1
-- **Estado:** implementación estática realizada; Code Review pendiente.
+- **Estado:** numeración/errata completadas y Code Review favorable (MAN-137/138); Pages build/deploy success. Cotejo terminológico de términos añadidos permanece pendiente.
 - Numeración corregida a 1–18 y «aLTErnativo» corregido a «alternativo».
 - No se reescriben definiciones: el PDF fuente p. 8 contiene 14 términos y no es equivalente al glosario web de 18 entradas.
 - Plan: `documentos/gestion/Plan_implementacion_UX030.md`.

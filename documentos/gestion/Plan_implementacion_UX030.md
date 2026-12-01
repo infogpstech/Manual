@@ -28,3 +28,12 @@ El PDF Parte I, página 8, contiene 14 términos con redacción y orden distinto
 
 ## Límites
 La consistencia terminológica y la validez técnica de términos adicionales (incluido LBS) requieren revisión editorial/técnica separada.
+
+
+## Code Review — MAN-138
+- Commit revisado: `a5acbcee9ae8ae72e9e6c89b6910c71c4e681da3`.
+- Blocking issues: 0; non-blocking de código: 0; nitpicks: 0.
+- Dos ordinales corregidos y una errata; definiciones y estructura preservadas.
+- Secuencia 1–18 validada; comparación inversa idéntica al respaldo.
+- GitHub Pages run 46729186813: build/deploy success.
+- Resultado: favorable. El cotejo terminológico de términos adicionales sigue abierto.

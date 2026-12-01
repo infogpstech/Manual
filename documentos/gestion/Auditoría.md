@@ -2175,3 +2175,14 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Cotejo de fuente: el PDF fuente disponible (Parte I, p. 8) contiene 14 términos con redacción/orden distintos. No es una equivalencia completa del glosario web de 18 entradas; por eso no se reescriben ni eliminan definiciones. Los términos añadidos y diferencias terminológicas permanecen pendientes de validación editorial.
 - Pruebas estáticas: secuencia 1–18 continua; errata anterior 0; nueva forma 1; texto restante, IDs, hrefs, src y estructura preservados.
 - Alcance exclusivamente editorial/ordinal; sin cambios técnicos.
+
+
+### MAN-UX-EDT-138 — Code Review del glosario M1
+- Commit revisado: `a5acbcee9ae8ae72e9e6c89b6910c71c4e681da3`.
+- Blocking issues: 0. Non-blocking de código: 0. Nitpicks: 0.
+- Numeración de 18 entradas consecutiva 1–18; la errata `aLTErnativo` ya no aparece.
+- Comparación inversa de los tres cambios de texto coincide exactamente con el respaldo: dos ordinales y una errata.
+- Definiciones, estructura, IDs, hrefs y src preservados.
+- GitHub Pages run 46729186813: build/deploy success.
+- **Resultado:** Code Review favorable. No requiere cambios adicionales.
+- Pendiente editorial separado: cotejar los cuatro términos añadidos y diferencias de definiciones con fuente aprobada; no se cierra la revisión terminológica integral.
