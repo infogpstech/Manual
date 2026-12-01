@@ -1422,3 +1422,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Aunque cada fetch tiene catch y el script muestra un aviso si falla, los controles de navegación no reciben listeners hasta que todas las solicitudes resuelven o rechazan. Una solicitud lenta o pendiente puede retrasar la apertura/cierre del menú y el manejo de teclado/hash.
 - **Impacto:** posible demora de interacción inicial, especialmente con conexión lenta o recursos de módulos pesados. No se midió en runtime; hallazgo de secuencia de código.
 - **Estado:** análisis estático; sin cambios JS. Siguiente: separar la inicialización inmediata de controles del fetch del índice y renderizar el TOC progresivamente o con timeout controlado; medir con red lenta en navegador.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-084 — Pages deployment y límite de pruebas de navegador
+- Fecha: 2026-12-01. GitHub Actions run `46705837660` para commit `3787fc127be8aa5cc514ee7b650638af9302dc0d` terminó con conclusión `success` (build/deploy de GitHub Pages).
+- El workflow ejecutado se denomina «pages build and deployment»; su éxito acredita publicación, no pruebas UX, HTML, accesibilidad ni JavaScript.
+- Se descargó el artifact `github-pages` del run exitoso anterior `46705273337` (commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`) y se extrajo para intentar validar el sitio localmente. La versión contiene el mismo código HTML/CSS/JS; los commits posteriores de este tramo solo actualizan documentación.
+- Chromium bloqueó el origen local `127.0.0.1` con el mensaje «Your organization doesn’t allow you to view this site»; el intento con archivo local no permitió completar la carga/automatización. No se sortearon las restricciones del entorno.
+- **Resultado:** prueba de navegador no ejecutada; no se reportan mediciones de viewport, navegación, foco, teclado ni consola. UX013-C/D permanecen pendientes de un entorno de navegador autorizado.
+- **Estado:** deployment de Pages exitoso; validación UX sin ejecutar. Sin cambios funcionales.

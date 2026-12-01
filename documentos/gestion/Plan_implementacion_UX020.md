@@ -42,3 +42,9 @@ Añadir type="button" únicamente a cada botón con clase accordion. No cambiar 
 - Conteos por módulo verificados: 3,4,1,4,4,3,5,1,2,3 (total 30).
 - 30/30 acordeones y 10/10 toggles con type=button.
 - No se modificaron textos, ARIA, clases ni JS.
+
+
+## Code Review — 2026-12-01
+- Diff revisado en M1–M10: solo se añadió type="button" a 30 botones accordion.
+- Los diez toggles permanecen intactos y correctamente tipados.
+- Code Review favorable; no se requieren cambios adicionales.

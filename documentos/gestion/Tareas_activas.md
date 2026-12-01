@@ -667,3 +667,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - 10/10 manual-nav-toggle ya tenían type="button" y se conservaron.
 - Conteos M1–M10: 3,4,1,4,4,3,5,1,2,3 acordeones.
 - Sin cambios JS, ARIA, textos o clases.
+
+
+### MAN-UX-SEM-082 — Code Review type=button
+- Estado: revisión favorable.
+- El diff añade exclusivamente type="button" a los 30 acordeones.
+- Los diez toggles no se modificaron y conservan type="button".
+- Sin cambios en ARIA, clases, textos, IDs ni JavaScript.

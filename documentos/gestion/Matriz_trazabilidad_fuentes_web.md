@@ -1371,3 +1371,13 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 |---|---:|---|---|
 | accordion | 30 | ausente | Añadir type="button" |
 | manual-nav-toggle | 10 | button | Conservar sin cambios |
+
+
+## MAN-CP-UX-AUD-114 — Code Review type=button
+| Control | Estado tras revisión |
+|---|---|
+| 30 accordion | type=button en todos |
+| 10 manual-nav-toggle | type=button conservado |
+| Otros atributos/estructura | Sin cambios |
+| Diff | Solo 30 atributos añadidos |
+| Code Review | Favorable |

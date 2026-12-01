@@ -1,12 +1,3 @@
-### MAN-CP-UX-AUD-084 — Pages deployment y límite de pruebas de navegador
-- Fecha: 2026-12-01. GitHub Actions run `46705837660` para commit `3787fc127be8aa5cc514ee7b650638af9302dc0d` terminó con conclusión `success` (build/deploy de GitHub Pages).
-- El workflow ejecutado se denomina «pages build and deployment»; su éxito acredita publicación, no pruebas UX, HTML, accesibilidad ni JavaScript.
-- Se descargó el artifact `github-pages` del run exitoso anterior `46705273337` (commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`) y se extrajo para intentar validar el sitio localmente. La versión contiene el mismo código HTML/CSS/JS; los commits posteriores de este tramo solo actualizan documentación.
-- Chromium bloqueó el origen local `127.0.0.1` con el mensaje «Your organization doesn’t allow you to view this site»; el intento con archivo local no permitió completar la carga/automatización. No se sortearon las restricciones del entorno.
-- **Resultado:** prueba de navegador no ejecutada; no se reportan mediciones de viewport, navegación, foco, teclado ni consola. UX013-C/D permanecen pendientes de un entorno de navegador autorizado.
-- **Estado:** deployment de Pages exitoso; validación UX sin ejecutar. Sin cambios funcionales.
-
-
 ### MAN-CP-UX-AUD-085 — landmarks y metadatos básicos
 - Fecha: 2026-12-01. Revisión estática de index.html y M1–M10.
 - Las once páginas declaran `lang="es"`, meta viewport, title único, un `main`, un `header`, un `footer` y un `aside` con etiqueta accesible; el nav global declara `aria-label="Temas por módulo"`.
@@ -275,3 +266,10 @@
 - Pruebas estáticas: 30/30 acordeones y 10/10 toggles con type=button.
 - Sin cambios de JS, ARIA, clases o contenido.
 - Siguiente: Code Review y continuar con la siguiente prioridad UX.
+
+
+### MAN-CP-UX-AUD-114 — Code Review type=button
+- Fecha: 2026-12-01. Commit revisado: 20681a1b389238317a07213708a39e8ea382190f.
+- Code Review favorable: 30 acordeones reciben type="button"; diez toggles ya tipados permanecen intactos.
+- Diff sin cambios de ARIA, clases, textos, IDs, estructura ni JS.
+- Siguiente: continuar con el siguiente hallazgo P1 del backlog, inspección visual de imágenes informativas sin alt.

@@ -1851,3 +1851,11 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Pruebas estáticas: 30/30 acordeones type=button; 10/10 toggles type=button; cero controles objetivo sin tipo.
 - No se modificaron etiquetas, ARIA, clases, scripts ni contenido.
 - Browser test real no requerido para el atributo, pero regresión interactiva global sigue pendiente.
+
+
+### MAN-UX-SEM-114 — Code Review type=button
+- Se revisó el diff del commit 20681a1b389238317a07213708a39e8ea382190f.
+- El diff de cada módulo solo añade type="button" a los botones con clase accordion.
+- Conteos confirmados: 30 acordeones, 10 toggles. Los toggles ya tenían type="button" y no aparecen modificados.
+- No se alteraron ARIA, clases, texto, IDs, estructura panel ni JavaScript.
+- **Resultado:** Code Review favorable; no se requieren cambios adicionales.

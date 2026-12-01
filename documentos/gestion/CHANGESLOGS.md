@@ -521,3 +521,6 @@
 
 
 | 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX020.md, checkpoint.md | MAN-CP-UX-AUD-113 / MAN-UX-SEM-113 | Se añade type=button a 30 acordeones; los diez toggles ya estaban tipados y permanecen sin cambios. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX020.md, checkpoint.md | MAN-CP-UX-AUD-114 / MAN-UX-SEM-114 | Code Review favorable de type=button en 30 acordeones; 10 toggles conservados. |
