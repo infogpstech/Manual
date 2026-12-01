@@ -27,3 +27,10 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 - **Seguridad:** no universalizar mantener batería conectada; prevalece procedimiento OEM para SRS/HV. No identificar coaxial/fibra/SRS por color o tacto.
 - **Imágenes:** M3 tiene 22 imágenes y dos sin alt; imagen21 es un conjunto de dos relés con ratings distintos, imagen22 un diagrama coaxial/fibra. Inspección visual inicial hecha; validación técnica y relación con fuente pendientes.
 - **Siguiente:** inspeccionar los medios restantes de Partes II–III y continuar con el cotejo de preinstalación/arnés/relay en Partes III–VI.
+
+
+### MAN-SRC-011-J — desmontaje, arnés y relé (avance)
+- **Estado:** cotejadas Parte III líneas 87–169 contra M4, M6 y M7.
+- **Brechas:** M6 no cubre todas las precauciones de desmontaje; M4 cubre parcialmente arnés/tendido; M7 mantiene contradicciones de relé.
+- **Riesgos críticos:** pin 85 definido como masa y luego puenteado a pin 30; L200 2025 indica «no puente 30–86» pero la configuración previa usa 30–85; corte puede apagar vehículo si está encendido; ubicaciones por zona no son universales; calibres 16/22 y color café requieren validación por corriente/modelo.
+- **Pendientes:** inspeccionar diagramas de relé y las imágenes del arnés; validar polaridad de bobina y diodo/resistencia del relé, esquema L200 2025 y norma de calibres; no cambiar M4/M6/M7 hasta aprobación técnica.
