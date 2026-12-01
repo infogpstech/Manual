@@ -61,3 +61,13 @@
 - **Revisión estática:** 7 IDs, 0 duplicados, 0 desbalances de etiquetas. GitHub Pages y navegador real pendientes.
 
 - **GitHub Pages:** build/deploy SUCCESS, run 46743132684 para el commit 5828ffa0c760f8d182377117331f84cae02bf0d3. La prueba real responsive/teclado en navegador sigue pendiente.
+
+
+## MAN-UX-EDT-146 — completar procedimiento seguro de desmontaje M6
+- **Fase:** UX041 — precisión del desmontaje, conectores y almacenamiento.
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Alcance:** corregir la indicación de fuerza en M6 §6.2 para que sea gradual y uniforme; ampliar el manejo de conectores y añadir almacenamiento/registro de daños, basándose en Parte II «Durante el desmontaje» y Parte III §1.4–1.6.
+- **Hallazgos:** M6 ya incluye herramientas plásticas, tornillos ocultos, conectores periféricos, protección de bordes y limpieza; §6.2 actualmente recomienda fuerza «firme y constante», menos precisa que la fuente que indica presión suave y uniforme.
+- **Restricciones:** no recomendar desconectar la batería; limitarse a apagar el vehículo antes de desconectar conectores periféricos, como indica la fuente. No añadir instrucciones eléctricas ni procedimientos de instalación.
+- **Respaldo:** modulo6.html blob SHA ea5f17faaf0a8752d6092e9fdc2f385e300fa42e (commit base aa3c1c0a4d2d9bd5b599d1b285cb39f771ddb24b).
+- **Plan:** documentos/gestion/Plan_implementacion_UX041.md.

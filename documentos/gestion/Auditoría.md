@@ -2400,3 +2400,11 @@ Se reemplazan las afirmaciones no respaldadas de VAG (gestión de energía/senso
 
 ### MAN-CP-UX-AUD-159 — GitHub Pages M10
 GitHub Actions run 46743132684 «pages build and deployment» concluyó `success` para el commit 5828ffa0c760f8d182377117331f84cae02bf0d3, que contiene la normalización editorial de M10. El commit documental c49b22611859968e0fa8198374ae6b0f7390dea7 no altera HTML. La prueba real de navegador responsive/teclado sigue pendiente.
+
+
+### MAN-CP-UX-AUD-160 — inicio de precisión de desmontaje M6
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** aa3c1c0a4d2d9bd5b599d1b285cb39f771ddb24b.
+
+M6 ya cubre herramientas de nylon/fibra, tornillos ocultos, conectores periféricos, protección de bordes y limpieza. Se detecta que §6.2 indica «Aplique fuerza firme y constante», mientras que Parte II «Durante el desmontaje» y Parte III §1.4 recomiendan fuerza controlada, presión suave y uniforme, comenzando por una esquina/borde y avanzando alrededor del panel. Parte III §1.5 recomienda revisar orientación del conector, apagar el vehículo antes de desconectar y tomar fotografías para facilitar el armado; §1.6 indica almacenar piezas ordenadamente y guardar tornillos/clips en recipientes. La fuente también pide informar inmediatamente daños accidentales a un superior.
+
+**Decisión:** ajustar únicamente el procedimiento mecánico de desmontaje y manejo de conectores; añadir almacenamiento/registro de daños. No incluir desconexión de batería ni intervención eléctrica. Respaldo M6: blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e. Sin cambios HTML en este checkpoint.

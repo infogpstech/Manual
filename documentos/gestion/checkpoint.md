@@ -208,3 +208,12 @@
 - GitHub Pages run 46743132684: build/deploy SUCCESS para commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
 - M10: afirmaciones sin respaldo sustituidas por cautelas generales OEM; despliegue exitoso.
 - Prueba real responsive/teclado pendiente.
+
+
+### MAN-CP-UX-AUD-160 — inicio de precisión de desmontaje M6
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: aa3c1c0a4d2d9bd5b599d1b285cb39f771ddb24b.
+- Tarea MAN-UX-EDT-146 / UX041. M6 §6.2 requiere corregir «fuerza firme y constante» por presión suave, uniforme y gradual.
+- Parte III §1.5 respalda apagar el vehículo antes de desconectar conectores periféricos y registrar su orientación; §1.6 respalda almacenamiento ordenado de piezas/tornillos/clips y reporte de daños.
+- Respaldo exacto M6: blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e.
+- Restricción: no recomendar desconexión de batería ni agregar procedimientos eléctricos.
+- Sin cambios HTML. Siguiente: aplicar corrección acotada y revisar contra respaldo.
