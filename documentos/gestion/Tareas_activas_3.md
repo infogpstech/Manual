@@ -58,3 +58,8 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 - Auditar los fragmentos como una fuente continua, reconstruyendo la secuencia mediante contenido, páginas, títulos, figuras y referencias.
 - No derivar la estructura o numeración de módulos web del nombre/número de cada archivo fuente.
 - Mapear cada contenido al módulo que le corresponda temáticamente, registrar cruces entre fragmentos y detectar duplicaciones/omisiones a nivel del manual completo.
+
+
+### MAN-SRC-011-M — continuación de cotejo M3
+- Revisar estructuras semánticas, funciones de inspección, registro de evidencias, voltaje, identificación y orden global. No modificar M3 hasta completar cotejo y validar cuestiones técnicas/OEM.
+- Prioridad siguiente: imágenes fuente y correspondencia de M3 con Parte III, después cubrir fragmentos restantes y cerrar matriz de cobertura global.
