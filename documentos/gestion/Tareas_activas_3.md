@@ -42,3 +42,13 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 - **Hallazgos adicionales:** antena GNSS no mejora cobertura celular 2G; lista de vehículos no aptos requiere año/versión/fuente; M7 no cubre todas las alternativas de Partes IV–VI.
 - **Estado de publicación:** procedimientos de bloqueo/corte quedan bloqueados hasta validación OEM, política de seguridad y aprobación técnica.
 - **Siguiente:** inspeccionar diagramas e imágenes de Partes IV–VI y continuar cotejo visual de 33 imágenes de Parte II y 36+ de Parte III; luego completar matriz de cobertura de Partes I–VI.
+
+
+### MAN-SRC-011-L — Parte III: recepción y preinstalación (avance)
+- **Estado:** cotejadas todas las páginas 21–37 del recorte PDF contra M3; revisión de estructura HTML y 22 imágenes.
+- **Omisiones confirmadas:** VIN en identidad; advertencia de batería y explicación serie/paralelo; higiene y limpieza final. Pendiente confirmar cobertura de pertenencias, funciones, polarizado y kit.
+- **Discrepancias:** fuente contradice Smart Key (una pulsación en texto, dos en ilustración); M3 omite Smart Key; flujo M3 mezcla recepción con cableado, soldadura y comandos; relé/pulsador aparecen como universales sin respaldo.
+- **Accesibilidad:** imágenes exterior _21.png y _22.png sin alt; inspeccionar visualmente antes de describir.
+- **Riesgo técnico:** el brillo del probador no mide 12/24 V; no presentar como método cuantitativo.
+- **Sin cambios:** M3 no modificado.
+- **Siguiente:** cotejar visualmente imágenes de Parte III y el formulario, revisar uno a uno los 11 grupos de funciones de p. 29, y luego completar Parte II (herramientas) con todas sus figuras.
