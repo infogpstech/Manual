@@ -1,15 +1,3 @@
-### MAN-CP-UX-AUD-077 — detalle de jerarquía de encabezados
-- Fecha: 2026-12-01. Se registraron ubicaciones y niveles de los saltos h1–h6 detectados en seis módulos.
-- M2: h1 línea 25 → h3 línea 62.
-- M3: h1 línea 25 → h3 línea 36; además, h4 de líneas 101, 141, 237, 275 y 295 contienen en algunos casos varios títulos/subtítulos o texto explicativo en el mismo elemento.
-- M4: h1 línea 25 → h3 línea 38.
-- M5: h1 línea 25 → h4 línea 38; herramientas/materiales se presentan como h4 sin niveles h2/h3 intermedios.
-- M7: h1 línea 25 → h3 línea 43.
-- M8: h1 línea 25 → h4 línea 35.
-- El h2 «Contenido del manual» del sidebar aparece antes del h1 principal en cada módulo; revisar orden de lectura/landmarks con lector de pantalla, no solo cambiar niveles de forma mecánica.
-- **Estado:** diagnóstico estático detallado; sin cambios HTML. Siguiente: proponer mapa semántico por módulo y separar encabezados de texto explicativo antes de editar; validar con lector de pantalla.
-
-
 ### MAN-CP-UX-AUD-078 — destino de enlaces «Volver al Índice»
 - Fecha: 2026-12-01. Se rastrearon las 19 referencias `href="#intro_manual_borrador_i"` en M1–M10 y el destino del portal index.
 - M1 contiene el ID `intro_manual_borrador_i` y sus 3 enlaces resuelven localmente. M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1) y M9 (2) suman 16 enlaces sin destino en su propio documento.
@@ -265,3 +253,14 @@
 - Plan: Plan_implementacion_UX018.md.
 - Estado: checkpoint de inicio; sin cambios JS.
 - Siguiente: implementar el foco tras cierre del sidebar y verificar rutas de hash, recarga, historial y error de fetch mediante pruebas estáticas/simuladas.
+
+
+### MAN-CP-UX-AUD-107 — implementación de foco TOC
+- Fecha: 2026-12-01. Commit de inicio: 99ef5126ed37e29e27755fa7527e21440123fcee. Rama: redesign/manual-ux-2026-11-30.
+- navigateToHash admite moveFocus y enfoca botón accordion para paneles o destino para headings/otros elementos; añade tabindex=-1 solo cuando hace falta.
+- TOC mismo módulo, hash inicial, hashchange y popstate mueven foco después del cierre/scroll.
+- Hash inexistente usa toggle como fallback.
+- Clic exterior enfoca control pulsado; si el foco estaba en sidebar y el clic no es enfocable, vuelve al toggle. Resize a móvil con foco dentro del sidebar también usa toggle.
+- Escape/toggle conservan restauración; aviso role=status y reduced-motion preservados.
+- Pruebas: V8 syntax PASS; comprobaciones estáticas PASS. Browser/teclado real pendiente.
+- Siguiente: Code Review y continuar con tareas P1 restantes.

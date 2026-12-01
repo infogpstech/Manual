@@ -109,15 +109,29 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (targetUrl.pathname === window.location.pathname && targetUrl.hash) {
       event.preventDefault();
       history.pushState(null, "", targetUrl.hash);
-      navigateToHash();
+      navigateToHash(true);
       updateActiveLink();
     }
   });
-  function navigateToHash() {
+  function focusElement(element) {
+    if (!element) return;
+    const canReceiveFocus = element.matches('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]');
+    if (!canReceiveFocus) element.setAttribute("tabindex", "-1");
+    try {
+      element.focus({ preventScroll: true });
+    } catch {
+      element.focus();
+    }
+  }
+  function navigateToHash(moveFocus = false) {
     if (!location.hash) return;
     const id = decodeURIComponent(location.hash.slice(1));
     const target = document.getElementById(id);
-    if (!target) return;
+    if (!target) {
+      if (moveFocus) toggle.focus();
+      return;
+    }
+    let focusTarget = target;
     const containingPanel = target.classList.contains("panel") ? target : target.closest(".panel");
     if (containingPanel) {
       const button = containingPanel.previousElementSibling;
@@ -125,6 +139,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         button.classList.add("active");
         button.setAttribute("aria-expanded", "true");
         containingPanel.style.display = "block";
+        if (target === containingPanel) focusTarget = button;
       }
     } else if (target.classList.contains("accordion")) {
       const panel = target.nextElementSibling;
@@ -134,7 +149,12 @@ document.addEventListener("DOMContentLoaded", async () => {
         panel.style.display = "block";
       }
     }
-    requestAnimationFrame(() => { const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; target.scrollIntoView({ behavior, block: "start" }); });
+    const scrollTarget = moveFocus ? focusTarget : target;
+    requestAnimationFrame(() => {
+      const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+      scrollTarget.scrollIntoView({ behavior, block: "start" });
+      if (moveFocus) focusElement(focusTarget);
+    });
   }
   function updateActiveLink() {
     toc.querySelectorAll("a[aria-current]").forEach(link => link.removeAttribute("aria-current"));
@@ -143,7 +163,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (active) active.setAttribute("aria-current", "location");
   }
   layout.addEventListener("click", event => {
-    if (layout.classList.contains("nav-open") && !sidebar.contains(event.target) && event.target !== toggle) closeMenu();
+    if (layout.classList.contains("nav-open") && !sidebar.contains(event.target) && !toggle.contains(event.target)) {
+      const clickedControl = event.target.closest('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      const focusWasInsideSidebar = sidebar.contains(document.activeElement);
+      closeMenu();
+      if (clickedControl) focusElement(clickedControl);
+      else if (focusWasInsideSidebar) toggle.focus();
+    }
   });
   document.addEventListener("keydown", event => {
     if (!sidebar.classList.contains("is-open")) return;
@@ -179,9 +205,10 @@ document.addEventListener("DOMContentLoaded", async () => {
       updateToggleState(false);
     } else if (!sidebar.classList.contains("is-open")) {
       sidebar.setAttribute("aria-hidden", "true");
+      if (sidebar.contains(document.activeElement)) toggle.focus();
     }
   });
-  window.addEventListener("hashchange", () => { navigateToHash(); updateActiveLink(); });
-  window.addEventListener("popstate", () => { navigateToHash(); updateActiveLink(); });
-  if (location.hash) { navigateToHash(); updateActiveLink(); }
+  window.addEventListener("hashchange", () => { navigateToHash(true); updateActiveLink(); });
+  window.addEventListener("popstate", () => { navigateToHash(true); updateActiveLink(); });
+  if (location.hash) { navigateToHash(true); updateActiveLink(); }
 });

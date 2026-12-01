@@ -500,3 +500,6 @@
 
 
 | 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX018.md, checkpoint.md | MAN-CP-UX-AUD-106 / MAN-UX-NAV-106 | Checkpoint de inicio para corregir foco después de navegación TOC, conservando comportamiento de Escape, toggle, clic exterior y aviso role=status. Sin cambios JS. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX018.md, checkpoint.md | MAN-CP-UX-AUD-107 / MAN-UX-NAV-107 | Se mueve foco al destino tras navegación TOC/hash; clic exterior, resize, Escape/toggle y role=status mantienen comportamiento accesible. Sintaxis V8 PASS; browser test pendiente. |

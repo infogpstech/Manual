@@ -601,3 +601,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Preservar aviso role=status ante fallos de fetch.
 - Respaldo: navigation.js c4c2c163b1f7ee7c815a0ca1c50a5dff0385e79f.
 - Pruebas: sintaxis JS, simulación de destino panel/heading, inspección de llamadas focus; browser real pendiente.
+
+
+### MAN-UX-NAV-075 — resultado de implementación
+- Estado: corrección estática completada; prueba real de navegador pendiente.
+- Navegación TOC mismo módulo, hash inicial, hashchange y popstate enfocan el destino.
+- Hash a panel enfoca el botón accordion; hash a heading/destino no enfocable aplica tabindex=-1 y enfoca el destino.
+- Hash inexistente devuelve foco al toggle.
+- Clic exterior enfoca el control pulsado; si el foco quedaría en sidebar oculto, usa toggle como fallback.
+- Resize a móvil también corrige foco si estaba dentro del sidebar que se oculta.
+- Escape/toggle siguen restaurando foco al toggle; role=status y reduced-motion se mantienen.
+- Sintaxis V8 PASS. Browser/teclado real pendiente.

@@ -1774,3 +1774,15 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Aplicar a clic del TOC mismo módulo, carga inicial con hash, hashchange y popstate. No restaurar foco al toggle en clic exterior; mantener Escape/toggle con restauración.
 - Respaldo: navigation.js blob c4c2c163b1f7ee7c815a0ca1c50a5dff0385e79f.
 - Estado: auditoría y diseño completados; sin cambios JS en este commit.
+
+
+### MAN-UX-NAV-107 — implementación de foco tras navegación
+- navigateToHash ahora admite moveFocus. Cuando el hash apunta a un panel, el foco va al botón accordion adyacente; cuando apunta a un heading u otro destino, se enfoca el destino, añadiendo tabindex=-1 solo si no es naturalmente enfocable.
+- El foco se aplica después del scroll y usa preventScroll para evitar un segundo desplazamiento.
+- El clic TOC del mismo módulo invoca navigateToHash(true) después de cerrar el sidebar.
+- Hash inicial, hashchange y popstate también mueven el foco, cubriendo deep links, recarga, atrás/adelante y navegación entre módulos.
+- Si el hash no tiene destino, el foco vuelve al toggle visible.
+- El clic exterior conserva el foco del control pulsado; si el foco permanecía dentro del sidebar y se pulsa un área no enfocable, vuelve al toggle. El clic sobre el propio toggle no se trata como clic exterior.
+- Al cambiar a viewport móvil, si el foco estaba dentro del sidebar que pasa a ocultarse, se mueve al toggle.
+- Escape/toggle siguen restaurando foco al toggle; el aviso role=status por fallo de fetch se conserva; reduced-motion continúa aplicado.
+- Pruebas estáticas: compilación V8 PASS y verificaciones de rutas de foco/atributos PASS. No se ejecutó navegador real.

@@ -36,3 +36,13 @@ Evitar que el foco quede dentro del sidebar móvil después de navegar a un dest
 
 ## Aceptación
 El foco nunca queda en el sidebar oculto después de navegación TOC; destino correcto recibe foco; Escape/toggle y clic exterior mantienen su comportamiento; role=status sigue disponible.
+
+## Resultado de implementación — 2026-12-01
+- navigateToHash acepta moveFocus y enfoca botón accordion o destino según el hash.
+- Destinos no naturalmente enfocables reciben tabindex=-1; focus usa preventScroll.
+- TOC mismo módulo, hash inicial, hashchange y popstate mueven foco.
+- Hash inexistente usa toggle como fallback.
+- Clic exterior enfoca el control pulsado; si el foco quedaría oculto, usa toggle. Resize a móvil con foco en sidebar también usa toggle.
+- Escape/toggle, role=status y reduced-motion se conservan.
+- Sintaxis V8 y comprobaciones estáticas: PASS.
+- Browser/teclado real pendiente.

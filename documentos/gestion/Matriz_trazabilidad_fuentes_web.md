@@ -1297,3 +1297,20 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Hash inicial/recarga | Abre panel y desplaza | Abrir, desplazar y enfocar |
 | Atrás/adelante | Abre/desplaza | Abrir, desplazar y enfocar |
 | Fetch fallido | Aviso role=status | Mantener aviso y su accesibilidad |
+
+
+## MAN-CP-UX-AUD-107 — resultado de foco TOC
+| Verificación | Resultado |
+|---|---|
+| TOC mismo módulo | navigateToHash(true) tras closeMenu |
+| Hash inicial/recarga | Foco al destino |
+| hashchange/popstate | Foco al destino |
+| Hash a panel | Foco al botón accordion |
+| Hash a heading | tabindex=-1 si procede y foco al heading |
+| Hash sin destino | Fallback al toggle |
+| Clic exterior a control | Foco al control pulsado |
+| Clic exterior a área no enfocable | Fallback al toggle si el foco estaba oculto |
+| Resize a móvil con foco en sidebar | Fallback al toggle |
+| Escape/toggle | Mantiene restauración al toggle |
+| role=status / reduced-motion | Preservados |
+| Sintaxis V8 | PASS |
