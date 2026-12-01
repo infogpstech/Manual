@@ -147,3 +147,12 @@
 - El commit 226253dbfa938eb07dc04968a1b34ca26396d298 añade únicamente documentación; no cambia los módulos.
 - MAN-UX-EDT-141 y MAN-UX-EDT-142: implementación y revisión estática completadas; Pages SUCCESS; prueba real de navegador responsive/teclado sigue pendiente.
 - Sin prueba visual afirmada. main permanece intacta.
+
+
+### MAN-CP-UX-AUD-152 — inicio de triage no invasivo M8
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 9ecffbf5aeca8517110bd67b542a407ed9f1cc97.
+- Tarea MAN-UX-EDT-143 / UX038, subfase M8 de MAN-UX-CONT-089.
+- M8 actual: tabla con dos síntomas; Parte VII añade flujo general y otros síntomas de instalación/servicio.
+- Respaldo exacto M8: blob edd42d335e336298392c93bc72ee5c87fc104ff9.
+- Exclusiones: sin pasos de corte, relay, fusibles, restauración de circuitos, corriente en serie, alimentación temporal por ignición o procedimientos de batería hasta revisión técnica. No usar ±0,60 mA como umbral universal.
+- Sin cambios HTML. Siguiente: incorporar flujo de triage no invasivo y tabla por síntoma, luego comparar y revisar.

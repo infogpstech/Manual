@@ -1,142 +1,17 @@
-# Tareas activas — continuación 4
-
-Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta continuación evita superar el límite normativo de 10,000 caracteres.
-
-## MAN-UX-AUD-014 — inventario estructural M1–M10
-- Conteo estático de encabezados, acordeones, imágenes y atributos alt en los diez módulos.
-- M3: 22 imágenes, 2 sin alt; M4: 16, 5 sin alt; M7: 7, 1 sin alt.
-- M6, M8, M9 y M10 presentan estructura relativamente escasa y requieren cotejo de cobertura (no expansión automática).
-- Conteos son preliminares; el parser de imágenes de M1 produjo conteo incompleto.
-- Sin cambios a módulos.
-
-## MAN-UX-AUD-015 — enlaces de retorno
-- 16 enlaces con hash `#intro_manual_borrador_i` no encontrado: M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1), M9 (2).
-- navegación.js intercepta TOC, pero no estos links.
-- Verificación estática no detectó archivos relativos ausentes en árbol; falta browser/network test.
-- Acción: reemplazar por destino existente y verificar.
-
-## MAN-UX-AUD-016 — responsive CSS
-- Tablas: falta wrapper/overflow explícito global; revisar una por una.
-- Acordeones: revisar wrapping y overflow de títulos largos.
-- Figuras: validar float/secuencia y orden de lectura.
-- reduced-motion: JS smooth-scroll no consulta preferencia de forma explícita.
-- Contraste, teclado, lector de pantalla, scroll y viewport real pendientes.
-- No se modificó CSS ni JS.
-
-## Continuidad de auditoría
-- Auditar el manual como una sola fuente continua, sin asignar módulos por nombres de fragmentos.
-- Cotejar el restante de Parte II–VI y figuras, formularios, tablas y referencias; completar matriz global.
-- Resolver contradicciones técnicas con fuente OEM/validación interna; no inventar ni editar procedimientos riesgosos.
-- Corregir links/alt/estructura editorial únicamente después de confirmar destino/imagen y respaldo.
-- Auditoría real de Android, navegador escritorio, zoom, lector de pantalla y WCAG sigue pendiente por ausencia de entorno de prueba.
 
 
-## MAN-UX-AUD-017 — accesibilidad de imágenes
-- Ocho imágenes técnicas/documentales carecen de alt (M3:2, M4:5, M7:1); inspeccionar antes de describir. Diez iconos de warning con alt vacío se consideran decorativos si redundantes al texto. IDs duplicados no detectados en módulos. Conteo M1 anterior descartado como incompleto.
+## MAN-UX-CONT-089 — cobertura editorial M6/M8/M9/M10
+- **Estado general:** auditoría comparativa completada; implementación por módulos en curso, con validaciones técnicas pendientes.
+- **Subfase M8:** desarrollar únicamente clasificación de síntomas y diagnóstico inicial no invasivo. No publicar pasos de fusibles, relés, corte, restauración de circuitos, medición de corriente en serie ni alimentación temporal por ignición sin revisión técnica aprobada.
+- **Fuente:** Parte VII, «2. Fallas comunes de la instalación» y diagnóstico de problemas reportados por clientes.
+- **Plan base:** documentos/gestion/Plan_implementacion_UX033.md.
 
-
-## MAN-UX-AUD-018 — reduced motion
-- `navigation.js` y `main.js` usan `scrollIntoView` smooth explícito; no consultan `prefers-reduced-motion`. Añadir lógica y verificar normal/reducido. No se modificó JS.
-
-
-## MAN-UX-AUD-019 — accordion/panel
-- Comprobación textual aproximada: 29 acordeones en M1–M10, no se detectó asociación control/panel cuestionable. Confirmar DOM y comportamiento con browser real. Sin cambios.
-
-
-## MAN-UX-AUD-020 — jerarquía headings
-- Auditoría estática h1–h6 detecta sidebar h2 antes del h1 principal, saltos de niveles (M2/M3/M4/M7 h1→h3; M5/M8 h1→h4), uso h5 en M7 y texto de contenido embebido en heading M3. Normalizar, separar sidebar/landmark y comprobar lector de pantalla. No se modificó HTML.
-
-
-## MAN-UX-AUD-021 — granularidad TOC
-- El TOC lateral se construye a partir de accordion; M3 reúne recepción/inspección/comunicación en una única entrada. Evaluar anchors selectivos por subtema, sin sobrecargar ni fragmentar el manual. No se modificó JS/HTML.
-
-
-## MAN-UX-AUD-022 — ARIA accordion
-- Paneles sin ID detectados: M6 3/3; M7 3/5; M10 3/3. `main.js` no asigna `aria-controls` si falta ID. Añadir IDs y validar. Sin cambios HTML/JS.
-
-
-## MAN-UX-AUD-023 — tablas
-- M1 (4 columnas) y M8 (2 columnas) presentan encabezados y cuerpo semánticos; CSS no tiene wrapper/estrategia de overflow. Probar móvil/zoom y ajustar. Sin cambios.
-
-
-## MAN-UX-AUD-024 — consolidación de matriz
-- La matriz repite rangos 367–464, 465–481, 806–829, 830–855 y 856–880 en bloques de ampliación. Separar una vista consolidada del historial, preservando registros. No se modificó la matriz.
-
-
-## MAN-UX-AUD-025 — acceso a fuente
-- DOCX II–VI devuelve texto vacío por acceso binario; búsqueda Library no recuperó originals. Cotejo previo basado en extractos/recortes. Recuperar fuente accesible y revisar página/figura/tabla antes de declarar auditoría exhaustiva cerrada. No se modificó contenido.
-
-
-## MAN-UX-AUD-026/027 — modal móvil y movimiento
-- Panel móvil visualmente modal (backdrop/trap), pero sin semántica de diálogo declarada; revisar role/modal, anuncio y foco en cierre por overlay.
-- Confirmado: JS smooth-scroll explícito no respeta actualmente reduced-motion de CSS; corregir helper de scroll tras completar audit/verificar respaldo.
-- No se hicieron cambios de código. Pruebas reales de lector de pantalla y browser siguen pendientes.
-
-
-## MAN-UX-AUD-028 — skip link
-- En M1–M10 no se detectó enlace para saltar directamente al contenido principal. Añadir uno consistente con foco visible y destino al `<main>`; probar teclado/lector. Sin cambios.
-
-
-## MAN-UX-AUD-029 — consistencia del botón lateral
-- `navigation.js` modifica textContent del botón en páginas de módulos, lo que reemplaza markup/icono; portada mantiene SVG. Estado aria-expanded inicial/desktop requiere revisar sincronización.
-- Proponer icono persistente y actualización de label/estado sin destruir markup. Sin cambios.
-
-
-## MAN-UX-AUD-030 — disposición automática de imágenes
-- `image-layout.js` manipula contenedores directos de panel/text-block; agrupa consecutivos en secuencia y aplica floats alternos a imágenes aisladas.
-- No se comprobó defectuoso, pero requiere validación de orden visual/lectura y comportamiento responsive. Sin cambios.
-
-
-## MAN-UX-AUD-031 — asegurar el área de trabajo antes de inspección
-- Fuente auxiliar: `Modulo 1.pdf`, página impresa 25, sección 3 e infografía.
-- M3 omite el paso y cinco verificaciones: estacionamiento correcto, apertura completa de puertas, área sin tránsito de personas, ausencia de trabajos simultáneos (reparación/lavado/accesorios) y capacidad de encendido.
-- Incorporar el paso en la secuencia adecuada y preservar su infografía, después de cotejar el flujo completo. No editar aún; auditoría abierta y DOCX Parte III inaccesible desde GitHub.
-
-
-## MAN-UX-AUD-032 — completar inspección visual interior y evidencia fotográfica
-- Fuente: `Modulo 1.pdf`, página impresa 26, apartado 4 e infografía.
-- M3 no cubre como control previo los ocho componentes enumerados, las pertenencias visibles del cliente ni el registro fotográfico obligatorio de anomalías/daños/faltantes en la orden.
-- Diferenciar inspección visual inicial de revisión física posterior; incorporar lista y evidencia fotográfica tras cotejar la secuencia completa. Sin cambios funcionales en esta fase.
-
-
-## MAN-UX-AUD-033 — completar inspección física exterior
-- Fuente: `Modulo 1.pdf`, página impresa 31, sección 10.2 e infografía.
-- M3 incluye carrocería, faros, retrovisores, insignias y llantas, pero no explicita revisión de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con rayones/golpes y luces de freno/reversa.
-- Completar lista exterior y registro en orden de trabajo, después de cotejar con la fuente primaria completa. Sin cambios funcionales en auditoría.
-
-
-## MAN-UX-AUD-034 — recuperar protocolo de higiene y limpieza
-- Fuente: `Modulo 1.pdf`, página impresa 37, apartado 4.4.
-- No se encontró el contenido ni medidas equivalentes en M1–M10. Faltan las reglas de higiene durante el trabajo y el protocolo de limpieza/verificación antes de devolver el vehículo.
-- Incorporar el apartado en la secuencia fuente, sin resumir las medidas de cuidado de superficies y retiro de residuos. Sin cambios funcionales en auditoría.
-
-
-## MAN-UX-AUD-035 — consolidación pendiente de estilos del título de portada
-- La inspección estática confirma que la regla final centra el H1 y que el HTML conserva las dos líneas solicitadas, pero `.cover-copy h1` y el subtítulo se redefinen en varios bloques CSS (líneas 53–65 y 97–102).
-- Consolidar reglas sin cambiar el resultado visual y validar con navegador/capturas en escritorio, tablet y móvil. Sin edición funcional durante auditoría.
-
-
-## MAN-UX-AUD-036 — restituir comunicación de fallas eléctricas al responsable
-- Fuente: `Modulo 1.pdf`, página impresa 28, advertencia de «Verificación de Funciones Eléctricas».
-- M3 indica revisar los componentes y registrarlos en la orden, pero omite reportar su estado al cliente, superior o encargado.
-- Recuperar esta instrucción en la advertencia asociada a la ilustración. Confirmado que la ilustración funcional sí está presente en M3. Sin cambios funcionales durante la auditoría.
-
-
-## MAN-UX-AUD-037 — corregir numeración de inspección interior
-- Fuente: `Modulo 1.pdf`, página impresa 30, secciones 9.1 y 9.2.
-- M3 pasa de «I. Condiciones Generales del Interior» a «III. Revisión de Herramientas», sin subsección II. Normalizar numeración (previsiblemente II) después de verificar el resto del módulo.
-- Sin cambios funcionales durante la auditoría.
-
-
-## MAN-UX-AUD-038 — normalizar secuencia de prevención de accidentes en M5
-- Revisar los acordeones numerados 9 y 8.1: el subapartado 8.1 aparece después de la sección 9.
-- Definir su ubicación dentro de la sección 8 o normalizar la numeración de acuerdo con el contenido completo.
-- Comprobar que el índice automático y los enlaces sigan el orden correcto.
-- Pendiente de implementación: no tocar HTML/CSS/JS mientras continúe la auditoría.
-
-
-## Revisión cruzada M4–M10 — 2026-12-01
-- Reconfirmados los hallazgos de contenido, estructura y accesibilidad ya documentados para M4, M6, M7, M8, M9 y M10.
-- No se creó un nuevo ID porque los problemas encontrados ya tienen registro previo; evitar duplicados.
-- DOCX Partes II–VII continúan sin extracción textual verificable por GitHub; el cotejo completo sigue condicionado a recuperar una fuente legible/aprobada.
-- Sin cambios HTML/CSS/JS.
+## MAN-UX-EDT-143 — ampliar triage no invasivo de M8
+- **Fase:** UX038 — diagnóstico por síntoma y límites de intervención.
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Alcance:** ampliar M8 con el flujo general de diagnóstico y una tabla de síntomas/primera acción segura, basada en la Parte VII. Mantener las intervenciones eléctricas detalladas fuera de alcance.
+- **Hallazgos:** M8 contiene solo dos filas («Sin GPS» y «No reporta»). La fuente incluye flujo de identificación, inspección, pruebas manuales, consulta con monitoreo y determinación de causa, además de síntomas de arranque, periféricos, ignición, botón de pánico, relay y batería.
+- **Riesgos:** la fuente incluye procedimientos eléctricos que requieren revisión técnica: circuitos de corte/relé/fusibles, restauración de circuitos, corriente parasitaria con multímetro en serie, prueba temporal de alimentación por ignición y pruebas de batería. También presenta numeración duplicada «2.4» y un criterio de ±0,60 mA que no debe convertirse en límite universal.
+- **Respaldo:** modulo8.html blob SHA edd42d335e336298392c93bc72ee5c87fc104ff9 (commit base 9ecffbf5aeca8517110bd67b542a407ed9f1cc97).
+- **Restricciones:** no añadir valores, pinouts, instrucciones de relé/fusible, métodos de medición ni procedimientos de batería; no atribuir automáticamente una falla al GPS; derivar a monitoreo o técnico responsable cuando corresponda.
+- **Plan:** documentos/gestion/Plan_implementacion_UX038.md.

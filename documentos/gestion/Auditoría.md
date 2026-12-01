@@ -2343,3 +2343,13 @@ Se incorpora en M4 sección 20 «Estándares de Calidad y Protocolo de Entrega»
 **Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit de código:** 3a3ad3205a936cd668036052b94b1f65ab3fb787.
 
 GitHub Actions run 46740883106 «pages build and deployment»: conclusión `success` para el commit que contiene las modificaciones de M3/M4 y el checklist 8.8. El commit posterior 226253dbfa938eb07dc04968a1b34ca26396d298 solo actualiza documentación, sin modificar código web. La comparación contra el commit base 562809f8ce38682efa168a821d0979414c6b4412 confirma que el diff funcional se limita a M3 y M4, y los demás cambios corresponden a trazabilidad/planes/checkpoints. No se ejecutó prueba real en navegador, responsive ni teclado; permanece pendiente.
+
+
+### MAN-CP-UX-AUD-152 — inicio de triage no invasivo M8
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 9ecffbf5aeca8517110bd67b542a407ed9f1cc97.
+
+Auditoría de M8: el módulo contiene únicamente dos filas de fallas («Sin GPS», «No reporta») dentro de una tabla; no presenta flujo de diagnóstico ni otras categorías de síntomas. Parte VII incluye proceso general (identificar problema, inspeccionar instalación, realizar pruebas manuales, consultar monitoreo, determinar origen e intervenir solo cuando corresponda), además de fallas de arranque tras bloqueo, periféricos, movimiento con vehículo apagado, botón de pánico, descarga de batería y ruido de relay.
+
+**Límites técnicos:** no trasladar todavía procedimientos de corte/relay/fusibles, restauración de circuitos originales, medición de corriente parasitaria con multímetro en serie, prueba temporal de alimentación a ignición ni procedimientos de batería. La fuente presenta numeración duplicada «2.4» y menciona ±0,60 mA en un contexto que también advierte que no existe un umbral universal; no convertirlo en criterio de aceptación.
+
+**Respaldo M8:** blob edd42d335e336298392c93bc72ee5c87fc104ff9. Sin cambios HTML en este checkpoint.

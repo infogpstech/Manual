@@ -636,3 +636,6 @@
 
 
 | 2026-12-01 | GitHub Pages run 46740883106; modulos/modulo3.html, modulos/modulo4.html; checkpoint.md, Auditoría.md, Tareas_activas_3.md | MAN-CP-UX-AUD-151 / MAN-UX-EDT-141/142 | Build/deploy Pages SUCCESS para el commit con los cambios M3/M4; prueba real de navegador responsive/teclado pendiente. |
+
+
+| 2026-12-01 | modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-152 / MAN-UX-EDT-143 | Checkpoint de inicio para ampliar diagnóstico no invasivo M8; se registran riesgos técnicos y respaldo exacto. Sin cambios HTML. |
