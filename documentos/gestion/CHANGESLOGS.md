@@ -661,3 +661,6 @@
 
 
 | 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-160 / MAN-UX-EDT-146 | Checkpoint de inicio para corregir fuerza de desmontaje, manejo de conectores y almacenamiento de piezas, basado en Partes II–III. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-161 / MAN-UX-EDT-146 | Se corrige fuerza de desmontaje, manejo de conectores y almacenamiento de piezas; comparación inversa y revisión estática PASS; Pages/browser pendientes. |

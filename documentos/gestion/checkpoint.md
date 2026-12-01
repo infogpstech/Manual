@@ -217,3 +217,11 @@
 - Respaldo exacto M6: blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e.
 - Restricción: no recomendar desconexión de batería ni agregar procedimientos eléctricos.
 - Sin cambios HTML. Siguiente: aplicar corrección acotada y revisar contra respaldo.
+
+
+### MAN-CP-UX-AUD-161 — M6 desmontaje
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+- §6.2 corregido a presión suave/uniforme/gradual; conectores: vehículo apagado, revisar orientación/seguro, no tirar de cables, referencia fotográfica.
+- Nuevo acordeón 6.5: almacenamiento ordenado y reporte inmediato de daños.
+- Comparación inversa PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. Sin CSS/JS/medios/IDs existentes.
+- No se añadió recomendación de desconectar batería ni procedimiento eléctrico. Pages y navegador real pendientes.

@@ -2408,3 +2408,11 @@ GitHub Actions run 46743132684 «pages build and deployment» concluyó `success
 M6 ya cubre herramientas de nylon/fibra, tornillos ocultos, conectores periféricos, protección de bordes y limpieza. Se detecta que §6.2 indica «Aplique fuerza firme y constante», mientras que Parte II «Durante el desmontaje» y Parte III §1.4 recomiendan fuerza controlada, presión suave y uniforme, comenzando por una esquina/borde y avanzando alrededor del panel. Parte III §1.5 recomienda revisar orientación del conector, apagar el vehículo antes de desconectar y tomar fotografías para facilitar el armado; §1.6 indica almacenar piezas ordenadamente y guardar tornillos/clips en recipientes. La fuente también pide informar inmediatamente daños accidentales a un superior.
 
 **Decisión:** ajustar únicamente el procedimiento mecánico de desmontaje y manejo de conectores; añadir almacenamiento/registro de daños. No incluir desconexión de batería ni intervención eléctrica. Respaldo M6: blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e. Sin cambios HTML en este checkpoint.
+
+
+### MAN-CP-UX-AUD-161 — implementación de desmontaje M6
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit:** 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+
+Se corrigió M6 §6.2: la fuerza sobre paneles ahora se describe como suave, uniforme y gradual, comenzando por una esquina/borde y revisando fijaciones si no cede. Se amplió la desconexión de periféricos con vehículo apagado, revisión de orientación/seguro, referencia fotográfica y prohibición de tirar de los cables. Se añadió acordeón 6.5 para almacenamiento ordenado de piezas/tornillos/clips y reporte inmediato de daños.
+
+Comparación inversa contra M6 blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. No se modificaron CSS/JS/medios/IDs existentes/navegación y no se incluyó desconexión de batería. GitHub Pages pendiente.

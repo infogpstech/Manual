@@ -22,3 +22,9 @@ No recomendar desconectar la batería; no agregar métodos de medición ni inter
 
 ## Verificación
 Comparación inversa, IDs únicos, balance de etiquetas, jerarquía de acordeones y Code Review; Pages y navegador real cuando sea posible.
+
+
+## Resultado de implementación — MAN-CP-UX-AUD-161
+M6 §6.2 ahora indica presión suave, uniforme y gradual, liberando clips alrededor del panel y revisando fijaciones ocultas si no cede. El manejo de conectores incluye apagar el vehículo, revisar orientación/seguro, usar referencia fotográfica y no tirar de los cables. Se añadió acordeón 6.5 para almacenamiento ordenado y reporte de daños.
+
+Comparación inversa PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. No se añadió desconexión de batería ni instrucciones eléctricas. Pages pendiente.
