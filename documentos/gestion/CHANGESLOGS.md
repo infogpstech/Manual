@@ -609,3 +609,6 @@
 
 
 | 2026-12-01 | modulos/modulo1.html, Auditoría.md, Tareas_activas.md, Matriz_trazabilidad_fuentes_web.md, Plan_implementacion_UX030.md, checkpoint.md | MAN-CP-UX-AUD-142 / MAN-UX-EDT-137 | Cotejo de glosario M1: 14 términos en fuente frente a 18 en web; se documentan cuatro entradas suplementarias y tres diferencias de alcance. Sin cambios de contenido. |
+
+
+| 2026-12-01 | modulos/modulo6.html, modulo8.html, modulo9.html, modulo10.html; DOCX II–VII; Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX033.md, checkpoint.md | MAN-CP-UX-AUD-143 / MAN-UX-CONT-089 | Auditoría comparativa confirma cobertura parcial M6, omisión de diagnóstico M8, brecha de casos especiales M9 y respaldo OEM insuficiente M10. Sin cambios funcionales. |

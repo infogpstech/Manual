@@ -67,3 +67,12 @@
 - Fuente: 14 términos; HTML: 18. Se identifican cuatro términos suplementarios y tres diferencias de alcance (Ubicación/Telemática, Pruebas/Pruebas de Plataforma y Datos de Orden de Trabajo/Datos de instalación).
 - No se alteran definiciones ni se eliminan entradas sin aprobación editorial. Tarea permanece abierta para validación de contenido.
 - Siguiente: resolver aprobación editorial de términos suplementarios/diferencias; en paralelo continuar MAN-UX-IMG-072 sin publicar recursos de terceros.
+
+
+### MAN-CP-UX-AUD-143 — auditoría comparativa M6/M8/M9/M10
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 01860c8a2c8de49e1db7399abaa24461ba7c42c0.
+- Se recupera artifact fuentes-extraidas (run 46716821513) y se cotejan DOCX Partes II–VII con cuatro módulos.
+- Hallazgos: M6 cobertura parcial; M8 omisión sustancial del diagnóstico de Parte VII; M9 cobertura insuficiente de casos especiales/vehículos no convencionales; M10 afirmaciones específicas sin respaldo OEM localizado.
+- No se modifica HTML ni contenido técnico; relay, corte, Smart Key, fusibles y HV quedan condicionados a revisión técnica/OEM.
+- Plan UX033 y registro de tarea creados. MAN-UX-CONT-089 permanece abierta hasta aprobación, implementación y pruebas.
+- Siguiente: validar estructura y alcance editorial/técnico; implementar por módulos con respaldo exacto y pruebas.

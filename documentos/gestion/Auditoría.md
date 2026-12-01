@@ -2249,3 +2249,25 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - El material fuente no autoriza a eliminar automáticamente las cuatro entradas añadidas ni a reemplazar las definiciones web: varias se apoyan en conceptos explicados fuera del glosario. Tampoco permite considerar equivalentes las entradas 11, 16 y 18 sin validación editorial.
 - **Decisión:** no modificar el glosario. Mantener las entradas suplementarias temporalmente y solicitar validación editorial de las cuatro incorporaciones y de las tres diferencias de alcance antes de normalizar. La corrección de numeración/errata sigue válida.
 - Code Review del contenido no aplica porque no hubo cambios funcionales. No se ejecutaron pruebas de navegador.
+
+
+### MAN-CP-UX-AUD-143 — auditoría comparativa de densidad M6/M8/M9/M10
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 01860c8a2c8de49e1db7399abaa24461ba7c42c0.
+
+**Fuentes:** artifact `fuentes-extraidas`, GitHub Actions run `46716821513`, head `78da443f32c95a52ef95002c202da40ff3630279`; textos DOCX de Partes II–VII. Se citan títulos y apartados, no números de página DOCX que el extracto no conserva.
+
+| Módulo | Estado HTML | Fuente pertinente | Hallazgo |
+|---|---|---|---|
+| M6 Desmontaje | 158 líneas; 4 acordeones; 0 imágenes. 6.1: tres herramientas; 6.2: tres pasos; 6.3: un párrafo; 6.4: limpieza añadida. | Parte II: «Durante el desmontaje»/«Precaución de uso»; Parte III: 1.2–1.6 (herramientas plásticas, clips/tornillos ocultos, fuerza gradual, desconexión y almacenamiento); Parte VII: 8.8 «Verificación Post Instalación». | **Cobertura parcial.** La fuente describe más técnicas y controles de reinstalación/inspección que los tres apartados iniciales de M6. 6.4 ya cubre limpieza, no la secuencia de desmontaje/reinstalación. |
+| M8 Configuración y diagnóstico | 89 líneas; 1 acordeón; tabla con dos fallas («Sin GPS», «No reporta»); 0 imágenes; 1 párrafo. | Parte VII: «2. Fallas comunes de la instalación», flujo de diagnóstico, «El vehículo no enciende después de realizar el corte», causas, diagnóstico, fusibles y fallas de periféricos. | **Omisión sustancial.** La fuente contiene diagnóstico mucho más amplio que la tabla web de dos filas. Los pasos de intervención de relay/corte/fusibles requieren revisión técnica. |
+| M9 Casos especiales | 89 líneas; 2 acordeones; una imagen decorativa HV; una advertencia HV y un caso breve de parabrisas térmico. | Parte V: Push Start y bombas; Parte VI: 6.5.6 vehículos no aptos y restricciones de bloqueo; Parte VII: 11 «Instalaciones en vehículos no convencionales». | **Cobertura insuficiente.** Las fuentes cubren restricciones y factibilidad de vehículos no convencionales que no están desarrolladas en M9. Priorizar seguridad y revisión técnica. |
+| M10 Fabricantes | 79 líneas; 3 acordeones; 3 párrafos breves VAG, Toyota/Lexus y BMW/Mini; 0 imágenes. | Partes V–VI contienen menciones puntuales a VW/Audi/BMW y vehículos de alta gama, pero no se localizó procedimiento OEM específico que sustente las afirmaciones actuales para las tres agrupaciones. | **Soporte OEM insuficiente.** No se confirman las notas sobre reposo, gestión de energía o batería híbrida con documentación por modelo/año/mercado. |
+
+**Riesgos y decisiones**
+- M6: ampliar flujo de desmontaje/reinstalación con Parte III y checklist 8.8, sin duplicar recepción/entrega.
+- M8: estructurar por síntoma, causa, verificación y solución; separar diagnóstico no invasivo de intervención eléctrica.
+- M9: distinguir seguridad general, factibilidad de instalación y autorización de bloqueo; no omitir restricciones.
+- M10: verificar cada afirmación con manual/boletín OEM por modelo, año, versión y mercado; no generalizar por marca.
+- No se trasladan pasos de relay, corte, Smart Key, fusibles o HV sin aprobación técnica/OEM.
+
+**Resultado:** la brevedad no se confirma como intencional en M6/M8/M9. M10 requiere trazabilidad OEM específica. Auditoría comparativa completada; sin cambios HTML ni contenido técnico. MAN-UX-CONT-089 permanece abierta hasta aprobación, implementación y pruebas.
