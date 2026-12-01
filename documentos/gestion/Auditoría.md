@@ -1047,3 +1047,13 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Funciones y testigos:** el contenido de testigos/funciones se presenta entre párrafos y figuras; se debe convertir en lista verificable, registrable y con estado (funciona/no funciona/no se pudo verificar), preservando la evidencia de condición previa.
 - **Interior:** descripción incluye elementos, pero se concatena y tiene errores de mayúsculas, puntuación y listas; cobertura de pertenencias, polarizado, asientos y kit debe cotejarse individualmente contra la fuente completa.
 - **Estado:** hallazgos documentados; M3 no se modificó. No se dispone de prueba real de navegador/lectores de pantalla ni validación OEM.
+
+
+### MAN-SRC-011-N — cierre de revisión textual M3: exterior, comunicación y entrega a instalación
+- Se inspeccionó el tramo final HTML: inspección exterior, comunicación de observaciones, firma y autorización de inicio.
+- **Accesibilidad visual:** las imágenes `m1_inspeccion_de_vehiculo_21.png` y `_22.png` carecen de atributo alt; no asignar descripciones genéricas sin identificar visualmente cada imagen y su finalidad.
+- **Secuencia:** el módulo llega al punto 10 «Inicio del Procedimiento de Instalación», pero el flujo inicial presenta instalación eléctrica y comandos antes de completar inspección, comunicación y autorización. Reordenar solo después de mapear el contenido fuente continuo.
+- **Inspección exterior:** texto y encabezado mezclan numeración, listas y registro; debe quedar un checklist para carrocería, faros, retrovisores, insignias, llantas y repuesto, anotando las condiciones preexistentes sin inferir defectos.
+- **Comunicación:** pedir teléfono, informar anomalías y firma se encuentran concatenados en párrafo. Se necesita checklist y claridad sobre quién firma, qué se confirma y dónde se conserva el registro, sin ampliar requisitos no respaldados.
+- **Cierre de recepción:** autorización/inicio se expresa como conclusión pero no como registro inequívoco de autorización y traspaso a instalación. Revisar formulario y flujo de aceptación.
+- **Estado:** M3 no modificado. Alt-text pendiente de inspección visual real; pruebas y aprobación OEM siguen pendientes.
