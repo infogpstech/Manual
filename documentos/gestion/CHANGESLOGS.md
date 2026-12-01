@@ -273,3 +273,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-022 | Paneles de acordeón sin ID en M6, M7 y M10; relación aria-controls no se asigna. Sin cambios. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-023 | Dos tablas M1/M8 semánticamente marcadas, pero sin estrategia explícita de overflow móvil; prueba pendiente. |
