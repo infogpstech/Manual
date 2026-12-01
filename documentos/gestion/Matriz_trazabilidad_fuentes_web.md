@@ -628,3 +628,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 |---|---|---|
 | `navigation.js` | hash-scroll con `scrollIntoView` smooth explícito | Respetar `prefers-reduced-motion` |
 | `main.js` | `openSection` con smooth explícito | Compartir helper/condición de scroll |
+
+
+### MAN-UX-AUD-028 — skip link
+| Alcance | Hallazgo | Acción |
+|---|---|---|
+| M1–M10 | Sin enlace de salto al contenido principal detectado; navegación global precede al contenido | Añadir skip link visible en foco y validar navegación teclado/lector |
