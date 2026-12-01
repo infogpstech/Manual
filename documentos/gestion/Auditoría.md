@@ -1409,3 +1409,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - No se detectó en lectura estática un fallo lógico concluyente que justifique editar estos scripts sin pruebas.
 
 **Estado:** revisión estática; sin modificaciones.
+
+
+### MAN-UX-TEST-062 — infraestructura de validación automatizada
+**Alcance:** árbol del repositorio y workflow de GitHub Actions.
+- No se localizó `package.json`, configuración de Playwright/Puppeteer, pruebas unitarias ni configuración HTMLHint/validator en el árbol de la rama.
+- El único workflow `.github/workflows/extraccion-fuentes.yml` instala `python-docx` y `pymupdf`, extrae PDF/DOCX y publica artefactos; no ejecuta pruebas de interfaz, HTML, CSS o JavaScript.
+- Por tanto, la frase “pruebas automatizadas disponibles” en el checkpoint 057 no está respaldada por infraestructura de pruebas identificada; se corrige su interpretación: las comprobaciones realizadas hasta ahora fueron estáticas y manuales mediante inspección del repositorio.
+- Confirmación directa de riesgos ya registrados: `navigation.js` usa `scrollIntoView({behavior:"smooth"})` sin consultar `prefers-reduced-motion`; el cierre por clic exterior llama `closeMenu()` sin restaurar foco; el control de foco solo intercepta Tab cuando el foco está exactamente en el primer/último elemento, no constituye un diálogo modal completamente robusto.
+- **Estado:** hallazgos documentados; no se modificó código. Plan de validación UX013 creado.

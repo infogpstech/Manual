@@ -86,3 +86,10 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - main.js: acordeones con aria-expanded/controls; openSection(id) sin invocaciones localizadas (posible legacy).
 - navigation.js: TOC, hash, paneles, Escape y focus trap; requiere pruebas de navegador/teclado.
 - **Siguiente:** localizar pruebas/lint, validar HTML y preparar plan de corrección para anclas y alt. Sin cambios JS.
+
+
+## MAN-CP-UX-AUD-062 — infraestructura de pruebas UX
+- No se encontró package.json, Playwright/Puppeteer, suite de tests ni validador HTML configurado. Workflow actual solo extrae fuentes.
+- Confirmados riesgos de foco y reduced-motion en navigation.js; relacionados con CP-026/027.
+- Plan: `documentos/gestion/Plan_implementacion_UX013.md`.
+- **Siguiente:** seleccionar herramienta de validación HTML y estrategia de prueba reproducible; ejecutar auditoría estática primero. Sin cambios funcionales.

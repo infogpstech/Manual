@@ -1,0 +1,35 @@
+# Plan de validación UX y accesibilidad — Fase UX013
+
+**Estado:** plan de auditoría y pruebas; no autoriza todavía cambios funcionales.  
+**Rama:** `redesign/manual-ux-2026-11-30`  
+**Origen:** MAN-CP-UX-AUD-061 y hallazgos MAN-CP-UX-AUD-026–029, 058.
+
+## Objetivo
+Definir un método reproducible para validar navegación global, accesibilidad, enlaces internos y comportamiento responsive antes de implementar correcciones.
+
+## Estado de herramientas
+- No se localizó `package.json`, suite de pruebas ni configuración Playwright/Puppeteer en el árbol del repositorio.
+- El único workflow localizado (`.github/workflows/extraccion-fuentes.yml`) extrae PDF/DOCX y carga artefactos; no ejecuta pruebas HTML, CSS o JavaScript.
+- No se debe presentar el análisis estático como prueba de navegador.
+
+## Lotes de validación
+1. **UX013-A — HTML:** ejecutar un validador HTML reproducible sobre index y M1–M10; registrar errores por archivo/línea y separar advertencias heredadas.
+2. **UX013-B — JavaScript/CSS:** ejecutar comprobación sintáctica y lint sin introducir cambios de formato fuera de alcance; revisar errores de consola y recursos.
+3. **UX013-C — navegación:** probar índice global, navegación entre módulos, hash directo, recarga, atrás/adelante, enlaces “Volver al Índice” y fallo de fetch.
+4. **UX013-D — móvil/teclado:** probar viewports 320, 375, 768, 851 y 1280 px; apertura/cierre, Escape, clic exterior, foco inicial/restaurado, Tab/Shift+Tab y transición móvil-escritorio.
+5. **UX013-E — accesibilidad:** validar landmarks, orden de encabezados, alt, estado expandido, controles, contraste y `prefers-reduced-motion`.
+6. **UX013-F — regresión:** repetir pruebas tras cada corrección y revisar diferencias contra respaldos exactos.
+
+## Criterios de aceptación
+- Cero errores HTML/JS bloqueantes nuevos.
+- Todos los enlaces y hashes llevan al destino previsto.
+- Menú móvil mantiene foco contenido mientras está abierto y restaura foco al control al cerrar.
+- La navegación respeta `prefers-reduced-motion`.
+- Sin desbordamiento horizontal a los anchos definidos.
+- Cada hallazgo tiene evidencia reproducible, archivo/línea, impacto y tarea atómica.
+- Code Review favorable y pruebas repetibles antes de cerrar.
+
+## Restricciones
+- No editar HTML/CSS/JS hasta terminar auditoría del archivo afectado, convertir hallazgos en tareas, respaldar el original y registrar checkpoint de inicio.
+- No modificar `main`; no declarar pruebas de navegador si no se ejecutan.
+- La elección e instalación de herramientas debe respetar el entorno autorizado del proyecto; no añadir dependencias solo para ocultar errores existentes.

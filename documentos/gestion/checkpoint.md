@@ -353,3 +353,12 @@
 - Acordeones actualizan `aria-expanded` y `aria-controls`; navegación incluye TOC, hash, menú móvil, Escape y ciclo de foco. `openSection(id)` está definida sin invocaciones localizadas; no eliminar sin confirmar compatibilidad.
 - No se detectó fallo concluyente sin pruebas. Navegador, foco, lector de pantalla y fetch pendientes. Sin cambios JS.
 - Siguiente: localizar herramientas/configuración de pruebas y revisar scripts/HTML con validadores estáticos disponibles; luego planificar correcciones de anclas y alt.
+
+
+### MAN-CP-UX-AUD-062 — infraestructura de pruebas y plan UX013
+- Fecha: 2026-12-01. Rama: `redesign/manual-ux-2026-11-30`.
+- Revisados árbol del repositorio, workflow de Actions y scripts de navegación.
+- No hay package.json, suite ni configuración de pruebas de interfaz identificable. El workflow disponible solo extrae fuentes PDF/DOCX; no es una prueba de UX.
+- Se confirma en código que navegación usa scroll smooth sin consultar reduced-motion y que cierre por clic exterior no restaura foco; el trap de Tab es parcial. Hallazgos relacionados con CP-026/027.
+- Plan creado: `documentos/gestion/Plan_implementacion_UX013.md`. No se modificó código funcional.
+- Siguiente: completar el inventario de dependencias/recursos, elegir validador HTML y estrategia de pruebas autorizada, después ejecutar UX013-A y UX013-B. No declarar navegador hasta ejecutar realmente.

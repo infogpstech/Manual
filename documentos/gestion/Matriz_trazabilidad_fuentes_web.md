@@ -805,3 +805,14 @@ Los diez módulos cargan cuatro recursos relativos cada uno (una hoja CSS y tres
 | `main.js` acordeones | `aria-expanded`, `aria-controls`, alternancia active/display | Prueba teclado/lector de pantalla en navegador |
 | `main.js` `openSection(id)` | Función definida, sin invocación localizada en index/M1–M10 | Confirmar si es API legacy o código huérfano antes de eliminar |
 | `navigation.js` | TOC global, hash, apertura de panel, menú móvil, Escape y focus trap | Pruebas reales de viewport, navegación, fetch y foco |
+
+
+## MAN-CP-UX-AUD-062 — disponibilidad de pruebas y riesgos confirmados
+| Área | Evidencia | Estado |
+|---|---|---|
+| Automatización | No package.json, Playwright/Puppeteer, HTML validator ni suite detectados | No disponible en el repositorio actual |
+| GitHub Actions | Único workflow extrae fuentes PDF/DOCX | No prueba interfaz |
+| Reduced motion | `navigation.js` invoca scroll smooth explícito | Hallazgo confirmado por código; CP-027 |
+| Foco menú móvil | Cierre exterior no restaura foco; trap parcial | Hallazgo confirmado por código; CP-026 |
+
+Plan siguiente: `documentos/gestion/Plan_implementacion_UX013.md`.

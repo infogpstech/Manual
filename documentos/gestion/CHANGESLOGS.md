@@ -370,3 +370,6 @@
 
 
 | 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`, `index.html`, módulos M1–M10 | MAN-CP-UX-AUD-061 / MAN-UX-JS-061 | Revisión estática de acordeones y navegación: ARIA y control de foco implementados en código; `openSection(id)` no tiene invocaciones localizadas. Sin cambios JS; pruebas de navegador pendientes. |
+
+
+| 2026-12-01 | `.github/workflows/extraccion-fuentes.yml`, `assets/js/navigation.js`, árbol del repositorio; plan UX013 | MAN-CP-UX-AUD-062 / MAN-UX-TEST-062 | Se verificó que no existe suite/configuración de pruebas UI y que el workflow disponible solo extrae fuentes. Se precisaron riesgos de foco y reduced-motion. Se creó plan de validación sin cambios funcionales. |
