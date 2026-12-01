@@ -404,3 +404,16 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Parte III 67–86 / PDF p.37 | Higiene y limpieza durante/después | No aparece en M3 | Brecha confirmada; checklist de limpieza y devolución |
 | M3, estructura | Jerarquía y numeración | Un acordeón, h4 largos, numeración 1–4, 6–10 | Reestructurar tras cerrar auditoría |
 | M3, imágenes | 22 imágenes, dos sin alt | image21: dos relés; image22: diagrama coaxial/fibra | Alt descriptivo y validación técnica pendientes |
+
+
+
+### MAN-SRC-011-J — desmontaje, arnés y relé
+| Fuente | Contenido | Destino web | Estado / acción |
+|---|---|---|---|
+| Parte III, 88–110 | Desmontaje, clips, fotos, conectores, almacenamiento, reporte de daños | M6 | Parcial; tres pasos no cubren todos los requisitos; revisar lubricante y SRS/HV |
+| Parte III, 112–121 | Ensamble, funciones, pánico, IGN, GND y positivo | M4/M7 | Parcial; crear matriz por modelo; no universalizar +12V |
+| Parte III, 122–130 | Discreción y ubicaciones de conexión | M4/M7 | Parcial / privacidad y seguridad; balancear mantenimiento, OEM y zonas de airbag |
+| Parte III, 131–134 | Tendido, fijación y tres imágenes | M4 | Parcial; validar secuencia de medios y ruta OEM |
+| Parte III, 135–141 | 16 AWG café, 22 AWG extensión y código de color | M4 | Pendiente cálculo/estándar interno; no universalizar calibre/color |
+| Parte III, 142–160 | Relay 5 pines, pines 30/87/87a/85/86 y corte | M7 | Contradicción crítica 85/86; bloquear cambios hasta diagrama/ficha |
+| Parte III, 163–167 | Configuración Mitsubishi L200 2025 | M7 | Contradicción entre 30–86 y 30–85; validar diagrama exacto y vehículo |
