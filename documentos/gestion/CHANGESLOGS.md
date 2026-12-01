@@ -533,3 +533,6 @@
 
 
 | 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, modulos/modulo7.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-117 / MAN-UX-IMG-117 | Se añaden alt descriptivos a ocho imágenes informativas de M3/M4/M7; src y demás atributos preservados. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-118 / MAN-UX-IMG-118 | Code Review favorable de ocho alt; se actualiza estado original de MAN-UX-IMG-073. |

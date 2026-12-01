@@ -1,10 +1,3 @@
-### MAN-CP-UX-AUD-088 — consolidación de backlog MAN-069–087
-- Fecha: 2026-12-01. Se actualizó `Consolidacion_prioridades_UX.md` con el estado de fuentes, validación estática y bloqueo de navegador, y se priorizaron hallazgos recientes.
-- Se separaron P0 técnicos/OEM, P1 de cobertura editorial y UX funcional, P2 semántica/recursos y P3 regresión/pulido.
-- No se implementaron correcciones funcionales. La fase de auditoría sigue abierta por fuentes II–VII y falta de pruebas de navegador autorizadas.
-- Siguiente: continuar la auditoría de módulos/recursos y convertir el backlog P1 en tareas atómicas; no iniciar cambios P0 sin aprobación técnica.
-
-
 ### MAN-CP-UX-AUD-089 — densidad y apoyo visual por módulo
 - Fecha: 2026-12-01. Se compararon métricas estructurales de M1–M10 (tamaño HTML, acordeones, paneles, imágenes, bloques de texto, tablas, avisos y listas).
 - M6: 3 acordeones, 3 paneles, 0 imágenes, 3.3 KB. M8: 1 acordeón, 1 panel, 0 imágenes, 1 tabla de 2 fallas, 2.1 KB. M9: 2 acordeones, 2 paneles, 1 imagen (icono de advertencia), 2.3 KB. M10: 3 acordeones, 3 paneles, 0 imágenes, 2.4 KB.
@@ -278,3 +271,11 @@
 - Pruebas estáticas PASS: 8/8 alt no vacíos, cero imágenes objetivo sin alt.
 - Lector de pantalla/browser real pendiente.
 - Siguiente: Code Review y continuar con el siguiente hallazgo del backlog.
+
+
+### MAN-CP-UX-AUD-118 — Code Review de alt
+- Fecha: 2026-12-01. Commit revisado: 4bd0bddb2d19fcc69cbf2c2bde41e8a196c73eca.
+- Code Review favorable: ocho alt describen el contenido visual; 8/8 src y demás atributos preservados.
+- Duplicado M4/M7 mantiene alt idéntico.
+- Estado original de MAN-UX-IMG-073 actualizado: implementación estática completa; lector de pantalla pendiente.
+- Siguiente: continuar con la normalización semántica de headings M2/M3/M4/M5/M7/M8.

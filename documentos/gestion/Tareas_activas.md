@@ -356,7 +356,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-IMG-073 — completar alt y verificar activos huérfanos
-- **Estado:** inventario estático completado; inspección visual pendiente. Se prepara extracción verificable de los ocho PNG mediante MAN-UX-SRC-115.
+- **Estado:** ocho alt aplicados y verificados estáticamente en MAN-117; prueba de lector de pantalla/navegador pendiente.
 - Inspeccionar las ocho imágenes informativas sin alt listadas en MAN-UX-IMG-073 y redactar descripciones concretas que comuniquen el propósito/contenido visual, sin inventar detalles.
 - Verificar si `intro_manual_borrador_i_1.png` y `tracklink_logo.png` se usan desde CSS, JS, documentación o material de marca antes de decidir conservar, mover o eliminar.
 - Realizar respaldo antes de cambios de HTML/activos y validar rutas/alt tras la edición.

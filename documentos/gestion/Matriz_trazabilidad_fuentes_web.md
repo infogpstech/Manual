@@ -1414,3 +1414,15 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | M4 | 5 | 0 | 0 |
 | M7 | 1 | 0 | 0 |
 | **Total** | **8** | **0** | **0** |
+
+
+## MAN-CP-UX-AUD-118 — Code Review alt
+| Revisión | Resultado |
+|---|---|
+| Imágenes con alt | 8/8 |
+| Alt no vacío | 8/8 |
+| src preservados | 8/8 |
+| Duplicado M4/M7 | Texto idéntico |
+| Diff fuera de alcance | Ninguno |
+| Code Review | Favorable |
+| Lector de pantalla | Pendiente |

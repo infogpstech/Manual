@@ -40,3 +40,10 @@ Ocho imágenes informativas con alt concreto, fiel a su contenido visual y coher
 - Todos los alt son no vacíos; src y demás atributos se conservaron.
 - Duplicado M4/M7 conserva alt idéntico.
 - Lector de pantalla/navegador real pendiente.
+
+
+## Code Review — 2026-12-01
+- Diff revisado: solo ocho atributos alt y registros asociados.
+- Los textos describen las imágenes observadas; no se cambiaron rutas ni atributos adicionales.
+- Duplicado M4/M7 conserva texto idéntico.
+- Code Review favorable. Lector de pantalla/navegador real pendiente.

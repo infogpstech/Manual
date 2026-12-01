@@ -1899,3 +1899,11 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - M7: conector azul de relé con nota L200; archivo idéntico al utilizado en M4 y con el mismo alt.
 - Pruebas estáticas: 8/8 imágenes objetivo con alt no vacío; src sin cambios; cero imágenes objetivo sin alt.
 - No se alteraron tamaños, clases, orden, enlaces ni texto técnico.
+
+
+### MAN-UX-IMG-118 — Code Review de alt
+- Se revisó el diff del commit 4bd0bddb2d19fcc69cbf2c2bde41e8a196c73eca.
+- Los ocho atributos describen el contenido visual observado y el contexto técnico; no se alteró src.
+- El duplicado exacto M4/M7 tiene texto alternativo idéntico.
+- No se modificaron dimensiones, clases, orden ni contenido.
+- **Resultado:** Code Review favorable. Prueba real de lector de pantalla pendiente.
