@@ -279,3 +279,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Módulo 5:** reconstruir la frase cortada por la ubicación de una imagen; convertir subtemas en encabezados semánticos; revisar contenedores vacíos y encabezados sin desarrollo; validar el texto de identificación visual/táctil de cables.
 - **Módulo 6:** cotejar los tres apartados existentes con la fuente; ampliar solo si la fuente respalda el contenido. Revisar criterios de parada, fijaciones, conectores, organización de piezas y comprobación final. No incorporar procedimientos universales no documentados.
 - **Estado:** hallazgos registrados; no se modificó contenido en esta pasada.
+
+### MAN-SRC-007 — módulo 7: revisión técnica prioritaria
+- **Estado:** auditoría estática completada; cambios bloqueados hasta validación técnica.
+- Resolver contradicción de bobina 85/86 y variantes de puente/alimentación para relé estándar y Mitsubishi L200 2025.
+- Revisar y suspender como instrucción general la prueba de corte de un cable sospechoso y la simulación de cierre con destornillador en pestillo.
+- Reformular la afirmación sobre «corte de motor de arranque más seguro en carretera» para evitar cualquier interpretación de apagado durante la marcha.
+- Validar medición de positivo/ACC/IGN/START, exclusiones SRS/CAN/LIN y recomendaciones para sistemas Push Start por fabricante/modelo.
+- Añadir alt a `m2_configuracion_del_relee_4.png` solo después de inspeccionar la imagen.
+- Confirmar numeración 11/16/7.1–7.3 con el índice y fuente maestra.
