@@ -21,3 +21,9 @@ No incorporar instrucciones para identificar/sustituir fusibles, manipular pines
 
 ## Verificación
 Comparación exacta contra respaldo; estructura de tabla; IDs únicos; parser HTML; Code Review de límites de seguridad; Pages build. Prueba real responsive/teclado cuando haya entorno autorizado.
+
+
+## Resultado de implementación — MAN-CP-UX-AUD-153
+M8 incorpora un flujo inicial de seis pasos y una tabla de ocho síntomas con primeras verificaciones seguras. Se mantiene el diagnóstico en fase de triage; no se incluyen pasos eléctricos de fusibles, relés, cortes, restauración de circuitos, corriente en serie, alimentación temporal por ignición ni pruebas de batería.
+
+Revisión estática: 5 IDs, 0 duplicados, 0 desbalances de etiquetas; tabla con 9 filas HTML. CSS/JS/medios/navegación intactos. GitHub Pages y prueba real de navegador responsive/teclado pendientes.

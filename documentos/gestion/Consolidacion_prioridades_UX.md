@@ -173,3 +173,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-151 — build Pages
 - GitHub Pages run 46740883106: build/deploy SUCCESS para commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787.
 - Prueba real responsive/teclado pendiente; no se afirma inspección visual.
+
+
+### MAN-CP-UX-AUD-153 — M8 diagnóstico inicial
+- M8 incorpora flujo de triage y tabla de ocho síntomas con acciones iniciales seguras.
+- No se incluyen procedimientos eléctricos detallados ni valores de medición; esos temas quedan sujetos a validación técnica.
+- Revisión estática PASS; GitHub Pages y navegador real pendientes.

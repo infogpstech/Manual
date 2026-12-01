@@ -2353,3 +2353,13 @@ Auditoría de M8: el módulo contiene únicamente dos filas de fallas («Sin GPS
 **Límites técnicos:** no trasladar todavía procedimientos de corte/relay/fusibles, restauración de circuitos originales, medición de corriente parasitaria con multímetro en serie, prueba temporal de alimentación a ignición ni procedimientos de batería. La fuente presenta numeración duplicada «2.4» y menciona ±0,60 mA en un contexto que también advierte que no existe un umbral universal; no convertirlo en criterio de aceptación.
 
 **Respaldo M8:** blob edd42d335e336298392c93bc72ee5c87fc104ff9. Sin cambios HTML en este checkpoint.
+
+
+### MAN-CP-UX-AUD-153 — implementación de triage no invasivo M8
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit:** 16fc2c17847c038eb76d9da43443361f0fa00438.
+
+Se incorpora en M8 un flujo inicial de seis pasos (confirmación/registro del síntoma, inspección visual sin alterar circuitos, observación de indicadores, consulta con monitoreo, evaluación de evidencia y escalamiento bajo procedimiento autorizado). La tabla se amplía de dos a ocho síntomas, con primera verificación segura para no arranque tras bloqueo, accesorio sin respuesta, movimiento con vehículo apagado, botón de pánico, descarga de batería y zumbido/vibración de relé.
+
+No se publican procedimientos de fusibles, relés, cortes, restauración de circuitos, medición de corriente en serie, alimentación temporal por ignición ni pruebas de batería. Se conserva el límite de no atribuir automáticamente la falla al GPS.
+
+**Respaldo:** M8 original blob edd42d335e336298392c93bc72ee5c87fc104ff9. Revisión estática: 5 IDs, 0 duplicados, 0 desbalances de etiquetas, tabla con 9 filas (encabezado + 8 síntomas). CSS/JS/medios/navegación intactos. GitHub Pages y navegador real pendientes.

@@ -639,3 +639,6 @@
 
 
 | 2026-12-01 | modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-152 / MAN-UX-EDT-143 | Checkpoint de inicio para ampliar diagnóstico no invasivo M8; se registran riesgos técnicos y respaldo exacto. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-153 / MAN-UX-EDT-143 | Se añade flujo de triage no invasivo y tabla de ocho síntomas con primeras verificaciones seguras; no se publican procedimientos eléctricos detallados. Revisión estática PASS; Pages/browser pendientes. |
