@@ -868,3 +868,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Aceptación:** los tres puntos aparecen en orden lógico; contenido cotejado; bloques existentes preservados; IDs únicos; HTML balanceado; comparación exacta contra respaldo y revisión estática favorable.
 - **Respaldo M3:** documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-008/modulos__modulo3.html, blob original effac4bb0a0086f22d79bf775b9fd8a3912ff59b.
 - **Auditoría:** MAN-UX-RECEPTION-008 en Auditoría.md.
+
+
+## MAN-UX-RECEPTION-IMG-009 — completar matriz visual de Parte II
+- **Fase:** auditoría visual y correspondencia de recursos.
+- **Estado:** abierta; inventario y matriz preliminar realizados.
+- **Objetivo:** cotejar los 33 medios de DOCX Parte II con assets publicados y secciones M3/M5/M7.
+- **Hallazgos iniciales:** se identifican correspondencias probables para herramientas, adhesivo, terminales, relé Bosch, materiales, testigos y mapa de habitáculo. Las infografías de recepción e identidad del vehículo no tienen equivalentes exactos localizados; los formularios y collages requieren cotejo de campos/elementos. Cinco archivos (WMF/EMF/WDP) no se previsualizaron.
+- **Restricciones:** no reemplazar formularios oficiales sin validar vigencia; no publicar imágenes con datos personales; no mover ni duplicar assets por similitud temática; no convertir formatos vectoriales/propietarios de forma destructiva.
+- **Aceptación:** matriz completa y visualmente validada, ubicación por sección, alt text, permisos y vigencia confirmados; cambios con respaldo, comparación inversa y revisión estática.
+- **Auditoría:** MAN-UX-RECEPTION-IMG-009 en Auditoría.md. Respaldos previos de la documentación en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009/.
