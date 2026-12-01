@@ -1266,3 +1266,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Acción requerida:** normalizar las rutas para que apunten al directorio real `../assets/images/` y verificar todas las referencias con una prueba local de existencia y una comprobación visual.
 - **Alcance/dependencias:** solo los atributos `src` de las dos páginas de presentación; no requiere cambiar el contenido de los módulos ni el inventario de imágenes.
 - **Estado:** hallazgo confirmado por análisis estático del árbol y del HTML; pendiente de implementación. No se modificó HTML/CSS/JS durante la auditoría.
+
+
+### MAN-UX-AUD-040 — inconsistencias de numeración y edición en glosario de M1
+- **Archivo:** `modulos/modulo1.html`, acordeón «3. Glosario de Términos y Conceptos Claves».
+- **Hallazgo:** los términos enumerados presentan un salto (15 ausente), número 17 repetido para «Pruebas manuales» y «Orden de Trabajo», además de discrepancias en numeración posterior; se observa «LBS» con errata de texto «aLTErnativo» en la definición y falta consistencia de formato/ordinal en entradas.
+- **Evidencia:** inspección estática del listado HTML en M1; no se realizó cotejo integral de esta lista con el DOCX fuente.
+- **Impacto:** dificulta consultar, referenciar y mantener el glosario y reduce la calidad editorial.
+- **Acción requerida:** corregir numeración consecutiva y erratas, revisar consistencia terminológica/formato contra fuente legible antes de implementar.
+- **Estado:** hallazgo editorial estático confirmado; pendiente. No se modificó HTML/CSS/JS.
