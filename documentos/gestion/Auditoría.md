@@ -1257,3 +1257,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Se reconfirmaron hallazgos ya registrados: M4 pinout GV300 y secuencia 10→12→13→20; M6 estructura breve y paneles sin ID; M7 contradicción 85/86 y paneles sin ID; M8 diagnóstico reducido a dos pares falla/acción; M9 advertencia HV/caso de parabrisas térmico sin procedimiento completo; M10 notas de fabricante sin referencia OEM específica.
 - No se duplican hallazgos ya existentes ni se asigna un nuevo ID. La revisión es estática; no sustituye cotejo documental ni pruebas en navegador.
 - **Siguiente:** resolver la extracción verificable de DOCX Partes II–VII y continuar la matriz de cobertura de cada módulo contra la fuente aprobada.
+
+### MAN-UX-AUD-039 — rutas de imágenes incorrectas en páginas de presentación
+- **Archivos afectados:** `presentaciones/Capacitacion_Tecnica_GPS.html` (líneas 172, 185, 255, 271, 297, 313, 327, 358, 383, 411 y 426) y `presentaciones/Plantilla.html` (líneas 181 y 192).
+- **Hallazgo:** las etiquetas `img` apuntan a `../images/...`. Al resolver la ruta desde el directorio `presentaciones/`, el destino esperado queda bajo `images/` en la raíz del repositorio. El árbol de la rama no contiene ese directorio ni esos archivos; los recursos equivalentes están en `assets/images/`.
+- **Evidencia:** inventario recursivo del árbol Git de la rama `redesign/manual-ux-2026-11-30`; ambas páginas HTML y sus atributos `src` fueron inspeccionados estáticamente. En la capacitación se identificaron 11 referencias (dos al logotipo y nueve imágenes didácticas); la plantilla contiene dos referencias al logotipo.
+- **Impacto:** las imágenes referenciadas pueden no cargarse en las páginas de presentación, incluyendo logotipos y material didáctico. No se afirma que el fallo se haya observado en navegador; la ruta relativa no resuelve a un archivo versionado.
+- **Acción requerida:** normalizar las rutas para que apunten al directorio real `../assets/images/` y verificar todas las referencias con una prueba local de existencia y una comprobación visual.
+- **Alcance/dependencias:** solo los atributos `src` de las dos páginas de presentación; no requiere cambiar el contenido de los módulos ni el inventario de imágenes.
+- **Estado:** hallazgo confirmado por análisis estático del árbol y del HTML; pendiente de implementación. No se modificó HTML/CSS/JS durante la auditoría.
