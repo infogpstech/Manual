@@ -514,3 +514,15 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 |---|---|---:|---|---|
 | `#intro_manual_borrador_i` | M2, M3, M4, M5, M7, M8, M9 | 16 | Destino inexistente en módulos e índice | Enlace a índice real o ancla confirmada |
 | Recursos relativos `href/src` | M1–M10 | — | No se detectaron rutas de archivo ausentes en tree estático | Pendiente browser/network |
+
+
+### MAN-UX-AUD-016 — responsive CSS / figuras / tabla
+| Elemento | Riesgo / observación | Verificación pendiente |
+|---|---|---|
+| Tabla `.control-table` | Sin contenedor overflow declarado en CSS global | Revisión individual móvil |
+| Accordion | Sin regla dedicada a wrapping/long text | Viewport reducido y zoom |
+| Float de imágenes | 56% desktop; stack móvil | Inspección visual por contexto |
+| Secuencias | flex-wrap, stacking móvil | Validar orientación, captions y orden |
+| Reduced motion | CSS limita smooth en html, JS `scrollIntoView` conserva smooth | Revisar JS según media preference |
+| Contraste | Sin comprobación automatizada | WCAG con herramienta real |
+| Panel lateral | fixed/backdrop/scroll-lock | Android/browser, foco y scroll |
