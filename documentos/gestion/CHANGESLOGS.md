@@ -291,3 +291,6 @@
 
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-029 | Inspección del toggle de navegación: sustitución de textContent en módulos y estado ARIA desigual; no se modificó código. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-030 | Inspección de `image-layout.js`; funcionamiento estático descrito y pruebas visuales pendientes. Sin cambios. |
