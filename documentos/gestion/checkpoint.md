@@ -1,13 +1,3 @@
-### MAN-CP-UX-AUD-072 — inspección visual de figuras de preinstalación
-- Fecha: 2026-12-01. Se convirtieron y revisaron visualmente las diapositivas 4–12 de `Modulo1_Presentacion_3_Pre_Instalacion.pptx` y las páginas impresas 35–37 de `Modulo 1.pdf` (páginas PDF 15–17).
-- **Voltaje/baterías:** diapositiva 5 muestra conexiones serie/paralelo; M3 incluye `m1_inspeccion_de_vehiculo_8.png`, concordante con ese tema. Diapositiva 6 muestra tablero, toma de encendedor y probador de línea; M3 contiene el texto de esos métodos, pero no se localizó una figura específica equivalente en la secuencia (la referencia `m1_inspeccion_de_vehiculo_9.png` no existe en el árbol). Diapositiva 7 muestra selección de relé; M3 incluye `m1_inspeccion_de_vehiculo_10.png` con relés.
-- **Cableado:** PDF p.35 incluye fotografía de coaxial y esquema comparativo coaxial/fibra óptica. M5 explica ambos tipos, pero sus imágenes 7/9/10 cubren arnés, conectores amarillos y conductores trenzados; no se localizó en `assets/images` un recurso con nombre/tema identificable como diagrama coaxial-fibra ni una figura web equivalente inequívoca. La explicación textual está presente; la correspondencia visual queda parcial.
-- **Señales sensibles:** PDF p.36 muestra conector amarillo y cables entrelazados; M5 incluye `m2_prevencion_de_corto_circuito_9.png` y `_10.png`, cuyos alt describen esos dos motivos. Correspondencia temática confirmada por la referencia/alt, no inspección directa del PNG web.
-- **Higiene/entrega:** diapositivas 11–12 y PDF p.37 contienen secuencia completa de protección, orden, retiro de residuos, limpieza y revisión final. No se localizó sección ni figuras de higiene/limpieza equivalente en M1–M10; sigue como brecha confirmada por cotejo de texto e inspección visual de fuente.
-- **Estado:** inspección visual de fuente completada para estas páginas/diapositivas; no se inspeccionaron visualmente los PNG web porque no se materializaron. Sin cambios de imágenes ni HTML.
-- **Siguiente:** inventariar recursos web sin uso y verificar candidatos visuales de diagramas; decidir si se recupera la figura original de coaxial/fibra y si higiene/limpieza se integra editorialmente. Mantener validación técnica de batería/cables por separado.
-
-
 ### MAN-CP-UX-AUD-073 — inventario de activos visuales y alt faltantes
 - Fecha: 2026-12-01. Se compararon 84 activos de imagen en `assets/images/` con referencias src/href de index.html y M1–M10.
 - 82 activos únicos están referenciados; 2 no se encontraron referenciados: `intro_manual_borrador_i_1.png` y `tracklink_logo.png`. No se propone eliminarlos sin verificar dependencias CSS/JS/documentación y su función histórica.
@@ -260,3 +250,14 @@
 - Plan: Plan_implementacion_UX016.md.
 - Estado: checkpoint de inicio; sin cambios HTML en este commit.
 - Siguiente: añadir IDs a los nueve paneles, preservar los dos IDs existentes de M7 y verificar asociaciones.
+
+
+### MAN-CP-UX-AUD-102 — implementación de IDs ARIA
+- Fecha: 2026-12-01. Commit de inicio: f7a2f4b8c8086f486b42e2893eb8080f5d8618d0. Rama: redesign/manual-ux-2026-11-30.
+- Se añadieron nueve IDs estables a paneles M6 (3), M7 (3 faltantes) y M10 (3).
+- Se conservaron los dos IDs existentes de M7.
+- Los 11 botones y paneles mantienen adyacencia; 11/11 paneles tienen ID único.
+- main.js asigna aria-controls cuando panel.id existe; no se modificó JS.
+- Pruebas estáticas: cero IDs duplicados en los tres documentos; conteos M6 3/3, M7 5/5, M10 3/3.
+- Browser/lector de pantalla pendiente.
+- Siguiente: continuar con el siguiente hallazgo UX priorizado; no cerrar accesibilidad hasta pruebas runtime.

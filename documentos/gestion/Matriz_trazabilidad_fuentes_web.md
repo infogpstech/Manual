@@ -1245,3 +1245,14 @@ El conteo inicial de CP098 se rectifica: eran ocho h4, no siete; el total implem
 | **Total** | **11** | **11** | **2** | **9** |
 
 main.js ya asigna aria-controls cuando el panel inmediato tiene ID. La corrección se limita a añadir IDs únicos a los nueve paneles faltantes.
+
+
+## MAN-CP-UX-AUD-102 — resultado de IDs ARIA
+| Módulo | Botones | Paneles con ID | IDs nuevos | IDs duplicados |
+|---|---:|---:|---:|---:|
+| M6 | 3 | 3 | 3 | 0 |
+| M7 | 5 | 5 | 3 | 0 |
+| M10 | 3 | 3 | 3 | 0 |
+| **Total** | **11** | **11** | **9** | **0** |
+
+main.js asigna aria-controls durante DOMContentLoaded. No se modificó JS. Browser/lector de pantalla pendiente.

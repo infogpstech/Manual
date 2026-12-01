@@ -1719,3 +1719,14 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - IDs propuestos: M6 (herramientas-desmontaje, procedimiento-general-desmonte, prevencion-danos-esteticos); M7 (identificacion-ignicion, identificacion-arranque, senales-push-start); M10 (grupo-vag, toyota-lexus, bmw-mini), con prefijo por módulo.
 - Respaldos: M6 fd573142970e658f2b63de68368555154542631e; M7 6d82343050dbb4e1a5a6bff4b4219b69caa16031; M10 6293953f54195640450043910563b38fb8473434.
 - Estado: auditoría completada; sin cambios de código en este commit.
+
+
+### MAN-UX-SEM-102 — implementación de IDs ARIA
+- Se añadieron IDs estables a los nueve paneles que carecían de ellos en M6, M7 y M10.
+- M6: m6-herramientas-desmontaje, m6-procedimiento-general-desmonte, m6-prevencion-danos-esteticos.
+- M7: m7-identificacion-ignicion, m7-identificacion-arranque, m7-senales-push-start. Se conservaron los dos IDs que ya existían.
+- M10: m10-grupo-vag, m10-toyota-lexus, m10-bmw-mini.
+- Se verificó que los 11 botones accordion mantienen panel inmediato y que los 11 paneles tienen IDs únicos.
+- main.js ya asigna aria-controls a cada botón cuando el panel inmediato tiene ID; no fue necesario modificar JS.
+- Pruebas estáticas: M6 3/3, M7 5/5, M10 3/3 paneles con ID; cero IDs duplicados en los documentos afectados.
+- No se ejecutó navegador/lector de pantalla; verificación runtime de aria-controls pendiente.

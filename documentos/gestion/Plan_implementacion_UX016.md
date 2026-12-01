@@ -37,3 +37,11 @@ Añadir el atributo id únicamente a los nueve div.panel que carecen de él. No 
 
 ## Aceptación
 11/11 botones asociados a su panel por aria-controls tras inicialización; nueve IDs nuevos, sin duplicados ni cambios de contenido.
+
+## Resultado de implementación — 2026-12-01
+- Se añadieron nueve IDs estables a los paneles faltantes de M6/M7/M10.
+- Se conservaron los dos IDs existentes de M7.
+- 11/11 botones y paneles siguen adyacentes; todos los paneles tienen ID único.
+- main.js asigna aria-controls al inicializar; no se modificó JavaScript.
+- Pruebas estáticas: 11/11 paneles con ID, cero duplicados.
+- Browser/lector de pantalla pendiente.

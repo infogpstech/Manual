@@ -556,3 +556,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - main.js asigna aria-controls automáticamente al detectar panel.id.
 - Respaldos: M6 fd573142970e658f2b63de68368555154542631e; M7 6d82343050dbb4e1a5a6bff4b4219b69caa16031; M10 6293953f54195640450043910563b38fb8473434.
 - Pruebas: 9 IDs únicos, 11/11 pares adyacentes, 11/11 botones reciben aria-controls al inicializar. Browser test real pendiente.
+
+
+### MAN-UX-SEM-082 — resultado de implementación
+- Estado: IDs estáticos implementados; verificación de navegador pendiente.
+- Los nueve paneles sin ID en M6/M7/M10 ahora tienen IDs únicos.
+- Se conservan los dos IDs previos de M7.
+- 11/11 botones y paneles continúan adyacentes; main.js asigna aria-controls a partir del ID del panel.
+- Pruebas: M6 3/3, M7 5/5, M10 3/3 paneles con ID; cero duplicados.
+- No se modificó JavaScript.

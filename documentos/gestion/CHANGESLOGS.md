@@ -485,3 +485,6 @@
 
 
 | 2026-12-01 | modulos/modulo6.html, modulos/modulo7.html, modulos/modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX016.md, checkpoint.md | MAN-CP-UX-AUD-101 / MAN-UX-SEM-101 | Checkpoint de inicio para asignar IDs estables a nueve paneles faltantes en M6/M7/M10; main.js ya gestiona aria-controls. Sin cambios HTML en este commit. |
+
+
+| 2026-12-01 | modulos/modulo6.html, modulos/modulo7.html, modulos/modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX016.md, checkpoint.md | MAN-CP-UX-AUD-102 / MAN-UX-SEM-102 | Se asignan nueve IDs a paneles M6/M7/M10; 11/11 relaciones botón/panel quedan identificables para aria-controls. Sin cambios JS. |
