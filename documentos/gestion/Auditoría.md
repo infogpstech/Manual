@@ -2483,3 +2483,11 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 - El apartado de herramientas carece de una descripción del multímetro digital. Se autoriza añadir una descripción general basada en DOCX Parte I, capítulo III: medición de voltaje, resistencia y continuidad, sin reproducir procedimientos operativos riesgosos.
 - Precaución de alcance: no incluir medición de corriente en serie, selección de puntas/terminales, medición sobre circuitos energizados ni valores de referencia; conservar la advertencia de no usar resistencia/corriente sobre circuitos con tensión.
 - La figura original image13.png queda separada en MAN-UX-TOOLS-003B, pendiente de verificación de derechos e incorporación binaria. No crear referencia a asset inexistente.
+
+
+### Verificación MAN-UX-TOOLS-003A — 2026-12-01
+- M5 añade una descripción general del multímetro digital antes del probador de línea y una advertencia que impide usar las escalas de resistencia/corriente en circuitos energizados.
+- Comparación inversa contra respaldo exacto e09da122aa34692ce3a8252077be9fc3196543c6: el bloque nuevo es la única diferencia funcional; las seis imágenes y el resto del contenido se conservan.
+- Verificación estática: heading/ID único; 0 IDs duplicados; etiquetas HTML balanceadas; recurso de probador existente preservado; no se creó una referencia a la figura ausente.
+- Code Review estático favorable: 0 blocking issues, 0 non-blocking issues, 0 nitpicks dentro del alcance.
+- La subfase visual MAN-UX-TOOLS-003B sigue abierta por incorporación de image13.png y verificación de derechos. No se afirma QA de navegador ni build Pages.
