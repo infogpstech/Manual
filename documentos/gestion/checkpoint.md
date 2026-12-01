@@ -76,3 +76,13 @@
 - No se modifica HTML ni contenido técnico; relay, corte, Smart Key, fusibles y HV quedan condicionados a revisión técnica/OEM.
 - Plan UX033 y registro de tarea creados. MAN-UX-CONT-089 permanece abierta hasta aprobación, implementación y pruebas.
 - Siguiente: validar estructura y alcance editorial/técnico; implementar por módulos con respaldo exacto y pruebas.
+
+
+### MAN-CP-UX-AUD-144 — extracción verificable y cotejo periféricos Parte VII
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: f37123fcad4656cefda68ac94d4282db8487256f.
+- Artifact `fuentes-extraidas` ID 15526130421 recuperado: 280 entradas, 140 MiB, SHA-256 `f0e44a537446c75d1db232f9c276a20c5492662c583f104bfc87e60f6536f820`.
+- Inventario: texto DOCX I–VII, 223 medios DOCX, PDF texto y 40 páginas renderizadas, 8 PNG web y manifiesto TSV.
+- Cotejo inicial Parte VII: brechas en micrófono/privacidad, parlante, buzzer, sensor de temperatura, sensor de combustible y checklist general de 13 grupos.
+- No se modificó HTML ni se añadieron pinouts. Procedimientos de audio, sensores, relés/bloqueos y privacidad requieren revisión técnica/OEM/editorial.
+- MAN-SRC-090: subfase de extracción completada. MAN-SRC-091 y MAN-SRC-096 continúan abiertas para cotejo y validación.
+- Plan UX034 creado; siguiente: revisar propuesta de checklist general y continuar matriz de cobertura por fuente/módulo/figura.

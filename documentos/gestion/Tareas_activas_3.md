@@ -10,3 +10,15 @@
 - **Restricciones:** no añadir pasos de relay/corte, fusibles, Smart Key o HV sin aprobación técnica/OEM; no generalizar afirmaciones por marca.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX033.md`.
 - **Siguiente:** aprobar alcance editorial/técnico y después implementar por módulos con respaldo y pruebas.
+
+
+## MAN-SRC-096 — cotejar periféricos y normas generales de instalación de Parte VII
+- **Fase:** UX034 — extracción y trazabilidad de fuentes II–VII.
+- **Estado:** auditoría comparativa inicial completada; implementación pendiente de revisión técnica/editorial.
+- **Fuente:** `Manual Borrador_parte VII.docx`, secciones «Consideraciones de Instalación», «Ubicación del micrófono», «Consideraciones del Servicio», «Parlante», «Otros Periféricos» y sección 7 «Requisitos y normas para la Instalación de GPS y Accesorios».
+- **Módulos contrastados:** M2 (pinout/periféricos), M4 (ensamble del arnés), M5 (instalación), M7 (identificación/señales), M9 (casos especiales) y M10 (fabricantes).
+- **Hallazgos:** micrófono, privacidad/confidencialidad y ubicación no tienen apartado equivalente en módulos; parlante tiene mención general en M2/M4, pero no documenta cable blanco/azul hacia pines 9/10; buzzer pin 7/café no aparece documentado en módulos consultados; sensor de temperatura tiene frase fuente incompleta y no especifica pinout; sensor de combustible se difiere explícitamente a documentación del sensor/módulo.
+- **Normas generales:** la fuente contiene 13 grupos de aceptación (seguridad, identificación, alimentación, tierra, empalmes, tendido, ubicación GPS, antena, accesorios, relés/bloqueos, vehículos no convencionales, pruebas y condición final). No existe un checklist único que agrupe íntegramente estos criterios en los módulos consultados.
+- **Riesgos:** no publicar ubicaciones de micrófono sin autorización/privacidad; no confirmar pines/modelos sin documentación OEM; no inventar conexión de temperatura; no crear procedimiento de sensor de combustible. Los criterios sobre relés/bloqueos y circuitos críticos permanecen sujetos a revisión técnica.
+- **Decisión:** documentar las brechas y diseñar una propuesta de ubicación editorial, sin modificar HTML ni pinouts en esta fase.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX034.md`.

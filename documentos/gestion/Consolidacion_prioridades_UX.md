@@ -146,3 +146,12 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-138 — cierre editorial acotado del glosario
 - Numeración 1–18 y errata corregidas; Code Review favorable y Pages build/deploy success.
 - No se reescribieron definiciones; los términos añadidos y diferencias frente al PDF Parte I p. 8 siguen pendientes de cotejo editorial.
+
+
+### MAN-CP-UX-AUD-144 — recuperación de fuentes y cobertura de periféricos
+- La extracción ya no está bloqueada: artifact 15526130421 recuperado y verificado (7 DOCX, 223 medios, PDF texto + 40 páginas PNG, 8 PNG web y manifiesto TSV).
+- MAN-SRC-090: extracción completada. MAN-SRC-091: cotejo integral fuente→módulo→figura sigue abierto.
+- Parte VII: faltan apartados web completos de micrófono, parlante, buzzer y sensores; la fuente tiene una frase incompleta para conexión del sensor de temperatura y remite el sensor de combustible a documentación específica.
+- Parte VII sección 7 contiene 13 grupos de aceptación; proponer checklist único sin duplicar 8.8.
+- No editar pinouts, micrófono/audio, sensores, relés o bloqueo sin validación técnica/OEM y revisión de privacidad.
+- Plan: `Plan_implementacion_UX034.md`.

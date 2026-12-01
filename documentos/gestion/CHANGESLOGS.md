@@ -612,3 +612,6 @@
 
 
 | 2026-12-01 | modulos/modulo6.html, modulo8.html, modulo9.html, modulo10.html; DOCX II–VII; Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX033.md, checkpoint.md | MAN-CP-UX-AUD-143 / MAN-UX-CONT-089 | Auditoría comparativa confirma cobertura parcial M6, omisión de diagnóstico M8, brecha de casos especiales M9 y respaldo OEM insuficiente M10. Sin cambios funcionales. |
+
+
+| 2026-12-01 | fuentes-extraidas.zip (artifact 15526130421); Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Tareas_activas_3.md, Plan_implementacion_UX034.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-144 / MAN-SRC-090/091/096 | Se verifica extracción de 7 DOCX, 223 medios, PDF texto y 40 páginas PNG; se cotejan periféricos y requisitos generales de Parte VII con módulos 2/4/5/7/9/10. Sin cambios funcionales. |

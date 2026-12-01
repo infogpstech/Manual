@@ -2271,3 +2271,21 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - No se trasladan pasos de relay, corte, Smart Key, fusibles o HV sin aprobación técnica/OEM.
 
 **Resultado:** la brevedad no se confirma como intencional en M6/M8/M9. M10 requiere trazabilidad OEM específica. Auditoría comparativa completada; sin cambios HTML ni contenido técnico. MAN-UX-CONT-089 permanece abierta hasta aprobación, implementación y pruebas.
+
+
+### MAN-CP-UX-AUD-144 — recuperación verificable de fuentes y cotejo de periféricos Parte VII
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** f37123fcad4656cefda68ac94d4282db8487256f.
+
+**Artefacto:** GitHub Actions `fuentes-extraidas`, artifact ID `15526130421`; ZIP 140 MiB, 280 entradas, SHA-256 `f0e44a537446c75d1db232f9c276a20c5492662c583f104bfc87e60f6536f820`. Contiene texto de DOCX Partes I–VII, medios gráficos DOCX, texto del PDF y 40 páginas renderizadas (PNG), 8 PNG de `web_assets` y `web_assets_manifest.tsv`. Medios DOCX por parte: I 15, II 33, III 60, IV 36, V 31, VI 25, VII 23; total 223. Extracción íntegra de contenido binario verificada por inventario, no se afirma que los 223 medios hayan sido inspeccionados visualmente.
+
+**Cotejo de Parte VII con módulos web:**
+| Tema fuente | Evidencia de Parte VII | Módulos consultados | Hallazgo / riesgo |
+|---|---|---|---|
+| Micrófono: conexión, ubicación y servicio | Soldadura/aislamiento; ubicaciones sugeridas; servicio a solicitud del cliente y confidencialidad | M2, M4, M5, M7, M9, M10 | M2 solo indica compatibilidad general de audio; M4 menciona micrófono en lista de componentes. No hay apartado de instalación/privacidad. Requiere revisión de consentimiento, política interna y seguridad respecto de airbags/cortinas antes de definir contenido publicable. |
+| Parlante | GV300W/GV310LAU; rojo +, negro GND; blanco→pin 9 morado, azul→pin 10 morado/negro | M2 y M4 | M2 menciona pines 9/10 como audio; M4 describe el arnés, pero no el cableado del parlante. Falta detallar la conexión periférica; no se valida pinout solo por el texto fuente. |
+| Buzzer | Negro GND; rojo a salida programable; referencia habitual pin 7/café | M2 y M4 | No aparece el periférico ni pin 7 en los fragmentos consultados. Requiere confirmar modelo, firmware, función programable, capacidad de salida y documentación OEM. |
+| Sensor de temperatura | Requiere módulo adicional; ambos deben configurarse/asociarse | M2 y M4 | No hay procedimiento de conexión en módulos; la frase fuente «La conexión con el arnés del será descrita según la programación...» está incompleta. No inventar pines ni conexión. |
+| Sensor de nivel de combustible | Compatible en GV300W/GV310LAU, pero depende del sensor; fuente remite a documentación específica | M2 y M4 | No hay procedimiento genérico seguro; conservar la remisión a manual del sensor/módulo y verificación de compatibilidad. |
+| Requisitos generales, sección 7 | 13 grupos: seguridad, identificación, alimentación, GND, empalmes, tendido, GPS, antena, accesorios, relés/bloqueo, no convencionales, pruebas y condición final | M2/M4/M5/M7/M9/M10 | Criterios distribuidos entre módulos; no existe checklist único completo. Parte de los puntos se solapan con 8.8 «Verificación Post Instalación» de Parte VII. Proponer checklist único evitando duplicación. |
+
+**Decisión:** auditoría inicial completada; sin cambios HTML. No se transcriben ubicaciones sensibles ni instrucciones de audio/micrófono hasta confirmar autorización, privacidad y política de servicio. No se añaden pinouts ni procedimientos de sensores sin documentación OEM. MAN-SRC-091 permanece abierta para cotejo integral de medios y contenido; MAN-SRC-096 queda abierta para revisión técnica/editorial y propuesta de checklist.

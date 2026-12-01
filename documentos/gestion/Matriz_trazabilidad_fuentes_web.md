@@ -1495,3 +1495,16 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | 18 Datos de Orden de Trabajo | 14 Datos de instalación | Alcance diferente; requiere decisión editorial |
 
 **Resultado:** fuente PDF p.8 y DOCX Parte I contienen 14 entradas; web contiene 18. No se modifica texto hasta aprobación editorial.
+
+
+## MAN-CP-UX-AUD-144 — periféricos y normas generales de Parte VII
+| Fuente Parte VII | Módulos comparados | Evidencia web | Estado / requisito |
+|---|---|---|---|
+| Micrófono: instalación, ubicación, confidencialidad | M2, M4, M5, M7, M9, M10 | M2 compatibilidad general de audio; M4 mención en componentes | Falta apartado; revisar autorización/privacidad y seguridad de ubicación antes de publicar |
+| Parlante: GV300W/GV310LAU, cables rojo/negro/blanco/azul, pines 9/10 | M2, M4 | M2 describe pines 9/10 como audio; M4 no desglosa periférico | Brecha de procedimiento periférico; validar pinout OEM antes de editar |
+| Buzzer: GND y salida programable pin 7/café | M2, M4 | Sin sección de buzzer/pin 7 en módulos consultados | Requiere ficha técnica del modelo/firmware/salida |
+| Sensor temperatura: módulo adicional y configuración | M2, M4 | Sin procedimiento de conexión | Fuente contiene frase incompleta; no inferir pines |
+| Sensor nivel combustible | M2, M4 | Sin procedimiento; fuente difiere a documentación del sensor/módulo | Mantener remisión a manual específico y compatibilidad |
+| Parte VII sección 7, 13 grupos de requisitos | M2, M4, M5, M7, M9, M10 | Criterios distribuidos; no hay checklist único completo | Diseñar checklist unificado evitando duplicar 8.8 |
+
+**Inventario de extracción:** artifact 15526130421, 7 DOCX de texto, 223 medios DOCX, PDF texto + 40 páginas PNG, 8 PNG web y manifiesto TSV; ZIP SHA-256 `f0e44a537446c75d1db232f9c276a20c5492662c583f104bfc87e60f6536f820`. El inventario no implica inspección visual individual de todos los medios.
