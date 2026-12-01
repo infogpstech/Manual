@@ -42,3 +42,12 @@ M1 tiene scroll horizontal accesible en ancho reducido; M8 no recibe scroll inne
 - Hover de tarjeta: borde #7d8389, ratio 3.57:1 frente al fondo #f6f7f7.
 - Texto visible, IDs, hrefs y src de M1 preservados; CSS braces balanceados; sin reglas duplicadas.
 - Browser/lector de pantalla y Pages build pendientes.
+
+
+## Code Review — MAN-127
+- Commit revisado: 1d5d12922c32cb0fbef874677cd04c5076dc3707.
+- Blocking issues: 0; non-blocking de código: 0; nitpicks que requieran cambio: 0.
+- M1 wrapper accesible y min-width revisados; M8 permanece fluida.
+- Borde hover 3.57:1; focus outline 2px; texto/IDs/links/src preservados.
+- GitHub Pages build/deploy run 46724558028: success.
+- Resultado: favorable. Browser/lector de pantalla siguen pendientes.

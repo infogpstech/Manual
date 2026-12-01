@@ -560,3 +560,6 @@
 
 
 | 2026-12-01 | modulos/modulo1.html, assets/css/style.css, Auditoría.md, Plan_implementacion_UX025.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-126 / MAN-UX-RESP-126 | Se añade scroll horizontal accesible a tabla ancha M1 y se mejora contraste del borde hover de tarjetas a 3.57:1; M8 sin cambios. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX025.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-127 / MAN-UX-A11Y-127 | Code Review favorable de tabla responsive y contraste; GitHub Pages build/deploy success; viewport/lector de pantalla pendiente. |

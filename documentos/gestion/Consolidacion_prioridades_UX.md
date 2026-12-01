@@ -106,4 +106,4 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - M1: tabla de cuatro columnas sin wrapper; a 320/375 px requiere scroll horizontal accesible con ancho mínimo controlado.
 - M8: tabla de dos columnas puede ajustar el texto; no se fuerza scroll sin evidencia.
 - Contrastes de texto/controles principales y avisos cumplen AA; borde hover de tarjeta 2.72:1 queda por debajo de 3:1 como indicador no textual.
-- MAN-126: wrapper accesible M1 y borde hover #7d8389 implementados; prueba real de viewport/lector sigue pendiente.
+- MAN-126/MAN-127: wrapper accesible M1 y borde hover #7d8389 implementados; Code Review y Pages build/deploy favorables; prueba real de viewport/lector sigue pendiente.

@@ -1,12 +1,3 @@
-### MAN-CP-UX-AUD-097 — implementación reduced-motion
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: ac7a755df1f53ac301836ad59f7d0bca53e8f4e9.
-- Se actualizaron únicamente assets/js/main.js y assets/js/navigation.js: ambos consultan prefers-reduced-motion antes de desplazarse.
-- Con reduce se utiliza behavior auto; sin reduce se conserva behavior smooth.
-- openSection(id) permanece como función global de compatibilidad.
-- Comparación: una sustitución exacta en cada archivo; no cambian los demás flujos.
-- Pruebas: compilación sintáctica V8 2/2 PASS; simulación reduce/no-preference PASS.
-- Limitación: no se ejecutó navegador real ni prueba de interacción; sigue pendiente de entorno autorizado.
-- Siguiente: Code Review del diff y continuar con la tarea de navegación profunda de M3 (MAN-UX-NAV-092).
 ### MAN-CP-UX-AUD-098 — inicio de navegación profunda M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 468432a84bf1540060c3e5984fbdccc2dce7fd85.
 - Se verificó que el último commit es MAN-UX-A11Y-097; la rama continúa separada de main y main no se modifica.
@@ -297,3 +288,14 @@
 - Pruebas estáticas PASS: texto visible, IDs, hrefs y src M1 preservados; una tabla dentro de wrapper; M8 intacta; CSS braces balanceados.
 - Pages build/deploy y Code Review pendientes; browser/lector de pantalla real pendiente.
 - Siguiente: Code Review, build/deploy y continuar con el siguiente hallazgo verificable.
+
+
+### MAN-CP-UX-AUD-127 — Code Review de tablas y contraste
+- Fecha: 2026-12-01. Commit revisado: 1d5d12922c32cb0fbef874677cd04c5076dc3707. Rama: redesign/manual-ux-2026-11-30.
+- Code Review favorable: cero blocking issues, cero non-blocking de código y cero nitpicks que requieran corrección.
+- M1: wrapper accesible, scroll horizontal y min-width 520px; M8 sin wrapper.
+- Hover de tarjeta: contraste 3.57:1; foco del wrapper visible.
+- Texto, imágenes, enlaces e IDs preservados; CSS balanceado.
+- GitHub Pages build/deploy run 46724558028: success.
+- Validación real de viewports y lector de pantalla pendiente; no se declara aceptación runtime.
+- Siguiente: continuar con revisión de accesibilidad visual de gráficos/texto incrustado y cerrar pendientes transversales solo con entorno autorizado.

@@ -1554,3 +1554,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Plan:** `Plan_implementacion_UX014.md`.
 - **Estado:** checkpoint de inicio; no se modifica código en este commit.
 - **Siguiente:** implementar el cambio mínimo en ambos scripts y ejecutar pruebas de sintaxis y comportamiento simulado.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-097 — implementación reduced-motion
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: ac7a755df1f53ac301836ad59f7d0bca53e8f4e9.
+- Se actualizaron únicamente assets/js/main.js y assets/js/navigation.js: ambos consultan prefers-reduced-motion antes de desplazarse.
+- Con reduce se utiliza behavior auto; sin reduce se conserva behavior smooth.
+- openSection(id) permanece como función global de compatibilidad.
+- Comparación: una sustitución exacta en cada archivo; no cambian los demás flujos.
+- Pruebas: compilación sintáctica V8 2/2 PASS; simulación reduce/no-preference PASS.
+- Limitación: no se ejecutó navegador real ni prueba de interacción; sigue pendiente de entorno autorizado.
+- Siguiente: Code Review del diff y continuar con la tarea de navegación profunda de M3 (MAN-UX-NAV-092).

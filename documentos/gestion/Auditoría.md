@@ -2047,3 +2047,17 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Pruebas estáticas PASS: texto M1 idéntico, IDs/hrefs/src preservados, una sola tabla dentro de wrapper; M8 no envuelta; CSS braces balanceados; no hay reglas duplicadas.
 - Contraste tras cambio: hover tarjeta 3.57:1; combinaciones restantes conservan ratios documentados en MAN-125.
 - Pages build/deploy y Code Review pendientes. Prueba real 320/375/768/851/1280 y lector de pantalla pendiente.
+
+
+### MAN-UX-A11Y-127 — Code Review de tabla responsive y contraste
+- Commit revisado: 1d5d12922c32cb0fbef874677cd04c5076dc3707.
+- Blocking issues: ninguno.
+- Non-blocking: prueba real en 320/375/768/851/1280 px y lector de pantalla pendiente; no se sustituye con build de Pages.
+- Nitpicks: ninguno que requiera corrección.
+- M1: wrapper `.table-scroll` con role=region, aria-label, tabindex=0, overflow-x:auto y ancho mínimo de 520px para cuatro columnas.
+- M8 permanece sin wrapper por ser tabla de dos columnas.
+- El foco del wrapper tiene outline de 2px; no se depende solo del scroll táctil.
+- Hover de tarjeta cambia únicamente borde a #7d8389; ratio calculado 3.57:1 frente a #f6f7f7.
+- Texto, imágenes, links e IDs M1 preservados; CSS balanceado y sin reglas duplicadas.
+- GitHub Pages build/deploy run 46724558028: success.
+- **Resultado:** Code Review favorable. No requiere cambios adicionales de código.

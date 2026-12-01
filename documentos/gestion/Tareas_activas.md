@@ -339,7 +339,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-TEST-071 — responsive, reduced-motion y foco del menú
-- **Estado:** wrapper accesible de tabla M1 implementado en MAN-126; tabla M8 permanece fluida; pruebas viewport/browser pendientes.
+- **Estado:** wrapper accesible M1 implementado y Code Review favorable (MAN-126/MAN-127); M8 permanece fluida; pruebas viewport/browser pendientes.
 - Ajustar navegación JS para respetar `prefers-reduced-motion` al invocar scrollIntoView.
 - Restaurar foco al toggle al cerrar el menú móvil por clic exterior y definir el comportamiento de foco tras seleccionar un enlace sin interferir con navegación/hash.
 - Revisar contención de foco y semántica del panel móvil (no asumir diálogo modal sin implementar roles/estados coherentes).
@@ -379,7 +379,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-076 — contraste y accesibilidad visual
-- **Estado:** estados muestreados cumplen contraste calculado AA/3:1 tras MAN-126; texto incrustado en imágenes y validación browser/lector pendientes.
+- **Estado:** estados muestreados cumplen contraste calculado AA/3:1 y Code Review favorable (MAN-126/MAN-127); texto incrustado en imágenes y validación browser/lector pendientes.
 - Completar contraste de estados hover, focus, active, disabled, avisos y componentes secundarios; revisar gráficos/texto incrustado en imágenes.
 - Validar en navegador y lector de pantalla tras resolver encabezados, alt, ARIA, foco y movimiento reducido.
 
