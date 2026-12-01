@@ -1124,3 +1124,13 @@ Prioridades y dependencias actualizadas en `Consolidacion_prioridades_UX.md`: P0
 | M10 | 2.4 KB | 3 | 0 | Resumen de tres fabricantes |
 
 Indicio de densidad desigual; validar con fuentes II–VII antes de clasificar como omisión.
+
+
+## MAN-CP-UX-AUD-090 — recuperación de fuentes II–VII
+| Recurso | Capacidad | Estado |
+|---|---|---|
+| `.github/workflows/extraccion-fuentes.yml` | Extrae DOCX/PDF y medios a artifact `fuentes-extraidas`; workflow_dispatch | Configurado |
+| Acción de dispatch en conector GitHub | No disponible entre herramientas expuestas | Bloqueo de sesión |
+| Fuentes II–VII | Aún sin extracción íntegra | Pendiente de canal autorizado |
+
+No se alteró workflow ni se creó commit artificial.

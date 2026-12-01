@@ -468,3 +468,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** indicio estructural; no se declara contenido faltante.
 - Cotejar M6, M8, M9 y M10 con sus fuentes originales para confirmar si su brevedad y ausencia de figuras son intencionales.
 - Si la fuente confirma omisiones, definir contenido/figuras con aprobación editorial y técnica; no ampliar por inferencia.
+
+
+### MAN-SRC-090 — ejecutar extracción de fuentes II–VII
+- **Estado:** workflow existente, ejecución bloqueada por falta de acción dispatch en herramientas actuales.
+- Ejecutar `.github/workflows/extraccion-fuentes.yml` mediante GitHub Actions UI/API autorizada y descargar artifact `fuentes-extraidas`.
+- Comparar cada DOCX/PDF y sus medios con M2–M10; registrar páginas, párrafos y figuras con trazabilidad.
+- No modificar el workflow ni crear cambios artificiales solo para dispararlo.

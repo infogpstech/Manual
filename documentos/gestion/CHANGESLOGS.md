@@ -454,3 +454,6 @@
 
 
 | 2026-12-01 | M1–M10; matriz | MAN-CP-UX-AUD-089 / MAN-UX-CONT-089 | Se registra variación de densidad/soporte visual, especialmente M6/M8/M9/M10. No se declara omisión sin fuentes II–VII; sin cambios. |
+
+
+| 2026-12-01 | `.github/workflows/extraccion-fuentes.yml`, matriz | MAN-CP-UX-AUD-090 / MAN-SRC-090 | Se confirma workflow de extracción manual de fuentes, pero el conector actual no permite dispatch. No se modificó workflow ni se hizo commit artificial. |

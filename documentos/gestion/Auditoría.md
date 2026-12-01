@@ -1639,3 +1639,7 @@ Se actualizó `Consolidacion_prioridades_UX.md` para incorporar hallazgos MAN-06
 
 ### MAN-UX-CONT-089 — densidad de módulos y soporte visual
 Se observa variación importante de extensión/recursos: M6 3.3 KB, 3 acordeones y sin imágenes; M8 2.1 KB, un acordeón, una tabla con dos fallas y sin imágenes; M9 2.3 KB, dos acordeones y solo icono de advertencia; M10 2.4 KB, tres acordeones y sin imágenes. M2–M5 presentan entre 15 y 27 imágenes por módulo. Se registra como posible desbalance, no como omisión confirmada, porque faltan fuentes II–VII verificables. Sin cambios.
+
+
+### MAN-SRC-090 — bloqueo de extracción documental
+El workflow `.github/workflows/extraccion-fuentes.yml` permite `workflow_dispatch` y genera artifact `fuentes-extraidas` con texto/medios DOCX/PDF. El conector GitHub disponible no ofrece acción de dispatch; no se alteró el workflow ni se creó commit artificial para activarlo. La extracción de fuentes II–VII queda pendiente de ejecución por canal autorizado.
