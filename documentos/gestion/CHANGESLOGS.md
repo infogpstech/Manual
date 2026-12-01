@@ -603,3 +603,6 @@
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, Matriz_trazabilidad_fuentes_web.md, Plan_implementacion_UX031.md, checkpoint.md | MAN-CP-UX-AUD-139 / MAN-UX-IMG-072 | Se actualiza el inventario estático de figuras de preinstalación y limpieza; se documenta la ausencia del PPTX en la rama y el límite de inspección binaria. Sin cambios funcionales ni de recursos. |
 
 | 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX032.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-140 / MAN-UX-EDT-140 | Checkpoint de inicio: se coteja higiene/limpieza de la Unidad VI con DOCX Parte III y PDF p.37; se audita M6 y se registra respaldo exacto antes de implementar 6.4. |
+
+
+| 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX031.md, Plan_implementacion_UX032.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-141 / MAN-UX-EDT-140 | Se incorpora 6.4 de higiene y limpieza final en M6 según DOCX Parte III 4.4/PDF p.37; Code Review y pruebas estáticas PASS. Browser pendiente. |

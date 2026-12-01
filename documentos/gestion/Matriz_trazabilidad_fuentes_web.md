@@ -1467,3 +1467,13 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Manual Borrador.pdf, página impresa 35 | Comparación coaxial/fibra y fotografía de arnés | Evidencia de la figura fuente; recurso web equivalente no aprobado aún |
 | M3, métodos de verificación de voltaje | Texto actual; no se identifica figura de voltaje equivalente en los recursos inspeccionados | Sin cambio; pendiente de recurso legítimo y revisión técnica |
 
+
+
+## MAN-CP-UX-AUD-141 — implementación editorial y cierre de fuente
+| Fuente / elemento | Resultado | Estado |
+|---|---|---|
+| DOCX Parte III, sección 4.4 / PDF p.37 | Texto de higiene y limpieza cotejado y trasladado a M6 6.4 | Implementado; revisión estática PASS |
+| DOCX Parte VII | Confirma «Unidad VI, sección 4.4» | Destino M6 corroborado |
+| DOCX Parte III image22.png / PDF p.35 | Comparación coaxial/fibra con marca de agua Teachoo | No publicar sin licencia; pendiente recurso legítimo |
+| M3 métodos de voltaje | No se identifica ilustración dedicada y aprobada | Pendiente; no reutilizar probador de línea como equivalencia |
+| M6 paneles | 4 acordeones, 4 paneles, IDs únicos; 6.1–6.3 intactos | Code Review favorable |

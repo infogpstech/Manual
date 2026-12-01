@@ -3,7 +3,7 @@
 **Tarea:** MAN-UX-IMG-072  
 **Checkpoint de inicio:** MAN-CP-UX-AUD-139  
 **Rama:** redesign/manual-ux-2026-11-30  
-**Estado:** auditoría de inventario completada; inspección binaria/visual y decisión editorial bloqueadas por disponibilidad de las fuentes.
+**Estado:** inspección de fuentes recuperada; la comparación coaxial/fibra está identificada pero no se reutiliza por marca de agua/licencia pendiente. Higiene/limpieza textual se implementó por separado en UX032. Las figuras de voltaje y coaxial/fibra siguen abiertas.
 
 ## Objetivo
 Resolver las brechas visuales identificadas en la preinstalación y limpieza final sin reutilizar imágenes por nombre, crear gráficos sin fuente verificable ni modificar instrucciones técnicas sensibles.
@@ -13,7 +13,7 @@ Resolver las brechas visuales identificadas en la preinstalación y limpieza fin
 - El inventario anterior identificó dos recursos sin referencia HTML: intro_manual_borrador_i_1.png y tracklink_logo.png. No se ha demostrado que el primero represente limpieza/preinstalación; el segundo es un logotipo y no es candidato didáctico.
 - modulos/modulo3.html contiene imágenes 8 (baterías serie/paralelo) y 10 (relés 24 V); el texto de métodos de voltaje no tiene una figura específica verificada.
 - M5 contiene imágenes 7/9/10 relacionadas con arnés, conector y cables trenzados; la figura comparativa coaxial/fibra óptica no está identificada.
-- El PDF presentaciones/Modulo 1.pdf está versionado. El PPTX citado por auditorías anteriores (Modulo1_Presentacion_3_Pre_Instalacion.pptx) no aparece en el árbol actual. El canal GitHub usado rechaza blobs PNG/PDF/PPTX binarios como UTF-8; no es posible inspeccionarlos visualmente en esta sesión.
+- El PDF presentaciones/Modulo 1.pdf está versionado. El PPTX citado por auditorías anteriores (Modulo1_Presentacion_3_Pre_Instalacion.pptx) no aparece en el árbol actual. El artefacto de Actions run 46716821513 permitió inspeccionar PDF páginas 35–37 y medios DOCX. La figura image22.png de coaxial/fibra lleva marca de agua Teachoo; no se publica sin licencia. El PPTX citado sigue ausente en la rama.
 - Las fuentes originales DOCX I–VII están en documentos/fuentes/, pero no se ha recuperado contenido visual verificable en esta sesión.
 
 ## Correspondencia por resolver
@@ -41,3 +41,11 @@ Resolver las brechas visuales identificadas en la preinstalación y limpieza fin
 
 ## Criterios de aceptación
 Matriz visual completa; imágenes originales identificadas; ubicación editorial aprobada; alt fiel; rutas existentes; comparación limpia; Code Review favorable y pruebas registradas.
+
+
+## Actualización de inspección — MAN-CP-UX-AUD-141
+- Artifact `fuentes-extraidas` (run 46716821513, head 78da443f32c95a52ef95002c202da40ff3630279) recuperado y descomprimido.
+- PDF p.35 confirma la comparación coaxial/fibra y foto de arnés; DOCX Parte III media `image22.png` es el diagrama comparativo (865×594; SHA-256 a92f9b69a90833e5d70aa74e70767246d11922c24eb822d2d5af550d0c337d93) con marca de agua Teachoo. No reutilizar sin licencia.
+- PDF p.37 y DOCX Parte III 4.4 confirman el texto de higiene; Parte VII confirma que pertenece a Unidad VI. Se implementó en M6 mediante MAN-UX-EDT-140.
+- No se confirma figura de voltaje apta. No se inspeccionaron los 84 activos web completos: el artifact contiene ocho PNG web exportados y los medios DOCX/PDF descritos.
+- Estado de MAN-UX-IMG-072: parcial; solo pendientes visuales legítimos y trazabilidad de los recursos restantes.

@@ -3,7 +3,7 @@
 **Tarea:** MAN-UX-EDT-140  
 **Checkpoint de inicio:** MAN-CP-UX-AUD-140  
 **Rama:** redesign/manual-ux-2026-11-30  
-**Estado:** auditada; pendiente de implementación y pruebas.
+**Estado:** implementación estática completada; Code Review favorable; navegador real pendiente.
 
 ## Objetivo
 Completar el contenido de cierre de la Unidad VI incorporando el apartado de higiene y limpieza durante y después de la instalación, sin alterar procedimientos eléctricos ni introducir imágenes de terceros sin licencia confirmada.
@@ -41,3 +41,11 @@ Añadir en 6.4:
 - Se conservan los tres paneles existentes y el resto del documento.
 - Diff limitado al nuevo apartado y documentación de gestión.
 - Code Review favorable; prueba de navegador real queda declarada por separado si no puede ejecutarse.
+
+
+## Resultado de implementación — MAN-CP-UX-AUD-141
+- Se añadió el acordeón 6.4 con el contenido de fuente, sin imágenes ni productos de limpieza específicos.
+- Pruebas estáticas: {"accordionCount":4,"panelCount":4,"ids":["m6-herramientas-desmontaje","m6-procedimiento-general-desmonte","m6-prevencion-danos-esteticos","m6-higiene-limpieza"],"mainCount":1,"closingMainCount":1,"insertedOnce":true,"priorContentPreserved":true,"requiredPhrases":true}.
+- Code Review: favorable; diff funcional limitado a 6.4.
+- Comparación con respaldo exacto: 6.1–6.3 y contenido restante preservados.
+- Pendiente: prueba real en navegador, teclado y viewport móvil cuando exista entorno autorizado.

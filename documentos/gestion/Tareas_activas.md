@@ -737,24 +737,24 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Revisión de términos añadidos y validación terminológica pendiente.
 
 
-### MAN-UX-IMG-072 — avance de auditoría MAN-139
-- **Estado:** inventario estático y trazabilidad de destinos actualizados; inspección visual de binarios y decisión de reutilización siguen pendientes por limitación de acceso a fuentes.
-- Confirmado en árbol actual: 84 PNG en assets/images/; los recursos sin referencia HTML previamente detectados son intro_manual_borrador_i_1.png y tracklink_logo.png. Ninguno se asigna a limpieza/coaxial sin inspección.
-- M3: imagen 8 corresponde temáticamente a baterías serie/paralelo; imagen 10 a relés 24 V. Los métodos de voltaje permanecen en texto sin figura específica verificada.
-- M5: imágenes 7/9/10 cubren temas de arnés/conector/cables trenzados; no se confirma figura comparativa coaxial/fibra óptica.
-- El PDF presentaciones/Modulo 1.pdf existe en el árbol; el PPTX citado en auditorías previas no está versionado en la rama actual. El conector no entrega blobs binarios no UTF-8, por lo que no se inspeccionaron nuevos PNG/PDF en esta sesión.
-- **Sin cambios funcionales ni de imágenes.** No crear/reutilizar recursos sin evidencia visual y derechos/fuente confirmados.
-- Plan actualizado: documentos/gestion/Plan_implementacion_UX031.md.
-- **Siguiente:** recuperar las páginas/diapositivas en formato legible y realizar inspección visual antes de editar M3/M5 o incorporar higiene/limpieza final.
 
 
-### MAN-UX-EDT-140 — incorporar higiene y limpieza final en Desmontaje
-- **Fase:** UX032 — cierre editorial de la Unidad VI.
-- **Estado:** auditada; implementación pendiente.
-- **Requisitos iniciales:** incorporar en `modulos/modulo6.html` un apartado 6.4 sobre higiene durante la instalación y limpieza antes de entregar el vehículo, usando como fuente el apartado 4.4 del DOCX Parte III y PDF p.37.
-- **Requisitos derivados:** incluir manos limpias/guantes, protección de superficies, orden de herramientas y piezas, prohibición de alimentos/bebidas, retiro inmediato de residuos, inspección y limpieza final de las zonas intervenidas, retiro de adhesivos/protectores y entrega sin residuos ni daños.
-- **Fuente cruzada:** DOCX Parte VII confirma referencia a «Unidad VI, sección 4.4».
-- **Alcance:** añadir un acordeón 6.4 con panel único, sin modificar los apartados 6.1–6.3, estilos, scripts ni otros módulos.
-- **Respaldo previo:** blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`.
-- **Pruebas:** parseo HTML, 4/4 botones y paneles emparejados, IDs únicos, estructura preservada y diff limitado. Navegador real pendiente si no existe entorno autorizado.
-- **Plan:** `documentos/gestion/Plan_implementacion_UX032.md`.
+### MAN-UX-IMG-072 — avance tras recuperación de artefacto
+- **Estado:** inspección textual y visual de fuentes recuperada; correspondencia de coaxial/fibra identificada, pero la figura original tiene marca de agua Teachoo y no se reutiliza sin licencia. La brecha visual de métodos de voltaje continúa sin recurso apto confirmado.
+- Artefacto GitHub Actions `fuentes-extraidas`, run `46716821513`, head `78da443f32c95a52ef95002c202da40ff3630279`: contiene texto extraído de DOCX I–VII, páginas renderizadas 1–40 del PDF y medios DOCX. La exportación web del run contiene ocho PNG, no los 84 activos completos; no se declara inspección visual de todos los activos.
+- PDF fuente p.35: contiene fotografía de arnés y diagrama «Cable coaxial vs fibra óptica». El equivalente DOCX Parte III `image22.png` mide 865×594, 415,107 bytes, SHA-256 `a92f9b69a90833e5d70aa74e70767246d11922c24eb822d2d5af550d0c337d93`; lleva marca de agua Teachoo. Se excluye de publicación hasta confirmar derechos.
+- PDF fuente p.37 y DOCX Parte III sección 4.4 contienen el apartado de higiene y limpieza. DOCX Parte VII confirma la referencia «Unidad VI, sección 4.4».
+- La limpieza final se incorporó como MAN-UX-EDT-140 en M6; la tarea de recursos MAN-UX-IMG-072 permanece abierta solo para las figuras legítimas de coaxial/fibra y métodos de voltaje.
+- No se alteraron procedimientos eléctricos ni se incorporó material visual de terceros.
+- Plan: `documentos/gestion/Plan_implementacion_UX031.md`.
+
+
+### MAN-UX-EDT-140 — resultado y Code Review
+- **Estado:** implementación estática completada; Code Review favorable; validación de navegador real pendiente.
+- Se añade el acordeón 6.4 «Higiene y Limpieza Durante y Después de la Instalación» en `modulos/modulo6.html`, con prácticas durante el trabajo y lista de limpieza/inspección antes de la entrega.
+- Fuente cotejada: DOCX Parte III sección 4.4 y PDF p.37; DOCX Parte VII confirma «Unidad VI, sección 4.4».
+- No se modifican los apartados 6.1–6.3, CSS, JavaScript, imágenes ni otros módulos.
+- Pruebas estáticas: 4 acordeones/4 paneles; 4 IDs únicos; un único main; contenido previo preservado; términos y listas de fuente presentes.
+- Comparación contra respaldo exacto: el cambio funcional se limita al nuevo acordeón 6.4.
+- Sin cambios de seguridad eléctrica. Prueba responsive/teclado real pendiente de entorno autorizado.
+- Plan: `documentos/gestion/Plan_implementacion_UX032.md`.

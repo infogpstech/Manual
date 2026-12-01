@@ -50,3 +50,12 @@
 - Respaldo exacto de M6: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`; creado antes de la implementación.
 - Se inspecciona la comparación coaxial/fibra de la fuente; contiene marca de agua Teachoo y queda excluida de publicación hasta confirmar derechos.
 - Sin cambios funcionales en este checkpoint. Siguiente: añadir el contenido textual de fuente como 6.4, ejecutar pruebas estáticas, comparar y revisar.
+
+
+### MAN-CP-UX-AUD-141 — cierre de implementación de higiene final
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: e5f8d171c31357b60e5f78865d882b8a78ce180d.
+- MAN-UX-EDT-140 implementada y revisada; MAN-UX-IMG-072 continúa abierta por derechos de imagen coaxial/fibra y figura de voltaje no localizada.
+- M6 añade 6.4; 4 acordeones/4 paneles, IDs únicos y main único. Contenido 6.1–6.3 preservado.
+- Respaldo exacto comparado: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`.
+- Code Review favorable; pruebas estáticas PASS. Navegador/teclado responsive pendiente.
+- Siguiente: resolver imagen coaxial/fibra con recurso de licencia confirmada y continuar auditorías no bloqueadas por OEM.

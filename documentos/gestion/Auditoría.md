@@ -2224,3 +2224,15 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Riesgo: reproducir una figura con marca de agua o sin licencia puede introducir material de terceros no autorizado; omitir la limpieza final deja incompleto el cierre de la unidad.
 - M6: 116 líneas; sección principal de desmontaje, tres botones .accordion (6.1–6.3), tres paneles con ID único y un único <main>. CSS compartido y main.js gestionan acordeones; la adición se limitará a un cuarto par botón/panel 6.4 dentro de la misma sección.
 - **Decisión:** se autoriza únicamente la incorporación textual del contenido de higiene/limpieza respaldado por la fuente, como 6.4 en M6. Las figuras coaxial/fibra y voltaje quedan abiertas hasta verificar derechos y localizar un recurso apto.
+
+
+### MAN-CP-UX-AUD-141 — implementación y Code Review de higiene final
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** e5f8d171c31357b60e5f78865d882b8a78ce180d.
+
+- Se implementa MAN-UX-EDT-140 en `modulos/modulo6.html`: acordeón 6.4 y panel `m6-higiene-limpieza`.
+- El texto se coteja con DOCX Parte III sección 4.4 y PDF p.37; DOCX Parte VII confirma su ubicación en Unidad VI.
+- Code Review: favorable. No se detectan cambios fuera del alcance; 6.1–6.3, sus IDs y contenido permanecen intactos. No se modifican CSS/JS ni otros módulos.
+- Pruebas estáticas: {"accordionCount":4,"panelCount":4,"ids":["m6-herramientas-desmontaje","m6-procedimiento-general-desmonte","m6-prevencion-danos-esteticos","m6-higiene-limpieza"],"mainCount":1,"closingMainCount":1,"insertedOnce":true,"priorContentPreserved":true,"requiredPhrases":true}.
+- La figura coaxial/fibra se mantiene excluida por marca de agua Teachoo y derechos no confirmados. No se añade imagen.
+- Browser test real no ejecutado; queda pendiente de entorno autorizado.
+- **Resultado:** MAN-UX-EDT-140 completada en código y revisión estática; MAN-UX-IMG-072 permanece parcialmente abierta por las figuras pendientes.
