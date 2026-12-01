@@ -285,3 +285,6 @@
 
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-026/027 | Revisión directa de semántica/foco del panel móvil y confirmación de scroll JS sin reduced-motion. Sin cambios de código. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-028 | Revisión de landmarks en M1–M10: ausencia de skip link. Sin cambios HTML/CSS. |
