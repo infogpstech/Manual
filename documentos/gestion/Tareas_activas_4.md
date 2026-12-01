@@ -71,3 +71,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Panel móvil visualmente modal (backdrop/trap), pero sin semántica de diálogo declarada; revisar role/modal, anuncio y foco en cierre por overlay.
 - Confirmado: JS smooth-scroll explícito no respeta actualmente reduced-motion de CSS; corregir helper de scroll tras completar audit/verificar respaldo.
 - No se hicieron cambios de código. Pruebas reales de lector de pantalla y browser siguen pendientes.
+
+
+## MAN-UX-AUD-028 — skip link
+- En M1–M10 no se detectó enlace para saltar directamente al contenido principal. Añadir uno consistente con foco visible y destino al `<main>`; probar teclado/lector. Sin cambios.
