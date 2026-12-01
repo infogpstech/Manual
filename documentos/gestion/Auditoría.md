@@ -2477,3 +2477,9 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 | modulos/modulo3.html | 180–210 | M3 describe medición de voltaje con multímetro y probador de línea en la inspección del vehículo, pero la figura de multímetro pertenece temáticamente al apartado de herramientas de M5; no se debe duplicar sin justificación. | M3 preparación/inspección; M5 herramientas; DOCX Parte I capítulos III y V. | Riesgo de dispersar la misma herramienta en secciones no correspondientes. |
 
 **Alcance autorizado:** recuperar la presentación del multímetro digital en M5 y asociar la figura original image13.png solo cuando el recurso pueda incorporarse sin alterar su integridad. La imagen image14.jpeg representa un probador de línea, ya cubierto por el recurso existente m1_herramientas_necesarias_1.png; se mantiene como referencia comparativa, no se duplica. La descripción funcional debe cotejarse y redactarse sin reproducir indicaciones de medición potencialmente peligrosas sin revisión técnica; en particular, no añadir instrucciones de medición de corriente en serie ni pruebas sobre circuitos energizados. No se modifica M3 en esta tarea.
+
+
+### MAN-UX-TOOLS-003A — restauración textual segura del multímetro en M5
+- El apartado de herramientas carece de una descripción del multímetro digital. Se autoriza añadir una descripción general basada en DOCX Parte I, capítulo III: medición de voltaje, resistencia y continuidad, sin reproducir procedimientos operativos riesgosos.
+- Precaución de alcance: no incluir medición de corriente en serie, selección de puntas/terminales, medición sobre circuitos energizados ni valores de referencia; conservar la advertencia de no usar resistencia/corriente sobre circuitos con tensión.
+- La figura original image13.png queda separada en MAN-UX-TOOLS-003B, pendiente de verificación de derechos e incorporación binaria. No crear referencia a asset inexistente.
