@@ -1,17 +1,3 @@
-### MAN-CP-SRC11-006 — modelos, pinouts y medios de Parte I
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Avance:** cotejadas líneas 139–175 de Parte I y 14 imágenes legibles contra M2.
-- **Hallazgos:** etiqueta de GV300 parece indicar 8–32 V mientras texto/M2 indican 8–36 V; GV58 muestra entradas/salidas programables que M2 asigna a funciones fijas; GV75W muestra 11 conductores y M2 solo documenta cuatro; IP67 y retiro de conector requieren ficha/procedimiento OEM; secuencia GND primero sin respaldo fuente.
-- **Sin cambios:** M2 y los pinouts permanecen intactos hasta validación.
-- **Siguiente:** continuar auditoría de herramientas (Parte I/II) y formularios/recepción (Parte III), con imágenes y tablas.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-007 — herramientas y preparación logística
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas Parte I líneas 176–224 y Parte II líneas 1–132 con M5; búsqueda estática de multímetro/probador en los diez HTML.
@@ -327,3 +313,15 @@
 - **Pruebas:** cotejo textual y visual de página PDF con apartado exterior de M3; sin navegador real.
 - **Limitación:** DOCX Parte III sigue inaccesible desde GitHub; se usa PDF auxiliar.
 - **Siguiente:** completar revisión de páginas 28–29 sobre testigos y funciones; luego cotejar transición al bloque VI de preinstalación (páginas 32–37).
+
+
+### MAN-CP-UX-AUD-034 — protocolo de higiene y limpieza ausente
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-UX-AUD-034.
+- **Fuente:** `Modulo 1.pdf`, página impresa 37 (página 17 del archivo), apartado 4.4.
+- **Hallazgo:** el apartado de higiene durante la instalación y limpieza final no aparece ni tiene equivalentes localizados en M1–M10. Incluye cuidado de manos/superficies, orden de herramientas, prohibición de alimentos/bebidas, retiro de residuos y revisión final de zonas intervenidas.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificaron HTML/CSS/JS ni fuentes.
+- **Pruebas:** búsqueda textual en diez módulos y cotejo de texto/imagen PDF. Sin navegador real.
+- **Limitación:** DOCX Parte III sigue inaccesible desde GitHub; se usa PDF auxiliar.
+- **Siguiente:** continuar con revisión del flujo de entrega, y luego verificar título de portada y tarea de alineación en diferentes tamaños mediante inspección estática; beta real pendiente.
