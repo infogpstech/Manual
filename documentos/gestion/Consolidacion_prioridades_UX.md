@@ -41,3 +41,32 @@ No se pudo recuperar íntegramente DOCX II–VII por el canal GitHub consultado.
 
 ## Próximo
 Desbloquear fuente (Lote A), iniciar cotejo trazable por fragmentos recuperables y ejecutar en paralelo auditorías que no alteren contenido fuente/técnico.
+
+## Actualización de prioridades — MAN-CP-UX-AUD-069–087
+
+### Estado verificado
+- Fuentes recuperadas de Módulo 1: tres PPTX y un PDF; se completó cotejo textual/visual de presentaciones 1–3 en las áreas revisadas. No se recuperaron fuentes verificables II–VII.
+- La auditoría estática cubre HTML, recursos, navegación, headings, ARIA, responsive CSS y accesibilidad básica. HTML parser lxml: 0 errores; CSS tinycss2: 0; Node check: 3/3; 144 rutas locales válidas.
+- GitHub Pages build/deploy ha terminado con éxito en commits recientes, pero no es test UX. Chromium local está bloqueado por política de la organización; C–F de UX013 siguen pendientes de navegador autorizado.
+
+### Backlog priorizado actualizado
+| Prioridad | Trabajo | Evidencia / bloqueo | Dependencia |
+|---|---|---|---|
+| P0 | Resolver pinout/relé 85–86, Mitsubishi L200 2025, procedimiento de corte, Smart Key, batería y medición con probador | Contradicciones y pruebas potencialmente peligrosas en M3/M5/M7; no editar hasta revisión | Fuente OEM y responsable técnico |
+| P0 | Retirar o sustituir la prueba de cortar cable sospechoso e intentar arrancar en M7 | Instrucción riesgosa localizada en auditoría | Aprobación técnica/OEM |
+| P1 | Completar recepción: año/VIN, discrepancia documental, pertenencias/evidencia, lista interior y posición P | Presentaciones 1–2 vs M3, cobertura parcial | Aprobación editorial y seguridad de maniobra |
+| P1 | Añadir higiene y limpieza final y evaluar figura coaxial/fibra y métodos de voltaje | Fuente M1 PPTX/PDF; no se localizó bloque/figuras equivalentes | Definir destino editorial y revisar imágenes |
+| P1 | Corregir 16 enlaces «Volver al Índice» | Destino actual ausente en siete módulos | Definir destino canónico |
+| P1 | Asignar ID a 9 paneles y type=button a 30 acordeones/10 toggles | Hallazgo semántico confirmado | Respaldo y validación ARIA |
+| P1 | Corregir foco del menú, reduced-motion y orden de inicialización previo al fetch | MAN-071/075/083 | Pruebas de teclado y red lenta |
+| P1 | Añadir alt a 8 imágenes informativas | Imágenes web aún no inspeccionadas individualmente | Inspección visual de PNG |
+| P2 | Normalizar headings en M2/M3/M4/M5/M7/M8 | Saltos y encabezados extensos | Mapa semántico editorial |
+| P2 | Revisar tablas a 320/375 px y contraste de estados secundarios | Sin pruebas visuales/browser | Navegador autorizado |
+| P2 | Evaluar 3 bloques vacíos y 2 activos sin referencia HTML | No se ha confirmado función/uso externo | Inspección visual y rastreo CSS/JS |
+| P3 | Regresión responsive y pulido visual | Sin cambios funcionales actuales | Completar P1/P2 y entorno de prueba |
+
+### Restricciones de ejecución
+- No editar instrucciones eléctricas sin aprobación OEM/técnica.
+- No cambiar HTML/CSS/JS antes de completar tarea atómica, respaldo exacto y revisión del archivo afectado.
+- No usar el deployment de Pages como sustituto de pruebas.
+- No eludir la política que bloquea el navegador local; obtener un entorno autorizado.

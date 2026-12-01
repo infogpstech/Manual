@@ -1109,3 +1109,7 @@ Detalle en `Plan_implementacion_UX013.md`.
 | node --check | main.js, navigation.js, image-layout.js | 3/3 sin errores sintácticos | No ejecuta runtime |
 
 El artifact HTML/CSS/JS coincide con la rama actual; los commits intermedios solo actualizaron gestión.
+
+
+## MAN-CP-UX-AUD-088 — backlog consolidado
+Prioridades y dependencias actualizadas en `Consolidacion_prioridades_UX.md`: P0 seguridad/OEM; P1 cobertura editorial y UX funcional; P2 semántica/recursos; P3 regresión/pulido. Fuentes II–VII y navegador autorizado continúan como bloqueos.

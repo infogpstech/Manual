@@ -448,3 +448,6 @@
 
 
 | 2026-12-01 | Artifact GitHub Pages commit eed0e2e; index/M1–M10, `style.css`, `assets/js/*.js`; Plan UX013 | MAN-CP-UX-AUD-087 / MAN-UX-TEST-087 | lxml HTMLParser 0 errores, tinycss2 CSS 0 errores y node --check 3/3 scripts. Compare confirma código del sitio sin cambios frente a rama actual. No equivale a validador HTML5 ni pruebas runtime. |
+
+
+| 2026-12-01 | `documentos/gestion/Consolidacion_prioridades_UX.md`, checkpoint, auditoría, tareas y matriz | MAN-CP-UX-AUD-088 / MAN-UX-PLAN-088 | Backlog MAN-069–087 priorizado por seguridad, cobertura editorial, UX funcional, semántica/recursos y regresión. Sin cambios funcionales. |

@@ -1631,3 +1631,7 @@ Se añadió estado de ejecución por lote A–F en `Plan_implementacion_UX013.md
 
 ### MAN-UX-TEST-087 — parser estático de HTML/CSS y sintaxis JS
 Artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare con la rama actual confirma que desde ese commit solo cambiaron seis archivos de gestión. Resultados: lxml/libxml2 HTMLParser (recover=False) 0 errores en index y M1–M10; tinycss2 0 errores CSS; `node --check` pasa en los tres JS compartidos. Lxml no es validador HTML5; tinycss2 parsea CSS, no valida diseño/compatibilidad; node check no ejecuta scripts. Runtime/navegador sigue bloqueado.
+
+
+### MAN-UX-PLAN-088 — consolidación de prioridades
+Se actualizó `Consolidacion_prioridades_UX.md` para incorporar hallazgos MAN-069–087, separando bloqueos P0 técnicos, P1 editoriales/UX, P2 semántica/recursos y P3 regresión. Se mantiene auditoría abierta por fuentes II–VII y navegador no disponible. Sin cambios funcionales.
