@@ -475,3 +475,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Ejecutar `.github/workflows/extraccion-fuentes.yml` mediante GitHub Actions UI/API autorizada y descargar artifact `fuentes-extraidas`.
 - Comparar cada DOCX/PDF y sus medios con M2–M10; registrar páginas, párrafos y figuras con trazabilidad.
 - No modificar el workflow ni crear cambios artificiales solo para dispararlo.
+
+
+### MAN-SRC-091 — extracción de fuentes existentes II–VII
+- **Estado:** originales confirmados en el repositorio; contenido aún no recuperado.
+- Ejecutar workflow de extracción autorizado y obtener artifact de texto y medios.
+- Cotejar DOCX II–VII y PDF con M2–M10; registrar ubicación y figura por página/slide.
+- No solicitar al usuario volver a cargar archivos que ya están en el repositorio, salvo que la extracción autorizada no esté disponible.

@@ -1134,3 +1134,17 @@ Indicio de densidad desigual; validar con fuentes II–VII antes de clasificar c
 | Fuentes II–VII | Aún sin extracción íntegra | Pendiente de canal autorizado |
 
 No se alteró workflow ni se creó commit artificial.
+
+
+## MAN-CP-UX-AUD-091 — existencia de fuentes originales
+| Archivo | Existe en Git | Tamaño | Lectura/extracción |
+|---|---|---:|---|
+| Manual Borrador_parte II.docx | Sí | 23,084,740 B | Pendiente |
+| Manual Borrador_parte III.docx | Sí | 19,950,742 B | Pendiente |
+| Manual Borrador_parte IV.docx | Sí | 22,324,821 B | Pendiente |
+| Manual Borrador_parte V.docx | Sí | 23,977,682 B | Pendiente |
+| Manual Borrador_parte VI.docx | Sí | 22,243,863 B | Pendiente |
+| Manual Borrador_parte VII.docx | Sí | 12,177,399 B | Pendiente |
+| Manual Borrador.pdf | Sí | 13,957,866 B | Pendiente |
+
+La limitación es extracción binaria, no inexistencia. Workflow `extraccion-fuentes.yml` definido.

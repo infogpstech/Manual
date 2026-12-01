@@ -70,3 +70,19 @@ Desbloquear fuente (Lote A), iniciar cotejo trazable por fragmentos recuperables
 - No cambiar HTML/CSS/JS antes de completar tarea atómica, respaldo exacto y revisión del archivo afectado.
 - No usar el deployment de Pages como sustituto de pruebas.
 - No eludir la política que bloquea el navegador local; obtener un entorno autorizado.
+
+
+### Aclaración de disponibilidad de fuentes II–VII
+Los documentos originales sí están presentes en `documentos/fuentes/` del repositorio; el bloqueo es de extracción/lectura, no de existencia:
+
+| Fuente | Tamaño |
+|---|---:|
+| Manual Borrador_parte II.docx | 23,084,740 bytes |
+| Manual Borrador_parte III.docx | 19,950,742 bytes |
+| Manual Borrador_parte IV.docx | 22,324,821 bytes |
+| Manual Borrador_parte V.docx | 23,977,682 bytes |
+| Manual Borrador_parte VI.docx | 22,243,863 bytes |
+| Manual Borrador_parte VII.docx | 12,177,399 bytes |
+| Manual Borrador.pdf | 13,957,866 bytes |
+
+El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y medios. No se deben describir los DOCX como ausentes; siguen pendientes de extracción verificable.

@@ -457,3 +457,6 @@
 
 
 | 2026-12-01 | `.github/workflows/extraccion-fuentes.yml`, matriz | MAN-CP-UX-AUD-090 / MAN-SRC-090 | Se confirma workflow de extracción manual de fuentes, pero el conector actual no permite dispatch. No se modificó workflow ni se hizo commit artificial. |
+
+
+| 2026-12-01 | `documentos/fuentes/`, consolidación de prioridades; matriz | MAN-CP-UX-AUD-091 / MAN-SRC-091 | Inventario Git confirma DOCX II–VII y PDF presentes; se corrige estado: fuentes existentes pero sin extracción verificable. Pendiente ejecutar workflow autorizado. |

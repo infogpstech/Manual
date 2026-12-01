@@ -1643,3 +1643,7 @@ Se observa variación importante de extensión/recursos: M6 3.3 KB, 3 acordeones
 
 ### MAN-SRC-090 — bloqueo de extracción documental
 El workflow `.github/workflows/extraccion-fuentes.yml` permite `workflow_dispatch` y genera artifact `fuentes-extraidas` con texto/medios DOCX/PDF. El conector GitHub disponible no ofrece acción de dispatch; no se alteró el workflow ni se creó commit artificial para activarlo. La extracción de fuentes II–VII queda pendiente de ejecución por canal autorizado.
+
+
+### MAN-SRC-091 — inventario de fuentes originales II–VII
+El árbol Git confirma los DOCX II–VII y `Manual Borrador.pdf` en `documentos/fuentes/`, con tamaños entre 12.2 y 24.0 MB. Por tanto, no están ausentes: permanecen sin extracción/lectura verificable por limitación del conector. El workflow existente debe generar el artifact de texto y medios. Se aclaró el estado en la consolidación de prioridades.
