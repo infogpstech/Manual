@@ -184,3 +184,8 @@
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011 | Creada continuación de tareas por superar Tareas_activas.md el límite de 10,000 caracteres; registradas siete sub-tareas de cotejo, privacidad, validación técnica y navegación. |
 | 2026-11-30 | documentos/gestion/Plan_implementacion_SRC3.md | MAN-SRC-011 | Creado plan de auditoría exhaustiva de fuentes maestras y trazabilidad, sin modificar contenido del manual durante esta fase. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-001 | Registrada extracción verificada, checksum, blobs fuente, hallazgos iniciales de Parte VII y próximos bloques de auditoría. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-B | Registrada inspección visual inicial de los 23 medios de Parte VII; se documentan riesgos de airbags, privacidad de micrófono, sondeo de conectores, prueba de fusibles y tablas generalizadas. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-B | Añadido inventario individual de los 23 medios DOCX con contenido visible y acciones de validación. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-B | Registrado avance de inspección visual de 23 imágenes y pendientes de relación imagen-párrafo y validación OEM. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-002 | Guardado avance de inspección visual de medios y riesgos asociados; sin modificaciones de HTML. |
