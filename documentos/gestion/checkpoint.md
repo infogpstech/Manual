@@ -1,19 +1,3 @@
-### MAN-CP-GOV-001 — normas, README y control de tareas
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Normas:** NORMAS_DESARROLLO.md, Normas_repositorio.md y README.txt leídos completos.
-- **Gestión:** Tareas_activas.md supera 10,000 caracteres; Tareas_activas_2.md está en 9,905 caracteres; creada Tareas_activas_3.md para próximos registros. checkpoint.md mantiene 30 registros; MAN-CP-SRC2-005 se conserva en checkpoint_historico.md.
-- **README:** todas las casillas están marcadas [x], pero el cotejo actual evidencia brechas de contenido y pruebas no ejecutadas. No se editó README.
-- **Limitación:** no hay búsqueda web disponible; no se inventan fuentes OEM. Navegador real no ejecutado.
-- **Sin cambios de producto:** no se modificaron HTML, CSS, JS ni fuentes.
-- **Siguiente:** continuar Partes II–III: formularios, recepción, inspección, testigos, comunicación con cliente; contrastar cada elemento con M3/M5 y recursos gráficos.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-008 — recepción, inspección y preinstalación
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas Parte II líneas 133–168 y Parte III líneas 1–86 contra M3; localizadas páginas PDF 30, 32 y 37.
@@ -323,3 +307,15 @@
 - **Pruebas:** revisión estática de markup y cascada CSS; no se ejecutó navegador ni se generaron capturas.
 - **Pendientes:** consolidación de reglas y validación visual en escritorio, tablet y móvil.
 - **Siguiente:** continuar cotejo de M3 con fuente y luego ampliar revisión de navegación/UX, sin cerrar auditoría hasta disponer de evidencia visual.
+
+
+### MAN-CP-UX-AUD-036 — advertencia de comunicación de fallas eléctricas
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-UX-AUD-036.
+- **Fuente:** `Modulo 1.pdf`, página impresa 28 (página 8 del archivo), advertencia de «Verificación de Funciones Eléctricas».
+- **Hallazgo:** M3 conserva revisión de componentes eléctricos y registro en orden, pero omite reportar las fallas al cliente, superior o encargado. Las ilustraciones de testigos y controles sí están presentes; no se registra ausencia de esas imágenes.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificaron HTML/CSS/JS ni fuentes.
+- **Pruebas:** cotejo de texto e imagen de página PDF y lectura estática de M3. Sin navegador real.
+- **Limitación:** cotejo basado en PDF auxiliar mientras DOCX Parte III permanece inaccesible desde GitHub.
+- **Siguiente:** continuar revisión de contenido de recepción/entrega y numeración/estructura de apartados de M3; mantener separadas omisiones textuales y disponibilidad de recursos visuales.
