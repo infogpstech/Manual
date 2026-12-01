@@ -52,3 +52,9 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 - **Riesgo técnico:** el brillo del probador no mide 12/24 V; no presentar como método cuantitativo.
 - **Sin cambios:** M3 no modificado.
 - **Siguiente:** cotejar visualmente imágenes de Parte III y el formulario, revisar uno a uno los 11 grupos de funciones de p. 29, y luego completar Parte II (herramientas) con todas sus figuras.
+
+### MAN-GOV-002 — Cotejo del manual como obra unificada
+- **Aclaración confirmada por el usuario:** los archivos fuente fragmentados en Partes I–VII se dividieron por facilidad de carga; no representan necesariamente módulos ni capítulos.
+- Auditar los fragmentos como una fuente continua, reconstruyendo la secuencia mediante contenido, páginas, títulos, figuras y referencias.
+- No derivar la estructura o numeración de módulos web del nombre/número de cada archivo fuente.
+- Mapear cada contenido al módulo que le corresponda temáticamente, registrar cruces entre fragmentos y detectar duplicaciones/omisiones a nivel del manual completo.
