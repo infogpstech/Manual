@@ -489,3 +489,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Evaluar dividir el panel único de M3 en subsecciones plegables coherentes con el flujo de recepción/inspección, o ampliar el generador TOC para headings internos.
 - Mantener orden y texto fuente; no duplicar contenido. Asignar IDs únicos y accesibles y validar hash/aria-expanded/foco.
 - Probar navegación larga en móvil y escritorio cuando haya entorno autorizado.
+
+
+### MAN-UX-A11Y-093 — unificar desplazamiento y reduced-motion
+- **Estado:** segundo punto de entrada confirmado.
+- Revisar `navigation.js:navigateToHash` y `main.js:openSection`; aplicar el mismo criterio para movimiento reducido y desplazamiento suave.
+- No duplicar lógica incompatible; validar hash inicial, TOC y llamada openSection con preferencia reduce y no-preference.
+- Resolver IDs de panel en la misma tarea ARIA o en una tarea atómica coordinada.

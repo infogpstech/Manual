@@ -463,3 +463,6 @@
 
 
 | 2026-12-01 | `assets/js/navigation.js`, `modulos/modulo3.html`; matriz | MAN-CP-UX-AUD-092 / MAN-UX-NAV-092 | Se registra navegación poco profunda en M3: un solo acordeón contiene todo el protocolo y el TOC no indexa headings internos. Sin cambios. |
+
+
+| 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-093 / MAN-UX-A11Y-093 | Se confirma segundo uso de scrollIntoView smooth sin reduced-motion en openSection; la tarea debe cubrir ambos scripts. Sin cambios. |

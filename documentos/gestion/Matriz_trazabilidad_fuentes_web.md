@@ -1157,3 +1157,12 @@ La limitación es extracción binaria, no inexistencia. Workflow `extraccion-fue
 | M8 | 1 | Una tabla breve | Un enlace suficiente por tamaño actual |
 
 El TOC actual se genera desde `.accordion` y no recoge headings internos.
+
+
+## MAN-CP-UX-AUD-093 — llamadas de scroll suave
+| Archivo/función | Comportamiento | Preferencia reduced-motion |
+|---|---|---|
+| `navigation.js:navigateToHash` | `scrollIntoView({behavior:"smooth"})` | No consultada |
+| `main.js:openSection` | `scrollIntoView({behavior:"smooth"})` | No consultada |
+
+Corregir ambos puntos de entrada; CSS media query por sí sola no neutraliza el parámetro explícito.
