@@ -143,4 +143,4 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Sin cambios HTML/CSS/JS.
 
 - **Resultado:** ordinal corregido de III a II, según PDF p.30 §9.2; comparación inversa PASS; 0 IDs duplicados; HTML balanceado; Code Review favorable.
-- **Commit funcional:** pendiente de registrar en el checkpoint de cierre inmediato.
+- **Commit funcional:** `9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463`.

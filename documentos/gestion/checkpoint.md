@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-AUD-155 — inicio de evaluación de factibilidad M9
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 05b46cca11f3b0aeaf87363504b079e0aae31eff.
-- Tarea MAN-UX-EDT-144 / UX039. Alcance: factibilidad previa para vehículos especiales y límites de intervención.
-- Fuentes: Parte V §6.5.1–6.5.2; Parte VI §6.5.6; Parte VII §11.
-- M9 actual: advertencia HV y caso de parabrisas térmico; falta evaluación general de factibilidad.
-- Respaldo exacto M9: blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a.
-- Exclusiones: sin métodos de bloqueo, conexiones Push Start, corte de bomba, pinouts, voltajes, modelos restringidos ni intervención HV.
-- Sin cambios HTML. Siguiente: añadir criterios generales de evaluación y suspensión, y comparar contra el respaldo.
-
-
 ### MAN-CP-UX-AUD-156 — inicio de normalización de M10
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
 - Tarea MAN-UX-EDT-145 / UX040. Se auditan afirmaciones VAG, Toyota/Lexus y BMW/Mini frente a Partes V–VII.
@@ -267,3 +257,12 @@
 - Comparación inversa PASS; 0 IDs duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-037 implementada y revisada. QA responsive/teclado real pendiente para la etapa global final.
 - Siguiente: continuar con MAN-UX-AUD-036 (comunicación de fallas eléctricas) y MAN-UX-AUD-032/033 (inspección interior/exterior), sin duplicar registros existentes.
+
+
+### MAN-CP-UX-AUD-037-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-037: 9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463.
+- M3 §7.2 «Revisión de Herramientas» ahora usa el ordinal II, consistente con la fuente PDF p.30 §9.2.
+- Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-037 completada en código y revisión estática. QA responsive/teclado real se mantiene para la etapa global.
+- Siguiente actividad: MAN-UX-AUD-036, recuperar la instrucción de comunicar al responsable las fallas eléctricas observadas, con base en PDF p.28.

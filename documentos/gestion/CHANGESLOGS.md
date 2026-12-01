@@ -721,3 +721,5 @@
 | 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-037/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX043.md, checkpoint.md | MAN-CP-UX-AUD-037-START / MAN-UX-AUD-037 | Inicio auditado de corrección del ordinal romano de «Revisión de Herramientas» en M3; fuente PDF p.30 confirma 9.2; respaldo exacto creado. Sin cambios HTML en este commit. |
 
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX043.md, checkpoint.md | MAN-UX-AUD-037 | Se corrige III→II en «Revisión de Herramientas» de M3 conforme a PDF p.30 §9.2; comparación inversa y revisión estática PASS. |
+
+| 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-037-CLOSE | Se registra el commit funcional 9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463 y se conserva el checkpoint con 30 registros recientes. |
