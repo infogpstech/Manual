@@ -522,3 +522,19 @@
 - **Limitación:** la lectura de GitHub disponible en esta sesión no decodifica esos documentos binarios. La búsqueda en Biblioteca encuentra `Texto pegado.txt`, pero no permite probar que corresponda a la versión archivada del DOCX/PDF.
 - **Decisión:** no se fabrican referencias de página ni se da por validado el material complementario. MAN-SRC-009 sigue abierto; M8 no se modifica.
 - **Siguiente:** conseguir extracción legible de Parte VII/PDF, cotejar por título y contenido las secciones de descarga de batería, tablas y figuras; después continuar con el resto de la matriz de módulos.
+
+
+
+
+### MAN-CP-SRC11-001 — recuperación verificable de fuentes y auditoría detallada de Parte VII
+- **Fecha:** 2026-11-30.
+- **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Estado:** auditoría documental en curso; no se modificaron archivos HTML ni fuentes maestras.
+- **Fuente:** artifact `fuentes-extraidas` del run `46527226555` (artifact `15430556642`), asociado al commit del run `a130849276afc7ec79a7733e923cf78e4ba4ff68`. SHA-256 verificado: `e859bcc48fc45cfbbc5549e73f953e3a7cef1b499806532390c9468009436325`.
+- **Blobs confirmados en HEAD de rama:** PDF `2fb4f9e24421a53108803d5e1a4c140c560a8def`; Parte VII DOCX `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`. Coinciden con los archivos de la extracción.
+- **Alcance leído:** siete TXT DOCX y texto paginado de PDF 115 páginas; Parte VII: 926 líneas extraídas y 23 medios.
+- **Hallazgos principales:** discrepancia de alcance PDF/DOCX en el diagnóstico ampliado de batería; sección de micrófono sin requisitos explícitos de consentimiento/aviso a ocupantes; contradicción ±0,60 mA; comparación de consumo duplicada; prueba de batería desconectada 24–48 h no universal; contenido web M8 incompleto; enlaces de retorno M8/M9 sin destino válido.
+- **Documentos actualizados:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, CHANGESLOGS.md, Plan_implementacion_SRC3.md y Tareas_activas_2.md (continuación porque Tareas_activas.md supera 10,000 caracteres).
+- **Pendiente inmediato:** inspección visual de los 23 medios de Parte VII y cotejo requisito por requisito de Parte VII contra los HTML; después continuar Partes I–VI, sin omitir párrafos, tablas, formularios ni figuras.
+- **Bloqueos:** definir fuente editorial aprobada (PDF vs DOCX); aprobación de privacidad/consentimiento para micrófono; validación OEM de datos de batería/alternador y pruebas de corriente; navegador real no ejecutado.
+- **Próximo:** seguir con inventario y revisión visual de imágenes de Parte VII y registrar resultados; no cerrar la auditoría ni implementar contenido hasta completar fase de análisis.
