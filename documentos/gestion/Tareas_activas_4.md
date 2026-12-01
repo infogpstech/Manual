@@ -133,3 +133,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Definir su ubicación dentro de la sección 8 o normalizar la numeración de acuerdo con el contenido completo.
 - Comprobar que el índice automático y los enlaces sigan el orden correcto.
 - Pendiente de implementación: no tocar HTML/CSS/JS mientras continúe la auditoría.
+
+
+## Revisión cruzada M4–M10 — 2026-12-01
+- Reconfirmados los hallazgos de contenido, estructura y accesibilidad ya documentados para M4, M6, M7, M8, M9 y M10.
+- No se creó un nuevo ID porque los problemas encontrados ya tienen registro previo; evitar duplicados.
+- DOCX Partes II–VII continúan sin extracción textual verificable por GitHub; el cotejo completo sigue condicionado a recuperar una fuente legible/aprobada.
+- Sin cambios HTML/CSS/JS.
