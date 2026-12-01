@@ -1,20 +1,3 @@
-### MAN-CP-SRC10-001 — comprobación de disponibilidad de fuentes primarias
-- **Fecha:** 2026-11-30.
-- **Rama:** redesign/manual-ux-2026-11-30.
-- **Confirmación:** se listaron en la rama el PDF maestro y los DOCX de Partes I–VII. La Parte VII y el PDF tienen blobs identificados en GitHub.
-- **Limitación:** la lectura de GitHub disponible en esta sesión no decodifica esos documentos binarios. La búsqueda en Biblioteca encuentra `Texto pegado.txt`, pero no permite probar que corresponda a la versión archivada del DOCX/PDF.
-- **Decisión:** no se fabrican referencias de página ni se da por validado el material complementario. MAN-SRC-009 sigue abierto; M8 no se modifica.
-- **Siguiente:** conseguir extracción legible de Parte VII/PDF, cotejar por título y contenido las secciones de descarga de batería, tablas y figuras; después continuar con el resto de la matriz de módulos.
-
-
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-001 — recuperación verificable de fuentes y auditoría detallada de Parte VII
 - **Fecha:** 2026-11-30.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
@@ -378,3 +361,9 @@
 - **Fecha:** 2026-12-01. Revisión estática de estructura M1–M10.
 - **Hallazgo:** los módulos incluyen `<main>` y navegación, pero no skip link detectado.
 - **Acción:** incorporar enlace accesible para saltar al contenido, con foco visible y comprobación. Sin cambios.
+
+
+### MAN-CP-UX-AUD-029 — toggle del panel
+- **Fecha:** 2026-12-01. Revisión estática directa de `navigation.js`.
+- **Hallazgo:** actualización de `textContent` destruye icono/markup en módulo; portada conserva icono; ARIA desktop requiere sincronización.
+- **Acción:** uniformar icono, label y ARIA; sin cambios.
