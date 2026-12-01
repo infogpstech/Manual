@@ -2430,3 +2430,15 @@ GitHub Actions run 46744136947 «pages build and deployment» concluyó `success
 
 ### MAN-CP-UX-AUD-164 — precisión de referencia del build M6
 Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el commit `b059ea0bcc2106bfc318d85a73fd99bde8a0d518`, que incluye como ancestro el cambio funcional M6 `61588526cfedc667cd3fcfbe404b8b47a175eb61`. El commit `615885...` tuvo un run anterior cancelado; el build SUCCESS corresponde al commit desplegado `b059...`. No cambia el resultado del código, solo se precisa el SHA del despliegue.
+
+
+### MAN-UX-INTRO-IMG-001 — auditoría inicial de introducción e imágenes (2026-12-01)
+- **Rama:** `redesign/manual-ux-2026-11-30`. **Alcance auditado:** `index.html`, `modulos/modulo1.html`, `assets/css/style.css`, registro de tareas y checkpoint; fuentes `Manual Borrador.pdf` y `Manual Borrador_parte I.docx` mediante el artifact `fuentes-extraidas` (ID 15430556642).
+- **Respaldos exactos previos:** `documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-IMG/` (seis archivos: index, M1, CSS, Auditoría, Tareas_activas y checkpoint). Los blobs fuente fueron registrados antes de cualquier edición funcional.
+- **Hallazgo A — introducción omitida:** `index.html` solo presenta un resumen de una frase en el sidebar y un enlace. `modulos/modulo1.html` no contiene la introducción fuente de la página 5 del PDF; comienza con un acordeón «Control documental y presaberes». Por tanto, el contenido completo no está disponible como lectura inicial visible.
+- **Hallazgo B — jerarquía M1 incompleta:** el DOCX Parte I estructura Introducción, I-Presaberes (1.1–1.4 y conocimientos para instalación), II-Modelos GPS, III-Herramientas, etc. El HTML M1 mezcla control documental y presaberes y presenta ordinales visibles 1, 3 y 5, con secciones intermedias ausentes/no representadas.
+- **Hallazgo C — imágenes:** el artifact contiene 15 referencias de imagen del DOCX Parte I y 14 medios gráficos recuperados (más un medio WDP). El M1 HTML no presenta esas figuras. No se moverán ni publicarán imágenes por nombre de archivo solamente: cada medio debe cotejarse visualmente con su leyenda, sección fuente y módulo destino. Los recursos de terceros con marca de agua se excluyen hasta verificar derechos.
+- **Hallazgo D — alcance global:** los registros MAN-UX-005 y MAN-UX-IMG-072/073 dejan pendiente el cotejo imagen por imagen y la correspondencia entre fuentes y módulos. El presente registro no declara completa la auditoría de las 79 figuras del inventario general.
+- **Impacto:** pérdida de contexto formativo, introducción incompleta, estructura confusa y figuras ausentes/descontextualizadas; afecta comprensión, navegación y legibilidad responsive.
+- **Dependencias:** extracción íntegra del artifact; inventario visual de medios; matriz DOCX/PDF ↔ módulo/sección ↔ archivo web; derechos/licencia; estilos responsive existentes.
+- **Siguiente acción autorizada:** restaurar la introducción textual de la página 5 en una sección visible y semántica de M1, conservando literalmente el contenido fuente; después continuar cotejo de figuras antes de mover o incorporar medios.
