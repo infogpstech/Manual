@@ -685,3 +685,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004A | Se verifican visualmente correspondencias de M2: conectores GV300, modelos GV300/GV310/GV58/GV75, colores de arnés, advertencias y logotipo; se corrige asociación errónea y quedan recursos ambiguos en estado pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-CUT-METHODS-005 | Se detecta que M7/M9 no contienen los métodos fuente de apagado 6.5.1–6.5.5 de Parte V; se registra recuperación pendiente con revisión técnica de seguridad obligatoria. |
