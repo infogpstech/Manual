@@ -2442,3 +2442,10 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 - **Impacto:** pérdida de contexto formativo, introducción incompleta, estructura confusa y figuras ausentes/descontextualizadas; afecta comprensión, navegación y legibilidad responsive.
 - **Dependencias:** extracción íntegra del artifact; inventario visual de medios; matriz DOCX/PDF ↔ módulo/sección ↔ archivo web; derechos/licencia; estilos responsive existentes.
 - **Siguiente acción autorizada:** restaurar la introducción textual de la página 5 en una sección visible y semántica de M1, conservando literalmente el contenido fuente; después continuar cotejo de figuras antes de mover o incorporar medios.
+
+
+### MAN-UX-INTRO-IMG-001 — primera corrección aplicada
+- **Commit:** `f0154bb2cd4a4cae7ff2438feacfb36ac84ceec3`.
+- Se incorporaron en `modulos/modulo1.html` los cuatro párrafos íntegros de la introducción del PDF maestro, p. 5, dentro de una sección semántica visible antes del primer acordeón. No se reescribió ni resumió el texto fuente.
+- Verificación estática posterior: sección presente; frase inicial y cierre de fuente presentes; ubicada antes del primer acordeón; 0 IDs duplicados. El conteo global de párrafos M1 incluye los párrafos previos y no se usa como conteo aislado de la introducción.
+- La prueba visual real en navegador y la revisión responsive siguen pendientes; la tarea no se cierra.
