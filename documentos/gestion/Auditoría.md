@@ -725,3 +725,9 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Brecha de estructura:** la matriz ya identifica X.3.4 y X.3.4b como temas ausentes. El HTML no tiene secciones diferenciadas ni tabla para la descarga de batería. El título «Configuración y diagnóstico» no representa el alcance real del panel.
 - **Acción:** cotejar `Texto pegado.txt` con Parte VII DOCX/PDF, establecer procedencia y versión, extraer páginas/figuras/tablas originales y separar diagnóstico del servicio GPS de diagnóstico externo del vehículo. Solo después definir la arquitectura del módulo 8 y aprobar los criterios de medición con un técnico competente.
 - **Pruebas:** inspección estática del HTML y lectura completa del archivo complementario; sin pruebas de navegador, sin mediciones físicas y sin validación OEM. No se modificó el HTML.
+
+
+### MAN-SRC-010 — verificación de disponibilidad de fuentes primarias
+- Se confirmó mediante el árbol de GitHub que el repositorio de la rama de trabajo contiene `Manual Borrador.pdf` y los siete DOCX de Partes I–VII. La Parte VII tiene blob `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`; el PDF tiene blob `2fb4f9e24421a53108803d5e1a4c140c560a8def`.
+- La API de archivos de GitHub no proporciona texto legible de estos documentos binarios en esta sesión. La Biblioteca recupera `Texto pegado.txt`, pero no hay evidencia suficiente para atribuirlo a una versión concreta de Parte VII.
+- **Resultado:** la existencia de los originales queda confirmada, no así su contenido interno ni la procedencia del texto auxiliar. No se asignan páginas ni se modifica M8. La revisión de fuente primaria queda bloqueada hasta obtener extracción textual/visual verificable.
