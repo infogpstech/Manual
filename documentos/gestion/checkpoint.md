@@ -357,3 +357,10 @@
 - **Fecha:** 2026-11-30. Se localizaron tablas HTML de M1 y M8 y se revisó estructura básica.
 - **Resultado:** ambas tienen encabezados `th` y cuerpo `td`; M1 tiene 4 columnas, M8 2. CSS no define estrategia explícita de overflow horizontal o layout móvil.
 - **Acción:** probar en móvil/zoom, preservar relaciones encabezado-celda y ajustar responsive. Sin cambios.
+
+
+### MAN-CP-UX-AUD-024 — consistencia de matriz
+- **Fecha:** 2026-11-30. Revisión de IDs/rangos duplicados en matriz de trazabilidad.
+- **Hallazgo:** rangos 367–464, 465–481, 806–829, 830–855 y 856–880 aparecen en más de un bloque. Se mantienen notas de ampliación que recapitulan contenido; falta distinguir claramente matriz consolidada de historial de auditoría.
+- **Acción:** mantener una matriz consolidada por ID/estado/evidencia, preservando notas históricas por separado.
+- **Sin cambios de matriz.**
