@@ -531,3 +531,38 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Archivado automático — 2026-11-30
+
+### MAN-CP-SRC8-001 — revisión ampliada de módulos 8–10
+- **Fecha:** 2026-11-30.
+- **Rama:** redesign/manual-ux-2026-11-30.
+- **Estado:** auditoría estática de los tres HTML completada; no se modificó contenido técnico.
+- **Módulo 8:** tabla con dos fallas genéricas; faltan ramas para separar problemas GNSS, alimentación, red celular, SIM/APN, servidor y plataforma.
+- **Módulo 9:** advertencia sobre cables naranjas HV sin procedimiento de actuación seguro ni límites de intervención; caso de parabrisas térmico sin diagnóstico/evidencia ampliada.
+- **Módulo 10:** notas VAG, Toyota/Lexus y BMW/Mini requieren fuente OEM por modelo/año; no convertirlas en reglas universales.
+- **Navegación:** destinos #intro_manual_borrador_i de M8/M9 no están declarados localmente; verificar navegación global. M10 no contiene enlace de retorno equivalente.
+- **Pruebas:** HTML completo inspeccionado; sin navegador, prueba responsive ni validación OEM.
+- **Siguiente:** cotejar requisitos y recursos de Partes II–VII con la matriz maestra, revisar anexos y figuras, y resolver enlaces con prueba funcional antes de cambios.
+
+
+
+
+
+
+
+
+### MAN-CP-SRC8-002 — trazabilidad detallada y revisión de navegación
+- Se amplió Matriz_trazabilidad_fuentes_web.md con requisitos específicos para pérdida GNSS, falta de reporte, saltos/retrasos, fallas de relé, sistemas HV/híbridos, parabrisas térmico y notas OEM VAG/Toyota/BMW.
+- Se inspeccionó assets/js/navigation.js: el listener de enlaces del TOC no intercepta los enlaces «Volver al Índice» dentro del contenido. Los hashes no encontrados no se resuelven mediante navigateToHash. Se registra como pendiente funcional; no se modificó el script.
+- M8/M9 usan #intro_manual_borrador_i sin destino local; falta verificar el destino correcto del índice global y realizar prueba de navegador. M10 carece de retorno equivalente.
+- Los DOCX de Partes I–VII y el PDF se localizaron en documentos/fuentes. Aún faltan referencias exactas de página, párrafo, tabla y figura para cerrar cada fila; no se inventaron referencias.
+- **Próximo:** continuar cotejo granular de la matriz con fuente primaria, empezando por Parte VII/X y los casos de diagnóstico; después revisar anexos y elementos visuales. Mantener bloqueadas las instrucciones de alto voltaje, relés y particularidades OEM hasta validación autorizada.
+
+
+
+
+
+
+
