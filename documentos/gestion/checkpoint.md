@@ -1,15 +1,3 @@
-### MAN-CP-UX-AUD-099 — implementación de navegación profunda M3
-- Fecha: 2026-12-01. Commit de inicio: 974cb594d37793d23caf9e6ae4bbe856c3a0189a. Rama: redesign/manual-ux-2026-11-30.
-- Se asignaron IDs estables y data-toc-label a diez headings del panel M3 (dos h3 y ocho h4). Se corrige el conteo de CP098, que indicó siete h4.
-- navigation.js genera diez subenlaces bajo el acordeón principal, solo para M3.
-- navigateToHash abre el panel ancestro cuando el hash apunta a un heading interno.
-- style.css agrega sangría y jerarquía visual a .toc-sublist.
-- Sin cambios de texto visible, numeración, imágenes ni orden de contenido.
-- Pruebas: diez IDs/labels presentes, cero IDs duplicados, V8 syntax PASS, CSS braces PASS.
-- Browser test real, teclado, historial y viewports siguen pendientes de entorno autorizado.
-- Siguiente: Code Review del diff y continuar el backlog UX priorizado.
-
-
 ### MAN-CP-UX-AUD-100 — Code Review de navegación M3
 - Fecha: 2026-12-01. Commit revisado: 10a53e9c67bb9a8fbe5f3379728942f12031d70b.
 - Se revisó el diff de M3, navigation.js y style.css; los cambios funcionales se mantienen dentro del alcance.
@@ -300,3 +288,12 @@
 - Browser/lector de pantalla real sigue pendiente.
 - Estado: auditoría y plan completados; sin cambios en workflow en este commit.
 - Siguiente: ampliar extracción y ejecutar workflow en la rama de trabajo.
+
+
+### MAN-CP-UX-AUD-129 — exportación dinámica de imágenes
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 2309e9b7625785ae19b25309bea299741a09e9df.
+- Se modificó `.github/workflows/extraccion-fuentes.yml` para copiar todos los PNG de `assets/images/` al artifact, en lugar de ocho archivos fijos.
+- Manifiesto TSV incluye nombre, tamaño, SHA-256 y estado. Copia sin transformación; retención cinco días.
+- No se modificaron imágenes originales ni HTML.
+- Push del workflow activará la extracción; run/artifact pendientes.
+- Siguiente: verificar ejecución, recuperar artifact y revisar los 84 PNG por grupos.

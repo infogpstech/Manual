@@ -2071,3 +2071,10 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Plan de inspección: crear hojas de contacto por módulo/categoría, revisar individualmente diagramas con texto, tablas incrustadas, etiquetas de cables, advertencias y gráficos; registrar legibilidad a escala, contraste y contexto.
 - No se editarán, recomprimirán, reemplazarán ni eliminarán imágenes durante la inspección. Las recomendaciones se separarán de cambios que requieren aprobación técnica/editorial.
 - No se puede confirmar legibilidad a 320/375 px sin navegador; se registrará como límite de la inspección de archivo.
+
+
+### MAN-UX-A11Y-129 — extracción dinámica de PNG
+- El workflow deja de usar una lista fija de ocho nombres y enumera todos los PNG presentes en `assets/images/`.
+- Cada original se copia sin transformación a `extraccion/web_assets/`; el manifiesto TSV registra nombre, bytes, SHA-256 y estado de copia/error.
+- Se conserva la extracción DOCX/PDF, el artifact `fuentes-extraidas` y su retención de cinco días.
+- La ejecución por push se activará al modificar el propio workflow. La revisión visual queda pendiente del artifact.

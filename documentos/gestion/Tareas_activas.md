@@ -379,7 +379,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-076 — contraste y accesibilidad visual
-- **Estado:** estados muestreados cumplen contraste calculado AA/3:1 y Code Review favorable (MAN-126/MAN-127); texto incrustado en imágenes y validación browser/lector pendientes.
+- **Estado:** estados muestreados cumplen contraste calculado AA/3:1 y Code Review favorable (MAN-126/MAN-127); texto incrustado en imágenes: workflow MAN-129 exporta los 84 PNG para inspección; validación browser/lector pendiente.
 - Completar contraste de estados hover, focus, active, disabled, avisos y componentes secundarios; revisar gráficos/texto incrustado en imágenes.
 - Validar en navegador y lector de pantalla tras resolver encabezados, alt, ARIA, foco y movimiento reducido.
 

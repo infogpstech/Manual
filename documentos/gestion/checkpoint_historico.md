@@ -1580,3 +1580,17 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Plan: Plan_implementacion_UX015.md.
 - Estado: checkpoint de inicio; no se modifica código en este commit.
 - Siguiente: implementar el TOC secundario y apertura del panel contenedor, probar IDs, destinos y sintaxis.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-099 — implementación de navegación profunda M3
+- Fecha: 2026-12-01. Commit de inicio: 974cb594d37793d23caf9e6ae4bbe856c3a0189a. Rama: redesign/manual-ux-2026-11-30.
+- Se asignaron IDs estables y data-toc-label a diez headings del panel M3 (dos h3 y ocho h4). Se corrige el conteo de CP098, que indicó siete h4.
+- navigation.js genera diez subenlaces bajo el acordeón principal, solo para M3.
+- navigateToHash abre el panel ancestro cuando el hash apunta a un heading interno.
+- style.css agrega sangría y jerarquía visual a .toc-sublist.
+- Sin cambios de texto visible, numeración, imágenes ni orden de contenido.
+- Pruebas: diez IDs/labels presentes, cero IDs duplicados, V8 syntax PASS, CSS braces PASS.
+- Browser test real, teclado, historial y viewports siguen pendientes de entorno autorizado.
+- Siguiente: Code Review del diff y continuar el backlog UX priorizado.

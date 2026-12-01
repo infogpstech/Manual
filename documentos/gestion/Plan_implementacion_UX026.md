@@ -34,3 +34,10 @@ Revisar los 84 PNG del manual para identificar gráficos, diagramas, tablas y fo
 
 ## Aceptación
 Artifact contiene los 84 PNG con manifiesto SHA-256; revisión visual clasifica los recursos con texto incrustado y registra problemas/acciones sin alterar originales.
+
+
+## Implementación de extracción — MAN-129
+- Workflow actualizado para copiar dinámicamente todos los PNG de `assets/images/`.
+- Se mantiene el manifiesto TSV con tamaño, SHA-256 y estado.
+- No se modifican los originales; artifact temporal con retención de cinco días.
+- Ejecución y revisión visual pendientes.
