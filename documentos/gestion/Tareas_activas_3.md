@@ -18,3 +18,12 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 - **Alcance:** revisar cada párrafo, encabezado, tabla, formulario, imagen, pie y numeración; contrastar con M3 y M5; registrar página PDF y línea DOCX cuando estén disponibles.
 - **Bloqueos técnicos:** desconexión de batería, identificación de señales, relay/bloqueo, circuito de combustible/ignición, CAN/SRS/HV y procedimientos de medición requieren validación OEM; no ejecutar cambios basados en inferencia.
 - **Pruebas visuales:** navegador real móvil/escritorio y consola de errores siguen pendientes; no afirmar validación visual.
+
+
+
+### MAN-SRC-011-I — recepción, formularios e inspección (avance)
+- **Estado:** cotejadas Parte II líneas 133–168 y Parte III líneas 1–86 con M3; páginas PDF 30, 32 y 37 localizadas.
+- **Brechas:** M3 no contiene número de contacto, formulario ControlCar ni higiene/limpieza; numeración del procedimiento difiere de la fuente; falta selector P para automática y modo READY híbrido/EV; el término «tacómetro» está usado como voltímetro; el brillo del probador se presenta como orientación de voltaje.
+- **Seguridad:** no universalizar mantener batería conectada; prevalece procedimiento OEM para SRS/HV. No identificar coaxial/fibra/SRS por color o tacto.
+- **Imágenes:** M3 tiene 22 imágenes y dos sin alt; imagen21 es un conjunto de dos relés con ratings distintos, imagen22 un diagrama coaxial/fibra. Inspección visual inicial hecha; validación técnica y relación con fuente pendientes.
+- **Siguiente:** inspeccionar los medios restantes de Partes II–III y continuar con el cotejo de preinstalación/arnés/relay en Partes III–VI.
