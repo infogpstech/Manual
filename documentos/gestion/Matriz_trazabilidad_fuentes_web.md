@@ -535,3 +535,11 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Iconos de advertencia con alt vacío | 10; probablemente decorativos, validar redundancia del texto |
 | IDs duplicados | No detectados en M1–M10 por análisis estático |
 | Conteo de imágenes M1 | Extracción previa incompleta; cifra descartada |
+
+
+### MAN-UX-AUD-018 — movimiento reducido
+| Archivo | Observación | Acción |
+|---|---|---|
+| `assets/js/navigation.js` | `scrollIntoView` usa smooth explícito | Consultar `prefers-reduced-motion` y adaptar behavior |
+| `assets/js/main.js` | `openSection` también usa smooth explícito | Aplicar helper compartido o lógica equivalente |
+| CSS | reduce smooth en html, no controla opciones JS explícitas | Test de preferencia y navegación |
