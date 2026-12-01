@@ -340,3 +340,9 @@
 - `../assets/css/style.css` y `../index.html` existen en los diez módulos; no se detectaron enlaces de archivo rotos.
 - Los 16 fragmentos locales “Volver al Índice” siguen pendientes (MAN-CP-UX-AUD-058). No se modificó HTML.
 - Siguiente: auditar rutas de scripts, navegación global y accesibilidad de botones/accordions; luego consolidar plan de correcciones UX.
+
+
+### MAN-CP-UX-AUD-060 — referencias de recursos CSS/JS
+- Fecha: 2026-12-01. Se comprobaron 40 referencias CSS/JS en M1–M10: style.css, main.js, navigation.js e image-layout.js presentes para los diez módulos.
+- No se detectaron rutas rotas. Pruebas de ejecución/console en navegador siguen pendientes.
+- Siguiente: revisar semántica de controles y flujo de acordeones/navegación en JS, luego pruebas automatizadas de estructura y lint. Sin cambios funcionales.

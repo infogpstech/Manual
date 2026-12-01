@@ -364,3 +364,6 @@
 
 
 | 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; árbol del repositorio | MAN-CP-UX-AUD-059 / MAN-UX-NAV-059 | Verificación estática de enlaces a archivos locales: CSS compartido e índice principal existen en los diez módulos; sin enlaces de archivo rotos. Los fragmentos locales permanecen pendientes. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; `assets/css/style.css`; `assets/js/*.js` | MAN-CP-UX-AUD-060 / MAN-UX-NAV-060 | Verificación estática de 40 referencias CSS/JS de los diez módulos: todos los destinos existen. No equivale a prueba de ejecución en navegador. |

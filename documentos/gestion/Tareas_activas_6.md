@@ -75,3 +75,8 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - CSS compartido e índice principal existen en los diez módulos; cero enlaces de archivo rotos.
 - Los fragmentos “Volver al Índice” siguen pendientes según MAN-CP-UX-AUD-058.
 - **Siguiente:** revisar scripts, navegación global y accesibilidad de botones/acordeones. Sin cambios HTML.
+
+
+## MAN-CP-UX-AUD-060 — referencias CSS/JS
+- 40 referencias de CSS/JS en M1–M10; 40 destinos existentes.
+- **Siguiente:** auditar semántica de controles y lógica de acordeones/navegación; después pruebas automatizadas. Sin cambios HTML/JS.

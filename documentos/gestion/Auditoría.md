@@ -1390,3 +1390,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Este resultado no invalida los 16 enlaces de fragmento local sin destino registrados en MAN-UX-SEM-058; son problemas distintos.
 
 **Estado:** verificación estática de destinos de archivo aprobada para los módulos revisados; prueba de navegador pendiente.
+
+
+### MAN-UX-NAV-060 — rutas de CSS y JavaScript de módulos M1–M10
+- Se verificaron los recursos declarados en etiquetas `link` y `script` de los diez módulos HTML.
+- Cada módulo declara cuatro recursos relativos (CSS compartido y tres scripts); las 40 referencias apuntan a archivos existentes en el árbol de la rama.
+- Recursos revisados: `assets/css/style.css`, `assets/js/main.js`, `assets/js/navigation.js` y `assets/js/image-layout.js`.
+- No se detectaron referencias rotas. Esta verificación confirma existencia, no ejecución ni ausencia de errores en navegador.

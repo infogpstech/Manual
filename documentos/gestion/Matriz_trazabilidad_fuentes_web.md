@@ -793,3 +793,7 @@ La validación es estática; pendiente prueba real de navegación, foco y lector
 
 ## MAN-CP-UX-AUD-059 — enlaces a archivos locales M1–M10
 Los enlaces de archivo `../assets/css/style.css` y `../index.html` existen en los diez módulos revisados. No se localizaron enlaces de archivo rotos. Los fragmentos locales inválidos “Volver al Índice” continúan abiertos en MAN-CP-UX-AUD-058.
+
+
+## MAN-CP-UX-AUD-060 — referencias CSS/JS M1–M10
+Los diez módulos cargan cuatro recursos relativos cada uno (una hoja CSS y tres scripts). Total: 40 referencias, 40 destinos existentes en el árbol de la rama. No se validó ejecución de scripts en navegador.
