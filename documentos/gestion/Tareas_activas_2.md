@@ -31,3 +31,13 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Hallazgos prioritarios:** imágenes 1–2 ubican micrófono en revestimiento superior, una junto a etiqueta de airbag; revisar airbags frontales/de cortina y privacidad/consentimiento. Imágenes 12–13 muestran puntas metálicas en conectores, con riesgo de deformación/corto. Imagen 20 presenta comprobación de fusibles sin condiciones completas de herramienta/circuito. Imagen 22 asocia amperajes con sistemas de forma general y no debe entenderse como tabla universal.
 - **Otros pendientes:** validar pinout del parlante (imagen 5), orientación/pinout GV58LAU (imagen 14), imagen de dispositivo envuelto sin contexto (15), foto de instalación (16), componente de puerta sin pie (17), e ilustración de cableado de encendido (19).
 - **No realizado:** no se redactaron textos alternativos definitivos, no se movieron/reemplazaron imágenes y no se editó HTML.
+
+
+
+### MAN-SRC-011-C — cotejo de Parte VII: pruebas, entrega, desinstalación, reactivación y fallas
+- **Estado:** lectura de DOCX líneas 142–901 y contraste estructural con módulos 4, 6, 7, 8, 9 y 10 realizados; cambios de HTML bloqueados hasta completar auditoría general.
+- **Pruebas/entrega:** 8.1 usa probador incandescente sin suficientes límites de uso; 8.2 requiere validar estados LED por modelo/firmware; 8.3/8.4 necesitan cotejo de formularios, canales corporativos, privacidad de IMEI/SIM/fotos y trazabilidad de monitoreo; 8.5–8.9 deben desglosarse en checklist verificable.
+- **Desinstalación:** VIII 1.1–1.11 está ausente como flujo completo en web; incluye localización, identificación, restauración, pruebas, OT, fotos, monitoreo y cierre.
+- **Reactivación:** IX está ausente como flujo web; diferenciar unidad vigente/descontinuada, autoridad, compatibilidad y registro.
+- **Diagnóstico:** M8 solo contiene dos filas frente a las fallas X.1–X.3.4b. Fuente tiene numeración duplicada 2.4 y un punto de lista vacío; se menciona pin 85 en diagnóstico que debe cotejarse con M7.
+- **Siguiente:** continuar la auditoría de la primera parte de Parte VII (líneas 1–141) y mapear todos los medios; luego continuar Partes I–VI.
