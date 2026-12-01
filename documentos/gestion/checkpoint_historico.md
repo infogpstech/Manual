@@ -694,3 +694,22 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-SRC11-008 — recepción, inspección y preinstalación
+- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
+- **Avance:** cotejadas Parte II líneas 133–168 y Parte III líneas 1–86 contra M3; localizadas páginas PDF 30, 32 y 37.
+- **Hallazgos:** M3 no incluye teléfono de contacto, formulario ControlCar ni higiene/limpieza; hay discrepancia de numeración; «tacómetro» mal usado como indicador de voltaje; brillo de probador no mide voltaje; tipos de cable no deben identificarse solo por aspecto/tacto; falta detalle para automática/híbrida/EV.
+- **Imágenes:** dos imágenes M3 sin alt inspeccionadas: dos relés con tensiones nominales diferentes y diagrama coaxial/fibra; contenido técnico por validar.
+- **Sin cambios:** M3, CSS, JS y fuentes no modificados.
+- **Siguiente:** continuar inspección visual de medios Parte II–III y cotejo de preinstalación/arnés/relé.
+
+
+
+
+
+
+
+
