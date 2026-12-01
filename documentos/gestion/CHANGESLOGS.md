@@ -249,3 +249,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-014 | Inventario estructural estático de M1–M10 (encabezados, acordeones, imágenes, alt); no se modificaron módulos. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-015 | Verificación estática detecta 16 enlaces de retorno con ancla inexistente; referencias de archivo relativas cotejadas contra árbol. Sin correcciones de código. |
