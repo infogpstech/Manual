@@ -288,3 +288,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Validar medición de positivo/ACC/IGN/START, exclusiones SRS/CAN/LIN y recomendaciones para sistemas Push Start por fabricante/modelo.
 - Añadir alt a `m2_configuracion_del_relee_4.png` solo después de inspeccionar la imagen.
 - Confirmar numeración 11/16/7.1–7.3 con el índice y fuente maestra.
+
+
+### MAN-SRC-008 — módulos 8–10: diagnóstico, HV y datos OEM
+- **Estado:** auditoría estática completada; contenido técnico sin cambios.
+- **Módulo 8:** cotejar y reconstruir el flujo de diagnóstico con la fuente: alimentación, antena/GNSS, cobertura, SIM/APN, registro celular, servidor y plataforma; definir resultados y escalamiento sin inventar procedimientos.
+- **Módulo 9:** obtener procedimiento OEM/autorizado para sistemas HV y ampliar el caso de parabrisas térmico con evidencia; mantener la advertencia de no manipular componentes HV sin capacitación/autorización.
+- **Módulo 10:** validar cada afirmación VAG, Toyota/Lexus y BMW/Mini por modelo/año y documento OEM; revisar especialmente sleep, baterías auxiliares y tiempos de actividad.
+- **Navegación:** comprobar el destino #intro_manual_borrador_i de los enlaces de M8/M9 y añadir retorno coherente en M10 si el diseño lo requiere.
+- **Aceptación:** cotejo fuente por párrafo/tabla, referencias precisas, revisión técnica autorizada y pruebas de navegador/responsive. No cerrar los módulos hasta completar evidencia.
