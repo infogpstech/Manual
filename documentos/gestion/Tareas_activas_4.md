@@ -57,3 +57,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-023 — tablas
 - M1 (4 columnas) y M8 (2 columnas) presentan encabezados y cuerpo semánticos; CSS no tiene wrapper/estrategia de overflow. Probar móvil/zoom y ajustar. Sin cambios.
+
+
+## MAN-UX-AUD-024 — consolidación de matriz
+- La matriz repite rangos 367–464, 465–481, 806–829, 830–855 y 856–880 en bloques de ampliación. Separar una vista consolidada del historial, preservando registros. No se modificó la matriz.
