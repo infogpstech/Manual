@@ -279,3 +279,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-024 | Rangos fuente repetidos en distintos bloques de matriz; consolidar vista actual sin borrar historial. Sin cambios. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-025 | Se documentó limitación de acceso a DOCX originales II–VI y bloqueo para cierre exhaustivo de cotejo. Sin cambios de contenido. |
