@@ -117,9 +117,11 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-036 — restituir comunicación de fallas eléctricas al responsable
-- Fuente: `Modulo 1.pdf`, página impresa 28, advertencia de «Verificación de Funciones Eléctricas».
-- M3 indica revisar los componentes y registrarlos en la orden, pero omite reportar su estado al cliente, superior o encargado.
-- Recuperar esta instrucción en la advertencia asociada a la ilustración. Confirmado que la ilustración funcional sí está presente en M3. Sin cambios funcionales durante la auditoría.
+- Fuente primaria: Manual Borrador.pdf, página impresa 28, advertencia de «Verificación de Funciones Eléctricas».
+- M3 indica revisar los componentes eléctricos y registrarlos en la orden, pero omite reportar las anomalías al cliente, a un superior o al encargado.
+- La ilustración funcional del habitáculo está presente en M3. El texto «Importante» asociado a esa verificación es el punto de inserción; no se crea una imagen ni se duplica la advertencia general de inspección interior.
+- Alcance: ampliar una sola frase para incluir el reporte de anomalías al responsable y su registro en la orden de trabajo, manteniendo la ubicación y el resto del contenido.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## MAN-UX-AUD-037 — corregir numeración de inspección interior

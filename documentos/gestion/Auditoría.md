@@ -2690,3 +2690,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Verificación estática: secuencia interna I/II, 0 IDs duplicados (15 IDs únicos), HTML balanceado (114/114); no se alteran imágenes, estructura, CSS, JS ni navegación.
 - Code Review estático: 0 blocking issues, 0 non-blocking issues y 0 nitpicks.
 - No se ejecutó navegador real ni Beta; QA global queda pendiente.
+
+
+### MAN-UX-AUD-036 — comunicación de anomalías eléctricas en M3
+- Archivo: modulos/modulo3.html, bloque «V. Verificación de Funciones Eléctricas», junto a la ilustración del habitáculo.
+- Hallazgo: el texto solicita revisar los componentes eléctricos y registrarlos en la orden de trabajo, pero no indica comunicar las anomalías al cliente, a un superior o al encargado.
+- Fuente primaria: Manual Borrador.pdf, página impresa 28, advertencia bajo la ilustración de verificación de funciones eléctricas.
+- Impacto: omisión de una instrucción de comunicación durante la inspección; no requiere cambios de imagen ni procedimiento eléctrico.
+- Alcance mínimo: ampliar la frase existente «Importante» para incluir el reporte de anomalías al cliente/superior/encargado y mantener el registro en la orden. No modificar imágenes, IDs, CSS, JS ni contenido técnico distinto.

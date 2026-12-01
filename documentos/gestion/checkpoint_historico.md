@@ -1894,3 +1894,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Sin cambios HTML. Siguiente: añadir criterios generales de evaluación y suspensión, y comparar contra el respaldo.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-156 — inicio de normalización de M10
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+- Tarea MAN-UX-EDT-145 / UX040. Se auditan afirmaciones VAG, Toyota/Lexus y BMW/Mini frente a Partes V–VII.
+- No se localiza respaldo OEM para gestión de energía/sleep VAG, DC/DC/arranque auxiliar Toyota/Lexus ni tiempo de 15–20 min BMW/Mini.
+- Parte V solo contiene referencia a bomba temporizada en algunos vehículos europeos; Parte VI §6.5.6 exige método comprobado para vehículos de alta gama; Parte VII §11 exige detener y consultar si falta información.
+- Respaldo exacto M10: blob 1b85816a3525fa4df7f8284d0270ea34745cf688.
+- Sin cambios HTML. Siguiente: sustituir afirmaciones no verificadas por criterios generales de validación OEM, sin agregar procedimientos.
+
+

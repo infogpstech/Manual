@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-AUD-156 — inicio de normalización de M10
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
-- Tarea MAN-UX-EDT-145 / UX040. Se auditan afirmaciones VAG, Toyota/Lexus y BMW/Mini frente a Partes V–VII.
-- No se localiza respaldo OEM para gestión de energía/sleep VAG, DC/DC/arranque auxiliar Toyota/Lexus ni tiempo de 15–20 min BMW/Mini.
-- Parte V solo contiene referencia a bomba temporizada en algunos vehículos europeos; Parte VI §6.5.6 exige método comprobado para vehículos de alta gama; Parte VII §11 exige detener y consultar si falta información.
-- Respaldo exacto M10: blob 1b85816a3525fa4df7f8284d0270ea34745cf688.
-- Sin cambios HTML. Siguiente: sustituir afirmaciones no verificadas por criterios generales de validación OEM, sin agregar procedimientos.
-
-
 ### MAN-CP-UX-AUD-157 — M9 factibilidad y Pages
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
 - M9 incorpora evaluación de factibilidad y límites de suspensión/escalamiento; sin métodos de bloqueo ni procedimientos HV.
@@ -266,3 +257,12 @@
 - Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-037 completada en código y revisión estática. QA responsive/teclado real se mantiene para la etapa global.
 - Siguiente actividad: MAN-UX-AUD-036, recuperar la instrucción de comunicar al responsable las fallas eléctricas observadas, con base en PDF p.28.
+
+
+### MAN-CP-UX-AUD-036-START — inicio de recuperación de comunicación de fallas M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 62e2bad94168a032c897bc56eade60be2ed6ab01.
+- Se retoma MAN-UX-AUD-036, ya registrada; no se crea un ID duplicado.
+- PDF p.28 confirma que las anomalías de los componentes eléctricos deben reportarse al cliente, superior o encargado y registrarse en la orden.
+- M3 ya contiene la ilustración funcional y la frase «Importante»; el cambio se limitará a ampliar esa frase.
+- Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-036/modulos__modulo3.html (blob original 6e8fa68873509f8a1333f31bb1af975a125bf2bb). Plan UX044 y auditoría registrados. Sin cambio de código en este commit.
+- Siguiente: actualizar la frase, comparar contra respaldo y revisar estáticamente.
