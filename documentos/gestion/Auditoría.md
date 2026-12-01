@@ -1130,3 +1130,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - `main.js` solo asigna `aria-controls` si panel.id existe; los paneles sin ID no tienen relación programática de control. El script `navigation.js` sí asigna IDs a los botones accordion para TOC, pero no al panel.
 - Acción: asignar IDs únicos estables a paneles faltantes y asociar `aria-controls`; revisar consistencia de `aria-expanded`, navegación y hash.
 - Sin cambios HTML/JS; análisis estático.
+
+
+### MAN-UX-AUD-023 — tablas y contenido tabular
+- Se localizaron 2 tablas HTML en los módulos: M1 (control de versiones, cuatro columnas) y M8 (diagnóstico, dos columnas). Ambas contienen `thead`/`th` y `tbody`/`td`, por lo que la semántica tabular básica está presente.
+- El CSS global define ancho 100%, border-collapse, padding y font-size, pero no wrapper de scroll horizontal ni estrategia de transformación móvil. La tabla de M1 (4 columnas) tiene riesgo de overflow o celdas comprimidas en móvil; M8, aunque más corta, también debe comprobarse.
+- M8 tiene solo dos pares de falla/acción, brecha de cobertura diagnóstica ya registrada en auditorías de contenido; este hallazgo confirma el formato tabular, no su suficiencia.
+- Acción: probar viewport/zoom; wrapper con overflow-x o presentación responsive que preserve asociaciones fila/columna y encabezados.
+- Sin cambios HTML/CSS.
