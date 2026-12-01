@@ -756,3 +756,14 @@ La búsqueda por términos y encabezados no sustituye la lectura integral; los r
 | M10 Fabricantes | Referencias a 12 V en contexto de fabricante/modelo | No equivale a procedimiento de identificación de voltaje |
 
 Higiene/limpieza no localizada en M2 ni M4–M10 durante la búsqueda actual. Mantener como posible omisión hasta cotejo integral con fuentes autorizadas.
+
+
+## MAN-CP-UX-AUD-056 — inventario de rutas y alt de imágenes
+| Módulo | Imágenes referenciadas | Rutas existentes | Imágenes sin atributo alt | Observación |
+|---|---:|---:|---:|---|
+| M3 | 22 | 22 | 2 (líneas 281, 284) | Agregar alt descriptivo a fotos exteriores |
+| M4 | 16 | 16 | 5 (líneas 126, 152, 204, 219, 228) | Agregar alt descriptivo a empalmes/terminales |
+| M5 | 27 | 27 | 0 | Iconos de advertencia con alt vacío, decorativos |
+| M7 | 7 | 7 | 1 (línea 157) | Agregar alt descriptivo al esquema del relé |
+
+Todas las rutas anteriores existen en el árbol de la rama. Alt vacío en iconos de advertencia se considera intencionalmente decorativo mientras el aviso esté disponible en texto.

@@ -51,3 +51,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - M7 contiene +12 V, relés y coaxial/fibra; posible duplicación con M5. M10 contiene 12 V en contexto de fabricante/modelo. M6/M8/M9 sin coincidencias en búsqueda.
 - Higiene/limpieza no localizada en M2/M4–M10; mantener como posible omisión hasta cotejo integral.
 - **Siguiente:** revisar duplicación M5/M7 y auditar estructura/alt de recursos M3/M5. Sin cambios funcionales.
+
+
+## MAN-CP-UX-AUD-056 — auditoría de imágenes y alt
+- M3/M4/M5/M7: 72 referencias, 72 rutas existentes.
+- 8 imágenes informativas sin atributo alt: M3 (2), M4 (5), M7 (1). M5: ninguna; iconos de advertencia con alt vacío son decorativos.
+- **Siguiente:** revisar M1/M2/M6/M8/M9/M10 y luego pruebas visuales/responsive en navegador. Sin cambios HTML.

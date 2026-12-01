@@ -312,3 +312,9 @@
 - M7 contiene +12 V, relés y referencias coaxial/fibra (posible duplicación con M5); M10 contiene referencias 12 V por fabricante/modelo, no un procedimiento completo de voltaje. M6/M8/M9 sin coincidencias relevantes en esta búsqueda.
 - Higiene/limpieza no localizada en M2 ni M4–M10 durante el rastreo actual; se mantiene como posible omisión, no como conclusión definitiva.
 - No se modificó código. Siguiente: revisar duplicación de cable coaxial/fibra M5/M7 y auditar visualmente estructura/alt de recursos M3/M5.
+
+
+### MAN-CP-UX-AUD-056 — auditoría de imágenes y accesibilidad
+- Fecha: 2026-12-01. Se verificaron 72 referencias de imagen en M3, M4, M5 y M7 contra el árbol de la rama; todas las rutas existen.
+- Se identificaron 8 imágenes informativas sin atributo alt: M3 (2), M4 (5), M7 (1). M5 no presenta imágenes informativas sin alt. Iconos de advertencia con alt vacío se mantienen como decorativos cuando el aviso textual acompaña.
+- Sin modificaciones HTML ni recursos. Siguiente: completar auditoría de imágenes en M1/M2/M6/M8/M9/M10 y revisar presentación responsive/semántica en navegador cuando haya entorno.

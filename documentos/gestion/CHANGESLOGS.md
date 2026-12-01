@@ -352,3 +352,6 @@
 
 
 | 2026-12-01 | `modulos/modulo6.html`–`modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-055 / MAN-SRC-M1-005 | Rastreo de higiene/limpieza y contenido preinstalación: M7 contiene +12 V, relés y referencias coaxial/fibra; M10 referencias 12 V por fabricante; higiene/limpieza no localizada en búsqueda M6–M10. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo3.html`, `modulos/modulo4.html`, `modulos/modulo5.html`, `modulos/modulo7.html`; matriz | MAN-CP-UX-AUD-056 / MAN-UX-IMG-056 | Auditoría de recursos: 72 referencias de imagen revisadas, todas con ruta existente; 8 imágenes informativas sin atributo alt en M3/M4/M7. Iconos de advertencia con alt vacío tratados como decorativos. Sin cambios funcionales. |

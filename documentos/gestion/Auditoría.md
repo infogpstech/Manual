@@ -1344,3 +1344,14 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Higiene/limpieza:** no se encontró un apartado equivalente en M6–M10; sumado a M2/M4/M5, permanece como posible omisión global respecto de la fuente PDF, sujeta a lectura integral y confirmación de autoridad de fuente.
 
 **Estado:** búsqueda de términos y encabezados completada en M6–M10; no sustituye revisión línea por línea. No se modificó código.
+
+
+### MAN-UX-IMG-056 — accesibilidad y existencia de imágenes en módulos 3, 4, 5 y 7
+**Archivos revisados:** `modulos/modulo3.html`, `modulos/modulo4.html`, `modulos/modulo5.html`, `modulos/modulo7.html`.
+
+- **Existencia de recursos:** se revisaron todas las referencias `img src` frente al árbol completo de la rama. M3: 22/22 existentes; M4: 16/16; M5: 27/27; M7: 7/7. No se detectaron rutas rotas en este grupo.
+- **Texto alternativo ausente:** M3, líneas 281 y 284, imágenes `m1_inspeccion_de_vehiculo_21.png` y `m1_inspeccion_de_vehiculo_22.png`; M4, líneas 126, 152, 204, 219 y 228 (cinco imágenes); M7, línea 157 (una imagen). Estas imágenes requieren descripciones alternativas que expliquen su contenido o función.
+- **Alt vacío en iconos de advertencia:** M3 (3), M4 (1) y M5 (2) usan `alt=""` en `warning_icon.png`; si el icono es decorativo y el texto de advertencia está presente como texto, el alt vacío es correcto y evita repetición para lectores de pantalla.
+- **M5:** todas las imágenes revisadas tienen atributo alt; M5 tiene dos iconos de advertencia con alt vacío.
+
+**Impacto:** barrera de accesibilidad para imágenes informativas sin texto alternativo. **Estado:** hallazgos de auditoría; no se modificaron recursos ni HTML.
