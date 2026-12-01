@@ -267,3 +267,13 @@
 - Verificación estática: cuatro apartados presentes/en orden, 0 IDs duplicados, etiquetas HTML balanceadas. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
 - Registro actualizado en Auditoría, Tareas_activas y CHANGESLOGS. No se ejecutó Beta ni se afirma prueba real de navegador o build Pages.
 - Pendiente global: QA visual responsive/teclado y continuar cotejo de imágenes y demás brechas fuente. Siguiente: continuar la matriz de figuras DOCX Parte I y ubicar los recursos del multímetro/probador de línea en el módulo correcto, sin duplicar activos ni asumir correspondencias por nombre.
+
+
+### MAN-CP-UX-TOOLS-003 — inicio de recuperación visual de herramientas M5
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se inicia MAN-UX-TOOLS-003 tras cerrar MAN-UX-PRESABERES-002. Auditoría de M5 confirma que el panel «Herramientas y Equipo de Medición» incluye probador de línea y herramientas manuales, pero no el multímetro digital que aparece como primera herramienta en DOCX Parte I, capítulo III.
+- Inventario real de assets: existen seis imágenes m1_herramientas_necesarias_1.png–_6.png; M5 las referencia. La primera ya representa un probador de línea; las restantes son desarmadores y herramientas manuales. No existe asset de multímetro publicado ni referencia a uno en los diez módulos.
+- La imagen fuente image13.png (multímetro) está en el artifact extraído; image14.jpeg (probador) ya está cubierto temáticamente por el asset de M5. No se crea una ruta a un recurso ausente ni se duplica el probador.
+- Respaldo exacto de M5 creado antes de cambios: blob e09da122aa34692ce3a8252077be9fc3196543c6 en documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-003/.
+- Auditoría MAN-UX-TOOLS-003 y tarea activa registradas. No se modifica código en esta fase.
+- Próximo paso: resolver la transferencia íntegra de la imagen fuente o continuar con otra correspondencia de figuras verificable sin modificar recursos binarios ausentes. No agregar procedimientos eléctricos potencialmente peligrosos del texto fuente sin revisión técnica.
