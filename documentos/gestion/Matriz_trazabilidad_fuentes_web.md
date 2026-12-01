@@ -282,3 +282,30 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | image23.png | Tipos/familias de fusibles | Revisar denominación, escala y compatibilidad de portafusible |
 
 **Limitación:** hoja de contacto e inspección visual individual de los 23 recursos; falta mapa de relación imagen–párrafo del DOCX y validación de contenido de cada pinout/diagrama contra fichas OEM.
+
+
+
+### MAN-SRC-011-C — trazabilidad detallada de procedimientos de Parte VII
+| Rango DOCX | Elemento fuente | Estado web | Hallazgo específico / tarea |
+|---|---|---|---|
+| 144–155 | Pruebas manuales de alimentación, ignición, bloqueo, apertura y pánico | Parcial | Probador incandescente y punta metálica prescritos sin límites suficientes para circuitos electrónicos; validar herramienta y exclusiones OEM |
+| 156–165 | Puesta en marcha y estados LED | Ausente/parcial | Validar secuencia y estados por modelo/firmware/servicio; definir criterio temporal |
+| 166–203 | OT, IMEI/SIM, funcionalidades y fotos Tracklink/ControlCar | Parcial | Cotejar todos los campos y evidencias; privacidad y acceso a imágenes con ubicación/identificadores; corregir referencia cruzada |
+| 204–227 | Pruebas con monitoreo y comunicación | Parcial | Definir canales corporativos autorizados, datos mínimos, responsable y registro de confirmación |
+| 228–246 | Ocultamiento y aseguramiento | Parcial | Balancear acceso futuro y discreción; excluir zonas de airbag/zonas no autorizadas |
+| 247–254 | Protección de unidad y arnés | Parcial | Cotejar materiales/condiciones y figuras |
+| 255–270 | Reinstalación de paneles | Parcial | Añadir comprobación de conectores, fijaciones, holguras y funciones afectadas |
+| 271–304 | Verificación post instalación | Parcial | Desglosar checklist; identificar solapamiento con 8.1 y 8.9 |
+| 305–366 | Requisitos de instalación en norma/aceptación | Parcial | Convertir criterios a lista verificable con evidencia y resultado |
+| 367–464 | Desinstalación 1.1–1.11 | Ausente | Crear flujo completo con identificación segura, restauración, pruebas, OT, fotos, notificación y cierre |
+| 465–481 | Reactivación | Ausente | Crear flujo por unidad vigente/descontinuada, autoridad, compatibilidad, reprogramación/reemplazo y pruebas |
+| 482–514 | Fallas del dispositivo: sin ubicación, saltos/retrasos | Parcial | M8 no separa causas de equipo, programación, cobertura y GNSS |
+| 515–592 | Fallas de instalación, relay y periféricos | Parcial | Desarrollar causas/diagnóstico/solución; corregir numeración duplicada y punto vacío en fuente tras confirmar estructura |
+| 593–661 | Reclamos: no arranca, movimiento falso, botón pánico | Parcial | Verificar secuencia de desconexión/restauración y pin 85 con diagrama autorizado |
+| 662–805 | Descarga batería, consumo GPS, prueba comparativa y prueba temporal | Ausente | Validación de medición, duplicación, ±0,60 mA contradictorio y efectos en funciones del servicio |
+| 806–829 | Estado de batería/autodescarga | Ausente | Validar método 24–48 h desconectada frente a procedimientos OEM |
+| 830–855 | Consumo parasitario | Ausente | Definir método de medición seguro, reposo OEM y límites por modelo |
+| 856–880 | Sistema de carga/alternador | Ausente | Valores orientativos no universales; definir límite del técnico y escalamiento |
+| 881–924 | Otras causas, conclusiones y tres tablas | Ausente | Validar cifras, unidades y contexto; diferenciar diagnóstico GPS del diagnóstico automotriz externo |
+
+**Referencias de PDF:** VIII, páginas 104–107; IX, página 108; X, páginas 109–115. Las páginas 109–115 corresponden a la versión más breve del diagnóstico; los detalles de batería de DOCX líneas 662–924 no se localizaron en ese tramo del PDF.
