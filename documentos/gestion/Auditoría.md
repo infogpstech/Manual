@@ -2581,3 +2581,13 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 - Verificación estática: 0 IDs duplicados; etiquetas HTML balanceadas; seis imágenes existentes preservadas; no se añadieron procedimientos eléctricos ni rutas de imágenes.
 - Code Review estático: 0 blocking issues, 0 non-blocking issues y 0 nitpicks dentro del alcance.
 - No se afirma QA real de navegador ni build Pages. Pendiente QA global al cierre de implementación.
+
+
+## MAN-UX-RECEPTION-008 — omisiones en recepción del vehículo M3 — 2026-12-01
+| Fuente / archivo | Sección | Hallazgo | Dependencias | Impacto |
+|---|---|---|---|---|
+| Manual Borrador_parte II.docx.txt | V. Recepción del vehículo, apartados 1–8 | La fuente solicita al cliente las llaves/control y documentos de identificación del vehículo (revisión vehicular o permiso de tránsito); incluye asegurar el área de trabajo; y distingue el encendido con llave mecánica del procedimiento Smart Key. | DOCX Parte II, apartados 1–8. | Datos previos incompletos y ausencia de pasos explícitos de seguridad del área y de operación Smart Key. |
+| modulos/modulo3.html | 157–185 | La aproximación al cliente pide la llave, pero no los documentos del vehículo; no se localiza un paso explícito para asegurar el área de trabajo; el procedimiento de encendido describe la llave mecánica, sin distinguir Smart Key. | M3 blob effac4bb0a0086f22d79bf775b9fd8a3912ff59b. | El protocolo publicado no refleja tres instrucciones operativas de recepción presentes en la fuente. |
+| modulos/modulo3.html | 175–240 | M3 sí incluye confirmación de identidad, verificación general del vehículo, testigos, funciones eléctricas y aspectos/funcionalidades con figuras; estos bloques se conservan. | M3 actual y DOCX Parte II. | Evitar duplicar contenido ya cubierto. |
+
+**Alcance autorizado:** complementar la aproximación con solicitud de documentos, añadir un bloque breve de aseguramiento del área antes de inspeccionar y distinguir el encendido con llave mecánica y Smart Key. No solicitar retener documentos originales ni agregar datos no previstos. En Smart Key, seguir la indicación de la fuente (freno y embrague si corresponde) sin improvisar pasos de activación. Conservar el contenido existente de inspección y testigos.
