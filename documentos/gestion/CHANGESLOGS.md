@@ -306,3 +306,5 @@
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-035 | Revisión estática del título de portada: centrado final presente, con reglas CSS repetidas; prueba visual en tres tamaños sigue pendiente. Sin cambios funcionales. |
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-036 | Cotejo de advertencia de funciones eléctricas en M3 con PDF auxiliar, página 28: falta instrucción de comunicar fallas al cliente/superior/encargado. Ilustraciones sí presentes. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-037 | Cotejo estructural de inspección interior en M3: numeración I → III sin II. Sin cambios funcionales. |
