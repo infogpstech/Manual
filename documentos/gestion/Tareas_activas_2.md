@@ -64,3 +64,10 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Discrepancias críticas:** rango de alimentación GV300W/GV310LAU texto 8–36 V vs etiquetas visuales que parecen indicar 8–32 V; GV58 tiene IO programables pero M2 los presenta como funciones fijas; GV75W imagen muestra 11 conductores y M2 solo documenta cuatro; recomendación de eliminar conector sin respaldo OEM; IP67 no confirmado por texto fuente; conexión GND primero sin fuente.
 - **Pendientes:** verificar fichas OEM por modelo/revisión, mapear imagen a pinout y funciones, revisar los 14 medios individualmente, y validar todas las funciones que requieren programación.
 - **No se modificó M2 ni se alteró ningún pinout.
+
+
+### MAN-SRC-011-G — herramientas y preparación logística (avance)
+- **Estado:** cotejadas Parte I líneas 176–224 y Parte II líneas 1–132 con M5 y búsqueda de menciones en los diez HTML.
+- **Hallazgos:** M5 incluye desarmadores, probador, cutter, pelacables y crimpadora; no tiene sección completa de multímetro; el checklist logístico de GPS/arnés/OT/cinta/fajillas/terminales/relé/botón SOS no está desarrollado en M5; «Otros materiales utilizados» queda sin lista.
+- **Riesgos:** fuente propone pinchar conductores con puntas de multímetro y describe medición de corriente sin método suficiente; contradicción sobre probador incandescente y riesgo SRS/BCM/ECU/CAN.
+- **Pendientes:** inspeccionar los 33 medios de Parte II; cotejar M5 por párrafo; confirmar herramientas avanzadas citadas en README con Partes III–VII; no modificar M5 hasta completar auditoría.
