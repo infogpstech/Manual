@@ -480,3 +480,13 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Voltaje | «Tacómetro» incorrecto; brillo tester no cuantitativo; paralelo ambiguo | Corregir mediante fuente validada y advertencias de medición |
 | Funciones | Lista/figuras no transformadas en checklist de estados/evidencia | Cotejar y ordenar grupos y estados de prueba |
 | Interior | Párrafos/líneas concatenados; cobertura parcial | Cotejar pertenencias, polarizado, asiento, kit y repuesto |
+
+
+### MAN-SRC-011-N — M3: exterior, comunicación, autorización y accesibilidad
+| Elemento | Hallazgo | Acción pendiente |
+|---|---|---|
+| Imágenes exteriores | `m1_inspeccion_de_vehiculo_21.png` y `_22.png` sin alt | Visualizar cada recurso y describir con precisión |
+| Secuencia | Instalación y comandos aparecen en flujo inicial antes de cerrar recepción | Reconstruir flujo único con autorización explícita |
+| Inspección exterior | Lista en texto concatenado y semántica deficiente | Checklist de carrocería, luces, retrovisores, insignias y neumáticos |
+| Comunicación | Informe, contacto y firmas en párrafo sin lista | Checklist verificable y claridad de registro/firma |
+| Inicio | autorización y traspaso a instalación poco formalizados | Validar flujo/orden de trabajo antes de reorganizar |
