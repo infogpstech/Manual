@@ -245,3 +245,14 @@
 - Run 46744136947 concluyó SUCCESS para el commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
 - Ese commit incluye como ancestro el cambio funcional M6 61588526cfedc667cd3fcfbe404b8b47a175eb61.
 - El run asociado directamente al commit 615885... fue cancelado; el build SUCCESS es el run del commit b059...
+
+
+### MAN-CP-UX-INTRO-IMG-001 — inicio de recuperación de introducción e imágenes
+- Fecha: 2026-12-01. Rama: `redesign/manual-ux-2026-11-30`.
+- Se verificó la brecha: portada contiene solo un resumen; M1 no incluía la introducción original del PDF p. 5 y comenzaba con «Control documental y presaberes».
+- Se recuperó artifact `fuentes-extraidas`, ID 15430556642 (132 MB; ZIP local 127 MB), con texto del PDF maestro y medios DOCX I–VII.
+- Se inspeccionó visualmente la hoja de contacto de medios de Parte I: vehículos (image1), logotipo (image2), familia de equipos (image3/image5), GV75W (image4), etiquetas de equipos/pines GV300 (image6/image7), conectores de 16 pines (image8/image9), GV58LAU y leyenda de cableado (image11), etiqueta de cableado (image12), multímetro (image13), probador de línea (image14) y advertencia (image10); image1–14 y hdphoto1 suman 15 referencias. La ubicación definitiva de cada figura se decidirá cotejando la estructura DOCX y el HTML de cada módulo.
+- Respaldos exactos de index, M1, CSS, Auditoría, Tareas_activas y checkpoint guardados en `documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-IMG/` antes de la edición funcional.
+- Auditoría MAN-UX-INTRO-IMG-001 registrada en `Auditoría.md`.
+- Commit funcional `f0154bb2cd4a4cae7ff2438feacfb36ac84ceec3`: cuatro párrafos íntegros de introducción PDF p. 5 incorporados como sección visible en M1, antes del primer acordeón. Verificación estática: sección presente, texto inicial/final presente, orden correcto, 0 IDs duplicados.
+- **Pendiente:** recuperar jerarquía completa de presaberes M1; cotejar las 14 imágenes gráficas de Parte I con módulos 1–3 y confirmar qué recursos ya están publicados; completar la matriz para las siete partes DOCX y PDF; inspección de todas las 79 figuras; prueba real responsive/teclado y Code Review. Beta sigue reservada para cuando no queden tareas de implementación.
