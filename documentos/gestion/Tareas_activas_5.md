@@ -15,3 +15,9 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3 y 4. Se abre este archivo 
 - La revisión de atributos `alt` reconfirmó los casos ya registrados en MAN-UX-AUD-017; no duplicar hallazgos.
 - Continúa pendiente recuperar extracción verificable y aprobada de DOCX Partes II–VII.
 - Sin cambios funcionales durante auditoría.
+
+
+## MAN-UX-AUD-040 — normalización del glosario M1
+- Revisar acordeón 3 en `modulos/modulo1.html`: numeración omitida/repetida, formato ordinal y errata «aLTErnativo».
+- Corregir consecutividad y ortografía/terminología con cotejo a fuente legible; verificar referencias del glosario.
+- Estado: pendiente, auditoría estática confirmada. Sin modificación de contenido funcional.
