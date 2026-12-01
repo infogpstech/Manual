@@ -1057,3 +1057,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Comunicación:** pedir teléfono, informar anomalías y firma se encuentran concatenados en párrafo. Se necesita checklist y claridad sobre quién firma, qué se confirma y dónde se conserva el registro, sin ampliar requisitos no respaldados.
 - **Cierre de recepción:** autorización/inicio se expresa como conclusión pero no como registro inequívoco de autorización y traspaso a instalación. Revisar formulario y flujo de aceptación.
 - **Estado:** M3 no modificado. Alt-text pendiente de inspección visual real; pruebas y aprobación OEM siguen pendientes.
+
+
+### MAN-UX-AUD-014 — inventario estructural comparativo de M1–M10
+- Se recorrieron los diez HTML de módulos de la rama de trabajo y se extrajeron encabezados, cantidad de imágenes, imágenes sin atributo alt y cantidad de acordeones como revisión estática de estructura.
+- Resultados preliminares: M1 3 acordeones; M2 4; M3 1 y 2 imágenes sin alt; M4 4 y 5 imágenes sin alt; M5 4; M6 3 acordeones pero solo 2 encabezados; M7 5 y 1 imagen sin alt; M8 1 acordeón y 3 encabezados; M9 2 acordeones; M10 3 acordeones.
+- Los conteos son una señal de consistencia editorial, no una evaluación de contenido completa ni una prueba visual. M3/M4/M7 déficits de alt ya documentados. M6/M8/M9/M10 presentan una estructura escasa que exige contrastar cobertura y navegación. El extractor reportó para M1 una sola imagen en el conteo aunque el módulo contiene referencias visuales fuera del patrón simple; validar el conteo antes de conclusiones.
+- Revisión del índice: títulos largos o que absorben texto de sección, diferencias de granularidad y módulos de alcance desigual; no homogeneizar solo por conteo, sino por claridad, continuidad y estructura de aprendizaje.
+- Sin cambios a los módulos. Navegador, validación móvil real, lector de pantalla y verificación de enlaces/recursos pendientes.
