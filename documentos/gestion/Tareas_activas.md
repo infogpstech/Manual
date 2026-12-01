@@ -421,7 +421,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-SEM-082 — completar relación ARIA de acordeones
-- **Estado:** estructura adyacente 30/30 correcta; diez IDs pendientes.
+- **Estado:** estructura adyacente 30/30 correcta; nueve IDs pendientes.
 - Asignar IDs estables y únicos a los nueve paneles sin ID en M6/M7/M10; mantener la adyacencia botón/panel.
 - Validar que cada botón exponga `aria-controls` correcto y que `aria-expanded` cambie al abrir/cerrar.
 
@@ -528,7 +528,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Al resolver hash a un heading hijo, abrir el panel contenedor antes del desplazamiento.
 - Añadir estilos de sublista accesibles y legibles en móvil/escritorio.
 - Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
-- Pruebas: IDs únicos, 9 sublinks esperados, resolución de cada destino, sintaxis JS y CSS balanceado. Browser test real pendiente.
+- Pruebas: IDs únicos, 10 sublinks esperados, resolución de cada destino, sintaxis JS y CSS balanceado. Browser test real pendiente.
 
 ### MAN-UX-NAV-092 — resultado de implementación
 - Estado: implementación estática completada; navegador real pendiente.
@@ -538,3 +538,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Pruebas: IDs únicos, labels presentes, V8 syntax PASS y CSS braces PASS.
 - Se rectifica el conteo del checkpoint inicial: ocho h4, no siete.
 - Pendiente: verificar clicks, historial/hash, teclado, scroll y viewports en navegador autorizado.
+
+
+### MAN-UX-NAV-092 — Code Review
+- Estado: revisión de diff favorable tras corregir registros de conteo.
+- Se corrigió el dato no relacionado MAN-UX-SEM-082 para mantener nueve paneles sin ID pendientes.
+- Se corrigieron referencias a nueve sublinks/criterios de aceptación; el total correcto es diez.
+- No se requieren cambios adicionales de código. Browser test real sigue pendiente.

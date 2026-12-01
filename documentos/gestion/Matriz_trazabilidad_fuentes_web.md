@@ -1222,3 +1222,15 @@ Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 
 | Contenido visible | Sin cambios |
 
 El conteo inicial de CP098 se rectifica: eran ocho h4, no siete; el total implementado es diez subtemas.
+
+
+## MAN-CP-UX-AUD-100 — revisión del diff M3
+| Revisión | Resultado |
+|---|---|
+| Archivos funcionales | Solo modulo3.html, navigation.js y style.css |
+| IDs/data-toc-label | 10 presentes y únicos |
+| Sub-TOC | Solo M3 |
+| Hash a heading hijo | Panel ancestro abierto antes del scroll |
+| Cambio documental ajeno | Corregido: MAN-UX-SEM-082 conserva 9 paneles sin ID |
+| Criterio de aceptación del plan | Corregido a 10 subtemas |
+| Browser test | Pendiente |

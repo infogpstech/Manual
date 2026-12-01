@@ -1,14 +1,3 @@
-### MAN-CP-UX-AUD-070 — validación estática UX013-A/B
-- Fecha: 2026-12-01. Se ejecutaron comprobaciones estáticas sobre index.html, M1–M10, los tres scripts JS compartidos y style.css.
-- **HTML/semántica:** 89 imágenes en M1–M10; 8 informativas sin alt (M3:2, M4:5, M7:1). 30 botones accordion sin type explícito. No se detectaron IDs duplicados. Se confirmaron 16 hashes locales sin destino en M2/M3/M4/M5/M7/M8/M9.
-- **Encabezados:** saltos de nivel detectados en M2, M3, M4, M5, M7 y M8. No se modificó HTML.
-- **JavaScript:** los tres archivos compartidos compilaron sin error mediante comprobación sintáctica `new Function`; esto no ejecuta ni valida el comportamiento en navegador.
-- **CSS:** llaves balanceadas (balance 0, profundidad mínima 0); comprobación léxica simple, no validador CSS completo.
-- **Límites:** no hay validador HTML/CSS, suite ni navegador automatizado configurado en el repo. No se declara conformidad HTML5/WCAG ni prueba responsive, teclado, foco o consola real.
-- **Estado:** UX013-A parcialmente ejecutada; UX013-B sintaxis JS estática completada y CSS solo comprobación básica. Sin cambios funcionales.
-- **Siguiente:** revisar reglas responsive/overflow y recursos, localizar validador HTML/CSS disponible y continuar el cotejo visual de figuras; mantener los 16 hashes, alt y type como tareas atómicas pendientes.
-
-
 ### MAN-CP-UX-AUD-071 — responsive CSS y comportamiento de foco
 - Fecha: 2026-12-01. Revisión estática de `assets/css/style.css` y `assets/js/navigation.js`.
 - CSS incluye breakpoints a 700, 760, 850 y 851–1100 px; el layout cambia de dos columnas a una columna en <=850 px y el menú lateral pasa a panel fijo. Imágenes usan max-width 100%; tablas tienen width 100%, pero no se localizó regla explícita de overflow horizontal para tablas.
@@ -260,3 +249,13 @@
 - Pruebas: diez IDs/labels presentes, cero IDs duplicados, V8 syntax PASS, CSS braces PASS.
 - Browser test real, teclado, historial y viewports siguen pendientes de entorno autorizado.
 - Siguiente: Code Review del diff y continuar el backlog UX priorizado.
+
+
+### MAN-CP-UX-AUD-100 — Code Review de navegación M3
+- Fecha: 2026-12-01. Commit revisado: 10a53e9c67bb9a8fbe5f3379728942f12031d70b.
+- Se revisó el diff de M3, navigation.js y style.css; los cambios funcionales se mantienen dentro del alcance.
+- Confirmados diez IDs/data-toc-label únicos, sublista TOC solo para M3 y apertura del panel ancestro en hash interno.
+- Se corrigió un cambio documental accidental en MAN-UX-SEM-082: permanecen nueve paneles sin ID pendientes. Se corrigieron los criterios de aceptación del plan/tarea a diez subtemas.
+- **Resultado:** Code Review favorable tras correcciones documentales; sin cambios adicionales de código.
+- **Pendiente:** prueba real de clicks, hash, historial, teclado, foco, scroll y responsive en entorno autorizado.
+- **Siguiente:** continuar con el siguiente lote UX priorizado y mantener la prueba de navegador como pendiente explícita.

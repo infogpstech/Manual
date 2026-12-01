@@ -35,7 +35,7 @@ Añadir navegación directa desde el índice lateral a las subsecciones internas
 - Navegador real, teclado y viewports móvil/escritorio siguen pendientes de entorno autorizado.
 
 ## Aceptación
-Nueve subtemas visibles bajo el enlace del protocolo M3; destinos únicos; hash abre el panel antes del scroll; etiquetas breves; no hay cambios de contenido; pruebas estáticas pasan.
+Diez subtemas visibles bajo el enlace del protocolo M3; destinos únicos; hash abre el panel antes del scroll; etiquetas breves; no hay cambios de contenido; pruebas estáticas pasan.
 
 ## Resultado de implementación — 2026-12-01
 - Se asignaron IDs y etiquetas breves a diez headings (2 h3 y 8 h4).
@@ -45,3 +45,11 @@ Nueve subtemas visibles bajo el enlace del protocolo M3; destinos únicos; hash 
 - Pruebas: IDs únicos, etiquetas presentes, V8 syntax PASS, CSS braces PASS.
 - No se ejecutó navegador real; clicks, historial, teclado y responsive quedan pendientes.
 - Corrección del conteo inicial: M3 contiene ocho h4, no siete.
+
+
+## Code Review — 2026-12-01
+- Diff funcional revisado: M3, navigation.js y style.css únicamente.
+- Confirmados diez IDs/data-toc-label únicos y sub-TOC limitado a M3.
+- Corregido el criterio de aceptación a diez subtemas.
+- Sin cambios adicionales de código tras revisión.
+- Validación de navegador real pendiente.

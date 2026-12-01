@@ -1699,3 +1699,11 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - style.css incorpora sangría, borde guía y tamaño secundario para la sublista.
 - No se cambió el texto visible, la numeración, el orden de secciones, imágenes ni el acordeón principal.
 - Pruebas estáticas: diez IDs y etiquetas presentes; sin IDs duplicados; script JS compila en V8; llaves CSS balanceadas. No se ejecutó navegador real.
+
+
+### MAN-UX-NAV-100 — Code Review de subnavegación M3
+- Se revisó el diff del commit 10a53e9c67bb9a8fbe5f3379728942f12031d70b.
+- Los cambios funcionales se limitan a M3, navigation.js y style.css. Los diez IDs/data-toc-label están en los headings previstos; la lista secundaria se genera solo para M3; el hash a heading hijo abre el panel contenedor.
+- Se detectó y corrigió un cambio documental accidental en MAN-UX-SEM-082: el registro histórico conserva nueve paneles sin ID pendientes, no diez. También se corrigió el conteo de sublinks en tareas y el criterio de aceptación del plan a diez.
+- **Resultado:** Code Review favorable tras corrección documental; no se requieren cambios adicionales al código en esta pasada.
+- **Límite:** no se ejecutó navegador real. Los enlaces, click, historial, foco, teclado y responsive requieren entorno autorizado.
