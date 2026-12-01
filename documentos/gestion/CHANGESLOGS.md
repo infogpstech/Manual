@@ -161,3 +161,6 @@
 
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-006 | Registrada auditoría editorial/estructural de módulos 5 y 6: frase interrumpida por figura, jerarquía de subtítulos, bloques vacíos y cobertura breve del desmontaje. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-006 | Añadidas tareas de cotejo de fuente y mejora semántica para módulos 5 y 6; sin cambios en los HTML. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-007 | Registrada auditoría prioritaria del módulo 7: contradicción 85/86, variantes de relé, prueba de corte riesgosa, simulación de pestillo y advertencias sobre inmovilización. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-007 | Añadidas tareas de validación técnica por modelo y revisión de procedimientos de seguridad del módulo 7. |
