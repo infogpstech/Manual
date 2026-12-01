@@ -47,3 +47,12 @@ Artifact contiene los 84 PNG con manifiesto SHA-256; revisión visual clasifica 
 - Se detectó que el manifiesto del run 46725421732 tenía separadores escapados literalmente, aunque los 84 PNG y sus hashes se copiaron correctamente.
 - El workflow ahora genera tabuladores y saltos de línea reales con `chr(9)` y `chr(10)`.
 - Se repetirá extracción; aceptación exige 84 filas TSV parseables y 84/84 hashes válidos.
+
+
+## Resultado verificado — MAN-131
+- Run 46726135924 success; artifact ID 15528437913.
+- 84 PNG copiados; manifiesto TSV estándar con 84 filas y cuatro columnas.
+- Tamaños y SHA-256 verificados 84/84.
+- Hojas de contacto creadas para los 84 recursos; inspección ampliada de diagramas, formularios y etiquetas.
+- Se registran discrepancias técnicas y brechas de descripción en Auditoría.md; no se modifican originales ni procedimientos eléctricos.
+- Pages build/deploy run 46726134231: success.

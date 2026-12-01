@@ -2110,3 +2110,25 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Harness determinista de flujo (lógica de apertura/cierre y propagación replicada): PASS para click en botón, click en descendiente SVG, cierre por segundo click, click exterior, sincronización ARIA y restauración de foco.
 - No se detectó una causa estática que explique la incidencia; no se atribuye el fallo a propagación ni a z-index sin reproducción real.
 - No se modificó código. Sigue pendiente probar el DOM/CSS renderizado en navegador autorizado, incluyendo consola y errores de carga del script.
+
+
+### MAN-UX-A11Y-133 — inspección visual de texto incrustado y mejora de alt
+**Extracción verificada:**
+- Run 46726135924, conclusión success; artifact ID 15528437913.
+- 84 PNG presentes en `web_assets/`; manifiesto TSV parseado con 84 filas y cuatro columnas; todos los estados COPIADA.
+- Verificación independiente de tamaño y SHA-256: 84/84 correctos.
+- El run anterior 46725421732 contenía escapes literales; el workflow fue corregido en MAN-130 y el artifact posterior sí es TSV válido.
+- GitHub Pages run 46726134231: build/deploy success.
+**Inspección visual:**
+- Se generaron hojas de contacto para los 84 PNG y se ampliaron imágenes con tablas de pines, mapas de cableado, relés, posiciones de llave, testigos, diagramas de habitáculo, formularios y secuencias de empalme.
+- `m1_inspeccion_de_vehiculo_12.png`: el alt anterior omitía rejilla de ventilación, control de parabrisas, guantera, alfombra, freno de mano, palanca de cambios y encendedor. MAN-133 amplía el alt con los rótulos visibles; no cambia la imagen ni contenido técnico.
+- `m1_modelos_de_gps_y_sus_funciones_8.png`: discrepancia GV58LAU entre tabla incrustada (naranja IN1/OUT3, amarillo OUT2, verde OUT1, blanco IGN, negro GND, rojo VIN) y lista HTML contigua (naranja Pánico, amarillo Apertura, verde Bloqueo, blanco Ignición, rojo Positivo, negro Negativo). Requiere validación técnica/OEM por variante; no se modifica.
+- `m1_modelos_de_gps_y_sus_funciones_11.png`: el gráfico GV75W incluye señales VIN, GND, IN1, IGN, OUT, LATCH_OUT, TXD, RXD, USB_VBUS, USB_DM y USB_DP; la lista HTML cercana refleja solo parte. Cotejo pendiente.
+- `m1_modelos_de_gps_y_sus_funciones_6.png`: tabla de pines GV310LAU; listado textual posterior debe cotejarse para confirmar cobertura de todas las señales.
+- `m1_inspeccion_de_vehiculo_7.png`: posiciones Lock, Accesorios, Ignición y Start; alt y procedimiento cercano cubren los estados.
+- `m1_inspeccion_de_vehiculo_11.png`: testigos y aviso de registrar testigos activos; alt enumera testigos y el texto HTML cercano cubre la acción.
+- `m1_inspeccion_de_vehiculo_14.png`: alt recoge las seis funciones rotuladas.
+- `m1_inspeccion_de_vehiculo_4.png`, `_5.png`, `_21.png`, `_22.png`: formularios/etiquetas exteriores; verificar equivalencia textual completa antes de considerar accesible el contenido.
+- `m2_empalmes_3.png`: secuencia visual con pasos y rótulos; alt resume, no sustituye instrucciones. Requiere cotejo con fuente antes de descripción larga.
+- `m2_configuracion_del_relee_3.png`, `_4.png`, `_5.png` y `m2_empalmes_1.png`: diagramas de relé/polaridad y nota manuscrita L200; bloqueo técnico MAN-SRC-007. No transcribir ni alterar.
+**Límite:** la inspección de archivo no confirma legibilidad a 320/375 px ni conformidad WCAG de texto rasterizado. Requiere navegador autorizado y medición por región.

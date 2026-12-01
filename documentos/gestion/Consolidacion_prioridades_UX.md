@@ -118,3 +118,10 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-132 — botón Contenido de portada
 - Auditoría estática y harness determinista PASS; no se reproduce causa de cierre inmediato ni conflicto CSS.
 - Sin cambios de código; navegador autorizado sigue siendo dependencia para reproducir el reporte.
+
+
+### MAN-CP-UX-AUD-133 — inspección de PNG y descripción alternativa
+- Extracción de 84 PNG y manifiesto TSV verificados; SHA-256 84/84.
+- MAN-133 completa el alt del diagrama de habitáculo M3 sin cambiar imagen ni contenido técnico.
+- Discrepancia GV58LAU derivada a validación técnica P0; señales GV75W, pinout GV310LAU, relés y formularios siguen pendientes de cotejo.
+- La legibilidad rasterizada a escala móvil requiere navegador autorizado.

@@ -265,6 +265,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Hallazgos:** paso de aseguramiento del área no localizado; numeración 4→6; campo «Información del dispositivo GPS» aislado; estructura HTML inválida en flujo inicial; imágenes 21/22 sin alt; métodos de estimación de voltaje poco fiables; falta diferenciación de vehículos con freno electrónico, híbridos/EV.
 
 - **MAN-SRC-002 / módulo 3:** corregida estructura HTML inválida del bloque introductorio (h3 y div dentro de p); respaldo creado. Continúa pendiente el cotejo de formularios, imágenes, numeración y contenido técnico.
+- **Hallazgo MAN-131:** gráfico GV58LAU en M2 muestra naranja IN1/OUT3, amarillo OUT2 y verde OUT1; la lista HTML contigua asigna Pánico/Apertura/Bloqueo. No corregir sin validación OEM por modelo y arnés.
 
 ### MAN-SRC-004 — módulo 5: corrección editorial acotada
 - **Estado:** corrección ortográfica/gramatical aplicada; revisión de estructura y cotejo fuente pendientes.
@@ -288,7 +289,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Revisar y suspender como instrucción general la prueba de corte de un cable sospechoso y la simulación de cierre con destornillador en pestillo.
 - Reformular la afirmación sobre «corte de motor de arranque más seguro en carretera» para evitar cualquier interpretación de apagado durante la marcha.
 - Validar medición de positivo/ACC/IGN/START, exclusiones SRS/CAN/LIN y recomendaciones para sistemas Push Start por fabricante/modelo.
-- Añadir alt a `m2_configuracion_del_relee_4.png` solo después de inspeccionar la imagen.
+- Imagen `m2_configuracion_del_relee_4.png` inspeccionada: contiene nota manuscrita sobre conexiones L200; no transcribirla ni ampliar alt técnico sin cotejo autorizado.
 - Confirmar numeración 11/16/7.1–7.3 con el índice y fuente maestra.
 
 
@@ -379,7 +380,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-076 — contraste y accesibilidad visual
-- **Estado:** estados muestreados cumplen contraste calculado AA/3:1 y Code Review favorable (MAN-126/MAN-127); texto incrustado en imágenes: workflow MAN-129 exporta los 84 PNG para inspección; validación browser/lector pendiente.
+- **Estado:** estados muestreados cumplen contraste calculado AA/3:1 y Code Review favorable (MAN-126/MAN-127); texto incrustado: extracción MAN-129/130 validada (84 PNG y SHA-256 84/84); inspección visual MAN-131 detecta discrepancia GV58LAU, brechas de equivalencia textual y alt incompleto; MAN-133 amplía alt del diagrama de habitáculo. Browser/lector pendiente.
 - Completar contraste de estados hover, focus, active, disabled, avisos y componentes secundarios; revisar gráficos/texto incrustado en imágenes.
 - Validar en navegador y lector de pantalla tras resolver encabezados, alt, ARIA, foco y movimiento reducido.
 
@@ -708,3 +709,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Pruebas exigidas:** harness determinista del evento click y estados, node --check, comparación contra respaldo; navegador real responsive cuando exista entorno autorizado.
 - **Resultado MAN-132:** IDs/selectores coinciden; CSS de visibilidad y z-index no muestra conflicto; click en botón/descendiente no debe cerrar inmediatamente; harness PASS.
 - **Pendiente:** reproducir en navegador autorizado, inspeccionar visibilidad computada, consola y carga de script. No modificar código sin reproducir causa.
+
+
+
+### MAN-UX-A11Y-133 — completar alt del diagrama de habitáculo
+- **Estado:** implementación estática realizada; Code Review pendiente.
+- Se amplía el alt de `m1_inspeccion_de_vehiculo_12.png` para incluir los rótulos visibles omitidos.
+- No se modifica imagen, contenido técnico, src ni estructura.
+- Plan: `documentos/gestion/Plan_implementacion_UX028.md`.
