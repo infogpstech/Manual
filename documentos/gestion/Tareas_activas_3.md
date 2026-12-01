@@ -76,3 +76,7 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 
 ### MAN-UX-AUD-015 — navegación de retorno
 - Corregir en fase de código los enlaces `#intro_manual_borrador_i` por destino comprobado, realizar test de navegación por página, hash, TOC y móvil; sin asumir que el test está aprobado antes de ejecutarlo.
+
+
+### MAN-UX-AUD-016 — responsive
+- Inspeccionar tablas y títulos largos, layout de figuras y panel en navegador real, revisar reduced motion en JavaScript y efectuar contraste/accessibility test. No dar aceptación por inspección CSS solamente.
