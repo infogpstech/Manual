@@ -173,3 +173,7 @@
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-009 | Registrada brecha del módulo 8 frente al material ampliado de descarga de batería; se documentaron discrepancias de medición y validaciones pendientes. |
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-009 | Añadido cotejo de fuente primaria, mediciones, comportamiento de batería interna y diagnóstico externo. |
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-009 | Añadidas filas para consumo GPS, batería interna, consumo parasitario, prueba temporal y alternador. |
+
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-010 | Registrada la confirmación de existencia de PDF y DOCX I–VII en GitHub y la limitación de lectura binaria; se mantiene bloqueado el cotejo de Parte VII. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-010 | Documentada la verificación de blobs fuente y la imposibilidad de validar el contenido interno/procedencia de Texto pegado.txt desde la lectura disponible. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC10-001 | Guardado el estado exacto de acceso a fuentes primarias y el siguiente paso de cotejo sin referencias inventadas. |
