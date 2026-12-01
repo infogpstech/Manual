@@ -232,3 +232,12 @@
 - **Bloqueo:** no editar ni publicar procedimientos de corte/inmovilización hasta validación OEM, política de operación segura y aprobación técnica.
 - **Sin cambios:** no se modificó M4, M7, M9, M10 ni fuentes.
 - **Siguiente:** inspección visual de diagramas de Partes IV–VI y continuar cotejo de recursos gráficos de Partes II–III.
+
+
+### MAN-CP-SRC11-011 — Parte III, recepción y preinstalación
+- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
+- **Fuente:** PDF recortado de 17 páginas, numeración impresa 21–37; M3 blob 697f3098379e6728f5a164221a7ae829cb035a29.
+- **Avance:** cotejadas las 17 páginas, texto, imágenes fuente y 22 etiquetas IMG de M3.
+- **Hallazgos:** VIN no localizado; omisión de advertencia de batería y topología serie/paralelo; limpieza p.37 ausente; conflicto Smart Key una/dos pulsaciones en fuente; flujo M3 mezcla recepción con instalación; dos imágenes exteriores sin alt; brillo de probador no es medición cuantitativa.
+- **Sin cambios:** M3 intacto.
+- **Siguiente:** inspección visual de imágenes/formulario y cotejo uno por uno de las funciones p.29; continuar auditoría Parte II sin omitir figuras.
