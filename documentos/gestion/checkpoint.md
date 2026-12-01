@@ -1,16 +1,3 @@
-### MAN-CP-UX-AUD-015 — revisión estática de enlaces
-- **Fecha:** 2026-11-30. Se contrastaron rutas href/src y anchors en los diez módulos contra árbol de rama y `index.html`.
-- **Hallazgo:** 16 enlaces `#intro_manual_borrador_i` sin destino en M2–M9 (M2:3, M3:1, M4:4, M5:4, M7:1, M8:1, M9:2). `navigation.js` no intercepta estos enlaces de retorno de contenido, solo links del TOC.
-- **Resultado:** no se detectaron recursos relativos de archivo inexistentes en el tree. No equivale a verificación de navegador/network.
-- **Sin cambios a HTML.** Siguiente: revisar destinos de retorno, links, hash y navegación dinámica en entorno de prueba, además de cobertura de contenido.
-
-
-
-
-
-
-
-
 ### MAN-CP-UX-AUD-016 — auditoría CSS estática
 - **Fecha:** 2026-11-30. Revisión de reglas CSS responsive, figuras, tablas, panel y preferencias de movimiento.
 - **Hallazgos:** tablas sin overflow wrapper explícito; accordion sin regla específica de wrap para textos extensos; figuras flotantes/secuencias requieren comprobación visual; `prefers-reduced-motion` en CSS no asegura que `scrollIntoView({behavior:'smooth'})` del JS respete la preferencia; contraste no probado.
@@ -276,3 +263,11 @@
 - Nuevo hallazgo MAN-UX-AUD-040: glosario de M1 presenta numeración discontinua/repetida y errata editorial («aLTErnativo»); registrado en Auditoría, Matriz y Tareas_activas_5.
 - No se recuperó cotejo integral legible del DOCX de Partes II–VII. No se modificó HTML/CSS/JS ni se realizaron pruebas en navegador.
 - Próximo: auditoría de consistencia terminológica y referencias cruzadas entre módulos; cotejo fuente condicionado a recuperación de documentos legibles.
+
+### MAN-CP-UX-AUD-045 — revisión de terminología y referencias cruzadas
+- **Fecha:** 2026-12-01. Inspección estática de M1–M10 y consulta de `documentos/gestion/NORMAS_DESARROLLO.md` (solo lectura; norma intacta).
+- Se revisaron coincidencias de terminología de redes/señales, relé/relay, GNSS/GPS, IGN/ACC/START, voltajes, títulos y numeración de secciones entre módulos.
+- Los elementos inconsistentes detectados/reconfirmados (numeración global fragmentada, variaciones de grafía relé/relay, referencias hash a introducción y casos de nomenclatura) se relacionan con hallazgos previos o requieren cotejo fuente; no se abre un hallazgo duplicado en esta etapa.
+- La nomenclatura de modelos, pines y procedimiento no se valida como técnicamente correcta solo por consistencia interna; sigue pendiente revisión OEM/fuente documental.
+- No se pudo cotejar integralmente Partes II–VII por falta de extracción legible del DOCX. Inspección estática; no pruebas de navegador. Sin cambios HTML/CSS/JS.
+- **Resultado:** etapa de revisión terminológica y referencias cruzadas completada con hallazgos previos reconfirmados; siguiente etapa: auditoría de cobertura pedagógica, límites y secuencia de contenidos, revisando lagunas/duplicaciones entre módulos y fuentes legibles.
