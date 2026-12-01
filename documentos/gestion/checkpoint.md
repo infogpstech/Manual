@@ -418,3 +418,14 @@
 - **Higiene:** M5 sí describe organización y almacenamiento de piezas durante desmontaje, pero no cubre la lista completa de higiene ni la limpieza final de la fuente. La instrucción de colocar piezas retiradas en asiento trasero debe distinguirse de la prohibición de dejar tornillos/clips/conectores sueltos sobre asientos/tablero. El procedimiento completo de limpieza y entrega sigue sin localizarse.
 - **Estado:** auditoría de contenido; sin cambios HTML ni técnicos. Fuentes PPTX consultadas mediante extractos indexados, no inspección visual integral. Validación experta/OEM pendiente para instrucciones eléctricas.
 - **Siguiente:** completar el cotejo visual de figuras y secuencias de diapositivas 4–12, revisar duplicaciones M5/M7 y preparar tareas editoriales separadas de los puntos bloqueados por seguridad. Continuar UX013 con validadores estáticos reproducibles sin declarar pruebas de navegador no ejecutadas.
+
+
+### MAN-CP-UX-AUD-070 — validación estática UX013-A/B
+- Fecha: 2026-12-01. Se ejecutaron comprobaciones estáticas sobre index.html, M1–M10, los tres scripts JS compartidos y style.css.
+- **HTML/semántica:** 89 imágenes en M1–M10; 8 informativas sin alt (M3:2, M4:5, M7:1). 30 botones accordion sin type explícito. No se detectaron IDs duplicados. Se confirmaron 16 hashes locales sin destino en M2/M3/M4/M5/M7/M8/M9.
+- **Encabezados:** saltos de nivel detectados en M2, M3, M4, M5, M7 y M8. No se modificó HTML.
+- **JavaScript:** los tres archivos compartidos compilaron sin error mediante comprobación sintáctica `new Function`; esto no ejecuta ni valida el comportamiento en navegador.
+- **CSS:** llaves balanceadas (balance 0, profundidad mínima 0); comprobación léxica simple, no validador CSS completo.
+- **Límites:** no hay validador HTML/CSS, suite ni navegador automatizado configurado en el repo. No se declara conformidad HTML5/WCAG ni prueba responsive, teclado, foco o consola real.
+- **Estado:** UX013-A parcialmente ejecutada; UX013-B sintaxis JS estática completada y CSS solo comprobación básica. Sin cambios funcionales.
+- **Siguiente:** revisar reglas responsive/overflow y recursos, localizar validador HTML/CSS disponible y continuar el cotejo visual de figuras; mantener los 16 hashes, alt y type como tareas atómicas pendientes.

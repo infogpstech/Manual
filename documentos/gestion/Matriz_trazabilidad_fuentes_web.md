@@ -898,3 +898,14 @@ Estado: posible omisión global, requiere validación editorial y búsqueda comp
 | Limpieza final y entrega sin residuos | PPTX diap. 12; no se localizó bloque completo M1–M10 | Posible omisión | Confirmar ubicación y completar checklist de entrega |
 
 La presentación se consultó mediante extractos de texto indexados. No se declara inspección visual integral ni validación técnica OEM.
+
+
+## MAN-CP-UX-AUD-070 — validación estática UX013-A/B
+| Recurso/criterio | Resultado | Acción |
+|---|---|---|
+| HTML M1–M10 | 89 imágenes; 8 sin alt informativo; 30 botones sin type; 16 hashes locales sin destino; 0 IDs duplicados | Corregir por tareas atómicas y validar con parser HTML5 |
+| Encabezados | Saltos de nivel en M2/M3/M4/M5/M7/M8 | Normalizar sin alterar jerarquía conceptual |
+| JavaScript compartido | main.js, navigation.js e image-layout.js pasan compilación sintáctica | Ejecutar pruebas de runtime/navegador cuando haya entorno |
+| CSS compartido | Llaves balanceadas | Ejecutar validador CSS y pruebas responsive |
+
+La comprobación de JS usa compilación sintáctica, no ejecución. La comprobación CSS solo cuenta llaves. No se declara validación HTML5, WCAG ni prueba de navegador.

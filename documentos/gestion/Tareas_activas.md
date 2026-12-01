@@ -328,3 +328,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Completar el procedimiento de higiene y limpieza final con base en las diapositivas 11–12, una vez confirmada su ubicación editorial. Diferenciar almacenamiento temporal de piezas de la prohibición de dejar tornillos/clips/conectores sueltos sobre superficies.
 - Auditar visualmente figuras de diapositivas 4–12 y su correspondencia con imágenes web antes de cambiar recursos.
 - **Aceptación:** fuente y ubicación precisas, revisión técnica documentada, respaldo exacto, cambio atómico, comparación post-cambio y Code Review favorable.
+
+
+### MAN-UX-TEST-070 — ejecución estática UX013-A/B
+- **Estado:** parcialmente ejecutada; sin cambios de interfaz.
+- Corregir mediante tareas separadas los 16 hashes locales sin destino, los ocho alt informativos faltantes y los 30 botones accordion sin type explícito, previa revisión de destinos y descripción visual.
+- Normalizar jerarquía de encabezados en M2/M3/M4/M5/M7/M8 sin alterar textos técnicos ni navegación.
+- Obtener/ejecutar un validador HTML5 y CSS autorizado; la revisión regex/llaves actual no sustituye esos validadores.
+- Mantener pruebas de navegador para navegación, responsive, foco, teclado, Escape, click exterior, reduced-motion y consola como pendientes; no declarar UX013 completada.

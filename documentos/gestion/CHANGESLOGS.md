@@ -394,3 +394,6 @@
 
 
 | 2026-12-01 | `modulos/modulo3.html`, `modulos/modulo5.html`, `modulos/modulo7.html`; PPTX Módulo 1 diapositivas 4–12; matriz | MAN-CP-UX-AUD-069 / MAN-SRC-069 | Cotejo ampliado: se confirma cobertura 12/24 V y relé en M3; se registra diferencia editorial sobre batería, interpretación del probador de línea, solapamiento de cables M5/M7, prueba de corte riesgosa en M7 y cobertura parcial de higiene/limpieza. Sin cambios HTML; revisión técnica/OEM pendiente. |
+
+
+| 2026-12-01 | `index.html`, M1–M10, `assets/js/*.js`, `assets/css/style.css`; matriz | MAN-CP-UX-AUD-070 / MAN-UX-TEST-070 | UX013 estática: 0 IDs duplicados; 89 imágenes y 8 alt informativos ausentes; 30 botones sin type; 16 hashes sin destino; saltos de headings en seis módulos; tres JS compilan sintácticamente y CSS tiene llaves balanceadas. Sin cambios de código; navegador y validadores completos pendientes. |

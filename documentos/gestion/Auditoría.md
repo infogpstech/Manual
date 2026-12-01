@@ -1492,3 +1492,19 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Higiene:** M5 contempla organización y almacenamiento de piezas, pero no reproduce la higiene completa y la limpieza final de la fuente. Revisar la frase de colocar piezas en el asiento trasero para distinguir piezas grandes/ensamblajes de tornillos, clips y conectores sueltos, que no deben dejarse sobre superficies del vehículo.
 
 **Impacto:** riesgo de instrucción eléctrica ambigua, duplicación de contenido y ausencia de criterios de entrega limpia. **Estado:** auditoría; no se modificó HTML. PPTX consultado por texto indexado, no por inspección visual completa.
+
+
+### MAN-UX-TEST-070 — resultados estáticos UX013-A/B
+**Alcance:** `index.html`, `modulos/modulo1.html`–`modulo10.html`, `assets/js/main.js`, `assets/js/navigation.js`, `assets/js/image-layout.js`, `assets/css/style.css`.
+
+| Comprobación | Resultado | Límite |
+|---|---|---|
+| IDs duplicados | 0 detectados en los once HTML | Búsqueda estática de atributos id |
+| Imágenes M1–M10 | 89 referencias; 8 sin alt informativo (M3:2, M4:5, M7:1) | No confirma carga ni adecuación visual |
+| Botones sin type | 30 acordeones | Revisión estática; no hay form contenedor localizado previamente |
+| Hash local | 16 referencias sin destino local | No prueba rutas globales ni navegación en navegador |
+| Jerarquía de headings | Saltos en M2, M3, M4, M5, M7 y M8 | Revisión de etiquetas h1–h6; no evaluación de lector de pantalla |
+| Sintaxis JS | 3 scripts compilan sin error mediante `new Function` | No ejecuta scripts ni detecta fallos de runtime |
+| CSS | Llaves balanceadas | No equivale a parseo/validación CSS |
+
+**Conclusión:** no se encontraron IDs duplicados ni errores sintácticos en los tres scripts. Persisten hallazgos semánticos y de navegación. La fase no se considera validación HTML5 ni aceptación UX; no se ejecutaron navegador, pruebas táctiles, responsive, lector de pantalla ni validación de consola. Sin cambios en código.
