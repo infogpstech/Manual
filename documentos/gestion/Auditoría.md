@@ -2321,3 +2321,9 @@ Se añaden en M4 dos subsecciones basadas en Parte VII §7.6–7.7: distribució
 **Respaldo y comparación:** M3 original blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 original blob d4e5876d1f2097e914269c9d26768298b7fd3f36. Al retirar únicamente los bloques añadidos, ambos documentos coinciden exactamente con sus respaldos. Se verificaron 0 IDs duplicados; M3 conserva 15 IDs y M4 8; comprobación de etiquetas HTML sin desbalances ni elementos abiertos. Sin cambios CSS/JS/medios/navegación.
 
 **Estado:** revisión estática favorable; build Pages y prueba real de navegador responsive/teclado pendientes.
+
+
+### MAN-CP-UX-AUD-149 — inicio del checklist único 8.8
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** c27be2dcf99386a7b709f9122b955d5e83c129ed.
+
+Se audita M4 sección 20 «Estándares de Calidad y Protocolo de Entrega»: actualmente contiene únicamente el bloque «Fotos de Certificación» con tres elementos (toma de energía, corte de motor y tierra chasis). La Parte VII §8.8 define un checklist de cinco bloques y no se encontró una copia completa en M1–M10. Se decide documentar la propuesta de incorporarlo una sola vez en M4 sección 20, manteniendo las explicaciones temáticas en sus módulos y evitando duplicar el checklist. Respaldo M4: blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01. Sin cambios HTML en este checkpoint.
