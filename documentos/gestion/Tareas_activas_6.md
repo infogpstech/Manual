@@ -39,3 +39,14 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 ## Verificación GitHub Pages — MAN-UX-EDT-146
 - Build/deploy SUCCESS, run 46744136947, commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518 (incluye el código M6 del commit 61588526cfedc667cd3fcfbe404b8b47a175eb61).
 - Prueba real responsive/teclado en navegador pendiente.
+
+
+## MAN-UX-EDT-147 — corregir la secuencia de secciones de recepción e inspección en M3
+- **Fase:** UX042 — consistencia editorial y navegación semántica de M3.
+- **Estado:** auditada; respaldo exacto creado; implementación pendiente.
+- **Alcance:** normalizar únicamente los ordinales de los encabezados principales: «6. Procedimiento estándar de Inspección» a «5»; «7. Inspección Física del Interior» a «6»; «8. Inspección Física del Exterior» a «7»; «9. Comunicación de Resultados» a «8».
+- **Restricciones:** no reordenar bloques ni modificar contenido, IDs, atributos data-toc-label, imágenes, CSS, JS o navegación.
+- **Criterios de aceptación:** secuencia principal 1–8 sin saltos; texto de encabezados, IDs y etiquetas de navegación conservados salvo el ordinal visible; 0 IDs duplicados; HTML balanceado; comparación inversa limitada a cuatro ordinales; Code Review sin blocking issues.
+- **Respaldo:** documentos/gestion/respaldo/2026-12-01_MAN-UX-EDT-147/modulos__modulo3.html, blob original b8fbcc451c257f4f72717790eb32787bea5bc7bd.
+- **Plan:** documentos/gestion/Plan_implementacion_UX042.md.
+- **Dependencia:** MAN-UX-RECEPTION-IMG-009 sigue abierta por derechos de uso y carga binaria; no bloquea esta corrección editorial independiente.

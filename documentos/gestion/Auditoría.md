@@ -2644,3 +2644,24 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - hdphoto2.wdp: triángulo de advertencia; coincide visualmente con warning_icon.png y es redundante como asset separado.
 - hdphoto3.wdp: copia de la hoja de recepción anotada; coincide con image12/image13 y m1_inspeccion_de_vehiculo_5.png.
 **Decisión:** no añadir assets duplicados. image18.wmf, image21.emf y hdphoto1.wdp quedan como figuras fuente no representadas de forma exacta; su incorporación dependerá de pertinencia, permisos y capacidad de carga binaria. hdphoto2/3 quedan cubiertos por recursos existentes.
+
+
+## MAN-UX-RECEPTION-IMG-009C — cotejo visual de figuras restantes de Parte II — 2026-12-01
+| Medio fuente | Contenido visual verificado | Cobertura M3 | Decisión |
+|---|---|---|---|
+| image14.png | Infografía de procedimiento de recepción del vehículo, en cinco pasos. | M3 tiene flujo de trabajo y protocolo en texto, sin infografía equivalente confirmada. | Figura pertinente; integración condicionada a derechos y transferencia binaria. |
+| image15.png | Lista visual de identidad del vehículo: marca, modelo, color, año, placa/VIN y datos de servicio. | M3 contiene confirmación de identidad en texto; no se confirma figura equivalente. | Figura pertinente junto a confirmación de identidad; integración condicionada a derechos. |
+| image16.png | Criterios visuales de inspección del vehículo: estacionamiento, apertura de puertas, seguridad personal, actividad y encendido. | M3 contiene parte de esos criterios y fotografías independientes; no se confirma equivalencia completa. | Cobertura parcial; comparar elementos individualmente antes de sustituir o añadir. |
+| image17.png | Infografía de inspección visual interior obligatoria con puntos de revisión y fotografías. | M3 incluye texto, mapa del habitáculo y fotografías; la cobertura visual no se confirma completa. | Pertinente para inspección interior; requiere matriz de elementos y derechos. |
+| image19.png | Entrega/uso de llave o control del vehículo. | M3 solicita llaves/control en texto. | Apoyo visual opcional, no bloqueante. |
+| image20.jpeg | Accionamiento del pedal de freno. | M3 describe Smart Key y pedal en texto. | Apoyo visual opcional para el procedimiento de encendido. |
+| image22.jpeg | Selector de cambios. | M3 contiene verificaciones de transmisión y posición neutral. | Apoyo visual opcional; no reemplaza advertencias de seguridad. |
+| image24.jpeg | Botón de encendido Smart Key. | M3 distingue llave mecánica y Smart Key en texto. | Apoyo visual opcional y directamente contextual. |
+| image18.wmf | Llave mecánica y tablero de instrumentos. | M3 ya contiene un diagrama de posiciones de encendido. | No integrar por ahora; evitar redundancia. |
+| image21.emf | Selector de cambios. | El mapa del habitáculo y el texto ya ubican el selector. | No integrar por ahora. |
+| hdphoto1.wdp | Fotografía de un relé distinto del relé Bosch publicado en M7. | La recepción M3 no es el destino editorial adecuado; M7 ya contiene una imagen de relé. | No duplicar en M3; evaluar en la tarea visual de Parte V/M7. |
+| hdphoto2.wdp / hdphoto3.wdp | Icono de advertencia y formulario de recepción duplicados. | Cubiertos por warning_icon.png y m1_inspeccion_de_vehiculo_5.png. | No crear duplicados. |
+
+**Resultado:** se inspeccionó el artefacto fuentes-extraidas (artifact 15526130421), incluyendo los 28 medios raster previsualizables de Parte II y las copias convertidas ya documentadas de WMF/EMF/WDP. Las figuras image14, image15 e image17 aportan ayudas visuales diferenciadas; image16 tiene cobertura parcial; image19, image20, image22 e image24 son apoyos contextuales opcionales. No se encontró información de licencia/autoría que permita confirmar derechos de redistribución. El artefacto permite recuperar los bytes, pero la ruta de escritura GitHub disponible en esta sesión no ofrece una transferencia binaria práctica para estos PNG/formatos originales de gran tamaño. No se modifican ni se publican imágenes sin resolver esos dos puntos.
+
+**Estado:** MAN-UX-RECEPTION-IMG-009 permanece abierta. Próximo: continuar con tareas editoriales y estructurales no bloqueadas; reanudar la integración visual cuando se confirme autorización y exista un flujo de carga binaria verificable.

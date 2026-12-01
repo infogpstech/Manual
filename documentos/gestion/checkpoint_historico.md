@@ -1680,3 +1680,148 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Plan: Plan_implementacion_UX018.md.
 - Estado: checkpoint de inicio; sin cambios JS.
 - Siguiente: implementar el foco tras cierre del sidebar y verificar rutas de hash, recarga, historial y error de fetch mediante pruebas estáticas/simuladas.
+
+
+## Archivo de checkpoints anteriores (traslado por límite de 30 registros)
+
+### MAN-CP-UX-AUD-138 — Code Review del glosario M1
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit revisado: a5acbcee9ae8ae72e9e6c89b6910c71c4e681da3.
+- Code Review favorable: cero blocking issues, cero non-blocking de código y cero nitpicks.
+- Dos ordinales corregidos y una errata; secuencia 1–18 validada.
+- Comparación inversa coincide con respaldo; definiciones, estructura, IDs, hrefs y src preservados.
+- GitHub Pages run 46729186813: build/deploy success.
+- MAN-UX-EDT-137 completada en código y revisión.
+- Pendiente editorial: cotejar los términos añadidos y diferencias frente a PDF Parte I p. 8; no alterar definiciones sin fuente/validación.
+- Siguiente: continuar con el siguiente hallazgo editorial P2 que pueda verificarse con fuente disponible, manteniendo los bloqueos OEM y browser explícitos.
+
+
+### MAN-CP-UX-AUD-138 — Code Review del glosario M1
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit revisado: a5acbcee9ae8ae72e9e6c89b6910c71c4e681da3.
+- Code Review favorable: cero blocking issues, cero non-blocking de código y cero nitpicks.
+- Dos ordinales corregidos y una errata; secuencia 1–18 validada.
+- Comparación inversa coincide con respaldo; definiciones, estructura, IDs, hrefs y src preservados.
+- GitHub Pages run 46729186813: build/deploy success.
+- MAN-UX-EDT-137 completada en código y revisión.
+- Pendiente editorial: cotejar los términos añadidos y diferencias frente a PDF Parte I p. 8; no alterar definiciones sin fuente/validación.
+- Siguiente: continuar con el siguiente hallazgo editorial P2 que pueda verificarse con fuente disponible, manteniendo los bloqueos OEM y browser explícitos.
+
+
+### MAN-CP-UX-AUD-138 — Code Review del glosario M1
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit revisado: a5acbcee9ae8ae72e9e6c89b6910c71c4e681da3.
+- Code Review favorable: cero blocking issues, cero non-blocking de código y cero nitpicks.
+- Dos ordinales corregidos y una errata; secuencia 1–18 validada.
+- Comparación inversa coincide con respaldo; definiciones, estructura, IDs, hrefs y src preservados.
+- GitHub Pages run 46729186813: build/deploy success.
+- MAN-UX-EDT-137 completada en código y revisión.
+- Pendiente editorial: cotejar los términos añadidos y diferencias frente a PDF Parte I p. 8; no alterar definiciones sin fuente/validación.
+- Siguiente: continuar con la revisión de figuras faltantes de preinstalación y limpieza final, manteniendo los bloqueos técnicos P0 explícitos.
+
+
+### MAN-CP-UX-AUD-139 — continuación de figuras de preinstalación y limpieza
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 0b17e79e2d56c6cf183e6fc9a9ff36f6dd4ae4ce.
+- Siguiente actividad retomada según MAN-CP-UX-AUD-138: MAN-UX-IMG-072.
+- Inventario actual confirma 84 PNG; M3 imagen 8 (baterías) y 10 (relé) mantienen correspondencia temática. M3 métodos de voltaje sin figura específica confirmada; M5 coaxial/fibra sin equivalente exacto identificado; higiene/limpieza final sigue sin bloque/figuras localizados.
+- Recursos sin referencia HTML previamente detectados: intro_manual_borrador_i_1.png y tracklink_logo.png. No se asignan ni eliminan sin inspección visual.
+- PDF presentaciones/Modulo 1.pdf está versionado; PPTX de preinstalación citado en auditoría histórica no aparece en el árbol actual. El conector no permite inspeccionar blobs binarios en esta sesión.
+- No se modificaron HTML, CSS, JS ni imágenes. Tarea permanece abierta; no se inventó correspondencia visual ni contenido técnico.
+- Plan UX031 creado. Siguiente: recuperar PDF/PPTX/PNG en formato visual verificable, completar matriz fuente→figura→destino y solo entonces decidir edición editorial.
+
+
+### MAN-CP-UX-AUD-140 — inicio de higiene y limpieza final
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 50bcd427a984104a9e084e67e7110ad7d92ea73b.
+- Tarea: MAN-UX-EDT-140; fase UX032. Se audita M6 y se coteja el apartado 4.4 del DOCX Parte III con PDF p.37 y la referencia de Parte VII.
+- Hallazgo: M6 contiene 6.1–6.3 y no incluye higiene/limpieza final. Se planifica añadir 6.4 dentro de la sección de desmontaje.
+- Respaldo exacto de M6: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`; creado antes de la implementación.
+- Se inspecciona la comparación coaxial/fibra de la fuente; contiene marca de agua Teachoo y queda excluida de publicación hasta confirmar derechos.
+- Sin cambios funcionales en este checkpoint. Siguiente: añadir el contenido textual de fuente como 6.4, ejecutar pruebas estáticas, comparar y revisar.
+
+
+### MAN-CP-UX-AUD-141 — cierre de implementación de higiene final
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: e5f8d171c31357b60e5f78865d882b8a78ce180d.
+- MAN-UX-EDT-140 implementada y revisada; MAN-UX-IMG-072 continúa abierta por derechos de imagen coaxial/fibra y figura de voltaje no localizada.
+- M6 añade 6.4; 4 acordeones/4 paneles, IDs únicos y main único. Contenido 6.1–6.3 preservado.
+- Respaldo exacto comparado: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`.
+- Code Review favorable; pruebas estáticas PASS. Navegador/teclado responsive pendiente.
+- Siguiente: resolver imagen coaxial/fibra con recurso de licencia confirmada y continuar auditorías no bloqueadas por OEM.
+
+
+### MAN-CP-UX-AUD-142 — cotejo editorial del glosario M1
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: fed85c94397c76252f43557513a24ca5a53186f0.
+- MAN-UX-EDT-137: numeración 1–18 y errata completadas; cotejo con DOCX Parte I y PDF p.8 realizado.
+- Fuente: 14 términos; HTML: 18. Se identifican cuatro términos suplementarios y tres diferencias de alcance (Ubicación/Telemática, Pruebas/Pruebas de Plataforma y Datos de Orden de Trabajo/Datos de instalación).
+- No se alteran definiciones ni se eliminan entradas sin aprobación editorial. Tarea permanece abierta para validación de contenido.
+- Siguiente: resolver aprobación editorial de términos suplementarios/diferencias; en paralelo continuar MAN-UX-IMG-072 sin publicar recursos de terceros.
+
+
+### MAN-CP-UX-AUD-143 — auditoría comparativa M6/M8/M9/M10
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 01860c8a2c8de49e1db7399abaa24461ba7c42c0.
+- Se recupera artifact fuentes-extraidas (run 46716821513) y se cotejan DOCX Partes II–VII con cuatro módulos.
+- Hallazgos: M6 cobertura parcial; M8 omisión sustancial del diagnóstico de Parte VII; M9 cobertura insuficiente de casos especiales/vehículos no convencionales; M10 afirmaciones específicas sin respaldo OEM localizado.
+- No se modifica HTML ni contenido técnico; relay, corte, Smart Key, fusibles y HV quedan condicionados a revisión técnica/OEM.
+- Plan UX033 y registro de tarea creados. MAN-UX-CONT-089 permanece abierta hasta aprobación, implementación y pruebas.
+- Siguiente: validar estructura y alcance editorial/técnico; implementar por módulos con respaldo exacto y pruebas.
+
+
+### MAN-CP-UX-AUD-144 — extracción verificable y cotejo periféricos Parte VII
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: f37123fcad4656cefda68ac94d4282db8487256f.
+- Artifact `fuentes-extraidas` ID 15526130421 recuperado: 280 entradas, 140 MiB, SHA-256 `f0e44a537446c75d1db232f9c276a20c5492662c583f104bfc87e60f6536f820`.
+- Inventario: texto DOCX I–VII, 223 medios DOCX, PDF texto y 40 páginas renderizadas, 8 PNG web y manifiesto TSV.
+- Cotejo inicial Parte VII: brechas en micrófono/privacidad, parlante, buzzer, sensor de temperatura, sensor de combustible y checklist general de 13 grupos.
+- No se modificó HTML ni se añadieron pinouts. Procedimientos de audio, sensores, relés/bloqueos y privacidad requieren revisión técnica/OEM/editorial.
+- MAN-SRC-090: subfase de extracción completada. MAN-SRC-091 y MAN-SRC-096 continúan abiertas para cotejo y validación.
+- Plan UX034 creado; siguiente: revisar propuesta de checklist general y continuar matriz de cobertura por fuente/módulo/figura.
+
+
+### MAN-CP-UX-AUD-145 — inicio de matriz de requisitos de instalación
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 61e044a6d996bdbc9e180cd4f7169448138fdc69.
+- Tarea MAN-SRC-097 / UX035; auditoría estructural de M1–M10 y revisión de Parte VII secciones 7, 8.8 y 8.9.
+- Sección 7 contiene 13 grupos; 8.8 es el checklist final en cinco bloques; 8.9 desarrolla criterios de aceptación y se solapa con sección 7.
+- Regla editorial: 8.8 queda como checklist operativo único; no copiar casillas en los módulos. Mapear contenido formativo a módulos temáticos.
+- Sin cambios HTML. Siguiente: completar matriz fuente→módulo, marcar cobertura y proponer distribución sin duplicaciones.
+
+
+### MAN-CP-UX-AUD-146 — matriz de cobertura de requisitos de instalación
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 31ae406c6ed998fd0256cf00f55254d7872b8a3f.
+- MAN-SRC-097 / UX035: matriz fuente→M1–M10 completada para los 13 grupos de Parte VII sección 7.
+- Resultado: 11 grupos parciales; instalación del GPS y antena con cobertura insuficiente; relés/bloqueo presentes con reserva técnica/OEM.
+- Parte VII 8.8: cinco bloques de checklist final; no hay copia equivalente completa en la web. M4 sección 20 solo enumera tres fotos de certificación.
+- Propuesta: incorporar 8.8 una sola vez en M4 sección 20; usar 8.9 como criterio editorial, sin duplicarlo como checklist. Mantener documentación en M3, limpieza en M6 y diagnóstico en M8.
+- Sin cambios HTML; sin validación OEM ni inspección visual completa de medios.
+- Entregable: Matriz_requisitos_instalacion_UX035.md. Siguiente: revisión editorial y aprobación técnica para fases A–D.
+
+
+### MAN-CP-UX-AUD-147 — inicio de ampliación editorial M3/M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 562809f8ce38682efa168a821d0979414c6b4412.
+- Tarea MAN-UX-EDT-141 / UX036. Alcance: M4 tendido/protección y ubicación/fijación GPS; M3 campos de registro de instalación.
+- Fuente: Parte VII §7.6, §7.7 y §8.3. M4 §13 ya cubre parcialmente tierra/chasis; no duplicar.
+- Respaldos exactos previos: M3 blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 blob d4e5876d1f2097e914269c9d26768298b7fd3f36.
+- Sin cambios funcionales en este commit. Siguiente: añadir solo criterios explícitos de fuente y comparar contra los blobs de respaldo.
+
+
+### MAN-CP-UX-AUD-148 — implementación editorial M3/M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: bc394856634b3378a86ce170c02f17e98fc5a1a3.
+- M4: añadidas subsecciones de tendido/protección del cableado y ubicación/fijación del GPS, basadas en Parte VII §7.6–7.7.
+- M3: añadidos campos de registro IMEI, SIM, funciones instaladas, observaciones y condiciones para futuras intervenciones, basados en Parte VII §8.3.
+- M4 sección 13 (terminales/tierra) preservada sin duplicación.
+- Comparación inversa contra blobs originales: PASS; 0 IDs duplicados; 0 errores de balance de etiquetas en revisión estática; sin cambios CSS/JS/medios/IDs existentes.
+- Build Pages y navegador real pendientes. MAN-UX-EDT-141 permanece abierta hasta completar verificaciones.
+
+
+### MAN-CP-UX-AUD-149 — inicio del checklist único 8.8
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: c27be2dcf99386a7b709f9122b955d5e83c129ed.
+- Tarea MAN-UX-EDT-142 / UX037. Se audita M4 sección 20 y la Parte VII §8.8.
+- M4 sección 20 contiene tres fotos de certificación; no existe checklist completo en los módulos.
+- Respaldo exacto M4: blob cb10dc735cd2bd3e010e082a5e8247b8af39cf01.
+- Propuesta: incorporar 8.8 una sola vez en M4 sección 20, con sus cinco bloques; no copiar casillas a M3/M6/M8.
+- Sin cambios HTML. Siguiente: añadir checklist fiel a la fuente y verificar que las cinco secciones estén completas y no se dupliquen.
+
+
+### MAN-CP-UX-AUD-150 — checklist único 8.8
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: be42bd44d32db158ce4baa97ad37340b2263bcd4.
+- Se incorpora el checklist de Parte VII §8.8 en M4 sección 20, después de «Fotos de Certificación».
+- Cinco bloques y 27 puntos: pruebas manuales 6; dispositivo/componentes 6; reinstalación de paneles 5; inspección visual 5; herramientas/limpieza 5.
+- Se mantienen condiciones «cuando aplique». No se añaden métodos de prueba ni requisitos externos a la fuente.
+- Comparación inversa contra respaldo cb10dc735cd2bd3e010e082a5e8247b8af39cf01: PASS. 8 IDs, 0 duplicados, 0 desbalances de etiquetas; CSS/JS/medios/navegación intactos.
+- Pages y navegador real pendientes; MAN-UX-EDT-142 permanece abierta hasta verificaciones.
+
+

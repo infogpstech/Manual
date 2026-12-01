@@ -709,3 +709,7 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009B | Se inspeccionan copias convertidas de WMF/EMF/WDP; se identifican duplicados cubiertos y tres medios sin equivalente exacto, sin modificar originales. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Tareas_activas_6.md, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-RECEPTION-IMG-009C / MAN-UX-RECEPTION-IMG-009 | Se completa el cotejo visual disponible de las figuras restantes de Parte II; se identifican figuras pertinentes y recursos redundantes. La integración queda condicionada a derechos y transferencia binaria. |
+| 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-EDT-147/, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX042.md, checkpoint.md | MAN-CP-UX-EDT-147-START / MAN-UX-EDT-147 | Inicio auditado de normalización de ordinales principales M3; respaldo exacto creado. Sin cambios funcionales en este commit. |
