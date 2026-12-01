@@ -691,3 +691,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PARTV-IMG-006 | Se inicia matriz visual de 31 medios de Parte V; se registran diagramas de relé, fusileras, cableado, motocicletas y QR como casos que requieren cotejo individual, sin asignaciones especulativas. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PARTV-IMG-006A | Se decodifican cuatro códigos QR del DOCX Parte V y se recuperan sus destinos de YouTube; su inserción queda pendiente de verificar contenido, disponibilidad y autorización. |
