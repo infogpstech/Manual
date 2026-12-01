@@ -2132,3 +2132,14 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - `m2_empalmes_3.png`: secuencia visual con pasos y rótulos; alt resume, no sustituye instrucciones. Requiere cotejo con fuente antes de descripción larga.
 - `m2_configuracion_del_relee_3.png`, `_4.png`, `_5.png` y `m2_empalmes_1.png`: diagramas de relé/polaridad y nota manuscrita L200; bloqueo técnico MAN-SRC-007. No transcribir ni alterar.
 **Límite:** la inspección de archivo no confirma legibilidad a 320/375 px ni conformidad WCAG de texto rasterizado. Requiere navegador autorizado y medición por región.
+
+
+### MAN-UX-A11Y-134 — Code Review del alt del diagrama de habitáculo
+- Commit revisado: `4d5fc5e528ebfe093889fffa391d9b093a8327cf`.
+- Blocking issues: 0. Non-blocking de código: 0. Nitpicks: 0.
+- El alt actualizado describe los rótulos visibles principales sin añadir instrucciones técnicas.
+- Comparación contra respaldo: al retirar la sustitución del alt, el HTML vuelve a ser idéntico al archivo base; src, IDs, hrefs, orden de imágenes y texto visible preservados.
+- El atributo nuevo aparece una sola vez; el anterior ya no aparece.
+- GitHub Pages run 46728047756: build/deploy success.
+- **Resultado:** Code Review favorable. No requiere cambios adicionales.
+- Lector de pantalla y vista a escala móvil siguen pendientes de navegador autorizado.

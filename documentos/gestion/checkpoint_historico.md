@@ -1631,3 +1631,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Pruebas estáticas: cero IDs duplicados en los tres documentos; conteos M6 3/3, M7 5/5, M10 3/3.
 - Browser/lector de pantalla pendiente.
 - Siguiente: continuar con el siguiente hallazgo UX priorizado; no cerrar accesibilidad hasta pruebas runtime.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-103 — inicio de corrección de enlaces de retorno
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 0907d7a1f8f3cb29350d612db7c8d17735e6cbf2.
+- Auditoría M1–M10: 19 enlaces back-to-top; 16 fragmentos rotos en M2/M3/M4/M5/M7/M8/M9 y 3 válidos en M1.
+- Decisión: el enlace inferior vuelve al inicio del módulo, no al portal. Se añadirá #inicio-modulo al header de cada módulo y se estandarizará la etiqueta "↑ Volver al inicio del módulo".
+- El enlace superior "Volver al Índice Principal" mantiene ../index.html.
+- Respaldos M1–M10 registrados en Auditoría.md y Plan_implementacion_UX017.md.
+- Estado: checkpoint de inicio; sin cambios HTML.
+- Siguiente: aplicar los diez IDs de header y corregir los 19 enlaces, validar destinos y preservar los links al portal.

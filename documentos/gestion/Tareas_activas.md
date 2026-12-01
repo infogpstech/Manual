@@ -713,7 +713,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-133 — completar alt del diagrama de habitáculo
-- **Estado:** implementación estática realizada; Code Review pendiente.
+- **Estado:** completada estáticamente y Code Review favorable (MAN-133/134); Pages build/deploy success. Lector de pantalla y escala móvil pendientes.
 - Se amplía el alt de `m1_inspeccion_de_vehiculo_12.png` para incluir los rótulos visibles omitidos.
 - No se modifica imagen, contenido técnico, src ni estructura.
 - Plan: `documentos/gestion/Plan_implementacion_UX028.md`.

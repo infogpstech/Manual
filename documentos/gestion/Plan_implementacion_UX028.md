@@ -23,3 +23,12 @@ Completar el atributo alt de `m1_inspeccion_de_vehiculo_12.png` para incluir los
 
 ## Límites
 La descripción no reemplaza la prueba de lector de pantalla ni la legibilidad a escala móvil.
+
+
+## Code Review — MAN-134
+- Commit revisado: `4d5fc5e528ebfe093889fffa391d9b093a8327cf`.
+- Blocking issues: 0; non-blocking de código: 0; nitpicks: 0.
+- El único cambio HTML es el alt de la imagen del habitáculo.
+- src, IDs, hrefs, orden de imágenes y texto visible preservados.
+- GitHub Pages run 46728047756: build/deploy success.
+- Resultado: favorable; lector de pantalla/browser pendiente.
