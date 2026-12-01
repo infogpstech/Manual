@@ -346,3 +346,10 @@
 - Fecha: 2026-12-01. Se comprobaron 40 referencias CSS/JS en M1–M10: style.css, main.js, navigation.js e image-layout.js presentes para los diez módulos.
 - No se detectaron rutas rotas. Pruebas de ejecución/console en navegador siguen pendientes.
 - Siguiente: revisar semántica de controles y flujo de acordeones/navegación en JS, luego pruebas automatizadas de estructura y lint. Sin cambios funcionales.
+
+
+### MAN-CP-UX-AUD-061 — revisión estática de navegación y acordeones
+- Fecha: 2026-12-01. Revisados `main.js`, `navigation.js`, `index.html` y M1–M10.
+- Acordeones actualizan `aria-expanded` y `aria-controls`; navegación incluye TOC, hash, menú móvil, Escape y ciclo de foco. `openSection(id)` está definida sin invocaciones localizadas; no eliminar sin confirmar compatibilidad.
+- No se detectó fallo concluyente sin pruebas. Navegador, foco, lector de pantalla y fetch pendientes. Sin cambios JS.
+- Siguiente: localizar herramientas/configuración de pruebas y revisar scripts/HTML con validadores estáticos disponibles; luego planificar correcciones de anclas y alt.

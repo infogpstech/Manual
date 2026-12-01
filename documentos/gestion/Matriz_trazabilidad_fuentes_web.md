@@ -797,3 +797,11 @@ Los enlaces de archivo `../assets/css/style.css` y `../index.html` existen en lo
 
 ## MAN-CP-UX-AUD-060 — referencias CSS/JS M1–M10
 Los diez módulos cargan cuatro recursos relativos cada uno (una hoja CSS y tres scripts). Total: 40 referencias, 40 destinos existentes en el árbol de la rama. No se validó ejecución de scripts en navegador.
+
+
+## MAN-CP-UX-AUD-061 — revisión estática JS de navegación
+| Componente | Comportamiento observado | Pendiente |
+|---|---|---|
+| `main.js` acordeones | `aria-expanded`, `aria-controls`, alternancia active/display | Prueba teclado/lector de pantalla en navegador |
+| `main.js` `openSection(id)` | Función definida, sin invocación localizada en index/M1–M10 | Confirmar si es API legacy o código huérfano antes de eliminar |
+| `navigation.js` | TOC global, hash, apertura de panel, menú móvil, Escape y focus trap | Pruebas reales de viewport, navegación, fetch y foco |

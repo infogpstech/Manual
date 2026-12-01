@@ -367,3 +367,6 @@
 
 
 | 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; `assets/css/style.css`; `assets/js/*.js` | MAN-CP-UX-AUD-060 / MAN-UX-NAV-060 | Verificación estática de 40 referencias CSS/JS de los diez módulos: todos los destinos existen. No equivale a prueba de ejecución en navegador. |
+
+
+| 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`, `index.html`, módulos M1–M10 | MAN-CP-UX-AUD-061 / MAN-UX-JS-061 | Revisión estática de acordeones y navegación: ARIA y control de foco implementados en código; `openSection(id)` no tiene invocaciones localizadas. Sin cambios JS; pruebas de navegador pendientes. |

@@ -80,3 +80,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 ## MAN-CP-UX-AUD-060 — referencias CSS/JS
 - 40 referencias de CSS/JS en M1–M10; 40 destinos existentes.
 - **Siguiente:** auditar semántica de controles y lógica de acordeones/navegación; después pruebas automatizadas. Sin cambios HTML/JS.
+
+
+## MAN-CP-UX-AUD-061 — revisión JS de navegación
+- main.js: acordeones con aria-expanded/controls; openSection(id) sin invocaciones localizadas (posible legacy).
+- navigation.js: TOC, hash, paneles, Escape y focus trap; requiere pruebas de navegador/teclado.
+- **Siguiente:** localizar pruebas/lint, validar HTML y preparar plan de corrección para anclas y alt. Sin cambios JS.

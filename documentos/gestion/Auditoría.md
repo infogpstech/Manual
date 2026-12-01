@@ -1397,3 +1397,15 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Cada módulo declara cuatro recursos relativos (CSS compartido y tres scripts); las 40 referencias apuntan a archivos existentes en el árbol de la rama.
 - Recursos revisados: `assets/css/style.css`, `assets/js/main.js`, `assets/js/navigation.js` y `assets/js/image-layout.js`.
 - No se detectaron referencias rotas. Esta verificación confirma existencia, no ejecución ni ausencia de errores en navegador.
+
+
+### MAN-UX-JS-061 — revisión estática de acordeones y navegación global
+**Archivos:** `assets/js/main.js`, `assets/js/navigation.js`, módulos HTML M1–M10.
+
+- `main.js`: inicializa cada botón `.accordion`, agrega `aria-expanded`, `aria-controls` cuando el panel tiene id, y alterna clase/visibilidad al hacer clic. La función global `openSection(id)` aparece definida, pero no se encontró invocación en `index.html` ni en los diez módulos revisados; posible código sin uso.
+- `navigation.js`: construye la tabla de contenido desde los encabezados y acordeones de los diez módulos; maneja hash, apertura del acordeón, estado activo, menú móvil, Escape, cierre al hacer clic fuera y ciclo de foco con Tab/Shift+Tab.
+- El enlace de tabla de contenido asigna IDs dinámicos a los acordeones en el DOM actual y en documentos parseados de otros módulos.
+- **Riesgos pendientes de prueba:** comportamiento real de carga/fetch de los diez módulos, foco al cambiar de viewport, hash al recargar, compatibilidad de `CSS.escape`, anuncios de lector de pantalla y sincronía entre scripts. No se ejecutó navegador ni pruebas automatizadas.
+- No se detectó en lectura estática un fallo lógico concluyente que justifique editar estos scripts sin pruebas.
+
+**Estado:** revisión estática; sin modificaciones.
