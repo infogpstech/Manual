@@ -308,3 +308,13 @@
 - Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos a esta actualización en documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004A/.
 - No se cambió código ni se alteraron recursos binarios; no hay cambios de imagen para revisar. No se ejecutó QA navegador ni Beta.
 - Siguiente paso: continuar con la revisión de las imágenes de las siguientes partes DOCX y de los módulos de recepción/preinstalación; resolver en paralelo el formato WDP y la transferencia de assets originales pendientes.
+
+
+### MAN-CP-UX-CUT-METHODS-005 — inicio de recuperación de métodos de apagado Parte V
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se cotejó el DOCX Parte V contra los módulos publicados. La fuente contiene los apartados 6.5.1–6.5.5: señal directa al botón Push Start (única/doble/positiva), corte por bomba de combustible, corte de ignición, bloqueo de arranque y métodos para motocicletas.
+- M7 actualmente cubre configuración de relés y parte de identificación de conductores, pero no contiene los apartados detallados 6.5.1–6.5.5. M9 contiene criterios generales de casos especiales, pero no los procedimientos de la fuente.
+- Se registró MAN-UX-CUT-METHODS-005 en Auditoría.md y Tareas_activas.md. Respaldos exactos de M7, M9 y documentación en documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/.
+- Se inspeccionó contacto visual de los 31 medios de Parte V. Incluyen diagramas de relé, fusileras, cableado, motocicletas, QR y advertencias; no se ha realizado aún correspondencia individual con módulos/assets.
+- No se modificó código ni se incorporaron imágenes. La integración queda sujeta a revisión de seguridad técnica porque la fuente describe intervenciones en circuitos de encendido, combustible, BCM, CDI y Push Start que no deben generalizarse.
+- Próximo: revisar el texto de cada subapartado 6.5.1–6.5.5 con criterio de seguridad, decidir distribución M7/M9 y cotejar las imágenes de Parte V antes de implementación. No ejecutar Beta.
