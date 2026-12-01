@@ -1279,3 +1279,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Límites:** no hay validador HTML/CSS, suite ni navegador automatizado configurado en el repo. No se declara conformidad HTML5/WCAG ni prueba responsive, teclado, foco o consola real.
 - **Estado:** UX013-A parcialmente ejecutada; UX013-B sintaxis JS estática completada y CSS solo comprobación básica. Sin cambios funcionales.
 - **Siguiente:** revisar reglas responsive/overflow y recursos, localizar validador HTML/CSS disponible y continuar el cotejo visual de figuras; mantener los 16 hashes, alt y type como tareas atómicas pendientes.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-071 — responsive CSS y comportamiento de foco
+- Fecha: 2026-12-01. Revisión estática de `assets/css/style.css` y `assets/js/navigation.js`.
+- CSS incluye breakpoints a 700, 760, 850 y 851–1100 px; el layout cambia de dos columnas a una columna en <=850 px y el menú lateral pasa a panel fijo. Imágenes usan max-width 100%; tablas tienen width 100%, pero no se localizó regla explícita de overflow horizontal para tablas.
+- Existe media query `prefers-reduced-motion: reduce` para `scroll-behavior:auto` y transiciones; sin embargo, navigation.js solicita `scrollIntoView({behavior:"smooth"})` explícitamente. No se garantiza que la preferencia del sistema suprima ese desplazamiento JS.
+- El cierre por Escape y por toggle restaura foco al control; cierre por clic exterior y selección de enlace llaman `closeMenu()` sin restaurar foco. El control manual de Tab solo actúa cuando el foco está exactamente en el primer/último elemento; no constituye una prueba de diálogo modal ni garantiza contención completa del foco.
+- **Límites:** inspección estática; no se ejecutaron viewports 320/375/768/851/1280 px, lector de pantalla, teclado real ni pruebas de overflow. No se declara responsive validado.
+- Sin cambios CSS/JS. Siguiente: preparar correcciones atómicas de reduced-motion y restauración de foco; revisar tablas a 320/375 px y verificar menú con navegador real. Continuar auditoría de figuras.

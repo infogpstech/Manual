@@ -545,3 +545,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se corrigió el dato no relacionado MAN-UX-SEM-082 para mantener nueve paneles sin ID pendientes.
 - Se corrigieron referencias a nueve sublinks/criterios de aceptación; el total correcto es diez.
 - No se requieren cambios adicionales de código. Browser test real sigue pendiente.
+
+
+### MAN-UX-SEM-082 — implementación de IDs ARIA
+- Estado: auditoría completada; implementación iniciada tras MAN-CP-UX-AUD-101.
+- M6: añadir IDs a los paneles 6.1, 6.2 y 6.3.
+- M7: añadir IDs a los paneles 7.1, 7.2 y 7.3; conservar los dos IDs existentes.
+- M10: añadir IDs a los paneles 10.1, 10.2 y 10.3.
+- Mantener adyacencia botón/panel y no modificar textos ni scripts.
+- main.js asigna aria-controls automáticamente al detectar panel.id.
+- Respaldos: M6 fd573142970e658f2b63de68368555154542631e; M7 6d82343050dbb4e1a5a6bff4b4219b69caa16031; M10 6293953f54195640450043910563b38fb8473434.
+- Pruebas: 9 IDs únicos, 11/11 pares adyacentes, 11/11 botones reciben aria-controls al inicializar. Browser test real pendiente.

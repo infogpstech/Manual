@@ -1707,3 +1707,15 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Se detectó y corrigió un cambio documental accidental en MAN-UX-SEM-082: el registro histórico conserva nueve paneles sin ID pendientes, no diez. También se corrigió el conteo de sublinks en tareas y el criterio de aceptación del plan a diez.
 - **Resultado:** Code Review favorable tras corrección documental; no se requieren cambios adicionales al código en esta pasada.
 - **Límite:** no se ejecutó navegador real. Los enlaces, click, historial, foco, teclado y responsive requieren entorno autorizado.
+
+
+### MAN-UX-SEM-101 — auditoría de relaciones ARIA en paneles
+- Fecha: 2026-12-01. Se revisaron M6, M7 y M10 completos a nivel de estructura de acordeones/paneles.
+- M6: tres botones accordion y tres paneles adyacentes; los tres paneles carecen de ID.
+- M7: cinco botones y cinco paneles adyacentes; dos paneles ya tienen ID y tres carecen de ID.
+- M10: tres botones y tres paneles adyacentes; los tres paneles carecen de ID.
+- Total: 11 relaciones botón/panel revisadas; nueve paneles sin ID. No se detectaron IDs duplicados en los tres documentos.
+- main.js asigna aria-controls al botón cuando el panel inmediato tiene ID y actualiza aria-expanded al abrir/cerrar. Por tanto, basta con asignar IDs estables a los nueve paneles faltantes; no es necesario modificar JS.
+- IDs propuestos: M6 (herramientas-desmontaje, procedimiento-general-desmonte, prevencion-danos-esteticos); M7 (identificacion-ignicion, identificacion-arranque, senales-push-start); M10 (grupo-vag, toyota-lexus, bmw-mini), con prefijo por módulo.
+- Respaldos: M6 fd573142970e658f2b63de68368555154542631e; M7 6d82343050dbb4e1a5a6bff4b4219b69caa16031; M10 6293953f54195640450043910563b38fb8473434.
+- Estado: auditoría completada; sin cambios de código en este commit.

@@ -1234,3 +1234,14 @@ El conteo inicial de CP098 se rectifica: eran ocho h4, no siete; el total implem
 | Cambio documental ajeno | Corregido: MAN-UX-SEM-082 conserva 9 paneles sin ID |
 | Criterio de aceptación del plan | Corregido a 10 subtemas |
 | Browser test | Pendiente |
+
+
+## MAN-CP-UX-AUD-101 — paneles sin ID
+| Módulo | Botones | Paneles | IDs existentes | IDs faltantes |
+|---|---:|---:|---:|---:|
+| M6 | 3 | 3 | 0 | 3 |
+| M7 | 5 | 5 | 2 | 3 |
+| M10 | 3 | 3 | 0 | 3 |
+| **Total** | **11** | **11** | **2** | **9** |
+
+main.js ya asigna aria-controls cuando el panel inmediato tiene ID. La corrección se limita a añadir IDs únicos a los nueve paneles faltantes.

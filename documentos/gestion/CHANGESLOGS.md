@@ -482,3 +482,6 @@
 
 
 | 2026-12-01 | documentos/gestion/Tareas_activas.md, Plan_implementacion_UX015.md, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-100 / MAN-UX-NAV-100 | Code Review M3 favorable; se corrige conteo de sublinks a diez y se restaura el registro histórico de nueve paneles ARIA pendientes. Sin cambios funcionales. |
+
+
+| 2026-12-01 | modulos/modulo6.html, modulos/modulo7.html, modulos/modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX016.md, checkpoint.md | MAN-CP-UX-AUD-101 / MAN-UX-SEM-101 | Checkpoint de inicio para asignar IDs estables a nueve paneles faltantes en M6/M7/M10; main.js ya gestiona aria-controls. Sin cambios HTML en este commit. |
