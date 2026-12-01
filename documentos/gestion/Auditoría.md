@@ -1180,3 +1180,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Se revisó `assets/js/image-layout.js`: agrupa contenedores de imágenes consecutivos en secuencias y alterna float izquierda/derecha para contenedores aislados. La agrupación se basa en los hijos directos `.img-container` de `.panel`/`.text-block`; elementos intercalados (texto, captions u otros bloques) interrumpen agrupación y la alternancia se reinicia por parent.
 - No se determinó un fallo concreto en código mediante análisis estático. Riesgo de orden de lectura/visual y flotación por contenido no agrupado; comprobar con DOM y viewport, incluidos paneles que se abren/cerran.
 - Acción: revisar orden visual y de lectura, captions/figuras y limpieza de floats; no editar aún.
+
+
+### MAN-UX-AUD-031 — omisión del paso «Asegurar el área de trabajo» en M3
+- **Archivo afectado:** `modulos/modulo3.html`, sección «7. Protocolo de Inspección y Recepción del Vehículo».
+- **Fuente cotejada:** `Modulo 1.pdf`, página impresa 25 (página 5 del archivo consultado), apartado «3. Asegurar el área de trabajo» y su infografía.
+- **Hallazgo:** la fuente establece cinco verificaciones previas: vehículo correctamente estacionado; puertas con apertura completa; ausencia de tránsito de personas en el área; vehículo sin trabajos simultáneos de reparación, lavado o instalación de accesorios; y capacidad de encendido. M3 contempla disponibilidad del vehículo, autorización para moverlo y precauciones de transmisión/freno, pero no presenta este paso ni el conjunto de verificaciones como control previo de seguridad.
+- **Impacto:** el flujo web no transmite de forma explícita las condiciones del área antes de iniciar la inspección. La omisión puede dejar sin verificar el espacio de trabajo, el acceso a puertas y la interferencia de otras actividades.
+- **Acción requerida:** incorporar el paso en el lugar correspondiente del flujo, conservando las cinco verificaciones y la infografía/figura de la fuente; cotejar su ubicación y redacción con la secuencia completa antes de editar.
+- **Estado:** hallazgo documental confirmado; sin cambios en HTML/CSS/JS. La fuente DOCX Parte III sigue sin poder leerse mediante GitHub, por lo que este cotejo se limita al PDF auxiliar disponible.
