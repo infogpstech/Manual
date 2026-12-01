@@ -558,3 +558,13 @@
 - **Archivos actualizados:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
 - **Sin cambios:** ningún HTML/CSS/JS ni fuente original modificado.
 - **Siguiente:** auditar líneas 1–141 de Parte VII y seguir con Partes I–VI; no omitir imágenes ni tablas.
+
+
+
+### MAN-CP-SRC11-004 — periféricos y normas generales de Parte VII
+- **Fecha:** 2026-11-30. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Avance:** cotejadas líneas 1–141 de Parte VII contra módulos 2, 4, 5, 7, 9 y 10.
+- **Hallazgos:** falta procedimiento completo para parlante, buzzer y sensores; texto de sensor de temperatura incompleto; privacidad/consentimiento de micrófono no resuelta; posibles ubicaciones en zona de airbags; checklist final web incompleto; relés/bloqueo con validación crítica pendiente.
+- **Archivos:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_2.md, CHANGESLOGS.md.
+- **Sin cambios de código:** no se modificaron módulos, estilos, scripts ni fuentes.
+- **Siguiente:** iniciar cotejo exhaustivo de Partes I–VI y continuar la matriz con párrafos, figuras, tablas y formularios, sin omisiones.
