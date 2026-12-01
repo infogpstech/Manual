@@ -2600,3 +2600,28 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 - Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, imágenes de inspección existentes preservadas y contenido de testigos/funciones eléctricas mantenido.
 - Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
 - No se afirma prueba de navegador ni build Pages; QA global queda pendiente.
+
+
+## MAN-UX-RECEPTION-IMG-009 — matriz preliminar de imágenes Parte II — 2026-12-01
+| Fuente DOCX Parte II | Asset publicado / sección | Estado visual | Pendiente |
+|---|---|---|---|
+| image1.png (puntas de desarmadores) | M5 m1_herramientas_necesarias_2.png | Correspondencia temática directa; composición de puntas. | Confirmar identidad de archivo y texto alternativo. |
+| image2.png (cutter) | M5 m1_herramientas_necesarias_4.png | Correspondencia temática directa. | Confirmar identidad y uso. |
+| image3.png (pelacables/crimpadora tipo Stanley) | M5 m1_herramientas_necesarias_5.png | Correspondencia probable con la herramienta de pelado. | Verificar visualmente modelo y función exacta. |
+| image4.jpeg (pinza de corte) | M5 m1_herramientas_necesarias_6.png | Correspondencia temática directa con pinza de corte diagonal. | Confirmar que la herramienta y el alt text coinciden. |
+| image5.png (ratchet, llaves y palanca) | M5 m1_herramientas_necesarias_3.png | Correspondencia visual/temática directa. | Verificar que todos los elementos de la composición están descritos. |
+| image6.png (adhesivo) | M3 m1_inspeccion_de_vehiculo_3.png | Coincidencia visual de adhesivo tipo Super Bonder/Loctite. | Confirmar ubicación editorial en materiales. |
+| image7.png (terminales) | M3 m1_inspeccion_de_vehiculo_2.png | Coincidencia visual de terminales hembra, unión y redondo. | Confirmar contexto y alt text. |
+| image8.jpeg (relé Bosch) | M7 m2_configuracion_del_relee_1.png | Coincidencia visual directa del relé Bosch. | Revisar que la descripción de pines del texto sea consistente con la imagen. |
+| image9.jpg (cinta, fajillas y doble cara) | M3 m1_inspeccion_de_vehiculo_1.png | Coincidencia visual directa de los tres materiales. | Confirmar ubicación en preparación de materiales. |
+| image10.png (advertencia) | warning_icon.png | Equivalencia visual. | Confirmar si se reutiliza como icono y no como figura independiente. |
+| image11.jpeg, image12.png, image13.png (formularios/orden) | M3 m1_inspeccion_de_vehiculo_4.png y _5.png | Cobertura parcial probable; las fuentes muestran variantes/formularios distintos y los assets son composiciones anotadas. | Comparar campos y legibilidad; no sustituir formularios oficiales sin validar vigencia. |
+| image14.png (infografía de recepción) | Sin asset equivalente localizado en M3. | No se encontró figura equivalente. | Valorar incorporación si está autorizada y no duplica el texto. |
+| image15.png (identidad del vehículo: marca/modelo/color/año/placa/VIN) | M3 tiene el procedimiento en texto; no se localizó infografía equivalente. | Brecha visual probable. | Determinar si conviene incorporar la figura fuente. |
+| image16.png y image17.png (estado/inspección del vehículo) | M3 contiene texto y varias fotos, sin correspondencia exacta confirmada. | Cobertura parcial. | Cotejar con las imágenes de inspección interior/exterior. |
+| image25.png (testigos del tablero) | M3 m1_inspeccion_de_vehiculo_11.png | Coincidencia temática y visual directa. | Confirmar que la lista de testigos está completa. |
+| image26.png (mapa de habitáculo) | M3 m1_inspeccion_de_vehiculo_12.png | Coincidencia visual del habitáculo y sus controles. | Confirmar ubicación en inspección interior. |
+| image27.png–image30.jpg (collages de controles y pruebas) | M3 m1_inspeccion_de_vehiculo_14.png y _15.png | Cobertura temática similar, sin coincidencia exacta confirmada. | Comparar cada control/prueba y evitar perder elementos. |
+| image18.wmf, image21.emf, hdphoto1–3.wdp | Sin previsualización en la matriz actual. | Formatos vectoriales/propietarios no inspeccionados. | Convertir/inspeccionar en entorno compatible antes de decidir su destino. |
+
+**Inventario:** 33 medios fuente; 28 previsualizados en contacto visual, 5 no previsualizados por WMF/EMF/WDP. La matriz es preliminar y no autoriza mover, eliminar ni duplicar recursos. M3/M5/M7 conservan sus imágenes actuales hasta completar cotejo.
