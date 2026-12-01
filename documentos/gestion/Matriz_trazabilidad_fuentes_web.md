@@ -331,3 +331,18 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | 127–141 | Pruebas finales y condición de instalación | M4, panel de calidad | Parcial | El panel solo destaca tres fotos; faltan pruebas GNSS, accesorios, reinstalación, ruidos y funcionamiento original |
 
 **Editorial fuente:** línea 19, frase extensa; línea 52, oración incompleta; línea 141, puntuación y sintaxis deficientes. Unificar nombres de modelos y términos solo después de fijar el glosario oficial.
+
+
+### MAN-SRC-011-E — Parte I: presaberes y glosario frente a M1
+| Fuente | Requisito | Ubicación web | Estado | Acción |
+|---|---|---|---|---|
+| Parte I, líneas 4–18 | Dedicatoria, agradecimientos, propiedad ©2026 y datos editoriales | Index/M1: tabla de versiones 2025 y footer ©2025 | Discrepancia documental | Definir qué se publica y fijar versión/fecha oficial |
+| Parte I, líneas 87–90 | Introducción al sistema de rastreo | M1 panel 1, contenido reorganizado | Parcial | Cotejar texto completo, mantener sentido y separar introducción de configuración |
+| Parte I, líneas 92–94 | Fundamentos de funcionamiento GNSS | M1 incluye GNSS y LBS | Parcial / precisión técnica | Diferenciar pseudodistancias/trilateración GNSS de localización LBS por red celular |
+| Parte I, líneas 95–101 | Receptor, antenas GNSS/GSM-LTE y plataforma | M1 contenido mezclado | Parcial | Verificar cada componente y su función |
+| Parte I, líneas 102–105 | Navegación vs rastreo/seguridad | M1 «GPS vs Tracker» y comandos remotos | Parcial / seguridad | Evitar afirmar que inmovilización/apagado remoto es seguro en cualquier escenario |
+| Parte I, líneas 106–122 | Siete competencias de instalación | M1 cuatro bloques técnicos; contenidos dispersos en M3/M5/M7 | Parcial | Trazar las siete competencias individualmente |
+| Parte I, líneas 123–138 | Glosario de 14 términos | M1 glosario diferente de 17 ítems | Parcial / numeración | Reconciliar términos; corregir hueco 15 y duplicación 17; revisar «Pooling» |
+| M1 sin coincidencia en Parte I, líneas revisadas | Comandos SMS APN/SERVER/REPORT, A-GPS, LBS detallado, magnitudes, PWM y Add-a-Fuse universal | M1 | Fuente pendiente | Buscar procedencia en Partes II–VII/fichas OEM; no considerar comandos universales |
+
+**Discrepancia editorial:** fuente ©2026 vs tabla/footer M1 2025; M1 tiene numeración de glosario inconsistente y texto con erratas.
