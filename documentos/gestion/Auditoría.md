@@ -1198,3 +1198,12 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Impacto:** la recepción puede quedar sin un registro sistemático de componentes interiores, objetos del cliente y evidencia de condiciones preexistentes antes de intervenir.
 - **Acción requerida:** separar la inspección visual inicial de la inspección física posterior, incluir los componentes/objetos indicados y hacer explícito el registro fotográfico de anomalías en la orden de trabajo; conservar la relación con la fuente visual.
 - **Estado:** omisión documental confirmada por texto e imagen; sin cambios HTML/CSS/JS. Cotejo limitado al PDF auxiliar disponible; DOCX Parte III aún inaccesible desde GitHub.
+
+
+### MAN-UX-AUD-033 — inspección exterior del vehículo incompleta en M3
+- **Archivo afectado:** `modulos/modulo3.html`, apartado «Inspección Física del Exterior del Vehículo».
+- **Fuente cotejada:** `Modulo 1.pdf`, página impresa 31 (página 11 del archivo), sección 10.2 e infografía.
+- **Hallazgo:** el texto de M3 menciona carrocería, faros delanteros/traseros, retrovisores, insignias y llantas/repuesto. La fuente visual amplía la inspección a parabrisas delantero y trasero, VIN, defensas, guardafangos, copas, esquinas del vehículo, paneles de carrocería y sus rayones/golpes, además de luces de freno y reversa. Estos puntos no aparecen como verificaciones explícitas en el texto actual de M3.
+- **Impacto:** el técnico puede realizar una inspección exterior parcial y dejar sin registrar daños o componentes que la fuente considera relevantes antes de la instalación.
+- **Acción requerida:** completar la lista de verificación exterior según los elementos identificados en la fuente, separar identidad/VIN de condición física cuando corresponda y asociar el registro de hallazgos a la orden de trabajo.
+- **Estado:** discrepancia de cobertura confirmada por texto e infografía; sin cambios HTML/CSS/JS. Cotejo limitado al PDF auxiliar; DOCX Parte III aún inaccesible.
