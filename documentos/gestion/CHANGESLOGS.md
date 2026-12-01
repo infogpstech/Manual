@@ -355,3 +355,6 @@
 
 
 | 2026-12-01 | `modulos/modulo3.html`, `modulos/modulo4.html`, `modulos/modulo5.html`, `modulos/modulo7.html`; matriz | MAN-CP-UX-AUD-056 / MAN-UX-IMG-056 | Auditoría de recursos: 72 referencias de imagen revisadas, todas con ruta existente; 8 imágenes informativas sin atributo alt en M3/M4/M7. Iconos de advertencia con alt vacío tratados como decorativos. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`, `modulos/modulo2.html`, `modulos/modulo6.html`, `modulos/modulo8.html`, `modulos/modulo9.html`, `modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-057 / MAN-UX-IMG-057 | Inventario estático M1–M10 completado: 89 referencias img, 0 rutas rotas, 8 imágenes informativas sin alt en M3/M4/M7; sin validación de navegador. Sin cambios funcionales. |

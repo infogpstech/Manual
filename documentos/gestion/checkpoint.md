@@ -318,3 +318,11 @@
 - Fecha: 2026-12-01. Se verificaron 72 referencias de imagen en M3, M4, M5 y M7 contra el árbol de la rama; todas las rutas existen.
 - Se identificaron 8 imágenes informativas sin atributo alt: M3 (2), M4 (5), M7 (1). M5 no presenta imágenes informativas sin alt. Iconos de advertencia con alt vacío se mantienen como decorativos cuando el aviso textual acompaña.
 - Sin modificaciones HTML ni recursos. Siguiente: completar auditoría de imágenes en M1/M2/M6/M8/M9/M10 y revisar presentación responsive/semántica en navegador cuando haya entorno.
+
+
+### MAN-CP-UX-AUD-057 — inventario estático de imágenes M1–M10
+- Fecha: 2026-12-01. Se revisaron etiquetas img de los diez módulos HTML.
+- Total: 89 referencias, todas con rutas existentes; ocho imágenes informativas sin atributo alt, concentradas en M3 (2), M4 (5) y M7 (1). Los iconos de warning con alt vacío se consideran decorativos si el texto de aviso está presente.
+- M6/M8/M10 no contienen etiquetas img; M1/M2/M9 no presentan alt ausente.
+- Inventario estático completo; no equivale a validación de carga en navegador ni revisión visual responsive. Sin modificaciones HTML.
+- Siguiente: auditar jerarquía de encabezados, estructura semántica y enlaces internos en M1–M10; luego ejecutar pruebas automatizadas disponibles.

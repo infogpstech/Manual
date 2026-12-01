@@ -767,3 +767,15 @@ Higiene/limpieza no localizada en M2 ni M4–M10 durante la búsqueda actual. Ma
 | M7 | 7 | 7 | 1 (línea 157) | Agregar alt descriptivo al esquema del relé |
 
 Todas las rutas anteriores existen en el árbol de la rama. Alt vacío en iconos de advertencia se considera intencionalmente decorativo mientras el aviso esté disponible en texto.
+
+
+## MAN-CP-UX-AUD-057 — inventario estático de imágenes M1–M10
+| Módulos | Imágenes | Rutas rotas | Sin atributo alt | Observación |
+|---|---:|---:|---:|---|
+| M1 | 1 | 0 | 0 | Warning icon con alt vacío |
+| M2 | 15 | 0 | 0 | Dos warning icons con alt vacío |
+| M6/M8/M10 | 0 | 0 | 0 | Sin etiquetas img |
+| M9 | 1 | 0 | 0 | Warning icon con alt vacío |
+| M3/M4/M5/M7 | 72 | 0 | 8 | Hallazgos detallados en MAN-CP-UX-AUD-056 |
+
+Total auditado M1–M10: 89 referencias img, todas con ruta existente; 8 imágenes informativas sin atributo alt, concentradas en M3/M4/M7. Verificación estática de rutas; navegador pendiente.

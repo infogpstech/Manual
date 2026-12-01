@@ -57,3 +57,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - M3/M4/M5/M7: 72 referencias, 72 rutas existentes.
 - 8 imágenes informativas sin atributo alt: M3 (2), M4 (5), M7 (1). M5: ninguna; iconos de advertencia con alt vacío son decorativos.
 - **Siguiente:** revisar M1/M2/M6/M8/M9/M10 y luego pruebas visuales/responsive en navegador. Sin cambios HTML.
+
+
+## MAN-CP-UX-AUD-057 — inventario de imágenes M1–M10
+- 89 referencias img, todas con ruta existente; 8 imágenes informativas sin alt (M3 2, M4 5, M7 1). M6/M8/M10 sin imágenes; M1/M2/M9 sin alt ausente.
+- Inventario estático completo; navegador pendiente.
+- **Siguiente:** auditoría de jerarquía de encabezados, semántica y enlaces internos M1–M10; pruebas automatizadas disponibles.

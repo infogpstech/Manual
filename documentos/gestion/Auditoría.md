@@ -1355,3 +1355,16 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **M5:** todas las imágenes revisadas tienen atributo alt; M5 tiene dos iconos de advertencia con alt vacío.
 
 **Impacto:** barrera de accesibilidad para imágenes informativas sin texto alternativo. **Estado:** hallazgos de auditoría; no se modificaron recursos ni HTML.
+
+
+### MAN-UX-IMG-057 — cierre del inventario estático de imágenes M1–M10
+**Archivos revisados:** `modulos/modulo1.html`, `modulos/modulo2.html`, `modulos/modulo6.html`, `modulos/modulo8.html`, `modulos/modulo9.html`, `modulos/modulo10.html`.
+
+- M1: 1 imagen, ruta existente, 0 sin atributo alt; icono warning con alt vacío.
+- M2: 15 imágenes, rutas existentes, 0 sin atributo alt; 2 iconos warning con alt vacío.
+- M6, M8 y M10: sin referencias img en el HTML inspeccionado.
+- M9: 1 imagen, ruta existente, 0 sin atributo alt; icono warning con alt vacío.
+- No se detectaron rutas de imagen rotas en los módulos revisados.
+- Sumado al inventario MAN-UX-IMG-056, quedan revisados M1–M10: M3 (2), M4 (5) y M7 (1) conservan ocho imágenes informativas sin atributo alt. Los alt vacíos de iconos de advertencia se consideran decorativos si el aviso textual acompaña.
+
+**Estado:** inventario estático completo de etiquetas img en M1–M10. No incluye validación visual en navegador, carga real de red, ni verificación de contraste/resolución.
