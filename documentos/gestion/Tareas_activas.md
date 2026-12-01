@@ -794,7 +794,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-TOOLS-003 — recuperar el multímetro digital en M5
 - **Fase:** cotejo editorial y recuperación de figura.
-- **Estado:** subfase textual 003A en implementación; subfase visual 003B pendiente.
+- **Estado:** subfase textual 003A completada y revisada; subfase visual 003B pendiente.
 - **Hallazgo:** el DOCX Parte I, capítulo III, incluye el multímetro digital como primera herramienta; M5 muestra el probador de línea y herramientas manuales, pero omite el multímetro y su figura.
 - **Alcance 003A:** añadir una descripción general segura del multímetro digital en «Herramientas y Equipo de Medición» de M5; mantener el probador de línea y herramientas existentes.
 - **Alcance 003B:** incorporar la figura original image13.png cuando se confirme su procedencia/derechos y se resuelva la transferencia del archivo binario. No duplicar image14.jpeg, ya cubierta por el probador existente.
