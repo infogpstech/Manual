@@ -1092,3 +1092,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Se identificaron 10 iconos `warning_icon.png` con alt vacío en M1, M2, M3, M4, M5 y M9; alt vacío es correcto si el icono es redundante y decorativo porque el texto de advertencia comunica el contenido. Confirmar que los contenedores no dependan solo del icono.
 - ID duplicados: ninguno detectado en M1–M10 en revisión estática.
 - Conteo anterior de M1 imágenes resultó incompleto; se aclara que no debe utilizarse como cifra fiable de imágenes totales. No se modificó HTML.
+
+
+### MAN-UX-AUD-018 — preferencia de movimiento y desplazamiento JS
+- Se revisaron las llamadas `scrollIntoView({behavior:'smooth'})` en `navigation.js` y `openSection` en `main.js`.
+- El JS solicita desplazamiento suave explícitamente sin consultar `prefers-reduced-motion`; el CSS desactiva `html` smooth scroll y transiciones, pero no controla explícitamente el parámetro de comportamiento de estas llamadas.
+- **Riesgo de accesibilidad:** usuarios que solicitan movimiento reducido podrían recibir scroll animado al abrir temas o navegar por hash. Resolver con helper que consulta media preference o behavior auto y probar en modo normal/reducido.
+- No se modificó JS. Revisión estática únicamente.
