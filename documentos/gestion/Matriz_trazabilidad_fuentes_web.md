@@ -346,3 +346,16 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | M1 sin coincidencia en Parte I, líneas revisadas | Comandos SMS APN/SERVER/REPORT, A-GPS, LBS detallado, magnitudes, PWM y Add-a-Fuse universal | M1 | Fuente pendiente | Buscar procedencia en Partes II–VII/fichas OEM; no considerar comandos universales |
 
 **Discrepancia editorial:** fuente ©2026 vs tabla/footer M1 2025; M1 tiene numeración de glosario inconsistente y texto con erratas.
+
+
+### MAN-SRC-011-F — Parte I: modelos y pinouts frente a M2
+| Fuente | Evidencia | Web | Estado | Acción |
+|---|---|---|---|---|
+| Parte I, 139–150 | Capacidades y criterio de unidad obsoleta | M2 arquitectura/modelos | Parcial | Separar capacidades por modelo y criterios de soporte/reemplazo |
+| Parte I, 153–164 | GV300W/GV310LAU, 16 pines, 8–36 V | M2 indica 8–36 V; etiquetas visuales parecen 8–32 V | Contradicción crítica | Confirmar ficha OEM y revisión exacta antes de publicar rango |
+| Parte I, imágenes 6–7 | Etiquetas GV310LAU/GV300W y pines | M2 usa tabla genérica GV300 | Parcial / validación | Comparar etiquetas, color, pinout y rango por unidad |
+| Parte I, imagen 11 | GV58LAU: naranja IN1/OUT3, amarillo OUT2, verde OUT1, blanco IGN, negro GND, rojo VIN | M2 fija naranja pánico, amarillo apertura, verde bloqueo | Parcial / configuración | Documentar que IO puede ser programable y validar configuración real |
+| Parte I, imagen 12 | GV75W con 11 conductores identificados | M2 solo enumera rojo/negro/blanco/azul | Parcial | Documentar conductores no usados/aislamiento y funciones de todos los pines |
+| Parte I, texto 171–175 e imagen 12 | GV75W impermeable y pinout | M2 afirma IP67 y recomienda eliminar conector | Validación OEM crítica | Confirmar IP67 y prohibir modificación de conector sin instrucción del fabricante |
+| M2, advertencia de conexión | Conectar negativo primero | No se localizó en texto Parte I | Sin fuente | Validar secuencia por modelo/OEM |
+| Parte I, imagen 14 | Probador incandescente | M5/M7 y procedimientos de prueba | Riesgo | Limitar uso por circuito y herramienta aprobada |
