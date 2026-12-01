@@ -377,3 +377,13 @@
 - Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009A/.
 - No se modificaron assets ni módulos. MAN-UX-RECEPTION-IMG-009 continúa abierta.
 - Próximo: revisar los medios restantes y decidir qué figuras faltantes se recuperan, sin inventar assets ni redistribuir datos personales.
+
+
+### MAN-CP-UX-RECEPTION-IMG-009B — inspección de WMF/EMF/WDP
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se convirtieron copias de trabajo para inspeccionar image18.wmf, image21.emf y hdphoto1.wdp–hdphoto3.wdp; los originales se conservaron intactos.
+- image18.wmf muestra llave/encendido y tablero; image21.emf muestra selector de cambios; hdphoto1.wdp es una foto de relé distinta del Bosch ya publicado; hdphoto2.wdp coincide con warning_icon.png; hdphoto3.wdp duplica el formulario de recepción ya publicado en m1_inspeccion_de_vehiculo_5.png.
+- No se agregaron assets ni se modificaron módulos. Se mantienen pendientes las figuras originales sin equivalente exacto, sujetas a permisos y transferencia binaria.
+- Respaldos exactos de documentación previa en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009B/.
+- MAN-UX-RECEPTION-IMG-009 continúa abierta; no se ejecutó QA navegador ni Beta.
+- Siguiente: evaluar si las figuras fuente sin equivalente (infografías de recepción/identidad, llave/encendido, pedal, selector y relé) deben integrarse o si el texto/figuras actuales cubren el propósito; confirmar permisos y disponibilidad de carga binaria.
