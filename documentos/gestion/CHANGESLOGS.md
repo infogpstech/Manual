@@ -340,3 +340,6 @@
 
 
 | 2026-12-01 | Library `Modulo 1.pdf` pp. 7–17 y presentaciones Módulo 1 | MAN-CP-UX-AUD-051 / MAN-SRC-M1-001 | Cotejo parcial de fuente accesible: se registran contradicción Smart Key, ambigüedad de posición de transmisión, probador de línea como estimación de voltaje y numeración 10.2 sin 10.1 visible. Sin correcciones; revisión técnica/OEM y verificación visual pendientes. |
+
+
+| 2026-12-01 | Library `Modulo 1.pdf` pp. 9–17, imágenes renderizadas; matriz de trazabilidad | MAN-CP-UX-AUD-052 / MAN-SRC-M1-002 | Cotejo visual: se confirma numeración 10.2 sin 10.1 visible, jerarquía inadecuada de 4.4, discrepancia Smart Key y hallazgos técnicos sobre voltaje/SRS. Sin correcciones; validación OEM y fuente editable pendientes. |

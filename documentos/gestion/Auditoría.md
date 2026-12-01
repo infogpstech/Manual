@@ -1293,3 +1293,16 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 **Cotejo con presentaciones:** las presentaciones de protocolo/recepción mantienen correspondencia temática con los apartados de orden de trabajo, inspección interior/exterior y comunicación (págs. impresas 21–32). La presentación preinstalación resume voltaje, baterías, relé y tipos de cables; se debe conservar la discrepancia del probador de línea como hallazgo, no convertir el resumen en validación técnica.
 
 **Estado:** hallazgos registrados; no corregidos en la fuente ni en el manual web. Los puntos 1–3 son bloqueantes para publicación técnica hasta revisión OEM/experta. No se ejecutó validación visual de figuras en esta pasada.
+
+
+### MAN-SRC-M1-002 — hallazgos adicionales del cotejo visual de páginas 29–37
+**Fuente:** Library `Modulo 1.pdf`, páginas PDF 9–17 (paginación impresa 29–37); se inspeccionaron imágenes renderizadas de las páginas 27–37.
+
+1. **Jerarquía incorrecta del apartado 4.4 (p. 37):** “Higiene y Limpieza Durante y Después de la Instalación” está numerado como subapartado de “4. Tipos de Cables en los arneses eléctricos de los vehículos”. El contenido no pertenece a esa clasificación. Requiere reorganización estructural y renumeración coordinada con las secciones posteriores.
+2. **Numeración 10.2 confirmada visualmente (p. 31):** el encabezado de inspección exterior pasa directamente a 10.2, sin 10.1 visible. Cotejar contra el original editable para determinar si falta contenido o solo el número.
+3. **Diagrama de encendido confirma discrepancia (p. 27):** la imagen del paso 4 dice dos pulsaciones del botón push-start; el párrafo debajo indica una pulsación. La presentación de recepción resume la secuencia sin resolver el número de pulsaciones. Hallazgo técnico bloqueante, pendiente OEM.
+4. **Instrumentación/voltaje (p. 34):** la imagen del tacómetro muestra un indicador de voltaje y el texto lo describe como lectura precisa; en el mismo bloque se recomienda inferir voltaje por brillo del probador de línea. Separar medición cuantitativa de observación luminosa no cuantitativa. Revisión técnica pendiente.
+5. **Advertencia de cables SRS y conectores amarillos (p. 36):** se verificó visualmente la advertencia sobre conectores amarillos y cables trenzados. Mantener como advertencia preventiva, pero evitar convertir el color en criterio universal; confirmar terminología y excepciones con documentación OEM.
+6. **Correspondencia visual:** las páginas 29–32 muestran controles de funciones, interior/exterior y comunicación; las páginas 33–37 muestran baterías, voltaje, relé, tipos de cable e higiene. No se detectó ausencia total de ilustraciones principales, pero no se validaron resolución de origen, derechos/licencias ni correspondencia por modelo.
+
+**Estado:** cotejo visual de páginas 27–37 realizado. Hallazgos registrados, no corregidos. Bloqueantes técnicos: Smart Key, posición de transmisión, voltaje/probador y advertencias SRS. Editoriales: 10.2 sin 10.1 visible y 4.4 mal jerarquizado.

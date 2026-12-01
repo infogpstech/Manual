@@ -282,3 +282,11 @@
 - Hallazgos `MAN-SRC-M1-001`: discrepancia Smart Key (una vs dos pulsaciones), ambigüedad transmisión neutral/Parking, uso del brillo del probador como estimación de voltaje, numeración 10.2 sin 10.1 visible.
 - No se modificó contenido. Los puntos técnicos quedan bloqueados hasta validación OEM/experta; figuras no verificadas visualmente.
 - Siguiente: continuar cotejo del contenido accesible del Módulo 1, comprobar correspondencia completa con presentaciones y verificar figuras; buscar fuentes de los módulos restantes. Auditoría abierta.
+
+
+### MAN-CP-UX-AUD-052 — cotejo visual complementario Módulo 1
+- Fecha: 2026-12-01. Se inspeccionaron imágenes renderizadas de las páginas PDF 7–17 (impresas 27–37).
+- Se confirmó visualmente la discrepancia Smart Key (una vs dos pulsaciones), el encabezado 10.2 sin 10.1 visible y la ubicación impropia del apartado 4.4 Higiene dentro de Tipos de Cables.
+- Se amplió el hallazgo de voltaje/probador de línea y la advertencia SRS/conectores amarillos; requieren revisión técnica/OEM.
+- Matriz actualizada con trazabilidad por página. No se modificó contenido fuente/web. Auditoría continúa.
+- Siguiente: continuar cotejo de apartados disponibles del Módulo 1 y localizar fuentes restantes; no dar por resueltos los bloqueantes técnicos.

@@ -25,3 +25,10 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Registrar `MAN-SRC-M1-001`: discrepancia Smart Key (1 vs 2 pulsaciones), ambigüedad transmisión neutral/Parking, brillo de probador de línea usado como indicio de voltaje, numeración 10.2 sin 10.1 visible.
 - **Estado:** hallazgos; sin corrección. Puntos técnicos bloqueados para revisión OEM/experta. Figuras pendientes de verificación visual.
 - **Siguiente:** cotejo restante y figuras Módulo 1; seguir localizando fuentes de módulos II–VII.
+
+
+## MAN-CP-UX-AUD-052 — cotejo visual complementario Módulo 1
+- Se inspeccionaron imágenes renderizadas de páginas impresas 27–37.
+- `MAN-SRC-M1-002`: 4.4 Higiene está mal jerarquizado bajo Tipos de Cables; 10.2 aparece sin 10.1; el diagrama Smart Key confirma 2 pulsaciones frente a 1 en el párrafo; voltaje/probador y SRS requieren validación técnica.
+- Matriz de trazabilidad actualizada por página.
+- Estado: auditoría, sin correcciones. Siguiente: continuar cotejo y búsqueda de fuentes restantes.

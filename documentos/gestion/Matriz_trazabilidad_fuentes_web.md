@@ -710,3 +710,15 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 
 ## MAN-CP-UX-AUD-049 — mapa de prioridad y dependencia
 Consolidación en `Consolidacion_prioridades_UX.md`. Se mantiene abierto el cotejo DOCX II–VII, validación OEM/técnica y pruebas de navegador; no se presume aceptación.
+
+
+## MAN-CP-UX-AUD-052 — trazabilidad del cotejo visual Módulo 1
+| Fuente | Páginas impresas | Evidencia revisada | Hallazgo | Estado |
+|---|---:|---|---|---|
+| Library: `Modulo 1.pdf` | 27 | Texto e imagen renderizada | Smart Key: una pulsación en párrafo y dos en diagrama; posición neutral/Parking debe aclararse | Bloqueante técnico, revisión OEM |
+| Library: `Modulo 1.pdf` | 29–32 | Imágenes renderizadas | Inspección de funciones, interior/exterior y comunicación; encabezado 10.2 sin 10.1 visible | Parcial, verificar fuente editable |
+| Library: `Modulo 1.pdf` | 33–34 | Imágenes renderizadas | Diagramas serie/paralelo; indicador de voltaje y brillo de probador usados como referencias | Revisión técnica pendiente |
+| Library: `Modulo 1.pdf` | 35–36 | Imágenes renderizadas | Coaxial, fibra óptica, cables comunes y advertencia de SRS/conectores amarillos | Revisión OEM pendiente |
+| Library: `Modulo 1.pdf` | 37 | Imagen renderizada | Higiene y limpieza numerada 4.4 dentro del apartado de tipos de cables | Corrección editorial estructural pendiente |
+
+Las presentaciones de Módulo 1 se usaron como apoyo temático. No resuelven las discrepancias técnicas detectadas. No se presume que esta fuente corresponda a las partes II–VII del documento maestro.
