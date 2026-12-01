@@ -169,3 +169,7 @@
 | 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-008 | Registrado cotejo pendiente de diagnóstico, seguridad HV, particularidades por modelo/año y navegación de retorno. |
 
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-008 | Añadida trazabilidad específica para diagnóstico GNSS/celular, alto voltaje, parabrisas térmico, notas OEM y enlaces de retorno de módulos 8–10; páginas/figuras exactas quedan pendientes de cotejo. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-009 | Registrada brecha del módulo 8 frente al material ampliado de descarga de batería; se documentaron discrepancias de medición y validaciones pendientes. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-009 | Añadido cotejo de fuente primaria, mediciones, comportamiento de batería interna y diagnóstico externo. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-009 | Añadidas filas para consumo GPS, batería interna, consumo parasitario, prueba temporal y alternador. |
