@@ -2563,3 +2563,12 @@ Se decodificaron localmente cuatro QR del DOCX Parte V. Todos contienen destinos
 - image12.png → https://www.youtube.com/watch?v=qtF-RcteLsk&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=2
 - image29.png → https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6
 **Decisión:** no insertar los QR ni sus enlaces todavía. Se requiere comprobar que cada vídeo sigue disponible, corresponde al tema cercano del manual y está autorizado para distribución interna. Conservar los enlaces exactos como evidencia de origen, sin acortar ni reescribir destinos.
+
+
+## MAN-UX-TOOLS-DETAIL-007 — cobertura de uso correcto y precauciones en herramientas M5 — 2026-12-01
+| Fuente / archivo | Sección | Hallazgo | Dependencias | Impacto |
+|---|---|---|---|---|
+| Manual Borrador_parte II.docx.txt | Herramientas: desarmadores, navaja/cutter, pelacables y remachadora | La fuente contiene función en campo, uso correcto y precauciones para cada herramienta. | DOCX Parte II, líneas de contenido 1–109. | Contenido formativo sobre manejo seguro y prevención de daños que no se encuentra desarrollado en M5. |
+| modulos/modulo5.html | 38–104 | M5 describe las cuatro herramientas, pero omite la mayoría de los apartados de uso correcto y precauciones: selección de tamaño/cavidad, fuerza controlada, prevención de cortes a arneses y conductores, inspección de filamentos y calidad del crimpeado. | M5 blob cdc34271f74f29273bce366b814ca4bfd3cdc565. | La explicación actual identifica las herramientas, pero no comunica los cuidados básicos de uso que sí están en la fuente. |
+
+**Alcance autorizado:** añadir bloques breves de «Uso correcto» y «Precauciones» para desarmadores, cutter, pelacables y remachadora, basados únicamente en la fuente. Mantener la descripción existente y los recursos visuales. No añadir técnicas nuevas ni instrucciones eléctricas. Reforzar la advertencia de no cortar profundamente guardas/arneses sin conocer la ubicación del cableado, no usar herramientas metálicas sobre acabados visibles sin protección, no dañar filamentos y no reutilizar terminales crimpeados. La sección del multímetro queda fuera de esta tarea.
