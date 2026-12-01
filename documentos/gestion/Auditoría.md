@@ -1991,3 +1991,15 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Texto visible normalizado idéntico; secuencia de imágenes, enlaces e IDs idéntica antes/después.
 - No se modificó CSS, contenido, activos ni otros contenedores.
 - Code Review y Pages build pendientes.
+
+
+### MAN-UX-SEM-124 — Code Review de limpieza de contenedores
+- Commit revisado: 208d6061d17c682a71985a184b8815fb8e508807.
+- Blocking issues: ninguno.
+- Non-blocking: ninguno funcional.
+- Nitpick: quedan líneas en blanco con espacios donde estaban los contenedores; no afectan el DOM ni la presentación, se pueden limpiar en una futura normalización de formato.
+- Diff funcional: únicamente tres elementos `.text-block` vacíos eliminados (M2 1, M5 2).
+- Comparación contra blobs de respaldo: texto visible, src, href e IDs preservados.
+- CSS y activos sin cambios. No se alteró el espaciado de los enlaces back-to-top ni de las imágenes.
+- GitHub Pages build/deploy run 46723172392: success.
+- **Resultado:** Code Review favorable. No requiere cambios funcionales.

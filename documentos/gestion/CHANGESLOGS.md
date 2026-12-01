@@ -551,3 +551,6 @@
 
 
 | 2026-12-01 | modulos/modulo2.html, modulos/modulo5.html, Auditoría.md, Plan_implementacion_UX024.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-123 / MAN-UX-SEM-123 | Se eliminan tres contenedores text-block vacíos en M2/M5; se preservan texto, imágenes, enlaces, IDs y CSS. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX024.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-124 / MAN-UX-SEM-124 | Code Review favorable de la eliminación de tres bloques vacíos; GitHub Pages build/deploy success. |

@@ -416,7 +416,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-SEM-080 — limpieza de contenedores vacíos
-- **Estado:** tres contenedores vacíos eliminados y verificados estáticamente en MAN-123; Code Review pendiente. Activos conservados; tracklink_logo queda asociado a MAN-UX-AUD-039.
+- **Estado:** completada; tres contenedores eliminados, pruebas estáticas y Code Review favorables (MAN-123/MAN-124). Activos conservados; tracklink_logo queda asociado a MAN-UX-AUD-039.
 - Verificar si los `.text-block` vacíos de M2 línea 300 y M5 líneas 166/289 generan espaciado requerido o son residuos de edición.
 - Si son redundantes, eliminarlos con respaldo y comparación; preservar la separación visual con CSS/márgenes existentes, sin introducir estilos no relacionados.
 

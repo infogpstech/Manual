@@ -1,10 +1,3 @@
-### MAN-CP-UX-AUD-094 — verificación de uso de openSection
-- Fecha: 2026-12-01. Se buscó `openSection(` en index.html, M1–M10 y los tres scripts compartidos.
-- Resultado: solo aparece la definición en `main.js`; no hay invocaciones desde el HTML/JS actual.
-- **Corrección de alcance:** el scroll suave de `openSection` no se activa en el flujo actual. Se conserva como deuda preventiva/dead code, no como defecto de runtime reproducido. El uso activo de scroll suave sin reduced-motion está en `navigation.js:navigateToHash`.
-- **Siguiente:** decidir en revisión de código si se conserva y adapta `openSection` o se elimina como función sin uso; no priorizarlo sobre el camino activo de navegación.
-
-
 ### MAN-CP-UX-AUD-095 — smoke test HTTP del sitio compilado
 - Fecha: 2026-12-01. Se levantó servidor HTTP local sobre el artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare con la rama actual confirma que solo cambiaron documentos de gestión.
 - Index + M1–M10: 11/11 HTTP 200.
@@ -291,3 +284,13 @@
 - CSS, activos y demás contenedores sin cambios.
 - Code Review y Pages build pendientes.
 - Siguiente: revisar diff, completar Code Review y comprobar GitHub Pages build/deploy.
+
+
+### MAN-CP-UX-AUD-124 — Code Review de contenedores vacíos
+- Fecha: 2026-12-01. Commit revisado: 208d6061d17c682a71985a184b8815fb8e508807. Rama: redesign/manual-ux-2026-11-30.
+- Code Review favorable: cero blocking issues y cero non-blocking funcionales.
+- Único nitpick: líneas en blanco con espacios residuales; sin efecto DOM/visual.
+- Texto visible, src, href e IDs preservados; CSS y activos sin cambios.
+- GitHub Pages build/deploy run 46723172392: success.
+- MAN-UX-SEM-080 queda completada (implementación, pruebas estáticas y revisión).
+- Siguiente: continuar con auditoría P2 de tablas responsive/contraste de estados secundarios; prueba visual real permanece condicionada a navegador autorizado.
