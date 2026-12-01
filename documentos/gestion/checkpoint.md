@@ -596,3 +596,12 @@
 - **Limitación:** no hay búsqueda web disponible; no se inventan fuentes OEM. Navegador real no ejecutado.
 - **Sin cambios de producto:** no se modificaron HTML, CSS, JS ni fuentes.
 - **Siguiente:** continuar Partes II–III: formularios, recepción, inspección, testigos, comunicación con cliente; contrastar cada elemento con M3/M5 y recursos gráficos.
+
+
+### MAN-CP-SRC11-008 — recepción, inspección y preinstalación
+- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
+- **Avance:** cotejadas Parte II líneas 133–168 y Parte III líneas 1–86 contra M3; localizadas páginas PDF 30, 32 y 37.
+- **Hallazgos:** M3 no incluye teléfono de contacto, formulario ControlCar ni higiene/limpieza; hay discrepancia de numeración; «tacómetro» mal usado como indicador de voltaje; brillo de probador no mide voltaje; tipos de cable no deben identificarse solo por aspecto/tacto; falta detalle para automática/híbrida/EV.
+- **Imágenes:** dos imágenes M3 sin alt inspeccionadas: dos relés con tensiones nominales diferentes y diagrama coaxial/fibra; contenido técnico por validar.
+- **Sin cambios:** M3, CSS, JS y fuentes no modificados.
+- **Siguiente:** continuar inspección visual de medios Parte II–III y cotejo de preinstalación/arnés/relé.
