@@ -246,3 +246,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_3.md, checkpoint.md | MAN-SRC-011-N | Registro de cierre de revisión textual de M3: exterior, comunicación, autorización, secuencia y dos imágenes sin alt. Sin cambios al módulo. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-014 | Inventario estructural estático de M1–M10 (encabezados, acordeones, imágenes, alt); no se modificaron módulos. |
