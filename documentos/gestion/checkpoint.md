@@ -392,3 +392,11 @@
 - Batería y cables sensibles se tratan también en M5/M7; revisar consistencia/duplicación. Higiene/limpieza continúa como posible omisión, no confirmada.
 - Brillo del probador de línea como indicio de voltaje requiere validación técnica. Smart Key continúa pendiente.
 - Sin cambios HTML. Siguiente: cotejar detalle de M3 con diapositivas de presentación 2, revisar exactitud de M3/M5 y confirmar higiene/limpieza en fuentes y módulos restantes.
+
+
+### MAN-CP-UX-AUD-067 — recepción e inspección interior en M3
+- Fecha: 2026-12-01. Cotejadas diapositivas 6–8 de presentación 2, PDF pp. impresas 26–29 y M3 líneas 174–248.
+- M3 cubre parcialmente la lista interior: no explicita empaques de puertas, tapicería del techo ni palanca de cambios. La presentación 2 pide revisar transmisión en neutral o P; M3 solo menciona neutral para vehículos mecánicos y no explicita P para automáticos.
+- Testigos, funciones eléctricas e inspección exterior sí aparecen en M3; no se clasifican como ausentes.
+- Smart Key sigue pendiente por contradicción de la fuente PDF; no inferir solución sin fuente OEM.
+- Sin cambios HTML. Siguiente: revisar texto de recepción/orden y correspondencia de figuras; luego preparar tarea atómica para completar lista interior y aclarar la condición de transmisión tras validación técnica.

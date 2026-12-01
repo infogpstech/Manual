@@ -385,3 +385,6 @@
 
 
 | 2026-12-01 | `modulos/modulo3.html` líneas 175–306; M5/M7; fuentes PPTX/PDF Módulo 1 | MAN-CP-UX-AUD-066 / MAN-SRC-066 | Rectificación de cotejo: M3 sí contiene voltaje 12/24 V, baterías, verificación en cabina, relé, testigos, funciones, inspección y comunicación. Se sustituye conclusión incorrecta de CP-053; sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo3.html` líneas 174–248; fuentes PPTX/PDF Módulo 1 | MAN-CP-UX-AUD-067 / MAN-SRC-067 | Cotejo detallado detecta lista interior parcial (empaques de puertas, techo y palanca no explicitados) y falta de posición P para automáticos en M3. Smart Key continúa contradictorio en PDF. Sin cambios HTML. |

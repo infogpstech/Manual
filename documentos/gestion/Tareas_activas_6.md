@@ -117,3 +117,10 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - M3 sí contiene voltaje 12/24 V, baterías serie/paralelo, verificación de cabina y selección de relé (184–207), además de testigos, funciones, inspección y comunicación (211–306). Rectifica CP-053.
 - Batería/cables sensibles reubicados también en M5/M7; armonizar sin duplicar. Higiene/limpieza posible omisión pendiente. Probador de línea y Smart Key requieren validación técnica.
 - **Siguiente:** cotejar presentación 2 con detalle M3 y continuar revisión de contenido técnico sin modificarlo.
+
+
+## MAN-CP-UX-AUD-067 — detalle de recepción M3
+- Lista de inspección interior parcial: faltan referencias textuales a empaques de puertas, tapicería del techo y palanca de cambios (M3 242–248).
+- Presentación 2 pide neutral o P; M3 solo menciona neutral para mecánicos. Revisar condición P para automáticos con criterio técnico.
+- Smart Key sigue bloqueado por discrepancia de fuente PDF. Sin cambios HTML.
+- **Siguiente:** cotejar orden/recepción y figuras; preparar corrección atómica tras validar procedimiento.

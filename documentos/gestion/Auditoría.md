@@ -1460,3 +1460,14 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Riesgos técnicos no resueltos:** la fuente y M3 presentan el brillo del probador de línea como indicio de voltaje (M3 línea 201); requiere revisión técnica antes de mantenerlo como método de selección. La discrepancia Smart Key de la fuente sigue pendiente de resolver.
 
 **Estado:** rectificación documental; no se modificó HTML. La trazabilidad de la corrección se conserva sin borrar hallazgos previos.
+
+
+### MAN-SRC-067 — detalle de inspección interior y secuencia de encendido
+**Fuentes:** `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx`, diapositivas 6–8; `Modulo 1.pdf`, páginas impresas 26–29; `modulos/modulo3.html`, líneas 174–178 y 238–248.
+
+- **Inspección interior parcial:** la presentación 2 enumera tablero, paneles/cubiertas, empaques de puertas, asientos/alfombrado, consola central, tapicería del techo, palanca de cambios y parabrisas interior. M3 líneas 242–248 menciona plásticos/paneles, parabrisas, asientos/tapizados, kit de herramientas y repuesto, pero no explicita todos los componentes enumerados (en especial empaques de puertas, tapicería del techo y palanca de cambios). El bloque requiere completar la lista y no asumir que las fotografías sustituyen instrucciones textuales.
+- **Posición de transmisión:** M3 línea 174 indica neutral en vehículos mecánicos, pero no explicita posición P para automáticos. La presentación 2 diapositiva 8 pide neutral o P. Confirmar el procedimiento seguro y ajustar la instrucción según transmisión; no dejar la condición ambigua.
+- **Smart Key:** la fuente PDF mantiene discrepancia entre párrafo y diagrama sobre una/dos pulsaciones. La presentación 2 recuperada no resuelve esa contradicción. Mantener bloqueado hasta fuente OEM o revisión experta.
+- **Testigos/funciones/exterior:** M3 sí incorpora el listado visual de testigos y funciones eléctricas y el resumen de inspección exterior; no se clasifican como ausentes.
+
+**Impacto:** omisión de puntos de inspección interior y posible ambigüedad operativa en selección de posición de transmisión. **Estado:** auditoría; no se modificó M3.

@@ -864,3 +864,14 @@ Búsquedas dirigidas a partes II–VII no localizaron presentaciones/documentos 
 | Higiene/limpieza | No localizada en módulos revisados | Posible omisión, no confirmada |
 
 Se corrige la conclusión de CP-053: no afirmar que M3 carece del bloque de preinstalación; la versión web sí lo contiene.
+
+
+## MAN-CP-UX-AUD-067 — cotejo detallado de recepción M3
+| Fuente / requisito | M3 | Estado |
+|---|---|---|
+| Inspección interior: tablero, paneles, empaques de puertas, asientos/alfombrado, consola, techo, palanca y parabrisas | Líneas 242–248 cubren parte de la lista | Parcial; faltan referencias explícitas a empaques, techo y palanca |
+| Encendido con transmisión en neutral o P | Línea 174 solo menciona neutral para mecánicos | Parcial; falta P para automáticos según presentación 2 |
+| Testigos del tablero | Líneas 211–218 e imagen | Presente |
+| Funciones eléctricas | Líneas 221–234 e imágenes | Presente visualmente; revisar descripción textual |
+| Inspección exterior y registro | Líneas 276–294 | Presente |
+| Smart Key | PDF pp. 28–29 con contradicción | Pendiente fuente OEM; presentación 2 no la resuelve |
