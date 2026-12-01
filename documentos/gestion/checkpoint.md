@@ -1,18 +1,3 @@
-### MAN-CP-SRC11-010 — corte, relés, motocicletas y periféricos
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Avance:** leídas Partes IV–VI; cotejo inicial contra M4/M7/M9/M10.
-- **Hallazgos:** riesgos de prueba de corte con motor en marcha; corte de bomba/ignición/Push Start/BCM/CDI; uso de probador en circuitos sensibles; fusible 10A+ sin dimensionamiento; pestillo simulado con desarmador; contradicción 85/86; lista de vehículos restringidos sin año/versión; confusión GNSS vs 2G.
-- **Bloqueo:** no editar ni publicar procedimientos de corte/inmovilización hasta validación OEM, política de operación segura y aprobación técnica.
-- **Sin cambios:** no se modificó M4, M7, M9, M10 ni fuentes.
-- **Siguiente:** inspección visual de diagramas de Partes IV–VI y continuar cotejo de recursos gráficos de Partes II–III.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-011 — Parte III, recepción y preinstalación
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Fuente:** PDF recortado de 17 páginas, numeración impresa 21–37; M3 blob 697f3098379e6728f5a164221a7ae829cb035a29.
@@ -310,3 +295,12 @@
 - **Sin cambios funcionales:** no se modificó HTML/CSS/JS.
 - **Pruebas:** inspección estática de `modulos/modulo5.html`; no se ejecutó navegador.
 - **Siguiente:** continuar cotejo de Parte III/IV y revisar jerarquía completa de secciones y subsecciones antes de proponer correcciones.
+
+
+### MAN-CP-UX-AUD-039 — revisión cruzada de módulos M4–M10
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Avance:** relectura estática de contenido, encabezados, acordeones e imágenes de M4, M6, M7, M8, M9 y M10.
+- **Resultado:** hallazgos previos reconfirmados; no se generó ID nuevo para evitar duplicados. M4 pinout/secuencia; M6 paneles/estructura; M7 relé 85/86; M8 cobertura diagnóstica; M9 seguridad HV/casos especiales; M10 referencias OEM.
+- **Limitación:** no se logró extraer contenido verificable de DOCX Partes II–VII a través de GitHub. No se ejecutó navegador.
+- **Sin cambios funcionales:** HTML/CSS/JS intactos.
+- **Siguiente:** recuperar extracción documental verificable y continuar trazabilidad completa fuente→módulo.
