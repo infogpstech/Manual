@@ -373,3 +373,17 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Parte II, 90–118 | Crimpadora/remachadora | M5 | Parcial | Cotejar matriz/terminal/calibre, retención y protección |
 | Parte II, 119–132 | Kit e inventario logístico | M5 encabezado «Otros materiales utilizados» sin desarrollo | Ausente/parcial | Incorporar checklist si la fuente aprobada lo confirma |
 | README / alcance del proyecto | Herramientas avanzadas (osciloscopio, scanner, Power Probe, cautín, pistola calor, pinza amperimétrica) | No localizadas como desarrollo en M5 ni menciones en todos los HTML, salvo referencias dispersas | Fuente pendiente | Buscar en Partes III–VII u otras fuentes autorizadas; no asumir cobertura |
+
+
+
+### MAN-GOV-001 — gestión documental y evidencia de aceptación
+| Archivo | Requisito / afirmación | Verificación | Estado |
+|---|---|---|---|
+| NORMAS_DESARROLLO.md | Auditoría, no modificar código, respaldos, Code Review, pruebas, changelog | Leído completo | Cumplimiento en fase de auditoría |
+| Normas_repositorio.md | Plan, checkpoint, continuidad, límite 10,000 caracteres | Leído completo | Ruta documentacion/ difiere de documentos/gestion/ |
+| Tareas_activas.md | Máximo 10,000 caracteres por archivo | 41,860 caracteres | Se continúa en Tareas_activas_2.md |
+| Tareas_activas_2.md | Máximo 10,000 caracteres por archivo | 9,905 caracteres | Siguiente registro en Tareas_activas_3.md |
+| checkpoint.md | Máximo 30 registros recientes | Se encontraron 31; archivado MAN-CP-SRC2-005 | 30 registros activos + histórico |
+| README.txt | Checklist de objetivos y estado del proyecto | Todas las 18 secciones están marcadas [x], pero hay brechas auditadas y pruebas no ejecutadas | Estado de checklist no acreditado; revisar contra evidencia |
+| README.txt | Responsive/navegación/10 módulos | No se ejecutó navegador real en esta sesión | Pruebas pendientes |
+| Validación OEM | Datos eléctricos, pinouts, relés, SRS, HV y batería | No hay herramienta web disponible en sesión | Pendiente de ficha oficial/aprobación técnica |
