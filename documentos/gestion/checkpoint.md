@@ -1,16 +1,3 @@
-### MAN-CP-SRC11-007 — herramientas y preparación logística
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Avance:** cotejadas Parte I líneas 176–224 y Parte II líneas 1–132 con M5; búsqueda estática de multímetro/probador en los diez HTML.
-- **Hallazgos:** M5 incluye cinco categorías de herramientas, pero no desarrolla multímetro ni inventario logístico; fuente tiene método de corriente incompleto y ambigüedad sobre uso de probador incandescente.
-- **Pendientes:** inspeccionar los 33 medios de Parte II, mapear kit logístico, validar instrumentos y revisar herramientas avanzadas de README contra fuentes.
-- **Sin cambios:** ningún HTML ni archivo de fuente modificado.
-
-
-
-
-
-
-
 ### MAN-CP-GOV-001 — normas, README y control de tareas
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Normas:** NORMAS_DESARROLLO.md, Normas_repositorio.md y README.txt leídos completos.
@@ -325,3 +312,14 @@
 - **Pruebas:** búsqueda textual en diez módulos y cotejo de texto/imagen PDF. Sin navegador real.
 - **Limitación:** DOCX Parte III sigue inaccesible desde GitHub; se usa PDF auxiliar.
 - **Siguiente:** continuar con revisión del flujo de entrega, y luego verificar título de portada y tarea de alineación en diferentes tamaños mediante inspección estática; beta real pendiente.
+
+
+### MAN-CP-UX-AUD-035 — verificación estática del título de portada
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tareas:** MAN-UX-011 y MAN-UX-AUD-035.
+- **Resultado:** H1 en `index.html` conserva dos líneas y la regla final de `style.css` centra el texto; se detectaron redefiniciones repetidas de `.cover-copy h1`/subtítulo en líneas 53–65 y 97–102.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificó HTML/CSS/JS.
+- **Pruebas:** revisión estática de markup y cascada CSS; no se ejecutó navegador ni se generaron capturas.
+- **Pendientes:** consolidación de reglas y validación visual en escritorio, tablet y móvil.
+- **Siguiente:** continuar cotejo de M3 con fuente y luego ampliar revisión de navegación/UX, sin cerrar auditoría hasta disponer de evidencia visual.
