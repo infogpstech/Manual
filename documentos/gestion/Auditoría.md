@@ -1065,3 +1065,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Los conteos son una señal de consistencia editorial, no una evaluación de contenido completa ni una prueba visual. M3/M4/M7 déficits de alt ya documentados. M6/M8/M9/M10 presentan una estructura escasa que exige contrastar cobertura y navegación. El extractor reportó para M1 una sola imagen en el conteo aunque el módulo contiene referencias visuales fuera del patrón simple; validar el conteo antes de conclusiones.
 - Revisión del índice: títulos largos o que absorben texto de sección, diferencias de granularidad y módulos de alcance desigual; no homogeneizar solo por conteo, sino por claridad, continuidad y estructura de aprendizaje.
 - Sin cambios a los módulos. Navegador, validación móvil real, lector de pantalla y verificación de enlaces/recursos pendientes.
+
+
+### MAN-UX-AUD-015 — enlaces internos de retorno a índice sin destino
+- Verificación estática de referencias `href/src` de M1–M10 contra el árbol completo de archivos de la rama: 16 enlaces a `#intro_manual_borrador_i` no encuentran ID/name en los módulos ni en `index.html`.
+- Afecta M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1), M9 (2); M1/M6/M10 no reportaron ese destino.
+- `navigation.js` intercepta únicamente enlaces generados dentro del TOC; el enlace de retorno del contenido no se intercepta ni resuelve el hash inexistente. La navegación de retorno falla o queda sin destino.
+- Se verificaron las referencias externas de archivo (href/src relativo) de los diez módulos frente al árbol; no se reportaron recursos inexistentes, con el hallazgo de anchors separado. La verificación no incluye ejecución/browser ni recursos externos de red.
+- **Acción:** sustituir el destino por ruta real del índice, preferiblemente `../index.html` desde módulos o ancla existente; verificar desde cada página y en móvil. Sin edición aún.
