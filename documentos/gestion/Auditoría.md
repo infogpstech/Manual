@@ -787,3 +787,42 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - **Imagen 23:** lámina comparativa de familias de fusibles (Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi y PAL). La identificación visual es útil como orientación, pero revisar denominación, escala y compatibilidad con el portafusible; no inferir amperaje ni aplicación por tamaño/color únicamente.
 - **Resultado de la inspección:** los 23 recursos se visualizaron en una hoja de contacto; se inspeccionaron individualmente los recursos de micrófono, parlante, pinout, periféricos, sondeo, etiqueta GV58LAU, montaje, ilustraciones de encendido y fusibles. Queda pendiente asociar cada imagen a su anclaje/párrafo exacto del DOCX y verificar legibilidad en la página original. No se añadió alt ni se sustituyó ningún recurso.
 - **Estado:** hallazgos añadidos a MAN-SRC-011-B; ningún HTML ni fuente fue modificado.
+
+
+
+### MAN-SRC-011-C — cotejo de pruebas, entrega, desinstalación, reactivación y diagnóstico (Parte VII)
+
+**8.1–8.9 Pruebas posteriores a la instalación (DOCX líneas 142–366)**
+- 8.1 (144–155): pruebas manuales de alimentación, ignición, bloqueo, apertura y pánico. Se prescribe un probador de línea con bombilla incandescente y una punta metálica. Riesgo: no se delimitan las señales/circuitos donde ese instrumento está permitido ni las exclusiones para módulos electrónicos, SRS, CAN/LIN o líneas de baja tensión. No publicar como método universal; exigir diagrama y método OEM, herramienta adecuada y prevención de cortocircuito.
+- 8.2 (156–165): conexión y puesta en marcha, estados de LED verde/rojo/azul y condición de servicio Tracklink/ControlCar. Los estados/tiempos y la instrucción de no encender el vehículo hasta que el LED azul llegue a cierto estado deben verificarse por modelo, firmware y servicio; «tiempo prudente» no es criterio medible.
+- 8.3 (166–203): OT, IMEI/SIM, funciones y fotos por servicio. Hay errores editoriales («En la Formulario», referencia cruzada posiblemente incorrecta a Unidad IV sección 1.2) y la frase «ubicación donde quedó instalado y oculto» necesita política de privacidad y control de acceso a fotografías. Las evidencias con IMEI/SIM, ubicación de GPS y micrófono son datos sensibles operativamente; usar solo canales corporativos autorizados, retención definida y permisos.
+- 8.4 (204–227): pruebas con monitoreo, envío de fotos/mensajes por WhatsApp, Telegram o llamada. No se limita a canales corporativos aprobados ni define tratamiento de identificadores e imágenes. Error de redacción «ubicació» (línea 213) y ejemplo con puntuación/capitalización incorrecta (216). Debe quedar trazable quién confirma, qué pruebas se ejecutan y cómo se registra el resultado.
+- 8.5 (228–246): ocultamiento/aseguramiento. Debe equilibrarse discreción con accesibilidad de mantenimiento; no autorizar ubicaciones en zonas de airbag, calor, humedad, movimiento o sin acceso futuro. Relacionar con imágenes 1–2 y 16.
+- 8.6 (247–254): protección de unidad y arnés; cotejar cada condición y material recomendado con las fotos y especificaciones de equipo.
+- 8.7 (255–270): reinstalación de paneles/componentes; verificar conectores, fijaciones, clips y ausencia de ruidos/holguras, incluyendo controles de sistemas afectados.
+- 8.8 (271–304): checklist de verificación post instalación con pruebas manuales, dispositivo/componentes, paneles, limpieza. Hay solapamiento con 8.1 y 8.9; decidir si se trata de checklist de cierre o repetir pruebas, sin eliminar criterios.
+- 8.9 (305–366): requisitos de instalación en norma y criterio de aceptación. Incluye seguridad/funcionamiento, instalación eléctrica, arnés, GPS/accesorios, integridad, pruebas, documentación, limpieza y aceptación. Debe convertirse en lista verificable con resultado/observación/responsable, no solo resumen narrativo.
+
+**VIII Desinstalación (DOCX líneas 367–464; PDF páginas 104–107)**
+- 1.1–1.11 cubren localización, uso de OT/fotos, identificación de conexiones, accesorios, retiro, restauración de circuitos, consulta, pruebas posteriores, registro, fotos, notificación y cierre. No se encontró flujo equivalente completo en módulos 1–10. La instrucción de seguir el cableado del botón de pánico para localizar equipo discreto exige que la empresa documente autorización de acceso y que el personal solo intervenga equipos del servicio autorizado; no debe normalizar búsqueda/manipulación no autorizada.
+- La restauración de circuitos es un punto crítico: no cortar por color/ubicación; identificar antes y documentar; prueba de funcionamiento original y confirmación con monitoreo. Debe tener límites claros para escalar si no se identifica un circuito con certeza.
+
+**IX Reactivación (DOCX líneas 465–481; PDF página 108)**
+- Diferencia unidad descontinuada (reemplazo) y vigente (reprogramación por asistente/autorizado); incluye excepción de reemplazo de unidad vigente por unidad REC bajo autoridad. No existe flujo web completo. Definir matriz de autoridad, compatibilidad, trazabilidad IMEI/SIM, estado del servicio, pruebas y actualización documental. Corregir referencia cruzada que apunta a «Unidad IX, Revisión por Falla» si se confirma error editorial; no renumerar sin índice aprobado.
+
+**X Revisiones por falla (DOCX líneas 482–901; PDF páginas 109–115)**
+- 1.1 (unidad no ubica) desglosa unidad descontinuada, dañada y sin alimentación; 1.2 (saltos/retrasos) desglosa programación, cobertura/infraestructura y falla física. M8 solo contempla «Sin GPS» y «No reporta», sin estas causas ni criterios de descarte.
+- 2 (fallas de instalación) y 3 (reclamos del cliente) incluyen no arranca, ruido de relay, funcionalidades, movimiento con motor apagado y botón de pánico. Se debe auditar cada causa/solución. La desconexión del GPS y prueba de arranque (líneas 599–621) requiere procedimiento autorizado y condiciones controladas, especialmente si el circuito de bloqueo está implicado.
+- Se duplica el número 2.4: «El Relay Produce Ruido…» y «Problemas con funcionalidades adicionales» (líneas 562 y 578). Hay un punto vacío en la lista de diagnóstico de periféricos (línea 588/589). No corregir numeración hasta definir estructura maestra.
+- En «vehículo aparece en movimiento» (635–644) se menciona el cable blanco y pin 85 del relay; debe cotejarse con la contradicción de pines 85/86 de M7 y con el diagrama aplicable, no universalizar.
+- El bloque de batería (662–901) contiene mediciones, comparaciones, umbrales y prueba temporal ya registrados en MAN-SRC-011. Se añade que el criterio ±0,60 mA es internamente contradictorio (784); la desconexión 24–48 h (827–829) puede alterar configuración/módulos; los valores de carga y consumo se subordinan a OEM. La prueba temporal de ignición (786–801) puede alterar reportes/alertas contratados.
+- Las tres tablas de líneas 903–924 requieren validación de fórmula/unidad y advertencias sobre carácter ilustrativo. En la tabla de 180 mA vs 35 mA, la diferencia observada puede reflejar módulos despiertos por la instalación y no el consumo directo del GPS.
+
+**Cobertura web verificada**
+- M8 contiene una sola tabla con dos filas y no desarrolla los apartados X.1–X.3.4b.
+- M4 incluye un apartado de calidad/entrega, pero no sustituye el checklist detallado 8.1–8.9 ni la documentación específica por servicio.
+- M6 no presenta procedimiento completo de reinstalación y verificación post-desmontaje.
+- M7 tiene contenido parcial de relés/identificación, pero mantiene la contradicción de 85/86 y no sustituye diagnóstico/validación OEM.
+- M9/M10 no incorporan procedimientos completos de desinstalación/reactivación ni diagnóstico.
+
+**Resultado:** cotejo de texto de Parte VII ampliado a 1–901 y tablas 903–924; inspección de recursos visuales inicial completada. No se editó el sitio. Sigue pendiente validar referencias cruzadas, tablas/imágenes contra su posición exacta y resolver versión aprobada PDF/DOCX.
