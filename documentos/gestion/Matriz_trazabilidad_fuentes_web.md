@@ -507,3 +507,10 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | M10 | 3 | 0 | 0 | Particularidades OEM escasas |
 
 *Conteo automatizado preliminar no validado visualmente.
+
+
+### MAN-UX-AUD-015 — anclas de retorno
+| Enlace | Módulos | Conteo | Estado | Acción |
+|---|---|---:|---|---|
+| `#intro_manual_borrador_i` | M2, M3, M4, M5, M7, M8, M9 | 16 | Destino inexistente en módulos e índice | Enlace a índice real o ancla confirmada |
+| Recursos relativos `href/src` | M1–M10 | — | No se detectaron rutas de archivo ausentes en tree estático | Pendiente browser/network |
