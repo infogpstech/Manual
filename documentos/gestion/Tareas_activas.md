@@ -431,3 +431,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Registrar inmediatamente los listeners esenciales de toggle, Escape/cierre y navegación antes de esperar los fetch de módulos.
 - Evaluar carga progresiva del TOC y timeout/aviso por módulo, evitando bloquear el menú por una sola respuesta lenta.
 - Medir en navegador con red lenta y una ruta de módulo fallida; verificar que el panel abre y cierra mientras carga el índice.
+
+
+### MAN-UX-TEST-084 — conseguir entorno autorizado para UX013-C/D
+- **Estado:** bloqueado por política del entorno de navegador local; deployment de Pages sí completó.
+- Ejecutar pruebas de navegación, hash, historial, fetch, viewports, teclado, foco, Escape, clic exterior y consola solo cuando exista un navegador/host autorizado.
+- No intentar eludir la política que bloquea localhost ni declarar resultados basados en el deployment.

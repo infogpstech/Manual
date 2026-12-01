@@ -1613,3 +1613,9 @@ Se comprobaron los 30 botones `.accordion` de M1–M10: todos tienen un elemento
 
 ### MAN-UX-PERF-083 — inicialización diferida por carga de módulos
 En `navigation.js`, el callback `DOMContentLoaded` espera `Promise.all` de fetch de los módulos antes de registrar listeners de toggle, TOC, teclado, resize, hashchange y popstate. El catch evita rechazo no controlado, pero no evita que una solicitud lenta retrase la interacción inicial. **Impacto potencial:** menú y navegación no responden hasta completar todas las cargas. No se midió tiempo real. Sin cambios JS.
+
+
+### MAN-UX-TEST-084 — despliegue y disponibilidad de navegador
+- GitHub Pages run `46705837660`, commit `3787fc127be8aa5cc514ee7b650638af9302dc0d`: build/deploy concluido con éxito. Esto no ejecuta validaciones UX ni tests de interfaz.
+- Se intentó abrir el artifact estático en Chromium local; el navegador bloqueó `127.0.0.1` por política de la organización. La carga desde archivo local tampoco permitió completar la prueba.
+- No se realizaron pruebas de navegador. No se sortearon las restricciones. UX013-C/D siguen pendientes de entorno autorizado.

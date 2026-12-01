@@ -1063,3 +1063,14 @@ La adyacencia es correcta; la relación ARIA sigue incompleta por falta de IDs.
 | Error fetch | catch devuelve null y se muestra role=status | Manejo de error presente, sin timeout explícito |
 
 Pendiente desacoplar controles y validar con red lenta.
+
+
+## MAN-CP-UX-AUD-084 — estado de validación
+| Elemento | Evidencia | Resultado |
+|---|---|---|
+| GitHub Pages | Run 46705837660, commit 3787fc1… | Build/deploy success |
+| Pruebas UX automáticas | No hay suite/configuración; workflow solo Pages | No ejecutadas |
+| Chromium local | Política bloquea 127.0.0.1; archivo local no permitió prueba completa | Bloqueado |
+| UX013-C/D | Navegación, viewport, foco, teclado y consola | Pendiente de entorno autorizado |
+
+No interpretar el deployment como aprobación funcional.

@@ -436,3 +436,6 @@
 
 
 | 2026-12-01 | `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-083 / MAN-UX-PERF-083 | Revisión del orden de inicialización: Promise.all de fetch precede al registro de listeners del menú y navegación; se registra riesgo de demora con solicitudes lentas. Sin cambios JS; medición en navegador pendiente. |
+
+
+| 2026-12-01 | GitHub Actions Pages run 46705837660; artifact github-pages; Plan UX013 | MAN-CP-UX-AUD-084 / MAN-UX-TEST-084 | Pages build/deploy exitoso para commit 3787fc1…; intento de navegador local bloqueado por política organizacional. No se ejecutaron pruebas UX ni se sortearon restricciones. |
