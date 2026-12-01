@@ -724,3 +724,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Riesgos:** no interpretar corte como apagado seguro durante marcha; ubicaciones de circuito no universales; validar SRS/HV y OEM antes de desmontar/intervenir.
 - **Sin cambios:** no se modificó HTML ni fuentes.
 - **Siguiente:** inspeccionar diagramas y recursos visuales de Parte III/IV y continuar cotejo de relés y cortes sin omitir subapartados.
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-SRC11-010 — corte, relés, motocicletas y periféricos
+- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
+- **Avance:** leídas Partes IV–VI; cotejo inicial contra M4/M7/M9/M10.
+- **Hallazgos:** riesgos de prueba de corte con motor en marcha; corte de bomba/ignición/Push Start/BCM/CDI; uso de probador en circuitos sensibles; fusible 10A+ sin dimensionamiento; pestillo simulado con desarmador; contradicción 85/86; lista de vehículos restringidos sin año/versión; confusión GNSS vs 2G.
+- **Bloqueo:** no editar ni publicar procedimientos de corte/inmovilización hasta validación OEM, política de operación segura y aprobación técnica.
+- **Sin cambios:** no se modificó M4, M7, M9, M10 ni fuentes.
+- **Siguiente:** inspección visual de diagramas de Partes IV–VI y continuar cotejo de recursos gráficos de Partes II–III.
