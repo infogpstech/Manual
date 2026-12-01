@@ -52,4 +52,4 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Dependencia:** MAN-UX-RECEPTION-IMG-009 sigue abierta por derechos de uso y carga binaria; no bloquea esta corrección editorial independiente.
 
 - **Resultado:** los cuatro ordinales y sus cuatro data-toc-label quedan alineados; comparación inversa PASS, secuencia h2 1–8, 0 IDs duplicados, HTML balanceado y Code Review favorable.
-- **Commit funcional:** pendiente de registrar en el checkpoint de cierre inmediato.
+- **Commit funcional:** `9d092019a8a1c71effbcd73e6a1bdf51f00b4f12`.

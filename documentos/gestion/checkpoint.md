@@ -1,22 +1,5 @@
 
 
-### MAN-CP-UX-AUD-151 — GitHub Pages y estado de M3/M4
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- GitHub Pages run 46740883106, commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787: build/deploy SUCCESS.
-- El commit 226253dbfa938eb07dc04968a1b34ca26396d298 añade únicamente documentación; no cambia los módulos.
-- MAN-UX-EDT-141 y MAN-UX-EDT-142: implementación y revisión estática completadas; Pages SUCCESS; prueba real de navegador responsive/teclado sigue pendiente.
-- Sin prueba visual afirmada. main permanece intacta.
-
-
-### MAN-CP-UX-AUD-152 — inicio de triage no invasivo M8
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 9ecffbf5aeca8517110bd67b542a407ed9f1cc97.
-- Tarea MAN-UX-EDT-143 / UX038, subfase M8 de MAN-UX-CONT-089.
-- M8 actual: tabla con dos síntomas; Parte VII añade flujo general y otros síntomas de instalación/servicio.
-- Respaldo exacto M8: blob edd42d335e336298392c93bc72ee5c87fc104ff9.
-- Exclusiones: sin pasos de corte, relay, fusibles, restauración de circuitos, corriente en serie, alimentación temporal por ignición o procedimientos de batería hasta revisión técnica. No usar ±0,60 mA como umbral universal.
-- Sin cambios HTML. Siguiente: incorporar flujo de triage no invasivo y tabla por síntoma, luego comparar y revisar.
-
-
 ### MAN-CP-UX-AUD-153 — triage no invasivo M8
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 16fc2c17847c038eb76d9da43443361f0fa00438.
 - M8 incorpora flujo inicial de seis pasos y tabla con ocho síntomas/primeras verificaciones seguras.
@@ -273,3 +256,11 @@
 - Comparación inversa contra respaldo exacto: PASS. Secuencia h2 1–8; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - No se ejecutó navegador real ni Beta. QA responsive/teclado se mantiene para la etapa global final.
 - MAN-UX-EDT-147 implementada; MAN-UX-RECEPTION-IMG-009 sigue abierta por permisos y transferencia binaria de imágenes.
+
+
+### MAN-CP-UX-EDT-147-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-EDT-147: 9d092019a8a1c71effbcd73e6a1bdf51f00b4f12.
+- M3 mantiene la secuencia de encabezados h2 1–8; cuatro data-toc-label coinciden con sus encabezados visibles. Comparación inversa, IDs, balance HTML y Code Review estático PASS.
+- MAN-UX-EDT-147 completada en código y revisión estática. QA responsive/teclado real permanece en la etapa global final.
+- Próxima tarea no bloqueada: continuar la auditoría editorial de M3/M4 y el cotejo de imágenes de Parte II; MAN-UX-RECEPTION-IMG-009 queda abierta hasta autorización de derechos y carga binaria verificable.

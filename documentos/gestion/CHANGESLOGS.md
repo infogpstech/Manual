@@ -715,3 +715,5 @@
 | 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-EDT-147/, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX042.md, checkpoint.md | MAN-CP-UX-EDT-147-START / MAN-UX-EDT-147 | Inicio auditado de normalización de ordinales principales M3; respaldo exacto creado. Sin cambios funcionales en este commit. |
 
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX042.md, checkpoint.md | MAN-UX-EDT-147 | Se normalizan cuatro ordinales principales y sus data-toc-label en M3; comparación inversa PASS, secuencia h2 1–8, IDs únicos, HTML balanceado y Code Review estático favorable. |
+
+| 2026-12-01 | checkpoint.md, Tareas_activas_6.md, CHANGESLOGS.md | MAN-CP-UX-EDT-147-CLOSE | Se registra el SHA funcional 9d092019a8a1c71effbcd73e6a1bdf51f00b4f12 y se conserva checkpoint.md en el límite normativo de 30 registros recientes. |
