@@ -29,3 +29,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Resolver contradicciones técnicas con fuente OEM/validación interna; no inventar ni editar procedimientos riesgosos.
 - Corregir links/alt/estructura editorial únicamente después de confirmar destino/imagen y respaldo.
 - Auditoría real de Android, navegador escritorio, zoom, lector de pantalla y WCAG sigue pendiente por ausencia de entorno de prueba.
+
+
+## MAN-UX-AUD-017 — accesibilidad de imágenes
+- Ocho imágenes técnicas/documentales carecen de alt (M3:2, M4:5, M7:1); inspeccionar antes de describir. Diez iconos de warning con alt vacío se consideran decorativos si redundantes al texto. IDs duplicados no detectados en módulos. Conteo M1 anterior descartado como incompleto.
