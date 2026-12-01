@@ -681,3 +681,17 @@ Se crearon siete copias exactas de los HTML previos a la normalización alt en d
 - El módulo contiene 16 imágenes; cinco carecen de atributo alt: `m2_empalmes_3.png`, `m2_empalmes_6.png`, `m2_uso_de_terminales_remachables_2.png`, `m2_uso_de_terminales_remachables_4.png` y `m2_uso_de_terminales_remachables_7.png`.
 - Las cinco imágenes están asociadas respectivamente a la demostración del empalme Wester Short, encintado del arnés, remachado de terminales y conexiones a chasis/batería. Esta relación contextual no basta para redactar descripciones visuales precisas; deben inspeccionarse los archivos gráficos antes de añadir alt.
 - No se modificó módulo 4. Se mantiene pendiente la inspección de imágenes, cotejo con fuente y verificación de secuencia. Las referencias a calibre, conexiones a batería/chasis y empalmes deben permanecer sin cambios hasta cotejo técnico.
+
+### MAN-SRC-006 — módulos 5 y 6: continuidad editorial y alcance de desmontaje
+#### Módulo 5
+- La revisión de continuidad detecta bloques de texto sin jerarquía semántica: «Técnicas en la utilización de herramientas», «Identificación de Cables», «Cable de Fibra Óptica» y «Cables Eléctricos Comunes» aparecen como texto corrido en lugar de encabezados diferenciados.
+- Se detecta una frase interrumpida por una imagen entre dos contenedores: el primer bloque termina en «un cable que no era nuestra» y el siguiente comienza «intención cortar…». Debe reconstruirse el párrafo y decidir la posición de la figura sin perder su relación con la explicación.
+- Hay contenedores .text-block vacíos y encabezados «Otras Herramientas» / «Otros materiales utilizados» sin desarrollo textual inmediato. No se eliminaron ni completaron hasta verificar si las imágenes siguientes corresponden a esos apartados y cotejar la fuente.
+- Se detecta una afirmación general que propone identificar cables por apariencia y tacto. Debe matizarse con el procedimiento de identificación y documentación del vehículo; no basta el color, textura o tipo de conector para autorizar una prueba o intervención. Se deja pendiente validación técnica.
+- No se aplicaron cambios adicionales: una edición semántica automática no superó las comprobaciones de coincidencia exacta y se descartó antes de escribir archivos.
+#### Módulo 6
+- El archivo contiene solo tres apartados desplegables: herramientas de desmontaje (6.1), procedimiento general (6.2) y prevención de daños estéticos (6.3), con listas breves y sin figuras.
+- El procedimiento cubre inspección visual, aplicación de fuerza y desconexión de periféricos, pero no desarrolla criterios de parada ante resistencia, registro/organización de sujetadores, protección de conectores, secuencia por modelo ni comprobación final de ajuste/ruidos. Se registra como brecha potencial, pendiente cotejo con la fuente original.
+- El texto «Nunca utilice desarmadores metálicos» es una regla absoluta; validar si la fuente establece excepciones y reforzar el uso de herramienta apropiada según el tipo de fijación. No se cambia sin cotejo.
+- La frase «daños estéticos irreparables» resulta categórica y «grillos» es coloquial; proponer redacción más clara en la próxima revisión editorial.
+- Módulo 6 no contiene imágenes ni atributos alt que auditar.
