@@ -221,3 +221,8 @@
 | 2026-11-30 | documentos/gestion/Auditoría.md | MAN-GOV-001 | Documentadas discrepancias entre checklist README y cobertura real, rutas normativas, límites de pruebas e investigación externa. |
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-GOV-001 | Añadida matriz de verificación normativa y evidencia de aceptación. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-GOV-001 | Guardado control de normas, README, tareas y archivo histórico.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-I | Añadido cotejo de recepción, OT, inspección interior/exterior, comunicación, preinstalación, baterías, tipos de cables y limpieza frente a M3. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-I | Añadidas filas de trazabilidad de recepción, inspección y preinstalación; documentadas brechas de M3. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-I | Registrado avance de Parte II–III y tareas para formularios, medios y validación de mediciones. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-008 | Guardado cotejo de recepción, inspección y preinstalación; M3 sin cambios.
