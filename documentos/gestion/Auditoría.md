@@ -1106,3 +1106,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Resultado: 29 acordeones totales; el extractor no detectó pares cuestionables (cada control parece seguido por un panel en estructura textual). Conteos: M1 3, M2 4, M3 1, M4 4, M5 4, M6 3, M7 5, M8 1, M9 2, M10 3.
 - Este resultado no valida comportamiento de apertura, cierre, focus, altura, contenido dinámico ni compatibilidad DOM real; parser/regex aproximado y browser tests pendientes.
 - Sin cambios de código.
+
+
+### MAN-UX-AUD-020 — jerarquía de encabezados y navegación semántica
+- Extracción estática de encabezados h1–h6 en los diez módulos detecta inconsistencias significativas: sidebar h2 «Contenido del manual» precede al h1 del módulo en DOM; M2, M3, M4 y M7 saltan de h1 a h3; M5 y M8 saltan de h1 a h4. M7 usa h5 en subtítulos; M3 combina h4 con texto descriptivo largo dentro de encabezados; M5 títulos h4 sin niveles h2/h3.
+- M6/M9/M10 tienen estructura muy escasa (2 headings incluyendo h1/h2 sidebar) y el contenido parece dominado por acordeones no representados en jerarquía heading (confirmar visualmente/semánticamente).
+- El panel lateral y los encabezados de contenido forman un orden de headings potencialmente confuso para navegación por lector de pantalla. Separar landmarks y estructurar headings de forma consistente (sidebar headings no deben distorsionar la jerarquía del contenido principal).
+- La extracción detecta saltos; no prueba necesariamente todos los errores DOM ni evaluación WCAG.
+- Sin cambios a HTML; browser/lector de pantalla pendientes.
