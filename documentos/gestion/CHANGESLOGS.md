@@ -189,3 +189,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-B | Añadido inventario individual de los 23 medios DOCX con contenido visible y acciones de validación. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-B | Registrado avance de inspección visual de 23 imágenes y pendientes de relación imagen-párrafo y validación OEM. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-002 | Guardado avance de inspección visual de medios y riesgos asociados; sin modificaciones de HTML. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-C | Documentado cotejo detallado de pruebas 8.1–8.9, desinstalación VIII, reactivación IX y fallas X; registrados riesgos de probador, privacidad de formularios/fotos y discrepancias de numeración. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-C | Desglosada trazabilidad de Parte VII por rangos 144–924; identificadas brechas de pruebas, cierre, desinstalación, reactivación y diagnóstico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-C | Registrado cotejo detallado de Parte VII y acciones derivadas para M4/M6/M7/M8/M9/M10. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-003 | Guardado avance de cotejo de pruebas, desinstalación, reactivación y diagnóstico; HTML sin modificaciones. |
