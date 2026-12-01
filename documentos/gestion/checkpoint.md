@@ -1,16 +1,3 @@
-### MAN-CP-SRC11-013 — revisión final de M3: exterior y comunicación
-- **Fecha:** 2026-11-30. Se revisó el final de M3, inspección exterior, comunicación de resultados, firma y punto de inicio.
-- **Hallazgos:** imágenes 21/22 sin alt; lista exterior (carrocería, faros, retrovisores, insignias, llantas y repuesto) concatenada; informe/contacto/firma en párrafo; el flujo inicial adelanta instalación y comandos antes de finalizar la recepción; falta un registro claro de autorización/traspaso.
-- **Sin cambios:** no se editó M3; imágenes requieren inspección visual y el orden requiere cotejo con fuente continua.
-- **Continuación:** completar matriz de cobertura de Partes II–VI y visuales, resolver trazabilidad, revisar consistencia entre módulos, recursos, referencias y pruebas; mantener validaciones técnicas/OEM bloqueadas.
-
-
-
-
-
-
-
-
 ### MAN-CP-UX-AUD-014 — inventario estructural M1–M10
 - **Fecha:** 2026-11-30; análisis estático de los diez módulos de la rama de trabajo.
 - **Resultados:** M3 22 imágenes/2 sin alt; M4 16/5 sin alt; M7 7/1 sin alt. M6, M8, M9 y M10 tienen estructura relativamente escasa (M6 3 acordeones/2 headings; M8 1 acordeón; M9 2 acordeones; M10 3 acordeones), requiriendo cotejo de cobertura, no necesariamente expansión por conteo.
@@ -287,3 +274,10 @@
 - Se reconfirmaron 16 enlaces con hash `#intro_manual_borrador_i` desde M2, M3, M4, M5, M7 y M9 que no apuntan a un destino local en esas páginas; corresponden al hallazgo previo MAN-UX-AUD-015. No duplicar registro.
 - Los diez módulos y portal no presentan IDs duplicados en HTML estático. Los IDs generados dinámicamente por navegación son asignados a botones acordeón y no se comprobaron mediante navegador.
 - Sin hallazgo nuevo en esta pasada; no cambios funcionales. Próximo: cotejar navegación de retorno y enlaces externos, luego retomar disponibilidad de fuente editorial DOCX.
+
+### MAN-CP-UX-AUD-043 — revisión de enlaces externos y navegación de retorno
+- **Fecha:** 2026-12-01. Inspección estática del portal y M1–M10.
+- No se encontraron enlaces externos en las etiquetas `a` de estos archivos ni enlaces con `target="_blank"` que requieran revisión de `rel`.
+- Los enlaces visibles de navegación de retorno se dirigen al portal principal; sin hallazgo nuevo.
+- La inspección no incluye enlaces dinámicos, iframe, URLs de scripts/estilos, ni validación de respuesta HTTP en red. No se realizaron pruebas en navegador.
+- Sin cambios funcionales. Continuar auditoría de cobertura de contenido y recuperar fuente editorial primaria legible.
