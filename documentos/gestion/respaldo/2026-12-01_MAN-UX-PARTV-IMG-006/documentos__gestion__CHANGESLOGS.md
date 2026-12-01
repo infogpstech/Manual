@@ -1,0 +1,690 @@
+# REGISTRO DE CAMBIOS (CHANGELOGS)
+
+| Fecha | Archivo Modificado | Líneas Afectadas | Descripción Técnica Objetiva |
+|-------|--------------------|------------------|------------------------------|
+| 2025-05-22 | index.html | 50-150 | Redise&ntilde;o profesional de portada y tabla de control de versiones. |
+| 2025-05-22 | index.html | 280-320 | Inserci&oacute;n de Secci&oacute;n 5: Fundamentos de Electr&oacute;nica. |
+| 2025-05-22 | index.html | 1450-1550 | Implementaci&oacute;n de Secciones 17-21 (CAN/LIN, H&iacute;bridos, Diagn&oacute;stico, Calidad, Casos). |
+| 2025-05-22 | index.html | Global | Adici&oacute;n de navegaci&oacute;n interna 'Volver al &Iacute;ndice' en todos los paneles. |
+| 2025-05-22 | README.txt | Global | Actualizaci&oacute;n de checklist de tareas completadas. |
+| 2025-07-05 | Project | Global | Modularizaci&oacute;n del manual en 10 archivos HTML independientes. |
+| 2025-07-05 | style.css | Global | Creaci&oacute;n de hoja de estilos centralizada y responsiva. |
+| 2025-07-05 | modulo5.html | Expansion | Adici&oacute;n de riesgos t&eacute;cnicos por desconexi&oacute;n de bater&iacute;a. |
+| 2025-07-05 | modulo4.html | Expansion | Adici&oacute;n de fundamentos contra el uso de soldadura en automotriz. |
+| 2025-07-05 | modulo7.html | Expansion | Gu&iacute;as paso a paso para identificaci&oacute;n de se&ntilde;ales IGN/START/Push. |
+| 2025-08-31 | Presentaciones/Capacitacion_Tecnica_GPS.html | Global | Creaci&oacute;n de la presentaci&oacute;n de capacitaci&oacute;n t&eacute;cnica para instaladores GPS de TRACKLINK Honduras con los 13 temas requeridos, logo oficial y retirado del cuestionario. |
+| 2025-08-31 | Presentaciones/Capacitacion_Tecnica_GPS.html | 255 | Reemplazo de imagen de Tema 3 a m1_inspeccion_de_vehiculo_4.png (Formulario de Orden de Trabajo TRACKLINK). |
+| 2025-09-01 | Presentaciones/Plantilla.html | 180, 184, 192, 408 | Corrección de rutas de imágenes relativas y actualización de pie de página e identidad corporativa a TRACKLINK Honduras. |
+
+
+## Registro de rediseño — 2026-11-30
+| Fecha | Archivos | Cambios / verificación |
+|---|---|---|
+| 2026-11-30 | Documentación | Normas, plan P1, tareas y checkpoints creados. |
+| 2026-11-30 | index.html, style.css | Portal renovado, tarjetas compactas, paleta neutral, responsive. |
+| 2026-11-30 | modulo1-10.html | Títulos acortados. |
+| 2026-11-30 | main.js | Estado ARIA de acordeones y apertura de sección. |
+| 2026-11-30 | Pruebas | Inspección de código y commits; sin ejecución browser/CLI/deployment. Validación beta pendiente. |
+
+| 2026-11-30 | documentacion/Tareas_activas.md | Global | Registro MAN-UX-003 para organización estructural y actualización integral de rutas. |
+| 2026-11-30 | documentacion/Plan_implementacion_P1.md | Global | Propuesta preliminar de arquitectura P2 y reglas de migración segura. |
+| 2026-11-30 | checkpoint.md | Registro | MAN-CP-P1-003: checkpoint estructural, sin mover archivos. |
+
+
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Global | Se incorporó panel lateral izquierdo con índice temático agrupado por módulo, enlaces profundos y menú adaptable para móvil. Se retiró la tabla de contenido interna del módulo 1. |
+| 2026-11-30 | assets/css/style.css | Global | Se agregaron reglas para layout de dos columnas, sidebar sticky, estados de navegación y panel móvil con backdrop. |
+| 2026-11-30 | assets/js/navigation.js | Global | Nuevo generador de índice global a partir de los títulos de cada página; asignación de IDs deterministas, navegación por hash, apertura de acordeones y control de menú móvil. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-004/ | Global | Se guardaron copias exactas de CSS, JS y los diez módulos antes de la implementación. |
+| 2026-11-30 | Verificación MAN-UX-004 | Global | Se verificó estructura en los diez módulos y retirada del índice en módulo 1; prueba de navegador y deployment pendientes. |
+
+| 2026-11-30 | assets/js/navigation.js | Global | Corrección de escapes duplicados en expresiones regulares de identificación de módulo y normalización de títulos; sintaxis JS y rutas de prueba verificadas. |
+
+| 2026-11-30 | assets/css/style.css | Global | Normalización de figuras técnicas: altura máxima 340 px escritorio / 280 px móvil, ancho automático, proporción preservada, flotación con límite de ancho y secuencias adaptables. |
+| 2026-11-30 | assets/js/image-layout.js | Nuevo | Distribuye figuras individuales alternando lados y agrupa imágenes consecutivas para preservar secuencias; no afecta iconos de advertencia. |
+| 2026-11-30 | modulos/modulo1.html–modulo10.html | Global | Se añadió la carga de image-layout.js para habilitar la distribución editorial de imágenes. |
+| 2026-11-30 | documentos/gestion/mockups/auditoria_visual_imagenes.html | Nuevo | Mockup de inspección de las 79 imágenes técnicas, con contexto por tema, dimensiones y orientación. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-005/ | Nuevo | Copias exactas de style.css y diez módulos previas a los cambios de MAN-UX-005. |
+
+| 2026-11-30 | Code Review MAN-UX-005 | Global | Validación estática favorable; CSS balanceado, scripts compilados, 10 módulos integrados, 79 imágenes técnicas y 80 rutas de archivos comprobadas; comparación con respaldos sin cambios fuera del alcance. |
+| 2026-11-30 | Auditoría visual MAN-UX-005 | Global | Identificados rótulos embebidos en algunas imágenes; quedan para revisión editorial basada en fuentes. La aceptación visual completa sigue pendiente. |
+
+
+| 2026-11-30 | modulos/modulo2.html | MAN-UX-005 / Fase 1 | Reubicada m1_modelos_de_gps_y_sus_funciones_5.png: el conector GV300 de 16 pines estaba debajo del bloque GV75W y ahora acompaña el apartado de conectores/pinout de la serie GV300. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Ampliado el plan con protocolo de verificación por imagen y seis fases de auditoría editorial y visual. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado hallazgo confirmado en módulo 2, corrección aplicada y limitación temporal de acceso al PDF fuente. |
+
+| 2026-11-30 | modulos/modulo2.html | MAN-UX-005 / Fase 1 | Reubicada m2_boton_de_panico_3.png: la fotografía de empalme quedó junto a la explicación de conexión del pulsador, separada de las imágenes de ubicaciones físicas. |
+| 2026-11-30 | Auditoría MAN-UX-005 | Fase 1 | Revisión visual de las 13 figuras técnicas del módulo 2; dos ubicaciones incorrectas corregidas y documentadas. Cotejo del PDF y responsive siguen pendientes. |
+
+| 2026-11-30 | modulos/modulo3.html | MAN-UX-005 / Fase 2 | Reubicado el diagrama m1_inspeccion_de_vehiculo_7.png (Imagen C1: LOCK/ACC/IGN/START) desde la sección de voltaje/baterías al final del procedimiento de encendido. |
+| 2026-11-30 | Auditoría MAN-UX-005 | Fase 2 | Revisadas 19 figuras técnicas del módulo 3; una ubicación corregida; dos archivos no pudieron visualizarse por respuesta vacía del conector. Fuentes auxiliares: Modulo 1.pdf y presentaciones. DOCX aún no localizado. |
+
+| 2026-11-30 | modulos/modulo4.html y modulos/modulo7.html | MAN-UX-005 / Fase 3 | Trasladado el diagrama m2_empalmes_1.png, correspondiente al relé de motocicleta, desde Wester Short (módulo 4) al apartado de relé para motocicletas (módulo 7). |
+| 2026-11-30 | modulos/modulo5.html | MAN-UX-005 / Fase 3 | Reubicada m1_herramientas_necesarias_2.png, lámina de tipos de puntas de desarmador, al apartado Desarmadores. |
+
+| 2026-11-30 | modulos/modulo4.html y modulos/modulo7.html | MAN-UX-005 / Fase 3 | Trasladada también m2_empalmes_2.png (interruptor corta corriente de motocicleta) al módulo 7, agrupada con el diagrama del relé para motocicletas. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-005 | Añadida auditoría complementaria: 89 imágenes sin alt, marcado de figuras en módulos 3 y 5, recuento actualizado y limitaciones de inspección binaria/navegador. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Añadidos hallazgos de accesibilidad y estructura, resultados de pruebas estáticas y tareas pendientes de inspección visual y responsive. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-UX-005 | Actualizado estado con inventario por módulo, hallazgos confirmados, pruebas ejecutadas y limitaciones. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-P4-007 | Registrado checkpoint de auditoría complementaria sobre commit 44a25ff66fa9e666982ba53ab48d34dfd54a10b8. |
+
+| 2026-11-30 | modulos/modulo5.html | MAN-UX-005 | Reubicada la figura de puntas de desarmador fuera del encabezado h4 de Probador de línea y añadido texto alternativo descriptivo. |
+| 2026-11-30 | modulos/modulo3.html | MAN-UX-005 | Separada la figura Imagen C1 del párrafo que la contenía y añadido texto alternativo descriptivo. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-005 | Actualizada inspección acumulada a 71/79 figuras; registrados ocho archivos no recuperables y una posible imagen de tablero fuera de contexto. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_P4.md | MAN-UX-005 | Registrados resultados de inspección ampliada, correcciones puntuales y pruebas posteriores. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md, checkpoint.md | MAN-UX-005 | Actualizado estado y creado MAN-CP-P4-008 con commits de corrección, respaldo Git y pendientes de aceptación. |
+
+| 2026-11-30 | modulos/modulo1.html, modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html, modulo9.html | MAN-UX-005 | Añadidos 71 textos alternativos descriptivos a figuras técnicas y alt vacío a 10 iconos warning decorativos. Ocho figuras sin descripción por falta de inspección visual. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado resultado de accesibilidad, comparación de cambios y pendientes de lectura binaria y prueba responsive. |
+
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-006/ | MAN-UX-005 | Añadidas siete copias exactas previas a la normalización alt; comprobadas contra sus blobs de origen. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_P4.md, Tareas_activas.md, checkpoint.md | MAN-UX-005 | Registrado cotejo de fuentes auxiliares, resultados y limitaciones de la inspección de imágenes. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-P4-012 | Registrada verificación final: rama de trabajo 207 commits adelante, main intacta, 71 alt descriptivos, 10 decorativos y 8 pendientes. |
+
+| 2026-11-30 | index.html | MAN-UX-007 | Sustituido el encabezado inicial simple por una portada principal con identidad TRACKLINK, título, descripción, llamada al índice y figura destacada basada en la primera ilustración del PDF. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-007 | Añadidos estilos acotados para portada de dos columnas en escritorio y una columna en móvil, con imagen adaptable sin recorte. |
+| 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Añadida ilustración SVG vectorial basada en la primera imagen de la página 1 del PDF: orden de instalación con datos del cliente, vehículo e instalación. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-007/ | MAN-UX-007 | Guardadas copias exactas previas de index.html y assets/css/style.css para comparación y reversión. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-007 | Precisada la descripción del recurso visual: es una recreación SVG vectorial basada en la composición de la primera ilustración del PDF, no un recorte raster exacto. |
+
+| 2026-11-30 | documentos/fuentes/historico/Manual Borrador I.pdf, documentos/fuentes/historico/Manual Borrador II.pdf | MAN-SRC-001 | Restaurados mediante sus blobs originales del historial Git; se conservaron como fuentes históricas separadas para evitar confundirlas con la versión maestra actual. |
+| 2026-11-30 | index.html | MAN-UX-007 | Corregida la portada para utilizar la imagen original de vehículos alineados `assets/images/intro_manual_borrador_i_2.png`; retiradas la orden de trabajo recreada y su referencia. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-007 | Adaptado el tamaño de la imagen horizontal original para escritorio y móvil. |
+| 2026-11-30 | assets/images/portada_orden_trabajo.svg | MAN-UX-007 | Eliminada la ilustración incorrecta de orden de trabajo que no corresponde a la portada del manual. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-008/ | MAN-UX-007 | Guardadas copias exactas de index.html y style.css antes de corregir la imagen de portada. |
+| 2026-11-30 | index.html | Portada | Se retiró la cuadrícula de accesos directos y se añadió el control «Tabla de contenido» con panel lateral de introducción e índice temático. |
+| 2026-11-30 | assets/js/navigation.js | Inicialización y rutas | Se habilitó la generación de la tabla de contenido desde index.html y se ajustaron las rutas de módulos según la página de origen. |
+| 2026-11-30 | assets/css/style.css | Portada | Se añadieron estilos del panel lateral desplegable, capa de fondo y adaptación móvil. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-009/ | Respaldos | Se guardaron copias exactas de index.html, style.css y navigation.js previas a MAN-UX-009. |
+
+
+| 2026-11-30 | .github/workflows/extraccion-fuentes.yml | MAN-SRC-002 | Incorporado flujo inicial de Actions para extraer DOCX/PDF y generar artefacto temporal de cinco días; ejecución y recuperación pendientes. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_SRC2.md, Tareas_activas.md, checkpoint.md, Auditoría.md | MAN-SRC-002 | Registrados plan, tarea, auditoría de acceso y checkpoint inicial de recuperación documental. |
+
+
+| 2026-11-30 | .github/workflows/extraccion-fuentes.yml | MAN-SRC-002 | Ajustado el extractor para sortear errores CRC de medios y extraer el XML/texto DOCX sin depender de validación de ZIP de esos medios; Actions completó y generó artifact verificable. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, Plan_implementacion_SRC2.md | MAN-SRC-002 | Confirmada extracción de siete DOCX y PDF; registradas observaciones preliminares de estructura, nomenclatura, numeración, solapamiento y riesgos de revisión técnica. Auditoría/cotejo siguen en curso. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Plan_implementacion_SRC2.md, Tareas_activas.md, checkpoint.md | MAN-SRC-002 | Añadida matriz preliminar de correspondencia de cobertura temática DOCX-web y priorización de cotejo granular; sin cambios al contenido técnico del manual. |
+
+
+| 2026-11-30 | index.html | MAN-UX-010 | Control de contenido renombrado a «Contenido» con icono hamburger; portada retitulada y subtítulo actualizado; retirados tres textos solicitados. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-010 | Botón compacto, título centrado y portada de una columna con reglas adaptables. |
+| 2026-11-30 | documentos/gestion/respaldo_MAN-UX-010/ | MAN-UX-010 | Respaldos previos de index.html y style.css creados antes de implementación. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-010 | Registradas comprobaciones estáticas; prueba visual de navegador pendiente. |
+
+
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-UX-011 | Registrada tarea independiente para verificar el centrado del título principal de portada en escritorio, tablet y móvil. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_UX011.md | MAN-UX-011 | Añadido plan de auditoría, verificación visual responsive, corrección controlada y criterios de aceptación del título en dos líneas. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-011 | Registrada inspección estática del h1 y reglas CSS; centrado declarado en código, prueba visual real pendiente. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadido cotejo textual inicial del módulo 1 y hallazgos preliminares de módulos 2–10; se registró discrepancia de pinout en módulo 4 y contradicción de relé en módulo 7 para validación, sin modificar HTML. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-002 | Actualizado el avance de cotejo modular y priorización de discrepancias técnicas y posibles brechas de cobertura. |
+
+| 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Corregido el cambio de texto que reemplazaba el contenido completo del botón de portada al abrir/cerrar el panel; se conserva el icono SVG y la etiqueta «Contenido», con estado accesible mediante aria-label. Prueba real pendiente. |
+| 2026-11-30 | documentos/gestion/Auditoría.md, Tareas_activas.md, Plan_implementacion_UX012.md | MAN-UX-012 | Registrada auditoría móvil/funcional de portada, botones, panel lateral, índice, acordeones, enlaces, foco, scroll y matriz responsive; documentados hallazgos estáticos y pruebas pendientes. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Ampliado cotejo del módulo 2 con Parte I y tablas fuente; inspeccionadas visualmente figuras GV300 (pinout), GV58LAU y GV75W. Registradas brechas de guía rápida, protocolo de equipos obsoletos y afirmaciones técnicas sin respaldo suficiente. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Añadida revisión estática del JavaScript y CSS de navegación móvil; la corrección del botón de portada está aplicada, pero la aceptación visual/funcional sigue pendiente. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadido cotejo parcial del módulo 3 con apartados de recepción y preinstalación de Parte I; registradas diferencias de secuencia, posible ausencia del aseguramiento del área, estructura HTML semántica y dos imágenes exteriores pendientes de lectura. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Verificados estáticamente los diez módulos: un botón, sidebar y contenedor TOC por página; scripts compartidos presentes y sin IDs duplicados. Registrados recuentos de acordeones; pruebas reales pendientes. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-012 | Ajustada la capa del botón de portada en estado abierto (z-index 65) para que permanezca por encima del overlay y pueda cerrar el panel directamente; prueba táctil pendiente. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Registrado hallazgo de superposición entre overlay y botón del panel de portada; se documentó corrección CSS y aceptación pendiente de prueba real. |
+| 2026-11-30 | modulos/modulo4.html | MAN-SRC-002 | Corregida la asignación del botón de pánico GV300 de pin 12 a pin 13, de acuerdo con la tabla/figura fuente. Se creó respaldo previo íntegro. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Documentada revisión detallada del módulo 4: pinout, numeración, técnicas de empalme/crimpado, recomendaciones de terminales, sección de entrega y cinco imágenes sin alt pendientes de inspección. |
+| 2026-11-30 | modulos/modulo5.html | MAN-SRC-002 | Aclaradas las instrucciones sobre batería: no desconectar automáticamente ni trabajar energizado cuando el procedimiento del fabricante exige aislamiento; se añadió advertencia sobre SRS/airbag y líneas sensibles. Respaldo previo creado. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Registrada revisión detallada del módulo 5: numeración, cobertura de herramientas, uso de probador, identificación de cables, seguridad SRS, imagen posiblemente fuera de contexto y 27 imágenes con alt. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadida revisión detallada de módulos 6 y 7; se registran brechas de cobertura en desmontaje y contradicciones/procedimientos de riesgo en relés, señales e identificación de ignición. No se modificó contenido técnico de seguridad crítica. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadida revisión de módulos 8, 9 y 10 y mapa preliminar de cobertura 6–10; se registran brechas de diagnóstico, seguridad HV, casos reales y particularidades OEM. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 | Registrada inspección estática adicional de módulos 8–10; tabla de diagnóstico y acordeones quedan pendientes de prueba visual móvil real. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-002 | Añadido mapa de trazabilidad directa contra Parte VII: se confirman brechas de cobertura en pruebas posteriores, desinstalación, reactivación y diagnóstico; se identifican subapartados, tablas e imágenes que deben recuperarse. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-002 | Registrada necesidad de matriz maestra requisito por requisito y desarrollo de secciones faltantes VIII, IX y X. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-003 | Creada matriz requisito por requisito de Parte VII: instalación, pruebas posteriores, desinstalación, reactivación y revisiones por falla; clasificadas brechas web y acciones pendientes. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-003 | Ampliada la matriz con apartados de Partes I–VI: fundamentos, modelos, formularios, recepción, preinstalación, desmontaje, arnés, relés, señales, cortes y periféricos. |
+
+| 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Mejorada accesibilidad/operación del panel lateral móvil: foco inicial y cíclico, Escape con retorno de foco, aria-hidden y aviso ante fallos de carga del índice. Respaldo previo creado. |
+| 2026-11-30 | assets/css/style.css | MAN-UX-012 | Añadido bloqueo del desplazamiento de fondo cuando el panel lateral móvil está abierto y estilo de aviso de carga parcial. Respaldo previo creado. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-UX-012 / MAN-SRC-002 | Registrada auditoría estática móvil del panel y ampliación de hallazgos del módulo 3. |
+
+| 2026-11-30 | assets/css/style.css | MAN-UX-012 | Retirado touch-action:none de body para no bloquear el scroll táctil del panel; se mantiene overflow hidden del fondo. Respaldo previo creado. |
+
+| 2026-11-30 | modulos/modulo3.html | MAN-SRC-002 | Corregida estructura semántica del bloque introductorio: se separaron párrafos, encabezado y contenedor de flujo. Respaldo previo creado; contenido técnico sin cambios. |
+
+| 2026-11-30 | assets/js/navigation.js | MAN-UX-012 | Sincronizado aria-hidden con el breakpoint: sidebar accesible en escritorio y oculto solo cuando está cerrado en móvil; añadido reset al cambiar de tamaño. Respaldo previo creado. |
+
+| 2026-11-30 | modulos/modulo5.html | MAN-SRC-004 | Corregidos cinco errores ortográficos/gramaticales evidentes sin alterar contenido técnico; respaldo previo creado. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-004 | Registrados hallazgos pendientes de numeración, encabezados sin desarrollo y jerarquía semántica del módulo 5. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-005 | Registrada revisión estructural del módulo 4: saltos de numeración y cinco imágenes sin alt; no se modificó contenido técnico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-005 | Añadidas acciones para inspeccionar activos gráficos y cotejar la secuencia del módulo 4 con la fuente. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-006 | Registrada auditoría editorial/estructural de módulos 5 y 6: frase interrumpida por figura, jerarquía de subtítulos, bloques vacíos y cobertura breve del desmontaje. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-006 | Añadidas tareas de cotejo de fuente y mejora semántica para módulos 5 y 6; sin cambios en los HTML. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-007 | Registrada auditoría prioritaria del módulo 7: contradicción 85/86, variantes de relé, prueba de corte riesgosa, simulación de pestillo y advertencias sobre inmovilización. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-007 | Añadidas tareas de validación técnica por modelo y revisión de procedimientos de seguridad del módulo 7. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-008 | Ampliada auditoría de módulos 8–10: brecha de diagnóstico, advertencia HV sin procedimiento, afirmaciones OEM genéricas y enlaces de retorno por verificar. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-008 | Registrado cotejo pendiente de diagnóstico, seguridad HV, particularidades por modelo/año y navegación de retorno. |
+
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-008 | Añadida trazabilidad específica para diagnóstico GNSS/celular, alto voltaje, parabrisas térmico, notas OEM y enlaces de retorno de módulos 8–10; páginas/figuras exactas quedan pendientes de cotejo. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-009 | Registrada brecha del módulo 8 frente al material ampliado de descarga de batería; se documentaron discrepancias de medición y validaciones pendientes. |
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-009 | Añadido cotejo de fuente primaria, mediciones, comportamiento de batería interna y diagnóstico externo. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-009 | Añadidas filas para consumo GPS, batería interna, consumo parasitario, prueba temporal y alternador. |
+
+| 2026-11-30 | documentos/gestion/Tareas_activas.md | MAN-SRC-010 | Registrada la confirmación de existencia de PDF y DOCX I–VII en GitHub y la limitación de lectura binaria; se mantiene bloqueado el cotejo de Parte VII. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-010 | Documentada la verificación de blobs fuente y la imposibilidad de validar el contenido interno/procedencia de Texto pegado.txt desde la lectura disponible. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC10-001 | Guardado el estado exacto de acceso a fuentes primarias y el siguiente paso de cotejo sin referencias inventadas. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011 | Añadido cotejo verificable de Parte VII tras recuperar artifact 15430556642; hallazgos detallados por rangos DOCX, discrepancia PDF/DOCX, privacidad de micrófono, diagnóstico de batería, tablas e imágenes. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011 | Ampliada trazabilidad de Parte VII a rangos específicos 1–926; documentadas brechas de pruebas, desinstalación, reactivación, diagnóstico y tablas. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011 | Creada continuación de tareas por superar Tareas_activas.md el límite de 10,000 caracteres; registradas siete sub-tareas de cotejo, privacidad, validación técnica y navegación. |
+| 2026-11-30 | documentos/gestion/Plan_implementacion_SRC3.md | MAN-SRC-011 | Creado plan de auditoría exhaustiva de fuentes maestras y trazabilidad, sin modificar contenido del manual durante esta fase. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-001 | Registrada extracción verificada, checksum, blobs fuente, hallazgos iniciales de Parte VII y próximos bloques de auditoría. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-B | Registrada inspección visual inicial de los 23 medios de Parte VII; se documentan riesgos de airbags, privacidad de micrófono, sondeo de conectores, prueba de fusibles y tablas generalizadas. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-B | Añadido inventario individual de los 23 medios DOCX con contenido visible y acciones de validación. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-B | Registrado avance de inspección visual de 23 imágenes y pendientes de relación imagen-párrafo y validación OEM. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-002 | Guardado avance de inspección visual de medios y riesgos asociados; sin modificaciones de HTML. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-C | Documentado cotejo detallado de pruebas 8.1–8.9, desinstalación VIII, reactivación IX y fallas X; registrados riesgos de probador, privacidad de formularios/fotos y discrepancias de numeración. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-C | Desglosada trazabilidad de Parte VII por rangos 144–924; identificadas brechas de pruebas, cierre, desinstalación, reactivación y diagnóstico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-C | Registrado cotejo detallado de Parte VII y acciones derivadas para M4/M6/M7/M8/M9/M10. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-003 | Guardado avance de cotejo de pruebas, desinstalación, reactivación y diagnóstico; HTML sin modificaciones. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-D | Registrado cotejo de periféricos y requisitos generales de instalación de Parte VII líneas 1–141; añadidas brechas de audio/privacidad, pinouts, sensores, seguridad, relés y aceptación. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-D | Añadidas filas de trazabilidad de periféricos y normas generales, con destino web, estado y validaciones pendientes. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-D | Registrado avance de cotejo de líneas 1–141 y requisitos derivados para periféricos, privacidad, seguridad y pruebas. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-004 | Guardado cotejo de periféricos y requisitos generales de instalación; sin cambios de contenido web. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-E | Iniciado cotejo de Parte I contra M1: control documental, introducción, fundamentos GNSS, siete competencias, glosario y contenido añadido sin fuente identificada. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-E | Añadidas filas de trazabilidad de Parte I para presaberes, componentes, competencias y glosario. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-E | Registrado primer bloque de auditoría de Parte I y tareas de validación de procedencia/terminología. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-005 | Guardado inicio de cotejo Partes I–VI con discrepancias documentales y terminológicas de M1.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-F | Registrado cotejo de modelos y pinouts: discrepancia 8–36/8–32 V, IO GV58 programables, conductores GV75W omitidos, IP67 y eliminación de conector pendientes de OEM. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-F | Añadida trazabilidad de modelos GV300, GV58 y GV75W y de imágenes/pinouts de Parte I. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-F | Registrados hallazgos críticos de pinout/rango eléctrico y validación OEM para M2. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-006 | Guardado avance de auditoría de modelos y recursos visuales de Parte I.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-G | Añadido cotejo de herramientas y preparación logística Partes I–II frente a M5; registradas omisiones de multímetro/kit y riesgos de medición. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-G | Añadida trazabilidad de multímetro, probador, herramientas manuales y kit logístico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-G | Registrado avance de herramientas y tareas para inspección de medios y validación de instrumentos. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-007 | Guardado cotejo de herramientas y preparación logística de Partes I–II.
+
+| 2026-11-30 | documentos/gestion/checkpoint_historico.md | MAN-GOV-001 | Archivado íntegramente el checkpoint más antiguo MAN-CP-SRC2-005 para mantener 30 registros recientes en checkpoint.md. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-GOV-001 | Conservados 30 checkpoints recientes; el historial previo se mantiene en checkpoint_historico.md. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-GOV-001 | Creada tercera continuación al acercarse Tareas_activas_2.md al límite de 10,000 caracteres. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-GOV-001 | Documentadas discrepancias entre checklist README y cobertura real, rutas normativas, límites de pruebas e investigación externa. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-GOV-001 | Añadida matriz de verificación normativa y evidencia de aceptación. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-GOV-001 | Guardado control de normas, README, tareas y archivo histórico.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-I | Añadido cotejo de recepción, OT, inspección interior/exterior, comunicación, preinstalación, baterías, tipos de cables y limpieza frente a M3. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-I | Añadidas filas de trazabilidad de recepción, inspección y preinstalación; documentadas brechas de M3. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-I | Registrado avance de Parte II–III y tareas para formularios, medios y validación de mediciones. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-008 | Guardado cotejo de recepción, inspección y preinstalación; M3 sin cambios.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-J | Añadido cotejo de desmontaje, arnés, tendido, calibres y relé de Parte III; registrados conflictos 85/86 y L200 2025. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-J | Añadidas filas de trazabilidad para desmontaje, arnés, calibre y configuración de relé. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-J | Registradas brechas de M4/M6/M7 y validaciones técnicas obligatorias. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-009 | Guardado cotejo de desmontaje, arnés y relé; sin cambios de HTML.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-K | Registrada auditoría de corte Push Start, bomba, ignición, BCM, motocicletas, vehículos no aptos, terminales, alimentación, apertura, antena y micrófono. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-K | Añadida trazabilidad de Partes IV–VI y estado bloqueado para procedimientos de corte/inmovilización. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-K | Registrados riesgos críticos y validaciones OEM pendientes para relés, corte, motocicletas y periféricos. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-010 | Guardado cotejo de Partes IV–VI; no se modificó contenido técnico del manual.
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-L | Cotejadas páginas 21–37 de Parte III contra M3; documentadas omisiones de VIN, batería serie/paralelo e higiene, conflicto Smart Key y flujo mezclado. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-L | Añadida matriz detallada de recepción, formularios, inspección, preinstalación y limpieza. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_3.md | MAN-SRC-011-L | Registradas omisiones y validaciones pendientes de Parte III; no se modificó M3. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-011 | Guardado cotejo de Parte III páginas 21–37 y hallazgos contra M3.
+| 2026-11-30 | documentos/gestion/Auditoría.md / Matriz_trazabilidad_fuentes_web.md / Tareas_activas_3.md | MAN-GOV-002 | Aclarado que Partes I–VII son fragmentos de carga del manual completo, no equivalencias con módulos; cotejo y trazabilidad por contenido. |
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_3.md, checkpoint.md | MAN-SRC-011-M | Registro de segunda pasada textual/semántica M3: encabezados/listas, numeración, VIN, encendido, voltaje, funciones e inspección interior. Sin cambios al módulo. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_3.md, checkpoint.md | MAN-SRC-011-N | Registro de cierre de revisión textual de M3: exterior, comunicación, autorización, secuencia y dos imágenes sin alt. Sin cambios al módulo. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-014 | Inventario estructural estático de M1–M10 (encabezados, acordeones, imágenes, alt); no se modificaron módulos. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-015 | Verificación estática detecta 16 enlaces de retorno con ancla inexistente; referencias de archivo relativas cotejadas contra árbol. Sin correcciones de código. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-016 | Revisión estática CSS responsive, tablas, títulos, figuras, reduced-motion y panel; no se modificó CSS. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-017 | Distinción alt ausente/alt vacío decorativo; 8 imágenes técnicas sin alt y 10 iconos de advertencia decorativos; IDs sin duplicados. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-018 | Hallazgo de scroll suave explícito en navigation.js/main.js sin consulta reduced-motion. Sin cambios JS. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-019 | Revisión textual aproximada de 29 asociaciones accordion/panel en M1–M10; sin parejas cuestionables, no es prueba DOM. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-020 | Jerarquía semántica h1–h6 inconsistente y headings de sección con texto largo; sin cambios HTML. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-021 | TOC generado solo por accordion; M3 concentra etapas largas en una sola entrada, navegación granular limitada. Sin cambios. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-022 | Paneles de acordeón sin ID en M6, M7 y M10; relación aria-controls no se asigna. Sin cambios. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-023 | Dos tablas M1/M8 semánticamente marcadas, pero sin estrategia explícita de overflow móvil; prueba pendiente. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-024 | Rangos fuente repetidos en distintos bloques de matriz; consolidar vista actual sin borrar historial. Sin cambios. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-025 | Se documentó limitación de acceso a DOCX originales II–VI y bloqueo para cierre exhaustivo de cotejo. Sin cambios de contenido. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-026/027 | Revisión directa de semántica/foco del panel móvil y confirmación de scroll JS sin reduced-motion. Sin cambios de código. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-028 | Revisión de landmarks en M1–M10: ausencia de skip link. Sin cambios HTML/CSS. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-029 | Inspección del toggle de navegación: sustitución de textContent en módulos y estado ARIA desigual; no se modificó código. |
+
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-030 | Inspección de `image-layout.js`; funcionamiento estático descrito y pruebas visuales pendientes. Sin cambios. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-031 | Cotejo de M3 con PDF auxiliar, página impresa 25: se registró omisión del paso «Asegurar el área de trabajo» y sus cinco verificaciones. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-032 | Cotejo de M3 con PDF auxiliar, página impresa 26: cobertura parcial de inspección interior; faltan componentes, pertenencias y evidencia fotográfica explícita. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-033 | Cotejo de inspección exterior de M3 con PDF auxiliar, página impresa 31: faltan varios elementos de la inspección visual ilustrada. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-034 | Búsqueda cruzada M1–M10 y cotejo con PDF auxiliar, página impresa 37: protocolo completo de higiene/limpieza ausente. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-035 | Revisión estática del título de portada: centrado final presente, con reglas CSS repetidas; prueba visual en tres tamaños sigue pendiente. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-036 | Cotejo de advertencia de funciones eléctricas en M3 con PDF auxiliar, página 28: falta instrucción de comunicar fallas al cliente/superior/encargado. Ilustraciones sí presentes. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-037 | Cotejo estructural de inspección interior en M3: numeración I → III sin II. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, checkpoint.md | MAN-UX-AUD-038 | M5: se detectó que el acordeón 8.1 aparece después del 9; hallazgo estructural confirmado por inspección estática. Sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, Tareas_activas_4.md, checkpoint.md | Revisión cruzada M4–M10 | Reconfirmación estática de hallazgos previos; no se duplica ningún ID ni se modifica código funcional. |
+
+| 2026-12-01 | index.html, modulos/modulo9.html, modulos/modulo10.html, assets/js/navigation.js, assets/js/image-layout.js, documentos/gestion/checkpoint.md | Revisión de navegación e imágenes (MAN-CP-UX-AUD-040) | Relectura estática; riesgos conocidos reconfirmados, sin nuevo hallazgo ni cambios funcionales. Validación real de navegación y presentación pendiente. |
+
+| 2026-12-01 | presentaciones/Capacitacion_Tecnica_GPS.html:172,185,255,271,297,313,327,358,383,411,426; presentaciones/Plantilla.html:181,192; Auditoría.md; Matriz_trazabilidad_fuentes_web.md; Tareas_activas_5.md; checkpoint.md | MAN-UX-AUD-039 | Se registran rutas relativas de imágenes que apuntan a un directorio raíz inexistente; los recursos equivalentes están versionados en assets/images. Sin corrección funcional durante auditoría. |
+
+| 2026-12-01 | index.html, modulos/modulo1.html–modulo10.html, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-AUD-042 | Revisión estática de enlaces internos, anclas y duplicados de ID: sin nueva incidencia; enlaces hash a introducción reconfirmados como MAN-UX-AUD-015. |
+
+| 2026-12-01 | index.html, modulos/modulo1.html–modulo10.html, checkpoint.md, checkpoint_historico.md | MAN-CP-UX-AUD-043 | Inspección estática de enlaces externos y retorno: no se detectaron nuevos hallazgos. Sin cambios funcionales. |
+
+
+| 2026-12-01 | modulos/modulo1.html, documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_5.md, checkpoint.md | MAN-UX-AUD-040 / MAN-CP-UX-AUD-044 | Registrada inconsistencia de numeración y errata en glosario M1; revisión intermodular estática sin cambios funcionales. |
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, documentos/gestion/NORMAS_DESARROLLO.md (lectura), checkpoint.md | MAN-CP-UX-AUD-045 | Auditoría estática terminológica y de referencias cruzadas completada; sin nuevo hallazgo duplicado ni cambios funcionales. |
+
+| 2026-12-01 | modulos/modulo1.html–modulo5.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-046 | Revisión estática de cobertura y secuencia pedagógica M1–M5; sin hallazgo formal nuevo ni cambios funcionales. |
+
+| 2026-12-01 | modulos/modulo6.html–modulo10.html, documentos/gestion/checkpoint.md | MAN-CP-UX-AUD-047 | Revisión estática de cobertura M6–M10, reconfirmación de hallazgos previos, sin cambios funcionales. |
+
+| 2026-12-01 | documentos/gestion/Tareas_activas_5.md, checkpoint.md | MAN-CP-UX-AUD-048 | Consolidación preliminar de etapas, dependencias y bloqueadores; auditoría no se declara cerrada. |
+
+
+| 2026-12-01 | Consolidacion_prioridades_UX.md; Tareas_activas_6.md; Auditoría.md; Matriz_trazabilidad_fuentes_web.md; checkpoint.md | MAN-CP-UX-AUD-049 | Consolidación de prioridades, dependencias, lotes y criterios; auditoría abierta, sin cambios funcionales. |
+
+
+| 2026-12-01 | documentos/gestion/checkpoint.md; Library: `Modulo 1.pdf` páginas 1–5 (fragmento) | MAN-CP-UX-AUD-050 | Intentos alternativos de recuperación de DOCX/PDF maestros fallaron; fragmento de PDF de 17 páginas inspeccionado sin atribución ni equivalencia asumida. Auditoría continúa. |
+
+
+| 2026-12-01 | Library `Modulo 1.pdf` pp. 7–17 y presentaciones Módulo 1 | MAN-CP-UX-AUD-051 / MAN-SRC-M1-001 | Cotejo parcial de fuente accesible: se registran contradicción Smart Key, ambigüedad de posición de transmisión, probador de línea como estimación de voltaje y numeración 10.2 sin 10.1 visible. Sin correcciones; revisión técnica/OEM y verificación visual pendientes. |
+
+
+| 2026-12-01 | Library `Modulo 1.pdf` pp. 9–17, imágenes renderizadas; matriz de trazabilidad | MAN-CP-UX-AUD-052 / MAN-SRC-M1-002 | Cotejo visual: se confirma numeración 10.2 sin 10.1 visible, jerarquía inadecuada de 4.4, discrepancia Smart Key y hallazgos técnicos sobre voltaje/SRS. Sin correcciones; validación OEM y fuente editable pendientes. |
+
+
+| 2026-12-01 | `modulos/modulo3.html` líneas 175–305; Library `Modulo 1.pdf` pp. impresas 27–37; matriz | MAN-CP-UX-AUD-053 / MAN-SRC-M1-003 | Cotejo fuente-web: se detecta ausencia en módulo web 3 del bloque preinstalación pp. 32–36, advertencia de batería, detalle Smart Key, advertencias de tipos de cable/SRS e higiene p. 37. No se modificó HTML; mapeo editorial requiere confirmación. |
+
+
+| 2026-12-01 | `modulos/modulo2.html`, `modulos/modulo4.html`, `modulos/modulo5.html`; matriz | MAN-CP-UX-AUD-054 / MAN-SRC-M1-004 | Búsqueda cruzada de contenido reubicado: batería y tipos de cable/SRS se localizaron en M5; M4 trata arnés/relés; higiene y bloque explícito 12/24 V no localizados en los módulos revisados. Se documentó diferencia de criterio sobre desconexión de batería. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo6.html`–`modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-055 / MAN-SRC-M1-005 | Rastreo de higiene/limpieza y contenido preinstalación: M7 contiene +12 V, relés y referencias coaxial/fibra; M10 referencias 12 V por fabricante; higiene/limpieza no localizada en búsqueda M6–M10. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo3.html`, `modulos/modulo4.html`, `modulos/modulo5.html`, `modulos/modulo7.html`; matriz | MAN-CP-UX-AUD-056 / MAN-UX-IMG-056 | Auditoría de recursos: 72 referencias de imagen revisadas, todas con ruta existente; 8 imágenes informativas sin atributo alt en M3/M4/M7. Iconos de advertencia con alt vacío tratados como decorativos. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`, `modulos/modulo2.html`, `modulos/modulo6.html`, `modulos/modulo8.html`, `modulos/modulo9.html`, `modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-057 / MAN-UX-IMG-057 | Inventario estático M1–M10 completado: 89 referencias img, 0 rutas rotas, 8 imágenes informativas sin alt en M3/M4/M7; sin validación de navegador. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-058 / MAN-UX-SEM-058 | Auditoría estática de encabezados y anclas: saltos de nivel en M2/M3/M4/M5/M7/M8 y 16 enlaces locales “Volver al Índice” sin destino en M2/M3/M4/M5/M7/M8/M9. Sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; árbol del repositorio | MAN-CP-UX-AUD-059 / MAN-UX-NAV-059 | Verificación estática de enlaces a archivos locales: CSS compartido e índice principal existen en los diez módulos; sin enlaces de archivo rotos. Los fragmentos locales permanecen pendientes. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; `assets/css/style.css`; `assets/js/*.js` | MAN-CP-UX-AUD-060 / MAN-UX-NAV-060 | Verificación estática de 40 referencias CSS/JS de los diez módulos: todos los destinos existen. No equivale a prueba de ejecución en navegador. |
+
+
+| 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`, `index.html`, módulos M1–M10 | MAN-CP-UX-AUD-061 / MAN-UX-JS-061 | Revisión estática de acordeones y navegación: ARIA y control de foco implementados en código; `openSection(id)` no tiene invocaciones localizadas. Sin cambios JS; pruebas de navegador pendientes. |
+
+
+| 2026-12-01 | `.github/workflows/extraccion-fuentes.yml`, `assets/js/navigation.js`, árbol del repositorio; plan UX013 | MAN-CP-UX-AUD-062 / MAN-UX-TEST-062 | Se verificó que no existe suite/configuración de pruebas UI y que el workflow disponible solo extrae fuentes. Se precisaron riesgos de foco y reduced-motion. Se creó plan de validación sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`, `assets/js/main.js`; matriz | MAN-CP-UX-AUD-063 / MAN-UX-SEM-063 | Inspección semántica: 30 acordeones sin type explícito, 10 toggles sin type y 9 paneles sin ID en M6/M7/M10; relación aria-controls incompleta. Sin cambios funcionales. |
+
+
+| 2026-12-01 | Commit `59db77d1f9e60e8d6768157307fee393c14c3b6c`; GitHub Actions | MAN-CP-UX-AUD-064 / MAN-UX-CI-064 | Consulta CI: sin status checks ni workflow runs asociados; no existe evidencia de validación automatizada para el commit. Sin cambios de código. |
+
+
+| 2026-12-01 | Library: tres PPTX de Módulo 1 y `Modulo 1.pdf`; matriz | MAN-CP-UX-AUD-065 / MAN-SRC-065 | Recuperadas fuentes complementarias de Módulo 1: protocolo/orden, recepción/inspección y preinstalación. No se localizaron fuentes II–VII en búsquedas dirigidas. Sin cambios en HTML. |
+
+
+| 2026-12-01 | `modulos/modulo3.html` líneas 175–306; M5/M7; fuentes PPTX/PDF Módulo 1 | MAN-CP-UX-AUD-066 / MAN-SRC-066 | Rectificación de cotejo: M3 sí contiene voltaje 12/24 V, baterías, verificación en cabina, relé, testigos, funciones, inspección y comunicación. Se sustituye conclusión incorrecta de CP-053; sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo3.html` líneas 174–248; fuentes PPTX/PDF Módulo 1 | MAN-CP-UX-AUD-067 / MAN-SRC-067 | Cotejo detallado detecta lista interior parcial (empaques de puertas, techo y palanca no explicitados) y falta de posición P para automáticos en M3. Smart Key continúa contradictorio en PDF. Sin cambios HTML. |
+
+
+| 2026-12-01 | `Modulo1_Presentacion_3_Pre_Instalacion.pptx` diapositivas 11–12; M1–M10 | MAN-CP-UX-AUD-068 / MAN-SRC-068 | Cotejo de higiene/limpieza: fuente detalla protección de superficies, orden, residuos y limpieza final; no se encontró procedimiento completo en módulos web. Sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo3.html`, `modulos/modulo5.html`, `modulos/modulo7.html`; PPTX Módulo 1 diapositivas 4–12; matriz | MAN-CP-UX-AUD-069 / MAN-SRC-069 | Cotejo ampliado: se confirma cobertura 12/24 V y relé en M3; se registra diferencia editorial sobre batería, interpretación del probador de línea, solapamiento de cables M5/M7, prueba de corte riesgosa en M7 y cobertura parcial de higiene/limpieza. Sin cambios HTML; revisión técnica/OEM pendiente. |
+
+
+| 2026-12-01 | `index.html`, M1–M10, `assets/js/*.js`, `assets/css/style.css`; matriz | MAN-CP-UX-AUD-070 / MAN-UX-TEST-070 | UX013 estática: 0 IDs duplicados; 89 imágenes y 8 alt informativos ausentes; 30 botones sin type; 16 hashes sin destino; saltos de headings en seis módulos; tres JS compilan sintácticamente y CSS tiene llaves balanceadas. Sin cambios de código; navegador y validadores completos pendientes. |
+
+
+| 2026-12-01 | `assets/css/style.css`, `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-071 / MAN-UX-TEST-071 | Revisión responsive/foco: breakpoints presentes, tablas sin overflow explícito, scroll JS smooth no condicionado a reduced-motion y cierres por exterior/enlace sin restauración de foco. Sin cambios CSS/JS; pruebas de navegador pendientes. |
+
+
+| 2026-12-01 | PPTX Módulo 1 diapositivas 4–12, PDF pp. 35–37, M3/M5; matriz | MAN-CP-UX-AUD-072 / MAN-UX-IMG-072 | Inspección visual de fuentes: se correlacionan baterías, relés, conectores amarillos y cables trenzados; se detecta falta de figura específica de métodos de voltaje y de esquema coaxial/fibra en web, además de brecha de higiene/limpieza. PNG web no inspeccionados; sin cambios de recursos. |
+
+
+| 2026-12-01 | `assets/images/`, M3/M4/M7, index.html; matriz | MAN-CP-UX-AUD-073 / MAN-UX-IMG-073 | Inventario: 84 activos, 82 referenciados y 2 sin referencia HTML localizada; identificadas las 8 imágenes informativas sin alt por archivo/línea. Sin cambios de recursos; inspección visual y rastreo CSS/JS pendientes. |
+
+
+| 2026-12-01 | PPTX Módulo 1 diapositivas 5–13; M2/M3; matriz | MAN-CP-UX-AUD-074 / MAN-SRC-074 | Cotejo visual de recepción: área de trabajo, pertenencias/evidencia e inspección interior parciales; testigos, funciones, exterior y comunicación presentes; se mantiene falta de P automático y conflicto Smart Key. Sin cambios HTML. |
+
+
+| 2026-12-01 | `assets/js/navigation.js`, index.html, M1–M10; matriz | MAN-CP-UX-AUD-075 / MAN-UX-NAV-075 | Revisión de navegación: rutas generadas apuntan a diez módulos existentes; hash/historial/fetch-error están codificados. Se detecta foco potencialmente retenido en enlace oculto al navegar a acordeón del mismo módulo. Sin cambios JS; runtime pendiente. |
+
+
+| 2026-12-01 | `assets/css/style.css`; matriz | MAN-CP-UX-AUD-076 / MAN-UX-A11Y-076 | Muestreo de contraste de colores principales: todas las combinaciones revisadas superan 4.5:1; quedan estados y componentes secundarios por verificar. Sin cambios CSS; no se declara WCAG completo. |
+
+
+| 2026-12-01 | M2/M3/M4/M5/M7/M8; matriz | MAN-CP-UX-AUD-077 / MAN-UX-SEM-077 | Se precisan líneas de saltos h1–h6 y encabezados extensos en M3; se registra orden sidebar h2 antes de h1 principal. Sin cambios HTML; mapa semántico y validación asistiva pendientes. |
+
+
+| 2026-12-01 | M1–M9, `index.html`, `assets/css/style.css`; matriz | MAN-CP-UX-AUD-078 / MAN-UX-NAV-078 | Se confirma que 16 de 19 enlaces «Volver al Índice» no resuelven localmente; el portal no contiene los IDs de destino y CSS conserva selector sin elemento. Sin cambios; destino canónico pendiente. |
+
+
+| 2026-12-01 | PPTX Presentación 1 diap. 1–6, Presentación 2 diap. 2–8, `modulos/modulo3.html`; matriz | MAN-CP-UX-AUD-079 / MAN-SRC-079 | Cotejo de recepción: lista de identidad no explicita año/VIN; flujo de seis pasos de M3 mezcla recepción con instalación y omite numeración 5; falta criterio explícito ante discrepancia. Sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo2.html`, `modulos/modulo5.html`; matriz | MAN-CP-UX-AUD-080 / MAN-UX-SEM-080 | Se detectan tres contenedores `.text-block` vacíos (M2:1, M5:2); se registra posible residuo/espaciador. Sin cambios HTML. |
+
+
+| 2026-12-01 | `index.html`, M1–M10; árbol Git | MAN-CP-UX-AUD-081 / MAN-UX-NAV-081 | Verificación de 144 rutas locales href/src: 144 destinos existentes, 0 rotas. Fragmentos hash excluidos y registrados por separado. Sin cambios. |
+
+
+| 2026-12-01 | M1–M10, `assets/js/main.js`; matriz | MAN-CP-UX-AUD-082 / MAN-UX-SEM-082 | Confirmados 30/30 acordeones con panel inmediato; cero asociaciones estructurales incorrectas. Persisten 9 paneles sin ID y sin aria-controls generado. Sin cambios. |
+
+
+| 2026-12-01 | `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-083 / MAN-UX-PERF-083 | Revisión del orden de inicialización: Promise.all de fetch precede al registro de listeners del menú y navegación; se registra riesgo de demora con solicitudes lentas. Sin cambios JS; medición en navegador pendiente. |
+
+
+| 2026-12-01 | GitHub Actions Pages run 46705837660; artifact github-pages; Plan UX013 | MAN-CP-UX-AUD-084 / MAN-UX-TEST-084 | Pages build/deploy exitoso para commit 3787fc1…; intento de navegador local bloqueado por política organizacional. No se ejecutaron pruebas UX ni se sortearon restricciones. |
+
+
+| 2026-12-01 | `index.html`, M1–M10; matriz | MAN-CP-UX-AUD-085 / MAN-UX-A11Y-085 | Se confirma estructura base en 11/11 páginas: lang es, viewport, title único, main/header/footer/aside y nav etiquetado. Sin cambios; orden de lectura asistiva pendiente. |
+
+
+| 2026-12-01 | `documentos/gestion/Plan_implementacion_UX013.md`, checkpoint, auditoría y matriz | MAN-CP-UX-AUD-086 / MAN-UX-TEST-086 | Se añadió seguimiento A–F y se diferenciaron análisis estático, deployment y pruebas no ejecutadas. Sin cambios funcionales. |
+
+
+| 2026-12-01 | Artifact GitHub Pages commit eed0e2e; index/M1–M10, `style.css`, `assets/js/*.js`; Plan UX013 | MAN-CP-UX-AUD-087 / MAN-UX-TEST-087 | lxml HTMLParser 0 errores, tinycss2 CSS 0 errores y node --check 3/3 scripts. Compare confirma código del sitio sin cambios frente a rama actual. No equivale a validador HTML5 ni pruebas runtime. |
+
+
+| 2026-12-01 | `documentos/gestion/Consolidacion_prioridades_UX.md`, checkpoint, auditoría, tareas y matriz | MAN-CP-UX-AUD-088 / MAN-UX-PLAN-088 | Backlog MAN-069–087 priorizado por seguridad, cobertura editorial, UX funcional, semántica/recursos y regresión. Sin cambios funcionales. |
+
+
+| 2026-12-01 | M1–M10; matriz | MAN-CP-UX-AUD-089 / MAN-UX-CONT-089 | Se registra variación de densidad/soporte visual, especialmente M6/M8/M9/M10. No se declara omisión sin fuentes II–VII; sin cambios. |
+
+
+| 2026-12-01 | `.github/workflows/extraccion-fuentes.yml`, matriz | MAN-CP-UX-AUD-090 / MAN-SRC-090 | Se confirma workflow de extracción manual de fuentes, pero el conector actual no permite dispatch. No se modificó workflow ni se hizo commit artificial. |
+
+
+| 2026-12-01 | `documentos/fuentes/`, consolidación de prioridades; matriz | MAN-CP-UX-AUD-091 / MAN-SRC-091 | Inventario Git confirma DOCX II–VII y PDF presentes; se corrige estado: fuentes existentes pero sin extracción verificable. Pendiente ejecutar workflow autorizado. |
+
+
+| 2026-12-01 | `assets/js/navigation.js`, `modulos/modulo3.html`; matriz | MAN-CP-UX-AUD-092 / MAN-UX-NAV-092 | Se registra navegación poco profunda en M3: un solo acordeón contiene todo el protocolo y el TOC no indexa headings internos. Sin cambios. |
+
+
+| 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`; matriz | MAN-CP-UX-AUD-093 / MAN-UX-A11Y-093 | Se confirma segundo uso de scrollIntoView smooth sin reduced-motion en openSection; la tarea debe cubrir ambos scripts. Sin cambios. |
+
+
+| 2026-12-01 | `assets/js/main.js`, index/M1–M10 y scripts | MAN-CP-UX-AUD-094 / MAN-UX-A11Y-094 | Se confirma que openSection solo está definida, sin llamadas actuales; se ajusta su clasificación a deuda preventiva, no defecto runtime. |
+
+
+| 2026-12-01 | Artifact GitHub Pages local, index/M1–M10 y recursos; Plan UX013 | MAN-CP-UX-AUD-095 / MAN-UX-TEST-095 | Smoke test HTTP: 11/11 páginas y 144/144 referencias locales con HTTP 200. Sin fallos de recursos en artifact; interacción/browser pendiente. |
+
+| 2026-12-01 | `assets/js/main.js`, `assets/js/navigation.js`, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX014.md, checkpoint.md | MAN-CP-UX-AUD-096 / MAN-UX-A11Y-096 | Checkpoint de inicio para reduced-motion. Se decide conservar openSection como compatibilidad y adaptar ambos puntos de scroll. Sin cambios JS en este commit. |
+
+| 2026-12-01 | assets/js/main.js, assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, checkpoint.md | MAN-CP-UX-AUD-097 / MAN-UX-A11Y-097 | Se aplica reduced-motion en los dos puntos de scroll; openSection se conserva. Sintaxis V8 y simulación reduce/no-preference aprobadas; navegador real pendiente. |
+| 2026-12-01 | modulos/modulo3.html, assets/js/navigation.js, assets/css/style.css, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX015.md, checkpoint.md | MAN-CP-UX-AUD-098 / MAN-UX-NAV-098 | Checkpoint de inicio para añadir navegación a subtemas de M3. Se registran respaldos y alcance; sin cambios de código. |
+
+| 2026-12-01 | modulos/modulo3.html, assets/js/navigation.js, assets/css/style.css, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX015.md, checkpoint.md | MAN-CP-UX-AUD-099 / MAN-UX-NAV-099 | Se implementan diez enlaces a subtemas internos de M3 y apertura del panel contenedor en hash; CSS secundario. Sintaxis y verificaciones estáticas aprobadas; browser test pendiente. |
+
+
+| 2026-12-01 | documentos/gestion/Tareas_activas.md, Plan_implementacion_UX015.md, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-100 / MAN-UX-NAV-100 | Code Review M3 favorable; se corrige conteo de sublinks a diez y se restaura el registro histórico de nueve paneles ARIA pendientes. Sin cambios funcionales. |
+
+
+| 2026-12-01 | modulos/modulo6.html, modulos/modulo7.html, modulos/modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX016.md, checkpoint.md | MAN-CP-UX-AUD-101 / MAN-UX-SEM-101 | Checkpoint de inicio para asignar IDs estables a nueve paneles faltantes en M6/M7/M10; main.js ya gestiona aria-controls. Sin cambios HTML en este commit. |
+
+
+| 2026-12-01 | modulos/modulo6.html, modulos/modulo7.html, modulos/modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX016.md, checkpoint.md | MAN-CP-UX-AUD-102 / MAN-UX-SEM-102 | Se asignan nueve IDs a paneles M6/M7/M10; 11/11 relaciones botón/panel quedan identificables para aria-controls. Sin cambios JS. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-103 / MAN-UX-NAV-103 | Checkpoint de inicio para estandarizar enlaces de retorno al inicio del módulo; se define #inicio-modulo y etiqueta clara. Sin cambios HTML en este commit. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-104 / MAN-UX-NAV-104 | Se estandarizan 19 enlaces de retorno al inicio de cada módulo; 10 anclas de header y 10 enlaces al portal preservados. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX017.md, checkpoint.md | MAN-CP-UX-AUD-105 / MAN-UX-NAV-105 | Code Review favorable de enlaces de retorno; se confirma destino uniforme en 10 módulos y preservación del portal. Browser test pendiente. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX018.md, checkpoint.md | MAN-CP-UX-AUD-106 / MAN-UX-NAV-106 | Checkpoint de inicio para corregir foco después de navegación TOC, conservando comportamiento de Escape, toggle, clic exterior y aviso role=status. Sin cambios JS. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX018.md, checkpoint.md | MAN-CP-UX-AUD-107 / MAN-UX-NAV-107 | Se mueve foco al destino tras navegación TOC/hash; clic exterior, resize, Escape/toggle y role=status mantienen comportamiento accesible. Sintaxis V8 PASS; browser test pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX018.md, checkpoint.md | MAN-CP-UX-AUD-108 / MAN-UX-NAV-108 | Code Review favorable de foco TOC; prueba simulada de focusElement y sintaxis V8 aprobadas. Navegador real pendiente. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX019.md, checkpoint.md | MAN-CP-UX-AUD-109 / MAN-UX-PERF-109 | Checkpoint de inicio para desacoplar controles del fetch; carga progresiva, timeout por módulo y avisos. Sin cambios JS. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX019.md, checkpoint.md | MAN-CP-UX-AUD-110 / MAN-UX-PERF-110 | Controles TOC inicializan antes del fetch; carga progresiva por módulo, timeout 10 s, avisos locales y estado role=status. Harness y sintaxis PASS; browser test pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX019.md, checkpoint.md | MAN-CP-UX-AUD-111 / MAN-UX-PERF-111 | Code Review favorable del TOC no bloqueante; harness mixto aprobado. Browser test pendiente. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX020.md, checkpoint.md | MAN-CP-UX-AUD-112 / MAN-UX-SEM-112 | Checkpoint de inicio para añadir type=button a 30 acordeones; 10 toggles ya están correctamente tipados. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX020.md, checkpoint.md | MAN-CP-UX-AUD-113 / MAN-UX-SEM-113 | Se añade type=button a 30 acordeones; los diez toggles ya estaban tipados y permanecen sin cambios. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX020.md, checkpoint.md | MAN-CP-UX-AUD-114 / MAN-UX-SEM-114 | Code Review favorable de type=button en 30 acordeones; 10 toggles conservados. |
+
+
+| 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX021.md, checkpoint.md | MAN-CP-UX-AUD-115 / MAN-UX-SRC-115 | Se prepara artifact verificable con ocho PNG sin alt y manifiesto SHA-256; permisos de solo lectura y timeout. El push del workflow disparará extracción. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-116 / MAN-UX-IMG-116 | Se inspeccionan ocho PNG mediante artifact; se documentan alt precisos y duplicado exacto entre M4/M7. |
+
+
+| 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, modulos/modulo7.html, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-117 / MAN-UX-IMG-117 | Se añaden alt descriptivos a ocho imágenes informativas de M3/M4/M7; src y demás atributos preservados. |
+
+
+| 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-118 / MAN-UX-IMG-118 | Code Review favorable de ocho alt; se actualiza estado original de MAN-UX-IMG-073. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX023.md, checkpoint.md | MAN-CP-UX-AUD-119 / MAN-UX-SEM-077 | Auditoría de jerarquía de headings en M2/M3/M4/M5/M7/M8; se documenta normalización sin reescritura de contenido y preservación del sub-TOC M3. |
+
+
+| 2026-12-01 | modulos/modulo2.html, modulo3.html, modulo4.html, modulo5.html, modulo7.html, modulo8.html, assets/js/navigation.js, Auditoría.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX023.md, checkpoint.md | MAN-CP-UX-AUD-120 / MAN-UX-SEM-120 | Se normaliza jerarquía h1–h4 en seis módulos, se separan descripciones/subtítulos de headings en M3 y se conserva su sub-TOC. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX023.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-121 / MAN-UX-SEM-121 | Code Review favorable de normalización semántica; GitHub Pages build/deploy success; navegador/lector de pantalla queda pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Tareas_activas.md, Plan_implementacion_UX024.md, checkpoint.md | MAN-CP-UX-AUD-122 / MAN-UX-SEM-080 | Auditoría confirma tres contenedores vacíos redundantes; se documenta uso real/rutas rotas de tracklink_logo y conservación de activo sin referencias. |
+
+
+| 2026-12-01 | modulos/modulo2.html, modulos/modulo5.html, Auditoría.md, Plan_implementacion_UX024.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-123 / MAN-UX-SEM-123 | Se eliminan tres contenedores text-block vacíos en M2/M5; se preservan texto, imágenes, enlaces, IDs y CSS. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX024.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-124 / MAN-UX-SEM-124 | Code Review favorable de la eliminación de tres bloques vacíos; GitHub Pages build/deploy success. |
+
+
+| 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Tareas_activas.md, Plan_implementacion_UX025.md, checkpoint.md | MAN-CP-UX-AUD-125 / MAN-UX-RESP-125 / MAN-UX-A11Y-076 | Auditoría de tablas y estados secundarios; se documenta scroll accesible M1 y ajuste de borde hover por contraste. |
+
+
+| 2026-12-01 | modulos/modulo1.html, assets/css/style.css, Auditoría.md, Plan_implementacion_UX025.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-126 / MAN-UX-RESP-126 | Se añade scroll horizontal accesible a tabla ancha M1 y se mejora contraste del borde hover de tarjetas a 3.57:1; M8 sin cambios. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX025.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-127 / MAN-UX-A11Y-127 | Code Review favorable de tabla responsive y contraste; GitHub Pages build/deploy success; viewport/lector de pantalla pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX026.md, checkpoint.md | MAN-CP-UX-AUD-128 / MAN-UX-A11Y-128 | Se prepara extracción temporal de 84 PNG para auditar legibilidad y contraste de textos incrustados. |
+
+
+| 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Plan_implementacion_UX026.md, Tareas_activas.md, checkpoint.md | MAN-CP-UX-AUD-129 / MAN-UX-A11Y-129 | El workflow exporta dinámicamente los 84 PNG del manual con manifiesto SHA-256 para inspección visual temporal. |
+
+
+| 2026-12-01 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Plan_implementacion_UX026.md, checkpoint.md | MAN-CP-UX-AUD-130 / MAN-UX-A11Y-130 | Se corrige el escape de tabuladores/saltos de línea del manifiesto TSV de imágenes. |
+
+
+| 2026-12-01 | `index.html`, `assets/js/navigation.js`, `assets/css/style.css`; documentos de gestión | MAN-CP-UX-AUD-131 / MAN-UX-NAV-131 | Se registra incidencia: el botón «Contenido» de la portada no despliega la barra lateral. Auditoría estática preliminar; sin cambios funcionales. |
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX027.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-132 / MAN-UX-NAV-132 | Auditoría estática y harness del botón Contenido PASS; causa runtime no reproducida; sin cambios de código. |
+
+
+| 2026-12-01 | modulo3.html, Auditoría.md, Plan_implementacion_UX026.md, Plan_implementacion_UX028.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-133 / MAN-UX-A11Y-133 | Se completa alt del diagrama de habitáculo; extracción 84 PNG/TSV/SHA-256 validada y discrepancias técnicas registradas sin alterar pinouts. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX028.md, Tareas_activas.md, checkpoint.md | MAN-CP-UX-AUD-134 / MAN-UX-A11Y-134 | Code Review favorable del alt ampliado en M3; texto, IDs, enlaces e imágenes preservados; Pages build/deploy success. |
+
+
+| 2026-12-01 | Capacitacion_Tecnica_GPS.html, Plantilla.html, Auditoría.md, Plan_implementacion_UX029.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-135 / MAN-UX-IMG-135 | Se corrigen 13 rutas de imágenes rotas en las dos presentaciones para apuntar a assets/images. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX029.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-136 / MAN-UX-IMG-136 | Code Review favorable de 13 rutas de imágenes en presentaciones; GitHub Pages build/deploy success. |
+
+
+| 2026-12-01 | modulo1.html, Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-137 / MAN-UX-EDT-137 | Se corrige secuencia 1–18 y errata en glosario M1; definiciones se mantienen por diferencias con fuente PDF p. 8. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-138 / MAN-UX-EDT-138 | Code Review favorable del glosario M1; secuencia 1–18 y errata corregidas; Pages build/deploy success. |
+
+
+| 2026-12-01 | Auditoría.md, Plan_implementacion_UX030.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-138 / MAN-UX-EDT-138 | Code Review favorable del glosario M1; secuencia 1–18 y errata corregidas; Pages build/deploy success. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, Matriz_trazabilidad_fuentes_web.md, Plan_implementacion_UX031.md, checkpoint.md | MAN-CP-UX-AUD-139 / MAN-UX-IMG-072 | Se actualiza el inventario estático de figuras de preinstalación y limpieza; se documenta la ausencia del PPTX en la rama y el límite de inspección binaria. Sin cambios funcionales ni de recursos. |
+
+| 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX032.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-140 / MAN-UX-EDT-140 | Checkpoint de inicio: se coteja higiene/limpieza de la Unidad VI con DOCX Parte III y PDF p.37; se audita M6 y se registra respaldo exacto antes de implementar 6.4. |
+
+
+| 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX031.md, Plan_implementacion_UX032.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-141 / MAN-UX-EDT-140 | Se incorpora 6.4 de higiene y limpieza final en M6 según DOCX Parte III 4.4/PDF p.37; Code Review y pruebas estáticas PASS. Browser pendiente. |
+
+
+| 2026-12-01 | modulos/modulo1.html, Auditoría.md, Tareas_activas.md, Matriz_trazabilidad_fuentes_web.md, Plan_implementacion_UX030.md, checkpoint.md | MAN-CP-UX-AUD-142 / MAN-UX-EDT-137 | Cotejo de glosario M1: 14 términos en fuente frente a 18 en web; se documentan cuatro entradas suplementarias y tres diferencias de alcance. Sin cambios de contenido. |
+
+
+| 2026-12-01 | modulos/modulo6.html, modulo8.html, modulo9.html, modulo10.html; DOCX II–VII; Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX033.md, checkpoint.md | MAN-CP-UX-AUD-143 / MAN-UX-CONT-089 | Auditoría comparativa confirma cobertura parcial M6, omisión de diagnóstico M8, brecha de casos especiales M9 y respaldo OEM insuficiente M10. Sin cambios funcionales. |
+
+
+| 2026-12-01 | fuentes-extraidas.zip (artifact 15526130421); Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Tareas_activas_3.md, Plan_implementacion_UX034.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-144 / MAN-SRC-090/091/096 | Se verifica extracción de 7 DOCX, 223 medios, PDF texto y 40 páginas PNG; se cotejan periféricos y requisitos generales de Parte VII con módulos 2/4/5/7/9/10. Sin cambios funcionales. |
+
+
+| 2026-12-01 | modulos/modulo1.html–modulo10.html, Parte VII secciones 7/8.8/8.9, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX035.md, checkpoint.md | MAN-CP-UX-AUD-145 / MAN-SRC-097 | Inicio de auditoría estructural para mapear 13 grupos de requisitos. Se registra que 8.8 es el checklist operativo y 8.9 se solapa con sección 7. Sin cambios HTML. |
+
+
+| 2026-12-01 | Matriz_requisitos_instalacion_UX035.md, Matriz_trazabilidad_fuentes_web.md, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX035.md, checkpoint.md, Consolidacion_prioridades_UX.md | MAN-CP-UX-AUD-146 / MAN-SRC-097 | Matriz de 13 requisitos contrastada con M1–M10. Se propone 8.8 como checklist único en M4 sección 20; 8.9 como criterios de referencia sin segunda lista. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX036.md, checkpoint.md | MAN-CP-UX-AUD-147 / MAN-UX-EDT-141 | Checkpoint de inicio; se registran brechas de tendido/protección GPS y campos de orden de trabajo, y se respaldan M3/M4 por blob SHA. Sin cambios HTML en este commit. |
+
+
+| 2026-12-01 | modulos/modulo3.html, modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX036.md, checkpoint.md | MAN-CP-UX-AUD-148 / MAN-UX-EDT-141 | Se añaden criterios de tendido/protección y fijación GPS en M4 y campos de registro de instalación en M3 desde Parte VII. Comparación inversa y revisión estática PASS; Pages/browser pendientes. |
+
+
+| 2026-12-01 | modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX037.md, checkpoint.md | MAN-CP-UX-AUD-149 / MAN-UX-EDT-142 | Checkpoint de inicio para incorporar el checklist 8.8 una sola vez en M4 sección 20. Se registra respaldo exacto; sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo4.html, Auditoría.md, Tareas_activas_3.md, Plan_implementacion_UX037.md, checkpoint.md | MAN-CP-UX-AUD-150 / MAN-UX-EDT-142 | Se incorpora el checklist 8.8 una sola vez en M4 sección 20: cinco bloques, 27 puntos. Comparación inversa y revisión estática PASS; Pages/browser pendientes. |
+
+
+| 2026-12-01 | GitHub Pages run 46740883106; modulos/modulo3.html, modulos/modulo4.html; checkpoint.md, Auditoría.md, Tareas_activas_3.md | MAN-CP-UX-AUD-151 / MAN-UX-EDT-141/142 | Build/deploy Pages SUCCESS para el commit con los cambios M3/M4; prueba real de navegador responsive/teclado pendiente. |
+
+
+| 2026-12-01 | modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-152 / MAN-UX-EDT-143 | Checkpoint de inicio para ampliar diagnóstico no invasivo M8; se registran riesgos técnicos y respaldo exacto. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-153 / MAN-UX-EDT-143 | Se añade flujo de triage no invasivo y tabla de ocho síntomas con primeras verificaciones seguras; no se publican procedimientos eléctricos detallados. Revisión estática PASS; Pages/browser pendientes. |
+
+
+| 2026-12-01 | GitHub Pages run 46742053769; modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-154 / MAN-UX-EDT-143 | Build/deploy Pages SUCCESS para M8; prueba real responsive/teclado pendiente. |
+
+
+| 2026-12-01 | modulos/modulo9.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX039.md, checkpoint.md | MAN-CP-UX-AUD-155 / MAN-UX-EDT-144 | Checkpoint de inicio para añadir evaluación de factibilidad de vehículos especiales sin procedimientos de bloqueo ni HV. Se registra respaldo exacto; sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo10.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX040.md, checkpoint.md | MAN-CP-UX-AUD-156 / MAN-UX-EDT-145 | Checkpoint de inicio para retirar afirmaciones de fabricantes sin respaldo OEM y sustituirlas por cautelas generales de validación. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo9.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX039.md, checkpoint.md | MAN-CP-UX-AUD-157 / MAN-UX-EDT-144 | Se implementa evaluación de factibilidad M9 sin procedimientos de bloqueo/HV; comparación y revisión estática PASS; Pages SUCCESS. |
+| 2026-12-01 | modulos/modulo10.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX040.md, checkpoint.md | MAN-CP-UX-AUD-158 / MAN-UX-EDT-145 | Se retiran afirmaciones de fabricante sin respaldo OEM y se sustituyen por cautelas generales; comparación y revisión estática PASS; Pages pendiente. |
+
+
+| 2026-12-01 | GitHub Pages run 46743132684; modulos/modulo10.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX040.md, checkpoint.md | MAN-CP-UX-AUD-159 / MAN-UX-EDT-145 | Build/deploy Pages SUCCESS para la normalización de M10; prueba real responsive/teclado pendiente. |
+
+
+| 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-160 / MAN-UX-EDT-146 | Checkpoint de inicio para corregir fuerza de desmontaje, manejo de conectores y almacenamiento de piezas, basado en Partes II–III. Sin cambios HTML. |
+
+
+| 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-161 / MAN-UX-EDT-146 | Se corrige fuerza de desmontaje, manejo de conectores y almacenamiento de piezas; comparación inversa y revisión estática PASS; Pages/browser pendientes. |
+
+
+| 2026-12-01 | Tareas_activas_3.md, Tareas_activas_4.md, Tareas_activas_5.md, Tareas_activas_6.md, Auditoría.md, checkpoint.md | MAN-CP-UX-AUD-162 | Se restaura Tareas_activas_4 al original, se normaliza Tareas_activas_3 y se distribuyen las tareas recientes en continuaciones 5 y 6, eliminando duplicados y preservando registros. |
+
+
+| 2026-12-01 | GitHub Pages run 46744136947; modulos/modulo6.html, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-163 / MAN-UX-EDT-146 | Build/deploy Pages SUCCESS para M6; prueba real responsive/teclado pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-CP-UX-AUD-164 | Se precisa que Pages run 46744136947 desplegó b059ea0..., que incluye el cambio M6 61588526...; el run directo de 615885... fue cancelado. |
+
+
+| 2026-12-01 | modulos/modulo1.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PRESABERES-002 | Se recuperan en M1 los apartados fuente 1.1–1.4 de presaberes desde DOCX Parte I; respaldo exacto, comparación inversa y revisión estática registrados; QA de navegador pendiente. |
+
+
+| 2026-12-01 | modulos/modulo5.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-TOOLS-003A | Se añade descripción segura del multímetro digital en M5, con advertencia para no usar escalas de resistencia/corriente en circuitos energizados; comparación exacta y revisión estática PASS. Figura original image13.png permanece pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004 | Se registra matriz preliminar de correspondencia de las figuras de Parte I; casos ambiguos (pinout/conectores, logos, multímetro) quedan abiertos sin asignaciones especulativas. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004A | Se verifican visualmente correspondencias de M2: conectores GV300, modelos GV300/GV310/GV58/GV75, colores de arnés, advertencias y logotipo; se corrige asociación errónea y quedan recursos ambiguos en estado pendiente. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-CUT-METHODS-005 | Se detecta que M7/M9 no contienen los métodos fuente de apagado 6.5.1–6.5.5 de Parte V; se registra recuperación pendiente con revisión técnica de seguridad obligatoria. |
