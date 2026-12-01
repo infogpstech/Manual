@@ -490,3 +490,20 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Inspección exterior | Lista en texto concatenado y semántica deficiente | Checklist de carrocería, luces, retrovisores, insignias y neumáticos |
 | Comunicación | Informe, contacto y firmas en párrafo sin lista | Checklist verificable y claridad de registro/firma |
 | Inicio | autorización y traspaso a instalación poco formalizados | Validar flujo/orden de trabajo antes de reorganizar |
+
+
+### MAN-UX-AUD-014 — inventario estructural estático
+| Módulo | Acordeones | Imágenes reportadas | Sin alt reportadas | Observación |
+|---|---:|---:|---:|---|
+| M1 | 3 | 1* | 0 | Conteo de imágenes requiere confirmar patrón |
+| M2 | 4 | 15 | 0 | Títulos y cobertura en cotejo |
+| M3 | 1 | 22 | 2 | Texto y recepción bajo revisión |
+| M4 | 4 | 16 | 5 | Arnés/empalmes, revisar imágenes visualmente |
+| M5 | 4 | 27 | 0 | Cobertura herramientas y logística parcial |
+| M6 | 3 | 0 | 0 | 2 headings; verificar estructura/funciones |
+| M7 | 5 | 7 | 1 | Riesgos técnicos/relay pendientes |
+| M8 | 1 | 0 | 0 | 1 acordeón y tabla diagnóstica mínima |
+| M9 | 2 | 1 | 0 | Caso especial escaso |
+| M10 | 3 | 0 | 0 | Particularidades OEM escasas |
+
+*Conteo automatizado preliminar no validado visualmente.
