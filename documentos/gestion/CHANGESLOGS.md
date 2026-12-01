@@ -415,3 +415,6 @@
 
 
 | 2026-12-01 | `assets/css/style.css`; matriz | MAN-CP-UX-AUD-076 / MAN-UX-A11Y-076 | Muestreo de contraste de colores principales: todas las combinaciones revisadas superan 4.5:1; quedan estados y componentes secundarios por verificar. Sin cambios CSS; no se declara WCAG completo. |
+
+
+| 2026-12-01 | M2/M3/M4/M5/M7/M8; matriz | MAN-CP-UX-AUD-077 / MAN-UX-SEM-077 | Se precisan líneas de saltos h1–h6 y encabezados extensos en M3; se registra orden sidebar h2 antes de h1 principal. Sin cambios HTML; mapa semántico y validación asistiva pendientes. |

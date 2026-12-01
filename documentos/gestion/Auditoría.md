@@ -1566,3 +1566,16 @@ No se modificó contenido. No se validó procedimiento Smart Key ni transmisión
 
 ### MAN-UX-A11Y-076 — muestreo de contraste
 Se calcularon relaciones de contraste de colores principales en `style.css`: texto #25282b/#f3f4f5 13.46:1; #25282b/blanco 14.82:1; muted #646a70/blanco 5.47:1; heading #3f454b/blanco 9.70:1; link #333b42/blanco 11.38:1; blanco/#454b50 8.84:1; advertencia #51452f/#faf7ef 8.75:1. Las combinaciones muestreadas superan 4.5:1. No se evaluaron todos los estados/colores ni se realizó auditoría WCAG completa. Sin cambios CSS.
+
+
+### MAN-UX-SEM-077 — ubicación de saltos de encabezado
+| Módulo | Salto | Evidencia |
+|---|---|---|
+| M2 | h1 → h3 | línea 25 a 62 |
+| M3 | h1 → h3 | línea 25 a 36; h4 con títulos y texto concatenado en 101, 141, 237, 275, 295 |
+| M4 | h1 → h3 | línea 25 a 38 |
+| M5 | h1 → h4 | línea 25 a 38; subsecciones de herramientas en h4 |
+| M7 | h1 → h3 | línea 25 a 43 |
+| M8 | h1 → h4 | línea 25 a 35 |
+
+El h2 del sidebar precede al h1 del contenido en los diez módulos. La corrección debe considerar landmarks y orden de lectura, sin rebajar encabezados indiscriminadamente. Sin cambios HTML.

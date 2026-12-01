@@ -984,3 +984,16 @@ La inspección visual de los ocho PNG y el rastreo de referencias CSS/JS a los d
 | #51452f / #faf7ef | 8.75:1 | Supera 4.5:1 |
 
 Muestreo parcial; no es auditoría WCAG completa ni cubre todos los estados.
+
+
+## MAN-CP-UX-AUD-077 — encabezados por módulo
+| Módulo | Niveles/ubicaciones | Trabajo requerido |
+|---|---|---|
+| M2 | h1 línea 25 → h3 línea 62 | Introducir nivel intermedio si la estructura lo justifica |
+| M3 | h1 25 → h3 36; h4 extensos en 101/141/237/275/295 | Separar subtítulos y texto explicativo |
+| M4 | h1 25 → h3 38 | Revisar jerarquía |
+| M5 | h1 25 → h4 38 | Crear jerarquía coherente de herramientas/materiales |
+| M7 | h1 25 → h3 43 | Revisar jerarquía |
+| M8 | h1 25 → h4 35 | Revisar jerarquía |
+
+El h2 del sidebar antecede al h1 principal en M1–M10; validar con landmarks/lector de pantalla antes de decidir cambios.

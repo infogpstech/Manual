@@ -382,3 +382,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** muestreo de colores principales favorable; revisión parcial.
 - Completar contraste de estados hover, focus, active, disabled, avisos y componentes secundarios; revisar gráficos/texto incrustado en imágenes.
 - Validar en navegador y lector de pantalla tras resolver encabezados, alt, ARIA, foco y movimiento reducido.
+
+
+### MAN-UX-SEM-077 — normalización semántica de headings
+- **Estado:** ubicaciones exactas registradas; implementación pendiente.
+- Definir jerarquía h1/h2/h3 por módulo y mantener el título del sidebar dentro de una estructura de navegación coherente.
+- Separar texto descriptivo y subtítulos que actualmente están dentro de elementos h4 (M3 líneas 101, 141, 237, 275 y 295).
+- Normalizar M5/M8, donde se salta directamente de h1 a h4, y los saltos h1→h3 de M2/M3/M4/M7.
+- Validar outline, navegación por encabezados y orden de lectura con lector de pantalla; no modificar títulos técnicos sin cotejo editorial.
