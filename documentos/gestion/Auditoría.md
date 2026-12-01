@@ -1368,3 +1368,14 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Sumado al inventario MAN-UX-IMG-056, quedan revisados M1–M10: M3 (2), M4 (5) y M7 (1) conservan ocho imágenes informativas sin atributo alt. Los alt vacíos de iconos de advertencia se consideran decorativos si el aviso textual acompaña.
 
 **Estado:** inventario estático completo de etiquetas img en M1–M10. No incluye validación visual en navegador, carga real de red, ni verificación de contraste/resolución.
+
+
+### MAN-UX-SEM-058 — jerarquía de encabezados y anclas internas M1–M10
+**Archivos:** `modulos/modulo1.html`–`modulos/modulo10.html`.
+
+- **Jerarquía:** se detectaron saltos de nivel de encabezado en M2 (h1→h3, línea 62), M3 (h1→h3, línea 36), M4 (h1→h3, línea 38), M5 (h1→h4, línea 38), M7 (h1→h3, línea 43) y M8 (h1→h4, línea 35). Los módulos M1, M6, M9 y M10 no mostraron saltos según la comprobación estática. Revisar la jerarquía semántica considerando que el encabezado “Contenido del manual” pertenece a la navegación lateral y no necesariamente debe ser h1 del documento.
+- **Anclas locales rotas:** 16 enlaces `href="#intro_manual_borrador_i"` no encuentran un elemento con ese id en su propio archivo: M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1), M9 (2). En M1 el id sí existe. Los enlaces aparecen como “Volver al Índice” y no retornan a un destino local válido en esos módulos.
+- **IDs duplicados:** no se encontraron IDs duplicados en M1–M10 durante el análisis estático.
+- **Limitación:** análisis regex/estático; no reemplaza pruebas de navegación con navegador ni verificación de los destinos globales.
+
+**Impacto:** accesibilidad y navegación por teclado/lector de pantalla; experiencia de retorno al índice. **Estado:** hallazgos, sin modificaciones.

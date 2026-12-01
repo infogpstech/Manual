@@ -63,3 +63,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - 89 referencias img, todas con ruta existente; 8 imágenes informativas sin alt (M3 2, M4 5, M7 1). M6/M8/M10 sin imágenes; M1/M2/M9 sin alt ausente.
 - Inventario estático completo; navegador pendiente.
 - **Siguiente:** auditoría de jerarquía de encabezados, semántica y enlaces internos M1–M10; pruebas automatizadas disponibles.
+
+
+## MAN-CP-UX-AUD-058 — semántica y anclas M1–M10
+- Saltos de encabezado en M2/M3/M4/M5/M7/M8.
+- 16 enlaces `#intro_manual_borrador_i` sin destino local en M2/M3/M4/M5/M7/M8/M9; no hay IDs duplicados.
+- **Siguiente:** definir destino global/local de “Volver al Índice” y auditar enlaces entre páginas. Navegador pendiente; sin cambios HTML.

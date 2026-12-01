@@ -326,3 +326,10 @@
 - M6/M8/M10 no contienen etiquetas img; M1/M2/M9 no presentan alt ausente.
 - Inventario estático completo; no equivale a validación de carga en navegador ni revisión visual responsive. Sin modificaciones HTML.
 - Siguiente: auditar jerarquía de encabezados, estructura semántica y enlaces internos en M1–M10; luego ejecutar pruebas automatizadas disponibles.
+
+
+### MAN-CP-UX-AUD-058 — semántica y navegación interna M1–M10
+- Fecha: 2026-12-01. Se analizaron encabezados, IDs y anclas locales en los diez módulos HTML.
+- Saltos de encabezado detectados en M2, M3, M4, M5, M7 y M8; 16 enlaces locales `#intro_manual_borrador_i` sin destino en su propio archivo (M2 3, M3 1, M4 4, M5 4, M7 1, M8 1, M9 2). Sin IDs duplicados.
+- Análisis estático; pruebas de navegador/teclado pendientes. No se modificó HTML.
+- Siguiente: determinar destino correcto de “Volver al Índice” (índice global vs. inicio del módulo), auditar enlaces entre páginas y documentar plan de corrección semántica sin romper navegación global.

@@ -358,3 +358,6 @@
 
 
 | 2026-12-01 | `modulos/modulo1.html`, `modulos/modulo2.html`, `modulos/modulo6.html`, `modulos/modulo8.html`, `modulos/modulo9.html`, `modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-057 / MAN-UX-IMG-057 | Inventario estático M1–M10 completado: 89 referencias img, 0 rutas rotas, 8 imágenes informativas sin alt en M3/M4/M7; sin validación de navegador. Sin cambios funcionales. |
+
+
+| 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`; matriz | MAN-CP-UX-AUD-058 / MAN-UX-SEM-058 | Auditoría estática de encabezados y anclas: saltos de nivel en M2/M3/M4/M5/M7/M8 y 16 enlaces locales “Volver al Índice” sin destino en M2/M3/M4/M5/M7/M8/M9. Sin cambios HTML. |

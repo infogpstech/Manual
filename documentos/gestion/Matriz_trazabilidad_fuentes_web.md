@@ -779,3 +779,13 @@ Todas las rutas anteriores existen en el árbol de la rama. Alt vacío en iconos
 | M3/M4/M5/M7 | 72 | 0 | 8 | Hallazgos detallados en MAN-CP-UX-AUD-056 |
 
 Total auditado M1–M10: 89 referencias img, todas con ruta existente; 8 imágenes informativas sin atributo alt, concentradas en M3/M4/M7. Verificación estática de rutas; navegador pendiente.
+
+
+## MAN-CP-UX-AUD-058 — trazabilidad semántica y navegación local
+| Tipo | Módulos afectados | Evidencia | Resultado |
+|---|---|---|---|
+| Saltos de encabezado | M2, M3, M4, M5, M7, M8 | h1→h3 o h1→h4; líneas 35–62 según módulo | Revisar jerarquía semántica; diferenciar encabezado de sidebar y contenido |
+| Anclas locales inválidas | M2 (3), M3 (1), M4 (4), M5 (4), M7 (1), M8 (1), M9 (2) | 16 enlaces `#intro_manual_borrador_i` sin id local | Corregir destino “Volver al Índice” tras definir si debe apuntar a índice global o inicio de módulo |
+| IDs duplicados | M1–M10 | Búsqueda estática | Ninguno localizado |
+
+La validación es estática; pendiente prueba real de navegación, foco y lector de pantalla.
