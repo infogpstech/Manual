@@ -451,3 +451,6 @@
 
 
 | 2026-12-01 | `documentos/gestion/Consolidacion_prioridades_UX.md`, checkpoint, auditoría, tareas y matriz | MAN-CP-UX-AUD-088 / MAN-UX-PLAN-088 | Backlog MAN-069–087 priorizado por seguridad, cobertura editorial, UX funcional, semántica/recursos y regresión. Sin cambios funcionales. |
+
+
+| 2026-12-01 | M1–M10; matriz | MAN-CP-UX-AUD-089 / MAN-UX-CONT-089 | Se registra variación de densidad/soporte visual, especialmente M6/M8/M9/M10. No se declara omisión sin fuentes II–VII; sin cambios. |

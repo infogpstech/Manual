@@ -1635,3 +1635,7 @@ Artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare co
 
 ### MAN-UX-PLAN-088 — consolidación de prioridades
 Se actualizó `Consolidacion_prioridades_UX.md` para incorporar hallazgos MAN-069–087, separando bloqueos P0 técnicos, P1 editoriales/UX, P2 semántica/recursos y P3 regresión. Se mantiene auditoría abierta por fuentes II–VII y navegador no disponible. Sin cambios funcionales.
+
+
+### MAN-UX-CONT-089 — densidad de módulos y soporte visual
+Se observa variación importante de extensión/recursos: M6 3.3 KB, 3 acordeones y sin imágenes; M8 2.1 KB, un acordeón, una tabla con dos fallas y sin imágenes; M9 2.3 KB, dos acordeones y solo icono de advertencia; M10 2.4 KB, tres acordeones y sin imágenes. M2–M5 presentan entre 15 y 27 imágenes por módulo. Se registra como posible desbalance, no como omisión confirmada, porque faltan fuentes II–VII verificables. Sin cambios.

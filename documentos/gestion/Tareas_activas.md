@@ -462,3 +462,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Ejecutar P1 de UX con respaldo, tarea atómica y pruebas autorizadas; primero definir destino de enlaces y alcance de flujo/estructura.
 - Completar inspección visual de PNG antes de alt/reubicación.
 - Mantener P2/P3 detrás de los bloqueos de prueba; no cerrar sin evidencia.
+
+
+### MAN-UX-CONT-089 — verificar densidad de M6/M8/M9/M10
+- **Estado:** indicio estructural; no se declara contenido faltante.
+- Cotejar M6, M8, M9 y M10 con sus fuentes originales para confirmar si su brevedad y ausencia de figuras son intencionales.
+- Si la fuente confirma omisiones, definir contenido/figuras con aprobación editorial y técnica; no ampliar por inferencia.

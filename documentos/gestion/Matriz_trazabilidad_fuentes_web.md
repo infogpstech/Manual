@@ -1113,3 +1113,14 @@ El artifact HTML/CSS/JS coincide con la rama actual; los commits intermedios sol
 
 ## MAN-CP-UX-AUD-088 — backlog consolidado
 Prioridades y dependencias actualizadas en `Consolidacion_prioridades_UX.md`: P0 seguridad/OEM; P1 cobertura editorial y UX funcional; P2 semántica/recursos; P3 regresión/pulido. Fuentes II–VII y navegador autorizado continúan como bloqueos.
+
+
+## MAN-CP-UX-AUD-089 — densidad de módulos
+| Módulo | Tamaño aprox. | Acordeones | Imágenes | Observación |
+|---|---:|---:|---:|---|
+| M6 | 3.3 KB | 3 | 0 | Desmontaje sin apoyo visual |
+| M8 | 2.1 KB | 1 | 0 | Tabla con 2 fallas comunes |
+| M9 | 2.3 KB | 2 | 1 icono | Casos especiales muy breve |
+| M10 | 2.4 KB | 3 | 0 | Resumen de tres fabricantes |
+
+Indicio de densidad desigual; validar con fuentes II–VII antes de clasificar como omisión.
