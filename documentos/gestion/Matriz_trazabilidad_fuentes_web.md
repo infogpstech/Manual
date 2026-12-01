@@ -309,3 +309,25 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | 881–924 | Otras causas, conclusiones y tres tablas | Ausente | Validar cifras, unidades y contexto; diferenciar diagnóstico GPS del diagnóstico automotriz externo |
 
 **Referencias de PDF:** VIII, páginas 104–107; IX, página 108; X, páginas 109–115. Las páginas 109–115 corresponden a la versión más breve del diagnóstico; los detalles de batería de DOCX líneas 662–924 no se localizaron en ese tramo del PDF.
+
+
+
+### MAN-SRC-011-D — periféricos y normas generales (Parte VII, líneas 1–141)
+| Rango DOCX | Contenido | Destino web | Estado | Hallazgo/acción |
+|---|---|---|---|---|
+| 1–16 | Micrófono: conexión, ubicación, confidencialidad | M2 menciona audio; M4 menciona micrófonos en planificación | Parcial / privacidad crítica | Falta consentimiento/aviso a personas captadas, política de audio, retención/acceso; validar zonas de airbags de techo |
+| 17–37 | Parlante GV300W/GV310LAU, pin 9/10, alimentación y montaje | M2 general; M4 menciona periféricos | Parcial | Cotejar pin 9/10 y alimentación 11/6 de imagen 5 con ficha del arnés; pruebas y montaje OEM |
+| 38–46 | Buzzer, GND y salida programable pin 7/café | M2/M4 sin flujo completo | Parcial/ausente | Verificar tipo de salida/carga/compatibilidad y prueba funcional |
+| 47–52 | Sensor de temperatura y módulo adicional | No localizado como procedimiento | Ausente | Corregir frase fuente incompleta; documentar sensor/módulo, pinout y configuración de fabricante |
+| 53–56 | Sensor de nivel de combustible | M2/M4 sin procedimiento completo | Parcial/ausente | Documentación específica, compatibilidad, instalación y calibración por sensor |
+| 59–64 | Seguridad general y exclusión de circuitos críticos | M5/M9 parcial | Parcial | Criterios de parada, consulta OEM y zonas de airbag/HV |
+| 65–67 | Identificación de circuitos y estados | M5/M7 parcial | Parcial | No identificar por color; prueba con método OEM y protección |
+| 68–77 | Alimentación y tierra | M4 | Parcial | Verificar capacidad, fusible, caída de tensión y masa adecuada |
+| 78–92 | Empalmes, tendido y protección | M4 | Parcial | Revisar tensión mecánica, holgura, bordes, calor, humedad y aplastamiento |
+| 93–106 | Unidad y antena GNSS | M1/M2/M4 | Parcial | Equilibrar ubicación discreta, recepción, acceso, OEM y airbags |
+| 107–115 | Instalación de accesorios | M2/M4 | Parcial | Matriz de compatibilidad, polaridad, pinout, fijación y pruebas por modelo |
+| 116–123 | Relés y sistemas de bloqueo | M7 | Parcial / validación crítica | Contradicción 85/86 y procedimientos riesgosos; mantener bloqueado hasta validación OEM |
+| 124–126 | Vehículos no convencionales | M9/M10 | Parcial | Falta evaluación de factibilidad y criterio de detención/escalamiento |
+| 127–141 | Pruebas finales y condición de instalación | M4, panel de calidad | Parcial | El panel solo destaca tres fotos; faltan pruebas GNSS, accesorios, reinstalación, ruidos y funcionamiento original |
+
+**Editorial fuente:** línea 19, frase extensa; línea 52, oración incompleta; línea 141, puntuación y sintaxis deficientes. Unificar nombres de modelos y términos solo después de fijar el glosario oficial.
