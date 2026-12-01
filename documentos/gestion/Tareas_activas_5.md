@@ -21,3 +21,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3 y 4. Se abre este archivo 
 - Revisar acordeón 3 en `modulos/modulo1.html`: numeración omitida/repetida, formato ordinal y errata «aLTErnativo».
 - Corregir consecutividad y ortografía/terminología con cotejo a fuente legible; verificar referencias del glosario.
 - Estado: pendiente, auditoría estática confirmada. Sin modificación de contenido funcional.
+
+
+## Consolidación preliminar — etapas de auditoría
+- **Estado:** auditoría estática continua; no declarar cierre integral mientras falte fuente DOCX II–VII legible y validación de imágenes/navegación en navegador.
+- **Hallazgos pendientes conocidos:** MAN-UX-AUD-014–040, según los registros de Auditoría y Matriz. Revisar prioridad/dependencias en una tabla de cierre sin reescribir hallazgos existentes.
+- **Bloqueadores de validación:** fuente DOCX de partes II–VII sin extracción íntegra legible; prueba visual y de navegador no ejecutada; cotejo OEM/técnico de circuitos, relés y referencias de fabricante no completado.
+- **Etapas realizadas en esta continuidad:** inventario gráfico/rutas, enlaces internos/externos, consistencia terminológica y referencias cruzadas, cobertura M1–M10, reconfirmación de hallazgos.
+- **Siguiente paso:** consolidar prioridades y dependencia entre hallazgos, agrupar correcciones en lotes mínimos, establecer plan de verificación y criterios de aceptación, sin iniciar implementación hasta terminar el cotejo de fuente/validaciones necesarias.
