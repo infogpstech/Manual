@@ -769,3 +769,9 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - **Hallazgos:** imágenes 21/22 sin alt; lista exterior (carrocería, faros, retrovisores, insignias, llantas y repuesto) concatenada; informe/contacto/firma en párrafo; el flujo inicial adelanta instalación y comandos antes de finalizar la recepción; falta un registro claro de autorización/traspaso.
 - **Sin cambios:** no se editó M3; imágenes requieren inspección visual y el orden requiere cotejo con fuente continua.
 - **Continuación:** completar matriz de cobertura de Partes II–VI y visuales, resolver trazabilidad, revisar consistencia entre módulos, recursos, referencias y pruebas; mantener validaciones técnicas/OEM bloqueadas.
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-041 — inventario de imágenes y rutas
+- 2026-12-01. Revisión de inventario/rutas de imágenes, reconfirmación del hallazgo MAN-UX-AUD-039; sin modificaciones funcionales.
