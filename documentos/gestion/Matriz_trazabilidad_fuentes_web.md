@@ -1364,3 +1364,10 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | Promise.race/clearTimeout | Revisado |
 | role=status / aria-busy | PASS |
 | Browser con red lenta | Pendiente |
+
+
+## MAN-CP-UX-AUD-112 — type en botones
+| Control | Cantidad | type actual | Acción |
+|---|---:|---|---|
+| accordion | 30 | ausente | Añadir type="button" |
+| manual-nav-toggle | 10 | button | Conservar sin cambios |

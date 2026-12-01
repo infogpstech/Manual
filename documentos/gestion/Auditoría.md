@@ -1833,3 +1833,12 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Harness simulado confirmó controles activos con diez fetch pendientes, menú operativo, timeout de un módulo, error de red en otro y ocho respuestas exitosas.
 - **Resultado:** Code Review favorable; sin cambios adicionales de código.
 - **Límite:** falta prueba real con red lenta, navegación y consola en navegador autorizado.
+
+
+### MAN-UX-SEM-112 — auditoría de tipo de botones
+- Fecha: 2026-12-01. Se revisaron los botones en M1–M10.
+- Se encontraron 30 botones accordion sin atributo type; ninguno declara type explícito.
+- Los diez botones manual-nav-toggle ya declaran type="button" en M1–M10; no requieren modificación.
+- Decisión: añadir type="button" únicamente a los 30 botones accordion. No cambiar texto, clases, atributos ARIA, listeners ni estructura de paneles.
+- Respaldos M1–M10: b939d21de19aac9f56b43b831e785221cc12a1b4; 6eb1d955974f9ed15b13165ea72ada6bc3136184; 89693c744f57834b02424634efcf5ea83c12a497; 04226575ff952760a2ab09d2b6284ae4dcc64f92; b1b14c3a26a888b2bc04274f48b6ffdc21bb1afc; a251d200296adcf079f3333d678717625ad72da0; 80ae224210b243b4299221f91c7a080eaf3694c9; c2a0da06b73a1a6bfe06ffb6184dc879fee20011; a325245bb299218732a5fe322827d3835d279325; 7b38a69e25e4979742772e259c5116a6c339d775.
+- Estado: auditoría completada; sin cambios HTML en este commit.

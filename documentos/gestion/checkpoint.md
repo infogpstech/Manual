@@ -1,10 +1,3 @@
-### MAN-CP-UX-AUD-082 — asociación estructural de acordeones
-- Fecha: 2026-12-01. Se verificó en M1–M10 la estructura de cada botón `.accordion` y su elemento hermano inmediato.
-- Resultado: 30 botones accordion; los 30 están seguidos inmediatamente por un elemento `.panel`. No se detectaron asociaciones botón/panel incorrectas en esta pasada.
-- Se mantienen 9 paneles sin ID (M6:3, M7:3, M10:3), por lo que la estructura existe pero `main.js` no puede asignar `aria-controls` a esos nueve casos.
-- **Estado:** comprobación estática favorable para asociación estructural; sin cambios HTML/JS. Siguiente: asignar IDs únicos y comprobar relación ARIA después de corrección en navegador.
-
-
 ### MAN-CP-UX-AUD-083 — inicialización de navegación bloqueada por fetch
 - Fecha: 2026-12-01. Revisión de orden de ejecución en `assets/js/navigation.js`.
 - El callback `DOMContentLoaded` es async y ejecuta `await Promise.all` para obtener los nueve módulos restantes antes de registrar los listeners del botón toggle, TOC, clic exterior, teclado, resize, hashchange y popstate.
@@ -271,3 +264,12 @@
 - foco, reduced-motion y sub-TOC M3 preservados.
 - Sintaxis V8 PASS. Browser/red lenta real pendiente.
 - Siguiente: continuar con el siguiente hallazgo P1 semántico; type=button en 30 acordeones y 10 toggles.
+
+
+### MAN-CP-UX-AUD-112 — inicio de type explícito en acordeones
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 071e573be720173847cbee8c7f0f4756b1d3c452.
+- Auditoría M1–M10: 30 botones accordion sin type; diez botones manual-nav-toggle ya declaran type="button".
+- Decisión: añadir type="button" únicamente a los 30 acordeones; conservar los diez toggles.
+- Respaldos M1–M10 registrados en Auditoría.md y Plan_implementacion_UX020.md.
+- Estado: checkpoint de inicio; sin cambios HTML.
+- Siguiente: aplicar type=button a los 30 acordeones y verificar los 40 controles objetivo.

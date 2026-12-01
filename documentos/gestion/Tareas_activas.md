@@ -650,3 +650,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Carga progresiva, timeout de 10 s, errores aislados, enlaces directos y avisos role=status revisados.
 - No se detectaron regresiones en foco, reduced-motion ni sub-TOC M3.
 - Browser test real con red lenta pendiente.
+
+
+### MAN-UX-SEM-082 — type explícito en controles
+- Estado: auditoría completada; implementación iniciada tras MAN-CP-UX-AUD-112.
+- Añadir type="button" a los 30 botones accordion de M1–M10.
+- Los diez botones manual-nav-toggle ya tienen type="button"; no modificarlos.
+- Mantener atributos ARIA, clases, texto, orden y relaciones botón/panel.
+- Respaldos M1–M10 registrados en MAN-UX-SEM-112.
+- Pruebas: 30/30 acordeones type=button; 10/10 toggles siguen type=button; cero botones objetivo sin type.
