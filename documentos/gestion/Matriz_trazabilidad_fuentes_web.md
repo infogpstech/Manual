@@ -464,3 +464,7 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | p. 37 | Higiene, protectores, orden y limpieza final | No se encontró sección | Omisión confirmada |
 | M3 flujo introductorio | Recepción, firmas, señales, instalación, comandos, fotos | Mezcla etapas de recepción e instalación | Reestructurar fases; no coincide con secuencia fuente |
 | M3 preparación | Relé y pulsador «indispensables» | No es requisito universal en Parte III | Condicionar a orden/modelo/alcance |
+
+
+### MAN-GOV-002 — Nota de alcance sobre archivos fragmentados
+Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual original y no se deben interpretar como módulos independientes. La correspondencia debe realizarse por tema, título, paginación y continuidad, no por número de archivo. Un módulo web puede contener información proveniente de varios fragmentos y un fragmento puede abarcar temas de más de un módulo. El índice y la estructura pedagógica del manual completo, no los límites de los archivos, determinan la estructura web.
