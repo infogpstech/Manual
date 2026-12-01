@@ -277,3 +277,13 @@
 - Respaldo exacto de M5 creado antes de cambios: blob e09da122aa34692ce3a8252077be9fc3196543c6 en documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-003/.
 - Auditoría MAN-UX-TOOLS-003 y tarea activa registradas. No se modifica código en esta fase.
 - Próximo paso: resolver la transferencia íntegra de la imagen fuente o continuar con otra correspondencia de figuras verificable sin modificar recursos binarios ausentes. No agregar procedimientos eléctricos potencialmente peligrosos del texto fuente sin revisión técnica.
+
+
+### MAN-CP-UX-TOOLS-003A — descripción segura del multímetro M5
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Tarea MAN-UX-TOOLS-003A: se añade en M5 una descripción general del multímetro digital, antes del probador de línea, y una advertencia explícita contra el uso de escalas de resistencia o corriente en circuitos energizados.
+- Commit funcional: d62cdbdbea9ceb654b50e00e2b43c62de42fc8b3; blob M5 cdc34271f74f29273bce366b814ca4bfd3cdc565.
+- Respaldo exacto M5: blob e09da122aa34692ce3a8252077be9fc3196543c6. Comparación inversa exacta: PASS; retirar el único bloque insertado restaura byte por byte el respaldo.
+- Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, seis imágenes de herramientas preservadas y ninguna ruta nueva a imagen inexistente. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
+- Auditoría, tarea activa y CHANGESLOGS actualizados. No se ejecutó build Pages ni QA de navegador.
+- MAN-UX-TOOLS-003B sigue abierta: figura original image13.png, pendiente de confirmar derechos y transferir el recurso binario. Próxima actividad: continuar con el cotejo de las figuras fuente de Parte I y demás módulos, sin detener las tareas no bloqueadas por este recurso.
