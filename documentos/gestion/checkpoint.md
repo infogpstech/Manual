@@ -112,3 +112,12 @@
 - Fuente: Parte VII §7.6, §7.7 y §8.3. M4 §13 ya cubre parcialmente tierra/chasis; no duplicar.
 - Respaldos exactos previos: M3 blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 blob d4e5876d1f2097e914269c9d26768298b7fd3f36.
 - Sin cambios funcionales en este commit. Siguiente: añadir solo criterios explícitos de fuente y comparar contra los blobs de respaldo.
+
+
+### MAN-CP-UX-AUD-148 — implementación editorial M3/M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: bc394856634b3378a86ce170c02f17e98fc5a1a3.
+- M4: añadidas subsecciones de tendido/protección del cableado y ubicación/fijación del GPS, basadas en Parte VII §7.6–7.7.
+- M3: añadidos campos de registro IMEI, SIM, funciones instaladas, observaciones y condiciones para futuras intervenciones, basados en Parte VII §8.3.
+- M4 sección 13 (terminales/tierra) preservada sin duplicación.
+- Comparación inversa contra blobs originales: PASS; 0 IDs duplicados; 0 errores de balance de etiquetas en revisión estática; sin cambios CSS/JS/medios/IDs existentes.
+- Build Pages y navegador real pendientes. MAN-UX-EDT-141 permanece abierta hasta completar verificaciones.

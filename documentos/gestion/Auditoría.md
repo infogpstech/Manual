@@ -2311,3 +2311,13 @@ Sin cambios HTML. No se añadieron procedimientos ni valores técnicos. La audit
 **Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 562809f8ce38682efa168a821d0979414c6b4412.
 
 Auditoría de M3/M4 frente a Parte VII §7.6, §7.7 y §8.3. M4 sección 10 planifica ubicación del GPS para calcular longitud y agrupar el arnés, pero no desarrolla tendido/sujeción/protección ni fijación y condiciones de ubicación del equipo. M4 sección 13 ya aborda terminales de anillo/horquilla, contacto directo con metal del chasis y efecto de recubrimientos; se conserva sin duplicar. M3 describe la orden de trabajo y contiene el rótulo «Información del dispositivo GPS», pero no enumera de forma textual IMEI, SIM, funciones instaladas, observaciones y condiciones particulares. Respaldos previos: M3 blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 blob d4e5876d1f2097e914269c9d26768298b7fd3f36. Sin cambios HTML en este checkpoint.
+
+
+### MAN-CP-UX-AUD-148 — implementación editorial M3/M4 y revisión estática
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit de implementación:** bc394856634b3378a86ce170c02f17e98fc5a1a3.
+
+Se añaden en M4 dos subsecciones basadas en Parte VII §7.6–7.7: distribución/tendido/protección del cableado y ubicación/fijación de la unidad GPS. Se añaden en M3 los campos de registro enumerados en Parte VII §8.3: IMEI, SIM, funciones instaladas, observaciones y condiciones particulares para futuras intervenciones. M4 sección 13 de terminales/tierra no se modificó ni duplicó.
+
+**Respaldo y comparación:** M3 original blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 original blob d4e5876d1f2097e914269c9d26768298b7fd3f36. Al retirar únicamente los bloques añadidos, ambos documentos coinciden exactamente con sus respaldos. Se verificaron 0 IDs duplicados; M3 conserva 15 IDs y M4 8; comprobación de etiquetas HTML sin desbalances ni elementos abiertos. Sin cambios CSS/JS/medios/navegación.
+
+**Estado:** revisión estática favorable; build Pages y prueba real de navegador responsive/teclado pendientes.

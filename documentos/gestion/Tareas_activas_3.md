@@ -45,3 +45,13 @@
 - **Respaldos previos:** modulo3.html blob SHA 96196b4985c0036f831562b8489dd6993e2b1477; modulo4.html blob SHA d4e5876d1f2097e914269c9d26768298b7fd3f36 (commit base 562809f8ce38682efa168a821d0979414c6b4412).
 - **Restricciones:** usar solo criterios textuales de la fuente; no añadir valores, pinouts, procedimientos de corte, ubicación de micrófono ni instrucciones OEM; no modificar imágenes, CSS, JS, IDs o navegación.
 - **Plan:** documentos/gestion/Plan_implementacion_UX036.md.
+
+
+## Resultado MAN-UX-EDT-141 — implementación M3/M4
+- **Estado:** implementación completada; revisión estática favorable; Pages y navegador real pendientes.
+- **M4:** se añadieron «Distribución, tendido y protección del cableado» y «Ubicación y fijación de la unidad GPS» dentro de «Ensamble del Arnés Eléctrico», conforme a Parte VII §7.6–7.7.
+- **M3:** se añadieron los campos de IMEI, SIM, funciones instaladas, observaciones y condiciones particulares para futuras intervenciones, conforme a Parte VII §8.3.
+- **Comparación inversa:** al retirar únicamente los bloques añadidos, M3 y M4 coinciden exactamente con los respaldos. M3 original blob 96196b4985c0036f831562b8489dd6993e2b1477; M4 original blob d4e5876d1f2097e914269c9d26768298b7fd3f36.
+- **Revisión estática:** cero IDs duplicados (M3: 15; M4: 8), cero desbalances de etiquetas; no se modificaron IDs existentes, CSS, JS, imágenes ni navegación.
+- **Commit de implementación:** bc394856634b3378a86ce170c02f17e98fc5a1a3.
+- **Pendiente:** build Pages del commit restaurado/actualizado y prueba real responsive/teclado. No cerrar la tarea hasta registrar esas verificaciones.

@@ -1504,3 +1504,10 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 - 8.8: cinco bloques de checklist final; no existe copia web equivalente completa. M4 sección 20 solo enumera tres fotografías. Recomendación: incorporar 8.8 una sola vez en M4 sección 20.
 - 8.9: criterios de aceptación que se solapan con sección 7 y 8.8; no duplicar como segundo checklist. Documentación en M3, limpieza en M6, diagnóstico en M8.
 - Sin cambios HTML. Sin validación OEM ni inspección visual completa de imágenes.
+
+
+## MAN-CP-UX-AUD-148 — implementación M3/M4 desde Parte VII
+- M4: se añaden criterios de tendido/protección del cableado y ubicación/fijación GPS (§7.6–7.7).
+- M3: se enumeran IMEI, SIM, funciones instaladas, observaciones y condiciones particulares (§8.3).
+- M4 §13 tierra/terminales se conserva sin duplicación.
+- Comparación inversa y revisión estática PASS; build Pages/browser pendientes.

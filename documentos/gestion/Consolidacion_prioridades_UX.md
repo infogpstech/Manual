@@ -154,3 +154,10 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - 8.8 es el checklist final de cinco bloques y no se encontró equivalente completo en la web. M4 sección 20 solo contiene tres fotos de certificación; se recomienda incorporar allí el checklist una sola vez.
 - 8.9 se solapa con sección 7 y 8.8; usar como fuente de criterios, no como segundo checklist. Mantener contenido temático en M3/M5/M6/M7/M8/M9/M10.
 - Sin cambios HTML. Fases A–D de UX035 definidas en la matriz.
+
+
+### MAN-CP-UX-AUD-148 — cobertura editorial M3/M4
+- M4 incorpora criterios de tendido/protección del cableado y ubicación/fijación de la unidad GPS desde Parte VII §7.6–7.7.
+- M3 incorpora campos mínimos de registro de instalación desde Parte VII §8.3 (IMEI, SIM, funciones, observaciones y condiciones particulares).
+- Respaldo y comparación inversa PASS; sin cambios CSS/JS/medios/IDs.
+- Build Pages y navegador real pendientes; MAN-UX-EDT-141 permanece abierta.
