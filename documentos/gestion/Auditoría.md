@@ -1084,3 +1084,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Contraste:** no se efectuó análisis formal de contraste/axe; colores CSS parecen neutrales pero no se declara aprobación WCAG.
 - **Movimiento:** `prefers-reduced-motion` desactiva transición y scroll suave. Verificar movimiento generado por JS `scrollIntoView` en ese modo; el JS puede mantener smooth sin consultar preferencia.
 - **Estado:** revisión estática, no browser/viewport/device test; no cambios CSS.
+
+
+### MAN-UX-AUD-017 — distinción de atributos alt omitidos vs iconos decorativos
+- Se volvió a inspeccionar la sintaxis de todas las etiquetas img de M1–M10, distinguiendo atributo alt ausente (problema) de alt vacío en iconos decorativos.
+- Confirmado: 8 imágenes técnicas/documentales sin atributo alt: M3 (2), M4 (5), M7 (1). M3 exteriores 21/22; M4 cinco imágenes; M7 una imagen ya registrada en auditorías anteriores. Deben inspeccionarse visualmente antes de redactar alt.
+- Se identificaron 10 iconos `warning_icon.png` con alt vacío en M1, M2, M3, M4, M5 y M9; alt vacío es correcto si el icono es redundante y decorativo porque el texto de advertencia comunica el contenido. Confirmar que los contenedores no dependan solo del icono.
+- ID duplicados: ninguno detectado en M1–M10 en revisión estática.
+- Conteo anterior de M1 imágenes resultó incompleto; se aclara que no debe utilizarse como cifra fiable de imágenes totales. No se modificó HTML.
