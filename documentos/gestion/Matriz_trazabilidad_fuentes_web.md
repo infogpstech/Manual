@@ -417,3 +417,26 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Parte III, 135–141 | 16 AWG café, 22 AWG extensión y código de color | M4 | Pendiente cálculo/estándar interno; no universalizar calibre/color |
 | Parte III, 142–160 | Relay 5 pines, pines 30/87/87a/85/86 y corte | M7 | Contradicción crítica 85/86; bloquear cambios hasta diagrama/ficha |
 | Parte III, 163–167 | Configuración Mitsubishi L200 2025 | M7 | Contradicción entre 30–86 y 30–85; validar diagrama exacto y vehículo |
+
+
+
+### MAN-SRC-011-K — relés, bloqueos, motocicletas y periféricos (Partes IV–VI)
+| Fuente | Contenido | Web | Estado / acción |
+|---|---|---|---|
+| Parte IV 1–6 | Relé de señal negativa para kill switch/CDI | M7 | Validación por tipo de CDI y diagrama |
+| Parte IV 7–30 | Western Short, empalme T y encintado | M4 | Revisar herramienta de expansión de terminal, calibre, aislamiento y técnica |
+| Parte IV 31–54 | Terminales, dos cables, chasis y batería | M4 | Verificar matriz/terminal, protección anticorrosiva y conexión de batería |
+| Parte IV 55–73 | Botón pánico y ubicación | M2/M4 | Polaridad/función por modelo y accesibilidad segura |
+| Parte IV 74–106 | Identificación de IGN/ACC/START y corte | M7 | Bloquear prueba de corte con motor activo; no identificar por color |
+| Parte V 1–20 | Push Start: señal negativa única/doble y positiva | M7 | Validación OEM; riesgo de BCM y apagado inesperado |
+| Parte V 21–62 | Bomba de combustible y tiempos de apagado | M7/M8 | No usar como guía general; discrepancia 30s–3min vs 30s–4min; riesgo de apagado en marcha |
+| Parte V 63–88 | Corte ignición, relé, bobina y BCM | M7 | Contradicciones 85/86; validación de circuito y seguridad |
+| Parte V 89–99 | Bloqueo de arranque | M7 | Distinción de seguridad útil; validar esquema y alimentación |
+| Parte V 100–137 | Motocicletas: ignición, kill switch, CDI/shock y bomba | M7 | Pruebas en marcha y CDI no aptas para guía genérica |
+| Parte VI 7–44 | Vehículos no aptos y modelos restringidos | M9/M10 | Matriz por año/versión y fuente; no usar umbral 36V como criterio único EV |
+| Parte VI 45–53 | Terminales de unión y calibre | M4 | No doblar hebras para compensar terminal; matriz adecuada |
+| Parte VI 54–81 | Alimentación +12V y fusible 10A+ | M4/M7 | Fusible debe proteger conductor y equipo; simular pestillo con desarmador no universal |
+| Parte VI 82–101 | Señal de ignición independiente | M7 | No usar líneas de comunicación/sensores; calibre no define función |
+| Parte VI 102–129 | Apertura de seguros | M4/M7 | Validar BCM/door module y señales resistivas; evitar pruebas indiscriminadas |
+| Parte VI 130–136 | Antena externa | M2/M7 | Diferenciar GNSS de GSM/2G; verificar conector y necesidad por modelo |
+| Parte VI 137–142 | Micrófono MICP/AGND | M2/M4 | Validar pinout y política de consentimiento/aviso de audio |
