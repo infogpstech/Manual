@@ -1,12 +1,5 @@
 
 
-### MAN-CP-UX-AUD-158 — normalización M10
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 5828ffa0c760f8d182377117331f84cae02bf0d3.
-- Se sustituyen tres afirmaciones de fabricante sin respaldo OEM por criterios generales de consulta documental específica y no generalización.
-- Comparación inversa PASS; 7 IDs, 0 duplicados, 0 desbalances de etiquetas. Sin nuevos procedimientos técnicos.
-- GitHub Pages y navegador real pendientes.
-
-
 ### MAN-CP-UX-AUD-159 — build Pages M10
 - GitHub Pages run 46743132684: build/deploy SUCCESS para commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
 - M10: afirmaciones sin respaldo sustituidas por cautelas generales OEM; despliegue exitoso.
@@ -268,3 +261,12 @@
 - Fuente: PDF p.28. Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review 0/0/0.
 - MAN-UX-AUD-036 implementada y revisada. Navegador real/Beta pendientes de QA global.
 - Siguiente: continuar MAN-UX-AUD-032 (inspección visual interior y evidencia fotográfica), ya registrada.
+
+
+### MAN-CP-UX-AUD-036-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-036: a7c27eb4aca5be5fa9ee2c3921654737acce461a.
+- Se recupera la instrucción fuente de comunicar las anomalías al cliente, superior o encargado y registrarlas en la orden de trabajo.
+- Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-036 completada en código y revisión estática. QA responsive/teclado real queda para la etapa global.
+- Siguiente: MAN-UX-AUD-032, completar inspección visual interior y evidencia fotográfica cotejando PDF p.26 y M3.

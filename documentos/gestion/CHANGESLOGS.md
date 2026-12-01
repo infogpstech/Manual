@@ -727,3 +727,5 @@
 | 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-036/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX044.md, checkpoint.md | MAN-CP-UX-AUD-036-START / MAN-UX-AUD-036 | Inicio auditado de recuperación de la instrucción de comunicar anomalías eléctricas, basada en PDF p.28; respaldo exacto creado. Sin cambios HTML en este commit. |
 
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX044.md, checkpoint.md | MAN-UX-AUD-036 | Se añade la instrucción de comunicar anomalías eléctricas al cliente/superior/encargado y registrarlas en la orden, conforme a PDF p.28; comparación inversa y Code Review PASS. |
+
+| 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-036-CLOSE | Se registra el commit funcional a7c27eb4aca5be5fa9ee2c3921654737acce461a y se mantiene checkpoint.md en 30 registros recientes. |

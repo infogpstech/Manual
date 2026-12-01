@@ -117,6 +117,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-036 — restituir comunicación de fallas eléctricas al responsable
+- **Estado:** implementación y revisión estática completadas; QA responsive/teclado global pendiente.
 - Fuente primaria: Manual Borrador.pdf, página impresa 28, advertencia de «Verificación de Funciones Eléctricas».
 - M3 indica revisar los componentes eléctricos y registrarlos en la orden, pero omite reportar las anomalías al cliente, a un superior o al encargado.
 - La ilustración funcional del habitáculo está presente en M3. El texto «Importante» asociado a esa verificación es el punto de inserción; no se crea una imagen ni se duplica la advertencia general de inspección interior.
@@ -148,4 +149,4 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - **Commit funcional:** `9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463`.
 
 - **Resultado:** se recupera el reporte de anomalías al cliente/superior/encargado y el registro en la orden; comparación inversa PASS; Code Review estático favorable.
-- **Commit funcional:** pendiente de registrar en checkpoint inmediato.
+- **Commit funcional:** `a7c27eb4aca5be5fa9ee2c3921654737acce461a`.

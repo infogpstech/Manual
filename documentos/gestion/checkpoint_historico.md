@@ -1917,3 +1917,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Comparación inversa PASS; 6 IDs, 0 duplicados, 0 desbalances de etiquetas.
 - GitHub Pages run 46742798746: SUCCESS. Navegador real pendiente.
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-158 — normalización M10
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 5828ffa0c760f8d182377117331f84cae02bf0d3.
+- Se sustituyen tres afirmaciones de fabricante sin respaldo OEM por criterios generales de consulta documental específica y no generalización.
+- Comparación inversa PASS; 7 IDs, 0 duplicados, 0 desbalances de etiquetas. Sin nuevos procedimientos técnicos.
+- GitHub Pages y navegador real pendientes.
+
+
