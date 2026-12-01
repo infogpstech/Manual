@@ -85,3 +85,9 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 ## MAN-UX-AUD-030 — disposición automática de imágenes
 - `image-layout.js` manipula contenedores directos de panel/text-block; agrupa consecutivos en secuencia y aplica floats alternos a imágenes aisladas.
 - No se comprobó defectuoso, pero requiere validación de orden visual/lectura y comportamiento responsive. Sin cambios.
+
+
+## MAN-UX-AUD-031 — asegurar el área de trabajo antes de inspección
+- Fuente auxiliar: `Modulo 1.pdf`, página impresa 25, sección 3 e infografía.
+- M3 omite el paso y cinco verificaciones: estacionamiento correcto, apertura completa de puertas, área sin tránsito de personas, ausencia de trabajos simultáneos (reparación/lavado/accesorios) y capacidad de encendido.
+- Incorporar el paso en la secuencia adecuada y preservar su infografía, después de cotejar el flujo completo. No editar aún; auditoría abierta y DOCX Parte III inaccesible desde GitHub.
