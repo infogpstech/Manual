@@ -548,3 +548,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Tareas_activas.md, Plan_implementacion_UX024.md, checkpoint.md | MAN-CP-UX-AUD-122 / MAN-UX-SEM-080 | Auditoría confirma tres contenedores vacíos redundantes; se documenta uso real/rutas rotas de tracklink_logo y conservación de activo sin referencias. |
+
+
+| 2026-12-01 | modulos/modulo2.html, modulos/modulo5.html, Auditoría.md, Plan_implementacion_UX024.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-123 / MAN-UX-SEM-123 | Se eliminan tres contenedores text-block vacíos en M2/M5; se preservan texto, imágenes, enlaces, IDs y CSS. |

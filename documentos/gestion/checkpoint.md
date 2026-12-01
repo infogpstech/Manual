@@ -1,10 +1,3 @@
-### MAN-CP-UX-AUD-093 — reduced-motion también en openSection
-- Fecha: 2026-12-01. Se amplió la revisión de movimiento a `assets/js/main.js`.
-- La función global `openSection(id)` también llama `panel.scrollIntoView({behavior:"smooth", block:"start"})` sin consultar `prefers-reduced-motion`. Por tanto, el hallazgo de CP-071 no se limita a `navigation.js`.
-- La inicialización de acordeones en `main.js` asigna `aria-expanded` y solo establece `aria-controls` si el panel tiene ID; los nueve paneles sin ID continúan sin relación ARIA.
-- **Estado:** revisión estática; sin cambios JS. Siguiente: centralizar desplazamiento accesible para navigation.js y main.js y respetar preferencia del sistema en ambos caminos.
-
-
 ### MAN-CP-UX-AUD-094 — verificación de uso de openSection
 - Fecha: 2026-12-01. Se buscó `openSection(` en index.html, M1–M10 y los tres scripts compartidos.
 - Resultado: solo aparece la definición en `main.js`; no hay invocaciones desde el HTML/JS actual.
@@ -289,3 +282,12 @@
 - tracklink_logo.png tiene cuatro usos en dos presentaciones, pero ruta rota; no es huérfano y queda en MAN-UX-AUD-039. intro_manual_borrador_i_1.png no tiene referencias activas; se conserva.
 - Estado: auditoría/plan completados; sin cambios HTML en este commit.
 - Siguiente: eliminar solo los tres contenedores y ejecutar comparación estática.
+
+
+### MAN-CP-UX-AUD-123 — eliminación de tres contenedores vacíos
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 38fac818d3642da4e67554f497ac29151fd5b028.
+- M2: 1 contenedor vacío eliminado. M5: 2 contenedores vacíos eliminados.
+- Pruebas PASS: cero bloques objetivo restantes; texto visible normalizado idéntico; src de imágenes, href de enlaces e IDs idénticos en orden.
+- CSS, activos y demás contenedores sin cambios.
+- Code Review y Pages build pendientes.
+- Siguiente: revisar diff, completar Code Review y comprobar GitHub Pages build/deploy.

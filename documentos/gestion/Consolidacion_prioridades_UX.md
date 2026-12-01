@@ -97,6 +97,6 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 
 
 ### MAN-CP-UX-AUD-122 — contenedores vacíos y activos
-- MAN-UX-SEM-080: tres `.text-block` vacíos confirmados en M2/M5; agregan margen/clearfix sin contenido. Se eliminarán sin CSS nuevo.
+- MAN-UX-SEM-080: tres `.text-block` vacíos eliminados en MAN-123; pruebas estáticas PASS; Code Review pendiente.
 - `tracklink_logo.png` sí se usa en dos presentaciones, pero las cuatro rutas `../images/tracklink_logo.png` están rotas; corresponde a MAN-UX-AUD-039, no eliminar el activo.
 - `intro_manual_borrador_i_1.png` no tiene referencias activas; se conserva por falta de evidencia para eliminación.

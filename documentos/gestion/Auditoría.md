@@ -1982,3 +1982,12 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - `intro_manual_borrador_i_1.png` no tiene referencias en index, módulos M1–M10, CSS, JS ni las dos presentaciones activas; aparece solo en registros de auditoría/gestión. No hay evidencia suficiente para eliminarlo ni atribuirle una función actual. Se conserva.
 - Se inspeccionaron los 60 archivos de texto versionados (HTML/CSS/JS/Markdown/TXT/YML) para localizar ambas cadenas; no se encontraron usos activos adicionales.
 **Decisión:** eliminar únicamente los tres contenedores vacíos; no modificar, mover ni borrar imágenes. Corregir la ruta del logo queda fuera de alcance y continúa en MAN-UX-AUD-039.
+
+
+### MAN-UX-SEM-123 — implementación de limpieza de contenedores vacíos
+- M2: se elimina el único `.text-block` vacío posterior a la imagen final del panel de modelos GPS.
+- M5: se eliminan los dos `.text-block` vacíos ubicados antes de los enlaces back-to-top de los paneles de prevención y desmontaje.
+- Verificación por archivo: M2 1/1; M5 2/2 eliminados. Cero coincidencias de los bloques vacíos objetivo restantes.
+- Texto visible normalizado idéntico; secuencia de imágenes, enlaces e IDs idéntica antes/después.
+- No se modificó CSS, contenido, activos ni otros contenedores.
+- Code Review y Pages build pendientes.

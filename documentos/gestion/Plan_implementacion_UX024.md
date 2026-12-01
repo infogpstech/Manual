@@ -34,3 +34,11 @@ Eliminar exclusivamente tres contenedores `.text-block` que contienen solo espac
 
 ## Aceptación
 Solo se eliminan los tres contenedores vacíos, sin cambios de contenido, CSS o activos.
+
+
+## Resultado de implementación — MAN-123
+- Se eliminaron exactamente tres bloques vacíos: M2 1/1 y M5 2/2.
+- Texto visible normalizado idéntico.
+- Rutas de imágenes, enlaces e IDs conservados en el mismo orden.
+- No se cambió CSS ni se modificaron activos.
+- Pruebas estáticas PASS; Code Review y Pages build pendientes.
