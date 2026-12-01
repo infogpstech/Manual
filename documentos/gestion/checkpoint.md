@@ -1,18 +1,3 @@
-### MAN-CP-SRC11-009 — desmontaje, arnés y relé
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Avance:** cotejadas Parte III líneas 87–169 contra M4, M6 y M7.
-- **Hallazgos:** M6 parcial en desmontaje; M4 parcial en arnés/tendido; calibres 16/22 AWG requieren especificación de corriente/longitud; pin 85/86 se contradice; configuración L200 2025 contiene conflicto entre puente 30–86 y 30–85.
-- **Riesgos:** no interpretar corte como apagado seguro durante marcha; ubicaciones de circuito no universales; validar SRS/HV y OEM antes de desmontar/intervenir.
-- **Sin cambios:** no se modificó HTML ni fuentes.
-- **Siguiente:** inspeccionar diagramas y recursos visuales de Parte III/IV y continuar cotejo de relés y cortes sin omitir subapartados.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-010 — corte, relés, motocicletas y periféricos
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** leídas Partes IV–VI; cotejo inicial contra M4/M7/M9/M10.
@@ -315,3 +300,13 @@
 - **Sin cambios funcionales:** no se modificó HTML/CSS/JS.
 - **Pruebas:** revisión estática del bloque M3 y cotejo de página PDF. Sin navegador real.
 - **Siguiente:** continuar con el resto de la secuencia de inspección y verificar numeración y contenido exterior; mantener auditoría abierta.
+
+
+### MAN-CP-UX-AUD-038 — secuencia de acordeones en M5
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-UX-AUD-038.
+- **Hallazgo:** «9. Prevención de Accidentes» aparece antes de «8.1. Prevención de Cortocircuito y Manejo de Herramientas» en M5.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificó HTML/CSS/JS.
+- **Pruebas:** inspección estática de `modulos/modulo5.html`; no se ejecutó navegador.
+- **Siguiente:** continuar cotejo de Parte III/IV y revisar jerarquía completa de secciones y subsecciones antes de proponer correcciones.
