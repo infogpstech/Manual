@@ -353,3 +353,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Evaluar si se incorpora figura de métodos de verificación de voltaje (tablero/toma/probador) en M3; no reutilizar ni crear imagen sin confirmar pertinencia y derechos/fuente.
 - Completar bloque y recursos de higiene/limpieza final en el destino editorial aprobado, a partir de PDF p.37 y PPTX diapositivas 11–12.
 - Inspeccionar visualmente cada PNG candidato y comprobar contexto, calidad, alt y responsive antes de cambiar HTML.
+
+
+### MAN-UX-IMG-073 — completar alt y verificar activos huérfanos
+- **Estado:** inventario estático completado; inspección visual pendiente.
+- Inspeccionar las ocho imágenes informativas sin alt listadas en MAN-UX-IMG-073 y redactar descripciones concretas que comuniquen el propósito/contenido visual, sin inventar detalles.
+- Verificar si `intro_manual_borrador_i_1.png` y `tracklink_logo.png` se usan desde CSS, JS, documentación o material de marca antes de decidir conservar, mover o eliminar.
+- Realizar respaldo antes de cambios de HTML/activos y validar rutas/alt tras la edición.

@@ -935,3 +935,14 @@ No se ejecutó prueba visual ni de navegador.
 | PPTX diap. 11–12 / PDF p.37 | Higiene y limpieza final | Sin bloque ni figuras equivalentes M1–M10 | Brecha confirmada |
 
 Las figuras fuente se inspeccionaron visualmente; los PNG web no se abrieron en esta pasada. No se realizaron cambios de recursos.
+
+
+## MAN-CP-UX-AUD-073 — inventario de imágenes
+| Métrica | Resultado |
+|---|---:|
+| Activos de imagen en `assets/images/` | 84 |
+| Activos referenciados por index/M1–M10 | 82 únicos |
+| Activos sin referencia HTML localizada | 2: `intro_manual_borrador_i_1.png`, `tracklink_logo.png` |
+| Imágenes informativas sin alt | 8: M3 (2), M4 (5), M7 (1) |
+
+La inspección visual de los ocho PNG y el rastreo de referencias CSS/JS a los dos activos no utilizados quedan pendientes. No se eliminó ningún archivo.

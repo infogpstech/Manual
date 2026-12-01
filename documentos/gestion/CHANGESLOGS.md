@@ -403,3 +403,6 @@
 
 
 | 2026-12-01 | PPTX Módulo 1 diapositivas 4–12, PDF pp. 35–37, M3/M5; matriz | MAN-CP-UX-AUD-072 / MAN-UX-IMG-072 | Inspección visual de fuentes: se correlacionan baterías, relés, conectores amarillos y cables trenzados; se detecta falta de figura específica de métodos de voltaje y de esquema coaxial/fibra en web, además de brecha de higiene/limpieza. PNG web no inspeccionados; sin cambios de recursos. |
+
+
+| 2026-12-01 | `assets/images/`, M3/M4/M7, index.html; matriz | MAN-CP-UX-AUD-073 / MAN-UX-IMG-073 | Inventario: 84 activos, 82 referenciados y 2 sin referencia HTML localizada; identificadas las 8 imágenes informativas sin alt por archivo/línea. Sin cambios de recursos; inspección visual y rastreo CSS/JS pendientes. |

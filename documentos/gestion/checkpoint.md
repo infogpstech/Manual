@@ -448,3 +448,11 @@
 - **Higiene/entrega:** diapositivas 11–12 y PDF p.37 contienen secuencia completa de protección, orden, retiro de residuos, limpieza y revisión final. No se localizó sección ni figuras de higiene/limpieza equivalente en M1–M10; sigue como brecha confirmada por cotejo de texto e inspección visual de fuente.
 - **Estado:** inspección visual de fuente completada para estas páginas/diapositivas; no se inspeccionaron visualmente los PNG web porque no se materializaron. Sin cambios de imágenes ni HTML.
 - **Siguiente:** inventariar recursos web sin uso y verificar candidatos visuales de diagramas; decidir si se recupera la figura original de coaxial/fibra y si higiene/limpieza se integra editorialmente. Mantener validación técnica de batería/cables por separado.
+
+
+### MAN-CP-UX-AUD-073 — inventario de activos visuales y alt faltantes
+- Fecha: 2026-12-01. Se compararon 84 activos de imagen en `assets/images/` con referencias src/href de index.html y M1–M10.
+- 82 activos únicos están referenciados; 2 no se encontraron referenciados: `intro_manual_borrador_i_1.png` y `tracklink_logo.png`. No se propone eliminarlos sin verificar dependencias CSS/JS/documentación y su función histórica.
+- Se detallaron las 8 imágenes informativas sin atributo alt: M3 líneas 281 (`m1_inspeccion_de_vehiculo_21.png`) y 284 (`m1_inspeccion_de_vehiculo_22.png`); M4 líneas 126 (`m2_empalmes_3.png`), 152 (`m2_empalmes_6.png`), 204 (`m2_uso_de_terminales_remachables_2.png`), 219 (`m2_uso_de_terminales_remachables_4.png`) y 228 (`m2_uso_de_terminales_remachables_7.png`); M7 línea 157 (`m2_configuracion_del_relee_4.png`).
+- No se inspeccionaron visualmente los ocho PNG en esta pasada; no se redactan alt por inferencia del nombre de archivo.
+- **Estado:** inventario estático; sin eliminación ni cambios de alt. Siguiente: inspeccionar individualmente los ocho PNG, redactar alt descriptivo basado en contenido visual y verificar los dos activos no referenciados antes de cualquier limpieza.

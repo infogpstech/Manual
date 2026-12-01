@@ -1532,3 +1532,9 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 | PPTX diap. 12 / PDF p.37 | Limpieza final y revisión de tablero, puertas, asientos, alfombras, consola y paneles | M1–M10 | Brecha confirmada |
 
 **Límite:** las fuentes se inspeccionaron visualmente; los PNG web no se abrieron individualmente en esta pasada. No se afirma identidad exacta de imágenes basándose solo en alt. No se modificaron recursos.
+
+
+### MAN-UX-IMG-073 — inventario de activos no referenciados y alt ausentes
+- Inventario de `assets/images/`: 84 imágenes; 82 aparecen referenciadas desde index.html/M1–M10. Activos sin referencia HTML localizada: `intro_manual_borrador_i_1.png`, `tracklink_logo.png`. No se concluye que sean prescindibles; revisar CSS, JS y documentación histórica antes de eliminarlos.
+- Imágenes informativas sin alt: M3: `m1_inspeccion_de_vehiculo_21.png` (línea 281), `m1_inspeccion_de_vehiculo_22.png` (284); M4: `m2_empalmes_3.png` (126), `m2_empalmes_6.png` (152), `m2_uso_de_terminales_remachables_2.png` (204), `m2_uso_de_terminales_remachables_4.png` (219), `m2_uso_de_terminales_remachables_7.png` (228); M7: `m2_configuracion_del_relee_4.png` (157).
+- Los activos no se abrieron visualmente, por lo que la redacción de alt queda pendiente hasta inspección individual. No se modificó HTML ni se borraron recursos.
