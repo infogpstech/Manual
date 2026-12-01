@@ -1024,3 +1024,13 @@ Total: 19 enlaces; 16 sin destino. Definir destino canónico antes de corregir.
 | Presentación 2, diap. 2 | Flujo de 11 pasos de recepción | Flujo distinto de seis pasos y subsecciones 1,2,3,4,6,7,8,9,10 | Diferencia editorial |
 | Presentación 2, diap. 2–8 | Recepción e inspección hasta autorización de instalación | M3 cubre la mayoría de bloques, con omisiones registradas en CP-067/074 | Parcial |
 
+
+
+## MAN-CP-UX-AUD-080 — estructura vacía
+| Archivo | Bloques `.text-block` vacíos | Líneas |
+|---|---:|---|
+| M2 | 1 | 300 |
+| M5 | 2 | 166, 289 |
+| M1/M3/M4/M6/M7/M8/M9/M10 | 0 | — |
+
+Hallazgo estático; confirmar función de espaciado antes de eliminar.

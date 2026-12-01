@@ -1591,3 +1591,13 @@ Se localizaron 19 enlaces `#intro_manual_borrador_i`: tres en M1 resuelven; 16 e
 - Presentación 2 describe 11 pasos de recepción/inspección. El flujo de seis pasos que M3 coloca bajo «Protocolo de Inspección y Recepción» incorpora identificación de señales y puntos de tierra e instalación eléctrica/soldadura, etapas que exceden la recepción. El cuerpo de M3 después enumera apartados 1,2,3,4,6,7,8,9,10; no se localizó apartado 5.
 - Presentación 1 contiene ejercicio de discrepancia de placa y detención/reporte; M3 pide comparar y verificar, pero el bloque revisado no explicita qué hacer cuando los datos no coinciden.
 - **Impacto:** secuencia confusa, omisión de campos de identidad en la instrucción y falta de respuesta explícita ante discrepancia documental. **Estado:** auditoría; requiere definición editorial. Sin cambios.
+
+
+### MAN-UX-SEM-080 — bloques de texto vacíos
+| Archivo | Línea | Contexto | Resultado |
+|---|---:|---|---|
+| M2 | 300 | Después de imagen `m1_modelos_de_gps_y_sus_funciones_11.png` | `.text-block` vacío |
+| M5 | 166 | Después de imagen de prevención de accidentes | `.text-block` vacío |
+| M5 | 289 | Después de imágenes 14–16 de desmontaje | `.text-block` vacío |
+
+No se detectaron encabezados, enlaces o botones vacíos ni imágenes sin src. Los bloques podrían actuar como separadores, pero no contienen contenido; verificar presentación antes de retirar. Sin cambios.

@@ -424,3 +424,6 @@
 
 
 | 2026-12-01 | PPTX Presentación 1 diap. 1–6, Presentación 2 diap. 2–8, `modulos/modulo3.html`; matriz | MAN-CP-UX-AUD-079 / MAN-SRC-079 | Cotejo de recepción: lista de identidad no explicita año/VIN; flujo de seis pasos de M3 mezcla recepción con instalación y omite numeración 5; falta criterio explícito ante discrepancia. Sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo2.html`, `modulos/modulo5.html`; matriz | MAN-CP-UX-AUD-080 / MAN-UX-SEM-080 | Se detectan tres contenedores `.text-block` vacíos (M2:1, M5:2); se registra posible residuo/espaciador. Sin cambios HTML. |

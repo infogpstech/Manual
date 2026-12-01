@@ -407,3 +407,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Ampliar la lista de identificación para incluir año y VIN cuando corresponda, según formulario y procedimiento vigente.
 - Añadir criterio claro de detener y reportar cuando los datos de orden y vehículo no coincidan, con responsable y registro.
 - Respaldar M3 antes de editar; mantener separada la validación técnica de los procedimientos eléctricos.
+
+
+### MAN-UX-SEM-080 — limpieza de contenedores vacíos
+- **Estado:** tres bloques vacíos localizados; cambio pendiente.
+- Verificar si los `.text-block` vacíos de M2 línea 300 y M5 líneas 166/289 generan espaciado requerido o son residuos de edición.
+- Si son redundantes, eliminarlos con respaldo y comparación; preservar la separación visual con CSS/márgenes existentes, sin introducir estilos no relacionados.
