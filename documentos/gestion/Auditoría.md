@@ -2507,3 +2507,25 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 | Parte I image14.jpeg (probador de línea) | M5 usa m1_herramientas_necesarias_1.png | Cobertura temática existente; no duplicar hasta comprobar si la imagen es la misma o una alternativa autorizada. | Evitar duplicación visual. |
 
 **Criterio de cierre:** matriz completa con revisión visual individual de cada figura, sección destino, correspondencia de modelo y derechos/autoría. Los casos ambiguos quedan como pendientes y no se resuelven por similitud de nombre.
+
+
+### MAN-UX-IMG-MATRIX-004A — verificación visual de recursos M2/Parte I — 2026-12-01
+La inspección visual comparativa corrigió y precisó las correspondencias preliminares:
+
+| Medio fuente DOCX | Recurso publicado | Resultado visual | Decisión |
+|---|---|---|---|
+| image8.png | assets/images/m1_modelos_de_gps_y_sus_funciones_5.png | Coincidencia exacta de la composición de las dos vistas del conector de 16 pines, numeradas 1–8 y 9–16. | Correspondencia confirmada; no falta una segunda imagen de conector. |
+| image9.png e image10.png | assets/images/warning_icon.png | Las dos imágenes fuente muestran el mismo triángulo de advertencia; el icono publicado es visualmente equivalente. | Cobertura confirmada; evitar duplicados. |
+| image6.png | assets/images/m1_modelos_de_gps_y_sus_funciones_6.png | Coinciden el modelo GV310LAU, su etiqueta lateral y la tabla de pines. | Correspondencia confirmada. |
+| image7.png | assets/images/m1_modelos_de_gps_y_sus_funciones_3.png / _6.png | El recurso _3 muestra el GV300W con su etiqueta y _6 el GV310LAU con la tabla de pines. La imagen fuente image7.png es una vista más amplia del lateral GV300W; no se ha localizado una reproducción individual equivalente. | Correspondencia parcial; queda pendiente decidir si la figura _3 es suficiente o si debe recuperarse image7 original. No alterar pinouts. |
+| image3.png | assets/images/m1_modelos_de_gps_y_sus_funciones_1.png + _2.png | La composición de familia incluye GV55/GV100, GV300 y CalAmp; _2 aporta el GMT100 que aparece en la composición fuente. | Cobertura temática distribuida en dos imágenes; no se requiere duplicar. |
+| image4.png | assets/images/m1_modelos_de_gps_y_sus_funciones_4.png | Coincidencia visual del dispositivo GV75W para motocicleta. | Correspondencia confirmada. |
+| image5.png | assets/images/m1_modelos_de_gps_y_sus_funciones_3.png | Coinciden los tres dispositivos GV300W, GV310LAU y GV58LAU. | Correspondencia confirmada. |
+| image11.png | assets/images/m1_modelos_de_gps_y_sus_funciones_8.png | Coincidencia visual de GV58LAU y su tabla de colores. | Correspondencia confirmada. |
+| image12.png | assets/images/m1_modelos_de_gps_y_sus_funciones_11.png | Coinciden el diagrama de colores de cableado y el equipo GV75W. | Correspondencia confirmada. |
+| image2.jpeg | assets/images/logo_tracklink.png | Coincidencia exacta del logotipo fuente; index.html lo utiliza. | Correspondencia confirmada. tracklink_logo.png es una variante adicional no referenciada en index.html; no eliminar sin auditoría específica de uso global. |
+| image13.png | Sin asset equivalente | Multímetro digital original no localizado en assets ni referenciado en módulos. | Sigue MAN-UX-TOOLS-003B; no enlazar archivo inexistente. |
+| image14.jpeg | assets/images/m1_herramientas_necesarias_1.png | Ambas imágenes representan un probador de línea; no se confirmó identidad exacta de fotografía. | Cobertura funcional existente; conservar pendiente la decisión de sustituir/añadir fotografía fuente. |
+| image1.jpeg y hdphoto1.wdp | Sin destino inequívoco | La imagen de vehículos y el archivo WDP no cuentan con correspondencia visual confirmada en el HTML inspeccionado. | Pendiente inspección del contenido WDP y validación editorial/derechos para image1. |
+
+**Corrección explícita del registro anterior:** image8 es la composición de conectores; image9 y image10 son advertencias. Se rectifica cualquier lectura previa que haya asociado image9 a un conector. La inspección visual se realizó sobre los archivos fuente extraídos y los assets publicados en la rama de trabajo. No se modificaron recursos ni código durante esta subfase.
