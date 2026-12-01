@@ -1,17 +1,3 @@
-### MAN-CP-SRC11-011 — Parte III, recepción y preinstalación
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Fuente:** PDF recortado de 17 páginas, numeración impresa 21–37; M3 blob 697f3098379e6728f5a164221a7ae829cb035a29.
-- **Avance:** cotejadas las 17 páginas, texto, imágenes fuente y 22 etiquetas IMG de M3.
-- **Hallazgos:** VIN no localizado; omisión de advertencia de batería y topología serie/paralelo; limpieza p.37 ausente; conflicto Smart Key una/dos pulsaciones en fuente; flujo M3 mezcla recepción con instalación; dos imágenes exteriores sin alt; brillo de probador no es medición cuantitativa.
-- **Sin cambios:** M3 intacto.
-- **Siguiente:** inspección visual de imágenes/formulario y cotejo uno por uno de las funciones p.29; continuar auditoría Parte II sin omitir figuras.
-
-
-
-
-
-
-
 ### MAN-CP-GOV-002 — Manual fuente unificado, fragmentos no modulares
 - **Fecha:** 2026-11-30. Aclaración explícita del usuario: Partes I–VII son fragmentaciones para carga en GitHub; no equivalen necesariamente a módulos.
 - Método: cotejar el manual como obra continua, mapear secciones/páginas/figuras por contenido y continuidad, no por nombre de archivo; no reorganizar módulos web siguiendo el fragmentado.
@@ -304,3 +290,11 @@
 - **Limitación:** no se logró extraer contenido verificable de DOCX Partes II–VII a través de GitHub. No se ejecutó navegador.
 - **Sin cambios funcionales:** HTML/CSS/JS intactos.
 - **Siguiente:** recuperar extracción documental verificable y continuar trazabilidad completa fuente→módulo.
+
+### MAN-CP-UX-AUD-040 — revisión de navegación global y distribución de imágenes
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Avance:** relectura estática de `index.html`, `modulos/modulo9.html`, `modulos/modulo10.html`, `assets/js/navigation.js` y `assets/js/image-layout.js`.
+- **Resultado:** se reconfirmaron comportamientos y riesgos ya registrados en MAN-UX-AUD-026–030; no se detectó un defecto nuevo verificable que justifique otro ID. La lógica de índice dinámico y agrupación de imágenes requiere validación funcional/visual en navegador para confirmar su comportamiento real.
+- **Limitación:** revisión estática únicamente; no se ejecutaron pruebas de teclado, lector de pantalla, tamaños móviles/escritorio ni carga de red.
+- **Sin cambios funcionales:** HTML/CSS/JS permanecen intactos.
+- **Siguiente:** continuar inspección cruzada de recursos gráficos y comprobar cobertura de referencias de imágenes contra los archivos presentes; mantener pendiente la extracción íntegra y aprobada de DOCX Partes II–VII.
