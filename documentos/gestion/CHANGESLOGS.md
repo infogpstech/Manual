@@ -536,3 +536,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX022.md, checkpoint.md | MAN-CP-UX-AUD-118 / MAN-UX-IMG-118 | Code Review favorable de ocho alt; se actualiza estado original de MAN-UX-IMG-073. |
+
+
+| 2026-12-01 | Auditoría.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX023.md, checkpoint.md | MAN-CP-UX-AUD-119 / MAN-UX-SEM-077 | Auditoría de jerarquía de headings en M2/M3/M4/M5/M7/M8; se documenta normalización sin reescritura de contenido y preservación del sub-TOC M3. |

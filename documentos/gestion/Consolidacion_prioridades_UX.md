@@ -86,3 +86,11 @@ Los documentos originales sí están presentes en `documentos/fuentes/` del repo
 | Manual Borrador.pdf | 13,957,866 bytes |
 
 El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y medios. No se deben describir los DOCX como ausentes; siguen pendientes de extracción verificable.
+
+
+### MAN-CP-UX-AUD-119 — normalización de encabezados
+- Tarea P2 MAN-UX-SEM-077: auditoría completada en M2/M3/M4/M5/M7/M8.
+- Se identificaron 7 headings h3 en M2, 2 h3 y 7 h4 principales más una subsección h4 en M3, 3 h3 en M4, 7 h4 en M5, niveles h3/h4/h5 en M7 y un h4 en M8.
+- La implementación conservará el texto íntegro; en M3 separará descripciones/subtítulos del heading sin reescritura.
+- navigation.js requiere admitir h2 en el sub-TOC M3 para mantener los enlaces existentes.
+- CSS no requiere cambios. Pruebas browser/lector de pantalla siguen dependiendo de entorno autorizado.

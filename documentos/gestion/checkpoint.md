@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-089 — densidad y apoyo visual por módulo
-- Fecha: 2026-12-01. Se compararon métricas estructurales de M1–M10 (tamaño HTML, acordeones, paneles, imágenes, bloques de texto, tablas, avisos y listas).
-- M6: 3 acordeones, 3 paneles, 0 imágenes, 3.3 KB. M8: 1 acordeón, 1 panel, 0 imágenes, 1 tabla de 2 fallas, 2.1 KB. M9: 2 acordeones, 2 paneles, 1 imagen (icono de advertencia), 2.3 KB. M10: 3 acordeones, 3 paneles, 0 imágenes, 2.4 KB.
-- M2–M5 son más extensos y visuales (15–27 imágenes por módulo), M7 contiene 7 imágenes; la diferencia de densidad es marcada.
-- **Interpretación:** posible desbalance de cobertura/soporte visual en M6/M8/M9/M10, pero no se clasifica como defecto confirmado sin las fuentes completas II–VII. No añadir imágenes ni texto por inferencia.
-- **Estado:** diagnóstico estructural; sin cambios. Siguiente: cotejar esos módulos con fuentes originales cuando se recuperen y determinar si su brevedad es intencional o si falta contenido/figuras.
-
-
 ### MAN-CP-UX-AUD-090 — disponibilidad de extracción de fuentes II–VII
 - Fecha: 2026-12-01. Se revisó `.github/workflows/extraccion-fuentes.yml`.
 - El workflow extrae DOCX/PDF de `documentos/fuentes/`, texto y medios, y publica artifact `fuentes-extraidas`; está configurado con `workflow_dispatch` y push solo cuando cambia el propio archivo del workflow en la rama de trabajo.
@@ -279,3 +271,13 @@
 - Duplicado M4/M7 mantiene alt idéntico.
 - Estado original de MAN-UX-IMG-073 actualizado: implementación estática completa; lector de pantalla pendiente.
 - Siguiente: continuar con la normalización semántica de headings M2/M3/M4/M5/M7/M8.
+
+
+### MAN-CP-UX-AUD-119 — inicio de normalización semántica de encabezados
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: e77d093d6bdfccda0f68a9d9a7120b24244418f9.
+- Se auditó M2/M3/M4/M5/M7/M8 y navigation.js; los SHA de respaldo están en Auditoría.md y Plan_implementacion_UX023.md.
+- Hallazgos: M2 siete h3 principales; M3 dos h3 y siete h4 principales más subsección; M4 tres h3; M5 siete h4; M7 jerarquía h3/h4/h5; M8 un h4.
+- En M3 se separarán descripciones y subtítulos incrustados en siete headings; los textos permanecen literalmente iguales. «Formulario de Tracklink» queda h3 subordinado.
+- navigation.js debe incluir h2 en el selector de sub-TOC M3 para conservar los diez enlaces. CSS no requiere cambios.
+- Estado: auditoría y plan completados; no se modificó código.
+- Siguiente: implementar los cambios semánticos delimitados y ejecutar pruebas estáticas/diff.

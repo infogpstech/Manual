@@ -1907,3 +1907,28 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - El duplicado exacto M4/M7 tiene texto alternativo idéntico.
 - No se modificaron dimensiones, clases, orden ni contenido.
 - **Resultado:** Code Review favorable. Prueba real de lector de pantalla pendiente.
+
+
+### MAN-UX-SEM-077 — auditoría de jerarquía de encabezados
+**Archivos y respaldos (blob SHA en rama antes de implementar):**
+| Archivo | SHA | Hallazgo |
+|---|---|---|
+| modulos/modulo2.html | 103f9a67a1f4c0771c2fabde1b06311ca871d645 | 7 encabezados h3 directamente bajo el h1 del módulo; deben ser h2. |
+| modulos/modulo3.html | 22238001a35d9e85830ca86a57ae01e90fdadeea | 2 h3 de secciones y 7 h4 de secciones principales; «Formulario de Tracklink» es subsección. Siete h4 contienen descripciones/subtítulos dentro del heading. |
+| modulos/modulo4.html | d530e79fa164ca2646d441929431fbefdfa27de2 | 3 h3 principales directamente bajo h1; deben ser h2. |
+| modulos/modulo5.html | 08167ae34b7251336370d72b1ff2a04cd3f31f32 | 7 h4 de herramientas/materiales directamente bajo h1; deben ser h2. |
+| modulos/modulo7.html | c813ee8f2d2d0a685e61b668136ac553dcaede06 | 4 h3 principales, 3 h4 numerados y 3 h5 subordinados; niveles deben desplazarse a h2/h3/h4. |
+| modulos/modulo8.html | 6538e5b338e09a0fa711b27e0f50e44d8c8080d0 | «Tabla de Fallas Comunes» usa h4 directamente bajo h1; debe ser h2. |
+| assets/js/navigation.js | 3b2681613b854a33dafb8076311ebaefe1626c6d | Selector del sub-TOC M3 solo detecta h3/h4; al convertir los dos h3 actuales a h2, debe admitir h2 para no perder sus enlaces. |
+**Hallazgo específico M3 (líneas del snapshot auditado):**
+- L101 «2. Formulario de Orden de Trabajo» incluye el subtítulo «Datos de la orden de instalación:».
+- L141 «3. Recepción del Vehículo» incluye «Disponibilidad del Vehículo para la Instalación:».
+- L150 «4. Aproximación Inicial con el Cliente» incluye un párrafo descriptivo y «Saludo y Presentación Personal:».
+- L164 «6. Procedimiento estándar de Inspección» incluye un párrafo introductorio y «I. Confirmación de Identidad del Vehículo:».
+- L237 «7. Inspección Física del Interior del Vehículo» incluye «I. Condiciones Generales del Interior:».
+- L275 «8. Inspección Física del Exterior del Vehículo» incluye «1. Revisión de la Carrocería:».
+- L295 «9. Comunicación de Resultados al Cliente» incluye «I. Informe de Observaciones:».
+- «Formulario de Tracklink» (L117) es una subsección limpia y debe conservar nivel h3 tras la normalización.
+**Dependencia de navegación:** navigation.js líneas 228–243 genera diez subenlaces de M3 desde headings con id y data-toc-label en paneles. La consulta actual es `.panel h3[id][data-toc-label], .panel h4[id][data-toc-label]`; incluir h2 es necesario al promover las dos secciones h3 a h2.
+**CSS:** style.css define jerarquía visual global h1/h2/h3/h4; no contiene reglas específicas de heading para módulos ni exige conservar niveles incorrectos. No se requiere cambio CSS.
+**Restricciones:** conservar literalmente textos, IDs y data-toc-label; no modificar contenido técnico ni procedimientos eléctricos. No hay cotejo editorial/OEM disponible para reescribir títulos.
