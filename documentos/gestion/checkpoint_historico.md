@@ -775,3 +775,20 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 ### MAN-CP-UX-AUD-041 — inventario de imágenes y rutas
 - 2026-12-01. Revisión de inventario/rutas de imágenes, reconfirmación del hallazgo MAN-UX-AUD-039; sin modificaciones funcionales.
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-015 — revisión estática de enlaces
+- **Fecha:** 2026-11-30. Se contrastaron rutas href/src y anchors en los diez módulos contra árbol de rama y `index.html`.
+- **Hallazgo:** 16 enlaces `#intro_manual_borrador_i` sin destino en M2–M9 (M2:3, M3:1, M4:4, M5:4, M7:1, M8:1, M9:2). `navigation.js` no intercepta estos enlaces de retorno de contenido, solo links del TOC.
+- **Resultado:** no se detectaron recursos relativos de archivo inexistentes en el tree. No equivale a verificación de navegador/network.
+- **Sin cambios a HTML.** Siguiente: revisar destinos de retorno, links, hash y navegación dinámica en entorno de prueba, además de cobertura de contenido.
+
+
+
+
+
+
+
+
