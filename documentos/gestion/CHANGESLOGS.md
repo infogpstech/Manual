@@ -391,3 +391,6 @@
 
 
 | 2026-12-01 | `Modulo1_Presentacion_3_Pre_Instalacion.pptx` diapositivas 11–12; M1–M10 | MAN-CP-UX-AUD-068 / MAN-SRC-068 | Cotejo de higiene/limpieza: fuente detalla protección de superficies, orden, residuos y limpieza final; no se encontró procedimiento completo en módulos web. Sin cambios HTML. |
+
+
+| 2026-12-01 | `modulos/modulo3.html`, `modulos/modulo5.html`, `modulos/modulo7.html`; PPTX Módulo 1 diapositivas 4–12; matriz | MAN-CP-UX-AUD-069 / MAN-SRC-069 | Cotejo ampliado: se confirma cobertura 12/24 V y relé en M3; se registra diferencia editorial sobre batería, interpretación del probador de línea, solapamiento de cables M5/M7, prueba de corte riesgosa en M7 y cobertura parcial de higiene/limpieza. Sin cambios HTML; revisión técnica/OEM pendiente. |

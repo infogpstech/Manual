@@ -883,3 +883,18 @@ Se corrige la conclusión de CP-053: no afirmar que M3 carece del bloque de prei
 | Presentación 3, diapositivas 11–12 | Manos/guantes, protectores, orden de herramientas, no colocar piezas sobre superficies, no alimentos/bebidas, retiro de residuos, revisión/limpieza final | M1–M10 | Solo mención aislada a guantes en M5; procedimiento completo no localizado |
 
 Estado: posible omisión global, requiere validación editorial y búsqueda complementaria antes de trasladar.
+
+
+## MAN-CP-UX-AUD-069 — cotejo ampliado de preinstalación M3/M5/M7
+| Requisito de fuente | Ubicación web | Resultado | Acción |
+|---|---|---|---|
+| Voltaje 12/24 V, serie/paralelo y selección de relé | M3 aprox. líneas 184–207 | Presente | No duplicar; revisar redacción de probador de línea |
+| Consideración de desconexión de batería | M5 aprox. líneas 159–160; PPTX diap. 4 | Parcial / diferencia editorial | Armonizar con revisión técnica y procedimiento OEM |
+| Probador de línea como referencia luminosa | M3 aprox. línea 201; PPTX diap. 6 | Presente, interpretación por revisar | No presentarlo como medición cuantitativa sin evidencia |
+| Coaxial, fibra óptica y cables eléctricos comunes | M5 aprox. líneas 215–237; M7 bloque de identificación | Presente con solapamiento | Delimitar prevención (M5) y procedimiento (M7) |
+| Advertencias sobre SRS/conectores amarillos/cables trenzados | M5; M7 | Presente parcialmente en más de un módulo | Verificar consistencia y no autorizar pruebas/cortes no permitidos |
+| Confirmación de ignición por corte y arranque | M7, bloque de confirmación de ignición | Riesgo/bloqueado | Revisión técnica/OEM antes de publicación; no usar como prueba general |
+| Higiene y limpieza durante instalación | PPTX diap. 11; M5 solo contenido parcial de orden/almacenamiento | Parcial | Añadir solo tras aprobación editorial |
+| Limpieza final y entrega sin residuos | PPTX diap. 12; no se localizó bloque completo M1–M10 | Posible omisión | Confirmar ubicación y completar checklist de entrega |
+
+La presentación se consultó mediante extractos de texto indexados. No se declara inspección visual integral ni validación técnica OEM.

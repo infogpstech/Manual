@@ -317,3 +317,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Límite:** la API de GitHub entrega estos documentos como binarios; no se pudo extraer su texto/páginas desde ese canal. La búsqueda en Biblioteca recupera `Texto pegado.txt`, pero no demuestra que sea copia fiel o versión de la Parte VII.
 - **Decisión:** no asignar páginas, tablas, figuras ni atribuir contenido del texto complementario al DOCX/PDF sin lectura directa. Mantener MAN-SRC-009 abierto.
 - **Siguiente:** obtener una versión textual/legible de Parte VII o leer el PDF/DOCX mediante el visor de archivos; cotejar títulos, párrafos y figuras antes de diseñar M8.
+
+
+### MAN-SRC-011 — Módulo 1: armonización preinstalación y limpieza
+- **Estado:** auditoría ampliada; no autoriza todavía cambios de instrucciones eléctricas.
+- Confirmar con responsable técnico la redacción sobre desconexión/aislamiento de batería, manteniendo la primacía del procedimiento OEM y prohibiendo extrapolar pruebas energizadas a SRS o comunicaciones sensibles.
+- Revisar la explicación de brillo del probador de línea en M3; no describirlo como medición cuantitativa de voltaje sin documentación del instrumento y procedimiento validado.
+- Delimitar el contenido repetido de coaxial/fibra/cables sensibles entre M5 y M7; mantener M5 como prevención visual y M7 como identificación solo si los pasos y advertencias son consistentes.
+- Retirar o reemplazar, tras validación técnica, la prueba de cortar un cable sospechoso e intentar arrancar descrita en M7; no publicarla como método general.
+- Completar el procedimiento de higiene y limpieza final con base en las diapositivas 11–12, una vez confirmada su ubicación editorial. Diferenciar almacenamiento temporal de piezas de la prohibición de dejar tornillos/clips/conectores sueltos sobre superficies.
+- Auditar visualmente figuras de diapositivas 4–12 y su correspondencia con imágenes web antes de cambiar recursos.
+- **Aceptación:** fuente y ubicación precisas, revisión técnica documentada, respaldo exacto, cambio atómico, comparación post-cambio y Code Review favorable.

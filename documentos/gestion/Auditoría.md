@@ -1479,3 +1479,16 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Búsqueda de términos y variantes en M1–M10: solo se encontró una mención aislada a guantes en M5; no se localizó el procedimiento completo de higiene ni la lista de limpieza/entrega final.
 - **Conclusión:** posible omisión de contenido formativo de higiene y limpieza en la versión web. La búsqueda estática por términos no sustituye lectura integral; ampliar búsqueda de sinónimos/figuras y confirmar destino editorial antes de implementar.
 - No se modificó HTML.
+
+
+### MAN-SRC-069 — armonización de preinstalación, cables sensibles y limpieza
+**Fuentes:** `Modulo1_Presentacion_3_Pre_Instalacion.pptx`, diapositivas 4–12 y extractos de `Modulo 1.pdf`; destinos `modulos/modulo3.html`, `modulos/modulo5.html`, `modulos/modulo7.html`.
+
+- **Cobertura confirmada:** M3 ya incluye voltaje 12/24 V, configuración serie/paralelo, comprobaciones en cabina y selección de relé. No duplicar este bloque ni clasificarlo como ausente.
+- **Diferencia de batería:** la presentación usa «NO DESCONECTAR LA BATERÍA COMO PROCEDIMIENTO GENERAL»; M5 explica que la desconexión no debe aplicarse automáticamente y que se debe seguir el procedimiento del fabricante, aislando cuando el procedimiento lo exija. La versión M5 es más condicional; requiere revisión del responsable técnico para armonizar el mensaje sin recomendar mediciones energizadas en circuitos que deban aislarse.
+- **Probador de línea:** PPTX describe la intensidad luminosa como referencia; M3 la vincula a voltaje inferior/superior. Esa relación no debe presentarse como lectura calibrada ni sustituir un multímetro. Validación técnica requerida.
+- **Cables sensibles:** M5 describe coaxial/fibra/cables comunes y señales visuales de precaución. M7 incluye contenido de identificación avanzada y señales, generando solapamiento. Mantener ambos solo si se separa claramente la finalidad preventiva de M5 y el procedimiento de identificación de M7.
+- **Instrucción de riesgo:** M7 propone cortar un cable sospechoso e intentar arrancar para confirmar ignición. Se clasifica como bloqueante para publicación hasta revisión técnica/OEM; no ejecutar como prueba general. Otras recomendaciones sobre Push Start y señales deben verificarse por modelo.
+- **Higiene:** M5 contempla organización y almacenamiento de piezas, pero no reproduce la higiene completa y la limpieza final de la fuente. Revisar la frase de colocar piezas en el asiento trasero para distinguir piezas grandes/ensamblajes de tornillos, clips y conectores sueltos, que no deben dejarse sobre superficies del vehículo.
+
+**Impacto:** riesgo de instrucción eléctrica ambigua, duplicación de contenido y ausencia de criterios de entrega limpia. **Estado:** auditoría; no se modificó HTML. PPTX consultado por texto indexado, no por inspección visual completa.
