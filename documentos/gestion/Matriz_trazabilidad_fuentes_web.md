@@ -561,3 +561,17 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Total | 29 | 0 |
 
 *Comprobación textual aproximada, no prueba DOM/browser.
+
+
+### MAN-UX-AUD-020 — heading hierarchy
+| Módulo | Discrepancia principal | Acción |
+|---|---|---|
+| M1 | Sidebar h2 antes de h1 principal | Separar jerarquía por landmarks/estructura |
+| M2 | h1→h3 | Ajustar h2/h3 semánticos |
+| M3 | h1→h3; h3→h4; encabezados h4 contienen texto largo | Reorganizar heading y cuerpo/lista |
+| M4 | h1→h3 | Nivel intermedio y headings de sección |
+| M5 | h1→h4; subsecciones h4 | Normalizar niveles |
+| M6 | Estructura escasa | Cotejar headings y contenido accordion |
+| M7 | h1→h3; h4→h5; estructura variable | Normalizar nivel y título/cuerpo |
+| M8 | h1→h4 | Ajustar tabla y encabezados |
+| M9/M10 | Estructura escasa | Cotejar headings y contenido accordion |
