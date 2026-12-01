@@ -46,3 +46,10 @@ La consistencia terminológica y la validez técnica de términos adicionales (i
 - Secuencia 1–18 validada; comparación inversa idéntica al respaldo.
 - GitHub Pages run 46729186813: build/deploy success.
 - Resultado: favorable. El cotejo terminológico de términos adicionales sigue abierto.
+
+
+## Actualización de cotejo — MAN-CP-UX-AUD-142
+- DOCX Parte I sección 3 y PDF p.8 contienen 14 términos; M1 web contiene 18.
+- Se documentan 4 términos suplementarios: Homologación, GSM/LTE, LBS y Plataforma de Monitoreo. GSM/LTE y Plataforma de Monitoreo se explican en la introducción de la fuente; Homologación y LBS no se localizaron en el texto extraído.
+- Se documentan tres diferencias de alcance: Ubicación y Telemática vs Ubicación (Pooling); Pruebas vs Pruebas de Plataforma; Datos de Orden de Trabajo vs Datos de instalación.
+- No se modifica el glosario. Requiere validación editorial antes de eliminar o reescribir entradas.

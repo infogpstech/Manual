@@ -2236,3 +2236,16 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - La figura coaxial/fibra se mantiene excluida por marca de agua Teachoo y derechos no confirmados. No se añade imagen.
 - Browser test real no ejecutado; queda pendiente de entorno autorizado.
 - **Resultado:** MAN-UX-EDT-140 completada en código y revisión estática; MAN-UX-IMG-072 permanece parcialmente abierta por las figuras pendientes.
+
+
+### MAN-CP-UX-AUD-142 — cotejo del glosario M1 con fuente Parte I
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** fed85c94397c76252f43557513a24ca5a53186f0.
+
+- Fuente primaria: `Manual Borrador_parte I.docx`, sección 3 «Términos y conceptos claves», y `Manual Borrador.pdf`, página impresa 8. Ambas contienen 14 términos.
+- `modulos/modulo1.html`, acordeón «3. Glosario de Términos y Conceptos Claves» (líneas 241–371), contiene 18 entradas numeradas. La numeración 1–18 ya fue corregida en MAN-UX-EDT-137.
+- Correspondencia: HTML 1–4 ↔ fuente 1–4; HTML 6–10 ↔ fuente 5–9; HTML 15 ↔ fuente 11; HTML 17 ↔ fuente 13. Las etiquetas coinciden en lo esencial, con variaciones de redacción.
+- Diferencias de denominación/alcance: HTML 11 «Ubicación y Telemática» amplía/combina fuente 10 «Ubicación (Pooling)»; HTML 16 «Pruebas» generaliza fuente 12 «Pruebas de Plataforma»; HTML 18 «Datos de Orden de Trabajo» cambia el alcance de fuente 14 «Datos de instalación».
+- Entradas web adicionales: HTML 5 «Homologación», 12 «GSM/LTE», 13 «LBS (Location Based Services)» y 14 «Plataforma de Monitoreo». GSM/LTE y Plataforma de Monitoreo aparecen como conceptos en la introducción de DOCX/PDF Parte I, aunque no forman parte de la lista de 14 términos; Homologación y LBS no se localizaron en el texto extraído de DOCX I–VII ni en el PDF consultado.
+- El material fuente no autoriza a eliminar automáticamente las cuatro entradas añadidas ni a reemplazar las definiciones web: varias se apoyan en conceptos explicados fuera del glosario. Tampoco permite considerar equivalentes las entradas 11, 16 y 18 sin validación editorial.
+- **Decisión:** no modificar el glosario. Mantener las entradas suplementarias temporalmente y solicitar validación editorial de las cuatro incorporaciones y de las tres diferencias de alcance antes de normalizar. La corrección de numeración/errata sigue válida.
+- Code Review del contenido no aplica porque no hubo cambios funcionales. No se ejecutaron pruebas de navegador.

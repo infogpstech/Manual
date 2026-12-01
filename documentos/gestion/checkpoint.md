@@ -59,3 +59,11 @@
 - Respaldo exacto comparado: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`.
 - Code Review favorable; pruebas estáticas PASS. Navegador/teclado responsive pendiente.
 - Siguiente: resolver imagen coaxial/fibra con recurso de licencia confirmada y continuar auditorías no bloqueadas por OEM.
+
+
+### MAN-CP-UX-AUD-142 — cotejo editorial del glosario M1
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: fed85c94397c76252f43557513a24ca5a53186f0.
+- MAN-UX-EDT-137: numeración 1–18 y errata completadas; cotejo con DOCX Parte I y PDF p.8 realizado.
+- Fuente: 14 términos; HTML: 18. Se identifican cuatro términos suplementarios y tres diferencias de alcance (Ubicación/Telemática, Pruebas/Pruebas de Plataforma y Datos de Orden de Trabajo/Datos de instalación).
+- No se alteran definiciones ni se eliminan entradas sin aprobación editorial. Tarea permanece abierta para validación de contenido.
+- Siguiente: resolver aprobación editorial de términos suplementarios/diferencias; en paralelo continuar MAN-UX-IMG-072 sin publicar recursos de terceros.

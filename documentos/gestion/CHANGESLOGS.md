@@ -606,3 +606,6 @@
 
 
 | 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX031.md, Plan_implementacion_UX032.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md | MAN-CP-UX-AUD-141 / MAN-UX-EDT-140 | Se incorpora 6.4 de higiene y limpieza final en M6 según DOCX Parte III 4.4/PDF p.37; Code Review y pruebas estáticas PASS. Browser pendiente. |
+
+
+| 2026-12-01 | modulos/modulo1.html, Auditoría.md, Tareas_activas.md, Matriz_trazabilidad_fuentes_web.md, Plan_implementacion_UX030.md, checkpoint.md | MAN-CP-UX-AUD-142 / MAN-UX-EDT-137 | Cotejo de glosario M1: 14 términos en fuente frente a 18 en web; se documentan cuatro entradas suplementarias y tres diferencias de alcance. Sin cambios de contenido. |

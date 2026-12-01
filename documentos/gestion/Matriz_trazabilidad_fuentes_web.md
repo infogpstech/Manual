@@ -1477,3 +1477,21 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | DOCX Parte III image22.png / PDF p.35 | Comparación coaxial/fibra con marca de agua Teachoo | No publicar sin licencia; pendiente recurso legítimo |
 | M3 métodos de voltaje | No se identifica ilustración dedicada y aprobada | Pendiente; no reutilizar probador de línea como equivalencia |
 | M6 paneles | 4 acordeones, 4 paneles, IDs únicos; 6.1–6.3 intactos | Code Review favorable |
+
+
+## MAN-CP-UX-AUD-142 — trazabilidad del glosario M1
+| HTML M1 | Fuente Parte I | Resultado |
+|---|---|---|
+| 1–4 | 1–4 | Correspondencia directa, con ampliaciones de redacción web |
+| 5 Homologación | Sin término equivalente localizado | Suplementario; requiere validación editorial |
+| 6–10 | 5–9 | Correspondencia directa, numeración desplazada por la entrada 5 |
+| 11 Ubicación y Telemática | 10 Ubicación (Pooling) | Etiqueta y alcance ampliados; no equivalencia literal |
+| 12 GSM/LTE | Concepto aparece en introducción, no en lista de términos | Suplementario con apoyo contextual en fuente |
+| 13 LBS | Sin término equivalente localizado | Suplementario; requiere validación editorial |
+| 14 Plataforma de Monitoreo | Concepto aparece en introducción, no en lista de términos | Suplementario con apoyo contextual en fuente |
+| 15 Pruebas manuales | 11 Pruebas Manuales | Correspondencia directa |
+| 16 Pruebas | 12 Pruebas de Plataforma | Denominación más amplia; revisar alcance |
+| 17 Orden de Trabajo | 13 Orden de Trabajo (OT) | Correspondencia directa con redacción ampliada |
+| 18 Datos de Orden de Trabajo | 14 Datos de instalación | Alcance diferente; requiere decisión editorial |
+
+**Resultado:** fuente PDF p.8 y DOCX Parte I contienen 14 entradas; web contiene 18. No se modifica texto hasta aprobación editorial.

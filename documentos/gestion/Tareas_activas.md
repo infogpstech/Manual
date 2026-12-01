@@ -738,6 +738,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 
+- **Cotejo MAN-142:** fuente DOCX/PDF contiene 14 términos; HTML mantiene 18. Se identifican cuatro entradas suplementarias y tres diferencias de alcance (11, 16 y 18). Sin cambios de contenido; requiere validación editorial para normalizar.
 
 ### MAN-UX-IMG-072 — avance tras recuperación de artefacto
 - **Estado:** inspección textual y visual de fuentes recuperada; correspondencia de coaxial/fibra identificada, pero la figura original tiene marca de agua Teachoo y no se reutiliza sin licencia. La brecha visual de métodos de voltaje continúa sin recurso apto confirmado.
