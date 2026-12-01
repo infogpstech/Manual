@@ -875,3 +875,11 @@ Se corrige la conclusión de CP-053: no afirmar que M3 carece del bloque de prei
 | Funciones eléctricas | Líneas 221–234 e imágenes | Presente visualmente; revisar descripción textual |
 | Inspección exterior y registro | Líneas 276–294 | Presente |
 | Smart Key | PDF pp. 28–29 con contradicción | Pendiente fuente OEM; presentación 2 no la resuelve |
+
+
+## MAN-CP-UX-AUD-068 — higiene y limpieza
+| Fuente | Contenido requerido | Módulos web revisados | Resultado |
+|---|---|---|---|
+| Presentación 3, diapositivas 11–12 | Manos/guantes, protectores, orden de herramientas, no colocar piezas sobre superficies, no alimentos/bebidas, retiro de residuos, revisión/limpieza final | M1–M10 | Solo mención aislada a guantes en M5; procedimiento completo no localizado |
+
+Estado: posible omisión global, requiere validación editorial y búsqueda complementaria antes de trasladar.

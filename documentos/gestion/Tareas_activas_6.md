@@ -124,3 +124,8 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Presentación 2 pide neutral o P; M3 solo menciona neutral para mecánicos. Revisar condición P para automáticos con criterio técnico.
 - Smart Key sigue bloqueado por discrepancia de fuente PDF. Sin cambios HTML.
 - **Siguiente:** cotejar orden/recepción y figuras; preparar corrección atómica tras validar procedimiento.
+
+
+## MAN-CP-UX-AUD-068 — higiene y limpieza
+- Presentación 3, diapositivas 11–12, contiene lista de higiene y limpieza final. M1–M10: solo mención aislada a guantes en M5; procedimiento completo no localizado.
+- **Siguiente:** confirmar ubicación editorial y búsqueda por sinónimos/figuras; sin cambios HTML.

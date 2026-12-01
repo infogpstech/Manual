@@ -388,3 +388,6 @@
 
 
 | 2026-12-01 | `modulos/modulo3.html` líneas 174–248; fuentes PPTX/PDF Módulo 1 | MAN-CP-UX-AUD-067 / MAN-SRC-067 | Cotejo detallado detecta lista interior parcial (empaques de puertas, techo y palanca no explicitados) y falta de posición P para automáticos en M3. Smart Key continúa contradictorio en PDF. Sin cambios HTML. |
+
+
+| 2026-12-01 | `Modulo1_Presentacion_3_Pre_Instalacion.pptx` diapositivas 11–12; M1–M10 | MAN-CP-UX-AUD-068 / MAN-SRC-068 | Cotejo de higiene/limpieza: fuente detalla protección de superficies, orden, residuos y limpieza final; no se encontró procedimiento completo en módulos web. Sin cambios HTML. |

@@ -1471,3 +1471,11 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - **Testigos/funciones/exterior:** M3 sí incorpora el listado visual de testigos y funciones eléctricas y el resumen de inspección exterior; no se clasifican como ausentes.
 
 **Impacto:** omisión de puntos de inspección interior y posible ambigüedad operativa en selección de posición de transmisión. **Estado:** auditoría; no se modificó M3.
+
+
+### MAN-SRC-068 — cobertura de higiene y limpieza frente a fuente PPTX
+**Fuente:** `Modulo1_Presentacion_3_Pre_Instalacion.pptx`, diapositivas 11–12; destino revisado: módulos web M1–M10.
+- La fuente detalla higiene durante la instalación: manos limpias/guantes, protectores para asientos/alfombras/paneles, herramientas organizadas, no colocar tornillos/clips/conectores sobre superficies del vehículo, no consumir alimentos/bebidas, retirar residuos de cable/cinta/plástico/termocontráctil/empaques; y limpieza/inspección final antes de entregar el vehículo.
+- Búsqueda de términos y variantes en M1–M10: solo se encontró una mención aislada a guantes en M5; no se localizó el procedimiento completo de higiene ni la lista de limpieza/entrega final.
+- **Conclusión:** posible omisión de contenido formativo de higiene y limpieza en la versión web. La búsqueda estática por términos no sustituye lectura integral; ampliar búsqueda de sinónimos/figuras y confirmar destino editorial antes de implementar.
+- No se modificó HTML.
