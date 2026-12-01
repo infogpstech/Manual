@@ -1168,3 +1168,9 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 ### MAN-UX-AUD-028 — enlace para saltar al contenido
 - Revisión estática de M1–M10: los diez módulos cuentan con `<main>`, navegación y footer, pero no se detectó enlace de salto (skip link) al contenido principal. Esto obliga a usuarios de teclado/lector a atravesar navegación repetida en cada página.
 - Acción: añadir enlace visible al recibir foco (p. ej. «Saltar al contenido») con destino estable al `main`, comprobar foco y scroll, sin romper el layout. No se modificó HTML/CSS.
+
+
+### MAN-UX-AUD-029 — botón de navegación móvil y actualización del contenido
+- Inspección directa de `navigation.js`: en páginas de módulo, `updateToggleState()` sustituye `toggle.textContent` al abrir/cerrar. El botón no contiene SVG en esas páginas, por lo que actualmente cambia a texto «✕ Cerrar contenido»/«☰ Contenido», no preserva iconografía como en la portada (donde la función retorna antes de modificar contenido). No se confirmó fallo funcional, pero existe inconsistencia visual/semántica entre portada y módulos.
+- También `aria-expanded` se inicializa false por HTML y el sidebar se configura `aria-hidden` según viewport; en escritorio el botón está oculto y `aria-expanded` puede permanecer false aunque sidebar no esté oculto. Revisar estados y markup compartido.
+- Acción: unificar botón con icono SVG/elemento persistente y estado accesible sincronizado; evitar reemplazar contenido del control. Sin cambios de código.
