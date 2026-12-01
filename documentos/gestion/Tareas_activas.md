@@ -857,3 +857,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Aceptación:** cuatro herramientas con bloques de uso correcto y precauciones; contenido cotejado; imágenes existentes preservadas; IDs únicos y HTML balanceado; comparación exacta contra respaldo; revisión estática favorable.
 - **Respaldo M5:** documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-DETAIL-007/modulos__modulo5.html, blob original cdc34271f74f29273bce366b814ca4bfd3cdc565.
 - **Auditoría:** MAN-UX-TOOLS-DETAIL-007 en Auditoría.md.
+
+
+## MAN-UX-RECEPTION-008 — completar protocolo de recepción del vehículo en M3
+- **Fase:** recuperación editorial basada en DOCX Parte II.
+- **Estado:** auditada; implementación en curso.
+- **Hallazgo:** M3 no solicita documentos de identificación del vehículo, no contiene un paso explícito para asegurar el área de trabajo y no distingue el encendido con llave mecánica del sistema Smart Key.
+- **Alcance:** añadir la solicitud de documentos junto con llaves/control; incorporar un paso de aseguramiento del área antes de inspeccionar; diferenciar encendido mecánico y Smart Key usando únicamente el contenido de la fuente.
+- **Restricciones:** no pedir retener documentos originales ni recopilar datos adicionales; no inventar procedimientos para Smart Key; conservar confirmación de identidad, inspección, testigos y funcionalidades existentes.
+- **Aceptación:** los tres puntos aparecen en orden lógico; contenido cotejado; bloques existentes preservados; IDs únicos; HTML balanceado; comparación exacta contra respaldo y revisión estática favorable.
+- **Respaldo M3:** documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-008/modulos__modulo3.html, blob original effac4bb0a0086f22d79bf775b9fd8a3912ff59b.
+- **Auditoría:** MAN-UX-RECEPTION-008 en Auditoría.md.
