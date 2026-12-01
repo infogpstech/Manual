@@ -402,3 +402,36 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Hallazgos: encabezados 6/8/9/8.1 desordenados; «Otras Herramientas» vacío; posible figura de testigos del tablero fuera de contexto; instrucciones sobre probador, fibra/coaxial, SRS, lubricante de clips y manipulación de conectores requieren mayor precisión.
 - Todas las imágenes contienen atributo alt; queda pendiente validar semántica/orden visual en móvil.
 - Próximo: continuar módulo 6 y mapear su cobertura con Parte VII; después revisar módulos restantes, sin cerrar auditoría técnica hasta resolver fuentes y evidencia.
+
+## Archivado automático por continuidad de checkpoints — 2026-11-30
+
+### MAN-CP-SRC2-010 — módulos 8–10 revisados y mapa preliminar 6–10
+- M8: una tabla con dos fallas/acciones generales; diagnóstico insuficiente para distinguir GNSS, red celular, SIM, APN, servidor, alimentación y plataforma.
+- M9: advertencia de alto voltaje y mención breve de parabrisas térmico; no contiene procedimiento HV, casos Start-Stop ni desarrollo de interferencias. Se mantiene sin cambios por seguridad.
+- M10: tres notas genéricas VAG, Toyota/Lexus y BMW/Mini; sin modelo/año ni fuente OEM. Las afirmaciones sobre sleep, batería auxiliar y 15–20 minutos requieren validación específica.
+- Mapa preliminar: M6 cobertura parcial probable; M7 contradicciones/seguridad prioritaria; M8 diagnóstico muy escaso; M9 casos especiales insuficientes; M10 particularidades OEM genéricas. No declarar omisiones definitivas hasta completar cotejo de fuente.
+- UX: M8=1, M9=2, M10=3 acordeones; M8 tiene tabla de dos columnas. Prueba visual real en móvil sigue pendiente.
+- Próximo: completar matriz de trazabilidad contra Partes II–VII, anexos, figuras y tablas; continuar validación de navegación y preparar auditoría de cobertura global.
+
+### MAN-CP-SRC2-011 — trazabilidad Parte VII y brechas confirmadas
+- Se revisó la extracción completa de Parte VII (secciones VII, VIII, IX y X) y se contrastó con los módulos 4–10.
+- Brechas confirmadas: no hay módulo web equivalente completo para VIII Desinstalación ni IX Reactivación; módulo 8 no contiene el diagnóstico detallado de X (solo dos fallas/acciones frente a diagnóstico de dispositivo, instalación, cliente, batería/consumo, alternador, mediciones, tablas e imágenes); las pruebas posteriores 8.1–8.9 no están reproducidas como bloque de aceptación.
+- M6 cubre parcialmente VII.1; M7 parcialmente VII.2.6–2.9; M9 parcialmente VII.7.11; M4 no sustituye la sección de pruebas y aceptación.
+- Acción siguiente: construir matriz requisito por requisito con estado, destino web y evidencia; planificar recuperación de VIII, IX, X, incluyendo las 23 imágenes/tablas del bloque de diagnóstico.
+
+### MAN-CP-SRC3-001 — matriz de trazabilidad de Parte VII creada
+- Creado `documentos/gestion/Matriz_trazabilidad_fuentes_web.md` con filas para VII.7, VII.8.1–8.9, VIII.1.1–1.11, IX y X.
+- Se clasifican como ausentes en módulos 1–10 revisados los procedimientos completos de desinstalación y reactivación; diagnóstico X tiene brecha amplia; checklist de pruebas posteriores 8.1–8.9 no está integrado.
+- La matriz se marca inicial, no final: faltan Partes I–VI, páginas/figuras exactas y comprobación de recursos externos.
+
+### MAN-CP-SRC3-002 — matriz de Partes I–VI incorporada
+- Matriz extendida a Partes I–VI, además del bloque Parte VII previo. Incluye requisitos fuente y destinos web localizados, estado parcial/ausente/validación y acciones pendientes.
+- Se registra que la fuente presenta errores de numeración y referencias; no se normalizará por inferencia.
+- Próximo: cotejar cada fila con texto, figuras, tablas y formularios originales; validar especialmente señales/cortes y seguridad; revisar recursos visuales y completar el mapa antes de proponer reorganización.
+
+
+### MAN-CP-UX-012-005 — mejoras de accesibilidad del panel móvil
+- Se respaldaron navigation.js y style.css antes de editar.
+- navigation.js: aria-hidden, foco inicial, ciclo Tab/Shift+Tab, Escape con retorno de foco, aviso cuando falla la carga de módulos.
+- style.css: bloqueo de scroll de fondo en móvil mientras el panel está abierto.
+- Inspección estática de breakpoints y capas; prueba visual/táctil en navegador todavía no ejecutada.
