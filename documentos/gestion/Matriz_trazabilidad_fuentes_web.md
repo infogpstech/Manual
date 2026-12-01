@@ -1455,3 +1455,15 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | presentaciones/Modulo 1.pdf | Archivo presente | Contenido binario no inspeccionable mediante el fetch UTF-8 disponible |
 
 **Límite:** el inventario de rutas/nombres no demuestra contenido visual. No se hicieron cambios de activos ni HTML. Plan: Plan_implementacion_UX031.md.
+
+
+## MAN-CP-UX-AUD-140 — fuentes y decisiones para limpieza y cableado
+| Fuente | Evidencia | Destino / decisión |
+|---|---|---|
+| Manual Borrador_parte III.docx, sección 4.4 | Higiene durante el trabajo y limpieza antes de entregar el vehículo | Incorporar como 6.4 en `modulos/modulo6.html`; texto respaldado |
+| Manual Borrador.pdf, página impresa 37 | Reproduce el apartado 4.4 y sus listas de verificación | Cotejo visual y textual completado |
+| Manual Borrador_parte VII.docx | Referencia explícita a «Unidad VI, sección 4.4» | Confirma ubicación en unidad de desmontaje |
+| Manual Borrador_parte III.docx_media/image22.png | Comparativa coaxial/fibra, 865×594, SHA-256 `a92f9b69a90833e5d70aa74e70767246d11922c24eb822d2d5af550d0c337d93`; marca de agua Teachoo | No publicar ni recortar sin confirmación de licencia/derechos |
+| Manual Borrador.pdf, página impresa 35 | Comparación coaxial/fibra y fotografía de arnés | Evidencia de la figura fuente; recurso web equivalente no aprobado aún |
+| M3, métodos de verificación de voltaje | Texto actual; no se identifica figura de voltaje equivalente en los recursos inspeccionados | Sin cambio; pendiente de recurso legítimo y revisión técnica |
+

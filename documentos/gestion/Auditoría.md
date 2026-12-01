@@ -2210,3 +2210,17 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - El conector GitHub rechaza los blobs PNG/PDF/PPTX binarios al intentar decodificarlos como UTF-8. No se obtuvo inspección visual nueva ni hash visual de candidatos. No se cambió HTML, CSS, JS ni ningún activo.
 - **Riesgo:** añadir/reutilizar una figura sin inspección podría asociarla a un procedimiento incorrecto; incorporar limpieza final sin cotejar la fuente podría omitir instrucciones o alterar el flujo de entrega.
 - **Resultado:** avance de inventario y trazabilidad; la tarea permanece abierta. Plan UX031 creado. No se presenta como prueba completada.
+
+
+### MAN-CP-UX-AUD-140 — auditoría de higiene y limpieza final
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 50bcd427a984104a9e084e67e7110ad7d92ea73b.
+
+- Fuente primaria: `documentos/fuentes/Manual Borrador_parte III.docx`, apartado 4.4 «Higiene y Limpieza Durante y Después de la Instalación»; cotejada con `Manual Borrador.pdf`, página impresa 37 (página renderizada 37 del PDF).
+- Fuente cruzada: `Manual Borrador_parte VII.docx` remite explícitamente a «Unidad VI, sección 4.4», confirmando el destino dentro de la unidad de desmontaje.
+- Hallazgo: `modulos/modulo6.html` (líneas 1–116) presenta apartados 6.1, 6.2 y 6.3; no contiene higiene/limpieza ni verificación final del área de trabajo.
+- Estructura auditada: tres botones `.accordion`, tres paneles con ID, una sección principal y un solo `<main>`. La corrección se limitará a añadir el apartado 6.4 dentro de la sección existente; no requiere cambios JS/CSS.
+- Respaldo exacto previo: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52` (contenido íntegro de `modulos/modulo6.html`, antes de cualquier edición). No se versiona el respaldo temporal.
+- Hallazgo visual paralelo: `Manual Borrador_parte III.docx_media/image22.png` es una comparación coaxial/fibra (865×594; 415,107 bytes; SHA-256 `a92f9b69a90833e5d70aa74e70767246d11922c24eb822d2d5af550d0c337d93`), pero contiene marca de agua «teachoo». No se reutiliza ni se recorta para publicación mientras no se confirme licencia/derechos. La foto de cable del mismo documento tampoco se incorpora sin trazabilidad de derechos.
+- Riesgo: reproducir una figura con marca de agua o sin licencia puede introducir material de terceros no autorizado; omitir la limpieza final deja incompleto el cierre de la unidad.
+- M6: 116 líneas; sección principal de desmontaje, tres botones .accordion (6.1–6.3), tres paneles con ID único y un único <main>. CSS compartido y main.js gestionan acordeones; la adición se limitará a un cuarto par botón/panel 6.4 dentro de la misma sección.
+- **Decisión:** se autoriza únicamente la incorporación textual del contenido de higiene/limpieza respaldado por la fuente, como 6.4 en M6. Las figuras coaxial/fibra y voltaje quedan abiertas hasta verificar derechos y localizar un recurso apto.

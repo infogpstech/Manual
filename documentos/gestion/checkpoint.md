@@ -41,3 +41,12 @@
 - PDF presentaciones/Modulo 1.pdf está versionado; PPTX de preinstalación citado en auditoría histórica no aparece en el árbol actual. El conector no permite inspeccionar blobs binarios en esta sesión.
 - No se modificaron HTML, CSS, JS ni imágenes. Tarea permanece abierta; no se inventó correspondencia visual ni contenido técnico.
 - Plan UX031 creado. Siguiente: recuperar PDF/PPTX/PNG en formato visual verificable, completar matriz fuente→figura→destino y solo entonces decidir edición editorial.
+
+
+### MAN-CP-UX-AUD-140 — inicio de higiene y limpieza final
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 50bcd427a984104a9e084e67e7110ad7d92ea73b.
+- Tarea: MAN-UX-EDT-140; fase UX032. Se audita M6 y se coteja el apartado 4.4 del DOCX Parte III con PDF p.37 y la referencia de Parte VII.
+- Hallazgo: M6 contiene 6.1–6.3 y no incluye higiene/limpieza final. Se planifica añadir 6.4 dentro de la sección de desmontaje.
+- Respaldo exacto de M6: blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`; creado antes de la implementación.
+- Se inspecciona la comparación coaxial/fibra de la fuente; contiene marca de agua Teachoo y queda excluida de publicación hasta confirmar derechos.
+- Sin cambios funcionales en este checkpoint. Siguiente: añadir el contenido textual de fuente como 6.4, ejecutar pruebas estáticas, comparar y revisar.

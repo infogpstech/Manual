@@ -746,3 +746,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Sin cambios funcionales ni de imágenes.** No crear/reutilizar recursos sin evidencia visual y derechos/fuente confirmados.
 - Plan actualizado: documentos/gestion/Plan_implementacion_UX031.md.
 - **Siguiente:** recuperar las páginas/diapositivas en formato legible y realizar inspección visual antes de editar M3/M5 o incorporar higiene/limpieza final.
+
+
+### MAN-UX-EDT-140 — incorporar higiene y limpieza final en Desmontaje
+- **Fase:** UX032 — cierre editorial de la Unidad VI.
+- **Estado:** auditada; implementación pendiente.
+- **Requisitos iniciales:** incorporar en `modulos/modulo6.html` un apartado 6.4 sobre higiene durante la instalación y limpieza antes de entregar el vehículo, usando como fuente el apartado 4.4 del DOCX Parte III y PDF p.37.
+- **Requisitos derivados:** incluir manos limpias/guantes, protección de superficies, orden de herramientas y piezas, prohibición de alimentos/bebidas, retiro inmediato de residuos, inspección y limpieza final de las zonas intervenidas, retiro de adhesivos/protectores y entrega sin residuos ni daños.
+- **Fuente cruzada:** DOCX Parte VII confirma referencia a «Unidad VI, sección 4.4».
+- **Alcance:** añadir un acordeón 6.4 con panel único, sin modificar los apartados 6.1–6.3, estilos, scripts ni otros módulos.
+- **Respaldo previo:** blob SHA `3e1cb5c85845d0cb7c74ae3f41ec55d654949a52`.
+- **Pruebas:** parseo HTML, 4/4 botones y paneles emparejados, IDs únicos, estructura preservada y diff limitado. Navegador real pendiente si no existe entorno autorizado.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX032.md`.
