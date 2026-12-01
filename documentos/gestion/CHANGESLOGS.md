@@ -554,3 +554,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Plan_implementacion_UX024.md, Tareas_activas.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-CP-UX-AUD-124 / MAN-UX-SEM-124 | Code Review favorable de la eliminación de tres bloques vacíos; GitHub Pages build/deploy success. |
+
+
+| 2026-12-01 | Auditoría.md, Consolidacion_prioridades_UX.md, Tareas_activas.md, Plan_implementacion_UX025.md, checkpoint.md | MAN-CP-UX-AUD-125 / MAN-UX-RESP-125 / MAN-UX-A11Y-076 | Auditoría de tablas y estados secundarios; se documenta scroll accesible M1 y ajuste de borde hover por contraste. |

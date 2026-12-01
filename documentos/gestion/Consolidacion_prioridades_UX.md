@@ -100,3 +100,10 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-SEM-080: completada; tres `.text-block` vacíos eliminados, pruebas estáticas y Code Review favorables (MAN-123/MAN-124); Pages build/deploy success.
 - `tracklink_logo.png` sí se usa en dos presentaciones, pero las cuatro rutas `../images/tracklink_logo.png` están rotas; corresponde a MAN-UX-AUD-039, no eliminar el activo.
 - `intro_manual_borrador_i_1.png` no tiene referencias activas; se conserva por falta de evidencia para eliminación.
+
+
+### MAN-CP-UX-AUD-125 — responsive de tablas y contraste
+- M1: tabla de cuatro columnas sin wrapper; a 320/375 px requiere scroll horizontal accesible con ancho mínimo controlado.
+- M8: tabla de dos columnas puede ajustar el texto; no se fuerza scroll sin evidencia.
+- Contrastes de texto/controles principales y avisos cumplen AA; borde hover de tarjeta 2.72:1 queda por debajo de 3:1 como indicador no textual.
+- Plan: wrapper accesible para M1 y ajustar borde hover a #7d8389; pruebas reales de viewport/lector siguen pendientes.

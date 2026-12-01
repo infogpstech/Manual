@@ -1,11 +1,3 @@
-### MAN-CP-UX-AUD-095 — smoke test HTTP del sitio compilado
-- Fecha: 2026-12-01. Se levantó servidor HTTP local sobre el artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare con la rama actual confirma que solo cambiaron documentos de gestión.
-- Index + M1–M10: 11/11 HTTP 200.
-- Referencias locales `href/src`: 144/144 HTTP 200; cero fallos.
-- **Límite:** smoke test de archivos en artifact local; no prueba el dominio público, ejecución JS, interacción, responsive, foco, consola ni accesibilidad. Chromium sigue bloqueado por política.
-- **Estado:** smoke test de rutas/recursos completado; sin cambios de código.
-
-
 ### MAN-CP-UX-AUD-096 — inicio de implementación reduced-motion
 - **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`. **Commit base:** `8e9757921bb288a97d7444b8af550adc9e8b00c9`.
 - Estado GitHub verificado: rama con 716 commits ahead y 1 behind respecto a main; no se modifica ni sincroniza main.
@@ -294,3 +286,14 @@
 - GitHub Pages build/deploy run 46723172392: success.
 - MAN-UX-SEM-080 queda completada (implementación, pruebas estáticas y revisión).
 - Siguiente: continuar con auditoría P2 de tablas responsive/contraste de estados secundarios; prueba visual real permanece condicionada a navegador autorizado.
+
+
+### MAN-CP-UX-AUD-125 — inicio de responsive de tablas y contraste
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: b163f84aa1194b0abfa92d857d816948ae5c05db.
+- Se encontraron dos tablas en M1–M10: M1 cuatro columnas y M8 dos columnas.
+- M1 no tiene wrapper; planifica scroll horizontal accesible con min-width 520px. M8 conserva tabla fluida sin scroll forzado.
+- Cálculo de contraste: texto, links, acordeones, foco, encabezado de tabla, avisos y botones pasan AA; borde hover de tarjeta 2.72:1, se elevará a #7d8389 (3.57:1).
+- No hay disabled/aria-disabled en index/M1–M10 ni estilos :disabled personalizados.
+- Browser/lector de pantalla no disponible; se mantiene como pendiente transversal.
+- Estado: auditoría y plan completados; sin cambios CSS/HTML en este commit.
+- Siguiente: implementar wrapper M1 y ajuste de hover; probar estructura y ratios estáticos.

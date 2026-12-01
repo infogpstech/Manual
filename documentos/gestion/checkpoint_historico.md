@@ -1531,3 +1531,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Resultado: solo aparece la definición en `main.js`; no hay invocaciones desde el HTML/JS actual.
 - **Corrección de alcance:** el scroll suave de `openSection` no se activa en el flujo actual. Se conserva como deuda preventiva/dead code, no como defecto de runtime reproducido. El uso activo de scroll suave sin reduced-motion está en `navigation.js:navigateToHash`.
 - **Siguiente:** decidir en revisión de código si se conserva y adapta `openSection` o se elimina como función sin uso; no priorizarlo sobre el camino activo de navegación.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-095 — smoke test HTTP del sitio compilado
+- Fecha: 2026-12-01. Se levantó servidor HTTP local sobre el artifact Pages del commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare con la rama actual confirma que solo cambiaron documentos de gestión.
+- Index + M1–M10: 11/11 HTTP 200.
+- Referencias locales `href/src`: 144/144 HTTP 200; cero fallos.
+- **Límite:** smoke test de archivos en artifact local; no prueba el dominio público, ejecución JS, interacción, responsive, foco, consola ni accesibilidad. Chromium sigue bloqueado por política.
+- **Estado:** smoke test de rutas/recursos completado; sin cambios de código.

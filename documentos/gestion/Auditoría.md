@@ -2003,3 +2003,37 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - CSS y activos sin cambios. No se alteró el espaciado de los enlaces back-to-top ni de las imágenes.
 - GitHub Pages build/deploy run 46723172392: success.
 - **Resultado:** Code Review favorable. No requiere cambios funcionales.
+
+
+### MAN-UX-RESP-125 / MAN-UX-A11Y-076 — auditoría de tablas y contraste
+**Respaldos:**
+- M1 `modulos/modulo1.html`: 6082ce69a9eec70fcb6188b0da012853d9fd7fa3
+- M8 `modulos/modulo8.html`: edd42d335e336298392c93bc72ee5c87fc104ff9
+- `assets/css/style.css`: 11b273d85907ab75691270c8bd03335db22991b4
+**Tablas:**
+- Solo existen dos tablas en M1–M10: M1 «Control de Versiones» (4 columnas, 3 filas de datos) y M8 «Tabla de Fallas Comunes» (2 columnas, 2 filas).
+- M1 no tiene wrapper de overflow; con el ancho interno aproximado de 272 px a viewport 320 y 327 px a viewport 375, cuatro columnas y padding de 9 px por celda pueden exceder el espacio disponible. Requiere contenedor horizontal accesible y ancho mínimo de tabla.
+- M8 tiene dos columnas; las celdas contienen texto con espacios y pueden ajustarse por wrapping. No se justifica forzar scroll horizontal sin evidencia de desbordamiento.
+- CSS actual define `.control-table { width:100%; border-collapse:collapse; margin:16px 0; font-size:.9rem }`; no existe overflow/wrapper de tabla.
+**Estados/contraste (cálculo WCAG sRGB, colores de style.css):**
+| Estado / combinación | Ratio | Resultado |
+|---|---:|---|
+| Texto principal #25282b / blanco | 14.82:1 | AA/AAA |
+| Texto secundario #646a70 / blanco | 5.47:1 | AA |
+| Enlace #333b42 / blanco | 11.38:1 | AA/AAA |
+| Enlace hover #111 / #f7f8f8 | 17.75:1 | AA/AAA |
+| Acordeón #25282b / #f7f8f8 | 13.93:1 | AA/AAA |
+| Acordeón activo #25282b / #e7e9eb | 12.18:1 | AA/AAA |
+| Foco #60666c / blanco | 5.81:1 | ≥3:1 |
+| Encabezado tabla #202326 / #eceeef | 13.57:1 | AA/AAA |
+| Aviso #25282b / #f5f5f3 | 13.58:1 | AA/AAA |
+| Borde de aviso #777 / #f5f5f3 | 4.10:1 | ≥3:1 |
+| Aviso TOC #51452f / #faf7ef | 8.75:1 | AA/AAA |
+| CTA #fff / #39444d | 9.96:1 | AA/AAA |
+| CTA hover #fff / #202a33 | 14.58:1 | AA/AAA |
+| Botón módulo #fff / #454b50 | 8.84:1 | AA/AAA |
+| Hover tarjeta: borde #92989d / fondo #f6f7f7 | 2.72:1 | Inferior a 3:1 si el borde comunica el estado |
+- Mejora delimitada: cambiar solo el borde hover de tarjeta a #7d8389 (3.57:1 frente a #f6f7f7); texto y fondo se mantienen.
+- No hay atributos disabled ni aria-disabled en index/M1–M10; la hoja no define estilo :disabled. No se inventa un estado visual deshabilitado.
+- Los bordes base #d8dadd son separadores decorativos; no se usan como indicador único de foco/estado.
+**Limitaciones:** el contraste se calcula sobre colores declarados, no sobre capturas/composición renderizada. Falta revisión visual de texto incrustado en imágenes y prueba de navegador/lector de pantalla.
