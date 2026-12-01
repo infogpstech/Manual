@@ -833,3 +833,7 @@ Plan siguiente: `documentos/gestion/Plan_implementacion_UX013.md`.
 | M10 | 3 | 3 |
 
 Total: 30 acordeones sin type explícito; 9 paneles sin ID (M6/M7/M10). Diez toggles de navegación también carecen de type explícito. Actualmente no se localizó un form contenedor; el type se recomienda para evitar comportamiento submit futuro. Paneles sin ID impiden generar aria-controls.
+
+
+## MAN-CP-UX-AUD-064 — evidencia CI
+Commit `59db77d1f9e60e8d6768157307fee393c14c3b6c`: estado combinado sin checks y sin workflow runs asociados. No hay aprobación automatizada disponible; el workflow actual no se activa con cambios ordinarios de módulos.

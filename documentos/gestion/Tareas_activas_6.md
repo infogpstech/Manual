@@ -99,3 +99,9 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - 30 acordeones y 10 toggles sin type explícito; no se detectó form contenedor actual (prevención).
 - 9 paneles sin ID en M6/M7/M10; aria-controls no se genera para ellos. Confirmado CP-022.
 - **Siguiente:** inspeccionar estructura de paneles y definir IDs estables antes de corregir; ejecutar validador HTML. Sin cambios.
+
+
+## MAN-CP-UX-AUD-064 — CI sin ejecución asociada
+- Commit revisado: `59db77d1f9e60e8d6768157307fee393c14c3b6c`; status checks vacío y sin workflow runs asociados.
+- No declarar aprobación automatizada. El workflow actual no corre ante cambios ordinarios de interfaz.
+- **Siguiente:** continuar auditoría de contenido/recursos y preparar validación reproducible UX013.

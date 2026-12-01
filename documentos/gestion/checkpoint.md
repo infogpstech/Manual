@@ -369,3 +369,10 @@
 - 30 acordeones y 10 toggles de navegación no declaran `type="button"`; no se localizó form contenedor actual, por lo que se registra como prevención de regresión.
 - Nueve paneles carecen de ID: M6 (3), M7 (3), M10 (3). `main.js` no asigna `aria-controls` cuando el panel no tiene ID. Se confirma el hallazgo previo CP-022; una pasada regex anterior limitada a div no detectó los demás tipos de panel.
 - No se modificó código. Siguiente: revisar etiquetas reales de panel en M6/M7/M10, planificar IDs estables y completar validación semántica HTML con herramienta adecuada.
+
+
+### MAN-CP-UX-AUD-064 — comprobación de CI
+- Fecha: 2026-12-01. Commit consultado: `59db77d1f9e60e8d6768157307fee393c14c3b6c`.
+- GitHub devolvió status checks vacíos y cero workflow runs asociados. No hay evidencia de CI ejecutado ni de aprobación automatizada.
+- El workflow actual no se activa con cambios ordinarios HTML/CSS/JS; únicamente manual o al modificar su propio YAML.
+- Sin cambios funcionales. Siguiente: ampliar la auditoría de contenido/recursos y preparar las tareas UX013 con validadores externos reproducibles cuando estén disponibles.

@@ -1427,3 +1427,10 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Confirmación corregida de IDs de panel: M6 (3), M7 (3) y M10 (3) tienen paneles sin ID. M1–M5 y M8–M9 tienen ID en todos los paneles revisados. La comprobación anterior de MAN-UX-SEM-058 no detectaba todos los tipos de etiqueta de panel; esta inspección amplia confirma el hallazgo previo MAN-CP-UX-AUD-022.
 - En los paneles sin ID, `main.js` no asigna `aria-controls` porque solo lo configura cuando `panel.id` existe. Deben asignarse IDs estables y únicos y comprobar relación control/panel.
 - No se modificó HTML/JS; validación estática únicamente.
+
+
+### MAN-UX-CI-064 — estado de validación CI de la rama
+- Se consultó el estado combinado del commit de auditoría `59db77d1f9e60e8d6768157307fee393c14c3b6c`: no hay status checks asociados.
+- Se consultaron ejecuciones de workflow asociadas al commit: no se devolvieron ejecuciones.
+- Esto es consistente con la configuración localizada: el workflow existente se dispara manualmente o cuando se modifica el propio YAML, no por cambios HTML/CSS/JS/documentación ordinaria.
+- **Resultado:** no hay evidencia de CI ejecutado para esta rama/commit. No interpretar la ausencia de checks como aprobación. No se realizaron cambios funcionales.

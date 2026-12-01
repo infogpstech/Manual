@@ -376,3 +376,6 @@
 
 
 | 2026-12-01 | `modulos/modulo1.html`–`modulos/modulo10.html`, `assets/js/main.js`; matriz | MAN-CP-UX-AUD-063 / MAN-UX-SEM-063 | Inspección semántica: 30 acordeones sin type explícito, 10 toggles sin type y 9 paneles sin ID en M6/M7/M10; relación aria-controls incompleta. Sin cambios funcionales. |
+
+
+| 2026-12-01 | Commit `59db77d1f9e60e8d6768157307fee393c14c3b6c`; GitHub Actions | MAN-CP-UX-AUD-064 / MAN-UX-CI-064 | Consulta CI: sin status checks ni workflow runs asociados; no existe evidencia de validación automatizada para el commit. Sin cambios de código. |
