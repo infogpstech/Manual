@@ -521,3 +521,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - openSection se conserva como función global de compatibilidad.
 - Pruebas: ambos scripts compilan en V8; simulación reduce/no-preference pasa.
 - Pendiente: validar hash, TOC y desplazamiento en navegador autorizado; no declarar aceptación runtime.
+### MAN-UX-NAV-092 — mejorar navegación interna de M3
+- Estado: auditoría completada; implementación iniciada tras MAN-CP-UX-AUD-098.
+- Asignar IDs estables y data-toc-label a los dos h3 y siete h4 del panel M3, sin cambiar sus textos.
+- Generar sublista TOC para M3, debajo del acordeón principal, usando enlaces a los IDs internos.
+- Al resolver hash a un heading hijo, abrir el panel contenedor antes del desplazamiento.
+- Añadir estilos de sublista accesibles y legibles en móvil/escritorio.
+- Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
+- Pruebas: IDs únicos, 9 sublinks esperados, resolución de cada destino, sintaxis JS y CSS balanceado. Browser test real pendiente.

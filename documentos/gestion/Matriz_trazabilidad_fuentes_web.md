@@ -1200,3 +1200,12 @@ Respaldo previo: main.js `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.
 | assets/js/main.js | openSection conserva su API global y consulta matchMedia | Compilación V8; simulación reduce/no-preference |
 
 Diff delimitado: una llamada de scroll modificada por archivo. Sin pruebas de navegador real.
+## MAN-CP-UX-AUD-098 — navegación interna de M3
+| Elemento | Situación | Corrección delimitada |
+|---|---|---|
+| TOC M3 | Solo enlaza el acordeón principal | Añadir sublista para headings h3/h4 identificados |
+| Headings M3 | Dos h3 y siete h4 sin IDs | Asignar IDs únicos y data-toc-label corto |
+| Hash interno | No abre panel ante un heading hijo | Abrir el panel contenedor antes del scroll |
+| CSS TOC | Sin estilo de sublista | Sangría, borde guía y tipografía secundaria |
+
+Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.

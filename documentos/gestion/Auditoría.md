@@ -1681,3 +1681,13 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Comparación: un reemplazo exacto en cada archivo; no se alteraron hash, apertura de paneles, listeners, foco, sidebar ni CSS.
 - Pruebas: compilación sintáctica V8 de ambos archivos sin errores; simulación reduce → auto y no-preference → smooth.
 - No se ejecutó navegador real. Runtime, teclado y scroll real siguen pendientes de entorno autorizado.
+### MAN-UX-NAV-098 — auditoría de navegación profunda M3
+- Fecha: 2026-12-01. Se revisaron modulo3.html, navigation.js y las reglas de style.css que controlan el TOC y sidebar.
+- M3 contiene un único acordeón con el protocolo completo. Dentro del panel hay dos h3 y siete h4 relevantes; el TOC actual solo crea enlaces para botones .accordion.
+- Varios h4 contienen explicación adicional dentro de la propia etiqueta. Para evitar enlaces extensos, cada heading tendrá un data-toc-label corto, separado de su texto visible.
+- Los headings carecen de IDs estables. Se asignarán IDs únicos en el HTML de M3 sin cambiar su texto ni jerarquía.
+- navigateToHash abre actualmente el panel solo cuando el hash apunta al panel o al botón. Un hash a un heading interno requiere localizar y abrir su panel contenedor antes del scroll.
+- style.css aplica formato a .toc-list y links, pero no define jerarquía para una lista secundaria.
+- Alcance: solo M3, navigation.js y style.css. No dividir el acordeón ni reescribir contenido técnico.
+- Respaldos: modulo3.html blob 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js blob 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css blob 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
+- Estado: auditoría y plan completados; sin cambios de código en este commit.

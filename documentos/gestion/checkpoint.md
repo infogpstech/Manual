@@ -1,10 +1,3 @@
-### MAN-CP-UX-AUD-068 — higiene y limpieza en fuente PPTX
-- Fecha: 2026-12-01. Cotejadas diapositivas 11–12 de presentación 3 con términos/variantes en M1–M10.
-- Fuente detalla guantes/manos limpias, protectores, organización de herramientas, cuidado de piezas, prohibición de alimentos/bebidas, retiro de residuos y limpieza final. En el manual web solo se encontró mención aislada a guantes en M5; no se localizó el procedimiento completo.
-- Se registra como posible omisión global, pendiente confirmar ubicación editorial y búsqueda complementaria de sinónimos/figuras. Sin cambios HTML.
-- Siguiente: completar cotejo de figuras y confirmar contenido del bloque técnico de preinstalación; continuar recuperación de fuentes II–VII.
-
-
 ### MAN-CP-UX-AUD-069 — cotejo de preinstalación, cableado sensible y limpieza
 - Fecha: 2026-12-01. Cotejadas diapositivas 4–12 de `Modulo1_Presentacion_3_Pre_Instalacion.pptx` y extractos de `Modulo 1.pdf` con M3, M5 y M7.
 - **Voltaje/relé:** M3 contiene inspección de baterías serie/paralelo, verificación en cabina y selección de relé (aprox. líneas 184–207); no es una omisión. El probador de línea aparece como referencia visual de intensidad luminosa, pero M3 lo expresa como indicio de voltaje mayor/menor. No equivale a medición cuantitativa; requiere revisión técnica antes de mantener esa inferencia.
@@ -258,3 +251,12 @@
 - Pruebas: compilación sintáctica V8 2/2 PASS; simulación reduce/no-preference PASS.
 - Limitación: no se ejecutó navegador real ni prueba de interacción; sigue pendiente de entorno autorizado.
 - Siguiente: Code Review del diff y continuar con la tarea de navegación profunda de M3 (MAN-UX-NAV-092).
+### MAN-CP-UX-AUD-098 — inicio de navegación profunda M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 468432a84bf1540060c3e5984fbdccc2dce7fd85.
+- Se verificó que el último commit es MAN-UX-A11Y-097; la rama continúa separada de main y main no se modifica.
+- Auditoría de M3, navigation.js y style.css: un acordeón contiene dos h3 y siete h4; el TOC solo indexa acordeones; los headings internos no tienen IDs estables.
+- Se define añadir nueve destinos internos, etiquetas data-toc-label y sublista TOC para M3; navigateToHash abrirá el panel ancestro antes del scroll.
+- Respaldos: modulo3.html 697f3098379e6728f5a164221a7ae829cb035a29; navigation.js 3503d5013eceb4d0f99fcbaf6fed5a7adb7aaec0; style.css 46a4a3aec90c8ac0a37b2c40ec51ba138dafec7c.
+- Plan: Plan_implementacion_UX015.md.
+- Estado: checkpoint de inicio; no se modifica código en este commit.
+- Siguiente: implementar el TOC secundario y apertura del panel contenedor, probar IDs, destinos y sintaxis.

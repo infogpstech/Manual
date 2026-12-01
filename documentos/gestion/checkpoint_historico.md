@@ -1244,3 +1244,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Testigos, funciones eléctricas e inspección exterior sí aparecen en M3; no se clasifican como ausentes.
 - Smart Key sigue pendiente por contradicción de la fuente PDF; no inferir solución sin fuente OEM.
 - Sin cambios HTML. Siguiente: revisar texto de recepción/orden y correspondencia de figuras; luego preparar tarea atómica para completar lista interior y aclarar la condición de transmisión tras validación técnica.
+
+
+## Registros archivados por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-068 — higiene y limpieza en fuente PPTX
+- Fecha: 2026-12-01. Cotejadas diapositivas 11–12 de presentación 3 con términos/variantes en M1–M10.
+- Fuente detalla guantes/manos limpias, protectores, organización de herramientas, cuidado de piezas, prohibición de alimentos/bebidas, retiro de residuos y limpieza final. En el manual web solo se encontró mención aislada a guantes en M5; no se localizó el procedimiento completo.
+- Se registra como posible omisión global, pendiente confirmar ubicación editorial y búsqueda complementaria de sinónimos/figuras. Sin cambios HTML.
+- Siguiente: completar cotejo de figuras y confirmar contenido del bloque técnico de preinstalación; continuar recuperación de fuentes II–VII.
