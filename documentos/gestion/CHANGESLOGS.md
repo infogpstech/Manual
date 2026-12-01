@@ -676,3 +676,6 @@
 
 
 | 2026-12-01 | modulos/modulo1.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-PRESABERES-002 | Se recuperan en M1 los apartados fuente 1.1–1.4 de presaberes desde DOCX Parte I; respaldo exacto, comparación inversa y revisión estática registrados; QA de navegador pendiente. |
+
+
+| 2026-12-01 | modulos/modulo5.html, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-TOOLS-003A | Se añade descripción segura del multímetro digital en M5, con advertencia para no usar escalas de resistencia/corriente en circuitos energizados; comparación exacta y revisión estática PASS. Figura original image13.png permanece pendiente. |
