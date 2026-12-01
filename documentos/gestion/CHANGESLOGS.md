@@ -204,3 +204,8 @@
 | 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-E | Añadidas filas de trazabilidad de Parte I para presaberes, componentes, competencias y glosario. |
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-E | Registrado primer bloque de auditoría de Parte I y tareas de validación de procedencia/terminología. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-005 | Guardado inicio de cotejo Partes I–VI con discrepancias documentales y terminológicas de M1.
+
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-F | Registrado cotejo de modelos y pinouts: discrepancia 8–36/8–32 V, IO GV58 programables, conductores GV75W omitidos, IP67 y eliminación de conector pendientes de OEM. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-F | Añadida trazabilidad de modelos GV300, GV58 y GV75W y de imágenes/pinouts de Parte I. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-F | Registrados hallazgos críticos de pinout/rango eléctrico y validación OEM para M2. |
+| 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-006 | Guardado avance de auditoría de modelos y recursos visuales de Parte I.
