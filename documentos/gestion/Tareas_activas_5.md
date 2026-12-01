@@ -1,31 +1,44 @@
 # Tareas activas — continuación 5
 
-Continúa Tareas_activas.md y sus continuaciones 2, 3 y 4. Se abre este archivo porque Tareas_activas_4.md alcanzó 9,827 caracteres y debe mantenerse por debajo del límite normativo de 10,000.
+Continúa Tareas_activas.md y sus continuaciones 2, 3 y 4. Se registran las tareas de implementación UX038–UX039.
 
-## MAN-UX-AUD-039 — corregir rutas de imágenes en páginas de presentación
-- Archivos: `presentaciones/Capacitacion_Tecnica_GPS.html` (líneas 172, 185, 255, 271, 297, 313, 327, 358, 383, 411 y 426) y `presentaciones/Plantilla.html` (líneas 181 y 192).
-- Las etiquetas `img` usan `../images/...`, pero el árbol del repositorio no contiene un directorio `images/` en la raíz. Los recursos correspondientes están en `assets/images/`.
-- Acción: cambiar únicamente las rutas afectadas a `../assets/images/...`; no renombrar ni mover imágenes.
-- Verificación pendiente: comprobar que cada ruta relativa exista desde `presentaciones/`, revisar que no queden referencias a `../images/` y validar visualmente ambas páginas.
-- Estado: hallazgo estático confirmado; pendiente de implementación. No tocar HTML/CSS/JS hasta que termine la auditoría.
+## MAN-UX-CONT-089 — cobertura editorial M6/M8/M9/M10
+- **Estado general:** auditoría comparativa completada; implementación por módulos en curso, con validaciones técnicas pendientes.
+- **Subfase M8:** desarrollar únicamente clasificación de síntomas y diagnóstico inicial no invasivo. No publicar pasos de fusibles, relés, corte, restauración de circuitos, medición de corriente en serie ni alimentación temporal por ignición sin revisión técnica aprobada.
+- **Fuente:** Parte VII, «2. Fallas comunes de la instalación» y diagnóstico de problemas reportados por clientes.
+- **Plan base:** documentos/gestion/Plan_implementacion_UX033.md.
 
-## Continuidad de auditoría
-- Inventario de las imágenes de M1–M10: 84 archivos bajo `assets/images/`; las rutas de imagen detectadas en los módulos resuelven a archivos versionados.
-- Los cuatro recursos no usados directamente por módulos fueron revisados contra portada/presentaciones; el logotipo y la imagen de introducción de la portada tienen referencias en `index.html`. No clasificar recursos como huérfanos solo por ausencia en módulos.
-- La revisión de atributos `alt` reconfirmó los casos ya registrados en MAN-UX-AUD-017; no duplicar hallazgos.
-- Continúa pendiente recuperar extracción verificable y aprobada de DOCX Partes II–VII.
-- Sin cambios funcionales durante auditoría.
+## MAN-UX-EDT-143 — ampliar triage no invasivo de M8
+- **Fase:** UX038 — diagnóstico por síntoma y límites de intervención.
+- **Estado:** implementación completada y revisión estática PASS; GitHub Pages SUCCESS; navegador real pendiente.
+- **Alcance:** ampliar M8 con el flujo general de diagnóstico y una tabla de síntomas/primera acción segura, basada en la Parte VII. Mantener las intervenciones eléctricas detalladas fuera de alcance.
+- **Hallazgos:** M8 contiene solo dos filas («Sin GPS» y «No reporta»). La fuente incluye flujo de identificación, inspección, pruebas manuales, consulta con monitoreo y determinación de causa, además de síntomas de arranque, periféricos, ignición, botón de pánico, relay y batería.
+- **Riesgos:** la fuente incluye procedimientos eléctricos que requieren revisión técnica: circuitos de corte/relé/fusibles, restauración de circuitos, corriente parasitaria con multímetro en serie, prueba temporal de alimentación por ignición y pruebas de batería. También presenta numeración duplicada «2.4» y un criterio de ±0,60 mA que no debe convertirse en límite universal.
+- **Respaldo:** modulo8.html blob SHA edd42d335e336298392c93bc72ee5c87fc104ff9 (commit base 9ecffbf5aeca8517110bd67b542a407ed9f1cc97).
+- **Restricciones:** no añadir valores, pinouts, instrucciones de relé/fusible, métodos de medición ni procedimientos de batería; no atribuir automáticamente una falla al GPS; derivar a monitoreo o técnico responsable cuando corresponda.
+- **Plan:** documentos/gestion/Plan_implementacion_UX038.md.
 
+## Resultado MAN-UX-EDT-143 — triage no invasivo M8
+- **GitHub Pages:** build/deploy SUCCESS, run 46742053769 para el commit 16fc2c17847c038eb76d9da43443361f0fa00438. La prueba real responsive/teclado en navegador sigue pendiente.
+- **Estado:** implementación completada y revisión estática PASS; GitHub Pages en ejecución; prueba real de navegador responsive/teclado pendiente.
+- **M8:** se añadió el flujo inicial de seis pasos y se amplió la tabla de fallas de dos a ocho síntomas, con primera verificación segura y derivación a monitoreo/procedimiento autorizado.
+- **Límites:** no se incluyeron pasos de fusibles, relés, corte, restauración de circuitos, medición de corriente, alimentación temporal por ignición ni procedimientos de batería.
+- **Revisión estática:** 5 IDs, 0 duplicados, 0 desbalances de etiquetas; tabla con 9 filas HTML (1 encabezado + 8 síntomas). No se modificaron CSS, JS, imágenes, IDs ni navegación.
+- **Commit:** 16fc2c17847c038eb76d9da43443361f0fa00438.
 
-## MAN-UX-AUD-040 — normalización del glosario M1
-- Revisar acordeón 3 en `modulos/modulo1.html`: numeración omitida/repetida, formato ordinal y errata «aLTErnativo».
-- Corregir consecutividad y ortografía/terminología con cotejo a fuente legible; verificar referencias del glosario.
-- Estado: pendiente, auditoría estática confirmada. Sin modificación de contenido funcional.
+- **GitHub Pages:** build/deploy SUCCESS, run 46742053769 para el commit 16fc2c17847c038eb76d9da43443361f0fa00438. La prueba real responsive/teclado en navegador sigue pendiente.
 
+## MAN-UX-EDT-144 — añadir evaluación de factibilidad para vehículos especiales en M9
+- **Fase:** UX039 — criterios de factibilidad y límites de intervención.
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Alcance:** añadir a M9 una evaluación general previa para motocicletas, vehículos pesados/refrigerados, híbridos/eléctricos, Push Start/Smart Key y vehículos de alta gama, basada en Parte V §6.5.1–6.5.2, Parte VI §6.5.6 y Parte VII §11.
+- **Hallazgos:** M9 solo contiene una advertencia de cables naranjas y un caso de parabrisas térmico. La fuente exige evaluación adicional y detener el procedimiento cuando no exista información técnica suficiente.
+- **Restricciones:** no añadir métodos de bloqueo, conexiones Push Start, cortes de bomba, pinouts, voltajes específicos ni modelos restringidos sin validación OEM; separar aptitud para ubicación GPS de aptitud para bloqueo; no intervenir HV/propulsión.
+- **Respaldo:** modulo9.html blob SHA 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a (commit base 05b46cca11f3b0aeaf87363504b079e0aae31eff).
+- **Plan:** documentos/gestion/Plan_implementacion_UX039.md.
 
-## Consolidación preliminar — etapas de auditoría
-- **Estado:** auditoría estática continua; no declarar cierre integral mientras falte fuente DOCX II–VII legible y validación de imágenes/navegación en navegador.
-- **Hallazgos pendientes conocidos:** MAN-UX-AUD-014–040, según los registros de Auditoría y Matriz. Revisar prioridad/dependencias en una tabla de cierre sin reescribir hallazgos existentes.
-- **Bloqueadores de validación:** fuente DOCX de partes II–VII sin extracción íntegra legible; prueba visual y de navegador no ejecutada; cotejo OEM/técnico de circuitos, relés y referencias de fabricante no completado.
-- **Etapas realizadas en esta continuidad:** inventario gráfico/rutas, enlaces internos/externos, consistencia terminológica y referencias cruzadas, cobertura M1–M10, reconfirmación de hallazgos.
-- **Siguiente paso:** consolidar prioridades y dependencia entre hallazgos, agrupar correcciones en lotes mínimos, establecer plan de verificación y criterios de aceptación, sin iniciar implementación hasta terminar el cotejo de fuente/validaciones necesarias.
+## Resultado MAN-UX-EDT-144 — factibilidad M9
+- **Implementación:** M9 incorpora evaluación previa de factibilidad, cinco pasos de revisión y criterios para híbridos/eléctricos, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama.
+- **Seguridad:** se establece detener y escalar cuando no hay documentación o método validado; no se publican cortes, relés, pinouts, voltajes ni procedimientos HV.
+- **Comparación inversa:** M9 coincide exactamente con el respaldo al retirar el bloque añadido. Respaldo blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a.
+- **Revisión estática:** 6 IDs, 0 duplicados, 0 desbalances de etiquetas. Pages SUCCESS, run 46742798746, commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe. Navegador real pendiente.

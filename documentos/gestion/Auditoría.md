@@ -2416,3 +2416,9 @@ M6 ya cubre herramientas de nylon/fibra, tornillos ocultos, conectores periféri
 Se corrigió M6 §6.2: la fuerza sobre paneles ahora se describe como suave, uniforme y gradual, comenzando por una esquina/borde y revisando fijaciones si no cede. Se amplió la desconexión de periféricos con vehículo apagado, revisión de orientación/seguro, referencia fotográfica y prohibición de tirar de los cables. Se añadió acordeón 6.5 para almacenamiento ordenado de piezas/tornillos/clips y reporte inmediato de daños.
 
 Comparación inversa contra M6 blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. No se modificaron CSS/JS/medios/IDs existentes/navegación y no se incluyó desconexión de batería. GitHub Pages pendiente.
+
+
+### MAN-CP-UX-AUD-162 — normalización de continuaciones de tareas
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Base:** b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
+
+Se corrigió la distribución de registros de tareas: Tareas_activas_4.md se restauró exactamente desde su blob original 9a1c9e135ae2235c9ea2848aee6f2c21c946d00e (9,827 caracteres); Tareas_activas_3.md se reconstruyó desde su versión base y se añadieron una sola vez MAN-UX-EDT-141/142 (6,096 caracteres); las tareas MAN-UX-CONT-089 y UX038/UX039 se distribuyeron entre Tareas_activas_5.md (5,382 caracteres) y Tareas_activas_6.md (4,274 caracteres). Se eliminaron secciones duplicadas y se preservaron los registros. No se modificó contenido de módulos en este commit.

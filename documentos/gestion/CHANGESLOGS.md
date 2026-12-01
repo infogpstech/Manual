@@ -664,3 +664,6 @@
 
 
 | 2026-12-01 | modulos/modulo6.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX041.md, checkpoint.md | MAN-CP-UX-AUD-161 / MAN-UX-EDT-146 | Se corrige fuerza de desmontaje, manejo de conectores y almacenamiento de piezas; comparación inversa y revisión estática PASS; Pages/browser pendientes. |
+
+
+| 2026-12-01 | Tareas_activas_3.md, Tareas_activas_4.md, Tareas_activas_5.md, Tareas_activas_6.md, Auditoría.md, checkpoint.md | MAN-CP-UX-AUD-162 | Se restaura Tareas_activas_4 al original, se normaliza Tareas_activas_3 y se distribuyen las tareas recientes en continuaciones 5 y 6, eliminando duplicados y preservando registros. |
