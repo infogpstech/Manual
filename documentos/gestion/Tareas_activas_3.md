@@ -63,3 +63,8 @@ Continúa Tareas_activas.md y Tareas_activas_2.md. Se crea esta continuación po
 ### MAN-SRC-011-M — continuación de cotejo M3
 - Revisar estructuras semánticas, funciones de inspección, registro de evidencias, voltaje, identificación y orden global. No modificar M3 hasta completar cotejo y validar cuestiones técnicas/OEM.
 - Prioridad siguiente: imágenes fuente y correspondencia de M3 con Parte III, después cubrir fragmentos restantes y cerrar matriz de cobertura global.
+
+
+### MAN-SRC-011-N — M3, exterior y comunicación
+- Se completó la lectura del tramo final de M3: inspección exterior, comunicación, firma y comienzo de instalación. Registrar imágenes sin alt y problemas de secuencia/semántica.
+- Continuar auditoría de fuentes y módulos, cobertura y calidad visual, sin modificar contenido técnico hasta validar el origen.
