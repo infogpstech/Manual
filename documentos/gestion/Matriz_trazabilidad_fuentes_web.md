@@ -591,3 +591,10 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | M7 | 3/5 | IDs únicos y relación `aria-controls` |
 | M10 | 3/3 | IDs únicos y relación `aria-controls` |
 | M1–M5, M8–M9 | 0 detectados | Validación browser pendiente |
+
+
+### MAN-UX-AUD-023 — tablas
+| Módulo | Tabla | Columnas | Estado semántico | Riesgo |
+|---|---|---:|---|---|
+| M1 | Control de versiones | 4 | thead/th y tbody/td presentes | Overflow/compresión móvil |
+| M8 | Fallas comunes | 2 | thead/th y tbody/td presentes | Overflow móvil y cobertura muy breve |
