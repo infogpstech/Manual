@@ -1798,3 +1798,16 @@ En artifact Pages servido localmente, index + M1–M10 devolvieron HTTP 200 (11/
 - Prueba adicional: focusElement extraído del código se ejecutó con elementos simulados; elemento no enfocable recibió tabindex=-1 y focus({preventScroll:true}); elemento enfocable recibió foco sin cambio de tabindex. Sintaxis V8 PASS.
 - **Resultado:** Code Review favorable; sin cambios adicionales de código.
 - **Límite:** hash/recarga/atrás/adelante, teclado y lector de pantalla requieren navegador real autorizado.
+
+
+### MAN-UX-PERF-109 — auditoría de inicialización del TOC
+- Fecha: 2026-12-01. Archivo: assets/js/navigation.js.
+- El callback DOMContentLoaded está declarado async y espera Promise.all de diez módulos antes de crear el TOC y antes de registrar toggle, Escape, cierre exterior, hashchange y popstate.
+- Una respuesta lenta bloquea la inicialización de los controles esenciales y también retrasa la resolución del hash inicial.
+- Los fetch individuales capturan errores y el TOC muestra un aviso role=status, pero el aviso aparece solo después de completar todos los fetch; no hay timeout por módulo ni carga progresiva.
+- **Decisión:** hacer síncrono el callback DOMContentLoaded; registrar primero todos los controles y listeners; después iniciar loadTOC() de forma asíncrona.
+- El TOC se construirá progresivamente por módulo, manteniendo orden 1–10 mediante grupos placeholder; cada petición tendrá timeout individual de 10 segundos con AbortController.
+- Mostrar estado de carga role=status y, al terminar, resumen de módulos no disponibles; los grupos fallidos conservarán un enlace directo al módulo y aviso local.
+- Al terminar de construir el grupo del módulo actual, volver a resolver hash y foco sin esperar a los otros módulos. Preservar reduced-motion, manejo de foco, apertura de paneles y sub-TOC M3.
+- Respaldo: navigation.js blob cb77a0e197792c854ebfb2bb5fb22ca4f3afa81f.
+- Estado: auditoría y diseño completados; sin cambios JS en este commit.

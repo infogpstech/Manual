@@ -620,3 +620,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se verificaron las llamadas de foco para TOC, hash inicial, hashchange y popstate.
 - role=status, reduced-motion, Escape/toggle y clic exterior se preservan.
 - Browser/teclado/lector de pantalla real pendiente.
+
+
+### MAN-UX-PERF-083 — desacoplar controles del fetch de TOC
+- Estado: auditoría completada; implementación iniciada tras MAN-CP-UX-AUD-109.
+- Hacer síncrono el callback DOMContentLoaded y registrar toggle, Escape, clic exterior, hashchange y popstate antes de iniciar fetch.
+- Cargar TOC progresivamente por módulo, preservando orden 1–10 con grupos placeholder.
+- Timeout individual de 10 segundos por petición mediante AbortController; un módulo lento/fallido no bloquea los demás.
+- Mostrar carga y errores con role=status; mantener enlace directo a cada módulo aunque falle la extracción de su TOC.
+- Resolver hash/foco del módulo actual al construir su grupo, sin esperar al resto.
+- Preservar reduced-motion, manejo de foco, apertura de paneles y sub-TOC M3.
+- Respaldo: navigation.js cb77a0e197792c854ebfb2bb5fb22ca4f3afa81f.
+- Pruebas: sintaxis, orden listeners-before-fetch, test simulado con fetch pendiente, timeout y error por módulo; browser real pendiente.

@@ -1325,3 +1325,15 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 | TOC/hash/popstate | Rutas configuradas para mover foco |
 | reduced-motion / role=status | Preservados |
 | Browser/teclado real | Pendiente |
+
+
+## MAN-CP-UX-AUD-109 — inicialización independiente del fetch
+| Fase | Estado actual | Diseño |
+|---|---|---|
+| DOMContentLoaded | async; espera fetch antes de listeners | callback síncrono |
+| Toggle/Escape/cierre | se registran tras Promise.all | registrar antes de fetch |
+| TOC | se construye después de todos los fetch | grupos placeholder y carga progresiva |
+| Timeout | no existe | 10 s por módulo con AbortController |
+| Error | role=status tras completar todos | aviso local por módulo y resumen |
+| Hash inicial | se resuelve tras todos los fetch | resolver al construir grupo del módulo actual |
+| Foco/reduced-motion | implementados | preservar |

@@ -1,12 +1,3 @@
-### MAN-CP-UX-AUD-079 — secuencia de recepción y orden de trabajo
-- Fecha: 2026-12-01. Cotejadas visualmente las seis diapositivas de `Modulo1_Presentacion_1_Protocolo_y_Orden.pptx` y las diapositivas 2–8 de presentación 2 con M3.
-- **Orden/formulario:** presentación 1 detalla datos de cliente, vehículo, instalación y técnico; M3 contiene explicación e imágenes de formulario. Correspondencia general localizada.
-- **Identidad:** fuente 1 y presentación 2 enumeran marca, modelo, color, año, placa y VIN. M3 línea aprox. 157 instruye comparar marca, modelo, placa y color; año y VIN no aparecen explícitos en esa lista, aunque puedan figurar en el formulario. Cobertura textual parcial.
-- **Flujo:** presentación 2 establece 11 pasos específicos de recepción/inspección. M3 tiene un flujo de seis pasos bajo «Protocolo de Inspección y Recepción», pero incluye «Identificación de Señales y Puntos de Tierra» e «Instalación Eléctrica y Soldadura», que pertenecen a etapas posteriores. Además, el texto subsecuente enumera 1,2,3,4,6,7,8,9,10, sin apartado 5 explícito. Puede ser un flujo general reubicado o un esquema heredado; requiere decisión editorial, no renumerar por inferencia.
-- **Caso de discrepancia:** presentación 1 incluye actividad donde placa de orden y vehículo no coinciden y pregunta si debe iniciar instalación; M3 ordena comparar y verificar, pero no desarrolla explícitamente el criterio de detener/escalar ante discrepancia en el bloque revisado.
-- **Estado:** diferencias editoriales registradas; no se modificó M3. Siguiente: aclarar alcance del flujo, completar identidad (año/VIN) y criterio ante discrepancia con responsable editorial/técnico.
-
-
 ### MAN-CP-UX-AUD-080 — contenedores de texto vacíos
 - Fecha: 2026-12-01. Búsqueda estática de contenedores `.text-block` sin contenido en M1–M10.
 - M2: un bloque vacío en línea 300, inmediatamente después de la imagen `m1_modelos_de_gps_y_sus_funciones_11.png`.
@@ -265,3 +256,15 @@
 - reduced-motion, role=status, Escape/toggle, clic exterior y resize preservados.
 - Sintaxis V8 PASS. Browser/teclado/lector de pantalla real pendiente.
 - Siguiente: continuar con el siguiente hallazgo P1 de rendimiento/UX: desacoplar controles del TOC de la carga fetch de módulos.
+
+
+### MAN-CP-UX-AUD-109 — inicio de desacoplamiento del TOC
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 3271616988eb9407391c4f7656f50a0473c6bc04.
+- Auditoría: DOMContentLoaded espera Promise.all de diez módulos antes de registrar controles/listeners. Fetch lento bloquea toggle, Escape, cierre exterior y hash.
+- Diseño: callback DOMContentLoaded síncrono; listeners primero; carga progresiva por módulo con grupos placeholder; timeout individual 10 s mediante AbortController; avisos role=status.
+- Hash/foco del módulo actual se resolverá al completar su grupo, sin esperar a los demás.
+- Preservar foco, reduced-motion, sub-TOC M3, apertura de paneles y navegación.
+- Respaldo: navigation.js cb77a0e197792c854ebfb2bb5fb22ca4f3afa81f.
+- Plan: Plan_implementacion_UX019.md.
+- Estado: checkpoint de inicio; sin cambios JS.
+- Siguiente: refactorizar inicialización, ejecutar harness de fetch pendiente/lento/fallido y revisar diff.

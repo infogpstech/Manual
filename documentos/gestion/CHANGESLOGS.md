@@ -506,3 +506,6 @@
 
 
 | 2026-12-01 | Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX018.md, checkpoint.md | MAN-CP-UX-AUD-108 / MAN-UX-NAV-108 | Code Review favorable de foco TOC; prueba simulada de focusElement y sintaxis V8 aprobadas. Navegador real pendiente. |
+
+
+| 2026-12-01 | assets/js/navigation.js, Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas.md, Plan_implementacion_UX019.md, checkpoint.md | MAN-CP-UX-AUD-109 / MAN-UX-PERF-109 | Checkpoint de inicio para desacoplar controles del fetch; carga progresiva, timeout por módulo y avisos. Sin cambios JS. |
