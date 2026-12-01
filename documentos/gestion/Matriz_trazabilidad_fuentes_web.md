@@ -652,3 +652,9 @@ Los DOCX/archivos «Parte I–VII» son fragmentos de carga del mismo manual ori
 | Fuente | Evidencia | Estado en M3 | Requisito derivado |
 |---|---|---|---|
 | `Modulo 1.pdf`, página impresa 25, sección 3 e infografía | Cinco controles: estacionamiento, apertura de puertas, ausencia de tránsito peatonal, ausencia de trabajos simultáneos y capacidad de encendido | No existe paso dedicado ni lista equivalente en `modulos/modulo3.html` | Incorporar control previo y recurso visual en la secuencia correcta; cotejar con fuente primaria completa antes de editar |
+
+
+### MAN-UX-AUD-032 — M3 / inspección visual interior
+| Fuente | Evidencia | Estado en M3 | Requisito derivado |
+|---|---|---|---|
+| `Modulo 1.pdf`, página impresa 26, apartado 4 e infografía | Ocho componentes interiores; pertenencias visibles del cliente; registro de daños/faltantes/anomalías en orden y evidencia fotográfica | M3 incluye una revisión física parcial posterior, sin lista completa de inspección inicial ni pertenencias/evidencia fotográfica explícita | Separar inspección visual inicial de revisión física posterior; incorporar alcance y registro fotográfico con ubicación correcta |
