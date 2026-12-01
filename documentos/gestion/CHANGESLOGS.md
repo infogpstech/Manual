@@ -255,3 +255,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_3.md | MAN-UX-AUD-016 | Revisión estática CSS responsive, tablas, títulos, figuras, reduced-motion y panel; no se modificó CSS. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-017 | Distinción alt ausente/alt vacío decorativo; 8 imágenes técnicas sin alt y 10 iconos de advertencia decorativos; IDs sin duplicados. |
