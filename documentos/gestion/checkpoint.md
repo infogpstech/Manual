@@ -513,3 +513,12 @@
 - **Cambios de código:** ninguno. Solo se actualizaron auditoría, tareas y matriz.
 - **Pruebas:** lectura estática; no se realizaron mediciones reales, pruebas de navegador ni validación OEM.
 - **Siguiente:** cotejar este material con el DOCX Parte VII y el PDF originales, confirmar versión/páginas/figuras, luego diseñar el módulo 8 sin adoptar umbrales no validados.
+
+
+### MAN-CP-SRC10-001 — comprobación de disponibilidad de fuentes primarias
+- **Fecha:** 2026-11-30.
+- **Rama:** redesign/manual-ux-2026-11-30.
+- **Confirmación:** se listaron en la rama el PDF maestro y los DOCX de Partes I–VII. La Parte VII y el PDF tienen blobs identificados en GitHub.
+- **Limitación:** la lectura de GitHub disponible en esta sesión no decodifica esos documentos binarios. La búsqueda en Biblioteca encuentra `Texto pegado.txt`, pero no permite probar que corresponda a la versión archivada del DOCX/PDF.
+- **Decisión:** no se fabrican referencias de página ni se da por validado el material complementario. MAN-SRC-009 sigue abierto; M8 no se modifica.
+- **Siguiente:** conseguir extracción legible de Parte VII/PDF, cotejar por título y contenido las secciones de descarga de batería, tablas y figuras; después continuar con el resto de la matriz de módulos.
