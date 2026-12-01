@@ -1,18 +1,3 @@
-### MAN-CP-SRC11-008 — recepción, inspección y preinstalación
-- **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
-- **Avance:** cotejadas Parte II líneas 133–168 y Parte III líneas 1–86 contra M3; localizadas páginas PDF 30, 32 y 37.
-- **Hallazgos:** M3 no incluye teléfono de contacto, formulario ControlCar ni higiene/limpieza; hay discrepancia de numeración; «tacómetro» mal usado como indicador de voltaje; brillo de probador no mide voltaje; tipos de cable no deben identificarse solo por aspecto/tacto; falta detalle para automática/híbrida/EV.
-- **Imágenes:** dos imágenes M3 sin alt inspeccionadas: dos relés con tensiones nominales diferentes y diagrama coaxial/fibra; contenido técnico por validar.
-- **Sin cambios:** M3, CSS, JS y fuentes no modificados.
-- **Siguiente:** continuar inspección visual de medios Parte II–III y cotejo de preinstalación/arnés/relé.
-
-
-
-
-
-
-
-
 ### MAN-CP-SRC11-009 — desmontaje, arnés y relé
 - **Fecha:** 2026-11-30. **Rama:** redesign/manual-ux-2026-11-30.
 - **Avance:** cotejadas Parte III líneas 87–169 contra M4, M6 y M7.
@@ -319,3 +304,14 @@
 - **Pruebas:** cotejo de texto e imagen de página PDF y lectura estática de M3. Sin navegador real.
 - **Limitación:** cotejo basado en PDF auxiliar mientras DOCX Parte III permanece inaccesible desde GitHub.
 - **Siguiente:** continuar revisión de contenido de recepción/entrega y numeración/estructura de apartados de M3; mantener separadas omisiones textuales y disponibilidad de recursos visuales.
+
+
+### MAN-CP-UX-AUD-037 — salto de numeración en inspección interior
+- **Fecha:** 2026-12-01. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Tarea:** MAN-UX-AUD-037.
+- **Fuente:** `Modulo 1.pdf`, página impresa 30, apartados 9.1 y 9.2.
+- **Hallazgo:** M3 rotula las subsecciones de inspección interior como I y III sin subsección II; la fuente presenta dos apartados consecutivos.
+- **Archivos documentales:** Auditoría.md, Matriz_trazabilidad_fuentes_web.md, Tareas_activas_4.md, CHANGESLOGS.md y checkpoint.md.
+- **Sin cambios funcionales:** no se modificó HTML/CSS/JS.
+- **Pruebas:** revisión estática del bloque M3 y cotejo de página PDF. Sin navegador real.
+- **Siguiente:** continuar con el resto de la secuencia de inspección y verificar numeración y contenido exterior; mantener auditoría abierta.
