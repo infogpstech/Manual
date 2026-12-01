@@ -2458,3 +2458,12 @@ Se corrige la referencia del despliegue: el run 46744136947 ejecutó sobre el co
 | documentos/gestion/respaldo/2026-12-01_MAN-UX-PRESABERES-002/modulos__modulo1.html | Archivo completo | Respaldo exacto previo a la implementación; blob original `d43cc6d5cd886573de047c7fa82b4ed67e538f44`. | MAN-UX-PRESABERES-002 | Permite comparación inversa y reversión controlada. |
 
 **Alcance autorizado:** incorporar únicamente el texto fuente 1.1–1.4 dentro del panel de presaberes, antes del material suplementario actual. Mantener sin cambios la tabla de versiones, SMS, GPS vs. rastreador, glosario y demás módulos. No añadir afirmaciones técnicas nuevas.
+
+
+### Verificación MAN-UX-PRESABERES-002 — 2026-12-01
+- Implementación: commit `27ad18edce2881f300659e97d0f72a7cf6a4367f`, M1 blob `6930f0d7d15e40e23e0407bec4931270306ec667`.
+- Comparación contra respaldo exacto `d43cc6d5cd886573de047c7fa82b4ed67e538f44`: el cambio funcional corresponde a la incorporación de los cuatro apartados 1.1–1.4; la tabla de versiones, introducción, contenido SMS y material complementario permanecen.
+- Verificación estática: cuatro títulos presentes y ordenados; 0 IDs duplicados; etiquetas HTML con balance correcto; IDs nuevos únicos.
+- Code Review estático: 0 blocking issues detectados; 0 non-blocking issues detectados; 0 nitpicks detectados dentro del alcance.
+- No se afirma prueba de navegador ni build Pages. La verificación visual responsive/teclado permanece para QA final.
+- Estado de MAN-UX-PRESABERES-002: implementación y revisión estática completadas; pendiente QA de navegador global.
