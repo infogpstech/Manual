@@ -292,3 +292,10 @@
 - **Confirmado:** ocho imágenes sin atributo alt (M3:2, M4:5, M7:1). Diez warning_icon con alt vacío, apropiado si son decorativos y la advertencia se expresa en texto. No se detectaron IDs duplicados.
 - **Corrección de método:** conteo anterior de imágenes M1 era incompleto; se retira como cifra fiable.
 - **Sin cambios.** Alt-text requiere inspección visual de recursos; browser test pendiente.
+
+
+### MAN-CP-UX-AUD-018 — movimiento reducido en navegación
+- **Fecha:** 2026-11-30. Se inspeccionaron llamadas JS a scroll suave.
+- **Hallazgo:** `navigation.js` y `main.js` solicitan `scrollIntoView` con behavior smooth y no consultan explícitamente preferencia reduced-motion. CSS no sustituye la opción JS explícita.
+- **Acción:** respetar `prefers-reduced-motion` en helper de scroll y verificar navegación/accordion en ambos modos.
+- **Sin cambios JS;** inspección estática.
