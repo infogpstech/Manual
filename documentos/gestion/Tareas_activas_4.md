@@ -75,3 +75,8 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 ## MAN-UX-AUD-028 — skip link
 - En M1–M10 no se detectó enlace para saltar directamente al contenido principal. Añadir uno consistente con foco visible y destino al `<main>`; probar teclado/lector. Sin cambios.
+
+
+## MAN-UX-AUD-029 — consistencia del botón lateral
+- `navigation.js` modifica textContent del botón en páginas de módulos, lo que reemplaza markup/icono; portada mantiene SVG. Estado aria-expanded inicial/desktop requiere revisar sincronización.
+- Proponer icono persistente y actualización de label/estado sin destruir markup. Sin cambios.
