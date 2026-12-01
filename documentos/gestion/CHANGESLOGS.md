@@ -645,3 +645,6 @@
 
 
 | 2026-12-01 | GitHub Pages run 46742053769; modulos/modulo8.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX038.md, checkpoint.md | MAN-CP-UX-AUD-154 / MAN-UX-EDT-143 | Build/deploy Pages SUCCESS para M8; prueba real responsive/teclado pendiente. |
+
+
+| 2026-12-01 | modulos/modulo9.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX039.md, checkpoint.md | MAN-CP-UX-AUD-155 / MAN-UX-EDT-144 | Checkpoint de inicio para añadir evaluación de factibilidad de vehículos especiales sin procedimientos de bloqueo ni HV. Se registra respaldo exacto; sin cambios HTML. |

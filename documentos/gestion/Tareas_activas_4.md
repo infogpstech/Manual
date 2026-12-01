@@ -26,3 +26,13 @@
 - **Commit:** 16fc2c17847c038eb76d9da43443361f0fa00438.
 
 - **GitHub Pages:** build/deploy SUCCESS, run 46742053769 para el commit 16fc2c17847c038eb76d9da43443361f0fa00438. La prueba real responsive/teclado en navegador sigue pendiente.
+
+
+## MAN-UX-EDT-144 — añadir evaluación de factibilidad para vehículos especiales en M9
+- **Fase:** UX039 — criterios de factibilidad y límites de intervención.
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Alcance:** añadir a M9 una evaluación general previa para motocicletas, vehículos pesados/refrigerados, híbridos/eléctricos, Push Start/Smart Key y vehículos de alta gama, basada en Parte V §6.5.1–6.5.2, Parte VI §6.5.6 y Parte VII §11.
+- **Hallazgos:** M9 solo contiene una advertencia de cables naranjas y un caso de parabrisas térmico. La fuente exige evaluación adicional y detener el procedimiento cuando no exista información técnica suficiente.
+- **Restricciones:** no añadir métodos de bloqueo, conexiones Push Start, cortes de bomba, pinouts, voltajes específicos ni modelos restringidos sin validación OEM; separar aptitud para ubicación GPS de aptitud para bloqueo; no intervenir HV/propulsión.
+- **Respaldo:** modulo9.html blob SHA 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a (commit base 05b46cca11f3b0aeaf87363504b079e0aae31eff).
+- **Plan:** documentos/gestion/Plan_implementacion_UX039.md.

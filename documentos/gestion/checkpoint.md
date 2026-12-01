@@ -170,3 +170,13 @@
 - GitHub Pages run 46742053769: build/deploy SUCCESS para commit 16fc2c17847c038eb76d9da43443361f0fa00438.
 - M8: flujo de triage y tabla de ocho síntomas desplegados correctamente.
 - Prueba real de navegador responsive/teclado pendiente. MAN-UX-EDT-143 sigue abierta hasta completar QA visual autorizado.
+
+
+### MAN-CP-UX-AUD-155 — inicio de evaluación de factibilidad M9
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 05b46cca11f3b0aeaf87363504b079e0aae31eff.
+- Tarea MAN-UX-EDT-144 / UX039. Alcance: factibilidad previa para vehículos especiales y límites de intervención.
+- Fuentes: Parte V §6.5.1–6.5.2; Parte VI §6.5.6; Parte VII §11.
+- M9 actual: advertencia HV y caso de parabrisas térmico; falta evaluación general de factibilidad.
+- Respaldo exacto M9: blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a.
+- Exclusiones: sin métodos de bloqueo, conexiones Push Start, corte de bomba, pinouts, voltajes, modelos restringidos ni intervención HV.
+- Sin cambios HTML. Siguiente: añadir criterios generales de evaluación y suspensión, y comparar contra el respaldo.

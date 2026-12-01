@@ -2367,3 +2367,11 @@ No se publican procedimientos de fusibles, relés, cortes, restauración de circ
 
 ### MAN-CP-UX-AUD-154 — GitHub Pages M8
 GitHub Actions run 46742053769 «pages build and deployment» concluyó `success` para el commit 16fc2c17847c038eb76d9da43443361f0fa00438, que contiene la ampliación de M8. La revisión real de navegador responsive/teclado no se ejecutó y permanece pendiente.
+
+
+### MAN-CP-UX-AUD-155 — inicio de factibilidad de vehículos especiales M9
+**Fecha:** 2026-12-01. **Rama:** redesign/manual-ux-2026-11-30. **Commit base:** 05b46cca11f3b0aeaf87363504b079e0aae31eff.
+
+M9 actual contiene únicamente una advertencia de no tocar cables naranjas de alto voltaje y un caso sobre interferencia por parabrisas térmico. Parte VII §11 exige evaluación adicional para motocicletas, camiones, autobuses, vehículos refrigerados, híbridos, eléctricos y de alta gama; si no existe información técnica suficiente, se debe detener y consultar el método autorizado. Parte VI §6.5.6 distingue aptitud de instalación GPS y aptitud de bloqueo, y establece que no debe improvisarse un método de inmovilización sin respaldo. Parte V §6.5.1–6.5.2 contiene procedimientos Push Start y corte a bomba con riesgos y restricciones que no se trasladarán sin validación técnica/OEM.
+
+**Decisión:** añadir solo una evaluación general de factibilidad y criterios de suspensión/escalamiento; no publicar conexiones, cortes, pinouts, voltajes, modelos restringidos ni procedimientos de alto voltaje. Respaldo M9: blob 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a. Sin cambios HTML en este checkpoint.
