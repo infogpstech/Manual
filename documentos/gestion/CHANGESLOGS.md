@@ -264,3 +264,6 @@
 
 
 | 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-019 | Revisión textual aproximada de 29 asociaciones accordion/panel en M1–M10; sin parejas cuestionables, no es prueba DOM. |
+
+
+| 2026-11-30 | documentos/gestion/Auditoría.md, Matriz_trazabilidad_fuentes_web.md, checkpoint.md, Tareas_activas_4.md | MAN-UX-AUD-020 | Jerarquía semántica h1–h6 inconsistente y headings de sección con texto largo; sin cambios HTML. |
