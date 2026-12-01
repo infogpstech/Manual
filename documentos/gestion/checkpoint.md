@@ -1,11 +1,5 @@
 
 
-### MAN-CP-UX-AUD-157 — M9 factibilidad y Pages
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
-- M9 incorpora evaluación de factibilidad y límites de suspensión/escalamiento; sin métodos de bloqueo ni procedimientos HV.
-- Comparación inversa PASS; 6 IDs, 0 duplicados, 0 desbalances de etiquetas.
-- GitHub Pages run 46742798746: SUCCESS. Navegador real pendiente.
-
 ### MAN-CP-UX-AUD-158 — normalización M10
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 5828ffa0c760f8d182377117331f84cae02bf0d3.
 - Se sustituyen tres afirmaciones de fabricante sin respaldo OEM por criterios generales de consulta documental específica y no generalización.
@@ -266,3 +260,11 @@
 - M3 ya contiene la ilustración funcional y la frase «Importante»; el cambio se limitará a ampliar esa frase.
 - Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-036/modulos__modulo3.html (blob original 6e8fa68873509f8a1333f31bb1af975a125bf2bb). Plan UX044 y auditoría registrados. Sin cambio de código en este commit.
 - Siguiente: actualizar la frase, comparar contra respaldo y revisar estáticamente.
+
+
+### MAN-CP-UX-AUD-036 — implementación y revisión estática M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- Se amplía la frase «Importante» de Verificación de Funciones Eléctricas para recuperar el reporte de anomalías al cliente, superior o encargado y su registro en la orden de trabajo.
+- Fuente: PDF p.28. Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review 0/0/0.
+- MAN-UX-AUD-036 implementada y revisada. Navegador real/Beta pendientes de QA global.
+- Siguiente: continuar MAN-UX-AUD-032 (inspección visual interior y evidencia fotográfica), ya registrada.

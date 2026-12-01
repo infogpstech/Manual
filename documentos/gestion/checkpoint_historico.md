@@ -1907,3 +1907,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Sin cambios HTML. Siguiente: sustituir afirmaciones no verificadas por criterios generales de validación OEM, sin agregar procedimientos.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-157 — M9 factibilidad y Pages
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+- M9 incorpora evaluación de factibilidad y límites de suspensión/escalamiento; sin métodos de bloqueo ni procedimientos HV.
+- Comparación inversa PASS; 6 IDs, 0 duplicados, 0 desbalances de etiquetas.
+- GitHub Pages run 46742798746: SUCCESS. Navegador real pendiente.
+

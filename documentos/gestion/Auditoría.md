@@ -2698,3 +2698,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Fuente primaria: Manual Borrador.pdf, página impresa 28, advertencia bajo la ilustración de verificación de funciones eléctricas.
 - Impacto: omisión de una instrucción de comunicación durante la inspección; no requiere cambios de imagen ni procedimiento eléctrico.
 - Alcance mínimo: ampliar la frase existente «Importante» para incluir el reporte de anomalías al cliente/superior/encargado y mantener el registro en la orden. No modificar imágenes, IDs, CSS, JS ni contenido técnico distinto.
+
+### Verificación MAN-UX-AUD-036 — comunicación de anomalías M3
+- Se amplía la frase «Importante» asociada a la verificación de funciones eléctricas para indicar que cualquier anomalía debe comunicarse al cliente, a un superior o al encargado y registrarse en la orden de trabajo.
+- Fuente: Manual Borrador.pdf, página impresa 28.
+- Comparación inversa contra el respaldo exacto: PASS; restaurar la frase anterior devuelve M3 byte por byte.
+- Verificación estática: frase de comunicación presente, 15 IDs únicos, 0 duplicados, HTML balanceado (114/114); sin cambios de imágenes, estructura, CSS, JS o navegación.
+- Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks.
+- QA real de navegador y Beta no ejecutados; quedan para fase global final.
