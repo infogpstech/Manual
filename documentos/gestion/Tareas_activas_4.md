@@ -114,3 +114,9 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 ## MAN-UX-AUD-035 — consolidación pendiente de estilos del título de portada
 - La inspección estática confirma que la regla final centra el H1 y que el HTML conserva las dos líneas solicitadas, pero `.cover-copy h1` y el subtítulo se redefinen en varios bloques CSS (líneas 53–65 y 97–102).
 - Consolidar reglas sin cambiar el resultado visual y validar con navegador/capturas en escritorio, tablet y móvil. Sin edición funcional durante auditoría.
+
+
+## MAN-UX-AUD-036 — restituir comunicación de fallas eléctricas al responsable
+- Fuente: `Modulo 1.pdf`, página impresa 28, advertencia de «Verificación de Funciones Eléctricas».
+- M3 indica revisar los componentes y registrarlos en la orden, pero omite reportar su estado al cliente, superior o encargado.
+- Recuperar esta instrucción en la advertencia asociada a la ilustración. Confirmado que la ilustración funcional sí está presente en M3. Sin cambios funcionales durante la auditoría.
