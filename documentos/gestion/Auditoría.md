@@ -1279,3 +1279,17 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - Fecha: 2026-12-01. Prioridades, dependencias, lotes y criterios de aceptación consolidados en `documentos/gestion/Consolidacion_prioridades_UX.md`.
 - P0 seguridad/exactitud; P1 fuentes y UX funcional; P2 editorial/recursos; P3 refinamiento visual.
 - DOCX II–VII sin lectura íntegra verificable y navegador no ejecutado. Auditoría abierta; sin cambios funcionales.
+
+
+### MAN-SRC-M1-001 — discrepancias y riesgos de interpretación en el Módulo 1
+**Fuente inspeccionada:** Library `Modulo 1.pdf`, páginas PDF 7–17 (paginación impresa 27–37); contraste con presentaciones del Módulo 1.
+
+1. **Secuencia Smart Key contradictoria (p. 27):** el texto principal indica presionar una vez el botón de arranque con freno/embrague; el diagrama del mismo procedimiento indica presionarlo dos veces. No unificar ni elegir una variante sin confirmar el procedimiento OEM y el estado de encendido que se pretende comprobar.
+2. **Posición de transmisión ambigua (p. 27):** se solicita verificar posición neutral y movimiento lateral libre de la palanca; para transmisión automática se exige Parking (P). La instrucción debe separarse claramente por tipo de transmisión y revisarse por seguridad antes de publicar.
+3. **Uso del probador de línea como estimación de voltaje (p. 34):** el brillo se presenta como indicio de voltaje menor/mayor y base para seleccionar relé. Esto no constituye una medición cuantitativa ni debe presentarse como sustituto de un instrumento adecuado o del procedimiento del fabricante. Requiere revisión técnica/OEM.
+4. **Numeración incompleta (p. 31):** aparece el encabezado 10.2 sin que en el fragmento inspeccionado aparezca 10.1. Verificar si falta contenido o si la numeración debe corregirse tras cotejo del documento fuente.
+5. **Consistencia de la secuencia de ignición (p. 27):** el párrafo introductorio habla de colocar llave en ignición y luego arrancar; el diagrama usa una secuencia específica de cuatro pasos y la indicación Smart Key difiere. Requiere aclaración editorial basada en el procedimiento correcto.
+
+**Cotejo con presentaciones:** las presentaciones de protocolo/recepción mantienen correspondencia temática con los apartados de orden de trabajo, inspección interior/exterior y comunicación (págs. impresas 21–32). La presentación preinstalación resume voltaje, baterías, relé y tipos de cables; se debe conservar la discrepancia del probador de línea como hallazgo, no convertir el resumen en validación técnica.
+
+**Estado:** hallazgos registrados; no corregidos en la fuente ni en el manual web. Los puntos 1–3 son bloqueantes para publicación técnica hasta revisión OEM/experta. No se ejecutó validación visual de figuras en esta pasada.

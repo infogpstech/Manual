@@ -337,3 +337,6 @@
 
 
 | 2026-12-01 | documentos/gestion/checkpoint.md; Library: `Modulo 1.pdf` páginas 1–5 (fragmento) | MAN-CP-UX-AUD-050 | Intentos alternativos de recuperación de DOCX/PDF maestros fallaron; fragmento de PDF de 17 páginas inspeccionado sin atribución ni equivalencia asumida. Auditoría continúa. |
+
+
+| 2026-12-01 | Library `Modulo 1.pdf` pp. 7–17 y presentaciones Módulo 1 | MAN-CP-UX-AUD-051 / MAN-SRC-M1-001 | Cotejo parcial de fuente accesible: se registran contradicción Smart Key, ambigüedad de posición de transmisión, probador de línea como estimación de voltaje y numeración 10.2 sin 10.1 visible. Sin correcciones; revisión técnica/OEM y verificación visual pendientes. |

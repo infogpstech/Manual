@@ -18,3 +18,10 @@ Mantener IDs previos sin duplicarlos y continuar automáticamente el siguiente b
 - Fragmento `Modulo 1.pdf` de Library (17 páginas): páginas 1–5 leídas; contenido parcial de protocolo/recepción, no se presume equivalencia de las partes II–VII.
 - **Estado:** bloqueo documental sigue abierto; sin cambios funcionales.
 - **Siguiente:** buscar fragmentos recuperables y validar procedencia, continuar auditoría sin inferencias.
+
+
+## MAN-CP-UX-AUD-051 — cotejo parcial del Módulo 1
+- Fuente: `Modulo 1.pdf`, páginas PDF 7–17 / impresas 27–37; presentaciones 1–3 como material complementario.
+- Registrar `MAN-SRC-M1-001`: discrepancia Smart Key (1 vs 2 pulsaciones), ambigüedad transmisión neutral/Parking, brillo de probador de línea usado como indicio de voltaje, numeración 10.2 sin 10.1 visible.
+- **Estado:** hallazgos; sin corrección. Puntos técnicos bloqueados para revisión OEM/experta. Figuras pendientes de verificación visual.
+- **Siguiente:** cotejo restante y figuras Módulo 1; seguir localizando fuentes de módulos II–VII.

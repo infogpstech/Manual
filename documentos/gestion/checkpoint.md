@@ -275,3 +275,10 @@
 - Se encontró en Library `Modulo 1.pdf` (17 páginas) y se inspeccionó texto de páginas 1–5; el fragmento comienza en la página impresa 21 y aborda protocolo de trabajo/recepción. No se considera equivalente ni reemplazo de las Partes II–VII.
 - No se atribuye este fragmento a otra parte sin verificación; no se cerró bloqueo de fuente ni se cotejó integralmente.
 - Sin cambios funcionales. Siguiente: continuar buscando fragmentos fuente recuperables y relacionarlos únicamente cuando su procedencia sea verificable; mantener revisión OEM y navegador pendientes.
+
+
+### MAN-CP-UX-AUD-051 — cotejo parcial Módulo 1
+- **Fecha:** 2026-12-01. Fuente Library `Modulo 1.pdf`, páginas PDF 7–17 (impresas 27–37); contraste temático con presentaciones 1–3.
+- Hallazgos `MAN-SRC-M1-001`: discrepancia Smart Key (una vs dos pulsaciones), ambigüedad transmisión neutral/Parking, uso del brillo del probador como estimación de voltaje, numeración 10.2 sin 10.1 visible.
+- No se modificó contenido. Los puntos técnicos quedan bloqueados hasta validación OEM/experta; figuras no verificadas visualmente.
+- Siguiente: continuar cotejo del contenido accesible del Módulo 1, comprobar correspondencia completa con presentaciones y verificar figuras; buscar fuentes de los módulos restantes. Auditoría abierta.
