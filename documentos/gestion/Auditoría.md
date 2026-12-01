@@ -2665,3 +2665,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 **Resultado:** se inspeccionó el artefacto fuentes-extraidas (artifact 15526130421), incluyendo los 28 medios raster previsualizables de Parte II y las copias convertidas ya documentadas de WMF/EMF/WDP. Las figuras image14, image15 e image17 aportan ayudas visuales diferenciadas; image16 tiene cobertura parcial; image19, image20, image22 e image24 son apoyos contextuales opcionales. No se encontró información de licencia/autoría que permita confirmar derechos de redistribución. El artefacto permite recuperar los bytes, pero la ruta de escritura GitHub disponible en esta sesión no ofrece una transferencia binaria práctica para estos PNG/formatos originales de gran tamaño. No se modifican ni se publican imágenes sin resolver esos dos puntos.
 
 **Estado:** MAN-UX-RECEPTION-IMG-009 permanece abierta. Próximo: continuar con tareas editoriales y estructurales no bloqueadas; reanudar la integración visual cuando se confirme autorización y exista un flujo de carga binaria verificable.
+
+
+### Verificación MAN-UX-EDT-147 — normalización de encabezados M3
+- Se corrigen cuatro ordinales de sección en modulos/modulo3.html: 6→5 (Procedimiento estándar), 7→6 (Inspección interior), 8→7 (Inspección exterior) y 9→8 (Comunicación de resultados).
+- Se actualizan en paralelo los cuatro atributos data-toc-label para que el panel de navegación muestre los mismos ordinales que los encabezados; los IDs y nombres semánticos permanecen intactos.
+- Comparación inversa contra el respaldo exacto: PASS; revertir los cuatro pares de ordinales restaura el archivo byte por byte.
+- Verificación estática: secuencia de encabezados h2 1–8; 15 IDs únicos, 0 duplicados; etiquetas HTML balanceadas (114 aperturas y 114 cierres); sin cambios en imágenes, CSS, JS ni estructura.
+- Code Review estático: 0 blocking issues, 0 non-blocking issues y 0 nitpicks dentro del alcance.
+- No se declara prueba visual real de navegador. La tarea queda implementada y revisada; QA responsive/teclado global permanece pendiente.

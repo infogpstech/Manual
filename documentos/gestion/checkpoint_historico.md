@@ -1825,3 +1825,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Pages y navegador real pendientes; MAN-UX-EDT-142 permanece abierta hasta verificaciones.
 
 
+
+
+## Archivo de checkpoints anteriores (traslado por límite de 30 registros)
+
+### MAN-CP-UX-AUD-151 — GitHub Pages y estado de M3/M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- GitHub Pages run 46740883106, commit de código 3a3ad3205a936cd668036052b94b1f65ab3fb787: build/deploy SUCCESS.
+- El commit 226253dbfa938eb07dc04968a1b34ca26396d298 añade únicamente documentación; no cambia los módulos.
+- MAN-UX-EDT-141 y MAN-UX-EDT-142: implementación y revisión estática completadas; Pages SUCCESS; prueba real de navegador responsive/teclado sigue pendiente.
+- Sin prueba visual afirmada. main permanece intacta.
+
+
