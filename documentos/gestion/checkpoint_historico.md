@@ -824,3 +824,19 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 
 
 
+
+
+## Registro archivado por límite de 30 checkpoints
+
+### MAN-CP-UX-AUD-018 — movimiento reducido en navegación
+- **Fecha:** 2026-11-30. Se inspeccionaron llamadas JS a scroll suave.
+- **Hallazgo:** `navigation.js` y `main.js` solicitan `scrollIntoView` con behavior smooth y no consultan explícitamente preferencia reduced-motion. CSS no sustituye la opción JS explícita.
+- **Acción:** respetar `prefers-reduced-motion` en helper de scroll y verificar navegación/accordion en ambos modos.
+- **Sin cambios JS;** inspección estática.
+
+
+
+
+
+
+
