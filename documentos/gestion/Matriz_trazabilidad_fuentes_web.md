@@ -251,3 +251,34 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | `modulos/modulo10.html` | No hay retorno local equivalente, aunque existe enlace global al índice principal en header | Mejora de consistencia pendiente |
 
 **Nota de método:** los rangos son líneas de la extracción textual de Parte VII, no páginas DOCX. Las páginas PDF se citan solo cuando el contenido fue localizado directamente en la extracción paginada.
+
+
+
+### MAN-SRC-011-B — inventario visual inicial de Parte VII
+| Medio | Contenido visible | Hallazgo / acción |
+|---|---|---|
+| image1.png | Micrófono en zona de visera/esquina superior del parabrisas; etiqueta de airbag visible | Riesgo de proximidad a zona de airbag; validar despliegue OEM y consentimiento/aviso de audio |
+| image2.png | Micrófono detrás del panel de luz de cabina | Revisar airbags de cortina, cableado y seguridad del montaje; consentimiento/aviso |
+| image3.png | Símbolo genérico de advertencia | Confirmar que acompaña una advertencia concreta y tenga texto accesible |
+| image4.jpg | Parlante con arnés/cables | Identificar modelo y correspondencia con pinout |
+| image5.png | Diagrama de cables del parlante a pines 9, 10, 11 y 6 | Cotejar modelo/revisión; señales y alimentación coherentes con texto |
+| image6.png | Conectores numerados 1–8 y 9–16 | Relacionar con tabla de pines exacta; confirmar orientación de vista |
+| image7.png | Ubicaciones de parlante en tablero | Revisar airbags, módulos y obstrucciones |
+| image8.png | Dos buzzer/zumbadores | Identificar especificación eléctrica y compatibilidad |
+| image9.jpeg | Sensor/cableado con sonda | Confirmar periférico exacto y pinout |
+| image10.jpeg | Sensor de nivel con sonda | Verificar tipo, compatibilidad y ficha del fabricante |
+| image11.jpeg | Módulo/sensor de nivel | Asociar correctamente a texto y modelo |
+| image12.jpg | Punta metálica junto a cavidad de conector | Riesgo de daño/expansión/corto; revisar método de medición |
+| image13.png | Punta metálica introducida en terminal | No recomendar sondeo frontal con punta genérica; validar back-probe OEM |
+| image14.png | Etiqueta de GV58LAU y orientación hacia el cielo | Confirmar revisión, pinout y orientación con ficha técnica |
+| image15.jpg | Equipo envuelto en cinta, sin contexto | No se puede validar como instalación correcta; exigir contexto |
+| image16.jpeg | Instalación/cableado cerca de tablero y parabrisas | Validar zona, airbags, protección y modelo |
+| image17.png | Componente expuesto en panel/puerta | Pie de figura y contexto no identificables |
+| image18.png | Técnico en asiento del conductor, símbolo de prohibición sobre mando | Aclarar conducta representada y condición del vehículo |
+| image19.png | Técnico trabajando con conductores expuestos bajo volante | Falta instrumento, esquema y condiciones de seguridad en la ilustración |
+| image20.png | Secuencia de comprobación de fusibles | Precisar herramienta, estado del circuito, puntos de prueba y prevención de cortos |
+| image21.jpeg | Fusible marcado quemado/OK | Validar indicación visual por tipo de fusible; complementar con medición |
+| image22.jpeg | Tabla de amperaje/color y sistemas protegidos | Asociaciones de circuito demasiado generales; no universalizar asignación OEM |
+| image23.png | Tipos/familias de fusibles | Revisar denominación, escala y compatibilidad de portafusible |
+
+**Limitación:** hoja de contacto e inspección visual individual de los 23 recursos; falta mapa de relación imagen–párrafo del DOCX y validación de contenido de cada pinout/diagrama contra fichas OEM.
