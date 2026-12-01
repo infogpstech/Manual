@@ -440,3 +440,27 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Parte VI 102–129 | Apertura de seguros | M4/M7 | Validar BCM/door module y señales resistivas; evitar pruebas indiscriminadas |
 | Parte VI 130–136 | Antena externa | M2/M7 | Diferenciar GNSS de GSM/2G; verificar conector y necesidad por modelo |
 | Parte VI 137–142 | Micrófono MICP/AGND | M2/M4 | Validar pinout y política de consentimiento/aviso de audio |
+
+
+
+### MAN-SRC-011-L — Parte III (pp. 21–37) frente a M3
+| Fuente | Elemento | M3 | Estado / acción |
+|---|---|---|---|
+| p. 21 | Campos de orden: cliente, vehículo, instalación, facturación/servicio | Imagen y explicación general | Parcial; checklist de campos y discrepancias pendiente |
+| p. 22 | Formulario Tracklink: orden, cliente, vehículo, GPS, servicio, estado, herramientas, funciones, documentos, firmas | Imagen y texto limitado | Parcial; explicar campos y firmas de recepción/entrega |
+| p. 23 | Saludo, llaves, documentos, taller y domicilio | Aproximación inicial | Parcial; conservar alcance domicilio |
+| p. 24 | Marca, modelo, color, año, placa, VIN | VIN no localizado en texto M3 | Omitido/parcial; incorporar verificación VIN |
+| p. 25 | Estacionamiento, puertas, tránsito, otros trabajos, capacidad de encendido | Disponibilidad/estacionamiento | Parcial; checklist de cinco condiciones |
+| p. 26 | Interior, pertenencias y fotos de evidencia | Inspección interior | Comparación detallada pendiente |
+| p. 27 | Encendido mecánico/Smart Key, neutral/P, freno, embrague | Llave/ignición; Smart Key no descrito | Parcial; fuente se contradice una/dos pulsaciones; validar OEM |
+| p. 28 | Testigos y funciones eléctricas | Incluidos | Aclarar registro sin diagnóstico; cotejar lista |
+| p. 29 | 11 grupos de funciones | Panel/imagen de funciones | Cotejo uno por uno pendiente |
+| p. 30 | Plásticos, parabrisas/polarizado, tapizados, asientos, kit y repuesto | Inspección interior | Parcial; confirmar todos los criterios |
+| p. 31 | Carrocería, faros, retrovisores, insignias y llantas | Texto presente; 2 imágenes sin alt | Alt pendientes de inspección visual |
+| p. 32 | Informar, teléfono, firma e inicio autorizado | Incluido | Parcial; reforzar evidencia de condición preexistente |
+| pp. 32–34 | No desconectar batería como regla general; 12/24 V; serie/paralelo | Voltaje/relé parcial; advertencia y paralelo ausentes | Omisión confirmada; validar procedimiento OEM |
+| p. 34 | Indicador, toma y brillo probador | Incluidos | Riesgo: brillo no es medición cuantitativa |
+| pp. 35–36 | Relé, coaxial, fibra, cable común y advertencias | Incluidos | Cualificar identificación visual; no cortar/probar circuitos desconocidos |
+| p. 37 | Higiene, protectores, orden y limpieza final | No se encontró sección | Omisión confirmada |
+| M3 flujo introductorio | Recepción, firmas, señales, instalación, comandos, fotos | Mezcla etapas de recepción e instalación | Reestructurar fases; no coincide con secuencia fuente |
+| M3 preparación | Relé y pulsador «indispensables» | No es requisito universal en Parte III | Condicionar a orden/modelo/alcance |
