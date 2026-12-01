@@ -210,3 +210,44 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | Criterio de descarte «±0,60 mA» | No existe en M8 | Pendiente de validación | No adoptar hasta definición metrológica, condiciones y evidencia; parece insuficiente como regla aislada |
 
 **Procedencia:** el detalle proviene del archivo de biblioteca `Texto pegado.txt`, no de una cita de página confirmada de los DOCX del repositorio. Se mantiene como material auxiliar hasta verificar su origen y versión.
+
+
+
+
+## MAN-SRC-011 — actualización tras lectura verificable de Parte VII
+
+**Evidencia:** artifact `fuentes-extraidas` (run `46527226555`, artifact `15430556642`), SHA-256 `e859bcc48fc45cfbbc5549e73f953e3a7cef1b499806532390c9468009436325`. Los blobs actuales del PDF y Parte VII coinciden con los archivos extraídos.
+
+| Rango DOCX Parte VII | Requisito / contenido | Destino web localizado | Estado | Acción / evidencia pendiente |
+|---|---|---|---|---|
+| 1–56 | Micrófono, parlante, buzzer, sensor de temperatura y nivel de combustible | Módulos 2 y 4, cobertura parcial | Parcial / privacidad | Cotejar cada periférico, pinout, compatibilidad y pruebas. Para micrófono, revisar consentimiento de personas afectadas, aviso a ocupantes, base legal/contractual, acceso y retención de audio; no transformar ocultamiento en guía de vigilancia encubierta. |
+| 57–141 | Requisitos y normas de instalación (seguridad, circuitos, alimentación, tierra, empalmes, protección, ubicación, antena, accesorios, relés, vehículos no convencionales, pruebas y condición final) | Módulos 3, 4 y 7, fragmentos | Parcial | Expandir a filas por cada uno de los 13 requisitos; verificar texto, figura y criterio de aceptación. |
+| 142–366 | Pruebas posteriores 8.1–8.9 | Módulos 3, 4 y 6, fragmentos | Parcial / brecha alta | Desglosar pruebas manuales, puesta en marcha, OT, monitoreo, aseguramiento, protección, reinstalación, verificación y aceptación. |
+| 367–464 | Desinstalación 1.1–1.11 | No localizado como procedimiento completo | Ausente | Planificar capítulo web completo: localización, identificación, retiro, restauración, escalamiento, pruebas, OT, fotos, notificación y cierre. |
+| 465–481 | Reactivación de unidades vigentes/descontinuadas | No localizado como procedimiento completo | Ausente | Añadir flujo con autorización, compatibilidad, reprogramación/reemplazo, pruebas y registro, sujeto a aprobación interna. |
+| 482–661 | Diagnóstico de dispositivo, instalación, cliente, movimiento falso, pánico y periféricos | Módulo 8 solo 2 filas | Parcial / brecha alta | Desglosar cada falla, causa, diagnóstico, solución, límites y escalamiento; revisar numeración duplicada y punto de lista vacío en fuente. |
+| 662–686 | Descarga de batería: objetivo, batería interna vs vehículo, capacidades nominales y estados energéticos | No localizado | Ausente / validación OEM | Verificar capacidades y comportamiento de carga por modelo/firmware; no asumir que batería baja produce siempre mayor consumo. |
+| 687–706 | Cálculo ilustrativo 0,58 mA y comparación de estados de batería interna | No localizado | Ausente / ejemplo | Mantener como ejemplo de medición puntual, no especificación. Verificar fórmula, unidades, instrumento y condiciones. |
+| 707–746 | Reclamo, inspección, alimentación, ignición, conexión y corrección | No localizado | Ausente / seguridad | Definir límites de intervención, protección, esquema OEM y registro. No asumir que 12 V identifica alimentación apta. |
+| 747–785 | Comparación de consumo con GPS conectado/desconectado; medición en reposo | No localizado | Ausente / duplicado / validación | El procedimiento aparece duplicado; criterio ±0,60 mA se contradice en una misma frase. Exigir repetibilidad, incertidumbre, resolución, reposo OEM y evitar conclusiones causales directas. |
+| 786–805 | Prueba temporal de alimentación bajo ignición | No localizado | Ausente / crítica | Solo si modelo, firmware, servicio y autorización lo permiten; evaluar pérdida de reportes/alertas, aprobación de monitoreo y restauración funcional. |
+| 806–829 | Estado de batería y prueba de autodescarga | No localizado | Ausente / OEM | Revisar desconexión de 24–48 h: no es universal y puede afectar módulos/memorias; usar procedimiento de fabricante y prueba de carga/conductancia adecuada. |
+| 830–855 | Consumo parasitario del vehículo | No localizado | Ausente / seguridad | Documentar reposo OEM, puertas/capó/llave, instrumento, fusible y método; 20–50 mA es solo orientativo. |
+| 856–880 | Sistema de carga/alternador | No localizado | Ausente / OEM | Tensión 13,8–14,7 V no es universal; evaluar alternadores inteligentes y usar especificación del fabricante. |
+| 881–901 | Otras causas y conclusión | No localizado | Ausente | Separar alcance del instalador GPS del diagnóstico automotriz externo y definir escalamiento. |
+| 903–924 | Tres tablas: Ah acumulados, comparación 180/35 mA y voltaje en reposo | No localizado | Ausente / visual | Verificar cálculos, condiciones, unidades, contexto y que 180–35 mA no se atribuya automáticamente al consumo directo del GPS. |
+| 926 | 23 medios DOCX | No cotejado | Pendiente visual | Inventariar cada medio, relación con texto/tabla y calidad; inspeccionar antes de asignar alt o migrar. |
+
+### Diferencia de versiones PDF/DOCX — Parte VII
+- El PDF maestro tiene 115 páginas; las páginas 104–108 contienen desinstalación/reactivación y 109–115 revisión por falla en versión más breve.
+- El DOCX Parte VII incluye el desarrollo ampliado de batería/consumo/alternador (líneas 662–924 de la extracción), que no aparece en el texto extraído del tramo PDF 109–115.
+- Estado: discrepancia de fuentes abierta. No asumir equivalencia ni elegir una fuente normativa sin confirmación del responsable documental.
+
+### Navegación M8–M10
+| Archivo | Hallazgo estático | Estado |
+|---|---|---|
+| `modulos/modulo8.html` | `#intro_manual_borrador_i` no existe en el propio documento ni en `index.html`; navigation.js solo intercepta enlaces del TOC | Destino roto confirmado estáticamente; navegador pendiente |
+| `modulos/modulo9.html` | Dos enlaces de retorno apuntan al mismo destino inexistente | Destino roto confirmado estáticamente; navegador pendiente |
+| `modulos/modulo10.html` | No hay retorno local equivalente, aunque existe enlace global al índice principal en header | Mejora de consistencia pendiente |
+
+**Nota de método:** los rangos son líneas de la extracción textual de Parte VII, no páginas DOCX. Las páginas PDF se citan solo cuando el contenido fue localizado directamente en la extracción paginada.
