@@ -760,3 +760,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Se preservan ID de video, título, `youtube-nocookie.com`, `loading="lazy"`, permisos y CSS 16:9. No se altera el contenido técnico ni los otros tres iframes.
 - Commit M7: `9377bb99421f03d5d6035aac343d96128d0ea430`.
 - Pendiente: validador HTML completo, comprobación visual desktop/móvil, disponibilidad pública y permiso de inserción efectivo. No se afirma que el video reproduzca correctamente.
+
+
+### Barrido estático global de marcado — 2026-12-02
+- Tras corregir el reproductor M7, se inspeccionaron M1–M10: todos los div están balanceados; no se detectó div dentro de p; la pila de etiquetas queda vacía y no hay IDs duplicados.
+- Conteos div apertura/cierre: M1 12/12, M2 47/47, M3 62/62, M4 39/39, M5 61/61, M6 19/19, M7 36/36, M8 12/12, M9 11/11, M10 15/15.
+- PASS estático dentro del alcance de anidación básica; no equivale a validación HTML5 ni a QA visual/teclado/lector de pantalla.
