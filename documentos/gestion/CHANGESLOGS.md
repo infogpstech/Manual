@@ -963,3 +963,6 @@
 
 
 | 2026-12-02 | modulos/modulo1.html, modulos/modulo10.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DOC-CONTROL-001-IMPLEMENT | Se traslada el control documental al final de M10 como 10.5, con exactamente cuatro registros 1.0/1.5/1.6/1.7; M1 conserva el panel de presaberes sin tabla de versiones. Pruebas estáticas PASS; QA navegador pendiente. |
+
+
+| 2026-12-02 | assets/js/image-layout.js, assets/css/style.css (solo auditoría), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003-CONTEXT-AUDIT | Se detecta que figuras directas del panel pueden flotar junto a bloques de texto no relacionados y que el algoritmo no comprueba headings vecinos. Se define flotación contextual solo entre párrafos del mismo text-block. Respaldos exactos creados; sin cambios funcionales. |

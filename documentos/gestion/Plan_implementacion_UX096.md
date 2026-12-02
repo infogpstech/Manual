@@ -151,3 +151,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - M5 incluye multímetro y una mención general a scanner, pero no OBD-II, SCAN-03, Torque o EOBD Facile; tampoco se explican DTC, freeze frame o readiness.
 - La búsqueda web externa no está disponible en esta sesión. No se redactan procedimientos, compatibilidades o particularidades OEM sin manuales oficiales.
 - Pendiente conseguir manual de Steren SCAN-03 por variante y documentación oficial de Torque/EOBD Facile; para fabricantes, manuales de servicio OEM por modelo/año/mercado.
+
+
+## Auditoría contextual adicional — MAN-UX-IMG-FLOW-003
+- Hallazgo: selector actual `.panel, .text-block` aplica floats a figuras de nivel panel, que pueden compartir línea con el siguiente bloque de texto independiente; además no evita floats junto a headings.
+- Diseño: procesar solo `.text-block`; float únicamente si figura tiene hermanos `p` antes y después; panel-level, headings y grupos se renderizan en bloque/secuencia.
+- Mantener altura 260px, ancho auto, proporción, warning-icon 30px y reglas responsive existentes.
+- Respaldo JS 04021c128187bb7d2a619d5e628af8f6432af02c; CSS e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f.

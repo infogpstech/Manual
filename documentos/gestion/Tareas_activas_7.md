@@ -363,6 +363,15 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Auditoría pendiente:** inventario de posición DOM, orientación, dimensiones, texto anterior/siguiente, clases, contenedores y módulos afectados.
 - **Criterios de aceptación:** cada figura tiene ubicación semántica coherente; texto sin interrupciones ni saltos forzados; imágenes horizontales después del párrafo; orden visual y DOM accesible; pruebas desktop/móvil.
 
+
+### Auditoría contextual adicional — MAN-UX-IMG-FLOW-003 (2026-12-02)
+- Se confirma que image-layout.js consulta `.panel` y `.text-block`, y asigna floats automáticos también a `.img-container` que son hijos directos del panel.
+- Riesgo reproducible por estructura DOM: una figura hija directa del panel puede flotar junto al siguiente `.text-block` hermano, aunque el texto pertenezca a otro apartado. En bloques de texto, una figura seguida inmediatamente por un heading también puede flotar junto al nuevo título.
+- Diseño correctivo: procesar automáticamente solo figuras dentro de `.text-block`; mantener figuras directas del panel como bloques; permitir float solo cuando la figura está entre párrafos hermanos dentro del mismo bloque de texto. Si no cumple el contexto, renderizar en bloque. Los grupos de figuras consecutivas permanecen como secuencias.
+- CSS actual fija altura 260px/ancho automático y 30px para warning-icon; esas reglas se conservan. No cambiar alturas ni excepciones de avisos.
+- Respaldo exacto previo JS: `04021c128187bb7d2a619d5e628af8f6432af02c`; CSS: `e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f`. Ambos creados desde el contenido íntegro auditado.
+- No se modifican HTML ni recursos. Implementación pendiente de prueba estática, revisión de diff y QA navegador.
+
 ## MAN-UX-STRUCTURE-004 — orden lógico y pedagógico del manual
 - **Fase:** UX096.
 - **Estado:** glosario reubicado al final de M10; auditoría global del orden pedagógico y QA de navegación pendientes.

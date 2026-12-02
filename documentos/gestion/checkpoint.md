@@ -1172,3 +1172,12 @@
 - Respaldos exactos: M1 `1b77c0285a77eb50ac15bb1996e30ed774624645`; M10 `1045550a7f5388f7372789d87c22e750d1182ef5`.
 - Pruebas estáticas: tabla antigua eliminada; panel M1 conservado; ID M10 único; cuatro versiones exactas; 10.5 al final; JS de navegación intacto. PASS.
 - QA visual de navegador responsive pendiente; tarea permanece abierta para esa verificación.
+
+
+### MAN-CP-MAN-UX-IMG-FLOW-003-CONTEXT-AUDIT — contexto de figuras
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: `e47b0b5b3dfb422cbad8bcc7fa1856ba4ae65e95`.
+- Auditoría de image-layout.js y style.css confirma floats automáticos tanto en hijos directos de `.panel` como dentro de `.text-block`.
+- Hallazgo: una figura directa del panel puede flotar junto al siguiente bloque de texto independiente; una figura dentro de text-block seguida por heading también puede interrumpir la jerarquía visual.
+- Corrección definida: float solo en figuras dentro de text-block y entre párrafos hermanos; panel-level y contextos ambiguos se muestran en bloque; secuencias consecutivas permanecen agrupadas.
+- Respaldos exactos JS/CSS: `04021c128187bb7d2a619d5e628af8f6432af02c` / `e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f`. Sin cambios de código en este commit.
+- Próximo: implementar guardas contextuales y probar con DOM simulado, sintaxis JS, diff y CSS; QA real responsive pendiente.

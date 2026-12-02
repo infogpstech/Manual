@@ -3715,3 +3715,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Tabla final: exactamente cuatro filas (1.0, 1.5, 1.6, 1.7) y dos columnas; sin fechas, autores ni versiones adicionales.
 - navigation.js y main.js sin cambios; TOC y acordeones usan detección dinámica.
 - Pruebas estáticas y revisión del diff PASS. QA visual responsive/navegación real pendiente.
+
+
+### MAN-UX-IMG-FLOW-003 — auditoría de contexto de flotación
+- image-layout.js selecciona `.panel, .text-block` y procesa hijos directos de ambos. Las figuras que son hijas directas del panel reciben float y pueden compartir espacio con el siguiente bloque de texto hermano, aunque el texto pertenezca a otro apartado.
+- En `.text-block`, la clasificación actual por proporción no considera la etiqueta del siguiente hermano; una figura seguida de un heading puede quedar flotando junto al título de una sección distinta.
+- Se define como corrección segura: automatizar solo figuras internas de `.text-block`; aplicar float únicamente cuando el contenedor está entre párrafos hermanos del mismo bloque; imágenes directas del panel, figuras junto a headings y grupos consecutivos se mantienen como bloques/secuencias.
+- Se conservan 260px de altura uniforme, ancho automático, proporción y warning-icon 30×30px. No se cambian imágenes ni orden DOM.
+- Respaldo exacto JS: 04021c128187bb7d2a619d5e628af8f6432af02c; CSS: e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f. Sin cambios de código en esta fase.
