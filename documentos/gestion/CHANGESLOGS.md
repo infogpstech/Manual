@@ -1181,3 +1181,10 @@
 - Se amplía la maqueta para cubrir §3.1.1–§3.1.9 y 30 imágenes informativas del módulo. Se reorganiza la presentación de identificación, formularios, recepción, inspección y comunicación.
 - Validación estática: 30 IMG, alt completos, IDs duplicados 0. Layout responsive declarado en CSS de la maqueta.
 - No se modificó HTML/CSS de producción ni imágenes; no se ejecutó QA de navegador. Bloques eléctricos señalados como pendientes de revisión técnica/OEM.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / mockup completo y auditoría semántica M3
+- Mockup M3 ampliado a §3.1.1–§3.1.9; 30/30 imágenes informativas incluidas una vez; alt, IDs y rutas estáticas PASS.
+- Auditoría semántica: se registran tres hallazgos editoriales P1 en §3.1.7–§3.1.9 y un título genérico P2. No se detectan títulos duplicados exactos; §3.1.5 y §3.1.7 son complementarios.
+- Próximo cambio delimitado a reestructuración no técnica de §3.1.7–§3.1.9 y posición de infografía de identidad. §3.1.6 eléctrico continúa bloqueado por revisión OEM/técnica.
+- No se declara QA navegador.

@@ -4243,3 +4243,15 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Se coloca la infografía de identidad después del texto que explica el cotejo. Los documentos conservan proporción natural y el layout usa dos columnas en escritorio y una en móvil.
 - El mockup etiqueta los bloques eléctricos como sujetos a revisión técnica; no altera el HTML del manual ni valida instrucciones eléctricas.
 - Validación estática de la maqueta: 30 IMG, alt presentes, sin IDs duplicados. No equivale a QA de navegador ni confirma la existencia binaria de los recursos.
+
+
+## MAN-UX-EDITORIAL-001 — mockup completo y auditoría semántica M3 (2026-12-02)
+- Mockup M3 actualizado para §3.1.1–§3.1.9. Comparación de rutas normalizada: 30/30 imágenes informativas del módulo incluidas exactamente una vez; 0 extras, 0 faltantes, 0 duplicadas; 0 alt ausentes; 0 IDs duplicados.
+- Revisión de encabezados: 29 encabezados HTML de M3, sin títulos duplicados exactos tras normalización. §3.1.5 (protocolo general) y §3.1.7 (revisión detallada interior) se consideran complementarios, no redundantes.
+- M3-EDT-TXT-01 (P1): §3.1.7 concentra varias verificaciones en un único párrafo, mezcla numeración romana con viñetas y presenta errata de capitalización «faLTEn»; conviene separar paneles, parabrisas, tapizados/asientos y herramientas/llanta en una lista semántica.
+- M3-EDT-TXT-02 (P1): §3.1.8 repite en dos viñetas la búsqueda de rayones/golpes/abolladuras en carrocería, paneles y esquinas; consolidar en una sola viñeta sin eliminar criterios.
+- M3-EDT-TXT-03 (P1): §3.1.9 mezcla informe, solicitud de contacto y firma dentro de un párrafo con numeración romana; «10. Inicio del Procedimiento de Instalación» está incrustado en el mismo párrafo y debe convertirse en encabezado independiente, conservando el texto.
+- M3-EDT-TXT-04 (P2): «Aspectos a considerar» es genérico; sustituir por un encabezado que identifique la revisión exterior.
+- M3-EDT-IMG-01 continúa pendiente en HTML productivo: la infografía de identificación precede a la lista que explica el cotejo; moverla tras la lista.
+- Los cambios propuestos para §3.1.7–§3.1.9 y la posición de la infografía son editoriales/estructurales. El bloque eléctrico de §3.1.6 (voltaje, baterías, brillo del probador y selección de relé) permanece fuera de alcance por bloqueo P0 OEM/técnico.
+- Sin QA real de navegador; el mockup es una validación estructural estática.

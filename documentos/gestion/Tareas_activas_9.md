@@ -108,3 +108,10 @@
 - Pruebas estáticas: 30 IMG, 0 alt ausentes, 0 IDs duplicados. Mockup HTML estático; QA real de navegador pendiente.
 - Sin cambios en modulo3.html, style.css ni recursos binarios. Los apartados eléctricos continúan bloqueados para edición hasta revisión técnica/OEM.
 - Siguiente: auditar semánticamente M3 por sección y revisar el contenido no eléctrico; mantener abierta la validación visual responsive.
+
+
+### MAN-UX-EDITORIAL-001 — mockup completo y auditoría semántica M3 (2026-12-02)
+- Mockup M3: cobertura §3.1.1–§3.1.9; 30/30 imágenes informativas del módulo mapeadas exactamente una vez; tres iconos de advertencia decorativos omitidos.
+- Validación estática del mockup: 0 imágenes sin alt, 0 IDs duplicados, 0 rutas de imagen faltantes/extras al comparar por ruta normalizada.
+- Auditoría de títulos: sin duplicados exactos; §3.1.5 y §3.1.7 son complementarios. Hallazgos editoriales P1 en §3.1.7 (párrafo y enumeración mezclados), §3.1.8 (dos viñetas redundantes) y §3.1.9 (subprocesos y encabezado de inicio incrustados en párrafo); P2 en título genérico «Aspectos a considerar».
+- Siguiente: respaldar modulo3.html y aplicar solo correcciones estructurales/editoriales de §3.1.7–§3.1.9 y reubicar la infografía de identidad. No modificar §3.1.6 eléctrico sin aprobación técnica/OEM.

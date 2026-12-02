@@ -1989,3 +1989,11 @@
 - La infografía de identidad se presenta después de su instrucción. Formularios e infografías conservan proporción; CSS de maqueta dispone dos columnas desktop y una móvil.
 - Pruebas estáticas: 30 IMG, 0 alt ausentes, 0 IDs duplicados. No se ejecuta navegador real; no se altera el módulo productivo ni se validan instrucciones eléctricas.
 - Commit: pendiente de confirmación. Siguiente: auditoría semántica por sección M3 y QA visual en navegador autorizado.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-MOCKUP-AND-SEMANTIC-AUDIT
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Base HEAD: 74511506d202228b6a1a840783850e4918aaa1f0.
+- Mockup M3 completo §3.1.1–§3.1.9; verificación de recursos: 30/30 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs duplicados.
+- Auditoría semántica: sin títulos duplicados exactos; §3.1.5 y §3.1.7 son complementarios. Se registran hallazgos P1 en §3.1.7–§3.1.9 y P2 en el encabezado «Aspectos a considerar».
+- Próxima implementación: correcciones editoriales estructurales limitadas a §3.1.7–§3.1.9 y mover infografía de identidad después de la lista. No editar contenido eléctrico §3.1.6 sin aprobación OEM/técnica.
+- QA de navegador pendiente. Commit de mockup: 74511506d202228b6a1a840783850e4918aaa1f0.
