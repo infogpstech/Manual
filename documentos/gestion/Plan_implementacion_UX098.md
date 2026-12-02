@@ -77,3 +77,13 @@ Normalizar la numeración jerárquica de los diez módulos, justificar el texto 
 - La sección 2.3 contiene tres subsecciones 2.3.1–2.3.3; 2.4 CAN/LIN no se renumera ni se altera.
 - Verificación global M1–M10: diez H1 con prefijo correcto y todos los acordeones numerados con el prefijo de su módulo; conteos [3,4,1,4,4,7,5,3,2,5].
 - No se ha ejecutado navegador real ni se confirma Pages/Actions para el commit actual.
+
+
+## Resultado de cotejo visual MAN-SRC-CONTENT-009 — Partes II–VI (2026-12-02)
+- Se inspeccionó el mapa de 260 referencias de imagen del corpus DOCX (260 OK, 0 relaciones sin resolver) y los medios visuales de Partes II–VI mediante hojas de contacto.
+- Conteo II–VI: 202 referencias, 179 medios por nombre, 159 huellas SHA distintas y cuatro grupos de duplicados exactos entre partes.
+- Parte II: herramientas y recepción cubiertas en M3/M5; Parte III: inspección y preinstalación cubiertas en M3/M5, con candidatos visuales para M6 aún sujetos a licencia; Parte IV: empalmes/terminales cubiertos en M4 y botón de pánico en M2; Parte V conserva su matriz propia; Parte VI: periféricos en M2 §2.3, pero los recursos de pinout permanecen bloqueados.
+- El extractor no reporta bloques de tabla nativa en los TXT de II–VI; las tablas visuales detectadas son imágenes rasterizadas (Parte V image15–16 y Parte VI image24–25). No se recrean ni se trasladan valores a HTML.
+- Matriz de detalle: `Matriz_imagenes_Partes_II_III_IV_VI.md`. Registro central: `Auditoría.md`.
+- No se añaden assets ni se modifica contenido técnico. Pendientes: derechos, aprobación OEM de diagramas/tablas, verificación de candidatos visuales y QA responsive real.
+- La etapa de cotejo contextual visual queda avanzada; MAN-SRC-CONTENT-009 permanece abierta hasta completar validación técnica y de derechos, y hasta revisar los recursos tabulares rasterizados con fuentes oficiales.
