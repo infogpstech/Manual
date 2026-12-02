@@ -20,3 +20,7 @@ M5, después del párrafo descriptivo de «Multímetro digital» y antes del war
 
 ## Estado
 Auditoría y respaldo completados; implementación pendiente.
+
+
+## Resultado de implementación
+Se descarta la foto con marca de agua y se integra la ilustración SVG original en M5. XML/render PASS, referencia única, comparación inversa exacta y CSS sin cambios. QA visual responsive pendiente.

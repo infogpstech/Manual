@@ -1,3 +1,11 @@
+### MAN-CP-MAN-UX-TOOLS-MULTIMETER-001 — ilustración original integrada
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Se descarta Parte I image13 por marca de agua «pngtree»; no se copia ni publica.
+- Se crea assets/images/m5_multimetro_digital.svg: ilustración vectorial original genérica, sin marca/modelo ni conexiones de vehículo.
+- Se inserta en M5 bajo «Multímetro digital», con alt descriptivo y nota de variación por modelo. CSS sin cambios.
+- Validación local: XML SVG parse PASS; render PNG PASS; SVG 3,311 bytes, viewBox 800×600, sin recursos externos. Comparación inversa HTML exacta y referencia única PASS.
+- Pendiente: revisión visual en navegador y despliegue Pages.
+
 ### MAN-CP-MAN-UX-TOOLS-MULTIMETER-001-START — sustituir recurso con marca de agua
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: e056c5d48900d24804b3ee7a68a28a4cf5ad603e.
 - Parte I image13.png (2500×1663; SHA-256 fe18865ae39566c9633405eb6375157963eee8f7abff09e4e11dd8e4fe8e24bd) es una fotografía de multímetro con marca de agua repetida «pngtree»; no se publicará.

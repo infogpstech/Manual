@@ -1,3 +1,9 @@
+### MAN-UX-TOOLS-MULTIMETER-001 — resultado de implementación
+- La foto fuente image13 de Parte I se excluye por la marca de agua «pngtree».
+- Se añade una ilustración SVG original de multímetro digital, sin marca/modelo ni detalles de conexión; se ubica bajo la descripción de M5 y antes de la precaución.
+- SVG válido (3,311 bytes), viewBox escalable, sin recursos externos; render local PASS. Alt descriptivo y nota referencial.
+- Comparación inversa del HTML exacta; referencia única; CSS sin cambios.
+- QA visual responsive en navegador pendiente.
 ### MAN-UX-TOOLS-MULTIMETER-001 — auditoría previa
 - Parte I image13.png (2500×1663; SHA-256 fe18865ae39566c9633405eb6375157963eee8f7abff09e4e11dd8e4fe8e24bd) contiene marca de agua repetida «pngtree» en toda la fotografía. Se excluye del manual publicado.
 - El mapa DOCX sitúa image13 en el apartado «1. Multímetro digital», junto a la descripción de medición de voltaje, resistencia y continuidad.
