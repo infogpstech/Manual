@@ -3905,3 +3905,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Sidebar:** el selector de justificación está limitado a `.portal-sidebar .sidebar-intro p`.
 - **Hallazgo editorial abierto:** M4 (arnés/conexiones) precede a M5 (seguridad/herramientas) y M6 (desmontaje). Se documenta para decisión editorial porque cualquier reordenamiento afecta numeración, referencias, enlaces y anchors; no se cambian módulos en esta ejecución.
 - **Resultado:** revisión estructural estática PASS. No sustituye QA de navegación visual en navegador real.
+
+
+## MAN-UX-PRESABERES-BUSCAM-001 — verificación terminológica interna (2026-12-02)
+- Búsqueda en fuentes internas: siete TXT DOCX y PDF extraído. No se encuentran las cadenas `HighCam`, `LowCam` ni `BUS CAM`.
+- CAN aparece como referencia general a red de comunicación multiplexada en Parte I/II y PDF; M2 §2.4 ya cubre CAN/LIN y M7 advierte no intervenir líneas CAN.
+- No existe evidencia interna para interpretar HighCam/LowCam ni para corregir CAM→CAN. No se modifica el contenido.
+- **Pendiente:** identificación de fuente original, fabricante/contexto o documentación oficial. La investigación externa y validación técnica siguen abiertas.
