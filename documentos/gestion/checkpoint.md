@@ -1445,3 +1445,10 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de changelog registrado: `e56fda87e827620da1e6e02e5932906148a12301`.
 - MAN-UX-IMG-GAPS-001: auditoría inicial completada e integración segura M6 realizada; QA visual y recursos restantes pendientes.
+
+
+### MAN-CP-MAN-STRUCTURE-004-STATIC
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de tareas registrado: `590b27f859f02162d964abe858855dfa486f238d`.
+- M1–M10: H1 numerados, acordeones/paneles emparejados, div balanceados, IDs únicos y retorno al índice; TOC dinámico con diez grupos.
+- Se deja abierta la decisión de orden M4/M5/M6 y QA de navegador; no se reordenan módulos en esta fase.
