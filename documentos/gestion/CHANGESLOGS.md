@@ -1347,3 +1347,6 @@
 - PPTX original y PDF localizados en Library y revisados visualmente (PPTX diapositivas 6–9; PDF pp. 33–36).
 - M3/M5/M7 ya contienen el texto correspondiente; falta equivalente visual coaxial/fibra en M5. No se importa sin autorización de reutilización ni validación OEM.
 - Logos Tracklink no referenciados conservados; sin cambios de producción.
+
+
+| 2026-12-02 | modulos/modulo7.html, documentos/gestion/mockups/mockup_editorial_m7.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Plan_implementacion_UX102.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-074 | Se retira de M7 la imagen compuesta de candados; lock/unlock individuales permanecen inline junto a las acciones de cierre/apertura. Mockup alineado; CSS productivo y contenido técnico sin cambios. QA estática PASS; QA navegador pendiente. | 
