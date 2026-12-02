@@ -1123,3 +1123,11 @@
 - Respaldo CSS exacto comparado; reconstrucción inversa byte por byte PASS. Balance CSS y revisión estática PASS.
 - Pendiente QA visual desktop/tablet/móvil, especialmente panorámicas y figuras de formulario. La tarea sigue abierta hasta validación visual.
 - Próximo: completar revisión contextual MAN-UX-IMG-FLOW-003 y UX096-A; luego continuar estructura pedagógica.
+
+
+### MAN-CP-MAN-UX096-B-STRUCTURE-GLOSSARY — glosario al final
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Glosario de 18 términos trasladado íntegro desde M1 a M10 como acordeón 10.4, panel `m10-glosario-terminos`.
+- M1 conserva dos acordeones numerados 1 y 2. navigation.js/main.js no modificados; TOC mantiene diez módulos.
+- Pruebas estáticas de orden, 18 entradas, id, pareja acordeón/panel y módulo fijo PASS.
+- QA navegador y mapa pedagógico global pendientes; tarea permanece abierta.
