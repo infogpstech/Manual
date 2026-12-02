@@ -724,3 +724,11 @@
 - Se corrige el resumen principal de `IMAGENES_PENDIENTES_EXTRAER.md` para reflejar el run #29, el artefacto 15602995648 y la prueba local final (447 archivos únicos / 78 reutilizaciones).
 - Se explicita que los 27 duplicados DOCX incluyen 26 raster y un WDP, y que el pipeline conserva los medios originales para compatibilidad de nombres imageN mientras marca las referencias canónicas.
 - Commit: 503a90c2f4dae0032e5a9b17325744565190f783.
+
+
+### MAN-CP-MAN-UX-IMG-WARNING-ICON-001 — requisito de icono único
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- El usuario solicita que el triángulo con signo de admiración de las notas importantes/advertencias exista una sola vez en el repositorio y se reutilice en todos los mensajes.
+- Se registra como requisito global: una única imagen maestra, referencia compartida en todos los módulos y mensajes, sin copias por sección.
+- Referencia conocida: `assets/images/warning_icon.png`; Parte V image24 ya fue cotejada como duplicado exacto y no debe publicarse de nuevo.
+- Pendiente: auditar todas las referencias y copias físicas, confirmar el recurso canónico y normalizar las referencias sin afectar iconos distintos ni integradores.
