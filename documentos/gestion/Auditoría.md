@@ -3649,3 +3649,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Respaldo y comparación:** copia exacta previa con blob d9949a5e5872f3ba00458223ddd9e3a00021cc9a. Reconstrucción inversa de los cambios CSS coincide byte por byte con el respaldo. Diff restringido a las declaraciones esperadas.
 - **Pruebas:** balance CSS PASS; selectores base/especiales/grid/secuencia/formulario verificados; límites móviles redundantes retirados. Code Review estático: sin blocking detectados.
 - **Limitación:** sin navegador real no se valida legibilidad de panorámicas ni altura efectiva en todos los viewports; QA visual pendiente.
+
+
+### MAN-UX-STRUCTURE-004 — auditoría de dependencias para mover el glosario (2026-12-02)
+- **M1:** tres acordeones: «1. Control documental y presaberes», «3. Glosario de Términos y Conceptos Claves» y «5. Fundamentos de Electrónica Vehicular». El glosario tiene 18 términos dentro del panel `m1_terminos_y_conceptos_claves`.
+- **M10:** tres acordeones: 10.1 Grupo VAG, 10.2 Toyota/Lexus y 10.3 BMW/Mini; el módulo termina tras esos apartados y el pie. No contiene glosario.
+- **Referencias:** búsqueda directa en M1–M10 encuentra el id `m1_terminos_y_conceptos_claves` solo en M1. `navigation.js` genera TOC leyendo los diez HTML, enumera los acordeones por posición y conserva diez módulos fijos; añadir 10.4 no requiere cambiar el cargador ni el índice global.
+- **Dependencias:** `main.js` asocia cada botón con el panel hermano siguiente; el bloque botón+panel debe trasladarse íntegro. El TOC se genera dinámicamente y actualizará el enlace al módulo 10. No se identifican enlaces internos desde otros módulos al id del glosario.
+- **Hallazgo de numeración:** al retirar el acordeón 3, M1 quedaría con 1 y 5; renumerar el apartado de fundamentos como 2 restablece continuidad sin crear contenido. M10 recibirá «10.4. Glosario de Términos y Conceptos Claves».
+- **Orden macro:** la progresión M1–M10 existente va de introducción/presaberes y sistemas GPS a preparación, arnés, seguridad/herramientas, desmontaje, señales/relés, diagnóstico, casos especiales y fabricantes. No se reordenan módulos sin una matriz de prerrequisitos adicional; este cambio atiende la ubicación explícita del glosario.
+- **Respaldo:** copias íntegras de M1 y M10 en `documentos/gestion/respaldo/2026-12-02_MAN-UX-STRUCTURE-004/` antes de editar. Blobs originales M1 `6930f0d7d15e40e23e0407bec4931270306ec667`, M10 `e362eaf4e9f084e38571280fea91176b6361e1b3`.
