@@ -1593,3 +1593,13 @@
 - Auditoría: `d7d25f13b0faaa7160103a26fb714a9dfce9ca51`; tarea: `74a0640220c09fb91a0dadfebb3faaacb967f2c8`; changelog: `28285198a96cbb15f8a75fe82497edb10554239d`.
 - Revisión documental: sin incidencias bloqueantes detectadas. Pendientes: cotejo editorial global y QA visual/navegación real; las tareas OEM/P0 permanecen bloqueadas.
 - Siguiente: continuar con una tarea independiente que no requiera validar procedimientos eléctricos ni fuentes OEM.
+
+
+### MAN-CP-MAN-UX-STRUCTURE-004-RESOLUTION — 2026-12-02
+- Rama: `redesign/manual-ux-2026-11-30`; base protegida: `main` (sin modificaciones).
+- Se revisan títulos y dependencias M1–M10, `index.html` y `assets/js/navigation.js`.
+- Decisión: mantener numeración/rutas M1–M10; M3 ya cubre preparación inicial antes de M4, M5 amplía herramientas y seguridad, M7 enlaza a M9, glosario al final en M10.
+- No se modifican archivos funcionales; se evita una migración no justificada que pueda romper anchors, URLs y TOC.
+- Plan UX099 creado: `documentos/gestion/Plan_implementacion_UX099.md`.
+- Commits: plan `5b0938cfc0e981a58e3bb4f3dc74c4d46e5e5a31`; auditoría `b454765683855f4ec826db0307020a29e072b5fa`; tareas `5ca2a173092161be7d5e2307b7d563105309285f`; changelog `c055d365ddd05c73a28e6dd61934a71edf5bee66`.
+- Pendiente: QA navegador real de TOC, deep links, sidebar, teclado y responsive. Siguiente: continuar tarea editorial/UX independiente sin dependencia OEM.
