@@ -36,8 +36,10 @@ Artefacto de referencia: Actions run 46874465522, artifact 15600042396.
 ## Validación
 - Comparación binaria y visual del artefacto anterior completada.
 - Comparación visual confirma las seis coincidencias entre PDF y Word.
-- Nueva ejecución de Actions run 46877648153 se encuentra en curso para validar la deduplicación de pipeline.
-- La ejecución local del script queda pendiente de prueba en el equipo del usuario.
+- GitHub Actions run 46878861942 SUCCESS; 549 filas, 251 archivos PDF únicos, 51 apariciones PDF reutilizadas, 24 páginas fallback, 223 medios DOCX auditados y 0 errores.
+- Inventario final: 27 medios DOCX duplicados (26 raster + 1 WDP), marcados con la ruta canónica y hash de la copia conservada.
+- Prueba local automatizada ejecutada en Actions sobre las fuentes reales: 549 referencias, 447 archivos únicos y 78 referencias duplicadas reutilizadas.
+- Artefacto revisado independientemente: cero duplicados visuales PDF↔DOCX en el directorio PDF, cero duplicados internos en sus 251 archivos, cero inconsistencias de hash/ruta en las referencias canónicas.
 - No se eliminan ni modifican los documentos fuente ni los medios Word originales.
 
 ## Aceptación
