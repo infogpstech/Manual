@@ -1956,3 +1956,8 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-ASSET-LOG-CHANGESLOGS.md
 - Fecha: 2026-12-02. Auditoría transversal registrada en documentos/gestion/CHANGESLOGS.md; commit c9c560e97336302b51bfc1ef5bf26e3670791e78.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-QA-MATRIX
+- Fecha: 2026-12-02. Creada matriz de QA visual responsive en documentos/gestion/Plan_QA_visual_UX101.md; commit 923aff4b4808e1f35c9b392997662c0e53b811d5.
+- Viewports definidos: 360×800, 390×844, 768×1024 y 1366×768. Todos los casos figuran como pendientes; no se atribuye ejecución inexistente.
