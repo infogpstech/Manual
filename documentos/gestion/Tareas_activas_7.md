@@ -393,7 +393,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-PRESABERES-BUSCAM-001 — ampliar conceptos BUS, CAN, HighCam y LowCam
 - **Fase:** UX096 — investigación técnica.
-- **Estado:** registrada; investigación oficial pendiente.
+- **Estado:** auditoría interna de fuentes completada; investigación oficial y confirmación terminológica pendientes.
 - **Requisitos iniciales:** ampliar presaberes con explicaciones sencillas de líneas BUS/CAM (confirmar si «CAM» es la denominación correcta o si se refiere a CAN), HighCam y LowCam: qué son, para qué sirven y su relación con sistemas de seguridad y GPS.
 - **Requisitos derivados:** explicar conceptos sin convertirlos en instrucciones de conexión; diferenciar CAN bus, redes/módulos de carrocería y señales discretas; aclarar terminología HighCam/LowCam según fabricante/arquitectura, no asumir significado universal; incluir ejemplos, límites y glosario; citar manuales técnicos oficiales y documentación de fabricantes.
 - **Auditoría pendiente:** localizar el apartado de presaberes, terminología existente y cobertura M1–M10; identificar si HighCam/LowCam son señales de cámara, CAN-H/CAN-L u otra nomenclatura del contexto original antes de redactar.
@@ -737,3 +737,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - La ejecución Actions 46872428782 y Pages 46872549985 figura como SUCCESS en el registro previo.
 - La nueva tarea MAN-UX-IMG-LOCK-001 añade los dos PNG individuales de cierre/apertura junto a las instrucciones, sin sustituir el WebP de secuencia.
 - Estado funcional completado; queda QA visual responsive real.
+
+
+### Resultado de auditoría interna MAN-UX-PRESABERES-BUSCAM-001 — 2026-12-02
+- Búsqueda exacta en los siete TXT DOCX y el TXT del PDF: no aparecen `HighCam`, `LowCam` ni `BUS CAM`.
+- Las fuentes I/II y el PDF contienen menciones generales a CAN como red de comunicación multiplexada; no definen CAN-H/CAN-L ni asignaciones eléctricas.
+- M2 §2.4 contiene un apartado «Electrónica Automotriz Moderna: Redes CAN/LIN»; M7 solo advierte que no se intervengan líneas CAN.
+- No se corrige «CAM» a «CAN» de forma silenciosa ni se inventa significado para HighCam/LowCam. No se añade contenido.
+- Pendiente: fuente de origen que identifique el término, fabricante/modelo o documentación oficial que confirme nomenclatura y significado. No hay búsqueda web externa disponible en esta ejecución.
