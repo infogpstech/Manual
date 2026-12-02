@@ -804,3 +804,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Archivos auditados:** `index.html`, `assets/js/navigation.js`, M1–M10.
 - **Pendiente:** prueba en navegador de TOC, enlaces profundos, sidebar, teclado, retorno al índice y responsive. Si se solicita reordenar físicamente, preparar mapa de migración y pruebas integrales antes de tocar URLs/IDs.
 - **Cambios funcionales:** ninguno; no se modifican HTML, CSS, JS ni assets.
+
+### MAN-UX-IMG-LOCK-001 — aclaración del usuario y corrección final (2026-12-02)
+- **Relación:** esta corrección es la continuación de MAN-UX-IMG-LOCK-001; MAN-UX-IMG-074 se conserva como ID de seguimiento documental, no como una tarea funcional distinta.
+- **Aclaración:** el usuario confirmó que la imagen WebP con varias filas de candados es un error de extracción; la fuente original estaba recortada y el recurso correcto son los dos PNG individuales lock/unlock. Esta indicación sustituye la decisión previa de conservar el WebP como referencia de Sleep Mode.
+- **Corrección aplicada:** se retira la imagen compuesta del M7 y del mockup; los iconos lock y unlock permanecen inline junto a las acciones correspondientes en §7.2.1 y §7.2.2.
+- **Limpieza:** tras rastrear index, M1–M10, mockups M1–M10, CSS y JavaScript, se confirma que no quedan referencias al WebP; se elimina el archivo huérfano en commit `786431b9712167b1e1303ae3e864eaca59a8b180`.
+- **Estado actualizado:** implementación y QA estática PASS; QA visual responsive/teclado/lector de pantalla pendiente de navegador autorizado. No se modificaron procedimientos técnicos ni CSS productivo.
+- **Commits:** M7 `f1352921bf743a0720d6583e73e51c89de921873`; mockup `9ec66258979b68fc7afedc058f6092773e83b160`; limpieza del asset `786431b9712167b1e1303ae3e864eaca59a8b180`.
