@@ -1070,3 +1070,10 @@
 - CSS usa max-height 340px escritorio/280px móvil, no altura uniforme; warning-icon 24×24 px. Clases de float/secuencia declaradas pero sin uso en los módulos.
 - No se detectan img anidados en p; posición semántica de figuras intercaladas en text-block y orientación real pendientes de inspección visual.
 - Sin cambios funcionales. Siguiente: inventario de orientación/contexto, revisar módulos sin figuras y diseñar reglas semánticas antes de implementar.
+
+
+### MAN-CP-MAN-UX096-A-IMAGE-GAPS — inventario preliminar de figuras faltantes
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- M6/M8/M10 no tienen imágenes; M1/M9 solo iconos de advertencia. Se registra lista preliminar en documentos/gestion/IMAGENES_FALTANTES_MODULOS.md con propósito, prioridad y condiciones de fuente/licencia.
+- Se proponen recursos conceptuales para GNSS/CAN, desmontaje, diagnóstico no invasivo, factibilidad y arquitecturas de gestión energética/IPDM E/R. Los diagramas OEM específicos permanecen bloqueados.
+- No se crean ni integran imágenes; fuentes oficiales y cotejo visual pendientes.
