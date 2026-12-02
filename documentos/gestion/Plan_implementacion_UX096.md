@@ -94,3 +94,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - El algoritmo no mide orientación ni distingue imagen horizontal de cuadrada/vertical; por tanto, puede flotar una figura horizontal y alterar el flujo de lectura.
 - Se corrige el registro anterior: las clases no aparecen en HTML, pero son aplicadas dinámicamente por JavaScript.
 - Requisito de implementación: clasificar por proporción real y contexto; flotación solo para figuras cuadradas/verticales; horizontales después del párrafo completo; secuencias en bloque; móvil apilado.
+
+
+## UX096-A — implementación MAN-UX-IMG-FLOW-003
+- Causa confirmada: image-layout.js alterna floats sin inspeccionar proporción intrínseca.
+- Algoritmo propuesto: ratio >=1.25 horizontal → bloque a ancho disponible, clear both; ratio <1.25 → float lateral alternado en escritorio; grupos consecutivos → image-sequence; dimensiones no disponibles/errores → bloque seguro; no mover nodos ni alterar orden.
+- Mantener grids especiales, warning-icon, excepciones semánticas y comportamiento móvil sin floats.
+- Respaldos íntegros de image-layout.js y style.css creados en `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-FLOW-003/` antes del cambio.
