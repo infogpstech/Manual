@@ -109,3 +109,11 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Sintaxis JS, simulación DOM y checks CSS/diff PASS. Sin QA navegador.
 - Tarea permanece abierta para revisión contextual individual y responsive.
 - **Siguiente:** MAN-UX-IMG-HEIGHT-002 — uniformidad de altura y excepciones.
+
+
+## UX096-A — MAN-UX-IMG-HEIGHT-002: auditoría y diseño
+- 96 figuras no-warning dentro de `.img-container`/grids y 12 iconos warning. Regla actual limita max-height (340px escritorio/280px móvil) sin uniformar altura; secuencias 320/280px, grid 360px y clases de infografías/formulario anulan límites.
+- Los avisos y notas importantes comparten `.warning-box`/`.warning-icon`; iconos actuales 24×24px.
+- Diseño: figuras de `.img-container` a 260px de alto, ancho automático, proporción conservada y `object-fit:contain`; armonizar overrides especiales/secuencias/grids. Warning icon separado a 30×30px. Cover y embeds quedan fuera.
+- Respaldo CSS íntegro en `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-HEIGHT-002/`.
+- Riesgo: panorámicas pueden reducir su altura por max-width; validar legibilidad visual antes de cerrar.
