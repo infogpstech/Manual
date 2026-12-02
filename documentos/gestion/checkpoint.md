@@ -1408,3 +1408,10 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de plan registrado: `a651bff919e35f3f37b964c3cded9beb0ae257c9`.
 - Auditoría de brechas visuales completada para M1/M6/M8/M9/M10; se autoriza solo reutilizar en M6 el asset existente de herramientas plásticas, sin crear archivos nuevos.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M6
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit M6 registrado: `3664380d8038fb174ebd91bc4fab4c02cae70315`.
+- Respaldo previo M6: blob `3bdb9289348d85b46fd73d4b9b6a372ae968165e`.
+- Se reutiliza `m2_prevencion_de_corto_circuito_11.png` bajo M6 §6.1; no se crea ni modifica asset y no se cambia el texto técnico.
