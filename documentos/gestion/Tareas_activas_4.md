@@ -153,3 +153,6 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 - **Resultado:** se recupera el reporte de anomalías al cliente/superior/encargado y el registro en la orden; comparación inversa PASS; Code Review estático favorable.
 - **Commit funcional:** `a7c27eb4aca5be5fa9ee2c3921654737acce461a`.
+
+- **Resultado MAN-UX-AUD-032:** nueva sección 5 insertada con ocho componentes, pertenencias visibles y evidencia fotográfica. Secuencia principal 1–9 restaurada; comparación inversa PASS; Code Review favorable.
+- **Commit funcional:** pendiente de registrar en checkpoint de cierre inmediato.

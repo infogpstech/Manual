@@ -2716,3 +2716,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Hallazgo de secuencia: la sección fuente 4 está ausente entre la aproximación inicial y el procedimiento estándar. Por tanto, la sección nueva debe ser el ordinal principal 5; el procedimiento estándar y los encabezados posteriores vuelven a 6–9. La numeración 1–8 creada por MAN-UX-EDT-147 fue prematura y se corrige aquí con nueva evidencia documental.
 - La fuente incluye una infografía de inspección interior (image17); no se confirma licencia/autoría ni se dispone de carga binaria verificable para publicarla en este commit. Se implementará el contenido textual fiel, dejando la figura como pendiente explícito.
 - Riesgo: confundir inspección visual previa con la revisión física interior posterior (PDF p.30). Mantener ambas etapas diferenciadas.
+
+
+### Verificación MAN-UX-AUD-032 — sección visual interior M3
+- Se incorpora la sección principal 5 «Protocolo de Inspección Visual Interior del Vehículo» entre aproximación inicial y procedimiento estándar.
+- Se incluyen los ocho componentes de PDF p.26, el registro de pertenencias visibles del cliente y la documentación de anomalías/daños/faltantes en la orden con evidencia fotográfica.
+- Se restituye la secuencia principal del manual a 1–9: el procedimiento estándar queda como 6, la inspección física interior 7, exterior 8 y comunicación 9; los cuatro data-toc-label se actualizan en paralelo.
+- Comparación inversa contra el respaldo exacto: PASS; retirar la sección y revertir los cuatro pares de ordinales restaura M3 byte por byte.
+- Pruebas estáticas: 8 componentes presentes; pertenencias y evidencia fotográfica presentes; 16 IDs únicos, 0 duplicados; encabezados h2 1–9; HTML balanceado (131/131); Code Review 0 blocking, 0 non-blocking, 0 nitpicks.
+- No se incorpora la infografía image17 por derechos no confirmados y ausencia de transferencia binaria verificable. No se modifican otros assets, CSS o JS. QA real de navegador pendiente.

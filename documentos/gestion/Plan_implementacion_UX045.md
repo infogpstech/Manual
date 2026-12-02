@@ -27,3 +27,7 @@ Copia exacta de modulos/modulo3.html en documentos/gestion/respaldo/2026-12-01_M
 
 ## Pruebas
 Comparación inversa, secuencia h2 1–9, ocho componentes presentes, registro de pertenencias y evidencia fotográfica presentes, IDs únicos, HTML balanceado, data-toc-label alineados y Code Review estático. No declarar QA visual real ni Beta.
+
+
+## Resultado de implementación
+La sección 5 se incorporó en M3; los ordinales principales existentes se restituyeron a 6–9. La comparación inversa y las pruebas estáticas pasan. La infografía image17 permanece pendiente por derechos y transferencia binaria.
