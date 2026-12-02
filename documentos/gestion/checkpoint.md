@@ -955,3 +955,9 @@
 - Matriz actualizada. No se designa una fuente normativa sin confirmación del responsable y no se elimina/sustituye ninguna fuente.
 - MAN-SRC-011-A-MASTER queda completada en fase de comparación; jerarquía normativa de contenido permanece pendiente.
 - Commit de actualización: se registra en checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-A-MASTER-COMMIT — referencia de comparación de fuentes
+- Actualización de matriz y tarea: commit fd23db5866730d029ed36822a7da341a9f44bc9f.
+- Se registra que PDF y siete DOCX son fuentes relacionadas pero no idénticas; DOCX VII incluye diagnóstico ampliado de consumo parasitario ausente en el PDF.
+- La designación de fuente maestra aprobada permanece pendiente del responsable. No se eliminan ni sustituyen fuentes.
+- Siguiente: continuar auditoría de Parte I y recursos de Parte V; mantener bloqueos OEM y licencia.
