@@ -3205,3 +3205,17 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - PDF: extrae XObjects e imágenes detectadas por página; si no hay imagen recuperable, genera render PNG completo a 2×.
 - El TSV registra documento, tipo, página/párrafo, contexto, formato, bytes y SHA-256.
 - Revisión estática: sin cambios sobre documentos fuente; los formatos WMF/EMF/WDP se conservan. La prueba local queda pendiente por depender del entorno del usuario.
+
+
+### MAN-UX-IMG-RECOVERY-003 — comparación PDF/Word y deduplicación
+- Se compararon 302 imágenes raster del PDF con 214 imágenes raster de los DOCX de las siete partes.
+- La comparación por píxeles RGBA detectó seis coincidencias cruzadas, aun con codificaciones distintas:
+  - PDF p30 xref344 = Parte III image4.
+  - PDF p65 xref549/xref550 = Parte V image10/image11.
+  - PDF p66 xref561 = Parte V image12.
+  - PDF p72 xref610 = Parte V image29.
+  - PDF p85 xref698 = Parte VI image25.
+- También se detectaron 45 repeticiones internas PDF y 26 internas DOCX; la unión de ambas fuentes tiene 439 imágenes visualmente únicas.
+- Se actualizan extractor de Actions y script local para indexar DOCX primero y hacer que PDF reutilice la copia Word. Las repeticiones quedan en TSV como DUPLICADO_REUTILIZADO, conservando página/contexto.
+- El usuario pidió que las instrucciones estén en el mismo MD de la lista; ya están integradas en IMAGENES_PENDIENTES_EXTRAER.md.
+- Nueva ejecución Actions 46877648153 pendiente de conclusión.
