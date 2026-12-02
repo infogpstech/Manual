@@ -2372,3 +2372,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-RECONCILED
 - MAN-UX-IMG-074 se declara explícitamente seguimiento documental de MAN-UX-IMG-LOCK-001, evitando duplicar el backlog funcional.
 - Documento actualizado en commit `3ebd2e2be05ed062df96c7e3b80d43c2f0cc9453`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-STATUS
+- Estado principal de la tarea original actualizado a implementación estática completada; QA visual responsive pendiente. La corrección de la imagen compuesta queda trazada en MAN-UX-IMG-074 como seguimiento de la misma tarea.
+- Commit de sincronización: `d9e61e93842bce8810c75e4f2aad8e08e9f0bb85`.
