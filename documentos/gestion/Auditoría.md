@@ -4058,3 +4058,16 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - No se encontraron rutas src de contenido repetidas dentro de un mismo módulo. Las únicas rutas repetidas por el conteo automatizado son iconos de advertencia compartidos en M2/M3/M5.
 - No se verificó duplicidad visual entre archivos distintos ni diferencias de brillo; requiere inspección de los binarios/hojas de contacto.
 - El mockup visual por módulo aún no se ha generado; la matriz de contenido/imagen y el cotejo de formularios M3 son el siguiente paso.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: implementación M3 §3.1.6
+- **Archivo:** `modulos/modulo3.html`; sección `#m3-procedimiento-estandar-inspeccion`, bloque de preparación y encendido.
+- **Hallazgo corregido:** dos encabezados H3 de galería «Referencias visuales…» separaban seis imágenes de los pasos que representan.
+- **Cambio:** se reorganizó el bloque en confirmación de identidad, preparación del vehículo y procedimiento de encendido. Se integraron las imágenes de freno de estacionamiento, selector, cambios manuales, llave/testigos, posiciones de encendido, pedal y botón Start Stop en el flujo de instrucciones. Se conservaron los recursos y sus rutas.
+- **Archivo:** `assets/css/style.css`; reglas específicas `.img-container.img-formato-orden-trabajo img`, `.img-container.img-procedimiento-recepcion img` y `.img-container.img-paso-inspeccion img`.
+- **Cambio:** excepción de altura para formulario e infografía de recepción, proporción natural, ancho limitado y altura natural en móvil. Las reglas globales de 260px permanecen intactas para otras imágenes.
+- **Mockup:** `documentos/gestion/mockups/mockup_editorial_m3.html`; incluye recursos reales y media query móvil.
+- **Respaldos:** HTML e824064f4badf9eecc31262de9cd7dac9ba65631; CSS fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99.
+- **Verificación estática:** div 60/60; IDs duplicados 0; alt ausentes 0; las seis imágenes originales de preparación/encendido permanecen con una referencia cada una; los dos encabezados genéricos ya no existen.
+- **Riesgos/pendientes:** no se compararon los binarios de formularios ni brillo/contraste; no se eliminan recursos. El mockup no sustituye QA de navegador real. Revisar si el formato de orden usado en 3.1.2 requiere la misma clase específica, después de confirmar el propósito de cada documento.
