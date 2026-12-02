@@ -19,3 +19,8 @@
 
 ## Decisión
 No modificar M1 durante la auditoría global. Mantener contenido sin fuente como pendiente de verificación, no como aprobado. Resolver la jerarquía PDF/DOCX antes de cambios editoriales.
+
+## Resultado
+- La matriz refleja diferencias de front matter, competencias, glosario y contenido sin fuente.
+- El cotejo inicial queda registrado; la auditoría total y la decisión editorial siguen pendientes.
+- Sin cambios funcionales.

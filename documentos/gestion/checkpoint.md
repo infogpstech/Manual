@@ -961,3 +961,9 @@
 - Se registra que PDF y siete DOCX son fuentes relacionadas pero no idénticas; DOCX VII incluye diagnóstico ampliado de consumo parasitario ausente en el PDF.
 - La designación de fuente maestra aprobada permanece pendiente del responsable. No se eliminan ni sustituyen fuentes.
 - Siguiente: continuar auditoría de Parte I y recursos de Parte V; mantener bloqueos OEM y licencia.
+
+### MAN-CP-MAN-SRC-011-E-PRESABERES-CLOSE — cotejo inicial de Parte I
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: a969529705c38d63548d76f7acaf204dc01613a7.
+- Parte I §§1–3 y PDF p.2 cotejados con M1; matriz actualizada con front matter/copyright, competencias, glosario y contenido sin fuente.
+- No se modifica M1. Falta completar auditoría de Parte I y definir fuente normativa de contenido.
+- Commit de actualización: se registra en checkpoint documental siguiente.

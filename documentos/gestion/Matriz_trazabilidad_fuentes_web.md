@@ -1657,3 +1657,16 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | Parte VII DOCX | blob a1804cb21d53d25f32bb5affb9dc0c79935a5c12 | Incluye diagnóstico ampliado de consumo parasitario, comparación GPS conectado/desconectado, tiempos de reposo y batería/alternador; estos términos/secciones no aparecen en PDF | Diferencia material de versión/contenido confirmada. |
 
 **Decisión:** la confirmación de que el PDF es una compilación no demuestra que sea una copia textual completa o de la misma revisión que los DOCX actuales. No se designa una fuente normativa de contenido hasta que el responsable confirme revisión/fecha maestra. No eliminar ni sustituir archivos fuente.
+
+
+
+### MAN-SRC-011-E-PRESABERES — Parte I §§1–3 frente a M1 (2026-12-02)
+| Fuente | M1 actual | Estado | Pendiente |
+|---|---|---|---|
+| PDF p.2: dedicatoria, agradecimientos, propiedad ©2026 y datos editoriales | No aparecen en M1; footer ©2025 | **Discrepancia documental** | Confirmar versión editorial/publicación y si el front matter debe estar en el sitio. |
+| Parte I §§1.1–1.4: sistema de rastreo, fundamentos, componentes y usos | Contenido reorganizado en M1 | **Parcial/transformado** | Cotejo frase a frase y revisión técnica del término «Triangulación». |
+| Parte I §2.1: siete competencias del técnico | M1 incluye cuatro bloques temáticos y texto adicional | **Parcial** | Trazar cada una de las siete competencias sin duplicar contenido. |
+| Parte I §3: glosario de 14 términos | M1 contiene 18 entradas | **Discrepancia de estructura** | Trazar término a término; revisar «Pooling», pruebas manuales/plataforma, OT y datos de instalación. |
+| M1: comandos SMS genéricos AT+APN/AT+SERVER/AT+REPORT; A-GPS, LBS, GLONASS, ICCID y PWM | No localizados en DOCX I–VII | **Sin fuente localizada** | Exigir ficha/documentación de fabricante o fuente aprobada antes de mantener como contenido técnico. |
+
+**Decisión:** no modificar M1 hasta resolver jerarquía de fuentes y cerrar auditoría global. El término «Triangulación» requiere corrección técnica documentada; no normalizarlo silenciosamente.

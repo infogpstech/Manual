@@ -3454,3 +3454,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Definición «Triangulación» reproduce fuente pero es técnicamente imprecisa para posicionamiento GNSS; revisar como trilateración antes de publicar corrección.
 - Búsqueda en DOCX I–VII: no se encontró respaldo para comandos SMS genéricos AT+APN/AT+SERVER/AT+REPORT, A-GPS, LBS, GLONASS, ICCID ni PWM que aparecen en M1; exigir fuente de fabricante/procedencia.
 - No se modifica M1 durante auditoría global.
+
+### MAN-SRC-011-E-PRESABERES — conclusión de auditoría inicial M1
+- Se documentan front matter/copyright, siete competencias no trazadas una a una, glosario fuente 14 vs M1 18 y contenido web sin respaldo localizado en DOCX I–VII.
+- La definición «Triangulación» requiere corrección técnica; no se corrige sin resolver jerarquía de fuentes.
+- No se modifica M1. Se mantiene como pendiente de auditoría global y aprobación editorial.

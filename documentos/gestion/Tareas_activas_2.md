@@ -177,3 +177,8 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Contenido web sin respaldo localizado en DOCX I–VII:** comandos SMS genéricos AT+APN/AT+SERVER/AT+REPORT, A-GPS, LBS, GLONASS, ICCID y referencias PWM; requieren procedencia/documentación de fabricante y no deben tratarse como contenido aprobado.
 - **Glosario:** fuente incluye Ubicación (Pooling), Pruebas Manuales, Pruebas de Plataforma, Orden de Trabajo y Datos de instalación; M1 reordena/renombra, no conserva trazabilidad uno a uno. La palabra «Pooling» puede ser error fuente; no corregir sin decidir término correcto.
 - **Plan:** documentos/gestion/Plan_implementacion_UX090.md.
+
+### Resultado MAN-SRC-011-E-PRESABERES — auditoría inicial Parte I
+- Matriz actualizada con diferencias de front matter/copyright, siete competencias, glosario y contenido técnico sin fuente.
+- Se registra que M1 y la fuente no son una transcripción uno a uno. Los comandos SMS, A-GPS, LBS, GLONASS, ICCID y PWM requieren procedencia.
+- **Estado:** cotejo inicial completado; auditoría completa Parte I y decisión editorial pendientes. M1 no se modifica.
