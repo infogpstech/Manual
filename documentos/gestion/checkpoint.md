@@ -1554,3 +1554,8 @@
 ### MAN-CP-MAN-STRUCTURE-004-MARKUP-SWEEP
 - Commit de auditoría: `4e8cbe434b2fd76c5dce32c437dbb6a24148d402`.
 - Barrido estático M1–M10 posterior a la corrección M7: div balanceados en todos los módulos, anidación div dentro de p no detectada, pila de etiquetas vacía y cero IDs duplicados. Se documenta como revisión básica, no como validador HTML5.
+
+
+### MAN-CP-MAN-STRUCTURE-004-MARKUP-TASK
+- Commit de registro de tareas: `d220876bd19592e0cd948ff3defcb340dd31d5b8`.
+- Tareas_activas_7.md incorpora el resultado del barrido estático de marcado M1–M10, distinguiendo su alcance de una validación HTML5 completa.
