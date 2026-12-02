@@ -101,3 +101,11 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Algoritmo propuesto: ratio >=1.25 horizontal → bloque a ancho disponible, clear both; ratio <1.25 → float lateral alternado en escritorio; grupos consecutivos → image-sequence; dimensiones no disponibles/errores → bloque seguro; no mover nodos ni alterar orden.
 - Mantener grids especiales, warning-icon, excepciones semánticas y comportamiento móvil sin floats.
 - Respaldos íntegros de image-layout.js y style.css creados en `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-FLOW-003/` antes del cambio.
+
+
+## Resultado MAN-UX-IMG-FLOW-003 — implementación inicial
+- Clasificación por dimensiones intrínsecas: cuadradas/verticales (<1.25) flotan alternando en escritorio; horizontales (>=1.25) se muestran como bloque; dimensiones desconocidas degradan a bloque; grupos consecutivos conservan `.image-sequence`.
+- Implementación en `assets/js/image-layout.js` y regla aislada en `assets/css/style.css`. No se reordenan nodos.
+- Sintaxis JS, simulación DOM y checks CSS/diff PASS. Sin QA navegador.
+- Tarea permanece abierta para revisión contextual individual y responsive.
+- **Siguiente:** MAN-UX-IMG-HEIGHT-002 — uniformidad de altura y excepciones.
