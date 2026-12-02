@@ -718,3 +718,9 @@
 - Revisión independiente del artefacto: 0 duplicados visuales entre carpeta PDF y medios Word; 0 duplicados internos en los 251 archivos PDF únicos; 0 discrepancias entre hash y ruta canónica.
 - Se preservan medios DOCX originales para no romper referencias imageN de integradores; la salida local sí consolida físicamente todos los duplicados.
 - Plan UX074 actualizado. Rama main intacta.
+
+
+### MAN-CP-MAN-UX-IMG-RECOVERY-003-DOC-REFINE
+- Se corrige el resumen principal de `IMAGENES_PENDIENTES_EXTRAER.md` para reflejar el run #29, el artefacto 15602995648 y la prueba local final (447 archivos únicos / 78 reutilizaciones).
+- Se explicita que los 27 duplicados DOCX incluyen 26 raster y un WDP, y que el pipeline conserva los medios originales para compatibilidad de nombres imageN mientras marca las referencias canónicas.
+- Commit: 503a90c2f4dae0032e5a9b17325744565190f783.
