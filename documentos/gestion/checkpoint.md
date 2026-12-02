@@ -1938,3 +1938,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M2-MOCKUP-RECORD
 - Fecha: 2026-12-02. Mockup M2 registrado en documentos/gestion/Tareas_activas_9.md; commit ad7414f3bda27b32cd08abc1798d85ba45df6f52.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-MOCKUP-RECORD
+- Fecha: 2026-12-02. Mockup M2 registrado en documentos/gestion/CHANGESLOGS.md; commit 848c7280f237fe37262eb521f60976d8434a78f0.
