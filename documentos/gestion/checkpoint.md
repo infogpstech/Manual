@@ -2212,3 +2212,12 @@
 - M2 mockup `552f8a859b69bc9040894bdd67bec857c99d1327`: 15/15 imágenes, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive PASS; incluye 2.3.1–2.3.3.
 - M4 mockup `6dc7b8e163a741441abf2892ae836560b9a0c9c2`: 15/15 imágenes, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive PASS; incluye checklist 4.4.1–4.4.5.
 - Code Review estático PASS. No se modifican procedimientos técnicos/OEM. QA navegador pendiente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-GOVERNANCE-PAGES-STATUS
+- Fecha: 2026-12-02. HEAD verificado: 92c0e33513b42ba1c9f81edf6281613d49134c98.
+- GitHub Pages build/deploy: run 46991525030, status completed, conclusion success.
+- GitHub branch API: main SHA 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; `protected=false`; rulesets=[]. main no fue modificada. Se corrige la afirmación previa de protección: la regla de proyecto de no tocar main se respetó, pero la protección técnica de GitHub no está activa. Requiere acción de administrador.
+- No existe lista Beta independiente en documentos/gestion; Plan_QA_visual_UX101.md es la matriz de pruebas activa.
+- QA navegador real, teclado y lector de pantalla pendiente. Chromium local está bloqueado por política organizacional; no se elude.
+- Siguiente: entorno autorizado para QA responsive y accesibilidad; mantener bloqueos P0 M7 y caso 1 M9 hasta evidencia técnica.

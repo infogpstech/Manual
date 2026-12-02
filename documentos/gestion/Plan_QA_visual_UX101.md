@@ -95,3 +95,10 @@ La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue a
 - M2 jerarquía 2.3 H2 → 2.3.1–2.3.3 H3 → subtítulos H4, alineada con el módulo fuente.
 - M4 incluye las cinco secciones 4.4.1–4.4.5 y los apartados de tendido, ubicación, protocolo GV300 sin pinouts y evidencia.
 - QA de navegador/teclado/lector de pantalla sigue pendiente; esta tabla solo certifica comprobaciones estáticas.
+
+
+## Estado de publicación y gobernanza (2026-12-02)
+- GitHub Pages build/deploy del commit 92c0e33513b42ba1c9f81edf6281613d49134c98: **success** (run 46991525030).
+- El despliegue no sustituye QA visual/funcional. Pruebas 360/390/768/1366 px, teclado y lector de pantalla siguen pendientes.
+- GitHub informa `main.protected=false` y no hay rulesets configurados; main SHA 9371492ebe968f9b4f6913d1d6f5e319c5e063e9. No se modificó main; solicitar protección real a un administrador.
+- No se encontró una lista Beta separada; este documento es la matriz QA vigente.

@@ -247,3 +247,10 @@
 - M2: 15/15 imágenes; 0 faltantes/extras/duplicadas; 0 alt ausentes; IDs/títulos únicos; responsive PASS; mockup incluye 2.3.1–2.3.3 y jerarquía correcta.
 - M4: 15/15 imágenes; 0 faltantes/extras/duplicadas; 0 alt ausentes; IDs/títulos únicos; responsive PASS; checklist 4.4.1–4.4.5 presente.
 - Code Review estático PASS. Sin cambios en procedimientos OEM ni contenido productivo. QA navegador pendiente.
+
+
+### MAN-GOV-002 — protección de rama base y publicación (2026-12-02)
+- GitHub API: main SHA 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; `protected=false`; rulesets del repositorio vacíos. main no fue modificada. La prohibición de tocar main se mantiene; solicitar a un administrador habilitar protección real.
+- GitHub Pages build/deploy del commit 92c0e33513b42ba1c9f81edf6281613d49134c98: run 46991525030, conclusión success. Esto valida publicación, no QA UX.
+- No existe una lista Beta independiente en documentos/gestion; Plan_QA_visual_UX101.md es la matriz activa.
+- QA navegador real, teclado y lector de pantalla siguen pendientes por ausencia de entorno autorizado; Chromium local bloqueado según Consolidacion_prioridades_UX.md.
