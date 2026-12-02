@@ -442,3 +442,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldo:** contenido exacto previo de assets/css/style.css conservado para comparación; blob 0da2d27279463351894c93e0ebb66f84249e75ae.
 - **Cambio:** media query min-width:851px para presentar el índice como layout de dos columnas, sidebar sticky visible, altura máxima con scroll y ocultar el toggle en escritorio. En móvil permanece el panel desplegable existente.
 - **Estado:** implementación CSS inicial; pruebas de navegador desktop/móvil y comparación inversa pendiente.
+
+
+### Resultado MAN-UX-NAV-INDEX-001 — Code Review estático
+- **Estado:** implementación CSS y revisión estática completadas; QA visual en navegador pendiente.
+- Diff del commit 3701611cfe381638eb5b58170d3ce4d8d533b7e7: únicamente ocho líneas añadidas al final de assets/css/style.css; prefijo previo idéntico al respaldo (14,061 caracteres). No cambia JS, HTML, reglas móviles ni estilos de módulos.
+- **Pruebas:** balance de llaves CSS PASS; breakpoint >=851px PASS; grid de dos columnas PASS; sidebar display:block y sticky PASS; toggle oculto en escritorio PASS; reglas de drawer móvil preservadas PASS; index.html contiene el sidebar PASS; módulos conservan enlace ../index.html PASS; navigation.js sin cambios.
+- **Code Review:** Blocking 0; Non-blocking 0; Nitpicks 0 en el diff CSS. No se declara prueba visual real ni despliegue.
+- **Pendiente:** verificar visualmente índice y navegación en escritorio/tablet/móvil, especialmente altura del sidebar, scroll interno, ancho del contenido y comportamiento del drawer móvil.
