@@ -1106,3 +1106,12 @@
 - assets/js/image-layout.js aplica float alternado a cada figura individual sin revisar orientación; grupos consecutivos pasan a image-sequence. Las clases se agregan en runtime aunque no estén en HTML fuente.
 - Se corrige el hallazgo previo «clases sin uso»: son dinámicas. El algoritmo no distingue horizontales de verticales/cuadradas y puede interrumpir el flujo de lectura.
 - No se modifica código. Próximo: inventario de proporciones/contexto y rediseño del algoritmo con respaldo y pruebas responsive.
+
+
+### MAN-CP-MAN-UX096-A-IMG-FLOW-IMPLEMENT — algoritmo de orientación
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- `image-layout.js` ahora espera dimensiones y clasifica: cuadrada/vertical ratio <1.25 = float alternado; horizontal >=1.25 = bloque; sin dimensiones = bloque seguro; grupos consecutivos = image-sequence.
+- `style.css` añade solo regla para bloques horizontales/desconocidos. Respaldos exactos comparados; CSS original intacto + 238 caracteres.
+- Pruebas: node --check PASS; simulación DOM PASS (cuadrada, vertical, horizontal, sin dimensiones, secuencia, orden); balance CSS PASS; M1–M10 cargan script.
+- Pendiente: validación semántica manual y QA navegador desktop/tablet/móvil. Tarea sigue abierta hasta revisar los casos con texto fragmentado.
+- Próxima tarea UX096-A: MAN-UX-IMG-HEIGHT-002, auditoría de tamaños uniformes y excepciones.
