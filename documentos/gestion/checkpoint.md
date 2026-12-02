@@ -2377,3 +2377,10 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-STATUS
 - Estado principal de la tarea original actualizado a implementación estática completada; QA visual responsive pendiente. La corrección de la imagen compuesta queda trazada en MAN-UX-IMG-074 como seguimiento de la misma tarea.
 - Commit de sincronización: `d9e61e93842bce8810c75e4f2aad8e08e9f0bb85`.
+
+
+### MAN-CP-MAN-INDICATORS-001-START
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Inicio sobre HEAD previo `f741bff9a9ff0048e946e8581bf724f17854d11a`; commit de registro `e79a8b3a293888494a493d141709392a555b84fb`.
+- Se recupera la siguiente tarea de la secuencia UX097: MAN-UX-INDICATORS-001. Nuevo recurso disponible: `assets/images/EPC_CHECK.png`, 1303 × 539 px, RGBA, SHA blob `611ba93b95f1ba3e7086ea00b5059d7ac1826f16`; muestra el rótulo EPC.
+- M3 §3.1.6, líneas 284–291, es el contexto de verificación de testigos; M7 mantiene por separado el ejemplo de Check Engine/testigo de motor. No se equiparan ambos indicadores.
+- Respaldos M3 `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 `187a7cb13431afa99542eb8617101825ca14d588`. Siguiente: auditoría final y plan de inserción contextual sin diagnóstico ni instrucciones técnicas.
