@@ -59,3 +59,11 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Índice, sidebar, enlaces y anchors funcionan en escritorio y móvil.
 - Los conceptos técnicos son sencillos pero exactos, con fuente oficial por afirmación.
 - Se documentan limitaciones de navegador real, despliegue o compatibilidad cuando no puedan probarse.
+
+
+## Avance UX096-A — auditoría estática de imágenes (2026-12-02)
+- CSS actual: regla global img con max-width:100% y height:auto; .img-container img limita max-height a 340px escritorio y 280px móvil. No establece una altura uniforme real. Excepciones actuales usan max-height:none/360px y portada con reglas propias.
+- warning-icon: 24×24 px. Total 12 iconos warning; deben conservar una regla independiente y el recurso maestro.
+- Inventario M1–M10: 108 img; 96 figuras no-warning y 12 warning. M2=17, M3=33, M4=16, M5=30, M7=10; M6/M8/M10 sin figuras; M1/M9 solo warning.
+- .figure-float/.figure-float-right y .image-sequence existen en CSS pero no se aplican en los diez módulos. Ningún img se detectó anidado dentro de <p>; sin embargo, hay contenedores de imagen intercalados en bloques de texto, y no se ha verificado aún la continuidad semántica de cada párrafo.
+- **Decisión:** auditoría estática inicial completada; no cambiar CSS/HTML hasta clasificar visualmente orientación y contexto. Siguiente: inspeccionar imágenes por módulo, generar inventario orientación/contexto y proponer alturas/anchos por clases semánticas; luego respaldo e implementación mínima.
