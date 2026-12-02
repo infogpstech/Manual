@@ -1038,3 +1038,12 @@
 - Se documenta que el inventario anterior de 12 quedó desactualizado por bloques añadidos después en M2/M5/M6/M8.
 - Sin cambios de HTML/CSS/assets. La recomendación de conexión directa en M2 permanece sin aprobación técnica y bajo revisión OEM.
 - QA visual real pendiente.
+
+
+## 2026-12-02 — MAN-UX-IMG-HEIGHT-002: normalización de dimensiones
+- Archivo: `assets/css/style.css`.
+- Se centraliza la altura de figuras editoriales en `--manual-editorial-image-height:260px`; se conservan ancho automático, ancho máximo y `object-fit:contain`.
+- Se retiran declaraciones duplicadas de altura en reglas específicas de infografías, procedimiento de recepción, identificación, formato de orden e imágenes de encendido; se mantienen límites de ancho y media queries.
+- Iconos de advertencia aumentan de 30px a 34px, con base flex equivalente y ajuste `object-fit:contain`. Se mantienen excepciones para iconos de control remoto, portada y videos.
+- No se modifican HTML ni assets. Code review estático sin bloqueantes; QA visual responsive real pendiente.
+- Commit funcional: `9eb7e1c9b27c529ee2ec98513d455eb9085d17c6`.
