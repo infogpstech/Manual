@@ -55,3 +55,11 @@
 - **M1:** mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m1.html`; commit `093fb66bf2d36169ef6b6b869c69917e0a06c47a`. La corrección del H2 redundante conserva IDs y relación ARIA. QA visual de navegador pendiente.
 - **M2:** barrido estructural de 13 encabezados y 18 imágenes. Sin duplicados de títulos ni encabezados genéricos detectados. Tres alt vacíos corresponden a iconos decorativos de advertencia; se conservan. Sin cambios de código.
 - **Siguiente:** completar auditoría semántica de M1/M2 y continuar el inventario de M3–M10; crear/revisar el mockup responsive de cada módulo.
+
+
+
+### M4 — corrección y mockup inicial
+- Se retiró la frase de texto «Uso de Terminales Remachables» que repetía el título del acordeón 4.3; el texto explicativo se conserva y comienza como párrafo.
+- Se creó el mockup responsive `documentos/gestion/mockups/mockup_editorial_m4.html`.
+- Respaldo HTML: `ffe8b205e182ba7f759c81cc07193dc43b168252`; commit de corrección: `59b27cb4c9ed8df26bcab13aa68496a489beaa61`; mockup: `d5b9b615a38c1d4a81af61396d528387c8db9939`.
+- No se han eliminado imágenes ni se ha declarado equivalencia visual. QA de navegador pendiente.
