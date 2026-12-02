@@ -1662,3 +1662,12 @@
 - Filtro de títulos detecta los encabezados «Referencias visuales…» de M3. src repetidos en M2/M3/M5 son iconos de advertencia, no duplicados de contenido.
 - Duplicados visuales entre archivos distintos, brillo/contraste y mockups por módulo no se consideran validados.
 - Siguiente: cotejo visual de formularios M3, mapa de imagen→paso y mockup M3 desktop/móvil; luego mockups M1–M10.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-HTML
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Implementación HTML confirmada en commit e19e7ed3174021e52a2df11cabbea57ae3e3c857.
+- M3 §3.1.6: se eliminaron los dos encabezados genéricos de galería; se reordenaron los pasos de identificación, preparación y encendido y se integraron las imágenes originales junto a las instrucciones relacionadas.
+- Respaldo HTML exacto previo: e824064f4badf9eecc31262de9cd7dac9ba65631. No se eliminaron ni sustituyeron archivos de imagen.
+- Siguiente: aplicar excepción CSS responsive para el formulario y la infografía de recepción; actualizar registros y pruebas.
