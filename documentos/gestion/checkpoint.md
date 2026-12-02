@@ -2029,3 +2029,10 @@
 - M2: redundancia verbal eliminada; capitalización y jerarquía H2/H3/H4 corregidas para unidades activas, GV300, modelos y configuración estándar de 2.3.1.
 - Validación estática: imágenes/rutas e IDs preservados; número de headings sin cambios. No se modifican pinouts, voltajes, conexiones ni procedimientos eléctricos.
 - QA navegador pendiente. Commit: pendiente de confirmación.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-M2-REVIEW
+- Fecha: 2026-12-02. Commit funcional: 8097878ffb145fdaa242578e0456887f5a8e5273.
+- Code Review estático favorable; M2 conserva jerarquía H2/H3/H4 consistente y M1 título SMS corregido. Imágenes/rutas/IDs preservados.
+- No hubo runs de GitHub Actions ni status checks publicados; QA navegador pendiente. No se modificó contenido técnico.
+- Próxima etapa: auditoría semántica M4–M7 y revisión de mockups existentes.

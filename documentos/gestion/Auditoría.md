@@ -4299,3 +4299,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M2: se elimina la repetición «nuevas instalaciones en instalaciones nuevas»; se normaliza «Unidades en uso»; «Funcionalidades», «Serie GV300», «Modelo GV58LAU» y «Modelo GV75W» pasan a H3 bajo el grupo H2; «Identificación de etiquetas GV300LAU y GV300W» pasa a H4 bajo Serie GV300; «Configuración de instalación estándar» pasa a H4 dentro de 2.3.1.
 - Respaldos exactos previos (blobs no versionados): M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec.
 - Pruebas estáticas: imágenes/rutas e IDs sin cambios en ambos módulos; número de encabezados conservado; contenido eléctrico, pinouts, voltajes y conexiones no modificados.
+
+
+## MAN-UX-EDITORIAL-001 — revisión de implementación M1–M2 (2026-12-02)
+- Code Review estático del commit 8097878ffb145fdaa242578e0456887f5a8e5273: cambios limitados a texto editorial M1/M2 y registros; imágenes, rutas e IDs conservados; número de encabezados sin cambios.
+- M2: la jerarquía queda H2 «Unidades en uso», H3 para funcionalidades/serie/modelos, H4 para etiquetas de GV300 y configuración estándar dentro de 2.3.1. No hay saltos de nivel dentro de estos bloques.
+- GitHub Actions push: sin runs asociados; status checks sin estados publicados. QA de navegador pendiente. No se modifican pinouts, voltajes ni procedimientos.

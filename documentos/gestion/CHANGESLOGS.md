@@ -1215,3 +1215,8 @@
 - M2: eliminación de frase redundante y normalización de jerarquía de encabezados H2/H3/H4.
 - Respaldos exactos: M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec (blobs no versionados).
 - Pruebas estáticas: imágenes, rutas e IDs conservados; número de headings sin cambios; contenido técnico no modificado. QA navegador pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / Code Review M1–M2
+- Commit revisado: 8097878ffb145fdaa242578e0456887f5a8e5273. Code Review estático favorable, sin bloqueantes.
+- Jerarquía M2 normalizada; imágenes, rutas e IDs conservados. GitHub Actions/status checks no publicaron ejecuciones/estados. QA navegador pendiente.

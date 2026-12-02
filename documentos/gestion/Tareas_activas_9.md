@@ -143,3 +143,10 @@
 - M2: frase redundante corregida; capitalización normalizada; jerarquía H2/H3/H4 reorganizada en unidades activas, serie GV300, modelos y configuración estándar de 2.3.1.
 - Respaldos exactos previos: M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec (blobs no versionados).
 - Pruebas estáticas: rutas de imagen e IDs preservados; conteo de headings sin cambios; ningún pinout, voltaje o procedimiento eléctrico fue alterado. QA navegador pendiente.
+
+
+### MAN-UX-EDITORIAL-001 — Code Review M1–M2 (2026-12-02)
+- Commit funcional: 8097878ffb145fdaa242578e0456887f5a8e5273.
+- Code Review estático favorable, sin bloqueantes: estructura H2/H3/H4 consistente en M2; texto M1 corregido; imágenes, rutas e IDs preservados.
+- GitHub Actions push: sin runs asociados; status checks no publicados. QA de navegador pendiente.
+- M1/M2 quedan implementados en alcance editorial estático. Siguiente: auditoría semántica M4–M7 y revisión de mockups existentes.
