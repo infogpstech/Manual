@@ -1329,3 +1329,9 @@
 - 195 referencias locales en index y M1–M10; 0 rutas rotas y 0 fragmentos cruzados sin destino.
 - 0 IDs duplicados; 38/38 acordeones con type=button y panel identificado; ARIA dinámico confirmado en main.js.
 - Sin cambios de código. QA navegador/teclado/lector pendiente.
+
+
+## 2026-12-02 — inspección visual de activos M3/M4/M7 y logos no referenciados
+- Siete imágenes web inspeccionadas individualmente; tres alt mejorados (M3 21/22, M4 empalmes_3). Los demás alt se consideran adecuados.
+- Duplicado binario M4/M7 confirmado por SHA; ambas rutas conservadas. Dos logos Tracklink no referenciados se mantienen; no se borran activos.
+- La comparación coaxial/fibra del PDF fuente no tiene equivalente web; queda pendiente de autorización de reutilización.

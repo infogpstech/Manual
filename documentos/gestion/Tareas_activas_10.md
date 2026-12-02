@@ -36,3 +36,10 @@
 - M8: rótulo 8.3 confirmado únicamente como botón acordeón; no se duplica dentro del panel. Sin cambios productivos.
 - MAN-UX-RECEPTION-012: Code Review independiente PASS; Pages run 46899989411 SUCCESS. La implementación M3 queda cerrada en alcance editorial estático; Smart Key permanece bloqueado y QA navegador pendiente.
 - UX101 sigue abierta exclusivamente por QA visual/teclado/lector de pantalla y cotejo de medios restantes; no marcar como cerrada.
+
+
+## MAN-UX-IMG-073 — resolución de alt y activos no referenciados (2026-12-02)
+- Inspección visual individual de los siete recursos antes señalados completada. Los siete tenían alt no vacío; se mejoran M3 imágenes 21/22 y M4 empalmes_3 para describir elementos visibles con mayor precisión.
+- Duplicado binario confirmado: M4 `m2_uso_de_terminales_remachables_2.png` y M7 `m2_configuracion_del_relee_4.png` comparten SHA `5a9a5f992da4bab600eced5a6e48d886cb6a952b`; se mantienen ambas rutas, no se elimina.
+- Dos activos no referenciados son variantes del logo Tracklink; se conservan por posible uso histórico.
+- Figura comparativa coaxial/fibra de PDF p.35 no tiene equivalente en M5; importación pendiente de autorización de reutilización. No se modifica contenido eléctrico.

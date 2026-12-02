@@ -4426,3 +4426,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Diff `45ae8d9702acdcc3108cf758a584823679122126` revisado: únicamente tres fragmentos de texto en M3 (identidad, discrepancias, posición de transmisión) y registros; sin cambios en CSS/JS, imágenes, formularios, IDs ni Smart Key.
 - Comparación contra respaldo M3 `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS. Verificación estática: 16 IDs, 0 duplicados; div 62/62; p 28/28; ul 4/4; requisitos año/VIN, detener/reportar y neutral/P presentes.
 - GitHub Pages run `46899989411`: build SUCCESS, deploy SUCCESS y report-build-status SUCCESS. QA visual de navegador/teclado sigue pendiente.
+
+
+### MAN-UX-IMG-073 — inspección visual y resolución de alt (2026-12-02)
+- Se abrieron visualmente los siete recursos web antes señalados: M3 `m1_inspeccion_de_vehiculo_21.png` y `_22.png`; M4 `m2_empalmes_3.png`, `m2_empalmes_6.png`, `m2_uso_de_terminales_remachables_2.png`, `_4.png`, `_7.png`; M7 `m2_configuracion_del_relee_4.png`.
+- En HEAD `df928a23e7941795c5f7f8c785936ddde55b53d6` todos los siete ya tenían alt no vacío; se mejoran tres descripciones para enumerar elementos visibles sin depender del texto incrustado: M3 imágenes 21/22 y M4 empalmes_3. Las otras descripciones se consideran adecuadas tras inspección.
+- `m2_uso_de_terminales_remachables_2.png` (M4) y `m2_configuracion_del_relee_4.png` (M7) son idénticos a nivel binario: Git blob SHA `5a9a5f992da4bab600eced5a6e48d886cb6a952b`. Se conservan ambos nombres/rutas por su uso contextual; no se elimina ningún recurso. La imagen contiene una nota específica de L200; el alt no reproduce pinouts.
+- Activos sin referencia HTML: `intro_manual_borrador_i_1.png` (logo Tracklink cuadrado, SHA `5fa839ee32a4824a3bf0deff6cd08198eee15549`) y `tracklink_logo.png` (logo Tracklink horizontal, SHA `edb1904e3faba5bbe11601f6a2dd030dad4ce012`). Son variantes distintas, no duplicados; se conservan por posible uso de marca/documentación histórica. No borrar.
+- Cotejo visual de fuente: PPTX de preinstalación, diapositivas 6/8/9, y PDF pp. 33–36. M5 `_7` es arnés con conductores expuestos; `_9` conector amarillo; `_10` cables entrelazados. Ninguno es la comparación coaxial/fibra del PDF p.35. La figura comparativa sigue sin equivalente web y queda pendiente de autorización de reutilización; no se importa en esta fase.
+- Estado: alt de los siete recursos verificados y completos; 3 mejorados. Warning icons con `alt=""` permanecen decorativos correctamente.

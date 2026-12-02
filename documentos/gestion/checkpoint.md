@@ -2246,3 +2246,13 @@
 - Toggles de navegación en 10/10 módulos e index mantienen aria-controls/aria-expanded. Sin cambios de código.
 - GitHub Pages run 46992005227 para HEAD base: SUCCESS. No sustituye QA visual.
 - QA real de teclado/lector/consola/responsive pendiente por navegador autorizado. main no se modifica.
+
+
+### MAN-CP-MAN-UX-IMG-073-VISUAL-ALT-REVIEW
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `df928a23e7941795c5f7f8c785936ddde55b53d6`.
+- Respaldos exactos de producción: M3 blob `b3a0307cbd330d101fb39d994cfe64f156977a11`; M4 blob `e4eb7233b3241049a34a503a7aac3f571be8048d`.
+- Se inspeccionaron visualmente siete imágenes; se mejoraron alt de M3 21/22 y M4 empalmes_3. Resto de alt adecuados; warning icons alt vacío decorativo.
+- Duplicado binario M4/M7: SHA `5a9a5f992da4bab600eced5a6e48d886cb6a952b`; se conservan rutas contextuales sin borrar.
+- Logos no referenciados: variante cuadrada SHA `5fa839ee32a4824a3bf0deff6cd08198eee15549`; horizontal SHA `edb1904e3faba5bbe11601f6a2dd030dad4ce012`. Se conservan.
+- Figura coaxial/fibra de PDF p.35 sin equivalente web; no se importa sin autorización. No se alteran pinouts, voltajes, conexiones ni procedimientos.
+- Commit de código/documentación: pendiente de creación.
