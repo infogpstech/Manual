@@ -3926,3 +3926,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Preservación:** no cambian el ID de video, el título accesible, la URL `youtube-nocookie.com`, carga diferida, permisos de iframe, reglas CSS ni contenido técnico. Los otros tres reproductores permanecen intactos.
 - **Commit:** `9377bb99421f03d5d6035aac343d96128d0ea430`.
 - **Resultado:** corrección puntual de marcado registrada. Validación HTML integral y QA visual de navegador desktop/móvil pendientes; la disponibilidad del video y la posibilidad de embed no se han comprobado.
+
+
+## Barrido estático de marcado M1–M10 tras corrección M7 (2026-12-02)
+- Se revisaron los diez archivos `modulos/modulo1.html` a `modulo10.html` después del ajuste del reproductor M7.
+- Resultado: etiquetas `div` balanceadas en los diez módulos; pila de etiquetas no vacía = 0; anidación de `div` dentro de `p` = 0; IDs duplicados = 0.
+- Conteo de div por módulo (apertura/cierre): M1 12/12, M2 47/47, M3 62/62, M4 39/39, M5 61/61, M6 19/19, M7 36/36, M8 12/12, M9 11/11, M10 15/15.
+- El análisis excluyó comentarios y bloques script/style para evitar interpretar contenido fuente como marcado. Es una comprobación estática de anidación básica, no reemplaza un validador HTML5 ni pruebas interactivas.
+- Resultado PASS dentro del alcance descrito; QA visual y accesibilidad de navegador pendientes.
