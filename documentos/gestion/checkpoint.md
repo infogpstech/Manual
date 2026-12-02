@@ -1402,3 +1402,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de changelog registrado: `6958ebf988bc778dd183edd6efea1a22cbefaa1d`.
 - Se conserva la distinción entre Actions SUCCESS, Code Review estático y QA visual pendiente.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-PLAN
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de plan registrado: `a651bff919e35f3f37b964c3cded9beb0ae257c9`.
+- Auditoría de brechas visuales completada para M1/M6/M8/M9/M10; se autoriza solo reutilizar en M6 el asset existente de herramientas plásticas, sin crear archivos nuevos.
