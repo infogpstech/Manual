@@ -2052,3 +2052,17 @@
 - M5 repeticiones «Uso correcto»/«Precauciones» son patrones intencionales. M4/M5/M7 necesitan ampliar mockup y corregir títulos/nomenclatura señalados.
 - M7 prueba invasiva de corte de cable permanece P0 bloqueada hasta aprobación OEM/técnica; no se modifica.
 - No se modificó código ni activos. Próximo: ampliar mockups M4/M5/M7 y aplicar correcciones editoriales no técnicas.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M5-M7-MOCKUP-BACKUPS
+- Respaldos exactos previos no versionados de mockups: M4 60dadcf511dce601921bf36c19119990e290ffd0; M5 1ac1e5dc89654677f8746493c7801284b9065777; M7 de073192e22d36ec17860a1a909bcb7e4cb54ea0.
+- Los respaldos se conservan como blobs Git no referenciados; no se agregan como archivos al árbol de trabajo.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M5-M7-MOCKUP-COVERAGE
+- Fecha: 2026-12-02. Se amplían los mockups M4, M5 y M7 con las referencias de imagen que faltaban, ubicadas en sus secciones temáticas. Se alinean los alt existentes con los textos descriptivos del HTML fuente.
+- M4: se incorporan recursos de empalmes y terminales remachables.
+- M5: se agregan imágenes de probador, cutter, herramientas, protección personal y prevención de cortocircuitos.
+- M7: se agregan diagramas de relé, recursos Sleep Mode, imagen de motocicleta y testigo de motor.
+- M6 no se modifica. No se altera HTML productivo ni se eliminan binarios. Validación automatizada completa pendiente del siguiente paso.
+- Respaldos exactos: M4 60dadcf511dce601921bf36c19119990e290ffd0; M5 1ac1e5dc89654677f8746493c7801284b9065777; M7 de073192e22d36ec17860a1a909bcb7e4cb54ea0.
