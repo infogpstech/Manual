@@ -1,7 +1,7 @@
 # MAN-UX-EDITORIAL-001 — continuación UX101: cobertura de mockups M2/M4
 
 - Fase: UX101 — implementación editorial delimitada.
-- Estado: auditoría completada; implementación pendiente.
+- Estado: implementación de mockups completada; QA estática PASS; QA navegador pendiente.
 - Rama: redesign/manual-ux-2026-11-30.
 - HEAD base: 876863b47d75767587967b9b0c33860d0fc1c049.
 - Auditoría: documentos/gestion/Auditoria_UX101_M2_M4.md.
@@ -21,3 +21,12 @@
 - Respaldos exactos de la versión previa: M2 68d88a35243621e10ffe850a74137879943b9364; M4 27964f54d8c5526c9f0516feb2761e3404fb9bc9.
 - Sin cambios en HTML productivo ni contenido OEM. Code Review estático sin bloqueantes.
 - Siguiente: completar QA visual real, teclado/lector de pantalla en entorno autorizado; conservar P0 M7 y caso 1 M9 bloqueados.
+
+
+## Resultado de implementación C2 — 2026-12-02
+- M2 mockup: apartados 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono incorporados; jerarquía 2.3 H2, 2.3.1–2.3.3 H3 y subsecciones H4.
+- M4 mockup: distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5 incorporados.
+- QA estática PASS: 15/15 imágenes por módulo, 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados, estructura balanceada y responsive.
+- Code Review estático PASS. Sin cambios en módulos productivos ni procedimientos OEM.
+- QA navegador, teclado y lector de pantalla pendiente por falta de entorno autorizado. Mantener UX101 abierta hasta completar.
+- Referencias: commits 16ab40a7516e67136a3d979403034139d103afb5, 18ac1b565cfc5a942e412960a128ef3ded229b95, 23295b4b2b2b123d4da5ea7d641363833e486dcc y 92c0e33513b42ba1c9f81edf6281613d49134c98.

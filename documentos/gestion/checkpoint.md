@@ -2221,3 +2221,9 @@
 - No existe lista Beta independiente en documentos/gestion; Plan_QA_visual_UX101.md es la matriz de pruebas activa.
 - QA navegador real, teclado y lector de pantalla pendiente. Chromium local está bloqueado por política organizacional; no se elude.
 - Siguiente: entorno autorizado para QA responsive y accesibilidad; mantener bloqueos P0 M7 y caso 1 M9 hasta evidencia técnica.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-ACTIVE-TASK-REGISTER-SYNC
+- Fecha: 2026-12-02. Se sincroniza Tareas_activas_10.md con el resultado de C2: implementación M2/M4 completada y QA estática PASS; navegador/teclado/lector de pantalla pendiente.
+- Referencias de implementación/verificación: 16ab40a7516e67136a3d979403034139d103afb5, 18ac1b565cfc5a942e412960a128ef3ded229b95, 23295b4b2b2b123d4da5ea7d641363833e486dcc, 92c0e33513b42ba1c9f81edf6281613d49134c98.
+- Pages run 46991525030 (commit 92c0e335) success. main sigue sin cambios; GitHub informa protected=false, registrado en MAN-GOV-002.
