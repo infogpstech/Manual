@@ -1594,3 +1594,16 @@ La revisión es dirigida a los procedimientos de mayor riesgo y no representa ap
 navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 y crea los enlaces del índice hacia el módulo correcto. Las tres páginas incluyen retorno a ../index.html. style.css, main.js, navigation.js e image-layout.js existen en las rutas relativas inspeccionadas. El recurso warning_icon.png es binario y no puede comprobarse mediante fetch de texto; no se clasifica como ausente.
 
 **Estado:** no se encontró anchor roto ni motivo estático para modificar el código. La validación real de navegador, teclado, foco, lector de pantalla y carga de recursos permanece pendiente.
+
+
+
+### MAN-SRC-011-G — recuperación segura M8–M10 (2026-12-02)
+| Fuente / requisito | Destino | Estado actualizado | Evidencia / límite |
+|---|---|---|---|
+| Parte VII — flujo inicial de diagnóstico | M8 §19 | **Implementado en alcance no invasivo** | Seis pasos: confirmar síntoma, inspección visual, observar indicadores, consultar monitoreo, determinar origen y derivar a procedimiento autorizado. |
+| Parte VII — síntomas frecuentes | M8 tabla diagnóstica | **Implementado en alcance no invasivo** | Ocho síntomas: sin GPS, no reporta, vehículo no enciende tras bloqueo, accesorio, movimiento con vehículo apagado, botón de pánico, descarga de batería y relé con zumbido. Las primeras verificaciones no autorizan intervenir circuitos. |
+| Parte VII — fusibles, relés, restauración, medición de corriente y batería | M8 | **Excluido / bloqueado P0** | No se publican procedimientos ni valores de consumo/medición; requieren revisión técnica/OEM y procedimiento aprobado. |
+| Parte VI §6.5.6 — vehículos no aptos y modelos restringidos | M9 | **Criterios generales implementados; lista específica no generalizada** | Evaluación de factibilidad, separación ubicación/bloqueo y suspensión por falta de documentación. Los modelos requieren año/versión/mercado y validación. |
+| Particularidades VAG, Toyota/Lexus y BMW/Mini | M10 | **Normalizado con cautelas OEM** | Afirmaciones no respaldadas sustituidas por consulta de documentación oficial por modelo/año/versión; no se añaden tiempos ni comportamientos universales. |
+
+**Referencias de implementación:** M8 commit 16fc2c17847c038eb76d9da43443361f0fa00438; M9 commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe; M10 commit 5828ffa0c760f8d182377117331f84cae02bf0d3. La recuperación editorial segura se considera implementada; la validación de navegador y los procedimientos OEM continúan pendientes.

@@ -892,3 +892,12 @@
 - M8/M9/M10 pasan revisión estática de anchors/IDs; no se justificó cambio de código.
 - QA real de navegador, teclado, foco y lector de pantalla sigue pendiente.
 - Siguiente prioridad de MAN-SRC-011: continuar la trazabilidad de periféricos y contenido faltante M8–M10, manteniendo procedimientos eléctricos sujetos a validación OEM.
+
+### MAN-CP-MAN-SRC-011-G-CLOSE — recuperación segura M8–M10
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: f560a02d375f815758e18500371ca33626a74634.
+- M8: flujo de seis pasos y ocho síntomas no invasivos, commit 16fc2c17847c038eb76d9da43443361f0fa00438.
+- M9: evaluación de factibilidad, separación de ubicación/bloqueo y suspensión, commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+- M10: afirmaciones no respaldadas sustituidas por cautelas OEM, commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
+- Matriz actualizada. Recuperación editorial segura completada; valores de medición, batería, fusibles, relés, cortes y procedimientos OEM permanecen bloqueados. QA de navegador pendiente.
+- MAN-SRC-011-G completada en alcance editorial seguro.
+- Commit de actualización: se registra en el checkpoint documental siguiente.

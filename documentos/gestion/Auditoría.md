@@ -3401,3 +3401,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M10: se sustituyen afirmaciones no respaldadas sobre VAG, Toyota/Lexus y BMW/Mini por cautelas de consulta OEM por modelo/año/versión.
 - Commits: M8 16fc2c17847c038eb76d9da43443361f0fa00438; M9 61ba35d91de85e16a7cd24e0879c18119f8aeafe; M10 5828ffa0c760f8d182377117331f84cae02bf0d3.
 - **Resultado:** recuperación editorial segura completada para el alcance autorizado. Valores, mediciones, pinouts y procedimientos técnicos permanecen bloqueados por OEM. QA real de navegador pendiente.
+
+### MAN-SRC-011-G — resultado de reconciliación M8–M10
+- Se confirma cobertura segura implementada en M8/M9/M10 mediante commits ya registrados.
+- M8 no incorpora procedimientos eléctricos invasivos; M9 suspende cuando falta método autorizado; M10 no generaliza comportamientos por fabricante.
+- Los procedimientos detallados de diagnóstico eléctrico/batería, valores de consumo y modelos específicos permanecen bloqueados.
+- La matriz se actualiza con estados actuales. Sin cambios de código.

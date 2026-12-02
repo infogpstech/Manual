@@ -112,3 +112,8 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **M10:** MAN-UX-EDT-145 elimina afirmaciones específicas no respaldadas sobre VAG/Toyota-Lexus/BMW-Mini y remite a documentación OEM por modelo/año/versión. Commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
 - **Límites:** no se trasladan valores de consumo/corriente, pinouts, fusibles, relés, cortes, restauración de circuitos ni procedimientos de batería. Se mantiene bloqueada la validación técnica OEM.
 - **Plan:** documentos/gestion/Plan_implementacion_UX086.md.
+
+### Resultado MAN-SRC-011-G — M8/M9/M10
+- Recuperación editorial segura confirmada: M8 triage de seis pasos y ocho síntomas no invasivos; M9 evaluación de factibilidad y suspensión; M10 cautelas OEM en vez de afirmaciones no respaldadas.
+- Se excluyen valores de corriente/consumo, pruebas en serie, fusibles, relés, cortes, restauración de circuitos y procedimientos de batería sin revisión técnica/OEM.
+- **Estado:** alcance editorial seguro completado; procedimientos técnicos y QA de navegador permanecen pendientes.
