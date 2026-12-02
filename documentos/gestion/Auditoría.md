@@ -4187,3 +4187,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Redundancia detectada:** acordeón «10.4. Glosario de Términos y Conceptos Claves» seguido por H3 «10.4.1. Términos y Conceptos Claves»; y acordeón «10.5. Control documental y versiones» seguido por H3 «10.5.1. Control documental». Los H3 repiten el título inmediato del acordeón.
 - **Acción:** retirar los dos H3 redundantes y conservar el contenido, IDs no afectados (los H3 no tienen ID).
 - La ausencia de imágenes se registra como condición actual, no como defecto: el módulo es principalmente textual y contiene tablas/definiciones.
+
+
+
+### Resultado de implementación — M10
+- Se retiraron los dos H3 que repetían inmediatamente los títulos de los acordeones 10.4 y 10.5.
+- Se conservaron las definiciones del glosario, la tabla de versiones y la estructura de navegación.
+- Mockup responsive agregado: `documentos/gestion/mockups/mockup_editorial_m10.html`.
+- Respaldo HTML previo: `99aef2dfa1fc4fa4e4fea3572b813354b007e3dd`; commit de corrección: `2414e78782f7663cfee386356fd4d883591958d6`.
