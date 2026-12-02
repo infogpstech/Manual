@@ -1439,3 +1439,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de plan registrado: `2f255051c41722d888277a22cd313aa3287eec47`.
 - UX096 refleja el resultado estático de M6 y los pendientes visuales restantes.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-CLOSE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de changelog registrado: `e56fda87e827620da1e6e02e5932906148a12301`.
+- MAN-UX-IMG-GAPS-001: auditoría inicial completada e integración segura M6 realizada; QA visual y recursos restantes pendientes.
