@@ -2706,3 +2706,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Verificación estática: frase de comunicación presente, 15 IDs únicos, 0 duplicados, HTML balanceado (114/114); sin cambios de imágenes, estructura, CSS, JS o navegación.
 - Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks.
 - QA real de navegador y Beta no ejecutados; quedan para fase global final.
+
+
+### MAN-UX-AUD-032 — cotejo de inspección visual interior y secuencia de recepción
+- Archivo: modulos/modulo3.html, entre «4. Aproximación Inicial con el Cliente» y «Procedimiento estándar de Inspección».
+- Fuente primaria: Manual Borrador.pdf, página impresa 26, sección 4. Se revisó también la secuencia visual de páginas 24–32.
+- Omisiones confirmadas: ocho componentes del habitáculo (tablero de instrumentos; paneles/cubiertas plásticas; empaques de puertas; asientos/alfombrado; consola central/revestimientos; tapicería del techo; palanca de cambios; parabrisas interior); registro de pertenencias visibles (dispositivos electrónicos/accesorios, carteras/billeteras/objetos personales, herramientas/otros artículos); y evidencia fotográfica obligatoria de anomalías, daños o faltantes en la orden.
+- M3 ya contiene parte de la identidad del vehículo, aseguramiento del área, encendido, testigos, funciones, revisión física interior/exterior y comunicación de resultados. No duplicar esos bloques.
+- Hallazgo de secuencia: la sección fuente 4 está ausente entre la aproximación inicial y el procedimiento estándar. Por tanto, la sección nueva debe ser el ordinal principal 5; el procedimiento estándar y los encabezados posteriores vuelven a 6–9. La numeración 1–8 creada por MAN-UX-EDT-147 fue prematura y se corrige aquí con nueva evidencia documental.
+- La fuente incluye una infografía de inspección interior (image17); no se confirma licencia/autoría ni se dispone de carga binaria verificable para publicarla en este commit. Se implementará el contenido textual fiel, dejando la figura como pendiente explícito.
+- Riesgo: confundir inspección visual previa con la revisión física interior posterior (PDF p.30). Mantener ambas etapas diferenciadas.

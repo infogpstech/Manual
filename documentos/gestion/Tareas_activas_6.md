@@ -43,7 +43,7 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 
 ## MAN-UX-EDT-147 — corregir la secuencia de secciones de recepción e inspección en M3
 - **Fase:** UX042 — consistencia editorial y navegación semántica de M3.
-- **Estado:** implementación y Code Review estático completados; QA responsive/teclado global pendiente.
+- **Estado:** cambio inicial implementado y revisado; ajuste posterior requerido por hallazgo de sección fuente 5 omitida (MAN-UX-AUD-032).
 - **Alcance:** normalizar únicamente los ordinales de los encabezados principales: «6. Procedimiento estándar de Inspección» a «5»; «7. Inspección Física del Interior» a «6»; «8. Inspección Física del Exterior» a «7»; «9. Comunicación de Resultados» a «8».
 - **Restricciones:** no reordenar bloques ni modificar contenido, IDs o imágenes; actualizar data-toc-label en paralelo con el ordinal visible, CSS, JS o navegación.
 - **Criterios de aceptación:** secuencia principal 1–8 sin saltos; texto de encabezados, IDs y etiquetas de navegación conservados salvo los ordinales visibles y sus valores data-toc-label; 0 IDs duplicados; HTML balanceado; comparación inversa limitada a cuatro ordinales; Code Review sin blocking issues.
@@ -51,5 +51,5 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Plan:** documentos/gestion/Plan_implementacion_UX042.md.
 - **Dependencia:** MAN-UX-RECEPTION-IMG-009 sigue abierta por derechos de uso y carga binaria; no bloquea esta corrección editorial independiente.
 
-- **Resultado:** los cuatro ordinales y sus cuatro data-toc-label quedan alineados; comparación inversa PASS, secuencia h2 1–8, 0 IDs duplicados, HTML balanceado y Code Review favorable.
+- **Resultado inicial:** los cuatro ordinales y sus data-toc-label se alinearon a 1–8 y pasaron revisión estática. **Corrección posterior:** el cotejo de PDF pp.24–32 confirma que falta la sección fuente 4 «Protocolo de inspección visual interior»; al incorporarla como sección 5, los encabezados actuales deben restituirse a 6–9. La corrección se ejecuta dentro de MAN-UX-AUD-032; este registro no se elimina.
 - **Commit funcional:** `9d092019a8a1c71effbcd73e6a1bdf51f00b4f12`.

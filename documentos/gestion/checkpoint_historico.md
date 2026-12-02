@@ -1928,3 +1928,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - GitHub Pages y navegador real pendientes.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-159 — build Pages M10
+- GitHub Pages run 46743132684: build/deploy SUCCESS para commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
+- M10: afirmaciones sin respaldo sustituidas por cautelas generales OEM; despliegue exitoso.
+- Prueba real responsive/teclado pendiente.
+
+

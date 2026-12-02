@@ -729,3 +729,5 @@
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX044.md, checkpoint.md | MAN-UX-AUD-036 | Se añade la instrucción de comunicar anomalías eléctricas al cliente/superior/encargado y registrarlas en la orden, conforme a PDF p.28; comparación inversa y Code Review PASS. |
 
 | 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-036-CLOSE | Se registra el commit funcional a7c27eb4aca5be5fa9ee2c3921654737acce461a y se mantiene checkpoint.md en 30 registros recientes. |
+
+| 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-032/, Auditoría.md, Tareas_activas_4.md, Tareas_activas_6.md, Plan_implementacion_UX045.md, checkpoint.md | MAN-CP-UX-AUD-032-START / MAN-UX-AUD-032 | Inicio de recuperación de la inspección visual interior de PDF p.26; se confirma sección principal 5 omitida y se documenta la corrección de la numeración previa de MAN-UX-EDT-147. Respaldo exacto creado. |

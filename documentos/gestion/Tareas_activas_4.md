@@ -94,9 +94,12 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-032 — completar inspección visual interior y evidencia fotográfica
-- Fuente: `Modulo 1.pdf`, página impresa 26, apartado 4 e infografía.
-- M3 no cubre como control previo los ocho componentes enumerados, las pertenencias visibles del cliente ni el registro fotográfico obligatorio de anomalías/daños/faltantes en la orden.
-- Diferenciar inspección visual inicial de revisión física posterior; incorporar lista y evidencia fotográfica tras cotejar la secuencia completa. Sin cambios funcionales en esta fase.
+- Fuente primaria: Manual Borrador.pdf, página impresa 26, sección 4 e infografía; contexto de secuencia contrastado con páginas 24–32.
+- M3 omite el control previo de ocho componentes del habitáculo, el registro de pertenencias visibles del cliente y la obligación de documentar anomalías/daños/faltantes en la orden con evidencia fotográfica.
+- Alcance: insertar una sección principal 5 «Protocolo de Inspección Visual Interior del Vehículo» después de «Aproximación Inicial con el Cliente» y antes del procedimiento estándar; incluir los ocho componentes, pertenencias y registro fotográfico. Mantener separada la revisión física interior posterior.
+- La sección nueva recupera el ordinal 5 omitido. Por ello, los encabezados existentes que MAN-UX-EDT-147 había renumerado a 5–8 deben volver a 6–9, con sus data-toc-label alineados. La comparación de fuente completa demuestra que el 5 no debía eliminarse, sino incorporarse.
+- No publicar la infografía fuente image17 sin confirmación de derechos y un flujo de carga binaria verificable; el contenido textual se implementa sin duplicar recursos.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## MAN-UX-AUD-033 — completar inspección física exterior

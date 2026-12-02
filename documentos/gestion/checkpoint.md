@@ -1,11 +1,5 @@
 
 
-### MAN-CP-UX-AUD-159 — build Pages M10
-- GitHub Pages run 46743132684: build/deploy SUCCESS para commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
-- M10: afirmaciones sin respaldo sustituidas por cautelas generales OEM; despliegue exitoso.
-- Prueba real responsive/teclado pendiente.
-
-
 ### MAN-CP-UX-AUD-160 — inicio de precisión de desmontaje M6
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: aa3c1c0a4d2d9bd5b599d1b285cb39f771ddb24b.
 - Tarea MAN-UX-EDT-146 / UX041. M6 §6.2 requiere corregir «fuerza firme y constante» por presión suave, uniforme y gradual.
@@ -270,3 +264,12 @@
 - Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-036 completada en código y revisión estática. QA responsive/teclado real queda para la etapa global.
 - Siguiente: MAN-UX-AUD-032, completar inspección visual interior y evidencia fotográfica cotejando PDF p.26 y M3.
+
+
+### MAN-CP-UX-AUD-032-START — recuperación de sección visual interior omitida
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: dd6ab4e13642dae368bac3c04609daee5bd2f8ad.
+- Fuente PDF pp.24–32 revisada visualmente. PDF p.26 confirma la sección 4 «Protocolo de inspección visual interior», con ocho componentes, pertenencias visibles y registro fotográfico obligatorio.
+- La sección falta en M3; se insertará como nueva sección principal 5 entre aproximación inicial y procedimiento estándar. Los encabezados existentes vuelven a 6–9; la numeración 1–8 aplicada por MAN-UX-EDT-147 se corrige por evidencia fuente nueva.
+- MAN-UX-AUD-032 existente se amplía; no se crea ID duplicado. La infografía image17 queda pendiente por derechos y carga binaria.
+- Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-032/modulos__modulo3.html. Plan UX045 y auditoría registrados. Sin cambios de código en este commit.
+- Siguiente: insertar la sección 5, restituir encabezados 6–9 y validar el contenido y la comparación inversa.
