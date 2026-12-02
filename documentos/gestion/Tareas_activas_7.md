@@ -548,7 +548,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-LOCK-001 — iconos pequeños de cierre y apertura de seguros
-**Estado:** auditoría completada; integración bloqueada por disponibilidad de los PNG originales.
+**Estado:** implementación estática completada; QA visual responsive pendiente.
 
 - **Auditoría M1–M10:** las menciones que realmente instruyen pulsar un botón del control remoto se localizan en M7: §16, paso 5 (cierre, dos pulsaciones) y el párrafo de Nota técnica adicional (apertura, dos pulsaciones para desactivar la alarma). M2 describe señales de apertura/bloqueo, M3 registra/verifica funciones y M4 incluye checklist; no ordenan pulsar los botones del control remoto.
 - **Ubicación:** icono de cierre inline junto al texto del paso 5; icono de apertura inline junto a la mención de presionar dos veces apertura. El WebP combinado actual aparece como bloque después de la lista y no reemplaza los iconos inline.
@@ -683,3 +683,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **No incorporado:** lista de modelos específicos con restricción de bloqueo de Parte VI, porque el borrador no aporta año, versión, mercado ni respaldo OEM para cada caso; tampoco se copian instrucciones de corte, relé, bomba, Smart Key o motocicletas.
 - **Pendiente:** cotejo individual de figuras/tablas y validación técnica de los modelos restringidos; mantener procedimientos invasivos bajo las tareas P0.
 - **Siguiente:** auditar el mapa de contexto de imágenes de Partes II–VI y decidir publicar/reutilizar/excluir cada recurso con identidad y ubicación verificadas.
+
+
+### Resultado de implementación MAN-UX-IMG-LOCK-001 — 2026-12-02
+- Los PNG originales ya están disponibles en la rama: `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png`, ambos 385 × 496 px, RGBA. Se conservan sus archivos originales sin recorte ni reconstrucción.
+- M7 §7.2.1 incorpora el icono de cierre junto a la instrucción de doble pulsación; la nota técnica de §7.2.2 incorpora el icono de apertura junto a la instrucción correspondiente.
+- Se conserva `m7_sleep_mode_locks.webp` como referencia visual combinada de Sleep Mode; no se utiliza en lugar de los iconos inline.
+- CSS: nueva clase `.remote-control-icon`, 24 px de alto, ancho automático, proporción conservada, alineación central y contraste sobre fondo neutro oscuro.
+- Respaldo exacto usado para comparación: M7 blob `74e794426bb5c16a39da6c4b5facb50269df5b25`; CSS blob `e1efe44adac3b36d2bd9802852b71079e64ece43`. Los respaldos se mantuvieron en memoria y no se versionaron.
+- QA estática PASS: dos referencias inline correctas, WebP preservado, CSS único, div balanceados y IDs únicos. M7 contiene 2 imágenes nuevas en línea; el resto del inventario de imágenes se conserva.
+- Pendiente: QA visual real en escritorio/móvil y verificación de contraste/legibilidad en navegador. No se declara prueba visual ejecutada.
