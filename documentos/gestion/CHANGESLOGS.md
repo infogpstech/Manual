@@ -771,3 +771,5 @@
 | 2026-12-01 | modulos/modulo7.html, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX051.md, checkpoint.md | MAN-UX-CUT-METHODS-005 | Se añade resumen seguro de cinco métodos en M7, advertencia de relé y criterios de detención; se elimina recomendación genérica de corte de bomba/Main Relay. Procedimientos específicos siguen bloqueados por falta de validación OEM. |
 
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-CUT-METHODS-005-CLOSE | Se registra el commit funcional 5f6f314dd3e39e7ede7aa33df76efa6257e09f35; los procedimientos detallados siguen bloqueados por aprobación técnica. |
+
+| 2026-12-01 | assets/css/style.css, documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-READABILITY/, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX052.md, checkpoint.md | MAN-CP-UX-INTRO-READABILITY-START | Inicio de ajuste de legibilidad responsive de la introducción M1; se verifica que el texto fuente está completo y se crea respaldo exacto de M1/CSS. |

@@ -2829,3 +2829,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - No se publican pines, colores, ubicaciones, pasos de cableado/corte ni pruebas en conductores energizados. Los procedimientos específicos de Parte V quedan bloqueados hasta disponer de diagramas OEM por modelo y aprobación técnica.
 - Comparación inversa contra respaldo exacto: PASS. Verificación estática: 9 IDs únicos, 0 duplicados; HTML balanceado (157/157); las cinco familias, stop conditions y referencia M9 presentes.
 - Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks. No se modifican M9, CSS, JS ni imágenes.
+
+
+### MAN-UX-INTRO-IMG-001 — legibilidad responsive de la introducción M1
+- Se vuelve a comprobar M1 §Introducción contra PDF maestro p.5: los cuatro párrafos completos están presentes en el HTML, antes del primer acordeón, y el texto coincide con la fuente recuperada.
+- El harness Chromium/Playwright previo (1440×1000, 768×1024, 390×844) no detectó recorte, desbordamiento horizontal ni pérdida de texto; sin embargo, el bloque heredaba justificación y una línea de lectura demasiado ancha en escritorio.
+- Mejora propuesta: limitar el ancho del bloque a 90ch, alinear el texto a la izquierda y separar los párrafos, manteniendo el texto literal y el orden.
+- No añadir ni mover imágenes en esta etapa; la matriz de medios de Parte I sigue pendiente.

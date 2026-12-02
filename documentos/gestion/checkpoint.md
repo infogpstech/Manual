@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-EDT-147-START — inicio de normalización de secciones M3
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 941b709e8de6dea7c092700cd6a35df546265c2f.
-- Se audita modulos/modulo3.html (blob b8fbcc451c257f4f72717790eb32787bea5bc7bd); encabezados principales visibles: 1, 2, 3, 4, 6, 7, 8 y 9.
-- Hallazgo: falta el ordinal 5 antes de «Procedimiento estándar de Inspección»; los tres encabezados siguientes continúan desplazados.
-- Se crea respaldo exacto en documentos/gestion/respaldo/2026-12-01_MAN-UX-EDT-147/modulos__modulo3.html.
-- Plan UX042 y tarea MAN-UX-EDT-147 registrados. En este commit no se modifica M3.
-- Siguiente: corregir solo cuatro ordinales, comparar contra respaldo y ejecutar revisión estática.
-
-
 ### MAN-CP-UX-EDT-147 — implementación y revisión estática M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: se registra con SHA en el checkpoint documental siguiente.
 - Se corrigen los ordinales principales 6→5, 7→6, 8→7 y 9→8 en modulos/modulo3.html; se alinean los cuatro data-toc-label para mantener sincronizada la navegación.
@@ -265,3 +256,12 @@
 - Comparación inversa PASS; 9 IDs únicos, 0 duplicados; HTML balanceado; Code Review 0/0/0.
 - Procedimientos específicos permanecen bloqueados por falta de diagramas OEM y aprobación técnica. MAN-UX-PARTV-IMG-006 pendiente para figuras. No iniciar Beta.
 - Siguiente: MAN-UX-INTRO-IMG-001 y matriz de imágenes para corregir la introducción ilegible y completar/ubicar recursos visuales.
+
+
+### MAN-CP-UX-INTRO-READABILITY-START — ajuste responsive de introducción M1
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 8493cff9431145848afab484aa4adb55f4143f4a.
+- Se confirma que los cuatro párrafos de PDF p.5 están completos y visibles en M1 antes del primer acordeón. El texto no se reescribe.
+- Prueba inicial Chromium/Playwright a 1440×1000, 768×1024 y 390×844: sin overflow ni recorte. Se detecta que la justificación y anchura heredadas pueden dificultar la lectura.
+- Se ajustará solo #m1-introduccion: max-width 90ch, alineación izquierda y espaciado entre párrafos.
+- Respaldos exactos de M1 y CSS creados en documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-READABILITY/. Plan UX052 y auditoría registrados. Sin cambios funcionales en este commit.
+- Siguiente: aplicar el ajuste y volver a comprobar las tres vistas.

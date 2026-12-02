@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Introducción
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="manual-layout">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>
+     Introducción
+    </h1>
+   </header>
+   <main>
+    <section class="text-block" id="m1-introduccion" aria-labelledby="m1-introduccion-titulo">
+     <h2 id="m1-introduccion-titulo">Introducción</h2>
+     <p>El presente manual técnico nace de la necesidad de estandarizar los procedimientos de instalación de sistemas GPS de rastreo y dispositivos de seguridad vehicular, ofreciendo una guía clara, práctica y profesional dirigida a técnicos instaladores. Constituye una recopilación estructurada de criterios técnicos y buenas prácticas orientadas a ejecutar instalaciones seguras, confiables y profesionalmente presentadas, sin pretender sustituir la formación especializada en electrónica vehicular.</p>
+     <p>Su propósito fundamental es elevar la calidad de las instalaciones, reducir errores operativos, mitigar riesgos eléctricos y asegurar el desempeño estable de los equipos en diversas tipologías de vehículos. El instalador encontrará orientaciones precisas para la identificación de señales eléctricas, el manejo adecuado del instrumental técnico, la aplicación de protocolos de conexión segura y la prevención de fallas críticas.</p>
+     <p>La información contenida proviene de experiencia directa en campo, procedimientos reales de instalación, diagnóstico electrónico automotriz y prácticas consolidadas en sistemas de rastreo y seguridad vehicular. Integra criterios destinados a preservar la integridad de los módulos electrónicos del vehículo, garantizando instalaciones ordenadas, funcionales y estéticamente cuidadas. La adopción de estos estándares permite eliminar errores frecuentes durante el proceso de conexión, proteger los sistemas electrónicos del vehículo, asegurar la durabilidad del trabajo realizado, unificar los tiempos de ejecución y fortalecer la imagen técnica de la empresa frente al cliente.</p>
+     <p>Este documento se concibe como una herramienta dinámica, actualizable conforme a la evolución tecnológica del sector, y constituye una base sólida para el desarrollo profesional del técnico en el ámbito de la electrónica vehicular.</p>
+    </section>
+    <button class="accordion" type="button">
+     1. Control documental y presaberes
+    </button>
+    <div class="panel" id="intro_manual_borrador_i">
+     <div class="text-block">
+      <h2>
+       Control de Versiones
+      </h2>
+      <div class="table-scroll table-scroll--wide" role="region" aria-label="Tabla de control de versiones" tabindex="0">
+      <table class="control-table">
+       <thead>
+        <tr>
+         <th>
+          Versión
+         </th>
+         <th>
+          Fecha
+         </th>
+         <th>
+          Descripción del Cambio
+         </th>
+         <th>
+          Autor/Revisor
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          1.0.0
+         </td>
+         <td>
+          15/05/2025
+         </td>
+         <td>
+          Extracción inicial PDF.
+         </td>
+         <td>
+          Ingeniería
+         </td>
+        </tr>
+        <tr>
+         <td>
+          2.0.0
+         </td>
+         <td>
+          22/05/2025
+         </td>
+         <td>
+          Expansión de Capítulos Técnicos.
+         </td>
+         <td>
+          Depto. Técnico
+         </td>
+        </tr>
+        <tr>
+         <td>
+          3.0.0
+         </td>
+         <td>
+          22/05/2025
+         </td>
+         <td>
+          Rediseño profesional, flujos y casos reales.
+         </td>
+         <td>
+          Operaciones
+         </td>
+        </tr>
+       </tbody>
+      </table>
+      </div>
+      
+     </div>
+     <div class="text-block">
+      <h3>
+       Fundamentos y Conocimientos Previos (Presaberes)
+      </h3>
+      <h4 id="m1-presaberes-que-es-rastreo-gps">1.1. ¿Qué es el Sistema de Rastreo GPS?</h4>
+      <p>Antes de iniciar el proceso de instalación, es fundamental comprender que el sistema de posicionamiento global (GPS) en el ámbito profesional no es una simple ayuda de navegación para el conductor, sino una herramienta crítica de telemetría y seguridad.</p>
+      <p>En el entorno automotriz actual, el dispositivo GPS funciona como un receptor de señales satelitales que permite la gestión de flotas, la recuperación de activos y el monitoreo de eventos en tiempo real.</p>
+      <h4 id="m1-presaberes-fundamentos-funcionamiento">1.2. Fundamentos de Funcionamiento</h4>
+      <ul>
+       <li><strong>Triangulación:</strong> El módulo GPS calcula su posición exacta (latitud, longitud y altitud) basándose en la diferencia de tiempo entre las señales recibidas de una red de satélites en órbita.</li>
+       <li><strong>Sincronización de Tiempo:</strong> El sistema depende de relojes atómicos ultra precisos en los satélites. El receptor ajusta la hora continuamente; cualquier interferencia en esta sincronización puede generar errores en el reporte de ubicación o rutas imprecisas.</li>
+      </ul>
+      <h4 id="m1-presaberes-componentes-vehiculo">1.3. Componentes del Sistema en el Vehículo</h4>
+      <p>Para el técnico instalador, es vital identificar los componentes que permiten la operación del equipo:</p>
+      <ul>
+       <li><strong>Módulo Receptor (GPS Tracker):</strong> Es el hardware principal que procesa las señales. A diferencia de los sistemas de navegación integrados, este módulo se instala de forma oculta y se integra a los sistemas eléctricos del vehículo.</li>
+       <li><strong>Antenas (GNSS y GSM):</strong>
+        <ul>
+         <li><strong>Antena GNSS (GPS):</strong> Se encarga de captar la señal de los satélites. Su ubicación es crítica: debe estar orientada hacia el exterior y libre de obstrucciones metálicas densas.</li>
+         <li><strong>Antena GSM/LTE:</strong> Permite que el dispositivo envíe la información procesada a la plataforma de monitoreo mediante la red de telefonía móvil.</li>
+        </ul>
+       </li>
+       <li><strong>Plataforma de Monitoreo:</strong> Es el software centralizado donde se reciben los datos para gestionar alertas de seguridad, recorridos y comandos remotos.</li>
+      </ul>
+      <h4 id="m1-presaberes-diferenciacion-usos">1.4. Diferenciación de Usos</h4>
+      <p>Es indispensable no confundir estas tecnologías:</p>
+      <ol>
+       <li><strong>Navegación:</strong> Ayuda visual al conductor para llegar a un destino (mapas).</li>
+       <li><strong>Rastreo y Seguridad:</strong> Sistema autónomo y oculto para ubicación en tiempo real, recuperación por robo y ejecución de acciones remotas (como el corte de combustible).</li>
+      </ol>
+      <h4>
+       Configuración via SMS (Ejemplos Estándar)
+      </h4>
+      <p>
+       Antes de que el equipo reporte a plataforma, se debe configurar via SMS:
+      </p>
+      <ul>
+       <li>
+        <strong>
+         APN:
+        </strong>
+        <code>
+         AT+APN=nombre.apn,usuario,clave
+        </code>
+        (Permite salida a internet).
+       </li>
+       <li>
+        <strong>
+         Servidor/IP:
+        </strong>
+        <code>
+         AT+SERVER=1,ip.del.servidor,puerto
+        </code>
+        (Destino de los datos).
+       </li>
+       <li>
+        <strong>
+         Frecuencia:
+        </strong>
+        <code>
+         AT+REPORT=frecuencia_segundos
+        </code>
+        (Intervalo de envío).
+       </li>
+      </ul>
+      <h4>
+       GPS vs. Rastreador (Tracker)
+      </h4>
+      <p>
+       Un navegador GPS sólo recibe señales. Un
+       <strong>
+        Rastreador
+       </strong>
+       recibe y
+       <strong>
+        transmite
+       </strong>
+       datos via celular (GSM/LTE). Sin SIM o cobertura, el equipo no reporta.
+      </p>
+      <ul>
+       <li>
+        <strong>
+         GNSS:
+        </strong>
+        Constelaciones GPS (EEUU), GLONASS (Rusia), Galileo (UE) y BeiDou (China).
+       </li>
+       <li>
+        <strong>
+         A-GPS:
+        </strong>
+        Usa la red celular para acelerar la fijación de satélites (TTFF).
+       </li>
+       <li>
+        <strong>
+         Identificadores:
+        </strong>
+        <strong>
+         IMEI
+        </strong>
+        (Serie del equipo) e
+        <strong>
+         ICCID
+        </strong>
+        (Serie del SIM).
+       </li>
+      </ul>
+      <p>
+       Antes de proceder con la práctica de instalación, es imperativo que el técnico domine los conceptos fundamentales de los sistemas de rastreo y seguridad vehicular. A diferencia de los navegadores GPS convencionales, los dispositivos abordados en este manual son unidades de telemática diseñadas para el monitoreo de ubicación, rastreo en tiempo real, inmovilización remota y gestión de flotas.
+      </p>
+      <ul>
+       <li>
+        <strong>
+         Posicionamiento Híbrido y Comunicación:
+        </strong>
+        Estos equipos no dependen exclusivamente de la señal satelital GPS. Funcionan mediante una arquitectura de tres pilares:
+        <ol>
+         <li>
+          <strong>
+           GNSS (GPS/GLONASS):
+          </strong>
+          Captación de señales satelitales para obtener coordenadas de alta precisión.
+         </li>
+         <li>
+          <strong>
+           Redes Móviles (GSM/LTE):
+          </strong>
+          Uso de módem celular integrado para transmitir los datos recolectados hacia servidores centrales y recibir comandos de control.
+         </li>
+         <li>
+          <strong>
+           LBS (Location Based Services):
+          </strong>
+          Triangulación por antenas de telefonía móvil, que permite obtener una ubicación aproximada incluso en lugares sin visión al cielo (sótanos, túneles) donde el GPS pierde señal.
+         </li>
+        </ol>
+       </li>
+       <li>
+        <strong>
+         Interacción de Sistemas y Seguridad:
+        </strong>
+        La unidad de rastreo procesa constantemente las coordenadas y el estado de los sensores (ignición, pánico). Esta información es enviada mediante la red celular hacia una plataforma de monitoreo. En caso de requerir seguridad activa, la plataforma envía un comando de vuelta al dispositivo que, mediante un relé externo, permite la inmovilización o apagado remoto del vehículo de forma segura.
+       </li>
+       <li>
+        <strong>
+         Electrónica Automotriz:
+        </strong>
+        Se requiere comprensión profunda de la Ley de Ohm, identificación de circuitos (ignición, accesorios, constante) y el uso correcto del multímetro y probador de línea.
+       </li>
+       <li>
+        <strong>
+         Sistemas del Vehículo:
+        </strong>
+        Conocimiento de la arquitectura eléctrica, ubicación de cajas de fusibles y protocolos de desarmado de interiores para evitar daños estéticos o estructurales.
+       </li>
+      </ul>
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     3. Glosario de Términos y Conceptos Claves
+    </button>
+    <div class="panel" id="m1_terminos_y_conceptos_claves">
+     <div class="text-block">
+      <h3>
+       Términos y Conceptos Claves
+      </h3>
+      <p>
+       Al momento de realizar un trabajo se debe de conocer los términos y conceptos claves que se utilizan en el ámbito del técnico instalador de GPS.
+      </p>
+      <ul>
+       <li>
+        <strong>
+         1. Instalación Nueva:
+        </strong>
+        Proceso de montar y configurar un dispositivo GPS por primera vez en un vehículo o equipo. Esto incluye la conexión del dispositivo a la fuente de alimentación y la integración con el sistema eléctrico del vehículo.
+       </li>
+       <li>
+        <strong>
+         2. Desinstalación:
+        </strong>
+        Procedimiento para retirar un dispositivo GPS previamente instalado. Este proceso debe hacerse cuidadosamente para evitar dañar el vehículo o el propio dispositivo.
+       </li>
+       <li>
+        <strong>
+         3. Reinstalación:
+        </strong>
+        Implica volver a instalar un dispositivo GPS que ha sido desinstalado. Esto puede requerir ajustes en el cableado y la configuración del dispositivo.
+       </li>
+       <li>
+        <strong>
+         4. Traspaso:
+        </strong>
+        Proceso mediante el cual se transfiere un dispositivo GPS de un vehículo a otro. Este procedimiento puede implicar la desinstalación del GPS del primer vehículo y su reinstalación en el nuevo, así como la actualización de la información de configuración y usuario en el sistema del dispositivo. Es importante asegurarse de que todas las configuraciones y datos previos se transfieran correctamente para mantener la funcionalidad y la continuidad en el seguimiento.
+       </li>
+       <li>
+        <strong>
+         5. Homologación:
+        </strong>
+        Verificación de que el equipo instalado cumple con los estándares técnicos y protocolos de comunicación requeridos por la plataforma de monitoreo y la normativa local.
+       </li>
+       <li>
+        <strong>
+         6. Revisión por Falla:
+        </strong>
+        Inspección y diagnóstico de un dispositivo GPS que no está funcionando correctamente. Esto puede incluir pruebas de conexión, verificación de configuración y análisis de posibles daños en el equipo.
+       </li>
+       <li>
+        <strong>
+         7. Revisión Preventiva:
+        </strong>
+        (Mantenimiento preventivo) Mantenimiento programado para asegurar que el dispositivo GPS funcione de manera óptima. Incluye la verificación de conexiones, actualizaciones de software y comprobación del estado general del sistema.
+       </li>
+       <li>
+        <strong>
+         8. Bloqueo de Motor (Apagado Remoto):
+        </strong>
+        Función que permite al usuario desactivar el motor de un vehículo de forma remota a través de la plataforma del GPS. Esta característica es especialmente útil en casos de robo.
+       </li>
+       <li>
+        <strong>
+         9. Apertura de Seguros:
+        </strong>
+        Opción que permite desbloquear o abrir las puertas de un vehículo a distancia mediante el sistema GPS. Esto se puede hacer a
+     través de una aplicación móvil o un comando remoto.
+       </li>
+       <li>
+        <strong>
+         10. Botón de Pánico:
+        </strong>
+        Dispositivo de seguridad que, al ser activado, envía una señal de alerta a un centro de monitoreo o a contactos predeterminados. Este botón es esencial para situaciones de emergencia.
+       </li>
+       <li>
+        <strong>
+         11. Ubicación y Telemática:
+        </strong>
+        Capacidad de determinar la posición exacta mediante GNSS y transmitir datos de sensores del vehículo a través de redes celulares para su visualización en mapas y reportes.
+       </li>
+       <li>
+        <strong>
+         12. GSM/LTE:
+        </strong>
+        Estándares de comunicación móvil utilizados por el dispositivo para enviar información y recibir comandos de la plataforma de monitoreo.
+       </li>
+       <li>
+        <strong>
+         13. LBS (Location Based Services):
+        </strong>
+        Método de posicionamiento alternativo basado en la proximidad a antenas de telefonía, usado como respaldo cuando la señal satelital es bloqueada.
+       </li>
+       <li>
+        <strong>
+         14. Plataforma de Monitoreo:
+        </strong>
+        Software centralizado que recibe, procesa y muestra la información enviada por los dispositivos de rastreo.
+       </li>
+       <li>
+        <strong>
+         15. Pruebas manuales:
+        </strong>
+        implica realizar las pruebas de funcionamiento directamente, utilizando el probador de línea.
+       </li>
+       <li>
+        <strong>
+         16. Pruebas:
+        </strong>
+        Conjunto de procedimientos para verificar el correcto funcionamiento del dispositivo de rastreo una vez instalado. Incluye pruebas de localización, transmisión de datos y ejecución de comandos remotos.
+       </li>
+       <li>
+        <strong>
+         17. Orden de Trabajo:
+        </strong>
+        Documento que detalla las tareas a realizar por el
+     técnico, incluyendo la instalación, desinstalación, mantenimiento o reparación de un dispositivo GPS. Suele contener información sobre el cliente, el equipo a trabajar y los tiempos estimados.
+       </li>
+       <li>
+        <strong>
+         18. Datos de Orden de Trabajo:
+        </strong>
+        Información específica que incluye el nombre
+     del cliente, la dirección, el tipo de servicio solicitado, los dispositivos involucrados, los costos estimados y cualquier nota adicional que el técnico deba considerar antes de llevar a cabo la tarea.
+       </li>
+      </ul>
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     5. Fundamentos de Electrónica Vehicular
+    </button>
+    <div class="panel" id="m1_fundamentos_electronica">
+     <div class="text-block">
+      <h3>
+       Magnitudes Eléctricas
+      </h3>
+      <ul>
+       <li>
+        <strong>
+         Voltaje (V):
+        </strong>
+        Diferencia de potencial. 12V (Ligeros), 24V (Pesados).
+       </li>
+       <li>
+        <strong>
+         Corriente (I):
+        </strong>
+        Flujo de electrones (Amperios).
+       </li>
+       <li>
+        <strong>
+         Potencia (P):
+        </strong>
+        P = V × I (Vatios).
+       </li>
+       <li>
+        <strong>
+         Ley de Ohm:
+        </strong>
+        V = I × R. Explica por qué una mala tierra causa caídas de voltaje.
+       </li>
+      </ul>
+      <h3>
+       Señales Críticas
+      </h3>
+      <ul>
+       <li>
+        <strong>
+         BAT+ (Constante):
+        </strong>
+        Siempre presente.
+       </li>
+       <li>
+        <strong>
+         IGN (Ignición):
+        </strong>
+        Presente en ON/START.
+       </li>
+       <li>
+        <strong>
+         Señales Analógicas:
+        </strong>
+        Varían de forma continua (0V a 12V). Ejemplo: Flotador de combustible analógico.
+       </li>
+       <li>
+        <strong>
+         Señales Digitales:
+        </strong>
+        Tienen sólo dos estados (ON/OFF o 0/1). Ejemplo: Botón de pánico o sensor de puerta.
+       </li>
+       <li>
+        <strong>
+         PWM:
+        </strong>
+        Señal pulsante (Luces modernas). No usar para reporte de ignición.
+       </li>
+      </ul>
+      <div class="warning-box">
+       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+       <div>
+        <strong>
+         REGLA DE FUSIBLES:
+        </strong>
+        <p>
+         Micro2, Mini y JCASE son estándares modernos. Use siempre Add-a-Fuse.
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+   </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>

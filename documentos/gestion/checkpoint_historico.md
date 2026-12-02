@@ -2206,3 +2206,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - MAN-UX-RECEPTION-IMG-009 permanece abierta. Se continúa con trabajo editorial independiente.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-EDT-147-START — inicio de normalización de secciones M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 941b709e8de6dea7c092700cd6a35df546265c2f.
+- Se audita modulos/modulo3.html (blob b8fbcc451c257f4f72717790eb32787bea5bc7bd); encabezados principales visibles: 1, 2, 3, 4, 6, 7, 8 y 9.
+- Hallazgo: falta el ordinal 5 antes de «Procedimiento estándar de Inspección»; los tres encabezados siguientes continúan desplazados.
+- Se crea respaldo exacto en documentos/gestion/respaldo/2026-12-01_MAN-UX-EDT-147/modulos__modulo3.html.
+- Plan UX042 y tarea MAN-UX-EDT-147 registrados. En este commit no se modifica M3.
+- Siguiente: corregir solo cuatro ordinales, comparar contra respaldo y ejecutar revisión estática.
+
+
