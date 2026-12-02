@@ -72,7 +72,7 @@
 - **Alcance:** retirar únicamente el bloque independiente del WebP compuesto; mantener las referencias inline individuales y ajustar el mockup para mostrar los iconos al lado de las acciones. No cambiar instrucciones eléctricas, relés, cableado, señales, métodos de corte, CSS ni otros medios.
 - **Criterios de aceptación:** 0 referencias al WebP compuesto en M7 y su mockup; un icono lock y uno unlock, cada uno en su contexto y con alt descriptivo; rutas locales válidas; HTML equilibrado; mockup responsive sin galería de candados; comparación inversa y Code Review sin cambios ajenos.
 - **Nota de conservación:** no borrar el archivo WebP del repositorio hasta completar una búsqueda global de referencias en la rama.
-- **Siguiente:** completar búsqueda global de referencias al WebP antes de decidir su eliminación física; mantener QA visual de navegador pendiente.
+- **Siguiente:** continuar la matriz QA UX101 en navegador autorizado (360/390/768/1366 px, teclado y lector de pantalla); la limpieza del WebP quedó completada tras búsqueda global sin referencias.
 
 
 ### Resultado MAN-UX-IMG-074 — iconos lock/unlock M7 (2026-12-02)
