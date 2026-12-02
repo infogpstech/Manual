@@ -3382,3 +3382,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M2/M4 no contienen política equivalente. El pinout de micrófono no cubre gobernanza de audio.
 - Se bloquea cualquier procedimiento de captación/ocultamiento hasta recibir política corporativa aprobada. No se declara cumplimiento legal ni se inventa política.
 - Matriz y plan UX084 actualizados; sin cambios HTML/CSS/JS/assets.
+
+### MAN-SRC-011-F — verificación estática de navegación M8/M9/M10
+- M8/M9/M10 tienen 1/2/3 acordeones respectivamente; navigation.js les asigna IDs deterministas tema-mN-index y genera enlaces al módulo correspondiente.
+- IDs actuales únicos: M8=5, M9=6, M10=7. Los hashes internos declarados existen; M8/M9/M10 enlazan al índice con ../index.html.
+- style.css, main.js, navigation.js e image-layout.js existen en sus rutas relativas. warning_icon.png es un recurso binario y no puede validarse con fetch de texto; no se marca como ausente.
+- Resultado: no se detectan anchors rotos ni una corrección estática justificada. Navegador/teclado/lector de pantalla real pendiente.

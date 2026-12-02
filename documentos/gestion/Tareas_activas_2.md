@@ -87,3 +87,13 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - M2 contiene pines generales de micrófono/audio; M4 solo referencia el micrófono como componente del arnés.
 - **Estado:** brecha P0 confirmada; implementación bloqueada hasta política corporativa aprobada. No se añadieron instrucciones de ocultamiento ni captación.
 - Plan UX084; sin cambios de código.
+
+
+
+### MAN-SRC-011-F — navegación M8/M9/M10: verificación estática
+- **Estado:** verificación estática completada; no se detectan anchors internos rotos ni se justifica una corrección de código. Prueba real de navegador pendiente.
+- **Evidencia:** M8 blob 78824c38e93bd0ce2136b8c8575353c564f18222; M9 blob bef3fddd9d9c16334f266d02fc1c73a805a8ebb6; M10 blob e362eaf4e9f084e38571280fea91176b6361e1b3; navigation.js blob 70c01ebb3c4fe39e18f6f2eb83f516c7ea73b806.
+- **Hallazgos:** M8/M9/M10 contienen 1/2/3 acordeones; navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 y genera enlaces correspondientes. IDs actuales únicos: 5/6/7; hashes internos revisados válidos; enlaces «Volver al Índice Principal» apuntan a ../index.html.
+- **Recursos textuales:** style.css, main.js, navigation.js e image-layout.js existen en las rutas relativas auditadas. El fetch de texto no puede decodificar warning_icon.png por ser binario; no se interpreta como ruta rota.
+- **Restricción:** no cambiar navigation.js ni módulos sin evidencia de fallo reproducible. No se afirma prueba de navegador real.
+- **Plan:** documentos/gestion/Plan_implementacion_UX085.md.
