@@ -1710,3 +1710,10 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M3-CHANGELOG
 - Fecha: 2026-12-02. Changelog M3 actualizado en documentos/gestion/CHANGESLOGS.md; commit 30b66c258941b9d3f3880c077f8cd65f7e3aebd2.
 - Se documentan archivos funcionales, alcance, respaldos, pruebas estáticas y limitaciones de QA.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS
+- Fecha: 2026-12-02. Se añadieron clases semánticas `.img-formulario-orden` a los dos documentos de §3.1.2; commit fb30dfa109b3b3fa63f904aff5dc5f19fe1de1d9.
+- Los dos formularios se conservan por separado: uno es ejemplo de orden y otro identifica el formulario Tracklink. No se consideran duplicados sin cotejo visual.
+- Respaldo HTML previo: bfc001597ab256593d96d748380e3b20930dd841. CSS con excepción responsive compartida se aplica en la siguiente etapa.
