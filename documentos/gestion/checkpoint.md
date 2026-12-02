@@ -886,3 +886,9 @@
 - No se modifica código. La prueba real de navegador/teclado/lector de pantalla permanece pendiente.
 - MAN-SRC-011-F queda completada en fase estática, no en QA interactiva.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-F-COMMIT — referencia de verificación estática
+- Actualización de matriz y tareas: commit e78fd5edaadca043e26f4b01ea9e434a3ad293b3.
+- M8/M9/M10 pasan revisión estática de anchors/IDs; no se justificó cambio de código.
+- QA real de navegador, teclado, foco y lector de pantalla sigue pendiente.
+- Siguiente prioridad de MAN-SRC-011: continuar la trazabilidad de periféricos y contenido faltante M8–M10, manteniendo procedimientos eléctricos sujetos a validación OEM.
