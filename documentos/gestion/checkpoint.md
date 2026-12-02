@@ -2342,3 +2342,8 @@
 ### MAN-CP-MAN-UX-IMG-074-RECORD
 - Se completa la búsqueda global en index, M1–M10, mockups M1–M10, CSS y JavaScript: 0 referencias al WebP. Se elimina el recurso huérfano; PNG lock/unlock permanecen.
 - Commit registrado: `bdfa80ac1257555bbe82f3c81d92a9a57763c2d7`.
+
+
+### MAN-CP-MAN-UX-IMG-074-RECORD
+- Auditoría ampliada con el rastreo global de referencias y la eliminación controlada del WebP huérfano.
+- Commit registrado: `91c97315620a2f40333351578f0726098ed5bbc3`.
