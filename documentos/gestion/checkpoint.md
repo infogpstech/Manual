@@ -2036,3 +2036,11 @@
 - Code Review estático favorable; M2 conserva jerarquía H2/H3/H4 consistente y M1 título SMS corregido. Imágenes/rutas/IDs preservados.
 - No hubo runs de GitHub Actions ni status checks publicados; QA navegador pendiente. No se modificó contenido técnico.
 - Próxima etapa: auditoría semántica M4–M7 y revisión de mockups existentes.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M7-SESSION-START
+- Fecha: 2026-12-02. Rama verificada: redesign/manual-ux-2026-11-30. HEAD de inicio: 0d2f1c302203b7ab7fc3983449c1507c95ac42a4.
+- Continuidad: M1–M3 implementados y con Code Review estático favorable; M4–M10 cuentan con mockups HTML responsive. Siguiente etapa pendiente: auditoría semántica M4–M7 y revisión de sus mockups.
+- Normas leídas: documentos/gestion/NORMAS_DESARROLLO.md, documentos/gestion/Normas_repositorio.md y README.txt. Se respeta la protección de main.
+- Alcance de esta sesión: auditar M4–M7, registrar hallazgos con evidencia, actualizar plan/tareas/changelog/checkpoint y continuar con correcciones editoriales únicamente tras completar auditoría y respaldo. No alterar contenido eléctrico OEM bloqueado.
+- Estado inicial: no se modificó código ni contenido productivo. QA navegador real y cotejo binario de imágenes siguen pendientes.
