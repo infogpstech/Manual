@@ -1122,3 +1122,11 @@
 - M1 `modulos/modulo1.html`: H2 inicial actualizado a «Propósito del manual», conservando ID y relación ARIA. Mockup responsive agregado en `documentos/gestion/mockups/mockup_editorial_m1.html`.
 - M2 `modulos/modulo2.html`: barrido estático sin cambios de código; 13 encabezados, 18 imágenes, sin títulos duplicados detectados. Tres alt vacíos pertenecen a iconos de advertencia decorativos.
 - QA visual real desktop/móvil sigue pendiente; no se declara validación de navegador.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: M4
+- `modulos/modulo4.html`: retirada la frase introductoria redundante «Uso de Terminales Remachables» dentro de 4.3; se conserva el título del acordeón y el contenido técnico.
+- Mockup responsive creado: `documentos/gestion/mockups/mockup_editorial_m4.html`.
+- No se eliminaron recursos. QA visual en navegador pendiente.
+- Respaldo HTML: `ffe8b205e182ba7f759c81cc07193dc43b168252`; commits: `59b27cb4c9ed8df26bcab13aa68496a489beaa61`, `d5b9b615a38c1d4a81af61396d528387c8db9939`.
