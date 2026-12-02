@@ -168,3 +168,21 @@ Para filtrar las imágenes que realmente se guardaron una sola vez, busca el est
 ### 5. Qué hacer si aparece un error
 
 No envíes todas las imágenes. Revisa las filas `ERROR` del TSV: allí se indica el documento y el contexto del fallo. Solo si un recurso no pudo recuperarse, entrega ese recurso individualmente con el nombre sugerido en la lista de pendientes. Los archivos WMF/EMF/WDP se conservan en su formato original; no los conviertas ni reemplaces sin necesidad.
+
+
+## Avance de asignación contextual — Parte V (MAN-UX-PARTV-IMG-006D)
+
+Se inspeccionaron visualmente los 31 medios del DOCX Parte V y se cotejaron con el mapa `docx_image_context.tsv` del artifact 15596249451 (run 46871152142). Las 31 referencias tienen contexto resuelto (estado OK). Esta clasificación determina destino editorial, no autoriza por sí sola instrucciones de cableado.
+
+| Grupo / destino | Medios | Estado y restricción |
+|---|---|---|
+| M7 — señal y encendido | image1, image2, image3, image4 | Contexto identificado. image4 es el mismo archivo usado en dos ubicaciones del DOCX. Revisión técnica previa a publicación. |
+| M7 — bomba/fusilera | image5, image6, image7, image8, image9, image15, image16, image17, image19 | Contexto de fusibles, relés y ejemplos por vehículo. No presentar diagramas de aplicación específica como universales; validación OEM pendiente. |
+| M7 — QR/video | image10, image11, image12, image29 | Destinos recuperados, pero sin publicación hasta verificar disponibilidad, contenido temático y autorización de distribución. |
+| M7 — Sleep Mode | image13 | Ya integrada como `m7_sleep_mode_locks.webp`; la fuente la reutiliza en p98/p100. No duplicar. |
+| M7 — testigo | image14 | Ya integrada como `m7_testigo_motor.webp`. No duplicar. |
+| M7 — ignición/BCM/arranque | image18, image20, image21, image22, image23 | Diagramas y fotografías de aplicación distinta. Validación OEM por vehículo/módulo obligatoria; no intercambiar. |
+| M7 — motocicletas/CDI | image25, image26, image27, image28, image30, image31 | Ejemplos específicos de motocicleta/CDI; revisión de seguridad y modelo obligatoria. |
+| Reutilizar icono maestro | image24 | Duplicado exacto de `assets/images/warning_icon.png`; aparece en p229/p260. No publicar otra copia. |
+
+**Resultado:** asignación contextual de los 31 medios completada; sin assets nuevos ni cambios de código. Permanecen bloqueadas las decisiones de publicación que requieren validación OEM, seguridad o autorización de los QR. Plan UX078.
