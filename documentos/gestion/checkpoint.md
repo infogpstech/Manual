@@ -1918,3 +1918,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-10-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive creado en documentos/gestion/mockups/mockup_editorial_m10.html; commit 0bc91b879bf66aadec482fdd6a3e7f6d422d4d7e. Maqueta estructural para escritorio/móvil; QA navegador pendiente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-RECORD-Tareas_activas_9.md
+- Fecha: 2026-12-02. Registro de la primera pasada M1–M10 actualizado en documentos/gestion/Tareas_activas_9.md; commit d9209b82b4e44a173e4d7b52e15a215eced342be.
