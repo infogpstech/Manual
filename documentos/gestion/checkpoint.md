@@ -1396,3 +1396,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de reconciliación de tareas registrado: `5cd2b43cef1404a35848244f3e3c26655e33c9d0`.
 - Estados de extracción/deduplicación sincronizados con el run 46878861942 SUCCESS. QA visual real permanece explícitamente pendiente en las tareas correspondientes.
+
+
+### MAN-CP-MAN-TASK-RECONCILIATION-001-CHANGELOG
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de changelog registrado: `6958ebf988bc778dd183edd6efea1a22cbefaa1d`.
+- Se conserva la distinción entre Actions SUCCESS, Code Review estático y QA visual pendiente.
