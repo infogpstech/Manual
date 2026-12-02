@@ -450,3 +450,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Pruebas:** balance de llaves CSS PASS; breakpoint >=851px PASS; grid de dos columnas PASS; sidebar display:block y sticky PASS; toggle oculto en escritorio PASS; reglas de drawer móvil preservadas PASS; index.html contiene el sidebar PASS; módulos conservan enlace ../index.html PASS; navigation.js sin cambios.
 - **Code Review:** Blocking 0; Non-blocking 0; Nitpicks 0 en el diff CSS. No se declara prueba visual real ni despliegue.
 - **Pendiente:** verificar visualmente índice y navegación en escritorio/tablet/móvil, especialmente altura del sidebar, scroll interno, ancho del contenido y comportamiento del drawer móvil.
+
+
+### Auditoría inicial MAN-UX-STRUCTURE-004 — orden del contenido (2026-12-02)
+- **Módulos:** títulos actuales M1 Introducción; M2 Sistemas GPS; M3 Preparación; M4 Arnés y conexiones; M5 Seguridad y herramientas; M6 Desmontaje; M7 Señales y relés; M8 Configuración y diagnóstico; M9 Casos especiales; M10 Fabricantes.
+- **Hallazgo confirmado:** M1 contiene el apartado acordeón «Términos y Conceptos Claves» dentro de la sección introductoria, antes de fundamentos de electrónica vehicular. El glosario incluye 18 entradas y no está al final del manual.
+- **Dependencia:** el índice lateral se genera en navigation.js leyendo diez módulos y sus acordeones; trasladar el glosario a M10 puede conservar el total de módulos, pero requiere IDs nuevos/únicos, anchor, TOC y referencias cruzadas. Crear M11 exigiría ampliar el cargador de módulos y la cantidad fija de 10.
+- **Orden actual:** la progresión general parte de fundamentos GPS, continúa por modelos, preparación, arnés, herramientas, desmontaje, señales/relés, diagnóstico y casos especiales/fabricantes. La reubicación del glosario es una acción clara; cualquier reordenación adicional requiere matriz de prerrequisitos y no debe hacerse solo por intuición.
+- **Estado:** auditoría inicial; no se modifican módulos ni navegación. Pendiente definir estructura objetivo y revisar dependencias/anchors antes de mover secciones.
