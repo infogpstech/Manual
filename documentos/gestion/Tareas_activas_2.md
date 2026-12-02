@@ -182,3 +182,16 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - Matriz actualizada con diferencias de front matter/copyright, siete competencias, glosario y contenido técnico sin fuente.
 - Se registra que M1 y la fuente no son una transcripción uno a uno. Los comandos SMS, A-GPS, LBS, GLONASS, ICCID y PWM requieren procedencia.
 - **Estado:** cotejo inicial completado; auditoría completa Parte I y decisión editorial pendientes. M1 no se modifica.
+
+
+### Resultado MAN-SRC-011-F — cotejo complementario de etiquetas y pinouts (2026-12-02)
+- **Estado:** revisión visual de recursos publicados y auditoría estática completadas; validación OEM bloqueada.
+- **GV300W/GV300LAU:** etiquetas consultadas muestran 8–32 V frente al rango textual 8–36 V; discrepancia abierta por variante/revisión.
+- **GV300W/GV310LAU:** IN1/OUT1/OUT2 y señales AD requieren configuración acreditada; las funciones apertura/pánico/bloqueo publicadas en M2 no quedan demostradas solo por las etiquetas.
+- **GV58LAU:** naranja IN1/OUT3, amarillo OUT2, verde OUT1; no se validan como funciones fijas de pánico/apertura/bloqueo.
+- **GV75W:** once conductores visibles en etiqueta; M2 describe cuatro. IP67 y recomendación de eliminar el conector no confirmadas por evidencia disponible.
+- **Audio GV300:** MICP/AGND y EARP/EARN requieren descripción exacta; no asumir que AGND equivale a negativo dedicado de micrófono.
+- **Restricción:** no modificar M2 ni publicar pinouts corregidos sin manual OEM por modelo, revisión y mercado, además de configuración/firmware cuando aplique. No aplicar conexiones directas ni extrapolar funciones entre modelos.
+- **Pruebas:** revisión visual de nueve imágenes web y dos etiquetas; lectura estática de M2 líneas 54–312; inventario de assets y SHA verificados. Sin pruebas eléctricas ni validación OEM.
+- **Siguiente:** obtener fichas oficiales exactas, completar revisión de los 14 medios originales y resolver las asignaciones de IO antes de cualquier cambio editorial.
+- **Plan:** documentos/gestion/Plan_implementacion_UX092.md.

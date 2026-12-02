@@ -1670,3 +1670,16 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | M1: comandos SMS genéricos AT+APN/AT+SERVER/AT+REPORT; A-GPS, LBS, GLONASS, ICCID y PWM | No localizados en DOCX I–VII | **Sin fuente localizada** | Exigir ficha/documentación de fabricante o fuente aprobada antes de mantener como contenido técnico. |
 
 **Decisión:** no modificar M1 hasta resolver jerarquía de fuentes y cerrar auditoría global. El término «Triangulación» requiere corrección técnica documentada; no normalizarlo silenciosamente.
+
+
+### MAN-SRC-011-F — Parte I, M2: revisión de modelos, etiquetas y señales (2026-12-02)
+| Equipo / evidencia | Contenido publicado en M2 | Estado de trazabilidad | Acción requerida |
+|---|---|---|---|
+| GV300W / GV300LAU, etiquetas fotografiadas | Etiquetas muestran 8–32 V; texto fuente consultado también contiene 8–36 V | Discrepancia de alimentación por variante/revisión | Obtener ficha OEM exacta; no usar rango general |
+| GV300W / GV310LAU, IN1/OUT1/OUT2 y señales AD | M2 asigna apertura/pánico/bloqueo como funciones fijas | Parcial/no demostrado; las entradas/salidas requieren configuración | Verificar manual y configuración/firmware del equipo |
+| GV58LAU, etiqueta de seis conductores | Naranja IN1/OUT3, amarillo OUT2, verde OUT1; M2 los nombra pánico/apertura/bloqueo | Discrepancia funcional crítica | Documentar asignación real y programación aprobada |
+| GV75W, etiqueta de arnés | Once conductores visibles; M2 solo describe cuatro | Cobertura parcial | Obtener pinout OEM completo; no inferir los siete restantes |
+| GV75W, IP67 y conector | Afirmación IP67 y recomendación de eliminar conector | Sin evidencia suficiente en los medios revisados | Confirmar clasificación y procedimiento OEM; no recomendar empalme directo |
+| GV300, señales de audio | MICP/AGND y EARP/EARN simplificados como micrófono/parlante | Parcial; nomenclatura no explicada | Cotejar manual exacto y distinguir tierra de audio |
+
+**Resultado:** revisión visual/estática de nueve imágenes publicadas y dos etiquetas. No se aprueban pinouts ni procedimientos; la validación OEM por SKU/revisión/mercado y la revisión total de los 14 medios originales continúan pendientes. No se modificó código.

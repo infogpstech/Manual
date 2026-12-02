@@ -997,3 +997,15 @@
 - Commit documental de cierre: c3ba20f5110345b0024a747a4cd5fd15bc72233b.
 - Se actualizaron ocho iconos de advertencia/peligro y se conservaron cuatro notas importantes. Conteo estático 12/12; diff limitado a ocho src; Code Review PASS.
 - QA visual de navegador real permanece pendiente. No se modificaron procedimientos técnicos.
+
+
+### MAN-CP-MAN-SRC-011-F-GPS-LABELS — revisión complementaria de modelos y pinouts
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base verificado: a2aef50985f63e8a5c9b74bc944a4e659fc754f1. Rama main observada separadamente en ea538e965c6e4d250b698b8281b37019390afdb2; no se modifica.
+- Tarea: MAN-SRC-011-F, modelos GPS, pinouts e imágenes de Parte I.
+- Archivo auditado: M2 blob a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd, líneas 54–312. Recursos visuales publicados: nueve imágenes de modelos/arnés y dos etiquetas de GV300LAU/GV300W.
+- Hallazgos: discrepancia 8–32 V de etiquetas vs 8–36 V textual; GV300/GV310 y GV58 presentan IO sin función fija demostrada; GV75W muestra once conductores y M2 solo documenta cuatro; IP67 y eliminación de conector no confirmados; audio MICP/AGND/EARP/EARN requiere aclaración.
+- Resultado: auditoría estática/visual complementaria completada; sin cambios HTML/CSS/JS/assets. No se modifica ningún pinout. No hay fichas OEM verificadas para SKU/revisión/mercado en las fuentes accesibles durante esta sesión.
+- Code Review funcional: no aplica, no hubo cambios de código. Pruebas: inspección de imágenes, lectura M2, inventario y SHA de assets. No se realizaron pruebas eléctricas ni se afirma validación de fabricante.
+- Pendientes: obtener documentación OEM exacta; validar alimentación, orientación y tabla completa de pines, programación IO, señales de audio, IP67 y procedimiento del conector; completar revisión de los 14 medios originales.
+- Plan UX092, auditoría, matriz, tareas y changelog actualizados en este commit.
+- Siguiente etapa: continuar la auditoría global MAN-SRC-011 sin editar contenido dependiente de OEM; priorizar la obtención de documentación oficial y la revisión de medios restantes.
