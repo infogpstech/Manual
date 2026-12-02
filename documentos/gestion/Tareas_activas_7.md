@@ -202,3 +202,18 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **GitHub Pages:** run 46884015283 SUCCESS (build y deploy).
 - **Commit de código:** `baff87ba61f7626b3022f9f660574037d7ba526e`.
 - **Cierre:** requisito cumplido; no crear ni copiar el icono en futuras advertencias.
+
+
+## MAN-UX-PARTV-IMG-006D — asignación contextual de los 31 medios
+- **Estado:** asignación contextual completada; publicación de diagramas/QR permanece bloqueada por validaciones independientes.
+- **Fuente verificada:** artifact 15596249451 del run 46871152142; `docx_image_context.tsv` contiene 31 referencias de Parte V con contexto resuelto (31 OK). Inspección visual de los 31 medios raster realizada.
+- **M7 señal/encendido:** image1, image2, image3, image4. image4 es un único medio físico reutilizado en p31 y p269.
+- **M7 bomba/fusilera:** image5, image6, image7, image8, image9, image15, image16, image17, image19. Mantener la asociación a vehículo/configuración; no publicar como pinout universal.
+- **QR:** image10, image11, image12 e image29; no publicar hasta comprobar destino, contenido, disponibilidad y autorización.
+- **M7 Sleep Mode:** image13 ya integrada como `m7_sleep_mode_locks.webp`; aparece en dos contextos fuente, pero se conserva una referencia de asset. image14 ya integrada como `m7_testigo_motor.webp`.
+- **M7 ignición/BCM/arranque:** image18, image20, image21, image22, image23; diagramas distintos y dependientes de modelo. Validación OEM obligatoria.
+- **M7 motocicletas/CDI:** image25, image26, image27, image28, image30, image31; ejemplos específicos, sujetos a revisión técnica y de seguridad.
+- **Reutilización/exclusión:** image24 (p229 y p260) es duplicado exacto de `warning_icon.png`; no crear copia. image4 también aparece dos veces en la fuente.
+- No se encontraron assets equivalentes exactos para los medios restantes. No se modificó código ni se publicaron nuevas figuras.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX078.md`.
+- **Siguiente:** validación de QR y verificación OEM por familia de diagramas antes de autorizar integración.
