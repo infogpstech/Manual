@@ -3407,3 +3407,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M8 no incorpora procedimientos eléctricos invasivos; M9 suspende cuando falta método autorizado; M10 no generaliza comportamientos por fabricante.
 - Los procedimientos detallados de diagnóstico eléctrico/batería, valores de consumo y modelos específicos permanecen bloqueados.
 - La matriz se actualiza con estados actuales. Sin cambios de código.
+
+### MAN-SRC-011-E — batería y consumo parasitario: revisión complementaria
+- Se revisa Parte VII (diagnóstico de consumo parasitario, prueba comparativa GPS conectado/desconectado, prueba temporal de alimentación, batería interna, batería y alternador).
+- Hallazgos: ±0,60 mA no es límite universal; el tiempo de reposo depende del vehículo; corriente con multímetro en serie requiere protección y puede fundir el fusible/causar daño; alimentación temporal a ignición puede afectar funciones que requieren alimentación permanente; desconectar batería 24–48 h no es procedimiento universal; tensión de reposo no determina por sí sola capacidad de arranque.
+- M8 actual solo registra el reclamo de descarga de batería y deriva a evaluación técnica; no publica valores ni procedimientos de medición.
+- Decisión: conservar el triage seguro y no trasladar procedimientos de batería/alternador sin aprobación técnica/OEM, especificación del vehículo e instrumento adecuado.
+- Artifact fuente 15602995648; SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.

@@ -117,3 +117,13 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - Recuperación editorial segura confirmada: M8 triage de seis pasos y ocho síntomas no invasivos; M9 evaluación de factibilidad y suspensión; M10 cautelas OEM en vez de afirmaciones no respaldadas.
 - Se excluyen valores de corriente/consumo, pruebas en serie, fusibles, relés, cortes, restauración de circuitos y procedimientos de batería sin revisión técnica/OEM.
 - **Estado:** alcance editorial seguro completado; procedimientos técnicos y QA de navegador permanecen pendientes.
+
+
+
+### MAN-SRC-011-E — auditoría de consumo parasitario, batería y sistema de carga
+- **Estado:** revisión de seguridad y cobertura completada; implementación de procedimientos bloqueada por validación técnica/OEM.
+- **Fuente:** Parte VII, diagnóstico de consumo parasitario, prueba comparativa con GPS conectado/desconectado, prueba temporal de alimentación a ignición, batería interna, batería y alternador. Artifact 15602995648, SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+- **M8 actual:** blob 78824c38e93bd0ce2136b8c8575353c564f18222; solo registra el reclamo de descarga de batería y deriva a evaluación técnica, sin publicar valores ni mediciones.
+- **Riesgos fuente:** criterio ±0,60 mA ambiguo/no universal; tiempos de reposo variables; multímetro en serie con riesgo de sobrecarga/fusible; prueba temporal de alimentación a ignición con posibles funciones afectadas; recomendación de desconectar batería 24–48 h no universal; valores de batería condicionados por química/temperatura/estado.
+- **Decisión:** mantener M8 en triage no invasivo. No publicar umbrales, valores, pruebas en serie, alimentación temporal, desconexión de batería ni diagnósticos de alternador sin procedimiento aprobado y especificaciones OEM.
+- **Plan:** documentos/gestion/Plan_implementacion_UX087.md.
