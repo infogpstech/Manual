@@ -1792,3 +1792,10 @@
 - Fecha: 2026-12-02. Barrido estructural M2 registrado en Auditoría.md; commit 191390e98761cef18f1eabe3c7c0e60669edc6f1.
 - 13 encabezados/18 imágenes; sin títulos duplicados detectados por filtro; tres alt vacíos son iconos decorativos warning_icon1.png.
 - Sin cambios de código; requiere auditoría semántica por secciones.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-M2-CONTINUITY
+- Fecha: 2026-12-02. Continuidad M1/M2 registrada en documentos/gestion/Tareas_activas_9.md; commit f80bbe3e0d7f0a5f54cb938ceb3a5d3bc3bbeb77.
+- M1: mockup responsive presente; título redundante corregido.
+- M2: auditoría estructural completada sin cambios de código; tres alt vacíos corresponden a iconos decorativos.
