@@ -3,7 +3,7 @@
 **Proyecto:** Manual  
 **Rama de trabajo:** `redesign/manual-ux-2026-11-30`  
 **Última revisión de fuentes:** 2026-12-02  
-**Workflow de extracción deduplicada:** [GitHub Actions #28 — SUCCESS](https://github.com/infogpstech/Manual/actions/runs/46878467272) · [artefacto fuentes-extraidas](https://github.com/infogpstech/Manual/actions/runs/46878467272/artifacts/15601103219)
+**Workflow de extracción deduplicada:** [GitHub Actions #29 — SUCCESS](https://github.com/infogpstech/Manual/actions/runs/46878861942) · [artefacto fuentes-extraidas](https://github.com/infogpstech/Manual/actions/runs/46878861942/artifacts/15602995648)
 
 ## Resultado de la extracción automática
 
