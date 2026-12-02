@@ -2352,3 +2352,8 @@
 ### MAN-CP-MAN-UX-IMG-074-RECORD
 - Plan UX102 actualizado: limpieza del WebP huérfano completada tras rastreo sin referencias.
 - Commit registrado: `572a5a8986d45a5d94efeeac18cb6991b823c583`.
+
+
+### MAN-CP-MAN-UX-IMG-074-RECORD
+- Changelog actualizado con la eliminación del WebP huérfano después del rastreo global.
+- Commit registrado: `c249f72a9059a3760bbb12669738c1ca2e679d14`.
