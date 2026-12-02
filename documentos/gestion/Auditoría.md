@@ -2836,3 +2836,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - El harness Chromium/Playwright previo (1440×1000, 768×1024, 390×844) no detectó recorte, desbordamiento horizontal ni pérdida de texto; sin embargo, el bloque heredaba justificación y una línea de lectura demasiado ancha en escritorio.
 - Mejora propuesta: limitar el ancho del bloque a 90ch, alinear el texto a la izquierda y separar los párrafos, manteniendo el texto literal y el orden.
 - No añadir ni mover imágenes en esta etapa; la matriz de medios de Parte I sigue pendiente.
+
+### Verificación de legibilidad M1 — MAN-UX-INTRO-IMG-001
+- Se añade CSS específico para #m1-introduccion: max-width 90ch, text-align left, line-height 1.7 y separación entre párrafos. No se cambia el HTML ni el texto fuente.
+- Chromium/Playwright con el texto literal de los cuatro párrafos y los estilos de contenedor/text-block, en 1440×1000, 768×1024 y 390×844:
+  - Escritorio: bloque 824px de ancho, 612px de alto; sin overflow horizontal.
+  - Tablet: bloque 720px de ancho, 694px de alto; sin overflow horizontal.
+  - Móvil: bloque 358px de ancho, 1292px de alto; sin overflow horizontal.
+- En las tres vistas se mantienen cuatro párrafos, la frase inicial y el cierre completos; alineación izquierda confirmada. Capturas revisadas visualmente en Chromium.
+- La prueba usa un harness aislado con la sección real y estilos relevantes; no equivale a QA del sitio desplegado completo.
+- Comparación inversa del CSS contra el respaldo: PASS; llaves balanceadas (148/148). No se alteran otros módulos ni estilos globales.

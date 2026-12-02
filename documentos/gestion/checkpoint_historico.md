@@ -2219,3 +2219,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Siguiente: corregir solo cuatro ordinales, comparar contra respaldo y ejecutar revisión estática.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-EDT-147 — implementación y revisión estática M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: se registra con SHA en el checkpoint documental siguiente.
+- Se corrigen los ordinales principales 6→5, 7→6, 8→7 y 9→8 en modulos/modulo3.html; se alinean los cuatro data-toc-label para mantener sincronizada la navegación.
+- IDs, estructura, imágenes, CSS, JS y contenido técnico permanecen intactos.
+- Comparación inversa contra respaldo exacto: PASS. Secuencia h2 1–8; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- No se ejecutó navegador real ni Beta. QA responsive/teclado se mantiene para la etapa global final.
+- MAN-UX-EDT-147 implementada; MAN-UX-RECEPTION-IMG-009 sigue abierta por permisos y transferencia binaria de imágenes.
+
+

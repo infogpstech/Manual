@@ -773,3 +773,5 @@
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-CUT-METHODS-005-CLOSE | Se registra el commit funcional 5f6f314dd3e39e7ede7aa33df76efa6257e09f35; los procedimientos detallados siguen bloqueados por aprobación técnica. |
 
 | 2026-12-01 | assets/css/style.css, documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-READABILITY/, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX052.md, checkpoint.md | MAN-CP-UX-INTRO-READABILITY-START | Inicio de ajuste de legibilidad responsive de la introducción M1; se verifica que el texto fuente está completo y se crea respaldo exacto de M1/CSS. |
+
+| 2026-12-01 | assets/css/style.css, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX052.md, checkpoint.md | MAN-UX-INTRO-IMG-001 | Se mejora legibilidad de la introducción M1 con ancho máximo 90ch, alineación izquierda y espaciado; Playwright confirma texto completo y sin overflow en 1440×1000, 768×1024 y 390×844. |

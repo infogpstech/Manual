@@ -904,3 +904,5 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Commit funcional:** pendiente de registrar en checkpoint de cierre. La tarea permanece parcialmente abierta hasta validar procedimientos específicos.
 
 - **Avance de legibilidad (2026-12-01):** los cuatro párrafos de PDF p.5 ya están completos y visibles antes del primer acordeón. La comprobación responsive inicial no detecta recorte ni overflow, pero el bloque heredaba texto justificado y una anchura de lectura excesiva en escritorio. Se añade una mejora específica de legibilidad (alineación izquierda, ancho máximo y espaciado entre párrafos) sin modificar el texto fuente. La tarea sigue abierta por presaberes, imágenes y cotejo global.
+
+- **Resultado de legibilidad:** se limita el ancho de la introducción a 90ch, se alinea a la izquierda y se mejora el espaciado. Chromium/Playwright en escritorio, tablet y móvil confirma cuatro párrafos completos y cero overflow horizontal. El objetivo 1 queda implementado; la tarea global continúa abierta por presaberes, imágenes y cotejo de módulos.

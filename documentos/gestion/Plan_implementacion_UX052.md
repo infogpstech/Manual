@@ -17,3 +17,7 @@ Añadir reglas específicas para `#m1-introduccion`: ancho máximo 90ch, alineac
 
 ## Pruebas
 Chromium/Playwright a 1440×1000, 768×1024 y 390×844; verificar ancho de documento, scroll horizontal, altura del bloque, texto inicial/final y alineación. No cambiar contenido fuente ni imágenes. La tarea global continúa abierta para presaberes e imágenes.
+
+
+## Resultado de implementación y prueba
+Se añadió CSS específico para #m1-introduccion (90ch, alineación izquierda, line-height 1.7 y separación entre párrafos). Chromium/Playwright confirma cuatro párrafos completos y sin overflow horizontal en escritorio, tablet y móvil. El HTML y el texto fuente no cambiaron. La prueba se hizo en harness aislado con la sección real y estilos relevantes; QA del sitio completo sigue pendiente.

@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-EDT-147 — implementación y revisión estática M3
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: se registra con SHA en el checkpoint documental siguiente.
-- Se corrigen los ordinales principales 6→5, 7→6, 8→7 y 9→8 en modulos/modulo3.html; se alinean los cuatro data-toc-label para mantener sincronizada la navegación.
-- IDs, estructura, imágenes, CSS, JS y contenido técnico permanecen intactos.
-- Comparación inversa contra respaldo exacto: PASS. Secuencia h2 1–8; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
-- No se ejecutó navegador real ni Beta. QA responsive/teclado se mantiene para la etapa global final.
-- MAN-UX-EDT-147 implementada; MAN-UX-RECEPTION-IMG-009 sigue abierta por permisos y transferencia binaria de imágenes.
-
-
 ### MAN-CP-UX-EDT-147-CLOSE — commit funcional registrado
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional MAN-UX-EDT-147: 9d092019a8a1c71effbcd73e6a1bdf51f00b4f12.
@@ -265,3 +256,12 @@
 - Se ajustará solo #m1-introduccion: max-width 90ch, alineación izquierda y espaciado entre párrafos.
 - Respaldos exactos de M1 y CSS creados en documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-READABILITY/. Plan UX052 y auditoría registrados. Sin cambios funcionales en este commit.
 - Siguiente: aplicar el ajuste y volver a comprobar las tres vistas.
+
+
+### MAN-CP-UX-INTRO-READABILITY — mejora responsive implementada
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- Se añade CSS específico a #m1-introduccion: max-width 90ch, alineación izquierda, line-height 1.7 y separación entre párrafos. El HTML y los cuatro párrafos fuente permanecen intactos.
+- Chromium/Playwright en 1440×1000, 768×1024 y 390×844: cuatro párrafos completos, texto inicial/final presente y cero overflow horizontal; capturas revisadas en harness aislado.
+- Comparación inversa CSS PASS; llaves balanceadas 148/148.
+- El objetivo 1 de MAN-UX-INTRO-IMG-001 queda implementado; la tarea global sigue abierta por presaberes, imágenes y cotejo de los diez módulos. No se inicia Beta.
+- Siguiente: continuar matriz de imágenes DOCX/PDF y verificar correspondencia por contenido antes de incorporar o mover recursos.
