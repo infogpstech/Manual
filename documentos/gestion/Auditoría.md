@@ -4135,3 +4135,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se conservó el título del acordeón, la explicación técnica y todas las imágenes.
 - Se creó un mockup responsive para la estructura del módulo.
 - La auditoría inicial se corrigió para describir el hallazgo como repetición de texto plano, no duplicación de H2.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: auditoría estructural M5
+- **Archivo:** `modulos/modulo5.html`.
+- **Inventario:** 18 encabezados y 32 imágenes.
+- **Títulos repetidos:** «Uso correcto» y «Precauciones» se repiten en los apartados de distintas herramientas. La repetición responde a una estructura paralela por herramienta; no se marca como redundancia para eliminar. Se recomienda mantener consistencia visual entre cada par.
+- **Alt vacío:** cinco etiquetas, todas con clase `.warning-icon` y recursos `warning_icon.png`/`warning_icon1.png`; se clasifican como iconos decorativos de advertencia.
+- **Rutas repetidas:** `warning_icon1.png` aparece cuatro veces; son iconos funcionales compartidos, no imágenes de contenido.
+- **Títulos genéricos de galería:** no detectados.
+- **Duplicidad visual:** el inventario de rutas no detecta recursos de contenido repetidos dentro del módulo; no descarta similitud entre archivos diferentes.
+- **Alcance:** barrido estructural y lectura de jerarquía; comparación visual de imágenes y QA navegador pendientes.
