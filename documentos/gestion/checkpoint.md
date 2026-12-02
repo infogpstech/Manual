@@ -1549,3 +1549,8 @@
 - Commit de changelog: `1d4c1de747204fbcf91a974b30c464406989c0c4`.
 - CHANGESLOGS.md registra el ajuste puntual del marcado del reproductor M7 y conserva pendientes de validador HTML, QA visual y disponibilidad externa.
 - Secuencia de commits de esta corrección: M7 `9377bb99421f03d5d6035aac343d96128d0ea430`; checkpoint `061e9d0eb1b10fa0190f5c3a6a68023a0b74c302`; tareas `d0cee00b7e03f0b242e9c026d7034fae14d598cd`; checkpoint `1827f2eb286b1921d11c22fed93ea20b6c1571db`; auditoría `c5318c4095bfb0ab904ba6daded5c13a87ea03d7`; checkpoint `a300e1997fb23ba16380a3e153e33ac963ba1190`; changelog `1d4c1de747204fbcf91a974b30c464406989c0c4`.
+
+
+### MAN-CP-MAN-STRUCTURE-004-MARKUP-SWEEP
+- Commit de auditoría: `4e8cbe434b2fd76c5dce32c437dbb6a24148d402`.
+- Barrido estático M1–M10 posterior a la corrección M7: div balanceados en todos los módulos, anidación div dentro de p no detectada, pila de etiquetas vacía y cero IDs duplicados. Se documenta como revisión básica, no como validador HTML5.
