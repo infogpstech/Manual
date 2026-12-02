@@ -1,3 +1,12 @@
+### MAN-UX-PARTV-IMG-006A — inventario visual inicial de los 31 medios
+- Fuente: artifact GitHub Actions 15565065767, directorio Manual Borrador_parte V.docx_media. Se inspeccionan los 31 archivos individualmente mediante hoja de contacto y aperturas ampliadas; dimensiones y SHA-256 quedan en el registro de auditoría de esta sesión.
+- **Duplicado confirmado:** image24.png (612×612) coincide píxel a píxel con assets/images/warning_icon.png. Mantener el asset existente; no duplicar.
+- **QR:** image10/image11/image12/image29 (300×300) ya tienen destinos recuperados en el registro MAN-UX-PARTV-IMG-006A previo. No insertar hasta verificar disponibilidad, tema y autorización de distribución.
+- **Relés:** image4 (3704×2350), image18 (3645×2296) e image23 (588×355) muestran diagramas distintos de relé. No son intercambiables entre sí ni coinciden con los diagramas actuales m2_configuracion_del_relee_3/_5. Requieren cotejo individual de topología, etiquetas, polaridad y contexto; no se sustituye ninguna figura M7.
+- **Fusileras:** image5 (1291×718), image6 (927×550), image7 (583×1090), image15 (745×232), image16 (1581×946), image17 (755×947) e image31 (1299×1112) muestran tablas, diagramas o fotografías de cajas de fusibles. Varias parecen asociadas a vehículos concretos; falta identificar modelo/año y confirmar el apartado exacto antes de integrarlas.
+- **Cableado/vehículos:** image1/image2/image3/image8/image9/image19/image20/image21/image22/image25/image26/image27/image28/image30 contienen fotografías de cableado, botones, cajas o motocicletas. La similitud temática no basta para asignarlas; se requiere contexto fuente y destino de sección.
+- **Iconografía:** image13 (conjunto de candados) e image14 (testigo de motor) no tienen destino confirmado. image24 es duplicado exacto de warning_icon.png.
+- **Decisión:** solo image24 se clasifica como duplicado confirmado. No se añaden assets en esta subfase. Continuar el cotejo con el texto y ubicación original de cada imagen; no publicar diagramas de conexión ni procedimientos eléctricos no validados.
 ### MAN-UX-RELAY-IMG-002 — auditoría de Parte II image8
 - Fuente: artifact GitHub Actions 15565065767, Parte II image8.png (264×392), inspeccionada visualmente.
 - La imagen presenta un relé gris distinto del Bosch negro ya publicado como m2_configuracion_del_relee_1.png en M7; no existe equivalencia visual exacta.

@@ -1,3 +1,13 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006A — inventario visual inicial de Parte V
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Artifact: 15565065767.
+- Se inspeccionan visualmente los 31 medios extraídos del DOCX Parte V (contact sheet y archivos individuales); se registran dimensiones y SHA-256 para trazabilidad en Auditoría.md.
+- image24.png coincide píxel a píxel con assets/images/warning_icon.png; se conserva el asset existente y no se duplica.
+- image10/image11/image12/image29 son QR ya decodificados en el registro anterior; no se publican mientras no se verifiquen disponibilidad, contenido y autorización.
+- image4/image18/image23 son diagramas de relé diferentes entre sí y no equivalentes a los diagramas actuales de M7; no reemplazar ni mezclar sin validar cada variante.
+- Las figuras de fusileras/diagramas (image5/image6/image7/image15/image16/image17/image31) y las fotografías de cableado/vehículos requieren identificar modelo, contexto y destino exactos antes de publicarse.
+- image13 (iconos de bloqueo) e image14 (testigo de motor) quedan sin destino confirmado.
+- Sin cambios de código ni assets. La matriz Parte V continúa abierta; QA responsive global pendiente.
+
 ### MAN-CP-MAN-UX-TOOLS-IMG-001-CLOSE — commit funcional verificado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 44eeb578808f4e14b3b82ce4d3013750c90a1e6e.
