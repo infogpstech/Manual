@@ -3286,3 +3286,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La inspección de `assets/images/` no encontró equivalentes exactos adicionales para las fotografías/diagramas específicos pendientes. Los assets M7 image13/image14 existentes se reutilizan.
 - Restricciones: diagramas de relay, fusilera, BCM y CDI dependen del modelo/año/configuración; no validar terminales, polaridad ni método por similitud visual. Requieren documentación OEM legible y aprobación técnica antes de incorporarse como instrucciones. QR no se publica sin verificación de destino, contenido y permiso.
 - Resultado de auditoría: mapeo editorial PASS; publicación técnica de diagramas y QR bloqueada correctamente; cero cambios funcionales/assets. Plan UX078.
+
+
+### MAN-UX-PARTV-QR-010 — decodificación de QR Parte V
+- Artifact inspeccionado: 15596249451, run 46871152142. Se extrajeron los cuatro PNG originales y se decodificaron con lector QR independiente.
+- image10 (p69; SHA-256 `12a4bfbdf13946ebc4a16c73f81d3701da10bf319928144db7ed58324048f8aa`) codifica `https://www.youtube.com/watch?v=gukqmK_ywoU&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=6`; contexto DOCX: comportamiento de alimentación de bomba tradicional.
+- image11 (p78; SHA-256 `53c4ab90801f06268ea3135f47d48e747a2f8f1304951328561e9bdf69ed6599`) codifica `https://youtu.be/Cn7qpCiL9WU?si=B57HKXcJMvaLt-jK`; el texto inmediato indica «Escanea este código QR para ver el video», antes de bomba tipo ignición.
+- image12 (p96; SHA-256 `dd9d6f3e71a6e8eeae06652d1fb1ed0fc4b977d6468a1c25b2e7cc74b55fbd13`) codifica `https://www.youtube.com/watch?v=qtF-RcteLsk&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=2`; contexto: identificación de línea, multímetro y puertas cerradas. El encabezado de sección requiere cotejo completo.
+- image29 (p253; SHA-256 `2b255c6cd7fa59c2b314efb41be449b9f61d56c749b9bfaaf654acb77f03a8`) codifica `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`; contexto: consideraciones del método de apagado en motocicletas.
+- Resultado: decodificación 4/4 PASS; contexto fuente 4/4 recuperado; sintaxis HTTPS/YouTube 4/4 PASS. No se pudo consultar YouTube desde el entorno de trabajo; títulos, disponibilidad actual, contenido real y derechos de redistribución permanecen sin verificar. Se evita atribuir metadatos no observados y no se publican enlaces activos.
+- Sin cambios de código ni assets. Plan UX079.
