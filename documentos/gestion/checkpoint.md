@@ -1458,3 +1458,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de plan registrado: `e12194b14ed9125dfd8d6585c4ad2b6abba2ec5b`.
 - UX098 refleja la verificación estática global y deja documentada la decisión pendiente sobre M4/M5/M6.
+
+
+### MAN-CP-MAN-STRUCTURE-004-AUDIT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de auditoría registrado: `5776bf3ec0150f2771c77c8ff4ec88cb835a7a85`.
+- Auditoría.md registra la revisión estática de M1–M10 y el punto editorial M4/M5/M6 pendiente.
