@@ -1047,3 +1047,11 @@
 - Iconos de advertencia aumentan de 30px a 34px, con base flex equivalente y ajuste `object-fit:contain`. Se mantienen excepciones para iconos de control remoto, portada y videos.
 - No se modifican HTML ni assets. Code review estático sin bloqueantes; QA visual responsive real pendiente.
 - Commit funcional: `9eb7e1c9b27c529ee2ec98513d455eb9085d17c6`.
+
+
+## 2026-12-02 — MAN-SRC-011-O: sincronización de matriz de trazabilidad
+- **Archivo:** `documentos/gestion/Matriz_trazabilidad_fuentes_web.md`.
+- **Cambio:** se añadió una sección fechada para reflejar la cobertura implementada en M1 §1.3, M2 §2.3, M3 recepción, M4 tendido/registro, M6 desmontaje/higiene y M8 fallas/reclamos.
+- **Control:** se conserva el historial de auditoría; se distinguen implementaciones editoriales de validación técnica, OEM y QA visual.
+- **Sin cambios:** HTML, CSS, JavaScript y assets.
+- **Commit matriz:** `51524729d0e305ef049fa989d49911a9d170a6f6`.
