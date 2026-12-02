@@ -245,7 +245,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-RECEPTION-012 — completar identidad documental y seguridad de recepción en M3
 - **Fase:** P1 — cobertura editorial de recepción.
-- **Estado:** auditoría y respaldo completados; implementación preparada.
+- **Estado:** implementación y revisión estática completadas; GitHub Pages SUCCESS; QA de navegador real pendiente.
 - **Hallazgos:** M3 §6 compara marca, modelo, placa y color, pero no menciona año ni VIN en la lista textual; tampoco explica qué hacer ante discrepancia documental. M3 §3/§6 menciona neutral para transmisión manual, pero no posición P para automática.
 - **Fuente y evidencia:** Auditoría.md líneas 1188, 1637 y 1758; presentaciones 1 y 2. La presentación 1 incluye ejercicio de discrepancia de placa con detención/reporte; presentación 2 indica neutral o P según transmisión.
 - **Alcance mínimo:** incluir año y VIN en el cotejo textual; indicar que ante discrepancia se detenga la recepción y se reporte al supervisor para aclaración; precisar neutral para transmisión manual y P para automática, conservando freno de estacionamiento.
@@ -261,3 +261,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Revisión estática:** 0 desbalances de div, 16 IDs, 0 IDs duplicados; tres requisitos presentes.
 - **Pendiente:** Code Review independiente, build Pages y QA real de navegador/teclado. La contradicción Smart Key permanece abierta y no se modifica.
 - **Commit funcional:** se registra en el checkpoint documental de cierre siguiente.
+
+
+### Cierre de implementación MAN-UX-RECEPTION-012
+- **Commit funcional:** `45ae8d9702acdcc3108cf758a584823679122126`.
+- **GitHub Pages:** run 46899989411 SUCCESS; build, deploy y reporte de estado completados.
+- **Code Review:** favorable; diff limitado a tres fragmentos respaldados por fuente, sin cambios colaterales.
+- **Pruebas:** comparación inversa exacta PASS; 16 IDs, cero duplicados; div balanceados; requisitos año/VIN, discrepancia y posición P presentes.
+- **Estado:** implementación aprobada estáticamente y desplegada. QA visual/responsive, teclado y lector de pantalla en navegador real siguen pendientes; no se declaran completados.

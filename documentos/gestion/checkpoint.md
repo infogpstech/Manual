@@ -809,3 +809,13 @@
 - Comparación inversa exacta contra respaldo `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS.
 - Revisión estática preliminar: etiquetas div balanceadas, IDs únicos, tres requisitos presentes. Sin cambios en Smart Key, imágenes, formularios, CSS o JS.
 - Code Review, build y QA de navegador pendientes. El commit funcional se registrará en el checkpoint de cierre siguiente.
+
+
+### MAN-CP-MAN-UX-RECEPTION-012-CLOSE — implementación M3 desplegada
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional: `45ae8d9702acdcc3108cf758a584823679122126`.
+- M3: cotejo de identidad ahora enumera marca/modelo/color/año/placa/VIN; discrepancias se detienen y reportan al supervisor; transmisión manual en neutral y automática en P (Parking), con freno de estacionamiento.
+- Comparación inversa contra respaldo `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS. Diff limitado a tres frases; 16 IDs, 0 duplicados; div balanceados.
+- Code Review favorable. GitHub Pages run 46899989411: build/deploy/report SUCCESS.
+- Estado: implementación y validación estática completadas. QA visual responsive/teclado/lector de pantalla real pendiente; no se declara cerrado el lote UX.
+- Siguiente: continuar auditorías P1/P2 no bloqueadas; mantener Smart Key, diagramas OEM y QR pendientes de sus validaciones externas.

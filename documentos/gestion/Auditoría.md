@@ -3327,3 +3327,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Comparación inversa contra blob M3 `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS.
 - Validación estática: div balanceados; IDs únicos; sin cambios CSS/JS/assets, formularios ni Smart Key.
 - Pendientes: Code Review independiente, Actions/Pages y QA navegador/teclado real.
+
+
+### MAN-UX-RECEPTION-012 — Code Review y despliegue
+- Diff del commit `45ae8d9702acdcc3108cf758a584823679122126` revisado: solo tres fragmentos textuales de M3 más registros; sin cambios en estructura HTML, IDs, formularios, imágenes, CSS o JS.
+- La lista de identidad incluye los seis campos fuente; la discrepancia detiene la recepción y se reporta al supervisor; transmisión manual/automática queda diferenciada como neutral/P.
+- No se resolvió ni alteró la contradicción Smart Key.
+- Code Review: 0 incidencias bloqueantes; alcance y correspondencia fuente aprobados.
+- GitHub Pages run 46899989411: build SUCCESS, deploy SUCCESS y report-build-status SUCCESS.
+- QA visual/responsive, teclado y lector de pantalla en navegador real permanecen pendientes.
