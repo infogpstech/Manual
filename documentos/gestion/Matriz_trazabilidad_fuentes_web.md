@@ -1546,3 +1546,27 @@ Esta actualización complementa los registros históricos MAN-SRC-011-I/J/L/M/N.
 | Parte III §2.6–2.8 y caso L200 — relé, pines 30/87/87a/85/86 | M7 | **Bloqueado P0** | Contradicciones 85/86 y 30–86/30–85. Requiere diagrama OEM exacto y aprobación técnica; no editar ni generalizar. |
 
 **Resultado de reconciliación:** la matriz ahora refleja los cambios recientes sin cerrar falsamente las brechas técnicas. Los despliegues Pages no se contabilizan como QA visual real. Se mantienen separados los estados implementado, parcial, bloqueado y QA pendiente.
+
+
+
+### MAN-SRC-011-P — revisión cruzada de seguridad Partes IV–VI (2026-12-02)
+
+La revisión es dirigida a los procedimientos de mayor riesgo y no representa aprobación técnica ni cierre exhaustivo del cotejo.
+
+| Fuente | Destino web | Estado actualizado | Evidencia / dependencia |
+|---|---|---|---|
+| Parte IV §2.9 — relé para motocicletas, kill switch/CDI | M7, bloque «Relay para algunos modelos de motocicletas» | **Parcial / bloqueado OEM** | M7 contiene una configuración general; no autoriza uso universal. Requiere tipo de CDI, diagrama y validación por modelo. |
+| Parte IV §§3–4 — empalmes y encintado | M4 | **Parcial** | M4 presenta empalmes y encintado generales; las técnicas de terminal y herramienta deben ajustarse al calibre/componente y no usarse como método de prueba en circuitos sensibles. |
+| Parte IV §5 — terminales remachables | M4 | **Parcial** | M4 explica terminales y crimpado; no implica validación de combinaciones de pines ni de circuitos de bloqueo. |
+| Parte IV §5.5 — botón de pánico | M2/M4 | **Parcial** | La función está documentada; ubicación, accesibilidad y cableado requieren configuración del equipo y evitar zonas de airbag/controles críticos. |
+| Parte IV §§6.1–6.5 — identificación IGN/ACC/START y corte | M7 | **Bloqueado P0** | La prueba invasiva de cortar cable e intentar arrancar sigue presente en M7 línea 361 (MAN-UX-SAFETY-011). No se autoriza como método general. |
+| Parte V §6.5.1 — Push Start, señal negativa única/doble y positiva | M7 | **Advertencia general; procedimiento fuente no aprobado** | M7 indica no cortar/empalmar/aplicar señales sin diagrama OEM. La fuente propone intervenciones que pueden afectar BCM/Smart Key; no copiar sin validación. |
+| Parte V §6.5.2 — corte de bomba de combustible | M7 | **Advertencia general; bloqueado OEM** | M7 advierte incompatibilidad turbodiésel/LPG y no universalidad. La identificación/corte depende del circuito y puede generar fallas o apagado no previsto. |
+| Parte V §6.5.3 — corte ignición/relé/BCM | M7 | **Bloqueado P0** | Contradicciones históricas de 85/86 y L200 permanecen; advertencia general no valida diagramas ni elimina instrucciones anteriores. |
+| Parte V §6.5.4 — bloqueo de arranque | M7 | **Cobertura preventiva parcial** | M7 distingue que no debe detener el vehículo en movimiento; cualquier implementación concreta requiere procedimiento aprobado por modelo. |
+| Parte V §6.5.5 — apagado remoto en motocicletas | M7 | **Parcial / bloqueado OEM** | M7 advierte variación entre ignición, kill switch, CDI/EFI; no se publican conexiones universales. |
+| Parte VI §6.5.6 — vehículos no aptos para bloqueo | M9 | **Cobertura general implementada; lista específica no trasladada** | M9 exige evaluación por configuración, separar ubicación de bloqueo y detener si falta método comprobado. La lista por marca/modelo/año/versión requiere validación antes de incorporarse. |
+| Parte VI §6.6–6.9 — terminales, alimentación/fusible, IGN y apertura de seguros | M4/M7 | **Parcial / bloqueado según circuito** | No universalizar 10 A, calibres, colores ni puntos de conexión. Requiere dimensionamiento y documentación OEM; señales resistivas/BCM no admiten pruebas indiscriminadas. |
+| Parte VI §6.10 — antena y micrófono | M2/M4 | **Parcial / privacidad pendiente** | M2 describe pines generales; validar pinout/arnés por modelo. GNSS no equivale a cobertura GSM. Falta política explícita de consentimiento/aviso, acceso y retención de audio. |
+
+**Hallazgo transversal:** M7 mantiene instrucciones técnicas heredadas de relés, L200 y motocicletas, mientras añade advertencias generales al final. Las advertencias no retiran ni validan automáticamente las instrucciones anteriores. La corrección requiere tareas atómicas con respaldo, aprobación técnica/OEM y comparación inversa. No se modificó código en esta revisión.

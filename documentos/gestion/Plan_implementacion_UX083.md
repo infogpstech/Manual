@@ -24,3 +24,9 @@ La auditoría queda registrada, sin cambios funcionales. No modificar ni ampliar
 - Confirmar que la matriz K refleje cada estado parcial/bloqueado.
 - Mantener la prueba invasiva de corte y relés 85/86/L200 como P0 pendientes de corrección autorizada.
 - No declarar cierre de la auditoría completa Partes IV–VI hasta mapear cada requisito y medio.
+
+## Resultado
+- La matriz K incorpora la revisión dirigida de los procedimientos críticos de Partes IV–VI.
+- Se registra que las advertencias generales de M7 no eliminan las instrucciones técnicas heredadas.
+- No se modifica código ni se declara aprobada ninguna conexión o procedimiento.
+- La auditoría exhaustiva de Partes IV–VI permanece abierta.

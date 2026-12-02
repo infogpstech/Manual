@@ -297,3 +297,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Hallazgos:** M7 conserva instrucciones históricas de relés y prueba invasiva de corte, junto con advertencias nuevas; las advertencias no eliminan ni validan los procedimientos antiguos. M9 presenta criterios generales de suspensión, pero no reproduce toda la lista de modelos restringidos. M2/M4 contienen periféricos y pines generales, sin sustituir fichas OEM por versión exacta.
 - **Restricciones:** no editar ni ampliar instrucciones de corte, relés, Smart Key, CDI, bomba, BCM, fusibles, batería, sensores, apertura de seguros o pinouts sin documentación OEM y aprobación técnica. No publicar métodos de vigilancia encubierta; privacidad/consentimiento de audio sigue pendiente.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX083.md`.
+
+### Resultado MAN-SRC-011-P — matriz de Partes IV–VI actualizada
+- Se cotejan los procedimientos críticos de Parte IV §2.9/§3–6, Parte V §6.5.1–6.5.5 y Parte VI §6.5.6–6.10 contra M2/M4/M7/M9.
+- Se confirma que M7 conserva instrucciones históricas de relé, L200, motocicletas y prueba de corte; las advertencias recientes no las retiran ni validan.
+- M9 mantiene evaluación general de factibilidad; no se incorporan listas de modelos ni métodos sin validación.
+- Privacidad/consentimiento de audio, pinouts de micrófono, antena, relés, CDI, Push Start, bomba, BCM, fusibles y circuitos de puerta permanecen parciales/bloqueados.
+- Matriz actualizada con estados explícitos. Sin cambios HTML/CSS/JS/assets.
+- **Estado:** revisión dirigida completada; auditoría exhaustiva de Partes IV–VI continúa abierta.

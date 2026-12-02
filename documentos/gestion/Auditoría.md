@@ -3361,3 +3361,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **M2 actual:** blob `aff9be2533c5a0c5d62c740740e974f6b0f64c66`. Contiene pines generales de micrófono/audio; no debe asumirse que ello valida automáticamente MICP/AGND de otra versión de arnés.
 - **Hallazgos dirigidos:** (1) relé de motocicleta/CDI depende del tipo de CDI y del diagrama; (2) Push Start de Parte V propone aplicar señales en conductores del botón, con riesgo de BCM/Smart Key y apagado inesperado; M7 actualmente advierte no intervenir sin diagrama OEM; (3) corte de bomba y BCM no son universales y pueden afectar motores/sistemas distintos; (4) bloqueo de arranque se distingue como método que no debe detener un vehículo en movimiento; (5) Parte VI clasifica vehículos no aptos y separa instalación de ubicación de función de bloqueo; (6) terminales, alimentación/fusibles, IGN y seguros requieren validar calibre, carga, circuito, BCM y documentación; (7) antena GNSS no equivale a cobertura GSM; (8) micrófono requiere pinout por modelo y política de consentimiento/aviso, acceso y retención.
 - **Decisión:** mantener la matriz K como parcial/bloqueada según dependencia. No se cambian HTML/CSS/JS/assets ni se publica un nuevo procedimiento. La revisión no equivale a aprobación OEM.
+
+### MAN-SRC-011-P — resultado de revisión cruzada Partes IV–VI
+- Se cotejaron secciones de relés/motocicletas, empalmes, terminales, botón de pánico, IGN/ACC/START, Push Start, bomba, BCM, bloqueo de arranque, vehículos no aptos, alimentación, seguros, antena y micrófono.
+- M7 contiene instrucciones heredadas de relés/L200/motocicletas y prueba invasiva de corte, además de advertencias nuevas. Las advertencias no sustituyen la retirada/revisión de los pasos anteriores.
+- M9 tiene criterios generales de factibilidad; no se añade la lista de modelos fuente sin validación de año/versión/mercado.
+- M2/M4 contienen pines y periféricos generales, pero no validan automáticamente variantes de arnés. Privacidad/consentimiento de audio sigue pendiente.
+- No se modificó código. Los bloqueos P0 requieren documentación OEM y aprobación técnica.

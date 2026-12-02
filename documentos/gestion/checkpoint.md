@@ -849,3 +849,12 @@
 - Actualización de matriz: commit 22d52de823aaaa06d074f0a3d3618a51513693e7.
 - La matriz mantiene los registros previos íntegros y añade estado verificable de Parte III para M3/M4/M5/M6/M7.
 - MAN-SRC-011-O queda completada; la continuidad de MAN-SRC-011 pasa al siguiente bloque pendiente de auditoría Partes IV–VI.
+
+### MAN-CP-MAN-SRC-011-P-CLOSE — revisión dirigida Partes IV–VI
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 4027ee84a13d40eaea8f3c76be4ea40ef10153d0.
+- Artifact fuente: 15602995648; ZIP SHA-256 a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+- Se actualiza la matriz K con cobertura y bloqueos de Partes IV–VI para M2/M4/M7/M9.
+- Hallazgo principal: las advertencias nuevas de M7 no eliminan las instrucciones históricas de relés/L200/motocicletas ni la prueba invasiva de corte. Mantener P0 hasta aprobación técnica/OEM y corrección atómica.
+- Privacidad/consentimiento de audio, pinouts, fusibles, alimentación, BCM, Push Start, CDI y circuitos de puertas continúan pendientes de validación.
+- Sin cambios de código/assets. Revisión dirigida completada; auditoría exhaustiva Partes IV–VI continúa abierta.
+- Commit de actualización: se registra en el checkpoint documental siguiente.
