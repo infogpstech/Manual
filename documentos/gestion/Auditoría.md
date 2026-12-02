@@ -3868,3 +3868,17 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Comparación:** contenido final M7/CSS coincide exactamente con los cambios preparados sobre los respaldos; sin cambios ajenos al alcance.
 - **Pruebas:** dos iconos y referencias correctas; WebP preservado; regla CSS única; div balanceados; IDs duplicados 0. Resultado estático PASS.
 - **Limitación:** no se dispone de navegador real en esta ejecución; QA visual desktop/móvil y comprobación de legibilidad permanecen pendientes.
+
+
+## MAN-SRC-CONTENT-009 — cotejo visual de imágenes y tablas de Partes II–VI (2026-12-02)
+- **Evidencia:** artifact 15602995648, workflow 46878861942, mapa `docx_image_context.tsv`. El mapa contiene 260 referencias de imagen en siete DOCX; 260 están resueltas y 0 presentan relaciones rotas.
+- **Alcance II–VI:** 202 referencias, 179 nombres de medios, 159 huellas SHA visualizadas a nivel de archivo; se identificaron cuatro grupos de duplicados exactos entre partes. Se inspeccionaron hojas de contacto de todos los medios raster y se contrastaron con las imágenes y textos alternativos de M1–M10.
+- **Parte II:** herramientas/materiales y formularios/recepción están representados principalmente en M3/M4/M5; imagen10 del DOCX es un icono de advertencia aunque su alt mencione un relé. No se importa duplicado.
+- **Parte III:** inspección, baterías y verificación están representadas en M3; herramientas en M5; hay candidatos de desmontaje para M6, sin publicación por falta de verificación de derechos y contexto. Diagramas eléctricos/relés quedan bloqueados.
+- **Parte IV:** empalmes, encintado y terminales están representados en M4; botón de pánico en M2. Diagramas de corte/ignición y motocicletas quedan sujetos a P0/OEM.
+- **Parte V:** se conserva la matriz individual existente. Fusileras, relés, BCM y motocicletas específicos no se generalizan.
+- **Parte VI:** M2 §2.3 cubre antena y micrófono con redacción segura; las fotos de producto image20/image22 son candidatas solo tras verificar derechos y compatibilidad. Las figuras de circuitos, alarmas y pinouts no se publican sin ficha OEM de modelo/revisión exactos.
+- **Duplicados entre partes:** (1) Parte V image18/Parte VI image2, diagrama de relé; (2) icono de advertencia compartido entre III/IV/V/VI; (3) Parte V image13/Parte VI image9, hoja de candados; (4) Parte III image52/Parte IV image14, fotografía repetida. Mantener un solo recurso canónico si se autoriza.
+- **Tablas:** los TXT extraídos de Partes II–VI no contienen bloques `[TABLA]` y el mapa no ubica imágenes dentro de tablas nativas. Sí se identifican figuras rasterizadas tabulares: Parte V image15–16 (fusibles Ford Territory 2025) y Parte VI image24–25 (conector/pines y micrófono). No recrear ni publicar sus valores sin validación OEM.
+- **Decisión:** no se agregan imágenes ni se modifica HTML/CSS. La matriz `Matriz_imagenes_Partes_II_III_IV_VI.md` registra el detalle de grupos y decisiones.
+- **Pendiente:** derechos/licencias, validación OEM, extracción/revisión de tablas rasterizadas y QA responsive real. La auditoría visual contextual no equivale a aprobación técnica.
