@@ -1008,3 +1008,5 @@
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/checkpoint.md | MAN-CP-MAN-TASK-RECONCILIATION-001 | Se sincronizan estados históricos de extracción, deduplicación, multímetro y navegación con evidencia de GitHub Actions y Code Review; se mantienen pendientes de QA visual y bloqueos OEM. |
 
 | 2026-12-02 | modulos/modulo6.html, documentos/gestion/IMAGENES_FALTANTES_MODULOS.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-GAPS-001 | Se reutiliza en M6 §6.1 una imagen existente de herramientas plásticas; se actualiza el inventario visual de M1/M6/M8/M9/M10. No se crean assets nuevos; pendientes de derechos/OEM y QA responsive. |
+
+| 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX098.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-UX-STRUCTURE-004 | Se registra verificación estática de M1–M10, TOC dinámico, numeración, IDs y glosario; queda abierta decisión editorial de secuencia M4/M5/M6 y QA visual de navegador. |
