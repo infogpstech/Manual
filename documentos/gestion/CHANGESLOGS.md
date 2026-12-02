@@ -753,3 +753,5 @@
 | 2026-12-01 | modulos/modulo5.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX048.md, checkpoint.md | MAN-UX-AUD-038 | Se normaliza el acordeón 8.1 a 9.1, por su relación temática con Prevención de Accidentes; contenido/ID/orden preservados; comparación inversa y Code Review PASS. |
 
 | 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-038-CLOSE | Se registra el commit funcional b6a393d58eb223ddeed376d2fc20d8b0062cba8a y se conserva checkpoint.md en 30 registros recientes. |
+
+| 2026-12-01 | assets/css/style.css, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-035/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX049.md, checkpoint.md | MAN-CP-UX-AUD-035-START / MAN-UX-AUD-035 | Inicio auditado de consolidación de estilos del H1/subtítulo de portada; cascada efectiva registrada y respaldo exacto creado. Se planifica comparación Chromium desktop/tablet/móvil. |

@@ -2773,3 +2773,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se conserva íntegro el contenido, las imágenes, el orden, el ID m2_prevencion_de_corto_circuito, CSS y JS.
 - Comparación inversa contra respaldo exacto: PASS. Verificación estática: secuencia 6/8/9/9.1, 4 IDs de panel únicos, HTML balanceado (136/136).
 - Code Review estático: 0 blocking, 0 non-blocking, 0 nitpicks. No se ejecutó QA real de navegador ni Beta.
+
+
+### MAN-UX-AUD-035 — auditoría de reglas duplicadas del título de portada
+- Archivo: assets/css/style.css, blob cce907add5832016b6f8cc1b518729c05addc6e1; HTML: index.html, blob eedfca97895088f3e4faf336c5336bcd350f5caf.
+- Se identifican redefiniciones de .cover-copy h1 en líneas 53, 64, 97 y 102, y de .cover-copy .portal-subtitle en líneas 54, 65 y 99.
+- Cascada final actual: H1 centrado, max-width none, desktop clamp(2rem,5vw,3.3rem), line-height 1.12, letter-spacing -.025em, margin 0 auto 18px; móvil clamp(1.85rem,8vw,2.65rem). Subtítulo centrado, clamp(1rem,1.5vw,1.15rem), line-height 1.65, max-width 48ch, margin 0 auto y color muted. El H1 conserva su span inline-block y el HTML incluye un br explícito entre las dos líneas.
+- La regla móvil antigua text-align:left del subtítulo queda sobrescrita por la regla base posterior; el valor efectivo es center también en móvil. La regla max-width del H1 queda sobrescrita por max-width:none.
+- Decisión: consolidar el estilo final efectivo en las reglas base y dejar únicamente el ajuste móvil del tamaño H1; retirar duplicados que no cambian el resultado computado.
+- QA: Chromium disponible en el entorno. Se prepararán capturas comparativas de escritorio, tablet y móvil antes/después; la captura se limitará al área de portada para aislar el cambio.

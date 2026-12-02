@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-CUT-METHODS-005 — inicio de recuperación de métodos de apagado Parte V
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se cotejó el DOCX Parte V contra los módulos publicados. La fuente contiene los apartados 6.5.1–6.5.5: señal directa al botón Push Start (única/doble/positiva), corte por bomba de combustible, corte de ignición, bloqueo de arranque y métodos para motocicletas.
-- M7 actualmente cubre configuración de relés y parte de identificación de conductores, pero no contiene los apartados detallados 6.5.1–6.5.5. M9 contiene criterios generales de casos especiales, pero no los procedimientos de la fuente.
-- Se registró MAN-UX-CUT-METHODS-005 en Auditoría.md y Tareas_activas.md. Respaldos exactos de M7, M9 y documentación en documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/.
-- Se inspeccionó contacto visual de los 31 medios de Parte V. Incluyen diagramas de relé, fusileras, cableado, motocicletas, QR y advertencias; no se ha realizado aún correspondencia individual con módulos/assets.
-- No se modificó código ni se incorporaron imágenes. La integración queda sujeta a revisión de seguridad técnica porque la fuente describe intervenciones en circuitos de encendido, combustible, BCM, CDI y Push Start que no deben generalizarse.
-- Próximo: revisar el texto de cada subapartado 6.5.1–6.5.5 con criterio de seguridad, decidir distribución M7/M9 y cotejar las imágenes de Parte V antes de implementación. No ejecutar Beta.
-
-
 ### MAN-CP-UX-PARTV-IMG-006 — inicio de cotejo de imágenes Parte V
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se creó e inspeccionó contacto visual de los 31 medios extraídos de Manual Borrador_parte V.docx.
@@ -270,3 +260,12 @@
 - Comparación inversa PASS; contenido/ID/imágenes preservados; 4 IDs de panel únicos; HTML balanceado; Code Review 0/0/0.
 - MAN-UX-AUD-038 completada en código y revisión estática. QA real de navegador y Beta pendientes.
 - Próximo: continuar con MAN-UX-AUD-035 (consolidación de estilos del título de portada) o la siguiente tarea de mayor prioridad tras revisar dependencias activas.
+
+
+### MAN-CP-UX-AUD-035-START — inicio de consolidación CSS portada
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: f781a7037d308a89786873d1c82d55772d9e55f5.
+- Se auditan assets/css/style.css e index.html. H1/subtítulo tienen redefiniciones duplicadas, pero se identifica el resultado efectivo de cascada y se confirma el salto de línea explícito del H1.
+- Se consolidarán únicamente los selectores H1/subtítulo, manteniendo tamaños y alineación efectivos. Chromium disponible para capturas 1440×900, 768×1024 y 390×844.
+- MAN-UX-AUD-035 existente se actualiza. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-035/assets__css__style.css (blob cce907add5832016b6f8cc1b518729c05addc6e1).
+- Plan UX049 y auditoría registrados. Sin cambios CSS en este commit.
+- Siguiente: consolidar reglas y ejecutar comparación visual/computada en Chromium.

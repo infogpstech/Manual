@@ -117,8 +117,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-035 — consolidación pendiente de estilos del título de portada
-- La inspección estática confirma que la regla final centra el H1 y que el HTML conserva las dos líneas solicitadas, pero `.cover-copy h1` y el subtítulo se redefinen en varios bloques CSS (líneas 53–65 y 97–102).
-- Consolidar reglas sin cambiar el resultado visual y validar con navegador/capturas en escritorio, tablet y móvil. Sin edición funcional durante auditoría.
+- Auditoría: assets/css/style.css contiene reglas repetidas para `.cover-copy h1` y `.cover-copy .portal-subtitle` en los bloques base, móvil y MAN-UX-010.
+- El resultado de cascada actual es: H1 centrado, tamaño desktop `clamp(2rem,5vw,3.3rem)`, line-height 1.12, letter-spacing -.025em; móvil `clamp(1.85rem,8vw,2.65rem)`. Subtítulo centrado, tamaño `clamp(1rem,1.5vw,1.15rem)`, line-height 1.65 y max-width 48ch. El HTML conserva el salto de línea «Manual de capacitación / Técnica».
+- Alcance: consolidar solo estas reglas, conservar exactamente el resultado calculado, el comportamiento móvil y la estructura de dos líneas. No alterar la composición de portada ni otros estilos.
+- Estado: auditada y respaldada; implementación pendiente. Se validará con Chromium headless y capturas en escritorio, tablet y móvil.
 
 
 ## MAN-UX-AUD-036 — restituir comunicación de fallas eléctricas al responsable
