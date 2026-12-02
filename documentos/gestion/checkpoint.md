@@ -1865,3 +1865,10 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M6-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive M6 creado en documentos/gestion/mockups/mockup_editorial_m6.html; commit 1dd10efd3e9ed39e2578132d45724127ead2d25b.
 - Se diferencian desmontaje, desinstalación y reactivación; la advertencia de intervención eléctrica queda destacada. No equivale a QA navegador.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M7-AUDIT
+- Fecha: 2026-12-02. Auditoría M7 registrada; commit 21508b71b25bccc41639426a0db910d9864d7b5a.
+- 22 encabezados/12 imágenes; sin títulos duplicados; un icono decorativo sin alt.
+- Candidato de similitud pendiente: m7_sleep_mode_locks.png / .webp. No se borran ni reemplazan.
