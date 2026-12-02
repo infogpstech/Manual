@@ -3233,3 +3233,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-IMG-RECOVERY-003 — ajuste de documentación
 - El MD principal queda sincronizado con el resultado final Actions #29 / artifact 15602995648 y con la prueba local real (447 únicos, 78 reutilizaciones).
 - Se precisa el recuento DOCX: 27 duplicados en total, 26 raster y un WDP; los originales se preservan por compatibilidad de referencias.
+
+
+### MAN-UX-IMG-WARNING-ICON-001 — requisito global de reutilización
+- Se registra la solicitud de mantener una sola copia del icono triangular con signo de admiración usado en notas importantes/advertencias.
+- El recurso conocido es `assets/images/warning_icon.png`; Parte V image24 fue identificado previamente como duplicado exacto.
+- La auditoría pendiente debe revisar referencias HTML/CSS y archivos físicos; cualquier aviso debe reutilizar la ruta canónica. Solo se retirarán duplicados idénticos tras comprobar dependencias. Iconos triangulares con significado/diseño distinto quedan fuera del alcance.
+- Estado: requisito registrado; auditoría e implementación pendientes.
