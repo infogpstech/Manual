@@ -1671,3 +1671,12 @@
 - M3 §3.1.6: se eliminaron los dos encabezados genéricos de galería; se reordenaron los pasos de identificación, preparación y encendido y se integraron las imágenes originales junto a las instrucciones relacionadas.
 - Respaldo HTML exacto previo: e824064f4badf9eecc31262de9cd7dac9ba65631. No se eliminaron ni sustituyeron archivos de imagen.
 - Siguiente: aplicar excepción CSS responsive para el formulario y la infografía de recepción; actualizar registros y pruebas.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-CSS
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- CSS responsive confirmado en commit 3ef49f55aef6b2a8b406e0a40215a9c45376156a.
+- Se crean excepciones semánticas de altura para el formato de orden de trabajo y la infografía de recepción; en móvil se permite altura natural y ajuste al ancho disponible.
+- Se define tamaño propio para las imágenes del paso de inspección; las reglas globales de 260px permanecen sin alteración para el resto del manual.
+- Respaldo CSS previo: fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99. Siguiente: pruebas estructurales, comparación inversa y Code Review; después registrar resultados y mockup.
