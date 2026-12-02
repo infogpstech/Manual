@@ -94,7 +94,7 @@
 
 ### MAN-UX-EDITORIAL-001 — actualización M3: matriz imagen→paso y auditoría (2026-12-02)
 - Estado: auditoría de asociación completada; sin cambios de código. Mockup M3 existente identificado como parcial.
-- Inventario: 33 IMG (31 informativas con alt, 2 iconos decorativos sin alt); 14 imágenes en §3.1.6; §3.1.7–§3.1.9 reúnen otras 7 (4 interiores, 2 exteriores y 1 de comunicación).
+- Inventario: 33 IMG (30 informativas con alt, 3 iconos decorativos sin alt); 14 imágenes en §3.1.6; §3.1.7–§3.1.9 reúnen otras 7 (4 interiores, 2 exteriores y 1 de comunicación).
 - Requisitos derivados: (1) ubicar infografía de identificación después de la instrucción que ilustra; (2) separar visual y semánticamente los seis medios de revisión de voltaje/testigos/funciones, sin cambiar contenido eléctrico no aprobado; (3) ampliar mockup a §3.1.6–§3.1.9; (4) no eliminar ni declarar duplicados los formularios sin comparación binaria/visual; (5) no consolidar CSS sin QA de regresión.
 - Hallazgos: M3-EDT-IMG-01 P1, IMG-02 P1, IMG-03 P2, IMG-04 P2, IMG-05 P0 bloqueado por validación técnica/OEM.
 - Siguiente paso: actualizar el mockup M3 con cobertura completa del flujo, manteniendo el contenido fuente y las imágenes existentes; continuar después con auditoría semántica por sección.

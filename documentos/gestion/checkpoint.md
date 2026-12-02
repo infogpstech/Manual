@@ -1975,3 +1975,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M3-MAP-AUDIT-VERIFY
 - Corrección de conteo: §3.1.7–§3.1.9 contiene siete imágenes (4 interiores, 2 exteriores y 1 de comunicación), no cinco.
 - Commit de auditoría documental confirmado: 480592fb34fecd4fcb32bf8988b30029b7bb196a.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-IMG-COUNT-CORRECTION
+- Revisión individual de etiquetas IMG: 33 referencias totales = 30 imágenes informativas con alt + 3 iconos decorativos de advertencia sin alt. Se corrige el conteo previo de dos iconos.
+- Corrección de inventario §3.1.7–§3.1.9: siete imágenes (4 interiores, 2 exteriores, 1 comunicación).
+- Commits documentales: auditoría 480592fb34fecd4fcb32bf8988b30029b7bb196a; corrección inventario 4d1e358d45f8b6438cdf431c2953582baa1f5a26.

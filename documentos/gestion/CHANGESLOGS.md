@@ -1170,3 +1170,7 @@
 ## 2026-12-02 — corrección de inventario M3
 - Se corrige el conteo de imágenes de §3.1.7–§3.1.9: siete en total (4 interiores, 2 exteriores y 1 de comunicación). No se modificó código ni contenido del manual.
 - Se confirma el commit de auditoría MAN-UX-EDITORIAL-001-M3-MAP-AUDIT: 480592fb34fecd4fcb32bf8988b30029b7bb196a.
+
+
+## 2026-12-02 — corrección de conteo de iconos M3
+- La revisión individual de las 33 etiquetas IMG confirma 30 imágenes informativas con alt y tres iconos decorativos de advertencia con alt vacío (índices 1, 6 y 26 del inventario). Se corrige el recuento previo, sin modificar HTML.

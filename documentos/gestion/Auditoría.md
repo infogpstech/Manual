@@ -4212,7 +4212,7 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 **Base verificada:** rama redesign/manual-ux-2026-11-30, HEAD 8bfc98b5ab1c56e4f8b61c8dfe436a4aba141ae5; módulo 3 blob 7e3794e80d4183348fe5fd1e4c972df34048f8aa; CSS assets/css/style.css blob 3b86ddeac0e75a077b34548c65d5791f00c14799; mockup M3 blob 6c9da5450a2fd83f620a1398fc73a9f2bddbcf45.
 
 ### Inventario y asociaciones
-- M3 contiene 33 referencias IMG: 31 imágenes informativas con alt no vacío y dos iconos de advertencia con alt vacío, tratados como decorativos porque el texto de la advertencia ya aporta el significado.
+- M3 contiene 33 referencias IMG: 30 imágenes informativas con alt no vacío y tres iconos de advertencia con alt vacío, tratados como decorativos porque el texto de la advertencia ya aporta el significado.
 - §3.1.1: tres imágenes de materiales/terminales/adhesivo; asociación contextual correcta con preparación de materiales.
 - §3.1.2: dos documentos diferentes (m1_inspeccion_de_vehiculo_4.png y m1_inspeccion_de_vehiculo_5.png), ambos con clase .img-formulario-orden; no hay evidencia binaria para declararlos duplicados.
 - §3.1.3: m3_aseguramiento_area_trabajo.webp acompaña la lista de verificaciones del área.
