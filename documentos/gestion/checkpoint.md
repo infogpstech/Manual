@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-RECEPTION-IMG-009 — inicio de matriz visual Parte II
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se inventariaron 33 medios de Manual Borrador_parte II.docx; 28 se pudieron previsualizar en contacto visual. Cinco archivos WMF/EMF/WDP no se visualizaron en el entorno disponible.
-- Se registraron correspondencias probables para herramientas (M5), adhesivo/terminales/materiales y formularios (M3), relé Bosch (M7), testigos del tablero (M3) y mapa del habitáculo (M3).
-- Pendientes principales: infografías de recepción e identidad del vehículo sin equivalentes exactos localizados; formularios y collages deben cotejarse por campos y elementos; WMF/EMF/WDP requieren conversión/inspección compatible.
-- MAN-UX-RECEPTION-IMG-009 registrada en Auditoría.md y Tareas_activas.md. Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009/.
-- No se modificaron assets ni imágenes. No se ejecutó QA navegador ni Beta.
-- Próximo: completar inspección de los formularios y recursos gráficos de recepción; verificar las figuras fuente frente a M3 y M5 y separar recursos de uso operativo/administrativo.
-
-
 ### MAN-CP-UX-RECEPTION-IMG-009A — confirmación visual de formularios y testigos
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Correspondencias confirmadas: DOCX Parte II image11.jpeg → m1_inspeccion_de_vehiculo_4.png; image12.png/image13.png son duplicados y corresponden a m1_inspeccion_de_vehiculo_5.png; image25.png → _11 (testigos); image26.png → _12 (habitáculo).
@@ -267,3 +257,12 @@
 - Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - La infografía fuente de PDF p.25 sigue pendiente por derechos y carga binaria. MAN-UX-AUD-031 completada en texto; QA real/Beta pendientes.
 - Siguiente: continuar con la siguiente tarea pendiente de implementación, manteniendo pendientes visuales registrados.
+
+
+### MAN-CP-UX-AUD-031-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-031: c76505d8d63a6241eab4f98ff4129d5cf12345d1.
+- M3 §3 contiene los cinco controles de aseguramiento del área de PDF p.25 y el párrafo de disponibilidad actualizado.
+- Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-031 completada en texto. La infografía fuente y QA real/Beta permanecen pendientes.
+- Siguiente: revisar tareas de implementación activas con mayor prioridad y dependencias; no iniciar Beta mientras haya implementación pendiente.
