@@ -2299,3 +2299,9 @@
 - M7 actualizado en commit `f1352921bf743a0720d6583e73e51c89de921873`: se elimina únicamente el contenedor independiente de `m7_sleep_mode_locks.webp` en §7.2.1.
 - Se conservan los iconos individuales inline: lock en §7.2.1 y unlock en §7.2.2. Sin cambios en texto técnico, CSS, IDs ni orden de otros elementos.
 - Siguiente: alinear el mockup M7 con la representación inline y ejecutar comparación inversa/pruebas.
+
+
+### MAN-CP-MAN-UX-IMG-074-MOCKUP
+- Mockup M7 alineado en commit `9ec66258979b68fc7afedc058f6092773e83b160`: lock y unlock ahora aparecen inline junto a las acciones de cierre/apertura; se elimina la galería con la imagen compuesta.
+- Se aplica en el mockup la misma regla compacta `.remote-control-icon` ya existente en producción. Sin recursos externos ni cambios al CSS productivo.
+- Siguiente: comparación inversa, rutas/alt/estructura, Code Review y actualización de registros de cierre.
