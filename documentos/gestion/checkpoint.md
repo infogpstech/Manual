@@ -1906,3 +1906,7 @@
 - Fecha: 2026-12-02. Retirados dos H3 redundantes en M10: «10.4.1. Términos y Conceptos Claves» y «10.5.1. Control documental»; commit 2414e78782f7663cfee386356fd4d883591958d6.
 - Se conservan los títulos de acordeón, definiciones, tabla y contenido. Los H3 no tenían ID ni referencias internas.
 - Respaldo HTML previo: 99aef2dfa1fc4fa4e4fea3572b813354b007e3dd.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-8-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive creado en documentos/gestion/mockups/mockup_editorial_m8.html; commit d6e440aeaf4263618f961023e57a3f66a35a0726. Maqueta estructural para escritorio/móvil; QA navegador pendiente.
