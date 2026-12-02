@@ -1736,3 +1736,19 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | M2/M4 audio y arnés | Pines/componentes descritos; gobernanza de audio ausente | Mantener bloqueo de privacidad hasta política corporativa aprobada. |
 
 **Evidencia de revisión:** M2 blob a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd; M4 blob 1aa942c0a612b0ceed59c624167cb3a2368cbd8b; M7 blob bf7fd0a20bc2fe62a8ad62bf11101c6636723ed8; M9 blob 22653569d97293906736d7496c9dea1a9f8a1650. Revisión estática; sin cambios funcionales ni pruebas eléctricas.
+
+
+### MAN-SRC-011-O — actualización de cobertura y estados (2026-12-02)
+
+Esta actualización añade el estado de implementaciones recientes sin sustituir ni borrar los registros de auditoría anteriores.
+
+| Área / fuente | Implementación comprobada | Estado de trazabilidad | Pendiente / restricción |
+|---|---|---|---|
+| Parte I §2.1 — competencias previas | M1 §1.3 incorpora siete competencias en forma resumida, sin instrucciones eléctricas ni pinouts. | Cubierto en nivel introductorio; contenido distribuido entre módulos. | Cotejo frase a frase y revisión editorial siguen abiertos. |
+| Parte II — periféricos GPS | M2 §2.3 agrupa botón de pánico, antena GPS externa y servicio de micrófono; incluye compatibilidad condicionada y comprobación final. | Cobertura editorial parcial implementada. | Modelos, asignaciones, conexiones y funciones dependen de manual/configuración del equipo; no inferir pines ni colores. |
+| Parte III — recepción | M3 incorpora identidad con marca/modelo/color/año/placa/VIN, detención y reporte de discrepancias, y posición neutral/P según transmisión. | Implementado y trazado a las presentaciones 1 y 2; Pages run 46899989411 SUCCESS. | QA responsive, teclado y lector de pantalla en navegador real. No resolver aquí la contradicción Smart Key. |
+| Parte III — arnés y conexiones | M4 conserva los contenidos de tendido/registro auditados en las actualizaciones anteriores. | Cobertura existente; no reabrir cambios ya aprobados. | Procedimientos eléctricos, calibres, colores, terminales y conexiones siguen sujetos a evidencia técnica/OEM. |
+| Parte VII — desmontaje e higiene | M6 contiene desmontaje/almacenamiento y §6.4 higiene/limpieza; se reutiliza un recurso visual existente para prevención de cortocircuito. | Implementación editorial/visual parcial confirmada. | QA responsive real; no ampliar procedimientos de desconexión o intervención eléctrica sin validación. |
+| Parte VII — fallas y reclamos | M8 incorpora contenido no invasivo de revisión visual, documentación y atención de reclamos, además de tabla de síntomas. | Cobertura editorial parcial. | Validación completa contra fuente y QA de navegador pendientes; no incluir pruebas eléctricas invasivas. |
+
+**Reglas de lectura:** «Implementado» describe presencia editorial/estática, no certificación técnica del procedimiento. «SUCCESS» de Pages confirma el resultado del flujo de despliegue indicado, no sustituye QA visual ni aprobación OEM. Los hallazgos de las matrices anteriores permanecen como historial y no se consideran anulados por esta actualización.
