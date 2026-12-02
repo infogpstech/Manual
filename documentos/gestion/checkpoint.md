@@ -1926,3 +1926,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-RECORD-CHANGESLOGS.md
 - Fecha: 2026-12-02. Registro de la primera pasada M1–M10 actualizado en documentos/gestion/CHANGESLOGS.md; commit 56ef006dfc140aa81c502ef7670916edb0b1607a.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-RECORD-Auditoría.md
+- Fecha: 2026-12-02. Registro de la primera pasada M1–M10 actualizado en documentos/gestion/Auditoría.md; commit dac7633912e14522b656297338e3bcb0656e37c9.
