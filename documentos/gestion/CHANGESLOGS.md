@@ -1078,3 +1078,11 @@
 - Se identifican dos encabezados genéricos de referencias visuales en 3.1.6 y dos grupos de imágenes que deben revisarse para su integración junto a los pasos.
 - CSS global fija las imágenes editoriales en 260px; la clase de formulario limita ancho a 760px pero no exceptúa la altura normalizada.
 - Sin cambios de HTML/CSS/assets en esta fase. Los binarios no estuvieron disponibles para confirmar diferencias de brillo.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: barrido estructural M1–M10
+- Se inspeccionaron estáticamente encabezados H1–H6 y etiquetas IMG de los diez módulos.
+- Inventario: M1 12/1; M2 13/18; M3 29/33; M4 13/16; M5 18/32; M6 7/2; M7 22/12; M8 9/1; M9 4/1; M10 4/0 (encabezados/imágenes).
+- El filtro detecta dos encabezados genéricos de galería en M3. Rutas src repetidas en M2/M3/M5 corresponden a iconos de advertencia compartidos.
+- No se detectaron duplicados exactos de rutas de imágenes de contenido dentro de un mismo módulo. La comparación visual de archivos distintos sigue pendiente.
+- No se realizaron cambios en módulos, CSS ni assets.

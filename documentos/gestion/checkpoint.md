@@ -1653,3 +1653,12 @@
 - Auditoría piloto M3 completada estáticamente: 3 recursos de formulario/orden a cotejar visualmente; dos encabezados de galería genéricos en 3.1.6; altura editorial global 260px sin excepción efectiva de formulario.
 - No se modificó HTML/CSS/assets. No se decide eliminar imágenes hasta comparar visualmente brillo, contenido y propósito.
 - Próxima fase: mockup editorial M3 y cotejo visual de formularios/ubicación de imágenes; después extender por módulos M1–M10.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-STRUCTURE-SWEEP
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: bfefbc2f126599ce1cee689ebbe87aabd5dc586b.
+- Requisitos editoriales permanentes registrados en MAN-UX-EDITORIAL-001 y Plan UX101.
+- Barrido estático M1–M10 completado: encabezados/IMG por módulo = M1 12/1, M2 13/18, M3 29/33, M4 13/16, M5 18/32, M6 7/2, M7 22/12, M8 9/1, M9 4/1, M10 4/0.
+- Filtro de títulos detecta los encabezados «Referencias visuales…» de M3. src repetidos en M2/M3/M5 son iconos de advertencia, no duplicados de contenido.
+- Duplicados visuales entre archivos distintos, brillo/contraste y mockups por módulo no se consideran validados.
+- Siguiente: cotejo visual de formularios M3, mapa de imagen→paso y mockup M3 desktop/móvil; luego mockups M1–M10.

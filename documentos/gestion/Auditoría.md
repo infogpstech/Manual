@@ -4036,3 +4036,25 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Plan de fase: documentos/gestion/Plan_implementacion_UX101.md.
 - Siguiente: preparar mockup editorial de M3 y mapa módulo/sección/imagen; inspección visual de los tres formularios; determinar la imagen correcta y sus dimensiones de presentación; diseñar el nuevo flujo de imágenes de encendido.
 - Después: aplicar cambios mínimos con respaldos exactos, pruebas HTML/DOM, comparación inversa y revisión de código. Extender la misma auditoría y mockup a M1–M10.
+
+
+## MAN-UX-EDITORIAL-001 — barrido estructural M1–M10 (2026-12-02)
+
+### Inventario estático de encabezados e imágenes
+| Módulo | Encabezados H1–H6 | Etiquetas IMG | Observación inicial |
+|---|---:|---:|---|
+| M1 | 12 | 1 | Sin candidatos detectados por los filtros de títulos genéricos ni src repetido. |
+| M2 | 13 | 18 | Tres referencias al mismo warning icon; repetición funcional de icono, no duplicado editorial. |
+| M3 | 29 | 33 | Dos encabezados genéricos «Referencias visuales…»; tres recursos de formularios/órdenes por cotejar visualmente. |
+| M4 | 13 | 16 | Sin candidatos detectados por los filtros de títulos genéricos ni src repetido. |
+| M5 | 18 | 32 | Cuatro referencias al warning icon; repetición funcional de icono, no duplicado editorial. |
+| M6 | 7 | 2 | Sin candidatos detectados por los filtros de títulos genéricos ni src repetido. |
+| M7 | 22 | 12 | Sin candidatos detectados por los filtros de títulos genéricos ni src repetido. |
+| M8 | 9 | 1 | Sin candidatos detectados por los filtros de títulos genéricos ni src repetido. |
+| M9 | 4 | 1 | Sin candidatos detectados por los filtros de títulos genéricos ni src repetido. |
+| M10 | 4 | 0 | Sin imágenes en el módulo; verificar si la ausencia es intencional según el contenido. |
+
+- El barrido es estático y basado en patrones; no demuestra que no existan redundancias semánticas o visuales en los demás módulos.
+- No se encontraron rutas src de contenido repetidas dentro de un mismo módulo. Las únicas rutas repetidas por el conteo automatizado son iconos de advertencia compartidos en M2/M3/M5.
+- No se verificó duplicidad visual entre archivos distintos ni diferencias de brillo; requiere inspección de los binarios/hojas de contacto.
+- El mockup visual por módulo aún no se ha generado; la matriz de contenido/imagen y el cotejo de formularios M3 son el siguiente paso.

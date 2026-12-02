@@ -10,3 +10,10 @@
 - **Limitación:** no se pudieron inspeccionar los binarios de imagen por el conector GitHub; no decidir cuál tiene el brillo correcto ni eliminar referencias sin cotejo visual.
 - **Plan:** documentos/gestion/Plan_implementacion_UX101.md.
 - **Siguiente paso:** mockup M3 desktop/móvil y cotejo visual de formularios; después extender auditoría/mockups a M1–M10.
+
+
+## Avance de auditoría estructural M1–M10 (2026-12-02)
+- Inventario H1–H6/IMG: M1 12/1; M2 13/18; M3 29/33; M4 13/16; M5 18/32; M6 7/2; M7 22/12; M8 9/1; M9 4/1; M10 4/0.
+- Filtro estático: dos encabezados genéricos de «Referencias visuales…» en M3; referencias repetidas de warning icons en M2/M3/M5 son funcionales.
+- No se encontraron src de imágenes de contenido repetidos dentro del mismo módulo. Esto no descarta imágenes distintas visualmente equivalentes.
+- Pendiente: inspección visual de binarios/contraste, redundancias semánticas, mapa de ubicación y mockup individual desktop/móvil para cada módulo.
