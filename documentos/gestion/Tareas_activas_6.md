@@ -274,3 +274,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Acciones:** mover cutter _4 a su sección, mover crimpadora _5 a Remachadora y corregir alt, añadir image4 pelacables a su sección.
 - **Preservar:** _3 y _6 bajo Otras Herramientas; texto existente sin cambios.
 - **Plan:** documentos/gestion/Plan_implementacion_UX062.md.
+
+
+### Incidencia MAN-UX-TOOLS-IMG-001-RETRY
+- Run 46797573520: fallo de precondición demasiado estricta; el script confundió la presencia esperada de _4/_5 en el grupo original con una integración parcial. No hubo cambios funcionales.
+- Se corrige la guarda para permitir la reubicación desde su grupo original y volver a ejecutar las pruebas.

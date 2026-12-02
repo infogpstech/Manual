@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
- # MAN-UX-TOOLS-IMG-001: correct M5 tool-image mapping and add wire stripper.
+ # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
 permissions:
   contents: write
 jobs:

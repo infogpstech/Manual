@@ -15,3 +15,7 @@
 
 ## Aceptación
 Hash fuente, WebP válido <250 KB, comparación inversa exacta del HTML, IDs únicos, referencias únicas, alt correcto y texto sin cambios; QA visual pendiente.
+
+
+## Incidencia de ejecución y corrección
+Run 46797573520: el script bloqueó erróneamente al detectar los bloques _4/_5 en su grupo original. No se modificó M5. La guarda ahora permite esos bloques y solo bloquea una integración parcial.

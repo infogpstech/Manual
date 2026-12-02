@@ -70,7 +70,7 @@ if not data.startswith(b"RIFF") or data[8:12]!=b"WEBP" or len(data)>250_000:
     raise SystemExit("BLOCKING: WebP pelacables inválido o demasiado pesado")
 
 original=git_show("modulos/modulo5.html")
-if BLOCK4 in original or BLOCK5_NEW in original or NEW_WIRE in original:
+if BLOCK5_NEW in original or NEW_WIRE in original:
     raise SystemExit("BLOCKING: la reorganización de imágenes M5 ya existe parcialmente; revisar manualmente")
 if original.count(GROUP)!=1:raise SystemExit("BLOCKING: grupo de imágenes de Otras Herramientas no coincide")
 html=original.replace(GROUP,GROUP_REMAIN,1)

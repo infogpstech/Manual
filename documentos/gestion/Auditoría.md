@@ -3071,3 +3071,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Parte II image4.jpeg (1200×1147; SHA-256 be4bd3be4fdfb9660ebe85c850ea47cc5e0145f0fd8e72c9c5cfbf751b931708) muestra un pelacables auténtico; no se detecta equivalente exacto en assets.
 - _3 (ratchet/llaves) y _6 (corte diagonal) permanecen bajo Otras Herramientas.
 - Respaldo M5 blob 9e07dc4ce1bbaefa64ef8d5db847d305a6a92fef; CSS blob 36f0d49b9f61afe5a3c4707f0f3840c5525ef1ab.
+
+
+### MAN-UX-TOOLS-IMG-001-RETRY — precondición de reubicación
+- Run 46797573520: los pasos previos PASS; script M5 bloqueó erróneamente porque detectó _4/_5 en su ubicación original, en lugar de reconocer que debía moverlos. No se produjo commit funcional ni cambios de HTML.
+- Se ajusta la guarda para bloquear solo una integración parcial (nuevo pelacables o alt de crimpadora ya corregido) y permitir los bloques antiguos en el grupo inicial.

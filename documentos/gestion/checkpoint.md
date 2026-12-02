@@ -1,3 +1,9 @@
+### MAN-CP-MAN-UX-TOOLS-IMG-001-RETRY — corregir precondición de reubicación
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a5fddefd2e5feeb887a168ad1ae4ce779c1e63a9.
+- Run 46797573520: extracción y todos los pasos previos PASS; el script M5 se detuvo porque la comprobación previa rechazaba los bloques _4 y _5 que todavía estaban en su grupo original (precisamente los que debía mover).
+- No se generó commit funcional ni se alteró M5. Se corrige la precondición: solo bloquear si la imagen nueva o el bloque _5 ya corregido aparecen parcialmente; se permite que _4/_5 antiguos permanezcan en el grupo inicial.
+- Siguiente: volver a ejecutar el flujo y verificar la comparación inversa del HTML.
+ 
 ### MAN-CP-MAN-UX-TOOLS-IMG-001-START — auditoría de herramientas M5
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 82d16e00b431105fc116d8b832a1f030c905a114.
 - En M5, _4 muestra un cutter y _5 muestra una pinza crimpeadora aunque su alt actual la describe como pelacables. Ambos están agrupados bajo «Otras Herramientas» en lugar de sus secciones.
