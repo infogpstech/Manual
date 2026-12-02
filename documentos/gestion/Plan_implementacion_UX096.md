@@ -67,3 +67,9 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Inventario M1–M10: 108 img; 96 figuras no-warning y 12 warning. M2=17, M3=33, M4=16, M5=30, M7=10; M6/M8/M10 sin figuras; M1/M9 solo warning.
 - .figure-float/.figure-float-right y .image-sequence existen en CSS pero no se aplican en los diez módulos. Ningún img se detectó anidado dentro de <p>; sin embargo, hay contenedores de imagen intercalados en bloques de texto, y no se ha verificado aún la continuidad semántica de cada párrafo.
 - **Decisión:** auditoría estática inicial completada; no cambiar CSS/HTML hasta clasificar visualmente orientación y contexto. Siguiente: inspeccionar imágenes por módulo, generar inventario orientación/contexto y proponer alturas/anchos por clases semánticas; luego respaldo e implementación mínima.
+
+
+## Avance UX096-A — lista preliminar de figuras faltantes
+- Se crea documentos/gestion/IMAGENES_FALTANTES_MODULOS.md.
+- M6/M8/M10 no tienen imágenes; M1/M9 solo muestran iconos warning. Se proponen figuras conceptuales para desmontaje, flujo de diagnóstico, evaluación de factibilidad, GNSS/CAN y arquitectura de gestión de energía/IPDM E/R.
+- Las figuras específicas de BMW/Mercedes/Nissan/Mitsubishi/ZNA quedan bloqueadas hasta documentación OEM por modelo/año/mercado. Sin creación ni integración de imágenes en esta fase.
