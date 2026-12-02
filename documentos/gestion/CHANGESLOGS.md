@@ -741,3 +741,5 @@
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX046.md, checkpoint.md | MAN-UX-AUD-033 | Se completa la lista de inspección exterior con los elementos faltantes de PDF p.31; comparación inversa, imágenes preservadas y Code Review estático PASS. |
 
 | 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-033-CLOSE | Se registra el commit funcional c391d8f7bdf57d2b62332be190c1ce5f7d603beb y se mantiene checkpoint.md en 30 registros recientes. |
+
+| 2026-12-01 | modulos/modulo4.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-034/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX047.md, checkpoint.md | MAN-CP-UX-AUD-034-START / MAN-UX-AUD-034 | Inicio auditado de recuperación del protocolo de higiene y limpieza de PDF p.37; se identifica checklist parcial en M4 y se crea respaldo exacto. Sin cambios HTML en este commit. |

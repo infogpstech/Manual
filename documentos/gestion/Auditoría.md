@@ -2742,3 +2742,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Verificación estática: todos los criterios de fuente presentes; 16 IDs únicos, 0 duplicados; HTML balanceado (139/139); imágenes existentes sin cambios.
 - Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks. No se modifican CSS, JS ni navegación.
 - No se ejecutó QA real de navegador ni Beta; quedan para la etapa global.
+
+
+### MAN-UX-AUD-034 — higiene y limpieza durante/después de la instalación
+- Fuente primaria: Manual Borrador.pdf, página impresa 37, apartado 4.4.
+- Revisión de M1–M10: M4 contiene un checklist parcial de herramientas y limpieza en «Verificación Post Instalación», pero no desarrolla las medidas de higiene durante el trabajo ni el procedimiento completo de limpieza antes de entregar el vehículo.
+- Destino seleccionado: modulos/modulo4.html, sección «Verificación Post Instalación» → «5. Herramientas y limpieza». Es el punto de control natural para verificar presentación y limpieza antes de la entrega, y evita duplicar seguridad general de herramientas de M5.
+- Faltantes fuente: manos limpias/guantes; protección de asientos, alfombras, paneles y superficies delicadas; herramientas organizadas y fuera de superficies vulnerables; no dejar tornillos/clips/conectores sobre asientos/tablero; no consumir alimentos/bebidas; retirar residuos inmediatamente; inspección y limpieza final; retiro de herramientas y residuos; limpieza de huellas/polvo/suciedad; revisión de tablero, puertas, asientos, alfombras, consola y zonas intervenidas; retiro de adhesivos/materiales temporales; conservación de condiciones previas; productos adecuados para cada superficie; entrega limpia, ordenada y libre de residuos.
+- Alcance: completar el bloque M4 conservando su checklist existente. No añadir técnicas químicas ni productos específicos no nombrados en la fuente.

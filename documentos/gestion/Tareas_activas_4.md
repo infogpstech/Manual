@@ -110,9 +110,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-034 — recuperar protocolo de higiene y limpieza
-- Fuente: `Modulo 1.pdf`, página impresa 37, apartado 4.4.
-- No se encontró el contenido ni medidas equivalentes en M1–M10. Faltan las reglas de higiene durante el trabajo y el protocolo de limpieza/verificación antes de devolver el vehículo.
-- Incorporar el apartado en la secuencia fuente, sin resumir las medidas de cuidado de superficies y retiro de residuos. Sin cambios funcionales en auditoría.
+- Fuente primaria: Manual Borrador.pdf, página impresa 37, apartado 4.4 «Higiene y Limpieza Durante y Después de la Instalación».
+- M4 ya tiene un checklist parcial en «Verificación Post Instalación» → «5. Herramientas y limpieza», pero omite las reglas de higiene durante el trabajo, protección de superficies, organización de herramientas, manejo de residuos y el protocolo completo de limpieza antes de la entrega.
+- Destino: ampliar el bloque existente en M4, que ya es el punto de control previo a devolver el vehículo. Mantener el checklist actual y añadir las medidas fuente durante la instalación y al finalizar.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## MAN-UX-AUD-035 — consolidación pendiente de estilos del título de portada

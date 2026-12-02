@@ -1,16 +1,5 @@
 
 
-### MAN-CP-UX-INTRO-IMG-001 — inicio de recuperación de introducción e imágenes
-- Fecha: 2026-12-01. Rama: `redesign/manual-ux-2026-11-30`.
-- Se verificó la brecha: portada contiene solo un resumen; M1 no incluía la introducción original del PDF p. 5 y comenzaba con «Control documental y presaberes».
-- Se recuperó artifact `fuentes-extraidas`, ID 15430556642 (132 MB; ZIP local 127 MB), con texto del PDF maestro y medios DOCX I–VII.
-- Se inspeccionó visualmente la hoja de contacto de medios de Parte I: vehículos (image1), logotipo (image2), familia de equipos (image3/image5), GV75W (image4), etiquetas de equipos/pines GV300 (image6/image7), conectores de 16 pines (image8/image9), GV58LAU y leyenda de cableado (image11), etiqueta de cableado (image12), multímetro (image13), probador de línea (image14) y advertencia (image10); image1–14 y hdphoto1 suman 15 referencias. La ubicación definitiva de cada figura se decidirá cotejando la estructura DOCX y el HTML de cada módulo.
-- Respaldos exactos de index, M1, CSS, Auditoría, Tareas_activas y checkpoint guardados en `documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-IMG/` antes de la edición funcional.
-- Auditoría MAN-UX-INTRO-IMG-001 registrada en `Auditoría.md`.
-- Commit funcional `f0154bb2cd4a4cae7ff2438feacfb36ac84ceec3`: cuatro párrafos íntegros de introducción PDF p. 5 incorporados como sección visible en M1, antes del primer acordeón. Verificación estática: sección presente, texto inicial/final presente, orden correcto, 0 IDs duplicados.
-- **Pendiente:** recuperar jerarquía completa de presaberes M1; cotejar las 14 imágenes gráficas de Parte I con módulos 1–3 y confirmar qué recursos ya están publicados; completar la matriz para las siete partes DOCX y PDF; inspección de todas las 79 figuras; prueba real responsive/teclado y Code Review. Beta sigue reservada para cuando no queden tareas de implementación.
-
-
 ### MAN-CP-UX-PRESABERES-002 — cierre de implementación de presaberes M1
 - Fecha: 2026-12-01. Rama: `redesign/manual-ux-2026-11-30`.
 - Tarea MAN-UX-PRESABERES-002: se recuperan los apartados DOCX Parte I §1.1–1.4 (definición de rastreo GPS, fundamentos, componentes del sistema y diferenciación de usos) y se insertan antes del material suplementario actual en el acordeón de presaberes.
@@ -280,3 +269,12 @@
 - Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; imágenes preservadas; Code Review 0/0/0.
 - MAN-UX-AUD-033 completada en código y revisión estática. QA real de navegador y Beta pendientes.
 - Siguiente: MAN-UX-AUD-034, recuperar protocolo de higiene y limpieza desde PDF p.37.
+
+
+### MAN-CP-UX-AUD-034-START — inicio de higiene y limpieza M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: aa51796bd70b378dd832079f2302d54a145458e3.
+- PDF p.37 §4.4 revisado. M4 ya tiene un checklist parcial «Herramientas y limpieza» dentro de Verificación Post Instalación; faltan las medidas completas de higiene durante el trabajo y limpieza antes de la entrega.
+- Se amplía M4 en ese punto, conservando los controles existentes y sin añadir productos o técnicas no descritos en la fuente.
+- MAN-UX-AUD-034 existente se actualiza; no se crea ID duplicado. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-034/modulos__modulo4.html.
+- Plan UX047 y auditoría registrados. Sin cambios de código en este commit.
+- Siguiente: ampliar el bloque M4, comparar contra respaldo y validar las medidas fuente.
