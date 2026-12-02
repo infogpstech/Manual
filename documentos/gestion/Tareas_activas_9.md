@@ -82,3 +82,11 @@
 
 ### Mockup M2
 - Mockup responsive agregado: `documentos/gestion/mockups/mockup_editorial_m2.html` (commit `8eb874c5a733e7a70cd449108154b914874187a5`). Con ello quedan creados mockups HTML para M1–M10. QA de navegador real pendiente.
+
+
+### Auditoría transversal de imágenes y CSS — M1–M10
+- Inventario de referencias de imágenes: 99 usos y 98 rutas únicas, excluyendo iconos de advertencia.
+- Reutilización intermodular de `m2_prevencion_de_corto_circuito_11.png` (M5/M6): conservar, revisar contexto y texto alternativo.
+- Candidato PNG/WEBP en M7: mantener ambos hasta cotejo de contenido y dependencias.
+- Se detectó una cascada CSS con varias reglas históricas para imágenes y media queries solapadas. No consolidar a ciegas; primero ejecutar QA responsive por clase de imagen.
+- Limitación del conector GitHub: no entrega archivos binarios. Comparación visual/brillo y calidad siguen pendientes de inspección con acceso a los recursos.
