@@ -21,3 +21,8 @@ La inspección estática no demuestra funcionamiento real de navegador, foco, te
 
 ## Siguiente
 Solicitar/obtener un entorno de navegador autorizado para QA interactiva y conservar los hallazgos estáticos como baseline.
+
+## Resultado
+- Matriz actualizada con el resultado estático M8/M9/M10.
+- No se encontraron anchors rotos; no se realizó cambio funcional.
+- QA de navegador/teclado/foco/lector de pantalla permanece pendiente.

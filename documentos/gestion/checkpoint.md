@@ -878,3 +878,11 @@
 - Actualización de matriz y auditoría: commit 98caccd3ece4fa959c3ac6d7da962c1905b7e396.
 - MAN-SRC-011-D queda auditada, con implementación bloqueada hasta política corporativa aprobada.
 - Siguiente: continuar trazabilidad de Partes IV–VI y mantener los bloqueos OEM/privacidad sin improvisar procedimientos.
+
+### MAN-CP-MAN-SRC-011-F-CLOSE — navegación M8/M9/M10
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 920d231e7290b919607edc2f39f757ecbc2af008.
+- M8/M9/M10: 1/2/3 acordeones; IDs únicos 5/6/7; hashes internos válidos; retorno al índice ../index.html.
+- navigation.js genera IDs tema-mN-index y enlaces dinámicos para cada acordeón. CSS/JS locales comprobados; no se detectó fallo estático.
+- No se modifica código. La prueba real de navegador/teclado/lector de pantalla permanece pendiente.
+- MAN-SRC-011-F queda completada en fase estática, no en QA interactiva.
+- Commit de actualización: se registra en el checkpoint documental siguiente.

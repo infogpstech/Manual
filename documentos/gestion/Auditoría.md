@@ -3388,3 +3388,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - IDs actuales únicos: M8=5, M9=6, M10=7. Los hashes internos declarados existen; M8/M9/M10 enlazan al índice con ../index.html.
 - style.css, main.js, navigation.js e image-layout.js existen en sus rutas relativas. warning_icon.png es un recurso binario y no puede validarse con fetch de texto; no se marca como ausente.
 - Resultado: no se detectan anchors rotos ni una corrección estática justificada. Navegador/teclado/lector de pantalla real pendiente.
+
+### MAN-SRC-011-F — resultado de verificación estática de navegación
+- No se detectan anchors internos rotos en M8/M9/M10; IDs únicos y enlaces de retorno presentes.
+- navigation.js genera los IDs de acordeones y enlaces del índice de forma dinámica.
+- La verificación estática no sustituye QA de navegador, teclado, foco, lector de pantalla o red lenta.
+- No se modifica código.

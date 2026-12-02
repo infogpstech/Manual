@@ -97,3 +97,8 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Recursos textuales:** style.css, main.js, navigation.js e image-layout.js existen en las rutas relativas auditadas. El fetch de texto no puede decodificar warning_icon.png por ser binario; no se interpreta como ruta rota.
 - **Restricción:** no cambiar navigation.js ni módulos sin evidencia de fallo reproducible. No se afirma prueba de navegador real.
 - **Plan:** documentos/gestion/Plan_implementacion_UX085.md.
+
+### Resultado MAN-SRC-011-F — navegación M8/M9/M10
+- Verificación estática PASS: M8/M9/M10 tienen 1/2/3 acordeones; navigation.js asigna IDs dinámicos y genera anchors a la página correspondiente.
+- IDs únicos: 5/6/7; hashes internos válidos; retorno al índice presente.
+- No se modifica código al no detectarse fallo reproducible. QA real de navegador/teclado/lector sigue pendiente.

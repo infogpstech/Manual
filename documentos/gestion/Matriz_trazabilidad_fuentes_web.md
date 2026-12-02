@@ -1581,3 +1581,16 @@ La revisión es dirigida a los procedimientos de mayor riesgo y no representa ap
 | Parte VI §6.10, «Servicio de Micrófono» | M2 pines de audio / M4 arnés | **Cobertura técnica parcial; gobernanza no cubierta** | Pinout MICP/AGND depende del arnés/modelo. El cableado no sustituye autorización, aviso ni controles de acceso/retención. |
 
 **Decisión:** bloquear la redacción/publicación del procedimiento de micrófono hasta recibir política corporativa aprobada que defina autorización, aviso, finalidad, activación, acceso, retención y eliminación. La confidencialidad interna no equivale a consentimiento informado. No se modifica código.
+
+
+
+### MAN-SRC-011-F — navegación M8/M9/M10 (2026-12-02)
+| Página | Acordeones | IDs actuales | Anchors internos | Resultado estático |
+|---|---:|---:|---|---|
+| M8 | 1 | 5, únicos | #inicio-modulo válido | PASS |
+| M9 | 2 | 6, únicos | 2 referencias #inicio-modulo válidas | PASS |
+| M10 | 3 | 7, únicos | No declara hash interno | PASS |
+
+navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 y crea los enlaces del índice hacia el módulo correcto. Las tres páginas incluyen retorno a ../index.html. style.css, main.js, navigation.js e image-layout.js existen en las rutas relativas inspeccionadas. El recurso warning_icon.png es binario y no puede comprobarse mediante fetch de texto; no se clasifica como ausente.
+
+**Estado:** no se encontró anchor roto ni motivo estático para modificar el código. La validación real de navegador, teclado, foco, lector de pantalla y carga de recursos permanece pendiente.
