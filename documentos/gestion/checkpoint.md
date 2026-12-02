@@ -1,3 +1,13 @@
+### MAN-CP-UX-IMG-MATRIX-004D — imagen17 identificada e integrada en M3
+- Fecha: 2026-12-02. GitHub Actions run: 46793170362.
+- DOCX Parte II image17.png: 2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a. Coincide con la infografía «Procedimiento obligatorio de inspección visual interna al recibir el vehículo».
+- El recurso existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica de tablero (640×287 en el inventario); no corresponde a image17 de la fuente. Se conserva sin modificación y sin renombrar.
+- Se crea assets/images/m3_protocolo_inspeccion_visual_interior.webp (1200×1600; 228274 bytes; SHA-256 1ddf47d9e5ef3a3cf26dddd9d5611a74995cd8f51026a459167be51b877e0b0f; WebP quality 88).
+- Se inserta después del bloque de texto del apartado 5 «Protocolo de Inspección Visual Interior» y antes del apartado 6 «Procedimiento estándar de Inspección».
+- Se conserva el contenido textual existente; la infografía complementa componentes, pertenencias y registro fotográfico.
+- Comparación inversa HTML/CSS exacta para la nueva inserción/regla; IDs únicos; referencias únicas y alt text descriptivos; la fotografía previa _17 permanece referenciada una vez.
+- Pendiente: revisión visual desplegada móvil/escritorio y teclado/navegador real.
+
 ### MAN-CP-UX-RECEPTION-IMG-009C-START — auditoría de image14/image15
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 59b4f1899d5620e1985cd840bcd7768e4bb8f746.
 - Parte II image14.png (842×1264; SHA-256 28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0) es la infografía del procedimiento de recepción; image15.png (1047×1203; SHA-256 3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3) resume la identificación del vehículo.
