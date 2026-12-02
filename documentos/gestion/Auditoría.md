@@ -4435,3 +4435,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Activos sin referencia HTML: `intro_manual_borrador_i_1.png` (logo Tracklink cuadrado, SHA `5fa839ee32a4824a3bf0deff6cd08198eee15549`) y `tracklink_logo.png` (logo Tracklink horizontal, SHA `edb1904e3faba5bbe11601f6a2dd030dad4ce012`). Son variantes distintas, no duplicados; se conservan por posible uso de marca/documentación histórica. No borrar.
 - Cotejo visual de fuente: PPTX de preinstalación, diapositivas 6/8/9, y PDF pp. 33–36. M5 `_7` es arnés con conductores expuestos; `_9` conector amarillo; `_10` cables entrelazados. Ninguno es la comparación coaxial/fibra del PDF p.35. La figura comparativa sigue sin equivalente web y queda pendiente de autorización de reutilización; no se importa en esta fase.
 - Estado: alt de los siete recursos verificados y completos; 3 mejorados. Warning icons con `alt=""` permanecen decorativos correctamente.
+
+
+### MAN-UX-IMG-073 — Code Review estático de alt M3/M4 (2026-12-02)
+- Commit revisado: `d54a3f022bd9f509fe53e45a0738dff0b1bdb76b`. Diff de producción limitado a tres atributos alt: M3 imágenes 21/22 y M4 empalmes_3; sin cambios en rutas, contenido técnico, imágenes, CSS, JS, IDs ni orden DOM.
+- Comparación con respaldos exactos: M3 `b3a0307cbd330d101fb39d994cfe64f156977a11`; M4 `e4eb7233b3241049a34a503a7aac3f571be8048d`. PASS.
+- Recuento post-commit: M3 33 imágenes (0 alt ausentes, 3 alt vacíos decorativos); M4 16 imágenes (0 alt ausentes, 1 alt vacío decorativo); M7 12 imágenes (0 alt ausentes, 1 alt vacío decorativo); IDs duplicados 0 en los tres módulos.
+- Estado: PASS estático. GitHub Pages run `46993867774` estaba en progreso al momento de esta revisión; validar despliegue después.

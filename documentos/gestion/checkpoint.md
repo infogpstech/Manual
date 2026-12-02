@@ -2255,4 +2255,11 @@
 - Duplicado binario M4/M7: SHA `5a9a5f992da4bab600eced5a6e48d886cb6a952b`; se conservan rutas contextuales sin borrar.
 - Logos no referenciados: variante cuadrada SHA `5fa839ee32a4824a3bf0deff6cd08198eee15549`; horizontal SHA `edb1904e3faba5bbe11601f6a2dd030dad4ce012`. Se conservan.
 - Figura coaxial/fibra de PDF p.35 sin equivalente web; no se importa sin autorización. No se alteran pinouts, voltajes, conexiones ni procedimientos.
-- Commit de código/documentación: pendiente de creación.
+- Commit de código/documentación: `d54a3f022bd9f509fe53e45a0738dff0b1bdb76b`.
+
+
+### MAN-CP-MAN-UX-IMG-073-STATIC-REVIEW-CLOSE
+- Fecha: 2026-12-02. Commit funcional revisado: `d54a3f022bd9f509fe53e45a0738dff0b1bdb76b`.
+- Code Review PASS: únicamente tres atributos alt cambiados; respaldos exactos M3/M4 registrados; sin cambios técnicos, rutas, CSS/JS, imágenes, IDs ni orden DOM.
+- Pruebas: M3 33 imágenes, M4 16, M7 12; 0 alt ausentes; alt vacíos solo en iconos decorativos; IDs duplicados 0.
+- Pendiente: validar GitHub Pages run `46993867774`; QA visual navegador sigue bloqueada. No importar figura coaxial/fibra sin autorización; conservar logos y duplicado binario sin borrar.

@@ -1335,3 +1335,9 @@
 - Siete imágenes web inspeccionadas individualmente; tres alt mejorados (M3 21/22, M4 empalmes_3). Los demás alt se consideran adecuados.
 - Duplicado binario M4/M7 confirmado por SHA; ambas rutas conservadas. Dos logos Tracklink no referenciados se mantienen; no se borran activos.
 - La comparación coaxial/fibra del PDF fuente no tiene equivalente web; queda pendiente de autorización de reutilización.
+
+
+## 2026-12-02 — cierre estático MAN-UX-IMG-073
+- Commit funcional `d54a3f022bd9f509fe53e45a0738dff0b1bdb76b`; solo tres atributos alt mejorados.
+- Code Review PASS; M3 33 imágenes, M4 16, M7 12; 0 alt ausentes y 0 IDs duplicados. Alt vacíos limitados a iconos decorativos.
+- Sin eliminación de recursos ni cambios técnicos. Coaxial/fibra pendiente de autorización; QA navegador pendiente.

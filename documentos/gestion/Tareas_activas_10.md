@@ -43,3 +43,11 @@
 - Duplicado binario confirmado: M4 `m2_uso_de_terminales_remachables_2.png` y M7 `m2_configuracion_del_relee_4.png` comparten SHA `5a9a5f992da4bab600eced5a6e48d886cb6a952b`; se mantienen ambas rutas, no se elimina.
 - Dos activos no referenciados son variantes del logo Tracklink; se conservan por posible uso histórico.
 - Figura comparativa coaxial/fibra de PDF p.35 no tiene equivalente en M5; importación pendiente de autorización de reutilización. No se modifica contenido eléctrico.
+
+
+### MAN-UX-IMG-073 — Code Review y pruebas posteriores
+- Commit funcional: `d54a3f022bd9f509fe53e45a0738dff0b1bdb76b`.
+- Diff limitado a tres descripciones alt; respaldos M3 `b3a0307cbd330d101fb39d994cfe64f156977a11` y M4 `e4eb7233b3241049a34a503a7aac3f571be8048d`.
+- Validación estática PASS: M3 33 imágenes, M4 16, M7 12; 0 alt ausentes; alt vacíos solo en iconos decorativos; 0 IDs duplicados.
+- El duplicado binario M4/M7 y las dos variantes de logo se conservan; no se eliminan recursos. La figura coaxial/fibra queda pendiente de autorización.
+- QA navegador real pendiente; Pages run 46993867774 en progreso en el momento de registrar.
