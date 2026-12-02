@@ -1753,3 +1753,10 @@
 - Code Review estático preliminar: sin bloqueantes detectados en el alcance modificado. Pendiente parser HTML5, navegador real, inspección de imágenes y contraste.
 - Workflow Actions no devolvió ejecuciones asociadas al último commit consultado; no se reporta CI como PASS.
 - Siguiente: auditoría granular de M3 restante y mockup del siguiente módulo según prioridades vigentes.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-AUDIT
+- Fecha: 2026-12-02. Auditoría piloto M1 registrada en Auditoría.md; commit b235b531be259c2516ada2c9e91da6623e8f934b.
+- Hallazgo delimitado: H1 «1. Introducción» seguido por H2 redundante «Introducción» en #m1-introduccion. Se conservará el ID y el vínculo aria-labelledby.
+- La única imagen es un icono de advertencia decorativo; no se clasifica como recurso editorial duplicado.
