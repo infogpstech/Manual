@@ -1158,3 +1158,10 @@
 - Identificada reutilización intermodular de `m2_prevencion_de_corto_circuito_11.png` y posible pareja de exportaciones `m7_sleep_mode_locks.png` / `.webp`.
 - Se conservan todos los recursos; no se afirma equivalencia visual sin inspección binaria.
 - Registrada la necesidad de revisar la cascada CSS histórica antes de consolidarla y de ejecutar pruebas responsive reales.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / auditoría de asociación imagen→paso M3
+- Archivos: modulos/modulo3.html (auditado, sin modificación); assets/css/style.css (auditado, sin modificación); documentos/gestion/mockups/mockup_editorial_m3.html (auditado, sin modificación).
+- Resultado: inventario de 33 referencias IMG; 31 informativas con alt y dos iconos decorativos. Se identifican dos mejoras P1 de secuencia/asociación en §3.1.6 y un mockup parcial.
+- Bloqueo: no modificar ni validar inferencias eléctricas sobre probador de línea/voltaje y baterías sin aprobación técnica/OEM. No se declara comparación de binarios.
+- Sin cambios de código, CSS, imágenes ni rutas. QA navegador y cotejo visual pendientes.

@@ -4205,3 +4205,33 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Rutas idénticas repetidas dentro del mismo conjunto de módulos:** la imagen `m2_prevencion_de_corto_circuito_11.png` se usa dos veces, en módulos diferentes. No se encontró otra ruta de contenido repetida en el inventario.
 - **Límite de verificación:** el conector GitHub utilizado devuelve texto UTF-8 y no admite descargas binarias; por tanto, esta pasada no puede certificar similitud visual, brillo, resolución o calidad. No se han eliminado ni reemplazado imágenes.
 - **CSS global:** se confirmó que existe una regla editorial común para imágenes dentro de `.img-container` basada en `--manual-editorial-image-height`, junto con excepciones semánticas para formularios e infografías M3. Hay varias reglas y media queries históricas que se solapan; antes de consolidarlas se requiere revisar la cascada completa y validar cada tipo de imagen en navegador para evitar regresiones.
+
+
+## MAN-UX-EDITORIAL-001 — auditoría de trazabilidad imagen→paso M3 (2026-12-02)
+
+**Base verificada:** rama redesign/manual-ux-2026-11-30, HEAD 8bfc98b5ab1c56e4f8b61c8dfe436a4aba141ae5; módulo 3 blob 7e3794e80d4183348fe5fd1e4c972df34048f8aa; CSS assets/css/style.css blob 3b86ddeac0e75a077b34548c65d5791f00c14799; mockup M3 blob 6c9da5450a2fd83f620a1398fc73a9f2bddbcf45.
+
+### Inventario y asociaciones
+- M3 contiene 33 referencias IMG: 31 imágenes informativas con alt no vacío y dos iconos de advertencia con alt vacío, tratados como decorativos porque el texto de la advertencia ya aporta el significado.
+- §3.1.1: tres imágenes de materiales/terminales/adhesivo; asociación contextual correcta con preparación de materiales.
+- §3.1.2: dos documentos diferentes (m1_inspeccion_de_vehiculo_4.png y m1_inspeccion_de_vehiculo_5.png), ambos con clase .img-formulario-orden; no hay evidencia binaria para declararlos duplicados.
+- §3.1.3: m3_aseguramiento_area_trabajo.webp acompaña la lista de verificaciones del área.
+- §3.1.4: m3_procedimiento_recepcion_vehiculo.webp y m3_formato_orden_trabajo_recepcion.webp acompañan la aproximación al cliente y el registro de recepción.
+- §3.1.5: m3_protocolo_inspeccion_visual_interior.webp acompaña componentes, pertenencias y evidencia fotográfica.
+- §3.1.6: 14 imágenes: identificación (1), preparación/estacionamiento/transmisión (3), encendido manual/Smart Key (4) y revisión posterior de baterías, relés, testigos y funciones del habitáculo (6). Las primeras ocho imágenes están asociadas con pasos identificables; las seis últimas aparecen tras contenido de voltaje/testigos/funciones que está agrupado en párrafos extensos y contiene rótulos romanos incrustados, por lo que la asociación exacta por instrucción requiere reestructuración editorial controlada.
+- §3.1.7–§3.1.9: cinco imágenes de inspección interior (4), exterior (2) y comunicación al cliente (1), según sus subtítulos y alt; no se detectó pérdida de alt en este barrido.
+
+### Hallazgos verificables
+1. M3-EDT-IMG-01 (P1): la infografía de identificación está colocada antes de la lista que contiene la comparación de marca, modelo, color, año, placa y VIN. La imagen describe esa verificación; se recomienda situarla inmediatamente después del texto/lista o integrarla en el bloque del paso para respetar la secuencia lectura→figura.
+2. M3-EDT-IMG-02 (P1): el bloque posterior a Smart Key combina «Identificación del Voltaje de operación», explicación de baterías, método de probador de línea por brillo, selección de relé, testigos y funciones eléctricas dentro de párrafos extensos y rótulos romanos sin jerarquía semántica. Las seis imágenes correspondientes no quedan vinculadas individualmente a cada instrucción. Requiere separar secciones y mapear imagen por imagen; no alterar ni validar contenido eléctrico sin aprobación técnica/OEM.
+3. M3-EDT-IMG-03 (P2): el mockup M3 es una maqueta parcial centrada en recepción/identificación/preparación/encendido y formulario. No representa todas las 14 imágenes de §3.1.6 ni las secciones §3.1.7–§3.1.9; no debe considerarse mockup completo del módulo.
+4. M3-EDT-IMG-04 (P2): el CSS contiene reglas específicas para .img-procedimiento-recepcion en más de un bloque y excepciones para formularios/infografías; no se consolidan porque el alcance actual es editorial y no hay QA real de navegador que descarte regresiones.
+5. M3-EDT-IMG-05 (P0, bloqueo de contenido técnico): el texto actual incluye una inferencia del voltaje por brillo de probador de línea y una explicación de conexiones de baterías que requiere revisión técnica. No se modifica ni se presenta como validado; mantener bloqueado hasta fuente OEM/experto.
+
+### Límites de la auditoría
+- El conector permitió leer HTML/CSS, pero no recuperar los binarios de imagen para cotejo visual o SHA de medios. No se declara equivalencia, duplicidad ni diferencia de brillo entre formularios.
+- El mockup es HTML estático; no sustituye QA de navegador real.
+- No se modificó código, texto técnico, CSS, imágenes ni rutas durante esta auditoría.
+
+### Próxima acción
+Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados §3.1.7–§3.1.9, usando únicamente imágenes ya referenciadas y texto actual; después auditar semánticamente el contenido por sección. La reestructuración de contenido eléctrico permanece condicionada a aprobación técnica/OEM.

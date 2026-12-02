@@ -1961,3 +1961,12 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-QA-MATRIX
 - Fecha: 2026-12-02. Creada matriz de QA visual responsive en documentos/gestion/Plan_QA_visual_UX101.md; commit 923aff4b4808e1f35c9b392997662c0e53b811d5.
 - Viewports definidos: 360×800, 390×844, 768×1024 y 1366×768. Todos los casos figuran como pendientes; no se atribuye ejecución inexistente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-MAP-AUDIT
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD verificado antes del commit: 8bfc98b5ab1c56e4f8b61c8dfe436a4aba141ae5.
+- Se completa auditoría de asociación imagen→paso M3: 33 referencias IMG, 31 informativas con alt y dos iconos decorativos; §3.1.6 contiene 14 imágenes.
+- Hallazgos registrados en Auditoría.md: M3-EDT-IMG-01/02 P1 (secuencia y agrupación), IMG-03/04 P2 (mockup parcial y cascada CSS solapada), IMG-05 P0 (contenido eléctrico bloqueado por revisión OEM/técnica).
+- No se modifican HTML, CSS, texto técnico ni recursos; no se dispone de binarios para comparación visual. QA navegador pendiente.
+- Commit documental: pendiente de confirmación en GitHub.
+- Siguiente: ampliar el mockup M3 para cubrir §3.1.6–§3.1.9; mantener bloqueadas las modificaciones del contenido eléctrico.
