@@ -1,3 +1,9 @@
+### MAN-UX-RELAY-IMG-002 — auditoría de Parte II image8
+- Fuente: artifact GitHub Actions 15565065767, Parte II image8.png (264×392), inspeccionada visualmente.
+- La imagen presenta un relé gris distinto del Bosch negro ya publicado como m2_configuracion_del_relee_1.png en M7; no existe equivalencia visual exacta.
+- El texto de materiales de Parte II menciona un relé de cinco pines. La imagen fuente no permite leer con certeza el modelo ni confirmar el número de terminales por la resolución y la vista parcial de las patas.
+- M7 ya contiene referencias visuales y diagramas de cinco terminales (30, 85, 86, 87 y 87a). Agregar una imagen no identificada podría mezclar variantes y causar una interpretación incorrecta.
+- Hallazgo/decisión: no integrar image8 hasta verificar modelo, terminales y correspondencia con el texto mediante fuente OEM legible. Sin cambios de código ni de assets.
 
 ### MAN-UX-TOOLS-IMG-001 — correspondencia de herramientas M5
 - Parte II image2 (cutter) está representada por el recurso existente m1_herramientas_necesarias_4.png; image3 (pinza crimpeadora) está representada por m1_herramientas_necesarias_5.png. Se reubican bajo sus encabezados correspondientes, sin duplicar.

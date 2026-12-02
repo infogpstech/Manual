@@ -1,3 +1,4 @@
+| 2026-12-02 | documentos/gestion/checkpoint.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX063.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RELAY-IMG-002 | Se registra la auditoría visual de Parte II image8; se evita integrarla en M7 hasta verificar modelo y número de terminales. Sin cambios de código/assets. |
 
 | 2026-12-02 | modulos/modulo5.html, assets/images/m5_pelacables.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-TOOLS-IMG-001 | Se añade el pelacables original y se reubican cutter/crimpadora bajo sus encabezados correctos; se corrige el alt erróneo de la crimpadora. CSS sin cambios. |
 

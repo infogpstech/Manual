@@ -1,3 +1,18 @@
+### MAN-CP-MAN-UX-TOOLS-IMG-001-CLOSE — commit funcional verificado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: 44eeb578808f4e14b3b82ce4d3013750c90a1e6e.
+- GitHub Actions run 46797782679: SUCCESS; artifact fuentes-extraidas 15565065767 disponible.
+- M5 incorpora m5_pelacables.webp; cutter _4 y crimpeadora _5 están bajo sus encabezados; alt de _5 corregido. Comparación inversa y validaciones estáticas PASS.
+- Pendiente: QA visual responsive y revisión separada del relay de Parte II image8.
+
+### MAN-CP-MAN-RELAY-IMG-002-AUDIT — auditoría de correspondencia de relay
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 44eeb578808f4e14b3b82ce4d3013750c90a1e6e.
+- Se inspecciona visualmente Parte II image8.png desde el artifact 15565065767 (fuente 264×392) y se compara con las imágenes actualmente publicadas en M7.
+- La imagen fuente muestra un relé gris distinto del relé Bosch negro de assets/images/m2_configuracion_del_relee_1.png; no es duplicado visual.
+- La fotografía fuente no permite confirmar con suficiente legibilidad el número/modelo de terminales ni verificar que corresponda al relé de cinco pines descrito en el checklist de materiales. M7 ya contiene imágenes de relé y diagramas 30/85/86/87/87a; insertar image8 junto a ellos podría inducir a confundir variantes.
+- Decisión: no publicar ni mover image8 en esta fase. Mantener el recurso fuente sin cambios hasta cotejar marcado/modelo y pinout con una fuente legible/OEM. No inferir conexiones ni convertir la imagen en instrucción.
+- Resultado: auditoría visual completada; integración bloqueada por identidad técnica insuficiente. Próximo trabajo: continuar la matriz visual con recursos no ambiguos y conservar el QA responsive pendiente.
+ 
 ### MAN-CP-MAN-UX-TOOLS-IMG-001 — correspondencia de herramientas M5 corregida
 - Fecha: 2026-12-02. GitHub Actions run: 46797782679.
 - Parte II image4.jpeg (1200×1147; SHA-256 be4bd3be4fdfb9660ebe85c850ea47cc5e0145f0fd8e72c9c5cfbf751b931708) es un pelacables/desguarnizador de mangos rojos; se publica m5_pelacables.webp (1200×1147; 32482 bytes; SHA-256 d1921fc1cf340b219d3595e9977d1ebf9fc3cfa5dbe11ff6ee03d58098d621ff).
