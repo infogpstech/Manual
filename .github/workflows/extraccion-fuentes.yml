@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
- # MAN-UX-RECEPTION-IMG-009C: integrate remaining verified reception/identity infographics.
+ # MAN-UX-RECEPTION-IMG-009D: add verified safety and ignition images from Part II.
 permissions:
   contents: write
 jobs:
@@ -93,6 +93,8 @@ jobs:
         run: python scripts/integrar_infografia_m3.py
       - name: Integrate reception and identity infographics into M3
         run: python scripts/integrar_imagenes_recepcion_m3.py
+      - name: Integrate safety and ignition images into M3
+        run: python scripts/integrar_imagenes_seguridad_m3.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas

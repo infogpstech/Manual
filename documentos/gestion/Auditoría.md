@@ -2983,3 +2983,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Dos WebP nuevos publicados y referenciados en M3 §4 y §6. Los collages _14/_15 permanecen intactos.
 - Comparación inversa exacta HTML/CSS, IDs únicos, alt text, referencias únicas y tamaños WebP dentro del límite.
 - QA visual real responsive y teclado pendiente.
+
+
+### MAN-UX-RECEPTION-IMG-009D — auditoría de image19/image20/image22/image24
+- Parte II image19: freno de estacionamiento (600×400; SHA-256 721a736a085ed612cb4cc0f8a1b65ed3807c7598326fbed967e8e8779dbf99d0).
+- image20: pedal de freno (768×576; SHA-256 a6eab392e1c7ad09a28f1f54addd7d825e7cd81d0a6a2f80de882e5960c69c1e).
+- image22: selector de cambios (1200×675; SHA-256 b1d2e34748d3e06abaa2aa37051ef8b0b34245e18ae393b10b8215d85545d1e6).
+- image24: botón Start/Stop (626×417; SHA-256 1ed9c92b1e658ca9714c45219f9a279886e4572554e30f964a62751ebe469150).
+- Los assets existentes _19/_22 son diagramas distintos; se conservan. Destino M3 §6, tras el texto de encendido.
+- Respaldos: M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.

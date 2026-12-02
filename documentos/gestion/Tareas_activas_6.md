@@ -180,3 +180,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **GitHub Pages:** 46793317799 SUCCESS.
 - **Resultado:** infografías originales image14/image15 publicadas en M3 §4 y §6 como recursos independientes; collages preexistentes preservados.
 - **Siguiente:** cotejar image19/image20/image22/image24 y collages 27–30; verificar multímetro autorizado; QA visual desplegado pendiente.
+
+
+## MAN-UX-RECEPTION-IMG-009D — integrar controles de seguridad y encendido
+- **Estado:** auditoría y respaldos completados; integración automatizada pendiente.
+- **Recursos:** Parte II image19 (freno estacionamiento), image20 (pedal freno), image22 (selector), image24 (Start/Stop).
+- **Ubicación:** M3 §6, en grid responsive después del procedimiento textual.
+- **Criterio:** preservar diagramas existentes _19/_22, generar WebP independientes y verificar hashes/HTML/CSS.
+- **Plan:** documentos/gestion/Plan_implementacion_UX059.md.

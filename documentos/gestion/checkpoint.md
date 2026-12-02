@@ -1,3 +1,11 @@
+### MAN-CP-UX-RECEPTION-IMG-009D-START — auditoría de imágenes de seguridad y encendido
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 548c47d1535ac8065eb93d0e1624d2646f93737a.
+- Parte II image19 (600×400) muestra freno de estacionamiento; image20 (768×576) pedal de freno; image22 (1200×675) selector de cambios; image24 (626×417) botón Start/Stop.
+- Los recursos _19/_22 publicados en M3 son diagramas distintos y se conservan; no hay archivos web _20/_24 equivalentes.
+- Destino: M3 §6, después del procedimiento textual y antes del diagrama del interruptor. Se propone grid responsive 2 columnas escritorio / 1 móvil.
+- Respaldo M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+- Siguiente: verificar hashes, generar WebP, integrar y registrar commit/checkpoint.
+
 ### MAN-CP-UX-RECEPTION-IMG-009C-CLOSE — commit image14/image15 confirmado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d.

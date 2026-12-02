@@ -1,0 +1,20 @@
+# Plan UX059 — integrar imágenes de seguridad y encendido en M3
+
+**Tarea:** MAN-UX-RECEPTION-IMG-009D  
+**Rama:** redesign/manual-ux-2026-11-30
+
+## Recursos fuente
+- Parte II image19: freno de estacionamiento, 600×400.
+- Parte II image20: pedal de freno, 768×576.
+- Parte II image22: selector de cambios, 1200×675.
+- Parte II image24: botón Start/Stop, 626×417.
+
+## Ubicación y diseño
+Las cuatro imágenes se incorporan en M3 §6 después del procedimiento textual de encendido y antes del diagrama del interruptor. Se agrupan en grid de dos columnas en escritorio y una columna en móvil.
+
+## Respaldos
+- M3: blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5.
+- CSS: blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+
+## Aceptación
+Hashes fuente verificados; WebP válidos <250 KB; comparación inversa exacta; IDs únicos; alt descriptivo; referencias únicas; recursos existentes _19/_22 preservados; QA desplegado pendiente.
