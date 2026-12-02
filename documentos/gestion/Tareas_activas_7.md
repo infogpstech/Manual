@@ -31,7 +31,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-PARTV-IMG-006B — extraer contexto de ubicación de imágenes DOCX
 - **Fase:** instrumentación de auditoría de fuentes.
-- **Estado:** auditoría y respaldo del workflow completados; implementación pendiente.
+- **Estado:** implementación completada y validada; GitHub Actions SUCCESS (run 46878861942); 260 referencias OK, 0 sin resolver.
 - **Problema:** el artefacto actual extrae medios DOCX y texto en archivos separados, pero no relaciona cada imagen con el párrafo que la contiene ni con su contexto inmediato. Esto impide confirmar la sección de origen de algunas figuras de Parte V.
 - **Alcance:** añadir un generador de mapa TSV/JSON que relacione cada archivo word/media/* con el documento, párrafo/tabla, texto del párrafo, contexto anterior/siguiente, descripción alternativa disponible, tamaño y SHA-256.
 - **Restricciones:** no alterar documentos fuente, imágenes ni contenido del manual; no cambiar las etapas de integración actuales; solo ampliar el artefacto temporal de auditoría.
@@ -48,20 +48,20 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-PARTV-IMG-006B-RETRY-CRC — tolerar CRC histórico de DOCX
-- **Estado:** causa identificada; respaldo completado; corrección pendiente.
+- **Estado:** corrección implementada y validada; extracción real de siete DOCX completada en GitHub Actions run 46878861942.
 - Run 46870198451 produjo BadZipFile: Bad CRC-32 en medios de las siete fuentes; el TSV quedó vacío y no es válido.
 - El extractor previo ya desactiva esa comprobación por la anomalía existente. Replicar el bypass en el nuevo script sin modificar fuentes.
 - **Plan:** documentos/gestion/Plan_implementacion_UX066.md.
 
 ## MAN-UX-TOOLS-IMG-001-IDEMPOTENCY — reejecución segura del integrador M5
-- **Estado:** causa identificada; respaldo completado; corrección pendiente.
+- **Estado:** corrección implementada y validada; integrador M5 completó el run 46878861942 sin fallos.
 - Run 46870198451 abortó porque el script confundió el estado final ya integrado con un estado parcial.
 - Reconocer el estado final completo y validado como éxito sin cambios; bloquear únicamente estados parciales o inconsistentes.
 - **Plan:** documentos/gestion/Plan_implementacion_UX067.md.
 
 
 ## MAN-UX-AUTO-IMG-RETRY-FIX — corrección de CRC e idempotencia
-- **Estado:** correcciones implementadas; pruebas locales y nueva ejecución Actions pendientes.
+- **Estado:** completada y validada; run 46878861942 SUCCESS con prueba local del extractor, mapa DOCX e integraciones M3/M5/M7.
 - Mapa DOCX: se aplica el bypass CRC ya usado por el extractor.
 - Integrador M5: reconoce el estado final completo, valida ubicación/cantidades/alt/IDs y termina sin escribir ni crear commit; bloquea estados parciales.
 - **Run previo:** 46870198451 falló por ambos problemas; no se cierra hasta validar la nueva ejecución.
@@ -108,7 +108,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-TOOLS-MULTIMETER-001 — ilustración original del multímetro digital
-- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Estado:** integración estática y Pages completados; QA visual responsive pendiente.
 - **Hallazgo:** Parte I image13 es una foto de multímetro con marca de agua repetida «pngtree»; no se usará. M5 ya tiene texto/precaución de multímetro, pero carece de imagen.
 - **Solución:** crear SVG original genérico, sin marca/modelo ni pinout, insertarlo bajo el párrafo descriptivo con nota «ilustración referencial». No incluir conexiones ni valores eléctricos.
 - **Respaldo:** documentos/gestion/respaldo/2026-12-02_MAN-UX-TOOLS-MULTIMETER-001/modulos__modulo5.html.
@@ -133,7 +133,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-RECOVERY-001 — extracción exhaustiva de medios DOCX/PDF
-- **Estado:** script y workflow añadidos; validación GitHub Actions pendiente.
+- **Estado:** extracción PDF/DOCX validada en run 46878861942; artifact 15602995648, 549 filas de inventario y 0 errores bloqueantes.
 - **PDF:** extracción por página de imágenes incrustadas/XObjects, máscaras de transparencia y xrefs; render de página completa como respaldo para escaneos, diagramas vectoriales o imágenes no extraíbles como objeto.
 - **DOCX:** auditar los medios extraídos de word/media; validar formatos raster/SVG y clasificar WMF/EMF para conversión.
 - **Informe:** extraccion/inventario_medios_fuentes.tsv incluye página, apartado/contexto, medio, formato, bytes, SHA-256, estado y nombre sugerido para subida manual si el medio no se recupera.
@@ -161,7 +161,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-RECOVERY-003 — instrucciones y deduplicación PDF/DOCX
-- **Estado:** comparación visual realizada; extractores modificados; validación automatizada en curso.
+- **Estado:** comparación visual y deduplicación validadas en run 46878861942; artifact 15602995648; prueba local automatizada SUCCESS.
 - Se confirma que el PDF es la compilación del mismo manual distribuido en siete DOCX. Se compararon 302 imágenes PDF con 214 raster DOCX.
 - Detección RGBA: 6 coincidencias cruzadas, 45 repeticiones dentro del PDF y 26 dentro de DOCX. Unión visual única: 439 imágenes.
 - El pipeline y el script local ahora procesan Word primero y reutilizan su archivo si PDF contiene la misma imagen; repeticiones registradas como DUPLICADO_REUTILIZADO.
@@ -408,7 +408,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-NAV-INDEX-001 — conservar sidebar al volver al índice principal
 - **Fase:** UX096 — navegación.
-- **Estado:** registrada; auditoría de navegación pendiente.
+- **Estado:** implementación CSS y Code Review estático completados; QA visual real en navegador pendiente.
 - **Requisitos iniciales:** al activar «Volver al índice principal», navegar al inicio como ahora, pero conservar visible el panel lateral de contenido en escritorio.
 - **Requisitos derivados:** determinar si el cierre procede de lógica de navegación, detección de viewport, estado persistente o inicialización; mantener el comportamiento móvil actual salvo necesidad; no romper deep links, hash, foco, accesibilidad ni navegación entre módulos.
 - **Criterios de aceptación:** en escritorio el índice carga con sidebar visible y estado correcto; navegación directa y retorno funcionan; en móvil el panel conserva el comportamiento responsive previsto; sin duplicar listeners ni estados.
@@ -703,3 +703,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se importan imágenes nuevas. Se excluyen del uso universal los diagramas de corte, relés, fusibles, BCM, motocicletas y pinouts sin OEM. Los recursos con atribución/stock o derechos no confirmados permanecen sin publicar.
 - Tablas: no aparecen bloques `[TABLA]` en los TXT extraídos de II–VI ni referencias de imágenes dentro de tablas nativas. Sí se detectan figuras rasterizadas con tablas/diagramas en Parte V image15–16 y Parte VI image24–25; publicación bloqueada hasta validar OEM.
 - Pendiente: verificar derechos/licencia de candidatos visuales; validación OEM de diagramas; extraer/revisar las tablas rasterizadas y QA visual real. La tarea no se declara cerrada.
+
+
+### Reconciliación de estados por evidencia — 2026-12-02
+- Se sincronizan estados históricos con evidencia posterior: MAN-UX-PARTV-IMG-006B, MAN-UX-PARTV-IMG-006B-RETRY-CRC, MAN-UX-TOOLS-IMG-001-IDEMPOTENCY, MAN-UX-AUTO-IMG-RETRY-FIX, MAN-UX-IMG-RECOVERY-001 y MAN-UX-IMG-RECOVERY-003 quedan validadas por el run 46878861942 (SUCCESS).
+- MAN-UX-TOOLS-MULTIMETER-001 queda como implementación estática/Pages completados, con QA responsive pendiente.
+- MAN-UX-NAV-INDEX-001 queda como implementación CSS/Code Review estático completados, con QA real pendiente.
+- No se cierran MAN-UX-IMG-GAPS-001, MAN-UX-PARTV-IMG-006C ni las tareas P0/OEM bloqueadas.
