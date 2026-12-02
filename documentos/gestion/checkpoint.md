@@ -2137,3 +2137,11 @@
 - M5 mantiene «Uso correcto» y «Precauciones» como subtítulos repetidos intencionalmente por herramienta.
 - No se ejecutó QA real de navegador/teclado/lector de pantalla; queda pendiente por entorno autorizado. main verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`, sin modificaciones.
 - Siguiente: QA visual responsive autorizado y cotejo binario de medios; mantener bloqueos OEM/técnicos.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-M9-M10-MOCKUP-FIDELITY
+- Fecha: 2026-12-02. Respaldos exactos previos: mockup M3 b9aa27301710f5f727673bbc28890d31fab16646; M9 fbd572191837995185d163b904f66dd3bc0b751a; M10 e05ac2b0c53d3d7f8833147f2d49d312a058172a.
+- M3: se incorpora al mockup la sección 3.1.10 y su párrafo fuente exacto; la imagen de comunicación queda asociada al cierre del flujo.
+- M9: se refleja la lista completa de cinco categorías de vehículos, los cinco criterios de evaluación, el criterio de suspensión y el caso 1 tal como aparecen en el módulo. Se elimina la plantilla genérica no respaldada; se deja anotado que el caso 1 no está desarrollado en el texto fuente.
+- M10: mockup ampliado a los 18 términos del glosario y las cuatro filas de control documental; se alinea el texto de los tres fabricantes con el módulo fuente y se añade encabezado padre «Particularidades por fabricante».
+- No se modifica ningún módulo productivo ni se altera contenido OEM. Validación estática y Code Review pendientes; QA navegador real pendiente.
