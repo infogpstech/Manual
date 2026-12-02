@@ -1,3 +1,9 @@
+### MAN-CP-UX-IMG-MATRIX-004B-EXT-START — extracción binaria automatizada de fuentes
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: be993d0251964263df445b82e087ebf805bd8725.
+- Recuperación GitHub en Base64 confirmada para DOCX Parte II (blob ca4b40a7f713224b93b77fc8923445afa6a94cf0; 31,292,651 caracteres Base64), pero el entorno de orquestación no ofrece un canal directo de escritura de bytes al contenedor.
+- Se inspecciona .github/workflows/extraccion-fuentes.yml (blob previo fb f18e43...); workflow existente extrae medios word/media/* y publica artifact fuentes-extraidas con retención de 5 días.
+- Se modifica solo comentario de identificación del workflow para activar su trigger existente por push a la propia ruta; lógica de extracción y permisos permanecen intactos. El blob anterior constituye respaldo exacto.
+- Próximo: verificar ejecución GitHub Actions, descargar artifact, inspeccionar image16, validar integridad/CRC y cotejar visualmente con PDF p.25. No publicar hasta confirmar identidad.
 ### MAN-CP-UX-IMG-MATRIX-004B-INV — inventario de referencias de medios M1–M10
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 17153e850d4c8b06fd7868400b925e9999574f4b.
 - Se recorren los diez HTML de módulos y el árbol de recursos de la rama.

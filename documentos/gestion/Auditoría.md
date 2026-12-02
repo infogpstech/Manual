@@ -2881,3 +2881,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - assets/images contiene 86 archivos; 84 presentan referencias directas desde HTML. intro_manual_borrador_i_1.png y tracklink_logo.png no muestran referencias directas en los HTML inspeccionados. No se clasifican como huérfanos porque podrían ser variantes o estar gestionados por otros mecanismos.
 - La infografía Parte II image16 no existe como asset publicado identificable. La identidad binaria de image17 y la sustitución autorizada del multímetro con marca de agua continúan pendientes.
 - Resultado: inventario estático PASS para rutas; no se modifica código ni se elimina ningún recurso.
+
+
+### MAN-UX-IMG-MATRIX-004B-EXT — auditoría de vía de extracción binaria
+- Se confirma que fetch_file admite encoding Base64 y recupera el DOCX Parte II (31,292,651 caracteres codificados; blob ca4b40a7f713224b93b77fc8923445afa6a94cf0). El orquestador no permite escribir ese contenido binario directamente en el contenedor local.
+- Existe workflow .github/workflows/extraccion-fuentes.yml con trigger push restringido a su propia ruta, extracción de word/media/* y artifact fuentes-extraidas (retención 5 días). No se altera su lógica de extracción ni permisos; solo se añade comentario de identificación para activar la ejecución por el trigger existente.
+- Respaldo exacto: blob anterior fb f18e43d66099596b29e4ab8e5284224b5f16a0 (SHA exacto: fbf18e43d66099596b29e4ab8e5284224b5f16a0).
+- Criterio: verificar run y artifact antes de dar por extraído el medio; revisar logs de CRC/lectura. No publicar imagen sin inspección visual y cotejo con PDF p.25.

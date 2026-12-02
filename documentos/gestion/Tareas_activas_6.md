@@ -70,3 +70,10 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - Se revisan referencias locales src/data-src de M1–M10: 0 rutas rotas detectadas.
 - assets/images: 86 archivos; 84 referenciados directamente desde HTML. Dos sin referencia directa (intro_manual_borrador_i_1.png y tracklink_logo.png) quedan sin clasificar, no se eliminan.
 - image16, verificación de identidad image17 y multímetro autorizado siguen pendientes. Sin cambios de código.
+
+
+### MAN-UX-IMG-MATRIX-004B-EXT — extracción de medios por GitHub Actions
+- **Estado:** ejecución activada; pendiente verificar run y artifact.
+- **Evidencia:** DOCX recuperable por fetch_file en Base64; workflow existente extrae word/media y publica artifact fuentes-extraidas por cinco días.
+- **Cambio:** comentario documental añadido al workflow para disparar su trigger push existente. Sin cambios de lógica/permisos.
+- **Siguiente:** recuperar artifact, validar CRC/archivos y cotejar image16 con PDF p.25. Mantener publicación bloqueada hasta inspección visual.
