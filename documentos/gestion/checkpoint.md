@@ -1115,3 +1115,11 @@
 - Pruebas: node --check PASS; simulación DOM PASS (cuadrada, vertical, horizontal, sin dimensiones, secuencia, orden); balance CSS PASS; M1–M10 cargan script.
 - Pendiente: validación semántica manual y QA navegador desktop/tablet/móvil. Tarea sigue abierta hasta revisar los casos con texto fragmentado.
 - Próxima tarea UX096-A: MAN-UX-IMG-HEIGHT-002, auditoría de tamaños uniformes y excepciones.
+
+
+### MAN-CP-MAN-UX096-A-IMG-HEIGHT-IMPLEMENT — altura uniforme
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Figuras `.img-container` uniformadas a 260px, `width:auto`, `max-width:100%`, `object-fit:contain`; secuencias, grids y estilos específicos armonizados. Iconos warning aumentados de 24px a 30px con regla separada.
+- Respaldo CSS exacto comparado; reconstrucción inversa byte por byte PASS. Balance CSS y revisión estática PASS.
+- Pendiente QA visual desktop/tablet/móvil, especialmente panorámicas y figuras de formulario. La tarea sigue abierta hasta validación visual.
+- Próximo: completar revisión contextual MAN-UX-IMG-FLOW-003 y UX096-A; luego continuar estructura pedagógica.
