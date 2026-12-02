@@ -1154,3 +1154,12 @@
 - Auditoría inicial del árbol: `m7_sleep_mode_locks.webp` y `m7_testigo_motor.webp` existen; los archivos `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` aún no existen en el HEAD consultado. No se inventan ni se convierten los recursos faltantes.
 - Se conserva la implementación previa de altura de imágenes (260px) y warning-icon (30px) como base, con QA visual pendiente. MAN-UX-IMG-FLOW-003 conserva validación contextual pendiente.
 - No se modificó HTML/CSS/JS ni assets en este commit. Próximo: completar auditoría contextual de MAN-UX-IMG-FLOW-003/HEIGHT-002 y verificar disponibilidad de PNG originales antes de integrar iconos. MAN-UX-DOC-CONTROL-001 requiere auditoría de M1/M10/TOC antes de mover el bloque.
+
+
+### MAN-CP-MAN-UX-DOC-CONTROL-001-AUDIT — control documental y destino final
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit de inicio: `7ef0a18e50a4b68113cf3702db074b9d43a2229d`.
+- M1 contiene la tabla de versiones dentro del primer acordeón junto a presaberes; M10 contiene el glosario como 10.4 al final.
+- navigation.js genera el TOC desde los acordeones de los diez módulos y main.js conecta cada botón con el panel siguiente; no se requiere modificar estos scripts.
+- Diseño: mover solo la tabla a un nuevo acordeón 10.5 al final de M10, conservar el panel/ID de presaberes en M1 y dejar exactamente cuatro registros 1.0/1.5/1.6/1.7.
+- Respaldos exactos M1/M10: `1b77c0285a77eb50ac15bb1996e30ed774624645` y `1045550a7f5388f7372789d87c22e750d1182ef5`; hashes idénticos a los archivos auditados.
+- No se modifica HTML/JS en este commit. Próximo: implementación mínima, validación de estructura/TOC y comparación inversa.

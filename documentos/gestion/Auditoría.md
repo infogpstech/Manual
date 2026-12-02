@@ -3698,3 +3698,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - MAN-UX-DOC-CONTROL-001: trasladar control documental al final y conservar exactamente cuatro registros (1.0 PDF, 1.5 web, 1.6 rediseño web, 1.7 expansión web) con el alcance descrito por el usuario.
 - Evidencia inicial: árbol Git recursivo del HEAD c5612a7; README.txt y M1–M10 según auditorías existentes. No se modificó contenido funcional.
 - Limitación de investigación: en esta sesión no hay canal de búsqueda web externa disponible; no se inventan fuentes técnicas, compatibilidades ni especificaciones OEM. Las tareas de iconos requieren recuperar los PNG originales.
+
+
+### MAN-UX-DOC-CONTROL-001 — auditoría previa de ubicación y navegación
+- M1 líneas 38–91: el acordeón «1. Control documental y presaberes» contiene la tabla de versiones (1.0.0, 2.0.0, 3.0.0) y después el contenido de presaberes. La tabla actual incluye fecha/autor, campos que el nuevo registro no debe inventar.
+- M10 líneas 65–210: el glosario ya ocupa 10.4 y es el último acordeón; hay espacio estructural para añadir 10.5 inmediatamente después, antes del cierre de la sección.
+- navigation.js genera TOC a partir de los acordeones de los diez módulos; main.js enlaza cada botón con el panel siguiente. No se requiere editar JS ni ampliar el contador de módulos.
+- Respaldo exacto M1: blob 1b77c0285a77eb50ac15bb1996e30ed774624645. Respaldo exacto M10: blob 1045550a7f5388f7372789d87c22e750d1182ef5. Ambos SHA coinciden con los blobs originales.
+- Diseño: conservar ID del panel de presaberes; retirar solo la tabla y renombrar el botón a «1. Presaberes»; agregar acordeón 10.5 al final con dos columnas y exactamente cuatro versiones 1.0, 1.5, 1.6 y 1.7. Sin fechas/autores ni registros adicionales.
+- Auditoría estática completada; no se modifica código en este commit.

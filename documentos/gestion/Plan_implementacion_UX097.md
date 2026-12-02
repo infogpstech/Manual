@@ -49,3 +49,10 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Todas las notas clasificadas y justificadas; icono coherente con nivel de riesgo.
 - Control documental al final, cuatro registros exactos y navegación funcional.
 - Diff acotado, revisión favorable, pruebas reproducibles y checkpoint actualizado.
+
+
+## Auditoría MAN-UX-DOC-CONTROL-001
+- M1 contiene la tabla de control dentro del acordeón de presaberes; M10 termina actualmente con el glosario 10.4.
+- La navegación se construye dinámicamente desde los acordeones; mantener el panel M1 y añadir 10.5 en M10 evita cambiar el motor de TOC.
+- Respaldo M1: 1b77c0285a77eb50ac15bb1996e30ed774624645. Respaldo M10: 1045550a7f5388f7372789d87c22e750d1182ef5. Ambos coinciden exactamente con los blobs originales.
+- Se autoriza implementación de alcance mínimo: tabla de dos columnas, cuatro registros exactos, sin fechas ni autores.

@@ -554,7 +554,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.
-- **Estado:** registrada; auditoría de ubicación y anchors pendiente.
+- **Estado:** auditoría completada; implementación mínima preparada.
 - **Alcance:** ubicar el bloque de control documental al final del manual, conservando la estructura de diez módulos y la navegación existente cuando sea posible.
 - **Registros permitidos (exactamente cuatro):**
   1. **Versión 1.0 — Documento PDF:** creación del manual, presaberes, herramientas, diagramas de relés, recepción, revisión, instalación y entrega del vehículo.
@@ -562,3 +562,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
   3. **Versión 1.6 — Rediseño web:** reestructuración y expansión de conceptos e instrucciones.
   4. **Versión 1.7 — Expansión web:** implementación del uso de herramientas y estrategias para encontrar bloqueos y aperturas.
 - **Restricciones:** no añadir versiones, fechas, autores, aprobaciones o cambios no suministrados; conservar solo estos cuatro registros; no eliminar otros controles requeridos sin auditar dependencias. Verificar anchors, TOC y pareja acordeón/panel. Plan UX097.
+
+- **Auditoría M1:** el control de versiones está en el acordeón inicial «1. Control documental y presaberes», dentro del panel `intro_manual_borrador_i`; la tabla contiene tres registros históricos 1.0.0, 2.0.0 y 3.0.0, con columnas de fecha y autor que no forman parte del nuevo requisito.
+- **Auditoría M10:** el glosario ya está al final como acordeón 10.4; se puede añadir 10.5 después de ese acordeón y antes del cierre de la sección, sin crear M11.
+- **Dependencias:** `navigation.js` descubre dinámicamente todos los `.accordion` de los diez módulos y genera su enlace TOC; `main.js` enlaza cada botón con el panel hermano siguiente. No se requiere cambiar JavaScript ni el número fijo de módulos.
+- **Diseño aprobado para implementación:** retirar solo la tabla de M1, renombrar su acordeón a «1. Presaberes» conservando el ID del panel; añadir en M10 «10.5. Control documental y versiones» con exactamente cuatro filas y dos columnas (versión/descripcion). No agregar fechas ni autores.
+- **Respaldos exactos previos:** M1 blob `1b77c0285a77eb50ac15bb1996e30ed774624645`; M10 blob `1045550a7f5388f7372789d87c22e750d1182ef5`. Los blobs de respaldo coinciden SHA por SHA con los originales; se conservan fuera del árbol de trabajo.
+- **Riesgo:** IDs y estructura de acordeones/TOC; mitigación: conservar `intro_manual_borrador_i`, mantener pareja botón/panel y no modificar `navigation.js`/ `main.js`.

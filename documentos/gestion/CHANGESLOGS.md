@@ -957,3 +957,6 @@
 
 
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-LOCK-001 / MAN-UX-INDICATORS-001 / MAN-UX-WARN-CLASS-002 / MAN-UX-DOC-CONTROL-001 | Se registran requisitos de iconos inline de cierre/apertura, uso contextual de testigo/EPC, clasificación por riesgo de notas y control documental al final con cuatro versiones. Sin cambios funcionales; PNG originales pendientes de disponibilidad. |
+
+
+| 2026-12-02 | modulos/modulo1.html, modulos/modulo10.html (solo auditoría), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DOC-CONTROL-001-AUDIT | Se audita la tabla actual en M1 y el destino al final de M10. TOC/acordeones son dinámicos; se conservan los diez módulos y se definen cuatro registros exactos. Respaldos M1/M10 verificados por SHA; sin cambios funcionales. |
