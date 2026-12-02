@@ -36,3 +36,12 @@ Representar los botones de cierre y apertura de seguros mediante sus iconos indi
 
 ## Fuera de alcance
 No modificar contenido técnico de ignición, bomba, relés, cableado, mediciones, señales, instrucciones OEM ni otros activos. No tocar `main`.
+
+
+## Resultado — 2026-12-02
+- Implementación completada en M7 y mockup M7.
+- M7 elimina únicamente el bloque de imagen compuesta; conserva los dos iconos individuales inline en sus acciones.
+- Mockup representa lock/unlock inline y elimina la galería de candados.
+- Comparación inversa exacta en ambos archivos; rutas/alt/IDs/responsive y CSS productivo verificados estáticamente.
+- Code Review estático: sin bloqueantes ni no bloqueantes.
+- Pendiente: QA visual en navegador real; búsqueda global de referencias al WebP antes de considerar su eliminación física.
