@@ -1377,3 +1377,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de auditoría registrado: `7bee8b917a46bbe4294d5b8256f286a98503febe`.
 - Auditoría.md registra el cotejo visual de Partes II–VI, duplicados, decisiones de no publicación y pendientes OEM/derechos.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-MEDIA-PLAN
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de plan registrado: `b6eb86869faf94afa4caff1534ba31a5968aa050`.
+- UX098 actualizado con conteo, matriz de medios, decisiones de publicación y pendientes de MAN-SRC-CONTENT-009.
