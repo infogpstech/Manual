@@ -51,3 +51,11 @@
 - Validación estática PASS: M3 33 imágenes, M4 16, M7 12; 0 alt ausentes; alt vacíos solo en iconos decorativos; 0 IDs duplicados.
 - El duplicado binario M4/M7 y las dos variantes de logo se conservan; no se eliminan recursos. La figura coaxial/fibra queda pendiente de autorización.
 - QA navegador real pendiente; Pages run 46993867774 en progreso en el momento de registrar.
+
+
+## MAN-UX-IMG-072 — revisión de fuente original M1 preinstalación (2026-12-02)
+- Originales localizados en Library: Modulo1_Presentacion_3_Pre_Instalacion.pptx y Modulo 1.pdf; inspección visual de diapositivas 6–9 y páginas PDF 33–36.
+- Slide 6: indicadores de voltaje, toma de encendedor y probador de línea; slide 7: selección de relé 12/24 V; slide 8: figura coaxial/fibra; slide 9: advertencias sobre cortes y líneas sensibles.
+- M3 ya contiene la explicación del probador; M7 cubre relés; M5 describe coaxial/fibra, pero no tiene la figura comparativa. Las imágenes actuales M5 7/9/10 no son equivalentes.
+- No importar recursos ni alterar procedimientos hasta recibir autorización de reutilización y validación OEM. Mantener advertencia sobre mediciones como indicativas, no cuantitativas.
+- Los logos Tracklink no referenciados se conservan; no se eliminan.

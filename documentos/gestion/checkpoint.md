@@ -2263,3 +2263,11 @@
 - Code Review PASS: únicamente tres atributos alt cambiados; respaldos exactos M3/M4 registrados; sin cambios técnicos, rutas, CSS/JS, imágenes, IDs ni orden DOM.
 - Pruebas: M3 33 imágenes, M4 16, M7 12; 0 alt ausentes; alt vacíos solo en iconos decorativos; IDs duplicados 0.
 - Pendiente: validar GitHub Pages run `46993867774`; QA visual navegador sigue bloqueada. No importar figura coaxial/fibra sin autorización; conservar logos y duplicado binario sin borrar.
+
+
+### MAN-CP-MAN-UX-IMG-072-SOURCE-REVIEW
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `6f2fa150b20300467cbc1f08f80430f012513661`.
+- Fuente PPTX `Modulo1_Presentacion_3_Pre_Instalacion.pptx` y PDF `Modulo 1.pdf` localizados en Library; revisión visual de diapositivas 6–9 y páginas 33–36 completada. No se importaron al repositorio ni se modificaron.
+- Contenido: voltaje/indicadores/probador de línea (slide 6), selección relé 12/24 V (slide 7), comparación coaxial/fibra (slide 8), advertencias sobre líneas sensibles (slide 9). M3/M5/M7 ya cubren el texto correspondiente; la figura coaxial/fibra no tiene equivalente visual web.
+- Decisión: no importar la figura ni modificar procedimientos sin autorización de reutilización y validación OEM. El brillo del probador de línea no se presenta como medición cuantitativa. Logos Tracklink no referenciados se conservan.
+- Próximo: mantener la brecha visual coaxial/fibra pendiente de aprobación; QA navegador sigue pendiente de entorno autorizado.

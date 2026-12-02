@@ -4442,3 +4442,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Comparación con respaldos exactos: M3 `b3a0307cbd330d101fb39d994cfe64f156977a11`; M4 `e4eb7233b3241049a34a503a7aac3f571be8048d`. PASS.
 - Recuento post-commit: M3 33 imágenes (0 alt ausentes, 3 alt vacíos decorativos); M4 16 imágenes (0 alt ausentes, 1 alt vacío decorativo); M7 12 imágenes (0 alt ausentes, 1 alt vacío decorativo); IDs duplicados 0 en los tres módulos.
 - Estado: PASS estático. GitHub Pages run `46993867774` estaba en progreso al momento de esta revisión; validar despliegue después.
+
+
+### MAN-UX-IMG-072 — cotejo visual de fuente M1 preinstalación (2026-12-02)
+- Se localizó en la biblioteca de archivos el original `Modulo1_Presentacion_3_Pre_Instalacion.pptx` (12 diapositivas) y `Modulo 1.pdf` (17 páginas). No están añadidos al repositorio; se materializaron solo para análisis local y no se alteraron.
+- Revisión visual PPTX: diapositiva 6 muestra métodos de verificación de voltaje (indicador del tablero, toma de encendedor y brillo del probador de línea); diapositiva 7 presenta una secuencia de selección de relé 12/24 V; diapositiva 8 contiene una comparación gráfica de cable coaxial y fibra óptica; diapositiva 9 advierte sobre cortar/probar líneas sensibles y muestra ejemplos de cableado.
+- Cotejo PDF pp. 33–36: confirma el material sobre medición/indicadores, relés, coaxial/fibra y advertencias. El contenido M3 ya recoge el método del probador de línea; M7 ya cubre selección/uso de relés; M5 ya describe coaxial/fibra y advierte sobre cables sensibles. La figura comparativa coaxial/fibra no tiene equivalente visual en la web; las imágenes M5 `_7`, `_9`, `_10` son arnés, conector amarillo y conductores entrelazados, no esa comparación.
+- Decisión: no importar la figura coaxial/fibra ni añadir imágenes de relés/medición en esta fase; el origen se ha identificado, pero la autorización de reutilización y la validación OEM del contenido siguen pendientes. El brillo del probador de línea se considera indicativo, no medición cuantitativa; no se reescribe sin aprobación técnica.
+- Los logos Tracklink cuadrados/horizontales no referenciados se conservan. No se borran ni se añaden a la interfaz.

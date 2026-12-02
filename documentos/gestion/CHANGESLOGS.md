@@ -1341,3 +1341,9 @@
 - Commit funcional `d54a3f022bd9f509fe53e45a0738dff0b1bdb76b`; solo tres atributos alt mejorados.
 - Code Review PASS; M3 33 imágenes, M4 16, M7 12; 0 alt ausentes y 0 IDs duplicados. Alt vacíos limitados a iconos decorativos.
 - Sin eliminación de recursos ni cambios técnicos. Coaxial/fibra pendiente de autorización; QA navegador pendiente.
+
+
+## 2026-12-02 — cotejo de fuente original M1 preinstalación
+- PPTX original y PDF localizados en Library y revisados visualmente (PPTX diapositivas 6–9; PDF pp. 33–36).
+- M3/M5/M7 ya contienen el texto correspondiente; falta equivalente visual coaxial/fibra en M5. No se importa sin autorización de reutilización ni validación OEM.
+- Logos Tracklink no referenciados conservados; sin cambios de producción.
