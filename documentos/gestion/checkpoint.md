@@ -1427,3 +1427,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de tareas registrado: `8b46fe5a472beb66a1093fa8eb54eb22749d37d6`.
 - M6 §6.1 integra una figura reutilizada; QA estática PASS. M1/M8/M9/M10 conservan pendientes documentados.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-AUDIT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de auditoría registrado: `48834101187adac9b4c974be2a9a04ec3c89e970`.
+- Auditoría.md documenta M1/M6/M8/M9/M10, la reutilización M6 y los bloqueos de derechos/OEM.
