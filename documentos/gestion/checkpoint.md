@@ -1260,3 +1260,9 @@
 - Artifact Word extraído: 15596249451; siete partes revisadas. Brechas seguras iniciales: desinstalación/reactivación en M6; ampliación no invasiva de revisión por fallas y reclamos en M8.
 - Respaldos exactos de index, CSS, navigation.js y M1–M10 registrados en Auditoría.md. No se modificó contenido funcional en este commit de inicio.
 - Próximo: normalizar títulos H1/acordeones y numeración interna ya existente; corregir justificación del sidebar; incorporar contenido seguro de Parte VII en M6/M8 con pruebas y comparación inversa.
+
+### MAN-CP-MAN-UX098-IMPLEMENT-A — numeración M1–M5 y panel lateral
+- Fecha 2026-12-02; rama redesign/manual-ux-2026-11-30; base 4d9b82544da97e6158476e1efba0bcc3a5b231be.
+- H1 M1–M5 prefijados 1–5; secciones M1 1.1–1.2, M2 2.1–2.4, M3 3.1, M4 4.1–4.4 y M5 5.1–5.4. Se subordinan encabezados internos numerados de M1/M3/M4.
+- navigation.js evita duplicar el prefijo de H1 en el TOC; .portal-sidebar .sidebar-intro p queda justificado.
+- Verificación estática de títulos y reemplazos PASS. Falta incorporar M6–M10, contenido Word, registros finales y QA navegador.

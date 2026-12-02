@@ -216,7 +216,8 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       const page = result.document;
       const heading = page.querySelector("header h1");
-      entry.title.textContent = `${number}. ${heading ? heading.textContent.trim() : `Módulo ${number}`}`;
+      const headingText = heading ? heading.textContent.trim() : `Módulo ${number}`;
+      entry.title.textContent = /^\d+\.\s*/.test(headingText) ? headingText : `${number}. ${headingText}`;
       page.querySelectorAll(".accordion").forEach((button, index) => {
         const id = `tema-m${number}-${index + 1}`;
         button.id = id;

@@ -74,7 +74,7 @@
 .portal-layout.nav-open .portal-toc-toggle{z-index:65}
 .portal-sidebar .sidebar-intro{padding:0 0 16px;margin:0 0 16px;border-bottom:1px solid var(--border)}
 .portal-sidebar .sidebar-intro h2{margin-top:0}
-.portal-sidebar .sidebar-intro p{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.portal-sidebar .sidebar-intro p{font-size:.9rem;color:var(--muted);margin:0 0 8px;text-align:justify}
 .portal-sidebar .sidebar-intro a{font-size:.9rem;font-weight:650}
 .portal-sidebar>#manual-toc>.toc-group:first-child{margin-top:0}
 @media(max-width:700px){
