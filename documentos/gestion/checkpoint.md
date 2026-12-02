@@ -1,3 +1,12 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006C-COMMIT — integración M7 confirmada
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: 4e7433d5067d6299032367927d17ea72e7918f33.
+- GitHub Actions run 46872428782: SUCCESS; GitHub Pages build/deployment run 46872549985: SUCCESS.
+- M7 incorpora m7_sleep_mode_locks.webp (450×225, 20,612 bytes) y m7_testigo_motor.webp (1280×1024, 8,902 bytes, transparencia preservada).
+- image13 se ubica tras la lista Central Lock y antes de la explicación Sleep Mode; image14 después de la advertencia de corte a bomba, identificada como ejemplo de testigo variable por vehículo.
+- Comparación inversa exacta, IDs únicos, referencias únicas y alt descriptivos PASS. CSS sin cambios.
+- Pendiente: QA visual responsive en navegador real.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006C — iconos de M7 integrados
 - Fecha: 2026-12-02. GitHub Actions run: 46872428782.
 - Parte V image13.png (b01100d5f330dd39faa5d6d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0) se convierte a m7_sleep_mode_locks.webp; insertada tras la lista de cierre centralizado y antes de la explicación Sleep Mode.

@@ -1,3 +1,10 @@
+### MAN-UX-PARTV-IMG-006C — commit y despliegue confirmados
+- Commit funcional: 4e7433d5067d6299032367927d17ea72e7918f33.
+- Actions run 46872428782 SUCCESS; Pages run 46872549985 SUCCESS.
+- m7_sleep_mode_locks.webp: 450×225, 20,612 bytes, WebP lossless.
+- m7_testigo_motor.webp: 1280×1024, 8,902 bytes, WebP lossless; canal alpha preservado.
+- M7 tiene ambas referencias en su contexto de origen; alt presentes; CSS no modificado.
+- Comparación inversa del HTML, IDs únicos, referencias únicas y validación estática PASS. QA visual responsive pendiente.
 
 ### MAN-UX-PARTV-IMG-006C — resultado de integración M7
 - image13 se integra como iconos de bloqueo/desbloqueo bajo el procedimiento Central Lock/Sleep Mode. image14 se integra como ejemplo de testigo de motor después de la advertencia de corte a bomba.

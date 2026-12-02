@@ -99,3 +99,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 ### Avance MAN-UX-PARTV-IMG-006C — integrador automatizado
 - **Estado:** script y workflow añadidos; ejecución Actions pendiente.
 - Se validan hashes de image13/image14, conversiones WebP lossless, anclas únicas, comparación inversa, IDs y referencias.
+
+### Cierre parcial MAN-UX-PARTV-IMG-006C — iconos M7
+- **Estado:** integración estática, Actions y Pages completados; QA visual responsive pendiente.
+- Commit: 4e7433d5067d6299032367927d17ea72e7918f33.
+- image13 e image14 integradas en sus contextos; WebP lossless; transparencia preservada; CSS sin cambios.
+- Actions 46872428782 SUCCESS; Pages 46872549985 SUCCESS.
