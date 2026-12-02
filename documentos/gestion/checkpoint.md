@@ -1833,3 +1833,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-RECORD-Tareas_activas_9.md
 - Fecha: 2026-12-02. Registro de M4 actualizado en documentos/gestion/Tareas_activas_9.md; commit 615e0bd7de4cd376bf27415b2a54e315c4d38aed.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-RECORD-CHANGESLOGS.md
+- Fecha: 2026-12-02. Registro de M4 actualizado en documentos/gestion/CHANGESLOGS.md; commit 5b958e9aee502c7155fb93d2ad7d68b30c8d4008.
