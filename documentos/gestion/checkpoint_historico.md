@@ -2269,3 +2269,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Siguiente: continuar con MAN-UX-AUD-036 (comunicación de fallas eléctricas) y MAN-UX-AUD-032/033 (inspección interior/exterior), sin duplicar registros existentes.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-037-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-037: 9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463.
+- M3 §7.2 «Revisión de Herramientas» ahora usa el ordinal II, consistente con la fuente PDF p.30 §9.2.
+- Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-037 completada en código y revisión estática. QA responsive/teclado real se mantiene para la etapa global.
+- Siguiente actividad: MAN-UX-AUD-036, recuperar la instrucción de comunicar al responsable las fallas eléctricas observadas, con base en PDF p.28.
+
+

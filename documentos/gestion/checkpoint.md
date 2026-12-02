@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-AUD-037-CLOSE — commit funcional registrado
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Commit funcional MAN-UX-AUD-037: 9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463.
-- M3 §7.2 «Revisión de Herramientas» ahora usa el ordinal II, consistente con la fuente PDF p.30 §9.2.
-- Comparación inversa PASS; 15 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
-- MAN-UX-AUD-037 completada en código y revisión estática. QA responsive/teclado real se mantiene para la etapa global.
-- Siguiente actividad: MAN-UX-AUD-036, recuperar la instrucción de comunicar al responsable las fallas eléctricas observadas, con base en PDF p.28.
-
-
 ### MAN-CP-UX-AUD-036-START — inicio de recuperación de comunicación de fallas M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 62e2bad94168a032c897bc56eade60be2ed6ab01.
 - Se retoma MAN-UX-AUD-036, ya registrada; no se crea un ID duplicado.
@@ -268,3 +259,12 @@
 - image13 multímetro bloqueada por marca de agua Depositphotos; image14 probador e image1 portada ya tienen equivalentes; WDP/iconos duplicados no se añaden.
 - Parte II image16 (infografía de área) sigue pendiente de publicación; image17 tiene correspondencia semántica en M3, identidad binaria pendiente. No iniciar Beta.
 - Siguiente: continuar con recursos gráficos faltantes y ubicación de imágenes en módulos, priorizando M3 image16 y el recurso autorizado de multímetro.
+
+
+### MAN-CP-UX-IMG-MATRIX-004-CLOSE — commit de etiquetas GV300 registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-IMG-MATRIX-004 (fase de etiquetas GV300): 16dca4af6199a47223bce4b3ca177bc69619339b.
+- M2 incorpora m2_etiqueta_gv300lau.webp y m2_etiqueta_gv300w_redacted.webp; IMEI/código de barras oculto. Se advierte discrepancia de alimentación 8–32/8–36 V y se exige ficha OEM por versión.
+- Se actualizaron matriz de medios, trazabilidad, auditoría y tareas. Comparación inversa PASS; 8 IDs únicos, HTML balanceado.
+- La matriz global permanece abierta: image13 multímetro con marca de agua; Parte II image16 área de trabajo pendiente de publicación; confirmar identidad binaria de image17. QA visual real/Beta pendientes.
+- Siguiente: continuar con M3 image16 y buscar un recurso autorizado de multímetro; luego revisar imágenes restantes por módulo y ubicación.

@@ -781,3 +781,5 @@
 | 2026-12-01 | modulos/modulo2.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/, Auditoría.md, Plan_implementacion_UX053.md, checkpoint.md | MAN-CP-UX-IMG-MATRIX-004-START / MAN-UX-IMG-MATRIX-004 | Se auditan medios de Parte I/II; se identifica duplicación, marca de agua Depositphotos, IMEI visible y discrepancia de alimentación 8–32/8–36 V. Respaldo M2 creado. |
 
 | 2026-12-01 | modulos/modulo2.html, assets/images/m2_etiqueta_gv300lau.webp, assets/images/m2_etiqueta_gv300w_redacted.webp, matrices, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004 | Se incorporan etiquetas GV300LAU/GV300W a M2, se difumina IMEI y se advierte discrepancia 8–32/8–36 V. Se documentan medios duplicados y marca de agua Depositphotos. |
+
+| 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-IMG-MATRIX-004-CLOSE | Se registra el commit funcional 16dca4af6199a47223bce4b3ca177bc69619339b; quedan pendientes image13 por marca de agua y Parte II image16 para M3. |
