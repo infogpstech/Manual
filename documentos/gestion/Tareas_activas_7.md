@@ -269,3 +269,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Code Review:** favorable; diff limitado a tres fragmentos respaldados por fuente, sin cambios colaterales.
 - **Pruebas:** comparación inversa exacta PASS; 16 IDs, cero duplicados; div balanceados; requisitos año/VIN, discrepancia y posición P presentes.
 - **Estado:** implementación aprobada estáticamente y desplegada. QA visual/responsive, teclado y lector de pantalla en navegador real siguen pendientes; no se declaran completados.
+
+
+## MAN-SRC-011-O — reconciliar matriz de trazabilidad con implementaciones recientes
+- **Fase:** auditoría documental y trazabilidad de fuentes.
+- **Estado:** auditoría y respaldo completados; actualización documental preparada.
+- **Objetivo:** sincronizar la matriz fuente→requisito→módulo→estado con implementaciones verificadas del 2026-12-02, sin reabrir tareas completadas ni cambiar contenido técnico.
+- **Alcance:** Parte III en M3/M6/M4 y recepción en M3; actualizar estados de cobertura, dejar explícitos pendientes OEM, QA navegador y derechos de imágenes.
+- **Evidencia:** MAN-UX-RECEPTION-012 commit `45ae8d9702acdcc3108cf758a584823679122126`, Pages run 46899989411 SUCCESS; MAN-UX-EDT-146 M6 commit `61588526cfedc667cd3fcfbe404b8b47a175eb61`; registros de integración M3/M4 y auditorías previas.
+- **Respaldo exacto:** `Matriz_trazabilidad_fuentes_web.md` blob `4bf5d928dc99d0d0abe14e5614a0dab00218d512`.
+- **Restricciones:** conservar entradas históricas; no marcar cobertura completa por similitud temática; no cambiar pinouts, relés, voltajes, Smart Key ni instrucciones dependientes de OEM. Mantener separados implementación estática y QA visual real.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX082.md`.

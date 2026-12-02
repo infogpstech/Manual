@@ -3336,3 +3336,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Code Review: 0 incidencias bloqueantes; alcance y correspondencia fuente aprobados.
 - GitHub Pages run 46899989411: build SUCCESS, deploy SUCCESS y report-build-status SUCCESS.
 - QA visual/responsive, teclado y lector de pantalla en navegador real permanecen pendientes.
+
+
+### MAN-SRC-011-O — auditoría de sincronización de matriz Parte III
+- **Archivo:** `documentos/gestion/Matriz_trazabilidad_fuentes_web.md`, secciones MAN-SRC-011-I/J/L/M/N y tabla de Parte III (líneas 393–485).
+- **Hallazgo:** la matriz conserva estados previos que no reflejan todas las implementaciones recientes: higiene/limpieza se desarrolló en M6 §6.4; desmontaje y almacenamiento se ampliaron en M6; M3 incorporó recepción/inspección, imágenes, año/VIN, respuesta ante discrepancias y posición P; M4 recibió criterios de tendido/registro. Algunas filas antiguas todavía dicen «no aparece», «pendiente» o «sin alt» sin reflejar el cierre posterior.
+- **Estado que debe conservarse como pendiente:** política de batería y excepciones OEM; procedimientos de identificación de cables y probador; diagramas/relés 85/86 y L200; calibres/colores; derechos de imagen coaxial/fibra; QA real responsive/teclado; privacidad/consentimiento del audio.
+- **Evidencia de cambios recientes:** MAN-UX-RECEPTION-012 commit `45ae8d9702acdcc3108cf758a584823679122126` / Pages run 46899989411 SUCCESS; MAN-UX-EDT-146 commit `61588526cfedc667cd3fcfbe404b8b47a175eb61`; registros de auditoría e integración existentes.
+- **Respaldo:** blob exacto `4bf5d928dc99d0d0abe14e5614a0dab00218d512`.
+- **Decisión:** añadir una actualización fechada y trazable al final de la matriz, sin borrar ni reescribir hallazgos históricos. La actualización distingue cubierto, parcial, bloqueado y pendiente de QA.

@@ -1,5 +1,14 @@
 
 
+### MAN-CP-MAN-SRC-011-O-START — sincronización de matriz de trazabilidad
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 7db335e0c19566fba94d2a13780aee446b37f915.
+- Se inicia la sincronización documental de la matriz con los commits recientes; no se reabre código ni tareas cerradas.
+- Respaldo exacto de `Matriz_trazabilidad_fuentes_web.md`: blob `4bf5d928dc99d0d0abe14e5614a0dab00218d512` (113,242 caracteres; SHA coincide con origen).
+- Se verifican los estados recientes: M6 §6.4 higiene/limpieza; M6 desmontaje/almacenamiento; M3 recepción y visualización; M4 tendido/registro. Permanecen bloqueos OEM, derechos de imagen y QA navegador.
+- Plan UX082, auditoría, tarea y changelog registrados en este commit documental.
+- Siguiente: añadir una sección de actualización de estado con referencias exactas, sin eliminar los registros históricos.
+
+
 ### MAN-CP-MAN-UX-RECEPTION-012-START — identidad documental y posición P
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 12549fd117508469a18a56c44f723b220b03a043.
 - Se inicia MAN-UX-RECEPTION-012, prioridad P1. Auditoría de M3 confirma que la instrucción textual omite año/VIN y respuesta ante discrepancias; también falta P para transmisión automática.
