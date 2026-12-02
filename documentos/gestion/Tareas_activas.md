@@ -805,7 +805,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-IMG-MATRIX-004 — completar matriz visual de figuras de Parte I
 - **Fase:** auditoría editorial de recursos visuales.
-- **Estado:** abierta; matriz preliminar registrada.
+- **Estado:** COMPLETADA; cotejo visual individual y destinos de los 14 medios raster y el recurso WDP documentados.
 - **Objetivo:** cotejar individualmente las 14 imágenes raster y el recurso WDP de Parte I contra las imágenes publicadas, su texto circundante y el destino correcto en los módulos.
 - **Alcance:** determinar fuente→asset→módulo/sección, duplicados, recursos sin referencia, equivalencias y derechos/autoría. Verificar especialmente image8/image9 (conector GV300), logotipos duplicados y figuras de modelos GPS.
 - **Restricciones:** no asignar figuras por nombre; no reconstruir pinouts; no duplicar imágenes existentes; no publicar recursos con marcas de agua o derechos inciertos; no crear enlaces a assets inexistentes.
@@ -818,7 +818,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se confirma que m1_modelos_de_gps_y_sus_funciones_5.png ya contiene las dos vistas de conector 1–8 y 9–16; no falta una segunda vista independiente.
 - Se confirman las correspondencias image6→asset _6 (GV310LAU/pinout), image4→asset _4 (GV75W), image5→asset _3 (GV300W/GV310LAU/GV58LAU), image11→asset _8 (GV58LAU/colores), image12→asset _11 (GV75W/colores), image2→logo_tracklink.png y image9/image10→warning_icon.png.
 - La imagen image3 de familia GPS se cubre de forma distribuida con assets _1 y _2. La imagen image7 (vista ampliada GV300W/pinout) tiene cobertura parcial en asset _3, sin reproducción individual confirmada.
-- Pendientes: image1.jpeg (vehículos), hdphoto1.wdp e image14 (foto específica del probador). image7 queda resuelta por reutilización del asset redactado m2_etiqueta_gv300w_redacted.webp; image13 se excluye por marca de agua y M5 ya dispone de una ilustración SVG original. La matriz general sigue abierta.
+- Cierre: image1.jpeg reutiliza intro_manual_borrador_i_2.png en portada; hdphoto1.wdp reutiliza el icono maestro warning_icon.png; image7 reutiliza m2_etiqueta_gv300w_redacted.webp con IMEI difuminado; image14 reutiliza m1_herramientas_necesarias_1.png en M5; image13 se excluye por marca de agua y M5 dispone de SVG original. No quedan medios de Parte I pendientes.
 - Corrección incorporada en Auditoría.md: image8 es el conector y image9/image10 son advertencias.
 
 ### Cierre MAN-UX-IMG-MATRIX-004E — Parte I image7 (GV300W)
@@ -918,3 +918,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 - **Resultado parcial MAN-UX-IMG-MATRIX-004:** se incorporan a M2 las etiquetas GV300LAU y GV300W; el IMEI del GV300W está difuminado. Se corrige la presentación del rango de alimentación y se documenta la discrepancia 8–32/8–36 V. Se bloquea image13 por marca de agua y se evita duplicar image1, image14 y los iconos de advertencia. Queda pendiente la infografía de área de trabajo Parte II image16 y un recurso autorizado de multímetro.
 - **Estado:** implementación parcial y revisión estática completadas; completar imágenes faltantes con derechos/recursos verificables y QA visual.
+
+
+### Cierre MAN-UX-IMG-MATRIX-004F — matriz completa de Parte I
+- **Estado:** tarea MAN-UX-IMG-MATRIX-004 COMPLETADA; sin cambios funcionales.
+- image1.jpeg (920 × 495; SHA-256 `3ccd9f915d5449c2c99a7f256c86924663939d0d5e51ea748b86d9606ce8f481`) coincide visualmente con `intro_manual_borrador_i_2.png`, ya utilizada como portada en `index.html`.
+- image14.jpeg (225 × 225; SHA-256 `31a3ba734c00b56d93871ccb1b338a37937a9eb5d83bc5d7feab20a02281bc8e`) coincide con `m1_herramientas_necesarias_1.png`, ya insertada en M5 con alt descriptivo.
+- hdphoto1.wdp (612 × 612; SHA-256 `8bc29505ea87bb8c6b759b513c9e41aa89b4a45598773f846fa717b026e3cebf`) representa el mismo símbolo de advertencia que el asset maestro `warning_icon.png`; no se crea una copia.
+- image7 se resuelve con la etiqueta GV300W redactada en M2; image13 se excluye por marca de agua y queda sustituida por el SVG original de M5.
+- Las correspondencias restantes ya estaban verificadas en 004A. Se conservan los assets existentes y sus ubicaciones; cero cambios en HTML/CSS/JS/assets.
+- Inspección visual y revisión de destinos: PASS. No requiere build ni despliegue Pages.
+- Plan: `documentos/gestion/Plan_implementacion_UX077.md`.
