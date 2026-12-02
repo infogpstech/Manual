@@ -2092,3 +2092,11 @@
 - Se amplía el mockup M2 para incluir las 15 imágenes informativas del módulo, agrupadas por modelos, etiquetas, conectores/funciones y botón de pánico.
 - Validación estática: 15 IMG, 0 alt ausentes, 0 IDs/títulos duplicados, responsive móvil PASS. No se modifica `modulos/modulo2.html`, pinouts ni contenido técnico.
 - Siguiente: revisión editorial final M1–M10 y QA navegador autorizado.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M5-MOCKUP-REVIEW
+- Fecha: 2026-12-02. Respaldo exacto previo del mockup M5: 1434beb7c57c0f55cceb09cd92d93140d7ada556.
+- Se reorganiza «Seguridad durante el trabajo» en cuatro categorías semánticas: espacio de trabajo, protección personal, prevención de accidentes y prevención de cortocircuitos.
+- Se eliminan encabezados duplicados de protección personal/prevención y los títulos genéricos «Recurso preventivo 1–14». Los 27 recursos informativos se conservan una sola vez, con alt descriptivo y agrupación responsive.
+- Se normalizan en el mockup los términos Pelacables y Cúter. No se modifica modulo5.html ni instrucciones técnicas.
+- Validación estática y Code Review pendientes; QA navegador real pendiente.
