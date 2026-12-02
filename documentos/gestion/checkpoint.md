@@ -747,3 +747,13 @@
 - Code Review favorable. GitHub Pages run 46884015283 SUCCESS (build y deploy).
 - Commit funcional: `baff87ba61f7626b3022f9f660574037d7ba526e`.
 - Tarea MAN-UX-IMG-WARNING-ICON-001 completada. `main` no fue modificada.
+
+
+### MAN-CP-MAN-UX-IMG-MATRIX-004E — cotejo de Parte I image7 cerrado
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Fuente Parte I image7: 449 × 318 px; SHA-256 `5f71d25795d8be11d2df666946ae45cdd46c4aa8f630cd041fbc6caea9125fb2`; contexto del párrafo 240.
+- La figura es la etiqueta GV300W con conector y tabla lateral de pines. Ya estaba representada por `assets/images/m2_etiqueta_gv300w_redacted.webp` en M2; la versión publicada oculta código de barras e IMEI.
+- Decisión: reutilizar el asset existente; no publicar el original ni crear duplicado. HTML/CSS/assets sin cambios.
+- Evidencia: inspección visual del medio extraído y del asset publicado; referencia, alt y pie de imagen existentes revisados.
+- Plan UX076. Subtarea 004E completada; matriz general 004 continúa abierta para image1.jpeg, hdphoto1.wdp e image14.
+- `main` verificada sin cambios: `ea538e965c6e4d250b698b8281b37019390afdb2`.
