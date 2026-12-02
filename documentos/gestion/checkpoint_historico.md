@@ -2067,3 +2067,18 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - No se movieron ni añadieron imágenes. Próximo: completar inspección visual y trazabilidad de M2/M3, resolver correspondencias ambiguas y continuar con las partes restantes sin inventar destinos.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-IMG-MATRIX-004A — verificación visual M2/Parte I
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se inspeccionaron visualmente los recursos fuente image2–image12 y sus equivalentes publicados en assets/images.
+- Confirmaciones: image8.png coincide con la composición de ambas vistas del conector publicada en m1_modelos_de_gps_y_sus_funciones_5.png; image9 e image10 son advertencias equivalentes a warning_icon.png; image6 coincide con el asset _6; image4 con _4; image5 con _3; image11 con _8; image12 con _11; image2 con logo_tracklink.png (referenciado en index.html). Image3 se cubre por _1 y _2.
+- Pendientes: image7 (vista detallada GV300W, cobertura parcial), image1 (flota), hdphoto1.wdp (formato no inspeccionado), image13 (multímetro) e image14 (fotografía exacta del probador). La tarea MAN-UX-IMG-MATRIX-004 continúa abierta.
+- Corrección del registro inicial: image8 es el conector; image9/image10 son advertencias. Auditoría.md rectificada y complementada.
+- Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos a esta actualización en documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004A/.
+- No se cambió código ni se alteraron recursos binarios; no hay cambios de imagen para revisar. No se ejecutó QA navegador ni Beta.
+- Siguiente paso: continuar con la revisión de las imágenes de las siguientes partes DOCX y de los módulos de recepción/preinstalación; resolver en paralelo el formato WDP y la transferencia de assets originales pendientes.
+
+
