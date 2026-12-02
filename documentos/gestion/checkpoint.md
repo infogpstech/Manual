@@ -1077,3 +1077,11 @@
 - M6/M8/M10 no tienen imágenes; M1/M9 solo iconos de advertencia. Se registra lista preliminar en documentos/gestion/IMAGENES_FALTANTES_MODULOS.md con propósito, prioridad y condiciones de fuente/licencia.
 - Se proponen recursos conceptuales para GNSS/CAN, desmontaje, diagnóstico no invasivo, factibilidad y arquitecturas de gestión energética/IPDM E/R. Los diagramas OEM específicos permanecen bloqueados.
 - No se crean ni integran imágenes; fuentes oficiales y cotejo visual pendientes.
+
+
+### MAN-CP-MAN-UX-NAV-INDEX-001-IMPLEMENT — sidebar desktop del índice
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Causa: .portal-sidebar estaba display:none salvo .is-open; al volver a index.html se perdía el estado.
+- Se modifica únicamente assets/css/style.css: escritorio >=851px con grid de dos columnas, sidebar sticky visible y toggle oculto. Drawer móvil sin cambios intencionales.
+- Snapshot previo: blob 0da2d27279463351894c93e0ebb66f84249e75ae.
+- Pendiente: Code Review, comparación inversa, pruebas estáticas y QA navegador responsive.
