@@ -1680,3 +1680,12 @@
 - Se crean excepciones semánticas de altura para el formato de orden de trabajo y la infografía de recepción; en móvil se permite altura natural y ajuste al ancho disponible.
 - Se define tamaño propio para las imágenes del paso de inspección; las reglas globales de 260px permanecen sin alteración para el resto del manual.
 - Respaldo CSS previo: fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99. Siguiente: pruebas estructurales, comparación inversa y Code Review; después registrar resultados y mockup.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-MOCKUP
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Mockup responsive creado: documentos/gestion/mockups/mockup_editorial_m3.html; commit 6e71da913c8942667ee70f0610ef6ed28e404409.
+- Incluye vista de recepción, identificación, preparación, encendido y formato de orden de trabajo; CSS adapta el flujo a escritorio y móvil.
+- Es una maqueta HTML con recursos reales del repositorio; su existencia no equivale a captura ni QA en navegador real.
+- Siguiente: registrar pruebas estáticas, resultados del Code Review y estado de validación visual.
