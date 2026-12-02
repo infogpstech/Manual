@@ -941,3 +941,9 @@
 - Matriz y tarea actualizadas. No se modifica M5 por regla de auditoría global.
 - MAN-SRC-011-G-TOOLS queda auditada; implementación editorial pendiente hasta completar cotejo global.
 - Commit de actualización: se registra en checkpoint siguiente.
+
+### MAN-CP-MAN-SRC-011-G-TOOLS-COMMIT — referencia de cotejo M5
+- Actualización de matriz y tarea: commit 951c0eeb0acaf85e5c9b1a35f1006ab1f5e650b5.
+- Los 33 medios de Parte II quedan inspeccionados; M5 mantiene pendientes de contenido no técnico (Otras Herramientas, Otros materiales, checklist logístico) y bloqueos de medición/probador.
+- No se modifica M5 hasta completar la auditoría global.
+- Siguiente: continuar cotejo de Parte I modelos/pinouts y revisar medios pendientes de Parte V con dependencia OEM/licencia.
