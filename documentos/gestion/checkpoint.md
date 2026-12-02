@@ -967,3 +967,9 @@
 - Parte I §§1–3 y PDF p.2 cotejados con M1; matriz actualizada con front matter/copyright, competencias, glosario y contenido sin fuente.
 - No se modifica M1. Falta completar auditoría de Parte I y definir fuente normativa de contenido.
 - Commit de actualización: se registra en checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-E-PRESABERES-COMMIT — referencia de matriz Parte I
+- Actualización de matriz y tarea: commit f7a47b160640e31f4ec59462614719a3b573a081.
+- Se registran diferencias de front matter/copyright, competencias, glosario y contenido técnico sin fuente.
+- M1 no se modifica; la auditoría completa Parte I y la jerarquía normativa permanecen pendientes.
+- Siguiente: continuar el cotejo de modelos/pinouts Parte I y medios Parte V, sin aprobar especificaciones no verificadas.
