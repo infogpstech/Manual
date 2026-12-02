@@ -1,5 +1,13 @@
 
 
+### MAN-CP-MAN-SRC-011-P-START — revisión cruzada Partes IV–VI
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 282fd0d89e59c928821c6183aa41cca354163bb9.
+- Se inicia la revisión cruzada P0 de Partes IV–VI usando artifact 15602995648 (ZIP SHA-256 `a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4`).
+- Se cotejan M2/M4/M7/M9. M7 conserva instrucciones históricas de relés/motocicletas y la prueba invasiva de corte, además de advertencias nuevas; estas advertencias no equivalen a retirar/validar las instrucciones antiguas.
+- M9 contiene criterios generales de suspensión; modelos específicos, pines, cortes, señales, fusibles y procedimientos de micrófono siguen sujetos a OEM/experto y privacidad.
+- No se modifica código ni contenido técnico. Plan UX083 y registros de auditoría/checkpoint/tarea/changelog en este commit.
+
+
 ### MAN-CP-MAN-SRC-011-O-START — sincronización de matriz de trazabilidad
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 7db335e0c19566fba94d2a13780aee446b37f915.
 - Se inicia la sincronización documental de la matriz con los commits recientes; no se reabre código ni tareas cerradas.

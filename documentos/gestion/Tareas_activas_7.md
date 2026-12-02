@@ -287,3 +287,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Se conservan bloqueos de batería/mediciones, coaxial/fibra con derechos pendientes, Smart Key y relés 85/86/L200 por revisión OEM.
 - No se borran ni reescriben hallazgos históricos. Sin cambios de código/assets.
 - **Estado:** actualización documental completada; comparación de prefijo íntegro PASS.
+
+
+## MAN-SRC-011-P — revisión cruzada de seguridad Partes IV–VI
+- **Fase:** auditoría P0 de procedimientos de bloqueo, relés y periféricos.
+- **Estado:** auditoría dirigida completada; sin cambios de contenido por dependencias OEM/técnicas.
+- **Fuente verificable:** artifact de extracción 15602995648, archivo ZIP SHA-256 `a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4`; textos DOCX Partes IV, V y VI inspeccionados.
+- **Alcance:** cotejar relé de motocicletas/CDI, Push Start, corte de bomba/ignición/BCM/arranque, vehículos no aptos, terminales, alimentación, IGN, apertura de seguros, antena y micrófono contra M2/M4/M7/M9.
+- **Hallazgos:** M7 conserva instrucciones históricas de relés y prueba invasiva de corte, junto con advertencias nuevas; las advertencias no eliminan ni validan los procedimientos antiguos. M9 presenta criterios generales de suspensión, pero no reproduce toda la lista de modelos restringidos. M2/M4 contienen periféricos y pines generales, sin sustituir fichas OEM por versión exacta.
+- **Restricciones:** no editar ni ampliar instrucciones de corte, relés, Smart Key, CDI, bomba, BCM, fusibles, batería, sensores, apertura de seguros o pinouts sin documentación OEM y aprobación técnica. No publicar métodos de vigilancia encubierta; privacidad/consentimiento de audio sigue pendiente.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX083.md`.
