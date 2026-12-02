@@ -4102,3 +4102,21 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Alcance:** auditoría estructural automatizada; no confirma redundancias semánticas ni similitud visual entre archivos distintos.
 - **Acción:** sin cambio HTML/CSS en este barrido; continuar inspección de contenido y jerarquía por sección antes de editar.
 - **Respaldo:** no aplica; no se modificó código.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: auditoría M3 y M4
+### M3 — revisión posterior a la primera implementación
+- Inventario actualizado: 29 encabezados y 33 imágenes.
+- No se detectan encabezados duplicados por comparación textual normalizada ni títulos «Referencias visuales…».
+- Tres alt vacíos corresponden a iconos decorativos `warning_icon.png`; se conservan como decorativos.
+- Dos usos de `warning_icon.png` se clasifican como iconos funcionales compartidos, no imágenes de contenido duplicadas.
+- El análisis estático no detecta duplicados de títulos; no descarta redundancia semántica ni equivalencia visual entre archivos distintos.
+### M4 — auditoría estructural y semántica inicial
+- Inventario: 13 encabezados y 16 imágenes.
+- No se detectan títulos repetidos por filtro normalizado ni encabezados genéricos de «Referencias visuales…».
+- Un alt vacío corresponde a `warning_icon1.png`, icono decorativo en un bloque de advertencia.
+- **Hallazgo editorial:** en el panel `#m2_uso_de_terminales_remachables`, el acordeón ya se titula «4.3. Uso de Terminales Remachables» y el primer H2 interno repite «Uso de Terminales Remachables» inmediatamente antes del mismo texto introductorio.
+- **Acción:** retirar solo el H2 repetido, manteniendo el título del acordeón y el contenido explicativo.
+- Los encabezados de «Fotos de Certificación» describen evidencia que el técnico debe registrar; no se concluye que falten recursos sin confirmar el propósito de las fotos.
+- **Respaldo M4 antes de corrección:** ffe8b205e182ba7f759c81cc07193dc43b168252.
