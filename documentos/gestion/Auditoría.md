@@ -3219,3 +3219,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se actualizan extractor de Actions y script local para indexar DOCX primero y hacer que PDF reutilice la copia Word. Las repeticiones quedan en TSV como DUPLICADO_REUTILIZADO, conservando página/contexto.
 - El usuario pidió que las instrucciones estén en el mismo MD de la lista; ya están integradas en IMAGENES_PENDIENTES_EXTRAER.md.
 - Nueva ejecución Actions 46877648153 pendiente de conclusión.
+
+
+### MAN-UX-IMG-RECOVERY-003 — resultado final
+- Actions run 46878861942 SUCCESS; artifact 15602995648.
+- Inventario 549 filas; PDF: 302 apariciones, 251 archivos únicos y 51 referencias reutilizadas; fallback: 24 páginas; DOCX: 223 medios auditados y 27 duplicados identificados (26 raster y 1 WDP); cero errores.
+- Prueba real del script local: 549 referencias, 447 archivos únicos y 78 referencias duplicadas reutilizadas.
+- Validación del artefacto: cero coincidencias visuales PDF↔DOCX restantes en el directorio PDF; cero duplicados internos en los 251 archivos PDF; cero desajustes hash/ruta canónica.
+- Las seis coincidencias PDF↔Word están registradas apuntando al medio DOCX original; las 45 repeticiones internas PDF se refieren a su primera copia.
+- Se mantienen los medios Word originales y su nomenclatura imageN para compatibilidad con integradores; el script local crea una salida física consolidada sin duplicados.
