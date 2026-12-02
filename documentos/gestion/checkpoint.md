@@ -1571,3 +1571,15 @@
 - Fecha: 2026-12-02. Inventario actual de iconos en M1–M10: 17 bloques (13 precauciones/peligros y 4 notas importantes). El recuento histórico de 12 estaba desactualizado por bloques incorporados posteriormente.
 - No se cambió HTML/CSS/assets. La recomendación de conexión directa en M2 sigue pendiente de validación técnica/OEM; el icono no aprueba el procedimiento.
 - Registro de tareas: `e0db44a2c5213fa46169d686cb36567f655fcd31`; auditoría: `1c320b7e24098cdfe11f4be0e2e825e0e4ce3c43`; changelog: `88595cdcafe9f7a6636f6f03f41291aec035396a`.
+
+
+### MAN-CP-MAN-UX-IMG-HEIGHT-002
+- Fecha: 2026-12-02. Tarea: normalización de dimensiones de imágenes editoriales.
+- Commit funcional CSS: `9eb7e1c9b27c529ee2ec98513d455eb9085d17c6`.
+- Commit de tareas: `6cd99cdacd97701db5187c661ad9af4b2b265579`.
+- Commit de auditoría/code review: `e536e75166386696537347af876d0e63a63d74c6`.
+- Commit de changelog: `2a9728287f9e8aa8e8ff150bf26fa4e3bcc491ea`.
+- Implementación: variable CSS de altura editorial 260px; ancho automático y object-fit contain; retirada de reglas duplicadas de altura; warning-icon de 30px a 34px; excepciones de iconos remotos, portada y videos preservadas.
+- Inventario: 116 img en M1–M10; 17 advertencias, 2 iconos remotos, 97 imágenes editoriales; sin estilos inline en las imágenes de los módulos.
+- Revisión estática y diff: PASS; code review sin bloqueantes. Respaldo temporal eliminado tras comparación.
+- **Pendiente:** QA visual real en desktop/tablet/móvil y comprobación de dimensiones calculadas en navegador. No declarar esta validación como completada.
