@@ -1151,3 +1151,10 @@
 
 ## 2026-12-02 — Mockup editorial M2
 - Se agregó `documentos/gestion/mockups/mockup_editorial_m2.html`, con bloques responsive para modelos GPS, etiquetas, periféricos y electrónica automotriz moderna. QA navegador pendiente.
+
+
+## 2026-12-02 — Auditoría transversal de imágenes M1–M10
+- Inventariadas 99 referencias de imagen en módulos, con 98 rutas únicas.
+- Identificada reutilización intermodular de `m2_prevencion_de_corto_circuito_11.png` y posible pareja de exportaciones `m7_sleep_mode_locks.png` / `.webp`.
+- Se conservan todos los recursos; no se afirma equivalencia visual sin inspección binaria.
+- Registrada la necesidad de revisar la cascada CSS histórica antes de consolidarla y de ejecutar pruebas responsive reales.
