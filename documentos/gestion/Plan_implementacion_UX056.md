@@ -38,3 +38,7 @@ Run 46790984562: extracción PASS y Pillow disponible. La validación detectó q
 
 ## Incidencia de salto de línea
 Run 46791139797: extracción y Pillow PASS; el script detectó que la reconstrucción de la lista usaba un literal de barra invertida+n. Se cambia a chr(10) y se protege la reejecución para no duplicar el recurso.
+
+
+## Persistencia Git
+Se incorpora commit y push explícito en el script automatizado; el commit funcional incluirá M3, CSS, WebP y todos los registros de gestión. Se verificará la existencia del commit en la rama tras la ejecución.

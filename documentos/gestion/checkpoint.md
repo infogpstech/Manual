@@ -1,3 +1,10 @@
+### MAN-CP-UX-IMG-MATRIX-004C-RETRY4 — registrar commit automático
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 00ce69ed07b8d04ef3631134988e4f506ce12b2d.
+- Run 46791315608: extracción, optimización y pruebas estáticas PASS. Sin embargo, el script aún no incluía el paso de commit/push; los cambios generados solo existieron en el runner efímero y no llegaron a la rama.
+- Se añade git config, git add de los ocho archivos del alcance, commit con mensaje de tarea y push no forzado a la rama de trabajo. El checkpoint/auditoría/tareas/changelog/plan se incorporan al mismo commit funcional.
+- La rama base main no se modifica. La subida utiliza el token de GitHub Actions con contents: write ya concedido en el workflow.
+- Siguiente: verificar que el run genere el commit, confirmar archivos y hashes desde GitHub y revisar Pages.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004C-RETRY3 — normalización de salto de línea
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: d5f02a42b1d49f4fcb667751cb29f9c122418ebb.
 - Run 46791139797: extracción y Pillow PASS; comparación inversa falló porque la línea de reconstrucción contenía el literal \n en vez de un salto de línea real.

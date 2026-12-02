@@ -1,7 +1,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from PIL import Image
-import hashlib, subprocess
+import hashlib, subprocess, os
 
 ROOT = Path(".")
 MEDIA = ROOT / "extraccion/Manual Borrador_parte II.docx_media/image16.png"
@@ -98,7 +98,7 @@ CSS.write_text(css, encoding="utf-8")
 
 result = f"""### MAN-CP-UX-IMG-MATRIX-004C — infografía de aseguramiento publicada en M3
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
-- GitHub Actions run de extracción: 46790304439; integración ejecutada por workflow en el commit de activación.
+- GitHub Actions run de extracción: 46790304439; run de integración: {os.environ.get('GITHUB_RUN_ID', 'n/d')}.
 - Se recupera Parte II image16.png (1090×1042; SHA-256 {source_sha}) y se coteja visualmente con PDF p.25: coincidencia de los cinco controles y fotografías.
 - Se publica assets/images/m3_aseguramiento_area_trabajo.webp ({len(asset_bytes)} bytes; SHA-256 {asset_sha}; WebP quality 90).
 - M3 inserta la infografía inmediatamente después de «Verificaciones previas del área de trabajo» y antes de «4. Aproximación Inicial con el Cliente». Se conserva el texto de los cinco controles.
@@ -111,3 +111,34 @@ record("documentos/gestion/checkpoint.md", result + "\n")
 record("documentos/gestion/Auditoría.md", "\n### MAN-UX-IMG-MATRIX-004C — implementación de infografía M3\n- Fuente DOCX Parte II image16.png recuperada mediante artifact GitHub Actions y cotejada visualmente con PDF p.25. Coinciden los cinco criterios y las imágenes de apoyo.\n- Medio original: 1090×1042; SHA-256 " + source_sha + ". WebP optimizado: " + str(len(asset_bytes)) + " bytes; SHA-256 " + asset_sha + ".\n- modulos/modulo3.html: inserción única tras la lista «Verificaciones previas del área de trabajo»; sin alterar texto, IDs ni orden existente.\n- assets/css/style.css: regla específica .img-area-aseguramiento con ancho fluido y máximo 680px; altura natural, sin recorte ni límite heredado.\n- Respaldo M3: blob 899e6b1fb98ed8cb58c0d14ccda40a0b711ce74a. Respaldo CSS: blob bf8eb8f4fe04647f4f2c3749b1a40df9fe5783e9.\n- Comparación inversa exacta PASS en HTML y CSS; IDs únicos; referencia y alt text únicos; llaves CSS balanceadas; WebP válido <250 KB. QA visual real pendiente.\n")
 record("documentos/gestion/Tareas_activas_6.md", "\n\n### Resultado MAN-UX-IMG-MATRIX-004C — infografía Parte II image16\n- **Estado:** implementada; revisión estática PASS; QA visual desplegado pendiente.\n- **Fuente:** DOCX Parte II image16.png (1090×1042) recuperada del artifact GitHub Actions y cotejada con PDF p.25.\n- **Asset:** assets/images/m3_aseguramiento_area_trabajo.webp, WebP optimizado; el script registra tamaño y SHA-256 en checkpoint/auditoría.\n- **Ubicación:** M3, inmediatamente después de la lista «Verificaciones previas del área de trabajo» y antes de «4. Aproximación Inicial con el Cliente».\n- **Diseño:** clase responsive específica, ancho fluido y máximo 680px; sin recorte ni límite de altura heredado.\n- **Pruebas:** comparación inversa HTML/CSS exacta, IDs únicos, imagen única con alt descriptivo, CSS balanceado y WebP válido <250 KB.\n- **Pendiente:** revisar despliegue real a móvil/escritorio, teclado y navegador; mantener Beta global pendiente.\n")
 record("documentos/gestion/CHANGESLOGS.md", "\n| 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_aseguramiento_area_trabajo.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004C | Se publica la infografía original de Parte II image16 en M3 tras cotejo con PDF p.25. WebP optimizado; regla responsive específica; comparación inversa exacta y revisión estática PASS. |\n")
+
+
+record("documentos/gestion/Plan_implementacion_UX056.md", "\n\n## Resultado de integración\n- Imagen original recuperada y cotejada con PDF p.25; fuente SHA-256 " + source_sha + ".\n- WebP generado (" + str(len(asset_bytes)) + " bytes; SHA-256 " + asset_sha + "), referencia única insertada en M3 y CSS responsive dedicado.\n- Comparación inversa exacta, IDs únicos, alt text, llaves CSS y formato WebP validados.\n- QA de navegador desplegado pendiente.\n")
+
+subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+subprocess.run([
+    "git", "add",
+    "assets/images/m3_aseguramiento_area_trabajo.webp",
+    "modulos/modulo3.html",
+    "assets/css/style.css",
+    "documentos/gestion/checkpoint.md",
+    "documentos/gestion/Auditoría.md",
+    "documentos/gestion/Tareas_activas_6.md",
+    "documentos/gestion/CHANGESLOGS.md",
+    "documentos/gestion/Plan_implementacion_UX056.md"
+], check=True)
+if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+    raise SystemExit("BLOCKING: no hay cambios preparados para commit")
+subprocess.run([
+    "git", "commit", "-m",
+    "feat(MAN-UX-IMG-MATRIX-004C): publicar infografía original en M3"
+], check=True)
+commit_sha = subprocess.run(["git", "rev-parse", "HEAD"], check=True,
+                            capture_output=True, text=True).stdout.strip()
+subprocess.run([
+    "git", "push", "origin",
+    "HEAD:refs/heads/redesign/manual-ux-2026-11-30"
+], check=True)
+print("COMMIT FUNCIONAL:", commit_sha)
+print("RUN INTEGRACIÓN:", os.environ.get("GITHUB_RUN_ID", "n/d"))

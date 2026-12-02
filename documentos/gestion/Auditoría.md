@@ -2903,3 +2903,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-IMG-MATRIX-004C-RETRY3 — salto de línea del comparador
 - Run 46791139797: la extracción y la instalación de Pillow finalizaron correctamente; el comparador volvió a detenerse porque la secuencia usada para reconstruir el cierre UL contenía dos caracteres literales (barra invertida y n) en vez de salto de línea.
 - No se modificó M3/CSS ni se creó commit funcional. Se corrige la reconstrucción mediante chr(10) y se hace idempotente la validación cuando el bloque ya exista.
+
+
+### MAN-UX-IMG-MATRIX-004C-RETRY4 — persistencia del resultado de integración
+- Run 46791315608: extracción y paso de integración completados, pero revisión del script confirmó que faltaba el bloque git commit/push; los archivos generados solo permanecían en el runner efímero. No se declara publicación hasta comprobar el commit en GitHub.
+- Se añade commit/push explícito a la rama de trabajo con los archivos del alcance y los registros de continuidad. El token del workflow dispone de contents: write.

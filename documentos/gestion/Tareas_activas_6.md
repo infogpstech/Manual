@@ -92,3 +92,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 ### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY3
 - Run 46791139797: extracción PASS, Pillow PASS; validación inversa bloqueada por un literal \n en lugar de salto de línea real.
 - Script corregido con chr(10) y condición idempotente; sin cambios de sitio en el intento fallido.
+
+
+### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY4
+- Run 46791315608: extracción e integración estática PASS, pero el script no persistió los cambios en GitHub al no ejecutar commit/push.
+- Se añade persistencia explícita y se incluirán checkpoint, auditoría, tareas, changelog y plan en el mismo commit funcional. La implementación no se marca como publicada hasta verificar la rama.
