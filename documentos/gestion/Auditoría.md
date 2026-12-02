@@ -3427,3 +3427,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Brechas: falta checklist de preparación logística; probador incandescente sin advertencias SRS/BCM/ECU/CAN; multímetro sin límites de medición de corriente/continuidad; image7 terminales, image9 materiales, image6 adhesivo sin integración textual; image8 relé gris sin identidad técnica confirmada.
 - Se mantiene el bloqueo de edición M5 hasta cerrar auditoría global. No se publican pinouts ni procedimientos eléctricos. Se preservan duplicados y assets existentes.
 - Artifact 15602995648; SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+
+### MAN-SRC-011-G-TOOLS — cierre de cotejo visual/textual M5
+- Se inspeccionan los 33 medios de Parte II, incluidos 3 WDP, 1 WMF y 1 EMF convertidos localmente para inspección. Se distinguen imágenes de herramientas, formularios, controles, materiales, terminales y relé.
+- M5 describe herramientas principales; faltan descripción de Otras Herramientas, inventario de Otros materiales y checklist logístico.
+- Multímetro/probador quedan parciales por límites de medición y riesgo de circuitos SRS/BCM/ECU/CAN. No copiar procedimientos de sondeo/corriente sin aprobación.
+- Image8 relay gris permanece bloqueada por identidad técnica insuficiente; image6/7/9 requieren contexto antes de integrar.
+- Matriz actualizada; sin cambios de código/assets.

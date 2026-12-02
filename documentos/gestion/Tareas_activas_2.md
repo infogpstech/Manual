@@ -143,3 +143,10 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Brechas:** multímetro sin método completo ni límites seguros de corriente/continuidad; probador de línea sin advertencia específica de riesgo incandescente para SRS/BCM/ECU/CAN; otras herramientas sin descripción textual completa; no hay checklist de preparación logística; image7 terminales e image9 materiales sin integración contextual; image8 relay gris sin identidad OEM suficiente; image6 adhesivo sin justificación de uso.
 - **Decisión:** no integrar image8 ni dar pinout/uso a terminales/adhesivo; no añadir mediciones eléctricas ni pasos de probador sin revisión técnica. Preparar propuesta de checklist logístico condicionado a OT/modelo, sujeto a cierre de auditoría global.
 - **Plan:** documentos/gestion/Plan_implementacion_UX088.md.
+
+### Resultado MAN-SRC-011-G-TOOLS — cotejo M5
+- 33 medios de Parte II inspeccionados visualmente (28 raster y 5 WDP/WMF/EMF convertidos).
+- M5 cubre texto de herramientas principales; Otras Herramientas carece de descripción y Otros materiales utilizados está vacío. Checklist logístico no incorporado.
+- Probador de línea y multímetro tienen cobertura parcial; no se copiarán pasos peligrosos de sondeo/corriente ni se publicarán límites sin revisión técnica.
+- Image6 adhesivo, image7 terminales, image8 relé gris e image9 materiales permanecen sin integración; image8 bloqueada por identidad/pinout no confirmados.
+- **Estado:** auditoría visual/textual completada; M5 no se modifica hasta cierre de auditoría global.

@@ -1623,3 +1623,21 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | Batería interna del GPS | M8 | **No desarrollado** | Verificar modelo/firmware y especificación del fabricante antes de recomendar sustitución. |
 
 **Decisión:** conservar el triage no invasivo de M8. No incorporar valores, umbrales ni procedimientos de medición/batería/alternador hasta recibir documentación OEM y aprobación del responsable técnico.
+
+
+
+### MAN-SRC-011-G-TOOLS — Parte I/II: herramientas y preparación logística (2026-12-02)
+| Fuente | M5 actual | Estado | Acción pendiente |
+|---|---|---|---|
+| Parte I §§III.1–2 — multímetro | Descripción básica y advertencia de no usar ohmios/corriente en circuitos energizados | **Parcial** | No copiar procedimiento de pinchar conductores ni medición de corriente; requiere método/instrumento y límites aprobados. |
+| Parte I — probador de línea | Descripción general de presencia de voltaje y señales | **Parcial / riesgo** | Añadir límites de uso solo tras revisión: probador incandescente puede afectar SRS/BCM/ECU/CAN; no usar en circuitos sensibles. |
+| Parte II §§1–4 — desarmadores, cutter, pelacables, remachadora | Texto y uso/precauciones publicados | **Implementado en texto** | Mantener QA visual y verificar correspondencia de imágenes. |
+| Parte II — Otras Herramientas | Imágenes de ratchet/llaves/pinza; sin lista textual completa | **Parcial** | Identificar cada herramienta y su función sin inventar usos. |
+| Parte II — Otros materiales utilizados | Encabezado vacío | **Omitido** | Crear inventario condicionado a orden de trabajo/modelo, evitando declarar relé/botón obligatorio para todos los servicios. |
+| Parte II — preparación logística | Checklist de GPS, arnés, OT, herramientas, cinta, fajillas, terminales, relé y pulsador no está en M5 | **Omitido** | Propuesta de checklist condicionado al servicio, modelo y funciones contratadas; implementar tras auditoría global. |
+| Parte II image6 — adhesivo | Sin destino textual | **No integrado** | No recomendar adhesivo sin confirmar función y compatibilidad con materiales del vehículo. |
+| Parte II image7 — terminales | Sin destino inequívoco en M5 | **Pendiente** | Asociar con M4 solo si se confirma el tipo y uso; no inferir pinout. |
+| Parte II image8 — relé gris | No integrado | **Bloqueado OEM** | Identidad/pines no confirmados; no insertar ni describir conexiones. |
+| Parte II image9 — cinta/fajillas/cinta doble cara | Sin checklist asociado | **Pendiente** | Integrar como materiales solo tras revisar uso, compatibilidad y necesidad por orden. |
+
+**Medios revisados:** 33 (28 raster y 5 WDP/WMF/EMF convertidos para inspección). Duplicados visuales y equivalencias ya registradas se preservan; no se crean assets duplicados. No se modificó M5 durante la auditoría.

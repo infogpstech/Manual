@@ -932,3 +932,12 @@
 - Corrección principal: commit 7f6dcbfbe6e2e9fa69551779c6949b63981d1dc5.
 - Planes UX084–UX087 sincronizados con los identificadores únicos D-PRIVACY, E-BATTERY, F-NAVIGATION y G-M8-M10.
 - Se conservan los identificadores originales MAN-SRC-011-D/E/F/G de los bloques de avance Parte VII/Parte I/Parte II. No se altera la prioridad ni el contenido técnico.
+
+### MAN-CP-MAN-SRC-011-G-TOOLS-CLOSE — inspección de medios Parte II y M5
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 1a376a7f6d70a662dd81bf2688253a2abdb25b6a.
+- Inspección visual de 33 medios Parte II: 28 raster y 5 WDP/WMF/EMF convertidos localmente. Duplicados/equivalencias identificados; se preservan assets existentes.
+- M5 cubre herramientas principales; faltan descripción de otras herramientas, lista de materiales y checklist logístico. Multímetro/probador parcial y sin autorización para procedimientos detallados.
+- Image8 relé gris no se identifica; image6 adhesivo, image7 terminales y image9 materiales quedan pendientes de contexto.
+- Matriz y tarea actualizadas. No se modifica M5 por regla de auditoría global.
+- MAN-SRC-011-G-TOOLS queda auditada; implementación editorial pendiente hasta completar cotejo global.
+- Commit de actualización: se registra en checkpoint siguiente.
