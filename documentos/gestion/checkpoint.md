@@ -1760,3 +1760,10 @@
 - Fecha: 2026-12-02. Auditoría piloto M1 registrada en Auditoría.md; commit b235b531be259c2516ada2c9e91da6623e8f934b.
 - Hallazgo delimitado: H1 «1. Introducción» seguido por H2 redundante «Introducción» en #m1-introduccion. Se conservará el ID y el vínculo aria-labelledby.
 - La única imagen es un icono de advertencia decorativo; no se clasifica como recurso editorial duplicado.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-HEADING
+- Fecha: 2026-12-02. M1 #m1-introduccion-titulo actualizado a «Propósito del manual»; commit 5345edbc8c848988c9ddea78518e493a9a6dfeb3.
+- Respaldo exacto previo: 5beacc69ea5b95b3ecdf711072b02d26f83d2f7d. Se conserva el ID del H2, el H1 «1. Introducción», el contenedor #m1-introduccion y su vínculo aria-labelledby.
+- Cambio limitado al texto del encabezado; párrafos, imágenes, anchors y navegación permanecen intactos.
