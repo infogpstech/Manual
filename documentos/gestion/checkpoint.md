@@ -1371,3 +1371,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de tareas registrado: `cffa0fb2b79603cff0012aa81c47adc873977553`.
 - Tareas_activas_7.md refleja el cotejo visual II–VI y mantiene abiertos derechos/licencias, validación OEM, tablas rasterizadas y QA visual real.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-MEDIA-AUDIT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de auditoría registrado: `7bee8b917a46bbe4294d5b8256f286a98503febe`.
+- Auditoría.md registra el cotejo visual de Partes II–VI, duplicados, decisiones de no publicación y pendientes OEM/derechos.
