@@ -3376,3 +3376,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La discreción/confidencialidad no debe confundirse con autorización para grabación encubierta. No publicar instrucciones que promuevan ocultar la captación sin consentimiento informado.
 - Estado: brecha P0 de privacidad confirmada. Requiere política corporativa aprobada antes de redactar o integrar un procedimiento de audio.
 - Evidencia fuente: artifact 15602995648; SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+
+### MAN-SRC-011-D — cierre de auditoría de privacidad (bloqueo de implementación)
+- Se confirma que la fuente solo establece servicio a solicitud del cliente y confidencialidad del técnico; no define consentimiento/aviso a ocupantes, finalidad, activación, acceso, retención ni eliminación.
+- M2/M4 no contienen política equivalente. El pinout de micrófono no cubre gobernanza de audio.
+- Se bloquea cualquier procedimiento de captación/ocultamiento hasta recibir política corporativa aprobada. No se declara cumplimiento legal ni se inventa política.
+- Matriz y plan UX084 actualizados; sin cambios HTML/CSS/JS/assets.

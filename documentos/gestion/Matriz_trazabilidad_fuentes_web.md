@@ -1570,3 +1570,14 @@ La revisión es dirigida a los procedimientos de mayor riesgo y no representa ap
 | Parte VI §6.10 — antena y micrófono | M2/M4 | **Parcial / privacidad pendiente** | M2 describe pines generales; validar pinout/arnés por modelo. GNSS no equivale a cobertura GSM. Falta política explícita de consentimiento/aviso, acceso y retención de audio. |
 
 **Hallazgo transversal:** M7 mantiene instrucciones técnicas heredadas de relés, L200 y motocicletas, mientras añade advertencias generales al final. Las advertencias no retiran ni validan automáticamente las instrucciones anteriores. La corrección requiere tareas atómicas con respaldo, aprobación técnica/OEM y comparación inversa. No se modificó código en esta revisión.
+
+
+
+### MAN-SRC-011-D — privacidad y gobernanza de audio (2026-12-02)
+| Fuente | Web actual | Estado | Pendiente / dependencia |
+|---|---|---|---|
+| Parte VII, «Consideraciones de Instalación» y «Ubicación del micrófono» | M2/M4 | **Brecha P0 de privacidad** | Fuente exige discreción y ocultamiento, pero no define consentimiento/aviso a ocupantes, finalidad, activación, acceso, retención ni eliminación. No publicar instrucciones de captación encubierta. |
+| Parte VII, «Consideraciones del Servicio» | M2/M4 | **Parcial** | Fuente limita el servicio a solicitud del cliente y exige confidencialidad del técnico; falta política corporativa aprobada para las personas captadas y tratamiento del audio. |
+| Parte VI §6.10, «Servicio de Micrófono» | M2 pines de audio / M4 arnés | **Cobertura técnica parcial; gobernanza no cubierta** | Pinout MICP/AGND depende del arnés/modelo. El cableado no sustituye autorización, aviso ni controles de acceso/retención. |
+
+**Decisión:** bloquear la redacción/publicación del procedimiento de micrófono hasta recibir política corporativa aprobada que defina autorización, aviso, finalidad, activación, acceso, retención y eliminación. La confidencialidad interna no equivale a consentimiento informado. No se modifica código.

@@ -28,3 +28,9 @@ No añadir procedimientos de captación, ocultamiento ni comunicación de audio 
 - Comparar la política aprobada con M2/M4 y fuente.
 - Redacción mínima y no ambigua, aprobación interna antes de publicar.
 - Code Review y pruebas estáticas; QA visual/browser cuando exista entorno autorizado.
+
+## Resultado
+- Se actualiza la matriz con la brecha P0 de privacidad/gobernanza de audio.
+- Se diferencia cableado/pinout de autorización y tratamiento de audio.
+- No se modifica código ni se publican instrucciones de captación u ocultamiento.
+- La implementación queda bloqueada hasta política corporativa aprobada.

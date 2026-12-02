@@ -81,3 +81,9 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Riesgo:** la confidencialidad del técnico no sustituye consentimiento informado ni aviso a personas captadas. Las indicaciones de ocultar el micrófono o no revelar su ubicación no deben presentarse como autorización para grabación encubierta.
 - **Dependencia:** política aprobada por la empresa/propietario del servicio que defina consentimiento, aviso, propósito, acceso autorizado, retención, eliminación y gestión de incidentes/solicitudes. No inventar política ni asesoría legal.
 - **Plan:** documentos/gestion/Plan_implementacion_UX084.md.
+
+### Resultado MAN-SRC-011-D — privacidad y audio
+- Revisión complementaria completada: Parte VII exige servicio a solicitud del cliente y confidencialidad, pero no define aviso/consentimiento de ocupantes, finalidad, activación, acceso, retención o eliminación.
+- M2 contiene pines generales de micrófono/audio; M4 solo referencia el micrófono como componente del arnés.
+- **Estado:** brecha P0 confirmada; implementación bloqueada hasta política corporativa aprobada. No se añadieron instrucciones de ocultamiento ni captación.
+- Plan UX084; sin cambios de código.

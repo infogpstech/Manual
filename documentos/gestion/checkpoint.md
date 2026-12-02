@@ -864,3 +864,12 @@
 - La matriz K ahora refleja la revisión dirigida de procedimientos críticos en Partes IV–VI contra M2/M4/M7/M9.
 - MAN-SRC-011-P queda completada como revisión dirigida; la auditoría exhaustiva sigue abierta.
 - Siguiente bloque: continuar con requisitos de Partes IV–VI no cubiertos por la revisión dirigida, priorizando privacidad/consentimiento de audio y trazabilidad de periféricos, sin publicar pinouts ni procedimientos no aprobados.
+
+### MAN-CP-MAN-SRC-011-D-CLOSE — privacidad de micrófono auditada
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 0d384bb8f01dba81c6d48404be6e5d268336ee2d.
+- Auditoría de Parte VII (consideraciones, ubicación y servicio) y Parte VI §6.10 contra M2/M4 completada.
+- Hallazgo P0: el servicio se instala a solicitud del cliente y exige confidencialidad, pero faltan aviso/consentimiento de ocupantes, finalidad, activación, acceso, retención y eliminación del audio.
+- M2 documenta pines de audio; M4 solo menciona el micrófono en el arnés. No existe política web de privacidad/consentimiento.
+- Matriz actualizada. Implementación bloqueada hasta política corporativa aprobada; no se modificó código.
+- MAN-SRC-011-D queda auditada, no implementada. Próximo bloque de auditoría: Parte IV/V/VI periféricos y trazabilidad restante.
+- Commit de actualización: se registra en el checkpoint documental siguiente.
