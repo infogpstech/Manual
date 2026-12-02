@@ -1055,3 +1055,11 @@
 - **Control:** se conserva el historial de auditoría; se distinguen implementaciones editoriales de validación técnica, OEM y QA visual.
 - **Sin cambios:** HTML, CSS, JavaScript y assets.
 - **Commit matriz:** `51524729d0e305ef049fa989d49911a9d170a6f6`.
+
+
+## 2026-12-02 — MAN-UX-STRUCTURE-004: resolución de secuencia pedagógica
+- Archivos auditados: `index.html`, `assets/js/navigation.js` y módulos M1–M10.
+- Se documenta la secuencia actual y sus dependencias: M3 introduce preparación de herramientas antes de M4; M5 amplía seguridad/herramientas; M7 remite a M9; M10 conserva glosario al final.
+- Se preservan rutas, numeración y anchors dinámicos para evitar romper enlaces profundos y TOC. No se realizan cambios funcionales.
+- Plan: `documentos/gestion/Plan_implementacion_UX099.md`.
+- Pendiente: QA real de navegación, teclado y responsive en navegador.
