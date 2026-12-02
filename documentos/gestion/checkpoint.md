@@ -1878,3 +1878,10 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M7-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive M7 creado en documentos/gestion/mockups/mockup_editorial_m7.html; commit 51fbfbf374b47451244610cc98be1dd4bce172ce.
 - Incluye estructura para relé, identificación de señales, videos de apoyo y condiciones de parada. Candidato PNG/WEBP queda pendiente de inspección; mockup no declara equivalencia visual ni QA navegador.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M7-TASK-LOG
+- Fecha: 2026-12-02. Avances M4–M7 registrados en documentos/gestion/Tareas_activas_9.md; commit eadd26e1d68e8a1dd24cbb17c3ecefcd71fc33b9.
+- M4: corrección y mockup; M5–M7: auditoría estructural y mockups creados.
+- Pendiente: validación visual en navegador, comparación de binarios de imágenes y completar auditoría de M8–M10.
