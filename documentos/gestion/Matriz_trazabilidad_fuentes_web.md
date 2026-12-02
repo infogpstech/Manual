@@ -1723,3 +1723,16 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | «Triangulación» | Presente en Parte I y PDF; «Trilateración» no aparece | Término heredado técnicamente impreciso para el método descrito | Revisión técnica y aprobación editorial; no normalizar silenciosamente |
 
 **Método:** búsqueda literal en siete textos DOCX y texto PDF derivados del artifact 15602995648. Un resultado cero solo acredita que no se encontró la cadena literal en los textos extraídos; no descarta fuentes externas ni equivalentes semánticos.
+
+
+### MAN-SRC-011-P — actualización de verificación M2/M4/M7/M9 (2026-12-02)
+| Archivo / referencia actual | Estado comprobado | Tratamiento |
+|---|---|---|
+| M7 líneas 367–370, «Prueba de confirmación de Ignición» | Persiste la instrucción de cortar cable sospechoso e intentar encender | P0; no usar como método general. Requiere retirada/sustitución por procedimiento no invasivo aprobado. |
+| M7 líneas 120–139, relé/L200 2025 | Persiste descripción de puentes, inversión de terminales y retirada de aislante para identificar conductores | Bloqueado; exige diagrama OEM exacto y aprobación técnica. |
+| M7 líneas 168–180, motocicletas | Persiste método genérico de pulso negativo/bobina de alta/toma de negativo | No universalizar; depende de CDI/EFI y modelo. Validación OEM requerida. |
+| M7 bloque de estrategias de inmovilización | «Corte de motor de arranque: el más seguro en carretera» permanece como afirmación comparativa | No validada; retirar o sustentar antes de considerarla regla general. |
+| M9 líneas 33–49 | Criterios generales de factibilidad y suspensión presentes; lista de modelos ausente | Cobertura general; no inventar lista por marca/modelo. |
+| M2/M4 audio y arnés | Pines/componentes descritos; gobernanza de audio ausente | Mantener bloqueo de privacidad hasta política corporativa aprobada. |
+
+**Evidencia de revisión:** M2 blob a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd; M4 blob 1aa942c0a612b0ceed59c624167cb3a2368cbd8b; M7 blob bf7fd0a20bc2fe62a8ad62bf11101c6636723ed8; M9 blob 22653569d97293906736d7496c9dea1a9f8a1650. Revisión estática; sin cambios funcionales ni pruebas eléctricas.
