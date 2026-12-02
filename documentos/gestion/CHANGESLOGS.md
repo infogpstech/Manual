@@ -1311,3 +1311,9 @@
 - M4: se incorporan tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5.
 - QA estática PASS: 15/15 imágenes por módulo; 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados; estructura y responsive válidos.
 - No se modifica código productivo ni contenido técnico/OEM. QA navegador pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: verificación de mockups M2/M4
+- M2: 15/15 medios; secciones de periféricos 2.3.1–2.3.3 y jerarquía confirmadas.
+- M4: 15/15 medios; distribución/tendido, ubicación, evidencia fotográfica y checklist 4.4.1–4.4.5 representados.
+- Alt, rutas, IDs, títulos y responsive estático PASS. QA navegador pendiente.

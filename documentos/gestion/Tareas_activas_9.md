@@ -241,3 +241,9 @@
 - M7: locks.png es icono individual de cierre; unlocks.png es icono individual de apertura; locks.webp es secuencia de estados. Funciones distintas; conservar los tres.
 - M5/M6 comparten intencionalmente el mismo recurso de herramientas Trim Tools, con alt correcto en ambos contextos.
 - No se elimina ni reemplaza ningún medio. Otros candidatos quedan pendientes de inspección.
+
+
+### MAN-UX-EDITORIAL-001 — validación post-implementación M2/M4
+- M2: 15/15 imágenes; 0 faltantes/extras/duplicadas; 0 alt ausentes; IDs/títulos únicos; responsive PASS; mockup incluye 2.3.1–2.3.3 y jerarquía correcta.
+- M4: 15/15 imágenes; 0 faltantes/extras/duplicadas; 0 alt ausentes; IDs/títulos únicos; responsive PASS; checklist 4.4.1–4.4.5 presente.
+- Code Review estático PASS. Sin cambios en procedimientos OEM ni contenido productivo. QA navegador pendiente.

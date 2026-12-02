@@ -4409,3 +4409,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - El WebP de secuencia mantiene el origen Parte V image13; su PNG de origen tiene SHA-256 `b01100d5f330dd39faa5d6d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0`. El PNG individual del repositorio tiene otro contenido/función.
 - **Reutilización M5/M6:** `m2_prevencion_de_corto_circuito_11.png` (blob `6b7b60a070ffa691f9deef9f0def7e62173eeaeb`) es un conjunto de herramientas plásticas para desmontar molduras. Se reutiliza en ambos módulos con el mismo alt descriptivo; M5 lo usa al explicar el retiro gradual de paneles y M6 en la sección de herramientas Trim Tools. Reutilización intencional, no duplicación.
 - **Decisión:** no borrar ni sustituir ninguno de estos recursos. La inspección visual resuelve los candidatos indicados; cualquier otro cotejo de medios queda pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — verificación post-implementación mockups M2/M4 (2026-12-02)
+- M2 mockup blob `552f8a859b69bc9040894bdd67bec857c99d1327`: 15/15 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive presente. Se confirman 2.3.1, 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono, con jerarquía de periféricos normalizada.
+- M4 mockup blob `6dc7b8e163a741441abf2892ae836560b9a0c9c2`: 15/15 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive presente. Se confirman distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5.
+- Code Review estático: PASS. No se modifica contenido de los módulos productivos ni procedimientos OEM; los cambios recientes son de mockup/estructura editorial. QA navegador pendiente.

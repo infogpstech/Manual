@@ -2205,3 +2205,10 @@
 - QA estática PASS: 15/15 imágenes por módulo, 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados, balance estructural correcto y responsive declarado.
 - No se modifican módulos productivos, imágenes, pinouts, tensiones, cableado ni instrucciones OEM. Code Review sin bloqueantes.
 - QA navegador/teclado/lector de pantalla pendiente por entorno autorizado. Siguiente: validar los mockups M2/M4 en navegador real cuando se habilite; no cerrar UX101 antes.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-M4-MOCKUP-VERIFY
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `23295b4b2b2b123d4da5ea7d641363833e486dcc`.
+- M2 mockup `552f8a859b69bc9040894bdd67bec857c99d1327`: 15/15 imágenes, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive PASS; incluye 2.3.1–2.3.3.
+- M4 mockup `6dc7b8e163a741441abf2892ae836560b9a0c9c2`: 15/15 imágenes, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive PASS; incluye checklist 4.4.1–4.4.5.
+- Code Review estático PASS. No se modifican procedimientos técnicos/OEM. QA navegador pendiente.

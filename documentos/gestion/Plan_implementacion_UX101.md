@@ -133,3 +133,9 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M4 mockup: distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y cinco bloques 4.4.1–4.4.5.
 - QA estática PASS: M2/M4 15/15 imágenes; alt, rutas, IDs, etiquetas y responsive sin defectos detectados. No se modifican módulos fuente ni procedimientos técnicos.
 - QA navegador, teclado y lector de pantalla continúa pendiente por entorno autorizado.
+
+
+## Actualización — validación post-implementación M2/M4 (2026-12-02)
+- M2: 15/15 medios, jerarquía 2.3.1–2.3.3 presente.
+- M4: 15/15 medios, checklist 4.4.1–4.4.5 presente.
+- Ambos: sin faltantes/extras/duplicadas/alt ausentes/IDs o títulos duplicados; responsive declarado. QA navegador pendiente.
