@@ -2390,3 +2390,9 @@
 - Auditoría complementaria EPC registrada en `Auditoría.md`; plan UX097 actualizado con la inserción contextual propuesta en M3 §3.1.6.
 - Separación semántica confirmada: EPC en M3 como indicador específico; Check Engine/testigo de motor permanece en sus recursos actuales, sin equivalencia ni sustitución.
 - Commits de auditoría/plan: `395684533136d84d0c6c2e3b8ed361a0251a3f56`, `641f28a74f1e2e3f85529f79e6d9a34f655bb42b`.
+
+
+### MAN-CP-MAN-INDICATORS-001-M3
+- M3 §3.1.6 actualizado en commit `b8b10d5547e7380a64fec4939cc0f0fee98cda9a`: se añade `EPC_CHECK.png` inmediatamente después del panel general de testigos, con alt descriptivo y nota de variación/consulta OEM.
+- No se añade diagnóstico ni procedimiento; no se modifica M7, CSS, IDs ni otros recursos.
+- Siguiente: alinear mockup M3 y ejecutar comparación inversa y pruebas estáticas.
