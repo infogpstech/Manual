@@ -812,3 +812,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Limpieza:** tras rastrear index, M1–M10, mockups M1–M10, CSS y JavaScript, se confirma que no quedan referencias al WebP; se elimina el archivo huérfano en commit `786431b9712167b1e1303ae3e864eaca59a8b180`.
 - **Estado actualizado:** implementación y QA estática PASS; QA visual responsive/teclado/lector de pantalla pendiente de navegador autorizado. No se modificaron procedimientos técnicos ni CSS productivo.
 - **Commits:** M7 `f1352921bf743a0720d6583e73e51c89de921873`; mockup `9ec66258979b68fc7afedc058f6092773e83b160`; limpieza del asset `786431b9712167b1e1303ae3e864eaca59a8b180`.
+
+
+### MAN-UX-INDICATORS-001 — nuevo recurso EPC y actualización de alcance (2026-12-02)
+- Se localiza en la rama de trabajo `assets/images/EPC_CHECK.png`, blob `611ba93b95f1ba3e7086ea00b5059d7ac1826f16`, PNG RGBA de 1303 × 539 px.
+- Inspección visual: muestra las letras EPC en color ámbar sobre fondo oscuro; es un recurso específico del indicador EPC, no un testigo Check Engine ni un icono genérico de avería.
+- M3 §3.1.6 ya contiene el apartado «IV. Verificación de Testigos en el Tablero» y la imagen del panel de testigos, por lo que es el contexto pertinente para un ejemplo adicional. M7 conserva su imagen de testigo de motor en el contexto de avería; no se sustituye ni se equipara con EPC.
+- Alcance actualizado: añadir el EPC como ejemplo visual contextual en M3, con alt y nota que aclaren que puede variar/no estar presente según vehículo y que se debe consultar el manual del fabricante. No añadir diagnóstico, causas, procedimientos ni equivalencias técnicas.
+- Respaldos antes de edición: M3 blob `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 blob `187a7cb13431afa99542eb8617101825ca14d588`; CSS sin cambios previstos.
+- Estado: auditoría complementaria completada; implementación puntual pendiente.
