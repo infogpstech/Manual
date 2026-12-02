@@ -87,3 +87,12 @@ Normalizar la numeración jerárquica de los diez módulos, justificar el texto 
 - Matriz de detalle: `Matriz_imagenes_Partes_II_III_IV_VI.md`. Registro central: `Auditoría.md`.
 - No se añaden assets ni se modifica contenido técnico. Pendientes: derechos, aprobación OEM de diagramas/tablas, verificación de candidatos visuales y QA responsive real.
 - La etapa de cotejo contextual visual queda avanzada; MAN-SRC-CONTENT-009 permanece abierta hasta completar validación técnica y de derechos, y hasta revisar los recursos tabulares rasterizados con fuentes oficiales.
+
+
+## Verificación estructural global — 2026-12-02
+- M1–M10 verificados: un H1 por módulo con prefijo correcto; acordeones y paneles emparejados con conteos [3,4,1,4,4,7,5,3,2,5]; div balanceados; IDs únicos; retorno al índice presente.
+- `navigation.js` genera diez grupos de TOC y evita duplicar el prefijo del H1. `index.html` incluye sidebar, contenedor de TOC y script de navegación.
+- Glosario retirado de M1 y ubicado en M10 §10.4; control documental en §10.5.
+- CSS de introducción del sidebar permanece limitado a `.portal-sidebar .sidebar-intro p`.
+- No se realiza reordenamiento de módulos. Se deja para decisión editorial la secuencia M4 arnés/conexiones → M5 seguridad/herramientas → M6 desmontaje, porque cambiarla exige renumeración y revisión de enlaces/anchors.
+- QA estática PASS. QA visual/navegación real pendiente; no se declara Pages/Actions para los commits recientes.
