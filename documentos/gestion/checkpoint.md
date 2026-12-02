@@ -1044,3 +1044,13 @@
 - Usuario confirma propiedad de los cuatro videos. Se decodifican los QR image10, image11, image12 e image29 de Parte V y se extraen sus IDs de YouTube.
 - Se insertan cuatro iframes privacy-enhanced en M7 (bomba tradicional, bomba tipo ignición, identificación/Sleep Mode y motocicletas) y CSS responsive 16:9. Sin cambios a procedimientos eléctricos.
 - Matriz Parte V, registro de tareas y auditoría actualizados. Pendiente QA real de reproducción, restricciones de inserción y alternativa de enlace directo. No se cierra la tarea hasta verificar en navegador.
+
+
+### MAN-CP-MAN-UX096-REGISTRATION — ocho tareas nuevas registradas
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Registro: documentos/gestion/Tareas_activas_7.md; plan: documentos/gestion/Plan_implementacion_UX096.md.
+- IDs: MAN-UX-IMG-HEIGHT-002, MAN-UX-IMG-FLOW-003, MAN-UX-STRUCTURE-004, MAN-UX-PRESABERES-BUSCAM-001, MAN-UX-IMG-GAPS-001, MAN-UX-NAV-INDEX-001, MAN-UX-ELEC-VEHICLE-001 y MAN-UX-OBD2-TOOLS-001.
+- Alcance registrado: dimensiones/excepciones de imágenes; posición contextual de figuras; orden pedagógico; presaberes BUS/CAM/HighCam/LowCam; inventario de recursos visuales faltantes; persistencia del sidebar; electrónica por marca/arquitectura; módulo multímetro/OBD-II y Steren SCAN-03 con Torque/EOBD Facile.
+- No se modifica código ni contenido técnico en esta fase. No se ha realizado todavía investigación web ni validación OEM de estas nuevas tareas.
+- README.md raíz no recuperable desde la rama consultada (404); no se inventa contenido ni se asume inexistencia.
+- Siguiente continuidad previa: MAN-SRC-011-P, revisión cruzada de seguridad/cobertura Partes IV–VI y bloqueos P0/OEM; después ejecutar UX096 por paquetes sin interrumpir la trazabilidad.
