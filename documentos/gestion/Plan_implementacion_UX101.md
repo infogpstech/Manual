@@ -78,3 +78,10 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 ## Actualización — cobertura M2 (2026-12-02)
 - M2: mockup previo cubría 5/15 imágenes informativas; ampliado a 15/15 con agrupación por modelos, etiquetas, conectores/funciones y botón de pánico.
 - Pruebas estáticas: rutas/alt completos, IDs y títulos únicos, layout móvil declarado. Sin cambios de producción ni contenido técnico.
+
+
+
+## Actualización — M1 (2026-12-02)
+- M1: corregida la redundancia del H3 de Presaberes y la tilde de «vía SMS», con dos sustituciones exactas.
+- Mockup ampliado para representar propósito y secciones 1.1–1.3.
+- Pendiente validación técnica de «triangulación» y «Use siempre Add-a-Fuse»; no se modifican por falta de evidencia aprobada.

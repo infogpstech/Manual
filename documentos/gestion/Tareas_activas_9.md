@@ -183,3 +183,13 @@
 - **Respaldo exacto:** blob previo `1dfa84c6f92c39fb6f9b40c48ef7b911c011df05`.
 - **Pruebas estáticas:** 15 imágenes, 0 alt ausentes, 0 IDs/títulos duplicados, responsive móvil presente. No se modificó el módulo productivo ni contenido técnico.
 - **Siguiente:** revisar la cobertura editorial de M1, M3 y M9/M10 y ejecutar QA real cuando exista navegador autorizado.
+
+
+
+### MAN-UX-EDITORIAL-001 — M1: jerarquía y cobertura del mockup
+- **Auditoría:** redundancia semántica entre «1.1. Presaberes» y el H3 «Fundamentos y Conocimientos Previos (Presaberes)»; errata «via» sin tilde en configuración SMS.
+- **Implementación:** H3 actualizado a «Conceptos básicos del rastreo GPS» y «configurar vía SMS» corregido. Comandos, datos técnicos, IDs y estructura funcional conservados.
+- **Respaldo exacto de modulo1.html:** blob `0d77e2fcf8bf1205eb4de0444c61d36840e9beed`.
+- **Mockup:** ampliado para representar propósito y secciones 1.1–1.3.
+- **Pruebas:** dos sustituciones exactas; 4 secciones; 0 IDs/títulos duplicados; responsive móvil PASS. QA navegador pendiente.
+- **Bloqueos:** revisión técnica de «triangulación» y de la regla universal Add-a-Fuse; no modificar sin evidencia aprobada.

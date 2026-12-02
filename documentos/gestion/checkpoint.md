@@ -2100,3 +2100,13 @@
 - Se eliminan encabezados duplicados de protección personal/prevención y los títulos genéricos «Recurso preventivo 1–14». Los 27 recursos informativos se conservan una sola vez, con alt descriptivo y agrupación responsive.
 - Se normalizan en el mockup los términos Pelacables y Cúter. No se modifica modulo5.html ni instrucciones técnicas.
 - Validación estática y Code Review pendientes; QA navegador real pendiente.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-UPDATE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `5a34672f47aab7bcf6ac1045ab2a2727b318810e`.
+- Respaldo exacto previo de M1: `0d77e2fcf8bf1205eb4de0444c61d36840e9beed`; mockup previo: `def47833f17260737e617403ffb998a3b779b5b8`.
+- Se corrige redundancia del H3 de Presaberes y la tilde de «vía SMS». Dos sustituciones exactas; comandos y contenido técnico intactos.
+- Mockup M1 ampliado para propósito y secciones 1.1–1.3; 4 secciones, 0 IDs/títulos duplicados, responsive móvil PASS.
+- Se mantienen pendientes la revisión técnica de «triangulación» y de la regla universal Add-a-Fuse. QA navegador pendiente.
+- Siguiente: revisión editorial M3–M10 y QA navegador autorizado.

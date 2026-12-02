@@ -1247,3 +1247,11 @@
 - Se amplía `documentos/gestion/mockups/mockup_editorial_m2.html` de 5/15 a 15/15 imágenes informativas.
 - Se agrupan modelos, etiquetas, conectores/funciones y botón de pánico en tarjetas responsive.
 - Validación estática: alt completos, IDs y títulos únicos, rutas presentes en el árbol Git. Sin cambios al HTML productivo ni a contenido técnico; QA navegador pendiente.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: M1 jerarquía y mockup completo
+- `modulos/modulo1.html`: se sustituye el H3 redundante «Fundamentos y Conocimientos Previos (Presaberes)» por «Conceptos básicos del rastreo GPS» y se corrige «via SMS» a «vía SMS».
+- Se conservan comandos, contenido técnico, IDs, enlaces e imágenes.
+- `mockup_editorial_m1.html`: ampliado para representar propósito y secciones 1.1–1.3 con diseño responsive.
+- Validación estática y comparación inversa PASS; QA navegador pendiente. Los puntos técnicos controvertidos quedan sin cambios.

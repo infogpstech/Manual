@@ -4340,3 +4340,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Se conservan las rutas y descripciones alt originales de las 15 imágenes. No se copian iconos decorativos warning ni se alteran pinouts, colores, tensiones o instrucciones del módulo.
 - Validación estática del nuevo mockup: 15 IMG, 0 alt ausentes, 0 IDs duplicados, 0 títulos duplicados, media query móvil presente. Recursos referenciados contra el árbol Git en el commit base.
 - Code Review: la organización es exclusivamente visual/editorial; no introduce instrucciones eléctricas ni afirma compatibilidad universal. QA de navegador pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — auditoría e implementación editorial M1 (2026-12-02)
+- Respaldo exacto de `modulos/modulo1.html`: blob `0d77e2fcf8bf1205eb4de0444c61d36840e9beed`; mockup previo: `def47833f17260737e617403ffb998a3b779b5b8`.
+- El H3 «Fundamentos y Conocimientos Previos (Presaberes)» repetía semánticamente el título del acordeón «1.1. Presaberes». Se sustituye por «Conceptos básicos del rastreo GPS», que identifica el contenido subordinado y mantiene la jerarquía.
+- Se corrige «configurar via SMS» a «configurar vía SMS». Comparación inversa: dos sustituciones exactas; no se modifican comandos SMS, datos técnicos, identificadores, enlaces, imágenes ni estructura funcional.
+- Mockup M1 ampliado para cubrir propósito, 1.1 Presaberes, 1.2 Fundamentos de electrónica vehicular y 1.3 Conocimientos/habilidades. 4 secciones, 0 títulos/IDs duplicados y responsive móvil presente.
+- **Bloqueo técnico conservado:** el término «triangulación» para posicionamiento y la regla universal «Use siempre Add-a-Fuse» requieren validación técnica/fuente; no se reescriben ni aprueban en esta tarea.
+- Code Review estático: PASS en alcance editorial; QA navegador pendiente.
