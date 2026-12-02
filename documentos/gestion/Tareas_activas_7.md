@@ -745,3 +745,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M2 §2.4 contiene un apartado «Electrónica Automotriz Moderna: Redes CAN/LIN»; M7 solo advierte que no se intervengan líneas CAN.
 - No se corrige «CAM» a «CAN» de forma silenciosa ni se inventa significado para HighCam/LowCam. No se añade contenido.
 - Pendiente: fuente de origen que identifique el término, fabricante/modelo o documentación oficial que confirme nomenclatura y significado. No hay búsqueda web externa disponible en esta ejecución.
+
+
+### Revisión de accesibilidad de imágenes y variantes de advertencia — 2026-12-02
+- M1–M10 contienen 108 etiquetas img en total; las 17 etiquetas con alt vacío corresponden exclusivamente a iconos de advertencia decorativos (`warning_icon.png` o `warning_icon1.png`). No se detectaron imágenes de contenido sin alt en la revisión estática.
+- Los dos iconos de advertencia no son duplicados: `warning_icon.png` es amarillo y `warning_icon1.png` es rojo. Se conservan como variantes visuales distintas; no se fuerza una unificación que elimine su significado cromático.
+- No se modifica HTML ni assets. QA visual de contraste y legibilidad sigue pendiente.
