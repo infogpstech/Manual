@@ -165,3 +165,12 @@
 - Cobertura estática confirmada: M4 15/15, M5 27/27, M7 11/11; 0 faltantes, extras, duplicados o imágenes sin alt.
 - M8: posible rótulo 8.3 incrustado/repetido; pendiente delimitar el contenido. M9 sin hallazgos; M10 organizado por cinco acordeones y sin imágenes.
 - Siguiente: revisión del rótulo 8.3 en M8 y Code Review/QA de los mockups ampliados. No modificar contenido OEM/técnico.
+
+
+
+### MAN-UX-EDITORIAL-001 — M8 verificado y mockup ampliado
+- **Auditoría:** el rótulo 8.3 existe una sola vez en el botón acordeón de `modulos/modulo8.html`; no hay duplicación dentro del panel. Se corrige el hallazgo anterior como falso positivo/desactualizado, sin cambiar el HTML productivo.
+- **Mockup:** `documentos/gestion/mockups/mockup_editorial_m8.html` actualizado para cubrir 8.1, 8.2 y 8.3, incluyendo diagnóstico inicial, tabla de fallas, problemas de dispositivo, atención de reclamos y precaución.
+- **Respaldo exacto del mockup anterior:** blob `306f8309e0afc7d4b7e8c369bd1ed8e1e65b6d12`.
+- **Pruebas estáticas:** 3 secciones, 0 IDs duplicados, 0 títulos duplicados, CSS responsive móvil presente, 0 imágenes/recursos externos. QA navegador pendiente.
+- **Estado:** mockup completo a nivel estructural; el módulo productivo no se modifica. Continuar con revisión final de mockups M1–M10 y pruebas autorizadas.

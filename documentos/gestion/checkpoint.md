@@ -2073,3 +2073,13 @@
 - Verificación estática post-commit: M4 15/15, M5 27/27 y M7 11/11 imágenes informativas; 0 faltantes, 0 extras, 0 duplicadas, 0 alt ausentes.
 - M8–M10 auditados: M8 posible rótulo 8.3 repetido; M9 sin redundancia clara; M10 cinco acordeones sin imágenes. Próxima tarea: delimitar rótulo 8.3 en M8 y revisar mockups.
 - No se ha ejecutado navegador real ni CI; no declarar QA responsive aprobado.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M8-MOCKUP-VERIFY
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `9e5e7f1e3416142cffe64491a52b91df8ab29502`.
+- Auditoría completa M8: el rótulo «8.3. Atención de reclamos y revisión de la instalación» aparece una sola vez en el botón acordeón; el supuesto duplicado no se reproduce. No se modifica `modulos/modulo8.html`.
+- Mockup M8 ampliado para cubrir 8.1–8.3; se incorpora el flujo de revisión de fallas de dispositivo antes de atención de reclamos.
+- Respaldo del mockup previo: `306f8309e0afc7d4b7e8c369bd1ed8e1e65b6d12`.
+- Validación estática: 3 secciones, 0 IDs duplicados, 0 títulos duplicados, responsive móvil PASS, sin imágenes/recursos externos. QA navegador pendiente.
+- Siguiente: revisión cruzada final de mockups M1–M10 y ejecución de QA autorizado. No modificar contenido OEM/técnico.

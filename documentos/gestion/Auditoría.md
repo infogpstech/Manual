@@ -4324,3 +4324,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M10: 1 encabezado de contenido, cinco acordeones de fabricantes/glosario/control documental; sin imágenes ni títulos duplicados.
 - M8/M9/M10 no requieren ampliación de mockup por cobertura de imágenes. Contenido de híbridos/alto voltaje y particularidades OEM queda sin cambios.
 - No se ejecutó QA de navegador; solo validación estática de referencias y alt.
+
+
+## MAN-UX-EDITORIAL-001 — verificación M8 y delimitación del rótulo 8.3 (2026-12-02)
+- Respaldo exacto previo de `modulos/modulo8.html`: blob `d25710dd172932ac0b31ee4191dd6be1df4e9213`; mockup previo: `306f8309e0afc7d4b7e8c369bd1ed8e1e65b6d12`.
+- Relectura completa de M8: «8.3. Atención de reclamos y revisión de la instalación» aparece una sola vez, como texto del botón acordeón. No existe una segunda copia del rótulo dentro del panel. El hallazgo P1 anterior queda corregido como falso positivo/desactualizado; no se modifica el HTML productivo.
+- El mockup M8 anterior representaba 8.1 y 8.3 de forma resumida y omitía el flujo 8.2. Se amplía para representar 8.1–8.3, tabla de fallas, tres subcasos de diagnóstico, registro del reclamo, conclusión y precaución.
+- Validación estática del nuevo mockup: 3 secciones, 0 IDs duplicados, 0 títulos duplicados, media query móvil presente; no usa imágenes ni recursos externos. No equivale a QA de navegador.
+- Code Review documental: el rótulo 8.3 no se duplica; la estructura del mockup mantiene una sola instancia por sección. Se conservan los textos de seguridad y no se agregan procedimientos eléctricos.

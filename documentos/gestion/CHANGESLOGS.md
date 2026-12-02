@@ -1233,3 +1233,10 @@
 ## 2026-12-02 — MAN-UX-EDITORIAL-001 / verificación mockups M4/M5/M7 y auditoría M8–M10
 - Commit 61abfe0f836f92ea002c39cd0f80d4fa4ec3c36a: cobertura de imágenes informativas M4 15/15, M5 27/27, M7 11/11; faltantes/extras/duplicados/alt ausentes = 0.
 - M8 posible rótulo 8.3 repetido dentro del texto; M9 y M10 sin hallazgos estructurales claros. QA navegador pendiente.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: verificación y ampliación del mockup M8
+- Se confirma que el rótulo 8.3 aparece una sola vez en el acordeón de `modulos/modulo8.html`; no se modifica el módulo productivo.
+- Se amplía `documentos/gestion/mockups/mockup_editorial_m8.html` para representar los apartados 8.1, 8.2 y 8.3, con tabla adaptable y estructura móvil.
+- Validación estática: tres secciones, IDs y títulos únicos, media query móvil presente, sin imágenes ni recursos externos. QA navegador pendiente.

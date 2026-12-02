@@ -65,3 +65,10 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 1. Completar mapa imagen→paso y auditoría de redundancias de M3 §3.1.2–§3.1.6.
 2. Continuar con M1–M10 por módulo, registrando cada hallazgo con sección/ID y mockup desktop/móvil.
 3. Verificar en navegador real la legibilidad de formularios e infografías cuando el entorno de prueba esté disponible; no marcar QA visual como PASS antes de ello.
+
+
+
+## Actualización — M8 y revisión final de mockups (2026-12-02)
+- M4/M5/M7: cobertura estática de imágenes completa (15/15, 27/27 y 11/11), sin faltantes/extras/duplicados ni alt ausentes; todas las rutas existen en el árbol Git.
+- M8: el supuesto rótulo 8.3 duplicado no existe en el HTML actual; corregir el hallazgo como falso positivo/desactualizado. Mockup ampliado para representar 8.1–8.3.
+- Próxima fase: revisar M1–M10 contra su contenido fuente y comprobar títulos, orden, jerarquía, enlaces/recursos, responsive declarado y accesibilidad estática. QA de navegador real queda separado y requiere entorno autorizado.
