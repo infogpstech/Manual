@@ -3659,3 +3659,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Hallazgo de numeración:** al retirar el acordeón 3, M1 quedaría con 1 y 5; renumerar el apartado de fundamentos como 2 restablece continuidad sin crear contenido. M10 recibirá «10.4. Glosario de Términos y Conceptos Claves».
 - **Orden macro:** la progresión M1–M10 existente va de introducción/presaberes y sistemas GPS a preparación, arnés, seguridad/herramientas, desmontaje, señales/relés, diagnóstico, casos especiales y fabricantes. No se reordenan módulos sin una matriz de prerrequisitos adicional; este cambio atiende la ubicación explícita del glosario.
 - **Respaldo:** copias íntegras de M1 y M10 en `documentos/gestion/respaldo/2026-12-02_MAN-UX-STRUCTURE-004/` antes de editar. Blobs originales M1 `6930f0d7d15e40e23e0407bec4931270306ec667`, M10 `e362eaf4e9f084e38571280fea91176b6361e1b3`.
+
+
+### MAN-UX-STRUCTURE-004 — glosario reubicado al final (2026-12-02)
+- **Archivos:** modulos/modulo1.html blob 1b77c0285a77eb50ac15bb1996e30ed774624645; modulos/modulo10.html blob 1045550a7f5388f7372789d87c22e750d1182ef5.
+- El bloque completo de glosario (18 entradas) se movió de M1 a final de M10, como acordeón 10.4; panel id `m10-glosario-terminos`.
+- M1 conserva introducción/presaberes y fundamentos; títulos renumerados 1 y 2. M10 conserva orden de fabricantes y añade glosario al final.
+- **Pruebas:** M1 sin glosario; M10 último acordeón 10.4; 18 entradas; id antiguo ausente en M1–M10; botón inmediatamente asociado a panel; navigation.js sigue generando 10 módulos; main.js sin cambios. PASS.
+- **Code Review:** diff limitado a mover el bloque y renumerar títulos; sin cambios en las 18 definiciones ni en JS. Sin hallazgos bloqueantes en revisión estática.
+- **Limitación:** no se prueba el TOC en navegador real; búsquedas de repositorio solo confirman ausencia de referencias en M1–M10, no en enlaces externos guardados.
+- **Estructura macro:** secuencia M1–M10 permanece; el mapa completo de prerrequisitos/orden pedagógico queda pendiente.
