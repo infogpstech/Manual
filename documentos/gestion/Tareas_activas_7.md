@@ -417,3 +417,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M2/M4/M7/M9 cotejados contra matriz K. M7 mantiene la prueba invasiva de ignición en líneas 367–370; configuración de relé/L200 2025 en 120–139; método de motocicleta en 168–180; y afirmación no validada sobre «el más seguro en carretera» para corte de arranque.
 - M9 conserva criterios generales de factibilidad/suspensión, sin listado de modelos. M2/M4 no contienen política de privacidad/consentimiento de audio.
 - No se modifica código ni contenido técnico. Se mantiene P0 y bloqueos OEM; solicitar diagrama por modelo/año/versión/mercado y aprobación técnica.
+
+
+### Auditoría inicial MAN-UX-IMG-HEIGHT-002 / MAN-UX-IMG-FLOW-003 (2026-12-02)
+- **Alcance:** CSS global y diez módulos M1–M10; revisión estática de selectores, atributos img, contenedores y anidación en párrafos.
+- **Inventario:** 108 etiquetas img en total: M1=1, M2=17, M3=33, M4=16, M5=30, M6=0, M7=10, M8=0, M9=1, M10=0. De ellas, 12 son iconos warning (M1=1, M2=2, M3=3, M4=1, M5=3, M7=1, M9=1) y 96 son figuras/recursos no warning.
+- **CSS:** regla global img establece max-width:100%, height:auto; .img-container img usa max-height:340px en escritorio y 280px en móvil, pero no una altura visual uniforme. Hay excepciones específicas con max-height:none/360px y estilos de portada. .warning-icon mantiene 24×24 px. Las clases .figure-float/.figure-float-right y .image-sequence existen en CSS pero no se utilizan en M1–M10.
+- **Posición:** no se detectaron imágenes anidadas dentro de etiquetas <p> en los diez archivos; todas las figuras revisadas usan .img-container. Sin embargo, los contenedores aparecen dentro de bloques .text-block y pueden quedar entre párrafos o entre texto que conceptualmente pertenece al mismo apartado. El selector de float no está aplicado, por lo que no existe actualmente flujo lateral real.
+- **Módulos sin figuras:** M6, M8 y M10 no contienen imágenes. M1/M9 solo contienen iconos de advertencia.
+- **Limitación:** la orientación/dimensiones intrínsecas y el ajuste visual de cada archivo no pueden aprobarse solo con HTML/CSS estático; requiere inventario binario/visual y QA navegador. El recuento de «figuras» excluye 12 iconos warning.
+- **Decisión:** no modificar CSS/HTML en esta auditoría. La implementación deberá clasificar formato/orientación y conservar excepciones para diagramas horizontales, secuencias, logos, advertencias, formularios y embeds.
