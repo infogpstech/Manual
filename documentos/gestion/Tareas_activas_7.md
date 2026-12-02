@@ -1,3 +1,8 @@
+
+### Resultado MAN-UX-PARTV-IMG-006C — iconos M7
+- **Estado:** integración estática completada; QA visual responsive pendiente.
+- image13 → m7_sleep_mode_locks.webp bajo Central Lock/Sleep Mode. image14 → m7_testigo_motor.webp bajo advertencia de corte a bomba.
+- WebP lossless; transparencia conservada; comparación inversa, IDs, referencias y alt PASS. CSS sin cambios.
 # Tareas activas — continuación 7
 
 Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditoría de correspondencia de relés.

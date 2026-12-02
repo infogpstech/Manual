@@ -1,3 +1,8 @@
+
+### MAN-UX-PARTV-IMG-006C — resultado de integración M7
+- image13 se integra como iconos de bloqueo/desbloqueo bajo el procedimiento Central Lock/Sleep Mode. image14 se integra como ejemplo de testigo de motor después de la advertencia de corte a bomba.
+- WebP lossless; transparencia de image14 preservada; alt descriptivos; comparación inversa exacta; IDs únicos; referencias únicas. CSS sin cambios.
+- QA visual responsive pendiente.
 ### MAN-UX-PARTV-IMG-006C — implementación automatizada
 - Script scripts/integrar_iconos_sleep_mode_m7.py con hashes/dimensiones fuente, WebP lossless, transparencia, anchors únicos, comparación inversa, IDs/referencias/alt y guard idempotente.
 - Workflow ejecuta el script tras integraciones M3/M5. Pendiente validar Actions.

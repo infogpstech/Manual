@@ -1,3 +1,11 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006C — iconos de M7 integrados
+- Fecha: 2026-12-02. GitHub Actions run: 46872428782.
+- Parte V image13.png (b01100d5f330dd39faa5d6d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0) se convierte a m7_sleep_mode_locks.webp; insertada tras la lista de cierre centralizado y antes de la explicación Sleep Mode.
+- Parte V image14.png (3da6cbfde92a672a03ce04536e8ff1b7357a7dcc648601ac26315b3270a85010) se convierte a m7_testigo_motor.webp con transparencia preservada; insertada tras la advertencia de corte a bomba con nota de ejemplo y variación por vehículo.
+- WebP lossless: locks 20612 bytes (e6a33b48aecd9a298489f50f732205557c07cad6590abbe1ebaf8ea78f0d1348); testigo 8902 bytes (f78793b7fe14cb73a70d77a75df1f41bd51a9fca8d7ed384c023ebdf14a5bf1d).
+- Comparación inversa exacta del HTML; IDs únicos; dos referencias únicas con alt descriptivo. CSS sin cambios.
+- Pendiente: QA visual responsive y revisión de legibilidad en navegador real.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006C-IMPLEMENT — integrador de iconos M7 preparado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 4a598b525051bc60412ddad3f8c6163152b587d0.
 - Se añade scripts/integrar_iconos_sleep_mode_m7.py y un paso en extraccion-fuentes.yml después de las integraciones existentes.
