@@ -385,7 +385,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-STRUCTURE-004 — orden lógico y pedagógico del manual
 - **Fase:** UX096.
-- **Estado:** glosario reubicado al final de M10; auditoría global del orden pedagógico y QA de navegación pendientes.
+- **Estado:** auditoría estructural estática completada; pendiente resolver la secuencia pedagógica M4/M5/M6 y QA de navegación real.
 - **Requisitos iniciales:** colocar introducción al principio y glosario de términos al final del manual; revisar y reordenar el resto del contenido siguiendo una progresión técnica y pedagógica.
 - **Requisitos derivados:** definir estructura global portada → introducción/presaberes → fundamentos → preparación/herramientas → instalación/configuración → diagnóstico/verificación → referencias/glosario; validar enlaces, IDs, anchors, índice principal y navegación lateral; conservar referencias cruzadas y numeración; evitar duplicar conceptos.
 - **Auditoría pendiente:** árbol de páginas, secuencia actual de módulos y secciones, dependencias didácticas, referencias cruzadas, TOC y comportamiento de navegación.
@@ -635,7 +635,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se cierra QA visual sin navegador real.
 
 ## MAN-UX-NUMBERING-001 — numeración jerárquica de módulos y secciones
-- **Estado:** registrada; auditoría inicial completada; implementación pendiente.
+- **Estado:** implementación y verificación estática completadas en M1–M10; QA visual/navegación real pendiente.
 - **Requisito:** cada módulo se identifica con su número principal y sus secciones usan el mismo prefijo decimal. Ejemplo: 2. Sistemas GPS; 2.1. Introducción técnica; 2.2. Arquitectura de hardware; 2.3. Instalación de periféricos.
 - **Alcance:** normalizar H1 de M1–M10 y títulos de acordeón/sección; actualizar la numeración de subsecciones ya numeradas para subordinarlas a su sección. Mantener orden, contenido, IDs, parejas acordeón/panel y diez módulos.
 - **Hallazgos:** M2 mezcla secciones 2/4/14/17; M3 usa 7; M4 10/12/13/20; M5 6/8/9/9.1; M7 mezcla 11/16/7.1–7.3; M8 usa 19; M9 usa 18/21. M1 usa 1 y 2, con subsecciones 1.1–1.4. M6 usa 6.1–6.5 y M10 10.1–10.5.
@@ -644,13 +644,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Criterios:** diez H1 numerados 1–10; acordeones de cada módulo con prefijo N.1, N.2...; enlaces TOC conservan destino; no hay números duplicados en títulos de módulo; HTML estático válido y diff acotado.
 
 ## MAN-UX-SIDEBAR-INTRO-001 — justificar introducción del panel lateral
-- **Estado:** registrada; auditoría inicial completada; implementación pendiente.
+- **Estado:** estilo de introducción implementado y verificado estáticamente; QA visual responsive pendiente.
 - **Archivo:** assets/css/style.css, selector .portal-sidebar .sidebar-intro p, línea 77; texto en index.html, línea 15.
 - **Requisito:** justificar el párrafo de introducción del panel lateral de portada, manteniendo tipografía, tamaño, color, márgenes y comportamiento responsive.
 - **Criterios:** text-align: justify solo en el párrafo de introducción; no alterar otros textos de navegación ni el bloque principal de introducción de M1.
 
 ## MAN-SRC-CONTENT-008 — incorporar contenido faltante de fuentes Word
-- **Estado:** registrada; cotejo inicial de cobertura completado; implementación segura pendiente.
+- **Estado:** contenido seguro de Parte VII incorporado en M6/M8 y verificado estáticamente; QA de navegador pendiente.
 - **Fuentes:** documentos/fuentes/Manual Borrador_parte I.docx a Manual Borrador_parte VII.docx; artifact de extracción existente 15596249451 (fuentes-extraidas), consultado y descomprimido. Los siete TXT se inspeccionaron; los documentos originales permanecen intactos.
 - **Requisito:** completar el manual web con contenido existente en las partes Word segmentadas, evitando omisiones y duplicaciones.
 - **Brechas confirmadas:** Parte VII contiene capítulos VIII Desinstalación, IX Reactivación y X Revisiones por falla. M6 solo cubre desmontaje de paneles/almacenamiento; M8 contiene triage inicial y tabla de ocho síntomas, pero no desarrolla la revisión editorial segura del dispositivo y la atención del reclamo.
@@ -719,3 +719,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M8 ya contiene tabla HTML de fallas; Parte VII image20–23 se registran como candidatos para revisión de derechos/exactitud, sin integración.
 - M1/M9 requieren iconografía conceptual original/licenciada; M10 continúa bloqueado por documentación OEM de gestión energética/IPDM.
 - Estado: implementación parcial M6; inventario de brechas completado a nivel visual inicial. No se declara cerrada la tarea hasta resolver derechos, OEM y recursos pendientes.
+
+
+### Verificación estructural global — MAN-UX-STRUCTURE-004 / NUMBERING-001 / SIDEBAR-INTRO-001 / SRC-CONTENT-008 (2026-12-02)
+- Se revisaron index.html, navigation.js y M1–M10.
+- Los diez módulos tienen un único H1 con prefijo 1–10; los acordeones tienen prefijo correcto y emparejamiento exacto con paneles: [3,4,1,4,4,7,5,3,2,5].
+- En las diez páginas: div balanceados, IDs únicos y enlace de retorno al índice.
+- navigation.js genera diez grupos de TOC, evita duplicar el prefijo del H1 y mantiene anchors por acordeón; index.html contiene sidebar, TOC y script de navegación.
+- Glosario ausente de M1 y presente en M10 §10.4 antes del control documental §10.5.
+- El CSS conserva el selector específico para justificar la introducción del sidebar; no se detectó cambio en otros párrafos.
+- La verificación confirma estructura/numeración, no comportamiento de navegador. La secuencia M4 (arnés) → M5 (seguridad/herramientas) → M6 (desmontaje) merece decisión editorial antes de reordenar módulos o renumerar enlaces; no se realiza un cambio de arquitectura sin aprobación.
+- M6/M8 conservan las ampliaciones seguras desde Parte VII. QA visual real sigue pendiente.
