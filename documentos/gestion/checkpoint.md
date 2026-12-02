@@ -1273,3 +1273,12 @@
 - M7 subsecciones internas 7.2.1–7.2.3; M8 8.1.1–8.1.2; M10 10.4.1 y 10.5.1.
 - M8 añade revisión no invasiva de fallas y atención de reclamos desde Parte VII §X.
 - Verificación estática de los cinco módulos y las nuevas ubicaciones PASS. Resta consolidar los registros y ejecutar QA de sitio.
+
+### MAN-CP-MAN-UX098-CLOSE — implementación consolidada
+- Fecha 2026-12-02. Rama redesign/manual-ux-2026-11-30.
+- Commits: inicio documental 4d9b82544da97e6158476e1efba0bcc3a5b231be; M1–M5/sidebar/navigation 5b6f42615ec54252c2e2ba3cf1cb0f3221f615db; M6–M10 y contenido Word 2c1d3bdac2b1c9ffb43771d650b95d59042c63eb.
+- H1 M1–M10 y secciones normalizados; navegación lateral no duplica el prefijo. Texto introductorio del sidebar justificado.
+- M6 incorpora 6.6 Desinstalación y 6.7 Reactivación; M8 incorpora 8.2 Revisión de fallas y 8.3 Atención de reclamos, basadas en Parte VII Word.
+- Verificación estática PASS: acordeones M1–M10 [2,4,1,4,4,7,5,3,2,5], paneles/IDs revisados, TOC sin duplicación y contenido nuevo localizado.
+- Code Review estático sin bloqueantes. QA visual real pendiente.
+- Siguiente: verificar Pages build; continuar cotejo de las siete partes Word para identificar contenido seguro adicional; no reabrir procedimientos eléctricos sin validación OEM/empresa.

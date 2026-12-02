@@ -3822,3 +3822,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La numeración de acordeones usa un esquema global anterior, no el número de módulo; la navegación automática necesita ajuste para evitar «2. 2. Sistemas GPS».
 - La justificación del párrafo lateral requiere una sola declaración CSS local.
 - Se incorporarán primero secciones no presentes de desinstalación/reactivación y contenido de diagnóstico no invasivo. El material técnico sensible de Parte VII permanece bloqueado por las dependencias OEM ya registradas.
+
+## Code Review y cierre estático — MAN-UX-NUMBERING-001 / MAN-UX-SIDEBAR-INTRO-001 / MAN-SRC-CONTENT-008
+- **Blocking issues:** ninguno identificado en el alcance implementado.
+- **Non-blocking:** QA visual responsive/navegación real pendiente; cotejo editorial global de las siete partes Word continúa abierto.
+- **Nitpicks:** títulos conservan el estilo y puntuación editorial existente; se normalizó solo el prefijo numérico.
+- **Revisión estructural:** diez H1 con prefijo 1–10; secciones por módulo con secuencia decimal; grupos de acordeón/panel equilibrados; IDs únicos en los diez módulos; TOC conserva su contador de diez módulos.
+- **Revisión de contenido:** M6 6.6/6.7 y M8 8.2/8.3 trazados a Parte VII §§VIII–X. No se copiaron procedimientos eléctricos detallados pendientes de aprobación.
+- **Comparación:** cambios de numeración limitados a encabezados; CSS limitado al párrafo del sidebar; JS limitado a prevención de prefijo duplicado; M6/M8 solo reciben contenido nuevo y sus títulos. No se alteraron los DOCX ni assets.

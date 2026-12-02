@@ -657,3 +657,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Fase inicial delimitada:** M6: añadir 6.6 Desinstalación del dispositivo GPS y 6.7 Reactivación del servicio. M8: añadir contenido no invasivo sobre fallas de ubicación/reporte, revisión visual, documentación y atención de reclamos.
 - **Restricciones:** no copiar procedimientos de corte/restauración de circuitos, pines/terminales de relé, medición de corriente, pruebas A/B de batería, umbrales, reprogramación no autorizada ni intervenciones eléctricas detalladas. Estas partes de Parte VII siguen sujetas a validación OEM/empresa según UX086/UX087. No se asume que un DOCX sea aprobación OEM.
 - **Criterios:** cada contenido añadido se traza a Parte VII; se mantiene cautela de consulta técnica; no se duplican checklist de M4 ni limpieza de M6; no se cambian procedimientos sensibles; pruebas HTML/IDs/TOC y revisión estática.
+
+### Verificación y estado final de MAN-UX-NUMBERING-001 / MAN-UX-SIDEBAR-INTRO-001 / MAN-SRC-CONTENT-008
+- **Estado de implementación:** completada estáticamente; QA visual de navegador pendiente.
+- Numeración H1/secciones de los diez módulos normalizada; TOC ajustado para no duplicar prefijos.
+- Texto de introducción del sidebar justificado.
+- Contenido seguro de Parte VII incorporado en M6 (desinstalación/reactivación) y M8 (fallas/reclamos).
+- Validación estructural final: H1 1–10; acordeones M1–M10 [2,4,1,4,4,7,5,3,2,5]; M6/M8 contienen las secciones nuevas; revisión estática sin alteraciones en las diez páginas restantes fuera de numeración.
+- **Pendientes:** QA de navegador real en desktop/móvil; cotejo editorial completo de los siete DOCX para detectar otras brechas; procedimientos eléctricos OEM/empresa permanecen bloqueados.
