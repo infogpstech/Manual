@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
       - "scripts/mapear_imagenes_docx.py"
+      - "scripts/extraer_medios_fuentes.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -95,6 +96,8 @@ jobs:
           PY
       - name: Map DOCX images to source paragraphs and tables
         run: python scripts/mapear_imagenes_docx.py
+      - name: Extract embedded PDF images and audit DOCX media
+        run: python scripts/extraer_medios_fuentes.py
       - name: Integrate verified image16 and image17 into M3
         run: python scripts/integrar_infografia_m3.py
       - name: Integrate reception and identity infographics into M3

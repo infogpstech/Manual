@@ -130,3 +130,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - image25 = m1_inspeccion_de_vehiculo_11.png (pixel-identical); image26 = _12 (pixel-identical).
 - image27/image29 = _14; image28/image30 = _15; todos pixel-identical y ya publicados en M3.
 - No duplicar assets; cierre del cotejo de medios 25–30.
+
+
+## MAN-UX-IMG-RECOVERY-001 — extracción exhaustiva de medios DOCX/PDF
+- **Estado:** script y workflow añadidos; validación GitHub Actions pendiente.
+- **PDF:** extracción por página de imágenes incrustadas/XObjects, máscaras de transparencia y xrefs; render de página completa como respaldo para escaneos, diagramas vectoriales o imágenes no extraíbles como objeto.
+- **DOCX:** auditar los medios extraídos de word/media; validar formatos raster/SVG y clasificar WMF/EMF para conversión.
+- **Informe:** extraccion/inventario_medios_fuentes.tsv incluye página, apartado/contexto, medio, formato, bytes, SHA-256, estado y nombre sugerido para subida manual si el medio no se recupera.
+- **Regla:** solo pedir una imagen manual cuando la extracción falle; indicar documento, página, apartado y nombre exacto recomendado.

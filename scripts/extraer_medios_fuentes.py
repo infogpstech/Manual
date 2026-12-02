@@ -1,0 +1,190 @@
+from pathlib import Path
+import csv
+import hashlib
+import io
+import re
+import xml.etree.ElementTree as ET
+import fitz
+from PIL import Image
+
+ROOT = Path("documentos/fuentes")
+OUT = Path("extraccion")
+PDF_OUT = OUT / "pdf_media"
+DOCX_MEDIA = OUT
+REPORT = OUT / "inventario_medios_fuentes.tsv"
+FIELDS = ["documento", "tipo", "pagina", "apartado_contexto", "medio", "formato",
+          "bytes", "sha256", "estado", "alternativa_manual"]
+
+
+def clean(value):
+    return " ".join((value or "").replace("\t", " ").replace("\r", " ").replace("\n", " ").split())
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def safe_name(value):
+    return re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("._") or "medio"
+
+
+def heading_context(text):
+    lines = [clean(line) for line in (text or "").splitlines() if clean(line)]
+    headings = []
+    for line in lines:
+        if len(line) <= 110 and (re.match(r"^(?:\d+(?:\.\d+)*[.)]?\s+|[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ0-9 /-]{5,}$)", line)):
+            headings.append(line)
+    return " > ".join(headings[-3:]) if headings else (lines[0][:110] if lines else "Sin texto reconocible; revisar página renderizada")
+
+
+def add(rows, doc, kind, page, context, name, ext, data, status, manual=""):
+    rows.append({
+        "documento": doc, "tipo": kind, "pagina": page, "apartado_contexto": context,
+        "medio": name, "formato": ext.upper(), "bytes": len(data) if data else "",
+        "sha256": digest(data) if data else "", "estado": status,
+        "alternativa_manual": manual,
+    })
+
+
+def save_pdf_image(rows, pdf_name, page_no, index, xref, data, ext, context):
+    folder = PDF_OUT / safe_name(pdf_name)
+    folder.mkdir(parents=True, exist_ok=True)
+    filename = f"p{page_no:03d}_img{index:03d}_xref{xref}.{ext.lower()}"
+    target = folder / filename
+    target.write_bytes(data)
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            im.verify()
+        state = "EXTRAIDA_VERIFICADA"
+    except Exception:
+        if ext.lower() == "svg":
+            try:
+                ET.fromstring(data)
+                state = "EXTRAIDA_SVG_XML_VALIDO"
+            except Exception:
+                state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
+        else:
+            state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
+    add(rows, pdf_name, "PDF_EMBEDDED", page_no, context, str(target), ext, data, state)
+
+
+def extract_pdf(path, rows):
+    doc = fitz.open(path)
+    folder = PDF_OUT / safe_name(path.name)
+    folder.mkdir(parents=True, exist_ok=True)
+    for page_index, page in enumerate(doc):
+        page_no = page_index + 1
+        page_text = page.get_text("text")
+        context = heading_context(page_text)
+        extracted = {}
+        # Images referenced by page resources, including soft masks.
+        for item in page.get_images(full=True):
+            xref = item[0]
+            smask = item[1] if len(item) > 1 else 0
+            if not xref or xref in extracted:
+                continue
+            try:
+                info = doc.extract_image(xref)
+                data, ext = info["image"], info.get("ext", "bin")
+                if smask:
+                    try:
+                        base = fitz.Pixmap(doc, xref)
+                        mask = fitz.Pixmap(doc, smask)
+                        merged = fitz.Pixmap(base, mask)
+                        data, ext = merged.tobytes("png"), "png"
+                    except Exception:
+                        pass
+                extracted[xref] = (data, ext)
+            except Exception as exc:
+                add(rows, path.name, "PDF_EMBEDDED", page_no, context,
+                    f"xref:{xref}", "UNKNOWN", b"", "ERROR_EXTRACCION",
+                    f"Revisar página {page_no}, apartado «{context}»; subir como {safe_name(path.stem)}_p{page_no:03d}_img{xref:03d}.png")
+                print(f"WARN PDF {path.name} p.{page_no} xref {xref}: {exc}")
+        # Also discover inline images with xrefs not listed in get_images.
+        try:
+            for info in page.get_image_info(xrefs=True):
+                xref = info.get("xref", 0)
+                if xref and xref not in extracted:
+                    try:
+                        image = doc.extract_image(xref)
+                        extracted[xref] = (image["image"], image.get("ext", "bin"))
+                    except Exception:
+                        pass
+        except Exception:
+            pass
+        for index, (xref, (data, ext)) in enumerate(sorted(extracted.items()), 1):
+            save_pdf_image(rows, path.name, page_no, index, xref, data, ext, context)
+        # Preserve a full-page fallback for scanned pages, vector-only diagrams,
+        # clipped/inline drawings, or pages where no raster object was recoverable.
+        if not extracted:
+            pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=True)
+            data = pix.tobytes("png")
+            target = folder / f"p{page_no:03d}_pagina_completa.png"
+            target.write_bytes(data)
+            add(rows, path.name, "PDF_PAGE_FALLBACK", page_no, context,
+                str(target), "PNG", data, "PAGINA_RENDERIZADA",
+                f"Si necesita un recorte, extraer de página {page_no}, apartado «{context}»; guardar como {safe_name(path.stem)}_p{page_no:03d}_imgNN.png")
+    print(f"PDF {path.name}: {len(doc)} páginas procesadas")
+
+
+def audit_docx(rows, path):
+    media_dir = DOCX_MEDIA / (path.name + "_media")
+    if not media_dir.is_dir():
+        add(rows, path.name, "DOCX_MEDIA", "", "Documento Word", "", "", b"",
+            "CARPETA_MEDIA_AUSENTE", "Revisar documento completo y subir cada imagen como " + safe_name(path.stem) + "_imgNN.ext")
+        return
+    for file in sorted(p for p in media_dir.rglob("*") if p.is_file()):
+        data = file.read_bytes()
+        ext = file.suffix.lower().lstrip(".") or "bin"
+        state = "EXTRAIDA"
+        try:
+            if ext in ("png", "jpg", "jpeg", "gif", "bmp", "tif", "tiff", "webp"):
+                with Image.open(io.BytesIO(data)) as im:
+                    im.verify()
+                state = "EXTRAIDA_VERIFICADA"
+            elif ext == "svg":
+                ET.fromstring(data)
+                state = "EXTRAIDA_SVG_XML_VALIDO"
+            elif ext in ("wmf", "emf"):
+                state = "EXTRAIDA_VECTORIAL_REQUIERE_CONVERSION"
+            else:
+                state = "EXTRAIDA_FORMATO_NO_VALIDADO"
+        except Exception as exc:
+            state = "ERROR_VALIDACION"
+            print(f"WARN DOCX {path.name} {file.name}: {exc}")
+        add(rows, path.name, "DOCX_MEDIA", "", "Ver docx_image_context.tsv para párrafo/tabla",
+            str(file), ext, data, state)
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    PDF_OUT.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for path in sorted(ROOT.glob("*")):
+        if not path.is_file():
+            continue
+        if path.suffix.lower() == ".pdf":
+            try:
+                extract_pdf(path, rows)
+            except Exception as exc:
+                add(rows, path.name, "PDF", "", "Documento PDF", "", "", b"",
+                    "ERROR_DOCUMENTO", f"Revisar PDF completo; si no puede recuperarse, subir imagen como {safe_name(path.stem)}_pNNN_imgNN.png")
+                print(f"WARN PDF {path.name}: {type(exc).__name__}: {exc}")
+        elif path.suffix.lower() == ".docx":
+            audit_docx(rows, path)
+    with REPORT.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    pdf_count = sum(1 for row in rows if row["tipo"] == "PDF_EMBEDDED")
+    fallback_count = sum(1 for row in rows if row["tipo"] == "PDF_PAGE_FALLBACK")
+    docx_count = sum(1 for row in rows if row["tipo"] == "DOCX_MEDIA")
+    errors = sum(1 for row in rows if row["estado"].startswith("ERROR") or row["estado"].endswith("AUSENTE"))
+    print(f"Inventario medios: {len(rows)} filas; PDF imágenes extraídas={pdf_count}; páginas fallback={fallback_count}; DOCX medios auditados={docx_count}; errores={errors}")
+    print(f"Informe: {REPORT}")
+    if errors:
+        raise SystemExit("BLOCKING: hay medios fuente no recuperados; revisar inventario y notificar página/apartado/nombre de archivo requerido")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,3 +1,13 @@
+### MAN-CP-MAN-IMG-RECOVERY-001 — extracción ampliada DOCX/PDF
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: caa1c6ab6210efec78dbd42c1707f1b42b246afb.
+- Hallazgo: el workflow previo extraía directamente los medios DOCX, pero para PDF solo guardaba texto y renderizaba las primeras 40 páginas; no extraía sistemáticamente imágenes incrustadas.
+- Se añade scripts/extraer_medios_fuentes.py y un paso dedicado en extraccion-fuentes.yml.
+- PDF: extrae imágenes XObject por página, intenta recuperar máscaras de transparencia, detecta xrefs adicionales y conserva render completo de páginas sin objetos raster recuperables.
+- DOCX: audita cada medio ya extraído, valida formatos raster/SVG y marca WMF/EMF para conversión; el mapa existente indica párrafo/tabla y contexto.
+- Genera extraccion/inventario_medios_fuentes.tsv con documento, página, apartado/contexto, nombre de archivo, formato, bytes, SHA-256, estado y alternativa de extracción manual con nombre recomendado.
+- Los fallos bloquean el workflow con ubicación y nombre esperado; no se solicita al usuario subir una imagen si el extractor ya la recuperó.
+- Pendiente: ejecutar Actions, revisar el artefacto y validar con PDFs reales del repositorio.
+
 ### MAN-CP-MAN-UX-TOOLS-MULTIMETER-001-COMMIT — ilustración publicada
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit: 18f5897e9b86a722294870d9f81e062262629f6f.

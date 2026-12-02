@@ -1,3 +1,11 @@
+### MAN-UX-IMG-RECOVERY-001 — ampliación de extracción de medios
+- El workflow anterior extraía los medios DOCX desde word/media, pero el tratamiento de PDF no extraía imágenes incrustadas: solo texto y render de las primeras 40 páginas.
+- Nuevo extractor scripts/extraer_medios_fuentes.py: PyMuPDF extrae imágenes por página/xref, intenta combinar soft masks, identifica imágenes adicionales y renderiza páginas completas cuando no hay imágenes raster recuperables (p. ej., escaneos o gráficos vectoriales).
+- Audita los medios DOCX ya extraídos; valida raster/SVG y marca WMF/EMF para conversión con LibreOffice.
+- Inventario TSV incluye ubicación, apartado/contexto, archivo, formato, tamaño, SHA-256, estado y nombre recomendado para cualquier extracción manual.
+- El workflow se detiene si detecta un fallo no recuperado, evitando declarar completa una extracción parcial.
+- Ejecución real pendiente.
+
 ### MAN-UX-TOOLS-MULTIMETER-001 — commit y Pages confirmados
 - Commit funcional: 18f5897e9b86a722294870d9f81e062262629f6f; Pages run 46873616679 SUCCESS.
 - El SVG original m5_multimetro_digital.svg está publicado en M5. La imagen de fuente con marca de agua se excluyó.
