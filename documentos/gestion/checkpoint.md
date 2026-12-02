@@ -1138,3 +1138,10 @@
 - M2 tiene sección breve CAN/LIN; M5 trata pares trenzados; M7 advierte sobre líneas CAN. Ninguno explica CAN-H/CAN-L ni la relación con sistemas de seguridad y GPS.
 - HighCam/LowCam/BUS CAM no aparecen en M1–M10. «CAM» queda pendiente de confirmar.
 - No hay búsqueda web externa disponible en esta sesión; no se inventan fuentes. Redacción bloqueada hasta identificar nomenclatura y consultar fuentes oficiales.
+
+
+### MAN-CP-MAN-UX096-C-D-ELEC-OBD-AUDIT — cobertura interna fabricantes y OBD-II
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- M10 solo tiene tres fichas breves de fabricantes; no desarrolla IBS, gestión energética, IPDM E/R ni ZNA/Mitsubishi específicos. M5 contiene multímetro y una mención genérica a scanner; no explica OBD-II/SCAN-03/apps.
+- No aparecen SCAN-03, Torque ni EOBD Facile. No se afirma compatibilidad.
+- Búsqueda externa no disponible; investigación OEM/manual de adaptador pendiente. Sin contenido técnico nuevo.
