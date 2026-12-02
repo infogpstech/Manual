@@ -78,6 +78,10 @@ def record(path,text):
     p.write_text(text+p.read_text(encoding="utf-8"),encoding="utf-8")
 
 original_html=git_show("modulos/modulo3.html")
+if GRID in original_html and all((ROOT/"assets/images"/name).is_file() for name in (
+        "m3_giro_llave_y_testigos.webp","m3_cambio_manual_velocidades.webp")):
+    print("image18/image21 ya están integradas; se omite commit duplicado.")
+    raise SystemExit(0)
 html=original_html
 if GRID not in html:
     if html.count(ANCHOR)!=1:

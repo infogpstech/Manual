@@ -3044,3 +3044,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### Corrección de metadatos MAN-UX-RECEPTION-IMG-009E
 - Se cotejan los valores exactos desde el checkpoint de ejecución 46795675689: m3_giro_llave_y_testigos.webp 1226×356, 33,908 bytes, SHA-256 2a11fcf5a80e08aee0a0ecf5cf8e5b5d69e4c9c17d1c2c59eff52c156e48b36c; m3_cambio_manual_velocidades.webp 628×437, 17,064 bytes, SHA-256 77b2a1332a4e72d3b65e5c71e77c379dfb151d21185595e4b9b9efaa8b4cdf37.
 - Se corrigen metadatos resumidos del checkpoint de cierre; los assets y el commit funcional no cambian.
+
+
+### MAN-UX-RECEPTION-IMG-009F — auditoría de formato de orden
+- image12.png e image13.png son duplicados exactos (1294×1112; SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8). Se usa una sola copia.
+- Contenido: formato de orden de trabajo anotado con número de orden, instalación, cliente, datos del vehículo, servicio, herramientas, funcionalidades, estado, firmas y observaciones.
+- Destino: M3 §4 después de la infografía de recepción y antes de §5. No se detecta equivalente directo en assets web.
+- Respaldos M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.

@@ -244,3 +244,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Workflow:** 46795675689 SUCCESS, incluida instalación LibreOffice Draw y conversión WMF/EMF.
 - **Resultado:** image18 e image21 integradas como dos WebP en grid complementario de M3 §6.
 - **Pendiente:** image13 multímetro con marca de agua/licencia pendiente; QA visual desplegado y revisión de medios de otras partes.
+
+
+## MAN-UX-RECEPTION-IMG-009F — formato de orden de trabajo
+- **Estado:** auditoría completada; integración automatizada pendiente.
+- **Fuente:** image12/image13 duplicadas exactamente; publicar una sola copia.
+- **Ubicación:** M3 §4, tras la infografía de recepción y antes de §5.
+- **Criterio:** WebP optimizado, CSS responsive, legibilidad de campos, comparación inversa, alt y referencia única.
+- **Plan:** documentos/gestion/Plan_implementacion_UX061.md.

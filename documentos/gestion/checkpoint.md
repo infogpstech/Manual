@@ -1,3 +1,10 @@
+### MAN-CP-UX-RECEPTION-IMG-009F-START — auditoría de formato de orden de trabajo
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 9efb21c8135b816c19e2a03379eaaafc2a365b81.
+- Parte II image12.png e image13.png son duplicados exactos (1294×1112; SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8). El contenido es un formato anotado de orden de trabajo para recepción del vehículo.
+- El recurso no tiene equivalente directo identificado en los assets web actuales. Su ubicación funcional es M3 §4, después de la infografía de recepción y antes de §5.
+- Respaldo M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+- Siguiente: publicar una sola copia WebP optimizada, validar referencia/alt/responsividad y registrar commit/checkpoint.
+
 ### MAN-CP-UX-RECEPTION-IMG-009E-CLOSE — recursos vectoriales confirmados
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 48af679c1223a6dda15f52b7ead14c3d9a0eeb35.

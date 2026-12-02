@@ -835,3 +835,5 @@
 | 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX060.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009E-CLOSE | Se registra commit funcional 48af679c1223a6dda15f52b7ead14c3d9a0eeb35 y GitHub Actions SUCCESS; WMF/EMF image18/image21 quedan convertidos e integrados en M3 §6. |
 
 | 2026-12-02 | checkpoint.md, Auditoría.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009E-METADATA | Se corrigen dimensiones, tamaños y SHA-256 de los dos WebP WMF/EMF con los valores exactos registrados en el run de integración. |
+
+| 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_imagenes_vectoriales_m3.py, scripts/integrar_formato_orden_trabajo_m3.py, Plan_implementacion_UX061.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F-START | Se audita el formato de orden de trabajo image12/image13 (duplicado exacto) y se prepara una sola integración en M3 §4. |
