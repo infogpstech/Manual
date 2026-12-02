@@ -1610,3 +1610,10 @@
 - Auditoría DOM M1–M10 completada: 97 figuras; 14 hijas directas de .text-block, 6 anidadas y 77 fuera de esos bloques.
 - Hallazgo delimitado: figura del multímetro M5 seguida de leyenda en cursiva; se prepara una guarda para mantenerla en bloque.
 - No se modifica main; la fase inicia con auditoría y respaldo de image-layout.js antes de la corrección.
+
+
+### MAN-CP-MAN-UX-IMG-FLOW-003-IMPLEMENT
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Se implementó la guarda de leyenda adyacente en image-layout.js; el blob de respaldo exacto es d645db8af11fbcfd521971dc37901199414f2400.
+- node --check PASS; harness DOM 6/6 PASS; Code Review estático sin bloqueantes.
+- El commit funcional/documental de esta etapa se registrará en el checkpoint de cierre inmediato. QA visual real permanece pendiente.

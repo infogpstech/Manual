@@ -59,8 +59,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const next = figure.nextElementSibling;
       const paragraphContext = previous && next &&
         previous.tagName === "P" && next.tagName === "P";
+      const hasAdjacentCaption = [previous, next].some(sibling =>
+        sibling && sibling.tagName === "P" && sibling.querySelector("em")
+      );
 
-      if (ratio !== null && ratio < 1.25 && paragraphContext) {
+      if (ratio !== null && ratio < 1.25 && paragraphContext && !hasAdjacentCaption) {
         const side = parent.dataset.figureSide || "left";
         figure.classList.add("figure-float", side === "left" ? "figure-float-left" : "figure-float-right");
         parent.dataset.figureSide = side === "left" ? "right" : "left";

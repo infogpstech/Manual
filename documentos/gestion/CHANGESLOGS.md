@@ -1069,3 +1069,11 @@
 - Se detectó un caso en M5: la figura del multímetro está entre el párrafo descriptivo y una leyenda en cursiva; el algoritmo actual podía hacerla flotar y separar visualmente la leyenda.
 - Se delimita una guarda JS para conservar en bloque las figuras con leyendas adyacentes. Sin cambios funcionales en esta fase de auditoría.
 - QA de navegador responsive sigue pendiente.
+
+
+## 2026-12-02 — MAN-UX-IMG-FLOW-003: asociación de figuras y leyendas
+- Archivo: assets/js/image-layout.js.
+- Se evita que una imagen vertical/cuadrada flote cuando el párrafo hermano inmediato anterior o posterior contiene EM, manteniendo la leyenda visualmente asociada.
+- Respaldo exacto por blob SHA d645db8af11fbcfd521971dc37901199414f2400; cambio acotado a una guarda JS.
+- node --check y harness DOM 6/6 PASS. Code Review estático sin bloqueantes.
+- QA visual responsive real pendiente; no se declara cierre visual.

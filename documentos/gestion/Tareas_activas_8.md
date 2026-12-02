@@ -7,3 +7,13 @@
 - Plan: documentos/gestion/Plan_implementacion_UX100.md.
 - Alcance de implementación: detectar un EM en el párrafo hermano inmediato anterior o posterior y mantener la figura en bloque. No cambiar HTML, texto, assets, orden DOM ni CSS.
 - Pendiente: respaldo SHA del JS, implementación, pruebas Node/harness, Code Review, comparación y QA visual real responsive. No cerrar la tarea antes de la validación visual.
+
+
+## Resultado de implementación — MAN-UX-IMG-FLOW-003 / UX100 (2026-12-02)
+- Se inspeccionaron las 97 figuras y se corrigió el único caso candidato a float con leyenda adyacente: m5_multimetro_digital.svg.
+- image-layout.js ahora detecta un elemento EM en el párrafo hermano inmediato anterior o posterior; la figura queda en bloque mediante figure-block-context.
+- No se modificaron HTML, CSS, texto, assets, rutas ni orden DOM.
+- Respaldo exacto: blob SHA d645db8af11fbcfd521971dc37901199414f2400.
+- Pruebas: node --check PASS; harness DOM 6/6 PASS para leyenda, float sin leyenda, imagen horizontal, dimensiones desconocidas, contexto lista/heading y secuencia.
+- Code Review estático: 0 blocking, 0 non-blocking; heurística conservadora documentada.
+- **Pendiente:** QA visual real desktop/tablet/móvil; revisar que la leyenda permanezca junto a la imagen en navegador. No cerrar la tarea hasta ejecutar esa prueba.

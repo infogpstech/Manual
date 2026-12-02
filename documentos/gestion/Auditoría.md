@@ -3995,3 +3995,15 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Hallazgos no bloqueantes: M3 incluye seis figuras directas y seis anidadas; sus contextos inmediatos incluyen listas, encabezados y contenedores, por lo que no cumplen la guarda de float. M6 figura entre párrafo y lista; M7 las dos figuras directas aparecen junto a listas/párrafos o encabezado. No se identificó otra candidata por el patrón estricto actual.
 - Riesgo residual: inspección estática; no verifica renderizado calculado ni viewports. No se declara QA visual.
 - Acción delimitada: añadir una guarda para reconocer un párrafo de leyenda adyacente con EM y mantener la figura en bloque. No mover nodos ni alterar texto, rutas, orden DOM o CSS.
+
+
+## MAN-UX-IMG-FLOW-003 — implementación de guarda para leyendas (2026-12-02)
+
+- **Archivo:** assets/js/image-layout.js.
+- **Cambio:** se identifica un párrafo hermano inmediato anterior o posterior que contenga un elemento EM. Cuando existe, la figura no recibe float y se clasifica como figure-block-context.
+- **Alcance:** una única guarda y una condición ampliada; no se modifica HTML, CSS, texto, assets, rutas, orden DOM ni breakpoints.
+- **Respaldo exacto:** blob SHA d645db8af11fbcfd521971dc37901199414f2400; coincide con el blob de la versión previa de image-layout.js.
+- **Pruebas:** node --check PASS; harness DOM 6/6 PASS (leyenda, float normal, horizontal, dimensiones desconocidas, lista/heading y secuencia).
+- **Comparación:** cambio localizado a 172 caracteres añadidos; sin eliminaciones funcionales ni cambios en otros archivos de código.
+- **Code Review:** Blocking 0; Non-blocking 0 en el diff. La heurística es conservadora: cualquier párrafo adyacente con EM bloquea el float, incluso si el énfasis no fuera una leyenda. No cambia la semántica ni el contenido.
+- **Pendiente:** QA visual real en desktop/tablet/móvil y revisión del renderizado de la figura/leyenda en M5. La tarea permanece abierta hasta esa validación.
