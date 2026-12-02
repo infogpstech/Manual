@@ -3187,3 +3187,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-TOOLS-IMG-001-RETRY — precondición de reubicación
 - Run 46797573520: los pasos previos PASS; script M5 bloqueó erróneamente porque detectó _4/_5 en su ubicación original, en lugar de reconocer que debía moverlos. No se produjo commit funcional ni cambios de HTML.
 - Se ajusta la guarda para bloquear solo una integración parcial (nuevo pelacables o alt de crimpadora ya corregido) y permitir los bloques antiguos en el grupo inicial.
+
+
+### MAN-UX-IMG-RECOVERY-002 — lista de imágenes y extractor local
+- **Archivos nuevos:** `documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md` y `scripts/extraer_imagenes_fuentes_local.py`.
+- **Evidencia de origen:** Actions run 46874465522 SUCCESS. Se procesó el PDF de 115 páginas: 302 imágenes incrustadas y 24 páginas renderizadas como fallback; siete DOCX: 223 medios auditados; 549 filas de inventario y 0 errores bloqueantes.
+- **Pendientes de cotejo visual:** Parte I image7; Parte II image16; Parte V image4/image18/image23 (diagramas de relé diferentes), image5/image6/image7, image15/image16/image17 y image31.
+- **No solicitar de nuevo:** Parte I image14 ya tiene cobertura; Parte I image13 tiene marca de agua y fue sustituida por ilustración SVG original en M5; medios ya integrados en M3/M5/M7 se reutilizan.
+- **PDF fallback:** 24 páginas sin objeto raster independiente cuentan con PNG completo; solo se requiere recorte manual si se necesita aislar una figura.
+- **Riesgo:** los esquemas de relé, fusibles y CDI no son instrucciones universales; no publicar ni asignar sin identificar aplicación y validar con documentación OEM.
+- **Limitación:** el script local nuevo requiere ejecución en el equipo del usuario para validar dependencias/entorno; PyMuPDF es necesario para PDF. El bypass CRC reproduce la compatibilidad histórica de los DOCX del repositorio.
