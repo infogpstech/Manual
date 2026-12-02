@@ -1470,3 +1470,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de changelog registrado: `3f49a4cf7be0cbf3903856017d2cb7d9cf811925`.
 - Verificación estructural estática cerrada; reordenamiento editorial M4/M5/M6 y QA navegador permanecen pendientes.
+
+
+### MAN-CP-MAN-UX-PARTV-IMG-006C-RECONCILE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de tareas registrado: `93a7cb4688e88c05334dd89ed31a0d8ac5a08155`.
+- M7 conserva WebP de secuencia y testigo de motor; PNG individuales cierre/apertura ya integrados. Actions/Pages históricos SUCCESS; QA visual actual pendiente.
