@@ -149,7 +149,7 @@ def extract_pdf(path, rows, seen):
     print(f"PDF {path.name}: {len(doc)} páginas procesadas")
 
 
-def audit_docx(rows, path):
+def audit_docx(rows, path, docx_seen):
     media_dir = DOCX_MEDIA / (path.name + "_media")
     if not media_dir.is_dir():
         add(rows, path.name, "DOCX_MEDIA", "", "Documento Word", "", "", b"",
@@ -174,8 +174,20 @@ def audit_docx(rows, path):
         except Exception as exc:
             state = "ERROR_VALIDACION"
             print(f"WARN DOCX {path.name} {file.name}: {exc}")
+        key = visual_digest(data)
+        if key in docx_seen:
+            canonical = Path(docx_seen[key])
+            report_data = canonical.read_bytes()
+            report_ext = canonical.suffix.lower().lstrip(".") or ext
+            report_path = str(canonical)
+            state = "DUPLICADO_REUTILIZADO"
+        else:
+            docx_seen[key] = str(file)
+            report_data = data
+            report_ext = ext
+            report_path = str(file)
         add(rows, path.name, "DOCX_MEDIA", "", "Ver docx_image_context.tsv para párrafo/tabla",
-            str(file), ext, data, state)
+            report_path, report_ext, report_data, state)
 
 
 def main():
@@ -185,6 +197,7 @@ def main():
     # Indexar primero los medios Word: el PDF es la compilación del mismo manual.
     # Las imágenes PDF visualmente idénticas reutilizan la copia DOCX ya extraída.
     seen = {}
+    docx_seen = {}
     for docx_path in sorted(ROOT.glob("*.docx")):
         media_dir = DOCX_MEDIA / (docx_path.name + "_media")
         if media_dir.is_dir():
@@ -205,7 +218,7 @@ def main():
                     "ERROR_DOCUMENTO", f"Revisar PDF completo; si no puede recuperarse, subir imagen como {safe_name(path.stem)}_pNNN_imgNN.png")
                 print(f"WARN PDF {path.name}: {type(exc).__name__}: {exc}")
         elif path.suffix.lower() == ".docx":
-            audit_docx(rows, path)
+            audit_docx(rows, path, docx_seen)
     with REPORT.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
