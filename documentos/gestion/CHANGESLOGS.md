@@ -1262,3 +1262,10 @@
 - Se valida el mockup reorganizado: 27/27 imágenes informativas, rutas existentes, alt completos, IDs únicos y responsive declarado.
 - Se mantienen «Uso correcto» y «Precauciones» como etiquetas repetidas intencionalmente por herramienta.
 - Code Review estático PASS; sin cambios en el módulo productivo. QA navegador pendiente.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: verificación de mockups M6/M7
+- M6: 1/1 imagen informativa cubierta; M7: 11/11.
+- Rutas válidas, alt completos, IDs/títulos únicos y responsive declarado en ambas maquetas.
+- Code Review estático PASS; sin cambios de producción. Procedimientos eléctricos P0 de M7 siguen bloqueados. QA navegador pendiente.

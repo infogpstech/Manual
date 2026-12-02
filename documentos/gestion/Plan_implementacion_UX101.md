@@ -91,3 +91,10 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 ## Actualización — M5 revisión estática (2026-12-02)
 - Mockup M5 reorganizado y verificado: 27/27 imágenes informativas, alt completos, IDs únicos, rutas presentes y responsive declarado.
 - Las etiquetas «Uso correcto» y «Precauciones» son patrones repetidos intencionales por herramienta. Code Review estático PASS; QA navegador pendiente.
+
+
+
+## Actualización — verificación M6/M7 (2026-12-02)
+- M6: 1/1 imagen informativa cubierta por el mockup.
+- M7: 11/11 imágenes informativas cubiertas.
+- Ambos mockups: rutas válidas, alt completos, IDs/títulos únicos y responsive declarado. Code Review estático PASS; QA navegador pendiente y procedimientos P0 de M7 sin cambios.

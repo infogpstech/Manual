@@ -2119,3 +2119,12 @@
 - Verificación: 27/27 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs duplicados, 0 rutas inexistentes y CSS responsive presente.
 - «Uso correcto»/«Precauciones» son repeticiones deliberadas por herramienta; se conservan. Code Review estático PASS. QA navegador pendiente.
 - Siguiente: verificar M6/M7 y revisar estructura M9/M10.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M6-M7-MOCKUP-VERIFY
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `33fd8e8bf572150e6e0bc1e11af4d5baeaed57ee`.
+- M6 mockup: 1/1 imagen informativa; M7 mockup: 11/11.
+- Ambos: 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, rutas válidas y responsive presente.
+- Code Review estático PASS. No se modifica HTML productivo ni contenido eléctrico. Bloqueos P0 M7 continúan.
+- Siguiente: cierre de revisión estática de M1–M10 y preparación de QA de navegador autorizado.

@@ -201,3 +201,10 @@
 - Cobertura estática: 27/27 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs duplicados y rutas existentes.
 - «Uso correcto» y «Precauciones» se conservan como patrón paralelo por herramienta; no se consideran duplicados editoriales.
 - CSS responsive presente; Code Review estático PASS. M5 productivo e instrucciones técnicas sin cambios. QA navegador pendiente.
+
+
+
+### MAN-UX-EDITORIAL-001 — M6/M7 verificación final de mockups
+- **M6:** 1/1 imagen informativa; 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, ruta válida y responsive presente.
+- **M7:** 11/11 imágenes informativas; 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, rutas válidas y responsive presente.
+- Code Review estático PASS. Sin cambios en módulos productivos ni procedimientos eléctricos. La prueba invasiva de corte permanece bloqueada P0. QA navegador pendiente.

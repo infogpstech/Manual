@@ -4357,3 +4357,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - IDs duplicados: 0. Las repeticiones de «Uso correcto» y «Precauciones» permanecen como subtítulos paralelos de cada herramienta y no son redundancia semántica.
 - Los encabezados genéricos «Recurso preventivo 1–14» y duplicados de protección/prevención fueron retirados en la reorganización anterior.
 - CSS responsive presente. Code Review estático: PASS; sin cambios en M5 productivo ni en instrucciones técnicas. QA de navegador pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — Code Review y verificación de mockups M6/M7 (2026-12-02)
+- M6: módulo blob `e7bf2f0c0cfbed71edb98d7424b4f8d871d2cf18`; mockup blob `3b5856cf9b59b464354563de8866de4cfa83d73c`. Cobertura 1/1 imagen informativa, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, ruta existente y responsive presente.
+- M7: módulo blob `09ceea65610b0c8a432665f7a461b53d7e1dff8c`; mockup blob `5286da630ca33d4a5debc92c864fe50a4c962324`. Cobertura 11/11 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, rutas existentes y responsive presente.
+- Code Review estático de ambos mockups: PASS. No se modifica contenido productivo ni procedimientos eléctricos. La prueba invasiva de corte y los métodos de relé/motocicleta de M7 siguen bloqueados P0. QA de navegador pendiente.
