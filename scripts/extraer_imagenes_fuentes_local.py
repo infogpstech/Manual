@@ -18,6 +18,10 @@ import re
 import sys
 import zipfile
 import xml.etree.ElementTree as ET
+
+# Las fuentes DOCX del proyecto presentan CRC históricos incorrectos en algunos medios.
+# Se replica el mismo bypass del extractor/mapeador del repositorio para poder leerlos.
+zipfile.ZipExtFile._update_crc = lambda self, data: None
 from pathlib import Path
 
 try:
