@@ -1,3 +1,10 @@
+### MAN-UX-PARTV-IMG-006B-RETRY-CRC — incidencia del mapa DOCX
+- Run 46870198451: el paso de mapeo ejecutó el script, pero las siete fuentes DOCX fallaron con BadZipFile: Bad CRC-32 al leer el primer medio. El TSV resultó con cero referencias; no es un resultado válido de auditoría.
+- El workflow de extracción ya aplica zipfile.ZipExtFile._update_crc = lambda self, data: None por esta inconsistencia conocida. El script nuevo debe replicar ese comportamiento antes de abrir archivos. No modificar las fuentes.
+
+### MAN-UX-TOOLS-IMG-001-IDEMPOTENCY — incidencia de reejecución
+- Run 46870198451: el integrador M5 detectó BLOCK5_NEW y NEW_WIRE ya presentes y abortó con «la reorganización ... ya existe parcialmente», aunque la integración funcional estaba completa en el commit anterior.
+- Se requiere reconocer el estado final exacto como éxito idempotente, verificar cantidades/referencias/alt y omitir escrituras; mantener bloqueo si el estado es solo parcial o inconsistente.
 ### MAN-UX-PARTV-IMG-006B — implementación del mapa de contexto DOCX
 - Se crea scripts/mapear_imagenes_docx.py y se conecta al workflow de extracción antes de las integraciones.
 - El script resuelve relaciones internas a:blip/v:imagedata, conserva orden de párrafos/tablas, recoge texto de contexto, alt, tamaño y SHA-256 y escribe extraccion/docx_image_context.tsv.

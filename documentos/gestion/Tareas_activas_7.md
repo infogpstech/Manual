@@ -40,3 +40,16 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - TSV incluye documento, párrafo/tabla, medio, alt, contexto anterior/actual/siguiente, bytes, SHA-256 y estado.
 - **Pruebas:** py_compile PASS; DOCX sintético inline + tabla PASS; hash y contexto verificados.
 - **Pendiente:** revisar el artifact real y usar el mapa para asignar las imágenes de Parte V.
+
+
+## MAN-UX-PARTV-IMG-006B-RETRY-CRC — tolerar CRC histórico de DOCX
+- **Estado:** causa identificada; respaldo completado; corrección pendiente.
+- Run 46870198451 produjo BadZipFile: Bad CRC-32 en medios de las siete fuentes; el TSV quedó vacío y no es válido.
+- El extractor previo ya desactiva esa comprobación por la anomalía existente. Replicar el bypass en el nuevo script sin modificar fuentes.
+- **Plan:** documentos/gestion/Plan_implementacion_UX066.md.
+
+## MAN-UX-TOOLS-IMG-001-IDEMPOTENCY — reejecución segura del integrador M5
+- **Estado:** causa identificada; respaldo completado; corrección pendiente.
+- Run 46870198451 abortó porque el script confundió el estado final ya integrado con un estado parcial.
+- Reconocer el estado final completo y validado como éxito sin cambios; bloquear únicamente estados parciales o inconsistentes.
+- **Plan:** documentos/gestion/Plan_implementacion_UX067.md.

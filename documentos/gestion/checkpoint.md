@@ -1,3 +1,17 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006B-RETRY-CRC-START — corregir CRC de DOCX
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a3f5053df8c938dee1b4cf9a64433082c3792471.
+- Run 46870198451: extracción y paso de mapeo se ejecutan, pero ZipFile lanza Bad CRC-32 al leer medios. El workflow de extracción ya desactiva la verificación CRC por una anomalía conocida de las fuentes; el script nuevo debe usar el mismo comportamiento para poder leer los XML/media.
+- Respaldo exacto del script creado en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006B/scripts__mapear_imagenes_docx.py.
+- Alcance: importar zipfile y aplicar el mismo bypass CRC existente antes de abrir DOCX. No modificar los archivos fuente.
+- Siguiente: repetir pruebas sintéticas y Actions; comprobar que el TSV real contiene referencias.
+
+### MAN-CP-MAN-UX-TOOLS-IMG-001-IDEMPOTENCY-START — corregir reejecución del integrador M5
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a3f5053df8c938dee1b4cf9a64433082c3792471.
+- Run 46870198451: el workflow llega al integrador M5 y falla porque el script trata el estado completamente integrado como una integración parcial.
+- Respaldo exacto del script creado en documentos/gestion/respaldo/2026-12-02_MAN-UX-TOOLS-IMG-001-IDEMPOTENCY/scripts__integrar_herramientas_m5.py.
+- Alcance: validar el estado final completo y salir con éxito sin crear commit cuando ya están presentes exactamente una vez la imagen nueva, cutter, crimpadora corregida y grupo restante. Mantener bloqueo para estados parciales o inconsistentes.
+- Siguiente: probar estado original, estado final y estado parcial sintéticos; reejecutar Actions.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006B-IMPLEMENT — mapa de contexto DOCX incorporado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Se añade scripts/mapear_imagenes_docx.py y un paso del workflow antes de las integraciones; el TSV queda dentro del artifact temporal.
