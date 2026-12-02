@@ -868,3 +868,6 @@
 
 
 | 2026-12-02 | scripts/extraer_imagenes_fuentes_local.py, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md | MAN-UX-IMG-RECOVERY-002-REVIEW | Se incorpora bypass CRC histórico para DOCX, lectura de imágenes referenciadas dentro de tablas y corrección de enlaces/contextos/nombres de entrega. Se registra revisión estática; prueba local pendiente. |
+
+
+| 2026-12-02 | scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md, documentos/gestion/Plan_implementacion_UX074.md, checkpoint.md, Auditoría.md, Tareas_activas_7.md | MAN-UX-IMG-RECOVERY-003 | Se añaden instrucciones completas al MD de pendientes y deduplicación visual RGBA entre PDF/DOCX y dentro de las fuentes. Se identifican seis coincidencias cruzadas, 45 repeticiones PDF y 26 DOCX. Validación Actions 46877648153 en curso. |
