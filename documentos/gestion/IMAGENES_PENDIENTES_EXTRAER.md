@@ -3,17 +3,19 @@
 **Proyecto:** Manual  
 **Rama de trabajo:** `redesign/manual-ux-2026-11-30`  
 **Última revisión de fuentes:** 2026-12-02  
-**Workflow de extracción:** [GitHub Actions #24](https://github.com/infogpstech/Manual/actions/runs/46874465522) · [artefacto fuentes-extraidas](https://github.com/infogpstech/Manual/actions/runs/46874465522/artifacts/15600042396)
+**Workflow de extracción deduplicada:** [GitHub Actions #25 — SUCCESS](https://github.com/infogpstech/Manual/actions/runs/46877648153) · [artefacto fuentes-extraidas](https://github.com/infogpstech/Manual/actions/runs/46877648153/artifacts/15602221680)
 
 ## Resultado de la extracción automática
 
 La última ejecución procesó el PDF de 115 páginas y las siete fuentes DOCX:
 
-- La primera extracción de referencia recuperó 302 imágenes incrustadas del PDF, 24 páginas completas como alternativa y auditó 223 medios DOCX.
-- Al comparar los archivos extraídos, se detectaron **6 imágenes visualmente idénticas entre el PDF y los DOCX**, **45 repeticiones dentro del PDF** y **26 repeticiones internas en los DOCX**.
+- La extracción inicial encontró 302 apariciones de imágenes incrustadas en el PDF, 24 páginas completas como alternativa y 223 medios DOCX auditados.
+- La segunda ejecución deduplicada conservó **251 archivos de imagen únicos procedentes del PDF**, registró **51 apariciones repetidas** (45 reutilizaciones internas del PDF y 6 coincidencias con Word) y mantuvo las 24 páginas completas de contexto.
+- Se detectaron **26 repeticiones internas en los medios Word**; el extractor local también las consolida, mientras que el pipeline conserva los archivos Word originales para no romper las referencias imageN utilizadas por los integradores.
 - La comparación visual normaliza las imágenes a píxeles RGBA; por eso detecta duplicados aunque PDF y Word almacenen el mismo gráfico con codificaciones PNG/JPEG distintas.
-- La extracción inicial no tuvo errores bloqueantes. Se está actualizando el flujo para no guardar de nuevo las imágenes PDF que ya existen en Word ni repetir imágenes dentro del PDF.
-- Los originales WMF/EMF y otros formatos especiales se conservan sin conversión destructiva.
+- La ejecución deduplicada [#25](https://github.com/infogpstech/Manual/actions/runs/46877648153) terminó **SUCCESS**, con 549 filas de inventario y 0 errores.
+- Comprobación del artefacto: 251 archivos PDF físicamente guardados; 51 filas PDF apuntan a una copia ya existente; ninguna imagen del directorio PDF coincide visualmente con los medios DOCX. Los 6 duplicados cruzados se refieren a los archivos Word originales.
+- Los originales WMF/EMF y otros formatos especiales se conservan sin conversión destructiva. La ejecución de prueba del script local está en curso en Actions.
 
 **No hay fallos de extracción que requieran una subida manual obligatoria.** La lista siguiente identifica recursos cuya inspección visual o confirmación sigue pendiente. Los recursos ya recuperados no deben extraerse ni subirse de nuevo; las copias repetidas se referencian mediante el inventario.
 
@@ -39,7 +41,7 @@ Las seis coincidencias entre formatos son:
 | PDF p. 72, imagen xref 610 | Parte V `image29.png` |
 | PDF p. 85, imagen xref 698 | Parte VI `image25.png` |
 
-**Decisión:** conservar como referencia principal el medio original del DOCX y no volver a guardar una segunda copia desde el PDF. Las 45 repeticiones internas del PDF también deben apuntar a una sola copia física. El inventario conserva una fila por aparición para no perder la página ni el contexto donde se utiliza.
+**Decisión:** conservar como referencia principal el medio original del DOCX y no volver a guardar una segunda copia desde el PDF. Las 45 repeticiones internas del PDF también deben apuntar a una sola copia física. El artefacto #25 confirma 251 archivos PDF guardados y 51 referencias de reutilización, con cero duplicados visuales restantes entre el directorio PDF y los medios Word. El inventario conserva una fila por aparición para no perder la página ni el contexto donde se utiliza. El pipeline mantiene los 214 medios raster de Word originales, incluidos sus 26 duplicados internos, porque otras etapas del proyecto usan sus nombres imageN; el script local, en cambio, genera una salida consolidada sin duplicar físicamente esos archivos.
 
 Las 26 repeticiones internas de los DOCX corresponden a archivos de medios duplicados dentro de las propias fuentes Word. Se mantienen intactos los documentos originales; el extractor local las consolida en su salida y registra cada aparición como `DUPLICADO_REUTILIZADO`.
 
