@@ -114,3 +114,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Workflow:** 46791508512 SUCCESS.
 - **Verificación GitHub:** asset WebP existe y M3 tiene una sola referencia con alt descriptivo.
 - **Estado:** infografía image16 publicada en la rama de trabajo. La tarea global de matriz visual permanece abierta por image17, multímetro autorizado y cotejo de recursos restantes; QA Pages responsive/teclado pendiente.
+
+
+## MAN-UX-IMG-MATRIX-004D — identificar y ubicar image17
+- **Estado:** auditoría y respaldo completados; integración en curso.
+- **Hallazgo:** la fuente image17 es una infografía vertical de inspección interior. El recurso web con sufijo _17 es una fotografía panorámica del tablero, no la misma imagen.
+- **Alcance:** añadir la infografía como nuevo asset M3 sección 5; conservar la fotografía existente.
+- **Respaldo:** M3 blob 76706eae96505d6960956ca0259583ff071d00f6; CSS blob ae70cabb782335060e7dd8def30f897cfd3e06e1.
+- **Plan:** documentos/gestion/Plan_implementacion_UX057.md.

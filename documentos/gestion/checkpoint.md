@@ -1,3 +1,11 @@
+### MAN-CP-UX-IMG-MATRIX-004D-START — auditoría de image17 y nuevo recurso M3
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 369ab7529c2472fecfba4ac18b5ef430d8e74ef7.
+- Se inspecciona Parte II image17.png (2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a). Es la infografía «Procedimiento obligatorio de inspección visual interna al recibir el vehículo».
+- Se compara con assets/images/m1_inspeccion_de_vehiculo_17.png (640×287; fotografía panorámica del tablero). No son equivalentes; el asset existente se conserva.
+- M3 §5 ya contiene componentes, pertenencias del cliente y evidencia fotográfica; se audita su ubicación para añadir la infografía después del bloque textual y antes de §6.
+- Respaldo exacto M3 blob 76706eae96505d6960956ca0259583ff071d00f6; CSS blob ae70cabb782335060e7dd8def30f897cfd3e06e1.
+- Siguiente: generar WebP 1200×1600, insertar con CSS dedicado, comparar inversamente y registrar commit/checkpoint.
+
 ### MAN-CP-UX-IMG-MATRIX-004C-CLOSE — commit funcional confirmado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: b92122d4f21f9e8a18b24aae8fb183c7765a3a4e.

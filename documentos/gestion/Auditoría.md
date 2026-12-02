@@ -2924,3 +2924,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Commit contiene exactamente M3 (+3 líneas), CSS (+4 líneas), WebP nuevo y los registros de auditoría/gestión/plan/checkpoint. Comparación inversa exacta registrada por el script; no se alteró el texto ni la lista fuente.
 - Comparación rama vs main: 968 ahead / 1 behind; rama base protegida sin escrituras.
 - Estado: implementación visual completada; despliegue Pages y QA real móvil/escritorio pendientes.
+
+
+### MAN-UX-IMG-MATRIX-004D — auditoría de image17
+- Fuente Parte II image17.png (2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a) es una infografía de inspección visual interna.
+- El archivo existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica de tablero (640×287), por lo que no corresponde a la fuente. Se conserva.
+- La sección M3 §5 ya incluye los tres bloques textuales que resume la infografía; se insertará tras el bloque y antes de §6.
+- Respaldo M3 blob 76706eae96505d6960956ca0259583ff071d00f6; CSS blob ae70cabb782335060e7dd8def30f897cfd3e06e1.

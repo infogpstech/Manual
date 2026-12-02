@@ -4,23 +4,40 @@ from PIL import Image
 import hashlib, subprocess, os
 
 ROOT = Path(".")
-MEDIA = ROOT / "extraccion/Manual Borrador_parte II.docx_media/image16.png"
-ASSET = ROOT / "assets/images/m3_aseguramiento_area_trabajo.webp"
+MEDIA16 = ROOT / "extraccion/Manual Borrador_parte II.docx_media/image16.png"
+MEDIA17 = ROOT / "extraccion/Manual Borrador_parte II.docx_media/image17.png"
+ASSET16 = ROOT / "assets/images/m3_aseguramiento_area_trabajo.webp"
+ASSET17 = ROOT / "assets/images/m3_protocolo_inspeccion_visual_interior.webp"
 HTML = ROOT / "modulos/modulo3.html"
 CSS = ROOT / "assets/css/style.css"
-EXPECTED_SOURCE_SHA = "61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad"
-ALT = ("Infografía de cinco verificaciones para asegurar el área de trabajo: vehículo estacionado, "
-       "apertura completa de puertas, zona sin tránsito de personas, ausencia de reparaciones, "
-       "lavado o instalación de accesorios simultáneos y capacidad de encendido.")
-INSERT = (
+SHA16 = "61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad"
+SHA16_WEBP = "c2e9c2c1fbafffafeaf2a20bde0c33879429b3ce042443ec21c9acb83389da13"
+SHA17 = "95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a"
+ALT16 = ("Infografía de cinco verificaciones para asegurar el área de trabajo: vehículo estacionado, "
+         "apertura completa de puertas, zona sin tránsito de personas, ausencia de reparaciones, "
+         "lavado o instalación de accesorios simultáneos y capacidad de encendido.")
+ALT17 = ("Infografía del protocolo obligatorio de inspección visual interna del vehículo: componentes "
+         "a revisar, pertenencias del cliente y registro fotográfico de daños o faltantes.")
+INSERT16 = (
     '      <div class="img-container img-area-aseguramiento">\n'
-    '       <img src="../assets/images/m3_aseguramiento_area_trabajo.webp" alt="' + ALT + '"/>\n'
+    '       <img src="../assets/images/m3_aseguramiento_area_trabajo.webp" alt="' + ALT16 + '"/>\n'
     '      </div>\n'
 )
-ANCHOR = '      </ul>\n      <h2  id="m3-aproximacion-cliente"'
-CSS_RULE = (
+ANCHOR16 = '      </ul>\n      <h2  id="m3-aproximacion-cliente"'
+RULE16 = (
     '\n\n/* MAN-UX-IMG-MATRIX-004C — infografía de aseguramiento del área de trabajo M3 */\n'
     '.img-container.img-area-aseguramiento img{display:block;width:100%;max-width:680px;'
+    'max-height:none;height:auto;object-fit:contain;margin:0 auto}\n'
+)
+INSERT17 = (
+    '      <div class="img-container img-protocolo-inspeccion-visual">\n'
+    '       <img src="../assets/images/m3_protocolo_inspeccion_visual_interior.webp" alt="' + ALT17 + '"/>\n'
+    '      </div>\n'
+)
+ANCHOR17 = '      </div>\n      <h2  id="m3-procedimiento-estandar-inspeccion"'
+RULE17 = (
+    '\n\n/* MAN-UX-IMG-MATRIX-004D — infografía del protocolo de inspección visual interior M3 */\n'
+    '.img-container.img-protocolo-inspeccion-visual img{display:block;width:100%;max-width:680px;'
     'max-height:none;height:auto;object-fit:contain;margin:0 auto}\n'
 )
 
@@ -33,112 +50,123 @@ def record(path, text):
     old = p.read_text(encoding="utf-8")
     p.write_text(text + old, encoding="utf-8")
 
-if not MEDIA.is_file():
-    raise SystemExit("BLOCKING: no se encontró el medio extraído image16.png")
-source_bytes = MEDIA.read_bytes()
-source_sha = hashlib.sha256(source_bytes).hexdigest()
-if source_sha != EXPECTED_SOURCE_SHA:
-    raise SystemExit("BLOCKING: el SHA-256 de image16 no coincide con la extracción auditada")
+for path in (MEDIA16, MEDIA17):
+    if not path.is_file():
+        raise SystemExit("BLOCKING: falta un medio DOCX extraído: " + str(path))
+sha16 = hashlib.sha256(MEDIA16.read_bytes()).hexdigest()
+sha17 = hashlib.sha256(MEDIA17.read_bytes()).hexdigest()
+if sha16 != SHA16 or sha17 != SHA17:
+    raise SystemExit("BLOCKING: hash de medio fuente distinto al auditado")
+if not ASSET16.is_file() or hashlib.sha256(ASSET16.read_bytes()).hexdigest() != SHA16_WEBP:
+    raise SystemExit("BLOCKING: el asset image16 ya publicado no coincide con su hash")
 
 original_html = git_show("modulos/modulo3.html")
 html = original_html
-if INSERT.strip() not in html:
-    if html.count(ANCHOR) != 1:
-        raise SystemExit("BLOCKING: ancla de inserción de M3 ausente o duplicada")
-    html = html.replace(ANCHOR, '      </ul>' + chr(10) + INSERT + '      <h2  id="m3-aproximacion-cliente"', 1)
-if INSERT not in original_html and html.replace(INSERT, "") != original_html:
-    raise SystemExit("BLOCKING: el diff HTML contiene cambios fuera de la inserción de la infografía")
+if INSERT16 not in html:
+    if html.count(ANCHOR16) != 1:
+        raise SystemExit("BLOCKING: ancla de image16 ausente o duplicada")
+    html = html.replace(ANCHOR16, '      </ul>' + chr(10) + INSERT16 + '      <h2  id="m3-aproximacion-cliente"', 1)
+    if html.replace(INSERT16, "") != original_html:
+        raise SystemExit("BLOCKING: comparación inversa image16 no coincide")
+elif html.count(INSERT16) != 1:
+    raise SystemExit("BLOCKING: image16 está duplicada en M3")
+
+if INSERT17 not in html:
+    if html.count(ANCHOR17) != 1:
+        raise SystemExit("BLOCKING: ancla de image17 ausente o duplicada")
+    html = html.replace(ANCHOR17, '      </div>' + chr(10) + INSERT17 + '      <h2  id="m3-procedimiento-estandar-inspeccion"', 1)
+    if html.replace(INSERT17, "") != original_html:
+        raise SystemExit("BLOCKING: comparación inversa image17 no coincide")
+elif html.count(INSERT17) != 1:
+    raise SystemExit("BLOCKING: image17 está duplicada en M3")
 
 original_css = git_show("assets/css/style.css")
 css = original_css
-if CSS_RULE.strip() not in css:
-    css += CSS_RULE
-if css.replace(CSS_RULE, "") != original_css:
-    raise SystemExit("BLOCKING: el diff CSS contiene cambios fuera de la regla específica")
+for rule in (RULE16, RULE17):
+    if rule.strip() not in css:
+        css += rule
+    elif css.count(rule.strip()) != 1:
+        raise SystemExit("BLOCKING: regla CSS duplicada")
+if css.replace(RULE17, "") != original_css and RULE17.strip() not in original_css:
+    raise SystemExit("BLOCKING: diff CSS fuera de la regla image17")
+if RULE17.strip() not in original_css and css.replace(RULE17, "") != original_css:
+    raise SystemExit("BLOCKING: comparación inversa CSS image17 no coincide")
 
-ASSET.parent.mkdir(parents=True, exist_ok=True)
-with Image.open(MEDIA) as image:
-    if image.size != (1090, 1042):
-        raise SystemExit("BLOCKING: dimensiones fuente inesperadas")
-    image.convert("RGB").save(ASSET, "WEBP", quality=90, method=6)
-asset_bytes = ASSET.read_bytes()
-asset_sha = hashlib.sha256(asset_bytes).hexdigest()
-if not asset_bytes.startswith(b"RIFF") or asset_bytes[8:12] != b"WEBP":
-    raise SystemExit("BLOCKING: salida WebP inválida")
-if len(asset_bytes) > 250_000:
-    raise SystemExit("BLOCKING: el recurso optimizado supera 250 KB")
+with Image.open(MEDIA17) as image:
+    if image.size != (2398, 3198):
+        raise SystemExit("BLOCKING: dimensiones fuente image17 inesperadas")
+    image.thumbnail((1200, 1600), Image.Resampling.LANCZOS)
+    image.convert("RGB").save(ASSET17, "WEBP", quality=88, method=6)
+asset17 = ASSET17.read_bytes()
+asset17_sha = hashlib.sha256(asset17).hexdigest()
+if not asset17.startswith(b"RIFF") or asset17[8:12] != b"WEBP" or len(asset17) > 350_000:
+    raise SystemExit("BLOCKING: WebP image17 inválido o demasiado pesado")
 
 class Audit(HTMLParser):
     def __init__(self):
         super().__init__()
         self.ids = []
-        self.images = []
+        self.images = {}
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
         if "id" in d:
             self.ids.append(d["id"])
-        if tag == "img" and d.get("src") == "../assets/images/m3_aseguramiento_area_trabajo.webp":
-            self.images.append(d)
+        if tag == "img" and d.get("src"):
+            self.images.setdefault(d["src"], []).append(d)
 
 parser = Audit()
 parser.feed(html)
 if len(parser.ids) != len(set(parser.ids)):
     raise SystemExit("BLOCKING: IDs duplicados en M3")
-if len(parser.images) != 1 or parser.images[0].get("alt") != ALT:
-    raise SystemExit("BLOCKING: imagen ausente, duplicada o alt text incorrecto")
-if html.count("Vehículo correctamente estacionado") != 1 or html.count("Capacidad de encendido") != 1:
-    raise SystemExit("BLOCKING: se alteró la lista textual de verificaciones")
+for src, alt in (
+    ("../assets/images/m3_aseguramiento_area_trabajo.webp", ALT16),
+    ("../assets/images/m3_protocolo_inspeccion_visual_interior.webp", ALT17)
+):
+    if len(parser.images.get(src, [])) != 1 or parser.images[src][0].get("alt") != alt:
+        raise SystemExit("BLOCKING: referencia o alt text incorrecto: " + src)
+if html.count("../assets/images/m1_inspeccion_de_vehiculo_17.png") != 1:
+    raise SystemExit("BLOCKING: se alteró la fotografía de tablero existente; debe conservarse")
+if "Componentes a inspeccionar visualmente" not in html or "Pertenencias del cliente" not in html or "Registro obligatorio y evidencia fotográfica" not in html:
+    raise SystemExit("BLOCKING: falta contenido textual fuente de la sección 5")
 if css.count("{") != css.count("}"):
     raise SystemExit("BLOCKING: llaves CSS desbalanceadas")
-if not ASSET.is_file():
-    raise SystemExit("BLOCKING: archivo visual no generado")
 
 HTML.write_text(html, encoding="utf-8")
 CSS.write_text(css, encoding="utf-8")
 
-result = f"""### MAN-CP-UX-IMG-MATRIX-004C — infografía de aseguramiento publicada en M3
-- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
-- GitHub Actions run de extracción: 46790304439; run de integración: {os.environ.get('GITHUB_RUN_ID', 'n/d')}.
-- Se recupera Parte II image16.png (1090×1042; SHA-256 {source_sha}) y se coteja visualmente con PDF p.25: coincidencia de los cinco controles y fotografías.
-- Se publica assets/images/m3_aseguramiento_area_trabajo.webp ({len(asset_bytes)} bytes; SHA-256 {asset_sha}; WebP quality 90).
-- M3 inserta la infografía inmediatamente después de «Verificaciones previas del área de trabajo» y antes de «4. Aproximación Inicial con el Cliente». Se conserva el texto de los cinco controles.
-- CSS específico responsive: ancho 100%, máximo 680px, altura automática y sin límite heredado de 340px.
-- Comparación inversa: al retirar el bloque de imagen, M3 coincide byte por byte con el original; CSS coincide con el original al retirar la única regla añadida.
-- Code Review estático: 0 IDs duplicados; una referencia a la imagen; alt text descriptivo; CSS balanceado; WebP válido y menor de 250 KB.
-- Pendiente: revisión visual desplegada en móvil/escritorio y QA real de teclado/navegador. No se declara Beta final.
+result = f"""### MAN-CP-UX-IMG-MATRIX-004D — imagen17 identificada e integrada en M3
+- Fecha: 2026-12-02. GitHub Actions run: {os.environ.get('GITHUB_RUN_ID', 'n/d')}.
+- DOCX Parte II image17.png: 2398×3198; SHA-256 {sha17}. Coincide con la infografía «Procedimiento obligatorio de inspección visual interna al recibir el vehículo».
+- El recurso existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica de tablero (640×287 en el inventario); no corresponde a image17 de la fuente. Se conserva sin modificación y sin renombrar.
+- Se crea assets/images/m3_protocolo_inspeccion_visual_interior.webp (1200×1600; {len(asset17)} bytes; SHA-256 {asset17_sha}; WebP quality 88).
+- Se inserta después del bloque de texto del apartado 5 «Protocolo de Inspección Visual Interior» y antes del apartado 6 «Procedimiento estándar de Inspección».
+- Se conserva el contenido textual existente; la infografía complementa componentes, pertenencias y registro fotográfico.
+- Comparación inversa HTML/CSS exacta para la nueva inserción/regla; IDs únicos; referencias únicas y alt text descriptivos; la fotografía previa _17 permanece referenciada una vez.
+- Pendiente: revisión visual desplegada móvil/escritorio y teclado/navegador real.
 """
 record("documentos/gestion/checkpoint.md", result + "\n")
-record("documentos/gestion/Auditoría.md", "\n### MAN-UX-IMG-MATRIX-004C — implementación de infografía M3\n- Fuente DOCX Parte II image16.png recuperada mediante artifact GitHub Actions y cotejada visualmente con PDF p.25. Coinciden los cinco criterios y las imágenes de apoyo.\n- Medio original: 1090×1042; SHA-256 " + source_sha + ". WebP optimizado: " + str(len(asset_bytes)) + " bytes; SHA-256 " + asset_sha + ".\n- modulos/modulo3.html: inserción única tras la lista «Verificaciones previas del área de trabajo»; sin alterar texto, IDs ni orden existente.\n- assets/css/style.css: regla específica .img-area-aseguramiento con ancho fluido y máximo 680px; altura natural, sin recorte ni límite heredado.\n- Respaldo M3: blob 899e6b1fb98ed8cb58c0d14ccda40a0b711ce74a. Respaldo CSS: blob bf8eb8f4fe04647f4f2c3749b1a40df9fe5783e9.\n- Comparación inversa exacta PASS en HTML y CSS; IDs únicos; referencia y alt text únicos; llaves CSS balanceadas; WebP válido <250 KB. QA visual real pendiente.\n")
-record("documentos/gestion/Tareas_activas_6.md", "\n\n### Resultado MAN-UX-IMG-MATRIX-004C — infografía Parte II image16\n- **Estado:** implementada; revisión estática PASS; QA visual desplegado pendiente.\n- **Fuente:** DOCX Parte II image16.png (1090×1042) recuperada del artifact GitHub Actions y cotejada con PDF p.25.\n- **Asset:** assets/images/m3_aseguramiento_area_trabajo.webp, WebP optimizado; el script registra tamaño y SHA-256 en checkpoint/auditoría.\n- **Ubicación:** M3, inmediatamente después de la lista «Verificaciones previas del área de trabajo» y antes de «4. Aproximación Inicial con el Cliente».\n- **Diseño:** clase responsive específica, ancho fluido y máximo 680px; sin recorte ni límite de altura heredado.\n- **Pruebas:** comparación inversa HTML/CSS exacta, IDs únicos, imagen única con alt descriptivo, CSS balanceado y WebP válido <250 KB.\n- **Pendiente:** revisar despliegue real a móvil/escritorio, teclado y navegador; mantener Beta global pendiente.\n")
-record("documentos/gestion/CHANGESLOGS.md", "\n| 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_aseguramiento_area_trabajo.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004C | Se publica la infografía original de Parte II image16 en M3 tras cotejo con PDF p.25. WebP optimizado; regla responsive específica; comparación inversa exacta y revisión estática PASS. |\n")
-
-
-record("documentos/gestion/Plan_implementacion_UX056.md", "\n\n## Resultado de integración\n- Imagen original recuperada y cotejada con PDF p.25; fuente SHA-256 " + source_sha + ".\n- WebP generado (" + str(len(asset_bytes)) + " bytes; SHA-256 " + asset_sha + "), referencia única insertada en M3 y CSS responsive dedicado.\n- Comparación inversa exacta, IDs únicos, alt text, llaves CSS y formato WebP validados.\n- QA de navegador desplegado pendiente.\n")
+record("documentos/gestion/Auditoría.md", "\n### MAN-UX-IMG-MATRIX-004D — identificación y colocación de image17\n- Parte II image17.png (2398×3198; SHA-256 " + sha17 + ") muestra la infografía del protocolo obligatorio de inspección visual interna, con componentes, pertenencias y registro fotográfico.\n- La imagen existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica del tablero (640×287), no la infografía fuente. No se reemplaza ni se renombra; su referencia y alt se conservan.\n- Se publica m3_protocolo_inspeccion_visual_interior.webp (1200×1600; " + str(len(asset17)) + " bytes; SHA-256 " + asset17_sha + ") después del contenido textual de la sección 5 y antes de la sección 6.\n- Respaldo M3 previo: blob 76706eae96505d6960956ca0259583ff071d00f6. Respaldo CSS previo: blob ae70cabb782335060e7dd8def30f897cfd3e06e1.\n- Comparación inversa exacta, IDs únicos, una referencia a cada infografía, alt text descriptivo, CSS balanceado y fotografía existente preservada. QA visual desplegado pendiente.\n")
+record("documentos/gestion/Tareas_activas_6.md", "\n\n### Resultado MAN-UX-IMG-MATRIX-004D — infografía de inspección visual interior\n- **Estado:** integración estática ejecutada; QA visual desplegado pendiente.\n- **Hallazgo:** Parte II image17 es una infografía vertical de inspección interior, no coincide con el asset existente m1_inspeccion_de_vehiculo_17.png (fotografía panorámica del tablero). Se evita reemplazar la fotografía.\n- **Asset nuevo:** assets/images/m3_protocolo_inspeccion_visual_interior.webp (1200×1600; WebP optimizado; hash registrado en checkpoint).\n- **Ubicación:** M3, sección 5, después del protocolo textual de componentes/pertenencias/evidencia y antes de la sección 6.\n- **Pruebas:** hash fuente, formato/tamaño WebP, comparación inversa HTML/CSS, IDs únicos, referencias/alt únicos, fotografía existente preservada.\n- **Pendiente:** QA visual móvil/escritorio y teclado/navegador real; matriz global continúa abierta por multímetro autorizado y otros medios pendientes.\n")
+record("documentos/gestion/CHANGESLOGS.md", "\n| 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_protocolo_inspeccion_visual_interior.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004D | Se incorpora Parte II image17 como infografía de inspección visual interior. Se conserva el asset _17 existente porque es una fotografía distinta. WebP optimizado y revisión estática registrada. |\n")
+record("documentos/gestion/Plan_implementacion_UX057.md", "\n## Resultado de integración\nSe recupera image17 original, se coteja su identidad y se publica como WebP independiente en M3 sección 5. La fotografía de tablero existente no se reemplaza. Hashes, comparación inversa y pruebas estáticas quedan registrados en checkpoint/auditoría. QA visual real pendiente.\n")
 
 subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
 subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
 subprocess.run([
     "git", "add",
-    "assets/images/m3_aseguramiento_area_trabajo.webp",
+    "assets/images/m3_protocolo_inspeccion_visual_interior.webp",
     "modulos/modulo3.html",
     "assets/css/style.css",
     "documentos/gestion/checkpoint.md",
     "documentos/gestion/Auditoría.md",
     "documentos/gestion/Tareas_activas_6.md",
     "documentos/gestion/CHANGESLOGS.md",
-    "documentos/gestion/Plan_implementacion_UX056.md"
+    "documentos/gestion/Plan_implementacion_UX057.md"
 ], check=True)
 if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
     raise SystemExit("BLOCKING: no hay cambios preparados para commit")
-subprocess.run([
-    "git", "commit", "-m",
-    "feat(MAN-UX-IMG-MATRIX-004C): publicar infografía original en M3"
-], check=True)
-commit_sha = subprocess.run(["git", "rev-parse", "HEAD"], check=True,
-                            capture_output=True, text=True).stdout.strip()
-subprocess.run([
-    "git", "push", "origin",
-    "HEAD:refs/heads/redesign/manual-ux-2026-11-30"
-], check=True)
+subprocess.run(["git", "commit", "-m", "feat(MAN-UX-IMG-MATRIX-004D): publicar infografía image17 en M3"], check=True)
+commit_sha = subprocess.run(["git", "rev-parse", "HEAD"], check=True, capture_output=True, text=True).stdout.strip()
+subprocess.run(["git", "push", "origin", "HEAD:refs/heads/redesign/manual-ux-2026-11-30"], check=True)
 print("COMMIT FUNCIONAL:", commit_sha)
 print("RUN INTEGRACIÓN:", os.environ.get("GITHUB_RUN_ID", "n/d"))
