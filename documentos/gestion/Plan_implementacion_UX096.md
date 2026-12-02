@@ -80,3 +80,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Implementación CSS: en escritorio (>=851px), portal-layout usa dos columnas, el sidebar se muestra sticky con scroll propio y el toggle se oculta. Las reglas de drawer móvil permanecen sin cambios.
 - Archivo modificado: assets/css/style.css. Snapshot previo exacto: blob 0da2d27279463351894c93e0ebb66f84249e75ae.
 - Pendiente: comparación inversa, Code Review, pruebas CSS/HTML estáticas y QA real desktop/tablet/móvil.
+
+
+## UX096-B — MAN-UX-STRUCTURE-004: auditoría inicial
+- M1 contiene un acordeón «Términos y Conceptos Claves» con 18 entradas antes de fundamentos de electrónica; no cumple el requisito de glosario al final.
+- Secuencia actual M1–M10: Introducción, Sistemas GPS, Preparación, Arnés y conexiones, Seguridad y herramientas, Desmontaje, Señales y relés, Configuración y diagnóstico, Casos especiales, Fabricantes.
+- navigation.js genera el TOC con diez módulos fijos y enlaces desde acordeones. Mover el glosario a M10 es menos disruptivo que crear M11, pero requiere actualizar IDs, anchors y referencias.
+- No se modifica contenido ni navegación en esta auditoría. Próximo: diseñar mapa de dependencias y orden objetivo antes de reubicar secciones.
