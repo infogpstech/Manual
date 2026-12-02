@@ -137,3 +137,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - El glosario de 18 entradas se mueve de M1 a final de M10 como 10.4; M1 queda con control documental/presaberes y fundamentos de electrónica (1 y 2).
 - No se modifica el cargador del TOC ni el número fijo de módulos; el nuevo acordeón se incorpora por detección dinámica.
 - Pruebas estáticas PASS. QA navegador y mapa global de prerrequisitos pendientes.
+
+
+## UX096-C — MAN-UX-PRESABERES-BUSCAM-001: auditoría interna
+- M2 sección 17 introduce CAN/LIN de forma muy breve; M5 describe pares trenzados; M7 solo advierte no intervenir líneas CAN. No hay desarrollo sobre CAN-H/CAN-L, seguridad ni relación con GPS.
+- HighCam/LowCam/BUS CAM no aparecen en M1–M10. «CAM» no se corrige silenciosamente a CAN.
+- La búsqueda web externa no está disponible en esta sesión; no se incorporan fuentes ni afirmaciones técnicas nuevas. Pendiente identificar fabricante/contexto de HighCam/LowCam y consultar documentación oficial.
+- Mantener el trabajo en fase de auditoría; no escribir contenido técnico sin fuente verificable.
