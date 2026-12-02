@@ -467,3 +467,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Impacto:** causa probable de interrupciones de lectura/espacios o distribución inadecuada. El selector .img-container img limita max-height pero no garantiza altura uniforme. warning-icon queda fuera de .img-container y conserva 24×24 px.
 - **Decisión técnica preliminar:** reemplazar alternancia ciega por clasificación de proporción/orientación y contexto: cuadradas/verticales pueden flotar a un lado; horizontales deben quedar después del párrafo completo; grupos/secuencias deben conservar orden y no dividirse. En móvil, figuras apiladas. Requiere auditoría visual y respaldo de CSS/JS/HTML antes de implementación.
 - **Estado:** auditoría estática de lógica completada; no se modifica código. Se corrige expresamente el registro anterior que indicaba que las clases no se usaban: no están declaradas en HTML, pero sí se aplican desde JS.
+
+
+### MAN-UX-IMG-FLOW-003 — auditoría previa y respaldo (2026-12-02)
+- **Archivos auditados:** assets/js/image-layout.js (23 líneas) y assets/css/style.css (hoja compartida).
+- **Causa:** el script alterna float izquierda/derecha sin leer dimensiones intrínsecas; las imágenes horizontales reciben el mismo tratamiento que las verticales/cuadradas. Los grupos consecutivos sí se agrupan en secuencia.
+- **Cambio delimitado:** clasificar por `naturalWidth/naturalHeight` después de cargar; horizontal ratio >=1.25 en bloque; cuadrada/vertical en float lateral de escritorio; grupos en bloque; sin dimensiones en bloque seguro. No mover nodos ni cambiar orden DOM.
+- **Respaldo:** `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-FLOW-003/` contiene copia exacta de ambos archivos originales.
+- **Estado:** auditoría y respaldo completados; implementación y pruebas pendientes.
