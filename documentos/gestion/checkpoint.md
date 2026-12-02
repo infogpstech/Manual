@@ -2347,3 +2347,8 @@
 ### MAN-CP-MAN-UX-IMG-074-RECORD
 - Auditoría ampliada con el rastreo global de referencias y la eliminación controlada del WebP huérfano.
 - Commit registrado: `91c97315620a2f40333351578f0726098ed5bbc3`.
+
+
+### MAN-CP-MAN-UX-IMG-074-RECORD
+- Plan UX102 actualizado: limpieza del WebP huérfano completada tras rastreo sin referencias.
+- Commit registrado: `572a5a8986d45a5d94efeeac18cb6991b823c583`.
