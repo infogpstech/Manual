@@ -1,3 +1,18 @@
+### MAN-UX-PARTV-IMG-006B — resultado de ejecución y trazabilidad
+- Run 46871152142: SUCCESS. Artifact 15596249451.
+- TSV: 260 referencias de imagen de las siete fuentes DOCX, 260 OK y 0 relaciones no resueltas.
+- El mapa relaciona cada medio con documento, párrafo/tabla, contexto textual anterior/actual/siguiente, alt, bytes y SHA-256.
+- Para Parte V se obtuvo la ubicación fuente de los 31 medios. La matriz detallada y decisiones se encuentran en documentos/gestion/Matriz_imagenes_Parte_V.md.
+- El script usa el mismo bypass CRC que el extractor preexistente. El integrador M5 se ejecutó idempotentemente, validó el estado final y omitió cambios/commit.
+- GitHub Pages run 46871150181: SUCCESS.
+
+### MAN-UX-PARTV-IMG-006 — decisiones de publicación tras el mapa
+- image24: duplicado exacto del warning_icon existente; reutilizar, no duplicar.
+- image4/image18/image23: diagramas de relé de contextos distintos; no intercambiar.
+- image15–17: documentación de fusilera Ford Territory 2025; image18–19: caso Ford Territory híbrido; image20–21: BCM Toyota Tacoma/Buick Evision; image28: Yamaha WR155; image30: Italika DM150; image31: Honda Africa Twin 2022. Mantener como casos específicos y no generalizar.
+- QR image10/11/12/29: sin publicación hasta validar disponibilidad, contenido y autorización.
+- Sin cambios de HTML/CSS/JS ni assets nuevos durante esta auditoría.
+
 ### MAN-UX-AUTO-IMG-RETRY-FIX — corrección de CRC e idempotencia
 - Mapa DOCX: se aplica zipfile.ZipExtFile._update_crc = lambda self, data: None, alineado con el paso de extracción existente.
 - Integrador M5: se incorpora una rama de éxito idempotente para el estado final completo. Verifica que cutter, pelacables, crimpadora corregida y grupo restante aparezcan exactamente una vez, en sus secciones, con IDs únicos, referencias únicas y alt correcto. No escribe ni crea commit cuando ya está completo.

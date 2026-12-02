@@ -34,3 +34,10 @@ Auditoría y respaldo completados; implementación pendiente.
 
 ## Resultado de implementación
 Se incorpora el script de mapa XML DOCX y se conecta al workflow. La prueba sintética confirma referencias inline y dentro de tabla, contexto textual, índice de tabla y SHA-256. Actions y validación del artifact real pendientes.
+
+
+## Resultado de validación real
+- GitHub Actions run 46871152142: SUCCESS; artifact 15596249451.
+- TSV: 260 referencias de siete fuentes DOCX; 260 OK, 0 no resueltas.
+- La matriz de Parte V quedó documentada en documentos/gestion/Matriz_imagenes_Parte_V.md.
+- El integrador M5 reconoció el estado completo y salió correctamente sin cambios ni commit duplicado.

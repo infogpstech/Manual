@@ -60,3 +60,21 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Mapa DOCX: se aplica el bypass CRC ya usado por el extractor.
 - Integrador M5: reconoce el estado final completo, valida ubicación/cantidades/alt/IDs y termina sin escribir ni crear commit; bloquea estados parciales.
 - **Run previo:** 46870198451 falló por ambos problemas; no se cierra hasta validar la nueva ejecución.
+
+
+### Resultado MAN-UX-PARTV-IMG-006B — mapa de contexto DOCX
+- **Estado:** validado; GitHub Actions SUCCESS (run 46871152142); artifact 15596249451.
+- TSV con 260 referencias entre siete DOCX; 260 OK, 0 sin resolver.
+- El mapa registra párrafo/tabla, texto anterior/actual/siguiente, alt, bytes y SHA-256.
+- **Pruebas:** py_compile PASS; DOCX sintético inline/tabla PASS; relación no resuelta PASS; CRC real de las siete fuentes PASS.
+
+### Resultado MAN-UX-AUTO-IMG-RETRY-FIX — corrección de reejecución
+- **Estado:** GitHub Actions SUCCESS (run 46871152142).
+- El mapa produjo 260 referencias; el integrador M5 validó la integración ya publicada y omitió sin escribir ni crear commit.
+- Las integraciones previas de M3 también se omitieron como ya existentes; sin commits duplicados.
+- Pages build/deployment run 46871150181: SUCCESS.
+
+### Avance MAN-UX-PARTV-IMG-006A — contexto de origen de Parte V
+- Se genera la matriz medio→párrafo con el TSV validado; quedan identificados los contextos de los 31 medios.
+- image24 es duplicado exacto del icono global de advertencia; los diagramas de relé image4/18/23 no son intercambiables; fusileras y fotos de cableado requieren identificación OEM/modelo.
+- Los QR quedan pendientes de validación de destino/contenido/autorización. Sin cambios de código/assets.

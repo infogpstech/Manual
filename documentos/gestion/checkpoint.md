@@ -1,3 +1,16 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006B-VALIDATED — mapa XML DOCX validado
+- Fecha: 2026-12-02. Run 46871152142: SUCCESS. Artifact 15596249451.
+- El mapa extraccion/docx_image_context.tsv contiene 260 referencias de imagen entre las siete fuentes DOCX; 260 con estado OK y cero relaciones no resueltas.
+- El mapa conserva documento, índice de párrafo/tabla, medio, alt disponible, texto anterior/actual/siguiente, bytes y SHA-256.
+- Prueba sintética inline/tabla y relación no resuelta PASS; el bypass CRC replica el comportamiento ya usado por el extractor.
+- El integrador M5 reconoce el estado completo, valida bloques/ubicaciones/IDs/referencias/alt y omite sin escribir ni crear commit. Log: «M5 ya está integrada y validada».
+- Integraciones M3 previas se reconocieron como existentes y omitieron commits duplicados. GitHub Pages run 46871150181: SUCCESS.
+- Siguiente: usar el mapa para completar la matriz de Parte V; no publicar diagramas/QR/modelos específicos sin validación.
+
+### MAN-CP-MAN-UX-AUTO-IMG-RETRY-FIX — ejecución de correcciones validada
+- Run 46871152142: SUCCESS; el paso de mapeo produjo 260 filas; integrador M5 idempotente PASS; upload artifact SUCCESS.
+- El fallo anterior 46870198451 queda resuelto por las correcciones de CRC e idempotencia.
+ 
 ### MAN-CP-MAN-UX-AUTO-IMG-RETRY-FIX — correcciones de reejecución
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: f887fa28bd6c6ecefb3ca69617541f793c4c244d.
 - Se replica en el mapa DOCX el bypass CRC ya usado por el extractor existente.
