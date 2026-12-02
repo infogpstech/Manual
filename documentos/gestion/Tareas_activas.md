@@ -937,3 +937,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Las correspondencias restantes ya estaban verificadas en 004A. Se conservan los assets existentes y sus ubicaciones; cero cambios en HTML/CSS/JS/assets.
 - Inspección visual y revisión de destinos: PASS. No requiere build ni despliegue Pages.
 - Plan: `documentos/gestion/Plan_implementacion_UX077.md`.
+
+
+### Avance MAN-UX-PARTV-QR-010 — extracción de destinos QR
+- Los cuatro códigos QR image10, image11, image12 e image29 se decodificaron desde los PNG originales de Parte V. Sus URL exactas y contexto de origen están registrados en `Tareas_activas_7.md`, `Auditoría.md` y `Plan_implementacion_UX079.md`.
+- Resultado: 4/4 decodificados y 4/4 con contexto recuperado. Aún no se puede confirmar disponibilidad, título, contenido audiovisual ni autorización de redistribución; se mantienen fuera de enlaces activos del manual.
+- No modificar HTML/assets hasta confirmar esas condiciones. Plan UX079.
