@@ -2156,3 +2156,10 @@
 - Code Review estático sin bloqueantes. No se modificó HTML productivo, CSS/JS compartido ni contenido OEM.
 - GitHub Actions Pages del commit adba876d9aa2c348c985371bc109131618c7b07e estaba queued en el último sondeo; no declarar CI PASS hasta completar.
 - Siguiente: QA visual real responsive, teclado y lector de pantalla; cotejo binario de medios; resolver el contenido del caso 1 de M9 solo con información validada. main sigue protegida y sin cambios de esta sesión.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-QA-MATRIX-UPDATE
+- Fecha: 2026-12-02. Se actualiza Plan_QA_visual_UX101.md: revisión estática M1–M10 completada con 99/99 medios informativos, 10/10 viewport, 10/10 media query móvil, 0 alt ausentes, 0 IDs duplicados, 0 rutas inexistentes y 0 recursos externos.
+- QA de navegador, teclado y lector de pantalla permanece pendiente. Chromium local está bloqueado por política de la organización según Consolidacion_prioridades_UX.md; no se elude esa restricción.
+- GitHub Pages workflow del commit 787ec143ff2dd666d624508a0adbece446153347 estaba in_progress en el último sondeo; no confundir build/deploy con QA visual.
+- Siguiente: obtener entorno de navegador autorizado, ejecutar 360/390/768/1366 px y pruebas funcionales/accesibilidad; revisar visualmente recursos PNG/WEBP. No cerrar UX101 hasta completar.

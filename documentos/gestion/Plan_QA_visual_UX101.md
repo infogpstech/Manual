@@ -45,3 +45,38 @@ Preparado como matriz de ejecución. No se registran pruebas como aprobadas hast
 
 ## Criterio de cierre
 No cerrar la tarea hasta que la matriz esté ejecutada, los defectos corregidos y las imágenes candidatas verificadas. Registrar capturas/evidencias y commit de cada corrección.
+
+
+## Actualización de ejecución estática — M1–M10 (2026-12-02)
+
+### Resultados estáticos
+| Módulo | Medios informativos | Cobertura del mockup | Resultado estructural |
+|---|---:|---:|---|
+| M1 | 0 | 0/0 | Jerarquía y secciones 1.1–1.3 representadas |
+| M2 | 15 | 15/15 | Alt, rutas e IDs verificados |
+| M3 | 30 | 30/30 | Incluye sección 3.1.10 |
+| M4 | 15 | 15/15 | Imágenes asociadas a secciones |
+| M5 | 27 | 27/27 | Seguridad agrupada sin secciones duplicadas |
+| M6 | 1 | 1/1 | Medio informativo asociado |
+| M7 | 11 | 11/11 | Recursos Sleep Mode conservados |
+| M8 | 0 | 0/0 | 8.1–8.3 representadas |
+| M9 | 0 | 0/0 | Cinco categorías y caso 1 reflejados sin inventar procedimiento |
+| M10 | 0 | 0/0 | 18 términos y 4 filas de control documental |
+
+- Total: **99/99 imágenes informativas** representadas exactamente una vez en los mockups M2–M7; M1 y M8–M10 no tienen imágenes informativas que mapear.
+- Diez mockups: viewport meta 10/10; media query móvil 10/10; alt ausentes 0; IDs duplicados 0; rutas de imagen inexistentes 0; recursos externos 0.
+- M3/M9/M10: balance estático de etiquetas section/div/article/figure/p/list/table sin diferencias.
+- M5: «Uso correcto» y «Precauciones» se repiten por herramienta de forma intencional.
+
+### Pruebas reales pendientes
+| Módulo | 360 px | 390 px | 768 px | 1366 px | Teclado/lector | Estado |
+|---|---|---|---|---|---|---|
+| M1–M10 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | No ejecutado |
+
+- No se declara aprobación visual, funcional ni de accesibilidad sin ejecución en navegador real.
+- La consolidación de prioridades registra que Chromium local está bloqueado por política de la organización. No se intenta eludir esa restricción.
+- El workflow de GitHub Pages del commit 787ec143ff2dd666d624508a0adbece446153347 estaba in_progress al último sondeo. Su build/deploy no sustituye QA visual.
+- Pendientes específicos: no desbordamiento horizontal, foco y navegación de acordeones, enlaces, tabla M8, reproductores M7, lector de pantalla, reduced-motion, proporción/recorte de imágenes y cotejo visual/binario de PNG/WEBP Sleep Mode.
+
+### Criterio de cierre actualizado
+La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue abierta hasta ejecutar la matriz de navegador, corregir defectos observados y verificar medios candidatos. No cerrar con pruebas pendientes.
