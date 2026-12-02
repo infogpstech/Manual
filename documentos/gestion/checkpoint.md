@@ -2367,3 +2367,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-RECONCILED
 - Plan UX097 actualizado para reflejar la aclaración del usuario y el cierre estático de MAN-UX-IMG-LOCK-001; QA real continúa pendiente.
 - Documento actualizado en commit `bdc9533cc27d82ff2b932c2a11e5d0f378d82cc5`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-RECONCILED
+- MAN-UX-IMG-074 se declara explícitamente seguimiento documental de MAN-UX-IMG-LOCK-001, evitando duplicar el backlog funcional.
+- Documento actualizado en commit `3ebd2e2be05ed062df96c7e3b80d43c2f0cc9453`.
