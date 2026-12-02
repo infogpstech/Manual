@@ -1817,3 +1817,9 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-FINDING-CORRECTION
 - Fecha: 2026-12-02. Se precisó el hallazgo M4 §4.3: la frase repetida está en texto plano, no en un H2; commit 4a97373c3ebfd8d51d37422526593df74da651eb.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-REDUNDANCY
+- Fecha: 2026-12-02. En M4 §4.3 se retiró la frase repetida «Uso de Terminales Remachables» del comienzo del texto y se estructuró el párrafo introductorio con etiqueta <p>; commit 59b27cb4c9ed8df26bcab13aa68496a489beaa61.
+- Se conserva el título del acordeón y el contenido explicativo completo. Respaldo HTML previo: ffe8b205e182ba7f759c81cc07193dc43b168252.
