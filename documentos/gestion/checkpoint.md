@@ -2384,3 +2384,9 @@
 - Se recupera la siguiente tarea de la secuencia UX097: MAN-UX-INDICATORS-001. Nuevo recurso disponible: `assets/images/EPC_CHECK.png`, 1303 × 539 px, RGBA, SHA blob `611ba93b95f1ba3e7086ea00b5059d7ac1826f16`; muestra el rótulo EPC.
 - M3 §3.1.6, líneas 284–291, es el contexto de verificación de testigos; M7 mantiene por separado el ejemplo de Check Engine/testigo de motor. No se equiparan ambos indicadores.
 - Respaldos M3 `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 `187a7cb13431afa99542eb8617101825ca14d588`. Siguiente: auditoría final y plan de inserción contextual sin diagnóstico ni instrucciones técnicas.
+
+
+### MAN-CP-MAN-INDICATORS-001-AUDIT
+- Auditoría complementaria EPC registrada en `Auditoría.md`; plan UX097 actualizado con la inserción contextual propuesta en M3 §3.1.6.
+- Separación semántica confirmada: EPC en M3 como indicador específico; Check Engine/testigo de motor permanece en sus recursos actuales, sin equivalencia ni sustitución.
+- Commits de auditoría/plan: `395684533136d84d0c6c2e3b8ed361a0251a3f56`, `641f28a74f1e2e3f85529f79e6d9a34f655bb42b`.
