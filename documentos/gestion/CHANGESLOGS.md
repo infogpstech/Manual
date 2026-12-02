@@ -1139,3 +1139,12 @@
 - M7: mockup responsive para relés, identificación de señales y condiciones de parada.
 - Auditorías estructurales M4–M7 registradas. Candidato de similitud M7 `m7_sleep_mode_locks.png`/`.webp` pendiente de cotejo; no se eliminaron archivos.
 - QA visual de navegador y comparación de binarios siguen pendientes.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: continuidad M8–M10
+- M8: auditoría estructural y mockup responsive `mockup_editorial_m8.html`; tabla de fallas con contenedor adaptable.
+- M9: auditoría estructural y mockup responsive `mockup_editorial_m9.html`; destacado de alto voltaje y estructura de casos especiales.
+- M10: retirados dos H3 redundantes en Glosario y Control documental; mockup responsive `mockup_editorial_m10.html`.
+- M9 «Caso 1» queda pendiente de confirmar/desarrollar con información verificada. No se inventó contenido de caso.
+- QA de navegador real y comparación visual de recursos pendientes.
