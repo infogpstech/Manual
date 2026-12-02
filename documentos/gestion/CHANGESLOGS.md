@@ -1350,3 +1350,6 @@
 
 
 | 2026-12-02 | modulos/modulo7.html, documentos/gestion/mockups/mockup_editorial_m7.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Plan_implementacion_UX102.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-074 | Se retira de M7 la imagen compuesta de candados; lock/unlock individuales permanecen inline junto a las acciones de cierre/apertura. Mockup alineado; CSS productivo y contenido técnico sin cambios. QA estática PASS; QA navegador pendiente. | 
+
+
+| 2026-12-02 | assets/images/m7_sleep_mode_locks.webp, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Plan_implementacion_UX102.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-074 | Rastreo global en HTML, mockups, CSS y JavaScript sin referencias restantes; se elimina el WebP compuesto huérfano y se conservan los PNG lock/unlock individuales. |
