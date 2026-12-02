@@ -4263,3 +4263,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Respaldo exacto previo de modulo3.html: blob no versionado 7e3794e80d4183348fe5fd1e4c972df34048f8aa.
 - Comparación estática: 33 referencias IMG y rutas sin cambios; IDs duplicados 0; alt ausentes 0 (tres iconos decorativos permanecen sin alt); divs balanceados; nueva ID única; errata y viñeta repetida retiradas.
 - Sin cambios CSS/JS/assets. La sección eléctrica §3.1.6 no se modifica por bloqueo P0. QA navegador pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — revisión de implementación M3 (2026-12-02)
+- Code Review estático del commit 244f284ef90d9fda7098dc283716a584a0ec12bb: cambios limitados a modulo3.html y registros; sin modificaciones CSS/JS/assets. Diff conserva las 33 referencias IMG y todo el contenido eléctrico bloqueado.
+- Integridad: IDs únicos; nuevo H2 incluye id y data-toc-label. navigation.js incluye selectores de h2/h3/h4 con id y data-toc-label para construir el subíndice; no se requiere cambio JS.
+- Pruebas estáticas: imágenes y rutas preservadas, alt no vacíos nuevos 0, IDs duplicados 0, divs balanceados 60/60, encabezado 3.1.10 único. No se observaron defectos bloqueantes en el diff.
+- GitHub Actions push: sin runs asociados; status checks: sin estados publicados. No equivale a prueba aprobada. QA navegador responsive/teclado pendiente.

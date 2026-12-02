@@ -2005,3 +2005,11 @@
 - Cambios: asociación de imagen de identidad tras su lista; estructura semántica §3.1.7; consolidación de viñeta repetida §3.1.8; división de informe/contacto/firma §3.1.9; nuevo H2 3.1.10.
 - Validación estática PASS: 33 imágenes/rutas conservadas; 0 IDs duplicados; 0 alt ausentes nuevos; divs balanceados; errata y viñeta redundante eliminadas. CSS/JS/assets sin cambios.
 - Contenido eléctrico §3.1.6 sin modificar. QA de navegador pendiente. Commit: pendiente de confirmación.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-REVIEW
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit funcional M3: 244f284ef90d9fda7098dc283716a584a0ec12bb.
+- Code Review estático favorable; nuevo H2 3.1.10 con ID/data-toc-label, compatible con navigation.js. Imágenes/rutas preservadas, IDs únicos, divs balanceados.
+- GitHub Actions no reportó runs para push y no hay status checks publicados; no se declara prueba CI ni QA navegador.
+- M3 queda implementado en la pasada editorial estática. Pendiente QA visual real, cotejo binario de imágenes y revisión técnica/OEM del contenido eléctrico §3.1.6.
+- Próxima etapa UX101: auditoría semántica de M1 y M2.

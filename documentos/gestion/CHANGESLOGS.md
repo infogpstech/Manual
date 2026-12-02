@@ -1195,3 +1195,10 @@
 - Se reubica la infografía de identificación después del cotejo; se ordena §3.1.7 en lista, se corrige errata, se consolida redundancia en §3.1.8, se separan pasos de comunicación en §3.1.9 y se formaliza el encabezado 3.1.10.
 - Validaciones estáticas PASS: imágenes/rutas sin cambios (33), IDs duplicados 0, alt ausentes 0, divs balanceados, ID nuevo único.
 - Sin cambios CSS/JS/assets. No se modifica contenido eléctrico bloqueado. QA navegador pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / Code Review M3
+- Commit revisado: 244f284ef90d9fda7098dc283716a584a0ec12bb. Code Review estático favorable; sin bloqueantes detectados.
+- navigation.js contempla encabezados h2/h3/h4 con id y data-toc-label; nuevo encabezado 3.1.10 queda preparado para el índice del módulo.
+- GitHub Actions push: sin runs asociados; status checks no publicados. QA real responsive/teclado pendiente.
+- M3 se mantiene implementado en alcance editorial estático; UX101 continúa abierto por validaciones y otros módulos.

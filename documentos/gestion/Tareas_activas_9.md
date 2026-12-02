@@ -122,3 +122,11 @@
 - Respaldo exacto previo: blob 7e3794e80d4183348fe5fd1e4c972df34048f8aa (no versionado).
 - Pruebas: 33 IMG y rutas preservadas; 0 IDs duplicados; 0 alt ausentes nuevos; divs balanceados; H2 nuevo con ID único; errata «faLTEn» y viñeta duplicada eliminadas. CSS/JS/assets sin cambios.
 - Limitación: no se ejecutó navegador real. §3.1.6 eléctrico permanece intacto y bloqueado para validación OEM/técnica.
+
+
+### MAN-UX-EDITORIAL-001 — Code Review y verificación M3 (2026-12-02)
+- Commit funcional: 244f284ef90d9fda7098dc283716a584a0ec12bb.
+- Code Review estático: favorable, 0 bloqueantes detectados. El nuevo H2 3.1.10 tiene ID/data-toc-label y navigation.js admite h2/h3/h4 identificados.
+- Pruebas: imágenes/rutas preservadas; IDs duplicados 0; divs balanceados; 3 iconos decorativos conservan alt vacío; contenido eléctrico intacto. No hubo GitHub Actions runs ni status checks asociados.
+- M3 queda implementado editorialmente en la pasada estática; QA real de navegador sigue pendiente. La tarea UX101 permanece abierta para QA visual, cotejo binario de imágenes y revisión de los demás módulos.
+- Siguiente: auditoría semántica M1 y M2, sin reabrir correcciones cerradas ni modificar contenido técnico no validado.
