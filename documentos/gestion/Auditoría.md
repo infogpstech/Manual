@@ -4292,3 +4292,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 ### Decisión y siguiente paso
 - M1: corrección editorial segura de «vía SMS»; evaluar anclas solo si el alcance de navegación lo requiere.
 - M2: corregir frase redundante y jerarquía de encabezados de unidades en uso/instalación estándar. No tocar contenido técnico, pinouts, tensión, cableado ni imágenes.
+
+
+## MAN-UX-EDITORIAL-001 — implementación editorial M1–M2 (2026-12-02)
+- M1: «Configuración via SMS (Ejemplos Estándar)» pasa a «Configuración vía SMS (ejemplos estándar)»; no se cambian comandos ni contenido técnico.
+- M2: se elimina la repetición «nuevas instalaciones en instalaciones nuevas»; se normaliza «Unidades en uso»; «Funcionalidades», «Serie GV300», «Modelo GV58LAU» y «Modelo GV75W» pasan a H3 bajo el grupo H2; «Identificación de etiquetas GV300LAU y GV300W» pasa a H4 bajo Serie GV300; «Configuración de instalación estándar» pasa a H4 dentro de 2.3.1.
+- Respaldos exactos previos (blobs no versionados): M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec.
+- Pruebas estáticas: imágenes/rutas e IDs sin cambios en ambos módulos; número de encabezados conservado; contenido eléctrico, pinouts, voltajes y conexiones no modificados.

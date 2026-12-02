@@ -2020,3 +2020,12 @@
 - M1: 11 headings de contenido, 1 IMG informativa con alt, sin IDs ni títulos duplicados. Hallazgo menor «Configuración via SMS» sin tilde.
 - M2: 12 headings de contenido, 18 IMG con alt, sin IDs ni títulos duplicados. Hallazgos de redundancia textual y jerarquía semántica en unidades en uso/instalación estándar.
 - No se modificó código ni contenido técnico. Próximo: respaldo exacto y corrección editorial delimitada M1/M2; mantener bloqueos OEM/técnicos.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-M2-IMPLEMENTATION
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD previo: 9e6a47161b430a9ffd7f305ec0e0e31735f7a496.
+- Respaldos exactos no versionados: M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec.
+- M1: título SMS corregido; comandos y texto técnico preservados.
+- M2: redundancia verbal eliminada; capitalización y jerarquía H2/H3/H4 corregidas para unidades activas, GV300, modelos y configuración estándar de 2.3.1.
+- Validación estática: imágenes/rutas e IDs preservados; número de headings sin cambios. No se modifican pinouts, voltajes, conexiones ni procedimientos eléctricos.
+- QA navegador pendiente. Commit: pendiente de confirmación.

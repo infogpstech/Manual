@@ -1208,3 +1208,10 @@
 - M1: no hay títulos duplicados exactos; se detecta «via SMS» sin tilde y anclas ausentes en dos H4. Sin cambios.
 - M2: no hay títulos duplicados exactos ni imágenes informativas sin alt; se detecta redundancia verbal en unidades descontinuadas y jerarquía de headings inconsistente en unidades activas y configuración de botón de pánico.
 - Contenido eléctrico de modelos, tensión, pinouts y conexiones queda fuera de alcance por revisión OEM/técnica.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / implementación M1–M2
+- M1: corrección ortográfica/capitalización en el título de configuración vía SMS, sin modificar comandos.
+- M2: eliminación de frase redundante y normalización de jerarquía de encabezados H2/H3/H4.
+- Respaldos exactos: M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec (blobs no versionados).
+- Pruebas estáticas: imágenes, rutas e IDs conservados; número de headings sin cambios; contenido técnico no modificado. QA navegador pendiente.

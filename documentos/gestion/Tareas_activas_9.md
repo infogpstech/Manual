@@ -136,3 +136,10 @@
 - M1: 11 encabezados de contenido, 1 imagen informativa con alt, 0 IDs duplicados y 0 títulos duplicados exactos. Hallazgo: «Configuración via SMS (Ejemplos Estándar)» requiere tilde/capitalización; no se detecta duplicidad semántica que justifique eliminar «GPS vs. Rastreador».
 - M2: 12 encabezados de contenido, 18 imágenes con alt, 0 IDs duplicados y 0 títulos duplicados exactos. Hallazgos: frase redundante en «Unidades Descontinuadas»; capitalización «Unidades En uso»; jerarquía H2/H3/H4 inconsistente bajo «Unidades en uso» y dentro de 2.3.1.
 - Siguiente: aplicar correcciones editoriales delimitadas a M1/M2 tras respaldo exacto. No modificar pinouts, tensiones, conexiones directas ni procedimientos eléctricos pendientes de OEM/técnico.
+
+
+### MAN-UX-EDITORIAL-001 — implementación editorial M1–M2 (2026-12-02)
+- M1: título SMS corregido a «Configuración vía SMS (ejemplos estándar)»; comandos y texto técnico sin cambios.
+- M2: frase redundante corregida; capitalización normalizada; jerarquía H2/H3/H4 reorganizada en unidades activas, serie GV300, modelos y configuración estándar de 2.3.1.
+- Respaldos exactos previos: M1 c0974159592674506539841a475bac6cd102e96e; M2 73e90b006127151dcbbc1a5b446dd9292b08c7ec (blobs no versionados).
+- Pruebas estáticas: rutas de imagen e IDs preservados; conteo de headings sin cambios; ningún pinout, voltaje o procedimiento eléctrico fue alterado. QA navegador pendiente.
