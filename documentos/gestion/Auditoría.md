@@ -3550,3 +3550,16 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **README:** la ruta raíz README.md no pudo recuperarse desde la rama (404); no se presume su contenido ni se reemplaza por otro archivo.
 - **Numeración:** se conserva el salto del punto 6 al 8; no se inventa un punto 7.
 - **Siguiente:** continuar la siguiente tarea previa abierta indicada por checkpoint, manteniendo bloqueos OEM/P0; después auditar los paquetes UX096 por separado.
+
+
+### MAN-SRC-011-P — verificación de persistencia de hallazgos en módulos web (2026-12-02)
+- **Módulos cotejados:** M2 blob a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6 (452 líneas); M4 blob 1aa942c0a612b0ceed59c624167cb3a2368cbd8b (416 líneas); M7 blob bf7fd0a20bc2fe62a8ad62bf11101c6636723ed8 (485 líneas); M9 blob 22653569d97293906736d7496c9dea1a9f8a1650 (109 líneas).
+- **M7 P0 persistente:** el procedimiento «Prueba de confirmación de Ignición» sigue indicando cortar el cable sospechoso e intentar encender el vehículo; el bloque está ahora en líneas 367–370 (la referencia histórica de línea 361 quedó desplazada). No se modifica por falta de aprobación técnica/OEM; debe retirarse o sustituirse por método no invasivo aprobado antes de publicar como procedimiento.
+- **M7 relé/L200:** líneas 120–139 describen estados de relé, puenteado y configuración específica L200 2025, e incluyen instrucción de retirar aislante para identificar conductores. La advertencia técnica en línea 38 no neutraliza esos pasos. Mantener bloqueado hasta diagrama OEM por variante y aprobación del responsable.
+- **M7 motocicletas:** líneas 168–180 describen pulso negativo, bobina de alta y toma de negativo de batería; no se puede generalizar a CDI/EFI ni a todos los modelos. Requiere validación OEM por modelo.
+- **Afirmación de seguridad:** la lista «Corte de Motor de Arranque: El más seguro en carretera» permanece en el bloque de relés. Es una afirmación comparativa no demostrada y potencialmente engañosa; no mantener como regla universal sin evidencia técnica aprobada.
+- **M7 contenido nuevo de Parte V:** las secciones Push Start (líneas 429–430) incluyen una cautela explícita contra cortar/empalmar sin diagrama; los embeds de videos se mantienen como material complementario, no como validación técnica.
+- **M9:** contiene evaluación general de factibilidad y criterio de suspensión (líneas 33–49); no presenta una lista específica de marcas/modelos restringidos. La cobertura es general y no sustituye ficha OEM.
+- **M2/M4:** M2 mantiene descripciones de pines de audio; M4 identifica micrófonos/relés como componentes del arnés, pero ninguno establece consentimiento/aviso, acceso, retención o eliminación de audio. La brecha de privacidad permanece independiente del pinout.
+- **Resultado:** confirmación directa de que las filas de matriz K reflejan los estados principales; se añade actualización de líneas y hallazgos no resueltos. No se modifica HTML/CSS/JS ni procedimientos. No se ejecutan pruebas eléctricas ni se declara aprobación OEM.
+- **Siguiente:** mantener P0 abierto; solicitar aprobación técnica y diagramas OEM para L200/relés/motocicletas y sustitución de la prueba invasiva; continuar con tareas editoriales/UX no bloqueadas.
