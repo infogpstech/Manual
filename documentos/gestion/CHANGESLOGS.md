@@ -874,3 +874,6 @@
 
 
 | 2026-12-02 | scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md, Plan_implementacion_UX074.md, checkpoint.md, Auditoría.md, Tareas_activas_7.md | MAN-UX-IMG-RECOVERY-003-CLOSE | Se validan ambos extractores con fuentes reales: 447 archivos únicos y 78 duplicados reutilizados localmente; pipeline SUCCESS con 251 imágenes PDF únicas, 51 referencias PDF reutilizadas, 27 duplicados DOCX registrados y cero errores. |
+
+
+| 2026-12-02 | documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md | MAN-UX-IMG-RECOVERY-003-DOC-REFINE | Se corrige el resumen del MD para enlazar el run/artifact final #29 y reflejar 447 archivos únicos locales, 78 reutilizaciones y 27 medios DOCX duplicados. |
