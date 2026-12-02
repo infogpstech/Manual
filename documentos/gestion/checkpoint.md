@@ -757,3 +757,11 @@
 - Evidencia: inspección visual del medio extraído y del asset publicado; referencia, alt y pie de imagen existentes revisados.
 - Plan UX076. Subtarea 004E completada; matriz general 004 continúa abierta para image1.jpeg, hdphoto1.wdp e image14.
 - `main` verificada sin cambios: `ea538e965c6e4d250b698b8281b37019390afdb2`.
+
+
+### MAN-CP-MAN-UX-IMG-MATRIX-004F — matriz visual de Parte I completada
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Se completa la inspección de los medios pendientes: image1.jpeg coincide con la portada `intro_manual_borrador_i_2.png`; image14.jpeg coincide con el probador `m1_herramientas_necesarias_1.png`; hdphoto1.wdp representa el icono maestro `warning_icon.png`.
+- image7 queda cubierta por la etiqueta GV300W redactada de M2; image13 se excluye por marca de agua y se mantiene la ilustración SVG original de M5.
+- Las demás correspondencias estaban registradas en MAN-UX-IMG-MATRIX-004A. No se crean assets ni se modifican HTML/CSS/JS o fuentes.
+- Tarea MAN-UX-IMG-MATRIX-004 completada; cero recursos de Parte I pendientes. Plan UX077. `main` permanece intacta: `ea538e965c6e4d250b698b8281b37019390afdb2`.
