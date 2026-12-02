@@ -3953,3 +3953,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Riesgo de la altura fija:** no debe aplicarse a iconos, logos, portada ni reproductores; `object-fit:contain` es obligatorio para no recortar diagramas ni capturas.
 - **Cambio delimitado propuesto:** centralizar 260px en una variable CSS de figuras editoriales, retirar solo las declaraciones duplicadas de altura en selectores específicos conservando sus límites de ancho; aumentar iconos de advertencia de 30px a 34px con flex-basis equivalente. Mantener las reglas responsive actuales y no modificar HTML/assets.
 - **Respaldo:** se creará copia exacta del CSS antes de editarlo. Después se comparará el diff contra el respaldo y se retirará el archivo temporal.
+
+
+## Resultado de implementación y revisión — MAN-UX-IMG-HEIGHT-002 (2026-12-02)
+- **Archivo modificado:** `assets/css/style.css`.
+- **Cambio:** altura editorial centralizada mediante `--manual-editorial-image-height:260px`; `.img-container img` conserva ancho automático, límite de ancho y `object-fit:contain`. Se retiraron declaraciones repetidas de altura fija en cinco grupos de reglas específicas, manteniendo restricciones de ancho y responsive.
+- **Excepción de advertencias:** `.warning-icon` aumenta de 30px a 34px en ancho, alto y base flex; conserva `object-fit:contain`. Los iconos remotos, imágenes de portada y reproductores mantienen reglas separadas.
+- **Comparación:** respaldo exacto temporal de 14,861 caracteres frente al CSS final de 14,418; patch limitado a 9 adiciones y 9 eliminaciones. No hubo cambios HTML ni assets. Respaldo retirado después de la comparación.
+- **Pruebas estáticas:** balance de llaves y cadenas CSS; variable definida y consumida; una sola regla general de altura 260px (mediante variable); reglas duplicadas de altura eliminadas; media queries y excepciones conservadas.
+- **Code review:** Blocking issues: 0. Non-blocking: QA visual de navegador real pendiente. Nitpicks: ninguno que justifique ampliar el alcance.
+- **Conclusión:** implementación CSS completada; la tarea no se declara visualmente validada hasta revisar escritorio/tablet/móvil y dimensiones calculadas en navegador.
+- **Commit funcional:** `9eb7e1c9b27c529ee2ec98513d455eb9085d17c6`.
