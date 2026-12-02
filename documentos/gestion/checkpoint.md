@@ -1689,3 +1689,11 @@
 - Incluye vista de recepción, identificación, preparación, encendido y formato de orden de trabajo; CSS adapta el flujo a escritorio y móvil.
 - Es una maqueta HTML con recursos reales del repositorio; su existencia no equivale a captura ni QA en navegador real.
 - Siguiente: registrar pruebas estáticas, resultados del Code Review y estado de validación visual.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-IMPLEMENTATION-LOG
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Registro de implementación M3 añadido a documentos/gestion/Tareas_activas_9.md; commit 45c38667ddcab2ffab76260e9ed17a3a23775650.
+- Estado de M3 §3.1.6: HTML/CSS implementados y mockup creado; verificación estática PASS. QA navegador real y comparación visual de formularios pendientes.
+- Respaldos exactos: HTML e824064f4badf9eecc31262de9cd7dac9ba65631; CSS fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99.
