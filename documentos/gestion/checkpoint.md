@@ -1,3 +1,11 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006C-START — integración de iconos M7
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 39c88425ba7c7e7611312d4e296b06ec0bdb820a.
+- Auditoría de origen confirma image13 en p98/p100 para bloqueo/desbloqueo de seguros en Sleep Mode e image14 en p108 para testigo de motor en consideraciones de corte de bomba.
+- M7 ya contiene el procedimiento de cierre centralizado/Sleep Mode y la advertencia de posibles testigos por corte a bomba. CSS dispone de .img-container responsive.
+- Respaldo exacto de M7 y workflow creado en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006C/.
+- Alcance: insertar solo los dos iconos, convertir a WebP lossless y conservar transparencia; sin cambiar CSS ni procedimientos técnicos.
+- Siguiente: implementar con comparación inversa, validar referencias/alt/IDs y ejecutar Actions.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006B-VALIDATED — mapa XML DOCX validado
 - Fecha: 2026-12-02. Run 46871152142: SUCCESS. Artifact 15596249451.
 - El mapa extraccion/docx_image_context.tsv contiene 260 referencias de imagen entre las siete fuentes DOCX; 260 con estado OK y cero relaciones no resueltas.

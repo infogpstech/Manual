@@ -78,3 +78,15 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Se genera la matriz medio→párrafo con el TSV validado; quedan identificados los contextos de los 31 medios.
 - image24 es duplicado exacto del icono global de advertencia; los diagramas de relé image4/18/23 no son intercambiables; fusileras y fotos de cableado requieren identificación OEM/modelo.
 - Los QR quedan pendientes de validación de destino/contenido/autorización. Sin cambios de código/assets.
+
+
+## MAN-UX-PARTV-IMG-006C — integrar iconos de cierre y testigo de motor en M7
+- **Fase:** integración editorial de recursos verificados de Parte V.
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Fuentes:** Parte V image13.png (450×225; SHA-256 b01100d5f330dd39faa5d6d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0) y image14.png (1280×1024; SHA-256 3da6cbfde92a672a03ce04536e8ff1b7357a7dcc648601ac26315b3270a85010).
+- **Contexto confirmado por mapa:** image13 aparece en p98/p100 junto al bloqueo/desbloqueo con control remoto durante Sleep Mode; image14 aparece en p108 en consideraciones del corte a bomba, junto a advertencias/testigo de motor.
+- **Destino:** M7, bajo el procedimiento Central Lock/Sleep Mode y bajo el criterio de corte a bomba de combustible.
+- **Diseño:** convertir a WebP lossless, preservar transparencia de image14, usar .img-container responsive y alt descriptivo; no modificar CSS ni texto técnico existente. La nota del testigo debe indicar que es un ejemplo y que puede variar según vehículo.
+- **Restricciones:** no añadir procedimientos eléctricos ni presentar iconos como guía de conexión; mantener el texto de validación OEM existente.
+- **Respaldos:** M7 y workflow en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006C/.
+- **Plan:** documentos/gestion/Plan_implementacion_UX070.md.
