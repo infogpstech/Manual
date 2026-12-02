@@ -4478,3 +4478,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - CSS productivo mantiene blob `3b86ddeac0e75a077b34548c65d5791f00c14799`; no hubo cambios de estilo productivo.
 - Code Review estático: blocking 0, non-blocking 0. Sin cambios técnicos fuera de alcance. QA navegador real no ejecutada; no se declara aprobación visual.
 - El WebP se conserva físicamente hasta completar búsqueda global de referencias. `main` no se modificó.
+
+
+### MAN-UX-IMG-074 — rastreo global y limpieza del recurso compuesto (2026-12-02)
+- Rastreo en `index.html`, `modulos/modulo1.html`–`modulo10.html`, mockups M1–M10, `assets/css/style.css`, `assets/js/main.js`, `navigation.js` e `image-layout.js`: 0 referencias restantes a `m7_sleep_mode_locks.webp`.
+- Se elimina el WebP huérfano de `assets/images/` en commit `786431b9712167b1e1303ae3e864eaca59a8b180`. Se mantienen los PNG individuales; no se elimina ningún otro recurso.
+- La búsqueda no incluyó binarios fuente ni documentos históricos como destinos ejecutables; la eliminación se limita al recurso no referenciado por el sitio y los mockups.
