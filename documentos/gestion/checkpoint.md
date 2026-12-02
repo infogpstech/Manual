@@ -915,3 +915,8 @@
 - Matriz y tarea actualizadas. Implementación técnica bloqueada hasta procedimiento OEM/empresa aprobado y especificación del vehículo/equipo.
 - MAN-SRC-011-E queda auditada, no implementada.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-E-COMMIT — referencia de auditoría de batería
+- Actualización de matriz y tarea: commit 0e9b13dbd74245ddf1470c9cb2a1f174cbe9824b.
+- MAN-SRC-011-E queda auditada; M8 conserva triage no invasivo y los procedimientos de medición/batería/alternador permanecen bloqueados hasta validación OEM/empresa.
+- Siguiente prioridad: revisar periféricos y contenidos restantes de Partes IV–VI; mantener las dependencias técnicas y de privacidad explícitas.
