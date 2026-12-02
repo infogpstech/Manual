@@ -3563,3 +3563,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **M2/M4:** M2 mantiene descripciones de pines de audio; M4 identifica micrófonos/relés como componentes del arnés, pero ninguno establece consentimiento/aviso, acceso, retención o eliminación de audio. La brecha de privacidad permanece independiente del pinout.
 - **Resultado:** confirmación directa de que las filas de matriz K reflejan los estados principales; se añade actualización de líneas y hallazgos no resueltos. No se modifica HTML/CSS/JS ni procedimientos. No se ejecutan pruebas eléctricas ni se declara aprobación OEM.
 - **Siguiente:** mantener P0 abierto; solicitar aprobación técnica y diagramas OEM para L200/relés/motocicletas y sustitución de la prueba invasiva; continuar con tareas editoriales/UX no bloqueadas.
+
+
+### MAN-UX-IMG-HEIGHT-002 / MAN-UX-IMG-FLOW-003 — auditoría estática inicial (2026-12-02)
+- **Archivos:** assets/css/style.css blob 0da2d27279463351894c93e0ebb66f84249e75ae; M1 6930f0d7d15e40e23e0407bec4931270306ec667; M2 a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd; M3 67cc1b96601f64e9dde4b16d3e5f046977bcfdf3; M4 1aa942c0a612b0ceed59c624167cb3a2368cbd8b; M5 1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7; M6 709dd75e01f5a711083acc9c2812618200983020; M7 bf7fd0a20bc2fe62a8ad62bf11101c6636723ed8; M8 78824c38e93bd0ce2136b8c8575353c564f18222; M9 22653569d97293906736d7496c9dea1a9f8a1650; M10 e362eaf4e9f084e38571280fea91176b6361e1b3.
+- **Inventario:** 108 etiquetas img; 12 iconos warning y 96 figuras/recursos no-warning. Distribución por módulo: M1 1, M2 17, M3 33, M4 16, M5 30, M6 0, M7 10, M8 0, M9 1, M10 0.
+- **CSS:** img global max-width:100%/height:auto; figuras en .img-container max-height 340px escritorio/280px móvil. No hay altura uniforme efectiva. warning-icon 24×24 px. Existen clases de float y secuencia, pero no se usan en los módulos auditados.
+- **DOM:** no se detectaron img dentro de elementos p; las figuras usan .img-container, pero su posición intercalada en .text-block aún requiere evaluación contextual. M6/M8/M10 no tienen figuras descriptivas.
+- **Estado:** auditoría estática inicial; no se modifican HTML/CSS/assets. Orientación, proporción y QA visual pendientes.
