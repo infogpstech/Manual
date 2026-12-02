@@ -4091,3 +4091,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Acción delimitada:** sustituir únicamente el texto visible del H2 por «Propósito del manual», conservando H1, IDs, estructura, párrafos y relación ARIA.
 - **Imagen:** la única etiqueta IMG del módulo es `warning_icon.png`, con alt vacío dentro de un bloque de advertencia; se clasifica como icono decorativo y no como imagen de contenido.
 - **Respaldo previo a edición:** se registrará el blob exacto de M1 antes de modificarlo.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: barrido estructural M2
+- **Archivo:** `modulos/modulo2.html`; inventario estático H1–H6 e IMG.
+- **Resultado:** 13 encabezados y 18 imágenes. El filtro no detecta títulos repetidos ni encabezados genéricos de galería.
+- **Rutas repetidas:** `warning_icon1.png` aparece tres veces en bloques de advertencia; son iconos funcionales compartidos, no duplicados de contenido.
+- **Alt vacío:** tres etiquetas, todas corresponden a `.warning-icon` con `warning_icon1.png`; se consideran decorativas porque el bloque adyacente contiene el texto de advertencia. No se cambia el alt.
+- **Alcance:** auditoría estructural automatizada; no confirma redundancias semánticas ni similitud visual entre archivos distintos.
+- **Acción:** sin cambio HTML/CSS en este barrido; continuar inspección de contenido y jerarquía por sección antes de editar.
+- **Respaldo:** no aplica; no se modificó código.
