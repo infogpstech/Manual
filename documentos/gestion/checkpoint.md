@@ -2287,3 +2287,9 @@
 - Plan de implementación creado: `documentos/gestion/Plan_implementacion_UX102.md`.
 - Alcance validado: quitar solo el bloque WebP compuesto de M7; mantener lock/unlock individuales inline; corregir mockup para asociar cada icono a su acción. CSS y procedimientos técnicos quedan fuera de alcance.
 - Commit del plan: `eefa87255bce4c0082b84afb92cfcc7ba3306590`. Siguiente: registrar hallazgos completos y ejecutar la implementación controlada.
+
+
+### MAN-CP-MAN-UX-IMG-074-AUDIT
+- Auditoría detallada registrada en `documentos/gestion/Auditoría.md`, con rutas, líneas, blobs, impactos y dependencias.
+- Se confirmó que los PNG individuales lock/unlock ya están disponibles en `assets/images/`; el CSS `.remote-control-icon` es suficiente. El WebP compuesto se conserva físicamente por ahora, pero se retirarán sus referencias en M7 y mockup.
+- Commit de auditoría: `d4355edbaa75e484c6db600cdde8adbfa39b37ad`. Siguiente: editar M7 y mockup con alcance mínimo.
