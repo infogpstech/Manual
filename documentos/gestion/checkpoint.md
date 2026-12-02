@@ -1482,3 +1482,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de changelog registrado: `33d8eb6ed132eeab53482fe99dbf109240ed532d`.
 - Se registra el cierre funcional y se mantiene QA visual como pendiente.
+
+
+### MAN-CP-MAN-PRESABERES-BUSCAM-001-INTERNAL
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de tareas registrado: `265b76d65d6ac52d5e835ef134a1c9d937f444be`.
+- Búsqueda interna confirma CAN genérico en fuentes I/II/PDF y ausencia de HighCam/LowCam/BUS CAM; no se cambia terminología sin fuente.
