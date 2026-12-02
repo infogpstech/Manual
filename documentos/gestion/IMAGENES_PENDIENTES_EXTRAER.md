@@ -186,3 +186,17 @@ Se inspeccionaron visualmente los 31 medios del DOCX Parte V y se cotejaron con 
 | Reutilizar icono maestro | image24 | Duplicado exacto de `assets/images/warning_icon.png`; aparece en p229/p260. No publicar otra copia. |
 
 **Resultado:** asignación contextual de los 31 medios completada; sin assets nuevos ni cambios de código. Permanecen bloqueadas las decisiones de publicación que requieren validación OEM, seguridad o autorización de los QR. Plan UX078.
+
+
+## QR de Parte V — destinos extraídos, publicación pendiente (MAN-UX-PARTV-QR-010)
+
+Los cuatro QR originales se decodificaron correctamente. La URL recuperada es evidencia del destino codificado, no prueba de que el video siga disponible, sea el correcto o esté autorizado para redistribución.
+
+| Medio | Párrafo | Destino decodificado | Contexto | Estado |
+|---|---:|---|---|---|
+| image10.png | 69 | https://www.youtube.com/watch?v=gukqmK_ywoU&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=6 | Bomba tradicional; comportamiento de voltaje con motor encendido/apagado | Decodificado; verificación externa pendiente |
+| image11.png | 78 | https://youtu.be/Cn7qpCiL9WU?si=B57HKXcJMvaLt-jK | QR rotulado «Escanea este código QR para ver el video»; sección siguiente bomba tipo ignición | Decodificado; verificación externa pendiente |
+| image12.png | 96 | https://www.youtube.com/watch?v=qtF-RcteLsk&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=2 | Identificación de línea mediante multímetro y puertas cerradas | Decodificado; confirmar sección y verificación externa |
+| image29.png | 253 | https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6 | Consideraciones de método de apagado en motocicletas | Decodificado; verificación externa pendiente |
+
+**Validación:** 4/4 QR decodificados; URLs HTTPS de YouTube. No se verificaron títulos, disponibilidad actual, contenido del video ni permisos de redistribución. No insertar enlaces activos ni publicar imágenes QR como sustituto hasta confirmar esos puntos. Plan UX079.
