@@ -2013,3 +2013,10 @@
 - GitHub Actions no reportó runs para push y no hay status checks publicados; no se declara prueba CI ni QA navegador.
 - M3 queda implementado en la pasada editorial estática. Pendiente QA visual real, cotejo binario de imágenes y revisión técnica/OEM del contenido eléctrico §3.1.6.
 - Próxima etapa UX101: auditoría semántica de M1 y M2.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-M2-AUDIT
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Base HEAD: 9ecb6806193367aed09797b7dc740322a7ce80ee.
+- M1: 11 headings de contenido, 1 IMG informativa con alt, sin IDs ni títulos duplicados. Hallazgo menor «Configuración via SMS» sin tilde.
+- M2: 12 headings de contenido, 18 IMG con alt, sin IDs ni títulos duplicados. Hallazgos de redundancia textual y jerarquía semántica en unidades en uso/instalación estándar.
+- No se modificó código ni contenido técnico. Próximo: respaldo exacto y corrección editorial delimitada M1/M2; mantener bloqueos OEM/técnicos.

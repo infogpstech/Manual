@@ -1202,3 +1202,9 @@
 - navigation.js contempla encabezados h2/h3/h4 con id y data-toc-label; nuevo encabezado 3.1.10 queda preparado para el índice del módulo.
 - GitHub Actions push: sin runs asociados; status checks no publicados. QA real responsive/teclado pendiente.
 - M3 se mantiene implementado en alcance editorial estático; UX101 continúa abierto por validaciones y otros módulos.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / auditoría semántica M1–M2
+- M1: no hay títulos duplicados exactos; se detecta «via SMS» sin tilde y anclas ausentes en dos H4. Sin cambios.
+- M2: no hay títulos duplicados exactos ni imágenes informativas sin alt; se detecta redundancia verbal en unidades descontinuadas y jerarquía de headings inconsistente en unidades activas y configuración de botón de pánico.
+- Contenido eléctrico de modelos, tensión, pinouts y conexiones queda fuera de alcance por revisión OEM/técnica.

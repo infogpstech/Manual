@@ -130,3 +130,9 @@
 - Pruebas: imágenes/rutas preservadas; IDs duplicados 0; divs balanceados; 3 iconos decorativos conservan alt vacío; contenido eléctrico intacto. No hubo GitHub Actions runs ni status checks asociados.
 - M3 queda implementado editorialmente en la pasada estática; QA real de navegador sigue pendiente. La tarea UX101 permanece abierta para QA visual, cotejo binario de imágenes y revisión de los demás módulos.
 - Siguiente: auditoría semántica M1 y M2, sin reabrir correcciones cerradas ni modificar contenido técnico no validado.
+
+
+### MAN-UX-EDITORIAL-001 — auditoría semántica M1–M2 (2026-12-02)
+- M1: 11 encabezados de contenido, 1 imagen informativa con alt, 0 IDs duplicados y 0 títulos duplicados exactos. Hallazgo: «Configuración via SMS (Ejemplos Estándar)» requiere tilde/capitalización; no se detecta duplicidad semántica que justifique eliminar «GPS vs. Rastreador».
+- M2: 12 encabezados de contenido, 18 imágenes con alt, 0 IDs duplicados y 0 títulos duplicados exactos. Hallazgos: frase redundante en «Unidades Descontinuadas»; capitalización «Unidades En uso»; jerarquía H2/H3/H4 inconsistente bajo «Unidades en uso» y dentro de 2.3.1.
+- Siguiente: aplicar correcciones editoriales delimitadas a M1/M2 tras respaldo exacto. No modificar pinouts, tensiones, conexiones directas ni procedimientos eléctricos pendientes de OEM/técnico.

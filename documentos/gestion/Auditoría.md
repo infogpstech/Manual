@@ -4270,3 +4270,25 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Integridad: IDs únicos; nuevo H2 incluye id y data-toc-label. navigation.js incluye selectores de h2/h3/h4 con id y data-toc-label para construir el subíndice; no se requiere cambio JS.
 - Pruebas estáticas: imágenes y rutas preservadas, alt no vacíos nuevos 0, IDs duplicados 0, divs balanceados 60/60, encabezado 3.1.10 único. No se observaron defectos bloqueantes en el diff.
 - GitHub Actions push: sin runs asociados; status checks: sin estados publicados. No equivale a prueba aprobada. QA navegador responsive/teclado pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — auditoría semántica M1–M2 (2026-12-02)
+
+### M1 — modulos/modulo1.html
+- Inventario: 12 encabezados HTML contando el encabezado del panel lateral; 11 encabezados de contenido; una imagen informativa con alt; IDs duplicados 0; títulos duplicados exactos 0.
+- «Configuración via SMS (Ejemplos Estándar)» presenta errata ortográfica («vía») y capitalización inconsistente; además, no tiene ID/data-toc-label, a diferencia de los cuatro subtemas previos.
+- «GPS vs. Rastreador (Tracker)» no duplica literalmente «¿Qué es el Sistema de Rastreo GPS?» ni «Diferenciación de Usos»; aporta una comparación adicional, por lo que no se elimina.
+- Los encabezados 1.2.1 y 1.2.2 son hermanos dentro del acordeón 1.2; no se detecta salto de jerarquía en ese bloque.
+- No se modifica contenido de funcionamiento GPS, magnitudes, señales o comandos SMS: cualquier corrección técnica requiere cotejo de fuente.
+
+### M2 — modulos/modulo2.html
+- Inventario: 13 encabezados HTML contando panel lateral; 12 de contenido; 18 imágenes informativas con alt; IDs duplicados 0; títulos duplicados exactos 0.
+- M2-EDT-TXT-01 (P1): «retirados del catálogo para nuevas instalaciones en instalaciones nuevas» repite la misma idea.
+- M2-EDT-HEAD-02 (P2): «Unidades En uso» presenta capitalización inconsistente; normalizar a «Unidades en uso».
+- M2-EDT-HEAD-03 (P1): bajo «Unidades en uso», «Funcionalidades», «Serie GV300», «Modelo GV58LAU» y «Modelo GV75W» aparecen todos como H2; el contenido muestra que son apartados subordinados al grupo de unidades en uso. Revisar jerarquía para mantener H2 de grupo y H3 de subapartados; conservar H4 para identificación de etiquetas dentro de GV300.
+- M2-EDT-HEAD-04 (P2): «Configuración de Instalación Estándar» está dentro del desarrollo de 2.3.1 Botón de pánico, pero usa H2; debe bajar a H4 como subapartado del procedimiento, sin cambiar su contenido.
+- No se detectan títulos duplicados exactos ni imágenes sin alt. La frase sobre retirar el conector del GV75W, las diferencias de tensión GV300LAU/GV300W y los pinouts se mantienen bloqueados para revisión OEM/técnica; no reescribir ni aprobar en esta pasada.
+
+### Decisión y siguiente paso
+- M1: corrección editorial segura de «vía SMS»; evaluar anclas solo si el alcance de navegación lo requiere.
+- M2: corregir frase redundante y jerarquía de encabezados de unidades en uso/instalación estándar. No tocar contenido técnico, pinouts, tensión, cableado ni imágenes.
