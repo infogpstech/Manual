@@ -1390,3 +1390,9 @@
 - Commit de changelog registrado: `f6a7f024b9d9dab0c7631b533a7f9202cbd06937`.
 - CHANGESLOGS.md refleja la matriz visual y la ausencia de cambios funcionales.
 - Estado de MAN-SRC-CONTENT-009: cotejo visual contextual II–VI documentado; validación de derechos/OEM y tablas rasterizadas pendientes.
+
+
+### MAN-CP-MAN-TASK-RECONCILIATION-001
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de reconciliación de tareas registrado: `5cd2b43cef1404a35848244f3e3c26655e33c9d0`.
+- Estados de extracción/deduplicación sincronizados con el run 46878861942 SUCCESS. QA visual real permanece explícitamente pendiente en las tareas correspondientes.
