@@ -1092,3 +1092,10 @@
 - Comparación inversa PASS: prefijo CSS original íntegro; solo ocho líneas nuevas. Code Review estático 0 blocking / 0 non-blocking / 0 nitpicks.
 - Pruebas estáticas CSS/HTML PASS; navigation.js y reglas móviles sin cambios.
 - QA visual desktop/tablet/móvil pendiente; no se declara cierre total.
+
+
+### MAN-CP-MAN-UX096-B-STRUCTURE-AUDIT — orden pedagógico
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- M1 contiene glosario de 18 términos antes de fundamentos de electrónica; no está al final. Se inventaría secuencia actual de diez módulos y navegación fija en navigation.js.
+- Mover el glosario a M10 puede conservar los diez módulos, pero requiere validar IDs/anchors y TOC. No se modificó HTML/JS.
+- Siguiente: mapa de prerrequisitos y propuesta de orden objetivo; implementación después de respaldo y auditoría de enlaces.
