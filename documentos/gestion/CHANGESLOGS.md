@@ -789,3 +789,5 @@
 | 2026-12-01 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_6.md, documentos/gestion/checkpoint.md, CHANGESLOGS.md | MAN-UX-IMG-MATRIX-004B-INV | Inventario estático M1–M10: cero rutas locales rotas; 86 imágenes en assets/images, 84 con referencia HTML directa y dos pendientes de clasificación. No se eliminan recursos ni se modifica código. |
 
 | 2026-12-01 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Plan_implementacion_UX055.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-IMG-MATRIX-004B-EXT | Se activa el workflow existente de extracción por su trigger push, añadiendo solo comentario identificador. Se documenta el uso del artifact para recuperar medios binarios del DOCX; extracción aún pendiente de verificar. |
+
+| 2026-12-02 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY | Se corrige fallo de integración: Pillow no estaba instalado en el runner. Se añade la dependencia al workflow; no hubo cambios funcionales en M3/CSS en el intento fallido. |

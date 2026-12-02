@@ -77,3 +77,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Evidencia:** DOCX recuperable por fetch_file en Base64; workflow existente extrae word/media y publica artifact fuentes-extraidas por cinco días.
 - **Cambio:** comentario documental añadido al workflow para disparar su trigger push existente. Sin cambios de lógica/permisos.
 - **Siguiente:** recuperar artifact, validar CRC/archivos y cotejar image16 con PDF p.25. Mantener publicación bloqueada hasta inspección visual.
+
+
+### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY
+- Run 46790857886: extracción PASS; integración fallida por dependencia Pillow ausente (`ModuleNotFoundError`).
+- No hubo cambios funcionales ni commit de implementación. Se añade Pillow al paso de instalación y se reintentará el flujo completo.

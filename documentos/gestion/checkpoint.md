@@ -1,3 +1,10 @@
+### MAN-CP-UX-IMG-MATRIX-004C-RETRY — corrección de dependencia de optimización
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a083eabc5a99e2e4643a68fa686b19b499b3c466.
+- La extracción DOCX/PDF del run 46790857886 finalizó correctamente, pero el paso de integración falló al importar PIL: la instalación existente no incluye Pillow.
+- Diagnóstico confirmado en logs: ModuleNotFoundError: No module named 'PIL'. La imagen fuente se extrajo sin error; no se modificaron M3/CSS ni se creó commit funcional.
+- Corrección mínima: añadir pillow a la instalación de dependencias del workflow. No se modifica el script de integración ni la fuente original.
+- Siguiente: reejecutar el workflow, validar optimización, pruebas estáticas, commit automático y despliegue.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004B-EXT-START — extracción binaria automatizada de fuentes
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: be993d0251964263df445b82e087ebf805bd8725.
 - Recuperación GitHub en Base64 confirmada para DOCX Parte II (blob ca4b40a7f713224b93b77fc8923445afa6a94cf0; 31,292,651 caracteres Base64), pero el entorno de orquestación no ofrece un canal directo de escritura de bytes al contenedor.

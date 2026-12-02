@@ -2888,3 +2888,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Existe workflow .github/workflows/extraccion-fuentes.yml con trigger push restringido a su propia ruta, extracción de word/media/* y artifact fuentes-extraidas (retención 5 días). No se altera su lógica de extracción ni permisos; solo se añade comentario de identificación para activar la ejecución por el trigger existente.
 - Respaldo exacto: blob anterior fb f18e43d66099596b29e4ab8e5284224b5f16a0 (SHA exacto: fbf18e43d66099596b29e4ab8e5284224b5f16a0).
 - Criterio: verificar run y artifact antes de dar por extraído el medio; revisar logs de CRC/lectura. No publicar imagen sin inspección visual y cotejo con PDF p.25.
+
+
+### MAN-UX-IMG-MATRIX-004C-RETRY — dependencia faltante en integración
+- El run 46790857886 extrajo correctamente el DOCX/PDF; el paso de integración terminó en error `ModuleNotFoundError: No module named 'PIL'` porque Pillow no estaba incluido en el pip install del workflow.
+- No se produjo modificación de M3/CSS ni commit funcional; el script se detuvo antes de escribir los archivos. Corrección de alcance mínimo: añadir pillow a las dependencias del workflow.

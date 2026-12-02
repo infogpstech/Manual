@@ -26,3 +26,7 @@ Parte II image16.png, extraída del DOCX por el workflow existente; 1090×1042 p
 
 ## Resultado
 La extracción y cotejo del recurso fuente están completados. La integración y las verificaciones estáticas se ejecutan en GitHub Actions; el resultado y hashes se incorporan al checkpoint generado por el script.
+
+
+## Incidencia de ejecución
+Run 46790857886: extracción PASS; integración detenida antes de modificar archivos por ausencia de Pillow. Se añade Pillow a dependencias y se reintenta; no se relajaron pruebas ni criterios de aceptación.
