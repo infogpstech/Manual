@@ -1062,3 +1062,11 @@
 - M9 tiene criterios generales de factibilidad/suspensión, no lista específica de modelos. M2/M4 no contienen política de privacidad del audio.
 - Matriz K actualizada con referencias de línea actuales. No se modifica HTML/CSS/JS ni procedimientos; P0/OEM siguen abiertos.
 - Siguiente: mantener bloqueos y continuar con tareas editoriales/UX no dependientes de aprobación técnica.
+
+
+### MAN-CP-MAN-UX096-A-IMG-AUDIT — inventario inicial de imágenes
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- CSS y M1–M10 auditados estáticamente. 108 etiquetas img: 96 figuras/recursos y 12 iconos warning. M6/M8/M10 sin figuras; M1/M9 solo warning.
+- CSS usa max-height 340px escritorio/280px móvil, no altura uniforme; warning-icon 24×24 px. Clases de float/secuencia declaradas pero sin uso en los módulos.
+- No se detectan img anidados en p; posición semántica de figuras intercaladas en text-block y orientación real pendientes de inspección visual.
+- Sin cambios funcionales. Siguiente: inventario de orientación/contexto, revisar módulos sin figuras y diseñar reglas semánticas antes de implementar.
