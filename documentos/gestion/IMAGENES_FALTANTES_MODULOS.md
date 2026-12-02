@@ -4,7 +4,7 @@
 **Rama:** `redesign/manual-ux-2026-11-30`  
 **Fecha de auditoría:** 2026-12-02  
 **Tarea:** MAN-UX-IMG-GAPS-001  
-**Estado:** preliminar; requiere cotejo visual, fuentes y aprobación técnica antes de producir/publicar recursos.
+**Estado:** auditoría visual inicial completada; reutilización segura en M6 implementada; recursos restantes pendientes de derechos y validación OEM.
 
 ## Criterio
 Se incluyen módulos sin imágenes descriptivas/contextuales (o con solo iconos de advertencia). Las propuestas son recursos didácticos, no diagramas de instalación. No se deben inventar pines, colores, tensiones, rutas de cableado ni ubicaciones de módulos.
@@ -29,7 +29,7 @@ Se incluyen módulos sin imágenes descriptivas/contextuales (o con solo iconos 
 | P2 | M10 — Mitsubishi L200 / ZNA Rich 6 y 7 | Fichas comparativas de arquitectura electrónica y particularidades verificadas por generación | Mostrar diferencias de plataforma y curiosidades técnicas | No crear hasta disponer de fuente OEM específica; no extrapolar entre marcas/modelos |
 
 ## Módulos sin figuras confirmadas en el inventario estático
-- **M6:** 0 etiquetas img.
+- **M6:** 1 figura contextual reutilizada de M5 + 1 icono de advertencia.
 - **M8:** 0 etiquetas img.
 - **M10:** 0 etiquetas img.
 - **M1 y M9:** solo iconos de advertencia; no tienen figuras contextuales en el HTML actual.
@@ -48,3 +48,13 @@ Se incluyen módulos sin imágenes descriptivas/contextuales (o con solo iconos 
 - Confirmación de variantes/años/mercados para BMW, Mercedes-Benz, Nissan, Mitsubishi y ZNA.
 - Selección de recursos con derechos verificables y generación de alt text.
 - QA de ubicación, tamaño y responsive tras integrar cada figura.
+
+
+## Resultado de auditoría visual por módulo — 2026-12-02
+- **M1:** conserva solo icono de advertencia. No se localizaron diagramas de GNSS o arquitectura CAN adecuados en las fuentes; se requiere ilustración conceptual original/licenciada y revisión terminológica.
+- **M6:** se confirmó que el módulo no tenía figura contextual. Se reutilizó en §6.1 `assets/images/m2_prevencion_de_corto_circuito_11.png`, ya publicada en M5, con alt text descriptivo. El módulo ahora contiene una figura contextual y el icono de advertencia. No se creó un asset nuevo. Las secuencias de clips/conectores y almacenamiento siguen sin recurso aprobado.
+- **M8:** ya contiene una tabla HTML de fallas comunes; no tiene figuras contextuales. Parte VII image20–23 ofrece una secuencia de verificación de fusibles, ejemplo de fusible dañado/OK y gráficos de tipos/código de colores. Son candidatos, no aprobados: verificar derechos, exactitud, valores y advertencias del fabricante antes de integrar. No sustituir la tabla existente sin una necesidad didáctica demostrada.
+- **M9:** conserva solo icono de advertencia. Las fuentes inspeccionadas no ofrecen una clasificación visual genérica y autorizada de híbridos/eléctricos, Smart Key, pesados y motocicletas; se mantienen como propuesta de iconografía original sin afirmar compatibilidad.
+- **M10:** continúa sin figuras. No se encontraron recursos OEM aptos para IBS/sensor de batería, gestión energética o IPDM E/R. Se mantiene bloqueado hasta obtener documentación por marca, modelo, año, versión y mercado.
+- **Derechos y calidad:** los candidatos extraídos de Word incluyen metadatos de stock o generación automática en algunos casos. No se consideran licencia ni validación técnica. No se publican sin confirmación.
+- **Resultado:** inventario visual actualizado; una reutilización segura en M6. M1/M8/M9/M10 permanecen con brechas visuales o recursos candidatos pendientes.
