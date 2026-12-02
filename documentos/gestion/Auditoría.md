@@ -3258,3 +3258,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Code Review favorable: diff limitado al bloque objetivo; sin incidencias bloqueantes ni regresiones detectadas.
 - GitHub Pages run 46884015283: SUCCESS, build y deploy.
 - Commit funcional: `baff87ba61f7626b3022f9f660574037d7ba526e`. Tarea completada.
+
+
+### MAN-UX-IMG-MATRIX-004E — cotejo de Parte I image7 (GV300W)
+- Fuente: Parte I `word/media/image7.png`, párrafo 240; 449 × 318 px, RGBA, 154,078 bytes; SHA-256 `5f71d25795d8be11d2df666946ae45cdd46c4aa8f630cd041fbc6caea9125fb2`.
+- La figura muestra la etiqueta GV300W, el conector lateral y la tabla impresa de asignación de pines. El mapa de contexto identifica la familia GV300; la etiqueta de la figura permite precisar que el dispositivo fotografiado es GV300W.
+- Se cotejó visualmente con `assets/images/m2_etiqueta_gv300w_redacted.webp` (blob `fb80558b04a2058a8e5ef1e608a4fb3e1c75a305`). Corresponde a la misma fotografía y al mismo detalle técnico; la versión publicada difumina el código de barras y el IMEI.
+- M2 ya contiene una única referencia al asset dentro de «Identificación de etiquetas GV300LAU y GV300W», con alt descriptivo y pie de imagen que identifica la variante y advierte que sus especificaciones son propias del modelo.
+- Hallazgo resuelto por reutilización: no publicar el archivo fuente con el identificador legible, no duplicar el asset y no modificar HTML/CSS.
+- Verificación: fuente/asset cotejados visualmente; ubicación correcta; identificador oculto en el recurso publicado; sin cambios funcionales. Plan UX076.
