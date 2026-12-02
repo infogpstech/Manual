@@ -2793,3 +2793,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
   - Móvil 390×844: H1 31.2px/34.944px, subtítulo 16px/26.4px; 0 píxeles distintos.
 - Las capturas antes/después fueron generadas y comparadas en los tres tamaños; el resultado es pixel-identical en el harness. La prueba no sustituye una revisión en el sitio desplegado con la imagen real de portada.
 - Code Review estático: 0 blocking, 0 non-blocking, 0 nitpicks. QA en sitio publicado y Beta permanecen pendientes.
+
+
+### MAN-UX-AUD-031 — asegurar el área de trabajo antes de inspección M3
+- Fuente primaria: Manual Borrador.pdf, página impresa 25, sección 3 «Asegurar el área de trabajo» e infografía de cinco verificaciones. Se recupera el PDF desde el artefacto fuentes-extraidas (artifact 15526130421).
+- M3 ya contiene una indicación general de despejar el área, abrir puertas y confirmar disponibilidad, pero no explicita todos los cinco controles de la fuente.
+- Controles fuente: (1) verificar que el vehículo esté correctamente estacionado; (2) comprobar que las puertas puedan abrirse completamente; (3) trabajar en un lugar sin tránsito de personas para mantener privacidad; (4) confirmar que el vehículo no esté siendo reparado mecánicamente, lavado o intervenido para instalar accesorios; (5) comprobar que el vehículo pueda encenderse.
+- Destino: M3 §3 «Recepción del Vehículo», bajo «Preparación y aseguramiento del área de trabajo», antes de la inspección visual inicial §5. El bloque de disponibilidad ya contiene parte del control de trabajos simultáneos; se ajustará para coincidir con la fuente.
+- La infografía fuente de PDF p.25 no está publicada en M3. No se encontró un asset equivalente confirmado en el directorio actual; la figura queda pendiente de derechos y carga binaria verificable.
+- Alcance: añadir una lista breve de cinco verificaciones y ajustar la frase de disponibilidad. No reordenar las secciones ni duplicar el contenido de inspección visual §5.

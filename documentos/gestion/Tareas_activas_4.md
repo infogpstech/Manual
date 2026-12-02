@@ -90,7 +90,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 ## MAN-UX-AUD-031 — asegurar el área de trabajo antes de inspección
 - Fuente auxiliar: `Modulo 1.pdf`, página impresa 25, sección 3 e infografía.
 - M3 omite el paso y cinco verificaciones: estacionamiento correcto, apertura completa de puertas, área sin tránsito de personas, ausencia de trabajos simultáneos (reparación/lavado/accesorios) y capacidad de encendido.
-- Incorporar el paso en la secuencia adecuada y preservar su infografía, después de cotejar el flujo completo. No editar aún; auditoría abierta y DOCX Parte III inaccesible desde GitHub.
+- Fuente primaria recuperada: Manual Borrador.pdf, página impresa 25, sección 3 e infografía de cinco pasos. DOCX Parte III sigue sin acceso textual directo, pero el PDF fuente permite verificar los cinco controles.
+- M3 contiene una preparación general del área, pero no explicita los cinco controles completos. Incorporarlos dentro de «3. Recepción del Vehículo» bajo «Preparación y aseguramiento del área de trabajo»: estacionamiento correcto, apertura completa de puertas, lugar sin tránsito de personas, inactividad de reparaciones/lavado/instalación de accesorios y capacidad de encendido.
+- La infografía del PDF p.25 no está publicada en M3; su recuperación visual queda pendiente de autorización y carga binaria verificable. No sustituirla por una imagen distinta.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## MAN-UX-AUD-032 — completar inspección visual interior y evidencia fotográfica

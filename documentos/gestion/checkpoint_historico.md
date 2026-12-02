@@ -2123,3 +2123,17 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Siguiente: cotejar las imágenes fotográficas y diagramas de Parte V con los assets publicados y validar los cuatro videos antes de decidir si se conservan los QR.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-TOOLS-DETAIL-007 — uso correcto y precauciones de herramientas M5
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Tarea MAN-UX-TOOLS-DETAIL-007: se añaden bloques de uso correcto y precauciones para desarmadores, cutter, pelacables y remachadora en M5, basados en DOCX Parte II.
+- Commit funcional: d9602de1af204e228323fd00f19d7f8b9ce24728; corrección de pelacables: 47584f0f5c8674529c7a6b0d86ad8586a96a9b9d; blob final M5 b6117bed414812f3879e522b51dc37dec3d2d249.
+- Respaldo exacto M5: cdc34271f74f29273bce366b814ca4bfd3cdc565 en documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-DETAIL-007/.
+- Comparación inversa: PASS; retirar los cuatro bloques agregados restaura byte por byte el respaldo. Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, seis imágenes existentes preservadas. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
+- Auditoría, Tareas_activas y CHANGESLOGS actualizados. No se afirma QA de navegador ni build Pages.
+- Próximo: continuar con la revisión editorial de los contenidos de recepción del vehículo en DOCX Parte II frente a M3 y su matriz de imágenes. Mantener QA/Beta para la fase final.
+
+

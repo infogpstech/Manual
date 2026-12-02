@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-TOOLS-DETAIL-007 — uso correcto y precauciones de herramientas M5
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Tarea MAN-UX-TOOLS-DETAIL-007: se añaden bloques de uso correcto y precauciones para desarmadores, cutter, pelacables y remachadora en M5, basados en DOCX Parte II.
-- Commit funcional: d9602de1af204e228323fd00f19d7f8b9ce24728; corrección de pelacables: 47584f0f5c8674529c7a6b0d86ad8586a96a9b9d; blob final M5 b6117bed414812f3879e522b51dc37dec3d2d249.
-- Respaldo exacto M5: cdc34271f74f29273bce366b814ca4bfd3cdc565 en documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-DETAIL-007/.
-- Comparación inversa: PASS; retirar los cuatro bloques agregados restaura byte por byte el respaldo. Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, seis imágenes existentes preservadas. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
-- Auditoría, Tareas_activas y CHANGESLOGS actualizados. No se afirma QA de navegador ni build Pages.
-- Próximo: continuar con la revisión editorial de los contenidos de recepción del vehículo en DOCX Parte II frente a M3 y su matriz de imágenes. Mantener QA/Beta para la fase final.
-
-
 ### MAN-CP-UX-RECEPTION-008 — cierre de recepción del vehículo M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Tarea MAN-UX-RECEPTION-008: M3 solicita llaves/control y documentos de identificación del vehículo; incorpora el aseguramiento del área de trabajo; distingue el procedimiento de encendido con llave mecánica y Smart Key según DOCX Parte II.
@@ -268,3 +258,13 @@
 - Chromium/Playwright antes/después en 1440×900, 768×1024 y 390×844: estilos computados coincidentes y 0 píxeles distintos por viewport en harness aislado.
 - MAN-UX-AUD-035 completada en código y QA comparativa. QA en sitio desplegado con la imagen real y Beta pendientes.
 - Próximo: continuar con las tareas activas de implementación que no dependen de QA global; revisar pendientes del registro.
+
+
+### MAN-CP-UX-AUD-031-START — recuperación de aseguramiento del área M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: cc6f934b022fd43f861225b8e772c6ece021e83e.
+- Se recupera el PDF fuente p.25 del artefacto fuentes-extraidas (artifact 15526130421). La sección 3 exige cinco controles: estacionamiento, apertura completa de puertas, lugar sin tránsito, ausencia de trabajos simultáneos y capacidad de encendido.
+- M3 contiene una preparación general, pero omite los cinco controles explícitos. Se incorporarán bajo «Preparación y aseguramiento del área de trabajo» en M3 §3.
+- La infografía fuente queda pendiente; no hay asset equivalente confirmado ni carga binaria verificable.
+- MAN-UX-AUD-031 existente se actualiza; no se crea ID duplicado. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-031/modulos__modulo3.html.
+- Plan UX050 y auditoría registrados. Sin cambios de código en este commit.
+- Siguiente: incorporar las cinco verificaciones y validar contra la fuente y el respaldo.
