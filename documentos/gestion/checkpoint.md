@@ -2396,3 +2396,8 @@
 - M3 §3.1.6 actualizado en commit `b8b10d5547e7380a64fec4939cc0f0fee98cda9a`: se añade `EPC_CHECK.png` inmediatamente después del panel general de testigos, con alt descriptivo y nota de variación/consulta OEM.
 - No se añade diagnóstico ni procedimiento; no se modifica M7, CSS, IDs ni otros recursos.
 - Siguiente: alinear mockup M3 y ejecutar comparación inversa y pruebas estáticas.
+
+
+### MAN-CP-MAN-INDICATORS-001-MOCKUP
+- Mockup M3 actualizado en commit `b5f3875c35dfd54ef90270290f12847017c2d30d`: EPC se incorpora junto a la imagen de testigos generales en la misma sección.
+- Se conserva la distinción con Check Engine y se muestra la nota de variación por vehículo. Siguiente: comparación inversa, rutas, alt, IDs, estructura y Code Review.
