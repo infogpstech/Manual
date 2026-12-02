@@ -178,3 +178,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - M8 ya contiene tabla de fallas; los recursos de fusibles de Parte VII image20–23 son candidatos, pero derechos, exactitud y valores requieren revisión. No integrarlos en esta fase.
 - M1/M9 requieren ilustraciones conceptuales originales/licenciadas; M10 queda bloqueado a documentación OEM para IBS/gestión energética/IPDM E/R.
 - Respaldo previo M6: pendiente de capturar inmediatamente antes de la edición. Sin cambios CSS ni procedimientos técnicos.
+
+
+### Resultado de MAN-UX-IMG-GAPS-001 — reutilización M6 (2026-12-02)
+- M6 §6.1 incorpora una figura de herramientas plásticas ya publicada en M5; no se creó ni modificó asset.
+- Comparación exacta contra respaldo M6 PASS; div balanceados, IDs únicos, referencia única y contenedor existente.
+- El inventario por módulo queda actualizado. M1/M8/M9/M10 mantienen recursos pendientes por falta de derechos, evidencia o documentación OEM.
+- La tarea queda parcialmente implementada; QA visual responsive pendiente.
