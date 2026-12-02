@@ -871,3 +871,6 @@
 
 
 | 2026-12-02 | scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md, documentos/gestion/Plan_implementacion_UX074.md, checkpoint.md, Auditoría.md, Tareas_activas_7.md | MAN-UX-IMG-RECOVERY-003 | Se añaden instrucciones completas al MD de pendientes y deduplicación visual RGBA entre PDF/DOCX y dentro de las fuentes. Se identifican seis coincidencias cruzadas, 45 repeticiones PDF y 26 DOCX. Validación Actions 46877648153 en curso. |
+
+
+| 2026-12-02 | scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md, Plan_implementacion_UX074.md, checkpoint.md, Auditoría.md, Tareas_activas_7.md | MAN-UX-IMG-RECOVERY-003-CLOSE | Se validan ambos extractores con fuentes reales: 447 archivos únicos y 78 duplicados reutilizados localmente; pipeline SUCCESS con 251 imágenes PDF únicas, 51 referencias PDF reutilizadas, 27 duplicados DOCX registrados y cero errores. |
