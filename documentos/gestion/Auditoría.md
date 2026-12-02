@@ -3468,3 +3468,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Riesgo: cambiar icono no valida el procedimiento de conexión directa en M2 ni los procedimientos eléctricos existentes. No editar texto.
 - Respaldos exactos de trabajo (blobs no versionados): M1 6930f0d7d15e40e23e0407bec4931270306ec667; M2 aff9be2533c5a0c5d62c740740e974f6b0f64c66; M3 1e4119f09c6d62ceaf49702e729f957d2e367665; M4 5a265bad08b99fcd3a85c0040a976faa5343e710; M5 f880c96558f45b3a05744afe1866a7957ea5cfba; M6 709dd75e01f5a711083acc9c2812618200983020; M7 f2a07294533cfc709e2d1d330e17dbede6c4c94d; M8 78824c38e93bd0ce2136b8c8575353c564f18222; M9 bef3fddd9d9c16334f266d02fc1c73a805a8ebb6; M10 e362eaf4e9f084e38571280fea91176b6361e1b3.
 - No HTML modificado durante auditoría. Revisión estática; QA navegador real pendiente.
+
+### MAN-UX-WARN-ICONS-001 — implementación y revisión
+- Se clasifican 12 bloques de advertencia/nota de M1–M10 mediante consecuencia técnica.
+- Cambios aplicados: M2 dos, M3 una (neutro/freno), M4 una (soldadura), M5 dos (medición y desconexión de batería), M7 una (relé), M9 una (alto voltaje) a warning_icon1.png.
+- Se mantienen como warning_icon.png: M1 regla general de fusibles, M3 completar orden y registrar anomalías, M5 mantenimiento de herramientas.
+- Commit funcional: 655b0180aeb09b6cb0e0f0f55cc3c20b9a95cd87. Diff revisado: solo ocho atributos src cambiados; seis módulos; ningún cambio de contenido/CSS/JS.
+- Recuento estático final: 12 bloques; 8 iconos de precaución/peligro y 4 de nota importante. Assets y rutas relativos existentes.
+- Code Review: PASS para el alcance visual. QA navegador real pendiente.

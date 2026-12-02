@@ -314,3 +314,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Cambios previstos: 8 bloques a warning_icon1: M2 (2), M3 (1), M4 (1), M5 (2), M7 (1), M9 (1). Mantener 4 como nota importante: M1 (1), M3 (2), M5 (1).
 - No alterar texto técnico, procedimientos, estilos, clases ni layout. M2 conserva una recomendación de conexión directa no validada; cambiar el icono no aprueba ese procedimiento.
 - Pruebas: inventario 12; distribución 8/4; assets y rutas; comparación inversa exacta, diff y Code Review. QA visual de navegador pendiente si no hay navegador conectado.
+
+### Resultado MAN-UX-WARN-ICONS-001 — implementación y Code Review
+- **Estado:** completada en fase estática.
+- Se cambian 8 iconos a warning_icon1.png: M2 (2), M3 (1), M4 (1), M5 (2), M7 (1), M9 (1). Se conservan 4 warning_icon.png: M1 (1), M3 (2), M5 (1).
+- Verificación post-cambio: 12 bloques totales; distribución exacta 8 advertencias/peligros y 4 notas importantes. M6/M8/M10 sin bloques iconográficos.
+- Code Review del commit 655b0180aeb09b6cb0e0f0f55cc3c20b9a95cd87: seis archivos HTML; ocho cambios de una línea, únicamente src de icono. Sin cambios de texto, CSS, estructura ni lógica.
+- Assets warning_icon.png y warning_icon1.png presentes en Git. Rutas relativas comprobadas.
+- Comparación inversa: los parches confirman que solo cambia la ruta del icono en los ocho bloques previstos. No se detectan cambios fuera de alcance.
+- Limitación: QA visual en navegador real pendiente; la verificación de conteos/rutas es estática.

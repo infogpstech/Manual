@@ -32,3 +32,10 @@ Se registran los SHA originales de M1–M10 en Auditoría.md y checkpoint.md. So
 
 ## Implementación y verificación
 Cambiar exclusivamente el atributo src en ocho bloques: M2 (2), M3 (1), M4 (1), M5 (2), M7 (1), M9 (1). No modificar M1/M6/M8/M10. Verificar 12 bloques, distribución 8/4, existencia/rutas de PNG, comparación exacta contra respaldos y diff. QA visual de navegador pendiente si no existe navegador real.
+
+## Resultado de implementación
+- Commit funcional: 655b0180aeb09b6cb0e0f0f55cc3c20b9a95cd87.
+- Ocho rutas de icono cambiadas y cuatro conservadas según matriz de clasificación.
+- Verificación de los diez módulos: 12 bloques; 8 warning_icon1 y 4 warning_icon.
+- Code Review del diff PASS: exclusivamente ocho atributos src modificados. Sin cambios en texto, CSS, JS ni estructura.
+- Assets presentes y rutas relativas válidas. QA visual de navegador real pendiente.
