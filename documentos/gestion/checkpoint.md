@@ -2163,3 +2163,11 @@
 - QA de navegador, teclado y lector de pantalla permanece pendiente. Chromium local está bloqueado por política de la organización según Consolidacion_prioridades_UX.md; no se elude esa restricción.
 - GitHub Pages workflow del commit 787ec143ff2dd666d624508a0adbece446153347 estaba in_progress en el último sondeo; no confundir build/deploy con QA visual.
 - Siguiente: obtener entorno de navegador autorizado, ejecutar 360/390/768/1366 px y pruebas funcionales/accesibilidad; revisar visualmente recursos PNG/WEBP. No cerrar UX101 hasta completar.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M5-M7-HEADINGS
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `e0688612a7c551e5eeedb5f6babeb031bc26f419`.
+- Respaldos exactos: M4 `a1c4e9f317f18ba2b060d149ce654c16d3afec73`; M5 `d7f79cd95f2bb925d3b0906426a67c7f43752186`; M7 `09ceea65610b0c8a432665f7a461b53d7e1dff8c`; mockup M7 `5286da630ca33d4a5debc92c864fe50a4c962324`.
+- Se aplican seis sustituciones editoriales en M4/M5/M7 y mockup M7 para precisión, ortografía y eliminación de duplicación bilingüe.
+- No se modifican IDs, enlaces, imágenes ni contenido técnico. QA navegador pendiente; P0 eléctrico M7 sigue bloqueado.

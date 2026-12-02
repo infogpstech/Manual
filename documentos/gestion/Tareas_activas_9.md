@@ -225,3 +225,12 @@
 - Pruebas estáticas: etiquetas principales balanceadas, 0 alt ausentes, 0 IDs duplicados, 0 rutas inexistentes, viewport/media query presentes y 0 recursos externos.
 - Code Review estático sin bloqueantes. No se modifica HTML productivo ni contenido técnico.
 - Siguiente: QA visual responsive, navegación por teclado/lector de pantalla y cotejo binario de imágenes en entorno autorizado. Mantener pendiente el desarrollo validado del caso 1 de M9.
+
+
+
+### MAN-UX-EDITORIAL-001 — títulos M4/M5/M7 normalizados
+- M4: «Fotos de Certificación» → «Evidencia fotográfica de la instalación».
+- M5: «Navaja o Cutter» → «Navaja o cúter»; «Pela Cable o Desguarnizador» → «Pelacables»; «Otras Herramientas» → «Otras herramientas»; «Desarmadores:» → «Desarmadores».
+- M7: «Operación Detallada del Relé (Relay) de 5 Pines» → «Funcionamiento del relé de 5 pines»; mockup alineado.
+- Respaldos: M4 `a1c4e9f317f18ba2b060d149ce654c16d3afec73`, M5 `d7f79cd95f2bb925d3b0906426a67c7f43752186`, M7 `09ceea65610b0c8a432665f7a461b53d7e1dff8c`, mockup M7 `5286da630ca33d4a5debc92c864fe50a4c962324`.
+- Seis sustituciones textuales; sin cambios de IDs, enlaces, imágenes ni procedimientos. QA navegador pendiente.

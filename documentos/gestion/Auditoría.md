@@ -4392,3 +4392,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Validación estática M3/M9/M10: 30 imágenes informativas M3 conservadas; M9/M10 sin imágenes; alt ausentes 0; IDs duplicados 0; rutas inexistentes 0; balance de etiquetas principales correcto; viewport y media query móvil presentes; recursos externos 0.
 - Code Review del commit adba876d9aa2c348c985371bc109131618c7b07e: cambios limitados a mockups y checkpoint, sin modificaciones en módulos productivos ni instrucciones OEM. Sin bloqueantes estáticos.
 - QA de navegador, teclado, lector de pantalla y comparación binaria no ejecutados. El caso 1 de M9 queda registrado como contenido fuente incompleto pendiente de información validada.
+
+
+## MAN-UX-EDITORIAL-001 — normalización de títulos M4/M5/M7 (2026-12-02)
+- Respaldos exactos: M4 `a1c4e9f317f18ba2b060d149ce654c16d3afec73`; M5 `d7f79cd95f2bb925d3b0906426a67c7f43752186`; M7 `09ceea65610b0c8a432665f7a461b53d7e1dff8c`; mockup M7 `5286da630ca33d4a5debc92c864fe50a4c962324`.
+- M4: «Fotos de Certificación» pasa a «Evidencia fotográfica de la instalación».
+- M5: «Navaja o Cutter» pasa a «Navaja o cúter»; «Pela Cable o Desguarnizador» a «Pelacables»; «Otras Herramientas» a «Otras herramientas»; se retira el colon redundante de «Desarmadores:».
+- M7: «Operación Detallada del Relé (Relay) de 5 Pines» pasa a «Funcionamiento del relé de 5 pines»; el mockup se alinea con el mismo rótulo.
+- Comparación inversa: seis sustituciones exactas; no se alteran IDs, enlaces, imágenes, párrafos técnicos ni procedimientos. Code Review editorial estático PASS; QA navegador pendiente.
+- El bloqueo P0 de M7 (prueba invasiva de corte y procedimientos de relé/motocicleta) permanece sin cambios.

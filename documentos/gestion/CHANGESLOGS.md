@@ -1283,3 +1283,11 @@
 - M10: se incorporan los 18 términos del glosario y las cuatro filas del control documental; textos de fabricantes alineados con el manual.
 - Pruebas estáticas PASS: etiquetas balanceadas, 0 alt ausentes, 0 IDs duplicados, 0 rutas inexistentes, viewport/móvil presentes, sin recursos externos.
 - Code Review estático sin bloqueantes. QA navegador real pendiente.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: normalización de títulos M4/M5/M7
+- M4: «Fotos de Certificación» se sustituye por «Evidencia fotográfica de la instalación».
+- M5: nomenclatura corregida a «Navaja o cúter», «Pelacables», «Otras herramientas» y «Desarmadores».
+- M7: título del relé simplificado a «Funcionamiento del relé de 5 pines»; mockup alineado.
+- Seis cambios editoriales; sin modificaciones técnicas, IDs, imágenes o rutas. QA navegador pendiente.
