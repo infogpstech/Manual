@@ -1518,3 +1518,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de auditoría registrado: `2e4ce768fa61ffc107d0e930f0eb10a4f61dbd50`.
 - Auditoría.md registra el conteo de alt y la distinción cromática entre iconos de advertencia.
+
+
+### MAN-CP-MAN-WARN-CLASS-002-CHANGELOG
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de changelog registrado: `f72a865dce106da9812c51c02de20cafb9a6c70b`.
+- Se registra el resultado estático de accesibilidad sin declarar QA de navegador.
