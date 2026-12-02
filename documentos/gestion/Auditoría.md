@@ -3737,3 +3737,17 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - `node --check` sobre image-layout.js: PASS.
 - Harness DOM simulado: PASS en seis escenarios (float vertical entre párrafos, bloque junto a heading, bloque horizontal, bloque sin dimensiones, grupo consecutivo y figura directa de panel no procesada).
 - QA visual real desktop/tablet/móvil continúa pendiente.
+
+
+### MAN-UX-IMG-LOCK-001 — auditoría de menciones a botones del control remoto
+- M7 §16, paso 5: «presionar dos (2) veces el botón de cierre de seguros»; requiere el icono pequeño de candado cerrado junto al texto.
+- M7, Nota técnica adicional en identificación de apertura: «presionar dos veces el botón de apertura de seguros»; requiere el icono de candado abierto junto a la instrucción.
+- Las menciones de M2 sobre señales/pines, M3 sobre registro/inspección y M4 sobre checklist no instruyen pulsar botones del control remoto; no se insertan iconos allí.
+- El WebP combinado actual aparece como imagen de bloque después del procedimiento de cierre. El árbol actual no contiene los PNG individuales `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png`; la integración se bloquea hasta disponer de los originales.
+- Diseño de integración: clase inline compacta, altura visual pequeña, ancho auto, alineación central con la línea de texto y margen mínimo; no alterar párrafo ni línea base.
+
+### MAN-UX-INDICATORS-001 — auditoría contextual de testigos
+- M3 ya incluye `m3_giro_llave_y_testigos.webp` en referencias de encendido y `m1_inspeccion_de_vehiculo_11.png` en el apartado de inspección de testigos (Check Engine, estabilidad, presión, ABS, airbag, batería y aceite).
+- M7 ya incluye `m7_testigo_motor.webp` junto a una nota referencial de testigo de avería del motor y variación por vehículo.
+- No se encontró EPC literal en M1–M10 ni archivo EPC dedicado en el árbol. No equiparar EPC con Check Engine ni generar un recurso sin fuente/licencia.
+- Decisión: mantener los recursos existentes; sin cambios de HTML/assets.

@@ -1197,3 +1197,17 @@
 - `node --check assets/js/image-layout.js`: PASS.
 - Harness DOM simulado: 6/6 PASS — vertical entre párrafos flota; figura junto a heading bloquea; horizontal bloquea; dimensión desconocida bloquea; figuras consecutivas se agrupan; figura directa del panel no se procesa.
 - No se ejecutó navegador real. QA visual responsive permanece pendiente; no se cierra la tarea.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-AUDIT — ubicaciones de iconos de control remoto
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: `8a31f1f97de7e3580b25b67ff232e50681168a81`.
+- M7 §16 paso 5 es la única instrucción de pulsar dos veces cierre; la Nota técnica adicional en el apartado de apertura indica pulsar dos veces apertura.
+- M2/M3/M4 contienen menciones de funciones o verificación, no instrucciones de pulsación del control remoto.
+- El WebP combinado permanece como imagen de bloque. Los PNG individuales `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` no existen en el árbol consultado; no se modifica el módulo hasta disponer de los originales.
+- Siguiente: integrar ambos iconos inline con tamaño compacto y alineación central cuando se reciban los archivos.
+
+### MAN-CP-MAN-UX-INDICATORS-001-AUDIT — testigos de motor/EPC
+- M3 ya muestra `m3_giro_llave_y_testigos.webp` y `m1_inspeccion_de_vehiculo_11.png` en contexto de encendido/verificación de testigos.
+- M7 ya muestra `m7_testigo_motor.webp` junto a nota referencial y variación por vehículo.
+- No hay mención EPC literal ni asset EPC dedicado en M1–M10. No asumir equivalencia entre EPC y Check Engine.
+- Sin cambios funcionales; recursos existentes conservados.

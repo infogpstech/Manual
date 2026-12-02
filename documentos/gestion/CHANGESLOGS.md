@@ -972,3 +972,6 @@
 
 
 | 2026-12-02 | assets/js/image-layout.js, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003-TEST | Node syntax check PASS y harness DOM simulado 6/6 PASS para contextos de float/bloque/secuencia. QA navegador responsive pendiente. |
+
+
+| 2026-12-02 | modulos/modulo7.html (solo auditoría), modulos/modulo2.html, modulos/modulo3.html, modulos/modulo4.html, assets/images (inventario), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-LOCK-001 / MAN-UX-INDICATORS-001 | Se identifican dos ubicaciones para iconos inline (cierre y apertura) en M7; los PNG originales aún no existen en la rama. Testigos de motor ya están representados en M3/M7; EPC no aparece ni tiene asset dedicado. Sin cambios funcionales. |

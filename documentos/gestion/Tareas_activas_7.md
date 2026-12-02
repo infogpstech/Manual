@@ -548,6 +548,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-LOCK-001 — iconos pequeños de cierre y apertura de seguros
+**Estado:** auditoría completada; integración bloqueada por disponibilidad de los PNG originales.
+
+- **Auditoría M1–M10:** las menciones que realmente instruyen pulsar un botón del control remoto se localizan en M7: §16, paso 5 (cierre, dos pulsaciones) y el párrafo de Nota técnica adicional (apertura, dos pulsaciones para desactivar la alarma). M2 describe señales de apertura/bloqueo, M3 registra/verifica funciones y M4 incluye checklist; no ordenan pulsar los botones del control remoto.
+- **Ubicación:** icono de cierre inline junto al texto del paso 5; icono de apertura inline junto a la mención de presionar dos veces apertura. El WebP combinado actual aparece como bloque después de la lista y no reemplaza los iconos inline.
+- **Assets:** el árbol recursivo del HEAD confirma `m7_sleep_mode_locks.webp` y no contiene `m7_sleep_mode_locks.png` ni `m7_sleep_mode_unlocks.png`. No se integran recursos inexistentes ni se recorta/reconstruye el WebP combinado.
+- **Dependencia:** recibir los dos PNG originales para validar dimensiones, transparencia y contenido. Después, reemplazar el WebP combinado si las dos imágenes individuales cubren sus usos.
+- **Criterios de layout:** clase inline dedicada, altura visual compacta, ancho automático, `vertical-align:middle`, margen lateral mínimo, sin afectar altura de línea; alt breve y contextual.
 - **Fase:** auditoría e integración editorial de iconos de controles del vehículo.
 - **Estado:** registrada; auditoría específica e integración pendientes.
 - **Recursos indicados:** `assets/images/m7_sleep_mode_locks.png` (botón de cierre) y `assets/images/m7_sleep_mode_unlocks.png` (botón de apertura). En el HEAD actual solo existe `m7_sleep_mode_locks.webp`; los dos PNG solicitados aún no aparecen en el árbol de la rama.
@@ -558,6 +565,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia:** incorporar/recuperar los dos PNG originales antes de integración. Plan UX097.
 
 ## MAN-UX-INDICATORS-001 — uso contextual de testigo de motor y EPC
+**Estado:** auditoría contextual completada; sin cambios funcionales necesarios en los recursos existentes.
+
+- **M3:** `m3_giro_llave_y_testigos.webp` ya aparece en «Referencias visuales adicionales» del procedimiento de encendido; `m1_inspeccion_de_vehiculo_11.png` muestra varios testigos, incluido Check Engine, después del apartado de verificación de testigos del tablero.
+- **M7:** `m7_testigo_motor.webp` ya aparece junto a la nota «Ejemplo visual de testigo de avería del motor; los indicadores pueden variar según el vehículo», en el contexto de posibles testigos al evaluar el método de corte a bomba.
+- **EPC:** no se encontró mención literal EPC en M1–M10 ni un asset con nombre EPC en el árbol de imágenes revisado. No se sustituye EPC por Check Engine ni se inventa un indicador.
+- **Decisión:** conservar las tres referencias existentes en sus ubicaciones; no duplicar recursos ni crear iconografía sin fuente y licencia.
 - **Fase:** auditoría visual y semántica de indicadores del tablero.
 - **Estado:** registrada; inventario contextual pendiente.
 - **Alcance:** revisar las menciones a testigo de motor, avería del motor y EPC en M1–M10; reutilizar los recursos existentes solo cuando el significado y el contexto coincidan.

@@ -62,3 +62,8 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Implementación estática M1/M10 completada con respaldo exacto, diff limitado y TOC dinámico sin cambios.
 - Cuatro registros exactos y dos columnas; sin fechas/autores.
 - Pruebas estáticas PASS. QA responsive y activación real del acordeón/TOC pendiente.
+
+
+## Auditoría MAN-UX-IMG-LOCK-001 / MAN-UX-INDICATORS-001
+- Iconos de control remoto: dos ubicaciones confirmadas en M7 (cierre en §16 paso 5; apertura en nota técnica del apartado de apertura). Los PNG individuales no existen aún en la rama, por lo que no se integra ni recrea el recurso.
+- Testigos: M3 ya usa referencias visuales de testigos en encendido/inspección; M7 usa el icono de motor junto a su nota. EPC no aparece en el texto y no hay asset dedicado; no se infiere equivalencia con Check Engine.
