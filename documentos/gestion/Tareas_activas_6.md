@@ -211,3 +211,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 ### Incidencia MAN-UX-RECEPTION-IMG-009D-RETRY
 - Run 46793962389: extracción PASS; script image16/17 repitió documentación; script image14/15 falló en comparación inversa porque ya estaba integrado.
 - No hubo cambios funcionales nuevos. Se añaden guardas idempotentes para permitir que el siguiente script de image19/20/22/24 se ejecute sin duplicar commits.
+
+
+### Cierre MAN-UX-RECEPTION-IMG-009D
+- **Commit funcional:** 80b045d9f45723a2b89b8584b751998cbc3724c6.
+- **Workflow:** 46794312159 SUCCESS.
+- **Resultado:** image19/20/22/24 integradas en M3 §6 en grid responsive.
+- **Cotejo adicional:** image23 = web _7; image25 = web _11; image27/29 = web _14; image28/30 = web _15 (coincidencia píxel a píxel). No duplicar.
+- **Pendiente:** image13 multímetro con marca de agua sin alternativa licenciada; revisar image18 WMF, image21 EMF, image26 y medios restantes; QA Pages visual real pendiente.

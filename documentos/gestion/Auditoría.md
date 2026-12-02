@@ -3011,3 +3011,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-RECEPTION-IMG-009D-RETRY — corrección de idempotencia
 - Run 46793962389: extracción PASS. Script image16/17 generó un commit documental duplicado (93e6cafd82b5be8d2b6dbc344ee7f58971cb7d9e) porque la guarda no estaba en el archivo versionado. Script image14/15 se detuvo al intentar comparar contra una base que ya contenía esas imágenes. No se produjeron cambios funcionales nuevos en M3/CSS.
 - Se incorporan guardas idempotentes a ambos scripts para omitir los commits previos cuando los recursos ya están presentes y permitir que continúe el siguiente paso.
+
+
+### MAN-UX-RECEPTION-IMG-009D-CLOSE — cierre de imágenes de seguridad/encendido
+- Commit funcional 80b045d9f45723a2b89b8584b751998cbc3724c6; GitHub Actions 46794312159 SUCCESS.
+- Cuatro WebP publicados en M3 §6; grid 2 columnas escritorio / 1 móvil. Pruebas estáticas y comparación inversa HTML/CSS PASS.
+- Se cotejan recursos restantes: image23 coincide píxel a píxel con web _7; image25 con _11; image27/29 con _14; image28/30 con _15. Se mantienen referencias existentes y no se generan duplicados.
+- El multímetro fuente image13 contiene marca de agua Depositphotos; no se identifica recurso autorizado equivalente entre 214 medios fuente y 86 assets web inspeccionados. Se conserva el original sin publicarlo.
+- Próximo: auditoría image18 WMF, image21 EMF, image26 y restantes; buscar una fuente con licencia clara para el multímetro. QA visual real pendiente.

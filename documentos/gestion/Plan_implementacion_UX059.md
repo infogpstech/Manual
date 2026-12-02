@@ -25,3 +25,7 @@ Hashes fuente verificados; WebP válidos <250 KB; comparación inversa exacta; I
 
 ## Incidencia previa de idempotencia
 Run 46793962389: extracción PASS; los scripts anteriores se ejecutaron pese a que sus recursos ya estaban integrados. Se añaden guardas idempotentes para que no creen commits duplicados y permitir que el nuevo script de image19/20/22/24 continúe.
+
+
+## Cierre y cotejo de medios relacionados
+Commit funcional 80b045d9f45723a2b89b8584b751998cbc3724c6; GitHub Actions 46794312159 SUCCESS. image19/20/22/24 están integradas en grid responsive. image23/25/27–30 se cotejan píxel a píxel con assets existentes y no se duplican. image13 (multímetro) sigue bloqueada por marca de agua y falta de licencia verificable. QA visual real pendiente.

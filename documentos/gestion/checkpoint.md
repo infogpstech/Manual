@@ -1,3 +1,12 @@
+### MAN-CP-UX-RECEPTION-IMG-009D-CLOSE — controles de seguridad y encendido confirmados
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: 80b045d9f45723a2b89b8584b751998cbc3724c6.
+- GitHub Actions run 46794312159: SUCCESS (extracción, scripts idempotentes previos, integración image19/20/22/24 y artifact upload).
+- Se publican cuatro WebP independientes en M3 §6, agrupados en grid 2 columnas escritorio / 1 columna móvil.
+- Auditoría de medios restantes: image23 coincide píxel a píxel con m1_inspeccion_de_vehiculo_7.png; image25 coincide píxel a píxel con m1_inspeccion_de_vehiculo_11.png; image27/29 coinciden píxel a píxel con m1_inspeccion_de_vehiculo_14.png; image28/30 coinciden píxel a píxel con m1_inspeccion_de_vehiculo_15.png. No se duplican.
+- image13 de Parte I es un multímetro con marca de agua Depositphotos. En las 214 imágenes fuente y 86 assets del inventario no se identifica un sustituto autorizado equivalente. No se elimina marca de agua ni se publica sin licencia.
+- Siguiente: continuar auditoría de medios restantes (image18 WMF, image21 EMF, image26 y recursos de otras partes) y resolver recurso autorizado de multímetro; QA visual desplegado móvil/escritorio pendiente.
+ 
 ### MAN-CP-UX-RECEPTION-IMG-009D — controles de seguridad y encendido ilustrados
 - Fecha: 2026-12-02. GitHub Actions run: 46794312159.
 - Parte II image19: freno de estacionamiento; image20: pedal de freno; image22: selector de cambios; image24: botón Start/Stop. Se verifican hashes fuente y dimensiones en el script.
