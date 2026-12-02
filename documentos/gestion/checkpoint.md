@@ -1131,3 +1131,10 @@
 - M1 conserva dos acordeones numerados 1 y 2. navigation.js/main.js no modificados; TOC mantiene diez módulos.
 - Pruebas estáticas de orden, 18 entradas, id, pareja acordeón/panel y módulo fijo PASS.
 - QA navegador y mapa pedagógico global pendientes; tarea permanece abierta.
+
+
+### MAN-CP-MAN-UX096-C-BUSCAM-AUDIT — cobertura interna BUS/CAN
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- M2 tiene sección breve CAN/LIN; M5 trata pares trenzados; M7 advierte sobre líneas CAN. Ninguno explica CAN-H/CAN-L ni la relación con sistemas de seguridad y GPS.
+- HighCam/LowCam/BUS CAM no aparecen en M1–M10. «CAM» queda pendiente de confirmar.
+- No hay búsqueda web externa disponible en esta sesión; no se inventan fuentes. Redacción bloqueada hasta identificar nomenclatura y consultar fuentes oficiales.
