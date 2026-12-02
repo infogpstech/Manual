@@ -131,3 +131,9 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - `navigation.js` genera TOC desde los diez módulos y no requiere modificar su contador; `main.js` depende de la pareja botón/panel contigua. No se hallaron referencias al id del glosario desde M2–M10.
 - No se cambiará el orden de los diez módulos sin mapa de prerrequisitos; se preserva su progresión actual.
 - Respaldos íntegros M1/M10 creados en `documentos/gestion/respaldo/2026-12-02_MAN-UX-STRUCTURE-004/`.
+
+
+## Resultado MAN-UX-STRUCTURE-004 — glosario reubicado
+- El glosario de 18 entradas se mueve de M1 a final de M10 como 10.4; M1 queda con control documental/presaberes y fundamentos de electrónica (1 y 2).
+- No se modifica el cargador del TOC ni el número fijo de módulos; el nuevo acordeón se incorpora por detección dinámica.
+- Pruebas estáticas PASS. QA navegador y mapa global de prerrequisitos pendientes.
