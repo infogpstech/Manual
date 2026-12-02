@@ -2237,3 +2237,12 @@
 - Commit funcional: `45ae8d9702acdcc3108cf758a584823679122126`.
 - Code Review independiente PASS: solo tres fragmentos de texto; comparación inversa exacta contra blob M3 `8de683ab8aeb659e42b17751678a50761a1ce767`; 16 IDs únicos; div 62/62, p 28/28, ul 4/4; CSS/JS/assets/forms/Smart Key intactos.
 - Pages run `46899989411`: build/deploy/report-build-status SUCCESS. QA visual/teclado real sigue pendiente.
+
+
+### MAN-CP-MAN-UX-NAV-INDEX-001-STATIC-REGRESSION
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD base: bf7b7842dd0aa3ae02adbb16cb56b9142582d3a1.
+- Auditoría estática de index y M1–M10: 195 referencias locales; 0 rutas rotas; 0 fragmentos cruzados sin destino; 0 IDs duplicados.
+- 38/38 acordeones usan type=button y panel adyacente con ID único; main.js presente en 10/10 y establece aria-controls/aria-expanded al cargar DOM.
+- Toggles de navegación en 10/10 módulos e index mantienen aria-controls/aria-expanded. Sin cambios de código.
+- GitHub Pages run 46992005227 para HEAD base: SUCCESS. No sustituye QA visual.
+- QA real de teclado/lector/consola/responsive pendiente por navegador autorizado. main no se modifica.

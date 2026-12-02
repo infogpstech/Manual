@@ -1323,3 +1323,9 @@
 - M8 8.3 comprobada: rótulo presente solo en botón acordeón; no existe duplicación en el panel. No se modifica código.
 - MAN-UX-RECEPTION-012: Code Review independiente PASS; diff limitado a tres fragmentos de texto M3; comparación inversa PASS; Pages run 46899989411 SUCCESS.
 - QA visual/teclado real sigue pendiente por falta de navegador autorizado.
+
+
+## 2026-12-02 — regresión estática de navegación y acordeones
+- 195 referencias locales en index y M1–M10; 0 rutas rotas y 0 fragmentos cruzados sin destino.
+- 0 IDs duplicados; 38/38 acordeones con type=button y panel identificado; ARIA dinámico confirmado en main.js.
+- Sin cambios de código. QA navegador/teclado/lector pendiente.

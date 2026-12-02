@@ -102,3 +102,10 @@ La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue a
 - El despliegue no sustituye QA visual/funcional. Pruebas 360/390/768/1366 px, teclado y lector de pantalla siguen pendientes.
 - GitHub informa `main.protected=false` y no hay rulesets configurados; main SHA 9371492ebe968f9b4f6913d1d6f5e319c5e063e9. No se modificó main; solicitar protección real a un administrador.
 - No se encontró una lista Beta separada; este documento es la matriz QA vigente.
+
+
+## Regresión estática de navegación (2026-12-02)
+- index + M1–M10: 195 referencias locales, 0 rutas rotas, 0 fragmentos cruzados rotos, 0 IDs duplicados.
+- 38/38 acordeones con type=button y panel adyacente identificado; main.js presente en 10/10 y gestiona aria-controls/aria-expanded dinámicamente.
+- QA navegador/teclado/lector de pantalla sigue pendiente; esta comprobación no equivale a ejecución real.
+- Evidencia detallada: Auditoria_Navegacion_Estatica_2026-12-02.md.

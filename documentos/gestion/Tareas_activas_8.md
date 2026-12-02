@@ -17,3 +17,10 @@
 - Móvil/tablet (max-width:850px): sidebar drawer fijo oculto por defecto; apertura mediante .is-open, overlay, bloqueo de scroll y sincronización de aria-hidden/aria-expanded; Escape y ciclo de foco implementados.
 - M3 tiene un único acordeón/panel y 11 encabezados data-toc-label; el sub-TOC de M3 no se duplica entre acordeones.
 - Sin cambios funcionales. QA real de navegador, teclado y responsive pendiente.
+
+
+### MAN-UX-NAV-INDEX-001 — regresión estática independiente (2026-12-02)
+- 195 referencias locales href/src en index y M1–M10; 0 destinos de archivo rotos y 0 fragmentos cruzados sin destino.
+- IDs duplicados 0. Acordeones 38/38 con type=button, panel adyacente con ID único y ARIA dinámico gestionado por main.js.
+- main.js presente en 10/10 módulos; toggles de navegación 10/10 más index con aria-controls/aria-expanded.
+- Sin cambios de código. QA real de teclado, lector de pantalla, consola y responsive pendiente por navegador autorizado. Evidencia: Auditoria_Navegacion_Estatica_2026-12-02.md.
