@@ -335,3 +335,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Restricciones:** no integrar imágenes de circuitos ni publicar instrucciones de corte, pinouts, secuencias de prueba o conexión de relés sin documentación OEM exacta y aprobación técnica. No cambiar M7 durante esta auditoría.
 - **Pruebas:** 31 medios inspeccionados; texto de §§6.5.1–6.5.5 cotejado; M7 línea 361 reconfirmada. Sin cambios funcionales ni pruebas eléctricas.
 - **Plan:** documentos/gestion/Plan_implementacion_UX093.md.
+
+
+## MAN-UX-PARTV-QR-010 — integrar videos de Parte V en reproductores embebidos
+- Confirmación del usuario (2026-12-02): los cuatro videos enlazados por los QR son de su propiedad; se retira la dependencia de autorización de terceros.
+- Destinos decodificados: image10 → https://www.youtube.com/watch?v=gukqmK_ywoU&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=6; image11 → https://youtu.be/Cn7qpCiL9WU?si=B57HKXcJMvaLt-jK; image12 → https://www.youtube.com/watch?v=qtF-RcteLsk&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=2; image29 → https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6.
+- Se insertan cuatro reproductores youtube-nocookie.com/embed/ en M7: dos junto a corte de bomba, uno junto a Sleep Mode y uno en métodos de apagado de motocicletas. Se añade CSS adaptable 16:9.
+- Los videos se presentan como material complementario; no se agregan instrucciones eléctricas ni se modifica el texto técnico de seguridad.
+- Pendiente: validar reproductores en navegador real/móvil, disponibilidad pública y permiso de inserción de cada video. Si alguno restringe el embed, conservar enlace directo como alternativa.
+- QA estático: cuatro iframes, títulos descriptivos, loading=lazy, privacy-enhanced domain y CSS responsive. No se afirma revisión del contenido audiovisual.

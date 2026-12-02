@@ -3532,3 +3532,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Riesgo y tratamiento:** los comandos SMS genéricos no identifican marca/modelo/firmware y no deben presentarse como comandos universales. «Use siempre Add-a-Fuse» es una regla absoluta sin respaldo localizado y no aplica necesariamente a toda arquitectura de fusilera/circuito. PWM y su restricción para ignición requieren fuente y contexto; no inferir universalidad. GLONASS, A-GPS, LBS e ICCID necesitan fuente aprobada para el alcance formativo.
 - **Terminología GNSS:** la definición fuente de «Triangulación» describe cálculo por diferencias de tiempo; la búsqueda no halló una corrección a «Trilateración» en los documentos. Mantener hallazgo técnico abierto y no corregir la fuente ni M1 silenciosamente.
 - **Estado:** verificación literal de procedencia completada para estos términos. M1 no se modifica. La jerarquía de fuentes, aprobación editorial y revisión técnica continúan pendientes.
+
+
+### MAN-UX-PARTV-QR-010 — destinos QR y embeds
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: caa2ee6499bbc6314bfa47d0d1ba429009a3c668.
+- Se decodifican 4/4 QR originales de Parte V: image10 → gukqmK_ywoU; image11 → Cn7qpCiL9WU; image12 → qtF-RcteLsk; image29 → IfSSr1jprfs. Las URL completas se conservan en Tareas_activas_7.md.
+- El usuario confirma que los videos son de su propiedad. Se insertan como iframes YouTube Privacy Enhanced Mode en M7 junto a sus temas de origen, con CSS 16:9 responsive. No se modifican procedimientos técnicos.
+- Verificación estática: cuatro IDs insertados y anclajes encontrados. Reproducción efectiva, privacidad, disponibilidad y restricciones de embed pendientes de QA real; el contenido audiovisual no se declara revisado.

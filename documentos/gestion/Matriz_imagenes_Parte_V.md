@@ -16,9 +16,9 @@
 | image7.png | 44 | Diagrama de fusilera | Pendiente: confirmar modelo/año y sección |
 | image8.jpeg | 55 | Acceso a parte posterior de fusilera/relé de bomba | Pendiente: foto de cableado, modelo no confirmado |
 | image9.jpg | 64 | Ejemplo rotulado «Corte de bomba de combustible BAIC X55» | Solo con identificación del modelo y validación técnica |
-| image10.png | 69 | QR, sección de bomba tradicional | No publicar hasta validar video, disponibilidad y autorización |
-| image11.png | 78 | QR, sección de bomba tipo ignición | No publicar hasta validar video, disponibilidad y autorización |
-| image12.png | 96 | QR/identificación de líneas y estado de reposo | No publicar hasta validar video, disponibilidad y autorización |
+| image10.png | 69 | QR, sección de bomba tradicional | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
+| image11.png | 78 | QR, sección de bomba tipo ignición | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
+| image12.png | 96 | QR/identificación de líneas y estado de reposo | Embed insertado en M7, junto a Sleep Mode; reproducción pendiente de QA |
 | image13.png | 98, 100 | Bloqueo/desbloqueo con control remoto durante Sleep Mode | Posible apoyo visual; confirmar derechos y legibilidad |
 | image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Posible icono de apoyo; confirmar derechos y contexto |
 | image15.png | 125 | Tabla de fusibles; fuente indicada: Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
@@ -35,7 +35,7 @@
 | image26.png | 240 | Identificación del Kill Switch en mando derecho | Pendiente: confirmar modelo/contexto |
 | image27.png | 241 | Acceso al cableado del botón Kill Switch | Pendiente: confirmar modelo/contexto |
 | image28.png | 246 | Ejemplo rotulado Yamaha WR155 | Solo como caso específico, con validación técnica |
-| image29.png | 253 | QR, sección de métodos de apagado en motocicletas | No publicar hasta validar video, disponibilidad y autorización |
+| image29.png | 253 | QR, sección de métodos de apagado en motocicletas | Embed insertado en M7 §7.3, subsección Motocicletas; reproducción pendiente de QA |
 | image30.jpg | 265 | Señal de ahogador, Italika DM150 | Solo como caso específico, con validación técnica |
 | image31.png | 284 | Fusilera Honda Africa Twin 2022 | Retener: específico de modelo/año y fuente OEM |
 
@@ -44,7 +44,7 @@
 - Las figuras de fusileras image5–7 y image15–17/image31 son ejemplos específicos o no identificados; no deben presentarse como universales.
 - Los ejemplos de BCM, Ford Territory híbrido, Yamaha WR155, Italika DM150 y BAIC X55 requieren conservar explícitamente su alcance por modelo y validar la fuente técnica.
 - image24 se reutiliza mediante el icono existente; no se crea duplicado.
-- Los QR quedan fuera de publicación hasta completar validación de destino, contenido y autorización.
+- Los cuatro QR se decodificaron y sus destinos se integraron como reproductores YouTube Privacy Enhanced Mode en M7. El usuario confirmó la propiedad de los videos. La reproducción efectiva, disponibilidad pública y restricciones de inserción requieren QA en navegador real; no se declara validación audiovisual del contenido.
 
 ## Estado
 La relación medio→párrafo fuente queda trazada. La decisión de publicación continúa abierta para los medios que requieren validación técnica, OEM o de derechos. No se modificó HTML ni se publicaron nuevos assets en esta subfase.

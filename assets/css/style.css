@@ -140,3 +140,11 @@
 
 /* MAN-UX-RECEPTION-IMG-009F — formato anotado de orden de trabajo */
 .img-container.img-formato-orden-trabajo img{display:block;width:100%;max-width:760px;max-height:none;height:auto;object-fit:contain;margin:0 auto}
+
+
+/* MAN-UX-PARTV-QR-010 — reproductores de video adaptables */
+.video-embed-block{max-width:900px;margin:22px auto;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--surface-soft)}
+.video-embed-block h4{margin:0 0 12px;font-size:1rem;line-height:1.4}
+.video-embed{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#111}
+.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:700px){.video-embed-block{margin:16px 0;padding:10px}.video-embed-block h4{font-size:.95rem}}

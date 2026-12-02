@@ -1037,3 +1037,10 @@
 - M1 blob 6930f0d7d15e40e23e0407bec4931270306ec667. Búsqueda literal sin coincidencias para AT+APN, AT+SERVER, AT+REPORT, A-GPS, LBS, GLONASS, ICCID, PWM, Micro2 y Add-a-Fuse. «Triangulación» sí aparece en Parte I/PDF; «Trilateración» no.
 - Se mantienen los términos como sin fuente localizada en el corpus; no se declara ausencia de fuentes externas. «Use siempre Add-a-Fuse» no se aprueba como regla universal.
 - M1 no se modifica. Auditoría, matriz, tareas, Plan UX095 y changelog actualizados en este commit.
+
+
+### MAN-CP-MAN-UX-PARTV-QR-010-EMBED-START — reproductores de video integrados
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: caa2ee6499bbc6314bfa47d0d1ba429009a3c668.
+- Usuario confirma propiedad de los cuatro videos. Se decodifican los QR image10, image11, image12 e image29 de Parte V y se extraen sus IDs de YouTube.
+- Se insertan cuatro iframes privacy-enhanced en M7 (bomba tradicional, bomba tipo ignición, identificación/Sleep Mode y motocicletas) y CSS responsive 16:9. Sin cambios a procedimientos eléctricos.
+- Matriz Parte V, registro de tareas y auditoría actualizados. Pendiente QA real de reproducción, restricciones de inserción y alternativa de enlace directo. No se cierra la tarea hasta verificar en navegador.
