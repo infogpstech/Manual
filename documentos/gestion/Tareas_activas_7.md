@@ -365,7 +365,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-STRUCTURE-004 — orden lógico y pedagógico del manual
 - **Fase:** UX096.
-- **Estado:** registrada; mapa de estructura y dependencias pendiente.
+- **Estado:** glosario reubicado al final de M10; auditoría global del orden pedagógico y QA de navegación pendientes.
 - **Requisitos iniciales:** colocar introducción al principio y glosario de términos al final del manual; revisar y reordenar el resto del contenido siguiendo una progresión técnica y pedagógica.
 - **Requisitos derivados:** definir estructura global portada → introducción/presaberes → fundamentos → preparación/herramientas → instalación/configuración → diagnóstico/verificación → referencias/glosario; validar enlaces, IDs, anchors, índice principal y navegación lateral; conservar referencias cruzadas y numeración; evitar duplicar conceptos.
 - **Auditoría pendiente:** árbol de páginas, secuencia actual de módulos y secciones, dependencias didácticas, referencias cruzadas, TOC y comportamiento de navegación.
@@ -492,3 +492,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Cover/branding fuera de `.img-container` y embeds permanecen sin cambios.
 - Pruebas: reconstrucción inversa exacta contra respaldo PASS; balance CSS PASS; verificadas reglas para base, secuencias, grid, cuatro infografías y formato de orden; no quedan límites móviles 280px redundantes. Code Review estático sin defectos bloqueantes detectados.
 - **Limitación:** no se ha renderizado en navegador. Las imágenes panorámicas pueden reducir su altura renderizada al limitarse por ancho; comprobar legibilidad en desktop y móvil antes de cerrar.
+
+
+### Resultado MAN-UX-STRUCTURE-004 — reubicación del glosario (2026-12-02)
+- Se trasladó íntegro el acordeón/panel con 18 términos desde M1 al final de M10, como sección 10.4. Nuevo id: `m10-glosario-terminos`.
+- M1 queda con «1. Control documental y presaberes» y «2. Fundamentos de Electrónica Vehicular»; no se alteró el texto de las 18 definiciones.
+- El índice lateral sigue cargando diez módulos; el TOC enumera los acordeones por orden y ahora incluye el glosario como cuarto tema de M10. No fue necesario modificar navigation.js ni main.js.
+- Pruebas estáticas: M1 sin glosario, M10 con 10.4 como último acordeón, 18 entradas conservadas, id antiguo ausente en M1–M10, pareja botón/panel intacta, cargador fijo de diez módulos intacto. PASS.
+- **Pendiente:** QA visual/navegación directa en navegador; posibles enlaces externos antiguos al id `m1_terminos_y_conceptos_claves` no pueden verificarse en el repositorio.
