@@ -1266,3 +1266,10 @@
 - H1 M1–M5 prefijados 1–5; secciones M1 1.1–1.2, M2 2.1–2.4, M3 3.1, M4 4.1–4.4 y M5 5.1–5.4. Se subordinan encabezados internos numerados de M1/M3/M4.
 - navigation.js evita duplicar el prefijo de H1 en el TOC; .portal-sidebar .sidebar-intro p queda justificado.
 - Verificación estática de títulos y reemplazos PASS. Falta incorporar M6–M10, contenido Word, registros finales y QA navegador.
+
+### MAN-CP-MAN-UX098-IMPLEMENT-B — numeración M6–M10 y contenido Word
+- Fecha 2026-12-02; rama redesign/manual-ux-2026-11-30; base 5b6f42615ec54252c2e2ba3cf1cb0f3221f615db.
+- H1 M6–M10 prefijados 6–10; secciones M7 7.1–7.5, M8 8.1–8.3, M9 9.1–9.2, M10 10.1–10.5; M6 conserva 6.1–6.5 y añade 6.6 Desinstalación y 6.7 Reactivación.
+- M7 subsecciones internas 7.2.1–7.2.3; M8 8.1.1–8.1.2; M10 10.4.1 y 10.5.1.
+- M8 añade revisión no invasiva de fallas y atención de reclamos desde Parte VII §X.
+- Verificación estática de los cinco módulos y las nuevas ubicaciones PASS. Resta consolidar los registros y ejecutar QA de sitio.
