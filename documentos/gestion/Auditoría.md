@@ -3640,3 +3640,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Excepciones:** los iconos `warning-icon` quedan fuera de la regla general y se aumentan de 24 a 30px (incluido flex-basis); los bloques de aviso/nota mantienen su layout. No se alteran imágenes de portada fuera de `.img-container` ni embeds.
 - **Riesgo/QA:** una altura uniforme puede reducir legibilidad de diagramas muy panorámicos; revisar especialmente infografías M3, secuencias de empalmes y grids. Se mantiene proporción y no se recorta contenido; QA visual desktop/móvil pendiente.
 - **Respaldo previo:** copia íntegra de `assets/css/style.css` creada en `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-HEIGHT-002/` antes de editar; blob original `d9949a5e5872f3ba00458223ddd9e3a00021cc9a`.
+
+
+### MAN-UX-IMG-HEIGHT-002 — implementación CSS y Code Review estático (2026-12-02)
+- **Archivo:** assets/css/style.css blob e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f.
+- `.img-container img`: altura común 260px, ancho automático, máximo 100%, sin max-height limitante y `object-fit:contain`. Armonizados estilos específicos de infografías M3, grid de encendido, secuencias y formato de orden de trabajo.
+- `.warning-icon`: 30×30px y flex-basis 30px (antes 24×24px); avisos y notas importantes mantienen caja/estructura existente.
+- **Respaldo y comparación:** copia exacta previa con blob d9949a5e5872f3ba00458223ddd9e3a00021cc9a. Reconstrucción inversa de los cambios CSS coincide byte por byte con el respaldo. Diff restringido a las declaraciones esperadas.
+- **Pruebas:** balance CSS PASS; selectores base/especiales/grid/secuencia/formulario verificados; límites móviles redundantes retirados. Code Review estático: sin blocking detectados.
+- **Limitación:** sin navegador real no se valida legibilidad de panorámicas ni altura efectiva en todos los viewports; QA visual pendiente.
