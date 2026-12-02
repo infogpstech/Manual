@@ -1494,3 +1494,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de plan registrado: `b769e0363e5b4456903e62ee64eb9e4dc348b610`.
 - UX096 documenta ausencia de HighCam/LowCam/BUS CAM en fuentes internas y mantiene el bloqueo terminológico.
+
+
+### MAN-CP-MAN-PRESABERES-BUSCAM-001-AUDIT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de auditoría registrado: `8ee90162f2202830a0a34e1b285da512ca337d15`.
+- Auditoría.md conserva la ausencia de fuentes para HighCam/LowCam/BUS CAM y la decisión de no inferir significado.
