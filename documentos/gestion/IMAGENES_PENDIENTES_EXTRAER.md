@@ -15,7 +15,7 @@ La última ejecución procesó el PDF de 115 páginas y las siete fuentes DOCX:
 - 0 errores de extracción o validación bloqueantes.
 - 2 medios vectoriales WMF/EMF conservados para conversión; 7 medios de formato especial/no validado conservados sin descartarlos.
 
-**Por tanto, actualmente no hay imágenes que debas volver a extraer obligatoriamente ni fallos que requieran que las subas manualmente.** Esta lista identifica recursos concretos cuya inspección visual o confirmación sigue pendiente en las tareas del manual. Los originales ya están en el artefacto de extracción y el script local incluido en el repositorio puede volver a extraerlos desde tus documentos.
+**No hay fallos de extracción que requieran una subida manual obligatoria.** La lista siguiente identifica recursos concretos cuya inspección visual o confirmación sigue pendiente en las tareas del manual. Todos fueron recuperados en el artefacto de extracción; si deseas compartirlos individualmente, usa los nombres de entrega indicados.
 
 ## Recursos concretos pendientes de cotejo
 
@@ -24,18 +24,17 @@ Los nombres de destino de esta tabla son los que debes usar si decides adjuntar 
 | Prioridad | Imagen de origen | Documento fuente (enlace) | Ubicación/contexto identificado | Nombre para entregar |
 |---|---|---|---|---|
 | Alta | `image7.png` | [Manual Borrador_parte I.docx](../../documentos/fuentes/Manual%20Borrador_parte%20I.docx) | Parte I, párrafo 240; familia GV300, vista ampliada GV300W/pinout. La cobertura web actual es parcial y falta confirmar si requiere figura individual. | `ParteI_image07_GV300W.png` |
-| Media | `image14.jpeg` | [Manual Borrador_parte I.docx](../../documentos/fuentes/Manual%20Borrador_parte%20I.docx) | Parte I, párrafo 473; herramienta «Probador de línea», fotografía específica. | `ParteI_image14_probador_linea.jpeg` |
 | Alta | `image16.png` | [Manual Borrador_parte II.docx](../../documentos/fuentes/Manual%20Borrador_parte%20II.docx) | Parte II, párrafo 240; «Asegurar el área de trabajo» y transición al protocolo de inspección visual interior. | `ParteII_image16_area_trabajo.png` |
 | Alta | `image4.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, diagrama de relé; no intercambiar con otros diagramas por similitud. Confirmar terminales, polaridad y aplicación antes de publicar. | `ParteV_image04_rele.png` |
-| Alta | `image18.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, segundo diagrama de relé; debe compararse individualmente con image4 e image23. | `ParteV_image18_rele.png` |
-| Alta | `image23.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, tercer diagrama de relé; no asumir que representa el mismo circuito que los anteriores. | `ParteV_image23_rele.png` |
-| Alta | `image5.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; requiere identificar el vehículo o aplicación. | `ParteV_image05_fusilera.png` |
-| Alta | `image6.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; requiere cotejo con el apartado y el modelo. | `ParteV_image06_fusilera.png` |
-| Alta | `image7.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; requiere cotejo individual. | `ParteV_image07_fusilera.png` |
-| Alta | `image15.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; confirmar contexto y vehículo. | `ParteV_image15_fusilera.png` |
-| Alta | `image16.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; confirmar contexto y vehículo. | `ParteV_image16_fusilera.png` |
-| Alta | `image17.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; confirmar contexto y vehículo. | `ParteV_image17_fusilera.png` |
-| Alta | `image31.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador%20parte%20V.docx) | Parte V, figura de fusilera/cableado; confirmar contexto y vehículo. | `ParteV_image31_fusilera.png` |
+| Alta | `image18.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 167; configuración de relé recomendada para intervenir el conductor negativo de la bobina. No usar como instrucción universal. | `ParteV_image18_rele.png` |
+| Alta | `image23.png` | [Manual Borrador_parte%20V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 223; esquemas asociados a corte de línea START y alimentación positiva del switch. Validación OEM obligatoria. | `ParteV_image23_rele.png` |
+| Alta | `image5.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 42; referencia al diagrama de la caja de fusibles y circuito de bomba de combustible. Confirmar vehículo/aplicación. | `ParteV_image05_fusilera.png` |
+| Alta | `image6.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 42; segundo recurso asociado a la identificación de fusible/relé de bomba. | `ParteV_image06_fusilera.png` |
+| Alta | `image7.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 44; diagrama complementario de fusilera y circuito de bomba. | `ParteV_image07_fusilera.png` |
+| Alta | `image15.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 125; ejemplo de interpretación de la caja de fusibles, tomado del manual del Ford Territory 2025. | `ParteV_image15_fusilera.png` |
+| Alta | `image16.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 133; continuación del ejemplo Ford Territory 2025 y localización de fusibles/relés. | `ParteV_image16_fusilera.png` |
+| Alta | `image17.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 151; figura asociada a la explicación de identificación del fusible/relé y conductor. | `ParteV_image17_fusilera.png` |
+| Alta | `image31.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 284; esquema de relé asociado al método de ignición en motocicletas/CDI. | `ParteV_image31_fusilera.png` |
 
 > **Nota de nomenclatura:** los nombres de la columna final son alias de entrega, no los nombres internos de Word. En el DOCX los medios se guardan como `word/media/imageN.ext`; el script conserva el original y añade un índice al nombre de salida para evitar colisiones.
 
