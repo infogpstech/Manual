@@ -566,7 +566,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia:** recibir los dos PNG originales para validar dimensiones, transparencia y contenido. Después, reemplazar el WebP combinado si las dos imágenes individuales cubren sus usos.
 - **Criterios de layout:** clase inline dedicada, altura visual compacta, ancho automático, `vertical-align:middle`, margen lateral mínimo, sin afectar altura de línea; alt breve y contextual.
 - **Fase:** auditoría e integración editorial de iconos de controles del vehículo.
-- **Estado:** registrada; auditoría específica e integración pendientes.
+- **Estado:** implementación estática completada; QA visual responsive pendiente (corrección final registrada en MAN-UX-IMG-074).
 - **Recursos indicados:** `assets/images/m7_sleep_mode_locks.png` (botón de cierre) y `assets/images/m7_sleep_mode_unlocks.png` (botón de apertura). En el HEAD actual solo existe `m7_sleep_mode_locks.webp`; los dos PNG solicitados aún no aparecen en el árbol de la rama.
 - **Alcance:** sustituir el recurso anterior por los dos iconos individuales; insertarlos junto a cada mención explícita a pulsar cierre/apertura en el control remoto, incluyendo M7 §16 y otras ubicaciones equivalentes verificadas.
 - **Diseño:** iconos inline pequeños, proporción preservada, alineación vertical armónica con la línea de texto, sin alterar altura de línea ni deformar párrafos; responsive.
