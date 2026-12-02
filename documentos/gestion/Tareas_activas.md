@@ -857,6 +857,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los destinos exactos están registrados en Auditoría.md. No se insertan aún: falta verificar disponibilidad, contenido temático y autorización de distribución.
 
 
+
+### Avance MAN-UX-PARTV-IMG-006D — asignación contextual de medios
+- Artifact 15596249451 / run 46871152142: mapa `docx_image_context.tsv` con 31 referencias de Parte V resueltas (31 OK); inspección visual de los 31 medios completada.
+- Se asignan los medios por contexto: M7 señal/encendido (image1–4); bomba/fusilera (image5–9, image15–17, image19); Sleep Mode (image13 ya publicada); testigo (image14 ya publicado); ignición/BCM/arranque (image18, image20–23); motocicletas/CDI (image25–28, image30–31).
+- image4 aparece dos veces en el DOCX y es un único medio físico; image24 aparece dos veces y es duplicado exacto de `warning_icon.png`. No duplicar ninguno.
+- QR image10/11/12/29 quedan pendientes de validación de destino/contenido/autorización. Diagramas/fotografías de fusileras, relés, BCM y CDI quedan pendientes de validación OEM y seguridad por modelo; no son instrucciones universales.
+- No se encontraron equivalentes exactos adicionales en assets. Sin cambios HTML/CSS/JS ni nuevos assets. Plan UX078.
+
 ## MAN-UX-TOOLS-DETAIL-007 — completar uso correcto y precauciones de herramientas M5
 - **Fase:** recuperación editorial basada en fuente.
 - **Estado:** implementación y revisión estática completadas; QA de navegador pendiente.
