@@ -3943,3 +3943,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La diferencia respecto del inventario previo de 12 bloques se debe a bloques de advertencia incorporados posteriormente; no se deben eliminar ni revertir para forzar el recuento antiguo.
 - M2 conserva un texto que recomienda eliminar un conector defectuoso y hacer conexiones directas. El icono rojo no constituye aprobación técnica; el contenido sigue sujeto a MAN-SRC-011-P y validación OEM.
 - No se realizaron cambios en HTML/CSS/assets. QA visual de navegador pendiente.
+
+
+## Auditoría previa — MAN-UX-IMG-HEIGHT-002 (2026-12-02)
+- **Alcance:** normalización de altura de figuras editoriales y tamaño independiente de iconos de advertencia, sin reemplazar recursos ni modificar contenido HTML.
+- **Inventario:** 116 etiquetas `img` en M1–M10; 17 iconos de advertencia (13 `warning_icon1.png`, 4 `warning_icon.png`), 2 iconos de control remoto y 97 imágenes editoriales. No se detectaron atributos `style` inline en las imágenes de los módulos.
+- **CSS actual:** `.img-container img` ya define altura de 260px, ancho automático, máximo ancho 100% y `object-fit:contain`. Hay reglas repetidas con la misma altura en las clases `.img-area-aseguramiento`, `.img-protocolo-inspeccion-visual`, `.img-procedimiento-recepcion`, `.img-identificacion-vehiculo`, `.img-grid-ignition img` y `.img-formato-orden-trabajo`. Estas duplicaciones elevan el riesgo de divergencia futura.
+- **Excepciones:** iconos de advertencia están fuera de `.img-container` dentro de `.warning-box`; iconos de control remoto usan `.remote-control-icon`; portada usa `.cover-visual img`. Se mantienen reglas independientes para esas categorías. Los videos no forman parte del inventario de imágenes editoriales.
+- **Riesgo de la altura fija:** no debe aplicarse a iconos, logos, portada ni reproductores; `object-fit:contain` es obligatorio para no recortar diagramas ni capturas.
+- **Cambio delimitado propuesto:** centralizar 260px en una variable CSS de figuras editoriales, retirar solo las declaraciones duplicadas de altura en selectores específicos conservando sus límites de ancho; aumentar iconos de advertencia de 30px a 34px con flex-basis equivalente. Mantener las reglas responsive actuales y no modificar HTML/assets.
+- **Respaldo:** se creará copia exacta del CSS antes de editarlo. Después se comparará el diff contra el respaldo y se retirará el archivo temporal.
