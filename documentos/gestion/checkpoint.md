@@ -2337,3 +2337,8 @@
 - Búsqueda global de referencias en index, M1–M10, mockups M1–M10, CSS y JavaScript: 0 referencias restantes al WebP compuesto.
 - Se elimina `assets/images/m7_sleep_mode_locks.webp` (blob previo `a7062af6dd386e51166145d3f8e4afb3cce49c56`) por quedar huérfano tras la corrección; los dos PNG individuales lock/unlock se conservan.
 - Commit de limpieza: `786431b9712167b1e1303ae3e864eaca59a8b180`. `main` no se modifica.
+
+
+### MAN-CP-MAN-UX-IMG-074-RECORD
+- Se completa la búsqueda global en index, M1–M10, mockups M1–M10, CSS y JavaScript: 0 referencias al WebP. Se elimina el recurso huérfano; PNG lock/unlock permanecen.
+- Commit registrado: `bdfa80ac1257555bbe82f3c81d92a9a57763c2d7`.
