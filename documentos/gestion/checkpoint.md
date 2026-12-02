@@ -2305,3 +2305,8 @@
 - Mockup M7 alineado en commit `9ec66258979b68fc7afedc058f6092773e83b160`: lock y unlock ahora aparecen inline junto a las acciones de cierre/apertura; se elimina la galería con la imagen compuesta.
 - Se aplica en el mockup la misma regla compacta `.remote-control-icon` ya existente en producción. Sin recursos externos ni cambios al CSS productivo.
 - Siguiente: comparación inversa, rutas/alt/estructura, Code Review y actualización de registros de cierre.
+
+
+### MAN-CP-MAN-UX-IMG-074-RECORD
+- Se actualizó `documentos/gestion/Tareas_activas_10.md` con resultados de implementación y verificación. Commit: `ba43a7d7621fa631dc09333709afe0d68cd4de9f`.
+- Checkpoint registrado inmediatamente después de ese commit.
