@@ -49,3 +49,19 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - En 3.1.6 existen encabezados «Referencias visuales para el procedimiento de encendido» y «Referencias visuales adicionales», con dos galerías que deben integrarse junto a los pasos.
 - .img-container img fija 260px de altura; .img-formato-orden-trabajo limita ancho pero no elimina el límite de altura.
 - No se modifica el HTML hasta poder inspeccionar los binarios y confirmar ubicaciones y duplicidades.
+
+
+
+## Avance de implementación — 2026-12-02
+### M3 §3.1.2 y §3.1.6
+- Se implementó la asociación contextual de imágenes en el procedimiento de inspección y encendido; se retiraron los encabezados genéricos de galería.
+- Se aplicaron excepciones CSS semánticas a los formularios de orden y a la infografía de recepción, con proporción natural y ajuste móvil.
+- Se creó el mockup responsive `documentos/gestion/mockups/mockup_editorial_m3.html`.
+- QA estática: div balanceados (60/60), IDs duplicados 0, alt ausentes 0, seis imágenes de preparación/encendido conservadas y referencias de formularios presentes. La rama se verificó en HEAD; `main` no recibió cambios.
+- Revisión estática: no se identifican bloqueantes en los cambios delimitados. La revisión no sustituye un parser HTML5 ni la comprobación visual en navegador.
+- Sin inspección de los binarios, se conservan todos los formularios y no se decide sobre brillo o duplicidad visual.
+
+### Siguiente iteración
+1. Completar mapa imagen→paso y auditoría de redundancias de M3 §3.1.2–§3.1.6.
+2. Continuar con M1–M10 por módulo, registrando cada hallazgo con sección/ID y mockup desktop/móvil.
+3. Verificar en navegador real la legibilidad de formularios e infografías cuando el entorno de prueba esté disponible; no marcar QA visual como PASS antes de ello.
