@@ -3918,3 +3918,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Revisión de M1–M10: 108 etiquetas img; 17 con alt vacío, todas corresponden a iconos decorativos de advertencia. No se detectan imágenes de contenido sin alt en esta revisión.
 - `warning_icon.png` (amarillo) y `warning_icon1.png` (rojo) son variantes visuales distintas, no duplicados. Se conservan ambas; no se unifican por similitud de forma.
 - No se modifica HTML, CSS ni assets. Pendiente QA visual de contraste/legibilidad y verificación con lector de pantalla en navegador real.
+
+
+## Revisión de marcado de reproductores M7 — MAN-UX-PARTV-QR-010 (2026-12-02)
+- **Hallazgo:** el bloque del video «identificación de líneas y Sleep Mode» contenía un `div` dentro de un párrafo y dos contenedores `.video-embed-block` anidados. La estructura no era HTML válido y podía producir cierres automáticos del párrafo por el parser del navegador.
+- **Corrección:** se cerró el párrafo de contexto anterior al reproductor; se eliminó el contenedor duplicado; el texto introductorio y el reproductor quedan dentro de una sola tarjeta con título y wrapper 16:9.
+- **Preservación:** no cambian el ID de video, el título accesible, la URL `youtube-nocookie.com`, carga diferida, permisos de iframe, reglas CSS ni contenido técnico. Los otros tres reproductores permanecen intactos.
+- **Commit:** `9377bb99421f03d5d6035aac343d96128d0ea430`.
+- **Resultado:** corrección puntual de marcado registrada. Validación HTML integral y QA visual de navegador desktop/móvil pendientes; la disponibilidad del video y la posibilidad de embed no se han comprobado.
