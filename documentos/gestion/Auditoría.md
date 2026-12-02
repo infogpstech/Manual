@@ -3601,3 +3601,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Glosario:** M1 contiene el acordeón «Términos y Conceptos Claves» con 18 entradas, situado antes de «Fundamentos de Electrónica Vehicular». Por tanto, no está al final del manual como solicita el usuario.
 - **Navegación:** assets/js/navigation.js construye el índice de diez módulos mediante una lista fija de 1 a 10 y genera enlaces desde los acordeones. Trasladar a M10 conserva esa arquitectura, pero exige verificar ID/anchors y orden de navegación. Crear módulo adicional requiere cambiar el cargador y conteo fijo.
 - **Resultado:** hallazgo de glosario confirmado; secuencia de módulos inventariada. No se altera HTML/JS ni se cambia la numeración. Propuesta de orden y análisis de prerrequisitos pendientes.
+
+
+### Corrección MAN-UX-IMG-FLOW-003 — descubrimiento de distribución dinámica (2026-12-02)
+- El script assets/js/image-layout.js aplica clases dinámicamente: cada imagen individual flota alternando izquierda/derecha, sin comprobar proporción; grupos consecutivos se convierten en .image-sequence.
+- Esto corrige la conclusión estática previa: las clases float/secuencia sí se usan en runtime, aunque no aparecen en HTML fuente.
+- **Hallazgo principal:** el script no diferencia imágenes horizontales, cuadradas o verticales y no analiza la continuidad semántica del párrafo; por ello puede flotar una figura horizontal junto al texto. El cambio solicitado debe basarse en orientación y contexto, no en alternancia.
+- No se modifica JS/CSS/HTML. Pendiente revisar orientación y layout real de cada imagen, respaldar archivos y validar desktop/móvil.
