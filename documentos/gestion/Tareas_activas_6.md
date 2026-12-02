@@ -1,5 +1,15 @@
 
 
+### Resultado MAN-UX-RECEPTION-IMG-009E — image18/image21 vectoriales
+- **Estado:** conversión e integración estática completadas; QA visual desplegado pendiente.
+- **image18 WMF:** fotos de giro de llave y testigos de tablero.
+- **image21 EMF:** operación de palanca de cambios manual.
+- **Conversión:** LibreOffice Draw → PDF → PyMuPDF → WebP; recorte exclusivo de márgenes blancos.
+- **Ubicación:** M3 §6, grid complementario después de las cuatro imágenes de seguridad/encendido.
+- **Pruebas:** hashes fuente, WebP válidos <300 KB, comparación inversa HTML, IDs, referencias y alt text; CSS responsive reutilizado.
+- **Pendiente:** QA visual real; multímetro image13 sin licencia, image26 y image23/25/27–30 ya cotejadas como assets existentes.
+
+
 ### Resultado MAN-UX-RECEPTION-IMG-009D — imágenes de seguridad/encendido
 - **Estado:** integración estática completada; QA visual desplegado pendiente.
 - **Recursos:** image19 (freno estacionamiento), image20 (pedal de freno), image22 (selector de cambios) e image24 (botón Start/Stop).

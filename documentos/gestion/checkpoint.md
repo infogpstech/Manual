@@ -1,3 +1,11 @@
+### MAN-CP-UX-RECEPTION-IMG-009E — WMF/EMF convertidos e integrados
+- Fecha: 2026-12-02. GitHub Actions run: 46795675689.
+- image18.wmf (SHA-256 eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52) contiene giro de llave y testigos del tablero; convertido mediante LibreOffice/PyMuPDF, recortando solo márgenes blancos.
+- image21.emf (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540) contiene operación de palanca de cambios manual; convertido mediante LibreOffice/PyMuPDF, recortando solo márgenes blancos.
+- Se publican {'m3_giro_llave_y_testigos.webp': ((1226, 356), 33908, '2a11fcf5a80e08aee0a0ecf5cf8e5b5d69e4c9c17d1c2c59eff52c156e48b36c'), 'm3_cambio_manual_velocidades.webp': ((628, 437), 17064, '77b2a1332a4e72d3b65e5c71e77c379dfb151d21185595e4b9b9efaa8b4cdf37')}; se agregan como grid complementario en M3 §6 tras el grid de seguridad/encendido y antes del diagrama del interruptor.
+- Comparación inversa HTML exacta; IDs únicos; referencias únicas y alt text descriptivos; CSS existente .img-grid-ignition reutilizado sin cambios.
+- Pendiente: QA visual desplegado móvil/escritorio y teclado/navegador real.
+
 ### MAN-CP-UX-RECEPTION-IMG-009E-START — auditoría WMF/EMF
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: cc49a588ed73da677fc13a5d3fd6ddf9722f016d.
 - Parte II image18.wmf (SHA-256 eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52) contiene giro de llave y testigos del tablero; image21.emf (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540) contiene una palanca de cambios manual.

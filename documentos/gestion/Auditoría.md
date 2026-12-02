@@ -1,4 +1,10 @@
 
+### MAN-UX-RECEPTION-IMG-009E — conversión WMF/EMF
+- Parte II image18.wmf (SHA-256 eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52) contiene dos fotografías: giro de llave y tablero con testigos. image21.emf (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540) muestra operación de palanca manual.
+- Se convierten con LibreOffice Draw a PDF, rasterizan con PyMuPDF y se recortan únicamente márgenes blancos. Se generan WebP optimizados e insertan en M3 §6 en grid complementario.
+- Respaldo M3: blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589. Se reutiliza .img-grid-ignition sin cambio CSS.
+- Comparación inversa exacta, IDs únicos, referencias/alt únicos, recursos de seguridad previos preservados. QA visual real pendiente.
+
 ### MAN-UX-RECEPTION-IMG-009D — image19/image20/image22/image24
 - Parte II image19 (600×400) muestra el freno de estacionamiento; image20 (768×576), el pedal de freno; image22 (1200×675), el selector de cambios; image24 (626×417), el botón Start/Stop. Los cuatro hashes se verifican en el script y los originales permanecen intactos.
 - Se añaden cuatro WebP independientes en M3 §6 tras el texto del procedimiento y antes del diagrama del interruptor de encendido.
