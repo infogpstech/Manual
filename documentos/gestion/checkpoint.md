@@ -836,3 +836,8 @@
 - Comparación documental: matriz anterior conservada íntegra como prefijo; sin cambios de código/assets.
 - Tarea MAN-SRC-011-O completada. Próxima prioridad: continuar auditoría de trazabilidad de Partes IV–VI y mantener los bloqueos P0 separados de la implementación editorial.
 - Commit de actualización: se registra en el checkpoint documental de cierre siguiente.
+
+### MAN-CP-MAN-SRC-011-O-COMMIT — referencia de commit registrada
+- Actualización de matriz: commit 22d52de823aaaa06d074f0a3d3618a51513693e7.
+- La matriz mantiene los registros previos íntegros y añade estado verificable de Parte III para M3/M4/M5/M6/M7.
+- MAN-SRC-011-O queda completada; la continuidad de MAN-SRC-011 pasa al siguiente bloque pendiente de auditoría Partes IV–VI.
