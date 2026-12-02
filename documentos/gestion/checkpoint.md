@@ -2357,3 +2357,8 @@
 ### MAN-CP-MAN-UX-IMG-074-RECORD
 - Changelog actualizado con la eliminación del WebP huérfano después del rastreo global.
 - Commit registrado: `c249f72a9059a3760bbb12669738c1ca2e679d14`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-RECONCILED
+- Se reconcilia MAN-UX-IMG-LOCK-001: la aclaración del usuario reemplaza la decisión anterior de conservar el WebP combinado. El trabajo funcional de MAN-UX-IMG-074 queda asociado a la tarea original; estática PASS y QA navegador pendiente.
+- Documento actualizado en commit `eb129c82de2e2a51b025ad1abb73e2d1ebcf2e1a`.
