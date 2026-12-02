@@ -3912,3 +3912,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - CAN aparece como referencia general a red de comunicación multiplexada en Parte I/II y PDF; M2 §2.4 ya cubre CAN/LIN y M7 advierte no intervenir líneas CAN.
 - No existe evidencia interna para interpretar HighCam/LowCam ni para corregir CAM→CAN. No se modifica el contenido.
 - **Pendiente:** identificación de fuente original, fabricante/contexto o documentación oficial. La investigación externa y validación técnica siguen abiertas.
+
+
+## MAN-UX-WARN-CLASS-002 — verificación estática de alt e iconos de advertencia (2026-12-02)
+- Revisión de M1–M10: 108 etiquetas img; 17 con alt vacío, todas corresponden a iconos decorativos de advertencia. No se detectan imágenes de contenido sin alt en esta revisión.
+- `warning_icon.png` (amarillo) y `warning_icon1.png` (rojo) son variantes visuales distintas, no duplicados. Se conservan ambas; no se unifican por similitud de forma.
+- No se modifica HTML, CSS ni assets. Pendiente QA visual de contraste/legibilidad y verificación con lector de pantalla en navegador real.
