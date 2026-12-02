@@ -64,3 +64,9 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Decisión:** no sustituir por una imagen inferida ni reutilizar image17 sin verificación binaria. Recuperar y examinar el medio desde el DOCX; confirmar derechos/uso y legibilidad antes de publicarlo en M3.
 - **Sin cambios de código:** M3 ya contiene los cinco controles textuales de PDF p.25; no se modifican HTML/CSS/JS en esta subfase.
 - **Siguiente:** probar un flujo de descarga/extracción binaria compatible; si continúa bloqueado, avanzar con el inventario de recursos restantes y mantener image16 abierto.
+
+
+### Resultado de inventario MAN-UX-IMG-MATRIX-004B-INV
+- Se revisan referencias locales src/data-src de M1–M10: 0 rutas rotas detectadas.
+- assets/images: 86 archivos; 84 referenciados directamente desde HTML. Dos sin referencia directa (intro_manual_borrador_i_1.png y tracklink_logo.png) quedan sin clasificar, no se eliminan.
+- image16, verificación de identidad image17 y multímetro autorizado siguen pendientes. Sin cambios de código.

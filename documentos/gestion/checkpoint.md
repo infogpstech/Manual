@@ -1,3 +1,12 @@
+### MAN-CP-UX-IMG-MATRIX-004B-INV — inventario de referencias de medios M1–M10
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 17153e850d4c8b06fd7868400b925e9999574f4b.
+- Se recorren los diez HTML de módulos y el árbol de recursos de la rama.
+- Resultado de integridad de rutas: 102 referencias src/data-src entre M1–M10, 0 rutas de medios/recursos rotas tras resolver rutas relativas. (El conteo incluye scripts compartidos; las imágenes de cada módulo resuelven correctamente.)
+- Inventario assets/images: 86 archivos; 84 referenciados desde HTML de módulos/portada; 2 sin referencia directa detectada: intro_manual_borrador_i_1.png y tracklink_logo.png. No se declaran huérfanos hasta revisar si son variantes/respaldo o recursos usados por otros mecanismos.
+- image16 de Parte II no aparece como asset publicado; el DOCX sigue siendo fuente binaria no inspeccionable por el conector textual. No se crea sustituto ni se altera image17.
+- Sin cambios HTML/CSS/JS. La auditoría de rutas no detecta roturas de recursos en los diez módulos.
+- Siguiente: continuar el cotejo de recursos pendientes y localizar un flujo verificable para extraer medios DOCX; conservar como pendientes image16, identidad de image17 y multímetro autorizado.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004B-START — recuperación de infografía de aseguramiento del área M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base verificado: c28effbb61325d32f3374ce5067b59998fa07b2b.
 - Se confirma que la rama apunta a c28effbb61325d32f3374ce5067b59998fa07b2b; el último commit es documental MAN-CP-UX-IMG-MATRIX-004-CLOSE y su padre es el commit funcional 16dca4af6199a47223bce4b3ca177bc69619339b.

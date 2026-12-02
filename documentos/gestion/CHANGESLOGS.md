@@ -785,3 +785,5 @@
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-IMG-MATRIX-004-CLOSE | Se registra el commit funcional 16dca4af6199a47223bce4b3ca177bc69619339b; quedan pendientes image13 por marca de agua y Parte II image16 para M3. |
 
 | 2026-12-01 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_6.md, documentos/gestion/Plan_implementacion_UX054.md, documentos/gestion/checkpoint.md, CHANGESLOGS.md | MAN-UX-IMG-MATRIX-004B | Se audita la disponibilidad de Parte II image16; no existe asset equivalente identificable en assets/images y la extracción binaria del DOCX no está disponible en el flujo actual. Sin cambios de código; publicación bloqueada hasta inspección del recurso fuente. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_6.md, documentos/gestion/checkpoint.md, CHANGESLOGS.md | MAN-UX-IMG-MATRIX-004B-INV | Inventario estático M1–M10: cero rutas locales rotas; 86 imágenes en assets/images, 84 con referencia HTML directa y dos pendientes de clasificación. No se eliminan recursos ni se modifica código. |

@@ -2873,3 +2873,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La fuente Parte II DOCX está en el repositorio (blob ca4b40a7f713224b93b77fc8923445afa6a94cf0; 23,084,740 bytes), pero el flujo de lectura textual disponible no permite inspeccionar/extraer de forma fiable sus medios binarios. No se declara que el recurso haya sido recuperado en esta sesión ni se inventa un equivalente.
 - Decisión: no modificar M3 ni publicar una imagen aproximada. Recuperar el binario mediante descarga/extracción compatible, inspeccionar su contenido y confirmar derechos/uso antes de optimizar y referenciarlo. Mantener image17 sin cambios hasta verificar su identidad binaria.
 - Resultado: auditoría estática de disponibilidad completada; implementación gráfica bloqueada por acceso al binario. Sin cambios HTML/CSS/JS.
+
+
+### Inventario estático de rutas de medios M1–M10 — MAN-UX-IMG-MATRIX-004B-INV
+- Se inspeccionan los diez HTML de módulos y el árbol completo de recursos de la rama.
+- Todas las rutas locales src/data-src de los módulos resuelven contra archivos existentes: 0 referencias rotas detectadas. El conteo incluye scripts compartidos.
+- assets/images contiene 86 archivos; 84 presentan referencias directas desde HTML. intro_manual_borrador_i_1.png y tracklink_logo.png no muestran referencias directas en los HTML inspeccionados. No se clasifican como huérfanos porque podrían ser variantes o estar gestionados por otros mecanismos.
+- La infografía Parte II image16 no existe como asset publicado identificable. La identidad binaria de image17 y la sustitución autorizada del multímetro con marca de agua continúan pendientes.
+- Resultado: inventario estático PASS para rutas; no se modifica código ni se elimina ningún recurso.
