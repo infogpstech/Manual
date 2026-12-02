@@ -1383,3 +1383,10 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de plan registrado: `b6eb86869faf94afa4caff1534ba31a5968aa050`.
 - UX098 actualizado con conteo, matriz de medios, decisiones de publicación y pendientes de MAN-SRC-CONTENT-009.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-MEDIA-CLOSE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de changelog registrado: `f6a7f024b9d9dab0c7631b533a7f9202cbd06937`.
+- CHANGESLOGS.md refleja la matriz visual y la ausencia de cambios funcionales.
+- Estado de MAN-SRC-CONTENT-009: cotejo visual contextual II–VI documentado; validación de derechos/OEM y tablas rasterizadas pendientes.
