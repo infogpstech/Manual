@@ -4071,3 +4071,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Respaldos:** HTML e824064f4badf9eecc31262de9cd7dac9ba65631; CSS fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99.
 - **Verificación estática:** div 60/60; IDs duplicados 0; alt ausentes 0; las seis imágenes originales de preparación/encendido permanecen con una referencia cada una; los dos encabezados genéricos ya no existen.
 - **Riesgos/pendientes:** no se compararon los binarios de formularios ni brillo/contraste; no se eliminan recursos. El mockup no sustituye QA de navegador real. Revisar si el formato de orden usado en 3.1.2 requiere la misma clase específica, después de confirmar el propósito de cada documento.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: formularios de M3 §3.1.2
+- **Archivo:** `modulos/modulo3.html`; sección `#m3-formulario-orden-trabajo`.
+- **Hallazgo:** dos imágenes de formularios se mostraban bajo la altura global de 260px. Los textos alternativos identifican propósitos distintos: ejemplo de orden de instalación y formulario Tracklink.
+- **Cambio:** los contenedores reciben la clase `.img-formulario-orden`; CSS establece altura natural, ancho máximo de 760px y elimina el límite de altura en móvil.
+- **Respaldo:** HTML bfc001597ab256593d96d748380e3b20930dd841; CSS 5c2e03b53b3186175cadb6cfb100d28478f15a9b.
+- **Decisión conservadora:** conservar ambos recursos y sus referencias hasta inspeccionar visualmente contenido, campos, brillo y dependencias. No se confirma que sean duplicados ni que uno deba eliminarse.
+- **QA:** cambio de clase y selector CSS verificados estáticamente; inspección visual real pendiente.
