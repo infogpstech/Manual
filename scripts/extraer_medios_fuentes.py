@@ -83,7 +83,11 @@ def save_pdf_image(rows, pdf_name, page_no, index, xref, data, ext, context, see
                     state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
             else:
                 state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
-    add(rows, pdf_name, "PDF_EMBEDDED", page_no, context, str(target), ext, data, state)
+    # El inventario describe el archivo canónico enlazado, no los bytes de la
+    # copia PDF descartada cuando se reutiliza un medio DOCX.
+    stored_data = target.read_bytes()
+    stored_ext = target.suffix.lstrip(".") or ext
+    add(rows, pdf_name, "PDF_EMBEDDED", page_no, context, str(target), stored_ext, stored_data, state)
 
 
 def extract_pdf(path, rows, seen):
