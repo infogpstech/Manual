@@ -865,7 +865,7 @@
 - MAN-SRC-011-P queda completada como revisión dirigida; la auditoría exhaustiva sigue abierta.
 - Siguiente bloque: continuar con requisitos de Partes IV–VI no cubiertos por la revisión dirigida, priorizando privacidad/consentimiento de audio y trazabilidad de periféricos, sin publicar pinouts ni procedimientos no aprobados.
 
-### MAN-CP-MAN-SRC-011-D-CLOSE — privacidad de micrófono auditada
+### MAN-CP-MAN-SRC-011-D-PRIVACY-CLOSE — privacidad de micrófono auditada
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 0d384bb8f01dba81c6d48404be6e5d268336ee2d.
 - Auditoría de Parte VII (consideraciones, ubicación y servicio) y Parte VI §6.10 contra M2/M4 completada.
 - Hallazgo P0: el servicio se instala a solicitud del cliente y exige confidencialidad, pero faltan aviso/consentimiento de ocupantes, finalidad, activación, acceso, retención y eliminación del audio.
@@ -874,12 +874,12 @@
 - MAN-SRC-011-D queda auditada, no implementada. Próximo bloque de auditoría: Parte IV/V/VI periféricos y trazabilidad restante.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
 
-### MAN-CP-MAN-SRC-011-D-COMMIT — referencia de privacidad de audio
+### MAN-CP-MAN-SRC-011-D-PRIVACY-COMMIT — referencia de privacidad de audio
 - Actualización de matriz y auditoría: commit 98caccd3ece4fa959c3ac6d7da962c1905b7e396.
 - MAN-SRC-011-D queda auditada, con implementación bloqueada hasta política corporativa aprobada.
 - Siguiente: continuar trazabilidad de Partes IV–VI y mantener los bloqueos OEM/privacidad sin improvisar procedimientos.
 
-### MAN-CP-MAN-SRC-011-F-CLOSE — navegación M8/M9/M10
+### MAN-CP-MAN-SRC-011-F-NAVIGATION-CLOSE — navegación M8/M9/M10
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: 920d231e7290b919607edc2f39f757ecbc2af008.
 - M8/M9/M10: 1/2/3 acordeones; IDs únicos 5/6/7; hashes internos válidos; retorno al índice ../index.html.
 - navigation.js genera IDs tema-mN-index y enlaces dinámicos para cada acordeón. CSS/JS locales comprobados; no se detectó fallo estático.
@@ -887,13 +887,13 @@
 - MAN-SRC-011-F queda completada en fase estática, no en QA interactiva.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
 
-### MAN-CP-MAN-SRC-011-F-COMMIT — referencia de verificación estática
+### MAN-CP-MAN-SRC-011-F-NAVIGATION-COMMIT — referencia de verificación estática
 - Actualización de matriz y tareas: commit e78fd5edaadca043e26f4b01ea9e434a3ad293b3.
 - M8/M9/M10 pasan revisión estática de anchors/IDs; no se justificó cambio de código.
 - QA real de navegador, teclado, foco y lector de pantalla sigue pendiente.
 - Siguiente prioridad de MAN-SRC-011: continuar la trazabilidad de periféricos y contenido faltante M8–M10, manteniendo procedimientos eléctricos sujetos a validación OEM.
 
-### MAN-CP-MAN-SRC-011-G-CLOSE — recuperación segura M8–M10
+### MAN-CP-MAN-SRC-011-G-M8-M10-CLOSE — recuperación segura M8–M10
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: f560a02d375f815758e18500371ca33626a74634.
 - M8: flujo de seis pasos y ocho síntomas no invasivos, commit 16fc2c17847c038eb76d9da43443361f0fa00438.
 - M9: evaluación de factibilidad, separación de ubicación/bloqueo y suspensión, commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
@@ -902,13 +902,13 @@
 - MAN-SRC-011-G completada en alcance editorial seguro.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
 
-### MAN-CP-MAN-SRC-011-G-COMMIT — referencia de recuperación M8–M10
+### MAN-CP-MAN-SRC-011-G-M8-M10-COMMIT — referencia de recuperación M8–M10
 - Actualización de matriz y tareas: commit 52d9ea427440375a02bf9984a79b0e89d0a1b113.
 - MAN-SRC-011-G queda completada para el alcance editorial seguro M8/M9/M10.
 - Permanecen bloqueados procedimientos eléctricos detallados, valores de medición, batería, fusibles, relés, cortes y especificaciones OEM.
 - Siguiente bloque de continuidad: revisar las dependencias técnicas pendientes de MAN-SRC-011-E y mantener la auditoría de Partes IV–VI abierta.
 
-### MAN-CP-MAN-SRC-011-E-CLOSE — batería y consumo parasitario auditados
+### MAN-CP-MAN-SRC-011-E-BATTERY-CLOSE — batería y consumo parasitario auditados
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: fca6c4cffba652882ab93cdcce7f34151467770b.
 - Parte VII revisada en materia de consumo parasitario, comparación GPS conectado/desconectado, prueba temporal a ignición, batería interna, batería y alternador.
 - M8 conserva triage no invasivo; no publica umbral ±0,60 mA, medición de corriente en serie, prueba temporal, desconexión 24–48 h ni valores universales.
@@ -916,7 +916,14 @@
 - MAN-SRC-011-E queda auditada, no implementada.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
 
-### MAN-CP-MAN-SRC-011-E-COMMIT — referencia de auditoría de batería
+### MAN-CP-MAN-SRC-011-E-BATTERY-COMMIT — referencia de auditoría de batería
 - Actualización de matriz y tarea: commit 0e9b13dbd74245ddf1470c9cb2a1f174cbe9824b.
 - MAN-SRC-011-E queda auditada; M8 conserva triage no invasivo y los procedimientos de medición/batería/alternador permanecen bloqueados hasta validación OEM/empresa.
 - Siguiente prioridad: revisar periféricos y contenidos restantes de Partes IV–VI; mantener las dependencias técnicas y de privacidad explícitas.
+
+
+### Corrección de identificadores de sub-tareas MAN-SRC-011
+- Se detectó solapamiento entre la lista de tareas derivadas A–G y los bloques de avance A–G de Parte I/II en Tareas_activas_2.md.
+- Para evitar referencias ambiguas, los bloques derivados añadidos en esta continuidad se renombran: D-PRIVACY, E-BATTERY, F-NAVIGATION y G-M8-M10. Los bloques originales de periféricos, Parte I y herramientas conservan sus IDs.
+- Se actualizan referencias en matriz, auditoría, tareas, changelog y checkpoint. No cambia contenido técnico ni estado de hallazgos.
+- Commit base de esta corrección: 5e66697641de97b8882fcd5fc2976b4f17189eab. Los planes UX084–UX087 se sincronizan en el siguiente commit documental.

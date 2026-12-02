@@ -14,10 +14,10 @@ Este archivo continúa `Tareas_activas.md`, cuyo tamaño supera el límite de 10
   1. MAN-SRC-011-A: validar la versión maestra aprobada (PDF vs DOCX), reconciliar títulos, páginas, secciones y diferencias.
   2. MAN-SRC-011-B: inspeccionar y mapear uno por uno los 23 medios de Parte VII, incluidos tablas/diagramas y relación con párrafos.
   3. MAN-SRC-011-C: completar matriz de Partes I–VII por requisito, no solo por tema; incluir evidencia de texto, tabla, imagen y destino web.
-  4. MAN-SRC-011-D: auditar privacidad/consentimiento/avisos/retención y accesos del micrófono; no proponer instrucciones para vigilancia encubierta.
-  5. MAN-SRC-011-E: validación técnica de descarga de batería, consumo, batería interna, pruebas de corriente, prueba temporal, batería y alternador por modelo/OEM.
-  6. MAN-SRC-011-F: corregir navegación M8/M9/M10 solo después de cerrar auditoría y crear respaldo; probar enlaces con navegador.
-  7. MAN-SRC-011-G: diseñar recuperación de contenido faltante en M8–M10, sin publicar valores o procedimientos no aprobados.
+  4. MAN-SRC-011-D-PRIVACY: auditar privacidad/consentimiento/avisos/retención y accesos del micrófono; no proponer instrucciones para vigilancia encubierta.
+  5. MAN-SRC-011-E-BATTERY: validación técnica de descarga de batería, consumo, batería interna, pruebas de corriente, prueba temporal, batería y alternador por modelo/OEM.
+  6. MAN-SRC-011-F-NAVIGATION: corregir navegación M8/M9/M10 solo después de cerrar auditoría y crear respaldo; probar enlaces con navegador.
+  7. MAN-SRC-011-G-M8-M10: diseñar recuperación de contenido faltante en M8–M10, sin publicar valores o procedimientos no aprobados.
 - **Pendientes:** inspección visual de los 23 medios; cotejo detallado de Partes I–VI; confirmación de cuál fuente es normativa; prueba real responsive y navegación; validación técnica autorizada de circuitos y procedimientos.
 - **Criterio de cierre:** cobertura completa y trazable de cada elemento fuente, diferencias resueltas o explícitamente bloqueadas, hallazgos priorizados, revisión técnica cuando aplique, y evidencias de pruebas. No marcar completa por haber leído solo el texto extraído.
 
@@ -73,7 +73,7 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Pendientes:** inspeccionar los 33 medios de Parte II; cotejar M5 por párrafo; confirmar herramientas avanzadas citadas en README con Partes III–VII; no modificar M5 hasta completar auditoría.
 
 
-### MAN-SRC-011-D — privacidad, consentimiento y confidencialidad del micrófono (revisión complementaria)
+### MAN-SRC-011-D-PRIVACY — privacidad, consentimiento y confidencialidad del micrófono (revisión complementaria)
 - **Estado:** auditoría de cobertura completada; cualquier redacción operativa queda bloqueada hasta aprobación de política corporativa.
 - **Fuente:** Parte VII, «Consideraciones de Instalación», «Ubicación del micrófono» y «Consideraciones del Servicio»; Parte VI §6.10 «Servicio de Micrófono». Artifact 15602995648, SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
 - **Hallazgo fuente:** micrófono a solicitud del cliente y servicio contratado; confidencialidad hacia terceros y discreción sobre ubicación. No se define expresamente aviso/consentimiento de conductores y ocupantes, finalidad y alcance de grabación, activación/desactivación, acceso, retención, eliminación ni gestión de solicitudes.
@@ -82,7 +82,7 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Dependencia:** política aprobada por la empresa/propietario del servicio que defina consentimiento, aviso, propósito, acceso autorizado, retención, eliminación y gestión de incidentes/solicitudes. No inventar política ni asesoría legal.
 - **Plan:** documentos/gestion/Plan_implementacion_UX084.md.
 
-### Resultado MAN-SRC-011-D — privacidad y audio
+### Resultado MAN-SRC-011-D-PRIVACY — privacidad y audio
 - Revisión complementaria completada: Parte VII exige servicio a solicitud del cliente y confidencialidad, pero no define aviso/consentimiento de ocupantes, finalidad, activación, acceso, retención o eliminación.
 - M2 contiene pines generales de micrófono/audio; M4 solo referencia el micrófono como componente del arnés.
 - **Estado:** brecha P0 confirmada; implementación bloqueada hasta política corporativa aprobada. No se añadieron instrucciones de ocultamiento ni captación.
@@ -90,7 +90,7 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 
 
 
-### MAN-SRC-011-F — navegación M8/M9/M10: verificación estática
+### MAN-SRC-011-F-NAVIGATION — navegación M8/M9/M10: verificación estática
 - **Estado:** verificación estática completada; no se detectan anchors internos rotos ni se justifica una corrección de código. Prueba real de navegador pendiente.
 - **Evidencia:** M8 blob 78824c38e93bd0ce2136b8c8575353c564f18222; M9 blob bef3fddd9d9c16334f266d02fc1c73a805a8ebb6; M10 blob e362eaf4e9f084e38571280fea91176b6361e1b3; navigation.js blob 70c01ebb3c4fe39e18f6f2eb83f516c7ea73b806.
 - **Hallazgos:** M8/M9/M10 contienen 1/2/3 acordeones; navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 y genera enlaces correspondientes. IDs actuales únicos: 5/6/7; hashes internos revisados válidos; enlaces «Volver al Índice Principal» apuntan a ../index.html.
@@ -98,14 +98,14 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Restricción:** no cambiar navigation.js ni módulos sin evidencia de fallo reproducible. No se afirma prueba de navegador real.
 - **Plan:** documentos/gestion/Plan_implementacion_UX085.md.
 
-### Resultado MAN-SRC-011-F — navegación M8/M9/M10
+### Resultado MAN-SRC-011-F-NAVIGATION — navegación M8/M9/M10
 - Verificación estática PASS: M8/M9/M10 tienen 1/2/3 acordeones; navigation.js asigna IDs dinámicos y genera anchors a la página correspondiente.
 - IDs únicos: 5/6/7; hashes internos válidos; retorno al índice presente.
 - No se modifica código al no detectarse fallo reproducible. QA real de navegador/teclado/lector sigue pendiente.
 
 
 
-### MAN-SRC-011-G — recuperación segura de contenido M8–M10
+### MAN-SRC-011-G-M8-M10 — recuperación segura de contenido M8–M10
 - **Estado:** recuperación editorial segura implementada y revisada estáticamente; los procedimientos eléctricos detallados permanecen excluidos/bloqueados.
 - **M8:** MAN-UX-EDT-143 incorpora flujo de triage de seis pasos y tabla de ocho síntomas con primera verificación no invasiva y derivación a monitoreo/técnico responsable. Commit 16fc2c17847c038eb76d9da43443361f0fa00438.
 - **M9:** MAN-UX-EDT-144 incorpora evaluación de factibilidad y suspensión para híbridos/EV, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama. Commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
@@ -120,7 +120,7 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 
 
 
-### MAN-SRC-011-E — auditoría de consumo parasitario, batería y sistema de carga
+### MAN-SRC-011-E-BATTERY — auditoría de consumo parasitario, batería y sistema de carga
 - **Estado:** revisión de seguridad y cobertura completada; implementación de procedimientos bloqueada por validación técnica/OEM.
 - **Fuente:** Parte VII, diagnóstico de consumo parasitario, prueba comparativa con GPS conectado/desconectado, prueba temporal de alimentación a ignición, batería interna, batería y alternador. Artifact 15602995648, SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
 - **M8 actual:** blob 78824c38e93bd0ce2136b8c8575353c564f18222; solo registra el reclamo de descarga de batería y deriva a evaluación técnica, sin publicar valores ni mediciones.
@@ -128,7 +128,7 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Decisión:** mantener M8 en triage no invasivo. No publicar umbrales, valores, pruebas en serie, alimentación temporal, desconexión de batería ni diagnósticos de alternador sin procedimiento aprobado y especificaciones OEM.
 - **Plan:** documentos/gestion/Plan_implementacion_UX087.md.
 
-### Resultado MAN-SRC-011-E — batería y consumo parasitario
+### Resultado MAN-SRC-011-E-BATTERY — batería y consumo parasitario
 - Revisión de seguridad completada. M8 mantiene triage no invasivo de descarga de batería.
 - Se excluyen el criterio ±0,60 mA como límite universal, medición de corriente en serie, prueba temporal a ignición, desconexión 24–48 h y valores de batería/alternador sin procedimiento OEM.
 - **Estado:** auditoría completada; implementación técnica bloqueada por falta de aprobación OEM/empresa. No se modifica M8.

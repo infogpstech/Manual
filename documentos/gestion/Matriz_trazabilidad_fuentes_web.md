@@ -1573,7 +1573,7 @@ La revisión es dirigida a los procedimientos de mayor riesgo y no representa ap
 
 
 
-### MAN-SRC-011-D — privacidad y gobernanza de audio (2026-12-02)
+### MAN-SRC-011-D-PRIVACY — privacidad y gobernanza de audio (2026-12-02)
 | Fuente | Web actual | Estado | Pendiente / dependencia |
 |---|---|---|---|
 | Parte VII, «Consideraciones de Instalación» y «Ubicación del micrófono» | M2/M4 | **Brecha P0 de privacidad** | Fuente exige discreción y ocultamiento, pero no define consentimiento/aviso a ocupantes, finalidad, activación, acceso, retención ni eliminación. No publicar instrucciones de captación encubierta. |
@@ -1584,7 +1584,7 @@ La revisión es dirigida a los procedimientos de mayor riesgo y no representa ap
 
 
 
-### MAN-SRC-011-F — navegación M8/M9/M10 (2026-12-02)
+### MAN-SRC-011-F-NAVIGATION — navegación M8/M9/M10 (2026-12-02)
 | Página | Acordeones | IDs actuales | Anchors internos | Resultado estático |
 |---|---:|---:|---|---|
 | M8 | 1 | 5, únicos | #inicio-modulo válido | PASS |
@@ -1597,7 +1597,7 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 
 
 
-### MAN-SRC-011-G — recuperación segura M8–M10 (2026-12-02)
+### MAN-SRC-011-G-M8-M10 — recuperación segura M8–M10 (2026-12-02)
 | Fuente / requisito | Destino | Estado actualizado | Evidencia / límite |
 |---|---|---|---|
 | Parte VII — flujo inicial de diagnóstico | M8 §19 | **Implementado en alcance no invasivo** | Seis pasos: confirmar síntoma, inspección visual, observar indicadores, consultar monitoreo, determinar origen y derivar a procedimiento autorizado. |

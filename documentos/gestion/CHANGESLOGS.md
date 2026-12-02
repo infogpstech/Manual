@@ -228,24 +228,24 @@
 | 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-C | Registrado cotejo detallado de Parte VII y acciones derivadas para M4/M6/M7/M8/M9/M10. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-003 | Guardado avance de cotejo de pruebas, desinstalación, reactivación y diagnóstico; HTML sin modificaciones. |
 
-| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-D | Registrado cotejo de periféricos y requisitos generales de instalación de Parte VII líneas 1–141; añadidas brechas de audio/privacidad, pinouts, sensores, seguridad, relés y aceptación. |
-| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-D | Añadidas filas de trazabilidad de periféricos y normas generales, con destino web, estado y validaciones pendientes. |
-| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-D | Registrado avance de cotejo de líneas 1–141 y requisitos derivados para periféricos, privacidad, seguridad y pruebas. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-D-PRIVACY | Registrado cotejo de periféricos y requisitos generales de instalación de Parte VII líneas 1–141; añadidas brechas de audio/privacidad, pinouts, sensores, seguridad, relés y aceptación. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-D-PRIVACY | Añadidas filas de trazabilidad de periféricos y normas generales, con destino web, estado y validaciones pendientes. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-D-PRIVACY | Registrado avance de cotejo de líneas 1–141 y requisitos derivados para periféricos, privacidad, seguridad y pruebas. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-004 | Guardado cotejo de periféricos y requisitos generales de instalación; sin cambios de contenido web. |
 
-| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-E | Iniciado cotejo de Parte I contra M1: control documental, introducción, fundamentos GNSS, siete competencias, glosario y contenido añadido sin fuente identificada. |
-| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-E | Añadidas filas de trazabilidad de Parte I para presaberes, componentes, competencias y glosario. |
-| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-E | Registrado primer bloque de auditoría de Parte I y tareas de validación de procedencia/terminología. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-E-BATTERY | Iniciado cotejo de Parte I contra M1: control documental, introducción, fundamentos GNSS, siete competencias, glosario y contenido añadido sin fuente identificada. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-E-BATTERY | Añadidas filas de trazabilidad de Parte I para presaberes, componentes, competencias y glosario. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-E-BATTERY | Registrado primer bloque de auditoría de Parte I y tareas de validación de procedencia/terminología. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-005 | Guardado inicio de cotejo Partes I–VI con discrepancias documentales y terminológicas de M1.
 
-| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-F | Registrado cotejo de modelos y pinouts: discrepancia 8–36/8–32 V, IO GV58 programables, conductores GV75W omitidos, IP67 y eliminación de conector pendientes de OEM. |
-| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-F | Añadida trazabilidad de modelos GV300, GV58 y GV75W y de imágenes/pinouts de Parte I. |
-| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-F | Registrados hallazgos críticos de pinout/rango eléctrico y validación OEM para M2. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-F-NAVIGATION | Registrado cotejo de modelos y pinouts: discrepancia 8–36/8–32 V, IO GV58 programables, conductores GV75W omitidos, IP67 y eliminación de conector pendientes de OEM. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-F-NAVIGATION | Añadida trazabilidad de modelos GV300, GV58 y GV75W y de imágenes/pinouts de Parte I. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-F-NAVIGATION | Registrados hallazgos críticos de pinout/rango eléctrico y validación OEM para M2. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-006 | Guardado avance de auditoría de modelos y recursos visuales de Parte I.
 
-| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-G | Añadido cotejo de herramientas y preparación logística Partes I–II frente a M5; registradas omisiones de multímetro/kit y riesgos de medición. |
-| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-G | Añadida trazabilidad de multímetro, probador, herramientas manuales y kit logístico. |
-| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-G | Registrado avance de herramientas y tareas para inspección de medios y validación de instrumentos. |
+| 2026-11-30 | documentos/gestion/Auditoría.md | MAN-SRC-011-G-M8-M10 | Añadido cotejo de herramientas y preparación logística Partes I–II frente a M5; registradas omisiones de multímetro/kit y riesgos de medición. |
+| 2026-11-30 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md | MAN-SRC-011-G-M8-M10 | Añadida trazabilidad de multímetro, probador, herramientas manuales y kit logístico. |
+| 2026-11-30 | documentos/gestion/Tareas_activas_2.md | MAN-SRC-011-G-M8-M10 | Registrado avance de herramientas y tareas para inspección de medios y validación de instrumentos. |
 | 2026-11-30 | documentos/gestion/checkpoint.md | MAN-CP-SRC11-007 | Guardado cotejo de herramientas y preparación logística de Partes I–II.
 
 | 2026-11-30 | documentos/gestion/checkpoint_historico.md | MAN-GOV-001 | Archivado íntegramente el checkpoint más antiguo MAN-CP-SRC2-005 para mantener 30 registros recientes en checkpoint.md. |
@@ -903,10 +903,10 @@
 
 | 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX083.md | MAN-SRC-011-P | Se actualiza matriz K con revisión de riesgos de Partes IV–VI contra M2/M4/M7/M9. Se mantienen bloqueos P0/OEM y privacidad; sin cambios funcionales. |
 
-| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX084.md | MAN-SRC-011-D | Se confirma brecha P0 de privacidad de audio: sin aviso/consentimiento de ocupantes, finalidad, activación, acceso, retención o eliminación. Implementación bloqueada hasta política corporativa aprobada. |
+| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX084.md | MAN-SRC-011-D-PRIVACY | Se confirma brecha P0 de privacidad de audio: sin aviso/consentimiento de ocupantes, finalidad, activación, acceso, retención o eliminación. Implementación bloqueada hasta política corporativa aprobada. |
 
-| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX085.md | MAN-SRC-011-F | M8/M9/M10 pasan verificación estática de IDs, anchors internos y retorno al índice. No se modifica código; QA real de navegador pendiente. |
+| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX085.md | MAN-SRC-011-F-NAVIGATION | M8/M9/M10 pasan verificación estática de IDs, anchors internos y retorno al índice. No se modifica código; QA real de navegador pendiente. |
 
-| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX086.md | MAN-SRC-011-G | Se sincroniza la recuperación segura M8/M9/M10: triage no invasivo, evaluación de factibilidad y cautelas OEM. Se mantienen procedimientos eléctricos detallados bloqueados y QA navegador pendiente. |
+| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX086.md | MAN-SRC-011-G-M8-M10 | Se sincroniza la recuperación segura M8/M9/M10: triage no invasivo, evaluación de factibilidad y cautelas OEM. Se mantienen procedimientos eléctricos detallados bloqueados y QA navegador pendiente. |
 
-| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX087.md | MAN-SRC-011-E | Auditoría de batería/consumo completada; M8 mantiene triage no invasivo. Valores ±0,60 mA, corriente en serie, prueba temporal y desconexión de batería quedan excluidos sin OEM. |
+| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_2.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Plan_implementacion_UX087.md | MAN-SRC-011-E-BATTERY | Auditoría de batería/consumo completada; M8 mantiene triage no invasivo. Valores ±0,60 mA, corriente en serie, prueba temporal y desconexión de batería quedan excluidos sin OEM. |

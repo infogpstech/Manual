@@ -3369,7 +3369,7 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M2/M4 contienen pines y periféricos generales, pero no validan automáticamente variantes de arnés. Privacidad/consentimiento de audio sigue pendiente.
 - No se modificó código. Los bloqueos P0 requieren documentación OEM y aprobación técnica.
 
-### MAN-SRC-011-D — privacidad y audio: revisión complementaria
+### MAN-SRC-011-D-PRIVACY — privacidad y audio: revisión complementaria
 - Parte VII indica que el micrófono es un servicio adicional a solicitud del cliente y exige confidencialidad del técnico, pero no define consentimiento/aviso a ocupantes, finalidad, acceso, retención o eliminación de audio.
 - Parte VI §6.10 aporta compatibilidad/pinout para GV300W/GV310LAU; esto no cubre la gobernanza del audio.
 - M2 solo documenta señales/pines de micrófono/audio; M4 menciona micrófonos en la integración del arnés. No se localizó política de consentimiento, aviso, acceso, retención o eliminación.
@@ -3395,7 +3395,7 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La verificación estática no sustituye QA de navegador, teclado, foco, lector de pantalla o red lenta.
 - No se modifica código.
 
-### MAN-SRC-011-G — recuperación segura de contenido M8–M10
+### MAN-SRC-011-G-M8-M10 — recuperación segura de contenido M8–M10
 - M8: triage inicial de seis pasos y ocho síntomas; la primera respuesta es visual/no invasiva y deriva a monitoreo o procedimiento autorizado. No se publican pasos de fusibles, relés, cortes, restauración, corriente en serie ni batería.
 - M9: evaluación previa de factibilidad para EV/HV, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama; separa ubicación GPS de bloqueo y exige detener si no hay procedimiento aprobado.
 - M10: se sustituyen afirmaciones no respaldadas sobre VAG, Toyota/Lexus y BMW/Mini por cautelas de consulta OEM por modelo/año/versión.
@@ -3408,7 +3408,7 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Los procedimientos detallados de diagnóstico eléctrico/batería, valores de consumo y modelos específicos permanecen bloqueados.
 - La matriz se actualiza con estados actuales. Sin cambios de código.
 
-### MAN-SRC-011-E — batería y consumo parasitario: revisión complementaria
+### MAN-SRC-011-E-BATTERY — batería y consumo parasitario: revisión complementaria
 - Se revisa Parte VII (diagnóstico de consumo parasitario, prueba comparativa GPS conectado/desconectado, prueba temporal de alimentación, batería interna, batería y alternador).
 - Hallazgos: ±0,60 mA no es límite universal; el tiempo de reposo depende del vehículo; corriente con multímetro en serie requiere protección y puede fundir el fusible/causar daño; alimentación temporal a ignición puede afectar funciones que requieren alimentación permanente; desconectar batería 24–48 h no es procedimiento universal; tensión de reposo no determina por sí sola capacidad de arranque.
 - M8 actual solo registra el reclamo de descarga de batería y deriva a evaluación técnica; no publica valores ni procedimientos de medición.
