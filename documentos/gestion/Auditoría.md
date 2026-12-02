@@ -3934,3 +3934,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Conteo de div por módulo (apertura/cierre): M1 12/12, M2 47/47, M3 62/62, M4 39/39, M5 61/61, M6 19/19, M7 36/36, M8 12/12, M9 11/11, M10 15/15.
 - El análisis excluyó comentarios y bloques script/style para evitar interpretar contenido fuente como marcado. Es una comprobación estática de anidación básica, no reemplaza un validador HTML5 ni pruebas interactivas.
 - Resultado PASS dentro del alcance descrito; QA visual y accesibilidad de navegador pendientes.
+
+
+## Reconciliación del inventario de iconos de advertencia (2026-12-02)
+- Se repitió el inventario sobre M1–M10 para contrastar el resultado histórico de MAN-UX-WARN-ICONS-001 con el estado actual de los archivos.
+- **Resultado actual: 17 bloques**: 13 usan `warning_icon1.png` (precaución/peligro) y 4 usan `warning_icon.png` (nota importante).
+- Distribución: M1 1 nota; M2 3 precauciones; M3 1 precaución + 2 notas; M4 1 precaución; M5 4 precauciones + 1 nota; M6 1 precaución; M7 1 precaución; M8 1 precaución; M9 1 precaución; M10 0.
+- La diferencia respecto del inventario previo de 12 bloques se debe a bloques de advertencia incorporados posteriormente; no se deben eliminar ni revertir para forzar el recuento antiguo.
+- M2 conserva un texto que recomienda eliminar un conector defectuoso y hacer conexiones directas. El icono rojo no constituye aprobación técnica; el contenido sigue sujeto a MAN-SRC-011-P y validación OEM.
+- No se realizaron cambios en HTML/CSS/assets. QA visual de navegador pendiente.
