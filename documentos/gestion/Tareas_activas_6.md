@@ -1,5 +1,14 @@
 
 
+### Resultado MAN-UX-TOOLS-IMG-001 — imágenes de herramientas M5
+- **Estado:** integración estática completada; QA visual responsive pendiente.
+- Cutter existente _4 movido bajo «Navaja o Cutter»; pinza crimpeadora _5 movida bajo «Remachadora» y alt corregido.
+- Se añade image4 original como m5_pelacables.webp bajo «Pela Cable o Desguarnizador».
+- _3 y _6 permanecen en «Otras Herramientas».
+- **Pruebas:** hash fuente, WebP <250 KB, comparación inversa HTML, IDs únicos, referencias únicas y contenido textual preservado.
+- **Pendiente:** revisar relay image8 frente a M7, multímetro con licencia y QA móvil/escritorio.
+
+
 ### Resultado MAN-UX-RECEPTION-IMG-009F — formato de orden de trabajo
 - **Estado:** integración estática completada; QA visual/legibilidad móvil pendiente.
 - **Fuente:** image12/image13 duplicadas exactamente; se publica una sola copia optimizada WebP.

@@ -1,4 +1,11 @@
 
+### MAN-UX-TOOLS-IMG-001 — correspondencia de herramientas M5
+- Parte II image2 (cutter) está representada por el recurso existente m1_herramientas_necesarias_4.png; image3 (pinza crimpeadora) está representada por m1_herramientas_necesarias_5.png. Se reubican bajo sus encabezados correspondientes, sin duplicar.
+- Hallazgo: el alt actual de _5 decía pelacables, pero la fotografía muestra una pinza crimpeadora. Se corrige el alt y se mueve bajo «Remachadora».
+- Parte II image4.jpeg (1200×1147; SHA-256 be4bd3be4fdfb9660ebe85c850ea47cc5e0145f0fd8e72c9c5cfbf751b931708) sí muestra un pelacables y no tiene equivalente en assets actuales. Se publica m5_pelacables.webp (32482 bytes; SHA-256 d1921fc1cf340b219d3595e9977d1ebf9fc3cfa5dbe11ff6ee03d58098d621ff) bajo «Pela Cable o Desguarnizador».
+- _3 y _6 se mantienen bajo «Otras Herramientas». Se conserva texto. Comparación inversa exacta del HTML, IDs únicos, referencias únicas.
+- Respaldo M5 blob 9e07dc4ce1bbaefa64ef8d5db847d305a6a92fef; CSS blob 36f0d49b9f61afe5a3c4707f0f3840c5525ef1ab (sin cambios).
+
 ### MAN-UX-RECEPTION-IMG-009F — formato de orden de trabajo
 - Parte II image12.png e image13.png son duplicados exactos de 1294×1112, SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8; se integra una sola copia.
 - El formato anotado muestra número de orden, datos de instalación/cliente/vehículo, servicio, herramientas, funcionalidades, estado del vehículo, firmas y observaciones.

@@ -1,4 +1,6 @@
 
+| 2026-12-02 | modulos/modulo5.html, assets/images/m5_pelacables.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-TOOLS-IMG-001 | Se añade el pelacables original y se reubican cutter/crimpadora bajo sus encabezados correctos; se corrige el alt erróneo de la crimpadora. CSS sin cambios. |
+
 | 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_formato_orden_trabajo_recepcion.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se integra una copia de la imagen de formato de orden de trabajo (image12/image13 duplicadas) en M3 §4, con WebP optimizado y CSS responsive. |
 
 | 2026-12-02 | modulos/modulo3.html, assets/images/m3_giro_llave_y_testigos.webp, assets/images/m3_cambio_manual_velocidades.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009E | Se convierten image18 WMF e image21 EMF a WebP mediante LibreOffice/PyMuPDF y se agregan a M3 §6; se reutiliza el grid responsive existente sin modificar CSS. |

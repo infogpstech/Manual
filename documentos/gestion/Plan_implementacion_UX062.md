@@ -1,3 +1,6 @@
+
+## Resultado de implementación
+Se añade image4 como WebP bajo «Pela Cable», se mueve el cutter _4 bajo «Navaja o Cutter» y la crimpadora _5 bajo «Remachadora», corrigiendo su alt. _3/_6 permanecen en Otras Herramientas. Comparación inversa exacta y pruebas estáticas PASS. QA visual pendiente.
 # Plan UX062 — corregir correspondencia de imágenes de herramientas en M5
 
 **Tarea:** MAN-UX-TOOLS-IMG-001  

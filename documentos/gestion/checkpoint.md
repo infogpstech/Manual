@@ -1,3 +1,12 @@
+### MAN-CP-MAN-UX-TOOLS-IMG-001 — correspondencia de herramientas M5 corregida
+- Fecha: 2026-12-02. GitHub Actions run: 46797782679.
+- Parte II image4.jpeg (1200×1147; SHA-256 be4bd3be4fdfb9660ebe85c850ea47cc5e0145f0fd8e72c9c5cfbf751b931708) es un pelacables/desguarnizador de mangos rojos; se publica m5_pelacables.webp (1200×1147; 32482 bytes; SHA-256 d1921fc1cf340b219d3595e9977d1ebf9fc3cfa5dbe11ff6ee03d58098d621ff).
+- Se reubica m1_herramientas_necesarias_4.png (cutter) bajo «Navaja o Cutter» y m1_herramientas_necesarias_5.png bajo «Remachadora». Se corrige el alt de _5: la imagen muestra una pinza crimpeadora, no un pelacables.
+- Se mantiene _3 (ratchet/llaves) y _6 (corte diagonal) bajo «Otras Herramientas».
+- Comparación inversa exacta del HTML reconstruido; IDs únicos; referencias únicas; texto sin cambios.
+- Respaldo M5: blob 9e07dc4ce1bbaefa64ef8d5db847d305a6a92fef. CSS sin cambios: blob 36f0d49b9f61afe5a3c4707f0f3840c5525ef1ab.
+- Pendiente: QA visual responsive y revisión de imágenes de herramientas/relay restantes.
+
 ### MAN-CP-MAN-UX-TOOLS-IMG-001-RETRY — corregir precondición de reubicación
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a5fddefd2e5feeb887a168ad1ae4ce779c1e63a9.
 - Run 46797573520: extracción y todos los pasos previos PASS; el script M5 se detuvo porque la comprobación previa rechazaba los bloques _4 y _5 que todavía estaban en su grupo original (precisamente los que debía mover).
