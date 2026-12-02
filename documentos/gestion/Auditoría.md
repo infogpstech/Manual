@@ -4305,3 +4305,13 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Code Review estático del commit 8097878ffb145fdaa242578e0456887f5a8e5273: cambios limitados a texto editorial M1/M2 y registros; imágenes, rutas e IDs conservados; número de encabezados sin cambios.
 - M2: la jerarquía queda H2 «Unidades en uso», H3 para funcionalidades/serie/modelos, H4 para etiquetas de GV300 y configuración estándar dentro de 2.3.1. No hay saltos de nivel dentro de estos bloques.
 - GitHub Actions push: sin runs asociados; status checks sin estados publicados. QA de navegador pendiente. No se modifican pinouts, voltajes ni procedimientos.
+
+
+## MAN-UX-EDITORIAL-001 — auditoría semántica y cobertura de mockups M4–M7 (2026-12-02)
+- M4: 12 encabezados de contenido, 15 imágenes informativas (16 IMG total, un icono decorativo), sin títulos duplicados exactos, IDs duplicados ni alt ausentes. Mockup incluye 8/15 imágenes informativas. «Fotos de Certificación» es genérico; sugerido «Evidencia fotográfica de la instalación».
+- M5: 17 encabezados de contenido, 27 imágenes informativas (32 IMG total, cinco iconos decorativos), sin IDs duplicados ni alt ausentes. «Uso correcto» y «Precauciones» se repiten deliberadamente por herramienta y no son redundancia que deba eliminarse. Mockup incluye 7/27 imágenes informativas. Hallazgos P2 de nomenclatura: «Pela Cable o Desguarnizador» y «Navaja o Cutter» requieren normalización ortográfica/terminológica.
+- M6: 6 encabezados de contenido, 1 imagen informativa y un icono decorativo; sin títulos/IDs duplicados ni alt ausentes. Mockup cubre 1/1 imagen informativa; no se detecta defecto editorial estructural en este barrido.
+- M7: 21 encabezados de contenido, 11 imágenes informativas (12 IMG total, un icono decorativo), sin títulos/IDs duplicados ni alt ausentes. Mockup incluye 4/11 imágenes informativas. «Operación Detallada del Relé (Relay) de 5 Pines» repite el término en español e inglés; simplificar a «Funcionamiento del relé de 5 pines».
+- En M7 se conserva como bloqueo P0 la instrucción invasiva de cortar un cable sospechoso e intentar arrancar el vehículo. No modificarla ni crear una alternativa sin aprobación técnica/OEM. Las variantes m7_sleep_mode_locks.png y .webp se mantienen hasta comparación visual/binaria.
+- M4/M5/M7 requieren ampliar sus mockups para incluir todas las imágenes informativas ya publicadas y asociarlas a sus pasos; no se borran recursos ni se declaran duplicados sin cotejo binario.
+- Sin cambios de código en esta auditoría.

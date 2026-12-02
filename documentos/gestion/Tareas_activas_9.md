@@ -150,3 +150,11 @@
 - Code Review estático favorable, sin bloqueantes: estructura H2/H3/H4 consistente en M2; texto M1 corregido; imágenes, rutas e IDs preservados.
 - GitHub Actions push: sin runs asociados; status checks no publicados. QA de navegador pendiente.
 - M1/M2 quedan implementados en alcance editorial estático. Siguiente: auditoría semántica M4–M7 y revisión de mockups existentes.
+
+
+### MAN-UX-EDITORIAL-001 — auditoría semántica M4–M7 (2026-12-02)
+- M4: 15 imágenes informativas; mockup 8/15. Título genérico «Fotos de Certificación» (P2).
+- M5: 27 imágenes informativas; mockup 7/27. «Uso correcto»/«Precauciones» son patrón repetido intencional por herramienta. Nomenclatura P2 en «Pela Cable o Desguarnizador» y «Navaja o Cutter».
+- M6: 1 imagen informativa; mockup 1/1; sin hallazgo estructural.
+- M7: 11 imágenes informativas; mockup 4/11. Título «Operación Detallada del Relé (Relay) de 5 Pines» contiene duplicación bilingüe. La prueba de cortar cable sospechoso e intentar arrancar sigue bloqueada P0; no modificar sin aprobación OEM/técnica.
+- Siguiente: ampliar mockups M4/M5/M7 a cobertura completa, aplicar correcciones de título seguras y conservar los recursos existentes.

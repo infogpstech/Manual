@@ -2044,3 +2044,11 @@
 - Normas leídas: documentos/gestion/NORMAS_DESARROLLO.md, documentos/gestion/Normas_repositorio.md y README.txt. Se respeta la protección de main.
 - Alcance de esta sesión: auditar M4–M7, registrar hallazgos con evidencia, actualizar plan/tareas/changelog/checkpoint y continuar con correcciones editoriales únicamente tras completar auditoría y respaldo. No alterar contenido eléctrico OEM bloqueado.
 - Estado inicial: no se modificó código ni contenido productivo. QA navegador real y cotejo binario de imágenes siguen pendientes.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M7-AUDIT
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD de inicio de auditoría: 80e7e8a81223a3995a4a7a2e12f31a7f0d0c3ba7.
+- M4: 15 imágenes informativas, mockup 8; M5: 27 imágenes informativas, mockup 7; M6: 1 imagen informativa, mockup 1; M7: 11 imágenes informativas, mockup 4.
+- M5 repeticiones «Uso correcto»/«Precauciones» son patrones intencionales. M4/M5/M7 necesitan ampliar mockup y corregir títulos/nomenclatura señalados.
+- M7 prueba invasiva de corte de cable permanece P0 bloqueada hasta aprobación OEM/técnica; no se modifica.
+- No se modificó código ni activos. Próximo: ampliar mockups M4/M5/M7 y aplicar correcciones editoriales no técnicas.

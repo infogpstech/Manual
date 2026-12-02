@@ -1220,3 +1220,11 @@
 ## 2026-12-02 — MAN-UX-EDITORIAL-001 / Code Review M1–M2
 - Commit revisado: 8097878ffb145fdaa242578e0456887f5a8e5273. Code Review estático favorable, sin bloqueantes.
 - Jerarquía M2 normalizada; imágenes, rutas e IDs conservados. GitHub Actions/status checks no publicaron ejecuciones/estados. QA navegador pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / auditoría M4–M7
+- M4: mockup 8/15 imágenes informativas; título genérico en evidencia fotográfica.
+- M5: mockup 7/27; patrones «Uso correcto» y «Precauciones» son deliberados. Se detecta nomenclatura ortográfica en títulos de herramientas.
+- M6: mockup 1/1; sin cambios requeridos.
+- M7: mockup 4/11; título del relé redundante bilingüe. Se conserva bloqueo P0 sobre prueba invasiva de corte; no se modifica.
+- Se mantienen todos los activos; no se declara duplicidad visual sin cotejo.
