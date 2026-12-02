@@ -1163,3 +1163,12 @@
 - Diseño: mover solo la tabla a un nuevo acordeón 10.5 al final de M10, conservar el panel/ID de presaberes en M1 y dejar exactamente cuatro registros 1.0/1.5/1.6/1.7.
 - Respaldos exactos M1/M10: `1b77c0285a77eb50ac15bb1996e30ed774624645` y `1045550a7f5388f7372789d87c22e750d1182ef5`; hashes idénticos a los archivos auditados.
 - No se modifica HTML/JS en este commit. Próximo: implementación mínima, validación de estructura/TOC y comparación inversa.
+
+
+### MAN-CP-MAN-UX-DOC-CONTROL-001-IMPLEMENT — control documental al final
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit de auditoría: `8a881d3b803527c3192616a4e812e5631678dc8c`.
+- M1: retirada la tabla antigua y renombrado el acordeón a «1. Presaberes»; ID `intro_manual_borrador_i` conservado.
+- M10: añadido 10.5 al final, después del glosario; tabla de dos columnas con exactamente cuatro versiones: 1.0 PDF, 1.5 web, 1.6 rediseño web, 1.7 expansión web.
+- Respaldos exactos: M1 `1b77c0285a77eb50ac15bb1996e30ed774624645`; M10 `1045550a7f5388f7372789d87c22e750d1182ef5`.
+- Pruebas estáticas: tabla antigua eliminada; panel M1 conservado; ID M10 único; cuatro versiones exactas; 10.5 al final; JS de navegación intacto. PASS.
+- QA visual de navegador responsive pendiente; tarea permanece abierta para esa verificación.

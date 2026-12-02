@@ -960,3 +960,6 @@
 
 
 | 2026-12-02 | modulos/modulo1.html, modulos/modulo10.html (solo auditoría), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DOC-CONTROL-001-AUDIT | Se audita la tabla actual en M1 y el destino al final de M10. TOC/acordeones son dinámicos; se conservan los diez módulos y se definen cuatro registros exactos. Respaldos M1/M10 verificados por SHA; sin cambios funcionales. |
+
+
+| 2026-12-02 | modulos/modulo1.html, modulos/modulo10.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DOC-CONTROL-001-IMPLEMENT | Se traslada el control documental al final de M10 como 10.5, con exactamente cuatro registros 1.0/1.5/1.6/1.7; M1 conserva el panel de presaberes sin tabla de versiones. Pruebas estáticas PASS; QA navegador pendiente. |

@@ -3707,3 +3707,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Respaldo exacto M1: blob 1b77c0285a77eb50ac15bb1996e30ed774624645. Respaldo exacto M10: blob 1045550a7f5388f7372789d87c22e750d1182ef5. Ambos SHA coinciden con los blobs originales.
 - Diseño: conservar ID del panel de presaberes; retirar solo la tabla y renombrar el botón a «1. Presaberes»; agregar acordeón 10.5 al final con dos columnas y exactamente cuatro versiones 1.0, 1.5, 1.6 y 1.7. Sin fechas/autores ni registros adicionales.
 - Auditoría estática completada; no se modifica código en este commit.
+
+
+### MAN-UX-DOC-CONTROL-001 — resultado de implementación estática
+- M1: retirada solo la tabla antigua y renombrado el acordeón a «1. Presaberes»; ID `intro_manual_borrador_i` y contenido de presaberes conservados.
+- M10: añadido el acordeón 10.5 después del glosario 10.4 y antes del cierre de sección.
+- Tabla final: exactamente cuatro filas (1.0, 1.5, 1.6, 1.7) y dos columnas; sin fechas, autores ni versiones adicionales.
+- navigation.js y main.js sin cambios; TOC y acordeones usan detección dinámica.
+- Pruebas estáticas y revisión del diff PASS. QA visual responsive/navegación real pendiente.

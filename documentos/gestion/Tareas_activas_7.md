@@ -554,7 +554,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.
-- **Estado:** auditoría completada; implementación mínima preparada.
+- **Estado:** implementación estática completada; QA visual de navegador pendiente.
 - **Alcance:** ubicar el bloque de control documental al final del manual, conservando la estructura de diez módulos y la navegación existente cuando sea posible.
 - **Registros permitidos (exactamente cuatro):**
   1. **Versión 1.0 — Documento PDF:** creación del manual, presaberes, herramientas, diagramas de relés, recepción, revisión, instalación y entrega del vehículo.
@@ -569,3 +569,8 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Diseño aprobado para implementación:** retirar solo la tabla de M1, renombrar su acordeón a «1. Presaberes» conservando el ID del panel; añadir en M10 «10.5. Control documental y versiones» con exactamente cuatro filas y dos columnas (versión/descripcion). No agregar fechas ni autores.
 - **Respaldos exactos previos:** M1 blob `1b77c0285a77eb50ac15bb1996e30ed774624645`; M10 blob `1045550a7f5388f7372789d87c22e750d1182ef5`. Los blobs de respaldo coinciden SHA por SHA con los originales; se conservan fuera del árbol de trabajo.
 - **Riesgo:** IDs y estructura de acordeones/TOC; mitigación: conservar `intro_manual_borrador_i`, mantener pareja botón/panel y no modificar `navigation.js`/ `main.js`.
+
+- **Resultado:** M1 conserva el panel `intro_manual_borrador_i` y el acordeón ahora se titula «1. Presaberes»; la tabla se trasladó a M10 como acordeón 10.5.
+- **Registros:** exactamente 1.0, 1.5, 1.6 y 1.7; dos columnas, sin fechas/autores ni versiones adicionales.
+- **Pruebas estáticas:** tabla antigua ausente en M1; panel M1 conservado; ID M10 único; cuatro filas exactas; 10.5 después de 10.4 y antes del cierre de sección; scripts de navegación sin cambios. PASS.
+- **Pendiente:** QA visual responsive y verificación interactiva del TOC/acordeón en navegador real.

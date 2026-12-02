@@ -56,3 +56,9 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - La navegación se construye dinámicamente desde los acordeones; mantener el panel M1 y añadir 10.5 en M10 evita cambiar el motor de TOC.
 - Respaldo M1: 1b77c0285a77eb50ac15bb1996e30ed774624645. Respaldo M10: 1045550a7f5388f7372789d87c22e750d1182ef5. Ambos coinciden exactamente con los blobs originales.
 - Se autoriza implementación de alcance mínimo: tabla de dos columnas, cuatro registros exactos, sin fechas ni autores.
+
+
+## Resultado parcial MAN-UX-DOC-CONTROL-001
+- Implementación estática M1/M10 completada con respaldo exacto, diff limitado y TOC dinámico sin cambios.
+- Cuatro registros exactos y dos columnas; sin fechas/autores.
+- Pruebas estáticas PASS. QA responsive y activación real del acordeón/TOC pendiente.
