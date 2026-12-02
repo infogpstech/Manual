@@ -1812,3 +1812,8 @@
 - Fecha: 2026-12-02. Auditoría estructural M3/M4 actualizada; commit bb5b87e2c53751662a1885c5ef6b2943d6fd22b8.
 - M3: 29 encabezados/33 imágenes; tres alt vacíos son warning icons decorativos; no quedan títulos de galería.
 - M4: 13 encabezados/16 imágenes; un H2 duplica el título del acordeón 4.3; alt vacío es icono decorativo. Respaldo M4: ffe8b205e182ba7f759c81cc07193dc43b168252.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-FINDING-CORRECTION
+- Fecha: 2026-12-02. Se precisó el hallazgo M4 §4.3: la frase repetida está en texto plano, no en un H2; commit 4a97373c3ebfd8d51d37422526593df74da651eb.
