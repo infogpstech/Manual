@@ -234,3 +234,10 @@
 - M7: «Operación Detallada del Relé (Relay) de 5 Pines» → «Funcionamiento del relé de 5 pines»; mockup alineado.
 - Respaldos: M4 `a1c4e9f317f18ba2b060d149ce654c16d3afec73`, M5 `d7f79cd95f2bb925d3b0906426a67c7f43752186`, M7 `09ceea65610b0c8a432665f7a461b53d7e1dff8c`, mockup M7 `5286da630ca33d4a5debc92c864fe50a4c962324`.
 - Seis sustituciones textuales; sin cambios de IDs, enlaces, imágenes ni procedimientos. QA navegador pendiente.
+
+
+### MAN-UX-EDITORIAL-001 — resolución de candidatos visuales M3/M7
+- M3 formularios 4 y 5 inspeccionados: son documentos distintos (orden de instalación/facturación frente a formulario de recepción y estado del vehículo); conservar ambos.
+- M7: locks.png es icono individual de cierre; unlocks.png es icono individual de apertura; locks.webp es secuencia de estados. Funciones distintas; conservar los tres.
+- M5/M6 comparten intencionalmente el mismo recurso de herramientas Trim Tools, con alt correcto en ambos contextos.
+- No se elimina ni reemplaza ningún medio. Otros candidatos quedan pendientes de inspección.

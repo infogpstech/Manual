@@ -119,3 +119,10 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - Ampliar mockup M4 con distribución/tendido/protección, ubicación/fijación, referencia al protocolo GV300 sin pinouts, evidencia fotográfica y 4.4.1–4.4.5.
 - Respaldar archivos antes de editar, comparar inversamente y ejecutar pruebas estáticas/Code Review. No modificar instrucciones técnicas, pines, tensiones, señales ni cableado.
 - QA navegador/teclado/lector de pantalla sigue pendiente por política del entorno.
+
+
+## Actualización — cotejo visual de medios (2026-12-02)
+- M3 formularios image4/image5: distintos, conservar ambos.
+- M7 iconos PNG de cierre/apertura y secuencia WebP: funciones distintas, conservar todos.
+- Imagen Trim Tools compartida entre M5/M6: reutilización intencional con alt coherente.
+- No se eliminan activos sin evidencia visual/binaria.

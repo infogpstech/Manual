@@ -2178,3 +2178,12 @@
 - Respaldos exactos: M4 `a1c4e9f317f18ba2b060d149ce654c16d3afec73`; M5 `d7f79cd95f2bb925d3b0906426a67c7f43752186`; M7 `09ceea65610b0c8a432665f7a461b53d7e1dff8c`; mockup M7 `5286da630ca33d4a5debc92c864fe50a4c962324`.
 - Se aplican seis sustituciones editoriales en M4/M5/M7 y mockup M7 para precisión, ortografía y eliminación de duplicación bilingüe.
 - No se modifican IDs, enlaces, imágenes ni contenido técnico. QA navegador pendiente; P0 eléctrico M7 sigue bloqueado.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-IMAGE-CANDIDATES-REVIEW
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `16ab40a7516e67136a3d979403034139d103afb5`.
+- M3 image4/image5 inspeccionadas visualmente: formularios distintos, conservar ambos.
+- M7 locks.png / unlocks.png / locks.webp inspeccionados: iconos individuales de cierre/apertura y secuencia de estados; usos distintos, conservar todos.
+- M5/M6 reutilizan intencionalmente `m2_prevencion_de_corto_circuito_11.png` (herramientas Trim Tools) con alt coherente.
+- No se elimina ni reemplaza ningún activo. Otros candidatos de imagen siguen pendientes.
+- Siguiente: QA visual real de mockups y recursos restantes en navegador autorizado; mantener bloqueos técnicos P0.

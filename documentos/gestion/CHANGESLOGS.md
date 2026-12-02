@@ -1297,3 +1297,10 @@
 - Auditoría separada en Auditoria_UX101_M2_M4.md con hallazgos, líneas, riesgos y criterios de aceptación.
 - M2 omite 2.3.2/2.3.3; M4 omite bloques de tendido/ubicación/protocolo/evidencia/checklist.
 - Próximo cambio delimitado a mockups M2/M4; no alterar procedimientos ni contenido eléctrico.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: cotejo visual de recursos M3/M5/M6/M7
+- Se confirman como distintos los formularios M3 image4/image5.
+- Se confirma que los iconos PNG de cierre/apertura M7 y la secuencia WebP tienen funciones diferentes.
+- Se documenta la reutilización intencional de la imagen Trim Tools entre M5 y M6.
+- No se eliminan ni reemplazan activos.
