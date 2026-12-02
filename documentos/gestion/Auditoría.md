@@ -3459,3 +3459,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se documentan front matter/copyright, siete competencias no trazadas una a una, glosario fuente 14 vs M1 18 y contenido web sin respaldo localizado en DOCX I–VII.
 - La definición «Triangulación» requiere corrección técnica; no se corrige sin resolver jerarquía de fuentes.
 - No se modifica M1. Se mantiene como pendiente de auditoría global y aprobación editorial.
+
+### MAN-UX-WARN-ICONS-001 — auditoría previa (2026-12-02)
+- Archivos: M1–M10 y assets/images/warning_icon.png / warning_icon1.png.
+- Inventario por líneas: M1 474 (1); M2 245, 300 (2); M3 69, 119, 313 (3); M4 362 (1); M5 65, 158, 355 (3); M6 0; M7 36 (1); M8 0; M9 56 (1); M10 0. Total 12.
+- Clasificación: M1 «Regla de fusibles» = nota; M2 orden de conexión negativa = advertencia eléctrica; M2 eliminación de conector/conexión directa = advertencia por posible daño de arnés/equipo (procedimiento no aprobado); M3 neutro/freno antes de pruebas = advertencia por movimiento accidental; M3 completar orden y registrar anomalías = notas; M4 riesgos de soldadura en automoción = advertencia por fractura/sobrecalentamiento/falla; M5 medición de resistencia/corriente en circuito energizado = advertencia; M5 mantenimiento de herramientas = nota; M5 riesgos de desconexión de batería = advertencia por pérdida de ajustes/DTC/recalibración; M7 esquema de relé = advertencia OEM/circuitos críticos; M9 alto voltaje = peligro de electrocución.
+- Assets existentes: warning_icon.png blob 31a64c3601f644cda91b3b2b2358d28c7f5de32e; warning_icon1.png blob fe1e9f005f0c9e44abd81290afbd5bfae349ae30.
+- Riesgo: cambiar icono no valida el procedimiento de conexión directa en M2 ni los procedimientos eléctricos existentes. No editar texto.
+- Respaldos exactos de trabajo (blobs no versionados): M1 6930f0d7d15e40e23e0407bec4931270306ec667; M2 aff9be2533c5a0c5d62c740740e974f6b0f64c66; M3 1e4119f09c6d62ceaf49702e729f957d2e367665; M4 5a265bad08b99fcd3a85c0040a976faa5343e710; M5 f880c96558f45b3a05744afe1866a7957ea5cfba; M6 709dd75e01f5a711083acc9c2812618200983020; M7 f2a07294533cfc709e2d1d330e17dbede6c4c94d; M8 78824c38e93bd0ce2136b8c8575353c564f18222; M9 bef3fddd9d9c16334f266d02fc1c73a805a8ebb6; M10 e362eaf4e9f084e38571280fea91176b6361e1b3.
+- No HTML modificado durante auditoría. Revisión estática; QA navegador real pendiente.

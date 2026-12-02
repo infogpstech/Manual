@@ -973,3 +973,10 @@
 - Se registran diferencias de front matter/copyright, competencias, glosario y contenido técnico sin fuente.
 - M1 no se modifica; la auditoría completa Parte I y la jerarquía normativa permanecen pendientes.
 - Siguiente: continuar el cotejo de modelos/pinouts Parte I y medios Parte V, sin aprobar especificaciones no verificadas.
+
+### MAN-CP-MAN-UX-WARN-ICONS-001-START — clasificación visual de notas y advertencias
+- Fecha 2026-12-02. Rama redesign/manual-ux-2026-11-30. Commit base 837f9d5640c4af82497fb8a7857336914562633e.
+- Normas NORMAS_DESARROLLO.md y Normas_repositorio.md leídas; README real: README.txt.
+- Auditoría M1–M10: 12 bloques; 8 cambian a warning_icon1 y 4 permanecen warning_icon. Ambos PNG verificados.
+- Respaldos exactos de M1–M10: M1 6930f0d7d15e40e23e0407bec4931270306ec667; M2 aff9be2533c5a0c5d62c740740e974f6b0f64c66; M3 1e4119f09c6d62ceaf49702e729f957d2e367665; M4 5a265bad08b99fcd3a85c0040a976faa5343e710; M5 f880c96558f45b3a05744afe1866a7957ea5cfba; M6 709dd75e01f5a711083acc9c2812618200983020; M7 f2a07294533cfc709e2d1d330e17dbede6c4c94d; M8 78824c38e93bd0ce2136b8c8575353c564f18222; M9 bef3fddd9d9c16334f266d02fc1c73a805a8ebb6; M10 e362eaf4e9f084e38571280fea91176b6361e1b3.
+- Plan UX091 y registros iniciales incluidos. Sin cambios HTML en esta fase. Siguiente: cambio mínimo, comparación inversa y Code Review.

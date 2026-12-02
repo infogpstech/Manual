@@ -305,3 +305,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Privacidad/consentimiento de audio, pinouts de micrófono, antena, relés, CDI, Push Start, bomba, BCM, fusibles y circuitos de puerta permanecen parciales/bloqueados.
 - Matriz actualizada con estados explícitos. Sin cambios HTML/CSS/JS/assets.
 - **Estado:** revisión dirigida completada; auditoría exhaustiva de Partes IV–VI continúa abierta.
+
+### MAN-UX-WARN-ICONS-001 — clasificación técnica de notas y advertencias visuales
+- Prioridad P1. Estado: auditoría completada; pendiente implementación.
+- Requisito: warning_icon.png = Nota importante; warning_icon1.png = Precaución o peligro.
+- Criterio: advertencia si ignorar el texto puede causar daño al vehículo, error eléctrico/electrónico, conexión incorrecta, funcionamiento inesperado o riesgo de seguridad. Nota importante para recomendaciones, recordatorios, trazabilidad y calidad cuya omisión no genere por sí misma ese riesgo directo. Evaluar consecuencias, no solo etiquetas.
+- Auditoría: M1=1, M2=2, M3=3, M4=1, M5=3, M6=0, M7=1, M8=0, M9=1, M10=0. Total 12.
+- Cambios previstos: 8 bloques a warning_icon1: M2 (2), M3 (1), M4 (1), M5 (2), M7 (1), M9 (1). Mantener 4 como nota importante: M1 (1), M3 (2), M5 (1).
+- No alterar texto técnico, procedimientos, estilos, clases ni layout. M2 conserva una recomendación de conexión directa no validada; cambiar el icono no aprueba ese procedimiento.
+- Pruebas: inventario 12; distribución 8/4; assets y rutas; comparación inversa exacta, diff y Code Review. QA visual de navegador pendiente si no hay navegador conectado.
