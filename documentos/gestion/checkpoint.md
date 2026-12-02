@@ -1823,3 +1823,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-REDUNDANCY
 - Fecha: 2026-12-02. En M4 §4.3 se retiró la frase repetida «Uso de Terminales Remachables» del comienzo del texto y se estructuró el párrafo introductorio con etiqueta <p>; commit 59b27cb4c9ed8df26bcab13aa68496a489beaa61.
 - Se conserva el título del acordeón y el contenido explicativo completo. Respaldo HTML previo: ffe8b205e182ba7f759c81cc07193dc43b168252.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive M4 creado en documentos/gestion/mockups/mockup_editorial_m4.html; commit d5b9b615a38c1d4a81af61396d528387c8db9939.
+- Incluye ensamble, empalme/encintado, terminales remachables y verificación posterior. Los recursos referenciados pertenecen al repositorio; la maqueta no sustituye QA de navegador.
