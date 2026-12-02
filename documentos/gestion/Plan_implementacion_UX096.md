@@ -123,3 +123,11 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Figuras `.img-container` con altura de 260px, `width:auto`, `max-width:100%` y `object-fit:contain`; secuencias, grid, infografías y formulario armonizados. Iconos warning separados y ampliados a 30px.
 - Respaldo CSS y comparación inversa exacta PASS; Code Review estático y balance CSS PASS.
 - QA navegador pendiente para revisar panorámicas, desktop y móvil. Tarea no cerrada hasta QA visual.
+
+
+## UX096-B — MAN-UX-STRUCTURE-004: auditoría de reubicación del glosario
+- M1 contiene 3 acordeones (control documental, glosario de 18 términos, fundamentos de electrónica); M10 contiene 3 (VAG, Toyota/Lexus, BMW/Mini).
+- Se trasladará íntegro el acordeón y panel del glosario al final de M10 como 10.4, renombrando el id de panel. M1 se queda con control documental y fundamentos; renumerar fundamentos como apartado 2.
+- `navigation.js` genera TOC desde los diez módulos y no requiere modificar su contador; `main.js` depende de la pareja botón/panel contigua. No se hallaron referencias al id del glosario desde M2–M10.
+- No se cambiará el orden de los diez módulos sin mapa de prerrequisitos; se preserva su progresión actual.
+- Respaldos íntegros M1/M10 creados en `documentos/gestion/respaldo/2026-12-02_MAN-UX-STRUCTURE-004/`.
