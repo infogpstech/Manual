@@ -110,3 +110,11 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Búsqueda global en index, M1–M10, mockups M1–M10, CSS y JavaScript: 0 referencias restantes. El WebP huérfano fue eliminado en commit `786431b9712167b1e1303ae3e864eaca59a8b180`.
 - Comparación inversa y Code Review estático PASS; CSS productivo y contenido técnico sin cambios. QA visual real pendiente.
 - La tarea MAN-UX-IMG-LOCK-001 queda implementada estáticamente; conservarla abierta solo por QA visual responsive autorizado.
+
+
+## Actualización MAN-UX-INDICATORS-001 — EPC (2026-12-02)
+- Se localiza el PNG `assets/images/EPC_CHECK.png` (1303 × 539 px, RGBA), con el rótulo EPC en ámbar.
+- Se incorpora únicamente como ejemplo visual en M3 §3.1.6, dentro de la verificación de testigos del tablero, después del panel general existente.
+- Alt descriptivo literal y nota de variación por vehículo/consulta OEM. No se explica diagnóstico ni se equipara EPC con Check Engine.
+- M7 conserva `m7_testigo_motor.webp` para el testigo de motor; no se modifica.
+- Respaldos: M3 `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 `187a7cb13431afa99542eb8617101825ca14d588`. CSS sin cambios.
