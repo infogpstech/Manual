@@ -4157,3 +4157,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Títulos de galería:** no detectados.
 - **Observación de alcance:** M6 contiene desmontaje, desinstalación y reactivación del servicio GPS. La estructura separa los procedimientos mediante acordeones; no se cambia el orden ni las instrucciones técnicas en esta fase.
 - **Alcance:** barrido estructural y revisión de jerarquía; comparación visual y QA navegador pendientes.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: auditoría estructural M7
+- **Archivo:** `modulos/modulo7.html`.
+- **Inventario:** 22 encabezados y 12 imágenes.
+- **Títulos duplicados:** no detectados por comparación textual normalizada. Los rótulos «Video: …» se repiten con descriptores diferentes para distinguir procedimientos; se conservan.
+- **Alt vacío:** un recurso `warning_icon1.png` con clase `.warning-icon`, decorativo dentro de una advertencia.
+- **Candidato de similitud visual:** `m7_sleep_mode_locks.png` y `m7_sleep_mode_locks.webp` comparten base nominal y podrían ser exportaciones del mismo recurso. No se confirma identidad ni diferencia de brillo sin inspeccionar ambos binarios. Mantener los dos archivos y las referencias hasta cotejo visual y comprobación de dependencias.
+- **Títulos genéricos de galería:** no detectados.
+- **Alcance:** barrido estructural; mapa imagen→paso, comparación de recursos y QA navegador pendientes.
