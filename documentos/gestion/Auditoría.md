@@ -3064,3 +3064,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Commit funcional 4233a598943d819bf6a2fbb687e594784abff682; GitHub Actions 46796496850 SUCCESS.
 - image12/image13 duplicadas exactamente; se publica una sola copia WebP en M3 §4. Referencia, alt, IDs y CSS validados; comparación inversa exacta.
 - QA visual desplegado y legibilidad de campos pequeños en móvil pendientes.
+
+
+### MAN-UX-TOOLS-IMG-001 — auditoría de M5
+- _4 muestra un cutter; _5 muestra una pinza crimpeadora, pero su alt decía pelacables. Se propone mover cada recurso a su encabezado correspondiente y corregir el alt de _5.
+- Parte II image4.jpeg (1200×1147; SHA-256 be4bd3be4fdfb9660ebe85c850ea47cc5e0145f0fd8e72c9c5cfbf751b931708) muestra un pelacables auténtico; no se detecta equivalente exacto en assets.
+- _3 (ratchet/llaves) y _6 (corte diagonal) permanecen bajo Otras Herramientas.
+- Respaldo M5 blob 9e07dc4ce1bbaefa64ef8d5db847d305a6a92fef; CSS blob 36f0d49b9f61afe5a3c4707f0f3840c5525ef1ab.

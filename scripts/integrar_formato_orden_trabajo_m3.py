@@ -50,6 +50,10 @@ if not data.startswith(b"RIFF") or data[8:12]!=b"WEBP" or len(data)>250_000:
     raise SystemExit("BLOCKING: WebP del formulario inválido o demasiado pesado")
 
 original_html=git_show("modulos/modulo3.html")
+original_css=git_show("assets/css/style.css")
+if INSERT in original_html and RULE.strip() in original_css and ASSET.is_file():
+    print("formato de orden ya está integrado; se omite commit duplicado.")
+    raise SystemExit(0)
 html=original_html
 if INSERT not in html:
     if html.count(ANCHOR)!=1:raise SystemExit("BLOCKING: ancla para formulario en M3 §4 ausente o duplicada")

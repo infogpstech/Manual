@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
- # MAN-UX-RECEPTION-IMG-009F: add annotated reception order form from DOCX.
+ # MAN-UX-TOOLS-IMG-001: correct M5 tool-image mapping and add wire stripper.
 permissions:
   contents: write
 jobs:
@@ -101,6 +101,8 @@ jobs:
         run: python scripts/integrar_imagenes_vectoriales_m3.py
       - name: Integrate annotated reception order form into M3
         run: python scripts/integrar_formato_orden_trabajo_m3.py
+      - name: Integrate and organize tool images in M5
+        run: python scripts/integrar_herramientas_m5.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas

@@ -841,3 +841,5 @@
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_imagenes_vectoriales_m3.py, scripts/integrar_formato_orden_trabajo_m3.py, Plan_implementacion_UX061.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F-START | Se audita el formato de orden de trabajo image12/image13 (duplicado exacto) y se prepara una sola integración en M3 §4. |
 
 | 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX061.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009F-CLOSE | Se registra el commit funcional 4233a598943d819bf6a2fbb687e594784abff682 y GitHub Actions SUCCESS; el formato de orden queda integrado en M3 §4. |
+
+| 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_formato_orden_trabajo_m3.py, scripts/integrar_herramientas_m5.py, Plan_implementacion_UX062.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-TOOLS-IMG-001-START | Se audita la correspondencia de herramientas en M5: cutter/crimpadora mal ubicados, alt incorrecto y pelacables original faltante. |

@@ -1,3 +1,11 @@
+### MAN-CP-MAN-UX-TOOLS-IMG-001-START — auditoría de herramientas M5
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 82d16e00b431105fc116d8b832a1f030c905a114.
+- En M5, _4 muestra un cutter y _5 muestra una pinza crimpeadora aunque su alt actual la describe como pelacables. Ambos están agrupados bajo «Otras Herramientas» en lugar de sus secciones.
+- Parte II image4.jpeg (1200×1147; SHA-256 be4bd3be4fdfb9660ebe85c850ea47cc5e0145f0fd8e72c9c5cfbf751b931708) es un pelacables auténtico sin equivalente en assets actuales.
+- Se reubicarán _4 y _5 bajo Cutter/Remachadora, se corregirá el alt de _5 y se añadirá image4 bajo Pela Cable. _3/_6 se conservarán en Otras Herramientas.
+- Respaldo M5 blob 9e07dc4ce1bbaefa64ef8d5db847d305a6a92fef; CSS blob 36f0d49b9f61afe5a3c4707f0f3840c5525ef1ab.
+- Siguiente: generar WebP, reorganizar referencias y comparar inversamente el HTML.
+
 ### MAN-CP-UX-RECEPTION-IMG-009F-CLOSE — formato de orden publicado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 4233a598943d819bf6a2fbb687e594784abff682.

@@ -267,3 +267,10 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Workflow:** 46796496850 SUCCESS.
 - **Resultado:** formato de orden de trabajo publicado en M3 §4; image12/image13 eran duplicados y se usó una sola copia.
 - **Pendiente:** legibilidad de campos pequeños en móvil; QA Pages visual; inventario de Parte II/III; multímetro image13 Parte I con licencia pendiente.
+
+
+## MAN-UX-TOOLS-IMG-001 — corregir imágenes de herramientas en M5
+- **Estado:** auditoría y respaldo completados; implementación automatizada pendiente.
+- **Acciones:** mover cutter _4 a su sección, mover crimpadora _5 a Remachadora y corregir alt, añadir image4 pelacables a su sección.
+- **Preservar:** _3 y _6 bajo Otras Herramientas; texto existente sin cambios.
+- **Plan:** documentos/gestion/Plan_implementacion_UX062.md.
