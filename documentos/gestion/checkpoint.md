@@ -1885,3 +1885,9 @@
 - Fecha: 2026-12-02. Avances M4–M7 registrados en documentos/gestion/Tareas_activas_9.md; commit eadd26e1d68e8a1dd24cbb17c3ecefcd71fc33b9.
 - M4: corrección y mockup; M5–M7: auditoría estructural y mockups creados.
 - Pendiente: validación visual en navegador, comparación de binarios de imágenes y completar auditoría de M8–M10.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M7-CHANGELOG
+- Fecha: 2026-12-02. Changelog M4–M7 actualizado; commit d16d544da5452aa7d9a40d5872462585807fec0d.
+- Se registran corrección M4, mockups M4–M7 y auditorías estructurales; comparación de imágenes y QA navegador pendientes.
