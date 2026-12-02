@@ -500,3 +500,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - El índice lateral sigue cargando diez módulos; el TOC enumera los acordeones por orden y ahora incluye el glosario como cuarto tema de M10. No fue necesario modificar navigation.js ni main.js.
 - Pruebas estáticas: M1 sin glosario, M10 con 10.4 como último acordeón, 18 entradas conservadas, id antiguo ausente en M1–M10, pareja botón/panel intacta, cargador fijo de diez módulos intacto. PASS.
 - **Pendiente:** QA visual/navegación directa en navegador; posibles enlaces externos antiguos al id `m1_terminos_y_conceptos_claves` no pueden verificarse en el repositorio.
+
+
+### MAN-UX-PRESABERES-BUSCAM-001 — auditoría interna inicial (2026-12-02)
+- **M2:** sección 17 «Electrónica Automotriz Moderna: Redes CAN/LIN» solo dice que los vehículos usan redes multiplexadas, define CAN BUS como par trenzado (H/L) y describe BCM como «fuente ideal de señales de seguros». El contenido es demasiado breve y la última afirmación requiere matiz técnico: BCM es un módulo de control, no un punto universal de toma de señales.
+- **M5:** describe par trenzado, coaxial y fibra óptica en el contexto de identificación visual, pero no desarrolla CAN-H/CAN-L ni su relación con GPS.
+- **M7:** advierte no intervenir líneas CAN/multiplexadas; menciona CAN en el apartado de identificación de cables. No explica función diferencial ni relación con módulos de seguridad.
+- **HighCam, LowCam y «BUS CAM»:** no aparecen como términos en M1–M10. No se puede confirmar si «CAM» es un error por CAN o una nomenclatura de otra tecnología.
+- **Dependencia crítica:** el plan exige documentación oficial. En esta sesión no hay herramienta de búsqueda web externa disponible; GitHub search devolvió `incomplete_results=true` sin resultados, por lo que no constituye evidencia de ausencia. No se inventan fuentes ni se sustituyen por blogs.
+- **Propuesta pendiente de investigación:** distinguir CAN bus, CAN High/CAN Low (CAN-H/CAN-L), LIN y posibles buses/cámaras; definir HighCam/LowCam solo después de identificar fabricante, dispositivo o contexto. Explicar a nivel conceptual cómo los módulos de seguridad intercambian mensajes y cómo un GPS puede interactuar indirectamente con el vehículo, sin instrucciones de conexión ni pinouts.
+- **Estado:** auditoría interna completada; redacción e implementación bloqueadas hasta identificar qué significa «HighCam/LowCam» y consultar fuentes oficiales.
