@@ -3249,3 +3249,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Hallazgo: M7, línea 35, presenta una «Advertencia técnica» explícita fuera de `.warning-box`; no muestra el icono común. Se corrige únicamente ese bloque para que use el componente existente.
 - Archivos auditados: `modulos/modulo1.html` a `modulos/modulo10.html`, `index.html`, `assets/css/style.css`, `assets/js/image-layout.js`, `assets/js/main.js`, `assets/js/navigation.js`, listado de `assets/images/`.
 - Plan: `documentos/gestion/Plan_implementacion_UX075.md`.
+
+### Resultado MAN-UX-IMG-WARNING-ICON-001 — implementación y validación
+- M7: el aviso «Advertencia técnica» se integró al componente `.warning-box` y reutiliza `../assets/images/warning_icon.png`; texto íntegro.
+- Conteo final: 12 cuadros de advertencia y 12 iconos, todos con la misma ruta canónica, distribuidos en M1, M2, M3, M4, M5, M7 y M9. Cero rutas alternativas en las clases `.warning-icon`.
+- `assets/images/`: 101 archivos, una sola copia de `warning_icon.png`; el duplicado Parte V image24 no se publica como asset.
+- CSS intacto; clases existentes `.warning-box` y `.warning-icon` reutilizadas. M7 mantiene 28 div de apertura y 28 de cierre.
+- Code Review favorable: diff limitado al bloque objetivo; sin incidencias bloqueantes ni regresiones detectadas.
+- GitHub Pages run 46884015283: SUCCESS, build y deploy.
+- Commit funcional: `baff87ba61f7626b3022f9f660574037d7ba526e`. Tarea completada.

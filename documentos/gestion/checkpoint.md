@@ -739,3 +739,11 @@
 - Hallazgo: la «Advertencia técnica» de M7 no usa el componente común y no muestra el icono. Se normalizará al mismo `.warning-box` preservando el texto.
 - Plan: `documentos/gestion/Plan_implementacion_UX075.md`.
 - Respaldo previo de `modulos/modulo7.html` conservado en memoria de trabajo para comparación exacta; no se modificará CSS ni ningún asset.
+
+### MAN-CP-MAN-UX-IMG-WARNING-ICON-001-CLOSE — requisito cumplido
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- M7 normalizado: «Advertencia técnica» utiliza `.warning-box` y la imagen canónica `assets/images/warning_icon.png`; el texto permanece intacto.
+- Estado final: 12 cuadros y 12 referencias compartidas en siete módulos; una sola copia del archivo en assets; sin cambios CSS ni duplicados publicados.
+- Code Review favorable. GitHub Pages run 46884015283 SUCCESS (build y deploy).
+- Commit funcional: `baff87ba61f7626b3022f9f660574037d7ba526e`.
+- Tarea MAN-UX-IMG-WARNING-ICON-001 completada. `main` no fue modificada.

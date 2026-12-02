@@ -32,3 +32,21 @@ No cambiar el dibujo, dimensiones, colores, texto técnico, estilos globales ni 
 
 ## Resultado
 Pendiente de implementación y validación.
+
+
+## Resultado de implementación y revisión
+- `modulos/modulo7.html`: el bloque «Advertencia técnica» se convirtió en `.warning-box` y ahora reutiliza `../assets/images/warning_icon.png`. El texto de la advertencia quedó íntegro.
+- El diff del commit `baff87ba61f7626b3022f9f660574037d7ba526e` muestra únicamente el reemplazo de ese párrafo por el componente común; no hubo cambios de CSS ni assets.
+- Verificación estática: 12 cuadros, 12 iconos y 12 referencias exactas al archivo canónico en M1, M2, M3, M4, M5, M7 y M9; 0 referencias con otra ruta.
+- Inventario de `assets/images/`: 101 archivos y exactamente un `warning_icon.png`; ningún otro archivo con nombre warning/advertencia/alert.
+- HTML: etiquetas `div` de M7 balanceadas (28 apertura / 28 cierre). CSS existente contiene `.warning-box` y `.warning-icon`; no fue modificado.
+- Code Review: favorable; sin incidencias bloqueantes ni cambios fuera del alcance.
+- GitHub Pages run 46884015283: SUCCESS (build y deploy).
+
+## Aceptación
+- Una sola imagen maestra: PASS.
+- Todos los cuadros de advertencia reutilizan la misma referencia: PASS.
+- Advertencia técnica M7 normalizada: PASS.
+- Texto y estilos existentes preservados: PASS.
+- Compilación y despliegue GitHub Pages: PASS.
+- Estado: tarea completada.

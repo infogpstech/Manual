@@ -188,7 +188,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-WARNING-ICON-001 — icono global único para notas de advertencia
 - **Fase:** normalización de recursos gráficos y reutilización global.
-- **Estado:** auditoría completada; integración mínima de la advertencia técnica M7 en curso.
+- **Estado:** COMPLETADA; integración y validaciones aprobadas.
 - **Requisito obligatorio:** el triángulo con signo de admiración utilizado en las notas «Importante», «Advertencia» y mensajes equivalentes debe existir como **un solo archivo maestro** en el repositorio. Todos los módulos y mensajes deben reutilizar ese mismo recurso mediante su ruta/referencia; no crear copias por módulo, sección o mensaje.
 - **Referencia conocida:** `assets/images/warning_icon.png`. Parte V `image24` ya fue identificada como duplicado píxel a píxel de este recurso y no debe añadirse como archivo independiente.
 - **Alcance de auditoría:** localizar las apariciones del icono y los archivos duplicados visualmente idénticos; confirmar cuál es el archivo canónico, actualizar las referencias para que apunten a él y retirar únicamente las copias redundantes después de verificar que ningún integrador o ruta dependa de ellas. No eliminar otros iconos triangulares que tengan diseño o significado diferente.
@@ -197,4 +197,8 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Auditoría:** 11 cuadros existentes ya reutilizan `assets/images/warning_icon.png` en seis módulos; el directorio de imágenes contiene una sola copia canónica. Parte V image24 es un duplicado de fuente ya excluido de assets.
 - **Hallazgo corregible:** la advertencia técnica explícita de M7 estaba fuera de `.warning-box` y no mostraba el icono. Se integrará al componente común sin alterar su texto.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX075.md`.
-- **Siguiente:** aplicar el cambio mínimo en M7, comparar con respaldo y validar 12 referencias compartidas.
+- **Implementación:** M7 ahora presenta «Advertencia técnica» dentro de `.warning-box` con la referencia canónica `../assets/images/warning_icon.png`; texto preservado.
+- **Validación:** 12 cuadros / 12 referencias únicas en siete módulos; una sola copia del asset; CSS sin cambios; estructura `div` balanceada; Code Review favorable.
+- **GitHub Pages:** run 46884015283 SUCCESS (build y deploy).
+- **Commit de código:** `baff87ba61f7626b3022f9f660574037d7ba526e`.
+- **Cierre:** requisito cumplido; no crear ni copiar el icono en futuras advertencias.
