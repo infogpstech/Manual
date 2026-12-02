@@ -732,3 +732,10 @@
 - Se registra como requisito global: una única imagen maestra, referencia compartida en todos los módulos y mensajes, sin copias por sección.
 - Referencia conocida: `assets/images/warning_icon.png`; Parte V image24 ya fue cotejada como duplicado exacto y no debe publicarse de nuevo.
 - Pendiente: auditar todas las referencias y copias físicas, confirmar el recurso canónico y normalizar las referencias sin afectar iconos distintos ni integradores.
+
+### MAN-CP-MAN-UX-IMG-WARNING-ICON-001-START — normalización de advertencia M7
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Auditoría: 11 cuadros de advertencia existentes reutilizan el único asset `assets/images/warning_icon.png`; 101 assets inspeccionados por inventario, sin otro archivo con nombre de advertencia. image24 de Parte V es duplicado de fuente ya excluido de assets.
+- Hallazgo: la «Advertencia técnica» de M7 no usa el componente común y no muestra el icono. Se normalizará al mismo `.warning-box` preservando el texto.
+- Plan: `documentos/gestion/Plan_implementacion_UX075.md`.
+- Respaldo previo de `modulos/modulo7.html` conservado en memoria de trabajo para comparación exacta; no se modificará CSS ni ningún asset.
