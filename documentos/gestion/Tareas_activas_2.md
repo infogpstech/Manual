@@ -71,3 +71,13 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Hallazgos:** M5 incluye desarmadores, probador, cutter, pelacables y crimpadora; no tiene sección completa de multímetro; el checklist logístico de GPS/arnés/OT/cinta/fajillas/terminales/relé/botón SOS no está desarrollado en M5; «Otros materiales utilizados» queda sin lista.
 - **Riesgos:** fuente propone pinchar conductores con puntas de multímetro y describe medición de corriente sin método suficiente; contradicción sobre probador incandescente y riesgo SRS/BCM/ECU/CAN.
 - **Pendientes:** inspeccionar los 33 medios de Parte II; cotejar M5 por párrafo; confirmar herramientas avanzadas citadas en README con Partes III–VII; no modificar M5 hasta completar auditoría.
+
+
+### MAN-SRC-011-D — privacidad, consentimiento y confidencialidad del micrófono (revisión complementaria)
+- **Estado:** auditoría de cobertura completada; cualquier redacción operativa queda bloqueada hasta aprobación de política corporativa.
+- **Fuente:** Parte VII, «Consideraciones de Instalación», «Ubicación del micrófono» y «Consideraciones del Servicio»; Parte VI §6.10 «Servicio de Micrófono». Artifact 15602995648, SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+- **Hallazgo fuente:** micrófono a solicitud del cliente y servicio contratado; confidencialidad hacia terceros y discreción sobre ubicación. No se define expresamente aviso/consentimiento de conductores y ocupantes, finalidad y alcance de grabación, activación/desactivación, acceso, retención, eliminación ni gestión de solicitudes.
+- **Hallazgo web:** M2 documenta pines generales de micrófono/audio (líneas 137–174); M4 solo menciona micrófonos en la planificación del arnés (línea 42). No se encontró aviso/consentimiento, controles de acceso, retención ni política de audio.
+- **Riesgo:** la confidencialidad del técnico no sustituye consentimiento informado ni aviso a personas captadas. Las indicaciones de ocultar el micrófono o no revelar su ubicación no deben presentarse como autorización para grabación encubierta.
+- **Dependencia:** política aprobada por la empresa/propietario del servicio que defina consentimiento, aviso, propósito, acceso autorizado, retención, eliminación y gestión de incidentes/solicitudes. No inventar política ni asesoría legal.
+- **Plan:** documentos/gestion/Plan_implementacion_UX084.md.

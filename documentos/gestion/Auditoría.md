@@ -3368,3 +3368,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M9 tiene criterios generales de factibilidad; no se añade la lista de modelos fuente sin validación de año/versión/mercado.
 - M2/M4 contienen pines y periféricos generales, pero no validan automáticamente variantes de arnés. Privacidad/consentimiento de audio sigue pendiente.
 - No se modificó código. Los bloqueos P0 requieren documentación OEM y aprobación técnica.
+
+### MAN-SRC-011-D — privacidad y audio: revisión complementaria
+- Parte VII indica que el micrófono es un servicio adicional a solicitud del cliente y exige confidencialidad del técnico, pero no define consentimiento/aviso a ocupantes, finalidad, acceso, retención o eliminación de audio.
+- Parte VI §6.10 aporta compatibilidad/pinout para GV300W/GV310LAU; esto no cubre la gobernanza del audio.
+- M2 solo documenta señales/pines de micrófono/audio; M4 menciona micrófonos en la integración del arnés. No se localizó política de consentimiento, aviso, acceso, retención o eliminación.
+- La discreción/confidencialidad no debe confundirse con autorización para grabación encubierta. No publicar instrucciones que promuevan ocultar la captación sin consentimiento informado.
+- Estado: brecha P0 de privacidad confirmada. Requiere política corporativa aprobada antes de redactar o integrar un procedimiento de audio.
+- Evidencia fuente: artifact 15602995648; SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
