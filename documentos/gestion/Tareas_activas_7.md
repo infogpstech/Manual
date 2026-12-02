@@ -184,3 +184,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 ### MAN-UX-IMG-RECOVERY-003 — documentación sincronizada
 - El MD principal refleja run #29 SUCCESS, artefacto 15602995648 y salida local 447 únicos / 78 reutilizaciones.
 - Recuento DOCX ajustado: 27 duplicados (26 raster y un WDP).
+
+
+## MAN-UX-IMG-WARNING-ICON-001 — icono global único para notas de advertencia
+- **Fase:** normalización de recursos gráficos y reutilización global.
+- **Estado:** requisito registrado; auditoría de referencias e integración pendiente.
+- **Requisito obligatorio:** el triángulo con signo de admiración utilizado en las notas «Importante», «Advertencia» y mensajes equivalentes debe existir como **un solo archivo maestro** en el repositorio. Todos los módulos y mensajes deben reutilizar ese mismo recurso mediante su ruta/referencia; no crear copias por módulo, sección o mensaje.
+- **Referencia conocida:** `assets/images/warning_icon.png`. Parte V `image24` ya fue identificada como duplicado píxel a píxel de este recurso y no debe añadirse como archivo independiente.
+- **Alcance de auditoría:** localizar las apariciones del icono y los archivos duplicados visualmente idénticos; confirmar cuál es el archivo canónico, actualizar las referencias para que apunten a él y retirar únicamente las copias redundantes después de verificar que ningún integrador o ruta dependa de ellas. No eliminar otros iconos triangulares que tengan diseño o significado diferente.
+- **Criterios de aceptación:** un único archivo físico canónico para este símbolo; todas las notas de advertencia reutilizan su referencia; cero copias idénticas adicionales en los assets publicados; rutas válidas, alt accesible y presentación responsive conservada; comparación inversa y revisión de referencias sin regresiones.
+- **Restricciones:** no modificar el diseño del icono ni el texto de las advertencias; no alterar imágenes fuente; no confundir este recurso con iconos de peligro distintos.
+- **Siguiente:** auditar HTML/CSS/assets y los integradores para identificar referencias y duplicados; respaldar los archivos afectados antes de cualquier cambio.
