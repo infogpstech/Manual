@@ -30,3 +30,7 @@ Copia exacta del workflow en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV
 
 ## Estado
 Auditoría y respaldo completados; implementación pendiente.
+
+
+## Resultado de implementación
+Se incorpora el script de mapa XML DOCX y se conecta al workflow. La prueba sintética confirma referencias inline y dentro de tabla, contexto textual, índice de tabla y SHA-256. Actions y validación del artifact real pendientes.

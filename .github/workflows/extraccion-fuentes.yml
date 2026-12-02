@@ -6,6 +6,7 @@ on:
       - redesign/manual-ux-2026-11-30
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
+      - "scripts/mapear_imagenes_docx.py"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
 permissions:
@@ -91,6 +92,8 @@ jobs:
           print('PNG web exportados:',len(web_assets))
           print('Extraccion completada:', os.listdir(out))
           PY
+      - name: Map DOCX images to source paragraphs and tables
+        run: python scripts/mapear_imagenes_docx.py
       - name: Integrate verified image16 and image17 into M3
         run: python scripts/integrar_infografia_m3.py
       - name: Integrate reception and identity infographics into M3

@@ -1,3 +1,9 @@
+### MAN-UX-PARTV-IMG-006B — implementación del mapa de contexto DOCX
+- Se crea scripts/mapear_imagenes_docx.py y se conecta al workflow de extracción antes de las integraciones.
+- El script resuelve relaciones internas a:blip/v:imagedata, conserva orden de párrafos/tablas, recoge texto de contexto, alt, tamaño y SHA-256 y escribe extraccion/docx_image_context.tsv.
+- Las relaciones no resueltas se registran como estado en el TSV; errores por documento se reportan como WARN y no detienen el lote.
+- Pruebas locales: py_compile PASS; DOCX sintético con imagen inline y en tabla PASS (2 filas, contexto y hash verificados).
+- Pendiente: validar ejecución Actions y el TSV de Parte V real.
 ### MAN-UX-PARTV-IMG-006B — auditoría del flujo de extracción DOCX
 - El workflow .github/workflows/extraccion-fuentes.yml recorre DOCX y extrae word/media/* y texto general, pero no genera un mapa de relación entre imágenes y párrafos/tablas.
 - La omisión afecta la confirmación de ubicación de medios de Parte V: el nombre imageN no demuestra su posición en el documento.

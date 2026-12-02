@@ -1,3 +1,10 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006B-IMPLEMENT — mapa de contexto DOCX incorporado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Se añade scripts/mapear_imagenes_docx.py y un paso del workflow antes de las integraciones; el TSV queda dentro del artifact temporal.
+- El parser recorre párrafos y tablas en orden, resuelve a:blip y v:imagedata internos, captura contexto textual anterior/actual/siguiente, alt disponible, bytes y SHA-256; relaciones no resueltas se registran sin detener el lote.
+- Prueba sintética local PASS: dos referencias (imagen inline y en tabla), contexto anterior/siguiente, hash de 64 caracteres y número de tabla. py_compile PASS.
+- Pendiente: ejecución GitHub Actions y revisión del TSV real de Parte V; no se modifican fuentes ni contenido publicado.
+ 
 ### MAN-CP-MAN-UX-PARTV-IMG-006B-START — inicio del mapa de contexto DOCX
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 0126de82a7396299d4881d7353b4787677fa3e09.
 - Hallazgo: el workflow extrae medios y texto DOCX por separado, sin asociar cada medio con el párrafo/tabla y contexto textual de origen.

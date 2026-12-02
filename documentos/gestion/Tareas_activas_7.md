@@ -33,3 +33,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Aceptación:** soportar a:blip y v:imagedata, resolver relaciones internas, conservar orden del documento, limpiar tabulaciones/saltos para TSV, registrar hash y evitar rutas externas; pruebas con DOCX sintético y ejecución Actions.
 - **Respaldo:** .github/workflows/extraccion-fuentes.yml copiado exactamente en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006B/.
 - **Plan:** documentos/gestion/Plan_implementacion_UX065.md.
+
+### Resultado MAN-UX-PARTV-IMG-006B — mapa de contexto DOCX
+- **Estado:** script y workflow implementados; pruebas sintéticas PASS; GitHub Actions pendiente.
+- Se añade scripts/mapear_imagenes_docx.py y un paso previo a las integraciones en extraccion-fuentes.yml.
+- TSV incluye documento, párrafo/tabla, medio, alt, contexto anterior/actual/siguiente, bytes, SHA-256 y estado.
+- **Pruebas:** py_compile PASS; DOCX sintético inline + tabla PASS; hash y contexto verificados.
+- **Pendiente:** revisar el artifact real y usar el mapa para asignar las imágenes de Parte V.
