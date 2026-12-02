@@ -3446,3 +3446,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - El PDF de 115 páginas es una compilación relacionada con las siete partes DOCX, pero la comparación revela diferencias de contenido/versiones.
 - La diferencia más significativa está en Parte VII: el DOCX contiene diagnóstico ampliado de consumo parasitario y prueba comparativa con GPS conectado/desconectado, ausentes del texto PDF; el PDF conserva parte de batería interna.
 - No puede determinarse cuál es la revisión aprobada solo por la comparación. Se requiere confirmación del responsable; ambas fuentes se conservan.
+
+### MAN-SRC-011-E-PRESABERES — auditoría de presaberes y glosario M1
+- Parte I §§1–3 y PDF p.2 cotejados con M1. M1 conserva introducción y fundamentos 1.1–1.4 con reorganización; no traza una por una las siete competencias fuente.
+- Glosario web tiene 18 entradas frente a 14 fuente; hay términos añadidos, renumerados y ausentes (Ubicación/Pooling, pruebas manuales, pruebas de plataforma, OT y datos de instalación).
+- Diferencia editorial: fuente ©2026, M1/footer ©2025; dedicatoria, agradecimientos y datos editoriales del PDF no están en el sitio.
+- Definición «Triangulación» reproduce fuente pero es técnicamente imprecisa para posicionamiento GNSS; revisar como trilateración antes de publicar corrección.
+- Búsqueda en DOCX I–VII: no se encontró respaldo para comandos SMS genéricos AT+APN/AT+SERVER/AT+REPORT, A-GPS, LBS, GLONASS, ICCID ni PWM que aparecen en M1; exigir fuente de fabricante/procedencia.
+- No se modifica M1 durante auditoría global.

@@ -166,3 +166,14 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - Comparación textual/estructural completada: el PDF de 115 páginas y los siete DOCX tienen amplio solapamiento, pero no son idénticos.
 - Diferencia material: DOCX VII contiene diagnóstico ampliado de consumo parasitario y prueba A/B GPS conectado/desconectado, ausentes del PDF. PDF p.109/impresa 34 incluye parte de batería interna.
 - **Estado:** comparación completada; designación de fuente maestra aprobada pendiente del responsable. No se elimina ni sustituye ninguna fuente.
+
+
+
+### MAN-SRC-011-E-PRESABERES — cotejo de Parte I §§1–3 frente a M1
+- **Estado:** auditoría de contenido completada; cambios M1 bloqueados hasta cerrar auditoría global y resolver procedencia.
+- **Fuente:** Parte I DOCX líneas 87–138; PDF p.2 (dedicatoria, agradecimientos, propiedad ©2026 y datos editoriales). Blobs Parte I 49f85292df0ae2eabe6e7ec538f9025ef462ce84 y PDF 2fb4f9e24421a53108803d5e1a4c140c560a8def.
+- **Cobertura:** M1 tiene introducción y §§1.1–1.4 con contenido reorganizado; presaberes no trazan individualmente las siete competencias; glosario tiene 18 entradas frente a 14 de fuente, con reordenamientos, términos añadidos y conceptos fuente ausentes.
+- **Discrepancias:** fuente ©2026 vs M1/footer ©2025; dedicatoria/agradecimientos y datos editoriales no publicados; definición «Triangulación» reproduce el término fuente pero debe revisarse técnicamente (cálculo GNSS por diferencia temporal corresponde a trilateración, no triangulación).
+- **Contenido web sin respaldo localizado en DOCX I–VII:** comandos SMS genéricos AT+APN/AT+SERVER/AT+REPORT, A-GPS, LBS, GLONASS, ICCID y referencias PWM; requieren procedencia/documentación de fabricante y no deben tratarse como contenido aprobado.
+- **Glosario:** fuente incluye Ubicación (Pooling), Pruebas Manuales, Pruebas de Plataforma, Orden de Trabajo y Datos de instalación; M1 reordena/renombra, no conserva trazabilidad uno a uno. La palabra «Pooling» puede ser error fuente; no corregir sin decidir término correcto.
+- **Plan:** documentos/gestion/Plan_implementacion_UX090.md.
