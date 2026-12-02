@@ -401,7 +401,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-GAPS-001 — inventario de imágenes y diagramas faltantes
 - **Fase:** UX096.
-- **Estado:** registrada; auditoría visual por módulo pendiente.
+- **Estado:** auditoría visual inicial completada; reutilización segura en M6 implementada; brechas restantes pendientes de derechos y validación OEM.
 - **Requisitos iniciales:** elaborar una lista de imágenes, diagramas e ilustraciones contextuales que faltan en módulos sin apoyo visual suficiente.
 - **Requisitos derivados:** registrar módulo/sección, concepto a ilustrar, tipo de recurso, propósito didáctico, fuente requerida, estado de derechos, prioridad y nombre recomendado; reutilizar assets ya publicados cuando sean equivalentes; diferenciar ilustración conceptual de diagrama eléctrico OEM; no inventar pinouts ni cableados.
 - **Criterios de aceptación:** inventario priorizado y trazable; faltantes confirmados por inspección; fuentes y derechos identificados; recursos críticos bloqueados hasta validación OEM.
@@ -710,3 +710,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - MAN-UX-TOOLS-MULTIMETER-001 queda como implementación estática/Pages completados, con QA responsive pendiente.
 - MAN-UX-NAV-INDEX-001 queda como implementación CSS/Code Review estático completados, con QA real pendiente.
 - No se cierran MAN-UX-IMG-GAPS-001, MAN-UX-PARTV-IMG-006C ni las tareas P0/OEM bloqueadas.
+
+
+### Resultado MAN-UX-IMG-GAPS-001 — auditoría e integración segura (2026-12-02)
+- M1/M6/M8/M9/M10 inspeccionados; matriz actualizada en `IMAGENES_FALTANTES_MODULOS.md`.
+- M6 §6.1 incorpora `m2_prevencion_de_corto_circuito_11.png`, recurso existente de M5 con alt descriptivo. No se duplica ni modifica el archivo de imagen.
+- QA estática M6 PASS: una referencia nueva, contenedor `.img-container`, div balanceados (19/19), IDs únicos y comparación exacta del cambio previsto.
+- M8 ya contiene tabla HTML de fallas; Parte VII image20–23 se registran como candidatos para revisión de derechos/exactitud, sin integración.
+- M1/M9 requieren iconografía conceptual original/licenciada; M10 continúa bloqueado por documentación OEM de gestión energética/IPDM.
+- Estado: implementación parcial M6; inventario de brechas completado a nivel visual inicial. No se declara cerrada la tarea hasta resolver derechos, OEM y recursos pendientes.
