@@ -1,11 +1,5 @@
 
 
-### MAN-CP-UX-AUD-164 — corrección de referencia Pages M6
-- Run 46744136947 concluyó SUCCESS para el commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
-- Ese commit incluye como ancestro el cambio funcional M6 61588526cfedc667cd3fcfbe404b8b47a175eb61.
-- El run asociado directamente al commit 615885... fue cancelado; el build SUCCESS es el run del commit b059...
-
-
 ### MAN-CP-UX-INTRO-IMG-001 — inicio de recuperación de introducción e imágenes
 - Fecha: 2026-12-01. Rama: `redesign/manual-ux-2026-11-30`.
 - Se verificó la brecha: portada contiene solo un resumen; M1 no incluía la introducción original del PDF p. 5 y comenzaba con «Control documental y presaberes».
@@ -277,3 +271,12 @@
 - Comparación inversa PASS; todos los criterios presentes; 16 IDs únicos, 0 duplicados; HTML balanceado; imágenes preservadas; Code Review 0/0/0.
 - MAN-UX-AUD-033 implementada y revisada. QA responsive/teclado real pendiente; no se ejecuta Beta.
 - Siguiente: revisar el registro de pertenencias/evidencia fotográfica y la secuencia de recepción restante; continuar con la próxima tarea pendiente del registro.
+
+
+### MAN-CP-UX-AUD-033-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-033: c391d8f7bdf57d2b62332be190c1ce5f7d603beb.
+- M3 §8 ahora incluye los criterios de inspección exterior de PDF p.31, con revisión de parabrisas, VIN, faros antiniebla, defensas, guardafangos, copas, esquinas/paneles y luces de freno/reversa.
+- Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; imágenes preservadas; Code Review 0/0/0.
+- MAN-UX-AUD-033 completada en código y revisión estática. QA real de navegador y Beta pendientes.
+- Siguiente: MAN-UX-AUD-034, recuperar protocolo de higiene y limpieza desde PDF p.37.
