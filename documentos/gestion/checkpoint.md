@@ -1,3 +1,11 @@
+### MAN-CP-MAN-UX-TOOLS-MULTIMETER-001-START — sustituir recurso con marca de agua
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: e056c5d48900d24804b3ee7a68a28a4cf5ad603e.
+- Parte I image13.png (2500×1663; SHA-256 fe18865ae39566c9633405eb6375157963eee8f7abff09e4e11dd8e4fe8e24bd) es una fotografía de multímetro con marca de agua repetida «pngtree»; no se publicará.
+- M5 ya tiene la sección «Multímetro digital» con texto y advertencia, pero sin imagen. La búsqueda de nombres de assets no encontró alternativa limpia identificable.
+- Decisión: crear una ilustración SVG original, genérica y sin marca/modelo ni pinout, insertarla después del párrafo descriptivo; añadir nota de que es referencial.
+- Respaldo exacto de modulos/modulo5.html creado en documentos/gestion/respaldo/2026-12-02_MAN-UX-TOOLS-MULTIMETER-001/.
+- Plan UX071. CSS sin cambios previstos.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006C-COMMIT — integración M7 confirmada
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 4e7433d5067d6299032367927d17ea72e7918f33.

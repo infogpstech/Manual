@@ -105,3 +105,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Commit: 4e7433d5067d6299032367927d17ea72e7918f33.
 - image13 e image14 integradas en sus contextos; WebP lossless; transparencia preservada; CSS sin cambios.
 - Actions 46872428782 SUCCESS; Pages 46872549985 SUCCESS.
+
+
+## MAN-UX-TOOLS-MULTIMETER-001 — ilustración original del multímetro digital
+- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Hallazgo:** Parte I image13 es una foto de multímetro con marca de agua repetida «pngtree»; no se usará. M5 ya tiene texto/precaución de multímetro, pero carece de imagen.
+- **Solución:** crear SVG original genérico, sin marca/modelo ni pinout, insertarlo bajo el párrafo descriptivo con nota «ilustración referencial». No incluir conexiones ni valores eléctricos.
+- **Respaldo:** documentos/gestion/respaldo/2026-12-02_MAN-UX-TOOLS-MULTIMETER-001/modulos__modulo5.html.
+- **Plan:** documentos/gestion/Plan_implementacion_UX071.md.
