@@ -1934,3 +1934,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M2-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive M2 creado en documentos/gestion/mockups/mockup_editorial_m2.html; commit 8eb874c5a733e7a70cd449108154b914874187a5. Maqueta de escritorio/móvil para modelos GPS, etiquetas, periféricos y redes CAN/LIN; QA navegador pendiente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-MOCKUP-RECORD
+- Fecha: 2026-12-02. Mockup M2 registrado en documentos/gestion/Tareas_activas_9.md; commit ad7414f3bda27b32cd08abc1798d85ba45df6f52.
