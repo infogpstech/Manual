@@ -3587,3 +3587,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Solución aplicada:** regla CSS exclusiva para escritorio (min-width:851px): índice en dos columnas, sidebar visible/sticky y toggle oculto; la regla móvil del panel desplegable se conserva.
 - **Alcance:** solo assets/css/style.css; no se cambió navigation.js ni index.html. Respaldo exacto previo blob 0da2d27279463351894c93e0ebb66f84249e75ae.
 - **Pendiente:** verificar desktop, tablet y móvil en navegador; comprobar overflow del TOC, orden del grid y que el drawer móvil conserve su funcionamiento. No se declara QA visual completado.
+
+
+### MAN-UX-NAV-INDEX-001 — revisión estática posterior
+- Commit funcional: 3701611cfe381638eb5b58170d3ce4d8d533b7e7.
+- Comparación inversa: el contenido anterior de style.css se conserva íntegro como prefijo (14,061 caracteres); diff limitado a ocho líneas CSS añadidas.
+- Code Review estático: balance de llaves, breakpoint, grid, visibilidad/sticky del sidebar, toggle escritorio, conservación de reglas móviles, presencia de markup y enlace de retorno PASS. Cero blocking, non-blocking y nitpicks.
+- **Limitación:** sin navegador real ni despliegue no se puede declarar QA visual/responsive.
