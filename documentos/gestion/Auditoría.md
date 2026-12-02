@@ -3893,3 +3893,15 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **QA estática M6:** PASS; una referencia de imagen nueva, clase `.img-container`, div 19/19, IDs únicos y comparación exacta del cambio preparado. CSS y assets sin modificaciones.
 - **Decisión:** una integración segura por reutilización; no se crean archivos ni se publican imágenes de origen/licencia inciertos.
 - **Pendiente:** derechos y exactitud de image20–23, ilustraciones originales/licenciadas para M1/M9 y fuentes OEM para M10; QA visual responsive en navegador real.
+
+
+## MAN-UX-STRUCTURE-004 — verificación estructural estática global (2026-12-02)
+- **Alcance:** `index.html`, `assets/js/navigation.js` y M1–M10.
+- **H1:** un encabezado principal por módulo, numerado correctamente del 1 al 10.
+- **Acordeones/paneles:** conteos M1–M10 [3,4,1,4,4,7,5,3,2,5], emparejamiento exacto y prefijo de módulo correcto en todos los acordeones.
+- **HTML:** div balanceados e IDs únicos en los diez módulos; todos conservan enlace de retorno al índice.
+- **TOC:** navegación dinámica genera diez grupos; utiliza H1 ya numerado sin duplicar prefijo y crea enlaces por acordeón. `index.html` contiene sidebar, nav TOC y carga de `navigation.js`.
+- **Glosario:** no aparece en M1; aparece en M10 §10.4 antes de Control documental §10.5.
+- **Sidebar:** el selector de justificación está limitado a `.portal-sidebar .sidebar-intro p`.
+- **Hallazgo editorial abierto:** M4 (arnés/conexiones) precede a M5 (seguridad/herramientas) y M6 (desmontaje). Se documenta para decisión editorial porque cualquier reordenamiento afecta numeración, referencias, enlaces y anchors; no se cambian módulos en esta ejecución.
+- **Resultado:** revisión estructural estática PASS. No sustituye QA de navegación visual en navegador real.
