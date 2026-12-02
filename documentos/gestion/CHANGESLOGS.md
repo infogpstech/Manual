@@ -1096,3 +1096,13 @@
 - Respaldos previos: HTML `e824064f4badf9eecc31262de9cd7dac9ba65631`; CSS `fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99`.
 - QA estática: div 60/60, IDs duplicados 0, alt ausentes 0, seis recursos de pasos conservados, encabezados genéricos retirados. No se declara QA visual de navegador ni comparación de brillo de formularios.
 - Commits funcionales: `e19e7ed3174021e52a2df11cabbea57ae3e3c857`, `3ef49f55aef6b2a8b406e0a40215a9c45376156a`, `6e71da913c8942667ee70f0610ef6ed28e404409`.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: legibilidad de formularios M3
+- `modulos/modulo3.html`: se asignó `.img-formulario-orden` a las imágenes de ejemplo de orden de instalación y formulario Tracklink en §3.1.2.
+- `assets/css/style.css`: altura natural, proporción conservada, ancho máximo de 760px y altura sin restricción en móvil para los documentos de orden.
+- Los dos archivos de imagen se conservan por sus propósitos descritos; no se ha confirmado equivalencia visual.
+- Respaldos: HTML `bfc001597ab256593d96d748380e3b20930dd841`; CSS `5c2e03b53b3186175cadb6cfb100d28478f15a9b`.
+- QA: clases y reglas verificadas estáticamente; cotejo visual y QA de navegador pendientes.
+- Commits: HTML `fb30dfa109b3b3fa63f904aff5dc5f19fe1de1d9`; CSS `57ba7f2468e7d1158df08c8a436cb9e38a28eb60`.
