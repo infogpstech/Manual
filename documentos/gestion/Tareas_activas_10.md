@@ -59,3 +59,17 @@
 - M3 ya contiene la explicación del probador; M7 cubre relés; M5 describe coaxial/fibra, pero no tiene la figura comparativa. Las imágenes actuales M5 7/9/10 no son equivalentes.
 - No importar recursos ni alterar procedimientos hasta recibir autorización de reutilización y validación OEM. Mantener advertencia sobre mediciones como indicativas, no cuantitativas.
 - Los logos Tracklink no referenciados se conservan; no se eliminan.
+
+
+## MAN-UX-IMG-074 — corregir la representación de los botones de cierre y apertura en M7
+- **Fase:** UX101 — fidelidad editorial y correspondencia imagen→paso.
+- **Prioridad:** P1.
+- **Estado:** auditoría completada; implementación pendiente.
+- **Requisito inicial:** la imagen que muestra una fila de candados es un recurso extraído incorrectamente; la fuente original estaba recortada y los recursos correctos son los dos iconos individuales ya cargados en el repositorio el 2026-12-02: `m7_sleep_mode_locks.png` (cierre) y `m7_sleep_mode_unlocks.png` (apertura).
+- **Requisitos derivados:** conservar el icono de cierre junto al paso que pulsa el botón de cierre para Sleep Mode (M7 §7.2.1); conservar el icono de apertura junto a la nota que pulsa el botón de apertura (M7 §7.2.2); retirar la imagen compuesta `m7_sleep_mode_locks.webp` de la presentación productiva y del mockup; representar ambos iconos en el mockup como referencias inline junto a sus acciones, no como galería o fila de candados.
+- **Auditoría:** `modulos/modulo7.html` líneas 218–229 y 320; `documentos/gestion/mockups/mockup_editorial_m7.html` línea 9; CSS `.remote-control-icon` en `assets/css/style.css`. Los dos PNG individuales existen en `assets/images/` y corresponden visualmente a los botones lock/unlock. El WebP combinado contiene múltiples candados en dos filas y no representa el recurso individual solicitado.
+- **Respaldos exactos:** M7 blob `8d3088da73860355d4e0289c9c12fe357413016a`; mockup blob `20ef0179cf8baab25f35c5f6160b26e66340028f`; CSS blob `3b86ddeac0e75a077b34548c65d5791f00c14799` (solo lectura, sin cambio previsto).
+- **Alcance:** retirar únicamente el bloque independiente del WebP compuesto; mantener las referencias inline individuales y ajustar el mockup para mostrar los iconos al lado de las acciones. No cambiar instrucciones eléctricas, relés, cableado, señales, métodos de corte, CSS ni otros medios.
+- **Criterios de aceptación:** 0 referencias al WebP compuesto en M7 y su mockup; un icono lock y uno unlock, cada uno en su contexto y con alt descriptivo; rutas locales válidas; HTML equilibrado; mockup responsive sin galería de candados; comparación inversa y Code Review sin cambios ajenos.
+- **Nota de conservación:** no borrar el archivo WebP del repositorio hasta completar una búsqueda global de referencias en la rama.
+- **Siguiente:** registrar plan/checkpoint de inicio; implementar la corrección mínima y ejecutar pruebas estáticas.
