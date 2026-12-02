@@ -47,6 +47,19 @@ Las repeticiones internas de los DOCX corresponden a archivos de medios duplicad
 
 > Las 24 páginas completas renderizadas del PDF son capturas de página para contexto, no imágenes independientes extraídas. No se cuentan como duplicados de las figuras individuales.
 
+## Cierre de medios de Parte I — MAN-UX-IMG-MATRIX-004
+
+La inspección visual de los 14 medios raster y el WDP de Parte I quedó completada. No hay recursos de esta parte pendientes de extracción o publicación:
+
+- image1.jpeg: reutiliza `assets/images/intro_manual_borrador_i_2.png`, ya usada en la portada de `index.html`.
+- image7.png: reutiliza `assets/images/m2_etiqueta_gv300w_redacted.webp` en M2; código de barras e IMEI ocultos.
+- image14.jpeg: reutiliza `assets/images/m1_herramientas_necesarias_1.png` en M5.
+- hdphoto1.wdp: reutiliza el único icono maestro `assets/images/warning_icon.png`; no añadir otra copia.
+- image13.png: excluida por marca de agua «pngtree»; M5 ya cuenta con ilustración SVG original.
+- Los medios restantes conservan las correspondencias documentadas en MAN-UX-IMG-MATRIX-004A (familia/modelos GPS, conectores, logo y avisos).
+
+**Resultado:** cero assets nuevos, cero duplicados y cero cambios de código. Planes UX076 y UX077.
+
 ## Recursos concretos pendientes de cotejo
 
 Los nombres de destino de esta tabla son los que debes usar si decides adjuntar esos recursos individualmente en el chat. Conserva también el archivo original dentro de la carpeta de extracción; no sobrescribas ni renombres el original.
