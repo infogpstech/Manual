@@ -765,3 +765,12 @@
 - image7 queda cubierta por la etiqueta GV300W redactada de M2; image13 se excluye por marca de agua y se mantiene la ilustración SVG original de M5.
 - Las demás correspondencias estaban registradas en MAN-UX-IMG-MATRIX-004A. No se crean assets ni se modifican HTML/CSS/JS o fuentes.
 - Tarea MAN-UX-IMG-MATRIX-004 completada; cero recursos de Parte I pendientes. Plan UX077. `main` permanece intacta: `ea538e965c6e4d250b698b8281b37019390afdb2`.
+
+
+### MAN-CP-MAN-UX-PARTV-IMG-006D — asignación contextual completada
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Se descargó e inspeccionó el artifact 15596249451 (run 46871152142). El mapa `docx_image_context.tsv` contiene 31 referencias de Parte V, todas OK. Los 31 medios raster fueron revisados visualmente.
+- Destinos: M7 señal/encendido image1–4; bomba/fusilera image5–9, image15–17, image19; QR image10–12/image29; Sleep Mode image13 (ya publicada); testigo image14 (ya publicada); ignición/BCM/arranque image18/image20–23; motocicletas/CDI image25–28/image30–31.
+- image4 es un medio reutilizado en dos párrafos; image24 (p229/p260) es duplicado exacto de `warning_icon.png`. No crear copias. No se identificaron equivalentes exactos adicionales en assets.
+- Asignación contextual completada, pero no equivale a aprobación de seguridad: diagramas de fusilera/relay/BCM/CDI requieren validación OEM por modelo y aprobación técnica; QR requieren comprobar destino/contenido/disponibilidad/autorización.
+- Sin cambios HTML/CSS/JS/assets; no requiere Pages. Plan UX078. `main` protegida.
