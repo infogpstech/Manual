@@ -185,3 +185,9 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Comparación exacta contra respaldo M6 PASS; div balanceados, IDs únicos, referencia única y contenedor existente.
 - El inventario por módulo queda actualizado. M1/M8/M9/M10 mantienen recursos pendientes por falta de derechos, evidencia o documentación OEM.
 - La tarea queda parcialmente implementada; QA visual responsive pendiente.
+
+
+## MAN-UX-PRESABERES-BUSCAM-001 — resultado de búsqueda interna (2026-12-02)
+- Búsqueda exacta en siete TXT DOCX y PDF: no se localizaron HighCam, LowCam ni BUS CAM.
+- CAN aparece solo como referencia general a red de comunicación multiplexada en Parte I/II y en el PDF; M2 §2.4 ya cubre CAN/LIN y M7 advierte no intervenir líneas CAN.
+- No se añade ni se corrige «CAM» a «CAN» sin identificar el contexto/fuente original. La ampliación queda bloqueada hasta disponer de documentación oficial o aclaración técnica del término.
