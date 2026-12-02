@@ -1305,3 +1305,11 @@
 - Contenido agregado: compatibilidad condicionada por modelo/revisión, ubicación y sujeción de antena, conservación del cable, compatibilidad de micrófono, uso del diagrama oficial, protección del cableado y verificación/documentación final. No se añaden pinouts ni conexiones basadas solo en colores.
 - Lista de modelos con restricción de bloqueo de Parte VI no incorporada: faltan año, versión, mercado y respaldo OEM. Procedimientos invasivos de Partes IV–VI permanecen bajo bloqueo técnico.
 - Validación estática de contenido y estructura en curso; revisión de figuras/tablas pendiente. QA navegador responsive no ejecutado.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-VERIFY — validación estática
+- Fecha: 2026-12-02. Implementación funcional: `608a40b25727747738239a4e4a6673da66c3bed8`.
+- M2: título de acordeón 2.3 generalizado a «Instalación de Periféricos»; subsecciones 2.3.1 Botón de pánico, 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono. La sección 2.4 CAN/LIN permanece intacta.
+- QA estructural M2 PASS: 4 acordeones/4 paneles; 47 etiquetas div abiertas y 47 cerradas; títulos 2.3.2/2.3.3 únicos; no se alteran IDs ni assets existentes.
+- QA de numeración global PASS: M1–M10 tienen H1 prefijados 1–10 y todos los títulos de acordeón comienzan con el número de su módulo. Conteos [3,4,1,4,4,7,5,3,2,5].
+- Rama de trabajo verificada en `608a40b25727747738239a4e4a6673da66c3bed8`; `main` permanece en `ea538e965c6e4d250b698b8281b37019390afdb2`. No se encontró workflow push asociado al commit; Pages/Actions y QA visual real siguen sin confirmar.

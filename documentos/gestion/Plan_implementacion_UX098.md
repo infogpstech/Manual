@@ -70,3 +70,10 @@ Normalizar la numeración jerárquica de los diez módulos, justificar el texto 
 - **Parte VI:** alimentación, ignición y apertura de seguros están en M7; categorías generales de vehículos no aptos en M9. La lista de modelos específicos no se publica hasta validar año, versión, mercado y documentación OEM.
 - **Brecha incorporada:** M2 §2.3 se titula «Instalación de Periféricos» y ahora contiene 2.3.1 Botón de pánico, 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono. La ampliación se basa en Parte VI §6.10 y evita pinouts genéricos, asignaciones por color y procedimientos no validados.
 - **Pendiente:** cotejo de imágenes/tablas mediante el mapa de contexto DOCX y QA visual responsive en navegador real.
+
+
+## Verificación estática de la ampliación M2 — 2026-12-02
+- M2 conserva cuatro acordeones y cuatro paneles; los contenedores `div` están balanceados (47/47).
+- La sección 2.3 contiene tres subsecciones 2.3.1–2.3.3; 2.4 CAN/LIN no se renumera ni se altera.
+- Verificación global M1–M10: diez H1 con prefijo correcto y todos los acordeones numerados con el prefijo de su módulo; conteos [3,4,1,4,4,7,5,3,2,5].
+- No se ha ejecutado navegador real ni se confirma Pages/Actions para el commit actual.
