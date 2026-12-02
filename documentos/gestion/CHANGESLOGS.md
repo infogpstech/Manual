@@ -865,3 +865,6 @@
 
 
 | 2026-12-02 | scripts/extraer_imagenes_fuentes_local.py, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md, documentos/gestion/Plan_implementacion_UX073.md, Auditoría.md, Tareas_activas_7.md, checkpoint.md | MAN-UX-IMG-RECOVERY-002 | Se añade extractor local PDF/DOCX con inventario TSV y SHA-256; se documentan medios pendientes de cotejo con enlaces a fuentes y nombres exactos de entrega. La extracción de referencia Actions 46874465522 finaliza SUCCESS con 549 filas y 0 errores. |
+
+
+| 2026-12-02 | scripts/extraer_imagenes_fuentes_local.py, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md | MAN-UX-IMG-RECOVERY-002-REVIEW | Se incorpora bypass CRC histórico para DOCX, lectura de imágenes referenciadas dentro de tablas y corrección de enlaces/contextos/nombres de entrega. Se registra revisión estática; prueba local pendiente. |
