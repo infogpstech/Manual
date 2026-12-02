@@ -4004,3 +4004,35 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Code Review estático: Blocking 0; Non-blocking 0. Heurística conservadora: cualquier párrafo adyacente con EM bloquea el float, incluso si el énfasis no fuera una leyenda.
 - Mockup WeasyPrint escritorio/móvil: leyenda permanece bajo la figura; float lateral de escritorio y apilado móvil en la maqueta. No equivale a navegador real.
 - Chromium headless no completó render en este entorno (timeout y errores zygote/DBus); QA visual real pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — requisitos editoriales y auditoría piloto M3 (2026-12-02)
+
+### Requisitos técnicos incorporados
+1. Cada hallazgo debe identificar módulo y sección/ID HTML exactos.
+2. Crear y revisar un mockup por módulo, en escritorio y móvil, antes de aprobar la presentación final.
+3. Auditar redundancias entre títulos, subtítulos, párrafos, listas, formularios e imágenes; detectar títulos repetidos en el texto, dobles títulos, contenido duplicado y recursos visuales repetidos.
+4. Para imágenes duplicadas o casi idénticas, comparar contenido visual, brillo/contraste y utilidad; conservar una sola versión, seleccionando la visualmente correcta. No eliminar archivos ni referencias sin verificar identidad visual y dependencias.
+5. Evitar títulos excesivamente detallados, genéricos o que describan el propósito de la imagen en vez del tema. Los títulos deben ser breves, específicos y orientados al contenido.
+6. Eliminar encabezados explicativos como «Referencias visuales para…» o «Referencias visuales adicionales». Integrar cada imagen inmediatamente después del paso o explicación que representa; no crear galerías separadas sin razón didáctica.
+7. Los formularios y documentos escaneados deben tener una excepción explícita a la altura editorial normalizada de 260px. Deben poder ampliarse en escritorio y móvil, conservar proporción, ser legibles y no desbordar el viewport. Definir la excepción por clase/rol semántico.
+8. Las infografías de procesos (por ejemplo, recepción del vehículo) deben conservar legibilidad, jerarquía y tamaño suficiente; colocarlas junto al procedimiento asociado.
+9. No utilizar «imagen para referencia visual» ni variantes como título, subtítulo, texto de apoyo o texto alternativo. El alt debe describir objetivamente el contenido visual.
+10. La composición debe tener jerarquía editorial consistente, espacios controlados y relación directa texto-imagen; no parecer una acumulación desordenada de material.
+
+### Auditoría piloto — módulo 3, Preparación
+- Archivo: modulos/modulo3.html (blob e824064f4badf9eecc31262de9cd7dac9ba65631).
+- Sección 3.1.2, «Formulario de Orden de Trabajo» (#m3-formulario-orden-trabajo): aparecen m1_inspeccion_de_vehiculo_4.png y m1_inspeccion_de_vehiculo_5.png, con descripciones/funciones diferentes en alt (ejemplo de orden y formulario Tracklink). Además, aparece un tercer formulario/orden en 3.1.3 (m3_formato_orden_trabajo_recepcion.webp). No se puede afirmar que sean duplicados solo por el nombre o el tema; comparar visualmente para decidir si uno es repetido o si representan documentos distintos.
+- Ninguna de estas tres rutas se repite literalmente dentro de M3. La posible duplicidad es semántica/visual, no una repetición exacta de src.
+- En 3.1.6, «Procedimiento estándar de Inspección», hay dos encabezados H3 consecutivos «Referencias visuales para el procedimiento de encendido» y «Referencias visuales adicionales» que agrupan imágenes en .img-grid-ignition. Esto contradice el requisito de colocar las imágenes junto al paso que explican.
+- El H3 «Formulario de Tracklink» funciona como subtítulo del bloque de orden; evaluar si aporta identificación necesaria o duplica el encabezado de sección.
+- La regla central .img-container img aplica height:var(--manual-editorial-image-height) (260px), width:auto y object-fit:contain. El formulario M3 usa .img-container.img-formato-orden-trabajo img con max-width:min(100%,760px), pero no se encontró una excepción explícita de altura: el límite global de 260px sigue activo.
+- La infografía m3_procedimiento_recepcion_vehiculo.webp se encuentra después del texto de aproximación al cliente, seguida por el formulario de recepción; comprobar si ambas imágenes corresponden a los pasos y si su agrupación visual necesita separación/ubicación más precisa.
+- Conteo estático M3: 31 etiquetas IMG, 29 recursos de contenido y 2 iconos de advertencia; no hay rutas src de contenido repetidas dentro del archivo.
+- Limitación: los binarios de imagen no pudieron inspeccionarse mediante el conector GitHub; SHA/tamaño demuestran que los archivos son distintos, pero no determinan brillo ni equivalencia visual. No borrar ni sustituir recursos hasta disponer de comparación visual.
+- No se modificó HTML, CSS ni assets durante esta auditoría.
+
+### Plan y pruebas pendientes
+- Plan de fase: documentos/gestion/Plan_implementacion_UX101.md.
+- Siguiente: preparar mockup editorial de M3 y mapa módulo/sección/imagen; inspección visual de los tres formularios; determinar la imagen correcta y sus dimensiones de presentación; diseñar el nuevo flujo de imágenes de encendido.
+- Después: aplicar cambios mínimos con respaldos exactos, pruebas HTML/DOM, comparación inversa y revisión de código. Extender la misma auditoría y mockup a M1–M10.

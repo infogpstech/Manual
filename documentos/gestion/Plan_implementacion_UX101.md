@@ -1,0 +1,51 @@
+# Plan UX101 — auditoría editorial y mockup por módulo
+
+**Fecha:** 2026-12-02  
+**ID:** MAN-UX-EDITORIAL-001  
+**Rama:** redesign/manual-ux-2026-11-30
+
+## Objetivo
+Elevar la presentación editorial del manual mediante auditoría sistemática de redundancias, títulos, relación texto-imagen, formularios e infografías, con un mockup verificable por módulo en escritorio y móvil.
+
+## Requisitos de aceptación
+- Registrar cada hallazgo con módulo, sección, ID HTML, elemento y evidencia.
+- Detectar títulos duplicados, títulos repetidos en el cuerpo, dobles encabezados, redundancia textual y recursos iguales o visualmente equivalentes.
+- Los títulos serán concisos y específicos; eliminar encabezados genéricos y títulos que solo anuncien «referencias visuales».
+- Cada imagen estará junto al paso que explica. No se mantendrán galerías separadas si los recursos corresponden a pasos individuales.
+- Los formularios tendrán una excepción de tamaño respecto a la altura normalizada de 260px; deben ser legibles y responsive, sin distorsión ni overflow.
+- Las infografías conservarán tamaño y resolución suficientes para leer su contenido.
+- Los atributos alt describirán el contenido real, sin frases genéricas como «imagen para referencia visual».
+- Un mockup por módulo debe comprobar jerarquía, alineación, espacios, tamaño y secuencia visual en desktop/móvil.
+- No retirar ni reemplazar imágenes sin inspección visual y verificación de referencias.
+
+## Fase A — inventario y auditoría
+1. M3 piloto: títulos, texto, imágenes, formularios, IDs, alt y CSS aplicable.
+2. Extender el inventario a M1–M10.
+3. Marcar duplicados exactos por hash y candidatos visuales por contenido/función.
+4. Registrar cada hallazgo en Auditoría.md.
+
+## Fase B — diseño visual
+1. Crear mapa de contenido por módulo/sección.
+2. Diseñar mockup editorial para cada módulo, con variantes desktop y móvil.
+3. Revisar ubicación contextual de cada imagen y tamaño de formularios/infografías.
+4. Obtener una decisión verificable antes de retirar cualquier duplicado visual.
+
+## Fase C — implementación por módulo
+1. Crear respaldo exacto de cada HTML/CSS/asset a modificar.
+2. Reubicar imágenes junto al paso correspondiente y simplificar títulos.
+3. Aplicar excepción CSS específica para formularios, manteniendo proporción y responsive.
+4. Corregir alt text descriptivo.
+5. Ejecutar pruebas de estructura HTML, IDs, rutas, CSS y comparación inversa.
+
+## Fase D — revisión y continuidad
+- Code Review sin bloqueantes.
+- Mockup desktop/móvil por módulo.
+- QA navegador real cuando esté disponible; distinguirlo del mockup estático.
+- Registrar resultados, checkpoint y commit por etapa.
+- Continuar M1–M10 en orden de prioridad y dependencias.
+
+## Auditoría piloto M3
+- Tres recursos de orden/formulario en 3.1.2–3.1.3 necesitan comparación visual.
+- En 3.1.6 existen encabezados «Referencias visuales para el procedimiento de encendido» y «Referencias visuales adicionales», con dos galerías que deben integrarse junto a los pasos.
+- .img-container img fija 260px de altura; .img-formato-orden-trabajo limita ancho pero no elimina el límite de altura.
+- No se modifica el HTML hasta poder inspeccionar los binarios y confirmar ubicaciones y duplicidades.

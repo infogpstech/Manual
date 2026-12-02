@@ -1645,3 +1645,11 @@
 - Confirmado en HEAD: image-layout.js contiene la guarda de leyenda; Auditoría.md, CHANGESLOGS.md, Plan_implementacion_UX100.md y Tareas_activas_8.md contienen los registros UX100.
 - El commit previo 9c0a7ce7b0d922f253692e82bd1f93e62b157e38 conservó solo el checkpoint porque se usó un árbol base antiguo; la incidencia se corrigió en 8bd1b4b9ba882d31e1d64487521754d4b0d5c92e.
 - Estado de MAN-UX-IMG-FLOW-003: corrección y pruebas estáticas completadas; QA visual real pendiente. No cerrar hasta disponer de navegador autorizado.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-START
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD base verificado: 6932075972104eb914a540908e0dc6078c4e1542.
+- Se registran como requisitos técnicos permanentes la auditoría de redundancias, títulos breves/específicos, mockup por módulo, integración contextual de imágenes, formularios con excepción de altura, infografías legibles y alt text descriptivo sin frases genéricas de referencia visual.
+- Auditoría piloto M3 completada estáticamente: 3 recursos de formulario/orden a cotejar visualmente; dos encabezados de galería genéricos en 3.1.6; altura editorial global 260px sin excepción efectiva de formulario.
+- No se modificó HTML/CSS/assets. No se decide eliminar imágenes hasta comparar visualmente brillo, contenido y propósito.
+- Próxima fase: mockup editorial M3 y cotejo visual de formularios/ubicación de imágenes; después extender por módulos M1–M10.

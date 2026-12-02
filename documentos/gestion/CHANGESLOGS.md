@@ -1070,3 +1070,11 @@
 - Respaldo exacto: d645db8af11fbcfd521971dc37901199414f2400. node --check PASS; harness DOM 6/6 PASS; Code Review sin bloqueantes.
 - Mockup WeasyPrint desktop/móvil PASS dentro de su alcance; no ejecuta JS ni reemplaza navegador real. Chromium headless falló por timeout/zygote/DBus. QA real pendiente.
 - Revisión estática adicional de MAN-UX-NAV-INDEX-001 sin cambios funcionales; el sub-TOC M3 no duplica temas porque M3 tiene un solo acordeón/panel.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: requisitos editoriales y auditoría piloto M3
+- Se incorporan diez requisitos técnicos para revisión editorial por módulo: redundancias, jerarquía de títulos, duplicados visuales, integración contextual de imágenes, tamaño de formularios, legibilidad de infografías, alt text descriptivo y mockup desktop/móvil por módulo.
+- Auditoría estática piloto de M3: se identifican tres recursos de formulario/orden en 3.1.2 y 3.1.3 que requieren comparación visual; no hay rutas src de contenido repetidas en el HTML.
+- Se identifican dos encabezados genéricos de referencias visuales en 3.1.6 y dos grupos de imágenes que deben revisarse para su integración junto a los pasos.
+- CSS global fija las imágenes editoriales en 260px; la clase de formulario limita ancho a 760px pero no exceptúa la altura normalizada.
+- Sin cambios de HTML/CSS/assets en esta fase. Los binarios no estuvieron disponibles para confirmar diferencias de brillo.
