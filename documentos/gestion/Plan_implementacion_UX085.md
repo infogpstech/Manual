@@ -1,6 +1,6 @@
 # Plan UX085 — verificación de navegación M8/M9/M10
 
-**Tarea:** MAN-SRC-011-F  
+**Tarea:** MAN-SRC-011-F-NAVIGATION  
 **Rama:** redesign/manual-ux-2026-11-30  
 **Commit de inicio:** d29f72d9eccf1100b69dceaa979ab12ed583f0ab
 

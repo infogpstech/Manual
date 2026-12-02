@@ -1,6 +1,6 @@
 # Plan UX084 — privacidad, consentimiento y confidencialidad del micrófono
 
-**Tarea:** MAN-SRC-011-D  
+**Tarea:** MAN-SRC-011-D-PRIVACY  
 **Fase:** P0 — privacidad y gobernanza de audio  
 **Rama:** redesign/manual-ux-2026-11-30  
 **Commit de inicio:** fa3abb932d964c790f79fef9fc66c601dab25fdc

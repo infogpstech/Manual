@@ -1,6 +1,6 @@
 # Plan UX087 — auditoría de consumo parasitario, batería y sistema de carga
 
-**Tarea:** MAN-SRC-011-E  
+**Tarea:** MAN-SRC-011-E-BATTERY  
 **Fase:** P0 — validación técnica/OEM  
 **Rama:** redesign/manual-ux-2026-11-30  
 **Commit de inicio:** d2e6314000626f5043c40377178f27b65ad1bcf7

@@ -1,6 +1,6 @@
 # Plan UX086 — recuperación segura de contenido M8–M10
 
-**Tarea:** MAN-SRC-011-G  
+**Tarea:** MAN-SRC-011-G-M8-M10  
 **Rama:** redesign/manual-ux-2026-11-30  
 **Commit de inicio:** e8998484375cf7514dd04d69b704c16ce6c8facc
 

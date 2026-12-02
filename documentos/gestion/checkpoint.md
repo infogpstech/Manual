@@ -927,3 +927,8 @@
 - Para evitar referencias ambiguas, los bloques derivados añadidos en esta continuidad se renombran: D-PRIVACY, E-BATTERY, F-NAVIGATION y G-M8-M10. Los bloques originales de periféricos, Parte I y herramientas conservan sus IDs.
 - Se actualizan referencias en matriz, auditoría, tareas, changelog y checkpoint. No cambia contenido técnico ni estado de hallazgos.
 - Commit base de esta corrección: 5e66697641de97b8882fcd5fc2976b4f17189eab. Los planes UX084–UX087 se sincronizan en el siguiente commit documental.
+
+### MAN-CP-MAN-GOV-003 — cierre de desambiguación de sub-tareas
+- Corrección principal: commit 7f6dcbfbe6e2e9fa69551779c6949b63981d1dc5.
+- Planes UX084–UX087 sincronizados con los identificadores únicos D-PRIVACY, E-BATTERY, F-NAVIGATION y G-M8-M10.
+- Se conservan los identificadores originales MAN-SRC-011-D/E/F/G de los bloques de avance Parte VII/Parte I/Parte II. No se altera la prioridad ni el contenido técnico.
