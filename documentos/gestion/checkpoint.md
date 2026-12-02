@@ -1717,3 +1717,10 @@
 - Fecha: 2026-12-02. Se añadieron clases semánticas `.img-formulario-orden` a los dos documentos de §3.1.2; commit fb30dfa109b3b3fa63f904aff5dc5f19fe1de1d9.
 - Los dos formularios se conservan por separado: uno es ejemplo de orden y otro identifica el formulario Tracklink. No se consideran duplicados sin cotejo visual.
 - Respaldo HTML previo: bfc001597ab256593d96d748380e3b20930dd841. CSS con excepción responsive compartida se aplica en la siguiente etapa.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS-CSS
+- Fecha: 2026-12-02. Excepción CSS aplicada a formularios de §3.1.2; commit 57ba7f2468e7d1158df08c8a436cb9e38a28eb60.
+- Los formularios de ejemplo y Tracklink usan altura natural, ancho máximo de 760px y no limitan su altura en móvil. Se mantiene la regla global para imágenes no documentales.
+- Respaldo CSS previo: 5c2e03b53b3186175cadb6cfb100d28478f15a9b.
