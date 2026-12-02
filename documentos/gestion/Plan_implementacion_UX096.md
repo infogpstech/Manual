@@ -169,3 +169,12 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 ## Pruebas locales MAN-UX-IMG-FLOW-003
 - Node syntax check PASS; harness DOM simulado 6/6 PASS.
 - La validación no reemplaza QA visual en navegador real; pendiente desktop/tablet/móvil.
+
+
+## MAN-UX-IMG-GAPS-001 — auditoría visual y reutilización segura en M6 (2026-12-02)
+- Se inspeccionaron M1/M6/M8/M9/M10 y las fuentes visuales de Partes II/III/VII.
+- M6 no tiene figuras contextuales; M5 ya contiene `m2_prevencion_de_corto_circuito_11.png`, imagen genérica de herramientas plásticas para desmontar molduras. Es reutilizable sin crear un asset nuevo ni mostrar un vehículo/modelo concreto.
+- Alcance de implementación mínima: insertar esa imagen bajo la advertencia de uso de Trim Tools en M6 §6.1, con el alt text ya validado en M5. No mover ni alterar imágenes de M5.
+- M8 ya contiene tabla de fallas; los recursos de fusibles de Parte VII image20–23 son candidatos, pero derechos, exactitud y valores requieren revisión. No integrarlos en esta fase.
+- M1/M9 requieren ilustraciones conceptuales originales/licenciadas; M10 queda bloqueado a documentación OEM para IBS/gestión energética/IPDM E/R.
+- Respaldo previo M6: pendiente de capturar inmediatamente antes de la edición. Sin cambios CSS ni procedimientos técnicos.
