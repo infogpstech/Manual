@@ -1,3 +1,10 @@
+### MAN-CP-UX-RECEPTION-IMG-009D-RETRY — guardas idempotentes de integración
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 93e6cafd82b5be8d2b6dbc344ee7f58971cb7d9e.
+- Run 46793962389: extracción PASS; el script de image16/17 creó un commit documental repetido porque la guarda de idempotencia no quedó incluida en el archivo versionado. El script image14/15 se detuvo en comparación inversa al encontrar las imágenes ya integradas en HEAD; no hubo modificaciones funcionales nuevas.
+- Se incorporan ahora guardas idempotentes reales en ambos scripts: si los bloques HTML, reglas CSS ya existen, se omite el commit duplicado y se continúa con la siguiente etapa.
+- Commit documental adicional generado por el primer script: 93e6cafd82b5be8d2b6dbc344ee7f58971cb7d9e. Solo repite registros de continuidad; no modifica M3/CSS/assets.
+- Siguiente: ejecutar nuevamente el workflow; los dos scripts previos deben omitir cambios y el script de seguridad/encendido debe completar image19/20/22/24.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004D — imagen17 identificada e integrada en M3
 - Fecha: 2026-12-02. GitHub Actions run: 46793962389.
 - DOCX Parte II image17.png: 2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a. Coincide con la infografía «Procedimiento obligatorio de inspección visual interna al recibir el vehículo».

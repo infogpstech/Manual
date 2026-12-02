@@ -2999,3 +2999,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - image24: botón Start/Stop (626×417; SHA-256 1ed9c92b1e658ca9714c45219f9a279886e4572554e30f964a62751ebe469150).
 - Los assets existentes _19/_22 son diagramas distintos; se conservan. Destino M3 §6, tras el texto de encendido.
 - Respaldos: M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+
+
+### MAN-UX-RECEPTION-IMG-009D-RETRY — corrección de idempotencia
+- Run 46793962389: extracción PASS. Script image16/17 generó un commit documental duplicado (93e6cafd82b5be8d2b6dbc344ee7f58971cb7d9e) porque la guarda no estaba en el archivo versionado. Script image14/15 se detuvo al intentar comparar contra una base que ya contenía esas imágenes. No se produjeron cambios funcionales nuevos en M3/CSS.
+- Se incorporan guardas idempotentes a ambos scripts para omitir los commits previos cuando los recursos ya están presentes y permitir que continúe el siguiente paso.

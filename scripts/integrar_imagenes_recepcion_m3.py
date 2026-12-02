@@ -67,6 +67,11 @@ if sha14 != SHA14 or sha15 != SHA15:
     raise SystemExit("BLOCKING: hash de image14/image15 no coincide con la auditoría")
 
 original_html = git_show("modulos/modulo3.html")
+original_css = git_show("assets/css/style.css")
+if (INSERT14 in original_html and INSERT15 in original_html
+        and RULE14.strip() in original_css and RULE15.strip() in original_css):
+    print("image14 e image15 ya están integradas; se omite commit duplicado.")
+    raise SystemExit(0)
 html = original_html
 if INSERT14 not in html:
     if html.count(ANCHOR14) != 1:

@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
- # MAN-UX-RECEPTION-IMG-009D: add verified safety and ignition images from Part II.
+ # MAN-UX-RECEPTION-IMG-009D: idempotent existing integrations before safety/ignition stage.
 permissions:
   contents: write
 jobs:

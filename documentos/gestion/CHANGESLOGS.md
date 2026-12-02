@@ -821,3 +821,5 @@
 | 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX058.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009C-CLOSE | Se registra commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d, GitHub Actions SUCCESS y GitHub Pages deploy SUCCESS 46793317799. |
 
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_imagenes_recepcion_m3.py, scripts/integrar_imagenes_seguridad_m3.py, Plan_implementacion_UX059.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009D-START | Se auditan cuatro recursos originales de seguridad/encendido de Parte II y se prepara su integración en M3 §6 sin reemplazar diagramas existentes. |
+
+| 2026-12-02 | scripts/integrar_infografia_m3.py, scripts/integrar_imagenes_recepcion_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX059.md | MAN-UX-RECEPTION-IMG-009D-RETRY | Se añaden guardas idempotentes a los scripts anteriores; el run 46793962389 no introdujo cambios funcionales nuevos y se evitó repetir su commit documental. |

@@ -61,6 +61,11 @@ if not ASSET16.is_file() or hashlib.sha256(ASSET16.read_bytes()).hexdigest() != 
     raise SystemExit("BLOCKING: el asset image16 ya publicado no coincide con su hash")
 
 original_html = git_show("modulos/modulo3.html")
+original_css = git_show("assets/css/style.css")
+if (INSERT16 in original_html and INSERT17 in original_html
+        and RULE16.strip() in original_css and RULE17.strip() in original_css):
+    print("image16 e image17 ya están integradas; se omite commit duplicado.")
+    raise SystemExit(0)
 html = original_html
 if INSERT16 not in html:
     if html.count(ANCHOR16) != 1:

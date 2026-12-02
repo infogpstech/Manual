@@ -18,3 +18,7 @@ Las cuatro imágenes se incorporan en M3 §6 después del procedimiento textual 
 
 ## Aceptación
 Hashes fuente verificados; WebP válidos <250 KB; comparación inversa exacta; IDs únicos; alt descriptivo; referencias únicas; recursos existentes _19/_22 preservados; QA desplegado pendiente.
+
+
+## Incidencia previa de idempotencia
+Run 46793962389: extracción PASS; los scripts anteriores se ejecutaron pese a que sus recursos ya estaban integrados. Se añaden guardas idempotentes para que no creen commits duplicados y permitir que el nuevo script de image19/20/22/24 continúe.

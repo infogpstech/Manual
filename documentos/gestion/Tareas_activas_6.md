@@ -197,3 +197,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Ubicación:** M3 §6, en grid responsive después del procedimiento textual.
 - **Criterio:** preservar diagramas existentes _19/_22, generar WebP independientes y verificar hashes/HTML/CSS.
 - **Plan:** documentos/gestion/Plan_implementacion_UX059.md.
+
+
+### Incidencia MAN-UX-RECEPTION-IMG-009D-RETRY
+- Run 46793962389: extracción PASS; script image16/17 repitió documentación; script image14/15 falló en comparación inversa porque ya estaba integrado.
+- No hubo cambios funcionales nuevos. Se añaden guardas idempotentes para permitir que el siguiente script de image19/20/22/24 se ejecute sin duplicar commits.
