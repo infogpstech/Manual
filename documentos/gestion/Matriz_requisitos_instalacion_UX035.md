@@ -65,3 +65,21 @@ M4 ya incorpora los criterios textuales de Parte VII §7.6–7.7 para tendido/pr
 
 ## Actualización — MAN-CP-UX-AUD-150
 El checklist 8.8 quedó incorporado una sola vez en M4 sección 20. Consta de cinco bloques y 27 puntos. La sección 8.9 continúa tratándose como fuente de criterios editoriales, no como una segunda lista. No se replicó el checklist en otros módulos.
+
+
+## Actualización de auditoría de medios — 2026-12-01
+| Medio fuente | Contenido / riesgo | Correspondencia actual | Decisión |
+|---|---|---|---|
+| Parte I image1.jpeg | Collage de vehículos | Portada: intro_manual_borrador_i_2.png | Ya representado; no duplicar |
+| Parte I image2.jpeg | Logotipo Tracklink | logo_tracklink.png | Ya representado; no duplicar |
+| Parte I image3–5 | Modelos GPS y unidades | Imágenes actuales de M2 | Ya cubiertos; no duplicar |
+| Parte I image6.png | Etiqueta GV300LAU; indica 8–32 V | Añadida a M2 como m2_etiqueta_gv300lau.webp | Publicada; verificar ficha OEM |
+| Parte I image7.png | Etiqueta GV300W; contiene IMEI/código de barras | Añadida como m2_etiqueta_gv300w_redacted.webp | Publicada con identificador difuminado |
+| Parte I image8, image11, image12 | Conector, colores y pinout | Recursos actuales de M2 | Correspondencia funcional; no duplicar |
+| Parte I image9, image10, hdphoto1.wdp | Iconos de advertencia repetidos | warning_icon.png | No duplicar |
+| Parte I image13.png | Multímetro con marca de agua Depositphotos | Sin recurso autorizado | Bloqueado hasta licencia o sustituto |
+| Parte I image14.jpeg | Probador incandescente | m1_herramientas_necesarias_1.png en M5 | Ya representado funcionalmente; no duplicar |
+| Parte II image16.png | Infografía de cinco verificaciones del área | Texto en M3; figura no publicada | Pendiente de publicación binaria |
+| Parte II image17.png | Infografía de inspección interior | M3 referencia m1_inspeccion_de_vehiculo_17.png | Correspondencia semántica; identidad binaria pendiente |
+ 
+**Discrepancia técnica:** la fuente textual de M2 indica 8–36 V, mientras las etiquetas GV300LAU/GV300W muestran 8–32 V. No presentar un rango universal. Verificar ficha OEM de la versión exacta antes de conectar.

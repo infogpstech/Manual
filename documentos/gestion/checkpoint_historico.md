@@ -2257,3 +2257,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Siguiente: cambiar solo el ordinal III→II, comparar contra respaldo y ejecutar revisión estática.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-037 — corrección y revisión estática M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en el checkpoint documental siguiente.
+- Se corrige «III. Revisión de Herramientas» a «II. Revisión de Herramientas», de acuerdo con PDF p.30 §9.2.
+- Comparación inversa PASS; 0 IDs duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-037 implementada y revisada. QA responsive/teclado real pendiente para la etapa global final.
+- Siguiente: continuar con MAN-UX-AUD-036 (comunicación de fallas eléctricas) y MAN-UX-AUD-032/033 (inspección interior/exterior), sin duplicar registros existentes.
+
+

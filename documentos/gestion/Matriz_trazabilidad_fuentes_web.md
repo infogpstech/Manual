@@ -1518,3 +1518,9 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 - Cinco bloques, 27 puntos; se conservan las condiciones «cuando aplique».
 - No se replica en M3/M6/M8; M6 mantiene explicación de limpieza, M8 diagnóstico y M3 registro.
 - Comparación inversa PASS; 8 IDs, 0 duplicados y 0 desbalances de etiquetas. Pages/browser pendientes.
+
+
+## Restricciones de publicación de imágenes — 2026-12-01
+- Parte I image13.png (multímetro) contiene una marca de agua visible de Depositphotos. No publicar ni recortar para ocultarla; requiere licencia o sustitución autorizada.
+- Parte I image7.png (etiqueta GV300W) expone un IMEI/código de barras. La copia de M2 se publica con esa zona difuminada.
+- Las imágenes image1.jpeg, image2.jpeg, image14.jpeg y los iconos WDP/image9/image10 tienen equivalentes funcionales en los recursos ya publicados; evitar duplicados.

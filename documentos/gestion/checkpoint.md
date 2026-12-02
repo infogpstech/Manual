@@ -1,13 +1,5 @@
 
 
-### MAN-CP-UX-AUD-037 — corrección y revisión estática M3
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en el checkpoint documental siguiente.
-- Se corrige «III. Revisión de Herramientas» a «II. Revisión de Herramientas», de acuerdo con PDF p.30 §9.2.
-- Comparación inversa PASS; 0 IDs duplicados; HTML balanceado; Code Review estático 0/0/0.
-- MAN-UX-AUD-037 implementada y revisada. QA responsive/teclado real pendiente para la etapa global final.
-- Siguiente: continuar con MAN-UX-AUD-036 (comunicación de fallas eléctricas) y MAN-UX-AUD-032/033 (inspección interior/exterior), sin duplicar registros existentes.
-
-
 ### MAN-CP-UX-AUD-037-CLOSE — commit funcional registrado
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional MAN-UX-AUD-037: 9b35ddf60b0ed8e7668c35fe9daf96b7cf61d463.
@@ -266,3 +258,13 @@
 - La infografía de área de trabajo Parte II image16 está recuperada, pero no está publicada en M3; se mantiene pendiente. El recurso M3 image17 tiene alt equivalente, identidad binaria no verificada.
 - Respaldo exacto M2 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/modulos__modulo2.html. Plan UX053 y auditoría registrados.
 - Siguiente: añadir etiquetas GV300LAU/GV300W a M2 y corregir la advertencia de tensión antes de añadir referencias.
+
+
+### MAN-CP-UX-IMG-MATRIX-004 — etiquetas de serie GV300 incorporadas
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- M2 incorpora etiquetas GV300LAU y GV300W como WebP; la zona IMEI/código de barras del GV300W está difuminada.
+- Se elimina el rango 8–36 V como afirmación universal y se advierte discrepancia con las etiquetas 8–32 V; verificar ficha OEM exacta antes de conectar.
+- Comparación inversa PASS; 8 IDs únicos, 0 duplicados; HTML balanceado. Matrices y auditoría actualizadas.
+- image13 multímetro bloqueada por marca de agua Depositphotos; image14 probador e image1 portada ya tienen equivalentes; WDP/iconos duplicados no se añaden.
+- Parte II image16 (infografía de área) sigue pendiente de publicación; image17 tiene correspondencia semántica en M3, identidad binaria pendiente. No iniciar Beta.
+- Siguiente: continuar con recursos gráficos faltantes y ubicación de imágenes en módulos, priorizando M3 image16 y el recurso autorizado de multímetro.

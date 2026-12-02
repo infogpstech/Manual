@@ -80,7 +80,7 @@
        Funcionalidades
       </h2>
       <p>
-       Las arquitecturas funcionales de las unidades GPS contemporáneas presentan una alta convergencia técnica. En particular, los modelos de la serie GV300 comparten un conector estándar de 16 pines que integra varias funciones, como el bloqueo remoto, la apertura de seguros, el botón de pánico, y la alimentación con un rango de voltaje operativo de entre 8 y 36 voltios. Además, incluye una conexión a tierra y soporta señales de dispositivos de audio, permitiendo la integración de un micrófono y parlantes.
+       Las arquitecturas funcionales de las unidades GPS contemporáneas presentan una alta convergencia técnica. En particular, los modelos de la serie GV300 utilizan un conector principal de 16 pines que integra funciones como bloqueo remoto, apertura de seguros, botón de pánico, alimentación, conexión a tierra y señales de audio para micrófono y parlantes. El rango de tensión de alimentación debe confirmarse según el modelo y la revisión exactos del equipo.
       </p>
      </div>
      <div class="img-container">
@@ -107,7 +107,21 @@
       <p>
        Al observar de cerca las unidades de la serie GV300, encontramos un conector principal y, en uno de los laterales, una infografía que detalla la función de cada terminal. Esta información es vital para la correcta integración de periféricos.
       </p>
+      <p><strong>Importante sobre la alimentación:</strong> la documentación textual consultada menciona 8–36 V, mientras que las etiquetas recuperadas de GV300LAU y GV300W muestran 8–32 V. El rango puede variar por modelo y revisión; confirmar la ficha técnica oficial y la etiqueta del equipo antes de conectar. No aplicar un valor general a toda la serie.</p>
      </div>
+          <div class="text-block">
+      <h3>Identificación de etiquetas GV300LAU y GV300W</h3>
+      <p>Las etiquetas siguientes permiten reconocer dos variantes de la serie. No extrapolar el pinout ni las especificaciones de una variante a otra.</p>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_etiqueta_gv300lau.webp" alt="Etiqueta de la unidad GPS GV300LAU con identificación del modelo y asignación de pines impresa."/>
+      <p class="image-caption">Etiqueta del modelo GV300LAU. La información impresa es específica de esta variante.</p>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_etiqueta_gv300w_redacted.webp" alt="Etiqueta de la unidad GPS GV300W con tabla de pines; el identificador único está difuminado."/>
+      <p class="image-caption">Etiqueta del modelo GV300W. El código de barras y el IMEI se difuminaron; la etiqueta muestra 8–32 V.</p>
+     </div>
+
      <div class="img-container">
       <img src="../assets/images/m1_modelos_de_gps_y_sus_funciones_6.png" alt="Unidad GV310LAU y tabla de asignación de sus pines y señales del conector."/>
      </div>
@@ -163,7 +177,7 @@
         <strong>
          Pin 11 (Rojo): Positivo (+).
         </strong>
-        Alimentación constante (8V - 36V DC). Debe conectarse a una línea que no se interrumpa al apagar el vehículo.
+        Alimentación constante. Confirmar el rango de tensión en la ficha técnica oficial de la versión antes de conectar. Debe conectarse a una línea que no se interrumpa al apagar el vehículo.
        </li>
        <li>
         <strong>

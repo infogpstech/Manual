@@ -2857,3 +2857,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - image13.png multímetro presenta marca de agua Depositphotos; no publicar sin licencia. image14.jpeg probador incandescente ya está representado por el recurso equivalente existente en M5; no duplicar.
 - Parte II image16.png es la infografía de cinco controles de área de trabajo (estacionamiento, puertas, tránsito, trabajos simultáneos, encendido). Está recuperada pero aún no publicada en M3. Parte II image17.png tiene correspondencia semántica con el recurso que M3 ya referencia; identidad binaria pendiente.
 - El respaldo M2 y el Plan UX053 se registran antes de editar.
+
+### Verificación MAN-UX-IMG-MATRIX-004 — etiquetas de la serie GV300 en M2
+- Se incorporan las etiquetas GV300LAU y GV300W como WebP en M2. El identificador IMEI/código de barras de GV300W se difumina antes de publicar; no se expone el identificador único.
+- Se corrige el texto de alimentación para no presentar 8–36 V como rango universal. Se documenta la discrepancia entre la fuente textual (8–36 V) y las etiquetas recuperadas (8–32 V), y se exige confirmar la ficha OEM de la versión exacta antes de conectar.
+- Comparación inversa contra respaldo M2: PASS. Verificación estática: ambos recursos referenciados, nota de discrepancia presente, 8 IDs únicos, 0 duplicados, HTML balanceado (156/156).
+- No se añaden image13 por marca de agua Depositphotos ni image14 por duplicidad funcional con el probador existente en M5. image1 y logo ya están representados en portada; los iconos WDP/image9/image10 son duplicados.
+- Parte II image16 (infografía de aseguramiento del área) continúa pendiente de publicación en M3; el recurso M3 image17 tiene correspondencia semántica pero no se verificó identidad binaria.
+- Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks. QA visual del sitio desplegado pendiente.

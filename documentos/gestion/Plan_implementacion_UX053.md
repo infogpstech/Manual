@@ -25,3 +25,9 @@ modulos/modulo2.html → documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRI
 
 ## Pruebas
 Comparación inversa, presencia de ambas imágenes y captions, nota de discrepancia de tensión, ausencia de IMEI, no duplicar image1/image14, IDs únicos, HTML balanceado y Code Review estático. QA visual del sitio completo y publicación de infografía M3 permanecen pendientes.
+
+
+## Resultado de implementación
+M2 incorpora las etiquetas GV300LAU y GV300W en WebP; el IMEI/código de barras de GV300W se difuminó. Se retiró la afirmación universal 8–36 V y se añadió la advertencia de discrepancia con las etiquetas 8–32 V, exigiendo ficha OEM por versión. Comparación inversa PASS; 8 IDs únicos; HTML balanceado. Se excluyeron imágenes duplicadas y la imagen de multímetro con marca de agua.
+
+Quedan pendientes: publicar Parte II image16 en M3; confirmar identidad binaria de image17; conseguir multímetro sin marca de agua/licencia; QA visual del sitio completo.
