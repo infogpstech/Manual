@@ -37,10 +37,8 @@
 }
 @media(max-width:850px){
  .img-container.figure-float,.img-container.figure-float-right{float:none;width:auto;max-width:100%;margin:16px auto}
- .img-container img{max-height:280px}
  .image-sequence{gap:12px}
  .image-sequence>.img-container{flex:1 1 100%;max-width:100%}
- .image-sequence>.img-container img{max-height:none}
 }
 
 /* Portada principal de inicio — MAN-UX-007 */
