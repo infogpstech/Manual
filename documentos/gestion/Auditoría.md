@@ -2898,3 +2898,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-IMG-MATRIX-004C-RETRY2 — comparación inversa HTML
 - El run 46790984562 superó instalación y extracción, pero el script detuvo la integración al detectar diferencia fuera del alcance. La causa fue que el bloque INSERT incluía el cierre </ul> preexistente, por lo que la operación inversa no podía reconstruir el HTML original byte por byte.
 - No se escribieron M3/CSS ni se creó commit funcional. Se ajusta INSERT para contener exclusivamente el div de imagen y preservar el cierre </ul> en la ancla; se mantiene comparación inversa exacta.
+
+
+### MAN-UX-IMG-MATRIX-004C-RETRY3 — salto de línea del comparador
+- Run 46791139797: la extracción y la instalación de Pillow finalizaron correctamente; el comparador volvió a detenerse porque la secuencia usada para reconstruir el cierre UL contenía dos caracteres literales (barra invertida y n) en vez de salto de línea.
+- No se modificó M3/CSS ni se creó commit funcional. Se corrige la reconstrucción mediante chr(10) y se hace idempotente la validación cuando el bloque ya exista.

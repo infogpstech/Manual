@@ -87,3 +87,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 ### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY2
 - Run 46790984562: extracción PASS; Pillow instalado; revisión detuvo la escritura por falso positivo en comparación inversa HTML (el bloque incluía el cierre de lista existente).
 - Script corregido para comparar únicamente la inserción nueva; no hubo cambios de sitio en el intento fallido.
+
+
+### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY3
+- Run 46791139797: extracción PASS, Pillow PASS; validación inversa bloqueada por un literal \n en lugar de salto de línea real.
+- Script corregido con chr(10) y condición idempotente; sin cambios de sitio en el intento fallido.

@@ -45,8 +45,8 @@ html = original_html
 if INSERT.strip() not in html:
     if html.count(ANCHOR) != 1:
         raise SystemExit("BLOCKING: ancla de inserción de M3 ausente o duplicada")
-    html = html.replace(ANCHOR, '      </ul>\\n' + INSERT + '      <h2  id="m3-aproximacion-cliente"', 1)
-if html.replace(INSERT, "") != original_html:
+    html = html.replace(ANCHOR, '      </ul>' + chr(10) + INSERT + '      <h2  id="m3-aproximacion-cliente"', 1)
+if INSERT not in original_html and html.replace(INSERT, "") != original_html:
     raise SystemExit("BLOCKING: el diff HTML contiene cambios fuera de la inserción de la infografía")
 
 original_css = git_show("assets/css/style.css")

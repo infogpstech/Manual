@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
- # MAN-UX-IMG-MATRIX-004C retry: exact HTML diff validation.
+ # MAN-UX-IMG-MATRIX-004C retry: newline-safe exact HTML diff validation.
 permissions:
   contents: write
 jobs:

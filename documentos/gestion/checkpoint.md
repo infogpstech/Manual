@@ -1,3 +1,9 @@
+### MAN-CP-UX-IMG-MATRIX-004C-RETRY3 — normalización de salto de línea
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: d5f02a42b1d49f4fcb667751cb29f9c122418ebb.
+- Run 46791139797: extracción y Pillow PASS; comparación inversa falló porque la línea de reconstrucción contenía el literal \n en vez de un salto de línea real.
+- No se escribieron archivos del sitio ni se generó commit funcional. Se sustituye la secuencia escapada por chr(10), y se hace explícita la idempotencia del control para no duplicar la imagen si ya está en HEAD.
+- Siguiente: reejecutar workflow y verificar integración y push automático.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004C-RETRY2 — ajuste de comparación inversa HTML
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: b7f33bdd66772dcbb5f06ad66c985653665066f1.
 - Run 46790984562: extracción PASS y dependencia Pillow resuelta; integración bloqueada por comparación inversa demasiado estricta: el bloque de inserción incluía también el cierre </ul> existente.

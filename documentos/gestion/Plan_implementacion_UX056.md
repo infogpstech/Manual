@@ -34,3 +34,7 @@ Run 46790857886: extracción PASS; integración detenida antes de modificar arch
 
 ## Incidencia de comparación inversa
 Run 46790984562: extracción PASS y Pillow disponible. La validación detectó que el bloque insertado incluía el cierre UL preexistente. Se ajusta el bloque para que solo contenga el div nuevo y se preserve el HTML original al retirar la inserción.
+
+
+## Incidencia de salto de línea
+Run 46791139797: extracción y Pillow PASS; el script detectó que la reconstrucción de la lista usaba un literal de barra invertida+n. Se cambia a chr(10) y se protege la reejecución para no duplicar el recurso.

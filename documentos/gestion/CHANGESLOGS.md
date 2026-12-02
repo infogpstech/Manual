@@ -793,3 +793,5 @@
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY | Se corrige fallo de integración: Pillow no estaba instalado en el runner. Se añade la dependencia al workflow; no hubo cambios funcionales en M3/CSS en el intento fallido. |
 
 | 2026-12-02 | scripts/integrar_infografia_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY2 | Se corrige el comparador inverso para excluir el cierre de lista preexistente; el run anterior no alteró M3/CSS. Se conserva validación exacta. |
+
+| 2026-12-02 | scripts/integrar_infografia_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY3 | Se corrige la reconstrucción inversa para usar un salto de línea real y evitar duplicados en reejecuciones. El run anterior no alteró M3/CSS. |
