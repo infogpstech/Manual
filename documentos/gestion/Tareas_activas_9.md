@@ -174,3 +174,12 @@
 - **Respaldo exacto del mockup anterior:** blob `306f8309e0afc7d4b7e8c369bd1ed8e1e65b6d12`.
 - **Pruebas estáticas:** 3 secciones, 0 IDs duplicados, 0 títulos duplicados, CSS responsive móvil presente, 0 imágenes/recursos externos. QA navegador pendiente.
 - **Estado:** mockup completo a nivel estructural; el módulo productivo no se modifica. Continuar con revisión final de mockups M1–M10 y pruebas autorizadas.
+
+
+
+### MAN-UX-EDITORIAL-001 — M2 mockup de cobertura completa
+- **Hallazgo:** el mockup previo solo incluía 5/15 imágenes informativas de `modulos/modulo2.html`.
+- **Cambio:** se amplía `documentos/gestion/mockups/mockup_editorial_m2.html` para incluir 15/15 imágenes, agrupadas por modelos, etiquetas, conectores/funciones y botón de pánico.
+- **Respaldo exacto:** blob previo `1dfa84c6f92c39fb6f9b40c48ef7b911c011df05`.
+- **Pruebas estáticas:** 15 imágenes, 0 alt ausentes, 0 IDs/títulos duplicados, responsive móvil presente. No se modificó el módulo productivo ni contenido técnico.
+- **Siguiente:** revisar la cobertura editorial de M1, M3 y M9/M10 y ejecutar QA real cuando exista navegador autorizado.

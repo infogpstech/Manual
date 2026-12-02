@@ -4332,3 +4332,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - El mockup M8 anterior representaba 8.1 y 8.3 de forma resumida y omitía el flujo 8.2. Se amplía para representar 8.1–8.3, tabla de fallas, tres subcasos de diagnóstico, registro del reclamo, conclusión y precaución.
 - Validación estática del nuevo mockup: 3 secciones, 0 IDs duplicados, 0 títulos duplicados, media query móvil presente; no usa imágenes ni recursos externos. No equivale a QA de navegador.
 - Code Review documental: el rótulo 8.3 no se duplica; la estructura del mockup mantiene una sola instancia por sección. Se conservan los textos de seguridad y no se agregan procedimientos eléctricos.
+
+
+## MAN-UX-EDITORIAL-001 — ampliación de cobertura del mockup M2 (2026-12-02)
+- Respaldo exacto previo del mockup: blob `1dfa84c6f92c39fb6f9b40c48ef7b911c011df05`; módulo productivo auditado: `modulos/modulo2.html`, blob `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
+- El mockup anterior incluía 5 de las 15 imágenes informativas del módulo. Se amplía a las 15, agrupadas en modelos/familias, etiquetas, conectores/funciones y botón de pánico.
+- Se conservan las rutas y descripciones alt originales de las 15 imágenes. No se copian iconos decorativos warning ni se alteran pinouts, colores, tensiones o instrucciones del módulo.
+- Validación estática del nuevo mockup: 15 IMG, 0 alt ausentes, 0 IDs duplicados, 0 títulos duplicados, media query móvil presente. Recursos referenciados contra el árbol Git en el commit base.
+- Code Review: la organización es exclusivamente visual/editorial; no introduce instrucciones eléctricas ni afirma compatibilidad universal. QA de navegador pendiente.

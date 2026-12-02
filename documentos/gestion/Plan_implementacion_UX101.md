@@ -72,3 +72,9 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M4/M5/M7: cobertura estática de imágenes completa (15/15, 27/27 y 11/11), sin faltantes/extras/duplicados ni alt ausentes; todas las rutas existen en el árbol Git.
 - M8: el supuesto rótulo 8.3 duplicado no existe en el HTML actual; corregir el hallazgo como falso positivo/desactualizado. Mockup ampliado para representar 8.1–8.3.
 - Próxima fase: revisar M1–M10 contra su contenido fuente y comprobar títulos, orden, jerarquía, enlaces/recursos, responsive declarado y accesibilidad estática. QA de navegador real queda separado y requiere entorno autorizado.
+
+
+
+## Actualización — cobertura M2 (2026-12-02)
+- M2: mockup previo cubría 5/15 imágenes informativas; ampliado a 15/15 con agrupación por modelos, etiquetas, conectores/funciones y botón de pánico.
+- Pruebas estáticas: rutas/alt completos, IDs y títulos únicos, layout móvil declarado. Sin cambios de producción ni contenido técnico.

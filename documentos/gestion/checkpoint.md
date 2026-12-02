@@ -2083,3 +2083,12 @@
 - Respaldo del mockup previo: `306f8309e0afc7d4b7e8c369bd1ed8e1e65b6d12`.
 - Validación estática: 3 secciones, 0 IDs duplicados, 0 títulos duplicados, responsive móvil PASS, sin imágenes/recursos externos. QA navegador pendiente.
 - Siguiente: revisión cruzada final de mockups M1–M10 y ejecución de QA autorizado. No modificar contenido OEM/técnico.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-MOCKUP-COVERAGE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `5db3516b01080cce03fdacb30ca2d3ecb1fcad09`.
+- Respaldo exacto de mockup M2: `1dfa84c6f92c39fb6f9b40c48ef7b911c011df05`.
+- Se amplía el mockup M2 para incluir las 15 imágenes informativas del módulo, agrupadas por modelos, etiquetas, conectores/funciones y botón de pánico.
+- Validación estática: 15 IMG, 0 alt ausentes, 0 IDs/títulos duplicados, responsive móvil PASS. No se modifica `modulos/modulo2.html`, pinouts ni contenido técnico.
+- Siguiente: revisión editorial final M1–M10 y QA navegador autorizado.

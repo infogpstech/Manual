@@ -1240,3 +1240,10 @@
 - Se confirma que el rótulo 8.3 aparece una sola vez en el acordeón de `modulos/modulo8.html`; no se modifica el módulo productivo.
 - Se amplía `documentos/gestion/mockups/mockup_editorial_m8.html` para representar los apartados 8.1, 8.2 y 8.3, con tabla adaptable y estructura móvil.
 - Validación estática: tres secciones, IDs y títulos únicos, media query móvil presente, sin imágenes ni recursos externos. QA navegador pendiente.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: cobertura completa del mockup M2
+- Se amplía `documentos/gestion/mockups/mockup_editorial_m2.html` de 5/15 a 15/15 imágenes informativas.
+- Se agrupan modelos, etiquetas, conectores/funciones y botón de pánico en tarjetas responsive.
+- Validación estática: alt completos, IDs y títulos únicos, rutas presentes en el árbol Git. Sin cambios al HTML productivo ni a contenido técnico; QA navegador pendiente.
