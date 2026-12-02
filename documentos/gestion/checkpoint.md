@@ -1805,3 +1805,10 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M1-M2-CHANGELOG
 - Fecha: 2026-12-02. Changelog de continuidad M1/M2 actualizado; commit dd6f1769376f56bef3704967e0f93899b8612d71.
 - Se documentan la corrección de M1, su mockup y la auditoría estructural M2.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-M4-AUDIT
+- Fecha: 2026-12-02. Auditoría estructural M3/M4 actualizada; commit bb5b87e2c53751662a1885c5ef6b2943d6fd22b8.
+- M3: 29 encabezados/33 imágenes; tres alt vacíos son warning icons decorativos; no quedan títulos de galería.
+- M4: 13 encabezados/16 imágenes; un H2 duplica el título del acordeón 4.3; alt vacío es icono decorativo. Respaldo M4: ffe8b205e182ba7f759c81cc07193dc43b168252.
