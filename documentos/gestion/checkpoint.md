@@ -1899,3 +1899,10 @@
 - M8: 9 encabezados/1 imagen; icono decorativo.
 - M9: 4 encabezados/1 imagen; icono decorativo; «Caso 1» parece incompleto, pendiente de confirmar.
 - M10: 4 encabezados/0 imágenes; detectados dos H3 redundantes con títulos de acordeón (glosario y control documental).
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M10-HEADINGS
+- Fecha: 2026-12-02. Retirados dos H3 redundantes en M10: «10.4.1. Términos y Conceptos Claves» y «10.5.1. Control documental»; commit 2414e78782f7663cfee386356fd4d883591958d6.
+- Se conservan los títulos de acordeón, definiciones, tabla y contenido. Los H3 no tenían ID ni referencias internas.
+- Respaldo HTML previo: 99aef2dfa1fc4fa4e4fea3572b813354b007e3dd.
