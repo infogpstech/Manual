@@ -2782,3 +2782,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La regla móvil antigua text-align:left del subtítulo queda sobrescrita por la regla base posterior; el valor efectivo es center también en móvil. La regla max-width del H1 queda sobrescrita por max-width:none.
 - Decisión: consolidar el estilo final efectivo en las reglas base y dejar únicamente el ajuste móvil del tamaño H1; retirar duplicados que no cambian el resultado computado.
 - QA: Chromium disponible en el entorno. Se prepararán capturas comparativas de escritorio, tablet y móvil antes/después; la captura se limitará al área de portada para aislar el cambio.
+
+### Verificación MAN-UX-AUD-035 — consolidación de estilos de portada
+- Se consolidan las reglas base de .cover-copy h1 y .cover-copy .portal-subtitle, se elimina la regla móvil sobrescrita del subtítulo y el límite max-width obsoleto del H1, y se conserva un único ajuste móvil posterior para el tamaño del H1.
+- Se conserva el H1 centrado y el salto explícito «Manual de capacitación / Técnica», así como el subtítulo centrado en todos los tamaños.
+- Comparación inversa contra el respaldo exacto: PASS. El CSS pasa comprobación estática de llaves y conserva la estructura de media queries; 2 reglas H1 (base/móvil) y 1 regla de subtítulo.
+- Chromium/Playwright, comparación antes/después en harness aislado de portada (HTML de título y CSS equivalente, figura representada por placeholder):
+  - Escritorio 1440×900: H1 52.8px/59.136px, subtítulo 18.4px/30.36px; 0 píxeles distintos.
+  - Tablet 768×1024: H1 38.4px/43.008px, subtítulo 16px/26.4px; 0 píxeles distintos.
+  - Móvil 390×844: H1 31.2px/34.944px, subtítulo 16px/26.4px; 0 píxeles distintos.
+- Las capturas antes/después fueron generadas y comparadas en los tres tamaños; el resultado es pixel-identical en el harness. La prueba no sustituye una revisión en el sitio desplegado con la imagen real de portada.
+- Code Review estático: 0 blocking, 0 non-blocking, 0 nitpicks. QA en sitio publicado y Beta permanecen pendientes.

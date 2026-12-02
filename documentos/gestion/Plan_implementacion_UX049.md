@@ -23,3 +23,7 @@ Copia exacta de assets/css/style.css en documentos/gestion/respaldo/2026-12-01_M
 3. Generar capturas antes/después de la portada en escritorio, tablet y móvil.
 4. Confirmar que H1 conserva dos líneas y el subtítulo mantiene alineación centrada.
 5. Revisar diff CSS, sintaxis y Code Review. No modificar index.html ni assets.
+
+
+## Resultado de implementación y QA
+Las reglas duplicadas del H1/subtítulo se consolidaron sin cambiar los estilos computados. Chromium/Playwright comparó antes y después en escritorio 1440×900, tablet 768×1024 y móvil 390×844; las tres capturas del harness aislado resultaron pixel-identical. La imagen real de portada y el sitio desplegado no se incluyeron en el harness, por lo que QA de publicación queda pendiente.

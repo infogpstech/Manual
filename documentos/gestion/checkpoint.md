@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-PARTV-IMG-006 — inicio de cotejo de imágenes Parte V
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se creó e inspeccionó contacto visual de los 31 medios extraídos de Manual Borrador_parte V.docx.
-- M7 referencia actualmente siete imágenes: cinco de configuración de relé y dos relacionadas con empalmes/motocicleta. La presencia de 31 medios fuente no implica que deban insertarse todos; hay QR, diagramas, advertencias, fotos de casos y posibles duplicados.
-- Se observó que image4, image18 e image23 son diagramas de relay con diferencias de terminales/textos; no se consideran equivalentes sin validación técnica. Las imágenes de fusileras, cableado y motocicletas se dejan pendientes de correspondencia individual. Los QR no se publicarán sin validar destino y permisos.
-- MAN-UX-PARTV-IMG-006 quedó registrada en Auditoría.md y Tareas_activas.md. Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006/.
-- No se modificaron módulos ni assets. No se ejecutó QA navegador ni Beta.
-- Próximo: completar cotejo visual de imágenes por sección fuente 6.5.1–6.5.5, relacionarlas con los assets m2_* existentes y separar los recursos que pertenecen a otras partes del manual.
-
-
 ### MAN-CP-UX-PARTV-IMG-006A — destinos QR extraídos
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se decodificaron los QR de image10.png, image11.png, image12.png e image29.png del DOCX Parte V. Los cuatro resuelven a enlaces de YouTube; los destinos exactos constan en Auditoría.md.
@@ -269,3 +259,12 @@
 - MAN-UX-AUD-035 existente se actualiza. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-035/assets__css__style.css (blob cce907add5832016b6f8cc1b518729c05addc6e1).
 - Plan UX049 y auditoría registrados. Sin cambios CSS en este commit.
 - Siguiente: consolidar reglas y ejecutar comparación visual/computada en Chromium.
+
+
+### MAN-CP-UX-AUD-035 — implementación y QA comparativa de portada
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- Se consolidan reglas de H1/subtítulo en assets/css/style.css, conservando la cascada efectiva y el salto de línea del H1.
+- Comparación inversa PASS. Chromium/Playwright antes/después: 1440×900, 768×1024 y 390×844; estilos computados coincidentes y 0 píxeles distintos en cada viewport del harness aislado.
+- El harness usa un placeholder para la imagen; la comparación no sustituye QA en el sitio desplegado con la imagen real.
+- MAN-UX-AUD-035 implementada y revisada. QA del sitio publicado/Beta pendientes.
+- Siguiente: continuar con la siguiente tarea pendiente de implementación según prioridad; conservar QA global para la etapa final.
