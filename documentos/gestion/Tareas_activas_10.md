@@ -73,3 +73,15 @@
 - **Criterios de aceptación:** 0 referencias al WebP compuesto en M7 y su mockup; un icono lock y uno unlock, cada uno en su contexto y con alt descriptivo; rutas locales válidas; HTML equilibrado; mockup responsive sin galería de candados; comparación inversa y Code Review sin cambios ajenos.
 - **Nota de conservación:** no borrar el archivo WebP del repositorio hasta completar una búsqueda global de referencias en la rama.
 - **Siguiente:** registrar plan/checkpoint de inicio; implementar la corrección mínima y ejecutar pruebas estáticas.
+
+
+### Resultado MAN-UX-IMG-074 — iconos lock/unlock M7 (2026-12-02)
+- **Estado:** implementación y QA estática completadas; QA navegador responsive pendiente.
+- M7: eliminado el contenedor independiente de `m7_sleep_mode_locks.webp`; se conservan 1 referencia lock inline en §7.2.1 y 1 referencia unlock inline en §7.2.2.
+- Mockup M7: iconos individuales integrados inline junto a las acciones correspondientes; eliminada la galería compuesta; regla compacta de icono replicada dentro del mockup sin cambiar CSS productivo.
+- Comparación inversa: M7 coincide exactamente con el original salvo la eliminación del bloque WebP; mockup coincide exactamente con las dos sustituciones previstas (estilo del icono y sección de señales).
+- Pruebas estáticas: rutas de ambos PNG existentes; 1 lock/1 unlock por archivo; 0 referencias al WebP en M7/mockup; 0 IDs duplicados; viewport y media query presentes; CSS productivo sin cambios.
+- Code Review estático: 0 bloqueantes y 0 no bloqueantes; no se modificaron instrucciones técnicas, señales, relés, cableado, métodos de corte ni otros módulos.
+- Se conserva el binario WebP hasta completar una búsqueda global de referencias. QA visual real en navegador pendiente de entorno autorizado.
+- Commits funcionales: M7 `f1352921bf743a0720d6583e73e51c89de921873`; mockup `9ec66258979b68fc7afedc058f6092773e83b160`.
+- Siguiente: continuar con la siguiente tarea P1 independiente; mantener UX101 abierto para QA navegador y bloqueos técnicos P0.
