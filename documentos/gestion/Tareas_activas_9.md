@@ -79,3 +79,6 @@
 - **M9:** 4 encabezados/1 imagen; sin títulos repetidos; icono decorativo de alto voltaje. «Caso 1» en Experiencia de Campo no tiene desarrollo adicional en el bloque visible; queda pendiente confirmar si debe completarse con un caso verificado. Mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m9.html`.
 - **M10:** 4 encabezados/0 imágenes; se retiraron dos H3 que repetían los títulos de los acordeones de Glosario y Control documental. Mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m10.html`.
 - **Estado:** auditoría estructural y mockups M1–M10 creados. Pendientes QA visual en navegador, inspección de binarios y revisión semántica fina de cada sección.
+
+### Mockup M2
+- Mockup responsive agregado: `documentos/gestion/mockups/mockup_editorial_m2.html` (commit `8eb874c5a733e7a70cd449108154b914874187a5`). Con ello quedan creados mockups HTML para M1–M10. QA de navegador real pendiente.
