@@ -137,6 +137,14 @@
 
 
 /* MAN-UX-EDITORIAL-001 — dimensiones legibles para formularios e infografías M3 */
+.img-container.img-formulario-orden img{
+ height:auto;
+ width:auto;
+ max-width:min(100%,760px);
+ max-height:min(82vh,1100px);
+ object-fit:contain
+}
+
 .img-container.img-formato-orden-trabajo img{
  height:auto;
  width:auto;
@@ -160,6 +168,7 @@
 }
 @media(max-width:700px){
  .img-container.img-formato-orden-trabajo img,
+ .img-container.img-formulario-orden img,
  .img-container.img-procedimiento-recepcion img,
  .img-container.img-paso-inspeccion img{
   max-height:none;
