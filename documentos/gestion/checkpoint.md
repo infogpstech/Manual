@@ -1704,3 +1704,9 @@
 - Fecha: 2026-12-02. Auditoría posterior de M3 §3.1.6 registrada en Auditoría.md; commit dba80e30f855dddac35cbbe01aada16111709cfd.
 - Pruebas estáticas: div 60/60; IDs duplicados 0; imágenes sin alt 0; recursos visuales de preparación/encendido conservados.
 - Pendiente: inspección visual real de formularios, brillo/contraste y validación en navegador.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-CHANGELOG
+- Fecha: 2026-12-02. Changelog M3 actualizado en documentos/gestion/CHANGESLOGS.md; commit 30b66c258941b9d3f3880c077f8cd65f7e3aebd2.
+- Se documentan archivos funcionales, alcance, respaldos, pruebas estáticas y limitaciones de QA.
