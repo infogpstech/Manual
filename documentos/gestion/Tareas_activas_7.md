@@ -427,3 +427,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Módulos sin figuras:** M6, M8 y M10 no contienen imágenes. M1/M9 solo contienen iconos de advertencia.
 - **Limitación:** la orientación/dimensiones intrínsecas y el ajuste visual de cada archivo no pueden aprobarse solo con HTML/CSS estático; requiere inventario binario/visual y QA navegador. El recuento de «figuras» excluye 12 iconos warning.
 - **Decisión:** no modificar CSS/HTML en esta auditoría. La implementación deberá clasificar formato/orientación y conservar excepciones para diagramas horizontales, secuencias, logos, advertencias, formularios y embeds.
+
+
+### Resultado preliminar MAN-UX-IMG-GAPS-001 — inventario de recursos visuales faltantes
+- **Archivo:** documentos/gestion/IMAGENES_FALTANTES_MODULOS.md.
+- **Auditoría:** M6/M8/M10 tienen cero imágenes; M1/M9 solo iconos de advertencia, sin figuras contextuales.
+- **Propuestas:** M1 GNSS y red CAN conceptual; M6 herramientas de desmontaje, secuencia de clips/conectores, protección, almacenamiento y limpieza; M8 flujo de diagnóstico no invasivo, iconografía de síntomas y registro; M9 factibilidad y categorías de vehículos; M10 gestión de energía, sensor de batería terminal negativo e IPDM E/R.
+- **Restricciones:** diagramas BMW/Mercedes/Nissan/Mitsubishi/ZNA bloqueados hasta manual OEM por modelo/año/mercado; no incluir pines, cableados, tensiones ni ubicaciones sin fuente. Recursos originales/licencia verificable y alt text obligatorios.
+- **Estado:** inventario preliminar creado; cotejo visual y fuentes oficiales pendientes.
