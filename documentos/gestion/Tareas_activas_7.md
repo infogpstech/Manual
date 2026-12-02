@@ -158,3 +158,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - La lista identifica las imágenes de cotejo pendientes, incluye enlaces a las fuentes y nombres exactos de entrega.
 - Actions de extracción de referencia 46874465522: SUCCESS; 549 filas; 0 errores bloqueantes.
 - **Próximo:** continuar con la inspección visual de los medios de Parte V y el recurso GV300W de Parte I. Los esquemas eléctricos permanecen sujetos a validación OEM.
+
+
+## MAN-UX-IMG-RECOVERY-003 — instrucciones y deduplicación PDF/DOCX
+- **Estado:** comparación visual realizada; extractores modificados; validación automatizada en curso.
+- Se confirma que el PDF es la compilación del mismo manual distribuido en siete DOCX. Se compararon 302 imágenes PDF con 214 raster DOCX.
+- Detección RGBA: 6 coincidencias cruzadas, 45 repeticiones dentro del PDF y 26 dentro de DOCX. Unión visual única: 439 imágenes.
+- El pipeline y el script local ahora procesan Word primero y reutilizan su archivo si PDF contiene la misma imagen; repeticiones registradas como DUPLICADO_REUTILIZADO.
+- El MD `IMAGENES_PENDIENTES_EXTRAER.md` contiene ahora guía de instalación, ejecución, salida e interpretación del inventario.
+- **Run de validación:** 46877648153 (en curso al actualizar).
+- **Plan:** `documentos/gestion/Plan_implementacion_UX074.md`.
+- **Siguiente:** revisar resultado de Actions y artefacto deduplicado; corregir si aparecen diferencias. No solicitar al usuario recursos que ya están en DOCX o en assets.
