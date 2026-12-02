@@ -3228,3 +3228,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Validación del artefacto: cero coincidencias visuales PDF↔DOCX restantes en el directorio PDF; cero duplicados internos en los 251 archivos PDF; cero desajustes hash/ruta canónica.
 - Las seis coincidencias PDF↔Word están registradas apuntando al medio DOCX original; las 45 repeticiones internas PDF se refieren a su primera copia.
 - Se mantienen los medios Word originales y su nomenclatura imageN para compatibilidad con integradores; el script local crea una salida física consolidada sin duplicados.
+
+
+### MAN-UX-IMG-RECOVERY-003 — ajuste de documentación
+- El MD principal queda sincronizado con el resultado final Actions #29 / artifact 15602995648 y con la prueba local real (447 únicos, 78 reutilizaciones).
+- Se precisa el recuento DOCX: 27 duplicados en total, 26 raster y un WDP; los originales se preservan por compatibilidad de referencias.
