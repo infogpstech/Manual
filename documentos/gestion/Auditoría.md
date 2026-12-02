@@ -3759,3 +3759,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Hallazgos: M2 tiene una discrepancia de alimentación 8–36 V frente a etiquetas 8–32 V dentro de un párrafo sin icono; requiere warning_icon1. M5 tiene cautela sobre desconexión de batería y nota de cables SRS/airbag fuera de warning-box; ambas deben destacarse como advertencia. En M3, dos cuadros con etiqueta «PRECAUCIÓN» llevan warning_icon.png y se refieren a integridad del formulario/registro; renombrar «IMPORTANTE» para que etiqueta e icono coincidan.
 - No cambiar el texto técnico de las advertencias, no aprobar Add-a-Fuse como regla universal ni modificar procedimientos OEM.
 - Respaldos exactos: M2 a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6; M3 67cc1b96601f64e9dde4b16d3e5f046977bcfdf3; M5 1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7.
+
+
+### MAN-UX-WARN-CLASS-002 — resultado
+- M2: discrepancia 8–36 V vs 8–32 V destacada con warning_icon1.
+- M3: dos notas de formulario/registro etiquetadas IMPORTANTE con warning_icon.
+- M5: cautela de batería y nota SRS/airbag destacadas con warning_icon1.
+- Comparación inversa byte por byte M2/M3/M5 PASS; QA visual responsive pendiente.

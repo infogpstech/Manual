@@ -73,3 +73,8 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Mantener 8 cuadros de advertencia/peligro con warning_icon1 y 4 notas importantes con warning_icon, salvo los ajustes derivados de la auditoría.
 - Destacar discrepancia de alimentación M2 y cautelas de batería/SRS en M5 con warning_icon1.
 - Renombrar dos etiquetas PRECAUCIÓN en M3 a IMPORTANTE, conservando warning_icon, porque son notas de integridad documental y no riesgo de seguridad.
+
+
+## Resultado MAN-UX-WARN-CLASS-002
+- M2/M3/M5 actualizados por nivel de riesgo; comparación inversa byte por byte PASS.
+- QA visual responsive pendiente.

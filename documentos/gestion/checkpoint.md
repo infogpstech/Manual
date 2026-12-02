@@ -1220,3 +1220,10 @@
 - M1 Add-a-Fuse se conserva como nota importante; no se declara universal ni se modifica el contenido.
 - Respaldos exactos M2/M3/M5: `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`, `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`, `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
 - Sin cambios funcionales en esta fase. Próximo: aplicar solo iconos/etiquetas y estructura visual, con diff y Code Review.
+
+
+### MAN-CP-MAN-UX-WARN-CLASS-002-IMPLEMENT
+- Fecha 2026-12-02; rama `redesign/manual-ux-2026-11-30`; auditoría `2af7d22250670ea72632974fbf0d09d72e10a2cf`.
+- M2 advertencia de discrepancia de alimentación; M3 dos etiquetas PRECAUCIÓN→IMPORTANTE; M5 advertencias de batería y SRS/airbag.
+- Respaldos exactos M2/M3/M5: `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`, `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`, `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
+- Comparación inversa PASS; QA navegador pendiente.

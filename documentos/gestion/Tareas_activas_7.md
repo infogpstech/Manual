@@ -580,7 +580,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-WARN-CLASS-002 — revisión global de notas importantes frente a advertencias
 - **Fase:** auditoría de clasificación semántica y riesgo.
-- **Estado:** auditoría completada; cambios de clasificación pendientes.
+- **Estado:** implementación de clasificación completada; QA visual responsive pendiente.
 - **Requisito:** `warning_icon.png` identifica «Nota importante» (observación relevante); `warning_icon1.png` identifica «Precaución/Advertencia/Peligro» cuando ignorarla pueda causar una falla, daño al vehículo, riesgo de seguridad o consecuencia operativa significativa.
 - **Alcance:** revisar cada nota de M1–M10 y clasificarla por consecuencia técnica, no solo por su título actual. Corregir etiqueta/icono cuando la semántica no coincida; conservar las observaciones que no constituyan advertencia.
 - **Criterios:** inventario completo con justificación breve de riesgo, 100% de notas clasificadas, referencias de icono correctas, texto técnico preservado salvo aprobación, revisión estática y QA visual. No asumir que la tarea previa MAN-UX-WARN-ICONS-001 cubrió notas fuera de sus 12 bloques.
@@ -590,6 +590,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Hallazgos fuera de cuadro:** M2 discrepancia 8–36 V frente a etiquetas 8–32 V debe destacarse como advertencia; M5 advertencia sobre batería no desconectada automáticamente y cables SRS/airbag deben destacarse con icono de advertencia; M3 dos cuadros etiquetados «PRECAUCIÓN» describen integridad documental/registro, no peligro inmediato y deben renombrarse «IMPORTANTE» manteniendo icono note.
 - **Respaldos exactos:** M2 `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`; M3 `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`; M5 `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
 - **Alcance de implementación:** cambios mínimos de icono/etiqueta y conversión de los avisos de riesgo a warning-box; no reescribir procedimientos ni validar instrucciones técnicas no aprobadas.
+
+
+### Resultado de implementación
+- M2: discrepancia de alimentación 8–36 V frente a etiquetas 8–32 V convertida en PRECAUCIÓN con warning_icon1.
+- M3: dos cuadros de formulario/registro renombrados de PRECAUCIÓN a IMPORTANTE; conservan warning_icon.
+- M5: cautela sobre desconexión de batería y conductores SRS/airbag convertidas en cuadros de advertencia con warning_icon1.
+- No se reescribieron procedimientos ni se cambió la regla Add-a-Fuse. Conteo esperado global: 15 cuadros, 11 advertencias y 4 notas importantes.
+- Comparación inversa M2/M3/M5 byte por byte PASS. QA visual navegador pendiente.
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.

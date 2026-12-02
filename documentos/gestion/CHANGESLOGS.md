@@ -978,3 +978,6 @@
 
 
 | 2026-12-02 | modulos/modulo2.html, modulos/modulo3.html, modulos/modulo5.html (solo auditoría), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002-AUDIT | Se auditan 12 cuadros y notas fuera de cuadro; se identifican tres advertencias no destacadas y dos etiquetas PRECAUCIÓN que corresponden a notas importantes. Respaldos M2/M3/M5 exactos; sin cambios funcionales. |
+
+
+| 2026-12-02 | modulos/modulo2.html, modulos/modulo3.html, modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002-IMPLEMENT | Tres advertencias técnicas destacadas con warning_icon1 y dos etiquetas PRECAUCIÓN corregidas a IMPORTANTE. Comparación inversa PASS; QA navegador pendiente. |
