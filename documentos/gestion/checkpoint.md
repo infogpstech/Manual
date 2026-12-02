@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-TOOLS-003 — inicio de recuperación visual de herramientas M5
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se inicia MAN-UX-TOOLS-003 tras cerrar MAN-UX-PRESABERES-002. Auditoría de M5 confirma que el panel «Herramientas y Equipo de Medición» incluye probador de línea y herramientas manuales, pero no el multímetro digital que aparece como primera herramienta en DOCX Parte I, capítulo III.
-- Inventario real de assets: existen seis imágenes m1_herramientas_necesarias_1.png–_6.png; M5 las referencia. La primera ya representa un probador de línea; las restantes son desarmadores y herramientas manuales. No existe asset de multímetro publicado ni referencia a uno en los diez módulos.
-- La imagen fuente image13.png (multímetro) está en el artifact extraído; image14.jpeg (probador) ya está cubierto temáticamente por el asset de M5. No se crea una ruta a un recurso ausente ni se duplica el probador.
-- Respaldo exacto de M5 creado antes de cambios: blob e09da122aa34692ce3a8252077be9fc3196543c6 en documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-003/.
-- Auditoría MAN-UX-TOOLS-003 y tarea activa registradas. No se modifica código en esta fase.
-- Próximo paso: resolver la transferencia íntegra de la imagen fuente o continuar con otra correspondencia de figuras verificable sin modificar recursos binarios ausentes. No agregar procedimientos eléctricos potencialmente peligrosos del texto fuente sin revisión técnica.
-
-
 ### MAN-CP-UX-TOOLS-003A — descripción segura del multímetro M5
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Tarea MAN-UX-TOOLS-003A: se añade en M5 una descripción general del multímetro digital, antes del probador de línea, y una advertencia explícita contra el uso de escalas de resistencia o corriente en circuitos energizados.
@@ -276,3 +266,12 @@
 - Comparación inversa PASS; 8 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-034 implementada y revisada. QA responsive/teclado real pendiente; no se ejecuta Beta.
 - Siguiente: continuar con la siguiente tarea pendiente de implementación en los registros, priorizando cobertura fuente y dependencias.
+
+
+### MAN-CP-UX-AUD-034-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-034: 6d5d9b019044a914f369fc79a3c2d4ca8986a0a4.
+- M4 incorpora el protocolo de higiene durante la instalación y limpieza antes de la entrega, conforme a PDF p.37 §4.4; el checklist previo se conserva.
+- Comparación inversa PASS; 8 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-034 completada en código y revisión estática. QA real de navegador y Beta pendientes.
+- Próximo: revisar registros activos para continuar con el siguiente bloque de implementación de mayor prioridad y dependencia.
