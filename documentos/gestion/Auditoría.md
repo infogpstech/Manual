@@ -3678,3 +3678,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Búsqueda directa M1–M10: no aparecen «HighCam», «LowCam», «BUS CAM», «CAN-H» ni «CAN-L» como cadenas literales (las apariciones de «CAN» están en M2/M3/M4/M5/M6/M7/M8/M10).
 - **Investigación externa:** no se dispone de herramienta de búsqueda web externa en esta sesión. GitHub code search devolvió resultados incompletos y no sirve para validar ausencia ni identificar la nomenclatura. No se citan fuentes oficiales no consultadas.
 - **Bloqueo:** aclarar si «CAM» debe ser «CAN» y qué dispositivo/fabricante utiliza HighCam/LowCam; obtener documentación oficial antes de redactar. No añadir diagramas de pines ni recomendaciones de conexión.
+
+
+### MAN-UX-ELEC-VEHICLE-001 — auditoría interna M10
+- M10 tiene tres fichas breves (VAG, Toyota/Lexus, BMW/Mini) y advertencias generales; no desarrolla IBS/sensor en borne negativo, gestión energética Mercedes-Benz ni IPDM E/R Nissan. No hay contenido técnico específico de Mitsubishi L200 o ZNA Rich 6/7.
+- «Gestión de energía» aparece una vez en M10; «IBS» aparece una vez en M5 sin desarrollo. «IPDM», «sensor de batería» y «terminal negativo» no aparecen en módulos.
+- Investigación OEM no disponible en esta sesión; sin afirmaciones por marca/modelo ni nuevas instrucciones.
+
+### MAN-UX-OBD2-TOOLS-001 — auditoría interna M5
+- M5 incluye apartado multímetro digital y una mención genérica a scanner/códigos; no hay desarrollo de OBD-II, DTC, freeze frame/readiness ni procedimientos de conexión de adaptadores.
+- No aparecen SCAN-03, Torque ni EOBD Facile en M1–M10. «OBD-II/OBD2» tampoco aparece como término.
+- No se valida compatibilidad ni emparejamiento sin manual oficial del adaptador y documentación oficial de apps; investigación web externa no disponible en esta sesión.
