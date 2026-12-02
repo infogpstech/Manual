@@ -138,3 +138,15 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **DOCX:** auditar los medios extraídos de word/media; validar formatos raster/SVG y clasificar WMF/EMF para conversión.
 - **Informe:** extraccion/inventario_medios_fuentes.tsv incluye página, apartado/contexto, medio, formato, bytes, SHA-256, estado y nombre sugerido para subida manual si el medio no se recupera.
 - **Regla:** solo pedir una imagen manual cuando la extracción falle; indicar documento, página, apartado y nombre exacto recomendado.
+
+
+## MAN-UX-IMG-RECOVERY-002 — lista de imágenes y extractor local
+- **Fase:** automatización de extracción local y documentación de pendientes visuales.
+- **Estado:** archivos implementados y versionados; extracción de referencia en Actions validada; prueba local del usuario pendiente.
+- **Requisitos:** lista Markdown con documento fuente enlazado, página/párrafo/contexto y nombre exacto de entrega; script ejecutable desde la carpeta de fuentes; no modificar originales; preservar formatos WMF/EMF/WDP; generar inventario con SHA-256.
+- **Resultado:** se añade `documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md` y `scripts/extraer_imagenes_fuentes_local.py`.
+- **Evidencia:** run 46874465522 SUCCESS; 302 imágenes PDF extraídas, 24 páginas PDF renderizadas como fallback, 223 medios DOCX auditados, 549 filas y 0 errores bloqueantes.
+- **Pendientes visuales:** Parte I image7; Parte II image16; Parte V image4/image18/image23, image5/image6/image7, image15/image16/image17 y image31. La lista incluye enlaces y nombres de entrega.
+- **No solicitar nuevamente:** Parte I image14 tiene cobertura identificada; image13 se excluyó por marca de agua y M5 ya tiene SVG original; imágenes integradas en M3/M5/M7 se reutilizan.
+- **Plan:** documentos/gestion/Plan_implementacion_UX073.md.
+- **Siguiente:** continuar con el cotejo visual y técnico de los recursos listados, sin publicar diagramas eléctricos no validados por modelo/OEM.
