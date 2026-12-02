@@ -1174,3 +1174,10 @@
 
 ## 2026-12-02 — corrección de conteo de iconos M3
 - La revisión individual de las 33 etiquetas IMG confirma 30 imágenes informativas con alt y tres iconos decorativos de advertencia con alt vacío (índices 1, 6 y 26 del inventario). Se corrige el recuento previo, sin modificar HTML.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / mockup M3 ampliado
+- Archivo: documentos/gestion/mockups/mockup_editorial_m3.html.
+- Se amplía la maqueta para cubrir §3.1.1–§3.1.9 y 30 imágenes informativas del módulo. Se reorganiza la presentación de identificación, formularios, recepción, inspección y comunicación.
+- Validación estática: 30 IMG, alt completos, IDs duplicados 0. Layout responsive declarado en CSS de la maqueta.
+- No se modificó HTML/CSS de producción ni imágenes; no se ejecutó QA de navegador. Bloques eléctricos señalados como pendientes de revisión técnica/OEM.

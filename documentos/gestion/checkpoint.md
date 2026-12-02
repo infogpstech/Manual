@@ -1981,3 +1981,11 @@
 - Revisión individual de etiquetas IMG: 33 referencias totales = 30 imágenes informativas con alt + 3 iconos decorativos de advertencia sin alt. Se corrige el conteo previo de dos iconos.
 - Corrección de inventario §3.1.7–§3.1.9: siete imágenes (4 interiores, 2 exteriores, 1 comunicación).
 - Commits documentales: auditoría 480592fb34fecd4fcb32bf8988b30029b7bb196a; corrección inventario 4d1e358d45f8b6438cdf431c2953582baa1f5a26.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-MOCKUP-FULL
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Base: HEAD 4a2cba64b4d41f265732c1ad05ca78f753560f9c.
+- Mockup M3 ampliado a cobertura §3.1.1–§3.1.9, con 30 imágenes informativas ya referenciadas por el módulo; tres iconos decorativos no se reproducen.
+- La infografía de identidad se presenta después de su instrucción. Formularios e infografías conservan proporción; CSS de maqueta dispone dos columnas desktop y una móvil.
+- Pruebas estáticas: 30 IMG, 0 alt ausentes, 0 IDs duplicados. No se ejecuta navegador real; no se altera el módulo productivo ni se validan instrucciones eléctricas.
+- Commit: pendiente de confirmación. Siguiente: auditoría semántica por sección M3 y QA visual en navegador autorizado.

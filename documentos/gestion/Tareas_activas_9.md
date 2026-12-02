@@ -99,3 +99,12 @@
 - Hallazgos: M3-EDT-IMG-01 P1, IMG-02 P1, IMG-03 P2, IMG-04 P2, IMG-05 P0 bloqueado por validación técnica/OEM.
 - Siguiente paso: actualizar el mockup M3 con cobertura completa del flujo, manteniendo el contenido fuente y las imágenes existentes; continuar después con auditoría semántica por sección.
 - Limitaciones: sin acceso a binarios de imágenes ni navegador real; no se declara QA visual ni cotejo de duplicados.
+
+
+### MAN-UX-EDITORIAL-001 — mockup M3 ampliado (2026-12-02)
+- Estado: mockup M3 actualizado para cobertura editorial completa §3.1.1–§3.1.9.
+- Se integran 30 imágenes informativas existentes (de 33 IMG del módulo; tres iconos de advertencia decorativos se omiten de la maqueta). Incluye las 14 imágenes de §3.1.6 y los siete medios de §3.1.7–§3.1.9.
+- La infografía de identidad queda después de la instrucción de cotejo. Formularios e infografías mantienen dimensiones naturales y flujo responsive.
+- Pruebas estáticas: 30 IMG, 0 alt ausentes, 0 IDs duplicados. Mockup HTML estático; QA real de navegador pendiente.
+- Sin cambios en modulo3.html, style.css ni recursos binarios. Los apartados eléctricos continúan bloqueados para edición hasta revisión técnica/OEM.
+- Siguiente: auditar semánticamente M3 por sección y revisar el contenido no eléctrico; mantener abierta la validación visual responsive.

@@ -4235,3 +4235,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 
 ### Próxima acción
 Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados §3.1.7–§3.1.9, usando únicamente imágenes ya referenciadas y texto actual; después auditar semánticamente el contenido por sección. La reestructuración de contenido eléctrico permanece condicionada a aprobación técnica/OEM.
+
+
+## MAN-UX-EDITORIAL-001 — ampliación del mockup M3 (2026-12-02)
+- Se amplía mockup_editorial_m3.html para representar el flujo M3 §3.1.1–§3.1.9 y las 30 imágenes informativas ya referenciadas por modulo3.html; se excluyen únicamente los tres iconos decorativos de advertencia.
+- Se integran los 14 medios de §3.1.6, las cuatro imágenes interiores, dos exteriores y una de comunicación de §3.1.7–§3.1.9, además de los recursos de preparación y recepción.
+- Se coloca la infografía de identidad después del texto que explica el cotejo. Los documentos conservan proporción natural y el layout usa dos columnas en escritorio y una en móvil.
+- El mockup etiqueta los bloques eléctricos como sujetos a revisión técnica; no altera el HTML del manual ni valida instrucciones eléctricas.
+- Validación estática de la maqueta: 30 IMG, alt presentes, sin IDs duplicados. No equivale a QA de navegador ni confirma la existencia binaria de los recursos.
