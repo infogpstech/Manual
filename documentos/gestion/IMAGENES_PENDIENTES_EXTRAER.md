@@ -9,13 +9,41 @@
 
 La última ejecución procesó el PDF de 115 páginas y las siete fuentes DOCX:
 
-- 302 imágenes incrustadas extraídas del PDF.
-- 24 páginas renderizadas completas como alternativa cuando no se recuperó un objeto de imagen independiente.
-- 223 medios de DOCX auditados.
-- 0 errores de extracción o validación bloqueantes.
-- 2 medios vectoriales WMF/EMF conservados para conversión; 7 medios de formato especial/no validado conservados sin descartarlos.
+- La primera extracción de referencia recuperó 302 imágenes incrustadas del PDF, 24 páginas completas como alternativa y auditó 223 medios DOCX.
+- Al comparar los archivos extraídos, se detectaron **6 imágenes visualmente idénticas entre el PDF y los DOCX**, **45 repeticiones dentro del PDF** y **26 repeticiones internas en los DOCX**.
+- La comparación visual normaliza las imágenes a píxeles RGBA; por eso detecta duplicados aunque PDF y Word almacenen el mismo gráfico con codificaciones PNG/JPEG distintas.
+- La extracción inicial no tuvo errores bloqueantes. Se está actualizando el flujo para no guardar de nuevo las imágenes PDF que ya existen en Word ni repetir imágenes dentro del PDF.
+- Los originales WMF/EMF y otros formatos especiales se conservan sin conversión destructiva.
 
-**No hay fallos de extracción que requieran una subida manual obligatoria.** La lista siguiente identifica recursos concretos cuya inspección visual o confirmación sigue pendiente en las tareas del manual. Todos fueron recuperados en el artefacto de extracción; si deseas compartirlos individualmente, usa los nombres de entrega indicados.
+**No hay fallos de extracción que requieran una subida manual obligatoria.** La lista siguiente identifica recursos cuya inspección visual o confirmación sigue pendiente. Los recursos ya recuperados no deben extraerse ni subirse de nuevo; las copias repetidas se referencian mediante el inventario.
+
+
+## Auditoría de duplicados: PDF frente a Word
+
+El PDF `Manual Borrador.pdf` es la versión compilada del contenido repartido entre los siete DOCX. Por eso se compararon todos los medios raster extraídos de ambos formatos, usando una huella de píxeles RGBA normalizados (no solo el SHA-256 del archivo original).
+
+| Comparación | Archivos examinados | Repeticiones detectadas | Archivos visualmente únicos |
+|---|---:|---:|---:|
+| PDF, entre sus propias páginas | 302 | 45 | 257 |
+| DOCX, entre sus partes | 214 | 26 | 188 |
+| Coincidencias PDF ↔ DOCX | — | 6 | 6 compartidas |
+| Unión sin duplicados entre ambas fuentes | — | — | **439** |
+
+Las seis coincidencias entre formatos son:
+
+| Página PDF / archivo Word | Recurso Word que ya contiene la imagen |
+|---|---|
+| PDF p. 30, imagen xref 344 | Parte III `image4.png` |
+| PDF p. 65, imágenes xref 549 y 550 | Parte V `image10.png` y `image11.png` |
+| PDF p. 66, imagen xref 561 | Parte V `image12.png` |
+| PDF p. 72, imagen xref 610 | Parte V `image29.png` |
+| PDF p. 85, imagen xref 698 | Parte VI `image25.png` |
+
+**Decisión:** conservar como referencia principal el medio original del DOCX y no volver a guardar una segunda copia desde el PDF. Las 45 repeticiones internas del PDF también deben apuntar a una sola copia física. El inventario conserva una fila por aparición para no perder la página ni el contexto donde se utiliza.
+
+Las 26 repeticiones internas de los DOCX corresponden a archivos de medios duplicados dentro de las propias fuentes Word. Se mantienen intactos los documentos originales; el extractor local las consolida en su salida y registra cada aparición como `DUPLICADO_REUTILIZADO`.
+
+> Las 24 páginas completas renderizadas del PDF son capturas de página para contexto, no imágenes independientes extraídas. No se cuentan como duplicados de las figuras individuales.
 
 ## Recursos concretos pendientes de cotejo
 
@@ -63,7 +91,65 @@ En estas páginas el PDF no expuso un objeto de imagen raster independiente que 
 - QR de Parte V image10, image11, image12 e image29: ya se recuperaron; no se deben publicar hasta validar destino, contenido y autorización.
 - Los medios ya integrados en M3/M5/M7 deben reutilizarse desde `assets/images/`; no pedir copias nuevas.
 
-## Cómo ejecutar el extractor local
+
+## Instrucciones para usar el extractor local
+
+El script está disponible en [`scripts/extraer_imagenes_fuentes_local.py`](../../scripts/extraer_imagenes_fuentes_local.py). Procesa los PDF y DOCX de una carpeta, no modifica los documentos fuente y consolida las imágenes repetidas entre las partes Word y el PDF.
+
+### 1. Preparar la carpeta
+
+Coloca en una misma carpeta los documentos originales:
+
+- `Manual Borrador.pdf`
+- `Manual Borrador_parte I.docx` hasta `Manual Borrador_parte VII.docx`
+
+Puedes descargar el script desde el enlace anterior y guardarlo dentro de esa carpeta, o ejecutarlo desde el repositorio indicando la ruta.
+
+### 2. Instalar dependencias
+
+Necesitas Python 3.10 o superior. Abre Terminal, PowerShell o CMD y ejecuta:
+
+```bash
+python -m pip install pymupdf pillow
+```
+
+### 3. Ejecutar
+
+Si el script está dentro de la carpeta de documentos:
+
+```bash
+python extraer_imagenes_fuentes_local.py
+```
+
+Si estás en la raíz del repositorio:
+
+```bash
+python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes
+```
+
+También puedes indicar otra carpeta de salida:
+
+```bash
+python extraer_imagenes_fuentes_local.py --carpeta "C:/Manual/Fuentes" --salida "C:/Manual/Imagenes_extraidas"
+```
+
+### 4. Resultado
+
+El script crea la carpeta `imagenes_extraidas` (o la ruta que indiques) con:
+
+- Una copia física por imagen visualmente única.
+- Medios DOCX extraídos primero para que el PDF reutilice esos archivos cuando contenga la misma imagen.
+- Imágenes repetidas dentro del PDF o entre las partes Word registradas como `DUPLICADO_REUTILIZADO`, apuntando a la copia conservada.
+- Páginas PDF completas en PNG cuando no se puede recuperar una imagen raster independiente.
+- `inventario_imagenes.tsv`, con documento, página/párrafo, contexto, ruta de la copia conservada, formato, SHA-256 y estado.
+
+Para filtrar las imágenes que realmente se guardaron una sola vez, busca el estado `EXTRAIDA_UNICA` o `EXTRAIDA_FORMATO_ESPECIAL_CONSERVADO`. Las filas `DUPLICADO_REUTILIZADO` indican otra aparición de un archivo ya extraído; no es necesario volver a subirlo.
+
+### 5. Qué hacer si aparece un error
+
+No envíes todas las imágenes. Revisa las filas `ERROR` del TSV: allí se indica el documento y el contexto del fallo. Solo si un recurso no pudo recuperarse, entrega ese recurso individualmente con el nombre sugerido en la lista de pendientes. Los archivos WMF/EMF/WDP se conservan en su formato original; no los conviertas ni reemplaces sin necesidad.
+
+## Cómo ejecutar el extractor local (resumen anterior)
 
 El script [`scripts/extraer_imagenes_fuentes_local.py`](../../scripts/extraer_imagenes_fuentes_local.py) trabaja sobre una carpeta que contenga los PDF y DOCX. No modifica los documentos originales.
 
