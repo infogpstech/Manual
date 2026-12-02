@@ -3296,3 +3296,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - image29 (p253; SHA-256 `2b255c6cd7fa59c2b314efb41be449b9f61d56c749b9bfaaf654acb77f03a8`) codifica `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`; contexto: consideraciones del método de apagado en motocicletas.
 - Resultado: decodificación 4/4 PASS; contexto fuente 4/4 recuperado; sintaxis HTTPS/YouTube 4/4 PASS. No se pudo consultar YouTube desde el entorno de trabajo; títulos, disponibilidad actual, contenido real y derechos de redistribución permanecen sin verificar. Se evita atribuir metadatos no observados y no se publican enlaces activos.
 - Sin cambios de código ni assets. Plan UX079.
+
+
+### MAN-UX-SAFETY-011 — auditoría de riesgo de identificación de ignición en M7
+- **Archivo:** `modulos/modulo7.html`, línea 361 (bloque «Prueba de confirmación de Ignición»).
+- **Hallazgo:** el texto indica cortar el cable sospechoso con el vehículo apagado e intentar encenderlo; si no arranca o se apaga, lo presenta como identificación correcta.
+- **Riesgo/impacto:** intervención invasiva sobre un conductor sin identificación confirmada; puede producir averías, activar fallas o afectar módulos/circuitos. La respuesta del vehículo no constituye una validación segura ni universal de la función del conductor.
+- **Dependencias:** diagrama OEM por marca/modelo/año/versión/mercado, procedimiento de servicio y aprobación del responsable técnico. No se dispone de esa evidencia para autorizar una alternativa concreta.
+- **Evidencia relacionada:** Auditoría.md (registros previos) líneas 735, 871, 1149 y 1659; Consolidacion_prioridades_UX.md clasifica el retiro/sustitución como P0 y prohíbe editar procedimientos eléctricos sin aprobación OEM/técnica.
+- **Respaldo:** blob de M7 `f2a07294533cfc709e2d1d330e17dbede6c4c94d`; se verificó que el SHA coincide con el blob actual.
+- **Decisión de auditoría:** registrar como bloqueo P0. No modificar el contenido durante esta fase. No publicar un método de medición alternativo, pinout, color, conexión o punto de corte sin validación.
+- **Plan:** Plan_implementacion_UX080.md.

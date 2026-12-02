@@ -228,3 +228,16 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - image29 (p253; SHA-256 `2b255c6cd7fa59c2b314efb41be449b9f61d56c749b9bfaaf654acb77f03a8`) → `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`. Contexto: consideraciones del método de apagado en motocicletas.
 - Decodificación 4/4 PASS; destino HTTPS/YouTube 4/4 PASS; contexto de origen 4/4 recuperado. Título, disponibilidad actual, contenido real y derechos NO VERIFICADOS. No convertir a enlaces publicados ni atribuir títulos sin inspección del video y autorización.
 - No hay cambios de código/assets. Plan UX079.
+
+
+## MAN-UX-SAFETY-011 — retirar la prueba invasiva de identificación de ignición en M7
+- **Fase:** P0 — seguridad y exactitud técnica.
+- **Estado:** auditoría completada; corrección bloqueada por aprobación técnica/OEM.
+- **Hallazgo:** `modulos/modulo7.html`, bloque «Prueba de confirmación de Ignición» (línea 361), recomienda cortar el cable sospechoso e intentar encender el vehículo para identificarlo. No es un método general seguro y puede provocar daños o afectar módulos electrónicos.
+- **Requisito inicial:** retirar la instrucción invasiva o sustituirla por una advertencia de no cortar ni intervenir conductores no identificados.
+- **Requisitos derivados:** la redacción debe indicar que la identificación requiere documentación OEM específica y revisión técnica autorizada; no incluir pinouts, colores, puentes, puntos de corte ni pruebas invasivas. No proponer un procedimiento de medición alternativo sin validación.
+- **Dependencia obligatoria:** aprobación del responsable técnico y documentación OEM aplicable antes de modificar contenido técnico, según la consolidación P0.
+- **Auditoría:** hallazgo confirmado en M7 línea 361; evidencia histórica en Auditoría.md líneas 735, 871, 1149 y 1659. No se encontraron en este entorno fuentes OEM que autoricen un procedimiento alternativo.
+- **Respaldo:** blob exacto M7 `f2a07294533cfc709e2d1d330e17dbede6c4c94d`.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX080.md`.
+- **Pendiente:** aprobación técnica/OEM; luego implementar el texto mínimo, comparar contra respaldo, revisar y probar.

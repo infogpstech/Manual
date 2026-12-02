@@ -1,3 +1,14 @@
+
+
+### MAN-CP-MAN-UX-SAFETY-011-START — auditoría de prueba de corte peligrosa en M7
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 2361b4148d2c88fc07da730c06cea1f3c8d862cf.
+- Siguiente prioridad P0 recuperada de `Consolidacion_prioridades_UX.md`: retirar o sustituir la instrucción de cortar un cable sospechoso e intentar arrancar el vehículo.
+- Auditoría de `modulos/modulo7.html`: línea 361 (bloque «Prueba de confirmación de Ignición») instruye cortar el cable con el vehículo apagado e intentar encenderlo; el texto presenta el resultado como confirmación del cable de corte. El procedimiento es invasivo y no identifica de forma segura una señal.
+- Evidencia previa concordante: `Auditoría.md` líneas 735, 871, 1149 y 1659; la consolidación P0 indica que la edición requiere aprobación técnica/OEM.
+- Respaldo exacto de M7: blob `f2a07294533cfc709e2d1d330e17dbede6c4c94d` (coincide con el blob de origen; contenido íntegro, 23,003 caracteres).
+- No se modifica HTML/CSS/JS ni se altera ningún procedimiento. La sustitución queda bloqueada hasta aprobación del responsable técnico/OEM; no se inventa un método alternativo ni valores de medición.
+- Plan UX080 y auditoría/tarea/checkpoint/changelog registrados en este commit documental.
+- Siguiente: obtener aprobación técnica y fuente OEM aplicable; en paralelo, continuar tareas editoriales/UX que no requieran alterar procedimientos eléctricos.
 ### MAN-CP-MAN-IMG-RECOVERY-001 — extracción ampliada DOCX/PDF
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: caa1c6ab6210efec78dbd42c1707f1b42b246afb.
 - Hallazgo: el workflow previo extraía directamente los medios DOCX, pero para PDF solo guardaba texto y renderizaba las primeras 40 páginas; no extraía sistemáticamente imágenes incrustadas.
