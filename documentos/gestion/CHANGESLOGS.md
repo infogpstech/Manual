@@ -987,3 +987,5 @@
 
 
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-CP-MAN-CONTINUITY-2026-12-02 | Se consolida el estado de UX096/UX097: control documental al final, layout contextual, clasificación de notas, auditoría de testigos y bloqueo de iconos por falta de PNG. QA visual responsive pendiente. Rama main sin cambios. |
+
+| 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX098.md, documentos/gestion/CHANGESLOGS.md | MAN-CP-MAN-UX098-START | Se registran tareas para normalizar numeración módulo/sección, justificar la introducción del panel lateral y completar contenido seguro de las fuentes Word segmentadas. Auditoría inicial y respaldos SHA registrados; sin cambios funcionales. |

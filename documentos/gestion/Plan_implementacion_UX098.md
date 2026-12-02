@@ -1,0 +1,45 @@
+# Plan de implementación UX098 — numeración, panel lateral y contenido Word
+
+**Repositorio:** infogpstech/Manual  
+**Rama:** redesign/manual-ux-2026-11-30  
+**HEAD inicial:** 30cd5639ec02e9e94cfcdb0d519dfa076e7cb5e4  
+**Fecha:** 2026-12-02
+
+## Objetivo
+Normalizar la numeración jerárquica de los diez módulos, justificar el texto de introducción del panel lateral y completar brechas editoriales confirmadas mediante el cotejo de los siete documentos Word segmentados.
+
+## Fuentes y evidencia
+- Normas vigentes: documentos/gestion/NORMAS_DESARROLLO.md y Normas_repositorio.md, leídas íntegramente.
+- Arquitectura: README.txt, index.html, assets/css/style.css, assets/js/navigation.js y módulos M1–M10.
+- Fuentes: documentos/fuentes/Manual Borrador_parte I.docx a Parte VII.docx; artifact extraído 15596249451, workflow 46871152142. Se inspeccionaron los siete TXT extraídos.
+- Registro de tareas, checkpoint, auditoría y changelog revisados. No hay una lista Beta independiente en el árbol del repositorio.
+
+## Fase A — numeración
+1. Prefijar los H1 de M1–M10 con su número de módulo (1–10).
+2. Numerar los acordeones/secciones según el módulo: M1 1.1–1.2; M2 2.1–2.4; M3 3.1; M4 4.1–4.4; M5 5.1–5.4; M6 6.1–6.7; M7 7.1–7.5; M8 8.1–8.3; M9 9.1–9.2; M10 10.1–10.5.
+3. Ajustar encabezados internos que ya usan numeración explícita para subordinarlos a su sección, sin renumerar listas procedimentales.
+4. Adaptar el generador del TOC para no duplicar el prefijo del H1; conservar diez grupos, anchors y parejas acordeón/panel.
+
+## Fase B — introducción del panel lateral
+- Añadir text-align: justify solo a .portal-sidebar .sidebar-intro p; no modificar estilos globales ni el párrafo de M1.
+
+## Fase C — contenido faltante de Word
+- M6: incorporar 6.6 Desinstalación del dispositivo GPS y 6.7 Reactivación del servicio, usando Parte VII §§VIII–IX y resumiendo solo pasos editoriales/administrativos seguros.
+- M8: incorporar 8.2 Revisión de fallas del dispositivo y 8.3 Atención de reclamos, usando Parte VII §X en modo no invasivo: síntomas, registro, revisión visual, consulta con monitoreo y derivación autorizada.
+- No duplicar checklist postinstalación de M4 ni higiene/limpieza de M6.
+- No reproducir instrucciones de corte, pinout/terminales de relé, restauración eléctrica detallada, medición de corriente, pruebas A/B de batería, umbrales, desconexión o reprogramación no autorizada. Esas diferencias de Parte VII siguen sujetas a validación OEM/empresa (UX086/UX087).
+
+## Verificación
+- Comparar cada archivo modificado con el SHA/blob de respaldo indicado en Auditoría.md.
+- Revisar títulos y numeración M1–M10, duplicación en TOC, cantidad de grupos y enlaces/IDs.
+- HTML parser, conteos de acordeón/panel, unicidad de IDs, Node check para navigation.js, verificación CSS y búsquedas de contenido duplicado.
+- Code Review estático de alcance, seguridad editorial, regresiones y consistencia.
+- Pages build y QA real de navegador/viewport si está disponible; no declarar prueba visual sin navegador.
+
+## Criterios de aceptación
+- Diez módulos numerados de 1 a 10.
+- Todas las secciones con prefijo del módulo y decimal incremental.
+- El TOC muestra un solo prefijo por módulo.
+- El párrafo de introducción del sidebar aparece justificado.
+- M6 y M8 reciben contenido trazable a Word sin copiar procedimientos técnicos no aprobados.
+- Backups comparados, diff acotado, registros incrementales y checkpoint por commit.

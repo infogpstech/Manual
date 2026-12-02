@@ -633,3 +633,27 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - MAN-UX-WARN-CLASS-002: clasificación implementada; inventario 15 cuadros, 11 warning_icon1 y 4 warning_icon; QA navegador pendiente.
 - MAN-UX-DOC-CONTROL-001: tabla trasladada a M10 10.5; M1 conserva presaberes; exactamente cuatro registros 1.0/1.5/1.6/1.7; QA navegador pendiente.
 - No se cierra QA visual sin navegador real.
+
+## MAN-UX-NUMBERING-001 — numeración jerárquica de módulos y secciones
+- **Estado:** registrada; auditoría inicial completada; implementación pendiente.
+- **Requisito:** cada módulo se identifica con su número principal y sus secciones usan el mismo prefijo decimal. Ejemplo: 2. Sistemas GPS; 2.1. Introducción técnica; 2.2. Arquitectura de hardware; 2.3. Instalación de periféricos.
+- **Alcance:** normalizar H1 de M1–M10 y títulos de acordeón/sección; actualizar la numeración de subsecciones ya numeradas para subordinarlas a su sección. Mantener orden, contenido, IDs, parejas acordeón/panel y diez módulos.
+- **Hallazgos:** M2 mezcla secciones 2/4/14/17; M3 usa 7; M4 10/12/13/20; M5 6/8/9/9.1; M7 mezcla 11/16/7.1–7.3; M8 usa 19; M9 usa 18/21. M1 usa 1 y 2, con subsecciones 1.1–1.4. M6 usa 6.1–6.5 y M10 10.1–10.5.
+- **Dependencia:** assets/js/navigation.js prefija el H1 en el índice lateral; deberá evitar duplicar el número cuando el H1 ya lo incluya.
+- **Restricciones:** no reordenar temas ni cambiar significado; no renumerar listas procedimentales internas que no sean encabezados de sección.
+- **Criterios:** diez H1 numerados 1–10; acordeones de cada módulo con prefijo N.1, N.2...; enlaces TOC conservan destino; no hay números duplicados en títulos de módulo; HTML estático válido y diff acotado.
+
+## MAN-UX-SIDEBAR-INTRO-001 — justificar introducción del panel lateral
+- **Estado:** registrada; auditoría inicial completada; implementación pendiente.
+- **Archivo:** assets/css/style.css, selector .portal-sidebar .sidebar-intro p, línea 77; texto en index.html, línea 15.
+- **Requisito:** justificar el párrafo de introducción del panel lateral de portada, manteniendo tipografía, tamaño, color, márgenes y comportamiento responsive.
+- **Criterios:** text-align: justify solo en el párrafo de introducción; no alterar otros textos de navegación ni el bloque principal de introducción de M1.
+
+## MAN-SRC-CONTENT-008 — incorporar contenido faltante de fuentes Word
+- **Estado:** registrada; cotejo inicial de cobertura completado; implementación segura pendiente.
+- **Fuentes:** documentos/fuentes/Manual Borrador_parte I.docx a Manual Borrador_parte VII.docx; artifact de extracción existente 15596249451 (fuentes-extraidas), consultado y descomprimido. Los siete TXT se inspeccionaron; los documentos originales permanecen intactos.
+- **Requisito:** completar el manual web con contenido existente en las partes Word segmentadas, evitando omisiones y duplicaciones.
+- **Brechas confirmadas:** Parte VII contiene capítulos VIII Desinstalación, IX Reactivación y X Revisiones por falla. M6 solo cubre desmontaje de paneles/almacenamiento; M8 contiene triage inicial y tabla de ocho síntomas, pero no desarrolla la revisión editorial segura del dispositivo y la atención del reclamo.
+- **Fase inicial delimitada:** M6: añadir 6.6 Desinstalación del dispositivo GPS y 6.7 Reactivación del servicio. M8: añadir contenido no invasivo sobre fallas de ubicación/reporte, revisión visual, documentación y atención de reclamos.
+- **Restricciones:** no copiar procedimientos de corte/restauración de circuitos, pines/terminales de relé, medición de corriente, pruebas A/B de batería, umbrales, reprogramación no autorizada ni intervenciones eléctricas detalladas. Estas partes de Parte VII siguen sujetas a validación OEM/empresa según UX086/UX087. No se asume que un DOCX sea aprobación OEM.
+- **Criterios:** cada contenido añadido se traza a Parte VII; se mantiene cautela de consulta técnica; no se duplican checklist de M4 ni limpieza de M6; no se cambian procedimientos sensibles; pruebas HTML/IDs/TOC y revisión estática.

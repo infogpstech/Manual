@@ -1253,3 +1253,10 @@
 - Resultados: control documental 10.5 al final con cuatro registros; image-layout JS syntax PASS y harness DOM 6/6; advertencias 15 (11 warning_icon1/4 warning_icon); testigos existentes M3/M7; EPC sin mención/asset.
 - Pendientes: QA visual real de M1/M2/M3/M5/M7/M10 y responsive; recuperar los PNG originales de cierre/apertura; no integrar recursos EPC sin fuente/licencia; continuar la revisión contextual global de imágenes y alturas.
 - Siguiente paso: QA de navegador real cuando esté disponible; después integrar iconos de seguros en las dos ubicaciones confirmadas. Si los PNG siguen ausentes, continuar con la auditoría de estructura/recursos UX096 no bloqueada por OEM.
+
+### MAN-CP-MAN-UX098-START — numeración, panel lateral y contenido Word
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD inicial 30cd5639ec02e9e94cfcdb0d519dfa076e7cb5e4; main ea538e965c6e4d250b698b8281b37019390afdb2 sin cambios.
+- Se registran MAN-UX-NUMBERING-001, MAN-UX-SIDEBAR-INTRO-001 y MAN-SRC-CONTENT-008.
+- Artifact Word extraído: 15596249451; siete partes revisadas. Brechas seguras iniciales: desinstalación/reactivación en M6; ampliación no invasiva de revisión por fallas y reclamos en M8.
+- Respaldos exactos de index, CSS, navigation.js y M1–M10 registrados en Auditoría.md. No se modificó contenido funcional en este commit de inicio.
+- Próximo: normalizar títulos H1/acordeones y numeración interna ya existente; corregir justificación del sidebar; incorporar contenido seguro de Parte VII en M6/M8 con pruebas y comparación inversa.

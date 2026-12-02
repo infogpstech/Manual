@@ -3781,3 +3781,44 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Clasificación de notas/advertencias actualizada y contada: 15 cuadros, 11 de riesgo y 4 notas importantes.
 - Control documental trasladado al final del manual con cuatro versiones exactas; TOC dinámico sin cambios JS.
 - No hay evidencia de ejecución de workflow Pages/Actions asociada a los últimos commits (consulta de runs push sin resultados).
+
+## Auditoría inicial — MAN-UX-NUMBERING-001 / MAN-UX-SIDEBAR-INTRO-001 / MAN-SRC-CONTENT-008 (2026-12-02)
+
+### Numeración de módulos y secciones
+- Rama auditada: redesign/manual-ux-2026-11-30; HEAD de inicio 30cd5639ec02e9e94cfcdb0d519dfa076e7cb5e4; main verificada separadamente en ea538e965c6e4d250b698b8281b37019390afdb2 y sin modificaciones.
+- M1 acordeones: 1. Presaberes y 2. Fundamentos de Electrónica Vehicular; subsecciones 1.1–1.4 en el primer bloque.
+- M2: acordeones numerados 2, 4, 14 y 17.
+- M3: acordeón 7; headings internos 1–9 y subheadings romanos/1.
+- M4: acordeones 10, 12, 13 y 20; subheadings 1–5 en checklist final.
+- M5: acordeones 6, 8, 9 y 9.1.
+- M6: acordeones 6.1–6.5 (ya coherentes).
+- M7: acordeones 11, 16, 7.1, 7.2 y 7.3; headings internos 1–3.
+- M8: acordeón 19.
+- M9: acordeones 18 y 21.
+- M10: acordeones 10.1–10.5 (ya coherentes).
+- Dependencia: navigation.js construye el nombre del grupo TOC con prefijo numérico a partir del H1; al numerar H1 se debe evitar duplicación.
+
+### Introducción del panel lateral
+- index.html línea 15 contiene el párrafo de introducción del panel.
+- assets/css/style.css línea 77 estiliza .portal-sidebar .sidebar-intro p pero no establece alineación; se limita a tamaño, color y margen.
+- El texto general de .text-block ya está justificado; el párrafo del sidebar no hereda esa clase.
+
+### Cotejo de contenido Word
+- Se recuperó el artifact fuentes-extraidas ID 15596249451 del workflow 46871152142. Se extrajeron y revisaron los siete textos de Parte I–VII; no se editaron los DOCX.
+- Parte VII §§VIII–IX no tienen equivalentes identificables en M6–M10: desinstalación y reactivación.
+- Parte VII §X solo está representada parcialmente por el triage seguro actual de M8. Los procedimientos de cableado/relé, restauración eléctrica, mediciones y batería no se copiarán sin validación OEM/empresa.
+- M4 ya incluye el checklist postinstalación derivado de §8.8; no duplicarlo. M6 ya desarrolla higiene/limpieza; no duplicarla.
+- El capítulo VII §7 y §8 contiene material parcialmente incorporado en M3/M4/M5/M6/M7; se conserva la trazabilidad previa y no se replica de forma indiscriminada.
+- No existe archivo separado de pruebas Beta en el árbol de gestión; la validación local se registrará como estática/simulada y el QA navegador quedará explícitamente pendiente.
+
+### Respaldos exactos previos a implementación
+- index.html: eedfca97895088f3e4faf336c5336bcd350f5caf
+- assets/css/style.css: 6ec4f06884bc53f35a9eeacb5bfdd98ba2e1d32f
+- assets/js/navigation.js: 70c01ebb3c4fe39e18f6f2eb83f516c7ea73b806
+- M1–M10: 434da312fcd69662b1cea3ce826f70f3ed2fcba8, e2c64433ed1df15ea8905033aead35d005ec2292, a6721bfc0955212a2dcc1ab3aacffdcf11fb3038, 1aa942c0a612b0ceed59c624167cb3a2368cbd8b, 0cb9a1adec34729aa1ea74ec27db1b2aacd2b255, 709dd75e01f5a711083acc9c2812618200983020, bf7fd0a20bc2fe62a8ad62bf11101c6636723ed8, 78824c38e93bd0ce2136b8c8575353c564f18222, 22653569d97293906736d7496c9dea1a9f8a1650, 21efc87bfa58b4410372e66e748f1953157ac20d.
+- Los hashes corresponden a archivos leídos en el HEAD de inicio; se conservan como blobs Git y no se versionan copias temporales.
+
+### Hallazgos y plan
+- La numeración de acordeones usa un esquema global anterior, no el número de módulo; la navegación automática necesita ajuste para evitar «2. 2. Sistemas GPS».
+- La justificación del párrafo lateral requiere una sola declaración CSS local.
+- Se incorporarán primero secciones no presentes de desinstalación/reactivación y contenido de diagnóstico no invasivo. El material técnico sensible de Parte VII permanece bloqueado por las dependencias OEM ya registradas.
