@@ -3571,3 +3571,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **CSS:** img global max-width:100%/height:auto; figuras en .img-container max-height 340px escritorio/280px móvil. No hay altura uniforme efectiva. warning-icon 24×24 px. Existen clases de float y secuencia, pero no se usan en los módulos auditados.
 - **DOM:** no se detectaron img dentro de elementos p; las figuras usan .img-container, pero su posición intercalada en .text-block aún requiere evaluación contextual. M6/M8/M10 no tienen figuras descriptivas.
 - **Estado:** auditoría estática inicial; no se modifican HTML/CSS/assets. Orientación, proporción y QA visual pendientes.
+
+
+### MAN-UX-IMG-GAPS-001 — inventario preliminar de imágenes faltantes (2026-12-02)
+- **Archivos auditados:** M1, M6, M8, M9 y M10; revisión estática de contenido completo de M6/M8/M10 y recuento global de imágenes M1–M10.
+- **Resultado:** M6, M8 y M10 no contienen etiquetas img. M1 y M9 solo contienen iconos de advertencia; no disponen de figuras contextuales. Se identifican oportunidades de apoyo visual para presaberes GNSS/CAN, desmontaje y limpieza, diagnóstico no invasivo, factibilidad de vehículos especiales y arquitecturas por fabricante.
+- **Inventario:** documentos/gestion/IMAGENES_FALTANTES_MODULOS.md. Incluye recurso propuesto, propósito, prioridad y condición de fuente/licencia.
+- **Riesgos:** los diagramas de gestión energética e IPDM E/R dependen de modelo/año/mercado; no representar pines ni conexiones. Las figuras de diagnóstico no deben sugerir intervenciones no autorizadas.
+- **Estado:** lista preliminar; no se crean ni integran imágenes. Investigación OEM y cotejo visual pendientes.
