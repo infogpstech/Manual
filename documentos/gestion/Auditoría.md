@@ -4484,3 +4484,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Rastreo en `index.html`, `modulos/modulo1.html`–`modulo10.html`, mockups M1–M10, `assets/css/style.css`, `assets/js/main.js`, `navigation.js` e `image-layout.js`: 0 referencias restantes a `m7_sleep_mode_locks.webp`.
 - Se elimina el WebP huérfano de `assets/images/` en commit `786431b9712167b1e1303ae3e864eaca59a8b180`. Se mantienen los PNG individuales; no se elimina ningún otro recurso.
 - La búsqueda no incluyó binarios fuente ni documentos históricos como destinos ejecutables; la eliminación se limita al recurso no referenciado por el sitio y los mockups.
+
+
+### MAN-UX-INDICATORS-001 — auditoría complementaria de EPC (2026-12-02)
+- **Recurso:** `assets/images/EPC_CHECK.png`, blob `611ba93b95f1ba3e7086ea00b5059d7ac1826f16`; PNG RGBA, 1303 × 539 px. La inspección visual confirma las letras EPC en ámbar sobre fondo oscuro; no muestra el pictograma de Check Engine.
+- **Contexto fuente:** `modulos/modulo3.html` §3.1.6, bloque «IV. Verificación de Testigos en el Tablero» (líneas 284–291), que ya indica inspeccionar y registrar testigos y contiene `m1_inspeccion_de_vehiculo_11.png` con Check Engine y otros indicadores.
+- **Separación semántica:** `modulos/modulo7.html` contiene `m7_testigo_motor.webp` junto a la nota de ejemplo de testigo de avería del motor (líneas 433–435). No se sustituye por EPC ni se afirma equivalencia.
+- **Decisión de diseño:** incorporar EPC como figura adicional inmediatamente después del panel general de testigos en M3, con alt literal («Indicador EPC iluminado en color ámbar sobre fondo oscuro») y nota cautelar: ejemplo sujeto a equipamiento del vehículo; consultar el manual del fabricante. No añadir diagnóstico, causas, pasos de prueba ni significado universal.
+- **Respaldos exactos:** M3 `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 `187a7cb13431afa99542eb8617101825ca14d588`; CSS `3b86ddeac0e75a077b34548c65d5791f00c14799` (solo lectura).
+- **Riesgo/dependencia:** la imagen no identifica por sí sola el significado de activación para todas las marcas/modelos; por ello el texto queda limitado a identificación visual y consulta OEM. No modificar M7, procedimientos de motor, ni CSS.
