@@ -1,13 +1,5 @@
 
 
-### MAN-CP-UX-AUD-161 — M6 desmontaje
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit: 61588526cfedc667cd3fcfbe404b8b47a175eb61.
-- §6.2 corregido a presión suave/uniforme/gradual; conectores: vehículo apagado, revisar orientación/seguro, no tirar de cables, referencia fotográfica.
-- Nuevo acordeón 6.5: almacenamiento ordenado y reporte inmediato de daños.
-- Comparación inversa PASS; 9 IDs, 0 duplicados, 0 desbalances de etiquetas. Sin CSS/JS/medios/IDs existentes.
-- No se añadió recomendación de desconectar batería ni procedimiento eléctrico. Pages y navegador real pendientes.
-
-
 ### MAN-CP-UX-AUD-162 — integridad de archivos de tareas
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Base: b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
 - Tareas_activas_4.md restaurado desde blob original 9a1c9e135ae2235c9ea2848aee6f2c21c946d00e (9,827 caracteres).
@@ -273,3 +265,12 @@
 - Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - La infografía image17 sigue pendiente por derechos y carga binaria. QA responsive/teclado real pendiente; no se ejecuta Beta.
 - MAN-UX-AUD-032 implementada en texto; siguiente: continuar con MAN-UX-AUD-033 (inspección física exterior) usando PDF p.31.
+
+
+### MAN-CP-UX-AUD-032-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-032: 2c09b2017ddecc950294b3242c3007425c124196.
+- M3 incorpora la sección 5 de inspección visual interior con los ocho componentes fuente, pertenencias visibles y evidencia fotográfica obligatoria; los apartados siguientes quedan numerados 6–9.
+- Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-032 completada en texto. La infografía image17 y QA responsive/teclado real permanecen pendientes; Beta no se ejecuta.
+- Siguiente: MAN-UX-AUD-033, completar inspección física exterior con PDF p.31.

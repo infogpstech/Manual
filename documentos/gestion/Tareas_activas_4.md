@@ -155,4 +155,4 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - **Commit funcional:** `a7c27eb4aca5be5fa9ee2c3921654737acce461a`.
 
 - **Resultado MAN-UX-AUD-032:** nueva sección 5 insertada con ocho componentes, pertenencias visibles y evidencia fotográfica. Secuencia principal 1–9 restaurada; comparación inversa PASS; Code Review favorable.
-- **Commit funcional:** pendiente de registrar en checkpoint de cierre inmediato.
+- **Commit funcional:** `2c09b2017ddecc950294b3242c3007425c124196`.

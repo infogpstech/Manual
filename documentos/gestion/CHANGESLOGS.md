@@ -733,3 +733,5 @@
 | 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-032/, Auditoría.md, Tareas_activas_4.md, Tareas_activas_6.md, Plan_implementacion_UX045.md, checkpoint.md | MAN-CP-UX-AUD-032-START / MAN-UX-AUD-032 | Inicio de recuperación de la inspección visual interior de PDF p.26; se confirma sección principal 5 omitida y se documenta la corrección de la numeración previa de MAN-UX-EDT-147. Respaldo exacto creado. |
 
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Tareas_activas_6.md, Plan_implementacion_UX045.md, checkpoint.md | MAN-UX-AUD-032 | Se añade sección 5 de inspección visual interior con ocho componentes, pertenencias visibles y evidencia fotográfica; se restituye la numeración principal 1–9. Comparación inversa y Code Review PASS. |
+
+| 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-032-CLOSE | Se registra el commit funcional 2c09b2017ddecc950294b3242c3007425c124196 y se mantiene checkpoint.md en 30 registros recientes. |
