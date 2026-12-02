@@ -3836,3 +3836,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Cambio:** se incorpora M1 1.3 con resumen de las siete competencias, manteniendo enlaces conceptuales a M3/M5/M7/M8 y evitando reproducir sus procedimientos.
 - **Criterio editorial:** síntesis fiel, sin añadir valores, pinouts ni comandos; se aclara que el bloque no sustituye procedimientos específicos.
 - **Pruebas estáticas:** acordeón/panel añadido con ID único; contenido cotejado contra los siete puntos de Parte I §2.1.
+
+## Auditoría de cobertura preliminar — Partes I–VII (2026-12-02)
+- **Parte I:** §2.1 «Conocimientos y Habilidades Básicas» no tenía bloque equivalente completo; se incorporó M1 §1.3 con las siete competencias resumidas. El glosario se conserva al final de M10.
+- **Parte II:** la estructura de modelos GPS está representada en M2; los apartados de formulario y recepción están representados en M3. Se confirmó en M3 la presencia de verificación de funciones eléctricas y de elementos de inspección como claxon, limpiaparabrisas y luces de emergencia.
+- **Parte III:** inspección interior/exterior y comunicación se representan en M3; tipos de cable coaxial/fibra óptica se mencionan en M5/M7; higiene/limpieza se desarrolla en M6; instalación del arnés en M4/M7. La frase de inicio de instalación aparece en M3.
+- **Partes IV–VI:** la estructura de empalmes, encintado, terminales, señales, relés, bloqueo y periféricos está representada en M4/M7. Los procedimientos técnicos sensibles permanecen sujetos a validación OEM/empresa y no se modifican en esta fase.
+- **Parte VII:** M4 conserva el checklist postinstalación; M6 desarrolla higiene, desinstalación y reactivación; M8 incluye triage, fallas de ubicación/reporte y atención de reclamos. La parte eléctrica detallada de X no se incorpora por bloqueo P0.
+- Esta es una comparación inicial de encabezados y términos clave, no un cotejo exhaustivo de cada párrafo, tabla e imagen. Se registra MAN-SRC-CONTENT-009 para cerrar la trazabilidad granular.

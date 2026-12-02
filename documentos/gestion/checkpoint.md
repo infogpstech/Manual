@@ -1288,3 +1288,11 @@
 - M1 incorpora 1.3 «Conocimientos y habilidades básicas para la instalación», basado en Parte I §2.1: siete competencias profesionales resumidas.
 - La nueva sección remite al desarrollo específico en M3/M5/M7/M8; no duplica procedimientos ni añade pinouts/valores/comandos.
 - Pendiente continuar cotejo de las siete partes Word y registrar nuevas brechas seguras; QA navegador sigue pendiente.
+
+### MAN-CP-MAN-UX098-VERIFY — estado tras recuperación adicional de Parte I
+- Commit de contenido Parte I: 5a6bf59ca87911928ea45a88ef01a02f409c8f15.
+- M1 añade sección 1.3 «Conocimientos y habilidades básicas para la instalación», con siete competencias de Parte I §2.1.
+- Estructura final: M1 3 acordeones/3 paneles; M2 4/4; M3 1/1; M4 4/4; M5 4/4; M6 7/7; M7 5/5; M8 3/3; M9 2/2; M10 5/5. Los diez H1 llevan su número de módulo y los IDs son únicos.
+- main sigue en ea538e965c6e4d250b698b8281b37019390afdb2; no se modificó. Último HEAD de trabajo verificado: 5a6bf59ca87911928ea45a88ef01a02f409c8f15.
+- No se encontró workflow Pages asociado al commit de implementación más reciente en la consulta de Actions; por tanto, build/deploy y QA navegador quedan sin confirmar.
+- Siguiente: cotejo granular MAN-SRC-CONTENT-009 de Partes II–VI, y QA visual responsive en navegador autorizado.

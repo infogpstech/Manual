@@ -55,3 +55,8 @@ Normalizar la numeración jerárquica de los diez módulos, justificar el texto 
 - Se incorpora M1 §1.3 con las siete competencias de Parte I §2.1.
 - Se conserva el glosario al final de M10; no se duplica en M1.
 - Otras diferencias del contenido introductorio y términos sin fuente localizada continúan en la matriz de trazabilidad y no se alteran sin aprobación editorial/técnica.
+
+## Avance adicional — Parte I
+- Añadida M1 §1.3 «Conocimientos y habilidades básicas para la instalación», basada en Parte I §2.1 y resumida en siete competencias.
+- Conteo M1 actualizado a tres acordeones/paneles; IDs únicos.
+- Se registra MAN-SRC-CONTENT-009 para cotejo granular de Partes II–VI. La cobertura preliminar de títulos no equivale a aprobación integral del contenido técnico.

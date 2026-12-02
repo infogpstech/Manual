@@ -671,3 +671,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Se incorpora M1 §1.3 «Conocimientos y habilidades básicas para la instalación» con siete competencias: electricidad vehicular, sistemas del vehículo, herramientas, lectura de diagramas, seguridad, comunicación/documentación y diagnóstico.
 - Redacción resumida para evitar duplicar el desarrollo detallado de M3, M5, M7 y M8. Se conserva la referencia a procedimientos específicos y documentación del fabricante.
 - No se incorporan comandos, pinouts ni instrucciones eléctricas; contenido conceptual de Parte I, sin dependencia OEM.
+
+## MAN-SRC-CONTENT-009 — cotejo granular de cobertura de Partes II–VI
+- **Estado:** pendiente; auditoría inicial por estructura completada.
+- **Motivo:** las partes II–VI presentan títulos principales en módulos M2–M7, pero falta cerrar un cotejo párrafo por párrafo para confirmar omisiones, duplicaciones y referencias a figuras/tablas.
+- **Cobertura preliminar:** Parte II (modelos GPS y recepción) en M2/M3; Parte III (inspección, preinstalación, tipos de cable e higiene) en M3/M5/M6/M7; Partes IV–VI (arnés, empalmes, terminales, señales, relés y métodos de bloqueo) en M4/M7.
+- **Restricción:** no incorporar instrucciones de corte, relé, pinout, Smart Key, bomba de combustible o motocicletas sin validación OEM/empresa; mantener las tareas P0 registradas.
+- **Siguiente:** comparar por fragmentos cada fuente con su módulo destino y registrar brecha exacta, estado de cobertura y decisión editorial antes de cualquier adición.
