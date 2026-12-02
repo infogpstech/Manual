@@ -179,3 +179,8 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Artefacto revisado: sin duplicados visuales restantes en PDF ni entre PDF y DOCX; hashes/rutas canónicas consistentes.
 - **Plan:** documentos/gestion/Plan_implementacion_UX074.md.
 - **Siguiente:** seguir con el cotejo visual de los recursos pendientes enumerados en IMAGENES_PENDIENTES_EXTRAER.md, sin volver a solicitar recursos ya recuperados.
+
+
+### MAN-UX-IMG-RECOVERY-003 — documentación sincronizada
+- El MD principal refleja run #29 SUCCESS, artefacto 15602995648 y salida local 447 únicos / 78 reutilizaciones.
+- Recuento DOCX ajustado: 27 duplicados (26 raster y un WDP).
