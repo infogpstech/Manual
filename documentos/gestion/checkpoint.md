@@ -1,3 +1,11 @@
+### MAN-CP-UX-RECEPTION-IMG-009D — controles de seguridad y encendido ilustrados
+- Fecha: 2026-12-02. GitHub Actions run: 46794312159.
+- Parte II image19: freno de estacionamiento; image20: pedal de freno; image22: selector de cambios; image24: botón Start/Stop. Se verifican hashes fuente y dimensiones en el script.
+- Se publican cuatro WebP independientes: {'m3_freno_estacionamiento.webp': (38086, '90f8e4cb136c83aa3a69cc98d2cba8b17c1a28f02d440f4e56e7ce58ef938ef6'), 'm3_pedal_freno_arranque.webp': (40452, '9c4843dd916cb76ef77006b679f1728a03cd0bc06a5b22e1329316259fec1dea'), 'm3_selector_cambios.webp': (83754, 'cfdb47d57f4984eb4a7b7ac848cbcdda0b7cf51317798d30f09aee664e3ac736'), 'm3_boton_start_stop.webp': (18418, '06b9301e8b3eb9396dddefbbe32e2cad727234339c5340375c72ffb605483f39')}.
+- Se agrupan en M3 §6 tras el procedimiento textual de encendido, antes del diagrama de posiciones del interruptor. Diseño 2 columnas en escritorio y 1 columna en móvil.
+- Comparación inversa HTML/CSS exacta; IDs únicos; referencias únicas y alt descriptivos; imágenes _19/_22 existentes y recursos image14–image17 conservados.
+- Pendiente: QA visual desplegado móvil/escritorio y teclado/navegador real.
+
 ### MAN-CP-UX-RECEPTION-IMG-009D-RETRY — guardas idempotentes de integración
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 93e6cafd82b5be8d2b6dbc344ee7f58971cb7d9e.
 - Run 46793962389: extracción PASS; el script de image16/17 creó un commit documental repetido porque la guarda de idempotencia no quedó incluida en el archivo versionado. El script image14/15 se detuvo en comparación inversa al encontrar las imágenes ya integradas en HEAD; no hubo modificaciones funcionales nuevas.

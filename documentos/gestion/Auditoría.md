@@ -1,4 +1,11 @@
 
+### MAN-UX-RECEPTION-IMG-009D — image19/image20/image22/image24
+- Parte II image19 (600×400) muestra el freno de estacionamiento; image20 (768×576), el pedal de freno; image22 (1200×675), el selector de cambios; image24 (626×417), el botón Start/Stop. Los cuatro hashes se verifican en el script y los originales permanecen intactos.
+- Se añaden cuatro WebP independientes en M3 §6 tras el texto del procedimiento y antes del diagrama del interruptor de encendido.
+- Grid responsive: 2 columnas en escritorio, 1 en móvil; máximo 960px, imágenes contenidas y sin recorte.
+- Respaldo M3: blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5. Respaldo CSS: blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+- Comparación inversa exacta, IDs únicos, una referencia por recurso, alt text y preservación de assets existentes. QA visual real pendiente.
+
 ### MAN-UX-IMG-MATRIX-004D — identificación y colocación de image17
 - Parte II image17.png (2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a) muestra la infografía del protocolo obligatorio de inspección visual interna, con componentes, pertenencias y registro fotográfico.
 - La imagen existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica del tablero (640×287), no la infografía fuente. No se reemplaza ni se renombra; su referencia y alt se conservan.

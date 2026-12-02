@@ -1,5 +1,14 @@
 
 
+### Resultado MAN-UX-RECEPTION-IMG-009D — imágenes de seguridad/encendido
+- **Estado:** integración estática completada; QA visual desplegado pendiente.
+- **Recursos:** image19 (freno estacionamiento), image20 (pedal de freno), image22 (selector de cambios) e image24 (botón Start/Stop).
+- **Ubicación:** M3 §6, agrupadas tras el procedimiento textual y antes del diagrama de encendido.
+- **Diseño:** grid 2 columnas escritorio / 1 columna móvil.
+- **Pruebas:** hashes fuente, WebP válidos <250 KB, comparación inversa HTML/CSS, IDs únicos, alt y preservación de assets _19/_22.
+- **Pendiente:** QA visual real y cotejo de imagen23/image25 y collages 27–30.
+
+
 ### Resultado MAN-UX-IMG-MATRIX-004D — infografía de inspección visual interior
 - **Estado:** integración estática ejecutada; QA visual desplegado pendiente.
 - **Hallazgo:** Parte II image17 es una infografía vertical de inspección interior, no coincide con el asset existente m1_inspeccion_de_vehiculo_17.png (fotografía panorámica del tablero). Se evita reemplazar la fotografía.
