@@ -1,5 +1,14 @@
 
 
+### Resultado MAN-UX-IMG-MATRIX-004D — infografía de inspección visual interior
+- **Estado:** integración estática ejecutada; QA visual desplegado pendiente.
+- **Hallazgo:** Parte II image17 es una infografía vertical de inspección interior, no coincide con el asset existente m1_inspeccion_de_vehiculo_17.png (fotografía panorámica del tablero). Se evita reemplazar la fotografía.
+- **Asset nuevo:** assets/images/m3_protocolo_inspeccion_visual_interior.webp (1200×1600; WebP optimizado; hash registrado en checkpoint).
+- **Ubicación:** M3, sección 5, después del protocolo textual de componentes/pertenencias/evidencia y antes de la sección 6.
+- **Pruebas:** hash fuente, formato/tamaño WebP, comparación inversa HTML/CSS, IDs únicos, referencias/alt únicos, fotografía existente preservada.
+- **Pendiente:** QA visual móvil/escritorio y teclado/navegador real; matriz global continúa abierta por multímetro autorizado y otros medios pendientes.
+
+
 ### Resultado MAN-UX-RECEPTION-IMG-009C — image14/image15
 - **Estado:** integración estática completada; QA visual desplegado pendiente.
 - **image14:** procedimiento de recepción del vehículo; insertada después del texto de M3 §4.

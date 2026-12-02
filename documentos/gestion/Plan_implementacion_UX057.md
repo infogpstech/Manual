@@ -4,6 +4,9 @@ Se recupera image17 original, se coteja su identidad y se publica como WebP inde
 
 ## Resultado de integración
 Se recupera image17 original, se coteja su identidad y se publica como WebP independiente en M3 sección 5. La fotografía de tablero existente no se reemplaza. Hashes, comparación inversa y pruebas estáticas quedan registrados en checkpoint/auditoría. QA visual real pendiente.
+
+## Resultado de integración
+Se recupera image17 original, se coteja su identidad y se publica como WebP independiente en M3 sección 5. La fotografía de tablero existente no se reemplaza. Hashes, comparación inversa y pruebas estáticas quedan registrados en checkpoint/auditoría. QA visual real pendiente.
 # Plan UX057 — publicar infografía original Parte II image17 en M3
 
 **Tarea:** MAN-UX-IMG-MATRIX-004  
