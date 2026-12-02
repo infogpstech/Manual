@@ -2271,3 +2271,13 @@
 - Contenido: voltaje/indicadores/probador de línea (slide 6), selección relé 12/24 V (slide 7), comparación coaxial/fibra (slide 8), advertencias sobre líneas sensibles (slide 9). M3/M5/M7 ya cubren el texto correspondiente; la figura coaxial/fibra no tiene equivalente visual web.
 - Decisión: no importar la figura ni modificar procedimientos sin autorización de reutilización y validación OEM. El brillo del probador de línea no se presenta como medición cuantitativa. Logos Tracklink no referenciados se conservan.
 - Próximo: mantener la brecha visual coaxial/fibra pendiente de aprobación; QA navegador sigue pendiente de entorno autorizado.
+
+
+### MAN-CP-MAN-UX-IMG-074-START
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD de inicio: `0a6add3de84cca06548e169ad7585f2f49751d76` (commit de registro de tarea; HEAD previo `32eb009b1f7574c26a82f1645832c790d8b5db6d`).
+- Se registra MAN-UX-IMG-074 para corregir la imagen compuesta de candados en M7. La fuente correcta son dos recursos individuales: `m7_sleep_mode_locks.png` para cierre y `m7_sleep_mode_unlocks.png` para apertura.
+- Auditoría: M7 §7.2.1 contiene el lock inline (línea 218) y §7.2.2 el unlock inline (línea 320); el bloque WebP compuesto aparece como imagen independiente (líneas 227–230). El mockup M7 también representa el WebP como galería/fila. CSS `.remote-control-icon` ya define iconos inline de 24 px.
+- Respaldos exactos: M7 `8d3088da73860355d4e0289c9c12fe357413016a`; mockup M7 `20ef0179cf8baab25f35c5f6160b26e66340028f`; CSS `3b86ddeac0e75a077b34548c65d5791f00c14799`.
+- Los PNG individuales están disponibles en `assets/images/` y fueron inspeccionados visualmente; no se modifica `main`. Se conserva el WebP hasta verificar globalmente que no tenga otros usos.
+- Restricciones: no alterar procedimientos eléctricos/OEM, señales, relés, cableado, métodos de corte ni CSS. QA navegador real sigue sujeto a entorno autorizado.
+- Commit de registro de tarea: `0a6add3de84cca06548e169ad7585f2f49751d76`. Siguiente: plan de implementación y cambio mínimo en M7/mockup.
