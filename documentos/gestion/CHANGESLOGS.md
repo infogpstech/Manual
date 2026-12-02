@@ -1031,3 +1031,10 @@
 - Div balanceados en M1–M10, sin div dentro de p, sin etiquetas pendientes en la pila y sin IDs duplicados.
 - Sin cambios funcionales adicionales en los módulos. La revisión no sustituye validador HTML5 ni QA visual real.
 - Registro de auditoría: `4e8cbe434b2fd76c5dce32c437dbb6a24148d402`.
+
+
+## 2026-12-02 — Reconciliación del inventario de iconos de advertencia
+- Barrido actualizado M1–M10: 17 bloques, 13 advertencias/precauciones con `warning_icon1.png` y 4 notas importantes con `warning_icon.png`.
+- Se documenta que el inventario anterior de 12 quedó desactualizado por bloques añadidos después en M2/M5/M6/M8.
+- Sin cambios de HTML/CSS/assets. La recomendación de conexión directa en M2 permanece sin aprobación técnica y bajo revisión OEM.
+- QA visual real pendiente.
