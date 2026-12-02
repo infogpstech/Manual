@@ -774,3 +774,10 @@
 - image4 es un medio reutilizado en dos párrafos; image24 (p229/p260) es duplicado exacto de `warning_icon.png`. No crear copias. No se identificaron equivalentes exactos adicionales en assets.
 - Asignación contextual completada, pero no equivale a aprobación de seguridad: diagramas de fusilera/relay/BCM/CDI requieren validación OEM por modelo y aprobación técnica; QR requieren comprobar destino/contenido/disponibilidad/autorización.
 - Sin cambios HTML/CSS/JS/assets; no requiere Pages. Plan UX078. `main` protegida.
+
+
+### MAN-CP-MAN-UX-PARTV-QR-010 — destinos QR decodificados
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Se recuperaron los cuatro QR de Parte V desde artifact 15596249451 y se decodificaron: image10 → video YouTube ID `gukqmK_ywoU`; image11 → `Cn7qpCiL9WU`; image12 → `qtF-RcteLsk`; image29 → `IfSSr1jprfs`. URLs completas y contextos constan en UX079 y Auditoría.md.
+- Resultado 4/4 QR decodificados y contexto 4/4. La disponibilidad actual, título, contenido audiovisual y permiso de redistribución no se pudieron verificar desde este entorno. Mantener enlaces no publicados hasta validación externa.
+- No se modificó código ni assets. Plan UX079.
