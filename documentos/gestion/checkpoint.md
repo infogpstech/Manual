@@ -1421,3 +1421,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit del inventario actualizado: `630d70bd75a983f989c242c366bce2c7de13f475`.
 - Se registra la imagen reutilizada en M6 y los candidatos/limitaciones de M1/M8/M9/M10; no se publican recursos pendientes de derechos/OEM.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-TASK
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de tareas registrado: `8b46fe5a472beb66a1093fa8eb54eb22749d37d6`.
+- M6 §6.1 integra una figura reutilizada; QA estática PASS. M1/M8/M9/M10 conservan pendientes documentados.
