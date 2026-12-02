@@ -3689,3 +3689,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M5 incluye apartado multímetro digital y una mención genérica a scanner/códigos; no hay desarrollo de OBD-II, DTC, freeze frame/readiness ni procedimientos de conexión de adaptadores.
 - No aparecen SCAN-03, Torque ni EOBD Facile en M1–M10. «OBD-II/OBD2» tampoco aparece como término.
 - No se valida compatibilidad ni emparejamiento sin manual oficial del adaptador y documentación oficial de apps; investigación web externa no disponible en esta sesión.
+
+
+### 2026-12-02 — registro de requisitos adicionales de imágenes y control documental
+- MAN-UX-IMG-LOCK-001: dos iconos inline diferenciados para cierre/apertura; los PNG indicados no existen aún en el árbol del HEAD, por lo que no se inventan recursos.
+- MAN-UX-INDICATORS-001: reutilizar testigo de motor y EPC solo con equivalencia semántica demostrada; el testigo de motor existente está en M7 y no se localizó un asset EPC dedicado en la búsqueda de nombres.
+- MAN-UX-WARN-CLASS-002: revisión global de notas por consecuencia técnica; warning_icon.png = nota importante, warning_icon1.png = precaución/advertencia/peligro. La clasificación previa de 12 bloques no se presume exhaustiva.
+- MAN-UX-DOC-CONTROL-001: trasladar control documental al final y conservar exactamente cuatro registros (1.0 PDF, 1.5 web, 1.6 rediseño web, 1.7 expansión web) con el alcance descrito por el usuario.
+- Evidencia inicial: árbol Git recursivo del HEAD c5612a7; README.txt y M1–M10 según auditorías existentes. No se modificó contenido funcional.
+- Limitación de investigación: en esta sesión no hay canal de búsqueda web externa disponible; no se inventan fuentes técnicas, compatibilidades ni especificaciones OEM. Las tareas de iconos requieren recuperar los PNG originales.

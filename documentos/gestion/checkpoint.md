@@ -1145,3 +1145,12 @@
 - M10 solo tiene tres fichas breves de fabricantes; no desarrolla IBS, gestión energética, IPDM E/R ni ZNA/Mitsubishi específicos. M5 contiene multímetro y una mención genérica a scanner; no explica OBD-II/SCAN-03/apps.
 - No aparecen SCAN-03, Torque ni EOBD Facile. No se afirma compatibilidad.
 - Búsqueda externa no disponible; investigación OEM/manual de adaptador pendiente. Sin contenido técnico nuevo.
+
+
+### MAN-CP-MAN-UX097-REGISTRATION — iconos, notas y control documental
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit de inicio: `c5612a784b3b8c2552e9241015b3c6c797f77ffc`.
+- Se registran cuatro tareas: MAN-UX-IMG-LOCK-001, MAN-UX-INDICATORS-001, MAN-UX-WARN-CLASS-002 y MAN-UX-DOC-CONTROL-001.
+- Requisitos adicionales: iconos pequeños inline para cerrar/abrir seguros; uso contextual de testigo de motor/EPC; distinción semántica entre nota importante y advertencia por riesgo; control documental al final con exactamente cuatro versiones 1.0/1.5/1.6/1.7.
+- Auditoría inicial del árbol: `m7_sleep_mode_locks.webp` y `m7_testigo_motor.webp` existen; los archivos `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` aún no existen en el HEAD consultado. No se inventan ni se convierten los recursos faltantes.
+- Se conserva la implementación previa de altura de imágenes (260px) y warning-icon (30px) como base, con QA visual pendiente. MAN-UX-IMG-FLOW-003 conserva validación contextual pendiente.
+- No se modificó HTML/CSS/JS ni assets en este commit. Próximo: completar auditoría contextual de MAN-UX-IMG-FLOW-003/HEIGHT-002 y verificar disponibilidad de PNG originales antes de integrar iconos. MAN-UX-DOC-CONTROL-001 requiere auditoría de M1/M10/TOC antes de mover el bloque.

@@ -1,0 +1,51 @@
+# Plan de implementación UX097 — iconos, advertencias y control documental
+
+Fecha: 2026-12-02
+Rama: `redesign/manual-ux-2026-11-30`
+Checkpoint de inicio: MAN-CP-MAN-UX097-REGISTRATION
+
+## Alcance
+Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo antes de cualquier modificación funcional.
+
+### MAN-UX-IMG-LOCK-001 — controles de seguros
+- Confirmar disponibilidad, formato, dimensiones, transparencia y SHA-256 de los PNG originales de cierre y apertura.
+- Mapear todas las instrucciones del manual que indiquen pulsar cierre/apertura del control remoto.
+- Integrar el icono correcto en línea con el texto, con tamaño compacto y proporción conservada.
+- Si los PNG no están disponibles, mantener la tarea bloqueada sin recrearlos ni sustituirlos por el WebP de conjunto.
+
+### MAN-UX-INDICATORS-001 — testigo de motor y EPC
+- Inventariar menciones y contexto en M1–M10.
+- Diferenciar check-engine de EPC y de otros testigos específicos.
+- Reutilizar recursos existentes únicamente cuando el significado visual corresponda; crear o integrar recursos OEM solo con fuente/licencia.
+
+### MAN-UX-WARN-CLASS-002 — semántica de notas
+- Revisar cada nota informativa/precaución/advertencia/peligro.
+- Usar warning_icon.png para «Nota importante» y warning_icon1.png para riesgos cuya omisión pueda causar falla, daño o riesgo.
+- Justificar cada clasificación por consecuencia técnica; no cambiar instrucciones subyacentes sin fuente/aprobación.
+
+### MAN-UX-DOC-CONTROL-001 — historial al final
+- Auditar ubicación actual, IDs, TOC, enlaces y dependencia de navegación.
+- Trasladar el bloque al final del manual con exactamente cuatro registros: 1.0 PDF, 1.5 web, 1.6 rediseño web y 1.7 expansión web.
+- No inventar fechas, responsables, aprobaciones ni versiones adicionales.
+
+## Secuencia
+1. Completar auditoría de imagen-flow/altura ya implementadas y QA estático disponible.
+2. Auditar M7 y todas las menciones a cierre/apertura/testigos/EPC; verificar recursos originales.
+3. Auditar todas las notas y su clasificación por riesgo.
+4. Auditar control documental y navegación antes de reubicar.
+5. Para cada cambio: respaldo exacto, cambio mínimo, comparación inversa, Code Review, pruebas estáticas y QA navegador si el entorno autorizado está disponible.
+6. Actualizar Tareas_activas_7.md, Auditoría.md, CHANGESLOGS.md y checkpoint.md en cada commit.
+
+## Restricciones y limitaciones
+- No modificar `main`.
+- No fabricar archivos de imagen ni inferir equivalencias EPC/check-engine.
+- No modificar procedimientos eléctricos/vehiculares sensibles sin fuente OEM y aprobación técnica.
+- No declarar QA visual/browser si no se ejecuta.
+- La búsqueda web externa no está disponible en esta sesión; documentar esta limitación y no inventar referencias.
+
+## Criterios de aceptación
+- Iconos de seguros correctos, pequeños, inline, sin deformación ni interrupción del texto.
+- Testigos usados solo en contexto semántico correcto.
+- Todas las notas clasificadas y justificadas; icono coherente con nivel de riesgo.
+- Control documental al final, cuatro registros exactos y navegación funcional.
+- Diff acotado, revisión favorable, pruebas reproducibles y checkpoint actualizado.

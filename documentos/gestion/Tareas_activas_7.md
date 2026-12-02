@@ -525,3 +525,40 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Requisitos de investigación:** confirmar número de modelo/revisión del SCAN-03, radio Bluetooth clásico/BLE/Wi-Fi, perfil/protocolo, app y sistema operativo. Distinguir lectura, registro y borrado de DTC; explicar freeze frame/readiness y advertir que borrar códigos no repara la causa.
 - **Investigación externa:** no hay búsqueda web externa disponible en esta sesión; no se afirma compatibilidad de SCAN-03 con Torque/EOBD Facile ni se inventan pasos de conexión.
 - **Estado:** auditoría interna completada; manual del fabricante y documentación oficial de apps pendientes.
+
+
+## MAN-UX-IMG-LOCK-001 — iconos pequeños de cierre y apertura de seguros
+- **Fase:** auditoría e integración editorial de iconos de controles del vehículo.
+- **Estado:** registrada; auditoría específica e integración pendientes.
+- **Recursos indicados:** `assets/images/m7_sleep_mode_locks.png` (botón de cierre) y `assets/images/m7_sleep_mode_unlocks.png` (botón de apertura). En el HEAD actual solo existe `m7_sleep_mode_locks.webp`; los dos PNG solicitados aún no aparecen en el árbol de la rama.
+- **Alcance:** sustituir el recurso anterior por los dos iconos individuales; insertarlos junto a cada mención explícita a pulsar cierre/apertura en el control remoto, incluyendo M7 §16 y otras ubicaciones equivalentes verificadas.
+- **Diseño:** iconos inline pequeños, proporción preservada, alineación vertical armónica con la línea de texto, sin alterar altura de línea ni deformar párrafos; responsive.
+- **Restricciones:** no inventar ni reconstruir los PNG; no insertar un icono de cierre en instrucciones de apertura ni viceversa; no alterar procedimientos técnicos.
+- **Criterios:** archivos fuente disponibles y verificados; todas las menciones mapeadas; referencias correctas; alt contextual; CSS específico solo si es necesario; diff mínimo, comparación inversa, Code Review y pruebas responsive.
+- **Dependencia:** incorporar/recuperar los dos PNG originales antes de integración. Plan UX097.
+
+## MAN-UX-INDICATORS-001 — uso contextual de testigo de motor y EPC
+- **Fase:** auditoría visual y semántica de indicadores del tablero.
+- **Estado:** registrada; inventario contextual pendiente.
+- **Alcance:** revisar las menciones a testigo de motor, avería del motor y EPC en M1–M10; reutilizar los recursos existentes solo cuando el significado y el contexto coincidan.
+- **Recursos conocidos:** `assets/images/m7_testigo_motor.webp` ya existe y está integrado en M7 como ejemplo. No se localizó todavía un asset EPC dedicado en el inventario de nombres del HEAD.
+- **Restricciones:** no presentar el testigo como universal; no inferir que EPC y check-engine son equivalentes; indicar variación por fabricante/modelo cuando corresponda; no crear iconos OEM sin fuente/licencia.
+- **Criterios:** matriz mención→indicador→asset→ubicación; alt y notas referenciales; evitar duplicados; respaldo y revisión antes de editar. Plan UX097.
+
+## MAN-UX-WARN-CLASS-002 — revisión global de notas importantes frente a advertencias
+- **Fase:** auditoría de clasificación semántica y riesgo.
+- **Estado:** registrada; revisión ampliada pendiente.
+- **Requisito:** `warning_icon.png` identifica «Nota importante» (observación relevante); `warning_icon1.png` identifica «Precaución/Advertencia/Peligro» cuando ignorarla pueda causar una falla, daño al vehículo, riesgo de seguridad o consecuencia operativa significativa.
+- **Alcance:** revisar cada nota de M1–M10 y clasificarla por consecuencia técnica, no solo por su título actual. Corregir etiqueta/icono cuando la semántica no coincida; conservar las observaciones que no constituyan advertencia.
+- **Criterios:** inventario completo con justificación breve de riesgo, 100% de notas clasificadas, referencias de icono correctas, texto técnico preservado salvo aprobación, revisión estática y QA visual. No asumir que la tarea previa MAN-UX-WARN-ICONS-001 cubrió notas fuera de sus 12 bloques.
+
+## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
+- **Fase:** auditoría y reubicación de control de versiones.
+- **Estado:** registrada; auditoría de ubicación y anchors pendiente.
+- **Alcance:** ubicar el bloque de control documental al final del manual, conservando la estructura de diez módulos y la navegación existente cuando sea posible.
+- **Registros permitidos (exactamente cuatro):**
+  1. **Versión 1.0 — Documento PDF:** creación del manual, presaberes, herramientas, diagramas de relés, recepción, revisión, instalación y entrega del vehículo.
+  2. **Versión 1.5 — Versión web:** modulación, instrucciones, soluciones de problemas y conceptos de electrónica automotriz.
+  3. **Versión 1.6 — Rediseño web:** reestructuración y expansión de conceptos e instrucciones.
+  4. **Versión 1.7 — Expansión web:** implementación del uso de herramientas y estrategias para encontrar bloqueos y aperturas.
+- **Restricciones:** no añadir versiones, fechas, autores, aprobaciones o cambios no suministrados; conservar solo estos cuatro registros; no eliminar otros controles requeridos sin auditar dependencias. Verificar anchors, TOC y pareja acordeón/panel. Plan UX097.
