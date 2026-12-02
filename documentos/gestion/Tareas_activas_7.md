@@ -150,3 +150,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **No solicitar nuevamente:** Parte I image14 tiene cobertura identificada; image13 se excluyó por marca de agua y M5 ya tiene SVG original; imágenes integradas en M3/M5/M7 se reutilizan.
 - **Plan:** documentos/gestion/Plan_implementacion_UX073.md.
 - **Siguiente:** continuar con el cotejo visual y técnico de los recursos listados, sin publicar diagramas eléctricos no validados por modelo/OEM.
+
+
+### Cierre de implementación MAN-UX-IMG-RECOVERY-002
+- **Estado:** documentación y script local añadidos; revisión estática completada; prueba local pendiente.
+- El extractor procesa PDF/DOCX, conserva formatos especiales, soporta el CRC histórico de los DOCX y recorre párrafos en tablas.
+- La lista identifica las imágenes de cotejo pendientes, incluye enlaces a las fuentes y nombres exactos de entrega.
+- Actions de extracción de referencia 46874465522: SUCCESS; 549 filas; 0 errores bloqueantes.
+- **Próximo:** continuar con la inspección visual de los medios de Parte V y el recurso GV300W de Parte I. Los esquemas eléctricos permanecen sujetos a validación OEM.
