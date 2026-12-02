@@ -766,3 +766,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Tras corregir el reproductor M7, se inspeccionaron M1–M10: todos los div están balanceados; no se detectó div dentro de p; la pila de etiquetas queda vacía y no hay IDs duplicados.
 - Conteos div apertura/cierre: M1 12/12, M2 47/47, M3 62/62, M4 39/39, M5 61/61, M6 19/19, M7 36/36, M8 12/12, M9 11/11, M10 15/15.
 - PASS estático dentro del alcance de anidación básica; no equivale a validación HTML5 ni a QA visual/teclado/lector de pantalla.
+
+
+### Reconciliación de MAN-UX-WARN-ICONS-001 — inventario vigente (2026-12-02)
+- **Estado:** clasificación e implementación estática vigentes; QA visual de navegador pendiente.
+- El recuento histórico de 12 bloques quedó desactualizado tras incorporaciones posteriores en M2, M5, M6 y M8. El barrido actual de M1–M10 encuentra **17** bloques con icono de advertencia: **13** con `warning_icon1.png` (precaución/peligro) y **4** con `warning_icon.png` (nota importante).
+- Distribución actual por módulo: M1 1 nota; M2 3 precauciones; M3 1 precaución + 2 notas; M4 1 precaución; M5 4 precauciones + 1 nota; M6 1 precaución; M7 1 precaución; M8 1 precaución; M9 1 precaución; M10 0.
+- La inspección de contexto confirma que los bloques añadidos posteriormente en M6 y M8 son precauciones operativas; los bloques adicionales de M2/M5 también advierten sobre alimentación/conexiones, medición eléctrica, airbags o desconexión de batería. No se cambió texto técnico.
+- **Hallazgo de seguridad separado:** M2 conserva una recomendación de eliminar un conector defectuoso y realizar conexiones directas. El icono rojo solo clasifica el riesgo; no valida el procedimiento. Mantenerlo bajo MAN-SRC-011-P para revisión técnica/OEM; no modificarlo en esta tarea.
+- Sin cambios de HTML, CSS ni assets en esta reconciliación. Conteo y distribución confirmados por lectura de los diez módulos.
