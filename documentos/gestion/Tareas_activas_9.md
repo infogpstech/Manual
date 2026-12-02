@@ -71,3 +71,11 @@
 - **M7:** 22 encabezados/12 imágenes. Sin títulos duplicados; un alt vacío es icono decorativo. Candidato a cotejo visual: `m7_sleep_mode_locks.png` y `m7_sleep_mode_locks.webp`; conservar ambos hasta inspección de binarios. Mockup responsive en `documentos/gestion/mockups/mockup_editorial_m7.html` (commit `51fbfbf374b47451244610cc98be1dd4bce172ce`).
 - **M4:** corrección de frase repetida en §4.3 y mockup responsive `documentos/gestion/mockups/mockup_editorial_m4.html`.
 - QA de navegador real, comparación de imágenes y contraste continúan pendientes.
+
+
+
+### Continuidad de auditoría y mockups — M8, M9 y M10
+- **M8:** 9 encabezados/1 imagen; sin títulos repetidos; icono decorativo de advertencia. Mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m8.html`.
+- **M9:** 4 encabezados/1 imagen; sin títulos repetidos; icono decorativo de alto voltaje. «Caso 1» en Experiencia de Campo no tiene desarrollo adicional en el bloque visible; queda pendiente confirmar si debe completarse con un caso verificado. Mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m9.html`.
+- **M10:** 4 encabezados/0 imágenes; se retiraron dos H3 que repetían los títulos de los acordeones de Glosario y Control documental. Mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m10.html`.
+- **Estado:** auditoría estructural y mockups M1–M10 creados. Pendientes QA visual en navegador, inspección de binarios y revisión semántica fina de cada sección.
