@@ -157,4 +157,4 @@
 
 
 /* MAN-UX-IMG-FLOW-003 — diagramas horizontales y figuras sin dimensiones */
-.img-container.figure-block-horizontal,.img-container.figure-block-unknown{clear:both;float:none;width:100%;max-width:100%;margin:18px auto;text-align:center}
+.img-container.figure-block-horizontal,.img-container.figure-block-unknown,.img-container.figure-block-context{clear:both;float:none;width:100%;max-width:100%;margin:18px auto;text-align:center}

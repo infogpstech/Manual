@@ -372,6 +372,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Respaldo exacto previo JS: `04021c128187bb7d2a619d5e628af8f6432af02c`; CSS: `e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f`. Ambos creados desde el contenido íntegro auditado.
 - No se modifican HTML ni recursos. Implementación pendiente de prueba estática, revisión de diff y QA navegador.
 
+
+### Resultado de corrección contextual MAN-UX-IMG-FLOW-003
+- image-layout.js procesa solo figuras hijas de `.text-block`; las figuras directas de `.panel` quedan en flujo de bloque.
+- Las figuras cuadradas/verticales solo flotan cuando están entre dos párrafos hermanos del mismo text-block. Si el contexto inmediato es un heading u otro elemento, usan `.figure-block-context` y se muestran como bloque.
+- Horizontales siguen como bloque; dimensiones desconocidas como bloque seguro; grupos consecutivos mantienen `.image-sequence`.
+- CSS añade `.figure-block-context` al selector de bloque; altura 260px, ancho automático, warning-icon 30px y media queries existentes se conservan.
+- Pruebas de invariantes estáticas PASS. Pendiente Node/browser real y QA visual responsive.
+
 ## MAN-UX-STRUCTURE-004 — orden lógico y pedagógico del manual
 - **Fase:** UX096.
 - **Estado:** glosario reubicado al final de M10; auditoría global del orden pedagógico y QA de navegación pendientes.

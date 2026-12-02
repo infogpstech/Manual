@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const parents = document.querySelectorAll(".panel, .text-block");
+  const parents = document.querySelectorAll(".text-block");
 
   const readImageRatio = image => new Promise(resolve => {
     const read = () => {
@@ -55,14 +55,21 @@ document.addEventListener("DOMContentLoaded", () => {
       const ratio = image ? await readImageRatio(image) : null;
       figure.classList.remove("figure-float", "figure-float-left", "figure-float-right", "figure-block-horizontal", "figure-block-unknown");
 
-      if (ratio !== null && ratio < 1.25) {
+      const previous = figure.previousElementSibling;
+      const next = figure.nextElementSibling;
+      const paragraphContext = previous && next &&
+        previous.tagName === "P" && next.tagName === "P";
+
+      if (ratio !== null && ratio < 1.25 && paragraphContext) {
         const side = parent.dataset.figureSide || "left";
         figure.classList.add("figure-float", side === "left" ? "figure-float-left" : "figure-float-right");
         parent.dataset.figureSide = side === "left" ? "right" : "left";
-      } else if (ratio !== null) {
+      } else if (ratio !== null && ratio >= 1.25) {
         figure.classList.add("figure-block-horizontal");
-      } else {
+      } else if (ratio === null) {
         figure.classList.add("figure-block-unknown");
+      } else {
+        figure.classList.add("figure-block-context");
       }
 
       figure.dataset.imageLayoutProcessed = "true";

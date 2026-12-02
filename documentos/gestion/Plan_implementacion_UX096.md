@@ -158,3 +158,9 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Diseño: procesar solo `.text-block`; float únicamente si figura tiene hermanos `p` antes y después; panel-level, headings y grupos se renderizan en bloque/secuencia.
 - Mantener altura 260px, ancho auto, proporción, warning-icon 30px y reglas responsive existentes.
 - Respaldo JS 04021c128187bb7d2a619d5e628af8f6432af02c; CSS e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f.
+
+
+## Resultado parcial MAN-UX-IMG-FLOW-003 — corrección contextual
+- Selector limitado a `.text-block`; floats solo entre párrafos hermanos; panel-level y contextos ambiguos en bloque.
+- Se preservan grupos consecutivos, horizontales, dimensiones desconocidas, altura 260px, warning-icon 30px y reglas responsive.
+- Diff funcional limitado a image-layout.js y style.css. QA visual navegador pendiente.

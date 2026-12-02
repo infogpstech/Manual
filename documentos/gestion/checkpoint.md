@@ -1181,3 +1181,12 @@
 - Corrección definida: float solo en figuras dentro de text-block y entre párrafos hermanos; panel-level y contextos ambiguos se muestran en bloque; secuencias consecutivas permanecen agrupadas.
 - Respaldos exactos JS/CSS: `04021c128187bb7d2a619d5e628af8f6432af02c` / `e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f`. Sin cambios de código en este commit.
 - Próximo: implementar guardas contextuales y probar con DOM simulado, sintaxis JS, diff y CSS; QA real responsive pendiente.
+
+
+### MAN-CP-MAN-UX-IMG-FLOW-003-IMPLEMENT — flotación contextual
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Auditoría previa: commit `a96734d5ce08961077441dce1e49626f24123dad`.
+- Se limita el procesamiento automático a `.text-block`; imágenes directas de `.panel` permanecen en bloque.
+- Float solo para imágenes cuadradas/verticales entre párrafos hermanos. Figuras seguidas de headings u otros elementos usan bloque; horizontales/desconocidas conservan sus clases de bloque; grupos consecutivos siguen como secuencias.
+- CSS agrega `.figure-block-context` a la regla de bloque; 260px de altura, ancho auto, warning-icon 30px y breakpoints no cambian.
+- Respaldos exactos previos JS/CSS: `04021c128187bb7d2a619d5e628af8f6432af02c` / `e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f`.
+- Pruebas de invariantes estáticas PASS. Pendiente ejecutar Node check/harness y QA visual en navegador desktop/tablet/móvil.

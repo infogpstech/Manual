@@ -3723,3 +3723,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se define como corrección segura: automatizar solo figuras internas de `.text-block`; aplicar float únicamente cuando el contenedor está entre párrafos hermanos del mismo bloque; imágenes directas del panel, figuras junto a headings y grupos consecutivos se mantienen como bloques/secuencias.
 - Se conservan 260px de altura uniforme, ancho automático, proporción y warning-icon 30×30px. No se cambian imágenes ni orden DOM.
 - Respaldo exacto JS: 04021c128187bb7d2a619d5e628af8f6432af02c; CSS: e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f. Sin cambios de código en esta fase.
+
+
+### MAN-UX-IMG-FLOW-003 — resultado de corrección contextual
+- image-layout.js ahora procesa únicamente `.text-block`; las figuras directas de `.panel` no reciben float automático.
+- Float reservado a imágenes cuadradas/verticales entre dos párrafos hermanos; heading/otros contextos se muestran como bloque mediante `.figure-block-context`.
+- Se conservan grupos consecutivos como secuencias, horizontales como bloque y dimensiones desconocidas como bloque seguro.
+- CSS agrega una sola clase al selector de bloque. Altura 260px, ancho auto, object-fit contain, warning-icon 30px y breakpoints preservados.
+- Diff limitado a image-layout.js y style.css; sin cambios HTML, recursos, contenido ni orden DOM. Pruebas estáticas de invariantes PASS; QA navegador pendiente.

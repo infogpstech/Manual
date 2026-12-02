@@ -966,3 +966,6 @@
 
 
 | 2026-12-02 | assets/js/image-layout.js, assets/css/style.css (solo auditoría), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003-CONTEXT-AUDIT | Se detecta que figuras directas del panel pueden flotar junto a bloques de texto no relacionados y que el algoritmo no comprueba headings vecinos. Se define flotación contextual solo entre párrafos del mismo text-block. Respaldos exactos creados; sin cambios funcionales. |
+
+
+| 2026-12-02 | assets/js/image-layout.js, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003-IMPLEMENT | La distribución de figuras se limita a contextos seguros: solo floats entre párrafos del mismo text-block; figuras directas del panel y las seguidas de headings permanecen en bloque. Se conservan altura, warning-icon, secuencias y responsive. QA navegador pendiente. |
