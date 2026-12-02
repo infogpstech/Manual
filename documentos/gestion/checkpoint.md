@@ -901,3 +901,9 @@
 - Matriz actualizada. Recuperación editorial segura completada; valores de medición, batería, fusibles, relés, cortes y procedimientos OEM permanecen bloqueados. QA de navegador pendiente.
 - MAN-SRC-011-G completada en alcance editorial seguro.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-G-COMMIT — referencia de recuperación M8–M10
+- Actualización de matriz y tareas: commit 52d9ea427440375a02bf9984a79b0e89d0a1b113.
+- MAN-SRC-011-G queda completada para el alcance editorial seguro M8/M9/M10.
+- Permanecen bloqueados procedimientos eléctricos detallados, valores de medición, batería, fusibles, relés, cortes y especificaciones OEM.
+- Siguiente bloque de continuidad: revisar las dependencias técnicas pendientes de MAN-SRC-011-E y mantener la auditoría de Partes IV–VI abierta.
