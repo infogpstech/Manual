@@ -947,3 +947,11 @@
 - Los 33 medios de Parte II quedan inspeccionados; M5 mantiene pendientes de contenido no técnico (Otras Herramientas, Otros materiales, checklist logístico) y bloqueos de medición/probador.
 - No se modifica M5 hasta completar la auditoría global.
 - Siguiente: continuar cotejo de Parte I modelos/pinouts y revisar medios pendientes de Parte V con dependencia OEM/licencia.
+
+### MAN-CP-MAN-SRC-011-A-MASTER-CLOSE — comparación PDF/DOCX
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: c09c10be574a9503c3f3255903447b1de5eea295.
+- Se comparan PDF blob 2fb4f9e24421a53108803d5e1a4c140c560a8def y siete DOCX de documentos/fuentes.
+- Resultado: compilación relacionada, pero no copia textual completa/idéntica. DOCX VII contiene diagnóstico ampliado de consumo parasitario y prueba A/B que no aparecen en PDF; PDF p.109/impresa 34 sí conserva parte de batería interna.
+- Matriz actualizada. No se designa una fuente normativa sin confirmación del responsable y no se elimina/sustituye ninguna fuente.
+- MAN-SRC-011-A-MASTER queda completada en fase de comparación; jerarquía normativa de contenido permanece pendiente.
+- Commit de actualización: se registra en checkpoint documental siguiente.

@@ -1641,3 +1641,19 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | Parte II image9 — cinta/fajillas/cinta doble cara | Sin checklist asociado | **Pendiente** | Integrar como materiales solo tras revisar uso, compatibilidad y necesidad por orden. |
 
 **Medios revisados:** 33 (28 raster y 5 WDP/WMF/EMF convertidos para inspección). Duplicados visuales y equivalencias ya registradas se preservan; no se crean assets duplicados. No se modificó M5 durante la auditoría.
+
+
+
+### MAN-SRC-011-A-MASTER — procedencia y diferencias de fuentes (2026-12-02)
+| Fuente | Identificador | Evidencia | Resultado |
+|---|---|---|---|
+| Manual Borrador.pdf | blob 2fb4f9e24421a53108803d5e1a4c140c560a8def; 13,957,866 bytes; 115 páginas | Incluye revisión por falla y batería interna en PDF p.109 (impresa 34) | Compilación relacionada; no contiene todo el diagnóstico ampliado de DOCX VII. |
+| Parte I DOCX | blob 49f85292df0ae2eabe6e7ec538f9025ef462ce84 | Solapamiento sustancial con PDF; no se declara revisión aprobada independiente | Fuente fragmentada. |
+| Parte II DOCX | blob ca4b40a7f713224b93b77fc8923445afa6a94cf0 | Solapamiento sustancial con PDF; contiene medios/tablas específicos | Fuente fragmentada. |
+| Parte III DOCX | blob 3d1e74284d2afffedefe45fd91a540a8b7f69047 | Solapamiento sustancial con PDF; contiene contenido y medios de recepción/instalación | Fuente fragmentada. |
+| Parte IV DOCX | blob 8cd3a2a4a845585b8d93b209df58bc72fbb9642e | Solapamiento sustancial con PDF; procedimientos de empalme/relés | Fuente fragmentada. |
+| Parte V DOCX | blob 74d3f58116a5b4f46ab42037edec2c91a651e80c | Solapamiento sustancial con PDF; Push Start/bomba/ignición | Fuente fragmentada. |
+| Parte VI DOCX | blob 804fab4a4f43d580b198a750d0370ade2522cfed | Solapamiento sustancial con PDF; alimentación, IGN, seguros y periféricos | Fuente fragmentada. |
+| Parte VII DOCX | blob a1804cb21d53d25f32bb5affb9dc0c79935a5c12 | Incluye diagnóstico ampliado de consumo parasitario, comparación GPS conectado/desconectado, tiempos de reposo y batería/alternador; estos términos/secciones no aparecen en PDF | Diferencia material de versión/contenido confirmada. |
+
+**Decisión:** la confirmación de que el PDF es una compilación no demuestra que sea una copia textual completa o de la misma revisión que los DOCX actuales. No se designa una fuente normativa de contenido hasta que el responsable confirme revisión/fecha maestra. No eliminar ni sustituir archivos fuente.

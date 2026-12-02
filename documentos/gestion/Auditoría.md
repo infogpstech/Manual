@@ -3441,3 +3441,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - El criterio ±0,60 mA y la prueba comparativa del DOCX VII no aparecen en el PDF. Esta diferencia afecta la trazabilidad y la aprobación técnica.
 - Se conservan ambas fuentes; no se determina cuál es normativa ni se reemplaza una por otra sin confirmación del responsable.
 - Blobs: PDF 2fb4f9e24421a53108803d5e1a4c140c560a8def; DOCX VII a1804cb21d53d25f32bb5affb9dc0c79935a5c12. Partes I–VI también identificadas en Tareas_activas_2.md.
+
+### MAN-SRC-011-A-MASTER — conclusión de comparación de fuentes
+- El PDF de 115 páginas es una compilación relacionada con las siete partes DOCX, pero la comparación revela diferencias de contenido/versiones.
+- La diferencia más significativa está en Parte VII: el DOCX contiene diagnóstico ampliado de consumo parasitario y prueba comparativa con GPS conectado/desconectado, ausentes del texto PDF; el PDF conserva parte de batería interna.
+- No puede determinarse cuál es la revisión aprobada solo por la comparación. Se requiere confirmación del responsable; ambas fuentes se conservan.

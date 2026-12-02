@@ -161,3 +161,8 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Resultado:** el PDF no puede tratarse como copia textual completa de los siete DOCX. No se determina automáticamente cuál es más reciente o aprobada; se requiere designación del responsable.
 - **Restricción:** conservar ambos, registrar diferencias y no borrar/reemplazar fuente. No usar un contenido exclusivo de DOCX VII como normativo hasta confirmación.
 - **Plan:** documentos/gestion/Plan_implementacion_UX089.md.
+
+### Resultado MAN-SRC-011-A-MASTER — comparación de fuentes
+- Comparación textual/estructural completada: el PDF de 115 páginas y los siete DOCX tienen amplio solapamiento, pero no son idénticos.
+- Diferencia material: DOCX VII contiene diagnóstico ampliado de consumo parasitario y prueba A/B GPS conectado/desconectado, ausentes del PDF. PDF p.109/impresa 34 incluye parte de batería interna.
+- **Estado:** comparación completada; designación de fuente maestra aprobada pendiente del responsable. No se elimina ni sustituye ninguna fuente.

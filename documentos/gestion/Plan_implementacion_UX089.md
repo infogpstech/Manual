@@ -22,3 +22,8 @@ Las fuentes están relacionadas, pero no son idénticas. No se puede inferir cu�
 
 ## Siguiente
 Solicitar designación de la fuente maestra aprobada (PDF, DOCX individuales o una revisión concreta) y, si procede, fecha/revisión. Después, continuar la matriz de trazabilidad con esa jerarquía.
+
+## Resultado
+- La matriz registra blobs, tamaño y diferencia material de Parte VII.
+- Comparación PDF/DOCX completada; jerarquía normativa queda pendiente de confirmación del responsable.
+- Se conservan todas las fuentes.
