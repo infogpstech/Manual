@@ -1583,3 +1583,13 @@
 - Inventario: 116 img en M1–M10; 17 advertencias, 2 iconos remotos, 97 imágenes editoriales; sin estilos inline en las imágenes de los módulos.
 - Revisión estática y diff: PASS; code review sin bloqueantes. Respaldo temporal eliminado tras comparación.
 - **Pendiente:** QA visual real en desktop/tablet/móvil y comprobación de dimensiones calculadas en navegador. No declarar esta validación como completada.
+
+
+### MAN-CP-MAN-SRC-011-O-COMMIT — matriz de trazabilidad sincronizada
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de matriz: `51524729d0e305ef049fa989d49911a9d170a6f6`.
+- Se añadió al final de `Matriz_trazabilidad_fuentes_web.md` el estado de M1 §1.3, M2 §2.3, M3 recepción, M4 tendido/registro, M6 desmontaje/higiene y M8 fallas/reclamos.
+- La actualización preserva el historial y distingue cobertura editorial de validación OEM/técnica. No modifica HTML/CSS/JS/assets.
+- Auditoría: `d7d25f13b0faaa7160103a26fb714a9dfce9ca51`; tarea: `74a0640220c09fb91a0dadfebb3faaacb967f2c8`; changelog: `28285198a96cbb15f8a75fe82497edb10554239d`.
+- Revisión documental: sin incidencias bloqueantes detectadas. Pendientes: cotejo editorial global y QA visual/navegación real; las tareas OEM/P0 permanecen bloqueadas.
+- Siguiente: continuar con una tarea independiente que no requiera validar procedimientos eléctricos ni fuentes OEM.
