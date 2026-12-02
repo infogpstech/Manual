@@ -1115,3 +1115,10 @@
 - Respaldo previo: `5beacc69ea5b95b3ecdf711072b02d26f83d2f7d`.
 - QA estática: cambio de texto único; no se alteraron los IDs ni el vínculo accesible.
 - Commit: `5345edbc8c848988c9ddea78518e493a9a6dfeb3`.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: continuidad M1/M2
+- M1 `modulos/modulo1.html`: H2 inicial actualizado a «Propósito del manual», conservando ID y relación ARIA. Mockup responsive agregado en `documentos/gestion/mockups/mockup_editorial_m1.html`.
+- M2 `modulos/modulo2.html`: barrido estático sin cambios de código; 13 encabezados, 18 imágenes, sin títulos duplicados detectados. Tres alt vacíos pertenecen a iconos de advertencia decorativos.
+- QA visual real desktop/móvil sigue pendiente; no se declara validación de navegador.
