@@ -1,0 +1,214 @@
+#!/usr/bin/env python3
+"""Extrae imágenes de PDF y DOCX desde una carpeta local, sin modificar las fuentes.
+
+Uso:
+  python extraer_imagenes_fuentes_local.py
+  python extraer_imagenes_fuentes_local.py --carpeta "/ruta/a/documentos"
+  python extraer_imagenes_fuentes_local.py --carpeta . --salida ./imagenes_extraidas
+
+Dependencia para PDF: pymupdf (pip install pymupdf).
+DOCX se procesa con la biblioteca estándar de Python.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import re
+import sys
+import zipfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+try:
+    import pymupdf
+except ImportError:
+    pymupdf = None
+
+NS = {
+    "w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+    "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+    "v": "urn:schemas-microsoft-com:vml",
+    "rel": "http://schemas.openxmlformats.org/package/2006/relationships",
+}
+FIELDS = ["documento", "tipo", "pagina", "parrafo", "contexto", "archivo_salida",
+          "formato", "bytes", "sha256", "estado"]
+
+
+def slug(value: str) -> str:
+    value = re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("._")
+    return value or "documento"
+
+
+def sha(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def clean(value: str) -> str:
+    return " ".join((value or "").replace("\t", " ").replace("\n", " ").split())
+
+
+def write_media(folder: Path, name: str, data: bytes) -> Path:
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / name
+    if target.exists() and sha(target.read_bytes()) != sha(data):
+        target = folder / f"{target.stem}_{sha(data)[:8]}{target.suffix}"
+    target.write_bytes(data)
+    return target
+
+
+def add_row(rows, source, kind, page, paragraph, context, target, state):
+    data = target.read_bytes() if target and target.exists() else b""
+    rows.append({
+        "documento": source, "tipo": kind, "pagina": page, "parrafo": paragraph,
+        "contexto": context, "archivo_salida": str(target) if target else "",
+        "formato": target.suffix.lower().lstrip(".") if target else "",
+        "bytes": len(data) if data else "", "sha256": sha(data) if data else "",
+        "estado": state,
+    })
+
+
+def extract_pdf(path: Path, out: Path, rows):
+    if pymupdf is None:
+        raise RuntimeError("Para extraer PDF instala PyMuPDF: python -m pip install pymupdf")
+    doc = pymupdf.open(path)
+    folder = out / slug(path.stem)
+    for pidx, page in enumerate(doc, 1):
+        found = {}
+        for info in page.get_images(full=True):
+            xref = info[0]
+            smask = info[1] if len(info) > 1 else 0
+            if not xref or xref in found:
+                continue
+            try:
+                item = doc.extract_image(xref)
+                data, ext = item["image"], item.get("ext", "bin")
+                if smask:
+                    try:
+                        base = pymupdf.Pixmap(doc, xref)
+                        mask = pymupdf.Pixmap(doc, smask)
+                        data, ext = pymupdf.Pixmap(base, mask).tobytes("png"), "png"
+                    except Exception:
+                        pass
+                found[xref] = (data, ext)
+            except Exception as exc:
+                print(f"AVISO: {path.name}, página {pidx}, xref {xref}: {exc}")
+        try:
+            for info in page.get_image_info(xrefs=True):
+                xref = info.get("xref", 0)
+                if xref and xref not in found:
+                    item = doc.extract_image(xref)
+                    found[xref] = (item["image"], item.get("ext", "bin"))
+        except Exception:
+            pass
+
+        context = clean(page.get_text("text"))[:220]
+        if not found:
+            pix = page.get_pixmap(matrix=pymupdf.Matrix(2, 2), alpha=False)
+            target = write_media(folder, f"p{pidx:03d}_pagina_completa.png", pix.tobytes("png"))
+            add_row(rows, path.name, "PDF_PAGINA_RENDERIZADA", pidx, "", context,
+                    target, "RENDER_FALLBACK_REVISAR_SI_REQUIERE_RECORTE")
+            continue
+
+        for index, (xref, (data, ext)) in enumerate(sorted(found.items()), 1):
+            target = write_media(folder, f"p{pidx:03d}_img{index:02d}_xref{xref}.{ext}", data)
+            add_row(rows, path.name, "PDF_IMAGEN", pidx, "", context, target, "EXTRAIDA")
+
+
+def docx_contexts(archive: zipfile.ZipFile):
+    """Relaciona cada rId de imagen con índice de párrafo y texto cercano."""
+    try:
+        rel_root = ET.fromstring(archive.read("word/_rels/document.xml.rels"))
+        rels = {r.attrib["Id"]: r.attrib["Target"] for r in rel_root
+                if r.attrib.get("Id") and r.attrib.get("Target")}
+        root = ET.fromstring(archive.read("word/document.xml"))
+    except Exception:
+        return {}, {}
+    rel_to_context = {}
+    paragraphs = []
+    body = root.find("w:body", NS)
+    if body is None:
+        return rels, rel_to_context
+    pidx = 0
+    for node in list(body):
+        if node.tag.endswith("}p"):
+            pidx += 1
+            text = clean("".join(t.text or "" for t in node.findall(".//w:t", NS)))
+            paragraphs.append((pidx, text))
+            ids = []
+            for blip in node.findall(".//a:blip", NS):
+                rid = blip.attrib.get(f"{{{NS['r']}}}embed")
+                if rid: ids.append(rid)
+            for data in node.findall(".//v:imagedata", NS):
+                rid = data.attrib.get(f"{{{NS['r']}}}id")
+                if rid: ids.append(rid)
+            for rid in ids:
+                rel_to_context[rid] = (pidx, text)
+    return rels, rel_to_context
+
+
+def extract_docx(path: Path, out: Path, rows):
+    folder = out / slug(path.stem)
+    with zipfile.ZipFile(path) as archive:
+        rels, contexts = docx_contexts(archive)
+        media = sorted(n for n in archive.namelist()
+                       if n.startswith("word/media/") and not n.endswith("/"))
+        by_target = {v.replace("\\", "/"): k for k, v in rels.items()}
+        for index, member in enumerate(media, 1):
+            data = archive.read(member)
+            basename = Path(member).name
+            ext = Path(basename).suffix.lower() or ".bin"
+            rid = by_target.get(member.replace("word/", "", 1))
+            paragraph, context = contexts.get(rid, ("", "Contexto no resuelto; consultar documento fuente"))
+            target = write_media(folder, f"img{index:03d}_{basename}", data)
+            state = "EXTRAIDA"
+            if ext in (".wmf", ".emf", ".wdp"):
+                state = "EXTRAIDA_FORMATO_ESPECIAL_CONSERVADO"
+            add_row(rows, path.name, "DOCX_IMAGEN", "", paragraph, context,
+                    target, state)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Extrae imágenes PDF/DOCX en una carpeta local.")
+    parser.add_argument("--carpeta", type=Path, default=Path.cwd(),
+                        help="Carpeta que contiene los documentos (por defecto: carpeta actual).")
+    parser.add_argument("--salida", type=Path, default=None,
+                        help="Carpeta de salida (por defecto: <carpeta>/imagenes_extraidas).")
+    args = parser.parse_args()
+    source = args.carpeta.expanduser().resolve()
+    output = (args.salida.expanduser().resolve() if args.salida else source / "imagenes_extraidas")
+    if not source.is_dir():
+        parser.error(f"No existe la carpeta: {source}")
+    output.mkdir(parents=True, exist_ok=True)
+    rows = []
+    files = sorted(p for p in source.iterdir()
+                   if p.is_file() and p.suffix.lower() in (".pdf", ".docx"))
+    if not files:
+        print(f"No se encontraron PDF ni DOCX en: {source}")
+        return 0
+    for path in files:
+        try:
+            if path.suffix.lower() == ".pdf":
+                extract_pdf(path, output, rows)
+            else:
+                extract_docx(path, output, rows)
+            print(f"OK: {path.name}")
+        except Exception as exc:
+            print(f"ERROR: {path.name}: {type(exc).__name__}: {exc}", file=sys.stderr)
+            rows.append({"documento": path.name, "tipo": "ERROR", "pagina": "",
+                         "parrafo": "", "contexto": str(exc), "archivo_salida": "",
+                         "formato": "", "bytes": "", "sha256": "", "estado": "ERROR"})
+    report = output / "inventario_imagenes.tsv"
+    with report.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"\nFinalizado: {len(rows)} medios registrados.")
+    print(f"Carpeta de imágenes: {output}")
+    print(f"Inventario: {report}")
+    return 1 if any(r["estado"] == "ERROR" for r in rows) else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
