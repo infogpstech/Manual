@@ -87,7 +87,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-PARTV-IMG-006C — integrar iconos de cierre y testigo de motor en M7
 - **Fase:** integración editorial de recursos verificados de Parte V.
-- **Estado:** auditoría y respaldo completados; implementación pendiente.
+- **Estado:** integración estática, Actions y Pages completados; QA visual responsive pendiente.
 - **Fuentes:** Parte V image13.png (450×225; SHA-256 b01100d5f330dd39faa5d6d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0) y image14.png (1280×1024; SHA-256 3da6cbfde92a672a03ce04536e8ff1b7357a7dcc648601ac26315b3270a85010).
 - **Contexto confirmado por mapa:** image13 aparece en p98/p100 junto al bloqueo/desbloqueo con control remoto durante Sleep Mode; image14 aparece en p108 en consideraciones del corte a bomba, junto a advertencias/testigo de motor.
 - **Destino:** M7, bajo el procedimiento Central Lock/Sleep Mode y bajo el criterio de corte a bomba de combustible.
@@ -730,3 +730,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - El CSS conserva el selector específico para justificar la introducción del sidebar; no se detectó cambio en otros párrafos.
 - La verificación confirma estructura/numeración, no comportamiento de navegador. La secuencia M4 (arnés) → M5 (seguridad/herramientas) → M6 (desmontaje) merece decisión editorial antes de reordenar módulos o renumerar enlaces; no se realiza un cambio de arquitectura sin aprobación.
 - M6/M8 conservan las ampliaciones seguras desde Parte VII. QA visual real sigue pendiente.
+
+
+### Reconciliación MAN-UX-PARTV-IMG-006C — 2026-12-02
+- Se confirma que image13 e image14 ya están integradas en M7 mediante `m7_sleep_mode_locks.webp` y `m7_testigo_motor.webp`; el contexto y el alt text están documentados.
+- La ejecución Actions 46872428782 y Pages 46872549985 figura como SUCCESS en el registro previo.
+- La nueva tarea MAN-UX-IMG-LOCK-001 añade los dos PNG individuales de cierre/apertura junto a las instrucciones, sin sustituir el WebP de secuencia.
+- Estado funcional completado; queda QA visual responsive real.
