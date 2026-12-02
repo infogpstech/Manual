@@ -1336,3 +1336,10 @@
 - Commit funcional/documental registrado: `94970edcb278e3c2b405515f4a3c7a834753a89c`.
 - CSS añade una única clase `.remote-control-icon`: altura 24 px, ancho automático, proporción preservada, alineación vertical y fondo oscuro discreto para contraste.
 - No se modifican reglas globales ni estilos de otras imágenes.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-TASK
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional/documental registrado: `9f7fac8d9c80f9443b3f34e8945bde7c0d9d0052`.
+- Tareas_activas_7.md actualizada: implementación estática completada; QA visual responsive pendiente.
+- Pruebas estáticas PASS: dos referencias inline correctas, WebP preservado, CSS único, div balanceados e IDs únicos.
