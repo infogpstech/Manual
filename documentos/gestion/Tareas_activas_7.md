@@ -794,3 +794,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Se conserva el historial; se distingue cobertura editorial de aprobación técnica. Los procedimientos OEM, los derechos de medios y la QA visual siguen abiertos donde corresponde.
 - **Pruebas:** comparación por append (contenido histórico intacto); sin cambios de código ni assets; revisión de consistencia documental sin incidencias bloqueantes.
 - **Pendiente:** cotejo global de fuentes y QA visual/navegación en navegador real; no cerrar tareas OEM por esta actualización.
+
+
+## MAN-UX-STRUCTURE-004 — resolución de secuencia pedagógica (2026-12-02)
+- **Estado:** auditoría y decisión de alcance completadas; secuencia M1–M10 preservada; QA real de navegación pendiente.
+- **Resultado:** M3 ya introduce preparación de materiales/herramientas antes de M4; M5 desarrolla seguridad y uso de herramientas como referencia ampliada. M7 conserva su referencia a M9. M10 mantiene glosario §10.4 al final del contenido antes del control documental §10.5.
+- **Decisión:** no renumerar ni mover módulos/archivos en esta fase porque los números forman parte de títulos, rutas, anchors dinámicos y referencias cruzadas; no se encontró evidencia suficiente para justificar una migración que pueda romper enlaces.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX099.md`.
+- **Archivos auditados:** `index.html`, `assets/js/navigation.js`, M1–M10.
+- **Pendiente:** prueba en navegador de TOC, enlaces profundos, sidebar, teclado, retorno al índice y responsive. Si se solicita reordenar físicamente, preparar mapa de migración y pruebas integrales antes de tocar URLs/IDs.
+- **Cambios funcionales:** ninguno; no se modifican HTML, CSS, JS ni assets.
