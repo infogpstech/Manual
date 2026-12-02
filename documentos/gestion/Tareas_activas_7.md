@@ -217,3 +217,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se encontraron assets equivalentes exactos para los medios restantes. No se modificó código ni se publicaron nuevas figuras.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX078.md`.
 - **Siguiente:** validación de QR y verificación OEM por familia de diagramas antes de autorizar integración.
+
+
+## MAN-UX-PARTV-QR-010 — decodificar y verificar QR de Parte V
+- **Estado:** decodificación y trazabilidad completadas; publicación de enlaces bloqueada hasta verificar externamente disponibilidad, contenido y autorización.
+- Fuente: artifact 15596249451 / run 46871152142; medios originales image10, image11, image12 e image29; mapa de contexto DOCX con párrafos y SHA-256.
+- image10 (p69; SHA-256 `12a4bfbdf13946ebc4a16c73f81d3701da10bf319928144db7ed58324048f8aa`) → `https://www.youtube.com/watch?v=gukqmK_ywoU&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=6`. Contexto: comportamiento de bomba tradicional, voltaje con motor encendido/apagado.
+- image11 (p78; SHA-256 `53c4ab90801f06268ea3135f47d48e747a2f8f1304951328561e9bdf69ed6599`) → `https://youtu.be/Cn7qpCiL9WU?si=B57HKXcJMvaLt-jK`. El texto fuente dice «Escanea este código QR para ver el video» y continúa con bomba tipo ignición.
+- image12 (p96; SHA-256 `dd9d6f3e71a6e8eeae06652d1fb1ed0fc4b977d6468a1c25b2e7cc74b55fbd13`) → `https://www.youtube.com/watch?v=qtF-RcteLsk&list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&index=2`. Contexto: identificación de línea con multímetro y puertas cerradas; sección exacta pendiente de cotejo global.
+- image29 (p253; SHA-256 `2b255c6cd7fa59c2b314efb41be449b9f61d56c749b9bfaaf654acb77f03a8`) → `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`. Contexto: consideraciones del método de apagado en motocicletas.
+- Decodificación 4/4 PASS; destino HTTPS/YouTube 4/4 PASS; contexto de origen 4/4 recuperado. Título, disponibilidad actual, contenido real y derechos NO VERIFICADOS. No convertir a enlaces publicados ni atribuir títulos sin inspección del video y autorización.
+- No hay cambios de código/assets. Plan UX079.
