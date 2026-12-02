@@ -2362,3 +2362,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-RECONCILED
 - Se reconcilia MAN-UX-IMG-LOCK-001: la aclaración del usuario reemplaza la decisión anterior de conservar el WebP combinado. El trabajo funcional de MAN-UX-IMG-074 queda asociado a la tarea original; estática PASS y QA navegador pendiente.
 - Documento actualizado en commit `eb129c82de2e2a51b025ad1abb73e2d1ebcf2e1a`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-RECONCILED
+- Plan UX097 actualizado para reflejar la aclaración del usuario y el cierre estático de MAN-UX-IMG-LOCK-001; QA real continúa pendiente.
+- Documento actualizado en commit `bdc9533cc27d82ff2b932c2a11e5d0f378d82cc5`.
