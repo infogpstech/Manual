@@ -172,3 +172,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Workflow:** 46793170362 SUCCESS.
 - **Resultado:** infografías originales image14/image15 publicadas en M3 §4 y §6 como recursos independientes; collages preexistentes preservados.
 - **Siguiente:** cotejar image19/image20/image22/image24 y collages 27–30; verificar multímetro autorizado; QA visual desplegado pendiente.
+
+
+### Cierre MAN-UX-RECEPTION-IMG-009C
+- **Commit funcional:** b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d.
+- **Workflow:** 46793170362 SUCCESS.
+- **GitHub Pages:** 46793317799 SUCCESS.
+- **Resultado:** infografías originales image14/image15 publicadas en M3 §4 y §6 como recursos independientes; collages preexistentes preservados.
+- **Siguiente:** cotejar image19/image20/image22/image24 y collages 27–30; verificar multímetro autorizado; QA visual desplegado pendiente.

@@ -28,3 +28,7 @@ Hash de fuentes, dimensiones, WebP válido <400 KB, comparación inversa HTML/CS
 
 ## Cierre de implementación
 Commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d; workflow 46793170362 SUCCESS. image14 e image15 están publicadas en M3 §4/§6; collages _14/_15 preservados. QA visual real pendiente.
+
+
+## Cierre de implementación y despliegue
+Commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d; GitHub Actions 46793170362 SUCCESS; GitHub Pages 46793317799 SUCCESS. image14 e image15 están publicadas en M3 §4/§6; collages _14/_15 preservados. QA visual real pendiente.

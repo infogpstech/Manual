@@ -815,3 +815,5 @@
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_infografia_m3.py, scripts/integrar_imagenes_recepcion_m3.py, Plan_implementacion_UX058.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009C-START | Se documenta la diferencia entre las infografías originales Parte II image14/image15 y los collages _14/_15 existentes; se prepara su integración en M3 §4 y §6. |
 
 | 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX058.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009C-CLOSE | Se registra el commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d y GitHub Actions SUCCESS; image14/image15 quedan integradas en M3 §4/§6. |
+
+| 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX058.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009C-CLOSE | Se registra commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d, GitHub Actions SUCCESS y GitHub Pages deploy SUCCESS 46793317799. |

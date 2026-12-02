@@ -2975,3 +2975,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Dos WebP nuevos publicados y referenciados en M3 §4 y §6. Los collages _14/_15 permanecen intactos.
 - Comparación inversa exacta HTML/CSS, IDs únicos, alt text, referencias únicas y tamaños WebP dentro del límite.
 - QA visual real responsive y teclado pendiente.
+
+
+### MAN-UX-RECEPTION-IMG-009C-CLOSE — cierre funcional y despliegue
+- Commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d; GitHub Actions 46793170362 SUCCESS.
+- GitHub Pages 46793317799 SUCCESS (build y deploy).
+- Dos WebP nuevos publicados y referenciados en M3 §4 y §6. Los collages _14/_15 permanecen intactos.
+- Comparación inversa exacta HTML/CSS, IDs únicos, alt text, referencias únicas y tamaños WebP dentro del límite.
+- QA visual real responsive y teclado pendiente.
