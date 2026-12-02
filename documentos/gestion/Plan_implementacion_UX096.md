@@ -73,3 +73,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Se crea documentos/gestion/IMAGENES_FALTANTES_MODULOS.md.
 - M6/M8/M10 no tienen imágenes; M1/M9 solo muestran iconos warning. Se proponen figuras conceptuales para desmontaje, flujo de diagnóstico, evaluación de factibilidad, GNSS/CAN y arquitectura de gestión de energía/IPDM E/R.
 - Las figuras específicas de BMW/Mercedes/Nissan/Mitsubishi/ZNA quedan bloqueadas hasta documentación OEM por modelo/año/mercado. Sin creación ni integración de imágenes en esta fase.
+
+
+## UX096-B — MAN-UX-NAV-INDEX-001: auditoría y corrección inicial
+- Causa confirmada: el CSS ocultaba .portal-sidebar por defecto y solo la mostraba con .is-open; el enlace de regreso carga index.html y reinicia el estado.
+- Implementación CSS: en escritorio (>=851px), portal-layout usa dos columnas, el sidebar se muestra sticky con scroll propio y el toggle se oculta. Las reglas de drawer móvil permanecen sin cambios.
+- Archivo modificado: assets/css/style.css. Snapshot previo exacto: blob 0da2d27279463351894c93e0ebb66f84249e75ae.
+- Pendiente: comparación inversa, Code Review, pruebas CSS/HTML estáticas y QA real desktop/tablet/móvil.
