@@ -357,7 +357,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-FLOW-003 — alineación contextual de imágenes con los párrafos
 - **Fase:** UX096.
-- **Estado:** registrada; auditoría semántica por módulo pendiente.
+- **Estado:** implementación inicial realizada; revisión semántica individual y QA visual responsive pendientes.
 - **Requisitos iniciales:** revisar cada imagen junto con el párrafo y su contexto. Las imágenes cuadradas o verticales podrán alinearse a izquierda o derecha para permitir flujo legible del texto. Las imágenes horizontales deberán ubicarse después del texto completo del párrafo y nunca interrumpirlo a mitad.
 - **Requisitos derivados:** separar imágenes que actualmente estén anidadas dentro de p/span/encabezados; mantener orden de lectura y relación con su explicación; evitar floats que colapsen contenedores o crucen advertencias/listas; usar layout responsive con apilado en móvil; definir excepciones para secuencias, diagramas anchos, tablas, galerías y figuras que requieren ancho completo.
 - **Auditoría pendiente:** inventario de posición DOM, orientación, dimensiones, texto anterior/siguiente, clases, contenedores y módulos afectados.
@@ -475,3 +475,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Cambio delimitado:** clasificar por `naturalWidth/naturalHeight` después de cargar; horizontal ratio >=1.25 en bloque; cuadrada/vertical en float lateral de escritorio; grupos en bloque; sin dimensiones en bloque seguro. No mover nodos ni cambiar orden DOM.
 - **Respaldo:** `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-FLOW-003/` contiene copia exacta de ambos archivos originales.
 - **Estado:** auditoría y respaldo completados; implementación y pruebas pendientes.
+
+
+### Resultado MAN-UX-IMG-FLOW-003 — implementación y pruebas estáticas (2026-12-02)
+- `assets/js/image-layout.js`: sustituye la alternancia ciega por clasificación según `naturalWidth/naturalHeight`, esperando carga/error de la imagen. Ratio <1.25 (cuadrada/vertical) = float alternado; ratio >=1.25 (horizontal) = bloque con clear both; dimensiones desconocidas = bloque seguro; grupos consecutivos = `.image-sequence`.
+- `assets/css/style.css`: añade únicamente reglas para `.figure-block-horizontal` y `.figure-block-unknown`. El contenido CSS previo permanece idéntico al respaldo; adición limitada a 238 caracteres. No se alteran excepciones existentes, warning-icon, grids ni reglas móviles.
+- Cobertura: M1–M10 cargan `image-layout.js`.
+- Pruebas: `node --check` PASS; simulación DOM PASS para imagen cuadrada, vertical, horizontal, dimensión desconocida, agrupación y orden; balance de llaves CSS PASS; respaldo exacto JS/CSS PASS; diff CSS restringido PASS.
+- Code Review estático: sin defectos bloqueantes identificados en el cambio delimitado. Sin navegador real no se declara QA visual.
+- **Pendiente:** inspección semántica por módulo de los casos donde el texto de `.text-block` se encuentra fragmentado alrededor de una imagen; confirmar que las figuras horizontales quedan tras el párrafo completo; probar desktop/tablet/móvil y revisar floats con listas/advertencias.
