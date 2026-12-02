@@ -4195,3 +4195,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se conservaron las definiciones del glosario, la tabla de versiones y la estructura de navegación.
 - Mockup responsive agregado: `documentos/gestion/mockups/mockup_editorial_m10.html`.
 - Respaldo HTML previo: `99aef2dfa1fc4fa4e4fea3572b813354b007e3dd`; commit de corrección: `2414e78782f7663cfee386356fd4d883591958d6`.
+
+
+
+## 2026-12-02 — Auditoría transversal de recursos gráficos M1–M10
+- Se revisaron las referencias `<img>` de los diez módulos: **99 usos, 98 rutas únicas** (se excluyeron iconos `warning_icon*` de la comparación de contenido).
+- **Reutilización exacta entre módulos:** `m2_prevencion_de_corto_circuito_11.png` aparece en M5 y M6. No es una duplicación de archivo dentro del repositorio; se conserva porque acompaña contextos distintos. Se debe comprobar que el pie/alt describa la misma imagen correctamente en ambos lugares.
+- **Candidato de exportación duplicada:** M7 referencia `m7_sleep_mode_locks.png` y `m7_sleep_mode_locks.webp`. La coincidencia de nombre base indica posible conversión de formato, pero no prueba igualdad de contenido, brillo ni calidad. Ambos recursos se conservan hasta comparar binarios y verificar todas las dependencias.
+- **Rutas idénticas repetidas dentro del mismo conjunto de módulos:** la imagen `m2_prevencion_de_corto_circuito_11.png` se usa dos veces, en módulos diferentes. No se encontró otra ruta de contenido repetida en el inventario.
+- **Límite de verificación:** el conector GitHub utilizado devuelve texto UTF-8 y no admite descargas binarias; por tanto, esta pasada no puede certificar similitud visual, brillo, resolución o calidad. No se han eliminado ni reemplazado imágenes.
+- **CSS global:** se confirmó que existe una regla editorial común para imágenes dentro de `.img-container` basada en `--manual-editorial-image-height`, junto con excepciones semánticas para formularios e infografías M3. Hay varias reglas y media queries históricas que se solapan; antes de consolidarlas se requiere revisar la cascada completa y validar cada tipo de imagen en navegador para evitar regresiones.
