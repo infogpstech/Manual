@@ -1767,3 +1767,9 @@
 - Fecha: 2026-12-02. M1 #m1-introduccion-titulo actualizado a «Propósito del manual»; commit 5345edbc8c848988c9ddea78518e493a9a6dfeb3.
 - Respaldo exacto previo: 5beacc69ea5b95b3ecdf711072b02d26f83d2f7d. Se conserva el ID del H2, el H1 «1. Introducción», el contenedor #m1-introduccion y su vínculo aria-labelledby.
 - Cambio limitado al texto del encabezado; párrafos, imágenes, anchors y navegación permanecen intactos.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-TASK
+- Fecha: 2026-12-02. Resultado de M1 registrado en documentos/gestion/Tareas_activas_9.md; commit 1aecb8451dc715e651c99a43ebbd8a88d4b4621b.
+- M1: redundancia del título inicial corregida. Mockup responsive y auditoría completa del módulo pendientes.
