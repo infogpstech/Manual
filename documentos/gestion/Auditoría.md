@@ -3594,3 +3594,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Comparación inversa: el contenido anterior de style.css se conserva íntegro como prefijo (14,061 caracteres); diff limitado a ocho líneas CSS añadidas.
 - Code Review estático: balance de llaves, breakpoint, grid, visibilidad/sticky del sidebar, toggle escritorio, conservación de reglas móviles, presencia de markup y enlace de retorno PASS. Cero blocking, non-blocking y nitpicks.
 - **Limitación:** sin navegador real ni despliegue no se puede declarar QA visual/responsive.
+
+
+### MAN-UX-STRUCTURE-004 — auditoría inicial de orden pedagógico (2026-12-02)
+- **Módulos actuales:** M1 Introducción; M2 Sistemas GPS; M3 Preparación; M4 Arnés y conexiones; M5 Seguridad y herramientas; M6 Desmontaje; M7 Señales y relés; M8 Configuración y diagnóstico; M9 Casos especiales; M10 Fabricantes.
+- **Glosario:** M1 contiene el acordeón «Términos y Conceptos Claves» con 18 entradas, situado antes de «Fundamentos de Electrónica Vehicular». Por tanto, no está al final del manual como solicita el usuario.
+- **Navegación:** assets/js/navigation.js construye el índice de diez módulos mediante una lista fija de 1 a 10 y genera enlaces desde los acordeones. Trasladar a M10 conserva esa arquitectura, pero exige verificar ID/anchors y orden de navegación. Crear módulo adicional requiere cambiar el cargador y conteo fijo.
+- **Resultado:** hallazgo de glosario confirmado; secuencia de módulos inventariada. No se altera HTML/JS ni se cambia la numeración. Propuesta de orden y análisis de prerrequisitos pendientes.
