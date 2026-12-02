@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import io
 import re
 import sys
 import zipfile
@@ -49,6 +50,16 @@ def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def visual_sha(data: bytes) -> str:
+    """Hash visual normalizado: detecta la misma imagen aunque cambie PNG/JPEG."""
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            rgba = im.convert("RGBA")
+            return hashlib.sha256((str(rgba.width) + "x" + str(rgba.height) + ":").encode() + rgba.tobytes()).hexdigest()
+    except Exception:
+        return "raw:" + sha(data)
+
+
 def clean(value: str) -> str:
     return " ".join((value or "").replace("\t", " ").replace("\n", " ").split())
 
@@ -73,7 +84,7 @@ def add_row(rows, source, kind, page, paragraph, context, target, state):
     })
 
 
-def extract_pdf(path: Path, out: Path, rows):
+def extract_pdf(path: Path, out: Path, rows, seen):
     if pymupdf is None:
         raise RuntimeError("Para extraer PDF instala PyMuPDF: python -m pip install pymupdf")
     doc = pymupdf.open(path)
@@ -152,7 +163,7 @@ def docx_contexts(archive: zipfile.ZipFile):
     return rels, rel_to_context
 
 
-def extract_docx(path: Path, out: Path, rows):
+def extract_docx(path: Path, out: Path, rows, seen):
     folder = out / slug(path.stem)
     with zipfile.ZipFile(path) as archive:
         rels, contexts = docx_contexts(archive)
@@ -165,9 +176,15 @@ def extract_docx(path: Path, out: Path, rows):
             ext = Path(basename).suffix.lower() or ".bin"
             rid = by_target.get(member.replace("word/", "", 1))
             paragraph, context = contexts.get(rid, ("", "Contexto no resuelto; consultar documento fuente"))
-            target = write_media(folder, f"img{index:03d}_{basename}", data)
-            state = "EXTRAIDA"
-            if ext in (".wmf", ".emf", ".wdp"):
+            key = visual_sha(data)
+            if key in seen:
+                target = seen[key]
+                state = "DUPLICADO_REUTILIZADO"
+            else:
+                target = write_media(folder, f"img{index:03d}_{basename}", data)
+                seen[key] = target
+                state = "EXTRAIDA_UNICA"
+            if ext in (".wmf", ".emf", ".wdp") and state != "DUPLICADO_REUTILIZADO":
                 state = "EXTRAIDA_FORMATO_ESPECIAL_CONSERVADO"
             add_row(rows, path.name, "DOCX_IMAGEN", "", paragraph, context,
                     target, state)
@@ -191,12 +208,16 @@ def main():
     if not files:
         print(f"No se encontraron PDF ni DOCX en: {source}")
         return 0
-    for path in files:
+    # Procesar primero DOCX para que el PDF compilado reutilice los medios Word
+    # cuando sean visualmente idénticos. El índice también elimina repeticiones internas.
+    seen = {}
+    ordered = [p for p in files if p.suffix.lower() == ".docx"] + [p for p in files if p.suffix.lower() == ".pdf"]
+    for path in ordered:
         try:
             if path.suffix.lower() == ".pdf":
-                extract_pdf(path, output, rows)
+                extract_pdf(path, output, rows, seen)
             else:
-                extract_docx(path, output, rows)
+                extract_docx(path, output, rows, seen)
             print(f"OK: {path.name}")
         except Exception as exc:
             print(f"ERROR: {path.name}: {type(exc).__name__}: {exc}", file=sys.stderr)
@@ -208,7 +229,9 @@ def main():
         writer = csv.DictWriter(handle, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
-    print(f"\nFinalizado: {len(rows)} medios registrados.")
+    unique_count = sum(1 for r in rows if r["estado"] in ("EXTRAIDA_UNICA", "EXTRAIDA_FORMATO_ESPECIAL_CONSERVADO"))
+    duplicate_count = sum(1 for r in rows if r["estado"] == "DUPLICADO_REUTILIZADO")
+    print(f"\nFinalizado: {len(rows)} referencias; {unique_count} archivos únicos; {duplicate_count} referencias duplicadas reutilizadas.")
     print(f"Carpeta de imágenes: {output}")
     print(f"Inventario: {report}")
     return 1 if any(r["estado"] == "ERROR" for r in rows) else 0
