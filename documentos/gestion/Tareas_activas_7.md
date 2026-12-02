@@ -90,3 +90,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Restricciones:** no añadir procedimientos eléctricos ni presentar iconos como guía de conexión; mantener el texto de validación OEM existente.
 - **Respaldos:** M7 y workflow en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006C/.
 - **Plan:** documentos/gestion/Plan_implementacion_UX070.md.
+
+### Avance MAN-UX-PARTV-IMG-006C — integrador automatizado
+- **Estado:** script y workflow añadidos; ejecución Actions pendiente.
+- Se validan hashes de image13/image14, conversiones WebP lossless, anclas únicas, comparación inversa, IDs y referencias.

@@ -20,3 +20,7 @@ No modificar CSS, ni instrucciones eléctricas, ni diagramas de relé. No conver
 
 ## Estado
 Auditoría y respaldo completados; implementación pendiente.
+
+
+## Resultado de preparación
+Se incorpora el script automatizado y el paso del workflow. La ejecución y QA visual quedan pendientes.

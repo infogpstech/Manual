@@ -1,3 +1,6 @@
+### MAN-UX-PARTV-IMG-006C — implementación automatizada
+- Script scripts/integrar_iconos_sleep_mode_m7.py con hashes/dimensiones fuente, WebP lossless, transparencia, anchors únicos, comparación inversa, IDs/referencias/alt y guard idempotente.
+- Workflow ejecuta el script tras integraciones M3/M5. Pendiente validar Actions.
 ### MAN-UX-PARTV-IMG-006C — auditoría previa de iconos M7
 - image13.png (450×225; SHA-256 b01100d5f330dd39faa5d6d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0): conjunto de candados abiertos/cerrados. El mapa XML sitúa sus referencias en p98 y p100, en el procedimiento de bloqueo/desbloqueo con control remoto durante Sleep Mode.
 - image14.png (1280×1024; SHA-256 3da6cbfde92a672a03ce04536e8ff1b7357a7dcc648601ac26315b3270a85010): símbolo de testigo de avería del motor, con transparencia. El mapa lo sitúa en p108, en consideraciones del corte a bomba y posibles advertencias.

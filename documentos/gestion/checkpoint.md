@@ -1,3 +1,10 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006C-IMPLEMENT — integrador de iconos M7 preparado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 4a598b525051bc60412ddad3f8c6163152b587d0.
+- Se añade scripts/integrar_iconos_sleep_mode_m7.py y un paso en extraccion-fuentes.yml después de las integraciones existentes.
+- El script verifica SHA/dimensiones de image13/image14, convierte a WebP lossless, preserva transparencia, inserta en los dos anchors auditados y aplica comparación inversa/validaciones.
+- Se añade guard idempotente: estado final completo y válido se omite; estado parcial bloquea.
+- Pendiente: GitHub Actions y verificación de commit/artefactos.
+ 
 ### MAN-CP-MAN-UX-PARTV-IMG-006C-START — integración de iconos M7
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 39c88425ba7c7e7611312d4e296b06ec0bdb820a.
 - Auditoría de origen confirma image13 en p98/p100 para bloqueo/desbloqueo de seguros en Sleep Mode e image14 en p108 para testigo de motor en consideraciones de corte de bomba.
