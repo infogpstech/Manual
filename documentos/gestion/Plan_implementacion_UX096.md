@@ -117,3 +117,9 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Diseño: figuras de `.img-container` a 260px de alto, ancho automático, proporción conservada y `object-fit:contain`; armonizar overrides especiales/secuencias/grids. Warning icon separado a 30×30px. Cover y embeds quedan fuera.
 - Respaldo CSS íntegro en `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-HEIGHT-002/`.
 - Riesgo: panorámicas pueden reducir su altura por max-width; validar legibilidad visual antes de cerrar.
+
+
+## Resultado MAN-UX-IMG-HEIGHT-002 — implementación inicial
+- Figuras `.img-container` con altura de 260px, `width:auto`, `max-width:100%` y `object-fit:contain`; secuencias, grid, infografías y formulario armonizados. Iconos warning separados y ampliados a 30px.
+- Respaldo CSS y comparación inversa exacta PASS; Code Review estático y balance CSS PASS.
+- QA navegador pendiente para revisar panorámicas, desktop y móvil. Tarea no cerrada hasta QA visual.
