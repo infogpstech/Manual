@@ -3032,3 +3032,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - image21.emf: operación de palanca de cambios manual (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540).
 - No se detectan equivalentes exactos entre los assets web. Se convertirán con LibreOffice Draw y PyMuPDF, recortando márgenes blancos, sin modificar el contenido vectorial.
 - Destino: M3 §6, grid complementario que reutiliza la clase responsive existente. Respaldos M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+
+
+### MAN-UX-RECEPTION-IMG-009E-CLOSE — cierre de WMF/EMF
+- Commit funcional 48af679c1223a6dda15f52b7ead14c3d9a0eeb35; GitHub Actions 46795675689 SUCCESS, incluida instalación de LibreOffice Draw y conversión de los dos vectores.
+- Se publican m3_giro_llave_y_testigos.webp (1226×356; 33,908 bytes) y m3_cambio_manual_velocidades.webp (580×389; 29,114 bytes) en un grid complementario M3 §6. Se reutiliza CSS existente sin cambios.
+- Comparación inversa HTML exacta, IDs únicos, referencias/alt únicos y WebP válidos. image23/25/26 y collages 27–30 cotejados como assets existentes.
+- Pendiente: QA visual real responsive/teclado; multímetro image13 sin licencia verificada.

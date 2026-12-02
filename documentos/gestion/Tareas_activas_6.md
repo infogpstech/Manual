@@ -237,3 +237,10 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **image21:** palanca de cambios manual.
 - **Destino:** M3 §6, grid complementario, reutilizando CSS responsive.
 - **Plan:** documentos/gestion/Plan_implementacion_UX060.md.
+
+
+### Cierre MAN-UX-RECEPTION-IMG-009E
+- **Commit funcional:** 48af679c1223a6dda15f52b7ead14c3d9a0eeb35.
+- **Workflow:** 46795675689 SUCCESS, incluida instalación LibreOffice Draw y conversión WMF/EMF.
+- **Resultado:** image18 e image21 integradas como dos WebP en grid complementario de M3 §6.
+- **Pendiente:** image13 multímetro con marca de agua/licencia pendiente; QA visual desplegado y revisión de medios de otras partes.

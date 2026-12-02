@@ -22,3 +22,7 @@ M3 §6, grid complementario tras las cuatro imágenes de seguridad/encendido y a
 
 ## Aceptación
 Hashes de fuentes, conversión correcta, WebP válidos <300 KB, comparación inversa HTML exacta, IDs únicos, referencias/alt únicos, CSS existente reutilizado; QA desplegado pendiente.
+
+
+## Cierre de implementación
+Commit funcional 48af679c1223a6dda15f52b7ead14c3d9a0eeb35; GitHub Actions 46795675689 SUCCESS. image18 e image21 se convierten a WebP e integran en M3 §6 con CSS responsive existente. QA visual real pendiente.
