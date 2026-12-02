@@ -1085,3 +1085,10 @@
 - Se modifica únicamente assets/css/style.css: escritorio >=851px con grid de dos columnas, sidebar sticky visible y toggle oculto. Drawer móvil sin cambios intencionales.
 - Snapshot previo: blob 0da2d27279463351894c93e0ebb66f84249e75ae.
 - Pendiente: Code Review, comparación inversa, pruebas estáticas y QA navegador responsive.
+
+
+### MAN-CP-MAN-UX-NAV-INDEX-001-REVIEW — revisión estática aprobada
+- Commit funcional: 3701611cfe381638eb5b58170d3ce4d8d533b7e7.
+- Comparación inversa PASS: prefijo CSS original íntegro; solo ocho líneas nuevas. Code Review estático 0 blocking / 0 non-blocking / 0 nitpicks.
+- Pruebas estáticas CSS/HTML PASS; navigation.js y reglas móviles sin cambios.
+- QA visual desktop/tablet/móvil pendiente; no se declara cierre total.
