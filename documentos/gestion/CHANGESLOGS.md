@@ -761,3 +761,5 @@
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-AUD-035-CLOSE | Se registra el commit funcional 0a35d56c8817dde011f37631053b9596b6a0f617 y se mantiene checkpoint.md en 30 registros recientes. |
 
 | 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-031/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX050.md, checkpoint.md | MAN-CP-UX-AUD-031-START / MAN-UX-AUD-031 | Se recupera PDF p.25 desde el artefacto de extracción y se audita el control de cinco verificaciones para asegurar el área de trabajo en M3. Respaldo exacto creado. |
+
+| 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX050.md, checkpoint.md | MAN-UX-AUD-031 | Se añaden los cinco controles de aseguramiento del área de trabajo de PDF p.25 a M3 §3; comparación inversa, IDs y HTML PASS. La infografía fuente queda pendiente. |

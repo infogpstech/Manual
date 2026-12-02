@@ -93,7 +93,7 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente primaria recuperada: Manual Borrador.pdf, página impresa 25, sección 3 e infografía de cinco pasos. DOCX Parte III sigue sin acceso textual directo, pero el PDF fuente permite verificar los cinco controles.
 - M3 contiene una preparación general del área, pero no explicita los cinco controles completos. Incorporarlos dentro de «3. Recepción del Vehículo» bajo «Preparación y aseguramiento del área de trabajo»: estacionamiento correcto, apertura completa de puertas, lugar sin tránsito de personas, inactividad de reparaciones/lavado/instalación de accesorios y capacidad de encendido.
 - La infografía del PDF p.25 no está publicada en M3; su recuperación visual queda pendiente de autorización y carga binaria verificable. No sustituirla por una imagen distinta.
-- Estado: auditada y respaldada; implementación pendiente.
+- Estado: implementación textual y revisión estática completadas; infografía fuente y QA real pendientes.
 
 
 ## MAN-UX-AUD-032 — completar inspección visual interior y evidencia fotográfica
@@ -102,28 +102,28 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Alcance: insertar una sección principal 5 «Protocolo de Inspección Visual Interior del Vehículo» después de «Aproximación Inicial con el Cliente» y antes del procedimiento estándar; incluir los ocho componentes, pertenencias y registro fotográfico. Mantener separada la revisión física interior posterior.
 - La sección nueva recupera el ordinal 5 omitido. Por ello, los encabezados existentes que MAN-UX-EDT-147 había renumerado a 5–8 deben volver a 6–9, con sus data-toc-label alineados. La comparación de fuente completa demuestra que el 5 no debía eliminarse, sino incorporarse.
 - No publicar la infografía fuente image17 sin confirmación de derechos y un flujo de carga binaria verificable; el contenido textual se implementa sin duplicar recursos.
-- Estado: auditada y respaldada; implementación pendiente.
+- Estado: implementación textual completada; infografía image17 y QA responsive/teclado real pendientes.
 
 
 ## MAN-UX-AUD-033 — completar inspección física exterior
 - Fuente primaria: Manual Borrador.pdf, página impresa 31, sección 10.2 e infografía.
 - M3 ya contiene las vistas frontal/trasera y una descripción general de carrocería, faros, retrovisores, insignias y llantas. Faltan criterios explícitos de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con rayones/golpes y luces de freno/reversa.
 - Alcance: ampliar la lista existente en la sección 8, junto a las imágenes exteriores, sin duplicar la descripción general. Registrar los detalles en la orden de trabajo.
-- Estado: auditada y respaldada; implementación pendiente.
+- Estado: implementación y revisión estática completadas; QA responsive/teclado real pendiente.
 
 
 ## MAN-UX-AUD-034 — recuperar protocolo de higiene y limpieza
 - Fuente primaria: Manual Borrador.pdf, página impresa 37, apartado 4.4 «Higiene y Limpieza Durante y Después de la Instalación».
 - M4 ya tiene un checklist parcial en «Verificación Post Instalación» → «5. Herramientas y limpieza», pero omite las reglas de higiene durante el trabajo, protección de superficies, organización de herramientas, manejo de residuos y el protocolo completo de limpieza antes de la entrega.
 - Destino: ampliar el bloque existente en M4, que ya es el punto de control previo a devolver el vehículo. Mantener el checklist actual y añadir las medidas fuente durante la instalación y al finalizar.
-- Estado: auditada y respaldada; implementación pendiente.
+- Estado: implementación y revisión estática completadas; QA responsive/teclado real pendiente.
 
 
 ## MAN-UX-AUD-035 — consolidación pendiente de estilos del título de portada
 - Auditoría: assets/css/style.css contiene reglas repetidas para `.cover-copy h1` y `.cover-copy .portal-subtitle` en los bloques base, móvil y MAN-UX-010.
 - El resultado de cascada actual es: H1 centrado, tamaño desktop `clamp(2rem,5vw,3.3rem)`, line-height 1.12, letter-spacing -.025em; móvil `clamp(1.85rem,8vw,2.65rem)`. Subtítulo centrado, tamaño `clamp(1rem,1.5vw,1.15rem)`, line-height 1.65 y max-width 48ch. El HTML conserva el salto de línea «Manual de capacitación / Técnica».
 - Alcance: consolidar solo estas reglas, conservar exactamente el resultado calculado, el comportamiento móvil y la estructura de dos líneas. No alterar la composición de portada ni otros estilos.
-- Estado: auditada y respaldada; implementación pendiente. Se validará con Chromium headless y capturas en escritorio, tablet y móvil.
+- Estado: consolidación CSS y QA comparativa completadas; QA del sitio publicado pendiente.
 
 
 ## MAN-UX-AUD-036 — restituir comunicación de fallas eléctricas al responsable
@@ -139,14 +139,14 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 - Fuente primaria: `Manual Borrador.pdf`, página impresa 30, secciones 9.1 «Condiciones Generales del Interior» y 9.2 «Revisión de Herramientas».
 - M3 pasa de «I. Condiciones Generales del Interior» a «III. Revisión de Herramientas», sin subsección II. La fuente confirma que se trata del segundo subapartado; la numeración romana correcta en M3 es «II».
 - Alcance: cambiar únicamente el ordinal III→II, conservando el texto del encabezado, su ubicación y la estructura existente.
-- Estado: auditada y respaldada; implementación pendiente.
+- Estado: implementación y revisión estática completadas; QA responsive/teclado real pendiente.
 
 
 ## MAN-UX-AUD-038 — normalizar secuencia de prevención de accidentes en M5
 - Hallazgo: el acordeón «8.1. Prevención de Cortocircuito y Manejo de Herramientas» aparece después de «9. Prevención de Accidentes».
 - Decisión tras revisar ambos bloques: el contenido 8.1 desarrolla prevención de cortocircuitos, manejo seguro de herramientas, identificación de cables sensibles y técnicas de desmontaje; es una ampliación directa de «9. Prevención de Accidentes», no de las medidas personales/vehiculares del apartado 8. Además, el cierre del apartado 9 indica expresamente que se preste atención a la siguiente sección.
 - Alcance: conservar el orden y renombrar el subapartado a «9.1. Prevención de Cortocircuito y Manejo de Herramientas». Mantener ID y contenido; comprobar índice automático y enlaces.
-- Estado: auditada y respaldada; implementación pendiente.
+- Estado: implementación y revisión estática completadas; QA responsive/teclado real pendiente.
 
 
 ## Revisión cruzada M4–M10 — 2026-12-01

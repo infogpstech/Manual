@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-RECEPTION-008 — cierre de recepción del vehículo M3
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Tarea MAN-UX-RECEPTION-008: M3 solicita llaves/control y documentos de identificación del vehículo; incorpora el aseguramiento del área de trabajo; distingue el procedimiento de encendido con llave mecánica y Smart Key según DOCX Parte II.
-- Commit funcional: 983a17eeae5af89225a95ffaa54a24f0de42e04b; blob M3 b8fbcc451c257f4f72717790eb32787bea5bc7bd.
-- Respaldo exacto M3: effac4bb0a0086f22d79bf775b9fd8a3912ff59b en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-008/.
-- Comparación inversa PASS; al retirar las tres modificaciones, M3 restaura byte por byte el respaldo. Verificación estática: 0 IDs duplicados, HTML balanceado, figuras de inspección y contenido existente preservados. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
-- Auditoría, tareas y CHANGESLOGS actualizados. No se ejecutó QA de navegador ni Beta.
-- Próximo: continuar cotejo editorial de DOCX Parte II e imágenes de recepción frente a M3; mantener pendientes de Parte V y seguridad de métodos de apagado.
-
-
 ### MAN-CP-UX-RECEPTION-IMG-009 — inicio de matriz visual Parte II
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se inventariaron 33 medios de Manual Borrador_parte II.docx; 28 se pudieron previsualizar en contacto visual. Cinco archivos WMF/EMF/WDP no se visualizaron en el entorno disponible.
@@ -268,3 +258,12 @@
 - MAN-UX-AUD-031 existente se actualiza; no se crea ID duplicado. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-031/modulos__modulo3.html.
 - Plan UX050 y auditoría registrados. Sin cambios de código en este commit.
 - Siguiente: incorporar las cinco verificaciones y validar contra la fuente y el respaldo.
+
+
+### MAN-CP-UX-AUD-031 — implementación textual y revisión estática M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- M3 §3 incorpora los cinco controles de PDF p.25: estacionamiento correcto, puertas con apertura completa, zona sin tránsito de personas, ausencia de trabajos simultáneos y capacidad de encendido.
+- La frase de disponibilidad se alinea con reparación mecánica, lavado e instalación de accesorios.
+- Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- La infografía fuente de PDF p.25 sigue pendiente por derechos y carga binaria. MAN-UX-AUD-031 completada en texto; QA real/Beta pendientes.
+- Siguiente: continuar con la siguiente tarea pendiente de implementación, manteniendo pendientes visuales registrados.

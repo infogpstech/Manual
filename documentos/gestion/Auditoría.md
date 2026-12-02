@@ -2802,3 +2802,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Destino: M3 §3 «Recepción del Vehículo», bajo «Preparación y aseguramiento del área de trabajo», antes de la inspección visual inicial §5. El bloque de disponibilidad ya contiene parte del control de trabajos simultáneos; se ajustará para coincidir con la fuente.
 - La infografía fuente de PDF p.25 no está publicada en M3. No se encontró un asset equivalente confirmado en el directorio actual; la figura queda pendiente de derechos y carga binaria verificable.
 - Alcance: añadir una lista breve de cinco verificaciones y ajustar la frase de disponibilidad. No reordenar las secciones ni duplicar el contenido de inspección visual §5.
+
+### Verificación MAN-UX-AUD-031 — cinco controles de aseguramiento del área M3
+- Se actualiza el párrafo de disponibilidad para reflejar trabajos simultáneos de reparación mecánica, lavado o instalación de accesorios.
+- Se añade bajo «Preparación y aseguramiento del área de trabajo» una lista de cinco controles de PDF p.25: estacionamiento correcto; apertura completa de puertas; área sin tránsito de personas para preservar privacidad; ausencia de trabajos simultáneos; capacidad de encendido.
+- Comparación inversa contra el respaldo exacto: PASS; al retirar la lista y restaurar la frase anterior, M3 coincide byte por byte.
+- Verificación estática: 5 controles presentes; 16 IDs únicos, 0 duplicados; HTML balanceado (146/146); imágenes y demás secciones sin cambios.
+- Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks.
+- La infografía fuente de cinco pasos de PDF p.25 permanece pendiente por derechos y carga binaria; no se publica un recurso no verificado. QA real de navegador y Beta pendientes.
