@@ -1948,3 +1948,7 @@
 - Fecha: 2026-12-02. Auditoría transversal de imágenes M1–M10 registrada en Auditoría.md; commit 88ffe9a319fd5814e5ab3819e20d1c63c86494ec.
 - 99 usos/98 rutas únicas; reutilización intermodular de m2_prevencion_de_corto_circuito_11.png; candidato PNG/WEBP en M7 pendiente de cotejo binario. Conector no soporta descarga binaria, por lo que no se afirma igualdad ni diferencia visual.
 - Se identificó cascada CSS con reglas de imagen históricas solapadas; consolidación queda condicionada a pruebas de regresión en navegador.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-ASSET-LOG-Tareas_activas_9.md
+- Fecha: 2026-12-02. Auditoría transversal registrada en documentos/gestion/Tareas_activas_9.md; commit 3c2529f541b158803e208a203097c2b6fbf8df4e.
