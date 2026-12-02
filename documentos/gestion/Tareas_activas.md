@@ -818,8 +818,17 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se confirma que m1_modelos_de_gps_y_sus_funciones_5.png ya contiene las dos vistas de conector 1–8 y 9–16; no falta una segunda vista independiente.
 - Se confirman las correspondencias image6→asset _6 (GV310LAU/pinout), image4→asset _4 (GV75W), image5→asset _3 (GV300W/GV310LAU/GV58LAU), image11→asset _8 (GV58LAU/colores), image12→asset _11 (GV75W/colores), image2→logo_tracklink.png y image9/image10→warning_icon.png.
 - La imagen image3 de familia GPS se cubre de forma distribuida con assets _1 y _2. La imagen image7 (vista ampliada GV300W/pinout) tiene cobertura parcial en asset _3, sin reproducción individual confirmada.
-- Pendientes: image1.jpeg (vehículos), hdphoto1.wdp, image7 (si requiere figura individual), image13 (multímetro) e image14 (foto específica del probador). La matriz sigue abierta; no se declara completa.
+- Pendientes: image1.jpeg (vehículos), hdphoto1.wdp e image14 (foto específica del probador). image7 queda resuelta por reutilización del asset redactado m2_etiqueta_gv300w_redacted.webp; image13 se excluye por marca de agua y M5 ya dispone de una ilustración SVG original. La matriz general sigue abierta.
 - Corrección incorporada en Auditoría.md: image8 es el conector y image9/image10 son advertencias.
+
+### Cierre MAN-UX-IMG-MATRIX-004E — Parte I image7 (GV300W)
+- **Estado:** completada mediante reutilización; sin cambios de código ni assets.
+- Fuente: Parte I image7.png, párrafo 240; 449 × 318 px, 154,078 bytes; SHA-256 `5f71d25795d8be11d2df666946ae45cdd46c4aa8f630cd041fbc6caea9125fb2`.
+- La inspección confirma que muestra la etiqueta GV300W, su conector y la tabla lateral de pines. El contexto de origen la relaciona con la familia GV300.
+- La misma fotografía ya está publicada como `assets/images/m2_etiqueta_gv300w_redacted.webp`, bajo «Identificación de etiquetas GV300LAU y GV300W» en M2. El asset publicado difumina el código de barras y el IMEI.
+- Decisión: reutilizar el asset existente; no publicar el original con el identificador legible ni crear una copia. Ubicación y pie de imagen existentes son adecuados.
+- Inspección visual fuente/asset, contexto y privacidad: PASS. La matriz 004 permanece abierta para image1.jpeg, hdphoto1.wdp e image14.
+- Plan: `documentos/gestion/Plan_implementacion_UX076.md`.
 
 
 ## MAN-UX-CUT-METHODS-005 — recuperar y validar métodos de apagado de Parte V
