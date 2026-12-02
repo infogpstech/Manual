@@ -1538,3 +1538,8 @@
 ### MAN-CP-MAN-UX-PARTV-QR-010-TASK
 - Commit de registro de tareas: `d0cee00b7e03f0b242e9c026d7034fae14d598cd`.
 - Tareas_activas_7.md registra la corrección de marcado del primer reproductor M7 y separa explícitamente QA estática de QA visual y disponibilidad externa.
+
+
+### MAN-CP-MAN-UX-PARTV-QR-010-AUDIT
+- Commit de auditoría: `c5318c4095bfb0ab904ba6daded5c13a87ea03d7`.
+- Auditoría.md documenta la causa del HTML inválido, el ajuste mínimo y las verificaciones aún pendientes; no se declara QA visual ni disponibilidad externa.
