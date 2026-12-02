@@ -208,3 +208,11 @@
 - **M6:** 1/1 imagen informativa; 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, ruta válida y responsive presente.
 - **M7:** 11/11 imágenes informativas; 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, rutas válidas y responsive presente.
 - Code Review estático PASS. Sin cambios en módulos productivos ni procedimientos eléctricos. La prueba invasiva de corte permanece bloqueada P0. QA navegador pendiente.
+
+
+### MAN-UX-EDITORIAL-001 — verificación estática agregada M1–M10
+- Resultado: 99/99 imágenes informativas incluidas exactamente una vez en los mockups M2–M7; M1 y M8–M10 no tienen imágenes informativas que mapear.
+- Faltantes 0, extras 0, duplicadas 0, alt ausentes 0; IDs duplicados 0 en M1–M10.
+- Los diez mockups contienen media query responsive móvil.
+- M5 repite «Uso correcto» y «Precauciones» como subtítulos deliberados por herramienta.
+- No se declara QA de navegador, teclado ni lector de pantalla. La tarea UX101 continúa abierta para pruebas reales y cotejo visual de binarios.

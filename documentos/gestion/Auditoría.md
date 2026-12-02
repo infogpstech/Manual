@@ -4363,3 +4363,23 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M6: módulo blob `e7bf2f0c0cfbed71edb98d7424b4f8d871d2cf18`; mockup blob `3b5856cf9b59b464354563de8866de4cfa83d73c`. Cobertura 1/1 imagen informativa, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, ruta existente y responsive presente.
 - M7: módulo blob `09ceea65610b0c8a432665f7a461b53d7e1dff8c`; mockup blob `5286da630ca33d4a5debc92c864fe50a4c962324`. Cobertura 11/11 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, rutas existentes y responsive presente.
 - Code Review estático de ambos mockups: PASS. No se modifica contenido productivo ni procedimientos eléctricos. La prueba invasiva de corte y los métodos de relé/motocicleta de M7 siguen bloqueados P0. QA de navegador pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — matriz final de verificación estática M1–M10 (2026-12-02)
+
+| Módulo | Imágenes informativas en módulo | Imágenes incluidas en mockup | Resultado |
+|---|---:|---:|---|
+| M1 | 0 | 0 | PASS; mockup cubre propósito y secciones 1.1–1.3 |
+| M2 | 15 | 15 | PASS |
+| M3 | 30 | 30 | PASS |
+| M4 | 15 | 15 | PASS |
+| M5 | 27 | 27 | PASS; «Uso correcto» y «Precauciones» son subtítulos paralelos deliberados |
+| M6 | 1 | 1 | PASS |
+| M7 | 11 | 11 | PASS; los procedimientos eléctricos P0 siguen bloqueados |
+| M8 | 0 | 0 | PASS; mockup cubre 8.1–8.3 |
+| M9 | 0 | 0 | PASS; mockup cubre las dos áreas del módulo |
+| M10 | 0 | 0 | PASS; mockup cubre fabricantes, glosario y control documental |
+
+**Resultado agregado:** 99/99 imágenes informativas representadas una sola vez en los mockups; 0 faltantes, 0 extras, 0 duplicadas y 0 alt ausentes. Todos los mockups declaran media query responsive móvil. IDs duplicados: 0 en los diez mockups. No se detectan títulos duplicados salvo «Uso correcto» y «Precauciones» en M5, repetidos intencionalmente por herramienta. Las rutas de los medios se cotejaron con el árbol Git para M2–M7; los módulos sin medios informativos no requieren rutas de imagen.
+
+**Alcance:** pruebas estáticas de texto/HTML y referencias; no equivalen a validación visual en navegador, teclado, lector de pantalla ni certificación técnica. El QA de navegador permanece pendiente de un entorno autorizado.

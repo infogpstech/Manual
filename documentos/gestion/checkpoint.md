@@ -2128,3 +2128,12 @@
 - Ambos: 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, rutas válidas y responsive presente.
 - Code Review estático PASS. No se modifica HTML productivo ni contenido eléctrico. Bloqueos P0 M7 continúan.
 - Siguiente: cierre de revisión estática de M1–M10 y preparación de QA de navegador autorizado.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-M10-STATIC-VERIFY
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `e20c1d131f2446c17b7e183b32a936f9739b9192`.
+- Verificación agregada: 99/99 imágenes informativas incluidas una sola vez en mockups M2–M7; M1 y M8–M10 no tienen imágenes informativas que mapear.
+- Faltantes/extras/duplicadas/alt ausentes: 0. IDs duplicados: 0 en M1–M10. Media query responsive móvil: presente en los diez mockups.
+- M5 mantiene «Uso correcto» y «Precauciones» como subtítulos repetidos intencionalmente por herramienta.
+- No se ejecutó QA real de navegador/teclado/lector de pantalla; queda pendiente por entorno autorizado. main verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`, sin modificaciones.
+- Siguiente: QA visual responsive autorizado y cotejo binario de medios; mantener bloqueos OEM/técnicos.

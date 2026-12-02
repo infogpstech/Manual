@@ -1269,3 +1269,9 @@
 - M6: 1/1 imagen informativa cubierta; M7: 11/11.
 - Rutas válidas, alt completos, IDs/títulos únicos y responsive declarado en ambas maquetas.
 - Code Review estático PASS; sin cambios de producción. Procedimientos eléctricos P0 de M7 siguen bloqueados. QA navegador pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: verificación estática agregada M1–M10
+- Se valida la cobertura de imágenes: 99/99 informativas representadas una sola vez en los mockups; faltantes/extras/duplicadas/alt ausentes 0.
+- IDs duplicados 0 y media query responsive móvil presente en los diez mockups.
+- M5 conserva etiquetas paralelas deliberadas por herramienta. QA de navegador/teclado/lector de pantalla sigue pendiente.

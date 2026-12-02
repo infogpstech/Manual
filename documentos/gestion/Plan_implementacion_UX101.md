@@ -98,3 +98,9 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M6: 1/1 imagen informativa cubierta por el mockup.
 - M7: 11/11 imágenes informativas cubiertas.
 - Ambos mockups: rutas válidas, alt completos, IDs/títulos únicos y responsive declarado. Code Review estático PASS; QA navegador pendiente y procedimientos P0 de M7 sin cambios.
+
+
+## Verificación estática consolidada M1–M10 (2026-12-02)
+- Cobertura visual: 99/99 imágenes informativas representadas una vez en mockups M2–M7; M1 y M8–M10 sin imágenes informativas.
+- IDs duplicados 0, alt ausentes 0, rutas cotejadas para módulos con imágenes, responsive móvil declarado en los diez mockups.
+- No es QA de navegador. Viewports y validaciones reales continúan pendientes de entorno autorizado.
