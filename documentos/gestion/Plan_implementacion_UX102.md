@@ -45,3 +45,9 @@ No modificar contenido técnico de ignición, bomba, relés, cableado, medicione
 - Comparación inversa exacta en ambos archivos; rutas/alt/IDs/responsive y CSS productivo verificados estáticamente.
 - Code Review estático: sin bloqueantes ni no bloqueantes.
 - Pendiente: QA visual en navegador real; búsqueda global de referencias al WebP antes de considerar su eliminación física.
+
+
+### Limpieza del recurso compuesto — 2026-12-02
+- Rastreo global en HTML, mockups, CSS y JavaScript: 0 referencias restantes al WebP compuesto.
+- Eliminado `assets/images/m7_sleep_mode_locks.webp` en commit `786431b9712167b1e1303ae3e864eaca59a8b180`; se conservan ambos PNG individuales.
+- La limpieza estática queda completada. QA visual real sigue pendiente.
