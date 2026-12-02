@@ -1683,3 +1683,18 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | GV300, señales de audio | MICP/AGND y EARP/EARN simplificados como micrófono/parlante | Parcial; nomenclatura no explicada | Cotejar manual exacto y distinguir tierra de audio |
 
 **Resultado:** revisión visual/estática de nueve imágenes publicadas y dos etiquetas. No se aprueban pinouts ni procedimientos; la validación OEM por SKU/revisión/mercado y la revisión total de los 14 medios originales continúan pendientes. No se modificó código.
+
+
+### MAN-SRC-011-P-MEDIA — Parte V, seguridad de apagado remoto y recursos visuales (2026-12-02)
+| Recurso / sección | Evidencia | Estado | Decisión |
+|---|---|---|---|
+| Parte V §§6.5.1–6.5.5 | Texto extraído del artifact 15602995648; SHA-256 ZIP `a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4` | Procedimientos de corte/relé dependientes de OEM y con riesgo de apagado inesperado | No publicar ni ampliar instrucciones genéricas sin validación y aprobación |
+| image1–3, 8–9, 19–21 | Push Start, arneses, interiores y cableado | Identidad/modelo/versión no suficiente para extrapolar | Mantener fuera de integración operativa hasta documentar procedencia y contexto |
+| image4, 18, 23 | Diagramas de relé | Variantes no universales | No convertir a guía general de pines/corte |
+| image5–7, 15–17, 31 | Fusibles, fusileras y diagramas de circuito | Específicos de modelos; sin trazabilidad universal | No publicar como mapa aplicable a otros vehículos |
+| image10–12, 29 | QR decodificados previamente | URL conocida; contenido, disponibilidad, título y derechos sin verificar | No publicar enlaces hasta validación externa y autorización |
+| image13–14, 24 | Iconos de seguros, testigo y precaución | Recursos gráficos identificados | Derechos y ubicación editorial pendientes |
+| image22, 25–28, 30 | Cable mecánico, Kill Switch y cableado de motocicleta | Circuitos de apagado con riesgo de detención durante la marcha | No publicar procedimientos sin OEM y aprobación |
+| M7 línea 361 | Prueba de cortar conductor e intentar arrancar | Hallazgo P0 reconfirmado; método no universal seguro | Mantener bloqueada la modificación hasta aprobación técnica; preparar sustitución segura sin pasos invasivos |
+
+**Resultado:** inspección visual de 31 medios y cotejo de §§6.5.1–6.5.5. Sin cambios de HTML/assets. Derechos, QR y validación OEM siguen pendientes.

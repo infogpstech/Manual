@@ -1009,3 +1009,14 @@
 - Pendientes: obtener documentación OEM exacta; validar alimentación, orientación y tabla completa de pines, programación IO, señales de audio, IP67 y procedimiento del conector; completar revisión de los 14 medios originales.
 - Plan UX092, auditoría, matriz, tareas y changelog actualizados en este commit.
 - Siguiente etapa: continuar la auditoría global MAN-SRC-011 sin editar contenido dependiente de OEM; priorizar la obtención de documentación oficial y la revisión de medios restantes.
+
+
+### MAN-CP-MAN-SRC-011-P-MEDIA — auditoría visual Parte V
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 5792aaa6214a238a2cd687a38a5aa23c7a9f8627.
+- Fuente: artifact 15602995648; ZIP SHA-256 a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4; texto Parte V SHA-256 c57d5d12f2c518ebcd81b22a4cfdac38b5e0ce51f724d59e03cf46d2831aaabe.
+- Se inspeccionaron 31 medios y se cotejaron §§6.5.1–6.5.5. Familias: Push Start, relés, fusibles, arneses, QR e imágenes de motocicletas.
+- M7 línea 361 reconfirmada: corte de cable sospechoso e intento de arranque; método no general seguro. Se mantiene P0 abierto.
+- QR image10/11/12/29: destinos conocidos, pero contenido, disponibilidad, título y derechos pendientes. Licencias/procedencia del resto de imágenes también pendientes.
+- Sin cambios HTML/CSS/JS/assets ni pruebas eléctricas. No se publican diagramas ni procedimientos de corte/relé sin OEM y aprobación técnica.
+- Auditoría, matriz, tareas, Plan UX093 y changelog actualizados en este commit.
+- Siguiente: resolver bloqueo P0 de M7 y dependencias OEM; continuar auditoría de Parte V sin publicar procedimientos no validados.

@@ -323,3 +323,15 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Assets warning_icon.png y warning_icon1.png presentes en Git. Rutas relativas comprobadas.
 - Comparación inversa: los parches confirman que solo cambia la ruta del icono en los ocho bloques previstos. No se detectan cambios fuera de alcance.
 - Limitación: QA visual en navegador real pendiente; la verificación de conteos/rutas es estática.
+
+
+## MAN-SRC-011-P-MEDIA — revisión visual de medios y seguridad de Parte V
+- **Estado:** auditoría visual y documental completadas para el alcance extraído; integración bloqueada por seguridad, OEM y derechos.
+- **Fuente:** artifact 15602995648, ZIP SHA-256 `a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4`; texto Parte V SHA-256 `c57d5d12f2c518ebcd81b22a4cfdac38b5e0ce51f724d59e03cf46d2831aaabe`.
+- **Medios:** 31/31 inspeccionados visualmente y agrupados por contexto: Push Start, relés, fusibles/fusileras, arneses, QR, señales/indicadores y motocicletas.
+- **Hallazgo P0:** M7 línea 361 mantiene la instrucción de cortar un cable sospechoso e intentar arrancar. La revisión de Parte V e imágenes no la valida como método seguro/universal.
+- **Riesgos:** apagado remoto, corte de bomba/ignición/BCM, Smart Key, relés, arranque, CDI/Kill Switch y líneas positivas/negativas dependen de vehículo, versión y configuración. Diagramas y fotografías no autorizan extrapolación.
+- **QR:** image10/11/12/29 decodificados anteriormente; destino, contenido, título, disponibilidad y derechos continúan sin verificar.
+- **Restricciones:** no integrar imágenes de circuitos ni publicar instrucciones de corte, pinouts, secuencias de prueba o conexión de relés sin documentación OEM exacta y aprobación técnica. No cambiar M7 durante esta auditoría.
+- **Pruebas:** 31 medios inspeccionados; texto de §§6.5.1–6.5.5 cotejado; M7 línea 361 reconfirmada. Sin cambios funcionales ni pruebas eléctricas.
+- **Plan:** documentos/gestion/Plan_implementacion_UX093.md.
