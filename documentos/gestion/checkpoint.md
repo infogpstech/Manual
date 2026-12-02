@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-RECEPTION-IMG-009B — inspección de WMF/EMF/WDP
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se convirtieron copias de trabajo para inspeccionar image18.wmf, image21.emf y hdphoto1.wdp–hdphoto3.wdp; los originales se conservaron intactos.
-- image18.wmf muestra llave/encendido y tablero; image21.emf muestra selector de cambios; hdphoto1.wdp es una foto de relé distinta del Bosch ya publicado; hdphoto2.wdp coincide con warning_icon.png; hdphoto3.wdp duplica el formulario de recepción ya publicado en m1_inspeccion_de_vehiculo_5.png.
-- No se agregaron assets ni se modificaron módulos. Se mantienen pendientes las figuras originales sin equivalente exacto, sujetas a permisos y transferencia binaria.
-- Respaldos exactos de documentación previa en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009B/.
-- MAN-UX-RECEPTION-IMG-009 continúa abierta; no se ejecutó QA navegador ni Beta.
-- Siguiente: evaluar si las figuras fuente sin equivalente (infografías de recepción/identidad, llave/encendido, pedal, selector y relé) deben integrarse o si el texto/figuras actuales cubren el propósito; confirmar permisos y disponibilidad de carga binaria.
-
-
 ### MAN-CP-UX-RECEPTION-IMG-009C — decisión de integración visual Parte II
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 941b709e8de6dea7c092700cd6a35df546265c2f.
 - Se recupera y revisa el artefacto fuentes-extraidas (artifact 15526130421); se inspeccionan las figuras raster de Parte II y se consolidan los resultados WMF/EMF/WDP.
@@ -265,3 +255,13 @@
 - Alcance seguro: resumen de métodos, restricciones, condición de detención y referencia a M9. No se publicarán conexiones, pines, colores ni pasos de corte sin validación.
 - Respaldo exacto M7 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/modulos__modulo7.html (blob 8528e30a87b3c39cb6c3cc044be77feefb50db56). Plan UX051 y auditoría registrados.
 - La matriz visual de Parte V queda separada en MAN-UX-PARTV-IMG-006. No se inicia Beta.
+
+
+### MAN-CP-UX-CUT-METHODS-005 — resumen seguro implementado; detalle bloqueado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- M7 §11 incorpora advertencia de que el esquema de relé es ilustrativo y requiere validación por vehículo; M7 §7.3 resume cinco familias de método y sus límites.
+- Se elimina la recomendación genérica de corte de bomba/Main Relay. No se publican pines, colores, ubicaciones, conexiones ni pasos de corte; se añaden criterios de detención y referencia a M9.
+- Comparación inversa PASS; 9 IDs únicos, 0 duplicados; HTML balanceado; Code Review 0/0/0.
+- La tarea queda parcialmente abierta hasta disponer de diagramas OEM por marca/modelo/año y aprobación técnica para procedimientos específicos. MAN-UX-PARTV-IMG-006 sigue pendiente para figuras.
+- No se encontró un archivo dedicado de lista Beta en el árbol del repositorio. No iniciar Beta mientras queden tareas de implementación pendientes.
+- Siguiente prioridad: MAN-UX-INTRO-IMG-001 y matriz de imágenes, por el problema reportado de introducción ilegible e imágenes ausentes/mal ubicadas.

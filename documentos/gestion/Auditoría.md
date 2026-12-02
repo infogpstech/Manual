@@ -2821,3 +2821,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M9 ya incluye una evaluación de factibilidad para vehículos especiales (MAN-UX-EDT-144); se mantiene como filtro y se agrega referencia desde M7.
 - Decisión: incorporar solo resumen de alto nivel de las cinco familias, restricciones y criterios de detención/escalamiento. No incluir pines, colores, ubicaciones, pasos de corte ni pruebas en conductores energizados. No activar apagado remoto con vehículo en movimiento.
 - Los procedimientos específicos permanecen bloqueados hasta obtener diagramas OEM y autorización técnica. Las figuras se gestionan por separado en MAN-UX-PARTV-IMG-006.
+
+### Verificación MAN-UX-CUT-METHODS-005 — resumen seguro en M7
+- M7 §11 recibe una advertencia de que el esquema de relé es ilustrativo, requiere diagrama/validación por marca-modelo-año y no debe intervenir sistemas críticos. Se elimina la afirmación de que el relé es una solución ideal/universal y se aclara que la polaridad de bobina debe verificarse.
+- M7 §7.3 cambia de «Señales en Sistemas Push Start» a «Métodos de Apagado Remoto: Criterios y Restricciones». Se resumen las cinco familias fuente: Push Start, bomba de combustible, ignición, bloqueo de arranque y motocicletas.
+- Se eliminó la recomendación genérica de cortar bomba/Main Relay. Se añaden restricciones, criterios de detención/escalamiento y referencia a la evaluación de factibilidad de M9.
+- No se publican pines, colores, ubicaciones, pasos de cableado/corte ni pruebas en conductores energizados. Los procedimientos específicos de Parte V quedan bloqueados hasta disponer de diagramas OEM por modelo y aprobación técnica.
+- Comparación inversa contra respaldo exacto: PASS. Verificación estática: 9 IDs únicos, 0 duplicados; HTML balanceado (157/157); las cinco familias, stop conditions y referencia M9 presentes.
+- Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks. No se modifican M9, CSS, JS ni imágenes.

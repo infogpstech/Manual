@@ -32,14 +32,14 @@
     </button>
     <div class="panel" id="m2_configuracion_del_relee">
      <div class="text-block">
+      <p><strong>Advertencia técnica:</strong> Este esquema de relé de cinco pines es ilustrativo y no debe aplicarse como conexión universal. Antes de intervenir, confirmar el diagrama del fabricante y la validación técnica para la marca, modelo y año. No intervenir circuitos de frenos, dirección, airbags, sistemas de seguridad o alto voltaje. Si no se identifica con certeza el circuito o existe riesgo para un sistema crítico, detener el trabajo y escalar al responsable técnico.</p>
       Configuración del Relee
-     Un relay de 5 pines es un interruptor eléctrico controlado por una señal, que permite abrir o cerrar circuitos de manera remota. Es ideal para el corte de ignición en sistemas de seguridad de vehículos, ya que permite apagar el vehículo e impedir que se encienda hasta que se desactive el relay.
+     Un relay de 5 pines es un interruptor eléctrico controlado por una señal, que permite abrir o cerrar circuitos de manera remota. En una instalación GPS puede utilizarse como elemento de conmutación únicamente cuando el circuito y el método estén identificados y validados para el vehículo. No constituye una solución universal de apagado.
      Descripción de los Pines
      - Pin 30: Entrada de corriente. Es el pin al que normalmente se conecta el suministro de corriente que se desea controlar.
      - Pin 87: Salida normalmente abierta (NO). Cuando el relay está activado, este pin se conecta al pin 30, permitiendo el paso de corriente.
      - Pin 87a: Salida normalmente cerrada (NC). Cuando el relay está desactivado, este pin está conectado al pin 30, permitiendo el flujo de corriente por defecto.
-     - Pin 85: Tierra (negativo). Este pin se conecta a tierra y permite que el relay funcione adecuadamente cuando recibe señal de activación.
-     - Pin 86: Activación del relay (positivo). Recibe una señal de corriente para activar el relay y cambiar el estado de los pines 87 y 87a.
+     - Pin 85 y 86: extremos de la bobina. En configuraciones convencionales pueden tener polaridad definida, pero debe verificarse el diagrama impreso del fabricante del relé antes de conectarlos; no asumir una polaridad universal.
       <h2>
        Operación Detallada del Relé (Relay) de 5 Pines
       </h2>
@@ -405,20 +405,28 @@
       </div>
      </div>
      <button class="accordion" type="button">
-      7.3. Señales en Sistemas Push Start
+      7.3. Métodos de Apagado Remoto: Criterios y Restricciones
      </button>
      <div class="panel" id="m7-senales-push-start">
       <div class="text-block">
-       <p>
-        En vehículos con botón, las señales suelen ser de bajo voltaje (5V) o pulsos digitales.
-        <strong>
-         Nunca
-        </strong>
-        corte estos cables sin un diagrama técnico del fabricante.
-       </p>
-       <p>
-        Se recomienda realizar el corte de motor en la bomba de combustible o en el relé principal de ignición (Main Relay) en el compartimento del motor.
-       </p>
+       <p>El método de apagado debe seleccionarse según la arquitectura eléctrica del vehículo y contar con documentación del fabricante y validación técnica específica. No existe un procedimiento universal aplicable a todas las marcas, modelos y años.</p>
+       <h3>Señal en sistemas Push Start</h3>
+       <p>Las señales del botón pueden ser de bajo voltaje o digitales y su comportamiento varía según el vehículo. No cortar, empalmar ni aplicar señales a esos conductores sin un diagrama técnico del fabricante y un procedimiento validado para el modelo. No asumir polaridad ni función por el color del cable.</p>
+       <h3>Corte a la bomba de combustible</h3>
+       <p>Este método no es aplicable a muchos motores turbodiésel ni a vehículos con sistema LPG y, en algunos modelos, puede activar testigos de avería. Solo debe considerarse cuando el diagrama del fabricante y la autorización técnica confirmen su compatibilidad; no se recomienda como alternativa genérica.</p>
+       <h3>Corte de ignición</h3>
+       <p>El circuito de ignición puede alimentar o controlar varios sistemas electrónicos. Una intervención no validada puede generar fallas o afectar funciones del vehículo. No seleccionar conductores ni puntos de corte sin diagrama específico y aprobación técnica.</p>
+       <h3>Bloqueo de arranque</h3>
+       <p>Este método impide un nuevo arranque después de que el motor se ha apagado; no detiene el vehículo mientras está en marcha. Solo debe evaluarse en modelos donde exista un procedimiento aprobado y nunca debe utilizarse para detener un vehículo en movimiento.</p>
+       <h3>Motocicletas</h3>
+       <p>Los sistemas pueden utilizar circuitos de ignición, botón de apagado (Kill Switch), señal de ahogador (Shock) o gestión electrónica EFI. La arquitectura cambia entre modelos; no aplicar conexiones genéricas. Consultar el diagrama exacto y validar el método antes de intervenir.</p>
+       <h3>Condiciones para detener la intervención</h3>
+       <ul>
+        <li>No realizar el corte si no existe un diagrama eléctrico fiable y correspondiente al modelo.</li>
+        <li>Detener el trabajo si no se puede identificar inequívocamente la función del circuito o si puede afectar sistemas de seguridad.</li>
+        <li>Si no existe un método autorizado o hay dudas técnicas, no intervenir y escalar al responsable técnico.</li>
+       </ul>
+       <p>Para vehículos especiales o configuraciones no convencionales, consultar la evaluación de factibilidad del Módulo 9 antes de decidir cualquier método.</p>
       </div>
      </div>
     </section>

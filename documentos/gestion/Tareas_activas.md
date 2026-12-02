@@ -898,4 +898,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M7 §7.3 contiene una contradicción: prohíbe cortar conductores Push Start sin diagrama, pero recomienda genéricamente cortar bomba de combustible o Main Relay. M9 ya contiene evaluación de factibilidad para vehículos especiales.
 - Se implementará en M7 un resumen seguro de cinco familias de método (Push Start, bomba, ignición, bloqueo de arranque y motocicletas), sin pasos de cableado, colores, pines ni cortes. Se añadirá una advertencia de aplicación específica al esquema de relé y una condición de detención/escalamiento. Se mantendrá M9 como filtro de factibilidad.
 - No se publican procedimientos detallados de 6.5.1–6.5.5 hasta contar con diagramas OEM por modelo y aprobación técnica. La matriz de figuras permanece en MAN-UX-PARTV-IMG-006.
-- Estado: auditoría completada; respaldo creado; implementación segura parcial pendiente.
+- Estado: resumen seguro implementado y revisado estáticamente; procedimientos detallados pendientes de diagramas OEM por modelo y aprobación técnica.
+
+- **Resultado de implementación:** M7 §11 incluye advertencia de aplicación específica y M7 §7.3 resume cinco familias de método sin pasos de conexión/corte. Comparación inversa PASS; 9 IDs únicos; HTML balanceado; Code Review 0/0/0.
+- **Commit funcional:** pendiente de registrar en checkpoint de cierre. La tarea permanece parcialmente abierta hasta validar procedimientos específicos.
