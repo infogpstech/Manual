@@ -1016,3 +1016,11 @@
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-UX-PRESABERES-BUSCAM-001 | Se documenta la búsqueda interna: CAN genérico presente, HighCam/LowCam/BUS CAM sin fuente; no se cambia terminología ni se añade contenido sin validación oficial. |
 
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-UX-WARN-CLASS-002 | Se documenta auditoría estática de alt: las 17 etiquetas vacías corresponden a iconos decorativos; las variantes amarilla y roja se conservan por su significado distinto. QA visual pendiente. |
+
+
+## 2026-12-02 — Corrección de marcado de reproductor M7 (MAN-UX-PARTV-QR-010)
+- Archivo: `modulos/modulo7.html`.
+- Se corrige la anidación inválida del bloque «identificación de líneas y Sleep Mode»: párrafo previo cerrado antes del reproductor y contenedor de video duplicado eliminado.
+- Se conservan video, título, carga diferida, dominio de privacidad, CSS responsive y texto técnico.
+- Commit funcional: `9377bb99421f03d5d6035aac343d96128d0ea430`.
+- Validación HTML integral, QA visual de navegador y disponibilidad del video: pendientes.
