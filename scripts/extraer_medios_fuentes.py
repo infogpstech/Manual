@@ -24,6 +24,18 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def visual_digest(data):
+    """Hash normalizado de píxeles para detectar la misma imagen entre PDF y DOCX."""
+    try:
+        with Image.open(io.BytesIO(data)) as im:
+            rgba = im.convert("RGBA")
+            return hashlib.sha256(
+                f"{rgba.width}x{rgba.height}:".encode() + rgba.tobytes()
+            ).hexdigest()
+    except Exception:
+        return "raw:" + digest(data)
+
+
 def safe_name(value):
     return re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("._") or "medio"
 
@@ -46,29 +58,35 @@ def add(rows, doc, kind, page, context, name, ext, data, status, manual=""):
     })
 
 
-def save_pdf_image(rows, pdf_name, page_no, index, xref, data, ext, context):
+def save_pdf_image(rows, pdf_name, page_no, index, xref, data, ext, context, seen):
     folder = PDF_OUT / safe_name(pdf_name)
     folder.mkdir(parents=True, exist_ok=True)
-    filename = f"p{page_no:03d}_img{index:03d}_xref{xref}.{ext.lower()}"
-    target = folder / filename
-    target.write_bytes(data)
-    try:
-        with Image.open(io.BytesIO(data)) as im:
-            im.verify()
-        state = "EXTRAIDA_VERIFICADA"
-    except Exception:
-        if ext.lower() == "svg":
-            try:
-                ET.fromstring(data)
-                state = "EXTRAIDA_SVG_XML_VALIDO"
-            except Exception:
+    key = visual_digest(data)
+    if key in seen:
+        target = Path(seen[key])
+        state = "DUPLICADO_REUTILIZADO"
+    else:
+        filename = f"p{page_no:03d}_img{index:03d}_xref{xref}.{ext.lower()}"
+        target = folder / filename
+        target.write_bytes(data)
+        seen[key] = str(target)
+        try:
+            with Image.open(io.BytesIO(data)) as im:
+                im.verify()
+            state = "EXTRAIDA_UNICA_VERIFICADA"
+        except Exception:
+            if ext.lower() == "svg":
+                try:
+                    ET.fromstring(data)
+                    state = "EXTRAIDA_UNICA_SVG_XML_VALIDO"
+                except Exception:
+                    state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
+            else:
                 state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
-        else:
-            state = "EXTRAIDA_FORMATO_PENDIENTE_CONVERSION"
     add(rows, pdf_name, "PDF_EMBEDDED", page_no, context, str(target), ext, data, state)
 
 
-def extract_pdf(path, rows):
+def extract_pdf(path, rows, seen):
     doc = fitz.open(path)
     folder = PDF_OUT / safe_name(path.name)
     folder.mkdir(parents=True, exist_ok=True)
@@ -113,7 +131,7 @@ def extract_pdf(path, rows):
         except Exception:
             pass
         for index, (xref, (data, ext)) in enumerate(sorted(extracted.items()), 1):
-            save_pdf_image(rows, path.name, page_no, index, xref, data, ext, context)
+            save_pdf_image(rows, path.name, page_no, index, xref, data, ext, context, seen)
         # Preserve a full-page fallback for scanned pages, vector-only diagrams,
         # clipped/inline drawings, or pages where no raster object was recoverable.
         if not extracted:
@@ -160,12 +178,24 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     PDF_OUT.mkdir(parents=True, exist_ok=True)
     rows = []
+    # Indexar primero los medios Word: el PDF es la compilación del mismo manual.
+    # Las imágenes PDF visualmente idénticas reutilizan la copia DOCX ya extraída.
+    seen = {}
+    for docx_path in sorted(ROOT.glob("*.docx")):
+        media_dir = DOCX_MEDIA / (docx_path.name + "_media")
+        if media_dir.is_dir():
+            for media_file in sorted(p for p in media_dir.rglob("*") if p.is_file()):
+                try:
+                    data = media_file.read_bytes()
+                    seen.setdefault(visual_digest(data), str(media_file))
+                except Exception as exc:
+                    print(f"WARN index DOCX {docx_path.name}/{media_file.name}: {exc}")
     for path in sorted(ROOT.glob("*")):
         if not path.is_file():
             continue
         if path.suffix.lower() == ".pdf":
             try:
-                extract_pdf(path, rows)
+                extract_pdf(path, rows, seen)
             except Exception as exc:
                 add(rows, path.name, "PDF", "", "Documento PDF", "", "", b"",
                     "ERROR_DOCUMENTO", f"Revisar PDF completo; si no puede recuperarse, subir imagen como {safe_name(path.stem)}_pNNN_imgNN.png")
@@ -176,11 +206,12 @@ def main():
         writer = csv.DictWriter(handle, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
-    pdf_count = sum(1 for row in rows if row["tipo"] == "PDF_EMBEDDED")
+    pdf_count = sum(1 for row in rows if row["tipo"] == "PDF_EMBEDDED" and row["estado"] != "DUPLICADO_REUTILIZADO")
+    duplicate_count = sum(1 for row in rows if row["estado"] == "DUPLICADO_REUTILIZADO")
     fallback_count = sum(1 for row in rows if row["tipo"] == "PDF_PAGE_FALLBACK")
     docx_count = sum(1 for row in rows if row["tipo"] == "DOCX_MEDIA")
     errors = sum(1 for row in rows if row["estado"].startswith("ERROR") or row["estado"].endswith("AUSENTE"))
-    print(f"Inventario medios: {len(rows)} filas; PDF imágenes extraídas={pdf_count}; páginas fallback={fallback_count}; DOCX medios auditados={docx_count}; errores={errors}")
+    print(f"Inventario medios: {len(rows)} filas; PDF archivos únicos nuevos={pdf_count}; páginas fallback={fallback_count}; DOCX medios auditados={docx_count}; duplicados reutilizados={duplicate_count}; errores={errors}")
     print(f"Informe: {REPORT}")
     if errors:
         raise SystemExit("BLOCKING: hay medios fuente no recuperados; revisar inventario y notificar página/apartado/nombre de archivo requerido")
