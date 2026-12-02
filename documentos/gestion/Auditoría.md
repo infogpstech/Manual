@@ -3669,3 +3669,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Code Review:** diff limitado a mover el bloque y renumerar títulos; sin cambios en las 18 definiciones ni en JS. Sin hallazgos bloqueantes en revisión estática.
 - **Limitación:** no se prueba el TOC en navegador real; búsquedas de repositorio solo confirman ausencia de referencias en M1–M10, no en enlaces externos guardados.
 - **Estructura macro:** secuencia M1–M10 permanece; el mapa completo de prerrequisitos/orden pedagógico queda pendiente.
+
+
+### MAN-UX-PRESABERES-BUSCAM-001 — auditoría interna de cobertura (2026-12-02)
+- M2, sección 17, contiene una explicación mínima de redes CAN/LIN: red multiplexada, par trenzado H/L y una descripción breve de BCM. La frase «fuente ideal de señales de seguros» es demasiado general y no debe tratarse como recomendación universal.
+- M5 describe pares trenzados, coaxial y fibra óptica; no desarrolla la función de CAN-H/CAN-L.
+- M7 menciona líneas CAN como conductores de comunicación que no deben intervenirse, sin explicar arquitectura ni relación con sistemas de seguridad/GPS.
+- Búsqueda directa M1–M10: no aparecen «HighCam», «LowCam», «BUS CAM», «CAN-H» ni «CAN-L» como cadenas literales (las apariciones de «CAN» están en M2/M3/M4/M5/M6/M7/M8/M10).
+- **Investigación externa:** no se dispone de herramienta de búsqueda web externa en esta sesión. GitHub code search devolvió resultados incompletos y no sirve para validar ausencia ni identificar la nomenclatura. No se citan fuentes oficiales no consultadas.
+- **Bloqueo:** aclarar si «CAM» debe ser «CAN» y qué dispositivo/fabricante utiliza HighCam/LowCam; obtener documentación oficial antes de redactar. No añadir diagramas de pines ni recomendaciones de conexión.
