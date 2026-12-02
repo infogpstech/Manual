@@ -1779,3 +1779,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M1-CHANGELOG
 - Fecha: 2026-12-02. Corrección M1 registrada en CHANGESLOGS.md; commit 5f45270e6db95f01cc8b2d8beee2759d3d43b21a.
 - QA: título redundante sustituido; H1/H2 IDs y relación ARIA conservados.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive M1 creado en documentos/gestion/mockups/mockup_editorial_m1.html; commit 093fb66bf2d36169ef6b6b869c69917e0a06c47a.
+- La maqueta muestra la jerarquía H1 «1. Introducción» y H2 «Propósito del manual» con adaptación móvil. Es una maqueta HTML, no evidencia de QA de navegador.
