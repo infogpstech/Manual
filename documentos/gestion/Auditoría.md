@@ -3319,3 +3319,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Dependencias/riesgos:** conservar la contradicción Smart Key ya documentada; no resolverla en esta tarea. La acción ante discrepancia se limita a detener y reportar, conforme al ejercicio fuente; no se añaden requisitos de retención de documentos ni datos nuevos.
 - **Respaldo:** blob exacto M3 `8de683ab8aeb659e42b17751678a50761a1ce767`.
 - **Plan:** Plan_implementacion_UX081.md.
+
+
+### Resultado MAN-UX-RECEPTION-012 — cambio mínimo M3
+- Se modifican tres fragmentos: identidad incluye año/VIN; discrepancias documentales se detienen y reportan al supervisor; posición de transmisión manual/automática se distingue como neutral/P, con freno de estacionamiento.
+- Evidencia: presentaciones 1 y 2, previamente trazadas en Auditoría.md líneas 1188, 1637 y 1758.
+- Comparación inversa contra blob M3 `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS.
+- Validación estática: div balanceados; IDs únicos; sin cambios CSS/JS/assets, formularios ni Smart Key.
+- Pendientes: Code Review independiente, Actions/Pages y QA navegador/teclado real.

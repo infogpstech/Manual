@@ -252,3 +252,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Restricciones:** no inventar pasos Smart Key ni secuencias de encendido; no cambiar campos del formulario ni procedimientos eléctricos; preservar imágenes, IDs, estructura y resto del texto.
 - **Respaldo exacto M3:** blob `8de683ab8aeb659e42b17751678a50761a1ce767`.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX081.md`.
+
+
+### Resultado MAN-UX-RECEPTION-012 — implementación M3
+- **Implementación:** la verificación textual ahora incluye marca, modelo, color, año de fabricación, placa y VIN; ante discrepancias se detiene la recepción y se reporta al supervisor; se precisa neutral para transmisión manual y P (Parking) para automática, con freno de estacionamiento en ambos casos.
+- **Alcance:** solo se modificaron tres frases del texto M3. Smart Key, formularios, imágenes, CSS, JS, IDs y el resto del contenido permanecen intactos.
+- **Comparación inversa:** PASS; al restaurar los tres fragmentos originales, M3 coincide exactamente con el respaldo blob `8de683ab8aeb659e42b17751678a50761a1ce767`.
+- **Revisión estática:** 0 desbalances de div, 16 IDs, 0 IDs duplicados; tres requisitos presentes.
+- **Pendiente:** Code Review independiente, build Pages y QA real de navegador/teclado. La contradicción Smart Key permanece abierta y no se modifica.
+- **Commit funcional:** se registra en el checkpoint documental de cierre siguiente.

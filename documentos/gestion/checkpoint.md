@@ -801,3 +801,11 @@
 - Se recuperaron los cuatro QR de Parte V desde artifact 15596249451 y se decodificaron: image10 → video YouTube ID `gukqmK_ywoU`; image11 → `Cn7qpCiL9WU`; image12 → `qtF-RcteLsk`; image29 → `IfSSr1jprfs`. URLs completas y contextos constan en UX079 y Auditoría.md.
 - Resultado 4/4 QR decodificados y contexto 4/4. La disponibilidad actual, título, contenido audiovisual y permiso de redistribución no se pudieron verificar desde este entorno. Mantener enlaces no publicados hasta validación externa.
 - No se modificó código ni assets. Plan UX079.
+
+
+### MAN-CP-MAN-UX-RECEPTION-012-IMPLEMENT — cambios editoriales aplicados
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: fba811a36f8c011a86bd3de9847520fb0514543e.
+- M3 actualiza tres fragmentos respaldados por presentaciones 1 y 2: identidad textual marca/modelo/color/año/placa/VIN; detener y reportar discrepancias; neutral manual o P automática con freno de estacionamiento.
+- Comparación inversa exacta contra respaldo `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS.
+- Revisión estática preliminar: etiquetas div balanceadas, IDs únicos, tres requisitos presentes. Sin cambios en Smart Key, imágenes, formularios, CSS o JS.
+- Code Review, build y QA de navegador pendientes. El commit funcional se registrará en el checkpoint de cierre siguiente.
