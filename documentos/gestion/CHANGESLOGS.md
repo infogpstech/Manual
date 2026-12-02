@@ -877,3 +877,5 @@
 
 
 | 2026-12-02 | documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md | MAN-UX-IMG-RECOVERY-003-DOC-REFINE | Se corrige el resumen del MD para enlazar el run/artifact final #29 y reflejar 447 archivos únicos locales, 78 reutilizaciones y 27 medios DOCX duplicados. |
+
+| 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/checkpoint.md, documentos/gestion/Auditoría.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-WARNING-ICON-001 | Se registra el requisito de mantener una sola imagen maestra del icono de advertencia y reutilizarla en todos los mensajes, sin copias por módulo. |
