@@ -1358,3 +1358,10 @@
 - CHANGESLOGS.md registra los archivos modificados y el resultado estático.
 - Commits de la etapa: plan `e8f1162b1330e6f70cf35a282701ef20007b779b`; M7 `4f39e97bffb1c35e64a604a7d22df4771a5e7850`; CSS `94970edcb278e3c2b405515f4a3c7a834753a89c`; tareas `9f7fac8d9c80f9443b3f34e8945bde7c0d9d0052`; auditoría `d62716f6f4b6e000b79068d3f6fcf568a1afa13c`; changelog `b78575863a74e4e6e35151927ba5fe90b8781d58`.
 - Estado: implementación estática cerrada; QA visual real pendiente.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-MEDIA-START
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de matriz visual registrado: `5af92d496928fba5c74cf1381d03b9aff0bc66b3`.
+- Artifact revisado: 15602995648 (workflow 46878861942); 202 referencias de imagen en Partes II–VI, 179 medios por nombre y 159 huellas SHA distintas.
+- Se completó el cotejo visual de medios; no se publican recursos pendientes de licencia u OEM.
