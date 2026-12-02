@@ -1,3 +1,10 @@
+### MAN-CP-MAN-UX-PARTV-IMG-006B-START — inicio del mapa de contexto DOCX
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 0126de82a7396299d4881d7353b4787677fa3e09.
+- Hallazgo: el workflow extrae medios y texto DOCX por separado, sin asociar cada medio con el párrafo/tabla y contexto textual de origen.
+- Se limita la tarea a generar un TSV temporal para auditoría; no se modificarán fuentes ni contenido del manual.
+- Respaldo exacto del workflow creado en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006B/. Plan UX065 y tarea registrados.
+- Siguiente: implementar parser XML DOCX, probar con archivos sintéticos y conectar el resultado al artifact existente.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006A — inventario visual inicial de Parte V
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Artifact: 15565065767.
 - Se inspeccionan visualmente los 31 medios extraídos del DOCX Parte V (contact sheet y archivos individuales); se registran dimensiones y SHA-256 para trazabilidad en Auditoría.md.

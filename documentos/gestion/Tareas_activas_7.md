@@ -22,3 +22,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Fusileras y cableado:** image5/6/7/15/16/17/31 y fotografías restantes requieren modelo/contexto/ubicación exactos.
 - **Sin cambios de código/assets.** Siguiente: cotejar contexto de cada recurso con la fuente y clasificar publicar/reutilizar/excluir.
 - **Plan:** documentos/gestion/Plan_implementacion_UX064.md.
+
+
+## MAN-UX-PARTV-IMG-006B — extraer contexto de ubicación de imágenes DOCX
+- **Fase:** instrumentación de auditoría de fuentes.
+- **Estado:** auditoría y respaldo del workflow completados; implementación pendiente.
+- **Problema:** el artefacto actual extrae medios DOCX y texto en archivos separados, pero no relaciona cada imagen con el párrafo que la contiene ni con su contexto inmediato. Esto impide confirmar la sección de origen de algunas figuras de Parte V.
+- **Alcance:** añadir un generador de mapa TSV/JSON que relacione cada archivo word/media/* con el documento, párrafo/tabla, texto del párrafo, contexto anterior/siguiente, descripción alternativa disponible, tamaño y SHA-256.
+- **Restricciones:** no alterar documentos fuente, imágenes ni contenido del manual; no cambiar las etapas de integración actuales; solo ampliar el artefacto temporal de auditoría.
+- **Aceptación:** soportar a:blip y v:imagedata, resolver relaciones internas, conservar orden del documento, limpiar tabulaciones/saltos para TSV, registrar hash y evitar rutas externas; pruebas con DOCX sintético y ejecución Actions.
+- **Respaldo:** .github/workflows/extraccion-fuentes.yml copiado exactamente en documentos/gestion/respaldo/2026-12-02_MAN-UX-PARTV-IMG-006B/.
+- **Plan:** documentos/gestion/Plan_implementacion_UX065.md.

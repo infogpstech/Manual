@@ -1,3 +1,9 @@
+### MAN-UX-PARTV-IMG-006B — auditoría del flujo de extracción DOCX
+- El workflow .github/workflows/extraccion-fuentes.yml recorre DOCX y extrae word/media/* y texto general, pero no genera un mapa de relación entre imágenes y párrafos/tablas.
+- La omisión afecta la confirmación de ubicación de medios de Parte V: el nombre imageN no demuestra su posición en el documento.
+- Cambio propuesto de alcance mínimo: script independiente que lea word/document.xml y word/_rels/document.xml.rels, resuelva a:blip/v:imagedata y produzca TSV temporal con contexto y hash. El paso se añade antes de cargar el artifact.
+- No se modificarán archivos fuente ni código HTML/CSS/JS del manual; tampoco se tocarán scripts de integración existentes.
+
 ### MAN-UX-PARTV-IMG-006A — inventario visual inicial de los 31 medios
 - Fuente: artifact GitHub Actions 15565065767, directorio Manual Borrador_parte V.docx_media. Se inspeccionan los 31 archivos individualmente mediante hoja de contacto y aperturas ampliadas; dimensiones y SHA-256 quedan en el registro de auditoría de esta sesión.
 - **Duplicado confirmado:** image24.png (612×612) coincide píxel a píxel con assets/images/warning_icon.png. Mantener el asset existente; no duplicar.
