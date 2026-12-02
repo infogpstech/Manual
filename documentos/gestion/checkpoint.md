@@ -1922,3 +1922,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-RECORD-Tareas_activas_9.md
 - Fecha: 2026-12-02. Registro de la primera pasada M1–M10 actualizado en documentos/gestion/Tareas_activas_9.md; commit d9209b82b4e44a173e4d7b52e15a215eced342be.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-RECORD-CHANGESLOGS.md
+- Fecha: 2026-12-02. Registro de la primera pasada M1–M10 actualizado en documentos/gestion/CHANGESLOGS.md; commit 56ef006dfc140aa81c502ef7670916edb0b1607a.
