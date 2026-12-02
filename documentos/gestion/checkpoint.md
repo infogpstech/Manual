@@ -1099,3 +1099,10 @@
 - M1 contiene glosario de 18 términos antes de fundamentos de electrónica; no está al final. Se inventaría secuencia actual de diez módulos y navegación fija en navigation.js.
 - Mover el glosario a M10 puede conservar los diez módulos, pero requiere validar IDs/anchors y TOC. No se modificó HTML/JS.
 - Siguiente: mapa de prerrequisitos y propuesta de orden objetivo; implementación después de respaldo y auditoría de enlaces.
+
+
+### MAN-CP-MAN-UX096-A-IMG-LAYOUT-LOGIC — corrección de hallazgo dinámico
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- assets/js/image-layout.js aplica float alternado a cada figura individual sin revisar orientación; grupos consecutivos pasan a image-sequence. Las clases se agregan en runtime aunque no estén en HTML fuente.
+- Se corrige el hallazgo previo «clases sin uso»: son dinámicas. El algoritmo no distingue horizontales de verticales/cuadradas y puede interrumpir el flujo de lectura.
+- No se modifica código. Próximo: inventario de proporciones/contexto y rediseño del algoritmo con respaldo y pruebas responsive.
