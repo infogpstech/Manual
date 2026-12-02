@@ -1,4 +1,11 @@
 
+### MAN-UX-IMG-MATRIX-004D — identificación y colocación de image17
+- Parte II image17.png (2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a) muestra la infografía del protocolo obligatorio de inspección visual interna, con componentes, pertenencias y registro fotográfico.
+- La imagen existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica del tablero (640×287), no la infografía fuente. No se reemplaza ni se renombra; su referencia y alt se conservan.
+- Se publica m3_protocolo_inspeccion_visual_interior.webp (1200×1600; 228274 bytes; SHA-256 1ddf47d9e5ef3a3cf26dddd9d5611a74995cd8f51026a459167be51b877e0b0f) después del contenido textual de la sección 5 y antes de la sección 6.
+- Respaldo M3 previo: blob 76706eae96505d6960956ca0259583ff071d00f6. Respaldo CSS previo: blob ae70cabb782335060e7dd8def30f897cfd3e06e1.
+- Comparación inversa exacta, IDs únicos, una referencia a cada infografía, alt text descriptivo, CSS balanceado y fotografía existente preservada. QA visual desplegado pendiente.
+
 ### MAN-UX-IMG-MATRIX-004C — implementación de infografía M3
 - Fuente DOCX Parte II image16.png recuperada mediante artifact GitHub Actions y cotejada visualmente con PDF p.25. Coinciden los cinco criterios y las imágenes de apoyo.
 - Medio original: 1090×1042; SHA-256 61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad. WebP optimizado: 163410 bytes; SHA-256 c2e9c2c1fbafffafeaf2a20bde0c33879429b3ce042443ec21c9acb83389da13.

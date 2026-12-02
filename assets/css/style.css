@@ -117,3 +117,7 @@
 
 /* MAN-UX-IMG-MATRIX-004C — infografía de aseguramiento del área de trabajo M3 */
 .img-container.img-area-aseguramiento img{display:block;width:100%;max-width:680px;max-height:none;height:auto;object-fit:contain;margin:0 auto}
+
+
+/* MAN-UX-IMG-MATRIX-004D — infografía del protocolo de inspección visual interior M3 */
+.img-container.img-protocolo-inspeccion-visual img{display:block;width:100%;max-width:680px;max-height:none;height:auto;object-fit:contain;margin:0 auto}
