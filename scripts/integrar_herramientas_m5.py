@@ -56,6 +56,62 @@ def git_show(path):
 def record(path,text):
     p=ROOT/path;p.write_text(text+p.read_text(encoding="utf-8"),encoding="utf-8")
 
+def section_contains(html, title, block):
+    start = html.find(title)
+    if start < 0:
+        return False
+    block_pos = html.find(block)
+    next_heading = html.find("      <h2>", start + len(title))
+    return block_pos > start and (next_heading < 0 or block_pos < next_heading)
+
+
+original=git_show("modulos/modulo5.html")
+has_new_wire = NEW_WIRE in original
+has_new_crimper = BLOCK5_NEW in original
+if has_new_wire or has_new_crimper:
+    complete = (
+        has_new_wire and has_new_crimper
+        and original.count(NEW_WIRE) == 1
+        and original.count(BLOCK5_NEW) == 1
+        and original.count(BLOCK4) == 1
+        and original.count(BLOCK3) == 1
+        and original.count(BLOCK6) == 1
+        and original.count(BLOCK5_OLD) == 0
+        and original.count(GROUP_REMAIN) == 1
+        and section_contains(original, "Navaja o Cutter", BLOCK4)
+        and section_contains(original, "Pela Cable o Desguarnizador", NEW_WIRE)
+        and section_contains(original, "Remachadora", BLOCK5_NEW)
+        and section_contains(original, "Otras Herramientas", GROUP_REMAIN)
+    )
+    if not complete:
+        raise SystemExit("BLOCKING: integración M5 parcial o inconsistente; revisión manual requerida")
+
+    class ExistingAudit(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.ids = []
+            self.images = {}
+        def handle_starttag(self, tag, attrs):
+            d = dict(attrs)
+            if "id" in d:
+                self.ids.append(d["id"])
+            if tag == "img" and d.get("src"):
+                self.images.setdefault(d["src"], []).append(d)
+
+    audit = ExistingAudit()
+    audit.feed(original)
+    if len(audit.ids) != len(set(audit.ids)):
+        raise SystemExit("BLOCKING: IDs duplicados en M5 ya integrado")
+    for name in ("m1_herramientas_necesarias_3.png", "m1_herramientas_necesarias_4.png",
+                 "m1_herramientas_necesarias_5.png", "m1_herramientas_necesarias_6.png",
+                 "m5_pelacables.webp"):
+        if len(audit.images.get("../assets/images/" + name, [])) != 1:
+            raise SystemExit("BLOCKING: referencia duplicada o ausente " + name)
+    if audit.images["../assets/images/m1_herramientas_necesarias_5.png"][0].get("alt") != ALT_CRIMP:
+        raise SystemExit("BLOCKING: alt de pinza crimpeadora incorrecto")
+    print("M5 ya está integrada y validada; se omite sin escribir ni crear commit.")
+    raise SystemExit(0)
+
 if not MEDIA.is_file():raise SystemExit("BLOCKING: falta fuente image4.jpeg")
 raw=MEDIA.read_bytes()
 source_sha=hashlib.sha256(raw).hexdigest()
@@ -69,9 +125,6 @@ asset_sha=hashlib.sha256(data).hexdigest()
 if not data.startswith(b"RIFF") or data[8:12]!=b"WEBP" or len(data)>250_000:
     raise SystemExit("BLOCKING: WebP pelacables inválido o demasiado pesado")
 
-original=git_show("modulos/modulo5.html")
-if BLOCK5_NEW in original or NEW_WIRE in original:
-    raise SystemExit("BLOCKING: la reorganización de imágenes M5 ya existe parcialmente; revisar manualmente")
 if original.count(GROUP)!=1:raise SystemExit("BLOCKING: grupo de imágenes de Otras Herramientas no coincide")
 html=original.replace(GROUP,GROUP_REMAIN,1)
 if html.count(ANCHOR_CUTTER)!=1:raise SystemExit("BLOCKING: ancla Cutter no única")

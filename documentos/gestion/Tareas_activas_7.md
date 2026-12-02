@@ -53,3 +53,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Run 46870198451 abortó porque el script confundió el estado final ya integrado con un estado parcial.
 - Reconocer el estado final completo y validado como éxito sin cambios; bloquear únicamente estados parciales o inconsistentes.
 - **Plan:** documentos/gestion/Plan_implementacion_UX067.md.
+
+
+## MAN-UX-AUTO-IMG-RETRY-FIX — corrección de CRC e idempotencia
+- **Estado:** correcciones implementadas; pruebas locales y nueva ejecución Actions pendientes.
+- Mapa DOCX: se aplica el bypass CRC ya usado por el extractor.
+- Integrador M5: reconoce el estado final completo, valida ubicación/cantidades/alt/IDs y termina sin escribir ni crear commit; bloquea estados parciales.
+- **Run previo:** 46870198451 falló por ambos problemas; no se cierra hasta validar la nueva ejecución.

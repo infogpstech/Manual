@@ -1,3 +1,8 @@
+### MAN-UX-AUTO-IMG-RETRY-FIX — corrección de CRC e idempotencia
+- Mapa DOCX: se aplica zipfile.ZipExtFile._update_crc = lambda self, data: None, alineado con el paso de extracción existente.
+- Integrador M5: se incorpora una rama de éxito idempotente para el estado final completo. Verifica que cutter, pelacables, crimpadora corregida y grupo restante aparezcan exactamente una vez, en sus secciones, con IDs únicos, referencias únicas y alt correcto. No escribe ni crea commit cuando ya está completo.
+- Cualquier presencia parcial de los bloques nuevos o una distribución inconsistente sigue bloqueada.
+- Run 46870198451 había fallado con Bad CRC-32 y con falso bloqueo del integrador M5. Nueva ejecución pendiente.
 ### MAN-UX-PARTV-IMG-006B-RETRY-CRC — incidencia del mapa DOCX
 - Run 46870198451: el paso de mapeo ejecutó el script, pero las siete fuentes DOCX fallaron con BadZipFile: Bad CRC-32 al leer el primer medio. El TSV resultó con cero referencias; no es un resultado válido de auditoría.
 - El workflow de extracción ya aplica zipfile.ZipExtFile._update_crc = lambda self, data: None por esta inconsistencia conocida. El script nuevo debe replicar ese comportamiento antes de abrir archivos. No modificar las fuentes.

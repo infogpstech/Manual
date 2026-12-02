@@ -1,3 +1,10 @@
+### MAN-CP-MAN-UX-AUTO-IMG-RETRY-FIX — correcciones de reejecución
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: f887fa28bd6c6ecefb3ca69617541f793c4c244d.
+- Se replica en el mapa DOCX el bypass CRC ya usado por el extractor existente.
+- El integrador M5 reconoce el estado final completo, verifica bloques, ubicaciones, IDs, referencias y alt, y termina con éxito sin escribir ni crear commit. Los estados parciales siguen bloqueados.
+- Pruebas sintéticas previas: DOCX inline/tabla PASS; relación no resuelta PASS; py_compile PASS. Repetir Actions para validar CRC real e idempotencia real.
+- Run anterior 46870198451 falló por ambos problemas; no se declara PASS hasta validar la nueva ejecución.
+
 ### MAN-CP-MAN-UX-PARTV-IMG-006B-RETRY-CRC-START — corregir CRC de DOCX
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a3f5053df8c938dee1b4cf9a64433082c3792471.
 - Run 46870198451: extracción y paso de mapeo se ejecutan, pero ZipFile lanza Bad CRC-32 al leer medios. El workflow de extracción ya desactiva la verificación CRC por una anomalía conocida de las fuentes; el script nuevo debe usar el mismo comportamiento para poder leer los XML/media.

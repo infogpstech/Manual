@@ -1,5 +1,9 @@
 from pathlib import Path
+import zipfile
 from zipfile import ZipFile
+
+# Mantener el mismo tratamiento CRC que usa el extractor DOCX existente.
+zipfile.ZipExtFile._update_crc = lambda self, data: None
 import csv
 import hashlib
 import posixpath
