@@ -2193,3 +2193,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Siguiente: evaluar si las figuras fuente sin equivalente (infografías de recepción/identidad, llave/encendido, pedal, selector y relé) deben integrarse o si el texto/figuras actuales cubren el propósito; confirmar permisos y disponibilidad de carga binaria.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-RECEPTION-IMG-009C — decisión de integración visual Parte II
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 941b709e8de6dea7c092700cd6a35df546265c2f.
+- Se recupera y revisa el artefacto fuentes-extraidas (artifact 15526130421); se inspeccionan las figuras raster de Parte II y se consolidan los resultados WMF/EMF/WDP.
+- image14 (flujo de recepción), image15 (identidad del vehículo) e image17 (inspección visual interior) son figuras diferenciadas y pertinentes; image16 tiene cobertura parcial. image19, image20, image22 e image24 son apoyos contextuales opcionales.
+- image18.wmf no se integra por redundancia con el diagrama de encendido; image21.emf no aporta suficiente valor frente al texto/mapa existente; hdphoto1.wdp corresponde a relé y debe evaluarse en M7/Parte V; hdphoto2/3 están cubiertos por recursos existentes.
+- No se confirma licencia/autoría de las figuras fuente. Aunque el artefacto recupera los bytes, no hay una vía de carga binaria práctica y verificada mediante la escritura GitHub disponible en esta sesión. No se publican imágenes sin resolver permisos y transferencia.
+- MAN-UX-RECEPTION-IMG-009 permanece abierta. Se continúa con trabajo editorial independiente.
+
+

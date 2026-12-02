@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-RECEPTION-IMG-009C — decisión de integración visual Parte II
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 941b709e8de6dea7c092700cd6a35df546265c2f.
-- Se recupera y revisa el artefacto fuentes-extraidas (artifact 15526130421); se inspeccionan las figuras raster de Parte II y se consolidan los resultados WMF/EMF/WDP.
-- image14 (flujo de recepción), image15 (identidad del vehículo) e image17 (inspección visual interior) son figuras diferenciadas y pertinentes; image16 tiene cobertura parcial. image19, image20, image22 e image24 son apoyos contextuales opcionales.
-- image18.wmf no se integra por redundancia con el diagrama de encendido; image21.emf no aporta suficiente valor frente al texto/mapa existente; hdphoto1.wdp corresponde a relé y debe evaluarse en M7/Parte V; hdphoto2/3 están cubiertos por recursos existentes.
-- No se confirma licencia/autoría de las figuras fuente. Aunque el artefacto recupera los bytes, no hay una vía de carga binaria práctica y verificada mediante la escritura GitHub disponible en esta sesión. No se publican imágenes sin resolver permisos y transferencia.
-- MAN-UX-RECEPTION-IMG-009 permanece abierta. Se continúa con trabajo editorial independiente.
-
-
 ### MAN-CP-UX-EDT-147-START — inicio de normalización de secciones M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 941b709e8de6dea7c092700cd6a35df546265c2f.
 - Se audita modulos/modulo3.html (blob b8fbcc451c257f4f72717790eb32787bea5bc7bd); encabezados principales visibles: 1, 2, 3, 4, 6, 7, 8 y 9.
@@ -265,3 +256,12 @@
 - La tarea queda parcialmente abierta hasta disponer de diagramas OEM por marca/modelo/año y aprobación técnica para procedimientos específicos. MAN-UX-PARTV-IMG-006 sigue pendiente para figuras.
 - No se encontró un archivo dedicado de lista Beta en el árbol del repositorio. No iniciar Beta mientras queden tareas de implementación pendientes.
 - Siguiente prioridad: MAN-UX-INTRO-IMG-001 y matriz de imágenes, por el problema reportado de introducción ilegible e imágenes ausentes/mal ubicadas.
+
+
+### MAN-CP-UX-CUT-METHODS-005-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-CUT-METHODS-005 (implementación segura parcial): 5f6f314dd3e39e7ede7aa33df76efa6257e09f35.
+- M7 §11 y §7.3 incorporan límites de seguridad, resumen de cinco métodos, stop conditions y referencia a M9. Se elimina la recomendación genérica de corte de bomba/Main Relay.
+- Comparación inversa PASS; 9 IDs únicos, 0 duplicados; HTML balanceado; Code Review 0/0/0.
+- Procedimientos específicos permanecen bloqueados por falta de diagramas OEM y aprobación técnica. MAN-UX-PARTV-IMG-006 pendiente para figuras. No iniciar Beta.
+- Siguiente: MAN-UX-INTRO-IMG-001 y matriz de imágenes para corregir la introducción ilegible y completar/ubicar recursos visuales.
