@@ -1559,3 +1559,9 @@
 ### MAN-CP-MAN-STRUCTURE-004-MARKUP-TASK
 - Commit de registro de tareas: `d220876bd19592e0cd948ff3defcb340dd31d5b8`.
 - Tareas_activas_7.md incorpora el resultado del barrido estático de marcado M1–M10, distinguiendo su alcance de una validación HTML5 completa.
+
+
+### MAN-CP-MAN-STRUCTURE-004-MARKUP-CLOSE
+- Commit de changelog: `35c628d41723c099bda540d0caa7d192c00225fe`.
+- CHANGESLOGS.md registra el barrido estático M1–M10 y sus límites de validación.
+- Último commit de checkpoint de esta tanda: `872c11cdf17a40a0b58d80198fe1f7048a15d88f`; cierre de changelog: `35c628d41723c099bda540d0caa7d192c00225fe`.
