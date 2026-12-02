@@ -3579,3 +3579,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Inventario:** documentos/gestion/IMAGENES_FALTANTES_MODULOS.md. Incluye recurso propuesto, propósito, prioridad y condición de fuente/licencia.
 - **Riesgos:** los diagramas de gestión energética e IPDM E/R dependen de modelo/año/mercado; no representar pines ni conexiones. Las figuras de diagnóstico no deben sugerir intervenciones no autorizadas.
 - **Estado:** lista preliminar; no se crean ni integran imágenes. Investigación OEM y cotejo visual pendientes.
+
+
+### MAN-UX-NAV-INDEX-001 — sidebar del índice principal (2026-12-02)
+- **Archivos auditados:** index.html blob eedfca97895088f3e4faf336c5336bcd350f5caf; assets/css/style.css blob 0da2d27279463351894c93e0ebb66f84249e75ae; assets/js/navigation.js blob 70c01ebb3c4fe39e18f6f2eb83f516c7ea73b806; assets/js/main.js blob 86320c08cb439c053dff8c8008c7a2b435e1d559.
+- **Causa:** .portal-sidebar tenía display:none como estado base y display:block solo con .is-open. El enlace «Volver al Índice Principal» carga index.html; el estado .is-open no sobrevive a la navegación y el panel reaparece cerrado. El sidebar de los módulos tiene reglas separadas y no presenta esta misma condición.
+- **Solución aplicada:** regla CSS exclusiva para escritorio (min-width:851px): índice en dos columnas, sidebar visible/sticky y toggle oculto; la regla móvil del panel desplegable se conserva.
+- **Alcance:** solo assets/css/style.css; no se cambió navigation.js ni index.html. Respaldo exacto previo blob 0da2d27279463351894c93e0ebb66f84249e75ae.
+- **Pendiente:** verificar desktop, tablet y móvil en navegador; comprobar overflow del TOC, orden del grid y que el drawer móvil conserve su funcionamiento. No se declara QA visual completado.
