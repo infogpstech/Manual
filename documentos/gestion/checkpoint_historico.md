@@ -2053,3 +2053,17 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - MAN-UX-TOOLS-003B sigue abierta: figura original image13.png, pendiente de confirmar derechos y transferir el recurso binario. Próxima actividad: continuar con el cotejo de las figuras fuente de Parte I y demás módulos, sin detener las tareas no bloqueadas por este recurso.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-IMG-MATRIX-004 — inicio de matriz visual Parte I
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Se inicia el cotejo visual individual de las figuras de DOCX Parte I frente a assets y secciones HTML. Se inspeccionaron las referencias de M1, M2, M3 y M5 y el inventario de assets/images.
+- M2 utiliza figuras de modelos GPS, conectores, GV58LAU y GV75W; la correspondencia es parcial/aparente y no se asigna cada imagen por nombre. Se detecta ambigüedad en image8/image9 del conector de 16 pines: el HTML solo referencia un asset de conector, pero debe confirmarse si contiene ambas vistas.
+- Se detectan dos variantes de logotipo y queda pendiente establecer cuál corresponde a la fuente. Image10 (advertencia) podría estar cubierta por warning_icon.png; se mantiene como equivalencia no confirmada.
+- Image13 multímetro no está publicada; la subfase textual 003A está completada y 003B sigue abierta. Image14 probador de línea ya tiene cobertura temática en M5.
+- MAN-UX-IMG-MATRIX-004 auditada y registrada como tarea activa. Respaldos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS guardados antes de actualización.
+- No se movieron ni añadieron imágenes. Próximo: completar inspección visual y trazabilidad de M2/M3, resolver correspondencias ambiguas y continuar con las partes restantes sin inventar destinos.
+
+

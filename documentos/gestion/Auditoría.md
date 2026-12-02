@@ -2766,3 +2766,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - El contenido actualmente rotulado 8.1 desarrolla prevención de cortocircuitos, aislamiento de herramientas, manejo seguro, identificación de cables sensibles, coaxiales/fibra óptica y técnicas de desmontaje. Su relación temática es directa con el apartado 9, no con el apartado 8 de medidas personales/vehiculares.
 - Decisión: no mover el bloque ni cambiar su ID; renombrarlo como «9.1. Prevención de Cortocircuito y Manejo de Herramientas». Así se conserva la secuencia actual y se alinea la jerarquía con su contenido y con la referencia «siguiente sección» del apartado 9.
 - No se dispone en el artefacto fuente recuperado de una correspondencia documental verificable para estos títulos; la decisión se limita a coherencia interna del contenido publicado. No reescribir contenido técnico.
+
+### Verificación MAN-UX-AUD-038 — numeración del bloque de prevención M5
+- Se renombra el acordeón «8.1. Prevención de Cortocircuito y Manejo de Herramientas» a «9.1. Prevención de Cortocircuito y Manejo de Herramientas», manteniéndolo inmediatamente después de «9. Prevención de Accidentes».
+- La decisión conserva la jerarquía temática: el bloque 9.1 desarrolla cortocircuitos, herramientas, identificación de cables sensibles y desmontaje; el apartado 8 cubre espacio, vestimenta y medidas personales/vehiculares.
+- Se conserva íntegro el contenido, las imágenes, el orden, el ID m2_prevencion_de_corto_circuito, CSS y JS.
+- Comparación inversa contra respaldo exacto: PASS. Verificación estática: secuencia 6/8/9/9.1, 4 IDs de panel únicos, HTML balanceado (136/136).
+- Code Review estático: 0 blocking, 0 non-blocking, 0 nitpicks. No se ejecutó QA real de navegador ni Beta.

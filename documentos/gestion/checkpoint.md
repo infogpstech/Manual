@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-IMG-MATRIX-004 — inicio de matriz visual Parte I
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se inicia el cotejo visual individual de las figuras de DOCX Parte I frente a assets y secciones HTML. Se inspeccionaron las referencias de M1, M2, M3 y M5 y el inventario de assets/images.
-- M2 utiliza figuras de modelos GPS, conectores, GV58LAU y GV75W; la correspondencia es parcial/aparente y no se asigna cada imagen por nombre. Se detecta ambigüedad en image8/image9 del conector de 16 pines: el HTML solo referencia un asset de conector, pero debe confirmarse si contiene ambas vistas.
-- Se detectan dos variantes de logotipo y queda pendiente establecer cuál corresponde a la fuente. Image10 (advertencia) podría estar cubierta por warning_icon.png; se mantiene como equivalencia no confirmada.
-- Image13 multímetro no está publicada; la subfase textual 003A está completada y 003B sigue abierta. Image14 probador de línea ya tiene cobertura temática en M5.
-- MAN-UX-IMG-MATRIX-004 auditada y registrada como tarea activa. Respaldos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS guardados antes de actualización.
-- No se movieron ni añadieron imágenes. Próximo: completar inspección visual y trazabilidad de M2/M3, resolver correspondencias ambiguas y continuar con las partes restantes sin inventar destinos.
-
-
 ### MAN-CP-UX-IMG-MATRIX-004A — verificación visual M2/Parte I
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se inspeccionaron visualmente los recursos fuente image2–image12 y sus equivalentes publicados en assets/images.
@@ -274,3 +264,11 @@
 - MAN-UX-AUD-038 existente se actualiza. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-038/modulos__modulo5.html.
 - Plan UX048 y auditoría registrados. Sin cambios de código en este commit.
 - Siguiente: cambiar el rótulo, verificar secuencia y comparar contra respaldo.
+
+
+### MAN-CP-UX-AUD-038 — implementación y revisión estática M5
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- Se normaliza el rótulo 8.1 a 9.1 en el acordeón «Prevención de Cortocircuito y Manejo de Herramientas», manteniéndolo después de «9. Prevención de Accidentes» por su relación temática y la referencia contextual.
+- Se preservan contenido, imágenes, orden e ID. Comparación inversa PASS; 4 IDs de panel únicos; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-038 implementada y revisada. QA responsive/teclado real pendiente; no se ejecuta Beta.
+- Siguiente: continuar con la siguiente tarea activa según prioridad y dependencias; QA global sigue pendiente.
