@@ -1724,3 +1724,9 @@
 - Fecha: 2026-12-02. Excepción CSS aplicada a formularios de §3.1.2; commit 57ba7f2468e7d1158df08c8a436cb9e38a28eb60.
 - Los formularios de ejemplo y Tracklink usan altura natural, ancho máximo de 760px y no limitan su altura en móvil. Se mantiene la regla global para imágenes no documentales.
 - Respaldo CSS previo: 5c2e03b53b3186175cadb6cfb100d28478f15a9b.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS-LOG
+- Fecha: 2026-12-02. Registro de las dos excepciones de formularios M3 añadido a documentos/gestion/Tareas_activas_9.md; commit 68a634db77fa4e004313a609df3a6808e3569dbe.
+- Se mantiene pendiente la comparación visual para decidir si los dos documentos son redundantes o complementarios.
