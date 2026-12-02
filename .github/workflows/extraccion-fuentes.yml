@@ -8,7 +8,7 @@ on:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   extract:
     runs-on: ubuntu-latest
@@ -88,6 +88,8 @@ jobs:
           print('PNG web exportados:',len(web_assets))
           print('Extraccion completada:', os.listdir(out))
           PY
+      - name: Integrate verified image16 into M3
+        run: python scripts/integrar_infografia_m3.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas

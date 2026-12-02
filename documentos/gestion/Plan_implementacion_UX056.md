@@ -1,0 +1,28 @@
+# Plan UX056 — publicación de infografía original image16 en M3
+
+**Tarea:** MAN-UX-IMG-MATRIX-004  
+**Subfase:** MAN-UX-IMG-MATRIX-004C  
+**Rama:** redesign/manual-ux-2026-11-30
+
+## Fuente verificada
+Parte II image16.png, extraída del DOCX por el workflow existente; 1090×1042 px. Cotejada visualmente con PDF p.25. Contiene cinco verificaciones: vehículo estacionado, apertura de puertas, ausencia de tránsito de personas, inactividad de trabajos simultáneos y capacidad de encendido.
+
+## Cambios previstos
+- Publicar WebP optimizado en assets/images/m3_aseguramiento_area_trabajo.webp.
+- Insertarlo en M3 tras «Verificaciones previas del área de trabajo» y antes de la sección 4.
+- Añadir clase CSS dedicada, fluida, máximo 680px, altura automática y sin recorte.
+- Mantener intacta la lista textual ya existente.
+
+## Respaldos exactos
+- M3: blob 899e6b1fb98ed8cb58c0d14ccda40a0b711ce74a.
+- CSS: blob bf8eb8f4fe04647f4f2c3749b1a40df9fe5783e9.
+
+## Pruebas y aceptación
+- Cotejo visual con PDF p.25.
+- Hash del medio original y del WebP.
+- Comparación inversa byte por byte de HTML y CSS.
+- IDs únicos, una imagen, alt descriptivo, CSS balanceado y WebP válido.
+- QA desplegado móvil/escritorio y teclado pendiente.
+
+## Resultado
+La extracción y cotejo del recurso fuente están completados. La integración y las verificaciones estáticas se ejecutan en GitHub Actions; el resultado y hashes se incorporan al checkpoint generado por el script.
