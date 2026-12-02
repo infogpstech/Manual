@@ -1313,3 +1313,11 @@
 - QA estructural M2 PASS: 4 acordeones/4 paneles; 47 etiquetas div abiertas y 47 cerradas; títulos 2.3.2/2.3.3 únicos; no se alteran IDs ni assets existentes.
 - QA de numeración global PASS: M1–M10 tienen H1 prefijados 1–10 y todos los títulos de acordeón comienzan con el número de su módulo. Conteos [3,4,1,4,4,7,5,3,2,5].
 - Rama de trabajo verificada en `608a40b25727747738239a4e4a6673da66c3bed8`; `main` permanece en `ea538e965c6e4d250b698b8281b37019390afdb2`. No se encontró workflow push asociado al commit; Pages/Actions y QA visual real siguen sin confirmar.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-START
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional/documental registrado: `e8f1162b1330e6f70cf35a282701ef20007b779b`.
+- HEAD inicial verificado: `156381a1f7003c106f5e8ecc5f0c136c3a3b4daa`; checkpoint funcional previo `608a40b25727747738239a4e4a6673da66c3bed8`.
+- Respaldo exacto en memoria: M7 `74e794426bb5c16a39da6c4b5facb50269df5b25`; CSS `e1efe44adac3b36d2bd9802852b71079e64ece43`. Assets confirmados: cierre `3fddedb439eec12475725e66aa8ce292cfea5b01`, apertura `1ef42c5543ada7d9be67a98716709639e3c96e12`.
+- Plan UX097 actualizado antes de implementar.
