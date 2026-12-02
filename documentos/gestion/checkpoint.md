@@ -1952,3 +1952,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-ASSET-LOG-Tareas_activas_9.md
 - Fecha: 2026-12-02. Auditoría transversal registrada en documentos/gestion/Tareas_activas_9.md; commit 3c2529f541b158803e208a203097c2b6fbf8df4e.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-ASSET-LOG-CHANGESLOGS.md
+- Fecha: 2026-12-02. Auditoría transversal registrada en documentos/gestion/CHANGESLOGS.md; commit c9c560e97336302b51bfc1ef5bf26e3670791e78.
