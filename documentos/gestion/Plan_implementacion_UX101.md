@@ -104,3 +104,11 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - Cobertura visual: 99/99 imágenes informativas representadas una vez en mockups M2–M7; M1 y M8–M10 sin imágenes informativas.
 - IDs duplicados 0, alt ausentes 0, rutas cotejadas para módulos con imágenes, responsive móvil declarado en los diez mockups.
 - No es QA de navegador. Viewports y validaciones reales continúan pendientes de entorno autorizado.
+
+
+## Actualización — fidelidad editorial de mockups M3/M9/M10 (2026-12-02)
+- M3: mockup incluye 3.1.10 y el párrafo fuente de inicio de instalación.
+- M9: mockup refleja las cinco categorías y criterios del módulo; incorpora caso 1 sin inventar contenido técnico. El desarrollo del caso sigue pendiente en la fuente.
+- M10: mockup cubre los 18 términos del glosario y las cuatro filas de control documental; se alinea el texto de fabricantes con la fuente.
+- Validación estática PASS en balance de etiquetas, IDs, alt, rutas y responsive. Code Review sin bloqueantes. No se modifica código productivo ni contenido OEM.
+- QA de navegador/teclado/lector de pantalla y cotejo binario pendiente.

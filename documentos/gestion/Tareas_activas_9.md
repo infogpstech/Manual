@@ -216,3 +216,12 @@
 - Los diez mockups contienen media query responsive móvil.
 - M5 repite «Uso correcto» y «Precauciones» como subtítulos deliberados por herramienta.
 - No se declara QA de navegador, teclado ni lector de pantalla. La tarea UX101 continúa abierta para pruebas reales y cotejo visual de binarios.
+
+
+### MAN-UX-EDITORIAL-001 — fidelidad de mockups M3/M9/M10 (2026-12-02)
+- **M3:** mockup actualizado para incluir 3.1.10 y el párrafo fuente exacto; 30 imágenes se mantienen, 0 alt ausentes, 0 IDs duplicados y responsive presente.
+- **M9:** mockup actualizado con cinco pasos, cinco categorías de vehículo, criterio de suspensión, aviso de alto voltaje y caso 1. El caso de parabrisas térmico no tiene desarrollo en el módulo fuente; queda marcado como vacío editorial, sin añadir procedimiento.
+- **M10:** mockup ampliado a 18/18 términos del glosario y 4/4 filas de control documental; fabricantes con texto fuente y jerarquía agrupada.
+- Pruebas estáticas: etiquetas principales balanceadas, 0 alt ausentes, 0 IDs duplicados, 0 rutas inexistentes, viewport/media query presentes y 0 recursos externos.
+- Code Review estático sin bloqueantes. No se modifica HTML productivo ni contenido técnico.
+- Siguiente: QA visual responsive, navegación por teclado/lector de pantalla y cotejo binario de imágenes en entorno autorizado. Mantener pendiente el desarrollo validado del caso 1 de M9.

@@ -4383,3 +4383,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 **Resultado agregado:** 99/99 imágenes informativas representadas una sola vez en los mockups; 0 faltantes, 0 extras, 0 duplicadas y 0 alt ausentes. Todos los mockups declaran media query responsive móvil. IDs duplicados: 0 en los diez mockups. No se detectan títulos duplicados salvo «Uso correcto» y «Precauciones» en M5, repetidos intencionalmente por herramienta. Las rutas de los medios se cotejaron con el árbol Git para M2–M7; los módulos sin medios informativos no requieren rutas de imagen.
 
 **Alcance:** pruebas estáticas de texto/HTML y referencias; no equivalen a validación visual en navegador, teclado, lector de pantalla ni certificación técnica. El QA de navegador permanece pendiente de un entorno autorizado.
+
+
+## MAN-UX-EDITORIAL-001 — fidelidad de mockups M3, M9 y M10 (2026-12-02)
+- M3: el mockup anterior omitía 3.1.10. Se incorpora el encabezado y el párrafo exacto de «Inicio del procedimiento de instalación»; la imagen de comunicación al cliente queda después de esa sección.
+- M9: el mockup anterior omitía la categoría Motocicletas y el caso 1; además resumía/alteraba parte de las categorías. Se alinea con los cinco pasos y las cinco categorías de la fuente, incluye el criterio de suspensión y el aviso de alto voltaje. El caso «Interferencia por parabrisas térmicos (malla metálica)» solo está nombrado en la fuente; se indica que no tiene desarrollo ni conclusión, sin inventar procedimientos.
+- M10: el mockup anterior representaba 6 de los 18 términos del glosario. Se amplía a los 18 términos y cuatro filas del control documental; los tres apartados de fabricante se alinean con el texto fuente y se agrupan bajo «Particularidades por fabricante».
+- Validación estática M3/M9/M10: 30 imágenes informativas M3 conservadas; M9/M10 sin imágenes; alt ausentes 0; IDs duplicados 0; rutas inexistentes 0; balance de etiquetas principales correcto; viewport y media query móvil presentes; recursos externos 0.
+- Code Review del commit adba876d9aa2c348c985371bc109131618c7b07e: cambios limitados a mockups y checkpoint, sin modificaciones en módulos productivos ni instrucciones OEM. Sin bloqueantes estáticos.
+- QA de navegador, teclado, lector de pantalla y comparación binaria no ejecutados. El caso 1 de M9 queda registrado como contenido fuente incompleto pendiente de información validada.

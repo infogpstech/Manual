@@ -2145,3 +2145,14 @@
 - M9: se refleja la lista completa de cinco categorías de vehículos, los cinco criterios de evaluación, el criterio de suspensión y el caso 1 tal como aparecen en el módulo. Se elimina la plantilla genérica no respaldada; se deja anotado que el caso 1 no está desarrollado en el texto fuente.
 - M10: mockup ampliado a los 18 términos del glosario y las cuatro filas de control documental; se alinea el texto de los tres fabricantes con el módulo fuente y se añade encabezado padre «Particularidades por fabricante».
 - No se modifica ningún módulo productivo ni se altera contenido OEM. Validación estática y Code Review pendientes; QA navegador real pendiente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-M9-M10-MOCKUP-REVIEW
+- Fecha: 2026-12-02. Commit: adba876d9aa2c348c985371bc109131618c7b07e. Respaldos exactos previos: M3 b9aa27301710f5f727673bbc28890d31fab16646; M9 fbd572191837995185d163b904f66dd3bc0b751a; M10 e05ac2b0c53d3d7f8833147f2d49d312a058172a.
+- M3 incluye 3.1.10 con texto fuente exacto; imagen 23 permanece asociada al cierre del flujo.
+- M9 incluye cinco pasos y cinco categorías, criterio de suspensión, aviso de alto voltaje y caso 1. El caso de parabrisas térmico sigue sin desarrollo en la fuente; no se inventa procedimiento.
+- M10 representa 18/18 términos del glosario, 4/4 filas de control documental y los tres textos de fabricante alineados con la fuente.
+- QA estática: balance de section/div/article/figure/p/list/table = 0 diferencias en los tres mockups; 0 alt ausentes; 0 IDs duplicados; 0 rutas inexistentes; 3/3 viewport; 3/3 media query móvil; 0 recursos externos.
+- Code Review estático sin bloqueantes. No se modificó HTML productivo, CSS/JS compartido ni contenido OEM.
+- GitHub Actions Pages del commit adba876d9aa2c348c985371bc109131618c7b07e estaba queued en el último sondeo; no declarar CI PASS hasta completar.
+- Siguiente: QA visual real responsive, teclado y lector de pantalla; cotejo binario de medios; resolver el contenido del caso 1 de M9 solo con información validada. main sigue protegida y sin cambios de esta sesión.

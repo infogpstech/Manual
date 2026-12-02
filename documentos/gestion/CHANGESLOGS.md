@@ -1275,3 +1275,11 @@
 - Se valida la cobertura de imágenes: 99/99 informativas representadas una sola vez en los mockups; faltantes/extras/duplicadas/alt ausentes 0.
 - IDs duplicados 0 y media query responsive móvil presente en los diez mockups.
 - M5 conserva etiquetas paralelas deliberadas por herramienta. QA de navegador/teclado/lector de pantalla sigue pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / fidelidad de mockups M3/M9/M10
+- M3: mockup ampliado con la sección 3.1.10 y su texto fuente exacto.
+- M9: se completa la representación de cinco categorías y el caso 1. Se deja explícito que el caso no está desarrollado en el módulo fuente; no se agregan instrucciones.
+- M10: se incorporan los 18 términos del glosario y las cuatro filas del control documental; textos de fabricantes alineados con el manual.
+- Pruebas estáticas PASS: etiquetas balanceadas, 0 alt ausentes, 0 IDs duplicados, 0 rutas inexistentes, viewport/móvil presentes, sin recursos externos.
+- Code Review estático sin bloqueantes. QA navegador real pendiente.
