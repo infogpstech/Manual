@@ -675,3 +675,12 @@
 - Se actualizaron matriz de medios, trazabilidad, auditoría y tareas. Comparación inversa PASS; 8 IDs únicos, HTML balanceado.
 - La matriz global permanece abierta: image13 multímetro con marca de agua; Parte II image16 área de trabajo pendiente de publicación; confirmar identidad binaria de image17. QA visual real/Beta pendientes.
 - Siguiente: continuar con M3 image16 y buscar un recurso autorizado de multímetro; luego revisar imágenes restantes por módulo y ubicación.
+
+
+### MAN-CP-MAN-UX-IMG-RECOVERY-002 — lista de pendientes y extractor local
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Se añade `documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md` con fuente enlazada, contexto y alias exactos para entrega individual; `scripts/extraer_imagenes_fuentes_local.py` permite extraer medios PDF/DOCX desde una carpeta local.
+- Actions run 46874465522 SUCCESS: PDF 115 páginas, 302 imágenes incrustadas, 24 páginas fallback; siete DOCX, 223 medios auditados; inventario 549 filas y cero errores.
+- La lista prioriza Parte I image7, Parte II image16 y recursos de Parte V image4/5/6/7/15/16/17/18/23/31. Se excluyen solicitudes repetidas de medios ya cubiertos o integrados.
+- El script conserva originales, formatos especiales y produce inventario TSV con SHA-256; se añadió compatibilidad con CRC histórico de las fuentes DOCX.
+- Pendiente: prueba local del usuario; no se declara validación en su equipo. Plan UX073.
