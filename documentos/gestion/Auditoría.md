@@ -3277,3 +3277,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - `image13.png` muestra una fotografía de multímetro con marca de agua «pngtree» y se excluye. M5 ya dispone de `m5_multimetro_digital.svg`, ilustración original genérica.
 - Las correspondencias de image2–image6, image8–image12 ya constan en MAN-UX-IMG-MATRIX-004A. Los recursos se mantienen en sus destinos existentes; no se modifica HTML/CSS/JS ni se añaden assets.
 - Aceptación: los 14 medios raster y el WDP tienen destino o exclusión documentada; inspección visual de los elementos pendientes PASS; sin duplicados nuevos. Tarea completada. Plan UX077.
+
+
+### MAN-UX-PARTV-IMG-006D — asignación contextual de los 31 medios
+- Fuente inspeccionada: artifact `fuentes-extraidas.zip`, ID 15596249451, run 46871152142. Mapa `docx_image_context.tsv`: 31 referencias para Parte V, todas con estado OK y con párrafo/contexto/bytes/SHA-256. Se revisaron visualmente los 31 medios raster.
+- Asignación: image1–4 → M7 señal/encendido; image5–9, image15–17 e image19 → M7 bomba/fusilera; image10–12 e image29 → QR/video; image13 → Sleep Mode (ya integrada); image14 → testigo (ya integrada); image18, image20–23 → ignición/BCM/arranque; image25–28, image30–31 → motocicletas/CDI.
+- image4 se referencia en dos párrafos (p31/p269) pero corresponde al mismo archivo físico; evitar duplicación. image13 aparece en p98/p100 y se mantiene una sola referencia publicada. image24 aparece en p229/p260 y es duplicado exacto del icono maestro `assets/images/warning_icon.png`; no publicarlo de nuevo.
+- La inspección de `assets/images/` no encontró equivalentes exactos adicionales para las fotografías/diagramas específicos pendientes. Los assets M7 image13/image14 existentes se reutilizan.
+- Restricciones: diagramas de relay, fusilera, BCM y CDI dependen del modelo/año/configuración; no validar terminales, polaridad ni método por similitud visual. Requieren documentación OEM legible y aprobación técnica antes de incorporarse como instrucciones. QR no se publica sin verificación de destino, contenido y permiso.
+- Resultado de auditoría: mapeo editorial PASS; publicación técnica de diagramas y QR bloqueada correctamente; cero cambios funcionales/assets. Plan UX078.
