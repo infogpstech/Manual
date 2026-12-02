@@ -1020,3 +1020,12 @@
 - Sin cambios HTML/CSS/JS/assets ni pruebas eléctricas. No se publican diagramas ni procedimientos de corte/relé sin OEM y aprobación técnica.
 - Auditoría, matriz, tareas, Plan UX093 y changelog actualizados en este commit.
 - Siguiente: resolver bloqueo P0 de M7 y dependencias OEM; continuar auditoría de Parte V sin publicar procedimientos no validados.
+
+
+### MAN-CP-MAN-SRC-011-G-TOOLS-UPDATE — actualización de cotejo M5
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 482769e624233b47a45e31ae1e1f7e8905dd4f7f.
+- M5 blob 1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7, líneas 31–180 y 184–300, cotejado con texto extraído Parte I DOCX blob 49f85292df0ae2eabe6e7ec538f9025ef462ce84.
+- Corrección del registro anterior: M5 sí contiene sección básica de multímetro (líneas 58–68); cobertura parcial, no ausente.
+- Se mantienen brechas: explicación/limitaciones del probador de línea, descripción de otras herramientas, inventario de otros materiales y checklist logístico.
+- No se trasladan medición de corriente desde batería, sondeo/pinchado ni procedimientos de probador incandescente sin aprobación técnica. No se modificó M5.
+- Plan UX094, auditoría, matriz, tareas y changelog actualizados en este commit.

@@ -1698,3 +1698,16 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | M7 línea 361 | Prueba de cortar conductor e intentar arrancar | Hallazgo P0 reconfirmado; método no universal seguro | Mantener bloqueada la modificación hasta aprobación técnica; preparar sustitución segura sin pasos invasivos |
 
 **Resultado:** inspección visual de 31 medios y cotejo de §§6.5.1–6.5.5. Sin cambios de HTML/assets. Derechos, QR y validación OEM siguen pendientes.
+
+
+
+### MAN-SRC-011-G-TOOLS — cotejo actualizado de herramientas M5 (2026-12-02)
+| Requisito fuente Parte I | M5 actual | Estado | Decisión |
+|---|---|---|---|
+| Multímetro: descripción, uso y precauciones | Sección en líneas 58–68 con descripción general y advertencia sobre escalas de resistencia/corriente en circuitos energizados | Parcial, no ausente | No trasladar medición de consumo ni sondeo/pinchado sin procedimiento autorizado |
+| Probador de línea: LED/incandescente y riesgos | Describe comprobación general; cautelas SRS/airbag, cables sensibles y CAN aparecen en secciones posteriores | Parcial | Precisar límites solo con validación técnica; no recomendar probador incandescente de forma general |
+| Otras herramientas | Imágenes de ratchet/juego de llaves y pinza de corte, sin explicación individual | Parcial | Cotejar identidad, uso y límites antes de ampliar |
+| Otros materiales utilizados | Encabezado presente, sin inventario | Pendiente | Recuperar lista verificable de fuente/operación |
+| Preparación logística | Sin checklist desarrollado localizado en el texto extraído | Pendiente | Confirmar inventario aprobado; no inferir materiales |
+
+**Nota de estado:** se corrige la observación histórica «M5 no tiene sección de multímetro»; el HTML actual sí contiene una sección básica. No se modificó código ni se trasladaron procedimientos eléctricos de la fuente.

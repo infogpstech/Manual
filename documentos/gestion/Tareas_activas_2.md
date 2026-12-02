@@ -195,3 +195,15 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Pruebas:** revisión visual de nueve imágenes web y dos etiquetas; lectura estática de M2 líneas 54–312; inventario de assets y SHA verificados. Sin pruebas eléctricas ni validación OEM.
 - **Siguiente:** obtener fichas oficiales exactas, completar revisión de los 14 medios originales y resolver las asignaciones de IO antes de cualquier cambio editorial.
 - **Plan:** documentos/gestion/Plan_implementacion_UX092.md.
+
+
+
+### Resultado MAN-SRC-011-G-TOOLS — cotejo actualizado M5 (2026-12-02)
+- **Estado:** auditoría documental actualizada; brechas editoriales identificadas; implementación sigue bloqueada hasta completar auditoría global y validar cualquier contenido eléctrico.
+- **M5 actual:** blob `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`. Se confirma sección básica de multímetro en líneas 58–68; por tanto, el registro anterior «no tiene sección completa» se actualiza a **cobertura parcial**.
+- **Multímetro:** no trasladar la medición de corriente desde batería ni sondeo/pinchado de conductores descritos en fuente sin procedimiento aprobado, instrumento, protección y límites específicos.
+- **Probador:** cobertura general; advertencias sobre SRS, BCM, ECU y CAN están repartidas en secciones posteriores. La fuente advierte riesgos del probador incandescente; no usarlo como recomendación general.
+- **Otras herramientas:** ratchet/juego de llaves y pinza de corte aparecen en imágenes sin explicación individual suficiente.
+- **Materiales/logística:** «Otros materiales utilizados» está vacío y no se localizó un checklist desarrollado de preparación logística.
+- **Pruebas:** cotejo de M5 líneas 31–180 y 184–300 con el texto extraído de Parte I; no se realizaron mediciones ni pruebas eléctricas. Sin cambios HTML/CSS/JS/assets.
+- **Plan:** documentos/gestion/Plan_implementacion_UX094.md.
