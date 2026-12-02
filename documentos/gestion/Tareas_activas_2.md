@@ -102,3 +102,13 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - Verificación estática PASS: M8/M9/M10 tienen 1/2/3 acordeones; navigation.js asigna IDs dinámicos y genera anchors a la página correspondiente.
 - IDs únicos: 5/6/7; hashes internos válidos; retorno al índice presente.
 - No se modifica código al no detectarse fallo reproducible. QA real de navegador/teclado/lector sigue pendiente.
+
+
+
+### MAN-SRC-011-G — recuperación segura de contenido M8–M10
+- **Estado:** recuperación editorial segura implementada y revisada estáticamente; los procedimientos eléctricos detallados permanecen excluidos/bloqueados.
+- **M8:** MAN-UX-EDT-143 incorpora flujo de triage de seis pasos y tabla de ocho síntomas con primera verificación no invasiva y derivación a monitoreo/técnico responsable. Commit 16fc2c17847c038eb76d9da43443361f0fa00438.
+- **M9:** MAN-UX-EDT-144 incorpora evaluación de factibilidad y suspensión para híbridos/EV, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama. Commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe.
+- **M10:** MAN-UX-EDT-145 elimina afirmaciones específicas no respaldadas sobre VAG/Toyota-Lexus/BMW-Mini y remite a documentación OEM por modelo/año/versión. Commit 5828ffa0c760f8d182377117331f84cae02bf0d3.
+- **Límites:** no se trasladan valores de consumo/corriente, pinouts, fusibles, relés, cortes, restauración de circuitos ni procedimientos de batería. Se mantiene bloqueada la validación técnica OEM.
+- **Plan:** documentos/gestion/Plan_implementacion_UX086.md.

@@ -3394,3 +3394,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - navigation.js genera los IDs de acordeones y enlaces del índice de forma dinámica.
 - La verificación estática no sustituye QA de navegador, teclado, foco, lector de pantalla o red lenta.
 - No se modifica código.
+
+### MAN-SRC-011-G — recuperación segura de contenido M8–M10
+- M8: triage inicial de seis pasos y ocho síntomas; la primera respuesta es visual/no invasiva y deriva a monitoreo o procedimiento autorizado. No se publican pasos de fusibles, relés, cortes, restauración, corriente en serie ni batería.
+- M9: evaluación previa de factibilidad para EV/HV, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama; separa ubicación GPS de bloqueo y exige detener si no hay procedimiento aprobado.
+- M10: se sustituyen afirmaciones no respaldadas sobre VAG, Toyota/Lexus y BMW/Mini por cautelas de consulta OEM por modelo/año/versión.
+- Commits: M8 16fc2c17847c038eb76d9da43443361f0fa00438; M9 61ba35d91de85e16a7cd24e0879c18119f8aeafe; M10 5828ffa0c760f8d182377117331f84cae02bf0d3.
+- **Resultado:** recuperación editorial segura completada para el alcance autorizado. Valores, mediciones, pinouts y procedimientos técnicos permanecen bloqueados por OEM. QA real de navegador pendiente.
