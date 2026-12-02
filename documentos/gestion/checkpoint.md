@@ -1847,3 +1847,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M5-AUDIT
 - Fecha: 2026-12-02. Auditoría estructural M5 registrada en Auditoría.md; commit f3b11079ddbb09f5af874f0df7726c0f1ad2b24f.
 - 18 encabezados/32 imágenes; títulos «Uso correcto»/«Precauciones» son patrón repetido por herramienta; cinco alt vacíos son iconos decorativos; sin títulos de galería detectados.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M5-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive M5 creado en documentos/gestion/mockups/mockup_editorial_m5.html; commit 60bf90965917a8b7ac742ac67d3b63d244391c60.
+- Incluye tarjetas de herramientas y bloques de seguridad con imágenes asociadas; estructura de dos columnas en escritorio y una en móvil. No equivale a QA real de navegador.
