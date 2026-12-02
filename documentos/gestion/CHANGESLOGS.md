@@ -1086,3 +1086,13 @@
 - El filtro detecta dos encabezados genéricos de galería en M3. Rutas src repetidas en M2/M3/M5 corresponden a iconos de advertencia compartidos.
 - No se detectaron duplicados exactos de rutas de imágenes de contenido dentro de un mismo módulo. La comparación visual de archivos distintos sigue pendiente.
 - No se realizaron cambios en módulos, CSS ni assets.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: primera implementación M3
+- `modulos/modulo3.html`: reorganización de §3.1.6 en bloques de identificación, preparación y encendido; eliminación de los dos encabezados genéricos de galería; integración contextual de las imágenes existentes junto a sus pasos. No se borraron ni sustituyeron recursos.
+- `assets/css/style.css`: excepciones semánticas responsive para el formato de orden de trabajo y la infografía de recepción; clase específica para las imágenes de los pasos. La altura global de 260px no se altera para el resto del manual.
+- `documentos/gestion/mockups/mockup_editorial_m3.html`: mockup responsive con recursos del repositorio para revisión de escritorio y móvil.
+- Respaldos previos: HTML `e824064f4badf9eecc31262de9cd7dac9ba65631`; CSS `fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99`.
+- QA estática: div 60/60, IDs duplicados 0, alt ausentes 0, seis recursos de pasos conservados, encabezados genéricos retirados. No se declara QA visual de navegador ni comparación de brillo de formularios.
+- Commits funcionales: `e19e7ed3174021e52a2df11cabbea57ae3e3c857`, `3ef49f55aef6b2a8b406e0a40215a9c45376156a`, `6e71da913c8942667ee70f0610ef6ed28e404409`.
