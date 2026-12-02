@@ -1148,3 +1148,6 @@
 - M10: retirados dos H3 redundantes en Glosario y Control documental; mockup responsive `mockup_editorial_m10.html`.
 - M9 «Caso 1» queda pendiente de confirmar/desarrollar con información verificada. No se inventó contenido de caso.
 - QA de navegador real y comparación visual de recursos pendientes.
+
+## 2026-12-02 — Mockup editorial M2
+- Se agregó `documentos/gestion/mockups/mockup_editorial_m2.html`, con bloques responsive para modelos GPS, etiquetas, periféricos y electrónica automotriz moderna. QA navegador pendiente.
