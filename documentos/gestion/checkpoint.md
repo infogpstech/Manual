@@ -1841,3 +1841,9 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-RECORD-Auditoría.md
 - Fecha: 2026-12-02. Registro de M4 actualizado en documentos/gestion/Auditoría.md; commit fd5e231bbb6ac4cdd69eb86258568d03309c8420.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M5-AUDIT
+- Fecha: 2026-12-02. Auditoría estructural M5 registrada en Auditoría.md; commit f3b11079ddbb09f5af874f0df7726c0f1ad2b24f.
+- 18 encabezados/32 imágenes; títulos «Uso correcto»/«Precauciones» son patrón repetido por herramienta; cinco alt vacíos son iconos decorativos; sin títulos de galería detectados.
