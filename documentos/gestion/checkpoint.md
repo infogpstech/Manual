@@ -1,3 +1,10 @@
+### MAN-CP-UX-RECEPTION-IMG-009C-START — auditoría de image14/image15
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 59b4f1899d5620e1985cd840bcd7768e4bb8f746.
+- Parte II image14.png (842×1264; SHA-256 28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0) es la infografía del procedimiento de recepción; image15.png (1047×1203; SHA-256 3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3) resume la identificación del vehículo.
+- Los assets existentes m1_inspeccion_de_vehiculo_14.png y _15.png son collages de controles interiores y no corresponden a estas fuentes; se conservan.
+- Destinos auditados: M3 §4 (recepción) y M3 §6 (confirmación de identidad). Respaldo M3 blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd; CSS blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
+- Siguiente: generar WebP independientes, insertar, comparar inversamente y registrar commit/checkpoint.
+
 ### MAN-CP-UX-IMG-MATRIX-004D-CLOSE — commit image17 confirmado
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 848b1ab512f16047f9d64874b0239851f23c78a0.

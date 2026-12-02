@@ -138,3 +138,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Workflow:** 46792208614 SUCCESS.
 - **Resultado:** infografía original image17 publicada en M3 sección 5 como recurso independiente. La fotografía existente _17 se conserva.
 - **Siguiente:** continuar la matriz con el multímetro sin marca de agua/licencia y cotejar recursos restantes. QA Pages responsive/teclado pendiente.
+
+
+## MAN-UX-RECEPTION-IMG-009C — integrar image14/image15
+- **Estado:** auditoría y respaldo completados; implementación automatizada pendiente.
+- **Alcance:** image14 en M3 §4; image15 en M3 §6, confirmación de identidad.
+- **Hallazgo:** assets existentes _14/_15 son collages de controles interiores, no equivalentes. Conservarlos.
+- **Respaldos:** M3 blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd; CSS blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
+- **Plan:** documentos/gestion/Plan_implementacion_UX058.md.

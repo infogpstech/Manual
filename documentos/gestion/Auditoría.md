@@ -2945,3 +2945,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Asset WebP nuevo publicado y referenciado una sola vez en M3 §5. Se mantiene la fotografía m1_inspeccion_de_vehiculo_17.png intacta y separada de la infografía fuente.
 - Comparación inversa exacta, IDs únicos, CSS balanceado, alt descriptivo y hash de fuente verificado por el script.
 - QA de despliegue móvil/escritorio y teclado pendiente.
+
+
+### MAN-UX-RECEPTION-IMG-009C — auditoría de image14/image15
+- M3 §4, líneas 170–187: texto de aproximación y recepción del cliente; destino de Parte II image14.
+- M3 §6, líneas 206–220: encabezado «I. Confirmación de Identidad del Vehículo»; destino de Parte II image15.
+- image14 (842×1264) describe saludo/presentación, acercamiento cordial, solicitud de llaves/control y acompañamiento. image15 (1047×1203) describe marca, modelo, color, año, placa y VIN, con cotejo contra OT.
+- Los recursos _14/_15 publicados son collages de controles interiores, por lo que no corresponden a los originales. No reemplazarlos.
+- Respaldos exactos: M3 blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd; CSS blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
