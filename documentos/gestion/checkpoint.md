@@ -1910,3 +1910,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-8-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive creado en documentos/gestion/mockups/mockup_editorial_m8.html; commit d6e440aeaf4263618f961023e57a3f66a35a0726. Maqueta estructural para escritorio/móvil; QA navegador pendiente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-9-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive creado en documentos/gestion/mockups/mockup_editorial_m9.html; commit 3349242a6c2600c82e0c5cd76aef285fb17ea724. Maqueta estructural para escritorio/móvil; QA navegador pendiente.
