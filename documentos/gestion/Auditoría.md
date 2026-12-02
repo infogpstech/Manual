@@ -3197,3 +3197,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **PDF fallback:** 24 páginas sin objeto raster independiente cuentan con PNG completo; solo se requiere recorte manual si se necesita aislar una figura.
 - **Riesgo:** los esquemas de relé, fusibles y CDI no son instrucciones universales; no publicar ni asignar sin identificar aplicación y validar con documentación OEM.
 - **Limitación:** el script local nuevo requiere ejecución en el equipo del usuario para validar dependencias/entorno; PyMuPDF es necesario para PDF. El bypass CRC reproduce la compatibilidad histórica de los DOCX del repositorio.
+
+
+### MAN-UX-IMG-RECOVERY-002 — revisión del script local
+- El script local conserva todos los medios DOCX y no depende de Word instalado; incluye el bypass CRC ya utilizado por los scripts de fuente del repositorio.
+- Se amplía el recorrido XML para considerar párrafos dentro de tablas, además de párrafos directos.
+- PDF: extrae XObjects e imágenes detectadas por página; si no hay imagen recuperable, genera render PNG completo a 2×.
+- El TSV registra documento, tipo, página/párrafo, contexto, formato, bytes y SHA-256.
+- Revisión estática: sin cambios sobre documentos fuente; los formatos WMF/EMF/WDP se conservan. La prueba local queda pendiente por depender del entorno del usuario.
