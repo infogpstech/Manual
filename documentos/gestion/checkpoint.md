@@ -1942,3 +1942,9 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M2-MOCKUP-RECORD
 - Fecha: 2026-12-02. Mockup M2 registrado en documentos/gestion/CHANGESLOGS.md; commit 848c7280f237fe37262eb521f60976d8434a78f0.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-ASSET-AUDIT
+- Fecha: 2026-12-02. Auditoría transversal de imágenes M1–M10 registrada en Auditoría.md; commit 88ffe9a319fd5814e5ab3819e20d1c63c86494ec.
+- 99 usos/98 rutas únicas; reutilización intermodular de m2_prevencion_de_corto_circuito_11.png; candidato PNG/WEBP en M7 pendiente de cotejo binario. Conector no soporta descarga binaria, por lo que no se afirma igualdad ni diferencia visual.
+- Se identificó cascada CSS con reglas de imagen históricas solapadas; consolidación queda condicionada a pruebas de regresión en navegador.
