@@ -785,3 +785,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - La inspección de contexto confirma que los bloques añadidos posteriormente en M6 y M8 son precauciones operativas; los bloques adicionales de M2/M5 también advierten sobre alimentación/conexiones, medición eléctrica, airbags o desconexión de batería. No se cambió texto técnico.
 - **Hallazgo de seguridad separado:** M2 conserva una recomendación de eliminar un conector defectuoso y realizar conexiones directas. El icono rojo solo clasifica el riesgo; no valida el procedimiento. Mantenerlo bajo MAN-SRC-011-P para revisión técnica/OEM; no modificarlo en esta tarea.
 - Sin cambios de HTML, CSS ni assets en esta reconciliación. Conteo y distribución confirmados por lectura de los diez módulos.
+
+
+## MAN-SRC-011-O — sincronización de matriz de trazabilidad
+- **Estado:** actualización documental implementada; revisión de alcance completada.
+- **Commit de matriz:** `51524729d0e305ef049fa989d49911a9d170a6f6`.
+- Se añadió una sección fechada al final de `Matriz_trazabilidad_fuentes_web.md` con el estado de M1 §1.3, M2 §2.3, M3 recepción, M4 tendido/registro, M6 desmontaje/higiene y M8 fallas/reclamos.
+- Se conserva el historial; se distingue cobertura editorial de aprobación técnica. Los procedimientos OEM, los derechos de medios y la QA visual siguen abiertos donde corresponde.
+- **Pruebas:** comparación por append (contenido histórico intacto); sin cambios de código ni assets; revisión de consistencia documental sin incidencias bloqueantes.
+- **Pendiente:** cotejo global de fuentes y QA visual/navegación en navegador real; no cerrar tareas OEM por esta actualización.
