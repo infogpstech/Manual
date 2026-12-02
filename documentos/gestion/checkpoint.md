@@ -1512,3 +1512,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de tareas registrado: `fa6f41fdd3f85d99d29c26dab02ed7229085e193`.
 - Revisión estática de alt: todas las etiquetas vacías corresponden a iconos decorativos de advertencia; variantes amarilla/roja distintas, sin duplicación.
+
+
+### MAN-CP-MAN-WARN-CLASS-002-AUDIT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de auditoría registrado: `2e4ce768fa61ffc107d0e930f0eb10a4f61dbd50`.
+- Auditoría.md registra el conteo de alt y la distinción cromática entre iconos de advertencia.
