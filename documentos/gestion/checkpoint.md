@@ -1488,3 +1488,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de tareas registrado: `265b76d65d6ac52d5e835ef134a1c9d937f444be`.
 - Búsqueda interna confirma CAN genérico en fuentes I/II/PDF y ausencia de HighCam/LowCam/BUS CAM; no se cambia terminología sin fuente.
+
+
+### MAN-CP-MAN-PRESABERES-BUSCAM-001-PLAN
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de plan registrado: `b769e0363e5b4456903e62ee64eb9e4dc348b610`.
+- UX096 documenta ausencia de HighCam/LowCam/BUS CAM en fuentes internas y mantiene el bloqueo terminológico.
