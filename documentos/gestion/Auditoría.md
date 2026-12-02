@@ -3855,3 +3855,16 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Brecha confirmada y corregida:** M2 §2.3 se amplía con 2.3.2 «Antena GPS externa» y 2.3.3 «Servicio de micrófono», a partir de Parte VI §6.10. Se explicita compatibilidad condicionada (GV310LAU/GV300W según fuente), protección del cable, ubicación y verificación final; se excluyen pinouts y asignaciones de color no confirmadas por ficha técnica.
 - **Respaldo previo M2:** blob `177a6da1a63e869db12c0eb93868aeb35d61388e`. No se modifican los DOCX fuente.
 - **Alcance de esta fase:** cotejo textual por secciones y palabras clave; la matriz de figuras/tablas sigue pendiente y no se declara auditoría integral de medios.
+
+
+## MAN-UX-IMG-LOCK-001 — integración de iconos inline de seguros (2026-12-02)
+- **Rama:** `redesign/manual-ux-2026-11-30`. **HEAD inicial:** `156381a1f7003c106f5e8ecc5f0c136c3a3b4daa`.
+- **Archivos auditados:** `modulos/modulo7.html`, `assets/css/style.css`, PNG originales de cierre/apertura y `Plan_implementacion_UX097.md`.
+- **Hallazgo actualizado:** los dos PNG, ausentes en el checkpoint anterior, ya están presentes en el árbol de la rama. Ambos son RGBA de 385 × 496 px; blobs cierre `3fddedb439eec12475725e66aa8ce292cfea5b01`, apertura `1ef42c5543ada7d9be67a98716709639e3c96e12`.
+- **Ubicaciones confirmadas:** M7 §7.2.1, instrucción de pulsar dos veces cierre; M7 §7.2.2, nota técnica, instrucción de pulsar dos veces apertura. No se detectaron otras instrucciones equivalentes en el inventario M1–M10 registrado.
+- **Respaldos previos:** M7 `74e794426bb5c16a39da6c4b5facb50269df5b25`; CSS `e1efe44adac3b36d2bd9802852b71079e64ece43`. Copias exactas conservadas durante la ejecución en memoria de trabajo; no se versionan temporales.
+- **Implementación:** se agregan dos imágenes inline con alt contextual y clase `.remote-control-icon`. Se conserva el WebP combinado de Sleep Mode como referencia visual independiente.
+- **CSS:** altura 24 px, ancho automático, object-fit contain, alineación vertical, margen lateral y fondo oscuro discreto para contraste; no se alteran reglas globales.
+- **Comparación:** contenido final M7/CSS coincide exactamente con los cambios preparados sobre los respaldos; sin cambios ajenos al alcance.
+- **Pruebas:** dos iconos y referencias correctas; WebP preservado; regla CSS única; div balanceados; IDs duplicados 0. Resultado estático PASS.
+- **Limitación:** no se dispone de navegador real en esta ejecución; QA visual desktop/móvil y comprobación de legibilidad permanecen pendientes.
