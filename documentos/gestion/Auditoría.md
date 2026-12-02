@@ -4450,3 +4450,22 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Cotejo PDF pp. 33–36: confirma el material sobre medición/indicadores, relés, coaxial/fibra y advertencias. El contenido M3 ya recoge el método del probador de línea; M7 ya cubre selección/uso de relés; M5 ya describe coaxial/fibra y advierte sobre cables sensibles. La figura comparativa coaxial/fibra no tiene equivalente visual en la web; las imágenes M5 `_7`, `_9`, `_10` son arnés, conector amarillo y conductores entrelazados, no esa comparación.
 - Decisión: no importar la figura coaxial/fibra ni añadir imágenes de relés/medición en esta fase; el origen se ha identificado, pero la autorización de reutilización y la validación OEM del contenido siguen pendientes. El brillo del probador de línea se considera indicativo, no medición cuantitativa; no se reescribe sin aprobación técnica.
 - Los logos Tracklink cuadrados/horizontales no referenciados se conservan. No se borran ni se añaden a la interfaz.
+
+
+### MAN-UX-IMG-074 — auditoría de iconos de cierre/apertura M7 (2026-12-02)
+**Rama:** `redesign/manual-ux-2026-11-30` · **HEAD de auditoría:** `52bd6b90b5592dbfd8d2493a0ddf8f0bef2a8b50`
+
+| Archivo | Ubicación | Hallazgo | Impacto / acción |
+|---|---|---|---|
+| `modulos/modulo7.html` | §7.2.1, línea 218 | El botón de cierre ya usa `m7_sleep_mode_locks.png` inline con alt descriptivo. | Conservar junto a la acción de pulsar cierre para Sleep Mode. |
+| `modulos/modulo7.html` | §7.2.1, líneas 227–230 | Un contenedor independiente presenta `m7_sleep_mode_locks.webp` como secuencia de candados abiertos/cerrados. El WebP contiene múltiples iconos en dos filas y no corresponde al recurso individual que se debe usar como referencia de botón. | Retirar solo el contenedor de presentación; no borrar el archivo binario todavía. |
+| `modulos/modulo7.html` | §7.2.2, línea 320 | El botón de apertura ya usa `m7_sleep_mode_unlocks.png` inline con alt descriptivo. | Conservar junto a la acción de pulsar apertura. |
+| `documentos/gestion/mockups/mockup_editorial_m7.html` | línea 9 | El unlock se muestra como medio aislado; lock y WebP compuesto se muestran en una fila de medios. | Cambiar a iconos inline en el texto/acción correspondiente; retirar el medio compuesto. |
+| `assets/css/style.css` | regla `.remote-control-icon` | Ya dispone de tamaño compacto (24 px), alineación vertical y padding. | Sin cambio CSS necesario. |
+| `assets/images/m7_sleep_mode_locks.png` | recurso individual | Imagen inspeccionada: candado cerrado, icono de botón lock. SHA Git blob `3fddedb439eec12475725e66aa8ce292cfea5b01`. | Recurso correcto para acción de cierre. |
+| `assets/images/m7_sleep_mode_unlocks.png` | recurso individual | Imagen inspeccionada: candado abierto, icono de botón unlock. SHA Git blob `1ef42c5543ada7d9be67a98716709639e3c96e12`. | Recurso correcto para acción de apertura. |
+| `assets/images/m7_sleep_mode_locks.webp` | recurso compuesto | Imagen inspeccionada: contiene varias representaciones de candados, no un único icono de botón. SHA Git blob `a7062af6dd386e51166145d3f8e4afb3cce49c56`. | Retirar referencias del módulo y mockup; conservar el archivo hasta una búsqueda global completa. |
+
+**Dependencias y riesgos:** la clase CSS inline existente evita introducir reglas nuevas. La edición no debe cambiar las instrucciones de medición, señales, relés, alimentación, bomba, ignición ni los pasos OEM. El WebP puede tener referencias fuera de los dos archivos auditados; no eliminarlo sin rastreo global. El README.md no se encuentra en la raíz de esta rama, por lo que no se presume su contenido ni se reemplaza por otro documento.
+
+**Criterio de revisión:** cambios limitados a M7 y su mockup; 1 icono lock y 1 unlock en contexto; 0 referencias al WebP compuesto; rutas/alt/estructura válidos; CSS y contenido técnico sin cambios.
