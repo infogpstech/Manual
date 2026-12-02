@@ -193,3 +193,11 @@
 - **Mockup:** ampliado para representar propósito y secciones 1.1–1.3.
 - **Pruebas:** dos sustituciones exactas; 4 secciones; 0 IDs/títulos duplicados; responsive móvil PASS. QA navegador pendiente.
 - **Bloqueos:** revisión técnica de «triangulación» y de la regla universal Add-a-Fuse; no modificar sin evidencia aprobada.
+
+
+
+### MAN-UX-EDITORIAL-001 — M5 Code Review y cobertura del mockup
+- Mockup actualizado: blob `add848af5a208441bf0fe260af6d0beae99abd26`.
+- Cobertura estática: 27/27 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs duplicados y rutas existentes.
+- «Uso correcto» y «Precauciones» se conservan como patrón paralelo por herramienta; no se consideran duplicados editoriales.
+- CSS responsive presente; Code Review estático PASS. M5 productivo e instrucciones técnicas sin cambios. QA navegador pendiente.

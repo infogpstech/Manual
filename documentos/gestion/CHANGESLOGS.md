@@ -1255,3 +1255,10 @@
 - Se conservan comandos, contenido técnico, IDs, enlaces e imágenes.
 - `mockup_editorial_m1.html`: ampliado para representar propósito y secciones 1.1–1.3 con diseño responsive.
 - Validación estática y comparación inversa PASS; QA navegador pendiente. Los puntos técnicos controvertidos quedan sin cambios.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: revisión del mockup M5
+- Se valida el mockup reorganizado: 27/27 imágenes informativas, rutas existentes, alt completos, IDs únicos y responsive declarado.
+- Se mantienen «Uso correcto» y «Precauciones» como etiquetas repetidas intencionalmente por herramienta.
+- Code Review estático PASS; sin cambios en el módulo productivo. QA navegador pendiente.

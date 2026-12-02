@@ -4349,3 +4349,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Mockup M1 ampliado para cubrir propósito, 1.1 Presaberes, 1.2 Fundamentos de electrónica vehicular y 1.3 Conocimientos/habilidades. 4 secciones, 0 títulos/IDs duplicados y responsive móvil presente.
 - **Bloqueo técnico conservado:** el término «triangulación» para posicionamiento y la regla universal «Use siempre Add-a-Fuse» requieren validación técnica/fuente; no se reescriben ni aprueban en esta tarea.
 - Code Review estático: PASS en alcance editorial; QA navegador pendiente.
+
+
+## MAN-UX-EDITORIAL-001 — Code Review y verificación del mockup M5 (2026-12-02)
+- Mockup M5 posterior a la reorganización: blob `add848af5a208441bf0fe260af6d0beae99abd26`; módulo productivo M5: blob `d7f79cd95f2bb925d3b0906426a67c7f43752186`.
+- Cobertura: 27/27 imágenes informativas del módulo, todas con alt; 0 faltantes, extras, duplicadas o rutas inexistentes en el árbol Git.
+- IDs duplicados: 0. Las repeticiones de «Uso correcto» y «Precauciones» permanecen como subtítulos paralelos de cada herramienta y no son redundancia semántica.
+- Los encabezados genéricos «Recurso preventivo 1–14» y duplicados de protección/prevención fueron retirados en la reorganización anterior.
+- CSS responsive presente. Code Review estático: PASS; sin cambios en M5 productivo ni en instrucciones técnicas. QA de navegador pendiente.

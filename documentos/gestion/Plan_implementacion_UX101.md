@@ -85,3 +85,9 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M1: corregida la redundancia del H3 de Presaberes y la tilde de «vía SMS», con dos sustituciones exactas.
 - Mockup ampliado para representar propósito y secciones 1.1–1.3.
 - Pendiente validación técnica de «triangulación» y «Use siempre Add-a-Fuse»; no se modifican por falta de evidencia aprobada.
+
+
+
+## Actualización — M5 revisión estática (2026-12-02)
+- Mockup M5 reorganizado y verificado: 27/27 imágenes informativas, alt completos, IDs únicos, rutas presentes y responsive declarado.
+- Las etiquetas «Uso correcto» y «Precauciones» son patrones repetidos intencionales por herramienta. Code Review estático PASS; QA navegador pendiente.
