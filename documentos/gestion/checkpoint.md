@@ -1736,3 +1736,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS-AUDIT
 - Fecha: 2026-12-02. Auditoría de los dos formularios de §3.1.2 registrada en Auditoría.md; commit 1e19b55a0c71b12ca22bc0dd042f1af8af1556ba.
 - Se confirma diferencia funcional por los textos alternativos, pero no identidad visual. Se conservan los dos archivos.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS-CHANGELOG
+- Fecha: 2026-12-02. Changelog de los formularios M3 actualizado; commit d51d4410394e09b9b893221f6ee3b670fd11dc15.
+- Se registran archivos, reglas responsive, respaldos y la limitación de comparación visual.
