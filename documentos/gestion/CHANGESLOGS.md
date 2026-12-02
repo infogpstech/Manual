@@ -1130,3 +1130,12 @@
 - Mockup responsive creado: `documentos/gestion/mockups/mockup_editorial_m4.html`.
 - No se eliminaron recursos. QA visual en navegador pendiente.
 - Respaldo HTML: `ffe8b205e182ba7f759c81cc07193dc43b168252`; commits: `59b27cb4c9ed8df26bcab13aa68496a489beaa61`, `d5b9b615a38c1d4a81af61396d528387c8db9939`.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: continuidad M4–M7
+- M4: retirada de la frase introductoria repetida «Uso de Terminales Remachables» en 4.3; mockup responsive agregado.
+- M5: mockup responsive para herramientas y seguridad; títulos «Uso correcto»/«Precauciones» conservados como patrón paralelo por herramienta.
+- M6: mockup responsive para desmontaje, desinstalación y reactivación; advertencia destacada en el flujo de desinstalación.
+- M7: mockup responsive para relés, identificación de señales y condiciones de parada.
+- Auditorías estructurales M4–M7 registradas. Candidato de similitud M7 `m7_sleep_mode_locks.png`/`.webp` pendiente de cotejo; no se eliminaron archivos.
+- QA visual de navegador y comparación de binarios siguen pendientes.
