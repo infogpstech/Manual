@@ -30,3 +30,12 @@
 - **Limitación:** no se inspeccionaron los binarios de formularios, por lo que no se elimina ni sustituye ninguna variante. No se declara validación visual real.
 - **Commits:** HTML `e19e7ed3174021e52a2df11cabbea57ae3e3c857`; CSS `3ef49f55aef6b2a8b406e0a40215a9c45376156a`; mockup `6e71da913c8942667ee70f0610ef6ed28e404409`.
 - **Siguiente:** ampliar la excepción de legibilidad a los otros formularios de M3 solo después de revisar sus usos; completar mockup y matriz de M3; continuar con el módulo de mayor prioridad pendiente.
+
+
+
+### Ampliación de formularios M3 §3.1.2
+- Se identificaron dos documentos distintos: `m1_inspeccion_de_vehiculo_4.png` (ejemplo de orden de instalación) y `m1_inspeccion_de_vehiculo_5.png` (formulario Tracklink).
+- Se asignó la clase semántica `.img-formulario-orden` a ambos contenedores y se extendió la excepción CSS responsive de documentos.
+- Ambos recursos permanecen; no se declara duplicidad visual porque aún no se ha comparado el contenido binario.
+- Respaldos: HTML `bfc001597ab256593d96d748380e3b20930dd841`; CSS `5c2e03b53b3186175cadb6cfb100d28478f15a9b`.
+- Commits: HTML `fb30dfa109b3b3fa63f904aff5dc5f19fe1de1d9`; CSS `57ba7f2468e7d1158df08c8a436cb9e38a28eb60`.
