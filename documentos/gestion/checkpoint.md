@@ -2293,3 +2293,9 @@
 - Auditoría detallada registrada en `documentos/gestion/Auditoría.md`, con rutas, líneas, blobs, impactos y dependencias.
 - Se confirmó que los PNG individuales lock/unlock ya están disponibles en `assets/images/`; el CSS `.remote-control-icon` es suficiente. El WebP compuesto se conserva físicamente por ahora, pero se retirarán sus referencias en M7 y mockup.
 - Commit de auditoría: `d4355edbaa75e484c6db600cdde8adbfa39b37ad`. Siguiente: editar M7 y mockup con alcance mínimo.
+
+
+### MAN-CP-MAN-UX-IMG-074-M7
+- M7 actualizado en commit `f1352921bf743a0720d6583e73e51c89de921873`: se elimina únicamente el contenedor independiente de `m7_sleep_mode_locks.webp` en §7.2.1.
+- Se conservan los iconos individuales inline: lock en §7.2.1 y unlock en §7.2.2. Sin cambios en texto técnico, CSS, IDs ni orden de otros elementos.
+- Siguiente: alinear el mockup M7 con la representación inline y ejecutar comparación inversa/pruebas.
