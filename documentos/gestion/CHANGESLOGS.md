@@ -1014,3 +1014,5 @@
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/checkpoint.md | MAN-UX-PARTV-IMG-006C | Se sincroniza el estado de integración de image13/image14 en M7 con la evidencia previa de Actions/Pages; se confirma la incorporación adicional de los PNG individuales de cierre/apertura. QA visual responsive pendiente. |
 
 | 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-UX-PRESABERES-BUSCAM-001 | Se documenta la búsqueda interna: CAN genérico presente, HighCam/LowCam/BUS CAM sin fuente; no se cambia terminología ni se añade contenido sin validación oficial. |
+
+| 2026-12-02 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-UX-WARN-CLASS-002 | Se documenta auditoría estática de alt: las 17 etiquetas vacías corresponden a iconos decorativos; las variantes amarilla y roja se conservan por su significado distinto. QA visual pendiente. |
