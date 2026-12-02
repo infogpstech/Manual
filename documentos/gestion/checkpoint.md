@@ -1054,3 +1054,11 @@
 - No se modifica código ni contenido técnico en esta fase. No se ha realizado todavía investigación web ni validación OEM de estas nuevas tareas.
 - README.md raíz no recuperable desde la rama consultada (404); no se inventa contenido ni se asume inexistencia.
 - Siguiente continuidad previa: MAN-SRC-011-P, revisión cruzada de seguridad/cobertura Partes IV–VI y bloqueos P0/OEM; después ejecutar UX096 por paquetes sin interrumpir la trazabilidad.
+
+
+### MAN-CP-MAN-SRC-011-P-VERIFY — persistencia de riesgos M2/M4/M7/M9
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Se cotejan M2/M4/M7/M9 con matriz K. M7 conserva la prueba invasiva en líneas 367–370; instrucciones de relé/L200 en 120–139; método de motocicleta en 168–180; y afirmación comparativa no validada sobre corte de arranque.
+- M9 tiene criterios generales de factibilidad/suspensión, no lista específica de modelos. M2/M4 no contienen política de privacidad del audio.
+- Matriz K actualizada con referencias de línea actuales. No se modifica HTML/CSS/JS ni procedimientos; P0/OEM siguen abiertos.
+- Siguiente: mantener bloqueos y continuar con tareas editoriales/UX no dependientes de aprobación técnica.
