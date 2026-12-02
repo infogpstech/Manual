@@ -1,13 +1,5 @@
 
 
-### MAN-CP-UX-EDT-147-CLOSE — commit funcional registrado
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Commit funcional MAN-UX-EDT-147: 9d092019a8a1c71effbcd73e6a1bdf51f00b4f12.
-- M3 mantiene la secuencia de encabezados h2 1–8; cuatro data-toc-label coinciden con sus encabezados visibles. Comparación inversa, IDs, balance HTML y Code Review estático PASS.
-- MAN-UX-EDT-147 completada en código y revisión estática. QA responsive/teclado real permanece en la etapa global final.
-- Próxima tarea no bloqueada: continuar la auditoría editorial de M3/M4 y el cotejo de imágenes de Parte II; MAN-UX-RECEPTION-IMG-009 queda abierta hasta autorización de derechos y carga binaria verificable.
-
-
 ### MAN-CP-UX-AUD-037-START — inicio de corrección de ordinal interior M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 04c9520d7ba312eb175de540c21ed3f1f065070e.
 - Se recupera MAN-UX-AUD-037 ya registrada en Tareas_activas_4.md; no se crea un ID duplicado.
@@ -265,3 +257,12 @@
 - Comparación inversa CSS PASS; llaves balanceadas 148/148.
 - El objetivo 1 de MAN-UX-INTRO-IMG-001 queda implementado; la tarea global sigue abierta por presaberes, imágenes y cotejo de los diez módulos. No se inicia Beta.
 - Siguiente: continuar matriz de imágenes DOCX/PDF y verificar correspondencia por contenido antes de incorporar o mover recursos.
+
+
+### MAN-CP-UX-INTRO-READABILITY-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional de legibilidad M1: 18dcfcadd8337d3553321cd2e54302df38f96162.
+- CSS #m1-introduccion: 90ch, alineación izquierda, line-height 1.7 y espaciado entre párrafos; HTML y texto fuente intactos.
+- Chromium/Playwright 1440×1000, 768×1024 y 390×844: cuatro párrafos completos, cero overflow horizontal, capturas revisadas en harness aislado.
+- Objetivo 1 de MAN-UX-INTRO-IMG-001 completado. Objetivos de presaberes/imágenes/cotejo global permanecen abiertos. No iniciar Beta.
+- Siguiente: MAN-UX-IMG-MATRIX-004 para cotejo sistemático de medios de DOCX/PDF y ubicación en módulos.

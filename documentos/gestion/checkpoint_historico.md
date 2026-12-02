@@ -2232,3 +2232,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - MAN-UX-EDT-147 implementada; MAN-UX-RECEPTION-IMG-009 sigue abierta por permisos y transferencia binaria de imágenes.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-EDT-147-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-EDT-147: 9d092019a8a1c71effbcd73e6a1bdf51f00b4f12.
+- M3 mantiene la secuencia de encabezados h2 1–8; cuatro data-toc-label coinciden con sus encabezados visibles. Comparación inversa, IDs, balance HTML y Code Review estático PASS.
+- MAN-UX-EDT-147 completada en código y revisión estática. QA responsive/teclado real permanece en la etapa global final.
+- Próxima tarea no bloqueada: continuar la auditoría editorial de M3/M4 y el cotejo de imágenes de Parte II; MAN-UX-RECEPTION-IMG-009 queda abierta hasta autorización de derechos y carga binaria verificable.
+
+

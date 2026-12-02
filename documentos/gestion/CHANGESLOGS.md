@@ -775,3 +775,5 @@
 | 2026-12-01 | assets/css/style.css, documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-READABILITY/, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX052.md, checkpoint.md | MAN-CP-UX-INTRO-READABILITY-START | Inicio de ajuste de legibilidad responsive de la introducción M1; se verifica que el texto fuente está completo y se crea respaldo exacto de M1/CSS. |
 
 | 2026-12-01 | assets/css/style.css, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX052.md, checkpoint.md | MAN-UX-INTRO-IMG-001 | Se mejora legibilidad de la introducción M1 con ancho máximo 90ch, alineación izquierda y espaciado; Playwright confirma texto completo y sin overflow en 1440×1000, 768×1024 y 390×844. |
+
+| 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-INTRO-READABILITY-CLOSE | Se registra el commit funcional 18dcfcadd8337d3553321cd2e54302df38f96162; el objetivo 1 de la tarea de introducción queda implementado y probado en harness responsive. |
