@@ -1785,3 +1785,10 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M1-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive M1 creado en documentos/gestion/mockups/mockup_editorial_m1.html; commit 093fb66bf2d36169ef6b6b869c69917e0a06c47a.
 - La maqueta muestra la jerarquía H1 «1. Introducción» y H2 «Propósito del manual» con adaptación móvil. Es una maqueta HTML, no evidencia de QA de navegador.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-SWEEP
+- Fecha: 2026-12-02. Barrido estructural M2 registrado en Auditoría.md; commit 191390e98761cef18f1eabe3c7c0e60669edc6f1.
+- 13 encabezados/18 imágenes; sin títulos duplicados detectados por filtro; tres alt vacíos son iconos decorativos warning_icon1.png.
+- Sin cambios de código; requiere auditoría semántica por secciones.
