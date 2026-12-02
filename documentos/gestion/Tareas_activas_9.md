@@ -63,3 +63,11 @@
 - Se creó el mockup responsive `documentos/gestion/mockups/mockup_editorial_m4.html`.
 - Respaldo HTML: `ffe8b205e182ba7f759c81cc07193dc43b168252`; commit de corrección: `59b27cb4c9ed8df26bcab13aa68496a489beaa61`; mockup: `d5b9b615a38c1d4a81af61396d528387c8db9939`.
 - No se han eliminado imágenes ni se ha declarado equivalencia visual. QA de navegador pendiente.
+
+
+### Continuidad de auditoría y mockups — M5, M6 y M7
+- **M5:** 18 encabezados/32 imágenes. «Uso correcto» y «Precauciones» se repiten intencionalmente por herramienta; cinco alt vacíos son iconos decorativos; mockup responsive creado en `documentos/gestion/mockups/mockup_editorial_m5.html` (commit `60bf90965917a8b7ac742ac67d3b63d244391c60`).
+- **M6:** 7 encabezados/2 imágenes. Sin títulos duplicados ni galerías genéricas; un alt vacío es icono decorativo de precaución. Mockup responsive en `documentos/gestion/mockups/mockup_editorial_m6.html` (commit `1dd10efd3e9ed39e2578132d45724127ead2d25b`).
+- **M7:** 22 encabezados/12 imágenes. Sin títulos duplicados; un alt vacío es icono decorativo. Candidato a cotejo visual: `m7_sleep_mode_locks.png` y `m7_sleep_mode_locks.webp`; conservar ambos hasta inspección de binarios. Mockup responsive en `documentos/gestion/mockups/mockup_editorial_m7.html` (commit `51fbfbf374b47451244610cc98be1dd4bce172ce`).
+- **M4:** corrección de frase repetida en §4.3 y mockup responsive `documentos/gestion/mockups/mockup_editorial_m4.html`.
+- QA de navegador real, comparación de imágenes y contraste continúan pendientes.
