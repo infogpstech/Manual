@@ -2893,3 +2893,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-IMG-MATRIX-004C-RETRY — dependencia faltante en integración
 - El run 46790857886 extrajo correctamente el DOCX/PDF; el paso de integración terminó en error `ModuleNotFoundError: No module named 'PIL'` porque Pillow no estaba incluido en el pip install del workflow.
 - No se produjo modificación de M3/CSS ni commit funcional; el script se detuvo antes de escribir los archivos. Corrección de alcance mínimo: añadir pillow a las dependencias del workflow.
+
+
+### MAN-UX-IMG-MATRIX-004C-RETRY2 — comparación inversa HTML
+- El run 46790984562 superó instalación y extracción, pero el script detuvo la integración al detectar diferencia fuera del alcance. La causa fue que el bloque INSERT incluía el cierre </ul> preexistente, por lo que la operación inversa no podía reconstruir el HTML original byte por byte.
+- No se escribieron M3/CSS ni se creó commit funcional. Se ajusta INSERT para contener exclusivamente el div de imagen y preservar el cierre </ul> en la ancla; se mantiene comparación inversa exacta.

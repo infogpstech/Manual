@@ -13,7 +13,6 @@ ALT = ("Infografía de cinco verificaciones para asegurar el área de trabajo: v
        "apertura completa de puertas, zona sin tránsito de personas, ausencia de reparaciones, "
        "lavado o instalación de accesorios simultáneos y capacidad de encendido.")
 INSERT = (
-    '      </ul>\n'
     '      <div class="img-container img-area-aseguramiento">\n'
     '       <img src="../assets/images/m3_aseguramiento_area_trabajo.webp" alt="' + ALT + '"/>\n'
     '      </div>\n'
@@ -46,7 +45,7 @@ html = original_html
 if INSERT.strip() not in html:
     if html.count(ANCHOR) != 1:
         raise SystemExit("BLOCKING: ancla de inserción de M3 ausente o duplicada")
-    html = html.replace(ANCHOR, INSERT + '      <h2  id="m3-aproximacion-cliente"', 1)
+    html = html.replace(ANCHOR, '      </ul>\\n' + INSERT + '      <h2  id="m3-aproximacion-cliente"', 1)
 if html.replace(INSERT, "") != original_html:
     raise SystemExit("BLOCKING: el diff HTML contiene cambios fuera de la inserción de la infografía")
 

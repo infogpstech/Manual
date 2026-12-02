@@ -82,3 +82,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 ### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY
 - Run 46790857886: extracción PASS; integración fallida por dependencia Pillow ausente (`ModuleNotFoundError`).
 - No hubo cambios funcionales ni commit de implementación. Se añade Pillow al paso de instalación y se reintentará el flujo completo.
+
+
+### Incidencia MAN-UX-IMG-MATRIX-004C-RETRY2
+- Run 46790984562: extracción PASS; Pillow instalado; revisión detuvo la escritura por falso positivo en comparación inversa HTML (el bloque incluía el cierre de lista existente).
+- Script corregido para comparar únicamente la inserción nueva; no hubo cambios de sitio en el intento fallido.

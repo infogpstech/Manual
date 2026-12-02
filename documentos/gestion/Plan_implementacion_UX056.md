@@ -30,3 +30,7 @@ La extracción y cotejo del recurso fuente están completados. La integración y
 
 ## Incidencia de ejecución
 Run 46790857886: extracción PASS; integración detenida antes de modificar archivos por ausencia de Pillow. Se añade Pillow a dependencias y se reintenta; no se relajaron pruebas ni criterios de aceptación.
+
+
+## Incidencia de comparación inversa
+Run 46790984562: extracción PASS y Pillow disponible. La validación detectó que el bloque insertado incluía el cierre UL preexistente. Se ajusta el bloque para que solo contenga el div nuevo y se preserve el HTML original al retirar la inserción.

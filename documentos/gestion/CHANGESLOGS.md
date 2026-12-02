@@ -791,3 +791,5 @@
 | 2026-12-01 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Plan_implementacion_UX055.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-IMG-MATRIX-004B-EXT | Se activa el workflow existente de extracción por su trigger push, añadiendo solo comentario identificador. Se documenta el uso del artifact para recuperar medios binarios del DOCX; extracción aún pendiente de verificar. |
 
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY | Se corrige fallo de integración: Pillow no estaba instalado en el runner. Se añade la dependencia al workflow; no hubo cambios funcionales en M3/CSS en el intento fallido. |
+
+| 2026-12-02 | scripts/integrar_infografia_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY2 | Se corrige el comparador inverso para excluir el cierre de lista preexistente; el run anterior no alteró M3/CSS. Se conserva validación exacta. |

@@ -1,3 +1,9 @@
+### MAN-CP-UX-IMG-MATRIX-004C-RETRY2 — ajuste de comparación inversa HTML
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: b7f33bdd66772dcbb5f06ad66c985653665066f1.
+- Run 46790984562: extracción PASS y dependencia Pillow resuelta; integración bloqueada por comparación inversa demasiado estricta: el bloque de inserción incluía también el cierre </ul> existente.
+- Diagnóstico: no se modificaron archivos del sitio ni se generó commit funcional. Se corrige el bloque de inserción para conservar el cierre original y comparar exactamente solo el nuevo div de imagen.
+- Se conserva el requisito de coincidencia byte por byte al retirar el bloque agregado. Se dispara nuevo run mediante cambio documental en el workflow.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004C-RETRY — corrección de dependencia de optimización
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: a083eabc5a99e2e4643a68fa686b19b499b3c466.
 - La extracción DOCX/PDF del run 46790857886 finalizó correctamente, pero el paso de integración falló al importar PIL: la instalación existente no incluye Pillow.
