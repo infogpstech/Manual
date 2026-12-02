@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/extraccion-fuentes.yml"
   workflow_dispatch:
- # MAN-UX-RECEPTION-IMG-009D: idempotent existing integrations before safety/ignition stage.
+ # MAN-UX-RECEPTION-IMG-009E: convert and integrate supplementary WMF/EMF visuals.
 permissions:
   contents: write
 jobs:
@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install python-docx pymupdf pillow
+      - name: Install LibreOffice Draw for WMF and EMF sources
+        run: sudo apt-get update && sudo apt-get install -y libreoffice-draw
       - name: Extract DOCX and PDF
         run: |
           python - <<'PY'
@@ -95,6 +97,8 @@ jobs:
         run: python scripts/integrar_imagenes_recepcion_m3.py
       - name: Integrate safety and ignition images into M3
         run: python scripts/integrar_imagenes_seguridad_m3.py
+      - name: Integrate supplementary WMF and EMF visuals into M3
+        run: python scripts/integrar_imagenes_vectoriales_m3.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas

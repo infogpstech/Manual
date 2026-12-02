@@ -827,3 +827,5 @@
 | 2026-12-02 | scripts/integrar_infografia_m3.py, scripts/integrar_imagenes_recepcion_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX059.md | MAN-UX-RECEPTION-IMG-009D-RETRY | Se añaden guardas idempotentes a los scripts anteriores; el run 46793962389 no introdujo cambios funcionales nuevos y se evitó repetir su commit documental. |
 
 | 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX059.md, CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009D-CLOSE | Se cierra la integración de image19/20/22/24. Se documenta cotejo píxel a píxel de image23/25/27–30 con assets existentes y se mantiene bloqueada image13 por marca de agua/licencia. |
+
+| 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_imagenes_seguridad_m3.py, scripts/integrar_imagenes_vectoriales_m3.py, Plan_implementacion_UX060.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009E-START | Se prepara conversión de fuentes WMF/EMF con LibreOffice Draw/PyMuPDF para incorporar dos referencias visuales complementarias a M3 §6. |

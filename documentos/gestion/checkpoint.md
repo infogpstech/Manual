@@ -1,3 +1,11 @@
+### MAN-CP-UX-RECEPTION-IMG-009E-START — auditoría WMF/EMF
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: cc49a588ed73da677fc13a5d3fd6ddf9722f016d.
+- Parte II image18.wmf (SHA-256 eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52) contiene giro de llave y testigos del tablero; image21.emf (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540) contiene una palanca de cambios manual.
+- No se identifican assets web equivalentes; son complementarios a los diagramas y fotos ya publicados.
+- Conversión local de prueba: LibreOffice Draw a PDF, PyMuPDF a raster y recorte de márgenes blancos. Se confirma que ambos medios son legibles.
+- Respaldo M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+- Siguiente: incorporar LibreOffice Draw al runner, convertir a WebP, añadir grid complementario M3 §6 y registrar commit/checkpoint.
+
 ### MAN-CP-UX-RECEPTION-IMG-009D-CLOSE — controles de seguridad y encendido confirmados
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 80b045d9f45723a2b89b8584b751998cbc3724c6.

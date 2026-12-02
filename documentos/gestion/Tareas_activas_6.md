@@ -219,3 +219,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Resultado:** image19/20/22/24 integradas en M3 §6 en grid responsive.
 - **Cotejo adicional:** image23 = web _7; image25 = web _11; image27/29 = web _14; image28/30 = web _15 (coincidencia píxel a píxel). No duplicar.
 - **Pendiente:** image13 multímetro con marca de agua sin alternativa licenciada; revisar image18 WMF, image21 EMF, image26 y medios restantes; QA Pages visual real pendiente.
+
+
+## MAN-UX-RECEPTION-IMG-009E — convertir WMF/EMF
+- **Estado:** fuentes auditadas; conversión local de prueba PASS; integración automatizada pendiente.
+- **image18:** giro de llave y testigos de tablero.
+- **image21:** palanca de cambios manual.
+- **Destino:** M3 §6, grid complementario, reutilizando CSS responsive.
+- **Plan:** documentos/gestion/Plan_implementacion_UX060.md.

@@ -3019,3 +3019,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se cotejan recursos restantes: image23 coincide píxel a píxel con web _7; image25 con _11; image27/29 con _14; image28/30 con _15. Se mantienen referencias existentes y no se generan duplicados.
 - El multímetro fuente image13 contiene marca de agua Depositphotos; no se identifica recurso autorizado equivalente entre 214 medios fuente y 86 assets web inspeccionados. Se conserva el original sin publicarlo.
 - Próximo: auditoría image18 WMF, image21 EMF, image26 y restantes; buscar una fuente con licencia clara para el multímetro. QA visual real pendiente.
+
+
+### MAN-UX-RECEPTION-IMG-009E — auditoría WMF/EMF
+- image18.wmf: giro de llave y tablero con testigos (SHA-256 eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52).
+- image21.emf: operación de palanca de cambios manual (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540).
+- No se detectan equivalentes exactos entre los assets web. Se convertirán con LibreOffice Draw y PyMuPDF, recortando márgenes blancos, sin modificar el contenido vectorial.
+- Destino: M3 §6, grid complementario que reutiliza la clase responsive existente. Respaldos M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
