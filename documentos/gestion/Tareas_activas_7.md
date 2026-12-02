@@ -169,3 +169,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Run de validación:** 46877648153 (en curso al actualizar).
 - **Plan:** `documentos/gestion/Plan_implementacion_UX074.md`.
 - **Siguiente:** revisar resultado de Actions y artefacto deduplicado; corregir si aparecen diferencias. No solicitar al usuario recursos que ya están en DOCX o en assets.
+
+
+### Cierre MAN-UX-IMG-RECOVERY-003
+- **Estado:** implementado y validado en Actions.
+- El MD de pendientes contiene instrucciones completas del extractor y la auditoría PDF/Word.
+- Pipeline run 46878861942 SUCCESS: 251 imágenes PDF únicas; 51 apariciones reutilizadas; 24 páginas fallback; 223 medios DOCX; 27 duplicados DOCX identificados; 0 errores.
+- Prueba real del extractor local: 447 archivos únicos y 78 apariciones duplicadas reutilizadas de 549 referencias.
+- Artefacto revisado: sin duplicados visuales restantes en PDF ni entre PDF y DOCX; hashes/rutas canónicas consistentes.
+- **Plan:** documentos/gestion/Plan_implementacion_UX074.md.
+- **Siguiente:** seguir con el cotejo visual de los recursos pendientes enumerados en IMAGENES_PENDIENTES_EXTRAER.md, sin volver a solicitar recursos ya recuperados.
