@@ -87,3 +87,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Secuencia actual M1–M10: Introducción, Sistemas GPS, Preparación, Arnés y conexiones, Seguridad y herramientas, Desmontaje, Señales y relés, Configuración y diagnóstico, Casos especiales, Fabricantes.
 - navigation.js genera el TOC con diez módulos fijos y enlaces desde acordeones. Mover el glosario a M10 es menos disruptivo que crear M11, pero requiere actualizar IDs, anchors y referencias.
 - No se modifica contenido ni navegación en esta auditoría. Próximo: diseñar mapa de dependencias y orden objetivo antes de reubicar secciones.
+
+
+## Corrección de auditoría UX096-A — image-layout.js
+- Se inspecciona assets/js/image-layout.js. El script sí añade .figure-float/.figure-float-right a cada figura individual alternando lados y agrupa figuras consecutivas en .image-sequence.
+- El algoritmo no mide orientación ni distingue imagen horizontal de cuadrada/vertical; por tanto, puede flotar una figura horizontal y alterar el flujo de lectura.
+- Se corrige el registro anterior: las clases no aparecen en HTML, pero son aplicadas dinámicamente por JavaScript.
+- Requisito de implementación: clasificar por proporción real y contexto; flotación solo para figuras cuadradas/verticales; horizontales después del párrafo completo; secuencias en bloque; móvil apilado.
