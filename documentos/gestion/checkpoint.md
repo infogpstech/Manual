@@ -991,3 +991,9 @@
 - QA visual en navegador real pendiente. El cambio de icono no aprueba procedimientos técnicos subyacentes, en especial la conexión directa de M2.
 - MAN-UX-WARN-ICONS-001 completada en alcance iconográfico.
 - Commit documental de cierre: se registra en checkpoint posterior.
+
+### MAN-CP-MAN-UX-WARN-ICONS-001-COMMIT — referencia final registrada
+- Commit de implementación: 655b0180aeb09b6cb0e0f0f55cc3c20b9a95cd87.
+- Commit documental de cierre: c3ba20f5110345b0024a747a4cd5fd15bc72233b.
+- Se actualizaron ocho iconos de advertencia/peligro y se conservaron cuatro notas importantes. Conteo estático 12/12; diff limitado a ocho src; Code Review PASS.
+- QA visual de navegador real permanece pendiente. No se modificaron procedimientos técnicos.
