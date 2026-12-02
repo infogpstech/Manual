@@ -1,3 +1,11 @@
+
+### MAN-UX-IMG-MATRIX-004C — implementación de infografía M3
+- Fuente DOCX Parte II image16.png recuperada mediante artifact GitHub Actions y cotejada visualmente con PDF p.25. Coinciden los cinco criterios y las imágenes de apoyo.
+- Medio original: 1090×1042; SHA-256 61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad. WebP optimizado: 163410 bytes; SHA-256 c2e9c2c1fbafffafeaf2a20bde0c33879429b3ce042443ec21c9acb83389da13.
+- modulos/modulo3.html: inserción única tras la lista «Verificaciones previas del área de trabajo»; sin alterar texto, IDs ni orden existente.
+- assets/css/style.css: regla específica .img-area-aseguramiento con ancho fluido y máximo 680px; altura natural, sin recorte ni límite heredado.
+- Respaldo M3: blob 899e6b1fb98ed8cb58c0d14ccda40a0b711ce74a. Respaldo CSS: blob bf8eb8f4fe04647f4f2c3749b1a40df9fe5783e9.
+- Comparación inversa exacta PASS en HTML y CSS; IDs únicos; referencia y alt text únicos; llaves CSS balanceadas; WebP válido <250 KB. QA visual real pendiente.
 # REGISTRO DE AUDITORÍA - SESIÓN 2
 
 | Fecha | Archivo Afectado | Líneas | Descripción del Hallazgo | Dependencias | Impacto Potencial |

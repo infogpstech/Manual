@@ -1,3 +1,10 @@
+
+
+## Resultado de integración
+- Imagen original recuperada y cotejada con PDF p.25; fuente SHA-256 61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad.
+- WebP generado (163410 bytes; SHA-256 c2e9c2c1fbafffafeaf2a20bde0c33879429b3ce042443ec21c9acb83389da13), referencia única insertada en M3 y CSS responsive dedicado.
+- Comparación inversa exacta, IDs únicos, alt text, llaves CSS y formato WebP validados.
+- QA de navegador desplegado pendiente.
 # Plan UX056 — publicación de infografía original image16 en M3
 
 **Tarea:** MAN-UX-IMG-MATRIX-004  

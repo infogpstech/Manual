@@ -1,3 +1,14 @@
+### MAN-CP-UX-IMG-MATRIX-004C — infografía de aseguramiento publicada en M3
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- GitHub Actions run de extracción: 46790304439; run de integración: 46791508512.
+- Se recupera Parte II image16.png (1090×1042; SHA-256 61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad) y se coteja visualmente con PDF p.25: coincidencia de los cinco controles y fotografías.
+- Se publica assets/images/m3_aseguramiento_area_trabajo.webp (163410 bytes; SHA-256 c2e9c2c1fbafffafeaf2a20bde0c33879429b3ce042443ec21c9acb83389da13; WebP quality 90).
+- M3 inserta la infografía inmediatamente después de «Verificaciones previas del área de trabajo» y antes de «4. Aproximación Inicial con el Cliente». Se conserva el texto de los cinco controles.
+- CSS específico responsive: ancho 100%, máximo 680px, altura automática y sin límite heredado de 340px.
+- Comparación inversa: al retirar el bloque de imagen, M3 coincide byte por byte con el original; CSS coincide con el original al retirar la única regla añadida.
+- Code Review estático: 0 IDs duplicados; una referencia a la imagen; alt text descriptivo; CSS balanceado; WebP válido y menor de 250 KB.
+- Pendiente: revisión visual desplegada en móvil/escritorio y QA real de teclado/navegador. No se declara Beta final.
+
 ### MAN-CP-UX-IMG-MATRIX-004C-RETRY4 — registrar commit automático
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 00ce69ed07b8d04ef3631134988e4f506ce12b2d.
 - Run 46791315608: extracción, optimización y pruebas estáticas PASS. Sin embargo, el script aún no incluía el paso de commit/push; los cambios generados solo existieron en el runner efímero y no llegaron a la rama.

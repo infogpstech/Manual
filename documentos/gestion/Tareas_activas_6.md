@@ -1,3 +1,13 @@
+
+
+### Resultado MAN-UX-IMG-MATRIX-004C — infografía Parte II image16
+- **Estado:** implementada; revisión estática PASS; QA visual desplegado pendiente.
+- **Fuente:** DOCX Parte II image16.png (1090×1042) recuperada del artifact GitHub Actions y cotejada con PDF p.25.
+- **Asset:** assets/images/m3_aseguramiento_area_trabajo.webp, WebP optimizado; el script registra tamaño y SHA-256 en checkpoint/auditoría.
+- **Ubicación:** M3, inmediatamente después de la lista «Verificaciones previas del área de trabajo» y antes de «4. Aproximación Inicial con el Cliente».
+- **Diseño:** clase responsive específica, ancho fluido y máximo 680px; sin recorte ni límite de altura heredado.
+- **Pruebas:** comparación inversa HTML/CSS exacta, IDs únicos, imagen única con alt descriptivo, CSS balanceado y WebP válido <250 KB.
+- **Pendiente:** revisar despliegue real a móvil/escritorio, teclado y navegador; mantener Beta global pendiente.
 # Tareas activas — continuación 6
 
 Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las tareas de normalización UX040 y desmontaje UX041.

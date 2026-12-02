@@ -1,3 +1,5 @@
+
+| 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_aseguramiento_area_trabajo.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004C | Se publica la infografía original de Parte II image16 en M3 tras cotejo con PDF p.25. WebP optimizado; regla responsive específica; comparación inversa exacta y revisión estática PASS. |
 # REGISTRO DE CAMBIOS (CHANGELOGS)
 
 | Fecha | Archivo Modificado | Líneas Afectadas | Descripción Técnica Objetiva |
