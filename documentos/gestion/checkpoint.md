@@ -1,5 +1,14 @@
 
 
+### MAN-CP-MAN-UX-RECEPTION-012-START — identidad documental y posición P
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 12549fd117508469a18a56c44f723b220b03a043.
+- Se inicia MAN-UX-RECEPTION-012, prioridad P1. Auditoría de M3 confirma que la instrucción textual omite año/VIN y respuesta ante discrepancias; también falta P para transmisión automática.
+- Evidencia fuente ya documentada en Auditoría.md líneas 1188, 1637 y 1758: presentación 1 (detener/reportar discrepancia de placa) y presentación 2 (neutral o P según transmisión).
+- Respaldo exacto M3: blob `8de683ab8aeb659e42b17751678a50761a1ce767` (contenido íntegro, 27,657 caracteres).
+- Alcance: añadir solo año/VIN, detención y reporte ante discrepancia, y P/neutral según transmisión. No alterar Smart Key, imágenes, formulario, CSS ni JavaScript.
+- Plan UX081 y registros de inicio incluidos en este commit documental. Siguiente: implementación mínima, comparación inversa y revisión estática.
+
+
 ### MAN-CP-MAN-UX-SAFETY-011-START — auditoría de prueba de corte peligrosa en M7
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 2361b4148d2c88fc07da730c06cea1f3c8d862cf.
 - Siguiente prioridad P0 recuperada de `Consolidacion_prioridades_UX.md`: retirar o sustituir la instrucción de cortar un cable sospechoso e intentar arrancar el vehículo.

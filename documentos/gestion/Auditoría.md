@@ -3307,3 +3307,15 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Respaldo:** blob de M7 `f2a07294533cfc709e2d1d330e17dbede6c4c94d`; se verificó que el SHA coincide con el blob actual.
 - **Decisión de auditoría:** registrar como bloqueo P0. No modificar el contenido durante esta fase. No publicar un método de medición alternativo, pinout, color, conexión o punto de corte sin validación.
 - **Plan:** Plan_implementacion_UX080.md.
+
+
+### MAN-UX-RECEPTION-012 — auditoría de identidad documental y posición de transmisión
+- **Archivo:** `modulos/modulo3.html`, sección 3 «Recepción del Vehículo» y sección 6 «Procedimiento estándar de Inspección».
+- **Hallazgo 1:** la lista textual de identidad compara marca, modelo, placa y color; año y VIN aparecen en la infografía/alt y campos de formulario, pero no en la instrucción textual.
+- **Hallazgo 2:** no se explicita la acción ante discrepancia entre documentos/orden y vehículo. La presentación 1 contiene ejercicio de discrepancia de placa con detención y reporte.
+- **Hallazgo 3:** la verificación actual menciona neutral para vehículos mecánicos y freno de emergencia, pero no especifica P para transmisión automática. La presentación 2 indica neutral o P según transmisión.
+- **Evidencia:** registros de Auditoría.md líneas 1188, 1637 y 1758; fragmento M3 líneas 150–260 auditado en la rama actual.
+- **Impacto:** identificación incompleta en texto y ambigüedad en el estado de transmisión antes de la inspección.
+- **Dependencias/riesgos:** conservar la contradicción Smart Key ya documentada; no resolverla en esta tarea. La acción ante discrepancia se limita a detener y reportar, conforme al ejercicio fuente; no se añaden requisitos de retención de documentos ni datos nuevos.
+- **Respaldo:** blob exacto M3 `8de683ab8aeb659e42b17751678a50761a1ce767`.
+- **Plan:** Plan_implementacion_UX081.md.

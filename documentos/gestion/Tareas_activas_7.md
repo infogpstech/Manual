@@ -241,3 +241,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldo:** blob exacto M7 `f2a07294533cfc709e2d1d330e17dbede6c4c94d`.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX080.md`.
 - **Pendiente:** aprobación técnica/OEM; luego implementar el texto mínimo, comparar contra respaldo, revisar y probar.
+
+
+## MAN-UX-RECEPTION-012 — completar identidad documental y seguridad de recepción en M3
+- **Fase:** P1 — cobertura editorial de recepción.
+- **Estado:** auditoría y respaldo completados; implementación preparada.
+- **Hallazgos:** M3 §6 compara marca, modelo, placa y color, pero no menciona año ni VIN en la lista textual; tampoco explica qué hacer ante discrepancia documental. M3 §3/§6 menciona neutral para transmisión manual, pero no posición P para automática.
+- **Fuente y evidencia:** Auditoría.md líneas 1188, 1637 y 1758; presentaciones 1 y 2. La presentación 1 incluye ejercicio de discrepancia de placa con detención/reporte; presentación 2 indica neutral o P según transmisión.
+- **Alcance mínimo:** incluir año y VIN en el cotejo textual; indicar que ante discrepancia se detenga la recepción y se reporte al supervisor para aclaración; precisar neutral para transmisión manual y P para automática, conservando freno de estacionamiento.
+- **Restricciones:** no inventar pasos Smart Key ni secuencias de encendido; no cambiar campos del formulario ni procedimientos eléctricos; preservar imágenes, IDs, estructura y resto del texto.
+- **Respaldo exacto M3:** blob `8de683ab8aeb659e42b17751678a50761a1ce767`.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX081.md`.
