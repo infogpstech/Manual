@@ -3539,3 +3539,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se decodifican 4/4 QR originales de Parte V: image10 → gukqmK_ywoU; image11 → Cn7qpCiL9WU; image12 → qtF-RcteLsk; image29 → IfSSr1jprfs. Las URL completas se conservan en Tareas_activas_7.md.
 - El usuario confirma que los videos son de su propiedad. Se insertan como iframes YouTube Privacy Enhanced Mode en M7 junto a sus temas de origen, con CSS 16:9 responsive. No se modifican procedimientos técnicos.
 - Verificación estática: cuatro IDs insertados y anclajes encontrados. Reproducción efectiva, privacidad, disponibilidad y restricciones de embed pendientes de QA real; el contenido audiovisual no se declara revisado.
+
+
+### MAN-UX-096 — registro y clasificación de nuevas tareas (2026-12-02)
+- **Solicitud:** ocho tareas nuevas (numeración original 1–6 y 8–9) sobre uniformidad/tamaño de imágenes, composición de imágenes en párrafos, orden pedagógico, presaberes BUS/CAM/HighCam/LowCam, inventario de imágenes faltantes, persistencia del sidebar al volver al índice, electrónica automotriz por fabricante y módulo de herramientas/OBD-II.
+- **Registro:** documentos/gestion/Tareas_activas_7.md; plan documentos/gestion/Plan_implementacion_UX096.md.
+- **IDs:** MAN-UX-IMG-HEIGHT-002; MAN-UX-IMG-FLOW-003; MAN-UX-STRUCTURE-004; MAN-UX-PRESABERES-BUSCAM-001; MAN-UX-IMG-GAPS-001; MAN-UX-NAV-INDEX-001; MAN-UX-ELEC-VEHICLE-001; MAN-UX-OBD2-TOOLS-001.
+- **Dependencias y riesgos:** las reglas de imagen requieren inventario DOM/CSS; la reordenación requiere mapa de anchors/TOC/sidebar; CAM debe verificarse frente a CAN y HighCam/LowCam no se asumirán universales; los datos de gestión energética/IPDM requieren manual OEM por modelo/año/mercado; Steren SCAN-03 requiere identificar variante, radio/protocolo y app; borrar DTC no repara la causa.
+- **Limitación:** se registraron tareas y plan, no se realizó todavía investigación web ni auditoría de implementación de cada tarea; no se modificó HTML/CSS/JS ni contenido del manual.
+- **README:** la ruta raíz README.md no pudo recuperarse desde la rama (404); no se presume su contenido ni se reemplaza por otro archivo.
+- **Numeración:** se conserva el salto del punto 6 al 8; no se inventa un punto 7.
+- **Siguiente:** continuar la siguiente tarea previa abierta indicada por checkpoint, manteniendo bloqueos OEM/P0; después auditar los paquetes UX096 por separado.
