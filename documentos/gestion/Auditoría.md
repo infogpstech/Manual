@@ -2758,3 +2758,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se incluyen productos y métodos adecuados por superficie y entrega limpia/ordenada/libre de residuos. Se conserva íntegro el checklist previo de cinco puntos.
 - Comparación inversa contra respaldo exacto: PASS. Verificación estática: 8 IDs únicos, 0 duplicados; HTML balanceado (173/173); Code Review 0 blocking, 0 non-blocking, 0 nitpicks.
 - No se modifican imágenes, CSS o JS. No se ejecutó QA real de navegador ni Beta.
+
+
+### MAN-UX-AUD-038 — decisión de jerarquía para prevención M5
+- Archivo: modulos/modulo5.html, acordeones «8. Medidas de Seguridad Personal y Vehicular», «9. Prevención de Accidentes» y «8.1. Prevención de Cortocircuito y Manejo de Herramientas».
+- El apartado 8 trata espacio de trabajo, información del modelo, guantes/gabacha y vestimenta. El apartado 9 trata prevención de accidentes y evaluación del estado de las herramientas, con una indicación explícita de prestar atención a la sección siguiente.
+- El contenido actualmente rotulado 8.1 desarrolla prevención de cortocircuitos, aislamiento de herramientas, manejo seguro, identificación de cables sensibles, coaxiales/fibra óptica y técnicas de desmontaje. Su relación temática es directa con el apartado 9, no con el apartado 8 de medidas personales/vehiculares.
+- Decisión: no mover el bloque ni cambiar su ID; renombrarlo como «9.1. Prevención de Cortocircuito y Manejo de Herramientas». Así se conserva la secuencia actual y se alinea la jerarquía con su contenido y con la referencia «siguiente sección» del apartado 9.
+- No se dispone en el artefacto fuente recuperado de una correspondencia documental verificable para estos títulos; la decisión se limita a coherencia interna del contenido publicado. No reescribir contenido técnico.

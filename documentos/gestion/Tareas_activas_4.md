@@ -138,10 +138,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-038 — normalizar secuencia de prevención de accidentes en M5
-- Revisar los acordeones numerados 9 y 8.1: el subapartado 8.1 aparece después de la sección 9.
-- Definir su ubicación dentro de la sección 8 o normalizar la numeración de acuerdo con el contenido completo.
-- Comprobar que el índice automático y los enlaces sigan el orden correcto.
-- Pendiente de implementación: no tocar HTML/CSS/JS mientras continúe la auditoría.
+- Hallazgo: el acordeón «8.1. Prevención de Cortocircuito y Manejo de Herramientas» aparece después de «9. Prevención de Accidentes».
+- Decisión tras revisar ambos bloques: el contenido 8.1 desarrolla prevención de cortocircuitos, manejo seguro de herramientas, identificación de cables sensibles y técnicas de desmontaje; es una ampliación directa de «9. Prevención de Accidentes», no de las medidas personales/vehiculares del apartado 8. Además, el cierre del apartado 9 indica expresamente que se preste atención a la siguiente sección.
+- Alcance: conservar el orden y renombrar el subapartado a «9.1. Prevención de Cortocircuito y Manejo de Herramientas». Mantener ID y contenido; comprobar índice automático y enlaces.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## Revisión cruzada M4–M10 — 2026-12-01

@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-TOOLS-003A — descripción segura del multímetro M5
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Tarea MAN-UX-TOOLS-003A: se añade en M5 una descripción general del multímetro digital, antes del probador de línea, y una advertencia explícita contra el uso de escalas de resistencia o corriente en circuitos energizados.
-- Commit funcional: d62cdbdbea9ceb654b50e00e2b43c62de42fc8b3; blob M5 cdc34271f74f29273bce366b814ca4bfd3cdc565.
-- Respaldo exacto M5: blob e09da122aa34692ce3a8252077be9fc3196543c6. Comparación inversa exacta: PASS; retirar el único bloque insertado restaura byte por byte el respaldo.
-- Verificación estática: 0 IDs duplicados, etiquetas HTML balanceadas, seis imágenes de herramientas preservadas y ninguna ruta nueva a imagen inexistente. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
-- Auditoría, tarea activa y CHANGESLOGS actualizados. No se ejecutó build Pages ni QA de navegador.
-- MAN-UX-TOOLS-003B sigue abierta: figura original image13.png, pendiente de confirmar derechos y transferir el recurso binario. Próxima actividad: continuar con el cotejo de las figuras fuente de Parte I y demás módulos, sin detener las tareas no bloqueadas por este recurso.
-
-
 ### MAN-CP-UX-IMG-MATRIX-004 — inicio de matriz visual Parte I
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se inicia el cotejo visual individual de las figuras de DOCX Parte I frente a assets y secciones HTML. Se inspeccionaron las referencias de M1, M2, M3 y M5 y el inventario de assets/images.
@@ -275,3 +265,12 @@
 - Comparación inversa PASS; 8 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-034 completada en código y revisión estática. QA real de navegador y Beta pendientes.
 - Próximo: revisar registros activos para continuar con el siguiente bloque de implementación de mayor prioridad y dependencia.
+
+
+### MAN-CP-UX-AUD-038-START — inicio de normalización de prevención M5
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 3c30d0bd9a281fdd8e6b13039530a7dd595e5d23.
+- Se revisan los acordeones 8, 9 y 8.1 de M5. El contenido 8.1 corresponde a una ampliación de prevención de accidentes (cortocircuitos, herramientas, cables sensibles y desmontaje), y el apartado 9 remite a la sección siguiente.
+- Decisión: mantener la ubicación y renombrar 8.1 a 9.1. No mover ni reescribir contenido; conservar ID.
+- MAN-UX-AUD-038 existente se actualiza. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-038/modulos__modulo5.html.
+- Plan UX048 y auditoría registrados. Sin cambios de código en este commit.
+- Siguiente: cambiar el rótulo, verificar secuencia y comparar contra respaldo.

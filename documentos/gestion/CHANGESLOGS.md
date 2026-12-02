@@ -747,3 +747,5 @@
 | 2026-12-01 | modulos/modulo4.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX047.md, checkpoint.md | MAN-UX-AUD-034 | Se completa el protocolo de higiene durante la instalación y limpieza antes de la entrega en M4, preservando el checklist existente; comparación inversa y Code Review PASS. |
 
 | 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-034-CLOSE | Se registra el commit funcional 6d5d9b019044a914f369fc79a3c2d4ca8986a0a4 y se mantiene checkpoint.md en 30 registros recientes. |
+
+| 2026-12-01 | modulos/modulo5.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-038/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX048.md, checkpoint.md | MAN-CP-UX-AUD-038-START / MAN-UX-AUD-038 | Inicio auditado de normalización del acordeón de prevención en M5; se decide 9.1 por jerarquía temática y referencia contextual. Respaldo exacto creado. Sin cambios HTML en este commit. |
