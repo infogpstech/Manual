@@ -4146,3 +4146,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Títulos genéricos de galería:** no detectados.
 - **Duplicidad visual:** el inventario de rutas no detecta recursos de contenido repetidos dentro del módulo; no descarta similitud entre archivos diferentes.
 - **Alcance:** barrido estructural y lectura de jerarquía; comparación visual de imágenes y QA navegador pendientes.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: auditoría estructural M6
+- **Archivo:** `modulos/modulo6.html`.
+- **Inventario:** 7 encabezados y 2 imágenes.
+- **Títulos repetidos:** no detectados por comparación textual normalizada.
+- **Alt vacío:** una etiqueta, correspondiente a `warning_icon1.png` dentro de `.warning-box`; icono decorativo acompañado por el texto «PRECAUCIÓN», se conserva.
+- **Títulos de galería:** no detectados.
+- **Observación de alcance:** M6 contiene desmontaje, desinstalación y reactivación del servicio GPS. La estructura separa los procedimientos mediante acordeones; no se cambia el orden ni las instrucciones técnicas en esta fase.
+- **Alcance:** barrido estructural y revisión de jerarquía; comparación visual y QA navegador pendientes.
