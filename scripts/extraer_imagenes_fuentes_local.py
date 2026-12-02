@@ -135,7 +135,7 @@ def docx_contexts(archive: zipfile.ZipFile):
     if body is None:
         return rels, rel_to_context
     pidx = 0
-    for node in list(body):
+    for node in body.iter():
         if node.tag.endswith("}p"):
             pidx += 1
             text = clean("".join(t.text or "" for t in node.findall(".//w:t", NS)))
