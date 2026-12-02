@@ -4081,3 +4081,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Respaldo:** HTML bfc001597ab256593d96d748380e3b20930dd841; CSS 5c2e03b53b3186175cadb6cfb100d28478f15a9b.
 - **Decisión conservadora:** conservar ambos recursos y sus referencias hasta inspeccionar visualmente contenido, campos, brillo y dependencias. No se confirma que sean duplicados ni que uno deba eliminarse.
 - **QA:** cambio de clase y selector CSS verificados estáticamente; inspección visual real pendiente.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: auditoría piloto M1
+- **Archivo:** `modulos/modulo1.html`; sección `#m1-introduccion`, encabezado `#m1-introduccion-titulo`.
+- **Hallazgo:** el H1 del módulo «1. Introducción» queda seguido inmediatamente por un H2 «Introducción», repitiendo el mismo título y sin aportar una distinción temática.
+- **Impacto:** jerarquía editorial redundante en la apertura de M1; el H2 también es el nombre accesible de la sección mediante `aria-labelledby`.
+- **Acción delimitada:** sustituir únicamente el texto visible del H2 por «Propósito del manual», conservando H1, IDs, estructura, párrafos y relación ARIA.
+- **Imagen:** la única etiqueta IMG del módulo es `warning_icon.png`, con alt vacío dentro de un bloque de advertencia; se clasifica como icono decorativo y no como imagen de contenido.
+- **Respaldo previo a edición:** se registrará el blob exacto de M1 antes de modificarlo.
