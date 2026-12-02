@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-PARTV-IMG-006A — destinos QR extraídos
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Se decodificaron los QR de image10.png, image11.png, image12.png e image29.png del DOCX Parte V. Los cuatro resuelven a enlaces de YouTube; los destinos exactos constan en Auditoría.md.
-- No se insertaron en el manual porque falta verificar disponibilidad, contenido real de cada video y autorización de distribución interna.
-- Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006A/.
-- MAN-UX-PARTV-IMG-006 continúa abierta; no se alteraron assets ni módulos.
-- Siguiente: cotejar las imágenes fotográficas y diagramas de Parte V con los assets publicados y validar los cuatro videos antes de decidir si se conservan los QR.
-
-
 ### MAN-CP-UX-TOOLS-DETAIL-007 — uso correcto y precauciones de herramientas M5
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Tarea MAN-UX-TOOLS-DETAIL-007: se añaden bloques de uso correcto y precauciones para desarmadores, cutter, pelacables y remachadora en M5, basados en DOCX Parte II.
@@ -268,3 +259,12 @@
 - El harness usa un placeholder para la imagen; la comparación no sustituye QA en el sitio desplegado con la imagen real.
 - MAN-UX-AUD-035 implementada y revisada. QA del sitio publicado/Beta pendientes.
 - Siguiente: continuar con la siguiente tarea pendiente de implementación según prioridad; conservar QA global para la etapa final.
+
+
+### MAN-CP-UX-AUD-035-CLOSE — commit funcional registrado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional MAN-UX-AUD-035: 0a35d56c8817dde011f37631053b9596b6a0f617.
+- CSS consolidado; comparación inversa PASS; dos reglas H1 (base/móvil), una regla de subtítulo; el H1 conserva dos líneas.
+- Chromium/Playwright antes/después en 1440×900, 768×1024 y 390×844: estilos computados coincidentes y 0 píxeles distintos por viewport en harness aislado.
+- MAN-UX-AUD-035 completada en código y QA comparativa. QA en sitio desplegado con la imagen real y Beta pendientes.
+- Próximo: continuar con las tareas activas de implementación que no dependen de QA global; revisar pendientes del registro.
