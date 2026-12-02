@@ -148,26 +148,3 @@ Para filtrar las imágenes que realmente se guardaron una sola vez, busca el est
 ### 5. Qué hacer si aparece un error
 
 No envíes todas las imágenes. Revisa las filas `ERROR` del TSV: allí se indica el documento y el contexto del fallo. Solo si un recurso no pudo recuperarse, entrega ese recurso individualmente con el nombre sugerido en la lista de pendientes. Los archivos WMF/EMF/WDP se conservan en su formato original; no los conviertas ni reemplaces sin necesidad.
-
-## Cómo ejecutar el extractor local (resumen anterior)
-
-El script [`scripts/extraer_imagenes_fuentes_local.py`](../../scripts/extraer_imagenes_fuentes_local.py) trabaja sobre una carpeta que contenga los PDF y DOCX. No modifica los documentos originales.
-
-1. Instala Python 3.10 o superior.
-2. Para PDF, instala la dependencia: `python -m pip install pymupdf`.
-3. Copia el script a la carpeta de los documentos o ejecútalo indicando la ruta.
-4. Ejecuta:
-
-```bash
-python extraer_imagenes_fuentes_local.py
-```
-
-O desde cualquier ubicación:
-
-```bash
-python extraer_imagenes_fuentes_local.py --carpeta "/ruta/a/documentos/fuentes"
-```
-
-El script crea `imagenes_extraidas/`, conserva los archivos fuente, extrae imágenes DOCX (incluidos WMF/EMF/WDP sin convertirlos destructivamente), extrae imágenes PDF por página y renderiza la página completa cuando no hay objetos de imagen recuperables. También genera `inventario_imagenes.tsv` con origen, página/párrafo, contexto, nombre, tamaño y SHA-256.
-
-Para convertir WMF/EMF a formatos de vista previa puede utilizarse LibreOffice Draw. El script conserva los originales vectoriales para que la conversión no sustituya ni degrade la fuente.
