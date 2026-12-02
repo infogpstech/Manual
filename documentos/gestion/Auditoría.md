@@ -3844,3 +3844,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Partes IV–VI:** la estructura de empalmes, encintado, terminales, señales, relés, bloqueo y periféricos está representada en M4/M7. Los procedimientos técnicos sensibles permanecen sujetos a validación OEM/empresa y no se modifican en esta fase.
 - **Parte VII:** M4 conserva el checklist postinstalación; M6 desarrolla higiene, desinstalación y reactivación; M8 incluye triage, fallas de ubicación/reporte y atención de reclamos. La parte eléctrica detallada de X no se incorpora por bloqueo P0.
 - Esta es una comparación inicial de encabezados y términos clave, no un cotejo exhaustivo de cada párrafo, tabla e imagen. Se registra MAN-SRC-CONTENT-009 para cerrar la trazabilidad granular.
+
+
+## MAN-SRC-CONTENT-009 — cotejo textual de Partes II–VI (2026-12-02)
+- **Parte II:** herramientas descritas en M5; preparación de materiales, orden de trabajo, recepción del cliente, llaves, identidad del vehículo, área de trabajo, inspección y verificación inicial representadas en M3. Botón de pánico en M2 §2.3.
+- **Parte III:** inspecciones interior/exterior y comunicación en M3; consideraciones de voltaje y batería ya aparecen en M3 y no se duplican; tipos de cable en M5/M7; higiene en M6/M4; desmontaje en M6; arnés en M4/M7.
+- **Parte IV:** empalmes, derivaciones, encintado y terminales cubiertos en M4; botón de pánico en M2. La identificación de líneas, cortes y configuraciones de relé se mantiene en M7 bajo las restricciones técnicas ya registradas.
+- **Parte V:** contiene métodos de corte de ignición, bomba, bloqueo de arranque y motocicletas. Se verifica su presencia temática en M7, pero no se copian ni amplían procedimientos sin validación OEM/empresa.
+- **Parte VI:** terminales de unión cubiertas en M4; alimentación, señal de ignición y apertura de seguros en M7; categorías generales de vehículos no aptos en M9. La lista específica de modelos del borrador no se incorpora porque carece de año/versión/mercado y respaldo OEM.
+- **Brecha confirmada y corregida:** M2 §2.3 se amplía con 2.3.2 «Antena GPS externa» y 2.3.3 «Servicio de micrófono», a partir de Parte VI §6.10. Se explicita compatibilidad condicionada (GV310LAU/GV300W según fuente), protección del cable, ubicación y verificación final; se excluyen pinouts y asignaciones de color no confirmadas por ficha técnica.
+- **Respaldo previo M2:** blob `177a6da1a63e869db12c0eb93868aeb35d61388e`. No se modifican los DOCX fuente.
+- **Alcance de esta fase:** cotejo textual por secciones y palabras clave; la matriz de figuras/tablas sigue pendiente y no se declara auditoría integral de medios.

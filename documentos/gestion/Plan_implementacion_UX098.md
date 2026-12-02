@@ -60,3 +60,13 @@ Normalizar la numeración jerárquica de los diez módulos, justificar el texto 
 - Añadida M1 §1.3 «Conocimientos y habilidades básicas para la instalación», basada en Parte I §2.1 y resumida en siete competencias.
 - Conteo M1 actualizado a tres acordeones/paneles; IDs únicos.
 - Se registra MAN-SRC-CONTENT-009 para cotejo granular de Partes II–VI. La cobertura preliminar de títulos no equivale a aprobación integral del contenido técnico.
+
+
+## Cotejo textual de Partes II–VI — avance 2026-12-02
+- **Parte II:** M3 cubre materiales, orden de trabajo, recepción, identificación, inspección y verificación; M5 cubre las herramientas. M2 ya cubre botón de pánico.
+- **Parte III:** M3 cubre inspección y preinstalación; M5/M7 describen tipos de cable; M6/M4 cubren higiene; M6 desmontaje; M4/M7 arnés. No duplicar las consideraciones de voltaje/batería que ya aparecen en M3.
+- **Parte IV:** M4 cubre empalmes, derivaciones, encintado y terminales; los procedimientos de relé/corte permanecen en M7 y no se amplían.
+- **Parte V:** métodos de corte y bloqueo ya tienen representación en M7; no copiar ni ampliar instrucciones de bomba, ignición, arranque o motocicletas sin validación OEM/empresa.
+- **Parte VI:** alimentación, ignición y apertura de seguros están en M7; categorías generales de vehículos no aptos en M9. La lista de modelos específicos no se publica hasta validar año, versión, mercado y documentación OEM.
+- **Brecha incorporada:** M2 §2.3 se titula «Instalación de Periféricos» y ahora contiene 2.3.1 Botón de pánico, 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono. La ampliación se basa en Parte VI §6.10 y evita pinouts genéricos, asignaciones por color y procedimientos no validados.
+- **Pendiente:** cotejo de imágenes/tablas mediante el mapa de contexto DOCX y QA visual responsive en navegador real.

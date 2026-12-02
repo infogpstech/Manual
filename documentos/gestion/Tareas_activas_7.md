@@ -673,8 +673,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se incorporan comandos, pinouts ni instrucciones eléctricas; contenido conceptual de Parte I, sin dependencia OEM.
 
 ## MAN-SRC-CONTENT-009 — cotejo granular de cobertura de Partes II–VI
-- **Estado:** pendiente; auditoría inicial por estructura completada.
-- **Motivo:** las partes II–VI presentan títulos principales en módulos M2–M7, pero falta cerrar un cotejo párrafo por párrafo para confirmar omisiones, duplicaciones y referencias a figuras/tablas.
+- **Estado:** cotejo textual II–VI avanzado; brecha segura de periféricos incorporada en M2. La revisión de figuras/tablas y la validación de modelos específicos siguen abiertas.
+- **Motivo:** confirmar por fragmentos qué contenido ya está representado, qué brechas editoriales pueden cubrirse sin duplicación y qué procedimientos o recursos requieren validación OEM/empresa.
 - **Cobertura preliminar:** Parte II (modelos GPS y recepción) en M2/M3; Parte III (inspección, preinstalación, tipos de cable e higiene) en M3/M5/M6/M7; Partes IV–VI (arnés, empalmes, terminales, señales, relés y métodos de bloqueo) en M4/M7.
 - **Restricción:** no incorporar instrucciones de corte, relé, pinout, Smart Key, bomba de combustible o motocicletas sin validación OEM/empresa; mantener las tareas P0 registradas.
-- **Siguiente:** comparar por fragmentos cada fuente con su módulo destino y registrar brecha exacta, estado de cobertura y decisión editorial antes de cualquier adición.
+- **Resultados del cotejo textual:** Parte II (herramientas, materiales, formularios y recepción) está representada en M3/M5; Parte III (inspección interior/exterior, comunicación, preinstalación, cables, higiene y desmontaje) se distribuye entre M3/M5/M6; Parte IV (empalmes, encintado y terminales) está en M4, y el botón de pánico en M2; Parte V contiene procedimientos de corte/bloqueo en M7 que no se replican ni se modifican; Parte VI (señal de alimentación/ignición y apertura de seguros) está representada en M7, mientras que las categorías generales de vehículos no aptos aparecen en M9.
+- **Brecha segura incorporada:** M2 §2.3 ahora agrupa botón de pánico, antena GPS externa (2.3.2) y servicio de micrófono (2.3.3). Se añadieron compatibilidad condicionada, montaje/protección del cable y comprobación final. No se publican asignaciones de pines ni conexiones basadas solo en colores.
+- **No incorporado:** lista de modelos específicos con restricción de bloqueo de Parte VI, porque el borrador no aporta año, versión, mercado ni respaldo OEM para cada caso; tampoco se copian instrucciones de corte, relé, bomba, Smart Key o motocicletas.
+- **Pendiente:** cotejo individual de figuras/tablas y validación técnica de los modelos restringidos; mantener procedimientos invasivos bajo las tareas P0.
+- **Siguiente:** auditar el mapa de contexto de imágenes de Partes II–VI y decidir publicar/reutilizar/excluir cada recurso con identidad y ubicación verificadas.

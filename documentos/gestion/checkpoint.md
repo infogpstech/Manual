@@ -1296,3 +1296,12 @@
 - main sigue en ea538e965c6e4d250b698b8281b37019390afdb2; no se modificó. Último HEAD de trabajo verificado: 5a6bf59ca87911928ea45a88ef01a02f409c8f15.
 - No se encontró workflow Pages asociado al commit de implementación más reciente en la consulta de Actions; por tanto, build/deploy y QA navegador quedan sin confirmar.
 - Siguiente: cotejo granular MAN-SRC-CONTENT-009 de Partes II–VI, y QA visual responsive en navegador autorizado.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-TEXT — brecha de periféricos M2
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit padre: `05e3672d4e13af195d3670101f63e70925748408`.
+- Se realiza cotejo textual de Partes II–VI contra M2–M9. Herramientas/recepción, inspección, empalmes/terminales, higiene, señales y categorías de casos especiales ya tienen cobertura; se evitan duplicaciones.
+- Se detecta una brecha en Parte VI §6.10: antena GPS externa y servicio de micrófono no estaban desarrollados en M2. Se incorporan M2 §2.3.2 y §2.3.3 dentro de «2.3. Instalación de Periféricos».
+- Contenido agregado: compatibilidad condicionada por modelo/revisión, ubicación y sujeción de antena, conservación del cable, compatibilidad de micrófono, uso del diagrama oficial, protección del cableado y verificación/documentación final. No se añaden pinouts ni conexiones basadas solo en colores.
+- Lista de modelos con restricción de bloqueo de Parte VI no incorporada: faltan año, versión, mercado y respaldo OEM. Procedimientos invasivos de Partes IV–VI permanecen bajo bloqueo técnico.
+- Validación estática de contenido y estructura en curso; revisión de figuras/tablas pendiente. QA navegador responsive no ejecutado.
