@@ -1106,3 +1106,12 @@
 - Respaldos: HTML `bfc001597ab256593d96d748380e3b20930dd841`; CSS `5c2e03b53b3186175cadb6cfb100d28478f15a9b`.
 - QA: clases y reglas verificadas estáticamente; cotejo visual y QA de navegador pendientes.
 - Commits: HTML `fb30dfa109b3b3fa63f904aff5dc5f19fe1de1d9`; CSS `57ba7f2468e7d1158df08c8a436cb9e38a28eb60`.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: corrección de título inicial M1
+- `modulos/modulo1.html`: el H2 redundante «Introducción» dentro de `#m1-introduccion` se sustituyó por «Propósito del manual».
+- Se conservan H1, ID `m1-introduccion-titulo`, referencia `aria-labelledby`, texto de párrafos, navegación y recursos.
+- Respaldo previo: `5beacc69ea5b95b3ecdf711072b02d26f83d2f7d`.
+- QA estática: cambio de texto único; no se alteraron los IDs ni el vínculo accesible.
+- Commit: `5345edbc8c848988c9ddea78518e493a9a6dfeb3`.
