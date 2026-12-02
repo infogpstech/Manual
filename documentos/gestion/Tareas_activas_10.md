@@ -11,3 +11,13 @@
 - Restricciones: no alterar contenido técnico, pinouts, tensiones, cableado, relés, procedimientos OEM ni prueba invasiva P0 de M7.
 - QA navegador: pendiente por restricción del entorno; no declarar PASS visual.
 - Plan: documentos/gestion/Plan_implementacion_UX101.md.
+
+
+## C2 — implementación M2/M4 completada (2026-12-02)
+- Estado: implementación de mockups completada; QA estática PASS; QA navegador pendiente.
+- M2: añadidos 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono. Jerarquía normalizada: 2.3 H2; 2.3.1–2.3.3 H3; subtítulos internos H4.
+- M4: añadidos distribución/tendido/protección, ubicación/fijación, protocolo GV300 como referencia sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5, incluida higiene/limpieza.
+- Pruebas: 15/15 imágenes por módulo; 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados, etiquetas balanceadas, viewport y media query móvil.
+- Respaldos exactos de la versión previa: M2 68d88a35243621e10ffe850a74137879943b9364; M4 27964f54d8c5526c9f0516feb2761e3404fb9bc9.
+- Sin cambios en HTML productivo ni contenido OEM. Code Review estático sin bloqueantes.
+- Siguiente: completar QA visual real, teclado/lector de pantalla en entorno autorizado; conservar P0 M7 y caso 1 M9 bloqueados.

@@ -126,3 +126,10 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M7 iconos PNG de cierre/apertura y secuencia WebP: funciones distintas, conservar todos.
 - Imagen Trim Tools compartida entre M5/M6: reutilización intencional con alt coherente.
 - No se eliminan activos sin evidencia visual/binaria.
+
+
+## C2 — cobertura estructural M2/M4 completada (2026-12-02)
+- M2 mockup: 2.3.2 antena externa y 2.3.3 micrófono añadidos; jerarquía alineada con 2.3 Instalación de periféricos.
+- M4 mockup: distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y cinco bloques 4.4.1–4.4.5.
+- QA estática PASS: M2/M4 15/15 imágenes; alt, rutas, IDs, etiquetas y responsive sin defectos detectados. No se modifican módulos fuente ni procedimientos técnicos.
+- QA navegador, teclado y lector de pantalla continúa pendiente por entorno autorizado.

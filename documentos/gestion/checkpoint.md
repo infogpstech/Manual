@@ -2195,3 +2195,13 @@
 - M4: se incorporan distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5 con higiene/limpieza.
 - Respaldo exacto del mockup M2 previo a normalizar jerarquía (blob no versionado): 374a382056cea650bbbf2d3e3cb11065e4150870.
 - No se modifican módulos productivos, imágenes, pinouts ni instrucciones OEM. Validación estática pendiente.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-C2-M2-M4-COVERAGE
+- Fecha: 2026-12-02. Commits: 16ab40a7516e67136a3d979403034139d103afb5 (ampliación M2/M4); 18ac1b565cfc5a942e412960a128ef3ded229b95 (jerarquía M2).
+- Respaldos exactos de mockups anteriores: M2 68d88a35243621e10ffe850a74137879943b9364; M4 27964f54d8c5526c9f0516feb2761e3404fb9bc9.
+- M2: 2.3.2 antena externa y 2.3.3 micrófono incorporados; jerarquía 2.3 H2, 2.3.1–2.3.3 H3 y subtítulos H4.
+- M4: distribución/tendido/protección, ubicación/fijación, protocolo GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5.
+- QA estática PASS: 15/15 imágenes por módulo, 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados, balance estructural correcto y responsive declarado.
+- No se modifican módulos productivos, imágenes, pinouts, tensiones, cableado ni instrucciones OEM. Code Review sin bloqueantes.
+- QA navegador/teclado/lector de pantalla pendiente por entorno autorizado. Siguiente: validar los mockups M2/M4 en navegador real cuando se habilite; no cerrar UX101 antes.

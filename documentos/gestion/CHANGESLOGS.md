@@ -1304,3 +1304,10 @@
 - Se confirma que los iconos PNG de cierre/apertura M7 y la secuencia WebP tienen funciones diferentes.
 - Se documenta la reutilización intencional de la imagen Trim Tools entre M5 y M6.
 - No se eliminan ni reemplazan activos.
+
+
+## 2026-12-02 — C2 / mockups M2 y M4
+- M2: se incorporan antena GPS externa y servicio de micrófono, con advertencias por modelo/revisión y jerarquía de periféricos alineada a la fuente.
+- M4: se incorporan tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5.
+- QA estática PASS: 15/15 imágenes por módulo; 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados; estructura y responsive válidos.
+- No se modifica código productivo ni contenido técnico/OEM. QA navegador pendiente.

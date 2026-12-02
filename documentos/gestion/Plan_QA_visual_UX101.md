@@ -80,3 +80,18 @@ No cerrar la tarea hasta que la matriz esté ejecutada, los defectos corregidos 
 
 ### Criterio de cierre actualizado
 La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue abierta hasta ejecutar la matriz de navegador, corregir defectos observados y verificar medios candidatos. No cerrar con pruebas pendientes.
+
+
+## Actualización C2 — M2/M4 (2026-12-02)
+| Comprobación | M2 | M4 |
+|---|---:|---:|
+| Imágenes informativas cubiertas | 15/15 | 15/15 |
+| Faltantes / extras | 0 / 0 | 0 / 0 |
+| Alt incorrectos o ausentes | 0 | 0 |
+| Rutas de imagen inexistentes | 0 | 0 |
+| IDs duplicados | 0 | 0 |
+| Etiquetas estructurales balanceadas | PASS | PASS |
+| Viewport y media query móvil | PASS | PASS |
+- M2 jerarquía 2.3 H2 → 2.3.1–2.3.3 H3 → subtítulos H4, alineada con el módulo fuente.
+- M4 incluye las cinco secciones 4.4.1–4.4.5 y los apartados de tendido, ubicación, protocolo GV300 sin pinouts y evidencia.
+- QA de navegador/teclado/lector de pantalla sigue pendiente; esta tabla solo certifica comprobaciones estáticas.
