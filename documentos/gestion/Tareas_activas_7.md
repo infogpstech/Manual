@@ -510,3 +510,18 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia crítica:** el plan exige documentación oficial. En esta sesión no hay herramienta de búsqueda web externa disponible; GitHub search devolvió `incomplete_results=true` sin resultados, por lo que no constituye evidencia de ausencia. No se inventan fuentes ni se sustituyen por blogs.
 - **Propuesta pendiente de investigación:** distinguir CAN bus, CAN High/CAN Low (CAN-H/CAN-L), LIN y posibles buses/cámaras; definir HighCam/LowCam solo después de identificar fabricante, dispositivo o contexto. Explicar a nivel conceptual cómo los módulos de seguridad intercambian mensajes y cómo un GPS puede interactuar indirectamente con el vehículo, sin instrucciones de conexión ni pinouts.
 - **Estado:** auditoría interna completada; redacción e implementación bloqueadas hasta identificar qué significa «HighCam/LowCam» y consultar fuentes oficiales.
+
+
+### MAN-UX-ELEC-VEHICLE-001 — auditoría interna inicial (2026-12-02)
+- **M10:** contiene solo tres apartados breves (VAG, Toyota/Lexus y BMW/Mini), con advertencias generales de consultar documentación OEM. No hay ficha técnica de BMW IBS/sensor de batería en borne negativo, Mercedes-Benz, IPDM E/R Nissan, Mitsubishi L200 ni ZNA Rich 6/7.
+- **Búsqueda M1–M10:** «gestión de energía» aparece una vez en M10; «IBS» aparece una vez en M5 sin desarrollar gestión energética; no aparecen «IPDM», «sensor de batería», «terminal negativo», «Steren» ni modelos ZNA como contenido técnico de M10.
+- **Diseño requerido:** matriz marca/modelo/año/mercado/sistema/fuente OEM/alcance/estado. Explicar conceptualmente sensores de batería/gestión energética y módulos de distribución inteligente, sin asignaciones de pines ni procedimientos de desconexión.
+- **Investigación externa:** no hay búsqueda web externa disponible en esta sesión. No se incorporan afirmaciones sobre BMW/Mercedes/Nissan/Mitsubishi/ZNA ni se inventan fuentes.
+- **Estado:** auditoría interna completada; investigación OEM y redacción pendientes.
+
+### MAN-UX-OBD2-TOOLS-001 — auditoría interna inicial (2026-12-02)
+- **M5:** incluye apartado «Multímetro digital» y menciones generales a scanner/códigos de falla; no se identifican instrucciones específicas de OBD-II, lectura/borrado, freeze frame, readiness ni emparejamiento de adaptadores.
+- **Búsqueda M1–M10:** no aparecen Steren SCAN-03, Torque ni EOBD Facile; «OBD-II/OBD2» no aparece como término. «scanner» aparece una vez en M5 y «multímetro» en M1/M3/M5/M7.
+- **Requisitos de investigación:** confirmar número de modelo/revisión del SCAN-03, radio Bluetooth clásico/BLE/Wi-Fi, perfil/protocolo, app y sistema operativo. Distinguir lectura, registro y borrado de DTC; explicar freeze frame/readiness y advertir que borrar códigos no repara la causa.
+- **Investigación externa:** no hay búsqueda web externa disponible en esta sesión; no se afirma compatibilidad de SCAN-03 con Torque/EOBD Facile ni se inventan pasos de conexión.
+- **Estado:** auditoría interna completada; manual del fabricante y documentación oficial de apps pendientes.
