@@ -1,3 +1,18 @@
+### MAN-CP-MAN-UX-TOOLS-MULTIMETER-001-COMMIT — ilustración publicada
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit: 18f5897e9b86a722294870d9f81e062262629f6f.
+- GitHub Pages run 46873616679: SUCCESS.
+- M5 incorpora assets/images/m5_multimetro_digital.svg, ilustración original sin marca ni modelo, bajo el apartado Multímetro digital.
+- Parte I image13 con marca «pngtree» no se publicó.
+- SVG XML/render PASS; 3,311 bytes; referencia única; alt descriptivo; nota referencial; comparación inversa HTML PASS; CSS sin cambios.
+- Pendiente: QA visual responsive en navegador real.
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009D-REVIEW-26 — duplicados de medios Parte II
+- image25.png coincide píxel a píxel con assets/images/m1_inspeccion_de_vehiculo_11.png (889×523).
+- image26.png coincide píxel a píxel con assets/images/m1_inspeccion_de_vehiculo_12.png (923×635).
+- image27/image29 coinciden píxel a píxel con asset _14 (979×567); image28/image30 coinciden con asset _15 (711×403).
+- Los recursos ya están publicados en M3; no duplicar ni crear nuevos assets. Se cierra el cotejo de estos medios.
+
 ### MAN-CP-MAN-UX-TOOLS-MULTIMETER-001 — ilustración original integrada
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Se descarta Parte I image13 por marca de agua «pngtree»; no se copia ni publica.

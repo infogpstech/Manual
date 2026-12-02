@@ -1,3 +1,13 @@
+### MAN-UX-TOOLS-MULTIMETER-001 — commit y Pages confirmados
+- Commit funcional: 18f5897e9b86a722294870d9f81e062262629f6f; Pages run 46873616679 SUCCESS.
+- El SVG original m5_multimetro_digital.svg está publicado en M5. La imagen de fuente con marca de agua se excluyó.
+- XML/render, referencia única, alt, comparación inversa y CSS sin cambios PASS. QA responsive pendiente.
+
+### MAN-UX-RECEPTION-IMG-009D-REVIEW-26 — cotejo de medios duplicados
+- Parte II image25 (889×523) es pixel-identical a m1_inspeccion_de_vehiculo_11.png.
+- Parte II image26 (923×635) es pixel-identical a m1_inspeccion_de_vehiculo_12.png.
+- image27/image29 son pixel-identical a _14 (979×567); image28/image30 son pixel-identical a _15 (711×403).
+- Los cuatro recursos ya están representados en M3; no se duplican. Cotejo de medios 25–30 completado.
 ### MAN-UX-TOOLS-MULTIMETER-001 — resultado de implementación
 - La foto fuente image13 de Parte I se excluye por la marca de agua «pngtree».
 - Se añade una ilustración SVG original de multímetro digital, sin marca/modelo ni detalles de conexión; se ubica bajo la descripción de M5 y antes de la precaución.
