@@ -1365,3 +1365,9 @@
 - Commit de matriz visual registrado: `5af92d496928fba5c74cf1381d03b9aff0bc66b3`.
 - Artifact revisado: 15602995648 (workflow 46878861942); 202 referencias de imagen en Partes II–VI, 179 medios por nombre y 159 huellas SHA distintas.
 - Se completó el cotejo visual de medios; no se publican recursos pendientes de licencia u OEM.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-MEDIA-TASK
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de tareas registrado: `cffa0fb2b79603cff0012aa81c47adc873977553`.
+- Tareas_activas_7.md refleja el cotejo visual II–VI y mantiene abiertos derechos/licencias, validación OEM, tablas rasterizadas y QA visual real.
