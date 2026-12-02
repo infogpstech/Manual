@@ -1,11 +1,5 @@
 
 
-### MAN-CP-UX-AUD-163 — build Pages M6
-- GitHub Pages run 46744136947: build/deploy SUCCESS para commit 61588526cfedc667cd3fcfbe404b8b47a175eb61.
-- M6: corrección de desmontaje y acordeón de almacenamiento desplegados correctamente.
-- Prueba real responsive/teclado pendiente.
-
-
 ### MAN-CP-UX-AUD-164 — corrección de referencia Pages M6
 - Run 46744136947 concluyó SUCCESS para el commit desplegado b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
 - Ese commit incluye como ancestro el cambio funcional M6 61588526cfedc667cd3fcfbe404b8b47a175eb61.
@@ -275,3 +269,11 @@
 - MAN-UX-AUD-033 existente se actualiza; no se crea ID duplicado. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-033/modulos__modulo3.html.
 - Plan UX046 y auditoría registrados. Sin cambios de código en este commit.
 - Siguiente: completar la lista exterior y verificar contra la fuente y el respaldo.
+
+
+### MAN-CP-UX-AUD-033 — implementación y revisión estática M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en el checkpoint documental siguiente.
+- Se amplía M3 §8 con los criterios exteriores faltantes de PDF p.31: parabrisas delantero/trasero, VIN, faros antiniebla, defensas, guardafangos, copas, esquinas/paneles, luces de freno y reversa, manteniendo llanta de repuesto y registro en OT.
+- Comparación inversa PASS; todos los criterios presentes; 16 IDs únicos, 0 duplicados; HTML balanceado; imágenes preservadas; Code Review 0/0/0.
+- MAN-UX-AUD-033 implementada y revisada. QA responsive/teclado real pendiente; no se ejecuta Beta.
+- Siguiente: revisar el registro de pertenencias/evidencia fotográfica y la secuencia de recepción restante; continuar con la próxima tarea pendiente del registro.

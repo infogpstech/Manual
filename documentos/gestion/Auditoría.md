@@ -2734,3 +2734,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Omisiones: parabrisas delantero y trasero, VIN, faros antiniebla, defensas delantera/trasera, guardafangos, copas, esquinas del vehículo, inspección de cada panel por rayones/golpes y verificación de luces de freno y reversa.
 - Decisión: ampliar el bloque existente a una lista verificable junto a las imágenes frontales y posteriores. No crear ni mover imágenes; las vistas ya están presentes y describen los componentes de carrocería.
 - Riesgo: no convertir la inspección visual en diagnóstico mecánico ni añadir pruebas fuera de la fuente.
+
+### Verificación MAN-UX-AUD-033 — lista de inspección exterior M3
+- Se amplía el bloque de «Aspectos a considerar» de M3 §8 con los elementos omitidos de PDF p.31 §10.2: parabrisas delantero/trasero, VIN, faros antiniebla, defensas delantera/trasera, guardafangos, copas, esquinas/paneles por rayones/golpes/abolladuras y luces de freno/reversa.
+- Se conserva la revisión de carrocería, faros, retrovisores, insignias, neumáticos incluida la llanta de repuesto y el registro en la orden de trabajo.
+- Comparación inversa contra respaldo exacto: PASS; al restaurar el bloque anterior, M3 coincide byte por byte.
+- Verificación estática: todos los criterios de fuente presentes; 16 IDs únicos, 0 duplicados; HTML balanceado (139/139); imágenes existentes sin cambios.
+- Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks. No se modifican CSS, JS ni navegación.
+- No se ejecutó QA real de navegador ni Beta; quedan para la etapa global.

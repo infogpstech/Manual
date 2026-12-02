@@ -1975,3 +1975,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Duplicados eliminados; registros preservados. Sin cambios HTML.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-163 — build Pages M6
+- GitHub Pages run 46744136947: build/deploy SUCCESS para commit 61588526cfedc667cd3fcfbe404b8b47a175eb61.
+- M6: corrección de desmontaje y acordeón de almacenamiento desplegados correctamente.
+- Prueba real responsive/teclado pendiente.
+
+

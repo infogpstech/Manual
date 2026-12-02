@@ -22,3 +22,7 @@ Copia exacta de modulos/modulo3.html en documentos/gestion/respaldo/2026-12-01_M
 
 ## Pruebas
 Comparación inversa, presencia de todos los criterios fuente, IDs únicos, HTML balanceado, imágenes existentes preservadas y Code Review estático. No declarar QA visual de navegador ni Beta.
+
+
+## Resultado de implementación
+M3 §8 incorpora los criterios de inspección exterior que faltaban en PDF p.31. Comparación inversa PASS, imágenes existentes preservadas y revisión estática favorable. QA real de navegador queda pendiente.
