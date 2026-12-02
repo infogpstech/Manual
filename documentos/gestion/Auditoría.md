@@ -4127,3 +4127,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La revisión del HTML completo confirmó que «Uso de Terminales Remachables» no es un H2 interno: es texto plano al inicio del primer `.text-block`, repetido respecto al título del acordeón.
 - Se corrige la clasificación del hallazgo: redundancia de texto introductorio, no duplicación de encabezados semánticos.
 - La acción sigue siendo retirar solo esa frase repetida y conservar el párrafo explicativo siguiente.
+
+
+
+### Resultado de implementación — M4 §4.3
+- Se eliminó la frase repetida del inicio del bloque de texto y se convirtió la introducción en párrafo.
+- Se conservó el título del acordeón, la explicación técnica y todas las imágenes.
+- Se creó un mockup responsive para la estructura del módulo.
+- La auditoría inicial se corrigió para describir el hallazgo como repetición de texto plano, no duplicación de H2.
