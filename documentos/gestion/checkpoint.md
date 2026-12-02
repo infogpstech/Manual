@@ -1452,3 +1452,9 @@
 - Commit de tareas registrado: `590b27f859f02162d964abe858855dfa486f238d`.
 - M1–M10: H1 numerados, acordeones/paneles emparejados, div balanceados, IDs únicos y retorno al índice; TOC dinámico con diez grupos.
 - Se deja abierta la decisión de orden M4/M5/M6 y QA de navegador; no se reordenan módulos en esta fase.
+
+
+### MAN-CP-MAN-STRUCTURE-004-PLAN
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de plan registrado: `e12194b14ed9125dfd8d6585c4ad2b6abba2ec5b`.
+- UX098 refleja la verificación estática global y deja documentada la decisión pendiente sobre M4/M5/M6.
