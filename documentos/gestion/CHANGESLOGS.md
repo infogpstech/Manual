@@ -1024,3 +1024,10 @@
 - Se conservan video, título, carga diferida, dominio de privacidad, CSS responsive y texto técnico.
 - Commit funcional: `9377bb99421f03d5d6035aac343d96128d0ea430`.
 - Validación HTML integral, QA visual de navegador y disponibilidad del video: pendientes.
+
+
+## 2026-12-02 — Barrido estático de marcado M1–M10
+- Revisión de anidación básica de los diez módulos después de corregir el bloque de video M7.
+- Div balanceados en M1–M10, sin div dentro de p, sin etiquetas pendientes en la pila y sin IDs duplicados.
+- Sin cambios funcionales adicionales en los módulos. La revisión no sustituye validador HTML5 ni QA visual real.
+- Registro de auditoría: `4e8cbe434b2fd76c5dce32c437dbb6a24148d402`.
