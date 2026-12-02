@@ -873,3 +873,8 @@
 - Matriz actualizada. Implementación bloqueada hasta política corporativa aprobada; no se modificó código.
 - MAN-SRC-011-D queda auditada, no implementada. Próximo bloque de auditoría: Parte IV/V/VI periféricos y trazabilidad restante.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-D-COMMIT — referencia de privacidad de audio
+- Actualización de matriz y auditoría: commit 98caccd3ece4fa959c3ac6d7da962c1905b7e396.
+- MAN-SRC-011-D queda auditada, con implementación bloqueada hasta política corporativa aprobada.
+- Siguiente: continuar trazabilidad de Partes IV–VI y mantener los bloqueos OEM/privacidad sin improvisar procedimientos.
