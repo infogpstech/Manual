@@ -4469,3 +4469,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 **Dependencias y riesgos:** la clase CSS inline existente evita introducir reglas nuevas. La edición no debe cambiar las instrucciones de medición, señales, relés, alimentación, bomba, ignición ni los pasos OEM. El WebP puede tener referencias fuera de los dos archivos auditados; no eliminarlo sin rastreo global. El README.md no se encuentra en la raíz de esta rama, por lo que no se presume su contenido ni se reemplaza por otro documento.
 
 **Criterio de revisión:** cambios limitados a M7 y su mockup; 1 icono lock y 1 unlock en contexto; 0 referencias al WebP compuesto; rutas/alt/estructura válidos; CSS y contenido técnico sin cambios.
+
+
+### MAN-UX-IMG-074 — resultados de implementación y Code Review (2026-12-02)
+- `modulos/modulo7.html`: comparación inversa exacta contra blob `8d3088da73860355d4e0289c9c12fe357413016a`; única diferencia: eliminación del contenedor WebP de §7.2.1. Blob resultante `d8eb475cafe7e4bb69c6bfda485c84c9adacc006`.
+- `documentos/gestion/mockups/mockup_editorial_m7.html`: comparación inversa exacta; cambios limitados a la regla compacta `.remote-control-icon` y sustitución de los medios aislados por iconos inline en las acciones de cierre/apertura. Blob resultante `75329fa4abcfe4ab5a3ed84397125c5cc4d5592b`.
+- Recuento: módulo 1 lock / 1 unlock / 0 WebP compuesto; mockup 1 lock / 1 unlock / 0 WebP compuesto. Rutas PNG verificadas en el árbol; alt descriptivos presentes; IDs duplicados 0. Viewport y media query móvil presentes en mockup.
+- CSS productivo mantiene blob `3b86ddeac0e75a077b34548c65d5791f00c14799`; no hubo cambios de estilo productivo.
+- Code Review estático: blocking 0, non-blocking 0. Sin cambios técnicos fuera de alcance. QA navegador real no ejecutada; no se declara aprobación visual.
+- El WebP se conserva físicamente hasta completar búsqueda global de referencias. `main` no se modificó.
