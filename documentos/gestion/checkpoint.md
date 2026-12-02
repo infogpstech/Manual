@@ -693,3 +693,15 @@
 - Extracción de referencia Actions 46874465522 SUCCESS: 549 filas, 0 errores bloqueantes.
 - Code review estático: extracción PDF por página, DOCX word/media completo, contextos de párrafos incluso dentro de tablas, CRC histórico, nombres sin colisión, SHA-256 y fuentes intactas.
 - Pendiente: prueba de ejecución en el equipo local del usuario. No se afirma que el script haya sido ejecutado en su dispositivo.
+
+
+### MAN-CP-MAN-UX-IMG-RECOVERY-003 — guía local y deduplicación PDF/Word
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- El usuario confirmó que el PDF es la compilación del mismo manual repartido en siete DOCX; por tanto, se auditó el solapamiento antes de conservar imágenes.
+- Artefacto base 15600042396 / run 46874465522: 302 imágenes PDF y 214 imágenes raster DOCX.
+- Comparación por píxeles RGBA: 6 coincidencias PDF↔DOCX; 45 repeticiones internas PDF; 26 repeticiones internas DOCX; 439 recursos visualmente únicos en la unión.
+- Coincidencias: PDF p30 xref344 ↔ Parte III image4; PDF p65 xref549/xref550 ↔ Parte V image10/image11; PDF p66 xref561 ↔ Parte V image12; PDF p72 xref610 ↔ Parte V image29; PDF p85 xref698 ↔ Parte VI image25.
+- Se actualizan ambos extractores para deduplicar por huella visual normalizada y conservar una sola copia; cada aparición sigue registrada con estado DUPLICADO_REUTILIZADO.
+- El MD de pendientes incluye instrucciones completas de instalación/ejecución, resultado, inventario y gestión de errores.
+- Nueva validación Actions run 46877648153 en curso al registrar este checkpoint; prueba local pendiente.
+- Plan UX074.
