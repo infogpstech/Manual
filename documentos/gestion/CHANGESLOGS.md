@@ -981,3 +981,6 @@
 
 
 | 2026-12-02 | modulos/modulo2.html, modulos/modulo3.html, modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002-IMPLEMENT | Tres advertencias técnicas destacadas con warning_icon1 y dos etiquetas PRECAUCIÓN corregidas a IMPORTANTE. Comparación inversa PASS; QA navegador pendiente. |
+
+
+| 2026-12-02 | modulos/modulo1.html–modulo10.html (auditoría), documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002-VERIFY | Conteo final estático: 15 cuadros, 11 advertencias/peligros y 4 notas importantes. Etiquetas e iconos de M3 alineados. QA navegador pendiente. |

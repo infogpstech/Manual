@@ -599,6 +599,8 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se reescribieron procedimientos ni se cambió la regla Add-a-Fuse. Conteo esperado global: 15 cuadros, 11 advertencias y 4 notas importantes.
 - Comparación inversa M2/M3/M5 byte por byte PASS. QA visual navegador pendiente.
 
+- **Verificación estática posterior al commit:** M1–M10 suman 15 warning-box: 11 usan warning_icon1 y 4 warning_icon. M2=3, M3=3, M5=5. Las dos etiquetas M3 PRECAUCIÓN fueron sustituidas por IMPORTANTE. PASS.
+
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.
 - **Estado:** implementación estática completada; QA visual de navegador pendiente.

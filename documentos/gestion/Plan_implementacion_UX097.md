@@ -78,3 +78,9 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 ## Resultado MAN-UX-WARN-CLASS-002
 - M2/M3/M5 actualizados por nivel de riesgo; comparación inversa byte por byte PASS.
 - QA visual responsive pendiente.
+
+
+## Verificación MAN-UX-WARN-CLASS-002
+- Conteo estático final: 15 cuadros; 11 warning_icon1 y 4 warning_icon.
+- M3 tiene dos notas importantes correctamente rotuladas.
+- QA visual responsive pendiente.

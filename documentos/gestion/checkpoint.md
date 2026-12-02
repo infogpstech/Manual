@@ -1227,3 +1227,10 @@
 - M2 advertencia de discrepancia de alimentación; M3 dos etiquetas PRECAUCIÓN→IMPORTANTE; M5 advertencias de batería y SRS/airbag.
 - Respaldos exactos M2/M3/M5: `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`, `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`, `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
 - Comparación inversa PASS; QA navegador pendiente.
+
+
+### MAN-CP-MAN-UX-WARN-CLASS-002-VERIFY — inventario final
+- Commit funcional: `e5e58cc94bd8603933719d9e0d0b8d6c20d56f6a`.
+- M1–M10: 15 warning-box; 11 warning_icon1 y 4 warning_icon. Distribución: M1=1, M2=3, M3=3, M4=1, M5=5, M7=1, M9=1.
+- M3: dos notas de formulario/registro con etiqueta IMPORTANTE y warning_icon; ninguna etiqueta PRECAUCIÓN en esos cuadros.
+- Verificación estática PASS; QA visual navegador pendiente.

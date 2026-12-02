@@ -3766,3 +3766,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M3: dos notas de formulario/registro etiquetadas IMPORTANTE con warning_icon.
 - M5: cautela de batería y nota SRS/airbag destacadas con warning_icon1.
 - Comparación inversa byte por byte M2/M3/M5 PASS; QA visual responsive pendiente.
+
+
+### MAN-UX-WARN-CLASS-002 — verificación de inventario final
+- Conteo M1–M10: 15 cuadros; 11 con warning_icon1 (advertencia/peligro) y 4 con warning_icon (nota importante). Distribución por módulo: M1 1; M2 3; M3 3; M4 1; M5 5; M7 1; M9 1.
+- M3 ya no tiene etiquetas PRECAUCIÓN en sus dos cuadros de nota importante; ambos dicen IMPORTANTE.
+- Sin errores de referencias en el inventario estático. QA navegador pendiente.
