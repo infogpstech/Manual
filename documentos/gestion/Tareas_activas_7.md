@@ -348,7 +348,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-HEIGHT-002 — uniformidad de dimensiones y excepciones de imágenes
 - **Fase:** UX096 — normalización editorial y ampliación técnica.
-- **Estado:** registrada; auditoría de CSS/HTML pendiente.
+- **Estado:** implementación CSS inicial realizada; QA visual responsive pendiente.
 - **Requisitos iniciales:** verificar todas las imágenes del manual para que compartan una altura visual uniforme y ancho automático, conservando proporción. Excluir los iconos y bloques de advertencia/nota importante de la regla general y definir reglas CSS independientes para ellos. Aumentar moderadamente el tamaño de los iconos de advertencia respecto del tamaño actual.
 - **Requisitos derivados:** distinguir fotografía/figura técnica de iconos, logos, capturas, diagramas y reproductores; no deformar imágenes; no imponer una altura que recorte información; revisar desktop y móvil; evitar duplicar selectores CSS; preservar el recurso maestro de advertencia y su reutilización.
 - **Auditoría pendiente:** inventario de todas las imágenes y clases; medir dimensiones intrínsecas y estilos calculados; identificar reglas globales y excepciones; comprobar imágenes dentro de advertencias/notas.
@@ -484,3 +484,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Pruebas: `node --check` PASS; simulación DOM PASS para imagen cuadrada, vertical, horizontal, dimensión desconocida, agrupación y orden; balance de llaves CSS PASS; respaldo exacto JS/CSS PASS; diff CSS restringido PASS.
 - Code Review estático: sin defectos bloqueantes identificados en el cambio delimitado. Sin navegador real no se declara QA visual.
 - **Pendiente:** inspección semántica por módulo de los casos donde el texto de `.text-block` se encuentra fragmentado alrededor de una imagen; confirmar que las figuras horizontales quedan tras el párrafo completo; probar desktop/tablet/móvil y revisar floats con listas/advertencias.
+
+
+### Resultado MAN-UX-IMG-HEIGHT-002 — implementación y revisión estática (2026-12-02)
+- Figuras dentro de `.img-container`: altura CSS común de 260px, `width:auto`, `max-width:100%` y `object-fit:contain`; se conserva proporción y no se recorta contenido. Secuencias, grid de encendido, infografías M3 y formato de orden de trabajo armonizados a 260px.
+- Iconos `.warning-icon`: pasan de 24×24px a 30×30px con flex-basis 30px. Los iconos siguen fuera de la regla general; warning-box/nota importante conserva estructura.
+- Cover/branding fuera de `.img-container` y embeds permanecen sin cambios.
+- Pruebas: reconstrucción inversa exacta contra respaldo PASS; balance CSS PASS; verificadas reglas para base, secuencias, grid, cuatro infografías y formato de orden; no quedan límites móviles 280px redundantes. Code Review estático sin defectos bloqueantes detectados.
+- **Limitación:** no se ha renderizado en navegador. Las imágenes panorámicas pueden reducir su altura renderizada al limitarse por ancho; comprobar legibilidad en desktop y móvil antes de cerrar.
