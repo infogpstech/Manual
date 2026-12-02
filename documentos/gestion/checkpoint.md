@@ -1829,3 +1829,7 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive M4 creado en documentos/gestion/mockups/mockup_editorial_m4.html; commit d5b9b615a38c1d4a81af61396d528387c8db9939.
 - Incluye ensamble, empalme/encintado, terminales remachables y verificación posterior. Los recursos referenciados pertenecen al repositorio; la maqueta no sustituye QA de navegador.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-RECORD-Tareas_activas_9.md
+- Fecha: 2026-12-02. Registro de M4 actualizado en documentos/gestion/Tareas_activas_9.md; commit 615e0bd7de4cd376bf27415b2a54e315c4d38aed.
