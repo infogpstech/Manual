@@ -144,3 +144,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - HighCam/LowCam/BUS CAM no aparecen en M1–M10. «CAM» no se corrige silenciosamente a CAN.
 - La búsqueda web externa no está disponible en esta sesión; no se incorporan fuentes ni afirmaciones técnicas nuevas. Pendiente identificar fabricante/contexto de HighCam/LowCam y consultar documentación oficial.
 - Mantener el trabajo en fase de auditoría; no escribir contenido técnico sin fuente verificable.
+
+
+## UX096-C — MAN-UX-ELEC-VEHICLE-001 y UX096-D — MAN-UX-OBD2-TOOLS-001: auditoría interna
+- M10 solo contiene fichas breves de VAG, Toyota/Lexus y BMW/Mini; no desarrolla IBS, gestión energética Mercedes-Benz ni IPDM E/R Nissan/Mitsubishi/ZNA.
+- M5 incluye multímetro y una mención general a scanner, pero no OBD-II, SCAN-03, Torque o EOBD Facile; tampoco se explican DTC, freeze frame o readiness.
+- La búsqueda web externa no está disponible en esta sesión. No se redactan procedimientos, compatibilidades o particularidades OEM sin manuales oficiales.
+- Pendiente conseguir manual de Steren SCAN-03 por variante y documentación oficial de Torque/EOBD Facile; para fabricantes, manuales de servicio OEM por modelo/año/mercado.
