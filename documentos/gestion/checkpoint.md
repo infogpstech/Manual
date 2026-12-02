@@ -2331,3 +2331,9 @@
 - Se sincroniza el estado principal de MAN-UX-IMG-074 en `Tareas_activas_10.md`: implementación y QA estática completadas; QA de navegador pendiente.
 - Próxima acción técnica: búsqueda global de referencias al WebP para decidir si puede retirarse físicamente sin romper otros usos.
 - Commit: `e17768580d417835c0553a03a11d55aece4594f7`.
+
+
+### MAN-CP-MAN-UX-IMG-074-ASSET-CLEANUP
+- Búsqueda global de referencias en index, M1–M10, mockups M1–M10, CSS y JavaScript: 0 referencias restantes al WebP compuesto.
+- Se elimina `assets/images/m7_sleep_mode_locks.webp` (blob previo `a7062af6dd386e51166145d3f8e4afb3cce49c56`) por quedar huérfano tras la corrección; los dos PNG individuales lock/unlock se conservan.
+- Commit de limpieza: `786431b9712167b1e1303ae3e864eaca59a8b180`. `main` no se modifica.
