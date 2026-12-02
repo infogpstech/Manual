@@ -93,3 +93,12 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Iconos de seguros pendientes por falta de los PNG originales.
 - Testigos de motor existentes conservados; EPC sin fuente/recurso identificado.
 - Próximo: QA navegador; recuperar assets de cierre/apertura; luego continuar tareas UX096 no bloqueadas por OEM.
+
+
+## Ejecución MAN-UX-IMG-LOCK-001 — 2026-12-02
+- Revisión de rama: los dos PNG originales ya están disponibles en assets/images; ambos son PNG RGBA de 385 × 496 px. Blob SHA: cierre `3fddedb439eec12475725e66aa8ce292cfea5b01`; apertura `1ef42c5543ada7d9be67a98716709639e3c96e12`.
+- Auditoría de M7: una mención de doble pulsación de cierre en §7.2.1 y una de doble pulsación de apertura en la nota técnica de §7.2.2. No se encontraron otras instrucciones equivalentes en M1–M10 según el inventario previo.
+- Respaldo previo en memoria de trabajo: M7 blob `74e794426bb5c16a39da6c4b5facb50269df5b25`; CSS blob `e1efe44adac3b36d2bd9802852b71079e64ece43`. No se versionan copias temporales.
+- Se conserva el WebP de Sleep Mode como referencia visual de secuencia; los dos PNG se integran como iconos inline independientes junto a sus instrucciones correspondientes.
+- Estilo previsto: clase dedicada compacta, proporción conservada, alineación central y fondo neutro oscuro para mantener contraste de los trazos claros del PNG.
+- No se modifica el texto del procedimiento, ni se alteran conexiones, pasos o condiciones técnicas.
