@@ -30,3 +30,12 @@ La auditoría queda registrada, sin cambios funcionales. No modificar ni ampliar
 - Se registra que las advertencias generales de M7 no eliminan las instrucciones técnicas heredadas.
 - No se modifica código ni se declara aprobada ninguna conexión o procedimiento.
 - La auditoría exhaustiva de Partes IV–VI permanece abierta.
+
+
+## Actualización de auditoría — 2026-12-02
+- Se cotejaron los blobs actuales M2/M4/M7/M9; la matriz K ya refleja los estados generales de Parte IV–VI.
+- M7 conserva la prueba invasiva de ignición en líneas 367–370 (la referencia previa línea 361 quedó desplazada), además de instrucciones de relé/L200 en líneas 120–139 y método de motocicleta en líneas 168–180.
+- La afirmación «el corte de motor de arranque es el más seguro en carretera» carece de validación comparativa y no debe tratarse como regla universal.
+- M9 mantiene evaluación general de factibilidad y suspensión, sin lista específica de modelos.
+- M2/M4 no resuelven la gobernanza/privacidad de audio.
+- **Resultado:** revisión cruzada dirigida actualizada; la auditoría exhaustiva de Partes IV–VI sigue abierta. No se modifica código ni contenido técnico; los bloqueos OEM/P0 continúan.
