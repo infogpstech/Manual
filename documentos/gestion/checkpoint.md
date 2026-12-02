@@ -1415,3 +1415,9 @@
 - Commit M6 registrado: `3664380d8038fb174ebd91bc4fab4c02cae70315`.
 - Respaldo previo M6: blob `3bdb9289348d85b46fd73d4b9b6a372ae968165e`.
 - Se reutiliza `m2_prevencion_de_corto_circuito_11.png` bajo M6 §6.1; no se crea ni modifica asset y no se cambia el texto técnico.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-INVENTORY
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit del inventario actualizado: `630d70bd75a983f989c242c366bce2c7de13f475`.
+- Se registra la imagen reutilizada en M6 y los candidatos/limitaciones de M1/M8/M9/M10; no se publican recursos pendientes de derechos/OEM.
