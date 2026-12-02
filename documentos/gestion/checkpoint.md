@@ -684,3 +684,12 @@
 - La lista prioriza Parte I image7, Parte II image16 y recursos de Parte V image4/5/6/7/15/16/17/18/23/31. Se excluyen solicitudes repetidas de medios ya cubiertos o integrados.
 - El script conserva originales, formatos especiales y produce inventario TSV con SHA-256; se añadió compatibilidad con CRC histórico de las fuentes DOCX.
 - Pendiente: prueba local del usuario; no se declara validación en su equipo. Plan UX073.
+
+
+### MAN-CP-MAN-UX-IMG-RECOVERY-002-CLOSE — lista y extractor local registrados
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Archivos: `documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md`, `scripts/extraer_imagenes_fuentes_local.py`, `documentos/gestion/Plan_implementacion_UX073.md`.
+- Commits de implementación/documentación: script 9f6bb4f831f25047107f06578fae8e34bfbf8a96; lista 022ee24e142f6b2c824f12c600bcba79d6af642c; plan 878e22c2549518f2161e539709bd90aef85a53b2; compatibilidad CRC efa7c65a37ba4c6e78cca70ba4a82b3b02a66aca; párrafos de tablas DOCX 36feeeda2e815f3e779a9feffea476df66e719a2; corrección final de enlaces/contextos c55ea695596e2c9e59cfa38b3309ad4f62e6818c.
+- Extracción de referencia Actions 46874465522 SUCCESS: 549 filas, 0 errores bloqueantes.
+- Code review estático: extracción PDF por página, DOCX word/media completo, contextos de párrafos incluso dentro de tablas, CRC histórico, nombres sin colisión, SHA-256 y fuentes intactas.
+- Pendiente: prueba de ejecución en el equipo local del usuario. No se afirma que el script haya sido ejecutado en su dispositivo.
