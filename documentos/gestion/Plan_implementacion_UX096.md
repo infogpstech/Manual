@@ -164,3 +164,8 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Selector limitado a `.text-block`; floats solo entre párrafos hermanos; panel-level y contextos ambiguos en bloque.
 - Se preservan grupos consecutivos, horizontales, dimensiones desconocidas, altura 260px, warning-icon 30px y reglas responsive.
 - Diff funcional limitado a image-layout.js y style.css. QA visual navegador pendiente.
+
+
+## Pruebas locales MAN-UX-IMG-FLOW-003
+- Node syntax check PASS; harness DOM simulado 6/6 PASS.
+- La validación no reemplaza QA visual en navegador real; pendiente desktop/tablet/móvil.

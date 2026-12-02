@@ -969,3 +969,6 @@
 
 
 | 2026-12-02 | assets/js/image-layout.js, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003-IMPLEMENT | La distribución de figuras se limita a contextos seguros: solo floats entre párrafos del mismo text-block; figuras directas del panel y las seguidas de headings permanecen en bloque. Se conservan altura, warning-icon, secuencias y responsive. QA navegador pendiente. |
+
+
+| 2026-12-02 | assets/js/image-layout.js, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003-TEST | Node syntax check PASS y harness DOM simulado 6/6 PASS para contextos de float/bloque/secuencia. QA navegador responsive pendiente. |

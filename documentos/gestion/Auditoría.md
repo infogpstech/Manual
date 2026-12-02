@@ -3731,3 +3731,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se conservan grupos consecutivos como secuencias, horizontales como bloque y dimensiones desconocidas como bloque seguro.
 - CSS agrega una sola clase al selector de bloque. Altura 260px, ancho auto, object-fit contain, warning-icon 30px y breakpoints preservados.
 - Diff limitado a image-layout.js y style.css; sin cambios HTML, recursos, contenido ni orden DOM. Pruebas estáticas de invariantes PASS; QA navegador pendiente.
+
+
+### MAN-UX-IMG-FLOW-003 — verificación local de JavaScript
+- `node --check` sobre image-layout.js: PASS.
+- Harness DOM simulado: PASS en seis escenarios (float vertical entre párrafos, bloque junto a heading, bloque horizontal, bloque sin dimensiones, grupo consecutivo y figura directa de panel no procesada).
+- QA visual real desktop/tablet/móvil continúa pendiente.

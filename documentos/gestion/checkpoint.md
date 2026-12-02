@@ -1190,3 +1190,10 @@
 - CSS agrega `.figure-block-context` a la regla de bloque; 260px de altura, ancho auto, warning-icon 30px y breakpoints no cambian.
 - Respaldos exactos previos JS/CSS: `04021c128187bb7d2a619d5e628af8f6432af02c` / `e536a078c4cb0cfbeee62ff4c37c80761e8d0f8f`.
 - Pruebas de invariantes estáticas PASS. Pendiente ejecutar Node check/harness y QA visual en navegador desktop/tablet/móvil.
+
+
+### MAN-CP-MAN-UX-IMG-FLOW-003-TEST — pruebas locales
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit funcional: `cbbce26b95430f0c82cbed0253ec55f76bc1ccb4`.
+- `node --check assets/js/image-layout.js`: PASS.
+- Harness DOM simulado: 6/6 PASS — vertical entre párrafos flota; figura junto a heading bloquea; horizontal bloquea; dimensión desconocida bloquea; figuras consecutivas se agrupan; figura directa del panel no se procesa.
+- No se ejecutó navegador real. QA visual responsive permanece pendiente; no se cierra la tarea.

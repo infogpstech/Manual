@@ -380,6 +380,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - CSS añade `.figure-block-context` al selector de bloque; altura 260px, ancho automático, warning-icon 30px y media queries existentes se conservan.
 - Pruebas de invariantes estáticas PASS. Pendiente Node/browser real y QA visual responsive.
 
+- **Pruebas ejecutadas en entorno local:** `node --check assets/js/image-layout.js` PASS; harness DOM simulado PASS para figura vertical entre párrafos, figura junto a heading, horizontal, dimensiones desconocidas, secuencia consecutiva y figura directa de panel sin procesar.
+- **Limitación:** el harness no sustituye QA visual real ni prueba de viewport en navegador.
+
 ## MAN-UX-STRUCTURE-004 — orden lógico y pedagógico del manual
 - **Fase:** UX096.
 - **Estado:** glosario reubicado al final de M10; auditoría global del orden pedagógico y QA de navegación pendientes.
