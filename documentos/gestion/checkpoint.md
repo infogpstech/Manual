@@ -1029,3 +1029,11 @@
 - Se mantienen brechas: explicación/limitaciones del probador de línea, descripción de otras herramientas, inventario de otros materiales y checklist logístico.
 - No se trasladan medición de corriente desde batería, sondeo/pinchado ni procedimientos de probador incandescente sin aprobación técnica. No se modificó M5.
 - Plan UX094, auditoría, matriz, tareas y changelog actualizados en este commit.
+
+
+### MAN-CP-MAN-SRC-011-E-PRESABERES-SEARCH — procedencia literal de contenido M1
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 2433ef58b6b5534cc9d2ec3aef7d8c1eed177106.
+- Artifact 15602995648; ZIP SHA-256 a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4. Se revisaron siete textos DOCX I–VII y el PDF.
+- M1 blob 6930f0d7d15e40e23e0407bec4931270306ec667. Búsqueda literal sin coincidencias para AT+APN, AT+SERVER, AT+REPORT, A-GPS, LBS, GLONASS, ICCID, PWM, Micro2 y Add-a-Fuse. «Triangulación» sí aparece en Parte I/PDF; «Trilateración» no.
+- Se mantienen los términos como sin fuente localizada en el corpus; no se declara ausencia de fuentes externas. «Use siempre Add-a-Fuse» no se aprueba como regla universal.
+- M1 no se modifica. Auditoría, matriz, tareas, Plan UX095 y changelog actualizados en este commit.

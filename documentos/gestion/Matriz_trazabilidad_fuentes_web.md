@@ -1711,3 +1711,15 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | Preparación logística | Sin checklist desarrollado localizado en el texto extraído | Pendiente | Confirmar inventario aprobado; no inferir materiales |
 
 **Nota de estado:** se corrige la observación histórica «M5 no tiene sección de multímetro»; el HTML actual sí contiene una sección básica. No se modificó código ni se trasladaron procedimientos eléctricos de la fuente.
+
+
+### MAN-SRC-011-E-PRESABERES — trazabilidad literal de contenido M1 sin fuente (2026-12-02)
+| Contenido en M1 | Búsqueda en siete DOCX y PDF extraídos | Estado | Acción |
+|---|---|---|---|
+| AT+APN / AT+SERVER / AT+REPORT | 0 coincidencias literales | Sin fuente localizada | Exigir ficha/manual del fabricante y modelo/firmware |
+| A-GPS / LBS / GLONASS / ICCID | 0 coincidencias literales | Sin fuente localizada en el corpus | Añadir solo con fuente técnica aprobada y alcance definido |
+| PWM | 0 coincidencias literales | Sin fuente localizada | Revisar la afirmación y su contexto antes de mantenerla como regla |
+| Micro2 / Add-a-Fuse | 0 coincidencias literales | Sin fuente localizada | No mantener «Use siempre» como regla universal sin respaldo |
+| «Triangulación» | Presente en Parte I y PDF; «Trilateración» no aparece | Término heredado técnicamente impreciso para el método descrito | Revisión técnica y aprobación editorial; no normalizar silenciosamente |
+
+**Método:** búsqueda literal en siete textos DOCX y texto PDF derivados del artifact 15602995648. Un resultado cero solo acredita que no se encontró la cadena literal en los textos extraídos; no descarta fuentes externas ni equivalentes semánticos.

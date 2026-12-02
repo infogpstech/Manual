@@ -207,3 +207,12 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Materiales/logística:** «Otros materiales utilizados» está vacío y no se localizó un checklist desarrollado de preparación logística.
 - **Pruebas:** cotejo de M5 líneas 31–180 y 184–300 con el texto extraído de Parte I; no se realizaron mediciones ni pruebas eléctricas. Sin cambios HTML/CSS/JS/assets.
 - **Plan:** documentos/gestion/Plan_implementacion_UX094.md.
+
+
+### Resultado MAN-SRC-011-E-PRESABERES — búsqueda literal de procedencia M1
+- **Estado:** búsqueda literal en el corpus documental completada para los términos señalados; auditoría global y aprobación editorial permanecen abiertas.
+- **Evidencia:** artifact 15602995648; ZIP SHA-256 `a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4`; siete textos DOCX I–VII y texto PDF inspeccionados.
+- **Resultado:** cero coincidencias literales para AT+APN, AT+SERVER, AT+REPORT, A-GPS, LBS, GLONASS, ICCID, PWM, Micro2 y Add-a-Fuse. «Triangulación» aparece en Parte I/PDF; «Trilateración» no aparece.
+- **Decisión:** mantener esos contenidos M1 como sin fuente localizada en el corpus, no como contenido técnico aprobado. «Use siempre Add-a-Fuse» no debe considerarse regla universal. La terminología GNSS requiere revisión técnica. No modificar M1.
+- **Límite:** búsqueda literal; no prueba ausencia de fuentes externas ni descarta equivalentes semánticos.
+- **Plan:** documentos/gestion/Plan_implementacion_UX095.md.
