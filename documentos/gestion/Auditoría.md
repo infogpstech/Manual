@@ -4120,3 +4120,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Acción:** retirar solo el H2 repetido, manteniendo el título del acordeón y el contenido explicativo.
 - Los encabezados de «Fotos de Certificación» describen evidencia que el técnico debe registrar; no se concluye que falten recursos sin confirmar el propósito de las fotos.
 - **Respaldo M4 antes de corrección:** ffe8b205e182ba7f759c81cc07193dc43b168252.
+
+
+
+### Corrección de precisión — hallazgo M4 §4.3
+- La revisión del HTML completo confirmó que «Uso de Terminales Remachables» no es un H2 interno: es texto plano al inicio del primer `.text-block`, repetido respecto al título del acordeón.
+- Se corrige la clasificación del hallazgo: redundancia de texto introductorio, no duplicación de encabezados semánticos.
+- La acción sigue siendo retirar solo esa frase repetida y conservar el párrafo explicativo siguiente.
