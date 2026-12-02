@@ -705,3 +705,16 @@
 - El MD de pendientes incluye instrucciones completas de instalación/ejecución, resultado, inventario y gestión de errores.
 - Nueva validación Actions run 46877648153 en curso al registrar este checkpoint; prueba local pendiente.
 - Plan UX074.
+
+
+### MAN-CP-MAN-UX-IMG-RECOVERY-003-CLOSE — deduplicación verificada y guía integrada
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Lista e instrucciones: `documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md`.
+- Extractor local: `scripts/extraer_imagenes_fuentes_local.py`; deduplica Word primero, luego PDF, por huella visual RGBA y mantiene un TSV con cada aparición.
+- Extractor Actions: `scripts/extraer_medios_fuentes.py`; el inventario marca duplicados DOCX y PDF como DUPLICADO_REUTILIZADO, apunta a la ruta canónica y mantiene SHA-256/bytes del archivo referenciado.
+- Actions run 46878861942 SUCCESS; artifact 15602995648.
+- Resultado de pipeline: 549 filas; 302 referencias PDF → 251 archivos PDF únicos + 51 reutilizaciones; 24 páginas fallback; 223 medios DOCX auditados; 27 DOCX duplicados marcados (26 raster + 1 WDP); 0 errores.
+- Prueba del script local con las fuentes reales en Actions: 549 referencias, 447 archivos únicos y 78 referencias duplicadas reutilizadas.
+- Revisión independiente del artefacto: 0 duplicados visuales entre carpeta PDF y medios Word; 0 duplicados internos en los 251 archivos PDF únicos; 0 discrepancias entre hash y ruta canónica.
+- Se preservan medios DOCX originales para no romper referencias imageN de integradores; la salida local sí consolida físicamente todos los duplicados.
+- Plan UX074 actualizado. Rama main intacta.
