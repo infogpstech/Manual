@@ -3434,3 +3434,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Multímetro/probador quedan parciales por límites de medición y riesgo de circuitos SRS/BCM/ECU/CAN. No copiar procedimientos de sondeo/corriente sin aprobación.
 - Image8 relay gris permanece bloqueada por identidad técnica insuficiente; image6/7/9 requieren contexto antes de integrar.
 - Matriz actualizada; sin cambios de código/assets.
+
+### MAN-SRC-011-A-MASTER — diferencia de versión PDF/DOCX
+- El usuario había confirmado que el PDF es compilación de los siete DOCX; la comparación textual confirma solapamiento sustancial, pero no identidad de contenido/versiones.
+- DOCX Parte VII contiene un diagnóstico ampliado de consumo parasitario (pruebas A/B con GPS conectado/desconectado, reposo, interpretación, batería/alternador) que no aparece en el PDF de 115 páginas. PDF p.109/impresa 34 sí incluye parte de batería interna, por lo que es una versión relacionada pero no completa/idéntica.
+- El criterio ±0,60 mA y la prueba comparativa del DOCX VII no aparecen en el PDF. Esta diferencia afecta la trazabilidad y la aprobación técnica.
+- Se conservan ambas fuentes; no se determina cuál es normativa ni se reemplaza una por otra sin confirmación del responsable.
+- Blobs: PDF 2fb4f9e24421a53108803d5e1a4c140c560a8def; DOCX VII a1804cb21d53d25f32bb5affb9dc0c79935a5c12. Partes I–VI también identificadas en Tareas_activas_2.md.

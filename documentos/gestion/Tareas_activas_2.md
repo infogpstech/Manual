@@ -150,3 +150,14 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - Probador de línea y multímetro tienen cobertura parcial; no se copiarán pasos peligrosos de sondeo/corriente ni se publicarán límites sin revisión técnica.
 - Image6 adhesivo, image7 terminales, image8 relé gris e image9 materiales permanecen sin integración; image8 bloqueada por identidad/pinout no confirmados.
 - **Estado:** auditoría visual/textual completada; M5 no se modifica hasta cierre de auditoría global.
+
+
+
+### MAN-SRC-011-A-MASTER — reconciliación de versión maestra PDF/DOCX
+- **Estado:** comparación textual/estructural completada; fuente normativa de contenido aún requiere confirmación del responsable.
+- **Fuentes:** PDF blob 2fb4f9e24421a53108803d5e1a4c140c560a8def (13,957,866 bytes) y siete DOCX (Parte I 49f85292df0ae2eabe6e7ec538f9025ef462ce84; II ca4b40a7f713224b93b77fc8923445afa6a94cf0; III 3d1e74284d2afffedefe45fd91a540a8b7f69047; IV 8cd3a2a4a845585b8d93b209df58bc72fbb9642e; V 74d3f58116a5b4f46ab42037edec2c91a651e80c; VI 804fab4a4f43d580b198a750d0370ade2522cfed; VII a1804cb21d53d25f32bb5affb9dc0c79935a5c12).
+- **Confirmación existente:** el checkpoint registra que el PDF es una compilación de los siete DOCX; la comparación actual confirma amplio solapamiento, pero no identidad de versión.
+- **Diferencia material:** DOCX Parte VII contiene diagnóstico ampliado de consumo parasitario con pruebas comparativas GPS conectado/desconectado, tiempo de reposo y criterios de interpretación; el texto PDF de 115 páginas no contiene «consumo parasitario», ni la comparación A/B, ni el criterio ±0,60 mA. PDF p.109 (página impresa 34) sí incluye parte del diagnóstico de batería interna, por lo que el contenido está relacionado pero no es equivalente.
+- **Resultado:** el PDF no puede tratarse como copia textual completa de los siete DOCX. No se determina automáticamente cuál es más reciente o aprobada; se requiere designación del responsable.
+- **Restricción:** conservar ambos, registrar diferencias y no borrar/reemplazar fuente. No usar un contenido exclusivo de DOCX VII como normativo hasta confirmación.
+- **Plan:** documentos/gestion/Plan_implementacion_UX089.md.
