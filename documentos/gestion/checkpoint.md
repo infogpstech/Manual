@@ -2310,3 +2310,8 @@
 ### MAN-CP-MAN-UX-IMG-074-RECORD
 - Se actualizó `documentos/gestion/Tareas_activas_10.md` con resultados de implementación y verificación. Commit: `ba43a7d7621fa631dc09333709afe0d68cd4de9f`.
 - Checkpoint registrado inmediatamente después de ese commit.
+
+
+### MAN-CP-MAN-UX-IMG-074-RECORD
+- Se actualizó `documentos/gestion/Auditoría.md` con resultados de implementación y verificación. Commit: `abf0c57a4393050bea90e15f6985a6ab19169e5a`.
+- Checkpoint registrado inmediatamente después de ese commit.
