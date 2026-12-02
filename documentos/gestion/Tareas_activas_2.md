@@ -132,3 +132,14 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - Revisión de seguridad completada. M8 mantiene triage no invasivo de descarga de batería.
 - Se excluyen el criterio ±0,60 mA como límite universal, medición de corriente en serie, prueba temporal a ignición, desconexión 24–48 h y valores de batería/alternador sin procedimiento OEM.
 - **Estado:** auditoría completada; implementación técnica bloqueada por falta de aprobación OEM/empresa. No se modifica M8.
+
+
+
+### MAN-SRC-011-G-TOOLS — cotejo visual y textual de herramientas M5
+- **Estado:** inspección de 33 medios de Parte II completada; cotejo M5 por párrafo completado; cambios HTML bloqueados hasta concluir auditoría global.
+- **Fuente:** Parte I líneas 176–224 y Parte II líneas 1–132; artifact 15602995648, SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+- **Medios:** 33 archivos; 28 raster y 5 WDP/WMF/EMF. Los 5 no raster se convirtieron localmente para inspección visual; WMF/EMF muestran encendido con llave/tablero e interacción con mando de cambios. Se detectaron duplicados visuales y equivalencias ya registradas; no duplicar ni reemplazar sin cotejo de hash/identidad.
+- **M5 actual:** desarmadores, multímetro básico, probador de línea, cutter, pelacables y remachadora descritos; imágenes _3/_6 quedan en «Otras Herramientas». La sección «Otros materiales utilizados» está vacía.
+- **Brechas:** multímetro sin método completo ni límites seguros de corriente/continuidad; probador de línea sin advertencia específica de riesgo incandescente para SRS/BCM/ECU/CAN; otras herramientas sin descripción textual completa; no hay checklist de preparación logística; image7 terminales e image9 materiales sin integración contextual; image8 relay gris sin identidad OEM suficiente; image6 adhesivo sin justificación de uso.
+- **Decisión:** no integrar image8 ni dar pinout/uso a terminales/adhesivo; no añadir mediciones eléctricas ni pasos de probador sin revisión técnica. Preparar propuesta de checklist logístico condicionado a OT/modelo, sujeto a cierre de auditoría global.
+- **Plan:** documentos/gestion/Plan_implementacion_UX088.md.

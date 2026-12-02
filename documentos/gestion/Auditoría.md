@@ -3420,3 +3420,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - No se trasladan los valores ±0,60 mA, medición en serie, prueba temporal de alimentación, desconexión 24–48 h ni criterios de voltaje como límites universales.
 - Se documentan dependencias OEM, especificación de dispositivo/firmware, instrumento y aprobación del responsable técnico.
 - Matriz actualizada; sin cambios de código.
+
+### MAN-SRC-011-G-TOOLS — inspección de medios y cotejo M5
+- Se inspeccionaron visualmente los 33 medios de Parte II: 28 raster y 5 WDP/WMF/EMF convertidos localmente para inspección. Se identificaron herramientas, formularios, infografías de recepción, controles del vehículo, iconos, terminales, materiales y relé.
+- M5 contiene descripciones de desarmadores, multímetro básico, probador de línea, cutter, pelacables y remachadora; «Otras Herramientas» solo tiene imágenes y «Otros materiales utilizados» está vacío.
+- Brechas: falta checklist de preparación logística; probador incandescente sin advertencias SRS/BCM/ECU/CAN; multímetro sin límites de medición de corriente/continuidad; image7 terminales, image9 materiales, image6 adhesivo sin integración textual; image8 relé gris sin identidad técnica confirmada.
+- Se mantiene el bloqueo de edición M5 hasta cerrar auditoría global. No se publican pinouts ni procedimientos eléctricos. Se preservan duplicados y assets existentes.
+- Artifact 15602995648; SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
