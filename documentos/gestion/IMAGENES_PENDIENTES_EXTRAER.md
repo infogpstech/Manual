@@ -53,7 +53,7 @@ Los nombres de destino de esta tabla son los que debes usar si decides adjuntar 
 
 | Prioridad | Imagen de origen | Documento fuente (enlace) | Ubicación/contexto identificado | Nombre para entregar |
 |---|---|---|---|---|
-| Alta | `image7.png` | [Manual Borrador_parte I.docx](../../documentos/fuentes/Manual%20Borrador_parte%20I.docx) | Parte I, párrafo 240; familia GV300, vista ampliada GV300W/pinout. La cobertura web actual es parcial y falta confirmar si requiere figura individual. | `ParteI_image07_GV300W.png` |
+| Resuelto | `image7.png` | [Manual Borrador_parte I.docx](../../documentos/fuentes/Manual%20Borrador_parte%20I.docx) | Parte I, párrafo 240; etiqueta GV300W, conector y tabla lateral de pines. Ya está cubierta por `assets/images/m2_etiqueta_gv300w_redacted.webp` en M2; código de barras e IMEI difuminados. No publicar el original ni duplicar el recurso. | No entregar: reutilizar el asset existente |
 | Alta | `image16.png` | [Manual Borrador_parte II.docx](../../documentos/fuentes/Manual%20Borrador_parte%20II.docx) | Parte II, párrafo 240; «Asegurar el área de trabajo» y transición al protocolo de inspección visual interior. | `ParteII_image16_area_trabajo.png` |
 | Alta | `image4.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafos 31 y 269; diagrama de relé asociado a los métodos de corte. No intercambiar con otros diagramas por similitud. Confirmar terminales, polaridad y aplicación antes de publicar. | `ParteV_image04_rele.png` |
 | Alta | `image18.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 167; configuración de relé recomendada para intervenir el conductor negativo de la bobina. No usar como instrucción universal. | `ParteV_image18_rele.png` |
@@ -67,6 +67,11 @@ Los nombres de destino de esta tabla son los que debes usar si decides adjuntar 
 | Alta | `image31.png` | [Manual Borrador_parte V.docx](../../documentos/fuentes/Manual%20Borrador_parte%20V.docx) | Parte V, párrafo 284; esquema de relé asociado al método de ignición en motocicletas/CDI. | `ParteV_image31_CDI_motocicleta.png` |
 
 > **Nota de nomenclatura:** los nombres de la columna final son alias de entrega, no los nombres internos de Word. En el DOCX los medios se guardan como `word/media/imageN.ext`; el script conserva el original y añade un índice al nombre de salida para evitar colisiones.
+
+### Cierre de cotejo — Parte I image7 (2026-12-02)
+- Fuente inspeccionada: `image7.png`, 449 × 318 px, SHA-256 `5f71d25795d8be11d2df666946ae45cdd46c4aa8f630cd041fbc6caea9125fb2`.
+- Se confirma correspondencia con `m2_etiqueta_gv300w_redacted.webp` ya publicado en M2. La versión publicada conserva la etiqueta y el pinout, pero oculta el código de barras y el IMEI.
+- No requiere extracción manual, publicación ni cambio de HTML. Mantener como referencia el asset redactado.
 
 ## Páginas PDF que quedaron como render completo
 
