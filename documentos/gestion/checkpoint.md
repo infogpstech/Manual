@@ -1464,3 +1464,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de auditoría registrado: `5776bf3ec0150f2771c77c8ff4ec88cb835a7a85`.
 - Auditoría.md registra la revisión estática de M1–M10 y el punto editorial M4/M5/M6 pendiente.
+
+
+### MAN-CP-MAN-STRUCTURE-004-CLOSE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de changelog registrado: `3f49a4cf7be0cbf3903856017d2cb7d9cf811925`.
+- Verificación estructural estática cerrada; reordenamiento editorial M4/M5/M6 y QA navegador permanecen pendientes.
