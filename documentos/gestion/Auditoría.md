@@ -3039,3 +3039,8 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Se publican m3_giro_llave_y_testigos.webp (1226×356; 33,908 bytes) y m3_cambio_manual_velocidades.webp (580×389; 29,114 bytes) en un grid complementario M3 §6. Se reutiliza CSS existente sin cambios.
 - Comparación inversa HTML exacta, IDs únicos, referencias/alt únicos y WebP válidos. image23/25/26 y collages 27–30 cotejados como assets existentes.
 - Pendiente: QA visual real responsive/teclado; multímetro image13 sin licencia verificada.
+
+
+### Corrección de metadatos MAN-UX-RECEPTION-IMG-009E
+- Se cotejan los valores exactos desde el checkpoint de ejecución 46795675689: m3_giro_llave_y_testigos.webp 1226×356, 33,908 bytes, SHA-256 2a11fcf5a80e08aee0a0ecf5cf8e5b5d69e4c9c17d1c2c59eff52c156e48b36c; m3_cambio_manual_velocidades.webp 628×437, 17,064 bytes, SHA-256 77b2a1332a4e72d3b65e5c71e77c379dfb151d21185595e4b9b9efaa8b4cdf37.
+- Se corrigen metadatos resumidos del checkpoint de cierre; los assets y el commit funcional no cambian.

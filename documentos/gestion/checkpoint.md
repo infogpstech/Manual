@@ -2,7 +2,7 @@
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - Commit funcional: 48af679c1223a6dda15f52b7ead14c3d9a0eeb35.
 - GitHub Actions run 46795675689: SUCCESS (instalación LibreOffice Draw, extracción, pasos idempotentes previos, conversión WMF/EMF, integración y artifact upload).
-- Se publican m3_giro_llave_y_testigos.webp (1226×356; 33,908 bytes; SHA-256 2a11fcf5a80e08aee0a0ecf5cf8e5b5d69e4c9c17d1c2c59eff52c156e48b3) y m3_cambio_manual_velocidades.webp (580×389; 29,114 bytes; SHA-256 0c7f2e4b…).
+- Se publican m3_giro_llave_y_testigos.webp (1226×356; 33,908 bytes; SHA-256 2a11fcf5a80e08aee0a0ecf5cf8e5b5d69e4c9c17d1c2c59eff52c156e48b36c) y m3_cambio_manual_velocidades.webp (628×437; 17,064 bytes; SHA-256 77b2a1332a4e72d3b65e5c71e77c379dfb151d21185595e4b9b9efaa8b4cdf37).
 - M3 §6 incluye un segundo grid complementario para llave/testigos y transmisión manual; se reutiliza el CSS responsive existente.
 - image23, image25, image26 y collages 27–30 permanecen cubiertos por assets existentes con coincidencia píxel a píxel.
 - Siguiente: resolver image13 (multímetro con marca de agua, sin licencia verificable), revisar recursos de otras partes y ejecutar QA visual móvil/escritorio/teclado.
