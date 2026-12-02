@@ -1853,3 +1853,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M5-MOCKUP
 - Fecha: 2026-12-02. Mockup responsive M5 creado en documentos/gestion/mockups/mockup_editorial_m5.html; commit 60bf90965917a8b7ac742ac67d3b63d244391c60.
 - Incluye tarjetas de herramientas y bloques de seguridad con imágenes asociadas; estructura de dos columnas en escritorio y una en móvil. No equivale a QA real de navegador.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M6-AUDIT
+- Fecha: 2026-12-02. Auditoría M6 registrada; commit be62ad300acd8fdbb693458dad04a583d3245ead.
+- 7 encabezados/2 imágenes; sin títulos duplicados ni galerías genéricas; alt vacío corresponde a icono decorativo en precaución.
