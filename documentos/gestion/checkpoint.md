@@ -1500,3 +1500,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de auditoría registrado: `8ee90162f2202830a0a34e1b285da512ca337d15`.
 - Auditoría.md conserva la ausencia de fuentes para HighCam/LowCam/BUS CAM y la decisión de no inferir significado.
+
+
+### MAN-CP-MAN-PRESABERES-BUSCAM-001-CLOSE
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de changelog registrado: `0b86de9d604974a412badd1eb7c590a0cc0783ff`.
+- La tarea queda en espera de fuente oficial/contexto técnico; no se publica terminología inferida.
