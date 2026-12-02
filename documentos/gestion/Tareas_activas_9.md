@@ -17,3 +17,16 @@
 - Filtro estático: dos encabezados genéricos de «Referencias visuales…» en M3; referencias repetidas de warning icons en M2/M3/M5 son funcionales.
 - No se encontraron src de imágenes de contenido repetidos dentro del mismo módulo. Esto no descarta imágenes distintas visualmente equivalentes.
 - Pendiente: inspección visual de binarios/contraste, redundancias semánticas, mapa de ubicación y mockup individual desktop/móvil para cada módulo.
+
+
+
+### Implementación inicial — M3 §3.1.6
+- **Estado:** cambios HTML/CSS aplicados; mockup responsive creado; verificación estática inicial PASS. QA visual de navegador pendiente.
+- **HTML:** se retiraron los dos encabezados «Referencias visuales…» y se distribuyeron las seis imágenes de encendido/preparación junto a los pasos correspondientes. Se conservaron las rutas de los seis recursos.
+- **CSS:** excepciones semánticas para `.img-formato-orden-trabajo` y `.img-procedimiento-recepcion`; dimensiones naturales y límite responsive para escritorio, sin altura máxima en móvil. Clase específica para imágenes de pasos.
+- **Mockup:** `documentos/gestion/mockups/mockup_editorial_m3.html`, con recursos reales y adaptación por viewport.
+- **Respaldos previos:** HTML `e824064f4badf9eecc31262de9cd7dac9ba65631`; CSS `fc9239b2db78ca46db9d46d9a6ac29a4cc6cdc99`. Se conservaron en memoria durante la edición; no se versionaron copias temporales.
+- **Pruebas estáticas:** encabezados genéricos retirados; div balanceados 60/60; IDs duplicados 0; imágenes de paso conservadas 1 referencia cada una; imágenes sin alt 0; reglas CSS responsive presentes.
+- **Limitación:** no se inspeccionaron los binarios de formularios, por lo que no se elimina ni sustituye ninguna variante. No se declara validación visual real.
+- **Commits:** HTML `e19e7ed3174021e52a2df11cabbea57ae3e3c857`; CSS `3ef49f55aef6b2a8b406e0a40215a9c45376156a`; mockup `6e71da913c8942667ee70f0610ef6ed28e404409`.
+- **Siguiente:** ampliar la excepción de legibilidad a los otros formularios de M3 solo después de revisar sus usos; completar mockup y matriz de M3; continuar con el módulo de mayor prioridad pendiente.
