@@ -2165,3 +2165,17 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Próximo: completar inspección de los formularios y recursos gráficos de recepción; verificar las figuras fuente frente a M3 y M5 y separar recursos de uso operativo/administrativo.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-RECEPTION-IMG-009A — confirmación visual de formularios y testigos
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
+- Correspondencias confirmadas: DOCX Parte II image11.jpeg → m1_inspeccion_de_vehiculo_4.png; image12.png/image13.png son duplicados y corresponden a m1_inspeccion_de_vehiculo_5.png; image25.png → _11 (testigos); image26.png → _12 (habitáculo).
+- Se identifican como recursos sin equivalencia exacta image14 (infografía recepción), image15 (identidad), image19 (llave/control), image20 (pedal), image22 (selector) e image24 (botón Smart Key). image27–30 tienen cobertura parcial en assets _14/_15.
+- image11.jpeg contiene un ejemplo de formulario con datos de muestra aparentemente ficticios; confirmar su naturaleza antes de redistribuir el archivo fuente.
+- Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009A/.
+- No se modificaron assets ni módulos. MAN-UX-RECEPTION-IMG-009 continúa abierta.
+- Próximo: revisar los medios restantes y decidir qué figuras faltantes se recuperan, sin inventar assets ni redistribuir datos personales.
+
+

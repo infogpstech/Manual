@@ -2810,3 +2810,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Verificación estática: 5 controles presentes; 16 IDs únicos, 0 duplicados; HTML balanceado (146/146); imágenes y demás secciones sin cambios.
 - Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks.
 - La infografía fuente de cinco pasos de PDF p.25 permanece pendiente por derechos y carga binaria; no se publica un recurso no verificado. QA real de navegador y Beta pendientes.
+
+
+### MAN-UX-CUT-METHODS-005 — revisión de seguridad de métodos de apagado (Parte V)
+- Fuente primaria: Manual Borrador, Parte V, secciones 6.5.1–6.5.5.
+- Se revisaron las cinco familias: señal directa Push Start; corte a bomba de combustible; corte de ignición; bloqueo de arranque; apagado remoto en motocicletas.
+- La fuente contiene procedimientos de identificación, pruebas de conductores energizados, conexiones y cortes específicos. No son universales ni pueden trasladarse a M7 sin diagramas eléctricos OEM por marca/modelo/año y aprobación técnica.
+- M7 §7.3 actualmente advierte no cortar señales Push Start sin diagrama, pero recomienda genéricamente cortar bomba o Main Relay. Esta recomendación es contradictoria y se elimina.
+- M7 §11 contiene un esquema genérico de relé de cinco pines; se añadirá una advertencia explícita de que es ilustrativo y no universal, y requiere validación por vehículo.
+- M9 ya incluye una evaluación de factibilidad para vehículos especiales (MAN-UX-EDT-144); se mantiene como filtro y se agrega referencia desde M7.
+- Decisión: incorporar solo resumen de alto nivel de las cinco familias, restricciones y criterios de detención/escalamiento. No incluir pines, colores, ubicaciones, pasos de corte ni pruebas en conductores energizados. No activar apagado remoto con vehículo en movimiento.
+- Los procedimientos específicos permanecen bloqueados hasta obtener diagramas OEM y autorización técnica. Las figuras se gestionan por separado en MAN-UX-PARTV-IMG-006.

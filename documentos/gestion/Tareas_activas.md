@@ -891,3 +891,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se convirtieron copias de trabajo de image18.wmf e image21.emf y hdphoto1.wdp–hdphoto3.wdp para inspección visual; los originales no fueron alterados.
 - image18.wmf muestra llave y tablero; image21.emf muestra selector de cambios; hdphoto1.wdp es una fotografía distinta de relé; hdphoto2.wdp es advertencia ya cubierta; hdphoto3.wdp es la hoja de recepción duplicada y ya cubierta por asset _5.
 - Los recursos exactos no representados permanecen como pendientes; no se crean assets duplicados ni se cambia el contenido de M3.
+
+
+## MAN-UX-CUT-METHODS-005 — recuperar métodos de apagado con límites de seguridad
+- Fuente: Manual Borrador, Parte V, secciones 6.5.1–6.5.5.
+- M7 §7.3 contiene una contradicción: prohíbe cortar conductores Push Start sin diagrama, pero recomienda genéricamente cortar bomba de combustible o Main Relay. M9 ya contiene evaluación de factibilidad para vehículos especiales.
+- Se implementará en M7 un resumen seguro de cinco familias de método (Push Start, bomba, ignición, bloqueo de arranque y motocicletas), sin pasos de cableado, colores, pines ni cortes. Se añadirá una advertencia de aplicación específica al esquema de relé y una condición de detención/escalamiento. Se mantendrá M9 como filtro de factibilidad.
+- No se publican procedimientos detallados de 6.5.1–6.5.5 hasta contar con diagramas OEM por modelo y aprobación técnica. La matriz de figuras permanece en MAN-UX-PARTV-IMG-006.
+- Estado: auditoría completada; respaldo creado; implementación segura parcial pendiente.

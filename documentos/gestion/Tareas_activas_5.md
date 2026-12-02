@@ -37,6 +37,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3 y 4. Se registran las tare
 - **Respaldo:** modulo9.html blob SHA 67a5f7872ec32f4f658a6fb7ea8ab835b10a932a (commit base 05b46cca11f3b0aeaf87363504b079e0aae31eff).
 - **Plan:** documentos/gestion/Plan_implementacion_UX039.md.
 
+- Estado: implementación y revisión estática completadas; QA responsive/teclado real pendiente.
+
 ## Resultado MAN-UX-EDT-144 — factibilidad M9
 - **Implementación:** M9 incorpora evaluación previa de factibilidad, cinco pasos de revisión y criterios para híbridos/eléctricos, Push Start/Smart Key, pesados/refrigerados, motocicletas y alta gama.
 - **Seguridad:** se establece detener y escalar cuando no hay documentación o método validado; no se publican cortes, relés, pinouts, voltajes ni procedimientos HV.

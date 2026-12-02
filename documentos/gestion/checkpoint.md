@@ -1,15 +1,5 @@
 
 
-### MAN-CP-UX-RECEPTION-IMG-009A — confirmación visual de formularios y testigos
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
-- Correspondencias confirmadas: DOCX Parte II image11.jpeg → m1_inspeccion_de_vehiculo_4.png; image12.png/image13.png son duplicados y corresponden a m1_inspeccion_de_vehiculo_5.png; image25.png → _11 (testigos); image26.png → _12 (habitáculo).
-- Se identifican como recursos sin equivalencia exacta image14 (infografía recepción), image15 (identidad), image19 (llave/control), image20 (pedal), image22 (selector) e image24 (botón Smart Key). image27–30 tienen cobertura parcial en assets _14/_15.
-- image11.jpeg contiene un ejemplo de formulario con datos de muestra aparentemente ficticios; confirmar su naturaleza antes de redistribuir el archivo fuente.
-- Respaldos exactos de Auditoría, Tareas_activas, checkpoint y CHANGESLOGS previos en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009A/.
-- No se modificaron assets ni módulos. MAN-UX-RECEPTION-IMG-009 continúa abierta.
-- Próximo: revisar los medios restantes y decidir qué figuras faltantes se recuperan, sin inventar assets ni redistribuir datos personales.
-
-
 ### MAN-CP-UX-RECEPTION-IMG-009B — inspección de WMF/EMF/WDP
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se convirtieron copias de trabajo para inspeccionar image18.wmf, image21.emf y hdphoto1.wdp–hdphoto3.wdp; los originales se conservaron intactos.
@@ -266,3 +256,12 @@
 - Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-031 completada en texto. La infografía fuente y QA real/Beta permanecen pendientes.
 - Siguiente: revisar tareas de implementación activas con mayor prioridad y dependencias; no iniciar Beta mientras haya implementación pendiente.
+
+
+### MAN-CP-UX-CUT-METHODS-005-START — revisión segura de métodos de apagado
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 440a9afe285037381374c1f3d53e8e42880bb67a.
+- Fuente Parte V §§6.5.1–6.5.5 revisada. Los métodos Push Start, bomba, ignición, bloqueo de arranque y motocicletas incluyen pasos de corte y pruebas eléctricas que requieren diagramas OEM por vehículo y aprobación técnica.
+- M7 §7.3 contradice su propia advertencia al recomendar genéricamente bomba/Main Relay; se eliminará esa recomendación. M7 §11 recibirá advertencia de aplicación específica. M9 conserva la evaluación de factibilidad ya implementada.
+- Alcance seguro: resumen de métodos, restricciones, condición de detención y referencia a M9. No se publicarán conexiones, pines, colores ni pasos de corte sin validación.
+- Respaldo exacto M7 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/modulos__modulo7.html (blob 8528e30a87b3c39cb6c3cc044be77feefb50db56). Plan UX051 y auditoría registrados.
+- La matriz visual de Parte V queda separada en MAN-UX-PARTV-IMG-006. No se inicia Beta.

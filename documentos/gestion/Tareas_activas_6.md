@@ -28,6 +28,8 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Respaldo:** modulo6.html blob SHA ea5f17faaf0a8752d6092e9fdc2f385e300fa42e (commit base aa3c1c0a4d2d9bd5b599d1b285cb39f771ddb24b).
 - **Plan:** documentos/gestion/Plan_implementacion_UX041.md.
 
+- Estado: implementación y revisión estática completadas; QA responsive/teclado real pendiente.
+
 ## Resultado MAN-UX-EDT-146 — desmontaje M6
 - **Implementación:** se corrigió la aplicación de fuerza en §6.2 para que sea suave, uniforme y gradual; se amplió el manejo de conectores (vehículo apagado, revisar seguro/orientación, no tirar de cables, referencia fotográfica) y se añadió el acordeón 6.5 para almacenamiento y reporte de daños.
 - **Comparación inversa:** al retirar los bloques y restaurar las dos frases anteriores, M6 coincide exactamente con el respaldo blob ea5f17faaf0a8752d6092e9fdc2f385e300fa42e.

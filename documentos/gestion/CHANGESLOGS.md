@@ -765,3 +765,5 @@
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX050.md, checkpoint.md | MAN-UX-AUD-031 | Se añaden los cinco controles de aseguramiento del área de trabajo de PDF p.25 a M3 §3; comparación inversa, IDs y HTML PASS. La infografía fuente queda pendiente. |
 
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-AUD-031-CLOSE | Se registra el commit funcional c76505d8d63a6241eab4f98ff4129d5cf12345d1 y se mantiene checkpoint.md en 30 registros recientes. |
+
+| 2026-12-01 | modulos/modulo7.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX051.md, checkpoint.md | MAN-CP-UX-CUT-METHODS-005-START / MAN-UX-CUT-METHODS-005 | Inicio de revisión de seguridad de métodos de apagado Parte V; se identifica contradicción en M7 §7.3 y se limita la recuperación a criterios seguros sin procedimientos de corte. Respaldo M7 creado. |
