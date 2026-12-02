@@ -1837,3 +1837,7 @@
 
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-RECORD-CHANGESLOGS.md
 - Fecha: 2026-12-02. Registro de M4 actualizado en documentos/gestion/CHANGESLOGS.md; commit 5b958e9aee502c7155fb93d2ad7d68b30c8d4008.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-RECORD-Auditoría.md
+- Fecha: 2026-12-02. Registro de M4 actualizado en documentos/gestion/Auditoría.md; commit fd5e231bbb6ac4cdd69eb86258568d03309c8420.
