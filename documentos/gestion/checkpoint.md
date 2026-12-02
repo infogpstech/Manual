@@ -1603,3 +1603,10 @@
 - Plan UX099 creado: `documentos/gestion/Plan_implementacion_UX099.md`.
 - Commits: plan `5b0938cfc0e981a58e3bb4f3dc74c4d46e5e5a31`; auditoría `b454765683855f4ec826db0307020a29e072b5fa`; tareas `5ca2a173092161be7d5e2307b7d563105309285f`; changelog `c055d365ddd05c73a28e6dd61934a71edf5bee66`.
 - Pendiente: QA navegador real de TOC, deep links, sidebar, teclado y responsive. Siguiente: continuar tarea editorial/UX independiente sin dependencia OEM.
+
+### MAN-CP-MAN-UX-IMG-FLOW-003-SEMANTIC-START
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio verificado: 53efb70b84abcbf6752d30ed5211082b1bd90e5a; checkpoint previo: cierre documental UX099.
+- Auditoría DOM M1–M10 completada: 97 figuras; 14 hijas directas de .text-block, 6 anidadas y 77 fuera de esos bloques.
+- Hallazgo delimitado: figura del multímetro M5 seguida de leyenda en cursiva; se prepara una guarda para mantenerla en bloque.
+- No se modifica main; la fase inicia con auditoría y respaldo de image-layout.js antes de la corrección.

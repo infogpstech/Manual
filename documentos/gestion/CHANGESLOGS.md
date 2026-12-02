@@ -1063,3 +1063,9 @@
 - Se preservan rutas, numeración y anchors dinámicos para evitar romper enlaces profundos y TOC. No se realizan cambios funcionales.
 - Plan: `documentos/gestion/Plan_implementacion_UX099.md`.
 - Pendiente: QA real de navegación, teclado y responsive en navegador.
+
+## 2026-12-02 — MAN-UX-IMG-FLOW-003: auditoría semántica
+- Se inspeccionaron las 97 figuras .img-container de M1–M10 y los contextos DOM usados por el algoritmo de distribución.
+- Se detectó un caso en M5: la figura del multímetro está entre el párrafo descriptivo y una leyenda en cursiva; el algoritmo actual podía hacerla flotar y separar visualmente la leyenda.
+- Se delimita una guarda JS para conservar en bloque las figuras con leyendas adyacentes. Sin cambios funcionales en esta fase de auditoría.
+- QA de navegador responsive sigue pendiente.

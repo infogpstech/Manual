@@ -3984,3 +3984,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Decisión:** preservar los identificadores y la secuencia M1–M10 en esta fase; documentar la secuencia existente y no realizar cambios de código que alteren URLs/anchors sin mapa de migración y aprobación editorial.
 - **Pruebas:** revisión estática de títulos, encabezados, estructura y referencias explícitas; no se ejecutó navegador real. No se afirma QA funcional visual, teclado ni móvil.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX099.md`.
+
+## MAN-UX-IMG-FLOW-003 — auditoría semántica por módulo (2026-12-02)
+
+- Alcance: inspección estática de las 97 figuras .img-container en M1–M10, su padre DOM inmediato, contexto .text-block y elementos hermanos; lectura de image-layout.js y reglas CSS asociadas.
+- Inventario: M1 0; M2 15; M3 30; M4 15; M5 27; M6 1; M7 9; M8 0; M9 0; M10 0. Total: 97 figuras.
+- Distribución DOM: 14 figuras son hijas directas de .text-block (M3: 6, M5: 5, M6: 1, M7: 2); 6 están anidadas en descendientes de .text-block (M3); 77 están fuera de .text-block (principalmente hijas directas de paneles). El script solo procesa figuras que son hijas directas de .text-block; las demás conservan el flujo de bloque definido por CSS.
+- Guardas actuales: solo aplica float a imágenes cuadradas/verticales con ratio <1.25 cuando sus dos hermanos inmediatos son párrafos. Las imágenes horizontales, sin dimensiones o sin ese contexto quedan en bloque. Los grupos consecutivos directos dentro de .text-block se envuelven en .image-sequence.
+- Hallazgo puntual: M5, sección Multímetro digital, contiene m5_multimetro_digital.svg entre un párrafo descriptivo y otro párrafo en cursiva: Ilustración referencial; el diseño y las funciones pueden variar según el modelo. La condición actual la clasifica como candidata a float y puede separar visualmente la leyenda de la figura. Debe permanecer en bloque.
+- Hallazgos no bloqueantes: M3 incluye seis figuras directas y seis anidadas; sus contextos inmediatos incluyen listas, encabezados y contenedores, por lo que no cumplen la guarda de float. M6 figura entre párrafo y lista; M7 las dos figuras directas aparecen junto a listas/párrafos o encabezado. No se identificó otra candidata por el patrón estricto actual.
+- Riesgo residual: inspección estática; no verifica renderizado calculado ni viewports. No se declara QA visual.
+- Acción delimitada: añadir una guarda para reconocer un párrafo de leyenda adyacente con EM y mantener la figura en bloque. No mover nodos ni alterar texto, rutas, orden DOM o CSS.
