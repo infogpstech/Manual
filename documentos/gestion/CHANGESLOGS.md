@@ -1188,3 +1188,10 @@
 - Auditoría semántica: se registran tres hallazgos editoriales P1 en §3.1.7–§3.1.9 y un título genérico P2. No se detectan títulos duplicados exactos; §3.1.5 y §3.1.7 son complementarios.
 - Próximo cambio delimitado a reestructuración no técnica de §3.1.7–§3.1.9 y posición de infografía de identidad. §3.1.6 eléctrico continúa bloqueado por revisión OEM/técnica.
 - No se declara QA navegador.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / implementación editorial M3
+- Archivo: modulos/modulo3.html. Respaldo exacto previo (blob no versionado): 7e3794e80d4183348fe5fd1e4c972df34048f8aa.
+- Se reubica la infografía de identificación después del cotejo; se ordena §3.1.7 en lista, se corrige errata, se consolida redundancia en §3.1.8, se separan pasos de comunicación en §3.1.9 y se formaliza el encabezado 3.1.10.
+- Validaciones estáticas PASS: imágenes/rutas sin cambios (33), IDs duplicados 0, alt ausentes 0, divs balanceados, ID nuevo único.
+- Sin cambios CSS/JS/assets. No se modifica contenido eléctrico bloqueado. QA navegador pendiente.

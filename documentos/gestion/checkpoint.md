@@ -1997,3 +1997,11 @@
 - Auditoría semántica: sin títulos duplicados exactos; §3.1.5 y §3.1.7 son complementarios. Se registran hallazgos P1 en §3.1.7–§3.1.9 y P2 en el encabezado «Aspectos a considerar».
 - Próxima implementación: correcciones editoriales estructurales limitadas a §3.1.7–§3.1.9 y mover infografía de identidad después de la lista. No editar contenido eléctrico §3.1.6 sin aprobación OEM/técnica.
 - QA de navegador pendiente. Commit de mockup: 74511506d202228b6a1a840783850e4918aaa1f0.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-IMPLEMENTATION
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD previo: c9a1a4878b7c07a5129b21e90209e750091a40b1.
+- Respaldo exacto de modulo3.html: blob 7e3794e80d4183348fe5fd1e4c972df34048f8aa (respaldo no versionado).
+- Cambios: asociación de imagen de identidad tras su lista; estructura semántica §3.1.7; consolidación de viñeta repetida §3.1.8; división de informe/contacto/firma §3.1.9; nuevo H2 3.1.10.
+- Validación estática PASS: 33 imágenes/rutas conservadas; 0 IDs duplicados; 0 alt ausentes nuevos; divs balanceados; errata y viñeta redundante eliminadas. CSS/JS/assets sin cambios.
+- Contenido eléctrico §3.1.6 sin modificar. QA de navegador pendiente. Commit: pendiente de confirmación.

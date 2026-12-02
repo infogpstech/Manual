@@ -4255,3 +4255,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M3-EDT-IMG-01 continúa pendiente en HTML productivo: la infografía de identificación precede a la lista que explica el cotejo; moverla tras la lista.
 - Los cambios propuestos para §3.1.7–§3.1.9 y la posición de la infografía son editoriales/estructurales. El bloque eléctrico de §3.1.6 (voltaje, baterías, brillo del probador y selección de relé) permanece fuera de alcance por bloqueo P0 OEM/técnico.
 - Sin QA real de navegador; el mockup es una validación estructural estática.
+
+
+## MAN-UX-EDITORIAL-001 — implementación editorial M3 §3.1.6–§3.1.9 (2026-12-02)
+- Se reubica la infografía de identificación después de la lista de cotejo; se estructura §3.1.7 en lista semántica (paneles, parabrisas, tapizados/asientos, herramientas/llanta), se corrige la errata «faLTEn», se consolida la viñeta redundante de §3.1.8 y se separan en §3.1.9 el informe, contacto y firma.
+- El texto «10. Inicio del Procedimiento de Instalación» pasa a encabezado H2 3.1.10 con ID único. Se conserva el sentido y la información de origen.
+- Respaldo exacto previo de modulo3.html: blob no versionado 7e3794e80d4183348fe5fd1e4c972df34048f8aa.
+- Comparación estática: 33 referencias IMG y rutas sin cambios; IDs duplicados 0; alt ausentes 0 (tres iconos decorativos permanecen sin alt); divs balanceados; nueva ID única; errata y viñeta repetida retiradas.
+- Sin cambios CSS/JS/assets. La sección eléctrica §3.1.6 no se modifica por bloqueo P0. QA navegador pendiente.

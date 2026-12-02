@@ -115,3 +115,10 @@
 - Validación estática del mockup: 0 imágenes sin alt, 0 IDs duplicados, 0 rutas de imagen faltantes/extras al comparar por ruta normalizada.
 - Auditoría de títulos: sin duplicados exactos; §3.1.5 y §3.1.7 son complementarios. Hallazgos editoriales P1 en §3.1.7 (párrafo y enumeración mezclados), §3.1.8 (dos viñetas redundantes) y §3.1.9 (subprocesos y encabezado de inicio incrustados en párrafo); P2 en título genérico «Aspectos a considerar».
 - Siguiente: respaldar modulo3.html y aplicar solo correcciones estructurales/editoriales de §3.1.7–§3.1.9 y reubicar la infografía de identidad. No modificar §3.1.6 eléctrico sin aprobación técnica/OEM.
+
+
+### MAN-UX-EDITORIAL-001 — implementación editorial M3 §3.1.6–§3.1.9 (2026-12-02)
+- Estado: implementada en modulo3.html la reubicación de infografía de identidad, estructuración de §3.1.7, consolidación de viñeta redundante en §3.1.8 y separación de pasos de §3.1.9; se crea H2 3.1.10 para el inicio de instalación.
+- Respaldo exacto previo: blob 7e3794e80d4183348fe5fd1e4c972df34048f8aa (no versionado).
+- Pruebas: 33 IMG y rutas preservadas; 0 IDs duplicados; 0 alt ausentes nuevos; divs balanceados; H2 nuevo con ID único; errata «faLTEn» y viñeta duplicada eliminadas. CSS/JS/assets sin cambios.
+- Limitación: no se ejecutó navegador real. §3.1.6 eléctrico permanece intacto y bloqueado para validación OEM/técnica.
