@@ -1565,3 +1565,9 @@
 - Commit de changelog: `35c628d41723c099bda540d0caa7d192c00225fe`.
 - CHANGESLOGS.md registra el barrido estático M1–M10 y sus límites de validación.
 - Último commit de checkpoint de esta tanda: `872c11cdf17a40a0b58d80198fe1f7048a15d88f`; cierre de changelog: `35c628d41723c099bda540d0caa7d192c00225fe`.
+
+
+### MAN-CP-MAN-UX-WARN-ICONS-001-RECONCILE
+- Fecha: 2026-12-02. Inventario actual de iconos en M1–M10: 17 bloques (13 precauciones/peligros y 4 notas importantes). El recuento histórico de 12 estaba desactualizado por bloques incorporados posteriormente.
+- No se cambió HTML/CSS/assets. La recomendación de conexión directa en M2 sigue pendiente de validación técnica/OEM; el icono no aprueba el procedimiento.
+- Registro de tareas: `e0db44a2c5213fa46169d686cb36567f655fcd31`; auditoría: `1c320b7e24098cdfe11f4be0e2e825e0e4ce3c43`; changelog: `88595cdcafe9f7a6636f6f03f41291aec035396a`.
