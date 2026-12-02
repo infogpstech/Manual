@@ -344,3 +344,69 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Los videos se presentan como material complementario; no se agregan instrucciones eléctricas ni se modifica el texto técnico de seguridad.
 - Pendiente: validar reproductores en navegador real/móvil, disponibilidad pública y permiso de inserción de cada video. Si alguno restringe el embed, conservar enlace directo como alternativa.
 - QA estático: cuatro iframes, títulos descriptivos, loading=lazy, privacy-enhanced domain y CSS responsive. No se afirma revisión del contenido audiovisual.
+
+
+## MAN-UX-IMG-HEIGHT-002 — uniformidad de dimensiones y excepciones de imágenes
+- **Fase:** UX096 — normalización editorial y ampliación técnica.
+- **Estado:** registrada; auditoría de CSS/HTML pendiente.
+- **Requisitos iniciales:** verificar todas las imágenes del manual para que compartan una altura visual uniforme y ancho automático, conservando proporción. Excluir los iconos y bloques de advertencia/nota importante de la regla general y definir reglas CSS independientes para ellos. Aumentar moderadamente el tamaño de los iconos de advertencia respecto del tamaño actual.
+- **Requisitos derivados:** distinguir fotografía/figura técnica de iconos, logos, capturas, diagramas y reproductores; no deformar imágenes; no imponer una altura que recorte información; revisar desktop y móvil; evitar duplicar selectores CSS; preservar el recurso maestro de advertencia y su reutilización.
+- **Auditoría pendiente:** inventario de todas las imágenes y clases; medir dimensiones intrínsecas y estilos calculados; identificar reglas globales y excepciones; comprobar imágenes dentro de advertencias/notas.
+- **Criterios de aceptación:** altura consistente para imágenes editoriales comparables; width:auto y object-fit adecuado; excepciones explícitas; iconos de advertencia ligeramente mayores; cero recortes/deformaciones y QA responsive.
+- **Restricción:** no cambiar el contenido ni reemplazar assets durante la normalización visual sin tarea y respaldo separados.
+
+## MAN-UX-IMG-FLOW-003 — alineación contextual de imágenes con los párrafos
+- **Fase:** UX096.
+- **Estado:** registrada; auditoría semántica por módulo pendiente.
+- **Requisitos iniciales:** revisar cada imagen junto con el párrafo y su contexto. Las imágenes cuadradas o verticales podrán alinearse a izquierda o derecha para permitir flujo legible del texto. Las imágenes horizontales deberán ubicarse después del texto completo del párrafo y nunca interrumpirlo a mitad.
+- **Requisitos derivados:** separar imágenes que actualmente estén anidadas dentro de p/span/encabezados; mantener orden de lectura y relación con su explicación; evitar floats que colapsen contenedores o crucen advertencias/listas; usar layout responsive con apilado en móvil; definir excepciones para secuencias, diagramas anchos, tablas, galerías y figuras que requieren ancho completo.
+- **Auditoría pendiente:** inventario de posición DOM, orientación, dimensiones, texto anterior/siguiente, clases, contenedores y módulos afectados.
+- **Criterios de aceptación:** cada figura tiene ubicación semántica coherente; texto sin interrupciones ni saltos forzados; imágenes horizontales después del párrafo; orden visual y DOM accesible; pruebas desktop/móvil.
+
+## MAN-UX-STRUCTURE-004 — orden lógico y pedagógico del manual
+- **Fase:** UX096.
+- **Estado:** registrada; mapa de estructura y dependencias pendiente.
+- **Requisitos iniciales:** colocar introducción al principio y glosario de términos al final del manual; revisar y reordenar el resto del contenido siguiendo una progresión técnica y pedagógica.
+- **Requisitos derivados:** definir estructura global portada → introducción/presaberes → fundamentos → preparación/herramientas → instalación/configuración → diagnóstico/verificación → referencias/glosario; validar enlaces, IDs, anchors, índice principal y navegación lateral; conservar referencias cruzadas y numeración; evitar duplicar conceptos.
+- **Auditoría pendiente:** árbol de páginas, secuencia actual de módulos y secciones, dependencias didácticas, referencias cruzadas, TOC y comportamiento de navegación.
+- **Criterios de aceptación:** orden aprobado y documentado; navegación actualizada; enlaces y anchors íntegros; glosario al final; introducción al inicio; pruebas de navegación directa y sidebar.
+
+## MAN-UX-PRESABERES-BUSCAM-001 — ampliar conceptos BUS, CAN, HighCam y LowCam
+- **Fase:** UX096 — investigación técnica.
+- **Estado:** registrada; investigación oficial pendiente.
+- **Requisitos iniciales:** ampliar presaberes con explicaciones sencillas de líneas BUS/CAM (confirmar si «CAM» es la denominación correcta o si se refiere a CAN), HighCam y LowCam: qué son, para qué sirven y su relación con sistemas de seguridad y GPS.
+- **Requisitos derivados:** explicar conceptos sin convertirlos en instrucciones de conexión; diferenciar CAN bus, redes/módulos de carrocería y señales discretas; aclarar terminología HighCam/LowCam según fabricante/arquitectura, no asumir significado universal; incluir ejemplos, límites y glosario; citar manuales técnicos oficiales y documentación de fabricantes.
+- **Auditoría pendiente:** localizar el apartado de presaberes, terminología existente y cobertura M1–M10; identificar si HighCam/LowCam son señales de cámara, CAN-H/CAN-L u otra nomenclatura del contexto original antes de redactar.
+- **Criterios de aceptación:** conceptos correctos, simples, contextualizados y citados; distinguir evidencia de fabricante de explicación general; no inferir pines, voltajes ni compatibilidad universal.
+
+## MAN-UX-IMG-GAPS-001 — inventario de imágenes y diagramas faltantes
+- **Fase:** UX096.
+- **Estado:** registrada; auditoría visual por módulo pendiente.
+- **Requisitos iniciales:** elaborar una lista de imágenes, diagramas e ilustraciones contextuales que faltan en módulos sin apoyo visual suficiente.
+- **Requisitos derivados:** registrar módulo/sección, concepto a ilustrar, tipo de recurso, propósito didáctico, fuente requerida, estado de derechos, prioridad y nombre recomendado; reutilizar assets ya publicados cuando sean equivalentes; diferenciar ilustración conceptual de diagrama eléctrico OEM; no inventar pinouts ni cableados.
+- **Criterios de aceptación:** inventario priorizado y trazable; faltantes confirmados por inspección; fuentes y derechos identificados; recursos críticos bloqueados hasta validación OEM.
+
+## MAN-UX-NAV-INDEX-001 — conservar sidebar al volver al índice principal
+- **Fase:** UX096 — navegación.
+- **Estado:** registrada; auditoría de navegación pendiente.
+- **Requisitos iniciales:** al activar «Volver al índice principal», navegar al inicio como ahora, pero conservar visible el panel lateral de contenido en escritorio.
+- **Requisitos derivados:** determinar si el cierre procede de lógica de navegación, detección de viewport, estado persistente o inicialización; mantener el comportamiento móvil actual salvo necesidad; no romper deep links, hash, foco, accesibilidad ni navegación entre módulos.
+- **Criterios de aceptación:** en escritorio el índice carga con sidebar visible y estado correcto; navegación directa y retorno funcionan; en móvil el panel conserva el comportamiento responsive previsto; sin duplicar listeners ni estados.
+
+## MAN-UX-ELEC-VEHICLE-001 — ampliar características electrónicas por marca y arquitectura
+- **Fase:** UX096 — investigación técnica y ampliación editorial.
+- **Estado:** registrada; investigación OEM pendiente.
+- **Requisitos iniciales:** ampliar la sección de características electrónicas de marcas ya incluidas y nuevas marcas; investigar gestores/sensores de energía que monitorizan el polo negativo de batería (ejemplos BMW y Mercedes-Benz), módulos IPDM E/R de Nissan Frontier NP300, Mitsubishi L200, ZNA Rich 6/7 y otras características o curiosidades técnicas útiles.
+- **Requisitos derivados:** explicar función y arquitectura a nivel conceptual; diferenciar IBS/Battery Sensor, gestión de energía, distribución inteligente de potencia, IPDM E/R y módulos equivalentes; registrar marca/modelo/año/mercado cuando el fabricante limite la aplicación; priorizar manuales de taller, boletines y documentación oficial OEM; evitar asignaciones de pines, procedimientos de bypass o afirmaciones universales.
+- **Auditoría pendiente:** revisar contenido actual de M10 y referencias por fabricante/modelo; construir matriz marca/modelo/sistema/fuente/alcance/estado de validación.
+- **Criterios de aceptación:** cada afirmación técnica con fuente oficial identificable; aplicación delimitada; lenguaje pedagógico; curiosidades separadas de requisitos de instalación; sin recomendaciones de desconexión o intervención eléctrica no aprobadas.
+
+## MAN-UX-OBD2-TOOLS-001 — módulo de multímetros y escáneres OBD-II
+- **Fase:** UX096 — herramientas de diagnóstico.
+- **Estado:** registrada; investigación de manuales y compatibilidad pendiente.
+- **Requisitos iniciales:** crear un módulo para multímetros y escáneres OBD-II; explicar lectura y borrado de códigos de falla con y sin escáner; documentar específicamente Steren SCAN-03 y variantes, conexión Wi-Fi/Bluetooth y aplicaciones compatibles como Torque y EOBD Facile.
+- **Requisitos derivados:** confirmar variantes exactas del hardware y protocolo de conexión; distinguir OBD-II genérico de funciones propietarias; identificar Android/iOS, Bluetooth clásico/BLE/Wi-Fi, alimentación, emparejamiento, permisos y perfiles de conexión según manual; documentar compatibilidad real de Torque y EOBD Facile con adaptador/protocolo; explicar DTC, freeze frame, readiness y diferencia entre borrar códigos y reparar la causa; describir métodos sin escáner solo cuando sean oficiales y seguros.
+- **Auditoría pendiente:** revisar M5, contenido existente de herramientas, Steren SCAN-03 y variantes, manuales oficiales del fabricante, documentación oficial de Torque/EOBD Facile y requisitos por sistema operativo.
+- **Criterios de aceptación:** instrucciones verificadas por variante; fuentes oficiales; pasos de conexión reproducibles; advertir que borrar DTC no repara la falla ni debe hacerse antes de registrar datos; no proponer puentes ni secuencias de autodiagnóstico específicas sin fuente del vehículo.
+
+**Nota de numeración:** el usuario proporcionó los puntos 1–6 y 8–9; no se creó un punto 7 inexistente. Son ocho tareas nuevas registradas.
