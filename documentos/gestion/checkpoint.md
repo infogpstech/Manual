@@ -1343,3 +1343,10 @@
 - Commit funcional/documental registrado: `9f7fac8d9c80f9443b3f34e8945bde7c0d9d0052`.
 - Tareas_activas_7.md actualizada: implementación estática completada; QA visual responsive pendiente.
 - Pruebas estáticas PASS: dos referencias inline correctas, WebP preservado, CSS único, div balanceados e IDs únicos.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-AUDIT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional/documental registrado: `d62716f6f4b6e000b79068d3f6fcf568a1afa13c`.
+- Auditoría.md registra disponibilidad de los PNG, ubicaciones, respaldos, cambios y limitación de QA visual.
+- Comparación inversa sobre M7/CSS PASS; sin alteraciones fuera del alcance.
