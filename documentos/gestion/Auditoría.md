@@ -2750,3 +2750,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Destino seleccionado: modulos/modulo4.html, sección «Verificación Post Instalación» → «5. Herramientas y limpieza». Es el punto de control natural para verificar presentación y limpieza antes de la entrega, y evita duplicar seguridad general de herramientas de M5.
 - Faltantes fuente: manos limpias/guantes; protección de asientos, alfombras, paneles y superficies delicadas; herramientas organizadas y fuera de superficies vulnerables; no dejar tornillos/clips/conectores sobre asientos/tablero; no consumir alimentos/bebidas; retirar residuos inmediatamente; inspección y limpieza final; retiro de herramientas y residuos; limpieza de huellas/polvo/suciedad; revisión de tablero, puertas, asientos, alfombras, consola y zonas intervenidas; retiro de adhesivos/materiales temporales; conservación de condiciones previas; productos adecuados para cada superficie; entrega limpia, ordenada y libre de residuos.
 - Alcance: completar el bloque M4 conservando su checklist existente. No añadir técnicas químicas ni productos específicos no nombrados en la fuente.
+
+### Verificación MAN-UX-AUD-034 — higiene y limpieza M4
+- Se amplía «Verificación Post Instalación» → «5. Herramientas y limpieza» con medidas de higiene durante la instalación y limpieza antes de la entrega, basadas en PDF p.37 §4.4.
+- Se incorporan manos limpias/guantes; protectores para superficies delicadas; herramientas organizadas; prevención de daños por piezas sueltas; prohibición de alimentos/bebidas; retiro inmediato de residuos.
+- Se añade inspección y limpieza final: retiro de herramientas/residuos, limpieza de huellas/polvo/suciedad, revisión de tablero/puertas/asientos/alfombras/consola/zonas intervenidas, retiro de adhesivos/protectores temporales y comprobación de condiciones similares a las iniciales.
+- Se incluyen productos y métodos adecuados por superficie y entrega limpia/ordenada/libre de residuos. Se conserva íntegro el checklist previo de cinco puntos.
+- Comparación inversa contra respaldo exacto: PASS. Verificación estática: 8 IDs únicos, 0 duplicados; HTML balanceado (173/173); Code Review 0 blocking, 0 non-blocking, 0 nitpicks.
+- No se modifican imágenes, CSS o JS. No se ejecutó QA real de navegador ni Beta.

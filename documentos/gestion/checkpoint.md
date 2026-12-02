@@ -1,16 +1,5 @@
 
 
-### MAN-CP-UX-PRESABERES-002 — cierre de implementación de presaberes M1
-- Fecha: 2026-12-01. Rama: `redesign/manual-ux-2026-11-30`.
-- Tarea MAN-UX-PRESABERES-002: se recuperan los apartados DOCX Parte I §1.1–1.4 (definición de rastreo GPS, fundamentos, componentes del sistema y diferenciación de usos) y se insertan antes del material suplementario actual en el acordeón de presaberes.
-- Commit funcional: `27ad18edce2881f300659e97d0f72a7cf6a4367f`; M1 blob `6930f0d7d15e40e23e0407bec4931270306ec667`.
-- Respaldo exacto M1: `documentos/gestion/respaldo/2026-12-01_MAN-UX-PRESABERES-002/modulos__modulo1.html`, blob original `d43cc6d5cd886573de047c7fa82b4ed67e538f44`. También respaldados Auditoría, Tareas_activas, checkpoint y CHANGESLOGS antes de sus respectivas actualizaciones.
-- Comparación inversa: PASS; se conservan introducción, control de versiones, SMS, GPS vs. rastreador, glosario y contenido posterior.
-- Verificación estática: cuatro apartados presentes/en orden, 0 IDs duplicados, etiquetas HTML balanceadas. Code Review estático favorable: 0 blocking, 0 non-blocking, 0 nitpicks.
-- Registro actualizado en Auditoría, Tareas_activas y CHANGESLOGS. No se ejecutó Beta ni se afirma prueba real de navegador o build Pages.
-- Pendiente global: QA visual responsive/teclado y continuar cotejo de imágenes y demás brechas fuente. Siguiente: continuar la matriz de figuras DOCX Parte I y ubicar los recursos del multímetro/probador de línea en el módulo correcto, sin duplicar activos ni asumir correspondencias por nombre.
-
-
 ### MAN-CP-UX-TOOLS-003 — inicio de recuperación visual de herramientas M5
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30.
 - Se inicia MAN-UX-TOOLS-003 tras cerrar MAN-UX-PRESABERES-002. Auditoría de M5 confirma que el panel «Herramientas y Equipo de Medición» incluye probador de línea y herramientas manuales, pero no el multímetro digital que aparece como primera herramienta en DOCX Parte I, capítulo III.
@@ -278,3 +267,12 @@
 - MAN-UX-AUD-034 existente se actualiza; no se crea ID duplicado. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-034/modulos__modulo4.html.
 - Plan UX047 y auditoría registrados. Sin cambios de código en este commit.
 - Siguiente: ampliar el bloque M4, comparar contra respaldo y validar las medidas fuente.
+
+
+### MAN-CP-UX-AUD-034 — implementación y revisión estática M4
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en checkpoint documental siguiente.
+- Se amplía M4 «Verificación Post Instalación» → «5. Herramientas y limpieza» con higiene durante la instalación y protocolo completo de limpieza previo a la entrega, conforme a PDF p.37 §4.4.
+- Se conserva el checklist original de herramientas y limpieza; se añaden guantes/protectores, orden de herramientas, prevención de derrames/daños, retiro de residuos, limpieza de superficies y entrega limpia/ordenada.
+- Comparación inversa PASS; 8 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
+- MAN-UX-AUD-034 implementada y revisada. QA responsive/teclado real pendiente; no se ejecuta Beta.
+- Siguiente: continuar con la siguiente tarea pendiente de implementación en los registros, priorizando cobertura fuente y dependencias.
