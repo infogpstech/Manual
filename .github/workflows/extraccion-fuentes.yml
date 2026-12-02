@@ -8,6 +8,7 @@ on:
       - ".github/workflows/extraccion-fuentes.yml"
       - "scripts/mapear_imagenes_docx.py"
       - "scripts/extraer_medios_fuentes.py"
+      - "scripts/extraer_imagenes_fuentes_local.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -23,6 +24,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install python-docx pymupdf pillow
+      - name: Validate and test local deduplicating extractor
+        run: |
+          python -m py_compile scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py
+          python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
       - name: Install LibreOffice Draw for WMF and EMF sources
         run: sudo apt-get update && sudo apt-get install -y libreoffice-draw
       - name: Extract DOCX and PDF
