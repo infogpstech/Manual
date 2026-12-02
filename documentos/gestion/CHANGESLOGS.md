@@ -1228,3 +1228,8 @@
 - M6: mockup 1/1; sin cambios requeridos.
 - M7: mockup 4/11; título del relé redundante bilingüe. Se conserva bloqueo P0 sobre prueba invasiva de corte; no se modifica.
 - Se mantienen todos los activos; no se declara duplicidad visual sin cotejo.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / verificación mockups M4/M5/M7 y auditoría M8–M10
+- Commit 61abfe0f836f92ea002c39cd0f80d4fa4ec3c36a: cobertura de imágenes informativas M4 15/15, M5 27/27, M7 11/11; faltantes/extras/duplicados/alt ausentes = 0.
+- M8 posible rótulo 8.3 repetido dentro del texto; M9 y M10 sin hallazgos estructurales claros. QA navegador pendiente.

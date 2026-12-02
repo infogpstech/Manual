@@ -4315,3 +4315,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - En M7 se conserva como bloqueo P0 la instrucción invasiva de cortar un cable sospechoso e intentar arrancar el vehículo. No modificarla ni crear una alternativa sin aprobación técnica/OEM. Las variantes m7_sleep_mode_locks.png y .webp se mantienen hasta comparación visual/binaria.
 - M4/M5/M7 requieren ampliar sus mockups para incluir todas las imágenes informativas ya publicadas y asociarlas a sus pasos; no se borran recursos ni se declaran duplicados sin cotejo binario.
 - Sin cambios de código en esta auditoría.
+
+
+## MAN-UX-EDITORIAL-001 — verificación de cobertura mockups M4/M5/M7 y auditoría M8–M10 (2026-12-02)
+- Commit de mockups: 61abfe0f836f92ea002c39cd0f80d4fa4ec3c36a. Verificación posterior: M4 15/15, M5 27/27 y M7 11/11 imágenes informativas incluidas exactamente una vez; faltantes 0, extras 0, duplicadas 0, alt ausentes 0.
+- M8: 8 encabezados de contenido, sin duplicados ni imágenes informativas; posible rótulo 8.3 repetido como texto dentro del flujo de diagnóstico y como botón acordeón (P1).
+- M9: 2 encabezados de contenido, sin duplicados ni imágenes informativas; sin redundancia clara.
+- M10: 1 encabezado de contenido, cinco acordeones de fabricantes/glosario/control documental; sin imágenes ni títulos duplicados.
+- M8/M9/M10 no requieren ampliación de mockup por cobertura de imágenes. Contenido de híbridos/alto voltaje y particularidades OEM queda sin cambios.
+- No se ejecutó QA de navegador; solo validación estática de referencias y alt.

@@ -158,3 +158,10 @@
 - M6: 1 imagen informativa; mockup 1/1; sin hallazgo estructural.
 - M7: 11 imágenes informativas; mockup 4/11. Título «Operación Detallada del Relé (Relay) de 5 Pines» contiene duplicación bilingüe. La prueba de cortar cable sospechoso e intentar arrancar sigue bloqueada P0; no modificar sin aprobación OEM/técnica.
 - Siguiente: ampliar mockups M4/M5/M7 a cobertura completa, aplicar correcciones de título seguras y conservar los recursos existentes.
+
+
+### MAN-UX-EDITORIAL-001 — verificación mockups M4/M5/M7 y auditoría M8–M10
+- Commit de mockups: 61abfe0f836f92ea002c39cd0f80d4fa4ec3c36a.
+- Cobertura estática confirmada: M4 15/15, M5 27/27, M7 11/11; 0 faltantes, extras, duplicados o imágenes sin alt.
+- M8: posible rótulo 8.3 incrustado/repetido; pendiente delimitar el contenido. M9 sin hallazgos; M10 organizado por cinco acordeones y sin imágenes.
+- Siguiente: revisión del rótulo 8.3 en M8 y Code Review/QA de los mockups ampliados. No modificar contenido OEM/técnico.

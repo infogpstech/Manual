@@ -2066,3 +2066,10 @@
 - M7: se agregan diagramas de relé, recursos Sleep Mode, imagen de motocicleta y testigo de motor.
 - M6 no se modifica. No se altera HTML productivo ni se eliminan binarios. Validación automatizada completa pendiente del siguiente paso.
 - Respaldos exactos: M4 60dadcf511dce601921bf36c19119990e290ffd0; M5 1ac1e5dc89654677f8746493c7801284b9065777; M7 de073192e22d36ec17860a1a909bcb7e4cb54ea0.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M4-M5-M7-MOCKUP-VERIFY
+- Fecha: 2026-12-02. Commit: 61abfe0f836f92ea002c39cd0f80d4fa4ec3c36a.
+- Verificación estática post-commit: M4 15/15, M5 27/27 y M7 11/11 imágenes informativas; 0 faltantes, 0 extras, 0 duplicadas, 0 alt ausentes.
+- M8–M10 auditados: M8 posible rótulo 8.3 repetido; M9 sin redundancia clara; M10 cinco acordeones sin imágenes. Próxima tarea: delimitar rótulo 8.3 en M8 y revisar mockups.
+- No se ha ejecutado navegador real ni CI; no declarar QA responsive aprobado.
