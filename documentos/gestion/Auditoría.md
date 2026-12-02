@@ -3964,3 +3964,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Code review:** Blocking issues: 0. Non-blocking: QA visual de navegador real pendiente. Nitpicks: ninguno que justifique ampliar el alcance.
 - **Conclusión:** implementación CSS completada; la tarea no se declara visualmente validada hasta revisar escritorio/tablet/móvil y dimensiones calculadas en navegador.
 - **Commit funcional:** `9eb7e1c9b27c529ee2ec98513d455eb9085d17c6`.
+
+
+### MAN-SRC-011-O — cierre de sincronización de matriz (2026-12-02)
+- **Archivo actualizado:** `documentos/gestion/Matriz_trazabilidad_fuentes_web.md`; commit de matriz `51524729d0e305ef049fa989d49911a9d170a6f6`.
+- Se añadió una sección fechada que sincroniza el estado de M1 §1.3, M2 §2.3, M3 recepción, M4 tendido/registro, M6 desmontaje/higiene y M8 fallas/reclamos.
+- La sección distingue cobertura editorial de validación técnica; conserva restricciones OEM, derechos y QA navegador. No borra ni reescribe entradas históricas.
+- **Comparación:** la actualización se agregó al final del archivo; el contenido previo se conserva como prefijo exacto. Sin cambios HTML/CSS/JS/assets.
+- **Code Review documental:** sin inconsistencias bloqueantes detectadas en la nueva sección; las afirmaciones se limitan a estados ya documentados. Pendiente cotejo editorial global y QA visual real de los módulos.
