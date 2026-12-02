@@ -1329,3 +1329,10 @@
 - M7 actualizado con dos iconos inline: cierre en §7.2.1 y apertura en la nota técnica de §7.2.2.
 - El WebP combinado de Sleep Mode se conserva como referencia visual independiente.
 - Solo se añadieron las dos etiquetas img; el texto técnico original permanece sin cambios.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-CSS
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional/documental registrado: `94970edcb278e3c2b405515f4a3c7a834753a89c`.
+- CSS añade una única clase `.remote-control-icon`: altura 24 px, ancho automático, proporción preservada, alineación vertical y fondo oscuro discreto para contraste.
+- No se modifican reglas globales ni estilos de otras imágenes.
