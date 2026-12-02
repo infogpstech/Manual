@@ -2187,3 +2187,11 @@
 - M5/M6 reutilizan intencionalmente `m2_prevencion_de_corto_circuito_11.png` (herramientas Trim Tools) con alt coherente.
 - No se elimina ni reemplaza ningún activo. Otros candidatos de imagen siguen pendientes.
 - Siguiente: QA visual real de mockups y recursos restantes en navegador autorizado; mantener bloqueos técnicos P0.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-M4-COVERAGE-IMPLEMENTATION
+- Fecha: 2026-12-02. Commit de implementación mockups: 16ab40a7516e67136a3d979403034139d103afb5.
+- M2: se incorporan 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono; el mockup contiene 15/15 imágenes. Se corrige jerarquía para reflejar 2.3 Instalación de periféricos (H2), 2.3.1–2.3.3 (H3) y subsecciones internas (H4).
+- M4: se incorporan distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5 con higiene/limpieza.
+- Respaldo exacto del mockup M2 previo a normalizar jerarquía (blob no versionado): 374a382056cea650bbbf2d3e3cb11065e4150870.
+- No se modifican módulos productivos, imágenes, pinouts ni instrucciones OEM. Validación estática pendiente.
