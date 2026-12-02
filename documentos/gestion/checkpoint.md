@@ -1799,3 +1799,9 @@
 - Fecha: 2026-12-02. Continuidad M1/M2 registrada en documentos/gestion/Tareas_activas_9.md; commit f80bbe3e0d7f0a5f54cb938ceb3a5d3bc3bbeb77.
 - M1: mockup responsive presente; título redundante corregido.
 - M2: auditoría estructural completada sin cambios de código; tres alt vacíos corresponden a iconos decorativos.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-M2-CHANGELOG
+- Fecha: 2026-12-02. Changelog de continuidad M1/M2 actualizado; commit dd6f1769376f56bef3704967e0f93899b8612d71.
+- Se documentan la corrección de M1, su mockup y la auditoría estructural M2.
