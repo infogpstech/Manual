@@ -3414,3 +3414,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M8 actual solo registra el reclamo de descarga de batería y deriva a evaluación técnica; no publica valores ni procedimientos de medición.
 - Decisión: conservar el triage seguro y no trasladar procedimientos de batería/alternador sin aprobación técnica/OEM, especificación del vehículo e instrumento adecuado.
 - Artifact fuente 15602995648; SHA-256 ZIP a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4.
+
+### MAN-SRC-011-E — resultado de auditoría de batería/consumo
+- M8 se limita correctamente a registrar el reclamo de descarga y derivar a evaluación técnica.
+- No se trasladan los valores ±0,60 mA, medición en serie, prueba temporal de alimentación, desconexión 24–48 h ni criterios de voltaje como límites universales.
+- Se documentan dependencias OEM, especificación de dispositivo/firmware, instrumento y aprobación del responsable técnico.
+- Matriz actualizada; sin cambios de código.

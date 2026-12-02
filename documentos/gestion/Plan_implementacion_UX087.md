@@ -24,3 +24,8 @@ Mantener M8 como triage no invasivo. No publicar valores, umbrales, conexiones d
 - Procedimiento OEM de reposo y batería por vehículo.
 - Instrumento y método aprobados, con límites de seguridad.
 - Aprobación del responsable técnico para cada procedimiento.
+
+## Resultado
+- La matriz distingue triage de M8 de pruebas técnicas no autorizadas.
+- Se documentan umbrales, mediciones, tiempos de reposo, prueba temporal y batería como dependencias OEM.
+- Sin cambios funcionales en el sitio.

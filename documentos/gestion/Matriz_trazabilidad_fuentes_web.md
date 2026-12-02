@@ -1607,3 +1607,19 @@ navigation.js asigna dinámicamente IDs tema-m8-1, tema-m9-1..2 y tema-m10-1..3 
 | Particularidades VAG, Toyota/Lexus y BMW/Mini | M10 | **Normalizado con cautelas OEM** | Afirmaciones no respaldadas sustituidas por consulta de documentación oficial por modelo/año/versión; no se añaden tiempos ni comportamientos universales. |
 
 **Referencias de implementación:** M8 commit 16fc2c17847c038eb76d9da43443361f0fa00438; M9 commit 61ba35d91de85e16a7cd24e0879c18119f8aeafe; M10 commit 5828ffa0c760f8d182377117331f84cae02bf0d3. La recuperación editorial segura se considera implementada; la validación de navegador y los procedimientos OEM continúan pendientes.
+
+
+
+### MAN-SRC-011-E — consumo parasitario, batería y sistema de carga (2026-12-02)
+| Requisito fuente Parte VII | Web actual | Estado | Restricción |
+|---|---|---|---|
+| Reclamo de descarga de batería | M8 tabla diagnóstica | **Triage implementado** | Registrar condiciones y derivar a evaluación técnica; no atribuir automáticamente la causa al GPS. |
+| Comparación de consumo GPS conectado/desconectado | M8 | **No publicado** | Requiere método aprobado, condiciones comparables, reposo OEM e instrumento adecuado. |
+| Umbral ±0,60 mA | M8 | **Excluido** | No utilizar como criterio universal; depende de resolución, repetibilidad, equipo, firmware y especificación del vehículo. |
+| Medición de corriente en serie | M8 | **Excluida / P0** | Requiere procedimiento de seguridad, rango/entrada correctos y evitar arranque/consumidores de alta corriente; no copiar como guía general. |
+| Prueba temporal de alimentación a ignición | M8 | **Excluida / P0** | Puede afectar funciones de alimentación permanente; solo con compatibilidad y autorización técnica por modelo. |
+| Desconexión de batería 24–48 h | M8 | **Excluida** | No es procedimiento universal; seguir fabricante y considerar efectos en módulos/configuración. |
+| Evaluación de batería y alternador | M8 | **Derivación técnica** | El voltaje en reposo no determina por sí solo capacidad de arranque; requiere prueba apropiada y especificación de batería/sistema. |
+| Batería interna del GPS | M8 | **No desarrollado** | Verificar modelo/firmware y especificación del fabricante antes de recomendar sustitución. |
+
+**Decisión:** conservar el triage no invasivo de M8. No incorporar valores, umbrales ni procedimientos de medición/batería/alternador hasta recibir documentación OEM y aprobación del responsable técnico.

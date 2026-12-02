@@ -907,3 +907,11 @@
 - MAN-SRC-011-G queda completada para el alcance editorial seguro M8/M9/M10.
 - Permanecen bloqueados procedimientos eléctricos detallados, valores de medición, batería, fusibles, relés, cortes y especificaciones OEM.
 - Siguiente bloque de continuidad: revisar las dependencias técnicas pendientes de MAN-SRC-011-E y mantener la auditoría de Partes IV–VI abierta.
+
+### MAN-CP-MAN-SRC-011-E-CLOSE — batería y consumo parasitario auditados
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: fca6c4cffba652882ab93cdcce7f34151467770b.
+- Parte VII revisada en materia de consumo parasitario, comparación GPS conectado/desconectado, prueba temporal a ignición, batería interna, batería y alternador.
+- M8 conserva triage no invasivo; no publica umbral ±0,60 mA, medición de corriente en serie, prueba temporal, desconexión 24–48 h ni valores universales.
+- Matriz y tarea actualizadas. Implementación técnica bloqueada hasta procedimiento OEM/empresa aprobado y especificación del vehículo/equipo.
+- MAN-SRC-011-E queda auditada, no implementada.
+- Commit de actualización: se registra en el checkpoint documental siguiente.

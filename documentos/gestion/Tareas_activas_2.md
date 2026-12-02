@@ -127,3 +127,8 @@ Al cerrar cada bloque, registrar resultados y continuar automáticamente con el 
 - **Riesgos fuente:** criterio ±0,60 mA ambiguo/no universal; tiempos de reposo variables; multímetro en serie con riesgo de sobrecarga/fusible; prueba temporal de alimentación a ignición con posibles funciones afectadas; recomendación de desconectar batería 24–48 h no universal; valores de batería condicionados por química/temperatura/estado.
 - **Decisión:** mantener M8 en triage no invasivo. No publicar umbrales, valores, pruebas en serie, alimentación temporal, desconexión de batería ni diagnósticos de alternador sin procedimiento aprobado y especificaciones OEM.
 - **Plan:** documentos/gestion/Plan_implementacion_UX087.md.
+
+### Resultado MAN-SRC-011-E — batería y consumo parasitario
+- Revisión de seguridad completada. M8 mantiene triage no invasivo de descarga de batería.
+- Se excluyen el criterio ±0,60 mA como límite universal, medición de corriente en serie, prueba temporal a ignición, desconexión 24–48 h y valores de batería/alternador sin procedimiento OEM.
+- **Estado:** auditoría completada; implementación técnica bloqueada por falta de aprobación OEM/empresa. No se modifica M8.
