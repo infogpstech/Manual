@@ -3621,3 +3621,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Respaldo previo:** copias íntegras de ambos archivos en `documentos/gestion/respaldo/2026-12-02_MAN-UX-IMG-FLOW-003/` (creadas antes de modificar código). Blobs originales arriba indicados.
 - **Criterios de aceptación:** sin float para horizontales; cuadradas/verticales con alternancia lateral solo en escritorio; secuencias sin float; imagen sin dimensiones queda en bloque; no se reordenan nodos; en móvil no hay floats; iconos warning, grids especiales y excepciones existentes permanecen intactos.
 - **Estado:** auditoría completada; respaldos creados; implementación pendiente.
+
+
+### MAN-UX-IMG-FLOW-003 — implementación inicial y revisión estática (2026-12-02)
+- **Código:** assets/js/image-layout.js blob 04021c128187bb7d2a619d5e628af8f6432af02c; assets/css/style.css blob d9949a5e5872f3ba00458223ddd9e3a00021cc9a.
+- El algoritmo espera `load`/`error` y clasifica por proporción intrínseca: ratio <1.25 = cuadrada/vertical con float alternado; ratio >=1.25 = bloque horizontal; sin dimensiones = bloque seguro; grupos consecutivos permanecen en `.image-sequence`.
+- CSS añadido: regla aislada para bloques horizontales/desconocidos. Respaldo exacto comparado; hoja CSS original íntegra como prefijo y 238 caracteres añadidos. No se tocaron reglas existentes.
+- **Pruebas:** sintaxis JS `node --check` PASS; simulación DOM de seis condiciones PASS; balance CSS PASS; respaldo y diff PASS; los diez módulos incluyen el script.
+- **Code Review:** no se identifican defectos bloqueantes en la lógica implementada. Sin navegador real no se declara QA visual.
+- **Pendiente:** revisión manual del contexto/párrafo en cada caso, floats con listas/advertencias, desktop/tablet/móvil. La clasificación por proporción no sustituye el juicio editorial para cada imagen.
