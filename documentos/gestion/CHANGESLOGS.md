@@ -1165,3 +1165,8 @@
 - Resultado: inventario de 33 referencias IMG; 31 informativas con alt y dos iconos decorativos. Se identifican dos mejoras P1 de secuencia/asociación en §3.1.6 y un mockup parcial.
 - Bloqueo: no modificar ni validar inferencias eléctricas sobre probador de línea/voltaje y baterías sin aprobación técnica/OEM. No se declara comparación de binarios.
 - Sin cambios de código, CSS, imágenes ni rutas. QA navegador y cotejo visual pendientes.
+
+
+## 2026-12-02 — corrección de inventario M3
+- Se corrige el conteo de imágenes de §3.1.7–§3.1.9: siete en total (4 interiores, 2 exteriores y 1 de comunicación). No se modificó código ni contenido del manual.
+- Se confirma el commit de auditoría MAN-UX-EDITORIAL-001-M3-MAP-AUDIT: 480592fb34fecd4fcb32bf8988b30029b7bb196a.

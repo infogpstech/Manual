@@ -4219,7 +4219,7 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - §3.1.4: m3_procedimiento_recepcion_vehiculo.webp y m3_formato_orden_trabajo_recepcion.webp acompañan la aproximación al cliente y el registro de recepción.
 - §3.1.5: m3_protocolo_inspeccion_visual_interior.webp acompaña componentes, pertenencias y evidencia fotográfica.
 - §3.1.6: 14 imágenes: identificación (1), preparación/estacionamiento/transmisión (3), encendido manual/Smart Key (4) y revisión posterior de baterías, relés, testigos y funciones del habitáculo (6). Las primeras ocho imágenes están asociadas con pasos identificables; las seis últimas aparecen tras contenido de voltaje/testigos/funciones que está agrupado en párrafos extensos y contiene rótulos romanos incrustados, por lo que la asociación exacta por instrucción requiere reestructuración editorial controlada.
-- §3.1.7–§3.1.9: cinco imágenes de inspección interior (4), exterior (2) y comunicación al cliente (1), según sus subtítulos y alt; no se detectó pérdida de alt en este barrido.
+- §3.1.7–§3.1.9: siete imágenes en total: inspección interior (4), exterior (2) y comunicación al cliente (1), según sus subtítulos y alt; no se detectó pérdida de alt en este barrido.
 
 ### Hallazgos verificables
 1. M3-EDT-IMG-01 (P1): la infografía de identificación está colocada antes de la lista que contiene la comparación de marca, modelo, color, año, placa y VIN. La imagen describe esa verificación; se recomienda situarla inmediatamente después del texto/lista o integrarla en el bloque del paso para respetar la secuencia lectura→figura.
