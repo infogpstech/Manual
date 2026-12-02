@@ -3267,3 +3267,13 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M2 ya contiene una única referencia al asset dentro de «Identificación de etiquetas GV300LAU y GV300W», con alt descriptivo y pie de imagen que identifica la variante y advierte que sus especificaciones son propias del modelo.
 - Hallazgo resuelto por reutilización: no publicar el archivo fuente con el identificador legible, no duplicar el asset y no modificar HTML/CSS.
 - Verificación: fuente/asset cotejados visualmente; ubicación correcta; identificador oculto en el recurso publicado; sin cambios funcionales. Plan UX076.
+
+
+### MAN-UX-IMG-MATRIX-004F — cierre de matriz visual de Parte I
+- `image1.jpeg` (920 × 495; SHA-256 `3ccd9f915d5449c2c99a7f256c86924663939d0d5e51ea748b86d9606ce8f481`) es el collage de cinco vehículos y coincide visualmente con `assets/images/intro_manual_borrador_i_2.png`, ya usado como portada en `index.html`; no se duplica.
+- `image14.jpeg` (225 × 225; SHA-256 `31a3ba734c00b56d93871ccb1b338a37937a9eb5d83bc5d7feab20a02281bc8e`) muestra un probador de línea y coincide visualmente con `assets/images/m1_herramientas_necesarias_1.png`, ya insertado en M5 con texto y alt correspondientes.
+- `hdphoto1.wdp` (612 × 612; SHA-256 `8bc29505ea87bb8c6b759b513c9e41aa89b4a45598773f846fa717b026e3cebf`) se inspeccionó mediante conversión de una copia de trabajo; contiene el mismo símbolo triangular de advertencia amarillo/negro que `assets/images/warning_icon.png`. Se conserva la imagen maestra única; el WDP fuente no se publica como segundo asset.
+- `image7.png` ya está cubierta por `m2_etiqueta_gv300w_redacted.webp` en M2; el asset oculta el código de barras y el IMEI.
+- `image13.png` muestra una fotografía de multímetro con marca de agua «pngtree» y se excluye. M5 ya dispone de `m5_multimetro_digital.svg`, ilustración original genérica.
+- Las correspondencias de image2–image6, image8–image12 ya constan en MAN-UX-IMG-MATRIX-004A. Los recursos se mantienen en sus destinos existentes; no se modifica HTML/CSS/JS ni se añaden assets.
+- Aceptación: los 14 medios raster y el WDP tienen destino o exclusión documentada; inspección visual de los elementos pendientes PASS; sin duplicados nuevos. Tarea completada. Plan UX077.
