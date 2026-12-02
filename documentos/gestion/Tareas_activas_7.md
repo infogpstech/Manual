@@ -751,3 +751,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M1–M10 contienen 108 etiquetas img en total; las 17 etiquetas con alt vacío corresponden exclusivamente a iconos de advertencia decorativos (`warning_icon.png` o `warning_icon1.png`). No se detectaron imágenes de contenido sin alt en la revisión estática.
 - Los dos iconos de advertencia no son duplicados: `warning_icon.png` es amarillo y `warning_icon1.png` es rojo. Se conservan como variantes visuales distintas; no se fuerza una unificación que elimine su significado cromático.
 - No se modifica HTML ni assets. QA visual de contraste y legibilidad sigue pendiente.
+
+
+### Actualización MAN-UX-PARTV-QR-010 — corrección de estructura del primer reproductor (2026-12-02)
+- **Estado:** corrección estática de marcado completada; QA de navegador y disponibilidad del video pendientes.
+- En M7, el reproductor «identificación de líneas y Sleep Mode» estaba dentro de un párrafo y duplicaba el contenedor `.video-embed-block`; el HTML resultaba inválido por anidación de bloques dentro de `<p>`.
+- Se cerró el párrafo previo antes del reproductor, se conservó un único contenedor de video y se mantuvo el texto introductorio como párrafo separado.
+- Se preservan ID de video, título, `youtube-nocookie.com`, `loading="lazy"`, permisos y CSS 16:9. No se altera el contenido técnico ni los otros tres iframes.
+- Commit M7: `9377bb99421f03d5d6035aac343d96128d0ea430`.
+- Pendiente: validador HTML completo, comprobación visual desktop/móvil, disponibilidad pública y permiso de inserción efectivo. No se afirma que el video reproduzca correctamente.
