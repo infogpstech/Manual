@@ -2281,3 +2281,9 @@
 - Los PNG individuales están disponibles en `assets/images/` y fueron inspeccionados visualmente; no se modifica `main`. Se conserva el WebP hasta verificar globalmente que no tenga otros usos.
 - Restricciones: no alterar procedimientos eléctricos/OEM, señales, relés, cableado, métodos de corte ni CSS. QA navegador real sigue sujeto a entorno autorizado.
 - Commit de registro de tarea: `0a6add3de84cca06548e169ad7585f2f49751d76`. Siguiente: plan de implementación y cambio mínimo en M7/mockup.
+
+
+### MAN-CP-MAN-UX-IMG-074-PLAN
+- Plan de implementación creado: `documentos/gestion/Plan_implementacion_UX102.md`.
+- Alcance validado: quitar solo el bloque WebP compuesto de M7; mantener lock/unlock individuales inline; corregir mockup para asociar cada icono a su acción. CSS y procedimientos técnicos quedan fuera de alcance.
+- Commit del plan: `eefa87255bce4c0082b84afb92cfcc7ba3306590`. Siguiente: registrar hallazgos completos y ejecutar la implementación controlada.
