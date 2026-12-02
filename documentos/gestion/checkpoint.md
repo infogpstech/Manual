@@ -858,3 +858,9 @@
 - Privacidad/consentimiento de audio, pinouts, fusibles, alimentación, BCM, Push Start, CDI y circuitos de puertas continúan pendientes de validación.
 - Sin cambios de código/assets. Revisión dirigida completada; auditoría exhaustiva Partes IV–VI continúa abierta.
 - Commit de actualización: se registra en el checkpoint documental siguiente.
+
+### MAN-CP-MAN-SRC-011-P-COMMIT — referencia de revisión Partes IV–VI
+- Actualización de matriz: commit cc609e1371e5692f907035b5802770a28578d4b8.
+- La matriz K ahora refleja la revisión dirigida de procedimientos críticos en Partes IV–VI contra M2/M4/M7/M9.
+- MAN-SRC-011-P queda completada como revisión dirigida; la auditoría exhaustiva sigue abierta.
+- Siguiente bloque: continuar con requisitos de Partes IV–VI no cubiertos por la revisión dirigida, priorizando privacidad/consentimiento de audio y trazabilidad de periféricos, sin publicar pinouts ni procedimientos no aprobados.
