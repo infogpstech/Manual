@@ -1063,3 +1063,10 @@
 - Se preservan rutas, numeración y anchors dinámicos para evitar romper enlaces profundos y TOC. No se realizan cambios funcionales.
 - Plan: `documentos/gestion/Plan_implementacion_UX099.md`.
 - Pendiente: QA real de navegación, teclado y responsive en navegador.
+
+## 2026-12-02 — MAN-UX-IMG-FLOW-003: auditoría y corrección semántica
+- Se inspeccionaron 97 figuras .img-container en M1–M10 y se detectó una figura con leyenda adyacente en M5 (multímetro).
+- image-layout.js incorpora una guarda para que los párrafos adyacentes con EM mantengan la figura en bloque.
+- Respaldo exacto: d645db8af11fbcfd521971dc37901199414f2400. node --check PASS; harness DOM 6/6 PASS; Code Review sin bloqueantes.
+- Mockup WeasyPrint desktop/móvil PASS dentro de su alcance; no ejecuta JS ni reemplaza navegador real. Chromium headless falló por timeout/zygote/DBus. QA real pendiente.
+- Revisión estática adicional de MAN-UX-NAV-INDEX-001 sin cambios funcionales; el sub-TOC M3 no duplica temas porque M3 tiene un solo acordeón/panel.

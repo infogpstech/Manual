@@ -1627,3 +1627,12 @@
 - Diff confirmado: cuatro líneas añadidas y una condición ampliada; sin otras eliminaciones ni archivos funcionales modificados.
 - node --check PASS; harness DOM 6/6 PASS. Code Review estático: 0 blocking, 0 non-blocking.
 - Estado: corrección semántica implementada; QA visual real desktop/tablet/móvil pendiente. La tarea MAN-UX-IMG-FLOW-003 no se marca cerrada hasta validar figura y leyenda en navegador.
+
+
+### MAN-CP-MAN-UX100-RECOVERY-AND-VISUAL
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Corrección de integridad Git: el checkpoint 9c0a7ce7b0d922f253692e82bd1f93e62b157e38 se creó sobre un árbol base anterior y no arrastró los cambios del commit 2cbc8ff9e36792e8918b472fd704f503488e0057. Se detectó al verificar los archivos en HEAD; se reaplican ahora sobre el árbol vigente y se vuelve a comprobar la rama.
+- Se conserva respaldo exacto de image-layout.js: d645db8af11fbcfd521971dc37901199414f2400.
+- Mockup WeasyPrint escritorio/móvil: asociación figura/leyenda PASS; no equivale a QA de navegador. Chromium headless no terminó por timeout/errores zygote/DBus.
+- Revisión estática MAN-UX-NAV-INDEX-001: sidebar desktop/drawer móvil y comportamiento ARIA/teclado consistentes; M3 tiene un solo acordeón y 11 encabezados indexables.
+- No se modifica main. La aceptación visual real permanece pendiente.

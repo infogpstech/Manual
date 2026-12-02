@@ -1,0 +1,19 @@
+# MAN-UX-IMG-FLOW-003 — fase semántica de figuras y leyendas
+
+- Fase: UX100.
+- Estado: corrección semántica implementada y pruebas estáticas aprobadas; QA visual real pendiente.
+- Requisito derivado: las leyendas de figuras deben permanecer visualmente asociadas a su imagen; un párrafo adyacente que contiene EM impide aplicar float.
+- Auditoría: 97 figuras .img-container en M1–M10: M1 0, M2 15, M3 30, M4 15, M5 27, M6 1, M7 9, M8–M10 0. De ellas, 14 son hijas directas de .text-block, seis están anidadas en descendientes de .text-block y 77 están fuera. Se detectó un caso en M5: m5_multimetro_digital.svg, seguida por la leyenda «Ilustración referencial; el diseño y las funciones pueden variar según el modelo».
+- Cambio: image-layout.js detecta un EM en el párrafo hermano inmediato anterior o posterior y mantiene la figura en bloque mediante figure-block-context. No cambia HTML, CSS, texto, assets, rutas ni orden DOM.
+- Respaldo exacto: blob SHA d645db8af11fbcfd521971dc37901199414f2400.
+- Pruebas: node --check PASS; harness DOM 6/6 PASS; Code Review estático 0 blocking / 0 non-blocking.
+- Mockup WeasyPrint escritorio/móvil PASS dentro de su alcance; Chromium headless no terminó por timeout/errores zygote/DBus. No se declara QA visual real.
+- Pendiente: prueba de navegador autorizado desktop/tablet/móvil y revisión real de figura/leyenda. No cerrar la tarea hasta ejecutar esa validación.
+
+
+## MAN-UX-NAV-INDEX-001 — revisión estática complementaria (2026-12-02)
+- index.html conserva un toggle con aria-controls="manual-sidebar", aside con ID correspondiente y carga diferida de navigation.js.
+- Escritorio (min-width:851px): portal-layout de dos columnas, sidebar visible/sticky y toggle oculto.
+- Móvil/tablet (max-width:850px): sidebar drawer fijo oculto por defecto; apertura mediante .is-open, overlay, bloqueo de scroll y sincronización de aria-hidden/aria-expanded; Escape y ciclo de foco implementados.
+- M3 tiene un único acordeón/panel y 11 encabezados data-toc-label; el sub-TOC de M3 no se duplica entre acordeones.
+- Sin cambios funcionales. QA real de navegador, teclado y responsive pendiente.
