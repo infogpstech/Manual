@@ -1211,3 +1211,12 @@
 - M7 ya muestra `m7_testigo_motor.webp` junto a nota referencial y variación por vehículo.
 - No hay mención EPC literal ni asset EPC dedicado en M1–M10. No asumir equivalencia entre EPC y Check Engine.
 - Sin cambios funcionales; recursos existentes conservados.
+
+
+### MAN-CP-MAN-UX-WARN-CLASS-002-AUDIT — clasificación global por riesgo
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: `b6c9e886e56c3b802133a031b3e00e3b1997b3e9`.
+- Inventario: 12 cuadros; 8 advertencias/peligros con warning_icon1 y 4 notas importantes con warning_icon.
+- Cambios propuestos: M2 discrepancia de alimentación 8–36/8–32 V como advertencia; M5 cautela de desconexión de batería y cables SRS/airbag como advertencias; M3 dos cuadros PRECAUCIÓN de formulario/registro se renombran IMPORTANTE conservando warning_icon.
+- M1 Add-a-Fuse se conserva como nota importante; no se declara universal ni se modifica el contenido.
+- Respaldos exactos M2/M3/M5: `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`, `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`, `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
+- Sin cambios funcionales en esta fase. Próximo: aplicar solo iconos/etiquetas y estructura visual, con diff y Code Review.

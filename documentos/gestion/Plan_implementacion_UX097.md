@@ -67,3 +67,9 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 ## Auditoría MAN-UX-IMG-LOCK-001 / MAN-UX-INDICATORS-001
 - Iconos de control remoto: dos ubicaciones confirmadas en M7 (cierre en §16 paso 5; apertura en nota técnica del apartado de apertura). Los PNG individuales no existen aún en la rama, por lo que no se integra ni recrea el recurso.
 - Testigos: M3 ya usa referencias visuales de testigos en encendido/inspección; M7 usa el icono de motor junto a su nota. EPC no aparece en el texto y no hay asset dedicado; no se infiere equivalencia con Check Engine.
+
+
+## Auditoría MAN-UX-WARN-CLASS-002
+- Mantener 8 cuadros de advertencia/peligro con warning_icon1 y 4 notas importantes con warning_icon, salvo los ajustes derivados de la auditoría.
+- Destacar discrepancia de alimentación M2 y cautelas de batería/SRS en M5 con warning_icon1.
+- Renombrar dos etiquetas PRECAUCIÓN en M3 a IMPORTANTE, conservando warning_icon, porque son notas de integridad documental y no riesgo de seguridad.

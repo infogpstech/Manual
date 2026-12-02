@@ -580,10 +580,16 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-WARN-CLASS-002 — revisión global de notas importantes frente a advertencias
 - **Fase:** auditoría de clasificación semántica y riesgo.
-- **Estado:** registrada; revisión ampliada pendiente.
+- **Estado:** auditoría completada; cambios de clasificación pendientes.
 - **Requisito:** `warning_icon.png` identifica «Nota importante» (observación relevante); `warning_icon1.png` identifica «Precaución/Advertencia/Peligro» cuando ignorarla pueda causar una falla, daño al vehículo, riesgo de seguridad o consecuencia operativa significativa.
 - **Alcance:** revisar cada nota de M1–M10 y clasificarla por consecuencia técnica, no solo por su título actual. Corregir etiqueta/icono cuando la semántica no coincida; conservar las observaciones que no constituyan advertencia.
 - **Criterios:** inventario completo con justificación breve de riesgo, 100% de notas clasificadas, referencias de icono correctas, texto técnico preservado salvo aprobación, revisión estática y QA visual. No asumir que la tarea previa MAN-UX-WARN-ICONS-001 cubrió notas fuera de sus 12 bloques.
+
+- **Inventario de cuadros existentes:** 12 en total; ocho ya usan `warning_icon1.png` para riesgo y cuatro usan `warning_icon.png` para observación. La distribución previa se mantiene salvo que el contenido justifique un cambio.
+- **Clasificación revisada:** M1 regla de fusibles = nota importante (sin afirmar que Add-a-Fuse sea universal); M2 precaución de terminal negativa y recomendación de conexión directa por falla de conector = advertencias; M3 nota de seguridad crítica = advertencia; las dos notas de formulario/registro = importantes; M4 riesgos de soldadura = advertencia; M5 medición de multímetro y desconexión de batería = advertencias, mantenimiento de herramientas = importante; M7 relé ilustrativo = advertencia; M9 alto voltaje = peligro.
+- **Hallazgos fuera de cuadro:** M2 discrepancia 8–36 V frente a etiquetas 8–32 V debe destacarse como advertencia; M5 advertencia sobre batería no desconectada automáticamente y cables SRS/airbag deben destacarse con icono de advertencia; M3 dos cuadros etiquetados «PRECAUCIÓN» describen integridad documental/registro, no peligro inmediato y deben renombrarse «IMPORTANTE» manteniendo icono note.
+- **Respaldos exactos:** M2 `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`; M3 `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`; M5 `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
+- **Alcance de implementación:** cambios mínimos de icono/etiqueta y conversión de los avisos de riesgo a warning-box; no reescribir procedimientos ni validar instrucciones técnicas no aprobadas.
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.

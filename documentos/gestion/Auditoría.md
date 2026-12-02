@@ -3751,3 +3751,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - M7 ya incluye `m7_testigo_motor.webp` junto a una nota referencial de testigo de avería del motor y variación por vehículo.
 - No se encontró EPC literal en M1–M10 ni archivo EPC dedicado en el árbol. No equiparar EPC con Check Engine ni generar un recurso sin fuente/licencia.
 - Decisión: mantener los recursos existentes; sin cambios de HTML/assets.
+
+
+### MAN-UX-WARN-CLASS-002 — auditoría global de notas y riesgo
+- Inventario actual: 12 cuadros de aviso. M1 (warning_icon: regla de fusibles); M2 (warning_icon1: orden de conexión y riesgo de conexión directa); M3 (warning_icon1: seguridad crítica; warning_icon: formulario y registro de anomalías); M4 (warning_icon1: soldadura); M5 (warning_icon1: medición y desconexión de batería; warning_icon: mantenimiento de herramientas); M7 (warning_icon1: relé no universal); M9 (warning_icon1: alto voltaje).
+- Los cuatro cuadros con `warning_icon.png` son notas importantes/observaciones; los ocho con `warning_icon1.png` describen riesgo eléctrico, daño, seguridad o procedimiento no universal.
+- Hallazgos: M2 tiene una discrepancia de alimentación 8–36 V frente a etiquetas 8–32 V dentro de un párrafo sin icono; requiere warning_icon1. M5 tiene cautela sobre desconexión de batería y nota de cables SRS/airbag fuera de warning-box; ambas deben destacarse como advertencia. En M3, dos cuadros con etiqueta «PRECAUCIÓN» llevan warning_icon.png y se refieren a integridad del formulario/registro; renombrar «IMPORTANTE» para que etiqueta e icono coincidan.
+- No cambiar el texto técnico de las advertencias, no aprobar Add-a-Fuse como regla universal ni modificar procedimientos OEM.
+- Respaldos exactos: M2 a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6; M3 67cc1b96601f64e9dde4b16d3e5f046977bcfdf3; M5 1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7.
