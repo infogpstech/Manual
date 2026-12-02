@@ -1234,3 +1234,22 @@
 - M1–M10: 15 warning-box; 11 warning_icon1 y 4 warning_icon. Distribución: M1=1, M2=3, M3=3, M4=1, M5=5, M7=1, M9=1.
 - M3: dos notas de formulario/registro con etiqueta IMPORTANTE y warning_icon; ninguna etiqueta PRECAUCIÓN en esos cuadros.
 - Verificación estática PASS; QA visual navegador pendiente.
+
+
+### MAN-CP-MAN-CONTINUITY-2026-12-02 — cierre de esta tanda
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD verificado antes de este commit: `5f80c326c8f2ae957fbf35ce599e38a5a9a8f522`.
+- Rama `main` consultada separadamente: `ea538e965c6e4d250b698b8281b37019390afdb2`; no se modificó.
+- Commits funcionales/documentales de esta tanda:
+  - `7ef0a18e50a4b68113cf3702db074b9d43a2229d` — registro UX097.
+  - `8a881d3b803527c3192616a4e812e5631678dc8c` — auditoría de control documental.
+  - `e47b0b5b3dfb422cbad8bcc7fa1856ba4ae65e95` — control documental al final de M10.
+  - `a96734d5ce08961077441dce1e49626f24123dad` — auditoría contextual de imágenes.
+  - `cbbce26b95430f0c82cbed0253ec55f76bc1ccb4` — corrección de flotación contextual.
+  - `8a31f1f97de7e3580b25b67ff232e50681168a81` — pruebas locales de layout.
+  - `b6c9e886e56c3b802133a031b3e00e3b1997b3e9` — auditoría de iconos de seguros/testigos.
+  - `2af7d22250670ea72632974fbf0d09d72e10a2cf` — auditoría global de notas.
+  - `e5e58cc94bd8603933719d9e0d0b8d6c20d56f6a` — clasificación semántica aplicada.
+  - `5f80c326c8f2ae957fbf35ce599e38a5a9a8f522` — verificación de conteo.
+- Resultados: control documental 10.5 al final con cuatro registros; image-layout JS syntax PASS y harness DOM 6/6; advertencias 15 (11 warning_icon1/4 warning_icon); testigos existentes M3/M7; EPC sin mención/asset.
+- Pendientes: QA visual real de M1/M2/M3/M5/M7/M10 y responsive; recuperar los PNG originales de cierre/apertura; no integrar recursos EPC sin fuente/licencia; continuar la revisión contextual global de imágenes y alturas.
+- Siguiente paso: QA de navegador real cuando esté disponible; después integrar iconos de seguros en las dos ubicaciones confirmadas. Si los PNG siguen ausentes, continuar con la auditoría de estructura/recursos UX096 no bloqueada por OEM.

@@ -3772,3 +3772,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Conteo M1–M10: 15 cuadros; 11 con warning_icon1 (advertencia/peligro) y 4 con warning_icon (nota importante). Distribución por módulo: M1 1; M2 3; M3 3; M4 1; M5 5; M7 1; M9 1.
 - M3 ya no tiene etiquetas PRECAUCIÓN en sus dos cuadros de nota importante; ambos dicen IMPORTANTE.
 - Sin errores de referencias en el inventario estático. QA navegador pendiente.
+
+
+### Consolidación de continuidad 2026-12-02
+- La altura uniforme y la lógica de flujo de imágenes cuentan con implementación y pruebas estáticas/simuladas; falta QA visual responsive real.
+- Los iconos de seguros quedan pendientes por falta de los dos PNG originales en la rama.
+- Los indicadores de motor existentes ya están ubicados en M3/M7; EPC no está mencionado ni tiene recurso propio.
+- Clasificación de notas/advertencias actualizada y contada: 15 cuadros, 11 de riesgo y 4 notas importantes.
+- Control documental trasladado al final del manual con cuatro versiones exactas; TOC dinámico sin cambios JS.
+- No hay evidencia de ejecución de workflow Pages/Actions asociada a los últimos commits (consulta de runs push sin resultados).

@@ -84,3 +84,12 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Conteo estático final: 15 cuadros; 11 warning_icon1 y 4 warning_icon.
 - M3 tiene dos notas importantes correctamente rotuladas.
 - QA visual responsive pendiente.
+
+
+## Estado consolidado y siguiente ejecución
+- Control documental 10.5 implementado con cuatro registros exactos.
+- Flotación contextual de figuras corregida y simulada localmente; falta QA visual real.
+- Clasificación de notas aplicada; 15 cuadros (11 advertencias y 4 notas importantes).
+- Iconos de seguros pendientes por falta de los PNG originales.
+- Testigos de motor existentes conservados; EPC sin fuente/recurso identificado.
+- Próximo: QA navegador; recuperar assets de cierre/apertura; luego continuar tareas UX096 no bloqueadas por OEM.

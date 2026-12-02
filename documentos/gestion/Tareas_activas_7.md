@@ -623,3 +623,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Registros:** exactamente 1.0, 1.5, 1.6 y 1.7; dos columnas, sin fechas/autores ni versiones adicionales.
 - **Pruebas estáticas:** tabla antigua ausente en M1; panel M1 conservado; ID M10 único; cuatro filas exactas; 10.5 después de 10.4 y antes del cierre de sección; scripts de navegación sin cambios. PASS.
 - **Pendiente:** QA visual responsive y verificación interactiva del TOC/acordeón en navegador real.
+
+
+## Continuidad MAN-2026-12-02 — estado consolidado
+- MAN-UX-IMG-HEIGHT-002: implementación de 260px/auto y warning-icon 30px ya existente; QA visual responsive pendiente.
+- MAN-UX-IMG-FLOW-003: guardas contextuales implementadas; Node check y harness DOM 6/6 PASS; QA navegador pendiente.
+- MAN-UX-IMG-LOCK-001: dos ubicaciones identificadas en M7 (cierre paso 5 y apertura nota técnica); integración bloqueada hasta recibir los PNG originales, ausentes del árbol.
+- MAN-UX-INDICATORS-001: auditoría completada; recursos de testigos existentes en M3/M7; EPC no aparece en M1–M10 y no hay asset EPC dedicado.
+- MAN-UX-WARN-CLASS-002: clasificación implementada; inventario 15 cuadros, 11 warning_icon1 y 4 warning_icon; QA navegador pendiente.
+- MAN-UX-DOC-CONTROL-001: tabla trasladada a M10 10.5; M1 conserva presaberes; exactamente cuatro registros 1.0/1.5/1.6/1.7; QA navegador pendiente.
+- No se cierra QA visual sin navegador real.
