@@ -1872,3 +1872,9 @@
 - Fecha: 2026-12-02. Auditoría M7 registrada; commit 21508b71b25bccc41639426a0db910d9864d7b5a.
 - 22 encabezados/12 imágenes; sin títulos duplicados; un icono decorativo sin alt.
 - Candidato de similitud pendiente: m7_sleep_mode_locks.png / .webp. No se borran ni reemplazan.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M7-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive M7 creado en documentos/gestion/mockups/mockup_editorial_m7.html; commit 51fbfbf374b47451244610cc98be1dd4bce172ce.
+- Incluye estructura para relé, identificación de señales, videos de apoyo y condiciones de parada. Candidato PNG/WEBP queda pendiente de inspección; mockup no declara equivalencia visual ni QA navegador.
