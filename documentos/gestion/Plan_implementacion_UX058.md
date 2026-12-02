@@ -24,3 +24,7 @@ Parte II image14 e image15 se recuperan por hash y se integran como WebP indepen
 
 ## Aceptación
 Hash de fuentes, dimensiones, WebP válido <400 KB, comparación inversa HTML/CSS exacta, IDs únicos, alt text, referencias únicas y preservación de _14/_15/image16/image17. QA desplegado móvil/escritorio y teclado pendiente.
+
+
+## Cierre de implementación
+Commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d; workflow 46793170362 SUCCESS. image14 e image15 están publicadas en M3 §4/§6; collages _14/_15 preservados. QA visual real pendiente.

@@ -165,3 +165,10 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Hallazgo:** assets existentes _14/_15 son collages de controles interiores, no equivalentes. Conservarlos.
 - **Respaldos:** M3 blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd; CSS blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
 - **Plan:** documentos/gestion/Plan_implementacion_UX058.md.
+
+
+### Cierre MAN-UX-RECEPTION-IMG-009C
+- **Commit funcional:** b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d.
+- **Workflow:** 46793170362 SUCCESS.
+- **Resultado:** infografías originales image14/image15 publicadas en M3 §4 y §6 como recursos independientes; collages preexistentes preservados.
+- **Siguiente:** cotejar image19/image20/image22/image24 y collages 27–30; verificar multímetro autorizado; QA visual desplegado pendiente.

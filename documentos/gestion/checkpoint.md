@@ -1,3 +1,12 @@
+### MAN-CP-UX-RECEPTION-IMG-009C-CLOSE — commit de image14/image15 confirmado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d.
+- GitHub Actions run 46793170362: SUCCESS (extracción, scripts de integración, artifact upload).
+- Se publican m3_procedimiento_recepcion_vehiculo.webp y m3_identificacion_vehiculo.webp en M3 §4 y §6.
+- Los assets _14/_15 existentes se conservan porque son collages de controles interiores, no las infografías originales.
+- Commit incluye M3, CSS, dos WebP, auditoría, tareas, changelog, plan y checkpoint.
+- Siguiente: continuar cotejo de medios restantes de Parte II (llave/control, pedal, selector, botón Smart Key y collages); verificar multímetro autorizado; QA visual desplegado móvil/escritorio.
+ 
 ### MAN-CP-UX-RECEPTION-IMG-009C — infografías de recepción e identidad integradas
 - Fecha: 2026-12-02. GitHub Actions run: 46793170362.
 - Parte II image14.png (842×1264; SHA-256 28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0) es el procedimiento de recepción: acercamiento cordial, saludo/presentación, solicitud de llaves/control y acompañamiento.

@@ -2968,3 +2968,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - image14 (842×1264) describe saludo/presentación, acercamiento cordial, solicitud de llaves/control y acompañamiento. image15 (1047×1203) describe marca, modelo, color, año, placa y VIN, con cotejo contra OT.
 - Los recursos _14/_15 publicados son collages de controles interiores, por lo que no corresponden a los originales. No reemplazarlos.
 - Respaldos exactos: M3 blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd; CSS blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
+
+
+### MAN-UX-RECEPTION-IMG-009C-CLOSE — cierre funcional
+- Commit funcional b9e65ce5e82d1e18f241893bc6d9a727abd6ac9d; GitHub Actions 46793170362 SUCCESS.
+- Dos WebP nuevos publicados y referenciados en M3 §4 y §6. Los collages _14/_15 permanecen intactos.
+- Comparación inversa exacta HTML/CSS, IDs únicos, alt text, referencias únicas y tamaños WebP dentro del límite.
+- QA visual real responsive y teclado pendiente.
