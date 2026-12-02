@@ -29,3 +29,10 @@ Completar tres omisiones verificadas en M3: año/VIN en el cotejo textual de ide
 - HTML balanceado, IDs únicos y enlaces/rutas intactos.
 - Code Review sin incidencias bloqueantes.
 - Build Pages y pruebas estáticas. El deploy no se considera prueba de navegador real.
+
+
+## Cierre técnico — MAN-UX-RECEPTION-012 (2026-12-02)
+- Commit funcional `45ae8d9702acdcc3108cf758a584823679122126` revisado independientemente; diff limitado a tres fragmentos textuales respaldados.
+- Comparación inversa exacta contra blob M3 `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS. IDs y estructura preservados; Smart Key y procedimientos eléctricos sin cambios.
+- Pages run `46899989411`: build/deploy SUCCESS. Esto confirma publicación, no QA visual.
+- Estado: implementación y Code Review estático completados; QA real de navegador/teclado pendiente.

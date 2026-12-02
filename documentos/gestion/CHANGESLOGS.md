@@ -1317,3 +1317,9 @@
 - M2: 15/15 medios; secciones de periféricos 2.3.1–2.3.3 y jerarquía confirmadas.
 - M4: 15/15 medios; distribución/tendido, ubicación, evidencia fotográfica y checklist 4.4.1–4.4.5 representados.
 - Alt, rutas, IDs, títulos y responsive estático PASS. QA navegador pendiente.
+
+
+## 2026-12-02 — resolución M8 y Code Review recepción M3
+- M8 8.3 comprobada: rótulo presente solo en botón acordeón; no existe duplicación en el panel. No se modifica código.
+- MAN-UX-RECEPTION-012: Code Review independiente PASS; diff limitado a tres fragmentos de texto M3; comparación inversa PASS; Pages run 46899989411 SUCCESS.
+- QA visual/teclado real sigue pendiente por falta de navegador autorizado.

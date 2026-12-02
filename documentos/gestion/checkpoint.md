@@ -2227,3 +2227,13 @@
 - Fecha: 2026-12-02. Se sincroniza Tareas_activas_10.md con el resultado de C2: implementación M2/M4 completada y QA estática PASS; navegador/teclado/lector de pantalla pendiente.
 - Referencias de implementación/verificación: 16ab40a7516e67136a3d979403034139d103afb5, 18ac1b565cfc5a942e412960a128ef3ded229b95, 23295b4b2b2b123d4da5ea7d641363833e486dcc, 92c0e33513b42ba1c9f81edf6281613d49134c98.
 - Pages run 46991525030 (commit 92c0e335) success. main sigue sin cambios; GitHub informa protected=false, registrado en MAN-GOV-002.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M8-FALSE-POSITIVE-RESOLVED
+- Fecha: 2026-12-02. HEAD base: `aa98ee1974cb9a37b9a0d83263983eb672917146`.
+- M8 líneas 136–138: «8.3 Atención de reclamos…» es el texto del botón acordeón; el panel `#m8-atencion-reclamos` comienza después y no repite el rótulo. Hallazgo provisional clasificado como falso positivo; no se modifica M8.
+
+### MAN-CP-MAN-UX-RECEPTION-012-CODE-REVIEW-CLOSE
+- Commit funcional: `45ae8d9702acdcc3108cf758a584823679122126`.
+- Code Review independiente PASS: solo tres fragmentos de texto; comparación inversa exacta contra blob M3 `8de683ab8aeb659e42b17751678a50761a1ce767`; 16 IDs únicos; div 62/62, p 28/28, ul 4/4; CSS/JS/assets/forms/Smart Key intactos.
+- Pages run `46899989411`: build/deploy/report-build-status SUCCESS. QA visual/teclado real sigue pendiente.

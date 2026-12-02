@@ -139,3 +139,9 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M2: 15/15 medios, jerarquía 2.3.1–2.3.3 presente.
 - M4: 15/15 medios, checklist 4.4.1–4.4.5 presente.
 - Ambos: sin faltantes/extras/duplicadas/alt ausentes/IDs o títulos duplicados; responsive declarado. QA navegador pendiente.
+
+
+## Resolución M8 y cierre MAN-UX-RECEPTION-012 (2026-12-02)
+- M8 8.3: revisión de líneas 136–138 confirma que el texto aparece solo en el botón acordeón y no se repite dentro del panel; hallazgo anterior clasificado como falso positivo. Sin cambio de código.
+- MAN-UX-RECEPTION-012: M3 incluye año/VIN, detener/reportar discrepancias y posición neutral/P según transmisión. Code Review independiente PASS; Pages run 46899989411 build/deploy SUCCESS.
+- QA navegador/teclado continúa pendiente; no declarar UX101 cerrada.

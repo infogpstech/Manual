@@ -4415,3 +4415,14 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M2 mockup blob `552f8a859b69bc9040894bdd67bec857c99d1327`: 15/15 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive presente. Se confirman 2.3.1, 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono, con jerarquía de periféricos normalizada.
 - M4 mockup blob `6dc7b8e163a741441abf2892ae836560b9a0c9c2`: 15/15 imágenes informativas, 0 faltantes/extras/duplicadas, 0 alt ausentes, 0 IDs/títulos duplicados, responsive presente. Se confirman distribución/tendido/protección, ubicación/fijación, referencia GV300 sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5.
 - Code Review estático: PASS. No se modifica contenido de los módulos productivos ni procedimientos OEM; los cambios recientes son de mockup/estructura editorial. QA navegador pendiente.
+
+
+### MAN-UX-EDITORIAL-001 — resolución del hallazgo M8 8.3 (2026-12-02)
+- Revisión directa de `modulos/modulo8.html`, líneas 136–138: «8.3. Atención de reclamos y revisión de la instalación» aparece únicamente como texto del botón acordeón; inmediatamente después comienza el panel `#m8-atencion-reclamos`. No hay una segunda copia del rótulo dentro del texto del panel ni una etiqueta de heading duplicada.
+- El hallazgo provisional M8 registrado en la auditoría M4–M10 se clasifica como falso positivo de lectura estructural. No se modifica M8 ni el mockup M8.
+- La sección 8.3 se mantiene correctamente representada como acordeón; no hay corrección de código pendiente para este hallazgo.
+
+### MAN-UX-RECEPTION-012 — Code Review independiente y Pages
+- Diff `45ae8d9702acdcc3108cf758a584823679122126` revisado: únicamente tres fragmentos de texto en M3 (identidad, discrepancias, posición de transmisión) y registros; sin cambios en CSS/JS, imágenes, formularios, IDs ni Smart Key.
+- Comparación contra respaldo M3 `8de683ab8aeb659e42b17751678a50761a1ce767`: PASS. Verificación estática: 16 IDs, 0 duplicados; div 62/62; p 28/28; ul 4/4; requisitos año/VIN, detener/reportar y neutral/P presentes.
+- GitHub Pages run `46899989411`: build SUCCESS, deploy SUCCESS y report-build-status SUCCESS. QA visual de navegador/teclado sigue pendiente.

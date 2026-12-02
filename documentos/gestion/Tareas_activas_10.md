@@ -30,3 +30,9 @@
 - Code Review estático PASS. Sin cambios en módulos productivos ni procedimientos OEM.
 - QA navegador, teclado y lector de pantalla pendiente por falta de entorno autorizado. Mantener UX101 abierta hasta completar.
 - Referencias: commits 16ab40a7516e67136a3d979403034139d103afb5, 18ac1b565cfc5a942e412960a128ef3ded229b95, 23295b4b2b2b123d4da5ea7d641363833e486dcc y 92c0e33513b42ba1c9f81edf6281613d49134c98.
+
+
+## Resoluciones adicionales — 2026-12-02
+- M8: rótulo 8.3 confirmado únicamente como botón acordeón; no se duplica dentro del panel. Sin cambios productivos.
+- MAN-UX-RECEPTION-012: Code Review independiente PASS; Pages run 46899989411 SUCCESS. La implementación M3 queda cerrada en alcance editorial estático; Smart Key permanece bloqueado y QA navegador pendiente.
+- UX101 sigue abierta exclusivamente por QA visual/teclado/lector de pantalla y cotejo de medios restantes; no marcar como cerrada.
