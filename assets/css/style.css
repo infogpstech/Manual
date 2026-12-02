@@ -136,6 +136,37 @@
 @media(max-width:700px){.img-grid-ignition{grid-template-columns:1fr;gap:12px}}
 
 
+/* MAN-UX-EDITORIAL-001 — dimensiones legibles para formularios e infografías M3 */
+.img-container.img-formato-orden-trabajo img{
+ height:auto;
+ width:auto;
+ max-width:min(100%,760px);
+ max-height:min(82vh,1100px);
+ object-fit:contain
+}
+.img-container.img-procedimiento-recepcion img{
+ height:auto;
+ width:auto;
+ max-width:min(100%,680px);
+ max-height:min(82vh,900px);
+ object-fit:contain
+}
+.img-container.img-paso-inspeccion img{
+ height:auto;
+ width:auto;
+ max-width:min(100%,620px);
+ max-height:min(72vh,720px);
+ object-fit:contain
+}
+@media(max-width:700px){
+ .img-container.img-formato-orden-trabajo img,
+ .img-container.img-procedimiento-recepcion img,
+ .img-container.img-paso-inspeccion img{
+  max-height:none;
+  max-width:100%
+ }
+}
+
 /* MAN-UX-RECEPTION-IMG-009F — formato anotado de orden de trabajo */
 .img-container.img-formato-orden-trabajo img{max-width:min(100%,760px)}
 
