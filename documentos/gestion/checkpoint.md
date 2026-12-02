@@ -1,14 +1,5 @@
 
 
-### MAN-CP-UX-AUD-037-START — inicio de corrección de ordinal interior M3
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 04c9520d7ba312eb175de540c21ed3f1f065070e.
-- Se recupera MAN-UX-AUD-037 ya registrada en Tareas_activas_4.md; no se crea un ID duplicado.
-- Fuente PDF p.30 confirma 9.1 Condiciones Generales del Interior y 9.2 Revisión de Herramientas; M3 usa I y III, por lo que el ordinal correcto es II.
-- Respaldo exacto de M3 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-037/modulos__modulo3.html (blob original 872a952e33f6ddd63cdeb271bdc863b09f134190).
-- Plan UX043 y auditoría detallada registrados. No se modifica código en este commit.
-- Siguiente: cambiar solo el ordinal III→II, comparar contra respaldo y ejecutar revisión estática.
-
-
 ### MAN-CP-UX-AUD-037 — corrección y revisión estática M3
 - Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit funcional: se registra con SHA en el checkpoint documental siguiente.
 - Se corrige «III. Revisión de Herramientas» a «II. Revisión de Herramientas», de acuerdo con PDF p.30 §9.2.
@@ -266,3 +257,12 @@
 - Chromium/Playwright 1440×1000, 768×1024 y 390×844: cuatro párrafos completos, cero overflow horizontal, capturas revisadas en harness aislado.
 - Objetivo 1 de MAN-UX-INTRO-IMG-001 completado. Objetivos de presaberes/imágenes/cotejo global permanecen abiertos. No iniciar Beta.
 - Siguiente: MAN-UX-IMG-MATRIX-004 para cotejo sistemático de medios de DOCX/PDF y ubicación en módulos.
+
+
+### MAN-CP-UX-IMG-MATRIX-004-START — auditoría de imágenes y respaldo M2
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 73dfeda57f90655b05855ed3af181715b583e41e.
+- Se revisan los 14 medios raster y el WDP de Parte I y recursos clave de Parte II. La portada y varios recursos de M2/M5 ya cubren imágenes equivalentes; no duplicar.
+- Las etiquetas GV300LAU/GV300W muestran 8–32 V, mientras el texto M2 indica 8–36 V. La imagen GV300W expone un IMEI; se difumina antes de publicar. La imagen de multímetro tiene marca de agua Depositphotos y queda bloqueada.
+- La infografía de área de trabajo Parte II image16 está recuperada, pero no está publicada en M3; se mantiene pendiente. El recurso M3 image17 tiene alt equivalente, identidad binaria no verificada.
+- Respaldo exacto M2 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/modulos__modulo2.html. Plan UX053 y auditoría registrados.
+- Siguiente: añadir etiquetas GV300LAU/GV300W a M2 y corregir la advertencia de tensión antes de añadir referencias.

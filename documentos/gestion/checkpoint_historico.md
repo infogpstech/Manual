@@ -2244,3 +2244,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Próxima tarea no bloqueada: continuar la auditoría editorial de M3/M4 y el cotejo de imágenes de Parte II; MAN-UX-RECEPTION-IMG-009 queda abierta hasta autorización de derechos y carga binaria verificable.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-037-START — inicio de corrección de ordinal interior M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 04c9520d7ba312eb175de540c21ed3f1f065070e.
+- Se recupera MAN-UX-AUD-037 ya registrada en Tareas_activas_4.md; no se crea un ID duplicado.
+- Fuente PDF p.30 confirma 9.1 Condiciones Generales del Interior y 9.2 Revisión de Herramientas; M3 usa I y III, por lo que el ordinal correcto es II.
+- Respaldo exacto de M3 creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-037/modulos__modulo3.html (blob original 872a952e33f6ddd63cdeb271bdc863b09f134190).
+- Plan UX043 y auditoría detallada registrados. No se modifica código en este commit.
+- Siguiente: cambiar solo el ordinal III→II, comparar contra respaldo y ejecutar revisión estática.
+
+

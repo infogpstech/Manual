@@ -777,3 +777,5 @@
 | 2026-12-01 | assets/css/style.css, Auditoría.md, Tareas_activas.md, Plan_implementacion_UX052.md, checkpoint.md | MAN-UX-INTRO-IMG-001 | Se mejora legibilidad de la introducción M1 con ancho máximo 90ch, alineación izquierda y espaciado; Playwright confirma texto completo y sin overflow en 1440×1000, 768×1024 y 390×844. |
 
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-INTRO-READABILITY-CLOSE | Se registra el commit funcional 18dcfcadd8337d3553321cd2e54302df38f96162; el objetivo 1 de la tarea de introducción queda implementado y probado en harness responsive. |
+
+| 2026-12-01 | modulos/modulo2.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/, Auditoría.md, Plan_implementacion_UX053.md, checkpoint.md | MAN-CP-UX-IMG-MATRIX-004-START / MAN-UX-IMG-MATRIX-004 | Se auditan medios de Parte I/II; se identifica duplicación, marca de agua Depositphotos, IMEI visible y discrepancia de alimentación 8–32/8–36 V. Respaldo M2 creado. |

@@ -2846,3 +2846,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - En las tres vistas se mantienen cuatro párrafos, la frase inicial y el cierre completos; alineación izquierda confirmada. Capturas revisadas visualmente en Chromium.
 - La prueba usa un harness aislado con la sección real y estilos relevantes; no equivale a QA del sitio desplegado completo.
 - Comparación inversa del CSS contra el respaldo: PASS; llaves balanceadas (148/148). No se alteran otros módulos ni estilos globales.
+
+
+### MAN-UX-IMG-MATRIX-004 — auditoría de medios Parte I y Parte II
+- Se revisan visualmente los 14 medios raster y el WDP de Parte I, además de los recursos relevantes de Parte II.
+- image1.jpeg (collage de vehículos) ya está representado en portada por intro_manual_borrador_i_2.png; image2.jpeg por logo_tracklink.png. No duplicar.
+- image3–image5, image8, image11 e image12 tienen correspondencia funcional en imágenes actuales de M2. image9, image10 y hdphoto1.wdp son iconos de advertencia repetidos; conservar el icono existente.
+- image6.png muestra etiqueta GV300LAU (no GV310LAU) y rango 8–32 V; image7.png muestra etiqueta GV300W y un IMEI/código de barras visible. Se añadirán ambas etiquetas a M2; el IMEI de GV300W se difumina.
+- Discrepancia crítica: el texto actual de M2 y la fuente textual indican 8–36 V, mientras las etiquetas GV300LAU/GV300W muestran 8–32 V. No publicar 8–36 V como rango universal; indicar verificación OEM por versión.
+- image13.png multímetro presenta marca de agua Depositphotos; no publicar sin licencia. image14.jpeg probador incandescente ya está representado por el recurso equivalente existente en M5; no duplicar.
+- Parte II image16.png es la infografía de cinco controles de área de trabajo (estacionamiento, puertas, tránsito, trabajos simultáneos, encendido). Está recuperada pero aún no publicada en M3. Parte II image17.png tiene correspondencia semántica con el recurso que M3 ya referencia; identidad binaria pendiente.
+- El respaldo M2 y el Plan UX053 se registran antes de editar.
