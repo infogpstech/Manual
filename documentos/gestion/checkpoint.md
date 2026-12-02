@@ -1,3 +1,13 @@
+### MAN-CP-UX-RECEPTION-IMG-009F-CLOSE — formato de orden publicado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: 4233a598943d819bf6a2fbb687e594784abff682.
+- GitHub Actions run 46796496850: SUCCESS; los pasos anteriores image16/17, image14/15, image19/20/22/24 y WMF/EMF fueron omitidos correctamente por guardas idempotentes.
+- Se publica m3_formato_orden_trabajo_recepcion.webp (1200×1031; 127,448 bytes; SHA-256 5db7b2a40fe21809ecd3cadb461a4f0cd9d618f5828f754e72295a36eda60bb7) a partir de image12/image13 duplicadas exactamente.
+- Se inserta en M3 §4 después de la infografía de recepción y antes de §5. CSS específico con máximo 760px.
+- Comparación inversa HTML/CSS PASS; IDs únicos; referencia y alt únicos; recursos anteriores preservados.
+- Pendiente: QA visual desplegado y legibilidad de campos pequeños en móvil.
+- Siguiente: continuar inventario de recursos de Parte II y III, resolver multímetro image13 Parte I con licencia y ejecutar QA responsive/teclado.
+ 
 ### MAN-CP-UX-RECEPTION-IMG-009F — formato de orden de trabajo integrado
 - Fecha: 2026-12-02. GitHub Actions run: 46796496850.
 - Parte II image12.png e image13.png son duplicados exactos (1294×1112; SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8); se utiliza una sola copia.

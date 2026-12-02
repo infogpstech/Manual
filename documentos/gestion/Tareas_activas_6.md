@@ -260,3 +260,10 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Ubicación:** M3 §4, tras la infografía de recepción y antes de §5.
 - **Criterio:** WebP optimizado, CSS responsive, legibilidad de campos, comparación inversa, alt y referencia única.
 - **Plan:** documentos/gestion/Plan_implementacion_UX061.md.
+
+
+### Cierre MAN-UX-RECEPTION-IMG-009F
+- **Commit funcional:** 4233a598943d819bf6a2fbb687e594784abff682.
+- **Workflow:** 46796496850 SUCCESS.
+- **Resultado:** formato de orden de trabajo publicado en M3 §4; image12/image13 eran duplicados y se usó una sola copia.
+- **Pendiente:** legibilidad de campos pequeños en móvil; QA Pages visual; inventario de Parte II/III; multímetro image13 Parte I con licencia pendiente.

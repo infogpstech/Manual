@@ -21,3 +21,7 @@ WebP, máximo 1200×1200, calidad 88; CSS dedicado, ancho fluido, máximo 760px 
 
 ## Aceptación
 Hash fuente, WebP válido <250 KB, comparación inversa HTML/CSS, IDs únicos, alt/ref únicos, recursos anteriores preservados. QA de legibilidad móvil pendiente.
+
+
+## Cierre de implementación
+Commit funcional 4233a598943d819bf6a2fbb687e594784abff682; GitHub Actions 46796496850 SUCCESS. Una copia del formato anotado queda publicada en M3 §4 como WebP. QA de legibilidad móvil pendiente.

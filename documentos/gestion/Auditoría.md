@@ -3058,3 +3058,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Contenido: formato de orden de trabajo anotado con número de orden, instalación, cliente, datos del vehículo, servicio, herramientas, funcionalidades, estado, firmas y observaciones.
 - Destino: M3 §4 después de la infografía de recepción y antes de §5. No se detecta equivalente directo en assets web.
 - Respaldos M3 blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+
+
+### MAN-UX-RECEPTION-IMG-009F-CLOSE — cierre funcional
+- Commit funcional 4233a598943d819bf6a2fbb687e594784abff682; GitHub Actions 46796496850 SUCCESS.
+- image12/image13 duplicadas exactamente; se publica una sola copia WebP en M3 §4. Referencia, alt, IDs y CSS validados; comparación inversa exacta.
+- QA visual desplegado y legibilidad de campos pequeños en móvil pendientes.
