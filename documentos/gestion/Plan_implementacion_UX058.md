@@ -1,3 +1,6 @@
+
+## Resultado de implementación
+Parte II image14 e image15 se recuperan por hash y se integran como WebP independientes en M3 §4 y §6. Los recursos _14/_15 existentes se conservan porque son collages distintos. Comparación inversa HTML/CSS, IDs, referencias, alt text y límites de tamaño pasan. QA visual real pendiente.
 # Plan UX058 — integrar infografías de recepción e identidad en M3
 
 **Tarea:** MAN-UX-RECEPTION-IMG-009C  

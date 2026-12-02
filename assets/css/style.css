@@ -121,3 +121,11 @@
 
 /* MAN-UX-IMG-MATRIX-004D — infografía del protocolo de inspección visual interior M3 */
 .img-container.img-protocolo-inspeccion-visual img{display:block;width:100%;max-width:680px;max-height:none;height:auto;object-fit:contain;margin:0 auto}
+
+
+/* MAN-UX-RECEPTION-IMG-009C — infografía del procedimiento de recepción */
+.img-container.img-procedimiento-recepcion img{display:block;width:100%;max-width:680px;max-height:none;height:auto;object-fit:contain;margin:0 auto}
+
+
+/* MAN-UX-RECEPTION-IMG-009C — infografía de identificación del vehículo */
+.img-container.img-identificacion-vehiculo img{display:block;width:100%;max-width:680px;max-height:none;height:auto;object-fit:contain;margin:0 auto}

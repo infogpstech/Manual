@@ -1,4 +1,12 @@
 
+### MAN-UX-RECEPTION-IMG-009C — implementación de image14/image15
+- M3 líneas 170–187: sección §4 recepción; M3 líneas 206–220: identificación del vehículo. Se audita el contenido y la ubicación de inserción.
+- Parte II image14.png (842×1264; SHA-256 28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0) muestra cuatro pasos de recepción. Parte II image15.png (1047×1203; SHA-256 3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3) muestra seis datos de identidad y regla de cotejo con OT.
+- Los recursos web existentes _14 y _15 son collages de controles interiores, no equivalentes a los originales; no se reemplazan.
+- Se añaden m3_procedimiento_recepcion_vehiculo.webp y m3_identificacion_vehiculo.webp con alt descriptivos y CSS responsive dedicado.
+- Respaldo M3: blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd. Respaldo CSS: blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
+- Comparación inversa exacta HTML/CSS; IDs únicos; una referencia por recurso; assets previos image14/image15/image16/image17 preservados. QA visual desplegado pendiente.
+
 ### MAN-UX-IMG-MATRIX-004D — identificación y colocación de image17
 - Parte II image17.png (2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a) muestra la infografía del protocolo obligatorio de inspección visual interna, con componentes, pertenencias y registro fotográfico.
 - La imagen existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica del tablero (640×287), no la infografía fuente. No se reemplaza ni se renombra; su referencia y alt se conservan.

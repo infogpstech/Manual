@@ -1,5 +1,15 @@
 
 
+### Resultado MAN-UX-RECEPTION-IMG-009C — image14/image15
+- **Estado:** integración estática completada; QA visual desplegado pendiente.
+- **image14:** procedimiento de recepción del vehículo; insertada después del texto de M3 §4.
+- **image15:** identificación de vehículo (marca, modelo, color, año, placa y VIN); insertada bajo «I. Confirmación de Identidad» en M3 §6.
+- **Assets nuevos:** m3_procedimiento_recepcion_vehiculo.webp y m3_identificacion_vehiculo.webp, optimizados a WebP.
+- **Restricción:** los assets existentes _14/_15 son collages de controles interiores y se conservan; no se reemplazan por similitud de número.
+- **Pruebas:** hashes fuente, formato/tamaño, comparación inversa HTML/CSS, IDs únicos, alt text, referencias únicas y recursos previos preservados.
+- **Pendiente:** QA responsive real, teclado/navegador y continuar con los medios restantes de Parte II.
+
+
 ### Resultado MAN-UX-IMG-MATRIX-004D — infografía de inspección visual interior
 - **Estado:** integración estática ejecutada; QA visual desplegado pendiente.
 - **Hallazgo:** Parte II image17 es una infografía vertical de inspección interior, no coincide con el asset existente m1_inspeccion_de_vehiculo_17.png (fotografía panorámica del tablero). Se evita reemplazar la fotografía.

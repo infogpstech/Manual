@@ -1,4 +1,6 @@
 
+| 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_procedimiento_recepcion_vehiculo.webp, assets/images/m3_identificacion_vehiculo.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009C | Se incorporan las infografías originales Parte II image14 e image15 en M3 §4 y §6; los collages preexistentes _14/_15 se conservan. WebP optimizados y revisión estática registrada. |
+
 | 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_protocolo_inspeccion_visual_interior.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004D | Se incorpora Parte II image17 como infografía de inspección visual interior. Se conserva el asset _17 existente porque es una fotografía distinta. WebP optimizado y revisión estática registrada. |
 
 | 2026-12-02 | modulos/modulo3.html, assets/css/style.css, assets/images/m3_protocolo_inspeccion_visual_interior.webp, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004D | Se incorpora Parte II image17 como infografía de inspección visual interior. Se conserva el asset _17 existente porque es una fotografía distinta. WebP optimizado y revisión estática registrada. |
