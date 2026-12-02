@@ -3972,3 +3972,15 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - La sección distingue cobertura editorial de validación técnica; conserva restricciones OEM, derechos y QA navegador. No borra ni reescribe entradas históricas.
 - **Comparación:** la actualización se agregó al final del archivo; el contenido previo se conserva como prefijo exacto. Sin cambios HTML/CSS/JS/assets.
 - **Code Review documental:** sin inconsistencias bloqueantes detectadas en la nueva sección; las afirmaciones se limitan a estados ya documentados. Pendiente cotejo editorial global y QA visual real de los módulos.
+
+
+## Resolución de secuencia pedagógica — MAN-UX-STRUCTURE-004 (2026-12-02)
+
+- **Archivos revisados:** `index.html`, `assets/js/navigation.js` y `modulos/modulo1.html` a `modulo10.html`.
+- **Secuencia constatada:** M1 introducción/presaberes; M2 sistemas GPS; M3 preparación y recepción; M4 arnés e instalación; M5 seguridad y herramientas; M6 desmontaje/desinstalación; M7 señales/relés; M8 configuración/diagnóstico; M9 casos especiales; M10 fabricantes/glosario/control documental.
+- **Dependencias:** M3 ya incluye preparación de materiales y herramientas antes de M4; M5 amplía su uso y precauciones como referencia. M7 remite explícitamente a M9 para evaluar vehículos no convencionales. M10 mantiene glosario §10.4 antes de control documental §10.5.
+- **Navegación:** `navigation.js` construye el TOC con M1–M10 en orden numérico, carga las páginas por sus rutas actuales y genera anchors dinámicos `tema-mN-X`. Los enlaces de retorno al índice y los IDs deben conservarse.
+- **Hallazgo:** no se demuestra una dependencia pedagógica rota que justifique renumerar o mover páginas. Una migración podría romper enlaces directos, referencias, anchors y destinos del TOC.
+- **Decisión:** preservar los identificadores y la secuencia M1–M10 en esta fase; documentar la secuencia existente y no realizar cambios de código que alteren URLs/anchors sin mapa de migración y aprobación editorial.
+- **Pruebas:** revisión estática de títulos, encabezados, estructura y referencias explícitas; no se ejecutó navegador real. No se afirma QA funcional visual, teclado ni móvil.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX099.md`.
