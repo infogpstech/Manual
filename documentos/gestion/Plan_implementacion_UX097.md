@@ -102,3 +102,11 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Se conserva el WebP de Sleep Mode como referencia visual de secuencia; los dos PNG se integran como iconos inline independientes junto a sus instrucciones correspondientes.
 - Estilo previsto: clase dedicada compacta, proporción conservada, alineación central y fondo neutro oscuro para mantener contraste de los trazos claros del PNG.
 - No se modifica el texto del procedimiento, ni se alteran conexiones, pasos o condiciones técnicas.
+
+
+## Actualización MAN-UX-IMG-LOCK-001 — aclaración de recurso fuente (2026-12-02)
+- El usuario confirmó que el WebP con múltiples candados es un error de extracción y no debe mantenerse como imagen de referencia. Los recursos correctos son los dos PNG individuales: lock para cierre y unlock para apertura.
+- Esta aclaración sustituye la decisión previa de conservar el WebP combinado. Se eliminó su contenedor de M7 y su representación de galería en el mockup; ambos PNG quedan inline junto a las instrucciones de pulsación.
+- Búsqueda global en index, M1–M10, mockups M1–M10, CSS y JavaScript: 0 referencias restantes. El WebP huérfano fue eliminado en commit `786431b9712167b1e1303ae3e864eaca59a8b180`.
+- Comparación inversa y Code Review estático PASS; CSS productivo y contenido técnico sin cambios. QA visual real pendiente.
+- La tarea MAN-UX-IMG-LOCK-001 queda implementada estáticamente; conservarla abierta solo por QA visual responsive autorizado.
