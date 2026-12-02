@@ -112,3 +112,10 @@ Elevar la presentación editorial del manual mediante auditoría sistemática de
 - M10: mockup cubre los 18 términos del glosario y las cuatro filas de control documental; se alinea el texto de fabricantes con la fuente.
 - Validación estática PASS en balance de etiquetas, IDs, alt, rutas y responsive. Code Review sin bloqueantes. No se modifica código productivo ni contenido OEM.
 - QA de navegador/teclado/lector de pantalla y cotejo binario pendiente.
+
+
+## Fase C2 — cobertura de mockups M2/M4 (2026-12-02)
+- Ampliar el mockup M2 con 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono a partir del contenido fuente.
+- Ampliar mockup M4 con distribución/tendido/protección, ubicación/fijación, referencia al protocolo GV300 sin pinouts, evidencia fotográfica y 4.4.1–4.4.5.
+- Respaldar archivos antes de editar, comparar inversamente y ejecutar pruebas estáticas/Code Review. No modificar instrucciones técnicas, pines, tensiones, señales ni cableado.
+- QA navegador/teclado/lector de pantalla sigue pendiente por política del entorno.

@@ -1,5 +1,12 @@
 
 
+### MAN-CP-MAN-UX-EDITORIAL-001-M2-M4-MOCKUP-START
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD base: `876863b47d75767587967b9b0c33860d0fc1c049`.
+- Auditoría previa registrada en `Auditoria_UX101_M2_M4.md`; M2 mockup omite 2.3.2/2.3.3 y M4 mockup omite tendido/ubicación/protocolo/evidencia/checklist 4.4.1–4.4.5.
+- Próximo: ampliar mockups M2/M4. Respaldos exactos antes de editar; comparación inversa y Code Review estático.
+- Restricciones: no modificar pinouts, tensiones, señales, relés, cableado, métodos de corte ni instrucciones OEM. QA navegador real no disponible.
+
+
 ### MAN-CP-MAN-SRC-011-P-START — revisión cruzada Partes IV–VI
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. Commit base: 282fd0d89e59c928821c6183aa41cca354163bb9.
 - Se inicia la revisión cruzada P0 de Partes IV–VI usando artifact 15602995648 (ZIP SHA-256 `a0a66e1644477cd272bea430ed4e591263d592e7c645402b8115e5c8051e34a4`).

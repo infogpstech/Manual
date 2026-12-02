@@ -1291,3 +1291,9 @@
 - M5: nomenclatura corregida a «Navaja o cúter», «Pelacables», «Otras herramientas» y «Desarmadores».
 - M7: título del relé simplificado a «Funcionamiento del relé de 5 pines»; mockup alineado.
 - Seis cambios editoriales; sin modificaciones técnicas, IDs, imágenes o rutas. QA navegador pendiente.
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001 / auditoría previa de mockups M2/M4
+- Auditoría separada en Auditoria_UX101_M2_M4.md con hallazgos, líneas, riesgos y criterios de aceptación.
+- M2 omite 2.3.2/2.3.3; M4 omite bloques de tendido/ubicación/protocolo/evidencia/checklist.
+- Próximo cambio delimitado a mockups M2/M4; no alterar procedimientos ni contenido eléctrico.
