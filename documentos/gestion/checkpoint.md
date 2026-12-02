@@ -1533,3 +1533,8 @@
 - Se conserva el mismo ID de YouTube, título, dominio youtube-nocookie, carga diferida y CSS 16:9; no se modifica el contenido técnico ni los otros tres reproductores.
 - Motivo: el marcado anterior contenía un div dentro de un párrafo y dos contenedores anidados de video, estructura HTML inválida que podía alterar el flujo visual.
 - QA estática inicial: fragmento corregido y estructura local coherente; falta ejecutar validación integral del HTML y QA visual de navegador real. No se afirma disponibilidad ni reproducción del video.
+
+
+### MAN-CP-MAN-UX-PARTV-QR-010-TASK
+- Commit de registro de tareas: `d0cee00b7e03f0b242e9c026d7034fae14d598cd`.
+- Tareas_activas_7.md registra la corrección de marcado del primer reproductor M7 y separa explícitamente QA estática de QA visual y disponibilidad externa.
