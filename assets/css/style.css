@@ -156,3 +156,7 @@
  .portal-sidebar{display:block;position:sticky;top:16px;left:auto;bottom:auto;width:auto;max-height:calc(100vh - 32px);overflow:auto;box-shadow:none}
  .portal-toc-toggle{display:none}
 }
+
+
+/* MAN-UX-IMG-FLOW-003 — diagramas horizontales y figuras sin dimensiones */
+.img-container.figure-block-horizontal,.img-container.figure-block-unknown{clear:both;float:none;width:100%;max-width:100%;margin:18px auto;text-align:center}
