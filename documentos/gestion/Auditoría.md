@@ -3345,3 +3345,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Evidencia de cambios recientes:** MAN-UX-RECEPTION-012 commit `45ae8d9702acdcc3108cf758a584823679122126` / Pages run 46899989411 SUCCESS; MAN-UX-EDT-146 commit `61588526cfedc667cd3fcfbe404b8b47a175eb61`; registros de auditoría e integración existentes.
 - **Respaldo:** blob exacto `4bf5d928dc99d0d0abe14e5614a0dab00218d512`.
 - **Decisión:** añadir una actualización fechada y trazable al final de la matriz, sin borrar ni reescribir hallazgos históricos. La actualización distingue cubierto, parcial, bloqueado y pendiente de QA.
+
+### MAN-SRC-011-O — actualización de matriz de trazabilidad
+- Se agrega una sección fechada a Matriz_trazabilidad_fuentes_web.md que actualiza la cobertura de Parte III con las implementaciones verificadas en M3/M4/M6 y los bloqueos vigentes de M5/M7.
+- Se distingue texto implementado de cobertura parcial, dependencias OEM, derechos de imagen y QA visual pendiente.
+- La sección conserva los registros previos sin borrar hallazgos históricos; no se modificó HTML/CSS/JS/assets.
+- Comparación: el contenido anterior de la matriz permanece íntegro como prefijo exacto.

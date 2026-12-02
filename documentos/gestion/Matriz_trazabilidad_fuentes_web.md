@@ -1524,3 +1524,25 @@ Destino decidido: #inicio-modulo en header; etiqueta "Volver al inicio del módu
 - Parte I image13.png (multímetro) contiene una marca de agua visible de Depositphotos. No publicar ni recortar para ocultarla; requiere licencia o sustitución autorizada.
 - Parte I image7.png (etiqueta GV300W) expone un IMEI/código de barras. La copia de M2 se publica con esa zona difuminada.
 - Las imágenes image1.jpeg, image2.jpeg, image14.jpeg y los iconos WDP/image9/image10 tienen equivalentes funcionales en los recursos ya publicados; evitar duplicados.
+
+
+
+### MAN-SRC-011-O — actualización de cobertura Parte III (2026-12-02)
+
+Esta actualización complementa los registros históricos MAN-SRC-011-I/J/L/M/N. No elimina hallazgos previos: actualiza el estado de cobertura con evidencia de implementaciones posteriores.
+
+| Fuente / requisito | Destino web actual | Estado actualizado | Evidencia y pendiente |
+|---|---|---|---|
+| Parte III §9 / PDF p.30 — inspección interior, componentes, pertenencias y evidencia fotográfica | M3 §5 y sección de inspección interior | **Implementado en texto** | MAN-UX-AUD-032: ocho componentes, pertenencias y evidencia fotográfica. QA navegador pendiente. |
+| Parte III §10–11 / PDF p.31 — inspección exterior y registro de anomalías | M3 sección de inspección exterior | **Implementado con revisión estática** | MAN-UX-AUD-033; QA responsive/teclado real pendiente. |
+| Parte III §12–18 / PDF p.31–32 — inicio, contacto, comunicación y registro | M3 recepción/procedimiento | **Parcial** | Se incorporó solicitud de documentos y datos de identidad; MAN-UX-RECEPTION-012 añade año/VIN y detención/reporte de discrepancias. Revisar campos de contacto, firma y privacidad sin duplicar formularios. |
+| Parte III identidad — marca/modelo/color/año/placa/VIN y discrepancia documental | M3 §6 | **Implementado en texto** | Commit 45ae8d9702acdcc3108cf758a584823679122126; Pages run 46899989411 SUCCESS. QA navegador pendiente. |
+| Parte III transmisión — neutral/P y freno de estacionamiento | M3 inspección inicial | **Implementado en texto** | Commit 45ae8d9702acdcc3108cf758a584823679122126; se distingue manual/automática. Smart Key permanece pendiente OEM por contradicción de fuente. |
+| Parte III §29–44 — voltaje, baterías y selección de relé | M3 | **Parcial / bloqueado técnicamente** | Se mantiene el hallazgo del término «tacómetro», la lectura de probador como estimación no cuantitativa y ausencia de política de batería completa. No añadir valores ni procedimientos sin revisión técnica/OEM. |
+| Parte III §46–66 — coaxial, fibra, cables comunes y circuitos sensibles | M5/M7 | **Parcial / bloqueado** | La identificación visual/táctil no es concluyente; no intervenir SRS/CAN/LIN/fibra/coaxial por apariencia. image22 de fuente contiene marca de agua Teachoo; no publicar sin derechos y alternativa legítima. |
+| Parte III §4.4 / PDF p.37 — higiene y limpieza durante/después de la instalación | M6 §6.4 | **Implementado** | Se cubren higiene, protección de superficies, orden, residuos y limpieza de entrega; revisión estática registrada. QA visual pendiente. |
+| Parte III §1.1–1.6 — desmontaje, conectores, almacenamiento y reporte de daños | M6 §6.1–6.5 | **Implementación parcial verificada** | MAN-UX-EDT-146 commit 61588526cfedc667cd3fcfbe404b8b47a175eb61: fuerza gradual, manejo de conectores y almacenamiento/reporte. No se añadieron instrucciones eléctricas. QA navegador pendiente. |
+| Parte III §2.1–2.5 — ensamble/tendido de arnés, fijación y calibre | M4 | **Parcial** | MAN-UX-EDT-141 incorpora criterios de tendido/protección y registro. Calibres/colores específicos y puntos de conexión siguen sujetos a documentación y aprobación técnica; no universalizar. |
+| Parte III §2.6–2.8 y caso L200 — relé, pines 30/87/87a/85/86 | M7 | **Bloqueado P0** | Contradicciones 85/86 y 30–86/30–85. Requiere diagrama OEM exacto y aprobación técnica; no editar ni generalizar. |
+
+**Resultado de reconciliación:** la matriz ahora refleja los cambios recientes sin cerrar falsamente las brechas técnicas. Los despliegues Pages no se contabilizan como QA visual real. Se mantienen separados los estados implementado, parcial, bloqueado y QA pendiente.

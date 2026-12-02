@@ -27,3 +27,9 @@ Añadir una actualización fechada a la matriz de trazabilidad de fuentes web, s
 - Referencias a commits y runs verificables.
 - Sin cambios en HTML/CSS/JS/assets.
 - Revisión de coherencia entre matriz, tareas, auditoría y checkpoint.
+
+## Resultado
+- Actualización añadida al final de la matriz; el contenido histórico se conserva íntegro.
+- Estados de M3/M4/M5/M6/M7 alineados con commits y auditorías existentes.
+- Bloqueos OEM, derechos y QA navegador permanecen visibles y no se declaran resueltos.
+- Sin cambios funcionales en el sitio.

@@ -828,3 +828,11 @@
 - Code Review favorable. GitHub Pages run 46899989411: build/deploy/report SUCCESS.
 - Estado: implementación y validación estática completadas. QA visual responsive/teclado/lector de pantalla real pendiente; no se declara cerrado el lote UX.
 - Siguiente: continuar auditorías P1/P2 no bloqueadas; mantener Smart Key, diagramas OEM y QR pendientes de sus validaciones externas.
+
+### MAN-CP-MAN-SRC-011-O-CLOSE — matriz de trazabilidad sincronizada
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit de inicio: cfb582b30dc6f5f3162ed7288460080e8be8d453.
+- Se actualiza la matriz Parte III para M3/M4/M5/M6/M7 con estados verificables. M3 recepción: commit 45ae8d9702acdcc3108cf758a584823679122126, Pages run 46899989411 SUCCESS. M6 desmontaje: commit 61588526cfedc667cd3fcfbe404b8b47a175eb61. Higiene/limpieza M6 §6.4 marcada implementada.
+- Se mantienen explícitos bloqueos OEM para Smart Key, relés 85/86/L200, batería y mediciones; derechos pendientes para image22 coaxial/fibra; QA visual real pendiente.
+- Comparación documental: matriz anterior conservada íntegra como prefijo; sin cambios de código/assets.
+- Tarea MAN-SRC-011-O completada. Próxima prioridad: continuar auditoría de trazabilidad de Partes IV–VI y mantener los bloqueos P0 separados de la implementación editorial.
+- Commit de actualización: se registra en el checkpoint documental de cierre siguiente.

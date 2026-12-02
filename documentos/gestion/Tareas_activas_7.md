@@ -280,3 +280,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldo exacto:** `Matriz_trazabilidad_fuentes_web.md` blob `4bf5d928dc99d0d0abe14e5614a0dab00218d512`.
 - **Restricciones:** conservar entradas históricas; no marcar cobertura completa por similitud temática; no cambiar pinouts, relés, voltajes, Smart Key ni instrucciones dependientes de OEM. Mantener separados implementación estática y QA visual real.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX082.md`.
+
+### Resultado MAN-SRC-011-O — matriz sincronizada
+- Se añade actualización fechada de Parte III para M3/M4/M5/M6/M7, con estados implementado, parcial y bloqueado.
+- Se reflejan los commits de recepción M3 y desmontaje M6; la higiene M6 §6.4 se marca implementada.
+- Se conservan bloqueos de batería/mediciones, coaxial/fibra con derechos pendientes, Smart Key y relés 85/86/L200 por revisión OEM.
+- No se borran ni reescriben hallazgos históricos. Sin cambios de código/assets.
+- **Estado:** actualización documental completada; comparación de prefijo íntegro PASS.
