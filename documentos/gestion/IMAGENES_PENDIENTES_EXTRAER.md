@@ -3,7 +3,7 @@
 **Proyecto:** Manual  
 **Rama de trabajo:** `redesign/manual-ux-2026-11-30`  
 **Última revisión de fuentes:** 2026-12-02  
-**Workflow de extracción deduplicada:** [GitHub Actions #25 — SUCCESS](https://github.com/infogpstech/Manual/actions/runs/46877648153) · [artefacto fuentes-extraidas](https://github.com/infogpstech/Manual/actions/runs/46877648153/artifacts/15602221680)
+**Workflow de extracción deduplicada:** [GitHub Actions #28 — SUCCESS](https://github.com/infogpstech/Manual/actions/runs/46878467272) · [artefacto fuentes-extraidas](https://github.com/infogpstech/Manual/actions/runs/46878467272/artifacts/15601103219)
 
 ## Resultado de la extracción automática
 
@@ -43,7 +43,7 @@ Las seis coincidencias entre formatos son:
 
 **Decisión:** conservar como referencia principal el medio original del DOCX y no volver a guardar una segunda copia desde el PDF. Las 45 repeticiones internas del PDF también deben apuntar a una sola copia física. El artefacto #25 confirma 251 archivos PDF guardados y 51 referencias de reutilización, con cero duplicados visuales restantes entre el directorio PDF y los medios Word. El inventario conserva una fila por aparición para no perder la página ni el contexto donde se utiliza. El pipeline mantiene los 214 medios raster de Word originales, incluidos sus 26 duplicados internos, porque otras etapas del proyecto usan sus nombres imageN; el script local, en cambio, genera una salida consolidada sin duplicar físicamente esos archivos.
 
-Las 26 repeticiones internas de los DOCX corresponden a archivos de medios duplicados dentro de las propias fuentes Word. Se mantienen intactos los documentos originales; el extractor local las consolida en su salida y registra cada aparición como `DUPLICADO_REUTILIZADO`.
+Las repeticiones internas de los DOCX corresponden a archivos de medios duplicados dentro de las propias fuentes Word. Se mantienen intactos los documentos originales y los medios de trabajo del pipeline para no romper referencias `imageN`; el inventario las marca como `DUPLICADO_REUTILIZADO`. El extractor local las consolida físicamente en su carpeta de salida.
 
 > Las 24 páginas completas renderizadas del PDF son capturas de página para contexto, no imágenes independientes extraídas. No se cuentan como duplicados de las figuras individuales.
 
