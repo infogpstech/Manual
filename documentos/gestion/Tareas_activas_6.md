@@ -1,5 +1,13 @@
 
 
+### Resultado MAN-UX-RECEPTION-IMG-009F — formato de orden de trabajo
+- **Estado:** integración estática completada; QA visual/legibilidad móvil pendiente.
+- **Fuente:** image12/image13 duplicadas exactamente; se publica una sola copia optimizada WebP.
+- **Ubicación:** M3 §4, después del procedimiento de recepción y antes de §5.
+- **Pruebas:** hash fuente, WebP <250 KB, comparación inversa HTML/CSS, IDs únicos, alt y referencia única.
+- **Pendiente:** comprobar legibilidad de campos pequeños en móvil; continuar inventario de otras partes y resolver multímetro con licencia.
+
+
 ### Resultado MAN-UX-RECEPTION-IMG-009E — image18/image21 vectoriales
 - **Estado:** conversión e integración estática completadas; QA visual desplegado pendiente.
 - **image18 WMF:** fotos de giro de llave y testigos de tablero.

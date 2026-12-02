@@ -1,3 +1,12 @@
+### MAN-CP-UX-RECEPTION-IMG-009F — formato de orden de trabajo integrado
+- Fecha: 2026-12-02. GitHub Actions run: 46796496850.
+- Parte II image12.png e image13.png son duplicados exactos (1294×1112; SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8); se utiliza una sola copia.
+- Se publica m3_formato_orden_trabajo_recepcion.webp (1200×1031; 127448 bytes; SHA-256 5db7b2a40fe21809ecd3cadb461a4f0cd9d618f5828f754e72295a36eda60bb7).
+- Se inserta después de la infografía de recepción en M3 §4 y antes del protocolo de inspección visual interior §5.
+- El alt describe el formato y sus campos; CSS dedicado con ancho fluido y máximo 760px.
+- Comparación inversa HTML/CSS exacta; IDs únicos; referencia única; infografías previas preservadas.
+- Pendiente: QA visual desplegado móvil/escritorio y revisión de legibilidad de campos pequeños.
+
 ### MAN-CP-UX-RECEPTION-IMG-009F-START — auditoría de formato de orden de trabajo
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. Commit base: 9efb21c8135b816c19e2a03379eaaafc2a365b81.
 - Parte II image12.png e image13.png son duplicados exactos (1294×1112; SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8). El contenido es un formato anotado de orden de trabajo para recepción del vehículo.

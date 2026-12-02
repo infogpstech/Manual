@@ -1,4 +1,11 @@
 
+### MAN-UX-RECEPTION-IMG-009F — formato de orden de trabajo
+- Parte II image12.png e image13.png son duplicados exactos de 1294×1112, SHA-256 97e8f40d7ff0be8aa553656f4145e8e87608e668c43591ab0e348457a64d68e8; se integra una sola copia.
+- El formato anotado muestra número de orden, datos de instalación/cliente/vehículo, servicio, herramientas, funcionalidades, estado del vehículo, firmas y observaciones.
+- Se publica m3_formato_orden_trabajo_recepcion.webp (1200×1031; 127448 bytes; SHA-256 5db7b2a40fe21809ecd3cadb461a4f0cd9d618f5828f754e72295a36eda60bb7) después de la infografía de recepción en M3 §4 y antes de §5.
+- Respaldo M3: blob 2b5a82f0154bb3a72f25bd380082306e5fe453c5; CSS: blob 2a91a4a187ed7b7d0c5e4846366860bbdf28e589.
+- Comparación inversa exacta HTML/CSS, IDs únicos, alt y referencia únicos; recursos previos preservados. QA legibilidad móvil pendiente.
+
 ### MAN-UX-RECEPTION-IMG-009E — conversión WMF/EMF
 - Parte II image18.wmf (SHA-256 eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52) contiene dos fotografías: giro de llave y tablero con testigos. image21.emf (SHA-256 5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540) muestra operación de palanca manual.
 - Se convierten con LibreOffice Draw a PDF, rasterizan con PyMuPDF y se recortan únicamente márgenes blancos. Se generan WebP optimizados e insertan en M3 §6 en grid complementario.

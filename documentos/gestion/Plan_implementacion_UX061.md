@@ -1,3 +1,6 @@
+
+## Resultado de implementación
+Se integra una sola copia de image12/image13, duplicadas exactamente, como WebP optimizado en M3 §4. La comparación inversa HTML/CSS, IDs, alt, referencia y tamaño pasan. Pendiente QA de legibilidad de campos pequeños en móvil.
 # Plan UX061 — integrar formato de orden de trabajo en M3 §4
 
 **Tarea:** MAN-UX-RECEPTION-IMG-009F  

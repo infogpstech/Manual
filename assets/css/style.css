@@ -136,3 +136,7 @@
 .img-grid-ignition .img-container{margin:0;width:100%;max-width:none}
 .img-grid-ignition img{width:100%;max-height:360px;object-fit:contain}
 @media(max-width:700px){.img-grid-ignition{grid-template-columns:1fr;gap:12px}.img-grid-ignition img{max-height:none}}
+
+
+/* MAN-UX-RECEPTION-IMG-009F — formato anotado de orden de trabajo */
+.img-container.img-formato-orden-trabajo img{display:block;width:100%;max-width:760px;max-height:none;height:auto;object-fit:contain;margin:0 auto}
