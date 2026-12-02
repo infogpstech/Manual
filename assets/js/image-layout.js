@@ -1,27 +1,71 @@
 document.addEventListener("DOMContentLoaded", () => {
   const parents = document.querySelectorAll(".panel, .text-block");
-  parents.forEach(parent => {
+
+  const readImageRatio = image => new Promise(resolve => {
+    const read = () => {
+      if (image.naturalWidth > 0 && image.naturalHeight > 0) {
+        resolve(image.naturalWidth / image.naturalHeight);
+      } else {
+        resolve(null);
+      }
+    };
+
+    if (image.complete) {
+      read();
+      return;
+    }
+
+    image.addEventListener("load", read, { once: true });
+    image.addEventListener("error", () => resolve(null), { once: true });
+  });
+
+  parents.forEach(async parent => {
     const children = Array.from(parent.children);
     let index = 0;
+
     while (index < children.length) {
-      if (!children[index].classList.contains("img-container")) { index++; continue; }
+      if (!children[index].classList.contains("img-container")) {
+        index++;
+        continue;
+      }
+
       const group = [];
       while (index < children.length && children[index].classList.contains("img-container")) {
         group.push(children[index]);
         index++;
       }
-      if (group.length === 1) {
-        group[0].classList.add("figure-float", (parent.dataset.figureSide || "left") === "left" ? "figure-float-left" : "figure-float-right");
-        parent.dataset.figureSide = parent.dataset.figureSide === "left" ? "right" : "left";
-      } else {
+
+      if (group.length > 1) {
         const sequence = document.createElement("div");
         sequence.className = "image-sequence";
         group[0].before(sequence);
         group.forEach(figure => {
+          figure.classList.remove("figure-float", "figure-float-left", "figure-float-right", "figure-block-horizontal", "figure-block-unknown");
           figure.classList.add("figure-sequence-item");
+          figure.dataset.imageLayoutProcessed = "true";
           sequence.appendChild(figure);
         });
+        continue;
       }
+
+      const figure = group[0];
+      if (figure.dataset.imageLayoutProcessed === "true") continue;
+
+      const image = figure.querySelector("img");
+      const ratio = image ? await readImageRatio(image) : null;
+      figure.classList.remove("figure-float", "figure-float-left", "figure-float-right", "figure-block-horizontal", "figure-block-unknown");
+
+      if (ratio !== null && ratio < 1.25) {
+        const side = parent.dataset.figureSide || "left";
+        figure.classList.add("figure-float", side === "left" ? "figure-float-left" : "figure-float-right");
+        parent.dataset.figureSide = side === "left" ? "right" : "left";
+      } else if (ratio !== null) {
+        figure.classList.add("figure-block-horizontal");
+      } else {
+        figure.classList.add("figure-block-unknown");
+      }
+
+      figure.dataset.imageLayoutProcessed = "true";
     }
   });
 });
