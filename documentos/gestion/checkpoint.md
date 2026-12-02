@@ -1730,3 +1730,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS-LOG
 - Fecha: 2026-12-02. Registro de las dos excepciones de formularios M3 añadido a documentos/gestion/Tareas_activas_9.md; commit 68a634db77fa4e004313a609df3a6808e3569dbe.
 - Se mantiene pendiente la comparación visual para decidir si los dos documentos son redundantes o complementarios.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M3-FORMS-AUDIT
+- Fecha: 2026-12-02. Auditoría de los dos formularios de §3.1.2 registrada en Auditoría.md; commit 1e19b55a0c71b12ca22bc0dd042f1af8af1556ba.
+- Se confirma diferencia funcional por los textos alternativos, pero no identidad visual. Se conservan los dos archivos.
