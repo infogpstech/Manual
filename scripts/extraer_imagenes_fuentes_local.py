@@ -24,6 +24,7 @@ import xml.etree.ElementTree as ET
 # Se replica el mismo bypass del extractor/mapeador del repositorio para poder leerlos.
 zipfile.ZipExtFile._update_crc = lambda self, data: None
 from pathlib import Path
+from PIL import Image
 
 try:
     import pymupdf
