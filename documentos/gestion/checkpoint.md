@@ -1506,3 +1506,9 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de changelog registrado: `0b86de9d604974a412badd1eb7c590a0cc0783ff`.
 - La tarea queda en espera de fuente oficial/contexto técnico; no se publica terminología inferida.
+
+
+### MAN-CP-MAN-WARN-CLASS-002-ALT
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit de tareas registrado: `fa6f41fdd3f85d99d29c26dab02ed7229085e193`.
+- Revisión estática de alt: todas las etiquetas vacías corresponden a iconos decorativos de advertencia; variantes amarilla/roja distintas, sin duplicación.
