@@ -410,3 +410,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Criterios de aceptación:** instrucciones verificadas por variante; fuentes oficiales; pasos de conexión reproducibles; advertir que borrar DTC no repara la falla ni debe hacerse antes de registrar datos; no proponer puentes ni secuencias de autodiagnóstico específicas sin fuente del vehículo.
 
 **Nota de numeración:** el usuario proporcionó los puntos 1–6 y 8–9; no se creó un punto 7 inexistente. Son ocho tareas nuevas registradas.
+
+
+### Actualización MAN-SRC-011-P — comprobación de persistencia (2026-12-02)
+- **Estado:** revisión cruzada dirigida actualizada; auditoría exhaustiva abierta.
+- M2/M4/M7/M9 cotejados contra matriz K. M7 mantiene la prueba invasiva de ignición en líneas 367–370; configuración de relé/L200 2025 en 120–139; método de motocicleta en 168–180; y afirmación no validada sobre «el más seguro en carretera» para corte de arranque.
+- M9 conserva criterios generales de factibilidad/suspensión, sin listado de modelos. M2/M4 no contienen política de privacidad/consentimiento de audio.
+- No se modifica código ni contenido técnico. Se mantiene P0 y bloqueos OEM; solicitar diagrama por modelo/año/versión/mercado y aprobación técnica.
