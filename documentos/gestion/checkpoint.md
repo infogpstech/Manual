@@ -1891,3 +1891,11 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M4-M7-CHANGELOG
 - Fecha: 2026-12-02. Changelog M4–M7 actualizado; commit d16d544da5452aa7d9a40d5872462585807fec0d.
 - Se registran corrección M4, mockups M4–M7 y auditorías estructurales; comparación de imágenes y QA navegador pendientes.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M8-M10-AUDIT
+- Fecha: 2026-12-02. Auditoría M8–M10 registrada; commit cf63499126ebe9970d710f57b2d876aa767ad70d.
+- M8: 9 encabezados/1 imagen; icono decorativo.
+- M9: 4 encabezados/1 imagen; icono decorativo; «Caso 1» parece incompleto, pendiente de confirmar.
+- M10: 4 encabezados/0 imágenes; detectados dos H3 redundantes con títulos de acordeón (glosario y control documental).
