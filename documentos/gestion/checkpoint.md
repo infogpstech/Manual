@@ -1,13 +1,5 @@
 
 
-### MAN-CP-UX-AUD-162 — integridad de archivos de tareas
-- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Base: b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
-- Tareas_activas_4.md restaurado desde blob original 9a1c9e135ae2235c9ea2848aee6f2c21c946d00e (9,827 caracteres).
-- Tareas_activas_3.md normalizado a 6,096 caracteres, con MAN-UX-EDT-141/142 una sola vez.
-- Nuevos archivos: Tareas_activas_5.md (5,382 caracteres) y Tareas_activas_6.md (4,274 caracteres) para UX038–UX041.
-- Duplicados eliminados; registros preservados. Sin cambios HTML.
-
-
 ### MAN-CP-UX-AUD-163 — build Pages M6
 - GitHub Pages run 46744136947: build/deploy SUCCESS para commit 61588526cfedc667cd3fcfbe404b8b47a175eb61.
 - M6: corrección de desmontaje y acordeón de almacenamiento desplegados correctamente.
@@ -274,3 +266,12 @@
 - Comparación inversa PASS; 16 IDs únicos, 0 duplicados; HTML balanceado; Code Review estático 0/0/0.
 - MAN-UX-AUD-032 completada en texto. La infografía image17 y QA responsive/teclado real permanecen pendientes; Beta no se ejecuta.
 - Siguiente: MAN-UX-AUD-033, completar inspección física exterior con PDF p.31.
+
+
+### MAN-CP-UX-AUD-033-START — inicio de ampliación de inspección exterior M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base: 685729376417e99d3c0480254b7151b67035be3b.
+- Se coteja Manual Borrador.pdf p.31 §10.2 con M3 §8. Las vistas frontal/trasera ya están publicadas; la descripción actual omite varios componentes concretos de la fuente.
+- Alcance: ampliar la lista existente con parabrisas delantero/trasero, VIN, faros antiniebla, defensas, guardafangos, copas, esquinas, paneles y luces de freno/reversa; conservar imágenes y registro en orden.
+- MAN-UX-AUD-033 existente se actualiza; no se crea ID duplicado. Respaldo exacto creado en documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-033/modulos__modulo3.html.
+- Plan UX046 y auditoría registrados. Sin cambios de código en este commit.
+- Siguiente: completar la lista exterior y verificar contra la fuente y el respaldo.

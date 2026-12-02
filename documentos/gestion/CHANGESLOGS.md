@@ -735,3 +735,5 @@
 | 2026-12-01 | modulos/modulo3.html, Auditoría.md, Tareas_activas_4.md, Tareas_activas_6.md, Plan_implementacion_UX045.md, checkpoint.md | MAN-UX-AUD-032 | Se añade sección 5 de inspección visual interior con ocho componentes, pertenencias visibles y evidencia fotográfica; se restituye la numeración principal 1–9. Comparación inversa y Code Review PASS. |
 
 | 2026-12-01 | checkpoint.md, Tareas_activas_4.md, CHANGESLOGS.md | MAN-CP-UX-AUD-032-CLOSE | Se registra el commit funcional 2c09b2017ddecc950294b3242c3007425c124196 y se mantiene checkpoint.md en 30 registros recientes. |
+
+| 2026-12-01 | modulos/modulo3.html, documentos/gestion/respaldo/2026-12-01_MAN-UX-AUD-033/, Auditoría.md, Tareas_activas_4.md, Plan_implementacion_UX046.md, checkpoint.md | MAN-CP-UX-AUD-033-START / MAN-UX-AUD-033 | Inicio auditado de ampliación de inspección física exterior según PDF p.31; se confirma cobertura parcial y se crea respaldo exacto. Sin cambios HTML en este commit. |

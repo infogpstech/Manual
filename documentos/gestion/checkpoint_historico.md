@@ -1963,3 +1963,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - No se añadió recomendación de desconectar batería ni procedimiento eléctrico. Pages y navegador real pendientes.
 
 
+
+
+## Checkpoints trasladados por límite de 30 registros
+
+### MAN-CP-UX-AUD-162 — integridad de archivos de tareas
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Base: b059ea0bcc2106bfc318d85a73fd99bde8a0d518.
+- Tareas_activas_4.md restaurado desde blob original 9a1c9e135ae2235c9ea2848aee6f2c21c946d00e (9,827 caracteres).
+- Tareas_activas_3.md normalizado a 6,096 caracteres, con MAN-UX-EDT-141/142 una sola vez.
+- Nuevos archivos: Tareas_activas_5.md (5,382 caracteres) y Tareas_activas_6.md (4,274 caracteres) para UX038–UX041.
+- Duplicados eliminados; registros preservados. Sin cambios HTML.
+
+

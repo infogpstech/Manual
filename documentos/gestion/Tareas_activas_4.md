@@ -103,9 +103,10 @@ Continúa Tareas_activas.md, Tareas_activas_2.md y Tareas_activas_3.md. Esta con
 
 
 ## MAN-UX-AUD-033 — completar inspección física exterior
-- Fuente: `Modulo 1.pdf`, página impresa 31, sección 10.2 e infografía.
-- M3 incluye carrocería, faros, retrovisores, insignias y llantas, pero no explicita revisión de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con rayones/golpes y luces de freno/reversa.
-- Completar lista exterior y registro en orden de trabajo, después de cotejar con la fuente primaria completa. Sin cambios funcionales en auditoría.
+- Fuente primaria: Manual Borrador.pdf, página impresa 31, sección 10.2 e infografía.
+- M3 ya contiene las vistas frontal/trasera y una descripción general de carrocería, faros, retrovisores, insignias y llantas. Faltan criterios explícitos de parabrisas delantero/trasero, VIN, defensas, guardafangos, copas, esquinas, paneles con rayones/golpes y luces de freno/reversa.
+- Alcance: ampliar la lista existente en la sección 8, junto a las imágenes exteriores, sin duplicar la descripción general. Registrar los detalles en la orden de trabajo.
+- Estado: auditada y respaldada; implementación pendiente.
 
 
 ## MAN-UX-AUD-034 — recuperar protocolo de higiene y limpieza

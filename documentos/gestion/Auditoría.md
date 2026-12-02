@@ -2725,3 +2725,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - Comparación inversa contra el respaldo exacto: PASS; retirar la sección y revertir los cuatro pares de ordinales restaura M3 byte por byte.
 - Pruebas estáticas: 8 componentes presentes; pertenencias y evidencia fotográfica presentes; 16 IDs únicos, 0 duplicados; encabezados h2 1–9; HTML balanceado (131/131); Code Review 0 blocking, 0 non-blocking, 0 nitpicks.
 - No se incorpora la infografía image17 por derechos no confirmados y ausencia de transferencia binaria verificable. No se modifican otros assets, CSS o JS. QA real de navegador pendiente.
+
+
+### MAN-UX-AUD-033 — cotejo de inspección física exterior M3
+- Archivo: modulos/modulo3.html, sección 8 «Inspección Física del Exterior del Vehículo», junto a los assets m1_inspeccion_de_vehiculo_21.png y _22.png.
+- Fuente primaria: Manual Borrador.pdf, página impresa 31, sección 10.2 e infografía.
+- Contenido ya presente: revisión general de carrocería por abolladuras/rayones/piezas faltantes; verificación general de faros delanteros/traseros; retrovisores, insignias y llantas incluida la de repuesto; registro de detalles en orden.
+- Omisiones: parabrisas delantero y trasero, VIN, faros antiniebla, defensas delantera/trasera, guardafangos, copas, esquinas del vehículo, inspección de cada panel por rayones/golpes y verificación de luces de freno y reversa.
+- Decisión: ampliar el bloque existente a una lista verificable junto a las imágenes frontales y posteriores. No crear ni mover imágenes; las vistas ya están presentes y describen los componentes de carrocería.
+- Riesgo: no convertir la inspección visual en diagnóstico mecánico ni añadir pruebas fuera de la fuente.
