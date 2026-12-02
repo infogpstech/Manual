@@ -1524,3 +1524,12 @@
 - Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
 - Commit de changelog registrado: `f72a865dce106da9812c51c02de20cafb9a6c70b`.
 - Se registra el resultado estático de accesibilidad sin declarar QA de navegador.
+
+
+### MAN-CP-MAN-UX-PARTV-QR-010-MARKUP-FIX
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional: `9377bb99421f03d5d6035aac343d96128d0ea430`.
+- M7: corregido el bloque del video de identificación de líneas/Sleep Mode. Se cerró el párrafo anterior antes del reproductor, se eliminó el contenedor duplicado y se dejó una sola tarjeta de video con su texto introductorio.
+- Se conserva el mismo ID de YouTube, título, dominio youtube-nocookie, carga diferida y CSS 16:9; no se modifica el contenido técnico ni los otros tres reproductores.
+- Motivo: el marcado anterior contenía un div dentro de un párrafo y dos contenedores anidados de video, estructura HTML inválida que podía alterar el flujo visual.
+- QA estática inicial: fragmento corregido y estructura local coherente; falta ejecutar validación integral del HTML y QA visual de navegador real. No se afirma disponibilidad ni reproducción del video.
