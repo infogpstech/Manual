@@ -2325,3 +2325,9 @@
 ### MAN-CP-MAN-UX-IMG-074-RECORD
 - Se actualizó `documentos/gestion/CHANGESLOGS.md` con resultados de implementación y verificación. Commit: `a34f5feb078c92fd9730da44a588e322bd897184`.
 - Checkpoint registrado inmediatamente después de ese commit.
+
+
+### MAN-CP-MAN-UX-IMG-074-TASK-SYNC
+- Se sincroniza el estado principal de MAN-UX-IMG-074 en `Tareas_activas_10.md`: implementación y QA estática completadas; QA de navegador pendiente.
+- Próxima acción técnica: búsqueda global de referencias al WebP para decidir si puede retirarse físicamente sin romper otros usos.
+- Commit: `e17768580d417835c0553a03a11d55aece4594f7`.
