@@ -3882,3 +3882,14 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Tablas:** los TXT extraídos de Partes II–VI no contienen bloques `[TABLA]` y el mapa no ubica imágenes dentro de tablas nativas. Sí se identifican figuras rasterizadas tabulares: Parte V image15–16 (fusibles Ford Territory 2025) y Parte VI image24–25 (conector/pines y micrófono). No recrear ni publicar sus valores sin validación OEM.
 - **Decisión:** no se agregan imágenes ni se modifica HTML/CSS. La matriz `Matriz_imagenes_Partes_II_III_IV_VI.md` registra el detalle de grupos y decisiones.
 - **Pendiente:** derechos/licencias, validación OEM, extracción/revisión de tablas rasterizadas y QA responsive real. La auditoría visual contextual no equivale a aprobación técnica.
+
+
+## MAN-UX-IMG-GAPS-001 — auditoría visual de M1/M6/M8/M9/M10 (2026-12-02)
+- **M1:** solo icono de advertencia; no hay ilustración contextual GNSS/CAN adecuada en el corpus revisado.
+- **M6:** sin figura contextual previa. Se reutilizó el asset ya publicado `m2_prevencion_de_corto_circuito_11.png` bajo M6 §6.1, con alt descriptivo. Respaldo M6 blob `3bdb9289348d85b46fd73d4b9b6a372ae968165e`; commit funcional `3664380d8038fb174ebd91bc4fab4c02cae70315`.
+- **M8:** contiene una tabla HTML de fallas comunes, pero no imágenes descriptivas. Parte VII image20–23 son candidatos de fusibles; no se integran sin validar derechos, valores y compatibilidad con las indicaciones OEM.
+- **M9:** solo icono de advertencia; no se encontró iconografía genérica autorizada para las categorías propuestas.
+- **M10:** sin figuras; no se encontraron recursos OEM válidos para IBS, gestión energética o IPDM E/R. Se mantiene bloqueo por marca/modelo/año/versión/mercado.
+- **QA estática M6:** PASS; una referencia de imagen nueva, clase `.img-container`, div 19/19, IDs únicos y comparación exacta del cambio preparado. CSS y assets sin modificaciones.
+- **Decisión:** una integración segura por reutilización; no se crean archivos ni se publican imágenes de origen/licencia inciertos.
+- **Pendiente:** derechos y exactitud de image20–23, ilustraciones originales/licenciadas para M1/M9 y fuentes OEM para M10; QA visual responsive en navegador real.
