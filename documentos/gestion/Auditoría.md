@@ -4168,3 +4168,22 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Candidato de similitud visual:** `m7_sleep_mode_locks.png` y `m7_sleep_mode_locks.webp` comparten base nominal y podrían ser exportaciones del mismo recurso. No se confirma identidad ni diferencia de brillo sin inspeccionar ambos binarios. Mantener los dos archivos y las referencias hasta cotejo visual y comprobación de dependencias.
 - **Títulos genéricos de galería:** no detectados.
 - **Alcance:** barrido estructural; mapa imagen→paso, comparación de recursos y QA navegador pendientes.
+
+
+
+## 2026-12-02 — MAN-UX-EDITORIAL-001: auditoría estructural M8–M10
+### M8 — Configuración y diagnóstico
+- Inventario: 9 encabezados y 1 imagen.
+- Sin títulos duplicados ni encabezados genéricos de galería detectados.
+- El único alt vacío pertenece a `warning_icon1.png` con clase `.warning-icon` dentro de una advertencia; se conserva como icono decorativo.
+- El contenido incluye una tabla de fallas con verificaciones iniciales seguras; el mockup debe conservar su legibilidad y ancho adaptable.
+### M9 — Casos especiales
+- Inventario: 4 encabezados y 1 imagen.
+- Sin títulos duplicados ni encabezados genéricos de galería detectados.
+- El alt vacío corresponde al icono decorativo `warning_icon1.png` en el aviso de alto voltaje.
+- La sección «Experiencia de Campo y Casos Reales» contiene el encabezado «Caso 1» sin imagen asociada en el bloque visible; no se modifica hasta confirmar si el caso está incompleto o se desarrolla solo en texto.
+### M10 — Fabricantes
+- Inventario: 4 encabezados y 0 imágenes.
+- **Redundancia detectada:** acordeón «10.4. Glosario de Términos y Conceptos Claves» seguido por H3 «10.4.1. Términos y Conceptos Claves»; y acordeón «10.5. Control documental y versiones» seguido por H3 «10.5.1. Control documental». Los H3 repiten el título inmediato del acordeón.
+- **Acción:** retirar los dos H3 redundantes y conservar el contenido, IDs no afectados (los H3 no tienen ID).
+- La ausencia de imágenes se registra como condición actual, no como defecto: el módulo es principalmente textual y contiene tablas/definiciones.
