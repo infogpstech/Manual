@@ -2916,3 +2916,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 ### MAN-UX-IMG-MATRIX-004C-RETRY4 — persistencia del resultado de integración
 - Run 46791315608: extracción y paso de integración completados, pero revisión del script confirmó que faltaba el bloque git commit/push; los archivos generados solo permanecían en el runner efímero. No se declara publicación hasta comprobar el commit en GitHub.
 - Se añade commit/push explícito a la rama de trabajo con los archivos del alcance y los registros de continuidad. El token del workflow dispone de contents: write.
+
+
+### MAN-UX-IMG-MATRIX-004C-CLOSE — commit funcional y verificación GitHub
+- Commit funcional: b92122d4f21f9e8a18b24aae8fb183c7765a3a4e. Run GitHub Actions 46791508512: SUCCESS, incluidos extracción, integración y upload-artifact.
+- Asset WebP presente en GitHub: blob 1d18362f106989747527ef2bc2da527ad0391a1b. M3 contiene una única referencia y alt text descriptivo.
+- Commit contiene exactamente M3 (+3 líneas), CSS (+4 líneas), WebP nuevo y los registros de auditoría/gestión/plan/checkpoint. Comparación inversa exacta registrada por el script; no se alteró el texto ni la lista fuente.
+- Comparación rama vs main: 968 ahead / 1 behind; rama base protegida sin escrituras.
+- Estado: implementación visual completada; despliegue Pages y QA real móvil/escritorio pendientes.

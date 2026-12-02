@@ -799,3 +799,5 @@
 | 2026-12-02 | scripts/integrar_infografia_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY3 | Se corrige la reconstrucción inversa para usar un salto de línea real y evitar duplicados en reejecuciones. El run anterior no alteró M3/CSS. |
 
 | 2026-12-02 | scripts/integrar_infografia_m3.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX056.md | MAN-UX-IMG-MATRIX-004C-RETRY4 | Se añade commit/push no forzado al flujo de integración para persistir el WebP, M3, CSS y registros de continuidad en la rama de trabajo. |
+
+| 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX056.md, CHANGESLOGS.md | MAN-CP-UX-IMG-MATRIX-004C-CLOSE | Se registra el commit funcional b92122d4f21f9e8a18b24aae8fb183c7765a3a4e y GitHub Actions SUCCESS; se confirma asset y referencia única en M3. Pages/QA visual pendientes. |

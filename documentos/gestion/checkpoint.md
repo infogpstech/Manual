@@ -1,3 +1,13 @@
+### MAN-CP-UX-IMG-MATRIX-004C-CLOSE — commit funcional confirmado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: b92122d4f21f9e8a18b24aae8fb183c7765a3a4e.
+- GitHub Actions run 46791508512: SUCCESS (extracción, integración, artifact upload).
+- Se publica assets/images/m3_aseguramiento_area_trabajo.webp y se integra en M3 tras «Verificaciones previas del área de trabajo».
+- M3/CSS, WebP, auditoría, tareas, changelog, plan y checkpoint quedaron incluidos en el commit funcional.
+- Confirmación GitHub: asset existe (blob 1d18362f106989747527ef2bc2da527ad0391a1b), una referencia en M3 y alt descriptivo presente.
+- Comparación contra main: rama de trabajo 968 commits adelante y 1 detrás; main no se modificó.
+- Siguiente: confirmar GitHub Pages SUCCESS para este contenido, revisar el recurso desplegado en móvil/escritorio y continuar con identidad image17, multímetro autorizado y resto de matriz visual.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004C — infografía de aseguramiento publicada en M3
 - Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
 - GitHub Actions run de extracción: 46790304439; run de integración: 46791508512.
