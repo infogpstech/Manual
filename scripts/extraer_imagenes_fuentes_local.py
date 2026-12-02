@@ -128,8 +128,15 @@ def extract_pdf(path: Path, out: Path, rows, seen):
             continue
 
         for index, (xref, (data, ext)) in enumerate(sorted(found.items()), 1):
-            target = write_media(folder, f"p{pidx:03d}_img{index:02d}_xref{xref}.{ext}", data)
-            add_row(rows, path.name, "PDF_IMAGEN", pidx, "", context, target, "EXTRAIDA")
+            key = visual_sha(data)
+            if key in seen:
+                target = seen[key]
+                state = "DUPLICADO_REUTILIZADO"
+            else:
+                target = write_media(folder, f"p{pidx:03d}_img{index:02d}_xref{xref}.{ext}", data)
+                seen[key] = target
+                state = "EXTRAIDA_UNICA"
+            add_row(rows, path.name, "PDF_IMAGEN", pidx, "", context, target, state)
 
 
 def docx_contexts(archive: zipfile.ZipFile):
