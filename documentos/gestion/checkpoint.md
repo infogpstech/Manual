@@ -1636,3 +1636,12 @@
 - Mockup WeasyPrint escritorio/móvil: asociación figura/leyenda PASS; no equivale a QA de navegador. Chromium headless no terminó por timeout/errores zygote/DBus.
 - Revisión estática MAN-UX-NAV-INDEX-001: sidebar desktop/drawer móvil y comportamiento ARIA/teclado consistentes; M3 tiene un solo acordeón y 11 encabezados indexables.
 - No se modifica main. La aceptación visual real permanece pendiente.
+
+
+### MAN-CP-MAN-UX100-RESTORE-CLOSE
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit que restaura el cambio y todos sus registros sobre el árbol vigente: 8bd1b4b9ba882d31e1d64487521754d4b0d5c92e.
+- Árbol resultante verificado: 507f137cdb02d9317b20d229ba0f4be42b3c6548.
+- Confirmado en HEAD: image-layout.js contiene la guarda de leyenda; Auditoría.md, CHANGESLOGS.md, Plan_implementacion_UX100.md y Tareas_activas_8.md contienen los registros UX100.
+- El commit previo 9c0a7ce7b0d922f253692e82bd1f93e62b157e38 conservó solo el checkpoint porque se usó un árbol base antiguo; la incidencia se corrigió en 8bd1b4b9ba882d31e1d64487521754d4b0d5c92e.
+- Estado de MAN-UX-IMG-FLOW-003: corrección y pruebas estáticas completadas; QA visual real pendiente. No cerrar hasta disponer de navegador autorizado.
