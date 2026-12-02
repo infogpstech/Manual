@@ -1321,3 +1321,11 @@
 - HEAD inicial verificado: `156381a1f7003c106f5e8ecc5f0c136c3a3b4daa`; checkpoint funcional previo `608a40b25727747738239a4e4a6673da66c3bed8`.
 - Respaldo exacto en memoria: M7 `74e794426bb5c16a39da6c4b5facb50269df5b25`; CSS `e1efe44adac3b36d2bd9802852b71079e64ece43`. Assets confirmados: cierre `3fddedb439eec12475725e66aa8ce292cfea5b01`, apertura `1ef42c5543ada7d9be67a98716709639e3c96e12`.
 - Plan UX097 actualizado antes de implementar.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M7
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- Commit funcional/documental registrado: `4f39e97bffb1c35e64a604a7d22df4771a5e7850`.
+- M7 actualizado con dos iconos inline: cierre en §7.2.1 y apertura en la nota técnica de §7.2.2.
+- El WebP combinado de Sleep Mode se conserva como referencia visual independiente.
+- Solo se añadieron las dos etiquetas img; el texto técnico original permanece sin cambios.
