@@ -1859,3 +1859,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M6-AUDIT
 - Fecha: 2026-12-02. Auditoría M6 registrada; commit be62ad300acd8fdbb693458dad04a583d3245ead.
 - 7 encabezados/2 imágenes; sin títulos duplicados ni galerías genéricas; alt vacío corresponde a icono decorativo en precaución.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M6-MOCKUP
+- Fecha: 2026-12-02. Mockup responsive M6 creado en documentos/gestion/mockups/mockup_editorial_m6.html; commit 1dd10efd3e9ed39e2578132d45724127ead2d25b.
+- Se diferencian desmontaje, desinstalación y reactivación; la advertencia de intervención eléctrica queda destacada. No equivale a QA navegador.
