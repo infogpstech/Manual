@@ -805,3 +805,5 @@
 | 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX056.md, CHANGESLOGS.md | MAN-CP-UX-IMG-MATRIX-004C-CLOSE | Se registra el commit funcional b92122d4f21f9e8a18b24aae8fb183c7765a3a4e y GitHub Actions SUCCESS; se confirma asset y referencia única en M3. Pages/QA visual pendientes. |
 
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_infografia_m3.py, documentos/gestion/Plan_implementacion_UX057.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-IMG-MATRIX-004D-START | Se documenta que Parte II image17 es una infografía distinta de la fotografía existente _17; se planifica su integración independiente en M3 sección 5. |
+
+| 2026-12-02 | checkpoint.md, Auditoría.md, Tareas_activas_6.md, Plan_implementacion_UX057.md, CHANGESLOGS.md | MAN-CP-UX-IMG-MATRIX-004D-CLOSE | Se registra el commit funcional 848b1ab512f16047f9d64874b0239851f23c78a0 y GitHub Actions SUCCESS; image17 queda integrada en M3 sin reemplazar la fotografía preexistente. |

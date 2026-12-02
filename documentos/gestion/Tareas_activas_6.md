@@ -131,3 +131,10 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - **Alcance:** añadir la infografía como nuevo asset M3 sección 5; conservar la fotografía existente.
 - **Respaldo:** M3 blob 76706eae96505d6960956ca0259583ff071d00f6; CSS blob ae70cabb782335060e7dd8def30f897cfd3e06e1.
 - **Plan:** documentos/gestion/Plan_implementacion_UX057.md.
+
+
+### Cierre de integración MAN-UX-IMG-MATRIX-004D
+- **Commit funcional:** 848b1ab512f16047f9d64874b0239851f23c78a0.
+- **Workflow:** 46792208614 SUCCESS.
+- **Resultado:** infografía original image17 publicada en M3 sección 5 como recurso independiente. La fotografía existente _17 se conserva.
+- **Siguiente:** continuar la matriz con el multímetro sin marca de agua/licencia y cotejar recursos restantes. QA Pages responsive/teclado pendiente.

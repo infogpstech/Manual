@@ -2938,3 +2938,10 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - El archivo existente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica de tablero (640×287), por lo que no corresponde a la fuente. Se conserva.
 - La sección M3 §5 ya incluye los tres bloques textuales que resume la infografía; se insertará tras el bloque y antes de §6.
 - Respaldo M3 blob 76706eae96505d6960956ca0259583ff071d00f6; CSS blob ae70cabb782335060e7dd8def30f897cfd3e06e1.
+
+
+### MAN-UX-IMG-MATRIX-004D-CLOSE — cierre funcional de image17
+- Commit funcional 848b1ab512f16047f9d64874b0239851f23c78a0; GitHub Actions 46792208614 SUCCESS.
+- Asset WebP nuevo publicado y referenciado una sola vez en M3 §5. Se mantiene la fotografía m1_inspeccion_de_vehiculo_17.png intacta y separada de la infografía fuente.
+- Comparación inversa exacta, IDs únicos, CSS balanceado, alt descriptivo y hash de fuente verificado por el script.
+- QA de despliegue móvil/escritorio y teclado pendiente.

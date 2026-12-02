@@ -24,3 +24,7 @@ Se recupera image17 original, se coteja su identidad y se publica como WebP inde
 
 ## Aceptación
 Hash fuente verificado, WebP válido <350 KB, comparación inversa HTML/CSS exacta, IDs únicos, alt text, referencia única y recurso existente preservado. QA visual desplegado pendiente.
+
+
+## Cierre de implementación
+Commit funcional 848b1ab512f16047f9d64874b0239851f23c78a0; workflow 46792208614 SUCCESS. La infografía original queda publicada en M3 §5 como WebP independiente. La fotografía _17 existente permanece intacta. QA visual real pendiente.

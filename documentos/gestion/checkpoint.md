@@ -1,3 +1,13 @@
+### MAN-CP-UX-IMG-MATRIX-004D-CLOSE — commit image17 confirmado
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit funcional: 848b1ab512f16047f9d64874b0239851f23c78a0.
+- GitHub Actions run 46792208614: SUCCESS (extracción, integración, artifact upload).
+- Se publica assets/images/m3_protocolo_inspeccion_visual_interior.webp (1200×1600; 228,274 bytes; hash registrado en el checkpoint de implementación).
+- M3 sección 5 incorpora la infografía después de componentes/pertenencias/evidencia y antes de la sección 6.
+- Se confirma que el asset preexistente m1_inspeccion_de_vehiculo_17.png es una fotografía panorámica del tablero, distinta de la infografía original; se conserva sin alteración.
+- El commit incluye M3, CSS, WebP, auditoría, tareas, changelog, plan y checkpoint.
+- Siguiente: revisar el recurso autorizado de multímetro y continuar el cotejo de medios restantes de Parte II; QA Pages/responsive/teclado queda pendiente de ejecución visual.
+ 
 ### MAN-CP-UX-IMG-MATRIX-004D — imagen17 identificada e integrada en M3
 - Fecha: 2026-12-02. GitHub Actions run: 46792208614.
 - DOCX Parte II image17.png: 2398×3198; SHA-256 95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a. Coincide con la infografía «Procedimiento obligatorio de inspección visual interna al recibir el vehículo».
