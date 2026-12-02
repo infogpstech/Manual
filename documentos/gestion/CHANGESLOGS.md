@@ -862,3 +862,6 @@
 | 2026-12-02 | .github/workflows/extraccion-fuentes.yml, scripts/integrar_formato_orden_trabajo_m3.py, scripts/integrar_herramientas_m5.py, Plan_implementacion_UX062.md, Auditoría.md, Tareas_activas_6.md, checkpoint.md | MAN-UX-TOOLS-IMG-001-START | Se audita la correspondencia de herramientas en M5: cutter/crimpadora mal ubicados, alt incorrecto y pelacables original faltante. |
 
 | 2026-12-02 | scripts/integrar_herramientas_m5.py, .github/workflows/extraccion-fuentes.yml, Auditoría.md, Tareas_activas_6.md, checkpoint.md, Plan_implementacion_UX062.md | MAN-UX-TOOLS-IMG-001-RETRY | Se corrige la precondición del script M5: _4/_5 en su ubicación original son esperados; solo se bloquean inserciones parciales ya realizadas. |
+
+
+| 2026-12-02 | scripts/extraer_imagenes_fuentes_local.py, documentos/gestion/IMAGENES_PENDIENTES_EXTRAER.md, documentos/gestion/Plan_implementacion_UX073.md, Auditoría.md, Tareas_activas_7.md, checkpoint.md | MAN-UX-IMG-RECOVERY-002 | Se añade extractor local PDF/DOCX con inventario TSV y SHA-256; se documentan medios pendientes de cotejo con enlaces a fuentes y nombres exactos de entrega. La extracción de referencia Actions 46874465522 finaliza SUCCESS con 549 filas y 0 errores. |
