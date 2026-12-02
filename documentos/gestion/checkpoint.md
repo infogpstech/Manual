@@ -1617,3 +1617,13 @@
 - Se implementó la guarda de leyenda adyacente en image-layout.js; el blob de respaldo exacto es d645db8af11fbcfd521971dc37901199414f2400.
 - node --check PASS; harness DOM 6/6 PASS; Code Review estático sin bloqueantes.
 - El commit funcional/documental de esta etapa se registrará en el checkpoint de cierre inmediato. QA visual real permanece pendiente.
+
+
+### MAN-CP-MAN-UX-IMG-FLOW-003-CLOSE-STATIC
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- Commit de implementación y registros: 2cbc8ff9e36792e8918b472fd704f503488e0057.
+- Commit de auditoría/plan/inicio: a06f7e3f1f0e38d8fb7ea130b61384ba73f484e1.
+- Respaldo exacto de image-layout.js: d645db8af11fbcfd521971dc37901199414f2400; blob actualizado: 9311e0f5d4d6156f657e3ea37c4c2851633a1423.
+- Diff confirmado: cuatro líneas añadidas y una condición ampliada; sin otras eliminaciones ni archivos funcionales modificados.
+- node --check PASS; harness DOM 6/6 PASS. Code Review estático: 0 blocking, 0 non-blocking.
+- Estado: corrección semántica implementada; QA visual real desktop/tablet/móvil pendiente. La tarea MAN-UX-IMG-FLOW-003 no se marca cerrada hasta validar figura y leyenda en navegador.
