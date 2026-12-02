@@ -348,12 +348,22 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-HEIGHT-002 — uniformidad de dimensiones y excepciones de imágenes
 - **Fase:** UX096 — normalización editorial y ampliación técnica.
-- **Estado:** implementación CSS inicial realizada; QA visual responsive pendiente.
+- **Estado:** implementación CSS completada y revisión estática aprobada; QA visual responsive real pendiente.
 - **Requisitos iniciales:** verificar todas las imágenes del manual para que compartan una altura visual uniforme y ancho automático, conservando proporción. Excluir los iconos y bloques de advertencia/nota importante de la regla general y definir reglas CSS independientes para ellos. Aumentar moderadamente el tamaño de los iconos de advertencia respecto del tamaño actual.
 - **Requisitos derivados:** distinguir fotografía/figura técnica de iconos, logos, capturas, diagramas y reproductores; no deformar imágenes; no imponer una altura que recorte información; revisar desktop y móvil; evitar duplicar selectores CSS; preservar el recurso maestro de advertencia y su reutilización.
-- **Auditoría pendiente:** inventario de todas las imágenes y clases; medir dimensiones intrínsecas y estilos calculados; identificar reglas globales y excepciones; comprobar imágenes dentro de advertencias/notas.
+- **Auditoría:** inventario estático de M1–M10 completado: 116 etiquetas img, 17 iconos de advertencia, 2 iconos de control remoto y 97 imágenes editoriales; sin estilos inline en las imágenes de módulos. Revisión de dimensiones intrínsecas y estilos calculados en navegador queda pendiente de QA visual real.
 - **Criterios de aceptación:** altura consistente para imágenes editoriales comparables; width:auto y object-fit adecuado; excepciones explícitas; iconos de advertencia ligeramente mayores; cero recortes/deformaciones y QA responsive.
 - **Restricción:** no cambiar el contenido ni reemplazar assets durante la normalización visual sin tarea y respaldo separados.
+
+
+### Implementación MAN-UX-IMG-HEIGHT-002 (2026-12-02)
+- `assets/css/style.css`: se centraliza la altura de figura editorial en `--manual-editorial-image-height:260px`; las imágenes dentro de `.img-container` conservan `width:auto`, `max-width:100%` y `object-fit:contain`.
+- Se eliminan las declaraciones repetidas de altura 260px en reglas específicas de infografías M3, procedimiento/identificación de vehículo, formato de orden e imágenes de `.img-grid-ignition`. Se mantienen límites específicos de ancho (680px/760px) y el diseño de cuadrícula responsive.
+- Iconos de advertencia aumentan de 30px a 34px (incluido `flex-basis`) y conservan `object-fit:contain`; siguen fuera de la regla general de figuras. Iconos de control remoto (24px), portada (máx. 420px/300px) y reproductores permanecen con sus estilos independientes.
+- Comparación contra respaldo exacto: solo 9 líneas de CSS modificadas; 9 adiciones y 9 eliminaciones según el patch de GitHub. Sin cambios HTML ni assets. El respaldo temporal se eliminó tras revisión.
+- Verificación estática: llaves CSS balanceadas, cadenas cerradas, token definido y aplicado, object-fit contain presente, warning-icon 34px, sin selectores duplicados de altura; excepciones de control remoto/portada y media queries conservadas.
+- Code review: sin hallazgos bloqueantes en el diff. Riesgo residual: no se ha podido ejecutar QA visual de navegador real para comprobar apariencia y dimensiones calculadas en todos los viewports.
+- **Pendiente exclusivamente:** QA visual responsive real (desktop/tablet/móvil), comprobación de figuras especialmente anchas/verticales y de iconos dentro de advertencias. No marcar como QA visual aprobado hasta ejecutarla.
 
 ## MAN-UX-IMG-FLOW-003 — alineación contextual de imágenes con los párrafos
 - **Fase:** UX096.
