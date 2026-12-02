@@ -1773,3 +1773,9 @@
 ### MAN-CP-MAN-UX-EDITORIAL-001-M1-TASK
 - Fecha: 2026-12-02. Resultado de M1 registrado en documentos/gestion/Tareas_activas_9.md; commit 1aecb8451dc715e651c99a43ebbd8a88d4b4621b.
 - M1: redundancia del título inicial corregida. Mockup responsive y auditoría completa del módulo pendientes.
+
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-M1-CHANGELOG
+- Fecha: 2026-12-02. Corrección M1 registrada en CHANGESLOGS.md; commit 5f45270e6db95f01cc8b2d8beee2759d3d43b21a.
+- QA: título redundante sustituido; H1/H2 IDs y relación ARIA conservados.
