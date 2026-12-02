@@ -673,7 +673,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se incorporan comandos, pinouts ni instrucciones eléctricas; contenido conceptual de Parte I, sin dependencia OEM.
 
 ## MAN-SRC-CONTENT-009 — cotejo granular de cobertura de Partes II–VI
-- **Estado:** cotejo textual II–VI avanzado; brecha segura de periféricos incorporada en M2. La revisión de figuras/tablas y la validación de modelos específicos siguen abiertas.
+- **Estado:** cotejo textual y visual II–VI avanzado; brecha segura de periféricos incorporada en M2. La validación de derechos, OEM y modelos específicos sigue abierta.
 - **Motivo:** confirmar por fragmentos qué contenido ya está representado, qué brechas editoriales pueden cubrirse sin duplicación y qué procedimientos o recursos requieren validación OEM/empresa.
 - **Cobertura preliminar:** Parte II (modelos GPS y recepción) en M2/M3; Parte III (inspección, preinstalación, tipos de cable e higiene) en M3/M5/M6/M7; Partes IV–VI (arnés, empalmes, terminales, señales, relés y métodos de bloqueo) en M4/M7.
 - **Restricción:** no incorporar instrucciones de corte, relé, pinout, Smart Key, bomba de combustible o motocicletas sin validación OEM/empresa; mantener las tareas P0 registradas.
@@ -693,3 +693,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Respaldo exacto usado para comparación: M7 blob `74e794426bb5c16a39da6c4b5facb50269df5b25`; CSS blob `e1efe44adac3b36d2bd9802852b71079e64ece43`. Los respaldos se mantuvieron en memoria y no se versionaron.
 - QA estática PASS: dos referencias inline correctas, WebP preservado, CSS único, div balanceados y IDs únicos. M7 contiene 2 imágenes nuevas en línea; el resto del inventario de imágenes se conserva.
 - Pendiente: QA visual real en escritorio/móvil y verificación de contraste/legibilidad en navegador. No se declara prueba visual ejecutada.
+
+
+### MAN-SRC-CONTENT-009 — resultado del cotejo visual de medios II–VI (2026-12-02)
+- Matriz creada: `documentos/gestion/Matriz_imagenes_Partes_II_III_IV_VI.md`; la matriz individual de Parte V se conserva en `Matriz_imagenes_Parte_V.md`.
+- Artifact 15602995648 / workflow 46878861942: mapa de contexto con 260 referencias, 260 OK y 0 relaciones sin resolver.
+- Partes II–VI: 202 referencias; 179 medios distintos por nombre; 159 huellas SHA distintas; 4 grupos de duplicados exactos entre partes.
+- Se cotejaron visualmente las hojas de contacto de medios de II–VI y se contrastaron con los recursos img/alt de M1–M10. Parte II tiene cobertura de herramientas/recepción en M3/M5; Parte III tiene cobertura parcial y candidatos visuales para M6; Parte IV tiene cobertura de empalmes/terminales en M4; Parte VI contiene candidatos de antena/micrófono y diagramas de pinout bloqueados.
+- No se importan imágenes nuevas. Se excluyen del uso universal los diagramas de corte, relés, fusibles, BCM, motocicletas y pinouts sin OEM. Los recursos con atribución/stock o derechos no confirmados permanecen sin publicar.
+- Tablas: no aparecen bloques `[TABLA]` en los TXT extraídos de II–VI ni referencias de imágenes dentro de tablas nativas. Sí se detectan figuras rasterizadas con tablas/diagramas en Parte V image15–16 y Parte VI image24–25; publicación bloqueada hasta validar OEM.
+- Pendiente: verificar derechos/licencia de candidatos visuales; validación OEM de diagramas; extraer/revisar las tablas rasterizadas y QA visual real. La tarea no se declara cerrada.
