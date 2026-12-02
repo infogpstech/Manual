@@ -3240,3 +3240,12 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - El recurso conocido es `assets/images/warning_icon.png`; Parte V image24 fue identificado previamente como duplicado exacto.
 - La auditoría pendiente debe revisar referencias HTML/CSS y archivos físicos; cualquier aviso debe reutilizar la ruta canónica. Solo se retirarán duplicados idénticos tras comprobar dependencias. Iconos triangulares con significado/diseño distinto quedan fuera del alcance.
 - Estado: requisito registrado; auditoría e implementación pendientes.
+
+### MAN-UX-IMG-WARNING-ICON-001 — auditoría de referencias y hallazgo M7
+- Se revisaron los diez módulos, la portada, CSS y JavaScript compartidos y el inventario de assets.
+- 11 cuadros `.warning-box` en M1, M2, M3, M4, M5 y M9 ya apuntan al mismo archivo `../assets/images/warning_icon.png`; no hay copias adicionales con nombre de advertencia en `assets/images/` (101 recursos en total).
+- La clase CSS `.warning-icon` ya fija 24×24 px y evita que el icono se comprima; `.warning-box` usa flex. No se requiere cambio de estilos.
+- Parte V image24 es un duplicado píxel a píxel identificado en la auditoría de fuentes, pero no está publicado como asset separado.
+- Hallazgo: M7, línea 35, presenta una «Advertencia técnica» explícita fuera de `.warning-box`; no muestra el icono común. Se corrige únicamente ese bloque para que use el componente existente.
+- Archivos auditados: `modulos/modulo1.html` a `modulos/modulo10.html`, `index.html`, `assets/css/style.css`, `assets/js/image-layout.js`, `assets/js/main.js`, `assets/js/navigation.js`, listado de `assets/images/`.
+- Plan: `documentos/gestion/Plan_implementacion_UX075.md`.
