@@ -783,3 +783,5 @@
 | 2026-12-01 | modulos/modulo2.html, assets/images/m2_etiqueta_gv300lau.webp, assets/images/m2_etiqueta_gv300w_redacted.webp, matrices, Auditoría.md, Tareas_activas.md, checkpoint.md | MAN-UX-IMG-MATRIX-004 | Se incorporan etiquetas GV300LAU/GV300W a M2, se difumina IMEI y se advierte discrepancia 8–32/8–36 V. Se documentan medios duplicados y marca de agua Depositphotos. |
 
 | 2026-12-01 | checkpoint.md, CHANGESLOGS.md | MAN-CP-UX-IMG-MATRIX-004-CLOSE | Se registra el commit funcional 16dca4af6199a47223bce4b3ca177bc69619339b; quedan pendientes image13 por marca de agua y Parte II image16 para M3. |
+
+| 2026-12-01 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_6.md, documentos/gestion/Plan_implementacion_UX054.md, documentos/gestion/checkpoint.md, CHANGESLOGS.md | MAN-UX-IMG-MATRIX-004B | Se audita la disponibilidad de Parte II image16; no existe asset equivalente identificable en assets/images y la extracción binaria del DOCX no está disponible en el flujo actual. Sin cambios de código; publicación bloqueada hasta inspección del recurso fuente. |

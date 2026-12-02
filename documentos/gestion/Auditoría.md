@@ -2865,3 +2865,11 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - No se añaden image13 por marca de agua Depositphotos ni image14 por duplicidad funcional con el probador existente en M5. image1 y logo ya están representados en portada; los iconos WDP/image9/image10 son duplicados.
 - Parte II image16 (infografía de aseguramiento del área) continúa pendiente de publicación en M3; el recurso M3 image17 tiene correspondencia semántica pero no se verificó identidad binaria.
 - Code Review estático: 0 blocking, 0 non-blocking y 0 nitpicks. QA visual del sitio desplegado pendiente.
+
+
+### MAN-UX-IMG-MATRIX-004B — auditoría de disponibilidad de infografía de área de trabajo M3
+- Se consulta el árbol completo de la rama de trabajo (345 entradas) y el directorio assets/images. No existe un archivo publicado identificable como la infografía Parte II image16.
+- M3 ya contiene los cinco controles de aseguramiento del área incorporados desde PDF p.25; el pendiente es exclusivamente el recurso gráfico, no el contenido textual.
+- La fuente Parte II DOCX está en el repositorio (blob ca4b40a7f713224b93b77fc8923445afa6a94cf0; 23,084,740 bytes), pero el flujo de lectura textual disponible no permite inspeccionar/extraer de forma fiable sus medios binarios. No se declara que el recurso haya sido recuperado en esta sesión ni se inventa un equivalente.
+- Decisión: no modificar M3 ni publicar una imagen aproximada. Recuperar el binario mediante descarga/extracción compatible, inspeccionar su contenido y confirmar derechos/uso antes de optimizar y referenciarlo. Mantener image17 sin cambios hasta verificar su identidad binaria.
+- Resultado: auditoría estática de disponibilidad completada; implementación gráfica bloqueada por acceso al binario. Sin cambios HTML/CSS/JS.

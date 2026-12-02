@@ -55,3 +55,12 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 
 - **Resultado inicial:** los cuatro ordinales y sus data-toc-label se alinearon a 1–8 y pasaron revisión estática. **Corrección posterior:** el cotejo de PDF pp.24–32 confirma que falta la sección fuente 4 «Protocolo de inspección visual interior»; al incorporarla como sección 5, los encabezados actuales deben restituirse a 6–9. La corrección se ejecutó dentro de MAN-UX-AUD-032; este registro se conserva como antecedente de trazabilidad.
 - **Commit funcional:** `9d092019a8a1c71effbcd73e6a1bdf51f00b4f12`.
+
+
+## Continuación MAN-UX-IMG-MATRIX-004B — recuperación de infografía Parte II image16
+- **Estado:** auditoría de disponibilidad completada; transferencia binaria pendiente.
+- **Verificación:** árbol completo de la rama (345 entradas) y assets/images inspeccionados; no hay un archivo publicado que corresponda inequívocamente a image16.
+- **Fuente:** documentos/fuentes/Manual Borrador_parte II.docx, blob ca4b40a7f713224b93b77fc8923445afa6a94cf0 (23,084,740 bytes).
+- **Decisión:** no sustituir por una imagen inferida ni reutilizar image17 sin verificación binaria. Recuperar y examinar el medio desde el DOCX; confirmar derechos/uso y legibilidad antes de publicarlo en M3.
+- **Sin cambios de código:** M3 ya contiene los cinco controles textuales de PDF p.25; no se modifican HTML/CSS/JS en esta subfase.
+- **Siguiente:** probar un flujo de descarga/extracción binaria compatible; si continúa bloqueado, avanzar con el inventario de recursos restantes y mantener image16 abierto.

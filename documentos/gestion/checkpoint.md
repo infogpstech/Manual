@@ -1,3 +1,12 @@
+### MAN-CP-UX-IMG-MATRIX-004B-START — recuperación de infografía de aseguramiento del área M3
+- Fecha: 2026-12-01. Rama: redesign/manual-ux-2026-11-30. Commit base verificado: c28effbb61325d32f3374ce5067b59998fa07b2b.
+- Se confirma que la rama apunta a c28effbb61325d32f3374ce5067b59998fa07b2b; el último commit es documental MAN-CP-UX-IMG-MATRIX-004-CLOSE y su padre es el commit funcional 16dca4af6199a47223bce4b3ca177bc69619339b.
+- Se revisa el árbol completo (345 entradas) y el directorio assets/images: no existe un archivo publicado que pueda identificarse como la infografía Parte II image16. M3 contiene los cinco controles textuales ya implementados, pero el recurso visual sigue sin publicarse.
+- La fuente DOCX Parte II está versionada (blob ca4b40a7f713224b93b77fc8923445afa6a94cf0; 23,084,740 bytes). La transferencia binaria/extracción verificable no está disponible mediante la lectura de texto del conector; no se debe sustituir por una imagen inferida ni afirmar identidad sin inspección.
+- Auditoría estática: se confirma que no hay asset image16 en assets/images; no se modifica HTML/CSS/JS ni se duplica la imagen existente image17. No se crea respaldo de código porque no habrá modificación de código en esta subfase.
+- Plan UX054 registrado: recuperar el binario de image16 desde el DOCX fuente, verificar contenido/derechos/legibilidad y solo entonces optimizar, publicar y referenciar en M3. Si no se puede recuperar el binario, continuar con auditoría de otros recursos sin inventar sustitutos.
+- Estado: subfase bloqueada por acceso binario al medio fuente; tarea global MAN-UX-IMG-MATRIX-004 permanece abierta. Siguiente: intentar recuperación mediante flujo de descarga/extracción compatible; en paralelo continuar inventario visual de recursos pendientes.
+ 
 
 
 ### MAN-CP-UX-AUD-036-START — inicio de recuperación de comunicación de fallas M3
