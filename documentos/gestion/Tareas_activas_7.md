@@ -665,3 +665,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Contenido seguro de Parte VII incorporado en M6 (desinstalación/reactivación) y M8 (fallas/reclamos).
 - Validación estructural final: H1 1–10; acordeones M1–M10 [2,4,1,4,4,7,5,3,2,5]; M6/M8 contienen las secciones nuevas; revisión estática sin alteraciones en las diez páginas restantes fuera de numeración.
 - **Pendientes:** QA de navegador real en desktop/móvil; cotejo editorial completo de los siete DOCX para detectar otras brechas; procedimientos eléctricos OEM/empresa permanecen bloqueados.
+
+### MAN-SRC-CONTENT-008-A — competencias previas (Parte I)
+- Se detectó que Parte I, sección 2.1 «Conocimientos y Habilidades Básicas», no tenía un apartado equivalente completo en M1.
+- Se incorpora M1 §1.3 «Conocimientos y habilidades básicas para la instalación» con siete competencias: electricidad vehicular, sistemas del vehículo, herramientas, lectura de diagramas, seguridad, comunicación/documentación y diagnóstico.
+- Redacción resumida para evitar duplicar el desarrollo detallado de M3, M5, M7 y M8. Se conserva la referencia a procedimientos específicos y documentación del fabricante.
+- No se incorporan comandos, pinouts ni instrucciones eléctricas; contenido conceptual de Parte I, sin dependencia OEM.

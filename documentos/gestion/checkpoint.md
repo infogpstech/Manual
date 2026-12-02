@@ -1282,3 +1282,9 @@
 - Verificación estática PASS: acordeones M1–M10 [2,4,1,4,4,7,5,3,2,5], paneles/IDs revisados, TOC sin duplicación y contenido nuevo localizado.
 - Code Review estático sin bloqueantes. QA visual real pendiente.
 - Siguiente: verificar Pages build; continuar cotejo de las siete partes Word para identificar contenido seguro adicional; no reabrir procedimientos eléctricos sin validación OEM/empresa.
+
+### MAN-CP-MAN-UX098-CONTENT-A — Parte I, competencias básicas
+- Fecha 2026-12-02; HEAD previo 3e0ae8fe906f95dcdb32c0b256702f7fec7139c3.
+- M1 incorpora 1.3 «Conocimientos y habilidades básicas para la instalación», basado en Parte I §2.1: siete competencias profesionales resumidas.
+- La nueva sección remite al desarrollo específico en M3/M5/M7/M8; no duplica procedimientos ni añade pinouts/valores/comandos.
+- Pendiente continuar cotejo de las siete partes Word y registrar nuevas brechas seguras; QA navegador sigue pendiente.

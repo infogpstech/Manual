@@ -50,3 +50,8 @@ Normalizar la numeración jerárquica de los diez módulos, justificar el texto 
 - Commits de implementación: 5b6f42615ec54252c2e2ba3cf1cb0f3221f615db y 2c1d3bdac2b1c9ffb43771d650b95d59042c63eb.
 - Code Review estático favorable, sin bloqueantes identificados.
 - Pendiente QA real de navegador y cotejo integral de las siete fuentes Word; procedimientos eléctricos detallados siguen sujetos a validación OEM/empresa.
+
+## Avance de cotejo — Parte I
+- Se incorpora M1 §1.3 con las siete competencias de Parte I §2.1.
+- Se conserva el glosario al final de M10; no se duplica en M1.
+- Otras diferencias del contenido introductorio y términos sin fuente localizada continúan en la matriz de trazabilidad y no se alteran sin aprobación editorial/técnica.

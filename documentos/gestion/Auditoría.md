@@ -3830,3 +3830,9 @@ Se convirtieron copias de trabajo de los formatos que no podían previsualizarse
 - **Revisión estructural:** diez H1 con prefijo 1–10; secciones por módulo con secuencia decimal; grupos de acordeón/panel equilibrados; IDs únicos en los diez módulos; TOC conserva su contador de diez módulos.
 - **Revisión de contenido:** M6 6.6/6.7 y M8 8.2/8.3 trazados a Parte VII §§VIII–X. No se copiaron procedimientos eléctricos detallados pendientes de aprobación.
 - **Comparación:** cambios de numeración limitados a encabezados; CSS limitado al párrafo del sidebar; JS limitado a prevención de prefijo duplicado; M6/M8 solo reciben contenido nuevo y sus títulos. No se alteraron los DOCX ni assets.
+
+## MAN-SRC-CONTENT-008-A — Parte I, sección 2.1
+- **Brecha:** M1 contenía fundamentos eléctricos y conocimientos generales, pero no el bloque explícito de siete competencias del técnico descrito en Parte I §2.1.
+- **Cambio:** se incorpora M1 1.3 con resumen de las siete competencias, manteniendo enlaces conceptuales a M3/M5/M7/M8 y evitando reproducir sus procedimientos.
+- **Criterio editorial:** síntesis fiel, sin añadir valores, pinouts ni comandos; se aclara que el bloque no sustituye procedimientos específicos.
+- **Pruebas estáticas:** acordeón/panel añadido con ID único; contenido cotejado contra los siete puntos de Parte I §2.1.
