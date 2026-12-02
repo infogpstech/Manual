@@ -435,3 +435,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Propuestas:** M1 GNSS y red CAN conceptual; M6 herramientas de desmontaje, secuencia de clips/conectores, protección, almacenamiento y limpieza; M8 flujo de diagnóstico no invasivo, iconografía de síntomas y registro; M9 factibilidad y categorías de vehículos; M10 gestión de energía, sensor de batería terminal negativo e IPDM E/R.
 - **Restricciones:** diagramas BMW/Mercedes/Nissan/Mitsubishi/ZNA bloqueados hasta manual OEM por modelo/año/mercado; no incluir pines, cableados, tensiones ni ubicaciones sin fuente. Recursos originales/licencia verificable y alt text obligatorios.
 - **Estado:** inventario preliminar creado; cotejo visual y fuentes oficiales pendientes.
+
+
+### MAN-UX-NAV-INDEX-001 — auditoría e implementación inicial (2026-12-02)
+- **Auditoría:** index.html contiene toggle + portal-sidebar + portal-container. En CSS, .portal-sidebar estaba oculto por defecto en todos los tamaños y solo aparecía con .is-open; al navegar desde cualquier módulo a ../index.html se carga un documento nuevo y se pierde el estado abierto. navigation.js inicializa aria-hidden según viewport, pero no restaura el panel del índice. En módulos, el sidebar global de escritorio sí está visible.
+- **Respaldo:** contenido exacto previo de assets/css/style.css conservado para comparación; blob 0da2d27279463351894c93e0ebb66f84249e75ae.
+- **Cambio:** media query min-width:851px para presentar el índice como layout de dos columnas, sidebar sticky visible, altura máxima con scroll y ocultar el toggle en escritorio. En móvil permanece el panel desplegable existente.
+- **Estado:** implementación CSS inicial; pruebas de navegador desktop/móvil y comparación inversa pendiente.
