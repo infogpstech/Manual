@@ -139,3 +139,10 @@ Fecha: 2026-12-03.
 - Se añade que el desguarnizador conserva la integridad del conductor y reduce falsos contactos, calentamiento y fallas eléctricas futuras.
 - Fuente: Manual Borrador parte II, bloque «Pela cable o desguarnizador».
 - Respaldo: blob `749c63ea51b27784333566e71e6cc43a89204f7c`. Commit: `e926fd239c646fb3ef9aaa7d9f22ac9efa7651a5`.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, remachadora
+- Estado: cambio aplicado; QA pendiente.
+- Se detallan terminales de ojo/horquilla/pala, conectores rápidos y aplicaciones en alimentación, tierra, relés y fusibles.
+- Fuente: Manual Borrador parte II, bloque «Remachadora».
+- Respaldo: blob `1e6f7971e1d905df10f8f7f48d88d18093316fd9`. Commit: `b05d38daf921a19e040414758dedaf48cb776638`.

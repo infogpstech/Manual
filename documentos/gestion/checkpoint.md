@@ -397,3 +397,8 @@
 - Se completó la siguiente omisión confirmada de Manual Borrador parte II: explicar que el uso correcto del desguarnizador conserva la integridad del conductor y reduce falsos contactos, calentamiento y fallas posteriores.
 - M5 ya detallaba calibre, presión, retiro de aislamiento y conservación de filamentos; se añadió el efecto preventivo que faltaba.
 - Respaldo previo M5: blob `749c63ea51b27784333566e71e6cc43a89204f7c`. Commit: `e926fd239c646fb3ef9aaa7d9f22ac9efa7651a5`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-3 — remachadora
+- Se amplió M5 con aplicaciones específicas de la remachadora/crimpeadora: terminales de ojo, horquilla y pala; conectores rápidos; conexiones de alimentación, tierra, relés y fusibles.
+- Fuente: Manual Borrador parte II, bloque «Remachadora». Respaldo previo M5: blob `1e6f7971e1d905df10f8f7f48d88d18093316fd9`. Commit: `b05d38daf921a19e040414758dedaf48cb776638`. QA pendiente.
