@@ -72,3 +72,11 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Respaldo M7: `869f4245a8d39b591108abcb9d1eeb5286cc3142`.
 - No se importan listas de modelos ni instrucciones de corte del DOCX sin evidencia OEM.
 - Pendiente: Code Review y workflow Chromium; continuar revisión contextual de Parte VI y luego Parte VII.
+
+
+## Corrección preventiva adicional — Sleep Mode en M7
+- Se reemplazó la simulación genérica del cierre de puertas (retirar/desconectar sensor o forzar pestillo con destornillador) por el uso exclusivo del procedimiento OEM de servicio.
+- Se condicionó el cierre remoto a que lo exija el fabricante y no haya personas dentro ni se comprometa la salida del técnico.
+- Se sustituyó el tiempo fijo 3–5 min por el tiempo de reposo específico del fabricante.
+- Respaldo M7: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`.
+- Pendiente: QA Chromium y Code Review.

@@ -147,3 +147,17 @@ No se encontró un archivo/lista Beta independiente en el árbol actual del repo
 - Se amplió el bloque de advertencia técnica existente con: (1) separación entre aptitud para instalar ubicación GPS y aptitud para bloqueo remoto; (2) prohibición de improvisar cortes sin método documentado y validado para la variante exacta; (3) prohibición de activar una orden que interrumpa el motor con el vehículo en movimiento, limitando la inmovilización a condiciones seguras validadas con el vehículo detenido.
 - No se importaron listas de marcas/modelos, métodos CDI/bobina de alta, diagramas ni asignaciones de terminales de la fuente DOCX.
 - El cambio es texto dentro del bloque `.warning-box`; no altera IDs, enlaces, navegación, CSS, JavaScript ni imágenes. Pruebas automáticas pendientes.
+
+
+## Corrección adicional de seguridad — procedimiento Sleep Mode de M7 (2026-12-02)
+
+La revisión de la Parte VI detectó que M7 indicaba retirar/desconectar sensores de puerta, accionar el pestillo con un destornillador, bloquear dos veces con el control y esperar un intervalo fijo de 3–5 minutos. El procedimiento no estaba condicionado de forma suficiente al diseño del vehículo y podía provocar daños en el mecanismo, bloqueo de acceso/salida o mediciones no representativas.
+
+Se sustituyó el bloque por un procedimiento prudente:
+- No retirar ni desconectar sensores ni forzar el pestillo para simular el cierre.
+- Si una puerta debe permanecer abierta, utilizar únicamente el modo de servicio/procedimiento de diagnóstico del fabricante; si no existe, detenerse y escalar.
+- Accionar el cierre remoto solo si lo exige el procedimiento OEM, confirmando que no haya personas dentro y que el técnico conserve una salida segura.
+- Respetar el tiempo de reposo del fabricante; no usar 3–5 minutos como regla universal.
+- Verificar el estado de reposo con el método específico y no asumir qué módulos quedan energizados.
+
+Respaldo exacto de M7 previo: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`. Cambio limitado al procedimiento y párrafo explicativo; QA pendiente.

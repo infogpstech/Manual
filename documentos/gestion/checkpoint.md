@@ -3055,3 +3055,11 @@
 - Se añade al bloque de advertencia de M7: ubicación GPS y bloqueo remoto son evaluaciones independientes; no improvisar cortes sin método documentado/validado para la variante exacta; no activar comandos que interrumpan el motor con el vehículo en movimiento y limitar inmovilización a condiciones seguras validadas con el vehículo detenido.
 - No se incorporan listas de modelos ni métodos de corte de CDI/bobina de alta.
 - Code Review y workflow Chromium pendientes; continuar con Parte VI y VII.
+
+
+### MAN-CP-MAN-UX115-SLEEPMODE-SAFETY
+- Fecha: 2026-12-02. HEAD de inicio: `cabbf6d23abd62c7413fd2eefbf05f02fb1e7ce7`; tree: `17fec651862212422645e1323be88a9b5766af39`.
+- Respaldo exacto M7: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`.
+- Se eliminan instrucciones genéricas para retirar/desconectar sensores o forzar pestillos con destornillador; si una puerta debe permanecer abierta, usar solo procedimiento OEM. Cierre remoto condicionado a procedimiento OEM, vehículo sin personas dentro y salida segura del técnico. Tiempo de reposo según fabricante, sin intervalo universal 3–5 minutos.
+- Se corrige también la inferencia de que solo quedan activas líneas permanentes.
+- QA y Code Review pendientes.

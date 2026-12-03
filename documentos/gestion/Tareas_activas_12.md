@@ -216,3 +216,11 @@
 - Se amplía la advertencia técnica existente con dos criterios: la aptitud para instalar ubicación GPS es independiente de la aptitud para bloqueo remoto; no se improvisa un corte sin método documentado y validado para marca/modelo/año/configuración exactos. Además, no se debe activar una orden que interrumpa el motor con el vehículo en movimiento; la inmovilización queda limitada a condiciones seguras validadas y con vehículo detenido.
 - No se incorpora la lista de modelos de la fuente, ni métodos de corte de CDI/bobina de alta, pinouts nuevos o esquemas de cableado.
 - Code Review y QA Chromium del commit pendientes.
+
+
+### MAN-UX115 — M7: corrección del procedimiento Sleep Mode (2026-12-02)
+- Archivo: `modulos/modulo7.html`. Respaldo exacto previo: blob SHA `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`.
+- Se elimina la retirada/desconexión genérica de sensores de puerta y la manipulación del pestillo con destornillador para simular cierre. Se exige procedimiento de servicio OEM si una puerta debe permanecer abierta.
+- El cierre remoto solo se usa si lo exige el procedimiento del fabricante, tras confirmar que no hay personas dentro y que el técnico conserva salida segura.
+- Se sustituye el intervalo fijo de 3–5 minutos por el tiempo de reposo indicado por el fabricante y se elimina la afirmación universal sobre qué módulos permanecen activos.
+- Code Review y QA Chromium pendientes.

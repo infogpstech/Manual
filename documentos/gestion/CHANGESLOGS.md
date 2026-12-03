@@ -1502,3 +1502,6 @@
 
 
 | 2026-12-02 | modulos/modulo7.html, documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_revision_MAN-UX115.md, documentos/gestion/Tareas_activas_12.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se refuerza la advertencia de M7: instalación GPS y bloqueo son decisiones independientes; no improvisar inmovilización ni cortar el motor en movimiento. |
+
+
+| 2026-12-02 | modulos/modulo7.html, documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_revision_MAN-UX115.md, documentos/gestion/Tareas_activas_12.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se reemplaza el procedimiento genérico de Sleep Mode: no manipular sensores/pestillos, usar procedimiento OEM, proteger salida del técnico y respetar tiempo de reposo del fabricante. |
