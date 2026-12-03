@@ -746,3 +746,8 @@
 - Causa: `visual-manual.cjs` calculaba `imageSequences` en el bloque productivo, pero no lo incluía en el objeto `metrics` retornado. Las aserciones accedían a `metrics.imageSequences` y generaban fallos por propiedad undefined en M1–M10, móvil/escritorio.
 - Cambio: se agrega `imageSequences` al retorno productivo, reutilizando el cálculo existente de grupos, carga/alineación, role, aria-label, tabindex, overflowX y aviso móvil.
 - No se modificaron estilos ni contenido del manual y no se relajaron controles. Próximo: ejecutar Chromium responsive, inspeccionar capturas, repetir navegación/axe y confirmar Pages. No cerrar sin PASS.
+
+
+### Preparación de validación automática
+- Tras el commit `3a06bd13f3ba40f5afe80ac386dff043e83fab4c`, se prepara un nuevo push sobre la rama de trabajo para activar el workflow `qa-visual-manual.yml` (trigger por cambios en `scripts/qa/visual-manual.cjs`).
+- El cambio funcional ya está aplicado; esta fase busca obtener ejecución real de Chromium, axe y navegación desde Actions. No marcar validación como PASS hasta leer sus resultados.
