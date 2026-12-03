@@ -31,3 +31,9 @@
 - Criterios: `image-layout.js` asigna `figure-block-context` al SVG del multímetro; la leyenda en cursiva permanece en el párrafo hermano inmediato posterior; el párrafo queda debajo de la figura; float computado none; imagen cargada y página sin overflow/errores JS.
 - Capturas específicas `production-m5-360/768/1366.png` se adjuntan al artefacto QA visual.
 - Sin cambios al módulo productivo ni al algoritmo de distribución. La prueba de navegador se ejecuta antes de cerrar UX100.
+
+
+### MAN-UX-IMG-FLOW-003 — refinamiento de prueba Chromium
+- Run `47005956821`: 40/40 mockups PASS; las tres comprobaciones M5 productivo fallaron solo por un criterio de test demasiado estricto: el SVG apaisado recibe correctamente `figure-block-horizontal`, no `figure-block-context`.
+- En los tres viewports, leyenda adyacente y debajo, float none, SVG cargado y sin overflow. Se ajusta el test para aceptar ambos estados de bloque.
+- No es defecto del producto; pendiente repetir test con criterio correcto.

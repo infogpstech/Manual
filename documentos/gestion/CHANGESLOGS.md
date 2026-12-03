@@ -1404,3 +1404,6 @@
 
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_8.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003 | Se amplía QA Chromium para comprobar la figura SVG del multímetro y su leyenda en M5 productivo en tres viewports, sin alterar la página; ejecución pendiente. |
+
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_8.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003 | Se flexibiliza criterio de QA para aceptar `figure-block-horizontal` o `figure-block-context`; ambas mantienen leyenda debajo y float none. El fallo previo era del test, no del módulo productivo. Repetición pendiente. |

@@ -2757,3 +2757,9 @@
 - Se amplía `scripts/qa/visual-manual.cjs` para verificar la figura SVG del multímetro y su leyenda en el módulo M5 productivo a 360/768/1366 px.
 - Verifica clase `figure-block-context`, leyenda adyacente debajo de la figura, ausencia de float, carga del SVG, overflow y errores JS; genera tres capturas adicionales.
 - Estado: test incorporado; ejecución Chromium pendiente. Sin cambios productivos.
+
+
+### MAN-CP-MAN-UX100-FIGURE-TEST-CRITERION
+- Run `47005956821`: M1–M10 mockups 40/40 PASS; M5 productivo leyenda debajo/adyacente, float none, SVG cargado y sin overflow en 360/768/1366.
+- El test falló al exigir `figure-block-context`; por relación de aspecto horizontal, el algoritmo usa `figure-block-horizontal`, que también cumple el diseño en bloque.
+- Se acepta cualquiera de las dos clases de bloque y se mantienen verificaciones de posición/float/carga/overflow. Sin cambios productivos.

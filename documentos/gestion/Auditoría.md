@@ -4621,3 +4621,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - La matriz general M1–M10 cubre mockups; para cerrar la única regla productiva afectada se añade prueba específica a `modulos/modulo5.html`.
 - Se inspecciona el SVG `m5_multimetro_digital.svg` y su leyenda en cursiva en tres viewports; se comprueba clase contextual, adyacencia, orden vertical, float, carga y overflow.
 - La prueba se integra al mismo workflow Chromium y conserva capturas diferenciadas del módulo productivo. Pendiente ejecución.
+
+
+### MAN-UX-IMG-FLOW-003 — ajuste del criterio de aceptación del test (2026-12-03)
+- Run `47005956821` ejecutó 43 comprobaciones; las 40 de mockups pasaron y las tres pruebas de M5 productivo detectaron que el SVG se clasifica como `figure-block-horizontal` por su relación de aspecto.
+- El test inicial exigía solo `figure-block-context`, condición demasiado restrictiva: la figura horizontal también permanece en bloque, con float `none`, y su leyenda sigue inmediatamente debajo. Las métricas confirmaron caption adyacente/debajo, SVG cargado y sin overflow a 360/768/1366 px.
+- Se corrige el criterio automatizado para aceptar `figure-block-context` o `figure-block-horizontal`, manteniendo como bloqueantes la leyenda fuera de posición, float distinto de none, imagen sin carga, overflow y errores JS.
+- No se modifica la aplicación ni el algoritmo de distribución; nueva ejecución pendiente.
