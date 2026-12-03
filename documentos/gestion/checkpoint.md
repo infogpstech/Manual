@@ -751,3 +751,5 @@
 ### Preparación de validación automática
 - Tras el commit `3a06bd13f3ba40f5afe80ac386dff043e83fab4c`, se prepara un nuevo push sobre la rama de trabajo para activar el workflow `qa-visual-manual.yml` (trigger por cambios en `scripts/qa/visual-manual.cjs`).
 - El cambio funcional ya está aplicado; esta fase busca obtener ejecución real de Chromium, axe y navegación desde Actions. No marcar validación como PASS hasta leer sus resultados.
+
+- Commit de activación CI: a05c7a46a16ef92c830b50f29e6403ee5d6f8dbb (comentario explícito del contrato `imageSequences`; push diseñado para activar QA visual). Pendiente resultado Actions.
