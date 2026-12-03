@@ -402,3 +402,9 @@
 ## MAN-CP-MAN-WORD-MIGRATION-002-2D-3 — remachadora
 - Se amplió M5 con aplicaciones específicas de la remachadora/crimpeadora: terminales de ojo, horquilla y pala; conectores rápidos; conexiones de alimentación, tierra, relés y fusibles.
 - Fuente: Manual Borrador parte II, bloque «Remachadora». Respaldo previo M5: blob `1e6f7971e1d905df10f8f7f48d88d18093316fd9`. Commit: `b05d38daf921a19e040414758dedaf48cb776638`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-4 — materiales y preparación logística
+- Se completó el apartado vacío «Otros materiales utilizados» de M5 con el contenido de Manual Borrador parte II: verificar kit antes de recibir/inspeccionar vehículo y no iniciar si falta un elemento requerido.
+- Se añadieron GPS/modelos de referencia, arnés, OT, herramientas operativas, cinta y cinchos, terminales de tierra, relay de cinco pines cuando aplique bloqueo y botón SOS cuando corresponda al servicio.
+- Respaldo previo M5: blob `154d535c31da0f9dee2c3d5f577849211d8cdd96`. Commit: `33b5b6f4934d866e5b7f0d2790a3ea42fa3c9bad`. QA pendiente.

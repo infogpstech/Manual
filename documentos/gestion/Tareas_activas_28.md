@@ -146,3 +146,10 @@ Fecha: 2026-12-03.
 - Se detallan terminales de ojo/horquilla/pala, conectores rápidos y aplicaciones en alimentación, tierra, relés y fusibles.
 - Fuente: Manual Borrador parte II, bloque «Remachadora».
 - Respaldo: blob `1e6f7971e1d905df10f8f7f48d88d18093316fd9`. Commit: `b05d38daf921a19e040414758dedaf48cb776638`.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, materiales y preparación logística
+- Estado: cambio aplicado; QA pendiente.
+- Se completa «Otros materiales utilizados» en M5 con la lista de preparación logística de parte II. Relay y SOS quedan condicionados al servicio correspondiente.
+- Fuente: Manual Borrador parte II, bloque «Preparación logística y materiales».
+- Respaldo: blob `154d535c31da0f9dee2c3d5f577849211d8cdd96`. Commit: `33b5b6f4934d866e5b7f0d2790a3ea42fa3c9bad`.

@@ -1949,3 +1949,6 @@
 
 
 | 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se detallan los tipos de terminales y aplicaciones de la remachadora para conexiones eléctricas de instalación. QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se completa el apartado de materiales y preparación logística con el inventario de equipo, arnés, OT, herramientas e insumos; relay/SOS condicionados al servicio. QA pendiente. |
