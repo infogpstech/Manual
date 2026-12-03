@@ -85,3 +85,12 @@ Restablecer la relación clara entre texto, pasos e imágenes, mejorar proporcio
 
 ## Punto de continuación
 La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el inventario visual y guardar respaldos exactos. El commit de registro no contiene cambios en HTML/CSS/JS de producción.
+
+
+## Avance MAN-UX110/111 — primer caso M3 (2026-12-03)
+- Preparación y encendido se estructuran como listas de pasos con texto y figura dentro del mismo elemento `li`; el script automático de galerías ya no separa estas figuras porque no son contenedores hermanos.
+- Se aplica escala compacta a las imágenes de cada paso (120 px escritorio / 88 px móvil), con dos imágenes solo en los pasos donde la comparación ayuda a entender la acción.
+- La infografía de orden de trabajo y la de procedimiento de recepción comparten límites CSS 680×900 px.
+- EPC se limita a 112×46 px.
+- Se amplía QA para validar orden, carga, tamaño y coherencia de límites.
+- Este avance no cierra MAN-UX110/111: falta QA visual completa de M1–M10 y aplicar los hallazgos adicionales.

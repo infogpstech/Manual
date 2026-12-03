@@ -2926,3 +2926,12 @@
 - BMW/EPC queda bloqueado hasta fuente OEM/modelo exacto; no insertar nomenclatura no verificada.
 - Investigación externa no disponible en herramientas de esta sesión; limitación registrada.
 - No se modificó HTML/CSS/JS ni los DOCX. Próximo: MAN-UX110/111, inventario visual y respaldo exacto antes de implementar.
+
+
+### MAN-CP-MAN-UX110-111-M3-IMPLEMENTATION
+- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`. HEAD previo: `f45417d343283e76c64550d20319ee0758ead22c`.
+- Respaldos exactos: M3 `01164f22af7367038ec88d84877c3d8140f6a7e9`; CSS `dbc4b97219c5247c99c1b913650d36121c5710ec`; QA visual `b4ce6953c539718160d9dd18763076464cba4d34`.
+- MAN-UX110/111 iniciadas en M3: pasos de preparación/encendido enlazan texto e imágenes dentro del mismo elemento de lista; orden de medios verificado en harness; figuras compactas 120px escritorio/88px móvil.
+- Orden de trabajo y procedimiento de recepción comparten límites CSS 680×900; EPC limitado a 112×46px.
+- BMW/EPC no se modifica sin evidencia OEM.
+- QA Chromium pendiente; no declarar aprobado hasta inspeccionar capturas y obtener workflow PASS.

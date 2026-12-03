@@ -4835,3 +4835,13 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 
 ### Respaldo de auditoría
 Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles en Git para `assets/css/style.css`, `modulos/modulo3.html`, `modulos/modulo7.html`, `assets/js/image-layout.js` y `assets/js/navigation.js`; se registrarán hashes exactos en el checkpoint antes de cada cambio. No se modificó código en esta fase.
+
+
+### MAN-UX110/111 — cambio controlado M3 (2026-12-03)
+- Respaldos exactos previos a la edición: `modulos/modulo3.html` blob `01164f22af7367038ec88d84877c3d8140f6a7e9`; `assets/css/style.css` blob `dbc4b97219c5247c99c1b913650d36121c5710ec`; `scripts/qa/visual-manual.cjs` blob `b4ce6953c539718160d9dd18763076464cba4d34`.
+- Se cambian solo los bloques de preparación/encendido M3 y la escala de imágenes asociada a formulario/procedimiento/EPC; se amplía el harness visual.
+- Las figuras de cada paso quedan anidadas en su `li`, evitando que `image-layout.js` las agrupe como galería de contenedores hermanos.
+- Se conserva el contenido de seguridad de preparación; la instrucción se ordena en acciones con medios vinculados. No se alteran procedimientos eléctricos ni instrucciones OEM.
+- Code Review previo al workflow: el selector QA espera 5 pasos y verifica la secuencia de 7 imágenes; las rutas coinciden con los assets presentes en el árbol. El CSS es específico de las clases nuevas, sin alterar la regla global de 260 px.
+- Comparación con respaldo: el diff esperado se limita al bloque de preparación/encendido, clase EPC, límites de formulario/procedimiento, reglas nuevas de pasos y aserciones QA.
+- Pendiente de confirmar mediante Chromium: dimensiones renderizadas y ausencia de overflow en 390/1366 px.

@@ -220,39 +220,42 @@
       </div>
 
       <h3>Preparación del vehículo</h3>
-      <p>Asegurarse de que la batería esté en buen estado y que el vehículo pueda encenderse. Identificar si la transmisión es automática o manual y comprobar que la puerta del conductor o del pasajero pueda abrirse sin inconvenientes.</p>
-      <p>En transmisiones manuales, colocar la palanca en neutral; en transmisiones automáticas, seleccionar P (Parking). En ambos casos, mantener activado el freno de estacionamiento.</p>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m3_freno_estacionamiento.webp" alt="Mano accionando el freno de estacionamiento del vehículo."/>
-      </div>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m3_selector_cambios.webp" alt="Palanca selectora de cambios y sus posiciones en la consola central del vehículo."/>
-      </div>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m3_cambio_manual_velocidades.webp" alt="Mano colocando la palanca de cambios de una transmisión manual."/>
-      </div>
+      <p>Asegurarse de que la batería esté en buen estado, que el vehículo pueda encenderse y que las puertas puedan abrirse sin inconvenientes.</p>
+      <ol class="procedure-steps procedure-steps--preparation">
+       <li>
+        <span class="procedure-step__text">Activar el freno de estacionamiento antes de realizar cualquier comprobación.</span>
+        <figure class="procedure-step__media">
+         <img src="../assets/images/m3_freno_estacionamiento.webp" alt="Mano accionando el freno de estacionamiento del vehículo."/>
+        </figure>
+       </li>
+       <li>
+        <span class="procedure-step__text">Verificar la posición de la transmisión: P (Parking) en vehículos automáticos o neutral en transmisiones manuales.</span>
+        <figure class="procedure-step__media">
+         <img src="../assets/images/m3_selector_cambios.webp" alt="Palanca selectora de una transmisión automática en la consola central."/>
+         <img src="../assets/images/m3_cambio_manual_velocidades.webp" alt="Mano colocando la palanca de cambios de una transmisión manual."/>
+        </figure>
+       </li>
+      </ol>
 
       <h3>Procedimiento de encendido</h3>
-      <ol>
-       <li>En vehículos con llave mecánica, insertar la llave y girarla hasta la posición START, observando previamente los testigos del tablero.</li>
-      </ol>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m3_giro_llave_y_testigos.webp" alt="Giro de la llave de encendido y tablero con testigos iluminados durante el arranque."/>
-      </div>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m1_inspeccion_de_vehiculo_7.png" alt="Diagrama de las posiciones del interruptor de encendido: LOCK, accesorios, ignición y START."/>
-      </div>
-      <ol start="2">
-       <li>En vehículos con sistema Smart Key, presionar una vez el botón de arranque mientras se mantiene presionado el pedal del freno y, si corresponde, el embrague.</li>
-      </ol>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m3_pedal_freno_arranque.webp" alt="Pie presionando el pedal de freno antes de arrancar el vehículo."/>
-      </div>
-      <div class="img-container img-paso-inspeccion">
-       <img src="../assets/images/m3_boton_start_stop.webp" alt="Botón de encendido y apagado Start Stop del vehículo."/>
-      </div>
-      <ol start="3">
-       <li>Registrar en la hoja de trabajo cualquier testigo que permanezca encendido después del arranque.</li>
+      <ol class="procedure-steps procedure-steps--ignition">
+       <li>
+        <span class="procedure-step__text">En vehículos con llave mecánica, insertar la llave y girarla hasta la posición START, observando los testigos del tablero.</span>
+        <figure class="procedure-step__media">
+         <img src="../assets/images/m3_giro_llave_y_testigos.webp" alt="Giro de la llave de encendido y tablero con testigos iluminados durante el arranque."/>
+         <img src="../assets/images/m1_inspeccion_de_vehiculo_7.png" alt="Diagrama de las posiciones LOCK, accesorios, ignición y START del interruptor de encendido."/>
+        </figure>
+       </li>
+       <li>
+        <span class="procedure-step__text">En vehículos con sistema Smart Key, presionar una vez el botón de arranque mientras se mantiene pisado el freno y, si corresponde, el embrague.</span>
+        <figure class="procedure-step__media">
+         <img src="../assets/images/m3_pedal_freno_arranque.webp" alt="Pie presionando el pedal de freno antes de arrancar el vehículo."/>
+         <img src="../assets/images/m3_boton_start_stop.webp" alt="Botón de encendido y apagado Start Stop del vehículo."/>
+        </figure>
+       </li>
+       <li>
+        <span class="procedure-step__text">Después del arranque, registrar en la hoja de trabajo cualquier testigo que permanezca encendido.</span>
+       </li>
       </ol>
       III. Identificación del Voltaje de operación
      Es fundamental identificar el voltaje operativo del vehículo, ya que este influirá directamente en la selección de los componentes adecuados para la instalación, como el relé. Es especialmente importante en el caso de vehículos pesados, que generalmente operan a 24 voltios, frente a los vehículos ligeros que utilizan sistemas de 12 voltios.
@@ -290,9 +293,9 @@
      <div class="img-container">
       <img src="../assets/images/m1_inspeccion_de_vehiculo_11.png" alt="Panel de testigos del tablero: Check Engine, control de estabilidad, presión de neumáticos, ABS, airbag, batería y aceite."/>
      </div>
-     <div class="img-container">
-      <img src="../assets/images/EPC_CHECK.png" alt="Indicador EPC iluminado en color ámbar sobre fondo oscuro."/>
-      <p><em>Ejemplo de indicador EPC; puede variar o no estar presente según el vehículo. Consulte el manual del fabricante para interpretar su activación.</em></p>
+     <div class="img-container img-testigo-epc">
+      <img src="../assets/images/EPC_CHECK.png" alt="Testigo EPC iluminado en color ámbar."/>
+      <p><em>Ejemplo de testigo EPC. Su presencia y significado dependen del fabricante y del modelo; consultar la documentación del vehículo.</em></p>
      </div>
      <div class="img-container">
       <img src="../assets/images/m1_inspeccion_de_vehiculo_12.png" alt="Diagrama del habitáculo que señala timón, tablero y odómetro, rejilla de ventilación, intermitentes, control de parabrisas, guantera, alfombra, climatización, pedal de freno, acelerador, freno de mano, palanca de cambios, radio, encendedor, control de luces y vías, embrague y claxon."/>

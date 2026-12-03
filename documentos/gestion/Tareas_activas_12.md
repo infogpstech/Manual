@@ -79,3 +79,13 @@
 - No alterar las normas ni los DOCX fuente.
 - Cada modificación requiere auditoría, respaldo exacto, comparación, Code Review y pruebas.
 - La búsqueda externa no está disponible mediante las herramientas de esta sesión; cualquier afirmación que requiera fuente OEM se mantiene como pendiente y no se inventa evidencia.
+
+
+### MAN-UX110/111 — primera implementación M3 (2026-12-03)
+- Estado: EN CURSO; alcance inicial limitado a preparación del vehículo y procedimiento de encendido de M3.
+- Las imágenes se integran dentro del `li` que describe cada acción; se establece secuencia: freno de estacionamiento → posición de transmisión (automática/manual) → llave/START y posiciones → pedal/botón Smart Key → registro de testigos.
+- Se sustituyen las figuras sueltas por una composición de paso con texto y medios relacionados; CSS responsive mantiene el texto junto a imágenes compactas también en móvil.
+- Orden de trabajo y procedimiento de recepción comparten max-width 680px y max-height 900px.
+- EPC recibe clase específica y escala máxima 112×46px. No se añade referencia BMW hasta validar nomenclatura con documentación OEM.
+- QA Chromium se amplía para comprobar número/orden de pasos, imágenes cargadas, límites de tamaño EPC y max-width común de las dos infografías.
+- Pendiente: ejecución del workflow, inspección de capturas 390/1366, Code Review y aplicar la estrategia a otros procedimientos M1–M10.
