@@ -21,3 +21,8 @@ Diff limitado al panel 4.2; imágenes y orden conservados. Code Review y QA pend
 ## Revisión de preservación de contenido
 - Code Review detectó que la reestructuración había resumido dos detalles de la fuente Parte IV: mantener el corte mecánico sin dejar espacio y asegurar la unión con la guarda de goma.
 - Se restauran ambos detalles, además de presión inicial y tensión uniforme. Respaldo exacto previo: blob `01e5f6ff752aa1c03e991580e667330981f24a70` no versionado.
+
+
+## Pulido de redacción
+- Se retiraron expresiones metadiscursivas («Según la fuente de capacitación», «La fuente describe») para que las instrucciones sean directas al técnico.
+- No cambia el procedimiento ni las referencias técnicas. Respaldo exacto previo: `fd388d36ac641f79c302f8512add3597e28eb96b`.

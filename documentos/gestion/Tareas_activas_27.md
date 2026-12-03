@@ -141,3 +141,8 @@ Fecha: 2026-12-03.
 ### MAN-M4-SPLICE-STRUCTURE-001 — preservación de detalles de encintado
 - Revisión de Code Review detectó dos detalles de Parte IV que debían conservarse en la reestructuración: corte mecánico sin dejar espacio y cobertura de la unión junto con la guarda de goma.
 - Se incorporan ambos detalles sin cambiar el procedimiento base. Respaldo exacto previo de M4: blob no versionado `01e5f6ff752aa1c03e991580e667330981f24a70`. QA pendiente.
+
+
+### MAN-M4-SPLICE-STRUCTURE-001 — pulido editorial
+- Se eliminaron las referencias metadiscursivas «Según la fuente de capacitación» y «La fuente describe» de las instrucciones visibles al técnico; el contenido operativo permanece igual.
+- Respaldo exacto previo M4: blob no versionado `fd388d36ac641f79c302f8512add3597e28eb96b`. QA pendiente.

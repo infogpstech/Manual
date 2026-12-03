@@ -1849,3 +1849,8 @@
 ## 2026-12-03 — MAN-M4-SPLICE-STRUCTURE-001, detalle preservado
 - Se completan dos detalles de la fuente Parte IV en la sección 4.2: corte mecánico de cinta sin dejar espacio y cobertura de la unión con su guarda de goma.
 - Respaldo M4 previo: blob no versionado `01e5f6ff752aa1c03e991580e667330981f24a70`. QA pendiente.
+
+
+## 2026-12-03 — pulido editorial M4 §4.2
+- Se retiraron referencias metadiscursivas a la fuente en el texto visible de Wester Short y corte mecánico; se mantienen las instrucciones y detalles técnicos.
+- Respaldo M4: blob no versionado `fd388d36ac641f79c302f8512add3597e28eb96b`. QA pendiente.
