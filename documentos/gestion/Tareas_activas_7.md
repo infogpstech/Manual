@@ -865,3 +865,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Comparación inversa exacta en los tres archivos; 5 pasos en M9/mockup; 0 IDs duplicados; balance de llaves CSS 0; viewport y media query móvil presentes.
 - Code Review estático: 0 bloqueantes y 0 no bloqueantes. QA visual navegador pendiente.
 - Estado de MAN-UX-IMG-GAPS-001: parcial; M9 flujo implementado y M6 recurso reutilizado; M1/M8/M10 y otras figuras siguen pendientes por fuentes, derechos o validación OEM.
+
+
+### MAN-UX-IMG-GAPS-001 — flujo inicial de diagnóstico M8 (2026-12-02)
+- **Subtarea:** presentar el proceso inicial de diagnóstico no invasivo como flujo visual, conservando los seis pasos de la página productiva.
+- **Fuente:** `modulos/modulo8.html` §8.1.1, lista de seis pasos (blob `d25710dd172932ac0b31ee4191dd6be1df4e9213`).
+- **Mockup previo:** `mockup_editorial_m8.html` contiene una lista resumida de cinco pasos; se alineará al texto productivo completo antes de aplicar la visualización.
+- **Diseño:** tarjetas numeradas en una columna responsive, lista ordenada semántica; mantener explícita la inspección no invasiva y el paso final condicionado a causa identificada y procedimiento autorizado.
+- **Respaldos:** M8 blob `d25710dd172932ac0b31ee4191dd6be1df4e9213`; CSS blob `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup M8 blob `86ef1022f7badb0a61bc1e652e52a705092c52d8`.
+- **Alcance:** clase `.diagnostic-flow` en la lista inicial; CSS aislado y mockup alineado. No cambiar la tabla de fallas ni las listas de reclamos.
+- **Estado:** auditoría y diseño completados; implementación pendiente.
