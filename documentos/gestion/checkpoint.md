@@ -2416,3 +2416,8 @@
 ### MAN-CP-MAN-INDICATORS-001-RECORD
 - Plan UX097 registra el resultado estático de EPC en M3 y mantiene QA navegador pendiente.
 - Commit: `eba428232d7475ba7cb877fd31c8def22bb0d2c5`.
+
+
+### MAN-CP-MAN-INDICATORS-001-RECORD
+- Changelog actualizado con la integración del indicador EPC y sus límites de alcance.
+- Commit: `316b11df3f1dc8ddc1b70ffbfb6212ab44871b5c`.
