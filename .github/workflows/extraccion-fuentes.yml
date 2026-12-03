@@ -13,7 +13,8 @@ on:
       - ".github/workflows/extraccion-fuentes.yml"
       - "scripts/mapear_imagenes_docx.py"
       - "scripts/auditar_paridad_word_html.py"
-      - "scripts/extraer_medios_fuentes.py"\n      - "scripts/extraer_texto_fuentes.py"
+      - "scripts/extraer_medios_fuentes.py"
+      - "scripts/extraer_texto_fuentes.py"
       - "scripts/extraer_imagenes_fuentes_local.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
       - "scripts/integrar_infografia_m3.py"
@@ -41,12 +42,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: |\n          sudo apt-get update\n          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa\n          pip install python-docx pymupdf pillow pytesseract
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa
+          pip install python-docx pymupdf pillow pytesseract
       - name: Validate and test local deduplicating extractor
         run: |
-          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py\n          python scripts/extraer_texto_fuentes.py --self-test scripts/extraer_imagenes_fuentes_local.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py
+          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py
+          python scripts/extraer_texto_fuentes.py --self-test
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
-      - name: Extract DOCX and PDF text in source order\n        run: python scripts/extraer_texto_fuentes.py\n      - name: Map DOCX images to source paragraphs and tables
+      - name: Extract DOCX and PDF text in source order
+        run: python scripts/extraer_texto_fuentes.py
+      - name: Map DOCX images to source paragraphs and tables
         run: python scripts/mapear_imagenes_docx.py
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py

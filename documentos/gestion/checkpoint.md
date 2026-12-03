@@ -519,3 +519,9 @@
 - Workflow instala Tesseract/OCR español y ejecuta self-test de página escaneada, figura independiente y orden DOCX.
 - M11 cambia a medios DOCX independientes image2.jpeg/image3.png. Integrador M12 retira notas de procedencia y usa alt original cuando existe.
 - Estado: implementación publicada en esta rama; Actions y Code Review pendientes. main sin modificar.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — corrección de workflow
+- Run 47224946160 no llegó a crear jobs: el YAML quedó inválido por secuencias de salto de línea literales introducidas en la edición automática.
+- Se normalizan los saltos y se reconstruye el paso Validate con py_compile, self-test y ejecución del extractor local. No se alteran los cambios funcionales de extracción.
+- Próximo paso: verificar que Actions cree el job y revisar sus resultados completos.

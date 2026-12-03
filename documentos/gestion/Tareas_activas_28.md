@@ -268,3 +268,9 @@ Fecha: 2026-12-03.
 - Archivos auditados: .github/workflows/extraccion-fuentes.yml, scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, scripts/mapear_imagenes_docx.py, scripts/integrar_st907_sin_pdf.py, scripts/integrar_dashcam_jc371.py.
 - Siguiente paso: respaldar los archivos de extracción/workflow e implementar la eliminación de renderizados de página completa con OCR y clasificación de regiones.
 - Criterio de cierre: cero páginas completas en medios publicados, texto seleccionable, imágenes independientes y contextualizadas, revisión visual y QA/Code Review PASS.
+
+
+### MAN-SOURCE-EXTRACT-SEPARATION-001 — corrección de workflow
+- Run 47224946160: fallo de validación YAML antes de crear jobs; causa localizada en saltos de línea literales en el workflow.
+- Se corrige estructura de pasos y se deja una única secuencia de validación: py_compile, self-test y extracción local.
+- Pendiente: Actions completo, inspección de artefactos y QA.
