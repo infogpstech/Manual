@@ -24,3 +24,13 @@ Fecha: 2026-12-03.
 ## MAN-MODULE-JC371-DASHCAM-001 — M12 JC371
 - **Estado:** EN ESPERA de confirmación técnica sobre discrepancia de ubicación (parte inferior central vs parte superior central detrás del retrovisor).
 - No fijar una ubicación única hasta confirmar. Excluir conexiones SOS y relé remoto, no presentar OBD2 como estándar.
+
+
+## MAN-M2-INTRO-SECTION-001 — reescribir la introducción técnica de M2
+- **Estado:** AUDITADA Y REGISTRADA; implementación pendiente.
+- Hallazgo: `modulos/modulo2.html`, sección 2.1 «Introducción Técnica» (líneas 28–42 en el HEAD auditado), presenta nuevamente el propósito general del manual, el perfil del aspirante y el alcance global de la capacitación. No es una copia literal de M1, pero sí repite semánticamente la función de la introducción general.
+- Referencia: M1, sección inicial «Propósito del manual».
+- Acción: reescribir solo M2 §2.1 para introducir específicamente el tema «Sistemas GPS», anticipando brevemente los componentes y principios de funcionamiento que se desarrollarán y su relación con la instalación e integración vehicular. Debe servir de transición a los apartados técnicos siguientes, no de segunda introducción al manual.
+- Restricciones: conservar título y ubicación; no repetir propósito ni público objetivo; no adelantar pinouts, procedimientos o especificaciones sin respaldo; no modificar apartados posteriores.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md` (commit d18ac7527233540c4bc681b13df85518bbbde044).
+- Antes de editar: respaldar exactamente `modulos/modulo2.html`; realizar cambio mínimo; comparar diff; ejecutar Code Review, QA responsive, navegación y axe aplicable. No modificar `main`.
