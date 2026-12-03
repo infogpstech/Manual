@@ -2616,3 +2616,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M3-MOCKUP
 - Mockup M3 incorpora la leyenda lock/unlock junto a la figura de controles, con estilo inline específico para no alterar el layout de las fotografías.
 - Commit: `ec2515ce2ea46c3a4b4f24ada0c7e0eef69a5533`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M4
+- Checklist M4 añade lock a la fila de bloqueo y unlock a la fila de apertura de seguros; las demás filas permanecen intactas.
+- Commit: `e4f7f43588962207a6313ae64c4013c79fb0e936`.
