@@ -26,3 +26,12 @@
 - Se ajustó la regla de alt del QA: las imágenes con `alt=""` se aceptan como decorativas solo cuando llevan `aria-hidden=true` o `role=presentation`.
 - No se modificó el HTML productivo M3.
 - Workflow Chromium pendiente de ejecución y revisión de capturas.
+
+### Diagnóstico QA Chromium — MAN-UX110/111-M3-CHROMIUM-01
+- Run `47102387912`: axe-core SUCCESS; navegación/teclado SUCCESS; Pages build/deploy run `47102385636` SUCCESS.
+- Chromium responsive produjo 63 ejecuciones; M3 mostró 36/36 imágenes cargadas, 0 imágenes rotas, 0 alt ausentes, 3/3 avisos con iconos 34×34 y sin overflow en 360/390/768/1366.
+- El único fallo fueron falsos positivos del assert de centrado: dos iconos inline `.remote-control-icon` dentro de una leyenda se evaluaban como imágenes de figura independientes. La captura confirma que su alineación inline es intencional.
+- Corrección de QA: excluir `.remote-control-icon` y `.warning-icon` del control de centrado de figuras; conservar su verificación propia.
+- Respaldo del script antes de esta iteración: `3bd2335760588748a88a5a5c735df9820f6fd8ef`.
+- Capturas Chromium M3 móvil/escritorio inspeccionadas; distribución y avisos se visualizan sin overflow.
+- Repetir workflow completo para aprobar el cambio de QA.

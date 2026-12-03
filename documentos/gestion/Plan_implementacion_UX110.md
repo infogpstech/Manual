@@ -179,3 +179,8 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Se mantienen las 40 ejecuciones de mockups M1–M10 y los 20 controles de páginas productivas existentes.
 - Respaldos: mockup 9ef3300ff7271484a02cf74a49802178416ff783; script 2481e380c1c0eaf5accbfb59e269f936154ab53f.
 - No se modifica HTML productivo. Pendiente ejecutar workflow y revisar capturas M3.
+
+### Iteración QA 1 — diagnóstico y ajuste
+- Run 47102387912: axe y navegación PASS; responsive FAIL únicamente por 4 falsos positivos de centrado de iconos de control remoto inline en las leyendas M3.
+- Las capturas M3 móvil/escritorio y el JSON confirman: 36 imágenes cargadas, 3 avisos 34×34, 0 overflow y 0 alt ausentes.
+- Se excluyen los iconos inline de la prueba de centrado; la prueba específica de avisos se conserva. Repetir Chromium antes de cerrar.

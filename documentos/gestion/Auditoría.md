@@ -5193,3 +5193,9 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Se corrige el control de accesibilidad automatizado para admitir imágenes decorativas vacías solo si están marcadas `aria-hidden=true` o `role=presentation`.
 - Respaldos: mockup `9ef3300ff7271484a02cf74a49802178416ff783`; script `2481e380c1c0eaf5accbfb59e269f936154ab53f`.
 - No se modifica `modulos/modulo3.html`. Pendiente QA Chromium y revisión de capturas.
+
+### Iteración de QA — MAN-UX110/111-M3-CHROMIUM-01
+- Primera ejecución `47102387912`: 63 páginas/maquetas capturadas; axe-core y navegación SUCCESS; responsive falló en cuatro viewports M3 por el mismo falso positivo.
+- Evidencia JSON: las únicas cuatro incidencias son iconos `.remote-control-icon` inline incluidos por error en la aserción de centrado de figuras; no son imágenes de contenido independientes. No hay imágenes rotas, alt ausentes ni overflow en M3.
+- Capturas M3 móvil 390 y escritorio 1366 inspeccionadas. Tres avisos completos, iconos 34×34 y contenido dentro del viewport.
+- Ajuste limitado a excluir iconos inline y decorativos de la aserción de centrado; el test de iconos de advertencia sigue activo. No se cambia mockup ni producción.

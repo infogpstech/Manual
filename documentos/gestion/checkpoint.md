@@ -1,12 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-SLEEPMODE-SAFETY
-- Fecha: 2026-12-02. HEAD de inicio: `cabbf6d23abd62c7413fd2eefbf05f02fb1e7ce7`; tree: `17fec651862212422645e1323be88a9b5766af39`.
-- Respaldo exacto M7: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`.
-- Se eliminan instrucciones genéricas para retirar/desconectar sensores o forzar pestillos con destornillador; si una puerta debe permanecer abierta, usar solo procedimiento OEM. Cierre remoto condicionado a procedimiento OEM, vehículo sin personas dentro y salida segura del técnico. Tiempo de reposo según fabricante, sin intervalo universal 3–5 minutos.
-- Se corrige también la inferencia de que solo quedan activas líneas permanentes.
-- QA y Code Review pendientes.
-
 ### MAN-CP-MAN-UX115-MICROPHONE-PRIVACY
 - Fecha: 2026-12-02. HEAD de inicio: `68508256d9d6259484508036b78c97f6922f3bb6`; tree: `0078fb414e9514e4d4345d715d820839ee9ac510`.
 - Respaldo exacto M2: blob SHA `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
@@ -267,3 +260,12 @@
 - Respaldos exactos: mockup 9ef3300ff7271484a02cf74a49802178416ff783; script 2481e380c1c0eaf5accbfb59e269f936154ab53f.
 - HTML productivo M3 sin modificaciones.
 - Pendiente: ejecutar workflow Chromium y revisar capturas/reporte; Beta queda como seguimiento post-despliegue no bloqueante.
+
+### MAN-CP-MAN-UX110-111-M3-CHROMIUM-QA-ITERATION
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD previo: 76aa17974c84425e8a79d4d11fba68e690365d4a.
+- Run 47102387912: axe PASS, navegación PASS, responsive FAIL por 4 falsos positivos idénticos en M3 (iconos de control remoto inline medidos como imágenes independientes).
+- M3: 36 imágenes cargadas, 0 rotas, 0 alt ausentes; 3 avisos con iconos 34×34; sin overflow en 360/390/768/1366.
+- Capturas M3 móvil/escritorio inspeccionadas; composición correcta. El fallo no corresponde a defecto visual, sino al selector de QA.
+- Script respaldado: 3bd2335760588748a88a5a5c735df9820f6fd8ef. Se excluyen iconos inline/decorativos del centrado de figuras; se mantiene control específico de avisos.
+- Próximo: ejecutar de nuevo workflow Chromium completo y revisar artefactos.
