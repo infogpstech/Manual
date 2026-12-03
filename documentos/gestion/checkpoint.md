@@ -2562,3 +2562,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
 - Auditoría M8 actualizada con comparaciones inversas y QA estática sin bloqueantes.
 - Commit: `89571690f82032316e6358a2e20abdc7990f62c2`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
+- Plan UX096 registra el flujo M8 como implementado y mantiene QA navegador pendiente.
+- Commit: `c79257ae00e576300482c9e444a10206e9e0e3aa`.
