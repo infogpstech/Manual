@@ -19,8 +19,8 @@
 | image10.png | 69 | QR, sección de bomba tradicional | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
 | image11.png | 78 | QR, sección de bomba tipo ignición | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
 | image12.png | 96 | QR/identificación de líneas y estado de reposo | Embed insertado en M7, junto a Sleep Mode; reproducción pendiente de QA |
-| image13.png | 98, 100 | Extracción compuesta de candados para bloqueo/desbloqueo durante Sleep Mode | No usar como lámina compuesta: el usuario aclara que la extracción completa es errónea y que la fuente original estaba recortada para mostrar un solo icono. En M7 se usan los PNG individuales lock/unlock como referencias de botón; conservar el DOCX fuente sin alterar. |
-| image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Posible icono de apoyo; confirmar derechos y contexto |
+| image13.png | 98, 100 | Extracción compuesta errónea de candados para bloqueo/desbloqueo durante Sleep Mode | Excluida: no publicar como lámina compuesta. El usuario confirmó que la fuente original estaba recortada para mostrar iconos individuales; M7 utiliza los PNG lock/unlock individuales como referencias de botón. DOCX fuente sin alterar. |
+| image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Integrada en M7 como `assets/images/m7_testigo_motor.webp` (MAN-UX-PARTV-IMG-006C); WebP lossless, transparencia y alt verificados. QA visual responsive pendiente. |
 | image15.png | 125 | Tabla de fusibles; fuente indicada: Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
 | image16.png | 133 | Distribución de fusibles/relés Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
 | image17.png | 151 | Fotografía de fusilera en el contexto Ford Territory 2025 | Retener: específico de modelo |
@@ -46,5 +46,10 @@
 - image24 se reutiliza mediante el icono existente; no se crea duplicado.
 - Los cuatro QR se decodificaron y sus destinos se integraron como reproductores YouTube Privacy Enhanced Mode en M7. El usuario confirmó la propiedad de los videos. La reproducción efectiva, disponibilidad pública y restricciones de inserción requieren QA en navegador real; no se declara validación audiovisual del contenido.
 
-## Estado
-La relación medio→párrafo fuente queda trazada. La decisión de publicación continúa abierta para los medios que requieren validación técnica, OEM o de derechos. No se modificó HTML ni se publicaron nuevos assets en esta subfase.
+## Estado actualizado — 2026-12-02
+- La relación medio→párrafo fuente queda trazada.
+- image13 queda excluida como lámina compuesta; los dos iconos PNG individuales lock/unlock se utilizan en M7, M3 y M4 conforme a MAN-UX-IMG-LOCK-001. No reconstruir ni publicar la extracción compuesta.
+- image14 ya está integrada en M7 como `m7_testigo_motor.webp`; no solicitarla ni crear una copia adicional.
+- Los QR image10/11/12/29 están integrados como reproductores YouTube Privacy Enhanced Mode; reproducción, disponibilidad y restricciones de inserción siguen pendientes de QA en navegador real.
+- Las demás figuras técnicas mantienen sus restricciones de identificación de vehículo, validación OEM, seguridad y derechos. Esta matriz no autoriza su publicación.
+- La integración existente de image13/image14 consta en MAN-UX-PARTV-IMG-006C y en el checkpoint. Esta actualización solo corrige la trazabilidad documental; no modifica HTML, CSS ni assets.

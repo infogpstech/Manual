@@ -4554,3 +4554,13 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M1–M10: 120 imágenes; 0 alt ausentes; 0 IDs duplicados; div balanceados en los diez módulos.
 - M7 no contiene referencia al WebP compuesto; el CSS productivo conserva la regla `.remote-control-icon`.
 - La relación entre apertura de seguros y alimentación de bomba/ignición se mantiene específica por modelo y requiere evidencia OEM; no se generaliza.
+
+
+### MAN-UX-PARTV-IMG-006E — reconciliación de matriz Parte V (2026-12-02)
+- Se detectó una divergencia documental: image14 figuraba como pendiente pese a estar integrada en M7 como `assets/images/m7_testigo_motor.webp` en MAN-UX-PARTV-IMG-006C.
+- image13 aparecía descrita como extracción compuesta; la aclaración del usuario y el registro MAN-UX-IMG-LOCK-001 confirman que esa lámina es errónea y que los iconos individuales lock/unlock son los recursos correctos.
+- Se actualiza la matriz para marcar image13 compuesta como excluida e image14 como integrada. No se altera el DOCX fuente ni se modifican módulos, estilos o assets.
+- Los cuatro QR están insertados como reproductores, pero reproducción/disponibilidad y restricciones de inserción no están verificadas en navegador real. Se mantiene el pendiente.
+- El resto de figuras eléctricas, fusileras, BCM y motocicletas continúa sujeto a identificación exacta, revisión OEM/técnica y derechos. La actualización no autoriza su publicación.
+- **Respaldo:** matriz original blob `99617afbdb2034d50403377a183c097d451a2657`. **Plan:** `Plan_implementacion_UX103.md`.
+- **Resultado:** corrección documental puntual; QA visual responsive permanece pendiente.

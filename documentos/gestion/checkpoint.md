@@ -2671,3 +2671,15 @@
 - **HEAD comprobado antes de este registro:** `37adbe3c3814e0bb939a8caa6ce5675c6c61bef1`; status combinado vacío; workflows push asociados: ninguno.
 - **Divergencia con main:** `main` SHA `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; rama de trabajo divergida, 1634 ahead / 4 behind. No se modifica ni fusiona `main`.
 - **Siguiente:** continuar UX096-A con brechas M1/M10 solo cuando se disponga de fuente oficial/derechos y resolver UX096-C/D con fuentes verificables. QA visual, teclado y lector de pantalla sigue pendiente de navegador autorizado. Los bloqueos P0/OEM permanecen abiertos.
+
+
+### MAN-CP-MAN-UX-PARTV-IMG-006E — reconciliación documental
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD previo verificado: `e209156c8cce4402108fccead34d36afe84c8e76`; árbol base `bb22136a77c0aff5da3132afb21ecdc8c41a1c0b`.
+- Tarea MAN-UX-PARTV-IMG-006E, plan UX103.
+- Se auditaron los blobs de matriz, checkpoint, tareas, auditoría y changelog antes de editar. La matriz original queda respaldada por blob `99617afbdb2034d50403377a183c097d451a2657` en el historial Git.
+- Cambio: image13 compuesta se marca excluida por extracción errónea; los PNG individuales lock/unlock quedan como referencias válidas. image14 se marca integrada en M7 como `m7_testigo_motor.webp` (MAN-UX-PARTV-IMG-006C).
+- QR: embeds ya insertados; QA real de reproducción/disponibilidad sigue pendiente. Figuras técnicas no validadas permanecen restringidas por OEM/técnico/derechos.
+- No se modifica código, CSS, JavaScript ni assets. Sin cambios en main.
+- Validación prevista: releer todos los archivos después del commit, verificar el HEAD y el diff. QA visual de navegador no disponible y no se declara.
+- Próximo: continuar con la siguiente tarea editorial/UX P1 independiente; mantener bloqueos OEM y QA visual explícitos.

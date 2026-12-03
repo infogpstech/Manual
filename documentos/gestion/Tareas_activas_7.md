@@ -916,3 +916,15 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M1–M10: 120 imágenes, 0 atributos alt ausentes, 0 IDs duplicados, div balanceados en los diez módulos.
 - M7 sin referencia al WebP compuesto; CSS productivo mantiene `.remote-control-icon`.
 - Resultado: PASS estático. La asociación de botones con bomba/ignición queda condicionada a documentación OEM específica; no se añade como comportamiento universal.
+
+
+## MAN-UX-PARTV-IMG-006E — reconciliación documental de matriz Parte V
+- **Fecha:** 2026-12-02. **Fase:** P1 — trazabilidad documental.
+- **Estado:** actualización documental implementada; verificación post-commit pendiente.
+- Se corrige image13: la extracción compuesta es errónea y queda excluida; los PNG individuales lock/unlock son los recursos válidos ya integrados en M3/M4/M7.
+- Se corrige image14: ya integrada en M7 como `assets/images/m7_testigo_motor.webp` por MAN-UX-PARTV-IMG-006C; no duplicar ni volver a solicitar.
+- Se conserva el estado real de QR: reproductores insertados, QA de reproducción y disponibilidad en navegador pendiente.
+- No se modifica código productivo, CSS, JavaScript ni assets. Los diagramas y fotografías dependientes de modelo siguen bloqueados por validación OEM/técnica y derechos.
+- **Respaldo:** blob previo de la matriz `99617afbdb2034d50403377a183c097d451a2657`, conservado en historial Git.
+- **Plan:** `documentos/gestion/Plan_implementacion_UX103.md`.
+- **Criterio de cierre:** relectura de archivos tras commit, coincidencia de referencias, y checkpoint final. QA visual no se declara realizado.
