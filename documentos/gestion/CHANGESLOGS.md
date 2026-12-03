@@ -1362,3 +1362,6 @@
 
 
 | 2026-12-02 | documentos/gestion/Matriz_imagenes_Parte_V.md, documentos/gestion/Matriz_imagenes_Partes_II_III_IV_VI.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-SRC-CONTENT-009 | Se corrige la clasificación de la hoja de candados: extracción errónea de una fuente recortada a un icono; no reutilizar como imagen compuesta. M7 conserva los iconos individuales lock/unlock. |
+
+
+| 2026-12-02 | modulos/modulo9.html, assets/css/style.css, documentos/gestion/mockups/mockup_editorial_m9.html, documentos/gestion/IMAGENES_FALTANTES_MODULOS.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-GAPS-001 | Lista existente de cinco criterios de factibilidad convertida en flujo visual HTML/CSS numerado y responsive. Texto/orden preservados; sin imagen raster ni nuevos pasos técnicos. QA estática PASS; navegador pendiente. |
