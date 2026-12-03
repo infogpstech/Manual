@@ -107,3 +107,18 @@
 - M4: nuevo criterio de selección de fuente en 4.1, con exclusión de líneas de sensores/circuitos críticos y verificación de capacidad según documentación técnica.
 - Code Review estático preliminar: PASS; cambio limitado al alcance, sin modificar proceso de batería.
 - QA Chromium/axe/Pages pendiente.
+
+
+### Cierre MAN-UX115-POWER-PERIPH-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit: 3e17ddf9b3a6d87f6b2cb7020f5852314325eb40.
+- QA run 47097659924 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe 22 escaneos, 0 violaciones; M2/M4 sin incomplete. Pages run 47097657166 SUCCESS.
+- Limitación global: axe conserva REVIEW por iframe M7 y un incomplete M10 móvil; lector de pantalla y Beta real no ejecutados.
+
+## MAN-UX115-M6-RESTORE-FINISH-01 — cierre de restauración en desinstalación
+- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
+- Archivo: modulos/modulo6.html, sección 6.6.
+- Brechas: retirar solo fijaciones exclusivas del GPS que no sean parte de aislamiento/protección original; asegurar conductores originales y evitar cables expuestos, sueltos o innecesarios; confirmar con monitoreo el retiro del servicio cuando el proceso lo requiera.
+- Límites: no describir restauración genérica de cortes/relés; no seguir cables del botón de pánico como método universal; no añadir reglas de un mes/REC ni métodos de corte. No desconectar batería ni conducir para probar.
+- Respaldo M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
+- Siguiente: implementar la precisión de 6.6, comparar con respaldo, Code Review y QA.

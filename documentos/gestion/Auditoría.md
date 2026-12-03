@@ -5073,3 +5073,23 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Comparación con respaldos: M2 d1c61890d32d340c7894edc1d0590d63b52617bb; M4 05f9b280b73493a714e48b52605eabcffcd28623. Cambios limitados a las inserciones previstas.
 - Code Review estático: encabezados únicos; no se introducen pinouts ni colores; no se altera el proceso de batería; no se importa contenido de ocultamiento/confidencialidad del micrófono; los nuevos párrafos y listas se integran en las secciones existentes.
 - Pendiente: validar balance relativo de etiquetas/IDs, QA Chromium responsive, navegación/teclado, axe-core y Pages.
+
+
+### MAN-UX115-POWER-PERIPH-01 — QA y cierre
+- Commit probado: 3e17ddf9b3a6d87f6b2cb7020f5852314325eb40.
+- QA visual run 47097659924 SUCCESS: responsive 63/63; M2 y M4 productivos a 390/1366 px sin overflow, imágenes rotas, alt ausentes ni incidencias.
+- Navegación/teclado: 105/105 PASS.
+- axe-core: 22 escaneos, 0 violaciones y 0 hallazgos críticos/serios. M2/M4 sin incomplete en 390/1366. El reporte global permanece REVIEW por un iframe de M7 y un elemento incomplete de M10 móvil, ajenos a este cambio.
+- Pages build/deploy run 47097657166 SUCCESS. Capturas M2 móvil/escritorio inspeccionadas; contenido y jerarquía se integran sin overflow.
+- Resultado: MAN-UX115-POWER-PERIPH-01 COMPLETADA. No se certifica accesibilidad integral ni Beta real.
+
+
+### MAN-UX115-M6-RESTORE-FINISH-01 — auditoría de Parte VII 368–486
+- Fuente: artefacto Word→HTML 15683977547, bloques 368–486.
+- M6 6.6, líneas 165–183: ya cubre identificación del GPS/accesorios, consulta de OT/fotos, restauración mediante diagrama y procedimiento autorizado, verificación condicional de circuitos intervenidos, registro IMEI/SIM/funciones, fotografías y notificación a monitoreo.
+- M6 6.7, líneas 192–211: cubre evaluación del equipo/soporte, reprogramación autorizada o reemplazo compatible, no rehacer una instalación correcta por rutina, pruebas con monitoreo y actualización de OT.
+- Omisión puntual: bloques 404–406 piden retirar elementos exclusivos de la instalación y asegurar conductores originales, evitando cables expuestos o conectados innecesariamente. M6 menciona no dejar conductores sueltos, pero no distingue elementos de fijación de aislamiento/protección original ni menciona cables expuestos.
+- Omisión puntual: bloque 430 propone confirmar con monitoreo, cuando el proceso lo requiera, que el dispositivo quedó retirado del servicio. M6 indica notificar el retiro, pero no explicita esa confirmación condicional.
+- Decisión: añadir una indicación limitada en 6.6 para retirar solo fijaciones exclusivas del GPS que no formen parte del aislamiento/protección original, asegurar conductores y comprobar ausencia de cables expuestos/sueltos/innecesarios; precisar confirmación con monitoreo cuando corresponda.
+- No importar: método de localización siguiendo cable del botón de pánico (374), pasos genéricos de restauración de relés/cortes (409–412), método de bloqueo (439), periodo de vencimiento de un mes (466), sustitución REC por falta de tiempo (478) ni pinouts/procedimientos no validados. No cambiar procesos de batería ni introducir pruebas de corte/conducción.
+- Respaldo exacto M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.

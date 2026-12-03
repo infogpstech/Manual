@@ -1,11 +1,5 @@
 
 
-### MAN-CP-MAN-UX114-117-115-PROGRESS
-- Fecha: 2026-12-03. HEAD previo: `eafc0b15972564444b689fe613438a12fa9528f4`.
-- MAN-UX114/117: commit 23d1ce4; run 47023437636 PASS (63 responsive, 105 navegación, axe 22/0); Pages SUCCESS en 47023560829. Capturas M3/M9 móviles inspeccionadas.
-- MAN-UX115: comparador Word→HTML añadido. SHA de los siete DOCX fuente coinciden con commit c3307d8 del artefacto extracción #29. Run inicial 47023860214 se bloqueó en integrador de infografía M3 por CSS no relacionado; extracción había terminado 549 filas/0 errores.
-- Workflow ajustado con modo [parity-only] para saltar integradores y generar el reporte; run 47024196537 pendiente.
-
 ### MAN-CP-MAN-UX115-PARITY-OPT
 - Fecha: 2026-12-03. HEAD previo: `4953cfed99f4da69a53262a28d1b0be31dab1b4c`.
 - La primera ejecución del comparador quedó más tiempo del previsto en el cálculo difuso. Se optimiza el algoritmo: normalización y tokens precalculados por bloque HTML; cobertura de términos en lugar de SequenceMatcher repetido.
@@ -236,3 +230,13 @@
 - Respaldos M2/M4: d1c61890d32d340c7894edc1d0590d63b52617bb / 05f9b280b73493a714e48b52605eabcffcd28623.
 - Code Review estático preliminar PASS. QA Chromium responsive, navegación/teclado, axe-core y Pages pendientes.
 - Próximo: validar diff, etiquetas/IDs y ejecutar workflow QA; revisar artefactos antes de cerrar.
+
+### MAN-CP-MAN-UX115-M6-RESTORE-FINISH-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit previo verificado: 3e17ddf9b3a6d87f6b2cb7020f5852314325eb40.
+- MAN-UX115-POWER-PERIPH-01 completada: QA 47097659924 SUCCESS (responsive 63/63, navegación 105/105, axe 22 escaneos/0 violaciones); Pages 47097657166 SUCCESS.
+- Nueva tarea: MAN-UX115-M6-RESTORE-FINISH-01, Parte VII bloques 368–486.
+- Brechas validadas: retirar fijaciones exclusivas del GPS sin afectar aislamiento/protección original; asegurar conductores y evitar cables expuestos/sueltos/innecesarios; confirmar con monitoreo el retiro del servicio cuando el proceso lo requiera.
+- Respaldo exacto M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
+- Próximo: implementar en M6 6.6, revisar diff/Code Review y ejecutar QA.
+- Restricciones: no añadir pasos genéricos de relé/corte, no desconectar batería, no conducir para pruebas, no importar método de localización por botón de pánico ni reglas REC/tiempo no validadas.

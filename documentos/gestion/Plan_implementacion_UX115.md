@@ -203,3 +203,13 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - M4 4.1: selección de fuente de alimentación sin usar líneas de sensores/circuitos críticos y comprobación de capacidad para el consumo del GPS y accesorios.
 - Se excluyeron pinouts, colores, salidas, calibraciones y compatibilidad por modelo sin evidencia OEM. No se importó el contenido de micrófono 6–16 ni se modificó el proceso de batería.
 - Code Review estático preliminar PASS. QA pendiente.
+
+
+## MAN-UX115-M6-RESTORE-FINISH-01 — cierre de restauración en desinstalación (2026-12-03)
+- Estado: auditoría completada; implementación aprobada.
+- Archivo: modulos/modulo6.html, sección 6.6.
+- Añadir criterio para retirar solo fijaciones exclusivas de GPS que no sean parte del aislamiento/protección original; asegurar conductores originales y verificar que no queden cables expuestos, sueltos o conectados innecesariamente.
+- Precisar que, cuando el proceso lo requiera, se confirme con monitoreo que el equipo quedó retirado del servicio.
+- Mantener restauración de circuitos bajo diagrama/procedimiento autorizado. No agregar pasos de relé/corte, método de localización por botón de pánico, duración de vencimiento, reglas REC ni prueba con conducción/batería desconectada.
+- Respaldo M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
+- QA: diff acotado, Code Review y workflow Chromium/axe/Pages.
