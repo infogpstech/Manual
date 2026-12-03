@@ -2468,3 +2468,8 @@
 ### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
 - Auditoría registra la aclaración del usuario y la no reutilización de la extracción compuesta.
 - Commit: `b26dac958811291c4c3a1314a79337c8e0c83ec1`.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
+- Plan UX096 actualizado para excluir la extracción errónea de candados y remitir a los iconos individuales ya integrados.
+- Commit: `be3959e576af370ff75ad71523528d5aab1e5bf9`.
