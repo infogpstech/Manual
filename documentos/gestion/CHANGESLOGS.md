@@ -1483,3 +1483,7 @@
 | 2026-12-03 | documentos/gestion/Tareas_activas_12.md, documentos/gestion/Plan_implementacion_UX110.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX112/113/114/117 | Se registran cierres verificados de iconos y navegación; se documenta segunda ronda de títulos y composición tipográfica. |
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_12.md, documentos/gestion/Plan_implementacion_UX110.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX114/115/117 | Se registran resultados QA de títulos/tipografía y avance de comparador de contenido Word→HTML; modo parity-only para aislar integradores. |
+
+| 2026-12-03 | scripts/auditar_paridad_word_html.py | MAN-UX115 | Se convierte el índice de bloque a cadena al generar el resumen y se prepara ejecución parity-only. |
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml | MAN-UX115 | Se documenta el modo parity-only que omite integradores de imágenes para aislar la auditoría de contenido. |
+| 2026-12-03 | documentos/gestion/Tareas_activas_12.md, Plan_implementacion_UX110.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX115 | Se registra el error, su corrección, las evidencias de extracción y el run pendiente. |

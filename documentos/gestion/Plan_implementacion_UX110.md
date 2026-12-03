@@ -147,3 +147,10 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Se añade un comparador de siete TXT DOCX frente a los bloques de texto de M1–M10; produce un inventario candidato, no una decisión automática.
 - Run 47023860214 se detuvo en un integrador existente que rechaza cambios CSS no relacionados con image17. Se incorpora un modo parity-only que omite los siete integradores y ejecuta extracción + auditoría.
 - Run 47024196537 pendiente; revisar el artefacto y clasificar candidatos por seguridad, vigencia, derechos y correspondencia editorial.
+
+
+## MAN-UX115 — corrección del comparador Word→HTML (2026-12-03)
+- Se corrige conversión de indice_bloque a cadena al construir las entradas Markdown.
+- Se fuerza la ruta parity-only con marcador reconocido por el workflow, evitando ejecutar integradores M3/M5/M7 en la auditoría de contenido.
+- Verificación: run 47030790947 falló en integrador M3 antes del comparador; run 47031072302 pendiente, con extracción y pruebas iniciales superadas.
+- Criterio de aceptación: extractor y mapa completos, comparador sin excepciones, TSV/Markdown generados y artefacto subido; no se cierra hasta revisar los candidatos manualmente.

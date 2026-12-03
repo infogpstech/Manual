@@ -4907,3 +4907,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Respaldos DOCX verificados: los siete blobs de Partes I–VII coinciden entre commit fuente c3307d8 y la rama actual; los archivos Word originales no han cambiado.
 - Artefacto de extracción #29 (run 46878861942, commit c3307d8) contiene TXT de siete DOCX y PDF; se usa como evidencia previa porque los SHA de los siete DOCX son idénticos a los actuales.
 - Nuevo comparador añadido. Primera ejecución falló en el integrador de infografía M3 antes de ejecutar la auditoría; no falló la extracción (549 filas, 0 errores). Modo parity-only incorporado; ejecución pendiente.
+
+
+### MAN-UX115 — auditoría de comparador y pipeline (2026-12-03)
+- En run 47030790947 la extracción DOCX/PDF terminó y el mapa registró 260 referencias; inventario de medios: 549 filas, 251 imágenes PDF únicas nuevas, 24 páginas fallback, 223 medios DOCX, 78 duplicados reutilizados y 0 errores.
+- La auditoría Word→HTML falló al concatenar un índice entero con cadenas al construir el resumen Markdown.
+- Respaldo del comparador antes de corrección: 4d5d594555b9a07da4312e957f9ae368ea82b4d2; respaldo del workflow: dbc7a1bb3abcaf5d86e9e8092ed79aec6eba3b6a.
+- Corrección: conversión explícita del índice a string; commit parity-only para omitir integradores ajenos. Run 47031072302 pendiente.

@@ -3004,3 +3004,12 @@
 - Fecha: 2026-12-03. HEAD previo: `0a6afef4f4f8047e4f7f590280ca01ac35584276`.
 - Run 47024825809 llegó a la nueva auditoría, pero falló con NameError: tokens no definido debido a una sustitución incompleta del optimizador. Se corrigen las referencias a words() y se reemplaza el cálculo difuso por cobertura de términos precalculados.
 - Run parity-only nuevo con commit [parity-only] pendiente. El comparador sigue siendo candidato y exige revisión humana.
+
+
+### MAN-CP-MAN-UX115-PARITY-RUN
+- Fecha: 2026-12-03. HEAD de código: 3ce7e93bac558840aefcbb772798ea41c2aaf256.
+- Se corrigió el TypeError del resumen del comparador Word→HTML convirtiendo el índice de bloque a cadena.
+- El run 47030790947 confirmó extracción correcta (549 filas, 0 errores), pero ejecutó integrador M3 y falló antes del comparador.
+- Se incorporó marcador [parity-only] reconocido por el workflow para omitir integradores; run 47031072302 pendiente.
+- No cerrar MAN-UX115 hasta obtener TSV/Markdown y revisar manualmente candidatos.
+- Próximo: completar auditoría de paridad, después continuar la revisión contextual y dimensional de imágenes M1–M10.

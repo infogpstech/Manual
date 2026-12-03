@@ -165,3 +165,11 @@
 - El algoritmo no declara omisiones automáticamente; los candidatos deben revisarse manualmente y no autoriza importar contenido técnico inseguro, obsoleto, específico de modelo o sin derechos.
 - Primera ejecución run 47023860214 falló antes del nuevo paso por un guard existente en `integrar_infografia_m3.py` («diff CSS fuera de la regla image17»), ajeno al comparador.
 - Se añade modo `[parity-only]` al workflow para omitir integradores de imágenes y ejecutar solo extracción/auditoría. Run 47024196537 en curso.
+
+
+### MAN-UX115 — corrección de ejecución parity-only (2026-12-03)
+- El comparador generó el TSV, pero la creación del resumen falló al concatenar el índice entero del bloque con texto. Se convierte explícitamente a cadena.
+- Se refuerza la condición parity-only mediante el marcador en el mensaje del commit para omitir integradores visuales ajenos a la auditoría documental.
+- Run 47030790947 confirmó extracción completa (549 filas, 0 errores) y falló antes de la auditoría por ejecutar un integrador M3 no relacionado.
+- Run 47031072302 está en ejecución con el marcador parity-only; pendiente confirmar generación TSV/Markdown y artefacto.
+- No se importa texto automáticamente. Los candidatos requieren cotejo humano y validación técnica/editorial.
