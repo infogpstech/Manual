@@ -5003,3 +5003,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Cambio acotado propuesto: precisar el criterio de verificación con ejemplos condicionales (arranque/ignición, función intervenida, accesorios relacionados y ausencia de conexiones sueltas/expuestas), siempre conforme al procedimiento específico del vehículo.
 - Restricciones: no crear un procedimiento eléctrico nuevo; no ordenar desconectar batería; no conducir el vehículo; no añadir pruebas de corte ni manipulación de relés; no alterar la secuencia de desinstalación.
 - Dependencias/impacto: M6 sección 6.6; contenido de Parte VII 421–430. Impacto limitado a claridad de cierre de desinstalación.
+
+### Resultado de implementación MAN-UX115-M6-POSTCHECK-01 (2026-12-03)
+- Commit productivo: `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
+- Archivo: `modulos/modulo6.html`, sección 6.6. Se agregó un único elemento de lista para hacer explícito que la verificación posterior se limita a las funciones afectadas: ignición/arranque, seguros u otros accesorios, según corresponda.
+- Se incluyó el límite operativo solicitado: no efectuar pruebas de corte, no desconectar la batería y no conducir el vehículo durante esa verificación.
+- Comparación GitHub base `d5679ad469b3e717f6eea9dc6d4c6b4b68321823` → commit de cambio: únicamente `modulos/modulo6.html` recibió modificación productiva (+1 línea); los otros cinco cambios son gestión documental previamente registrados.
+- Code Review: cambio acotado, sin alterar estructura, IDs, navegación, estilos ni secuencia de desinstalación. Sin hallazgos blocking en la revisión manual.
+- Verificación estructural del HTML descargado desde el commit: un solo contenedor `m6-desinstalacion-gps`, nuevo texto una vez, etiquetas balanceadas (0 desajustes; 0 abiertas).
+- QA GitHub Actions: run `47093600136` en ejecución al registrar este resultado; Chromium responsive, navegación/teclado y axe-core WCAG pendientes. No marcar aprobado hasta que concluya.
