@@ -1635,3 +1635,5 @@
 
 | 2026-12-03 | modulos/modulo5.html, assets/images/m5_multimetro_digital.svg, documentos/gestion/Tareas_activas_24.md, Auditoría.md, checkpoint.md | MAN-UX-TOOLS-IMG-001 | Se cierra M5: multímetro SVG original del proyecto; QA responsive PASS. image8 de Parte V se transfiere a M7 bomba/fusilera, pendiente OEM/derechos. |
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_25.md, checkpoint.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se prepara activación automática de extracción al añadir documentos/fuentes/**, para procesar los nuevos manuales. |
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_25.md, Plan_implementacion_MAN-UX-SOURCE-EXTRACT-TRIGGER-001.md, checkpoint.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se inicia ajuste del trigger para que la incorporación de nuevos documentos fuente ejecute extracción y genere artefacto de texto/trazabilidad. |

@@ -5439,3 +5439,9 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - M5 responsive PASS en run 47125309976. `m5_multimetro_digital.svg` es original del proyecto (commit 18f5897e9b86a722294870d9f81e062262629f6f), sin recursos externos; la imagen con marca de agua no se publica.
 - image8.jpeg de Parte V muestra la parte posterior de la caja de fusibles/conector y conductores; no es un relé. El contexto es bomba/fusilera. Se asigna a M7 en MAN-UX-PARTV-IMG-006D como medio complementario, no como pinout universal; su publicación permanece sujeta a OEM/derechos.
 - La tarea M5 queda COMPLETADA. La revisión de image8 se mantiene en la tarea M7 006D.
+
+
+### MAN-UX-SOURCE-EXTRACT-TRIGGER-001 — inicio — 2026-12-03
+- Los cuatro archivos nuevos (Dashcam JC371 Manual v2 y GPS Tracker ST, DOCX/PDF) se añadieron en commit 8279f285. El workflow de extracción no se disparó porque el filtro de rutas no incluye `documentos/fuentes/**`.
+- Se añadirá ese patrón a `on.push.paths` y un artefacto secundario solo con texto/TSV para revisar el contenido y trazabilidad sin descargar el paquete completo de medios.
+- La ejecución debe preservar el estado ya integrado de M3/M5/M7; los integradores deben reconocer los recursos existentes y no crear duplicados.

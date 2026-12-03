@@ -447,3 +447,11 @@
 - image8.jpeg de Parte V es una foto de caja de fusibles/conector y cables, no un relé; se transfiere a M7 bomba/fusilera en MAN-UX-PARTV-IMG-006D, pendiente de OEM/derechos.
 - Próxima mejora: añadir `documentos/fuentes/**` a los paths del workflow extraccion-fuentes.yml, porque los dos nuevos documentos fuente no dispararon la extracción. Después revisar su contenido extraído.
 - Backup workflow: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b. main permanece protegido.
+
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-START
+- Fecha: 2026-12-03. HEAD inicial: 9cbeaf063d61a52299600fedfac710cdc71b61ca.
+- Los documentos Dashcam JC371 Manual v2 y GPS Tracker ST (DOCX/PDF) se añadieron en commit 8279f285, pero el workflow `.github/workflows/extraccion-fuentes.yml` no se ejecutó porque `documentos/fuentes/**` no figura en `on.push.paths`.
+- Backup workflow: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b.
+- Cambio previsto: añadir `documentos/fuentes/**` al trigger y publicar un artefacto pequeño de texto/trazabilidad además del paquete completo, para revisar las fuentes sin descargar todos los medios.
+- Los integradores existentes ya tienen evidencia de idempotencia; verificar que el nuevo run no cambie HTML/assets existentes. main no se modifica.
