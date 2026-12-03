@@ -4845,3 +4845,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Code Review previo al workflow: el selector QA espera 5 pasos y verifica la secuencia de 7 imágenes; las rutas coinciden con los assets presentes en el árbol. El CSS es específico de las clases nuevas, sin alterar la regla global de 260 px.
 - Comparación con respaldo: el diff esperado se limita al bloque de preparación/encendido, clase EPC, límites de formulario/procedimiento, reglas nuevas de pasos y aserciones QA.
 - Pendiente de confirmar mediante Chromium: dimensiones renderizadas y ausencia de overflow en 390/1366 px.
+
+
+### MAN-UX112 — corrección de PNG transparentes (2026-12-03)
+- Respaldo exacto CSS antes del cambio: `45e781867c0aec2d9f73214fcaaad17c831d0ce1`; harness: `a1c13fdff9553297c956f25a99082a2ece73c6cb`.
+- Se eliminan `background:#3f454b`, `padding:2px` y `border-radius:3px` tanto de la regla base como del override específico en `.img-container`. Se fijan valores transparent/0 para evitar herencia.
+- No se modifican los dos PNG ni el texto de M3/M7. La prueba automatizada ahora falla si detecta fondo opaco, padding o radio aplicado.
+- Pendiente inspección visual en capturas de M3/M7 y PASS del workflow.

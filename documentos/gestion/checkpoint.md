@@ -2935,3 +2935,10 @@
 - Orden de trabajo y procedimiento de recepción comparten límites CSS 680×900; EPC limitado a 112×46px.
 - BMW/EPC no se modifica sin evidencia OEM.
 - QA Chromium pendiente; no declarar aprobado hasta inspeccionar capturas y obtener workflow PASS.
+
+
+### MAN-CP-MAN-UX112-IMPLEMENTATION
+- Fecha: 2026-12-03. HEAD previo: `89a0711beac06c1ce84bc2f803401b075af2863d`.
+- Respaldo CSS `45e781867c0aec2d9f73214fcaaad17c831d0ce1`; QA `a1c13fdff9553297c956f25a99082a2ece73c6cb`.
+- MAN-UX112: eliminado fondo oscuro/padding/radio de los PNG Lock/Unlock mediante CSS; se conserva 24px inline. Harness verifica transparencia y tamaño. PNG originales intactos.
+- QA Chromium y revisión visual pendientes.

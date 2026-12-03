@@ -94,3 +94,9 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - EPC se limita a 112×46 px.
 - Se amplía QA para validar orden, carga, tamaño y coherencia de límites.
 - Este avance no cierra MAN-UX110/111: falta QA visual completa de M1–M10 y aplicar los hallazgos adicionales.
+
+
+## Avance MAN-UX112 — iconos transparentes (2026-12-03)
+- Reglas base y override de `.remote-control-icon` pasan a fondo transparente, padding 0 y border-radius 0; se mantiene altura 24px y ancho máximo 24px.
+- QA visual comprueba estilo calculado y dimensiones en todos los módulos.
+- Estado: implementación lista; pendiente workflow Chromium y revisión visual de capturas.

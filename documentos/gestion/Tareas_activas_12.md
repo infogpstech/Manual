@@ -89,3 +89,10 @@
 - EPC recibe clase específica y escala máxima 112×46px. No se añade referencia BMW hasta validar nomenclatura con documentación OEM.
 - QA Chromium se amplía para comprobar número/orden de pasos, imágenes cargadas, límites de tamaño EPC y max-width común de las dos infografías.
 - Pendiente: ejecución del workflow, inspección de capturas 390/1366, Code Review y aplicar la estrategia a otros procedimientos M1–M10.
+
+
+### MAN-UX112 — implementación CSS (2026-12-03)
+- Estado: IMPLEMENTACIÓN REALIZADA; QA Chromium pendiente.
+- Se elimina el fondo oscuro, padding y radio de borde de las reglas base y override de `.remote-control-icon`; se conserva tamaño máximo de 24 px y alineación inline.
+- Se amplía el harness visual para comprobar dimensiones, fondo transparente, padding cero y ausencia de marco en todas las referencias M1–M10.
+- Los PNG fuente no se modifican. Pendiente confirmar contraste y lectura visual en capturas reales de M3/M7.
