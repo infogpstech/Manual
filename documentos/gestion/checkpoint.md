@@ -3039,3 +3039,11 @@
 - Se corrigen tres bloques de texto: tensión/capacidad de baterías en serie/paralelo; indicador de voltaje del tablero y toma de encendedor; prohibición de inferir tensión por brillo del probador y medición con multímetro.
 - No se modifica la recomendación general sobre desconexión de batería porque requiere criterio OEM; tampoco pinouts, relés, cableado ni métodos de bloqueo.
 - Diff y Code Review estáticos pendientes de verificación final; el workflow `qa-visual-manual.yml` debe ejecutarse por cambio en `modulos/**`.
+
+
+### MAN-CP-MAN-UX115-PART-III-TRIAGE-QA
+- Fecha: 2026-12-02. HEAD probado: `aaa5f078d0dc5bb88ee4a1b0e7db5ed34cd93887`.
+- Parte III: 97 candidatos mapeados por rangos. Inspección M3, higiene/desmontaje M6, cableado M4 y señales/relés M7 ya cubren los principales temas. No importar contenido duplicado ni indicaciones de lubricantes, herramientas metálicas, calibres, cortes o esquemas específicos no validados.
+- QA run `47033029606`: SUCCESS. Navegación 105/105; responsive 63 ejecuciones y 0 incidencias; axe 0 violaciones y 0 críticas, pero estado REVIEW por 4 iframes de vídeo M7 (incomplete en 390/1366) y contraste incompleto M10 a 390 px.
+- No se localizó lista Beta independiente en 472 rutas del árbol; pendiente documental.
+- Próxima etapa: añadir a M7 el criterio seguro que separa aptitud de ubicación GPS y bloqueo remoto. Mantener `main` intacta.

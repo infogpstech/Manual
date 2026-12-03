@@ -107,3 +107,35 @@ La conexión disponible permitió consultar GitHub y el artefacto de Actions, pe
 - Se corrigió la explicación de tensión y capacidad nominal en baterías serie/paralelo; se cambió «tacómetro» por indicador de voltaje del tablero cuando esté equipado; se aclaró que la toma de encendedor puede estar conmutada; se eliminó el uso del brillo del probador de línea para estimar tensión y se indicó medir con multímetro y consultar documentación del vehículo.
 - Alcance: tres bloques de texto del apartado de identificación de voltaje. Sin cambios a procedimientos de desconexión de batería, pinouts, relés, cableado, estructura HTML, IDs, enlaces, CSS, JavaScript o imágenes.
 - Diff revisado por sustitución exacta: cada texto anterior apareció una sola vez. Comparación completa y pruebas automatizadas pendientes.
+
+
+## Revisión contextual detallada — Parte III (2026-12-02)
+
+Se contrastaron los 97 bloques candidatos (57 POSIBLE_OMISION y 40 REVISAR_PARAFRASIS) por rangos de la fuente, sin interpretar el estado heurístico como ausencia:
+
+| Bloques | Candidatos | Contraste actual | Decisión |
+|---|---:|---|---|
+| 1–28 | 9 | M3, secciones 3.1.5 y 3.1.8–3.1.10: inspección interior/exterior, tapizados, herramientas, llanta, comunicación y firma. | Cubierto; no duplicar. |
+| 29–44 | 6 | M3, identificación de tensión y baterías, líneas 260–279. | Corregidos tres párrafos en commit `aaa5f078`. No incorporar la regla general de mantener siempre conectada la batería. |
+| 46–66 | 17 | M7, sección 7.2.1, excluye coaxial, par trenzado, fibra y CAN de las pruebas no autorizadas. | Cobertura de seguridad existente; no copiar descripciones visuales de colores/conectores como identificación universal. |
+| 68–86 | 0 | Los bloques están marcados como exactos; M6, sección 6.4, cubre higiene y limpieza. | Sin acción. |
+| 88–110 | 20 | M6, secciones 6.1–6.5: herramientas plásticas, desmontaje gradual, conectores, prevención de daños y almacenamiento. | Cubierto en lo esencial. No importar la sugerencia de lubricante en aerosol ni uso de destornilladores metálicos para hacer palanca. |
+| 112–141 | 25 | M4, sección 4.1 y siguientes: ensamble, tendido, protección y conexiones; M7 cubre identificación de señales. | No importar calibres, ubicaciones de corte ni recorridos como reglas generales sin ficha técnica/validación por vehículo. |
+| 142–167 | 20 | M7, sección 7.1: funcionamiento y terminales de relé, advertencia técnica y límites de intervención. | No duplicar. No importar el esquema específico L200 2025 ni puentes de bobina sin diagrama OEM y revisión de la variante. |
+
+**Resultado de triage:** los principales temas de la Parte III están representados en M3/M4/M6/M7. La revisión no justifica importar en bloque los 97 candidatos. Quedan como pendientes de evidencia las afirmaciones específicas de vehículo/dispositivo y las reglas de desconexión de batería. Las tres correcciones de tensión se implementaron en M3 con respaldo documentado.
+
+## Parte VI — decisión de consolidación segura
+
+El texto «Vehículos no aptos» aporta un criterio general útil: instalación de localización y bloqueo remoto son decisiones separadas; si no existe método documentado y validado para la configuración exacta, no improvisar un corte. M7 ya contiene una advertencia para no aplicar esquemas universales y detenerse ante circuitos críticos. Se propone añadir explícitamente la distinción entre aptitud para ubicación y aptitud para bloqueo, sin reproducir la lista de marcas/modelos ni los métodos de corte de CDI/bobina de alta. La lista y los diagramas específicos permanecen BLOQUEADOS por falta de evidencia OEM adjunta.
+
+## Resultados de QA del commit `aaa5f078`
+
+GitHub Actions run `47033029606` — SUCCESS:
+- Navegación/teclado: **105/105 PASS**.
+- Responsive Chromium: **63 ejecuciones, 0 incidencias**.
+- axe-core: 22 combinaciones página/viewport, **0 violaciones**, 0 hallazgos críticos/bloqueantes.
+- Estado de informe axe: REVIEW, no PASS completo, por elementos `incomplete`: iframes de vídeo en M7 (ambos viewports) y contraste en celdas de M10 a 390 px. Requieren revisión manual; no se atribuyen a la edición de M3.
+- El informe de axe tiene un error de presentación en el total de escaneos (`[object Object]` repetido), aunque la tabla enumera 22 combinaciones. La cobertura se contabilizó desde `report.json`.
+
+No se encontró un archivo/lista Beta independiente en el árbol actual del repositorio (472 rutas inspeccionadas); las pruebas automatizadas vigentes están definidas en `.github/workflows/qa-visual-manual.yml` y `scripts/qa/`. La ausencia de una lista Beta se registra como pendiente documental, no como prueba ejecutada.

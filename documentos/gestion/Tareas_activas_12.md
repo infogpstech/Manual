@@ -200,3 +200,12 @@
 - Criterio: medición con multímetro correctamente configurado y consulta de especificaciones del vehículo. No se modifican pinouts, cableado, relés ni procedimientos de corte.
 - Diff previsto: 3 reemplazos textuales acotados en el bloque de voltaje; sin cambios de estructura, IDs, enlaces, CSS, JS ni imágenes.
 - Code Review estático y QA de Chromium pendientes de ejecutar tras el commit.
+
+
+### MAN-UX115 — cierre del triage contextual de Parte III y QA (2026-12-02)
+- Se mapearon los 97 candidatos de Parte III por rangos contra M3/M4/M6/M7. Los bloques sobre inspección interior/exterior, higiene, desmontaje, cableado y relés ya tienen cobertura temática suficiente; no se importan por duplicado.
+- No se importan recomendaciones de lubricar clips, usar destornilladores metálicos para hacer palanca, mantener siempre conectada la batería, calibres/ubicaciones de corte no validados ni el esquema L200 2025.
+- La Parte VI se continuará con la incorporación de un criterio general que separe aptitud para ubicación GPS de aptitud para bloqueo remoto, sin listas de modelos ni instrucciones de corte.
+- QA del commit aaa5f078: run 47033029606 SUCCESS; navegación 105/105; responsive 63/63 ejecuciones sin incidencias; axe-core 0 violaciones y 0 críticas, pero informe REVIEW por iframes M7 y contraste incompleto M10.
+- No se localizó una lista Beta independiente en el árbol del repositorio; se registra la carencia.
+- Próximo: incorporar el criterio general seguro en M7, respaldar el HTML y ejecutar de nuevo el workflow completo. Después continuar con la revisión de Parte VI y Parte VII, manteniendo bloqueados los contenidos no verificados o que promuevan captación encubierta.

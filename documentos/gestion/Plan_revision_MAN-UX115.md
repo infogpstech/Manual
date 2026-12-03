@@ -57,3 +57,11 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Correcciones limitadas a tres bloques del apartado de voltaje: precisión serie/paralelo, indicador del tablero/toma de encendedor y método de medición con multímetro.
 - No se incorpora la recomendación fuente de mantener siempre conectada la batería; se mantiene bloqueada hasta validar un procedimiento específico del fabricante.
 - Pendiente: diff contra respaldo, Code Review y workflow Chromium completo.
+
+
+## Revisión de Parte III y decisión para Parte VI (2026-12-02)
+- Parte III: 97 candidatos mapeados por rangos contra M3/M4/M6/M7. Los temas de inspección, higiene, desmontaje, cableado y relés ya tienen cobertura temática; no se importan duplicados. Las recomendaciones técnicas no verificadas quedan bloqueadas.
+- Corrección de tensión en M3 publicada en `aaa5f078`; QA run `47033029606` SUCCESS (105/105 navegación, 63 ejecuciones responsive sin incidencias, 0 violaciones axe, observaciones incomplete pendientes de revisión manual).
+- Parte VI: siguiente implementación acotada, añadir a M7 la distinción entre instalar ubicación GPS y habilitar bloqueo remoto. No importar lista de modelos ni método CDI/bobina de alta.
+- Parte VII: conservar bloqueo de contenido de micrófono oculto/secreto; no agregar pinouts ni compatibilidades sin ficha OEM exacta.
+- Lista Beta independiente no encontrada; utilizar temporalmente workflow QA vigente y mantener pendiente la formalización de la lista Beta.

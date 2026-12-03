@@ -1496,3 +1496,6 @@
 
 
 | 2026-12-02 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_revision_MAN-UX115.md, documentos/gestion/Tareas_activas_12.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se corrige precisión eléctrica de baterías serie/paralelo y método de identificación de tensión; se elimina inferencia por brillo de probador de línea. QA Chromium pendiente. |
+
+
+| 2026-12-02 | documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_revision_MAN-UX115.md, documentos/gestion/Tareas_activas_12.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se documenta el triage de los 97 candidatos de Parte III y el QA SUCCESS del commit aaa5f078; se decide consolidar en M7 un criterio seguro de no bloqueo sin procedimiento validado. |
