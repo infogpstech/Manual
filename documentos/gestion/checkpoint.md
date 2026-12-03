@@ -770,3 +770,9 @@
 - Se prepara un push en el script de QA para activar las suites Chromium, navegación y axe sobre esos cambios. Esperar resultados del run nuevo y revisar capturas/incomplete.
 
 - Commit de activación axe/Chromium: 47b04a7eb37803d4ed594a0ec79643851196ddb4.
+
+
+### Corrección de sintaxis QA
+- Run 47167812392: responsive falló antes de ejecutar pruebas por un `\\n` literal insertado al añadir un comentario dentro del `page.evaluate`; Node 22 reportó `SyntaxError: await is only valid in async functions` en la siguiente línea.
+- Se corrige el separador comentario/return para restaurar la estructura del callback; no cambia el cálculo ni los criterios.
+- Repetir las tres suites y verificar el resultado de axe y las capturas.
