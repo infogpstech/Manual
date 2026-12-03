@@ -8,7 +8,7 @@ Crear un módulo específico para instalar una segunda unidad GPS ST-907 a bordo
 ## Fuentes y método
 - Fuente primaria: `documentos/fuentes/GPS Tracker ST.docx`.
 - Cotejo: `GPS Tracker ST.pdf` (2 páginas).
-- Usar DOCX image2.jpeg como recurso compuesto de unidad/arnés e image3.png como ejemplo de orden de trabajo. No duplicar recortes PDF que muestran los mismos elementos.
+- La vista de referencia del módulo usa directamente las páginas 1 y 2 del PDF original, que reproducen la unidad/arnés y el ejemplo de orden de trabajo del DOCX. Así se conserva el material de origen sin generar copias raster duplicadas.
 - Auditoría detallada: `documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md`.
 
 ## Contenido previsto
@@ -32,3 +32,11 @@ Crear un módulo específico para instalar una segunda unidad GPS ST-907 a bordo
 
 ## Dependencia pendiente
 La información fuente respalda la separación física y eléctrica, pero no especifica una distancia cuantificada. Confirmar con responsable técnico si se requiere una medida mínima; de lo contrario mantener la indicación cualitativa «en una ubicación diferente y alejada de la unidad principal».
+
+
+## Implementación inicial en rama (2026-12-03)
+- Se crea `modulos/modulo11.html` con las cinco condiciones técnicas de alcance, separación física, alimentación, pines, registro R2 y prueba de ubicación.
+- Las vistas de páginas 1 y 2 del PDF se muestran en `iframe` accesibles con título y enlace alternativo; CSS responsivo limita el ancho y adapta la altura.
+- `assets/js/navigation.js` incorpora M11 en el índice y la paginación; `README.txt` refleja once módulos.
+- Se amplía QA responsive a M1–M11, QA de navegación a 11 módulos y axe-core a M1–M11.
+- Pendiente: ejecutar Actions, revisar capturas, confirmar PDF en Pages, corregir hallazgos y completar revisión técnica.
