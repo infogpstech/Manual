@@ -6,7 +6,7 @@ Base protegida: main (NO MODIFICAR).
 Fecha de registro: 2026-12-03.
 
 ## MAN-EDITORIAL-GPS-COMMANDS-001 — retirar programación interna de GPS
-- **Estado:** IMPLEMENTADA; QA y revisión final pendientes.
+- **Estado:** COMPLETADA. M1–M10 sin comandos AT/APN/servidor/frecuencia SMS; Actions run 47135012339: 115/115 navegación, 67/67 responsive, axe 22 escaneos/0 violaciones; Pages 47135007485 SUCCESS.
 - Retirar del manual el bloque «Configuración vía SMS (ejemplos estándar)» que incluye APN, servidor/IP y frecuencia con comandos AT.
 - Alcance editorial: localizar el bloque exacto y cualquier instrucción equivalente de programación interna/consulta de información del dispositivo GPS; retirar únicamente contenido de configuración específica de modelos que no sea un procedimiento general aplicable a los distintos equipos.
 - No retirar procedimientos generales de instalación, conexión, pruebas o puesta en servicio que sí correspondan al manual.
@@ -33,7 +33,7 @@ Fecha de registro: 2026-12-03.
 - Aceptación: módulo verificable contra fuente, imágenes pertinentes sin duplicados y referencias trazables.
 
 ## MAN-IMG-SIZE-ALIGN-001 — normalizar dimensiones de cuatro infografías
-- **Estado:** REGISTRADA; auditoría de dimensiones pendiente.
+- **Estado:** AUDITADA; implementación CSS pendiente. Dimensiones nativas y divergencia de límites CSS documentadas en Auditoria_MAN-IMG-ALIGNMENT-001.md; plan Plan_implementacion_MAN-UX-ALIGNMENT-001.md.
 - Igualar las dimensiones de presentación/archivo de las imágenes indicadas al tamaño de referencia `m1_inspeccion_de_vehiculo_5.png`, según se determine mediante inspección de metadatos y uso actual:
   - `m3_aseguramiento_area_trabajo.webp`
   - `m3_procedimiento_recepcion_vehiculo.webp`
@@ -42,13 +42,13 @@ Fecha de registro: 2026-12-03.
 - Preservar proporción, nitidez y contenido; no estirar ni recortar. Distinguir dimensiones nativas del archivo y dimensiones CSS renderizadas.
 
 ## MAN-IMG-FORM-REPLACE-001 — unificar formulario de orden de trabajo
-- **Estado:** REGISTRADA; auditoría de referencias pendiente.
+- **Estado:** AUDITADA; sustitución por WebP canónico y eliminación de presentación repetida pendientes. Comparación visual confirmada; el PNG se conserva hasta descartar consumidores fuera de M1–M10.
 - `m1_inspeccion_de_vehiculo_5.png` y `m3_formato_orden_trabajo_recepcion.webp` representan la misma imagen.
 - Sustituir la referencia/archivo de M1 por `m3_formato_orden_trabajo_recepcion.webp`, conservando las dimensiones actuales de presentación del recurso que ocupa el lugar de `m1_inspeccion_de_vehiculo_5.png`.
 - Mantener una sola fuente visual canónica; eliminar referencias duplicadas, no el archivo original hasta confirmar que no tiene otros consumidores. Actualizar alt si corresponde sin alterar el significado.
 
 ## MAN-IMG-HEIGHT-001 — igualar altura de dos imágenes
-- **Estado:** REGISTRADA; auditoría de dimensiones pendiente.
+- **Estado:** AUDITADA; la regla común ya fija 120 px escritorio/100 px móvil para las tres imágenes; falta prueba calculada automatizada, no se prevé CSS adicional.
 - Igualar la altura de:
   - `m3_giro_llave_y_testigos.webp`
   - `m1_inspeccion_de_vehiculo_7.png`
@@ -56,13 +56,13 @@ Fecha de registro: 2026-12-03.
 - Preservar proporciones; ajustar dimensiones de presentación o el archivo solo si la auditoría determina que es necesario.
 
 ## MAN-REMOTE-ICON-COPY-001 — retirar frase redundante de lock/unlock
-- **Estado:** REGISTRADA; auditoría de texto pendiente.
+- **Estado:** AUDITADA; el párrafo redundante está en M3 §3.1.7; retirar únicamente ese párrafo, preservando iconos y menciones operativas en M4/M7.
 - Retirar exclusivamente la frase: «Referencia del control remoto: cierre de seguros Icono del botón de cierre de seguros (lock) y apertura de seguros Icono del botón de apertura de seguros (unlock).»
 - No modificar las demás frases, instrucciones, iconos ni referencias donde aparezcan lock/unlock.
 - Aceptación: búsqueda textual y diff que demuestren la eliminación de esa frase exacta y preservación de las demás menciones.
 
 ## MAN-IMG-PAIR-001 — alinear imágenes 21 y 22 en horizontal
-- **Estado:** REGISTRADA; auditoría de layout pendiente.
+- **Estado:** AUDITADA; dos contenedores consecutivos en M3 §3.1.8.1. Implementar fila horizontal con scroll interno accesible en móvil y sin reducir altura de 260 px.
 - Mostrar `m1_inspeccion_de_vehiculo_21.png` y `m1_inspeccion_de_vehiculo_22.png` una al lado de la otra.
 - No reducir el tamaño actual de las imágenes. Mantener sus dimensiones actuales; si el contenedor no permite el ancho, ajustar solo el layout/contenedor o permitir desplazamiento horizontal accesible en móvil, sin escalar las imágenes hacia abajo.
 - Aceptación: comparación visual y medidas a 390 px y escritorio, sin overflow de página ni pérdida de legibilidad.

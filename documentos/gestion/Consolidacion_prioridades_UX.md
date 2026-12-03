@@ -292,3 +292,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-RECEPTION-IMG-009D: QA responsive completado; cotejo de image23/image25 y collages 27–30 pendiente.
 - MAN-UX-TOOLS-IMG-001: QA responsive M5 completado; siguiente prioridad: verificar origen/licencia del multímetro y correspondencia relay image8 frente a M7.
 - Los documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GPS Tracker ST, DOCX/PDF) se preservan; revisar su pertinencia sin asumir que sustentan esos assets.
+
+
+## Actualización de prioridades — 2026-12-03 (auditoría de imágenes M3)
+- MAN-EDITORIAL-GPS-COMMANDS-001: COMPLETADA; M1–M10 sin comandos AT/SMS específicos; QA 115/115 navegación, 67/67 responsive, axe 0 violaciones; Pages SUCCESS.
+- Siguiente bloque: MAN-IMG-SIZE-ALIGN-001, MAN-IMG-FORM-REPLACE-001, MAN-IMG-HEIGHT-001, MAN-REMOTE-ICON-COPY-001 y MAN-IMG-PAIR-001; auditoría/plan creados antes de editar.
+- Las imágenes raster se conservarán sin recorte ni estiramiento; las imágenes de encendido ya comparten alturas CSS 120/100 px y solo requieren prueba.

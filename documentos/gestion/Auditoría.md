@@ -5464,3 +5464,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Requisito de seguridad de contenido: no convertir comandos de un modelo en instrucciones universales; el futuro módulo ST-907 deberá expresar separación física de la unidad principal y alimentación constante/segura, con cada detalle contrastado con la fuente.
 - El README.md indicado no se encuentra en la raíz de la rama; existe README.txt. Se debe revisar README.txt en la siguiente lectura de contexto.
 - Evidencia: run 47129713277, job extract. Extracción textual, mapa de imágenes (296 referencias) e inventario de medios (645 filas, 0 errores) PASS; bloqueo posterior en scripts/integrar_imagenes_seguridad_m3.py: ancla de encendido ausente o duplicada.
+
+
+## Auditoría MAN-IMG-ALIGNMENT-001 — 2026-12-03
+- Auditoría detallada, dimensiones nativas, hashes, selectores CSS, referencias y propuestas: documentos/gestion/Auditoria_MAN-IMG-ALIGNMENT-001.md.
+- MAN-IMG-SIZE-ALIGN-001: las cuatro infografías M3 tienen dimensiones nativas distintas; tres heredan altura fija 260 px y la infografía de recepción usa altura automática limitada a 82vh/900px. Se requiere unificar límites de presentación con el formulario de referencia sin modificar archivos raster.
+- MAN-IMG-FORM-REPLACE-001: el PNG 1294×1112 y WebP 1200×1031 muestran el mismo formulario; PNG referenciado una vez en M3 §3.1.2 y WebP una vez en §3.1.4 más enlace ampliado. Se propone una sola presentación WebP canónica en §3.1.2 y retirar la segunda presentación. PNG histórico no se elimina hasta descartar consumidores externos a M1–M10.
+- MAN-IMG-HEIGHT-001: tres imágenes de encendido usan la misma regla CSS (120px escritorio/100px móvil); solo falta una aserción automatizada, no un cambio CSS.
+- MAN-REMOTE-ICON-COPY-001: párrafo redundante único en M3 §3.1.7; los iconos operativos de M4/M7 se conservan.
+- MAN-IMG-PAIR-001: imágenes 21/22 son contenedores separados; .image-sequence apila en móvil. Requiere wrapper horizontal dedicado con scroll interno accesible y altura 260px sin escalar.
+- La búsqueda M1–M10 posterior a la retirada SMS encontró 0 comandos AT/APN/servidor/frecuencia.

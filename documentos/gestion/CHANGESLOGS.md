@@ -1678,3 +1678,5 @@
 
 
 | 2026-12-03 | modulos/modulo1.html, documentos/gestion/Auditoria_MAN-EDITORIAL-GPS-COMMANDS-001.md, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-EDITORIAL-GPS-COMMANDS-001 | Se retira únicamente el bloque de configuración SMS con comandos AT específicos de modelo; se conservan definiciones y referencias generales no procedimentales. |
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-IMG-ALIGNMENT-001.md, documentos/gestion/Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Tareas_activas_26.md, Auditoría.md, checkpoint.md | MAN-IMG-ALIGNMENT-001 | Se documentan dimensiones/hashes de cuatro infografías, duplicidad de formulario, alturas existentes de encendido, frase redundante y layout de pareja 21/22; se registra plan antes de cambios productivos. |
