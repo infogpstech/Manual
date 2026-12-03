@@ -198,3 +198,9 @@
 
 /* MAN-UX-IMG-FLOW-003 — diagramas horizontales y figuras sin dimensiones */
 .img-container.figure-block-horizontal,.img-container.figure-block-unknown,.img-container.figure-block-context{clear:both;float:none;width:100%;max-width:100%;margin:18px auto;text-align:center}
+
+
+/* MAN-UX-IMG-GAPS-001 — flujo visual de factibilidad M9 */
+.feasibility-flow{list-style:none;counter-reset:feasibility-step;margin:18px 0;padding:0;display:grid;gap:10px}
+.feasibility-flow li{counter-increment:feasibility-step;position:relative;padding:14px 16px 14px 58px;border:1px solid var(--border);border-radius:8px;background:var(--surface-soft)}
+.feasibility-flow li::before{content:counter(feasibility-step);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--primary);font-weight:700}
