@@ -4962,3 +4962,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Parte VII, bloque 18: presenta el parlante como comunicación entre operador y conductor. No asumir bidireccionalidad; M2 conserva una descripción de mensajes de voz hacia la cabina y exige confirmar compatibilidad y procedimiento por variante.
 - Hallazgo de proceso: Parte VII, bloque 828 indica dejar la batería desconectada entre 24 y 48 horas para repetir una medición. Se clasifica BLOQUEADO porque contradice la recomendación/proceso del manual de no desconectar la batería. No incorporar esa prueba ni proponer conducir el vehículo para apagar testigos; el caso Honda es un ejemplo específico, no una regla universal.
 - Estado: auditoría parcial de candidatos; sin cambios productivos. Pendiente seguir clasificando los restantes bloques de Parte VI/VII, sin cerrar MAN-UX115.
+
+### MAN-UX115 — revisión de batería/consumo parasitario de Parte VII
+- Candidatos de Parte VII relacionados con batería y consumo parasitario revisados: bloques 662–829 y 830–855, además de 894.
+- Bloque 828 propone desconectar la batería durante 24–48 horas para diagnosticar su estado; se bloquea por contradecir el proceso vigente del manual.
+- Bloques 830–855 describen medición de consumo parasitario, conexión de multímetro en serie, rangos orientativos y valores esperados. No se importan: no hay procedimiento OEM/experto validado para los vehículos cubiertos, y los valores no deben convertirse en límites universales.
+- Bloques 747–789 y 894 proponen comparar consumo con GPS conectado/desconectado. Esta operación no es equivalente a desconectar la batería; solo podría ejecutarse conforme a procedimiento autorizado por vehículo y equipo. No se incorpora en bloque.
+- Contraste de procesos: M4 línea 256 recomienda una conexión que no requiera desconectar terminal de batería/chasis; M8 prohíbe pruebas genéricas de desconexión de batería y mediciones sin procedimiento aprobado. No se detecta contradicción en los pasajes actuales.
+- Aplicar el ejemplo Honda de MAN-PROCESS-FIDELITY-001 sin generalizar: no conducir el vehículo para apagar testigos. Sin cambios en HTML productivo.
