@@ -493,3 +493,14 @@
 - Respaldo del workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
 - Próximo: push de la actualización documental/workflow, revisar Actions, extracción y ambos artefactos; comprobar cero commits duplicados. main intacta.
 
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009C-INTEGRATOR-RETRY-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio: bda35e2a37d8c93ac9964626ac6ab5eb86fd1b73.
+- Run 47128863827: py_compile, extracción, mapeo e inventario PASS (645 filas; 0 errores). image16/image17 idempotencia PASS.
+- Nuevo bloqueo: scripts/integrar_imagenes_recepcion_m3.py blob a08f828742611520ece101683ff01b07e1219dc0; comparación inversa elimina inserciones image14/image15 que ya existen en el archivo base.
+- M3 blob e445333b34cfc45a1f748b9c9d60444e18684ef9: inserciones exactas únicas. CSS blob a7076183714c802902c3f299ed63e776a26b400f: selector recepción con reglas preexistentes en base/editorial/media query; selector identidad presente.
+- Assets image14/image15 existen (blobs 836e3ceef4c7684ff23dab7b25925be92c694b21 / 95cf1e1c30e5e83c949f73a2da30f256ef61b82c).
+- Acción: corregir tracking de inserciones añadidas y condición idempotente; no duplicar CSS ni alterar M3/assets ya integrados.
+- Próximo: Code Review, nuevo workflow, revisar integradores restantes y artefactos. main intacta.
+

@@ -38,3 +38,6 @@ Se ajusta scripts/integrar_infografia_m3.py para reconocer la integración exist
 
 ## Activación de QA por cambios del integrador
 El filtro on.push.paths incorpora scripts/integrar_infografia_m3.py y el paso de validación compila ese script junto con los extractores. Esto permite que una corrección futura del integrador active automáticamente el mismo flujo de extracción y validación. Respaldo workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
+
+## Segundo bloqueo detectado en QA
+El integrador scripts/integrar_imagenes_recepcion_m3.py retira image14 e image15 en la comparación inversa aunque ya estén presentes en el HTML base. La corrección debe rastrear las inserciones nuevas, eliminarlas solo si fueron añadidas en esta ejecución y comparar el resto exactamente. Para CSS, aceptar selectores preexistentes y no duplicarlos; preservar las reglas responsive existentes. Respaldo exacto: a08f828742611520ece101683ff01b07e1219dc0.

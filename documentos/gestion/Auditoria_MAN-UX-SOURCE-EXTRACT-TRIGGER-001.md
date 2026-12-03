@@ -51,3 +51,10 @@ HEAD auditado: effe125a93b40374bca900df3a5117b76b4bb845
 - Se añade el script al filtro y a py_compile, manteniendo el resto de triggers y pasos.
 - Respaldo workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
 - Esta modificación documental/CI activa la nueva ejecución; verificar compilación, extracción, integradores posteriores y artefactos.
+
+## Segunda ejecución: nuevo bloqueo de idempotencia en image14/image15
+- Run 47128863827: extracción/mapeo/inventario PASS; integrador image16/image17 PASS; falla scripts/integrar_imagenes_recepcion_m3.py.
+- Respaldo script: a08f828742611520ece101683ff01b07e1219dc0.
+- M3 ya contiene las dos inserciones exactas. El script elimina las dos durante comparación inversa aun cuando no las añadió en esta ejecución.
+- CSS tiene selectores preexistentes; recepción aparece cinco veces en reglas de base, editorial y media query; identidad una vez. No se debe añadir otro bloque.
+- Auditoría detallada y evidencia en documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009C-INTEGRATOR.md.

@@ -47,3 +47,13 @@ Base protegida: main (NO MODIFICAR).
 - Respaldo workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
 - QA por push pendiente: compilación del integrador, ejecución completa, artefactos y verificación de idempotencia.
 
+
+### Incidencia adicional — integrador de recepción/identidad M3 — 2026-12-03
+- Estado: EN CORRECCIÓN.
+- Run 47128863827: extracción y mapeo PASS; inventario 645 filas/0 errores; image16/image17 PASS; falla image14/image15 por comparación inversa HTML.
+- Auditoría detallada: documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009C-INTEGRATOR.md.
+- Respaldo del script: blob a08f828742611520ece101683ff01b07e1219dc0.
+- Las dos inserciones ya existen exactamente una vez en M3. El script elimina también las inserciones preexistentes durante su comparación inversa; debe eliminar solo las agregadas durante esta ejecución.
+- CSS tiene reglas existentes para ambos selectores; el selector de recepción aparece en reglas base, editorial y media query. No agregar reglas duplicadas ni alterar esos estilos.
+- Corregir idempotencia y comparación; validar IDs, alt, referencias y WebP antes de omitir commit duplicado.
+
