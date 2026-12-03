@@ -1,0 +1,87 @@
+# Plan de implementación MAN-UX110–MAN-UX117 — corrección editorial integral
+
+**Rama:** `redesign/manual-ux-2026-11-30`  
+**Inicio:** 2026-12-03  
+**Estado:** plan aprobado para auditoría e implementación por fases; sin cambios productivos en este commit.
+
+## Objetivo
+Restablecer la relación clara entre texto, pasos e imágenes, mejorar proporciones y legibilidad de los medios, corregir iconos transparentes, simplificar títulos y habilitar navegación secuencial entre módulos, manteniendo la fidelidad técnica de las siete fuentes Word.
+
+## Evidencia de auditoría inicial
+- `assets/css/style.css` aplica altura global de 260 px a `.img-container img`; hay excepciones específicas para formularios/infografías y pasos, pero no una regla específica para EPC.
+- `modulos/modulo3.html` ubica freno, selector y palanca en contenedores consecutivos después del texto de preparación; el procedimiento de encendido distribuye cada paso en listas separadas y figuras sueltas. EPC aparece en un contenedor genérico.
+- `assets/js/image-layout.js` agrupa contenedores de imagen consecutivos en `.image-sequence` sin interpretar el significado del texto anterior; las figuras cuadradas solo flotan cuando tienen un párrafo inmediatamente antes y después. Esto puede romper la asociación imagen/paso.
+- `.remote-control-icon` tiene fondo oscuro y padding en la regla base y en el override dentro de `.img-container`, aunque los recursos son PNG usados como iconos transparentes.
+- M3 utiliza el título «Flujo de Trabajo Profesional» y la etiqueta de retorno «Volver al inicio del módulo».
+- Los módulos no comparten una navegación anterior/siguiente consistente al final del contenido; M1/M2/M3/M9/M10 muestran distintas variantes de retorno y M4–M8 no muestran ese control en el final inspeccionado.
+- La imagen EPC es horizontal (1280×520) y hereda una altura de 260 px; por su relación de aspecto ocupa un ancho muy superior al de los testigos de tablero.
+- La extracción DOCX está implementada en GitHub Actions y produce texto, medios y mapa párrafo→imagen, pero el pipeline de extracción por sí solo no demuestra paridad de contenido Word→HTML.
+
+## Investigación externa
+- Se inspeccionaron las reglas CSS, el algoritmo de distribución de imágenes, las estructuras HTML y el pipeline de extracción DOCX del propio repositorio.
+- No hay herramienta de búsqueda web externa habilitada en esta sesión. No se atribuyen soluciones ni afirmaciones OEM a fuentes externas. La terminología BMW/EPC queda bloqueada hasta conseguir manual OEM o fuente técnica verificable.
+
+## Fases
+
+### Fase 0 — registro y auditoría (MAN-UX110–117)
+- Registrar tareas y requisitos verificables.
+- Registrar hallazgos, dependencias, riesgos y líneas afectadas.
+- Identificar las siete fuentes DOCX y la relación con los diez módulos.
+- No modificar archivos de producto durante la fase de auditoría.
+
+### Fase 1 — inventario visual y modelo editorial (MAN-UX110/111/117)
+- Inventariar medios de M1–M10 con contexto del párrafo/paso.
+- Medir dimensiones intrínsecas y renderizadas y revisar capturas.
+- Establecer variantes de figura: inline, float izquierda/derecha, bloque, secuencia y lámina completa.
+- M3 como primer caso: preparación del vehículo, procedimiento de encendido, EPC, orden de instalación y formulario.
+- Aplicar la dimensión renderizada de `m3_procedimiento_recepcion_vehiculo.webp` como referencia para las dos imágenes de formulario, después de medirla en Chromium.
+- Revisar infografías compuestas y determinar si sus paneles pueden recortarse sin perder información; no dividir cuando el flujo completo sea más comprensible.
+
+### Fase 2 — iconos transparentes (MAN-UX112)
+- Respaldar CSS.
+- Eliminar fondo, padding y radio artificial de los dos PNG lock/unlock.
+- Verificar alpha, color del pictograma, tamaño y referencias M3/M7.
+- Capturas con fondo blanco y superficie del manual.
+
+### Fase 3 — EPC/BMW (MAN-UX116)
+- Medir EPC, definir tamaño de testigo y ubicarlo junto al grupo correcto.
+- Verificar en documentación OEM la terminología de EPC y de los avisos BMW; no insertar BMW/EPC hasta resolver la equivalencia.
+- Conservar la explicación de Check Engine separada cuando represente un testigo diferente.
+
+### Fase 4 — navegación (MAN-UX113)
+- Diseñar una barra compacta anterior/siguiente dentro del contenido al final de cada módulo.
+- Definir extremos M1/M10, etiquetas y destino.
+- Simplificar retorno a «Volver al inicio».
+- Automatizar pruebas de rutas M1–M10, teclado y móvil.
+
+### Fase 5 — títulos y composición (MAN-UX114/117)
+- Revisar títulos H1–H4 y etiquetas TOC; acortar sin eliminar información del cuerpo.
+- Alinear títulos a la izquierda; mantener párrafos justificados.
+- Ajustar guionado/espaciado para español y composición de figuras a ambos lados del párrafo.
+- Verificar lectura y responsive en cuatro viewports.
+
+### Fase 6 — paridad Word/HTML (MAN-UX115)
+- Ejecutar extracción completa de las siete fuentes DOCX y PDF cuando aplique.
+- Comparar texto, listas, tablas, notas, advertencias e imágenes por sección.
+- Registrar todas las diferencias y decisión editorial antes de integrar.
+- No trasladar instrucciones inseguras, específicas de modelo no validadas, duplicados ni material sin autorización.
+
+### Fase 7 — QA y cierre por tarea
+- Copias exactas previas a cada cambio; no versionar respaldos temporales.
+- Comparación contra blobs de respaldo.
+- Code Review: bloqueantes, no bloqueantes y nitpicks.
+- Chromium 360/390/768/1366 px, imágenes decodificadas, overflow, enlaces, foco, capturas y axe-core.
+- Actualizar auditoría, tareas, changelog y checkpoint en cada commit.
+- Cerrar solo tareas con evidencia suficiente; no declarar accesibilidad integral sin lector de pantalla real.
+
+## Criterios globales de aceptación
+- Imágenes proporcionales, legibles y junto al texto/paso correspondiente.
+- Orden de secuencias inequívoco; iconos PNG transparentes sin fondo CSS.
+- EPC en escala coherente con los demás testigos; mención BMW solo con fuente OEM.
+- Botones anterior/siguiente funcionales y labels cortos.
+- Títulos económicos; cuerpo íntegro, párrafos justificados y títulos alineados a la izquierda.
+- Matriz de paridad de las siete fuentes Word con decisión para cada bloque.
+- Cero rutas rotas, overflow, imágenes fallidas o regresiones de navegación.
+
+## Punto de continuación
+La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el inventario visual y guardar respaldos exactos. El commit de registro no contiene cambios en HTML/CSS/JS de producción.

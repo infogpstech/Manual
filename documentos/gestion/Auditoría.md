@@ -4793,3 +4793,45 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Diez módulos: cero overflow, imágenes rotas, alt ausentes, discrepancias de tamaño editorial, errores JS o fallos de recursos locales en la matriz.
 - Se cierran MAN-UX104/105/107/108 y MAN-UX-HEIGHT-002 en su alcance automatizado; MAN-UX-IMG-074 queda validada visualmente en su alcance.
 - MAN-UX106/UX101 y MAN-UX-EDITORIAL-001 conservan solo las pruebas manuales de lector de pantalla/reproductores; no cerrar accesibilidad integral.
+
+
+## MAN-UX110–MAN-UX117 — auditoría inicial editorial y visual (2026-12-03)
+
+**HEAD auditado:** `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` — rama `redesign/manual-ux-2026-11-30`.  
+**Alcance:** M3/M7, CSS global, algoritmo de distribución de imágenes, navegación al final de módulos, gestión de fuentes Word y registro previo UX101.
+
+### Hallazgos confirmados
+1. **EPC sobredimensionado — P1.** `modulos/modulo3.html` líneas 286–296: `EPC_CHECK.png` se presenta en un `.img-container` genérico. El asset mide 1280×520 (relación 2.46:1) y la regla global de `assets/css/style.css` asigna 260 px de alto a imágenes dentro de `.img-container`. No existe excepción de tamaño específica para EPC. Resultado: puede ocupar unos 640 px de ancho en su relación natural y destaca desproporcionadamente frente a los demás testigos.
+2. **Secuencia de preparación/encendido fragmentada — P0.** M3 líneas 224–252: texto de preparación seguido por tres figuras sueltas; el procedimiento de encendido separa cada `<ol>` y coloca las figuras en contenedores independientes, sin encapsularlas dentro del `<li>` al que corresponden. La lectura depende de proximidad visual y puede percibirse como galerías.
+3. **Algoritmo de imágenes no semántico — P0.** `assets/js/image-layout.js` líneas 1–82 agrupa contenedores de imagen adyacentes en `.image-sequence`; no conoce pasos, captions ni relación semántica. Para figuras aisladas alterna floats solo si existen párrafos antes y después; no detecta `li` ni el contenido del paso. Dependencia directa para MAN-UX110/111/117.
+4. **Lock/Unlock con fondo añadido — P1.** `assets/css/style.css` regla base `.remote-control-icon` y override `.img-container img.remote-control-icon`: `background:#3f454b`, `padding:2px` y `border-radius:3px`. M3/M7 usan los PNG individuales inline. La presentación CSS añade un fondo que no forma parte del archivo.
+5. **Títulos y retorno — P1.** M3 línea 34 usa «Flujo de Trabajo Profesional»; M3 línea 383 «↑ Volver al inicio del módulo». Otros módulos tienen retorno inconsistente o ausente. Revisar diez módulos antes de normalizar.
+6. **Navegación secuencial ausente/inconsistente — P1.** No se observa un componente compartido anterior/siguiente al final de los módulos. M1, M2, M3, M9 y M10 muestran distintas formas de retorno; M4–M8 no muestran un control equivalente al final del HTML inspeccionado. Confirmar la estructura completa de cada archivo durante la auditoría de MAN-UX113.
+7. **Párrafos justificados y figuras — P1.** CSS global `.text-block{text-align:justify}`; títulos h1–h4 tienen color/line-height pero no regla explícita de alineación. El script de imágenes solo flota imágenes cuadradas con párrafos antes/después; cuando el grupo contiene varios contenedores consecutivos crea una fila flex. Esto no cubre bien imágenes junto a pasos `li` ni asegura buena justificación en columnas estrechas.
+8. **Orden de trabajo/formulario — P0.** M3 líneas 180–184 usa clases específicas para `m3_procedimiento_recepcion_vehiculo.webp` y `m3_formato_orden_trabajo_recepcion.webp`; la regla CSS permite máximos distintos (680 px y 760 px respectivamente). Debe medirse la primera en navegador y unificarse el tamaño visible solicitado.
+9. **Paridad Word/HTML — P0.** Existen siete DOCX fuente (Partes I–VII) y un PDF compilado. El workflow `.github/workflows/extraccion-fuentes.yml` extrae texto, tablas, medios y contexto de párrafo. Las matrices existentes trazan medios, pero no demuestran paridad completa de todos los párrafos/listas/tablas. Se necesita matriz de contenido sección por sección; no reintroducir material inseguro o específico de modelo sin validar.
+10. **BMW/EPC — P1, pendiente técnico.** La nota EPC actual está en M3 junto a testigos de tablero. El usuario propone relacionarla con BMW y Check Engine; no hay evidencia OEM disponible en esta auditoría que confirme esa nomenclatura para BMW. No publicar esa afirmación hasta verificar modelo/año y documentación del fabricante; puede tratarse de un testigo distinto como EML.
+11. **Infografías pequeñas/fuera de contexto — P0.** Los registros previos MAN-UX-EDITORIAL-001 y matrices de imágenes describen cobertura estática de 99/99 imágenes informativas, pero la cobertura estática no prueba legibilidad, tamaño ni correspondencia contextual. Requiere inspección visual completa, no solo contar etiquetas o medir altura.
+12. **Restricción de investigación externa.** Se revisaron las normas, README, código, scripts y matrices del repositorio. No hay herramienta web externa habilitada en esta sesión; las fuentes OEM y referencias externas se registran como pendientes, sin inventar citas.
+
+### Archivos y dependencias
+- `modulos/modulo3.html`: líneas 34–35, 180–184, 224–252, 286–296, 380–385.
+- `modulos/modulo7.html`: líneas 218–229, 317–320 y estructura final de contenido.
+- `assets/css/style.css`: reglas globales de imagen (incluida altura 260 px), `.remote-control-icon`, floats, `.image-sequence`, excepciones de M3 y media queries.
+- `assets/js/image-layout.js`: agrupación de contenedores y decisión float/bloque.
+- `assets/js/navigation.js`: panel/TOC compartidos; no contiene todavía navegación secuencial entre módulos.
+- `scripts/qa/visual-manual.cjs`, `scripts/qa/navigation-manual.cjs`: harnesses de Chromium ampliables para tamaños, asociación de figuras y navegación.
+- `documentos/fuentes/Manual Borrador_parte I.docx`–`VII.docx` y `scripts/mapear_imagenes_docx.py`: fuentes y extracción.
+- `documentos/gestion/Plan_QA_visual_UX101.md`, `IMAGENES_FALTANTES_MODULOS.md`, matrices de imágenes: evidencia previa parcial.
+
+### Riesgos
+- Cambiar altura global puede descomponer figuras ya validadas (M3/M5/M7); preferir clases específicas por función.
+- Reubicar figuras dentro de listas puede afectar estructura semántica, sangría y accesibilidad; conservar listas y usar figuras con caption o flex de paso.
+- Dividir infografías compuestas puede eliminar contexto, leyendas o advertencias; solo recortar con paneles visualmente independientes y comparación con fuente.
+- Quitar fondo CSS de iconos requiere confirmar que el pictograma se distingue sobre la superficie real y que el PNG conserva alpha.
+- Añadir navegación debe respetar rutas relativas y límites M1/M10; no crear enlaces circulares por defecto.
+- Recortar títulos no debe modificar IDs/hash, labels TOC ni significado técnico.
+- La comparación DOCX/HTML debe evitar volver a incorporar procedimientos que auditorías anteriores bloquearon por seguridad/OEM/derechos.
+
+### Respaldo de auditoría
+Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles en Git para `assets/css/style.css`, `modulos/modulo3.html`, `modulos/modulo7.html`, `assets/js/image-layout.js` y `assets/js/navigation.js`; se registrarán hashes exactos en el checkpoint antes de cada cambio. No se modificó código en esta fase.

@@ -1,0 +1,81 @@
+# MAN-UX110–MAN-UX117 — revisión editorial, imágenes y navegación
+
+**Rama:** `redesign/manual-ux-2026-11-30`  
+**Fecha de registro:** 2026-12-03  
+**Estado global:** REGISTRADAS; auditoría inicial en curso. No se declara ninguna implementación ni cierre.
+
+## MAN-UX110 — proporción y ubicación de imágenes
+- **Fase:** UX / fidelidad editorial y medios.
+- **Prioridad:** P0.
+- **Requisito inicial:** revisar las imágenes de todos los módulos porque varias aparecen desproporcionadas, demasiado grandes o pequeñas, fuera de contexto o alejadas del párrafo que explican.
+- **Requisitos derivados:** inventariar cada imagen con módulo, sección, párrafo/paso asociado, dimensiones intrínsecas, dimensiones renderizadas, proporción, función (icono/foto/diagrama/infografía/formulario) y decisión editorial; inspeccionar visualmente infografías; ajustar tamaño sin deformar ni recortar información; evitar que la regla global de altura de 260 px se aplique a recursos que requieren dimensiones propias; mantener responsive.
+- **Referencia obligatoria:** `m3_procedimiento_recepcion_vehiculo.webp` define la dimensión visual de referencia para la imagen de orden de instalación y el formulario de trabajo. Confirmar su tamaño renderizado real antes de fijar el valor común.
+- **Criterios de aceptación:** cada medio informativo es legible, mantiene proporción y queda asociado al texto correcto; no hay imágenes decorativas sobredimensionadas ni infografías ilegibles; 360/390/768/1366 px sin overflow ni medios rotos; capturas visuales por módulo.
+- **Archivos candidatos:** `modulos/modulo1.html`–`modulo10.html`, `assets/css/style.css`, `assets/js/image-layout.js` y recursos referenciados en `assets/images/`.
+
+## MAN-UX111 — imágenes dentro de procedimientos paso a paso
+- **Fase:** UX / secuencias de procedimiento.
+- **Prioridad:** P0.
+- **Requisito inicial:** insertar cada imagen junto al paso que ilustra, siguiendo el orden narrativo; prioridad inicial al procedimiento de preparación/encendido de M3.
+- **Requisitos derivados:** las imágenes de freno de estacionamiento, selector, transmisión manual, llave/posiciones START, pedal y botón Start/Stop deben acompañar al paso exacto; mantener una escala visual uniforme entre pasos relacionados; revisar otros procedimientos de M1–M10; identificar infografías compuestas y evaluar recortes independientes solo cuando los paneles puedan separarse sin pérdida de contexto, etiquetas o advertencias. Si no es seguro dividir, conservar el flujo completo junto al texto que lo explica.
+- **Criterios de aceptación:** orden imagen→paso inequívoco; escala consistente dentro de cada secuencia; el lector puede asociar cada medio con la acción correspondiente; versión móvil legible; no alterar instrucciones de seguridad ni procedimientos técnicos.
+
+## MAN-UX112 — iconos PNG transparentes Lock/Unlock
+- **Fase:** UX / tratamiento de recursos transparentes.
+- **Prioridad:** P1.
+- **Requisito inicial:** eliminar el fondo oscuro aplicado por CSS a los PNG transparentes `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png`, ya que impide distinguir correctamente el pictograma.
+- **Auditoría inicial:** `.remote-control-icon` y `.img-container img.remote-control-icon` definen `background:#3f454b`, padding y radio de borde.
+- **Criterios de aceptación:** transparencia real conservada; sin fondo, relleno ni marco añadidos; pictograma negro claramente visible sobre la superficie del manual; tamaño compacto uniforme y contraste comprobado en M3/M7 y en todas sus referencias; no alterar los archivos PNG.
+
+## MAN-UX113 — navegación anterior/siguiente
+- **Fase:** UX / navegación entre módulos.
+- **Prioridad:** P1.
+- **Requisito inicial:** incorporar controles al final del contenido de cada módulo para pasar al anterior o siguiente sin regresar al índice.
+- **Requisitos derivados:** navegación secuencial M1↔M10, enlaces correctos y accesibles; controles dentro del contenido del módulo, próximos al pie; estilo coherente con el manual; etiquetas cortas «Anterior» y «Siguiente»; el enlace existente debe decir únicamente «Volver al inicio». No incluir «módulo» ni explicar la estructura interna de la página en los labels.
+- **Decisión pendiente de diseño:** definir el comportamiento de los extremos M1/M10 (ocultar el control no aplicable o dirigirlo al índice) sin enlaces circulares inesperados.
+- **Criterios de aceptación:** diez rutas verificadas; orden correcto; teclado/lector de pantalla; responsive; no interfiere con acordeones ni anclas; textos visibles breves.
+
+## MAN-UX114 — economía del lenguaje en títulos
+- **Fase:** UX / edición y jerarquía.
+- **Prioridad:** P1.
+- **Requisito inicial:** acortar títulos redundantes o excesivamente técnicos, sin reducir el contenido explicativo.
+- **Ejemplos:** «Flujo de Trabajo Profesional» → evaluar «Flujo de trabajo»; «Volver al inicio del módulo» → «Volver al inicio». «Ciclo de trabajo» puede utilizarse cuando describa realmente un ciclo.
+- **Requisitos derivados:** revisar H1–H4, títulos de tablas, tarjetas y etiquetas TOC; conservar términos técnicos necesarios dentro del contenido y no eliminar numeración normativa si es requerida para trazabilidad.
+- **Criterios de aceptación:** títulos breves, claros y consistentes; texto explicativo íntegro; enlaces/IDs/TOC conservados o actualizados sin romper deep links.
+
+## MAN-UX115 — paridad de contenido Word → manual digital
+- **Fase:** contenido / trazabilidad documental.
+- **Prioridad:** P0.
+- **Requisito inicial:** verificar que el contenido pertinente que permanece en los siete documentos Word fuente haya sido trasladado al manual digital.
+- **Fuentes:** `documentos/fuentes/Manual Borrador_parte I.docx` a `Manual Borrador_parte VII.docx`; cotejar con M1–M10 y con el PDF compilado cuando corresponda.
+- **Requisitos derivados:** comparación sección por sección; detectar párrafos, listas, tablas, notas, advertencias, títulos y figuras omitidos; distinguir contenido vigente de duplicado, obsoleto, inseguro, específico de modelo o no autorizado; registrar equivalencia fuente→módulo/sección y decisión; no copiar en bloque ni reintroducir instrucciones OEM no validadas.
+- **Criterios de aceptación:** matriz de trazabilidad completa; todo contenido fuente con decisión explícita (trasladado, ya cubierto, duplicado, obsoleto, bloqueado por seguridad/derechos o pendiente); las omisiones justificadas quedan documentadas. No modificar los DOCX originales.
+
+## MAN-UX116 — testigo EPC y referencia BMW
+- **Fase:** contenido técnico / fidelidad de testigos.
+- **Prioridad:** P1.
+- **Requisito inicial:** reducir el EPC que actualmente aparece sobredimensionado en M3 y revisar su explicación; evaluar la mención de testigos en vehículos BMW junto al Check Engine.
+- **Auditoría inicial:** `EPC_CHECK.png` se muestra en un contenedor genérico y hereda la altura global de imagen editorial; el recurso es una lámina horizontal de 1280×520, no un icono de tablero con proporción cuadrada.
+- **Requisito técnico de validación:** no atribuir EPC a BMW ni presentarlo como equivalente al testigo de avería del motor sin comprobar manuales OEM/modelos concretos. Verificar si la referencia correcta para BMW es EML u otro aviso específico y distinguirlo de EPC/Check Engine. Registrar fuentes y alcance por modelo/año antes de editar el contenido.
+- **Criterios de aceptación:** EPC de tamaño visual comparable con los demás testigos; contexto y pie explicativo correctos; cualquier nota BMW respaldada por fuente OEM y terminología exacta.
+
+## MAN-UX117 — composición editorial de texto e imágenes
+- **Fase:** UX / legibilidad editorial.
+- **Prioridad:** P1.
+- **Requisito inicial:** mejorar la relación espacial entre párrafos e imágenes. Las imágenes contextuales deben poder ubicarse a izquierda o derecha con el texto rodeándolas; en móvil se adaptarán a su propio espacio cuando el ancho lo requiera. Las imágenes cuadradas no tienen que ocupar siempre una fila completa.
+- **Requisitos derivados:** mantener títulos alineados a la izquierda y párrafos justificados; evitar ríos de espacio en líneas justificadas mediante una estrategia tipográfica responsive en español; usar floats/figuras solo cuando el párrafo sea suficiente y el contexto inmediato sea inequívoco; limpiar el flujo alrededor de figuras; no separar imágenes de advertencias o pasos.
+- **Criterios de aceptación:** lectura fluida en móvil/tablet/escritorio; proporciones correctas; sin texto comprimido ni huecos excesivos; captions asociadas; sin superposiciones ni overflow.
+
+## Dependencias y orden de ejecución
+1. MAN-UX110 + MAN-UX111 + MAN-UX117: inventario visual, clasificación por contexto y corrección por lotes.
+2. MAN-UX112: tratamiento CSS de PNG transparentes, independiente y de alcance reducido.
+3. MAN-UX116: validación técnica de EPC/BMW antes de cualquier afirmación.
+4. MAN-UX113 + MAN-UX114: navegación y microcopy, con regresión de rutas/TOC.
+5. MAN-UX115: comparación completa de las siete fuentes Word con el contenido digital; integrar solo diferencias aprobadas.
+6. Ejecutar QA visual/funcional, comparación con respaldos, Code Review y checkpoint tras cada commit.
+
+## Restricciones
+- Solo rama `redesign/manual-ux-2026-11-30`; no modificar `main`.
+- No alterar las normas ni los DOCX fuente.
+- Cada modificación requiere auditoría, respaldo exacto, comparación, Code Review y pruebas.
+- La búsqueda externa no está disponible mediante las herramientas de esta sesión; cualquier afirmación que requiera fuente OEM se mantiene como pendiente y no se inventa evidencia.

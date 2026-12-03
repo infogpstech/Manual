@@ -2916,3 +2916,13 @@
 - MAN-UX109 cerrada en commit ff45c7baf93ba58e6d44ca278df5cc85fd1cc70c.
 - MAN-UX106 sigue REVIEW por iframes cross-origin M7, incomplete M10 y lector de pantalla real. UX101/EDITORIAL-001 mantienen validación manual de lector de pantalla/reproductores.
 - Próximo: avanzar UX101/UX106 solo con entorno real de lector de pantalla y revisión de reproductores; no declarar WCAG integral.
+
+
+### MAN-CP-MAN-UX110-117-REGISTER
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`. HEAD de inicio: `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c`; tree: `b3669d49e5c5023baf67e69aebaf07e6e2566fec`.
+- Se registran MAN-UX110–MAN-UX117 en `documentos/gestion/Tareas_activas_12.md`; plan: `documentos/gestion/Plan_implementacion_UX110.md`.
+- Auditoría inicial confirmada en M3/M7, CSS global, `image-layout.js`, navegación final, pipeline DOCX y matrices existentes. Detalles y riesgos en `Auditoría.md`.
+- Hallazgos clave: EPC horizontal 1280×520 hereda altura global 260 px; pasos de preparación/encendido M3 y sus imágenes están separados; CSS añade fondo oscuro/padding a PNG lock/unlock; agrupador de imágenes no reconoce listas; falta navegación anterior/siguiente común; formulario/orden tienen máximos CSS distintos; paridad de siete DOCX aún no demostrada.
+- BMW/EPC queda bloqueado hasta fuente OEM/modelo exacto; no insertar nomenclatura no verificada.
+- Investigación externa no disponible en herramientas de esta sesión; limitación registrada.
+- No se modificó HTML/CSS/JS ni los DOCX. Próximo: MAN-UX110/111, inventario visual y respaldo exacto antes de implementar.
