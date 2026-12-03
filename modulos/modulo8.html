@@ -158,6 +158,72 @@
       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>PRECAUCIÓN:</strong><p>No realice pruebas de corte, puentes, desconexión de batería, mediciones de corriente ni restauración de circuitos siguiendo instrucciones genéricas. Estas actividades requieren un procedimiento aprobado para el modelo del vehículo y la autorización técnica correspondiente.</p></div></div>
      </div>
     </div>
+    <button class="accordion" type="button">
+     8.4. Diagnóstico de descarga de la batería del vehículo
+    </button>
+    <div class="panel" id="m8-diagnostico-descarga-bateria">
+     <div class="text-block">
+      <p>Cuando un cliente reporte dificultades de arranque después de instalar un GPS, no atribuya la descarga al localizador únicamente por la coincidencia temporal. La evaluación debe distinguir entre el consumo propio del equipo, una instalación que altera el modo de reposo del vehículo y otras causas, como una batería deteriorada o una falla del sistema de carga.</p>
+      <h3>8.4.1. Batería interna del GPS y batería del vehículo</h3>
+      <p>Algunos localizadores incorporan una batería interna de respaldo. Su capacidad no representa el consumo que el dispositivo toma de la batería automotriz. Como referencias nominales indicadas en la documentación de los modelos de este manual:</p>
+      <ul>
+       <li>GV310LAU: 250 mAh.</li>
+       <li>GV58LAU: 190 mAh.</li>
+       <li>GV75W: 1100 mAh.</li>
+      </ul>
+      <p>Confirme siempre el modelo y la revisión exactos en la ficha técnica vigente. El consumo externo puede variar según la configuración, la cobertura, las transmisiones, el modo de reposo y el estado de la batería interna. Una batería interna descargada, deteriorada o desconectada puede modificar el comportamiento energético; no se debe asumir que el consumo permanece constante.</p>
+      <h3>8.4.2. Interpretación de consumos acumulados</h3>
+      <p>El consumo acumulado se estima mediante la relación:</p>
+      <p><strong>Consumo (Ah) = corriente (A) × tiempo (h)</strong></p>
+      <p>La fuente documenta una lectura puntual de 0,58 mA en una unidad GV310LAU. Es un ejemplo de medición, no una especificación universal ni un valor garantizado del modelo. Si una corriente de 0,58 mA se mantuviera de forma continua, el cálculo teórico sería:</p>
+      <div class="table-scroll" role="region" aria-label="Consumo teórico acumulado a 0,58 miliamperios" tabindex="0">
+       <table class="control-table">
+        <thead><tr><th>Tiempo estacionado</th><th>Consumo acumulado</th></tr></thead>
+        <tbody>
+         <tr><td>1 día</td><td>0,01392 Ah</td></tr>
+         <tr><td>7 días</td><td>0,09744 Ah</td></tr>
+         <tr><td>15 días</td><td>0,2088 Ah</td></tr>
+         <tr><td>30 días</td><td>0,4176 Ah</td></tr>
+         <tr><td>60 días</td><td>0,8352 Ah</td></tr>
+         <tr><td>90 días</td><td>1,2528 Ah</td></tr>
+        </tbody>
+       </table>
+      </div>
+      <p>En una batería de referencia de 60 Ah, 0,4176 Ah representan aproximadamente el 0,70 % de su capacidad nominal. Este cálculo no certifica el consumo real del GPS: la corriente cambia según los estados de funcionamiento y las condiciones de prueba.</p>
+      <h3>8.4.3. Revisión inicial de la instalación</h3>
+      <ol>
+       <li>Recopile el tiempo que permaneció estacionado el vehículo, cuándo comenzó el problema, la antigüedad de la batería, la frecuencia de uso y los accesorios eléctricos adicionales. Registre las respuestas en la Orden de Trabajo.</li>
+       <li>Inspeccione visualmente alimentación, tierra, señal de ignición, fusibles, portafusibles, terminales, empalmes y aislamiento. Busque conexiones flojas, conductores expuestos, derivaciones no autorizadas o contacto accidental con el chasis.</li>
+       <li>Verifique que la fuente de alimentación sea adecuada para el dispositivo y que no mantenga despiertos módulos que deberían entrar en reposo. La presencia de 12 V en un conductor no demuestra por sí sola que sea apto para alimentar un accesorio.</li>
+       <li>Si se detecta una alimentación incorrecta o inestable, la corrección debe seguir el diagrama del vehículo, las especificaciones del GPS y las protecciones eléctricas aprobadas. Una conexión directa a batería requiere protección y dimensionamiento adecuados; aumentar el calibre del cable no reduce por sí mismo el consumo.</li>
+      </ol>
+      <h3>8.4.4. Comparación del consumo parasitario</h3>
+      <p>Cuando la revisión inicial no explique la falla, un técnico autorizado puede comparar el consumo total del vehículo con el GPS conectado y desconectado, siempre que el procedimiento sea compatible con el vehículo y el equipo. Ambas mediciones deben realizarse bajo condiciones equivalentes: puertas y accesos cerrados, accesorios apagados, llave de proximidad alejada cuando corresponda y tiempo de reposo indicado por el fabricante.</p>
+      <p>Una lectura de referencia incluida en la fuente ilustra una condición de 180 mA con el GPS instalado y 35 mA con el GPS desconectado, con una diferencia de 145 mA. Es un ejemplo, no un límite ni un resultado atribuible automáticamente al consumo directo del GPS: la conexión podría mantener activos otros módulos del vehículo.</p>
+      <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>PRECAUCIÓN EN LAS MEDICIONES:</strong><p>La medición de corriente en serie puede provocar daños si se conecta incorrectamente o si se excede la capacidad del instrumento. Utilice equipo y procedimiento adecuados, o una pinza amperimétrica de corriente continua con resolución suficiente. Nunca conecte un multímetro configurado para medir corriente directamente entre los bornes positivo y negativo de la batería. No desconecte la batería ni el GPS para realizar esta comparación sin autorización y sin verificar las consecuencias para los módulos y las funciones del servicio.</p></div></div>
+      <p>Si la diferencia entre ambas pruebas es significativa, investigue la instalación y si algún módulo permanece activo. No concluya que el GPS consume por sí solo toda la diferencia. Si no existe una variación relevante, amplíe la evaluación hacia la batería, el sistema de carga y otros circuitos.</p>
+      <h3>8.4.5. Evaluación de la batería</h3>
+      <p>Una batería puede mostrar tensión en reposo aparentemente adecuada y, aun así, no disponer de capacidad suficiente para arrancar. Los siguientes valores son orientativos para baterías convencionales de plomo-ácido de 12 V, medidas en reposo y a temperatura moderada; no sustituyen las especificaciones del fabricante ni una prueba de capacidad.</p>
+      <div class="table-scroll" role="region" aria-label="Referencias orientativas de tensión en reposo de una batería de 12 voltios" tabindex="0">
+       <table class="control-table">
+        <thead><tr><th>Tensión en reposo</th><th>Interpretación orientativa</th></tr></thead>
+        <tbody>
+         <tr><td>12,6–12,8 V</td><td>Cargada o prácticamente cargada</td></tr>
+         <tr><td>12,4–12,5 V</td><td>Carga parcial</td></tr>
+         <tr><td>12,2–12,3 V</td><td>Carga considerablemente reducida</td></tr>
+         <tr><td>12,0–12,1 V</td><td>Muy descargada</td></tr>
+         <tr><td>Menos de 12,0 V</td><td>Descarga importante o posible anomalía; requiere comprobación</td></tr>
+        </tbody>
+       </table>
+      </div>
+      <p>Para determinar el estado de la batería, registre la tensión en reposo, inspeccione su carcasa y terminales y realice una prueba de conductancia o de carga con un equipo apropiado. Una lectura aislada no confirma que la batería esté en buen estado ni que esté deteriorada.</p>
+      <h3>8.4.6. Revisión del sistema de carga y otras causas</h3>
+      <p>Si el GPS y su instalación no explican la descarga, evalúe la batería y el sistema de carga. Entre las posibles causas se encuentran un alternador o regulador defectuoso, correa desgastada, conexiones deficientes, terminales corroídas, fusibles principales dañados, módulos que no entran en reposo, luces o accesorios activos, períodos prolongados de estacionamiento y trayectos cortos.</p>
+      <p>En sistemas convencionales puede observarse una tensión de carga aproximada de 13,8–14,7 V, pero los alternadores inteligentes pueden variar considerablemente. Compare siempre las mediciones con las especificaciones del fabricante; una lectura aislada no basta para declarar defectuoso el alternador. Cuando se requiera comprobar corriente de carga, utilice una pinza amperimétrica de corriente continua y el procedimiento previsto para el vehículo.</p>
+      <h3>Conclusión y registro</h3>
+      <p>La conclusión debe basarse en mediciones reproducibles y condiciones documentadas. Registre el estado visual y eléctrico de la instalación, las líneas verificadas, los consumos medidos, las condiciones de reposo, la comparación con el GPS conectado y desconectado cuando corresponda, las correcciones efectuadas y el resultado de las pruebas. Si no se encuentra una diferencia significativa, investigue la batería, el sistema de carga y los demás circuitos sin excluir ni atribuir responsabilidades por suposición.</p>
+     </div>
+    </div>
    </main>
    <footer>
     <p>
