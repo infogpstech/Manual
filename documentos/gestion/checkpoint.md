@@ -2485,3 +2485,8 @@
 - Respaldos exactos: M9 `9831847eeeefcf320926f9bf7f5d01ff554776e8`; CSS `3b86ddeac0e75a077b34548c65d5791f00c14799`; mockup M9 `c87ba098253a81fea008b721d204bd0715ea2d43`.
 - Diseño: conservar contenido y semántica, aplicar tarjetas numeradas neutras en una columna responsive. Sin imagen raster ni pasos nuevos.
 - Commit de registro: `d988e845ef820aaa9665ee5c510218ec06d225ff`. Siguiente: implementar y verificar comparación inversa.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M9-IMPLEMENT
+- M9 ahora aplica la clase semántica `feasibility-flow` a la lista existente de cinco criterios; el texto y el orden se conservan.
+- Commit: `46bd3caad46870dd58b2432775a1ec25fba6a862`.
