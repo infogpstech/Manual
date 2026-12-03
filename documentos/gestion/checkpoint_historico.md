@@ -5481,3 +5481,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Parte VII: pinouts de periféricos bloqueados sin fichas exactas; requisitos generales 57–366 presentan solapamiento con módulos actuales; desinstalación/reactivación 368–486 requiere cotejo granular con M6; diagnóstico 487–660 con M5/M7/M8.
 - No se modificó HTML productivo. MAN-UX115 permanece EN CURSO. MAN-UX-SAFETY-011 sigue bloqueado. La rama main no se modificó.
 - Próximo: cotejo bloque a bloque de Parte VII 368–660, después 57–366 y candidatos restantes de VI/VII; continuar sin cerrar la tarea antes de completar clasificación y pruebas.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-PART-VII-DIAGNOSTIC-REVIEW
+- Fecha: 2026-12-03. HEAD previo: `04a7931954dba649089c6ca5d3e8dadb18d5bbb1`.
+- Cotejados bloques 368–660 de Parte VII con M6/M7/M8. Desinstalación/reactivación y diagnóstico presentan cobertura temática; la matriz de subpasos sigue pendiente.
+- Bloques 524–576: no importar inversión genérica de conexiones del relé (bloque 570); requiere diagrama OEM/configuración exacta. Fusibles deben conservar tipo y amperaje especificados.
+- Bloques 593–634: desconectar GPS no equivale a desconectar batería. La restauración del arnés no habilita improvisar conexiones.
+- Bloques 635–660: no importar colores/pines de ignición o botón de pánico sin evidencia.
+- Sin cambios en HTML productivo. Próximo: cotejo granular M6/M8 y revisión de candidatos restantes. MAN-UX115 continúa abierta.

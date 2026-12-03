@@ -13,3 +13,8 @@ Rama base protegida: `main` (NO MODIFICAR).
 - Implementación: medir en Chromium el contraste de texto/fondo efectivo de cada celda de tabla; 18 celdas M8 y 10 M10 a 390/1366; umbral 4.5:1. No se modifica HTML/CSS productivo ni se elimina scroll.
 - Conservar los resultados axe incomplete y añadir evidencia de contraste computado; fallar si alguna celda está por debajo de 4.5:1.
 - Beta posterior al despliegue no bloquea.
+
+
+### Ajuste del parser de contraste
+- Se detectó y corrigió doble escape en el regex RGB/RGBA antes de aceptar resultados; el primer run sobre el commit anterior no se usa como validación final.
+- Repetir QA Chromium completo y revisar los valores de contraste medidos.

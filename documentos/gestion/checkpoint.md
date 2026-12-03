@@ -1,13 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PART-VII-DIAGNOSTIC-REVIEW
-- Fecha: 2026-12-03. HEAD previo: `04a7931954dba649089c6ca5d3e8dadb18d5bbb1`.
-- Cotejados bloques 368–660 de Parte VII con M6/M7/M8. Desinstalación/reactivación y diagnóstico presentan cobertura temática; la matriz de subpasos sigue pendiente.
-- Bloques 524–576: no importar inversión genérica de conexiones del relé (bloque 570); requiere diagrama OEM/configuración exacta. Fusibles deben conservar tipo y amperaje especificados.
-- Bloques 593–634: desconectar GPS no equivale a desconectar batería. La restauración del arnés no habilita improvisar conexiones.
-- Bloques 635–660: no importar colores/pines de ignición o botón de pánico sin evidencia.
-- Sin cambios en HTML productivo. Próximo: cotejo granular M6/M8 y revisión de candidatos restantes. MAN-UX115 continúa abierta.
-
 ### MAN-CP-MAN-UX115-M6-IMPLEMENTATION-START
 - Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
 - Inicio de implementación atómica `MAN-UX115-M6-POSTCHECK-01`.
@@ -279,3 +271,10 @@
 - Se inicia MAN-UX114/117-AXE-TABLE-CONTRAST: añadir verificación explícita de contraste computado para las celdas M8/M10, sin retirar scroll accesible ni cambiar contenido.
 - Umbral WCAG AA para texto normal: 4.5:1; verificar 18 celdas M8 y 10 celdas M10 en móvil/escritorio.
 - Beta posterior al despliegue no bloquea.
+
+### MAN-CP-MAN-UX114-117-AXE-CONTRAST-PARSER-FIX
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- En revisión del script instrumentado se detectó doble escape en el patrón de parseo rgb/rgba antes de completar la primera ejecución.
+- Se corrige el regex para reconocer colores computados Chromium; no cambia HTML/CSS productivo ni el criterio WCAG 4.5:1.
+- Se conserva el respaldo original del script en el registro previo.
+- Ejecutar el workflow de nuevo sobre este commit y revisar reporte/artefactos.

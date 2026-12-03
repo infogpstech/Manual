@@ -1588,3 +1588,5 @@
 | 2026-12-03 | documentos/gestion/Auditoría.md, documentos/gestion/Consolidacion_prioridades_UX.md | MAN-UX-AUD-040 | Hallazgo histórico del glosario clasificado SUPERSEDED: el M1 actual ya no contiene esa sección ni la errata descrita. |
 
 | 2026-12-03 | scripts/qa/accessibility-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_18.md | MAN-UX114/117-AXE-TABLE-CONTRAST | Se añade comprobación Chromium de contraste efectivo 4.5:1 para todas las celdas de M8/M10, manteniendo wrappers desplazables y reporte axe original. |
+
+| 2026-12-03 | scripts/qa/accessibility-manual.cjs, documentos/gestion/checkpoint.md | MAN-UX114/117-AXE-CONTRAST-PARSER-FIX | Se corrige el parser RGB/RGBA del cálculo de contraste antes de validar los resultados. |

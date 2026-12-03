@@ -30,7 +30,7 @@ const scans=[],fatal=[];
      await page.addScriptTag({content:axe.source});
      const results=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','best-practice']}}));
      const tableContrastChecks=await page.evaluate(()=>{
-      const parse=color=>{const m=color.match(/rgba?\\(([^)]+)\\)/);if(!m)return null;const p=m[1].split(',').map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};};
+      const parse=color=>{const m=color.match(/rgba?\(([^)]+)\)/);if(!m)return null;const p=m[1].split(',').map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};};
       const opaqueBackground=el=>{for(let node=el;node;node=node.parentElement){const c=parse(getComputedStyle(node).backgroundColor);if(c&&c.a>=0.98)return c;}return {r:255,g:255,b:255,a:1};};
       const luminance=c=>{const f=v=>{v/=255;return v<=0.04045?v/12.92:Math.pow((v+0.055)/1.055,2.4);};return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b);};
       return Array.from(document.querySelectorAll('.table-scroll .control-table th,.table-scroll .control-table td')).map(cell=>{const fg=parse(getComputedStyle(cell).color),bg=opaqueBackground(cell);if(!fg)return {text:(cell.innerText||'').trim(),ratio:0,foreground:getComputedStyle(cell).color,background:bg};const a=luminance(fg),b=luminance(bg);return {text:(cell.innerText||'').trim().slice(0,100),foreground:getComputedStyle(cell).color,background:'rgb('+bg.r+', '+bg.g+', '+bg.b+')',ratio:Number(((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)).toFixed(2))};});
