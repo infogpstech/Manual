@@ -841,3 +841,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **M9:** contiene criterios generales de factibilidad/suspensión (33–41); no contiene una lista específica de modelos.
 - **Respaldos actuales:** M2 `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; M7 `d8eb475cafe7e4bb69c6bfda485c84c9adacc006`; M9 `9831847eeeefcf320926f9bf7f5d01ff554776e8`.
 - **Siguiente:** solicitar/revisar diagramas y manuales OEM específicos para los modelos citados y aprobación del responsable técnico; mientras tanto, mantener los bloqueos y continuar tareas editoriales no dependientes de P0.
+
+
+### MAN-SRC-CONTENT-009 — aclaración de imagen de candados (2026-12-02)
+- El usuario aclara que la lámina con varias filas de candados es una extracción errónea: el original estaba recortado para mostrar un solo icono. No debe interpretarse como una secuencia de varios candados ni publicarse como recurso compuesto.
+- La matriz Parte V image13 y la huella duplicada V image13 / VI image9 quedan marcadas como artefactos de extracción no reutilizables.
+- M7 utiliza los dos PNG individuales `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` como referencias inline en las filas/acciones del control remoto. No se altera el DOCX fuente original.
+- Las matrices `Matriz_imagenes_Parte_V.md` y `Matriz_imagenes_Partes_II_III_IV_VI.md` fueron actualizadas; la implementación web ya está registrada en MAN-UX-IMG-LOCK-001.
