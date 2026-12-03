@@ -77,3 +77,9 @@ Fecha: 2026-12-03.
 - Respaldo QA: f7305209a119a5a9ceb3c783b3202876b5393633.
 - Run extracción 47209809935: SUCCESS; commit M11 120b45d392c19018f48e4bd6d6eebcb80867b0d5.
 - Pendiente: workflow QA visual, navegación y accesibilidad.
+
+
+### MAN-MODULE-JC371-001 — QA M12
+- Navegación/teclado ampliados a 12 módulos (91a73c192e831473927ccb0368041d858a20a07d).
+- axe-core ampliado a M1–M12 (7daeb6a15fb45f56ca2d63ae11bea2fea5760bbd).
+- Pendiente: ejecutar suites contra M12, validar rutas/paginación y revisar resultados.

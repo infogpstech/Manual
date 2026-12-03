@@ -339,3 +339,9 @@
 - Integrador scripts/integrar_dashcam_jc371.py: extrae párrafos, tablas e imágenes del DOCX y genera HTML contextual; no incrusta PDF.
 - Workflow de extracción ejecutará el integrador y registrará auditoría, changelog, Beta y checkpoint en el commit generado.
 - Navegación global se amplía a doce módulos. QA posterior obligatorio.
+
+
+## MAN-CP-MAN-MODULE-JC371-QA-001 — ampliación de cobertura M12
+- Commit QA navegación: 91a73c192e831473927ccb0368041d858a20a07d amplía TOC, grupos, rutas y paginación a 12 módulos.
+- Commit QA accesibilidad: 7daeb6a15fb45f56ca2d63ae11bea2fea5760bbd amplía axe-core a M1–M12.
+- La integración M12 y QA responsive siguen en ejecución; este checkpoint recupera la trazabilidad de los commits de QA.
