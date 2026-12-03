@@ -800,3 +800,5 @@
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit 5b689a1ce377b3f41637fb97c6fe934438c5c412 actualizó README.txt para reflejar once módulos y once páginas HTML. El repositorio no contiene README.md en la raíz; README.txt es el archivo de arquitectura existente.
 
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit b8352baa2cc537d282351c4a741e0eac4840470b actualizó el plan M11 para reflejar la implementación real y la decisión de previsualizar páginas del PDF original en vez de duplicar imágenes extraídas.
+
+- Continuidad MAN-MODULE-ST907-BACKUP-001: commit 32295a7a22eab27767e42cee349c9b8b6218d451 actualizó Tareas_activas_26.md a IMPLEMENTADO / QA pendiente y conserva JC371 como siguiente módulo tras cerrar ST-907.
