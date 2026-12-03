@@ -112,3 +112,9 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - El reporte global conserva estado REVIEW por iframes de vídeo externos de M7 y un incomplete M10. No cerrar la revisión global de accesibilidad por este resultado.
 - El QA automatizado no sustituye pruebas reales de audio ni valida pinouts/compatibilidad OEM.
 - Siguiente fase: clasificación contextual de Parte VI (106 candidatos) y Parte VII (665 candidatos); preservar los procesos del manual y las normas editoriales vigentes.
+
+## Triage contextual de Partes VI/VII — 2026-12-03
+- Parte VI: 121 bloques, 106 candidatos heurísticos. Se clasificó tramo inicial: cortes CDI/bobina y listas por modelo quedan bloqueados sin evidencia OEM; la separación ubicación GPS/bloqueo ya está cubierta en M7; no duplicar.
+- Parte VII: 816 bloques, 665 candidatos. No importar ubicaciones ocultas/confidencialidad de micrófono. El bloque fuente sobre parlante bidireccional requiere verificación funcional y no se afirma en M2. El bloque 828 propone una prueba con batería desconectada 24–48 h y queda bloqueado por contradecir el proceso del manual.
+- Aplicar las normas MAN-EDITORIAL-NOLEGAL-001 y MAN-PROCESS-FIDELITY-001; no añadir términos legales, ni alterar procesos. No se modificó HTML productivo.
+- La revisión sigue abierta; continuar clasificación detallada de candidatos de VI/VII.
