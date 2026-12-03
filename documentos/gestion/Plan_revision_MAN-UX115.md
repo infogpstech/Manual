@@ -50,3 +50,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 3. Ningún texto promueve captación de audio encubierta o ausencia de aviso a personas afectadas.
 4. Los cambios productivos tienen respaldo, diff acotado, Code Review favorable y pruebas correspondientes.
 5. El checkpoint registra el HEAD, fase, tarea, resultados, bloqueos y siguiente paso.
+
+
+## Avance de implementación — Parte III (2026-12-02)
+- Respaldo de `modulos/modulo3.html`: `19502593825e9f8c19fb80f87420b222a3d66760`.
+- Correcciones limitadas a tres bloques del apartado de voltaje: precisión serie/paralelo, indicador del tablero/toma de encendedor y método de medición con multímetro.
+- No se incorpora la recomendación fuente de mantener siempre conectada la batería; se mantiene bloqueada hasta validar un procedimiento específico del fabricante.
+- Pendiente: diff contra respaldo, Code Review y workflow Chromium completo.

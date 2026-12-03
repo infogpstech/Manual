@@ -98,3 +98,12 @@ La conexión disponible permitió consultar GitHub y el artefacto de Actions, pe
 - MAN-UX115 permanece ABIERTA: quedan 868 bloques candidatos (97 Parte III, 106 Parte VI y 665 Parte VII) por clasificar por contexto, duplicidad, seguridad, vigencia, derechos y evidencia técnica.
 - Prioridad inmediata: completar revisión de la Parte III; después revisar Parte VI excluyendo instrucciones de corte no verificadas; revisar Parte VII con bloqueo de privacidad; continuar luego con Partes I/II/IV/V.
 - Antes de implementar: registrar el respaldo exacto del archivo afectado, verificar la fuente técnica y limitar el cambio a contenido aprobado.
+
+
+## Implementación acotada — Parte III (2026-12-02)
+
+- Archivo modificado: `modulos/modulo3.html`.
+- Respaldo exacto: blob SHA `19502593825e9f8c19fb80f87420b222a3d66760`.
+- Se corrigió la explicación de tensión y capacidad nominal en baterías serie/paralelo; se cambió «tacómetro» por indicador de voltaje del tablero cuando esté equipado; se aclaró que la toma de encendedor puede estar conmutada; se eliminó el uso del brillo del probador de línea para estimar tensión y se indicó medir con multímetro y consultar documentación del vehículo.
+- Alcance: tres bloques de texto del apartado de identificación de voltaje. Sin cambios a procedimientos de desconexión de batería, pinouts, relés, cableado, estructura HTML, IDs, enlaces, CSS, JavaScript o imágenes.
+- Diff revisado por sustitución exacta: cada texto anterior apareció una sola vez. Comparación completa y pruebas automatizadas pendientes.

@@ -192,3 +192,11 @@
 - Evidencia: `documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md`; plan: `documentos/gestion/Plan_revision_MAN-UX115.md`.
 - Limitación: no se dispuso de fuentes OEM/web externas verificables en esta sesión; pinouts, compatibilidad, valores y procedimientos quedan pendientes de ficha oficial/modelo/revisión exactos. No se modificó código productivo.
 - Próximo paso: completar la clasificación manual de Parte III, registrar los bloques/decisiones y solo después preparar cambios seguros y respaldados.
+
+
+### MAN-UX115 — Parte III: corrección de precisión eléctrica (2026-12-02)
+- Archivo: `modulos/modulo3.html`. Respaldo exacto previo: blob SHA `19502593825e9f8c19fb80f87420b222a3d66760`.
+- Se corrigen tres párrafos del bloque de identificación de voltaje: relación tensión/capacidad en baterías serie/paralelo; descripción del indicador de voltaje del tablero y toma de encendedor; eliminación del uso del brillo del probador de línea como estimador de tensión.
+- Criterio: medición con multímetro correctamente configurado y consulta de especificaciones del vehículo. No se modifican pinouts, cableado, relés ni procedimientos de corte.
+- Diff previsto: 3 reemplazos textuales acotados en el bloque de voltaje; sin cambios de estructura, IDs, enlaces, CSS, JS ni imágenes.
+- Code Review estático y QA de Chromium pendientes de ejecutar tras el commit.
