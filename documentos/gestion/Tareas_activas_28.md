@@ -279,3 +279,8 @@ Fecha: 2026-12-03.
 ### MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
 - Estado: implementación actualizada; QA pendiente.
 - M11 usa image2.jpeg para unidad/arnés e image3.png para orden de trabajo; el texto permanece separado en HTML.
+
+
+### MAN-SOURCE-EXTRACT-SEPARATION-001 — QA de M12
+- M12 conserva los diagramas de la unidad JC371 como imágenes independientes del DOCX; se añaden alt descriptivos verificados para vistas frontal, superior, posterior y lateral.
+- Run 77: workflow de extracción e integradores PASS; QA visual responsive, teclado y axe-core activado por cambio de M12.

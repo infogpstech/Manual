@@ -548,3 +548,9 @@
 - Se corrige el título inicial generado por el integrador Dashcam: «Contenido del manual fuente» se sustituye por «Introducción», evitando referencias editoriales al origen del material en el contenido visible.
 - El fallback de alt M12 usa el texto del párrafo actual; el rerun previo confirmó el filtro vectorial y la clasificación de marcas de encabezado/pie.
 - Próximo paso: ejecutar Actions y revisar el módulo M12 regenerado.
+
+
+## MAN-SOURCE-EXTRACT-SEPARATION-001 — descripción de diagramas M12
+- Se añaden descripciones verificadas para la unidad principal y sus dos láminas de identificación; los rótulos numerados permanecen integrados en las imágenes originales.
+- El cambio de modulos/modulo12.html activa QA visual responsive, navegación y axe-core sobre M12 junto con el resto de módulos.
+- Run 77 ejecutó extracción, mapa, integradores M3/M5/M7/M11/M12/M4 y publicación de artefactos; QA final pendiente.

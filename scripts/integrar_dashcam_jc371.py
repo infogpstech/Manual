@@ -13,6 +13,11 @@ W='{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'; R='{http://s
 def e(x): return html.escape(x or '',quote=True)
 def clean(x): return ' '.join((x or '').split())
 def slug(x): return re.sub(r'[^a-z0-9]+','-',x.lower()).strip('-')[:48] or 'tema'
+MANUAL_ALT={
+ 'word/media/image2.jpeg':'Vistas frontal, posterior y laterales de la unidad principal Dashcam JC371.',
+ 'word/media/image3.png':'Vista superior de la unidad JC371 con puntos de identificación numerados.',
+ 'word/media/image4.png':'Vistas posterior y lateral de la unidad JC371 con puntos de identificación numerados.'
+}
 def main():
  if not S.is_file() or not BASE.is_file(): raise SystemExit('BLOCKING: falta DOCX Dashcam o plantilla HTML')
  IMG.mkdir(parents=True,exist_ok=True)
@@ -62,7 +67,7 @@ def main():
      name=seen.get(digest)
      if name:
       image_count+=1
-      alt_text=re.sub(r'\s*El contenido generado por IA puede ser incorrecto\.?','',source_alt,flags=re.I).strip()
+      alt_text=re.sub(r'\s*El contenido generado por IA puede ser incorrecto\.?','',MANUAL_ALT.get(target,source_alt),flags=re.I).strip()
       if alt_text.lower() in {'jc371','diagrama','texto','interfaz de usuario gráfica'} or alt_text.lower().startswith('imagen que contiene'):
        alt_text=''
       if not alt_text:

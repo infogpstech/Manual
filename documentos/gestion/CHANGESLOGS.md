@@ -2032,3 +2032,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
+
+
+| 2026-12-03 | scripts/integrar_dashcam_jc371.py, modulos/modulo12.html, checkpoint.md, Tareas_activas_28.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se incorporan descripciones accesibles específicas para la unidad JC371 y sus diagramas numerados; se activa QA visual/responsive M12. |
