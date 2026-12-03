@@ -2735,3 +2735,8 @@
 ### MAN-CP-MAN-UX105-HARNESS-FIX
 - Run `47005115410` detectó fallo del propio test harness al usar Element serializado fuera del navegador. Se cambia a booleanos calculados dentro de `page.evaluate()`; no se cambia código productivo.
 - Pendiente repetir job Chromium navegación y validar resultados funcionales.
+
+
+### MAN-CP-MAN-UX105-HARNESS-FIX-2
+- Run `47005343455`: el test llegó a la verificación del deep link M3 y falló por devolver Element en vez de estado serializable. Se corrige a `ready/buttonFound/expanded/panelOpen` calculados en página.
+- No se modifica código productivo. Pendiente reejecución.

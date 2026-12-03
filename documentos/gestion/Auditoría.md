@@ -4594,3 +4594,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Primera ejecución run `47005115410`: instalación y carga correctas, pero el script falló al tratar un nodo DOM devuelto por `page.evaluate()` como un objeto Element; Playwright serializa los nodos y no expone métodos DOM al proceso Node.
 - Se corrige el harness para evaluar `aria-expanded` y `display` dentro del navegador y devolver booleanos. No es un defecto confirmado del manual.
 - Repetir ejecución antes de valorar resultados de navegación.
+
+
+### MAN-UX105 — segundo ajuste del harness (2026-12-02)
+- Run `47005343455`: el flujo móvil, TOC, foco, Escape, Tab/Shift+Tab y enlace profundo M1 avanzaron hasta la comprobación de acceso directo M3. El script volvió a fallar por el mismo patrón de serialización DOM, ahora en M3.
+- Se sustituye la devolución de nodos DOM por estados booleanos calculados dentro del navegador. La ejecución anterior no confirma un fallo funcional del manual.
+- Repetir y revisar informe completo antes de emitir conclusión sobre navegación.

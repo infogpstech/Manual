@@ -52,9 +52,9 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   const deepPage=await browser.newPage({viewport:{width:390,height:844}});
   const deepResponse=await deepPage.goto('http://127.0.0.1:4173/modulos/modulo3.html#tema-m3-1',{waitUntil:'networkidle',timeout:60000});
   await deepPage.waitForTimeout(500);
-  const state=await deepPage.evaluate(()=>({status:document.readyState,button:document.querySelector('#tema-m3-1'),panel:document.querySelector('#tema-m3-1')?.nextElementSibling}));
+  const state=await deepPage.evaluate(()=>{const button=document.querySelector('#tema-m3-1');const panel=button?.nextElementSibling;return {ready:document.readyState==='complete',buttonFound:!!button,expanded:button?.getAttribute('aria-expanded')==='true',panelOpen:panel?.style.display==='block'};});
   record('Acceso directo M3 HTTP',deepResponse?.status()===200,String(deepResponse?.status()));
-  record('Acceso directo M3 expande sección',!!state.button&&state.button.getAttribute('aria-expanded')==='true'&&state.panel?.style.display==='block');
+  record('Acceso directo M3 expande sección',state.ready&&state.buttonFound&&state.expanded&&state.panelOpen);
   await deepPage.screenshot({path:path.join(OUT,'deep-link-m3-390.png'),fullPage:true});
   await deepPage.close();
  }finally{await browser.close();}

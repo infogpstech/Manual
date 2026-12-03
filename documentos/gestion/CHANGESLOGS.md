@@ -1395,3 +1395,6 @@
 
 
 | 2026-12-02 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Se corrige el test harness: estado del acordeón calculado dentro del navegador y serialización de booleanos; fallo inicial era del script QA, no un defecto confirmado de la aplicación. Repetición pendiente. |
+
+
+| 2026-12-02 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Segundo ajuste del harness: el deep link M3 devuelve estados booleanos desde Chromium, no nodos DOM serializados. Fallo previo del test harness, no defecto confirmado de la aplicación. Repetición pendiente. |

@@ -127,3 +127,8 @@
 ### MAN-UX105 — ajuste tras primera ejecución
 - Run `47005115410` falló por defecto del script QA: referencia a `getAttribute()` sobre nodo DOM serializado. No se atribuye a la aplicación.
 - El script ahora extrae el estado del acordeón dentro del contexto de página y retorna valores booleanos. Reejecución pendiente.
+
+
+### MAN-UX105 — segundo ajuste del test
+- Run `47005343455` avanzó por las pruebas iniciales y falló al leer `getAttribute()` de un nodo M3 serializado. Se corrige el estado M3 para devolver booleanos desde el contexto Chromium. No es defecto de la aplicación confirmado.
+- Nueva ejecución pendiente.
