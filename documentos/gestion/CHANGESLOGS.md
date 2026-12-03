@@ -1371,3 +1371,6 @@
 
 
 | 2026-12-02 | modulos/M1-M10, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-CP-MANUAL-REGRESSION | Regresión estática global posterior a M3/M7/M8/M9: div balanceados, IDs únicos, alt presentes, CSS balanceado y flujos/iconos focales correctos. QA navegador pendiente. |
+
+
+| 2026-12-02 | modulos/modulo3.html, documentos/gestion/mockups/mockup_editorial_m3.html, modulos/modulo4.html, documentos/gestion/mockups/mockup_editorial_m4.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-LOCK-001 | Iconos lock/unlock añadidos a la leyenda del control remoto M3 y a las filas de verificación de bloqueo/apertura M4. Mockups alineados; no se generaliza a bomba/ignición sin validación OEM. |
