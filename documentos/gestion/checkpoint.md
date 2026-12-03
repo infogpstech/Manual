@@ -2567,3 +2567,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
 - Plan UX096 registra el flujo M8 como implementado y mantiene QA navegador pendiente.
 - Commit: `c79257ae00e576300482c9e444a10206e9e0e3aa`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
+- Changelog actualizado con flujo diagnóstico M8.
+- Commit: `017fb621a15a480edf23b62a486bba4818e109db`.
