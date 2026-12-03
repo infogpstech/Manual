@@ -1742,3 +1742,5 @@
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se corrige el escape de la expresión regular que identifica PDF embebidos en el filtro de fallos esperados del visor. |
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-DRAFT-INGEST-001 | QA de navegación run 47179260780: 122/122 PASS, incluyendo índice de 11 módulos, 67 enlaces, teclado, búsqueda, formulario ampliado y deep links M1–M11. Responsive y axe pendientes. |
+
+| 2026-12-03 | documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md, Tareas_activas_26.md, checkpoint.md, modulos/modulo3.html, assets/css/style.css | MAN-WORD-MIGRATION-002 / MAN-IMG-GROUPS-AUDIT-003 | Se registra plan por fases para migrar los siete Word y auditar imágenes M1–M11. M3 alinea lámina de testigos y EPC en una cuadrícula compacta sin ancho mínimo rígido; QA pendiente. |
