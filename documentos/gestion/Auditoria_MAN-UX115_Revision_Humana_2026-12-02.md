@@ -178,3 +178,60 @@ Respaldo exacto de M7 previo: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`. Cambio
 - No se agregan asignaciones de pines, colores, calibres, ubicaciones ni modelos específicos que no estén respaldados por ficha OEM.
 - Se mantiene el requisito de privacidad para micrófono de 2.3.3. No se importa la recomendación de ocultar el micrófono ni de mantener su existencia en secreto.
 - Cambio de un bloque HTML autónomo. QA pendiente.
+
+
+## Triage inicial de Partes I, II, IV y V (2026-12-02)
+
+El comparador contiene 559 bloques en estas cuatro fuentes; 375 quedan marcados como posibles omisiones o paráfrasis para revisión. La siguiente clasificación es una orientación por sección y módulo, no un cierre de los 375 bloques:
+
+| Fuente | Bloques | Exactos | Probables | Paráfrasis | Posibles omisiones | Candidatos |
+|---|---:|---:|---:|---:|---:|---:|
+| Parte I | 207 | 11 | 67 | 56 | 73 | 129 |
+| Parte II | 130 | 4 | 50 | 48 | 28 | 76 |
+| Parte IV | 97 | 20 | 19 | 32 | 26 | 58 |
+| Parte V | 125 | 0 | 13 | 31 | 81 | 112 |
+
+### Parte I
+- La estructura fuente recorre fundamentos GPS, modelos, herramientas, protocolo de trabajo, recepción, preinstalación, arnés, empalmes y señales.
+- La arquitectura actual distribuye esos temas entre M1/M2 (fundamentos y modelos), M3 (protocolo/recepción/preinstalación), M4 (arnés/empalmes), M5 (herramientas), M6 (desmontaje) y M7 (señales/relés). Las etiquetas candidatas no representan por sí solas faltantes.
+- Dedicatorias, agradecimientos, direcciones de sucursales y paginación del DOCX no deben convertirse en instrucciones técnicas del manual web sin una decisión editorial específica.
+- La sección de «ocultamiento y aseguramiento» requiere distinguir protección antimanipulación de ocultamiento para seguimiento no autorizado; no ampliar instrucciones de ocultamiento sin revisar el aviso/consentimiento del servicio.
+
+### Parte II
+- Se centra en herramientas y repite bloques de protocolo/recepción. M3 y M5 ya cubren la estructura principal de recepción y equipamiento.
+- No importar consejos de palanca, cuchillas o desmontaje que puedan dañar cableado, airbags o acabados; conservar herramientas y procedimientos compatibles con el fabricante.
+
+### Parte IV
+- Contiene empalmes, encintado, terminales, relés y señales. M4/M7 ya desarrollan estos temas.
+- No agregar calibres, colores, pines, puentes o métodos de corte sin documentación OEM de la variante exacta. Los candidatos de paráfrasis deben cotejarse antes de duplicar.
+
+### Parte V
+- La fuente se concentra en ignición, Smart Key, bomba de combustible, bloqueo de arranque y motocicletas.
+- M7 ya contiene procedimientos y advertencias de estos temas. Los bloques que proponen cortar o puntear conductores, identificar circuitos por respuesta del motor o intervenir CDI/bobina permanecen BLOQUEADOS hasta validación OEM y aprobación técnica.
+- **MAN-UX-SAFETY-011 continúa como bloqueo P0**: el procedimiento «Prueba de confirmación de Ignición» en M7 que indica cortar un cable sospechoso e intentar arrancar no se modifica ni se sustituye sin diagrama OEM y autorización técnica. La auditoría anterior prohíbe expresamente editarlo en esta fase.
+
+## Parte VII — cobertura restante y límites
+
+- M4 cubre pruebas manuales, reinstalación de paneles, inspección visual e higiene final.
+- M6 contiene desinstalación documentada y reactivación del servicio (6.7).
+- M8 contiene diagnóstico y reclamos, incluida la descarga de batería como reclamo que requiere evaluación; no se agregan mediciones de corriente o consumo parasitario genéricas.
+- M10 contiene definiciones operativas y datos de orden de trabajo.
+- El texto fuente incluye procedimientos detallados de consumo parasitario y configuraciones por modelo. Se mantienen bloqueados hasta contar con procedimientos de servicio, instrumentos y límites OEM/experto.
+- M2 ya contiene 2.3.3 micrófono con salvaguardas de privacidad y 2.3.4 parlante con verificación por ficha técnica; no se importan ubicaciones ocultas, secreto del micrófono, colores ni pinouts no verificados.
+
+## Code Review y QA final del commit `551c8ba9`
+
+- M2: conteos HTML equilibrados (p 33/33, div 48/48, li 28/28, h3 8/8); 0 IDs duplicados.
+- M7: conteos HTML equilibrados (p 27/27, div 35/35, li 41/41, h3 9/9); 0 IDs duplicados.
+- Revisión visual de capturas productivas M2 y M7 a 390 y 1366 px: contenido nuevo visible y legible; sin desbordamiento horizontal observado.
+- Run `47034575309`: SUCCESS; responsive Chromium **63 ejecuciones, 0 incidencias**; navegación/teclado **105/105**; axe-core **0 violaciones, 0 hallazgos críticos/bloqueantes**. Estado del informe axe: REVIEW por un iframe de vídeo M7 en ambos viewports y contraste incompleto M10 a 390 px.
+- Pages build/deploy run `47034572851`: SUCCESS.
+- La prueba responsive cubre 40 mockups, 3 comprobaciones M5 y 20 páginas productivas M1–M10; no sustituye revisión manual de todos los contenidos ni pruebas reales en vehículos.
+
+## Estado del repositorio y documentación de pruebas
+
+- HEAD: `551c8ba92ead77d288aeb2eb44d595c6c4945b34`.
+- Comparación con `main`: 1,702 commits ahead y 4 behind; historial divergente, merge-base `da34f3ba9d74379eb037f2c60972ab6edcc26551`. No se hará merge/rebase ni se modificará `main`.
+- La API de GitHub informa `protected=false` para `main`, pese a que el proyecto la identifica como rama protegida. Se respeta la instrucción del usuario de no tocarla; se recomienda al administrador activar protección real.
+- No se localizó una lista Beta independiente entre las 147 entradas de `documentos/gestion/`; la cobertura automatizada disponible se encuentra en `.github/workflows/qa-visual-manual.yml`.
+- No se dispuso de fichas OEM enlazadas ni fuente externa verificable para pines, compatibilidades, calibres o cortes. No se inventaron referencias.

@@ -95,3 +95,13 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Se incluyen protección del cableado, fijación sin interferencia con sistemas de seguridad y prueba autorizada.
 - Respaldo M2: `14cfb9d59ec27d2fe8bbc65faa2a7b275f9ce3a9`.
 - Pendiente: Code Review y QA Chromium.
+
+
+## Actualización de estado — 2026-12-02
+- M2: apartado de parlante y salvaguardas de privacidad para micrófono implementados y probados.
+- M7: advertencias de bloqueo remoto y Sleep Mode revisadas; MAN-UX-SAFETY-011 permanece bloqueado por decisión P0 previa.
+- Parte III: triage de 97 candidatos; tres correcciones de precisión en M3.
+- Partes I/II/IV/V: triage inicial de 375 candidatos; cotejo bloque a bloque pendiente.
+- Parte VII: cobertura M4/M6/M8/M10 identificada; consumo parasitario y pinouts no verificados permanecen bloqueados.
+- QA commit `551c8ba9`: responsive 63/63, navegación 105/105, axe 0 violaciones/0 críticas (REVIEW por incomplete M7/M10), Pages SUCCESS.
+- El registro activo continúa en `Tareas_activas_13.md`; checkpoint actual conserva 30 entradas y las anteriores se archivan en `checkpoint_historico.md`.

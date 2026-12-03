@@ -30,3 +30,13 @@ Continuación de `Tareas_activas_12.md`; no sustituye ni elimina los registros a
 - No importar contenido técnico, modelo, pinout o método de corte sin evidencia verificable.
 - No publicar instrucciones de captación de audio encubierta.
 - Actualizar checkpoint, auditoría y changelog en cada commit.
+
+
+## Actualización MAN-UX115 — 2026-12-02
+- Partes I/II/IV/V: triage inicial de 375 candidatos (129/76/58/112); todavía no hay cierre candidato por candidato.
+- Parte VII: M4 pruebas y reinstalación; M6 desinstalación/reactivación; M8 diagnóstico/reclamos; M10 glosario. No incorporar consumo parasitario sin procedimiento OEM/experto.
+- MAN-UX-SAFETY-011 en M7 sigue bloqueado P0: no editar prueba de cortar cable sospechoso e intentar arrancar sin diagrama OEM y autorización.
+- QA HEAD 551c8ba9: run 47034575309 SUCCESS (63/63 responsive, 105/105 navegación, 0 violaciones axe y 0 críticas; REVIEW por incomplete iframe M7 y contraste M10); Pages run 47034572851 SUCCESS.
+- Revisión visual de M2/M7 productivos a 390/1366 px: legibles y sin overflow horizontal observado. M2 y M7 sin IDs duplicados ni desequilibrio de tags.
+- GitHub API reporta `main.protected=false`; no se modifica main, pero el administrador debe habilitar protección real.
+- No existe lista Beta independiente en las 147 entradas de gestión.

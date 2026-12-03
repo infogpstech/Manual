@@ -1511,3 +1511,6 @@
 
 
 | 2026-12-02 | modulos/modulo2.html, documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/Tareas_activas_13.md, documentos/gestion/checkpoint.md, documentos/gestion/checkpoint_historico.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se añade apartado general de servicio de parlante sin pinouts no verificados; se normaliza la gestión documental y el límite de checkpoint/tareas. |
+
+
+| 2026-12-02 | documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/Tareas_activas_13.md, documentos/gestion/checkpoint.md, documentos/gestion/checkpoint_historico.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se registra triage inicial de Partes I/II/IV/V, cobertura restante de Parte VII, bloqueo P0 MAN-UX-SAFETY-011 y QA/inspección visual exitosos del commit 551c8ba9. |

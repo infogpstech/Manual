@@ -5130,3 +5130,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Auditoría restaurada desde blob/versión anterior al commit `efcab333c62458d05d3b191b9f40ededdb60ceeb`; no se pierde historial ni cambios de tareas.
 
 
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-02
+
+### MAN-CP-MAN-UX108-DIMENSIONS-FINAL
+- Run `47010605291` SUCCESS; 63/63 PASS. M1–M10 productivos 390/1366: imágenes estándar 260px; excepciones auto; warning icons 34×34; lock/unlock M3 20×24.
+- Corrección CSS específica `.img-container img.remote-control-icon` confirmada; 0 discrepancias, overflow, imágenes rotas, alt ausentes, JS errors o fallos locales.
+- Artefacto `15675376137`; MAN-UX108 y MAN-UX-IMG-HEIGHT-002 cerradas.
+
+
