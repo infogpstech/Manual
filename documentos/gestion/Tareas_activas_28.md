@@ -244,3 +244,9 @@ Fecha: 2026-12-03.
 ### MAN-WORD-MIGRATION-002 — parte IV, rerun desde HEAD actualizado
 - El run 47221959607 fue rechazado al publicar M12 por avance previo de M11 (`f13c8544c95dfd45d17f979a7fd6da418a5e526e`).
 - No quedan extracciones activas; nuevo run desde el HEAD actualizado, con concurrencia serializada y commit M4 corregido.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, relé de motocicletas
+- Estado: integración aplicada por workflow; QA pendiente.
+- M4 incorpora el pulso negativo del kill switch, aislamiento mediante relé y dos figuras extraídas del DOCX.
+- Auditoría y respaldo: Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md y Respaldos/modulo4_pre_moto_20261203.html.

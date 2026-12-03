@@ -111,6 +111,17 @@
        <li><strong>Cable eléctrico común:</strong> normalmente contiene uno o varios filamentos de cobre con aislamiento plástico y se utiliza para alimentación, tierra o señales eléctricas.</li>
       </ul>
       <p>No utilice el probador de línea, no corte ni empalme cables coaxiales o de fibra óptica. Identifique y respete también los conductores de bolsas de aire y otros sistemas de seguridad; algunos conectores o recubrimientos amarillos sirven como advertencia, pero siempre debe confirmarse la función mediante la documentación del fabricante.</p>
+      <h2 id="m4-relay-motocicletas">Configuración de relé para motocicletas con apagado por pulso negativo</h2>
+      <p>En determinados modelos de motocicleta, el apagado del motor puede activarse mediante un pulso negativo aplicado al circuito del interruptor de apagado (kill switch) del mando derecho o a una entrada de control indicada por el fabricante. Esta configuración no es universal: confirme el tipo de señal y el diagrama eléctrico específico antes de intervenir.</p>
+      <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho de motocicleta con interruptor rojo de apagado del motor o kill switch."/><figcaption>Referencia del interruptor de apagado en el mando derecho</figcaption></figure>
+      <p>La salida del GPS debe aislarse del circuito original mediante un relé adecuado. No conecte directamente ambas señales: el aislamiento evita retornos de corriente que pueden provocar apagados intempestivos o fallas en el sistema eléctrico.</p>
+      <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de referencia del relé para activar el apagado de motocicleta mediante pulso negativo."/><figcaption>Diagrama de referencia del relé para pulso negativo</figcaption></figure>
+      <ul>
+       <li>En la configuración ilustrada para este tipo de circuito, el pin 87a no se utiliza; la conmutación entrega el pulso negativo al sistema de apagado.</li>
+       <li>La señal negativa debe tomarse de un punto de masa confiable, siguiendo el esquema del fabricante y verificando continuidad y polaridad.</li>
+       <li>Esta variante no requiere cortar el conductor original del interruptor cuando el circuito admite la activación por pulso negativo; no aplique esta condición a otros modelos sin validación.</li>
+      </ul>
+      <div class="warning-box"><div><strong>Advertencia técnica</strong><p>La configuración depende del modelo y del sistema de encendido. No intervenga CDI, ECU, bobina ni circuitos de seguridad sin el diagrama específico y autorización técnica. Si no puede confirmar la señal de apagado y la compatibilidad del relé, detenga el procedimiento.</p></div></div>
       <h2>
        Unidades GV300
       </h2>
