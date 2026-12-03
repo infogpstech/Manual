@@ -131,6 +131,7 @@ Fecha de registro: 2026-12-03.
 - **Estado:** EN EJECUCIÓN — plan por fases registrado en `documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md`.
 - Fuentes: `documentos/fuentes/Manual Borrador_parte I.docx` a `parte VII.docx`; el PDF consolidado se usa para cotejo, con prioridad del Word en discrepancias.
 - Comparar párrafos, listas, tablas, advertencias y pies de figura contra M1–M11; integrar solo omisiones confirmadas, sin duplicar ni universalizar instrucciones específicas.
+- El auditor `scripts/auditar_paridad_word_html.py` ya incluye M11 (commit `36864d746c0c92c87d3dc56e6bd29514a7acfb45`); falta ejecutar extracción/paridad y revisar los candidatos.
 - Recuperar/verificar los artefactos de extracción y trazabilidad antes de cerrar la matriz; ampliar el auditor Word→HTML para incluir M11.
 - Registrar decisiones, referencias a parte/sección/página, exclusiones y QA en checkpoint/changelog.
 
