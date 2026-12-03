@@ -4939,3 +4939,9 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Norma acordada: no agregar términos, obligaciones o interpretaciones legales que no estén expresamente escritos en el manual o solicitados por el responsable. Las ampliaciones técnicas sí están permitidas cuando aclaran el procedimiento y respetan sus términos y sentido.
 - Micrófono: el técnico trata el servicio únicamente con el titular del vehículo/contrato o contratante indicado y no comunica el micrófono a personas ajenas al contrato. No incorporar requisitos individuales ni explicaciones legales adicionales.
 - Alcance de aplicación: todas las futuras revisiones, ampliaciones, correcciones y nuevas secciones del manual.
+
+### MAN-PROCESS-FIDELITY-001 — prevalencia de procesos sobre explicaciones
+- Nueva norma: las explicaciones técnicas pueden aclarar conceptos, pero nunca contradecir, sustituir ni alterar los procesos, pasos o restricciones establecidos en el manual.
+- Si una explicación parece entrar en conflicto con un proceso, prevalece el proceso escrito y la discrepancia debe señalarse para consulta; no se improvisa una alternativa.
+- Ejemplo de batería: el manual recomienda no desconectarla porque en ciertos modelos puede provocar que se enciendan testigos al reconectarla. En algunos Honda, los testigos solo se apagan al conducir; el técnico no tiene permitido conducir el vehículo. La explicación no debe sugerir desconectar la batería ni conducir para apagar los testigos. El ejemplo no se generaliza a todos los modelos.
+- Alcance: criterio editorial/operativo permanente. Esta actualización solo registra la norma; no altera el procedimiento del módulo.
