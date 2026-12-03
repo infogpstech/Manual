@@ -255,3 +255,11 @@
 - Se distingue expresamente la ampliación técnica permitida: aclarar conceptos y procedimientos sin alterar los términos, alcance ni sentido original.
 - Criterio de micrófono: el técnico trata el servicio solo con el titular del vehículo/contrato o contratante indicado y no lo menciona a personas ajenas al contrato.
 - Aplicación: todas las futuras tareas de edición, revisión y ampliación de contenido.
+
+### MAN-CP-MAN-PROCESS-FIDELITY-001 — norma de prevalencia de procesos
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD anterior a este registro: `aa131c93589edc8732c5ef51d1fd4a4702ed5f33`.
+- Se establece que las explicaciones técnicas pueden aclarar conceptos, pero nunca contradecir, sustituir ni alterar los procesos, pasos o restricciones del manual. Ante discrepancias, prevalece el proceso escrito y se consulta antes de proponer cambios.
+- Batería: se debe respetar la recomendación de no desconectarla. En determinados modelos, desconectar/reconectar puede encender testigos; en algunos Honda, estos solo se apagan al conducir, y el técnico no tiene permitido conducir el vehículo. No recomendar desconectar la batería ni conducir para apagar testigos; no generalizar el ejemplo a todos los modelos.
+- Solo se actualizan normas y registros de gestión; no se modifica ningún procedimiento del manual ni se toca `main`.
+- Próxima continuidad: aplicar este criterio al revisar los procesos de las Partes I/II/IV/V y continuar MAN-UX115; mantener las tareas abiertas hasta su verificación.
