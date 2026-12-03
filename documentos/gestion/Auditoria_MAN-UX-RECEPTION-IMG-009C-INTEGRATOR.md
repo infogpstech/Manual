@@ -38,3 +38,11 @@ Run: 47128863827
 - Blocking: falso positivo de comparación inversa HTML e idempotencia CSS.
 - Non-blocking: warning deprecación de fitz; no afecta extracción.
 - Sin cambios en main.
+
+## Corrección aplicada — 2026-12-03
+- La comparación inversa HTML elimina solo las inserciones creadas en la ejecución; ya no retira image14/image15 del contenido original.
+- El estado idempotente exige inserciones exactas únicas, assets WebP con dimensiones esperadas y selectores CSS existentes.
+- El script no añade reglas si el selector ya está definido en CSS, preservando las reglas base/editoriales/media query.
+- Validaciones estáticas de IDs, alt, referencias y assets se ejecutan antes de omitir el commit duplicado.
+- Respaldo script: a08f828742611520ece101683ff01b07e1219dc0.
+- Workflow añade el integrador a on.push.paths y py_compile. Ejecución pendiente.

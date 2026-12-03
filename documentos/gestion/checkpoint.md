@@ -504,3 +504,15 @@
 - Acción: corregir tracking de inserciones añadidas y condición idempotente; no duplicar CSS ni alterar M3/assets ya integrados.
 - Próximo: Code Review, nuevo workflow, revisar integradores restantes y artefactos. main intacta.
 
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009C-INTEGRATOR-RETRY-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 800d2e34b15df209c77133a0b33ae94ed23d6212.
+- Respaldo exacto de scripts/integrar_imagenes_recepcion_m3.py: blob a08f828742611520ece101683ff01b07e1219dc0.
+- Se corrige la comparación inversa HTML: ahora retira solo inserciones agregadas en esta ejecución y exige igualdad exacta del resto del archivo.
+- Idempotencia: reconoce inserciones únicas, assets WebP válidos con dimensiones esperadas y presencia de selectores CSS existentes; conserva estilos base/editoriales/media query y evita reglas duplicadas.
+- En estado completo ejecuta validaciones de IDs, alt, referencias y assets antes de salir sin commit duplicado.
+- Workflow: se agrega el integrador a on.push.paths y a py_compile.
+- M3/CSS/assets productivos no se modifican por esta corrección. Code Review/py_compile y Actions pendientes.
+- Próximo: repetir workflow y revisar integradores restantes/artefactos. main intacta.
+

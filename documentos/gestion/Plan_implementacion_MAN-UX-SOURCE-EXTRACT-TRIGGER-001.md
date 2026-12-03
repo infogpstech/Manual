@@ -41,3 +41,6 @@ El filtro on.push.paths incorpora scripts/integrar_infografia_m3.py y el paso de
 
 ## Segundo bloqueo detectado en QA
 El integrador scripts/integrar_imagenes_recepcion_m3.py retira image14 e image15 en la comparación inversa aunque ya estén presentes en el HTML base. La corrección debe rastrear las inserciones nuevas, eliminarlas solo si fueron añadidas en esta ejecución y comparar el resto exactamente. Para CSS, aceptar selectores preexistentes y no duplicarlos; preservar las reglas responsive existentes. Respaldo exacto: a08f828742611520ece101683ff01b07e1219dc0.
+
+## Corrección del integrador image14/image15
+Se rastrean las inserciones HTML agregadas en esta ejecución y la comparación inversa elimina únicamente esas inserciones. La idempotencia reconoce assets WebP existentes y selectores CSS ya definidos, incluso si se distribuyen entre estilos base/editoriales/media query. No se agregan reglas duplicadas. El workflow ahora compila y activa este integrador por push.

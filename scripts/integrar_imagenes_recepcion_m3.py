@@ -68,16 +68,34 @@ if sha14 != SHA14 or sha15 != SHA15:
 
 original_html = git_show("modulos/modulo3.html")
 original_css = git_show("assets/css/style.css")
-if (INSERT14 in original_html and INSERT15 in original_html
-        and RULE14.strip() in original_css and RULE15.strip() in original_css):
-    print("image14 e image15 ya están integradas; se omite commit duplicado.")
-    raise SystemExit(0)
+selector14 = ".img-container.img-procedimiento-recepcion img"
+selector15 = ".img-container.img-identificacion-vehiculo img"
+
+def valid_webp(asset, expected_size):
+    if not asset.is_file():
+        return False
+    try:
+        with Image.open(asset) as image:
+            return image.format == "WEBP" and image.size == expected_size
+    except Exception:
+        return False
+
+already_integrated = (
+    original_html.count(INSERT14) == 1
+    and original_html.count(INSERT15) == 1
+    and selector14 in original_css
+    and selector15 in original_css
+    and valid_webp(ASSET14, (842, 1264))
+    and valid_webp(ASSET15, (1047, 1203))
+)
 html = original_html
+html_additions = []
 if INSERT14 not in html:
     if html.count(ANCHOR14) != 1:
         raise SystemExit("BLOCKING: ancla de recepción image14 ausente o duplicada")
     replacement = '      </p>' + NL + INSERT14 + '      <div class="text-block">' + NL + '       <h2 id="m3-protocolo-inspeccion-visual-interior"'
     html = html.replace(ANCHOR14, replacement, 1)
+    html_additions.append(INSERT14)
 elif html.count(INSERT14) != 1:
     raise SystemExit("BLOCKING: image14 duplicada en M3")
 
@@ -86,36 +104,45 @@ if INSERT15 not in html:
         raise SystemExit("BLOCKING: ancla de identidad image15 ausente o duplicada")
     replacement = '      <h3>I. Confirmación de Identidad del Vehículo:</h3>' + NL + INSERT15 + '      <p>'
     html = html.replace(ANCHOR15, replacement, 1)
+    html_additions.append(INSERT15)
 elif html.count(INSERT15) != 1:
     raise SystemExit("BLOCKING: image15 duplicada en M3")
 
-if html.replace(INSERT14, "").replace(INSERT15, "") != original_html:
+reverted_html = html
+for insertion in html_additions:
+    if reverted_html.count(insertion) != 1:
+        raise SystemExit("BLOCKING: inserción HTML nueva ausente o duplicada")
+    reverted_html = reverted_html.replace(insertion, "", 1)
+if reverted_html != original_html:
     raise SystemExit("BLOCKING: comparación inversa HTML de image14/image15 no coincide")
 
 original_css = git_show("assets/css/style.css")
 css = original_css
 new_rules = []
-for rule in (RULE14, RULE15):
-    if rule.strip() not in original_css:
+for selector, rule in ((selector14, RULE14), (selector15, RULE15)):
+    # Las reglas existentes pueden estar distribuidas entre base, editorial y media query.
+    # Solo se agrega una regla si el selector todavía no está definido.
+    if selector not in original_css:
         css += rule
         new_rules.append(rule)
-    elif original_css.count(rule.strip()) != 1:
-        raise SystemExit("BLOCKING: regla CSS duplicada")
 for rule in new_rules:
+    if css.count(rule) != 1:
+        raise SystemExit("BLOCKING: regla CSS nueva ausente o duplicada")
     css = css.replace(rule, "", 1)
 if css != original_css:
     raise SystemExit("BLOCKING: comparación inversa CSS image14/image15 no coincide")
 css = original_css + "".join(new_rules)
 
-for media, asset, expected_size in (
-    (MEDIA14, ASSET14, (842, 1264)),
-    (MEDIA15, ASSET15, (1047, 1203))
-):
-    with Image.open(media) as image:
-        if image.size != expected_size:
-            raise SystemExit("BLOCKING: dimensiones fuente inesperadas: " + str(media))
-        image.thumbnail((1200, 1600), Image.Resampling.LANCZOS)
-        image.convert("RGB").save(asset, "WEBP", quality=88, method=6)
+if not already_integrated:
+    for media, asset, expected_size in (
+        (MEDIA14, ASSET14, (842, 1264)),
+        (MEDIA15, ASSET15, (1047, 1203))
+    ):
+        with Image.open(media) as image:
+            if image.size != expected_size:
+                raise SystemExit("BLOCKING: dimensiones fuente inesperadas: " + str(media))
+            image.thumbnail((1200, 1600), Image.Resampling.LANCZOS)
+            image.convert("RGB").save(asset, "WEBP", quality=88, method=6)
 
 assets = {}
 for asset in (ASSET14, ASSET15):
@@ -152,6 +179,10 @@ for existing in ("m1_inspeccion_de_vehiculo_14.png", "m1_inspeccion_de_vehiculo_
         raise SystemExit("BLOCKING: recurso previo alterado o duplicado: " + existing)
 if css.count("{") != css.count("}"):
     raise SystemExit("BLOCKING: llaves CSS desbalanceadas")
+
+if already_integrated and not html_additions and not new_rules:
+    print("image14 e image15 ya están integradas; validaciones estáticas PASS, se omite commit duplicado.")
+    raise SystemExit(0)
 
 HTML.write_text(html, encoding="utf-8")
 CSS.write_text(css, encoding="utf-8")

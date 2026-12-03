@@ -57,3 +57,12 @@ Base protegida: main (NO MODIFICAR).
 - CSS tiene reglas existentes para ambos selectores; el selector de recepción aparece en reglas base, editorial y media query. No agregar reglas duplicadas ni alterar esos estilos.
 - Corregir idempotencia y comparación; validar IDs, alt, referencias y WebP antes de omitir commit duplicado.
 
+
+### Corrección del integrador image14/image15 — 2026-12-03
+- Estado: IMPLEMENTADA; QA por push pendiente.
+- El integrador ahora compara inversamente solo inserciones HTML nuevas, preservando las que ya pertenecen al archivo base.
+- Reconoce los dos assets WebP existentes con dimensiones esperadas y selectores CSS preexistentes. No duplica selectores ni altera reglas responsive/editoriales.
+- Respaldo exacto: blob a08f828742611520ece101683ff01b07e1219dc0.
+- Se agrega scripts/integrar_imagenes_recepcion_m3.py al filtro de rutas y a py_compile del workflow.
+- Ejecutar Actions; verificar paso de integrador, pasos restantes y artefactos.
+
