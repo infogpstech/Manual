@@ -857,3 +857,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldos:** M9 blob `9831847eeeefcf320926f9bf7f5d01ff554776e8`; CSS blob `3b86ddeac0e75a077b34548c65d5791f00c14799`; mockup M9 blob `c87ba098253a81fea008b721d204bd0715ea2d43`.
 - **Alcance:** clase `.feasibility-flow` en M9 y estilo CSS aislado; mockup alineado. No crear assets, no modificar texto técnico, no cambiar categorías de vehículos ni criterios OEM.
 - **Estado:** auditoría y diseño completados; implementación pendiente.
+
+
+### Resultado MAN-UX-IMG-GAPS-001 — flujo de factibilidad M9 (2026-12-02)
+- Se convierte la lista existente de cinco criterios de factibilidad en un flujo visual de tarjetas numeradas mediante `.feasibility-flow`; se conserva la semántica `ol/li`, texto literal y orden.
+- M9 producción, CSS y mockup M9 actualizados. No se crea imagen raster ni se añade contenido técnico.
+- Comparación inversa exacta en los tres archivos; 5 pasos en M9/mockup; 0 IDs duplicados; balance de llaves CSS 0; viewport y media query móvil presentes.
+- Code Review estático: 0 bloqueantes y 0 no bloqueantes. QA visual navegador pendiente.
+- Estado de MAN-UX-IMG-GAPS-001: parcial; M9 flujo implementado y M6 recurso reutilizado; M1/M8/M10 y otras figuras siguen pendientes por fuentes, derechos o validación OEM.
