@@ -2826,3 +2826,8 @@
 - Producción 390/1366 con todos los acordeones abiertos: 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 JS errors, 0 recursos locales fallidos. Alt vacío permitido para decorativas.
 - Artefacto `15673493511` contiene 63 capturas/reportes. MAN-UX107 cerrada en alcance automatizado.
 - MAN-UX106 permanece REVIEW: 0 violaciones axe confirmadas, pero iframes M7 y contraste M10 requieren revisión manual; lector de pantalla no evaluado.
+
+
+### MAN-CP-MAN-UX108-IMAGE-DIMENSIONS
+- Se amplía suite visual para medir dimensiones renderizadas de `.img-container img`, excepciones de formularios/infografías, warning icons y remote-control icons en producción M1–M10 a 390/1366 px.
+- Criterios: imágenes estándar 260px/object-fit contain; warning 34×34; remote 24px alto/máx ancho 24px. Ejecución pendiente; sin cambios CSS.

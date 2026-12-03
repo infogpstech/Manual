@@ -4689,3 +4689,8 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M1–M10 producción a 390/1366 px, acordeones expandidos: 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 excepciones JS, 0 fallos locales. Alt vacío de iconos decorativos permitido.
 - Artefacto `qa-visual-manual-16`, ID `15673493511`, con 63 capturas/reportes.
 - MAN-UX107 cerrada para responsive automatizado; revisión humana/lector de pantalla sigue separada.
+
+
+### MAN-UX108 — instrumentación de dimensiones de imágenes
+- Se añaden mediciones Chromium para validar altura 260px de figuras estándar, excepciones auto de formularios/infografías, warning-icon 34×34 y remote-control-icon 24px.
+- Las mediciones se realizan en los diez módulos productivos a 390/1366 px con acordeones abiertos. No se altera CSS antes de revisar métricas.

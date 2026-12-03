@@ -205,3 +205,10 @@
 - M1–M10 productivos 20/20 en 390/1366 px con todos los acordeones expandidos; 0 overflow, imágenes rotas, alt ausentes, errores JS o fallos locales.
 - Alt vacío de iconos decorativos se conserva como válido. Artefacto `15673493511` con 20 capturas productivas más el resto de la matriz.
 - No sustituye evaluación manual con lector de pantalla/contraste.
+
+
+## MAN-UX108 — QA de dimensiones de imágenes e iconos (2026-12-03)
+- Estado: instrumentación añadida; ejecución pendiente.
+- M1–M10 productivos, 390/1366 px: imágenes estándar 260 px con `object-fit:contain`; excepciones de formularios/infografías conservan tamaño automático.
+- Warning icons 34×34 px; remote-control icons 24 px de alto y máximo 24 px de ancho.
+- Registra métricas renderizadas por imagen y falla ante discrepancias no justificadas. No se cambia CSS hasta verificar el resultado.
