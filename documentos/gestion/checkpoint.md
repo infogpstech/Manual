@@ -2406,3 +2406,8 @@
 ### MAN-CP-MAN-INDICATORS-001-RECORD
 - Se registra EPC en M3 con nota cautelar, sin equipararlo a Check Engine. Implementación y QA estática PASS; QA navegador pendiente.
 - Commit: `999e2fc014ddaae5bba169bc9461ae3e8f807ecc`.
+
+
+### MAN-CP-MAN-INDICATORS-001-RECORD
+- Auditoría actualizada con comparaciones inversas, blobs, conteos y revisión estática sin bloqueantes.
+- Commit: `a572f91e5f98cad9825b7b16307f493d41b238cf`.
