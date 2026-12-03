@@ -54,3 +54,11 @@ Fecha: 2026-12-03.
 - Integrador respaldado: blob 501033d531ef4a4e945fde45db232fd0c8377f7a.
 - Corrección: reconocer ambas clases válidas, rastrear pila de divs y aceptar regla CSS equivalente; mantener las validaciones restantes.
 - Pendiente: repetir Actions y verificar siguiente etapa.
+
+
+### MAN-SOURCE-ST907-INTEGRATOR-SYNTAX-001 — corrección de integrador
+- **Estado:** corrección local validada; rerun pendiente.
+- Run 47209367815: extracción, M3 integradores y auditoría candidata Word→HTML PASS; falla únicamente el script ST-907 por SyntaxError unmatched }.
+- Respaldo: blob bb71449ca034c3775f1116fa253d59fa6f209a64.
+- Script reescrito; py_compile y fixture idempotente PASS, dos imágenes estáticas y cero iframes/enlaces PDF en M11.
+- Pendiente: rerun completo y confirmar commit generado por Actions.

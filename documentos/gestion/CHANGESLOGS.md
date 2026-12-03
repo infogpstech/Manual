@@ -1910,3 +1910,6 @@
 
 
 | 2026-12-03 | scripts/integrar_formato_orden_trabajo_m3.py, documentos/gestion/Auditoria_MAN-SOURCE-FORM-SEMANTIC-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-FORM-SEMANTIC-001 | Se corrige el auditor del formulario M3 para reconocer sus dos clases válidas de contenedor y manejar divs anidados sin falsos bloqueos. Rerun pendiente. |
+
+
+| 2026-12-03 | scripts/integrar_st907_sin_pdf.py, documentos/gestion/Auditoria_MAN-SOURCE-ST907-INTEGRATOR-SYNTAX-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-ST907-INTEGRATOR-SYNTAX-001 | Se corrige SyntaxError del integrador ST-907; py_compile, fixture y segunda ejecución idempotente PASS. Repetición del workflow pendiente. |

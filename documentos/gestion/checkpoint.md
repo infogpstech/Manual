@@ -310,3 +310,10 @@
 - Respaldo exacto del integrador: 501033d531ef4a4e945fde45db232fd0c8377f7a.
 - Se actualiza el parser para aceptar ambas clases, usar pila de divs y validar el selector CSS correspondiente. Se mantienen las demás comprobaciones.
 - Repetir workflow completo y continuar con el integrador siguiente.
+
+
+## MAN-CP-MAN-SOURCE-ST907-INTEGRATOR-SYNTAX-001 — corrección de sintaxis
+- Run 47209367815: extracción y mapa PASS; integradores M3 previos PASS; paridad candidata 1,649 bloques PASS; el paso ST-907 falla por SyntaxError unmatched }.
+- Respaldo del integrador defectuoso: blob bb71449ca034c3775f1116fa253d59fa6f209a64.
+- Se reescribe sin diccionario intermedio. py_compile, ejecución local e idempotencia PASS; fixture confirma dos imágenes y cero iframes/enlaces PDF.
+- Repetir Actions; no marcar M11 terminado hasta confirmar commit generado y QA real.
