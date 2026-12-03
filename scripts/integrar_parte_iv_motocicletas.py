@@ -26,7 +26,7 @@ def main():
    hashes[dst]=sha(out.read_bytes())
  anchor='      <h2>\n       Unidades GV300\n      </h2>'
  if anchor not in original: raise SystemExit('BLOCKING: ancla Unidades GV300 no encontrada')
- if 'id="m4-relay-motocicletas"' not in original:
+ if '../assets/images/moto_kill_switch_referencia.webp' not in original:
   block='''      <h2 id="m4-relay-motocicletas">Configuración de relé para motocicletas con apagado por pulso negativo</h2>
       <p>En determinados modelos de motocicleta, el apagado del motor puede activarse mediante un pulso negativo aplicado al circuito del interruptor de apagado (kill switch) del mando derecho o a una entrada de control indicada por el fabricante. Esta configuración no es universal: confirme el tipo de señal y el diagrama eléctrico específico antes de intervenir.</p>
       <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho de motocicleta con interruptor rojo de apagado del motor o kill switch."/><figcaption>Referencia del interruptor de apagado en el mando derecho</figcaption></figure>
@@ -50,11 +50,12 @@ def main():
  ch=ROOT/'documentos/gestion/CHANGESLOGS.md'; s=ch.read_text(encoding='utf-8')
  if 'MAN-WORD-MIGRATION-002-PARTE-IV-MOTO' not in s: ch.write_text(s+'\n\n| 2026-12-03 | modulos/modulo4.html, assets/images/moto_*.webp, Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md, Respaldos/modulo4_pre_moto_20261203.html | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se incorpora la configuración de relé para motocicletas con pulso negativo y dos figuras originales; aplicación condicionada al modelo. QA pendiente. |\n',encoding='utf-8')
  subprocess.run(['git','config','user.name','github-actions[bot]'],check=True);subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
- subprocess.run(['git','add','modulos/modulo4.html','assets/images/moto_*.webp','documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md','documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md'],check=True)
+ subprocess.run(['git','add','modulos/modulo4.html','assets/images/moto_kill_switch_referencia.webp','assets/images/moto_rele_pulso_negativo.webp','documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md','documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:
   print('M4 motocicletas ya integrado.')
  else:
   subprocess.run(['git','commit','-m','docs(manual): integrar relay de motocicletas en M4'],check=True)
   subprocess.run(['git','push','origin','HEAD:refs/heads/'+os.environ['GITHUB_REF_NAME']],check=True)
+ print('M4 content contains motorcycle section:', 'm4-relay-motocicletas' in M4.read_text(encoding='utf-8'))
  print('Parte IV motocicletas integrada; medios:',len(hashes))
 if __name__=='__main__': main()
