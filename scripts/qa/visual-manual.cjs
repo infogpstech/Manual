@@ -18,7 +18,8 @@ const results=[]; const failures=[];
     const pageErrors=[],localFailures=[],consoleErrors=[];
     page.on('pageerror',e=>pageErrors.push(e.message));
     page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text());});
-    page.on('requestfailed',r=>{if(r.url().startsWith('http://127.0.0.1:4173/'))localFailures.push(r.url()+': '+(r.failure()?.errorText||'failed'));});
+    page.on('requestfailed',r=>{const url=r.url(),error=r.failure()?.errorText||'failed';if(url.startsWith('http://127.0.0.1:4173/')&&!(/\\.pdf(?:$|[?#])/i.test(url)&&error==='net::ERR_ABORTED'))localFailures.push(url+': '+error);});
+    page.on('response',r=>{if(/\\.pdf(?:$|[?#])/i.test(r.url())&&r.url().startsWith('http://127.0.0.1:4173/')&&r.status()>=400)localFailures.push(r.url()+': HTTP '+r.status());});
     let status=null;
     try {
      const response=await page.goto('http://127.0.0.1:4173/documentos/gestion/mockups/'+file,{waitUntil:'networkidle',timeout:30000});
