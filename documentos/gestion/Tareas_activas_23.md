@@ -31,3 +31,10 @@ Rama base protegida: main (NO MODIFICAR).
 - El enlace usa target=_blank, rel=noopener noreferrer y aria-label descriptivo; no se edita ni redibuja el formulario.
 - Respaldo M3 previo: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. Respaldo de navigation-manual.cjs: blob af219ab22cced139d88d802169071763f5f5b032.
 - Se agrega prueba Playwright para visibilidad, atributos accesibles/seguros, popup y dimensiones originales 1200×1031; ejecución pendiente.
+
+
+### Hallazgo axe y corrección — 2026-12-03
+- Navigation run 47123754804: 115/115 PASS; responsive run: 67/67 PASS.
+- axe-core: FAIL por 2 hallazgos serios `label-content-name-mismatch`, ambos en M3 (390 y 1366 px). La causa es el aria-label del enlace «Ver formulario ampliado», cuyo texto accesible no contiene el texto visible.
+- Corrección mínima: retirar aria-label redundante y conservar el texto visible como nombre accesible nativo; ajustar test para verificar texto visible y que cualquier aria-label (si existiera) lo contenga.
+- Respaldo M3: blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c. Respaldo navigation script: blob df14e15148b60b40c1a4941fb41369f695b1f9d9.

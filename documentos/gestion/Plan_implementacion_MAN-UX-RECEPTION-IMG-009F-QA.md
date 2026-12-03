@@ -24,3 +24,9 @@ Añadir debajo de la vista previa un enlace accesible «Ver formulario ampliado�
 - Se amplía scripts/qa/navigation-manual.cjs con pruebas de enlace visible, atributos accesibles, apertura en popup, content-type image/webp y dimensiones 1200×1031.
 - Backups: M3 blob 346443f3b66d5a981fe65b30f7b9004f885bc64a; script blob af219ab22cced139d88d802169071763f5f5b032.
 - QA Chromium pendiente.
+
+
+## Corrección de accesibilidad — 2026-12-03
+- El run 47123754804 encontró dos violaciones serias label-content-name-mismatch en M3 (390/1366): el aria-label «Abrir el formulario…» no contenía el texto visible «Ver formulario ampliado».
+- Se eliminará el aria-label redundante y se conservará el texto visible como nombre accesible nativo. El test Playwright comprobará el texto y que cualquier aria-label, si existe, incluya ese texto.
+- Backups: M3 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script df14e15148b60b40c1a4941fb41369f695b1f9d9.

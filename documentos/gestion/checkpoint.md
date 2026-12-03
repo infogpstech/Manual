@@ -397,3 +397,11 @@
 - M3 previo: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. Se añade enlace accesible «Ver formulario ampliado» al mismo WebP original, target=_blank, rel=noopener noreferrer y aria-label.
 - Navigation script previo: blob af219ab22cced139d88d802169071763f5f5b032. Se agregan pruebas Playwright de enlace, atributos y popup con imagen original 1200×1031.
 - No se modifica el formulario, el texto técnico ni el asset. QA automático pendiente.
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009F-AXE-FIX-START
+- Fecha: 2026-12-03. HEAD de inicio: 8279f28588757f0801a270265d0db90e14973d97.
+- M3 respaldo: blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c; navigation-manual.cjs respaldo: blob df14e15148b60b40c1a4941fb41369f695b1f9d9.
+- Run 47123754804: navigation 115/115 PASS; responsive 67/67 PASS; axe FAIL por dos violaciones serias label-content-name-mismatch en M3 (390/1366), atribuibles al aria-label que no contiene el texto visible.
+- Acción: eliminar aria-label redundante, mantener «Ver formulario ampliado» como nombre accesible nativo y adaptar la aserción Playwright. No tocar asset ni contenido técnico.
+- Se preservan los cuatro documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GPS Tracker ST, DOCX/PDF).

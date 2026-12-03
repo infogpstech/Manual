@@ -5402,3 +5402,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - El enlace abre el asset original en pestaña nueva con noopener/noreferrer y nombre accesible; no se transforma ni se altera el formulario.
 - Se agrega una prueba Playwright en navigation-manual.cjs para verificar link, atributos, popup, HTTP/content-type y dimensiones naturales 1200×1031.
 - Respaldo M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. Respaldo script: blob af219ab22cced139d88d802169071763f5f5b032.
+
+
+### MAN-UX-RECEPTION-IMG-009F — corrección axe label-content-name-mismatch — 2026-12-03
+- El enlace «Ver formulario ampliado» abre el WebP y navigation QA 115/115 PASS; responsive 67/67 PASS.
+- axe-core detecta dos violaciones serias label-content-name-mismatch en M3, una por viewport (390/1366), porque aria-label «Abrir el formulario de orden de trabajo en tamaño original» no incluye el texto visible «Ver formulario ampliado».
+- Se corrige retirando aria-label redundante; el texto visible del enlace será el nombre accesible nativo. No se altera el formulario ni su contenido.
+- Respaldo M3: blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c. Respaldo script: blob df14e15148b60b40c1a4941fb41369f695b1f9d9.

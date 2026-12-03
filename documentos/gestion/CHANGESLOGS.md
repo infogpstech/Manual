@@ -1621,3 +1621,5 @@
 | 2026-12-03 | modulos/modulo3.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se inicia mejora de legibilidad móvil del formulario: enlace accesible al recurso original, sin alterar su contenido. |
 
 | 2026-12-03 | modulos/modulo3.html, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_23.md, Plan_implementacion_MAN-UX-RECEPTION-IMG-009F-QA.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se añade enlace accesible al formulario original y prueba Playwright de apertura en nueva pestaña; QA pendiente. |
+
+| 2026-12-03 | modulos/modulo3.html, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_23.md, Plan_implementacion_MAN-UX-RECEPTION-IMG-009F-QA.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se corrige discrepancia de nombre accesible detectada por axe en M3; backups registrados; sin cambio de contenido ni asset. |
