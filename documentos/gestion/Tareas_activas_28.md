@@ -239,3 +239,8 @@ Fecha: 2026-12-03.
 ### MAN-SOURCE-MIGRATION-NO-PDF-003 — rerun final
 - Fix idempotente ST907: `05f50c832c8b920043f042c5894951b5b9c4579d`.
 - Se fuerza trigger actualizando `.github/workflows/extraccion-fuentes.yml`; el siguiente run debe continuar a M12 y M4.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, rerun desde HEAD actualizado
+- El run 47221959607 fue rechazado al publicar M12 por avance previo de M11 (`f13c8544c95dfd45d17f979a7fd6da418a5e526e`).
+- No quedan extracciones activas; nuevo run desde el HEAD actualizado, con concurrencia serializada y commit M4 corregido.

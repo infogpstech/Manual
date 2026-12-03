@@ -1,5 +1,5 @@
 # MAN-UX-IMG-MATRIX-004B-EXT: trigger documental para extracción verificable de medios DOCX/PDF.
-# MAN-WORD-MIGRATION-002: rerun integrador ST907 idempotente y parte IV motocicletas.
+# MAN-WORD-MIGRATION-002: rerun limpio tras commit parcial M11; verificar M12 y M4.
 name: Extraccion de fuentes del manual
 
 concurrency:

@@ -489,3 +489,9 @@
 ## MAN-SOURCE-MIGRATION-NO-PDF-003 — rerun con trigger de workflow
 - El integrador ST-907 fue corregido en `05f50c832c8b920043f042c5894951b5b9c4579d`, pero el push no generó ejecución de extracción por el filtro de rutas de la definición vigente en el default branch.
 - Se modifica el propio workflow para disparar la extracción y validar M11 idempotente, M12 y M4 motocicletas desde el HEAD actual.
+
+
+## MAN-WORD-MIGRATION-002-PARTE-IV-MOTO — reintento sin concurrencia
+- El run 47221959607 completó M11 y fue rechazado al publicar M12 porque el run previo había adelantado el HEAD con `f13c8544c95dfd45d17f979a7fd6da418a5e526e` (`Update modulo11.html`).
+- No hay ejecuciones de extracción activas. Se vuelve a disparar desde el HEAD real `f13c8544c95dfd45d17f979a7fd6da418a5e526e`, con `concurrency` por rama y la condición de commit M4 corregida.
+- Verificar que M12 no genere commit innecesario y que M4 + dos imágenes se publiquen.

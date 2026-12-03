@@ -2006,3 +2006,6 @@
 
 
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se fuerza el rerun del workflow para validar el fix idempotente de ST907 y continuar M12/M4. |
+
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se documenta avance parcial M11 que causó conflicto M12; se programa rerun limpio desde HEAD actualizado. |
