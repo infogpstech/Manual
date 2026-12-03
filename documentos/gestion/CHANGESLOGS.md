@@ -1884,3 +1884,9 @@
 - MAN-IMG-HORIZONTAL-GROUPS-002 y MAN-M2-INTRO-SECTION-001: PASS en run 47200306280 (69/69).
 - MAN-WORD-MIGRATION-002: lotes 2A/2B/2C y M4 §4.2 PASS; migración editorial sigue abierta.
 - Revisión visual manual de grupos M1–M11 pendiente.
+
+
+## 2026-12-03 — auditoría Partes V–VI
+- M7 §7.5 conserva criterios generales y condiciones de detención.
+- Los pasos de corte de bomba, Push Start, señal positiva/negativa, relay y CDI quedan bloqueados para migración general hasta validación técnica por modelo.
+- Sin cambios productivos.

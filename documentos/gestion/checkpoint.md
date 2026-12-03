@@ -1,10 +1,3 @@
-### Preparación de validación automática
-- Tras el commit `3a06bd13f3ba40f5afe80ac386dff043e83fab4c`, se prepara un nuevo push sobre la rama de trabajo para activar el workflow `qa-visual-manual.yml` (trigger por cambios en `scripts/qa/visual-manual.cjs`).
-- El cambio funcional ya está aplicado; esta fase busca obtener ejecución real de Chromium, axe y navegación desde Actions. No marcar validación como PASS hasta leer sus resultados.
-
-- Commit de activación CI: a05c7a46a16ef92c830b50f29e6403ee5d6f8dbb (comentario explícito del contrato `imageSequences`; push diseñado para activar QA visual). Pendiente resultado Actions.
-
-
 ### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-ACCESSIBLE-LABELS
 - Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit padre: c1cd9d7eb3fa06c334d2e9162113a1b23dcee69f.
 - QA run 47166943252: responsive 67/67 PASS; navegación/teclado 115/115 PASS; GitHub Pages SUCCESS.
@@ -274,3 +267,9 @@
 - Se reconcilian estados antiguos de `Tareas_activas_27.md` con Actions final `47200306280`: responsive 69/69 PASS, navegación/teclado PASS y axe-core PASS.
 - MAN-IMG-HORIZONTAL-GROUPS-002 y MAN-M2-INTRO-SECTION-001 pasan a QA automatizado PASS; la revisión visual manual M1–M11 permanece abierta.
 - MAN-WORD-MIGRATION-002 mantiene ejecución activa; lotes 2A/2B/2C y M4 §4.2 están validados.
+
+### MAN-CP-MAN-WORD-MIGRATION-002-PARTES-V-VI
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Auditoría de Partes V–VI frente a M7 §7.5: los pasos de corte Push Start, bomba de combustible, señal positiva/negativa, relé y CDI dependen de modelo/arquitectura y no deben publicarse como procedimientos generales.
+- M7 ya contiene las restricciones y condiciones para detener la intervención. Se conserva sin cambios.
+- Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-PARTES-V-VI.md`, `Plan_MAN-WORD-MIGRATION-002-PARTES-V-VI.md`.

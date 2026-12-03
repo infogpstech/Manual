@@ -145,3 +145,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Preservar corte mecánico sin espacio y cobertura con guarda de goma.
 - [x] QA run 47200306280: 69/69 PASS; navegación y axe-core SUCCESS.
 - [ ] M4 §4.3 sigue pendiente de validación técnica para instrucciones específicas.
+
+
+## Auditoría Partes V–VI — métodos de apagado remoto
+- [x] Comparar fuente con M7 §7.5.
+- [x] Confirmar cobertura general de riesgos y condiciones de detención.
+- [x] Bloquear procedimientos de corte específicos para migración general hasta aprobación por modelo.
+- [ ] Continuar con bloques no condicionados por pinouts ni cortes específicos.

@@ -173,3 +173,11 @@ Fecha: 2026-12-03.
 - MAN-IMG-HORIZONTAL-GROUPS-002: axe-core PASS y responsive 69/69 en run 47200306280; revisión visual manual de todos los grupos M1–M11 sigue pendiente.
 - MAN-M2-INTRO-SECTION-001: PASS en run 47200306280.
 - MAN-WORD-MIGRATION-002: lotes 2A, 2B y 2C PASS; M4 §4.2 PASS; migración continúa con los siguientes bloques.
+
+
+## MAN-WORD-MIGRATION-002 — auditoría de Partes V–VI (métodos de apagado)
+- **Estado:** AUDITADAS; contenido específico bloqueado para migración general.
+- Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-PARTES-V-VI.md`, `Plan_MAN-WORD-MIGRATION-002-PARTES-V-VI.md`.
+- M7 §7.5 ya contiene los criterios generales de seguridad y detención. No importar pasos de corte de bomba, Push Start, señal positiva/negativa, relay o CDI como procedimientos universales.
+- Los ejemplos por modelo (p. ej. ZNA Rich 6/Rich 7) requieren diagrama, año, variante y validación técnica antes de publicación.
+- No se modificó contenido productivo en esta auditoría.
