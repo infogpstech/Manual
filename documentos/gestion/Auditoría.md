@@ -5424,3 +5424,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Responsive run: 67/67 PASS, 0 imágenes rotas, alt ausentes, overflow, errores JS o consola.
 - axe-core: 0 violaciones/0 críticas/serias; REVIEW por 3 incomplete (iframes M7, tablas M8/M10), incluidos en Beta post-despliegue.
 - Pages run 47125307949 SUCCESS. Tarea COMPLETADA.
+
+
+### Cierre QA visual M3/M5 — 2026-12-03
+- M3 009C: m3_procedimiento_recepcion_vehiculo.webp y m3_identificacion_vehiculo.webp cargan y aparecen en el procedimiento y confirmación de identidad.
+- M3 009E: m3_giro_llave_y_testigos.webp, m3_pedal_freno_arranque.webp y m3_boton_start_stop.webp aparecen junto a sus pasos de encendido/arranque.
+- M3 IMG-MATRIX-004D: m3_protocolo_inspeccion_visual_interior.webp queda después del protocolo de inspección y antes de la siguiente sección.
+- M3 009D: responsive validado; el cotejo de image23/image25 y collages 27–30 sigue pendiente de fuente, por lo que no se declara cerrado.
+- M5 TOOLS-IMG-001: m1_herramientas_necesarias_1/2/3/5/6, m5_pelacables.webp, m5_multimetro_digital.svg y m5_cable_coaxial_fibra_optica.webp cargan en sus apartados. QA responsive cerrado; origen/licencia del multímetro y relación de relay image8 con M7 siguen pendientes.
+- Run 47125309976: 67/67 responsive PASS; cero imágenes rotas, alt ausentes, overflow o errores JS/consola.

@@ -1627,3 +1627,6 @@
 | 2026-12-03 | modulos/modulo3.html, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_23.md, Plan_implementacion_MAN-UX-RECEPTION-IMG-009F-QA.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se retira aria-label discordante y se refuerza la prueba de visibilidad/nombre accesible; QA repetido pendiente. |
 
 | 2026-12-03 | modulos/modulo3.html, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_23.md, Plan_implementacion_MAN-UX-RECEPTION-IMG-009F-QA.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Cierre aprobado: popup WebP 1200×1031, navigation 115/115, responsive 67/67, axe 0 violaciones; Pages SUCCESS. |
+
+| 2026-12-03 | modulos/modulo3.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009C/009E / MAN-UX-IMG-MATRIX-004D | QA visual M3 aprobado; 009D queda pendiente de cotejo de fuente. |
+| 2026-12-03 | modulos/modulo5.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-TOOLS-IMG-001 | QA responsive M5 aprobado; quedan origen/licencia del multímetro y cotejo de relay image8 frente a M7. |

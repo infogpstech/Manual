@@ -53,3 +53,13 @@ Rama base protegida: main (NO MODIFICAR).
 - Responsive run: 67/67 PASS en 360/390/768/1366; 0 imágenes rotas, alt ausentes, overflow, errores JS o consola.
 - axe-core: 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por tres elementos incomplete ajenos al enlace (iframes M7, tablas M8/M10), trasladados a Beta manual post-despliegue.
 - Pages run 47125307949 SUCCESS. Tarea COMPLETADA.
+
+
+## QA adicional M3/M5 — 2026-12-03
+- MAN-UX-RECEPTION-IMG-009C: COMPLETADA; procedimiento de recepción e identificación del vehículo visibles en contexto, M3 390/1366.
+- MAN-UX-RECEPTION-IMG-009E: COMPLETADA; imágenes de llave/encendido/testigos y controles de arranque visibles en su secuencia, M3 390/1366.
+- MAN-UX-IMG-MATRIX-004D: COMPLETADA; infografía de inspección visual interna aparece después del protocolo y antes de la sección siguiente.
+- MAN-UX-RECEPTION-IMG-009D: QA responsive completado; queda pendiente cotejar la correspondencia de image23/image25 y collages 27–30 contra sus fuentes antes de cerrar el subtema.
+- MAN-UX-TOOLS-IMG-001: QA responsive M5 completado; herramientas y multímetro cargan en sus contextos. Permanecen pendientes el cotejo de relay image8 frente a M7 y la trazabilidad/licencia del asset de multímetro.
+- Chromium run 47125309976: 67/67 responsive PASS; 0 imágenes rotas, alt ausentes, overflow o errores JS/consola. imageContext revisado en M3 y M5.
+- Siguiente tarea: MAN-UX-TOOLS-IMG-001, auditoría de origen/licencia y correspondencia del relé; conservar los recursos actuales hasta verificar fuentes.

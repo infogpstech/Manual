@@ -422,3 +422,11 @@
 - axe-core: 0 violaciones/0 críticas/serias; REVIEW por 3 incomplete (M7 iframes, M8/M10 tablas), con Beta manual no bloqueante.
 - Pages run 47125307949 SUCCESS. MAN-UX-RECEPTION-IMG-009F COMPLETADA.
 - Próxima etapa: QA visual de los recursos M3 image14/image15, image17, image18/image21 e imágenes de seguridad/encendido; M5 herramientas. No modificar contenido si no se detecta incidencia.
+
+
+### MAN-CP-M3-M5-QA-AND-TOOLS-AUDIT-NEXT
+- Fecha: 2026-12-03. HEAD de QA: b52b4d71d1ea1fa0a97057bb075a50bd07480804; run 47125309976; artifacts visual 15731514925, navigation 15731014599, accessibility 15731109945; Pages 47125307949 SUCCESS.
+- M3 009C, 009E y IMG-MATRIX-004D: COMPLETADAS por QA visual responsive; M3 009D queda parcialmente abierta por cotejo de image23/image25 y collages 27–30.
+- M5 TOOLS-IMG-001: responsive PASS; pendiente auditoría de origen/licencia del multímetro y correspondencia relay image8 vs M7.
+- Próxima tarea: revisar assets de M5 y documentos fuente recién añadidos (Dashcam JC371 Manual v2 y GPS Tracker ST) solo para determinar si sustentan los recursos; no atribuir licencias sin evidencia.
+- main permanece protegido y sin modificaciones.
