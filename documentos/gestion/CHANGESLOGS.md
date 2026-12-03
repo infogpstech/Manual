@@ -1871,3 +1871,10 @@
 ## 2026-12-03 — aclaración de alcance M4 §4.3
 - Las instrucciones ambiguas de expansión de terminal y modificación de terminal redonda ya existen en el texto actual; no se han modificado ni retirado.
 - Se registra que requieren decisión técnica formal antes de replicarlas, generalizarlas o editar su contenido. El pinout 85/30 permanece fuera del manual.
+
+
+## 2026-12-03 — M11 ST-907 implementación y QA
+- M11, navegación/paginación e índice M1–M11: implementados.
+- QA run 47200306280: 69/69 PASS; responsive, navegación/teclado y axe-core SUCCESS.
+- Pages build 47201395343: SUCCESS sobre HEAD f6d02b5.
+- Se recuperaron y verificaron los medios DOCX image2.jpeg/image3.png, pero se mantiene la decisión de usar PDF original para evitar duplicados. Los iframes aparecen vacíos en capturas headless; verificación manual de PDF en navegador real/Beta pendiente.

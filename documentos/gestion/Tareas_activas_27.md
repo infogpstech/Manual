@@ -13,13 +13,13 @@ Fecha: 2026-12-03.
 - Respaldos previos: `image-layout.js` blob 9311e0f5d4d6156f657e3ea37c4c2851633a1423; QA previo blob 45f5ddf2a17146e09201e5cf772d89f61512d915.
 
 ## MAN-MODULE-ST907-BACKUP-001 — M11 instalación GPS de respaldo ST-907
-- **Estado:** FUENTE AUDITADA; preparación de implementación.
+- **Estado:** IMPLEMENTADO; QA automatizado PASS; verificación manual de visor PDF pendiente.
 - Fuente canónica: `documentos/fuentes/GPS Tracker ST.docx`; PDF homónimo para cotejo visual. Extracción validada en Actions run 47132772301.
 - Contenido confirmado: uso solo en vehículos financiados por CrediQ como complemento GV58LAU/GV310LAU; instalación independiente, ubicación física distinta y oculta; +12 V constante pin 86/cable rojo; GND pin 85/cable negro; no usar pin 30/verde ni pin 87a/azul; +12 V y GND desde puntos distintos; orden de trabajo con prefijo R2 en IMEI y SIM, campos Serie 1/Serie 2; pruebas con monitoreo solo ubicación.
 - Límites: no hay distancia mínima, amperaje/fusible, calibre, recorrido o secuencia de desmontaje en la fuente. No inventar esos detalles. No incluir comandos AT/APN/servidor/frecuencia ni consultas internas.
-- Recursos: image2.jpeg (500×500, SHA-256 a90f2e57436920630ca3b0ddd428b21c1d7c8cd6ebc11bc5428485c14a2f7934) unidad/arnés; image3.png (1280×622, SHA-256 69a39a34853f1646026dcb09cb0dbbafc2b6a0b248ae3d3d6b1d2c69e8aae04a) orden de trabajo. Usar una vez cada uno; no duplicar recortes PDF.
+- Recursos DOCX verificados en el artefacto de extracción: image2.jpeg (500×500, SHA-256 a90f2e57436920630ca3b0ddd428b21c1d7c8cd6ebc11bc5428485c14a2f7934) unidad/arnés; image3.png (1280×622, SHA-256 69a39a34853f1646026dcb09cb0dbbafc2b6a0b248ae3d3d6b1d2c69e8aae04a) orden de trabajo. Decisión final documentada: usar las páginas 1 y 2 del PDF original en vez de importar imágenes raster duplicadas; conservar enlaces directos al PDF.
 - Requisito del responsable: fuente de alimentación constante, segura e independiente/alejada de GPS principal; indicar que no se instale cerca de la unidad principal sin inventar una distancia numérica.
-- Siguiente: auditar navegación y paginación M1–M10, módulo 10 y recursos; crear M11 con referencias a procedimientos generales existentes, actualizar navegación/índice/búsqueda y pruebas M1–M11.
+- Implementación existente: M11, navegación/índice/búsqueda y paginación M1–M11 completados. QA responsive, navegación/teclado y axe-core PASS en run 47200306280 (69/69); Pages build 47201395343 SUCCESS en HEAD f6d02b5. La captura headless muestra los iframes PDF en blanco; los enlaces directos a las páginas 1 y 2 están presentes. Verificar visualización en navegador real/Beta antes de sustituir la vista por image2/image3. Después continuar con M12 JC371, respetando la discrepancia de ubicación pendiente de validación técnica.
 
 ## MAN-MODULE-JC371-DASHCAM-001 — M12 JC371
 - **Estado:** EN ESPERA de confirmación técnica sobre discrepancia de ubicación (parte inferior central vs parte superior central detrás del retrovisor).
@@ -161,3 +161,9 @@ Fecha: 2026-12-03.
 - Valida también M3 checklist depurado, M5 lotes 2B/2C y la corrección de listeners PDF M11.
 - M2 introducción técnica, M3 lotes 2A y 2C, M5 lotes 2B/2C y M4 §4.2 quedan PASS.
 - Pendientes principales: revisión visual manual de grupos M1–M11; validación técnica de detalles M4 §4.3; pruebas manuales Beta M11; migración de siguientes bloques fuente.
+
+
+### Evidencia visual M11 y decisión de medios
+- Los archivos originales image2.jpeg e image3.png se recuperaron del artefacto `fuentes-extraidas` y sus SHA-256 coinciden con la auditoría de fuentes.
+- Se mantiene la decisión de no duplicar las imágenes raster porque el PDF original ya contiene las mismas vistas y los enlaces directos están presentes.
+- Las capturas headless muestran los iframes vacíos; esto no demuestra que el visor falle en navegador real. Verificación manual de renderizado PDF en Pages/Beta pendiente.

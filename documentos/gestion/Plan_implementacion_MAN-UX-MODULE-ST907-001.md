@@ -40,3 +40,11 @@ La información fuente respalda la separación física y eléctrica, pero no esp
 - `assets/js/navigation.js` incorpora M11 en el índice y la paginación; `README.txt` refleja once módulos.
 - Se amplía QA responsive a M1–M11, QA de navegación a 11 módulos y axe-core a M1–M11.
 - Pendiente: ejecutar Actions, revisar capturas, confirmar PDF en Pages, corregir hallazgos y completar revisión técnica.
+
+
+## Cierre de implementación y QA
+- M11, navegación/paginación, índice y QA M1–M11: completados.
+- Run `47200306280`: responsive, navegación/teclado y axe-core PASS 69/69.
+- Pages build `47201395343` sobre HEAD `f6d02b5`: SUCCESS.
+- Decisión de medios: conservar PDF original y enlaces directos, sin duplicar image2.jpeg/image3.png.
+- **Pendiente de Beta:** confirmar que los dos iframes PDF se visualizan en un navegador real. Las capturas headless no muestran su contenido; si falla también en navegador real, reemplazar los iframes por las imágenes DOCX originales verificadas.

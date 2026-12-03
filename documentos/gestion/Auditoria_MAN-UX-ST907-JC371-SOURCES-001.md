@@ -80,3 +80,10 @@ Fuentes:
 - El método de extracción es suficiente y trazable: DOCX como fuente canónica, PDF para cotejo, hashes y comparación perceptual para deduplicar.
 - M11 (ST-907) y M12 (JC371) quedan listos para redacción tras resolver los límites indicados; no se han creado módulos ni modificado contenido productivo en esta auditoría.
 - Las demás tareas registradas (comandos SMS, imágenes, frase lock/unlock y disposición de imágenes 21/22) siguen pendientes de auditoría de contenido/recursos.
+
+
+## Decisión final de medios M11
+- Aunque el DOCX contiene image2.jpeg (unidad/arnés) e image3.png (orden de trabajo), el plan de implementación y el checkpoint registran la decisión posterior de utilizar las páginas 1 y 2 del PDF original para evitar duplicar recortes de los mismos medios.
+- Los dos recursos se recuperaron del artefacto `fuentes-extraidas`; sus hashes SHA-256 coinciden con los registrados.
+- QA responsive/navegación/axe PASS 69/69 (run 47200306280); Pages build 47201395343 SUCCESS.
+- Las capturas headless muestran los iframes PDF en blanco. Se conserva el PDF y sus enlaces directos hasta verificar el visor en navegador real/Beta; no se presume fallo de renderizado solo por headless.

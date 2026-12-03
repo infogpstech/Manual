@@ -1,13 +1,3 @@
-### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-IMPLEMENTED
-- Fecha: 2026-12-03. HEAD base: 09aee7b8f774fa98cd1ab06ddb9afb0a760e8272. Rama: redesign/manual-ux-2026-11-30.
-- Respaldos exactos: image-layout.js 9311e0f5d4d6156f657e3ea37c4c2851633a1423; CSS feef9900d81f1121fb5040b0a6e05335b94966e8; QA 45f5ddf2a17146e09201e5cf772d89f61512d915.
-- image-layout.js procesa .text-block y .panel; crea grupos para hijos img-container contiguos y añade región role=region, aria-label, tabindex=0 y aviso móvil.
-- CSS mantiene cada grupo en una sola fila, scroll interno y tamaño de imagen no limitado por el viewport; aviso visible en móvil y oculto en escritorio.
-- QA inspecciona grupos en M1–M10 a 390/1366px, carga/alineación/accesibilidad y las seis imágenes requeridas de M7.
-- Pendiente: Code Review y Actions (responsive, navegación, axe, Pages), inspección de capturas y correcciones si fallan. main intacta.
-
-
-
 ### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-QA-FIX
 - Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit padre: 73b47028e60f9ac2600f3b939e415bb96df58b54.
 - Causa: `visual-manual.cjs` calculaba `imageSequences` en el bloque productivo, pero no lo incluía en el objeto `metrics` retornado. Las aserciones accedían a `metrics.imageSequences` y generaban fallos por propiedad undefined en M1–M10, móvil/escritorio.
@@ -277,3 +267,11 @@
 - Las instrucciones de expansión de terminal con probador y modificación de terminal redonda ya aparecen en M4 4.3; no se han cambiado ni retirado. Requieren decisión técnica sobre si se conservan, corrigen o eliminan.
 - El pinout blanco/café 85/30 permanece fuera del manual por falta de contexto de modelo/revisión/arnés.
 - Hasta resolverlo, no replicar ni generalizar estos procedimientos. No hay cambios productivos en 4.3.
+
+### MAN-CP-MODULE-ST907-BACKUP-001 — implementación y QA M11
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- M11 existe, está integrado en navegación/paginación y el índice cubre 11 módulos.
+- Run `47200306280`, commit probado `a3f3591cca19d9e1290b4e145aa474d1b1059685`: responsive, navegación/teclado y axe-core PASS 69/69.
+- Pages build `47201395343` sobre HEAD `f6d02b5eff4a4cccc1b37ec733cbdf32065d59f8`: SUCCESS.
+- DOCX media image2.jpeg e image3.png recuperados y hashes coincidentes con la auditoría. Se mantiene la decisión de previsualizar las páginas del PDF para no duplicar recursos.
+- Hallazgo: los iframes PDF se ven vacíos en capturas headless; los enlaces directos están presentes. Verificación manual en navegador real/Beta pendiente; no sustituir por imágenes hasta esa comprobación.

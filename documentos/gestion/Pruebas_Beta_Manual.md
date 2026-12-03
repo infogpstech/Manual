@@ -15,7 +15,7 @@
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
 - [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.
 - [ ] Confirmar que no haya imágenes rotas, recortes ni superposiciones.
-- [ ] M11: revisar la previsualización de las páginas PDF originales en móvil y escritorio; comprobar zoom, carga y ausencia de overflow horizontal.
+- [ ] M11: abrir el manual desplegado en un navegador real y confirmar que los dos visores PDF muestran las páginas 1 y 2 en móvil y escritorio; comprobar zoom, carga y ausencia de overflow horizontal. Si el visor no funciona, sustituirlo por image2.jpeg e image3.png originales, una vez cada uno.
 
 ## Navegación y operación
 - [ ] Abrir cada módulo desde la portada.
