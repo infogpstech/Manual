@@ -149,3 +149,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Cambio previsto: hacer explícita la comprobación condicional de las funciones/circuitos realmente intervenidos, siguiendo procedimiento específico del vehículo.
 - Límites: no añadir secuencia eléctrica, prueba de corte, desconexión de batería ni conducción. No tocar M7 ni MAN-UX-SAFETY-011.
 - Aprobación: solo tras diff acotado, Code Review y prueba de estructura HTML.
+
+## Resultado de implementación M6 — 2026-12-03
+- Se implementó `MAN-UX115-M6-POSTCHECK-01` en `modulos/modulo6.html`, sección 6.6, commit `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
+- El único cambio productivo es una línea de verificación condicional de las funciones afectadas (ignición/arranque, seguros y accesorios), siguiendo procedimiento aprobado.
+- Se excluyeron pruebas de corte, desconexión de batería y conducción del vehículo.
+- Code Review manual: sin bloqueos. Estructura HTML validada mediante balanceo de etiquetas y unicidad de sección.
+- Run `47093600136` de QA Chromium responsive/navegación/axe-core se encontraba en ejecución; completar revisión al terminar.
