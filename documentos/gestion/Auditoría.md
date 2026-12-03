@@ -4515,3 +4515,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Aclaración del usuario: la imagen compuesta con filas de candados procede de una extracción completa incorrecta; la figura fuente estaba recortada para mostrar un único icono. No representa una secuencia didáctica ni un conjunto de botones.
 - Se actualiza la decisión de Parte V image13 y la huella repetida V image13/VI image9: no publicar ni reutilizar como lámina compuesta; mantener el archivo fuente original intacto.
 - Los recursos correctos en la web son los PNG individuales lock/unlock, ubicados inline en M7 junto a las acciones correspondientes. El WebP compuesto ya fue retirado del módulo, mockup y repositorio tras búsqueda de referencias.
+
+
+### MAN-UX-IMG-GAPS-001 — flujo de factibilidad M9, Code Review y pruebas (2026-12-02)
+- Respaldos: M9 `9831847eeeefcf320926f9bf7f5d01ff554776e8`; CSS `3b86ddeac0e75a077b34548c65d5791f00c14799`; mockup M9 `c87ba098253a81fea008b721d204bd0715ea2d43`.
+- Resultados: M9 blob `ed7b946f19eaffd140031546a530591d02b888f5`; CSS `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup `1c3e853f6afeb4cd6e2c830a6c5facd9dd4cfd4c`.
+- Comparación inversa exacta en los tres archivos. M9 solo añade clase a la lista; CSS añade una regla aislada; mockup sustituye clase/estilo anterior. Los cinco pasos, texto y orden permanecen idénticos.
+- Pruebas: 5 li en producción y mockup; 0 IDs duplicados; CSS braces balance 0; clase definida una vez; viewport y media query presentes. No se añaden imágenes ni rutas.
+- Code Review estático: 0 blocking / 0 non-blocking. Sin cambios en contenido técnico, procedimientos OEM, módulos vecinos o assets. QA navegador real pendiente.
