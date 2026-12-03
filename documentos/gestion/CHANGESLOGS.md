@@ -1416,3 +1416,6 @@
 
 
 | 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Chromium aprueba 45/45 pruebas: TOC, menú/ARIA, foco, Tab/Shift+Tab, Escape, Enter/Space, retorno al índice y enlaces profundos M1–M10. Lector de pantalla/WCAG permanece pendiente manual. |
+
+
+| 2026-12-03 | .github/workflows/qa-visual-manual.yml, scripts/qa/accessibility-manual.cjs, documentos/gestion/Plan_implementacion_UX106.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX106 | Se incorpora auditoría Chromium + axe-core de index y M1–M10 en 390/1366 px, con acordeones expandidos y reporte de impactos/incomplete. Sin cambios productivos; ejecución pendiente. |

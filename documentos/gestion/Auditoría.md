@@ -4648,3 +4648,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - TOC 10 módulos/60 enlaces sin avisos; menú móvil ARIA, foco inicial, Tab/Shift+Tab y Escape; M1 Enter/Space y retorno real al índice; enlaces profundos M1–M10 10/10 HTTP 200 con hash y acordeón expandido; 0 excepciones JS.
 - Artefacto `qa-navigation-manual-10`, ID `15671498014`, con 10 capturas deep-link y reportes.
 - MAN-UX105 cerrada en el alcance automatizado. Lector de pantalla/WCAG permanece pendiente manualmente.
+
+
+### MAN-UX106 — instrumentación axe-core
+- Se crea una auditoría automatizada en Chromium de portada y módulos M1–M10 en móvil/escritorio, expandiendo acordeones para escanear contenido.
+- Se registran reglas WCAG A/AA, best-practice, impacto, nodos afectados e incomplete; las críticas/serias bloquean, las restantes requieren triage.
+- No se realizan cambios de aplicación antes de revisar evidencia. Lector de pantalla manual permanece necesario.

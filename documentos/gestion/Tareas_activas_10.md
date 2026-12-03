@@ -158,3 +158,12 @@
 - TOC 10 módulos/60 enlaces; menú móvil ARIA/foco/Tab/Shift+Tab/Escape; M1 Enter/Space y retorno real al índice; deep links M1–M10 10/10 con HTTP 200, hash y acordeón expandido; 0 excepciones JS.
 - Viewports 360/1366; enlaces profundos 390. Artefacto `15671498014`.
 - Lector de pantalla y WCAG requieren revisión manual; no se declara accesibilidad integral.
+
+
+## MAN-UX106 — auditoría automatizada axe-core (2026-12-03)
+- Prioridad P1; estado: instrumentación incorporada, ejecución pendiente.
+- 22 escaneos Chromium: index + M1–M10 en 390 y 1366 px; acordeones de módulos expandidos.
+- Reglas WCAG 2.0/2.1 A/AA y best-practice; registra impactos, nodos y reglas incomplete.
+- Hallazgos críticos/serios hacen fallar job; moderados/menores requieren triage. No equivale a certificación WCAG.
+- Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/accessibility-manual.cjs`; artefacto JSON/Markdown/capturas.
+- Sin cambios de aplicación; primero analizar resultados y luego implementar correcciones seguras.

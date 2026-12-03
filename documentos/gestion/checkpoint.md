@@ -2782,3 +2782,9 @@
 - 45/45 PASS: TOC 10/10 módulos y 60 enlaces; menú móvil ARIA/foco/ciclo Tab/Shift+Tab/Escape; M1 Enter/Space y retorno al índice; deep links M1–M10 10/10 HTTP 200 con hash y acordeón abierto; 0 excepciones JS.
 - Artefacto `15671498014`; diez capturas deep-link a 390 px.
 - MAN-UX105 cerrada en alcance automatizado. Lector de pantalla y WCAG requieren revisión manual.
+
+
+### MAN-CP-MAN-UX106-AXE-AUDIT
+- Se añade job Chromium + axe-core para index y M1–M10 a 390/1366 px (22 escaneos); módulos con acordeones expandidos.
+- Reglas WCAG 2.0/2.1 A/AA y best-practice; reporta violaciones por impacto e incomplete; críticas/serias bloquean.
+- Sin cambios productivos. Ejecución pendiente.

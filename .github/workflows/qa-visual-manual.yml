@@ -15,6 +15,38 @@ permissions:
   contents: read
 
 jobs:
+  chromium-accessibility:
+    name: Chromium · axe-core WCAG
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Playwright y axe-core
+        run: npm install --no-save --no-package-lock playwright axe-core
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Iniciar servidor HTTP local
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-a11y-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/manual-a11y-http.log
+          exit 1
+      - name: Auditar index y M1–M10 con axe-core
+        run: node scripts/qa/accessibility-manual.cjs
+      - name: Publicar informe de accesibilidad
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-accessibility-manual-${{ github.run_number }}
+          path: resultados-qa-accesibilidad/
+          if-no-files-found: warn
+          retention-days: 14
   chromium-navigation:
     name: Chromium · navegación y teclado
     runs-on: ubuntu-latest
