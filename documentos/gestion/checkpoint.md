@@ -280,3 +280,12 @@
 - Parte VII: bloques 2, 6, 8, 10–15 sobre ubicación/ocultamiento del micrófono no se importan; se aplica la norma de comunicación exclusiva con titular/contratante indicada. Bloque 18 no autoriza afirmar bidireccionalidad del parlante sin verificación funcional por modelo.
 - Contradicción crítica: bloque 828 recomienda mantener la batería desconectada 24–48 h para repetir una medición. Se bloquea por contradecir el proceso del manual de no desconectar la batería. Aplicar norma de prevalencia de procesos; no recomendar conducir el vehículo para apagar testigos Honda.
 - No se modifica HTML productivo. Próximo: continuar clasificación por rangos de Parte VI/VII y contrastar M2/M4/M6/M7/M8/M10.
+
+### MAN-CP-MAN-UX115-PART-VII-BATTERY-PROCESS-AUDIT
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Candidatos revisados: Parte VII bloques 662–829 (diagnóstico de descarga), 830–855 (consumo parasitario) y 894 (criterio de aislamiento/comparación).
+- Bloque 828, batería desconectada 24–48 h: BLOQUEADO por contradicción con el proceso del manual.
+- Bloques 830–855: BLOQUEADOS para importación hasta disponer de procedimiento OEM/experto; no universalizar valores mA ni métodos de conexión de multímetro.
+- Bloques 747–789 y 894: comparación de GPS conectado/desconectado no equivale a desconectar batería; requeriría procedimiento autorizado por vehículo/equipo, por lo que no se importa automáticamente.
+- Contraste actual: M4 línea 256 recomienda método de conexión que no requiera desconectar terminal de batería/chasis; M8 prohíbe pruebas genéricas de desconexión de batería y mediciones no autorizadas. No se detectó contradicción en esos pasajes.
+- No se modificó contenido productivo. Próximo: continuar la clasificación restante de Parte VI/VII y mantener MAN-UX115 abierta.
