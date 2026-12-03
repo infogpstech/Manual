@@ -2441,3 +2441,10 @@
 ### MAN-CP-MAN-SRC-011-P-RECHECK
 - Plan UX096 actualizado: MAN-SRC-011-P revalidada; P0/OEM permanece bloqueado; UX096-A queda como siguiente paquete independiente.
 - Commit documental: `59210517daa93d4adced2153b2e5d327578c8089`.
+
+
+### MAN-CP-MAN-SRC-011-P-CLOSE
+- Revalidación estática M2/M4/M7/M9 completada y documentada en matriz, tareas, auditoría, plan UX096 y changelog.
+- Persisten bloqueos P0: conexiones directas M2; relé L200, afirmación de corte de arranque, método de motocicletas y prueba invasiva M7; falta gobernanza de audio M2/M4; M9 sin lista específica de modelos.
+- Sin cambios funcionales ni pruebas eléctricas. Próximo paquete independiente: UX096-A, inventario y brechas de recursos visuales sin alterar contenido OEM.
+- Commit changelog: `056f4f7f8f9d35cb0a26949d5770557850da8951`.
