@@ -879,3 +879,12 @@
 - Run `47194816151`: navegación/teclado SUCCESS; axe-core WCAG SUCCESS; responsive FAILURE.
 - Informe visual descargado, 69 ejecuciones: no se detectó overflow horizontal, imágenes rotas ni alt ausente en M1–M11; M2 renderizó correctamente en 390 y 1366 px. El fallo está concentrado en aserciones existentes de M3 (una imagen editorial no mide 260 px y conteo esperado de 5 pasos frente a 6) y en la carga del PDF de fuente en M11 que Chromium reporta como `ERR_ABORTED` al inspeccionar el embed. No son fallos causados por los cambios de M2/M5; revisar si las aserciones M3 están desactualizadas y filtrar el aborto esperado del PDF sin ocultar errores reales.
 - No cerrar responsive como PASS hasta corregir/revalidar estos puntos. La migración editorial continúa en paralelo.
+
+
+### MAN-CP-MAN-QA-RESPONSIVE-M3-M11-001 — corrección de instrumentación
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`. HEAD auditado: `94cd3fcb812b63c585cbfd2988e447c6f4670883`; `main` observada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`, sin modificaciones.
+- Run `47194816151`, artefacto `qa-visual-manual-97` ID `15767869034`: 69 ejecuciones; seis incidencias localizadas en M3 (altura genérica de composición compacta y conteo de pasos) y M11 (aborto esperado del PDF embebido).
+- Respaldo exacto previo de `scripts/qa/visual-manual.cjs`: blob no versionado `eb8b1741da6dc3842b2fd0d350262ef88714c7b9`.
+- Corrección: excepción de `.img-testigos-compactos`; conteo real de seis pasos M3 conservando siete imágenes en orden; decodificación de URL para reconocer el aborto esperado del visor PDF. Errores HTTP PDF >=400 permanecen bloqueantes.
+- Sin cambios productivos. Navegación y axe del run 47194816151 SUCCESS; responsive FAILURE hasta repetir Actions.
+- Siguiente: revisar el nuevo run y capturas; tras PASS, continuar lote 2 de `MAN-WORD-MIGRATION-002` y auditoría de grupos de imágenes M1–M11. `main` intacta.

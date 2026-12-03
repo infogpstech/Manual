@@ -45,3 +45,12 @@ Fecha: 2026-12-03.
   - M8 §8.3: ampliación sobre diagnóstico de relé con zumbido/vibración y revisión de periféricos; fuente: Parte VII, apartado 2.4 y secciones de periféricos. Respaldo: `documentos/gestion/respaldo_previo/modulo8.html.pre-MAN-WORD-MIGRATION-002` (commit 3492391665ecb8546f600e97194b0307b1f2efa7). Implementación: 165374c7976bad59e854832067c8687e463aec55.
 - **QA:** run 47194816151 iniciado tras la implementación M2; navegación, responsive y axe en curso. El run anterior 47188744038 terminó FAILURE y debe analizarse antes de cerrar el lote.
 - **Siguiente:** continuar con bloques confirmados de Partes I–VII, cotejando en especial herramientas, recepción del vehículo, preinstalación, arnés/empalmes y periféricos. No copiar pinouts, valores ni procedimientos de modelo sin confirmar variante y fuente técnica.
+
+
+## MAN-QA-RESPONSIVE-M3-M11-001 — corrección de aserciones Chromium
+- **Estado:** instrumentación corregida; Actions pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-QA-RESPONSIVE-M3-M11-001.md`; plan: `documentos/gestion/Plan_implementacion_MAN-QA-RESPONSIVE-M3-M11-001.md`.
+- Run auditado: `47194816151`, artefacto `qa-visual-manual-97` ID `15767869034`. Hallazgos: composición `img-testigos-compactos` (228×101 móvil; 564×250 escritorio) indebidamente sujeta a altura genérica 260 px; seis pasos reales M3 frente a aserción de cinco; filtro de aborto PDF M11 que no normalizaba URL codificada.
+- Corrección limitada a `scripts/qa/visual-manual.cjs`: excepción de composición compacta, conteo de seis pasos conservando siete imágenes esperadas y decodificación de URL para filtrar solo `ERR_ABORTED` del visor. Se conserva el bloqueo por HTTP >=400.
+- Sin cambios en HTML productivo, CSS, assets ni contenido técnico.
+- Pendiente Actions, revisión del artefacto y Code Review final. No cerrar hasta PASS.

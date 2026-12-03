@@ -1750,3 +1750,11 @@
 | 2026-12-03 | documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md, documentos/gestion/Tareas_activas_27.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-M2-INTRO-SECTION-001 | Se registra la auditoría de M2 §2.1: la introducción repite semánticamente el propósito general del manual; se define su reescritura como apertura específica de Sistemas GPS. Sin cambios productivos. |
 
 | 2026-12-03 | modulos/modulo1.html, modulos/modulo2.html, modulos/modulo5.html, modulos/modulo8.html, documentos/gestion/respaldo_previo/*, documentos/gestion/Tareas_activas_27.md, checkpoint.md, Plan_migracion_completa_Word_y_auditoria_imagenes.md | MAN-WORD-MIGRATION-002 / MAN-M2-INTRO-SECTION-001 | Lote 1 de migración editorial: glosario M1 desde Parte I; nueva introducción temática M2; ampliación de criterios de probadores de línea en M5 desde Parte I; diagnóstico de relé y periféricos en M8 desde Parte VII. Se recuperó extracción con siete Word, PDF y reporte de paridad de 1,649 bloques. QA pendiente. |
+
+
+## 2026-12-03 — MAN-QA-RESPONSIVE-M3-M11-001
+- Archivo: `scripts/qa/visual-manual.cjs`.
+- Cambios: excepción de altura para `img-testigos-compactos`; actualización del conteo M3 de cinco a seis pasos reales; normalización de URL codificada para clasificar el aborto esperado del visor PDF M11.
+- Se mantienen la secuencia de siete imágenes, los controles de overflow, errores de red y respuestas PDF HTTP >=400.
+- Auditoría/plan: `documentos/gestion/Auditoria_MAN-QA-RESPONSIVE-M3-M11-001.md`, `documentos/gestion/Plan_implementacion_MAN-QA-RESPONSIVE-M3-M11-001.md`.
+- Pruebas: pendientes de Actions posterior al commit.
