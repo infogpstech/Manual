@@ -249,7 +249,7 @@ Fecha: 2026-12-03.
 ### MAN-WORD-MIGRATION-002 — parte IV, relé de motocicletas
 - Estado: integración aplicada por workflow; QA pendiente.
 - M4 incorpora el pulso negativo del kill switch, aislamiento mediante relé y dos figuras extraídas del DOCX.
-- Auditoría y respaldo: Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md y Respaldos/modulo4_pre_moto_20261203.html.
+- Auditoría y respaldo: Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md.
 
 
 ### MAN-SOURCE-MIGRATION-NO-PDF-004 — restaurar imágenes M11 canónicas
@@ -284,3 +284,6 @@ Fecha: 2026-12-03.
 ### MAN-SOURCE-EXTRACT-SEPARATION-001 — QA de M12
 - M12 conserva los diagramas de la unidad JC371 como imágenes independientes del DOCX; se añaden alt descriptivos verificados para vistas frontal, superior, posterior y lateral.
 - Run 77: workflow de extracción e integradores PASS; QA visual responsive, teclado y axe-core activado por cambio de M12.
+
+
+- Limpieza normativa: se eliminó el respaldo temporal versionado de M4; futuras ejecuciones del integrador no lo recrean. Blob histórico de recuperación: 467ba52cd2b82c69da33bf44759d2c57128a0a59.

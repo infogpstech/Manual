@@ -9,5 +9,6 @@ Se incorporó el apartado de activación por pulso negativo en motocicletas, con
 - assets/images/moto_kill_switch_referencia.webp | SHA256 470e8e7483605ae37d49e9a13616a5104745a8a21ed03c9d3f5510a2156d38f3
 - assets/images/moto_rele_pulso_negativo.webp | SHA256 8de904b591255ceff473c31b4cffd10c5a6e5eb44fcc55776b2bd4ab5e1f5697
 
-## Respaldo
-- documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html
+
+## Control de respaldos
+- Se retiró del árbol versionado el respaldo temporal anterior. Referencia histórica del blob de recuperación: 467ba52cd2b82c69da33bf44759d2c57128a0a59.

@@ -554,3 +554,10 @@
 - Se añaden descripciones verificadas para la unidad principal y sus dos láminas de identificación; los rótulos numerados permanecen integrados en las imágenes originales.
 - El cambio de modulos/modulo12.html activa QA visual responsive, navegación y axe-core sobre M12 junto con el resto de módulos.
 - Run 77 ejecutó extracción, mapa, integradores M3/M5/M7/M11/M12/M4 y publicación de artefactos; QA final pendiente.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — limpieza de respaldo temporal M4
+- Code Review detectó que el integrador M4 creaba y añadía a Git un respaldo temporal, contrario a Normas_repositorio.md.
+- Se elimina esa generación del script y se retira documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html del árbol actual.
+- Blob histórico de recuperación: 467ba52cd2b82c69da33bf44759d2c57128a0a59. No se conservarán respaldos temporales dentro del repositorio.
+- La ejecución de extracción se repetirá para verificar que el integrador M4 no vuelva a crear el archivo.
