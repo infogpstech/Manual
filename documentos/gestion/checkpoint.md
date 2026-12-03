@@ -2490,3 +2490,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M9-IMPLEMENT
 - M9 ahora aplica la clase semántica `feasibility-flow` a la lista existente de cinco criterios; el texto y el orden se conservan.
 - Commit: `46bd3caad46870dd58b2432775a1ec25fba6a862`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M9-IMPLEMENT
+- CSS añade una única regla aislada para la lista de factibilidad, con numeración visual, bordes neutros y fondo suave; no cambia otros selectores.
+- Commit: `46be7dc3c570b8937147347e02c354026a5d3bb8`.
