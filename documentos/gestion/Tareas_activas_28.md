@@ -250,3 +250,9 @@ Fecha: 2026-12-03.
 - Estado: integración aplicada por workflow; QA pendiente.
 - M4 incorpora el pulso negativo del kill switch, aislamiento mediante relé y dos figuras extraídas del DOCX.
 - Auditoría y respaldo: Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md y Respaldos/modulo4_pre_moto_20261203.html.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-004 — restaurar imágenes M11 canónicas
+- Estado: corrección aplicada; QA responsive pendiente.
+- Se sustituyen referencias PNG con espacios por dos WebP canónicos, se elimina la figura duplicada y se corrige el cierre del bloque de alimentación.
+- Causa: edición posterior de `modulo11.html` reintrodujo medios distintos a los validados por QA.

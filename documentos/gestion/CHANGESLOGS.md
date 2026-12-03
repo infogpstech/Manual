@@ -2012,3 +2012,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo11.html | MAN-SOURCE-MIGRATION-NO-PDF-004 | Se restauran las dos imágenes WebP canónicas de ST-907, se elimina una figura duplicada y se corrige la estructura del bloque de alimentación tras fallo de QA responsive. |

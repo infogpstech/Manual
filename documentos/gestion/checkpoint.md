@@ -495,3 +495,9 @@
 - El run 47221959607 completó M11 y fue rechazado al publicar M12 porque el run previo había adelantado el HEAD con `f13c8544c95dfd45d17f979a7fd6da418a5e526e` (`Update modulo11.html`).
 - No hay ejecuciones de extracción activas. Se vuelve a disparar desde el HEAD real `f13c8544c95dfd45d17f979a7fd6da418a5e526e`, con `concurrency` por rama y la condición de commit M4 corregida.
 - Verificar que M12 no genere commit innecesario y que M4 + dos imágenes se publiquen.
+
+
+## MAN-CP-MAN-SOURCE-MIGRATION-NO-PDF-004 — corrección M11 post-edición
+- QA visual run 47222115494 detectó que una edición posterior reintrodujo dos referencias PNG con espacios y dejó tres figuras, mientras el contrato M11 exige dos imágenes WebP estáticas y accesibles.
+- Se restablecen los dos recursos canónicos `st907_referencia_arnes.webp` y `st907_orden_trabajo.webp`, se retiran los duplicados PNG y se ordena el marcado de la figura dentro del bloque de alimentación.
+- QA navegación y axe-core PASS en run 47222115494; responsive requiere rerun tras esta corrección.
