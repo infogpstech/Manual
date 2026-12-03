@@ -2495,3 +2495,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M9-IMPLEMENT
 - CSS añade una única regla aislada para la lista de factibilidad, con numeración visual, bordes neutros y fondo suave; no cambia otros selectores.
 - Commit: `46be7dc3c570b8937147347e02c354026a5d3bb8`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M9-IMPLEMENT
+- Mockup M9 usa la misma lista ordenada con clase `feasibility-flow` y reglas equivalentes; no duplica texto ni añade pasos.
+- Commit: `3af6c6648f88dfef985a98b6e9a3b19cabacf7ee`.
