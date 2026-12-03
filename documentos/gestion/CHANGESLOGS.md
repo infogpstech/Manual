@@ -1413,3 +1413,6 @@
 
 
 | 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Se amplía QA Chromium de navegación a enlaces profundos M1–M10, activación Enter/Space de acordeón y retorno real al índice; capturas 390 px. Ejecución pendiente. |
+
+
+| 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Chromium aprueba 45/45 pruebas: TOC, menú/ARIA, foco, Tab/Shift+Tab, Escape, Enter/Space, retorno al índice y enlaces profundos M1–M10. Lector de pantalla/WCAG permanece pendiente manual. |

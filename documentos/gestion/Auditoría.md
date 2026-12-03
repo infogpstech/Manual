@@ -4641,3 +4641,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 ### MAN-UX105 — ampliación de cobertura de navegación
 - El smoke test pasa de enlaces profundos M1/M3 a M1–M10, con validación de HTTP, hash, expansión ARIA y panel visible.
 - Añadidas pruebas de teclado Enter/Space en acordeón M1 y click de retorno al índice. Se conserva el alcance de lector de pantalla como pendiente manual.
+
+
+### MAN-UX105 — cierre ampliado de QA navegación/teclado (2026-12-03)
+- Run `47007025735` SUCCESS: **45/45 checks PASS**.
+- TOC 10 módulos/60 enlaces sin avisos; menú móvil ARIA, foco inicial, Tab/Shift+Tab y Escape; M1 Enter/Space y retorno real al índice; enlaces profundos M1–M10 10/10 HTTP 200 con hash y acordeón expandido; 0 excepciones JS.
+- Artefacto `qa-navigation-manual-10`, ID `15671498014`, con 10 capturas deep-link y reportes.
+- MAN-UX105 cerrada en el alcance automatizado. Lector de pantalla/WCAG permanece pendiente manualmente.

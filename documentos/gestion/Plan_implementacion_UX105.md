@@ -21,3 +21,13 @@
 - Se amplía el smoke test para abrir directamente el primer acordeón de cada módulo M1–M10, comprobar HTTP 200, hash, `aria-expanded` y panel visible.
 - En M1 se prueba también activación nativa del acordeón con Enter y Space, además del retorno real al índice.
 - Se generan capturas de los diez enlaces profundos a 390 px. Reejecución pendiente.
+
+
+## Resultado ampliado Chromium M1–M10 (2026-12-03)
+- Run `47007025735` SUCCESS; **45/45 comprobaciones PASS**.
+- TOC: 10 módulos, 60 enlaces, 0 avisos de carga; viewport 360 y 1366 px.
+- Menú móvil: ARIA, foco inicial, Tab/Shift+Tab cíclicos, Escape y restauración de foco.
+- M1: enlace profundo, hash, acordeón expandido y ubicación activa; Enter abre y Space cierra un segundo acordeón; click de retorno a index.html.
+- M1–M10: 10/10 rutas profundas responden HTTP 200, conservan hash, expanden el primer acordeón y muestran panel; 0 excepciones JS.
+- Artefacto `qa-navigation-manual-10`, ID `15671498014`, con informes y capturas de los diez módulos.
+- Estado: pruebas automatizadas de navegación/teclado cubiertas; lector de pantalla y evaluación WCAG siguen pendientes de revisión manual.

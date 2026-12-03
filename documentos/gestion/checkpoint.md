@@ -2775,3 +2775,10 @@
 ### MAN-CP-MAN-UX105-DEEP-LINK-COVERAGE
 - Se amplía `navigation-manual.cjs`: enlaces profundos a primer acordeón de M1–M10, HTTP/hash/ARIA/panel y diez capturas a 390 px.
 - M1 incluye teclado Enter/Space y retorno real al índice. Pendiente ejecutar Chromium; no se cambia navegación productiva.
+
+
+### MAN-CP-MAN-UX105-NAVIGATION-FINAL
+- Run `47007025735` SUCCESS, commit bajo prueba `040f57adc23d4e435c3849cf5a39ef5fe6b514c0`.
+- 45/45 PASS: TOC 10/10 módulos y 60 enlaces; menú móvil ARIA/foco/ciclo Tab/Shift+Tab/Escape; M1 Enter/Space y retorno al índice; deep links M1–M10 10/10 HTTP 200 con hash y acordeón abierto; 0 excepciones JS.
+- Artefacto `15671498014`; diez capturas deep-link a 390 px.
+- MAN-UX105 cerrada en alcance automatizado. Lector de pantalla y WCAG requieren revisión manual.

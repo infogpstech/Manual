@@ -151,3 +151,10 @@
 - Se añaden pruebas directas para el primer acordeón de los diez módulos, HTTP/hash/expansión/panel, y capturas a 390 px.
 - M1 añade activación Enter/Space y click real de retorno a index.html.
 - Estado: test implementado; ejecución pendiente.
+
+
+### Cierre MAN-UX105 — navegación M1–M10 y teclado (2026-12-03)
+- Estado: **PASS automatizado / cerrada en alcance**. Run `47007025735`, 45/45 comprobaciones.
+- TOC 10 módulos/60 enlaces; menú móvil ARIA/foco/Tab/Shift+Tab/Escape; M1 Enter/Space y retorno real al índice; deep links M1–M10 10/10 con HTTP 200, hash y acordeón expandido; 0 excepciones JS.
+- Viewports 360/1366; enlaces profundos 390. Artefacto `15671498014`.
+- Lector de pantalla y WCAG requieren revisión manual; no se declara accesibilidad integral.
