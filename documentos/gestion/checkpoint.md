@@ -357,3 +357,9 @@
 ## MAN-CP-MAN-MODULE-JC371-ITER-003 — CRC DOCX
 - Run 47212739693 falló al leer `word/media/image13.png` por CRC histórico incorrecto en el paquete DOCX; el extractor existente ya aplica la misma tolerancia controlada.
 - Se incorpora ese tratamiento al integrador JC371 en commit 8de6a6482f75f0529912a591cee040ca9bfa4fdb. Repetir workflow y validar imágenes extraídas.
+
+
+## MAN-MODULE-JC371-001 — M12 integrado
+- Se genera modulos/modulo12.html desde el DOCX fuente, con 18 secciones, 29 referencias de imagen y 28 WebP únicas.
+- Inventario y SHA-256: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
+- QA pendiente; ubicación de montaje no se declara definitiva.

@@ -96,3 +96,10 @@ Fecha: 2026-12-03.
 - Run 47212739693: extracción y mapa PASS; integrador M12 bloqueado por CRC histórico de un miembro DOCX (`word/media/image13.png`).
 - Se aplica el mismo bypass CRC ya usado por los extractores del proyecto: 8de6a6482f75f0529912a591cee040ca9bfa4fdb.
 - Pendiente rerun completo, revisión de imágenes, QA y Code Review.
+
+
+### MAN-MODULE-JC371-001 — M12 integrado
+- Estado: implementación generada desde DOCX; QA pendiente.
+- Texto, tablas e imágenes se trasladan en contexto; 29 referencias visuales, 28 medios WebP únicos.
+- Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
+- Ubicación de montaje pendiente de validación; OBD2 opcional; SOS/relé remoto excluidos.

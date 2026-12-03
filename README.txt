@@ -2,7 +2,7 @@ OBJETIVO DEL PROYECTO:
 Proporcionar una plataforma digital centralizada y accesible para la capacitación técnica de instaladores de dispositivos GPS. El manual busca estandarizar los procesos de instalación, garantizar la seguridad del personal y del vehículo, y mejorar la calidad del servicio técnico.
 
 CARACTERÍSTICAS PRINCIPALES:
-- Interfaz de navegación con panel lateral izquierdo que agrupa los temas de los once módulos y permite saltar directamente al contenido seleccionado.
+- Interfaz de navegación con panel lateral izquierdo que agrupa los temas de los doce módulos y permite saltar directamente al contenido seleccionado.
 - Contenido técnico exhaustivo que abarca desde fundamentos de GPS hasta técnicas avanzadas de corte de ignición.
 - Formato de texto justificado para una lectura profesional y descansada.
 - Integración visual de diagramas y fotografías técnicas en las secciones correspondientes.
@@ -10,7 +10,7 @@ CARACTERÍSTICAS PRINCIPALES:
 
 ESTRUCTURA DEL PROYECTO:
 - /index.html: portal de entrada y selector de módulos.
-- /modulos/: once páginas HTML del manual.
+- /modulos/: doce páginas HTML del manual.
 - /assets/css/ y /assets/js/: estilos y lógica compartidos, incluida la navegación lateral global.
 - /assets/images/: recursos visuales del manual.
 - /documentos/fuentes/: documentos PDF de referencia.

@@ -52,3 +52,10 @@
 - [ ] Confirmar que aparecen las dos imágenes estáticas (unidad/arnés y orden de trabajo) en móvil y escritorio.
 - [ ] Ampliar las imágenes y comprobar legibilidad, proporción y ausencia de recorte.
 - [ ] Confirmar que M11 no contiene visor PDF ni enlaces de apertura del PDF fuente.
+
+
+## M12 — Dashcam JC371
+- [ ] Revisar texto, tablas e imágenes frente al DOCX y PDF fuente.
+- [ ] Verificar carga y ampliación de imágenes en 360/390/768/1366 px.
+- [ ] Verificar navegación, teclado, axe y ausencia de visor PDF.
+- [ ] Validar ubicación de montaje antes de presentarla como definitiva.
