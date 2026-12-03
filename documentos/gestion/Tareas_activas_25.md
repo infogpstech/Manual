@@ -102,3 +102,12 @@ Base protegida: main (NO MODIFICAR).
 - Respaldo: blob 21417d5eec9bbe55ba8ceb05c1b2de216c62bed4.
 - Se añade a on.push.paths y py_compile. QA pendiente.
 
+
+
+
+### Incidencia del integrador de herramientas M5 — 2026-12-03
+- Estado: CORRECCIÓN IMPLEMENTADA; QA de repetición pendiente.
+- Run 47131638220: extracción/mapeo/inventario PASS; integradores M3 hasta formulario PASS; M5 falla por condición antigua de integración parcial.
+- M5 ya contiene cutter, pelacables, crimpadora y otras herramientas en secciones actuales. Se sustituye la inserción por auditor idempotente de fuente, WebP, referencias, alt y encabezados.
+- Respaldo: blob 455a7d37a73fa51bc92f863d1fe994572e3c927d.
+- Se agrega script a on.push.paths y py_compile. Repetir workflow para llegar a M7 y publicar artefactos.

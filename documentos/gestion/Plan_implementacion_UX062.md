@@ -22,3 +22,7 @@ Hash fuente, WebP válido <250 KB, comparación inversa exacta del HTML, IDs ún
 
 ## Incidencia de ejecución y corrección
 Run 46797573520: el script bloqueó erróneamente al detectar los bloques _4/_5 en su grupo original. No se modificó M5. La guarda ahora permite esos bloques y solo bloquea una integración parcial.
+
+
+## Revalidación de idempotencia
+La organización de imágenes de M5 ya está publicada; los bloques HTML originales y encabezados exactos del integrador dejaron de coincidir con el módulo. Se sustituye la lógica de inserción por auditoría de hashes, WebP, referencias, alt y ubicación por sección, sin modificar contenido productivo.

@@ -564,3 +564,16 @@
 - M3 ya incluye una imagen WebP única y el enlace «Ver formulario ampliado» seguro. El comparador anterior no reconocía el enlace añadido y podía insertar un duplicado.
 - El script se convierte en auditor idempotente de fuentes duplicadas, WebP, alt, contenedor, enlace, CSS e IDs; no modifica contenido productivo.
 - Se incorpora a on.push.paths y py_compile. Próximo: workflow completo y artefactos. main intacta.
+
+
+
+### MAN-CP-MAN-UX-TOOLS-IMG-001-IDEMPOTENCE-FIX
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 69bb5386435cb011db53aca9ccaca47d0c5fecae.
+- Run 47131638220: extracción/mapeo/inventario e integradores M3 (image16/17, image14/15, seguridad, vectoriales y formulario) PASS.
+- Nuevo bloqueo M5: condición de idempotencia basada en bloques/encabezados antiguos; el contenido actual ya está reorganizado por secciones.
+- Respaldo del script: blob 455a7d37a73fa51bc92f863d1fe994572e3c927d.
+- Se reemplaza la lógica de inserción por auditoría sin escritura: hash/dimensiones de fuente, WebP, IDs, CSS, cinco referencias únicas, alt y sección correcta.
+- Workflow añade el integrador M5 a on.push.paths y py_compile.
+- Próximo: repetir workflow; revisar M7 y artefactos TXT/TSV. main intacta.
+

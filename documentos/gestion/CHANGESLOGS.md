@@ -1660,3 +1660,6 @@
 
 
 | 2026-12-03 | scripts/integrar_formato_orden_trabajo_m3.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009F-IDEMPOTENCE.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009F | Se convierte el integrador en auditor de la imagen única y enlace ampliado para evitar duplicar el formulario; se agrega cobertura CI. |
+
+
+| 2026-12-03 | scripts/integrar_herramientas_m5.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-TOOLS-IMG-001-IDEMPOTENCE.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/checkpoint.md | MAN-UX-TOOLS-IMG-001 | Se reemplaza la condición antigua de inserción M5 por auditoría de fuentes, WebP, referencias, alt y sección correcta; se añade cobertura CI. |
