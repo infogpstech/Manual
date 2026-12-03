@@ -1788,3 +1788,11 @@
 - Fuente: `Manual Borrador_parte II.docx`, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - Hallazgo: falta el criterio explícito de conservar la mayor cantidad posible de filamentos, especialmente en líneas de alimentación y tierra.
 - Acción: una frase puntual después del control visual de los filamentos. Implementación y pruebas pendientes.
+
+
+## 2026-12-03 — MAN-WORD-MIGRATION-002 lote 2B implementado
+- Archivo: `modulos/modulo5.html`, sección 5.1 «Pelacables».
+- Cambio: se incorpora el criterio de conservar la mayor cantidad posible de filamentos, especialmente en líneas de alimentación y tierra.
+- Fuente: Parte II Word, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- Respaldo: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
+- Diff: una viñeta añadida; QA pendiente.

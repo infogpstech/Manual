@@ -16,3 +16,9 @@ M5 ya explica seleccionar la ranura adecuada, aplicar presión moderada, retirar
 
 ## Acción propuesta
 Añadir una sola frase en el bloque «Uso correcto» de Pelacables, después de la comprobación visual de filamentos. Mantener el resto de M5 intacto.
+
+
+## Implementación
+- Respaldo exacto previo de `modulos/modulo5.html`: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
+- Se añadió una sola viñeta al bloque «Uso correcto», inmediatamente después de la comprobación de filamentos dañados. No se modificaron las demás líneas de M5.
+- QA y revisión automatizada pendientes.

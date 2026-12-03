@@ -6,3 +6,5 @@
 4. Añadir únicamente el criterio de conservar la mayor cantidad posible de filamentos, especialmente en líneas de alimentación y tierra.
 5. Comparar diff, revisar que no se duplique el contenido existente y ejecutar Code Review.
 6. Ejecutar QA responsive, navegación, axe y Pages; inspeccionar capturas.
+
+7. [ ] Revisar resultados de Actions y cerrar únicamente con PASS.

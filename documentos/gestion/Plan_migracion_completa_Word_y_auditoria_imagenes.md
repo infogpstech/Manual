@@ -77,3 +77,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Definir cambio mínimo: una frase en «Uso correcto».
 - [ ] Respaldar M5 e implementar.
 - [ ] Code Review y QA automatizado.
+
+
+## Registro de ejecución — lote 2B: Pelacables M5 (2026-12-03)
+- [x] Respaldo exacto de M5: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
+- [x] Añadir el criterio fuente de conservación de filamentos, especialmente en líneas de alimentación y tierra.
+- [x] Mantener el cambio en una sola viñeta, sin modificar el resto de la sección.
+- [ ] Code Review y QA automatizado; no cerrar hasta PASS.

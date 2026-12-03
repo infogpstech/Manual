@@ -921,3 +921,11 @@
 - M5 §5.1 ya requiere comprobar que los filamentos no estén cortados o dañados; la fuente añade conservar la mayor cantidad posible, especialmente en líneas de alimentación y tierra.
 - Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-BATCH-02B.md` y `Plan_MAN-WORD-MIGRATION-002-BATCH-02B.md`.
 - Estado: auditada; implementación pendiente de respaldo exacto.
+
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-02B — implementación Pelacables M5
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Respaldo exacto previo de `modulos/modulo5.html`: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
+- Se añade una sola viñeta en «Uso correcto» para conservar la mayor cantidad posible de filamentos, especialmente en líneas de alimentación y tierra, siguiendo Parte II Word.
+- No se cambian las demás instrucciones, imágenes, CSS ni JS.
+- Code Review estático: cambio acotado a una viñeta; pendiente Actions responsive, navegación, axe y Pages.

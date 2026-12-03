@@ -80,9 +80,10 @@ Fecha: 2026-12-03.
 
 
 ## MAN-WORD-MIGRATION-002 — lote 2B: conservación de filamentos en M5
-- **Estado:** AUDITADA; implementación pendiente.
+- **Estado:** IMPLEMENTADA; QA pendiente.
 - Auditoría: `documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-BATCH-02B.md`; plan: `documentos/gestion/Plan_MAN-WORD-MIGRATION-002-BATCH-02B.md`.
 - Fuente: `Manual Borrador_parte II.docx`, apartado «Pela cable o desguarnizador»; SHA verificado `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - Hallazgo: M5 ya exige comprobar que los filamentos no estén dañados, pero no expresa el criterio fuente de conservar la mayor cantidad posible, especialmente en líneas de alimentación y tierra.
 - Acción delimitada: añadir una sola frase en «Uso correcto» de Pelacables. Sin calibres, valores ni procedimientos nuevos.
-- Respaldo de M5 y pruebas se realizarán antes de implementar.
+- Respaldo exacto previo de `modulos/modulo5.html`: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
+- Implementación: se agrega una sola viñeta de conservación de filamentos, sin otros cambios en M5. QA responsive, navegación y axe pendientes.
