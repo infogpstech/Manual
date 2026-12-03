@@ -139,3 +139,11 @@ GitHub Actions run `47033029606` — SUCCESS:
 - El informe de axe tiene un error de presentación en el total de escaneos (`[object Object]` repetido), aunque la tabla enumera 22 combinaciones. La cobertura se contabilizó desde `report.json`.
 
 No se encontró un archivo/lista Beta independiente en el árbol actual del repositorio (472 rutas inspeccionadas); las pruebas automatizadas vigentes están definidas en `.github/workflows/qa-visual-manual.yml` y `scripts/qa/`. La ausencia de una lista Beta se registra como pendiente documental, no como prueba ejecutada.
+
+
+## Implementación acotada — Parte VI (2026-12-02)
+
+- Archivo: `modulos/modulo7.html`; respaldo exacto: blob SHA `869f4245a8d39b591108abcb9d1eeb5286cc3142`.
+- Se amplió el bloque de advertencia técnica existente con: (1) separación entre aptitud para instalar ubicación GPS y aptitud para bloqueo remoto; (2) prohibición de improvisar cortes sin método documentado y validado para la variante exacta; (3) prohibición de activar una orden que interrumpa el motor con el vehículo en movimiento, limitando la inmovilización a condiciones seguras validadas con el vehículo detenido.
+- No se importaron listas de marcas/modelos, métodos CDI/bobina de alta, diagramas ni asignaciones de terminales de la fuente DOCX.
+- El cambio es texto dentro del bloque `.warning-box`; no altera IDs, enlaces, navegación, CSS, JavaScript ni imágenes. Pruebas automáticas pendientes.

@@ -3047,3 +3047,11 @@
 - QA run `47033029606`: SUCCESS. Navegación 105/105; responsive 63 ejecuciones y 0 incidencias; axe 0 violaciones y 0 críticas, pero estado REVIEW por 4 iframes de vídeo M7 (incomplete en 390/1366) y contraste incompleto M10 a 390 px.
 - No se localizó lista Beta independiente en 472 rutas del árbol; pendiente documental.
 - Próxima etapa: añadir a M7 el criterio seguro que separa aptitud de ubicación GPS y bloqueo remoto. Mantener `main` intacta.
+
+
+### MAN-CP-MAN-UX115-PART-VI-SAFE-IMMOBILIZATION
+- Fecha: 2026-12-02. HEAD de inicio: `143afd46024b74e97594fe82fa07cb0c45b4a60f`; tree: `de7154cf4d9b4162f8322a7e1a1a2e64bdf577cc`.
+- Respaldo exacto M7: blob SHA `869f4245a8d39b591108abcb9d1eeb5286cc3142`.
+- Se añade al bloque de advertencia de M7: ubicación GPS y bloqueo remoto son evaluaciones independientes; no improvisar cortes sin método documentado/validado para la variante exacta; no activar comandos que interrumpan el motor con el vehículo en movimiento y limitar inmovilización a condiciones seguras validadas con el vehículo detenido.
+- No se incorporan listas de modelos ni métodos de corte de CDI/bobina de alta.
+- Code Review y workflow Chromium pendientes; continuar con Parte VI y VII.

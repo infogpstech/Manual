@@ -65,3 +65,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Parte VI: siguiente implementación acotada, añadir a M7 la distinción entre instalar ubicación GPS y habilitar bloqueo remoto. No importar lista de modelos ni método CDI/bobina de alta.
 - Parte VII: conservar bloqueo de contenido de micrófono oculto/secreto; no agregar pinouts ni compatibilidades sin ficha OEM exacta.
 - Lista Beta independiente no encontrada; utilizar temporalmente workflow QA vigente y mantener pendiente la formalización de la lista Beta.
+
+
+## Avance de Parte VI — criterio seguro de inmovilización
+- Se incorporó en M7 la separación entre ubicación GPS y bloqueo remoto, la exigencia de método documentado/validado y la prohibición de activar corte de motor con el vehículo en movimiento.
+- Respaldo M7: `869f4245a8d39b591108abcb9d1eeb5286cc3142`.
+- No se importan listas de modelos ni instrucciones de corte del DOCX sin evidencia OEM.
+- Pendiente: Code Review y workflow Chromium; continuar revisión contextual de Parte VI y luego Parte VII.

@@ -209,3 +209,10 @@
 - QA del commit aaa5f078: run 47033029606 SUCCESS; navegación 105/105; responsive 63/63 ejecuciones sin incidencias; axe-core 0 violaciones y 0 críticas, pero informe REVIEW por iframes M7 y contraste incompleto M10.
 - No se localizó una lista Beta independiente en el árbol del repositorio; se registra la carencia.
 - Próximo: incorporar el criterio general seguro en M7, respaldar el HTML y ejecutar de nuevo el workflow completo. Después continuar con la revisión de Parte VI y Parte VII, manteniendo bloqueados los contenidos no verificados o que promuevan captación encubierta.
+
+
+### MAN-UX115 — Parte VI: criterio seguro de bloqueo remoto (2026-12-02)
+- Archivo: `modulos/modulo7.html`. Respaldo exacto previo: blob SHA `869f4245a8d39b591108abcb9d1eeb5286cc3142`.
+- Se amplía la advertencia técnica existente con dos criterios: la aptitud para instalar ubicación GPS es independiente de la aptitud para bloqueo remoto; no se improvisa un corte sin método documentado y validado para marca/modelo/año/configuración exactos. Además, no se debe activar una orden que interrumpa el motor con el vehículo en movimiento; la inmovilización queda limitada a condiciones seguras validadas y con vehículo detenido.
+- No se incorpora la lista de modelos de la fuente, ni métodos de corte de CDI/bobina de alta, pinouts nuevos o esquemas de cableado.
+- Code Review y QA Chromium del commit pendientes.
