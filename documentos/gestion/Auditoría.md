@@ -4865,3 +4865,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Los destinos se calculan por número de módulo; M1 y M10 no generan enlaces a módulos inexistentes ni ciclos.
 - Se amplía QA para validar labels, hrefs, ubicación semántica y click M5→M6→M5.
 - Pendiente workflow, capturas móviles y Code Review final.
+
+
+### MAN-UX110/111 — triage de QA visual run 47021246910
+- Fallos: M3/390 una imagen no estándar contabilizada como imagen editorial de 260px (EPC); M3/390 límites CSS calculados distintos entre procedimiento/formulario; M3/1366 mismo desajuste del test por clase EPC.
+- Capturas M3/390 y M3/1366 inspeccionadas. La nueva secuencia mantiene las imágenes dentro de cada paso y sin overflow visual observado.
+- Corrección limitada al selector de excepción del harness y a reglas finales compartidas para las dos infografías. No se debilitan los criterios; se alinea el CSS y se conserva la medición.
+- Repetición Chromium pendiente.

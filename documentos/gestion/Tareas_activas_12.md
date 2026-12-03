@@ -110,3 +110,10 @@
 - M1 no muestra «Anterior» y M10 no muestra «Siguiente»; no se crean rutas circulares en los extremos.
 - Se añade estilo compacto y responsive en CSS centralizado.
 - El harness verifica ubicación, labels, hrefs, extremos M1/M10 y navegación real M5→M6→M5.
+
+
+### MAN-UX110/111 — corrección tras QA visual (2026-12-03)
+- Run 47021246910: 63 ejecuciones; 3 fallos, todos localizados en M3.
+- Causa 1: EPC, por su tamaño especial, no estaba excluido de la regla general de 260px del harness; se añade la excepción explícita.
+- Causa 2: la media query móvil dejaba el procedimiento con max-width 100% y el formulario con 680px; se crea una regla final compartida que aplica los mismos límites a ambos, incluyendo el estado móvil.
+- Las capturas mostraron las imágenes de paso correctamente integradas junto a su texto; queda pendiente repetir la matriz para confirmar.

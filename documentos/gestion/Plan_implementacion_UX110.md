@@ -112,3 +112,10 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - «Anterior»/«Siguiente» enlazan módulos contiguos; extremos ocultan el control no aplicable. «Volver al inicio» enlaza a `#inicio-modulo`.
 - Se retiran los bloques legacy `.back-to-top` al generar la navegación para evitar duplicados y ubicaciones dentro de acordeones.
 - QA amplía pruebas de estructura y navegación real entre M5/M6.
+
+
+### Diagnóstico y corrección QA — MAN-UX110/111 (2026-12-03)
+- Run 47021246910: 60/63 controles sin fallos; 3 aserciones M3 relacionadas con excepción EPC y límites responsive de las infografías.
+- Captura móvil M3 inspeccionada: pasos de preparación y encendido se leen en orden y las imágenes permanecen junto a cada acción; EPC se muestra reducido.
+- Ajuste: excepción EPC añadida al cálculo de imágenes estándar; reglas finales de procedimiento/formulario comparten max-width/max-height también en móvil.
+- Pendiente nueva ejecución completa.

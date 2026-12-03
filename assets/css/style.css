@@ -262,3 +262,12 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .module-pagination__link--previous{grid-column:1;grid-row:2;justify-self:stretch}
  .module-pagination__link--next{grid-column:2;grid-row:2;justify-self:stretch}
 }
+
+
+/* MAN-UX110 — límites idénticos para las dos infografías de recepción */
+.img-container.img-procedimiento-recepcion img,
+.img-container.img-formato-orden-trabajo img{height:auto;width:auto;max-width:min(100%,680px);max-height:min(82vh,900px);object-fit:contain}
+@media(max-width:700px){
+ .img-container.img-procedimiento-recepcion img,
+ .img-container.img-formato-orden-trabajo img{max-width:100%;max-height:none}
+}
