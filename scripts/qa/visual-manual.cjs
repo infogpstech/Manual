@@ -44,7 +44,8 @@ const results=[]; const failures=[];
    try{
     const response=await page.goto('http://127.0.0.1:4173/modulos/modulo5.html',{waitUntil:'networkidle',timeout:60000});
     status=response?.status()??null;
-    await page.waitForFunction(()=>{const img=document.querySelector('img[src="../assets/images/m5_multimetro_digital.svg"]');return !!img?.closest('.img-container')?.dataset.imageLayoutProcessed;},{timeout:15000});
+    await page.locator('.accordion').first().click();
+    await page.waitForFunction(()=>{const img=document.querySelector('img[src="../assets/images/m5_multimetro_digital.svg"]');return !!img?.closest('.img-container')?.dataset.imageLayoutProcessed;},null,{timeout:15000});
     const metrics=await page.evaluate(()=>{const img=document.querySelector('img[src="../assets/images/m5_multimetro_digital.svg"]');const figure=img?.closest('.img-container');const caption=figure?.nextElementSibling;const a=figure?.getBoundingClientRect();const b=caption?.getBoundingClientRect();const doc=document.documentElement;return {figureClass:figure?.className||'',captionAdjacent:caption?.tagName==='P'&&!!caption.querySelector('em'),captionBelow:!!a&&!!b&&b.top>=a.bottom-1,floatStyle:figure?getComputedStyle(figure).float:'',imageLoaded:!!img&&img.complete&&img.naturalWidth>0,horizontalOverflow:doc.scrollWidth>innerWidth+1,documentWidth:doc.scrollWidth,viewportWidth:innerWidth};});
     if(status!==200)failures.push('modulo5.html/'+width+': HTTP '+status);
     if(!metrics.figureClass.split(/\s+/).some(name=>['figure-block-context','figure-block-horizontal'].includes(name)))failures.push('modulo5.html/'+width+': figura no quedó en formato de bloque ('+metrics.figureClass+')');
