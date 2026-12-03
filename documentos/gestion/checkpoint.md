@@ -408,3 +408,9 @@
 - Se completó el apartado vacío «Otros materiales utilizados» de M5 con el contenido de Manual Borrador parte II: verificar kit antes de recibir/inspeccionar vehículo y no iniciar si falta un elemento requerido.
 - Se añadieron GPS/modelos de referencia, arnés, OT, herramientas operativas, cinta y cinchos, terminales de tierra, relay de cinco pines cuando aplique bloqueo y botón SOS cuando corresponda al servicio.
 - Respaldo previo M5: blob `154d535c31da0f9dee2c3d5f577849211d8cdd96`. Commit: `33b5b6f4934d866e5b7f0d2790a3ea42fa3c9bad`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-5 — cúter
+- Se amplía la descripción de M5 con los usos que faltaban según parte II: retirar aislamiento externo, cortar termocontraíble y cinchos, abrir fundas protectoras y preparar áreas para empalmes.
+- Se conserva el requisito de cortes controlados y protección del cableado interno.
+- Respaldo previo M5: blob `5f888af34beceb0eb1885d3204c2d80dfee7db1d`. QA pendiente.

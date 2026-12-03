@@ -153,3 +153,9 @@ Fecha: 2026-12-03.
 - Se completa «Otros materiales utilizados» en M5 con la lista de preparación logística de parte II. Relay y SOS quedan condicionados al servicio correspondiente.
 - Fuente: Manual Borrador parte II, bloque «Preparación logística y materiales».
 - Respaldo: blob `154d535c31da0f9dee2c3d5f577849211d8cdd96`. Commit: `33b5b6f4934d866e5b7f0d2790a3ea42fa3c9bad`.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, cúter
+- Estado: cambio aplicado; QA pendiente.
+- Se completan los usos del cúter para retirar aislamiento externo, cortar termocontraíble/cinchos, abrir fundas protectoras y preparar empalmes.
+- Fuente: Manual Borrador parte II, bloque «Navaja o cutter». Respaldo M5: blob `5f888af34beceb0eb1885d3204c2d80dfee7db1d`.
