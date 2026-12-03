@@ -1730,3 +1730,5 @@
 | 2026-12-03 | modulos/modulo2.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se añaden referencias de pinout para parlante GV300W/GV310LAU y buzzer, condicionadas a verificación oficial; se registra la discrepancia entre la recomendación de soldadura del DOCX y el criterio de empalmes de M4. |
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se corrige la interpretación de Smart Key: dos pulsaciones sin pedales colocan el sistema en modo ignición para revisar testigos; una pulsación con freno/embrague arranca el motor. Son estados distintos y no una contradicción. |
+
+| 2026-12-03 | modulos/modulo3.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se diferencia la activación del modo ignición Smart Key para revisar testigos del arranque del motor, condicionando la secuencia al manual del vehículo. |
