@@ -1374,3 +1374,6 @@
 
 
 | 2026-12-02 | modulos/modulo3.html, documentos/gestion/mockups/mockup_editorial_m3.html, modulos/modulo4.html, documentos/gestion/mockups/mockup_editorial_m4.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-LOCK-001 | Iconos lock/unlock añadidos a la leyenda del control remoto M3 y a las filas de verificación de bloqueo/apertura M4. Mockups alineados; no se generaliza a bomba/ignición sin validación OEM. |
+
+
+| 2026-12-02 | modulos/M1-M10, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-LOCK-001 | Regresión ampliada: lock/unlock 1/1 en M3/M4/M7; 120 imágenes con alt, IDs únicos y div balanceados en M1–M10; WebP compuesto sin referencias. QA estática PASS; navegador pendiente. |
