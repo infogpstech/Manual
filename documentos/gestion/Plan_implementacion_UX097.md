@@ -118,3 +118,10 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Alt descriptivo literal y nota de variación por vehículo/consulta OEM. No se explica diagnóstico ni se equipara EPC con Check Engine.
 - M7 conserva `m7_testigo_motor.webp` para el testigo de motor; no se modifica.
 - Respaldos: M3 `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 `187a7cb13431afa99542eb8617101825ca14d588`. CSS sin cambios.
+
+
+### Resultado MAN-UX-INDICATORS-001 — 2026-12-02
+- EPC_CHECK.png integrado en M3 §3.1.6 junto a la verificación de testigos, con alt y nota cautelar de variación por vehículo/consulta OEM.
+- M7 conserva el testigo de motor; EPC y Check Engine no se equiparan.
+- Mockup M3 actualizado. Comparación inversa exacta; IDs duplicados 0; div balanceados; CSS sin cambios; Code Review estático sin bloqueantes.
+- QA visual real pendiente. No se añaden diagnósticos ni procedimientos.
