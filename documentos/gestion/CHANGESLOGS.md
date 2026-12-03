@@ -1422,3 +1422,6 @@
 
 
 | 2026-12-03 | modulos/modulo6.html, assets/css/style.css, scripts/qa/accessibility-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX106 | Se corrige jerarquía de encabezados M6 (h3→h2 en primeras subsecciones 6.6/6.7, tamaño visual conservado) y se amplía informe axe-core para detallar nodos incomplete. Reejecución pendiente. |
+
+
+| 2026-12-03 | .github/workflows/qa-visual-manual.yml, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-QA-INFRA | Se amplían filtros de ejecución para cubrir cambios en módulos productivos, CSS y JavaScript, además de scripts/mockups. |

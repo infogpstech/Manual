@@ -2795,3 +2795,8 @@
 - Se cambia a h2 el primer subencabezado de los acordeones 6.6 y 6.7; regla CSS `.m6-subheading` mantiene tamaño visual 1.15rem. Blob M6 previo `e7bf2f0c0cfbed71edb98d7424b4f8d871d2cf18`.
 - `color-contrast` y `frame-tested` permanecen incomplete en determinados estados; el script ahora guarda nodos y targets para análisis. Sin cambios técnicos.
 - Pendiente repetir axe y revisar incomplete.
+
+
+### MAN-CP-MAN-UX-QA-WORKFLOW-TRIGGERS
+- El workflow de QA ahora se dispara también ante cambios en `modulos/**`, `assets/css/**` y `assets/js/**`, además de scripts, mockups y workflow. Esto garantiza que cambios productivos relevantes vuelvan a ejecutar responsive, navegación y axe-core.
+- Sin cambios funcionales en la aplicación.
