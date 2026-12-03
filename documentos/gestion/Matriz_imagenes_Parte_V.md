@@ -19,7 +19,7 @@
 | image10.png | 69 | QR, sección de bomba tradicional | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
 | image11.png | 78 | QR, sección de bomba tipo ignición | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
 | image12.png | 96 | QR/identificación de líneas y estado de reposo | Embed insertado en M7, junto a Sleep Mode; reproducción pendiente de QA |
-| image13.png | 98, 100 | Bloqueo/desbloqueo con control remoto durante Sleep Mode | Posible apoyo visual; confirmar derechos y legibilidad |
+| image13.png | 98, 100 | Extracción compuesta de candados para bloqueo/desbloqueo durante Sleep Mode | No usar como lámina compuesta: el usuario aclara que la extracción completa es errónea y que la fuente original estaba recortada para mostrar un solo icono. En M7 se usan los PNG individuales lock/unlock como referencias de botón; conservar el DOCX fuente sin alterar. |
 | image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Posible icono de apoyo; confirmar derechos y contexto |
 | image15.png | 125 | Tabla de fusibles; fuente indicada: Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
 | image16.png | 133 | Distribución de fusibles/relés Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
