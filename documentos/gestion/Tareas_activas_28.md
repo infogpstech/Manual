@@ -198,3 +198,9 @@ Fecha: 2026-12-03.
 - Estado: integrador preparado; ejecución pendiente.
 - Se extraerán dos figuras originales del DOCX parte IV y se añadirá la configuración de pulso negativo del kill switch con aislamiento por relé, limitada a modelos compatibles.
 - Workflow: `extraccion-fuentes.yml`; script: `integrar_parte_iv_motocicletas.py`.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, reintento de integración
+- Run 47219243104 falló por push no fast-forward durante la integración M12; el integrador de motocicletas no alcanzó a ejecutarse.
+- Corrección de idempotencia y rutas de medios en `d2c9c41092e7bc8805acd9104f1fd835eb990e82`.
+- Se prepara nuevo run desde el HEAD actualizado para evitar concurrencia.

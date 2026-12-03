@@ -447,3 +447,9 @@
 - La revisión de parte IV identifica una sección no presente en M4: configuración de relé para motocicletas con apagado por pulso negativo y dos figuras asociadas.
 - Se prepara integrador `scripts/integrar_parte_iv_motocicletas.py` para extraer `image1.jpeg` y `image2.jpeg` directamente del DOCX, añadir el apartado condicionado al modelo y respaldar M4 antes de editar.
 - La ejecución, QA y publicación quedan a cargo del workflow de extracción.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-PARTE-IV-MOTO — corrección del integrador
+- El workflow 47219243104 falló al publicar el commit de M12 por avance concurrente de la rama; no se modificó main.
+- Se corrigió el control idempotente del integrador de motocicletas para detectar el título de la sección y no depender de una ruta de imagen, además de usar rutas explícitas para los dos WebP. Commit de corrección: `d2c9c41092e7bc8805acd9104f1fd835eb990e82`.
+- Se vuelve a disparar extracción desde el HEAD actualizado; verificar M12 y M4 antes de cerrar.
