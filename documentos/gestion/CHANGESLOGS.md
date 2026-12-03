@@ -1630,3 +1630,5 @@
 
 | 2026-12-03 | modulos/modulo3.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009C/009E / MAN-UX-IMG-MATRIX-004D | QA visual M3 aprobado; 009D queda pendiente de cotejo de fuente. |
 | 2026-12-03 | modulos/modulo5.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-TOOLS-IMG-001 | QA responsive M5 aprobado; quedan origen/licencia del multímetro y cotejo de relay image8 frente a M7. |
+
+| 2026-12-03 | documentos/gestion/Tareas_activas_24.md, Plan_implementacion_MAN-UX-TOOLS-IMG-001-AUDIT.md, Consolidacion_prioridades_UX.md, checkpoint.md | MAN-UX-TOOLS-IMG-001 | Se inicia auditoría de procedencia/licencia del multímetro y cotejo de relay image8 frente a M7; no modificar assets hasta contar con evidencia. |

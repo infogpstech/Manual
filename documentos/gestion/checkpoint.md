@@ -430,3 +430,12 @@
 - M5 TOOLS-IMG-001: responsive PASS; pendiente auditoría de origen/licencia del multímetro y correspondencia relay image8 vs M7.
 - Próxima tarea: revisar assets de M5 y documentos fuente recién añadidos (Dashcam JC371 Manual v2 y GPS Tracker ST) solo para determinar si sustentan los recursos; no atribuir licencias sin evidencia.
 - main permanece protegido y sin modificaciones.
+
+
+### MAN-CP-MAN-UX-TOOLS-IMG-001-SOURCE-AUDIT-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio: 22fc132e4ca4c1a3db18cf08e87b4d826278b401.
+- QA M5 responsive ya completado en run 47125309976; 0 imágenes rotas, alt ausentes, overflow o errores JS/consola.
+- Pendiente funcional/documental: cotejar relay image8 con el diagrama de M7 y verificar procedencia/licencia del asset de multímetro. No sustituir ni atribuir licencia sin evidencia.
+- Revisar si los nuevos documentos Dashcam JC371 Manual v2 y GPS Tracker ST son fuentes aplicables; conservarlos sin modificar.
+- Siguiente: inventario exacto de archivos, metadatos, historial Git y fuentes; registrar decisión antes de cualquier cambio.

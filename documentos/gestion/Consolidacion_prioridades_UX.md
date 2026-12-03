@@ -283,3 +283,12 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-RECEPTION-012: responsive/teclado completados; lector de pantalla en Beta post-despliegue, no bloquea.
 - Siguiente tarea ejecutable: MAN-UX-RECEPTION-IMG-009F, añadir acceso al formulario original para ampliar campos pequeños en móvil.
 - axe-core: 0 violaciones/0 fatales; REVIEW por tres nodos incomplete, con pruebas manuales listadas en Beta.
+
+
+## Actualización de prioridades — 2026-12-03 (QA M3/M5)
+- MAN-UX-RECEPTION-IMG-009F: COMPLETADA; enlace accesible al WebP original, navigation 115/115, responsive 67/67, axe 0 violaciones.
+- MAN-UX-RECEPTION-IMG-009C y 009E: COMPLETADAS por QA visual responsive.
+- MAN-UX-IMG-MATRIX-004D: COMPLETADA; infografía en su sección correspondiente.
+- MAN-UX-RECEPTION-IMG-009D: QA responsive completado; cotejo de image23/image25 y collages 27–30 pendiente.
+- MAN-UX-TOOLS-IMG-001: QA responsive M5 completado; siguiente prioridad: verificar origen/licencia del multímetro y correspondencia relay image8 frente a M7.
+- Los documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GPS Tracker ST, DOCX/PDF) se preservan; revisar su pertinencia sin asumir que sustentan esos assets.
