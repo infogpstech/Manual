@@ -289,3 +289,13 @@
 - Bloques 747–789 y 894: comparación de GPS conectado/desconectado no equivale a desconectar batería; requeriría procedimiento autorizado por vehículo/equipo, por lo que no se importa automáticamente.
 - Contraste actual: M4 línea 256 recomienda método de conexión que no requiera desconectar terminal de batería/chasis; M8 prohíbe pruebas genéricas de desconexión de batería y mediciones no autorizadas. No se detectó contradicción en esos pasajes.
 - No se modificó contenido productivo. Próximo: continuar la clasificación restante de Parte VI/VII y mantener MAN-UX115 abierta.
+
+
+### MAN-CP-MAN-UX115-CONTEXTUAL-REVIEW-2
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD previo verificado: `3346983a6d0433f1c05d8eb3bbc7dcee03034521`.
+- Se amplió la revisión contextual de Parte VI (bloques 21–134) y Parte VII (21–660) con contraste de M4/M5/M6/M7/M8.
+- Parte VI: cortes, señales de apertura, manipulación de sensores y afirmaciones de compatibilidad por modelo quedan bloqueados sin evidencia OEM; empalmes/alimentación presentan solapamiento con M4.
+- Parte VII: pinouts de periféricos bloqueados sin fichas exactas; requisitos generales 57–366 presentan solapamiento con módulos actuales; desinstalación/reactivación 368–486 requiere cotejo granular con M6; diagnóstico 487–660 con M5/M7/M8.
+- No se modificó HTML productivo. MAN-UX115 permanece EN CURSO. MAN-UX-SAFETY-011 sigue bloqueado. La rama main no se modificó.
+- Próximo: cotejo bloque a bloque de Parte VII 368–660, después 57–366 y candidatos restantes de VI/VII; continuar sin cerrar la tarea antes de completar clasificación y pruebas.
