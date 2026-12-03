@@ -29,3 +29,8 @@ Run 46793962389: extracción PASS; los scripts anteriores se ejecutaron pese a q
 
 ## Cierre y cotejo de medios relacionados
 Commit funcional 80b045d9f45723a2b89b8584b751998cbc3724c6; GitHub Actions 46794312159 SUCCESS. image19/20/22/24 están integradas en grid responsive. image23/25/27–30 se cotejan píxel a píxel con assets existentes y no se duplican. image13 (multímetro) sigue bloqueada por marca de agua y falta de licencia verificable. QA visual real pendiente.
+
+
+
+## Revalidación de idempotencia (2026-12-03)
+El contenido de image19/image20/image22/image24 ya fue publicado y validado en commit 80b045d9f45723a2b89b8584b751998cbc3724c6 (Actions 46794312159 SUCCESS). M3 reorganizó posteriormente las imágenes dentro de figuras asociadas a cada paso; se conserva esa presentación contextual y no se inserta una cuadrícula duplicada. El script de integración se convierte en auditor de integridad y referencias. No hay cambios visuales productivos en esta corrección.

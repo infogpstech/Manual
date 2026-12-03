@@ -288,3 +288,12 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 ### Incidencia MAN-UX-TOOLS-IMG-001-RETRY
 - Run 46797573520: fallo de precondición demasiado estricta; el script confundió la presencia esperada de _4/_5 en el grupo original con una integración parcial. No hubo cambios funcionales.
 - Se corrige la guarda para permitir la reubicación desde su grupo original y volver a ejecutar las pruebas.
+
+
+
+### Revalidación MAN-UX-RECEPTION-IMG-009D — estructura contextual
+- Cierre funcional histórico: commit 80b045d9f45723a2b89b8584b751998cbc3724c6; Actions 46794312159 SUCCESS.
+- En el M3 actual, las cuatro imágenes se muestran en figuras junto a los pasos operativos que ilustran; no se debe insertar otra cuadrícula duplicada.
+- El integrador antiguo falló por ancla obsoleta tras la reorganización del HTML. Se sustituye por auditor de referencias y assets.
+- QA actual de extracción completo pendiente; no reabrir la integración visual salvo que la auditoría detecte referencias/assets ausentes.
+

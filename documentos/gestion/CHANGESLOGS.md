@@ -1648,3 +1648,6 @@
 
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_26.md, documentos/gestion/Plan_implementacion_MAN-UX-NEW-MODULES-AND-IMAGES-001.md, documentos/gestion/Auditoria_MAN-UX-NEW-MODULES-AND-IMAGES-001.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-USER-REQUESTS-2026-12-03 | Se registran ocho tareas de contenido GPS, módulos ST-907/JC371, dimensiones/sustitución/alineación de imágenes y edición lock/unlock. Sin cambios productivos. |
+
+
+| 2026-12-03 | scripts/integrar_imagenes_seguridad_m3.py, documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009D-IDEMPOTENCE.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/Tareas_activas_6.md, documentos/gestion/Plan_implementacion_UX059.md, documentos/gestion/checkpoint.md | MAN-UX-RECEPTION-IMG-009D | Se reemplaza el integrador con ancla obsoleta por auditor idempotente: valida cuatro imágenes ya integradas en figuras semánticas sin duplicar grid ni alterar M3/CSS/assets. |

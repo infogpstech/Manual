@@ -66,3 +66,13 @@ Base protegida: main (NO MODIFICAR).
 - Se agrega scripts/integrar_imagenes_recepcion_m3.py al filtro de rutas y a py_compile del workflow.
 - Ejecutar Actions; verificar paso de integrador, pasos restantes y artefactos.
 
+
+
+
+### Resolución del bloqueo del integrador de seguridad/encendido — 2026-12-03
+- Run 47129713277: extracción, mapeo (296 referencias) e inventario (645 filas, 0 errores) PASS; fallo por ancla HTML obsoleta en scripts/integrar_imagenes_seguridad_m3.py.
+- M3 ya contiene las cuatro imágenes dentro de figuras semánticas, una referencia por recurso; los cuatro WebP existen. MAN-UX-RECEPTION-IMG-009D ya constaba cerrada en commit 80b045d y Actions 46794312159 SUCCESS.
+- El integrador se convierte en auditor idempotente y deja de intentar insertar una cuadrícula duplicada. Valida hash/dimensiones fuente, WebP, alt, referencias únicas, figuras e IDs.
+- Respaldo del script: blob 37c9cb2430992bf7eb4e1366e2b86d6ffb0c00cc.
+- QA de repetición y revisión de los integradores restantes pendiente.
+

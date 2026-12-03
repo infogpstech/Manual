@@ -527,3 +527,15 @@
 - No se modifica contenido productivo en este commit. Siguiente paso: reparar MAN-UX-SOURCE-EXTRACT-TRIGGER-001, integrador scripts/integrar_imagenes_seguridad_m3.py; el run 47129713277 falló porque la ancla esperada no existe en el HTML vigente.
 - README.md no está en raíz; README.txt existe y debe revisarse.
 - main intacta.
+
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009D-INTEGRATOR-AUDIT-FIX
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: d60a96a3dc6172cea2d42aa9057cdecb0289eaa5.
+- Respaldo exacto de scripts/integrar_imagenes_seguridad_m3.py: blob 37c9cb2430992bf7eb4e1366e2b86d6ffb0c00cc.
+- Run 47129713277 falla porque el integrador busca un ancla HTML obsoleta; M3 ya usa figuras dentro de listas de pasos.
+- Evidencia: las cuatro imágenes están integradas en M3 con referencia única en figure; assets WebP existen en HEAD. La tarea 009D ya tenía cierre histórico (commit 80b045d, Actions 46794312159 SUCCESS).
+- Se reemplaza el integrador de inserción por auditor idempotente de hash/dimensiones fuente, WebP, alt, referencias únicas, figuras e IDs. No duplica imágenes ni modifica HTML/CSS/assets.
+- Code Review estático preliminar; py_compile y workflow completo pendientes.
+- Próximo: repetir Actions, revisar integradores siguientes y artefactos TXT/TSV. Después iniciar auditoría de las nuevas tareas registradas en Tareas_activas_26.md. main intacta.
