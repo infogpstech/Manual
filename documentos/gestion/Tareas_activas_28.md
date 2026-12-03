@@ -204,3 +204,9 @@ Fecha: 2026-12-03.
 - Run 47219243104 falló por push no fast-forward durante la integración M12; el integrador de motocicletas no alcanzó a ejecutarse.
 - Corrección de idempotencia y rutas de medios en `d2c9c41092e7bc8805acd9104f1fd835eb990e82`.
 - Se prepara nuevo run desde el HEAD actualizado para evitar concurrencia.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, publicación verificada
+- Run 47219645135 reportó SUCCESS, pero la comprobación del repositorio remoto no encontró M4 ni los medios; se detectó un problema de staging/publicación.
+- Se añade limpieza de flags y `git add -f` explícito en `681592c278d38ebdf71768f413b2c161ee0e0abf`.
+- Pendiente: repetir extracción y verificar `modulo4.html`, dos WebP y auditoría en el árbol remoto.

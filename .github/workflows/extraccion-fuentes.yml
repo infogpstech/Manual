@@ -1,5 +1,5 @@
 # MAN-UX-IMG-MATRIX-004B-EXT: trigger documental para extracción verificable de medios DOCX/PDF.
-name: Extraccion de fuentes del manual # MAN-WORD-MIGRATION-002-PARTE-IV-MOTO
+name: Extraccion de fuentes del manual # retry-moto-force-add
 on:
   push:
     branches:

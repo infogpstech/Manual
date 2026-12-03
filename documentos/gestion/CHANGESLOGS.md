@@ -1985,3 +1985,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
+
+
+| 2026-12-03 | scripts/integrar_parte_iv_motocicletas.py, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se corrige el staging forzado de M4 y los medios; la publicación real se mantiene pendiente de verificación remota. |

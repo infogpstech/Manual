@@ -453,3 +453,9 @@
 - El workflow 47219243104 falló al publicar el commit de M12 por avance concurrente de la rama; no se modificó main.
 - Se corrigió el control idempotente del integrador de motocicletas para detectar el título de la sección y no depender de una ruta de imagen, además de usar rutas explícitas para los dos WebP. Commit de corrección: `d2c9c41092e7bc8805acd9104f1fd835eb990e82`.
 - Se vuelve a disparar extracción desde el HEAD actualizado; verificar M12 y M4 antes de cerrar.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-PARTE-IV-MOTO — forzar publicación
+- La ejecución 47219645135 terminó SUCCESS, pero la verificación posterior en GitHub encontró que M4 y los dos medios no estaban en el árbol remoto; el script informó que no había cambios staged aunque el archivo local sí contenía la sección.
+- Se corrigió el integrador para detectar por título, limpiar flags assume-unchanged/skip-worktree y usar `git add -f` explícito. Fix: `681592c278d38ebdf71768f413b2c161ee0e0abf`.
+- Se dispara una nueva extracción para confirmar que M4, sus dos imágenes y la auditoría quedan realmente publicados. No marcar como completado hasta verificar el árbol remoto.
