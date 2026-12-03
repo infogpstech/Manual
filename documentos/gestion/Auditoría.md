@@ -5334,3 +5334,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 ### MAN-UX-NAV-INDEX-001 — pendiente de prueba de retorno en escritorio
 - El script actual valida el retorno al índice desde el drawer móvil y la carga inicial del índice en 360/1366; no verifica explícitamente que, tras volver desde un módulo en escritorio, el sidebar permanezca visible.
 - Se prepara una aserción Playwright específica para el retorno de escritorio. No se modifica código productivo.
+
+
+### MAN-UX-NAV-INDEX-001 — auditoría del hueco de prueba desktop — 2026-12-03
+- Se inspeccionó scripts/qa/navigation-manual.cjs y el artefacto qa-navigation-manual-51 del run 47111390734.
+- La suite actual prueba retorno al índice en viewport móvil (360 px), índice inicial en 1366 px, TOC 10/10, deep links M1–M10, búsqueda, teclado y paginación; resultado 105/105 PASS.
+- Hueco confirmado: no hay aserción que navegue desde un módulo al índice en viewport 1366 y compruebe que el sidebar queda visible y el TOC se vuelve a cargar.
+- Respaldo exacto del script: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+- Alcance autorizado: añadir una prueba Playwright específica; no modificar HTML/CSS/JS productivo. El workflow qa-visual-manual.yml se activa con push del script.

@@ -314,3 +314,13 @@
 - MAN-UX-NAV-INDEX-001: sigue abierta; falta prueba explícita de retorno al índice en escritorio con sidebar visible. Se añade test Playwright dedicado, sin cambios productivos.
 - Próximo: ampliar scripts/qa/navigation-manual.cjs, respaldar blob original y ejecutar el workflow por push en la rama de trabajo.
 - main no se modifica.
+
+
+### MAN-CP-MAN-UX-NAV-INDEX-001-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD inicial: 0b133f07039dabf344897ab3bc60d8a324054b0b.
+- Tarea atómica: añadir aserción de retorno desde M1 al índice en viewport 1366 y verificar sidebar visible, TOC cargado (10 grupos) y ausencia de errores JS.
+- QA previo: navigation run 47111390734 PASS 105/105; el retorno está cubierto en móvil, pero no en escritorio.
+- Respaldo exacto de scripts/qa/navigation-manual.cjs: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+- Plan: añadir solo el caso Playwright desktop, conservar todas las pruebas existentes y ejecutar el workflow por push.
+- No modificar código productivo ni main.

@@ -255,3 +255,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-SIDEBAR-INTRO-001: COMPLETADA; introducción justificada en escritorio y drawer móvil.
 - Siguiente tarea ejecutable: MAN-UX-NAV-INDEX-001, añadir aserción Playwright de retorno desde módulo al índice en escritorio y verificar sidebar visible/TOC cargado. No cambiar código productivo salvo que la prueba revele un defecto.
 - MAN-UX-RECEPTION-012 conserva pendiente de lector de pantalla; Beta M7 y OEM/P0 siguen independientes y no bloquean esta tarea.
+
+
+## MAN-UX-NAV-INDEX-001 — inicio de QA de retorno desktop — 2026-12-03
+- La suite actual pasa 105/105 y valida retorno móvil, pero no verifica sidebar tras volver desde un módulo en escritorio.
+- Se añade una prueba Playwright específica en scripts/qa/navigation-manual.cjs; no se modificará código productivo.
+- Respaldo exacto previo: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.

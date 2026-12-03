@@ -9,6 +9,11 @@ Rama: redesign/manual-ux-2026-11-30
 - Chromium navigation run 47111390734: 105/105 PASS; valida índice a 360/1366, TOC, búsqueda, deep links M1–M10, retorno móvil, teclado y paginación.
 - La suite no comprueba explícitamente el retorno desde un módulo al índice en viewport de escritorio con sidebar visible.
 
+## Respaldo y punto de inicio
+- Archivo: scripts/qa/navigation-manual.cjs.
+- Blob exacto previo: 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+- HEAD al iniciar: 0b133f07039dabf344897ab3bc60d8a324054b0b.
+
 ## Cambio permitido
 Añadir únicamente una aserción Playwright en scripts/qa/navigation-manual.cjs: en 1366 px abrir M1 desde el TOC, usar «Volver al índice», esperar index.html y verificar sidebar visible, TOC con 10 grupos y enlaces presentes. No tocar HTML/CSS/JS productivo.
 

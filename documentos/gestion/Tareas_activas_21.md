@@ -11,7 +11,7 @@ Rama base protegida: main (NO MODIFICAR).
 - MAN-UX-SIDEBAR-INTRO-001: COMPLETADA; introducción del sidebar justificada en escritorio y drawer móvil.
 
 ## MAN-UX-NAV-INDEX-001 — prueba de retorno al índice en escritorio
-- Estado: EN CURSO — prueba automatizada pendiente.
+- Estado: EN CURSO — prueba automatizada pendiente. Inicio registrado; respaldo exacto de scripts/qa/navigation-manual.cjs: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
 - La suite existente valida índice 360/1366, TOC, deep links M1–M10, retorno móvil, teclado y paginación (105/105 PASS).
 - Falta una aserción específica: abrir un módulo desde el TOC en viewport 1366, volver al índice y comprobar sidebar visible, TOC cargado y sin pérdida de estado.
 - Próximo paso: respaldar scripts/qa/navigation-manual.cjs, añadir el caso Playwright sin tocar código productivo y dejar que el push active el workflow QA.
