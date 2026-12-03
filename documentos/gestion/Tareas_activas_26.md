@@ -62,7 +62,7 @@ Fecha de registro: 2026-12-03.
 - Aceptación: búsqueda textual y diff que demuestren la eliminación de esa frase exacta y preservación de las demás menciones.
 
 ## MAN-IMG-PAIR-001 — alinear imágenes 21 y 22 en horizontal
-- **Estado:** AUDITADA; dos contenedores consecutivos en M3 §3.1.8.1. Implementar fila horizontal con scroll interno accesible en móvil y sin reducir altura de 260 px.
+- **Estado:** IMPLEMENTADA; QA Chromium pendiente. M3 §3.1.8.1 envuelve ambas imágenes en una región horizontal accesible con scroll interno móvil; altura de 260 px preservada.
 - Mostrar `m1_inspeccion_de_vehiculo_21.png` y `m1_inspeccion_de_vehiculo_22.png` una al lado de la otra.
 - No reducir el tamaño actual de las imágenes. Mantener sus dimensiones actuales; si el contenedor no permite el ancho, ajustar solo el layout/contenedor o permitir desplazamiento horizontal accesible en móvil, sin escalar las imágenes hacia abajo.
 - Aceptación: comparación visual y medidas a 390 px y escritorio, sin overflow de página ni pérdida de legibilidad.

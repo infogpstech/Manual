@@ -5491,3 +5491,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - El PNG antiguo se conserva físicamente; búsqueda M1–M10 no encuentra referencias, pero no se declara libre de consumidores fuera de esos módulos.
 - QA añade aserción de una única instancia WebP, imagen cargada y enlace de ampliación visible/seguro. Pendiente Actions.
 - Backup M3 e445333b34cfc45a1f748b9c9d60444e18684ef9; QA 3ff566ba35a06e8062d097662fc6da14b9c1732f. Nuevos blobs M3 3625f223092bdc9211638132e4445e0601ca365a; QA 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
+
+
+### Implementación MAN-IMG-PAIR-001 — 2026-12-03
+- M3 §3.1.8.1 incorpora una región .inspection-image-pair con tabindex=0 y etiqueta accesible; contiene las imágenes 21/22 en una sola fila.
+- CSS usa flex-wrap:nowrap, overflow-x:auto interno, altura 260px, width:auto y max-width:none; en móvil se desplaza la región, no el documento.
+- QA verifica carga de ambas imágenes, altura 260px, misma coordenada vertical, foco de teclado, scroll interno móvil y ausencia de overflow del documento.
+- Backups M3/CSS/QA: 3625f223092bdc9211638132e4445e0601ca365a / 0cd0b0234e753299c4b30c4996bf9842fde4487c / 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
+- Nuevos blobs: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5172b4f0e377c4dd7f9dcdfc189add51d5444111 / 5df3cf8725e84a81de0b453cf9735673baff1820. QA pendiente.

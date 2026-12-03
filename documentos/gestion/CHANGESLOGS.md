@@ -1684,3 +1684,5 @@
 | 2026-12-03 | assets/css/style.css, scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Tareas_activas_26.md, Auditoría.md, checkpoint.md | MAN-IMG-SIZE-ALIGN-001 / MAN-IMG-HEIGHT-001 | Se unifican límites de presentación de cuatro infografías M3 con el formulario de referencia y se agregan aserciones Playwright de límites y alturas de encendido; raster y HTML sin cambios. |
 
 | 2026-12-03 | modulos/modulo3.html, scripts/qa/visual-manual.cjs, Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Tareas_activas_26.md, Auditoría.md, checkpoint.md | MAN-IMG-FORM-REPLACE-001 | Se consolida el formulario de orden en una sola presentación WebP canónica en M3 §3.1.2 con enlace ampliado; se retira el bloque repetido de §3.1.4 y se agrega QA específico. |
+
+| 2026-12-03 | modulos/modulo3.html, assets/css/style.css, scripts/qa/visual-manual.cjs, Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Tareas_activas_26.md, Auditoría.md, checkpoint.md | MAN-IMG-PAIR-001 | Se alinean imágenes 21/22 en una fila horizontal, conservando 260px de alto y agregando scroll interno accesible en móvil; QA automatizado añadido. |

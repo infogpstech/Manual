@@ -35,6 +35,38 @@
 .image-sequence{clear:both;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:flex-start;gap:16px;max-width:100%;margin:20px 0}
 .image-sequence>.img-container{float:none;flex:1 1 260px;width:auto;max-width:calc(50% - 8px);margin:0;text-align:center}
 .image-sequence>.img-container img{max-height:none}
+
+/* MAN-IMG-PAIR-001 — pareja exterior horizontal con scroll interno accesible */
+.inspection-image-pair{
+ display:flex;
+ flex-wrap:nowrap;
+ align-items:flex-start;
+ gap:16px;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:18px auto;
+ overflow-x:auto;
+ overflow-y:hidden;
+ overscroll-behavior-x:contain;
+ -webkit-overflow-scrolling:touch
+}
+.inspection-image-pair:focus-visible{outline:2px solid #60666c;outline-offset:2px}
+.inspection-image-pair>.img-container{
+ flex:0 0 auto;
+ width:max-content;
+ max-width:none;
+ margin:0
+}
+.inspection-image-pair>.img-container img{
+ display:block;
+ width:auto;
+ height:var(--manual-editorial-image-height);
+ max-width:none;
+ max-height:none;
+ object-fit:contain;
+ margin:0
+}
 .panel:after,.text-block:after{content:"";display:table;clear:both}
 @media(min-width:851px) and (max-width:1100px){
  .img-container.figure-float,.img-container.figure-float-right{float:none;width:auto;max-width:82%;margin:18px auto}

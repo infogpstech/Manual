@@ -68,3 +68,13 @@ Normalizar la presentación de cuatro infografías M3, consolidar el formulario 
 - Backups: M3 e445333b34cfc45a1f748b9c9d60444e18684ef9; QA 3ff566ba35a06e8062d097662fc6da14b9c1732f.
 - Nuevos blobs: M3 3625f223092bdc9211638132e4445e0601ca365a; QA 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
 - QA Chromium y revisión visual pendientes.
+
+
+## Implementación MAN-IMG-PAIR-001 — 2026-12-03
+- M3 §3.1.8.1 envuelve las dos figuras existentes en .inspection-image-pair con role=region, aria-label descriptivo y tabindex=0.
+- CSS dedicado mantiene una sola fila (flex-wrap:nowrap), no reduce el tamaño (altura editorial 260px, ancho auto, max-width:none) y habilita overflow-x:auto interno, overscroll-behavior-x:contain y desplazamiento táctil.
+- No se modifica el contenido de las imágenes ni sus textos alternativos.
+- QA añade medición de las dos imágenes, alineación vertical, altura exacta 260px, región enfocables y scroll interno en móvil; el control global sigue exigiendo que el documento no desborde horizontalmente.
+- Backups: M3 3625f223092bdc9211638132e4445e0601ca365a; CSS 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
+- Nuevos blobs: M3 b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35; CSS 5172b4f0e377c4dd7f9dcdfc189add51d5444111; QA 5df3cf8725e84a81de0b453cf9735673baff1820.
+- QA Chromium responsive y revisión visual pendientes.
