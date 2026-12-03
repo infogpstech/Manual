@@ -287,3 +287,11 @@
 - Respaldos no versionados: M11 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8; CSS 99788fea72e9067ce708c8088a628803e5f4d42d; workflow f899f8460655a364c0e97e17001445368e15c931.
 - Se prepara integrador idempotente para convertir las dos páginas ST-907 a WebP, retirar iframes/enlaces PDF en M11 y actualizar registros/Beta.
 - El resultado depende de la ejecución real de Actions y la revisión del commit generado.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001 — corrección de auditoría
+- Run 47208595031: extracción documental PASS; inventario 645 filas, 524 archivos únicos, 97 duplicados reutilizados, cero errores.
+- Bloqueo en scripts/integrar_infografia_m3.py: conteo textual interpretó dos apariciones de cada selector como duplicación; CSS muestra una regla base y un override móvil legítimo.
+- Respaldo exacto previo del integrador: 4c5921ef2f61a2250dfcf77925a891fc3fa5f700.
+- Se ajusta el control para aceptar 0 o 2 apariciones (base + responsive) y bloquear otros conteos; se conservan validaciones de diff, hashes, HTML y CSS.
+- Repetir workflow completo y confirmar ejecución del integrador ST-907.

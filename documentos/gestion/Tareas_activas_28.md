@@ -29,3 +29,12 @@ Fecha: 2026-12-03.
 - Respaldos previos no versionados: M11 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8; CSS 99788fea72e9067ce708c8088a628803e5f4d42d; workflow f899f8460655a364c0e97e17001445368e15c931.
 - Se incorpora scripts/integrar_st907_sin_pdf.py al workflow para producir dos WebP y reemplazar los visores PDF. El integrador actualiza checkpoint, changelog, tareas y Beta.
 - Estado: ejecución Actions pendiente; no marcar implementado hasta verificar el commit generado.
+
+
+### MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001 — bloqueo y corrección
+- **Estado:** corrección aplicada; rerun pendiente.
+- Run 47208595031: extracción documental PASS (645 filas de medios, 524 únicos, 97 duplicados reutilizados, 0 errores); falla integrador M3 por selector base + override móvil contado como duplicado.
+- Auditoría: documentos/gestion/Auditoria_MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001.md.
+- Integrador respaldado: blob 4c5921ef2f61a2250dfcf77925a891fc3fa5f700.
+- Corrección: aceptar solo los dos contextos conocidos (regla base y @media) o cero; bloquear cualquier otro conteo. Se mantienen comparaciones inversas y controles restantes.
+- Pendiente: repetir Actions y verificar que llegue al paso de reemplazo PDF ST-907.

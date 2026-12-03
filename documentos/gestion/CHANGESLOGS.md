@@ -1901,3 +1901,6 @@
 
 
 | 2026-12-03 | scripts/integrar_st907_sin_pdf.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se automatiza la conversión de las páginas ST-907 a WebP y la sustitución idempotente de los visores PDF M11; ejecución pendiente de Actions. |
+
+
+| 2026-12-03 | scripts/integrar_infografia_m3.py, documentos/gestion/Auditoria_MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001 | Se corrige el conteo de selectores CSS para distinguir la regla base y su override móvil legítimo; el bloqueo anterior detuvo el run 48 tras extraer correctamente las fuentes. Validación completa pendiente. |

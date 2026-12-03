@@ -67,9 +67,9 @@ selector17 = ".img-container.img-protocolo-inspeccion-visual img"
 if INSERT16 in original_html and INSERT17 in original_html:
     count16 = original_css.count(selector16)
     count17 = original_css.count(selector17)
-    if count16 > 1 or count17 > 1:
-        raise SystemExit("BLOCKING: selector CSS de infografía duplicado")
-    if count16 == 1 and count17 == 1 and ASSET17.is_file():
+    if count16 > 2 or count17 > 2:
+        raise SystemExit("BLOCKING: selector CSS repetido más allá de la regla base y su override móvil")
+    if count16 == 2 and count17 == 2 and ASSET17.is_file():
         try:
             with Image.open(ASSET17) as existing:
                 asset17_ready = existing.format == "WEBP" and existing.size == (1200, 1600)
@@ -102,8 +102,8 @@ css = original_css
 css_additions = []
 for selector, rule in ((selector16, RULE16), (selector17, RULE17)):
     selector_count = css.count(selector)
-    if selector_count > 1:
-        raise SystemExit("BLOCKING: selector CSS duplicado: " + selector)
+    if selector_count not in (0, 2):
+        raise SystemExit("BLOCKING: selector CSS con cantidad de reglas inesperada: " + selector + " (" + str(selector_count) + ")")
     if selector_count == 0:
         css += rule
         css_additions.append(rule)
