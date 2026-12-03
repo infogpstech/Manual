@@ -1574,3 +1574,5 @@
 | 2026-12-03 | documentos/gestion/mockups/mockup_editorial_m3.html, scripts/qa/visual-manual.cjs | MAN-UX110/111-M3-CHROMIUM-01 | Cierre visual: 63/63 responsive, 105/105 navegación, axe 22/0, Pages SUCCESS. Se abre MAN-UX114/117 para mejorar legibilidad de tabla M8 en móvil. |
 
 | 2026-12-03 | modulos/modulo8.html, scripts/qa/visual-manual.cjs | MAN-UX114/117-M8-TABLE-01 | Se envuelve la tabla de fallas M8 en región desplazable accesible; QA comprueba scroll interno, foco, filas/columnas y ausencia de overflow de página. |
+
+| 2026-12-03 | modulos/modulo8.html, scripts/qa/visual-manual.cjs | MAN-UX114/117-M8-TABLE-01 | QA PASS: tabla M8 8×2 con scroll interno accesible en 390 px y ancho natural en 1366 px; M10 sin regresión. Se abre revisión del diagrama coaxial/fibra faltante en M5. |

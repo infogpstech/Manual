@@ -5396,3 +5396,15 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - QA del HEAD previo `f9132aaf`: run 47034009615 SUCCESS; navegación 105/105, responsive 63/63 sin incidencias, axe 0 violaciones (REVIEW por incomplete M7/M10), Pages SUCCESS.
 - Se traslada el histórico excedente de checkpoint.md a checkpoint_historico.md para conservar solo 30 registros recientes; se crea Tareas_activas_13.md por superar Tareas_activas_12.md los 10,000 caracteres y se establece Plan_implementacion_UX115.md como plan de fase.
 - Continuidad: MAN-UX115 sigue abierta; terminar QA de M2, continuar revisión de Partes VI/VII y después I/II/IV/V. MAN-UX110/111 y MAN-UX114/117 siguen abiertas para revisión global.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-PARTS-I-II-IV-V-TRIAGE-QA
+- Fecha: 2026-12-02. HEAD revisado: `551c8ba92ead77d288aeb2eb44d595c6c4945b34`.
+- Partes I/II/IV/V: triage inicial de 375 candidatos; clasificación exhaustiva pendiente. Parte VII: M4/M6/M8/M10 cubren verificación, desinstalación/reactivación, diagnóstico y glosario; no incorporar mediciones parasitarias sin fuente.
+- MAN-UX-SAFETY-011 sigue bloqueado P0; no editar la prueba de corte de cable/arranque sin diagrama OEM y autorización.
+- QA run `47034575309`: SUCCESS; responsive 63/63, navegación 105/105, axe 0 violaciones/0 críticas con incomplete M7/M10; Pages run `47034572851`: SUCCESS.
+- M2/M7 productivos revisados a 390/1366 px, sin overflow observado; conteos HTML equilibrados y sin IDs duplicados.
+- GitHub API reporta `main.protected=false`; se mantiene intacta por instrucción del usuario. No se encontró lista Beta independiente.
+- Próximo: clasificación detallada de Partes I/II/IV/V y validación OEM; luego revisión global MAN-UX110/111 y MAN-UX114/117.

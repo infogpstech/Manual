@@ -1,14 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PARTS-I-II-IV-V-TRIAGE-QA
-- Fecha: 2026-12-02. HEAD revisado: `551c8ba92ead77d288aeb2eb44d595c6c4945b34`.
-- Partes I/II/IV/V: triage inicial de 375 candidatos; clasificación exhaustiva pendiente. Parte VII: M4/M6/M8/M10 cubren verificación, desinstalación/reactivación, diagnóstico y glosario; no incorporar mediciones parasitarias sin fuente.
-- MAN-UX-SAFETY-011 sigue bloqueado P0; no editar la prueba de corte de cable/arranque sin diagrama OEM y autorización.
-- QA run `47034575309`: SUCCESS; responsive 63/63, navegación 105/105, axe 0 violaciones/0 críticas con incomplete M7/M10; Pages run `47034572851`: SUCCESS.
-- M2/M7 productivos revisados a 390/1366 px, sin overflow observado; conteos HTML equilibrados y sin IDs duplicados.
-- GitHub API reporta `main.protected=false`; se mantiene intacta por instrucción del usuario. No se encontró lista Beta independiente.
-- Próximo: clasificación detallada de Partes I/II/IV/V y validación OEM; luego revisión global MAN-UX110/111 y MAN-UX114/117.
-
 ### MAN-CP-MAN-UX-MIC-001 — corrección de autorización del micrófono
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - Respaldo exacto del módulo 2 creado antes de editar: commit `c179341d99bc5db3a106a44145732dcd125d8601`.
@@ -275,3 +266,13 @@
 - Respaldos: M8 4e960b9956eff66b37b9257403ce4f460553e5e0; QA 54695a79c0673b87b06d9cfcb47038c7091bf7ed.
 - Code Review estático preliminar PASS; QA Chromium y Pages pendientes.
 - Próximo: ejecutar workflow, inspeccionar capturas M8 móvil/escritorio y revisar resultados.
+
+### MAN-CP-MAN-UX-AUD-128-M5-FIGURE-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD previo: cafadc5c00411426e9018d4e527ce6d81069d112.
+- MAN-UX114/117-M8-TABLE-01 COMPLETADA: QA 47104311419 PASS (63/63); M8 8×2 y M10 4×2, scroll interno accesible a 390 px, ancho natural a 1366 px, sin overflow de página. Pages 47104308657 SUCCESS.
+- Siguiente MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01: M5 tiene texto de cable coaxial/fibra, pero falta el diagrama comparativo de fuente PDF p.35.
+- PDF fuente blob 2fb4f9e24421a53108803d5e1a4c140c560a8def verificado idéntico al usado por extracción run 47031072302.
+- Higiene/limpieza ya cubiertas en M4 4.4.5 y M6 6.4. No duplicar.
+- Métodos de medición por brillo/probador incandescente no se importan sin validación técnica específica.
+- Próximo: añadir figura fuente a assets, insertarla en M5 con alt/pie, QA Chromium y Pages.

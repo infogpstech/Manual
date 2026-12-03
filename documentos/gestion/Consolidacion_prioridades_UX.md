@@ -210,3 +210,10 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 ### MAN-CP-UX-AUD-164 — precisión Pages M6
 - Run 46744136947 SUCCESS sobre b059ea0..., descendiente que contiene el cambio M6 61588526...
 - El run directo de 615885... fue cancelado; no atribuir el éxito a ese run.
+
+
+## Actualización de prioridades — 2026-12-03
+- MAN-UX-AUD-125 responsive de tablas: COMPLETADA para el alcance actual. M1 wrapper accesible ya implementado; M8 actualizado; M10 patrón verificado. Chromium 63/63 y axe sin violaciones.
+- MAN-UX-AUD-128 recursos gráficos: EN CURSO. Hallazgo concreto: falta el diagrama coaxial/fibra de la fuente PDF p.35 en M5. Higiene/limpieza no es pendiente: M4 4.4.5 y M6 6.4 ya cubren el requisito.
+- Métodos de medición/selección de voltaje de la fuente quedan fuera de importación hasta validación técnica/OEM; no bloquear tareas editoriales.
+- Beta post-despliegue es seguimiento no bloqueante.

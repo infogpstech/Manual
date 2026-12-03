@@ -5218,3 +5218,13 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - QA ampliado para medir el ancho de tabla y wrapper, confirmar scroll interno, comprobar región accesible y foco, y conservar estructura M8 (8×2) y M10 (4×2).
 - Respaldos: M8 `4e960b9956eff66b37b9257403ce4f460553e5e0`; script `54695a79c0673b87b06d9cfcb47038c7091bf7ed`.
 - QA Chromium pendiente.
+
+
+### Cierre MAN-UX114/117-M8-TABLE-01 y siguiente recurso gráfico
+- M8 8.1.2 se ajusta al patrón accesible de tabla desplazable ya usado en M10. QA run 47104311419 PASS: 63/63 ejecuciones; M8/M10 conservan estructura y foco, sin overflow de página.
+- Pages run 47104308657 SUCCESS. Navegación 105/105; axe 22 escaneos, 0 violaciones.
+- axe REVIEW mantiene incomplete M7 (4 iframes externos no auditables desde origen) y M8/M10 móvil (celdas parcialmente cubiertas por región de scroll). No hay violaciones axe.
+- Higiene y limpieza ya están cubiertas: M4 4.4.5 (resumen) y M6 6.4 (desarrollo completo). No duplicar contenido.
+- La comparación coaxial/fibra de la fuente PDF p. 35 no está presente como figura en M5; el texto descriptivo sí existe. Se incorpora como activo gráfico extraído de la fuente, con alt y pie, sin modificar instrucciones.
+- Fuente verificada: `documentos/fuentes/Manual Borrador.pdf`, blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; extracción run 47031072302 SUCCESS; figura de página 35.
+- Los métodos de medición de voltaje de la fuente no se importan: el uso de probadores incandescentes y criterios de brillo requieren validación por circuito/vehículo y podrían afectar módulos sensibles. M4/M5 ya conservan criterios generales y advertencias seguras.
