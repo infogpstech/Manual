@@ -1697,3 +1697,5 @@
 
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md | MAN-IMG-HORIZONTAL-GROUPS-002 | Se registra la alineación horizontal de seis imágenes del M7 y auditoría global de grupos de imágenes en M1–M10; sin cambios productivos en esta fase. |
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-IMG-HORIZONTAL-GROUPS-002.md, documentos/gestion/Plan_implementacion_MAN-IMG-HORIZONTAL-GROUPS-002.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-IMG-HORIZONTAL-GROUPS-002 | Auditoría global identifica por qué las parejas M7 no entran al organizador y por qué los grupos existentes se apilan en móvil; se documenta plan y excepciones. |
