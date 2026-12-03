@@ -1964,3 +1964,6 @@
 
 
 | 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se completa el criterio de selección de cavidad de la remachadora por calibre, tamaño del terminal y tipo de conector. |
+
+
+| 2026-12-03 | modulos/modulo3.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / parte III | Se añade la verificación de limpieza, desplazamiento y ajuste de respaldos de los asientos en la inspección interior. QA pendiente. |

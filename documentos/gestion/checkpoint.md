@@ -429,3 +429,9 @@
 ## MAN-CP-MAN-WORD-MIGRATION-002-2D-8 — criterio de crimpeado
 - Se precisa en M5 que la cavidad de la remachadora se selecciona según calibre del cable, tamaño del terminal y tipo de conector, conforme a parte II.
 - Respaldo previo M5: blob `cd8b5f6979be2b1c30c09e7a17010226563938d7`. La actualización se integra junto con checkpoint, tareas y changelog.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-003-1 — inspección funcional de asientos
+- Inicio de revisión de parte III. M3 ya cubre estado de cabina, pertenencias, daños y registro fotográfico, pero no explicitaba desplazamiento de asientos ni ajuste de respaldos.
+- Se añadió la comprobación de limpieza, desplazamiento y ajuste mecánico/eléctrico de los asientos.
+- Respaldo previo M3: blob `6251c0ea484d978020e910c50a188d1a4a1f6dad`. QA pendiente.

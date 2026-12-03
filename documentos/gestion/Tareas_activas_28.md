@@ -178,3 +178,10 @@ Fecha: 2026-12-03.
 ### MAN-WORD-MIGRATION-002 — lote 2D, criterio de crimpeado
 - Se completa el criterio de selección de la cavidad: calibre del cable, tamaño del terminal y tipo de conector.
 - Fuente: Manual Borrador parte II, bloque «Remachadora». Respaldo previo M5: blob `cd8b5f6979be2b1c30c09e7a17010226563938d7`.
+
+
+### MAN-WORD-MIGRATION-002 — parte III, inspección de asientos
+- Estado: cambio aplicado; QA pendiente.
+- Se completa la inspección interior para revisar limpieza, desplazamiento de asientos y ajuste de respaldos, incluido el funcionamiento eléctrico cuando corresponda.
+- Fuente: Manual Borrador parte III, bloque «Inspección de Tapizados y Alfombras».
+- Respaldo previo M3: blob `6251c0ea484d978020e910c50a188d1a4a1f6dad`.
