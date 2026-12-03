@@ -4547,3 +4547,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Mockup M4 previo `6dc7b8e163a741441abf2892ae836560b9a0c9c2`; posterior `5fca4b08cbbacae84fbc2d22c4cfbf366db74342`. Comparación inversa exacta: filas y estilo de iconos alineados.
 - Pruebas: 1 lock/1 unlock en M3 y M4; 0 IDs duplicados; div balance 0; CSS productivo sin cambios. Code Review estático 0 blocking / 0 non-blocking.
 - No se asocian iconos a bomba/ignición sin procedimiento específico OEM; QA navegador pendiente.
+
+
+### MAN-UX-IMG-LOCK-001 — regresión ampliada tras M3/M4 (2026-12-02)
+- M3/M4/M7: cada módulo contiene exactamente una referencia al PNG lock y una al PNG unlock, con alt descriptivo. Contextos: leyenda del control remoto M3, filas de verificación M4, acciones de cierre/apertura M7.
+- M1–M10: 120 imágenes; 0 alt ausentes; 0 IDs duplicados; div balanceados en los diez módulos.
+- M7 no contiene referencia al WebP compuesto; el CSS productivo conserva la regla `.remote-control-icon`.
+- La relación entre apertura de seguros y alimentación de bomba/ignición se mantiene específica por modelo y requiere evidencia OEM; no se generaliza.
