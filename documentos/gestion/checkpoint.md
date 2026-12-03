@@ -373,3 +373,13 @@
 - Workflow: responsive 67/67 PASS; navigation 110/110 PASS; Pages 47121400273 SUCCESS. axe 0 violaciones/0 fatales, estado REVIEW por 3 incomplete (iframes M7, tablas M8/M10); se registran pruebas Beta.
 - Siguiente tarea: MAN-UX-RECEPTION-IMG-009F, mejorar legibilidad del formulario de recepción en móvil con enlace a recurso original.
 - M3 respaldo: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. main no se modifica.
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009F-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD inicial: aa808af4e1d3251b0f78d14d9691ce23ae72bb10.
+- Hallazgo: el formulario assets/images/m3_formato_orden_trabajo_recepcion.webp (1200×1031) se renderiza a 308×265 px en viewport 390; los campos pequeños pierden legibilidad en la vista previa.
+- Respaldo exacto de modulos/modulo3.html: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
+- Cambio propuesto: añadir enlace accesible «Ver formulario ampliado» al WebP original en pestaña nueva; conservar la vista previa y no editar/redibujar el formulario.
+- Aceptación: href original, target seguro, popup HTTP 200, foco teclado, M3 390/1366 sin overflow ni errores; sin cambios de contenido técnico.
+- Beta de lector de pantalla M3 y tablas M8/M10 permanece posterior al despliegue, no bloquea.

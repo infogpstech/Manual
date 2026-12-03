@@ -274,3 +274,12 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - Cambio mínimo en M7 §7.2.1 paso 4: icono original lock inline después de «Accione el cierre remoto»; alt contextual y clase CSS existente.
 - M7 §7.2.2 conserva icono unlock. Sin cambios de texto, procedimientos, mockup o CSS.
 - Siguiente: QA Chromium responsive y revisión visual de la captura M7 390/1366.
+
+
+## Actualización de prioridades — 2026-12-03 (QA M7/M10 y avisos)
+- MAN-UX-IMG-LOCK-001 y MAN-UX-PARTV-IMG-006C: COMPLETADAS; lock/unlock, Sleep Mode y testigo motor verificados en M7.
+- MAN-UX-WARN-CLASS-002: COMPLETADA; inventario actualizado a 17 cuadros (13 advertencias, 4 notas); iconos correctos.
+- MAN-UX-DOC-CONTROL-001: COMPLETADA; M10 §10.5 con cuatro registros y dos columnas; M1 sin tabla histórica.
+- MAN-UX-RECEPTION-012: responsive/teclado completados; lector de pantalla en Beta post-despliegue, no bloquea.
+- Siguiente tarea ejecutable: MAN-UX-RECEPTION-IMG-009F, añadir acceso al formulario original para ampliar campos pequeños en móvil.
+- axe-core: 0 violaciones/0 fatales; REVIEW por tres nodos incomplete, con pruebas manuales listadas en Beta.

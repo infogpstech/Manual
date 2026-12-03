@@ -149,3 +149,10 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Respaldo exacto M7 previo: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
 - Assets originales usados: lock 3fddedb439eec12475725e66aa8ce292cfea5b01; unlock 1ef42c5543ada7d9be67a98716709639e3c96e12.
 - QA Chromium responsive pendiente.
+
+
+## Cierre QA — M7/M10 y avisos — 2026-12-03
+- M7: lock/unlock originales visibles en sus acciones, con alt y clase remote-control-icon; QA Chromium 390/1366 PASS.
+- M10: control documental §10.5 con cuatro registros, dos columnas, sin fecha/autor; M1 sin tabla histórica.
+- Advertencias: inventario actualizado 17 cuadros, 13 advertencias y 4 notas; iconos con dimensiones correctas.
+- Run 47121400697: responsive 67/67, navigation 110/110; Pages 47121400273 SUCCESS; axe 0 violaciones pero REVIEW por tres incomplete. Screen reader, tablas y videos quedan en Beta.
