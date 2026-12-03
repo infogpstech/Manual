@@ -1724,3 +1724,5 @@
 | 2026-12-03 | modulos/modulo9.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se incorpora una relación preventiva de modelos con restricción de bloqueo remoto por fabricante, con advertencia de variación por año/versión y prioridad de conservar los sistemas originales. |
 
 | 2026-12-03 | modulos/modulo2.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se añade un criterio de confidencialidad y uso autorizado del servicio de micrófono, con divulgación mínima de detalles y respeto a las condiciones contractuales y normativa aplicable. |
+
+| 2026-12-03 | modulos/modulo2.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se incorporan ubicaciones orientativas del micrófono con condiciones de seguridad, fijación y alcance autorizado. |
