@@ -1860,3 +1860,9 @@
 - Auditoría M4 §4.3: contenido general de terminales está presente pero requiere estructura semántica.
 - Se bloquean las instrucciones de pinout 85/30, expansión de terminal con probador y modificación de terminal redonda hasta validación técnica.
 - Sin cambios productivos en 4.3.
+
+
+## 2026-12-03 — cierre QA M4 §4.2
+- Run `47200306280`, commit `a3f3591cca19d9e1290b4e145aa474d1b1059685`: 69/69 PASS; responsive, navegación/teclado y axe-core SUCCESS.
+- M4 4.2 estructurada y validada; M3, M5 y filtro PDF M11 revalidados en el mismo commit.
+- Pendiente: revisión visual manual M1–M11, validación técnica M4 4.3 y Beta manual M11.

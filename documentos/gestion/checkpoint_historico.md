@@ -6286,3 +6286,15 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 - Pareja 21/22: 2 imágenes cargadas, 260px, misma fila; scroll interno móvil 812/308px, hint visible solo móvil, aria-describedby/region/tabindex correctos; sin overflow de página.
 - Artefacto QA visual: 15745415758. QA navigation: 15744471572. QA accessibility: 15744181146.
 - Bloque de imágenes M3 COMPLETADO. Siguiente prioridad: redactar e integrar M11 ST-907; después M12 JC371 requiere resolver discrepancia de ubicación del parabrisas antes de fijar el punto de montaje. main no modificada.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para conservar 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-REGISTERED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. HEAD de inicio: a17cb33022eed5f72e544fcb54b712983ff2175b.
+- Se registra la alineación horizontal de seis imágenes M7 (cuatro de configuración de relé y dos de empalmes) y la auditoría global de M1–M10.
+- Regla de aceptación: vertical solo para infografías, órdenes de instalación y órdenes de trabajo; otras imágenes agrupadas por tema deben quedar horizontales. Móvil: scroll interno accesible si es necesario, sin reducir imágenes ni causar overflow de página.
+- Archivos a auditar: módulos M1–M10, assets/css/style.css, scripts/qa/visual-manual.cjs y scripts que procesan layout.
+- Próximo: auditar secuencias/contexto en todos los módulos, estilos y scripts; documentar grupos legítimos, excepciones y cambios mínimos antes de editar. main intacta.

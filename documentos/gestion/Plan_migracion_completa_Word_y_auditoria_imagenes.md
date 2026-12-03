@@ -136,3 +136,12 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Identificar como bloqueados el pinout blanco/café 85/30, expansión de terminal con probador y modificación de terminal redonda.
 - [ ] Obtener validación técnica específica.
 - [ ] Estructurar HTML semántico solo para contenido aprobado.
+
+
+## Validación M4 §4.2 — 2026-12-03
+- [x] Estructurar Wester Short, empalme T y encintado con HTML semántico.
+- [x] Añadir uso del Wester Short para extender arnés y conectar pulsador SOS.
+- [x] Sustituir medida 4–5 cm no respaldada por longitud necesaria.
+- [x] Preservar corte mecánico sin espacio y cobertura con guarda de goma.
+- [x] QA run 47200306280: 69/69 PASS; navegación y axe-core SUCCESS.
+- [ ] M4 §4.3 sigue pendiente de validación técnica para instrucciones específicas.

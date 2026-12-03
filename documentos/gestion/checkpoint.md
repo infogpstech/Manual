@@ -1,12 +1,3 @@
-### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-REGISTERED
-- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. HEAD de inicio: a17cb33022eed5f72e544fcb54b712983ff2175b.
-- Se registra la alineación horizontal de seis imágenes M7 (cuatro de configuración de relé y dos de empalmes) y la auditoría global de M1–M10.
-- Regla de aceptación: vertical solo para infografías, órdenes de instalación y órdenes de trabajo; otras imágenes agrupadas por tema deben quedar horizontales. Móvil: scroll interno accesible si es necesario, sin reducir imágenes ni causar overflow de página.
-- Archivos a auditar: módulos M1–M10, assets/css/style.css, scripts/qa/visual-manual.cjs y scripts que procesan layout.
-- Próximo: auditar secuencias/contexto en todos los módulos, estilos y scripts; documentar grupos legítimos, excepciones y cambios mínimos antes de editar. main intacta.
-
-
-
 ### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-AUDIT-COMPLETE
 - Fecha: 2026-12-03. HEAD auditado: 60b7ea28120cf44ef472378b61b628afda46fcf8. Rama: redesign/manual-ux-2026-11-30.
 - Auditoría: documentos/gestion/Auditoria_MAN-IMG-HORIZONTAL-GROUPS-002.md; plan: documentos/gestion/Plan_implementacion_MAN-IMG-HORIZONTAL-GROUPS-002.md.
@@ -283,3 +274,10 @@
 - M4 4.3 contiene los criterios generales de selección/crimpado y conexiones de chasis/batería, pero requiere estructura semántica.
 - Pinout blanco/café 85/30, expansión de terminal con probador y modificación de terminal redonda quedan bloqueados hasta validación técnica.
 - Auditoría/plan: `Auditoria_MAN-M4-TERMINALES-REVIEW-001.md`, `Plan_MAN-M4-TERMINALES-REVIEW-001.md`.
+
+### MAN-CP-M4-SPLICE-STRUCTURE-001-QA-COMPLETE
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Run `47200306280`, commit probado `a3f3591cca19d9e1290b4e145aa474d1b1059685`: artefacto `qa-visual-manual-107`, PASS 69/69; navegación y axe-core SUCCESS.
+- M4 §4.2 con HTML semántico, uso del Wester Short, retiro de medida no respaldada y detalles completos de encintado: validada.
+- También quedan validados los lotes M3 2A/limpieza, M5 2B/2C y el filtro PDF M11.
+- Pendientes: revisión visual manual de grupos M1–M11; revisión técnica de M4 §4.3; Beta manual M11.

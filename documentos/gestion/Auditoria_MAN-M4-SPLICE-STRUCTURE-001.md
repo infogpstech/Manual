@@ -26,3 +26,8 @@ Diff limitado al panel 4.2; imágenes y orden conservados. Code Review y QA pend
 ## Pulido de redacción
 - Se retiraron expresiones metadiscursivas («Según la fuente de capacitación», «La fuente describe») para que las instrucciones sean directas al técnico.
 - No cambia el procedimiento ni las referencias técnicas. Respaldo exacto previo: `fd388d36ac641f79c302f8512add3597e28eb96b`.
+
+
+## QA final
+- Run `47200306280`, commit `a3f3591cca19d9e1290b4e145aa474d1b1059685`: artefacto `qa-visual-manual-107`, PASS 69/69; navegación y axe-core SUCCESS.
+- Se valida la estructura semántica y el contenido final de 4.2 en 390/1366 px.

@@ -27,7 +27,7 @@ Fecha: 2026-12-03.
 
 
 ## MAN-M2-INTRO-SECTION-001 — reescribir la introducción técnica de M2
-- **Estado:** IMPLEMENTADA; QA automatizado pendiente.
+- **Estado:** PASS en QA automatizado (run 47200306280).
 - Hallazgo: `modulos/modulo2.html`, sección 2.1 «Introducción Técnica» (líneas 28–42 en el HEAD auditado), presenta nuevamente el propósito general del manual, el perfil del aspirante y el alcance global de la capacitación. No es una copia literal de M1, pero sí repite semánticamente la función de la introducción general.
 - Referencia: M1, sección inicial «Propósito del manual».
 - Acción: reescribir solo M2 §2.1 para introducir específicamente el tema «Sistemas GPS», anticipando brevemente los componentes y principios de funcionamiento que se desarrollarán y su relación con la instalación e integración vehicular. Debe servir de transición a los apartados técnicos siguientes, no de segunda introducción al manual.
@@ -48,7 +48,7 @@ Fecha: 2026-12-03.
 
 
 ## MAN-QA-RESPONSIVE-M3-M11-001 — corrección de aserciones Chromium
-- **Estado:** instrumentación corregida; Actions pendiente.
+- **Estado:** COMPLETADA; QA PASS (run 47200306280).
 - Auditoría: `documentos/gestion/Auditoria_MAN-QA-RESPONSIVE-M3-M11-001.md`; plan: `documentos/gestion/Plan_implementacion_MAN-QA-RESPONSIVE-M3-M11-001.md`.
 - Run auditado: `47194816151`, artefacto `qa-visual-manual-97` ID `15767869034`. Hallazgos: composición `img-testigos-compactos` (228×101 móvil; 564×250 escritorio) indebidamente sujeta a altura genérica 260 px; seis pasos reales M3 frente a aserción de cinco; filtro de aborto PDF M11 que no normalizaba URL codificada.
 - Corrección limitada a `scripts/qa/visual-manual.cjs`: excepción de composición compacta, conteo de seis pasos conservando siete imágenes esperadas y decodificación de URL para filtrar solo `ERR_ABORTED` del visor. Se conserva el bloqueo por HTTP >=400.
@@ -90,7 +90,7 @@ Fecha: 2026-12-03.
 
 
 ## MAN-WORD-MIGRATION-002 — lote 2C: protección de líneas al cortar
-- **Estado:** implementado; QA pendiente.
+- **Estado:** PASS en QA automatizado (run 47198210320 y revalidación 47200306280).
 - Auditoría: `Auditoria_MAN-WORD-MIGRATION-002-BATCH-02C.md`.
 - Fuente: Parte II Word, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - M5 «Navaja o cúter»: una viñeta nueva para evitar daños a líneas CAN, fibra óptica y cables coaxiales al cortar recubrimientos.
@@ -130,7 +130,7 @@ Fecha: 2026-12-03.
 
 
 ## MAN-M4-SPLICE-STRUCTURE-001 — estructurar empalmes y encintado
-- **Estado:** implementado; QA pendiente.
+- **Estado:** PASS en QA automatizado (run 47200306280).
 - Auditoría: `Auditoria_MAN-M4-SPLICE-STRUCTURE-001.md`.
 - Fuente Parte IV Word verificada: SHA `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
 - M4 §4.2 reestructurada con encabezados, párrafos y listas semánticas; se explicita el uso del Wester Short para extender el arnés y conectar el pulsador SOS.
@@ -153,3 +153,11 @@ Fecha: 2026-12-03.
 - Auditoría/plan: `Auditoria_MAN-M4-TERMINALES-REVIEW-001.md`, `Plan_MAN-M4-TERMINALES-REVIEW-001.md`.
 - Contenido general de selección/crimpado y terminales de anillo/horquilla está presente; requiere estructura semántica.
 - Se bloquea la publicación del pinout blanco/café 85/30, expansión de terminal con probador de línea y modificación de terminal redonda hasta validación técnica específica.
+
+
+## Cierre de QA — M4 4.2 y lotes previos (2026-12-03)
+- Run `47200306280`, commit probado `a3f3591cca19d9e1290b4e145aa474d1b1059685`: responsive, navegación/teclado y axe-core SUCCESS; artefacto `qa-visual-manual-107` PASS 69/69.
+- Valida M4 §4.2 estructurada, texto editorial final, Wester Short, T-splice general y encintado.
+- Valida también M3 checklist depurado, M5 lotes 2B/2C y la corrección de listeners PDF M11.
+- M2 introducción técnica, M3 lotes 2A y 2C, M5 lotes 2B/2C y M4 §4.2 quedan PASS.
+- Pendientes principales: revisión visual manual de grupos M1–M11; validación técnica de detalles M4 §4.3; pruebas manuales Beta M11; migración de siguientes bloques fuente.
