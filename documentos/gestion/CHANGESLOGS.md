@@ -1928,3 +1928,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, README.txt, checkpoint.md, Tareas_activas_28.md, Pruebas_Beta_Manual.md | MAN-MODULE-JC371-001 | Se integra JC371 como M12 desde DOCX: 18 secciones, 223 bloques, 29 referencias visuales y 28 WebP únicas. Se registran restricciones de ubicación, OBD2, SOS y relé remoto. QA pendiente. |

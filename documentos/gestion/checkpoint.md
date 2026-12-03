@@ -363,3 +363,10 @@
 - Se genera modulos/modulo12.html desde el DOCX fuente, con 18 secciones, 29 referencias de imagen y 28 WebP únicas.
 - Inventario y SHA-256: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
 - QA pendiente; ubicación de montaje no se declara definitiva.
+
+
+## MAN-CP-MAN-MODULE-JC371-001 — M12 publicado
+- Workflow de extracción run 47213281518 SUCCESS; commit automático `e38b32e6885b1dbed83776c162bc0bd53bf58937` integra M12, 28 WebP únicas y 29 referencias visuales desde el DOCX (223 bloques, 18 secciones).
+- `modulos/modulo12.html` tiene 29 figuras, 18 acordeones y cero referencias PDF. SHA del DOCX y medios en `Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md`.
+- Commit `6311e6c30f02f58a860210ce4c69627423bee788` agrega restricciones visibles: discrepancia de ubicación pendiente, OBD2 opcional, SOS/relé remoto excluidos.
+- QA de navegación, responsive y axe sobre el módulo generado pendiente de ejecución posterior al push de Actions.

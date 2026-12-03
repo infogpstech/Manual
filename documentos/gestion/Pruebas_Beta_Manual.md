@@ -59,3 +59,11 @@
 - [ ] Verificar carga y ampliación de imágenes en 360/390/768/1366 px.
 - [ ] Verificar navegación, teclado, axe y ausencia de visor PDF.
 - [ ] Validar ubicación de montaje antes de presentarla como definitiva.
+
+
+## M12 — Dashcam JC371
+- [ ] Comparar las 18 secciones HTML con el DOCX y el PDF de 15 páginas.
+- [ ] Revisar las 29 figuras y sus 28 imágenes WebP únicas en el contexto correcto.
+- [ ] Verificar carga y ampliación de imágenes en 360/390/768/1366 px.
+- [ ] Verificar navegación, teclado, axe y ausencia de visor/enlace PDF.
+- [ ] Confirmar que la ubicación controvertida no se presenta como definitiva.

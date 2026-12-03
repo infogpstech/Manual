@@ -103,3 +103,11 @@ Fecha: 2026-12-03.
 - Texto, tablas e imágenes se trasladan en contexto; 29 referencias visuales, 28 medios WebP únicos.
 - Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
 - Ubicación de montaje pendiente de validación; OBD2 opcional; SOS/relé remoto excluidos.
+
+
+### MAN-MODULE-JC371-001 — M12 integrado
+- Estado: M12 publicado en rama de trabajo; QA pendiente.
+- Commit de integración: e38b32e6885b1dbed83776c162bc0bd53bf58937. Módulo: 18 secciones, 223 bloques Word, 29 referencias de imagen y 28 WebP únicas.
+- Commit de restricciones visibles: 6311e6c30f02f58a860210ce4c69627423bee788.
+- Sin visor ni referencia PDF en M12. Ubicación de montaje no definitiva; OBD2 opcional; SOS/relé remoto excluidos.
+- Pendiente: QA responsive, navegación, axe, revisión de paridad PDF/DOCX y Code Review.
