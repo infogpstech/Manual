@@ -1824,3 +1824,9 @@
 - Se elimina el párrafo introductorio que repetía la instrucción de verificar el kit completo. La instrucción operativa y la lista semántica de ocho elementos permanecen intactas.
 - Respaldo M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`.
 - QA pendiente.
+
+
+## 2026-12-03 — MAN-IMG-GROUPS-AUDIT-003, fase automatizada
+- QA 47197732692 y 47198210320: 69/69 PASS en ambos.
+- M3 Check Engine/EPC no genera scroll horizontal ni overflow del documento; las secuencias y la pareja exterior cuentan con regiones accesibles e indicaciones de scroll.
+- La revisión visual manual de grupos M1–M11 sigue pendiente.

@@ -1,12 +1,3 @@
-### MAN-CP-MAN-IMG-FORM-REPLACE-001-IMPLEMENTED
-- Fecha: 2026-12-03. HEAD base: 91a888babab46a5d0e22e7d7d5f7415fbb72ce2c. Rama: redesign/manual-ux-2026-11-30.
-- Respaldo exacto M3: blob e445333b34cfc45a1f748b9c9d60444e18684ef9. QA script previo: blob 3ff566ba35a06e8062d097662fc6da14b9c1732f.
-- M3 nuevo blob 3625f223092bdc9211638132e4445e0601ca365a; QA nuevo blob 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
-- M3 §3.1.2 ahora presenta una sola fuente WebP canónica con enlace ampliado; se elimina la presentación repetida en §3.1.4. PNG antiguo retenido sin referencias M1–M10.
-- QA exige una sola instancia, imagen cargada y enlace visible con href correcto, target _blank y rel noopener noreferrer.
-- MAN-IMG-FORM-REPLACE-001: IMPLEMENTADA; QA pendiente. Próximo: ejecutar Actions y revisar captura móvil/escritorio. main intacta.
-
-
 ### MAN-CP-MAN-IMG-PAIR-001-IMPLEMENTED
 - Fecha: 2026-12-03. HEAD base: 76c9e9f97bc9ce0c3eeba311d6bc1321ed8019f4. Rama: redesign/manual-ux-2026-11-30.
 - Backups: M3 3625f223092bdc9211638132e4445e0601ca365a; CSS 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA script 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
@@ -296,3 +287,11 @@
 - Inspección visual de M3 a 390 y 1366 px, artefacto `qa-visual-manual-102`: la lista logística se representa correctamente, pero persistía un párrafo previo redundante.
 - Respaldo exacto M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`.
 - Se elimina solo el párrafo repetitivo; se conserva la instrucción operativa y los ocho elementos. QA pendiente.
+
+### MAN-CP-MAN-IMG-GROUPS-AUDIT-003 — fase automatizada
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Runs `47197732692` y `47198210320`: ambos 69/69 PASS.
+- M3 Check Engine/EPC: sin scroll interno ni overflow del documento; lámina 228×101 px y EPC 72×30 px a 390 px; lámina 564×250 px y EPC 72×30 px a 1366 px.
+- Tres secuencias M3 y pareja 21/22 cuentan con regiones accesibles/hints; el documento no desborda.
+- Auditoría parcial y plan: `Auditoria_MAN-IMG-GROUPS-AUDIT-003.md`, `Plan_MAN-IMG-GROUPS-AUDIT-003.md`.
+- Pendiente revisión visual manual de todos los grupos M1–M11; atención al scrollWidth 924/clientWidth 914 del grupo M3 2 en escritorio.

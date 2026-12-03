@@ -103,3 +103,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Inspección visual de capturas M3 a 390 y 1366 px: lista semántica correcta, sin overflow.
 - [x] Eliminar un párrafo redundante previo a la instrucción de kit completo; conservar instrucción y ocho elementos.
 - [ ] Repetir QA después del ajuste.
+
+
+## Auditoría visual de grupos — fase automatizada (2026-12-03)
+- [x] QA M1–M11 a 390/1366 px: cero overflow del documento, imágenes rotas, alt ausentes o errores JS.
+- [x] Check Engine/EPC M3: composición compacta y sin scroll horizontal, con dimensiones responsive correctas.
+- [x] Secuencias M2/M3/M4/M5/M7: regiones etiquetadas e indicaciones de scroll.
+- [ ] Revisión visual manual de cada grupo y justificación de scroll interno. El plan permanece abierto.

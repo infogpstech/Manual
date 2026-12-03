@@ -6210,3 +6210,16 @@ Se traslada el registro más antiguo para mantener 30 registros recientes. Conte
 - QA añade comprobación de límites calculados de las cuatro infografías y alturas 120px/100px de imágenes de encendido.
 - MAN-IMG-SIZE-ALIGN-001: IMPLEMENTADA; QA pendiente. MAN-IMG-HEIGHT-001: aserción añadida; QA pendiente.
 - Próximo: push, revisar run responsive, axe, navegación, capturas y Pages; corregir cualquier regresión antes de cerrar. main intacta.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para conservar 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-FORM-REPLACE-001-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base: 91a888babab46a5d0e22e7d7d5f7415fbb72ce2c. Rama: redesign/manual-ux-2026-11-30.
+- Respaldo exacto M3: blob e445333b34cfc45a1f748b9c9d60444e18684ef9. QA script previo: blob 3ff566ba35a06e8062d097662fc6da14b9c1732f.
+- M3 nuevo blob 3625f223092bdc9211638132e4445e0601ca365a; QA nuevo blob 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
+- M3 §3.1.2 ahora presenta una sola fuente WebP canónica con enlace ampliado; se elimina la presentación repetida en §3.1.4. PNG antiguo retenido sin referencias M1–M10.
+- QA exige una sola instancia, imagen cargada y enlace visible con href correcto, target _blank y rel noopener noreferrer.
+- MAN-IMG-FORM-REPLACE-001: IMPLEMENTADA; QA pendiente. Próximo: ejecutar Actions y revisar captura móvil/escritorio. main intacta.

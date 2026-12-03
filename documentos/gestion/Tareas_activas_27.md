@@ -110,3 +110,11 @@ Fecha: 2026-12-03.
 ### Ajuste editorial M3 §3.1.1 — eliminar repetición
 - En la inspección de capturas del run 47197732692 se detectó que el párrafo introductorio «Para asegurar una instalación eficiente…» repetía el contenido de la nueva instrucción logística. Se elimina ese párrafo; permanece la instrucción explícita y la lista completa.
 - Respaldo exacto M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`. QA pendiente.
+
+
+## MAN-IMG-GROUPS-AUDIT-003 — auditoría de grupos de imágenes
+- **Estado:** fase automatizada PASS; revisión visual manual M1–M11 pendiente.
+- Auditoría: `Auditoria_MAN-IMG-GROUPS-AUDIT-003.md`; plan: `Plan_MAN-IMG-GROUPS-AUDIT-003.md`.
+- Evidencia: run 47197732692, artefacto qa-visual-manual-102 (69/69 PASS); run 47198210320, artefacto qa-visual-manual-103 (69/69 PASS).
+- M3 Check Engine/EPC: composición sin scroll horizontal, con dimensiones responsive y sin overflow del documento. Grupos de imágenes con nombres accesibles e indicaciones de scroll.
+- Pendiente cotejo visual y semántico de todos los grupos M1–M11. No cerrar con QA automatizado únicamente.
