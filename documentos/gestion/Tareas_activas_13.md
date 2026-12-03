@@ -48,3 +48,10 @@ Continuación de `Tareas_activas_12.md`; no sustituye ni elimina los registros a
 - Requisito técnico: se permite ampliar y aclarar explicaciones técnicas, siempre que se mantengan los términos, el alcance y el sentido del manual.
 - Si falta información, registrar la ambigüedad y consultar; no completar con supuestos legales o personales.
 - Micrófono: el técnico trata el servicio exclusivamente con el titular del vehículo/contrato o contratante indicado. No debe mencionar el micrófono a conductores, usuarios ni personas ajenas al contrato. No agregar explicaciones legales ni autorizaciones individuales no establecidas en el manual.
+
+### MAN-PROCESS-FIDELITY-001 — prevalencia de procesos y criterio de batería
+- Estado: NORMA REGISTRADA; aplicación obligatoria en todas las explicaciones, revisiones y ampliaciones técnicas.
+- Ninguna explicación puede contradecir, sustituir ni alterar los procesos del manual. Se pueden aclarar conceptos, pero los pasos y restricciones operativas prevalecen. Ante una discrepancia, señalarla y consultar antes de cambiar el proceso.
+- Batería: respetar la recomendación del manual de no desconectarla. En determinados modelos, desconectar y reconectar puede encender testigos; en algunos Honda, estos solo se apagan después de conducir el vehículo, acción que el técnico no tiene permitido realizar.
+- El ejemplo Honda es un caso que debe tenerse presente, no una generalización a todos los vehículos. No recomendar desconectar la batería ni indicar que el técnico conduzca para apagar testigos.
+- No se modifica el procedimiento del manual en esta actualización; se registra el criterio para futuras tareas.
