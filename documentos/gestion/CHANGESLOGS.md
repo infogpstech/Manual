@@ -1365,3 +1365,6 @@
 
 
 | 2026-12-02 | modulos/modulo9.html, assets/css/style.css, documentos/gestion/mockups/mockup_editorial_m9.html, documentos/gestion/IMAGENES_FALTANTES_MODULOS.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-GAPS-001 | Lista existente de cinco criterios de factibilidad convertida en flujo visual HTML/CSS numerado y responsive. Texto/orden preservados; sin imagen raster ni nuevos pasos técnicos. QA estática PASS; navegador pendiente. |
+
+
+| 2026-12-02 | modulos/modulo8.html, assets/css/style.css, documentos/gestion/mockups/mockup_editorial_m8.html, documentos/gestion/IMAGENES_FALTANTES_MODULOS.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-GAPS-001 | Proceso inicial no invasivo de seis pasos presentado como flujo visual numerado; mockup alineado al contenido productivo completo. CSS comparte estilo con M9. QA estática PASS; navegador pendiente. |
