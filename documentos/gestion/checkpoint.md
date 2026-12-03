@@ -790,3 +790,5 @@
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit bfcab56 creó M11 y commit 1d53b10 incorporó el módulo 11 al índice global y a la paginación; se amplió el rango de carga del TOC de 10 a 11 módulos. Pendiente: estilos de vista PDF y cobertura QA M11.
 
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit 4e2dd1c añadió `.source-document-preview` con ancho contenido y altura adaptable para las vistas PDF del ST-907 en escritorio y móvil. Pendiente: ampliar scripts de QA a M11 y ejecutar validaciones.
+
+- Continuidad MAN-MODULE-ST907-BACKUP-001: commit e1efca5 amplió QA visual productivo a M1–M11, añadió aserciones ST-907 para cuatro pines, dos vistas PDF, prefijo R2 y prueba limitada a ubicación; cobertura esperada 69 ejecuciones. Pendiente: navegación, axe, documentación y Actions.
