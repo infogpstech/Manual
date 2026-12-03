@@ -4756,3 +4756,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Cambios limitados a los tres archivos: formulario/resultados de búsqueda inyectados en sidebar, índice de texto por panel, CSS específico y pruebas de navegación.
 - No se modifican index.html, módulos M1–M10, contenido técnico, assets ni flujos de acordeones.
 - Revisión pendiente de la comparación inversa y ejecución de Chromium; no declarar PASS antes de Actions.
+
+
+### MAN-UX109 — revisión del primer run Chromium (2026-12-02)
+- Run 47012765030: job navegación falla con browser.newPage: Target page, context or browser has been closed en la línea 92 del harness. La nueva prueba se había insertado después de finally { await browser.close(); }.
+- Causa raíz: orden incorrecto del script de prueba; no se atribuye a la aplicación.
+- Corrección: mover la prueba de navegación por búsqueda antes del cierre del navegador. Se aprovecha para indexar el título de cada módulo y centrar el fragmento en la coincidencia.
+- Responsive y axe-core aún estaban ejecutándose en el momento de la revisión; resultado pendiente.

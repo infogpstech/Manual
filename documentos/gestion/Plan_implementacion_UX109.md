@@ -54,3 +54,12 @@ No cerrar hasta cumplir los criterios de aceptación registrados en Tareas_activ
 - Accesibilidad: label visible, input type=search, estado aria-live, resultados con enlaces nativos; input pasa a ser el primer foco del drawer y se incorpora al ciclo Tab/Shift+Tab. Escape limpia la consulta antes de cerrar el menú.
 - CSS dedicado añadido al final de style.css, sin modificar reglas anteriores.
 - QA Chromium ampliada para normalización de tildes, resultados/no resultados, foco, ciclo de teclado y navegación real desde portada a M2. Pendiente ejecutar Actions y corregir fallos.
+
+
+## Ajuste tras primera ejecución Chromium — 2026-12-02
+
+- Run 47012765030: fallo del job de navegación por un defecto de organización del test harness: se intentó crear una página nueva después de cerrar el navegador en finally. No fue un fallo de una aserción de la aplicación.
+- Se mueve la prueba de navegación desde búsqueda dentro del ámbito de vida del navegador.
+- Se añade cada título de módulo al índice para que una búsqueda por nombre del módulo también lo encuentre.
+- El fragmento de resultado ahora se centra en torno a la primera coincidencia.
+- Repetir la suite completa tras commit; el responsive y axe-core de la primera ejecución todavía estaban en curso al registrar esta corrección.

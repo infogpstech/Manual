@@ -87,8 +87,6 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Acceso directo M3 expande sección',state.ready&&state.buttonFound&&state.expanded&&state.panelOpen);
   await deepPage.screenshot({path:path.join(OUT,'deep-link-m3-390.png'),fullPage:true});
   await deepPage.close();
- }finally{await browser.close();}
-
   const searchPage=await browser.newPage({viewport:{width:390,height:844}});
   const searchErrors=[];searchPage.on('pageerror',e=>searchErrors.push(e.message));
   await searchPage.goto('http://127.0.0.1:4173/index.html',{waitUntil:'networkidle',timeout:60000});
@@ -105,6 +103,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Búsqueda sin excepciones JS',searchErrors.length===0,searchErrors.join(' | '));
   await searchPage.screenshot({path:path.join(OUT,'search-results-390.png'),fullPage:true});
   await searchPage.close();
+ }finally{await browser.close();}
  const report={generatedAt:new Date().toISOString(),browser:'Chromium + Playwright',checks:checks.length,passed:checks.filter(x=>x.pass).length,failed:failures.length,status:failures.length?'FAIL':'PASS',failures,results:checks};
  fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,2));
  fs.writeFileSync(path.join(OUT,'report.md'),['# QA de navegación y teclado','',`- Resultado: **${report.status}**`,`- Comprobaciones: ${report.passed}/${report.checks}`,'','## Resultados',...checks.map(x=>'- '+(x.pass?'PASS':'FAIL')+' — '+x.name+(x.detail?' ('+x.detail+')':'')),'','## Límites','- Smoke test automatizado; no sustituye evaluación manual con lector de pantalla ni auditoría WCAG.'].join('\n')+'\n');

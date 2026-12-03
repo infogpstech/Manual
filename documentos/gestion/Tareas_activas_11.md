@@ -30,3 +30,11 @@
 - Búsqueda cliente de texto completo por acordeón; normalización de tildes; máximo ocho resultados; enlaces con hash; inclusión de bloques identificados fuera de acordeones.
 - Sin cambios en index.html ni módulos productivos; la interfaz se inyecta desde navigation.js y usa CSS centralizado.
 - QA ampliada en el harness; pendiente ejecución Chromium, comparación inversa y Code Review final.
+
+
+### MAN-UX109 — corrección del harness Chromium (2026-12-02)
+- Primera ejecución run 47012765030: el job de navegación falló al crear la página adicional porque el test nuevo se insertó después del bloque finally que cerraba Chromium.
+- El fallo es del orden del harness, no una falla funcional del buscador; las pruebas previas del job llegaron a la sección final sin reportar una aserción fallida.
+- Se mueve la prueba de navegación desde búsqueda al interior del ciclo de vida del navegador.
+- Refinamiento de búsqueda: se indexan también títulos de módulo y el fragmento se centra alrededor de la primera coincidencia.
+- Se repetirá el workflow completo; no se cierra MAN-UX109 hasta obtener PASS.

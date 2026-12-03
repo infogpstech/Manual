@@ -2883,3 +2883,10 @@
 - Respaldos exactos: navigation.js `7b957f4602792be39a7fc58cb56101daa70f6ae3`; style.css `9ebd45672f0674e2f9db372f644449d23376e031`; navigation-manual.cjs `6a049aa5a5fc848fe73fd2d1a4e938e7c3729f5d`.
 - Se inicia implementación de búsqueda completa cliente, normalizada, con resultados por sección y enlaces hash; se integra en sidebar por JS/CSS sin editar diez módulos.
 - Se amplía QA de navegación para búsqueda, foco y deep link. Pendiente ejecutar workflow Chromium, comparar respaldos y Code Review.
+
+
+### MAN-CP-MAN-UX109-QA-HARNESS-FIX
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: e3cc3ad1a2c21a028ea0e0c209e62e308ca645d9.
+- Run 47012765030: navegación falló por harness, al crear searchPage después de cerrar Chromium; no es defecto de producto confirmado.
+- Se mueve la prueba de búsqueda dentro del try y antes del finally. Se añaden resultados por título de módulo y fragmento centrado en coincidencia.
+- Próximo: repetir workflow completo; revisar navegación, responsive y axe-core.

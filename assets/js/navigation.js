@@ -256,7 +256,10 @@ document.addEventListener("DOMContentLoaded", () => {
       link.href = record.href;
       link.textContent = `M${record.number} · ${record.title}`;
       const snippet = document.createElement("p");
-      snippet.textContent = record.content.slice(0, 150) + (record.content.length > 150 ? "…" : "");
+      const matchPosition = normalizeSearchText(record.content).indexOf(terms[0]);
+      const snippetStart = matchPosition > 45 ? matchPosition - 45 : 0;
+      const snippetEnd = Math.min(record.content.length, snippetStart + 150);
+      snippet.textContent = (snippetStart ? "…" : "") + record.content.slice(snippetStart, snippetEnd) + (snippetEnd < record.content.length ? "…" : "");
       item.append(link, snippet);
       list.appendChild(item);
     });
@@ -336,6 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const headingText = heading ? heading.textContent.trim() : `Módulo ${number}`;
       entry.title.textContent = /^\d+\.\s*/.test(headingText) ? headingText : `${number}. ${headingText}`;
       const modulePath = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
+      addSearchRecord(number, headingText, headingText, modulePath);
       page.querySelectorAll("main > section[id], main > .text-block[id]").forEach(block => {
         if (block.closest(".panel") || block.querySelector(".accordion")) return;
         const blockHeading = block.querySelector("h2, h3, h4");
