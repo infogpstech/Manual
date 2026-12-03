@@ -5093,3 +5093,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Decisión: añadir una indicación limitada en 6.6 para retirar solo fijaciones exclusivas del GPS que no formen parte del aislamiento/protección original, asegurar conductores y comprobar ausencia de cables expuestos/sueltos/innecesarios; precisar confirmación con monitoreo cuando corresponda.
 - No importar: método de localización siguiendo cable del botón de pánico (374), pasos genéricos de restauración de relés/cortes (409–412), método de bloqueo (439), periodo de vencimiento de un mes (466), sustitución REC por falta de tiempo (478) ni pinouts/procedimientos no validados. No cambiar procesos de batería ni introducir pruebas de corte/conducción.
 - Respaldo exacto M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
+
+
+### MAN-UX115-M6-RESTORE-FINISH-01 — implementación y Code Review
+- Se actualiza M6 6.6 con una indicación para retirar solo elementos de fijación exclusivos del GPS que no formen parte del aislamiento/protección del arnés original; asegurar conductores originales y evitar cables sueltos, expuestos o conectados innecesariamente.
+- Se precisa que, cuando el proceso lo requiera, se confirme con monitoreo que el equipo quedó retirado del servicio en la plataforma.
+- Comparación contra respaldo M6 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1: inserción y ajuste acotados a los dos puntos auditados.
+- Code Review estático: estructura de etiquetas sin cambios relativos, IDs únicos; no se añadieron instrucciones de restauración eléctrica, pinouts, pruebas de corte, desconexión de batería ni conducción.
+- QA Chromium responsive, navegación/teclado, axe-core y Pages pendiente.

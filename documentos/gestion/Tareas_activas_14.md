@@ -122,3 +122,10 @@
 - Límites: no describir restauración genérica de cortes/relés; no seguir cables del botón de pánico como método universal; no añadir reglas de un mes/REC ni métodos de corte. No desconectar batería ni conducir para probar.
 - Respaldo M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
 - Siguiente: implementar la precisión de 6.6, comparar con respaldo, Code Review y QA.
+
+
+### Resultado de implementación MAN-UX115-M6-RESTORE-FINISH-01
+- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
+- Archivo: modulos/modulo6.html, sección 6.6.
+- Se añadieron los criterios de fijación/aislamiento/cableado y confirmación condicional con monitoreo.
+- Code Review estático preliminar PASS; QA pendiente.

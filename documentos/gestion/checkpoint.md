@@ -1,11 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PARITY-OPT
-- Fecha: 2026-12-03. HEAD previo: `4953cfed99f4da69a53262a28d1b0be31dab1b4c`.
-- La primera ejecución del comparador quedó más tiempo del previsto en el cálculo difuso. Se optimiza el algoritmo: normalización y tokens precalculados por bloque HTML; cobertura de términos en lugar de SequenceMatcher repetido.
-- El reporte mantiene estados candidatos y requiere revisión humana; no cambia los umbrales ni importa contenido automáticamente.
-- Run parity-only anterior 47024196537 sigue ejecutándose sobre su SHA inmutable; esta optimización se probará en la nueva ejecución.
-
 ### MAN-CP-MAN-UX115-PARITY-OPT-2
 - Fecha: 2026-12-03. HEAD previo: `9df547040a117fa51a0058eac5f1127065a8c1fa`.
 - Se optimizó el comparador para precalcular tokens y medir cobertura de términos, eliminando SequenceMatcher repetido sobre cientos de miles de pares.
@@ -240,3 +234,14 @@
 - Respaldo exacto M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
 - Próximo: implementar en M6 6.6, revisar diff/Code Review y ejecutar QA.
 - Restricciones: no añadir pasos genéricos de relé/corte, no desconectar batería, no conducir para pruebas, no importar método de localización por botón de pánico ni reglas REC/tiempo no validadas.
+
+### MAN-CP-MAN-UX115-M6-RESTORE-FINISH-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de auditoría/inicio: 9d1079242f3635eebe9e949de801b972a9ad6ec2.
+- Se implementa MAN-UX115-M6-RESTORE-FINISH-01 en M6 6.6.
+- Se limita el retiro a fijaciones exclusivas del GPS que no formen parte del aislamiento/protección original; se asegura el cableado original y se comprueba ausencia de cables sueltos, expuestos o innecesarios.
+- Se añade confirmación con monitoreo cuando el proceso vigente lo requiera.
+- Respaldo M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
+- Code Review estático preliminar PASS: cambio acotado, IDs únicos y sin cambios relativos de etiquetas.
+- QA Chromium responsive, navegación/teclado, axe-core y Pages pendiente.
+- Próximo: ejecutar workflow y revisar artefactos antes de cerrar.

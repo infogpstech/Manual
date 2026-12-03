@@ -213,3 +213,11 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Mantener restauración de circuitos bajo diagrama/procedimiento autorizado. No agregar pasos de relé/corte, método de localización por botón de pánico, duración de vencimiento, reglas REC ni prueba con conducción/batería desconectada.
 - Respaldo M6: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1.
 - QA: diff acotado, Code Review y workflow Chromium/axe/Pages.
+
+
+### Implementación — MAN-UX115-M6-RESTORE-FINISH-01
+- Se implementan las dos omisiones de los bloques 404–406 y 430 en M6 6.6, sin alterar el proceso de restauración eléctrica.
+- El retiro de materiales se limita a elementos de fijación exclusivos del GPS que no formen parte del aislamiento/protección original.
+- La confirmación con monitoreo se exige solo cuando el proceso vigente lo requiera.
+- Respaldo: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1. Code Review estático preliminar PASS.
+- QA Chromium/axe/Pages pendiente.

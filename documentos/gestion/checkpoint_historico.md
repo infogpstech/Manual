@@ -5277,3 +5277,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - MAN-UX114/117: commit 23d1ce4; run 47023437636 PASS (63 responsive, 105 navegación, axe 22/0); Pages SUCCESS en 47023560829. Capturas M3/M9 móviles inspeccionadas.
 - MAN-UX115: comparador Word→HTML añadido. SHA de los siete DOCX fuente coinciden con commit c3307d8 del artefacto extracción #29. Run inicial 47023860214 se bloqueó en integrador de infografía M3 por CSS no relacionado; extracción había terminado 549 filas/0 errores.
 - Workflow ajustado con modo [parity-only] para saltar integradores y generar el reporte; run 47024196537 pendiente.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-PARITY-OPT
+- Fecha: 2026-12-03. HEAD previo: `4953cfed99f4da69a53262a28d1b0be31dab1b4c`.
+- La primera ejecución del comparador quedó más tiempo del previsto en el cálculo difuso. Se optimiza el algoritmo: normalización y tokens precalculados por bloque HTML; cobertura de términos en lugar de SequenceMatcher repetido.
+- El reporte mantiene estados candidatos y requiere revisión humana; no cambia los umbrales ni importa contenido automáticamente.
+- Run parity-only anterior 47024196537 sigue ejecutándose sobre su SHA inmutable; esta optimización se probará en la nueva ejecución.
