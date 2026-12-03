@@ -41,3 +41,12 @@ Alcance: contenido publicado en modulos/modulo1.html a modulo10.html.
 
 ## Estado
 Auditoría completada; no se ha modificado aún el contenido productivo.
+
+
+
+## Implementación — 2026-12-03
+- Respaldo exacto: blob 5f694327d8831e39875a4ffb3971d54d9881e274.
+- Se retiró únicamente el encabezado, párrafo y lista del bloque SMS/APN/Servidor/IP/Frecuencia.
+- Se conservaron las secciones adyacentes, definiciones IMEI/ICCID y referencias generales de M6/M10.
+- No se modificaron CSS, JavaScript ni otros módulos.
+- Diff limitado al rango auditado; búsqueda global, Code Review y QA final pendientes.

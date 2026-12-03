@@ -621,3 +621,15 @@
 - Cambio autorizado: retirar solo el bloque SMS específico de modelo, sin sustitución.
 - Próximo: implementar diff mínimo, comparar contra respaldo, buscar de nuevo M1–M10, validar HTML/Pages. main intacta.
 
+
+
+
+### MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Archivo: modulos/modulo1.html.
+- Respaldo exacto pre-cambio: blob 5f694327d8831e39875a4ffb3971d54d9881e274.
+- Se elimina exclusivamente el bloque «Configuración vía SMS (ejemplos estándar)», su introducción y los tres comandos AT+APN, AT+SERVER y AT+REPORT con sus descripciones.
+- Se conserva la transición entre «Diferenciación de Usos» y «GPS vs. Rastreador», las definiciones IMEI/ICCID y las menciones generales de M6/M10.
+- Diff local: solo rango auditado; no se modifican CSS, JS ni otros módulos.
+- Próximo: búsqueda global M1–M10, Code Review y QA Pages/responsive. main intacta.
+
