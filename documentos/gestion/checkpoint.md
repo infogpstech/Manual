@@ -577,3 +577,15 @@
 - Workflow añade el integrador M5 a on.push.paths y py_compile.
 - Próximo: repetir workflow; revisar M7 y artefactos TXT/TSV. main intacta.
 
+
+
+
+### MAN-CP-MAN-UX-PARTV-IMG-006C-IDEMPOTENCE-FIX
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 5a2d16589d79a2b55a16db4f90b6651f1351491e.
+- Auditoría confirma que M7 conserva los PNG individuales lock/unlock y m7_testigo_motor.webp; el WebP compuesto de candados fue retirado por indicación expresa y no debe regenerarse.
+- Respaldo script: blob 32ef4beddc6a1a65f8505f5ba91b7d411148b99c.
+- Se convierte el integrador en auditor sin escritura: hash de fuente de testigo, PNG individuales, WebP, refs/alt exactos, IDs y CSS; bloquea el asset compuesto.
+- Workflow añade el script a on.push.paths y py_compile.
+- Próximo: validar run completo y artefactos TXT/TSV. main intacta.
+

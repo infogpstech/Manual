@@ -111,3 +111,13 @@ Base protegida: main (NO MODIFICAR).
 - M5 ya contiene cutter, pelacables, crimpadora y otras herramientas en secciones actuales. Se sustituye la inserción por auditor idempotente de fuente, WebP, referencias, alt y encabezados.
 - Respaldo: blob 455a7d37a73fa51bc92f863d1fe994572e3c927d.
 - Se agrega script a on.push.paths y py_compile. Repetir workflow para llegar a M7 y publicar artefactos.
+
+
+
+### Incidencia del integrador M7 Sleep Mode — 2026-12-03
+- Estado: corrección implementada; QA por push pendiente.
+- El integrador anterior intentaba regenerar el WebP compuesto de candados que ya fue retirado por indicación del usuario.
+- M7 usa los dos PNG individuales lock/unlock inline y m7_testigo_motor.webp; se preservan sin cambios.
+- El script se convierte en auditor idempotente que valida fuente image14, PNG/WebP, referencias únicas, alt, IDs y ausencia del WebP compuesto.
+- Respaldo: blob 32ef4beddc6a1a65f8505f5ba91b7d411148b99c.
+- Se añade a on.push.paths y py_compile. Ejecutar workflow completo y comprobar artefactos.

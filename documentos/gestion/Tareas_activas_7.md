@@ -974,3 +974,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Se inspecciona `assets/js/image-layout.js`: solo procesa figuras hijas de `.text-block`; secuencias contiguas se agrupan; figuras verticales/cuadradas flotan únicamente entre dos párrafos hermanos sin pie adyacente; horizontales, desconocidas y contextos no válidos permanecen en bloque.
 - El artefacto 15722008638 registra 120 contextos de imagen productivos M1–M10 a 390 px. No se detectan gaps negativos; las capturas M1–M10 no muestran solapamientos generales.
 - Pendiente revisión semántica individual fuente→figura→párrafo, y comprobar las excepciones directas del panel, secuencias y captions. No se modificó JS/CSS.
+
+
+
+### Revalidación de MAN-UX-PARTV-IMG-006C — 2026-12-03
+- Se confirma como criterio vigente la aclaración de MAN-UX-IMG-LOCK-001: la imagen compuesta de candados es una extracción errónea y no debe volver a publicarse.
+- M7 conserva m7_sleep_mode_locks.png y m7_sleep_mode_unlocks.png inline, además de m7_testigo_motor.webp.
+- El integrador automatizado se cambia a auditor de integridad y bloquea la reaparición del WebP compuesto.
+- Sin cambios en HTML, CSS ni assets. QA de extracción pendiente.

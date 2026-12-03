@@ -1663,3 +1663,6 @@
 
 
 | 2026-12-03 | scripts/integrar_herramientas_m5.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-TOOLS-IMG-001-IDEMPOTENCE.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/checkpoint.md | MAN-UX-TOOLS-IMG-001 | Se reemplaza la condición antigua de inserción M5 por auditoría de fuentes, WebP, referencias, alt y sección correcta; se añade cobertura CI. |
+
+
+| 2026-12-03 | scripts/integrar_iconos_sleep_mode_m7.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-PARTV-IMG-006C-IDEMPOTENCE.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/checkpoint.md | MAN-UX-PARTV-IMG-006C | Se sustituye la regeneración del WebP compuesto no autorizado por auditoría de PNG lock/unlock individuales y testigo de motor, sin cambios M7; se añade cobertura CI. |
