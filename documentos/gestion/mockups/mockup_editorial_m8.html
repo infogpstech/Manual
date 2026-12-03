@@ -13,7 +13,7 @@ h1{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;color:#3f454b}
 h2{font-size:1.3rem;color:#3f454b;margin:0 0 .6rem}
 h3{font-size:1.05rem;color:#454b50;margin:1.25rem 0 .35rem}
 .section{padding:20px 0;border-top:1px solid #d8dadd}
-.steps{padding-left:1.4rem}.steps li{padding:5px 0}
+.steps{padding-left:1.4rem}.steps li{padding:5px 0}.diagnostic-flow{list-style:none;counter-reset:feasibility-step;margin:18px 0;padding:0;display:grid;gap:10px}.diagnostic-flow li{counter-increment:feasibility-step;position:relative;padding:14px 16px 14px 58px;border:1px solid #d8dadd;border-radius:8px;background:#f7f8f8}.diagnostic-flow li::before{content:counter(feasibility-step);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;border:1px solid #d8dadd;border-radius:50%;background:#fff;color:#3f454b;font-weight:700}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;min-width:560px}
 th,td{text-align:left;vertical-align:top;padding:12px;border:1px solid #d8dadd}
@@ -31,8 +31,13 @@ th{background:#f1f3f4}
 <h2>8.1. Diagnóstico técnico y resolución de fallas</h2>
 <h3>Proceso inicial de diagnóstico</h3>
 <p>Confirmar el síntoma y registrar las condiciones antes de intervenir.</p>
-<ol class="steps">
-<li>Identificar cuándo aparece la falla.</li><li>Inspeccionar visualmente el dispositivo, arnés y accesorios.</li><li>Registrar indicadores y datos disponibles.</li><li>Consultar el estado del equipo con monitoreo.</li><li>Comparar resultados y determinar el siguiente paso autorizado.</li>
+<ol class="diagnostic-flow">
+<li>Identifique el síntoma y confirme cuándo se presenta.</li>
+<li>Inspeccione visualmente el dispositivo, el arnés y los accesorios, sin desconectar ni modificar circuitos durante esta primera revisión.</li>
+<li>Observe los indicadores del dispositivo y registre la información disponible.</li>
+<li>Consulte con el personal de monitoreo el estado del equipo y las pruebas remotas disponibles.</li>
+<li>Compare los resultados para determinar si existe evidencia de relación con el GPS o su instalación.</li>
+<li>Realice una intervención únicamente cuando la causa esté identificada y exista un procedimiento autorizado para el modelo del vehículo.</li>
 </ol>
 <h3>Fallas comunes: primera verificación</h3>
 <div class="table-wrap"><table><thead><tr><th>Falla reportada</th><th>Verificación inicial segura</th></tr></thead><tbody>
