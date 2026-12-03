@@ -4501,3 +4501,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Recuento: 1 referencia EPC en M3 y 1 en mockup; Check Engine permanece en el panel original; M7 conserva el ejemplo de testigo de motor. Alt EPC presentes; IDs duplicados 0; div balance M3 0; viewport/media query mockup presentes.
 - CSS productivo sin cambios (blob `3b86ddeac0e75a077b34548c65d5791f00c14799`). Code Review estático: 0 blocking, 0 non-blocking. No se añadió diagnóstico ni procedimiento.
 - QA navegador real pendiente. La nota indica que la presencia/interpretación depende del vehículo y remite al manual del fabricante.
+
+
+### MAN-SRC-011-P — revalidación estática de seguridad M2/M4/M7/M9 (2026-12-02)
+- Se releyeron los cuatro módulos en la rama de trabajo y se sincronizaron las referencias de línea con sus blobs actuales.
+- M2: la recomendación de conexiones directas en línea 294 permanece; los pines de audio aparecen en 77/129/135/166, sin gobernanza de privacidad. M4: mención general de micrófono/arnés en 34–40, sin política de audio.
+- M7: L200 2025 en 129–134; corte de motor de arranque «más seguro» en 153–155; motocicletas en 166–178; prueba invasiva en 355–358. Todo permanece sin modificar y sujeto a revisión OEM/técnica.
+- M9: factibilidad general en 33–41, sin lista específica de modelos.
+- Code Review de alcance: no se recomienda edición funcional sin fuente OEM. Se mantienen los bloqueos P0; no se realizaron pruebas eléctricas ni se declara validación técnica.
