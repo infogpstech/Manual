@@ -27,3 +27,8 @@ Restituir en M5 la figura comparativa de cable coaxial y fibra óptica que apare
 - Figura insertada después de la introducción y antes del texto «Cable Coaxial», con alt y pie.
 - Texto técnico y advertencias preservados. No se importan métodos de medición.
 - Pendiente QA Chromium y Pages.
+
+## Mockup y QA específico
+- Mockup M5 incluye el diagrama comparativo para inspección visual en los cuatro viewports.
+- QA Chromium comprueba la presencia, carga, alt y pie de figura tanto en mockup como en producción.
+- Respaldos: mockup 3c42a233004870e362c107d947f769629290f8e4; script 75b6b7705963fa01d8096a44435fb868f52ca783.

@@ -5235,3 +5235,9 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Respaldo M5: `4567cf12684361ed6737a382c11ee020ae505a16`.
 - No se modificaron párrafos técnicos ni advertencias. No se importaron pruebas de voltaje/probador incandescente.
 - Pendiente QA Chromium 360/390/768/1366, revisión visual de capturas y Pages.
+
+### Mockup M5 y QA específico — MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01
+- Se amplía mockup M5 con sección de identificación de cables y diagrama fuente para validar presentación editorial.
+- QA Chromium verifica el activo en mockup y producción: exactamente una imagen, carga, alt no vacío y figcaption.
+- Respaldos: mockup 3c42a233004870e362c107d947f769629290f8e4; QA 75b6b7705963fa01d8096a44435fb868f52ca783.
+- La primera ejecución del commit de producción se mantiene separada; la nueva ejecución tras el mockup/script confirmará la versión final.

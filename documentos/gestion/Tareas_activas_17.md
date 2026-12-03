@@ -22,3 +22,9 @@
 - La figura se inserta después del párrafo introductorio de identificación y antes de la descripción del cable coaxial; incluye alt descriptivo y pie.
 - Se conserva el texto, las advertencias y las imágenes previas de M5. No se incorporan métodos de medición ni criterios de voltaje de la fuente.
 - QA Chromium/Pages pendiente.
+
+### Mockup y QA específico MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01
+- Se amplía `documentos/gestion/mockups/mockup_editorial_m5.html` con una sección «Identificación de cables» que representa el diagrama, su alt y pie.
+- QA Chromium añade aserciones específicas para confirmar una única figura, carga real, alt y figcaption tanto en M5 productivo como en el mockup.
+- Respaldos: mockup `3c42a233004870e362c107d947f769629290f8e4`; script `75b6b7705963fa01d8096a44435fb868f52ca783`.
+- Pendiente ejecutar la nueva versión del workflow y revisar capturas M5 en móvil/escritorio.

@@ -1,12 +1,5 @@
 
 
-### MAN-CP-MAN-EDITORIAL-NOLEGAL-001 — norma editorial registrada
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- Se incorpora en `documentos/gestion/Normas_repositorio.md` una norma permanente: no introducir términos, obligaciones ni interpretaciones legales ausentes del manual o no solicitadas por el responsable.
-- Se distingue expresamente la ampliación técnica permitida: aclarar conceptos y procedimientos sin alterar los términos, alcance ni sentido original.
-- Criterio de micrófono: el técnico trata el servicio solo con el titular del vehículo/contrato o contratante indicado y no lo menciona a personas ajenas al contrato.
-- Aplicación: todas las futuras tareas de edición, revisión y ampliación de contenido.
-
 ### MAN-CP-MAN-PROCESS-FIDELITY-001 — norma de prevalencia de procesos
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - HEAD anterior a este registro: `aa131c93589edc8732c5ef51d1fd4a4702ed5f33`.
@@ -277,3 +270,11 @@
 - M5 incorpora figura con alt y pie; texto técnico/advertencias preservados.
 - QA Chromium y Pages pendientes.
 - Próximo: ejecutar workflow visual, inspeccionar M5 en 360/390/768/1366 y corregir incidencias reales.
+
+### MAN-CP-MAN-UX-AUD-128-M5-MOCKUP-QA
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit productivo inicial: 708a80b1c80b12c096aa446690338fdb9e354862.
+- Se amplía mockup M5 con diagrama comparativo coaxial/fibra y QA Chromium específico para imagen, alt y pie tanto en mockup como en producción.
+- Respaldos mockup/script: 3c42a233004870e362c107d947f769629290f8e4 / 75b6b7705963fa01d8096a44435fb868f52ca783.
+- La primera ejecución QA del commit productivo está en curso; la nueva ejecución tras este commit validará la versión completa.
+- Próximo: ejecutar workflow y revisar capturas M5 390/1366, reporte y Pages.

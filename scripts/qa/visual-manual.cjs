@@ -30,6 +30,11 @@ const results=[]; const failures=[];
      if(metrics.horizontalOverflow)failures.push(file+'/'+vp.name+': overflow horizontal '+metrics.documentWidth+'>'+metrics.viewportWidth);
      if(metrics.brokenImages.length)failures.push(file+'/'+vp.name+': '+metrics.brokenImages.length+' imágenes rotas');
      if(metrics.missingAlt.length)failures.push(file+'/'+vp.name+': '+metrics.missingAlt.length+' imágenes sin alt');
+     if(file==='mockup_editorial_m5.html'){
+      const diagram=page.locator('img[src*="m5_cable_coaxial_fibra_optica.webp"]');
+      if(await diagram.count()!==1)failures.push(file+'/'+vp.name+': falta el diagrama coaxial/fibra');
+      else if(!await diagram.evaluate(img=>img.complete&&img.naturalWidth>0&&!!img.alt.trim()&&!!img.closest('figure')?.querySelector('figcaption')))failures.push(file+'/'+vp.name+': diagrama coaxial/fibra no carga o carece de alt/pie');
+     }
      if(file==='mockup_editorial_m3.html'){
       if(metrics.imageCount!==36)failures.push(file+'/'+vp.name+': se esperaban 36 imágenes fuente, hay '+metrics.imageCount);
       if(metrics.warningBoxes.length!==3)failures.push(file+'/'+vp.name+': se esperaban 3 avisos, hay '+metrics.warningBoxes.length);
@@ -87,6 +92,11 @@ const results=[]; const failures=[];
      if(metrics.tables.some(t=>t.scrollable)&&!tableRegionFocused)failures.push('production M'+number+'/'+width+': región de tabla no recibe foco de teclado');
      if(number===8&&metrics.tables.length&& (metrics.tables[0].rowCount!==8||metrics.tables[0].columnCount!==2))failures.push('production M8/'+width+': la tabla de fallas debe conservar 8 filas y 2 columnas');
      if(number===10&&metrics.tables.length&& (metrics.tables[0].rowCount!==4||metrics.tables[0].columnCount!==2))failures.push('production M10/'+width+': la tabla de versiones debe conservar 4 filas y 2 columnas');
+     if(number===5){
+      const diagram=page.locator('img[src*="m5_cable_coaxial_fibra_optica.webp"]');
+      if(await diagram.count()!==1)failures.push('production M5/'+width+': falta el diagrama coaxial/fibra');
+      else if(!await diagram.evaluate(img=>img.complete&&img.naturalWidth>0&&!!img.alt.trim()&&!!img.closest('figure')?.querySelector('figcaption')))failures.push('production M5/'+width+': diagrama coaxial/fibra no carga o carece de alt/pie');
+     }
      if(status!==200)failures.push('production M'+number+'/'+width+': HTTP '+status);
      if(metrics.horizontalOverflow)failures.push('production M'+number+'/'+width+': overflow '+metrics.documentWidth+'>'+metrics.viewportWidth);
      if(metrics.brokenImages.length)failures.push('production M'+number+'/'+width+': '+metrics.brokenImages.length+' imágenes rotas');
