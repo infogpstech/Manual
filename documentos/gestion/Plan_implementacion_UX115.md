@@ -105,3 +105,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Parte VII: cobertura M4/M6/M8/M10 identificada; consumo parasitario y pinouts no verificados permanecen bloqueados.
 - QA commit `551c8ba9`: responsive 63/63, navegación 105/105, axe 0 violaciones/0 críticas (REVIEW por incomplete M7/M10), Pages SUCCESS.
 - El registro activo continúa en `Tareas_activas_13.md`; checkpoint actual conserva 30 entradas y las anteriores se archivan en `checkpoint_historico.md`.
+
+## QA de M2 y continuidad — 2026-12-03
+- QA del commit `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`: workflow `47036520778` SUCCESS en los tres jobs (axe-core, navegación/teclado y responsive).
+- M2: axe en 390/1366 px, HTTP 200, cero violaciones y cero incomplete. Captura M2/390 inspeccionada sin overflow horizontal observado.
+- El reporte global conserva estado REVIEW por iframes de vídeo externos de M7 y un incomplete M10. No cerrar la revisión global de accesibilidad por este resultado.
+- El QA automatizado no sustituye pruebas reales de audio ni valida pinouts/compatibilidad OEM.
+- Siguiente fase: clasificación contextual de Parte VI (106 candidatos) y Parte VII (665 candidatos); preservar los procesos del manual y las normas editoriales vigentes.
