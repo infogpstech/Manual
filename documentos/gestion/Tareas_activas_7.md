@@ -891,3 +891,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Conteos img: M1 1, M2 18, M3 34, M4 16, M5 32, M6 2, M7 11, M8 1, M9 1, M10 0.
 - Verificaciones especiales: EPC M3 1; lock/unlock M7 1/1; WebP compuesto 0; flujo M8 6 pasos; flujo M9 5 pasos; CSS braces balance 0; regla compartida de flujo 1.
 - QA estática PASS. No equivale a validación HTML5 ni a QA visual/teclado/lector de pantalla en navegador.
+
+
+### MAN-UX-IMG-LOCK-001 — extensión de referencias en M3/M4 (2026-12-02)
+- **Aclaración de uso:** los iconos lock/unlock son referencias visuales de los botones del control remoto del vehículo. Se aplican en las filas o listas que describen cierre/apertura de seguros y en la guía visual del control remoto.
+- **M3:** la imagen `m1_inspeccion_de_vehiculo_15.png` muestra el control remoto junto a otros controles; añadir una leyenda con lock=cierre y unlock=apertura.
+- **M4:** añadir lock y unlock a las filas de verificación posterior a la instalación para bloqueo y apertura de seguros.
+- **Límite técnico:** no asociar automáticamente estos botones a bomba de combustible o línea de ignición. Solo aplicar esas referencias si una instrucción específica del vehículo/documentación OEM confirma que el botón activa esa función. No generalizar ni crear procedimientos nuevos.
+- **Respaldos:** M3 `cf730edcf6e64b3eb1be68512ab4933a6b7ee18c`; mockup M3 `9942bd4b213ba0306c6c8a728649cc9dddc3f9c7`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; mockup M4 `6dc7b8e163a741441abf2892ae836560b9a0c9c2`. CSS productivo conserva `.remote-control-icon`.
+- **Estado:** alcance complementario auditado; implementación puntual pendiente.
