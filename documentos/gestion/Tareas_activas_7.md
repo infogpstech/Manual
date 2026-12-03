@@ -900,3 +900,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Límite técnico:** no asociar automáticamente estos botones a bomba de combustible o línea de ignición. Solo aplicar esas referencias si una instrucción específica del vehículo/documentación OEM confirma que el botón activa esa función. No generalizar ni crear procedimientos nuevos.
 - **Respaldos:** M3 `cf730edcf6e64b3eb1be68512ab4933a6b7ee18c`; mockup M3 `9942bd4b213ba0306c6c8a728649cc9dddc3f9c7`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; mockup M4 `6dc7b8e163a741441abf2892ae836560b9a0c9c2`. CSS productivo conserva `.remote-control-icon`.
 - **Estado:** alcance complementario auditado; implementación puntual pendiente.
+
+
+### Resultado MAN-UX-IMG-LOCK-001 — referencias en M3/M4 (2026-12-02)
+- M3: se añadió una leyenda bajo la imagen de controles del vehículo, con lock=cierre de seguros y unlock=apertura de seguros.
+- M4: los iconos se añadieron a las filas de verificación posterior para bloqueo y apertura de seguros.
+- Mockups M3/M4 alineados. Comparación inversa exacta en los cuatro archivos; conteos 1 lock/1 unlock por módulo; 0 IDs duplicados; div balanceados; CSS productivo sin cambios.
+- Code Review estático: 0 bloqueantes y 0 no bloqueantes.
+- Límite: los iconos no se asignan genéricamente a bomba de combustible o ignición. Si un vehículo activa esas funciones al pulsar el control, debe existir un procedimiento específico y validación OEM antes de incluirlo.
+- QA visual en navegador pendiente.
