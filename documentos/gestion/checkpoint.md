@@ -463,3 +463,13 @@
 - Se conserva `fuentes-extraidas` y se añade `fuentes-texto-trazabilidad` para TXT/TSV.
 - Backup workflow: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b; nuevo blob 52476c81308b1f460aefac23f302eb1448edabe4.
 - Acciones pendientes: ejecutar y revisar extracción de Dashcam JC371/GPS Tracker ST; comprobar que M3/M5/M7 permanecen sin cambios duplicados.
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-RETRY-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio de corrección: effe125a93b40374bca900df3a5117b76b4bb845.
+- Run 47127959034: extracción DOCX/PDF y mapa/inventario completados (296 referencias DOCX; 645 filas de inventario; 0 errores); falla el integrador image16/image17 antes de publicar artefactos.
+- Auditoría: scripts/integrar_infografia_m3.py blob 7665a85d91621a108dc42854449b86d27defd14b. La comparación CSS inversa deja RULE16 al retirar solo RULE17; además, M3 ya contiene las dos inserciones exactas y CSS contiene cada selector una sola vez con regla funcional.
+- M3 blob e445333b34cfc45a1f748b9c9d60444e18684ef9; CSS blob a7076183714c802902c3f299ed63e776a26b400f; assets image16/image17 existentes (blobs 1d18362f106989747527ef2bc2da527ad0391a1b / c3e71059d3939709c47431ac5ae56ef46aa4db50).
+- Acción: corregir solo la detección de idempotencia/comparación del integrador; no duplicar selectores ni alterar M3/CSS/assets si ya cumplen.
+- Próximo: ejecutar Code Review, repetir Actions, verificar ambos artefactos y confirmar cero cambios productivos/commits duplicados. main intacta.
+

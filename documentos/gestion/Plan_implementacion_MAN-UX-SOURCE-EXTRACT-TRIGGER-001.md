@@ -24,3 +24,11 @@ Los documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GP
 - Se conserva el artefacto completo `fuentes-extraidas` y se agrega `fuentes-texto-trazabilidad` con TXT/TSV.
 - Backup workflow: 9ae4722228b0f88e2a257ccbb61dd721c211e51b; nuevo blob 52476c81308b1f460aefac23f302eb1448edabe4.
 - Ejecutar Actions; revisar los dos manuales nuevos y comprobar que integradores no generen cambios duplicados.
+
+## Auditoría de la primera ejecución y corrección iterativa — 2026-12-03
+- Run 47127959034: dependencias, extracción DOCX/PDF, mapa de imágenes e inventario terminaron correctamente. Se obtuvieron TXT de Dashcam JC371 Manual v2 y GPS Tracker ST; 296 referencias DOCX; 645 filas de inventario; 0 errores.
+- Bloqueo en el integrador image16/image17: las inserciones y assets ya existen; cada selector CSS está presente una vez, pero las declaraciones no son idénticas a las constantes RULE16/RULE17. La comparación inversa retira solo RULE17 y deja RULE16, causando falso positivo.
+- Respaldo exacto del integrador: blob 7665a85d91621a108dc42854449b86d27defd14b.
+- Corrección: ajustar idempotencia para aceptar el HTML exacto y selectores CSS únicos ya existentes; no anexar reglas duplicadas. En caso de cambios reales, comparar contra el original retirando exclusivamente todas las reglas añadidas por la ejecución.
+- No se modificó M3/CSS/assets durante el run fallido. Los artefactos no se publicaron porque set -e detuvo el workflow.
+- Repetir Actions y validar el resto de integradores, los dos artefactos y la ausencia de commits duplicados.

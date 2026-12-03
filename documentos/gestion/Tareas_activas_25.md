@@ -22,3 +22,13 @@ Base protegida: main (NO MODIFICAR).
 - Se conserva `fuentes-extraidas` y se añade `fuentes-texto-trazabilidad` con `extraccion/*.txt` y `extraccion/*.tsv`.
 - Backup workflow anterior: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b. Nuevo blob: 52476c81308b1f460aefac23f302eb1448edabe4.
 - La ejecución del workflow y la comprobación de idempotencia quedan pendientes.
+
+### Incidencia de QA — 2026-12-03
+- Estado: EN CORRECCIÓN; extracción correcta, workflow bloqueado por falso negativo del integrador.
+- Run: 47127959034. DOCX/PDF, mapeo e inventario completados; 296 referencias DOCX, 645 filas, 0 errores. Artefactos no publicados por fallo posterior.
+- Hallazgo completo: documentos/gestion/Auditoria_MAN-UX-SOURCE-EXTRACT-TRIGGER-001.md.
+- Respaldo del integrador: blob 7665a85d91621a108dc42854449b86d27defd14b.
+- M3 ya contiene inserciones exactas de image16/image17; CSS tiene cada selector una vez y ambos assets existen. La comparación inversa del script retira RULE17 pero no RULE16; la condición de idempotencia no reconoce las reglas CSS existentes.
+- Corregir detección de estado existente y comparación de cambios CSS sin duplicar reglas. No modificar contenido productivo si supera la verificación.
+- Repetir workflow y comprobar artefactos completos y TXT/TSV; revisar que los integradores no generen commits duplicados.
+
