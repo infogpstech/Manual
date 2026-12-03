@@ -2557,3 +2557,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
 - Tarea de brechas visuales avanza: M8 y M9 tienen flujos HTML/CSS; M6 conserva figura; otras brechas siguen abiertas.
 - Commit: `eee2edbb7287d7c7a077460089bc7382c670c2e4`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
+- Auditoría M8 actualizada con comparaciones inversas y QA estática sin bloqueantes.
+- Commit: `89571690f82032316e6358a2e20abdc7990f62c2`.
