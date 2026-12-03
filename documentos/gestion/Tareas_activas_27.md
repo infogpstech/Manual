@@ -181,3 +181,10 @@ Fecha: 2026-12-03.
 - M7 §7.5 ya contiene los criterios generales de seguridad y detención. No importar pasos de corte de bomba, Push Start, señal positiva/negativa, relay o CDI como procedimientos universales.
 - Los ejemplos por modelo (p. ej. ZNA Rich 6/Rich 7) requieren diagrama, año, variante y validación técnica antes de publicación.
 - No se modificó contenido productivo en esta auditoría.
+
+
+## MAN-WORD-MIGRATION-002 — lote 2D: desarmadores y clips de presión
+- **Estado:** implementado; QA pendiente.
+- Auditoría: `Auditoria_MAN-WORD-MIGRATION-002-BATCH-02D.md`.
+- M5 §5.1 aclara que los desarmadores planos se usan solo cuando el diseño lo permite y que los clips de presión deben liberarse con herramientas plásticas; se actualiza la identificación de clips ocultos.
+- Respaldo exacto M5: blob no versionado `f420377cf4962b0d22358b8f4df87c23e12fad28`.

@@ -1,13 +1,3 @@
-### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-ACCESSIBLE-LABELS
-- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit padre: c1cd9d7eb3fa06c334d2e9162113a1b23dcee69f.
-- QA run 47166943252: responsive 67/67 PASS; navegación/teclado 115/115 PASS; GitHub Pages SUCCESS.
-- Axe-core: 10 violaciones moderadas `landmark-unique` en M2, M3, M4, M5 y M7 (dos viewports por módulo), por reutilizar el mismo `aria-label` en varias regiones `.image-sequence`. Sin hallazgos críticos/serios. Los casos `incomplete` de contraste se conservan para revisión manual.
-- Cambio: `image-layout.js` genera nombres accesibles descriptivos y únicos por grupo, usando el acordeón/encabezado contextual y un consecutivo por página. QA responsive verifica que los nombres existan y no se repitan.
-- Próximo: ejecutar de nuevo axe, responsive y navegación; inspeccionar capturas e incomplete. No cerrar hasta axe sin violaciones y Pages SUCCESS. main intacta.
-
-- Ajuste de revisión estática: se corrige el escape de la expresión regular usada para normalizar el texto de contexto de los `aria-label`; debe colapsar espacios en blanco reales (`/\s+/g`). La validación automatizada queda pendiente.
-
-
 ### Activación QA — nombres accesibles únicos
 - El commit de corrección `897cdbe00b2bf0e704af90efba37e9d5e26ec356` añade nombres contextuales únicos para regiones `.image-sequence`; `6228209917e5c84649ec90e18c1f178b8b250603` corrige el normalizador de espacios.
 - Se prepara un push en el script de QA para activar las suites Chromium, navegación y axe sobre esos cambios. Esperar resultados del run nuevo y revisar capturas/incomplete.
@@ -273,3 +263,9 @@
 - Auditoría de Partes V–VI frente a M7 §7.5: los pasos de corte Push Start, bomba de combustible, señal positiva/negativa, relé y CDI dependen de modelo/arquitectura y no deben publicarse como procedimientos generales.
 - M7 ya contiene las restricciones y condiciones para detener la intervención. Se conserva sin cambios.
 - Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-PARTES-V-VI.md`, `Plan_MAN-WORD-MIGRATION-002-PARTES-V-VI.md`.
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-02D — desarmadores
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Respaldo exacto M5: blob no versionado `f420377cf4962b0d22358b8f4df87c23e12fad28`.
+- Se aclara el uso de desarmadores planos y la preferencia por herramientas plásticas para liberar clips de presión; se identifican clips ocultos.
+- QA pendiente.

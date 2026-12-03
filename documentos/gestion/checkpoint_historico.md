@@ -6345,3 +6345,17 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 - El cambio funcional ya está aplicado; esta fase busca obtener ejecución real de Chromium, axe y navegación desde Actions. No marcar validación como PASS hasta leer sus resultados.
 
 - Commit de activación CI: a05c7a46a16ef92c830b50f29e6403ee5d6f8dbb (comentario explícito del contrato `imageSequences`; push diseñado para activar QA visual). Pendiente resultado Actions.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para conservar 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-ACCESSIBLE-LABELS
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit padre: c1cd9d7eb3fa06c334d2e9162113a1b23dcee69f.
+- QA run 47166943252: responsive 67/67 PASS; navegación/teclado 115/115 PASS; GitHub Pages SUCCESS.
+- Axe-core: 10 violaciones moderadas `landmark-unique` en M2, M3, M4, M5 y M7 (dos viewports por módulo), por reutilizar el mismo `aria-label` en varias regiones `.image-sequence`. Sin hallazgos críticos/serios. Los casos `incomplete` de contraste se conservan para revisión manual.
+- Cambio: `image-layout.js` genera nombres accesibles descriptivos y únicos por grupo, usando el acordeón/encabezado contextual y un consecutivo por página. QA responsive verifica que los nombres existan y no se repitan.
+- Próximo: ejecutar de nuevo axe, responsive y navegación; inspeccionar capturas e incomplete. No cerrar hasta axe sin violaciones y Pages SUCCESS. main intacta.
+
+- Ajuste de revisión estática: se corrige el escape de la expresión regular usada para normalizar el texto de contexto de los `aria-label`; debe colapsar espacios en blanco reales (`/\s+/g`). La validación automatizada queda pendiente.

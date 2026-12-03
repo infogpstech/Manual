@@ -1890,3 +1890,8 @@
 - M7 §7.5 conserva criterios generales y condiciones de detención.
 - Los pasos de corte de bomba, Push Start, señal positiva/negativa, relay y CDI quedan bloqueados para migración general hasta validación técnica por modelo.
 - Sin cambios productivos.
+
+
+## 2026-12-03 — MAN-WORD-MIGRATION-002 lote 2D
+- M5 «Desarmadores»: se aclara el uso del desarmador plano y se recomienda herramienta plástica para liberar clips de presión/ocultos.
+- Respaldo: blob no versionado `f420377cf4962b0d22358b8f4df87c23e12fad28`. QA pendiente.

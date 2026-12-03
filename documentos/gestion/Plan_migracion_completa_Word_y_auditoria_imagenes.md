@@ -152,3 +152,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Confirmar cobertura general de riesgos y condiciones de detención.
 - [x] Bloquear procedimientos de corte específicos para migración general hasta aprobación por modelo.
 - [ ] Continuar con bloques no condicionados por pinouts ni cortes específicos.
+
+
+## Lote 2D — desarmadores (2026-12-03)
+- [x] Comparar M5 §5.1 con Parte II.
+- [x] Aclarar que los desarmadores planos se usan solo cuando el diseño lo permite.
+- [x] Priorizar herramientas plásticas para liberar clips de presión y actualizar la identificación de clips ocultos.
+- [ ] Code Review y QA.
