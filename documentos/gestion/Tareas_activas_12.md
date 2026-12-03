@@ -96,3 +96,9 @@
 - Se elimina el fondo oscuro, padding y radio de borde de las reglas base y override de `.remote-control-icon`; se conserva tamaño máximo de 24 px y alineación inline.
 - Se amplía el harness visual para comprobar dimensiones, fondo transparente, padding cero y ausencia de marco en todas las referencias M1–M10.
 - Los PNG fuente no se modifican. Pendiente confirmar contraste y lectura visual en capturas reales de M3/M7.
+
+
+### MAN-UX110/111 — ajuste de límites y QA (2026-12-03)
+- Se corrige la segunda regla de `.img-formato-orden-trabajo` para que ambos medios de recepción usen límites iguales: max-width 680px y max-height 900px.
+- El harness compara ahora ambos valores calculados, no solo max-width.
+- Pendiente QA Chromium del commit actualizado.

@@ -100,3 +100,8 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Reglas base y override de `.remote-control-icon` pasan a fondo transparente, padding 0 y border-radius 0; se mantiene altura 24px y ancho máximo 24px.
 - QA visual comprueba estilo calculado y dimensiones en todos los módulos.
 - Estado: implementación lista; pendiente workflow Chromium y revisión visual de capturas.
+
+
+### Ajuste de equivalencia de tamaño — 2026-12-03
+- Se detectó durante revisión de diff que la regla específica de formato de orden conservaba max-height 1100px. Se normaliza a 900px, igual que la infografía de recepción.
+- La prueba compara max-width y max-height calculados para ambos recursos.

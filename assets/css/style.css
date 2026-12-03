@@ -152,8 +152,8 @@
 .img-container.img-formato-orden-trabajo img{
  height:auto;
  width:auto;
- max-width:min(100%,760px);
- max-height:min(82vh,1100px);
+ max-width:min(100%,680px);
+ max-height:min(82vh,900px);
  object-fit:contain
 }
 .img-container.img-procedimiento-recepcion img{

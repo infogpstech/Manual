@@ -2942,3 +2942,8 @@
 - Respaldo CSS `45e781867c0aec2d9f73214fcaaad17c831d0ce1`; QA `a1c13fdff9553297c956f25a99082a2ece73c6cb`.
 - MAN-UX112: eliminado fondo oscuro/padding/radio de los PNG Lock/Unlock mediante CSS; se conserva 24px inline. Harness verifica transparencia y tamaño. PNG originales intactos.
 - QA Chromium y revisión visual pendientes.
+
+
+### MAN-CP-MAN-UX110-111-SIZE-REVIEW
+- Revisión del diff detectó que el override final del formulario aún fijaba max-height 1100px. Corregido a 900px para igualar la infografía de recepción; QA ahora compara ambos límites.
+- Pendiente repetir workflow con el HEAD actualizado.

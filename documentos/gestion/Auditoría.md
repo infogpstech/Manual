@@ -4852,3 +4852,8 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Se eliminan `background:#3f454b`, `padding:2px` y `border-radius:3px` tanto de la regla base como del override específico en `.img-container`. Se fijan valores transparent/0 para evitar herencia.
 - No se modifican los dos PNG ni el texto de M3/M7. La prueba automatizada ahora falla si detecta fondo opaco, padding o radio aplicado.
 - Pendiente inspección visual en capturas de M3/M7 y PASS del workflow.
+
+
+### Revisión de diff MAN-UX110/111 — ajuste preventivo
+- Code Review detectó una regla posterior que mantenía `max-height:1100px` para el formulario, aunque el bloque inicial se había normalizado. Se corrige a `min(82vh,900px)`.
+- Se amplía la aserción para comparar ambos límites calculados. No hubo cambios adicionales de contenido.
