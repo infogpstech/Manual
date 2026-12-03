@@ -5265,3 +5265,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - No se cambia contenido, min-width, colores, contraste, wrappers ni accesibilidad de teclado.
 - Respaldos exactos registrados en checkpoint MAN-CP-MAN-UX114-117-TABLE-SCROLL-HINT-START.
 - QA pendiente.
+
+
+### Cierre MAN-UX114/117-TABLE-SCROLL-HINT — 2026-12-03
+- Se añadió «Desliza horizontalmente para ver todas las columnas.» bajo la tabla de fallas M8 8.1.2 y la tabla de versiones M10 10.5.
+- La pista se muestra solo hasta 700 px; en escritorio permanece oculta.
+- Se replicó en mockups M8/M10.
+- QA run 47111390734 SUCCESS: 67/67 ejecuciones, 0 incidencias; navegación 105/105; axe 0 violaciones; Pages run 47111388237 SUCCESS.
+- Capturas móvil de M8/M10 inspeccionadas; la pista queda debajo de la tabla, alineada a la derecha, sin superposición ni overflow.
+- Se conserva scroll horizontal, contraste y foco de teclado.

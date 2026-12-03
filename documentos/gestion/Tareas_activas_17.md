@@ -34,3 +34,9 @@ Rama base protegida: `main` (NO MODIFICAR).
 - Las capturas de producción Chromium 47109886548 muestran scroll horizontal correcto, pero sin pista visual para indicar al usuario que puede deslizar.
 - Se inicia ajuste de UX: pista textual bajo ambas tablas, visible solo en móvil, replicada en mockups.
 - QA comprobará visibilidad en 390 px y ocultamiento en 1366 px. No se altera el patrón accesible ni el contenido.
+
+
+### Cierre de ajuste de tablas M8/M10
+- MAN-UX114/117-TABLE-SCROLL-HINT completada con run 47111390734 SUCCESS (67/67; 0 incidencias).
+- Se inspeccionaron capturas M8/M10 móvil y escritorio: pista visible en móvil y oculta en escritorio, sin superposiciones.
+- Se conserva la revisión visual global de M1–M10; los incomplete axe de M7/M8/M10 siguen documentados con su análisis.

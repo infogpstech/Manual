@@ -1,15 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-M4-MONITORING-START
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- HEAD verificado al inicio: `ad152f5668f1a3a9fd065d48b3d72336ad4c8f0e`.
-- Se continúa MAN-UX115 sin reiniciar fases previas. La implementación M6 6.6 y su QA (run 47093600136) permanecen aprobados.
-- Tarea atómica: MAN-UX115-M4-MONITORING-01, revisión de Parte VII bloques 203–227.
-- Auditoría: M3 ya registra datos de instalación y evidencia; M4 ya contiene pruebas manuales y evidencia fotográfica. Falta el flujo formal de remisión, recepción y confirmación con monitoreo.
-- Respaldo exacto de M4: `ff493182d81487365f6f6826bff366ae4ea37e48`.
-- Plan: añadir 4.4.6 con canal autorizado, datos mínimos, confirmación de recepción, coordinación de pruebas y registro de resultados/incidencias; sin duplicar pruebas manuales ni introducir métodos no aprobados.
-- Próximo: implementar, revisar diff y ejecutar Chromium/axe. No modificar `main`; lista Beta independiente no localizada.
-
 ### MAN-CP-MAN-UX115-M4-MONITORING-IMPLEMENTED
 - Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
 - Commit documental de inicio: a355a27f578022912ce0de1b8a43124be8b35c3a.
@@ -280,3 +270,12 @@
 - Se añade texto de ayuda debajo de ambas tablas en producción y mockups, visible solo en móvil; QA valida 390/1366.
 - No se cambia contenido, ancho, scroll, contraste ni navegación por teclado.
 - Ejecutar QA Chromium y revisar capturas.
+
+### MAN-CP-MAN-UX114-117-TABLE-SCROLL-HINT-CLOSED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit implementación/QA: 00ccd61b8a5c967931a6246a62ae12994a96fb6a.
+- QA Chromium run 47111390734 SUCCESS: 67 ejecuciones/0 incidencias; navegación/teclado 105/105 PASS; axe-core SUCCESS; Pages run 47111388237 SUCCESS.
+- M8/M10 producción y mockups: indicación visible a 360/390 px, oculta a 768/1366 px; sin overflow ni regresiones.
+- Capturas M8/M10 móvil inspeccionadas: texto bajo la tabla, alineado a la derecha, legible y sin superponer contenido.
+- Se mantiene scroll horizontal y foco accesible; no se modifica el contenido de las tablas ni el contraste.
+- Subtarea completada. Continuar inspección visual global M1–M10 MAN-UX114/117.

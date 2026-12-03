@@ -230,3 +230,10 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - M8 8.1.2 y M10 10.5 conservan scroll horizontal, pero no indican que se puede deslizar.
 - Añadir pista textual debajo de las tablas en producción y mockups, solo hasta 700 px.
 - Validar Chromium a 390/1366; conservar tabla desplazable y foco accesible.
+
+
+## Cierre MAN-UX114/117-TABLE-SCROLL-HINT
+- M8/M10 y mockups muestran una indicación de desplazamiento horizontal solo en móvil.
+- Chromium run 47111390734 SUCCESS: 67/67, 0 incidencias; navegación 105/105; axe sin violaciones; Pages SUCCESS.
+- Capturas móviles revisadas; no se observan solapamientos ni overflow.
+- La revisión global M1–M10 continúa.

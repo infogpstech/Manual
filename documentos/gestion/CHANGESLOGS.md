@@ -1596,3 +1596,5 @@
 | 2026-12-03 | scripts/qa/accessibility-manual.cjs, documentos/gestion/Tareas_activas_18.md | MAN-UX114/117-AXE-TABLE-CONTRAST | Chromium confirma contraste 13.57:1 mínimo en 18 celdas M8 y 10 M10 a 390/1366; axe incomplete se conserva documentado, sin cambios productivos. |
 
 | 2026-12-03 | modulos/modulo8.html, modulos/modulo10.html, assets/css/style.css, documentos/gestion/mockups/mockup_editorial_m8.html, documentos/gestion/mockups/mockup_editorial_m10.html | MAN-UX114/117-TABLE-SCROLL-HINT | Se añade pista de desplazamiento horizontal en móvil y aserciones Chromium para producción/mockups. |
+
+| 2026-12-03 | modulos/modulo8.html, modulos/modulo10.html, assets/css/style.css, mockups M8/M10, scripts/qa/visual-manual.cjs | MAN-UX114/117-TABLE-SCROLL-HINT | Cierre: pista móvil de desplazamiento visible en M8/M10; QA 67/67 PASS, navegación 105/105 PASS, Pages SUCCESS. |

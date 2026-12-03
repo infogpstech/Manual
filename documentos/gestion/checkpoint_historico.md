@@ -5525,3 +5525,16 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - No importar pruebas incandescentes, asignaciones de colores/pines ni comandos de bloqueo/apagado remoto sin documentación OEM exacta y procedimiento autorizado.
 - M6 6.6 queda verificado. MAN-UX115 continúa abierta; pendientes bloques de documentación/monitoreo 203–227, rangos restantes de VI/VII y las demás partes.
 - Rama de trabajo HEAD documental verificado después de registrar los resultados; `main` no se modificó.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-M4-MONITORING-START
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD verificado al inicio: `ad152f5668f1a3a9fd065d48b3d72336ad4c8f0e`.
+- Se continúa MAN-UX115 sin reiniciar fases previas. La implementación M6 6.6 y su QA (run 47093600136) permanecen aprobados.
+- Tarea atómica: MAN-UX115-M4-MONITORING-01, revisión de Parte VII bloques 203–227.
+- Auditoría: M3 ya registra datos de instalación y evidencia; M4 ya contiene pruebas manuales y evidencia fotográfica. Falta el flujo formal de remisión, recepción y confirmación con monitoreo.
+- Respaldo exacto de M4: `ff493182d81487365f6f6826bff366ae4ea37e48`.
+- Plan: añadir 4.4.6 con canal autorizado, datos mínimos, confirmación de recepción, coordinación de pruebas y registro de resultados/incidencias; sin duplicar pruebas manuales ni introducir métodos no aprobados.
+- Próximo: implementar, revisar diff y ejecutar Chromium/axe. No modificar `main`; lista Beta independiente no localizada.
