@@ -907,3 +907,9 @@
 - Respaldo exacto previo: blob no versionado `f6560e1978748031d5b281462180d6c62a2cab0d`.
 - Cambio: cobertura escritorio M1–M11 y pruebas Beta específicas de visualización PDF, enlaces a páginas correctas, carga y overflow móvil/escritorio.
 - Pendiente: ejecución manual en Beta desplegada. No se declara realizada.
+
+
+### MAN-CP-MAN-QA-RESPONSIVE-M3-M11-001 — segunda iteración PDF
+- Run `47196707030`, artefacto `qa-visual-manual-99`: 69 ejecuciones, solo dos fallos PDF M11 en 390/1366; las correcciones de M3 pasan. Causa: dos listeners adicionales en la suite productiva/presentaciones no compartían el filtro aplicado al listener inicial.
+- Respaldo exacto del script previo a la segunda corrección: blob `85c81927a0aa2598aca749bedaa725e123aee81c` no versionado.
+- Se corrigen ambos listeners; el control de respuestas HTTP >=400 se conserva. Navegación y axe SUCCESS. Pendiente nuevo Actions y revisión de capturas.

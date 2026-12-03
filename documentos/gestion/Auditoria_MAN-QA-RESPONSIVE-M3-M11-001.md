@@ -15,3 +15,10 @@ El informe confirma que las otras 63 ejecuciones no reportan overflow horizontal
 
 ## Impacto y alcance
 Son dos expectativas de prueba M3 desactualizadas y un filtro de telemetría incompleto para el visor PDF. No se ha identificado defecto productivo en estos hallazgos. No modificar HTML, CSS, imágenes ni contenido técnico. No ocultar errores HTTP ni fallos reales de red.
+
+
+## Addendum — filtro en listeners por página
+- Revisión del run `47196707030`, artefacto `qa-visual-manual-99` ID `15770507675`: la altura de la composición M3 y el conteo de seis pasos quedaron corregidos; persistieron solo dos incidencias, M11/390 y M11/1366, ambas `GPS%20Tracker%20ST.pdf: net::ERR_ABORTED`.
+- Causa raíz: el primer ajuste modificó el listener inicial, pero el QA de módulos M1–M11 crea un listener independiente en la línea 86 y otro en la revisión de presentaciones (línea 172). Esos listeners aún registraban todos los `requestfailed` sin aplicar el filtro de PDF.
+- Respaldo exacto del script antes de este segundo ajuste: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`.
+- Corrección delimitada: aplicar el mismo filtro de URL decodificada y `ERR_ABORTED` a los dos listeners por página. El listener `response` continúa bloqueando respuestas PDF HTTP >=400.

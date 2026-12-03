@@ -20,3 +20,11 @@ Corregir exclusivamente las tres discrepancias detectadas en el QA Chromium run 
 
 ## Límites
 No modificar M3/M11 productivos, CSS, imágenes ni texto técnico. No tocar `main`.
+
+
+## Iteración 2 — listener de módulos y presentaciones
+- [x] Diagnosticar el run 47196707030 y el artefacto qa-visual-manual-99: quedan solo dos abortos PDF M11.
+- [x] Identificar listeners independientes en las pruebas productivas y de presentaciones que no usaban el filtro del listener inicial.
+- [x] Respaldar el script actualizado: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`.
+- [x] Aplicar filtro equivalente a ambos listeners; mantener fallos HTTP como bloqueantes.
+- [ ] Repetir Actions y revisar 69 ejecuciones y capturas.

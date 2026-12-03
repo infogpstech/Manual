@@ -1774,3 +1774,10 @@
 - Respaldo: blob no versionado `f6560e1978748031d5b281462180d6c62a2cab0d`.
 - Auditoría/plan: `documentos/gestion/Auditoria_MAN-BETA-TESTS-M11-001.md`, `documentos/gestion/Plan_MAN-BETA-TESTS-M11-001.md`.
 - Estado: lista actualizada; validación manual en Beta pendiente.
+
+
+## 2026-12-03 — MAN-QA-RESPONSIVE-M3-M11-001, iteración 2
+- Archivo: `scripts/qa/visual-manual.cjs`; listeners de fallos de red de páginas productivas y presentaciones.
+- Causa: dos listeners independientes no aplicaban la excepción de aborto esperado del visor PDF M11.
+- Cambio: normalización de URL y filtro exclusivo de `ERR_ABORTED` PDF en ambos listeners. Se mantiene la detección de respuestas HTTP >=400.
+- Respaldo: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`. QA pendiente.

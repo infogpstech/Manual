@@ -70,3 +70,10 @@ Fecha: 2026-12-03.
 - Se amplía cobertura escritorio de M1–M10 a M1–M11 y se incorporan pruebas de las vistas PDF fuente enlazadas desde M11.
 - Auditoría/plan: `Auditoria_MAN-BETA-TESTS-M11-001.md` y `Plan_MAN-BETA-TESTS-M11-001.md`.
 - Respaldo exacto: blob no versionado `f6560e1978748031d5b281462180d6c62a2cab0d`.
+
+
+### MAN-QA-RESPONSIVE-M3-M11-001 — segunda corrección del filtro PDF
+- Run `47196707030`, artefacto `qa-visual-manual-99` ID `15770507675`: las dos aserciones M3 ya pasan; quedan dos fallos M11 por listeners adicionales de `requestfailed` en pruebas por página (módulos y presentaciones) que no aplicaban el filtro PDF.
+- Causa identificada en `scripts/qa/visual-manual.cjs`: listeners adicionales alrededor de líneas 86 y 172.
+- Respaldo previo: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`. Se aplica el mismo filtro decodificado a ambos listeners; respuestas HTTP >=400 siguen bloqueando.
+- Estado: corrección implementada; nuevo Actions pendiente. No cerrar hasta 69/69 PASS.
