@@ -36,7 +36,7 @@ const scans=[],fatal=[];
       return Array.from(document.querySelectorAll('.table-scroll .control-table th,.table-scroll .control-table td')).map(cell=>{const fg=parse(getComputedStyle(cell).color),bg=opaqueBackground(cell);if(!fg)return {text:(cell.innerText||'').trim(),ratio:0,foreground:getComputedStyle(cell).color,background:bg};const a=luminance(fg),b=luminance(bg);return {text:(cell.innerText||'').trim().slice(0,100),foreground:getComputedStyle(cell).color,background:'rgb('+bg.r+', '+bg.g+', '+bg.b+')',ratio:Number(((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)).toFixed(2))};});
      });
      if(target.name==='M8'||target.name==='M10'){
-      const expected=target.name==='M8'?18:10;
+      const expected=target.name==='M8'?44:10;
       if(tableContrastChecks.length!==expected)fatal.push(target.name+'/'+width+': celdas de tabla esperadas '+expected+', encontradas '+tableContrastChecks.length);
       const low=tableContrastChecks.filter(c=>c.ratio<4.5);
       if(low.length)fatal.push(target.name+'/'+width+': contraste de tabla inferior a 4.5:1 '+JSON.stringify(low));
