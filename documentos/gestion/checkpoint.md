@@ -2525,3 +2525,10 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
 - Changelog actualizado con el flujo visual de factibilidad M9 y su alcance estático.
 - Commit: `659b98badc7538834d400df1c69efab51b5dfa51`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-START
+- Se inicia la subtarea M8 §8.1.1: convertir la lista inicial de seis pasos no invasivos en flujo visual numerado, conservando el texto exacto.
+- Mockup M8 actual contiene cinco pasos resumidos; se alineará a los seis pasos productivos. No se alterará tabla de fallas ni lista de reclamos.
+- Respaldos: M8 `d25710dd172932ac0b31ee4191dd6be1df4e9213`; CSS `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup `86ef1022f7badb0a61bc1e652e52a705092c52d8`.
+- Commit de registro: `179205a39d8194f619a55f740be1d89e08c63383`.
