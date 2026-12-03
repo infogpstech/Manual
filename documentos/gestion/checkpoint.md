@@ -1,31 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-M2-QA-AND-PART-VI-VII-CONTINUATION
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- HEAD de inicio: `26e470ccdbac79bca51d468be221b8adfe69a5cc`.
-- QA M2 probado en commit `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`; workflow `47036520778` SUCCESS. Jobs axe-core, navegación/teclado y responsive SUCCESS.
-- M2 axe 390/1366: HTTP 200, 0 violaciones, 0 incomplete. Reporte global REVIEW por iframes externos M7 y un incomplete M10; no afecta el resultado aislado M2.
-- Captura M2/390 inspeccionada; sin overflow horizontal observado. No se ha probado el servicio de audio en un vehículo ni se certifica compatibilidad de hardware.
-- Se mantiene MAN-UX115 abierta. Próxima actividad: clasificación contextual de 106 candidatos de Parte VI y 665 de Parte VII, con contraste de la fuente y los módulos actuales.
-- Restricciones: MAN-UX-SAFETY-011 sigue bloqueada P0; no importar listas de vehículos, pinouts, cableado o métodos de corte sin evidencia OEM verificable. Aplicar MAN-EDITORIAL-NOLEGAL-001 y MAN-PROCESS-FIDELITY-001. No modificar `main`.
-
-### MAN-CP-MAN-UX115-PART-VI-VII-CONTEXT-TRIAGE-02
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- Artefacto fuente: `15683977547` (comparador Word→HTML). Filtro exacto por nombre de documento: Parte VI 121 bloques/106 candidatos; Parte VII 816 bloques/665 candidatos.
-- Parte VI: bloques 1–16 sobre corte CDI/bobina y listas de vehículos no aptos quedan BLOQUEADOS sin fuente OEM/variante exacta. Bloques 18–20 y 42–44 ya están cubiertos en M7 mediante separación ubicación GPS/bloqueo. No duplicar.
-- Parte VII: bloques 2, 6, 8, 10–15 sobre ubicación/ocultamiento del micrófono no se importan; se aplica la norma de comunicación exclusiva con titular/contratante indicada. Bloque 18 no autoriza afirmar bidireccionalidad del parlante sin verificación funcional por modelo.
-- Contradicción crítica: bloque 828 recomienda mantener la batería desconectada 24–48 h para repetir una medición. Se bloquea por contradecir el proceso del manual de no desconectar la batería. Aplicar norma de prevalencia de procesos; no recomendar conducir el vehículo para apagar testigos Honda.
-- No se modifica HTML productivo. Próximo: continuar clasificación por rangos de Parte VI/VII y contrastar M2/M4/M6/M7/M8/M10.
-
-### MAN-CP-MAN-UX115-PART-VII-BATTERY-PROCESS-AUDIT
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- Candidatos revisados: Parte VII bloques 662–829 (diagnóstico de descarga), 830–855 (consumo parasitario) y 894 (criterio de aislamiento/comparación).
-- Bloque 828, batería desconectada 24–48 h: BLOQUEADO por contradicción con el proceso del manual.
-- Bloques 830–855: BLOQUEADOS para importación hasta disponer de procedimiento OEM/experto; no universalizar valores mA ni métodos de conexión de multímetro.
-- Bloques 747–789 y 894: comparación de GPS conectado/desconectado no equivale a desconectar batería; requeriría procedimiento autorizado por vehículo/equipo, por lo que no se importa automáticamente.
-- Contraste actual: M4 línea 256 recomienda método de conexión que no requiera desconectar terminal de batería/chasis; M8 prohíbe pruebas genéricas de desconexión de batería y mediciones no autorizadas. No se detectó contradicción en esos pasajes.
-- No se modificó contenido productivo. Próximo: continuar la clasificación restante de Parte VI/VII y mantener MAN-UX115 abierta.
-
 ### MAN-CP-MAN-UX115-CONTEXTUAL-REVIEW-2
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - HEAD previo verificado: `3346983a6d0433f1c05d8eb3bbc7dcee03034521`.
@@ -287,3 +261,20 @@
 - Se respaldan ambos HTML y scripts/qa/visual-manual.cjs.
 - Se amplía QA Chromium para cargar ambas presentaciones a 390 y 1366 px, comprobar HTTP, cantidad de imágenes, carga real, alt y overflow; guardar capturas.
 - Beta posterior al despliegue no bloquea. Siguiente tras cierre: MAN-UX-AUD-040, revisar glosario M1 contra fuente legible antes de tocar definiciones o términos.
+
+### MAN-CP-MAN-UX-AUD-039-PRESENTATIONS-QA-CLOSED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit QA: 2de67d0895698333006003a573df17a57d08ffe1.
+- Run Chromium 47108360094 SUCCESS: 67 ejecuciones, 0 incidencias; responsive, axe-core y navegación/teclado SUCCESS.
+- Pages build/deploy run 47108357506 SUCCESS.
+- Presentaciones verificadas: Capacitación 11/11 imágenes cargadas; Plantilla 2/2; 0 imágenes rotas, 0 alt ausentes y sin overflow a 390/1366.
+- Artefacto visual 15719253558 inspeccionado; capturas móvil/escritorio revisadas.
+- Las 13 rutas ya estaban correctas en HEAD; no se alteró markup.
+- MAN-UX-AUD-039 COMPLETADA. Beta post-despliegue no bloquea.
+- Próximo: MAN-UX114/117, inspección visual comparativa de M1–M10 con artefactos Chromium; corregir solo incidencias confirmadas.
+
+### MAN-CP-MAN-UX-AUD-040-STALE-REVIEW-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Se reabre el registro histórico de glosario M1 para verificar vigencia.
+- El M1 actual no contiene acordeón/heading «Glosario de Términos y Conceptos Claves» ni entrada con la errata «aLTErnativo»; su estructura actual presenta Introducción, Presaberes, Fundamentos de Electrónica Vehicular y Conocimientos/Habilidades.
+- No se reintroduce un glosario ni se modifican definiciones sin fuente aprobada; el hallazgo puede quedar superseded si se confirma que no aplica a la versión actual.

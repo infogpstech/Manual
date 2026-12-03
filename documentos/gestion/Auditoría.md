@@ -1428,20 +1428,19 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 
 ### MAN-UX-AUD-039 — rutas de imágenes de presentaciones y regresión Chromium
 - **Archivos:** `presentaciones/Capacitacion_Tecnica_GPS.html` y `presentaciones/Plantilla.html`.
-- **Auditoría inicial:** detectó referencias `../images/...` que no correspondían al árbol del repositorio.
-- **Estado real en HEAD b212d4235b010193bb72d89ed4d2509634afdebf:** las 13 referencias actuales ya están normalizadas a `../assets/images/...` (11 en Capacitación y 2 en Plantilla); los 13 recursos corresponden a archivos versionados en `assets/images/`. No se modifica markup correcto ni se duplica la corrección.
-- **Brecha pendiente:** el harness Chromium visual no recorría las páginas de presentación; sus verificaciones eran estáticas y no garantizaban que las imágenes cargaran realmente en el navegador.
-- **Implementación de QA:** se añaden cuatro ejecuciones Chromium (ambas páginas a 390 y 1366 px), con aserciones de HTTP 200, conteo de imágenes, carga real, alt, ausencia de overflow y capturas.
-- **Respaldos previos:** script `dad535b12b4672b8d88db9e277ce090eee09a886`; Capacitación `1cfc54dba8a151dafc42237e0279484eb144a57b`; Plantilla `8bfaaee751c63066388a1f4360122c6e18380478`.
-- **Estado:** corrección de rutas ya presente; ampliación de QA implementada en esta rama. Workflow Chromium pendiente.
+- Las rutas de las 13 imágenes ya estaban corregidas a `../assets/images/` (11 en Capacitación, 2 en Plantilla); los 13 recursos existen en `assets/images/`.
+- Se amplió `scripts/qa/visual-manual.cjs` con cuatro ejecuciones Chromium: ambas páginas a 390 y 1366 px; se validó HTTP 200, conteo esperado, carga real, alt y ausencia de overflow.
+- **QA:** run 47108360094 SUCCESS, 67 ejecuciones/0 fallos; axe-core y navegación/teclado SUCCESS. Pages run 47108357506 SUCCESS.
+- **Capturas:** artefacto 15719253558; páginas móviles y escritorio inspeccionadas. 11/11 y 2/2 imágenes cargadas, 0 rotas, 0 alt ausentes, sin overflow.
+- **Estado:** COMPLETADA. No se alteraron las rutas ni el contenido de las presentaciones.
 
-### MAN-UX-AUD-040 — inconsistencias de numeración y edición en glosario de M1
-- **Archivo:** `modulos/modulo1.html`, acordeón «3. Glosario de Términos y Conceptos Claves».
-- **Hallazgo:** los términos enumerados presentan un salto (15 ausente), número 17 repetido para «Pruebas manuales» y «Orden de Trabajo», además de discrepancias en numeración posterior; se observa «LBS» con errata de texto «aLTErnativo» en la definición y falta consistencia de formato/ordinal en entradas.
-- **Evidencia:** inspección estática del listado HTML en M1; no se realizó cotejo integral de esta lista con el DOCX fuente.
-- **Impacto:** dificulta consultar, referenciar y mantener el glosario y reduce la calidad editorial.
-- **Acción requerida:** corregir numeración consecutiva y erratas, revisar consistencia terminológica/formato contra fuente legible antes de implementar.
-- **Estado:** hallazgo editorial estático confirmado; pendiente. No se modificó HTML/CSS/JS.
+
+### MAN-UX-AUD-040 — glosario M1 (hallazgo histórico no aplicable a la versión actual)
+- La auditoría histórica describía saltos de numeración, número 17 duplicado y errata «aLTErnativo» en un acordeón de glosario.
+- Revisión del HTML actual `modulos/modulo1.html`: no existe el acordeón «3. Glosario de Términos y Conceptos Claves» ni una entrada «LBS» con esa errata. La estructura actual del módulo comprende Introducción/Presaberes, Fundamentos de Electrónica Vehicular y Conocimientos/Habilidades.
+- **Decisión:** hallazgo SUPERSEDED por la reorganización del M1. No se vuelve a introducir un glosario ni se reescriben definiciones sin una fuente vigente y aprobación editorial.
+- No se modificó HTML productivo.
+
 ### MAN-CP-UX-AUD-049 — consolidación de prioridades y dependencias
 - Fecha: 2026-12-01. Prioridades, dependencias, lotes y criterios de aceptación consolidados en `documentos/gestion/Consolidacion_prioridades_UX.md`.
 - P0 seguridad/exactitud; P1 fuentes y UX funcional; P2 editorial/recursos; P3 refinamiento visual.

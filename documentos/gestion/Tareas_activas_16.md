@@ -13,3 +13,13 @@ Rama base protegida: `main` (NO MODIFICAR).
 - No modificar contenido ni diseño de las presentaciones salvo que QA muestre una incidencia real.
 - Beta posterior al despliegue es seguimiento no bloqueante.
 - Siguiente después del cierre: MAN-UX-AUD-040, revisión del glosario M1 contra fuente legible antes de tocar definiciones o términos.
+
+
+### Cierre MAN-UX-AUD-039 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit de QA: 2de67d0895698333006003a573df17a57d08ffe1.
+- Chromium run 47108360094 SUCCESS: 67 ejecuciones, 0 incidencias; axe-core SUCCESS; navegación/teclado SUCCESS.
+- Pages build/deploy run 47108357506 SUCCESS.
+- Capacitación: 11/11 imágenes cargadas en 390/1366; Plantilla: 2/2. En ambas páginas: 0 imágenes rotas, 0 alt ausentes, sin overflow.
+- Artefacto 15719253558 y capturas móviles/escritorio inspeccionados. No se modificaron las rutas porque ya eran correctas.
+- Beta post-despliegue queda como seguimiento no bloqueante.

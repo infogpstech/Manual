@@ -1583,3 +1583,6 @@
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_16.md | MAN-UX-AUD-039 | Se amplía QA Chromium para las dos páginas de presentación (390/1366), validando 13 imágenes locales, carga, alt y overflow. Las rutas ya correctas no se alteran. |
 | 2026-12-03 | documentos/gestion/Tareas_activas_15.md, documentos/gestion/checkpoint.md, documentos/gestion/Consolidacion_prioridades_UX.md | MAN-UX-AUD-128 | Cierre M5 tras QA 47107004183 SUCCESS y revisión visual de capturas móvil/escritorio. |
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, presentaciones/Capacitacion_Tecnica_GPS.html, presentaciones/Plantilla.html | MAN-UX-AUD-039 | QA Chromium ampliado y aprobado: 67 ejecuciones/0 incidencias; 13/13 imágenes de presentación cargadas en móvil y escritorio; Pages SUCCESS. |
+| 2026-12-03 | documentos/gestion/Auditoría.md, documentos/gestion/Consolidacion_prioridades_UX.md | MAN-UX-AUD-040 | Hallazgo histórico del glosario clasificado SUPERSEDED: el M1 actual ya no contiene esa sección ni la errata descrita. |

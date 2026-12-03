@@ -202,3 +202,10 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - QA verifica overflow interno, no overflow de página, etiqueta/rol/tabindex y foco por teclado; compara estructura M8 8×2 y M10 4×2.
 - Respaldos M8/script: 4e960b9956eff66b37b9257403ce4f460553e5e0 / 54695a79c0673b87b06d9cfcb47038c7091bf7ed.
 - Pendiente ejecutar workflow Chromium, inspeccionar capturas M8 390/1366 y corregir cualquier incidencia real.
+
+
+## Cierre MAN-UX-AUD-039 y continuidad MAN-UX114/117 — 2026-12-03
+- MAN-UX-AUD-039: 13 rutas de imágenes ya correctas; harness amplió cobertura a ambas presentaciones en 390/1366.
+- QA run 47108360094 SUCCESS: 67 ejecuciones/0 fallos; presentaciones HTTP 200, 11/11 y 2/2 imágenes cargadas, 0 alt ausentes, 0 overflow.
+- Pages run 47108357506 SUCCESS.
+- Siguiente: inspección visual comparativa de capturas M1–M10 móvil/escritorio; Beta se mantiene como seguimiento posterior al despliegue.

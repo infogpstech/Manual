@@ -223,3 +223,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-AUD-128 recursos gráficos M5: COMPLETADA. Diagrama coaxial/fibra incorporado en producción y mockup; QA Chromium run 47107004183 SUCCESS, capturas móvil/escritorio inspeccionadas.
 - MAN-UX-AUD-039: las 13 rutas de imágenes de presentación ya apuntan a `../assets/images/`; se amplía el harness para comprobar carga real y responsive en Chromium. No cambiar las rutas si están correctas.
 - Beta de usuarios se mantiene como validación post-despliegue, no como dependencia de desarrollo.
+
+
+## Actualización de prioridades — 2026-12-03 (continuidad)
+- MAN-UX-AUD-039 presentaciones: COMPLETADA; QA Chromium 67/67, 0 fallos; las 13 imágenes locales cargan en 390/1366.
+- MAN-UX-AUD-040 glosario M1: SUPERSEDED; el acordeón y la errata descritos no existen en el M1 actual.
+- Siguiente prioridad activa: MAN-UX114/117 inspección visual comparativa M1–M10 con capturas reales de Chromium. Beta post-despliegue no bloquea.
