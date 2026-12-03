@@ -33,7 +33,7 @@ Fecha de registro: 2026-12-03.
 - Aceptación: módulo verificable contra fuente, imágenes pertinentes sin duplicados y referencias trazables.
 
 ## MAN-IMG-SIZE-ALIGN-001 — normalizar dimensiones de cuatro infografías
-- **Estado:** IMPLEMENTADA; QA Chromium responsive pendiente. Se unifican los límites de las cuatro infografías con el formulario de referencia, sin modificar los archivos raster.
+- **Estado:** COMPLETADA. Actions run 47138604866: M3 390/1366, las cuatro infografías cargan y comparten límites del formulario; proporciones y archivos raster intactos. QA responsive 67/67 PASS.
 - Igualar las dimensiones de presentación/archivo de las imágenes indicadas al tamaño de referencia `m1_inspeccion_de_vehiculo_5.png`, según se determine mediante inspección de metadatos y uso actual:
   - `m3_aseguramiento_area_trabajo.webp`
   - `m3_procedimiento_recepcion_vehiculo.webp`
@@ -42,13 +42,13 @@ Fecha de registro: 2026-12-03.
 - Preservar proporción, nitidez y contenido; no estirar ni recortar. Distinguir dimensiones nativas del archivo y dimensiones CSS renderizadas.
 
 ## MAN-IMG-FORM-REPLACE-001 — unificar formulario de orden de trabajo
-- **Estado:** IMPLEMENTADA; ajuste de aserción QA aplicado; repetir Chromium. Run 47137406802 detectó que el test incluía el ejemplo distinto image4 por compartir clase CSS; producción mantiene una única fuente WebP canónica. M3 §3.1.2 usa una sola presentación WebP canónica con enlace ampliado; se retira la segunda presentación duplicada. PNG antiguo conservado sin referencias M1–M10.
+- **Estado:** COMPLETADA. Run 47138604866 confirma una única imagen WebP canónica cargada, enlace ampliado visible y seguro; el PNG histórico no tiene referencias M1–M10 y se conserva. El test se ajustó para no confundir image4, que es otro ejemplo.
 - `m1_inspeccion_de_vehiculo_5.png` y `m3_formato_orden_trabajo_recepcion.webp` representan la misma imagen.
 - Sustituir la referencia/archivo de M1 por `m3_formato_orden_trabajo_recepcion.webp`, conservando las dimensiones actuales de presentación del recurso que ocupa el lugar de `m1_inspeccion_de_vehiculo_5.png`.
 - Mantener una sola fuente visual canónica; eliminar referencias duplicadas, no el archivo original hasta confirmar que no tiene otros consumidores. Actualizar alt si corresponde sin alterar el significado.
 
 ## MAN-IMG-HEIGHT-001 — igualar altura de dos imágenes
-- **Estado:** PRUEBA AUTOMATIZADA AÑADIDA; Chromium pendiente. Se exige altura exacta 120 px escritorio y 100 px móvil para las tres imágenes; no se agrega CSS redundante.
+- **Estado:** COMPLETADA. Run 47138604866 verifica las tres imágenes a 120 px escritorio y 100 px móvil; no se agregó CSS redundante.
 - Igualar la altura de:
   - `m3_giro_llave_y_testigos.webp`
   - `m1_inspeccion_de_vehiculo_7.png`
@@ -56,13 +56,13 @@ Fecha de registro: 2026-12-03.
 - Preservar proporciones; ajustar dimensiones de presentación o el archivo solo si la auditoría determina que es necesario.
 
 ## MAN-REMOTE-ICON-COPY-001 — retirar frase redundante de lock/unlock
-- **Estado:** IMPLEMENTADA; QA Chromium pendiente. Se elimina únicamente el párrafo redundante en M3 §3.1.7; iconos y menciones operativas de M4/M7 permanecen.
+- **Estado:** COMPLETADA. Run 47138604866 confirma 0 apariciones del párrafo redundante en M3; M4/M7 conservan sus referencias operativas lock/unlock.
 - Retirar exclusivamente la frase: «Referencia del control remoto: cierre de seguros Icono del botón de cierre de seguros (lock) y apertura de seguros Icono del botón de apertura de seguros (unlock).»
 - No modificar las demás frases, instrucciones, iconos ni referencias donde aparezcan lock/unlock.
 - Aceptación: búsqueda textual y diff que demuestren la eliminación de esa frase exacta y preservación de las demás menciones.
 
 ## MAN-IMG-PAIR-001 — alinear imágenes 21 y 22 en horizontal
-- **Estado:** IMPLEMENTADA; QA Chromium pendiente. M3 §3.1.8.1 envuelve ambas imágenes en una región horizontal accesible con scroll interno móvil; altura de 260 px preservada.
+- **Estado:** IMPLEMENTADA; QA base PASS y mejora de indicación móvil pendiente. Run 47138604866 confirma fila horizontal, scroll interno (812 px de contenido en 308 px visibles), 2 imágenes cargadas y 260 px de alto; se añade ahora un aviso visual para descubrir el desplazamiento.
 - Mostrar `m1_inspeccion_de_vehiculo_21.png` y `m1_inspeccion_de_vehiculo_22.png` una al lado de la otra.
 - No reducir el tamaño actual de las imágenes. Mantener sus dimensiones actuales; si el contenedor no permite el ancho, ajustar solo el layout/contenedor o permitir desplazamiento horizontal accesible en móvil, sin escalar las imágenes hacia abajo.
 - Aceptación: comparación visual y medidas a 390 px y escritorio, sin overflow de página ni pérdida de legibilidad.

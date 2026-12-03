@@ -5513,3 +5513,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La producción está correcta: existe una sola imagen objetivo m3_formato_orden_trabajo_recepcion.webp y un único enlace ampliado. La aserción se ajusta para filtrar por nombre de archivo canónico y no clasificar el otro ejemplo como duplicado.
 - Se aplica el mismo filtro al selector de métricas de límites para que mida solo el formulario consolidado.
 - Backup QA: 9ad8b6752275227046cd6316b39ffa08d16d45db. Nuevo blob QA: 0365a00272e827116b0f13a7238a481db8e6098b.
+
+
+### Resultado de QA del bloque MAN-IMG-ALIGNMENT — 2026-12-03
+- GitHub Actions run 47138604866: 67/67 PASS; suites navegación/teclado y axe-core SUCCESS; Pages run 47138598679 SUCCESS.
+- Cuatro infografías con límites iguales al formulario en 390/1366 px; archivos raster intactos.
+- Formulario canónico: una imagen WebP, cargada, enlace ampliado con target _blank y rel noopener noreferrer.
+- Tres imágenes de encendido: alturas 100px móvil/120px escritorio.
+- Pareja 21/22: región accesible, ambas cargadas en la misma fila, 260px de alto; en móvil scrollWidth 812px frente a clientWidth 308px, sin overflow del documento.
+- Frase redundante de control remoto: 0 apariciones M3; M4/M7 mantienen sus iconos operativos.
+- Capturas M3 390/1366 inspeccionadas. Se agrega hint móvil de scroll con aria-describedby; QA de esta mejora pendiente.

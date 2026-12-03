@@ -692,3 +692,11 @@
 - Producción correcta: el PNG antiguo target fue sustituido; existe una sola instancia de m3_formato_orden_trabajo_recepcion.webp con enlace ampliado; m1_inspeccion_de_vehiculo_4.png es un ejemplo diferente que se conserva.
 - Backup QA script: 9ad8b6752275227046cd6316b39ffa08d16d45db. Nuevo blob QA corregido: 0365a00272e827116b0f13a7238a481db8e6098b. El filtro de prueba se restringe al archivo canónico.
 - Siguiente: commit de corrección QA y repetir workflow completo. No se revierte ni altera contenido productivo. main intacta.
+
+
+### MAN-CP-MAN-IMG-ALIGNMENT-QA-BASE-PASS
+- Fecha: 2026-12-03. HEAD base: d61579c9f4fb3bf254a8f2aefeb0c5faa42d17a7. Rama: redesign/manual-ux-2026-11-30.
+- Actions run 47138604866: 67/67 PASS; navegación/teclado SUCCESS; axe-core SUCCESS. Pages run 47138598679 SUCCESS.
+- M3 responsive 390/1366: 4 infografías con límites del formulario; 1 formulario WebP canónico y enlace seguro; alturas 100/120 px de imágenes de encendido; pareja 21/22 horizontal y 260px; scroll móvil 812/308px; 0 overflow documento; frase redundante ausente.
+- Artefacto QA: 15744465285. Capturas inspeccionadas: production-module-m3-390.png y production-module-m3-1366.png.
+- Se agrega hint móvil «Desliza horizontalmente para ver la segunda imagen.» y aria-describedby; CSS/script nuevos pendientes de QA.

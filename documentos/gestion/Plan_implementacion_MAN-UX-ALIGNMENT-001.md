@@ -93,3 +93,17 @@ Normalizar la presentación de cuatro infografías M3, consolidar el formulario 
 - El primer test contó m1_inspeccion_de_vehiculo_4.png como segunda instancia por usar la clase compartida img-formulario-orden. Ese archivo es un ejemplo distinto y se conserva.
 - Se filtra la prueba por el nombre exacto m3_formato_orden_trabajo_recepcion.webp; se conserva el fallback para una clase histórica img-formato-orden-trabajo.
 - No cambia M3 ni CSS en esta corrección. Backup script 9ad8b6752275227046cd6316b39ffa08d16d45db; nuevo blob 0365a00272e827116b0f13a7238a481db8e6098b.
+
+
+## Resultados QA del bloque M3 — 2026-12-03
+- Run 47138604866: PASS, 67/67 ejecuciones; navegación/teclado PASS; axe-core PASS; Pages run 47138598679 SUCCESS.
+- Cuatro infografías: cargan y comparten límites calculados con el formulario de referencia en 390 y 1366 px.
+- Formulario: una instancia WebP canónica con enlace ampliado seguro; test exacto PASS.
+- Encendido: 3 imágenes con altura 100px móvil y 120px escritorio.
+- Pareja 21/22: ambas cargadas, 260px de alto, misma fila, region/aria-label/tabindex y scroll interno en móvil (scrollWidth 812px / clientWidth 308px). Documento sin overflow horizontal.
+- Frase redundante: 0 apariciones en M3. No se modifican iconos operativos M4/M7.
+- Capturas M3 390/1366 inspeccionadas: pareja side-by-side en escritorio y scroll horizontal interno en móvil.
+
+## Mejora de descubribilidad del scroll móvil — 2026-12-03
+- Se añade el texto «Desliza horizontalmente para ver la segunda imagen.» solo en móvil y se enlaza con aria-describedby a la región.
+- QA añade comprobación de texto, descripción accesible y visibilidad solo hasta 700px. Nuevo run pendiente.
