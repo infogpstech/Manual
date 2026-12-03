@@ -4994,3 +4994,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Bloques 593–634: proceso de atención de reclamos y diagnóstico de no arranque. Los bloques 603–605 separan la desconexión del GPS de la batería del vehículo; no son equivalentes. Cualquier prueba de desconexión del GPS/restauración de arnés debe conservar el procedimiento aprobado del módulo y no convertirse en autorización para desconectar la batería. La restauración del circuito original (619–621) es un principio de diagnóstico, pero no habilita improvisar conexiones o cortes.
 - Bloques 635–660: diagnóstico de señal de ignición y botón de pánico. Existe cobertura temática en M4/M7; los colores/pines específicos y puntos de conexión no se incorporan sin respaldo de equipo/vehículo. Los criterios visuales de fijación/cableado pueden cotejarse con M2/M4 sin duplicar.
 - Resultado: se identifican solapamientos y bloqueos; no se confirma todavía una omisión que justifique editar M6/M8. MAN-UX115 sigue abierta.
+
+### MAN-UX115 — hallazgo implementable en M6 (2026-12-03)
+- Archivo: `modulos/modulo6.html`, sección 6.6 «Desinstalación del dispositivo GPS», párrafo/lista «Retiro, verificación y documentación».
+- Respaldo previo: blob SHA `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3` (contenido íntegro recuperable en Git antes del cambio).
+- Evidencia fuente: Parte VII, bloques 421–430 del artefacto Word→HTML `15683977547`. La fuente enumera verificaciones posteriores a la restauración: encendido/arranque cuando corresponda, circuito intervenido, accesorios relacionados y conexiones restauradas.
+- Estado actual: M6 solo indica de forma general comprobar los sistemas relacionados; no hace explícito que las verificaciones se limiten a los circuitos/funciones realmente intervenidos.
+- Cambio acotado propuesto: precisar el criterio de verificación con ejemplos condicionales (arranque/ignición, función intervenida, accesorios relacionados y ausencia de conexiones sueltas/expuestas), siempre conforme al procedimiento específico del vehículo.
+- Restricciones: no crear un procedimiento eléctrico nuevo; no ordenar desconectar batería; no conducir el vehículo; no añadir pruebas de corte ni manipulación de relés; no alterar la secuencia de desinstalación.
+- Dependencias/impacto: M6 sección 6.6; contenido de Parte VII 421–430. Impacto limitado a claridad de cierre de desinstalación.
