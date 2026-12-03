@@ -25,6 +25,7 @@
 - [ ] Revisar que el contenido no quede oculto tras el panel móvil.
 
 ## Contenido y medios
+- [ ] M7: confirmar que los cuatro videos externos (Sleep Mode, bomba de combustible — método tradicional y tipo ignición, y motocicletas) cargan y reproducen el contenido esperado; registrar pantallas negras, errores o restricciones de acceso.
 - [ ] Confirmar que cada imagen corresponde al paso o explicación junto a la que aparece.
 - [ ] Revisar que los avisos críticos e importantes estén presentes y sean legibles.
 - [ ] Comprobar títulos, numeración, tablas y pies de figura.

@@ -5,7 +5,7 @@ Rama de trabajo: `redesign/manual-ux-2026-11-30`
 Rama base protegida: `main` (NO MODIFICAR).
 
 ## MAN-UX114/117 — inspección visual comparativa M1–M10
-- Estado: EN CURSO.
+- Estado: COMPLETADA — cierre visual M1–M10 registrado el 2026-12-03.
 - Dependencias: MAN-UX110/111 M3, MAN-UX114/117 M8 tabla, MAN-UX-AUD-128 M5 figura y MAN-UX-AUD-039 presentaciones completadas con Chromium.
 - Objetivo: revisar las capturas Chromium de mockups y páginas productivas M1–M10 en 390 y 1366 px; comprobar correspondencia de imágenes/texto, alineación de encabezados, párrafos, tarjetas, tablas, avisos, legibilidad y ausencia de superposiciones/overflow.
 - Evidencia base: QA run 47108360094, artefacto 15719253558 (67 ejecuciones, 0 fallos); axe run integrado SUCCESS; navegación/teclado SUCCESS; Pages run 47108357506 SUCCESS.
@@ -40,3 +40,14 @@ Rama base protegida: `main` (NO MODIFICAR).
 - MAN-UX114/117-TABLE-SCROLL-HINT completada con run 47111390734 SUCCESS (67/67; 0 incidencias).
 - Se inspeccionaron capturas M8/M10 móvil y escritorio: pista visible en móvil y oculta en escritorio, sin superposiciones.
 - Se conserva la revisión visual global de M1–M10; los incomplete axe de M7/M8/M10 siguen documentados con su análisis.
+
+
+### Cierre MAN-UX114/117 — inspección visual comparativa M1–M10 — 2026-12-03
+- Estado: COMPLETADA; no se detectaron defectos de composición que justifiquen cambios en HTML/CSS/JS.
+- HEAD revisado: 98eba40cfd1dc2fcd06c37430ee015c5dee11f51; QA Chromium run 47111390734, artefacto 15722008638.
+- Se revisaron las capturas de mockups M1–M10 y páginas productivas M1–M10 en 390 y 1366 px; se usaron hojas de contacto del conjunto y aperturas individuales para validar composición, imágenes, tablas, avisos, tarjetas y legibilidad.
+- QA: responsive 67/67 PASS; navegación/teclado 105/105 PASS; axe sin violaciones; Pages run 47111388237 SUCCESS. Las páginas productivas no presentan imágenes rotas, alt ausentes, overflow horizontal ni errores JS/locales.
+- Los títulos permanecen alineados a la izquierda; las imágenes acompañan su contexto; las tarjetas y avisos no muestran solapamientos; las tablas M8/M10 conservan scroll y pista móvil.
+- La aparente estrechez de M2–M5 en la vista previa se descartó como falso positivo: las capturas son 1366 px y sus contenedores CSS alcanzan 1120 px.
+- Hallazgo de seguimiento no bloqueante: cuatro reproductores externos de M7 aparecen como superficies negras en el artefacto Chromium. Los iframes tienen título, pero su contenido cross-origin no puede validarse desde axe. Se añade comprobación de reproducción a Pruebas_Beta_Manual.md.
+- Sin cambios funcionales ni de contenido. La revisión visual global queda cerrada; Beta real sigue siendo posterior al despliegue y no bloquea la siguiente tarea.

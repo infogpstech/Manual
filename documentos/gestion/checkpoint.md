@@ -279,3 +279,15 @@
 - Capturas M8/M10 móvil inspeccionadas: texto bajo la tabla, alineado a la derecha, legible y sin superponer contenido.
 - Se mantiene scroll horizontal y foco accesible; no se modifica el contenido de las tablas ni el contraste.
 - Subtarea completada. Continuar inspección visual global M1–M10 MAN-UX114/117.
+
+
+### MAN-CP-MAN-UX114-117-VISUAL-CLOSE
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD base: `98eba40cfd1dc2fcd06c37430ee015c5dee11f51`; commit de cierre documental pendiente de publicar en esta actualización.
+- MAN-UX114/117 inspección visual global M1–M10: COMPLETADA con Chromium run 47111390734, artefacto 15722008638.
+- Responsive 67/67 PASS; navegación/teclado 105/105 PASS; axe sin violaciones; Pages run 47111388237 SUCCESS.
+- Se revisaron mockups y páginas productivas M1–M10 a 390/1366 px. No hay defectos generales confirmados, imágenes rotas, alt ausentes, overflow ni errores JS/locales; no se requieren cambios de código.
+- M7 conserva cuatro iframes externos titulados que aparecen negros en las capturas automatizadas; comprobar carga y reproducción en la lista Beta posterior al despliegue, sin bloquear desarrollo.
+- Se corrigió el falso positivo visual inicial de M2–M5: el ancho aparente provenía de la escala del visor, no de CSS.
+- Siguiente etapa independiente: MAN-UX-PRESABERES-002, ejecutar/cerrar QA real de M1 con evidencia del run global; después continuar MAN-UX-INTRO-IMG-001 y su matriz de imágenes. Los bloqueos OEM/P0 permanecen separados y no detienen estas tareas.
+- `main` no se modifica.

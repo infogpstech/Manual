@@ -229,3 +229,11 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-AUD-039 presentaciones: COMPLETADA; QA Chromium 67/67, 0 fallos; las 13 imágenes locales cargan en 390/1366.
 - MAN-UX-AUD-040 glosario M1: SUPERSEDED; el acordeón y la errata descritos no existen en el M1 actual.
 - Siguiente prioridad activa: MAN-UX114/117 inspección visual comparativa M1–M10 con capturas reales de Chromium. Beta post-despliegue no bloquea.
+
+
+## Actualización de prioridades — 2026-12-03 (cierre visual M1–M10)
+- MAN-UX114/117 inspección visual comparativa M1–M10: COMPLETADA. Chromium 67/67, navegación/teclado 105/105, axe sin violaciones y Pages SUCCESS; no se confirman defectos generales de composición.
+- Seguimiento Beta no bloqueante: verificar la reproducción de cuatro iframes externos de M7, que aparecen negros en capturas automatizadas aunque tienen title.
+- Siguiente tarea ejecutable: MAN-UX-PRESABERES-002, pendiente de QA real de M1; la evidencia Chromium global 47111390734 cubre M1 en 390/1366 y permite cerrar tras comprobar el reporte/capturas correspondientes.
+- Después: continuar MAN-UX-INTRO-IMG-001 (resto de trazabilidad visual M1) y las tareas editoriales independientes. MAN-UX-SAFETY-011/P0 y procedimientos sin fuente OEM permanecen bloqueados por su propia dependencia, sin bloquear trabajo UX/editorial seguro.
+- Beta con usuarios permanece posterior al despliegue y no es una dependencia de implementación.

@@ -5274,3 +5274,14 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - QA run 47111390734 SUCCESS: 67/67 ejecuciones, 0 incidencias; navegación 105/105; axe 0 violaciones; Pages run 47111388237 SUCCESS.
 - Capturas móvil de M8/M10 inspeccionadas; la pista queda debajo de la tabla, alineada a la derecha, sin superposición ni overflow.
 - Se conserva scroll horizontal, contraste y foco de teclado.
+
+
+### MAN-UX114/117 — cierre de inspección visual comparativa M1–M10 — 2026-12-03
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD base verificado: `98eba40cfd1dc2fcd06c37430ee015c5dee11f51`.
+- Evidencia: Chromium run 47111390734, artefacto 15722008638; responsive 67/67 PASS, navegación/teclado 105/105 PASS, axe sin violaciones; Pages run 47111388237 SUCCESS.
+- Revisión visual: mockups M1–M10 y páginas productivas M1–M10, viewports 390 y 1366 px. Se inspeccionaron hojas de contacto del conjunto y capturas individuales de los módulos representativos; las imágenes conservan relación con sus apartados, los encabezados se alinean a la izquierda, las tarjetas/avisos no se superponen y no se observan recortes generales ni overflow.
+- Métricas productivas: 0 imágenes rotas, 0 alt ausentes, 0 errores JS/locales y 0 desbordamientos horizontales en los 20 escenarios M1–M10 × 390/1366.
+- M8/M10: la pista «Desliza horizontalmente para ver todas las columnas» aparece en móvil y no en escritorio; se conserva el scroll accesible.
+- Se descarta como falso positivo la aparente estrechez de M2–M5 en el visor de capturas: los PNG son de 1366 px y las reglas de sus contenedores establecen max-width de 1120 px.
+- M7: cuatro iframes YouTube-nocookie titulados se ven negros en las capturas de Chromium. No se atribuye una causa ni se modifica su código; el contenido externo requiere validación de reproducción en Beta posterior al despliegue.
+- Resultado: MAN-UX114/117 global COMPLETADA. No se justifican cambios HTML/CSS/JS; no se alteró contenido técnico ni se intentó resolver los iframes cross-origin desde axe.

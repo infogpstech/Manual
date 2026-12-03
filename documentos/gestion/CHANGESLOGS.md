@@ -1598,3 +1598,5 @@
 | 2026-12-03 | modulos/modulo8.html, modulos/modulo10.html, assets/css/style.css, documentos/gestion/mockups/mockup_editorial_m8.html, documentos/gestion/mockups/mockup_editorial_m10.html | MAN-UX114/117-TABLE-SCROLL-HINT | Se añade pista de desplazamiento horizontal en móvil y aserciones Chromium para producción/mockups. |
 
 | 2026-12-03 | modulos/modulo8.html, modulos/modulo10.html, assets/css/style.css, mockups M8/M10, scripts/qa/visual-manual.cjs | MAN-UX114/117-TABLE-SCROLL-HINT | Cierre: pista móvil de desplazamiento visible en M8/M10; QA 67/67 PASS, navegación 105/105 PASS, Pages SUCCESS. |
+
+| 2026-12-03 | documentos/gestion/Tareas_activas_17.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md, Pruebas_Beta_Manual.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX114_117.md | MAN-UX114/117-VISUAL-CLOSE | Cierre de inspección visual M1–M10 con Chromium; no se confirman defectos de composición ni se modifica código productivo. Se añade prueba Beta para reproducción de los cuatro iframes M7. |
