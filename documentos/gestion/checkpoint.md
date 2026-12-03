@@ -913,3 +913,11 @@
 - Run `47196707030`, artefacto `qa-visual-manual-99`: 69 ejecuciones, solo dos fallos PDF M11 en 390/1366; las correcciones de M3 pasan. Causa: dos listeners adicionales en la suite productiva/presentaciones no compartían el filtro aplicado al listener inicial.
 - Respaldo exacto del script previo a la segunda corrección: blob `85c81927a0aa2598aca749bedaa725e123aee81c` no versionado.
 - Se corrigen ambos listeners; el control de respuestas HTTP >=400 se conserva. Navegación y axe SUCCESS. Pendiente nuevo Actions y revisión de capturas.
+
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-02B — auditoría Pelacables M5
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Fuente Parte II DOCX verificada: SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`, coincidente en HEAD y commit de extracción.
+- M5 §5.1 ya requiere comprobar que los filamentos no estén cortados o dañados; la fuente añade conservar la mayor cantidad posible, especialmente en líneas de alimentación y tierra.
+- Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-BATCH-02B.md` y `Plan_MAN-WORD-MIGRATION-002-BATCH-02B.md`.
+- Estado: auditada; implementación pendiente de respaldo exacto.

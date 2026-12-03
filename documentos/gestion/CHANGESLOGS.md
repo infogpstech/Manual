@@ -1781,3 +1781,10 @@
 - Causa: dos listeners independientes no aplicaban la excepción de aborto esperado del visor PDF M11.
 - Cambio: normalización de URL y filtro exclusivo de `ERR_ABORTED` PDF en ambos listeners. Se mantiene la detección de respuestas HTTP >=400.
 - Respaldo: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`. QA pendiente.
+
+
+## 2026-12-03 — MAN-WORD-MIGRATION-002 lote 2B auditado
+- Archivo candidato: `modulos/modulo5.html`, sección Pelacables.
+- Fuente: `Manual Borrador_parte II.docx`, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- Hallazgo: falta el criterio explícito de conservar la mayor cantidad posible de filamentos, especialmente en líneas de alimentación y tierra.
+- Acción: una frase puntual después del control visual de los filamentos. Implementación y pruebas pendientes.

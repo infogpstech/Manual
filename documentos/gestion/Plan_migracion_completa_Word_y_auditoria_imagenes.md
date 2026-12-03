@@ -69,3 +69,11 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [ ] Comparar diff contra respaldo y ejecutar Code Review.
 - [ ] QA responsive, navegación/teclado, axe y Pages; inspeccionar a 390/768/1366 px.
 - [ ] Continuar con las siguientes omisiones confirmadas de Parte II.
+
+
+## Registro de auditoría — lote 2B: Pelacables M5 (2026-12-03)
+- [x] Verificar el SHA de Parte II Word en HEAD y commit de extracción.
+- [x] Auditar M5 §5.1: el módulo ya comprueba daños visibles en filamentos; falta el criterio de conservación máxima.
+- [x] Definir cambio mínimo: una frase en «Uso correcto».
+- [ ] Respaldar M5 e implementar.
+- [ ] Code Review y QA automatizado.
