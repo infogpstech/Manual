@@ -844,3 +844,9 @@
 - Corrección estática del filtro PDF: commit `c179a655efa9044c169f67f8cd4c852b6b07174d` ajusta el escape de la expresión regular para reconocer `.pdf` en URL; el control conserva la verificación HTTP y excluye únicamente `net::ERR_ABORTED` del visor.
 
 - QA de navegación posterior a las integraciones: run `47179260780`, job Chromium navegación SUCCESS, 122/122 PASS. Verifica índice con 11 módulos, 67 enlaces, búsqueda, teclado, formulario ampliado y deep links/paginación M1–M11. Artefacto `qa-navigation-manual-92`, ID `15762292422`. Responsive y axe del mismo run siguen en ejecución.
+
+## Continuidad — migración Word y auditoría visual (2026-12-03)
+- Plan por fases registrado en `documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md` (commit `b8701af597507b813001d14fdc66808ed8554aa1`).
+- Confirmado en árbol GitHub que están los siete DOCX `Manual Borrador_parte I.docx` a `parte VII.docx`, el PDF consolidado, el workflow `extraccion-fuentes.yml` y el script `auditar_paridad_word_html.py`. El auditor actualmente solo recorre M1–M10; debe incluir M11. El workflow genera artefactos `fuentes-extraidas` y `fuentes-texto-trazabilidad`; verificar los artefactos del HEAD actual antes de usar sus contenidos.
+- M3: se envolvieron la lámina compacta de siete testigos y el indicador EPC en `.dashboard-warning-layout`, grid de dos columnas con `minmax(0,1fr)` y control de ancho mínimo; CSS reduce la segunda columna a 72 px en pantallas estrechas. Commits `60508e6404a8f1fff529f1fde833f19d87be9b87` y `6f8d690e72730cecb51a053bfe5b1ddce5856c5d`. Pendiente revisar capturas y confirmar ausencia de scroll horizontal accidental.
+- Nuevas tareas: `MAN-WORD-MIGRATION-002` y `MAN-IMG-GROUPS-AUDIT-003`, ambas EN EJECUCIÓN. No cerrar la migración hasta comparar los siete Word completos con todos los módulos y resolver cada omisión/ambigüedad.
