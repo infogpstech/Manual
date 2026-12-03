@@ -1955,3 +1955,6 @@
 
 
 | 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se amplían los usos del cúter para incluir aislamiento, termocontraíble, cinchos, fundas protectoras y preparación de empalmes. QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se añade prevención de lesiones en manos/dedos por deslizamiento de desarmadores. QA pendiente. |

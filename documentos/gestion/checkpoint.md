@@ -414,3 +414,8 @@
 - Se amplía la descripción de M5 con los usos que faltaban según parte II: retirar aislamiento externo, cortar termocontraíble y cinchos, abrir fundas protectoras y preparar áreas para empalmes.
 - Se conserva el requisito de cortes controlados y protección del cableado interno.
 - Respaldo previo M5: blob `5f888af34beceb0eb1885d3204c2d80dfee7db1d`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-6 — prevención de lesiones con desarmadores
+- Se añadió a M5 la advertencia sobre deslizamiento de la herramienta y lesiones en manos/dedos, ausente en el texto actual y confirmada en parte II.
+- Respaldo previo M5: blob `00c958030aae05b2b6df43bf8c516988c59196cc`. Commit: `8a32e92b24c45f1c388d150fa27bc88f1d9ad860`. QA pendiente.

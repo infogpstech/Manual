@@ -159,3 +159,10 @@ Fecha: 2026-12-03.
 - Estado: cambio aplicado; QA pendiente.
 - Se completan los usos del cúter para retirar aislamiento externo, cortar termocontraíble/cinchos, abrir fundas protectoras y preparar empalmes.
 - Fuente: Manual Borrador parte II, bloque «Navaja o cutter». Respaldo M5: blob `5f888af34beceb0eb1885d3204c2d80dfee7db1d`.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, prevención de lesiones
+- Estado: cambio aplicado; QA pendiente.
+- Se añade advertencia de agarre firme y trayectoria alejada de manos para reducir lesiones por deslizamiento del desarmador.
+- Fuente: Manual Borrador parte II, bloque «Destornilladores».
+- Respaldo: blob `00c958030aae05b2b6df43bf8c516988c59196cc`. Commit: `8a32e92b24c45f1c388d150fa27bc88f1d9ad860`.
