@@ -26,3 +26,7 @@ Hashes de fuentes, conversión correcta, WebP válidos <300 KB, comparación inv
 
 ## Cierre de implementación
 Commit funcional 48af679c1223a6dda15f52b7ead14c3d9a0eeb35; GitHub Actions 46795675689 SUCCESS. image18 e image21 se convierten a WebP e integran en M3 §6 con CSS responsive existente. QA visual real pendiente.
+
+
+## Revalidación de idempotencia (2026-12-03)
+La integración WMF/EMF ya se había cerrado en commit 48af679c1223a6dda15f52b7ead14c3d9a0eeb35 (Actions 46795675689 SUCCESS). M3 actual conserva las dos imágenes en figuras semánticas junto a los pasos que ilustran. Se evita reconstruir el grid anterior; el integrador valida los recursos existentes y no modifica el contenido productivo.

@@ -297,3 +297,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - El integrador antiguo falló por ancla obsoleta tras la reorganización del HTML. Se sustituye por auditor de referencias y assets.
 - QA actual de extracción completo pendiente; no reabrir la integración visual salvo que la auditoría detecte referencias/assets ausentes.
 
+
+
+### Revalidación MAN-UX-RECEPTION-IMG-009E — 2026-12-03
+- Cierre histórico: commit 48af679c1223a6dda15f52b7ead14c3d9a0eeb35; Actions 46795675689 SUCCESS.
+- En el M3 actual, image18/image21 ya están en figuras de los pasos de encendido y transmisión; no duplicar el grid anterior.
+- Integrador antiguo dependía de una ancla obsoleta. Se convierte en auditor de integridad y referencias, sin cambios productivos.
+- QA de extracción actual pendiente.
+

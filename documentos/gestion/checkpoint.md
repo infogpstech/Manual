@@ -547,3 +547,12 @@
 - Se añade scripts/integrar_imagenes_seguridad_m3.py a ambos puntos para asegurar activación y validación sintáctica en próximos pushes.
 - Respaldo workflow anterior: blob 9f23e77fe9a97424a80f2e1ea394a8e23b304b4f.
 - Próximo: push, confirmar extracción Actions, idempotencia de todos los integradores y artefactos. main intacta.
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009E-IDEMPOTENCE-FIX
+- Fecha: 2026-12-03. HEAD base: e87bd1a10cb19d556a829c37e170e90666966676.
+- Respaldo exacto del integrador vectorial: blob 034debf0fdc7944fa39f164e1a7047c3044cdba3.
+- M3 ya contiene image18/image21 en figuras asociadas a pasos; la tarea 009E tenía cierre histórico (commit 48af679c1223a6dda15f52b7ead14c3d9a0eeb35, Actions 46795675689 SUCCESS).
+- Se sustituye el integrador con ancla obsoleta por auditor idempotente de fuentes, WebP, referencias, alt, figuras e IDs; no duplica ni modifica M3/assets.
+- Se agrega script a on.push.paths y py_compile. Próximo: validar run completo, artefactos y siguientes integradores. main intacta.
+

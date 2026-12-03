@@ -1654,3 +1654,6 @@
 
 
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009D | Se añade el integrador de seguridad/encendido a on.push.paths y py_compile para que la auditoría idempotente se ejecute en CI. |
+
+
+| 2026-12-03 | scripts/integrar_imagenes_vectoriales_m3.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009E-IDEMPOTENCE.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009E | Se sustituye inserción WMF/EMF obsoleta por auditor idempotente de recursos ya integrados y se añade cobertura CI. |

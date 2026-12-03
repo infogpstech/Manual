@@ -84,3 +84,12 @@ Base protegida: main (NO MODIFICAR).
 - Backup workflow: blob 9f23e77fe9a97424a80f2e1ea394a8e23b304b4f.
 - Repetir workflow completo pendiente.
 
+
+
+### Corrección preventiva del integrador WMF/EMF — 2026-12-03
+- La ejecución anterior de extracción no alcanzó este paso. La auditoría del código detecta que busca un grid/ancla antiguos aunque las dos imágenes ya están en figuras de M3.
+- Tarea 009E cerrada históricamente (commit 48af679c; Actions 46795675689 SUCCESS). No se debe insertar otra copia.
+- Script convertido en auditor idempotente; valida hash fuente, WebP, alt, referencia única, figure e IDs.
+- Respaldo: blob 034debf0fdc7944fa39f164e1a7047c3044cdba3.
+- Se incorpora a on.push.paths y py_compile. QA pendiente.
+
