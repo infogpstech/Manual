@@ -808,10 +808,13 @@
 - Corrección QA M11: el primer run de navegación 74 mostró 120/122 PASS; las dos fallas eran expectativas estáticas `groups===10` en los asserts de sidebar desktop, no defectos de navegación. Commit 969288385b39d2ad33df1982fef7080ed1db26d4 actualiza ambas a 11 y queda pendiente rerun.
 
 
-## MAN-CP-MAN-DRAFT-INGEST-001 — ingestión progresiva del borrador
+## MAN-CP-MAN-DRAFT-INGEST-001 — fuentes y artefactos recuperados
 - Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
-- Inventario localizado: solo `Modulo 1.pdf` (17 páginas, páginas impresas 21–37) y tres presentaciones PPTX M1 en la biblioteca. No está disponible `manual_borrador.pdf` ni el conjunto de documentos Word segmentados; rutas probadas en `documentos/fuentes/` tampoco existen.
-- La comparación de `Modulo 1.pdf` con M3/M4/M5 confirma que la mayor parte del texto ya está incorporado. Evitar duplicarlo. La fuente PDF incluye diferencias en instrucciones Smart Key (una pulsación en texto frente a dos en gráfico); no resolverlas por suposición ni prevalecer sobre Word ausente.
-- Commit de implementación M3: 9df446f4e71c3b7120344529110ef75a49db89a6. Se añade lista textual accesible de testigos de tablero y alcance de registro sin diagnóstico.
-- El Check Engine del PDF aparece integrado en una lámina compuesta de testigos. El asset web referenciado en M3 es una lámina completa; `EPC_CHECK.png` es un testigo EPC distinto y su CSS ya tiene escala compacta. No reducir la lámina ni sustituir el símbolo Check Engine por EPC.
-- Próximo paso bloqueante para completar la ingestión: disponer del PDF borrador completo o de los Word segmentados; después hacer matriz de cobertura M1–M11, añadir solo diferencias y extraer/ubicar imágenes originales evitando duplicados.
+- Corrección del inventario anterior: el borrador completo sí estaba en el repositorio, en `documentos/fuentes/`. Se localizan `Manual Borrador.pdf` y los siete DOCX segmentados (partes I–VII). La búsqueda anterior fue incompleta y no debió concluir que los archivos no existían.
+- Extracción confirmada: Actions run `47132772301` SUCCESS, commit `e510c262b85e269b15b4897d55941c81cd39acf3`. Artefactos: `fuentes-texto-trazabilidad` ID `15739955147` y `fuentes-extraidas` ID `15738585405`.
+- El artefacto de texto contiene los TXT de las siete partes y el PDF, además de `docx_image_context.tsv`, `inventario_medios_fuentes.tsv`, `web_assets_manifest.tsv` y `word_html_parity.tsv`. La matriz reúne 1,650 bloques: 338 PROBABLEMENTE_PRESENTE, 77 EXACTO, 499 REVISAR_PARAFRASIS y 735 POSIBLE_OMISION; la clasificación automática requiere validación humana.
+- Método: DOCX como fuente primaria de texto/contexto; PDF para cotejo visual y paginación; deduplicación de medios mediante SHA-256 y comparación perceptual. No duplicar imágenes reexportadas del PDF.
+- Smart Key: el texto del DOCX parte II indica dos pulsaciones; la figura/caption indica una. Discrepancia pendiente de confirmación técnica, sin elegir una secuencia por suposición.
+- Check Engine: localizado en `Manual Borrador_parte II.docx_media/image25.png` (889×523), una lámina compuesta con varios testigos. Se puede aislar el símbolo como icono independiente y representarlo a escala compacta; no reducir toda la lámina ni confundirlo con `EPC_CHECK.png`.
+- Implementación previa M3: commit `9df446f4e71c3b7120344529110ef75a49db89a6`, lista textual accesible de testigos y registro como condición inicial. Debe cotejarse con el conjunto completo para confirmar que no haya redundancia.
+- Siguiente paso: validar los candidatos de omisión por sección y módulo, implementar solo diferencias confirmadas, integrar medios originales necesarios y corregir el tamaño del icono Check Engine. Rama `main` intacta.
