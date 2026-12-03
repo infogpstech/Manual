@@ -117,3 +117,10 @@ Fecha: 2026-12-03.
 - Se cotejaron los textos extraídos de las 15 páginas PDF y el DOCX.
 - Diferencia confirmada: cuatro párrafos de «Consideraciones finales» de la página 15 del PDF no están en el DOCX.
 - Se añadieron al integrador para incorporarlos como HTML en M12; commit 8edc4441c9d1697b53b71a2c475b29f23212f3b0. Rerun pendiente.
+
+
+### MAN-MODULE-JC371-001 — M12 regenerado con PDF/DOCX
+- Estado: integrado; QA final pendiente.
+- M12 final incluye 18 secciones DOCX y el cierre recuperado de la página 15 PDF; 19 acordeones, 29 figuras y 28 WebP únicas, cero referencias PDF.
+- Navegación/teclado y responsive: PASS en run 47213594601 para la versión previa; repetir en la versión final.
+- Pendiente: axe-core, QA final y revisión visual de las 29 figuras.

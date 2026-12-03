@@ -376,3 +376,10 @@
 - Comparación de texto extraído del DOCX y PDF JC371: el PDF tiene 15 páginas; el DOCX contiene las secciones operativas, tablas y referencias visuales. La página 15 del PDF aporta cuatro párrafos de consideraciones finales que no aparecen en el DOCX.
 - Se incorpora ese contenido literal en el integrador M12 y se documenta su procedencia: commit 8edc4441c9d1697b53b71a2c475b29f23212f3b0.
 - Pendiente: rerun extracción para regenerar M12, confirmar el nuevo bloque y volver a ejecutar QA.
+
+
+## MAN-CP-MAN-MODULE-JC371-PDF-PARITY-002 — M12 regenerado
+- Workflow 47214063878 completó extracción y generación M12; HEAD de integración: `86fa4d61b72fb40f61152f9d10c91e6af8f066b2`.
+- M12 final: 19 acordeones (18 secciones DOCX + consideraciones finales PDF p.15), 29 figuras, 28 WebP únicas y cero referencias PDF.
+- SHA-256 DOCX y hashes de medios: Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
+- Navegación/teclado y responsive PASS en run 47213594601 sobre la versión previa; axe-core y QA final pendientes.

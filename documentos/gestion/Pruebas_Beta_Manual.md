@@ -10,7 +10,7 @@
 ## Presentación y responsive
 - [ ] Portada y navegación en móvil (360 y 390 px).
 - [ ] Portada y navegación en tablet (768 px).
-- [ ] M1–M11 en escritorio (1366 px).
+- [ ] M1–M12 en escritorio (1366 px).
 - [ ] Comprobar que no exista desplazamiento horizontal inesperado.
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
 - [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.

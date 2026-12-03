@@ -41,7 +41,7 @@ jobs:
           done
           cat /tmp/manual-a11y-http.log
           exit 1
-      - name: Auditar index y M1–M10 con axe-core
+      - name: Auditar index y M1–M12 con axe-core
         run: node scripts/qa/accessibility-manual.cjs
       - name: Publicar informe de accesibilidad
         if: always()
