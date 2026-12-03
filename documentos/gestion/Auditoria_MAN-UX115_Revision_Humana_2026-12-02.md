@@ -161,3 +161,11 @@ Se sustituyó el bloque por un procedimiento prudente:
 - Verificar el estado de reposo con el método específico y no asumir qué módulos quedan energizados.
 
 Respaldo exacto de M7 previo: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`. Cambio limitado al procedimiento y párrafo explicativo; QA pendiente.
+
+
+## Implementación de privacidad — Parte VII (2026-12-02)
+
+- Archivo: `modulos/modulo2.html`; respaldo exacto: blob SHA `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
+- Se añadió al apartado «Servicio de micrófono» una regla para confirmar autorización y cumplir requisitos de información, consentimiento o base legal aplicables a las personas captadas, conforme a normativa vigente y procedimiento interno. Se aclara que la solicitud del cliente por sí sola no sustituye dichos requisitos; se prohíbe la captación encubierta y se limita el acceso al audio a usuarios autorizados.
+- No se importan las instrucciones de ocultamiento/confidencialidad del DOCX ni se agregan pinouts, compatibilidades o instrucciones de instalación del parlante sin ficha OEM.
+- Cambio de un párrafo en el texto del apartado; sin cambios de estructura, IDs, enlaces, CSS, JS o imágenes. QA pendiente.

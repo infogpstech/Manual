@@ -224,3 +224,10 @@
 - El cierre remoto solo se usa si lo exige el procedimiento del fabricante, tras confirmar que no hay personas dentro y que el técnico conserva salida segura.
 - Se sustituye el intervalo fijo de 3–5 minutos por el tiempo de reposo indicado por el fabricante y se elimina la afirmación universal sobre qué módulos permanecen activos.
 - Code Review y QA Chromium pendientes.
+
+
+### MAN-UX115 — Parte VII: requisito de privacidad para micrófono (2026-12-02)
+- Archivo: `modulos/modulo2.html`. Respaldo exacto previo: blob SHA `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
+- Se añade un requisito explícito de autorización, información y consentimiento/base legal según normativa y procedimiento interno; se aclara que la solicitud del cliente no sustituye los requisitos aplicables a las personas captadas; se prohíbe la instalación/configuración para captación encubierta y se limita el acceso a usuarios autorizados.
+- No se añaden instrucciones de ocultamiento, ubicación secreta, grabación ni nuevos pinouts/compatibilidades.
+- Code Review y QA Chromium pendientes.

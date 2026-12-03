@@ -80,3 +80,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Se sustituyó el tiempo fijo 3–5 min por el tiempo de reposo específico del fabricante.
 - Respaldo M7: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`.
 - Pendiente: QA Chromium y Code Review.
+
+
+## Avance de Parte VII — privacidad del micrófono
+- Se incorpora un requisito de autorización e información/consentimiento o base legal aplicable; no se acepta la solicitud del cliente como sustituto automático; se prohíbe captación encubierta y se restringe el acceso a audio.
+- Respaldo M2: `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
+- No se agregan instrucciones para ocultar micrófonos ni pinouts de parlante sin ficha OEM.
+- Pendiente: Code Review y QA Chromium.
