@@ -1694,3 +1694,6 @@
 | 2026-12-03 | modulos/modulo3.html, assets/css/style.css, scripts/qa/visual-manual.cjs, checkpoint.md, Plan_implementacion_MAN-UX-ALIGNMENT-001.md | MAN-IMG-PAIR-001 | QA base PASS (67/67): pareja 21/22 horizontal, 260px, scroll interno móvil sin overflow; se agrega indicación móvil y aria-describedby para descubrir el desplazamiento. |
 
 | 2026-12-03 | Tareas_activas_26.md, Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-IMG-ALIGNMENT-001 | Cierre final tras run 47139830559: 67/67 PASS, navegación/axe PASS, Pages SUCCESS; hint de scroll móvil y accesibilidad confirmados; todas las correcciones gráficas/editoriales M3 completadas. |
+
+
+| 2026-12-03 | documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md | MAN-IMG-HORIZONTAL-GROUPS-002 | Se registra la alineación horizontal de seis imágenes del M7 y auditoría global de grupos de imágenes en M1–M10; sin cambios productivos en esta fase. |

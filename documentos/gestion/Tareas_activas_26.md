@@ -81,3 +81,22 @@ Fecha de registro: 2026-12-03.
 - No inventar especificaciones OEM ni instrucciones de alimentación/conexión para el ST-907 o JC371.
 - No eliminar assets mientras existan referencias o consumidores.
 - Cada commit debe incluir checkpoint actualizado y registro de cambios.
+
+
+
+## MAN-IMG-HORIZONTAL-GROUPS-002 — normalizar alineación horizontal de imágenes en todos los módulos
+- **Estado:** REGISTRADA; auditoría global de grupos de imágenes en curso.
+- En M7, alinear horizontalmente:
+  - `m2_configuracion_del_relee_1.png`
+  - `m2_configuracion_del_relee_2.png`
+  - `m2_configuracion_del_relee_4.png`
+  - `m2_configuracion_del_relee_5.png`
+  - `m2_empalmes_1.png`
+  - `m2_empalmes_2.png`
+- Las imágenes de un mismo grupo/tema deben mostrarse lado a lado, no apiladas verticalmente por defecto.
+- Únicas excepciones autorizadas para disposición vertical: infografías, órdenes de instalación y órdenes de trabajo. No convertir automáticamente imágenes de pasos independientes en galerías si el contexto no lo justifica.
+- Auditar M1–M10, estilos compartidos y scripts de clasificación/layout para detectar otros grupos de imágenes que estén apilados y no cumplan esta regla.
+- Mantener tamaño legible y proporción; en móvil, si no caben sin reducir, usar desplazamiento horizontal interno accesible, sin provocar overflow del documento.
+- Aceptación: inventario de todas las imágenes y grupos; justificar excepciones verticales; pruebas visuales a 390px y escritorio; todas las imágenes cargan, sin overflow, sin cambios de contenido ni duplicación.
+- Cada commit debe actualizar checkpoint y changelog. No modificar `main`.
+
