@@ -1,0 +1,25 @@
+# Tareas activas — continuación 28
+
+Repositorio: infogpstech/Manual  
+Rama: redesign/manual-ux-2026-11-30  
+Base protegida: main (NO MODIFICAR).  
+Fecha: 2026-12-03.
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — extracción e integración completa de PDF/DOCX
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- **Prioridad:** alta.
+- **Objetivo:** retirar los visores PDF y trasladar el contenido textual y visual de los documentos fuente al manual web. No insertar PDF ni dejar al usuario dependiendo de un visor externo.
+- **Fuentes inventariadas:** GPS Tracker ST DOCX/PDF; Dashcam JC371 v2 DOCX/PDF; Manual Borrador PDF y siete DOCX (partes I–VII).
+- **Auditoría:** `documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`.
+- **Plan:** `documentos/gestion/Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md`.
+- **Hallazgo principal:** M11 tiene dos iframes PDF en la sección 11.4 y enlaces directos al PDF. Deben sustituirse por imágenes estáticas fieles extraídas y texto/leyendas HTML.
+- **ST-907:** PDF de 2 páginas; DOCX contiene cuatro medios. Comparar página por página y elegir medios de mayor fidelidad, sin duplicar figuras.
+- **Dashcam:** DOCX de 14 KB extraídos, 34 medios y PDF de 15 páginas. Crear M12 e integrar descripción, LED, componentes, advertencias, preparación, diagrama, instalación, cámaras adicionales, pruebas, operación y registro SIM/IMEI. Cada imagen debe acompañar su apartado.
+- **Restricciones:** no incluir SOS ni relé remoto como parte del servicio; OBD2 no es estándar; no resolver por suposición la ubicación inferior central vs superior central detrás del retrovisor; no generalizar instrucciones dependientes del vehículo/modelo.
+- **Dependencias:** confirmar hashes de extracción; respaldar HTML/JS/CSS antes de modificar; validar navegación global y QA de M1–M12.
+- **Siguiente paso:** Fase 1, retirar los dos visores PDF de M11 y reemplazarlos por imágenes extraídas. Luego iniciar M12 JC371.
+- **Criterio de cierre:** ningún visor PDF en módulos; cobertura de texto/tablas/medios confirmada; responsive, navegación, teclado, axe y Pages PASS.
+
+## MAN-WORD-MIGRATION-002 — migración editorial de siete DOCX
+- **Estado:** EN EJECUCIÓN.
+- **Continuidad:** seguir desde lote 2D (M5 desarmadores/clips), QA pendiente según el registro anterior. Continuar con omisiones confirmadas y revisar todas las partes I–VII; no dar por terminada la tarea por incorporar M12.

@@ -269,3 +269,14 @@
 - Respaldo exacto M5: blob no versionado `f420377cf4962b0d22358b8f4df87c23e12fad28`.
 - Se aclara el uso de desarmadores planos y la preferencia por herramientas plásticas para liberar clips de presión; se identifican clips ocultos.
 - QA pendiente.
+
+## MAN-CP-MAN-SOURCE-MIGRATION-NO-PDF-003 — auditoría y continuidad
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. HEAD auditado: 9599e3f4c5d80e70298711f90e5ce85a422e6a25.
+- Se leyeron las normas NORMAS_DESARROLLO.md y Normas_repositorio.md, README.txt, checkpoint, tareas, plan y pruebas Beta.
+- Inventario confirmado: GPS Tracker ST DOCX/PDF (2 páginas); Dashcam JC371 v2 DOCX/PDF (15 páginas); siete DOCX del Manual Borrador y PDF consolidado.
+- Artefacto `fuentes-extraidas` recuperado; Dashcam: texto DOCX, 34 medios y 15 renders PDF. ST: texto DOCX, cuatro medios y dos renders PDF.
+- Auditoría: M11 §11.4 contiene exactamente dos iframes PDF y enlaces directos; la experiencia debe convertirse a imágenes y texto HTML, sin visor.
+- M12 JC371/Dashcam: continuar integración de contenido no ambiguo; no fijar la ubicación final por discrepancia inferior central vs superior central detrás del retrovisor.
+- La migración de los siete Word continúa abierta. La extracción automática sirve como índice; cada bloque/imagen requiere cotejo humano.
+- Auditoría y plan: `Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, `Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md`.
+- Próximo paso: respaldar M11, comparar sus páginas/medios y sustituir los dos visores PDF por imágenes estáticas fieles. `main` permanece intacta.

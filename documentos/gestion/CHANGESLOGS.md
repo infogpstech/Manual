@@ -1895,3 +1895,6 @@
 ## 2026-12-03 — MAN-WORD-MIGRATION-002 lote 2D
 - M5 «Desarmadores»: se aclara el uso del desarmador plano y se recomienda herramienta plástica para liberar clips de presión/ocultos.
 - Respaldo: blob no versionado `f420377cf4962b0d22358b8f4df87c23e12fad28`. QA pendiente.
+
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md, documentos/gestion/Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Auditoría de inventario ST-907/Dashcam y migración completa de contenido PDF/DOCX. Se confirma retiro de dos visores PDF M11, extracción de 34 medios Dashcam y 15 páginas PDF; se registra M12 pendiente de integración y la discrepancia de ubicación JC371. Sin cambios productivos en esta fase. |
