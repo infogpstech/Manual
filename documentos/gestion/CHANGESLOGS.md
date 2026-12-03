@@ -1970,3 +1970,6 @@
 
 
 | 2026-12-03 | modulos/modulo4.html, Auditoria_MAN-WORD-MIGRATION-002-PARTE-III.md, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / parte III | Se incorporan recomendaciones preinstalación de voltaje, baterías, relés y protección de cables/sistemas críticos. QA pendiente. |
+
+
+| 2026-12-03 | scripts/integrar_parte_iv_motocicletas.py, .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se prepara integración automatizada de la configuración de relé para motocicletas con dos imágenes originales y respaldo M4. Ejecución pendiente. |

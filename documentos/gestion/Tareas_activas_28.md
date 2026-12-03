@@ -192,3 +192,9 @@ Fecha: 2026-12-03.
 - M4 ahora incluye verificación 12/24 V, conexión serie/paralelo de baterías, selección de relé, precauciones de batería y cables coaxiales/fibra óptica/airbags.
 - Auditoría: documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-III.md.
 - Respaldo M4: blob `17b1f861273225155df4afdcb3198ffda3c06f71`.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, relé de motocicletas
+- Estado: integrador preparado; ejecución pendiente.
+- Se extraerán dos figuras originales del DOCX parte IV y se añadirá la configuración de pulso negativo del kill switch con aislamiento por relé, limitada a modelos compatibles.
+- Workflow: `extraccion-fuentes.yml`; script: `integrar_parte_iv_motocicletas.py`.

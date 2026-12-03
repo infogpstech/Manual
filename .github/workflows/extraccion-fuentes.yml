@@ -20,6 +20,7 @@ on:
       - "scripts/integrar_iconos_sleep_mode_m7.py"
       - "scripts/integrar_st907_sin_pdf.py"
       - "scripts/integrar_dashcam_jc371.py"
+      - "scripts/integrar_parte_iv_motocicletas.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -150,6 +151,8 @@ jobs:
           fi
       - name: Integrate Dashcam JC371 as module 12
         run: python scripts/integrar_dashcam_jc371.py
+      - name: Integrate motorcycle relay from Word part IV
+        run: python scripts/integrar_parte_iv_motocicletas.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas
