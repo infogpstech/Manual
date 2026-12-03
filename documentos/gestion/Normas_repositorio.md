@@ -39,3 +39,10 @@
 - **Planes:** un documento por fase en `documentacion/`.
 - **Changelog:** registros incrementales; no borrar entradas previas.
 - Marcar tareas como completadas solo tras la implementación y pruebas correspondientes; declarar limitaciones beta explícitamente.
+
+
+## Normas editoriales y de interpretación del contenido técnico
+- No agregar términos, obligaciones, advertencias ni interpretaciones legales que no estén expresamente establecidos en el manual o solicitados por el responsable del proyecto. No convertir una instrucción técnica en una explicación o requisito legal por iniciativa propia.
+- Las ampliaciones permitidas son de carácter técnico: pueden aclarar procedimientos, conceptos, dependencias, riesgos técnicos y criterios de verificación, siempre que respeten el alcance, los términos y el sentido indicados por el manual. No sustituir términos del manual por conceptos distintos ni inferir reglas que no estén documentadas.
+- Si un tema no está suficientemente definido, conservar el criterio escrito y señalar la ambigüedad para consulta; no completarla con suposiciones legales ni con interpretaciones personales.
+- Micrófono: respetar la instrucción operativa del manual. El técnico coordina y trata el servicio únicamente con el titular del vehículo/contrato o la persona contratante indicada; no debe comunicar la existencia o el servicio del micrófono a conductores, usuarios u otras personas ajenas al contrato. No añadir explicaciones legales ni requisitos individuales de autorización que no figuren en el manual.
