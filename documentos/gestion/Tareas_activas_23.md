@@ -1,0 +1,26 @@
+# Tareas activas — continuación 23
+
+Repositorio: infogpstech/Manual  
+Rama de trabajo: redesign/manual-ux-2026-11-30  
+Rama base protegida: main (NO MODIFICAR).
+
+## Cierres QA — 2026-12-03
+- MAN-UX-IMG-LOCK-001 y MAN-UX-PARTV-IMG-006C: COMPLETADAS; M7 lock/unlock, Sleep Mode y testigo de motor visibles en 390/1366.
+- MAN-UX-WARN-CLASS-002: COMPLETADA; 17 cuadros (13 advertencias, 4 notas), iconos correctos.
+- MAN-UX-DOC-CONTROL-001: COMPLETADA; M10 §10.5 cuatro registros/dos columnas; M1 sin tabla histórica.
+- MAN-UX-RECEPTION-012: responsive/teclado PASS; lector de pantalla trasladado a Beta post-despliegue, no bloquea.
+- MAN-UX-INDICATORS-001: COMPLETADA CON LIMITACIÓN; no existe fuente EPC dedicada, no se inventa ni se equipara con Check Engine.
+- Chromium run 47121400697: responsive 67/67 PASS; navigation 110/110 PASS; Pages 47121400273 SUCCESS; axe 0 violaciones/0 fatales, REVIEW por tres incomplete (M7 iframes, tablas M8/M10).
+
+## MAN-UX-RECEPTION-IMG-009F — legibilidad móvil del formulario de recepción
+- Estado: EN CURSO — auditoría visual detecta texto pequeño.
+- Fuente: assets/images/m3_formato_orden_trabajo_recepcion.webp, 1200×1031 px.
+- En viewport 390 px se renderiza a 308×265 px; los campos pequeños son difíciles de leer en la vista previa.
+- Respaldo exacto M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
+- Corrección propuesta: añadir enlace accesible «Ver formulario ampliado» que abra el WebP original en una pestaña nueva; conservar la vista previa y el recurso sin edición/redibujo.
+- Aceptación: enlace visible y teclado accesible; href al asset original; popup carga HTTP 200; M3 390/1366 sin overflow ni errores; no cambiar texto técnico ni formulario.
+
+## Pruebas Beta no bloqueantes
+- M3: lector de pantalla para recepción y discrepancias.
+- M7: cuatro reproductores externos.
+- M8/M10: tablas con teclado/lector de pantalla y asociación de encabezados.

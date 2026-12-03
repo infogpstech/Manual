@@ -383,3 +383,10 @@
 - Cambio propuesto: añadir enlace accesible «Ver formulario ampliado» al WebP original en pestaña nueva; conservar la vista previa y no editar/redibujar el formulario.
 - Aceptación: href original, target seguro, popup HTTP 200, foco teclado, M3 390/1366 sin overflow ni errores; sin cambios de contenido técnico.
 - Beta de lector de pantalla M3 y tablas M8/M10 permanece posterior al despliegue, no bloquea.
+
+
+### MAN-CP-MAN-RECEPTION-IMG-009F-START
+- Fecha: 2026-12-03. HEAD inicial: a7dfb34daf20c79e443a1f31ef8151695293c204.
+- Respaldo M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
+- Se inicia mejora de legibilidad del formulario de orden de trabajo en móvil mediante enlace al recurso original, sin modificar el contenido ni el archivo de imagen.
+- Siguiente: inspeccionar CSS del contenedor, añadir enlace accesible y test Playwright de popup/HTTP 200; luego Chromium responsive y checkpoint de cierre.
