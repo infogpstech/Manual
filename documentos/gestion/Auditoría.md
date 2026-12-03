@@ -4895,3 +4895,15 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Captura M9/390 previa mostró distribución excesiva de espacios en tarjetas de cinco pasos; se alinea el texto de tarjetas de flujo/diagnóstico a la izquierda. También se aplica a los textos compactos de paso M3; párrafos largos siguen justificados.
 - El harness comprueba títulos a la izquierda, párrafos justificados con hyphenation y tarjetas de pasos alineadas a la izquierda.
 - Run 47022490483 aprobó la primera ronda M3: 63/63 responsive, 105/105 navegación, axe 22 escaneos/0 violaciones, Pages SUCCESS. El commit 23d1ce4 tiene ejecución pendiente.
+
+
+### MAN-UX114/117 — resultados de QA (2026-12-03)
+- Run 47023437636: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas.
+- Pages run 47023560829 SUCCESS sobre commit descendiente 1c653366 que incluye el código de 23d1ce4.
+- Capturas M3/390 y M9/390 inspeccionadas: imágenes de pasos dentro de su texto, título M9 simplificado y tarjetas con alineación izquierda. La lectura de párrafos sigue justificada.
+- MAN-UX114/117 siguen abiertas hasta completar revisión de todo el manual.
+
+### MAN-UX115 — paridad documental
+- Respaldos DOCX verificados: los siete blobs de Partes I–VII coinciden entre commit fuente c3307d8 y la rama actual; los archivos Word originales no han cambiado.
+- Artefacto de extracción #29 (run 46878861942, commit c3307d8) contiene TXT de siete DOCX y PDF; se usa como evidencia previa porque los SHA de los siete DOCX son idénticos a los actuales.
+- Nuevo comparador añadido. Primera ejecución falló en el integrador de infografía M3 antes de ejecutar la auditoría; no falló la extracción (549 filas, 0 errores). Modo parity-only incorporado; ejecución pendiente.

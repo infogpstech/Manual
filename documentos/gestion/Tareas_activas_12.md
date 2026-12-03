@@ -151,3 +151,17 @@
 - Texto de tarjetas de pasos/flujo en M3/M8/M9 se alinea a la izquierda para evitar huecos excesivos; párrafos extensos continúan justificados con guionado automático.
 - M3 títulos ya simplificados; se mantiene la explicación completa en el cuerpo.
 - Estado: EN CURSO; pendiente QA del commit 23d1ce4 y revisión visual de todas las secciones.
+
+
+### MAN-UX114/117 — avance verificado (2026-12-03)
+- Commit de producto `23d1ce44c1f85d150c787a923952b2a81f7bc419`.
+- Run 47023437636 SUCCESS: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas.
+- Pages build/deploy SUCCESS en run 47023560829 (commit descendiente 1c653366, incluye el código 23d1ce4).
+- Captura M9/390 inspeccionada: título «Evaluación previa» y tarjetas de pasos con texto alineado a la izquierda; se conserva la justificación en párrafos largos. M3/390 inspeccionada con imágenes integradas por paso.
+- Estado: EN CURSO; falta revisión global de imágenes y títulos restantes.
+
+### MAN-UX115 — herramienta de auditoría Word→HTML
+- Se añade `scripts/auditar_paridad_word_html.py`, que compara los bloques extraídos de las siete fuentes DOCX con M1–M10 y genera TSV/Markdown con coincidencias candidatas.
+- El algoritmo no declara omisiones automáticamente; los candidatos deben revisarse manualmente y no autoriza importar contenido técnico inseguro, obsoleto, específico de modelo o sin derechos.
+- Primera ejecución run 47023860214 falló antes del nuevo paso por un guard existente en `integrar_infografia_m3.py` («diff CSS fuera de la regla image17»), ajeno al comparador.
+- Se añade modo `[parity-only]` al workflow para omitir integradores de imágenes y ejecutar solo extracción/auditoría. Run 47024196537 en curso.

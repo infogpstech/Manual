@@ -135,3 +135,15 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Primera ronda M3 de títulos/tipografía aprobada en run 47022490483: responsive 63/63 PASS, navegación 105/105 PASS, axe 22 escaneos/0 violaciones, Pages SUCCESS.
 - Se acortan títulos redundantes de M4/M7/M8/M9 manteniendo IDs y numeración; las tarjetas de pasos en M3/M8/M9 pasan a alineación izquierda, mientras los párrafos extensos siguen justificados y con guionado.
 - QA del commit 23d1ce4 pendiente.
+
+
+## MAN-UX114/117 — validación de segunda ronda (2026-12-03)
+- Run 47023437636 SUCCESS: 63/63 responsive, 105/105 navegación, axe 22 escaneos/0 violaciones.
+- Captura M9/390 inspeccionada: el título es más breve y las tarjetas de cinco pasos ya no justifican líneas estrechas; el texto se alinea a la izquierda. M3 mantiene los párrafos justificados y las tarjetas de procedimiento legibles.
+- Pages build/deploy SUCCESS en run 47023560829, descendiente que contiene los cambios del commit 23d1ce4.
+- MAN-UX114/117 continúan abiertas hasta revisión global de encabezados, párrafos, tablas e imágenes.
+
+## MAN-UX115 — auditoría de paridad Word→HTML (2026-12-03)
+- Se añade un comparador de siete TXT DOCX frente a los bloques de texto de M1–M10; produce un inventario candidato, no una decisión automática.
+- Run 47023860214 se detuvo en un integrador existente que rechaza cambios CSS no relacionados con image17. Se incorpora un modo parity-only que omite los siete integradores y ejecuta extracción + auditoría.
+- Run 47024196537 pendiente; revisar el artefacto y clasificar candidatos por seguridad, vigencia, derechos y correspondencia editorial.
