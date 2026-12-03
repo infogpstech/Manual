@@ -6249,3 +6249,15 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 - Se retira solo el párrafo redundante de referencia del control remoto en M3; fotografía y demás textos intactos. M4/M7 mantienen iconos operativos lock/unlock.
 - QA añade comprobación de ausencia del párrafo en M3.
 - MAN-REMOTE-ICON-COPY-001: IMPLEMENTADA; QA pendiente. main intacta.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para conservar 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-FORM-REPLACE-001-QA-ASSERTION-FIX
+- Fecha: 2026-12-03. HEAD base: 37d852e463b019d3f4c746c8b80c1ba2ed1d8cea.
+- Run 47137406802: 3 suites Chromium concluyeron; navegación/axe PASS; responsive FAIL únicamente por test que contaba m1_inspeccion_de_vehiculo_4.png como formulario duplicado porque comparte la clase CSS img-formulario-orden.
+- Producción correcta: el PNG antiguo target fue sustituido; existe una sola instancia de m3_formato_orden_trabajo_recepcion.webp con enlace ampliado; m1_inspeccion_de_vehiculo_4.png es un ejemplo diferente que se conserva.
+- Backup QA script: 9ad8b6752275227046cd6316b39ffa08d16d45db. Nuevo blob QA corregido: 0365a00272e827116b0f13a7238a481db8e6098b. El filtro de prueba se restringe al archivo canónico.
+- Siguiente: commit de corrección QA y repetir workflow completo. No se revierte ni altera contenido productivo. main intacta.

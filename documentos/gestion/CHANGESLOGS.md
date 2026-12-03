@@ -1844,3 +1844,8 @@
 - Se retira la cifra 4–5 cm no respaldada por los DOCX y se mantiene «longitud necesaria». Detalles de empalme T por calibre pendientes de validación.
 - Respaldo M4: blob no versionado `8ed35429ea3e878400b683fe657165f18cad95bb`.
 - QA pendiente.
+
+
+## 2026-12-03 — MAN-M4-SPLICE-STRUCTURE-001, detalle preservado
+- Se completan dos detalles de la fuente Parte IV en la sección 4.2: corte mecánico de cinta sin dejar espacio y cobertura de la unión con su guarda de goma.
+- Respaldo M4 previo: blob no versionado `01e5f6ff752aa1c03e991580e667330981f24a70`. QA pendiente.

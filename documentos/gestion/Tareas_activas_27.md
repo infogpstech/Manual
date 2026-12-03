@@ -136,3 +136,8 @@ Fecha: 2026-12-03.
 - M4 §4.2 reestructurada con encabezados, párrafos y listas semánticas; se explicita el uso del Wester Short para extender el arnés y conectar el pulsador SOS.
 - La medida no respaldada de 4–5 cm se sustituye por «longitud necesaria», conforme al criterio de Parte II. Los detalles de empalme T por calibres quedan pendientes de validación técnica.
 - Respaldo exacto M4: blob no versionado `8ed35429ea3e878400b683fe657165f18cad95bb`. QA pendiente.
+
+
+### MAN-M4-SPLICE-STRUCTURE-001 — preservación de detalles de encintado
+- Revisión de Code Review detectó dos detalles de Parte IV que debían conservarse en la reestructuración: corte mecánico sin dejar espacio y cobertura de la unión junto con la guarda de goma.
+- Se incorporan ambos detalles sin cambiar el procedimiento base. Respaldo exacto previo de M4: blob no versionado `01e5f6ff752aa1c03e991580e667330981f24a70`. QA pendiente.
