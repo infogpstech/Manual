@@ -2751,3 +2751,9 @@
 - Las primeras dos ejecuciones UX105 detectaron errores del harness al serializar Element; corregido y verificado en la ejecución final. No se cambió código productivo.
 - Pendiente global UX101: lector de pantalla, contraste/WCAG y revisión manual de reproductores/estados interactivos.
 - Rama `main` no modificada. No fusionar la rama divergida.
+
+
+### MAN-CP-MAN-UX100-PRODUCTION-FIGURE-QA
+- Se amplía `scripts/qa/visual-manual.cjs` para verificar la figura SVG del multímetro y su leyenda en el módulo M5 productivo a 360/768/1366 px.
+- Verifica clase `figure-block-context`, leyenda adyacente debajo de la figura, ausencia de float, carga del SVG, overflow y errores JS; genera tres capturas adicionales.
+- Estado: test incorporado; ejecución Chromium pendiente. Sin cambios productivos.

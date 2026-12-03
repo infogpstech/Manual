@@ -37,11 +37,32 @@ const results=[]; const failures=[];
     finally{await page.close();}
    }
   }
+  for(const width of [360,768,1366]){
+   const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
+   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   let status=null;
+   try{
+    const response=await page.goto('http://127.0.0.1:4173/modulos/modulo5.html',{waitUntil:'networkidle',timeout:60000});
+    status=response?.status()??null;
+    await page.waitForFunction(()=>{const img=document.querySelector('img[src="../assets/images/m5_multimetro_digital.svg"]');return !!img?.closest('.img-container')?.dataset.imageLayoutProcessed;},{timeout:15000});
+    const metrics=await page.evaluate(()=>{const img=document.querySelector('img[src="../assets/images/m5_multimetro_digital.svg"]');const figure=img?.closest('.img-container');const caption=figure?.nextElementSibling;const a=figure?.getBoundingClientRect();const b=caption?.getBoundingClientRect();const doc=document.documentElement;return {figureClass:figure?.className||'',captionAdjacent:caption?.tagName==='P'&&!!caption.querySelector('em'),captionBelow:!!a&&!!b&&b.top>=a.bottom-1,floatStyle:figure?getComputedStyle(figure).float:'',imageLoaded:!!img&&img.complete&&img.naturalWidth>0,horizontalOverflow:doc.scrollWidth>innerWidth+1,documentWidth:doc.scrollWidth,viewportWidth:innerWidth};});
+    if(status!==200)failures.push('modulo5.html/'+width+': HTTP '+status);
+    if(!metrics.figureClass.split(/\\s+/).includes('figure-block-context'))failures.push('modulo5.html/'+width+': figura no quedó en bloque contextual ('+metrics.figureClass+')');
+    if(!metrics.captionAdjacent||!metrics.captionBelow)failures.push('modulo5.html/'+width+': leyenda no permanece debajo y adyacente a la figura');
+    if(metrics.floatStyle!=='none')failures.push('modulo5.html/'+width+': figura recibe float inesperado '+metrics.floatStyle);
+    if(!metrics.imageLoaded)failures.push('modulo5.html/'+width+': SVG de multímetro no cargó');
+    if(metrics.horizontalOverflow)failures.push('modulo5.html/'+width+': overflow '+metrics.documentWidth+'>'+metrics.viewportWidth);
+    if(errors.length)failures.push('modulo5.html/'+width+': errores JS '+errors.join(' | '));
+    results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},httpStatus:status,...metrics,pageErrors:errors});
+    await page.screenshot({path:path.join(OUTPUT,'production-m5-'+width+'.png'),fullPage:true,animations:'disabled'});
+   }catch(e){failures.push('modulo5.html/'+width+': '+e.message);results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},error:e.message});}
+   finally{await page.close();}
+  }
  } finally {await browser.close();}
- const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
  fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
  const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
- const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 10 mockups × 4 viewports = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10, no el sitio productivo completo.'].join('\n')+'\n';
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 pruebas de mockups M1–M10 + 3 pruebas de figura/leyenda en M5 productivo = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10, no el sitio productivo completo.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
  console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
  if(failures.length)process.exitCode=1;

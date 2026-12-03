@@ -1401,3 +1401,6 @@
 
 
 | 2026-12-03 | documentos/gestion/Plan_QA_visual_UX101.md, documentos/gestion/Plan_implementacion_UX104.md, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX104 / MAN-UX105 | Chromium PASS: 40/40 pruebas responsive M1–M10 y 21/21 pruebas de navegación/teclado. Se registra la corrección M5 y los artefactos; lector de pantalla/WCAG sigue pendiente manual. |
+
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_8.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003 | Se amplía QA Chromium para comprobar la figura SVG del multímetro y su leyenda en M5 productivo en tres viewports, sin alterar la página; ejecución pendiente. |

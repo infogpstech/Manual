@@ -24,3 +24,10 @@
 - IDs duplicados 0. Acordeones 38/38 con type=button, panel adyacente con ID único y ARIA dinámico gestionado por main.js.
 - main.js presente en 10/10 módulos; toggles de navegación 10/10 más index con aria-controls/aria-expanded.
 - Sin cambios de código. QA real de teclado, lector de pantalla, consola y responsive pendiente por navegador autorizado. Evidencia: Auditoria_Navegacion_Estatica_2026-12-02.md.
+
+
+## MAN-UX-IMG-FLOW-003 — ampliación de QA real de figura/leyenda M5 (2026-12-03)
+- Tras disponer de Chromium se amplía la suite para visitar también `modulos/modulo5.html` en 360, 768 y 1366 px.
+- Criterios: `image-layout.js` asigna `figure-block-context` al SVG del multímetro; la leyenda en cursiva permanece en el párrafo hermano inmediato posterior; el párrafo queda debajo de la figura; float computado none; imagen cargada y página sin overflow/errores JS.
+- Capturas específicas `production-m5-360/768/1366.png` se adjuntan al artefacto QA visual.
+- Sin cambios al módulo productivo ni al algoritmo de distribución. La prueba de navegador se ejecuta antes de cerrar UX100.

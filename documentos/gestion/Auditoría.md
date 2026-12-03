@@ -4615,3 +4615,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Artefacto `qa-navigation-manual-5` ID `15671821388` con capturas e informe.
 - Dos ejecuciones previas fallaron únicamente por serialización incorrecta de nodos DOM en el harness; corregido sin modificar la aplicación. La ejecución final completa pasó.
 - MAN-UX105 queda cerrada para los controles automatizados descritos. Lector de pantalla y evaluación WCAG siguen pendientes manualmente.
+
+
+### MAN-UX-IMG-FLOW-003 — prueba de navegador real de figura/leyenda en M5
+- La matriz general M1–M10 cubre mockups; para cerrar la única regla productiva afectada se añade prueba específica a `modulos/modulo5.html`.
+- Se inspecciona el SVG `m5_multimetro_digital.svg` y su leyenda en cursiva en tres viewports; se comprueba clase contextual, adyacencia, orden vertical, float, carga y overflow.
+- La prueba se integra al mismo workflow Chromium y conserva capturas diferenciadas del módulo productivo. Pendiente ejecución.
