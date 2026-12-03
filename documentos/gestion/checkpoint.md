@@ -2542,3 +2542,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-CSS
 - CSS comparte una única regla base entre `.feasibility-flow` y `.diagnostic-flow`; no añade estilos duplicados.
 - Commit: `3c07756e0cfb7d2703881779035ddee7579f4052`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-MOCKUP
+- Mockup M8 se alinea con los seis pasos exactos de M8 productivo; la lista de reclamos permanece con clase `.steps`.
+- Commit: `01e4b29f2e748cceb469ac75576592b57d588c06`.
