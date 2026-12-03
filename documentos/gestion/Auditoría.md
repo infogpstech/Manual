@@ -5101,3 +5101,23 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Comparación contra respaldo M6 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1: inserción y ajuste acotados a los dos puntos auditados.
 - Code Review estático: estructura de etiquetas sin cambios relativos, IDs únicos; no se añadieron instrucciones de restauración eléctrica, pinouts, pruebas de corte, desconexión de batería ni conducción.
 - QA Chromium responsive, navegación/teclado, axe-core y Pages pendiente.
+
+
+### MAN-UX115-M6-RESTORE-FINISH-01 — QA y cierre
+- Commit probado: 4e7400fbfc4a29002284a75be04ca069a193605b.
+- QA visual run 47098438059 SUCCESS: responsive 63/63; M6 productivo a 390/1366 px sin overflow, imágenes rotas, alt ausentes ni incidencias.
+- Navegación/teclado: 105/105 PASS.
+- axe-core: 22 escaneos, 0 violaciones; M6 sin incomplete en 390/1366. El informe global permanece REVIEW por iframe M7 y un elemento incomplete M10 móvil, ajenos al cambio.
+- Pages build/deploy run 47098435074 SUCCESS. Captura móvil M6 390 px inspeccionada; 6.6 se integra sin overflow.
+- Resultado: MAN-UX115-M6-RESTORE-FINISH-01 COMPLETADA.
+
+
+### MAN-UX115-M8-POWER-01 — auditoría de Parte VII 487–660
+- Fuente: artefacto Word→HTML 15683977547, bloques 487–660.
+- M8 8.2.1, líneas 115–122: cubre equipo descontinuado, daño físico, recepción GNSS, registro de indicadores, consulta a monitoreo y soporte. No menciona interrupción de alimentación como causa posible de ausencia de ubicación.
+- Decisión: añadir una causa general de posible interrupción de alimentación y derivar cualquier comprobación eléctrica a personal autorizado y procedimiento aprobado para el vehículo. No dar instrucciones para reconectar, puentear o manipular conductores durante el triage.
+- M8 8.1.2 y 8.2.3 ya limitan la primera revisión a observación y derivación técnica. M8 8.3 cubre reclamos; su tabla cubre no arranque tras bloqueo, accesorios, movimiento con vehículo apagado, botón de pánico, descarga de batería y relé con ruido.
+- Bloques 506–510 (transmisión/cobertura/GNSS) ya tienen cobertura en M8 8.2.2. Bloques 578–592 y 645–660 tienen cobertura inicial en M8/M2/M4.
+- No importar: reubicación oculta del equipo (501), sustitución REC o lista de modelos sin proceso validado (493, 496, 513–514), pruebas con probador/multímetro en fusibles (543–547), inversión de relés y terminales (570), desconectar GPS y volver a arrancar (603–605), pines 30/87a y activación manual de relés (609–611), cortes o reconexiones genéricas (619–634), colores/pines de ignición y botón de pánico (638–660).
+- Riesgo cruzado: M8 8.1.2 remite la revisión de señal de ignición a M7; M7 conserva el procedimiento de prueba de corte marcado por MAN-UX-SAFETY-011 P0. No desbloquear ni usar ese método; mantenerlo registrado para revisión separada.
+- Resultado: una omisión general segura para M8 8.2.1; los demás candidatos están cubiertos o bloqueados por falta de documentación OEM/procedimiento aprobado.

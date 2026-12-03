@@ -129,3 +129,18 @@
 - Archivo: modulos/modulo6.html, sección 6.6.
 - Se añadieron los criterios de fijación/aislamiento/cableado y confirmación condicional con monitoreo.
 - Code Review estático preliminar PASS; QA pendiente.
+
+
+### Cierre MAN-UX115-M6-RESTORE-FINISH-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit: 4e7400fbfc4a29002284a75be04ca069a193605b.
+- QA run 47098438059 SUCCESS: responsive 63/63; navegación 105/105; axe 22 escaneos/0 violaciones; M6 sin incomplete. Pages 47098435074 SUCCESS.
+- Captura móvil M6 inspeccionada sin overflow.
+
+## MAN-UX115-M8-POWER-01 — diagnóstico de posible pérdida de alimentación
+- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
+- Archivo: modulos/modulo8.html, sección 8.2.1.
+- Omisión: M8 contempla daño físico, GNSS y soporte, pero no menciona la interrupción de alimentación como causa posible de ausencia de ubicación.
+- Añadir solo la causa general y la derivación de cualquier revisión eléctrica a personal autorizado/procedimiento aprobado. No incluir reconexión, puentes ni intervención durante triage.
+- Bloqueos: reubicación oculta, REC/modelos, fusibles/relés, pines, pruebas de corte, desconectar GPS para arrancar y colores de señal. MAN-UX-SAFETY-011 P0 sigue bloqueada.
+- Próximo: respaldar M8, implementar, revisar diff/Code Review y QA.

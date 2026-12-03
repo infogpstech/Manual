@@ -5286,3 +5286,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - La primera ejecución del comparador quedó más tiempo del previsto en el cálculo difuso. Se optimiza el algoritmo: normalización y tokens precalculados por bloque HTML; cobertura de términos en lugar de SequenceMatcher repetido.
 - El reporte mantiene estados candidatos y requiere revisión humana; no cambia los umbrales ni importa contenido automáticamente.
 - Run parity-only anterior 47024196537 sigue ejecutándose sobre su SHA inmutable; esta optimización se probará en la nueva ejecución.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-PARITY-OPT-2
+- Fecha: 2026-12-03. HEAD previo: `9df547040a117fa51a0058eac5f1127065a8c1fa`.
+- Se optimizó el comparador para precalcular tokens y medir cobertura de términos, eliminando SequenceMatcher repetido sobre cientos de miles de pares.
+- Se amplía la condición parity-only para reconocer el término «paridad» en el mensaje del commit, evitando que se ejecuten integradores de imágenes ajenos a la auditoría documental.
+- Próxima ejecución con commit [parity-only] pendiente.

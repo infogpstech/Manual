@@ -1,11 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PARITY-OPT-2
-- Fecha: 2026-12-03. HEAD previo: `9df547040a117fa51a0058eac5f1127065a8c1fa`.
-- Se optimizó el comparador para precalcular tokens y medir cobertura de términos, eliminando SequenceMatcher repetido sobre cientos de miles de pares.
-- Se amplía la condición parity-only para reconocer el término «paridad» en el mensaje del commit, evitando que se ejecuten integradores de imágenes ajenos a la auditoría documental.
-- Próxima ejecución con commit [parity-only] pendiente.
-
 ### MAN-CP-MAN-UX115-PARITY-FIX
 - Fecha: 2026-12-03. HEAD previo: `0a6afef4f4f8047e4f7f590280ca01ac35584276`.
 - Run 47024825809 llegó a la nueva auditoría, pero falló con NameError: tokens no definido debido a una sustitución incompleta del optimizador. Se corrigen las referencias a words() y se reemplaza el cálculo difuso por cobertura de términos precalculados.
@@ -245,3 +239,13 @@
 - Code Review estático preliminar PASS: cambio acotado, IDs únicos y sin cambios relativos de etiquetas.
 - QA Chromium responsive, navegación/teclado, axe-core y Pages pendiente.
 - Próximo: ejecutar workflow y revisar artefactos antes de cerrar.
+
+### MAN-CP-MAN-UX115-M8-POWER-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit previo verificado: 4e7400fbfc4a29002284a75be04ca069a193605b.
+- MAN-UX115-M6-RESTORE-FINISH-01 completada. QA 47098438059 SUCCESS (responsive 63/63, navegación 105/105, axe 22 escaneos/0 violaciones); Pages 47098435074 SUCCESS.
+- Nueva tarea: MAN-UX115-M8-POWER-01, revisión Parte VII 487–660.
+- Hallazgo: M8 8.2.1 no contempla interrupción de alimentación como posible causa de ausencia de ubicación.
+- Decisión: añadir causa general y derivar la comprobación eléctrica a personal autorizado/procedimiento aprobado, sin reconectar ni manipular conductores durante triage.
+- Mantener bloqueados métodos de fusibles/relés, pines, cortes, REC/modelos no validados y reubicación oculta. MAN-UX-SAFETY-011 P0 sigue bloqueada.
+- Próximo: respaldar e implementar en M8 8.2.1, Code Review y QA.

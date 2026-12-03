@@ -221,3 +221,17 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - La confirmación con monitoreo se exige solo cuando el proceso vigente lo requiera.
 - Respaldo: 124812e0d48df4da139b7601f4c1dd6f2dc6b7a1. Code Review estático preliminar PASS.
 - QA Chromium/axe/Pages pendiente.
+
+
+### Validación — MAN-UX115-M6-RESTORE-FINISH-01
+- Run 47098438059 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe 22 escaneos/0 violaciones. M6 sin incomplete en 390/1366.
+- Pages run 47098435074 SUCCESS. Captura M6 móvil inspeccionada sin overflow.
+- Tarea atómica completada. MAN-UX115 global continúa abierta.
+
+## MAN-UX115-M8-POWER-01 — diagnóstico de posible pérdida de alimentación (2026-12-03)
+- Estado: auditoría completada; implementación aprobada.
+- Archivo: modulos/modulo8.html, sección 8.2.1.
+- Añadir como posible causa de ausencia de ubicación una interrupción de alimentación; indicar que se registren indicadores y se derive la comprobación eléctrica a personal autorizado y procedimiento aprobado. No reconectar ni manipular conductores durante el triage.
+- No importar reubicación oculta, duración de respaldo interno, REC/modelos no validados, pruebas de fusibles/relés, pines ni cortes.
+- Mantener MAN-UX-SAFETY-011 P0 bloqueada; M8 remite actualmente a un apartado M7 que contiene un método de prueba de corte.
+- Siguiente: respaldar M8, implementar el párrafo/bullet, Code Review y QA.
