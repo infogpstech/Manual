@@ -40,3 +40,11 @@ Continuación de `Tareas_activas_12.md`; no sustituye ni elimina los registros a
 - Revisión visual de M2/M7 productivos a 390/1366 px: legibles y sin overflow horizontal observado. M2 y M7 sin IDs duplicados ni desequilibrio de tags.
 - GitHub API reporta `main.protected=false`; no se modifica main, pero el administrador debe habilitar protección real.
 - No existe lista Beta independiente en las 147 entradas de gestión.
+
+
+### MAN-EDITORIAL-NOLEGAL-001 — fidelidad editorial y límites de interpretación
+- Estado: NORMA REGISTRADA; aplicación obligatoria en futuras tareas editoriales y técnicas.
+- Requisito: no introducir términos, obligaciones ni interpretaciones legales que no estén expresamente en el manual o hayan sido solicitadas por el responsable.
+- Requisito técnico: se permite ampliar y aclarar explicaciones técnicas, siempre que se mantengan los términos, el alcance y el sentido del manual.
+- Si falta información, registrar la ambigüedad y consultar; no completar con supuestos legales o personales.
+- Micrófono: el técnico trata el servicio exclusivamente con el titular del vehículo/contrato o contratante indicado. No debe mencionar el micrófono a conductores, usuarios ni personas ajenas al contrato. No agregar explicaciones legales ni autorizaciones individuales no establecidas en el manual.
