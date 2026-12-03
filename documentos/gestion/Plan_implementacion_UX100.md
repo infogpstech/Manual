@@ -37,3 +37,11 @@ Evitar que una figura con leyenda adyacente se separe visualmente de ella por la
 3. No se modifica contenido ni orden DOM.
 4. Pruebas estáticas y Code Review favorables.
 5. No declarar aceptación visual sin navegador real.
+
+
+## Resultado Chromium real — aceptación de figura y leyenda M5 (2026-12-03)
+- Run `47006495244` SUCCESS; suite responsive extendida: **43/43 PASS** (40 mockups M1–M10 y 3 viewports del M5 productivo).
+- M5 productivo probado a 360, 768 y 1366 px: SVG cargado; clase `figure-block-horizontal`; leyenda en cursiva es el párrafo hermano inmediato, permanece debajo de la figura; float computado `none`; sin overflow ni excepciones JS.
+- La clasificación `figure-block-horizontal` es correcta por la relación de aspecto apaisada y cumple el requisito de mantener la figura en bloque. No se requirió cambio a `image-layout.js` ni al HTML/CSS productivo.
+- Capturas `production-m5-360/768/1366.png`; artefacto `qa-visual-manual-9`, ID `15671372944`. La captura 360 px fue inspeccionada y muestra la ilustración y la leyenda consecutivas.
+- **MAN-UX-IMG-FLOW-003: cerrada** para la asociación responsive de figura/leyenda probada. El resto de UX101 mantiene sus pendientes manuales de accesibilidad.

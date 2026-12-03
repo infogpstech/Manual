@@ -37,3 +37,11 @@
 - Run `47005956821`: 40/40 mockups PASS; las tres comprobaciones M5 productivo fallaron solo por un criterio de test demasiado estricto: el SVG apaisado recibe correctamente `figure-block-horizontal`, no `figure-block-context`.
 - En los tres viewports, leyenda adyacente y debajo, float none, SVG cargado y sin overflow. Se ajusta el test para aceptar ambos estados de bloque.
 - No es defecto del producto; pendiente repetir test con criterio correcto.
+
+
+### Cierre MAN-UX-IMG-FLOW-003 — figura y leyenda contextual M5 (2026-12-03)
+- Estado: **PASS / cerrada** en el alcance de asociación responsive de figura y leyenda.
+- Run `47006495244` SUCCESS; QA extendida 43/43 PASS: 40 mockups M1–M10 y M5 productivo a 360/768/1366 px.
+- M5: `m5_multimetro_digital.svg` cargado; `figure-block-horizontal` (bloque, no float); leyenda en cursiva permanece en el párrafo hermano inmediato debajo; sin overflow ni errores JS.
+- Captura 360 px inspeccionada; artefacto `15671372944` contiene las tres capturas productivas y reportes.
+- No fue necesario modificar el algoritmo `image-layout.js`, HTML productivo, CSS ni contenido.

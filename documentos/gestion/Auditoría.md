@@ -4628,3 +4628,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - El test inicial exigía solo `figure-block-context`, condición demasiado restrictiva: la figura horizontal también permanece en bloque, con float `none`, y su leyenda sigue inmediatamente debajo. Las métricas confirmaron caption adyacente/debajo, SVG cargado y sin overflow a 360/768/1366 px.
 - Se corrige el criterio automatizado para aceptar `figure-block-context` o `figure-block-horizontal`, manteniendo como bloqueantes la leyenda fuera de posición, float distinto de none, imagen sin carga, overflow y errores JS.
 - No se modifica la aplicación ni el algoritmo de distribución; nueva ejecución pendiente.
+
+
+### MAN-UX-IMG-FLOW-003 — cierre tras Chromium real (2026-12-03)
+- Run `47006495244` SUCCESS. Suite responsive: 43/43 PASS (40 mockups + 3 pruebas del M5 productivo).
+- `m5_multimetro_digital.svg`: cargado en 360/768/1366 px; clase `figure-block-horizontal`, float none; párrafo de leyenda inmediato debajo; sin overflow ni errores JS.
+- Captura móvil 360 px inspeccionada visualmente: la ilustración y su leyenda aparecen consecutivas y legibles. Artefacto `qa-visual-manual-9`, ID `15671372944`.
+- El test admite `figure-block-context` o `figure-block-horizontal`; ambos son layouts de bloque. No se cambia la aplicación.
+- Tarea MAN-UX-IMG-FLOW-003 cerrada dentro del alcance probado. Lector de pantalla y WCAG siguen fuera de este cierre.

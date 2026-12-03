@@ -2763,3 +2763,10 @@
 - Run `47005956821`: M1–M10 mockups 40/40 PASS; M5 productivo leyenda debajo/adyacente, float none, SVG cargado y sin overflow en 360/768/1366.
 - El test falló al exigir `figure-block-context`; por relación de aspecto horizontal, el algoritmo usa `figure-block-horizontal`, que también cumple el diseño en bloque.
 - Se acepta cualquiera de las dos clases de bloque y se mantienen verificaciones de posición/float/carga/overflow. Sin cambios productivos.
+
+
+### MAN-CP-MAN-UX100-FIGURE-CAPTION-CLOSED
+- Fecha 2026-12-03. Run Chromium `47006495244` SUCCESS; commit bajo prueba `5659caa7ef5e2e4910eea3e750907d0f57f9ee84`.
+- 43/43 PASS: 40 mockups M1–M10 × cuatro viewports + M5 productivo 360/768/1366.
+- M5 SVG multímetro cargado; `figure-block-horizontal`, float none; leyenda inmediata debajo en los tres viewports; sin overflow ni errores JS.
+- Captura móvil inspeccionada; artefacto `15671372944`. MAN-UX-IMG-FLOW-003 cerrada en su alcance. No se modificó HTML/CSS productivo ni image-layout.js.
