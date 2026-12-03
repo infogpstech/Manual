@@ -405,3 +405,11 @@
 - Run 47123754804: navigation 115/115 PASS; responsive 67/67 PASS; axe FAIL por dos violaciones serias label-content-name-mismatch en M3 (390/1366), atribuibles al aria-label que no contiene el texto visible.
 - Acción: eliminar aria-label redundante, mantener «Ver formulario ampliado» como nombre accesible nativo y adaptar la aserción Playwright. No tocar asset ni contenido técnico.
 - Se preservan los cuatro documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GPS Tracker ST, DOCX/PDF).
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009F-AXE-FIX-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base: 24b673c9747d480264f9dc94901ead4102fb63d5.
+- M3 previo con aria-label: blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script previo: df14e15148b60b40c1a4941fb41369f695b1f9d9.
+- Se elimina aria-label redundante del enlace «Ver formulario ampliado»; el texto visible es el nombre accesible nativo.
+- Se refuerza la prueba de visibilidad efectiva y coherencia entre texto visible/nombre accesible, manteniendo popup y verificación del WebP original.
+- Sin cambios al formulario, asset ni contenido técnico. Nueva ejecución QA pendiente.

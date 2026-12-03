@@ -5409,3 +5409,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - axe-core detecta dos violaciones serias label-content-name-mismatch en M3, una por viewport (390/1366), porque aria-label «Abrir el formulario de orden de trabajo en tamaño original» no incluye el texto visible «Ver formulario ampliado».
 - Se corrige retirando aria-label redundante; el texto visible del enlace será el nombre accesible nativo. No se altera el formulario ni su contenido.
 - Respaldo M3: blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c. Respaldo script: blob df14e15148b60b40c1a4941fb41369f695b1f9d9.
+
+
+### MAN-UX-RECEPTION-IMG-009F — corrección axe aplicada — 2026-12-03
+- Se elimina aria-label redundante del enlace «Ver formulario ampliado»; el texto visible se utiliza como nombre accesible nativo y coincide con el nombre anunciado.
+- Se refuerza la prueba Playwright para comprobar visibilidad efectiva, texto, foco nativo, atributos de apertura segura y popup del WebP original.
+- Backups anteriores al ajuste: M3 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script df14e15148b60b40c1a4941fb41369f695b1f9d9.
+- La auditoría anterior registró 2 violaciones serias label-content-name-mismatch en M3; se requiere nueva ejecución para confirmar 0.

@@ -30,3 +30,10 @@ Añadir debajo de la vista previa un enlace accesible «Ver formulario ampliado�
 - El run 47123754804 encontró dos violaciones serias label-content-name-mismatch en M3 (390/1366): el aria-label «Abrir el formulario…» no contenía el texto visible «Ver formulario ampliado».
 - Se eliminará el aria-label redundante y se conservará el texto visible como nombre accesible nativo. El test Playwright comprobará el texto y que cualquier aria-label, si existe, incluya ese texto.
 - Backups: M3 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script df14e15148b60b40c1a4941fb41369f695b1f9d9.
+
+
+## Corrección aplicada — nombre accesible nativo — 2026-12-03
+- Se retira aria-label que no contenía el texto visible «Ver formulario ampliado»; el texto visible pasa a ser el nombre accesible.
+- La aserción Playwright verifica texto, visibilidad real, tabIndex nativo, target/rel seguros y popup con WebP original 1200×1031.
+- Backups: M3 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script df14e15148b60b40c1a4941fb41369f695b1f9d9.
+- Ejecutar nuevamente responsive, navegación y axe; resultado pendiente.

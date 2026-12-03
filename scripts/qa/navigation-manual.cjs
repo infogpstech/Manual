@@ -97,11 +97,11 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   const m3Response=await zoomPage.goto('http://127.0.0.1:4173/modulos/modulo3.html',{waitUntil:'networkidle',timeout:60000});
   record('M3 formulario page HTTP',m3Response?.status()===200,String(m3Response?.status()));
   await zoomPage.locator('button.accordion').first().click();
-  await zoomPage.waitForFunction(()=>{const a=document.querySelector('a.image-zoom-link');return !!a&&a.getBoundingClientRect().width>0;},{timeout:15000});
+  await zoomPage.waitForFunction(()=>{const a=document.querySelector('a.image-zoom-link');const r=a?.getBoundingClientRect(),s=a?getComputedStyle(a):null;return !!a&&r.width>0&&r.height>0&&s.display!=='none'&&s.visibility!=='hidden'&&s.opacity!=='0'&&a.innerText.trim()==='Ver formulario ampliado';},{timeout:15000});
   const zoomLink=zoomPage.locator('a.image-zoom-link[href="../assets/images/m3_formato_orden_trabajo_recepcion.webp"]');
   record('M3 ofrece enlace de ampliación',await zoomLink.count()===1);
-  const zoomAttrs=await zoomLink.evaluate(a=>({target:a.target,rel:a.rel,aria:a.getAttribute('aria-label'),tabIndex:a.tabIndex}));
-  record('Enlace ampliado accesible y seguro',zoomAttrs.target==='_blank'&&zoomAttrs.rel.includes('noopener')&&zoomAttrs.rel.includes('noreferrer')&&zoomAttrs.tabIndex===0&&!!zoomAttrs.aria,JSON.stringify(zoomAttrs));
+  const zoomAttrs=await zoomLink.evaluate(a=>({target:a.target,rel:a.rel,aria:a.getAttribute('aria-label'),text:a.innerText.trim(),tabIndex:a.tabIndex}));
+  record('Enlace ampliado accesible y seguro',zoomAttrs.target==='_blank'&&zoomAttrs.rel.includes('noopener')&&zoomAttrs.rel.includes('noreferrer')&&zoomAttrs.tabIndex===0&&zoomAttrs.text==='Ver formulario ampliado'&&(!zoomAttrs.aria||zoomAttrs.aria.includes(zoomAttrs.text)),JSON.stringify(zoomAttrs));
   await zoomPage.screenshot({path:path.join(OUT,'m3-form-zoom-link-390.png'),fullPage:true});
   const popupPromise=zoomPage.waitForEvent('popup');
   await zoomLink.click();

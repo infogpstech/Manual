@@ -13,7 +13,7 @@ Rama base protegida: main (NO MODIFICAR).
 - Chromium run 47121400697: responsive 67/67 PASS; navigation 110/110 PASS; Pages 47121400273 SUCCESS; axe 0 violaciones/0 fatales, REVIEW por tres incomplete (M7 iframes, tablas M8/M10).
 
 ## MAN-UX-RECEPTION-IMG-009F — legibilidad móvil del formulario de recepción
-- Estado: implementación realizada; QA Playwright/Chromium pendiente.
+- Estado: corrección axe implementada; QA Playwright/Chromium pendiente.
 - Fuente: assets/images/m3_formato_orden_trabajo_recepcion.webp, 1200×1031 px.
 - En viewport 390 px se renderiza a 308×265 px; los campos pequeños son difíciles de leer en la vista previa.
 - Respaldo exacto M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
@@ -38,3 +38,10 @@ Rama base protegida: main (NO MODIFICAR).
 - axe-core: FAIL por 2 hallazgos serios `label-content-name-mismatch`, ambos en M3 (390 y 1366 px). La causa es el aria-label del enlace «Ver formulario ampliado», cuyo texto accesible no contiene el texto visible.
 - Corrección mínima: retirar aria-label redundante y conservar el texto visible como nombre accesible nativo; ajustar test para verificar texto visible y que cualquier aria-label (si existiera) lo contenga.
 - Respaldo M3: blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c. Respaldo navigation script: blob df14e15148b60b40c1a4941fb41369f695b1f9d9.
+
+
+### Corrección de nombre accesible — 2026-12-03
+- Se elimina aria-label redundante del enlace «Ver formulario ampliado»; el texto visible queda como nombre accesible nativo.
+- La prueba ahora verifica visibilidad real (display/visibility/opacity/width/height), texto visible, foco nativo y que cualquier aria-label futuro incluya el texto visible.
+- Backups previos: M3 blob 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script blob df14e15148b60b40c1a4941fb41369f695b1f9d9.
+- QA axe/Chromium pendiente.
