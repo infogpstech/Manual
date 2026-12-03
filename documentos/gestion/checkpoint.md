@@ -391,3 +391,9 @@
 - M5 ya tenía medidas de seguridad para clips, pero faltaba explicitar ese uso limitado. Se añadió una viñeta con la condición «cuando el diseño lo permita», palanca controlada y preferencia por herramientas plásticas.
 - Respaldo previo de `modulos/modulo5.html`: blob `ed9aebc2a53a5b3c7d5c5d82a396e70929ccb864`. Commit de cambio: `257759a69a328db377a5c6a69feae823538f2bc7`.
 - QA M5 y regresión global pendientes.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-2 — pelacables
+- Se completó la siguiente omisión confirmada de Manual Borrador parte II: explicar que el uso correcto del desguarnizador conserva la integridad del conductor y reduce falsos contactos, calentamiento y fallas posteriores.
+- M5 ya detallaba calibre, presión, retiro de aislamiento y conservación de filamentos; se añadió el efecto preventivo que faltaba.
+- Respaldo previo M5: blob `749c63ea51b27784333566e71e6cc43a89204f7c`. Commit: `e926fd239c646fb3ef9aaa7d9f22ac9efa7651a5`. QA pendiente.

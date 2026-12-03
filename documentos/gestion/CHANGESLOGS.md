@@ -1943,3 +1943,6 @@
 
 
 | 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se completa la precisión de uso del desarmador plano: liberar seguros/grapas y pequeñas palancas controladas, con preferencia por herramientas plásticas. QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se completa la explicación del pelacables sobre conservación del conductor y prevención de falsos contactos, calentamiento y fallas eléctricas. QA pendiente. |

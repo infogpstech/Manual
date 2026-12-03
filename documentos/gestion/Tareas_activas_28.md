@@ -132,3 +132,10 @@ Fecha: 2026-12-03.
 - Fuente: Manual Borrador parte II, bloque «Destornilladores».
 - Respaldo: blob `ed9aebc2a53a5b3c7d5c5d82a396e70929ccb864`. Commit: `257759a69a328db377a5c6a69feae823538f2bc7`.
 - Siguiente: revisar la siguiente omisión confirmada de parte II y continuar el cotejo de partes I–VII.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, pelacables
+- Estado: cambio aplicado; QA pendiente.
+- Se añade que el desguarnizador conserva la integridad del conductor y reduce falsos contactos, calentamiento y fallas eléctricas futuras.
+- Fuente: Manual Borrador parte II, bloque «Pela cable o desguarnizador».
+- Respaldo: blob `749c63ea51b27784333566e71e6cc43a89204f7c`. Commit: `e926fd239c646fb3ef9aaa7d9f22ac9efa7651a5`.
