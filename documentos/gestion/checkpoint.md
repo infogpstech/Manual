@@ -2453,3 +2453,8 @@
 ### MAN-CP-MAN-SRC-CONTENT-009-LOCK-IMAGE
 - Matriz Parte V corregida: image13 se marca como extracción compuesta errónea, no como recurso visual para publicar; lock/unlock individuales son los recursos válidos.
 - Commit de matriz: `970a9e014a35b575ace0ced629b02c9b8b4d8dd5`.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-LOCK-IMAGE
+- Matriz II–VI actualizada: la huella repetida de la hoja de candados se identifica como extracción errónea; no debe reutilizarse como imagen compuesta.
+- Commit de matriz: `00eae139cf84ebad342e6457cab47328e3701441`.
