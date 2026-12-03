@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Candidatos de cobertura Word→HTML; requiere cotejo humano."""
+"""Candidatos de cobertura Word→HTML; requiere cotejo humano. Ejecución parity-only."""
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
