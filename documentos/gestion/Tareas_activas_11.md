@@ -13,3 +13,12 @@
 - **Restricciones:** trabajar solo en redesign/manual-ux-2026-11-30; no modificar main; CSS centralizado; cambio mínimo; respaldo exacto de cada archivo antes de editar; comparar con respaldo; Code Review y pruebas; registrar checkpoint en cada commit.
 - **Respaldo de auditoría:** blobs previos de los archivos normativos/gestión conservados en el historial Git; antes de implementación se respaldarán exactamente los archivos de código afectados.
 - **Siguiente:** investigar patrones y soluciones de búsqueda para manuales estáticos, cerrar el alcance funcional (búsqueda por títulos frente a texto completo), completar auditoría de los diez módulos y preparar el plan por fase antes de modificar código.
+
+
+### MAN-UX109 — auditoría estructural ampliada y diseño (2026-12-02)
+- M1–M10 y portada inspeccionados: sidebars consistentes; #manual-toc generado dinámicamente; IDs tema-mN-i creados en runtime.
+- Búsqueda propuesta: texto completo agrupado por acordeón, ocho resultados máximos, normalización de tildes, título/sección + fragmento y navegación al acordeón. Incluir bloques identificados fuera de acordeones.
+- Integración sin editar diez HTML: inyección del formulario desde navigation.js antes del contenido actual del sidebar; CSS centralizado en style.css.
+- Se detectó que el ciclo de foco del drawer no incluye inputs; deberá actualizarse al integrar el buscador.
+- Investigación web externa no disponible en la sesión; limitación registrada sin inventar fuentes.
+- Próximo: respaldo exacto de navigation.js, style.css y navigation-manual.cjs; implementar y ampliar QA Chromium.

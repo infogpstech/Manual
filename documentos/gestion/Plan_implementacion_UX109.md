@@ -31,3 +31,15 @@
 
 ## Criterio de cierre
 No cerrar hasta cumplir los criterios de aceptación registrados en Tareas_activas_11.md, documentar limitaciones y actualizar changelog/checkpoint. Cada commit debe conservar un checkpoint equivalente.
+
+
+## Resultado de auditoría estructural M1–M10 — 2026-12-02
+
+- Los diez módulos comparten la misma estructura de sidebar y TOC. index.html usa la variante portal con introducción antes del índice.
+- Los IDs de acordeón se generan en runtime por navigation.js: tema-mN-i. No se requieren cambios en los diez HTML para enlaces de resultados.
+- Decisión técnica propuesta: índice de texto local completo por acordeón, con título de módulo/sección, fragmento de coincidencia y enlace al acordeón. Añadir también bloques introductorios con ID fuera de acordeones.
+- Normalizar búsqueda eliminando diacríticos y usando minúsculas; exigir coincidencia de todos los términos y priorizar coincidencias en el título.
+- Resultados dinámicos creados con textContent/DOM APIs, no HTML interpolado. Límite inicial de ocho resultados; estado de carga/sin resultados y limpieza.
+- La carga de módulos ya se realiza en paralelo para el TOC; reutilizar los documentos DOMParser en vez de realizar una segunda ronda de fetch.
+- Rutas: portada usa modulos/moduloN.html; páginas internas usan moduloN.html. La navegación de resultados debe cerrar el drawer en móvil, conservar hash, expandir el acordeón y mover el foco al destino.
+- Limitación de investigación: no hay búsqueda web general disponible en esta sesión; no se inventan referencias externas. Se adopta una solución cliente sin backend alineada con el sitio estático.

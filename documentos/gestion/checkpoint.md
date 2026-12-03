@@ -2867,3 +2867,12 @@
 - M7: cuatro iframes YouTube tienen title descriptivo; axe no accede a contenido cross-origin. Subtítulos/controles y lector de pantalla real siguen pendientes.
 - UX106 permanece REVIEW; no se declara certificación WCAG ni accesibilidad integral.
 - Siguiente: validación manual de reproductores y lector de pantalla; continuar tareas UX independientes sin modificar elementos sin evidencia.
+
+
+### MAN-CP-MAN-UX109-AUDIT-DESIGN
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: 938a7a7e70987ccf2ba5fd5ce7994ed42f38ed83.
+- Auditoría ampliada M1–M10: paneles laterales homogéneos; TOC dinámico; IDs tema-mN-i asignados en runtime; rutas relativas distintas para portada y páginas internas.
+- Diseño propuesto: búsqueda local de texto completo por acordeón, normalizada sin tildes, ocho resultados, fragmento de coincidencia y navegación al acordeón; incluir bloques identificados externos a paneles.
+- Integración propuesta sin editar diez HTML: formulario y resultados inyectados por navigation.js; estilos centralizados; ciclo de foco del drawer ampliado para input.
+- Limitación: no hay búsqueda web general disponible; se basa el diseño en arquitectura y QA del proyecto sin atribuir fuentes externas.
+- Siguiente: respaldar archivos y comenzar implementación mínima con pruebas Chromium.

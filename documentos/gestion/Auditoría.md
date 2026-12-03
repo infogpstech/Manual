@@ -4732,3 +4732,19 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - **Resultado automatizado:** 22/22 escaneos HTTP 200, 0 violaciones axe-core, 0 errores JS; M7 conserva 1 regla incomplete por viewport y M10 móvil 1 regla incomplete con cuatro nodos. El estado global permanece REVIEW.
 - **Pendiente:** revisar manualmente reproductores y subtítulos; probar con lector de pantalla real (NVDA/VoiceOver/TalkBack) y teclado. No hay evidencia para cerrar estos puntos desde el artefacto automatizado.
 - **Decisión:** no modificar CSS ni HTML; no hay violación confirmada que justifique un cambio de producto. Continuar con la validación manual cuando exista entorno de lector de pantalla y revisión de medios.
+
+
+### MAN-UX109 — auditoría estructural ampliada M1–M10 (2026-12-02)
+
+- Se inspeccionan los diez HTML productivos y la navegación compartida.
+- **Consistencia del panel:** M1–M10 contienen un único #manual-sidebar y #manual-toc, con el mismo botón #manual-nav-toggle y aria-controls correspondiente. En la portada index.html el panel es #manual-sidebar.portal-sidebar, con introducción y TOC.
+- **Estructura de módulos:** los diez HTML contienen botones .accordion con panel .panel adyacente. navigation.js asigna IDs sintéticos tema-mN-i a cada botón al construir el TOC; por ello los resultados pueden navegar al inicio del acordeón sin editar los diez HTML.
+- **Subsecciones:** M3 tiene encabezados h2/h3/h4 con ID y data-toc-label; los demás módulos tienen encabezados internos de varios niveles, pero no todos disponen de ID. La primera versión puede dirigir al acordeón contenedor sin crear anchors nuevos.
+- **Carga:** navigation.js carga los módulos restantes mediante fetch + DOMParser y construye el índice con Promise.all. Desde index usa rutas modulos/moduloN.html; desde un módulo usa moduloN.html. Los resultados deben reutilizar esta diferencia de rutas.
+- **Accesibilidad:** el foco inicial del drawer actualmente se envía al primer enlace; el ciclo Tab/Shift+Tab no incluye input. La integración de búsqueda exige que el input sea primer control enfocable y que el ciclo incluya inputs, sin alterar Escape ni restauración de foco.
+- **CSS:** style.css centraliza el layout del sidebar (280px en escritorio, drawer hasta 340/360px en móvil) y breakpoints 850/700px. El buscador debe ocupar ancho disponible, permitir min-width:0 y no ampliar el panel.
+- **Scripts QA:** scripts/qa/navigation-manual.cjs ya prueba el índice, foco, teclado, deep links M1–M10 y errores JS; se ampliará con coincidencias, resultados vacíos, navegación desde resultados y teclado.
+- **Investigación externa:** no se dispone de una herramienta de búsqueda web general en esta sesión. Se registra la limitación y no se atribuyen fuentes externas ni recomendaciones no verificadas. La solución se basará en la arquitectura estática existente y pruebas automatizadas.
+- **Decisión de diseño propuesta:** búsqueda local de texto completo del contenido de módulos, organizada por acordeón; cada resultado muestra módulo/sección y un fragmento, y navega al acordeón que contiene la coincidencia. Los detalles finales se validarán en implementación y QA.
+- **Riesgos restantes:** contenido fuera de acordeones (p. ej. introducción M1), carga fallida parcial, coincidencias múltiples, normalización de tildes, consulta vacía, resultados limitados y foco en drawer.
+- **Sin cambios de código en esta auditoría.**
