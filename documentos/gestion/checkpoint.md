@@ -291,3 +291,14 @@
 - Se corrigió el falso positivo visual inicial de M2–M5: el ancho aparente provenía de la escala del visor, no de CSS.
 - Siguiente etapa independiente: MAN-UX-PRESABERES-002, ejecutar/cerrar QA real de M1 con evidencia del run global; después continuar MAN-UX-INTRO-IMG-001 y su matriz de imágenes. Los bloqueos OEM/P0 permanecen separados y no detienen estas tareas.
 - `main` no se modifica.
+
+
+### MAN-CP-MAN-UX-PRESABERES-002-TOOLS-IMG-HEIGHT-CLOSE
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD base: `3fe3a6914d8c27cb51778c5e1f3f419521da255e`; evidencia Chromium run 47111390734, artefacto 15722008638.
+- MAN-UX-PRESABERES-002: COMPLETADA; M1 390/1366 HTTP 200, cuatro apartados 1.1.1–1.1.4 en orden, sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- MAN-UX-TOOLS-MULTIMETER-001: COMPLETADA; SVG original de multímetro visible en M5 390/1366, sin imágenes rotas, alt ausentes ni overflow. La foto image13 con marca de agua queda excluida.
+- MAN-UX-IMG-HEIGHT-002: COMPLETADA; 20 escenarios M1–M10 × 390/1366 con cero desviaciones de altura editorial 260 px, warning 34×34 px o remote icon 24 px.
+- MAN-UX-RECEPTION-012: QA responsive/teclado PASS en M3; lector de pantalla pendiente, no se declara cierre integral.
+- Próxima tarea: MAN-UX-IMG-FLOW-003, revisión semántica individual de imágenes y su contexto. El artefacto registra 120 contextos; no se detectan gaps negativos ni solapamientos generales. No modificar código hasta hallar un defecto concreto.
+- `main` permanece intacta.

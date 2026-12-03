@@ -1600,3 +1600,5 @@
 | 2026-12-03 | modulos/modulo8.html, modulos/modulo10.html, assets/css/style.css, mockups M8/M10, scripts/qa/visual-manual.cjs | MAN-UX114/117-TABLE-SCROLL-HINT | Cierre: pista móvil de desplazamiento visible en M8/M10; QA 67/67 PASS, navegación 105/105 PASS, Pages SUCCESS. |
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_17.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md, Pruebas_Beta_Manual.md, Consolidacion_prioridades_UX.md, Plan_implementacion_UX114_117.md | MAN-UX114/117-VISUAL-CLOSE | Cierre de inspección visual M1–M10 con Chromium; no se confirman defectos de composición ni se modifica código productivo. Se añade prueba Beta para reproducción de los cuatro iframes M7. |
+
+| 2026-12-03 | documentos/gestion/Tareas_activas_7.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md, Consolidacion_prioridades_UX.md, Tareas_activas_20.md y planes QA | MAN-UX-PRESABERES-002 / MAN-UX-TOOLS-MULTIMETER-001 / MAN-UX-IMG-HEIGHT-002 | QA Chromium real cierra M1, M5 y dimensiones de imágenes; M3 queda con QA responsive/teclado aprobado y lector de pantalla pendiente. Se inicia auditoría semántica MAN-UX-IMG-FLOW-003. |

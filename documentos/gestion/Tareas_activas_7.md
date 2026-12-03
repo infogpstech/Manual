@@ -108,7 +108,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-TOOLS-MULTIMETER-001 — ilustración original del multímetro digital
-- **Estado:** integración estática y Pages completados; QA visual responsive pendiente.
+- **Estado:** COMPLETADA. Chromium run 47111390734 valida M5 a 390/1366; SVG visible, 0 imágenes rotas, alt ausentes, overflow o errores JS.
 - **Hallazgo:** Parte I image13 es una foto de multímetro con marca de agua repetida «pngtree»; no se usará. M5 ya tiene texto/precaución de multímetro, pero carece de imagen.
 - **Solución:** crear SVG original genérico, sin marca/modelo ni pinout, insertarlo bajo el párrafo descriptivo con nota «ilustración referencial». No incluir conexiones ni valores eléctricos.
 - **Respaldo:** documentos/gestion/respaldo/2026-12-02_MAN-UX-TOOLS-MULTIMETER-001/modulos__modulo5.html.
@@ -245,7 +245,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-RECEPTION-012 — completar identidad documental y seguridad de recepción en M3
 - **Fase:** P1 — cobertura editorial de recepción.
-- **Estado:** implementación y revisión estática completadas; GitHub Pages SUCCESS; QA de navegador real pendiente.
+- **Estado:** QA responsive y teclado completados con Chromium run 47111390734 (M3, 390/1366); 0 overflow, imágenes rotas, alt ausentes o errores JS. Lector de pantalla sigue pendiente; la tarea permanece parcialmente abierta.
 - **Hallazgos:** M3 §6 compara marca, modelo, placa y color, pero no menciona año ni VIN en la lista textual; tampoco explica qué hacer ante discrepancia documental. M3 §3/§6 menciona neutral para transmisión manual, pero no posición P para automática.
 - **Fuente y evidencia:** Auditoría.md líneas 1188, 1637 y 1758; presentaciones 1 y 2. La presentación 1 incluye ejercicio de discrepancia de placa con detención/reporte; presentación 2 indica neutral o P según transmisión.
 - **Alcance mínimo:** incluir año y VIN en el cotejo textual; indicar que ante discrepancia se detenga la recepción y se reporte al supervisor para aclaración; precisar neutral para transmisión manual y P para automática, conservando freno de estacionamiento.
@@ -348,7 +348,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-HEIGHT-002 — uniformidad de dimensiones y excepciones de imágenes
 - **Fase:** UX096 — normalización editorial y ampliación técnica.
-- **Estado:** implementación CSS completada y revisión estática aprobada; QA visual responsive real pendiente.
+- **Estado:** COMPLETADA. Chromium run 47111390734: en los 20 escenarios productivos M1–M10 × 390/1366, 0 imágenes fuera de 260 px, 0 iconos warning fuera de 34×34 px y 0 iconos remotos fuera de 24 px; 0 overflow.
 - **Requisitos iniciales:** verificar todas las imágenes del manual para que compartan una altura visual uniforme y ancho automático, conservando proporción. Excluir los iconos y bloques de advertencia/nota importante de la regla general y definir reglas CSS independientes para ellos. Aumentar moderadamente el tamaño de los iconos de advertencia respecto del tamaño actual.
 - **Requisitos derivados:** distinguir fotografía/figura técnica de iconos, logos, capturas, diagramas y reproductores; no deformar imágenes; no imponer una altura que recorte información; revisar desktop y móvil; evitar duplicar selectores CSS; preservar el recurso maestro de advertencia y su reutilización.
 - **Auditoría:** inventario estático de M1–M10 completado: 116 etiquetas img, 17 iconos de advertencia, 2 iconos de control remoto y 97 imágenes editoriales; sin estilos inline en las imágenes de módulos. Revisión de dimensiones intrínsecas y estilos calculados en navegador queda pendiente de QA visual real.
@@ -367,7 +367,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-FLOW-003 — alineación contextual de imágenes con los párrafos
 - **Fase:** UX096.
-- **Estado:** implementación inicial realizada; revisión semántica individual y QA visual responsive pendientes.
+- **Estado:** QA Chromium responsive inicial PASS (run 47111390734); pendiente revisión semántica individual de los 120 contextos de imagen y aprobación visual final. No cambiar código hasta confirmar incidencias.
 - **Requisitos iniciales:** revisar cada imagen junto con el párrafo y su contexto. Las imágenes cuadradas o verticales podrán alinearse a izquierda o derecha para permitir flujo legible del texto. Las imágenes horizontales deberán ubicarse después del texto completo del párrafo y nunca interrumpirlo a mitad.
 - **Requisitos derivados:** separar imágenes que actualmente estén anidadas dentro de p/span/encabezados; mantener orden de lectura y relación con su explicación; evitar floats que colapsen contenedores o crucen advertencias/listas; usar layout responsive con apilado en móvil; definir excepciones para secuencias, diagramas anchos, tablas, galerías y figuras que requieren ancho completo.
 - **Auditoría pendiente:** inventario de posición DOM, orientación, dimensiones, texto anterior/siguiente, clases, contenedores y módulos afectados.
@@ -949,3 +949,28 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Imágenes estándar 260 px y object-fit contain; excepciones de formularios/infografías conservan auto; warning icons 34×34; lock/unlock inline M3 20×24.
 - La regla `.img-container img.remote-control-icon` corrige la cascada que escalaba lock/unlock a 203×260 px.
 - 0 discrepancias, overflow, imágenes rotas, alt ausentes, JS errors o fallos locales. Artefacto `15675376137`.
+
+
+### Cierre QA — MAN-UX-PRESABERES-002 — 2026-12-03
+- Los cuatro apartados 1.1.1–1.1.4 aparecen en orden en M1; IDs únicos (13/13) y contenido previo preservado según comparación inversa documentada.
+- Chromium run 47111390734: M1 HTTP 200 en 390/1366; 0 overflow, imágenes rotas, alt ausentes, errores de página, consola o rutas locales.
+- Capturas móvil y escritorio inspeccionadas; lectura y jerarquía visibles. Tarea COMPLETADA.
+
+### Cierre QA — MAN-UX-TOOLS-MULTIMETER-001 — 2026-12-03
+- El SVG original genérico de multímetro se muestra en M5; la foto image13 con marca de agua «pngtree» permanece excluida.
+- Chromium run 47111390734: M5 HTTP 200 en 390/1366; 0 imágenes rotas, alt ausentes, overflow, errores de página/consola o fallos locales.
+- Capturas móvil y escritorio inspeccionadas; ilustración visible, proporcionada y acompañada de su nota referencial. Tarea COMPLETADA.
+
+### Cierre QA — MAN-UX-IMG-HEIGHT-002 — 2026-12-03
+- Chromium run 47111390734 cubre M1–M10 en 390/1366 (20 escenarios productivos).
+- 0 imágenes editoriales fuera de 260 px; 0 iconos de advertencia fuera de 34×34 px; 0 iconos remotos fuera de 24 px; 0 imágenes rotas, alt ausentes u overflow.
+- Capturas revisadas; proporciones y excepciones visuales conservadas. Tarea COMPLETADA.
+
+### Avance QA — MAN-UX-RECEPTION-012 — 2026-12-03
+- M3 390/1366 HTTP 200; 0 overflow, imágenes rotas, alt ausentes o errores JS; captura móvil/escritorio revisada.
+- La verificación visual y teclado del navegador queda PASS con run 47111390734. No se simula lector de pantalla; ese punto permanece pendiente antes del cierre integral.
+
+### Inicio de revisión semántica — MAN-UX-IMG-FLOW-003 — 2026-12-03
+- Se inspecciona `assets/js/image-layout.js`: solo procesa figuras hijas de `.text-block`; secuencias contiguas se agrupan; figuras verticales/cuadradas flotan únicamente entre dos párrafos hermanos sin pie adyacente; horizontales, desconocidas y contextos no válidos permanecen en bloque.
+- El artefacto 15722008638 registra 120 contextos de imagen productivos M1–M10 a 390 px. No se detectan gaps negativos; las capturas M1–M10 no muestran solapamientos generales.
+- Pendiente revisión semántica individual fuente→figura→párrafo, y comprobar las excepciones directas del panel, secuencias y captions. No se modificó JS/CSS.

@@ -5285,3 +5285,27 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Se descarta como falso positivo la aparente estrechez de M2–M5 en el visor de capturas: los PNG son de 1366 px y las reglas de sus contenedores establecen max-width de 1120 px.
 - M7: cuatro iframes YouTube-nocookie titulados se ven negros en las capturas de Chromium. No se atribuye una causa ni se modifica su código; el contenido externo requiere validación de reproducción en Beta posterior al despliegue.
 - Resultado: MAN-UX114/117 global COMPLETADA. No se justifican cambios HTML/CSS/JS; no se alteró contenido técnico ni se intentó resolver los iframes cross-origin desde axe.
+
+
+### Cierre MAN-UX-PRESABERES-002 — QA Chromium M1 — 2026-12-03
+- La estructura fuente 1.1–1.4 se conserva en orden; los cuatro encabezados tienen IDs únicos y el contenido suplementario existente permanece.
+- QA run 47111390734: M1 HTTP 200 en 390/1366; sin overflow, imágenes rotas, alt ausentes, errores JS/consola ni fallos locales. Capturas móvil/escritorio inspeccionadas.
+- Resultado: implementación + QA responsive/teclado aprobados; tarea COMPLETADA.
+
+### Cierre MAN-UX-TOOLS-MULTIMETER-001 — QA Chromium M5 — 2026-12-03
+- El recurso `m5_multimetro_digital.svg` carga en M5 y se presenta con alt descriptivo y nota «Ilustración referencial»; la fotografía original image13 con marca de agua se mantiene excluida.
+- QA run 47111390734: M5 HTTP 200 en 390/1366; sin imágenes rotas, alt ausentes, overflow ni errores JS/consola/locales. Capturas móvil/escritorio inspeccionadas.
+- Resultado: tarea COMPLETADA; no se modificó el SVG ni el HTML durante QA.
+
+### Cierre MAN-UX-IMG-HEIGHT-002 — QA dimensional Chromium M1–M10 — 2026-12-03
+- QA run 47111390734, 20 escenarios productivos (M1–M10 × 390/1366): cero imágenes editoriales fuera de 260 px, cero warning icons fuera de 34×34 px y cero remote icons fuera de 24 px.
+- No se detectan imágenes rotas, alt ausentes ni overflow. Resultado: tarea COMPLETADA sin cambios CSS adicionales.
+
+### MAN-UX-RECEPTION-012 — QA parcial M3 — 2026-12-03
+- Chromium run 47111390734 valida M3 en 390/1366; capturas inspeccionadas, HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores JS/consola/locales.
+- Navegación/teclado global 105/105 PASS. Lector de pantalla no ejecutado; se mantiene como pendiente explícito, sin bloquear tareas independientes.
+
+### MAN-UX-IMG-FLOW-003 — auditoría visual inicial — 2026-12-03
+- Revisión del JS confirma reglas conservadoras de layout: solo figuras dentro de `.text-block`; floats únicamente entre párrafos hermanos y sin captions adyacentes; horizontales, desconocidas o sin contexto quedan en bloque; grupos contiguos pasan a `.image-sequence`.
+- El artefacto Chromium 15722008638 aporta 120 registros de contexto de imagen en producción M1–M10 a 390 px; no se encontraron gaps negativos ni solapamientos generales en capturas.
+- Estado: QA visual responsive inicial PASS; revisión semántica individual pendiente. Sin cambios de código.

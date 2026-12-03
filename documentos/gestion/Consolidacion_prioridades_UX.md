@@ -237,3 +237,12 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - Siguiente tarea ejecutable: MAN-UX-PRESABERES-002, pendiente de QA real de M1; la evidencia Chromium global 47111390734 cubre M1 en 390/1366 y permite cerrar tras comprobar el reporte/capturas correspondientes.
 - Después: continuar MAN-UX-INTRO-IMG-001 (resto de trazabilidad visual M1) y las tareas editoriales independientes. MAN-UX-SAFETY-011/P0 y procedimientos sin fuente OEM permanecen bloqueados por su propia dependencia, sin bloquear trabajo UX/editorial seguro.
 - Beta con usuarios permanece posterior al despliegue y no es una dependencia de implementación.
+
+
+## Actualización de prioridades — 2026-12-03 (QA de M1/M3/M5 y dimensiones)
+- MAN-UX-PRESABERES-002: COMPLETADA con Chromium M1 390/1366 y revisión visual.
+- MAN-UX-TOOLS-MULTIMETER-001: COMPLETADA; ilustración SVG original visible y responsive en M5; image13 con marca de agua excluida.
+- MAN-UX-IMG-HEIGHT-002: COMPLETADA; 20 escenarios productivos sin desviaciones de altura de figuras ni dimensiones de iconos.
+- MAN-UX-RECEPTION-012: QA responsive/teclado completado; lector de pantalla pendiente, sin bloquear otras tareas.
+- Siguiente prioridad ejecutable: MAN-UX-IMG-FLOW-003, revisión semántica individual de las 120 relaciones imagen/contexto extraídas del artefacto Chromium. La implementación JS/CSS no se modifica salvo hallazgo confirmado.
+- MAN-UX-SAFETY-011/P0 sigue bloqueada por aprobación OEM/técnica; es independiente del trabajo visual/editorial seguro.
