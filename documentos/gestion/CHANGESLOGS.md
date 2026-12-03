@@ -1359,3 +1359,6 @@
 
 
 | 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-SRC-011-P | Revalidación estática de M2/M4/M7/M9 y actualización de líneas/blobs. Se mantienen bloqueos P0/OEM; sin cambios técnicos ni pruebas eléctricas. |
+
+
+| 2026-12-02 | documentos/gestion/Matriz_imagenes_Parte_V.md, documentos/gestion/Matriz_imagenes_Partes_II_III_IV_VI.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-SRC-CONTENT-009 | Se corrige la clasificación de la hoja de candados: extracción errónea de una fuente recortada a un icono; no reutilizar como imagen compuesta. M7 conserva los iconos individuales lock/unlock. |
