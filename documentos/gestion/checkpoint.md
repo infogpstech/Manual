@@ -2661,3 +2661,13 @@
 ### MAN-CP-MANUAL-LOCK-UNLOCK-REGRESSION
 - Changelog actualizado con el resultado de la regresión final de los iconos.
 - Commit: `9627b6b146552542f9a569fa1febdfb1fa104334`.
+
+
+### MAN-CP-MANUAL-CONTINUITY-2026-12-02-LOCK-UNLOCK-EXTENSION
+- **HEAD previo:** `37adbe3c3814e0bb939a8caa6ce5675c6c61bef1`. Se amplió la corrección lock/unlock después de revisar todas las referencias del control remoto en M2/M3/M4/M7.
+- **Uso final de iconos:** M3 incluye leyenda bajo la imagen de controles; M4 los muestra en las filas de verificación de bloqueo/apertura; M7 los mantiene junto a las acciones de cierre/apertura. Cada uno de M3/M4/M7 tiene exactamente 1 lock y 1 unlock. No se atribuyen universalmente a bomba de combustible o ignición; esos casos requieren procedimiento explícito y evidencia OEM.
+- **Regresión ampliada:** M1–M10 contienen 120 imágenes, 0 alt ausentes, 0 IDs duplicados y div balanceados en los diez módulos. WebP compuesto sin referencias; CSS productivo conserva `.remote-control-icon`.
+- **Commits funcionales adicionales:** M3 `b8b10d5a7f7d2f13b10a1e3c` (leyenda inicial) y `<ver historial del checkpoint MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4>`; M4 `<ver historial del checkpoint MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4>`.
+- **HEAD comprobado antes de este registro:** `37adbe3c3814e0bb939a8caa6ce5675c6c61bef1`; status combinado vacío; workflows push asociados: ninguno.
+- **Divergencia con main:** `main` SHA `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; rama de trabajo divergida, 1634 ahead / 4 behind. No se modifica ni fusiona `main`.
+- **Siguiente:** continuar UX096-A con brechas M1/M10 solo cuando se disponga de fuente oficial/derechos y resolver UX096-C/D con fuentes verificables. QA visual, teclado y lector de pantalla sigue pendiente de navegador autorizado. Los bloqueos P0/OEM permanecen abiertos.
