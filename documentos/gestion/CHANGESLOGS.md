@@ -1688,3 +1688,5 @@
 | 2026-12-03 | modulos/modulo3.html, assets/css/style.css, scripts/qa/visual-manual.cjs, Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Tareas_activas_26.md, Auditoría.md, checkpoint.md | MAN-IMG-PAIR-001 | Se alinean imágenes 21/22 en una fila horizontal, conservando 260px de alto y agregando scroll interno accesible en móvil; QA automatizado añadido. |
 
 | 2026-12-03 | modulos/modulo3.html, scripts/qa/visual-manual.cjs, Plan_implementacion_MAN-UX-ALIGNMENT-001.md, Tareas_activas_26.md, Auditoría.md, checkpoint.md | MAN-REMOTE-ICON-COPY-001 | Se retira exclusivamente el párrafo redundante lock/unlock en M3; M4/M7 y la imagen de controles permanecen sin cambios; QA específico añadido. |
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/checkpoint.md, Auditoría.md, CHANGESLOGS.md | MAN-IMG-FORM-REPLACE-001 | Se corrige una aserción QA demasiado amplia: distinguía por clase CSS y contaba otro ejemplo de orden (image4); ahora filtra el archivo WebP canónico. Producción no cambia. |

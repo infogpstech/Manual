@@ -87,3 +87,9 @@ Normalizar la presentación de cuatro infografías M3, consolidar el formulario 
 - Backups: M3 b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35; QA 5df3cf8725e84a81de0b453cf9735673baff1820.
 - Nuevos blobs: M3 382f94d2f58d7b66da6ef01460c7ffb4f41078fa; QA 9ad8b6752275227046cd6316b39ffa08d16d45db.
 - QA Chromium y verificación de diff pendientes.
+
+
+## Ajuste de aserción QA — MAN-IMG-FORM-REPLACE-001 — 2026-12-03
+- El primer test contó m1_inspeccion_de_vehiculo_4.png como segunda instancia por usar la clase compartida img-formulario-orden. Ese archivo es un ejemplo distinto y se conserva.
+- Se filtra la prueba por el nombre exacto m3_formato_orden_trabajo_recepcion.webp; se conserva el fallback para una clase histórica img-formato-orden-trabajo.
+- No cambia M3 ni CSS en esta corrección. Backup script 9ad8b6752275227046cd6316b39ffa08d16d45db; nuevo blob 0365a00272e827116b0f13a7238a481db8e6098b.

@@ -42,7 +42,7 @@ Fecha de registro: 2026-12-03.
 - Preservar proporción, nitidez y contenido; no estirar ni recortar. Distinguir dimensiones nativas del archivo y dimensiones CSS renderizadas.
 
 ## MAN-IMG-FORM-REPLACE-001 — unificar formulario de orden de trabajo
-- **Estado:** IMPLEMENTADA; QA Chromium pendiente. M3 §3.1.2 usa una sola presentación WebP canónica con enlace ampliado; se retira la segunda presentación duplicada. PNG antiguo conservado sin referencias M1–M10.
+- **Estado:** IMPLEMENTADA; ajuste de aserción QA aplicado; repetir Chromium. Run 47137406802 detectó que el test incluía el ejemplo distinto image4 por compartir clase CSS; producción mantiene una única fuente WebP canónica. M3 §3.1.2 usa una sola presentación WebP canónica con enlace ampliado; se retira la segunda presentación duplicada. PNG antiguo conservado sin referencias M1–M10.
 - `m1_inspeccion_de_vehiculo_5.png` y `m3_formato_orden_trabajo_recepcion.webp` representan la misma imagen.
 - Sustituir la referencia/archivo de M1 por `m3_formato_orden_trabajo_recepcion.webp`, conservando las dimensiones actuales de presentación del recurso que ocupa el lugar de `m1_inspeccion_de_vehiculo_5.png`.
 - Mantener una sola fuente visual canónica; eliminar referencias duplicadas, no el archivo original hasta confirmar que no tiene otros consumidores. Actualizar alt si corresponde sin alterar el significado.

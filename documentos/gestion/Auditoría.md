@@ -5506,3 +5506,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se conservan la fotografía de controles y las referencias operativas independientes en M4/M7. Verificación estática confirma que los recursos lock/unlock continúan presentes en ambos módulos.
 - QA visual agrega aserción para impedir que el párrafo vuelva a aparecer en M3. Pendiente Actions.
 - Backups M3/QA: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5df3cf8725e84a81de0b453cf9735673baff1820. Nuevos blobs: 382f94d2f58d7b66da6ef01460c7ffb4f41078fa / 9ad8b6752275227046cd6316b39ffa08d16d45db.
+
+
+### Corrección del test MAN-IMG-FORM-REPLACE-001 — 2026-12-03
+- Run 47137406802 detectó que la aserción contaba también m1_inspeccion_de_vehiculo_4.png, un ejemplo de orden distinto que debe conservarse, por compartir la clase img-formulario-orden.
+- La producción está correcta: existe una sola imagen objetivo m3_formato_orden_trabajo_recepcion.webp y un único enlace ampliado. La aserción se ajusta para filtrar por nombre de archivo canónico y no clasificar el otro ejemplo como duplicado.
+- Se aplica el mismo filtro al selector de métricas de límites para que mida solo el formulario consolidado.
+- Backup QA: 9ad8b6752275227046cd6316b39ffa08d16d45db. Nuevo blob QA: 0365a00272e827116b0f13a7238a481db8e6098b.
