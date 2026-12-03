@@ -55,3 +55,11 @@ Continuación de `Tareas_activas_12.md`; no sustituye ni elimina los registros a
 - Batería: respetar la recomendación del manual de no desconectarla. En determinados modelos, desconectar y reconectar puede encender testigos; en algunos Honda, estos solo se apagan después de conducir el vehículo, acción que el técnico no tiene permitido realizar.
 - El ejemplo Honda es un caso que debe tenerse presente, no una generalización a todos los vehículos. No recomendar desconectar la batería ni indicar que el técnico conduzca para apagar testigos.
 - No se modifica el procedimiento del manual en esta actualización; se registra el criterio para futuras tareas.
+
+### MAN-UX115 — QA de periféricos M2
+- Estado: QA AUTOMATIZADO PASS; M2 revisado tras los cambios de micrófono y parlante.
+- Commit probado: `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`; workflow `47036520778` SUCCESS.
+- Jobs: Chromium axe-core, navegación/teclado y responsive, todos SUCCESS. Artefactos: accesibilidad `15685743688`, visual `15686252295`, navegación `15686401271`.
+- Reporte axe: M2 en 390 y 1366 px, HTTP 200, 0 violaciones, 0 hallazgos críticos/serios/moderados/menores e incomplete 0. El estado global del reporte permanece REVIEW por iframes externos M7 y un elemento incomplete de M10; no se atribuye a M2.
+- Captura M2/390 inspeccionada: no se observa desbordamiento horizontal en el módulo. El QA automatizado no sustituye pruebas reales del servicio de audio ni valida compatibilidad OEM.
+- Próximo: continuar clasificación contextual de Parte VI y VII. MAN-UX115 sigue ABIERTA; mantener bloqueado MAN-UX-SAFETY-011 y no importar pinouts, cortes o datos de modelos sin evidencia.
