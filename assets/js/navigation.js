@@ -7,6 +7,38 @@ document.addEventListener("DOMContentLoaded", () => {
   const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
   if (!sidebar || !toc || !toggle || !layout) return;
 
+  const searchForm = document.createElement("form");
+  searchForm.className = "manual-search";
+  searchForm.setAttribute("role", "search");
+  const searchLabel = document.createElement("label");
+  searchLabel.htmlFor = "manual-search-input";
+  searchLabel.textContent = "Buscar en el manual";
+  const searchInput = document.createElement("input");
+  searchInput.id = "manual-search-input";
+  searchInput.type = "search";
+  searchInput.name = "q";
+  searchInput.placeholder = "Tema o palabra clave";
+  searchInput.autocomplete = "off";
+  searchInput.setAttribute("aria-controls", "manual-search-results");
+  searchInput.disabled = true;
+  searchForm.append(searchLabel, searchInput);
+  searchForm.addEventListener("submit", event => event.preventDefault());
+
+  const searchResults = document.createElement("div");
+  searchResults.className = "manual-search-results";
+  searchResults.id = "manual-search-results";
+  searchResults.hidden = true;
+  searchResults.setAttribute("role", "region");
+  searchResults.setAttribute("aria-label", "Resultados de búsqueda");
+  const searchStatus = document.createElement("p");
+  searchStatus.id = "manual-search-status";
+  searchStatus.className = "manual-search-status";
+  searchStatus.setAttribute("role", "status");
+  searchStatus.setAttribute("aria-live", "polite");
+  searchResults.appendChild(searchStatus);
+  sidebar.insertBefore(searchResults, sidebar.firstChild);
+  sidebar.insertBefore(searchForm, searchResults);
+
   const isMobileNav = () => window.matchMedia("(max-width: 850px)").matches;
   sidebar.setAttribute("aria-hidden", isMobileNav() ? "true" : "false");
 
@@ -30,8 +62,8 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.add("manual-menu-open");
     sidebar.setAttribute("aria-hidden", "false");
     updateToggleState(true);
-    const firstLink = sidebar.querySelector("a");
-    if (firstLink) firstLink.focus();
+    const firstControl = searchInput.disabled ? sidebar.querySelector("a[href]") : searchInput;
+    if (firstControl) firstControl.focus();
   };
   toggle.addEventListener("click", () => {
     if (sidebar.classList.contains("is-open")) closeMenu(true);
@@ -49,6 +81,19 @@ document.addEventListener("DOMContentLoaded", () => {
       updateActiveLink();
     }
   });
+  searchResults.addEventListener("click", event => {
+    const link = event.target.closest("a[href]");
+    if (!link) return;
+    closeMenu();
+    const targetUrl = new URL(link.href, window.location.href);
+    if (targetUrl.pathname === window.location.pathname && targetUrl.hash) {
+      event.preventDefault();
+      history.pushState(null, "", targetUrl.hash);
+      navigateToHash(true);
+      updateActiveLink();
+    }
+  });
+
   function focusElement(element) {
     if (!element) return;
     const canReceiveFocus = element.matches('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]');
@@ -110,12 +155,18 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("keydown", event => {
     if (!sidebar.classList.contains("is-open")) return;
     if (event.key === "Escape") {
+      if (document.activeElement === searchInput && searchInput.value) {
+        event.preventDefault();
+        searchInput.value = "";
+        renderSearchResults();
+        return;
+      }
       event.preventDefault();
       closeMenu(true);
       return;
     }
     if (event.key === "Tab") {
-      const focusable = Array.from(sidebar.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'));
+      const focusable = Array.from(sidebar.querySelectorAll('input:not([disabled]), a[href], button:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'));
       if (!focusable.length) {
         event.preventDefault();
         toggle.focus();
@@ -147,6 +198,72 @@ document.addEventListener("DOMContentLoaded", () => {
   if (currentModule === 0 && location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))) {
     navigateToHash(true);
   }
+
+  const searchIndex = [];
+  const normalizeSearchText = value => (value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
+
+  const addSearchRecord = (number, title, content, href) => {
+    const cleanContent = (content || "").replace(/\s+/g, " ").trim();
+    const cleanTitle = (title || "").replace(/\s+/g, " ").trim();
+    const normalizedText = normalizeSearchText(cleanTitle + " " + cleanContent);
+    if (!normalizedText) return;
+    searchIndex.push({
+      number,
+      title: cleanTitle,
+      content: cleanContent,
+      normalizedTitle: normalizeSearchText(cleanTitle),
+      normalizedText,
+      href
+    });
+  };
+
+  function renderSearchResults() {
+    const query = normalizeSearchText(searchInput.value);
+    searchResults.replaceChildren(searchStatus);
+    if (!query) {
+      searchResults.hidden = true;
+      searchStatus.textContent = "";
+      return;
+    }
+    searchResults.hidden = false;
+    const terms = query.split(" ").filter(Boolean);
+    const matches = searchIndex
+      .filter(record => terms.every(term => record.normalizedText.includes(term)))
+      .map(record => ({
+        ...record,
+        score: terms.reduce((score, term) => score + (record.normalizedTitle.includes(term) ? 4 : 0), 0)
+      }))
+      .sort((a, b) => b.score - a.score || a.number - b.number);
+
+    if (!matches.length) {
+      searchStatus.textContent = "No se encontraron resultados. Prueba con otras palabras.";
+      return;
+    }
+
+    const visibleMatches = matches.slice(0, 8);
+    searchStatus.textContent = matches.length > 8
+      ? `Se muestran 8 de ${matches.length} resultados.`
+      : `Resultados encontrados: ${matches.length}.`;
+    const list = document.createElement("ul");
+    visibleMatches.forEach(record => {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = record.href;
+      link.textContent = `M${record.number} · ${record.title}`;
+      const snippet = document.createElement("p");
+      snippet.textContent = record.content.slice(0, 150) + (record.content.length > 150 ? "…" : "");
+      item.append(link, snippet);
+      list.appendChild(item);
+    });
+    searchResults.appendChild(list);
+  }
+
+  searchInput.addEventListener("input", renderSearchResults);
 
   const loadingNotice = document.createElement("p");
   loadingNotice.className = "toc-load-warning";
@@ -218,9 +335,17 @@ document.addEventListener("DOMContentLoaded", () => {
       const heading = page.querySelector("header h1");
       const headingText = heading ? heading.textContent.trim() : `Módulo ${number}`;
       entry.title.textContent = /^\d+\.\s*/.test(headingText) ? headingText : `${number}. ${headingText}`;
+      const modulePath = currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`;
+      page.querySelectorAll("main > section[id], main > .text-block[id]").forEach(block => {
+        if (block.closest(".panel") || block.querySelector(".accordion")) return;
+        const blockHeading = block.querySelector("h2, h3, h4");
+        addSearchRecord(number, blockHeading ? blockHeading.textContent : headingText, block.textContent, `${modulePath}#${block.id}`);
+      });
       page.querySelectorAll(".accordion").forEach((button, index) => {
         const id = `tema-m${number}-${index + 1}`;
         button.id = id;
+        const panel = button.nextElementSibling;
+        addSearchRecord(number, button.textContent.trim().replace(/\s+/g, " "), panel && panel.classList.contains("panel") ? panel.textContent : "", `${modulePath}#${id}`);
         const item = document.createElement("li");
         const link = document.createElement("a");
         link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
@@ -253,6 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     loadingNotice.remove();
     toc.setAttribute("aria-busy", "false");
+    searchInput.disabled = false;
     const unavailable = results.filter(result => !result.document).map(result => result.number);
     if (unavailable.length) {
       const notice = document.createElement("p");
@@ -273,5 +399,7 @@ document.addEventListener("DOMContentLoaded", () => {
     notice.setAttribute("role", "status");
     notice.textContent = "No se pudo cargar el índice. Puede abrir los módulos desde la portada.";
     toc.appendChild(notice);
+    searchInput.disabled = false;
+    searchStatus.textContent = "La búsqueda no está disponible porque no se pudo cargar el índice.";
   });
 });

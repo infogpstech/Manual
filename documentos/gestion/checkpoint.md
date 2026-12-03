@@ -2876,3 +2876,10 @@
 - Integración propuesta sin editar diez HTML: formulario y resultados inyectados por navigation.js; estilos centralizados; ciclo de foco del drawer ampliado para input.
 - Limitación: no hay búsqueda web general disponible; se basa el diseño en arquitectura y QA del proyecto sin atribuir fuentes externas.
 - Siguiente: respaldar archivos y comenzar implementación mínima con pruebas Chromium.
+
+
+### MAN-CP-MAN-UX109-IMPLEMENTATION-START
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: cd0fd311921eb3c6527a601fb1f64b8e182e06df.
+- Respaldos exactos: navigation.js `7b957f4602792be39a7fc58cb56101daa70f6ae3`; style.css `9ebd45672f0674e2f9db372f644449d23376e031`; navigation-manual.cjs `6a049aa5a5fc848fe73fd2d1a4e938e7c3729f5d`.
+- Se inicia implementación de búsqueda completa cliente, normalizada, con resultados por sección y enlaces hash; se integra en sidebar por JS/CSS sin editar diez módulos.
+- Se amplía QA de navegación para búsqueda, foco y deep link. Pendiente ejecutar workflow Chromium, comparar respaldos y Code Review.

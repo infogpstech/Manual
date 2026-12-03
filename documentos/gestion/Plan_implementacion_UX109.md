@@ -43,3 +43,14 @@ No cerrar hasta cumplir los criterios de aceptación registrados en Tareas_activ
 - La carga de módulos ya se realiza en paralelo para el TOC; reutilizar los documentos DOMParser en vez de realizar una segunda ronda de fetch.
 - Rutas: portada usa modulos/moduloN.html; páginas internas usan moduloN.html. La navegación de resultados debe cerrar el drawer en móvil, conservar hash, expandir el acordeón y mover el foco al destino.
 - Limitación de investigación: no hay búsqueda web general disponible en esta sesión; no se inventan referencias externas. Se adopta una solución cliente sin backend alineada con el sitio estático.
+
+
+## Implementación inicial — MAN-UX109 (2026-12-02)
+
+- Se inyecta el formulario de búsqueda antes del contenido del sidebar desde navigation.js; no se modifican index.html ni los diez módulos.
+- Índice cliente construido con los documentos DOMParser ya cargados para el TOC; búsqueda de texto completo por acordeón y bloques identificados fuera de acordeones.
+- Normalización Unicode NFD y eliminación de diacríticos; todos los términos deben coincidir; prioridad a coincidencias en título; máximo ocho resultados.
+- Resultados incluyen módulo, título de sección y fragmento; enlaces reutilizan IDs sintéticos tema-mN-i y rutas correctas para portada/módulos.
+- Accesibilidad: label visible, input type=search, estado aria-live, resultados con enlaces nativos; input pasa a ser el primer foco del drawer y se incorpora al ciclo Tab/Shift+Tab. Escape limpia la consulta antes de cerrar el menú.
+- CSS dedicado añadido al final de style.css, sin modificar reglas anteriores.
+- QA Chromium ampliada para normalización de tildes, resultados/no resultados, foco, ciclo de teclado y navegación real desde portada a M2. Pendiente ejecutar Actions y corregir fallos.

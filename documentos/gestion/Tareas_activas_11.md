@@ -22,3 +22,11 @@
 - Se detectó que el ciclo de foco del drawer no incluye inputs; deberá actualizarse al integrar el buscador.
 - Investigación web externa no disponible en la sesión; limitación registrada sin inventar fuentes.
 - Próximo: respaldo exacto de navigation.js, style.css y navigation-manual.cjs; implementar y ampliar QA Chromium.
+
+
+### MAN-UX109 — implementación inicial (2026-12-02)
+- Archivos de código modificados: assets/js/navigation.js, assets/css/style.css, scripts/qa/navigation-manual.cjs.
+- Respaldo exacto previo (blobs): navigation.js 7b957f4602792be39a7fc58cb56101daa70f6ae3; style.css 9ebd45672f0674e2f9db372f644449d23376e031; navigation-manual.cjs 6a049aa5a5fc848fe73fd2d1a4e938e7c3729f5d.
+- Búsqueda cliente de texto completo por acordeón; normalización de tildes; máximo ocho resultados; enlaces con hash; inclusión de bloques identificados fuera de acordeones.
+- Sin cambios en index.html ni módulos productivos; la interfaz se inyecta desde navigation.js y usa CSS centralizado.
+- QA ampliada en el harness; pendiente ejecución Chromium, comparación inversa y Code Review final.

@@ -212,3 +212,18 @@
 
 /* MAN-UX106 — jerarquía semántica de subsecciones M6 */
 h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
+
+
+/* MAN-UX109 — búsqueda global en el panel lateral */
+.manual-search{margin:0 0 14px;padding:0 0 14px;border-bottom:1px solid var(--border)}
+.manual-search label{display:block;margin:0 0 6px;font-size:.84rem;font-weight:650;color:var(--text)}
+.manual-search input{display:block;width:100%;min-width:0;padding:9px 10px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--text);font:inherit;font-size:.9rem}
+.manual-search input:focus-visible{outline:2px solid #60666c;outline-offset:2px}
+.manual-search-results{margin:0 0 14px;min-width:0}
+.manual-search-results[hidden]{display:none}
+.manual-search-status{margin:0 0 7px;color:var(--muted);font-size:.8rem;line-height:1.4}
+.manual-search-results ul{display:grid;gap:7px;list-style:none;margin:0;padding:0}
+.manual-search-results li{min-width:0;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-soft)}
+.manual-search-results a{display:block;color:var(--text);font-size:.84rem;font-weight:650;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+.manual-search-results a:hover,.manual-search-results a:focus-visible{color:#111;text-decoration:underline}
+.manual-search-results li p{margin:4px 0 0;color:var(--muted);font-size:.76rem;line-height:1.4;overflow-wrap:anywhere}

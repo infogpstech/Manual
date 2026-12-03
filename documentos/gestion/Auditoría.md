@@ -4748,3 +4748,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - **Decisión de diseño propuesta:** búsqueda local de texto completo del contenido de módulos, organizada por acordeón; cada resultado muestra módulo/sección y un fragmento, y navega al acordeón que contiene la coincidencia. Los detalles finales se validarán en implementación y QA.
 - **Riesgos restantes:** contenido fuera de acordeones (p. ej. introducción M1), carga fallida parcial, coincidencias múltiples, normalización de tildes, consulta vacía, resultados limitados y foco en drawer.
 - **Sin cambios de código en esta auditoría.**
+
+
+## MAN-UX109 — respaldo e implementación inicial (2026-12-02)
+
+- Antes de modificar se preservan los blobs originales exactos: navigation.js `7b957f4602792be39a7fc58cb56101daa70f6ae3`; style.css `9ebd45672f0674e2f9db372f644449d23376e031`; navigation-manual.cjs `6a049aa5a5fc848fe73fd2d1a4e938e7c3729f5d`.
+- Cambios limitados a los tres archivos: formulario/resultados de búsqueda inyectados en sidebar, índice de texto por panel, CSS específico y pruebas de navegación.
+- No se modifican index.html, módulos M1–M10, contenido técnico, assets ni flujos de acordeones.
+- Revisión pendiente de la comparación inversa y ejecución de Chromium; no declarar PASS antes de Actions.
