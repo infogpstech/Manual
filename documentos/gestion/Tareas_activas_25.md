@@ -121,3 +121,11 @@ Base protegida: main (NO MODIFICAR).
 - El script se convierte en auditor idempotente que valida fuente image14, PNG/WebP, referencias únicas, alt, IDs y ausencia del WebP compuesto.
 - Respaldo: blob 32ef4beddc6a1a65f8505f5ba91b7d411148b99c.
 - Se añade a on.push.paths y py_compile. Ejecutar workflow completo y comprobar artefactos.
+
+
+### Retirada de dependencia de LibreOffice — 2026-12-03
+- Los integradores WMF/EMF ahora validan assets ya publicados y no ejecutan conversión vectorial.
+- Se elimina el paso apt-get LibreOffice Draw del workflow; no afecta extracción DOCX/PDF ni rasterización PDF con PyMuPDF.
+- Respaldo workflow: blob 268f9f938938f7e85fe7bbcdabbfe5c7b1dcb072.
+- QA completo por push pendiente.
+

@@ -1666,3 +1666,6 @@
 
 
 | 2026-12-03 | scripts/integrar_iconos_sleep_mode_m7.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-PARTV-IMG-006C-IDEMPOTENCE.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/checkpoint.md | MAN-UX-PARTV-IMG-006C | Se sustituye la regeneración del WebP compuesto no autorizado por auditoría de PNG lock/unlock individuales y testigo de motor, sin cambios M7; se añade cobertura CI. |
+
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se elimina instalación de LibreOffice Draw sin consumidores en los integradores actuales, reduciendo dependencia de apt; extracción DOCX/PDF permanece con python-docx/PyMuPDF/Pillow. |

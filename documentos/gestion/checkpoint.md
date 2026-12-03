@@ -589,3 +589,11 @@
 - Workflow añade el script a on.push.paths y py_compile.
 - Próximo: validar run completo y artefactos TXT/TSV. main intacta.
 
+
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-REMOVE-OBSOLETE-LO-DEPENDENCY
+- Fecha: 2026-12-03. HEAD base: a13a224e63a8739621791a5d2c7edbb60d8c1661.
+- Los integradores WMF/EMF 009E y M5/M7 ya son auditores de los assets publicados y no convierten fuentes durante el workflow.
+- Se elimina la instalación de LibreOffice Draw, que ya no tiene consumidor en el flujo actual; la extracción DOCX/PDF sigue usando python-docx/PyMuPDF/Pillow.
+- Respaldo workflow anterior: blob 268f9f938938f7e85fe7bbcdabbfe5c7b1dcb072.
+- Próximo: validar el workflow completo sin dependencia de apt/LibreOffice; revisar artefactos TXT/TSV. main intacta.
