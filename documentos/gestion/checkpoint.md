@@ -2800,3 +2800,9 @@
 ### MAN-CP-MAN-UX-QA-WORKFLOW-TRIGGERS
 - El workflow de QA ahora se dispara también ante cambios en `modulos/**`, `assets/css/**` y `assets/js/**`, además de scripts, mockups y workflow. Esto garantiza que cambios productivos relevantes vuelvan a ejecutar responsive, navegación y axe-core.
 - Sin cambios funcionales en la aplicación.
+
+
+### MAN-CP-MAN-UX106-AXE-ROUND2
+- Run `47008111448`: 22 escaneos; 0 violaciones axe confirmadas en index y M1–M10, 390/1366 px. La violación moderada heading-order de M6 desapareció tras h2 semánticos.
+- Incomplete: color-contrast en M5/M7/M9/M10 móvil por background no determinable debido a superposición; frame-tested en cuatro iframes YouTube de M7 cross-origin.
+- El script añade scroll al top antes de axe y verificación de title en iframe; repetir y revisar manualmente incomplete.

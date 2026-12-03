@@ -7,3 +7,11 @@
 - Críticas/serias bloquean la ejecución; moderadas/menores quedan documentadas para triage. El informe nunca equivale a certificación WCAG.
 - Artefacto JSON/Markdown y capturas de 14 días. No cambiar código productivo hasta revisar hallazgos y respaldar los archivos implicados.
 - Revisión manual con lector de pantalla sigue siendo obligatoria.
+
+
+## Primeros resultados axe-core y corrección M6 (2026-12-03)
+- Run `47008111448` (commit `04e3f36a7106fc4fe3d0cb99e51e42a0a2e20275`): 22 escaneos index + M1–M10 en 390/1366 px. Sin violaciones críticas/serias; 1 moderada `heading-order` en M6 fue corregida en el commit siguiente.
+- Run `47008019213` (commit `6f622f0e5e75e068f25db9ded3f48f5698f3bd35`) repitió 22 escaneos: la violación de M6 desapareció. 0 violaciones axe confirmadas en todas las páginas/anchos.
+- `color-contrast` quedó incomplete en M5/M7/M9/M10 móvil porque axe no pudo determinar el fondo debido a elementos superpuestos; `frame-tested` quedó incomplete en cuatro iframes YouTube de M7 por contenido cross-origin. No son violaciones confirmadas ni PASS.
+- Se amplía la prueba para volver al inicio antes del análisis, capturar número de iframes y comprobar que todos tengan `title`, además de guardar nodos incomplete. Nueva ejecución pendiente.
+- Estado: la jerarquía M6 queda corregida; auditoría de accesibilidad global continúa en REVIEW hasta resolver/triagear incomplete y realizar comprobaciones manuales.

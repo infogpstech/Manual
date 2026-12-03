@@ -1425,3 +1425,6 @@
 
 
 | 2026-12-03 | .github/workflows/qa-visual-manual.yml, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-QA-INFRA | Se amplían filtros de ejecución para cubrir cambios en módulos productivos, CSS y JavaScript, además de scripts/mockups. |
+
+
+| 2026-12-03 | scripts/qa/accessibility-manual.cjs, documentos/gestion/Plan_implementacion_UX106.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX106 | Axe-core tras corrección M6: 0 violaciones confirmadas en 22 escaneos; color-contrast/frame-tested siguen incomplete. Se añade scroll al inicio y chequeo de title en iframes para el siguiente barrido. |

@@ -174,3 +174,10 @@
 - Se corrige semántica a h2 para «Preparación y localización» y «Evaluación inicial», manteniendo apariencia con regla CSS local; resto de subtítulos h3. Texto intacto.
 - axe-core dejó `color-contrast` y `frame-tested` como incomplete en páginas específicas. El script ahora captura targets/HTML/resumen de nodos incomplete para revisión.
 - Repetir auditoría; lector de pantalla y contraste manual siguen pendientes.
+
+
+### MAN-UX106 — corrección M6 y triage de axe-core
+- Primer barrido `47007561701`: 22 escaneos; 1 moderada `heading-order` M6; 0 critical/serious. M6 corregido a h2 para primeras subsecciones 6.6/6.7.
+- Segunda ronda `47008111448`: 0 violaciones confirmadas en index/M1–M10 a 390/1366 px; 0 errores JS. `color-contrast` incomplete M5/M7/M9/M10 móvil; `frame-tested` incomplete en 4 iframes M7.
+- El harness ahora desplaza al inicio antes de axe y registra títulos de iframes para distinguir problemas de layout/sticky y contenido cross-origin. Reejecución pendiente.
+- Accesibilidad no se cierra hasta triage manual de incomplete, contraste y lector de pantalla.

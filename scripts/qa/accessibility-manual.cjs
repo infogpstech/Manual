@@ -23,13 +23,17 @@ const scans=[],fatal=[];
       const count=await buttons.count();
       for(let i=0;i<count;i++){const b=buttons.nth(i);if(await b.getAttribute('aria-expanded')!=='true')await b.click();}
      }
+     await page.evaluate(()=>window.scrollTo(0,0));
+     await page.waitForTimeout(150);
+     const frameInfo=await page.evaluate(()=>{const frames=Array.from(document.querySelectorAll('iframe'));return {iframeCount:frames.length,iframesMissingTitle:frames.filter(f=>!f.title.trim()).map(f=>({src:f.getAttribute('src'),html:f.outerHTML.slice(0,180)}))};});
+     if(frameInfo.iframesMissingTitle.length)fatal.push(target.name+'/'+width+': '+frameInfo.iframesMissingTitle.length+' iframes sin title');
      await page.addScriptTag({content:axe.source});
      const results=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','best-practice']}}));
      const violations=results.violations.map(v=>({id:v.id,impact:v.impact,help:v.help,helpUrl:v.helpUrl,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))}));
      const counts={critical:0,serious:0,moderate:0,minor:0};
      for(const v of violations)counts[v.impact]=(counts[v.impact]||0)+1;
      for(const v of violations.filter(v=>v.impact==='critical'||v.impact==='serious'))fatal.push(target.name+'/'+width+': '+v.id+' ('+v.impact+') x'+v.nodes.length);
-     scans.push({page:target.name,url:target.url,viewport:{width,height:900},httpStatus:response?.status(),violations:violations.length,counts,violationDetails:violations,incomplete:results.incomplete.length,incompleteRules:results.incomplete.map(x=>({id:x.id,impact:x.impact,nodes:x.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))})),passes:results.passes.length,pageErrors:errors});
+     scans.push({page:target.name,url:target.url,viewport:{width,height:900},httpStatus:response?.status(),violations:violations.length,counts,violationDetails:violations,iframeCount:frameInfo.iframeCount,iframesMissingTitle:frameInfo.iframesMissingTitle,incomplete:results.incomplete.length,incompleteRules:results.incomplete.map(x=>({id:x.id,impact:x.impact,nodes:x.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))})),passes:results.passes.length,pageErrors:errors});
      await page.screenshot({path:path.join(OUT,target.name+'-'+width+'.png'),fullPage:true,animations:'disabled'});
     }catch(e){fatal.push(target.name+'/'+width+': '+e.message);scans.push({page:target.name,viewport:{width,height:900},error:e.message,pageErrors:errors});}
     finally{await page.close();}

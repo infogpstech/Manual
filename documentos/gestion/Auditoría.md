@@ -4661,3 +4661,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M6 corregido: «Preparación y localización» y «Evaluación inicial» pasan a h2 con clase visual aislada que conserva el tamaño de h3; los subtítulos siguientes permanecen h3. Texto y orden sin cambios.
 - El reporte inicial marcó `color-contrast` y `frame-tested` como incomplete en algunas páginas móviles/embeds. Se amplía el script para registrar nodos/targets y poder triagear esas comprobaciones; incomplete no se considera PASS.
 - Sin cambios de procedimiento técnico, cableado ni contenido.
+
+
+### MAN-UX106 — resultados axe-core y corrección M6 (2026-12-03)
+- Run `47008111448`: 22 escaneos; sin violaciones críticas/serias; una moderada `heading-order` M6. Corregidos los primeros subtítulos de 6.6 y 6.7 a h2 con tamaño visual conservado.
+- Run `47008019213`: 22 escaneos posteriores; 0 violaciones confirmadas en index y M1–M10 en 390/1366 px. La regla heading-order de M6 desapareció.
+- `color-contrast` incompleto en M5/M7/M9/M10 móvil por fondo indeterminado debido a superposición; `frame-tested` incompleto para cuatro iframes YouTube M7 por contenido cross-origin. No se clasifican como fallos confirmados.
+- Se añade retorno al top antes de axe y verificación explícita de títulos de iframes; pendiente repetir.
