@@ -1746,3 +1746,5 @@
 | 2026-12-03 | documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md, Tareas_activas_26.md, checkpoint.md, modulos/modulo3.html, assets/css/style.css | MAN-WORD-MIGRATION-002 / MAN-IMG-GROUPS-AUDIT-003 | Se registra plan por fases para migrar los siete Word y auditar imágenes M1–M11. M3 alinea lámina de testigos y EPC en una cuadrícula compacta sin ancho mínimo rígido; QA pendiente. |
 
 | 2026-12-03 | scripts/auditar_paridad_word_html.py, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-WORD-MIGRATION-002 | El comparador de cobertura Word→HTML ahora incluye M11 además de M1–M10, evitando dejar fuera el módulo de instalación de respaldo. Pendiente ejecutar extracción y revisar candidatos. |
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md, documentos/gestion/Tareas_activas_27.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-M2-INTRO-SECTION-001 | Se registra la auditoría de M2 §2.1: la introducción repite semánticamente el propósito general del manual; se define su reescritura como apertura específica de Sistemas GPS. Sin cambios productivos. |
