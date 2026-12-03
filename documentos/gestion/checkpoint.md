@@ -768,3 +768,5 @@
 ### Activación QA — nombres accesibles únicos
 - El commit de corrección `897cdbe00b2bf0e704af90efba37e9d5e26ec356` añade nombres contextuales únicos para regiones `.image-sequence`; `6228209917e5c84649ec90e18c1f178b8b250603` corrige el normalizador de espacios.
 - Se prepara un push en el script de QA para activar las suites Chromium, navegación y axe sobre esos cambios. Esperar resultados del run nuevo y revisar capturas/incomplete.
+
+- Commit de activación axe/Chromium: 47b04a7eb37803d4ed594a0ec79643851196ddb4.
