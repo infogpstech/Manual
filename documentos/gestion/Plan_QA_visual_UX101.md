@@ -119,3 +119,16 @@ La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue a
 - Viewport meta: 10/10. Media query móvil max-width 700px: 10/10.
 - **Resultado:** regresión estática PASS para las comprobaciones anteriores. No es validación con parser HTML5, navegador, capturas, teclado ni lector de pantalla.
 - **Pendiente obligatorio:** ejecutar la matriz 360/390/768/1366 px y las pruebas de navegación/accesibilidad en navegador autorizado. No declarar cierre UX101.
+
+
+## QA real con Chromium — matriz responsive M1–M10 (2026-12-03)
+
+- Ejecución GitHub Actions: run `47005493436`, conclusión SUCCESS; commit evaluado `51d35d7fcedd991dc7251db0d9f1d5269b8b4d60`.
+- Playwright + Chromium: **40/40 ejecuciones PASS**, 10 mockups × 4 viewports.
+- Viewports: 360×800, 390×844, 768×1024 y 1366×900.
+- Resultado consolidado: 0 overflow horizontal, 0 imágenes rotas, 0 alt ausentes/vacíos, 0 excepciones JS y 0 fallos HTTP/recursos locales detectados.
+- Defecto inicial M5 corregido: imágenes en `.tool .media` no estaban limitadas al ancho de la tarjeta. Se añadió `max-width:100%`, altura automática y `object-fit:contain` solo al mockup M5. La repetición aprobó las 40 combinaciones.
+- Artefacto visual final: `qa-visual-manual-5`, ID `15672181056`; incluye 40 capturas PNG y reportes JSON/Markdown. Artefacto de navegación complementario: `qa-navigation-manual-5`, ID `15671821388`.
+- La revisión visual focal de M5 a 360 px confirma que las imágenes ahora permanecen dentro de la columna móvil.
+- Alcance: mockups M1–M10 servidos por HTTP local. No se debe extrapolar el PASS a cada estado interactivo del sitio productivo.
+- **Pendiente para cerrar UX101:** revisión manual con lector de pantalla, evaluación de contraste/WCAG y comprobación manual de todos los enlaces/reproductores embebidos. El smoke test de teclado del menú se documenta en MAN-UX105.

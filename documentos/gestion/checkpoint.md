@@ -2740,3 +2740,14 @@
 ### MAN-CP-MAN-UX105-HARNESS-FIX-2
 - Run `47005343455`: el test llegó a la verificación del deep link M3 y falló por devolver Element en vez de estado serializable. Se corrige a `ready/buttonFound/expanded/panelOpen` calculados en página.
 - No se modifica código productivo. Pendiente reejecución.
+
+
+### MAN-CP-MAN-UX104-UX105-CHROMIUM-FINAL
+- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
+- Run final `47005493436` SUCCESS, commit probado `51d35d7fcedd991dc7251db0d9f1d5269b8b4d60`.
+- UX104: Chromium responsive M1–M10, 40/40 PASS en 360/390/768/1366 px. 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS, 0 HTTP/fallos locales. Artefacto `15672181056`.
+- Defecto M5 corregido en mockup: imágenes `.tool .media` restringidas al ancho de tarjeta; captura móvil inspeccionada.
+- UX105: navegación/teclado, 21/21 PASS: TOC 10 módulos/60 enlaces, ARIA, foco, Escape, Tab/Shift+Tab, enlaces profundos M1/M3, acordeón, aria-current y retorno al índice. Artefacto `15671821388`.
+- Las primeras dos ejecuciones UX105 detectaron errores del harness al serializar Element; corregido y verificado en la ejecución final. No se cambió código productivo.
+- Pendiente global UX101: lector de pantalla, contraste/WCAG y revisión manual de reproductores/estados interactivos.
+- Rama `main` no modificada. No fusionar la rama divergida.

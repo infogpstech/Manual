@@ -1398,3 +1398,6 @@
 
 
 | 2026-12-02 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Segundo ajuste del harness: el deep link M3 devuelve estados booleanos desde Chromium, no nodos DOM serializados. Fallo previo del test harness, no defecto confirmado de la aplicación. Repetición pendiente. |
+
+
+| 2026-12-03 | documentos/gestion/Plan_QA_visual_UX101.md, documentos/gestion/Plan_implementacion_UX104.md, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX104 / MAN-UX105 | Chromium PASS: 40/40 pruebas responsive M1–M10 y 21/21 pruebas de navegación/teclado. Se registra la corrección M5 y los artefactos; lector de pantalla/WCAG sigue pendiente manual. |

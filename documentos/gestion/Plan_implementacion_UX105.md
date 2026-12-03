@@ -7,3 +7,11 @@
 - Informe JSON/Markdown y capturas se publican como artefacto de GitHub Actions.
 - No se altera `navigation.js`, `main.js`, HTML productivo ni CSS: esta fase instrumenta y mide comportamiento existente.
 - La prueba automatizada no sustituye revisión manual con lector de pantalla ni auditoría WCAG.
+
+
+## Resultado Chromium (2026-12-03)
+- Run `47005493436`, job `Chromium · navegación y teclado`: SUCCESS.
+- **21/21 comprobaciones PASS** en Chromium: HTTP portada, TOC 10 módulos y 60 enlaces, ausencia de avisos de carga, menú móvil/ARIA, foco inicial, Tab y Shift+Tab cíclicos, Escape y restauración de foco, deep link M1 con expansión y aria-current, retorno al índice, acceso directo M3 y expansión de su sección; sin excepciones JS en 360/1366 px.
+- Viewports: portada 360×900 y 1366×900; acceso profundo M3 390×844.
+- Artefacto `qa-navigation-manual-5`, ID `15671821388`, contiene tres capturas y reportes JSON/Markdown.
+- Limitación: no sustituye pruebas con lector de pantalla ni auditoría WCAG; se verificó teclado del menú y navegación automatizada.

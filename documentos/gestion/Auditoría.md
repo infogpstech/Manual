@@ -4600,3 +4600,18 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Run `47005343455`: el flujo móvil, TOC, foco, Escape, Tab/Shift+Tab y enlace profundo M1 avanzaron hasta la comprobación de acceso directo M3. El script volvió a fallar por el mismo patrón de serialización DOM, ahora en M3.
 - Se sustituye la devolución de nodos DOM por estados booleanos calculados dentro del navegador. La ejecución anterior no confirma un fallo funcional del manual.
 - Repetir y revisar informe completo antes de emitir conclusión sobre navegación.
+
+
+### MAN-UX104 — cierre de QA responsive automatizada (2026-12-03)
+- Run `47005493436` SUCCESS; 40/40 combinaciones M1–M10 × 360/390/768/1366 px aprobadas con Chromium. 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS, 0 HTTP/recursos locales fallidos.
+- La primera ejecución run `47004581380` detectó 3 overflow M5; se corrigió el CSS del mockup y se verificó PASS en runs `47004977577` y `47005493436`.
+- Artefacto final `qa-visual-manual-5` ID `15672181056`. M5 móvil inspeccionado visualmente tras corrección.
+- UX104 queda cerrada para QA responsive automatizada de mockups. No incluye lector de pantalla ni revisión manual WCAG.
+
+
+### MAN-UX105 — QA de navegación/teclado (2026-12-03)
+- Run `47005493436`, job Chromium navegación SUCCESS: **21/21 checks PASS**.
+- TOC 10 módulos / 60 enlaces; carga sin avisos; menú móvil ARIA; foco inicial; Tab/Shift+Tab; Escape/restauración; enlaces profundos M1/M3; acordeón abierto; aria-current; retorno al índice; 0 excepciones JS en 360 y 1366 px.
+- Artefacto `qa-navigation-manual-5` ID `15671821388` con capturas e informe.
+- Dos ejecuciones previas fallaron únicamente por serialización incorrecta de nodos DOM en el harness; corregido sin modificar la aplicación. La ejecución final completa pasó.
+- MAN-UX105 queda cerrada para los controles automatizados descritos. Lector de pantalla y evaluación WCAG siguen pendientes manualmente.

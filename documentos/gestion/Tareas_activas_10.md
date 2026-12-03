@@ -132,3 +132,16 @@
 ### MAN-UX105 — segundo ajuste del test
 - Run `47005343455` avanzó por las pruebas iniciales y falló al leer `getAttribute()` de un nodo M3 serializado. Se corrige el estado M3 para devolver booleanos desde el contexto Chromium. No es defecto de la aplicación confirmado.
 - Nueva ejecución pendiente.
+
+
+### Cierre MAN-UX104 — QA responsive Chromium (2026-12-03)
+- Estado: **PASS automatizado**. Run `47005493436`; 40/40 M1–M10 × cuatro viewports.
+- 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS, 0 HTTP/recursos locales fallidos.
+- M5 corregido en el mockup tras 3 desbordamientos iniciales; repetición completa aprobada. Artefacto `15672181056`.
+- Queda pendiente revisión manual de lector de pantalla/contraste para cierre global UX101.
+
+
+### Cierre MAN-UX105 — QA navegación/teclado (2026-12-03)
+- Estado: **PASS automatizado**, 21/21 checks en run `47005493436`.
+- TOC, menú móvil, ARIA, foco, Tab/Shift+Tab, Escape, enlaces profundos M1/M3, expansión de acordeón y retorno al índice aprobados.
+- Artefacto `15671821388`. Lector de pantalla/WCAG requiere revisión manual.
