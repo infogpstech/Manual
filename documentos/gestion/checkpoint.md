@@ -832,3 +832,5 @@
 - M2, ubicación del micrófono: commit `e24531b682515ba3996d6e3a732e659cd0b19d8d` incorpora los dos emplazamientos orientativos de la fuente (esquina superior izquierda del parabrisas y panel central de la luz de cabina), condicionados a la seguridad del montaje, captación adecuada, fijación y alcance autorizado.
 
 - M2, parlante y buzzer: commit `a248fa9c87244dbc586abd3111e6aa03859156ac` añade el pinout de parlante descrito para GV300W/GV310LAU (pines 9/10) y la referencia del buzzer (pin 7/cable café), siempre sujetos a confirmación en diagrama oficial del modelo/revisión. Se añade ubicación/fijación segura del parlante. La fuente recomienda soldadura de señales de audio, pero M4 prioriza empalmes mecánicos/crimpados y advierte contra soldadura; no se incorpora esa instrucción contradictoria hasta validación.
+
+- M3, Smart Key: commit `093683112011a86ce58c3d70e1d977a6c8febd66` separa la activación del modo ignición para observar testigos (dos pulsaciones sin pedales, según fuente y sujeto al manual del vehículo) del arranque del motor (una pulsación con freno/embrague cuando corresponda). No se presenta la secuencia como universal.
