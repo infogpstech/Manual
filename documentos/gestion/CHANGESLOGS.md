@@ -1796,3 +1796,11 @@
 - Fuente: Parte II Word, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - Respaldo: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
 - Diff: una viñeta añadida; QA pendiente.
+
+
+## 2026-12-03 — mantenimiento del checkpoint
+- Archivos: `checkpoint.md`, `checkpoint_historico.md`.
+- Acción: archivo íntegro de 64 registros antiguos; el checkpoint queda con 30 registros recientes.
+- Auditoría/plan: `Auditoria_checkpoint.md`, `Plan_checkpoint.md`.
+- Respaldos: checkpoint `91b772a42f3a52c250567ffda6d35bfc9128508d`; histórico `b643ffbd466b70707da8c7c450999bc749e694e2`.
+- Sin cambios en el contenido de los registros trasladados.
