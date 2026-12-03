@@ -64,3 +64,9 @@ Se incluyen módulos sin imágenes descriptivas/contextuales (o con solo iconos 
 - La infografía P1 propuesta para M9 se implementa como una lista ordenada HTML semántica con tarjetas numeradas y CSS responsive, en lugar de un archivo raster. Se conserva el texto existente de cinco pasos y su orden; no se duplica contenido ni se añaden criterios.
 - M9 ahora tiene una representación visual del proceso de factibilidad. No se agregan diagramas de cableado, compatibilidades ni ejemplos de modelos.
 - Siguen pendientes las figuras conceptuales M1/M9, recursos de M8, y recursos OEM de M10; los iconos P2 de categorías de vehículos no se incorporan hasta validar su significado y contexto.
+
+
+## Actualización M8 — proceso inicial de diagnóstico (2026-12-02)
+- El proceso inicial no invasivo de seis pasos se presenta ahora como flujo HTML/CSS con tarjetas numeradas; se conserva la lista ordenada y el texto productivo exacto.
+- El mockup M8 se alinea con los seis pasos de producción; no se duplica texto y no se modifica la tabla de fallas ni la lista de reclamos.
+- No se añade imagen raster ni se introducen pasos eléctricos. La tabla existente sigue siendo la visualización principal de fallas; iconografía P2 permanece pendiente.
