@@ -111,3 +111,9 @@ Fecha: 2026-12-03.
 - Commit de restricciones visibles: 6311e6c30f02f58a860210ce4c69627423bee788.
 - Sin visor ni referencia PDF en M12. Ubicación de montaje no definitiva; OBD2 opcional; SOS/relé remoto excluidos.
 - Pendiente: QA responsive, navegación, axe, revisión de paridad PDF/DOCX y Code Review.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — paridad PDF/DOCX JC371
+- Se cotejaron los textos extraídos de las 15 páginas PDF y el DOCX.
+- Diferencia confirmada: cuatro párrafos de «Consideraciones finales» de la página 15 del PDF no están en el DOCX.
+- Se añadieron al integrador para incorporarlos como HTML en M12; commit 8edc4441c9d1697b53b71a2c475b29f23212f3b0. Rerun pendiente.

@@ -1931,3 +1931,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, README.txt, checkpoint.md, Tareas_activas_28.md, Pruebas_Beta_Manual.md | MAN-MODULE-JC371-001 | Se integra JC371 como M12 desde DOCX: 18 secciones, 223 bloques, 29 referencias visuales y 28 WebP únicas. Se registran restricciones de ubicación, OBD2, SOS y relé remoto. QA pendiente. |
+
+
+| 2026-12-03 | scripts/integrar_dashcam_jc371.py, checkpoint.md, Tareas_activas_28.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | La comparación PDF/DOCX JC371 identifica cuatro párrafos finales exclusivos de la página 15 del PDF; se incorporan al módulo HTML mediante el integrador. Rerun y QA pendientes. |
