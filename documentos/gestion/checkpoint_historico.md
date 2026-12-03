@@ -5386,3 +5386,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Se añade requisito de autorización y cumplimiento de información/consentimiento o base legal aplicable a las personas captadas; la solicitud del cliente no sustituye esos requisitos. Se prohíbe la captación encubierta y se limita el acceso al audio a usuarios autorizados.
 - No se incorporan instrucciones de ocultamiento ni pinouts nuevos.
 - Code Review y QA pendientes.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-SPEAKER-AND-REGISTER-CONSOLIDATION
+- Fecha: 2026-12-02. HEAD previo: `f9132aafccbac3065ccc52805cd16cf18c60fd22`; tree previo: `17bf0ce03adf21bde507da4f3f7c217d8e240f3a`.
+- Se incorpora 2.3.4 Servicio de parlante en M2 sin pinouts ni colores no validados; respaldo exacto: `14cfb9d59ec27d2fe8bbc65faa2a7b275f9ce3a9`.
+- QA del HEAD previo `f9132aaf`: run 47034009615 SUCCESS; navegación 105/105, responsive 63/63 sin incidencias, axe 0 violaciones (REVIEW por incomplete M7/M10), Pages SUCCESS.
+- Se traslada el histórico excedente de checkpoint.md a checkpoint_historico.md para conservar solo 30 registros recientes; se crea Tareas_activas_13.md por superar Tareas_activas_12.md los 10,000 caracteres y se establece Plan_implementacion_UX115.md como plan de fase.
+- Continuidad: MAN-UX115 sigue abierta; terminar QA de M2, continuar revisión de Partes VI/VII y después I/II/IV/V. MAN-UX110/111 y MAN-UX114/117 siguen abiertas para revisión global.

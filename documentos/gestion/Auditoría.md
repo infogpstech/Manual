@@ -5210,3 +5210,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Acción siguiente: envolver únicamente la tabla M8 8.1.2 con el patrón existente, sin alterar filas ni contenido técnico; ampliar QA Chromium para validar overflow interno, región accesible y teclado en M8/M10.
 - axe REVIEW: M7 contiene cuatro iframes externos sin prueba axe cross-origin; M10 móvil conserva un incomplete de contraste por celdas parcialmente cubiertas en el área desplazable. No hay violaciones axe ni se declara conformidad integral.
 - Beta post-despliegue no bloquea tareas.
+
+
+### Implementación MAN-UX114/117-M8-TABLE-01 — tabla responsive
+- Se aplica a M8 8.1.2 el patrón ya existente en M10 10.5: `.table-scroll.table-scroll--wide`, `role=region`, `aria-label` descriptiva y `tabindex=0`.
+- Se preservan las 8 filas y 2 columnas; no cambia texto técnico.
+- QA ampliado para medir el ancho de tabla y wrapper, confirmar scroll interno, comprobar región accesible y foco, y conservar estructura M8 (8×2) y M10 (4×2).
+- Respaldos: M8 `4e960b9956eff66b37b9257403ce4f460553e5e0`; script `54695a79c0673b87b06d9cfcb47038c7091bf7ed`.
+- QA Chromium pendiente.

@@ -1572,3 +1572,5 @@
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_15.md | MAN-UX110/111-M3-CHROMIUM-01 | Se corrige falso positivo de centrado: los iconos de control remoto inline en leyendas no son figuras independientes. Capturas M3 confirman 36 imágenes, 3 avisos y sin overflow. Repetir QA. |
 
 | 2026-12-03 | documentos/gestion/mockups/mockup_editorial_m3.html, scripts/qa/visual-manual.cjs | MAN-UX110/111-M3-CHROMIUM-01 | Cierre visual: 63/63 responsive, 105/105 navegación, axe 22/0, Pages SUCCESS. Se abre MAN-UX114/117 para mejorar legibilidad de tabla M8 en móvil. |
+
+| 2026-12-03 | modulos/modulo8.html, scripts/qa/visual-manual.cjs | MAN-UX114/117-M8-TABLE-01 | Se envuelve la tabla de fallas M8 en región desplazable accesible; QA comprueba scroll interno, foco, filas/columnas y ausencia de overflow de página. |

@@ -194,3 +194,11 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Aceptación: tabla M8 con wrapper accesible (role region, aria-label, tabindex 0), scroll horizontal interno en 390 px, sin overflow de página; no modificar contenido/filas.
 - Extender QA Chromium para verificar las tablas de M8 y M10, el comportamiento responsive y la accesibilidad del contenedor.
 - Beta post-despliegue no bloquea.
+
+
+### Implementación — MAN-UX114/117-M8-TABLE-01
+- M8 8.1.2 reutiliza el wrapper desplazable de M10 para evitar columnas excesivamente estrechas en móvil.
+- Se mantiene intacto el contenido de la tabla (8 filas × 2 columnas).
+- QA verifica overflow interno, no overflow de página, etiqueta/rol/tabindex y foco por teclado; compara estructura M8 8×2 y M10 4×2.
+- Respaldos M8/script: 4e960b9956eff66b37b9257403ce4f460553e5e0 / 54695a79c0673b87b06d9cfcb47038c7091bf7ed.
+- Pendiente ejecutar workflow Chromium, inspeccionar capturas M8 390/1366 y corregir cualquier incidencia real.

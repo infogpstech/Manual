@@ -1,12 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-SPEAKER-AND-REGISTER-CONSOLIDATION
-- Fecha: 2026-12-02. HEAD previo: `f9132aafccbac3065ccc52805cd16cf18c60fd22`; tree previo: `17bf0ce03adf21bde507da4f3f7c217d8e240f3a`.
-- Se incorpora 2.3.4 Servicio de parlante en M2 sin pinouts ni colores no validados; respaldo exacto: `14cfb9d59ec27d2fe8bbc65faa2a7b275f9ce3a9`.
-- QA del HEAD previo `f9132aaf`: run 47034009615 SUCCESS; navegación 105/105, responsive 63/63 sin incidencias, axe 0 violaciones (REVIEW por incomplete M7/M10), Pages SUCCESS.
-- Se traslada el histórico excedente de checkpoint.md a checkpoint_historico.md para conservar solo 30 registros recientes; se crea Tareas_activas_13.md por superar Tareas_activas_12.md los 10,000 caracteres y se establece Plan_implementacion_UX115.md como plan de fase.
-- Continuidad: MAN-UX115 sigue abierta; terminar QA de M2, continuar revisión de Partes VI/VII y después I/II/IV/V. MAN-UX110/111 y MAN-UX114/117 siguen abiertas para revisión global.
-
 ### MAN-CP-MAN-UX115-PARTS-I-II-IV-V-TRIAGE-QA
 - Fecha: 2026-12-02. HEAD revisado: `551c8ba92ead77d288aeb2eb44d595c6c4945b34`.
 - Partes I/II/IV/V: triage inicial de 375 candidatos; clasificación exhaustiva pendiente. Parte VII: M4/M6/M8/M10 cubren verificación, desinstalación/reactivación, diagnóstico y glosario; no incorporar mediciones parasitarias sin fuente.
@@ -272,3 +265,13 @@
 - QA: probar M8/M10 en Chromium 390/1366; verificar scroll interno, teclado y ausencia de overflow de página.
 - Beta posterior al despliegue es no bloqueante. MAN-UX-SAFETY-011 P0 queda aislada del trabajo visual/editorial.
 - Próximo: respaldar M8 y script, implementar, Code Review y QA.
+
+### MAN-CP-MAN-UX114-117-M8-TABLE-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de inicio: 1b55f856656e8c07dc076b83fef95c244e724657.
+- MAN-UX114/117-M8-TABLE-01 implementada en M8 8.1.2 con wrapper accesible y desplazamiento horizontal interno.
+- Tabla mantiene 8 filas × 2 columnas; M10 referencia mantiene 4 × 2.
+- QA mide scroll, overflow de página, role/label/tabindex y foco por teclado.
+- Respaldos: M8 4e960b9956eff66b37b9257403ce4f460553e5e0; QA 54695a79c0673b87b06d9cfcb47038c7091bf7ed.
+- Code Review estático preliminar PASS; QA Chromium y Pages pendientes.
+- Próximo: ejecutar workflow, inspeccionar capturas M8 móvil/escritorio y revisar resultados.
