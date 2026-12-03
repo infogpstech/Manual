@@ -314,3 +314,12 @@
 - Archivo `modulos/modulo6.html`; respaldo previo blob SHA `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`.
 - Objetivo: concretar la verificación posterior a desinstalación basada en funciones realmente intervenidas (fuente Parte VII, bloques 421–430).
 - Restricciones de usuario: no desconectar batería, no conducir el vehículo para apagar testigos, no alterar procesos ni introducir instrucciones no verificadas.
+
+### MAN-CP-MAN-UX115-M6-POSTCHECK-IMPLEMENTED
+- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
+- Commit de implementación: `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
+- Cambio: M6 sección 6.6, verificación condicional de las funciones realmente intervenidas; sin pruebas de corte, desconexión de batería ni conducción.
+- Diff GitHub: una modificación productiva (+1 línea) en `modulos/modulo6.html`; archivos restantes de gestión documental.
+- Code Review manual sin blocking; HTML estructural balanceado.
+- QA run `47093600136` pendiente al momento del checkpoint.
+- Próximo: completar QA; corregir si falla. Continuar implementación de otras omisiones validadas y no cerrar MAN-UX115.
