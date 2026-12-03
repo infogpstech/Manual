@@ -50,3 +50,12 @@
 - Code Review manual: sin hallazgos blocking; HTML estructuralmente balanceado.
 - QA Actions run `47093600136`: EN CURSO; responsive, navegación/teclado y axe-core pendientes.
 - Estado de tarea: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE. No cerrar.
+
+
+### Resultado QA MAN-UX115-M6-POSTCHECK-01
+- Run GitHub Actions `47093600136`: SUCCESS.
+- `chromium-responsive`: SUCCESS.
+- `Chromium · navegación y teclado`: SUCCESS.
+- `Chromium · axe-core WCAG`: SUCCESS.
+- El cambio M6 6.6 queda implementado y probado automáticamente. No cerrar MAN-UX115: continúa la revisión de paridad documental.
+- Revisión adicional Parte VII bloques 135–366: cobertura en M4/M5/M6 confirmada para tendido/protección del arnés, reinstalación, limpieza y checklist; pruebas incandescentes, colores/pines y pruebas de bloqueo quedan fuera sin validación OEM exacta.
