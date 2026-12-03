@@ -802,3 +802,5 @@
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit b8352baa2cc537d282351c4a741e0eac4840470b actualizó el plan M11 para reflejar la implementación real y la decisión de previsualizar páginas del PDF original en vez de duplicar imágenes extraídas.
 
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit 32295a7a22eab27767e42cee349c9b8b6218d451 actualizó Tareas_activas_26.md a IMPLEMENTADO / QA pendiente y conserva JC371 como siguiente módulo tras cerrar ST-907.
+
+- Continuidad MAN-MODULE-ST907-BACKUP-001: commit f0d4bf8b98a761eac7536563efedb2dc27aa6ee8 agregó la entrada de implementación M11 al changelog, con lista de archivos y pruebas aún pendientes.
