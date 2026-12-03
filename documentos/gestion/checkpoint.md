@@ -2448,3 +2448,8 @@
 - Persisten bloqueos P0: conexiones directas M2; relé L200, afirmación de corte de arranque, método de motocicletas y prueba invasiva M7; falta gobernanza de audio M2/M4; M9 sin lista específica de modelos.
 - Sin cambios funcionales ni pruebas eléctricas. Próximo paquete independiente: UX096-A, inventario y brechas de recursos visuales sin alterar contenido OEM.
 - Commit changelog: `056f4f7f8f9d35cb0a26949d5770557850da8951`.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-LOCK-IMAGE
+- Matriz Parte V corregida: image13 se marca como extracción compuesta errónea, no como recurso visual para publicar; lock/unlock individuales son los recursos válidos.
+- Commit de matriz: `970a9e014a35b575ace0ced629b02c9b8b4d8dd5`.
