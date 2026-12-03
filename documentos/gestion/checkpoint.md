@@ -332,3 +332,10 @@
 - El QA visual anterior esperaba dos iframes PDF. Se actualiza para validar dos imágenes cargadas con alt y cero visor/enlace PDF.
 - Respaldo exacto del script QA: f7305209a119a5a9ceb3c783b3202876b5393633.
 - Pendiente: ejecutar workflow QA visual, navegación y accesibilidad en móvil/escritorio; revisar capturas.
+
+
+## MAN-CP-MAN-MODULE-JC371-001 — inicio de implementación M12
+- HEAD verificado: d3c7346a2b9e9c5e1cf1584e3736e24f6a826784. M12 aún no estaba publicado.
+- Integrador scripts/integrar_dashcam_jc371.py: extrae párrafos, tablas e imágenes del DOCX y genera HTML contextual; no incrusta PDF.
+- Workflow de extracción ejecutará el integrador y registrará auditoría, changelog, Beta y checkpoint en el commit generado.
+- Navegación global se amplía a doce módulos. QA posterior obligatorio.

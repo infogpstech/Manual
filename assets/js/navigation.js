@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
         pagination.appendChild(spacer);
       }
       pagination.appendChild(createLink("Volver al inicio", "#inicio-modulo", "module-pagination__link--top"));
-      if (currentModule < 11) {
+      if (currentModule < 12) {
         pagination.appendChild(createLink("Siguiente", `modulo${currentModule + 1}.html`, "module-pagination__link--next"));
       } else {
         const spacer = document.createElement("span");
@@ -342,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   async function loadTOC() {
-    const moduleFiles = Array.from({ length: 11 }, (_, index) => index + 1);
+    const moduleFiles = Array.from({ length: 12 }, (_, index) => index + 1);
     const entries = new Map();
     moduleFiles.forEach(number => {
       const group = document.createElement("section");

@@ -19,6 +19,7 @@ on:
       - "scripts/integrar_herramientas_m5.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
       - "scripts/integrar_st907_sin_pdf.py"
+      - "scripts/integrar_dashcam_jc371.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -147,6 +148,8 @@ jobs:
             git commit -m "docs(manual): retirar visor PDF del ST-907"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
+      - name: Integrate Dashcam JC371 as module 12
+        run: python scripts/integrar_dashcam_jc371.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas
