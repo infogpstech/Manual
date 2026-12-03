@@ -85,3 +85,11 @@
 - Se conserva el binario WebP hasta completar una búsqueda global de referencias. QA visual real en navegador pendiente de entorno autorizado.
 - Commits funcionales: M7 `f1352921bf743a0720d6583e73e51c89de921873`; mockup `9ec66258979b68fc7afedc058f6092773e83b160`.
 - Siguiente: continuar con la siguiente tarea P1 independiente; mantener UX101 abierto para QA navegador y bloqueos técnicos P0.
+
+
+## MAN-UX-EDITORIAL-001 — regresión estática independiente M1–M10 (2026-12-02)
+- **Estado:** QA estática global PASS; QA navegador/teclado/lector de pantalla pendiente.
+- Diez mockups verificados contra el árbol Git: 0 rutas rotas, 0 alt ausentes/vacíos, 0 IDs duplicados, etiquetas estructurales comprobadas balanceadas, viewport y media query móvil 10/10.
+- Conteos brutos img: M1 0, M2 15, M3 33, M4 17, M5 27, M6 1, M7 10, M8 0, M9 0, M10 0. Incluyen iconos inline; el conteo no debe equipararse al de medios informativos.
+- Limitación: análisis estático por expresiones regulares y árbol Git; no sustituye parser HTML5 ni pruebas reales de visualización/interacción.
+- Se mantiene abierta UX101 hasta ejecutar la matriz 360/390/768/1366 px y pruebas de teclado/lector de pantalla.

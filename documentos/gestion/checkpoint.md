@@ -2694,3 +2694,13 @@
 - Code Review estático: 0 bloqueantes detectados en el alcance revisado. No equivale a parser HTML5 ni QA de navegador.
 - Pendientes: visual desktop/móvil, teclado y lector de pantalla en navegador autorizado; UX101 continúa abierta por otras tareas y validaciones.
 - Próximo: continuar el siguiente pendiente editorial/visual seguro, sin tocar procedimientos OEM bloqueados.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001 — regresión estática global de mockups
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD previo: `b129c84430441d968cff7064ff6e89779a2ee285`.
+- Se inspeccionaron los diez mockups HTML mediante recuperación directa de GitHub y comparación de referencias contra el árbol recursivo del commit.
+- Resultado: 10/10 viewport meta y media query móvil; 0 rutas de imagen inexistentes; 0 alt ausentes/vacíos; 0 IDs duplicados; etiquetas estructurales comprobadas balanceadas en M1–M10.
+- Conteos brutos img: M1 0, M2 15, M3 33, M4 17, M5 27, M6 1, M7 10, M8 0, M9 0, M10 0. Incluyen iconos inline y no equivalen a imágenes informativas.
+- QA estática PASS. No equivale a parser HTML5, QA visual de navegador, pruebas de teclado o lector de pantalla.
+- README.md no existe en el árbol de la rama; no se sustituye por documentación supuesta. Normas vigentes leídas.
+- Siguiente: continuar tareas editoriales no dependientes de OEM; la matriz de navegador permanece pendiente de entorno autorizado.

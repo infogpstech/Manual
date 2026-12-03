@@ -109,3 +109,13 @@ La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue a
 - 38/38 acordeones con type=button y panel adyacente identificado; main.js presente en 10/10 y gestiona aria-controls/aria-expanded dinámicamente.
 - QA navegador/teclado/lector de pantalla sigue pendiente; esta comprobación no equivale a ejecución real.
 - Evidencia detallada: Auditoria_Navegacion_Estatica_2026-12-02.md.
+
+
+## Regresión estática independiente de mockups M1–M10 — 2026-12-02
+- Árbol auditado: HEAD `b129c84430441d968cff7064ff6e89779a2ee285`; 10/10 mockups localizados en `documentos/gestion/mockups/`.
+- Conteo bruto de etiquetas `img`: M1 0, M2 15, M3 33, M4 17, M5 27, M6 1, M7 10, M8 0, M9 0, M10 0. Estos conteos incluyen iconos inline cuando están presentes y no deben confundirse con el inventario de imágenes informativas.
+- 0 atributos alt ausentes/vacíos en las etiquetas img inspeccionadas; 0 IDs duplicados; 0 rutas locales inexistentes.
+- Balance de etiquetas comprobadas (section/div/article/figure/p/ul/ol/li/main/body/html/table/tr/td/th): 0 diferencias en los diez archivos.
+- Viewport meta: 10/10. Media query móvil max-width 700px: 10/10.
+- **Resultado:** regresión estática PASS para las comprobaciones anteriores. No es validación con parser HTML5, navegador, capturas, teclado ni lector de pantalla.
+- **Pendiente obligatorio:** ejecutar la matriz 360/390/768/1366 px y las pruebas de navegación/accesibilidad en navegador autorizado. No declarar cierre UX101.
