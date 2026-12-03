@@ -1527,3 +1527,7 @@
 | 2026-12-03 | documentos/gestion/Tareas_activas_14.md | MAN-UX115 | Creada continuación del registro de tareas al superar el límite de 10,000 caracteres de Tareas_activas_13.md; registrados hallazgos y siguientes tramos de cotejo. |
 | 2026-12-03 | documentos/gestion/Plan_implementacion_UX115.md | MAN-UX115 | Actualizada continuidad de auditoría: bloqueos OEM, solapamientos M4/M5 y cotejos pendientes M6/M7/M8. |
 | 2026-12-03 | documentos/gestion/checkpoint.md | MAN-UX115 | Registrada continuidad de revisión contextual y HEAD resultante. |
+
+| 2026-12-03 | documentos/gestion/Auditoría.md | MAN-UX115 | Cotejados bloques 368–660 de Parte VII: desinstalación/reactivación, diagnóstico GPS, fusibles/relés, accesorios, reclamos, ignición y botón de pánico. Bloqueada la inversión genérica de conexiones del relé; sin cambios productivos. |
+| 2026-12-03 | documentos/gestion/Plan_implementacion_UX115.md | MAN-UX115 | Añadidos resultados del cotejo temático con M6/M8 y decisiones de no duplicar ni importar procedimientos/pinouts no verificados. |
+| 2026-12-03 | documentos/gestion/checkpoint.md | MAN-UX115 | Registrado avance de Parte VII 368–660 y distinción entre desconexión del GPS y desconexión de batería. |
