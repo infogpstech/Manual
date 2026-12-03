@@ -852,3 +852,13 @@
 - Nuevas tareas: `MAN-WORD-MIGRATION-002` y `MAN-IMG-GROUPS-AUDIT-003`, ambas EN EJECUCIÓN. No cerrar la migración hasta comparar los siete Word completos con todos los módulos y resolver cada omisión/ambigüedad.
 
 - Auditoría de paridad: `scripts/auditar_paridad_word_html.py` amplió `MODULES` de M1–M10 a M1–M11 en commit `36864d746c0c92c87d3dc56e6bd29514a7acfb45`, para no omitir contenido ya existente en el módulo de respaldo. El workflow de extracción aún debe generar/publicar artefactos con el HEAD actualizado; no hay artefacto descargable confirmado de los runs anteriores consultados.
+
+
+### MAN-CP-MAN-M2-INTRO-SECTION-001-REGISTERED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Se audita M2 §2.1 «Introducción Técnica» en `modulos/modulo2.html`, líneas 28–42.
+- Hallazgo: el texto vuelve a presentar el propósito general, público objetivo y alcance de todo el manual. No es duplicado literal de M1, pero repite su función introductoria y no contextualiza específicamente la sección de Sistemas GPS.
+- M1 §«Propósito del manual» se usa como referencia de comparación.
+- Auditoría registrada en `documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md`; commit `d18ac7527233540c4bc681b13df85518bbbde044`.
+- Tarea creada: MAN-M2-INTRO-SECTION-001. Pendiente reescribir exclusivamente M2 §2.1 como introducción temática de Sistemas GPS, sin duplicar la introducción general ni anticipar instrucciones no respaldadas.
+- No se modificó contenido productivo en esta fase. Antes de implementación se exige respaldo exacto, diff acotado, Code Review y QA. `main` permanece intacta.
