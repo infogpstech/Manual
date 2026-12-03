@@ -2858,3 +2858,12 @@
 - No se modifica código ni contenido técnico. La búsqueda por títulos/temas frente a texto completo queda por definir durante investigación.
 - Plan: documentos/gestion/Plan_implementacion_UX109.md; tarea: documentos/gestion/Tareas_activas_11.md.
 - Siguiente: investigación, auditoría detallada de módulos y diseño verificable antes de implementar.
+
+
+### MAN-CP-MAN-UX106-INCOMPLETE-TRIAGE
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD previo: 8bcc153a487a4716a1b07f9668e8dedd46d4570b.
+- Artefacto 15673022955 inspeccionado directamente. 22/22 escaneos HTTP 200; 0 violaciones axe; 0 errores JS.
+- M10: contraste triageado con estilos declarados y captura: texto 14.82:1, encabezados 13.57:1. Sin cambio CSS; incomplete se explica por detección de fondo parcialmente oculto en tabla desplazable.
+- M7: cuatro iframes YouTube tienen title descriptivo; axe no accede a contenido cross-origin. Subtítulos/controles y lector de pantalla real siguen pendientes.
+- UX106 permanece REVIEW; no se declara certificación WCAG ni accesibilidad integral.
+- Siguiente: validación manual de reproductores y lector de pantalla; continuar tareas UX independientes sin modificar elementos sin evidencia.

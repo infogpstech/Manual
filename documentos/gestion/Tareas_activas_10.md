@@ -226,3 +226,10 @@
 - M1–M10 producción 390/1366: imágenes estándar 260px, excepciones auto; warning icons 34×34; lock/unlock M3 20×24. 0 discrepancias.
 - Corrección CSS aplicada y verificada: `.img-container img.remote-control-icon` anula correctamente la regla editorial general.
 - Artefacto `15675376137`.
+
+
+### MAN-UX106 — triage de incomplete (2026-12-02)
+- Artefacto 15673022955 inspeccionado. 22/22 escaneos HTTP 200, cero violaciones axe y cero errores JS.
+- M10: incomplete de contraste triageado; colores declarados #25282b/#ffffff = 14.82:1 y #202326/#eceeef = 13.57:1; captura móvil inspeccionada, sin superposición de texto aparente. No se cambia CSS.
+- M7: cuatro iframes YouTube con títulos descriptivos/no vacíos; frame-tested permanece incomplete por cross-origin. Subtítulos y controles del reproductor pendientes.
+- No se pudo ejecutar prueba manual con lector de pantalla. UX106 permanece REVIEW; no se declara accesibilidad integral.

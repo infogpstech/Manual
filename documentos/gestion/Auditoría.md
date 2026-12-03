@@ -4722,3 +4722,13 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - **Dependencias/riesgos:** carga asíncrona de los diez módulos, rutas relativas portada/módulo, deep links, expansión de acordeones, estado de carga/error del TOC y rendimiento en móvil.
 - **Estado:** auditoría inicial, no exhaustiva. No se modificó código. Antes de implementar se completará el análisis línea por línea de los diez módulos y se definirá búsqueda por título/tema frente a texto completo.
 - **Respaldo:** los blobs de origen están preservados en el historial del commit de inicio; respaldos específicos de código se registrarán antes de la fase de implementación.
+
+
+## MAN-UX106 — triage manual de elementos incomplete (2026-12-02)
+
+- **Artefacto revisado:** GitHub Actions run 47008489517, artefacto 15673022955 (`qa-accessibility-manual-15`); SHA-256 del ZIP `10f9016c5395c0eeeaf0c2858a3c35cbe23bdc02df550de55e639ee4b264b7e5`.
+- **M10 / color-contrast:** axe-core dejó cuatro celdas de la tabla como incomplete porque no pudo determinar el fondo al detectar superposición/scroll horizontal. La inspección del CSS productivo confirma texto heredado `#25282b` sobre superficie blanca `#ffffff`; relación calculada 14.82:1, superior a WCAG AA para texto normal. Los encabezados `#202326` sobre `#eceeef` dan 13.57:1. La captura M10-390 del artefacto muestra la tabla dentro de su contenedor desplazable, sin evidencia visual de texto superpuesto. Se considera **triage resuelto por estilos declarados y captura**, no certificación completa de contraste renderizado.
+- **M7 / frame-tested:** cuatro iframes de YouTube tienen títulos descriptivos y no vacíos: identificación de líneas/Sleep Mode, bomba de combustible (método tradicional), bomba de combustible (método tipo ignición) y métodos de apagado en motocicletas. Los cuatro usan youtube-nocookie.com. axe-core no puede auditar su documento interno por ser cross-origin; no se afirma revisión de subtítulos, controles, contenido audiovisual ni accesibilidad del reproductor.
+- **Resultado automatizado:** 22/22 escaneos HTTP 200, 0 violaciones axe-core, 0 errores JS; M7 conserva 1 regla incomplete por viewport y M10 móvil 1 regla incomplete con cuatro nodos. El estado global permanece REVIEW.
+- **Pendiente:** revisar manualmente reproductores y subtítulos; probar con lector de pantalla real (NVDA/VoiceOver/TalkBack) y teclado. No hay evidencia para cerrar estos puntos desde el artefacto automatizado.
+- **Decisión:** no modificar CSS ni HTML; no hay violación confirmada que justifique un cambio de producto. Continuar con la validación manual cuando exista entorno de lector de pantalla y revisión de medios.
