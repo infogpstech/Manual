@@ -42,3 +42,11 @@
 - Alcance: aclarar qué funciones se verifican tras restaurar conexiones, únicamente cuando hayan sido afectadas por la instalación retirada.
 - No cambiar el procedimiento de retiro/restauración ni incluir pruebas eléctricas genéricas, desconexión de batería o conducción del vehículo.
 - Validación exigida: diff contra blob de respaldo, revisión HTML/sintaxis, comprobar que los cambios quedan dentro de la sección 6.6 y Code Review.
+
+### Resultado de implementación MAN-UX115-M6-POSTCHECK-01
+- Commit: `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
+- Cambio realizado en M6 sección 6.6: comprobación condicional de ignición/arranque, seguros y accesorios realmente intervenidos, sin prueba de corte, desconexión de batería ni conducción.
+- Diff de commits: solo un archivo productivo, `modulos/modulo6.html`, con +1 línea; el resto son registros de gestión.
+- Code Review manual: sin hallazgos blocking; HTML estructuralmente balanceado.
+- QA Actions run `47093600136`: EN CURSO; responsive, navegación/teclado y axe-core pendientes.
+- Estado de tarea: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE. No cerrar.
