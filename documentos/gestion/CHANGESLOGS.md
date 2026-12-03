@@ -1982,3 +1982,6 @@
 
 
 | 2026-12-03 | scripts/integrar_parte_iv_motocicletas.py, .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se corrige el integrador para detectar la sección por título y publicar las dos imágenes con rutas explícitas; se registra fallo previo por concurrencia y se prepara rerun. |
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
