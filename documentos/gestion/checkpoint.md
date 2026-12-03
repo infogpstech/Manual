@@ -516,3 +516,14 @@
 - M3/CSS/assets productivos no se modifican por esta corrección. Code Review/py_compile y Actions pendientes.
 - Próximo: repetir workflow y revisar integradores restantes/artefactos. main intacta.
 
+
+
+
+### MAN-CP-USER-REQUESTS-2026-12-03-REGISTERED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: d2d2b2e262ece745dd898411d863627e30ada3c6.
+- Se registran ocho tareas nuevas en documentos/gestion/Tareas_activas_26.md: retirar comandos SMS/programación GPS; módulos ST-907 y Dashcam JC371; dimensiones de cuatro infografías; sustituir formulario duplicado; igualar altura de dos imágenes; retirar frase redundante lock/unlock; alinear imágenes 21/22 horizontalmente sin reducir tamaño.
+- Fuentes DOCX/PDF confirmadas en documentos/fuentes. Run 47129713277 extrajo texto y medios; artefactos pendientes por bloqueo de integrador.
+- No se modifica contenido productivo en este commit. Siguiente paso: reparar MAN-UX-SOURCE-EXTRACT-TRIGGER-001, integrador scripts/integrar_imagenes_seguridad_m3.py; el run 47129713277 falló porque la ancla esperada no existe en el HTML vigente.
+- README.md no está en raíz; README.txt existe y debe revisarse.
+- main intacta.
