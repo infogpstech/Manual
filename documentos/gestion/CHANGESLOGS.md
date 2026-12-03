@@ -1619,3 +1619,5 @@
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_22.md, Pruebas_Beta_Manual.md, Auditoría.md, checkpoint.md | MAN-UX-IMG-LOCK-001 / MAN-UX-WARN-CLASS-002 / MAN-UX-DOC-CONTROL-001 | QA M7/M10 aprobado; avisos 17/13/4; pruebas de lector de pantalla, tablas y videos pasan a Beta no bloqueante. |
 | 2026-12-03 | modulos/modulo3.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se inicia mejora de legibilidad móvil del formulario: enlace accesible al recurso original, sin alterar su contenido. |
+
+| 2026-12-03 | modulos/modulo3.html, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_23.md, Plan_implementacion_MAN-UX-RECEPTION-IMG-009F-QA.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se añade enlace accesible al formulario original y prueba Playwright de apertura en nueva pestaña; QA pendiente. |

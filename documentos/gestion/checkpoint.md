@@ -390,3 +390,10 @@
 - Respaldo M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
 - Se inicia mejora de legibilidad del formulario de orden de trabajo en móvil mediante enlace al recurso original, sin modificar el contenido ni el archivo de imagen.
 - Siguiente: inspeccionar CSS del contenedor, añadir enlace accesible y test Playwright de popup/HTTP 200; luego Chromium responsive y checkpoint de cierre.
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009F-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base de implementación: 9addf860d3b6b7ea6c9bb381eff30fe6ae7ec978.
+- M3 previo: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. Se añade enlace accesible «Ver formulario ampliado» al mismo WebP original, target=_blank, rel=noopener noreferrer y aria-label.
+- Navigation script previo: blob af219ab22cced139d88d802169071763f5f5b032. Se agregan pruebas Playwright de enlace, atributos y popup con imagen original 1200×1031.
+- No se modifica el formulario, el texto técnico ni el asset. QA automático pendiente.

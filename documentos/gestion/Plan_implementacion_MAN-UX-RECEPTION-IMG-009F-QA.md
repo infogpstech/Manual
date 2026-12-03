@@ -16,3 +16,11 @@ Añadir debajo de la vista previa un enlace accesible «Ver formulario ampliado�
 2. Abrir el enlace con Playwright y comprobar popup/HTTP 200 y que el contenido sea el WebP original.
 3. Chromium M3 390/1366: enlace visible, foco teclado, sin overflow ni errores JS.
 4. Comparación inversa: único cambio funcional es el enlace.
+
+
+## Implementación — 2026-12-03
+- En modulos/modulo3.html se añade el enlace «Ver formulario ampliado» debajo de la vista previa, apuntando al mismo WebP original.
+- Atributos: target=_blank, rel=noopener noreferrer y aria-label descriptivo. No se modifica la imagen ni el texto técnico.
+- Se amplía scripts/qa/navigation-manual.cjs con pruebas de enlace visible, atributos accesibles, apertura en popup, content-type image/webp y dimensiones 1200×1031.
+- Backups: M3 blob 346443f3b66d5a981fe65b30f7b9004f885bc64a; script blob af219ab22cced139d88d802169071763f5f5b032.
+- QA Chromium pendiente.

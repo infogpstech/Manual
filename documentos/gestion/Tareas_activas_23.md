@@ -13,7 +13,7 @@ Rama base protegida: main (NO MODIFICAR).
 - Chromium run 47121400697: responsive 67/67 PASS; navigation 110/110 PASS; Pages 47121400273 SUCCESS; axe 0 violaciones/0 fatales, REVIEW por tres incomplete (M7 iframes, tablas M8/M10).
 
 ## MAN-UX-RECEPTION-IMG-009F — legibilidad móvil del formulario de recepción
-- Estado: EN CURSO — auditoría visual detecta texto pequeño.
+- Estado: implementación realizada; QA Playwright/Chromium pendiente.
 - Fuente: assets/images/m3_formato_orden_trabajo_recepcion.webp, 1200×1031 px.
 - En viewport 390 px se renderiza a 308×265 px; los campos pequeños son difíciles de leer en la vista previa.
 - Respaldo exacto M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
@@ -24,3 +24,10 @@ Rama base protegida: main (NO MODIFICAR).
 - M3: lector de pantalla para recepción y discrepancias.
 - M7: cuatro reproductores externos.
 - M8/M10: tablas con teclado/lector de pantalla y asociación de encabezados.
+
+
+### Implementación MAN-UX-RECEPTION-IMG-009F — 2026-12-03
+- Se conserva la vista previa del formulario y se añade debajo el enlace «Ver formulario ampliado» al WebP original.
+- El enlace usa target=_blank, rel=noopener noreferrer y aria-label descriptivo; no se edita ni redibuja el formulario.
+- Respaldo M3 previo: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. Respaldo de navigation-manual.cjs: blob af219ab22cced139d88d802169071763f5f5b032.
+- Se agrega prueba Playwright para visibilidad, atributos accesibles/seguros, popup y dimensiones originales 1200×1031; ejecución pendiente.

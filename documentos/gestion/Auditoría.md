@@ -5395,3 +5395,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - El formulario m3_formato_orden_trabajo_recepcion.webp (1200×1031) se renderiza a 308×265 px en viewport 390; los campos pequeños no son cómodos de leer a tamaño de vista previa.
 - Se propone un enlace accesible «Ver formulario ampliado» al recurso original, en una pestaña nueva; no se editará ni redibujará el formulario.
 - Respaldo M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
+
+
+### Implementación MAN-UX-RECEPTION-IMG-009F — acceso ampliado — 2026-12-03
+- Se mantiene la imagen WebP original y se añade un enlace visible «Ver formulario ampliado» en el mismo contenedor.
+- El enlace abre el asset original en pestaña nueva con noopener/noreferrer y nombre accesible; no se transforma ni se altera el formulario.
+- Se agrega una prueba Playwright en navigation-manual.cjs para verificar link, atributos, popup, HTTP/content-type y dimensiones naturales 1200×1031.
+- Respaldo M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. Respaldo script: blob af219ab22cced139d88d802169071763f5f5b032.

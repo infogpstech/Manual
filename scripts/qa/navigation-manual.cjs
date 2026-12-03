@@ -91,6 +91,27 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Retorno desktop sin excepciones JS',desktopReturnErrors.length===0,desktopReturnErrors.join(' | '));
   await desktopReturnPage.screenshot({path:path.join(OUT,'index-return-desktop-1366.png'),fullPage:true});
   await desktopReturnPage.close();
+  const zoomPage=await browser.newPage({viewport:{width:390,height:844}});
+  const zoomErrors=[];
+  zoomPage.on('pageerror',e=>zoomErrors.push(e.message));
+  const m3Response=await zoomPage.goto('http://127.0.0.1:4173/modulos/modulo3.html',{waitUntil:'networkidle',timeout:60000});
+  record('M3 formulario page HTTP',m3Response?.status()===200,String(m3Response?.status()));
+  await zoomPage.locator('button.accordion').first().click();
+  await zoomPage.waitForFunction(()=>{const a=document.querySelector('a.image-zoom-link');return !!a&&a.getBoundingClientRect().width>0;},{timeout:15000});
+  const zoomLink=zoomPage.locator('a.image-zoom-link[href="../assets/images/m3_formato_orden_trabajo_recepcion.webp"]');
+  record('M3 ofrece enlace de ampliación',await zoomLink.count()===1);
+  const zoomAttrs=await zoomLink.evaluate(a=>({target:a.target,rel:a.rel,aria:a.getAttribute('aria-label'),tabIndex:a.tabIndex}));
+  record('Enlace ampliado accesible y seguro',zoomAttrs.target==='_blank'&&zoomAttrs.rel.includes('noopener')&&zoomAttrs.rel.includes('noreferrer')&&zoomAttrs.tabIndex===0&&!!zoomAttrs.aria,JSON.stringify(zoomAttrs));
+  await zoomPage.screenshot({path:path.join(OUT,'m3-form-zoom-link-390.png'),fullPage:true});
+  const popupPromise=zoomPage.waitForEvent('popup');
+  await zoomLink.click();
+  const zoomPopup=await popupPromise;
+  await zoomPopup.waitForLoadState('load');
+  const originalImage=await zoomPopup.evaluate(()=>({url:location.href,contentType:document.contentType,width:document.images[0]?.naturalWidth||0,height:document.images[0]?.naturalHeight||0}));
+  record('Formulario original abre en pestaña nueva',originalImage.url.endsWith('/assets/images/m3_formato_orden_trabajo_recepcion.webp')&&originalImage.contentType==='image/webp'&&originalImage.width===1200&&originalImage.height===1031,JSON.stringify(originalImage));
+  record('Enlace ampliado sin errores JS',zoomErrors.length===0,zoomErrors.join(' | '));
+  await zoomPopup.close();
+  await zoomPage.close();
   const routePage=await browser.newPage({viewport:{width:390,height:844}});
   const routeErrors=[];routePage.on('pageerror',e=>routeErrors.push(e.message));
   for(let number=1;number<=10;number++){
