@@ -5366,3 +5366,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - En M7 §7.2.1 paso 4, «Accione el cierre remoto» no tiene icono lock; en §7.2.2 sí existe el icono unlock. El mockup M7 contiene ambos.
 - Asset original lock disponible: blob 3fddedb439eec12475725e66aa8ce292cfea5b01; M7 respaldo actual: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
 - Se autoriza insertar únicamente el PNG lock inline junto a la acción existente. No modificar el texto ni el procedimiento.
+
+
+### Implementación MAN-UX-IMG-LOCK-001 — icono lock M7 — 2026-12-03
+- Cambio de un único punto en modulos/modulo7.html: se inserta assets/images/m7_sleep_mode_locks.png después de «Accione el cierre remoto» en §7.2.1 paso 4.
+- Alt: «Icono del botón de cierre de seguros»; clase remote-control-icon. La instrucción de apertura de §7.2.2 mantiene m7_sleep_mode_unlocks.png.
+- Comparación contra respaldo: M7 blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971; asset lock original blob 3fddedb439eec12475725e66aa8ce292cfea5b01.
+- No se cambia texto, procedimiento ni CSS; QA Chromium responsive queda pendiente.

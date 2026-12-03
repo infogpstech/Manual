@@ -18,3 +18,11 @@ Rama base protegida: main (NO MODIFICAR).
 - Cambio autorizado: insertar el icono lock inline inmediatamente después de «Accione el cierre remoto», clase remote-control-icon y alt «Icono del botón de cierre de seguros».
 - No cambiar texto, procedimiento, orden, condiciones OEM ni mockup (ya contiene el icono).
 - Aceptación: referencias M7 lock/unlock correctas; alt presentes; CSS conserva 24 px y proporción; Chromium 390/1366 PASS; sin imágenes rotas/overflow/errores; checkpoint en commit.
+
+
+### Implementación MAN-UX-IMG-LOCK-001 — 2026-12-03
+- Se inserta únicamente el PNG original lock en M7 §7.2.1 paso 4, inmediatamente después de «Accione el cierre remoto».
+- Clase: remote-control-icon; alt: «Icono del botón de cierre de seguros».
+- M7 antes del cambio: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971. Asset lock: blob 3fddedb439eec12475725e66aa8ce292cfea5b01. Asset unlock existente: blob 1ef42c5543ada7d9be67a98716709639e3c96e12.
+- El texto técnico, la secuencia, las condiciones OEM y el mockup no se modifican.
+- QA estático inicial: referencias lock/unlock presentes, alt contextual y clase CSS existente; Chromium responsive pendiente.

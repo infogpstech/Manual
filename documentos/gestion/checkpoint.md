@@ -336,3 +336,12 @@
 - Próxima: MAN-UX-IMG-LOCK-001. Omisión confirmada en M7 §7.2.1 paso 4: falta icono lock después de «Accione el cierre remoto»; mockup M7 sí lo incluye y M7 §7.2.2 ya tiene unlock.
 - Respaldo M7: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971. Asset lock: blob 3fddedb439eec12475725e66aa8ce292cfea5b01; asset unlock: blob 1ef42c5543ada7d9be67a98716709639e3c96e12.
 - Cambio mínimo inline autorizado; no alterar texto ni procedimientos técnicos. main no se modifica.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- M7 respaldo previo: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
+- Se inserta el PNG original lock en M7 §7.2.1 paso 4, inmediatamente después de «Accione el cierre remoto»; alt contextual y clase remote-control-icon.
+- M7 §7.2.2 conserva el PNG unlock. No se altera contenido técnico, CSS ni mockup.
+- QA estático inicial: 1 referencia lock, 1 referencia unlock, ambos alt presentes y clase CSS remote-control-icon existente.
+- Próximo: revisar diff, ejecutar Chromium responsive y comprobar 390/1366, carga de ambas imágenes y ausencia de overflow.

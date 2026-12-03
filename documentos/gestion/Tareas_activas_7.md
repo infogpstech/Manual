@@ -558,7 +558,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-LOCK-001 — iconos pequeños de cierre y apertura de seguros
-**Estado:** pendiente de corrección visual puntual en M7 §7.2.1 paso 4: falta el icono lock junto a la acción de cierre remoto; el mockup M7 sí lo incluye. Respaldo M7 blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
+**Estado:** cambio mínimo aplicado en M7 §7.2.1 paso 4; QA Chromium responsive pendiente.
 
 - **Auditoría M1–M10:** las menciones que realmente instruyen pulsar un botón del control remoto se localizan en M7: §16, paso 5 (cierre, dos pulsaciones) y el párrafo de Nota técnica adicional (apertura, dos pulsaciones para desactivar la alarma). M2 describe señales de apertura/bloqueo, M3 registra/verifica funciones y M4 incluye checklist; no ordenan pulsar los botones del control remoto.
 - **Ubicación:** icono de cierre inline junto al texto del paso 5; icono de apertura inline junto a la mención de presionar dos veces apertura. El WebP combinado actual aparece como bloque después de la lista y no reemplaza los iconos inline.

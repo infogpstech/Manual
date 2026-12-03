@@ -141,3 +141,11 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - Respaldo exacto M7 antes de corrección: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
 - Corrección autorizada y acotada: insertar <img class="remote-control-icon" src="../assets/images/m7_sleep_mode_locks.png" alt="Icono del botón de cierre de seguros" /> inmediatamente después de «Accione el cierre remoto» en el paso 4. No cambiar texto, secuencia, condiciones OEM ni procedimientos.
 - Después: comparar diff, validar referencias/alt/IDs, ejecutar Chromium responsive y actualizar checkpoint.
+
+
+## Implementación puntual MAN-UX-IMG-LOCK-001 — 2026-12-03
+- En M7 §7.2.1 paso 4 se agrega el icono original lock inmediatamente después de «Accione el cierre remoto».
+- Se conserva el texto y procedimiento sin cambios; clase remote-control-icon (24 px) y alt contextual.
+- Respaldo exacto M7 previo: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
+- Assets originales usados: lock 3fddedb439eec12475725e66aa8ce292cfea5b01; unlock 1ef42c5543ada7d9be67a98716709639e3c96e12.
+- QA Chromium responsive pendiente.

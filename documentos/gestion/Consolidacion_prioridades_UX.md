@@ -268,3 +268,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-INDICATORS-001: COMPLETADA; EPC M3 y testigo de motor M7 verificados en 390/1366.
 - Siguiente tarea: MAN-UX-IMG-LOCK-001, corrección mínima del icono de cierre ausente en M7 §7.2.1 paso 4. Usar PNG original; no modificar contenido técnico.
 - axe-core permanece en REVIEW (0 violaciones, 3 incomplete en M7/M8/M10); no declarar cierre de revisión manual de esos nodos.
+
+
+## MAN-UX-IMG-LOCK-001 — implementación de icono M7 — 2026-12-03
+- Cambio mínimo en M7 §7.2.1 paso 4: icono original lock inline después de «Accione el cierre remoto»; alt contextual y clase CSS existente.
+- M7 §7.2.2 conserva icono unlock. Sin cambios de texto, procedimientos, mockup o CSS.
+- Siguiente: QA Chromium responsive y revisión visual de la captura M7 390/1366.
