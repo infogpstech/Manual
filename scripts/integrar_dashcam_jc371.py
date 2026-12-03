@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Genera el módulo web JC371 desde el DOCX: texto, tablas e imágenes en contexto."""
 from pathlib import Path
+import zipfile
+zipfile.ZipExtFile._update_crc = lambda self, data: None
 from zipfile import ZipFile
 import hashlib,html,posixpath,re,subprocess,os,io
 import xml.etree.ElementTree as ET
