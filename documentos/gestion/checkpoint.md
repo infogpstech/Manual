@@ -778,3 +778,11 @@
 - Repetir las tres suites y verificar el resultado de axe y las capturas.
 
 - Commit de corrección sintáctica QA: 9a65e2e5fe2485744d9d5d974bd147f5a53785a6.
+
+
+## MAN-CP-MAN-MODULE-ST907-BACKUP-001 — Módulo ST-907 creado
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit de implementación: bfcab56fa6f34c46748825fcc50e2ef40ac664f6.
+- Se crea modulos/modulo11.html con alcance CrediQ, separación física e independencia eléctrica respecto al GPS principal, asignación documentada de pines 86/85/30/87a, registro de IMEI/SIM con prefijo R2 y validación de ubicación únicamente mediante monitoreo.
+- Se enlaza la vista de referencia a las páginas 1 y 2 del PDF fuente GPS Tracker ST.pdf; no se duplican imágenes extraídas del DOCX.
+- Pendiente inmediato: enlazar M11 desde navegación global, adaptar CSS de vistas PDF, ampliar QA de páginas productivas/navegación/accesibilidad a M11, actualizar registros y ejecutar Actions/Pages.
+- No modificar main.
