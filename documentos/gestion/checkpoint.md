@@ -2463,3 +2463,8 @@
 ### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
 - Tarea de cobertura de medios reconciliada: la hoja de candados se descarta como extracción errónea; los iconos individuales son los recursos válidos.
 - Commit: `db074d0eaa61e1bb432d8d6515ec19b0c3dbdf64`.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
+- Auditoría registra la aclaración del usuario y la no reutilización de la extracción compuesta.
+- Commit: `b26dac958811291c4c3a1314a79337c8e0c83ec1`.
