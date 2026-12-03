@@ -2421,3 +2421,8 @@
 ### MAN-CP-MAN-INDICATORS-001-RECORD
 - Changelog actualizado con la integración del indicador EPC y sus límites de alcance.
 - Commit: `316b11df3f1dc8ddc1b70ffbfb6212ab44871b5c`.
+
+
+### MAN-CP-MAN-SRC-011-P-RECHECK
+- Revisión P0 actualizada: riesgos M2/M7 persisten, M4 sin procedimiento de audio específico, M9 solo criterios generales; no se modificó contenido técnico.
+- Commit documental: `44f6c8a71e97e7581f02ea5a90020b68e81561ce`.
