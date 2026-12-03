@@ -4945,3 +4945,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Si una explicación parece entrar en conflicto con un proceso, prevalece el proceso escrito y la discrepancia debe señalarse para consulta; no se improvisa una alternativa.
 - Ejemplo de batería: el manual recomienda no desconectarla porque en ciertos modelos puede provocar que se enciendan testigos al reconectarla. En algunos Honda, los testigos solo se apagan al conducir; el técnico no tiene permitido conducir el vehículo. La explicación no debe sugerir desconectar la batería ni conducir para apagar los testigos. El ejemplo no se generaliza a todos los modelos.
 - Alcance: criterio editorial/operativo permanente. Esta actualización solo registra la norma; no altera el procedimiento del módulo.
+
+### MAN-UX115 — auditoría QA M2 y continuidad de Parte VI/VII
+- Commit de M2 probado: `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`; workflow `47036520778` SUCCESS.
+- Los tres jobs de Chromium (axe-core, navegación/teclado y responsive) terminaron SUCCESS. Reporte axe: M2/390 y M2/1366 con HTTP 200, cero violaciones y cero incomplete. El estado global continúa REVIEW por cuatro iframes de vídeo externos de M7 y un incomplete en M10; estos hallazgos no corresponden a M2.
+- Artefacto visual M2/390 inspeccionado; no se observó overflow horizontal. Esto no valida compatibilidad OEM ni funcionamiento de audio en vehículo real.
+- M2/2.3.3 mantiene la coordinación del servicio de micrófono exclusivamente con el titular del contrato o representante indicado; no añadir obligaciones legales ni autorizaciones individuales. M2/2.3.4 limita el parlante a compatibilidad y diagramas oficiales por variante.
+- Criterio de continuidad: las explicaciones no pueden contradecir los procesos. En las revisiones de batería, mantener la recomendación del manual de no desconectarla; considerar el ejemplo Honda documentado en MAN-PROCESS-FIDELITY-001 sin generalizarlo.
+- Pendiente: revisión contextual exhaustiva de Parte VI (106 candidatos) y Parte VII (665 candidatos); mantener bloqueado el procedimiento P0 MAN-UX-SAFETY-011. No se cambia contenido productivo en esta fase.
