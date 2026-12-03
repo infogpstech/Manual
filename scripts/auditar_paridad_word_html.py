@@ -37,13 +37,10 @@ class Parser(HTMLParser):
 def words(s):
     return {w for w in norm(s).split() if len(w) > 2 and w not in STOP}
 
-def similarity(a, b):
-    wa, wb = words(a), words(b)
-    if not wa or not wb:
+def similarity(source_words, target_words):
+    if not source_words or not target_words:
         return 0.0
-    jac = len(wa & wb) / len(wa | wb)
-    seq = SequenceMatcher(None, norm(a), norm(b), autojunk=False).ratio()
-    return .7 * jac + .3 * seq
+    return len(source_words & target_words) / len(source_words)
 
 def main():
     source_files = sorted(SRC.glob("Manual Borrador_parte *.docx.txt"))
@@ -53,7 +50,7 @@ def main():
     for path in MODULES:
         parser = Parser()
         parser.feed(path.read_text(encoding="utf-8"))
-        blocks = [(tag, text, norm(text), tokens(text)) for tag, text in parser.blocks]
+        blocks = [(tag, text, norm(text), words(text)) for tag, text in parser.blocks]
         modules[path.stem] = (norm(" ".join(t for _, t in parser.blocks)), blocks)
 
     fields = ["documento","indice_bloque","texto_fuente","estado","modulo_candidato","puntuacion","coincidencia_html"]
@@ -65,7 +62,7 @@ def main():
             n = norm(source)
             if not source or len(n) < 24 or source.startswith("[") or re.fullmatch("[0-9 .:/-]+", source):
                 continue
-            source_words = tokens(source)
+            source_words = words(source)
             best_score, best_module, best_match = 0.0, "", ""
             exact = ""
             for module, (full_norm, blocks) in modules.items():
