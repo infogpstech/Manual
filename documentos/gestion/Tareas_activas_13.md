@@ -63,3 +63,13 @@ Continuación de `Tareas_activas_12.md`; no sustituye ni elimina los registros a
 - Reporte axe: M2 en 390 y 1366 px, HTTP 200, 0 violaciones, 0 hallazgos críticos/serios/moderados/menores e incomplete 0. El estado global del reporte permanece REVIEW por iframes externos M7 y un elemento incomplete de M10; no se atribuye a M2.
 - Captura M2/390 inspeccionada: no se observa desbordamiento horizontal en el módulo. El QA automatizado no sustituye pruebas reales del servicio de audio ni valida compatibilidad OEM.
 - Próximo: continuar clasificación contextual de Parte VI y VII. MAN-UX115 sigue ABIERTA; mantener bloqueado MAN-UX-SAFETY-011 y no importar pinouts, cortes o datos de modelos sin evidencia.
+
+### MAN-UX115 — revisión contextual adicional de Partes VI/VII (tramo inicial)
+- Parte VI: 121 bloques; 106 candidatos heurísticos (69 posibles omisiones, 37 paráfrasis). La clasificación heurística no equivale a omisión real.
+- Bloques 1–16: incluyen corte CDI/bobina de alta y lista de vehículos no aptos. Decisión: BLOQUEADO para instrucciones de corte y listas por marca/modelo sin ficha OEM de variante exacta y validación técnica. El criterio general de separar aptitud GPS/ubicación y bloqueo ya está en M7; no duplicar.
+- Bloques 18–20 y 42–44: separación entre servicio de ubicación y bloqueo remoto; cobertura actual en M7, sin necesidad de importar duplicados.
+- Bloques 135, 139 y 142: antena discreta y conexiones de micrófono. Conservar la ubicación de antena condicionada por recepción y no importar colores/pines sin ficha OEM.
+- Parte VII: 816 bloques; 665 candidatos heurísticos. Bloques 2, 6, 8, 10–15 sobre ubicación oculta/confidencialidad del micrófono: no importar instrucciones de ocultamiento; la comunicación del servicio se rige por MAN-EDITORIAL-NOLEGAL-001 (solo titular/contratante indicado, no personas ajenas), sin agregar explicaciones legales.
+- Bloque 18 describe el parlante como comunicación de voz entre operador y conductor. No asumir audio bidireccional: mantener la descripción actual de M2 y exigir verificación funcional por modelo/servicio antes de afirmar capacidades.
+- Bloque 828 recomienda esperar 24–48 horas con la batería desconectada para diagnosticarla. BLOQUEADO: contradice el proceso/recomendación del manual de no desconectar la batería. Aplicar MAN-PROCESS-FIDELITY-001; el ejemplo Honda no autoriza conducir el vehículo ni cambiar el proceso.
+- No se modifica contenido productivo. Continúa la clasificación detallada de candidatos de Parte VI/VII y su cotejo con M2/M4/M6/M7/M8/M10.
