@@ -575,7 +575,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia:** incorporar/recuperar los dos PNG originales antes de integración. Plan UX097.
 
 ## MAN-UX-INDICATORS-001 — uso contextual de testigo de motor y EPC
-**Estado:** auditoría contextual completada; sin cambios funcionales necesarios en los recursos existentes.
+**Estado:** implementación estática completada; QA visual responsive pendiente.
 
 - **M3:** `m3_giro_llave_y_testigos.webp` ya aparece en «Referencias visuales adicionales» del procedimiento de encendido; `m1_inspeccion_de_vehiculo_11.png` muestra varios testigos, incluido Check Engine, después del apartado de verificación de testigos del tablero.
 - **M7:** `m7_testigo_motor.webp` ya aparece junto a la nota «Ejemplo visual de testigo de avería del motor; los indicadores pueden variar según el vehículo», en el contexto de posibles testigos al evaluar el método de corte a bomba.
@@ -821,3 +821,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Alcance actualizado: añadir el EPC como ejemplo visual contextual en M3, con alt y nota que aclaren que puede variar/no estar presente según vehículo y que se debe consultar el manual del fabricante. No añadir diagnóstico, causas, procedimientos ni equivalencias técnicas.
 - Respaldos antes de edición: M3 blob `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 blob `187a7cb13431afa99542eb8617101825ca14d588`; CSS sin cambios previstos.
 - Estado: auditoría complementaria completada; implementación puntual pendiente.
+
+
+### Resultado MAN-UX-INDICATORS-001 — EPC integrado en M3 (2026-12-02)
+- Se incorpora `assets/images/EPC_CHECK.png` en M3 §3.1.6, después del panel general de testigos, con alt descriptivo y nota de variación por vehículo/consulta OEM.
+- M7 conserva `m7_testigo_motor.webp` como ejemplo de testigo de avería del motor; no se confunde ni sustituye por EPC.
+- Mockup M3 actualizado con la misma ubicación contextual.
+- Comparación inversa exacta en M3 y mockup; 1 referencia EPC en cada archivo; alt presentes; IDs duplicados 0; balance div M3 0; CSS sin cambios.
+- Code Review estático: 0 bloqueantes y 0 no bloqueantes. No se añade diagnóstico ni procedimiento de reparación.
+- QA visual navegador pendiente; no se cierra UX101.
