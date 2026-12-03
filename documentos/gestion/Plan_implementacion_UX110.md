@@ -158,7 +158,7 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 
 ## MAN-UX115 — resultado de auditoría Word→HTML (2026-12-03)
 - Run 47031072302 SUCCESS; artefacto 15683977547.
-- 1,649 bloques comparados en siete DOCX. El reporte contiene 59 exactos, 327 probables, 464 para revisión de paráfrasis y 779 posibles omisiones según los umbrales actuales.
+- 1,649 bloques comparados en siete DOCX. El reporte contiene 79 exactos, 327 probables, 464 para revisión de paráfrasis y 779 posibles omisiones según los umbrales actuales.
 - Los estados no equivalen a omisiones reales: el comparador no interpreta contexto, índice, dedicatorias, contenido duplicado ni vigencia técnica. Revisar por secciones y priorizar contenido operativo vigente.
 - Fase siguiente: revisión humana Parte III/VI/VII y luego I/II/IV/V; identificar duplicados y contenido de seguridad; cruzar cada candidato con imagen asociada, sección destino y derechos.
 - No cerrar paridad hasta clasificar cada candidato relevante como incorporado, ya cubierto/parafraseado, obsoleto/no aplicable o bloqueado por fuente/seguridad.

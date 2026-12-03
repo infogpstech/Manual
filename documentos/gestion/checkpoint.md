@@ -3018,6 +3018,6 @@
 ### MAN-CP-MAN-UX115-PARITY-COMPLETE
 - Fecha: 2026-12-03. HEAD de código y docs previo: 39942bea1b399a783938e559a32e8c61aee15b09.
 - Run 47031072302 SUCCESS; 1,649 bloques Word→HTML comparados; artefacto 15683977547 con TSV/Markdown.
-- Totales heurísticos: 59 exactos, 327 probables, 464 revisar paráfrasis y 779 posibles omisiones. La clasificación no equivale a omisión real; se detectaron índices, dedicatorias, direcciones y encabezados como falsos positivos.
+- Totales heurísticos: 79 exactos, 327 probables, 464 revisar paráfrasis y 779 posibles omisiones. La clasificación no equivale a omisión real; se detectaron índices, dedicatorias, direcciones y encabezados como falsos positivos.
 - MAN-UX115: auditoría automática completada; revisión humana pendiente. No se importó texto automáticamente.
 - Próximo: revisar contenido técnico operativo vigente en Partes III/VI/VII; verificar contexto de imágenes, seguridad, vigencia y fuentes antes de integrar.
