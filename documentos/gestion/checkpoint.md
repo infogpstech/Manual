@@ -466,3 +466,9 @@
 - En run 47219645135 el paso M4 informó sección local, pero la verificación remota encontró M4 sin sección ni medios. El commit de M12 sí quedó publicado en el HEAD `0cf6e44ef89d5fb07cf6292b3e1f37a32310b0fa`.
 - Se corrigió el script M4 para limpiar flags de índice y usar `git add -f` explícito. Se lanza un nuevo run desde el HEAD actual, sin otras ejecuciones de extracción concurrentes.
 - No marcar parte IV como completada hasta verificar remotamente M4, las dos imágenes y la auditoría.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-PARTE-IV-MOTO — corrección de commit
+- La ejecución 47220635818 generó y dejó staged `modulos/modulo4.html` y los dos WebP, pero no los publicó por una condición invertida al evaluar `git diff --cached --quiet`.
+- El script imprimió «M4 motocicletas ya integrado» cuando sí existían cambios staged. Se corrige para hacer commit cuando `git diff --cached --quiet` devuelve código distinto de cero.
+- Fix incluido en el mismo commit que dispara el siguiente run. Verificar que se publique M4 y sus medios antes de cerrar.

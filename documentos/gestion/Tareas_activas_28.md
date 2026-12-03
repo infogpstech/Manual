@@ -216,3 +216,9 @@ Fecha: 2026-12-03.
 - M12 confirmado en remoto con 29 figuras y contenido de PDF p.15.
 - Parte IV motocicletas todavía no publicada: M4 remoto no contenía la sección ni los medios tras el run anterior.
 - Integrador corregido con `git update-index` y `git add -f`; pendiente nuevo run y verificación de archivos remotos.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, corrección final del integrador
+- El run 47220635818 generó y staged M4 y dos imágenes, pero la condición del commit estaba invertida y no publicó los cambios.
+- Se corrige la lógica: código 0 = sin cambios; código distinto de 0 = commit/push.
+- Pendiente: repetir workflow y comprobar M4 + dos WebP + auditoría en GitHub.

@@ -54,7 +54,7 @@ def main():
  subprocess.run(['git','update-index','--no-assume-unchanged','--no-skip-worktree','modulos/modulo4.html'],check=False)
  subprocess.run(['git','add','-f','modulos/modulo4.html','assets/images/moto_kill_switch_referencia.webp','assets/images/moto_rele_pulso_negativo.webp','documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md','documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md'],check=True)
  subprocess.run(['git','status','--short'],check=True)
- if subprocess.run(['git','diff','--cached','--quiet']).returncode:
+ if not subprocess.run(['git','diff','--cached','--quiet']).returncode:
   print('M4 motocicletas ya integrado.')
  else:
   subprocess.run(['git','commit','-m','docs(manual): integrar relay de motocicletas en M4'],check=True)
