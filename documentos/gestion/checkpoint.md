@@ -2473,3 +2473,8 @@
 ### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
 - Plan UX096 actualizado para excluir la extracción errónea de candados y remitir a los iconos individuales ya integrados.
 - Commit: `be3959e576af370ff75ad71523528d5aab1e5bf9`.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
+- Changelog actualizado con la corrección de la matriz visual de Parte V/VI.
+- Commit: `f1b863ff6acd36a61f4499fc9f0d586f8db5fcbc`.
