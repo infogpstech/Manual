@@ -776,3 +776,5 @@
 - Run 47167812392: responsive falló antes de ejecutar pruebas por un `\\n` literal insertado al añadir un comentario dentro del `page.evaluate`; Node 22 reportó `SyntaxError: await is only valid in async functions` en la siguiente línea.
 - Se corrige el separador comentario/return para restaurar la estructura del callback; no cambia el cálculo ni los criterios.
 - Repetir las tres suites y verificar el resultado de axe y las capturas.
+
+- Commit de corrección sintáctica QA: 9a65e2e5fe2485744d9d5d974bd147f5a53785a6.
