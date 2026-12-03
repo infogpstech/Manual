@@ -2656,3 +2656,8 @@
 ### MAN-CP-MANUAL-LOCK-UNLOCK-REGRESSION
 - Auditoría registra cobertura final de los iconos y la restricción de no generalizar a bomba/ignición.
 - Commit: `4646aaf03e2975b1bfb9cb7d143c173827062dcb`.
+
+
+### MAN-CP-MANUAL-LOCK-UNLOCK-REGRESSION
+- Changelog actualizado con el resultado de la regresión final de los iconos.
+- Commit: `9627b6b146552542f9a569fa1febdfb1fa104334`.
