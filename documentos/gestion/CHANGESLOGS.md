@@ -1392,3 +1392,6 @@
 
 
 | 2026-12-02 | .github/workflows/qa-visual-manual.yml, scripts/qa/navigation-manual.cjs, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Se añade job Chromium separado para probar TOC, navegación profunda, ARIA, foco y teclado de la portada y módulos M1/M3. Sin cambios de lógica productiva; ejecución pendiente. |
+
+
+| 2026-12-02 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Se corrige el test harness: estado del acordeón calculado dentro del navegador y serialización de booleanos; fallo inicial era del script QA, no un defecto confirmado de la aplicación. Repetición pendiente. |

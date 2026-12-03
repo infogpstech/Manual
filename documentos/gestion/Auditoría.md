@@ -4588,3 +4588,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - La portada construye el índice dinámicamente mediante fetch de M1–M10; el menú implementa aria-expanded/aria-hidden, foco inicial, Escape, envoltura Tab/Shift+Tab y cierre con restauración de foco.
 - Se implementa smoke test Chromium independiente del visual: carga del TOC, enlaces profundos, expansión de acordeón, aria-current, retorno al índice y foco/teclado en móvil.
 - No se cambia lógica productiva; cualquier defecto se documentará con evidencia antes de corregir.
+
+
+### MAN-UX105 — corrección del harness de navegación (2026-12-02)
+- Primera ejecución run `47005115410`: instalación y carga correctas, pero el script falló al tratar un nodo DOM devuelto por `page.evaluate()` como un objeto Element; Playwright serializa los nodos y no expone métodos DOM al proceso Node.
+- Se corrige el harness para evaluar `aria-expanded` y `display` dentro del navegador y devolver booleanos. No es un defecto confirmado del manual.
+- Repetir ejecución antes de valorar resultados de navegación.

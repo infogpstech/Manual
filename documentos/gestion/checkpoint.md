@@ -2730,3 +2730,8 @@
 - Viewports 360/1366; acceso profundo M3 390. Reporte JSON/Markdown y capturas en artefacto Actions.
 - No se modifican scripts productivos de navegación ni HTML/CSS.
 - Estado: automatización incorporada; pendiente ejecución y revisión. Lector de pantalla requiere validación manual.
+
+
+### MAN-CP-MAN-UX105-HARNESS-FIX
+- Run `47005115410` detectó fallo del propio test harness al usar Element serializado fuera del navegador. Se cambia a booleanos calculados dentro de `page.evaluate()`; no se cambia código productivo.
+- Pendiente repetir job Chromium navegación y validar resultados funcionales.

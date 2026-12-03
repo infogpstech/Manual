@@ -38,9 +38,9 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     await firstModuleLink.click();
     await page.waitForURL('**/modulos/modulo1.html#tema-m1-1',{timeout:15000}).catch(()=>{});
     await page.waitForTimeout(300);
-    const deep=await page.evaluate(()=>({url:location.pathname+location.hash,button:document.querySelector('#tema-m1-1'),panel:document.querySelector('#tema-m1-1')?.nextElementSibling}));
+    const deep=await page.evaluate(()=>{const button=document.querySelector('#tema-m1-1');const panel=button?.nextElementSibling;return {url:location.pathname+location.hash,buttonFound:!!button,expanded:button?.getAttribute('aria-expanded')==='true',panelOpen:panel?.style.display==='block'};});
     record('Enlace profundo abre M1 y conserva hash',deep.url.endsWith('/modulos/modulo1.html#tema-m1-1'),deep.url+' / '+href);
-    record('Enlace profundo expande acordeón',!!deep.button&&deep.button.getAttribute('aria-expanded')==='true'&&deep.panel?.style.display==='block');
+    record('Enlace profundo expande acordeón',deep.buttonFound&&deep.expanded&&deep.panelOpen);
     record('Enlace profundo marca ubicación activa',await page.locator('#manual-toc a[aria-current="location"]').count()===1);
     const back=page.locator('a[href="../index.html"]').first();
     record('Módulo ofrece retorno al índice',await back.count()>0);

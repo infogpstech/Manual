@@ -122,3 +122,8 @@
 - Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/navigation-manual.cjs`; informe y capturas como artefacto de 14 días.
 - Sin cambios a navegación productiva, JS, CSS ni HTML.
 - Cierre tras ejecución real, revisión de resultados y corrección de defectos; lector de pantalla manual sigue pendiente.
+
+
+### MAN-UX105 — ajuste tras primera ejecución
+- Run `47005115410` falló por defecto del script QA: referencia a `getAttribute()` sobre nodo DOM serializado. No se atribuye a la aplicación.
+- El script ahora extrae el estado del acordeón dentro del contexto de página y retorna valores booleanos. Reejecución pendiente.
