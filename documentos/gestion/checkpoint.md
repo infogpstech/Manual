@@ -2587,3 +2587,15 @@
 ### MAN-CP-MANUAL-REGRESSION-2026-12-02
 - Changelog registra el barrido estático M1–M10 y deja QA de navegador como pendiente.
 - Commit: `e119c6ea6692fca0835173008754de597117c99c`.
+
+
+### MAN-CP-MANUAL-CONTINUITY-2026-12-02-FINAL
+- **HEAD previo al checkpoint:** `f7cbdf5413565794228a0749c33742c36a6eeb5d`. **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Trabajo implementado en esta continuidad:** M7 lock/unlock individual y retiro de extracción compuesta; M3 integración contextual de EPC; M8 flujo de diagnóstico de seis pasos; M9 flujo de factibilidad de cinco pasos. Mockups M3/M7/M8/M9 alineados.
+- **Reconciliación documental:** tareas, auditoría, planes UX097/UX096, matrices de imágenes Partes V y II–III–IV–VI, matriz de trazabilidad, inventario de brechas, changelog y checkpoints actualizados.
+- **Seguridad:** MAN-SRC-011-P revalidada en M2/M4/M7/M9. P0/OEM continúa bloqueado; no se modificaron instrucciones eléctricas ni se ejecutaron pruebas eléctricas.
+- **Regresión estática M1–M10:** div balanceados en todos; IDs duplicados 0; imágenes sin alt 0; CSS braces balance 0; EPC M3 1; lock/unlock M7 1/1; WebP compuesto 0; M8 flujo 6 pasos; M9 flujo 5 pasos. PASS dentro del alcance estático.
+- **Limitación QA:** no hay workflow run asociado al HEAD actual y el estado combinado no reporta checks. No se dispone de navegador autorizado para QA visual real, teclado y lector de pantalla; no se declara PASS de navegador.
+- **README:** `README.txt` leído (blob `e5a4d47cfb3f01d95d576f7ef54c0c82721268bf`); `README.md` no existe en la rama. No se modificó ninguno.
+- **Divergencia:** comparación con `main`: rama divergida, 1609 commits ahead y 4 behind al momento de la comprobación. `main` permanece sin modificar; no se realiza merge/rebase automático por estar protegida y por requerir revisión de esos cuatro commits.
+- **Siguiente paquete:** continuar UX096-A con brechas M1/M10 solo cuando haya fuente GNSS/OEM y derechos confirmados; en paralelo, continuar UX096-C/D con documentación verificable y QA navegador cuando el entorno esté disponible. Mantener P0 bloqueado hasta aprobación técnica.
