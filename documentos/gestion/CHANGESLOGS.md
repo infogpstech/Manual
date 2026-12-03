@@ -1368,3 +1368,6 @@
 
 
 | 2026-12-02 | modulos/modulo8.html, assets/css/style.css, documentos/gestion/mockups/mockup_editorial_m8.html, documentos/gestion/IMAGENES_FALTANTES_MODULOS.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-GAPS-001 | Proceso inicial no invasivo de seis pasos presentado como flujo visual numerado; mockup alineado al contenido productivo completo. CSS comparte estilo con M9. QA estática PASS; navegador pendiente. |
+
+
+| 2026-12-02 | modulos/M1-M10, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md | MAN-CP-MANUAL-REGRESSION | Regresión estática global posterior a M3/M7/M8/M9: div balanceados, IDs únicos, alt presentes, CSS balanceado y flujos/iconos focales correctos. QA navegador pendiente. |
