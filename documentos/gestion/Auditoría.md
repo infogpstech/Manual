@@ -4922,3 +4922,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Distribución por parte (exacto/probable/paráfrasis/posible omisión): I 11/67/56/73; II 4/50/48/28; III 20/36/40/57; IV 20/19/32/26; V 0/13/31/81; VI 0/15/37/69; VII 24/127/220/445.
 - Artefacto 15683977547 incluye word_html_parity.tsv y word_html_parity.md. Se inspeccionó el inicio del reporte: hay falsos positivos de índices, dedicatorias, direcciones, encabezados y contenido antiguo. No se permite importar automáticamente.
 - Próximo paso: revisión humana contextual y técnica de candidatos relevantes, empezando por procesos y seguridad de las partes III/VI/VII; clasificar cada candidato antes de cualquier modificación.
+
+
+### MAN-UX-MIC-001 — corrección del criterio de autorización del micrófono
+- Archivo: `modulos/modulo2.html`, apartado 2.3.3, párrafo de autorización.
+- Hallazgo: la redacción anterior trasladaba al técnico la obligación de gestionar información/consentimiento individual de cada persona que pudiera utilizar el vehículo y presentaba la instalación como una autorización personal del conductor.
+- Criterio corregido: el servicio se solicita y autoriza por el titular del contrato o su representante formalmente autorizado; el técnico coordina el trabajo exclusivamente con esa persona y verifica que el periférico figure en la orden de trabajo.
+- Alcance: se elimina la exigencia de solicitar autorizaciones individuales a cada conductor/usuario. No se añaden instrucciones para ocultar el micrófono ni para realizar captación encubierta, de acuerdo con las restricciones editoriales vigentes.
+- Respaldo íntegro previo: `documentos/gestion/respaldo/2026-12-03_MAN-UX-MIC-001/modulo2.html` (commit `c179341d99bc5db3a106a44145732dcd125d8601`).
+- Implementación: commit `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`. QA de publicación pendiente.
