@@ -1353,3 +1353,6 @@
 
 
 | 2026-12-02 | assets/images/m7_sleep_mode_locks.webp, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Plan_implementacion_UX102.md, documentos/gestion/checkpoint.md | MAN-UX-IMG-074 | Rastreo global en HTML, mockups, CSS y JavaScript sin referencias restantes; se elimina el WebP compuesto huérfano y se conservan los PNG lock/unlock individuales. |
+
+
+| 2026-12-02 | modulos/modulo3.html, documentos/gestion/mockups/mockup_editorial_m3.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/checkpoint.md | MAN-UX-INDICATORS-001 | Se añade EPC_CHECK.png como ejemplo visual en la verificación de testigos de M3, con alt y nota de variación por vehículo/consulta OEM. Mockup alineado; M7 mantiene el testigo de motor; CSS y procedimientos sin cambios. QA estática PASS; navegador pendiente. |
