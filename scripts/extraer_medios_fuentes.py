@@ -99,6 +99,9 @@ def extract_pdf(path, rows, seen):
         page_text = page.get_text("text")
         context = heading_context(page_text)
         extracted = {}
+        skipped_fullpage = []
+        skipped_xrefs = set()
+        page_area = max(page.rect.get_area(), 1)
         # Images referenced by page resources, including soft masks.
         for item in page.get_images(full=True):
             xref = item[0]
@@ -106,6 +109,12 @@ def extract_pdf(path, rows, seen):
             if not xref or xref in extracted:
                 continue
             try:
+                rects = page.get_image_rects(xref)
+                coverage = max((rect.get_area() / page_area for rect in rects), default=0)
+                if coverage >= 0.82:
+                    skipped_fullpage.append((xref, coverage))
+                    skipped_xrefs.add(xref)
+                    continue
                 info = doc.extract_image(xref)
                 data, ext = info["image"], info.get("ext", "bin")
                 if smask:
@@ -126,7 +135,7 @@ def extract_pdf(path, rows, seen):
         try:
             for info in page.get_image_info(xrefs=True):
                 xref = info.get("xref", 0)
-                if xref and xref not in extracted:
+                if xref and xref not in extracted and xref not in skipped_xrefs:
                     try:
                         image = doc.extract_image(xref)
                         extracted[xref] = (image["image"], image.get("ext", "bin"))
@@ -136,16 +145,16 @@ def extract_pdf(path, rows, seen):
             pass
         for index, (xref, (data, ext)) in enumerate(sorted(extracted.items()), 1):
             save_pdf_image(rows, path.name, page_no, index, xref, data, ext, context, seen)
-        # Preserve a full-page fallback for scanned pages, vector-only diagrams,
-        # clipped/inline drawings, or pages where no raster object was recoverable.
+        if skipped_fullpage:
+            for xref, coverage in skipped_fullpage:
+                add(rows, path.name, "PDF_PAGE_SCAN", page_no, context, f"xref:{xref}",
+                    "SCAN", b"", "PAGINA_COMPLETA_NO_EXPORTADA",
+                    f"Escaneo ({coverage:.1%}); texto por OCR y figuras pendientes de recorte independiente.")
         if not extracted:
-            pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=True)
-            data = pix.tobytes("png")
-            target = folder / f"p{page_no:03d}_pagina_completa.png"
-            target.write_bytes(data)
-            add(rows, path.name, "PDF_PAGE_FALLBACK", page_no, context,
-                str(target), "PNG", data, "PAGINA_RENDERIZADA",
-                f"Si necesita un recorte, extraer de página {page_no}, apartado «{context}»; guardar como {safe_name(path.stem)}_p{page_no:03d}_imgNN.png")
+            drawings = len(page.get_drawings())
+            state = "REVISION_VECTORIAL" if drawings else "SIN_FIGURAS_INDEPENDIENTES"
+            add(rows, path.name, "PDF_PAGE_REVIEW", page_no, context, "", "", b"", state,
+                f"{drawings} objetos vectoriales; revisar regiones." if drawings else "No se exportó la página completa.")
     print(f"PDF {path.name}: {len(doc)} páginas procesadas")
 
 
@@ -225,7 +234,7 @@ def main():
         writer.writerows(rows)
     pdf_count = sum(1 for row in rows if row["tipo"] == "PDF_EMBEDDED" and row["estado"] != "DUPLICADO_REUTILIZADO")
     duplicate_count = sum(1 for row in rows if row["estado"] == "DUPLICADO_REUTILIZADO")
-    fallback_count = sum(1 for row in rows if row["tipo"] == "PDF_PAGE_FALLBACK")
+    fallback_count = sum(1 for row in rows if row["tipo"] == "PDF_PAGE_REVIEW")
     docx_count = sum(1 for row in rows if row["tipo"] == "DOCX_MEDIA")
     errors = sum(1 for row in rows if row["estado"].startswith("ERROR") or row["estado"].endswith("AUSENTE"))
     print(f"Inventario medios: {len(rows)} filas; PDF archivos únicos nuevos={pdf_count}; páginas fallback={fallback_count}; DOCX medios auditados={docx_count}; duplicados reutilizados={duplicate_count}; errores={errors}")

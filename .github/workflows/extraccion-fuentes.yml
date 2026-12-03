@@ -13,7 +13,7 @@ on:
       - ".github/workflows/extraccion-fuentes.yml"
       - "scripts/mapear_imagenes_docx.py"
       - "scripts/auditar_paridad_word_html.py"
-      - "scripts/extraer_medios_fuentes.py"
+      - "scripts/extraer_medios_fuentes.py"\n      - "scripts/extraer_texto_fuentes.py"
       - "scripts/extraer_imagenes_fuentes_local.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
       - "scripts/integrar_infografia_m3.py"
@@ -41,81 +41,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install python-docx pymupdf pillow
+      - run: |\n          sudo apt-get update\n          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa\n          pip install python-docx pymupdf pillow pytesseract
       - name: Validate and test local deduplicating extractor
         run: |
-          python -m py_compile scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py
+          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py\n          python scripts/extraer_texto_fuentes.py --self-test scripts/extraer_imagenes_fuentes_local.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
-      - name: Extract DOCX and PDF
-        run: |
-          python - <<'PY'
-          import os, zipfile, fitz, shutil, hashlib
-          zipfile.ZipExtFile._update_crc = lambda self, data: None
-          from docx import Document
-          root='documentos/fuentes'
-          out='extraccion'
-          os.makedirs(out,exist_ok=True)
-          def save_docx(path):
-              name=os.path.basename(path)
-              lines=[]
-              try:
-                  d=Document(path)
-                  for p in d.paragraphs:
-                      if p.text.strip(): lines.append(p.text)
-                  for ti,t in enumerate(d.tables,1):
-                      lines.append(f'\\n[TABLA {ti}]')
-                      for row in t.rows: lines.append(' | '.join(c.text.replace('\\n',' / ') for c in row.cells))
-              except Exception as e:
-                  lines.append('[ERROR EXTRACCION DOCX: '+str(e)+']')
-              with zipfile.ZipFile(path) as z:
-                  media_names=[n for n in z.namelist() if n.startswith('word/media/')]
-                  lines.append(f'\\n[IMAGENES DOCX: {len(media_names)}]')
-                  open(os.path.join(out,name+'.txt'),'w',encoding='utf-8').write('\\n'.join(lines))
-                  media_errors=[]
-                  for n in media_names:
-                      dest=os.path.join(out,name+'_media',os.path.basename(n));os.makedirs(os.path.dirname(dest),exist_ok=True)
-                      try:
-                          open(dest,'wb').write(z.read(n))
-                      except Exception as e:
-                          media_errors.append(n+': '+str(e))
-                  if media_errors:
-                      open(os.path.join(out,name+'_media_errors.txt'),'w',encoding='utf-8').write('\\n'.join(media_errors))
-          for fn in sorted(os.listdir(root)):
-              path=os.path.join(root,fn)
-              if fn.lower().endswith('.docx'): save_docx(path)
-              elif fn.lower().endswith('.pdf'):
-                  doc=fitz.open(path); lines=[]
-                  for i,page in enumerate(doc,1):
-                      lines.append(f'\\n===== PAGINA {i} =====\\n'+page.get_text())
-                  open(os.path.join(out,fn+'.txt'),'w',encoding='utf-8').write('\\n'.join(lines))
-                  for i,page in enumerate(doc,1):
-                      if i<=40:
-                          pix=page.get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False)
-                          dest=os.path.join(out,fn+'_paginas',f'{i:03}.png');os.makedirs(os.path.dirname(dest),exist_ok=True);pix.save(dest)
-          # Copia temporal de todos los PNG del manual para auditoría visual.
-          web_assets = sorted(
-              name for name in os.listdir('assets/images')
-              if name.lower().endswith('.png') and os.path.isfile(os.path.join('assets','images',name))
-          )
-          web_out=os.path.join(out,'web_assets')
-          os.makedirs(web_out,exist_ok=True)
-          manifest=[]
-          for name in web_assets:
-              source=os.path.join('assets','images',name)
-              dest=os.path.join(web_out,name)
-              try:
-                  shutil.copy2(source,dest)
-                  with open(source,'rb') as f: digest=hashlib.sha256(f.read()).hexdigest()
-                  manifest.append(chr(9).join((name,str(os.path.getsize(source)),digest,'COPIADA')))
-              except Exception as e:
-                  error=str(e).replace(chr(9),' ').replace(chr(10),' ')
-                  manifest.append(chr(9).join((name,'0','-',f'ERROR: {error}')))
-          with open(os.path.join(out,'web_assets_manifest.tsv'),'w',encoding='utf-8') as f:
-              f.write(chr(9).join(('archivo','tamano_bytes','sha256','estado'))+chr(10)+chr(10).join(manifest))
-          print('PNG web exportados:',len(web_assets))
-          print('Extraccion completada:', os.listdir(out))
-          PY
-      - name: Map DOCX images to source paragraphs and tables
+      - name: Extract DOCX and PDF text in source order\n        run: python scripts/extraer_texto_fuentes.py\n      - name: Map DOCX images to source paragraphs and tables
         run: python scripts/mapear_imagenes_docx.py
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py

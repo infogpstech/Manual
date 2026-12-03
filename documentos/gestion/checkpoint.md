@@ -510,3 +510,12 @@
 - Run extracción 47222363981 SUCCESS en commit 92e1d82053eefe134e3463fd7304d9f7a8ad0c04; Pages 47222740619 SUCCESS en HEAD 9167fb4. El checkpoint anterior no refleja aún varios avances registrados en Tareas_activas_28.md; se reconciliará sin borrar historial.
 - Auditoría: documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md. Plan: documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
 - Estado: auditoría y plan registrados; sin cambios de código productivo en este commit. Próxima fase: respaldos y corrección de extracción PDF/Word.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — implementación inicial
+- Respaldos exactos no versionados: workflow 5ff4476f3e1fdc878de5ea392c422baa42f5834b; extractor PDF c6d75dcf4cd4889cc19190dd2e0e4352ac3b96d0; extractor local b38b88d6eb515a64bd51fcb397f412ac7ee95c03; ST-907 d64c1e2ca6a02786b168954bc4b4906f7d6ffc03; Dashcam 7e12a59eba7e4f048985c12aa472b997cb8d5aed.
+- Se añade extraer_texto_fuentes.py: DOCX conserva el orden de párrafos/tablas y separa medios; PDF usa capa textual y OCR spa+eng en memoria cuando falta texto. No se escriben páginas como imágenes.
+- Ambos extractores de medios excluyen objetos que cubren ≥82% de página y registran revisión sin generar página completa.
+- Workflow instala Tesseract/OCR español y ejecuta self-test de página escaneada, figura independiente y orden DOCX.
+- M11 cambia a medios DOCX independientes image2.jpeg/image3.png. Integrador M12 retira notas de procedencia y usa alt original cuando existe.
+- Estado: implementación publicada en esta rama; Actions y Code Review pendientes. main sin modificar.

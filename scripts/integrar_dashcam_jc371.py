@@ -27,10 +27,11 @@ def main():
      ps=ppr.find('w:pStyle',{'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'})
      if ps is not None: style=ps.attrib.get(W+'val','')
     pics=[]
+    source_alt=next((clean(n.attrib.get('descr') or n.attrib.get('title')) for n in node.iter() if n.tag.endswith(('}docPr','}cNvPr')) and clean(n.attrib.get('descr') or n.attrib.get('title'))), '')
     for n in node.iter():
      rid=n.attrib.get(R+'embed') or n.attrib.get(R+'id')
      target=rels.get(rid)
-     if target in names and target not in pics: pics.append(target)
+     if target in names and target not in [item[0] for item in pics]: pics.append((target,source_alt))
     blocks.append(('p',text,style,pics))
    elif node.tag==W+'tbl':
     rows=[]
@@ -47,7 +48,7 @@ def main():
     if val and (style.lower().startswith(('heading','título')) or (len(val)<120 and heading.match(val))):
      flush();cur.clear();cur.update(title=val,parts=[])
     elif val: cur['parts'].append('<p>'+e(val)+'</p>')
-    for target in pics:
+    for target,source_alt in pics:
      data=z.read(target); digest=hashlib.sha256(data).hexdigest()
      if digest not in seen:
       try:
@@ -61,7 +62,9 @@ def main():
      name=seen.get(digest)
      if name:
       image_count+=1
-      cur['parts'].append('<figure class="source-image-figure"><img loading="lazy" src="../assets/images/'+e(name)+'" alt="Imagen del documento Dashcam JC371 asociada a '+e(cur['title'])+'"><figcaption>'+e(cur['title'])+'</figcaption></figure>')
+      alt_text=source_alt or (text[:180] if text else 'Ilustración relacionada con '+cur['title'])
+      alt_text=re.sub(r'\s*El contenido generado por IA puede ser incorrecto\.?','',alt_text,flags=re.I).strip()
+      cur['parts'].append('<figure class="source-image-figure"><img loading="lazy" src="../assets/images/'+e(name)+'" alt="'+e(alt_text)+'"></figure>')
    else:
     if val:
      rows=val[1:]; table='<div class="table-scroll" role="region" aria-label="Tabla del manual Dashcam JC371" tabindex="0"><table class="control-table"><thead><tr>'+''.join('<th scope="col">'+e(c)+'</th>' for c in val[0])+'</tr></thead><tbody>'
@@ -69,10 +72,10 @@ def main():
      cur['parts'].append(table+'</tbody></table></div>')
   flush()
   if not sections or not seen: raise SystemExit('BLOCKING: no se recuperó contenido o imagen del DOCX')
- main=['<main>','<section class="text-block"><p>Contenido trasladado desde el documento Word Dashcam JC371. Se conserva el orden del texto, las tablas y las imágenes originales junto a sus apartados.</p></section>']
+ main=['<main>']
  for i,s in enumerate(sections,1):
   main.append('<button class="accordion" type="button">'+e(s['title'])+'</button><div class="panel" id="m12-'+slug(s['title'])+'-'+str(i)+'"><div class="text-block">'+'\n'.join(s['parts'])+'</div></div>')
- main.append('<button class="accordion" type="button">Consideraciones finales</button><div class="panel" id="m12-consideraciones-finales"><div class="text-block"><p>La correcta instalación de un dispositivo GPS o de una dashcam depende de la aplicación adecuada de los procedimientos descritos en este manual. Cada etapa, desde la planificación del arnés y la identificación de los circuitos hasta la verificación del funcionamiento, contribuye a obtener una instalación segura, confiable y de apariencia profesional.</p><p>Las características eléctricas y la distribución del cableado pueden variar entre fabricantes y modelos de vehículos. Por ello, antes de realizar cualquier conexión, se recomienda verificar el funcionamiento de cada circuito mediante las herramientas de medición correspondientes y adaptar el procedimiento a las condiciones específicas del vehículo.</p><p>Este manual constituye una guía de referencia para las instalaciones descritas. Cuando se presenten configuraciones no contempladas o sistemas electrónicos con características particulares, el procedimiento deberá complementarse con la documentación técnica del fabricante y las buenas prácticas de instalación automotriz.</p><p>La aplicación consistente de estas recomendaciones contribuirá a mejorar la calidad de las instalaciones, reducir errores de conexión y facilitar futuras labores de diagnóstico, mantenimiento o reemplazo de los equipos.</p><p><small>Contenido recuperado de la página 15 del PDF fuente Dashcam JC371.</small></p></div></div>')
+ main.append('<button class="accordion" type="button">Consideraciones finales</button><div class="panel" id="m12-consideraciones-finales"><div class="text-block"><p>La correcta instalación de un dispositivo GPS o de una dashcam depende de la aplicación adecuada de los procedimientos descritos en este manual. Cada etapa, desde la planificación del arnés y la identificación de los circuitos hasta la verificación del funcionamiento, contribuye a obtener una instalación segura, confiable y de apariencia profesional.</p><p>Las características eléctricas y la distribución del cableado pueden variar entre fabricantes y modelos de vehículos. Por ello, antes de realizar cualquier conexión, se recomienda verificar el funcionamiento de cada circuito mediante las herramientas de medición correspondientes y adaptar el procedimiento a las condiciones específicas del vehículo.</p><p>Este manual constituye una guía de referencia para las instalaciones descritas. Cuando se presenten configuraciones no contempladas o sistemas electrónicos con características particulares, el procedimiento deberá complementarse con la documentación técnica del fabricante y las buenas prácticas de instalación automotriz.</p><p>La aplicación consistente de estas recomendaciones contribuirá a mejorar la calidad de las instalaciones, reducir errores de conexión y facilitar futuras labores de diagnóstico, mantenimiento o reemplazo de los equipos.</p></div></div>')
  main.append('</main>')
  doc=BASE.read_text(encoding='utf-8')
  doc=re.sub(r'<title>.*?</title>','<title>12. Dashcam JC371 | Manual Técnico GPS</title>',doc,count=1,flags=re.S)

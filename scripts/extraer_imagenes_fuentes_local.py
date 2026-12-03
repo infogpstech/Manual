@@ -92,12 +92,19 @@ def extract_pdf(path: Path, out: Path, rows, seen):
     folder = out / slug(path.stem)
     for pidx, page in enumerate(doc, 1):
         found = {}
+        skipped_fullpage = []
+        skipped_xrefs = set()
+        page_area = max(page.rect.get_area(), 1)
         for info in page.get_images(full=True):
             xref = info[0]
             smask = info[1] if len(info) > 1 else 0
             if not xref or xref in found:
                 continue
             try:
+                rects=page.get_image_rects(xref)
+                coverage=max((rect.get_area()/page_area for rect in rects),default=0)
+                if coverage>=0.82:
+                    skipped_fullpage.append((xref,coverage));skipped_xrefs.add(xref);continue
                 item = doc.extract_image(xref)
                 data, ext = item["image"], item.get("ext", "bin")
                 if smask:
@@ -113,18 +120,22 @@ def extract_pdf(path: Path, out: Path, rows, seen):
         try:
             for info in page.get_image_info(xrefs=True):
                 xref = info.get("xref", 0)
-                if xref and xref not in found:
+                if xref and xref not in found and xref not in skipped_xrefs:
                     item = doc.extract_image(xref)
                     found[xref] = (item["image"], item.get("ext", "bin"))
         except Exception:
             pass
 
         context = clean(page.get_text("text"))[:220]
+        for xref, coverage in skipped_fullpage:
+            rows.append({"documento":path.name,"tipo":"PDF_PAGE_SCAN","pagina":pidx,"parrafo":"",
+                         "contexto":context,"archivo_salida":"","formato":"SCAN","bytes":"","sha256":"",
+                         "estado":f"PAGINA_COMPLETA_NO_EXPORTADA:{coverage:.3f}"})
         if not found:
-            pix = page.get_pixmap(matrix=pymupdf.Matrix(2, 2), alpha=False)
-            target = write_media(folder, f"p{pidx:03d}_pagina_completa.png", pix.tobytes("png"))
-            add_row(rows, path.name, "PDF_PAGINA_RENDERIZADA", pidx, "", context,
-                    target, "RENDER_FALLBACK_REVISAR_SI_REQUIERE_RECORTE")
+            drawings=len(page.get_drawings())
+            rows.append({"documento":path.name,"tipo":"PDF_PAGE_REVIEW","pagina":pidx,"parrafo":"",
+                         "contexto":context,"archivo_salida":"","formato":"","bytes":"","sha256":"",
+                         "estado":"REVISION_VECTORIAL" if drawings else "SIN_FIGURAS_INDEPENDIENTES"})
             continue
 
         for index, (xref, (data, ext)) in enumerate(sorted(found.items()), 1):
