@@ -884,3 +884,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Comparación inversa exacta en M8, CSS y mockup; 6 pasos en ambos; 0 IDs duplicados; div balance M8 0; CSS braces balance 0; viewport/media query presentes.
 - Code Review estático: 0 bloqueantes y 0 no bloqueantes. QA visual navegador pendiente.
 - MAN-UX-IMG-GAPS-001 sigue parcial: M6 recurso existente, M9 factibilidad y M8 diagnóstico visualizados; M1/M10 y elementos P2 restantes siguen pendientes de fuentes/derechos/OEM.
+
+
+### Regresión estática global M1–M10 — 2026-12-02
+- Barrido posterior a los cambios M3/M7/M8/M9: todos los módulos mantienen div balanceados, 0 IDs duplicados y 0 imágenes sin alt.
+- Conteos img: M1 1, M2 18, M3 34, M4 16, M5 32, M6 2, M7 11, M8 1, M9 1, M10 0.
+- Verificaciones especiales: EPC M3 1; lock/unlock M7 1/1; WebP compuesto 0; flujo M8 6 pasos; flujo M9 5 pasos; CSS braces balance 0; regla compartida de flujo 1.
+- QA estática PASS. No equivale a validación HTML5 ni a QA visual/teclado/lector de pantalla en navegador.
