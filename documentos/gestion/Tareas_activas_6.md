@@ -305,3 +305,11 @@ Continúa Tareas_activas.md y sus continuaciones 2, 3, 4 y 5. Se registran las t
 - Integrador antiguo dependía de una ancla obsoleta. Se convierte en auditor de integridad y referencias, sin cambios productivos.
 - QA de extracción actual pendiente.
 
+
+
+### Revalidación MAN-UX-RECEPTION-IMG-009F — 2026-12-03
+- Cierre previo: navigation 47125309976 (115/115), responsive 67/67, axe 0 violaciones; Pages 47125307949 SUCCESS.
+- El formulario mantiene una sola imagen WebP y un enlace ampliado seguro.
+- El integrador se convierte en auditor idempotente para no insertar una segunda copia al detectar el enlace ampliado posterior.
+- QA actual de extracción pendiente.
+

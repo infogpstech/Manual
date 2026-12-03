@@ -25,3 +25,7 @@ Hash fuente, WebP válido <250 KB, comparación inversa HTML/CSS, IDs únicos, a
 
 ## Cierre de implementación
 Commit funcional 4233a598943d819bf6a2fbb687e594784abff682; GitHub Actions 46796496850 SUCCESS. Una copia del formato anotado queda publicada en M3 §4 como WebP. QA de legibilidad móvil pendiente.
+
+
+## Revalidación de idempotencia (2026-12-03)
+La imagen única del formulario y el enlace «Ver formulario ampliado» ya están publicados y probados. Se actualiza el integrador para reconocer ese estado extendido y validar imagen, fuente duplicada, alt, enlace seguro y CSS, sin reinsertar ni modificar el formulario.

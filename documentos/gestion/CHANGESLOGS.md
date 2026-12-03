@@ -1657,3 +1657,6 @@
 
 
 | 2026-12-03 | scripts/integrar_imagenes_vectoriales_m3.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009E-IDEMPOTENCE.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009E | Se sustituye inserción WMF/EMF obsoleta por auditor idempotente de recursos ya integrados y se añade cobertura CI. |
+
+
+| 2026-12-03 | scripts/integrar_formato_orden_trabajo_m3.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009F-IDEMPOTENCE.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009F | Se convierte el integrador en auditor de la imagen única y enlace ampliado para evitar duplicar el formulario; se agrega cobertura CI. |

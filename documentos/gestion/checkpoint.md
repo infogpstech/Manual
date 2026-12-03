@@ -556,3 +556,11 @@
 - Se sustituye el integrador con ancla obsoleta por auditor idempotente de fuentes, WebP, referencias, alt, figuras e IDs; no duplica ni modifica M3/assets.
 - Se agrega script a on.push.paths y py_compile. Próximo: validar run completo, artefactos y siguientes integradores. main intacta.
 
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009F-IDEMPOTENCE-FIX
+- Fecha: 2026-12-03. HEAD base: d0741b5885f79fbcc2f63f33aaaf24bb2cdb7eaa.
+- Respaldo del integrador: blob 21417d5eec9bbe55ba8ceb05c1b2de216c62bed4.
+- M3 ya incluye una imagen WebP única y el enlace «Ver formulario ampliado» seguro. El comparador anterior no reconocía el enlace añadido y podía insertar un duplicado.
+- El script se convierte en auditor idempotente de fuentes duplicadas, WebP, alt, contenedor, enlace, CSS e IDs; no modifica contenido productivo.
+- Se incorpora a on.push.paths y py_compile. Próximo: workflow completo y artefactos. main intacta.

@@ -93,3 +93,12 @@ Base protegida: main (NO MODIFICAR).
 - Respaldo: blob 034debf0fdc7944fa39f164e1a7047c3044cdba3.
 - Se incorpora a on.push.paths y py_compile. QA pendiente.
 
+
+
+### Corrección preventiva del integrador del formulario — 2026-12-03
+- El M3 actual contiene la imagen única y el enlace «Ver formulario ampliado»; la inserción HTML original no contemplaba ese enlace y podía fallar idempotencia.
+- Tarea 009F ya cerrada: navigation 115/115, responsive 67/67, axe 0 violaciones y Pages SUCCESS.
+- Se reemplaza el integrador por auditor de hash, dimensiones, WebP, alt, contenedor, enlace seguro, CSS e IDs; sin cambios productivos.
+- Respaldo: blob 21417d5eec9bbe55ba8ceb05c1b2de216c62bed4.
+- Se añade a on.push.paths y py_compile. QA pendiente.
+
