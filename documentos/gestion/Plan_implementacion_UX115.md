@@ -118,3 +118,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Parte VII: 816 bloques, 665 candidatos. No importar ubicaciones ocultas/confidencialidad de micrófono. El bloque fuente sobre parlante bidireccional requiere verificación funcional y no se afirma en M2. El bloque 828 propone una prueba con batería desconectada 24–48 h y queda bloqueado por contradecir el proceso del manual.
 - Aplicar las normas MAN-EDITORIAL-NOLEGAL-001 y MAN-PROCESS-FIDELITY-001; no añadir términos legales, ni alterar procesos. No se modificó HTML productivo.
 - La revisión sigue abierta; continuar clasificación detallada de candidatos de VI/VII.
+
+## Revisión técnica de candidatos de batería — 2026-12-03
+- Se revisaron los candidatos de Parte VII 662–829, 830–855 y 894. La prueba de dejar la batería desconectada 24–48 horas queda BLOQUEADA por contradecir el proceso del manual.
+- Los procedimientos de consumo parasitario, conexiones de multímetro y rangos mA no se importan sin procedimiento OEM/experto; no deben presentarse como valores universales.
+- La comparación de consumo con GPS conectado/desconectado es distinta de desconectar la batería y solo podría evaluarse con procedimiento autorizado para el vehículo y equipo.
+- M4 línea 256 recomienda no requerir desconexión de terminal de batería/chasis; M8 prohíbe pruebas genéricas no autorizadas. Sin contradicción detectada en los pasajes actuales.
+- Sin cambios productivos. Continuar auditoría contextual de los candidatos restantes.
