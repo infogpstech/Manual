@@ -1446,3 +1446,6 @@
 
 
 | 2026-12-03 | documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-AUDIT-RESTORE | Se restaura el contenido completo de Auditoría.md desde la versión previa y se añade el registro MAN-UX-IMG-HEIGHT-002; los registros de tareas permanecen en Tareas_activas_7/10. |
+
+
+| 2026-12-03 | assets/css/style.css, scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX108.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX108 / MAN-UX-IMG-HEIGHT-002 | Chromium PASS 63/63: imágenes estándar 260px, excepciones auto, warning icons 34×34 y lock/unlock M3 20×24 tras corrección de especificidad CSS. Tareas cerradas. |

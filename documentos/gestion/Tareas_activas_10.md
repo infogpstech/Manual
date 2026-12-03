@@ -219,3 +219,10 @@
 - Causa: selector `.img-container img` más específico que `.remote-control-icon`.
 - Se añade override `.img-container img.remote-control-icon` con altura/máximo 24 px, inline-block y alineación vertical. Los iconos remotos y de advertencia quedan fuera de la regla de altura editorial.
 - Pendiente repetir matriz Chromium M1–M10.
+
+
+### Cierre MAN-UX108 — QA dimensiones de imágenes e iconos (2026-12-03)
+- Estado: **PASS / cerrada**. Run `47010605291`, 63/63 ejecuciones.
+- M1–M10 producción 390/1366: imágenes estándar 260px, excepciones auto; warning icons 34×34; lock/unlock M3 20×24. 0 discrepancias.
+- Corrección CSS aplicada y verificada: `.img-container img.remote-control-icon` anula correctamente la regla editorial general.
+- Artefacto `15675376137`.

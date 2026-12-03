@@ -4701,3 +4701,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Causa: `.img-container img` tiene mayor especificidad que `.remote-control-icon`; los iconos lock/unlock inline dentro del contenedor heredan altura 260px.
 - Corrección: regla específica `.img-container img.remote-control-icon` restituye inline-block, height/max-width 24px, alineación y márgenes compactos. Se excluyen iconos remotos/advertencia de la métrica de altura editorial estándar.
 - Repetir QA completa antes de cerrar.
+
+
+### MAN-UX-IMG-HEIGHT-002 / MAN-UX108 — cierre dimensional (2026-12-03)
+- Run `47010605291` SUCCESS; suite 63/63 PASS.
+- Imágenes editoriales estándar M1–M10: 260 px, object-fit contain; excepciones de formularios/infografías mantienen auto.
+- Warning icons: 34×34. Lock/unlock inline M3: 20×24, corregidos con selector específico `.img-container img.remote-control-icon` tras detectar cascada de `.img-container img`.
+- 0 discrepancias, overflow, imágenes rotas, alt ausentes, errores JS o fallos locales. Artefacto `qa-visual-manual-18`, ID `15675376137`.
+- Tareas MAN-UX108 y MAN-UX-IMG-HEIGHT-002 cerradas en el alcance medido.

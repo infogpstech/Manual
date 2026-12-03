@@ -942,3 +942,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Causa: selector `.img-container img` más específico que `.remote-control-icon`.
 - Se añade override `.img-container img.remote-control-icon` con altura/máximo 24 px, inline-block y alineación vertical. Los iconos remotos y de advertencia quedan fuera de la regla de altura editorial.
 - Pendiente repetir matriz Chromium M1–M10.
+
+
+### Cierre MAN-UX-IMG-HEIGHT-002 — dimensiones editoriales e iconos (2026-12-03)
+- Estado: **PASS / cerrada**. Run `47010605291`, 63/63 pruebas de la suite completa.
+- Imágenes estándar 260 px y object-fit contain; excepciones de formularios/infografías conservan auto; warning icons 34×34; lock/unlock inline M3 20×24.
+- La regla `.img-container img.remote-control-icon` corrige la cascada que escalaba lock/unlock a 203×260 px.
+- 0 discrepancias, overflow, imágenes rotas, alt ausentes, JS errors o fallos locales. Artefacto `15675376137`.

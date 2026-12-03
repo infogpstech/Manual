@@ -2842,3 +2842,9 @@
 ### MAN-CP-MAN-UX-AUDIT-RESTORE
 - Se restaura `documentos/gestion/Auditoría.md` desde la versión previa a la actualización MAN-UX-IMG-HEIGHT-002 y se añade al final el hallazgo de especificidad CSS M3. Se conserva por separado el registro de tareas en `Tareas_activas_7.md`.
 - Auditoría restaurada desde blob/versión anterior al commit `efcab333c62458d05d3b191b9f40ededdb60ceeb`; no se pierde historial ni cambios de tareas.
+
+
+### MAN-CP-MAN-UX108-DIMENSIONS-FINAL
+- Run `47010605291` SUCCESS; 63/63 PASS. M1–M10 productivos 390/1366: imágenes estándar 260px; excepciones auto; warning icons 34×34; lock/unlock M3 20×24.
+- Corrección CSS específica `.img-container img.remote-control-icon` confirmada; 0 discrepancias, overflow, imágenes rotas, alt ausentes, JS errors o fallos locales.
+- Artefacto `15675376137`; MAN-UX108 y MAN-UX-IMG-HEIGHT-002 cerradas.
