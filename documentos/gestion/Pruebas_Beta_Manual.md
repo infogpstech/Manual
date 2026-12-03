@@ -76,3 +76,21 @@
 - [ ] Verificar orden de párrafos, tablas e imágenes en DOCX frente al documento original.
 - [ ] Confirmar que cada imagen aparece junto a su explicación y que no existen notas de procedencia/editoriales en el contenido visible.
 - [ ] Revisar carga, proporción, nitidez y ampliación a 360/390/768/1366 px.
+
+
+## Resultados automatizados — MAN-SOURCE-EXTRACT-SEPARATION-001 (2026-12-03)
+
+| Verificación | Resultado |
+|---|---|
+| Extracción PDF/Word y self-test | PASS |
+| Cero páginas completas en artefactos | PASS |
+| Orden DOCX párrafo/tabla/imagen | PASS |
+| Responsive, 71 ejecuciones | PASS, 0 fallos |
+| Overflow horizontal | 0 |
+| Imágenes rotas | 0 |
+| Imágenes sin alt | 0 |
+| Navegación y teclado | PASS |
+| Axe-core WCAG | En ejecución; informe pendiente |
+| Revisión manual en dispositivos físicos | Pendiente; no simulada |
+
+M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 390 y 1366 px. M12 JC371: 29 referencias y 28 WebP únicos; diagramas con rótulos conservados y capturas revisadas a 390 y 1366 px.

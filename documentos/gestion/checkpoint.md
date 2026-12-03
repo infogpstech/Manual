@@ -561,3 +561,14 @@
 - Se elimina esa generación del script y se retira documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html del árbol actual.
 - Blob histórico de recuperación: 467ba52cd2b82c69da33bf44759d2c57128a0a59. No se conservarán respaldos temporales dentro del repositorio.
 - La ejecución de extracción se repetirá para verificar que el integrador M4 no vuelva a crear el archivo.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — validación al 2026-12-03
+- Rama: redesign/manual-ux-2026-11-30. HEAD al cierre de run 80: 63aa481a8a8fcf491214f92e8dd91931da98d981. main permanece protegida y sin modificaciones.
+- Commits de implementación/continuidad: eb58b5a5c4b2fa1f5e2dce6f3d91a96afe347c3d (auditoría/plan); b340141c2741459cc86669815ee340112b414bab (extracción); 80403cf9d0ec0beeada50b277c7fe020481028d6 (workflow); 2c57b5c6c9574837c7bfc15b2b6ded178cc9da64 y ba4fb297eac73732154e8bfa890763dff831f302 (filtro vectorial); 141ebc4af3033def086971167da4a60040ee80d2 (título M12); 07ea28168cab8675a42c533a8bf9d2048d5384cf (alt M12); 904ac0a6e196d62bd6d6e671b8b91b74cb9fa021 (limpieza respaldo M4).
+- Integración automática confirmada en M11/M12/M4; commit M4 actual 63aa481a8a8fcf491214f92e8dd91931da98d981.
+- Workflow extracción run 47228224304 SUCCESS. QA visual run 47226823167: responsive 71/71 PASS; navegación/teclado PASS; axe-core continúa en Instalar Chromium.
+- Artefactos: 261 medios DOCX, 360 imágenes PDF, 131 páginas con texto nativo y 1 OCR; ZIP sin páginas renderizadas, pagina_completa ni PDF_PAGE_FALLBACK.
+- Code Review PASS: integrador M4 ya no crea respaldos versionados. Blob histórico de recuperación 467ba52cd2b82c69da33bf44759d2c57128a0a59.
+- M11: dos imágenes WebP canónicas, sin duplicados. M12: 29 referencias/28 imágenes únicas, alt específico y orden XML DOCX.
+- Pendiente: resultado axe-core y pruebas Beta físicas. Próxima tarea tras cerrar QA: MAN-WORD-MIGRATION-002 — lote 2D, prevención de lesiones.

@@ -73,3 +73,19 @@ Separar correctamente el texto y las imágenes al procesar PDF y Word. Ninguna p
 5. No aparecen referencias editoriales a manuales fuente, páginas extraídas o procesos de migración.
 6. No hay pérdida de tablas, listas, imágenes ni regresiones en M1–M12.
 7. Todas las pruebas automatizadas y Code Review quedan PASS; las verificaciones Beta quedan registradas sin simular su ejecución.
+
+
+## Estado de ejecución — 2026-12-03
+
+- [x] Respaldo previo de workflow/extractores mediante blobs no referenciados y SHA registrados.
+- [x] Eliminado el render automático de páginas PDF y el fallback de página completa en ambos extractores.
+- [x] OCR spa+eng en memoria; inventario de texto nativo/OCR y confianza.
+- [x] DOCX recorrido en orden XML; párrafos, tablas y medios separados con contexto.
+- [x] M11/M12 actualizados sin páginas completas ni notas de procedencia; M3/M5/M7 reejecutados y revisados.
+- [x] ZIP completo verificado: cero directorios de páginas renderizadas, cero pagina_completa y cero PDF_PAGE_FALLBACK.
+- [x] Self-test, py_compile y workflows de extracción PASS.
+- [x] QA responsive: 71/71 PASS; cero overflow, imágenes rotas o alt ausentes. Navegación/teclado PASS; Pages PASS.
+- [ ] Axe-core: pendiente de finalizar instalación de Chromium y publicar informe.
+- [ ] Beta manual en dispositivos físicos: pendiente; no se simula.
+
+La revisión visual de M3/M5/M7/M11/M12 confirmó imágenes junto al contenido y en orden; M11/M12 inspeccionados en móvil 390 px y escritorio 1366 px. Las limitaciones de listas numeradas, encabezados/pies, formas flotantes y tablas anidadas quedan registradas para futuras ampliaciones del extractor.

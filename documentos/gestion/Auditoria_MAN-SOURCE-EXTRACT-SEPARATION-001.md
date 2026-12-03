@@ -90,6 +90,27 @@ Auditoría completada sin modificar código productivo. Se confirma que la causa
 ## 6. Estado
 
 - Auditoría: COMPLETADA.
-- Implementación: pendiente de respaldo y checkpoint de inicio.
-- Code Review y QA: pendientes.
+- Implementación principal: aplicada y validada en el corpus actual.
+- Code Review: PASS; se retiró el respaldo temporal versionado del integrador M4.
+- QA responsive y navegación/teclado: PASS; axe-core pendiente de finalizar en Actions.
 - main: sin modificaciones.
+- main: sin modificaciones.
+
+
+## 7. Resultados de implementación y validación
+
+- Workflows de extracción: runs 47225051854, 47225857169, 47226322839, 47226823304 y 47228224304 PASS.
+- Inventario: 261 medios DOCX, 360 imágenes PDF; 131 páginas con capa textual y una página OCR con confianza media 93.84. No se guardan páginas renderizadas como archivos.
+- Verificación del ZIP completo: cero directorios *_paginas, cero archivos pagina_completa y cero registros PDF_PAGE_FALLBACK.
+- Self-test PASS: escaneo de página completa excluido, figura PDF independiente extraída, orden DOCX párrafo/tabla preservado y marcas finas de encabezado/pie descartadas como falsos positivos.
+- En el corpus actual, 24 registros de revisión vectorial correspondían a marcas decorativas; tras el filtro no quedan regiones vectoriales significativas sin resolver. El diagrama escaneado de Dashcam está representado por imágenes independientes image3.png/image4.png del DOCX.
+- M11 ST-907: dos figuras independientes, sin duplicados; unidad/arnés junto a su apartado y formulario junto a Registro de IMEI y SIM. M12 JC371: 29 referencias y 28 medios WebP únicos en orden XML DOCX.
+- M3/M5/M7/M11/M12 revisados en capturas responsive. QA visual run 131: 71 ejecuciones, cero fallos; cero desbordamientos horizontales, imágenes rotas o imágenes sin alt. M11 y M12 verificados en 390 y 1366 px.
+- Navegación/teclado run 131: PASS. Pages build: PASS.
+- Axe-core: job en progreso en el paso Instalar Chromium; no se declara PASS ni se simula su resultado.
+- Se corrigió el integrador M4 para no generar respaldos temporales versionados; se retiró el archivo histórico del árbol actual. Blob histórico de recuperación: 467ba52cd2b82c69da33bf44759d2c57128a0a59.
+- Limitaciones: Beta en dispositivos físicos pendiente; encabezados/pies, formas flotantes y tablas anidadas DOCX no forman parte de la cobertura completa del extractor estructural.
+
+## 8. Dictamen actualizado
+
+La extracción ya no convierte páginas completas en imágenes y el pipeline separa texto y medios. La ubicación de las imágenes intervenidas conserva el orden/contexto DOCX y pasó QA responsive y navegación. El cierre técnico queda condicionado al resultado axe-core y a la revisión Beta manual.

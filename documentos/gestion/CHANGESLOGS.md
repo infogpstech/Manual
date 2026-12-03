@@ -2041,3 +2041,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
+
+
+| 2026-12-03 | Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md, Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md, Tareas_activas_28.md, Pruebas_Beta_Manual.md, checkpoint.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se registran extracción, OCR, artefactos sin páginas completas, QA responsive/navegación y limpieza del respaldo M4; axe-core y Beta física pendientes. |

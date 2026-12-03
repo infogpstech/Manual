@@ -253,20 +253,20 @@ Fecha: 2026-12-03.
 
 
 ### MAN-SOURCE-MIGRATION-NO-PDF-004 — restaurar imágenes M11 canónicas
-- Estado: corrección aplicada; QA responsive pendiente.
+- Estado: corrección aplicada; QA responsive PASS (run 131, 390/1366 px).
 - Se sustituyen referencias PNG con espacios por dos WebP canónicos, se elimina la figura duplicada y se corrige el cierre del bloque de alimentación.
 - Causa: edición posterior de `modulo11.html` reintrodujo medios distintos a los validados por QA.
 
 
 ## MAN-SOURCE-EXTRACT-SEPARATION-001 — separación de texto e imágenes PDF/Word
-- Estado: AUDITORÍA COMPLETADA; implementación en preparación.
+- Estado: implementación/extracción PASS; QA responsive y navegación PASS; axe-core y Beta manual pendientes.
 - Prioridad: crítica para la calidad de contenido; afecta al workflow de extracción y a los integradores M11/M12.
 - Objetivo: extraer el texto como texto estructurado y las imágenes como recursos independientes. Prohibido exportar páginas completas como imágenes.
 - Requisitos: OCR para PDF escaneados; diagramas/iconos/señalizaciones conservan su texto gráfico; orden de párrafos/tablas/figuras Word preservado; imagen en su contexto exacto; sin frases de procedencia/editoriales en el manual.
 - Hallazgos: documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
 - Plan: documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
 - Archivos auditados: .github/workflows/extraccion-fuentes.yml, scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, scripts/mapear_imagenes_docx.py, scripts/integrar_st907_sin_pdf.py, scripts/integrar_dashcam_jc371.py.
-- Siguiente paso: respaldar los archivos de extracción/workflow e implementar la eliminación de renderizados de página completa con OCR y clasificación de regiones.
+- Siguiente paso: cerrar axe-core y Beta manual; después continuar con MAN-WORD-MIGRATION-002 — lote 2D, prevención de lesiones.
 - Criterio de cierre: cero páginas completas en medios publicados, texto seleccionable, imágenes independientes y contextualizadas, revisión visual y QA/Code Review PASS.
 
 
@@ -287,3 +287,11 @@ Fecha: 2026-12-03.
 
 
 - Limpieza normativa: se eliminó el respaldo temporal versionado de M4; futuras ejecuciones del integrador no lo recrean. Blob histórico de recuperación: 467ba52cd2b82c69da33bf44759d2c57128a0a59.
+
+
+### MAN-SOURCE-EXTRACT-SEPARATION-001 — resultados de implementación
+- Run 47228224304 PASS: extracción, self-test, mapa DOCX, integradores M3/M5/M7/M11/M12/M4 y artefactos.
+- Cero páginas completas publicadas; 261 medios DOCX, 360 imágenes PDF, 131 páginas con texto nativo y una OCR.
+- QA responsive 71/71 PASS; navegación/teclado PASS; axe-core pendiente en instalación Chromium.
+- M11 dos WebP canónicos, sin duplicados; M12 29 referencias/28 imágenes únicas en orden DOCX.
+- Code Review PASS; respaldo temporal M4 retirado y el integrador ya no lo recrea.
