@@ -2520,3 +2520,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
 - Plan UX096 actualizado con resultado parcial M9 y pendientes de brechas visuales.
 - Commit: `9cf857d7dda671c1a650dd6b80da867431f7f418`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
+- Changelog actualizado con el flujo visual de factibilidad M9 y su alcance estático.
+- Commit: `659b98badc7538834d400df1c69efab51b5dfa51`.
