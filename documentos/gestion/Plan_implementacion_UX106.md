@@ -15,3 +15,12 @@
 - `color-contrast` quedó incomplete en M5/M7/M9/M10 móvil porque axe no pudo determinar el fondo debido a elementos superpuestos; `frame-tested` quedó incomplete en cuatro iframes YouTube de M7 por contenido cross-origin. No son violaciones confirmadas ni PASS.
 - Se amplía la prueba para volver al inicio antes del análisis, capturar número de iframes y comprobar que todos tengan `title`, además de guardar nodos incomplete. Nueva ejecución pendiente.
 - Estado: la jerarquía M6 queda corregida; auditoría de accesibilidad global continúa en REVIEW hasta resolver/triagear incomplete y realizar comprobaciones manuales.
+
+
+## Resultado axe-core tras corrección M6 (2026-12-03)
+- Run `47008489517` SUCCESS; 22 escaneos: index + M1–M10 en 390 y 1366 px.
+- **0 violaciones axe confirmadas** (0 critical, 0 serious, 0 moderate, 0 minor). La violación moderada `heading-order` M6 del primer barrido desapareció tras corregir las primeras subsecciones 6.6 y 6.7 a h2; se conservó su tamaño visual con `.m6-subheading`.
+- Tras desplazar la página al inicio antes del análisis, los incomplete `color-contrast` de M5/M7/M9 desaparecieron.
+- Permanecen: `frame-tested` incomplete para 4 iframes YouTube en M7; los 4 tienen `title` no vacío. El contenido cross-origin no se puede auditar con axe desde la página padre y requiere revisión manual del reproductor.
+- M10 móvil: `color-contrast` incomplete en cuatro celdas por superposición/scroll container. Valores declarados CSS: texto `#25282b` sobre blanco `#ffffff` ≈14.82:1; encabezados `#202326` sobre `#eceeef` ≈13.57:1. Ambos superan WCAG AA, pero axe no pudo confirmar automáticamente el fondo renderizado.
+- Artefacto `qa-accessibility-manual-15`, ID `15673022955`, contiene 22 capturas, reportes y nodos incomplete. Estado de tarea: **REVIEW**, no certificación WCAG; falta prueba manual de lector de pantalla y revisión del contenido de los iframes.

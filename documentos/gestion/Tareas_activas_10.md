@@ -181,3 +181,11 @@
 - Segunda ronda `47008111448`: 0 violaciones confirmadas en index/M1–M10 a 390/1366 px; 0 errores JS. `color-contrast` incomplete M5/M7/M9/M10 móvil; `frame-tested` incomplete en 4 iframes M7.
 - El harness ahora desplaza al inicio antes de axe y registra títulos de iframes para distinguir problemas de layout/sticky y contenido cross-origin. Reejecución pendiente.
 - Accesibilidad no se cierra hasta triage manual de incomplete, contraste y lector de pantalla.
+
+
+### MAN-UX106 — resultados axe-core tras corrección M6 (2026-12-03)
+- Run `47008489517` SUCCESS: 22/22 escaneos, index + M1–M10 en 390/1366 px. 0 violaciones confirmadas en todos los niveles de impacto.
+- Heading-order M6 corregido; las dos primeras subsecciones 6.6/6.7 ahora son h2 con tamaño visual conservado.
+- Scroll al top antes del análisis elimina incomplete de contraste en M5/M7/M9. M10 móvil conserva incomplete en cuatro celdas; contraste calculado desde CSS: texto #25282b/#ffffff 14.82:1; encabezado #202326/#eceeef 13.57:1. Requiere confirmación de renderizado manual.
+- M7: 4 iframes con title no vacío; axe marca frame-tested incomplete por contenido YouTube cross-origin.
+- Artefacto `15673022955`. Estado: REVIEW; no cerrar accesibilidad integral hasta lector de pantalla y revisión manual de iframes/contraste.

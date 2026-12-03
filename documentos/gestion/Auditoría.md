@@ -4668,3 +4668,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Run `47008019213`: 22 escaneos posteriores; 0 violaciones confirmadas en index y M1–M10 en 390/1366 px. La regla heading-order de M6 desapareció.
 - `color-contrast` incompleto en M5/M7/M9/M10 móvil por fondo indeterminado debido a superposición; `frame-tested` incompleto para cuatro iframes YouTube M7 por contenido cross-origin. No se clasifican como fallos confirmados.
 - Se añade retorno al top antes de axe y verificación explícita de títulos de iframes; pendiente repetir.
+
+
+### MAN-UX106 — resultado axe-core tras corrección M6 (2026-12-03)
+- Run `47008489517` SUCCESS; 22 escaneos index/M1–M10 × 390/1366 px; 0 violaciones axe confirmadas en todos los impactos.
+- La violación moderada `heading-order` M6 desapareció al elevar a h2 las primeras subsecciones 6.6/6.7, con tamaño visual preservado mediante clase CSS específica.
+- Los incomplete de contraste M5/M7/M9 desaparecen al devolver el scroll al inicio antes de axe. M10 móvil conserva incomplete en cuatro celdas de la tabla; estilos declarados calculan 14.82:1 para texto y 13.57:1 para encabezado, pero requiere verificación renderizada manual.
+- M7 conserva `frame-tested` incomplete en cuatro iframes YouTube; los cuatro tienen title descriptivo/no vacío, pero el contenido cross-origin requiere revisión manual.
+- Artefacto `qa-accessibility-manual-15`, ID `15673022955`. La auditoría queda en REVIEW; no es certificación WCAG ni reemplaza lector de pantalla.

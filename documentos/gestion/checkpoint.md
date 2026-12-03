@@ -2806,3 +2806,10 @@
 - Run `47008111448`: 22 escaneos; 0 violaciones axe confirmadas en index y M1–M10, 390/1366 px. La violación moderada heading-order de M6 desapareció tras h2 semánticos.
 - Incomplete: color-contrast en M5/M7/M9/M10 móvil por background no determinable debido a superposición; frame-tested en cuatro iframes YouTube de M7 cross-origin.
 - El script añade scroll al top antes de axe y verificación de title en iframe; repetir y revisar manualmente incomplete.
+
+
+### MAN-CP-MAN-UX106-AXE-ROUND3
+- Run `47008489517` SUCCESS; 22 escaneos axe-core index/M1–M10 × 390/1366 px; 0 violaciones confirmadas. La jerarquía M6 corregida ya no genera heading-order.
+- Incomplete restantes: M7 frame-tested en cuatro iframes YouTube cross-origin (todos con title); M10 color-contrast en cuatro celdas móvil. Cálculo con colores declarados CSS: texto 14.82:1, encabezado 13.57:1; falta comprobación renderizada manual.
+- Scroll al top elimina incomplete de contraste M5/M7/M9. Reporte/artifact `15673022955`.
+- MAN-UX106 sigue REVIEW por lector de pantalla y contenido de iframes; no declarar accesibilidad integral.
