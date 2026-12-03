@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Candidatos de cobertura Word→HTML; requiere cotejo humano."""
 from collections import Counter, defaultdict
-from difflib import SequenceMatcher
 from html.parser import HTMLParser
 from pathlib import Path
 import csv, re, unicodedata
@@ -54,7 +53,8 @@ def main():
     for path in MODULES:
         parser = Parser()
         parser.feed(path.read_text(encoding="utf-8"))
-        modules[path.stem] = (" ".join(t for _, t in parser.blocks), parser.blocks)
+        blocks = [(tag, text, norm(text), tokens(text)) for tag, text in parser.blocks]
+        modules[path.stem] = (norm(" ".join(t for _, t in parser.blocks)), blocks)
 
     fields = ["documento","indice_bloque","texto_fuente","estado","modulo_candidato","puntuacion","coincidencia_html"]
     rows, summary = [], defaultdict(Counter)
@@ -65,14 +65,15 @@ def main():
             n = norm(source)
             if not source or len(n) < 24 or source.startswith("[") or re.fullmatch("[0-9 .:/-]+", source):
                 continue
+            source_words = tokens(source)
             best_score, best_module, best_match = 0.0, "", ""
             exact = ""
-            for module, (full, blocks) in modules.items():
-                if len(n) >= 40 and n in norm(full):
+            for module, (full_norm, blocks) in modules.items():
+                if len(n) >= 40 and n in full_norm:
                     exact, best_score, best_module, best_match = module, 1.0, module, "Coincidencia literal en el módulo"
                     break
-                for tag, target in blocks:
-                    candidate = similarity(source, target)
+                for tag, target, target_norm, target_words in blocks:
+                    candidate = similarity(source_words, target_words)
                     if candidate > best_score:
                         best_score, best_module, best_match = candidate, module, "<" + tag + "> " + target[:260]
             if exact:
