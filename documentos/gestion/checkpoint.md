@@ -324,3 +324,11 @@
 - Los dos visores PDF de M11 §11.4 se sustituyen por imágenes WebP estáticas de las páginas fuente ST-907 (unidad/arnés y orden de trabajo); se eliminan enlaces de apertura PDF de la interfaz.
 - El PDF original permanece únicamente en documentos/fuentes. El texto operativo sigue siendo HTML accesible.
 - QA automatizado y revisión visual Beta pendientes.
+
+
+## MAN-CP-MAN-SOURCE-QA-M11-IMAGES-001 — actualización de prueba M11
+- Implementación confirmada: commit 120b45d392c19018f48e4bd6d6eebcb80867b0d5. M11 contiene dos figuras WebP, cero iframes y cero referencias al PDF; assets confirmados en el árbol GitHub (64,644 y 83,396 bytes).
+- Run 47209809935: workflow de extracción SUCCESS, pasos 1–19 completados; commit generado por Actions.
+- El QA visual anterior esperaba dos iframes PDF. Se actualiza para validar dos imágenes cargadas con alt y cero visor/enlace PDF.
+- Respaldo exacto del script QA: f7305209a119a5a9ceb3c783b3202876b5393633.
+- Pendiente: ejecutar workflow QA visual, navegación y accesibilidad en móvil/escritorio; revisar capturas.

@@ -1916,3 +1916,6 @@
 
 
 | 2026-12-03 | modulos/modulo11.html, assets/images/st907_referencia_arnes.webp, assets/images/st907_orden_trabajo.webp, assets/css/style.css, checkpoint.md, CHANGESLOGS.md, Pruebas_Beta_Manual.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se retiran los dos visores PDF de M11 y se sustituyen por imágenes estáticas extraídas de las páginas fuente ST-907. QA pendiente. |
+
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoria_MAN-SOURCE-QA-M11-IMAGES-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-QA-M11-IMAGES-001 | Se actualiza la prueba visual M11: dos imágenes estáticas accesibles y cero visores/enlaces PDF. Ejecución QA pendiente. |

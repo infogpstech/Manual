@@ -69,3 +69,11 @@ Fecha: 2026-12-03.
 - M11 §11.4 usa imágenes estáticas de unidad/arnés y orden de trabajo; se eliminan los enlaces PDF de la interfaz. El PDF fuente permanece en documentos/fuentes.
 - Respaldos previos: M11 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8; CSS 99788fea72e9067ce708c8088a628803e5f4d42d.
 - Pendiente: Code Review, responsive, navegación, axe, carga de imágenes y Beta.
+
+
+### MAN-SOURCE-QA-M11-IMAGES-001 — pruebas adaptadas a M11 sin PDF
+- **Estado:** cambio de aserción aplicado; ejecución QA pendiente.
+- El test visual deja de esperar iframes PDF y comprueba dos imágenes WebP cargadas, alt no vacío y cero iframe/embed/object/enlaces PDF.
+- Respaldo QA: f7305209a119a5a9ceb3c783b3202876b5393633.
+- Run extracción 47209809935: SUCCESS; commit M11 120b45d392c19018f48e4bd6d6eebcb80867b0d5.
+- Pendiente: workflow QA visual, navegación y accesibilidad.
