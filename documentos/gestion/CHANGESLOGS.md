@@ -1537,3 +1537,5 @@
 
 | 2026-12-03 | modulos/modulo6.html | MAN-UX115-M6-POSTCHECK-01 | Añadida verificación condicional de ignición/arranque, seguros y accesorios realmente intervenidos en desinstalación. Se excluyen pruebas de corte, desconexión de batería y conducción. Commit `0879c8a3c19cb8ac373193345faf5a4a3e422479`. |
 | 2026-12-03 | documentos/gestion/Auditoría.md | MAN-UX115 | Registrados diff, Code Review manual y validación estructural; QA Actions `47093600136` pendiente. |
+
+| 2026-12-03 | modulos/modulo6.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-M6-POSTCHECK-01 | QA run 47093600136 SUCCESS en responsive Chromium, navegación/teclado y axe-core WCAG. Se documenta cotejo Parte VII 135–366; sin nuevos cambios productivos por cobertura existente y restricciones OEM. |
