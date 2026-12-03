@@ -2599,3 +2599,10 @@
 - **README:** `README.txt` leído (blob `e5a4d47cfb3f01d95d576f7ef54c0c82721268bf`); `README.md` no existe en la rama. No se modificó ninguno.
 - **Divergencia:** comparación con `main`: rama divergida, 1609 commits ahead y 4 behind al momento de la comprobación. `main` permanece sin modificar; no se realiza merge/rebase automático por estar protegida y por requerir revisión de esos cuatro commits.
 - **Siguiente paquete:** continuar UX096-A con brechas M1/M10 solo cuando haya fuente GNSS/OEM y derechos confirmados; en paralelo, continuar UX096-C/D con documentación verificable y QA navegador cuando el entorno esté disponible. Mantener P0 bloqueado hasta aprobación técnica.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-START
+- Se amplía la referencia visual lock/unlock a la imagen del control remoto en M3 y a las filas de verificación de bloqueo/apertura en M4.
+- Los iconos solo identifican los botones de cierre/apertura. No se asocian genéricamente con bomba o ignición; cualquier aplicación a esas funciones requiere instrucción explícita y validación OEM.
+- Respaldos: M3 `cf730edcf6e64b3eb1be68512ab4933a6b7ee18c`; mockup M3 `9942bd4b213ba0306c6c8a728649cc9dddc3f9c7`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; mockup M4 `6dc7b8e163a741441abf2892ae836560b9a0c9c2`.
+- Commit de registro: `30cba54e0ba7eaa6e2ab020a523caab6550ac706`.
