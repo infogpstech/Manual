@@ -413,3 +413,12 @@
 - Se elimina aria-label redundante del enlace «Ver formulario ampliado»; el texto visible es el nombre accesible nativo.
 - Se refuerza la prueba de visibilidad efectiva y coherencia entre texto visible/nombre accesible, manteniendo popup y verificación del WebP original.
 - Sin cambios al formulario, asset ni contenido técnico. Nueva ejecución QA pendiente.
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009F-CLOSE
+- Fecha: 2026-12-03. Commit de corrección: b52b4d71d1ea1fa0a97057bb075a50bd07480804.
+- Navigation run 47125309976: 115/115 PASS; popup del WebP original 1200×1031; texto visible usado como nombre accesible nativo.
+- Responsive run: 67/67 PASS; 0 imágenes rotas, alt ausentes, overflow o errores JS/consola.
+- axe-core: 0 violaciones/0 críticas/serias; REVIEW por 3 incomplete (M7 iframes, M8/M10 tablas), con Beta manual no bloqueante.
+- Pages run 47125307949 SUCCESS. MAN-UX-RECEPTION-IMG-009F COMPLETADA.
+- Próxima etapa: QA visual de los recursos M3 image14/image15, image17, image18/image21 e imágenes de seguridad/encendido; M5 herramientas. No modificar contenido si no se detecta incidencia.

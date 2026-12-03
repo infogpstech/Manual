@@ -5416,3 +5416,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Se refuerza la prueba Playwright para comprobar visibilidad efectiva, texto, foco nativo, atributos de apertura segura y popup del WebP original.
 - Backups anteriores al ajuste: M3 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script df14e15148b60b40c1a4941fb41369f695b1f9d9.
 - La auditoría anterior registró 2 violaciones serias label-content-name-mismatch en M3; se requiere nueva ejecución para confirmar 0.
+
+
+### Cierre MAN-UX-RECEPTION-IMG-009F — formulario ampliado M3 — 2026-12-03
+- Se conserva la vista previa y se añade enlace accesible al WebP original. El texto visible «Ver formulario ampliado» es el nombre accesible nativo; se retiró aria-label discordante.
+- Navigation run 47125309976: 115/115 PASS; popup HTTP 200, image/webp, 1200×1031.
+- Responsive run: 67/67 PASS, 0 imágenes rotas, alt ausentes, overflow, errores JS o consola.
+- axe-core: 0 violaciones/0 críticas/serias; REVIEW por 3 incomplete (iframes M7, tablas M8/M10), incluidos en Beta post-despliegue.
+- Pages run 47125307949 SUCCESS. Tarea COMPLETADA.

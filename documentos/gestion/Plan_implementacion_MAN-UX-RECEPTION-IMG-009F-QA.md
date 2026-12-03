@@ -37,3 +37,11 @@ Añadir debajo de la vista previa un enlace accesible «Ver formulario ampliado�
 - La aserción Playwright verifica texto, visibilidad real, tabIndex nativo, target/rel seguros y popup con WebP original 1200×1031.
 - Backups: M3 85a70a233bb11c0ed68ca42606d6e1a406c7288c; script df14e15148b60b40c1a4941fb41369f695b1f9d9.
 - Ejecutar nuevamente responsive, navegación y axe; resultado pendiente.
+
+
+## Resultado final — 2026-12-03
+- Navigation run 47125309976: 115/115 PASS; el enlace es visible, tabIndex nativo 0, texto «Ver formulario ampliado», target=_blank y rel=noopener noreferrer.
+- Popup abre assets/images/m3_formato_orden_trabajo_recepcion.webp con content-type image/webp y tamaño natural 1200×1031.
+- Responsive run: 67/67 PASS en 360/390/768/1366; 0 imágenes rotas, alt ausentes, overflow, errores JS o consola.
+- axe-core: 0 violaciones/0 hallazgos críticos o serios; estado REVIEW por tres nodos incomplete (iframes M7, tablas M8/M10), cubiertos en lista Beta.
+- Pages run 47125307949 SUCCESS. MAN-UX-RECEPTION-IMG-009F COMPLETADA.
