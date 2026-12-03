@@ -2641,3 +2641,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-RESULT
 - Plan UX097 ampliado con el uso de lock/unlock en referencias del control remoto y checklist de M4.
 - Commit: `b4d117f1df843a6bbd5e6f1dc54af097f431a230`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-RESULT
+- Changelog actualizado con la extensión de iconos en M3/M4.
+- Commit: `5c9bf46091c11d63910c8132c6ea7403b5ba2e4d`.
