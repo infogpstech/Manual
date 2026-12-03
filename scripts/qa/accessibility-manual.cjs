@@ -4,7 +4,7 @@ const {chromium}=require('playwright');
 const axe=require('axe-core');
 const OUT=path.join(process.cwd(),'resultados-qa-accesibilidad');
 const targets=[{name:'index',url:'/index.html',viewports:[390,1366]}];
-for(let n=1;n<=10;n++)targets.push({name:'M'+n,url:'/modulos/modulo'+n+'.html',viewports:[390,1366]});
+for(let n=1;n<=11;n++)targets.push({name:'M'+n,url:'/modulos/modulo'+n+'.html',viewports:[390,1366]});
 const scans=[],fatal=[];
 (async()=>{
  fs.mkdirSync(OUT,{recursive:true});
