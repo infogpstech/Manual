@@ -1547,3 +1547,5 @@
 
 
 | 2026-12-03 | modulos/modulo4.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-M4-MONITORING-01 | Cierre validado: responsive Chromium 63/63, navegación/teclado 105/105, axe 22 escaneos/0 violaciones; M4 sin incomplete. Pages SUCCESS. Se mantiene REVIEW global por iframe M7 y elemento incomplete M10; sin certificación integral ni Beta. |
+
+| 2026-12-03 | modulos/modulo2.html, modulos/modulo4.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-POWER-PERIPH-01 | Auditoría Parte VII 1–134: se identifican omisiones generales de buzzer/sensores y capacidad/selección de alimentación. Pinouts y datos por modelo quedan bloqueados sin fichas OEM. Respaldos M2/M4 creados; implementación pendiente. |

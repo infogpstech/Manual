@@ -89,3 +89,13 @@
 - Capturas M4 móvil y escritorio inspeccionadas sin overflow observado.
 - Limitación global: axe conserva REVIEW por iframe YouTube cross-origin en M7 y un incomplete M10 móvil; lector de pantalla y pruebas Beta real no ejecutados. No declarar WCAG integral ni Beta.
 - MAN-UX115 continúa abierta. Siguiente: completar cotejo de Parte VII 57–134 y continuar revisión de Partes VI/VII pendientes.
+
+
+## MAN-UX115-POWER-PERIPH-01 — criterios de alimentación y periféricos
+- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
+- Archivos: modulos/modulo2.html y modulos/modulo4.html.
+- Brechas confirmadas: ausencia de información general sobre buzzer y sensores de temperatura/nivel de combustible en M2; ausencia de criterio explícito para evitar fuentes de alimentación tomadas de sensores/circuitos críticos y verificar capacidad del circuito en M4.
+- Contenido permitido: descripción funcional y límites de compatibilidad/configuración; selección de fuente según documentación técnica del equipo y vehículo.
+- Contenido bloqueado: pinouts, colores, salida programable, compatibilidad de modelos, calibraciones o secuencias de conexión sin ficha OEM exacta. No importar reglas de ocultamiento/confidencialidad del micrófono de Parte VII 6–16.
+- Respaldos M2/M4: d1c61890d32d340c7894edc1d0590d63b52617bb / 05f9b280b73493a714e48b52605eabcffcd28623.
+- Próximo: implementar 2.3.5–2.3.6 y criterio de alimentación en M4 4.1; Code Review y QA.

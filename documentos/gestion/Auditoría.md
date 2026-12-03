@@ -5052,3 +5052,16 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Inspección visual: capturas M4 móvil y escritorio revisadas; la subsección 4.4.6 se integra al flujo de calidad sin overflow observado.
 - Pages build/deploy run 47096599254: SUCCESS.
 - Resultado: MAN-UX115-M4-MONITORING-01 COMPLETADA. MAN-UX115 global permanece EN CURSO.
+
+
+### MAN-UX115-POWER-PERIPH-01 — auditoría de Parte VII 1–134
+- Fuente: artefacto Word→HTML 15683977547; bloques 1–56 y 57–134.
+- M2 ya cubre botón de pánico, antena GPS externa, servicio de micrófono y parlante (2.3.1–2.3.4). No se importan ubicaciones/ocultamiento ni reglas de confidencialidad del micrófono desde bloques 6–16, porque las normas vigentes limitan su comunicación al titular/contratante.
+- M2 no contiene una explicación general de buzzer/zumbador ni de sensores de temperatura y nivel de combustible (bloques 40–56). Los pinouts, colores, salidas, modelos compatibles y configuraciones concretas de buzzer/sensores quedan BLOQUEADOS sin ficha OEM exacta; sí es válida una descripción general y advertencia de compatibilidad.
+- M2 ya contiene pautas de instalación de antena externa, micrófono y parlante; no duplicar ni importar pinouts del parlante (bloques 21–31).
+- M4 4.1 ya describe ensamble y líneas principales de alimentación, pero no expresa con claridad que no deben usarse líneas de sensores/circuitos críticos como fuente ni exige comprobar la capacidad del circuito para la carga del GPS y accesorios (bloques 70–71).
+- Bloques 57–68 y 72–106: cobertura en M4/M7/M9 para identificación, protección del cableado, fijación, antena y aptitud de vehículos especiales. No duplicar.
+- Bloques 107–123: M2 cubre accesorios principales; M7/M9 cubren relés, circuitos críticos y suspensión por falta de método validado. No importar secuencias o pinouts.
+- Bloques 124–134: M9 cubre vehículos no convencionales; M4 4.4.1 y 4.4.6 cubren pruebas manuales y validación con monitoreo. La verificación de accesorios se realiza solo si están instalados y admitidos.
+- Decisión: implementar contenido general sin pinouts/modelos en M2 2.3.5–2.3.6 y una advertencia de selección de alimentación en M4 4.1. No modificar procesos de batería ni introducir métodos de corte.
+- Respaldos exactos: M2 blob d1c61890d32d340c7894edc1d0590d63b52617bb; M4 blob 05f9b280b73493a714e48b52605eabcffcd28623.

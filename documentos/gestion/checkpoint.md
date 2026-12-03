@@ -1,13 +1,5 @@
 
 
-### MAN-CP-MAN-UX112-113-COMPLETE
-- Fecha: 2026-12-03. HEAD validado: `3ca871c1249e4598f36933057c67a7ce13ccb30c`.
-- Run 47021804830 SUCCESS: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
-- MAN-UX112 cerrada: iconos Lock/Unlock transparentes sin fondo/padding/radio CSS.
-- MAN-UX113 cerrada: anterior/siguiente/volver al inicio en diez módulos; M5→M6→M5 probado; M1/M10 sin enlaces de extremo inválidos.
-- Capturas M3 390px y 1366px inspeccionadas. MAN-UX110/111 continúan en curso para revisión de otras imágenes/procedimientos.
-- MAN-UX114/117 inician segunda ronda de tipografía/títulos; QA pendiente.
-
 ### MAN-CP-MAN-UX114-117-SECOND-PASS
 - Fecha: 2026-12-03. HEAD previo al registro: `23d1ce44c1f85d150c787a923952b2a81f7bc419`.
 - MAN-UX112 y MAN-UX113 cerradas según run 47021804830: 63/63 visual, 105/105 navegación, axe 22 escaneos/0 violaciones, Pages SUCCESS.
@@ -230,3 +222,13 @@
 - Capturas M4 móvil/escritorio inspeccionadas sin overflow.
 - Reporte axe global REVIEW por iframe cross-origin M7 y un incomplete M10 móvil; lector de pantalla y Beta no ejecutados.
 - MAN-UX115 global sigue EN CURSO. Siguiente: cotejar Parte VII 57–134, luego candidatos restantes VI/VII y otras partes.
+
+### MAN-CP-MAN-UX115-POWER-PERIPH-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio: f4f9349924c43782aeaabce01394ef94d48b0bfb.
+- MAN-UX115-M4-MONITORING-01 está completada y probada (QA run 47096601308).
+- Nueva tarea: MAN-UX115-POWER-PERIPH-01, revisión Parte VII 1–134.
+- Hallazgos: falta descripción general de buzzer/sensores de temperatura y combustible en M2; M4 no explicita selección de fuente sin sensores/circuitos críticos ni capacidad suficiente del circuito.
+- Respaldos M2/M4: d1c61890d32d340c7894edc1d0590d63b52617bb / 05f9b280b73493a714e48b52605eabcffcd28623.
+- Implementar solo contenido general y verificable. Pinouts, colores, compatibilidad/modelos y configuraciones concretas permanecen bloqueados sin documentación OEM exacta. No importar reglas de micrófono 6–16 ni cambiar proceso de batería.
+- Próximo: editar M2 2.3.5–2.3.6 y M4 4.1; ejecutar Code Review y QA.

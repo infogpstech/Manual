@@ -187,3 +187,12 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Pages build/deploy 47096599254 SUCCESS.
 - Capturas M4 productivo 390/1366 inspeccionadas; sin overflow observado.
 - Tarea atómica cerrada. La revisión global de accesibilidad permanece REVIEW por incomplete ajenos al cambio (iframes M7 y M10 móvil) y no sustituye lector de pantalla ni Beta.
+
+
+## MAN-UX115-POWER-PERIPH-01 — alimentación y periféricos no documentados (2026-12-03)
+- Estado: auditoría completada; implementación aprobada.
+- M2: añadir 2.3.5 Buzzer y 2.3.6 Sensores de temperatura/nivel de combustible. Explicación funcional general; exigir verificación de compatibilidad de unidad, periférico, interfaz y configuración mediante documentación oficial. Sin pines, colores, voltajes, asignaciones ni compatibilidad por modelo no verificada.
+- M4: añadir criterio de alimentación en 4.1: no tomar energía de líneas de sensores/circuitos críticos y comprobar capacidad del circuito para consumo del GPS y accesorios según documentación técnica.
+- Límites: no importar bloques 6–16 de micrófono (ocultamiento/confidencialidad), pinouts del parlante/buzzer/sensores ni métodos de corte. No recomendar desconectar batería.
+- Respaldos: M2 d1c61890d32d340c7894edc1d0590d63b52617bb; M4 05f9b280b73493a714e48b52605eabcffcd28623.
+- QA: diff acotado, revisión editorial/técnica, Chromium responsive, navegación/teclado, axe-core y Pages.
