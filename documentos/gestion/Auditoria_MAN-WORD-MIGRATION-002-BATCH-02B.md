@@ -22,3 +22,7 @@ Añadir una sola frase en el bloque «Uso correcto» de Pelacables, después de 
 - Respaldo exacto previo de `modulos/modulo5.html`: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
 - Se añadió una sola viñeta al bloque «Uso correcto», inmediatamente después de la comprobación de filamentos dañados. No se modificaron las demás líneas de M5.
 - QA y revisión automatizada pendientes.
+
+
+## QA
+- Run `47197732692`, commit probado `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`: responsive, navegación/teclado y axe-core PASS; 69/69 ejecuciones, cero incidencias.

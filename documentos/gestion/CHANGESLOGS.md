@@ -1812,3 +1812,9 @@
 - Fuente: Parte II Word, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - Respaldo M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
 - QA pendiente.
+
+
+## 2026-12-03 — QA consolidado MAN-QA-RESPONSIVE-M3-M11-001
+- Run `47197732692`, commit probado `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`: 69/69 PASS.
+- Responsive Chromium, navegación/teclado y axe-core WCAG: SUCCESS.
+- Incluye M3 lote 2A y M5 lote 2B. El lote 2C se añadió después y requiere nuevo QA.

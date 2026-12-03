@@ -19,3 +19,7 @@ M3 ya incluía una lista resumida de preparación: GPS, datos de orden, herramie
 
 ## Alcance de implementación propuesto
 Sustituir el párrafo condensado por una instrucción breve y una lista HTML semántica con los ocho grupos de elementos. No cambiar el resto del módulo, imágenes, CSS ni JavaScript.
+
+
+## QA
+- Run `47197732692`, commit probado `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`: responsive, navegación/teclado y axe-core PASS; 69/69 ejecuciones, cero incidencias.

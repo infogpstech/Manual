@@ -6178,3 +6178,21 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 - Se conserva la transición entre «Diferenciación de Usos» y «GPS vs. Rastreador», las definiciones IMEI/ICCID y las menciones generales de M6/M10.
 - Diff local: solo rango auditado; no se modifican CSS, JS ni otros módulos.
 - Próximo: búsqueda global M1–M10, Code Review y QA Pages/responsive. main intacta.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para mantener 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-ALIGNMENT-001-AUDIT-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD auditado: 77b3320e5c31fe84950c327c3a074159463a5ec0; tree: a5576d57fc380c6facc385b50341117e97d2227b. main observada: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin modificaciones).
+- MAN-EDITORIAL-GPS-COMMANDS-001: M1–M10 sin comandos SMS/AT; run 47135012339: navigation 115/115, responsive 67/67, axe 22 scans/0 violations; Pages 47135007485 SUCCESS.
+- Auditoría y respaldos: M3 blob e445333b34cfc45a1f748b9c9d60444e18684ef9; CSS blob a7076183714c802902c3f299ed63e776a26b400f; QA script blob 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2.
+- MAN-IMG-SIZE-ALIGN-001: inventario nativo y divergencia CSS registrados; se unificarán límites visuales, sin rasterizar.
+- MAN-IMG-FORM-REPLACE-001: comparación visual confirma duplicidad PNG/WebP; conservar WebP canónico, retirar presentación repetida, preservar PNG hasta búsqueda ampliada de consumidores.
+- MAN-IMG-HEIGHT-001: CSS ya iguala las tres imágenes a 120px desktop/100px móvil; falta test calculado.
+- MAN-REMOTE-ICON-COPY-001: frase redundante localizada en M3; M4/M7 no se modifican.
+- MAN-IMG-PAIR-001: pareja 21/22 sin wrapper; plan de fila única y scroll interno móvil accesible.
+- Plan: documentos/gestion/Plan_implementacion_MAN-UX-ALIGNMENT-001.md. Auditoría: documentos/gestion/Auditoria_MAN-IMG-ALIGNMENT-001.md.
+- Próximo: commit documental de auditoría; luego implementación atómica por tarea con respaldo, diff, Code Review y Chromium. main intacta.

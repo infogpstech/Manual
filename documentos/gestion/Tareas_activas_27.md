@@ -57,7 +57,7 @@ Fecha: 2026-12-03.
 
 
 ## MAN-WORD-MIGRATION-002 — lote 2A: preparación logística M3
-- **Estado:** implementado; QA automatizado pendiente.
+- **Estado:** PASS en QA automatizado (run 47197732692).
 - Auditoría: `documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-BATCH-02A.md`.
 - Fuente: `Manual Borrador_parte II.docx`, apartado «Preparación logística y materiales»; blob SHA verificado en HEAD y commit de extracción: `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - M3 §3.1.1 se amplía desde una lista condensada a una lista verificable: GPS según modelo, arnés, OT impresa/digital, herramientas limpias/operativas, consumibles, terminales de tierra, relé de cinco pines con arnés y pulsador de señal negativa SOS.
@@ -80,7 +80,7 @@ Fecha: 2026-12-03.
 
 
 ## MAN-WORD-MIGRATION-002 — lote 2B: conservación de filamentos en M5
-- **Estado:** IMPLEMENTADA; QA pendiente.
+- **Estado:** PASS en QA automatizado (run 47197732692).
 - Auditoría: `documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-BATCH-02B.md`; plan: `documentos/gestion/Plan_MAN-WORD-MIGRATION-002-BATCH-02B.md`.
 - Fuente: `Manual Borrador_parte II.docx`, apartado «Pela cable o desguarnizador»; SHA verificado `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - Hallazgo: M5 ya exige comprobar que los filamentos no estén dañados, pero no expresa el criterio fuente de conservar la mayor cantidad posible, especialmente en líneas de alimentación y tierra.
@@ -96,3 +96,12 @@ Fecha: 2026-12-03.
 - M5 «Navaja o cúter»: una viñeta nueva para evitar daños a líneas CAN, fibra óptica y cables coaxiales al cortar recubrimientos.
 - Respaldo M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
 - Sin procedimientos de intervención ni reparación. Pendiente Actions.
+
+
+### Resultados QA consolidados — run 47197732692
+- Commit probado: `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`.
+- Responsive Chromium: PASS, 69/69 ejecuciones, cero incidencias.
+- Navegación/teclado: PASS.
+- Axe-core WCAG: PASS.
+- Incluye lote 2A (preparación logística M3) y lote 2B (criterio de conservación de filamentos en M5).
+- El lote 2C (protección de CAN/fibra/coax al cortar) se incorporó después del commit probado; permanece pendiente de su propio Actions.

@@ -28,3 +28,9 @@ No modificar M3/M11 productivos, CSS, imágenes ni texto técnico. No tocar `mai
 - [x] Respaldar el script actualizado: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`.
 - [x] Aplicar filtro equivalente a ambos listeners; mantener fallos HTTP como bloqueantes.
 - [ ] Repetir Actions y revisar 69 ejecuciones y capturas.
+
+
+## Resultado de validación
+- Run `47197732692`: 69/69 ejecuciones PASS; responsive, navegación/teclado y axe-core SUCCESS.
+- Se confirma que los dos listeners adicionales de módulos y presentaciones aplican el filtro de aborto esperado del PDF. El listener de respuestas HTTP >=400 permanece activo.
+- La corrección de instrumentación queda validada para el commit probado. No afecta las modificaciones M5 lote 2C posteriores.

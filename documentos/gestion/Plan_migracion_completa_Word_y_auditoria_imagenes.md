@@ -91,3 +91,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Respaldar M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
 - [x] Añadir una viñeta para evitar dañar líneas CAN, fibra óptica y coaxial al cortar recubrimientos.
 - [ ] Code Review y QA automatizado.
+
+
+## Validación de lotes editoriales 2A y 2B — 2026-12-03
+- [x] Lote 2A M3: preparación logística, inventario verificable y condición de kit completo; QA PASS en run 47197732692.
+- [x] Lote 2B M5: conservación de filamentos en líneas de alimentación y tierra; QA PASS en run 47197732692.
+- [ ] Lote 2C M5: protección de líneas CAN, fibra óptica y coaxial al cortar; integrado después del commit probado, QA pendiente.

@@ -8,3 +8,8 @@
 6. Ejecutar QA responsive, navegación, axe y Pages; inspeccionar capturas.
 
 7. [ ] Revisar resultados de Actions y cerrar únicamente con PASS.
+
+
+## Resultado QA
+- Run `47197732692`, commit probado `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`: responsive, navegación/teclado y axe-core PASS. 69/69 ejecuciones sin incidencias.
+- La modificación 2B está incluida en el commit probado. Estado: PASS.
