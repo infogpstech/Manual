@@ -484,3 +484,12 @@
 - Code Review estático: PASS; py_compile y workflow de repetición pendientes.
 - Próximo: repetir run 47127959034 mediante push de corrección, revisar integradores restantes y ambos artefactos; registrar resultados. main intacta.
 
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-WORKFLOW-QA-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio: d70e60c21e0d7b2a116c487a54211d80886ae58c.
+- La corrección de idempotencia está en d70e60c21e0d7b2a116c487a54211d80886ae58c. El commit no disparó Actions porque scripts/integrar_infografia_m3.py no estaba incluido en on.push.paths.
+- Se añade el integrador a las rutas del workflow y a py_compile para que las correcciones futuras activen QA sintáctico y funcional.
+- Respaldo del workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
+- Próximo: push de la actualización documental/workflow, revisar Actions, extracción y ambos artefactos; comprobar cero commits duplicados. main intacta.
+

@@ -40,3 +40,10 @@ Base protegida: main (NO MODIFICAR).
 - Respaldo: blob 7665a85d91621a108dc42854449b86d27defd14b.
 - No se modifica HTML/CSS/assets productivos. Ejecutar py_compile y workflow por push; comprobar artefactos y demás integradores.
 
+
+### Activación de QA del integrador — 2026-12-03
+- La corrección del integrador se publicó en d70e60c, pero no activó el workflow porque ese script no estaba en on.push.paths.
+- Se incorpora scripts/integrar_infografia_m3.py al filtro de rutas y al comando py_compile del workflow.
+- Respaldo workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
+- QA por push pendiente: compilación del integrador, ejecución completa, artefactos y verificación de idempotencia.
+

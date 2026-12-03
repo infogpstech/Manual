@@ -45,3 +45,9 @@ HEAD auditado: effe125a93b40374bca900df3a5117b76b4bb845
 - La comparación inversa CSS retira todas y solo las reglas nuevas de esta ejecución y exige igualdad exacta con el CSS original.
 - No se cambian M3, CSS ni assets en esta corrección. Se conservan hashes de fuentes, comparaciones HTML, IDs, referencias, alt y validaciones WebP.
 - Code Review estático: PASS pendiente de py_compile y de la nueva ejecución GitHub Actions.
+
+## Cobertura del workflow para el integrador — 2026-12-03
+- La corrección del integrador no activó Actions al hacer push porque scripts/integrar_infografia_m3.py no estaba incluido en on.push.paths.
+- Se añade el script al filtro y a py_compile, manteniendo el resto de triggers y pasos.
+- Respaldo workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
+- Esta modificación documental/CI activa la nueva ejecución; verificar compilación, extracción, integradores posteriores y artefactos.

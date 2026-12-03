@@ -35,3 +35,6 @@ Los documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GP
 
 ## Corrección del integrador
 Se ajusta scripts/integrar_infografia_m3.py para reconocer la integración existente y validar una sola regla por selector, sin exigir igualdad textual de declaraciones CSS ya funcionales. En integración parcial, el script solo agrega reglas para selectores ausentes y la comparación inversa verifica que no existan cambios fuera de esas reglas. La rama productiva M3/CSS/assets permanece sin cambios. Validación pendiente: py_compile y ejecución completa de Actions.
+
+## Activación de QA por cambios del integrador
+El filtro on.push.paths incorpora scripts/integrar_infografia_m3.py y el paso de validación compila ese script junto con los extractores. Esto permite que una corrección futura del integrador active automáticamente el mismo flujo de extracción y validación. Respaldo workflow: blob 52476c81308b1f460aefac23f302eb1448edabe4.
