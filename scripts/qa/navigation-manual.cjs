@@ -17,8 +17,8 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
    const toc=await page.locator('#manual-toc .toc-group').count();
    const links=await page.locator('#manual-toc a[href]').count();
    const warnings=await page.locator('#manual-toc .toc-load-warning').count();
-   record('TOC carga 11 módulos '+width,toc===11,'grupos='+toc);
-   record('TOC enlaces generados '+width,links>=10,'enlaces='+links);
+   record('TOC carga 12 módulos '+width,toc===12,'grupos='+toc);
+   record('TOC enlaces generados '+width,links>=11,'enlaces='+links);
    record('TOC sin avisos de carga '+width,warnings===0,'avisos='+warnings);
    if(width<=850){
     const toggle=page.locator('#manual-nav-toggle');
@@ -75,7 +75,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await desktopReturnPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
   const desktopBefore=await desktopReturnPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),rect=sidebar?.getBoundingClientRect(),style=sidebar?getComputedStyle(sidebar):null,toc=document.querySelector('#manual-toc');return {display:style?.display||'',visibility:style?.visibility||'',ariaHidden:sidebar?.getAttribute('aria-hidden'),width:Math.round(rect?.width||0),groups:toc?.querySelectorAll('.toc-group').length||0,links:toc?.querySelectorAll('a[href]').length||0,busy:toc?.getAttribute('aria-busy')};});
   const sidebarInitiallyVisible=desktopBefore.display!=='none'&&desktopBefore.visibility!=='hidden'&&desktopBefore.width>0&&desktopBefore.ariaHidden!=='true';
-  record('Sidebar visible en índice desktop inicial',sidebarInitiallyVisible&&desktopBefore.groups===11&&desktopBefore.links>=10&&desktopBefore.busy==='false',JSON.stringify(desktopBefore));
+  record('Sidebar visible en índice desktop inicial',sidebarInitiallyVisible&&desktopBefore.groups===12&&desktopBefore.links>=11&&desktopBefore.busy==='false',JSON.stringify(desktopBefore));
   const desktopModuleLink=desktopReturnPage.locator('#manual-toc a[href*="modulo1.html#"]').first();
   await desktopModuleLink.click();
   await desktopReturnPage.waitForURL('**/modulos/modulo1.html#tema-m1-1',{timeout:15000});
@@ -87,7 +87,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await desktopReturnPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
   const desktopAfter=await desktopReturnPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),rect=sidebar?.getBoundingClientRect(),style=sidebar?getComputedStyle(sidebar):null,toc=document.querySelector('#manual-toc');return {path:location.pathname,display:style?.display||'',visibility:style?.visibility||'',ariaHidden:sidebar?.getAttribute('aria-hidden'),width:Math.round(rect?.width||0),groups:toc?.querySelectorAll('.toc-group').length||0,links:toc?.querySelectorAll('a[href]').length||0,busy:toc?.getAttribute('aria-busy'),pageWidth:document.documentElement.scrollWidth,viewport:innerWidth};});
   const sidebarVisibleAfterReturn=desktopAfter.display!=='none'&&desktopAfter.visibility!=='hidden'&&desktopAfter.width>0&&desktopAfter.ariaHidden!=='true';
-  record('Retorno desktop conserva sidebar y TOC',desktopAfter.path.endsWith('/index.html')&&sidebarVisibleAfterReturn&&desktopAfter.groups===11&&desktopAfter.links>=10&&desktopAfter.busy==='false'&&desktopAfter.pageWidth<=desktopAfter.viewport+1,JSON.stringify(desktopAfter));
+  record('Retorno desktop conserva sidebar y TOC',desktopAfter.path.endsWith('/index.html')&&sidebarVisibleAfterReturn&&desktopAfter.groups===12&&desktopAfter.links>=11&&desktopAfter.busy==='false'&&desktopAfter.pageWidth<=desktopAfter.viewport+1,JSON.stringify(desktopAfter));
   record('Retorno desktop sin excepciones JS',desktopReturnErrors.length===0,desktopReturnErrors.join(' | '));
   await desktopReturnPage.screenshot({path:path.join(OUT,'index-return-desktop-1366.png'),fullPage:true});
   await desktopReturnPage.close();
@@ -114,7 +114,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await zoomPage.close();
   const routePage=await browser.newPage({viewport:{width:390,height:844}});
   const routeErrors=[];routePage.on('pageerror',e=>routeErrors.push(e.message));
-  for(let number=1;number<=11;number++){
+  for(let number=1;number<=12;number++){
    const response=await routePage.goto('http://127.0.0.1:4173/modulos/modulo'+number+'.html#tema-m'+number+'-1',{waitUntil:'networkidle',timeout:60000});
    await routePage.waitForFunction(n=>{const b=document.querySelector('#tema-m'+n+'-1');return !!b&&b.getAttribute('aria-expanded')==='true';},number,{timeout:30000});
    const state=await routePage.evaluate(n=>{const b=document.querySelector('#tema-m'+n+'-1');const p=b?.nextElementSibling;return {button:!!b,expanded:b?.getAttribute('aria-expanded')==='true',panel:p?.style.display==='block',url:location.pathname+location.hash};},number);
@@ -123,12 +123,12 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
    const pagination=await routePage.evaluate(n=>{const nav=document.querySelector('.module-pagination'),prev=nav?.querySelector('.module-pagination__link--previous'),next=nav?.querySelector('.module-pagination__link--next'),top=nav?.querySelector('.module-pagination__link--top');return {inMain:nav?.parentElement?.tagName==='MAIN',outsideAccordion:!!nav&&!nav.closest('.panel'),previousText:prev?.textContent.trim()||'',previousHref:prev?.getAttribute('href')||'',nextText:next?.textContent.trim()||'',nextHref:next?.getAttribute('href')||'',topText:top?.textContent.trim()||'',topHref:top?.getAttribute('href')||'',oldControls:document.querySelectorAll('.back-to-top').length};},number);
    record('Navegación final M'+number+' dentro del contenido',pagination.inMain&&pagination.outsideAccordion);
    record('Anterior M'+number+' correcto',number===1?!pagination.previousHref:pagination.previousText==='Anterior'&&pagination.previousHref==='modulo'+(number-1)+'.html',JSON.stringify(pagination));
-   record('Siguiente M'+number+' correcto',number===11?!pagination.nextHref:pagination.nextText==='Siguiente'&&pagination.nextHref==='modulo'+(number+1)+'.html',JSON.stringify(pagination));
+   record('Siguiente M'+number+' correcto',number===12?!pagination.nextHref:pagination.nextText==='Siguiente'&&pagination.nextHref==='modulo'+(number+1)+'.html',JSON.stringify(pagination));
    record('Volver al inicio M'+number+' label corto',pagination.topText==='Volver al inicio'&&pagination.topHref==='#inicio-modulo');
    record('Controles antiguos retirados M'+number,pagination.oldControls===0,'restantes='+pagination.oldControls);
    await routePage.screenshot({path:path.join(OUT,'deep-link-m'+number+'-390.png'),fullPage:true});
   }
-  record('Sin excepciones JS en enlaces profundos M1–M11',routeErrors.length===0,routeErrors.join(' | '));
+  record('Sin excepciones JS en enlaces profundos M1–M12',routeErrors.length===0,routeErrors.join(' | '));
   await routePage.goto('http://127.0.0.1:4173/modulos/modulo5.html',{waitUntil:'networkidle',timeout:60000});
   await routePage.locator('.module-pagination__link--next').click();
   await routePage.waitForURL('**/modulos/modulo6.html',{timeout:15000});
