@@ -4709,3 +4709,16 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Warning icons: 34×34. Lock/unlock inline M3: 20×24, corregidos con selector específico `.img-container img.remote-control-icon` tras detectar cascada de `.img-container img`.
 - 0 discrepancias, overflow, imágenes rotas, alt ausentes, errores JS o fallos locales. Artefacto `qa-visual-manual-18`, ID `15675376137`.
 - Tareas MAN-UX108 y MAN-UX-IMG-HEIGHT-002 cerradas en el alcance medido.
+
+
+## MAN-UX109 — auditoría inicial de búsqueda en panel lateral (2026-12-02)
+
+- **Requisito:** barra de búsqueda en la parte superior del panel lateral, solicitada para el manual.
+- **Archivos revisados:** index.html, assets/js/navigation.js, assets/js/main.js, assets/css/style.css; inventario de módulos M1–M10 y estructura de navegación.
+- **Hallazgo A — ubicación:** index.html contiene #manual-sidebar; la introducción y el encabezado «Tabla de contenido» preceden a #manual-toc. No hay campo de búsqueda en la estructura observada.
+- **Hallazgo B — generación:** assets/js/navigation.js crea dinámicamente diez grupos y carga encabezados/acordeones mediante fetch/DOMParser; M3 también incorpora subtemas con data-toc-label.
+- **Hallazgo C — responsive:** assets/css/style.css muestra el panel como drawer fijo en móvil (≤850px) y como columna sticky en escritorio (≥851px). El control debe caber en ambos estados sin overflow.
+- **Hallazgo D — accesibilidad:** la navegación actual gestiona aria-expanded, aria-hidden, foco inicial/restauración, ciclo Tab y Escape. El nuevo control debe integrarse en el orden de foco y no romper el ciclo.
+- **Dependencias/riesgos:** carga asíncrona de los diez módulos, rutas relativas portada/módulo, deep links, expansión de acordeones, estado de carga/error del TOC y rendimiento en móvil.
+- **Estado:** auditoría inicial, no exhaustiva. No se modificó código. Antes de implementar se completará el análisis línea por línea de los diez módulos y se definirá búsqueda por título/tema frente a texto completo.
+- **Respaldo:** los blobs de origen están preservados en el historial del commit de inicio; respaldos específicos de código se registrarán antes de la fase de implementación.

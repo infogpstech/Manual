@@ -1449,3 +1449,5 @@
 
 
 | 2026-12-03 | assets/css/style.css, scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX108.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX108 / MAN-UX-IMG-HEIGHT-002 | Chromium PASS 63/63: imágenes estándar 260px, excepciones auto, warning icons 34×34 y lock/unlock M3 20×24 tras corrección de especificidad CSS. Tareas cerradas. |
+
+| 2026-12-02 | documentos/gestion/Tareas_activas_11.md, documentos/gestion/Plan_implementacion_UX109.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX109 | Se registra la nueva tarea de búsqueda en la parte superior del panel lateral; auditoría inicial y plan por fases documentados. Sin cambios de código. |

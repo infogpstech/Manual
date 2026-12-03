@@ -2848,3 +2848,13 @@
 - Run `47010605291` SUCCESS; 63/63 PASS. M1–M10 productivos 390/1366: imágenes estándar 260px; excepciones auto; warning icons 34×34; lock/unlock M3 20×24.
 - Corrección CSS específica `.img-container img.remote-control-icon` confirmada; 0 discrepancias, overflow, imágenes rotas, alt ausentes, JS errors o fallos locales.
 - Artefacto `15675376137`; MAN-UX108 y MAN-UX-IMG-HEIGHT-002 cerradas.
+
+
+### MAN-CP-MAN-UX109-SEARCH-START
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio verificado: 2017b0e688ca86d43aa6dcca0fbb5c24ddb3b997; tree: c193375b3a7131dd785ccc92a3271893cf0d2346.
+- Se registra MAN-UX109: barra de búsqueda en la parte superior del panel lateral de portada y módulos.
+- Auditoría inicial: #manual-sidebar y #manual-toc existentes; navigation.js genera dinámicamente los temas M1–M10; CSS usa drawer móvil y sidebar sticky de escritorio.
+- No se modifica código ni contenido técnico. La búsqueda por títulos/temas frente a texto completo queda por definir durante investigación.
+- Plan: documentos/gestion/Plan_implementacion_UX109.md; tarea: documentos/gestion/Tareas_activas_11.md.
+- Siguiente: investigación, auditoría detallada de módulos y diseño verificable antes de implementar.
