@@ -1531,3 +1531,6 @@
 | 2026-12-03 | documentos/gestion/Auditoría.md | MAN-UX115 | Cotejados bloques 368–660 de Parte VII: desinstalación/reactivación, diagnóstico GPS, fusibles/relés, accesorios, reclamos, ignición y botón de pánico. Bloqueada la inversión genérica de conexiones del relé; sin cambios productivos. |
 | 2026-12-03 | documentos/gestion/Plan_implementacion_UX115.md | MAN-UX115 | Añadidos resultados del cotejo temático con M6/M8 y decisiones de no duplicar ni importar procedimientos/pinouts no verificados. |
 | 2026-12-03 | documentos/gestion/checkpoint.md | MAN-UX115 | Registrado avance de Parte VII 368–660 y distinción entre desconexión del GPS y desconexión de batería. |
+
+| 2026-12-03 | modulos/modulo6.html | MAN-UX115-M6-POSTCHECK-01 | Cambio previsto en sección 6.6 para concretar la verificación posterior de circuitos/funciones realmente intervenidos; respaldo previo blob `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`. |
+| 2026-12-03 | documentos/gestion/Auditoría.md | MAN-UX115 | Registrado hallazgo implementable de M6 con evidencia de Parte VII bloques 421–430, alcance y restricciones. |
