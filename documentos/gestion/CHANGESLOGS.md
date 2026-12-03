@@ -1904,3 +1904,6 @@
 
 
 | 2026-12-03 | scripts/integrar_infografia_m3.py, documentos/gestion/Auditoria_MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-EXTRACTOR-CSS-SELECTORS-001 | Se corrige el conteo de selectores CSS para distinguir la regla base y su override móvil legítimo; el bloqueo anterior detuvo el run 48 tras extraer correctamente las fuentes. Validación completa pendiente. |
+
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-MODULE-JC371-NAV-001.md, documentos/gestion/Plan_implementacion_MAN-UX-MODULE-JC371-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-MODULE-JC371-001 | Se auditan dependencias para publicar M12: navegación, TOC, búsqueda, paginación, QA responsive/navegación/accesibilidad, README y Beta. Se mantiene la ubicación de montaje como pendiente de validación técnica. |

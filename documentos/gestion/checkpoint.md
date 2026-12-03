@@ -295,3 +295,10 @@
 - Respaldo exacto previo del integrador: 4c5921ef2f61a2250dfcf77925a891fc3fa5f700.
 - Se ajusta el control para aceptar 0 o 2 apariciones (base + responsive) y bloquear otros conteos; se conservan validaciones de diff, hashes, HTML y CSS.
 - Repetir workflow completo y confirmar ejecución del integrador ST-907.
+
+
+## MAN-CP-MAN-MODULE-JC371-NAV-001 — dependencias M12
+- Auditoría de navegación: assets/js/navigation.js fija 11 módulos en paginación y TOC; QA visual, navegación y accesibilidad también limitan sus recorridos a M1–M11.
+- La aserción visual M11 todavía espera los dos iframes PDF; debe cambiar a dos imágenes estáticas y ausencia de visor/enlaces.
+- README.txt y Beta también declaran once módulos. Se actualizarán junto con M12 para no publicar un módulo huérfano.
+- Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-NAV-001.md; plan M12 actualizado.

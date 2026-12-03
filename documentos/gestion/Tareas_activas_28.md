@@ -38,3 +38,10 @@ Fecha: 2026-12-03.
 - Integrador respaldado: blob 4c5921ef2f61a2250dfcf77925a891fc3fa5f700.
 - Corrección: aceptar solo los dos contextos conocidos (regla base y @media) o cero; bloquear cualquier otro conteo. Se mantienen comparaciones inversas y controles restantes.
 - Pendiente: repetir Actions y verificar que llegue al paso de reemplazo PDF ST-907.
+
+
+### MAN-MODULE-JC371-001 — dependencias de navegación y QA
+- Auditoría MAN-MODULE-JC371-NAV-001 completada.
+- M12 requiere modificar navegación.js (TOC y paginación), los tres scripts QA, README.txt y Pruebas_Beta_Manual.md; no basta con crear modulo12.html.
+- M11 QA debe validar dos imágenes estáticas y cero visor/enlace PDF.
+- La ubicación final de montaje JC371 permanece sin confirmar; no bloqueará la integración de los apartados no ambiguos.

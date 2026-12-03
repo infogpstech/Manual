@@ -37,3 +37,14 @@ image2, image6, image8, image10, image13, image14, image15, image16, image17/ima
 - Revisión de conexiones, advertencias y pruebas.
 - No duplicar procedimiento general M1.
 - HTML/IDs, alt, enlaces, navegación, responsive 390 px/escritorio, teclado, axe y Pages.
+
+
+## Dependencias obligatorias de publicación M12 — 2026-12-03
+- Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-NAV-001.md.
+- La navegación tiene dos límites fijos en assets/js/navigation.js: paginación currentModule < 11 y carga de TOC length 11. Ambos deben pasar a 12 cuando se publique M12.
+- QA visual: ampliar bucle M1–M11 y reemplazar la aserción de iframes M11 por verificación de dos imágenes estáticas y cero visor/enlace PDF.
+- QA navegación: 11 grupos, 11 rutas y condición M11 terminal; ampliar a 12, probar M11→M12 y M12 terminal.
+- QA accesibilidad: ampliar objetivos de 11 a 12 módulos.
+- Actualizar README.txt y Pruebas_Beta_Manual.md a doce módulos.
+- No crear M12 aislado del TOC/búsqueda/paginación/QA; publicar módulo, assets y dependencias en lote coherente.
+- Mantener bloqueada solo la afirmación de ubicación final JC371 hasta validación técnica; continuar el resto del contenido.
