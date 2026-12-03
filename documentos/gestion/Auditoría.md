@@ -4531,3 +4531,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Comparación inversa exacta: M8 añade solo clase a la lista inicial; CSS amplía las tres reglas existentes para compartir estilo entre M8/M9; mockup reemplaza lista resumida de cinco pasos por los seis pasos exactos de producción y aplica estilo. El resto del mockup y la lista de reclamos permanecen intactos.
 - Pruebas: 6 pasos en producción y mockup; 0 IDs duplicados; div balance M8 0; CSS braces balance 0; viewport y media query móvil presentes. Code Review estático: 0 blocking / 0 non-blocking.
 - Sin cambios en tabla de fallas, reclamos, contenido técnico, relés, conexiones o assets. QA navegador real pendiente.
+
+
+### Regresión estática global posterior a UX096-A — 2026-12-02
+- M1–M10: div de apertura/cierre balanceados en los diez módulos; IDs duplicados 0 en todos; imágenes sin atributo alt 0 en todos.
+- Conteos de imágenes: M1 1, M2 18, M3 34, M4 16, M5 32, M6 2, M7 11, M8 1, M9 1, M10 0.
+- Revisión focalizada: EPC_CHECK en M3 = 1; lock/unlock en M7 = 1/1; referencia al WebP compuesto = 0; lista diagnostic-flow M8 = 6 pasos; feasibility-flow M9 = 5 pasos; CSS braces balance = 0 y selector compartido definido una vez.
+- Resultado: PASS estático dentro del alcance descrito. No se ejecutó validador HTML5 completo ni QA visual de navegador.
