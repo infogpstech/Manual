@@ -2458,3 +2458,8 @@
 ### MAN-CP-MAN-SRC-CONTENT-009-LOCK-IMAGE
 - Matriz II–VI actualizada: la huella repetida de la hoja de candados se identifica como extracción errónea; no debe reutilizarse como imagen compuesta.
 - Commit de matriz: `00eae139cf84ebad342e6457cab47328e3701441`.
+
+
+### MAN-CP-MAN-SRC-CONTENT-009-LOCK-RECONCILE
+- Tarea de cobertura de medios reconciliada: la hoja de candados se descarta como extracción errónea; los iconos individuales son los recursos válidos.
+- Commit: `db074d0eaa61e1bb432d8d6515ec19b0c3dbdf64`.
