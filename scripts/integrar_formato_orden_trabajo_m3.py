@@ -19,12 +19,16 @@ class Audit(HTMLParser):
         self.images = []
         self.links = []
         self.container_depth = 0
+        self.div_stack = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         classes = attrs.get("class", "").split()
-        if tag == "div" and "img-formato-orden-trabajo" in classes:
-            self.container_depth += 1
+        if tag == "div":
+            is_target_container = bool({"img-formato-orden-trabajo", "img-formulario-orden"} & set(classes))
+            self.div_stack.append(is_target_container)
+            if is_target_container:
+                self.container_depth += 1
         if attrs.get("id"):
             self.ids.append(attrs["id"])
         if tag == "img" and attrs.get("src") == SRC:
@@ -33,8 +37,10 @@ class Audit(HTMLParser):
             self.links.append(attrs)
 
     def handle_endtag(self, tag):
-        if tag == "div" and self.container_depth:
-            self.container_depth -= 1
+        if tag == "div" and self.div_stack:
+            was_target_container = self.div_stack.pop()
+            if was_target_container:
+                self.container_depth -= 1
 
 for filename in ("image12.png", "image13.png"):
     source = SOURCE / filename
@@ -75,7 +81,7 @@ if len(audit.links) != 1:
 link = audit.links[0]
 if link.get("target") != "_blank" or "noopener" not in link.get("rel", "").split() or "noreferrer" not in link.get("rel", "").split():
     raise SystemExit("BLOCKING: enlace ampliado sin atributos seguros")
-if ".img-container.img-formato-orden-trabajo img" not in css:
+if ".img-container.img-formato-orden-trabajo img" not in css and ".img-container.img-formulario-orden img" not in css:
     raise SystemExit("BLOCKING: falta regla CSS de presentación del formulario")
 if css.count("{") != css.count("}"):
     raise SystemExit("BLOCKING: llaves CSS desbalanceadas")

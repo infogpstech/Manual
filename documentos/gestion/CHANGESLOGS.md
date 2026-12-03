@@ -1907,3 +1907,6 @@
 
 
 | 2026-12-03 | documentos/gestion/Auditoria_MAN-MODULE-JC371-NAV-001.md, documentos/gestion/Plan_implementacion_MAN-UX-MODULE-JC371-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-MODULE-JC371-001 | Se auditan dependencias para publicar M12: navegación, TOC, búsqueda, paginación, QA responsive/navegación/accesibilidad, README y Beta. Se mantiene la ubicación de montaje como pendiente de validación técnica. |
+
+
+| 2026-12-03 | scripts/integrar_formato_orden_trabajo_m3.py, documentos/gestion/Auditoria_MAN-SOURCE-FORM-SEMANTIC-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-FORM-SEMANTIC-001 | Se corrige el auditor del formulario M3 para reconocer sus dos clases válidas de contenedor y manejar divs anidados sin falsos bloqueos. Rerun pendiente. |

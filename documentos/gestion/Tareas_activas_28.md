@@ -45,3 +45,12 @@ Fecha: 2026-12-03.
 - M12 requiere modificar navegación.js (TOC y paginación), los tres scripts QA, README.txt y Pruebas_Beta_Manual.md; no basta con crear modulo12.html.
 - M11 QA debe validar dos imágenes estáticas y cero visor/enlace PDF.
 - La ubicación final de montaje JC371 permanece sin confirmar; no bloqueará la integración de los apartados no ambiguos.
+
+
+### MAN-SOURCE-FORM-SEMANTIC-001 — bloqueo y corrección del formulario M3
+- **Estado:** corrección aplicada; rerun pendiente.
+- Run 47208977504: extracción y M3 infografías previas PASS; falla por auditoría semántica de contenedor del formulario.
+- Hallazgo: HTML usa img-container img-formulario-orden, pero el integrador solo aceptaba img-formato-orden-trabajo y cerraba el contenedor en divs anidados.
+- Integrador respaldado: blob 501033d531ef4a4e945fde45db232fd0c8377f7a.
+- Corrección: reconocer ambas clases válidas, rastrear pila de divs y aceptar regla CSS equivalente; mantener las validaciones restantes.
+- Pendiente: repetir Actions y verificar siguiente etapa.

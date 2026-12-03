@@ -302,3 +302,11 @@
 - La aserción visual M11 todavía espera los dos iframes PDF; debe cambiar a dos imágenes estáticas y ausencia de visor/enlaces.
 - README.txt y Beta también declaran once módulos. Se actualizarán junto con M12 para no publicar un módulo huérfano.
 - Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-NAV-001.md; plan M12 actualizado.
+
+
+## MAN-CP-MAN-SOURCE-FORM-SEMANTIC-001 — corrección del integrador de formulario M3
+- Run 47208977504: extracción completa y los integradores M3 previos pasaron; falla el integrador del formulario porque solo reconoce img-formato-orden-trabajo, mientras M3 usa img-formulario-orden.
+- M3 confirma que imagen y enlace ampliado están dentro de div.img-container.img-formulario-orden. El parser también cerraba el contenedor ante cualquier div anidado.
+- Respaldo exacto del integrador: 501033d531ef4a4e945fde45db232fd0c8377f7a.
+- Se actualiza el parser para aceptar ambas clases, usar pila de divs y validar el selector CSS correspondiente. Se mantienen las demás comprobaciones.
+- Repetir workflow completo y continuar con el integrador siguiente.
