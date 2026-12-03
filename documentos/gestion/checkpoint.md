@@ -459,3 +459,10 @@
 - La ejecución 47219645135 terminó SUCCESS, pero la verificación posterior en GitHub encontró que M4 y los dos medios no estaban en el árbol remoto; el script informó que no había cambios staged aunque el archivo local sí contenía la sección.
 - Se corrigió el integrador para detectar por título, limpiar flags assume-unchanged/skip-worktree y usar `git add -f` explícito. Fix: `681592c278d38ebdf71768f413b2c161ee0e0abf`.
 - Se dispara una nueva extracción para confirmar que M4, sus dos imágenes y la auditoría quedan realmente publicados. No marcar como completado hasta verificar el árbol remoto.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-PARTE-IV-MOTO — verificación de publicación
+- M12 se verificó en remoto: 29 figuras y sección «Consideraciones finales» recuperada del PDF. SHA de `modulos/modulo12.html`: `81cb92a3ed48df2bd7a6f7765805296e1b10a383`.
+- En run 47219645135 el paso M4 informó sección local, pero la verificación remota encontró M4 sin sección ni medios. El commit de M12 sí quedó publicado en el HEAD `0cf6e44ef89d5fb07cf6292b3e1f37a32310b0fa`.
+- Se corrigió el script M4 para limpiar flags de índice y usar `git add -f` explícito. Se lanza un nuevo run desde el HEAD actual, sin otras ejecuciones de extracción concurrentes.
+- No marcar parte IV como completada hasta verificar remotamente M4, las dos imágenes y la auditoría.

@@ -210,3 +210,9 @@ Fecha: 2026-12-03.
 - Run 47219645135 reportó SUCCESS, pero la comprobación del repositorio remoto no encontró M4 ni los medios; se detectó un problema de staging/publicación.
 - Se añade limpieza de flags y `git add -f` explícito en `681592c278d38ebdf71768f413b2c161ee0e0abf`.
 - Pendiente: repetir extracción y verificar `modulo4.html`, dos WebP y auditoría en el árbol remoto.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, verificación final
+- M12 confirmado en remoto con 29 figuras y contenido de PDF p.15.
+- Parte IV motocicletas todavía no publicada: M4 remoto no contenía la sección ni los medios tras el run anterior.
+- Integrador corregido con `git update-index` y `git add -f`; pendiente nuevo run y verificación de archivos remotos.

@@ -1988,3 +1988,6 @@
 
 
 | 2026-12-03 | scripts/integrar_parte_iv_motocicletas.py, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se corrige el staging forzado de M4 y los medios; la publicación real se mantiene pendiente de verificación remota. |
+
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se registra que M12 está publicado y que la sección de motocicletas aún no; se dispara una verificación limpia del integrador M4 con staging forzado. |
