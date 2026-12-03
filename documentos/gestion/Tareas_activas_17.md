@@ -28,3 +28,9 @@ Rama base protegida: `main` (NO MODIFICAR).
 - No hay violaciones axe. Los incomplete de M8/M10 móvil no se eliminan del informe: se documenta que axe no puede resolver el fondo en las celdas recortadas, mientras el cálculo explícito confirma el contraste.
 - M7 conserva cuatro iframes cross-origin con title; requieren revisión del contenido externo fuera del alcance del origen.
 - MAN-UX114/117 global continúa abierta para cierre de inspección visual de M1–M10.
+
+
+### Hallazgo visual confirmado en tablas móviles M8/M10
+- Las capturas de producción Chromium 47109886548 muestran scroll horizontal correcto, pero sin pista visual para indicar al usuario que puede deslizar.
+- Se inicia ajuste de UX: pista textual bajo ambas tablas, visible solo en móvil, replicada en mockups.
+- QA comprobará visibilidad en 390 px y ocultamiento en 1366 px. No se altera el patrón accesible ni el contenido.

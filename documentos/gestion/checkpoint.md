@@ -1,13 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-M6-QA-PASS-PART-VII-135-366
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- QA run `47093600136`, commit probado `0879c8a3c19cb8ac373193345faf5a4a3e422479`: SUCCESS. Responsive Chromium, navegación/teclado y axe-core WCAG completados.
-- Parte VII bloques 135–366 revisados: cobertura M4/M5/M6 para tendido y protección del arnés, conectores sin tensión, reinstalación de paneles, limpieza y checklist. No duplicar.
-- No importar pruebas incandescentes, asignaciones de colores/pines ni comandos de bloqueo/apagado remoto sin documentación OEM exacta y procedimiento autorizado.
-- M6 6.6 queda verificado. MAN-UX115 continúa abierta; pendientes bloques de documentación/monitoreo 203–227, rangos restantes de VI/VII y las demás partes.
-- Rama de trabajo HEAD documental verificado después de registrar los resultados; `main` no se modificó.
-
 ### MAN-CP-MAN-UX115-M4-MONITORING-START
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - HEAD verificado al inicio: `ad152f5668f1a3a9fd065d48b3d72336ad4c8f0e`.
@@ -279,3 +271,12 @@
 - M7: cuatro iframes externos con title, axe incomplete por contenido cross-origin no inspeccionable desde el origen.
 - No se modificó HTML/CSS productivo.
 - Subtarea de contraste completada; MAN-UX114/117 global sigue abierta para revisión visual final y cualquier incidencia confirmada.
+
+### MAN-CP-MAN-UX114-117-TABLE-SCROLL-HINT-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 3d5d785de78ced916a1e430dbb25c0a8b2bafccf.
+- Capturas Chromium M8/M10 móvil: las tablas se desplazan y son accesibles, pero las columnas fuera de pantalla no muestran indicación visual.
+- Respaldos: M8 518916cbf7e0ee4b8055567840078125fd144e08; M10 345b86c17f943a246e343353aeeb63ba993d48ef; CSS 1fe6bfe51447f74a161fc38da9efc627e6fd5167; mockup M8 3a90a0c2bc580c8eb4ddbc8700e68853005e9623; mockup M10 565a2dcfab9461707e58200db3c712ce3e49d6db; QA 00bf4b7eea40aa27871f4027d097c1cd4b8cddb0.
+- Se añade texto de ayuda debajo de ambas tablas en producción y mockups, visible solo en móvil; QA valida 390/1366.
+- No se cambia contenido, ancho, scroll, contraste ni navegación por teclado.
+- Ejecutar QA Chromium y revisar capturas.

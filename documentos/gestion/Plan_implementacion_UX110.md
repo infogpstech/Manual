@@ -224,3 +224,9 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Se conserva el estado incomplete axe móvil por clipping horizontal, con evidencia de contraste suficiente; no se cambia el wrapper accesible.
 - M7 mantiene cuatro iframes externos titulados no auditables cross-origin.
 - La revisión global MAN-UX114/117 sigue en curso.
+
+
+## MAN-UX114/117 — descubribilidad de tablas en móvil
+- M8 8.1.2 y M10 10.5 conservan scroll horizontal, pero no indican que se puede deslizar.
+- Añadir pista textual debajo de las tablas en producción y mockups, solo hasta 700 px.
+- Validar Chromium a 390/1366; conservar tabla desplazable y foco accesible.

@@ -5514,3 +5514,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Code Review manual sin blocking; HTML estructural balanceado.
 - QA run `47093600136` pendiente al momento del checkpoint.
 - Próximo: completar QA; corregir si falla. Continuar implementación de otras omisiones validadas y no cerrar MAN-UX115.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-M6-QA-PASS-PART-VII-135-366
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- QA run `47093600136`, commit probado `0879c8a3c19cb8ac373193345faf5a4a3e422479`: SUCCESS. Responsive Chromium, navegación/teclado y axe-core WCAG completados.
+- Parte VII bloques 135–366 revisados: cobertura M4/M5/M6 para tendido y protección del arnés, conectores sin tensión, reinstalación de paneles, limpieza y checklist. No duplicar.
+- No importar pruebas incandescentes, asignaciones de colores/pines ni comandos de bloqueo/apagado remoto sin documentación OEM exacta y procedimiento autorizado.
+- M6 6.6 queda verificado. MAN-UX115 continúa abierta; pendientes bloques de documentación/monitoreo 203–227, rangos restantes de VI/VII y las demás partes.
+- Rama de trabajo HEAD documental verificado después de registrar los resultados; `main` no se modificó.

@@ -283,3 +283,8 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 /* MAN-UX117 — los pasos compactos se leen mejor alineados a la izquierda */
 .feasibility-flow li,.diagnostic-flow li{text-align:left;hyphens:auto}
+
+
+/* MAN-UX114/117 — indicar tablas desplazables en móvil */
+.table-scroll-hint{display:none;margin:6px 0 0;color:var(--muted);font-size:.78rem;line-height:1.4;text-align:right}
+@media(max-width:700px){.table-scroll-hint{display:block}}

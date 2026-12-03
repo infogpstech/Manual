@@ -5256,3 +5256,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - El incomplete axe móvil se conserva por el recorte horizontal que impide al algoritmo determinar el fondo; la verificación computada independiente confirma que no hay problema de contraste.
 - Los cuatro iframes de M7 incluyen title, pero el contenido externo no puede inspeccionarse desde el origen del manual.
 - No se modificó HTML/CSS ni se deshabilitó el scroll accesible.
+
+
+### MAN-UX114/117-TABLE-SCROLL-HINT — indicación de desplazamiento en tablas móviles
+- Capturas Chromium M8/M10 a 390 px muestran scroll horizontal correcto, pero la segunda columna aparece parcialmente recortada sin instrucción visible para deslizar.
+- Se añade una indicación breve debajo de la tabla: «Desliza horizontalmente para ver todas las columnas.»
+- Se replica en mockups M8/M10 y se amplía QA Chromium para comprobar visibilidad a 390 px y ocultamiento a 1366 px.
+- No se cambia contenido, min-width, colores, contraste, wrappers ni accesibilidad de teclado.
+- Respaldos exactos registrados en checkpoint MAN-CP-MAN-UX114-117-TABLE-SCROLL-HINT-START.
+- QA pendiente.
