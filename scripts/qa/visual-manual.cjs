@@ -76,7 +76,7 @@ const results=[]; const failures=[];
    }catch(e){failures.push('modulo5.html/'+width+': '+e.message);results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},error:e.message});}
    finally{await page.close();}
   }
-  for(let number=1;number<=10;number++){
+  for(let number=1;number<=11;number++){
    for(const width of [390,1366]){
     const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
     const pageErrors=[],localFailures=[],consoleErrors=[];
@@ -99,6 +99,7 @@ const results=[]; const failures=[];
      if(metrics.tables.some(t=>t.scrollable)&&!tableRegionFocused)failures.push('production M'+number+'/'+width+': región de tabla no recibe foco de teclado');
      if(number===8&&metrics.tables.length&& (metrics.tables[0].rowCount!==8||metrics.tables[0].columnCount!==2))failures.push('production M8/'+width+': la tabla de fallas debe conservar 8 filas y 2 columnas');
      if(number===10&&metrics.tables.length&& (metrics.tables[0].rowCount!==4||metrics.tables[0].columnCount!==2))failures.push('production M10/'+width+': la tabla de versiones debe conservar 4 filas y 2 columnas');
+      if(number===11){const pinRows=await page.locator('#st907-pinout tbody tr').count();const previews=await page.locator('iframe.source-document-preview').evaluateAll(frames=>frames.map(frame=>({title:frame.title,src:frame.getAttribute('src')})));const copy=(await page.locator('body').innerText()).toLowerCase();if(pinRows!==4)failures.push('production M11/'+width+': la tabla de pines debe conservar cuatro conexiones');if(previews.length!==2||previews.some(frame=>!frame.title||!frame.src?.includes('GPS%20Tracker%20ST.pdf')))failures.push('production M11/'+width+': faltan las dos referencias PDF accesibles');if(!copy.includes('r2')||!copy.includes('solo la ubicación'))failures.push('production M11/'+width+': faltan las instrucciones de registro R2 o el alcance de prueba de ubicación');}
      if(number===8||number===10){
       const visibleHints=metrics.tableScrollHints.filter(h=>h.visible&&h.display!=='none'&&h.text.includes('Desliza'));
       if(width===390&&visibleHints.length!==1)failures.push('production M'+number+'/'+width+': falta la indicación visible de desplazamiento horizontal');
@@ -191,7 +192,7 @@ const results=[]; const failures=[];
  const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,additionalProductionModuleChecks:20,additionalPresentationChecks:4,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
  fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
  const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
- const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + 3 pruebas de figura/leyenda M5 + 20 páginas productivas M1–M10 + 4 presentaciones = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10, no el sitio productivo completo.'].join('\n')+'\n';
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + 3 pruebas de figura/leyenda M5 + 22 páginas productivas M1–M11 + 4 presentaciones = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M11, no el sitio productivo completo.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
  console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
  if(failures.length)process.exitCode=1;
