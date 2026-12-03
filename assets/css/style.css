@@ -365,3 +365,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 @media(max-width:480px){
  .dashboard-warning-layout{grid-template-columns:minmax(0,1fr) 72px;gap:8px;margin:12px auto}
 }
+
+
+/* MAN-SOURCE-MIGRATION-NO-PDF-003 — imágenes ST-907 */
+.source-image-figure{margin:16px auto;max-width:100%;text-align:center}.source-image-figure img{display:block;width:100%;max-width:760px;height:auto;max-height:75vh;margin:0 auto;object-fit:contain}.source-image-figure figcaption{margin-top:8px;color:var(--muted);font-size:.85rem;line-height:1.4}

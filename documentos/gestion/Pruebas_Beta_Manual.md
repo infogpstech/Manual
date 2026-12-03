@@ -46,3 +46,9 @@
 - [ ] M3: comprobar con lector de pantalla el orden de lectura de los datos de recepción, la advertencia ante discrepancias y las indicaciones Neutral/P; verificar foco y lectura de encabezados.
 - [ ] M8 y M10: recorrer las tablas con teclado y lector de pantalla; comprobar asociación de encabezados, lectura de celdas y desplazamiento horizontal sin pérdida de foco.
 - [ ] M7: revisar manualmente los reproductores externos que axe marca como incomplete y confirmar carga/reproducción de los cuatro videos.
+
+
+## M11 — referencias visuales ST-907 sin visor PDF
+- [ ] Confirmar que aparecen las dos imágenes estáticas (unidad/arnés y orden de trabajo) en móvil y escritorio.
+- [ ] Ampliar las imágenes y comprobar legibilidad, proporción y ausencia de recorte.
+- [ ] Confirmar que M11 no contiene visor PDF ni enlaces de apertura del PDF fuente.

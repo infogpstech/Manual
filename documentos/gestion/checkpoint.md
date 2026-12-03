@@ -317,3 +317,10 @@
 - Respaldo del integrador defectuoso: blob bb71449ca034c3775f1116fa253d59fa6f209a64.
 - Se reescribe sin diccionario intermedio. py_compile, ejecución local e idempotencia PASS; fixture confirma dos imágenes y cero iframes/enlaces PDF.
 - Repetir Actions; no marcar M11 terminado hasta confirmar commit generado y QA real.
+
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — Fase 1 ST-907
+- Respaldo previo M11: blob 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8. Respaldo CSS: blob 99788fea72e9067ce708c8088a628803e5f4d42d.
+- Los dos visores PDF de M11 §11.4 se sustituyen por imágenes WebP estáticas de las páginas fuente ST-907 (unidad/arnés y orden de trabajo); se eliminan enlaces de apertura PDF de la interfaz.
+- El PDF original permanece únicamente en documentos/fuentes. El texto operativo sigue siendo HTML accesible.
+- QA automatizado y revisión visual Beta pendientes.

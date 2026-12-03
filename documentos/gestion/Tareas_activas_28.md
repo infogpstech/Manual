@@ -62,3 +62,10 @@ Fecha: 2026-12-03.
 - Respaldo: blob bb71449ca034c3775f1116fa253d59fa6f209a64.
 - Script reescrito; py_compile y fixture idempotente PASS, dos imágenes estáticas y cero iframes/enlaces PDF en M11.
 - Pendiente: rerun completo y confirmar commit generado por Actions.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — Fase 1 ST-907
+- Estado: implementación aplicada; QA pendiente.
+- M11 §11.4 usa imágenes estáticas de unidad/arnés y orden de trabajo; se eliminan los enlaces PDF de la interfaz. El PDF fuente permanece en documentos/fuentes.
+- Respaldos previos: M11 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8; CSS 99788fea72e9067ce708c8088a628803e5f4d42d.
+- Pendiente: Code Review, responsive, navegación, axe, carga de imágenes y Beta.

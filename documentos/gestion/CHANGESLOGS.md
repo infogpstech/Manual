@@ -1913,3 +1913,6 @@
 
 
 | 2026-12-03 | scripts/integrar_st907_sin_pdf.py, documentos/gestion/Auditoria_MAN-SOURCE-ST907-INTEGRATOR-SYNTAX-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-ST907-INTEGRATOR-SYNTAX-001 | Se corrige SyntaxError del integrador ST-907; py_compile, fixture y segunda ejecución idempotente PASS. Repetición del workflow pendiente. |
+
+
+| 2026-12-03 | modulos/modulo11.html, assets/images/st907_referencia_arnes.webp, assets/images/st907_orden_trabajo.webp, assets/css/style.css, checkpoint.md, CHANGESLOGS.md, Pruebas_Beta_Manual.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se retiran los dos visores PDF de M11 y se sustituyen por imágenes estáticas extraídas de las páginas fuente ST-907. QA pendiente. |
