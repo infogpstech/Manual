@@ -83,3 +83,10 @@ Fecha: 2026-12-03.
 - Navegación/teclado ampliados a 12 módulos (91a73c192e831473927ccb0368041d858a20a07d).
 - axe-core ampliado a M1–M12 (7daeb6a15fb45f56ca2d63ae11bea2fea5760bbd).
 - Pendiente: ejecutar suites contra M12, validar rutas/paginación y revisar resultados.
+
+
+### MAN-MODULE-JC371-001 — integración y QA M12, iteración 2
+- Corrección del SyntaxError del integrador: 6dc20aa9fc8570b4251900dba1dd28142c7522a0.
+- QA visual M12 añadido: 7c74ddba9e63f5d52356852338060c590b0561ab.
+- QA navegación/teclado y axe-core actualizados a 12 módulos.
+- Pendiente: confirmar ejecución del integrador, imágenes resultantes, Code Review y suites completas.

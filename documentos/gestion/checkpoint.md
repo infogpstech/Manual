@@ -345,3 +345,10 @@
 - Commit QA navegación: 91a73c192e831473927ccb0368041d858a20a07d amplía TOC, grupos, rutas y paginación a 12 módulos.
 - Commit QA accesibilidad: 7daeb6a15fb45f56ca2d63ae11bea2fea5760bbd amplía axe-core a M1–M12.
 - La integración M12 y QA responsive siguen en ejecución; este checkpoint recupera la trazabilidad de los commits de QA.
+
+
+## MAN-CP-MAN-MODULE-JC371-ITER-002 — correcciones y cobertura QA M12
+- Run 47212485610 detectó SyntaxError en la expresión regular de comprobación PDF del integrador; se corrigió en 6dc20aa9fc8570b4251900dba1dd28142c7522a0.
+- Se amplió QA visual productivo a M1–M12 y se añadieron comprobaciones de imágenes, alt, ausencia de PDF y contenido mínimo (7c74ddba9e63f5d52356852338060c590b0561ab).
+- Navegación y axe-core se ampliaron en 91a73c192e831473927ccb0368041d858a20a07d y 7daeb6a15fb45f56ca2d63ae11bea2fea5760bbd.
+- Integración M12 en rerun del workflow; verificar commit automático y resultados antes de cerrar.

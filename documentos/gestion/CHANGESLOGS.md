@@ -1919,3 +1919,6 @@
 
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoria_MAN-SOURCE-QA-M11-IMAGES-001.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-QA-M11-IMAGES-001 | Se actualiza la prueba visual M11: dos imágenes estáticas accesibles y cero visores/enlaces PDF. Ejecución QA pendiente. |
+
+
+| 2026-12-03 | scripts/integrar_dashcam_jc371.py, scripts/qa/visual-manual.cjs, scripts/qa/navigation-manual.cjs, scripts/qa/accessibility-manual.cjs, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se corrige validación del integrador y se amplían pruebas visuales, navegación y axe-core a M12. Ejecución de integración pendiente de confirmar. |
