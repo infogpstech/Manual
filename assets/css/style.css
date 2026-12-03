@@ -340,3 +340,8 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
     height: clamp(320px, 60vh, 520px);
   }
 }
+
+/* MAN-DRAFT-INGEST-001 — el testigo Check Engine es un icono, no una lámina de página completa */
+.img-container.img-testigo-check-engine{max-width:96px;margin:10px 0;text-align:center}
+.img-container.img-testigo-check-engine img{width:56px;height:56px;max-height:56px;object-fit:contain;margin:6px auto}
+.img-container.img-testigo-check-engine p{margin:4px 0;font-size:.78rem;line-height:1.35}
