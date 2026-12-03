@@ -2505,3 +2505,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
 - Inventario de brechas actualizado: flujo conceptual de M9 implementado como HTML/CSS, sin asset raster; demás brechas siguen abiertas.
 - Commit: `855e42daee45ec62d227dcf9c8a3e91b24490fea`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
+- Tarea de brechas visuales avanza parcialmente: M9 flujo y M6 recurso; M1/M8/M10 permanecen pendientes.
+- Commit: `0bd41bcdd5873f0c7f1e7e98676f8f95be519d39`.
