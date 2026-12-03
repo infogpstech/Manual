@@ -1637,3 +1637,5 @@
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_25.md, checkpoint.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se prepara activación automática de extracción al añadir documentos/fuentes/**, para procesar los nuevos manuales. |
 
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_25.md, Plan_implementacion_MAN-UX-SOURCE-EXTRACT-TRIGGER-001.md, checkpoint.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se inicia ajuste del trigger para que la incorporación de nuevos documentos fuente ejecute extracción y genere artefacto de texto/trazabilidad. |
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_25.md, Plan_implementacion_MAN-UX-SOURCE-EXTRACT-TRIGGER-001.md, Auditoría.md, checkpoint.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se añade trigger para documentos/fuentes/** y artefacto ligero TXT/TSV; ejecución y verificación idempotente pendientes. |

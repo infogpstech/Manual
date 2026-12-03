@@ -11,6 +11,7 @@ on:
       - "scripts/extraer_medios_fuentes.py"
       - "scripts/extraer_imagenes_fuentes_local.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
+      - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
 # MAN-UX115: [parity-only] skips image integrators and emits Word-to-HTML candidate report.
@@ -132,4 +133,13 @@ jobs:
         with:
           name: fuentes-extraidas
           path: extraccion/
+          retention-days: 5
+      - name: Publish text and traceability extracts
+        uses: actions/upload-artifact@v4
+        with:
+          name: fuentes-texto-trazabilidad
+          path: |
+            extraccion/*.txt
+            extraccion/*.tsv
+          if-no-files-found: error
           retention-days: 5

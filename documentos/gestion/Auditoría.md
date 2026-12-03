@@ -5445,3 +5445,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Los cuatro archivos nuevos (Dashcam JC371 Manual v2 y GPS Tracker ST, DOCX/PDF) se añadieron en commit 8279f285. El workflow de extracción no se disparó porque el filtro de rutas no incluye `documentos/fuentes/**`.
 - Se añadirá ese patrón a `on.push.paths` y un artefacto secundario solo con texto/TSV para revisar el contenido y trazabilidad sin descargar el paquete completo de medios.
 - La ejecución debe preservar el estado ya integrado de M3/M5/M7; los integradores deben reconocer los recursos existentes y no crear duplicados.
+
+
+### Implementación MAN-UX-SOURCE-EXTRACT-TRIGGER-001 — 2026-12-03
+- `.github/workflows/extraccion-fuentes.yml` incluye `documentos/fuentes/**` en el filtro de push.
+- Se mantiene el paquete completo y se añade un artefacto ligero `fuentes-texto-trazabilidad` con TXT/TSV.
+- La modificación permite extraer los documentos Dashcam JC371 Manual v2 y GPS Tracker ST añadidos en commit 8279f285.
+- Backup workflow anterior: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b. Nuevo blob: 52476c81308b1f460aefac23f302eb1448edabe4.
+- Pendiente: verificar Actions, artefactos y que las integraciones idempotentes no modifiquen M3/M5/M7.

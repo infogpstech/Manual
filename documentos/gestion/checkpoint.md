@@ -455,3 +455,11 @@
 - Backup workflow: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b.
 - Cambio previsto: añadir `documentos/fuentes/**` al trigger y publicar un artefacto pequeño de texto/trazabilidad además del paquete completo, para revisar las fuentes sin descargar todos los medios.
 - Los integradores existentes ya tienen evidencia de idempotencia; verificar que el nuevo run no cambie HTML/assets existentes. main no se modifica.
+
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base de implementación: 005f313ea8ef6008b8fd5a6b6f3acb0ecdc57f58.
+- Se añade `documentos/fuentes/**` al filtro de rutas de `.github/workflows/extraccion-fuentes.yml`.
+- Se conserva `fuentes-extraidas` y se añade `fuentes-texto-trazabilidad` para TXT/TSV.
+- Backup workflow: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b; nuevo blob 52476c81308b1f460aefac23f302eb1448edabe4.
+- Acciones pendientes: ejecutar y revisar extracción de Dashcam JC371/GPS Tracker ST; comprobar que M3/M5/M7 permanecen sin cambios duplicados.
