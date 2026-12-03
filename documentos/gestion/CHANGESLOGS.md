@@ -1836,3 +1836,11 @@
 - Run `47198693799`, commit probado `59306d848f2e5948bdc85d90cb12872e78d68d5e`: 69/69 PASS en responsive, navegación/teclado y axe-core.
 - Valida M5 lote 2C (CAN/fibra/coax) y eliminación de repetición en M3 §3.1.1.
 - Lotes editoriales 2A, 2B y 2C validados. Revisión visual manual de grupos M1–M11 y Beta manual M11 continúan pendientes.
+
+
+## 2026-12-03 — MAN-M4-SPLICE-STRUCTURE-001
+- Archivo: `modulos/modulo4.html`, sección 4.2.
+- Cambio: contenido de empalmes/encintado estructurado con encabezados, párrafos y listas; se explicita el uso del Wester Short para arnés y pulsador SOS.
+- Se retira la cifra 4–5 cm no respaldada por los DOCX y se mantiene «longitud necesaria». Detalles de empalme T por calibre pendientes de validación.
+- Respaldo M4: blob no versionado `8ed35429ea3e878400b683fe657165f18cad95bb`.
+- QA pendiente.

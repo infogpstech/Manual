@@ -127,3 +127,12 @@ Fecha: 2026-12-03.
 - Lotes 2A, 2B y 2C están integrados y validados; no quedan fallos automatizados del QA visual actual.
 - MAN-IMG-GROUPS-AUDIT-003: fase automatizada PASS; revisión visual manual de grupos M1–M11 sigue pendiente.
 - MAN-BETA-TESTS-M11-001: lista actualizada; pruebas manuales en entorno desplegado pendientes.
+
+
+## MAN-M4-SPLICE-STRUCTURE-001 — estructurar empalmes y encintado
+- **Estado:** implementado; QA pendiente.
+- Auditoría: `Auditoria_MAN-M4-SPLICE-STRUCTURE-001.md`.
+- Fuente Parte IV Word verificada: SHA `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- M4 §4.2 reestructurada con encabezados, párrafos y listas semánticas; se explicita el uso del Wester Short para extender el arnés y conectar el pulsador SOS.
+- La medida no respaldada de 4–5 cm se sustituye por «longitud necesaria», conforme al criterio de Parte II. Los detalles de empalme T por calibres quedan pendientes de validación técnica.
+- Respaldo exacto M4: blob no versionado `8ed35429ea3e878400b683fe657165f18cad95bb`. QA pendiente.

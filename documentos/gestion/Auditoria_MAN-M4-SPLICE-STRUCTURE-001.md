@@ -1,0 +1,18 @@
+# Auditoría — MAN-M4-SPLICE-STRUCTURE-001
+
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Archivo: `modulos/modulo4.html`, sección 4.2 «Técnicas de Empalme y Encintado».
+- Fuente primaria: `documentos/fuentes/Manual Borrador_parte IV.docx`, blob SHA `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`, idéntico en HEAD y commit de extracción `e510c262b85e269b15b4897d55941c81cd39acf3`.
+- Respaldo exacto previo M4 (blob no versionado): `8ed35429ea3e878400b683fe657165f18cad95bb`.
+
+## Hallazgos
+1. El contenido cubría Wester Short, empalmes tipo T y encintado, pero estaba como texto plano sin encabezados, párrafos ni listas semánticas.
+2. La fuente Parte IV indica que Wester Short se utiliza para extender el arnés GPS y conectar el pulsador del botón de pánico; el módulo no explicitaba esos usos.
+3. M4 indicaba pelar «4 a 5 cm», pero esa medida no aparece en los siete DOCX extraídos. Parte II indica retirar solo el aislamiento necesario y evitar exceso. Se sustituye por una instrucción general respaldada.
+4. Parte IV contiene indicaciones de empalmes T según calibres que no se integran automáticamente: la expansión de terminal con probador de línea y el remachado requieren validación técnica.
+
+## Acción implementada
+Reestructurar 4.2 con HTML semántico, incorporar el uso fuente del Wester Short y sustituir la medida no respaldada por «longitud necesaria». Los detalles de empalme T por calibre quedan fuera hasta aprobación.
+
+## Revisión y pruebas
+Diff limitado al panel 4.2; imágenes y orden conservados. Code Review y QA pendientes.

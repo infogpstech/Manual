@@ -1,12 +1,3 @@
-### MAN-CP-MAN-REMOTE-ICON-COPY-001-IMPLEMENTED
-- Fecha: 2026-12-03. HEAD base: 973eebd0054204cd8d9fd4651849d5d91c5e6810. Rama: redesign/manual-ux-2026-11-30.
-- Backups M3/QA: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5df3cf8725e84a81de0b453cf9735673baff1820.
-- Nuevos blobs M3/QA: 382f94d2f58d7b66da6ef01460c7ffb4f41078fa / 9ad8b6752275227046cd6316b39ffa08d16d45db.
-- Se retira solo el párrafo redundante de referencia del control remoto en M3; fotografía y demás textos intactos. M4/M7 mantienen iconos operativos lock/unlock.
-- QA añade comprobación de ausencia del párrafo en M3.
-- MAN-REMOTE-ICON-COPY-001: IMPLEMENTADA; QA pendiente. main intacta.
-
-
 ### MAN-CP-MAN-IMG-FORM-REPLACE-001-QA-ASSERTION-FIX
 - Fecha: 2026-12-03. HEAD base: 37d852e463b019d3f4c746c8b80c1ba2ed1d8cea.
 - Run 47137406802: 3 suites Chromium concluyeron; navegación/axe PASS; responsive FAIL únicamente por test que contaba m1_inspeccion_de_vehiculo_4.png como formulario duplicado porque comparte la clase CSS img-formulario-orden.
@@ -293,3 +284,10 @@
 - Valida lote 2C M5 (CAN/fibra/coax) y ajuste editorial M3 §3.1.1 (párrafo repetido eliminado).
 - Lotes 2A, 2B y 2C quedan validados. La fase automatizada de grupos de imágenes también PASS; revisión visual manual M1–M11 sigue abierta.
 - Beta manual M11 aún pendiente de ejecución real.
+
+### MAN-CP-M4-SPLICE-STRUCTURE-001 — empalmes y encintado
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Fuente Parte IV Word SHA verificado: `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- Respaldo exacto M4: blob no versionado `8ed35429ea3e878400b683fe657165f18cad95bb`.
+- M4 §4.2 reestructurada con semántica HTML; se incorpora uso fuente del Wester Short y se retira la medida 4–5 cm no respaldada.
+- Los detalles de empalme T dependientes de calibres quedan pendientes de validación técnica. QA pendiente.

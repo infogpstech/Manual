@@ -118,3 +118,13 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Lote 2C M5 precaución CAN/fibra/coax: PASS, run 47198210320 y revalidación 47198693799.
 - [x] Limpieza M3 §3.1.1, eliminación de párrafo repetido: PASS, run 47198693799.
 - [ ] Revisión visual manual de grupos M1–M11.
+
+
+## Registro de ejecución — M4 §4.2 empalmes y encintado (2026-12-03)
+- [x] Verificar SHA de Parte IV Word en HEAD y commit de extracción.
+- [x] Respaldar M4 y auditar 4.2.
+- [x] Reestructurar el contenido con encabezados, párrafos y listas semánticas.
+- [x] Incorporar uso del Wester Short para extensión del arnés y pulsador SOS.
+- [x] Sustituir medida 4–5 cm no respaldada por longitud necesaria, siguiendo Parte II.
+- [ ] Revisar diff y ejecutar QA.
+- [ ] Mantener detalles de empalme T por calibre pendientes de validación técnica.
