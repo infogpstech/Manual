@@ -1410,3 +1410,6 @@
 
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX100.md, documentos/gestion/Tareas_activas_8.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003 | Chromium confirma figura SVG del multímetro y leyenda contextual en M5 productivo a 360/768/1366 px; 43/43 pruebas responsive PASS. Captura móvil inspeccionada; tarea cerrada sin modificar código productivo. |
+
+
+| 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Se amplía QA Chromium de navegación a enlaces profundos M1–M10, activación Enter/Space de acordeón y retorno real al índice; capturas 390 px. Ejecución pendiente. |

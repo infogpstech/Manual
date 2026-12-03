@@ -15,3 +15,9 @@
 - Viewports: portada 360×900 y 1366×900; acceso profundo M3 390×844.
 - Artefacto `qa-navigation-manual-5`, ID `15671821388`, contiene tres capturas y reportes JSON/Markdown.
 - Limitación: no sustituye pruebas con lector de pantalla ni auditoría WCAG; se verificó teclado del menú y navegación automatizada.
+
+
+## Ampliación de cobertura M1–M10 (2026-12-03)
+- Se amplía el smoke test para abrir directamente el primer acordeón de cada módulo M1–M10, comprobar HTTP 200, hash, `aria-expanded` y panel visible.
+- En M1 se prueba también activación nativa del acordeón con Enter y Space, además del retorno real al índice.
+- Se generan capturas de los diez enlaces profundos a 390 px. Reejecución pendiente.

@@ -44,11 +44,30 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     record('Enlace profundo marca ubicación activa',await page.locator('#manual-toc a[aria-current="location"]').count()===1);
     const back=page.locator('a[href="../index.html"]').first();
     record('Módulo ofrece retorno al índice',await back.count()>0);
+    const secondAccordion=page.locator('.accordion').nth(1);
+    await secondAccordion.focus();await page.keyboard.press('Enter');
+    record('Enter abre acordeón',await secondAccordion.getAttribute('aria-expanded')==='true');
+    await page.keyboard.press('Space');
+    record('Espacio cierra acordeón',await secondAccordion.getAttribute('aria-expanded')==='false');
+    await back.click();await page.waitForURL('**/index.html',{timeout:15000});
+    record('Retorno al índice funciona',new URL(page.url()).pathname.endsWith('/index.html'));
    }
    record('Sin excepciones JS '+width,errors.length===0,errors.join(' | '));
    await page.screenshot({path:path.join(OUT,'index-'+width+'.png'),fullPage:true});
    await page.close();
   }
+  const routePage=await browser.newPage({viewport:{width:390,height:844}});
+  const routeErrors=[];routePage.on('pageerror',e=>routeErrors.push(e.message));
+  for(let number=1;number<=10;number++){
+   const response=await routePage.goto('http://127.0.0.1:4173/modulos/modulo'+number+'.html#tema-m'+number+'-1',{waitUntil:'networkidle',timeout:60000});
+   await routePage.waitForFunction(n=>{const b=document.querySelector('#tema-m'+n+'-1');return !!b&&b.getAttribute('aria-expanded')==='true';},number,{timeout:30000});
+   const state=await routePage.evaluate(n=>{const b=document.querySelector('#tema-m'+n+'-1');const p=b?.nextElementSibling;return {button:!!b,expanded:b?.getAttribute('aria-expanded')==='true',panel:p?.style.display==='block',url:location.pathname+location.hash};},number);
+   record('Deep link M'+number+' HTTP',response?.status()===200,String(response?.status()));
+   record('Deep link M'+number+' abre acordeón y conserva hash',state.button&&state.expanded&&state.panel&&state.url.endsWith('/modulos/modulo'+number+'.html#tema-m'+number+'-1'),state.url);
+   await routePage.screenshot({path:path.join(OUT,'deep-link-m'+number+'-390.png'),fullPage:true});
+  }
+  record('Sin excepciones JS en enlaces profundos M1–M10',routeErrors.length===0,routeErrors.join(' | '));
+  await routePage.close();
   const deepPage=await browser.newPage({viewport:{width:390,height:844}});
   const deepResponse=await deepPage.goto('http://127.0.0.1:4173/modulos/modulo3.html#tema-m3-1',{waitUntil:'networkidle',timeout:60000});
   await deepPage.waitForTimeout(500);

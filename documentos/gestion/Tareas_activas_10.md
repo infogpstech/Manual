@@ -145,3 +145,9 @@
 - Estado: **PASS automatizado**, 21/21 checks en run `47005493436`.
 - TOC, menú móvil, ARIA, foco, Tab/Shift+Tab, Escape, enlaces profundos M1/M3, expansión de acordeón y retorno al índice aprobados.
 - Artefacto `15671821388`. Lector de pantalla/WCAG requiere revisión manual.
+
+
+### MAN-UX105 — ampliación de navegación M1–M10 y teclado nativo
+- Se añaden pruebas directas para el primer acordeón de los diez módulos, HTTP/hash/expansión/panel, y capturas a 390 px.
+- M1 añade activación Enter/Space y click real de retorno a index.html.
+- Estado: test implementado; ejecución pendiente.

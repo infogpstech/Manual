@@ -4636,3 +4636,8 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Captura móvil 360 px inspeccionada visualmente: la ilustración y su leyenda aparecen consecutivas y legibles. Artefacto `qa-visual-manual-9`, ID `15671372944`.
 - El test admite `figure-block-context` o `figure-block-horizontal`; ambos son layouts de bloque. No se cambia la aplicación.
 - Tarea MAN-UX-IMG-FLOW-003 cerrada dentro del alcance probado. Lector de pantalla y WCAG siguen fuera de este cierre.
+
+
+### MAN-UX105 — ampliación de cobertura de navegación
+- El smoke test pasa de enlaces profundos M1/M3 a M1–M10, con validación de HTTP, hash, expansión ARIA y panel visible.
+- Añadidas pruebas de teclado Enter/Space en acordeón M1 y click de retorno al índice. Se conserva el alcance de lector de pantalla como pendiente manual.

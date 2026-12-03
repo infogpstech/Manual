@@ -2770,3 +2770,8 @@
 - 43/43 PASS: 40 mockups M1–M10 × cuatro viewports + M5 productivo 360/768/1366.
 - M5 SVG multímetro cargado; `figure-block-horizontal`, float none; leyenda inmediata debajo en los tres viewports; sin overflow ni errores JS.
 - Captura móvil inspeccionada; artefacto `15671372944`. MAN-UX-IMG-FLOW-003 cerrada en su alcance. No se modificó HTML/CSS productivo ni image-layout.js.
+
+
+### MAN-CP-MAN-UX105-DEEP-LINK-COVERAGE
+- Se amplía `navigation-manual.cjs`: enlaces profundos a primer acordeón de M1–M10, HTTP/hash/ARIA/panel y diez capturas a 390 px.
+- M1 incluye teclado Enter/Space y retorno real al índice. Pendiente ejecutar Chromium; no se cambia navegación productiva.
