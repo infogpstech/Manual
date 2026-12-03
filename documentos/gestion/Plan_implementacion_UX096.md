@@ -199,3 +199,9 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - M2 describe señales/pines de audio; M4 menciona micrófono como componente, pero ninguno contiene gobernanza de privacidad/consentimiento/retención. No añadirla sin política corporativa aprobada.
 - M9 conserva criterios generales de factibilidad; no se añade lista de modelos.
 - Sin cambios funcionales ni pruebas eléctricas. Continuar en paralelo con UX096-A y otras tareas editoriales no dependientes de aprobación OEM.
+
+
+### UX096-A — aclaración de extracción de candados (2026-12-02)
+- La imagen de filas de candados identificada en Parte V image13 / VI image9 es una extracción errónea de una figura fuente recortada a un solo icono; no se considera secuencia ni recurso compuesto válido.
+- No importar esa extracción. Los dos PNG individuales lock/unlock ya se utilizan inline en M7; el WebP compuesto fue retirado tras rastreo global sin referencias.
+- Matrices de Parte V y Partes II/III/IV/VI actualizadas. Se conserva el DOCX fuente sin modificar.
