@@ -117,3 +117,21 @@
 - Causa 1: EPC, por su tamaño especial, no estaba excluido de la regla general de 260px del harness; se añade la excepción explícita.
 - Causa 2: la media query móvil dejaba el procedimiento con max-width 100% y el formulario con 680px; se crea una regla final compartida que aplica los mismos límites a ambos, incluyendo el estado móvil.
 - Las capturas mostraron las imágenes de paso correctamente integradas junto a su texto; queda pendiente repetir la matriz para confirmar.
+
+
+### MAN-UX112 — CIERRE (2026-12-03)
+- Run 47021804830: QA visual 63/63 PASS; 0 imágenes rotas, 0 overflow y 0 discrepancias de tamaño; estilos de Lock/Unlock validados transparentes, padding 0 y radio 0.
+- M3/M7 quedan visualmente sin fondo oscuro CSS añadido. PNG originales conservados.
+- Estado: COMPLETADA.
+
+### MAN-UX113 — CIERRE (2026-12-03)
+- Run 47021804830: navegación y teclado 105/105 PASS; M1–M10 con labels/hrefs correctos; M5→M6→M5 verificado; 0 excepciones JS.
+- QA visual 63/63 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- Estado: COMPLETADA. En M1 no se muestra Anterior y en M10 no se muestra Siguiente.
+
+### MAN-UX114/117 — primera mejora tipográfica (2026-12-03)
+- M3: «Flujo de Trabajo Profesional» pasa a «Flujo de trabajo»; se acortan títulos redundantes de inspección sin modificar IDs ni el contenido.
+- Se fuerza alineación izquierda en H1–H4 de los módulos; los párrafos conservan justificación e incorporan guionado automático/interword para reducir espacios excesivos.
+- Las imágenes de los pasos aumentan a 120–130px de ancho disponible en móvil y 100px de alto, manteniendo el texto junto a ellas.
+- QA se amplía para validar alineación de títulos, justificación y guionado en M1–M10.
+- Estado: EN CURSO; pendiente workflow y revisión visual de las nuevas capturas.

@@ -4872,3 +4872,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Capturas M3/390 y M3/1366 inspeccionadas. La nueva secuencia mantiene las imágenes dentro de cada paso y sin overflow visual observado.
 - Corrección limitada al selector de excepción del harness y a reglas finales compartidas para las dos infografías. No se debilitan los criterios; se alinea el CSS y se conserva la medición.
 - Repetición Chromium pendiente.
+
+
+### MAN-UX112/113 — resultados de verificación final (2026-12-03)
+- Run 47021804830: QA visual 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- Lock/Unlock: todos los controles de estilo calculado pasan (24px, fondo transparente, padding 0, radio 0).
+- Navegación: barra al final de main en M1–M10; anterior/siguiente correcto, retorno «Volver al inicio»; M5→M6→M5 PASS; no quedan bloques legacy.
+- Capturas M3/390 y M3/1366 inspeccionadas: imágenes vinculadas a los pasos, EPC reducido, barra de navegación al final con distribución responsive correcta.
+- MAN-UX112 y MAN-UX113 cerradas.

@@ -119,3 +119,11 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Captura móvil M3 inspeccionada: pasos de preparación y encendido se leen en orden y las imágenes permanecen junto a cada acción; EPC se muestra reducido.
 - Ajuste: excepción EPC añadida al cálculo de imágenes estándar; reglas finales de procedimiento/formulario comparten max-width/max-height también en móvil.
 - Pendiente nueva ejecución completa.
+
+
+## Cierre MAN-UX112/113 y avance MAN-UX114/117 — 2026-12-03
+- Run 47021804830 SUCCESS: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones; Pages build/deploy SUCCESS.
+- MAN-UX112 y MAN-UX113 cerradas.
+- Se acortan títulos redundantes de M3 sin cambiar IDs; H1–H4 de módulos se alinean a la izquierda. Párrafos siguen justificados y reciben guionado automático.
+- Se amplían ligeramente imágenes de los pasos en móvil (100px alto) para mejorar legibilidad manteniendo la composición lado a lado.
+- El nuevo harness verifica alineación, justificación y guionado en todos los módulos; ejecución pendiente.
