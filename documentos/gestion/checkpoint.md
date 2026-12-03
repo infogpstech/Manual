@@ -826,3 +826,5 @@
 - Ajuste de precisión M8: commit `1dda3923cd68f5aa52f2d231291b18e74515c426` incorpora el rango orientativo de 20–50 mA para consumo estabilizado en muchos vehículos convencionales, aclarando que no es un límite universal y que prevalecen las especificaciones del fabricante.
 
 - Restricciones de bloqueo por fabricante: commit `f2285c844a4df4ec9ea39bfef8bd2e5a7e4171a3` añade en M9 la relación de Chevrolet Tahoe/Silverado/Suburban, Ford Ranger/Expedition/Everest/series F diésel, Mazda CX-9/CX-90, Chery Tiggo 9 Hybrid y Deepal S05. Se presenta como referencia preventiva sujeta a año, versión y configuración; sin método autorizado, no aplicar bloqueo y evaluar solo ubicación GPS si es compatible.
+
+- Privacidad del servicio de micrófono: commit `724bff5390e63b3dbc42245d7bee5795c65f7c71` incorpora en M2 confidencialidad de la información de instalación, comunicación con titular/personal autorizado, divulgación mínima y limitación al alcance autorizado y normativa aplicable. Se mantiene la autorización previa existente.
