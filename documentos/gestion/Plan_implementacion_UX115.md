@@ -156,3 +156,11 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Se excluyeron pruebas de corte, desconexión de batería y conducción del vehículo.
 - Code Review manual: sin bloqueos. Estructura HTML validada mediante balanceo de etiquetas y unicidad de sección.
 - Run `47093600136` de QA Chromium responsive/navegación/axe-core se encontraba en ejecución; completar revisión al terminar.
+
+
+### Actualización 2026-12-03 — QA M6 y cotejo Parte VII 135–366
+- MAN-UX115-M6-POSTCHECK-01: implementada en M6 6.6, commit `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
+- QA run `47093600136`: SUCCESS en responsive Chromium, navegación/teclado y axe-core WCAG.
+- Cotejo adicional de Parte VII 135–366: los aspectos de arnés, alivio de tensión en conectores, protección, reinstalación, limpieza y checklist ya están representados en M4/M5/M6. No duplicar.
+- Se excluyen pruebas con probador incandescente, colores/pines y comandos de bloqueo/apagado remoto de la fuente hasta contar con documentación OEM y procedimiento autorizado de la variante exacta.
+- Pendiente: bloques 203–227 (documentación y coordinación con monitoreo), resto de candidatos de Parte VII y Parte VI; continuar cotejo de las demás partes. MAN-UX115 permanece EN CURSO.
