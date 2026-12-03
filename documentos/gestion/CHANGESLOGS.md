@@ -1534,3 +1534,6 @@
 
 | 2026-12-03 | modulos/modulo6.html | MAN-UX115-M6-POSTCHECK-01 | Cambio previsto en sección 6.6 para concretar la verificación posterior de circuitos/funciones realmente intervenidos; respaldo previo blob `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`. |
 | 2026-12-03 | documentos/gestion/Auditoría.md | MAN-UX115 | Registrado hallazgo implementable de M6 con evidencia de Parte VII bloques 421–430, alcance y restricciones. |
+
+| 2026-12-03 | modulos/modulo6.html | MAN-UX115-M6-POSTCHECK-01 | Añadida verificación condicional de ignición/arranque, seguros y accesorios realmente intervenidos en desinstalación. Se excluyen pruebas de corte, desconexión de batería y conducción. Commit `0879c8a3c19cb8ac373193345faf5a4a3e422479`. |
+| 2026-12-03 | documentos/gestion/Auditoría.md | MAN-UX115 | Registrados diff, Code Review manual y validación estructural; QA Actions `47093600136` pendiente. |
