@@ -26,7 +26,7 @@ def main():
    hashes[dst]=sha(out.read_bytes())
  anchor='      <h2>\n       Unidades GV300\n      </h2>'
  if anchor not in original: raise SystemExit('BLOCKING: ancla Unidades GV300 no encontrada')
- if '../assets/images/moto_kill_switch_referencia.webp' not in original:
+ if 'Configuración de relé para motocicletas' not in original:
   block='''      <h2 id="m4-relay-motocicletas">Configuración de relé para motocicletas con apagado por pulso negativo</h2>
       <p>En determinados modelos de motocicleta, el apagado del motor puede activarse mediante un pulso negativo aplicado al circuito del interruptor de apagado (kill switch) del mando derecho o a una entrada de control indicada por el fabricante. Esta configuración no es universal: confirme el tipo de señal y el diagrama eléctrico específico antes de intervenir.</p>
       <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho de motocicleta con interruptor rojo de apagado del motor o kill switch."/><figcaption>Referencia del interruptor de apagado en el mando derecho</figcaption></figure>
@@ -41,6 +41,7 @@ def main():
 '''
   original=original.replace(anchor,block+anchor,1)
  M4.write_text(original,encoding='utf-8')
+ print('M4 SHA after edit:',sha(M4.read_bytes()))
  audit=ROOT/'documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md'
  audit.write_text('# Auditoría de migración — parte IV, relé para motocicletas\n\nFuente: Manual Borrador_parte IV.docx\nSHA256 DOCX: '+sha(DOC.read_bytes())+'\n\nSe incorporó el apartado de activación por pulso negativo en motocicletas, con dos figuras originales extraídas del Word y convertidas a WebP. La redacción limita la configuración a modelos compatibles y exige diagrama y validación técnica; no universaliza el uso del kill switch.\n\n## Medios\n'+''.join('- assets/images/'+k+' | SHA256 '+v+'\n' for k,v in hashes.items())+'\n## Respaldo\n- documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html\n',encoding='utf-8')
  cp=ROOT/'documentos/gestion/checkpoint.md'; s=cp.read_text(encoding='utf-8')
