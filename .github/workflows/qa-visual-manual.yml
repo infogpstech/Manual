@@ -8,6 +8,7 @@ on:
       - '.github/workflows/qa-visual-manual.yml'
       - 'scripts/qa/visual-manual.cjs'
       - 'scripts/qa/navigation-manual.cjs'
+      - 'scripts/qa/accessibility-manual.cjs'
       - 'documentos/gestion/mockups/**'
   workflow_dispatch:
 
