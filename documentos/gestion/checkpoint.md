@@ -728,3 +728,14 @@
 - Hallazgo: image-layout.js solo procesa .text-block; las tres parejas M7 son hijos contiguos de .panel. CSS móvil apila .image-sequence.
 - Próximo: detectar grupos contiguos en .panel y .text-block, agregar región accesible/aviso móvil, CSS horizontal sin reducción y QA global M1–M10 a 390/1366. Excepciones verticales: infografías y órdenes independientes. main intacta.
 
+
+
+
+### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base: 09aee7b8f774fa98cd1ab06ddb9afb0a760e8272. Rama: redesign/manual-ux-2026-11-30.
+- Respaldos exactos: image-layout.js 9311e0f5d4d6156f657e3ea37c4c2851633a1423; CSS feef9900d81f1121fb5040b0a6e05335b94966e8; QA 45f5ddf2a17146e09201e5cf772d89f61512d915.
+- image-layout.js procesa .text-block y .panel; crea grupos para hijos img-container contiguos y añade región role=region, aria-label, tabindex=0 y aviso móvil.
+- CSS mantiene cada grupo en una sola fila, scroll interno y tamaño de imagen no limitado por el viewport; aviso visible en móvil y oculto en escritorio.
+- QA inspecciona grupos en M1–M10 a 390/1366px, carga/alineación/accesibilidad y las seis imágenes requeridas de M7.
+- Pendiente: Code Review y Actions (responsive, navegación, axe, Pages), inspección de capturas y correcciones si fallan. main intacta.
+

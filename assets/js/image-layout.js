@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const parents = document.querySelectorAll(".text-block");
+  const parents = document.querySelectorAll(".text-block, .panel");
 
   const readImageRatio = image => new Promise(resolve => {
     const read = () => {
@@ -38,6 +38,9 @@ document.addEventListener("DOMContentLoaded", () => {
       if (group.length > 1) {
         const sequence = document.createElement("div");
         sequence.className = "image-sequence";
+        sequence.setAttribute("role", "region");
+        sequence.setAttribute("aria-label", "Grupo de imágenes relacionadas");
+        sequence.tabIndex = 0;
         group[0].before(sequence);
         group.forEach(figure => {
           figure.classList.remove("figure-float", "figure-float-left", "figure-float-right", "figure-block-horizontal", "figure-block-unknown");
@@ -45,6 +48,11 @@ document.addEventListener("DOMContentLoaded", () => {
           figure.dataset.imageLayoutProcessed = "true";
           sequence.appendChild(figure);
         });
+        const hint = document.createElement("p");
+        hint.className = "image-sequence-hint";
+        hint.textContent = "Desliza horizontalmente para ver las demás imágenes.";
+        sequence.after(hint);
+        sequence.dataset.imageLayoutProcessed = "true";
         continue;
       }
 

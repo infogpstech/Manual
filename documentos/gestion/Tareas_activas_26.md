@@ -85,7 +85,7 @@ Fecha de registro: 2026-12-03.
 
 
 ## MAN-IMG-HORIZONTAL-GROUPS-002 — normalizar alineación horizontal de imágenes en todos los módulos
-- **Estado:** REGISTRADA; auditoría global de grupos de imágenes en curso.
+- **Estado:** AUDITADA; implementación global y pruebas responsive en curso.
 - En M7, alinear horizontalmente:
   - `m2_configuracion_del_relee_1.png`
   - `m2_configuracion_del_relee_2.png`

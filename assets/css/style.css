@@ -32,9 +32,11 @@
 
 .img-container.figure-float{float:left;width:max-content;max-width:56%;margin:8px 22px 14px 0;text-align:center}
 .img-container.figure-float-right{float:right;margin:8px 0 14px 22px}
-.image-sequence{clear:both;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:flex-start;gap:16px;max-width:100%;margin:20px 0}
-.image-sequence>.img-container{float:none;flex:1 1 260px;width:auto;max-width:calc(50% - 8px);margin:0;text-align:center}
-.image-sequence>.img-container img{max-height:none}
+.image-sequence{clear:both;display:flex;flex-wrap:nowrap;align-items:flex-start;justify-content:flex-start;gap:16px;width:100%;max-width:100%;min-width:0;margin:20px 0;padding-bottom:6px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.image-sequence:focus-visible{outline:2px solid #60666c;outline-offset:2px}
+.image-sequence>.img-container{float:none;flex:0 0 auto;width:max-content;max-width:none;margin:0;text-align:center;scroll-snap-align:start}
+.image-sequence>.img-container img{max-width:none;max-height:none}
+.image-sequence-hint{display:none;margin:-8px 0 14px;color:#62686d;font-size:.78rem;line-height:1.4;text-align:right}
 
 /* MAN-IMG-PAIR-001 — pareja exterior horizontal con scroll interno accesible */
 .inspection-image-pair{
@@ -85,7 +87,8 @@
 @media(max-width:850px){
  .img-container.figure-float,.img-container.figure-float-right{float:none;width:auto;max-width:100%;margin:16px auto}
  .image-sequence{gap:12px}
- .image-sequence>.img-container{flex:1 1 100%;max-width:100%}
+ .image-sequence>.img-container{flex:0 0 auto;max-width:none}
+ .image-sequence-hint{display:block}
 }
 
 /* Portada principal de inicio — MAN-UX-007 */
