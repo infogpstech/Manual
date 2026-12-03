@@ -256,3 +256,15 @@ Fecha: 2026-12-03.
 - Estado: corrección aplicada; QA responsive pendiente.
 - Se sustituyen referencias PNG con espacios por dos WebP canónicos, se elimina la figura duplicada y se corrige el cierre del bloque de alimentación.
 - Causa: edición posterior de `modulo11.html` reintrodujo medios distintos a los validados por QA.
+
+
+## MAN-SOURCE-EXTRACT-SEPARATION-001 — separación de texto e imágenes PDF/Word
+- Estado: AUDITORÍA COMPLETADA; implementación en preparación.
+- Prioridad: crítica para la calidad de contenido; afecta al workflow de extracción y a los integradores M11/M12.
+- Objetivo: extraer el texto como texto estructurado y las imágenes como recursos independientes. Prohibido exportar páginas completas como imágenes.
+- Requisitos: OCR para PDF escaneados; diagramas/iconos/señalizaciones conservan su texto gráfico; orden de párrafos/tablas/figuras Word preservado; imagen en su contexto exacto; sin frases de procedencia/editoriales en el manual.
+- Hallazgos: documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
+- Plan: documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
+- Archivos auditados: .github/workflows/extraccion-fuentes.yml, scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, scripts/mapear_imagenes_docx.py, scripts/integrar_st907_sin_pdf.py, scripts/integrar_dashcam_jc371.py.
+- Siguiente paso: respaldar los archivos de extracción/workflow e implementar la eliminación de renderizados de página completa con OCR y clasificación de regiones.
+- Criterio de cierre: cero páginas completas en medios publicados, texto seleccionable, imágenes independientes y contextualizadas, revisión visual y QA/Code Review PASS.

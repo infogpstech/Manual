@@ -67,3 +67,12 @@
 - [ ] Verificar carga y ampliación de imágenes en 360/390/768/1366 px.
 - [ ] Verificar navegación, teclado, axe y ausencia de visor/enlace PDF.
 - [ ] Confirmar que la ubicación controvertida no se presenta como definitiva.
+
+
+## MAN-SOURCE-EXTRACT-SEPARATION-001 — extracción PDF/Word
+- [ ] Confirmar que ninguna página PDF completa se publique como imagen.
+- [ ] Comprobar extracción textual de PDF nativo y PDF escaneado mediante OCR.
+- [ ] Comprobar que diagramas, iconos y señalizaciones se extraen como figuras independientes y conservan su texto integrado.
+- [ ] Verificar orden de párrafos, tablas e imágenes en DOCX frente al documento original.
+- [ ] Confirmar que cada imagen aparece junto a su explicación y que no existen notas de procedencia/editoriales en el contenido visible.
+- [ ] Revisar carga, proporción, nitidez y ampliación a 360/390/768/1366 px.

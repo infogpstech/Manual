@@ -501,3 +501,12 @@
 - QA visual run 47222115494 detectó que una edición posterior reintrodujo dos referencias PNG con espacios y dejó tres figuras, mientras el contrato M11 exige dos imágenes WebP estáticas y accesibles.
 - Se restablecen los dos recursos canónicos `st907_referencia_arnes.webp` y `st907_orden_trabajo.webp`, se retiran los duplicados PNG y se ordena el marcado de la figura dentro del bloque de alimentación.
 - QA navegación y axe-core PASS en run 47222115494; responsive requiere rerun tras esta corrección.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — inicio y auditoría
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. HEAD auditado: 9167fb4ad668d2e67452354a6dc07fd14c56b28c. Base protegida: main, sin modificar.
+- Se leyeron las dos normas vigentes y README.txt. README.md no existe en la raíz.
+- Auditoría completada: el workflow exporta cada página PDF a PNG (líneas 89–94); ambos extractores conservan fallback de página completa; ST-907 usa esas páginas como imágenes; la extracción DOCX lista párrafos y después tablas, alterando el orden; el integrador JC371 usa alt/pies genéricos.
+- Run extracción 47222363981 SUCCESS en commit 92e1d82053eefe134e3463fd7304d9f7a8ad0c04; Pages 47222740619 SUCCESS en HEAD 9167fb4. El checkpoint anterior no refleja aún varios avances registrados en Tareas_activas_28.md; se reconciliará sin borrar historial.
+- Auditoría: documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md. Plan: documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
+- Estado: auditoría y plan registrados; sin cambios de código productivo en este commit. Próxima fase: respaldos y corrección de extracción PDF/Word.

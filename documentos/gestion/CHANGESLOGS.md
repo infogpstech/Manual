@@ -2015,3 +2015,6 @@
 
 
 | 2026-12-03 | modulos/modulo11.html | MAN-SOURCE-MIGRATION-NO-PDF-004 | Se restauran las dos imágenes WebP canónicas de ST-907, se elimina una figura duplicada y se corrige la estructura del bloque de alimentación tras fallo de QA responsive. |
+
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md, documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Pruebas_Beta_Manual.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se audita el pipeline PDF/Word: exportación de páginas completas, fallback, pérdida del orden párrafo/tabla y descripciones genéricas. Se registran requisitos y plan; sin cambios productivos. |
