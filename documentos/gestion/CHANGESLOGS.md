@@ -1940,3 +1940,6 @@
 
 
 | 2026-12-03 | modulos/modulo12.html, scripts/integrar_dashcam_jc371.py, .github/workflows/qa-visual-manual.yml, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se recupera el cierre exclusivo de la página 15 del PDF Dashcam, se regenera M12 y se actualiza la etiqueta de axe-core a M1–M12. QA final pendiente. |
+
+
+| 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se completa la precisión de uso del desarmador plano: liberar seguros/grapas y pequeñas palancas controladas, con preferencia por herramientas plásticas. QA pendiente. |

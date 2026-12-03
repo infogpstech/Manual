@@ -124,3 +124,11 @@ Fecha: 2026-12-03.
 - M12 final incluye 18 secciones DOCX y el cierre recuperado de la página 15 PDF; 19 acordeones, 29 figuras y 28 WebP únicas, cero referencias PDF.
 - Navegación/teclado y responsive: PASS en run 47213594601 para la versión previa; repetir en la versión final.
 - Pendiente: axe-core, QA final y revisión visual de las 29 figuras.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, precisión de desarmadores
+- Estado: cambio aplicado; QA pendiente.
+- Se añadió el uso del desarmador plano para liberar seguros/grapas y realizar pequeñas palancas controladas cuando el diseño lo permita; se conserva la preferencia por herramientas plásticas.
+- Fuente: Manual Borrador parte II, bloque «Destornilladores».
+- Respaldo: blob `ed9aebc2a53a5b3c7d5c5d82a396e70929ccb864`. Commit: `257759a69a328db377a5c6a69feae823538f2bc7`.
+- Siguiente: revisar la siguiente omisión confirmada de parte II y continuar el cotejo de partes I–VII.

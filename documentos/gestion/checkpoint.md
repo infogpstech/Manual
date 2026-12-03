@@ -383,3 +383,11 @@
 - M12 final: 19 acordeones (18 secciones DOCX + consideraciones finales PDF p.15), 29 figuras, 28 WebP únicas y cero referencias PDF.
 - SHA-256 DOCX y hashes de medios: Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
 - Navegación/teclado y responsive PASS en run 47213594601 sobre la versión previa; axe-core y QA final pendientes.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D — precisión de desarmadores
+- Se retomó el lote 2D desde la comparación de Manual Borrador parte II.
+- Fuente: `Destornilladores` indica que el desarmador plano sirve para liberar seguros/grapas y realizar pequeñas palancas de desmontaje con precaución.
+- M5 ya tenía medidas de seguridad para clips, pero faltaba explicitar ese uso limitado. Se añadió una viñeta con la condición «cuando el diseño lo permita», palanca controlada y preferencia por herramientas plásticas.
+- Respaldo previo de `modulos/modulo5.html`: blob `ed9aebc2a53a5b3c7d5c5d82a396e70929ccb864`. Commit de cambio: `257759a69a328db377a5c6a69feae823538f2bc7`.
+- QA M5 y regresión global pendientes.
