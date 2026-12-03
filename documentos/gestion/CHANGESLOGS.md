@@ -1616,3 +1616,6 @@
 | 2026-12-03 | documentos/gestion/Tareas_activas_7.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md, Plan_implementacion_UX097.md, Tareas_activas_22.md | MAN-UX-INDICATORS-001 / MAN-UX-IMG-LOCK-001 | Se cierra QA visual de EPC/testigo motor y se registra omisión de icono lock en M7 §7.2.1; se prepara corrección mínima con asset original. |
 
 | 2026-12-03 | modulos/modulo7.html, documentos/gestion/Tareas_activas_7.md, Tareas_activas_22.md, Plan_implementacion_UX097.md, Auditoría.md, checkpoint.md | MAN-UX-IMG-LOCK-001 | Se agrega el icono original de cierre junto a la acción de cierre remoto en M7 §7.2.1; no cambia el texto técnico. QA Chromium pendiente. |
+
+| 2026-12-03 | documentos/gestion/Tareas_activas_22.md, Pruebas_Beta_Manual.md, Auditoría.md, checkpoint.md | MAN-UX-IMG-LOCK-001 / MAN-UX-WARN-CLASS-002 / MAN-UX-DOC-CONTROL-001 | QA M7/M10 aprobado; avisos 17/13/4; pruebas de lector de pantalla, tablas y videos pasan a Beta no bloqueante. |
+| 2026-12-03 | modulos/modulo3.html, documentos/gestion/Tareas_activas_23.md, Auditoría.md, checkpoint.md | MAN-UX-RECEPTION-IMG-009F | Se inicia mejora de legibilidad móvil del formulario: enlace accesible al recurso original, sin alterar su contenido. |

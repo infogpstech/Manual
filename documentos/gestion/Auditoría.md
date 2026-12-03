@@ -5373,3 +5373,25 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Alt: «Icono del botón de cierre de seguros»; clase remote-control-icon. La instrucción de apertura de §7.2.2 mantiene m7_sleep_mode_unlocks.png.
 - Comparación contra respaldo: M7 blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971; asset lock original blob 3fddedb439eec12475725e66aa8ce292cfea5b01.
 - No se cambia texto, procedimiento ni CSS; QA Chromium responsive queda pendiente.
+
+
+### Cierre QA MAN-UX-IMG-LOCK-001 / MAN-UX-PARTV-IMG-006C — 2026-12-03
+- Chromium run 47121400697, M7 390/1366: lock PNG visible junto a «Accione el cierre remoto» en §7.2.1; unlock PNG permanece junto a la instrucción de apertura en §7.2.2; Sleep Mode y testigo de motor visibles.
+- Ambas imágenes tienen alt contextual; 0 imágenes rotas, alt ausentes, overflow o errores JS. Capturas M7 móvil/escritorio inspeccionadas. Tareas COMPLETADAS.
+
+### Cierre MAN-UX-WARN-CLASS-002 — inventario y QA — 2026-12-03
+- Conteo actual en M1–M9: 17 cuadros, 13 con warning_icon1 (advertencia/peligro) y 4 con warning_icon (nota importante). El registro anterior de 12/15 cuadros queda supersedido por las incorporaciones posteriores.
+- Chromium run 47121400697: cero desajustes de iconos, imágenes rotas, alt ausentes u overflow en 20 escenarios productivos. Clasificación visual conservada; no se cambió texto técnico.
+
+### Cierre MAN-UX-DOC-CONTROL-001 — QA M10 — 2026-12-03
+- M1: tabla histórica retirada; el acordeón de presaberes se conserva.
+- M10 §10.5: una tabla, dos columnas y exactamente cuatro registros (1.0, 1.5, 1.6, 1.7); sin fechas ni autores. El glosario permanece en §10.4.
+- Chromium run 47121400697: M10 390/1366 sin overflow, imágenes rotas ni errores; capturas móvil/escritorio revisadas. Tarea COMPLETADA.
+
+### Cierre MAN-UX-RECEPTION-012 — Beta no bloqueante — 2026-12-03
+- M3 responsive/teclado PASS en Chromium; lector de pantalla se traslada a la lista Beta posterior al despliegue. La validación Beta no bloquea la siguiente tarea.
+
+### MAN-UX-RECEPTION-IMG-009F — hallazgo de legibilidad móvil — 2026-12-03
+- El formulario m3_formato_orden_trabajo_recepcion.webp (1200×1031) se renderiza a 308×265 px en viewport 390; los campos pequeños no son cómodos de leer a tamaño de vista previa.
+- Se propone un enlace accesible «Ver formulario ampliado» al recurso original, en una pestaña nueva; no se editará ni redibujará el formulario.
+- Respaldo M3: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a.
