@@ -56,7 +56,7 @@ Fecha de registro: 2026-12-03.
 - Preservar proporciones; ajustar dimensiones de presentación o el archivo solo si la auditoría determina que es necesario.
 
 ## MAN-REMOTE-ICON-COPY-001 — retirar frase redundante de lock/unlock
-- **Estado:** AUDITADA; el párrafo redundante está en M3 §3.1.7; retirar únicamente ese párrafo, preservando iconos y menciones operativas en M4/M7.
+- **Estado:** IMPLEMENTADA; QA Chromium pendiente. Se elimina únicamente el párrafo redundante en M3 §3.1.7; iconos y menciones operativas de M4/M7 permanecen.
 - Retirar exclusivamente la frase: «Referencia del control remoto: cierre de seguros Icono del botón de cierre de seguros (lock) y apertura de seguros Icono del botón de apertura de seguros (unlock).»
 - No modificar las demás frases, instrucciones, iconos ni referencias donde aparezcan lock/unlock.
 - Aceptación: búsqueda textual y diff que demuestren la eliminación de esa frase exacta y preservación de las demás menciones.

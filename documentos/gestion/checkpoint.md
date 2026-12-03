@@ -675,3 +675,12 @@
 - M3 §3.1.8.1: imágenes 21/22 en fila horizontal con scroll interno accesible, sin reducción del tamaño 260px; móvil desplaza el contenedor, no la página.
 - QA verifica 2 imágenes, carga, alineación, altura, rol/label/tabindex y scroll interno móvil.
 - MAN-IMG-PAIR-001: IMPLEMENTADA; QA pendiente. Próximo: Actions responsive, navegación, axe, Pages y capturas 390/1366. main intacta.
+
+
+### MAN-CP-MAN-REMOTE-ICON-COPY-001-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base: 973eebd0054204cd8d9fd4651849d5d91c5e6810. Rama: redesign/manual-ux-2026-11-30.
+- Backups M3/QA: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5df3cf8725e84a81de0b453cf9735673baff1820.
+- Nuevos blobs M3/QA: 382f94d2f58d7b66da6ef01460c7ffb4f41078fa / 9ad8b6752275227046cd6316b39ffa08d16d45db.
+- Se retira solo el párrafo redundante de referencia del control remoto en M3; fotografía y demás textos intactos. M4/M7 mantienen iconos operativos lock/unlock.
+- QA añade comprobación de ausencia del párrafo en M3.
+- MAN-REMOTE-ICON-COPY-001: IMPLEMENTADA; QA pendiente. main intacta.

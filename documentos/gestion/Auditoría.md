@@ -5499,3 +5499,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - QA verifica carga de ambas imágenes, altura 260px, misma coordenada vertical, foco de teclado, scroll interno móvil y ausencia de overflow del documento.
 - Backups M3/CSS/QA: 3625f223092bdc9211638132e4445e0601ca365a / 0cd0b0234e753299c4b30c4996bf9842fde4487c / 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
 - Nuevos blobs: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5172b4f0e377c4dd7f9dcdfc189add51d5444111 / 5df3cf8725e84a81de0b453cf9735673baff1820. QA pendiente.
+
+
+### Implementación MAN-REMOTE-ICON-COPY-001 — 2026-12-03
+- M3 elimina el único párrafo redundante «Referencia del control remoto: …» con las dos imágenes inline lock/unlock.
+- Se conservan la fotografía de controles y las referencias operativas independientes en M4/M7. Verificación estática confirma que los recursos lock/unlock continúan presentes en ambos módulos.
+- QA visual agrega aserción para impedir que el párrafo vuelva a aparecer en M3. Pendiente Actions.
+- Backups M3/QA: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5df3cf8725e84a81de0b453cf9735673baff1820. Nuevos blobs: 382f94d2f58d7b66da6ef01460c7ffb4f41078fa / 9ad8b6752275227046cd6316b39ffa08d16d45db.
