@@ -133,3 +133,12 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Parte VII: pinouts de parlante/buzzer/sensores quedan pendientes de fichas oficiales exactas. Los requisitos generales de instalación (57–366) se solapan con módulos existentes. Desinstalación/reactivación (368–486) requiere cotejo granular con M6; diagnóstico (487–660) con M7/M8/M5.
 - La clasificación anterior es contextual y por bloques temáticos; no equivale a cerrar todos los candidatos heurísticos. No se modifica contenido productivo.
 - Siguiente tramo: cotejar Parte VII 368–660 bloque a bloque con M6/M7/M8, identificar brechas válidas y registrar cada decisión. Mantener abiertos los bloqueos OEM y MAN-UX-SAFETY-011.
+
+## Cotejo de Parte VII 368–660 — 2026-12-03
+- 368–486: desinstalación/reactivación con cobertura temática en M6; queda pendiente la matriz subpaso a subpaso.
+- 487–523: diagnóstico GPS con cobertura temática en M8; compatibilidad, reprogramación, antenas y sustitución REC requieren evidencia.
+- 524–576: fusibles/relés; no importar inversión genérica de conexiones de relé (bloque 570) ni terminales sin diagrama exacto. La sustitución de fusible debe conservar tipo y amperaje especificados.
+- 578–592: accesorios; solapamiento M2/M4. Verificaciones genéricas pueden cotejarse, pero pinouts y señales dependen de ficha exacta.
+- 593–634: atención de reclamos y no arranque. Desconectar GPS (603–605) no equivale a desconectar batería. La restauración del circuito original no autoriza improvisar conexiones.
+- 635–660: señal de ignición y botón de pánico; cobertura temática M4/M7, sin importar colores/pines no verificados.
+- Próximo: construir matriz granular M6/M8 por subpaso y cerrar candidatos restantes; no modificar HTML mientras no exista omisión concreta validada.
