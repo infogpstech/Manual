@@ -74,7 +74,7 @@ def main():
  doc=re.sub(r'<title>.*?</title>','<title>12. Dashcam JC371 | Manual Técnico GPS</title>',doc,count=1,flags=re.S)
  doc=re.sub(r'(<header[^>]*>.*?<h1[^>]*>).*?(</h1>)',r'\\g<1>12. Dashcam JC371\\g<2>',doc,count=1,flags=re.S)
  doc=re.sub(r'<main>.*?</main>','\\n'.join(main),doc,count=1,flags=re.S)
- if re.search(r'<iframe[^>]+\\.pdf|href=["\\'][^"\\']*\\.pdf',doc,re.I): raise SystemExit('BLOCKING: visor PDF detectado')
+ if '.pdf' in doc.lower(): raise SystemExit('BLOCKING: referencia PDF detectada en M12')
  OUT.write_text(doc,encoding='utf-8')
  if len(seen)<1 or image_count<1: raise SystemExit('BLOCKING: sin imágenes contextuales')
  # M12 audit, checkpoint, changelog, Beta and README.
