@@ -87,3 +87,11 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Respaldo M2: `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
 - No se agregan instrucciones para ocultar micrófonos ni pinouts de parlante sin ficha OEM.
 - Pendiente: Code Review y QA Chromium.
+
+
+## Avance de Parte VII — apartado de parlante
+- Se añade 2.3.4 con descripción general de reproducción de mensajes desde el centro de control cuando el equipo/servicio lo admitan.
+- Compatibilidad, pines y arnés deben verificarse con ficha OEM exacta; no se infieren colores ni pinouts.
+- Se incluyen protección del cableado, fijación sin interferencia con sistemas de seguridad y prueba autorizada.
+- Respaldo M2: `14cfb9d59ec27d2fe8bbc65faa2a7b275f9ce3a9`.
+- Pendiente: Code Review y QA Chromium.

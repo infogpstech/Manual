@@ -231,3 +231,9 @@
 - Se añade un requisito explícito de autorización, información y consentimiento/base legal según normativa y procedimiento interno; se aclara que la solicitud del cliente no sustituye los requisitos aplicables a las personas captadas; se prohíbe la instalación/configuración para captación encubierta y se limita el acceso a usuarios autorizados.
 - No se añaden instrucciones de ocultamiento, ubicación secreta, grabación ni nuevos pinouts/compatibilidades.
 - Code Review y QA Chromium pendientes.
+
+
+### MAN-UX115 — apartado de parlante y continuidad de tareas (2026-12-02)
+- Se añade el apartado 2.3.4 «Servicio de parlante» en M2, sin asignaciones de pines/colores; requiere ficha oficial de modelo/revisión, arnés correcto, protección y prueba autorizada.
+- Respaldo exacto previo: blob SHA `14cfb9d59ec27d2fe8bbc65faa2a7b275f9ce3a9`.
+- Se crea `Tareas_activas_13.md` para continuar el registro, ya que `Tareas_activas_12.md` supera 10,000 caracteres.

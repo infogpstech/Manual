@@ -169,3 +169,12 @@ Respaldo exacto de M7 previo: `9e6491d303dc98e2e80ad0079f0327fe2fd66a90`. Cambio
 - Se añadió al apartado «Servicio de micrófono» una regla para confirmar autorización y cumplir requisitos de información, consentimiento o base legal aplicables a las personas captadas, conforme a normativa vigente y procedimiento interno. Se aclara que la solicitud del cliente por sí sola no sustituye dichos requisitos; se prohíbe la captación encubierta y se limita el acceso al audio a usuarios autorizados.
 - No se importan las instrucciones de ocultamiento/confidencialidad del DOCX ni se agregan pinouts, compatibilidades o instrucciones de instalación del parlante sin ficha OEM.
 - Cambio de un párrafo en el texto del apartado; sin cambios de estructura, IDs, enlaces, CSS, JS o imágenes. QA pendiente.
+
+
+## Implementación segura de parlante — Parte VII (2026-12-02)
+
+- Archivo: `modulos/modulo2.html`; respaldo exacto previo: blob SHA `14cfb9d59ec27d2fe8bbc65faa2a7b275f9ce3a9`.
+- Se incorpora el apartado 2.3.4 «Servicio de parlante» con alcance funcional general, compatibilidad por modelo/revisión, consulta obligatoria de ficha/diagrama oficial, prohibición de inferir pinouts por color, protección de cableado, fijación sin interferir con sistemas de seguridad/piezas móviles y prueba autorizada.
+- No se agregan asignaciones de pines, colores, calibres, ubicaciones ni modelos específicos que no estén respaldados por ficha OEM.
+- Se mantiene el requisito de privacidad para micrófono de 2.3.3. No se importa la recomendación de ocultar el micrófono ni de mantener su existencia en secreto.
+- Cambio de un bloque HTML autónomo. QA pendiente.

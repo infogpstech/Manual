@@ -1508,3 +1508,6 @@
 
 
 | 2026-12-02 | modulos/modulo2.html, documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_revision_MAN-UX115.md, documentos/gestion/Tareas_activas_12.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se incorpora una salvaguarda de privacidad en el servicio de micrófono: autorización, información/consentimiento aplicable, no captación encubierta y acceso restringido. |
+
+
+| 2026-12-02 | modulos/modulo2.html, documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/Tareas_activas_13.md, documentos/gestion/checkpoint.md, documentos/gestion/checkpoint_historico.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se añade apartado general de servicio de parlante sin pinouts no verificados; se normaliza la gestión documental y el límite de checkpoint/tareas. |
