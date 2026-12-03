@@ -836,3 +836,5 @@
 - M3, Smart Key: commit `093683112011a86ce58c3d70e1d977a6c8febd66` separa la activación del modo ignición para observar testigos (dos pulsaciones sin pedales, según fuente y sujeto al manual del vehículo) del arranque del motor (una pulsación con freno/embrague cuando corresponda). No se presenta la secuencia como universal.
 
 - Corrección visual de testigos: se conserva la lámina completa de siete símbolos en `assets/images/m3_testigos_tablero_compacto.webp` (560×248), reduciendo todos los iconos y preservando sus etiquetas; M3 usa esta lámina compacta y mantiene la lista accesible. Commit asset `4ea9075e4526c013d906962ad38e29384a91d086`, M3 `0a458e63a6b20f6065fea5851313d82deb073102`, CSS `c5c49bd1ec07db4d75c8f3416d5b9c0c7166ee86`. El recorte individual temporal se eliminó en `cf1afb8997e5674b070bb3d0a5c116d82ecb18e6` para evitar dejar un asset sin uso.
+
+- Ajuste final de la lámina compacta: commit `1d5147113615f818aef96de33d9a2ea2c138965d` corrige el salto de línea de la etiqueta TMS y separa las etiquetas de los iconos; se inspeccionó la imagen generada y los siete testigos quedan legibles y sin superposición.
