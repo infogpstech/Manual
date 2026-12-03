@@ -14,7 +14,7 @@ Fecha de registro: 2026-12-03.
 - Aceptación: búsqueda completa del manual, diff acotado, sin ejemplos de programación AT o consulta interna de equipos GPS fuera de un anexo autorizado.
 
 ## MAN-MODULE-ST907-BACKUP-001 — módulo de instalación de GPS de respaldo
-- **Estado:** FUENTE AUDITADA; redacción M11 pendiente de revisión técnica.
+- **Estado:** IMPLEMENTADO; QA de navegador, revisión técnica final y Pages pendientes.
 - Auditoría: `documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md`; plan: `documentos/gestion/Plan_implementacion_MAN-UX-MODULE-ST907-001.md`.
 - Fuente primaria: `documentos/fuentes/GPS Tracker ST.docx`; PDF homónimo para cotejo visual/paginación. Evitar duplicar contenido entre ambos formatos.
 - Crear módulo adicional para instalación de unidad secundaria de respaldo a bordo junto con la unidad principal.
@@ -22,6 +22,8 @@ Fecha de registro: 2026-12-03.
 - Contrastar cada dato específico del ST-907 con la documentación del fabricante. Si el documento no respalda una ubicación, alimentación o conexión concreta, registrar la ambigüedad y no inventar pasos, pines, colores ni parámetros.
 - Evitar repetir el procedimiento común de instalación principal; enlazar a la sección existente cuando corresponda.
 - Aceptación: módulo autónomo, sin duplicación de pasos comunes, referencias verificables a fuente y revisión de imágenes/diagramas con hashes para evitar duplicados.
+- Implementación inicial: `modulos/modulo11.html`; se incorporan alcance CrediQ, separación física, tabla de pines, prefijo R2 y validación exclusiva de ubicación. Referencias PDF originales en páginas 1–2.
+- Navegación y QA ampliados a M11; commits de implementación y seguimiento registrados en `checkpoint.md`. No marcar completada hasta PASS de Chromium, navegación, axe y Pages.
 
 ## MAN-MODULE-JC371-DASHCAM-001 — módulo de instalación de Dashcam JC371
 - **Estado:** FUENTE AUDITADA; redacción M12 pendiente de resolver discrepancia de ubicación.
