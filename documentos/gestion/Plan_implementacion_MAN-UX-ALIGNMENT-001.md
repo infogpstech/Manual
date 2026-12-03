@@ -107,3 +107,11 @@ Normalizar la presentación de cuatro infografías M3, consolidar el formulario 
 ## Mejora de descubribilidad del scroll móvil — 2026-12-03
 - Se añade el texto «Desliza horizontalmente para ver la segunda imagen.» solo en móvil y se enlaza con aria-describedby a la región.
 - QA añade comprobación de texto, descripción accesible y visibilidad solo hasta 700px. Nuevo run pendiente.
+
+
+## Cierre final del bloque MAN-IMG-ALIGNMENT — 2026-12-03
+- Commit de hint móvil: d020603c54f3309f8825a64fba1b91a9e0777a51.
+- Run 47139830559: 67/67 PASS; navegación/teclado SUCCESS; axe-core SUCCESS; Pages 47139825964 SUCCESS.
+- Hint «Desliza horizontalmente para ver la segunda imagen.» visible solo en móvil, vinculado mediante aria-describedby. Región con role=region, aria-label, tabindex=0 y overflow-x:auto.
+- Móvil 390px: scrollWidth 812px, clientWidth 308px; imágenes 362×260 y 435×260, ambas cargadas y alineadas en la misma fila. Escritorio 1366px: ambas visibles en una fila; hint oculto. Documento sin overflow horizontal.
+- Todas las tareas MAN-IMG-SIZE-ALIGN-001, MAN-IMG-FORM-REPLACE-001, MAN-IMG-HEIGHT-001, MAN-REMOTE-ICON-COPY-001 y MAN-IMG-PAIR-001 COMPLETADAS.

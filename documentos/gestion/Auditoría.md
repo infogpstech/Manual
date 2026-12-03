@@ -5523,3 +5523,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Pareja 21/22: región accesible, ambas cargadas en la misma fila, 260px de alto; en móvil scrollWidth 812px frente a clientWidth 308px, sin overflow del documento.
 - Frase redundante de control remoto: 0 apariciones M3; M4/M7 mantienen sus iconos operativos.
 - Capturas M3 390/1366 inspeccionadas. Se agrega hint móvil de scroll con aria-describedby; QA de esta mejora pendiente.
+
+
+### Cierre MAN-IMG-ALIGNMENT-001 — 2026-12-03
+- Run final 47139830559: 67/67 PASS; navegación/teclado y axe-core SUCCESS; Pages 47139825964 SUCCESS.
+- Hint de desplazamiento móvil validado: texto visible solo móvil, aria-describedby correcto; scrollWidth 812/clientWidth 308 a 390px; imágenes 21/22 cargadas en una fila de 260px. En 1366px ambas aparecen juntas y hint oculto.
+- Cierra el bloque: MAN-IMG-SIZE-ALIGN-001, MAN-IMG-FORM-REPLACE-001, MAN-IMG-HEIGHT-001, MAN-REMOTE-ICON-COPY-001 y MAN-IMG-PAIR-001.

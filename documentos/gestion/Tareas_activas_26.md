@@ -62,7 +62,7 @@ Fecha de registro: 2026-12-03.
 - Aceptación: búsqueda textual y diff que demuestren la eliminación de esa frase exacta y preservación de las demás menciones.
 
 ## MAN-IMG-PAIR-001 — alinear imágenes 21 y 22 en horizontal
-- **Estado:** IMPLEMENTADA; QA base PASS y mejora de indicación móvil pendiente. Run 47138604866 confirma fila horizontal, scroll interno (812 px de contenido en 308 px visibles), 2 imágenes cargadas y 260 px de alto; se añade ahora un aviso visual para descubrir el desplazamiento.
+- **Estado:** COMPLETADA. Run 47139830559: 67/67 PASS; aviso móvil visible, aria-describedby y región desplazable con 2 imágenes cargadas a 260px, fila única, scroll interno 812/308px y documento sin overflow. En escritorio el aviso queda oculto.
 - Mostrar `m1_inspeccion_de_vehiculo_21.png` y `m1_inspeccion_de_vehiculo_22.png` una al lado de la otra.
 - No reducir el tamaño actual de las imágenes. Mantener sus dimensiones actuales; si el contenedor no permite el ancho, ajustar solo el layout/contenedor o permitir desplazamiento horizontal accesible en móvil, sin escalar las imágenes hacia abajo.
 - Aceptación: comparación visual y medidas a 390 px y escritorio, sin overflow de página ni pérdida de legibilidad.

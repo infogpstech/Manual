@@ -700,3 +700,12 @@
 - M3 responsive 390/1366: 4 infografías con límites del formulario; 1 formulario WebP canónico y enlace seguro; alturas 100/120 px de imágenes de encendido; pareja 21/22 horizontal y 260px; scroll móvil 812/308px; 0 overflow documento; frase redundante ausente.
 - Artefacto QA: 15744465285. Capturas inspeccionadas: production-module-m3-390.png y production-module-m3-1366.png.
 - Se agrega hint móvil «Desliza horizontalmente para ver la segunda imagen.» y aria-describedby; CSS/script nuevos pendientes de QA.
+
+
+### MAN-CP-MAN-IMG-ALIGNMENT-COMPLETE
+- Fecha: 2026-12-03. HEAD base: d020603c54f3309f8825a64fba1b91a9e0777a51. Rama: redesign/manual-ux-2026-11-30.
+- Run final 47139830559: 67/67 PASS; navegación/teclado SUCCESS; axe-core SUCCESS; Pages run 47139825964 SUCCESS.
+- M3 390/1366: cuatro infografías con límites del formulario; formulario único WebP canónico con enlace ampliado; alturas 100/120px de las imágenes de encendido; párrafo redundante ausente y M4/M7 preservados.
+- Pareja 21/22: 2 imágenes cargadas, 260px, misma fila; scroll interno móvil 812/308px, hint visible solo móvil, aria-describedby/region/tabindex correctos; sin overflow de página.
+- Artefacto QA visual: 15745415758. QA navigation: 15744471572. QA accessibility: 15744181146.
+- Bloque de imágenes M3 COMPLETADO. Siguiente prioridad: redactar e integrar M11 ST-907; después M12 JC371 requiere resolver discrepancia de ubicación del parabrisas antes de fijar el punto de montaje. main no modificada.
