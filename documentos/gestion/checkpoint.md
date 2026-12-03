@@ -2572,3 +2572,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
 - Changelog actualizado con flujo diagnóstico M8.
 - Commit: `017fb621a15a480edf23b62a486bba4818e109db`.
+
+
+### MAN-CP-MANUAL-REGRESSION-2026-12-02
+- Barrido global M1–M10: div balanceados, IDs únicos, alt presentes, flujos M8/M9 correctos, iconos M7 y EPC M3 correctos.
+- Commit: `579dc490f3f8ae359fcc34cd4f24f82ef88fc2ad`.
