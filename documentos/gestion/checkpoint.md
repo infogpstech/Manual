@@ -2606,3 +2606,8 @@
 - Los iconos solo identifican los botones de cierre/apertura. No se asocian genéricamente con bomba o ignición; cualquier aplicación a esas funciones requiere instrucción explícita y validación OEM.
 - Respaldos: M3 `cf730edcf6e64b3eb1be68512ab4933a6b7ee18c`; mockup M3 `9942bd4b213ba0306c6c8a728649cc9dddc3f9c7`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; mockup M4 `6dc7b8e163a741441abf2892ae836560b9a0c9c2`.
 - Commit de registro: `30cba54e0ba7eaa6e2ab020a523caab6550ac706`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-IMPLEMENT
+- M3 añade una leyenda lock/unlock bajo la figura de controles; los iconos identifican cierre y apertura sin asociarlos a otros circuitos.
+- Commit: `e6af900fe8e5ec6579892b573557ec33d57b3a8f`.
