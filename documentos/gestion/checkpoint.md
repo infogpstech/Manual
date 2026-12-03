@@ -2411,3 +2411,8 @@
 ### MAN-CP-MAN-INDICATORS-001-RECORD
 - Auditoría actualizada con comparaciones inversas, blobs, conteos y revisión estática sin bloqueantes.
 - Commit: `a572f91e5f98cad9825b7b16307f493d41b238cf`.
+
+
+### MAN-CP-MAN-INDICATORS-001-RECORD
+- Plan UX097 registra el resultado estático de EPC en M3 y mantiene QA navegador pendiente.
+- Commit: `eba428232d7475ba7cb877fd31c8def22bb0d2c5`.
