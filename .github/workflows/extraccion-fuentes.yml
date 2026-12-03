@@ -105,18 +105,25 @@ jobs:
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
       - name: Integrate verified image16 and image17 into M3
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_infografia_m3.py
       - name: Integrate reception and identity infographics into M3
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_imagenes_recepcion_m3.py
       - name: Integrate safety and ignition images into M3
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_imagenes_seguridad_m3.py
       - name: Integrate supplementary WMF and EMF visuals into M3
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_imagenes_vectoriales_m3.py
       - name: Integrate annotated reception order form into M3
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_formato_orden_trabajo_m3.py
       - name: Integrate and organize tool images in M5
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_herramientas_m5.py
       - name: Integrate Sleep Mode and engine-warning icons into M7
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') }}
         run: python scripts/integrar_iconos_sleep_mode_m7.py
       - name: Audit Word to HTML content parity candidates
         run: python scripts/auditar_paridad_word_html.py
