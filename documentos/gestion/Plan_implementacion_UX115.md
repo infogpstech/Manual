@@ -142,3 +142,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - 593–634: atención de reclamos y no arranque. Desconectar GPS (603–605) no equivale a desconectar batería. La restauración del circuito original no autoriza improvisar conexiones.
 - 635–660: señal de ignición y botón de pánico; cobertura temática M4/M7, sin importar colores/pines no verificados.
 - Próximo: construir matriz granular M6/M8 por subpaso y cerrar candidatos restantes; no modificar HTML mientras no exista omisión concreta validada.
+
+## Implementación M6 — verificación posterior a desinstalación
+- Tarea atómica: MAN-UX115-M6-POSTCHECK-01.
+- Respaldo M6: blob `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`.
+- Cambio previsto: hacer explícita la comprobación condicional de las funciones/circuitos realmente intervenidos, siguiendo procedimiento específico del vehículo.
+- Límites: no añadir secuencia eléctrica, prueba de corte, desconexión de batería ni conducción. No tocar M7 ni MAN-UX-SAFETY-011.
+- Aprobación: solo tras diff acotado, Code Review y prueba de estructura HTML.
