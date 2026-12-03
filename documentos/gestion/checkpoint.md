@@ -2651,3 +2651,8 @@
 ### MAN-CP-MANUAL-LOCK-UNLOCK-REGRESSION
 - Regresión final: lock/unlock 1/1 en M3/M4/M7; 120 imágenes M1–M10 con alt, IDs únicos y div balanceados.
 - Commit: `53937f27afc2d974ef9d62d00c6e05212efe05a5`.
+
+
+### MAN-CP-MANUAL-LOCK-UNLOCK-REGRESSION
+- Auditoría registra cobertura final de los iconos y la restricción de no generalizar a bomba/ignición.
+- Commit: `4646aaf03e2975b1bfb9cb7d143c173827062dcb`.
