@@ -2970,3 +2970,10 @@
 - MAN-UX113 cerrada: anterior/siguiente/volver al inicio en diez módulos; M5→M6→M5 probado; M1/M10 sin enlaces de extremo inválidos.
 - Capturas M3 390px y 1366px inspeccionadas. MAN-UX110/111 continúan en curso para revisión de otras imágenes/procedimientos.
 - MAN-UX114/117 inician segunda ronda de tipografía/títulos; QA pendiente.
+
+
+### MAN-CP-MAN-UX114-117-SECOND-PASS
+- Fecha: 2026-12-03. HEAD previo al registro: `23d1ce44c1f85d150c787a923952b2a81f7bc419`.
+- MAN-UX112 y MAN-UX113 cerradas según run 47021804830: 63/63 visual, 105/105 navegación, axe 22 escaneos/0 violaciones, Pages SUCCESS.
+- MAN-UX114/117 avanzan: títulos M4/M7/M8/M9 simplificados; tarjetas de pasos M3/M8/M9 alineadas a izquierda; párrafos mantienen justificación y guionado.
+- Commit de producto `23d1ce44c1f85d150c787a923952b2a81f7bc419`; QA completo pendiente.

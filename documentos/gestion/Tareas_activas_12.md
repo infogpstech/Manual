@@ -135,3 +135,19 @@
 - Las imágenes de los pasos aumentan a 120–130px de ancho disponible en móvil y 100px de alto, manteniendo el texto junto a ellas.
 - QA se amplía para validar alineación de títulos, justificación y guionado en M1–M10.
 - Estado: EN CURSO; pendiente workflow y revisión visual de las nuevas capturas.
+
+
+### MAN-UX112 — CIERRE (2026-12-03)
+- Run 47021804830: QA visual 63/63 PASS; estilos Lock/Unlock transparentes, padding 0 y radio 0; 0 imágenes rotas/overflow/discrepancias.
+- PNG originales conservados. Estado: COMPLETADA.
+
+### MAN-UX113 — CIERRE (2026-12-03)
+- Run 47021804830: navegación/teclado 105/105 PASS; M1–M10 con labels/hrefs correctos; M5→M6→M5 PASS; 0 excepciones JS.
+- axe-core: 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- Estado: COMPLETADA.
+
+### MAN-UX114/117 — segunda ronda editorial (2026-12-03)
+- Se acortan títulos redundantes de M4/M7/M8/M9 manteniendo IDs, numeración y contenido técnico.
+- Texto de tarjetas de pasos/flujo en M3/M8/M9 se alinea a la izquierda para evitar huecos excesivos; párrafos extensos continúan justificados con guionado automático.
+- M3 títulos ya simplificados; se mantiene la explicación completa en el cuerpo.
+- Estado: EN CURSO; pendiente QA del commit 23d1ce4 y revisión visual de todas las secciones.

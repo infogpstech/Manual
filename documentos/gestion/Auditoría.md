@@ -4880,3 +4880,18 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Navegación: barra al final de main en M1–M10; anterior/siguiente correcto, retorno «Volver al inicio»; M5→M6→M5 PASS; no quedan bloques legacy.
 - Capturas M3/390 y M3/1366 inspeccionadas: imágenes vinculadas a los pasos, EPC reducido, barra de navegación al final con distribución responsive correcta.
 - MAN-UX112 y MAN-UX113 cerradas.
+
+
+### MAN-UX112/113 — resultados de verificación final (2026-12-03)
+- Run 47021804830: QA visual 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- Lock/Unlock: 24px, fondo transparente, padding 0, radio 0. PNG originales intactos.
+- Navegación: barra al final de main en M1–M10; labels/hrefs correctos; M5→M6→M5 PASS; no quedan bloques legacy.
+- Capturas M3/390 y M3/1366 inspeccionadas; navegación móvil con «Volver al inicio», «Anterior» y «Siguiente» correctamente distribuida.
+- MAN-UX112 y MAN-UX113 cerradas.
+
+### MAN-UX114/117 — segunda ronda (2026-12-03)
+- Respaldos exactos antes del cambio: M4 `572902ba01bf0504fda5e02af348e5bbb52e97de`; M7 `d8eb475cafe7e4bb69c6bfda485c84c9adacc006`; M8 `54c5362e63116ecd9832e91fe6930c6042e52c7b`; M9 `ed7b946f19eaffd140031546a530591d02b888f5`; CSS `92eea816c395bdc24fb25d6972f1319b4ae7dd25`; QA `34dc551252d5a15c343d0766021a2cd0d0b4fcd9`.
+- Se acortan títulos de M4/M7/M8/M9 sin modificar el cuerpo técnico, IDs o numeración.
+- Captura M9/390 previa mostró distribución excesiva de espacios en tarjetas de cinco pasos; se alinea el texto de tarjetas de flujo/diagnóstico a la izquierda. También se aplica a los textos compactos de paso M3; párrafos largos siguen justificados.
+- El harness comprueba títulos a la izquierda, párrafos justificados con hyphenation y tarjetas de pasos alineadas a la izquierda.
+- Run 47022490483 aprobó la primera ronda M3: 63/63 responsive, 105/105 navegación, axe 22 escaneos/0 violaciones, Pages SUCCESS. El commit 23d1ce4 tiene ejecución pendiente.

@@ -127,3 +127,11 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Se acortan títulos redundantes de M3 sin cambiar IDs; H1–H4 de módulos se alinean a la izquierda. Párrafos siguen justificados y reciben guionado automático.
 - Se amplían ligeramente imágenes de los pasos en móvil (100px alto) para mejorar legibilidad manteniendo la composición lado a lado.
 - El nuevo harness verifica alineación, justificación y guionado en todos los módulos; ejecución pendiente.
+
+
+## Cierre MAN-UX112/113 y avance MAN-UX114/117 — 2026-12-03
+- Run 47021804830 SUCCESS: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones; Pages build/deploy SUCCESS.
+- MAN-UX112 y MAN-UX113 cerradas.
+- Primera ronda M3 de títulos/tipografía aprobada en run 47022490483: responsive 63/63 PASS, navegación 105/105 PASS, axe 22 escaneos/0 violaciones, Pages SUCCESS.
+- Se acortan títulos redundantes de M4/M7/M8/M9 manteniendo IDs y numeración; las tarjetas de pasos en M3/M8/M9 pasan a alineación izquierda, mientras los párrafos extensos siguen justificados y con guionado.
+- QA del commit 23d1ce4 pendiente.
