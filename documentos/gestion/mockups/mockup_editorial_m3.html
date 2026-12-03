@@ -28,6 +28,11 @@ p{margin:.5rem 0 1rem;text-align:justify}
 .media-grid .media{margin:0;padding:10px;border:1px solid var(--line);border-radius:8px;min-width:0}
 .media-grid img{max-height:420px}
 .note{padding:12px 14px;border-left:3px solid #777;background:#f5f5f3;border-radius:4px;margin:14px 0}
+.warning-box{display:flex;align-items:flex-start;gap:12px;padding:14px;margin:16px 0;border:1px solid var(--line);border-left:3px solid #777;border-radius:6px;background:#f5f5f3;text-align:left}
+.warning-icon{display:block;flex:0 0 34px;width:34px;height:34px;max-width:34px;object-fit:contain;margin:0}
+.warning-box>div{min-width:0;flex:1}
+.warning-box strong{display:block;margin:0 0 4px;color:var(--accent)}
+.warning-box p{margin:0;text-align:left;line-height:1.5}
 @media(max-width:700px){
  body{background:#fff}
  .preview{margin:0;padding:16px;border:0;border-radius:0}
@@ -46,6 +51,7 @@ p{margin:.5rem 0 1rem;text-align:justify}
 
 <h2>3.1.1. Preparación de materiales y herramientas</h2>
 <p>Reunir los materiales y componentes necesarios antes de iniciar la recepción del vehículo.</p>
+<div class="warning-box"><img class="warning-icon" src="../../../assets/images/warning_icon1.png" alt="" aria-hidden="true"><div><strong>NOTA DE SEGURIDAD CRÍTICA:</strong><p>Antes de proceder a encender o realizar pruebas en un vehículo con <strong>transmisión manual</strong>, verificar que la palanca de cambios se encuentre en posición de <strong>NEUTRO</strong> y que el <strong>freno de emergencia</strong> esté totalmente activado. Esto evita movimientos accidentales que podrían causar daños materiales o lesiones graves.</p></div></div>
 <div class="media-grid">
 <figure class="media"><img src="../../../assets/images/m1_inspeccion_de_vehiculo_1.png" alt="Materiales consumibles para instalación: cinta aislante, bridas plásticas y cinta doble cara."><figcaption>Materiales consumibles</figcaption></figure>
 <figure class="media"><img src="../../../assets/images/m1_inspeccion_de_vehiculo_2.png" alt="Tipos de terminales eléctricos: terminal hembra, terminal de unión y terminal de anillo."><figcaption>Terminales eléctricos</figcaption></figure>
@@ -54,7 +60,11 @@ p{margin:.5rem 0 1rem;text-align:justify}
 
 <h2>3.1.2. Formulario de orden de trabajo</h2>
 <p>El registro reúne la información del cliente, del vehículo y del servicio solicitado. Se conservan los dos documentos porque representan formatos distintos y no se ha verificado equivalencia visual.</p>
+<h3>Datos de la orden de instalación</h3>
 <figure class="document"><img src="../../../assets/images/m1_inspeccion_de_vehiculo_4.png" alt="Ejemplo de orden de instalación con datos del cliente, vehículo, instalación y tipo de servicio."><figcaption>Ejemplo de orden de instalación</figcaption></figure>
+<h3>Formulario de Tracklink</h3>
+<p>La orden de trabajo debe incluir la información solicitada en el formulario.</p>
+<div class="warning-box"><img class="warning-icon" src="../../../assets/images/warning_icon.png" alt="" aria-hidden="true"><div><strong>IMPORTANTE:</strong><p>Es muy importante llenar las ordenes correctamente con toda la información solicitada en el formulario.</p></div></div>
 <figure class="document"><img src="../../../assets/images/m1_inspeccion_de_vehiculo_5.png" alt="Formulario de orden de trabajo TRACKLINK con campos de cliente, vehículo, servicio, estado del vehículo y firmas."><figcaption>Formulario de orden de trabajo TRACKLINK</figcaption></figure>
 
 <h2>3.1.3. Recepción del vehículo</h2>
@@ -117,6 +127,14 @@ p{margin:.5rem 0 1rem;text-align:justify}
 
 <h2>3.1.7. Inspección física del interior del vehículo</h2>
 <p>Revisar el estado de los componentes interiores y documentar daños, desgaste o faltantes identificados durante la inspección.</p>
+<h3>Condiciones generales del interior</h3>
+<ul>
+<li><strong>Paneles y cubiertas:</strong> comprobar que no falten plásticos, tapas o paneles y que no presenten rayaduras, fracturas o señales de manipulación.</li>
+<li><strong>Parabrisas:</strong> verificar si presenta fisuras o astillamientos y revisar el polarizado para detectar burbujas, rayones o quemaduras.</li>
+<li><strong>Tapizados y alfombras:</strong> revisar si los asientos están sucios o manchados y comprobar su desplazamiento, el ajuste del respaldo y las funciones eléctricas cuando corresponda.</li>
+<li><strong>Herramientas y llanta de repuesto:</strong> confirmar la presencia del kit de herramientas y de la llanta de repuesto.</li>
+</ul>
+<div class="warning-box"><img class="warning-icon" src="../../../assets/images/warning_icon.png" alt="" aria-hidden="true"><div><strong>IMPORTANTE:</strong><p>Registrar cualquier anomalía en el funcionamiento de estos componentes en la orden de trabajo.</p></div></div>
 <div class="media-grid">
 <figure class="media"><img src="../../../assets/images/m1_inspeccion_de_vehiculo_16.png" alt="Vista del interior del vehículo desde la puerta abierta, con asiento, alfombra y paneles de cabina."><figcaption>Vista general del interior</figcaption></figure>
 <figure class="media"><img src="../../../assets/images/m1_inspeccion_de_vehiculo_17.png" alt="Vista del tablero y la consola central de una camioneta, con volante, pantalla y controles."><figcaption>Tablero y consola central</figcaption></figure>

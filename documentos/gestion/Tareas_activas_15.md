@@ -16,3 +16,13 @@
 - Validación: ejecutar workflow `qa-visual-manual.yml`; revisar capturas M3 móvil/escritorio y reporte; corregir fallos confirmados.
 - Beta: crear lista separada de pruebas posteriores al despliegue. Beta con usuarios no bloquea esta tarea ni la siguiente.
 - Siguiente tras cierre: continuar revisión visual Chromium de los mockups M1–M10 y después MAN-UX114/117 global.
+
+### Implementación — MAN-UX110/111-M3-CHROMIUM-01
+- Respaldo exacto del mockup anterior: blob `9ef3300ff7271484a02cf74a49802178416ff783`.
+- Respaldo exacto del script QA anterior: blob `2481e380c1c0eaf5accbfb59e269f936154ab53f`.
+- Mockup actualizado: incorpora los tres avisos presentes en producción M3 y sus iconos decorativos marcados `aria-hidden=true`; ahora representa 36 imágenes y 3 avisos.
+- Se añadió estilo de aviso compacto con icono de 34×34 px, texto alineado a la izquierda y distribución flexible.
+- QA Chromium ampliado para verificar conteo de imágenes/avisos, carga de iconos, dimensiones, alineación de avisos, centrado de medios y composición de tarjetas a 360/390/768/1366.
+- Se ajustó la regla de alt del QA: las imágenes con `alt=""` se aceptan como decorativas solo cuando llevan `aria-hidden=true` o `role=presentation`.
+- No se modificó el HTML productivo M3.
+- Workflow Chromium pendiente de ejecución y revisión de capturas.

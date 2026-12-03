@@ -171,3 +171,11 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Inspeccionar capturas reales de Chromium antes de aprobar.
 - No tocar HTML productivo M3.
 - La Beta posterior al despliegue se documenta por separado y no bloquea el avance.
+
+### Implementación MAN-UX110/111-M3-CHROMIUM-01 — 2026-12-03
+- Mockup M3 completado con los tres avisos de fuente y sus iconos decorativos.
+- Estilos de avisos: 34×34 px, flex alineado al inicio, texto independiente y sin desbordamiento.
+- QA visual amplía los controles específicos M3 para 36 imágenes, 3 avisos, iconos, centrado de medios y tarjetas.
+- Se mantienen las 40 ejecuciones de mockups M1–M10 y los 20 controles de páginas productivas existentes.
+- Respaldos: mockup 9ef3300ff7271484a02cf74a49802178416ff783; script 2481e380c1c0eaf5accbfb59e269f936154ab53f.
+- No se modifica HTML productivo. Pendiente ejecutar workflow y revisar capturas M3.

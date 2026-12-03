@@ -5185,3 +5185,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - El workflow Chromium ya captura 10 mockups en cuatro viewports (360, 390, 768, 1366) y 20 páginas productivas. El script valida HTTP, overflow, imágenes rotas, alt y errores JS, pero no comprueba avisos faltantes, correspondencia de activos ni alineación de los pasos M3.
 - Riesgo: maqueta visual incompleta puede inducir aprobación visual con contenido/avisos no representados.
 - Decisión: completar solo el mockup y los asserts de QA; no modificar M3 productivo ni alterar procedimientos. Registrar pruebas Beta posteriores al despliegue como seguimiento no bloqueante.
+
+### Resultado de implementación — MAN-UX110/111-M3-CHROMIUM-01
+- Se incorporan al mockup los tres avisos faltantes con sus iconos decorativos: 36 imágenes en total, coincidentes con el conteo de producción M3.
+- Se incorpora estilo específico de avisos, con icono 34×34, texto legible y alineación flexible.
+- Se amplía `scripts/qa/visual-manual.cjs` con asserts de cantidad de avisos/medios, carga y dimensión de iconos, alineación de avisos y centrado de medios.
+- Se corrige el control de accesibilidad automatizado para admitir imágenes decorativas vacías solo si están marcadas `aria-hidden=true` o `role=presentation`.
+- Respaldos: mockup `9ef3300ff7271484a02cf74a49802178416ff783`; script `2481e380c1c0eaf5accbfb59e269f936154ab53f`.
+- No se modifica `modulos/modulo3.html`. Pendiente QA Chromium y revisión de capturas.
