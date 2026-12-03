@@ -352,3 +352,8 @@
 - Se amplió QA visual productivo a M1–M12 y se añadieron comprobaciones de imágenes, alt, ausencia de PDF y contenido mínimo (7c74ddba9e63f5d52356852338060c590b0561ab).
 - Navegación y axe-core se ampliaron en 91a73c192e831473927ccb0368041d858a20a07d y 7daeb6a15fb45f56ca2d63ae11bea2fea5760bbd.
 - Integración M12 en rerun del workflow; verificar commit automático y resultados antes de cerrar.
+
+
+## MAN-CP-MAN-MODULE-JC371-ITER-003 — CRC DOCX
+- Run 47212739693 falló al leer `word/media/image13.png` por CRC histórico incorrecto en el paquete DOCX; el extractor existente ya aplica la misma tolerancia controlada.
+- Se incorpora ese tratamiento al integrador JC371 en commit 8de6a6482f75f0529912a591cee040ca9bfa4fdb. Repetir workflow y validar imágenes extraídas.

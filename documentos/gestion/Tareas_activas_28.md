@@ -90,3 +90,9 @@ Fecha: 2026-12-03.
 - QA visual M12 añadido: 7c74ddba9e63f5d52356852338060c590b0561ab.
 - QA navegación/teclado y axe-core actualizados a 12 módulos.
 - Pendiente: confirmar ejecución del integrador, imágenes resultantes, Code Review y suites completas.
+
+
+### MAN-MODULE-JC371-001 — iteración CRC
+- Run 47212739693: extracción y mapa PASS; integrador M12 bloqueado por CRC histórico de un miembro DOCX (`word/media/image13.png`).
+- Se aplica el mismo bypass CRC ya usado por los extractores del proyecto: 8de6a6482f75f0529912a591cee040ca9bfa4fdb.
+- Pendiente rerun completo, revisión de imágenes, QA y Code Review.

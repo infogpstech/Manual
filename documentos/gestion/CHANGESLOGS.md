@@ -1922,3 +1922,6 @@
 
 
 | 2026-12-03 | scripts/integrar_dashcam_jc371.py, scripts/qa/visual-manual.cjs, scripts/qa/navigation-manual.cjs, scripts/qa/accessibility-manual.cjs, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se corrige validación del integrador y se amplían pruebas visuales, navegación y axe-core a M12. Ejecución de integración pendiente de confirmar. |
+
+
+| 2026-12-03 | scripts/integrar_dashcam_jc371.py, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se adapta el integrador al CRC histórico del DOCX JC371 usando el tratamiento ya aplicado por los extractores existentes. Rerun pendiente. |
