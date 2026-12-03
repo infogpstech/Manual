@@ -909,3 +909,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Code Review estático: 0 bloqueantes y 0 no bloqueantes.
 - Límite: los iconos no se asignan genéricamente a bomba de combustible o ignición. Si un vehículo activa esas funciones al pulsar el control, debe existir un procedimiento específico y validación OEM antes de incluirlo.
 - QA visual en navegador pendiente.
+
+
+### Regresión ampliada lock/unlock M3/M4/M7 — 2026-12-02
+- Los tres módulos tienen exactamente 1 lock y 1 unlock en sus contextos: M3 leyenda del control remoto, M4 filas de verificación, M7 pasos Sleep Mode/apertura.
+- M1–M10: 120 imágenes, 0 atributos alt ausentes, 0 IDs duplicados, div balanceados en los diez módulos.
+- M7 sin referencia al WebP compuesto; CSS productivo mantiene `.remote-control-icon`.
+- Resultado: PASS estático. La asociación de botones con bomba/ignición queda condicionada a documentación OEM específica; no se añade como comportamiento universal.
