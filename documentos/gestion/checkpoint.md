@@ -2837,3 +2837,8 @@
 - Run `47010051794`: alturas estándar 260px y warning 34×34 correctos; dos lock/unlock inline de M3 se renderizaron 203×260 por especificidad de `.img-container img` sobre `.remote-control-icon`.
 - Se añade override `.img-container img.remote-control-icon` para 24px/inline; script excluye iconos de la regla de altura estándar.
 - Pendiente repetir QA completa; no cambia recursos ni texto.
+
+
+### MAN-CP-MAN-UX-AUDIT-RESTORE
+- Se restaura `documentos/gestion/Auditoría.md` desde la versión previa a la actualización MAN-UX-IMG-HEIGHT-002 y se añade al final el hallazgo de especificidad CSS M3. Se conserva por separado el registro de tareas en `Tareas_activas_7.md`.
+- Auditoría restaurada desde blob/versión anterior al commit `efcab333c62458d05d3b191b9f40ededdb60ceeb`; no se pierde historial ni cambios de tareas.

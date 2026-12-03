@@ -1443,3 +1443,6 @@
 
 
 | 2026-12-03 | assets/css/style.css, scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-HEIGHT-002 | Chromium detectó lock/unlock inline M3 escalados a 203×260 por especificidad CSS; se añade override de 24px y se ajusta test para excluir iconos de altura editorial. Repetición pendiente. |
+
+
+| 2026-12-03 | documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-AUDIT-RESTORE | Se restaura el contenido completo de Auditoría.md desde la versión previa y se añade el registro MAN-UX-IMG-HEIGHT-002; los registros de tareas permanecen en Tareas_activas_7/10. |
