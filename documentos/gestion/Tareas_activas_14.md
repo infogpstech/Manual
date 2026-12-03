@@ -144,3 +144,10 @@
 - Añadir solo la causa general y la derivación de cualquier revisión eléctrica a personal autorizado/procedimiento aprobado. No incluir reconexión, puentes ni intervención durante triage.
 - Bloqueos: reubicación oculta, REC/modelos, fusibles/relés, pines, pruebas de corte, desconectar GPS para arrancar y colores de señal. MAN-UX-SAFETY-011 P0 sigue bloqueada.
 - Próximo: respaldar M8, implementar, revisar diff/Code Review y QA.
+
+
+### Resultado de implementación MAN-UX115-M8-POWER-01
+- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
+- Archivo: modulos/modulo8.html, sección 8.2.1.
+- Se añadió interrupción de alimentación como causa posible y derivación segura de la comprobación eléctrica, sin manipulación de conductores durante el triage.
+- Code Review estático preliminar PASS; QA pendiente.

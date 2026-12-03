@@ -235,3 +235,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - No importar reubicación oculta, duración de respaldo interno, REC/modelos no validados, pruebas de fusibles/relés, pines ni cortes.
 - Mantener MAN-UX-SAFETY-011 P0 bloqueada; M8 remite actualmente a un apartado M7 que contiene un método de prueba de corte.
 - Siguiente: respaldar M8, implementar el párrafo/bullet, Code Review y QA.
+
+
+### Implementación — MAN-UX115-M8-POWER-01
+- Se añade a M8 8.2.1 la interrupción de alimentación como causa posible de ausencia de ubicación.
+- Se limita la respuesta a registrar indicadores y remitir la revisión eléctrica a personal autorizado/procedimiento aprobado; sin reconexiones ni manipulación de circuitos durante triage.
+- Respaldo: f1bdb3292a86b14774ab601f0d1fa37e6bb0036c. Code Review estático preliminar PASS.
+- QA Chromium/axe/Pages pendiente.

@@ -1,10 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PARITY-FIX
-- Fecha: 2026-12-03. HEAD previo: `0a6afef4f4f8047e4f7f590280ca01ac35584276`.
-- Run 47024825809 llegó a la nueva auditoría, pero falló con NameError: tokens no definido debido a una sustitución incompleta del optimizador. Se corrigen las referencias a words() y se reemplaza el cálculo difuso por cobertura de términos precalculados.
-- Run parity-only nuevo con commit [parity-only] pendiente. El comparador sigue siendo candidato y exige revisión humana.
-
 ### MAN-CP-MAN-UX115-PARITY-RUN
 - Fecha: 2026-12-03. HEAD de código: 3ce7e93bac558840aefcbb772798ea41c2aaf256.
 - Se corrigió el TypeError del resumen del comparador Word→HTML convirtiendo el índice de bloque a cadena.
@@ -249,3 +244,12 @@
 - Decisión: añadir causa general y derivar la comprobación eléctrica a personal autorizado/procedimiento aprobado, sin reconectar ni manipular conductores durante triage.
 - Mantener bloqueados métodos de fusibles/relés, pines, cortes, REC/modelos no validados y reubicación oculta. MAN-UX-SAFETY-011 P0 sigue bloqueada.
 - Próximo: respaldar e implementar en M8 8.2.1, Code Review y QA.
+
+### MAN-CP-MAN-UX115-M8-POWER-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de inicio: 24e75edb90c8cf4140668b86787f26672cd8a85b.
+- Se implementa MAN-UX115-M8-POWER-01 en M8 8.2.1.
+- Se añade interrupción de alimentación como causa posible de ausencia de ubicación y se deriva la comprobación eléctrica a personal autorizado/procedimiento aprobado, sin reconectar ni manipular conductores durante triage.
+- Respaldo M8: f1bdb3292a86b14774ab601f0d1fa37e6bb0036c.
+- Code Review estático preliminar PASS; QA Chromium responsive, navegación/teclado, axe-core y Pages pendientes.
+- Próximo: ejecutar workflow y revisar artefactos; mantener MAN-UX-SAFETY-011 P0 bloqueada.

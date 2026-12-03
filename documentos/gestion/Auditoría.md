@@ -5121,3 +5121,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - No importar: reubicación oculta del equipo (501), sustitución REC o lista de modelos sin proceso validado (493, 496, 513–514), pruebas con probador/multímetro en fusibles (543–547), inversión de relés y terminales (570), desconectar GPS y volver a arrancar (603–605), pines 30/87a y activación manual de relés (609–611), cortes o reconexiones genéricas (619–634), colores/pines de ignición y botón de pánico (638–660).
 - Riesgo cruzado: M8 8.1.2 remite la revisión de señal de ignición a M7; M7 conserva el procedimiento de prueba de corte marcado por MAN-UX-SAFETY-011 P0. No desbloquear ni usar ese método; mantenerlo registrado para revisión separada.
 - Resultado: una omisión general segura para M8 8.2.1; los demás candidatos están cubiertos o bloqueados por falta de documentación OEM/procedimiento aprobado.
+
+
+### MAN-UX115-M8-POWER-01 — implementación y Code Review
+- Se actualiza M8 8.2.1: se añade la interrupción de alimentación como posible causa de ausencia de ubicación y una indicación para registrar indicadores y derivar la comprobación eléctrica a personal autorizado/procedimiento aprobado.
+- No se incluyen pasos de conexión, reconexión, puentes ni manipulación de circuitos durante el triage. No se importa la recomendación de reubicar el GPS en un lugar oculto ni duración de batería interna.
+- Comparación contra respaldo M8 f1bdb3292a86b14774ab601f0d1fa37e6bb0036c: ajuste de una frase e inserción de un único punto de lista en 8.2.1.
+- Code Review estático: etiquetas balanceadas en relación con el respaldo, IDs únicos; no se modifican tablas de no-arranque ni la referencia de señal de ignición a M7.
+- Pendiente: QA Chromium responsive, navegación/teclado, axe-core y Pages.
