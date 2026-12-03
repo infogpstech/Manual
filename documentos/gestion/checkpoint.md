@@ -247,3 +247,11 @@
 - Implementación: `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`.
 - Se mantiene la restricción editorial de no añadir instrucciones de captación encubierta o secreto del micrófono.
 - Pendiente: verificar el diff y el workflow de publicación/QA sobre el HEAD resultante.
+
+
+### MAN-CP-MAN-EDITORIAL-NOLEGAL-001 — norma editorial registrada
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Se incorpora en `documentos/gestion/Normas_repositorio.md` una norma permanente: no introducir términos, obligaciones ni interpretaciones legales ausentes del manual o no solicitadas por el responsable.
+- Se distingue expresamente la ampliación técnica permitida: aclarar conceptos y procedimientos sin alterar los términos, alcance ni sentido original.
+- Criterio de micrófono: el técnico trata el servicio solo con el titular del vehículo/contrato o contratante indicado y no lo menciona a personas ajenas al contrato.
+- Aplicación: todas las futuras tareas de edición, revisión y ampliación de contenido.
