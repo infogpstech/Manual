@@ -928,3 +928,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldo:** blob previo de la matriz `99617afbdb2034d50403377a183c097d451a2657`, conservado en historial Git.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX103.md`.
 - **Criterio de cierre:** relectura de archivos tras commit, coincidencia de referencias, y checkpoint final. QA visual no se declara realizado.
+
+
+### MAN-UX-EDITORIAL-001 C2 — revisión estática independiente (2026-12-02)
+- **Estado:** implementación C2 y revisión estática completadas; QA real pendiente.
+- M2 mockup: 15/15 imágenes, rutas existentes, alt no vacíos, 0 IDs duplicados, etiquetas comprobadas balanceadas y media query móvil; 2.3.2/2.3.3 presentes.
+- M4 mockup: 17/17 imágenes, rutas existentes, alt no vacíos, 0 IDs duplicados, etiquetas comprobadas balanceadas y media query móvil; tendido, ubicación/fijación, protocolo GV300, evidencia y 4.4.1–4.4.5 presentes.
+- Code Review estático sin bloqueantes detectados. No se modifica producción ni contenido técnico.
+- Limitación: conteos estructurales estáticos; no equivalen a parser HTML5, prueba visual real, teclado ni lector de pantalla.
+- Commits de implementación/jerarquía: `16ab40a7516e67136a3d979403034139d103afb5` y `18ac1b565cfc5a942e412960a128ef3ded229b95`.

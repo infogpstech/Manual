@@ -2683,3 +2683,14 @@
 - No se modifica código, CSS, JavaScript ni assets. Sin cambios en main.
 - Validación prevista: releer todos los archivos después del commit, verificar el HEAD y el diff. QA visual de navegador no disponible y no se declara.
 - Próximo: continuar con la siguiente tarea editorial/UX P1 independiente; mantener bloqueos OEM y QA visual explícitos.
+
+
+### MAN-CP-MAN-UX-EDITORIAL-001-C2-REVIEW
+- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD previo verificado: `68861c3dc4afe69e4123b5bd779a0fe9db2dc008`.
+- Se continuó la tarea C2 ya implementada; no se reinició ni se modificaron los mockups.
+- Revisión estática independiente: M2 15/15 imágenes y M4 17/17; todas las rutas existen en el árbol Git, alt no vacíos, 0 IDs duplicados, etiquetas comprobadas balanceadas y media query móvil presente.
+- M2 incluye 2.3.2/2.3.3; M4 incluye tendido, ubicación/fijación, protocolo GV300 sin pinouts, evidencia y checklist 4.4.1–4.4.5.
+- Code Review estático: 0 bloqueantes detectados en el alcance revisado. No equivale a parser HTML5 ni QA de navegador.
+- Pendientes: visual desktop/móvil, teclado y lector de pantalla en navegador autorizado; UX101 continúa abierta por otras tareas y validaciones.
+- Próximo: continuar el siguiente pendiente editorial/visual seguro, sin tocar procedimientos OEM bloqueados.
