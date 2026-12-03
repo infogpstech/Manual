@@ -217,3 +217,9 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-AUD-128 recursos gráficos: EN CURSO. Hallazgo concreto: falta el diagrama coaxial/fibra de la fuente PDF p.35 en M5. Higiene/limpieza no es pendiente: M4 4.4.5 y M6 6.4 ya cubren el requisito.
 - Métodos de medición/selección de voltaje de la fuente quedan fuera de importación hasta validación técnica/OEM; no bloquear tareas editoriales.
 - Beta post-despliegue es seguimiento no bloqueante.
+
+
+## Actualización de prioridades — 2026-12-03 (continuidad)
+- MAN-UX-AUD-128 recursos gráficos M5: COMPLETADA. Diagrama coaxial/fibra incorporado en producción y mockup; QA Chromium run 47107004183 SUCCESS, capturas móvil/escritorio inspeccionadas.
+- MAN-UX-AUD-039: las 13 rutas de imágenes de presentación ya apuntan a `../assets/images/`; se amplía el harness para comprobar carga real y responsive en Chromium. No cambiar las rutas si están correctas.
+- Beta de usuarios se mantiene como validación post-despliegue, no como dependencia de desarrollo.

@@ -1,34 +1,15 @@
 # Tareas activas — continuación 16
 
-## MAN-UX114/117-M8-TABLE-01 — legibilidad responsive de tabla de fallas
-- Fecha: 2026-12-03.
-- Estado: AUDITORÍA COMPLETADA; IMPLEMENTACIÓN EN CURSO.
-- Rama: `redesign/manual-ux-2026-11-30`.
-- Archivo: `modulos/modulo8.html`, sección 8.1.2 «Fallas comunes».
-- Hallazgo: la tabla de dos columnas contiene textos extensos y no está envuelta en el patrón desplazable compartido. En captura Chromium a 390 px, las columnas quedan excesivamente estrechas.
-- Referencia existente: M10 10.5 ya usa `.table-scroll.table-scroll--wide`, `role=region`, etiqueta accesible y `tabindex=0`. CSS centralizado define `overflow-x:auto` y ancho mínimo de 520 px.
-- Implementación: aplicar el mismo wrapper accesible a la tabla M8; no cambiar encabezados, filas, orden ni texto.
-- QA: ampliar `scripts/qa/visual-manual.cjs` para validar M8/M10 en 390/1366 px: wrapper, etiqueta, foco por teclado, scroll interno cuando corresponda y ausencia de overflow de página.
-- Respaldo exacto de M8 y script: pendiente de crear antes de editar.
-- No modificar contenido técnico ni procedimientos.
-- Beta post-despliegue está registrada en `Pruebas_Beta_Manual.md` y no bloquea.
-- Siguiente: respaldo, implementación, Code Review, QA Chromium y Pages.
+Repositorio: `infogpstech/Manual`
+Rama de trabajo: `redesign/manual-ux-2026-11-30`
+Rama base protegida: `main` (NO MODIFICAR).
 
-### Implementación — MAN-UX114/117-M8-TABLE-01
-- Respaldo exacto M8: blob `4e960b9956eff66b37b9257403ce4f460553e5e0`.
-- Respaldo exacto QA: blob `54695a79c0673b87b06d9cfcb47038c7091bf7ed`.
-- M8 8.1.2: la tabla se envuelve en `.table-scroll.table-scroll--wide`, con `role=region`, etiqueta accesible y `tabindex=0`.
-- No se modificaron encabezados ni contenido de las ocho filas.
-- QA Chromium añade medición de ancho de tabla/contenedor, scroll interno, `overflow-x`, región accesible, foco por teclado y preservación de filas/columnas en M8/M10.
-- Code Review estático preliminar: cambios acotados; pendiente workflow Chromium y revisión del reporte/capturas.
-
-### Cierre MAN-UX114/117-M8-TABLE-01 — 2026-12-03
-- Estado: COMPLETADA.
-- Commit de implementación: `9e5b2a4e`.
-- QA Chromium run 47104311419: PASS, 63 ejecuciones, 0 fallos.
-- M8 390 px: tabla 8×2, ancho 520 px dentro de wrapper 308 px, overflow-x auto, role region, aria-label y tabindex 0; sin overflow de página.
-- M8 1366 px: tabla 8×2 a ancho natural, sin scroll innecesario.
-- M10: tabla 4×2 conserva wrapper y comportamiento móvil/escritorio.
-- Navegación/teclado 105/105 PASS; axe 22 escaneos, 0 violaciones; Pages run 47104308657 SUCCESS.
-- axe mantiene REVIEW por iframes externos M7 y contraste incompleto de celdas parcialmente cubiertas por el scroll M8/M10 en móvil; no son violaciones confirmadas.
-- MAN-UX114/117: revisión global y corrección de tabla M8 completadas. Beta posterior al despliegue no bloquea.
+## MAN-UX-AUD-039 — validación visual de imágenes en páginas de presentación
+- Estado: QA Chromium ampliado; ejecución pendiente.
+- HEAD base: b212d4235b010193bb72d89ed4d2509634afdebf.
+- La corrección de rutas ya está presente: Capacitación contiene 11 referencias `../assets/images/`; Plantilla contiene 2. No reescribir rutas correctas.
+- Respaldos exactos: script `dad535b12b4672b8d88db9e277ce090eee09a886`; Capacitación `1cfc54dba8a151dafc42237e0279484eb144a57b`; Plantilla `8bfaaee751c63066388a1f4360122c6e18380478`.
+- Implementación QA: cuatro ejecuciones Chromium para ambas páginas en 390×844 y 1366×900; verificar HTTP 200, 11/2 imágenes esperadas, carga real, alt no vacío, ausencia de overflow y capturas.
+- No modificar contenido ni diseño de las presentaciones salvo que QA muestre una incidencia real.
+- Beta posterior al despliegue es seguimiento no bloqueante.
+- Siguiente después del cierre: MAN-UX-AUD-040, revisión del glosario M1 contra fuente legible antes de tocar definiciones o términos.

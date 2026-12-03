@@ -1580,3 +1580,6 @@
 | 2026-12-03 | modulos/modulo5.html, assets/images/m5_cable_coaxial_fibra_optica.webp | MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01 | Se incorpora en M5 el diagrama comparativo coaxial/fibra de la fuente PDF p.35, con alt y pie. QA pendiente. |
 
 | 2026-12-03 | documentos/gestion/mockups/mockup_editorial_m5.html, scripts/qa/visual-manual.cjs | MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01 | Se incorpora la figura al mockup M5 y se añaden aserciones Chromium de presencia, carga, alt y pie en mockup y producción. QA pendiente. |
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_16.md | MAN-UX-AUD-039 | Se amplía QA Chromium para las dos páginas de presentación (390/1366), validando 13 imágenes locales, carga, alt y overflow. Las rutas ya correctas no se alteran. |
+| 2026-12-03 | documentos/gestion/Tareas_activas_15.md, documentos/gestion/checkpoint.md, documentos/gestion/Consolidacion_prioridades_UX.md | MAN-UX-AUD-128 | Cierre M5 tras QA 47107004183 SUCCESS y revisión visual de capturas móvil/escritorio. |

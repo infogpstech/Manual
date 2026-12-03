@@ -1,13 +1,5 @@
 
 
-### MAN-CP-MAN-PROCESS-FIDELITY-001 — norma de prevalencia de procesos
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- HEAD anterior a este registro: `aa131c93589edc8732c5ef51d1fd4a4702ed5f33`.
-- Se establece que las explicaciones técnicas pueden aclarar conceptos, pero nunca contradecir, sustituir ni alterar los procesos, pasos o restricciones del manual. Ante discrepancias, prevalece el proceso escrito y se consulta antes de proponer cambios.
-- Batería: se debe respetar la recomendación de no desconectarla. En determinados modelos, desconectar/reconectar puede encender testigos; en algunos Honda, estos solo se apagan al conducir, y el técnico no tiene permitido conducir el vehículo. No recomendar desconectar la batería ni conducir para apagar testigos; no generalizar el ejemplo a todos los modelos.
-- Solo se actualizan normas y registros de gestión; no se modifica ningún procedimiento del manual ni se toca `main`.
-- Próxima continuidad: aplicar este criterio al revisar los procesos de las Partes I/II/IV/V y continuar MAN-UX115; mantener las tareas abiertas hasta su verificación.
-
 ### MAN-CP-MAN-UX115-M2-QA-AND-PART-VI-VII-CONTINUATION
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - HEAD de inicio: `26e470ccdbac79bca51d468be221b8adfe69a5cc`.
@@ -278,3 +270,20 @@
 - Respaldos mockup/script: 3c42a233004870e362c107d947f769629290f8e4 / 75b6b7705963fa01d8096a44435fb868f52ca783.
 - La primera ejecución QA del commit productivo está en curso; la nueva ejecución tras este commit validará la versión completa.
 - Próximo: ejecutar workflow y revisar capturas M5 390/1366, reporte y Pages.
+
+### MAN-CP-MAN-UX-AUD-128-M5-CHROMIUM-CLOSED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD verificado: b212d4235b010193bb72d89ed4d2509634afdebf.
+- MAN-UX-AUD-128 M5 figura coaxial/fibra: COMPLETADA.
+- Run Chromium 47107004183 SUCCESS: responsive 63 ejecuciones, 0 fallos; navegación/teclado SUCCESS; axe-core SUCCESS.
+- Artefacto visual 15718637957 inspeccionado: mockup M5 móvil 390 y escritorio 1366; diagrama presente, cargado, con alt y pie. El detalle del diagrama es legible en ambas vistas y no hay overflow.
+- QA específico confirmó 28 imágenes mockup M5, 33 imágenes en M5 productivo, 0 rotas y 0 alt ausentes; figura única en ambos contextos.
+- No se importan métodos de medición/voltaje sin validación OEM.
+- Siguiente: MAN-UX-AUD-039 rutas de imágenes de presentaciones, reforzar QA Chromium de las dos páginas.
+
+### MAN-CP-MAN-UX-AUD-039-PRESENTATIONS-QA-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Las 13 referencias img de Capacitacion_Tecnica_GPS.html (11) y Plantilla.html (2) ya apuntan a ../assets/images/; no cambiar rutas correctas.
+- Se respaldan ambos HTML y scripts/qa/visual-manual.cjs.
+- Se amplía QA Chromium para cargar ambas presentaciones a 390 y 1366 px, comprobar HTTP, cantidad de imágenes, carga real, alt y overflow; guardar capturas.
+- Beta posterior al despliegue no bloquea. Siguiente tras cierre: MAN-UX-AUD-040, revisar glosario M1 contra fuente legible antes de tocar definiciones o términos.

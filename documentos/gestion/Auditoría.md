@@ -1426,15 +1426,14 @@ La Parte III está parcialmente representada, pero hay omisiones confirmadas (VI
 - No se duplican hallazgos ya existentes ni se asigna un nuevo ID. La revisión es estática; no sustituye cotejo documental ni pruebas en navegador.
 - **Siguiente:** resolver la extracción verificable de DOCX Partes II–VII y continuar la matriz de cobertura de cada módulo contra la fuente aprobada.
 
-### MAN-UX-AUD-039 — rutas de imágenes incorrectas en páginas de presentación
-- **Archivos afectados:** `presentaciones/Capacitacion_Tecnica_GPS.html` (líneas 172, 185, 255, 271, 297, 313, 327, 358, 383, 411 y 426) y `presentaciones/Plantilla.html` (líneas 181 y 192).
-- **Hallazgo:** las etiquetas `img` apuntan a `../images/...`. Al resolver la ruta desde el directorio `presentaciones/`, el destino esperado queda bajo `images/` en la raíz del repositorio. El árbol de la rama no contiene ese directorio ni esos archivos; los recursos equivalentes están en `assets/images/`.
-- **Evidencia:** inventario recursivo del árbol Git de la rama `redesign/manual-ux-2026-11-30`; ambas páginas HTML y sus atributos `src` fueron inspeccionados estáticamente. En la capacitación se identificaron 11 referencias (dos al logotipo y nueve imágenes didácticas); la plantilla contiene dos referencias al logotipo.
-- **Impacto:** las imágenes referenciadas pueden no cargarse en las páginas de presentación, incluyendo logotipos y material didáctico. No se afirma que el fallo se haya observado en navegador; la ruta relativa no resuelve a un archivo versionado.
-- **Acción requerida:** normalizar las rutas para que apunten al directorio real `../assets/images/` y verificar todas las referencias con una prueba local de existencia y una comprobación visual.
-- **Alcance/dependencias:** solo los atributos `src` de las dos páginas de presentación; no requiere cambiar el contenido de los módulos ni el inventario de imágenes.
-- **Estado:** hallazgo confirmado por análisis estático del árbol y del HTML; pendiente de implementación. No se modificó HTML/CSS/JS durante la auditoría.
-
+### MAN-UX-AUD-039 — rutas de imágenes de presentaciones y regresión Chromium
+- **Archivos:** `presentaciones/Capacitacion_Tecnica_GPS.html` y `presentaciones/Plantilla.html`.
+- **Auditoría inicial:** detectó referencias `../images/...` que no correspondían al árbol del repositorio.
+- **Estado real en HEAD b212d4235b010193bb72d89ed4d2509634afdebf:** las 13 referencias actuales ya están normalizadas a `../assets/images/...` (11 en Capacitación y 2 en Plantilla); los 13 recursos corresponden a archivos versionados en `assets/images/`. No se modifica markup correcto ni se duplica la corrección.
+- **Brecha pendiente:** el harness Chromium visual no recorría las páginas de presentación; sus verificaciones eran estáticas y no garantizaban que las imágenes cargaran realmente en el navegador.
+- **Implementación de QA:** se añaden cuatro ejecuciones Chromium (ambas páginas a 390 y 1366 px), con aserciones de HTTP 200, conteo de imágenes, carga real, alt, ausencia de overflow y capturas.
+- **Respaldos previos:** script `dad535b12b4672b8d88db9e277ce090eee09a886`; Capacitación `1cfc54dba8a151dafc42237e0279484eb144a57b`; Plantilla `8bfaaee751c63066388a1f4360122c6e18380478`.
+- **Estado:** corrección de rutas ya presente; ampliación de QA implementada en esta rama. Workflow Chromium pendiente.
 
 ### MAN-UX-AUD-040 — inconsistencias de numeración y edición en glosario de M1
 - **Archivo:** `modulos/modulo1.html`, acordeón «3. Glosario de Términos y Conceptos Claves».

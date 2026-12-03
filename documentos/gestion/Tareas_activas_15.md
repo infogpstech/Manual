@@ -46,3 +46,14 @@
 - Capturas de mockups M1–M10 móvil/escritorio y M3 productivo inspeccionadas en Chromium.
 - MAN-UX110/111: piloto y validación visual global completados. Beta posterior al despliegue permanece en Pruebas_Beta_Manual.md y no bloquea.
 
+
+
+### Cierre MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit de implementación productiva: 708a80b1c80b12c096aa446690338fdb9e354862.
+- Commit de mockup/QA: b212d4235b010193bb72d89ed4d2509634afdebf.
+- QA Chromium run 47107004183 SUCCESS: responsive 63 ejecuciones/0 fallos, axe-core SUCCESS y navegación/teclado SUCCESS.
+- M5 mockup: 28 imágenes, 0 rotas, 0 alt ausentes, sin overflow en 360/390/768/1366.
+- M5 productivo: figura única cargada con alt y pie a 390/1366; sin overflow. Capturas del mockup móvil 390 y escritorio 1366 inspeccionadas; diagrama legible.
+- Artefacto visual: 15718637957. No se modifican instrucciones técnicas ni se importan métodos de medición/voltaje sin validación OEM.
+- Beta post-despliegue permanece en Pruebas_Beta_Manual.md y no bloquea.
