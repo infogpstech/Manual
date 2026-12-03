@@ -166,3 +166,10 @@ Fecha: 2026-12-03.
 - Se añade advertencia de agarre firme y trayectoria alejada de manos para reducir lesiones por deslizamiento del desarmador.
 - Fuente: Manual Borrador parte II, bloque «Destornilladores».
 - Respaldo: blob `00c958030aae05b2b6df43bf8c516988c59196cc`. Commit: `8a32e92b24c45f1c388d150fa27bc88f1d9ad860`.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, seguridad con cúter
+- Estado: cambio aplicado; QA pendiente.
+- Se incorpora prevención explícita de lesiones por deslizamiento de la hoja: mantener la mano que sujeta el cable fuera de la trayectoria de corte.
+- Fuente: Manual Borrador parte II, bloque «Navaja o cutter».
+- Respaldo: blob `c4a2070172712985a973afc4d4cbbbc4f37ba214`. Commit: `ad3566478ab136d4f049b8617f196b9d9f05b78b`.

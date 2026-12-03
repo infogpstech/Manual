@@ -419,3 +419,8 @@
 ## MAN-CP-MAN-WORD-MIGRATION-002-2D-6 — prevención de lesiones con desarmadores
 - Se añadió a M5 la advertencia sobre deslizamiento de la herramienta y lesiones en manos/dedos, ausente en el texto actual y confirmada en parte II.
 - Respaldo previo M5: blob `00c958030aae05b2b6df43bf8c516988c59196cc`. Commit: `8a32e92b24c45f1c388d150fa27bc88f1d9ad860`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-7 — seguridad con cúter
+- Se añadió la advertencia de mantener la mano que sujeta el cable fuera de la trayectoria de corte para prevenir lesiones en manos/dedos por deslizamiento de la hoja.
+- Fuente: Manual Borrador parte II, bloque «Navaja o cutter». Respaldo previo M5: blob `c4a2070172712985a973afc4d4cbbbc4f37ba214`. Commit: `ad3566478ab136d4f049b8617f196b9d9f05b78b`. QA pendiente.
