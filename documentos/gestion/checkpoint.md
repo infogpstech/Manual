@@ -2552,3 +2552,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
 - Inventario de brechas actualizado: flujo inicial M8 implementado como HTML/CSS semántico, sin imagen raster ni contenido adicional.
 - Commit: `ebdbc1ec6a3aa91a3024e5a2dbec0cd6e2f0c4ba`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
+- Tarea de brechas visuales avanza: M8 y M9 tienen flujos HTML/CSS; M6 conserva figura; otras brechas siguen abiertas.
+- Commit: `eee2edbb7287d7c7a077460089bc7382c670c2e4`.
