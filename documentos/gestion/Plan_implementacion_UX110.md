@@ -216,3 +216,11 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - M7: cuatro iframes externos con title, sin análisis cross-origin.
 - Se instrumenta Chromium para calcular contraste real de las celdas M8/M10 usando el color de texto y el fondo opaco efectivo, 4.5:1 mínimo.
 - No retirar scroll horizontal ni cambiar contenido de tabla para silenciar el incomplete.
+
+
+## Resultado MAN-UX114/117 — contraste M8/M10
+- Run 47109886548 SUCCESS: axe-core, responsive 67/67 y navegación/teclado 105/105; Pages run 47109885247 SUCCESS.
+- Verificación Chromium adicional: 18/18 celdas M8 y 10/10 M10 con ratio 13.57:1 mínimo, por encima de 4.5:1.
+- Se conserva el estado incomplete axe móvil por clipping horizontal, con evidencia de contraste suficiente; no se cambia el wrapper accesible.
+- M7 mantiene cuatro iframes externos titulados no auditables cross-origin.
+- La revisión global MAN-UX114/117 sigue en curso.

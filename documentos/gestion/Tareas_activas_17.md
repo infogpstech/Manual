@@ -20,3 +20,11 @@ Rama base protegida: `main` (NO MODIFICAR).
 - No se observan imágenes rotas, desbordamientos horizontales ni superposiciones generales en el conjunto revisado.
 - axe: 0 violaciones; M7 incomplete por 4 iframes externos con title; M8/M10 móvil incomplete en color-contrast por recorte horizontal de las celdas.
 - Siguiente actividad: verificación explícita de contraste de tablas M8/M10 mediante estilos computados, sin quitar su scroll accesible.
+
+
+### Resultado MAN-UX114/117-AXE-TABLE-CONTRAST
+- Subtarea completada con run 47109886548 SUCCESS.
+- M8 18 celdas y M10 10 celdas verificadas por contraste computado a 390/1366 px; ratio mínimo 13.57:1.
+- No hay violaciones axe. Los incomplete de M8/M10 móvil no se eliminan del informe: se documenta que axe no puede resolver el fondo en las celdas recortadas, mientras el cálculo explícito confirma el contraste.
+- M7 conserva cuatro iframes cross-origin con title; requieren revisión del contenido externo fuera del alcance del origen.
+- MAN-UX114/117 global continúa abierta para cierre de inspección visual de M1–M10.

@@ -23,3 +23,12 @@ Rama base protegida: `main` (NO MODIFICAR).
 ### Corrección sintáctica del reporte
 - El primer intento de QA falló por un literal de comillas extra en el arreglo Markdown del reporte antes de iniciar el escaneo.
 - Corregido en este commit; volver a ejecutar y no tomar los runs anteriores como resultado de aceptación.
+
+
+### Cierre MAN-UX114/117-AXE-TABLE-CONTRAST — 2026-12-03
+- Estado: COMPLETADA.
+- Commit final: 6640f32c2a00f31432b1b41bead9c70f3aea2a94.
+- QA run 47109886548 SUCCESS: axe-core, responsive 67/67, navegación/teclado 105/105; Pages run 47109885247 SUCCESS.
+- Contraste computado en Chromium: M8 18/18 celdas y M10 10/10 celdas, ambos a 390/1366 px. Rango 13.57:1–14.82:1; mínimo requerido 4.5:1.
+- No se modificó contenido ni estilo de tablas. Se conserva scroll interno accesible.
+- Axe mantiene incomplete M8/M10 móvil por celdas recortadas; la comprobación explícita confirma ratios suficientes. M7 mantiene incomplete de cuatro iframes cross-origin con title.

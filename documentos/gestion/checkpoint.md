@@ -1,14 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-M6-POSTCHECK-IMPLEMENTED
-- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
-- Commit de implementación: `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
-- Cambio: M6 sección 6.6, verificación condicional de las funciones realmente intervenidas; sin pruebas de corte, desconexión de batería ni conducción.
-- Diff GitHub: una modificación productiva (+1 línea) en `modulos/modulo6.html`; archivos restantes de gestión documental.
-- Code Review manual sin blocking; HTML estructural balanceado.
-- QA run `47093600136` pendiente al momento del checkpoint.
-- Próximo: completar QA; corregir si falla. Continuar implementación de otras omisiones validadas y no cerrar MAN-UX115.
-
 ### MAN-CP-MAN-UX115-M6-QA-PASS-PART-VII-135-366
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - QA run `47093600136`, commit probado `0879c8a3c19cb8ac373193345faf5a4a3e422479`: SUCCESS. Responsive Chromium, navegación/teclado y axe-core WCAG completados.
@@ -278,3 +269,13 @@
 - Se corrige el literal de salto de sección; el parser RGB/RGBA ya está corregido en el commit anterior.
 - No cambia código productivo ni el umbral 4.5:1.
 - Reejecutar QA Chromium y revisar resultados del nuevo commit.
+
+### MAN-CP-MAN-UX114-117-AXE-TABLE-CONTRAST-CLOSED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit QA final: 6640f32c2a00f31432b1b41bead9c70f3aea2a94.
+- Run 47109886548 SUCCESS: axe-core SUCCESS, Chromium responsive 67/67 PASS, navegación/teclado 105/105 PASS; Pages 47109885247 SUCCESS.
+- Verificación explícita de contraste: M8 18/18 celdas y M10 10/10 celdas en 390/1366; contraste mínimo observado 13.57:1, máximo reportado 14.82:1, umbral 4.5:1.
+- M8/M10 conservan scroll horizontal accesible. El incomplete axe en móvil se mantiene documentado como limitación del algoritmo por celdas recortadas; la medición independiente confirma contraste sobrado.
+- M7: cuatro iframes externos con title, axe incomplete por contenido cross-origin no inspeccionable desde el origen.
+- No se modificó HTML/CSS productivo.
+- Subtarea de contraste completada; MAN-UX114/117 global sigue abierta para revisión visual final y cualquier incidencia confirmada.

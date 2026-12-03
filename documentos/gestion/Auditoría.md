@@ -5247,3 +5247,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - No se modifica el patrón de scroll ni se desactiva axe. Se añade cálculo explícito en Chromium del color computado de texto y fondo opaco efectivo para cada celda; umbral 4.5:1.
 - Cobertura esperada: M8 18 celdas (8×2 + encabezados), M10 10 celdas (4×2 + encabezados), en 390 y 1366 px.
 - Los incomplete originales se conservan en el reporte; el cálculo adicional aporta evidencia independiente y falla si alguna celda queda bajo umbral.
+
+
+### Cierre MAN-UX114/117-AXE-TABLE-CONTRAST — 2026-12-03
+- La instrumentación de Chromium calcula contraste de texto frente al fondo opaco efectivo en todas las celdas de las tablas M8/M10.
+- Resultados: M8 18/18 celdas; M10 10/10; en 390 y 1366 px, todas superan 4.5:1. Ratio mínimo 13.57:1 y máximo 14.82:1.
+- QA run 47109886548 SUCCESS: 0 violaciones axe, responsive 67/67, navegación 105/105; Pages SUCCESS.
+- El incomplete axe móvil se conserva por el recorte horizontal que impide al algoritmo determinar el fondo; la verificación computada independiente confirma que no hay problema de contraste.
+- Los cuatro iframes de M7 incluyen title, pero el contenido externo no puede inspeccionarse desde el origen del manual.
+- No se modificó HTML/CSS ni se deshabilitó el scroll accesible.
