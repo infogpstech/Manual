@@ -78,7 +78,7 @@ La matriz independiente `Matriz_imagenes_Parte_V.md` contiene el inventario indi
 |---|---|---|
 | `8686e3e432836d3320ff03d77097b2701098623462498aa72378a1f4d0bd853f` | III, IV, V y VI: variantes de nombre image3/image24/image33/image38 | Icono de advertencia repetido; conservar el recurso maestro web |
 | `638dc3f0bc29da9657ae0ad9d51b3ba876c717b53a232910653db0d2958ca0f5` | V image18 / VI image2 | Diagrama repetido; no duplicar y mantener bloqueada su publicación hasta validación |
-| `b01100d5f330dd39faa6d5d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0` | V image13 / VI image9 | Hoja de iconos de candados repetida; no volver a cargar. M7 usa iconos individuales ya separados |
+| `b01100d5f330dd39faa6d5d8d5f0161bd9ca431b57fc84a08a67941ca664dbc0` | V image13 / VI image9 | Extracción compuesta de candados identificada por el usuario como error de extracción; la fuente original estaba recortada para mostrar un solo icono. No publicar como hoja de candados; M7 utiliza los dos iconos individuales lock/unlock |
 | `c6e65ff5aae9e314887e05eca8fd5f7e2414ead605bebb9e9078ef1f8a9d785c` | III image14 / IV image52 | Fotografía repetida; conservar una sola copia si se aprueba su uso |
 
 ## 4. Tablas y diagramas tabulares
