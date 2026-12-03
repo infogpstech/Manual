@@ -6196,3 +6196,17 @@ Se traslada el registro más antiguo para mantener 30 registros recientes. Conte
 - MAN-IMG-PAIR-001: pareja 21/22 sin wrapper; plan de fila única y scroll interno móvil accesible.
 - Plan: documentos/gestion/Plan_implementacion_MAN-UX-ALIGNMENT-001.md. Auditoría: documentos/gestion/Auditoria_MAN-IMG-ALIGNMENT-001.md.
 - Próximo: commit documental de auditoría; luego implementación atómica por tarea con respaldo, diff, Code Review y Chromium. main intacta.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para mantener 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-SIZE-ALIGN-001-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base: 237fd590fd5aca410d5bcb6946f01113b6f0a310. Rama: redesign/manual-ux-2026-11-30.
+- Backups exactos: assets/css/style.css blob a7076183714c802902c3f299ed63e776a26b400f; scripts/qa/visual-manual.cjs blob 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2.
+- CSS nuevo blob 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA nuevo blob 3ff566ba35a06e8062d097662fc6da14b9c1732f.
+- Cuatro infografías M3 ahora comparten los límites de presentación del formulario de referencia; raster intactos, proporción preservada. Se consolidan y eliminan reglas CSS duplicadas.
+- QA añade comprobación de límites calculados de las cuatro infografías y alturas 120px/100px de imágenes de encendido.
+- MAN-IMG-SIZE-ALIGN-001: IMPLEMENTADA; QA pendiente. MAN-IMG-HEIGHT-001: aserción añadida; QA pendiente.
+- Próximo: push, revisar run responsive, axe, navegación, capturas y Pages; corregir cualquier regresión antes de cerrar. main intacta.

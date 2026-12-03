@@ -1,13 +1,3 @@
-### MAN-CP-MAN-IMG-SIZE-ALIGN-001-IMPLEMENTED
-- Fecha: 2026-12-03. HEAD base: 237fd590fd5aca410d5bcb6946f01113b6f0a310. Rama: redesign/manual-ux-2026-11-30.
-- Backups exactos: assets/css/style.css blob a7076183714c802902c3f299ed63e776a26b400f; scripts/qa/visual-manual.cjs blob 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2.
-- CSS nuevo blob 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA nuevo blob 3ff566ba35a06e8062d097662fc6da14b9c1732f.
-- Cuatro infografías M3 ahora comparten los límites de presentación del formulario de referencia; raster intactos, proporción preservada. Se consolidan y eliminan reglas CSS duplicadas.
-- QA añade comprobación de límites calculados de las cuatro infografías y alturas 120px/100px de imágenes de encendido.
-- MAN-IMG-SIZE-ALIGN-001: IMPLEMENTADA; QA pendiente. MAN-IMG-HEIGHT-001: aserción añadida; QA pendiente.
-- Próximo: push, revisar run responsive, axe, navegación, capturas y Pages; corregir cualquier regresión antes de cerrar. main intacta.
-
-
 ### MAN-CP-MAN-IMG-FORM-REPLACE-001-IMPLEMENTED
 - Fecha: 2026-12-03. HEAD base: 91a888babab46a5d0e22e7d7d5f7415fbb72ce2c. Rama: redesign/manual-ux-2026-11-30.
 - Respaldo exacto M3: blob e445333b34cfc45a1f748b9c9d60444e18684ef9. QA script previo: blob 3ff566ba35a06e8062d097662fc6da14b9c1732f.
@@ -300,3 +290,9 @@
 - Responsive Chromium, navegación/teclado y axe-core WCAG: SUCCESS.
 - M3: altura responsive de composición de testigos, seis pasos y secuencia de siete imágenes verificados. M11: aborto PDF esperado filtrado sin suprimir respuestas HTTP >=400.
 - Incluye lote 2A M3 y lote 2B M5; lote 2C fue integrado después y requiere nueva validación.
+
+### MAN-CP-M3-LOGISTICS-REDUNDANCY-001 — ajuste editorial
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Inspección visual de M3 a 390 y 1366 px, artefacto `qa-visual-manual-102`: la lista logística se representa correctamente, pero persistía un párrafo previo redundante.
+- Respaldo exacto M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`.
+- Se elimina solo el párrafo repetitivo; se conserva la instrucción operativa y los ocho elementos. QA pendiente.

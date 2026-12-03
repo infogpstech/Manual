@@ -23,3 +23,11 @@ Sustituir el párrafo condensado por una instrucción breve y una lista HTML sem
 
 ## QA
 - Run `47197732692`, commit probado `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`: responsive, navegación/teclado y axe-core PASS; 69/69 ejecuciones, cero incidencias.
+
+
+## Revisión visual y ajuste editorial posterior
+- La captura real M3 a 1366 px y 390 px del run `47197732692` confirma que la lista semántica de ocho elementos se presenta sin desbordamiento y con lectura correcta.
+- La inspección visual detectó que permanecía el párrafo «Para asegurar una instalación eficiente…», que repetía la instrucción inmediatamente posterior sobre reunir/verificar el kit completo.
+- Se elimina únicamente ese párrafo introductorio redundante; se conserva la instrucción operativa explícita y la lista de ocho elementos.
+- Respaldo exacto previo de M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`.
+- QA de esta limpieza: pendiente.

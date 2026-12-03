@@ -105,3 +105,8 @@ Fecha: 2026-12-03.
 - Axe-core WCAG: PASS.
 - Incluye lote 2A (preparación logística M3) y lote 2B (criterio de conservación de filamentos en M5).
 - El lote 2C (protección de CAN/fibra/coax al cortar) se incorporó después del commit probado; permanece pendiente de su propio Actions.
+
+
+### Ajuste editorial M3 §3.1.1 — eliminar repetición
+- En la inspección de capturas del run 47197732692 se detectó que el párrafo introductorio «Para asegurar una instalación eficiente…» repetía el contenido de la nueva instrucción logística. Se elimina ese párrafo; permanece la instrucción explícita y la lista completa.
+- Respaldo exacto M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`. QA pendiente.

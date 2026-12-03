@@ -1818,3 +1818,9 @@
 - Run `47197732692`, commit probado `3e2fa1c61e569ff0aa41f45f38cd22d8afa1f7f1`: 69/69 PASS.
 - Responsive Chromium, navegación/teclado y axe-core WCAG: SUCCESS.
 - Incluye M3 lote 2A y M5 lote 2B. El lote 2C se añadió después y requiere nuevo QA.
+
+
+## 2026-12-03 — ajuste editorial M3 §3.1.1
+- Se elimina el párrafo introductorio que repetía la instrucción de verificar el kit completo. La instrucción operativa y la lista semántica de ocho elementos permanecen intactas.
+- Respaldo M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`.
+- QA pendiente.

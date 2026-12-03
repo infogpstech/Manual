@@ -97,3 +97,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Lote 2A M3: preparación logística, inventario verificable y condición de kit completo; QA PASS en run 47197732692.
 - [x] Lote 2B M5: conservación de filamentos en líneas de alimentación y tierra; QA PASS en run 47197732692.
 - [ ] Lote 2C M5: protección de líneas CAN, fibra óptica y coaxial al cortar; integrado después del commit probado, QA pendiente.
+
+
+## Ajuste editorial M3 lote 2A
+- [x] Inspección visual de capturas M3 a 390 y 1366 px: lista semántica correcta, sin overflow.
+- [x] Eliminar un párrafo redundante previo a la instrucción de kit completo; conservar instrucción y ocho elementos.
+- [ ] Repetir QA después del ajuste.
