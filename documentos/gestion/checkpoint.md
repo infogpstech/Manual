@@ -2631,3 +2631,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-RESULT
 - Lock/unlock ya aparecen en M3 (leyenda del control remoto), M4 (checklist) y M7 (procedimientos); sin asignaciones universales a bomba/ignición.
 - Commit: `fe5d29bdd9d360eeb1774468e9eb4bc7ec9d0b6a`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-RESULT
+- Auditoría de M3/M4 documentada con blobs, comparaciones inversas, conteos y límites de uso.
+- Commit: `66b0b3bb5b59aa4023d89fb21f1825beece0de28`.
