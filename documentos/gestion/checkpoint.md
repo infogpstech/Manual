@@ -794,3 +794,5 @@
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit e1efca5 amplió QA visual productivo a M1–M11, añadió aserciones ST-907 para cuatro pines, dos vistas PDF, prefijo R2 y prueba limitada a ubicación; cobertura esperada 69 ejecuciones. Pendiente: navegación, axe, documentación y Actions.
 
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit 3244ec0eb7d75cbadb6bc55d3df323b5f4ba449f amplió QA de navegación a 11 módulos, incluidas las rutas profundas y la paginación M10 → M11 → fin de manual.
+
+- Continuidad MAN-MODULE-ST907-BACKUP-001: commit 36352878f1d0a0c24f650142b6def342efaa8549 amplió la auditoría axe-core a M1–M11 en 390 y 1366 px.
