@@ -34,3 +34,11 @@
 4. Solo después de cerrar auditoría, definir tareas atómicas de implementación con respaldo exacto, diff, Code Review y QA.
 5. Mantener MAN-UX115 abierta hasta completar clasificación y pruebas.
 
+
+### Implementación atómica MAN-UX115-M6-POSTCHECK-01
+- Estado: IMPLEMENTACIÓN INICIADA.
+- Archivo: `modulos/modulo6.html`, sección 6.6.
+- Respaldo previo (blob SHA): `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`.
+- Alcance: aclarar qué funciones se verifican tras restaurar conexiones, únicamente cuando hayan sido afectadas por la instalación retirada.
+- No cambiar el procedimiento de retiro/restauración ni incluir pruebas eléctricas genéricas, desconexión de batería o conducción del vehículo.
+- Validación exigida: diff contra blob de respaldo, revisión HTML/sintaxis, comprobar que los cambios quedan dentro de la sección 6.6 y Code Review.
