@@ -87,3 +87,12 @@ Fecha: 2026-12-03.
 - Acción delimitada: añadir una sola frase en «Uso correcto» de Pelacables. Sin calibres, valores ni procedimientos nuevos.
 - Respaldo exacto previo de `modulos/modulo5.html`: blob no versionado `39bad30c222eb50c0d88bf0ac4eb93311733e5bf`.
 - Implementación: se agrega una sola viñeta de conservación de filamentos, sin otros cambios en M5. QA responsive, navegación y axe pendientes.
+
+
+## MAN-WORD-MIGRATION-002 — lote 2C: protección de líneas al cortar
+- **Estado:** implementado; QA pendiente.
+- Auditoría: `Auditoria_MAN-WORD-MIGRATION-002-BATCH-02C.md`.
+- Fuente: Parte II Word, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- M5 «Navaja o cúter»: una viñeta nueva para evitar daños a líneas CAN, fibra óptica y cables coaxiales al cortar recubrimientos.
+- Respaldo M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
+- Sin procedimientos de intervención ni reparación. Pendiente Actions.

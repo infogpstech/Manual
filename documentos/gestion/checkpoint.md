@@ -1,14 +1,3 @@
-### MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001-IMPLEMENTED
-- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
-- Archivo: modulos/modulo1.html.
-- Respaldo exacto pre-cambio: blob 5f694327d8831e39875a4ffb3971d54d9881e274.
-- Se elimina exclusivamente el bloque «Configuración vía SMS (ejemplos estándar)», su introducción y los tres comandos AT+APN, AT+SERVER y AT+REPORT con sus descripciones.
-- Se conserva la transición entre «Diferenciación de Usos» y «GPS vs. Rastreador», las definiciones IMEI/ICCID y las menciones generales de M6/M10.
-- Diff local: solo rango auditado; no se modifican CSS, JS ni otros módulos.
-- Próximo: búsqueda global M1–M10, Code Review y QA Pages/responsive. main intacta.
-
-
-
 ### MAN-CP-MAN-IMG-ALIGNMENT-001-AUDIT-START
 - Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
 - HEAD auditado: 77b3320e5c31fe84950c327c3a074159463a5ec0; tree: a5576d57fc380c6facc385b50341117e97d2227b. main observada: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin modificaciones).
@@ -311,3 +300,10 @@
 - Se trasladaron 64 registros antiguos íntegros a `checkpoint_historico.md`; se conservaron los 29 más recientes y se añade este registro, totalizando 30.
 - Respaldos exactos previos no versionados: checkpoint `91b772a42f3a52c250567ffda6d35bfc9128508d`; histórico `b643ffbd466b70707da8c7c450999bc749e694e2`.
 - No se eliminaron ni reescribieron registros históricos. Próximo: mantener hasta 30 registros recientes y continuar archivando los más antiguos cuando corresponda.
+
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-02C — protección de líneas al cortar
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Respaldo exacto M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
+- Se añade una viñeta en «Precauciones» de Navaja o cúter para evitar dañar líneas CAN, fibra óptica y coaxiales al cortar recubrimientos, conforme a Parte II Word.
+- Sin procedimientos nuevos de identificación, intervención o reparación. QA pendiente.

@@ -1804,3 +1804,11 @@
 - Auditoría/plan: `Auditoria_checkpoint.md`, `Plan_checkpoint.md`.
 - Respaldos: checkpoint `91b772a42f3a52c250567ffda6d35bfc9128508d`; histórico `b643ffbd466b70707da8c7c450999bc749e694e2`.
 - Sin cambios en el contenido de los registros trasladados.
+
+
+## 2026-12-03 — MAN-WORD-MIGRATION-002 lote 2C
+- Archivo: `modulos/modulo5.html`, sección «Navaja o cúter».
+- Cambio: una viñeta de precaución para evitar daños en líneas CAN, fibra óptica y coaxial durante el corte de recubrimientos.
+- Fuente: Parte II Word, SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- Respaldo M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
+- QA pendiente.

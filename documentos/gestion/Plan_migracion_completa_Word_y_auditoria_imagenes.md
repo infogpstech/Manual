@@ -84,3 +84,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Añadir el criterio fuente de conservación de filamentos, especialmente en líneas de alimentación y tierra.
 - [x] Mantener el cambio en una sola viñeta, sin modificar el resto de la sección.
 - [ ] Code Review y QA automatizado; no cerrar hasta PASS.
+
+
+## Registro de ejecución — lote 2C: protección de líneas al cortar (2026-12-03)
+- [x] Auditar M5 «Navaja o cúter» frente a Parte II Word.
+- [x] Respaldar M5: blob no versionado `bcdc94bfa4cc3b16a44b3e4d23cceb333d5ea9e6`.
+- [x] Añadir una viñeta para evitar dañar líneas CAN, fibra óptica y coaxial al cortar recubrimientos.
+- [ ] Code Review y QA automatizado.
