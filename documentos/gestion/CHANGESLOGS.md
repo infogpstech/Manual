@@ -1934,3 +1934,6 @@
 
 
 | 2026-12-03 | scripts/integrar_dashcam_jc371.py, checkpoint.md, Tareas_activas_28.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | La comparación PDF/DOCX JC371 identifica cuatro párrafos finales exclusivos de la página 15 del PDF; se incorporan al módulo HTML mediante el integrador. Rerun y QA pendientes. |
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |

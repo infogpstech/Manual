@@ -2,6 +2,7 @@
 
 Fuente: documentos/fuentes/Dashcam_JC371_Manual_v2.docx
 SHA256 DOCX: 33cb6f64971e2c770692906a012e98956c84ed50b5136d7b984e2a2d7f4e326e
+Consideraciones finales recuperadas del PDF, página 15
 Bloques Word procesados: 223
 Secciones HTML: 18
 Relaciones de imágenes insertadas: 29
