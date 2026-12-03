@@ -4676,3 +4676,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Los incomplete de contraste M5/M7/M9 desaparecen al devolver el scroll al inicio antes de axe. M10 móvil conserva incomplete en cuatro celdas de la tabla; estilos declarados calculan 14.82:1 para texto y 13.57:1 para encabezado, pero requiere verificación renderizada manual.
 - M7 conserva `frame-tested` incomplete en cuatro iframes YouTube; los cuatro tienen title descriptivo/no vacío, pero el contenido cross-origin requiere revisión manual.
 - Artefacto `qa-accessibility-manual-15`, ID `15673022955`. La auditoría queda en REVIEW; no es certificación WCAG ni reemplaza lector de pantalla.
+
+
+### MAN-UX107 — instrumentación de responsive de módulos productivos
+- Se añade a la suite Chromium una pasada completa sobre M1–M10 productivos a 390/1366 px, con acordeones expandidos e imágenes decodificadas.
+- Se validan desbordamientos, recursos, alt ausente, estado de acordeones y errores JS. Alt vacío se acepta para iconos decorativos.
+- No se alteran módulos en esta fase; implementar únicamente si la ejecución revela un defecto verificable.

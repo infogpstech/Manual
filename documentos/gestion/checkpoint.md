@@ -2813,3 +2813,9 @@
 - Incomplete restantes: M7 frame-tested en cuatro iframes YouTube cross-origin (todos con title); M10 color-contrast en cuatro celdas móvil. Cálculo con colores declarados CSS: texto 14.82:1, encabezado 13.57:1; falta comprobación renderizada manual.
 - Scroll al top elimina incomplete de contraste M5/M7/M9. Reporte/artifact `15673022955`.
 - MAN-UX106 sigue REVIEW por lector de pantalla y contenido de iframes; no declarar accesibilidad integral.
+
+
+### MAN-CP-MAN-UX107-PRODUCTION-RESPONSIVE
+- Se amplía suite Chromium a M1–M10 productivos en 390/1366 px (20 ejecuciones), todos los acordeones abiertos e imágenes cargadas.
+- Se registran overflow, HTTP, imágenes rotas, alt ausente, acordeones, errores JS y recursos locales; alt vacío es permitido para decorativas.
+- Capturas full-page por módulo y viewport. Pendiente ejecutar y corregir hallazgos confirmados.

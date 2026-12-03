@@ -59,11 +59,42 @@ const results=[]; const failures=[];
    }catch(e){failures.push('modulo5.html/'+width+': '+e.message);results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},error:e.message});}
    finally{await page.close();}
   }
+  for(let number=1;number<=10;number++){
+   for(const width of [390,1366]){
+    const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
+    const pageErrors=[],localFailures=[],consoleErrors=[];
+    page.on('pageerror',e=>pageErrors.push(e.message));
+    page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text());});
+    page.on('requestfailed',r=>{if(r.url().startsWith('http://127.0.0.1:4173/'))localFailures.push(r.url()+': '+(r.failure()?.errorText||'failed'));});
+    let status=null;
+    try{
+     const response=await page.goto('http://127.0.0.1:4173/modulos/modulo'+number+'.html',{waitUntil:'networkidle',timeout:60000});
+     status=response?.status()??null;
+     const buttons=page.locator('.accordion');
+     const count=await buttons.count();
+     for(let i=0;i<count;i++){const button=buttons.nth(i);if(await button.getAttribute('aria-expanded')!=='true')await button.click();}
+     await page.evaluate(async()=>{const imgs=Array.from(document.images);imgs.forEach(img=>img.loading='eager');await Promise.all(imgs.map(img=>img.decode().catch(()=>null)));});
+     await page.waitForTimeout(200);
+     const metrics=await page.evaluate(()=>{const d=document.documentElement,b=document.body;const imgs=Array.from(document.images).map(i=>({src:i.getAttribute('src')||'',loaded:i.complete&&i.naturalWidth>0,alt:i.getAttribute('alt')}));return {title:document.title,viewportWidth:innerWidth,documentWidth:Math.max(d.scrollWidth,b?.scrollWidth||0),horizontalOverflow:Math.max(d.scrollWidth,b?.scrollWidth||0)>innerWidth+1,imageCount:imgs.length,brokenImages:imgs.filter(i=>!i.loaded),missingAlt:imgs.filter(i=>i.alt===null),emptyAlt:imgs.filter(i=>i.alt==='').length,accordionCount:document.querySelectorAll('.accordion').length,expandedAccordionCount:document.querySelectorAll('.accordion[aria-expanded="true"]').length,bodyHeight:b?.scrollHeight||0};});
+     if(status!==200)failures.push('production M'+number+'/'+width+': HTTP '+status);
+     if(metrics.horizontalOverflow)failures.push('production M'+number+'/'+width+': overflow '+metrics.documentWidth+'>'+metrics.viewportWidth);
+     if(metrics.brokenImages.length)failures.push('production M'+number+'/'+width+': '+metrics.brokenImages.length+' imágenes rotas');
+     if(metrics.missingAlt.length)failures.push('production M'+number+'/'+width+': '+metrics.missingAlt.length+' imágenes sin atributo alt');
+     if(metrics.expandedAccordionCount!==metrics.accordionCount)failures.push('production M'+number+'/'+width+': acordeones no expandidos');
+     if(pageErrors.length)failures.push('production M'+number+'/'+width+': errores JS '+pageErrors.join(' | '));
+     if(localFailures.length)failures.push('production M'+number+'/'+width+': recursos locales fallidos '+localFailures.join(' | '));
+     results.push({module:'producción M'+number,viewport:{width,height:900},httpStatus:status,...metrics,pageErrors,consoleErrors,localFailures});
+     await page.evaluate(()=>window.scrollTo(0,0));
+     await page.screenshot({path:path.join(OUTPUT,'production-module-m'+number+'-'+width+'.png'),fullPage:true,animations:'disabled'});
+    }catch(e){failures.push('production M'+number+'/'+width+': '+e.message);results.push({module:'producción M'+number,viewport:{width,height:900},error:e.message,pageErrors,consoleErrors,localFailures});}
+    finally{await page.close();}
+   }
+  }
  } finally {await browser.close();}
- const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,additionalProductionModuleChecks:20,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
  fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
  const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
- const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 pruebas de mockups M1–M10 + 3 pruebas de figura/leyenda en M5 productivo = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10, no el sitio productivo completo.'].join('\n')+'\n';
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + 3 pruebas de figura/leyenda M5 + 20 páginas productivas M1–M10 = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10, no el sitio productivo completo.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
  console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
  if(failures.length)process.exitCode=1;

@@ -1431,3 +1431,6 @@
 
 
 | 2026-12-03 | modulos/modulo6.html, assets/css/style.css, scripts/qa/accessibility-manual.cjs, documentos/gestion/Plan_implementacion_UX106.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX106 | Axe-core 22/22 escaneos sin violaciones confirmadas; se corrige heading-order M6. Permanecen incomplete manuales en cuatro iframes M7 y contraste M10 móvil; tarea queda REVIEW. |
+
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX107.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX107 | Se incorpora QA responsive Chromium de M1–M10 productivos a 390/1366 px, con acordeones abiertos y verificación de imágenes/alt/overflow/JS. Ejecución pendiente. |

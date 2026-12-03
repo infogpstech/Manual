@@ -189,3 +189,12 @@
 - Scroll al top antes del análisis elimina incomplete de contraste en M5/M7/M9. M10 móvil conserva incomplete en cuatro celdas; contraste calculado desde CSS: texto #25282b/#ffffff 14.82:1; encabezado #202326/#eceeef 13.57:1. Requiere confirmación de renderizado manual.
 - M7: 4 iframes con title no vacío; axe marca frame-tested incomplete por contenido YouTube cross-origin.
 - Artefacto `15673022955`. Estado: REVIEW; no cerrar accesibilidad integral hasta lector de pantalla y revisión manual de iframes/contraste.
+
+
+## MAN-UX107 — QA responsive de producción M1–M10 (2026-12-03)
+- Estado: suite incorporada; ejecución Chromium pendiente.
+- Cobertura adicional: 20 ejecuciones de módulos productivos M1–M10 en 390/1366 px, con todos los acordeones expandidos y carga de imágenes forzada.
+- Controles: HTTP, overflow, imágenes rotas, alt ausente (alt vacío permitido para decorativas), acordeones abiertos, errores JS y fallos locales.
+- Capturas full-page por módulo/viewports, reporte integrado con QA mockups/M5.
+- Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/visual-manual.cjs`.
+- Corregir solo defectos demostrados y no alterar procedimientos OEM/técnicos.
