@@ -51,7 +51,9 @@ def main():
  ch=ROOT/'documentos/gestion/CHANGESLOGS.md'; s=ch.read_text(encoding='utf-8')
  if 'MAN-WORD-MIGRATION-002-PARTE-IV-MOTO' not in s: ch.write_text(s+'\n\n| 2026-12-03 | modulos/modulo4.html, assets/images/moto_*.webp, Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md, Respaldos/modulo4_pre_moto_20261203.html | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se incorpora la configuración de relé para motocicletas con pulso negativo y dos figuras originales; aplicación condicionada al modelo. QA pendiente. |\n',encoding='utf-8')
  subprocess.run(['git','config','user.name','github-actions[bot]'],check=True);subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
- subprocess.run(['git','add','modulos/modulo4.html','assets/images/moto_kill_switch_referencia.webp','assets/images/moto_rele_pulso_negativo.webp','documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md','documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md'],check=True)
+ subprocess.run(['git','update-index','--no-assume-unchanged','--no-skip-worktree','modulos/modulo4.html'],check=False)
+ subprocess.run(['git','add','-f','modulos/modulo4.html','assets/images/moto_kill_switch_referencia.webp','assets/images/moto_rele_pulso_negativo.webp','documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md','documentos/gestion/Respaldos/modulo4_pre_moto_20261203.html','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md'],check=True)
+ subprocess.run(['git','status','--short'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:
   print('M4 motocicletas ya integrado.')
  else:
