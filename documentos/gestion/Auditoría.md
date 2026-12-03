@@ -4572,3 +4572,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Workflow existente `.github/workflows/extraccion-fuentes.yml` confirma Actions disponible; no existe workflow Playwright ni package.json raíz.
 - Riesgo: embeds/recursos externos; se registran errores de consola, se separan fallos locales y externos; recursos locales fallidos sí bloquean.
 - No se requieren cambios productivos para habilitar Chromium. La limitación de «entorno autorizado» era demasiado restrictiva: Actions puede provisionar el navegador.
+
+
+### MAN-UX104 — resultados reales de Chromium, ronda 1 (2026-12-02)
+- Run GitHub Actions `47004581380`, Chromium headless instalado y ejecutado con Playwright; job terminó tras las 40 combinaciones M1–M10 × 4 viewports.
+- Artefacto `qa-visual-manual-1`, ID `15670963673`, contiene 40 PNG y reportes JSON/Markdown; artefacto descargado e inspeccionado.
+- Incidencias: M5 overflow horizontal a 360 y 390 (documento 937 px) y 768 (951 px). Las otras 37 combinaciones sin overflow. 0 imágenes rotas, 0 alt ausentes y 0 errores JS.
+- Captura 360 px muestra el contenido M5 reducido por un elemento de ancho intrínseco dentro de `.tool .media`; la regla CSS anterior solo cubría `.tool-media img` y `.safety img`.
+- Corrección M5 en mockup: limitar `.tool .media img` al ancho disponible y conservar proporción. No tocar módulo productivo ni contenido.
+- Ronda 2 pendiente; la primera ejecución no es PASS.

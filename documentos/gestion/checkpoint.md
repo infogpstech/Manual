@@ -2713,3 +2713,11 @@
 - Capturas e informes JSON/Markdown como artefacto de 14 días. Falla ante overflow, imagen rota, alt ausente, error JS, HTTP o recurso local fallido.
 - Sin cambios en módulos productivos, CSS, mockups ni assets.
 - QA real queda abierta hasta verificar el workflow y revisar artefactos. Próximo: corregir hallazgos y después revisar teclado/lector de pantalla.
+
+
+### MAN-CP-MAN-UX104-CHROMIUM-ROUND1
+- Run `47004581380` completado con Chromium real. 40/40 ejecuciones, artefacto `15670963673` publicado.
+- FAIL inicial: 3 desbordamientos exclusivamente M5 (360/390/768 px); 0 imágenes rotas, 0 alt ausentes, 0 errores JS. Evidencia e informe descargados e inspeccionados.
+- Causa localizada en imágenes dentro de `.tool .media` no limitadas por CSS del mockup; `.tool-media img` ya tenía restricción, `.tool .media img` no.
+- Corrección M5 delimitada a CSS del mockup y ampliación de diagnóstico de elementos desbordados en Playwright.
+- Próximo: repetir 40 pruebas, inspeccionar el artefacto; después continuar QA funcional/teclado. No declarar PASS aún.

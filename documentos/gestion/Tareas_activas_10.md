@@ -104,3 +104,12 @@
 - Salidas: 40 capturas, `report.json` y `report.md`, artefacto Actions de 14 días.
 - Bloqueantes: HTTP, overflow, imágenes rotas, alt ausente, errores JS y fallos locales. Consola queda registrada como diagnóstico.
 - Cierre tras inspección de Actions/artefactos; teclado y lector de pantalla siguen requiriendo revisión manual.
+
+
+### MAN-UX104 — primer resultado Chromium y corrección M5 (2026-12-02)
+- Ejecución real GitHub Actions run `47004581380`, job Chromium completado. Chromium y Playwright instalaron correctamente; 40/40 páginas/viewport ejecutadas; 40 capturas y reportes JSON/Markdown publicados en artefacto `15670963673`.
+- Resultado inicial FAIL con 3 incidencias: M5 overflow horizontal 937 px a viewport 360 y 390; 951 px a viewport 768. M1–M4 y M6–M10 sin overflow reportado. 0 imágenes rotas, 0 alt ausentes y 0 excepciones JS en las 40 ejecuciones.
+- Inspección de captura M5 identifica imágenes dentro de `.tool .media` sin restricción de ancho; las reglas anteriores solo limitaban `.tool-media img` y `.safety img`.
+- Corrección delimitada al mockup M5: `.tool .media img` recibe `max-width:100%`, `height:auto`, `object-fit:contain` y centrado; sin modificar contenido ni recursos.
+- Se amplía el script para registrar elementos que exceden el viewport y facilitar diagnóstico si reaparece el problema.
+- Repetir la matriz completa; no cerrar UX104 hasta PASS y revisión de capturas.

@@ -1386,3 +1386,6 @@
 
 
 | 2026-12-02 | .github/workflows/qa-visual-manual.yml, scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX104.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX104 | Se incorpora QA responsive automatizada con Playwright/Chromium en GitHub Actions para M1–M10 y cuatro viewports; capturas e informe como artefactos. Sin cambios en módulos productivos, CSS ni mockups. Ejecución real pendiente de revisar. |
+
+
+| 2026-12-02 | documentos/gestion/mockups/mockup_editorial_m5.html, scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX104 | Chromium ronda 1: 40 combinaciones; overflow detectado en M5 a 360/390/768 px. Se limita el ancho de imágenes dentro de `.tool .media` y se amplía diagnóstico de elementos desbordados. Ronda 2 pendiente. |
