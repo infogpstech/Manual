@@ -58,3 +58,9 @@ Se incluyen módulos sin imágenes descriptivas/contextuales (o con solo iconos 
 - **M10:** continúa sin figuras. No se encontraron recursos OEM aptos para IBS/sensor de batería, gestión energética o IPDM E/R. Se mantiene bloqueado hasta obtener documentación por marca, modelo, año, versión y mercado.
 - **Derechos y calidad:** los candidatos extraídos de Word incluyen metadatos de stock o generación automática en algunos casos. No se consideran licencia ni validación técnica. No se publican sin confirmación.
 - **Resultado:** inventario visual actualizado; una reutilización segura en M6. M1/M8/M9/M10 permanecen con brechas visuales o recursos candidatos pendientes.
+
+
+## Actualización M9 — flujo visual de factibilidad (2026-12-02)
+- La infografía P1 propuesta para M9 se implementa como una lista ordenada HTML semántica con tarjetas numeradas y CSS responsive, en lugar de un archivo raster. Se conserva el texto existente de cinco pasos y su orden; no se duplica contenido ni se añaden criterios.
+- M9 ahora tiene una representación visual del proceso de factibilidad. No se agregan diagramas de cableado, compatibilidades ni ejemplos de modelos.
+- Siguen pendientes las figuras conceptuales M1/M9, recursos de M8, y recursos OEM de M10; los iconos P2 de categorías de vehículos no se incorporan hasta validar su significado y contexto.
