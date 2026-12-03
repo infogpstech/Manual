@@ -5012,3 +5012,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Code Review: cambio acotado, sin alterar estructura, IDs, navegación, estilos ni secuencia de desinstalación. Sin hallazgos blocking en la revisión manual.
 - Verificación estructural del HTML descargado desde el commit: un solo contenedor `m6-desinstalacion-gps`, nuevo texto una vez, etiquetas balanceadas (0 desajustes; 0 abiertas).
 - QA GitHub Actions: run `47093600136` en ejecución al registrar este resultado; Chromium responsive, navegación/teclado y axe-core WCAG pendientes. No marcar aprobado hasta que concluya.
+
+
+### MAN-UX115 — cotejo Parte VII bloques 135–366 y cierre QA de M6 — 2026-12-03
+- Se revisaron los bloques 135–366 del comparador Word→HTML. Los requisitos de arnés, tensión de conectores, protección, reinstalación de paneles, limpieza, checklist y documentación presentan cobertura en M4/M5/M6; el cambio M6 6.6 cubre la comprobación condicional de las funciones afectadas al desmontar.
+- No se importan pruebas manuales con probador incandescente, asignaciones de cable por color/modelo, pinouts ni pruebas de bloqueo/apagado remoto de la fuente: requieren validación del dispositivo/vehículo exactos y pueden alterar circuitos o procesos. Tampoco se incorpora como regla general ocultamiento o discreción que no sea necesario para la protección técnica.
+- Los bloques 203–227 sobre OT, registro de funciones y coordinación con monitoreo se mantienen para cotejo posterior con el flujo vigente; no se amplía ahora porque el texto fuente contiene instrucciones operativas adicionales y mensajes de coordinación que requieren verificar canales y proceso vigente.
+- QA del commit productivo `0879c8a3c19cb8ac373193345faf5a4a3e422479`: run `47093600136` SUCCESS. Jobs Chromium responsive, navegación/teclado y axe-core WCAG completados con éxito.
+- Estado: implementación M6 verificada; MAN-UX115 sigue abierta para completar cotejo del resto de candidatos de Partes VI/VII y las demás partes.
