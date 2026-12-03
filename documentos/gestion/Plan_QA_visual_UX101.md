@@ -132,3 +132,12 @@ La revisión estática de mockups queda completada; MAN-UX-EDITORIAL-001 sigue a
 - La revisión visual focal de M5 a 360 px confirma que las imágenes ahora permanecen dentro de la columna móvil.
 - Alcance: mockups M1–M10 servidos por HTTP local. No se debe extrapolar el PASS a cada estado interactivo del sitio productivo.
 - **Pendiente para cerrar UX101:** revisión manual con lector de pantalla, evaluación de contraste/WCAG y comprobación manual de todos los enlaces/reproductores embebidos. El smoke test de teclado del menú se documenta en MAN-UX105.
+
+
+## QA Chromium de módulos productivos M1–M10 (2026-12-03)
+- Run `47009179316` SUCCESS; **63/63 ejecuciones PASS** en la suite ampliada.
+- Desglose: 40 mockups M1–M10 × cuatro viewports; 3 pruebas específicas de figura/leyenda en M5 productivo; 20 pruebas de módulos productivos M1–M10 × 390/1366 px.
+- En producción se expandieron todos los acordeones y se forzó la decodificación de imágenes antes de medir/capturar.
+- Resultado 20/20: 0 overflow horizontal, 0 imágenes rotas, 0 imágenes sin atributo alt, 0 excepciones JS y 0 fallos de recursos locales. Los alt vacíos de iconos decorativos se conservaron como válidos.
+- Todos los acordeones quedaron abiertos: M1 3, M2 4, M3 1, M4 4, M5 4, M6 7, M7 5, M8 3, M9 2, M10 5.
+- Artefacto `qa-visual-manual-16`, ID `15673493511`, incluye 63 capturas y reportes. La ejecución no sustituye una inspección humana exhaustiva de cada captura ni la evaluación con lector de pantalla.

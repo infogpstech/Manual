@@ -928,3 +928,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldo:** blob previo de la matriz `99617afbdb2034d50403377a183c097d451a2657`, conservado en historial Git.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX103.md`.
 - **Criterio de cierre:** relectura de archivos tras commit, coincidencia de referencias, y checkpoint final. QA visual no se declara realizado.
+
+
+### Consolidación de QA real Chromium M1–M10 (2026-12-03)
+- Run `47009179316` SUCCESS; 63/63 ejecuciones: mockups M1–M10 (40), M5 figura/leyenda productivo (3) y páginas productivas M1–M10 (20).
+- Producción: viewports 390/1366, acordeones expandidos; 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS, 0 recursos locales fallidos.
+- Los pendientes genéricos de QA responsive automatizada para los módulos incluidos en esta matriz quedan cubiertos por este run; no se consideran cerradas las revisiones manuales de contraste/lector de pantalla ni las validaciones OEM/derechos.
+- Artefacto de capturas e informe `15673493511`. No se modificó `main`.

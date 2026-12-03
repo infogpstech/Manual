@@ -45,3 +45,8 @@
 - M5: `m5_multimetro_digital.svg` cargado; `figure-block-horizontal` (bloque, no float); leyenda en cursiva permanece en el párrafo hermano inmediato debajo; sin overflow ni errores JS.
 - Captura 360 px inspeccionada; artefacto `15671372944` contiene las tres capturas productivas y reportes.
 - No fue necesario modificar el algoritmo `image-layout.js`, HTML productivo, CSS ni contenido.
+
+
+### MAN-UX-NAV-INDEX-001 — QA Chromium de navegación (2026-12-03)
+- Run `47007025735` y repetición `47009179316`: 45/45 comprobaciones PASS. TOC 10 módulos/60 enlaces, menú móvil ARIA/foco/Tab/Shift+Tab/Escape, deep links M1–M10, Enter/Space de acordeón y retorno al índice.
+- Artefacto `15671498014`. La validación automatizada de navegación queda aprobada; revisión manual de sidebar/scroll visual en desktop y lector de pantalla permanece abierta.

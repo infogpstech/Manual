@@ -4682,3 +4682,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Se añade a la suite Chromium una pasada completa sobre M1–M10 productivos a 390/1366 px, con acordeones expandidos e imágenes decodificadas.
 - Se validan desbordamientos, recursos, alt ausente, estado de acordeones y errores JS. Alt vacío se acepta para iconos decorativos.
 - No se alteran módulos en esta fase; implementar únicamente si la ejecución revela un defecto verificable.
+
+
+### MAN-UX107 — cierre de QA responsive de producción M1–M10 (2026-12-03)
+- Run `47009179316` SUCCESS; suite ampliada 63/63 PASS: 40 mockups, 3 pruebas M5 productivo y 20 módulos productivos.
+- M1–M10 producción a 390/1366 px, acordeones expandidos: 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 excepciones JS, 0 fallos locales. Alt vacío de iconos decorativos permitido.
+- Artefacto `qa-visual-manual-16`, ID `15673493511`, con 63 capturas/reportes.
+- MAN-UX107 cerrada para responsive automatizado; revisión humana/lector de pantalla sigue separada.

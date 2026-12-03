@@ -1434,3 +1434,6 @@
 
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX107.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX107 | Se incorpora QA responsive Chromium de M1–M10 productivos a 390/1366 px, con acordeones abiertos y verificación de imágenes/alt/overflow/JS. Ejecución pendiente. |
+
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Plan_QA_visual_UX101.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Tareas_activas_8.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX107 | Chromium PASS 63/63: mockups M1–M10, M5 figura/leyenda productivo y módulos productivos M1–M10 a 390/1366 px; 0 overflow, recursos rotos, alt ausentes ni errores JS. |

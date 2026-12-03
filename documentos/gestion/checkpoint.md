@@ -2819,3 +2819,10 @@
 - Se amplía suite Chromium a M1–M10 productivos en 390/1366 px (20 ejecuciones), todos los acordeones abiertos e imágenes cargadas.
 - Se registran overflow, HTTP, imágenes rotas, alt ausente, acordeones, errores JS y recursos locales; alt vacío es permitido para decorativas.
 - Capturas full-page por módulo y viewport. Pendiente ejecutar y corregir hallazgos confirmados.
+
+
+### MAN-CP-MAN-UX107-PRODUCTION-RESPONSIVE-FINAL
+- Run `47009179316` SUCCESS; 63/63 ejecuciones PASS: 40 mockups M1–M10, 3 figura/leyenda M5 productivo, 20 módulos productivos M1–M10.
+- Producción 390/1366 con todos los acordeones abiertos: 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 JS errors, 0 recursos locales fallidos. Alt vacío permitido para decorativas.
+- Artefacto `15673493511` contiene 63 capturas/reportes. MAN-UX107 cerrada en alcance automatizado.
+- MAN-UX106 permanece REVIEW: 0 violaciones axe confirmadas, pero iframes M7 y contraste M10 requieren revisión manual; lector de pantalla no evaluado.

@@ -198,3 +198,10 @@
 - Capturas full-page por módulo/viewports, reporte integrado con QA mockups/M5.
 - Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/visual-manual.cjs`.
 - Corregir solo defectos demostrados y no alterar procedimientos OEM/técnicos.
+
+
+### Cierre MAN-UX107 — QA responsive de módulos productivos (2026-12-03)
+- Estado: **PASS / cerrada en alcance automatizado**. Run `47009179316`, 63/63 pruebas totales.
+- M1–M10 productivos 20/20 en 390/1366 px con todos los acordeones expandidos; 0 overflow, imágenes rotas, alt ausentes, errores JS o fallos locales.
+- Alt vacío de iconos decorativos se conserva como válido. Artefacto `15673493511` con 20 capturas productivas más el resto de la matriz.
+- No sustituye evaluación manual con lector de pantalla/contraste.
