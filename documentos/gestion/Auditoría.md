@@ -5482,3 +5482,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - scripts/qa/visual-manual.cjs agrega aserciones de igualdad de límites CSS calculados para las cuatro infografías y de alturas 120px escritorio/100px móvil para las tres imágenes de encendido.
 - Backups CSS/QA: a7076183714c802902c3f299ed63e776a26b400f / 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2. Nuevos blobs: 0cd0b0234e753299c4b30c4996bf9842fde4487c / 3ff566ba35a06e8062d097662fc6da14b9c1732f.
 - Pendiente: Code Review final, Actions responsive, inspección de capturas y Pages.
+
+
+### Implementación MAN-IMG-FORM-REPLACE-001 — 2026-12-03
+- M3 §3.1.2 reemplaza el PNG m1_inspeccion_de_vehiculo_5.png por el WebP canónico m3_formato_orden_trabajo_recepcion.webp y mantiene alt contextual.
+- El enlace «Ver formulario ampliado» se ubica junto a la única presentación; target=_blank y rel=noopener noreferrer.
+- Se retira la presentación repetida de §3.1.4; se conserva la infografía de procedimiento de recepción.
+- El PNG antiguo se conserva físicamente; búsqueda M1–M10 no encuentra referencias, pero no se declara libre de consumidores fuera de esos módulos.
+- QA añade aserción de una única instancia WebP, imagen cargada y enlace de ampliación visible/seguro. Pendiente Actions.
+- Backup M3 e445333b34cfc45a1f748b9c9d60444e18684ef9; QA 3ff566ba35a06e8062d097662fc6da14b9c1732f. Nuevos blobs M3 3625f223092bdc9211638132e4445e0601ca365a; QA 78a6d85be735b5b67832c5186a0a7584de2a7a2f.

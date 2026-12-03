@@ -57,3 +57,14 @@ Normalizar la presentación de cuatro infografías M3, consolidar el formulario 
 - Backups: CSS a7076183714c802902c3f299ed63e776a26b400f; QA script 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2.
 - Nuevos blobs: CSS 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA script 3ff566ba35a06e8062d097662fc6da14b9c1732f.
 - QA Chromium pendiente; el cierre depende de Actions y revisión visual 390/1366.
+
+
+## Implementación MAN-IMG-FORM-REPLACE-001 — 2026-12-03
+- M3 §3.1.2 sustituye el PNG antiguo por m3_formato_orden_trabajo_recepcion.webp, conserva el contexto «Formulario de Tracklink» y su alt descriptivo.
+- El enlace «Ver formulario ampliado» se mueve al único contenedor canónico, con target=_blank y rel=noopener noreferrer.
+- Se elimina el bloque de presentación repetido de §3.1.4; la imagen distinta m1_inspeccion_de_vehiculo_4.png permanece.
+- El PNG antiguo se conserva como archivo sin referencia en M1–M10; no se elimina por falta de búsqueda exhaustiva de consumidores en documentación/mockups/scripts.
+- scripts/qa/visual-manual.cjs verifica exactamente un formulario, fuente WebP canónica, carga, href, texto visible y apertura segura.
+- Backups: M3 e445333b34cfc45a1f748b9c9d60444e18684ef9; QA 3ff566ba35a06e8062d097662fc6da14b9c1732f.
+- Nuevos blobs: M3 3625f223092bdc9211638132e4445e0601ca365a; QA 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
+- QA Chromium y revisión visual pendientes.
