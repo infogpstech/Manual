@@ -2704,3 +2704,12 @@
 - QA estática PASS. No equivale a parser HTML5, QA visual de navegador, pruebas de teclado o lector de pantalla.
 - README.md no existe en el árbol de la rama; no se sustituye por documentación supuesta. Normas vigentes leídas.
 - Siguiente: continuar tareas editoriales no dependientes de OEM; la matriz de navegador permanece pendiente de entorno autorizado.
+
+
+### MAN-CP-MAN-UX104-CHROMIUM-AUTOMATION
+- Fecha: 2026-12-02. Rama `redesign/manual-ux-2026-11-30`; HEAD previo `42c22eb1ef7d82b24b1dca24c6af222e51983e30`.
+- Auditoría: diez mockups; Actions disponible; sin Playwright previo ni package.json raíz.
+- Implementación: workflow Chromium/Playwright; servidor HTTP; matriz 10×4 viewports (360/390/768/1366).
+- Capturas e informes JSON/Markdown como artefacto de 14 días. Falla ante overflow, imagen rota, alt ausente, error JS, HTTP o recurso local fallido.
+- Sin cambios en módulos productivos, CSS, mockups ni assets.
+- QA real queda abierta hasta verificar el workflow y revisar artefactos. Próximo: corregir hallazgos y después revisar teclado/lector de pantalla.

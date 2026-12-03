@@ -1,0 +1,48 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const { chromium } = require('playwright');
+const ROOT = process.cwd();
+const MOCKUPS = path.join(ROOT, 'documentos/gestion/mockups');
+const OUTPUT = path.join(ROOT, 'resultados-qa-visual');
+const VIEWPORTS = [{name:'mobile-360',width:360,height:800},{name:'mobile-390',width:390,height:844},{name:'tablet-768',width:768,height:1024},{name:'desktop-1366',width:1366,height:900}];
+const MODULES = Array.from({length:10}, (_,i) => 'mockup_editorial_m'+(i+1)+'.html');
+const results=[]; const failures=[];
+(async()=>{
+ fs.mkdirSync(OUTPUT,{recursive:true});
+ const browser=await chromium.launch({headless:true});
+ try {
+  for(const file of MODULES){
+   if(!fs.existsSync(path.join(MOCKUPS,file))){failures.push(file+': archivo inexistente');continue;}
+   for(const vp of VIEWPORTS){
+    const page=await browser.newPage({viewport:{width:vp.width,height:vp.height},deviceScaleFactor:1});
+    const pageErrors=[],localFailures=[],consoleErrors=[];
+    page.on('pageerror',e=>pageErrors.push(e.message));
+    page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text());});
+    page.on('requestfailed',r=>{if(r.url().startsWith('http://127.0.0.1:4173/'))localFailures.push(r.url()+': '+(r.failure()?.errorText||'failed'));});
+    let status=null;
+    try {
+     const response=await page.goto('http://127.0.0.1:4173/documentos/gestion/mockups/'+file,{waitUntil:'networkidle',timeout:30000});
+     status=response?.status()??null;
+     const metrics=await page.evaluate(()=>{const d=document.documentElement,b=document.body;const imgs=Array.from(document.images).map(i=>({src:i.getAttribute('src')||'',loaded:i.complete&&i.naturalWidth>0,alt:i.getAttribute('alt')}));const f=document.querySelectorAll('a[href],button,input,select,textarea,[tabindex]:not([tabindex="-1"])');return {title:document.title,viewportWidth:innerWidth,documentWidth:Math.max(d.scrollWidth,b?.scrollWidth||0),horizontalOverflow:Math.max(d.scrollWidth,b?.scrollWidth||0)>innerWidth+1,imageCount:imgs.length,brokenImages:imgs.filter(i=>!i.loaded),missingAlt:imgs.filter(i=>i.alt===null||!i.alt.trim()),focusableCount:f.length,bodyHeight:b?.scrollHeight||0};});
+     const shot=file.replace('.html','')+'-'+vp.name+'.png';
+     await page.screenshot({path:path.join(OUTPUT,shot),fullPage:true,animations:'disabled'});
+     if(status!==200)failures.push(file+'/'+vp.name+': HTTP '+status);
+     if(metrics.horizontalOverflow)failures.push(file+'/'+vp.name+': overflow horizontal '+metrics.documentWidth+'>'+metrics.viewportWidth);
+     if(metrics.brokenImages.length)failures.push(file+'/'+vp.name+': '+metrics.brokenImages.length+' imágenes rotas');
+     if(metrics.missingAlt.length)failures.push(file+'/'+vp.name+': '+metrics.missingAlt.length+' imágenes sin alt');
+     if(pageErrors.length)failures.push(file+'/'+vp.name+': errores JS '+pageErrors.join(' | '));
+     if(localFailures.length)failures.push(file+'/'+vp.name+': recursos locales fallidos '+localFailures.join(' | '));
+     results.push({module:file,viewport:vp,httpStatus:status,...metrics,pageErrors,consoleErrors,localFailures});
+    } catch(e){failures.push(file+'/'+vp.name+': '+e.message);results.push({module:file,viewport:vp,error:e.message,pageErrors,consoleErrors,localFailures});}
+    finally{await page.close();}
+   }
+  }
+ } finally {await browser.close();}
+ const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
+ const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 10 mockups × 4 viewports = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10, no el sitio productivo completo.'].join('\n')+'\n';
+ fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
+ console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
+ if(failures.length)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exitCode=1;});

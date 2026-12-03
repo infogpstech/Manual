@@ -1383,3 +1383,6 @@
 | 2026-12-02 | documentos/gestion/Plan_implementacion_UX101.md, documentos/gestion/Auditoria_UX101_M2_M4.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-EDITORIAL-001-C2-REVIEW | Revisión estática independiente de mockups M2/M4: 15/15 y 17/17 imágenes con rutas y alt válidos; IDs únicos, etiquetas balanceadas y secciones requeridas presentes. QA de navegador pendiente. |
 
 | 2026-12-02 | documentos/gestion/Plan_QA_visual_UX101.md, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-EDITORIAL-001-STATIC-REGRESSION | Regresión estática independiente de los diez mockups: rutas, alt, IDs, estructura, viewport y media query móvil sin defectos detectados; QA navegador sigue pendiente. |
+
+
+| 2026-12-02 | .github/workflows/qa-visual-manual.yml, scripts/qa/visual-manual.cjs, documentos/gestion/Plan_implementacion_UX104.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX104 | Se incorpora QA responsive automatizada con Playwright/Chromium en GitHub Actions para M1–M10 y cuatro viewports; capturas e informe como artefactos. Sin cambios en módulos productivos, CSS ni mockups. Ejecución real pendiente de revisar. |

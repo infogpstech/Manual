@@ -93,3 +93,14 @@
 - Conteos brutos img: M1 0, M2 15, M3 33, M4 17, M5 27, M6 1, M7 10, M8 0, M9 0, M10 0. Incluyen iconos inline; el conteo no debe equipararse al de medios informativos.
 - Limitación: análisis estático por expresiones regulares y árbol Git; no sustituye parser HTML5 ni pruebas reales de visualización/interacción.
 - Se mantiene abierta UX101 hasta ejecutar la matriz 360/390/768/1366 px y pruebas de teclado/lector de pantalla.
+
+
+## MAN-UX104 — habilitar QA visual real con Chromium (2026-12-02)
+- Fase UX / QA visual; prioridad P1.
+- Estado: automatización incorporada; ejecución real pendiente de verificar.
+- Rama `redesign/manual-ux-2026-11-30`; no modificar `main`.
+- Ejecutar M1–M10 en 360, 390, 768 y 1366 px.
+- Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/visual-manual.cjs`; Playwright temporal, Chromium y servidor HTTP.
+- Salidas: 40 capturas, `report.json` y `report.md`, artefacto Actions de 14 días.
+- Bloqueantes: HTTP, overflow, imágenes rotas, alt ausente, errores JS y fallos locales. Consola queda registrada como diagnóstico.
+- Cierre tras inspección de Actions/artefactos; teclado y lector de pantalla siguen requiriendo revisión manual.

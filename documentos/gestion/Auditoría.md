@@ -4564,3 +4564,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - El resto de figuras eléctricas, fusileras, BCM y motocicletas continúa sujeto a identificación exacta, revisión OEM/técnica y derechos. La actualización no autoriza su publicación.
 - **Respaldo:** matriz original blob `99617afbdb2034d50403377a183c097d451a2657`. **Plan:** `Plan_implementacion_UX103.md`.
 - **Resultado:** corrección documental puntual; QA visual responsive permanece pendiente.
+
+
+### MAN-UX104 — auditoría para habilitar Chromium en QA visual (2026-12-02)
+- HEAD auditado: `42c22eb1ef7d82b24b1dca24c6af222e51983e30`, rama `redesign/manual-ux-2026-11-30`.
+- Confirmados diez mockups M1–M10 en `documentos/gestion/mockups/`; revisión estática global previa consta en `Plan_QA_visual_UX101.md`.
+- Workflow existente `.github/workflows/extraccion-fuentes.yml` confirma Actions disponible; no existe workflow Playwright ni package.json raíz.
+- Riesgo: embeds/recursos externos; se registran errores de consola, se separan fallos locales y externos; recursos locales fallidos sí bloquean.
+- No se requieren cambios productivos para habilitar Chromium. La limitación de «entorno autorizado» era demasiado restrictiva: Actions puede provisionar el navegador.
