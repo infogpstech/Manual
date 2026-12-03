@@ -38,3 +38,9 @@
 - [ ] Registrar resultados y crear tareas correctivas independientes.
 
 **Criterio:** la ausencia de ejecución Beta no detiene el desarrollo. Las correcciones de seguridad que requieran fuente OEM/aprobación técnica conservan su propio estado y no bloquean tareas independientes.
+
+
+## Accesibilidad manual post-despliegue
+- [ ] M3: comprobar con lector de pantalla el orden de lectura de los datos de recepción, la advertencia ante discrepancias y las indicaciones Neutral/P; verificar foco y lectura de encabezados.
+- [ ] M8 y M10: recorrer las tablas con teclado y lector de pantalla; comprobar asociación de encabezados, lectura de celdas y desplazamiento horizontal sin pérdida de foco.
+- [ ] M7: revisar manualmente los reproductores externos que axe marca como incomplete y confirmar carga/reproducción de los cuatro videos.

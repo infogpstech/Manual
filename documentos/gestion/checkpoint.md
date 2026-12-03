@@ -345,3 +345,17 @@
 - M7 §7.2.2 conserva el PNG unlock. No se altera contenido técnico, CSS ni mockup.
 - QA estático inicial: 1 referencia lock, 1 referencia unlock, ambos alt presentes y clase CSS remote-control-icon existente.
 - Próximo: revisar diff, ejecutar Chromium responsive y comprobar 390/1366, carga de ambas imágenes y ausencia de overflow.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-WARN-DOC-CONTROL-CLOSE
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD QA: 69525b2aa1362fb398ba0f1a6dc746f7f6afe37e; Chromium run 47121400697; artefacto visual 15730456591; nav 15730086715; a11y 15730492337.
+- M7 lock/unlock: COMPLETADO; ambos PNG originales visibles en sus acciones a 390/1366; 0 imágenes rotas, alt ausentes u overflow.
+- MAN-UX-PARTV-IMG-006C: COMPLETADA; recursos Sleep Mode y testigo motor visibles.
+- MAN-UX-WARN-CLASS-002: COMPLETADA; 17 cuadros (13 advertencias, 4 notas), cero desajustes de icono.
+- MAN-UX-DOC-CONTROL-001: COMPLETADA; tabla M10 de 4 registros/2 columnas, sin fecha/autor; M1 sin tabla histórica.
+- MAN-UX-RECEPTION-012: responsive/teclado completados; screen reader movido a Beta post-despliegue, no bloquea.
+- MAN-UX-INDICATORS-001: COMPLETADA CON LIMITACIÓN; sin fuente EPC dedicada, no se inventa ni se equipara con Check Engine.
+- Workflow: responsive 67/67 PASS; navigation 110/110 PASS; Pages 47121400273 SUCCESS. axe 0 violaciones/0 fatales, estado REVIEW por 3 incomplete (iframes M7, tablas M8/M10); se registran pruebas Beta.
+- Siguiente tarea: MAN-UX-RECEPTION-IMG-009F, mejorar legibilidad del formulario de recepción en móvil con enlace a recurso original.
+- M3 respaldo: blob 346443f3b66d5a981fe65b30f7b9004f885bc64a. main no se modifica.
