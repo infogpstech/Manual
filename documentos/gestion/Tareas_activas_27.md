@@ -40,7 +40,7 @@ Fecha: 2026-12-03.
 - **Estado:** EN EJECUCIÓN; prioridad principal.
 - Artefacto de extracción recuperado: `fuentes-extraidas.zip`, con los siete TXT Word, TXT PDF y reporte de paridad de 1,649 bloques. El cotejo automático se usa solo para localizar candidatos; cada integración se valida manualmente.
 - **Lote 1 implementado:**
-  - M1 §1.4: glosario de términos operativos integrado desde Parte I. Respaldo: `documentos/gestion/respaldo_previo/modulo1.html.pre-MAN-WORD-MIGRATION-002` (commit 6e? revisar registro de commits); implementación visible en HEAD.
+  - M1 §1.4: glosario de términos operativos integrado desde Parte I. Respaldo: `documentos/gestion/respaldo_previo/modulo1.html.pre-MAN-WORD-MIGRATION-002`; implementación visible en HEAD.
   - M5, sección «Probador de línea»: se añadieron diferencias y limitaciones entre probadores digitales e incandescentes, confirmación con multímetro y precauciones para circuitos electrónicos/CAN/LIN. Fuente: Parte I, bloque de probador de línea. Respaldo: `documentos/gestion/respaldo_previo/modulo5.html.pre-MAN-WORD-MIGRATION-002` (commit baf0578e346c05f38411486f55e91cface93ae5c). Implementación: 75f2a91bd0d4c1b942bc88e96939ae9d7a7c4914.
   - M8 §8.3: ampliación sobre diagnóstico de relé con zumbido/vibración y revisión de periféricos; fuente: Parte VII, apartado 2.4 y secciones de periféricos. Respaldo: `documentos/gestion/respaldo_previo/modulo8.html.pre-MAN-WORD-MIGRATION-002` (commit 3492391665ecb8546f600e97194b0307b1f2efa7). Implementación: 165374c7976bad59e854832067c8687e463aec55.
 - **QA:** run 47194816151 iniciado tras la implementación M2; navegación, responsive y axe en curso. El run anterior 47188744038 terminó FAILURE y debe analizarse antes de cerrar el lote.
