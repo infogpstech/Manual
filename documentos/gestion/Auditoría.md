@@ -4771,3 +4771,13 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - axe-core: 0 violaciones confirmadas; M7 frame-tested y M10 color-contrast incomplete siguen como limitaciones de revisión previa, no hallazgos nuevos de búsqueda.
 - Pages build/deploy SUCCESS.
 - Captura desktop `index-1366.png` inspeccionada y buscador correctamente situado. Pendiente screenshot focal del drawer móvil con resultados.
+
+
+## MAN-UX109 — cierre y verificación final (2026-12-02)
+
+- Commit de implementación: `e3cc3ad1a2c21a028ea0e0c209e62e308ca645d9`; corrección de harness: `e75b2e0bada08a85b56fc9041a2f6643424142a6`; verificación focal móvil: `9b800286bd42a8fcb078e0d28f7062989e99ee7a`.
+- Run final 47013527856: SUCCESS. Navegación 53/53 PASS; responsive 63/63 PASS; axe-core 22 escaneos, 0 violaciones; Pages build/deploy SUCCESS.
+- Captura desktop `index-1366.png` y móvil `search-open-390.png` inspeccionadas. En móvil se confirma campo y resultados dentro del drawer, tres resultados y cero overflow.
+- Búsqueda “microfono”: tres resultados en M2/M4 sin tilde. El clic desde portada navega a M2, conserva hash y expande el acordeón.
+- Cierre aprobado para MAN-UX109. No quedan modificaciones funcionales pendientes.
+- Nota de accesibilidad: axe-core conserva estado REVIEW por incomplete previos de M7 (reproductores cross-origin) y M10 (tabla móvil); no son violaciones nuevas del buscador. Continuar MAN-UX106 para evaluación manual.

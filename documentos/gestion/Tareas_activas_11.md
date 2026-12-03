@@ -48,3 +48,17 @@
 - Pages build/deploy SUCCESS.
 - Captura escritorio index-1366 inspeccionada: buscador visible en la parte superior del sidebar, sin alterar la portada.
 - Se añade una comprobación/captura focal del drawer móvil abierto con resultados para inspeccionar ajuste visual y desbordamiento dentro del panel; repetición pendiente.
+
+
+### MAN-UX109 — CIERRE (2026-12-02)
+- **Estado:** COMPLETADA.
+- **Resultado:** barra de búsqueda integrada en la parte superior del panel lateral de portada y módulos M1–M10, sin modificar los diez HTML ni la portada.
+- **Funcionalidad:** búsqueda local de texto completo en contenido de módulos, títulos y secciones; ignora tildes/mayúsculas; exige todos los términos; prioriza coincidencias de título; máximo ocho resultados; muestra módulo, sección y fragmento; enlaces a acordeón/hash de destino.
+- **Accesibilidad/teclado:** label visible, input search, región de resultados, estado aria-live, foco inicial del drawer, ciclo Tab/Shift+Tab que incluye input y enlaces, Escape limpia consulta antes de cerrar.
+- **Pruebas finales:** run 47013527856 SUCCESS; navegación 53/53 PASS; responsive 63/63 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- **Verificación móvil:** screenshot search-open-390.png revisado; input y resultados visibles dentro del drawer, tres resultados, ancho del buscador/resultados dentro del panel, sin overflow de página ni del panel.
+- **Búsqueda ejemplo:** “microfono” devuelve tres resultados (M2/M4) sin necesidad de tilde. Desde portada el resultado abre M2 y expande el acordeón destino.
+- **Artefactos:** navegación 15675523022; accesibilidad 15675503328; responsive 15675392633.
+- **Archivos de producto:** assets/js/navigation.js y assets/css/style.css. QA: scripts/qa/navigation-manual.cjs.
+- **Respaldos previos:** navigation.js 7b957f4602792be39a7fc58cb56101daa70f6ae3; style.css 9ebd45672f0674e2f9db372f644449d23376e031; navigation-manual.cjs 6a049aa5a5fc848fe73fd2d1a4e938e7c3729f5d.
+- **Límites:** búsqueda no indexa el interior de reproductores externos cross-origin; axe-core mantiene estado REVIEW por incomplete heredados de M7/M10, no por violaciones nuevas. MAN-UX106 sigue abierta para revisión manual de reproductores/lector de pantalla.

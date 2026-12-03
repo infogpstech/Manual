@@ -2897,3 +2897,12 @@
 - Run 47013127136: navegación 52/52 PASS; responsive 63/63 PASS; axe-core 0 violaciones confirmadas; Pages build/deploy SUCCESS.
 - Búsqueda sin tildes y deep link desde portada a M2 comprobados; acordeón destino expandido.
 - Captura desktop inspeccionada: buscador aparece arriba del panel lateral. Se añade verificación focal del drawer móvil con resultados antes del cierre definitivo.
+
+
+### MAN-CP-MAN-UX109-COMPLETE
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: 9b800286bd42a8fcb078e0d28f7062989e99ee7a.
+- MAN-UX109 cerrada: búsqueda completa en panel lateral M1–M10 e índice.
+- Run 47013527856 SUCCESS: 53/53 navegación, 63/63 responsive, axe-core 0 violaciones confirmadas, Pages build/deploy SUCCESS.
+- Screenshot móvil search-open-390.png inspeccionado: buscador y resultados dentro del drawer 390px, sin overflow. Búsqueda sin tildes y navegación a acordeón M2 comprobadas.
+- Artefactos: navegación 15675523022; axe 15675503328; responsive 15675392633.
+- Siguiente tarea: MAN-UX106 — evaluación manual de iframes/reproductores M7 y lector de pantalla. Mantener REVIEW hasta pruebas reales.

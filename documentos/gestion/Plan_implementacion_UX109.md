@@ -71,3 +71,15 @@ No cerrar hasta cumplir los criterios de aceptación registrados en Tareas_activ
 - La búsqueda con `microfono` encuentra tres secciones en M2/M4 sin exigir tilde; el deep link desde portada abre el acordeón de M2. Estado sin resultados, foco inicial, Tab/Shift+Tab y Escape aprobados.
 - Screenshot desktop `index-1366.png` inspeccionado: buscador en la primera posición del panel, ancho correcto y sin afectar la portada.
 - Se amplía QA con screenshot/medición focal del drawer móvil abierto y resultados para confirmar límites internos, visibilidad y ausencia de overflow; repetir workflow.
+
+
+## Cierre MAN-UX109 — 2026-12-02
+
+- Estado: **COMPLETADA**.
+- Run final: 47013527856 SUCCESS.
+- Navegación: 53/53 PASS; incluye búsqueda sin tildes, estado vacío, teclado/foco, resultados dentro del drawer y navegación desde portada a M2.
+- Responsive: 63/63 PASS, 0 incidencias; screenshot móvil search-open-390.png inspeccionado: input y resultados caben en el drawer de 390 px, sin overflow.
+- axe-core: 22 escaneos (11 páginas × 2 viewports), 0 violaciones confirmadas; estado REVIEW por incomplete existentes en M7 (iframes cross-origin) y M10 (tabla móvil), registrados bajo MAN-UX106.
+- GitHub Pages build/deploy: SUCCESS.
+- No quedan cambios de código pendientes para MAN-UX109.
+- Próxima actividad: retomar MAN-UX106 para pruebas manuales de reproductores y lector de pantalla cuando exista entorno accesible de evaluación; no declarar conformidad integral hasta completar esas pruebas.
