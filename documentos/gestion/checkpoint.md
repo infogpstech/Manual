@@ -1,13 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PARITY-RUN
-- Fecha: 2026-12-03. HEAD de código: 3ce7e93bac558840aefcbb772798ea41c2aaf256.
-- Se corrigió el TypeError del resumen del comparador Word→HTML convirtiendo el índice de bloque a cadena.
-- El run 47030790947 confirmó extracción correcta (549 filas, 0 errores), pero ejecutó integrador M3 y falló antes del comparador.
-- Se incorporó marcador [parity-only] reconocido por el workflow para omitir integradores; run 47031072302 pendiente.
-- No cerrar MAN-UX115 hasta obtener TSV/Markdown y revisar manualmente candidatos.
-- Próximo: completar auditoría de paridad, después continuar la revisión contextual y dimensional de imágenes M1–M10.
-
 ### MAN-CP-MAN-UX115-PARITY-COMPLETE
 - Fecha: 2026-12-03. HEAD de código y docs previo: 39942bea1b399a783938e559a32e8c61aee15b09.
 - Run 47031072302 SUCCESS; 1,649 bloques Word→HTML comparados; artefacto 15683977547 con TSV/Markdown.
@@ -253,3 +245,13 @@
 - Respaldo M8: f1bdb3292a86b14774ab601f0d1fa37e6bb0036c.
 - Code Review estático preliminar PASS; QA Chromium responsive, navegación/teclado, axe-core y Pages pendientes.
 - Próximo: ejecutar workflow y revisar artefactos; mantener MAN-UX-SAFETY-011 P0 bloqueada.
+
+### MAN-CP-MAN-UX115-M8-BATTERY-CAUSES-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit previo verificado: 81ee45ff502419ccc6c3aebcd7aa8d171e801404.
+- MAN-UX115-M8-POWER-01 completada. QA 47099228637 SUCCESS (responsive 63/63, navegación 105/105, axe 22 escaneos/0 violaciones); Pages 47099227142 SUCCESS.
+- Nueva tarea: MAN-UX115-M8-BATTERY-CAUSES-01, revisión Parte VII 856–924.
+- Se añade un resumen breve de causas alternativas de descarga de batería, sin métodos de medición ni intervención eléctrica.
+- Respaldo M8: pendiente de crear antes de editar.
+- No importar valores de mA/voltaje, alternador, multímetro, pinza, desconexión de batería ni comparación GPS conectado/desconectado. Bloque 894 permanece bloqueado.
+- Próximo: respaldar M8, implementar párrafo en 8.3, Code Review y QA.

@@ -5129,3 +5129,23 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Comparación contra respaldo M8 f1bdb3292a86b14774ab601f0d1fa37e6bb0036c: ajuste de una frase e inserción de un único punto de lista en 8.2.1.
 - Code Review estático: etiquetas balanceadas en relación con el respaldo, IDs únicos; no se modifican tablas de no-arranque ni la referencia de señal de ignición a M7.
 - Pendiente: QA Chromium responsive, navegación/teclado, axe-core y Pages.
+
+
+### MAN-UX115-M8-POWER-01 — QA y cierre
+- Commit probado: 81ee45ff502419ccc6c3aebcd7aa8d171e801404.
+- QA visual run 47099228637 SUCCESS: responsive 63/63; M8 productivo 390/1366 px sin overflow, imágenes rotas, alt ausentes ni incidencias.
+- Navegación/teclado: 105/105 PASS.
+- axe-core: 22 escaneos, 0 violaciones y 0 hallazgos críticos/serios; M8 sin incomplete en 390/1366. El reporte global permanece REVIEW por iframe M7 y un elemento incomplete M10 móvil.
+- Pages build/deploy run 47099227142 SUCCESS. Captura móvil M8 inspeccionada.
+- Resultado: MAN-UX115-M8-POWER-01 COMPLETADA.
+
+
+### MAN-UX115-M8-BATTERY-CAUSES-01 — auditoría de Parte VII 856–924
+- Fuente: artefacto Word→HTML 15683977547, bloques 856–924.
+- M8 8.1.2/8.3 ya indica que una descarga de batería requiere evaluación técnica y que no debe atribuirse al GPS sin evidencia. No presenta una lista breve de causas alternativas.
+- Bloques 881–893 ofrecen causas generales que pueden describirse sin instruir pruebas: batería deteriorada, estacionamiento prolongado, trayectos cortos, luces/accesorios activos, módulos que no entran en reposo, sistema de carga y consumo de otros circuitos.
+- Decisión: añadir un párrafo breve en M8 8.3 que enumere estas posibilidades y recuerde que son hipótesis, no conclusiones. Mantener la atribución causal basada en evaluación técnica.
+- Bloques 856–880 (alternador, regulador, corriente de carga, tensiones) y 904/913–924 (tablas de mA y voltajes) no se importan: requieren condiciones de prueba y especificaciones del vehículo; no usar rangos universales.
+- Bloque 894 (comparar GPS conectado/desconectado y aislamiento temporal) queda BLOQUEADO sin procedimiento OEM/autorizado. No importar desconexión de batería, pruebas de corriente, pinzas, conexiones de multímetro ni secuencias de aislamiento.
+- Bloques 895–901 sobre evaluación general y no atribuir sin evidencia están cubiertos por M8 8.1/8.3. No añadir pasos eléctricos.
+- Respaldo M8 para la nueva tarea se generará antes de editar.

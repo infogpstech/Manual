@@ -242,3 +242,17 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Se limita la respuesta a registrar indicadores y remitir la revisión eléctrica a personal autorizado/procedimiento aprobado; sin reconexiones ni manipulación de circuitos durante triage.
 - Respaldo: f1bdb3292a86b14774ab601f0d1fa37e6bb0036c. Code Review estático preliminar PASS.
 - QA Chromium/axe/Pages pendiente.
+
+
+### Validación — MAN-UX115-M8-POWER-01
+- Run 47099228637 SUCCESS: responsive 63/63; navegación 105/105; axe 22 escaneos/0 violaciones. M8 sin incomplete en 390/1366.
+- Pages run 47099227142 SUCCESS. Captura M8 móvil inspeccionada sin overflow.
+- Tarea atómica completada. MAN-UX115 global continúa abierta.
+
+## MAN-UX115-M8-BATTERY-CAUSES-01 — causas alternativas de descarga de batería (2026-12-03)
+- Estado: auditoría completada; implementación aprobada.
+- Archivo: modulos/modulo8.html, sección 8.3.
+- Añadir un párrafo breve con causas generales: batería deteriorada, estacionamiento prolongado, trayectos cortos, luces/accesorios activos, módulos que no entran en reposo, sistema de carga y consumo de otros circuitos.
+- Aclarar que son posibilidades, no conclusiones; la descarga posterior a una instalación no demuestra que el GPS sea responsable.
+- No añadir mediciones, valores mA/voltaje, pruebas de alternador, desconexión de batería, comparación GPS conectado/desconectado ni métodos de aislamiento.
+- Siguiente: respaldar M8, implementar, Code Review y QA.

@@ -151,3 +151,18 @@
 - Archivo: modulos/modulo8.html, sección 8.2.1.
 - Se añadió interrupción de alimentación como causa posible y derivación segura de la comprobación eléctrica, sin manipulación de conductores durante el triage.
 - Code Review estático preliminar PASS; QA pendiente.
+
+
+### Cierre MAN-UX115-M8-POWER-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit: 81ee45ff502419ccc6c3aebcd7aa8d171e801404.
+- QA run 47099228637 SUCCESS: responsive 63/63; navegación 105/105; axe 22 escaneos/0 violaciones; M8 sin incomplete. Pages 47099227142 SUCCESS.
+- Captura móvil M8 inspeccionada sin overflow.
+
+## MAN-UX115-M8-BATTERY-CAUSES-01 — causas alternativas de descarga de batería
+- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
+- Archivo: modulos/modulo8.html, sección 8.3.
+- Brecha: M8 solicita evaluación técnica de descarga, pero no resume causas alternativas comunes descritas en Parte VII 881–893.
+- Añadir solo un párrafo explicativo de causas posibles y no atribución automática al GPS.
+- Bloqueos: valores de mA/voltaje, alternador, pinza amperimétrica, multímetro, comparación GPS conectado/desconectado, aislamiento temporal y desconexión de batería. No importar pruebas de bloque 894.
+- Próximo: respaldar M8, implementar, revisar diff/Code Review y QA.
