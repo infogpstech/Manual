@@ -48,3 +48,12 @@ Normalizar la presentación de cuatro infografías M3, consolidar el formulario 
 - No alterar el contenido técnico ni las instrucciones del procedimiento.
 - No reutilizar .image-sequence sin override, porque actualmente apila elementos en móvil.
 - No cerrar MAN-IMG-HEIGHT-001 si la prueba calculada no confirma igualdad en ambos viewports.
+
+## Implementación MAN-IMG-SIZE-ALIGN-001 — 2026-12-03
+- CSS: se reemplazan cuatro reglas individuales por un bloque compartido con width/height auto, max-width 680px, max-height 82vh/900px y object-fit contain.
+- En móvil, las cuatro clases pasan a max-width 100% y max-height none.
+- Se retiran el bloque específico duplicado de recepción y el override redundante MAN-UX110; no cambia ningún archivo raster ni HTML.
+- QA: scripts/qa/visual-manual.cjs ahora compara límites calculados de las cuatro infografías con el formulario de referencia y valida que las tres imágenes del procedimiento de encendido midan 120px en escritorio/100px en móvil.
+- Backups: CSS a7076183714c802902c3f299ed63e776a26b400f; QA script 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2.
+- Nuevos blobs: CSS 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA script 3ff566ba35a06e8062d097662fc6da14b9c1732f.
+- QA Chromium pendiente; el cierre depende de Actions y revisión visual 390/1366.

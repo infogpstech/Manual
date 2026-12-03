@@ -117,20 +117,17 @@
 #m1-introduccion p:last-child{margin-bottom:0}
 
 
-/* MAN-UX-IMG-MATRIX-004C — infografía de aseguramiento del área de trabajo M3 */
-.img-container.img-area-aseguramiento img{max-width:min(100%,680px)}
-
-
-/* MAN-UX-IMG-MATRIX-004D — infografía del protocolo de inspección visual interior M3 */
-.img-container.img-protocolo-inspeccion-visual img{max-width:min(100%,680px)}
-
-
-/* MAN-UX-RECEPTION-IMG-009C — infografía del procedimiento de recepción */
-.img-container.img-procedimiento-recepcion img{max-width:min(100%,680px)}
-
-
-/* MAN-UX-RECEPTION-IMG-009C — infografía de identificación del vehículo */
-.img-container.img-identificacion-vehiculo img{max-width:min(100%,680px)}
+/* MAN-IMG-SIZE-ALIGN-001 — límites de presentación comunes para las cuatro infografías M3 */
+.img-container.img-area-aseguramiento img,
+.img-container.img-procedimiento-recepcion img,
+.img-container.img-protocolo-inspeccion-visual img,
+.img-container.img-identificacion-vehiculo img{
+ height:auto;
+ width:auto;
+ max-width:min(100%,680px);
+ max-height:min(82vh,900px);
+ object-fit:contain
+}
 
 
 /* MAN-UX-RECEPTION-IMG-009D — referencias visuales del procedimiento de encendido */
@@ -156,13 +153,7 @@
  max-height:min(82vh,900px);
  object-fit:contain
 }
-.img-container.img-procedimiento-recepcion img{
- height:auto;
- width:auto;
- max-width:min(100%,680px);
- max-height:min(82vh,900px);
- object-fit:contain
-}
+
 .img-container.img-paso-inspeccion img{
  height:auto;
  width:auto;
@@ -173,7 +164,10 @@
 @media(max-width:700px){
  .img-container.img-formato-orden-trabajo img,
  .img-container.img-formulario-orden img,
+ .img-container.img-area-aseguramiento img,
  .img-container.img-procedimiento-recepcion img,
+ .img-container.img-protocolo-inspeccion-visual img,
+ .img-container.img-identificacion-vehiculo img,
  .img-container.img-paso-inspeccion img{
   max-height:none;
   max-width:100%
@@ -264,13 +258,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 
 
-/* MAN-UX110 — límites idénticos para las dos infografías de recepción */
-.img-container.img-procedimiento-recepcion img,
-.img-container.img-formato-orden-trabajo img{height:auto;width:auto;max-width:min(100%,680px);max-height:min(82vh,900px);object-fit:contain}
-@media(max-width:700px){
- .img-container.img-procedimiento-recepcion img,
- .img-container.img-formato-orden-trabajo img{max-width:100%;max-height:none}
-}
+
 
 
 /* MAN-UX114/117 — títulos alineados y texto editorial legible */

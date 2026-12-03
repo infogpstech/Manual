@@ -5474,3 +5474,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - MAN-REMOTE-ICON-COPY-001: párrafo redundante único en M3 §3.1.7; los iconos operativos de M4/M7 se conservan.
 - MAN-IMG-PAIR-001: imágenes 21/22 son contenedores separados; .image-sequence apila en móvil. Requiere wrapper horizontal dedicado con scroll interno accesible y altura 260px sin escalar.
 - La búsqueda M1–M10 posterior a la retirada SMS encontró 0 comandos AT/APN/servidor/frecuencia.
+
+
+### Implementación MAN-IMG-SIZE-ALIGN-001 — 2026-12-03
+- assets/css/style.css: las cuatro clases de infografía M3 comparten límites del formulario de referencia (ancho máximo 680px, alto máximo min(82vh,900px), width/height auto y object-fit contain); en móvil max-width 100% y max-height none.
+- Se eliminan reglas individuales redundantes de esas infografías, el bloque duplicado MAN-UX110 y el bloque específico previo de recepción. Archivos raster y HTML no se modifican.
+- scripts/qa/visual-manual.cjs agrega aserciones de igualdad de límites CSS calculados para las cuatro infografías y de alturas 120px escritorio/100px móvil para las tres imágenes de encendido.
+- Backups CSS/QA: a7076183714c802902c3f299ed63e776a26b400f / 1e53bb4bc8d60ffcf894f3b54405f1351be21dd2. Nuevos blobs: 0cd0b0234e753299c4b30c4996bf9842fde4487c / 3ff566ba35a06e8062d097662fc6da14b9c1732f.
+- Pendiente: Code Review final, Actions responsive, inspección de capturas y Pages.

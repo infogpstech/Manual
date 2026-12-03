@@ -33,7 +33,7 @@ Fecha de registro: 2026-12-03.
 - Aceptación: módulo verificable contra fuente, imágenes pertinentes sin duplicados y referencias trazables.
 
 ## MAN-IMG-SIZE-ALIGN-001 — normalizar dimensiones de cuatro infografías
-- **Estado:** AUDITADA; implementación CSS pendiente. Dimensiones nativas y divergencia de límites CSS documentadas en Auditoria_MAN-IMG-ALIGNMENT-001.md; plan Plan_implementacion_MAN-UX-ALIGNMENT-001.md.
+- **Estado:** IMPLEMENTADA; QA Chromium responsive pendiente. Se unifican los límites de las cuatro infografías con el formulario de referencia, sin modificar los archivos raster.
 - Igualar las dimensiones de presentación/archivo de las imágenes indicadas al tamaño de referencia `m1_inspeccion_de_vehiculo_5.png`, según se determine mediante inspección de metadatos y uso actual:
   - `m3_aseguramiento_area_trabajo.webp`
   - `m3_procedimiento_recepcion_vehiculo.webp`
@@ -48,7 +48,7 @@ Fecha de registro: 2026-12-03.
 - Mantener una sola fuente visual canónica; eliminar referencias duplicadas, no el archivo original hasta confirmar que no tiene otros consumidores. Actualizar alt si corresponde sin alterar el significado.
 
 ## MAN-IMG-HEIGHT-001 — igualar altura de dos imágenes
-- **Estado:** AUDITADA; la regla común ya fija 120 px escritorio/100 px móvil para las tres imágenes; falta prueba calculada automatizada, no se prevé CSS adicional.
+- **Estado:** PRUEBA AUTOMATIZADA AÑADIDA; Chromium pendiente. Se exige altura exacta 120 px escritorio y 100 px móvil para las tres imágenes; no se agrega CSS redundante.
 - Igualar la altura de:
   - `m3_giro_llave_y_testigos.webp`
   - `m1_inspeccion_de_vehiculo_7.png`
