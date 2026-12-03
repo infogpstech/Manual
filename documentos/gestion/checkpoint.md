@@ -2831,3 +2831,9 @@
 ### MAN-CP-MAN-UX108-IMAGE-DIMENSIONS
 - Se amplía suite visual para medir dimensiones renderizadas de `.img-container img`, excepciones de formularios/infografías, warning icons y remote-control icons en producción M1–M10 a 390/1366 px.
 - Criterios: imágenes estándar 260px/object-fit contain; warning 34×34; remote 24px alto/máx ancho 24px. Ejecución pendiente; sin cambios CSS.
+
+
+### MAN-CP-MAN-UX108-REMOTE-ICON-FIX
+- Run `47010051794`: alturas estándar 260px y warning 34×34 correctos; dos lock/unlock inline de M3 se renderizaron 203×260 por especificidad de `.img-container img` sobre `.remote-control-icon`.
+- Se añade override `.img-container img.remote-control-icon` para 24px/inline; script excluye iconos de la regla de altura estándar.
+- Pendiente repetir QA completa; no cambia recursos ni texto.

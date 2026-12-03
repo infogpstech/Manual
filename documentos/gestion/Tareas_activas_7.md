@@ -935,3 +935,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Producción: viewports 390/1366, acordeones expandidos; 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS, 0 recursos locales fallidos.
 - Los pendientes genéricos de QA responsive automatizada para los módulos incluidos en esta matriz quedan cubiertos por este run; no se consideran cerradas las revisiones manuales de contraste/lector de pantalla ni las validaciones OEM/derechos.
 - Artefacto de capturas e informe `15673493511`. No se modificó `main`.
+
+
+### MAN-UX-IMG-HEIGHT-002 — corrección de lock/unlock inline en M3
+- Run `47010051794` detectó dos iconos remotos lock/unlock en M3 de 203×260 px; el resto de figuras estándar 260 px y warning icons 34×34 estaban correctos.
+- Causa: selector `.img-container img` más específico que `.remote-control-icon`.
+- Se añade override `.img-container img.remote-control-icon` con altura/máximo 24 px, inline-block y alineación vertical. Los iconos remotos y de advertencia quedan fuera de la regla de altura editorial.
+- Pendiente repetir matriz Chromium M1–M10.

@@ -212,3 +212,10 @@
 - M1–M10 productivos, 390/1366 px: imágenes estándar 260 px con `object-fit:contain`; excepciones de formularios/infografías conservan tamaño automático.
 - Warning icons 34×34 px; remote-control icons 24 px de alto y máximo 24 px de ancho.
 - Registra métricas renderizadas por imagen y falla ante discrepancias no justificadas. No se cambia CSS hasta verificar el resultado.
+
+
+### MAN-UX-IMG-HEIGHT-002 — corrección de lock/unlock inline en M3
+- Run `47010051794` detectó dos iconos remotos lock/unlock en M3 de 203×260 px; el resto de figuras estándar 260 px y warning icons 34×34 estaban correctos.
+- Causa: selector `.img-container img` más específico que `.remote-control-icon`.
+- Se añade override `.img-container img.remote-control-icon` con altura/máximo 24 px, inline-block y alineación vertical. Los iconos remotos y de advertencia quedan fuera de la regla de altura editorial.
+- Pendiente repetir matriz Chromium M1–M10.

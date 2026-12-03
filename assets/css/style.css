@@ -26,6 +26,10 @@
 /* Normalización editorial de imágenes técnicas — MAN-UX-005 */
 .img-container{max-width:100%;margin:16px auto;text-align:center;break-inside:avoid}
 .img-container img{display:block;width:auto;height:var(--manual-editorial-image-height);max-width:100%;max-height:none;object-fit:contain;margin:0 auto;border-radius:5px}
+
+/* MAN-UX108 — preservar tamaño de iconos inline dentro de figuras */
+.img-container img.remote-control-icon{display:inline-block;width:auto;height:24px;max-width:24px;object-fit:contain;vertical-align:middle;margin:0 4px;background:#3f454b;padding:2px;border-radius:3px}
+
 .img-container.figure-float{float:left;width:max-content;max-width:56%;margin:8px 22px 14px 0;text-align:center}
 .img-container.figure-float-right{float:right;margin:8px 0 14px 22px}
 .image-sequence{clear:both;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:flex-start;gap:16px;max-width:100%;margin:20px 0}
