@@ -261,3 +261,10 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - La suite actual pasa 105/105 y valida retorno móvil, pero no verifica sidebar tras volver desde un módulo en escritorio.
 - Se añade una prueba Playwright específica en scripts/qa/navigation-manual.cjs; no se modificará código productivo.
 - Respaldo exacto previo: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+
+
+## Actualización de prioridades — 2026-12-03 (navegación desktop)
+- MAN-UX-NAV-INDEX-001: COMPLETADA; navegación 110/110 PASS, sidebar/TOC visibles tras retorno desde M1 en 1366 px.
+- MAN-UX-INDICATORS-001: COMPLETADA; EPC M3 y testigo de motor M7 verificados en 390/1366.
+- Siguiente tarea: MAN-UX-IMG-LOCK-001, corrección mínima del icono de cierre ausente en M7 §7.2.1 paso 4. Usar PNG original; no modificar contenido técnico.
+- axe-core permanece en REVIEW (0 violaciones, 3 incomplete en M7/M8/M10); no declarar cierre de revisión manual de esos nodos.

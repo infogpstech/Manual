@@ -326,3 +326,13 @@
 - No modificar código productivo ni main.
 
 | 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_21.md, Plan_implementacion_MAN-UX-NAV-INDEX-001-QA.md, Auditoría.md, checkpoint.md | MAN-UX-NAV-INDEX-001 | Se agrega test Playwright de retorno desktop a index.html; se valida sidebar visible y TOC cargado; sin cambios productivos. |
+
+
+### MAN-CP-MAN-UX-NAV-INDEX-001-CLOSE-IMG-LOCK-START
+- Fecha: 2026-12-03. HEAD QA: c2dd705b2571ac9d313a7f7ca219f1fb1695cf01.
+- MAN-UX-NAV-INDEX-001: COMPLETADA; Chromium run 47120405152 navigation 110/110; sidebar visible tras retorno desktop, TOC 10 grupos/60 enlaces, sin overflow ni errores JS.
+- QA adicional: responsive 67/67 PASS; Pages run 47120403215 SUCCESS; axe 0 violaciones/0 fatales, estado REVIEW por tres nodos incomplete (M7 iframe, M8/M10 tablas).
+- MAN-UX-INDICATORS-001: COMPLETADA; EPC M3 y testigo de motor M7 visibles y contextualizados.
+- Próxima: MAN-UX-IMG-LOCK-001. Omisión confirmada en M7 §7.2.1 paso 4: falta icono lock después de «Accione el cierre remoto»; mockup M7 sí lo incluye y M7 §7.2.2 ya tiene unlock.
+- Respaldo M7: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971. Asset lock: blob 3fddedb439eec12475725e66aa8ce292cfea5b01; asset unlock: blob 1ef42c5543ada7d9be67a98716709639e3c96e12.
+- Cambio mínimo inline autorizado; no alterar texto ni procedimientos técnicos. main no se modifica.

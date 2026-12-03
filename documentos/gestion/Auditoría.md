@@ -5349,3 +5349,20 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Se añade únicamente una prueba Playwright desktop en scripts/qa/navigation-manual.cjs; la aserción verifica retorno desde M1 al índice, sidebar visible, TOC 10 grupos/enlaces, sin overflow y sin errores JS.
 - Respaldo exacto del script anterior: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
 - Código productivo sin cambios; workflow automático pendiente de ejecución.
+
+
+### Cierre MAN-UX-NAV-INDEX-001 — retorno al índice en escritorio — 2026-12-03
+- Se añadió una aserción Playwright en scripts/qa/navigation-manual.cjs. Chromium run 47120405152: 110/110 PASS.
+- Desde M1 a 1366 px, el enlace de retorno abre /index.html; sidebar display:block/visible, width 280 px, aria-hidden=false; TOC busy=false, 10 grupos y 60 enlaces; scrollWidth=viewport=1366; cero errores JS.
+- Captura index-return-desktop-1366.png inspeccionada. La tarea queda COMPLETADA.
+- Workflow completo: responsive 67/67 PASS; navegación 110/110 PASS; Pages run 47120403215 SUCCESS. axe-core 0 violaciones/0 fatales, estado REVIEW por 3 nodos incomplete (iframes M7, tablas M8/M10); revisión manual de esos nodos permanece abierta.
+
+### Cierre MAN-UX-INDICATORS-001 — QA visual de EPC y testigo de motor — 2026-12-03
+- M3 390/1366 muestra EPC_CHECK.png junto al apartado de verificación de testigos, con alt y nota de variación por vehículo.
+- M7 390/1366 muestra m7_testigo_motor.webp junto a su nota referencial; no se equipara EPC con Check Engine.
+- Chromium run 47120405152: 0 imágenes rotas, alt ausentes, overflow o errores JS en M3/M7. Tarea COMPLETADA.
+
+### MAN-UX-IMG-LOCK-001 — omisión visual M7 detectada — 2026-12-03
+- En M7 §7.2.1 paso 4, «Accione el cierre remoto» no tiene icono lock; en §7.2.2 sí existe el icono unlock. El mockup M7 contiene ambos.
+- Asset original lock disponible: blob 3fddedb439eec12475725e66aa8ce292cfea5b01; M7 respaldo actual: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
+- Se autoriza insertar únicamente el PNG lock inline junto a la acción existente. No modificar el texto ni el procedimiento.

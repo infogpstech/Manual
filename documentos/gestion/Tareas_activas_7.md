@@ -558,7 +558,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-LOCK-001 — iconos pequeños de cierre y apertura de seguros
-**Estado:** implementación estática completada; QA visual responsive pendiente.
+**Estado:** pendiente de corrección visual puntual en M7 §7.2.1 paso 4: falta el icono lock junto a la acción de cierre remoto; el mockup M7 sí lo incluye. Respaldo M7 blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
 
 - **Auditoría M1–M10:** las menciones que realmente instruyen pulsar un botón del control remoto se localizan en M7: §16, paso 5 (cierre, dos pulsaciones) y el párrafo de Nota técnica adicional (apertura, dos pulsaciones para desactivar la alarma). M2 describe señales de apertura/bloqueo, M3 registra/verifica funciones y M4 incluye checklist; no ordenan pulsar los botones del control remoto.
 - **Ubicación:** icono de cierre inline junto al texto del paso 5; icono de apertura inline junto a la mención de presionar dos veces apertura. El WebP combinado actual aparece como bloque después de la lista y no reemplaza los iconos inline.
@@ -566,7 +566,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia:** recibir los dos PNG originales para validar dimensiones, transparencia y contenido. Después, reemplazar el WebP combinado si las dos imágenes individuales cubren sus usos.
 - **Criterios de layout:** clase inline dedicada, altura visual compacta, ancho automático, `vertical-align:middle`, margen lateral mínimo, sin afectar altura de línea; alt breve y contextual.
 - **Fase:** auditoría e integración editorial de iconos de controles del vehículo.
-- **Estado:** implementación estática completada; QA visual responsive pendiente (corrección final registrada en MAN-UX-IMG-074).
+- **Estado:** pendiente de corrección visual puntual M7 §7.2.1; QA responsive global PASS, pero la comparación HTML/mockup detectó que falta el icono lock junto a «Accione el cierre remoto».
 - **Recursos indicados:** `assets/images/m7_sleep_mode_locks.png` (botón de cierre) y `assets/images/m7_sleep_mode_unlocks.png` (botón de apertura). En el HEAD actual solo existe `m7_sleep_mode_locks.webp`; los dos PNG solicitados aún no aparecen en el árbol de la rama.
 - **Alcance:** sustituir el recurso anterior por los dos iconos individuales; insertarlos junto a cada mención explícita a pulsar cierre/apertura en el control remoto, incluyendo M7 §16 y otras ubicaciones equivalentes verificadas.
 - **Diseño:** iconos inline pequeños, proporción preservada, alineación vertical armónica con la línea de texto, sin alterar altura de línea ni deformar párrafos; responsive.
@@ -575,7 +575,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia:** incorporar/recuperar los dos PNG originales antes de integración. Plan UX097.
 
 ## MAN-UX-INDICATORS-001 — uso contextual de testigo de motor y EPC
-**Estado:** implementación estática completada; QA visual responsive pendiente.
+**Estado:** COMPLETADA. Chromium run 47120405152 valida M3 y M7 en 390/1366; EPC y testigo de motor cargan en su contexto, con alt, sin imágenes rotas, overflow ni errores JS.
 
 - **M3:** `m3_giro_llave_y_testigos.webp` ya aparece en «Referencias visuales adicionales» del procedimiento de encendido; `m1_inspeccion_de_vehiculo_11.png` muestra varios testigos, incluido Check Engine, después del apartado de verificación de testigos del tablero.
 - **M7:** `m7_testigo_motor.webp` ya aparece junto a la nota «Ejemplo visual de testigo de avería del motor; los indicadores pueden variar según el vehículo», en el contexto de posibles testigos al evaluar el método de corte a bomba.
@@ -829,7 +829,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Mockup M3 actualizado con la misma ubicación contextual.
 - Comparación inversa exacta en M3 y mockup; 1 referencia EPC en cada archivo; alt presentes; IDs duplicados 0; balance div M3 0; CSS sin cambios.
 - Code Review estático: 0 bloqueantes y 0 no bloqueantes. No se añade diagnóstico ni procedimiento de reparación.
-- QA visual navegador pendiente; no se cierra UX101.
+- QA visual navegador PASS en Chromium run 47120405152: M3 390/1366, EPC_CHECK.png visible junto a la verificación de testigos; M7 390/1366, m7_testigo_motor.webp visible junto a su nota; 0 imágenes rotas, alt ausentes, overflow o errores JS. Tarea COMPLETADA.
 
 
 ## MAN-SRC-011-P — revalidación de seguridad y cobertura M2/M4/M7/M9 (2026-12-02)

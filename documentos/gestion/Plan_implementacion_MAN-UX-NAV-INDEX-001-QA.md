@@ -31,3 +31,12 @@ Sidebar visible tras volver desde M1 en escritorio; TOC cargado; no hay errores 
 - No se modifica HTML, CSS ni JavaScript productivo.
 - Respaldo exacto previo: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
 - El workflow qa-visual-manual.yml se activa por push del script; resultado pendiente.
+
+
+## Resultado final — 2026-12-03
+- Commit de test: c2dd705b2571ac9d313a7f7ca219f1fb1695cf01.
+- Chromium navigation run 47120405152: 110/110 PASS; el retorno desde M1 en viewport 1366 termina en /index.html con sidebar display:block, visibility:visible, width 280 px, aria-hidden=false, TOC busy=false, 10 grupos y 60 enlaces; pageWidth=viewport=1366; 0 excepciones JS.
+- Captura index-return-desktop-1366.png inspeccionada: sidebar y TOC permanecen visibles tras el retorno.
+- Workflow completo: responsive 67/67 PASS; navegación 110/110 PASS; Pages run 47120403215 SUCCESS.
+- axe-core: 0 violaciones y 0 hallazgos fatales; estado REVIEW por tres nodos incomplete (iframes M7 y tablas M8/M10), que requieren revisión manual y no se declaran aprobados.
+- Resultado: MAN-UX-NAV-INDEX-001 COMPLETADA.

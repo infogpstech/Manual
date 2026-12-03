@@ -132,3 +132,12 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - M4 incluye los iconos en las filas de verificación de bloqueo y apertura de seguros.
 - M3/M4 mockups alineados; comparación inversa exacta; IDs y estructura balanceados; CSS productivo sin cambios; Code Review estático sin bloqueantes.
 - Los iconos solo identifican los botones. No se generaliza su relación con bomba de combustible o ignición sin evidencia OEM específica. QA visual de navegador pendiente.
+
+
+## Revisión visual final MAN-UX-IMG-LOCK-001 — hallazgo y corrección pendiente (2026-12-03)
+- El mockup editorial M7 (blob 75329fa4abcfe4ab5a3ed84397125c5cc4d5592b) incluye el icono lock junto a la acción de cierre y el icono unlock junto a la acción de apertura.
+- En producción M7 (blob actual 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971) solo aparece m7_sleep_mode_unlocks.png en §7.2.2; la acción «Accione el cierre remoto» de §7.2.1 paso 4 no tiene icono lock. Es una omisión visual confirmada, no un cambio técnico.
+- Asset lock original disponible: assets/images/m7_sleep_mode_locks.png, blob 3fddedb439eec12475725e66aa8ce292cfea5b01, PNG RGBA 385×496 px. Asset unlock: blob 1ef42c5543ada7d9be67a98716709639e3c96e12.
+- Respaldo exacto M7 antes de corrección: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
+- Corrección autorizada y acotada: insertar <img class="remote-control-icon" src="../assets/images/m7_sleep_mode_locks.png" alt="Icono del botón de cierre de seguros" /> inmediatamente después de «Accione el cierre remoto» en el paso 4. No cambiar texto, secuencia, condiciones OEM ni procedimientos.
+- Después: comparar diff, validar referencias/alt/IDs, ejecutar Chromium responsive y actualizar checkpoint.
