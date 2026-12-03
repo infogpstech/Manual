@@ -1487,3 +1487,6 @@
 | 2026-12-03 | scripts/auditar_paridad_word_html.py | MAN-UX115 | Se convierte el índice de bloque a cadena al generar el resumen y se prepara ejecución parity-only. |
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml | MAN-UX115 | Se documenta el modo parity-only que omite integradores de imágenes para aislar la auditoría de contenido. |
 | 2026-12-03 | documentos/gestion/Tareas_activas_12.md, Plan_implementacion_UX110.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX115 | Se registra el error, su corrección, las evidencias de extracción y el run pendiente. |
+
+| 2026-12-03 | extraccion/word_html_parity.tsv, extraccion/word_html_parity.md (artefacto 15683977547) | MAN-UX115 | Comparación heurística de 1,649 bloques de siete DOCX con M1–M10; resultados y límites registrados. |
+| 2026-12-03 | documentos/gestion/Tareas_activas_12.md, Plan_implementacion_UX110.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX115 | Se registra la finalización del comparador automático y la revisión humana pendiente. |

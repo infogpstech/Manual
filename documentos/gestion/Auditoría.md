@@ -4914,3 +4914,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - La auditoría Word→HTML falló al concatenar un índice entero con cadenas al construir el resumen Markdown.
 - Respaldo del comparador antes de corrección: 4d5d594555b9a07da4312e957f9ae368ea82b4d2; respaldo del workflow: dbc7a1bb3abcaf5d86e9e8092ed79aec6eba3b6a.
 - Corrección: conversión explícita del índice a string; commit parity-only para omitir integradores ajenos. Run 47031072302 pendiente.
+
+
+### MAN-UX115 — resultado del comparador Word→HTML (2026-12-03)
+- Run 47031072302 SUCCESS: extracción DOCX/PDF, mapeo de 260 referencias, inventario de 549 filas/0 errores, comparador y artefacto completados.
+- Se evaluaron 1,649 bloques: 59 exactos, 327 probablemente presentes, 464 requieren revisar paráfrasis y 779 posibles omisiones según similitud textual.
+- Distribución por parte (exacto/probable/paráfrasis/posible omisión): I 11/67/56/73; II 4/50/48/28; III 20/36/40/57; IV 20/19/32/26; V 0/13/31/81; VI 0/15/37/69; VII 24/127/220/445.
+- Artefacto 15683977547 incluye word_html_parity.tsv y word_html_parity.md. Se inspeccionó el inicio del reporte: hay falsos positivos de índices, dedicatorias, direcciones, encabezados y contenido antiguo. No se permite importar automáticamente.
+- Próximo paso: revisión humana contextual y técnica de candidatos relevantes, empezando por procesos y seguridad de las partes III/VI/VII; clasificar cada candidato antes de cualquier modificación.

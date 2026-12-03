@@ -173,3 +173,12 @@
 - Run 47030790947 confirmó extracción completa (549 filas, 0 errores) y falló antes de la auditoría por ejecutar un integrador M3 no relacionado.
 - Run 47031072302 está en ejecución con el marcador parity-only; pendiente confirmar generación TSV/Markdown y artefacto.
 - No se importa texto automáticamente. Los candidatos requieren cotejo humano y validación técnica/editorial.
+
+
+### MAN-UX115 — auditoría de paridad generada (2026-12-03)
+- Run 47031072302 SUCCESS. Extracción, mapeo de 260 referencias, inventario de medios, comparador y carga de artefacto completados.
+- Se compararon 1,649 bloques de las siete fuentes DOCX con M1–M10. Artefacto 15683977547 (fuentes-extraidas); informes word_html_parity.tsv y word_html_parity.md.
+- Resultados: Parte I 11 exactos / 67 probables / 56 paráfrasis / 73 posibles omisiones; II 4/50/48/28; III 20/36/40/57; IV 20/19/32/26; V 0/13/31/81; VI 0/15/37/69; VII 24/127/220/445.
+- Los estados son heurísticos, no veredictos: incluyen índices, encabezados, duplicados, dedicatorias y contenido no aplicable. No importar en bloque.
+- Próxima revisión manual prioritaria: identificar contenido técnico y operativo realmente ausente, separar material obsoleto/específico de modelo/inseguro y revisar el contexto de imágenes de cada bloque antes de aprobar su incorporación.
+- Estado MAN-UX115: AUDITORÍA AUTOMÁTICA COMPLETADA; REVISIÓN HUMANA PENDIENTE.

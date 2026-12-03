@@ -154,3 +154,11 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Se fuerza la ruta parity-only con marcador reconocido por el workflow, evitando ejecutar integradores M3/M5/M7 en la auditoría de contenido.
 - Verificación: run 47030790947 falló en integrador M3 antes del comparador; run 47031072302 pendiente, con extracción y pruebas iniciales superadas.
 - Criterio de aceptación: extractor y mapa completos, comparador sin excepciones, TSV/Markdown generados y artefacto subido; no se cierra hasta revisar los candidatos manualmente.
+
+
+## MAN-UX115 — resultado de auditoría Word→HTML (2026-12-03)
+- Run 47031072302 SUCCESS; artefacto 15683977547.
+- 1,649 bloques comparados en siete DOCX. El reporte contiene 59 exactos, 327 probables, 464 para revisión de paráfrasis y 779 posibles omisiones según los umbrales actuales.
+- Los estados no equivalen a omisiones reales: el comparador no interpreta contexto, índice, dedicatorias, contenido duplicado ni vigencia técnica. Revisar por secciones y priorizar contenido operativo vigente.
+- Fase siguiente: revisión humana Parte III/VI/VII y luego I/II/IV/V; identificar duplicados y contenido de seguridad; cruzar cada candidato con imagen asociada, sección destino y derechos.
+- No cerrar paridad hasta clasificar cada candidato relevante como incorporado, ya cubierto/parafraseado, obsoleto/no aplicable o bloqueado por fuente/seguridad.
