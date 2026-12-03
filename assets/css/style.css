@@ -344,3 +344,24 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* MAN-DRAFT-INGEST-001 — lámina compacta de testigos; cada símbolo se presenta como icono */
 .img-container.img-testigos-compactos{max-width:560px;margin:12px auto}
 .img-container.img-testigos-compactos img{width:560px;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:8px auto}
+
+/* MAN-IMG-DASHBOARD-ALIGN-001 — testigos y EPC alineados sin desbordar el documento */
+.dashboard-warning-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) 96px;
+ align-items:center;
+ gap:clamp(10px,2vw,20px);
+ width:100%;
+ max-width:680px;
+ min-width:0;
+ margin:16px auto;
+}
+.dashboard-warning-layout>.img-container,
+.dashboard-warning-layout__epc,
+.dashboard-warning-layout__epc>.img-container{min-width:0;width:100%;max-width:100%;margin:0;text-align:center}
+.dashboard-warning-layout .img-testigos-compactos img{display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:0}
+.dashboard-warning-layout .img-testigo-epc img{display:block;width:auto;height:auto;max-width:72px;max-height:30px;object-fit:contain;margin:0 auto}
+.dashboard-warning-layout .img-testigo-epc p{margin:6px 0 0;font-size:.78rem;line-height:1.25}
+@media(max-width:480px){
+ .dashboard-warning-layout{grid-template-columns:minmax(0,1fr) 72px;gap:8px;margin:12px auto}
+}
