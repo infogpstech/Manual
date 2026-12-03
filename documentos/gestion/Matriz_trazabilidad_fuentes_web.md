@@ -1752,3 +1752,19 @@ Esta actualización añade el estado de implementaciones recientes sin sustituir
 | Parte VII — fallas y reclamos | M8 incorpora contenido no invasivo de revisión visual, documentación y atención de reclamos, además de tabla de síntomas. | Cobertura editorial parcial. | Validación completa contra fuente y QA de navegador pendientes; no incluir pruebas eléctricas invasivas. |
 
 **Reglas de lectura:** «Implementado» describe presencia editorial/estática, no certificación técnica del procedimiento. «SUCCESS» de Pages confirma el resultado del flujo de despliegue indicado, no sustituye QA visual ni aprobación OEM. Los hallazgos de las matrices anteriores permanecen como historial y no se consideran anulados por esta actualización.
+
+
+### MAN-SRC-011-P — revalidación de referencias después de cambios editoriales (2026-12-02)
+
+| Archivo / ubicación actual | Evidencia revalidada | Estado / tratamiento |
+|---|---|---|
+| M2 línea 294 | Se mantiene la frase que recomienda eliminar el conector defectuoso y realizar conexiones directas. | P0: no validar ni generalizar; requiere revisión OEM/técnica. |
+| M2 líneas 77, 129, 135 y 166 | El texto describe conector principal y pines/funciones de micrófono y audio. | No se encontró política de consentimiento, privacidad, almacenamiento o tratamiento de audio. No añadir uso/retención sin política corporativa aprobada. |
+| M4 líneas 34–40 | Se menciona micrófono como componente del arnés, junto a relés y botón de pánico; el resto es ensamblaje/tendido general. | No se localiza procedimiento de audio ni política de privacidad específica. |
+| M7 líneas 129–134 | Configuración de relé para Mitsubishi L200 2025, puentes/inversión y retirada de aislante para identificar conductores. | Bloqueado hasta diagrama OEM exacto y aprobación técnica. |
+| M7 líneas 153–155 | Afirmación «el más seguro en carretera» sobre corte del motor de arranque. | Comparación no validada; no presentar como regla general. |
+| M7 líneas 166–178 | Método genérico de pulso negativo/bobina de alta y toma de negativo para motocicletas. | No universalizar; depende de CDI/EFI y modelo. Requiere OEM. |
+| M7 líneas 355–358 | Prueba de cortar cable sospechoso e intentar arrancar. | P0: no usar como método general; requiere retirada/sustitución por procedimiento no invasivo aprobado. |
+| M9 líneas 33–41 | Criterios generales de factibilidad, documentación y suspensión. | Cobertura general; no se inventa lista de modelos. |
+
+**Blobs revisados:** M2 `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; M7 `d8eb475cafe7e4bb69c6bfda485c84c9adacc006`; M9 `9831847eeeefcf320926f9bf7f5d01ff554776e8`. La única diferencia relevante de referencias respecto a la revisión anterior es la nueva numeración de M7 tras la retirada de la imagen compuesta de candados. No se hicieron pruebas eléctricas ni cambios funcionales.
