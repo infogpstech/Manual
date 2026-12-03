@@ -473,3 +473,14 @@
 - Acción: corregir solo la detección de idempotencia/comparación del integrador; no duplicar selectores ni alterar M3/CSS/assets si ya cumplen.
 - Próximo: ejecutar Code Review, repetir Actions, verificar ambos artefactos y confirmar cero cambios productivos/commits duplicados. main intacta.
 
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-RETRY-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 1b679268ab702e54bace8c0feeb62542ae96f0db.
+- Respaldo exacto de scripts/integrar_infografia_m3.py: blob 7665a85d91621a108dc42854449b86d27defd14b.
+- Se corrige la idempotencia: reconoce HTML exacto, WebP existente 1200×1600 y selectores CSS únicos; no duplica reglas ya existentes.
+- En estados parciales, añade CSS solo si el selector falta; bloquea selectores duplicados. La comparación inversa retira todas las reglas añadidas y exige igualdad exacta del resto.
+- M3/CSS/assets productivos se conservan sin cambios.
+- Code Review estático: PASS; py_compile y workflow de repetición pendientes.
+- Próximo: repetir run 47127959034 mediante push de corrección, revisar integradores restantes y ambos artefactos; registrar resultados. main intacta.
+

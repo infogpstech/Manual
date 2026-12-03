@@ -32,3 +32,6 @@ Los documentos fuente añadidos en commit 8279f285 (Dashcam JC371 Manual v2 y GP
 - Corrección: ajustar idempotencia para aceptar el HTML exacto y selectores CSS únicos ya existentes; no anexar reglas duplicadas. En caso de cambios reales, comparar contra el original retirando exclusivamente todas las reglas añadidas por la ejecución.
 - No se modificó M3/CSS/assets durante el run fallido. Los artefactos no se publicaron porque set -e detuvo el workflow.
 - Repetir Actions y validar el resto de integradores, los dos artefactos y la ausencia de commits duplicados.
+
+## Corrección del integrador
+Se ajusta scripts/integrar_infografia_m3.py para reconocer la integración existente y validar una sola regla por selector, sin exigir igualdad textual de declaraciones CSS ya funcionales. En integración parcial, el script solo agrega reglas para selectores ausentes y la comparación inversa verifica que no existan cambios fuera de esas reglas. La rama productiva M3/CSS/assets permanece sin cambios. Validación pendiente: py_compile y ejecución completa de Actions.

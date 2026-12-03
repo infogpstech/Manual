@@ -62,10 +62,22 @@ if not ASSET16.is_file() or hashlib.sha256(ASSET16.read_bytes()).hexdigest() != 
 
 original_html = git_show("modulos/modulo3.html")
 original_css = git_show("assets/css/style.css")
-if (INSERT16 in original_html and INSERT17 in original_html
-        and RULE16.strip() in original_css and RULE17.strip() in original_css):
-    print("image16 e image17 ya están integradas; se omite commit duplicado.")
-    raise SystemExit(0)
+selector16 = ".img-container.img-area-aseguramiento img"
+selector17 = ".img-container.img-protocolo-inspeccion-visual img"
+if INSERT16 in original_html and INSERT17 in original_html:
+    count16 = original_css.count(selector16)
+    count17 = original_css.count(selector17)
+    if count16 > 1 or count17 > 1:
+        raise SystemExit("BLOCKING: selector CSS de infografía duplicado")
+    if count16 == 1 and count17 == 1 and ASSET17.is_file():
+        try:
+            with Image.open(ASSET17) as existing:
+                asset17_ready = existing.format == "WEBP" and existing.size == (1200, 1600)
+        except Exception:
+            asset17_ready = False
+        if asset17_ready:
+            print("image16 e image17 ya están integradas con assets y selectores únicos; se omite commit duplicado.")
+            raise SystemExit(0)
 html = original_html
 if INSERT16 not in html:
     if html.count(ANCHOR16) != 1:
@@ -87,15 +99,23 @@ elif html.count(INSERT17) != 1:
 
 original_css = git_show("assets/css/style.css")
 css = original_css
-for rule in (RULE16, RULE17):
-    if rule.strip() not in css:
+css_additions = []
+for selector, rule in ((selector16, RULE16), (selector17, RULE17)):
+    selector_count = css.count(selector)
+    if selector_count > 1:
+        raise SystemExit("BLOCKING: selector CSS duplicado: " + selector)
+    if selector_count == 0:
         css += rule
-    elif css.count(rule.strip()) != 1:
-        raise SystemExit("BLOCKING: regla CSS duplicada")
-if css.replace(RULE17, "") != original_css and RULE17.strip() not in original_css:
-    raise SystemExit("BLOCKING: diff CSS fuera de la regla image17")
-if RULE17.strip() not in original_css and css.replace(RULE17, "") != original_css:
-    raise SystemExit("BLOCKING: comparación inversa CSS image17 no coincide")
+        css_additions.append(rule)
+
+# La comparación inversa retira todas y solo las reglas añadidas en esta ejecución.
+reverted_css = css
+for rule in css_additions:
+    if reverted_css.count(rule) != 1:
+        raise SystemExit("BLOCKING: regla CSS nueva ausente o duplicada")
+    reverted_css = reverted_css.replace(rule, "", 1)
+if reverted_css != original_css:
+    raise SystemExit("BLOCKING: diff CSS fuera de las reglas de infografía autorizadas")
 
 with Image.open(MEDIA17) as image:
     if image.size != (2398, 3198):

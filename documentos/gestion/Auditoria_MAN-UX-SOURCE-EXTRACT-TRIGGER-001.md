@@ -36,3 +36,12 @@ HEAD auditado: effe125a93b40374bca900df3a5117b76b4bb845
 - Blocking: fallo de la tarea de idempotencia del integrador y publicación de artefactos omitida por set -e.
 - Non-blocking: warning deprecación de API fitz observado durante extracción.
 - Sin cambios en main.
+
+
+## Corrección implementada del integrador — 2026-12-03
+- Archivo: scripts/integrar_infografia_m3.py. Respaldo exacto: blob 7665a85d91621a108dc42854449b86d27defd14b.
+- La idempotencia ahora reconoce las inserciones HTML exactas, assets WebP existentes con dimensiones esperadas y un selector CSS único para cada infografía; omite el commit duplicado cuando todo está presente.
+- Si el integrador debe completar una inserción parcial, solo agrega una regla CSS cuando el selector no existe. Si el selector aparece más de una vez, bloquea.
+- La comparación inversa CSS retira todas y solo las reglas nuevas de esta ejecución y exige igualdad exacta con el CSS original.
+- No se cambian M3, CSS ni assets en esta corrección. Se conservan hashes de fuentes, comparaciones HTML, IDs, referencias, alt y validaciones WebP.
+- Code Review estático: PASS pendiente de py_compile y de la nueva ejecución GitHub Actions.

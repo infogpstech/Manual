@@ -32,3 +32,11 @@ Base protegida: main (NO MODIFICAR).
 - Corregir detección de estado existente y comparación de cambios CSS sin duplicar reglas. No modificar contenido productivo si supera la verificación.
 - Repetir workflow y comprobar artefactos completos y TXT/TSV; revisar que los integradores no generen commits duplicados.
 
+
+### Corrección del integrador — 2026-12-03
+- Estado: CORRECCIÓN IMPLEMENTADA; QA de repetición pendiente.
+- Se actualiza scripts/integrar_infografia_m3.py para reconocer el estado actual de M3, comprobar los assets y selectores CSS únicos, y omitir la integración duplicada.
+- Se evita anexar reglas CSS duplicadas; la comparación inversa elimina todas las reglas nuevas de la ejecución y verifica igualdad exacta del resto.
+- Respaldo: blob 7665a85d91621a108dc42854449b86d27defd14b.
+- No se modifica HTML/CSS/assets productivos. Ejecutar py_compile y workflow por push; comprobar artefactos y demás integradores.
+
