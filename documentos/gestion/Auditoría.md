@@ -4538,3 +4538,12 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Conteos de imágenes: M1 1, M2 18, M3 34, M4 16, M5 32, M6 2, M7 11, M8 1, M9 1, M10 0.
 - Revisión focalizada: EPC_CHECK en M3 = 1; lock/unlock en M7 = 1/1; referencia al WebP compuesto = 0; lista diagnostic-flow M8 = 6 pasos; feasibility-flow M9 = 5 pasos; CSS braces balance = 0 y selector compartido definido una vez.
 - Resultado: PASS estático dentro del alcance descrito. No se ejecutó validador HTML5 completo ni QA visual de navegador.
+
+
+### MAN-UX-IMG-LOCK-001 — extensión de referencias a M3/M4 (2026-12-02)
+- M3 blob previo `cf730edcf6e64b3eb1be68512ab4933a6b7ee18c`; posterior `01164f22af7367038ec88d84877c3d8140f6a7e9`. Comparación inversa exacta: leyenda lock/unlock insertada bajo la figura de controles `m1_inspeccion_de_vehiculo_15.png`.
+- Mockup M3 previo `9942bd4b213ba0306c6c8a728649cc9dddc3f9c7`; posterior `9ef3300ff7271484a02cf74a49802178416ff783`. Comparación inversa exacta: figcaption ampliado con la misma referencia y estilo inline.
+- M4 blob previo `3d5e18f4ecc31617200b123123d01262273acf52`; posterior `572902ba01bf0504fda5e02af348e5bbb52e97de`. Comparación inversa exacta: lock y unlock añadidos solo a las dos filas correspondientes del checklist 4.4.1.
+- Mockup M4 previo `6dc7b8e163a741441abf2892ae836560b9a0c9c2`; posterior `5fca4b08cbbacae84fbc2d22c4cfbf366db74342`. Comparación inversa exacta: filas y estilo de iconos alineados.
+- Pruebas: 1 lock/1 unlock en M3 y M4; 0 IDs duplicados; div balance 0; CSS productivo sin cambios. Code Review estático 0 blocking / 0 non-blocking.
+- No se asocian iconos a bomba/ignición sin procedimiento específico OEM; QA navegador pendiente.
