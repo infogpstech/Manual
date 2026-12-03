@@ -2537,3 +2537,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-MODULE
 - M8 §8.1.1 aplica `diagnostic-flow` a la lista existente de seis pasos; no cambia texto ni orden.
 - Commit: `c297901302d2d4caf926127d35a262262aee788a`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-CSS
+- CSS comparte una única regla base entre `.feasibility-flow` y `.diagnostic-flow`; no añade estilos duplicados.
+- Commit: `3c07756e0cfb7d2703881779035ddee7579f4052`.
