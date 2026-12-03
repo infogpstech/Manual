@@ -898,3 +898,12 @@
 - Implementación: lista HTML semántica de ocho grupos; mantiene consumibles existentes y transcribe el requisito de no iniciar el servicio si falta un elemento.
 - Sin cambios a imágenes, CSS, JS ni procedimientos de conexión. QA/Code Review pendientes.
 - Próximo: revisar Actions del commit QA `d7a190dc62a8fb540f24287caceae3424d0a269a`; después ejecutar QA del lote y continuar con la siguiente omisión confirmada de Parte II. `main` intacta.
+
+
+### MAN-CP-MAN-BETA-TESTS-M11-001 — cobertura Beta del módulo ST-907
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-BETA-TESTS-M11-001.md`; plan: `documentos/gestion/Plan_MAN-BETA-TESTS-M11-001.md`.
+- Hallazgo: la lista Beta limitaba la cobertura de escritorio a M1–M10 y no comprobaba las vistas PDF originales del módulo M11.
+- Respaldo exacto previo: blob no versionado `f6560e1978748031d5b281462180d6c62a2cab0d`.
+- Cambio: cobertura escritorio M1–M11 y pruebas Beta específicas de visualización PDF, enlaces a páginas correctas, carga y overflow móvil/escritorio.
+- Pendiente: ejecución manual en Beta desplegada. No se declara realizada.

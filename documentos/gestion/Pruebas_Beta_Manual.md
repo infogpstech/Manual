@@ -10,11 +10,12 @@
 ## Presentación y responsive
 - [ ] Portada y navegación en móvil (360 y 390 px).
 - [ ] Portada y navegación en tablet (768 px).
-- [ ] M1–M10 en escritorio (1366 px).
+- [ ] M1–M11 en escritorio (1366 px).
 - [ ] Comprobar que no exista desplazamiento horizontal inesperado.
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
 - [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.
 - [ ] Confirmar que no haya imágenes rotas, recortes ni superposiciones.
+- [ ] M11: revisar la previsualización de las páginas PDF originales en móvil y escritorio; comprobar zoom, carga y ausencia de overflow horizontal.
 
 ## Navegación y operación
 - [ ] Abrir cada módulo desde la portada.
@@ -27,6 +28,7 @@
 ## Contenido y medios
 - [ ] M7: confirmar que los cuatro videos externos (Sleep Mode, bomba de combustible — método tradicional y tipo ignición, y motocicletas) cargan y reproducen el contenido esperado; registrar pantallas negras, errores o restricciones de acceso.
 - [ ] Confirmar que cada imagen corresponde al paso o explicación junto a la que aparece.
+- [ ] M11: verificar que las referencias al PDF fuente ST-907 abren las páginas correctas y que el documento original se puede consultar.
 - [ ] Revisar que los avisos críticos e importantes estén presentes y sean legibles.
 - [ ] Comprobar títulos, numeración, tablas y pies de figura.
 - [ ] Registrar cualquier discrepancia con módulo, sección y captura.

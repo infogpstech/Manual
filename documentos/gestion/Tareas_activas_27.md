@@ -63,3 +63,10 @@ Fecha: 2026-12-03.
 - M3 §3.1.1 se amplía desde una lista condensada a una lista verificable: GPS según modelo, arnés, OT impresa/digital, herramientas limpias/operativas, consumibles, terminales de tierra, relé de cinco pines con arnés y pulsador de señal negativa SOS.
 - Respaldo exacto previo de `modulos/modulo3.html`: blob no versionado `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
 - Sin nuevos pinouts, valores, calibres ni procedimientos de conexión. Pendiente diff/Code Review y Actions; no cerrar hasta PASS.
+
+
+## MAN-BETA-TESTS-M11-001 — cobertura de Beta para módulo ST-907
+- **Estado:** lista actualizada; validación manual desplegada pendiente.
+- Se amplía cobertura escritorio de M1–M10 a M1–M11 y se incorporan pruebas de las vistas PDF fuente enlazadas desde M11.
+- Auditoría/plan: `Auditoria_MAN-BETA-TESTS-M11-001.md` y `Plan_MAN-BETA-TESTS-M11-001.md`.
+- Respaldo exacto: blob no versionado `f6560e1978748031d5b281462180d6c62a2cab0d`.

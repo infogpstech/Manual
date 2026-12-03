@@ -1766,3 +1766,11 @@
 - Fuente: `Manual Borrador_parte II.docx`, blob SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
 - Respaldo: blob previo no versionado `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
 - Pruebas: pendientes de Code Review y Actions.
+
+
+## 2026-12-03 — MAN-BETA-TESTS-M11-001
+- Archivo: `documentos/gestion/Pruebas_Beta_Manual.md`.
+- Cambio: cobertura de escritorio ampliada a M1–M11 y nuevos puntos de revisión de la vista PDF original del módulo ST-907 en móvil/escritorio.
+- Respaldo: blob no versionado `f6560e1978748031d5b281462180d6c62a2cab0d`.
+- Auditoría/plan: `documentos/gestion/Auditoria_MAN-BETA-TESTS-M11-001.md`, `documentos/gestion/Plan_MAN-BETA-TESTS-M11-001.md`.
+- Estado: lista actualizada; validación manual en Beta pendiente.
