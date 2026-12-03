@@ -113,3 +113,12 @@
 - Corrección delimitada al mockup M5: `.tool .media img` recibe `max-width:100%`, `height:auto`, `object-fit:contain` y centrado; sin modificar contenido ni recursos.
 - Se amplía el script para registrar elementos que exceden el viewport y facilitar diagnóstico si reaparece el problema.
 - Repetir la matriz completa; no cerrar UX104 hasta PASS y revisión de capturas.
+
+
+## MAN-UX105 — QA de navegación, enlaces profundos y teclado (2026-12-02)
+- Prioridad P1; continuación de MAN-UX099. Estado: automatización añadida; ejecución Actions pendiente.
+- Cubre TOC de diez módulos, carga/errores, menú responsive, ARIA, foco, Escape, Tab/Shift+Tab, enlaces profundos M1/M3, acordeón y retorno al índice.
+- Chromium en 360 y 1366 px; deep link M3 en 390 px.
+- Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/navigation-manual.cjs`; informe y capturas como artefacto de 14 días.
+- Sin cambios a navegación productiva, JS, CSS ni HTML.
+- Cierre tras ejecución real, revisión de resultados y corrección de defectos; lector de pantalla manual sigue pendiente.

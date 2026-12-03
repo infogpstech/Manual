@@ -14,6 +14,38 @@ permissions:
   contents: read
 
 jobs:
+  chromium-navigation:
+    name: Chromium · navegación y teclado
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Playwright
+        run: npm install --no-save --no-package-lock playwright
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Iniciar servidor HTTP local
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-navigation-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/manual-navigation-http.log
+          exit 1
+      - name: Probar navegación, enlaces profundos y teclado
+        run: node scripts/qa/navigation-manual.cjs
+      - name: Publicar informe de navegación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-navigation-manual-${{ github.run_number }}
+          path: resultados-qa-navegacion/
+          if-no-files-found: warn
+          retention-days: 14
   chromium-responsive:
     runs-on: ubuntu-latest
     timeout-minutes: 25

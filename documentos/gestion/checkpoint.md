@@ -2721,3 +2721,12 @@
 - Causa localizada en imágenes dentro de `.tool .media` no limitadas por CSS del mockup; `.tool-media img` ya tenía restricción, `.tool .media img` no.
 - Corrección M5 delimitada a CSS del mockup y ampliación de diagnóstico de elementos desbordados en Playwright.
 - Próximo: repetir 40 pruebas, inspeccionar el artefacto; después continuar QA funcional/teclado. No declarar PASS aún.
+
+
+### MAN-CP-MAN-UX105-NAVIGATION-QA
+- Fecha: 2026-12-02. Rama `redesign/manual-ux-2026-11-30`.
+- Se inicia tarea independiente de QA UX099: pruebas reales Chromium para índice/TOC, menú responsive, ARIA, foco, Escape, Tab/Shift+Tab, enlaces profundos M1/M3 y retorno al índice.
+- Script `scripts/qa/navigation-manual.cjs`; job separado `chromium-navigation` en workflow `qa-visual-manual.yml`.
+- Viewports 360/1366; acceso profundo M3 390. Reporte JSON/Markdown y capturas en artefacto Actions.
+- No se modifican scripts productivos de navegación ni HTML/CSS.
+- Estado: automatización incorporada; pendiente ejecución y revisión. Lector de pantalla requiere validación manual.

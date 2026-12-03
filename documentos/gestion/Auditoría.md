@@ -4581,3 +4581,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Captura 360 px muestra el contenido M5 reducido por un elemento de ancho intrínseco dentro de `.tool .media`; la regla CSS anterior solo cubría `.tool-media img` y `.safety img`.
 - Corrección M5 en mockup: limitar `.tool .media img` al ancho disponible y conservar proporción. No tocar módulo productivo ni contenido.
 - Ronda 2 pendiente; la primera ejecución no es PASS.
+
+
+### MAN-UX105 — instrumentación de QA de navegación (2026-12-02)
+- Inspección directa de `index.html`, `assets/js/navigation.js` y `assets/js/main.js`.
+- La portada construye el índice dinámicamente mediante fetch de M1–M10; el menú implementa aria-expanded/aria-hidden, foco inicial, Escape, envoltura Tab/Shift+Tab y cierre con restauración de foco.
+- Se implementa smoke test Chromium independiente del visual: carga del TOC, enlaces profundos, expansión de acordeón, aria-current, retorno al índice y foco/teclado en móvil.
+- No se cambia lógica productiva; cualquier defecto se documentará con evidencia antes de corregir.

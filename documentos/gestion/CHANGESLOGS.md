@@ -1389,3 +1389,6 @@
 
 
 | 2026-12-02 | documentos/gestion/mockups/mockup_editorial_m5.html, scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX104 | Chromium ronda 1: 40 combinaciones; overflow detectado en M5 a 360/390/768 px. Se limita el ancho de imágenes dentro de `.tool .media` y se amplía diagnóstico de elementos desbordados. Ronda 2 pendiente. |
+
+
+| 2026-12-02 | .github/workflows/qa-visual-manual.yml, scripts/qa/navigation-manual.cjs, documentos/gestion/Plan_implementacion_UX105.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX105 | Se añade job Chromium separado para probar TOC, navegación profunda, ARIA, foco y teclado de la portada y módulos M1/M3. Sin cambios de lógica productiva; ejecución pendiente. |
