@@ -47,3 +47,15 @@ Completar la migración del contenido técnico útil de los siete DOCX del borra
 - El workflow publica `fuentes-extraidas` y `fuentes-texto-trazabilidad`; el script `auditar_paridad_word_html.py` produce `word_html_parity.tsv` y `word_html_parity.md`, pero actualmente compara solo M1–M10. La fase 2 debe ampliar la cobertura a M11.
 - Se modificó M3 para colocar la lámina compacta de testigos y EPC en una cuadrícula de dos columnas responsiva, con anchos mínimos controlados y sin desbordamiento del documento. Commits: M3 `60508e6404a8f1fff529f1fde833f19d87be9b87`; CSS `6f8d690e72730cecb51a053bfe5b1ddce5856c5d`. QA visual aún pendiente.
 - El contenido de M3/M8/M9/M2 ya tiene integraciones parciales documentadas en checkpoint; no se considerarán terminadas hasta completar la matriz de paridad de las siete partes.
+
+
+## Registro de ejecución — lote 1 (2026-12-03)
+La migración editorial ya está en marcha; no se limita a la auditoría. Se recuperó el artefacto de extracción con los siete TXT Word y el TXT del PDF consolidado, además del informe de paridad de 1,649 bloques. El informe sirve para localizar candidatos, no para copiar automáticamente.
+
+Cambios integrados en la rama de trabajo:
+- **M1 §1.4:** glosario operativo procedente de Parte I.
+- **M2 §2.1:** introducción temática de Sistemas GPS, separada del propósito general del manual.
+- **M5, probador de línea:** diferencias entre probadores digitales e incandescentes, limitaciones, confirmación con multímetro y precauciones para circuitos electrónicos, airbags y redes multiplexadas. Fuente: Parte I.
+- **M8 §8.3:** diagnóstico de relé con zumbido/vibración y criterios de revisión de periféricos. Fuente: Parte VII.
+
+Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_previo/`. La QA automatizada del lote sigue pendiente; run 47194816151 en curso y run 47188744038 requiere análisis por FAILURE. Las fases 1–3 permanecen abiertas hasta cotejar todos los bloques, verificar la extracción contra HEAD y completar los lotes restantes.
