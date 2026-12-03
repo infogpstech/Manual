@@ -62,8 +62,11 @@ def main():
      name=seen.get(digest)
      if name:
       image_count+=1
-      alt_text=source_alt or (text[:180] if text else 'Ilustración relacionada con '+cur['title'])
-      alt_text=re.sub(r'\s*El contenido generado por IA puede ser incorrecto\.?','',alt_text,flags=re.I).strip()
+      alt_text=re.sub(r'\s*El contenido generado por IA puede ser incorrecto\.?','',source_alt,flags=re.I).strip()
+      if alt_text.lower() in {'jc371','diagrama','texto','interfaz de usuario gráfica'} or alt_text.lower().startswith('imagen que contiene'):
+       alt_text=''
+      if not alt_text:
+       alt_text=clean(val)[:180] if val else 'Ilustración relacionada con '+cur['title']
       cur['parts'].append('<figure class="source-image-figure"><img loading="lazy" src="../assets/images/'+e(name)+'" alt="'+e(alt_text)+'"></figure>')
    else:
     if val:

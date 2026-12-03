@@ -132,7 +132,7 @@ def extract_pdf(path: Path, out: Path, rows, seen):
                          "contexto":context,"archivo_salida":"","formato":"SCAN","bytes":"","sha256":"",
                          "estado":f"PAGINA_COMPLETA_NO_EXPORTADA:{coverage:.3f}"})
         if not found:
-            drawings=len(page.get_drawings())
+            drawings=has_meaningful_vector_drawings(page)
             rows.append({"documento":path.name,"tipo":"PDF_PAGE_REVIEW","pagina":pidx,"parrafo":"",
                          "contexto":context,"archivo_salida":"","formato":"","bytes":"","sha256":"",
                          "estado":"REVISION_VECTORIAL" if drawings else "SIN_FIGURAS_INDEPENDIENTES"})

@@ -90,6 +90,22 @@ def save_pdf_image(rows, pdf_name, page_no, index, xref, data, ext, context, see
     add(rows, pdf_name, "PDF_EMBEDDED", page_no, context, str(target), stored_ext, stored_data, state)
 
 
+def has_meaningful_vector_drawings(page):
+    meaningful = []
+    for drawing in page.get_drawings():
+        rect = drawing.get("rect")
+        if rect is None or rect.width <= 2.5 or rect.height <= 2.5:
+            continue
+        if rect.width >= page.rect.width * 0.95 and rect.height <= 5:
+            continue
+        if rect.height >= page.rect.height * 0.95 and rect.width <= 5:
+            continue
+        if rect.get_area() < 25:
+            continue
+        meaningful.append(drawing)
+    return meaningful
+
+
 def extract_pdf(path, rows, seen):
     doc = fitz.open(path)
     folder = PDF_OUT / safe_name(path.name)
@@ -151,10 +167,10 @@ def extract_pdf(path, rows, seen):
                     "SCAN", b"", "PAGINA_COMPLETA_NO_EXPORTADA",
                     f"Escaneo ({coverage:.1%}); texto por OCR y figuras pendientes de recorte independiente.")
         if not extracted:
-            drawings = len(page.get_drawings())
+            drawings = has_meaningful_vector_drawings(page)
             state = "REVISION_VECTORIAL" if drawings else "SIN_FIGURAS_INDEPENDIENTES"
             add(rows, path.name, "PDF_PAGE_REVIEW", page_no, context, "", "", b"", state,
-                f"{drawings} objetos vectoriales; revisar regiones." if drawings else "No se exportó la página completa.")
+                f"{len(drawings)} objetos vectoriales no decorativos; revisar regiones." if drawings else "Solo marcas finas de encabezado/pie o ningún dibujo; no hay figura independiente.")
     print(f"PDF {path.name}: {len(doc)} páginas procesadas")
 
 

@@ -529,3 +529,11 @@
 
 ## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
 - Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — ajuste de vector y alt M12
+- Run 47225051854 SUCCESS: self-test, extracción DOCX/PDF, mapa, inventario, integradores M3/M5/M7, ST-907 M11, Dashcam M12 y motocicletas M4.
+- Artefacto: 261 medios DOCX, 360 imágenes PDF, 131 páginas con capa textual y 1 página OCR (confianza media 93.84); cero archivos pagina_completa y cero filas PDF_PAGE_FALLBACK.
+- La inspección visual de páginas 2–8 y 37 identificó dos marcas finas de encabezado/pie, no diagramas; se filtran trazos decorativos y se mantienen como revisión solo dibujos con área significativa.
+- Se corrige fallback de alt de M12 para usar el párrafo actual, no el texto residual del último bloque; se descartan etiquetas automáticas genéricas.
+- Próxima validación: rerun y revisar inventario vectorial/alt final.

@@ -79,9 +79,17 @@ def self_test():
   assert not any(p.is_file() and p.suffix.lower() in {".png",".jpg",".jpeg"} for p in (root/"out").rglob("*"))
   buf=io.BytesIO();Image.new("RGB",(100,100),"black").save(buf,format="PNG")
   src=root/"figure.pdf";pdf=fitz.open();page=pdf.new_page(width=600,height=800);page.insert_image(fitz.Rect(100,150,300,350),stream=buf.getvalue());pdf.save(src);pdf.close()
+  extractor.PDF_OUT=root/"out"
   try:rows=[];extractor.extract_pdf(src,rows,{})
   finally:extractor.PDF_OUT=old
   assert any(r["tipo"]=="PDF_EMBEDDED" for r in rows)
+  check=fitz.open();page=check.new_page(width=600,height=800)
+  page.draw_line((20,20),(20,35),color=(0,0,1),width=1)
+  page.draw_line((20,760),(20,775),color=(0,0,1),width=1)
+  assert not extractor.has_meaningful_vector_drawings(page)
+  page.draw_rect(fitz.Rect(100,100,250,200),color=(0,0,0))
+  assert extractor.has_meaningful_vector_drawings(page)
+  check.close()
  with TemporaryDirectory() as tmp:
   from docx import Document
   root=Path(tmp);src=root/"order.docx";d=Document();d.add_paragraph("PRIMERO");d.add_table(rows=1,cols=1).cell(0,0).text="SEGUNDO TABLA";d.add_paragraph("TERCERO");d.save(src)
