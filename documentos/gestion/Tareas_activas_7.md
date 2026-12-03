@@ -830,3 +830,14 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Comparación inversa exacta en M3 y mockup; 1 referencia EPC en cada archivo; alt presentes; IDs duplicados 0; balance div M3 0; CSS sin cambios.
 - Code Review estático: 0 bloqueantes y 0 no bloqueantes. No se añade diagnóstico ni procedimiento de reparación.
 - QA visual navegador pendiente; no se cierra UX101.
+
+
+## MAN-SRC-011-P — revalidación de seguridad y cobertura M2/M4/M7/M9 (2026-12-02)
+- **Prioridad:** P0 — exactitud técnica/seguridad. **Estado:** revalidación estática completada; procedimientos bloqueados hasta documentación OEM y aprobación técnica.
+- **M2 §2.2:** permanece la recomendación de eliminar el conector defectuoso y hacer conexiones directas (línea 294). No se convierte en procedimiento general.
+- **M2 audio:** se describen pines y funciones de micrófono/parlante (líneas 77, 129, 135, 166); no existe política de privacidad, consentimiento, retención o tratamiento de audio.
+- **M4:** contiene referencias generales a arnés y micrófonos como componentes (líneas 34–40); no se localiza política de privacidad ni un procedimiento de audio específico.
+- **M7:** permanecen la configuración específica L200 2025 y retirada de aislante (líneas 129–134), la afirmación comparativa de corte de motor de arranque (153–155), el método genérico de motocicletas (166–178) y la prueba invasiva de cortar cable e intentar arrancar (355–358). No se modifica ninguno.
+- **M9:** contiene criterios generales de factibilidad/suspensión (33–41); no contiene una lista específica de modelos.
+- **Respaldos actuales:** M2 `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; M7 `d8eb475cafe7e4bb69c6bfda485c84c9adacc006`; M9 `9831847eeeefcf320926f9bf7f5d01ff554776e8`.
+- **Siguiente:** solicitar/revisar diagramas y manuales OEM específicos para los modelos citados y aprobación del responsable técnico; mientras tanto, mantener los bloqueos y continuar tareas editoriales no dependientes de P0.
