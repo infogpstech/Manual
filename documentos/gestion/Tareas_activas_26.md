@@ -6,7 +6,7 @@ Base protegida: main (NO MODIFICAR).
 Fecha de registro: 2026-12-03.
 
 ## MAN-EDITORIAL-GPS-COMMANDS-001 — retirar programación interna de GPS
-- **Estado:** REGISTRADA; auditoría de contenido pendiente.
+- **Estado:** AUDITORÍA COMPLETADA; eliminación acotada pendiente.
 - Retirar del manual el bloque «Configuración vía SMS (ejemplos estándar)» que incluye APN, servidor/IP y frecuencia con comandos AT.
 - Alcance editorial: localizar el bloque exacto y cualquier instrucción equivalente de programación interna/consulta de información del dispositivo GPS; retirar únicamente contenido de configuración específica de modelos que no sea un procedimiento general aplicable a los distintos equipos.
 - No retirar procedimientos generales de instalación, conexión, pruebas o puesta en servicio que sí correspondan al manual.

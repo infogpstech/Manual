@@ -1672,3 +1672,6 @@
 
 
 | 2026-12-03 | documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md, documentos/gestion/Plan_implementacion_MAN-UX-MODULE-ST907-001.md, documentos/gestion/Plan_implementacion_MAN-UX-MODULE-JC371-001.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-JC371-SOURCES-001 | Se auditan fuentes DOCX/PDF ST-907 y JC371, se documenta extracción/deduplicación y se crean planes M11/M12; M12 queda pendiente de confirmar ubicación de montaje. |
+
+
+| 2026-12-03 | modulos/modulo1.html, documentos/gestion/Auditoria_MAN-EDITORIAL-GPS-COMMANDS-001.md, Plan_implementacion_MAN-EDITORIAL-GPS-COMMANDS-001.md, Tareas_activas_26.md, checkpoint.md | MAN-EDITORIAL-GPS-COMMANDS-001 | Se completa auditoría de M1–M10 y se autoriza retirar únicamente el bloque SMS/APN/servidor/frecuencia con comandos AT de M1; las referencias generales se conservan. |

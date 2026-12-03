@@ -609,3 +609,15 @@
 - Se descargaron y cotejaron DOCX/PDF de ST-907 y JC371; auditoría en documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md; planes M11/M12 creados. DOCX es fuente canónica de medios; PDF cotejo y visual; no se duplican recursos.
 - Hallazgo M12: contradicción en ubicación de la unidad (parte inferior central vs superior central detrás del retrovisor); confirmar antes de publicar.
 - Siguiente: ejecutar auditoría del bloque SMS/programación GPS y las correcciones editoriales/gráficas ya registradas; redactar M11/M12 tras revisión técnica. main intacta.
+
+
+
+### MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001-AUDIT
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 0968d0ad2c711bebd17801f4e4136200b13376be.
+- Auditoría M1–M10: único bloque de comandos SMS en M1 líneas 70–103 (APN, servidor/IP y frecuencia con AT+APN/AT+SERVER/AT+REPORT).
+- Respaldo exacto de modulos/modulo1.html: blob 5f694327d8831e39875a4ffb3971d54d9881e274.
+- M6 §6.7 reprogramación autorizada y M10 definiciones de comandos remotos son menciones generales sin instrucciones internas; se conservan. M1 definiciones IMEI/ICCID también se conservan.
+- Cambio autorizado: retirar solo el bloque SMS específico de modelo, sin sustitución.
+- Próximo: implementar diff mínimo, comparar contra respaldo, buscar de nuevo M1–M10, validar HTML/Pages. main intacta.
+
