@@ -274,3 +274,8 @@ Fecha: 2026-12-03.
 - Run 47224946160: fallo de validación YAML antes de crear jobs; causa localizada en saltos de línea literales en el workflow.
 - Se corrige estructura de pasos y se deja una única secuencia de validación: py_compile, self-test y extracción local.
 - Pendiente: Actions completo, inspección de artefactos y QA.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
+- Estado: implementación actualizada; QA pendiente.
+- M11 usa image2.jpeg para unidad/arnés e image3.png para orden de trabajo; el texto permanece separado en HTML.

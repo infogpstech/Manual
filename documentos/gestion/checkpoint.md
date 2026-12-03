@@ -525,3 +525,7 @@
 - Run 47224946160 no llegó a crear jobs: el YAML quedó inválido por secuencias de salto de línea literales introducidas en la edición automática.
 - Se normalizan los saltos y se reconstruye el paso Validate con py_compile, self-test y ejecución del extractor local. No se alteran los cambios funcionales de extracción.
 - Próximo paso: verificar que Actions cree el job y revisar sus resultados completos.
+
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
+- Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.

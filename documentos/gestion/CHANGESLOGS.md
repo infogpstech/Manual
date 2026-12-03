@@ -2020,3 +2020,6 @@
 | 2026-12-03 | documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md, documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Pruebas_Beta_Manual.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se audita el pipeline PDF/Word: exportación de páginas completas, fallback, pérdida del orden párrafo/tabla y descripciones genéricas. Se registran requisitos y plan; sin cambios productivos. |
 
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se corrige la sintaxis YAML del workflow tras detectar que el run 47224946160 falló antes de crear jobs; se reconstruye el bloque de validación. |
+
+
+| 2026-12-03 | scripts/integrar_st907_sin_pdf.py, modulos/modulo11.html, assets/images/st907_referencia_arnes.webp, assets/images/st907_orden_trabajo.webp, checkpoint.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se reemplazan figuras de página completa por medios DOCX independientes y se conserva el texto operativo en HTML. QA pendiente. |
