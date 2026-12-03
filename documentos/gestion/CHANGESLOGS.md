@@ -1898,3 +1898,6 @@
 
 
 | 2026-12-03 | documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md, documentos/gestion/Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Auditoría de inventario ST-907/Dashcam y migración completa de contenido PDF/DOCX. Se confirma retiro de dos visores PDF M11, extracción de 34 medios Dashcam y 15 páginas PDF; se registra M12 pendiente de integración y la discrepancia de ubicación JC371. Sin cambios productivos en esta fase. |
+
+
+| 2026-12-03 | scripts/integrar_st907_sin_pdf.py, .github/workflows/extraccion-fuentes.yml, documentos/gestion/Tareas_activas_28.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se automatiza la conversión de las páginas ST-907 a WebP y la sustitución idempotente de los visores PDF M11; ejecución pendiente de Actions. |

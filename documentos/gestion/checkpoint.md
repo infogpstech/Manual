@@ -280,3 +280,10 @@
 - La migración de los siete Word continúa abierta. La extracción automática sirve como índice; cada bloque/imagen requiere cotejo humano.
 - Auditoría y plan: `Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, `Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md`.
 - Próximo paso: respaldar M11, comparar sus páginas/medios y sustituir los dos visores PDF por imágenes estáticas fieles. `main` permanece intacta.
+
+
+## MAN-CP-MAN-SOURCE-MIGRATION-NO-PDF-003 — inicio de implementación ST-907
+- Commit de auditoría: 26e9cc9e48a01b50e02031b9973648f43ac8abb4.
+- Respaldos no versionados: M11 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8; CSS 99788fea72e9067ce708c8088a628803e5f4d42d; workflow f899f8460655a364c0e97e17001445368e15c931.
+- Se prepara integrador idempotente para convertir las dos páginas ST-907 a WebP, retirar iframes/enlaces PDF en M11 y actualizar registros/Beta.
+- El resultado depende de la ejecución real de Actions y la revisión del commit generado.

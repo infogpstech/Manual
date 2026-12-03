@@ -23,3 +23,9 @@ Fecha: 2026-12-03.
 ## MAN-WORD-MIGRATION-002 — migración editorial de siete DOCX
 - **Estado:** EN EJECUCIÓN.
 - **Continuidad:** seguir desde lote 2D (M5 desarmadores/clips), QA pendiente según el registro anterior. Continuar con omisiones confirmadas y revisar todas las partes I–VII; no dar por terminada la tarea por incorporar M12.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — ejecución Fase 1 ST-907
+- Respaldos previos no versionados: M11 13566faa6e701cbfa9fecb7ab30ec70cc4df72c8; CSS 99788fea72e9067ce708c8088a628803e5f4d42d; workflow f899f8460655a364c0e97e17001445368e15c931.
+- Se incorpora scripts/integrar_st907_sin_pdf.py al workflow para producir dos WebP y reemplazar los visores PDF. El integrador actualiza checkpoint, changelog, tareas y Beta.
+- Estado: ejecución Actions pendiente; no marcar implementado hasta verificar el commit generado.
