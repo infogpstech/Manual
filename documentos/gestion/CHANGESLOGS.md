@@ -1720,3 +1720,5 @@
 | 2026-12-03 | assets/images/check_engine_icon.webp, modulos/modulo3.html, assets/css/style.css, documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se extrae el símbolo Check Engine de la lámina fuente y se presenta como icono independiente de 56×56 px en M3. La lista textual mantiene la identificación de los demás testigos; EPC permanece separado. |
 
 | 2026-12-03 | modulos/modulo8.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se añade la referencia orientativa de 20–50 mA para consumo parasitario estabilizado en vehículos convencionales, siempre subordinada a las especificaciones del fabricante. |
+
+| 2026-12-03 | modulos/modulo9.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se incorpora una relación preventiva de modelos con restricción de bloqueo remoto por fabricante, con advertencia de variación por año/versión y prioridad de conservar los sistemas originales. |
