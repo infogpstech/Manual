@@ -99,7 +99,7 @@ def main():
     lines += ["", "## Candidatos para revisión manual", ""]
     for row in rows:
         if row["estado"] in {"POSIBLE_OMISION","REVISAR_PARAFRASIS"}:
-            lines.append("- **" + row["documento"] + "** bloque " + row["indice_bloque"] + " (" + row["estado"] + ", " + row["puntuacion"] + ", " + (row["modulo_candidato"] or "sin módulo") + "): " + row["texto_fuente"][:240])
+            lines.append("- **" + row["documento"] + "** bloque " + str(row["indice_bloque"]) + " (" + row["estado"] + ", " + row["puntuacion"] + ", " + (row["modulo_candidato"] or "sin módulo") + "): " + row["texto_fuente"][:240])
     MD.write_text(chr(10).join(lines) + chr(10), encoding="utf-8")
     print("Paridad Word→HTML:", len(rows), "bloques. Reporte:", OUT, "Resumen:", MD)
     for doc, counts in sorted(summary.items()):
