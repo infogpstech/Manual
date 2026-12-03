@@ -2532,3 +2532,8 @@
 - Mockup M8 actual contiene cinco pasos resumidos; se alineará a los seis pasos productivos. No se alterará tabla de fallas ni lista de reclamos.
 - Respaldos: M8 `d25710dd172932ac0b31ee4191dd6be1df4e9213`; CSS `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup `86ef1022f7badb0a61bc1e652e52a705092c52d8`.
 - Commit de registro: `179205a39d8194f619a55f740be1d89e08c63383`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-MODULE
+- M8 §8.1.1 aplica `diagnostic-flow` a la lista existente de seis pasos; no cambia texto ni orden.
+- Commit: `c297901302d2d4caf926127d35a262262aee788a`.
