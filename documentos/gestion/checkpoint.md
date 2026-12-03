@@ -2431,3 +2431,8 @@
 ### MAN-CP-MAN-SRC-011-P-RECHECK
 - Matriz de trazabilidad actualizada con líneas vigentes y blobs actuales; se mantiene el bloqueo P0/OEM.
 - Commit documental: `965c2c6eb8c50115d09e0abe6b0ee3767ab4ff2b`.
+
+
+### MAN-CP-MAN-SRC-011-P-RECHECK
+- Auditoría P0 actualizada; riesgos y dependencias documentados sin modificar instrucciones.
+- Commit documental: `8a58e762ee649e8aaa9c180eb6a03cf4b5a2612c`.
