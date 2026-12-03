@@ -1,0 +1,39 @@
+# Lista de pruebas Beta — Manual Técnico GPS
+
+**Propósito:** validar el manual desplegado en su entorno real. Esta lista es seguimiento posterior al despliegue y no bloquea la implementación, Code Review ni QA automatizado en Chromium.
+
+## Antes de iniciar
+- [ ] Confirmar URL y versión/commit desplegado.
+- [ ] Registrar navegador, sistema operativo y dispositivo.
+- [ ] Guardar fecha, responsable y evidencia de cada incidencia.
+
+## Presentación y responsive
+- [ ] Portada y navegación en móvil (360 y 390 px).
+- [ ] Portada y navegación en tablet (768 px).
+- [ ] M1–M10 en escritorio (1366 px).
+- [ ] Comprobar que no exista desplazamiento horizontal inesperado.
+- [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
+- [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.
+- [ ] Confirmar que no haya imágenes rotas, recortes ni superposiciones.
+
+## Navegación y operación
+- [ ] Abrir cada módulo desde la portada.
+- [ ] Probar índice, enlaces internos, enlaces profundos y retorno al inicio.
+- [ ] Abrir/cerrar acordeones en móvil y escritorio.
+- [ ] Verificar botones, enlaces y estados activos.
+- [ ] Recorrer controles con teclado y comprobar foco visible.
+- [ ] Revisar que el contenido no quede oculto tras el panel móvil.
+
+## Contenido y medios
+- [ ] Confirmar que cada imagen corresponde al paso o explicación junto a la que aparece.
+- [ ] Revisar que los avisos críticos e importantes estén presentes y sean legibles.
+- [ ] Comprobar títulos, numeración, tablas y pies de figura.
+- [ ] Registrar cualquier discrepancia con módulo, sección y captura.
+
+## Registro de resultados
+- [ ] Clasificar cada hallazgo como bloqueante, importante o menor.
+- [ ] Adjuntar captura y pasos para reproducir.
+- [ ] No ejecutar procedimientos eléctricos del manual como parte de la prueba visual.
+- [ ] Registrar resultados y crear tareas correctivas independientes.
+
+**Criterio:** la ausencia de ejecución Beta no detiene el desarrollo. Las correcciones de seguridad que requieran fuente OEM/aprobación técnica conservan su propio estado y no bloquean tareas independientes.

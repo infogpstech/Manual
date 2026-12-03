@@ -5175,3 +5175,13 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Bloqueos mantenidos: MAN-UX-SAFETY-011 P0, pinouts/colores/compatibilidades por modelo sin ficha OEM, procedimientos de corte/relés/fusibles, mediciones y valores eléctricos universales, pruebas GPS conectado/desconectado y reglas de reubicación oculta.
 - No se modificó main. Todos los commits de esta continuación se realizaron en redesign/manual-ux-2026-11-30 e incluyeron checkpoint.md.
 - Estado MAN-UX115: clasificación e implementaciones seguras completadas; queda pendiente validación Beta externa y resolución documentada de los bloqueos OEM/P0.
+
+
+### MAN-UX110/111-M3-CHROMIUM-01 — auditoría de maqueta visual
+- Archivos revisados: `modulos/modulo3.html`, `documentos/gestion/mockups/mockup_editorial_m3.html`, `scripts/qa/visual-manual.cjs`, `.github/workflows/qa-visual-manual.yml`, `assets/css/style.css`.
+- M3 productivo contiene 36 imágenes, frente a 33 en el mockup. La diferencia corresponde a tres iconos de advertencia omitidos, no a imágenes técnicas de instalación.
+- Avisos omitidos: (1) nota de seguridad crítica antes de encendido/pruebas en transmisión manual; (2) importancia de completar correctamente el formulario Tracklink; (3) registrar anomalías en los componentes interiores en la orden de trabajo.
+- El mockup no reproduce los tres contenedores `.warning-box` ni la escala CSS de iconos 34×34.
+- El workflow Chromium ya captura 10 mockups en cuatro viewports (360, 390, 768, 1366) y 20 páginas productivas. El script valida HTTP, overflow, imágenes rotas, alt y errores JS, pero no comprueba avisos faltantes, correspondencia de activos ni alineación de los pasos M3.
+- Riesgo: maqueta visual incompleta puede inducir aprobación visual con contenido/avisos no representados.
+- Decisión: completar solo el mockup y los asserts de QA; no modificar M3 productivo ni alterar procedimientos. Registrar pruebas Beta posteriores al despliegue como seguimiento no bloqueante.

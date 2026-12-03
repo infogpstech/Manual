@@ -1564,3 +1564,5 @@
 | 2026-12-03 | modulos/modulo8.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-M8-BATTERY-CAUSES-01 | QA completo: responsive 63/63, navegación 105/105, axe 22/0; M8 sin incomplete; Pages SUCCESS. Se completa clasificación humana de Partes VI/VII y se documenta Beta pendiente/bloqueos OEM/P0. |
 
 | 2026-12-03 | documentos/gestion/Tareas_activas_14.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/checkpoint.md | MAN-UX115-REGISTER-CLEANUP | Se corrige el estado específico de M8 battery causes a COMPLETADA tras QA responsive, navegación, axe y Pages SUCCESS. |
+
+| 2026-12-03 | documentos/gestion/mockups/mockup_editorial_m3.html, scripts/qa/visual-manual.cjs | MAN-UX110/111-M3-CHROMIUM-01 | Auditoría identifica tres avisos de producción omitidos en mockup M3; se registra corrección visual y ampliación de QA Chromium. Se formaliza lista Beta no bloqueante. |

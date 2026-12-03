@@ -162,3 +162,12 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Los estados no equivalen a omisiones reales: el comparador no interpreta contexto, índice, dedicatorias, contenido duplicado ni vigencia técnica. Revisar por secciones y priorizar contenido operativo vigente.
 - Fase siguiente: revisión humana Parte III/VI/VII y luego I/II/IV/V; identificar duplicados y contenido de seguridad; cruzar cada candidato con imagen asociada, sección destino y derechos.
 - No cerrar paridad hasta clasificar cada candidato relevante como incorporado, ya cubierto/parafraseado, obsoleto/no aplicable o bloqueado por fuente/seguridad.
+
+
+## MAN-UX110/111-M3-CHROMIUM-01 — cierre visual del piloto M3
+- Añadir al mockup los tres avisos fuente y sus iconos decorativos.
+- Incorporar estilo `.warning-box` compacto con icono 34×34, alineación superior y texto legible.
+- Extender QA Chromium: 36 imágenes y 3 avisos; imágenes cargadas y alt válido; iconos de aviso 34×34; pasos de preparación/encendido en orden y con imagen asociada; composición sin overflow a 360/390/768/1366.
+- Inspeccionar capturas reales de Chromium antes de aprobar.
+- No tocar HTML productivo M3.
+- La Beta posterior al despliegue se documenta por separado y no bloquea el avance.

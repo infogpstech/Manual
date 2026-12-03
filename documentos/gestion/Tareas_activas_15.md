@@ -1,0 +1,18 @@
+# Tareas activas — continuación 15
+
+## MAN-UX110/111-M3-CHROMIUM-01 — completar maqueta visual y validación de composición
+- Fecha: 2026-12-03.
+- Estado: AUDITORÍA COMPLETADA; IMPLEMENTACIÓN EN CURSO.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- Contexto: MAN-UX110/111 está implementada en M3 y QA responsive previo pasó, pero la revisión visual global M1–M10 sigue abierta. El mockup M3 existe en `documentos/gestion/mockups/mockup_editorial_m3.html`.
+- Hallazgos confirmados comparando `modulos/modulo3.html` con el mockup:
+  1. Producción M3 contiene 36 elementos `img`; el mockup contiene 33.
+  2. El mockup omite los tres avisos visuales de producción (seguridad crítica en preparación; aviso de formulario Tracklink; aviso de registro de anomalías en inspección interior) y sus iconos.
+  3. El mockup no define el patrón `.warning-box` ni comprueba tamaño/alineación de los iconos de advertencia.
+  4. QA Chromium existente captura mockups M1–M10 en 360/390/768/1366 px, pero solo comprueba HTTP, overflow, imágenes rotas, alt y errores JS; no comprueba la correspondencia de avisos ni la alineación de tarjetas de procedimiento M3.
+- Alcance de implementación: completar los tres avisos faltantes en el mockup con su texto fuente, añadir estilos compactos consistentes y ampliar QA Chromium con aserciones específicas M3 (36 imágenes, 3 avisos, iconos 34×34, asociación texto/imagen, alineación responsive y ausencia de overflow).
+- No modificar contenido productivo M3 ni procedimientos técnicos en esta tarea.
+- Respaldo exacto previo: pendiente de crear antes de editar el mockup y script.
+- Validación: ejecutar workflow `qa-visual-manual.yml`; revisar capturas M3 móvil/escritorio y reporte; corregir fallos confirmados.
+- Beta: crear lista separada de pruebas posteriores al despliegue. Beta con usuarios no bloquea esta tarea ni la siguiente.
+- Siguiente tras cierre: continuar revisión visual Chromium de los mockups M1–M10 y después MAN-UX114/117 global.
