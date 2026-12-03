@@ -76,3 +76,11 @@ Base protegida: main (NO MODIFICAR).
 - Respaldo del script: blob 37c9cb2430992bf7eb4e1366e2b86d6ffb0c00cc.
 - QA de repetición y revisión de los integradores restantes pendiente.
 
+
+
+### Cobertura de CI del integrador de seguridad/encendido — 2026-12-03
+- El script se había ejecutado por un push documental, pero no figuraba en on.push.paths ni en py_compile.
+- Se incorpora scripts/integrar_imagenes_seguridad_m3.py a ambos bloques para que cambios futuros activen y validen el auditor.
+- Backup workflow: blob 9f23e77fe9a97424a80f2e1ea394a8e23b304b4f.
+- Repetir workflow completo pendiente.
+

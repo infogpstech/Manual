@@ -1651,3 +1651,6 @@
 
 
 | 2026-12-03 | scripts/integrar_imagenes_seguridad_m3.py, documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009D-IDEMPOTENCE.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/Tareas_activas_6.md, documentos/gestion/Plan_implementacion_UX059.md, documentos/gestion/checkpoint.md | MAN-UX-RECEPTION-IMG-009D | Se reemplaza el integrador con ancla obsoleta por auditor idempotente: valida cuatro imágenes ya integradas en figuras semánticas sin duplicar grid ni alterar M3/CSS/assets. |
+
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-RECEPTION-IMG-009D | Se añade el integrador de seguridad/encendido a on.push.paths y py_compile para que la auditoría idempotente se ejecute en CI. |

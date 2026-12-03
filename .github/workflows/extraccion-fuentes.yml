@@ -13,6 +13,7 @@ on:
       - "scripts/integrar_iconos_sleep_mode_m7.py"
       - "scripts/integrar_infografia_m3.py"
       - "scripts/integrar_imagenes_recepcion_m3.py"
+      - "scripts/integrar_imagenes_seguridad_m3.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -31,7 +32,7 @@ jobs:
       - run: pip install python-docx pymupdf pillow
       - name: Validate and test local deduplicating extractor
         run: |
-          python -m py_compile scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py
+          python -m py_compile scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
       - name: Install LibreOffice Draw for WMF and EMF sources
         run: sudo apt-get update && sudo apt-get install -y libreoffice-draw

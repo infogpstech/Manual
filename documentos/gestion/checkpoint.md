@@ -539,3 +539,11 @@
 - Se reemplaza el integrador de inserción por auditor idempotente de hash/dimensiones fuente, WebP, alt, referencias únicas, figuras e IDs. No duplica imágenes ni modifica HTML/CSS/assets.
 - Code Review estático preliminar; py_compile y workflow completo pendientes.
 - Próximo: repetir Actions, revisar integradores siguientes y artefactos TXT/TSV. Después iniciar auditoría de las nuevas tareas registradas en Tareas_activas_26.md. main intacta.
+
+
+### MAN-CP-MAN-UX-RECEPTION-IMG-009D-WORKFLOW-COVERAGE
+- Fecha: 2026-12-03. HEAD base: ab9a7040a91fb5390ec50c34bec48d0a8684e1fc.
+- La auditoría del integrador de seguridad/encendido ya está corregida; se detecta que el workflow no incluía ese script en on.push.paths ni en py_compile.
+- Se añade scripts/integrar_imagenes_seguridad_m3.py a ambos puntos para asegurar activación y validación sintáctica en próximos pushes.
+- Respaldo workflow anterior: blob 9f23e77fe9a97424a80f2e1ea394a8e23b304b4f.
+- Próximo: push, confirmar extracción Actions, idempotencia de todos los integradores y artefactos. main intacta.
