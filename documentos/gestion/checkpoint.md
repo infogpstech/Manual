@@ -1,12 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-M6-IMPLEMENTATION-START
-- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
-- Inicio de implementación atómica `MAN-UX115-M6-POSTCHECK-01`.
-- Archivo `modulos/modulo6.html`; respaldo previo blob SHA `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`.
-- Objetivo: concretar la verificación posterior a desinstalación basada en funciones realmente intervenidas (fuente Parte VII, bloques 421–430).
-- Restricciones de usuario: no desconectar batería, no conducir el vehículo para apagar testigos, no alterar procesos ni introducir instrucciones no verificadas.
-
 ### MAN-CP-MAN-UX115-M6-POSTCHECK-IMPLEMENTED
 - Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
 - Commit de implementación: `0879c8a3c19cb8ac373193345faf5a4a3e422479`.
@@ -278,3 +271,10 @@
 - Se corrige el regex para reconocer colores computados Chromium; no cambia HTML/CSS productivo ni el criterio WCAG 4.5:1.
 - Se conserva el respaldo original del script en el registro previo.
 - Ejecutar el workflow de nuevo sobre este commit y revisar reporte/artefactos.
+
+### MAN-CP-MAN-UX114-117-AXE-MARKDOWN-FIX
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- El primer run del script instrumentado falló antes de ejecutar axe por un error de sintaxis en la lista Markdown del reporte.
+- Se corrige el literal de salto de sección; el parser RGB/RGBA ya está corregido en el commit anterior.
+- No cambia código productivo ni el umbral 4.5:1.
+- Reejecutar QA Chromium y revisar resultados del nuevo commit.

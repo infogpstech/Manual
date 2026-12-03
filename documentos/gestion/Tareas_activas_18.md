@@ -18,3 +18,8 @@ Rama base protegida: `main` (NO MODIFICAR).
 ### Ajuste del parser de contraste
 - Se detectó y corrigió doble escape en el regex RGB/RGBA antes de aceptar resultados; el primer run sobre el commit anterior no se usa como validación final.
 - Repetir QA Chromium completo y revisar los valores de contraste medidos.
+
+ 
+### Corrección sintáctica del reporte
+- El primer intento de QA falló por un literal de comillas extra en el arreglo Markdown del reporte antes de iniciar el escaneo.
+- Corregido en este commit; volver a ejecutar y no tomar los runs anteriores como resultado de aceptación.
