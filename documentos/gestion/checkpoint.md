@@ -272,3 +272,11 @@
 - Captura M2/390 inspeccionada; sin overflow horizontal observado. No se ha probado el servicio de audio en un vehículo ni se certifica compatibilidad de hardware.
 - Se mantiene MAN-UX115 abierta. Próxima actividad: clasificación contextual de 106 candidatos de Parte VI y 665 de Parte VII, con contraste de la fuente y los módulos actuales.
 - Restricciones: MAN-UX-SAFETY-011 sigue bloqueada P0; no importar listas de vehículos, pinouts, cableado o métodos de corte sin evidencia OEM verificable. Aplicar MAN-EDITORIAL-NOLEGAL-001 y MAN-PROCESS-FIDELITY-001. No modificar `main`.
+
+### MAN-CP-MAN-UX115-PART-VI-VII-CONTEXT-TRIAGE-02
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Artefacto fuente: `15683977547` (comparador Word→HTML). Filtro exacto por nombre de documento: Parte VI 121 bloques/106 candidatos; Parte VII 816 bloques/665 candidatos.
+- Parte VI: bloques 1–16 sobre corte CDI/bobina y listas de vehículos no aptos quedan BLOQUEADOS sin fuente OEM/variante exacta. Bloques 18–20 y 42–44 ya están cubiertos en M7 mediante separación ubicación GPS/bloqueo. No duplicar.
+- Parte VII: bloques 2, 6, 8, 10–15 sobre ubicación/ocultamiento del micrófono no se importan; se aplica la norma de comunicación exclusiva con titular/contratante indicada. Bloque 18 no autoriza afirmar bidireccionalidad del parlante sin verificación funcional por modelo.
+- Contradicción crítica: bloque 828 recomienda mantener la batería desconectada 24–48 h para repetir una medición. Se bloquea por contradecir el proceso del manual de no desconectar la batería. Aplicar norma de prevalencia de procesos; no recomendar conducir el vehículo para apagar testigos Honda.
+- No se modifica HTML productivo. Próximo: continuar clasificación por rangos de Parte VI/VII y contrastar M2/M4/M6/M7/M8/M10.
