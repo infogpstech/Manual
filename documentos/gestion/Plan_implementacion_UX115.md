@@ -173,3 +173,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Contenido a incorporar: completar la Orden de Trabajo y evidencia; remitir al centro de monitoreo por canal autorizado un resumen que identifique tipo de trabajo, servicio, IMEI/identificador cuando corresponda, funciones instaladas, ubicación del trabajo y observaciones relevantes; esperar confirmación de recepción; coordinar pruebas con el oficial; permanecer disponible y ejecutar únicamente acciones solicitadas que correspondan a funciones instaladas y procedimientos autorizados; contrastar ubicación física con plataforma; registrar resultado o incidencia antes del cierre.
 - No duplicar los datos ya registrados en M3 ni las pruebas manuales 4.4.1. No introducir un ejemplo de mensajería obligatorio ni métodos de corte, pinouts, pruebas de inmovilización no aprobadas o cambios a procesos del vehículo.
 - Validación: diff contra respaldo; revisión HTML/estructura; Code Review; workflow Chromium responsive, navegación/teclado y axe-core; inspección de artefactos. Beta real no se declara si no se ejecuta.
+
+
+### Implementación — MAN-UX115-M4-MONITORING-01
+- Se implementó la subsección 4.4.6 en M4 con el flujo de documentación, comunicación autorizada, confirmación de recepción, coordinación de pruebas y cierre por confirmación o incidencia documentada.
+- Se conserva la distinción entre pruebas manuales (4.4.1) y validación desde monitoreo. Las funciones remotas se limitan a procedimientos autorizados y validados; no se incluyen métodos de corte ni secuencias de inmovilización.
+- Respaldo: ff493182d81487365f6f6826bff366ae4ea37e48. Comparación estática acotada y revisión estructural preliminar PASS.
+- Pendiente: QA Chromium responsive, navegación/teclado, axe-core e inspección de artefactos.

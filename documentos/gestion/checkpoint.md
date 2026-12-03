@@ -1,11 +1,5 @@
 
 
-### MAN-CP-MAN-UX113-IMPLEMENTATION
-- Fecha: 2026-12-03. HEAD previo: `f28321855c9fa5a4ba40ffeaa66764b206977e92`.
-- Respaldos: navigation.js `f640dcc5d44ecdd8afb43e557f358ddec1c87acd`; CSS `2ae8d12962b20dfe66cb7e50fab742498eddba49`; QA `feb98bb0a972278659bde7c4f08a9b6bd8a0323b`.
-- MAN-UX113 implementada en `navigation.js`: barra dentro de `main`, labels «Anterior», «Volver al inicio», «Siguiente»; M1/M10 ocultan dirección no aplicable. Se eliminan bloques antiguos duplicados.
-- QA valida 10 módulos y navegación M5→M6→M5. Resultado de workflow pendiente.
-
 ### MAN-CP-MAN-UX110-111-QA-TRIAGE
 - Run 47021246910: 63 ejecuciones, 3 fallos M3 (EPC contado como estándar; max-width móvil distinto para procedimiento/formulario).
 - Capturas M3 móvil y escritorio inspeccionadas: las imágenes están asociadas a sus pasos; EPC está visualmente reducido; sin overflow observado.
@@ -223,3 +217,13 @@
 - Respaldo exacto de M4: `ff493182d81487365f6f6826bff366ae4ea37e48`.
 - Plan: añadir 4.4.6 con canal autorizado, datos mínimos, confirmación de recepción, coordinación de pruebas y registro de resultados/incidencias; sin duplicar pruebas manuales ni introducir métodos no aprobados.
 - Próximo: implementar, revisar diff y ejecutar Chromium/axe. No modificar `main`; lista Beta independiente no localizada.
+
+### MAN-CP-MAN-UX115-M4-MONITORING-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit documental de inicio: a355a27f578022912ce0de1b8a43124be8b35c3a.
+- Se implementa MAN-UX115-M4-MONITORING-01 en modulos/modulo4.html, sección 4.4.6.
+- Se documentan remisión de Orden de Trabajo/evidencias por canal autorizado, confirmación de recepción, coordinación con monitoreo, pruebas de funciones instaladas y registro de incidencias.
+- Respaldo exacto M4: ff493182d81487365f6f6826bff366ae4ea37e48.
+- Comparación contra respaldo y revisión estática preliminar: PASS; el conteo relativo de etiquetas no cambia y los IDs siguen siendo únicos. El archivo base ya tenía una diferencia preexistente en etiquetas p.
+- QA Chromium responsive, navegación/teclado, axe-core e inspección de artefactos: PENDIENTE.
+- Próximo: revisar workflow disparado por este commit, corregir hallazgos y continuar clasificación de Parte VII/VI.

@@ -5033,3 +5033,12 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Restricciones: no imponer WhatsApp/Telegram como canal; usar el canal autorizado vigente. No detallar pinouts ni comandos. Bloqueo/apagado remoto solo podrá probarse bajo procedimiento autorizado y validado para el vehículo; no improvisar cortes ni pruebas con el vehículo en movimiento. No alterar la recomendación ni el proceso sobre desconexión de batería. La privacidad del micrófono y las normas editoriales vigentes prevalecen.
 - Beta: no se localizó una lista independiente de pruebas Beta en los registros consultados; se conserva la limitación y no se declara validación Beta.
 - Respaldo exacto M4: blob SHA `ff493182d81487365f6f6826bff366ae4ea37e48`. No se modificó código en esta fase.
+
+
+### MAN-UX115-M4-MONITORING-01 — implementación y revisión estática
+- Se añade 4.4.6. Pruebas con el centro de monitoreo al cierre de calidad de M4, después de 4.4.5.
+- La sección integra documentación y evidencias, canal autorizado, confirmación de recepción, coordinación con monitoreo, verificación de funciones instaladas y registro de incidencias.
+- Se excluyen canales de mensajería concretos, instrucciones de micrófono, pinouts, comandos específicos y métodos de corte. Las pruebas de bloqueo/apagado remoto quedan condicionadas a procedimiento autorizado y se prohíbe probar inmovilización con el vehículo en movimiento.
+- Comparación contra respaldo ff493182d81487365f6f6826bff366ae4ea37e48: inserción localizada en sección 4.4; no se modifica el resto del archivo.
+- Revisión estática: encabezado único; sin cambios en el balance relativo de etiquetas; IDs únicos. El archivo base ya presentaba una etiqueta p sin cierre en el conteo estático simple; la inserción añade dos párrafos correctamente balanceados y no agrava la diferencia. Sin hallazgos blocking nuevos en revisión estática.
+- QA Chromium/axe pendiente; no cerrar la tarea hasta obtener el workflow y revisar sus artefactos.
