@@ -1514,3 +1514,5 @@
 
 
 | 2026-12-02 | documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/Tareas_activas_13.md, documentos/gestion/checkpoint.md, documentos/gestion/checkpoint_historico.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se registra triage inicial de Partes I/II/IV/V, cobertura restante de Parte VII, bloqueo P0 MAN-UX-SAFETY-011 y QA/inspección visual exitosos del commit 551c8ba9. |
+
+| 2026-12-03 | modulos/modulo2.html, documentos/gestion/respaldo/2026-12-03_MAN-UX-MIC-001/modulo2.html, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-MIC-001 | Se corrige 2.3.3 para establecer que la autorización del micrófono corresponde al titular del contrato o representante formal; el técnico coordina únicamente con esa persona y verifica la orden de trabajo. Se elimina la solicitud de autorizaciones individuales a conductores. |
