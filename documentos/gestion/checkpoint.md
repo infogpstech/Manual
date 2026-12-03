@@ -862,3 +862,14 @@
 - Auditoría registrada en `documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md`; commit `d18ac7527233540c4bc681b13df85518bbbde044`.
 - Tarea creada: MAN-M2-INTRO-SECTION-001. Pendiente reescribir exclusivamente M2 §2.1 como introducción temática de Sistemas GPS, sin duplicar la introducción general ni anticipar instrucciones no respaldadas.
 - No se modificó contenido productivo en esta fase. Antes de implementación se exige respaldo exacto, diff acotado, Code Review y QA. `main` permanece intacta.
+
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-01
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`. Base protegida: `main`, sin modificaciones.
+- Se recuperó el artefacto `fuentes-extraidas.zip` de Actions, con los siete TXT Word, el TXT PDF y el reporte `word_html_parity.md` (1,649 bloques). La paridad automática es orientativa; no se importan candidatos sin revisión manual.
+- M1 §1.4: se integró el glosario de términos operativos desde Parte I. Se creó respaldo previo exacto en `documentos/gestion/respaldo_previo/modulo1.html.pre-MAN-WORD-MIGRATION-002`.
+- M2 §2.1: implementación MAN-M2-INTRO-SECTION-001 en commit `51ccdb803de2f0e74f070c5e1f167372b5da62a0`. Respaldo exacto en `documentos/gestion/respaldo_previo/modulo2.html.pre-MAN-M2-INTRO-SECTION-001`, commit `8ad209b5a0ca1f2f4b07b5875decb64f2b1d7613`. La apertura ahora explica receptor satelital, comunicación móvil, plataforma y componentes, sin repetir la introducción general.
+- M5 «Probador de línea»: se incorporaron las diferencias y limitaciones de probadores digitales/incandescentes, verificación con multímetro y precauciones sobre circuitos electrónicos, airbags y redes multiplexadas. Fuente: Parte I. Respaldo exacto: `documentos/gestion/respaldo_previo/modulo5.html.pre-MAN-WORD-MIGRATION-002`, commit `baf0578e346c05f38411486f55e91cface93ae5c`. Implementación: `75f2a91bd0d4c1b942bc88e96939ae9d7a7c4914`.
+- M8 §8.3: se amplió el diagnóstico del relé con zumbido/vibración y la revisión de periféricos, basado en Parte VII. Respaldo exacto: `documentos/gestion/respaldo_previo/modulo8.html.pre-MAN-WORD-MIGRATION-002`, commit `3492391665ecb8546f600e97194b0307b1f2efa7`. Implementación: `165374c7976bad59e854832067c8687e463aec55`.
+- QA run `47194816151` está en curso para navegación/teclado, responsive y axe. Run previo `47188744038` finalizó FAILURE; revisar sus logs y corregir antes de declarar PASS.
+- Siguiente prioridad: seguir migrando omisiones confirmadas desde las siete partes Word y cotejar con el PDF; priorizar contenido operativo general y seguro. No extrapolar pinouts, colores, valores ni procedimientos específicos de modelo.
