@@ -1,0 +1,23 @@
+# Tareas activas — continuación 21
+
+Repositorio: infogpstech/Manual  
+Rama de trabajo: redesign/manual-ux-2026-11-30  
+Rama base protegida: main (NO MODIFICAR).
+
+## Cierres — 2026-12-03
+- MAN-UX-IMG-FLOW-003: COMPLETADA; 120 contextos imagen/texto revisados; cero gaps negativos/solapamientos; sin cambios JS/CSS.
+- MAN-UX-STRUCTURE-004: COMPLETADA; estructura M1–M10 y glosario M10 §10.4; Chromium navigation 105/105 PASS.
+- MAN-UX-NUMBERING-001: COMPLETADA; H1 1–10 y prefijos de acordeones correctos; deep links M1–M10 PASS.
+- MAN-UX-SIDEBAR-INTRO-001: COMPLETADA; introducción del sidebar justificada en escritorio y drawer móvil.
+
+## MAN-UX-NAV-INDEX-001 — prueba de retorno al índice en escritorio
+- Estado: EN CURSO — prueba automatizada pendiente.
+- La suite existente valida índice 360/1366, TOC, deep links M1–M10, retorno móvil, teclado y paginación (105/105 PASS).
+- Falta una aserción específica: abrir un módulo desde el TOC en viewport 1366, volver al índice y comprobar sidebar visible, TOC cargado y sin pérdida de estado.
+- Próximo paso: respaldar scripts/qa/navigation-manual.cjs, añadir el caso Playwright sin tocar código productivo y dejar que el push active el workflow QA.
+- Aceptación: prueba desktop PASS, sin errores JS, TOC 10 grupos, sidebar visible y enlace de retorno funcional.
+
+## Pendientes independientes
+- MAN-UX-RECEPTION-012: lector de pantalla pendiente; QA responsive/teclado ya PASS.
+- M7: comprobar reproducción de cuatro iframes externos después del despliegue.
+- MAN-UX-SAFETY-011/P0: espera documentación OEM/aprobación técnica; no bloquea trabajo de navegación.

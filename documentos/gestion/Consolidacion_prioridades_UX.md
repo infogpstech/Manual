@@ -246,3 +246,12 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-UX-RECEPTION-012: QA responsive/teclado completado; lector de pantalla pendiente, sin bloquear otras tareas.
 - Siguiente prioridad ejecutable: MAN-UX-IMG-FLOW-003, revisión semántica individual de las 120 relaciones imagen/contexto extraídas del artefacto Chromium. La implementación JS/CSS no se modifica salvo hallazgo confirmado.
 - MAN-UX-SAFETY-011/P0 sigue bloqueada por aprobación OEM/técnica; es independiente del trabajo visual/editorial seguro.
+
+
+## Actualización de prioridades — 2026-12-03 (flujo visual y estructura)
+- MAN-UX-IMG-FLOW-003: COMPLETADA tras revisión de 120 contextos de imagen; sin defectos reproducibles.
+- MAN-UX-STRUCTURE-004: COMPLETADA; decisión de secuencia y glosario documentada, navegación 105/105 PASS.
+- MAN-UX-NUMBERING-001: COMPLETADA; numeración H1/acordeones y enlaces profundos verificados.
+- MAN-UX-SIDEBAR-INTRO-001: COMPLETADA; introducción justificada en escritorio y drawer móvil.
+- Siguiente tarea ejecutable: MAN-UX-NAV-INDEX-001, añadir aserción Playwright de retorno desde módulo al índice en escritorio y verificar sidebar visible/TOC cargado. No cambiar código productivo salvo que la prueba revele un defecto.
+- MAN-UX-RECEPTION-012 conserva pendiente de lector de pantalla; Beta M7 y OEM/P0 siguen independientes y no bloquean esta tarea.

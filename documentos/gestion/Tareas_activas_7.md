@@ -367,7 +367,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-IMG-FLOW-003 — alineación contextual de imágenes con los párrafos
 - **Fase:** UX096.
-- **Estado:** QA Chromium responsive inicial PASS (run 47111390734); pendiente revisión semántica individual de los 120 contextos de imagen y aprobación visual final. No cambiar código hasta confirmar incidencias.
+- **Estado:** COMPLETADA. Revisión semántica de los 120 contextos de imagen productivos M1–M10; sin ubicaciones ajenas al texto, gaps negativos ni solapamientos. No se requirieron cambios JS/CSS.
 - **Requisitos iniciales:** revisar cada imagen junto con el párrafo y su contexto. Las imágenes cuadradas o verticales podrán alinearse a izquierda o derecha para permitir flujo legible del texto. Las imágenes horizontales deberán ubicarse después del texto completo del párrafo y nunca interrumpirlo a mitad.
 - **Requisitos derivados:** separar imágenes que actualmente estén anidadas dentro de p/span/encabezados; mantener orden de lectura y relación con su explicación; evitar floats que colapsen contenedores o crucen advertencias/listas; usar layout responsive con apilado en móvil; definir excepciones para secuencias, diagramas anchos, tablas, galerías y figuras que requieren ancho completo.
 - **Auditoría pendiente:** inventario de posición DOM, orientación, dimensiones, texto anterior/siguiente, clases, contenedores y módulos afectados.
@@ -645,7 +645,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se cierra QA visual sin navegador real.
 
 ## MAN-UX-NUMBERING-001 — numeración jerárquica de módulos y secciones
-- **Estado:** implementación y verificación estática completadas en M1–M10; QA visual/navegación real pendiente.
+- **Estado:** COMPLETADA. H1 1–10 y prefijos de acordeones verificados en M1–M10; navegación 105/105 PASS y deep links 10/10.
 - **Requisito:** cada módulo se identifica con su número principal y sus secciones usan el mismo prefijo decimal. Ejemplo: 2. Sistemas GPS; 2.1. Introducción técnica; 2.2. Arquitectura de hardware; 2.3. Instalación de periféricos.
 - **Alcance:** normalizar H1 de M1–M10 y títulos de acordeón/sección; actualizar la numeración de subsecciones ya numeradas para subordinarlas a su sección. Mantener orden, contenido, IDs, parejas acordeón/panel y diez módulos.
 - **Hallazgos:** M2 mezcla secciones 2/4/14/17; M3 usa 7; M4 10/12/13/20; M5 6/8/9/9.1; M7 mezcla 11/16/7.1–7.3; M8 usa 19; M9 usa 18/21. M1 usa 1 y 2, con subsecciones 1.1–1.4. M6 usa 6.1–6.5 y M10 10.1–10.5.
@@ -654,7 +654,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Criterios:** diez H1 numerados 1–10; acordeones de cada módulo con prefijo N.1, N.2...; enlaces TOC conservan destino; no hay números duplicados en títulos de módulo; HTML estático válido y diff acotado.
 
 ## MAN-UX-SIDEBAR-INTRO-001 — justificar introducción del panel lateral
-- **Estado:** estilo de introducción implementado y verificado estáticamente; QA visual responsive pendiente.
+- **Estado:** COMPLETADA. Capturas index-1366 y drawer móvil 390 inspeccionadas; introducción del sidebar justificada y legible; navegación 105/105 PASS.
 - **Archivo:** assets/css/style.css, selector .portal-sidebar .sidebar-intro p, línea 77; texto en index.html, línea 15.
 - **Requisito:** justificar el párrafo de introducción del panel lateral de portada, manteniendo tipografía, tamaño, color, márgenes y comportamiento responsive.
 - **Criterios:** text-align: justify solo en el párrafo de introducción; no alterar otros textos de navegación ni el bloque principal de introducción de M1.
@@ -797,7 +797,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-STRUCTURE-004 — resolución de secuencia pedagógica (2026-12-02)
-- **Estado:** auditoría y decisión de alcance completadas; secuencia M1–M10 preservada; QA real de navegación pendiente.
+- **Estado:** COMPLETADA. Secuencia M1–M10 y glosario en M10 verificados; Chromium navigation 105/105 PASS, TOC 10/10, deep links M1–M10 y retorno al índice PASS.
 - **Resultado:** M3 ya introduce preparación de materiales/herramientas antes de M4; M5 desarrolla seguridad y uso de herramientas como referencia ampliada. M7 conserva su referencia a M9. M10 mantiene glosario §10.4 al final del contenido antes del control documental §10.5.
 - **Decisión:** no renumerar ni mover módulos/archivos en esta fase porque los números forman parte de títulos, rutas, anchors dinámicos y referencias cruzadas; no se encontró evidencia suficiente para justificar una migración que pueda romper enlaces.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX099.md`.

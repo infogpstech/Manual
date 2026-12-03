@@ -5309,3 +5309,28 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Revisión del JS confirma reglas conservadoras de layout: solo figuras dentro de `.text-block`; floats únicamente entre párrafos hermanos y sin captions adyacentes; horizontales, desconocidas o sin contexto quedan en bloque; grupos contiguos pasan a `.image-sequence`.
 - El artefacto Chromium 15722008638 aporta 120 registros de contexto de imagen en producción M1–M10 a 390 px; no se encontraron gaps negativos ni solapamientos generales en capturas.
 - Estado: QA visual responsive inicial PASS; revisión semántica individual pendiente. Sin cambios de código.
+
+
+### Cierre MAN-UX-IMG-FLOW-003 — revisión semántica M1–M10 — 2026-12-03
+- Se inspeccionaron los 120 registros imageContext del reporte Chromium para M1–M10 a 390 px y se contrastaron con capturas de producción móvil/escritorio.
+- M2: modelos GPS, etiquetas, símbolos y botón de pánico aparecen junto al contenido correspondiente; M3: recepción, formulario, inspección y pasos visuales se mantienen en sus secciones; M4: lock/unlock inline dentro de los puntos de prueba; M5: herramientas, multímetro y figuras de seguridad bajo sus encabezados; M7: icono unlock inline en el texto de la instrucción; advertencias conservan su caja y contexto.
+- Figuras horizontales/desconocidas/contextuales permanecen en bloque; secuencias M3 se mantienen agrupadas; figuras directas del panel no reciben floats; no se interrumpe texto ni se altera el orden DOM.
+- Cero gaps negativos y cero solapamientos generales en capturas. No se encontró una incidencia reproducible; no se modificaron JS/CSS.
+- Resultado: MAN-UX-IMG-FLOW-003 COMPLETADA.
+
+### Cierre MAN-UX-STRUCTURE-004 — QA de estructura/navegación — 2026-12-03
+- La decisión estructural mantiene M1–M10 sin migrar URLs/IDs; introducción en M1 y glosario en M10 §10.4 antes del control documental §10.5.
+- Chromium navigation run 47111390734: 105/105 PASS; índice 360/1366 HTTP 200; TOC 10/10 grupos, enlaces generados y sin avisos; deep links M1–M10 abren acordeones y conservan hash; retorno al índice y paginación anterior/siguiente PASS.
+- Capturas de índice de escritorio y drawer móvil revisadas. Resultado: tarea COMPLETADA sin cambios de código.
+
+### Cierre MAN-UX-NUMBERING-001 — QA — 2026-12-03
+- H1 M1–M10 presentan prefijos 1–10; acordeones mantienen numeración subordinada correcta.
+- Chromium navigation run 47111390734: 105/105 PASS; 10 deep links y grupos TOC correctos. Tarea COMPLETADA.
+
+### Cierre MAN-UX-SIDEBAR-INTRO-001 — QA visual — 2026-12-03
+- Capturas index-1366 y search-open-390 revisadas; el párrafo de introducción del sidebar aparece justificado en escritorio y en drawer móvil, sin overflow.
+- Navegación 105/105 PASS. Tarea COMPLETADA.
+
+### MAN-UX-NAV-INDEX-001 — pendiente de prueba de retorno en escritorio
+- El script actual valida el retorno al índice desde el drawer móvil y la carga inicial del índice en 360/1366; no verifica explícitamente que, tras volver desde un módulo en escritorio, el sidebar permanezca visible.
+- Se prepara una aserción Playwright específica para el retorno de escritorio. No se modifica código productivo.

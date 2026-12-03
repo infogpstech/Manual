@@ -302,3 +302,15 @@
 - MAN-UX-RECEPTION-012: QA responsive/teclado PASS en M3; lector de pantalla pendiente, no se declara cierre integral.
 - Próxima tarea: MAN-UX-IMG-FLOW-003, revisión semántica individual de imágenes y su contexto. El artefacto registra 120 contextos; no se detectan gaps negativos ni solapamientos generales. No modificar código hasta hallar un defecto concreto.
 - `main` permanece intacta.
+
+
+### MAN-CP-MAN-UX-IMG-FLOW-STRUCTURE-NAV-CLOSE
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: 6b52a4af4d6ae667d9c995e7969882033335ddb5.
+- MAN-UX-IMG-FLOW-003: COMPLETADA tras revisar 120 contextos de imagen y capturas M1–M10 móvil/escritorio; cero gaps negativos/solapamientos; sin cambios JS/CSS.
+- MAN-UX-STRUCTURE-004: COMPLETADA; decisión M1–M10/glosario conservada; navegación Chromium 105/105 PASS.
+- MAN-UX-NUMBERING-001: COMPLETADA; H1 1–10 y prefijos de acordeones verificados; deep links 10/10.
+- MAN-UX-SIDEBAR-INTRO-001: COMPLETADA; introducción justificada en escritorio y drawer móvil.
+- MAN-UX-NAV-INDEX-001: sigue abierta; falta prueba explícita de retorno al índice en escritorio con sidebar visible. Se añade test Playwright dedicado, sin cambios productivos.
+- Próximo: ampliar scripts/qa/navigation-manual.cjs, respaldar blob original y ejecutar el workflow por push en la rama de trabajo.
+- main no se modifica.

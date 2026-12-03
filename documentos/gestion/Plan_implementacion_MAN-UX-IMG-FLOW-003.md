@@ -29,3 +29,10 @@ Verificar que cada imagen conserve relación semántica con su encabezado, párr
 
 ## Aceptación
 Relación semántica coherente para todas las figuras; secuencias y captions preservados; sin floats que crucen headings/listas/avisos; orden DOM accesible; cero solapamientos/overflow; QA responsive reproducible.
+
+
+## Cierre — 2026-12-03
+- Se revisaron los 120 contextos de imagen de producción M1–M10 y las capturas a 390/1366 px.
+- M2/M3/M4/M5/M7 conservan correspondencia imagen→texto; las secuencias y los iconos inline están en sus contextos; las figuras horizontales y sin contexto se mantienen en bloque.
+- Cero gaps negativos y cero solapamientos observados; no se aplicaron floats fuera de los criterios. Sin cambios JS/CSS.
+- Estado: COMPLETADA.
