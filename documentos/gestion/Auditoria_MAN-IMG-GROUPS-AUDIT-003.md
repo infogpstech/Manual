@@ -23,3 +23,8 @@ El informe productivo identifica grupos de imágenes en M2 (4), M3 (3), M4 (4), 
 - **PASS automatizado:** no hay scroll horizontal no deseado del documento; los grupos con scroll interno tienen etiquetas y hints.
 - **Revisión visual manual pendiente:** cotejar cada grupo M1–M11 con el texto y las fuentes, confirmar que el orden de imágenes sea correcto y que el scroll interno se justifique por legibilidad. No cerrar MAN-IMG-GROUPS-AUDIT-003 solo con la prueba automatizada.
 - Punto de atención: M3 grupo 2 mide 924 px de scrollWidth frente a 914 px de clientWidth en escritorio; diferencia pequeña que debe confirmarse visualmente antes de cambiar el contenedor.
+
+
+## Revalidación posterior
+- Run `47198693799`, commit `59306d848f2e5948bdc85d90cb12872e78d68d5e`: 69/69 PASS, cero incidencias.
+- La limpieza editorial M3 §3.1.1 no introduce overflow ni errores. El hallazgo de scrollWidth 924/clientWidth 914 en M3 grupo 2 escritorio permanece como observación visual menor para cotejo manual.

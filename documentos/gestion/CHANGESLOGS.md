@@ -1830,3 +1830,9 @@
 - QA 47197732692 y 47198210320: 69/69 PASS en ambos.
 - M3 Check Engine/EPC no genera scroll horizontal ni overflow del documento; las secuencias y la pareja exterior cuentan con regiones accesibles e indicaciones de scroll.
 - La revisión visual manual de grupos M1–M11 sigue pendiente.
+
+
+## 2026-12-03 — QA PASS lote 2C y limpieza M3
+- Run `47198693799`, commit probado `59306d848f2e5948bdc85d90cb12872e78d68d5e`: 69/69 PASS en responsive, navegación/teclado y axe-core.
+- Valida M5 lote 2C (CAN/fibra/coax) y eliminación de repetición en M3 §3.1.1.
+- Lotes editoriales 2A, 2B y 2C validados. Revisión visual manual de grupos M1–M11 y Beta manual M11 continúan pendientes.

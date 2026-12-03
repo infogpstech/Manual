@@ -31,3 +31,8 @@ Sustituir el párrafo condensado por una instrucción breve y una lista HTML sem
 - Se elimina únicamente ese párrafo introductorio redundante; se conserva la instrucción operativa explícita y la lista de ocho elementos.
 - Respaldo exacto previo de M3: blob no versionado `57c6994767ab34c70249bc9bc9a810df01a206a6`.
 - QA de esta limpieza: pendiente.
+
+
+## Ajuste y QA posterior
+- Se eliminó el párrafo redundante previo a la instrucción logística; la lista semántica y la instrucción de kit completo permanecen.
+- Run `47198693799`, commit `59306d848f2e5948bdc85d90cb12872e78d68d5e`: PASS 69/69; responsive, navegación y axe-core SUCCESS.

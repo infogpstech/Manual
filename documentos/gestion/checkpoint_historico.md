@@ -6223,3 +6223,16 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 - M3 §3.1.2 ahora presenta una sola fuente WebP canónica con enlace ampliado; se elimina la presentación repetida en §3.1.4. PNG antiguo retenido sin referencias M1–M10.
 - QA exige una sola instancia, imagen cargada y enlace visible con href correcto, target _blank y rel noopener noreferrer.
 - MAN-IMG-FORM-REPLACE-001: IMPLEMENTADA; QA pendiente. Próximo: ejecutar Actions y revisar captura móvil/escritorio. main intacta.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para conservar 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-PAIR-001-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base: 76c9e9f97bc9ce0c3eeba311d6bc1321ed8019f4. Rama: redesign/manual-ux-2026-11-30.
+- Backups: M3 3625f223092bdc9211638132e4445e0601ca365a; CSS 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA script 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
+- Nuevos blobs: M3 b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35; CSS 5172b4f0e377c4dd7f9dcdfc189add51d5444111; QA script 5df3cf8725e84a81de0b453cf9735673baff1820.
+- M3 §3.1.8.1: imágenes 21/22 en fila horizontal con scroll interno accesible, sin reducción del tamaño 260px; móvil desplaza el contenedor, no la página.
+- QA verifica 2 imágenes, carga, alineación, altura, rol/label/tabindex y scroll interno móvil.
+- MAN-IMG-PAIR-001: IMPLEMENTADA; QA pendiente. Próximo: Actions responsive, navegación, axe, Pages y capturas 390/1366. main intacta.

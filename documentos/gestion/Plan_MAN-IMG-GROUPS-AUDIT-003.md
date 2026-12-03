@@ -14,3 +14,8 @@
 - [ ] Revisar el grupo M3 2 en escritorio (scrollWidth 924 / clientWidth 914).
 - [ ] Crear mockups para grupos ambiguos y revisar capturas 390, 768 y 1366 px.
 - [ ] Corregir solo defectos visuales confirmados y volver a ejecutar QA.
+
+
+## Revalidación automatizada
+- Run `47198693799`: 69/69 PASS después de la limpieza M3 y del lote 2C.
+- La fase automatizada se mantiene PASS. La revisión visual manual de todos los grupos M1–M11 sigue abierta.

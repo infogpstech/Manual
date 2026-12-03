@@ -118,3 +118,12 @@ Fecha: 2026-12-03.
 - Evidencia: run 47197732692, artefacto qa-visual-manual-102 (69/69 PASS); run 47198210320, artefacto qa-visual-manual-103 (69/69 PASS).
 - M3 Check Engine/EPC: composición sin scroll horizontal, con dimensiones responsive y sin overflow del documento. Grupos de imágenes con nombres accesibles e indicaciones de scroll.
 - Pendiente cotejo visual y semántico de todos los grupos M1–M11. No cerrar con QA automatizado únicamente.
+
+
+## Resultados de cierre QA — 2026-12-03
+- Run `47198693799`, commit probado `59306d848f2e5948bdc85d90cb12872e78d68d5e`: 69/69 PASS; responsive, navegación/teclado y axe-core SUCCESS.
+- Incluye lote 2C M5 (precaución CAN/fibra/coax) y limpieza editorial M3 §3.1.1 (eliminación de párrafo repetido). Ambos cambios quedan validados.
+- Run `47198210320`, commit `35be35b093e14002f5b216427f91f7a4fced0db3`: 69/69 PASS para lote 2C.
+- Lotes 2A, 2B y 2C están integrados y validados; no quedan fallos automatizados del QA visual actual.
+- MAN-IMG-GROUPS-AUDIT-003: fase automatizada PASS; revisión visual manual de grupos M1–M11 sigue pendiente.
+- MAN-BETA-TESTS-M11-001: lista actualizada; pruebas manuales en entorno desplegado pendientes.

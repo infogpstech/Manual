@@ -1,12 +1,3 @@
-### MAN-CP-MAN-IMG-PAIR-001-IMPLEMENTED
-- Fecha: 2026-12-03. HEAD base: 76c9e9f97bc9ce0c3eeba311d6bc1321ed8019f4. Rama: redesign/manual-ux-2026-11-30.
-- Backups: M3 3625f223092bdc9211638132e4445e0601ca365a; CSS 0cd0b0234e753299c4b30c4996bf9842fde4487c; QA script 78a6d85be735b5b67832c5186a0a7584de2a7a2f.
-- Nuevos blobs: M3 b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35; CSS 5172b4f0e377c4dd7f9dcdfc189add51d5444111; QA script 5df3cf8725e84a81de0b453cf9735673baff1820.
-- M3 §3.1.8.1: imágenes 21/22 en fila horizontal con scroll interno accesible, sin reducción del tamaño 260px; móvil desplaza el contenedor, no la página.
-- QA verifica 2 imágenes, carga, alineación, altura, rol/label/tabindex y scroll interno móvil.
-- MAN-IMG-PAIR-001: IMPLEMENTADA; QA pendiente. Próximo: Actions responsive, navegación, axe, Pages y capturas 390/1366. main intacta.
-
-
 ### MAN-CP-MAN-REMOTE-ICON-COPY-001-IMPLEMENTED
 - Fecha: 2026-12-03. HEAD base: 973eebd0054204cd8d9fd4651849d5d91c5e6810. Rama: redesign/manual-ux-2026-11-30.
 - Backups M3/QA: b9bf3c675b9d3d40b552ac479a4bc1f43d8b3d35 / 5df3cf8725e84a81de0b453cf9735673baff1820.
@@ -295,3 +286,10 @@
 - Tres secuencias M3 y pareja 21/22 cuentan con regiones accesibles/hints; el documento no desborda.
 - Auditoría parcial y plan: `Auditoria_MAN-IMG-GROUPS-AUDIT-003.md`, `Plan_MAN-IMG-GROUPS-AUDIT-003.md`.
 - Pendiente revisión visual manual de todos los grupos M1–M11; atención al scrollWidth 924/clientWidth 914 del grupo M3 2 en escritorio.
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-02C-QA-COMPLETE
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Run `47198693799`, commit probado `59306d848f2e5948bdc85d90cb12872e78d68d5e`: 69/69 PASS. Responsive Chromium, navegación/teclado y axe-core WCAG: SUCCESS.
+- Valida lote 2C M5 (CAN/fibra/coax) y ajuste editorial M3 §3.1.1 (párrafo repetido eliminado).
+- Lotes 2A, 2B y 2C quedan validados. La fase automatizada de grupos de imágenes también PASS; revisión visual manual M1–M11 sigue abierta.
+- Beta manual M11 aún pendiente de ejecución real.

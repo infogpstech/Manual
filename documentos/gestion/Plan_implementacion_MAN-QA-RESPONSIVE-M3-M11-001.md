@@ -34,3 +34,9 @@ No modificar M3/M11 productivos, CSS, imágenes ni texto técnico. No tocar `mai
 - Run `47197732692`: 69/69 ejecuciones PASS; responsive, navegación/teclado y axe-core SUCCESS.
 - Se confirma que los dos listeners adicionales de módulos y presentaciones aplican el filtro de aborto esperado del PDF. El listener de respuestas HTTP >=400 permanece activo.
 - La corrección de instrumentación queda validada para el commit probado. No afecta las modificaciones M5 lote 2C posteriores.
+
+
+## Cierre QA — 2026-12-03
+- Run `47198693799`, commit `59306d848f2e5948bdc85d90cb12872e78d68d5e`: responsive, navegación/teclado y axe-core SUCCESS; artefacto `qa-visual-manual-104` PASS 69/69.
+- El filtro de aborto PDF se valida en listeners inicial, productivo y presentaciones. Las respuestas HTTP >=400 permanecen bloqueantes.
+- Estado de la corrección MAN-QA-RESPONSIVE-M3-M11-001: COMPLETADA.

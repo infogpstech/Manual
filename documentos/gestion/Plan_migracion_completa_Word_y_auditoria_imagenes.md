@@ -110,3 +110,11 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Check Engine/EPC M3: composición compacta y sin scroll horizontal, con dimensiones responsive correctas.
 - [x] Secuencias M2/M3/M4/M5/M7: regiones etiquetadas e indicaciones de scroll.
 - [ ] Revisión visual manual de cada grupo y justificación de scroll interno. El plan permanece abierto.
+
+
+## Validación final de lotes 2A–2C (2026-12-03)
+- [x] Lote 2A M3 preparación logística: PASS, run 47197732692 y revalidación 47198693799.
+- [x] Lote 2B M5 conservación de filamentos: PASS, run 47197732692 y revalidación 47198693799.
+- [x] Lote 2C M5 precaución CAN/fibra/coax: PASS, run 47198210320 y revalidación 47198693799.
+- [x] Limpieza M3 §3.1.1, eliminación de párrafo repetido: PASS, run 47198693799.
+- [ ] Revisión visual manual de grupos M1–M11.
