@@ -2401,3 +2401,8 @@
 ### MAN-CP-MAN-INDICATORS-001-MOCKUP
 - Mockup M3 actualizado en commit `b5f3875c35dfd54ef90270290f12847017c2d30d`: EPC se incorpora junto a la imagen de testigos generales en la misma sección.
 - Se conserva la distinción con Check Engine y se muestra la nota de variación por vehículo. Siguiente: comparación inversa, rutas, alt, IDs, estructura y Code Review.
+
+
+### MAN-CP-MAN-INDICATORS-001-RECORD
+- Se registra EPC en M3 con nota cautelar, sin equipararlo a Check Engine. Implementación y QA estática PASS; QA navegador pendiente.
+- Commit: `999e2fc014ddaae5bba169bc9461ae3e8f807ecc`.
