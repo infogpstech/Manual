@@ -244,3 +244,21 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* MAN-UX116 — escala específica para el testigo EPC */
 .img-container.img-testigo-epc img{width:auto;height:auto;max-width:min(100%,112px);max-height:46px;object-fit:contain}
 .img-container.img-testigo-epc p{margin:8px 0 0;font-size:.84rem;line-height:1.45}
+
+
+/* MAN-UX113 — navegación secuencial al final de cada módulo */
+.module-pagination{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:28px 0 8px;padding-top:16px;border-top:1px solid var(--border)}
+.module-pagination__link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 14px;border:1px solid var(--border);border-radius:6px;background:var(--surface-soft);color:var(--text);font-size:.9rem;font-weight:650;line-height:1.3;text-decoration:none;white-space:nowrap}
+.module-pagination__link:hover{background:#eceeef;color:#111}
+.module-pagination__link:focus-visible{outline:2px solid #60666c;outline-offset:2px}
+.module-pagination__link--previous{justify-self:start}
+.module-pagination__link--top{justify-self:center}
+.module-pagination__link--next{justify-self:end;background:#3f454b;border-color:#3f454b;color:#fff}
+.module-pagination__link--next:hover{background:#30363b;border-color:#30363b;color:#fff}
+.module-pagination__spacer{min-width:1px}
+@media(max-width:520px){
+ .module-pagination{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+ .module-pagination__link--top{grid-column:1/-1;grid-row:1;justify-self:center}
+ .module-pagination__link--previous{grid-column:1;grid-row:2;justify-self:stretch}
+ .module-pagination__link--next{grid-column:2;grid-row:2;justify-self:stretch}
+}

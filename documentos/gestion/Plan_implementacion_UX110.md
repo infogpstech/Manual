@@ -105,3 +105,10 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 ### Ajuste de equivalencia de tamaño — 2026-12-03
 - Se detectó durante revisión de diff que la regla específica de formato de orden conservaba max-height 1100px. Se normaliza a 900px, igual que la infografía de recepción.
 - La prueba compara max-width y max-height calculados para ambos recursos.
+
+
+## Avance MAN-UX113 — navegación secuencial (2026-12-03)
+- La barra se genera desde `navigation.js` para los diez módulos, dentro de `main` y después del contenido.
+- «Anterior»/«Siguiente» enlazan módulos contiguos; extremos ocultan el control no aplicable. «Volver al inicio» enlaza a `#inicio-modulo`.
+- Se retiran los bloques legacy `.back-to-top` al generar la navegación para evitar duplicados y ubicaciones dentro de acordeones.
+- QA amplía pruebas de estructura y navegación real entre M5/M6.

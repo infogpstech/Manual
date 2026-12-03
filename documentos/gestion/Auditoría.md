@@ -4857,3 +4857,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 ### Revisión de diff MAN-UX110/111 — ajuste preventivo
 - Code Review detectó una regla posterior que mantenía `max-height:1100px` para el formulario, aunque el bloque inicial se había normalizado. Se corrige a `min(82vh,900px)`.
 - Se amplía la aserción para comparar ambos límites calculados. No hubo cambios adicionales de contenido.
+
+
+### MAN-UX113 — implementación de navegación entre módulos (2026-12-03)
+- Respaldo exacto: `assets/js/navigation.js` blob `f640dcc5d44ecdd8afb43e557f358ddec1c87acd`; CSS `2ae8d12962b20dfe66cb7e50fab742498eddba49`; QA `feb98bb0a972278659bde7c4f08a9b6bd8a0323b`.
+- La navegación se construye dinámicamente solo cuando `currentModule > 0`, se añade al final de `main` y reemplaza todos los bloques legacy `.back-to-top`.
+- Los destinos se calculan por número de módulo; M1 y M10 no generan enlaces a módulos inexistentes ni ciclos.
+- Se amplía QA para validar labels, hrefs, ubicación semántica y click M5→M6→M5.
+- Pendiente workflow, capturas móviles y Code Review final.

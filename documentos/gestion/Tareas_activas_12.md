@@ -102,3 +102,11 @@
 - Se corrige la segunda regla de `.img-formato-orden-trabajo` para que ambos medios de recepción usen límites iguales: max-width 680px y max-height 900px.
 - El harness compara ahora ambos valores calculados, no solo max-width.
 - Pendiente QA Chromium del commit actualizado.
+
+
+### MAN-UX113 — implementación de navegación (2026-12-03)
+- Estado: IMPLEMENTACIÓN REALIZADA; QA Chromium pendiente.
+- `navigation.js` inserta al final de `main` una barra común con «Anterior», «Volver al inicio» y «Siguiente». Se eliminan los controles de retorno antiguos para evitar duplicados y ubicaciones dentro de acordeones.
+- M1 no muestra «Anterior» y M10 no muestra «Siguiente»; no se crean rutas circulares en los extremos.
+- Se añade estilo compacto y responsive en CSS centralizado.
+- El harness verifica ubicación, labels, hrefs, extremos M1/M10 y navegación real M5→M6→M5.

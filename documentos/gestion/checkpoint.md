@@ -2947,3 +2947,10 @@
 ### MAN-CP-MAN-UX110-111-SIZE-REVIEW
 - Revisión del diff detectó que el override final del formulario aún fijaba max-height 1100px. Corregido a 900px para igualar la infografía de recepción; QA ahora compara ambos límites.
 - Pendiente repetir workflow con el HEAD actualizado.
+
+
+### MAN-CP-MAN-UX113-IMPLEMENTATION
+- Fecha: 2026-12-03. HEAD previo: `f28321855c9fa5a4ba40ffeaa66764b206977e92`.
+- Respaldos: navigation.js `f640dcc5d44ecdd8afb43e557f358ddec1c87acd`; CSS `2ae8d12962b20dfe66cb7e50fab742498eddba49`; QA `feb98bb0a972278659bde7c4f08a9b6bd8a0323b`.
+- MAN-UX113 implementada en `navigation.js`: barra dentro de `main`, labels «Anterior», «Volver al inicio», «Siguiente»; M1/M10 ocultan dirección no aplicable. Se eliminan bloques antiguos duplicados.
+- QA valida 10 módulos y navegación M5→M6→M5. Resultado de workflow pendiente.

@@ -7,6 +7,41 @@ document.addEventListener("DOMContentLoaded", () => {
   const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
   if (!sidebar || !toc || !toggle || !layout) return;
 
+  if (currentModule > 0) {
+    const main = document.querySelector("main");
+    if (main) {
+      document.querySelectorAll(".back-to-top").forEach(control => control.remove());
+      const pagination = document.createElement("nav");
+      pagination.className = "module-pagination";
+      pagination.setAttribute("aria-label", "Navegación del manual");
+      const createLink = (label, href, modifier) => {
+        const link = document.createElement("a");
+        link.className = "module-pagination__link " + modifier;
+        link.href = href;
+        link.textContent = label;
+        return link;
+      };
+      if (currentModule > 1) {
+        pagination.appendChild(createLink("Anterior", `modulo${currentModule - 1}.html`, "module-pagination__link--previous"));
+      } else {
+        const spacer = document.createElement("span");
+        spacer.className = "module-pagination__spacer";
+        spacer.setAttribute("aria-hidden", "true");
+        pagination.appendChild(spacer);
+      }
+      pagination.appendChild(createLink("Volver al inicio", "#inicio-modulo", "module-pagination__link--top"));
+      if (currentModule < 10) {
+        pagination.appendChild(createLink("Siguiente", `modulo${currentModule + 1}.html`, "module-pagination__link--next"));
+      } else {
+        const spacer = document.createElement("span");
+        spacer.className = "module-pagination__spacer";
+        spacer.setAttribute("aria-hidden", "true");
+        pagination.appendChild(spacer);
+      }
+      main.appendChild(pagination);
+    }
+  }
+
   const searchForm = document.createElement("form");
   searchForm.className = "manual-search";
   searchForm.setAttribute("role", "search");

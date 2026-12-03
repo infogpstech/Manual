@@ -75,9 +75,22 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
    const state=await routePage.evaluate(n=>{const b=document.querySelector('#tema-m'+n+'-1');const p=b?.nextElementSibling;return {button:!!b,expanded:b?.getAttribute('aria-expanded')==='true',panel:p?.style.display==='block',url:location.pathname+location.hash};},number);
    record('Deep link M'+number+' HTTP',response?.status()===200,String(response?.status()));
    record('Deep link M'+number+' abre acordeón y conserva hash',state.button&&state.expanded&&state.panel&&state.url.endsWith('/modulos/modulo'+number+'.html#tema-m'+number+'-1'),state.url);
+   const pagination=await routePage.evaluate(n=>{const nav=document.querySelector('.module-pagination'),prev=nav?.querySelector('.module-pagination__link--previous'),next=nav?.querySelector('.module-pagination__link--next'),top=nav?.querySelector('.module-pagination__link--top');return {inMain:nav?.parentElement?.tagName==='MAIN',outsideAccordion:!!nav&&!nav.closest('.panel'),previousText:prev?.textContent.trim()||'',previousHref:prev?.getAttribute('href')||'',nextText:next?.textContent.trim()||'',nextHref:next?.getAttribute('href')||'',topText:top?.textContent.trim()||'',topHref:top?.getAttribute('href')||'',oldControls:document.querySelectorAll('.back-to-top').length};},number);
+   record('Navegación final M'+number+' dentro del contenido',pagination.inMain&&pagination.outsideAccordion);
+   record('Anterior M'+number+' correcto',number===1?!pagination.previousHref:pagination.previousText==='Anterior'&&pagination.previousHref==='modulo'+(number-1)+'.html',JSON.stringify(pagination));
+   record('Siguiente M'+number+' correcto',number===10?!pagination.nextHref:pagination.nextText==='Siguiente'&&pagination.nextHref==='modulo'+(number+1)+'.html',JSON.stringify(pagination));
+   record('Volver al inicio M'+number+' label corto',pagination.topText==='Volver al inicio'&&pagination.topHref==='#inicio-modulo');
+   record('Controles antiguos retirados M'+number,pagination.oldControls===0,'restantes='+pagination.oldControls);
    await routePage.screenshot({path:path.join(OUT,'deep-link-m'+number+'-390.png'),fullPage:true});
   }
   record('Sin excepciones JS en enlaces profundos M1–M10',routeErrors.length===0,routeErrors.join(' | '));
+  await routePage.goto('http://127.0.0.1:4173/modulos/modulo5.html',{waitUntil:'networkidle',timeout:60000});
+  await routePage.locator('.module-pagination__link--next').click();
+  await routePage.waitForURL('**/modulos/modulo6.html',{timeout:15000});
+  record('Siguiente navega M5 → M6',new URL(routePage.url()).pathname.endsWith('/modulos/modulo6.html'));
+  await routePage.locator('.module-pagination__link--previous').click();
+  await routePage.waitForURL('**/modulos/modulo5.html',{timeout:15000});
+  record('Anterior navega M6 → M5',new URL(routePage.url()).pathname.endsWith('/modulos/modulo5.html'));
   await routePage.close();
   const deepPage=await browser.newPage({viewport:{width:390,height:844}});
   const deepResponse=await deepPage.goto('http://127.0.0.1:4173/modulos/modulo3.html#tema-m3-1',{waitUntil:'networkidle',timeout:60000});
