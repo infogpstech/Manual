@@ -6,10 +6,10 @@ Base protegida: main (NO MODIFICAR).
 Fecha: 2026-12-03.
 
 ## MAN-IMG-HORIZONTAL-GROUPS-002 — cierre QA global de grupos de imágenes
-- **Estado:** IMPLEMENTACIÓN VISUAL PASS; corrección de accesibilidad en validación.
+- **Estado:** IMPLEMENTACIÓN VISUAL Y ACCESIBILIDAD PASS; revisión visual manual de grupos M1–M11 pendiente.
 - Responsive run 47166943252: 67/67 PASS, 0 incidencias; navegación/teclado 115/115 PASS; GitHub Pages SUCCESS.
-- Axe reportó 10 violaciones moderadas `landmark-unique` por etiquetas ARIA repetidas en grupos de M2, M3, M4, M5 y M7. Se modifica `assets/js/image-layout.js` para generar etiquetas contextuales únicas por página y se agrega aserción en `scripts/qa/visual-manual.cjs`.
-- Pendiente: repetir axe, responsive y navegación; revisar manualmente los casos axe incomplete; inspeccionar capturas 390/1366; confirmar Pages; actualizar cierre solo con PASS.
+- Axe reportó inicialmente 10 violaciones moderadas `landmark-unique` por etiquetas ARIA repetidas en grupos de M2, M3, M4, M5 y M7. Se corrigieron con etiquetas contextuales únicas por página en `assets/js/image-layout.js` y aserción en `scripts/qa/visual-manual.cjs`. Run final 47200306280: axe-core PASS, responsive 69/69 PASS y navegación/teclado PASS.
+- Pendiente: completar cotejo visual manual de todos los grupos M1–M11 y revisar los casos axe incomplete. Las pruebas automatizadas y Pages ya están en PASS.
 - Respaldos previos: `image-layout.js` blob 9311e0f5d4d6156f657e3ea37c4c2851633a1423; QA previo blob 45f5ddf2a17146e09201e5cf772d89f61512d915.
 
 ## MAN-MODULE-ST907-BACKUP-001 — M11 instalación GPS de respaldo ST-907
@@ -33,7 +33,7 @@ Fecha: 2026-12-03.
 - Acción: reescribir solo M2 §2.1 para introducir específicamente el tema «Sistemas GPS», anticipando brevemente los componentes y principios de funcionamiento que se desarrollarán y su relación con la instalación e integración vehicular. Debe servir de transición a los apartados técnicos siguientes, no de segunda introducción al manual.
 - Restricciones: conservar título y ubicación; no repetir propósito ni público objetivo; no adelantar pinouts, procedimientos o especificaciones sin respaldo; no modificar apartados posteriores.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md` (commit d18ac7527233540c4bc681b13df85518bbbde044).
-- Respaldo exacto: `documentos/gestion/respaldo_previo/modulo2.html.pre-MAN-M2-INTRO-SECTION-001` (commit 8ad209b5a0ca1f2f4b07b5875decb64f2b1d7613). Implementación: commit 51ccdb803de2f0e74f070c5e1f167372b5da62a0. Se sustituyeron los tres párrafos generales por una introducción temática sobre receptor satelital, comunicación móvil, plataforma, componentes y relación con la arquitectura de hardware. No se alteró el resto de la sección. QA automatizado en curso (run 47194816151); no modificar `main`.
+- Respaldo exacto: `documentos/gestion/respaldo_previo/modulo2.html.pre-MAN-M2-INTRO-SECTION-001` (commit 8ad209b5a0ca1f2f4b07b5875decb64f2b1d7613). Implementación: commit 51ccdb803de2f0e74f070c5e1f167372b5da62a0. Se sustituyeron los tres párrafos generales por una introducción temática sobre receptor satelital, comunicación móvil, plataforma, componentes y relación con la arquitectura de hardware. No se alteró el resto de la sección. QA automatizado PASS (run 47200306280, 69/69; responsive, navegación y axe-core); no modificar `main`.
 
 
 ## MAN-WORD-MIGRATION-002 — migración editorial por lotes
@@ -43,7 +43,7 @@ Fecha: 2026-12-03.
   - M1 §1.4: glosario de términos operativos integrado desde Parte I. Respaldo: `documentos/gestion/respaldo_previo/modulo1.html.pre-MAN-WORD-MIGRATION-002`; implementación visible en HEAD.
   - M5, sección «Probador de línea»: se añadieron diferencias y limitaciones entre probadores digitales e incandescentes, confirmación con multímetro y precauciones para circuitos electrónicos/CAN/LIN. Fuente: Parte I, bloque de probador de línea. Respaldo: `documentos/gestion/respaldo_previo/modulo5.html.pre-MAN-WORD-MIGRATION-002` (commit baf0578e346c05f38411486f55e91cface93ae5c). Implementación: 75f2a91bd0d4c1b942bc88e96939ae9d7a7c4914.
   - M8 §8.3: ampliación sobre diagnóstico de relé con zumbido/vibración y revisión de periféricos; fuente: Parte VII, apartado 2.4 y secciones de periféricos. Respaldo: `documentos/gestion/respaldo_previo/modulo8.html.pre-MAN-WORD-MIGRATION-002` (commit 3492391665ecb8546f600e97194b0307b1f2efa7). Implementación: 165374c7976bad59e854832067c8687e463aec55.
-- **QA:** run 47194816151 iniciado tras la implementación M2; navegación, responsive y axe en curso. El run anterior 47188744038 terminó FAILURE y debe analizarse antes de cerrar el lote.
+- **QA:** run 47200306280 PASS 69/69; navegación, responsive y axe-core SUCCESS. Los fallos anteriores quedaron corregidos. Lotes 2A, 2B y 2C, además de M4 §4.2, validados; la migración editorial continúa con los siguientes bloques.
 - **Siguiente:** continuar con bloques confirmados de Partes I–VII, cotejando en especial herramientas, recepción del vehículo, preinstalación, arnés/empalmes y periféricos. No copiar pinouts, valores ni procedimientos de modelo sin confirmar variante y fuente técnica.
 
 
@@ -53,7 +53,7 @@ Fecha: 2026-12-03.
 - Run auditado: `47194816151`, artefacto `qa-visual-manual-97` ID `15767869034`. Hallazgos: composición `img-testigos-compactos` (228×101 móvil; 564×250 escritorio) indebidamente sujeta a altura genérica 260 px; seis pasos reales M3 frente a aserción de cinco; filtro de aborto PDF M11 que no normalizaba URL codificada.
 - Corrección limitada a `scripts/qa/visual-manual.cjs`: excepción de composición compacta, conteo de seis pasos conservando siete imágenes esperadas y decodificación de URL para filtrar solo `ERR_ABORTED` del visor. Se conserva el bloqueo por HTTP >=400.
 - Sin cambios en HTML productivo, CSS, assets ni contenido técnico.
-- Pendiente Actions, revisión del artefacto y Code Review final. No cerrar hasta PASS.
+- Cierre validado en run 47200306280: 69/69 PASS; no quedan fallos automatizados en la suite actual.
 
 
 ## MAN-WORD-MIGRATION-002 — lote 2A: preparación logística M3
@@ -167,3 +167,9 @@ Fecha: 2026-12-03.
 - Los archivos originales image2.jpeg e image3.png se recuperaron del artefacto `fuentes-extraidas` y sus SHA-256 coinciden con la auditoría de fuentes.
 - Se mantiene la decisión de no duplicar las imágenes raster porque el PDF original ya contiene las mismas vistas y los enlaces directos están presentes.
 - Las capturas headless muestran los iframes vacíos; esto no demuestra que el visor falle en navegador real. Verificación manual de renderizado PDF en Pages/Beta pendiente.
+
+
+### Reconciliación de estados — QA final
+- MAN-IMG-HORIZONTAL-GROUPS-002: axe-core PASS y responsive 69/69 en run 47200306280; revisión visual manual de todos los grupos M1–M11 sigue pendiente.
+- MAN-M2-INTRO-SECTION-001: PASS en run 47200306280.
+- MAN-WORD-MIGRATION-002: lotes 2A, 2B y 2C PASS; M4 §4.2 PASS; migración continúa con los siguientes bloques.

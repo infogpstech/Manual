@@ -1878,3 +1878,9 @@
 - QA run 47200306280: 69/69 PASS; responsive, navegación/teclado y axe-core SUCCESS.
 - Pages build 47201395343: SUCCESS sobre HEAD f6d02b5.
 - Se recuperaron y verificaron los medios DOCX image2.jpeg/image3.png, pero se mantiene la decisión de usar PDF original para evitar duplicados. Los iframes aparecen vacíos en capturas headless; verificación manual de PDF en navegador real/Beta pendiente.
+
+
+## 2026-12-03 — reconciliación de estados QA
+- MAN-IMG-HORIZONTAL-GROUPS-002 y MAN-M2-INTRO-SECTION-001: PASS en run 47200306280 (69/69).
+- MAN-WORD-MIGRATION-002: lotes 2A/2B/2C y M4 §4.2 PASS; migración editorial sigue abierta.
+- Revisión visual manual de grupos M1–M11 pendiente.

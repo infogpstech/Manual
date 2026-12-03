@@ -1,10 +1,3 @@
-### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-QA-FIX
-- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit padre: 73b47028e60f9ac2600f3b939e415bb96df58b54.
-- Causa: `visual-manual.cjs` calculaba `imageSequences` en el bloque productivo, pero no lo incluía en el objeto `metrics` retornado. Las aserciones accedían a `metrics.imageSequences` y generaban fallos por propiedad undefined en M1–M10, móvil/escritorio.
-- Cambio: se agrega `imageSequences` al retorno productivo, reutilizando el cálculo existente de grupos, carga/alineación, role, aria-label, tabindex, overflowX y aviso móvil.
-- No se modificaron estilos ni contenido del manual y no se relajaron controles. Próximo: ejecutar Chromium responsive, inspeccionar capturas, repetir navegación/axe y confirmar Pages. No cerrar sin PASS.
-
-
 ### Preparación de validación automática
 - Tras el commit `3a06bd13f3ba40f5afe80ac386dff043e83fab4c`, se prepara un nuevo push sobre la rama de trabajo para activar el workflow `qa-visual-manual.yml` (trigger por cambios en `scripts/qa/visual-manual.cjs`).
 - El cambio funcional ya está aplicado; esta fase busca obtener ejecución real de Chromium, axe y navegación desde Actions. No marcar validación como PASS hasta leer sus resultados.
@@ -275,3 +268,9 @@
 - Pages build `47201395343` sobre HEAD `f6d02b5eff4a4cccc1b37ec733cbdf32065d59f8`: SUCCESS.
 - DOCX media image2.jpeg e image3.png recuperados y hashes coincidentes con la auditoría. Se mantiene la decisión de previsualizar las páginas del PDF para no duplicar recursos.
 - Hallazgo: los iframes PDF se ven vacíos en capturas headless; los enlaces directos están presentes. Verificación manual en navegador real/Beta pendiente; no sustituir por imágenes hasta esa comprobación.
+
+### MAN-CP-TASK-STATUS-RECONCILIATION-001
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Se reconcilian estados antiguos de `Tareas_activas_27.md` con Actions final `47200306280`: responsive 69/69 PASS, navegación/teclado PASS y axe-core PASS.
+- MAN-IMG-HORIZONTAL-GROUPS-002 y MAN-M2-INTRO-SECTION-001 pasan a QA automatizado PASS; la revisión visual manual M1–M11 permanece abierta.
+- MAN-WORD-MIGRATION-002 mantiene ejecución activa; lotes 2A/2B/2C y M4 §4.2 están validados.
