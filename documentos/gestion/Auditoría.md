@@ -5342,3 +5342,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Hueco confirmado: no hay aserción que navegue desde un módulo al índice en viewport 1366 y compruebe que el sidebar queda visible y el TOC se vuelve a cargar.
 - Respaldo exacto del script: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
 - Alcance autorizado: añadir una prueba Playwright específica; no modificar HTML/CSS/JS productivo. El workflow qa-visual-manual.yml se activa con push del script.
+
+
+### MAN-CP-MAN-UX-NAV-INDEX-001-IMPLEMENTED
+- Fecha: 2026-12-03. HEAD base de implementación: f0e9934efeb48b636ecbe107da0e12aa30be9844.
+- Se añade únicamente una prueba Playwright desktop en scripts/qa/navigation-manual.cjs; la aserción verifica retorno desde M1 al índice, sidebar visible, TOC 10 grupos/enlaces, sin overflow y sin errores JS.
+- Respaldo exacto del script anterior: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+- Código productivo sin cambios; workflow automático pendiente de ejecución.

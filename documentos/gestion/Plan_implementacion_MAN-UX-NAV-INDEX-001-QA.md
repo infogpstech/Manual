@@ -24,3 +24,10 @@ Añadir únicamente una aserción Playwright en scripts/qa/navigation-manual.cjs
 
 ## Aceptación
 Sidebar visible tras volver desde M1 en escritorio; TOC cargado; no hay errores JS; todas las pruebas previas continúan PASS.
+
+
+## Implementación de prueba — MAN-UX-NAV-INDEX-001 — 2026-12-03
+- Se modifica exclusivamente scripts/qa/navigation-manual.cjs para añadir navegación desde el TOC a M1 en viewport 1366, retorno a index.html y comprobación del sidebar visible, TOC 10 grupos, enlaces, ausencia de overflow y errores JS.
+- No se modifica HTML, CSS ni JavaScript productivo.
+- Respaldo exacto previo: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+- El workflow qa-visual-manual.yml se activa por push del script; resultado pendiente.

@@ -324,3 +324,5 @@
 - Respaldo exacto de scripts/qa/navigation-manual.cjs: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
 - Plan: añadir solo el caso Playwright desktop, conservar todas las pruebas existentes y ejecutar el workflow por push.
 - No modificar código productivo ni main.
+
+| 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_21.md, Plan_implementacion_MAN-UX-NAV-INDEX-001-QA.md, Auditoría.md, checkpoint.md | MAN-UX-NAV-INDEX-001 | Se agrega test Playwright de retorno desktop a index.html; se valida sidebar visible y TOC cargado; sin cambios productivos. |

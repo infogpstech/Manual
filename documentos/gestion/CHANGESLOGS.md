@@ -1606,3 +1606,8 @@
 | 2026-12-03 | documentos/gestion/Tareas_activas_7.md, Tareas_activas_20.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md, Consolidacion_prioridades_UX.md, Plan_implementacion_MAN-UX-IMG-FLOW-003.md y Tareas_activas_21.md | MAN-UX-IMG-FLOW-003 / MAN-UX-STRUCTURE-004 / MAN-UX-NUMBERING-001 / MAN-UX-SIDEBAR-INTRO-001 | Revisión de 120 contextos de imagen y QA navegación 105/105; se cierran cuatro tareas sin cambios productivos. Se prepara test explícito de retorno desktop para MAN-UX-NAV-INDEX-001. |
 
 | 2026-12-03 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas_21.md, Plan_implementacion_MAN-UX-NAV-INDEX-001-QA.md, Auditoría.md, checkpoint.md | MAN-UX-NAV-INDEX-001 | Se inicia prueba específica de retorno al índice en escritorio; respaldo del script registrado; sin cambios productivos. |
+
+
+## MAN-UX-NAV-INDEX-001 — prueba desktop implementada
+- El script de navegación incluye ahora un recorrido a 1366 px desde el TOC a M1 y de regreso al índice, con aserciones de sidebar, TOC, enlaces, overflow y errores JS.
+- La ejecución queda pendiente del workflow activado por push; no hay cambios de interfaz productiva.

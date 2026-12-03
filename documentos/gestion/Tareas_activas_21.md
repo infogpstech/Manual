@@ -21,3 +21,9 @@ Rama base protegida: main (NO MODIFICAR).
 - MAN-UX-RECEPTION-012: lector de pantalla pendiente; QA responsive/teclado ya PASS.
 - M7: comprobar reproducción de cuatro iframes externos después del despliegue.
 - MAN-UX-SAFETY-011/P0: espera documentación OEM/aprobación técnica; no bloquea trabajo de navegación.
+
+
+### MAN-UX-NAV-INDEX-001 — prueba desktop implementada
+- Se añade un caso Playwright que abre M1 desde el TOC a 1366 px, vuelve al índice y comprueba sidebar visible, TOC 10 grupos, enlaces y ausencia de overflow/errores JS.
+- Respaldo exacto previo: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
+- Estado: test implementado; workflow Chromium automático pendiente.
