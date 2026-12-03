@@ -472,3 +472,9 @@
 - La ejecución 47220635818 generó y dejó staged `modulos/modulo4.html` y los dos WebP, pero no los publicó por una condición invertida al evaluar `git diff --cached --quiet`.
 - El script imprimió «M4 motocicletas ya integrado» cuando sí existían cambios staged. Se corrige para hacer commit cuando `git diff --cached --quiet` devuelve código distinto de cero.
 - Fix incluido en el mismo commit que dispara el siguiente run. Verificar que se publique M4 y sus medios antes de cerrar.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-PARTE-IV-MOTO — serialización de workflow
+- El run 47220980633 falló al publicar M12 porque el run 47220635818 había avanzado la rama con el commit `082855327f7088604b54dc154672fae24622c9dd` (`Update modulo11.html`).
+- La causa es concurrencia entre ejecuciones del workflow de extracción, no un conflicto de contenido. Se agrega grupo `concurrency` por rama con cancelación de ejecución anterior para impedir dos extractores escribiendo al mismo tiempo.
+- El integrador M4 ya corrige el staging y la condición de commit. Se repetirá desde el HEAD actual y se verificará el árbol remoto.

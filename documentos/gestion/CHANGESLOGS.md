@@ -1997,3 +1997,6 @@
 
 
 | 2026-12-03 | scripts/integrar_parte_iv_motocicletas.py, .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se corrige condición invertida de git diff que impedía publicar M4 y dos medios pese a estar staged; nuevo run pendiente. |
+
+
+| 2026-12-03 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se agrega control de concurrencia por rama para evitar conflictos de push entre integradores M11/M12/M4. |

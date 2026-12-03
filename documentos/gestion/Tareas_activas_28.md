@@ -222,3 +222,9 @@ Fecha: 2026-12-03.
 - El run 47220635818 generó y staged M4 y dos imágenes, pero la condición del commit estaba invertida y no publicó los cambios.
 - Se corrige la lógica: código 0 = sin cambios; código distinto de 0 = commit/push.
 - Pendiente: repetir workflow y comprobar M4 + dos WebP + auditoría en GitHub.
+
+
+### MAN-WORD-MIGRATION-002 — parte IV, control de concurrencia
+- Se identifica carrera entre dos ejecuciones de extracción: 47220635818 publicó M11 mientras 47220980633 intentaba publicar M12.
+- Se añade `concurrency` por rama a `extraccion-fuentes.yml` para serializar integraciones y evitar rechazos no fast-forward.
+- Integrador M4 con `git add -f` y condición de commit corregida; publicación pendiente.
