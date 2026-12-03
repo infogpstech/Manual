@@ -242,7 +242,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 
 /* MAN-UX116 — escala específica para el testigo EPC */
-.img-container.img-testigo-epc img{width:auto;height:auto;max-width:min(100%,112px);max-height:46px;object-fit:contain}
+.img-container.img-testigo-epc img{width:auto;height:auto;max-width:min(100%,72px);max-height:30px;object-fit:contain}
 .img-container.img-testigo-epc p{margin:8px 0 0;font-size:.84rem;line-height:1.45}
 
 
