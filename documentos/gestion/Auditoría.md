@@ -4523,3 +4523,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Comparación inversa exacta en los tres archivos. M9 solo añade clase a la lista; CSS añade una regla aislada; mockup sustituye clase/estilo anterior. Los cinco pasos, texto y orden permanecen idénticos.
 - Pruebas: 5 li en producción y mockup; 0 IDs duplicados; CSS braces balance 0; clase definida una vez; viewport y media query presentes. No se añaden imágenes ni rutas.
 - Code Review estático: 0 blocking / 0 non-blocking. Sin cambios en contenido técnico, procedimientos OEM, módulos vecinos o assets. QA navegador real pendiente.
+
+
+### MAN-UX-IMG-GAPS-001 — flujo inicial de diagnóstico M8, Code Review y pruebas (2026-12-02)
+- Respaldos: M8 `d25710dd172932ac0b31ee4191dd6be1df4e9213`; CSS previo a M8 `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup M8 `86ef1022f7badb0a61bc1e652e52a705092c52d8`.
+- Resultados: M8 `54c5362e63116ecd9832e91fe6930c6042e52c7b`; CSS `3ec0df0f1906f71b9dfeb8f7ac33a737acdb4916`; mockup `3a90a0c2bc580c8eb4ddbc8700e68853005e9623`.
+- Comparación inversa exacta: M8 añade solo clase a la lista inicial; CSS amplía las tres reglas existentes para compartir estilo entre M8/M9; mockup reemplaza lista resumida de cinco pasos por los seis pasos exactos de producción y aplica estilo. El resto del mockup y la lista de reclamos permanecen intactos.
+- Pruebas: 6 pasos en producción y mockup; 0 IDs duplicados; div balance M8 0; CSS braces balance 0; viewport y media query móvil presentes. Code Review estático: 0 blocking / 0 non-blocking.
+- Sin cambios en tabla de fallas, reclamos, contenido técnico, relés, conexiones o assets. QA navegador real pendiente.
