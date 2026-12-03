@@ -173,3 +173,8 @@ Fecha: 2026-12-03.
 - Se incorpora prevención explícita de lesiones por deslizamiento de la hoja: mantener la mano que sujeta el cable fuera de la trayectoria de corte.
 - Fuente: Manual Borrador parte II, bloque «Navaja o cutter».
 - Respaldo: blob `c4a2070172712985a973afc4d4cbbbc4f37ba214`. Commit: `ad3566478ab136d4f049b8617f196b9d9f05b78b`.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, criterio de crimpeado
+- Se completa el criterio de selección de la cavidad: calibre del cable, tamaño del terminal y tipo de conector.
+- Fuente: Manual Borrador parte II, bloque «Remachadora». Respaldo previo M5: blob `cd8b5f6979be2b1c30c09e7a17010226563938d7`.

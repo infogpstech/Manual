@@ -424,3 +424,8 @@
 ## MAN-CP-MAN-WORD-MIGRATION-002-2D-7 — seguridad con cúter
 - Se añadió la advertencia de mantener la mano que sujeta el cable fuera de la trayectoria de corte para prevenir lesiones en manos/dedos por deslizamiento de la hoja.
 - Fuente: Manual Borrador parte II, bloque «Navaja o cutter». Respaldo previo M5: blob `c4a2070172712985a973afc4d4cbbbc4f37ba214`. Commit: `ad3566478ab136d4f049b8617f196b9d9f05b78b`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002-2D-8 — criterio de crimpeado
+- Se precisa en M5 que la cavidad de la remachadora se selecciona según calibre del cable, tamaño del terminal y tipo de conector, conforme a parte II.
+- Respaldo previo M5: blob `cd8b5f6979be2b1c30c09e7a17010226563938d7`. La actualización se integra junto con checkpoint, tareas y changelog.

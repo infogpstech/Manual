@@ -1961,3 +1961,6 @@
 
 
 | 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se añade la advertencia para evitar lesiones por deslizamiento del cúter durante el corte. QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / lote 2D | Se completa el criterio de selección de cavidad de la remachadora por calibre, tamaño del terminal y tipo de conector. |
