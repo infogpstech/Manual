@@ -1,11 +1,5 @@
 
 
-### MAN-CP-MAN-UX110-111-QA-TRIAGE
-- Run 47021246910: 63 ejecuciones, 3 fallos M3 (EPC contado como estándar; max-width móvil distinto para procedimiento/formulario).
-- Capturas M3 móvil y escritorio inspeccionadas: las imágenes están asociadas a sus pasos; EPC está visualmente reducido; sin overflow observado.
-- Ajustes: EPC añadido a excepciones de tamaño estándar; reglas compartidas de procedimiento/formulario aplican límites idénticos en móvil y escritorio.
-- Repetir suite completa antes de cerrar.
-
 ### MAN-CP-MAN-UX112-113-COMPLETE
 - Fecha: 2026-12-03. HEAD validado: `3ca871c1249e4598f36933057c67a7ce13ccb30c`.
 - Run 47021804830 SUCCESS: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
@@ -227,3 +221,12 @@
 - Comparación contra respaldo y revisión estática preliminar: PASS; el conteo relativo de etiquetas no cambia y los IDs siguen siendo únicos. El archivo base ya tenía una diferencia preexistente en etiquetas p.
 - QA Chromium responsive, navegación/teclado, axe-core e inspección de artefactos: PENDIENTE.
 - Próximo: revisar workflow disparado por este commit, corregir hallazgos y continuar clasificación de Parte VII/VI.
+
+### MAN-CP-MAN-UX115-M4-MONITORING-QA-COMPLETE
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de implementación: ab23ecb963c200378f8d7c63675ff18cd43097ed.
+- MAN-UX115-M4-MONITORING-01 completada en M4 4.4.6.
+- Workflow 47096601308 SUCCESS: responsive 63/63, navegación/teclado 105/105, axe 22 escaneos/0 violaciones; M4 sin incomplete en 390/1366. Pages run 47096599254 SUCCESS.
+- Capturas M4 móvil/escritorio inspeccionadas sin overflow.
+- Reporte axe global REVIEW por iframe cross-origin M7 y un incomplete M10 móvil; lector de pantalla y Beta no ejecutados.
+- MAN-UX115 global sigue EN CURSO. Siguiente: cotejar Parte VII 57–134, luego candidatos restantes VI/VII y otras partes.

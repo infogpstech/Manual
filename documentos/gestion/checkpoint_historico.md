@@ -5239,3 +5239,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Respaldos: navigation.js `f640dcc5d44ecdd8afb43e557f358ddec1c87acd`; CSS `2ae8d12962b20dfe66cb7e50fab742498eddba49`; QA `feb98bb0a972278659bde7c4f08a9b6bd8a0323b`.
 - MAN-UX113 implementada en `navigation.js`: barra dentro de `main`, labels «Anterior», «Volver al inicio», «Siguiente»; M1/M10 ocultan dirección no aplicable. Se eliminan bloques antiguos duplicados.
 - QA valida 10 módulos y navegación M5→M6→M5. Resultado de workflow pendiente.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX110-111-QA-TRIAGE
+- Run 47021246910: 63 ejecuciones, 3 fallos M3 (EPC contado como estándar; max-width móvil distinto para procedimiento/formulario).
+- Capturas M3 móvil y escritorio inspeccionadas: las imágenes están asociadas a sus pasos; EPC está visualmente reducido; sin overflow observado.
+- Ajustes: EPC añadido a excepciones de tamaño estándar; reglas compartidas de procedimiento/formulario aplican límites idénticos en móvil y escritorio.
+- Repetir suite completa antes de cerrar.

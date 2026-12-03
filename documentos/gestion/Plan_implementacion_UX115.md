@@ -180,3 +180,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Se conserva la distinción entre pruebas manuales (4.4.1) y validación desde monitoreo. Las funciones remotas se limitan a procedimientos autorizados y validados; no se incluyen métodos de corte ni secuencias de inmovilización.
 - Respaldo: ff493182d81487365f6f6826bff366ae4ea37e48. Comparación estática acotada y revisión estructural preliminar PASS.
 - Pendiente: QA Chromium responsive, navegación/teclado, axe-core e inspección de artefactos.
+
+
+### Validación final — MAN-UX115-M4-MONITORING-01
+- Run 47096601308 SUCCESS: Chromium responsive 63/63; navegación/teclado 105/105; axe-core 22 escaneos con 0 violaciones. M4 no presenta incomplete en 390/1366 px.
+- Pages build/deploy 47096599254 SUCCESS.
+- Capturas M4 productivo 390/1366 inspeccionadas; sin overflow observado.
+- Tarea atómica cerrada. La revisión global de accesibilidad permanece REVIEW por incomplete ajenos al cambio (iframes M7 y M10 móvil) y no sustituye lector de pantalla ni Beta.

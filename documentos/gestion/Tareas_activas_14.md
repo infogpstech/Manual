@@ -79,3 +79,13 @@
 - No se duplicaron las pruebas manuales 4.4.1 ni los datos ya registrados en M3. No se impusieron aplicaciones de mensajería ni se añadieron instrucciones de micrófono, pinouts o comandos específicos.
 - Revisión estática y comparación contra respaldo: PASS preliminar; QA Chromium/axe pendiente.
 - Próximo: ejecutar workflow completo, revisar capturas y corregir cualquier regresión confirmada.
+
+
+### Cierre MAN-UX115-M4-MONITORING-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit de implementación: ab23ecb963c200378f8d7c63675ff18cd43097ed.
+- QA run 47096601308 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe-core 22 escaneos, 0 violaciones; M4 sin incomplete en 390/1366.
+- Pages build/deploy run 47096599254 SUCCESS.
+- Capturas M4 móvil y escritorio inspeccionadas sin overflow observado.
+- Limitación global: axe conserva REVIEW por iframe YouTube cross-origin en M7 y un incomplete M10 móvil; lector de pantalla y pruebas Beta real no ejecutados. No declarar WCAG integral ni Beta.
+- MAN-UX115 continúa abierta. Siguiente: completar cotejo de Parte VII 57–134 y continuar revisión de Partes VI/VII pendientes.

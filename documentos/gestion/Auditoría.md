@@ -5042,3 +5042,13 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Comparación contra respaldo ff493182d81487365f6f6826bff366ae4ea37e48: inserción localizada en sección 4.4; no se modifica el resto del archivo.
 - Revisión estática: encabezado único; sin cambios en el balance relativo de etiquetas; IDs únicos. El archivo base ya presentaba una etiqueta p sin cierre en el conteo estático simple; la inserción añade dos párrafos correctamente balanceados y no agrava la diferencia. Sin hallazgos blocking nuevos en revisión estática.
 - QA Chromium/axe pendiente; no cerrar la tarea hasta obtener el workflow y revisar sus artefactos.
+
+
+### MAN-UX115-M4-MONITORING-01 — QA y cierre de la tarea atómica
+- Commit probado: ab23ecb963c200378f8d7c63675ff18cd43097ed.
+- Workflow QA visual run 47096601308: SUCCESS. Responsive Chromium 63/63 PASS, sin overflow, imágenes rotas, alt ausentes ni incidencias reportadas; M4 productivo comprobado a 390 y 1366 px.
+- Navegación/teclado: 105/105 PASS; deep links M1–M10, controles anterior/siguiente y buscador verificados. Artefacto 15712749749.
+- axe-core: 22 escaneos (11 páginas × 2 viewports), 0 violaciones, 0 críticas/serias/moderadas/menores. M4 390/1366 sin incomplete. Reporte global REVIEW por un iframe cross-origin en M7 a ambos anchos y un elemento incomplete M10 a 390 px; se conservan como pendientes manuales, no atribuibles al cambio M4. Artefacto 15713950933.
+- Inspección visual: capturas M4 móvil y escritorio revisadas; la subsección 4.4.6 se integra al flujo de calidad sin overflow observado.
+- Pages build/deploy run 47096599254: SUCCESS.
+- Resultado: MAN-UX115-M4-MONITORING-01 COMPLETADA. MAN-UX115 global permanece EN CURSO.
