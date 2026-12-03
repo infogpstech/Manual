@@ -19,6 +19,8 @@ document.addEventListener("DOMContentLoaded", () => {
     image.addEventListener("error", () => resolve(null), { once: true });
   });
 
+  let sequenceNumber = 0;
+
   parents.forEach(async parent => {
     const children = Array.from(parent.children);
     let index = 0;
@@ -39,7 +41,27 @@ document.addEventListener("DOMContentLoaded", () => {
         const sequence = document.createElement("div");
         sequence.className = "image-sequence";
         sequence.setAttribute("role", "region");
-        sequence.setAttribute("aria-label", "Grupo de imágenes relacionadas");
+        const panel = parent.closest(".panel");
+        const accordion = panel?.previousElementSibling?.classList.contains("accordion")
+          ? panel.previousElementSibling
+          : null;
+        let previous = group[0].previousElementSibling;
+        let precedingHeading = null;
+        while (previous) {
+          if (/^H[1-4]$/.test(previous.tagName)) {
+            precedingHeading = previous;
+            break;
+          }
+          previous = previous.previousElementSibling;
+        }
+        const sectionHeading = parent.closest("section")?.querySelector("h2, h3, h4");
+        const moduleHeading = document.querySelector("header h1");
+        const contextTitle = (accordion?.textContent || precedingHeading?.textContent ||
+          sectionHeading?.textContent || moduleHeading?.textContent || "Contenido del módulo")
+          .replace(/\\s+/g, " ")
+          .trim();
+        sequenceNumber += 1;
+        sequence.setAttribute("aria-label", `Imágenes relacionadas: ${contextTitle} (grupo ${sequenceNumber})`);
         sequence.tabIndex = 0;
         group[0].before(sequence);
         group.forEach(figure => {

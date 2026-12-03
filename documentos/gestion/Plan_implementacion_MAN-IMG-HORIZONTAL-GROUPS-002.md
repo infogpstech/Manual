@@ -31,3 +31,7 @@ Plan creado; implementación pendiente.
 
 ## Corrección de instrumentación — 2026-12-03
 El cálculo de `.image-sequence` ya existía en la medición productiva, pero su resultado no se exportaba dentro de `metrics`. Se añade `imageSequences` al objeto retornado para que las aserciones responsive puedan ejecutarse. No se cambia código visual ni se rebajan controles. Repetir QA integral y revisar capturas.
+
+
+## Fase adicional — accesibilidad de regiones — 2026-12-03
+La revisión axe detectó nombres repetidos en landmarks de grupos. Se actualiza el organizador para usar `aria-label` contextual único por página y se añade una aserción de unicidad en QA. No cambia la presentación visual ni la agrupación. Ejecutar de nuevo axe, responsive y navegación antes de cierre.

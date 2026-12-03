@@ -44,3 +44,10 @@ Auditoría estática completada; sin cambios productivos. Próximo: implementaci
 - Hallazgo: el bloque productivo ya calculaba `.image-sequence`, pero omitía `imageSequences` al retornar `metrics`; las aserciones consumían una propiedad ausente y disparaban excepciones que se contabilizaban como fallos responsive.
 - Corrección aplicada: incluir `imageSequences` en el objeto retornado por la medición productiva, sin modificar el cálculo ni relajar criterios.
 - Estado: corrección de instrumentación preparada; pendiente ejecutar workflow Chromium, inspeccionar capturas y confirmar navegación, axe y Pages. No declarar PASS antes de resultados verificables.
+
+
+## Hallazgo adicional de accesibilidad — 2026-12-03
+- Run 47166943252: responsive 67/67 PASS y navegación/teclado 115/115 PASS; axe-core reporta 10 violaciones moderadas `landmark-unique`, correspondientes a regiones `.image-sequence` que repetían el mismo `aria-label` genérico en M2, M3, M4, M5 y M7 (móvil y escritorio).
+- No se detectaron hallazgos críticos o serios. Axe marcó además algunos casos `color-contrast` como incomplete por superposición parcial; deben revisarse manualmente, sin asumir que son violaciones confirmadas.
+- Corrección: construir etiquetas accesibles con el título contextual del acordeón/encabezado y un consecutivo único por página; ampliar QA para verificar unicidad. El cálculo de layout, orden DOM, CSS y dimensiones permanecen sin cambios.
+- Estado: corrección implementada en código y pendiente de repetir axe/Chromium/Pages.
