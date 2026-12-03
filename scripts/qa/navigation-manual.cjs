@@ -75,7 +75,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await desktopReturnPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
   const desktopBefore=await desktopReturnPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),rect=sidebar?.getBoundingClientRect(),style=sidebar?getComputedStyle(sidebar):null,toc=document.querySelector('#manual-toc');return {display:style?.display||'',visibility:style?.visibility||'',ariaHidden:sidebar?.getAttribute('aria-hidden'),width:Math.round(rect?.width||0),groups:toc?.querySelectorAll('.toc-group').length||0,links:toc?.querySelectorAll('a[href]').length||0,busy:toc?.getAttribute('aria-busy')};});
   const sidebarInitiallyVisible=desktopBefore.display!=='none'&&desktopBefore.visibility!=='hidden'&&desktopBefore.width>0&&desktopBefore.ariaHidden!=='true';
-  record('Sidebar visible en índice desktop inicial',sidebarInitiallyVisible&&desktopBefore.groups===10&&desktopBefore.links>=10&&desktopBefore.busy==='false',JSON.stringify(desktopBefore));
+  record('Sidebar visible en índice desktop inicial',sidebarInitiallyVisible&&desktopBefore.groups===11&&desktopBefore.links>=10&&desktopBefore.busy==='false',JSON.stringify(desktopBefore));
   const desktopModuleLink=desktopReturnPage.locator('#manual-toc a[href*="modulo1.html#"]').first();
   await desktopModuleLink.click();
   await desktopReturnPage.waitForURL('**/modulos/modulo1.html#tema-m1-1',{timeout:15000});
@@ -87,7 +87,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await desktopReturnPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
   const desktopAfter=await desktopReturnPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),rect=sidebar?.getBoundingClientRect(),style=sidebar?getComputedStyle(sidebar):null,toc=document.querySelector('#manual-toc');return {path:location.pathname,display:style?.display||'',visibility:style?.visibility||'',ariaHidden:sidebar?.getAttribute('aria-hidden'),width:Math.round(rect?.width||0),groups:toc?.querySelectorAll('.toc-group').length||0,links:toc?.querySelectorAll('a[href]').length||0,busy:toc?.getAttribute('aria-busy'),pageWidth:document.documentElement.scrollWidth,viewport:innerWidth};});
   const sidebarVisibleAfterReturn=desktopAfter.display!=='none'&&desktopAfter.visibility!=='hidden'&&desktopAfter.width>0&&desktopAfter.ariaHidden!=='true';
-  record('Retorno desktop conserva sidebar y TOC',desktopAfter.path.endsWith('/index.html')&&sidebarVisibleAfterReturn&&desktopAfter.groups===10&&desktopAfter.links>=10&&desktopAfter.busy==='false'&&desktopAfter.pageWidth<=desktopAfter.viewport+1,JSON.stringify(desktopAfter));
+  record('Retorno desktop conserva sidebar y TOC',desktopAfter.path.endsWith('/index.html')&&sidebarVisibleAfterReturn&&desktopAfter.groups===11&&desktopAfter.links>=10&&desktopAfter.busy==='false'&&desktopAfter.pageWidth<=desktopAfter.viewport+1,JSON.stringify(desktopAfter));
   record('Retorno desktop sin excepciones JS',desktopReturnErrors.length===0,desktopReturnErrors.join(' | '));
   await desktopReturnPage.screenshot({path:path.join(OUT,'index-return-desktop-1366.png'),fullPage:true});
   await desktopReturnPage.close();
