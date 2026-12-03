@@ -205,3 +205,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - La imagen de filas de candados identificada en Parte V image13 / VI image9 es una extracción errónea de una figura fuente recortada a un solo icono; no se considera secuencia ni recurso compuesto válido.
 - No importar esa extracción. Los dos PNG individuales lock/unlock ya se utilizan inline en M7; el WebP compuesto fue retirado tras rastreo global sin referencias.
 - Matrices de Parte V y Partes II/III/IV/VI actualizadas. Se conserva el DOCX fuente sin modificar.
+
+
+### UX096-A — MAN-UX-IMG-GAPS-001: flujo M9 implementado (2026-12-02)
+- La lista existente de cinco criterios de factibilidad en M9 se presenta como tarjetas numeradas con clase `.feasibility-flow`.
+- Se conserva `ol/li`, texto y orden; no se duplica contenido ni se crea imagen raster. El CSS es aislado y responsive por diseño de una columna.
+- Mockup M9 actualizado. Comparación inversa exacta, 5 pasos, IDs únicos, CSS balanceado, Code Review estático sin bloqueantes.
+- Pendiente: QA visual real; M1/M8/M10 y figuras restantes siguen sujetos a fuentes, derechos y validación OEM.
