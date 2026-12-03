@@ -51,3 +51,5 @@ Auditoría estática completada; sin cambios productivos. Próximo: implementaci
 - No se detectaron hallazgos críticos o serios. Axe marcó además algunos casos `color-contrast` como incomplete por superposición parcial; deben revisarse manualmente, sin asumir que son violaciones confirmadas.
 - Corrección: construir etiquetas accesibles con el título contextual del acordeón/encabezado y un consecutivo único por página; ampliar QA para verificar unicidad. El cálculo de layout, orden DOM, CSS y dimensiones permanecen sin cambios.
 - Estado: corrección implementada en código y pendiente de repetir axe/Chromium/Pages.
+
+- Revisión de sintaxis: el normalizador del contexto de etiquetas se ajusta para reconocer espacios en blanco mediante `/\s+/g`; verificar en la nueva ejecución.

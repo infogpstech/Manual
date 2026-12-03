@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const moduleHeading = document.querySelector("header h1");
         const contextTitle = (accordion?.textContent || precedingHeading?.textContent ||
           sectionHeading?.textContent || moduleHeading?.textContent || "Contenido del módulo")
-          .replace(/\\s+/g, " ")
+          .replace(/\s+/g, " ")
           .trim();
         sequenceNumber += 1;
         sequence.setAttribute("aria-label", `Imágenes relacionadas: ${contextTitle} (grupo ${sequenceNumber})`);
