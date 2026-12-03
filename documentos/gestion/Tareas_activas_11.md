@@ -38,3 +38,13 @@
 - Se mueve la prueba de navegación desde búsqueda al interior del ciclo de vida del navegador.
 - Refinamiento de búsqueda: se indexan también títulos de módulo y el fragmento se centra alrededor de la primera coincidencia.
 - Se repetirá el workflow completo; no se cierra MAN-UX109 hasta obtener PASS.
+
+
+### MAN-UX109 — QA Chromium y revisión visual (2026-12-02)
+- Run 47013127136 SUCCESS sobre commit e75b2e0bada08a85b56fc9041a2f6643424142a6.
+- Navegación/búsqueda/teclado: 52/52 PASS; incluye normalización sin tildes, sin resultados, foco inicial, ciclo Tab/Shift+Tab, Escape y salto desde portada a M2 con acordeón expandido.
+- Responsive: 63/63 PASS; index y M1–M10 a 390/1366 px, 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS y 0 fallos de recursos locales.
+- axe-core: 22/22 escaneos, 0 violaciones confirmadas; permanecen los incomplete previos de iframes cross-origin M7 y contraste de tabla M10 móvil, ya triageados en MAN-UX106.
+- Pages build/deploy SUCCESS.
+- Captura escritorio index-1366 inspeccionada: buscador visible en la parte superior del sidebar, sin alterar la portada.
+- Se añade una comprobación/captura focal del drawer móvil abierto con resultados para inspeccionar ajuste visual y desbordamiento dentro del panel; repetición pendiente.

@@ -63,3 +63,11 @@ No cerrar hasta cumplir los criterios de aceptación registrados en Tareas_activ
 - Se añade cada título de módulo al índice para que una búsqueda por nombre del módulo también lo encuentre.
 - El fragmento de resultado ahora se centra en torno a la primera coincidencia.
 - Repetir la suite completa tras commit; el responsive y axe-core de la primera ejecución todavía estaban en curso al registrar esta corrección.
+
+
+## Resultados automatizados iniciales — 2026-12-02
+
+- Run 47013127136 SUCCESS: navegación 52/52 PASS; responsive 63 ejecuciones PASS; axe-core 22 escaneos con cero violaciones confirmadas; Pages build/deploy SUCCESS.
+- La búsqueda con `microfono` encuentra tres secciones en M2/M4 sin exigir tilde; el deep link desde portada abre el acordeón de M2. Estado sin resultados, foco inicial, Tab/Shift+Tab y Escape aprobados.
+- Screenshot desktop `index-1366.png` inspeccionado: buscador en la primera posición del panel, ancho correcto y sin afectar la portada.
+- Se amplía QA con screenshot/medición focal del drawer móvil abierto y resultados para confirmar límites internos, visibilidad y ausencia de overflow; repetir workflow.

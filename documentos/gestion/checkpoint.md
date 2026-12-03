@@ -2890,3 +2890,10 @@
 - Run 47012765030: navegación falló por harness, al crear searchPage después de cerrar Chromium; no es defecto de producto confirmado.
 - Se mueve la prueba de búsqueda dentro del try y antes del finally. Se añaden resultados por título de módulo y fragmento centrado en coincidencia.
 - Próximo: repetir workflow completo; revisar navegación, responsive y axe-core.
+
+
+### MAN-CP-MAN-UX109-QA-INITIAL-PASS
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: e75b2e0bada08a85b56fc9041a2f6643424142a6.
+- Run 47013127136: navegación 52/52 PASS; responsive 63/63 PASS; axe-core 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- Búsqueda sin tildes y deep link desde portada a M2 comprobados; acordeón destino expandido.
+- Captura desktop inspeccionada: buscador aparece arriba del panel lateral. Se añade verificación focal del drawer móvil con resultados antes del cierre definitivo.

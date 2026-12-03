@@ -94,6 +94,9 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await searchPage.locator('#manual-nav-toggle').click();
   await searchPage.locator('#manual-search-input').fill('microfono');
   await searchPage.waitForSelector('#manual-search-results a[href*="modulo2.html#"]',{timeout:15000});
+  const searchLayout=await searchPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),input=document.querySelector('#manual-search-input'),results=document.querySelector('#manual-search-results');const a=sidebar.getBoundingClientRect(),b=input.getBoundingClientRect(),c=results.getBoundingClientRect();return {sidebarVisible:getComputedStyle(sidebar).display!=='none',inputVisible:b.width>0&&b.height>0,resultsVisible:c.width>0&&c.height>0,inputWithinSidebar:b.left>=a.left-1&&b.right<=a.right+1,resultsWithinSidebar:c.left>=a.left-1&&c.right<=a.right+1,noPageOverflow:document.documentElement.scrollWidth<=innerWidth+1,noResultsOverflow:results.scrollWidth<=results.clientWidth+1,resultCount:results.querySelectorAll('li').length};});
+  record('Buscador y resultados caben en drawer móvil',searchLayout.sidebarVisible&&searchLayout.inputVisible&&searchLayout.resultsVisible&&searchLayout.inputWithinSidebar&&searchLayout.resultsWithinSidebar&&searchLayout.noPageOverflow&&searchLayout.noResultsOverflow&&searchLayout.resultCount<=8,JSON.stringify(searchLayout));
+  await searchPage.screenshot({path:path.join(OUT,'search-open-390.png')});
   await searchPage.locator('#manual-search-results a[href*="modulo2.html#"]').first().click();
   await searchPage.waitForFunction(()=>location.pathname.endsWith('/modulos/modulo2.html')&&location.hash.startsWith('#tema-m2-'),{timeout:15000});
   await searchPage.waitForFunction(()=>{const b=document.querySelector(location.hash);return !!b&&b.getAttribute('aria-expanded')==='true'&&b.nextElementSibling?.style.display==='block';},{timeout:15000});

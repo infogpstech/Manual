@@ -4763,3 +4763,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Causa raíz: orden incorrecto del script de prueba; no se atribuye a la aplicación.
 - Corrección: mover la prueba de navegación por búsqueda antes del cierre del navegador. Se aprovecha para indexar el título de cada módulo y centrar el fragmento en la coincidencia.
 - Responsive y axe-core aún estaban ejecutándose en el momento de la revisión; resultado pendiente.
+
+
+### MAN-UX109 — resultados Chromium run 47013127136
+- Navegación/búsqueda/teclado 52/52 PASS. Búsqueda sin tildes devuelve tres resultados en M2/M4; deep link desde portada llega a M2 y expande acordeón.
+- Responsive 63/63 PASS: cero incidencias automatizadas en páginas productivas/mockups de la matriz.
+- axe-core: 0 violaciones confirmadas; M7 frame-tested y M10 color-contrast incomplete siguen como limitaciones de revisión previa, no hallazgos nuevos de búsqueda.
+- Pages build/deploy SUCCESS.
+- Captura desktop `index-1366.png` inspeccionada y buscador correctamente situado. Pendiente screenshot focal del drawer móvil con resultados.
