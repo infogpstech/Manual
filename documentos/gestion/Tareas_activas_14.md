@@ -1,0 +1,36 @@
+# Tareas activas — continuación 14
+
+## MAN-UX115 — Revisión humana Word→HTML (continuación)
+- Estado: EN CURSO.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de referencia: `3346983a6d0433f1c05d8eb3bbc7dcee03034521`.
+- Evidencia: workflow `47031072302`, artefacto `15683977547`, TSV de 1,649 bloques.
+- Objetivo: completar la clasificación humana de los candidatos de Partes VI/VII sin importar automáticamente coincidencias heurísticas.
+
+### Requisitos y decisiones acumuladas
+- Cumplir `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`; preservar los procesos del manual por encima de explicaciones.
+- No añadir términos/obligaciones legales no solicitados.
+- Micrófono: coordinación exclusivamente con el titular/contratante indicado; no comunicar el servicio a terceros ajenos al contrato.
+- Batería: respetar la recomendación de no desconectarla; no indicar que el técnico conduzca para apagar testigos. El ejemplo Honda no se generaliza.
+- No incorporar pinouts, colores, compatibilidades, métodos de corte ni procedimientos específicos sin ficha OEM exacta y validación.
+
+### Avance de esta continuación (2026-12-03)
+- Parte VI, bloques 21–44: métodos de corte y restricciones por modelo BLOQUEADOS sin documentación OEM.
+- Parte VI, bloques 45–52: solapamiento con M4; no duplicar recomendaciones de empalme.
+- Parte VI, bloques 54–101: alimentación/ignición con cobertura general en M4; puntos, calibres y comportamientos por variante requieren evidencia.
+- Parte VI, bloques 67 y 107–109: manipulación genérica de sensores/pestillos BLOQUEADA.
+- Parte VI, bloques 102–129: señales de apertura de seguros BLOQUEADAS sin diagrama/procedimiento OEM exacto.
+- Parte VI, bloques 130–134: afirmaciones de antenas GV310LAU/GV300W pendientes de fichas oficiales.
+- Parte VII, bloques 21–56: pinouts de parlante, buzzer y sensores BLOQUEADOS hasta validar equipo/periférico exacto.
+- Parte VII, bloques 57–366: requisitos generales con solapamiento M4/M5; revisar solo criterios concretos no cubiertos.
+- Parte VII, bloques 368–486: cotejo granular pendiente con M6 para desinstalación/reactivación.
+- Parte VII, bloques 487–660: cotejo pendiente con M5/M7/M8 para diagnóstico y fallas; mantener bloqueado MAN-UX-SAFETY-011.
+- No se modificó HTML productivo.
+
+### Próximos pasos
+1. Completar cotejo bloque a bloque de Parte VII 368–660 con M6/M7/M8.
+2. Revisar 57–366 para identificar omisiones puntuales sin duplicar procedimientos.
+3. Revisar los bloques restantes de Parte VI y VII; cada candidato debe tener decisión y justificación.
+4. Solo después de cerrar auditoría, definir tareas atómicas de implementación con respaldo exacto, diff, Code Review y QA.
+5. Mantener MAN-UX115 abierta hasta completar clasificación y pruebas.
+
