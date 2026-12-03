@@ -484,3 +484,8 @@
 - Run 47221419910 falló en el integrador ST-907 porque el bloque PDF ya había sido sustituido en un run anterior y el script no reconocía de forma robusta las imágenes estáticas existentes.
 - Se corrige el integrador: reconoce las imágenes WebP esperadas y permite continuar cuando ya no hay visor/enlace PDF. La comprobación final sigue bloqueando cualquier referencia PDF restante.
 - El siguiente run podrá continuar a M12 y M4 motocicletas sin detenerse por el estado ya migrado de M11.
+
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — rerun con trigger de workflow
+- El integrador ST-907 fue corregido en `05f50c832c8b920043f042c5894951b5b9c4579d`, pero el push no generó ejecución de extracción por el filtro de rutas de la definición vigente en el default branch.
+- Se modifica el propio workflow para disparar la extracción y validar M11 idempotente, M12 y M4 motocicletas desde el HEAD actual.

@@ -234,3 +234,8 @@ Fecha: 2026-12-03.
 - Run 47221419910: M11 ya no contenía el bloque PDF, pero el script esperaba la coincidencia exacta de la figura y falló.
 - Se corrige el script para reconocer las imágenes estáticas ya integradas y continuar si no quedan visores ni enlaces PDF.
 - Pendiente: rerun completo y QA final.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — rerun final
+- Fix idempotente ST907: `05f50c832c8b920043f042c5894951b5b9c4579d`.
+- Se fuerza trigger actualizando `.github/workflows/extraccion-fuentes.yml`; el siguiente run debe continuar a M12 y M4.
