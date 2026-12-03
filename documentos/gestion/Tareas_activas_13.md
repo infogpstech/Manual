@@ -73,3 +73,12 @@ Continuación de `Tareas_activas_12.md`; no sustituye ni elimina los registros a
 - Bloque 18 describe el parlante como comunicación de voz entre operador y conductor. No asumir audio bidireccional: mantener la descripción actual de M2 y exigir verificación funcional por modelo/servicio antes de afirmar capacidades.
 - Bloque 828 recomienda esperar 24–48 horas con la batería desconectada para diagnosticarla. BLOQUEADO: contradice el proceso/recomendación del manual de no desconectar la batería. Aplicar MAN-PROCESS-FIDELITY-001; el ejemplo Honda no autoriza conducir el vehículo ni cambiar el proceso.
 - No se modifica contenido productivo. Continúa la clasificación detallada de candidatos de Parte VI/VII y su cotejo con M2/M4/M6/M7/M8/M10.
+
+### MAN-UX115 — auditoría de candidatos de batería en Parte VII
+- Se amplió el filtro de Parte VII a los bloques 662–855 y 894, relativos a descarga de batería, consumo parasitario, comparación GPS conectado/desconectado y pruebas de batería.
+- Bloque 828: prueba de 24–48 h con batería desconectada; BLOQUEADO por contradecir el proceso del manual.
+- Bloques 830–855: procedimiento de consumo parasitario y valores de referencia. No importar como procedimiento universal: faltan límites OEM por vehículo, herramientas/resolución y condiciones de prueba específicas. El plan previo ya los mantenía bloqueados hasta contar con procedimiento OEM/experto.
+- Bloques 747–789 y 894: comparación con GPS conectado/desconectado. No equivale a desconectar la batería; solo puede considerarse bajo procedimiento autorizado para el vehículo y el dispositivo. No importar en bloque ni convertirlo en método universal.
+- Contraste actual: M4, línea 256, recomienda utilizar un método de conexión que no requiera desconectar la terminal de batería o chasis. M8 mantiene advertencia contra pruebas genéricas de desconexión de batería y mediciones no autorizadas. No se detecta contradicción en estos pasajes actuales.
+- Se mantiene la norma: no sugerir desconexión de batería. El ejemplo Honda no se generaliza y no autoriza al técnico a conducir.
+- Sin cambios productivos; revisión MAN-UX115 sigue abierta.
