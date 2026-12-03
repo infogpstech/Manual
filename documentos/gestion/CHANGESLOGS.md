@@ -1560,3 +1560,5 @@
 | 2026-12-03 | modulos/modulo8.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-M8-POWER-01 | QA completo: responsive 63/63, navegación 105/105, axe 22/0; M8 sin incomplete; Pages SUCCESS. Se inicia revisión de causas alternativas de descarga de batería. |
 
 | 2026-12-03 | modulos/modulo8.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-M8-BATTERY-CAUSES-01 | Se añade un resumen de causas alternativas de descarga de batería en M8 8.3, sin mediciones ni intervención eléctrica. QA pendiente. |
+
+| 2026-12-03 | modulos/modulo8.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_14.md, documentos/gestion/Plan_implementacion_UX115.md, documentos/gestion/checkpoint.md | MAN-UX115-M8-BATTERY-CAUSES-01 | QA completo: responsive 63/63, navegación 105/105, axe 22/0; M8 sin incomplete; Pages SUCCESS. Se completa clasificación humana de Partes VI/VII y se documenta Beta pendiente/bloqueos OEM/P0. |

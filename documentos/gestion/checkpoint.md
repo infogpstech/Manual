@@ -1,14 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-HUMAN-REVIEW-START
-- Fecha: 2026-12-02. Rama: `redesign/manual-ux-2026-11-30`. HEAD de inicio: `ab3060440209e3b320ce9d172728fbef0d5bf27e`; tree: `58698845d8ed6c0f599122596c19f3b698deeae3`.
-- Estado Git verificado: la rama está 1,695 commits ahead y 4 behind `main`, con historial divergente; merge-base `da34f3ba9d74379eb037f2c60972ab6edcc26551`. No modificar, mergear ni rebasar `main`.
-- Se descargó el artifact `15683977547` del run `47031072302`; el informe compara 1,649 bloques. Totales corregidos: 79 exactos, 327 probables, 464 paráfrasis, 779 posibles omisiones heurísticas.
-- Revisión contextual inicial: Parte III (153 bloques), VI (121) y VII (816) cotejadas con M2/M3/M4/M7/M10. Se identifican correcciones técnicas candidatas en M3, restricción de procedimientos de bloqueo sin evidencia OEM y bloqueo editorial de instrucciones de ocultamiento/secreto de micrófono.
-- Candidatos pendientes de clasificación exhaustiva: 97 Parte III, 106 Parte VI, 665 Parte VII. No se modificó código productivo.
-- Documentos de esta fase: `Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md`, `Plan_revision_MAN-UX115.md`, actualización de `Tareas_activas_12.md`.
-- Próximo: completar Parte III, validar fuentes técnicas/privacidad y definir correcciones acotadas con blob SHA de respaldo.
-
 ### MAN-CP-MAN-UX115-PART-III-VOLTAGE-FIX
 - Fecha: 2026-12-02. HEAD de inicio: `90274fda1d2fbc2df1a7e6814274853e836ea97d`; tree: `aba7fff6a668cace3396b2d98166be21bffa9e6a`.
 - Respaldo exacto de `modulos/modulo3.html`: blob SHA `19502593825e9f8c19fb80f87420b222a3d66760`.
@@ -258,3 +249,15 @@
 - No se añadieron métodos de medición, valores, procedimientos de alternador, pinza, multímetro, desconexión de batería ni comparación GPS conectado/desconectado.
 - Code Review estático preliminar PASS; QA Chromium responsive, navegación/teclado, axe-core y Pages pendientes.
 - Próximo: ejecutar workflow y revisar artefactos.
+
+### MAN-CP-MAN-UX115-CLASSIFICATION-COMPLETE
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD antes del cierre documental: cc07c1cffa99626feba71e2dae1728f53d580516.
+- Clasificación humana Parte VI 1–142 y Parte VII 1–924: COMPLETADA.
+- Mejoras seguras implementadas: M4 4.4.6; M2 2.3.5–2.3.6; M4 4.1; M6 6.6; M8 8.2.1 y 8.3.
+- QA final del commit cc07c1c: run 47099955964 SUCCESS (responsive 63/63, navegación 105/105, axe 22 escaneos/0 violaciones); M8 sin incomplete en 390/1366. Pages run 47099954584 SUCCESS.
+- Los cinco commits productivos pasaron workflows Chromium, navegación/teclado, axe y Pages.
+- axe global REVIEW por iframe M7 y un incomplete M10 móvil; lector de pantalla y Beta real no ejecutados.
+- No existe lista de pruebas Beta en el repositorio. README.md no existe; README.txt fue leído.
+- MAN-UX115: clasificación/implementación segura completadas; Beta manual pendiente. MAN-UX-SAFETY-011 P0 y procedimientos/pinouts/mediciones sin ficha OEM siguen bloqueados.
+- main no modificada. Todos los commits de esta continuación incluyeron checkpoint.md; se mantienen 30 registros recientes y se archiva el más antiguo.

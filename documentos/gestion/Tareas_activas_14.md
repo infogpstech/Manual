@@ -1,7 +1,7 @@
 # Tareas activas — continuación 14
 
 ## MAN-UX115 — Revisión humana Word→HTML (continuación)
-- Estado: EN CURSO.
+- Estado: CLASIFICACIÓN HUMANA Y QA AUTOMATIZADO COMPLETADOS; VALIDACIÓN BETA PENDIENTE.
 - Rama: `redesign/manual-ux-2026-11-30`.
 - HEAD de referencia: `3346983a6d0433f1c05d8eb3bbc7dcee03034521`.
 - Evidencia: workflow `47031072302`, artefacto `15683977547`, TSV de 1,649 bloques.
@@ -22,17 +22,17 @@
 - Parte VI, bloques 102–129: señales de apertura de seguros BLOQUEADAS sin diagrama/procedimiento OEM exacto.
 - Parte VI, bloques 130–134: afirmaciones de antenas GV310LAU/GV300W pendientes de fichas oficiales.
 - Parte VII, bloques 21–56: pinouts de parlante, buzzer y sensores BLOQUEADOS hasta validar equipo/periférico exacto.
-- Parte VII, bloques 57–366: requisitos generales con solapamiento M4/M5; revisar solo criterios concretos no cubiertos.
-- Parte VII, bloques 368–486: cotejo granular pendiente con M6 para desinstalación/reactivación.
-- Parte VII, bloques 487–660: cotejo pendiente con M5/M7/M8 para diagnóstico y fallas; mantener bloqueado MAN-UX-SAFETY-011.
-- No se modificó HTML productivo.
+- Parte VII, bloques 57–366: revisión completada; omisiones seguras de alimentación/periféricos implementadas; demás requisitos cubiertos o bloqueados.
+- Parte VII, bloques 368–486: cotejo completado con M6; omisiones seguras implementadas en 6.6.
+- Parte VII, bloques 487–660: cotejo completado con M5/M7/M8; omisiones seguras implementadas en M8; MAN-UX-SAFETY-011 permanece bloqueada.
+- Al inicio de esta continuación no se había modificado HTML productivo; las implementaciones posteriores quedan registradas abajo.
 
 ### Próximos pasos
-1. Completar cotejo bloque a bloque de Parte VII 368–660 con M6/M7/M8.
-2. Revisar 57–366 para identificar omisiones puntuales sin duplicar procedimientos.
-3. Revisar los bloques restantes de Parte VI y VII; cada candidato debe tener decisión y justificación.
-4. Solo después de cerrar auditoría, definir tareas atómicas de implementación con respaldo exacto, diff, Code Review y QA.
-5. Mantener MAN-UX115 abierta hasta completar clasificación y pruebas.
+1. Cotejo de Parte VII 368–660: COMPLETADO.
+2. Revisión de Parte VII 57–366: COMPLETADA.
+3. Clasificación restante de Partes VI/VII: COMPLETADA.
+4. Implementaciones seguras, respaldos, Code Review y QA: COMPLETADOS.
+5. Pendiente externo: validación Beta con usuarios cuando exista lista/protocolo; mantener bloqueos OEM/P0.
 
 
 ### Implementación atómica MAN-UX115-M6-POSTCHECK-01
@@ -174,3 +174,15 @@
 - Se añadió una explicación breve de causas alternativas y de la necesidad de no atribuir la descarga al GPS sin evidencia.
 - No se añadieron valores, métodos de medición ni intervención eléctrica.
 - Code Review estático preliminar PASS; QA pendiente.
+
+
+## Estado final de MAN-UX115 — 2026-12-03
+- Clasificación humana Parte VI 1–142: COMPLETADA.
+- Clasificación humana Parte VII 1–924: COMPLETADA.
+- Implementaciones seguras realizadas y probadas: M4 4.4.6; M2 2.3.5–2.3.6; M4 4.1; M6 6.6; M8 8.2.1 y 8.3.
+- QA de las cinco implementaciones: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos con 0 violaciones; Pages SUCCESS. Módulos modificados sin incomplete en 390/1366.
+- axe global continúa REVIEW por iframe cross-origin M7 y un incomplete M10 móvil; lector de pantalla no ejecutado.
+- Beta manual: PENDIENTE. No se localizó lista de pruebas Beta ni se ejecutaron pruebas con usuarios.
+- Bloqueos: MAN-UX-SAFETY-011 P0, pinouts/compatibilidades sin fichas OEM, procedimientos de relés/fusibles/corte y mediciones eléctricas universales.
+- Estado: clasificación e implementación segura COMPLETADAS; queda validación Beta externa y resolución de bloqueos con documentación/autoridad correspondiente.
+- Rama de trabajo: redesign/manual-ux-2026-11-30. main no modificada.

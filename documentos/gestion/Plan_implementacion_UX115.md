@@ -263,3 +263,13 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - No se importan métodos de diagnóstico eléctrico, valores de corriente/voltaje ni procesos de desconexión.
 - Respaldo M8: 68a9233af7265ae80a1127e831520446c5fca9df. Code Review estático preliminar PASS.
 - QA Chromium/axe/Pages pendiente.
+
+
+## Estado final de MAN-UX115 — 2026-12-03
+- Clasificación humana de Parte VI 1–142 y Parte VII 1–924: COMPLETADA.
+- Seis mejoras de contenido seguras implementadas en M2/M4/M6/M8 y validadas con Chromium, navegación/teclado, axe-core y Pages.
+- Los cinco commits productivos pasaron QA responsive 63/63, navegación 105/105, axe 22 escaneos/0 violaciones y Pages SUCCESS.
+- Los módulos modificados no presentan overflow ni incomplete en 390/1366 px. El reporte axe global queda REVIEW por un iframe M7 y un incomplete M10 móvil, sin violaciones axe.
+- Beta manual: PENDIENTE. No existe una lista de pruebas Beta en el repositorio y no se ejecutaron pruebas con usuarios.
+- Bloqueos: MAN-UX-SAFETY-011 P0 y procedimientos/modelos eléctricos sin documentación OEM exacta. No desbloquear sin evidencia y autorización.
+- No se modificó main. Checkpoint conservado con 30 registros recientes y archivo histórico actualizado.

@@ -5157,3 +5157,21 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Comparación contra respaldo M8 68a9233af7265ae80a1127e831520446c5fca9df: inserción de un único párrafo en 8.3; no se modifican listas, tablas ni advertencias.
 - Code Review estático: IDs únicos; sin instrucciones de medición, voltajes/mA, alternador, multímetro, pinza, desconexión de batería ni comparación GPS conectado/desconectado.
 - QA Chromium responsive, navegación/teclado, axe-core y Pages pendiente.
+
+
+## Cierre de clasificación humana MAN-UX115 — 2026-12-03
+- Cobertura clasificada: Parte VI, bloques 1–142; Parte VII, bloques 1–924. Los candidatos fueron cotejados contra los módulos, con decisión explícita de implementar, reconocer cobertura existente o bloquear por falta de evidencia OEM/procedimiento aprobado.
+- Omisiones seguras implementadas:
+  - M4 4.4.6: coordinación de pruebas de instalación con monitoreo.
+  - M2 2.3.5–2.3.6: buzzer y sensores de temperatura/nivel de combustible, sin pinouts ni compatibilidades no verificadas.
+  - M4 4.1: selección de fuente de alimentación y capacidad del circuito.
+  - M6 6.6: retiro de fijaciones GPS sin afectar aislamiento original y confirmación condicional con monitoreo.
+  - M8 8.2.1: interrupción de alimentación como posible causa de ausencia de ubicación.
+  - M8 8.3: causas alternativas de descarga de batería sin atribución automática al GPS.
+- Pruebas de los cinco commits de implementación: todos los workflows QA visual responsive, navegación/teclado, axe-core y Pages terminaron SUCCESS. Cada ejecución: 63/63 responsive, 105/105 navegación, 22 escaneos axe con 0 violaciones. Los módulos modificados no presentan incomplete en 390/1366 px.
+- Estado global axe: REVIEW por un iframe cross-origin en M7 y un elemento incomplete de M10 en móvil. No se declara conformidad WCAG integral; no se ejecutó lector de pantalla ni Beta con usuarios.
+- No se localizó una lista de pruebas Beta en el árbol del repositorio; no se inventa ni se declara Beta.
+- README.md no existe en la rama; se leyó README.txt como documento de orientación disponible.
+- Bloqueos mantenidos: MAN-UX-SAFETY-011 P0, pinouts/colores/compatibilidades por modelo sin ficha OEM, procedimientos de corte/relés/fusibles, mediciones y valores eléctricos universales, pruebas GPS conectado/desconectado y reglas de reubicación oculta.
+- No se modificó main. Todos los commits de esta continuación se realizaron en redesign/manual-ux-2026-11-30 e incluyeron checkpoint.md.
+- Estado MAN-UX115: clasificación e implementaciones seguras completadas; queda pendiente validación Beta externa y resolución documentada de los bloqueos OEM/P0.
