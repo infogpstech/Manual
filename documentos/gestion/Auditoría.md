@@ -4931,3 +4931,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Alcance: se elimina la exigencia de solicitar autorizaciones individuales a cada conductor/usuario. No se añaden instrucciones para ocultar el micrófono ni para realizar captación encubierta, de acuerdo con las restricciones editoriales vigentes.
 - Respaldo íntegro previo: `documentos/gestion/respaldo/2026-12-03_MAN-UX-MIC-001/modulo2.html` (commit `c179341d99bc5db3a106a44145732dcd125d8601`).
 - Implementación: commit `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`. QA de publicación pendiente.
+
+
+### MAN-EDITORIAL-NOLEGAL-001 — norma de fidelidad al contenido del manual
+- Hallazgo: la redacción incorporada previamente en M2 convirtió una instrucción operativa sobre el micrófono en una explicación de privacidad, consentimiento y base legal no solicitada ni establecida por el texto del manual.
+- Riesgo: introducir obligaciones o términos legales ajenos al alcance editorial puede alterar el procedimiento, generar interpretaciones incorrectas y contradecir la instrucción original.
+- Norma acordada: no agregar términos, obligaciones o interpretaciones legales que no estén expresamente escritos en el manual o solicitados por el responsable. Las ampliaciones técnicas sí están permitidas cuando aclaran el procedimiento y respetan sus términos y sentido.
+- Micrófono: el técnico trata el servicio únicamente con el titular del vehículo/contrato o contratante indicado y no comunica el micrófono a personas ajenas al contrato. No incorporar requisitos individuales ni explicaciones legales adicionales.
+- Alcance de aplicación: todas las futuras revisiones, ampliaciones, correcciones y nuevas secciones del manual.
