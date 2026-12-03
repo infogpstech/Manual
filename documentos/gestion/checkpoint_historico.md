@@ -5140,3 +5140,93 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Artefacto `15675376137`; MAN-UX108 y MAN-UX-IMG-HEIGHT-002 cerradas.
 
 
+
+
+## Registros archivados al normalizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX109-SEARCH-START
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30.
+- HEAD de inicio verificado: 2017b0e688ca86d43aa6dcca0fbb5c24ddb3b997; tree: c193375b3a7131dd785ccc92a3271893cf0d2346.
+- Se registra MAN-UX109: barra de búsqueda en la parte superior del panel lateral de portada y módulos.
+- Auditoría inicial: #manual-sidebar y #manual-toc existentes; navigation.js genera dinámicamente los temas M1–M10; CSS usa drawer móvil y sidebar sticky de escritorio.
+- No se modifica código ni contenido técnico. La búsqueda por títulos/temas frente a texto completo queda por definir durante investigación.
+- Plan: documentos/gestion/Plan_implementacion_UX109.md; tarea: documentos/gestion/Tareas_activas_11.md.
+- Siguiente: investigación, auditoría detallada de módulos y diseño verificable antes de implementar.
+
+### MAN-CP-MAN-UX106-INCOMPLETE-TRIAGE
+- Fecha: 2026-12-02. Rama: redesign/manual-ux-2026-11-30. HEAD previo: 8bcc153a487a4716a1b07f9668e8dedd46d4570b.
+- Artefacto 15673022955 inspeccionado directamente. 22/22 escaneos HTTP 200; 0 violaciones axe; 0 errores JS.
+- M10: contraste triageado con estilos declarados y captura: texto 14.82:1, encabezados 13.57:1. Sin cambio CSS; incomplete se explica por detección de fondo parcialmente oculto en tabla desplazable.
+- M7: cuatro iframes YouTube tienen title descriptivo; axe no accede a contenido cross-origin. Subtítulos/controles y lector de pantalla real siguen pendientes.
+- UX106 permanece REVIEW; no se declara certificación WCAG ni accesibilidad integral.
+- Siguiente: validación manual de reproductores y lector de pantalla; continuar tareas UX independientes sin modificar elementos sin evidencia.
+
+### MAN-CP-MAN-UX109-AUDIT-DESIGN
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: 938a7a7e70987ccf2ba5fd5ce7994ed42f38ed83.
+- Auditoría ampliada M1–M10: paneles laterales homogéneos; TOC dinámico; IDs tema-mN-i asignados en runtime; rutas relativas distintas para portada y páginas internas.
+- Diseño propuesto: búsqueda local de texto completo por acordeón, normalizada sin tildes, ocho resultados, fragmento de coincidencia y navegación al acordeón; incluir bloques identificados externos a paneles.
+- Integración propuesta sin editar diez HTML: formulario y resultados inyectados por navigation.js; estilos centralizados; ciclo de foco del drawer ampliado para input.
+- Limitación: no hay búsqueda web general disponible; se basa el diseño en arquitectura y QA del proyecto sin atribuir fuentes externas.
+- Siguiente: respaldar archivos y comenzar implementación mínima con pruebas Chromium.
+
+### MAN-CP-MAN-UX109-IMPLEMENTATION-START
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: cd0fd311921eb3c6527a601fb1f64b8e182e06df.
+- Respaldos exactos: navigation.js `7b957f4602792be39a7fc58cb56101daa70f6ae3`; style.css `9ebd45672f0674e2f9db372f644449d23376e031`; navigation-manual.cjs `6a049aa5a5fc848fe73fd2d1a4e938e7c3729f5d`.
+- Se inicia implementación de búsqueda completa cliente, normalizada, con resultados por sección y enlaces hash; se integra en sidebar por JS/CSS sin editar diez módulos.
+- Se amplía QA de navegación para búsqueda, foco y deep link. Pendiente ejecutar workflow Chromium, comparar respaldos y Code Review.
+
+### MAN-CP-MAN-UX109-QA-HARNESS-FIX
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: e3cc3ad1a2c21a028ea0e0c209e62e308ca645d9.
+- Run 47012765030: navegación falló por harness, al crear searchPage después de cerrar Chromium; no es defecto de producto confirmado.
+- Se mueve la prueba de búsqueda dentro del try y antes del finally. Se añaden resultados por título de módulo y fragmento centrado en coincidencia.
+- Próximo: repetir workflow completo; revisar navegación, responsive y axe-core.
+
+### MAN-CP-MAN-UX109-QA-INITIAL-PASS
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: e75b2e0bada08a85b56fc9041a2f6643424142a6.
+- Run 47013127136: navegación 52/52 PASS; responsive 63/63 PASS; axe-core 0 violaciones confirmadas; Pages build/deploy SUCCESS.
+- Búsqueda sin tildes y deep link desde portada a M2 comprobados; acordeón destino expandido.
+- Captura desktop inspeccionada: buscador aparece arriba del panel lateral. Se añade verificación focal del drawer móvil con resultados antes del cierre definitivo.
+
+### MAN-CP-MAN-UX109-COMPLETE
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: 9b800286bd42a8fcb078e0d28f7062989e99ee7a.
+- MAN-UX109 cerrada: búsqueda completa en panel lateral M1–M10 e índice.
+- Run 47013527856 SUCCESS: 53/53 navegación, 63/63 responsive, axe-core 0 violaciones confirmadas, Pages build/deploy SUCCESS.
+- Screenshot móvil search-open-390.png inspeccionado: buscador y resultados dentro del drawer 390px, sin overflow. Búsqueda sin tildes y navegación a acordeón M2 comprobadas.
+- Artefactos: navegación 15675523022; axe 15675503328; responsive 15675392633.
+- Siguiente tarea: MAN-UX106 — evaluación manual de iframes/reproductores M7 y lector de pantalla. Mantener REVIEW hasta pruebas reales.
+
+### MAN-CP-MAN-QA-CONSOLIDATION
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: ff45c7baf93ba58e6d44ca278df5cc85fd1cc70c.
+- Run 47013527856 SUCCESS: 53/53 navegación, 63/63 responsive, axe-core 22 escaneos con 0 violaciones, Pages build/deploy SUCCESS.
+- MAN-UX104, MAN-UX105, MAN-UX107, MAN-UX108, MAN-UX-HEIGHT-002 y QA de C2 M2/M4 cerradas en alcance automatizado; MAN-UX-IMG-074 validada visualmente en M7.
+- M3/M7 remote icons 20×24 px; warnings 34×34 px; imágenes editoriales 260 px; cero discrepancias.
+- MAN-UX109 cerrada en commit ff45c7baf93ba58e6d44ca278df5cc85fd1cc70c.
+- MAN-UX106 sigue REVIEW por iframes cross-origin M7, incomplete M10 y lector de pantalla real. UX101/EDITORIAL-001 mantienen validación manual de lector de pantalla/reproductores.
+- Próximo: avanzar UX101/UX106 solo con entorno real de lector de pantalla y revisión de reproductores; no declarar WCAG integral.
+
+### MAN-CP-MAN-UX110-117-REGISTER
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`. HEAD de inicio: `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c`; tree: `b3669d49e5c5023baf67e69aebaf07e6e2566fec`.
+- Se registran MAN-UX110–MAN-UX117 en `documentos/gestion/Tareas_activas_12.md`; plan: `documentos/gestion/Plan_implementacion_UX110.md`.
+- Auditoría inicial confirmada en M3/M7, CSS global, `image-layout.js`, navegación final, pipeline DOCX y matrices existentes. Detalles y riesgos en `Auditoría.md`.
+- Hallazgos clave: EPC horizontal 1280×520 hereda altura global 260 px; pasos de preparación/encendido M3 y sus imágenes están separados; CSS añade fondo oscuro/padding a PNG lock/unlock; agrupador de imágenes no reconoce listas; falta navegación anterior/siguiente común; formulario/orden tienen máximos CSS distintos; paridad de siete DOCX aún no demostrada.
+- BMW/EPC queda bloqueado hasta fuente OEM/modelo exacto; no insertar nomenclatura no verificada.
+- Investigación externa no disponible en herramientas de esta sesión; limitación registrada.
+- No se modificó HTML/CSS/JS ni los DOCX. Próximo: MAN-UX110/111, inventario visual y respaldo exacto antes de implementar.
+
+### MAN-CP-MAN-UX110-111-M3-IMPLEMENTATION
+- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`. HEAD previo: `f45417d343283e76c64550d20319ee0758ead22c`.
+- Respaldos exactos: M3 `01164f22af7367038ec88d84877c3d8140f6a7e9`; CSS `dbc4b97219c5247c99c1b913650d36121c5710ec`; QA visual `b4ce6953c539718160d9dd18763076464cba4d34`.
+- MAN-UX110/111 iniciadas en M3: pasos de preparación/encendido enlazan texto e imágenes dentro del mismo elemento de lista; orden de medios verificado en harness; figuras compactas 120px escritorio/88px móvil.
+- Orden de trabajo y procedimiento de recepción comparten límites CSS 680×900; EPC limitado a 112×46px.
+- BMW/EPC no se modifica sin evidencia OEM.
+- QA Chromium pendiente; no declarar aprobado hasta inspeccionar capturas y obtener workflow PASS.
+
+### MAN-CP-MAN-UX112-IMPLEMENTATION
+- Fecha: 2026-12-03. HEAD previo: `89a0711beac06c1ce84bc2f803401b075af2863d`.
+- Respaldo CSS `45e781867c0aec2d9f73214fcaaad17c831d0ce1`; QA `a1c13fdff9553297c956f25a99082a2ece73c6cb`.
+- MAN-UX112: eliminado fondo oscuro/padding/radio de los PNG Lock/Unlock mediante CSS; se conserva 24px inline. Harness verifica transparencia y tamaño. PNG originales intactos.
+- QA Chromium y revisión visual pendientes.
+
+### MAN-CP-MAN-UX110-111-SIZE-REVIEW
+- Revisión del diff detectó que el override final del formulario aún fijaba max-height 1100px. Corregido a 900px para igualar la infografía de recepción; QA ahora compara ambos límites.
+- Pendiente repetir workflow con el HEAD actualizado.

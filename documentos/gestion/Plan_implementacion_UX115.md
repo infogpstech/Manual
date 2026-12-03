@@ -164,3 +164,12 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Cotejo adicional de Parte VII 135–366: los aspectos de arnés, alivio de tensión en conectores, protección, reinstalación, limpieza y checklist ya están representados en M4/M5/M6. No duplicar.
 - Se excluyen pruebas con probador incandescente, colores/pines y comandos de bloqueo/apagado remoto de la fuente hasta contar con documentación OEM y procedimiento autorizado de la variante exacta.
 - Pendiente: bloques 203–227 (documentación y coordinación con monitoreo), resto de candidatos de Parte VII y Parte VI; continuar cotejo de las demás partes. MAN-UX115 permanece EN CURSO.
+
+
+## MAN-UX115-M4-MONITORING-01 — flujo de validación con monitoreo (2026-12-03)
+- Estado: auditoría completada; diseño aprobado para implementación.
+- Archivo destino: `modulos/modulo4.html`, sección 4.4, después de 4.4.5.
+- Respaldo exacto: blob SHA `ff493182d81487365f6f6826bff366ae4ea37e48`.
+- Contenido a incorporar: completar la Orden de Trabajo y evidencia; remitir al centro de monitoreo por canal autorizado un resumen que identifique tipo de trabajo, servicio, IMEI/identificador cuando corresponda, funciones instaladas, ubicación del trabajo y observaciones relevantes; esperar confirmación de recepción; coordinar pruebas con el oficial; permanecer disponible y ejecutar únicamente acciones solicitadas que correspondan a funciones instaladas y procedimientos autorizados; contrastar ubicación física con plataforma; registrar resultado o incidencia antes del cierre.
+- No duplicar los datos ya registrados en M3 ni las pruebas manuales 4.4.1. No introducir un ejemplo de mensajería obligatorio ni métodos de corte, pinouts, pruebas de inmovilización no aprobadas o cambios a procesos del vehículo.
+- Validación: diff contra respaldo; revisión HTML/estructura; Code Review; workflow Chromium responsive, navegación/teclado y axe-core; inspección de artefactos. Beta real no se declara si no se ejecuta.

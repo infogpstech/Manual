@@ -5020,3 +5020,16 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Los bloques 203–227 sobre OT, registro de funciones y coordinación con monitoreo se mantienen para cotejo posterior con el flujo vigente; no se amplía ahora porque el texto fuente contiene instrucciones operativas adicionales y mensajes de coordinación que requieren verificar canales y proceso vigente.
 - QA del commit productivo `0879c8a3c19cb8ac373193345faf5a4a3e422479`: run `47093600136` SUCCESS. Jobs Chromium responsive, navegación/teclado y axe-core WCAG completados con éxito.
 - Estado: implementación M6 verificada; MAN-UX115 sigue abierta para completar cotejo del resto de candidatos de Partes VI/VII y las demás partes.
+
+
+### MAN-UX115-M4-MONITORING-01 — auditoría de documentación y pruebas con monitoreo
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`. HEAD de inicio: `ad152f5668f1a3a9fd065d48b3d72336ad4c8f0e`.
+- Fuente: artefacto Word→HTML `15683977547`, Parte VII, bloques 203–227.
+- M3 `modulos/modulo3.html`, líneas 135–144: la Orden de Trabajo ya registra IMEI, SIM cuando corresponde, funciones y datos de instalación; líneas 187–203 documentan inspección y evidencia fotográfica del estado inicial.
+- M4 `modulos/modulo4.html`, líneas 269–280: existe evidencia fotográfica; líneas 285–294: pruebas manuales de alimentación, ignición, bloqueo, apertura, pánico y periféricos. No se describe la entrega de evidencias a monitoreo ni el ciclo completo de confirmación.
+- M6 `modulos/modulo6.html`, líneas 205–211: la coordinación con monitoreo aparece para reactivación, no como cierre de instalación nueva. M8 contiene consultas a monitoreo para diagnóstico, no el flujo de validación de instalación.
+- Hallazgo: los bloques 205–227 aportan un flujo específico parcialmente ausente: remisión de datos/evidencias por canal autorizado, confirmación de recepción, coordinación de pruebas remotas, disponibilidad del técnico, registro de resultados e incidencias.
+- Decisión: implementar una subsección acotada `4.4.6. Pruebas con el centro de monitoreo` en M4, después de la lista de calidad. Reutilizar los datos existentes de M3 y evitar duplicar la inspección o la lista de pruebas manuales.
+- Restricciones: no imponer WhatsApp/Telegram como canal; usar el canal autorizado vigente. No detallar pinouts ni comandos. Bloqueo/apagado remoto solo podrá probarse bajo procedimiento autorizado y validado para el vehículo; no improvisar cortes ni pruebas con el vehículo en movimiento. No alterar la recomendación ni el proceso sobre desconexión de batería. La privacidad del micrófono y las normas editoriales vigentes prevalecen.
+- Beta: no se localizó una lista independiente de pruebas Beta en los registros consultados; se conserva la limitación y no se declara validación Beta.
+- Respaldo exacto M4: blob SHA `ff493182d81487365f6f6826bff366ae4ea37e48`. No se modificó código en esta fase.

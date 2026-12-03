@@ -59,3 +59,14 @@
 - `Chromium · axe-core WCAG`: SUCCESS.
 - El cambio M6 6.6 queda implementado y probado automáticamente. No cerrar MAN-UX115: continúa la revisión de paridad documental.
 - Revisión adicional Parte VII bloques 135–366: cobertura en M4/M5/M6 confirmada para tendido/protección del arnés, reinstalación, limpieza y checklist; pruebas incandescentes, colores/pines y pruebas de bloqueo quedan fuera sin validación OEM exacta.
+
+
+## MAN-UX115-M4-MONITORING-01 — coordinación de pruebas de instalación con monitoreo
+- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría y diseño completados).
+- Prioridad: dentro de MAN-UX115; depende de la revisión contextual de Parte VII, bloques 203–227.
+- Requisito: documentar el flujo entre pruebas manuales, envío de la Orden de Trabajo/evidencias, recepción por monitoreo, coordinación de pruebas y cierre.
+- Requisitos iniciales: incluir tipo de trabajo, servicio, funciones instaladas, ubicación y observaciones relevantes; adjuntar las evidencias requeridas mediante canal autorizado.
+- Requisitos derivados de auditoría: M3 ya registra IMEI/SIM/funciones y evidencia de recepción; M4 ya tiene evidencia fotográfica y pruebas manuales. Añadir solo la coordinación y confirmación remota que falta, sin duplicar ni contradecir esos procedimientos.
+- Límites: no imponer WhatsApp/Telegram como canal; no añadir pinouts ni comandos; pruebas de bloqueo/apagado remoto solo bajo procedimiento autorizado y validado para el vehículo; no improvisar cortes ni pruebas con el vehículo en movimiento; no recomendar desconexión de batería.
+- Respaldo M4: `ff493182d81487365f6f6826bff366ae4ea37e48`.
+- Siguiente: implementar subsección 4.4.6, comparar con respaldo, Code Review y ejecutar QA Chromium.
