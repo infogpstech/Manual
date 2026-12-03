@@ -1,12 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-PART-III-VOLTAGE-FIX
-- Fecha: 2026-12-02. HEAD de inicio: `90274fda1d2fbc2df1a7e6814274853e836ea97d`; tree: `aba7fff6a668cace3396b2d98166be21bffa9e6a`.
-- Respaldo exacto de `modulos/modulo3.html`: blob SHA `19502593825e9f8c19fb80f87420b222a3d66760`.
-- Se corrigen tres bloques de texto: tensión/capacidad de baterías en serie/paralelo; indicador de voltaje del tablero y toma de encendedor; prohibición de inferir tensión por brillo del probador y medición con multímetro.
-- No se modifica la recomendación general sobre desconexión de batería porque requiere criterio OEM; tampoco pinouts, relés, cableado ni métodos de bloqueo.
-- Diff y Code Review estáticos pendientes de verificación final; el workflow `qa-visual-manual.yml` debe ejecutarse por cambio en `modulos/**`.
-
 ### MAN-CP-MAN-UX115-PART-III-TRIAGE-QA
 - Fecha: 2026-12-02. HEAD probado: `aaa5f078d0dc5bb88ee4a1b0e7db5ed34cd93887`.
 - Parte III: 97 candidatos mapeados por rangos. Inspección M3, higiene/desmontaje M6, cableado M4 y señales/relés M7 ya cubren los principales temas. No importar contenido duplicado ni indicaciones de lubricantes, herramientas metálicas, calibres, cortes o esquemas específicos no validados.
@@ -261,3 +254,11 @@
 - No existe lista de pruebas Beta en el repositorio. README.md no existe; README.txt fue leído.
 - MAN-UX115: clasificación/implementación segura completadas; Beta manual pendiente. MAN-UX-SAFETY-011 P0 y procedimientos/pinouts/mediciones sin ficha OEM siguen bloqueados.
 - main no modificada. Todos los commits de esta continuación incluyeron checkpoint.md; se mantienen 30 registros recientes y se archiva el más antiguo.
+
+### MAN-CP-MAN-UX115-REGISTER-CLEANUP
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD antes de limpieza documental: 50032fa3e08ed9e70729915a4ce4130be1cf0480.
+- Se corrige el estado específico de MAN-UX115-M8-BATTERY-CAUSES-01: COMPLETADA.
+- Commit productivo cc07c1cffa99626feba71e2dae1728f53d580516; QA 47099955964 SUCCESS (63/63 responsive, 105/105 navegación, axe 22/0, M8 sin incomplete); Pages 47099954584 SUCCESS.
+- Se mantiene MAN-UX115 en estado de clasificación/implementación segura completadas, con Beta manual pendiente por ausencia de lista de pruebas y testers.
+- main permanece sin modificaciones.

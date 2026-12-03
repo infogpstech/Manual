@@ -168,12 +168,13 @@
 - Próximo: respaldar M8, implementar, revisar diff/Code Review y QA.
 
 
-### Resultado de implementación MAN-UX115-M8-BATTERY-CAUSES-01
-- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
-- Archivo: modulos/modulo8.html, sección 8.3.
-- Se añadió una explicación breve de causas alternativas y de la necesidad de no atribuir la descarga al GPS sin evidencia.
+### Cierre MAN-UX115-M8-BATTERY-CAUSES-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit de implementación: cc07c1cffa99626feba71e2dae1728f53d580516.
+- QA run 47099955964 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe 22 escaneos/0 violaciones; M8 sin incomplete en 390/1366.
+- Pages build/deploy run 47099954584 SUCCESS.
+- Captura móvil M8 inspeccionada; sin overflow.
 - No se añadieron valores, métodos de medición ni intervención eléctrica.
-- Code Review estático preliminar PASS; QA pendiente.
 
 
 ## Estado final de MAN-UX115 — 2026-12-03
