@@ -212,3 +212,10 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Se conserva `ol/li`, texto y orden; no se duplica contenido ni se crea imagen raster. El CSS es aislado y responsive por diseño de una columna.
 - Mockup M9 actualizado. Comparación inversa exacta, 5 pasos, IDs únicos, CSS balanceado, Code Review estático sin bloqueantes.
 - Pendiente: QA visual real; M1/M8/M10 y figuras restantes siguen sujetos a fuentes, derechos y validación OEM.
+
+
+### UX096-A — MAN-UX-IMG-GAPS-001: flujo M8 implementado (2026-12-02)
+- M8 §8.1.1 convierte la lista no invasiva de seis pasos en tarjetas numeradas mediante `.diagnostic-flow`.
+- Mockup M8 actualizado con los seis pasos completos de producción; se conserva la lista de reclamos por separado.
+- CSS comparte reglas con el flujo de factibilidad M9. Comparación inversa exacta; IDs únicos; div/CSS balanceados; Code Review estático sin bloqueantes.
+- No se crean assets ni se añaden pasos. QA visual de navegador pendiente.
