@@ -35,3 +35,14 @@
 - Respaldo del script antes de esta iteración: `3bd2335760588748a88a5a5c735df9820f6fd8ef`.
 - Capturas Chromium M3 móvil/escritorio inspeccionadas; distribución y avisos se visualizan sin overflow.
 - Repetir workflow completo para aprobar el cambio de QA.
+
+### Cierre MAN-UX110/111-M3-CHROMIUM-01 — 2026-12-03
+- Estado: COMPLETADA.
+- Commit de implementación: 76aa17974c84425e8a79d4d11fba68e690365d4a.
+- QA final: run 47103048251 SUCCESS en los tres jobs (Chromium responsive, navegación/teclado y axe-core); Pages run 47103045431 SUCCESS.
+- Responsive: 63 ejecuciones, 0 fallos; 40 mockups M1–M10 en 360/390/768/1366, 20 páginas productivas M1–M10 y 3 pruebas adicionales M5.
+- M3: 36 imágenes cargadas, 0 rotas, 0 alt ausentes; 3 avisos, iconos 34×34 y sin overflow en cuatro viewports.
+- Navegación: 105/105 PASS. axe: 22 escaneos, 0 violaciones; estado REVIEW por iframes M7 y contraste incompleto M10 móvil, sin hallazgos confirmados.
+- Capturas de mockups M1–M10 móvil/escritorio y M3 productivo inspeccionadas en Chromium.
+- MAN-UX110/111: piloto y validación visual global completados. Beta posterior al despliegue permanece en Pruebas_Beta_Manual.md y no bloquea.
+

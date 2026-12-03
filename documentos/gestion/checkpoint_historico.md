@@ -5376,3 +5376,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - Se eliminan instrucciones genéricas para retirar/desconectar sensores o forzar pestillos con destornillador; si una puerta debe permanecer abierta, usar solo procedimiento OEM. Cierre remoto condicionado a procedimiento OEM, vehículo sin personas dentro y salida segura del técnico. Tiempo de reposo según fabricante, sin intervalo universal 3–5 minutos.
 - Se corrige también la inferencia de que solo quedan activas líneas permanentes.
 - QA y Code Review pendientes.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX115-MICROPHONE-PRIVACY
+- Fecha: 2026-12-02. HEAD de inicio: `68508256d9d6259484508036b78c97f6922f3bb6`; tree: `0078fb414e9514e4d4345d715d820839ee9ac510`.
+- Respaldo exacto M2: blob SHA `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`.
+- Se añade requisito de autorización y cumplimiento de información/consentimiento o base legal aplicable a las personas captadas; la solicitud del cliente no sustituye esos requisitos. Se prohíbe la captación encubierta y se limita el acceso al audio a usuarios autorizados.
+- No se incorporan instrucciones de ocultamiento ni pinouts nuevos.
+- Code Review y QA pendientes.

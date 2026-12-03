@@ -1570,3 +1570,5 @@
 | 2026-12-03 | documentos/gestion/mockups/mockup_editorial_m3.html, scripts/qa/visual-manual.cjs | MAN-UX110/111-M3-CHROMIUM-01 | Se completan los tres avisos omitidos en mockup M3, se añaden reglas visuales y aserciones Chromium para correspondencia, alineación y accesibilidad de iconos decorativos. |
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_15.md | MAN-UX110/111-M3-CHROMIUM-01 | Se corrige falso positivo de centrado: los iconos de control remoto inline en leyendas no son figuras independientes. Capturas M3 confirman 36 imágenes, 3 avisos y sin overflow. Repetir QA. |
+
+| 2026-12-03 | documentos/gestion/mockups/mockup_editorial_m3.html, scripts/qa/visual-manual.cjs | MAN-UX110/111-M3-CHROMIUM-01 | Cierre visual: 63/63 responsive, 105/105 navegación, axe 22/0, Pages SUCCESS. Se abre MAN-UX114/117 para mejorar legibilidad de tabla M8 en móvil. |

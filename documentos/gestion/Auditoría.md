@@ -5199,3 +5199,14 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Evidencia JSON: las únicas cuatro incidencias son iconos `.remote-control-icon` inline incluidos por error en la aserción de centrado de figuras; no son imágenes de contenido independientes. No hay imágenes rotas, alt ausentes ni overflow en M3.
 - Capturas M3 móvil 390 y escritorio 1366 inspeccionadas. Tres avisos completos, iconos 34×34 y contenido dentro del viewport.
 - Ajuste limitado a excluir iconos inline y decorativos de la aserción de centrado; el test de iconos de advertencia sigue activo. No se cambia mockup ni producción.
+
+
+### Cierre visual MAN-UX110/111 y hallazgo siguiente MAN-UX114/117 — 2026-12-03
+- Chromium run 47103048251: responsive PASS (63 ejecuciones/0 fallos); navegación PASS (105/105); axe 22 escaneos/0 violaciones.
+- Se inspeccionaron capturas de los mockups M1–M10 en móvil/escritorio y producción M3/M8/M10.
+- M3 mockup ahora representa los 36 medios de producción y los tres avisos, sin imágenes rotas, alt ausentes ni overflow en 360/390/768/1366.
+- Se detecta una brecha visual concreta en M8: la tabla «Fallas comunes» no usa el contenedor `.table-scroll.table-scroll--wide`; en 390 px las columnas quedan demasiado estrechas para la cantidad de texto.
+- M10 ya utiliza correctamente un contenedor `.table-scroll.table-scroll--wide` con `role=region`, etiqueta accesible y `tabindex=0`. CSS compartido define `overflow-x:auto` y ancho mínimo de 520 px para tablas anchas.
+- Acción siguiente: envolver únicamente la tabla M8 8.1.2 con el patrón existente, sin alterar filas ni contenido técnico; ampliar QA Chromium para validar overflow interno, región accesible y teclado en M8/M10.
+- axe REVIEW: M7 contiene cuatro iframes externos sin prueba axe cross-origin; M10 móvil conserva un incomplete de contraste por celdas parcialmente cubiertas en el área desplazable. No hay violaciones axe ni se declara conformidad integral.
+- Beta post-despliegue no bloquea tareas.

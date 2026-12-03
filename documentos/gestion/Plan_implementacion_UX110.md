@@ -184,3 +184,13 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - Run 47102387912: axe y navegación PASS; responsive FAIL únicamente por 4 falsos positivos de centrado de iconos de control remoto inline en las leyendas M3.
 - Las capturas M3 móvil/escritorio y el JSON confirman: 36 imágenes cargadas, 3 avisos 34×34, 0 overflow y 0 alt ausentes.
 - Se excluyen los iconos inline de la prueba de centrado; la prueba específica de avisos se conserva. Repetir Chromium antes de cerrar.
+
+
+## Cierre MAN-UX110/111 y continuación MAN-UX114/117 — 2026-12-03
+- MAN-UX110/111 piloto M3 y QA visual de mockups M1–M10: COMPLETADOS.
+- Run 47103048251 SUCCESS: 63/63 responsive; 105/105 navegación/teclado; 22 escaneos axe, 0 violaciones. Pages SUCCESS.
+- Capturas M1–M10 revisadas en 390 y 1366 px; M3 incluye 36 imágenes y tres avisos, sin overflow.
+- Nueva tarea MAN-UX114/117-M8-TABLE-01: hacer legible la tabla M8 8.1.2 en móvil reutilizando el patrón `.table-scroll.table-scroll--wide` que ya existe y se usa en M10.
+- Aceptación: tabla M8 con wrapper accesible (role region, aria-label, tabindex 0), scroll horizontal interno en 390 px, sin overflow de página; no modificar contenido/filas.
+- Extender QA Chromium para verificar las tablas de M8 y M10, el comportamiento responsive y la accesibilidad del contenedor.
+- Beta post-despliegue no bloquea.
