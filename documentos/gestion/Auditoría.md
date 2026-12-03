@@ -5149,3 +5149,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Bloque 894 (comparar GPS conectado/desconectado y aislamiento temporal) queda BLOQUEADO sin procedimiento OEM/autorizado. No importar desconexión de batería, pruebas de corriente, pinzas, conexiones de multímetro ni secuencias de aislamiento.
 - Bloques 895–901 sobre evaluación general y no atribuir sin evidencia están cubiertos por M8 8.1/8.3. No añadir pasos eléctricos.
 - Respaldo M8 para la nueva tarea se generará antes de editar.
+
+
+### MAN-UX115-M8-BATTERY-CAUSES-01 — implementación y Code Review
+- Se añade un párrafo breve en M8 8.3 con causas alternativas de descarga: estado de batería, estacionamiento prolongado, trayectos cortos, luces/accesorios activos, módulos que no entran en reposo, sistema de carga y consumo de otros circuitos.
+- Se aclara que son posibilidades, no conclusiones, y que la coincidencia temporal con la instalación no demuestra responsabilidad del GPS.
+- Comparación contra respaldo M8 68a9233af7265ae80a1127e831520446c5fca9df: inserción de un único párrafo en 8.3; no se modifican listas, tablas ni advertencias.
+- Code Review estático: IDs únicos; sin instrucciones de medición, voltajes/mA, alternador, multímetro, pinza, desconexión de batería ni comparación GPS conectado/desconectado.
+- QA Chromium responsive, navegación/teclado, axe-core y Pages pendiente.

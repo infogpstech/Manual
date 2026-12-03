@@ -166,3 +166,11 @@
 - Añadir solo un párrafo explicativo de causas posibles y no atribución automática al GPS.
 - Bloqueos: valores de mA/voltaje, alternador, pinza amperimétrica, multímetro, comparación GPS conectado/desconectado, aislamiento temporal y desconexión de batería. No importar pruebas de bloque 894.
 - Próximo: respaldar M8, implementar, revisar diff/Code Review y QA.
+
+
+### Resultado de implementación MAN-UX115-M8-BATTERY-CAUSES-01
+- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
+- Archivo: modulos/modulo8.html, sección 8.3.
+- Se añadió una explicación breve de causas alternativas y de la necesidad de no atribuir la descarga al GPS sin evidencia.
+- No se añadieron valores, métodos de medición ni intervención eléctrica.
+- Code Review estático preliminar PASS; QA pendiente.

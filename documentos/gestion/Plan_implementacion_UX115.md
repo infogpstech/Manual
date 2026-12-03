@@ -256,3 +256,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Aclarar que son posibilidades, no conclusiones; la descarga posterior a una instalación no demuestra que el GPS sea responsable.
 - No añadir mediciones, valores mA/voltaje, pruebas de alternador, desconexión de batería, comparación GPS conectado/desconectado ni métodos de aislamiento.
 - Siguiente: respaldar M8, implementar, Code Review y QA.
+
+
+### Implementación — MAN-UX115-M8-BATTERY-CAUSES-01
+- Se añade en M8 8.3 un párrafo con causas generales de descarga de batería, indicando que son hipótesis y que la coincidencia temporal no prueba responsabilidad del GPS.
+- No se importan métodos de diagnóstico eléctrico, valores de corriente/voltaje ni procesos de desconexión.
+- Respaldo M8: 68a9233af7265ae80a1127e831520446c5fca9df. Code Review estático preliminar PASS.
+- QA Chromium/axe/Pages pendiente.
