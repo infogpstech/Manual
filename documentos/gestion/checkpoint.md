@@ -2626,3 +2626,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M4-MOCKUP
 - Mockup M4 muestra los iconos lock/unlock en las mismas filas de verificación que producción, con estilo compacto.
 - Commit: `43535392e20dbb1ba915bcaa5651a15cf34828f8`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-RESULT
+- Lock/unlock ya aparecen en M3 (leyenda del control remoto), M4 (checklist) y M7 (procedimientos); sin asignaciones universales a bomba/ignición.
+- Commit: `fe5d29bdd9d360eeb1774468e9eb4bc7ec9d0b6a`.
