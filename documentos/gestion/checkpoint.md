@@ -806,3 +806,12 @@
 - Continuidad MAN-MODULE-ST907-BACKUP-001: commit f0d4bf8b98a761eac7536563efedb2dc27aa6ee8 agregó la entrada de implementación M11 al changelog, con lista de archivos y pruebas aún pendientes.
 
 - Corrección QA M11: el primer run de navegación 74 mostró 120/122 PASS; las dos fallas eran expectativas estáticas `groups===10` en los asserts de sidebar desktop, no defectos de navegación. Commit 969288385b39d2ad33df1982fef7080ed1db26d4 actualiza ambas a 11 y queda pendiente rerun.
+
+
+## MAN-CP-MAN-DRAFT-INGEST-001 — ingestión progresiva del borrador
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Inventario localizado: solo `Modulo 1.pdf` (17 páginas, páginas impresas 21–37) y tres presentaciones PPTX M1 en la biblioteca. No está disponible `manual_borrador.pdf` ni el conjunto de documentos Word segmentados; rutas probadas en `documentos/fuentes/` tampoco existen.
+- La comparación de `Modulo 1.pdf` con M3/M4/M5 confirma que la mayor parte del texto ya está incorporado. Evitar duplicarlo. La fuente PDF incluye diferencias en instrucciones Smart Key (una pulsación en texto frente a dos en gráfico); no resolverlas por suposición ni prevalecer sobre Word ausente.
+- Commit de implementación M3: 9df446f4e71c3b7120344529110ef75a49db89a6. Se añade lista textual accesible de testigos de tablero y alcance de registro sin diagnóstico.
+- El Check Engine del PDF aparece integrado en una lámina compuesta de testigos. El asset web referenciado en M3 es una lámina completa; `EPC_CHECK.png` es un testigo EPC distinto y su CSS ya tiene escala compacta. No reducir la lámina ni sustituir el símbolo Check Engine por EPC.
+- Próximo paso bloqueante para completar la ingestión: disponer del PDF borrador completo o de los Word segmentados; después hacer matriz de cobertura M1–M11, añadir solo diferencias y extraer/ubicar imágenes originales evitando duplicados.
