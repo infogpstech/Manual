@@ -2577,3 +2577,8 @@
 ### MAN-CP-MANUAL-REGRESSION-2026-12-02
 - Barrido global M1–M10: div balanceados, IDs únicos, alt presentes, flujos M8/M9 correctos, iconos M7 y EPC M3 correctos.
 - Commit: `579dc490f3f8ae359fcc34cd4f24f82ef88fc2ad`.
+
+
+### MAN-CP-MANUAL-REGRESSION-2026-12-02
+- Auditoría global registrada con recuentos y comprobaciones especiales; limitación de navegador explícita.
+- Commit: `0871336630fa4a027088aca4d4c3bc33cfea3d9e`.
