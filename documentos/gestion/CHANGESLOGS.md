@@ -1718,3 +1718,5 @@
 | 2026-12-03 | modulos/modulo8.html, documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se incorpora en M8 un apartado de diagnóstico de descarga de batería: consumo del GPS y batería interna, cálculo acumulado, comparación de consumo parasitario, estado de batería, sistema de carga y criterios de registro, sin presentar ejemplos como especificaciones universales. |
 
 | 2026-12-03 | assets/images/check_engine_icon.webp, modulos/modulo3.html, assets/css/style.css, documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se extrae el símbolo Check Engine de la lámina fuente y se presenta como icono independiente de 56×56 px en M3. La lista textual mantiene la identificación de los demás testigos; EPC permanece separado. |
+
+| 2026-12-03 | modulos/modulo8.html, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se añade la referencia orientativa de 20–50 mA para consumo parasitario estabilizado en vehículos convencionales, siempre subordinada a las especificaciones del fabricante. |
