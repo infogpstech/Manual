@@ -27,10 +27,21 @@ Fecha: 2026-12-03.
 
 
 ## MAN-M2-INTRO-SECTION-001 — reescribir la introducción técnica de M2
-- **Estado:** AUDITADA Y REGISTRADA; implementación pendiente.
+- **Estado:** IMPLEMENTADA; QA automatizado pendiente.
 - Hallazgo: `modulos/modulo2.html`, sección 2.1 «Introducción Técnica» (líneas 28–42 en el HEAD auditado), presenta nuevamente el propósito general del manual, el perfil del aspirante y el alcance global de la capacitación. No es una copia literal de M1, pero sí repite semánticamente la función de la introducción general.
 - Referencia: M1, sección inicial «Propósito del manual».
 - Acción: reescribir solo M2 §2.1 para introducir específicamente el tema «Sistemas GPS», anticipando brevemente los componentes y principios de funcionamiento que se desarrollarán y su relación con la instalación e integración vehicular. Debe servir de transición a los apartados técnicos siguientes, no de segunda introducción al manual.
 - Restricciones: conservar título y ubicación; no repetir propósito ni público objetivo; no adelantar pinouts, procedimientos o especificaciones sin respaldo; no modificar apartados posteriores.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M2-INTRO-SECTION-001.md` (commit d18ac7527233540c4bc681b13df85518bbbde044).
-- Antes de editar: respaldar exactamente `modulos/modulo2.html`; realizar cambio mínimo; comparar diff; ejecutar Code Review, QA responsive, navegación y axe aplicable. No modificar `main`.
+- Respaldo exacto: `documentos/gestion/respaldo_previo/modulo2.html.pre-MAN-M2-INTRO-SECTION-001` (commit 8ad209b5a0ca1f2f4b07b5875decb64f2b1d7613). Implementación: commit 51ccdb803de2f0e74f070c5e1f167372b5da62a0. Se sustituyeron los tres párrafos generales por una introducción temática sobre receptor satelital, comunicación móvil, plataforma, componentes y relación con la arquitectura de hardware. No se alteró el resto de la sección. QA automatizado en curso (run 47194816151); no modificar `main`.
+
+
+## MAN-WORD-MIGRATION-002 — migración editorial por lotes
+- **Estado:** EN EJECUCIÓN; prioridad principal.
+- Artefacto de extracción recuperado: `fuentes-extraidas.zip`, con los siete TXT Word, TXT PDF y reporte de paridad de 1,649 bloques. El cotejo automático se usa solo para localizar candidatos; cada integración se valida manualmente.
+- **Lote 1 implementado:**
+  - M1 §1.4: glosario de términos operativos integrado desde Parte I. Respaldo: `documentos/gestion/respaldo_previo/modulo1.html.pre-MAN-WORD-MIGRATION-002` (commit 6e? revisar registro de commits); implementación visible en HEAD.
+  - M5, sección «Probador de línea»: se añadieron diferencias y limitaciones entre probadores digitales e incandescentes, confirmación con multímetro y precauciones para circuitos electrónicos/CAN/LIN. Fuente: Parte I, bloque de probador de línea. Respaldo: `documentos/gestion/respaldo_previo/modulo5.html.pre-MAN-WORD-MIGRATION-002` (commit baf0578e346c05f38411486f55e91cface93ae5c). Implementación: 75f2a91bd0d4c1b942bc88e96939ae9d7a7c4914.
+  - M8 §8.3: ampliación sobre diagnóstico de relé con zumbido/vibración y revisión de periféricos; fuente: Parte VII, apartado 2.4 y secciones de periféricos. Respaldo: `documentos/gestion/respaldo_previo/modulo8.html.pre-MAN-WORD-MIGRATION-002` (commit 3492391665ecb8546f600e97194b0307b1f2efa7). Implementación: 165374c7976bad59e854832067c8687e463aec55.
+- **QA:** run 47194816151 iniciado tras la implementación M2; navegación, responsive y axe en curso. El run anterior 47188744038 terminó FAILURE y debe analizarse antes de cerrar el lote.
+- **Siguiente:** continuar con bloques confirmados de Partes I–VII, cotejando en especial herramientas, recepción del vehículo, preinstalación, arnés/empalmes y periféricos. No copiar pinouts, valores ni procedimientos de modelo sin confirmar variante y fuente técnica.
