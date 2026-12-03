@@ -2436,3 +2436,8 @@
 ### MAN-CP-MAN-SRC-011-P-RECHECK
 - Auditoría P0 actualizada; riesgos y dependencias documentados sin modificar instrucciones.
 - Commit documental: `8a58e762ee649e8aaa9c180eb6a03cf4b5a2612c`.
+
+
+### MAN-CP-MAN-SRC-011-P-RECHECK
+- Plan UX096 actualizado: MAN-SRC-011-P revalidada; P0/OEM permanece bloqueado; UX096-A queda como siguiente paquete independiente.
+- Commit documental: `59210517daa93d4adced2153b2e5d327578c8089`.
