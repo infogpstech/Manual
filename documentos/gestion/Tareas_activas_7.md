@@ -848,3 +848,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - La matriz Parte V image13 y la huella duplicada V image13 / VI image9 quedan marcadas como artefactos de extracción no reutilizables.
 - M7 utiliza los dos PNG individuales `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` como referencias inline en las filas/acciones del control remoto. No se altera el DOCX fuente original.
 - Las matrices `Matriz_imagenes_Parte_V.md` y `Matriz_imagenes_Partes_II_III_IV_VI.md` fueron actualizadas; la implementación web ya está registrada en MAN-UX-IMG-LOCK-001.
+
+
+### MAN-UX-IMG-GAPS-001 — diagrama de factibilidad M9 (2026-12-02)
+- **Subtarea:** convertir la lista existente de cinco criterios de factibilidad de M9 en un flujo visual accesible, sin duplicar contenido ni crear una imagen raster.
+- **Fuente:** `modulos/modulo9.html` §9.1, «Evaluación de factibilidad antes de intervenir», lista de cinco pasos (líneas 35–41). El mockup M9 ya representa el mismo listado con clase `.steps`.
+- **Diseño:** mantener la lista ordenada semántica y su texto literal; aplicar tarjetas neutras numeradas en una columna responsive. No añadir flechas, decisiones, compatibilidades ni pasos nuevos.
+- **Respaldos:** M9 blob `9831847eeeefcf320926f9bf7f5d01ff554776e8`; CSS blob `3b86ddeac0e75a077b34548c65d5791f00c14799`; mockup M9 blob `c87ba098253a81fea008b721d204bd0715ea2d43`.
+- **Alcance:** clase `.feasibility-flow` en M9 y estilo CSS aislado; mockup alineado. No crear assets, no modificar texto técnico, no cambiar categorías de vehículos ni criterios OEM.
+- **Estado:** auditoría y diseño completados; implementación pendiente.
