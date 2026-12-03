@@ -322,3 +322,21 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* MAN-UX114/117 — indicar tablas desplazables en móvil */
 .table-scroll-hint{display:none;margin:6px 0 0;color:var(--muted);font-size:.78rem;line-height:1.4;text-align:right}
 @media(max-width:700px){.table-scroll-hint{display:block}}
+
+
+/* Vista responsiva de páginas de referencia PDF del manual. */
+.source-document-preview {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: clamp(320px, 65vh, 680px);
+  border: 1px solid var(--border-color, #d1d5db);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+@media (max-width: 600px) {
+  .source-document-preview {
+    height: clamp(320px, 60vh, 520px);
+  }
+}
