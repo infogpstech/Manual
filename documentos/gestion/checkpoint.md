@@ -888,3 +888,13 @@
 - Corrección: excepción de `.img-testigos-compactos`; conteo real de seis pasos M3 conservando siete imágenes en orden; decodificación de URL para reconocer el aborto esperado del visor PDF. Errores HTTP PDF >=400 permanecen bloqueantes.
 - Sin cambios productivos. Navegación y axe del run 47194816151 SUCCESS; responsive FAILURE hasta repetir Actions.
 - Siguiente: revisar el nuevo run y capturas; tras PASS, continuar lote 2 de `MAN-WORD-MIGRATION-002` y auditoría de grupos de imágenes M1–M11. `main` intacta.
+
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-02A — preparación logística M3
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Fuente DOCX Parte II verificada por blob SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`, coincidente en HEAD y en el commit de extracción `e510c262b85e269b15b4897d55941c81cd39acf3`.
+- Auditoría de `modulos/modulo3.html` §3.1.1: la lista previa resumía los materiales y omitía el detalle del arnés, formato de OT, estado de herramientas, terminales de tierra, relé con arnés y pulsador de señal negativa.
+- Respaldo exacto previo: blob no versionado `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
+- Implementación: lista HTML semántica de ocho grupos; mantiene consumibles existentes y transcribe el requisito de no iniciar el servicio si falta un elemento.
+- Sin cambios a imágenes, CSS, JS ni procedimientos de conexión. QA/Code Review pendientes.
+- Próximo: revisar Actions del commit QA `d7a190dc62a8fb540f24287caceae3424d0a269a`; después ejecutar QA del lote y continuar con la siguiente omisión confirmada de Parte II. `main` intacta.

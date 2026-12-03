@@ -59,3 +59,13 @@ Cambios integrados en la rama de trabajo:
 - **M8 §8.3:** diagnóstico de relé con zumbido/vibración y criterios de revisión de periféricos. Fuente: Parte VII.
 
 Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_previo/`. La QA automatizada del lote sigue pendiente; run 47194816151 en curso y run 47188744038 requiere análisis por FAILURE. Las fases 1–3 permanecen abiertas hasta cotejar todos los bloques, verificar la extracción contra HEAD y completar los lotes restantes.
+
+
+## Registro de ejecución — lote 2A: preparación logística M3 (2026-12-03)
+- [x] Verificar el blob SHA de `Manual Borrador_parte II.docx` en HEAD y en el commit de extracción; ambos coinciden: `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- [x] Auditar M3 §3.1.1 y registrar que el inventario anterior estaba resumido y omitía elementos explícitos.
+- [x] Respaldar `modulos/modulo3.html` mediante blob exacto no versionado: `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
+- [x] Incorporar el inventario logístico en lista semántica, sin añadir especificaciones ni pasos de conexión.
+- [ ] Comparar diff contra respaldo y ejecutar Code Review.
+- [ ] QA responsive, navegación/teclado, axe y Pages; inspeccionar a 390/768/1366 px.
+- [ ] Continuar con las siguientes omisiones confirmadas de Parte II.

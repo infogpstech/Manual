@@ -1,0 +1,21 @@
+# Auditoría — MAN-WORD-MIGRATION-002 / lote 2A: preparación logística
+
+- Fecha: 2026-12-03.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- Archivo productivo: `modulos/modulo3.html`, sección 3.1.1 «Preparación de Materiales y Herramientas», líneas 56–62 del HEAD auditado.
+- Fuente primaria: `documentos/fuentes/Manual Borrador_parte II.docx`, apartado «Preparación logística y materiales».
+- Blob SHA de la fuente DOCX en el HEAD y en el commit de extracción `e510c262b85e269b15b4897d55941c81cd39acf3`: `ca4b40a7f713224b93b77fc8923445afa6a94cf0`. La coincidencia confirma que el artefacto de texto recuperado corresponde al mismo documento fuente.
+- Respaldo exacto previo de `modulos/modulo3.html` (blob no versionado): `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
+
+## Hallazgo
+M3 ya incluía una lista resumida de preparación: GPS, datos de orden, herramientas, consumibles, relé y pulsador. Sin embargo, omitía elementos explícitos del inventario Word y no desglosaba requisitos operativos relevantes: arnés del GPS, OT impresa o digital, herramientas limpias/operativas, terminales de ojo/horquilla, relé de cinco pines con arnés y pulsador de señal negativa. La lista actual también agrupaba todo en un único párrafo, dificultando su verificación antes de recibir el vehículo.
+
+## Dependencias y riesgos
+- Se conserva la ubicación y el encabezado 3.1.1.
+- Se mantienen consumibles ya mencionados en M3 (conectores, fusibles y bridas).
+- Los modelos GPS se indican únicamente como opciones «según corresponda», tal como la fuente.
+- No se agregan pines, calibres, valores eléctricos ni procedimientos de conexión.
+- La condición de no iniciar el servicio si falta un elemento se transcribe desde la fuente Word, no se infiere.
+
+## Alcance de implementación propuesto
+Sustituir el párrafo condensado por una instrucción breve y una lista HTML semántica con los ocho grupos de elementos. No cambiar el resto del módulo, imágenes, CSS ni JavaScript.

@@ -1758,3 +1758,11 @@
 - Se mantienen la secuencia de siete imágenes, los controles de overflow, errores de red y respuestas PDF HTTP >=400.
 - Auditoría/plan: `documentos/gestion/Auditoria_MAN-QA-RESPONSIVE-M3-M11-001.md`, `documentos/gestion/Plan_implementacion_MAN-QA-RESPONSIVE-M3-M11-001.md`.
 - Pruebas: pendientes de Actions posterior al commit.
+
+
+## 2026-12-03 — MAN-WORD-MIGRATION-002 lote 2A
+- Archivo: `modulos/modulo3.html`, sección 3.1.1.
+- Cambio: se desglosa el inventario de preparación logística del Word Parte II en ocho elementos verificables antes de la recepción del vehículo. Se preservan los consumibles ya existentes y el requisito de no iniciar el servicio con el kit incompleto.
+- Fuente: `Manual Borrador_parte II.docx`, blob SHA `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- Respaldo: blob previo no versionado `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
+- Pruebas: pendientes de Code Review y Actions.

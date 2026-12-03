@@ -54,3 +54,12 @@ Fecha: 2026-12-03.
 - Corrección limitada a `scripts/qa/visual-manual.cjs`: excepción de composición compacta, conteo de seis pasos conservando siete imágenes esperadas y decodificación de URL para filtrar solo `ERR_ABORTED` del visor. Se conserva el bloqueo por HTTP >=400.
 - Sin cambios en HTML productivo, CSS, assets ni contenido técnico.
 - Pendiente Actions, revisión del artefacto y Code Review final. No cerrar hasta PASS.
+
+
+## MAN-WORD-MIGRATION-002 — lote 2A: preparación logística M3
+- **Estado:** implementado; QA automatizado pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-BATCH-02A.md`.
+- Fuente: `Manual Borrador_parte II.docx`, apartado «Preparación logística y materiales»; blob SHA verificado en HEAD y commit de extracción: `ca4b40a7f713224b93b77fc8923445afa6a94cf0`.
+- M3 §3.1.1 se amplía desde una lista condensada a una lista verificable: GPS según modelo, arnés, OT impresa/digital, herramientas limpias/operativas, consumibles, terminales de tierra, relé de cinco pines con arnés y pulsador de señal negativa SOS.
+- Respaldo exacto previo de `modulos/modulo3.html`: blob no versionado `b5ca13a6aeabb855b3dc97d49d4b828f883c3d5e`.
+- Sin nuevos pinouts, valores, calibres ni procedimientos de conexión. Pendiente diff/Code Review y Actions; no cerrar hasta PASS.
