@@ -100,4 +100,6 @@ def main():
   subprocess.run(['git','commit','-m','feat(manual): integrar Dashcam JC371 como modulo 12'],check=True)
   subprocess.run(['git','push','origin','HEAD:refs/heads/'+os.environ['GITHUB_REF_NAME']],check=True)
  print('M12:',len(sections),'secciones,',image_count,'referencias,',len(seen),'imágenes únicas')
-if __name__=='__main__': main()
+if __name__=='__main__':
+ main()
+ print('DOCX SHA256:',hashlib.sha256(S.read_bytes()).hexdigest())
