@@ -5228,3 +5228,10 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - La comparación coaxial/fibra de la fuente PDF p. 35 no está presente como figura en M5; el texto descriptivo sí existe. Se incorpora como activo gráfico extraído de la fuente, con alt y pie, sin modificar instrucciones.
 - Fuente verificada: `documentos/fuentes/Manual Borrador.pdf`, blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; extracción run 47031072302 SUCCESS; figura de página 35.
 - Los métodos de medición de voltaje de la fuente no se importan: el uso de probadores incandescentes y criterios de brillo requieren validación por circuito/vehículo y podrían afectar módulos sensibles. M4/M5 ya conservan criterios generales y advertencias seguras.
+
+### Implementación MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01
+- Se extrajo el diagrama comparativo de la página 35 de la fuente PDF verificada y se guardó como activo independiente WebP.
+- M5 incorpora la figura en la sección «Identificación de Cables», con texto alternativo descriptivo y pie.
+- Respaldo M5: `4567cf12684361ed6737a382c11ee020ae505a16`.
+- No se modificaron párrafos técnicos ni advertencias. No se importaron pruebas de voltaje/probador incandescente.
+- Pendiente QA Chromium 360/390/768/1366, revisión visual de capturas y Pages.

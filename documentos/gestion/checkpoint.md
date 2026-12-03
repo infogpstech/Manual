@@ -1,13 +1,5 @@
 
 
-### MAN-CP-MAN-UX-MIC-001 — corrección de autorización del micrófono
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- Respaldo exacto del módulo 2 creado antes de editar: commit `c179341d99bc5db3a106a44145732dcd125d8601`.
-- M2, apartado 2.3.3: la autorización y coordinación del servicio quedan a cargo del titular del contrato o su representante formal; el técnico no solicita autorizaciones individuales a conductores/usuarios y verifica que el micrófono figure en la orden de trabajo.
-- Implementación: `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`.
-- Se mantiene la restricción editorial de no añadir instrucciones de captación encubierta o secreto del micrófono.
-- Pendiente: verificar el diff y el workflow de publicación/QA sobre el HEAD resultante.
-
 ### MAN-CP-MAN-EDITORIAL-NOLEGAL-001 — norma editorial registrada
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - Se incorpora en `documentos/gestion/Normas_repositorio.md` una norma permanente: no introducir términos, obligaciones ni interpretaciones legales ausentes del manual o no solicitadas por el responsable.
@@ -276,3 +268,12 @@
 - Higiene/limpieza ya cubiertas en M4 4.4.5 y M6 6.4. No duplicar.
 - Métodos de medición por brillo/probador incandescente no se importan sin validación técnica específica.
 - Próximo: añadir figura fuente a assets, insertarla en M5 con alt/pie, QA Chromium y Pages.
+
+### MAN-CP-MAN-UX-AUD-128-M5-FIGURE-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de inicio: 3d9afae4c84d93bbbd1da9340e57d877f197252c.
+- M5 respaldado: 4567cf12684361ed6737a382c11ee020ae505a16.
+- Se añade el diagrama comparativo coaxial/fibra extraído de la fuente PDF p.35 como assets/images/m5_cable_coaxial_fibra_optica.webp.
+- M5 incorpora figura con alt y pie; texto técnico/advertencias preservados.
+- QA Chromium y Pages pendientes.
+- Próximo: ejecutar workflow visual, inspeccionar M5 en 360/390/768/1366 y corregir incidencias reales.

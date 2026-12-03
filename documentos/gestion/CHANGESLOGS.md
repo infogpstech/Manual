@@ -1576,3 +1576,5 @@
 | 2026-12-03 | modulos/modulo8.html, scripts/qa/visual-manual.cjs | MAN-UX114/117-M8-TABLE-01 | Se envuelve la tabla de fallas M8 en región desplazable accesible; QA comprueba scroll interno, foco, filas/columnas y ausencia de overflow de página. |
 
 | 2026-12-03 | modulos/modulo8.html, scripts/qa/visual-manual.cjs | MAN-UX114/117-M8-TABLE-01 | QA PASS: tabla M8 8×2 con scroll interno accesible en 390 px y ancho natural en 1366 px; M10 sin regresión. Se abre revisión del diagrama coaxial/fibra faltante en M5. |
+
+| 2026-12-03 | modulos/modulo5.html, assets/images/m5_cable_coaxial_fibra_optica.webp | MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01 | Se incorpora en M5 el diagrama comparativo coaxial/fibra de la fuente PDF p.35, con alt y pie. QA pendiente. |

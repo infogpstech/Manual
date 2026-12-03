@@ -5408,3 +5408,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 checkp
 - M2/M7 productivos revisados a 390/1366 px, sin overflow observado; conteos HTML equilibrados y sin IDs duplicados.
 - GitHub API reporta `main.protected=false`; se mantiene intacta por instrucción del usuario. No se encontró lista Beta independiente.
 - Próximo: clasificación detallada de Partes I/II/IV/V y validación OEM; luego revisión global MAN-UX110/111 y MAN-UX114/117.
+
+
+## Registro archivado al actualizar checkpoint — 2026-12-03
+
+### MAN-CP-MAN-UX-MIC-001 — corrección de autorización del micrófono
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Respaldo exacto del módulo 2 creado antes de editar: commit `c179341d99bc5db3a106a44145732dcd125d8601`.
+- M2, apartado 2.3.3: la autorización y coordinación del servicio quedan a cargo del titular del contrato o su representante formal; el técnico no solicita autorizaciones individuales a conductores/usuarios y verifica que el micrófono figure en la orden de trabajo.
+- Implementación: `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`.
+- Se mantiene la restricción editorial de no añadir instrucciones de captación encubierta o secreto del micrófono.
+- Pendiente: verificar el diff y el workflow de publicación/QA sobre el HEAD resultante.

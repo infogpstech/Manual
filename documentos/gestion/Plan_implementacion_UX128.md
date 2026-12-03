@@ -20,3 +20,10 @@ Restituir en M5 la figura comparativa de cable coaxial y fibra óptica que apare
 - Chromium a 360/390/768/1366 px: carga de imagen, alt, centrado, sin overflow.
 - GitHub Pages build/deploy SUCCESS.
 - Beta se ejecuta después del despliegue y no bloquea.
+
+## Implementación
+- Respaldo M5: 4567cf12684361ed6737a382c11ee020ae505a16.
+- Activo extraído: assets/images/m5_cable_coaxial_fibra_optica.webp.
+- Figura insertada después de la introducción y antes del texto «Cable Coaxial», con alt y pie.
+- Texto técnico y advertencias preservados. No se importan métodos de medición.
+- Pendiente QA Chromium y Pages.

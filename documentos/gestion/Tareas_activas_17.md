@@ -15,3 +15,10 @@
 - Respaldo exacto M5 y artefacto gráfico: pendiente de crear antes de editar.
 - QA: Chromium 360/390/768/1366, imágenes/alt, overflow, Pages.
 - Beta posterior al despliegue no bloquea.
+
+### Implementación — MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01
+- Respaldo exacto M5 antes de editar: blob `4567cf12684361ed6737a382c11ee020ae505a16`.
+- Se añade el diagrama comparativo extraído de la fuente PDF p.35 como `assets/images/m5_cable_coaxial_fibra_optica.webp`.
+- La figura se inserta después del párrafo introductorio de identificación y antes de la descripción del cable coaxial; incluye alt descriptivo y pie.
+- Se conserva el texto, las advertencias y las imágenes previas de M5. No se incorporan métodos de medición ni criterios de voltaje de la fuente.
+- QA Chromium/Pages pendiente.
