@@ -2611,3 +2611,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-IMPLEMENT
 - M3 añade una leyenda lock/unlock bajo la figura de controles; los iconos identifican cierre y apertura sin asociarlos a otros circuitos.
 - Commit: `e6af900fe8e5ec6579892b573557ec33d57b3a8f`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M3-MOCKUP
+- Mockup M3 incorpora la leyenda lock/unlock junto a la figura de controles, con estilo inline específico para no alterar el layout de las fotografías.
+- Commit: `ec2515ce2ea46c3a4b4f24ada0c7e0eef69a5533`.
