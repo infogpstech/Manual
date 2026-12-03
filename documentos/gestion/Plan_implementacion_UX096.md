@@ -191,3 +191,11 @@ Dependencia: verificar variante de adaptador, protocolo, tipo de radio, sistema 
 - Búsqueda exacta en siete TXT DOCX y PDF: no se localizaron HighCam, LowCam ni BUS CAM.
 - CAN aparece solo como referencia general a red de comunicación multiplexada en Parte I/II y en el PDF; M2 §2.4 ya cubre CAN/LIN y M7 advierte no intervenir líneas CAN.
 - No se añade ni se corrige «CAM» a «CAN» sin identificar el contexto/fuente original. La ampliación queda bloqueada hasta disponer de documentación oficial o aclaración técnica del término.
+
+
+## Revalidación MAN-SRC-011-P — 2026-12-02
+- Relectura actual M2/M4/M7/M9 completada y referencias sincronizadas en `Matriz_trazabilidad_fuentes_web.md`.
+- Persisten cuatro bloqueos M7: relé L200 2025, afirmación comparativa de corte de arranque, método genérico de motocicletas y prueba invasiva de cortar cable. M2 conserva recomendación de conexiones directas sobre conector defectuoso.
+- M2 describe señales/pines de audio; M4 menciona micrófono como componente, pero ninguno contiene gobernanza de privacidad/consentimiento/retención. No añadirla sin política corporativa aprobada.
+- M9 conserva criterios generales de factibilidad; no se añade lista de modelos.
+- Sin cambios funcionales ni pruebas eléctricas. Continuar en paralelo con UX096-A y otras tareas editoriales no dependientes de aprobación OEM.
