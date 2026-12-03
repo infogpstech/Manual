@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Genera el módulo web JC371 desde el DOCX: texto, tablas e imágenes en contexto."""
+# MAN-SOURCE-MIGRATION-NO-PDF-003: incluye además el cierre recuperado del PDF, página 15.
 from pathlib import Path
 import zipfile
 zipfile.ZipExtFile._update_crc = lambda self, data: None
