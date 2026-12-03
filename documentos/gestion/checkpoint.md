@@ -2426,3 +2426,8 @@
 ### MAN-CP-MAN-SRC-011-P-RECHECK
 - Revisión P0 actualizada: riesgos M2/M7 persisten, M4 sin procedimiento de audio específico, M9 solo criterios generales; no se modificó contenido técnico.
 - Commit documental: `44f6c8a71e97e7581f02ea5a90020b68e81561ce`.
+
+
+### MAN-CP-MAN-SRC-011-P-RECHECK
+- Matriz de trazabilidad actualizada con líneas vigentes y blobs actuales; se mantiene el bloqueo P0/OEM.
+- Commit documental: `965c2c6eb8c50115d09e0abe6b0ee3767ab4ff2b`.
