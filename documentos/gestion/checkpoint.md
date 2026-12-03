@@ -307,3 +307,10 @@
 - Bloques 593–634: desconectar GPS no equivale a desconectar batería. La restauración del arnés no habilita improvisar conexiones.
 - Bloques 635–660: no importar colores/pines de ignición o botón de pánico sin evidencia.
 - Sin cambios en HTML productivo. Próximo: cotejo granular M6/M8 y revisión de candidatos restantes. MAN-UX115 continúa abierta.
+
+### MAN-CP-MAN-UX115-M6-IMPLEMENTATION-START
+- Fecha: 2026-12-03. Rama `redesign/manual-ux-2026-11-30`.
+- Inicio de implementación atómica `MAN-UX115-M6-POSTCHECK-01`.
+- Archivo `modulos/modulo6.html`; respaldo previo blob SHA `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`.
+- Objetivo: concretar la verificación posterior a desinstalación basada en funciones realmente intervenidas (fuente Parte VII, bloques 421–430).
+- Restricciones de usuario: no desconectar batería, no conducir el vehículo para apagar testigos, no alterar procesos ni introducir instrucciones no verificadas.
