@@ -1740,3 +1740,5 @@
 | 2026-12-03 | modulos/modulo3.html, scripts/qa/accessibility-manual.cjs, scripts/qa/visual-manual.cjs, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-DRAFT-INGEST-001 | Se separan los grupos de imágenes de M3, se actualiza el conteo de celdas de tablas M8 y se evita falso positivo al cargar el PDF embebido M11, manteniendo la validación HTTP. Pendiente rerun. |
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/checkpoint.md | MAN-DRAFT-INGEST-001 | Se corrige el escape de la expresión regular que identifica PDF embebidos en el filtro de fallos esperados del visor. |
+
+| 2026-12-03 | documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-DRAFT-INGEST-001 | QA de navegación run 47179260780: 122/122 PASS, incluyendo índice de 11 módulos, 67 enlaces, teclado, búsqueda, formulario ampliado y deep links M1–M11. Responsive y axe pendientes. |
