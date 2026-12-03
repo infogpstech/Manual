@@ -542,3 +542,9 @@
 ## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — completar helper local
 - Se detectó en revisión estática que el extractor local llamaba a has_meaningful_vector_drawings sin tener definida la función (la firma real no coincidía con el patrón de inserción).
 - Se incorpora la misma clasificación geométrica que el extractor principal antes de ejecutar el rerun. No afecta la extracción principal ya completada ni modifica main.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — limpieza editorial M12
+- Se corrige el título inicial generado por el integrador Dashcam: «Contenido del manual fuente» se sustituye por «Introducción», evitando referencias editoriales al origen del material en el contenido visible.
+- El fallback de alt M12 usa el texto del párrafo actual; el rerun previo confirmó el filtro vectorial y la clasificación de marcas de encabezado/pie.
+- Próximo paso: ejecutar Actions y revisar el módulo M12 regenerado.

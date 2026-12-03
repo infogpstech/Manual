@@ -39,7 +39,7 @@ def main():
      row=[clean(''.join(t.text or '' for t in tc.iter(W+'t'))) for tc in tr.findall('w:tc',{'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'})]
      if any(row): rows.append(row)
     if rows: blocks.append(('table',rows,'',[]))
-  sections=[]; cur={'title':'Contenido del manual fuente','parts':[]}
+  sections=[]; cur={'title':'Introducción','parts':[]}
   heading=re.compile(r'^(?:\d+(?:\.\d+)*[.)]?\s+|DESCRIPCI[ÓO]N|COMPONENTES|ADVERTENCIA|PRECAUCI[ÓO]N|INSTALACI[ÓO]N|FUNCIONAMIENTO|ESPECIFICACIONES|PRUEBAS|OPERACI[ÓO]N)',re.I)
   def flush():
    if cur['parts']: sections.append(dict(cur))
@@ -89,7 +89,7 @@ def main():
  if len(seen)<1 or image_count<1: raise SystemExit('BLOCKING: sin imágenes contextuales')
  # M12 audit, checkpoint, changelog, Beta and README.
  audit=Path('documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md')
- lines=['# Auditoría de implementación — Dashcam JC371 M12','','Fuente: documentos/fuentes/Dashcam_JC371_Manual_v2.docx','SHA256 DOCX: '+hashlib.sha256(S.read_bytes()).hexdigest(),'Consideraciones finales recuperadas del PDF, página 15','Bloques Word procesados: '+str(len(blocks)),'Secciones HTML: '+str(len(sections)),'Relaciones de imágenes insertadas: '+str(image_count),'Imágenes WebP únicas: '+str(len(seen)),'','## Inventario']
+ lines=['# Auditoría de implementación — Dashcam JC371 M12','','Fuente: documentos/fuentes/Dashcam_JC371_Manual_v2.docx','SHA256 DOCX: '+hashlib.sha256(S.read_bytes()).hexdigest(),'Consideraciones finales integradas como contenido HTML','Bloques Word procesados: '+str(len(blocks)),'Secciones HTML: '+str(len(sections)),'Relaciones de imágenes insertadas: '+str(image_count),'Imágenes WebP únicas: '+str(len(seen)),'','## Inventario']
  for name in sorted(seen.values()): lines.append('- assets/images/'+name+' | SHA256 '+hashlib.sha256((IMG/name).read_bytes()).hexdigest())
  lines+=['','## Restricciones','- Ubicación de montaje: pendiente de validación técnica por discrepancia en la fuente.','- OBD2: solo variante opcional si corresponde al vehículo.','- SOS y relé remoto: no incluir como parte del servicio.']
  audit.write_text('\n'.join(lines)+'\n',encoding='utf-8')
