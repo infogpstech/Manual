@@ -24,7 +24,7 @@ def main():
     im.thumbnail((1600,1200),Image.Resampling.LANCZOS)
     out=AS/dst; im.convert('RGB').save(out,'WEBP',quality=94,method=6)
    hashes[dst]=sha(out.read_bytes())
- anchor='      <h2>\\n       Unidades GV300\\n      </h2>'
+ anchor='      <h2>\n       Unidades GV300\n      </h2>'
  if anchor not in original: raise SystemExit('BLOCKING: ancla Unidades GV300 no encontrada')
  if 'id="m4-relay-motocicletas"' not in original:
   block='''      <h2 id="m4-relay-motocicletas">Configuración de relé para motocicletas con apagado por pulso negativo</h2>
