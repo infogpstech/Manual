@@ -19,3 +19,9 @@ QA visual responsive M5 completado en Chromium run 47125309976: 67/67 PASS; imá
 
 ## Restricciones
 No modificar M5/M7 ni reemplazar imágenes sin evidencia verificable. main permanece protegido.
+
+
+## Resultado de auditoría — 2026-12-03
+- `m5_multimetro_digital.svg` se creó en commit 18f5897e9b86a722294870d9f81e062262629f6f como SVG original del proyecto; no contiene recursos externos ni marca/modelo. La fotografía image13 de Parte I se descartó por marca de agua. La preocupación por licencia de tercero queda resuelta.
+- La image8.jpeg de Parte V (SHA-256 f6896c91b8224a4e9dad924b1c06cd9944c7d08ac5ff46747bdedf1c72f420f5) muestra una caja de fusibles/conector y cables; no es un esquema de relé. El contexto fuente es M7 bomba/fusilera. La matriz 006D ya la asigna a M7; se mantiene pendiente de validación OEM y derechos, sin publicar como conexión universal.
+- MAN-UX-TOOLS-IMG-001 COMPLETADA: QA responsive M5 PASS, asset multímetro original y sin imagen de relé en M5.

@@ -439,3 +439,11 @@
 - Pendiente funcional/documental: cotejar relay image8 con el diagrama de M7 y verificar procedencia/licencia del asset de multímetro. No sustituir ni atribuir licencia sin evidencia.
 - Revisar si los nuevos documentos Dashcam JC371 Manual v2 y GPS Tracker ST son fuentes aplicables; conservarlos sin modificar.
 - Siguiente: inventario exacto de archivos, metadatos, historial Git y fuentes; registrar decisión antes de cualquier cambio.
+
+
+### MAN-CP-MAN-UX-TOOLS-IMG-001-CLOSE-SOURCE-TRIGGER-NEXT
+- Fecha: 2026-12-03. HEAD: cadffddcdbc2eba3efcb3aac74c9a7fc26aa742c.
+- M5 QA responsive PASS; multímetro SVG original del proyecto, commit 18f5897e9b86a722294870d9f81e062262629f6f; licencia de tercero no aplica.
+- image8.jpeg de Parte V es una foto de caja de fusibles/conector y cables, no un relé; se transfiere a M7 bomba/fusilera en MAN-UX-PARTV-IMG-006D, pendiente de OEM/derechos.
+- Próxima mejora: añadir `documentos/fuentes/**` a los paths del workflow extraccion-fuentes.yml, porque los dos nuevos documentos fuente no dispararon la extracción. Después revisar su contenido extraído.
+- Backup workflow: blob 9ae4722228b0f88e2a257ccbb61dd721c211e51b. main permanece protegido.

@@ -5433,3 +5433,9 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - M3 009D: responsive validado; el cotejo de image23/image25 y collages 27–30 sigue pendiente de fuente, por lo que no se declara cerrado.
 - M5 TOOLS-IMG-001: m1_herramientas_necesarias_1/2/3/5/6, m5_pelacables.webp, m5_multimetro_digital.svg y m5_cable_coaxial_fibra_optica.webp cargan en sus apartados. QA responsive cerrado; origen/licencia del multímetro y relación de relay image8 con M7 siguen pendientes.
 - Run 47125309976: 67/67 responsive PASS; cero imágenes rotas, alt ausentes, overflow o errores JS/consola.
+
+
+### Cierre MAN-UX-TOOLS-IMG-001 y transferencia image8 — 2026-12-03
+- M5 responsive PASS en run 47125309976. `m5_multimetro_digital.svg` es original del proyecto (commit 18f5897e9b86a722294870d9f81e062262629f6f), sin recursos externos; la imagen con marca de agua no se publica.
+- image8.jpeg de Parte V muestra la parte posterior de la caja de fusibles/conector y conductores; no es un relé. El contexto es bomba/fusilera. Se asigna a M7 en MAN-UX-PARTV-IMG-006D como medio complementario, no como pinout universal; su publicación permanece sujeta a OEM/derechos.
+- La tarea M5 queda COMPLETADA. La revisión de image8 se mantiene en la tarea M7 006D.
