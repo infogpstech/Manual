@@ -185,3 +185,10 @@ Fecha: 2026-12-03.
 - Se completa la inspección interior para revisar limpieza, desplazamiento de asientos y ajuste de respaldos, incluido el funcionamiento eléctrico cuando corresponda.
 - Fuente: Manual Borrador parte III, bloque «Inspección de Tapizados y Alfombras».
 - Respaldo previo M3: blob `6251c0ea484d978020e910c50a188d1a4a1f6dad`.
+
+
+### MAN-WORD-MIGRATION-002 — parte III, preinstalación eléctrica
+- Estado: cambio aplicado; QA pendiente.
+- M4 ahora incluye verificación 12/24 V, conexión serie/paralelo de baterías, selección de relé, precauciones de batería y cables coaxiales/fibra óptica/airbags.
+- Auditoría: documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-III.md.
+- Respaldo M4: blob `17b1f861273225155df4afdcb3198ffda3c06f71`.

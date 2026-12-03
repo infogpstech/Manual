@@ -435,3 +435,9 @@
 - Inicio de revisión de parte III. M3 ya cubre estado de cabina, pertenencias, daños y registro fotográfico, pero no explicitaba desplazamiento de asientos ni ajuste de respaldos.
 - Se añadió la comprobación de limpieza, desplazamiento y ajuste mecánico/eléctrico de los asientos.
 - Respaldo previo M3: blob `6251c0ea484d978020e910c50a188d1a4a1f6dad`. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-003-2 — preinstalación eléctrica y cables sensibles
+- Se amplió M4 con contenido de parte III que no estaba desarrollado: verificación de 12/24 V, baterías en serie/paralelo, selección de bobina del relé, cautela con desconexión de batería, coaxial/fibra óptica y circuitos de airbags.
+- Se incorporaron advertencias para medir con multímetro, no deducir voltaje por tipo de vehículo y no probar/cortar cables coaxiales, fibra óptica o sistemas críticos.
+- Respaldo previo M4: blob `17b1f861273225155df4afdcb3198ffda3c06f71`. Auditoría: documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-III.md. QA pendiente.

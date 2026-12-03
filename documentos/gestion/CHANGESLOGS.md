@@ -1967,3 +1967,6 @@
 
 
 | 2026-12-03 | modulos/modulo3.html, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / parte III | Se añade la verificación de limpieza, desplazamiento y ajuste de respaldos de los asientos en la inspección interior. QA pendiente. |
+
+
+| 2026-12-03 | modulos/modulo4.html, Auditoria_MAN-WORD-MIGRATION-002-PARTE-III.md, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002 / parte III | Se incorporan recomendaciones preinstalación de voltaje, baterías, relés y protección de cables/sistemas críticos. QA pendiente. |
