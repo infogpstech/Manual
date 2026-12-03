@@ -2547,3 +2547,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M8-MOCKUP
 - Mockup M8 se alinea con los seis pasos exactos de M8 productivo; la lista de reclamos permanece con clase `.steps`.
 - Commit: `01e4b29f2e748cceb469ac75576592b57d588c06`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M8-RESULT
+- Inventario de brechas actualizado: flujo inicial M8 implementado como HTML/CSS semántico, sin imagen raster ni contenido adicional.
+- Commit: `ebdbc1ec6a3aa91a3024e5a2dbec0cd6e2f0c4ba`.
