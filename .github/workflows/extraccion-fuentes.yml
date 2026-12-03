@@ -13,6 +13,7 @@ on:
       - "scripts/integrar_iconos_sleep_mode_m7.py"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
+# MAN-UX115: [parity-only] skips image integrators and emits Word-to-HTML candidate report.
 permissions:
   contents: write
 jobs:
