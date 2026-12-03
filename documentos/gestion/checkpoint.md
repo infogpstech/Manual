@@ -478,3 +478,9 @@
 - El run 47220980633 falló al publicar M12 porque el run 47220635818 había avanzado la rama con el commit `082855327f7088604b54dc154672fae24622c9dd` (`Update modulo11.html`).
 - La causa es concurrencia entre ejecuciones del workflow de extracción, no un conflicto de contenido. Se agrega grupo `concurrency` por rama con cancelación de ejecución anterior para impedir dos extractores escribiendo al mismo tiempo.
 - El integrador M4 ya corrige el staging y la condición de commit. Se repetirá desde el HEAD actual y se verificará el árbol remoto.
+
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — idempotencia ST-907
+- Run 47221419910 falló en el integrador ST-907 porque el bloque PDF ya había sido sustituido en un run anterior y el script no reconocía de forma robusta las imágenes estáticas existentes.
+- Se corrige el integrador: reconoce las imágenes WebP esperadas y permite continuar cuando ya no hay visor/enlace PDF. La comprobación final sigue bloqueando cualquier referencia PDF restante.
+- El siguiente run podrá continuar a M12 y M4 motocicletas sin detenerse por el estado ya migrado de M11.

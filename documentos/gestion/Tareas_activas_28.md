@@ -228,3 +228,9 @@ Fecha: 2026-12-03.
 - Se identifica carrera entre dos ejecuciones de extracción: 47220635818 publicó M11 mientras 47220980633 intentaba publicar M12.
 - Se añade `concurrency` por rama a `extraccion-fuentes.yml` para serializar integraciones y evitar rechazos no fast-forward.
 - Integrador M4 con `git add -f` y condición de commit corregida; publicación pendiente.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — idempotencia ST-907
+- Run 47221419910: M11 ya no contenía el bloque PDF, pero el script esperaba la coincidencia exacta de la figura y falló.
+- Se corrige el script para reconocer las imágenes estáticas ya integradas y continuar si no quedan visores ni enlaces PDF.
+- Pendiente: rerun completo y QA final.

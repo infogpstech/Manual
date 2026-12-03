@@ -24,10 +24,13 @@ replacements = [
     (r'<iframe class="source-document-preview" title="Documento fuente ST-907: orden de trabajo, página 2"[^>]*>\s*</iframe>\s*<p><a href="[^"]*GPS%20Tracker%20ST\.pdf#page=2"[^>]*>.*?</a></p>',
      '<figure class="source-image-figure"><img src="../assets/images/st907_orden_trabajo.webp" alt="Ejemplo visual de la orden de trabajo con los campos de registro de IMEI y SIM con prefijo R2" loading="lazy"><figcaption>Ejemplo de orden de trabajo y ubicación de los datos del ST-907</figcaption></figure>')
 ]
-for pattern, replacement in replacements:
+for index, (pattern, replacement) in enumerate(replacements):
     html, count = re.subn(pattern, replacement, html, count=1, flags=re.S)
-    if count != 1 and replacement not in html:
-        raise SystemExit('No se encontró el bloque PDF esperado; M11 no se modificó.')
+    expected_image = 'st907_referencia_arnes.webp' if index == 0 else 'st907_orden_trabajo.webp'
+    if count != 1 and expected_image not in html:
+        if not re.search(r'<iframe[^>]+(?:\\.pdf|GPS%20Tracker)|GPS%20Tracker%20ST\\.pdf', html, re.I):
+            continue
+        raise SystemExit('No se encontró el bloque PDF ni la imagen estática esperada; M11 no se modificó.')
 html = html.replace('El PDF se utiliza como vista de referencia para evitar duplicar los medios originales extraídos del DOCX.', 'Las imágenes estáticas se extrajeron de las páginas del documento fuente para conservar sus referencias visuales sin incrustar un visor PDF.')
 if re.search(r'<iframe[^>]+(?:\.pdf|GPS%20Tracker)', html, re.I) or 'GPS%20Tracker%20ST.pdf#page=' in html:
     raise SystemExit('Queda un visor o enlace PDF en M11.')

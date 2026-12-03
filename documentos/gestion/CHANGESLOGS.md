@@ -2000,3 +2000,6 @@
 
 
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-WORD-MIGRATION-002-PARTE-IV-MOTO | Se agrega control de concurrencia por rama para evitar conflictos de push entre integradores M11/M12/M4. |
+
+
+| 2026-12-03 | scripts/integrar_st907_sin_pdf.py, .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se hace idempotente el integrador ST-907 para que reconozca las figuras estáticas existentes y no bloquee los pasos M12/M4. |
