@@ -107,3 +107,13 @@ Fecha de registro: 2026-12-03.
 ### MAN-IMG-HORIZONTAL-GROUPS-002 — corrección de instrumentación QA
 - 2026-12-03: el bloque productivo calculaba `imageSequences`, pero omitía esa propiedad del objeto `metrics` retornado. Las aserciones la consultaban y provocaban excepciones/FALSE FAIL en M1–M10, ambos viewports.
 - Corrección: incluir `imageSequences` en el retorno de métricas productivas. Se mantienen intactos los criterios de aceptación; no se modifica el código visual. Pendiente repetir Chromium/Actions y revisar artefactos antes de cerrar.
+
+
+## MAN-DRAFT-INGEST-001 — incorporar el manual borrador completo sin duplicaciones
+- **Estado:** EN EJECUCIÓN; primera fuente parcial revisada e integración inicial aplicada.
+- Fuente solicitada por el usuario: `manual_borrador.pdf` o el conjunto equivalente de documentos Word segmentados.
+- Inventario accesible al iniciar esta tarea: biblioteca con `Modulo 1.pdf` (17 páginas, páginas impresas 21–37) y tres presentaciones PPTX del Módulo 1. No se encontró `manual_borrador.pdf` ni archivos DOC/DOCX en la biblioteca ni en las rutas habituales de `documentos/fuentes/` del repositorio.
+- Comparación inicial: el contenido de `Modulo 1.pdf` sobre orden de trabajo, recepción, inspección, testigos, voltaje, baterías, relés, cables coaxiales/fibra óptica e higiene ya se distribuye principalmente entre M3, M4 y M5. No copiar de nuevo esos apartados.
+- Implementación aplicada: M3 ahora enumera en texto los testigos que la fuente muestra gráficamente (Check Engine, control de estabilidad, TMS, ABS, airbag, batería y presión de aceite) y aclara que se registran como condición inicial, sin convertir la inspección en diagnóstico.
+- Pendiente para completar la tarea: incorporar el borrador completo y los Word prioritarios, comparar cada sección con M1–M11, añadir solo diferencias, extraer imágenes originales sin duplicarlas y ubicarlas junto al procedimiento correspondiente. Revisar especialmente la imagen del testigo Check Engine: en el PDF disponible aparece dentro de una lámina compuesta, no como archivo independiente; no reducir toda la lámina ni confundirla con EPC_CHECK.
+- No cerrar esta tarea ni afirmar que el manual completo fue incorporado hasta disponer de las fuentes completas y verificar cobertura e imágenes.
