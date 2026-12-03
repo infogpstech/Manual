@@ -33,3 +33,11 @@
 - M7: cuatro iframes YouTube con títulos descriptivos y no vacíos; el contenido interno cross-origin no es inspeccionable por axe desde el documento padre. Subtítulos, controles y accesibilidad del reproductor pendientes de revisión manual.
 - No se modifica HTML/CSS: 0 violaciones confirmadas y no hay corrección de producto sustentada.
 - **Estado:** REVIEW. Pendientes reales: lector de pantalla, revisión de reproductores y confirmación manual de subtítulos/controles.
+
+
+## Reejecución global 2026-12-02 — run 47013527856
+
+- 22 escaneos axe-core (index + M1–M10, 390/1366 px), 0 violaciones confirmadas y 0 hallazgos críticos/bloqueantes.
+- Estado permanece **REVIEW**: M7 tiene cuatro iframes YouTube cross-origin (títulos descriptivos, contenido interno no inspeccionable por axe); M10 móvil conserva cuatro nodos incomplete en contraste, triageados mediante CSS/captura en la ronda anterior.
+- La búsqueda nueva no añade violaciones axe.
+- Pendiente real: prueba con lector de pantalla y revisión manual de controles/subtítulos de los reproductores. No afirmar certificación WCAG completa.

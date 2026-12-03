@@ -2906,3 +2906,13 @@
 - Screenshot móvil search-open-390.png inspeccionado: buscador y resultados dentro del drawer 390px, sin overflow. Búsqueda sin tildes y navegación a acordeón M2 comprobadas.
 - Artefactos: navegación 15675523022; axe 15675503328; responsive 15675392633.
 - Siguiente tarea: MAN-UX106 — evaluación manual de iframes/reproductores M7 y lector de pantalla. Mantener REVIEW hasta pruebas reales.
+
+
+### MAN-CP-MAN-QA-CONSOLIDATION
+- Fecha: 2026-12-02. Rama redesign/manual-ux-2026-11-30. HEAD previo: ff45c7baf93ba58e6d44ca278df5cc85fd1cc70c.
+- Run 47013527856 SUCCESS: 53/53 navegación, 63/63 responsive, axe-core 22 escaneos con 0 violaciones, Pages build/deploy SUCCESS.
+- MAN-UX104, MAN-UX105, MAN-UX107, MAN-UX108, MAN-UX-HEIGHT-002 y QA de C2 M2/M4 cerradas en alcance automatizado; MAN-UX-IMG-074 validada visualmente en M7.
+- M3/M7 remote icons 20×24 px; warnings 34×34 px; imágenes editoriales 260 px; cero discrepancias.
+- MAN-UX109 cerrada en commit ff45c7baf93ba58e6d44ca278df5cc85fd1cc70c.
+- MAN-UX106 sigue REVIEW por iframes cross-origin M7, incomplete M10 y lector de pantalla real. UX101/EDITORIAL-001 mantienen validación manual de lector de pantalla/reproductores.
+- Próximo: avanzar UX101/UX106 solo con entorno real de lector de pantalla y revisión de reproductores; no declarar WCAG integral.

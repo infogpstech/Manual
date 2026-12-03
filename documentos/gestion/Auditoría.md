@@ -4781,3 +4781,15 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Búsqueda “microfono”: tres resultados en M2/M4 sin tilde. El clic desde portada navega a M2, conserva hash y expande el acordeón.
 - Cierre aprobado para MAN-UX109. No quedan modificaciones funcionales pendientes.
 - Nota de accesibilidad: axe-core conserva estado REVIEW por incomplete previos de M7 (reproductores cross-origin) y M10 (tabla móvil); no son violaciones nuevas del buscador. Continuar MAN-UX106 para evaluación manual.
+
+
+## Consolidación de tareas QA — run 47013527856 (2026-12-02)
+
+- Run SUCCESS: navegación 53/53, responsive 63/63, axe-core 22 escaneos con 0 violaciones confirmadas, Pages build/deploy SUCCESS.
+- Matriz visual: 40 mockups M1–M10 en 4 viewports, 3 pruebas figura/leyenda M5, 20 páginas productivas M1–M10 en 390/1366 px.
+- M2/M4: ambos mockups incluidos en la matriz; cero incidencias.
+- Producción M3: dos iconos remotos lock/unlock 20×24 px; tres iconos de advertencia 34×34 px; cero discrepancias.
+- Producción M7: dos iconos remotos lock/unlock 20×24 px; un icono de advertencia 34×34 px; cero discrepancias. Captura `production-module-m7-390.png` inspeccionada; el contenido inline se mantiene ordenado.
+- Diez módulos: cero overflow, imágenes rotas, alt ausentes, discrepancias de tamaño editorial, errores JS o fallos de recursos locales en la matriz.
+- Se cierran MAN-UX104/105/107/108 y MAN-UX-HEIGHT-002 en su alcance automatizado; MAN-UX-IMG-074 queda validada visualmente en su alcance.
+- MAN-UX106/UX101 y MAN-UX-EDITORIAL-001 conservan solo las pruebas manuales de lector de pantalla/reproductores; no cerrar accesibilidad integral.

@@ -233,3 +233,22 @@
 - M10: incomplete de contraste triageado; colores declarados #25282b/#ffffff = 14.82:1 y #202326/#eceeef = 13.57:1; captura móvil inspeccionada, sin superposición de texto aparente. No se cambia CSS.
 - M7: cuatro iframes YouTube con títulos descriptivos/no vacíos; frame-tested permanece incomplete por cross-origin. Subtítulos y controles del reproductor pendientes.
 - No se pudo ejecutar prueba manual con lector de pantalla. UX106 permanece REVIEW; no se declara accesibilidad integral.
+
+
+## Consolidación de QA responsive, navegación e imágenes — 2026-12-02
+
+**Ejecución de referencia:** GitHub Actions run `47013527856` — SUCCESS.
+Artefactos: navegación `15675523022`, axe-core `15675503328`, responsive `15675392633`.
+
+- **MAN-UX104 — CERRADA:** matriz de Chromium completa, 63/63 PASS, 0 incidencias.
+- **MAN-UX105 — CERRADA:** navegación, enlaces profundos, teclado y buscador, 53/53 PASS.
+- **MAN-UX107 — CERRADA:** 20 páginas productivas M1–M10 en 390/1366 px; HTTP 200, acordeones expandidos, 0 overflow, 0 imágenes rotas, 0 alt ausentes y 0 errores JS.
+- **MAN-UX108 — CERRADA:** dimensiones verificadas en los diez módulos; imágenes editoriales 260 px, iconos de advertencia 34×34 px y controles remotos 20×24 px (dentro del máximo 24 px); cero discrepancias.
+- **MAN-UX-HEIGHT-002 — CERRADA:** lock/unlock de M3 miden 20×24 px; cero discrepancias.
+- **MAN-UX-IMG-074 — CERRADA en alcance de QA visual:** M7 revisado en captura móvil 390 px; iconos lock/unlock inline 20×24 px; cero overflow/medios rotos.
+- **C2 M2/M4 — QA navegador CERRADA:** los dos mockups forman parte de la matriz de 40 páginas/4 viewports; 0 incidencias.
+- **MAN-UX-EDITORIAL-001:** QA estática y responsive automatizada completadas; permanece abierta únicamente para prueba manual de lector de pantalla.
+- **MAN-UX106:** 22 escaneos axe-core, 0 violaciones confirmadas; estado REVIEW por frame-tested M7 (contenido cross-origin) y color-contrast M10 móvil (incomplete ya triageado).
+- **UX101 global:** sigue abierta por lector de pantalla real, revisión de reproductores/subtítulos y pendientes de fuentes/derechos; no declarar accesibilidad integral.
+
+La matriz visual incluye 40 mockups M1–M10 en 360/390/768/1366 px, tres pruebas de figura/leyenda M5 y 20 páginas productivas M1–M10 en 390/1366 px. Resultado total: 63/63 PASS.
