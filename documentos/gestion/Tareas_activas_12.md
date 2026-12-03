@@ -182,3 +182,13 @@
 - Los estados son heurísticos, no veredictos: incluyen índices, encabezados, duplicados, dedicatorias y contenido no aplicable. No importar en bloque.
 - Próxima revisión manual prioritaria: identificar contenido técnico y operativo realmente ausente, separar material obsoleto/específico de modelo/inseguro y revisar el contexto de imágenes de cada bloque antes de aprobar su incorporación.
 - Estado MAN-UX115: AUDITORÍA AUTOMÁTICA COMPLETADA; REVISIÓN HUMANA PENDIENTE.
+
+
+### MAN-UX115 — revisión humana de paridad documental (2026-12-02)
+- Estado: EN CURSO. La auditoría automática terminó en run 47031072302 (artefacto 15683977547); el total correcto es 79 exactos, 327 probables, 464 paráfrasis por revisar y 779 posibles omisiones heurísticas.
+- Se descargó y examinó el artefacto con los 1,649 bloques y los textos extraídos. Revisión contextual inicial de Partes III (153 bloques), VI (121) y VII (816), contrastadas con M2/M3/M4/M7/M10.
+- Hallazgos iniciales: M3 ya contiene inspección, preparación y voltaje; requiere revisar el uso del brillo del probador para inferir voltaje, la recomendación general de no desconectar batería y la terminología serie/paralelo. M7 ya contiene relé de cinco pines y advertencia de no intervenir sistemas críticos; no importar listas de modelos ni métodos de corte sin evidencia OEM. M2 ya contiene descripción prudente del micrófono y terminales; bloquear instrucciones de ocultamiento y secreto del micrófono por riesgo de captación encubierta y falta de aviso/consentimiento verificable.
+- Totales de candidatos por revisar en estas tres partes: Parte III 97; Parte VI 106; Parte VII 665 (868 en total). La etiqueta automática no equivale a omisión real.
+- Evidencia: `documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md`; plan: `documentos/gestion/Plan_revision_MAN-UX115.md`.
+- Limitación: no se dispuso de fuentes OEM/web externas verificables en esta sesión; pinouts, compatibilidad, valores y procedimientos quedan pendientes de ficha oficial/modelo/revisión exactos. No se modificó código productivo.
+- Próximo paso: completar la clasificación manual de Parte III, registrar los bloques/decisiones y solo después preparar cambios seguros y respaldados.

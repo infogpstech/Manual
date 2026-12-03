@@ -1490,3 +1490,6 @@
 
 | 2026-12-03 | extraccion/word_html_parity.tsv, extraccion/word_html_parity.md (artefacto 15683977547) | MAN-UX115 | Comparación heurística de 1,649 bloques de siete DOCX con M1–M10; resultados y límites registrados. |
 | 2026-12-03 | documentos/gestion/Tareas_activas_12.md, Plan_implementacion_UX110.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX115 | Se registra la finalización del comparador automático y la revisión humana pendiente. |
+
+
+| 2026-12-02 | documentos/gestion/Auditoria_MAN-UX115_Revision_Humana_2026-12-02.md, documentos/gestion/Plan_revision_MAN-UX115.md, documentos/gestion/Tareas_activas_12.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX115 | Se inicia revisión humana de paridad en Partes III/VI/VII con cotejo de 1,090 bloques; se documentan riesgos de precisión eléctrica, inmovilización sin evidencia OEM y privacidad de micrófono. Sin cambios de código productivo. |
