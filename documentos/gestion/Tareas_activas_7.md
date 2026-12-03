@@ -875,3 +875,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Respaldos:** M8 blob `d25710dd172932ac0b31ee4191dd6be1df4e9213`; CSS blob `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup M8 blob `86ef1022f7badb0a61bc1e652e52a705092c52d8`.
 - **Alcance:** clase `.diagnostic-flow` en la lista inicial; CSS aislado y mockup alineado. No cambiar la tabla de fallas ni las listas de reclamos.
 - **Estado:** auditoría y diseño completados; implementación pendiente.
+
+
+### Resultado MAN-UX-IMG-GAPS-001 — flujo inicial de diagnóstico M8 (2026-12-02)
+- M8 §8.1.1 aplica `.diagnostic-flow` a la lista existente de seis pasos; se conserva semántica `ol/li`, texto y orden.
+- Mockup M8 se alinea al contenido productivo completo de seis pasos; la lista de registro de reclamos mantiene su clase `.steps`.
+- CSS comparte la regla base entre `.feasibility-flow` (M9) y `.diagnostic-flow` (M8), sin estilos duplicados.
+- Comparación inversa exacta en M8, CSS y mockup; 6 pasos en ambos; 0 IDs duplicados; div balance M8 0; CSS braces balance 0; viewport/media query presentes.
+- Code Review estático: 0 bloqueantes y 0 no bloqueantes. QA visual navegador pendiente.
+- MAN-UX-IMG-GAPS-001 sigue parcial: M6 recurso existente, M9 factibilidad y M8 diagnóstico visualizados; M1/M10 y elementos P2 restantes siguen pendientes de fuentes/derechos/OEM.
