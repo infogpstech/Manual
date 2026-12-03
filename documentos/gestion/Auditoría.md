@@ -5239,3 +5239,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - QA Chromium verifica el activo en mockup y producción: exactamente una imagen, carga, alt no vacío y figcaption.
 - Respaldos: mockup 3c42a233004870e362c107d947f769629290f8e4; QA 75b6b7705963fa01d8096a44435fb868f52ca783.
 - La primera ejecución del commit de producción se mantiene separada; la nueva ejecución tras el mockup/script confirmará la versión final.
+
+
+### MAN-UX114/117-AXE-TABLE-CONTRAST — incomplete de axe en tablas desplazables
+- QA run 47108360094 reporta 0 violaciones axe y 0 hallazgos críticos/serios confirmados; M7 tiene cuatro iframes cross-origin con title, no auditables desde el origen del manual.
+- M8 móvil y M10 móvil conservan un incomplete de color-contrast: axe no puede determinar el fondo porque las celdas están parcialmente recortadas por los wrappers horizontales accesibles.
+- No se modifica el patrón de scroll ni se desactiva axe. Se añade cálculo explícito en Chromium del color computado de texto y fondo opaco efectivo para cada celda; umbral 4.5:1.
+- Cobertura esperada: M8 18 celdas (8×2 + encabezados), M10 10 celdas (4×2 + encabezados), en 390 y 1366 px.
+- Los incomplete originales se conservan en el reporte; el cálculo adicional aporta evidencia independiente y falla si alguna celda queda bajo umbral.

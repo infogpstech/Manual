@@ -1586,3 +1586,5 @@
 
 | 2026-12-03 | scripts/qa/visual-manual.cjs, presentaciones/Capacitacion_Tecnica_GPS.html, presentaciones/Plantilla.html | MAN-UX-AUD-039 | QA Chromium ampliado y aprobado: 67 ejecuciones/0 incidencias; 13/13 imágenes de presentación cargadas en móvil y escritorio; Pages SUCCESS. |
 | 2026-12-03 | documentos/gestion/Auditoría.md, documentos/gestion/Consolidacion_prioridades_UX.md | MAN-UX-AUD-040 | Hallazgo histórico del glosario clasificado SUPERSEDED: el M1 actual ya no contiene esa sección ni la errata descrita. |
+
+| 2026-12-03 | scripts/qa/accessibility-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_18.md | MAN-UX114/117-AXE-TABLE-CONTRAST | Se añade comprobación Chromium de contraste efectivo 4.5:1 para todas las celdas de M8/M10, manteniendo wrappers desplazables y reporte axe original. |

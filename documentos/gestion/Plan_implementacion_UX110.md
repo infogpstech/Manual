@@ -209,3 +209,10 @@ La primera tarea de implementación será MAN-UX110/111 en M3 tras completar el 
 - QA run 47108360094 SUCCESS: 67 ejecuciones/0 fallos; presentaciones HTTP 200, 11/11 y 2/2 imágenes cargadas, 0 alt ausentes, 0 overflow.
 - Pages run 47108357506 SUCCESS.
 - Siguiente: inspección visual comparativa de capturas M1–M10 móvil/escritorio; Beta se mantiene como seguimiento posterior al despliegue.
+
+
+## MAN-UX114/117 — revisión de incomplete de contraste M8/M10
+- axe run 47108360094: 0 violaciones; incomplete de color-contrast en M8/M10 móvil por celdas parcialmente recortadas dentro de regiones de scroll.
+- M7: cuatro iframes externos con title, sin análisis cross-origin.
+- Se instrumenta Chromium para calcular contraste real de las celdas M8/M10 usando el color de texto y el fondo opaco efectivo, 4.5:1 mínimo.
+- No retirar scroll horizontal ni cambiar contenido de tabla para silenciar el incomplete.

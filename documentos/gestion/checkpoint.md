@@ -1,14 +1,5 @@
 
 
-### MAN-CP-MAN-UX115-CONTEXTUAL-REVIEW-2
-- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
-- HEAD previo verificado: `3346983a6d0433f1c05d8eb3bbc7dcee03034521`.
-- Se amplió la revisión contextual de Parte VI (bloques 21–134) y Parte VII (21–660) con contraste de M4/M5/M6/M7/M8.
-- Parte VI: cortes, señales de apertura, manipulación de sensores y afirmaciones de compatibilidad por modelo quedan bloqueados sin evidencia OEM; empalmes/alimentación presentan solapamiento con M4.
-- Parte VII: pinouts de periféricos bloqueados sin fichas exactas; requisitos generales 57–366 presentan solapamiento con módulos actuales; desinstalación/reactivación 368–486 requiere cotejo granular con M6; diagnóstico 487–660 con M5/M7/M8.
-- No se modificó HTML productivo. MAN-UX115 permanece EN CURSO. MAN-UX-SAFETY-011 sigue bloqueado. La rama main no se modificó.
-- Próximo: cotejo bloque a bloque de Parte VII 368–660, después 57–366 y candidatos restantes de VI/VII; continuar sin cerrar la tarea antes de completar clasificación y pruebas.
-
 ### MAN-CP-MAN-UX115-PART-VII-DIAGNOSTIC-REVIEW
 - Fecha: 2026-12-03. HEAD previo: `04a7931954dba649089c6ca5d3e8dadb18d5bbb1`.
 - Cotejados bloques 368–660 de Parte VII con M6/M7/M8. Desinstalación/reactivación y diagnóstico presentan cobertura temática; la matriz de subpasos sigue pendiente.
@@ -278,3 +269,13 @@
 - Se reabre el registro histórico de glosario M1 para verificar vigencia.
 - El M1 actual no contiene acordeón/heading «Glosario de Términos y Conceptos Claves» ni entrada con la errata «aLTErnativo»; su estructura actual presenta Introducción, Presaberes, Fundamentos de Electrónica Vehicular y Conocimientos/Habilidades.
 - No se reintroduce un glosario ni se modifican definiciones sin fuente aprobada; el hallazgo puede quedar superseded si se confirma que no aplica a la versión actual.
+
+### MAN-CP-MAN-UX114-117-AXE-TABLE-CONTRAST-START
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- HEAD base: c5bbe3c249fbb89e236b47e563dda6999b447049.
+- Revisión visual Chromium de mockups M1–M10 y páginas productivas M1–M10: no se detectan overflow global ni imágenes rotas en QA 47108360094.
+- axe run 47108360094: 0 violaciones, pero incomplete en M7 (4 iframes externos sin posibilidad de análisis cross-origin), M8 móvil y M10 móvil (contraste no determinable por celdas parcialmente recortadas dentro de wrappers desplazables).
+- M7 iframes tienen title; el análisis interno del contenido externo no se puede hacer desde el origen del manual.
+- Se inicia MAN-UX114/117-AXE-TABLE-CONTRAST: añadir verificación explícita de contraste computado para las celdas M8/M10, sin retirar scroll accesible ni cambiar contenido.
+- Umbral WCAG AA para texto normal: 4.5:1; verificar 18 celdas M8 y 10 celdas M10 en móvil/escritorio.
+- Beta posterior al despliegue no bloquea.
