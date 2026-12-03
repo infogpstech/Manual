@@ -146,3 +146,10 @@ Fecha: 2026-12-03.
 ### MAN-M4-SPLICE-STRUCTURE-001 — pulido editorial
 - Se eliminaron las referencias metadiscursivas «Según la fuente de capacitación» y «La fuente describe» de las instrucciones visibles al técnico; el contenido operativo permanece igual.
 - Respaldo exacto previo M4: blob no versionado `fd388d36ac641f79c302f8512add3597e28eb96b`. QA pendiente.
+
+
+## MAN-M4-TERMINALES-REVIEW-001 — auditoría de terminales remachables
+- **Estado:** AUDITADA; implementación parcial de estructura bloqueada por validación técnica.
+- Auditoría/plan: `Auditoria_MAN-M4-TERMINALES-REVIEW-001.md`, `Plan_MAN-M4-TERMINALES-REVIEW-001.md`.
+- Contenido general de selección/crimpado y terminales de anillo/horquilla está presente; requiere estructura semántica.
+- Se bloquea la publicación del pinout blanco/café 85/30, expansión de terminal con probador de línea y modificación de terminal redonda hasta validación técnica específica.

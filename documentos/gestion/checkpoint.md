@@ -1,13 +1,3 @@
-### MAN-CP-MAN-IMG-ALIGNMENT-COMPLETE
-- Fecha: 2026-12-03. HEAD base: d020603c54f3309f8825a64fba1b91a9e0777a51. Rama: redesign/manual-ux-2026-11-30.
-- Run final 47139830559: 67/67 PASS; navegación/teclado SUCCESS; axe-core SUCCESS; Pages run 47139825964 SUCCESS.
-- M3 390/1366: cuatro infografías con límites del formulario; formulario único WebP canónico con enlace ampliado; alturas 100/120px de las imágenes de encendido; párrafo redundante ausente y M4/M7 preservados.
-- Pareja 21/22: 2 imágenes cargadas, 260px, misma fila; scroll interno móvil 812/308px, hint visible solo móvil, aria-describedby/region/tabindex correctos; sin overflow de página.
-- Artefacto QA visual: 15745415758. QA navigation: 15744471572. QA accessibility: 15744181146.
-- Bloque de imágenes M3 COMPLETADO. Siguiente prioridad: redactar e integrar M11 ST-907; después M12 JC371 requiere resolver discrepancia de ubicación del parabrisas antes de fijar el punto de montaje. main no modificada.
-
-
-
 ### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-REGISTERED
 - Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. HEAD de inicio: a17cb33022eed5f72e544fcb54b712983ff2175b.
 - Se registra la alineación horizontal de seis imágenes M7 (cuatro de configuración de relé y dos de empalmes) y la auditoría global de M1–M10.
@@ -286,3 +276,10 @@
 - Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
 - Respaldo M4 previo: blob no versionado `fd388d36ac641f79c302f8512add3597e28eb96b`.
 - Se retiraron dos referencias metadiscursivas a la fuente en el texto visible del manual; las instrucciones técnicas no cambian. QA pendiente.
+
+### MAN-CP-M4-TERMINALES-REVIEW-001 — auditoría de §4.3
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Fuente Parte IV SHA verificado: `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- M4 4.3 contiene los criterios generales de selección/crimpado y conexiones de chasis/batería, pero requiere estructura semántica.
+- Pinout blanco/café 85/30, expansión de terminal con probador y modificación de terminal redonda quedan bloqueados hasta validación técnica.
+- Auditoría/plan: `Auditoria_MAN-M4-TERMINALES-REVIEW-001.md`, `Plan_MAN-M4-TERMINALES-REVIEW-001.md`.

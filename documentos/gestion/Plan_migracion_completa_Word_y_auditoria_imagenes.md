@@ -128,3 +128,11 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Sustituir medida 4–5 cm no respaldada por longitud necesaria, siguiendo Parte II.
 - [ ] Revisar diff y ejecutar QA.
 - [ ] Mantener detalles de empalme T por calibre pendientes de validación técnica.
+
+
+## Auditoría M4 §4.3 — terminales remachables
+- [x] Comparar M4 con Parte IV.
+- [x] Confirmar que las recomendaciones generales de crimpado, terminales de anillo/horquilla, chasis y batería ya están presentes.
+- [x] Identificar como bloqueados el pinout blanco/café 85/30, expansión de terminal con probador y modificación de terminal redonda.
+- [ ] Obtener validación técnica específica.
+- [ ] Estructurar HTML semántico solo para contenido aprobado.

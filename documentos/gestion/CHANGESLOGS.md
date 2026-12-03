@@ -1854,3 +1854,9 @@
 ## 2026-12-03 — pulido editorial M4 §4.2
 - Se retiraron referencias metadiscursivas a la fuente en el texto visible de Wester Short y corte mecánico; se mantienen las instrucciones y detalles técnicos.
 - Respaldo M4: blob no versionado `fd388d36ac641f79c302f8512add3597e28eb96b`. QA pendiente.
+
+
+## 2026-12-03 — MAN-M4-TERMINALES-REVIEW-001
+- Auditoría M4 §4.3: contenido general de terminales está presente pero requiere estructura semántica.
+- Se bloquean las instrucciones de pinout 85/30, expansión de terminal con probador y modificación de terminal redonda hasta validación técnica.
+- Sin cambios productivos en 4.3.
