@@ -125,3 +125,10 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - M7 conserva el testigo de motor; EPC y Check Engine no se equiparan.
 - Mockup M3 actualizado. Comparación inversa exacta; IDs duplicados 0; div balanceados; CSS sin cambios; Code Review estático sin bloqueantes.
 - QA visual real pendiente. No se añaden diagnósticos ni procedimientos.
+
+
+### Extensión MAN-UX-IMG-LOCK-001 — M3/M4 (2026-12-02)
+- M3 muestra lock/unlock como leyenda de los botones del control remoto en la figura de controles.
+- M4 incluye los iconos en las filas de verificación de bloqueo y apertura de seguros.
+- M3/M4 mockups alineados; comparación inversa exacta; IDs y estructura balanceados; CSS productivo sin cambios; Code Review estático sin bloqueantes.
+- Los iconos solo identifican los botones. No se generaliza su relación con bomba de combustible o ignición sin evidencia OEM específica. QA visual de navegador pendiente.
