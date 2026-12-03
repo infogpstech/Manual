@@ -1736,3 +1736,5 @@
 | 2026-12-03 | assets/images/m3_testigos_tablero_compacto.webp, modulos/modulo3.html, assets/css/style.css, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-DRAFT-INGEST-001 | Se sustituye la lámina de testigos por una versión compacta de 560×248 que conserva los siete símbolos y reduce su tamaño; se mantiene el listado textual accesible. Se retira el recorte temporal de Check Engine no utilizado. |
 
 | 2026-12-03 | assets/images/m3_testigos_tablero_compacto.webp, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-DRAFT-INGEST-001 | Se corrigen las etiquetas y el espaciado de la lámina compacta de siete testigos para evitar superposiciones, especialmente en TMS. |
+
+| 2026-12-03 | modulos/modulo3.html, scripts/qa/accessibility-manual.cjs, scripts/qa/visual-manual.cjs, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-DRAFT-INGEST-001 | Se separan los grupos de imágenes de M3, se actualiza el conteo de celdas de tablas M8 y se evita falso positivo al cargar el PDF embebido M11, manteniendo la validación HTTP. Pendiente rerun. |
