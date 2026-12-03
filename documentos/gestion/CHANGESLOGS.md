@@ -1669,3 +1669,6 @@
 
 
 | 2026-12-03 | .github/workflows/extraccion-fuentes.yml, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SOURCE-EXTRACT-TRIGGER-001 | Se elimina instalación de LibreOffice Draw sin consumidores en los integradores actuales, reduciendo dependencia de apt; extracción DOCX/PDF permanece con python-docx/PyMuPDF/Pillow. |
+
+
+| 2026-12-03 | documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md, documentos/gestion/Plan_implementacion_MAN-UX-MODULE-ST907-001.md, documentos/gestion/Plan_implementacion_MAN-UX-MODULE-JC371-001.md, documentos/gestion/Tareas_activas_25.md, documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-JC371-SOURCES-001 | Se auditan fuentes DOCX/PDF ST-907 y JC371, se documenta extracción/deduplicación y se crean planes M11/M12; M12 queda pendiente de confirmar ubicación de montaje. |

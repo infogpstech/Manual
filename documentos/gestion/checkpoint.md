@@ -597,3 +597,15 @@
 - Se elimina la instalación de LibreOffice Draw, que ya no tiene consumidor en el flujo actual; la extracción DOCX/PDF sigue usando python-docx/PyMuPDF/Pillow.
 - Respaldo workflow anterior: blob 268f9f938938f7e85fe7bbcdabbfe5c7b1dcb072.
 - Próximo: validar el workflow completo sin dependencia de apt/LibreOffice; revisar artefactos TXT/TSV. main intacta.
+
+
+### MAN-CP-MAN-UX-SOURCE-EXTRACT-TRIGGER-001-COMPLETE
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de workflow: e510c262b85e269b15b4897d55941c81cd39acf3.
+- Run 47132772301 SUCCESS; dynamic Pages run 47132768904 SUCCESS.
+- Extracción y mapeo: DOCX/PDF de 9 fuentes; 296 referencias DOCX mapeadas; inventario 645 filas, 293 PDF únicos nuevos, 24 páginas fallback, 261 medios DOCX, 97 duplicados reutilizados, 0 errores. Prueba local: 645 referencias, 524 archivos únicos, 97 duplicados reutilizados.
+- Los integradores image16/17, image14/15, seguridad M3, vectoriales WMF/EMF, formulario M3, herramientas M5 e iconos M7 finalizaron PASS, sin commits de contenido duplicado. Paridad Word/HTML generada y artefactos publicados.
+- Artefactos: fuentes-texto-trazabilidad ID 15739955147; fuentes-extraidas ID 15738585405 (expiran 2026-12-08).
+- Se descargaron y cotejaron DOCX/PDF de ST-907 y JC371; auditoría en documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md; planes M11/M12 creados. DOCX es fuente canónica de medios; PDF cotejo y visual; no se duplican recursos.
+- Hallazgo M12: contradicción en ubicación de la unidad (parte inferior central vs superior central detrás del retrovisor); confirmar antes de publicar.
+- Siguiente: ejecutar auditoría del bloque SMS/programación GPS y las correcciones editoriales/gráficas ya registradas; redactar M11/M12 tras revisión técnica. main intacta.

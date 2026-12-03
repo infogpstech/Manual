@@ -14,7 +14,8 @@ Fecha de registro: 2026-12-03.
 - Aceptación: búsqueda completa del manual, diff acotado, sin ejemplos de programación AT o consulta interna de equipos GPS fuera de un anexo autorizado.
 
 ## MAN-MODULE-ST907-BACKUP-001 — módulo de instalación de GPS de respaldo
-- **Estado:** REGISTRADA; extracción y auditoría de fuente pendientes.
+- **Estado:** FUENTE AUDITADA; redacción M11 pendiente de revisión técnica.
+- Auditoría: `documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md`; plan: `documentos/gestion/Plan_implementacion_MAN-UX-MODULE-ST907-001.md`.
 - Fuente primaria: `documentos/fuentes/GPS Tracker ST.docx`; PDF homónimo para cotejo visual/paginación. Evitar duplicar contenido entre ambos formatos.
 - Crear módulo adicional para instalación de unidad secundaria de respaldo a bordo junto con la unidad principal.
 - Requisito explícito del responsable: el ST-907 no debe instalarse cerca de la unidad GPS principal; debe contar con una fuente de alimentación constante, segura y alejada de la unidad GPS principal.
@@ -23,7 +24,8 @@ Fecha de registro: 2026-12-03.
 - Aceptación: módulo autónomo, sin duplicación de pasos comunes, referencias verificables a fuente y revisión de imágenes/diagramas con hashes para evitar duplicados.
 
 ## MAN-MODULE-JC371-DASHCAM-001 — módulo de instalación de Dashcam JC371
-- **Estado:** REGISTRADA; extracción y auditoría de fuente pendientes.
+- **Estado:** FUENTE AUDITADA; redacción M12 pendiente de resolver discrepancia de ubicación.
+- Auditoría: `documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md`; plan: `documentos/gestion/Plan_implementacion_MAN-UX-MODULE-JC371-001.md`.
 - Fuente primaria: `documentos/fuentes/Dashcam_JC371_Manual_v2.docx`; PDF homónimo para cotejo visual/paginación. Evitar duplicar contenido entre formatos.
 - Crear módulo adicional de instalación de la cámara Dashcam JC371.
 - Incluir únicamente especificaciones, conexiones, ubicaciones, pasos, advertencias y figuras respaldadas por la fuente. No extrapolar instrucciones entre modelos.

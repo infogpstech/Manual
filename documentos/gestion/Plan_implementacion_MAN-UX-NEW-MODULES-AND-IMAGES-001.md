@@ -39,3 +39,7 @@ Base protegida: main (NO MODIFICAR).
 - Chromium responsive/escritorio, navegación y teclado, axe-core, pruebas de Pages y revisión visual de capturas.
 - Actualizar tarea, auditoría, plan, changelog y checkpoint por commit.
 - No marcar como completada ninguna tarea hasta superar sus pruebas; Beta y limitaciones OEM se documentan explícitamente.
+
+
+## Auditoría de fuente completada — 2026-12-03
+La extracción y cotejo de GPS Tracker ST-907 y Dashcam JC371 ya se realizaron. Ver `documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md` y los planes separados M11/M12. DOCX se adopta como fuente primaria de medios y PDF para cotejo de paginación/figuras; se evitan duplicados exactos y perceptuales. M12 queda bloqueado para publicación hasta resolver la discrepancia de ubicación del parabrisas; M11 no debe inventar distancias, fusibles ni recorrido que la fuente no especifica.

@@ -129,3 +129,15 @@ Base protegida: main (NO MODIFICAR).
 - Respaldo workflow: blob 268f9f938938f7e85fe7bbcdabbfe5c7b1dcb072.
 - QA completo por push pendiente.
 
+
+
+### MAN-UX-SOURCE-EXTRACT-TRIGGER-001 — CERRADA — 2026-12-03
+- Run 47132772301 SUCCESS y dynamic 47132768904 SUCCESS.
+- Prueba local del extractor PASS: 645 referencias, 524 archivos únicos, 97 referencias duplicadas reutilizadas.
+- Extracción DOCX/PDF y mapa de imágenes PASS: 296 referencias DOCX.
+- Inventario PASS: 645 filas; 293 PDF únicos nuevos; 24 páginas fallback; 261 medios DOCX; 97 duplicados; 0 errores.
+- Todos los integradores 009C/009D/009E/009F, herramientas M5 e iconos M7 PASS; paridad Word/HTML PASS; artefactos publicados.
+- Artefactos 15739955147 (texto/trazabilidad) y 15738585405 (fuentes extraídas).
+- Se completó auditoría de fuente ST-907 y JC371; ver documentos/gestion/Auditoria_MAN-UX-ST907-JC371-SOURCES-001.md. M11/M12 tienen planes separados y no se han implementado todavía.
+- Próximo: revisar/retirar contenido de programación SMS GPS y continuar las tareas editoriales y gráficas registradas.
+
