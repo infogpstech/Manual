@@ -6298,3 +6298,15 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 - Regla de aceptación: vertical solo para infografías, órdenes de instalación y órdenes de trabajo; otras imágenes agrupadas por tema deben quedar horizontales. Móvil: scroll interno accesible si es necesario, sin reducir imágenes ni causar overflow de página.
 - Archivos a auditar: módulos M1–M10, assets/css/style.css, scripts/qa/visual-manual.cjs y scripts que procesan layout.
 - Próximo: auditar secuencias/contexto en todos los módulos, estilos y scripts; documentar grupos legítimos, excepciones y cambios mínimos antes de editar. main intacta.
+
+
+## Archivo adicional de checkpoint — 2026-12-03
+
+Se traslada el registro más antiguo para conservar 30 registros recientes. Contenido íntegro:
+
+### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-AUDIT-COMPLETE
+- Fecha: 2026-12-03. HEAD auditado: 60b7ea28120cf44ef472378b61b628afda46fcf8. Rama: redesign/manual-ux-2026-11-30.
+- Auditoría: documentos/gestion/Auditoria_MAN-IMG-HORIZONTAL-GROUPS-002.md; plan: documentos/gestion/Plan_implementacion_MAN-IMG-HORIZONTAL-GROUPS-002.md.
+- Respaldos: M7 4a3abcb81295cce9766b35cacae744a30a800c8d; CSS feef9900d81f1121fb5040b0a6e05335b94966e8; clasificador 9311e0f5d4d6156f657e3ea37c4c2851633a1423; QA 45f5ddf2a17146e09201e5cf772d89f61512d915.
+- Hallazgo: image-layout.js solo procesa .text-block; las tres parejas M7 son hijos contiguos de .panel. CSS móvil apila .image-sequence.
+- Próximo: detectar grupos contiguos en .panel y .text-block, agregar región accesible/aviso móvil, CSS horizontal sin reducción y QA global M1–M10 a 390/1366. Excepciones verticales: infografías y órdenes independientes. main intacta.

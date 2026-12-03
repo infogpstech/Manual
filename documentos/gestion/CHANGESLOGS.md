@@ -1866,3 +1866,8 @@
 - Run `47200306280`, commit `a3f3591cca19d9e1290b4e145aa474d1b1059685`: 69/69 PASS; responsive, navegación/teclado y axe-core SUCCESS.
 - M4 4.2 estructurada y validada; M3, M5 y filtro PDF M11 revalidados en el mismo commit.
 - Pendiente: revisión visual manual M1–M11, validación técnica M4 4.3 y Beta manual M11.
+
+
+## 2026-12-03 — aclaración de alcance M4 §4.3
+- Las instrucciones ambiguas de expansión de terminal y modificación de terminal redonda ya existen en el texto actual; no se han modificado ni retirado.
+- Se registra que requieren decisión técnica formal antes de replicarlas, generalizarlas o editar su contenido. El pinout 85/30 permanece fuera del manual.

@@ -1,13 +1,3 @@
-### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-AUDIT-COMPLETE
-- Fecha: 2026-12-03. HEAD auditado: 60b7ea28120cf44ef472378b61b628afda46fcf8. Rama: redesign/manual-ux-2026-11-30.
-- Auditoría: documentos/gestion/Auditoria_MAN-IMG-HORIZONTAL-GROUPS-002.md; plan: documentos/gestion/Plan_implementacion_MAN-IMG-HORIZONTAL-GROUPS-002.md.
-- Respaldos: M7 4a3abcb81295cce9766b35cacae744a30a800c8d; CSS feef9900d81f1121fb5040b0a6e05335b94966e8; clasificador 9311e0f5d4d6156f657e3ea37c4c2851633a1423; QA 45f5ddf2a17146e09201e5cf772d89f61512d915.
-- Hallazgo: image-layout.js solo procesa .text-block; las tres parejas M7 son hijos contiguos de .panel. CSS móvil apila .image-sequence.
-- Próximo: detectar grupos contiguos en .panel y .text-block, agregar región accesible/aviso móvil, CSS horizontal sin reducción y QA global M1–M10 a 390/1366. Excepciones verticales: infografías y órdenes independientes. main intacta.
-
-
-
-
 ### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-IMPLEMENTED
 - Fecha: 2026-12-03. HEAD base: 09aee7b8f774fa98cd1ab06ddb9afb0a760e8272. Rama: redesign/manual-ux-2026-11-30.
 - Respaldos exactos: image-layout.js 9311e0f5d4d6156f657e3ea37c4c2851633a1423; CSS feef9900d81f1121fb5040b0a6e05335b94966e8; QA 45f5ddf2a17146e09201e5cf772d89f61512d915.
@@ -281,3 +271,9 @@
 - M4 §4.2 con HTML semántico, uso del Wester Short, retiro de medida no respaldada y detalles completos de encintado: validada.
 - También quedan validados los lotes M3 2A/limpieza, M5 2B/2C y el filtro PDF M11.
 - Pendientes: revisión visual manual de grupos M1–M11; revisión técnica de M4 §4.3; Beta manual M11.
+
+### MAN-CP-M4-TERMINALES-REVIEW-001 — alcance aclarado
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- Las instrucciones de expansión de terminal con probador y modificación de terminal redonda ya aparecen en M4 4.3; no se han cambiado ni retirado. Requieren decisión técnica sobre si se conservan, corrigen o eliminan.
+- El pinout blanco/café 85/30 permanece fuera del manual por falta de contexto de modelo/revisión/arnés.
+- Hasta resolverlo, no replicar ni generalizar estos procedimientos. No hay cambios productivos en 4.3.
