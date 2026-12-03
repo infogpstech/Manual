@@ -125,3 +125,11 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - La comparación de consumo con GPS conectado/desconectado es distinta de desconectar la batería y solo podría evaluarse con procedimiento autorizado para el vehículo y equipo.
 - M4 línea 256 recomienda no requerir desconexión de terminal de batería/chasis; M8 prohíbe pruebas genéricas no autorizadas. Sin contradicción detectada en los pasajes actuales.
 - Sin cambios productivos. Continuar auditoría contextual de los candidatos restantes.
+
+
+## Continuidad de revisión contextual — 2026-12-03
+- Se amplió la revisión de Parte VI a los bloques 21–134 y de Parte VII a 21–660, contrastando los temas con M4, M6 y M8.
+- Parte VI: quedan bloqueados los métodos de corte/ignición, manipulación de sensores de puerta, señales de apertura y afirmaciones por modelo sin documentación OEM. Las recomendaciones generales de empalmes/alimentación se solapan con M4; evitar duplicados.
+- Parte VII: pinouts de parlante/buzzer/sensores quedan pendientes de fichas oficiales exactas. Los requisitos generales de instalación (57–366) se solapan con módulos existentes. Desinstalación/reactivación (368–486) requiere cotejo granular con M6; diagnóstico (487–660) con M7/M8/M5.
+- La clasificación anterior es contextual y por bloques temáticos; no equivale a cerrar todos los candidatos heurísticos. No se modifica contenido productivo.
+- Siguiente tramo: cotejar Parte VII 368–660 bloque a bloque con M6/M7/M8, identificar brechas válidas y registrar cada decisión. Mantener abiertos los bloqueos OEM y MAN-UX-SAFETY-011.
