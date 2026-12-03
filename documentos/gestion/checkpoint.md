@@ -2515,3 +2515,8 @@
 ### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
 - Auditoría M9 registra respaldos, blobs, comparación exacta y pruebas estáticas; QA navegador pendiente.
 - Commit: `995517e67d271ca591a5d23d3b33aaa4967caf28`.
+
+
+### MAN-CP-MAN-UX-IMG-GAPS-001-M9-RESULT
+- Plan UX096 actualizado con resultado parcial M9 y pendientes de brechas visuales.
+- Commit: `9cf857d7dda671c1a650dd6b80da867431f7f418`.
