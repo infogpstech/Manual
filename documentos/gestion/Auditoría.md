@@ -4654,3 +4654,10 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - Se crea una auditoría automatizada en Chromium de portada y módulos M1–M10 en móvil/escritorio, expandiendo acordeones para escanear contenido.
 - Se registran reglas WCAG A/AA, best-practice, impacto, nodos afectados e incomplete; las críticas/serias bloquean, las restantes requieren triage.
 - No se realizan cambios de aplicación antes de revisar evidencia. Lector de pantalla manual permanece necesario.
+
+
+### MAN-UX106 — primer barrido axe-core y corrección M6 (2026-12-03)
+- Run `47007561701`: axe-core completó 22 escaneos (index + M1–M10 × 390/1366 px). Sin violaciones críticas/serias confirmadas. Se detectó una violación moderada `heading-order` en M6 a ambos viewports: el primer h3 de 6.6 y 6.7 saltaba desde h1 sin h2.
+- M6 corregido: «Preparación y localización» y «Evaluación inicial» pasan a h2 con clase visual aislada que conserva el tamaño de h3; los subtítulos siguientes permanecen h3. Texto y orden sin cambios.
+- El reporte inicial marcó `color-contrast` y `frame-tested` como incomplete en algunas páginas móviles/embeds. Se amplía el script para registrar nodos/targets y poder triagear esas comprobaciones; incomplete no se considera PASS.
+- Sin cambios de procedimiento técnico, cableado ni contenido.

@@ -29,7 +29,7 @@ const scans=[],fatal=[];
      const counts={critical:0,serious:0,moderate:0,minor:0};
      for(const v of violations)counts[v.impact]=(counts[v.impact]||0)+1;
      for(const v of violations.filter(v=>v.impact==='critical'||v.impact==='serious'))fatal.push(target.name+'/'+width+': '+v.id+' ('+v.impact+') x'+v.nodes.length);
-     scans.push({page:target.name,url:target.url,viewport:{width,height:900},httpStatus:response?.status(),violations:violations.length,counts,violationDetails:violations,incomplete:results.incomplete.length,incompleteRules:results.incomplete.map(x=>({id:x.id,impact:x.impact})),passes:results.passes.length,pageErrors:errors});
+     scans.push({page:target.name,url:target.url,viewport:{width,height:900},httpStatus:response?.status(),violations:violations.length,counts,violationDetails:violations,incomplete:results.incomplete.length,incompleteRules:results.incomplete.map(x=>({id:x.id,impact:x.impact,nodes:x.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))})),passes:results.passes.length,pageErrors:errors});
      await page.screenshot({path:path.join(OUT,target.name+'-'+width+'.png'),fullPage:true,animations:'disabled'});
     }catch(e){fatal.push(target.name+'/'+width+': '+e.message);scans.push({page:target.name,viewport:{width,height:900},error:e.message,pageErrors:errors});}
     finally{await page.close();}

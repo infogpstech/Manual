@@ -204,3 +204,7 @@
 .feasibility-flow,.diagnostic-flow{list-style:none;counter-reset:feasibility-step;margin:18px 0;padding:0;display:grid;gap:10px}
 .feasibility-flow li,.diagnostic-flow li{counter-increment:feasibility-step;position:relative;padding:14px 16px 14px 58px;border:1px solid var(--border);border-radius:8px;background:var(--surface-soft)}
 .feasibility-flow li::before,.diagnostic-flow li::before{content:counter(feasibility-step);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--primary);font-weight:700}
+
+
+/* MAN-UX106 — jerarquía semántica de subsecciones M6 */
+h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}

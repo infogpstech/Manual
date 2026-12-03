@@ -1419,3 +1419,6 @@
 
 
 | 2026-12-03 | .github/workflows/qa-visual-manual.yml, scripts/qa/accessibility-manual.cjs, documentos/gestion/Plan_implementacion_UX106.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX106 | Se incorpora auditoría Chromium + axe-core de index y M1–M10 en 390/1366 px, con acordeones expandidos y reporte de impactos/incomplete. Sin cambios productivos; ejecución pendiente. |
+
+
+| 2026-12-03 | modulos/modulo6.html, assets/css/style.css, scripts/qa/accessibility-manual.cjs, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_10.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX106 | Se corrige jerarquía de encabezados M6 (h3→h2 en primeras subsecciones 6.6/6.7, tamaño visual conservado) y se amplía informe axe-core para detallar nodos incomplete. Reejecución pendiente. |

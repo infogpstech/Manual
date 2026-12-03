@@ -2788,3 +2788,10 @@
 - Se añade job Chromium + axe-core para index y M1–M10 a 390/1366 px (22 escaneos); módulos con acordeones expandidos.
 - Reglas WCAG 2.0/2.1 A/AA y best-practice; reporta violaciones por impacto e incomplete; críticas/serias bloquean.
 - Sin cambios productivos. Ejecución pendiente.
+
+
+### MAN-CP-MAN-UX106-M6-HEADING-FIX
+- Run `47007561701`: 22 escaneos axe-core; 0 critical/serious, 1 moderate heading-order en M6 (360? no: viewports 390/1366).
+- Se cambia a h2 el primer subencabezado de los acordeones 6.6 y 6.7; regla CSS `.m6-subheading` mantiene tamaño visual 1.15rem. Blob M6 previo `e7bf2f0c0cfbed71edb98d7424b4f8d871d2cf18`.
+- `color-contrast` y `frame-tested` permanecen incomplete en determinados estados; el script ahora guarda nodos y targets para análisis. Sin cambios técnicos.
+- Pendiente repetir axe y revisar incomplete.

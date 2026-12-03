@@ -167,3 +167,10 @@
 - Hallazgos críticos/serios hacen fallar job; moderados/menores requieren triage. No equivale a certificación WCAG.
 - Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/accessibility-manual.cjs`; artefacto JSON/Markdown/capturas.
 - Sin cambios de aplicación; primero analizar resultados y luego implementar correcciones seguras.
+
+
+### MAN-UX106 — primera ejecución y corrección de jerarquía M6
+- Run `47007561701`: 22 escaneos; 0 violaciones críticas/serias, una moderada `heading-order` en M6 (móvil/escritorio). M6 tenía h3 como primer encabezado dentro de 6.6 y 6.7.
+- Se corrige semántica a h2 para «Preparación y localización» y «Evaluación inicial», manteniendo apariencia con regla CSS local; resto de subtítulos h3. Texto intacto.
+- axe-core dejó `color-contrast` y `frame-tested` como incomplete en páginas específicas. El script ahora captura targets/HTML/resumen de nodos incomplete para revisión.
+- Repetir auditoría; lector de pantalla y contraste manual siguen pendientes.
