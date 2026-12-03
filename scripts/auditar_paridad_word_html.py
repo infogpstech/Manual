@@ -8,7 +8,7 @@ import csv, re, unicodedata
 SRC = Path("extraccion")
 OUT = SRC / "word_html_parity.tsv"
 MD = SRC / "word_html_parity.md"
-MODULES = [Path(f"modulos/modulo{i}.html") for i in range(1, 11)]
+MODULES = [Path(f"modulos/modulo{i}.html") for i in range(1, 12)]
 TAGS = {"h1", "h2", "h3", "h4", "p", "li", "td", "th", "figcaption", "summary"}
 STOP = {"para","como","este","esta","desde","donde","cuando","debe","deben","puede","pueden","vehiculo","vehículo","sistema","instalacion","instalación","gps","que","con","por","del","las","los","una","uno","sus","sobre","entre","tambien","también","ser","sin","mas","más","se","al","el","la","y","o","en","a","un","es","no"}
 
