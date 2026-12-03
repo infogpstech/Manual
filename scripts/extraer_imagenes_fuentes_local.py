@@ -85,6 +85,22 @@ def add_row(rows, source, kind, page, paragraph, context, target, state):
     })
 
 
+def has_meaningful_vector_drawings(page):
+    meaningful = []
+    for drawing in page.get_drawings():
+        rect = drawing.get("rect")
+        if rect is None or rect.width <= 2.5 or rect.height <= 2.5:
+            continue
+        if rect.width >= page.rect.width * 0.95 and rect.height <= 5:
+            continue
+        if rect.height >= page.rect.height * 0.95 and rect.width <= 5:
+            continue
+        if rect.get_area() < 25:
+            continue
+        meaningful.append(drawing)
+    return meaningful
+
+
 def extract_pdf(path: Path, out: Path, rows, seen):
     if pymupdf is None:
         raise RuntimeError("Para extraer PDF instala PyMuPDF: python -m pip install pymupdf")

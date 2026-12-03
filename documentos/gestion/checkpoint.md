@@ -537,3 +537,8 @@
 - La inspección visual de páginas 2–8 y 37 identificó dos marcas finas de encabezado/pie, no diagramas; se filtran trazos decorativos y se mantienen como revisión solo dibujos con área significativa.
 - Se corrige fallback de alt de M12 para usar el párrafo actual, no el texto residual del último bloque; se descartan etiquetas automáticas genéricas.
 - Próxima validación: rerun y revisar inventario vectorial/alt final.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — completar helper local
+- Se detectó en revisión estática que el extractor local llamaba a has_meaningful_vector_drawings sin tener definida la función (la firma real no coincidía con el patrón de inserción).
+- Se incorpora la misma clasificación geométrica que el extractor principal antes de ejecutar el rerun. No afecta la extracción principal ya completada ni modifica main.
