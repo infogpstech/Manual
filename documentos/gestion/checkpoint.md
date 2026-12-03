@@ -263,3 +263,12 @@
 - Batería: se debe respetar la recomendación de no desconectarla. En determinados modelos, desconectar/reconectar puede encender testigos; en algunos Honda, estos solo se apagan al conducir, y el técnico no tiene permitido conducir el vehículo. No recomendar desconectar la batería ni conducir para apagar testigos; no generalizar el ejemplo a todos los modelos.
 - Solo se actualizan normas y registros de gestión; no se modifica ningún procedimiento del manual ni se toca `main`.
 - Próxima continuidad: aplicar este criterio al revisar los procesos de las Partes I/II/IV/V y continuar MAN-UX115; mantener las tareas abiertas hasta su verificación.
+
+### MAN-CP-MAN-UX115-M2-QA-AND-PART-VI-VII-CONTINUATION
+- Fecha: 2026-12-03. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de inicio: `26e470ccdbac79bca51d468be221b8adfe69a5cc`.
+- QA M2 probado en commit `828ed9c6fcd1fd294a8cd21331ba07e6717d5b18`; workflow `47036520778` SUCCESS. Jobs axe-core, navegación/teclado y responsive SUCCESS.
+- M2 axe 390/1366: HTTP 200, 0 violaciones, 0 incomplete. Reporte global REVIEW por iframes externos M7 y un incomplete M10; no afecta el resultado aislado M2.
+- Captura M2/390 inspeccionada; sin overflow horizontal observado. No se ha probado el servicio de audio en un vehículo ni se certifica compatibilidad de hardware.
+- Se mantiene MAN-UX115 abierta. Próxima actividad: clasificación contextual de 106 candidatos de Parte VI y 665 de Parte VII, con contraste de la fuente y los módulos actuales.
+- Restricciones: MAN-UX-SAFETY-011 sigue bloqueada P0; no importar listas de vehículos, pinouts, cableado o métodos de corte sin evidencia OEM verificable. Aplicar MAN-EDITORIAL-NOLEGAL-001 y MAN-PROCESS-FIDELITY-001. No modificar `main`.
