@@ -4509,3 +4509,9 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - M7: L200 2025 en 129–134; corte de motor de arranque «más seguro» en 153–155; motocicletas en 166–178; prueba invasiva en 355–358. Todo permanece sin modificar y sujeto a revisión OEM/técnica.
 - M9: factibilidad general en 33–41, sin lista específica de modelos.
 - Code Review de alcance: no se recomienda edición funcional sin fuente OEM. Se mantienen los bloqueos P0; no se realizaron pruebas eléctricas ni se declara validación técnica.
+
+
+### MAN-SRC-CONTENT-009 — reconciliación de la figura de candados (2026-12-02)
+- Aclaración del usuario: la imagen compuesta con filas de candados procede de una extracción completa incorrecta; la figura fuente estaba recortada para mostrar un único icono. No representa una secuencia didáctica ni un conjunto de botones.
+- Se actualiza la decisión de Parte V image13 y la huella repetida V image13/VI image9: no publicar ni reutilizar como lámina compuesta; mantener el archivo fuente original intacto.
+- Los recursos correctos en la web son los PNG individuales lock/unlock, ubicados inline en M7 junto a las acciones correspondientes. El WebP compuesto ya fue retirado del módulo, mockup y repositorio tras búsqueda de referencias.
