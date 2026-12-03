@@ -100,3 +100,8 @@ Fecha de registro: 2026-12-03.
 - Aceptación: inventario de todas las imágenes y grupos; justificar excepciones verticales; pruebas visuales a 390px y escritorio; todas las imágenes cargan, sin overflow, sin cambios de contenido ni duplicación.
 - Cada commit debe actualizar checkpoint y changelog. No modificar `main`.
 
+
+
+### MAN-IMG-HORIZONTAL-GROUPS-002 — corrección de instrumentación QA
+- 2026-12-03: el bloque productivo calculaba `imageSequences`, pero omitía esa propiedad del objeto `metrics` retornado. Las aserciones la consultaban y provocaban excepciones/FALSE FAIL en M1–M10, ambos viewports.
+- Corrección: incluir `imageSequences` en el retorno de métricas productivas. Se mantienen intactos los criterios de aceptación; no se modifica el código visual. Pendiente repetir Chromium/Actions y revisar artefactos antes de cerrar.

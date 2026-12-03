@@ -739,3 +739,10 @@
 - QA inspecciona grupos en M1–M10 a 390/1366px, carga/alineación/accesibilidad y las seis imágenes requeridas de M7.
 - Pendiente: Code Review y Actions (responsive, navegación, axe, Pages), inspección de capturas y correcciones si fallan. main intacta.
 
+
+
+### MAN-CP-MAN-IMG-HORIZONTAL-GROUPS-002-QA-FIX
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30. Commit padre: 73b47028e60f9ac2600f3b939e415bb96df58b54.
+- Causa: `visual-manual.cjs` calculaba `imageSequences` en el bloque productivo, pero no lo incluía en el objeto `metrics` retornado. Las aserciones accedían a `metrics.imageSequences` y generaban fallos por propiedad undefined en M1–M10, móvil/escritorio.
+- Cambio: se agrega `imageSequences` al retorno productivo, reutilizando el cálculo existente de grupos, carga/alineación, role, aria-label, tabindex, overflowX y aviso móvil.
+- No se modificaron estilos ni contenido del manual y no se relajaron controles. Próximo: ejecutar Chromium responsive, inspeccionar capturas, repetir navegación/axe y confirmar Pages. No cerrar sin PASS.

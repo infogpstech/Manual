@@ -27,3 +27,7 @@ Completada. Ver Auditoria_MAN-IMG-HORIZONTAL-GROUPS-002.md. Los seis recursos es
 
 ## Estado
 Plan creado; implementación pendiente.
+
+
+## Corrección de instrumentación — 2026-12-03
+El cálculo de `.image-sequence` ya existía en la medición productiva, pero su resultado no se exportaba dentro de `metrics`. Se añade `imageSequences` al objeto retornado para que las aserciones responsive puedan ejecutarse. No se cambia código visual ni se rebajan controles. Repetir QA integral y revisar capturas.

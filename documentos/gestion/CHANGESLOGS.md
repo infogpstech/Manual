@@ -1702,3 +1702,5 @@
 
 
 | 2026-12-03 | assets/js/image-layout.js, assets/css/style.css, scripts/qa/visual-manual.cjs, documentos/gestion/Tareas_activas_26.md, checkpoint.md | MAN-IMG-HORIZONTAL-GROUPS-002 | Se implementa detección de grupos contiguos en paneles y bloques de texto, fila horizontal con scroll interno accesible y pruebas globales de alineación en M1–M10. |
+
+| 2026-12-03 | scripts/qa/visual-manual.cjs, documentos/gestion/Tareas_activas_26.md, documentos/gestion/checkpoint.md, documentos/gestion/Auditoria_MAN-IMG-HORIZONTAL-GROUPS-002.md, documentos/gestion/Plan_implementacion_MAN-IMG-HORIZONTAL-GROUPS-002.md | MAN-IMG-HORIZONTAL-GROUPS-002 | Se corrige la omisión de `imageSequences` en el retorno de métricas productivas; se conservan todos los criterios de QA y queda pendiente repetir Actions/Chromium y revisar artefactos. |

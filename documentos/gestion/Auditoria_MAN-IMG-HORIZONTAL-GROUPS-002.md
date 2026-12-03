@@ -38,3 +38,9 @@ Estos SHA son respaldos exactos previos a la implementación.
 
 ## Estado
 Auditoría estática completada; sin cambios productivos. Próximo: implementación controlada y QA Chromium 390/1366, navegación, axe y Pages.
+
+
+## Revisión de QA — 2026-12-03
+- Hallazgo: el bloque productivo ya calculaba `.image-sequence`, pero omitía `imageSequences` al retornar `metrics`; las aserciones consumían una propiedad ausente y disparaban excepciones que se contabilizaban como fallos responsive.
+- Corrección aplicada: incluir `imageSequences` en el objeto retornado por la medición productiva, sin modificar el cálculo ni relajar criterios.
+- Estado: corrección de instrumentación preparada; pendiente ejecutar workflow Chromium, inspeccionar capturas y confirmar navegación, axe y Pages. No declarar PASS antes de resultados verificables.
