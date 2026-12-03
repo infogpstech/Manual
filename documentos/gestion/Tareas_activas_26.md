@@ -125,3 +125,19 @@ Fecha de registro: 2026-12-03.
 - **Correcciones QA pendientes de validar:** run `47178128524` detectó agrupación semántica accidental en M3, conteo obsoleto de celdas de M8 y falso positivo `ERR_ABORTED` del PDF embebido en M11. Commits de corrección: `f7551af118218340d6d6696be0d488fc1606b2da`, `9b22cf4fb9ae487fed621bfac14ee0fe5c72f77a` y `aa57cf6a0144b4b8a02d4c55144af3c05754c3b0`. Repetir las suites y revisar los resultados; no marcar QA como PASS antes de ello.
 - **Navegación validada:** run `47179260780`, 122/122 PASS para índice de 11 módulos, 67 enlaces, teclado, búsqueda, formulario y deep links M1–M11. Responsive y axe siguen pendientes en ese run.
 - **Siguiente:** terminar la revisión humana de candidatos por parte/módulo, integrar únicamente diferencias confirmadas y ejecutar QA responsive/navegación/axe. Actualizar trazabilidad en cada commit. No modificar `main`.
+
+
+## MAN-WORD-MIGRATION-002 — terminar migración de los siete documentos Word
+- **Estado:** EN EJECUCIÓN — plan por fases registrado en `documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md`.
+- Fuentes: `documentos/fuentes/Manual Borrador_parte I.docx` a `parte VII.docx`; el PDF consolidado se usa para cotejo, con prioridad del Word en discrepancias.
+- Comparar párrafos, listas, tablas, advertencias y pies de figura contra M1–M11; integrar solo omisiones confirmadas, sin duplicar ni universalizar instrucciones específicas.
+- Recuperar/verificar los artefactos de extracción y trazabilidad antes de cerrar la matriz; ampliar el auditor Word→HTML para incluir M11.
+- Registrar decisiones, referencias a parte/sección/página, exclusiones y QA en checkpoint/changelog.
+
+## MAN-IMG-GROUPS-AUDIT-003 — revisión visual integral de grupos de imágenes
+- **Estado:** EN EJECUCIÓN — corrección inicial M3 aplicada; QA visual pendiente.
+- Revisar M1–M11 en móvil (390 px y 768 px) y escritorio; verificar orden, alineación, nitidez, proporción, leyendas, alt, anchuras y overflow.
+- Corregir scroll horizontal accidental causado por contenedores que ocupan más ancho que la pantalla; conservar scroll interno solo en grupos intencionales y accesibles.
+- En M3, alinear visualmente los testigos de tablero y EPC en un grupo compacto; la cuadrícula debe poder reducirse sin generar overflow del documento.
+- Preparar mockups de composición para grupos ambiguos y comparar capturas antes/después.
+- Commit M3: `60508e6404a8f1fff529f1fde833f19d87be9b87`; CSS: `6f8d690e72730cecb51a053bfe5b1ddce5856c5d`. Pendiente validar responsive/visual.
