@@ -1,11 +1,5 @@
 
 
-### MAN-CP-MAN-UX114-117-SECOND-PASS
-- Fecha: 2026-12-03. HEAD previo al registro: `23d1ce44c1f85d150c787a923952b2a81f7bc419`.
-- MAN-UX112 y MAN-UX113 cerradas según run 47021804830: 63/63 visual, 105/105 navegación, axe 22 escaneos/0 violaciones, Pages SUCCESS.
-- MAN-UX114/117 avanzan: títulos M4/M7/M8/M9 simplificados; tarjetas de pasos M3/M8/M9 alineadas a izquierda; párrafos mantienen justificación y guionado.
-- Commit de producto `23d1ce44c1f85d150c787a923952b2a81f7bc419`; QA completo pendiente.
-
 ### MAN-CP-MAN-UX114-117-115-PROGRESS
 - Fecha: 2026-12-03. HEAD previo: `eafc0b15972564444b689fe613438a12fa9528f4`.
 - MAN-UX114/117: commit 23d1ce4; run 47023437636 PASS (63 responsive, 105 navegación, axe 22/0); Pages SUCCESS en 47023560829. Capturas M3/M9 móviles inspeccionadas.
@@ -232,3 +226,13 @@
 - Respaldos M2/M4: d1c61890d32d340c7894edc1d0590d63b52617bb / 05f9b280b73493a714e48b52605eabcffcd28623.
 - Implementar solo contenido general y verificable. Pinouts, colores, compatibilidad/modelos y configuraciones concretas permanecen bloqueados sin documentación OEM exacta. No importar reglas de micrófono 6–16 ni cambiar proceso de batería.
 - Próximo: editar M2 2.3.5–2.3.6 y M4 4.1; ejecutar Code Review y QA.
+
+### MAN-CP-MAN-UX115-POWER-PERIPH-IMPLEMENTED
+- Fecha: 2026-12-03. Rama: redesign/manual-ux-2026-11-30.
+- Commit de inicio: 4620a2ddceeab060d6dbb3825a89b668f64d544a.
+- Se implementa MAN-UX115-POWER-PERIPH-01 en M2 2.3.5–2.3.6 y M4 4.1.
+- M2: explicación general de buzzer y sensores de temperatura/nivel de combustible; sin pinouts, colores, compatibilidad por modelo ni calibraciones universales.
+- M4: criterio para no usar líneas de sensores/circuitos críticos como fuente y comprobar capacidad de circuito según documentación técnica.
+- Respaldos M2/M4: d1c61890d32d340c7894edc1d0590d63b52617bb / 05f9b280b73493a714e48b52605eabcffcd28623.
+- Code Review estático preliminar PASS. QA Chromium responsive, navegación/teclado, axe-core y Pages pendientes.
+- Próximo: validar diff, etiquetas/IDs y ejecutar workflow QA; revisar artefactos antes de cerrar.

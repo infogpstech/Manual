@@ -196,3 +196,10 @@ Clasificar manualmente los candidatos del comparador Word→HTML sin asumir que 
 - Límites: no importar bloques 6–16 de micrófono (ocultamiento/confidencialidad), pinouts del parlante/buzzer/sensores ni métodos de corte. No recomendar desconectar batería.
 - Respaldos: M2 d1c61890d32d340c7894edc1d0590d63b52617bb; M4 05f9b280b73493a714e48b52605eabcffcd28623.
 - QA: diff acotado, revisión editorial/técnica, Chromium responsive, navegación/teclado, axe-core y Pages.
+
+
+### Implementación — MAN-UX115-POWER-PERIPH-01
+- M2 2.3.5–2.3.6: contenido general de buzzer y sensores de temperatura/nivel de combustible, condicionado a compatibilidad exacta y documentación del fabricante.
+- M4 4.1: selección de fuente de alimentación sin usar líneas de sensores/circuitos críticos y comprobación de capacidad para el consumo del GPS y accesorios.
+- Se excluyeron pinouts, colores, salidas, calibraciones y compatibilidad por modelo sin evidencia OEM. No se importó el contenido de micrófono 6–16 ni se modificó el proceso de batería.
+- Code Review estático preliminar PASS. QA pendiente.

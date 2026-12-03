@@ -5065,3 +5065,11 @@ Blobs originales en HEAD `86ad6b2a5861f49e6869ae47b8916d2e01c3da8c` disponibles 
 - Bloques 124–134: M9 cubre vehículos no convencionales; M4 4.4.1 y 4.4.6 cubren pruebas manuales y validación con monitoreo. La verificación de accesorios se realiza solo si están instalados y admitidos.
 - Decisión: implementar contenido general sin pinouts/modelos en M2 2.3.5–2.3.6 y una advertencia de selección de alimentación en M4 4.1. No modificar procesos de batería ni introducir métodos de corte.
 - Respaldos exactos: M2 blob d1c61890d32d340c7894edc1d0590d63b52617bb; M4 blob 05f9b280b73493a714e48b52605eabcffcd28623.
+
+
+### MAN-UX115-POWER-PERIPH-01 — implementación y Code Review
+- M2: se añaden 2.3.5 Buzzer o zumbador y 2.3.6 Sensores de temperatura y nivel de combustible. El contenido describe función, compatibilidad requerida, documentación técnica y límites; no incorpora pinouts, colores, números de pin ni compatibilidad por modelo.
+- M4: se añade en 4.1 el criterio de selección de fuente: no alimentar desde líneas de sensores/circuitos críticos y comprobar la capacidad del circuito según especificaciones del equipo y vehículo.
+- Comparación con respaldos: M2 d1c61890d32d340c7894edc1d0590d63b52617bb; M4 05f9b280b73493a714e48b52605eabcffcd28623. Cambios limitados a las inserciones previstas.
+- Code Review estático: encabezados únicos; no se introducen pinouts ni colores; no se altera el proceso de batería; no se importa contenido de ocultamiento/confidencialidad del micrófono; los nuevos párrafos y listas se integran en las secciones existentes.
+- Pendiente: validar balance relativo de etiquetas/IDs, QA Chromium responsive, navegación/teclado, axe-core y Pages.

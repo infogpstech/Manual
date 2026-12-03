@@ -99,3 +99,11 @@
 - Contenido bloqueado: pinouts, colores, salida programable, compatibilidad de modelos, calibraciones o secuencias de conexión sin ficha OEM exacta. No importar reglas de ocultamiento/confidencialidad del micrófono de Parte VII 6–16.
 - Respaldos M2/M4: d1c61890d32d340c7894edc1d0590d63b52617bb / 05f9b280b73493a714e48b52605eabcffcd28623.
 - Próximo: implementar 2.3.5–2.3.6 y criterio de alimentación en M4 4.1; Code Review y QA.
+
+
+### Resultado de implementación MAN-UX115-POWER-PERIPH-01
+- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
+- M2: nuevas secciones 2.3.5 Buzzer y 2.3.6 Sensores de temperatura/nivel de combustible, sin pines, colores ni compatibilidad no verificada.
+- M4: nuevo criterio de selección de fuente en 4.1, con exclusión de líneas de sensores/circuitos críticos y verificación de capacidad según documentación técnica.
+- Code Review estático preliminar: PASS; cambio limitado al alcance, sin modificar proceso de batería.
+- QA Chromium/axe/Pages pendiente.
