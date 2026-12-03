@@ -1356,3 +1356,6 @@
 
 
 | 2026-12-02 | modulos/modulo3.html, documentos/gestion/mockups/mockup_editorial_m3.html, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/checkpoint.md | MAN-UX-INDICATORS-001 | Se añade EPC_CHECK.png como ejemplo visual en la verificación de testigos de M3, con alt y nota de variación por vehículo/consulta OEM. Mockup alineado; M7 mantiene el testigo de motor; CSS y procedimientos sin cambios. QA estática PASS; navegador pendiente. |
+
+
+| 2026-12-02 | documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX096.md, documentos/gestion/checkpoint.md | MAN-SRC-011-P | Revalidación estática de M2/M4/M7/M9 y actualización de líneas/blobs. Se mantienen bloqueos P0/OEM; sin cambios técnicos ni pruebas eléctricas. |
