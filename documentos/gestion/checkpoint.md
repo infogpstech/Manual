@@ -2621,3 +2621,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M4
 - Checklist M4 añade lock a la fila de bloqueo y unlock a la fila de apertura de seguros; las demás filas permanecen intactas.
 - Commit: `e4f7f43588962207a6313ae64c4013c79fb0e936`.
+
+
+### MAN-CP-MAN-UX-IMG-LOCK-001-M4-MOCKUP
+- Mockup M4 muestra los iconos lock/unlock en las mismas filas de verificación que producción, con estilo compacto.
+- Commit: `43535392e20dbb1ba915bcaa5651a15cf34828f8`.
