@@ -4493,3 +4493,11 @@ Actualizar el mockup M3 para cubrir el flujo completo de §3.1.6 y los apartados
 - **Decisión de diseño:** incorporar EPC como figura adicional inmediatamente después del panel general de testigos en M3, con alt literal («Indicador EPC iluminado en color ámbar sobre fondo oscuro») y nota cautelar: ejemplo sujeto a equipamiento del vehículo; consultar el manual del fabricante. No añadir diagnóstico, causas, pasos de prueba ni significado universal.
 - **Respaldos exactos:** M3 `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; mockup M3 `187a7cb13431afa99542eb8617101825ca14d588`; CSS `3b86ddeac0e75a077b34548c65d5791f00c14799` (solo lectura).
 - **Riesgo/dependencia:** la imagen no identifica por sí sola el significado de activación para todas las marcas/modelos; por ello el texto queda limitado a identificación visual y consulta OEM. No modificar M7, procedimientos de motor, ni CSS.
+
+
+### MAN-UX-INDICATORS-001 — implementación y Code Review estático (2026-12-02)
+- M3 blob previo `8809f21f0ed8df5df57b6d7aee75722b379ab5b9`; blob posterior `cf730edcf6e64b3eb1be68512ab4933a6b7ee18c`. Comparación inversa exacta: una figura `EPC_CHECK.png` insertada inmediatamente después de `m1_inspeccion_de_vehiculo_11.png`, con alt descriptivo y nota de variación por vehículo/consulta OEM.
+- Mockup M3 blob previo `187a7cb13431afa99542eb8617101825ca14d588`; blob posterior `9942bd4b213ba0306c6c8a728649cc9dddc3f9c7`. Comparación inversa exacta: una figura EPC añadida a la misma agrupación de testigos.
+- Recuento: 1 referencia EPC en M3 y 1 en mockup; Check Engine permanece en el panel original; M7 conserva el ejemplo de testigo de motor. Alt EPC presentes; IDs duplicados 0; div balance M3 0; viewport/media query mockup presentes.
+- CSS productivo sin cambios (blob `3b86ddeac0e75a077b34548c65d5791f00c14799`). Code Review estático: 0 blocking, 0 non-blocking. No se añadió diagnóstico ni procedimiento.
+- QA navegador real pendiente. La nota indica que la presencia/interpretación depende del vehículo y remite al manual del fabricante.
