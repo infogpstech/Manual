@@ -873,3 +873,9 @@
 - M8 §8.3: se amplió el diagnóstico del relé con zumbido/vibración y la revisión de periféricos, basado en Parte VII. Respaldo exacto: `documentos/gestion/respaldo_previo/modulo8.html.pre-MAN-WORD-MIGRATION-002`, commit `3492391665ecb8546f600e97194b0307b1f2efa7`. Implementación: `165374c7976bad59e854832067c8687e463aec55`.
 - QA run `47194816151` está en curso para navegación/teclado, responsive y axe. Run previo `47188744038` finalizó FAILURE; revisar sus logs y corregir antes de declarar PASS.
 - Siguiente prioridad: seguir migrando omisiones confirmadas desde las siete partes Word y cotejar con el PDF; priorizar contenido operativo general y seguro. No extrapolar pinouts, colores, valores ni procedimientos específicos de modelo.
+
+
+### MAN-CP-MAN-WORD-MIGRATION-002-BATCH-01-QA
+- Run `47194816151`: navegación/teclado SUCCESS; axe-core WCAG SUCCESS; responsive FAILURE.
+- Informe visual descargado, 69 ejecuciones: no se detectó overflow horizontal, imágenes rotas ni alt ausente en M1–M11; M2 renderizó correctamente en 390 y 1366 px. El fallo está concentrado en aserciones existentes de M3 (una imagen editorial no mide 260 px y conteo esperado de 5 pasos frente a 6) y en la carga del PDF de fuente en M11 que Chromium reporta como `ERR_ABORTED` al inspeccionar el embed. No son fallos causados por los cambios de M2/M5; revisar si las aserciones M3 están desactualizadas y filtrar el aborto esperado del PDF sin ocultar errores reales.
+- No cerrar responsive como PASS hasta corregir/revalidar estos puntos. La migración editorial continúa en paralelo.
