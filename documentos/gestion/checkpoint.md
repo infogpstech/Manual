@@ -2646,3 +2646,8 @@
 ### MAN-CP-MAN-UX-IMG-LOCK-001-M3-M4-RESULT
 - Changelog actualizado con la extensión de iconos en M3/M4.
 - Commit: `5c9bf46091c11d63910c8132c6ea7403b5ba2e4d`.
+
+
+### MAN-CP-MANUAL-LOCK-UNLOCK-REGRESSION
+- Regresión final: lock/unlock 1/1 en M3/M4/M7; 120 imágenes M1–M10 con alt, IDs únicos y div balanceados.
+- Commit: `53937f27afc2d974ef9d62d00c6e05212efe05a5`.
