@@ -17,7 +17,7 @@ Fecha: 2026-12-04.
 - Respaldo de M4: blob `467ba52cd2b82c69da33bf44759d2c57128a0a59`.
 
 ## MAN-A11Y-ARIA-GROUP-M3-001
-- **Estado:** corrección aplicada; QA posterior pendiente.
+- **Estado:** corrección aplicada; QA posterior pendiente en run 47323941780 (axe y responsive en curso; navegación PASS).
 - Commit: `fe26a71faddaa2991a3c9b04745f6dfd9aaabc1d`.
 - Cambio: `role="group"` añadido a `.dashboard-warning-layout` para validar semánticamente el nombre accesible de comparación de testigos.
 - Siguiente: confirmar axe-core, navegación/teclado, responsive y Pages en este commit.
@@ -26,3 +26,11 @@ Fecha: 2026-12-04.
 - Ejecutar revisión Beta manual de M3 en móvil (390 px) y escritorio (1366 px).
 - Revisar legibilidad, orden de secciones, imágenes/captions, enlaces profundos, interacción/teclado y coherencia del formulario de recepción.
 - Registrar evidencia y defectos reproducibles. No declarar Beta física del vehículo completada: requiere validación de operación real.
+
+
+## MAN-BETA-M3-RECEPCION-001
+- **Estado:** checklist preparado; ejecución en navegador físico/lector de pantalla pendiente.
+- Se añadieron pruebas específicas de recepción, OT/Tracklink, inspección, avisos de seguridad, medios, navegación y nombre accesible del grupo de testigos en `Pruebas_Beta_Manual.md`.
+- No se simula validación de vehículo real ni de formularios conectados.
+- Evidencia automatizada anterior: run 47323089607 con responsive/navegación/axe SUCCESS en el commit M4; screenshots M3 a 390/1366 disponibles como referencia visual, pero no sustituyen Beta manual del commit desplegado.
+- Próximo: cerrar QA del commit actual, desplegar y completar las casillas en navegador/dispositivo real.

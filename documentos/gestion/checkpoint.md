@@ -687,3 +687,11 @@
 - No se confirman omisiones materiales en el contenido general. Los pasos específicos de corte/ignición y conexiones por color/pin de Parte IV se excluyen de la guía general hasta validación OEM/autorización técnica.
 - M4 commit `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6`: QA axe, navegación, responsive y Pages SUCCESS. Informe axe: 0 violaciones; incomplete revisados. M3 role semántico corregido en commit `fe26a71faddaa2991a3c9b04745f6dfd9aaabc1d`; QA posterior pendiente.
 - Próximo paso: cerrar QA del commit M3 y ejecutar Beta manual de recepción M3 a 390/1366 px. No declarar Beta física.
+
+
+## MAN-CP-MAN-BETA-M3-RECEPCION-001 — preparación de Beta manual (2026-12-04)
+- Se amplía `Pruebas_Beta_Manual.md` con una lista específica para M3: recepción, OT/Tracklink, inspección interior/exterior, avisos de seguridad, figuras, navegación, teclado y lector de pantalla.
+- Commit de corrección semántica M3: `fe26a71faddaa2991a3c9b04745f6dfd9aaabc1d` (`role="group"` en `.dashboard-warning-layout`).
+- Commit documental de paridad II–IV: `a7d80e1dbde491a89f1d0621e29836036cda6884`.
+- QA actual del commit de corrección semántica: run 47323941780; navegación PASS, axe/responsive en curso al momento del registro. Pages run 47323940785 en curso. No declarar cierre hasta consultar resultados.
+- Beta física y lector de pantalla no se simulan; requieren dispositivo/navegador real y registro de evidencia.
