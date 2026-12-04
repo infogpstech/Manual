@@ -884,3 +884,11 @@
 - Run QA `47332026121` SUCCESS: responsive 83 ejecuciones/0 incidencias; M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores JS.
 - axe-core M6 390/1366: 0 violaciones y 0 incomplete; navegación/teclado SUCCESS. Pages `47332023819` SUCCESS.
 - Cierre de QA automatizado. Beta física y lector de pantalla pendientes; informe global REVIEW por incomplete en M2/M7/M8/M10/M12.
+
+
+## MAN-CP-MAN-UX-IGN-SAFE-012 — inicio de corrección de seguridad M7 (2026-12-04)
+- HEAD auditado: `b247a8d5a89d1bf99cf2d1e2d16d937b083487d1`; rama `redesign/manual-ux-2026-11-30`.
+- Hallazgo: M7 §7.2.3 líneas 348–353 aún recomienda cortar un conductor sospechoso como prueba para identificar ignición; DOCX Parte IV §6.2, párrafos 217–219, también contiene prueba de corte invasiva.
+- Contradice los límites seguros de M7 §7.5. Se retirará solo la prueba de corte, sustituyéndola por verificación documental/no invasiva OEM y detención/escalamiento.
+- Respaldo M7: blob `4a3abcb81295cce9766b35cacae744a30a800c8d`; SHA `4a3abcb81295cce9766b35cacae744a30a800c8d`.
+- Auditoría/plan: `Auditoria_MAN-UX-IGN-SAFE-012.md`, `Plan_MAN-UX-IGN-SAFE-012.md`.

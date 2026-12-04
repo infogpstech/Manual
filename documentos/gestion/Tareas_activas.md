@@ -1056,3 +1056,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run `47332026121` SUCCESS: responsive 83/83, 0 incidencias; M6 a 390/768/1366 px sin overflow, imágenes rotas, alt ausentes o errores JS.
 - axe-core M6 a 390/1366: 0 violaciones y 0 incomplete; navegación/teclado SUCCESS; Pages `47332023819` SUCCESS.
 - Accesibilidad global permanece REVIEW por incomplete en otros módulos. Prueba física y lector de pantalla pendientes de Beta.
+
+
+## MAN-UX-IGN-SAFE-012 — retirar prueba invasiva de identificación de ignición
+- **Estado:** auditoría y plan completados; corrección puntual pendiente.
+- M7 §7.2.3, líneas 348–353, recomienda cortar un conductor sospechoso para identificar la ignición. El DOCX Parte IV §6.2, párrafos 217–219, contiene una instrucción de corte aún más invasiva; el HTML la reformula, pero no elimina el riesgo.
+- La recomendación contradice el criterio de M7 §7.5 que exige diagrama y validación específica y no admite procedimientos universales.
+- Se sustituirá solo ese párrafo por una verificación documental/no invasiva autorizada para modelo y configuración exactos, con detención y escalamiento si no se confirma. Sin colores, pines ni pasos de cableado.
+- Respaldo exacto de M7: blob `4a3abcb81295cce9766b35cacae744a30a800c8d`; SHA original `4a3abcb81295cce9766b35cacae744a30a800c8d`.
+- Auditoría: `Auditoria_MAN-UX-IGN-SAFE-012.md`; plan: `Plan_MAN-UX-IGN-SAFE-012.md`.
