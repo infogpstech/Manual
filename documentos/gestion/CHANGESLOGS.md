@@ -2407,3 +2407,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-SEM-097.md, Plan_MAN-UX-SEM-097.md, Tareas_activas.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-SEM-097 | Revalidación tras corrección M11: se confirma alcance de dos wrappers introductorios section sin heading; respaldo actualizado M11 registrado. Sin cambios productivos. |
+
+
+| 2026-12-04 | modulos/modulo10.html, modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-SEM-097.md, Plan_MAN-UX-SEM-097.md, Tareas_activas.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-SEM-097 | Se cambian a div los dos wrappers introductorios section sin heading en M10/M11; contenido intacto. QA pendiente. |

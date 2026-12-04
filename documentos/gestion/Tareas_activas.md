@@ -1379,3 +1379,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-HTML-096 — corrección M11 aplicada
 - **Estado:** implementación aplicada; Nu y QA Chromium pendientes.
 - Se elimina solo el cierre `</div>` sobrante antes de `</main>`. Respaldo exacto `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
+
+
+### MAN-UX-SEM-097 — implementación M10/M11
+- **Estado:** corrección aplicada; Nu/Chromium pendiente.
+- M10 y M11: wrappers introductorios genéricos convertidos de `section` a `div`, conservando `text-block`, texto y descendientes.
+- Respaldos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.

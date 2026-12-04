@@ -18,3 +18,8 @@
 ## Revalidación (2026-12-04)
 - Se verifica HEAD tras MAN-UX-HTML-096. M10 sin cambios; M11 incluye el cierre div sobrante ya retirado.
 - Respaldo M11 para esta subfase: `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`. Se mantiene la modificación exclusiva de las etiquetas section/div.
+
+
+## Implementación aplicada (2026-12-04)
+- Sustituidas solo las etiquetas section/div de los wrappers introductorios en M10 y M11; clases, texto y contenido interno intactos.
+- Comparación inversa limitada a cuatro nombres de etiqueta. QA pendiente.

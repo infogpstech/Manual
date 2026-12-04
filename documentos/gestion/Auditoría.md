@@ -6039,3 +6039,7 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
 ### MAN-UX-HTML-096 — implementación (2026-12-04)
 - M11: eliminado un único cierre div extra antes de main; sin cambios en texto, paneles o tablas. QA pendiente.
+
+
+### MAN-UX-SEM-097 — implementación semántica (2026-12-04)
+- M10/M11: dos wrappers introductorios sin heading pasan de section a div; sin nuevos títulos ni cambios textuales. QA pendiente.

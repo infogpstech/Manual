@@ -1514,3 +1514,9 @@
 - HEAD: `79d8df177914e301dce1c0906bfe507494276831`. M10 blob `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 actual tras cierre estructural con respaldo `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
 - Ambos conservan un único wrapper introductorio section/text-block sin heading. Cambio autorizado: section→div y cierre correspondiente, sin modificar hijos.
 - QA Nu de MAN-UX-HTML-096 pendiente de revisión; MAN-UX-SEM-097 se ejecuta en rama de trabajo.
+
+
+## MAN-CP-MAN-UX-SEM-097 — implementación (2026-12-04)
+- M10 y M11: reemplazo exclusivo de wrappers section/text-block por div/text-block y cierres correspondientes.
+- Respaldos exactos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
+- Texto y contenido técnico intactos. Nu y QA Chromium pendientes.
