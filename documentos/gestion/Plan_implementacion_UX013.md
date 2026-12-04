@@ -94,3 +94,17 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 - Errores raíz: M3 línea 276 (p sin apertura) y M11 línea 91 (div sobrante con tres errores en cascada). Warnings: section sin heading en M10/M11.
 - Tareas atómicas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. No se alteró HTML en la fase de validación.
 - JS node --check 3/3 PASS; CSS tinycss2 0 errores. UX013-A sigue parcial hasta resolver hallazgos y repetir validador.
+
+
+### Revalidación UX013 tras correcciones HTML5 — 2026-12-04
+
+| Lote | Estado | Evidencia / pendiente |
+|---|---|---|
+| UX013-A — HTML5 | COMPLETADO | Nu HTML Checker 26.11.28 run 47434486639: 0 errores, 0 warnings, 153 mensajes info. Inventario 13 páginas: 219 refs válidas, 23 hashes válidos, 0 IDs duplicados, 0 alt ausentes, 0 botones sin type. |
+| UX013-B — JS/CSS | Parcial | node --check 3/3 PASS; tinycss2 CSS 0 errores. Falta lint/conformidad CSS formal y revisión completa de consola. |
+| UX013-C — navegación | Parcial con CI | Run 47434486806: 200/200 PASS, incluidos drawer, hash, historial, foco, Escape, fetch fallido, reduced-motion, ARIA y carga lenta. |
+| UX013-D — responsive | Parcial con CI | 84/84 PASS, 0 incidencias; viewports actuales 360/390/768/1366. Aún ampliar a 320/375/851/1280 definidos en el plan inicial. |
+| UX013-E — accesibilidad | Parcial | Axe 26 escaneos, 0 violaciones/0 fatales; incomplete M2 color-contrast, M7 frame-tested, M8/M10/M12 color-contrast. Lector de pantalla manual pendiente. |
+| UX013-F — regresión | En ejecución | Suites completas tras correcciones: navegación, responsive, axe, Nu HTML y Pages. Mantener repetición después de cada cambio posterior. |
+
+Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrada hasta completar B, viewports faltantes y lector de pantalla manual.

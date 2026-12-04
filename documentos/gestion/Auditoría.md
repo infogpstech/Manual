@@ -6043,3 +6043,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
 ### MAN-UX-SEM-097 — implementación semántica (2026-12-04)
 - M10/M11: dos wrappers introductorios sin heading pasan de section a div; sin nuevos títulos ni cambios textuales. QA pendiente.
+
+
+### Cierre MAN-UX-HTML-095/096 y MAN-UX-SEM-097 (2026-12-04)
+- Nu HTML Checker 26.11.28 run 47434486639: 0 errores y 0 warnings. Se resuelven los errores de M3/M11 y las dos advertencias de M10/M11.
+- QA Chromium run 47434486806: navegación 200/200 PASS, responsive 84/84 PASS/0 incidencias, axe 26 escaneos/0 violaciones/0 fatales. Incomplete en M2/M7/M8/M10/M12 requiere revisión manual.
+- Pages run 47434485175 build/deploy SUCCESS. Code Review favorable: cambios estructurales mínimos, sin texto técnico alterado.

@@ -1330,18 +1330,18 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-HTML-095 — M3 cierre de párrafo sin apertura
-- **Estado:** auditada; corrección editorial/estructural pendiente.
+- **Estado:** COMPLETADA.
 - `modulos/modulo3.html`, línea 276: Nu HTML Checker reporta `No “p” element in scope but a “p” end tag seen`.
 - Ajustar únicamente el párrafo/etiqueta correspondiente tras respaldo y comparación; no alterar texto técnico.
 
 ### MAN-UX-HTML-096 — M11 cierre div sobrante
-- **Estado:** auditoría/plan completos; corrección pendiente.
+- **Estado:** COMPLETADA.
 - `modulos/modulo11.html`: cierre `</div>` adicional después del panel 11.3 y antes de `</main>`; genera cuatro mensajes de conformidad en cascada.
 - Respaldo exacto: blob `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - Auditoría/plan: `Auditoria_MAN-UX-HTML-096.md`, `Plan_MAN-UX-HTML-096.md`. Retirar solo ese cierre.
 
 ### MAN-UX-SEM-097 — secciones sin encabezado M10/M11
-- **Estado:** auditoría/plan completos; corrección semántica pendiente.
+- **Estado:** COMPLETADA.
 - Nu HTML Checker advierte `section` sin encabezado en M10 línea 28 y M11 línea 22; ambos son wrappers introductorios sin título propio.
 - Se decide usar `div` para conservar agrupación sin inventar headings.
 - Respaldos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
@@ -1377,11 +1377,18 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-HTML-096 — corrección M11 aplicada
-- **Estado:** implementación aplicada; Nu y QA Chromium pendientes.
+- **Estado:** COMPLETADA; Nu y QA Chromium PASS.
 - Se elimina solo el cierre `</div>` sobrante antes de `</main>`. Respaldo exacto `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 
 
 ### MAN-UX-SEM-097 — implementación M10/M11
-- **Estado:** corrección aplicada; Nu/Chromium pendiente.
+- **Estado:** COMPLETADA; Nu y QA Chromium PASS.
 - M10 y M11: wrappers introductorios genéricos convertidos de `section` a `div`, conservando `text-block`, texto y descendientes.
 - Respaldos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
+
+
+### MAN-UX-HTML-095/096 y MAN-UX-SEM-097 — cierre conjunto (2026-12-04)
+- Nu HTML Checker run 47434486639: 0 errores, 0 warnings, 153 info; exit code 0.
+- M3: apertura p insertada, texto intacto. M11: div sobrante eliminado. M10/M11: wrappers section sin heading convertidos a div, contenido intacto.
+- QA Chromium run 47434486806: navegación 200/200, responsive 84/84 sin incidencias, axe 26 escaneos/0 violaciones/0 fatales. Pages run 47434485175 SUCCESS.
+- Las tres tareas quedan COMPLETADAS. UX013-A HTML5 formal completada; UX013 global continúa abierta por CSS formal, viewports adicionales y lector de pantalla manual.
