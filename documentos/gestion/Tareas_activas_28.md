@@ -346,3 +346,10 @@ Fecha: 2026-12-03.
 - Estado: reintento activado tras fallo non-fast-forward del run 47242996566.
 - Los pasos de extracción y paridad finalizaron; falló únicamente el push del integrador M12 por avance concurrente de la rama.
 - Se desactiva la cancelación del run activo dentro del grupo de concurrencia. El reintento debe ejecutarse sobre el HEAD vigente y publicar M12/M4 antes de continuar con nuevas ediciones.
+
+
+## MAN-SOURCE-EXTRACT-SEPARATION-001 — etiquetas semánticas de tablas M12
+- **Estado:** corrección aplicada; QA del nuevo commit pendiente.
+- Se corrige el nombre accesible de la tabla de especificaciones técnicas, que estaba rotulada como parte de «Accesorios».
+- Se actualiza el integrador para deducir etiquetas de tabla desde sus encabezados y conservar nombres únicos y descriptivos tras futuras regeneraciones.
+- Aceptación: cuatro regiones de tabla con nombres únicos y semánticamente correctos; extracción repetible; axe-core sin landmark-unique en móvil y escritorio.

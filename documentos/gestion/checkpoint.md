@@ -632,3 +632,12 @@
 - No hubo pérdida del árbol remoto ni modificación de main. El commit local de Actions no se publicó.
 - Se cambia `cancel-in-progress` a `false` para que una nueva ejecución no interrumpa la extracción activa y quede en cola. Se vuelve a disparar desde el HEAD vigente.
 - Para esta ejecución se evita realizar commits manuales hasta que el integrador publique y finalice; después se retoma la edición.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — precisión semántica de tablas M12
+- La extracción run 47244016205 finalizó SUCCESS y publicó M12/M4 en el commit automático 723b80a04825419cf673b63dd36ddce92b9df13c.
+- La revisión posterior detectó que la cuarta tabla (parámetros eléctricos y protecciones) heredaba el título de la sección «Accesorios», por lo que su nombre accesible no describía el contenido real.
+- Se corrige M12 y el integrador para asignar nombres según los encabezados reales: identificación física, estados LED, accesorios incluidos y especificaciones técnicas. La corrección del integrador evita que futuras extracciones reintroduzcan el error.
+- Respaldo previo: blob M12 f3ab7c7ca166c39830f66bd5b02f0709881aefef; blob del integrador d870f0035a6e2fda4082b48efd31aa826ab0dbb5. Comparación limitada a la etiqueta y a la construcción del aria-label.
+- QA de navegación, responsive y axe del run 47243815924 terminó SUCCESS sobre el commit anterior cd00593505801387560e6cb603f92712c3f7e48d; se requiere nuevo QA sobre esta corrección y sobre el HTML recién integrado.
+- Rama de trabajo: redesign/manual-ux-2026-11-30. main verificada sin cambios en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.

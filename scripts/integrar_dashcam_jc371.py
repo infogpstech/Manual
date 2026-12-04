@@ -76,7 +76,7 @@ def main():
    else:
     if val:
      table_count+=1
-     rows=val[1:]; table='<div class="table-scroll" role="region" aria-label="Tabla '+str(table_count)+' — '+e(cur['title'])+' — Dashcam JC371" tabindex="0"><table class="control-table"><thead><tr>'+''.join('<th scope="col">'+e(c)+'</th>' for c in val[0])+'</tr></thead><tbody>'
+     rows=val[1:]; headers=[clean(c).lower() for c in val[0]]; table_subject='Especificaciones técnicas' if any('tensión de funcionamiento' in h for h in headers) else ('Accesorios incluidos' if any(h=='cantidad' for h in headers) else ('Estados de los indicadores LED' if any(h=='rojo' for h in headers) else ('Identificación física de la unidad' if any(h=='ítem' for h in headers) else cur['title']))); table='<div class="table-scroll" role="region" aria-label="Tabla '+str(table_count)+' — '+e(table_subject)+' — Dashcam JC371" tabindex="0"><table class="control-table"><thead><tr>'+''.join('<th scope="col">'+e(c)+'</th>' for c in val[0])+'</tr></thead><tbody>'
      for row in rows: table+='<tr>'+''.join('<td>'+e(c)+'</td>' for c in row)+'</tr>'
      cur['parts'].append(table+'</tbody></table></div>')
   flush()
