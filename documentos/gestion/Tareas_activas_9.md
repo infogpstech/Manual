@@ -310,3 +310,9 @@
 ### MAN-UX-A11Y-100 — Code Review de conteos (2026-12-04)
 - Se detectó que M12 tiene 119 celdas en la tabla de contraste; el conteo fijo 10 corresponde solo a M10. Se limita la aserción de conteo exacto a M8 (44) y M10 (10); M12 conserva la comprobación de ratio y cobertura sin un conteo fijo incorrecto.
 - Corrección exclusiva del harness; reejecutar suite antes de aceptar resultados.
+
+
+### MAN-UX-A11Y-100 — corrección de parser de color del harness (2026-12-04)
+- Run `47437948314` detectó un defecto del propio test: la expresión regular de rgb/rgba quedó doblemente escapada y devolvió ratios 0 aunque los colores computados eran legibles; además no persistía el arreglo de leyendas en JSON.
+- Se corrige el patrón regex y se agrega `imageCaptionContrastChecks` al reporte. El conteo M12 ya fue separado de los conteos fijos M8/M10 en el commit `0aef35b`.
+- Los diagnósticos del run 177 no se consideran defectos de contraste de producción. Nueva ejecución CI requerida.

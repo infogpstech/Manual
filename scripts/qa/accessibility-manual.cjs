@@ -30,7 +30,7 @@ const scans=[],fatal=[];
      await page.addScriptTag({content:axe.source});
      const results=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','best-practice']}}));
      const contrastChecks=await page.evaluate(()=>{
-      const parse=color=>{const m=color.match(/rgba?\\(([^)]+)\\)/);if(!m)return null;const p=m[1].split(',').map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};};
+      const parse=color=>{const m=color.match(/rgba?\(([^)]+)\)/);if(!m)return null;const p=m[1].split(',').map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};};
       const opaqueBackground=el=>{for(let node=el;node;node=node.parentElement){const c=parse(getComputedStyle(node).backgroundColor);if(c&&c.a>=0.98)return c;}return {r:255,g:255,b:255,a:1};};
       const luminance=c=>{const f=v=>{v/=255;return v<=0.04045?v/12.92:Math.pow((v+0.055)/1.055,2.4);};return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b);};
       const measure=el=>{const fg=parse(getComputedStyle(el).color),bg=opaqueBackground(el),r=el.getBoundingClientRect(),hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2),centerCovered=!!hit&&!(el===hit||el.contains(hit));if(!fg)return {text:(el.innerText||'').trim().slice(0,100),ratio:0,foreground:getComputedStyle(el).color,background:bg,centerCovered};const a=luminance(fg),b=luminance(bg);return {text:(el.innerText||'').trim().slice(0,100),foreground:getComputedStyle(el).color,background:'rgb('+bg.r+', '+bg.g+', '+bg.b+')',ratio:Number(((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)).toFixed(2)),centerCovered};};
@@ -60,7 +60,7 @@ const scans=[],fatal=[];
      const counts={critical:0,serious:0,moderate:0,minor:0};
      for(const v of violations)counts[v.impact]=(counts[v.impact]||0)+1;
      for(const v of violations.filter(v=>v.impact==='critical'||v.impact==='serious'))fatal.push(target.name+'/'+width+': '+v.id+' ('+v.impact+') x'+v.nodes.length);
-     scans.push({page:target.name,url:target.url,viewport:{width,height:900},httpStatus:response?.status(),violations:violations.length,counts,violationDetails:violations,iframeCount:frameInfo.iframeCount,iframesMissingTitle:frameInfo.iframesMissingTitle,tableContrastChecks,incomplete:results.incomplete.length,incompleteRules:results.incomplete.map(x=>({id:x.id,impact:x.impact,nodes:x.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))})),passes:results.passes.length,pageErrors:errors});
+     scans.push({page:target.name,url:target.url,viewport:{width,height:900},httpStatus:response?.status(),violations:violations.length,counts,violationDetails:violations,iframeCount:frameInfo.iframeCount,iframesMissingTitle:frameInfo.iframesMissingTitle,tableContrastChecks,imageCaptionContrastChecks,incomplete:results.incomplete.length,incompleteRules:results.incomplete.map(x=>({id:x.id,impact:x.impact,nodes:x.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))})),passes:results.passes.length,pageErrors:errors});
      await page.screenshot({path:path.join(OUT,target.name+'-'+width+'.png'),fullPage:true,animations:'disabled'});
     }catch(e){fatal.push(target.name+'/'+width+': '+e.message);scans.push({page:target.name,viewport:{width,height:900},error:e.message,pageErrors:errors});}
     finally{await page.close();}

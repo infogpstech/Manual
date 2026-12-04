@@ -1615,3 +1615,9 @@
 ## MAN-CP-MAN-UX-A11Y-100 — ajuste de aserción M12 (2026-12-04)
 - Code Review detectó conteo esperado incorrecto: M12 contiene 119 celdas, no 10. La aserción exacta se limita a M8/M10; M12 valida todas las celdas encontradas sin conteo rígido.
 - Solo se modifica el harness y los registros; producción intacta. Nueva ejecución CI requerida.
+
+
+## MAN-CP-MAN-UX-A11Y-100 — corrección de regex de color (2026-12-04)
+- Run `47437948314` reveló defecto del harness: regex de rgb/rgba doblemente escapada causó ratios 0 artificiales; leyendas M2 tampoco se incluían en JSON.
+- Se corrige regex y persistencia de `imageCaptionContrastChecks`. El conteo M12 se había corregido separadamente para aceptar las 119 celdas reales.
+- Los fallos del run 177 son falsos positivos del test, no defectos productivos confirmados. Repetir CI con código corregido.
