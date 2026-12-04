@@ -2344,3 +2344,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas_29.md, documentos/gestion/Plan_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Cierre documental de la corrección de batería M4: Code Review favorable, responsive/navegación/axe-core 3/3 jobs SUCCESS, 0 violaciones axe y Pages SUCCESS. Se conserva pendiente la Beta manual global. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Se auditan los dos puntos de entrada de desplazamiento y el harness; se registra la brecha de cobertura runtime para reduce/no-preference. Sin cambios de producción. |

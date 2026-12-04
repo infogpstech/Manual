@@ -5936,3 +5936,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M5 sin h4; M7 sin h5; M8 sin heading «Tabla de Fallas Comunes» ni h4 pendiente. Las cifras/tareas históricas de esos elementos quedaron obsoletas en el HEAD.
 - QA run `47397117165`: navegación 161/161 PASS, responsive 84/84 PASS, axe 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12. M3/M4/M5/M6 sin incomplete.
 - La prueba manual de lector de pantalla sigue pendiente en Beta; no se declara completada.
+
+
+### MAN-UX-A11Y-093 — auditoría runtime reduced-motion (2026-12-04)
+- `main.js:openSection` y `navigation.js:navigateToHash` consultan `prefers-reduced-motion` y seleccionan `auto` para `reduce`, `smooth` para `no-preference`.
+- La suite Playwright de navegación no instrumenta `scrollIntoView`; no hay evidencia runtime específica de los dos modos ni de ambos puntos de entrada.
+- Se autoriza ampliar solo `scripts/qa/navigation-manual.cjs`, con instrumentación que registre opciones y delegue la llamada nativa. Producción intacta.
+- Auditoría/plan: `Auditoria_MAN-UX-A11Y-093.md`, `Plan_MAN-UX-A11Y-093.md`. QA pendiente.

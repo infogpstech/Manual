@@ -1,0 +1,27 @@
+# Auditoría MAN-UX-A11Y-093 — desplazamiento y prefers-reduced-motion
+
+Fecha: 2026-12-04  
+Rama: `redesign/manual-ux-2026-11-30`  
+HEAD auditado: `25ef64c09a2d075ac96ead31b59f8ca49ae2a429`
+
+## Alcance
+Validar en Chromium el comportamiento de desplazamiento de los dos puntos de entrada existentes, sin modificar la lógica de producción:
+- `assets/js/main.js`, función global `openSection(id)`.
+- `assets/js/navigation.js`, función `navigateToHash(moveFocus)`.
+
+## Hallazgos
+1. Ambos puntos de entrada consultan `window.matchMedia("(prefers-reduced-motion: reduce)")`.
+2. Ambos seleccionan `behavior: "auto"` cuando el usuario solicita movimiento reducido y `"smooth"` cuando no existe esa preferencia.
+3. La función global `openSection(id)` se conserva por compatibilidad; no se encontraron invocaciones internas, pero no se descartan consumidores externos.
+4. `scripts/qa/navigation-manual.cjs` cubre navegación, hash, foco, teclado, retorno y errores de carga, pero no verifica explícitamente la preferencia de movimiento ni el argumento enviado a `scrollIntoView`.
+5. `.github/workflows/qa-visual-manual.yml` ejecuta la suite Chromium de navegación en cada push que modifica el script; permite validar el nuevo caso en Actions.
+
+## Riesgos y límites
+- Una prueba que no intercepte `scrollIntoView` no demuestra qué comportamiento fue solicitado al navegador.
+- La instrumentación debe registrar los argumentos y delegar la llamada original, sin alterar el comportamiento de la página.
+- La prueba automatizada no sustituye la comprobación subjetiva de movimiento ni la evaluación manual con tecnologías de asistencia.
+
+## Resultado de auditoría
+- Código de producción: implementación existente y coherente en ambos puntos de entrada.
+- Brecha confirmada: falta cobertura automatizada específica de `reduce` y `no-preference`.
+- No se modifica producción en esta fase.

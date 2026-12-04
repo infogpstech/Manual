@@ -1222,3 +1222,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Introducción PDF p.5 visible antes del primer acordeón; presaberes I.1.1–I.1.4 completos y ordenados. Las 14 imágenes de Parte I están cotejadas; M1 no requiere figuras informativas adicionales.
 - QA run `47374643241`: M1 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores. Axe M1 390/1366: 0 violaciones y 0 incomplete. Navegación global 156/156 PASS; responsive 84/84 PASS; Pages `47374639636` SUCCESS.
 - MAN-UX-INTRO-IMG-001 y MAN-UX-PRESABERES-002 completadas para el alcance editorial y QA automatizado. Beta manual/lector de pantalla permanece en la fase global final.
+
+
+### MAN-UX-A11Y-093 — prueba runtime de prefers-reduced-motion (2026-12-04)
+- **Estado:** auditoría completada; ampliación específica del harness pendiente.
+- Ambos puntos de entrada ya implementan `auto` con `prefers-reduced-motion: reduce` y `smooth` con `no-preference`; se conserva `openSection(id)` como función global de compatibilidad.
+- Hallazgo: `scripts/qa/navigation-manual.cjs` no comprueba los argumentos reales de `scrollIntoView` en ambos modos.
+- Alcance: modificar únicamente el harness para instrumentar `scrollIntoView` y probar `navigateToHash` y `openSection` en ambos modos; delegar la llamada nativa.
+- Archivos auditados: `assets/js/main.js` blob `86320c08cb439c053dff8c8008c7a2b435e1d559`; `assets/js/navigation.js` blob `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`; harness blob `2cb393b66e6e3906e1e3182777e265014708c83c`; workflow blob `9a7cd72ed046d2c6531f6b20b2fe0f3fa15e54ce`.
+- Auditoría: `Auditoria_MAN-UX-A11Y-093.md`; plan: `Plan_MAN-UX-A11Y-093.md`.
+- No se modifica código de producción. Prueba Chromium pendiente.

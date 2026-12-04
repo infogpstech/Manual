@@ -1,0 +1,27 @@
+# Plan MAN-UX-A11Y-093 — prueba runtime de movimiento reducido
+
+Fecha: 2026-12-04  
+Rama: `redesign/manual-ux-2026-11-30`
+
+## Fase 1 — Auditoría
+- Revisar `main.js`, `navigation.js`, harness de navegación y workflow Chromium.
+- Confirmar los dos puntos de entrada y el estado actual de la suite.
+- Estado: completada; auditoría `Auditoria_MAN-UX-A11Y-093.md`.
+
+## Fase 2 — QA específico
+- Crear un respaldo exacto no versionado de `scripts/qa/navigation-manual.cjs`.
+- Instrumentar `Element.prototype.scrollIntoView` en el contexto de prueba, registrar opciones y delegar la implementación nativa.
+- Probar `navigateToHash` y `openSection` con `reducedMotion: reduce`; ambos deben enviar `behavior: auto`.
+- Probar ambos puntos con `reducedMotion: no-preference`; ambos deben enviar `behavior: smooth`.
+- No modificar `main.js`, `navigation.js`, CSS ni el contenido del manual.
+
+## Fase 3 — Comparación, revisión y pruebas
+- Comparar el harness contra el respaldo y confirmar que solo se añade cobertura del comportamiento.
+- Revisar aislamiento de la instrumentación, sincronización, selectores y resultados.
+- Ejecutar workflow Chromium completo: responsive, navegación/teclado y axe-core.
+- Revisar los informes axe e incomplete; SUCCESS no implica cero hallazgos.
+
+## Fase 4 — Cierre
+- Actualizar tarea, auditoría, changelog y checkpoint con SHA, resultados y pendientes.
+- Eliminar respaldos temporales no versionados.
+- Continuar con el siguiente pendiente priorizado.

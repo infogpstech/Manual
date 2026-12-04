@@ -1361,3 +1361,11 @@
 - Pages run `47397382305` SUCCESS. HEAD probado `bee44bcb21562b2a1e72e51db768c3f7d639a8db`; HEAD actual `8682c15a722fc0258d167c7bb16a24e9e11c949c` agrega cuatro commits documentales únicamente, sin cambios de producción.
 - Pendiente global no bloqueante: Beta física y lector de pantalla manual. No declarar validación OEM de procedimientos técnicos dependientes de modelo.
 - Siguiente bloque de implementación: continuar `MAN-UX-INTRO-IMG-001` y la matriz global de correspondencia DOCX/PDF→M1–M12, evitando repetir Parte I, II, V y VII ya cotejadas.
+
+
+## MAN-CP-MAN-UX-A11Y-093 — inicio de prueba runtime (2026-12-04)
+- HEAD de inicio: `25ef64c09a2d075ac96ead31b59f8ca49ae2a429`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificar.
+- Auditoría confirma que `main.js:openSection` y `navigation.js:navigateToHash` ya respetan `prefers-reduced-motion`: `auto` para reduce y `smooth` para no-preference.
+- Brecha: el harness de navegación no verifica los argumentos de `scrollIntoView` en ambos modos ni en los dos puntos de entrada.
+- Alcance de implementación: solo `scripts/qa/navigation-manual.cjs`; respaldo exacto no versionado obligatorio; instrumentación debe delegar la llamada original.
+- Auditoría: `Auditoria_MAN-UX-A11Y-093.md`; plan: `Plan_MAN-UX-A11Y-093.md`. Sin cambios de producción.
