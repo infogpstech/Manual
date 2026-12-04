@@ -141,3 +141,14 @@ Fecha: 2026-12-04.
 - Se requiere recuperar mapa de relaciones, inspeccionar cada archivo único, comparar SHA/dimensiones, contexto y leyendas; revisar alt genéricos/largos, procedencia/derechos y datos personales.
 - No reordenar ni reemplazar por similitud. No se modifica producción.
 - Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; plan: `Plan_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+## MAN-UX-DASHCAM-AI-010 — verificar imágenes M12 con advertencia de contenido generado por IA
+- **Fase:** auditoría de integridad visual y seguridad de Dashcam JC371.
+- **Estado:** hallazgos iniciales identificados; cotejo ampliado con PDF y manual oficial pendiente.
+- En el DOCX, los alt de image9 (OBD2), image13 (masa), image14/image15 (fusibles ACC/B+), image23 (diagrama de cámara adicional) e image27/image29/image30 (comunicación celular) incluyen la advertencia «El contenido generado por IA puede ser incorrecto».
+- En M12 se encuentran publicados: image9 línea 49; image13 línea 55; image14 línea 58; image15 línea 59; image23 línea 77; image27/image29 repetidos en líneas 88–89; image30 línea 90.
+- Duplicados exactos: image26/image28 SHA `4833a141...`; image27/image29 SHA `3e069ce2...`. Confirmar si la repetición es intencional antes de retirar referencias.
+- No se eliminan ni sustituyen imágenes en esta fase. Verificar cada medio contra PDF y manual oficial JC371; no usar imágenes con advertencia como autoridad técnica para OBD2, masa, fusibles o cableado.
+- Auditoría: `Auditoria_MAN-UX-DASHCAM-AI-010.md`; plan: `Plan_MAN-UX-DASHCAM-AI-010.md`.

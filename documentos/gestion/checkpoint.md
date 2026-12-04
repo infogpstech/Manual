@@ -947,3 +947,12 @@
 - Pendiente: mapa DOCX, inspección visual individual, SHA/dimensiones, contexto, derechos, datos personales y revisión de alt.
 - Sin cambios HTML/assets. Auditoría/plan: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`, `Plan_MAN-UX-GLOBAL-IMG-009.md`.
 - Se mantiene MAN-UX-INTRO-IMG-001 abierta; M1, Parte V y Parte VII ya revisadas en sus subfases documentadas.
+
+
+
+## MAN-CP-MAN-UX-DASHCAM-AI-010 — hallazgos iniciales M12 (2026-12-04)
+- HEAD auditado: `7b79e2d9a59c5a0d69bfe54191fcf80a312a691b`; M12 blob `ee311e8ac661061c3700653f7f47529b6123284d`.
+- Se identificaron medios cuyo alt del DOCX advierte que el contenido generado por IA puede ser incorrecto: image9, image13, image14, image15, image23, image27/image29 e image30. En M12 aparecen en líneas 49, 55, 58, 59, 77, 88–89 y 90.
+- Duplicados exactos: image26/image28 SHA `4833a141...`; image27/image29 SHA `3e069ce2...`.
+- No se modifica M12 ni assets. Próximo: cotejar cada original con PDF Dashcam y manual oficial JC371, revisar fidelidad técnica/alt y decidir conservación o exclusión.
+- Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`.

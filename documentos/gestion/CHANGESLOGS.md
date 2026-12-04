@@ -2157,3 +2157,7 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-GLOBAL-IMG-009 | Inventario estático M9–M12 para extender la matriz global; se identifican fuentes ST-907 y Dashcam JC371 para cotejo individual. Sin cambios productivos. |
+
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-DASHCAM-AI-010 | Se identifican medios M12 con advertencia automática de contenido IA y dos pares de duplicados exactos. Se registra cotejo ampliado pendiente; sin cambios productivos. |

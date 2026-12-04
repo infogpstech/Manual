@@ -1133,3 +1133,21 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M9: un icono decorativo; M10: cero imágenes; M11: dos recursos ST-907; M12: 26 referencias Dashcam JC371 con al menos una repetición de asset.
 - Próxima fase: recuperar relaciones/medios de `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`, cotejar cada imagen única, alt, derechos y datos personales.
 - No se modifica producción hasta confirmar una brecha. Auditoría/plan en `Auditoria_MAN-UX-GLOBAL-IMG-009.md` y `Plan_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+## MAN-UX-DASHCAM-AI-010 — verificar imágenes M12 con advertencia de contenido generado por IA
+- **Fase:** auditoría de integridad visual y seguridad de Dashcam JC371.
+- **Estado:** hallazgos iniciales identificados; cotejo ampliado con PDF y manual oficial pendiente.
+- En el DOCX, los alt de image9 (OBD2), image13 (masa), image14/image15 (fusibles ACC/B+), image23 (diagrama de cámara adicional) e image27/image29/image30 (comunicación celular) incluyen la advertencia «El contenido generado por IA puede ser incorrecto».
+- En M12 se encuentran publicados: image9 línea 49; image13 línea 55; image14 línea 58; image15 línea 59; image23 línea 77; image27/image29 repetidos en líneas 88–89; image30 línea 90.
+- Duplicados exactos: image26/image28 SHA `4833a141...`; image27/image29 SHA `3e069ce2...`. Confirmar si la repetición es intencional antes de retirar referencias.
+- No se eliminan ni sustituyen imágenes en esta fase. Verificar cada medio contra PDF y manual oficial JC371; no usar imágenes con advertencia como autoridad técnica para OBD2, masa, fusibles o cableado.
+- Auditoría: `Auditoria_MAN-UX-DASHCAM-AI-010.md`; plan: `Plan_MAN-UX-DASHCAM-AI-010.md`.
+
+
+
+### MAN-UX-DASHCAM-AI-010 — revisión de medios con advertencia IA
+- M12 publica imágenes que en el DOCX llevan alt con «El contenido generado por IA puede ser incorrecto», incluidas figuras asociadas a OBD2, masa, fusibles y cámara adicional. No se toman como evidencia técnica hasta cotejar PDF/manual oficial.
+- Duplicados exactos image26/image28 y image27/image29; la segunda pareja aparece dos veces en M12. No retirar sin validar contexto.
+- Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`. Sin cambios de producción.

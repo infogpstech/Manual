@@ -5666,3 +5666,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M9: un icono decorativo; M10: cero imágenes; M11: dos recursos ST-907; M12: 26 referencias Dashcam JC371 con al menos una repetición de asset.
 - Próxima fase: recuperar relaciones/medios de `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`, cotejar cada imagen única, alt, derechos y datos personales.
 - No se modifica producción hasta confirmar una brecha. Auditoría/plan en `Auditoria_MAN-UX-GLOBAL-IMG-009.md` y `Plan_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+### MAN-UX-DASHCAM-AI-010 — revisión de medios con advertencia IA
+- M12 publica imágenes que en el DOCX llevan alt con «El contenido generado por IA puede ser incorrecto», incluidas figuras asociadas a OBD2, masa, fusibles y cámara adicional. No se toman como evidencia técnica hasta cotejar PDF/manual oficial.
+- Duplicados exactos image26/image28 y image27/image29; la segunda pareja aparece dos veces en M12. No retirar sin validar contexto.
+- Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`. Sin cambios de producción.
