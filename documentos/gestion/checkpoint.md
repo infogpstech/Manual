@@ -764,3 +764,10 @@
 - La prueba de navegación `scripts/qa/navigation-manual.cjs` se amplía de 360/1366 a 360/768/1366 para generar `index-768.png` y comprobar menú, TOC, búsqueda, enlaces profundos y retorno también en tablet.
 - Motivo: MAN-UX-011 exige evidencia visual en móvil, tablet y escritorio. El QA responsive ya incluye 768 px, pero la suite de navegación solo capturaba 360 y 1366.
 - No cambia el producto; solo la matriz de pruebas. El siguiente run determinará PASS/FAIL.
+
+
+## MAN-CP-MAN-UX-PERIPHERALS-PARTVII-001 — brecha de cobertura periféricos (2026-12-04)
+- Cotejo Parte VI 6.5.6–6.10 y Parte VII 7.1–7.2 contra M3–M10: M9 cubre vehículos no aptos, M4/M5 terminales y alimentación, M7 apertura/bloqueo, M6 desinstalación/reactivación, M8 fallas, M3/M4 pruebas y documentación.
+- Brecha: falta resumen de instalación/compatibilidad para parlante, buzzer, sensor de temperatura y sensor de combustible; micrófono solo se menciona como componente del arnés, sin servicio/consentimiento.
+- Plan: añadir sección segura en M4, solo compatibilidad y autorización; no pinouts 9/10 o 7 sin validación OEM; no instrucciones de ocultamiento del micrófono ni cableado genérico de sensores.
+- Baseline: run 47329906264 nav 150/150, responsive 71/71 en 360/390/768/1366, axe 0 violaciones; Pages 47329904698 SUCCESS.

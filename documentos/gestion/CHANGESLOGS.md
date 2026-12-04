@@ -2109,3 +2109,5 @@
 | 2026-12-04 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PRESABERES-002 / MAN-UX-TOOLS-003A / MAN-UX-CUT-METHODS-005 | Se cierran QA de presaberes M1 y multímetro textual M5; se aclara la separación entre relé fuente Parte IV en M7 §7.1 y resumen seguro Parte V en §7.5. |
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-009/010/011 | Se añade viewport tablet de 768 px a la suite de navegación para capturar portada y validar menú/TOC en móvil, tablet y escritorio. |
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-PERIPHERALS-PARTVII-001.md, documentos/gestion/Plan_MAN-UX-PERIPHERALS-PARTVII-001.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERIPHERALS-PARTVII-001 | Se identifica brecha de cobertura para parlante, buzzer y sensores; se planifica un resumen seguro en M4 sin pinouts no validados ni instrucciones de ocultamiento del micrófono. |
