@@ -23,7 +23,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-003 — Organización estructural del repositorio y rutas
 - **Fase:** P2 — Arquitectura de archivos y rutas
-- **Estado:** Planificada; pendiente de auditoría detallada del árbol y migración
+- **Estado:** Auditoría completada; no se requiere migración estructural. Se conserva la arquitectura actual por estar organizada y tener rutas/QA funcionales.
 - **Requisito inicial:** reorganizar la raíz del repositorio para evitar acumulación de HTML, CSS, JS, documentación, imágenes y recursos sin clasificación; actualizar referencias internas y rutas de todos los archivos afectados para que funcionen con la nueva estructura.
 - **Requisitos derivados:** separar portal, módulos, estilos/scripts, recursos multimedia, documentos fuente y documentación de gestión; definir arquitectura estable; inventariar referencias absolutas/relativas, anchors, enlaces a módulos, imágenes, video, CSS/JS, rutas de descarga y configuración de publicación; conservar nombres y contenido de activos sin evidencia de duplicación; evitar romper URL de publicación, enlaces externos, rutas GitHub y flujos de despliegue.
 - **Auditoría pendiente:** mapear archivos y dependencias; identificar obsoletos, duplicados y referencias a raíz; revisar configuración de hosting y publicación; definir excepciones para archivos que hosting requiere en raíz.
@@ -35,7 +35,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-004 — Navegación global mediante panel lateral
 - **Fase:** P3 — Rediseño de maquetado y navegación
-- **Estado:** Implementado en los diez módulos; validación estructural completada, prueba visual de navegador pendiente
+- **Estado:** Implementado en los doce módulos; QA Chromium responsive y navegación/teclado PASS (run 47327144457), Pages PASS (47327142626).
 - **Requisitos:** trasladar la tabla de contenido del módulo 1 a un panel lateral izquierdo compartido por los diez módulos; presentar temas agrupados por módulo; al seleccionar un tema, abrir la página que lo contiene y posicionar el área principal en ese tema; retirar la tabla de contenido del contenido del módulo 1 sin eliminar el control de versiones ni los presaberes; permitir uso en escritorio y móvil.
 - **Hallazgos:** módulos independientes sin shell compartido; temas en acordeones y secciones directas; IDs inconsistentes; JS sin navegación global ni manejo de hash; CSS sin sidebar responsive.
 - **Plan:** Plan_implementacion_P3.md
@@ -47,7 +47,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-005 — Normalización y auditoría visual de imágenes
 - **Fase:** P4 — Presentación editorial e imágenes
-- **Estado:** Normalización inicial implementada y revisión estática favorable; auditoría visual exhaustiva y beta responsive pendientes
+- **Estado:** Normalización implementada; auditoría visual 79/79 completada y QA responsive PASS (run 47327144457). Beta física queda para fase posterior.
 - **Requisitos:** normalizar las imágenes técnicas en todos los módulos; mantener proporción original; establecer altura máxima global y ancho automático; permitir que el texto fluya alrededor de la imagen; evitar que las imágenes horizontales ocupen todo el ancho y que queden demasiado bajas; preservar tamaño suficiente para leer detalles; mantener iconos de advertencia fuera de estas reglas.
 - **Hallazgos:** estilo actual centrado y de ancho completo; altura 75vh en escritorio y sin límite en móvil; 65 imágenes aproximadamente, incluidas advertencias; grupos consecutivos de imágenes en módulos 2–5 y 7; módulos 6, 8 y 10 no contienen imágenes técnicas.
 - **Plan:** Plan_implementacion_P4.md
@@ -59,7 +59,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ## MAN-UX-005 — Auditoría de correspondencia por imagen
-- Estado: En curso; ejecución por fases.
+- Estado: Completada; 79/79 figuras técnicas inspeccionadas, alt verificados y correspondencia contextual revisada.
 - Fase 1: módulo 2 inspeccionado parcialmente; se corrigió la ubicación de m1_modelos_de_gps_y_sus_funciones_5.png, que representa el conector GV300 de 16 pines y estaba junto al apartado GV75W.
 - Fases siguientes: módulo 3; módulos 4 y 5; módulo 7; módulos sin imágenes técnicas; revisión transversal responsive.
 - Cotejo con fuente: pendiente de acceso legible a Manual Borrador.pdf. El segundo PDF de fuentes tiene 1 byte y no puede utilizarse.
@@ -874,7 +874,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-TOOLS-DETAIL-007 — completar uso correcto y precauciones de herramientas M5
 - **Fase:** recuperación editorial basada en fuente.
-- **Estado:** implementación y revisión estática completadas; QA de navegador pendiente.
+- **Estado:** implementación/revisión estática completadas; QA global Chromium/axe/responsive PASS (run 47327144457), Pages PASS (47327142626).
 - **Hallazgo:** M5 resume la función de desarmadores, cutter, pelacables y remachadora, pero omite los bloques de uso correcto y precauciones que figuran en DOCX Parte II.
 - **Alcance:** añadir instrucciones breves y ordenadas de uso correcto y precauciones para las cuatro herramientas, antes de la sección «Otras Herramientas».
 - **Restricciones:** usar solo la fuente; no añadir procedimientos eléctricos ni técnicas nuevas. Conservar todas las descripciones e imágenes actuales. No incluir instrucciones de corte de cables con cuchilla; enfatizar cortes superficiales y alejados del cableado interno, protección de superficies, selección correcta de herramienta/calibre y control de calidad de crimpeado.
@@ -896,7 +896,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-RECEPTION-IMG-009 — completar matriz visual de Parte II
 - **Fase:** auditoría visual y correspondencia de recursos.
-- **Estado:** abierta; inventario y matriz preliminar realizados.
+- **Estado:** matriz visual implementada y revisada; pendiente confirmación externa de privacidad de image11 y derechos/pertinencia de hdphoto1.
 - **Objetivo:** cotejar los 33 medios de DOCX Parte II con assets publicados y secciones M3/M5/M7.
 - **Hallazgos iniciales:** se identifican correspondencias probables para herramientas, adhesivo, terminales, relé Bosch, materiales, testigos y mapa de habitáculo. Las infografías de recepción e identidad del vehículo no tienen equivalentes exactos localizados; los formularios y collages requieren cotejo de campos/elementos. Cinco archivos (WMF/EMF/WDP) no se previsualizaron.
 - **Restricciones:** no reemplazar formularios oficiales sin validar vigencia; no publicar imágenes con datos personales; no mover ni duplicar assets por similitud temática; no convertir formatos vectoriales/propietarios de forma destructiva.
@@ -958,3 +958,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los cuatro códigos QR image10, image11, image12 e image29 se decodificaron desde los PNG originales de Parte V. Sus URL exactas y contexto de origen están registrados en `Tareas_activas_7.md`, `Auditoría.md` y `Plan_implementacion_UX079.md`.
 - Resultado: 4/4 decodificados y 4/4 con contexto recuperado. Aún no se puede confirmar disponibilidad, título, contenido audiovisual ni autorización de redistribución; se mantienen fuera de enlaces activos del manual.
 - No modificar HTML/assets hasta confirmar esas condiciones. Plan UX079.
+
+
+### Cierres verificados — 2026-12-04
+- **MAN-UX-003:** auditoría de 558 archivos confirma que el árbol ya separa portal, módulos, estilos/scripts, medios, fuentes, gestión, presentaciones y scripts. Raíz limitada a `index.html` y `README.txt`; no se justifica mover rutas. Los dos PDFs `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` comparten blob `2fb4f9e24421a53108803d5e1a4c140c560a8def`; se conservan hasta revisar referencias históricas. MAN-UX-003 se cierra sin migración.
+- **MAN-UX-004:** navegación global validada en 12 módulos; 129/129 comprobaciones PASS, responsive PASS, Pages PASS.
+- **MAN-UX-005:** 79/79 figuras técnicas inspeccionadas; 10 iconos warning decorativos preservados. Se elimina de M4 la referencia duplicada a la imagen L200 que se conserva contextualizada en M7. QA responsive 71/71 PASS.
+- **MAN-UX-TOOLS-DETAIL-007:** bloques de uso correcto y precauciones M5 validados por QA global.
+- **MAN-UX-RECEPTION-008:** solicitud de llaves/documentación, aseguramiento del área y procedimientos mecánico/Smart Key presentes en M3; QA global PASS.
+- **MAN-UX-RECEPTION-IMG-009:** matriz de Parte II revisada; image11 mantiene confirmación de privacidad pendiente y hdphoto1 es un relé distinto no publicado.
+- QA run 47327144457: 71/71 responsive, 129/129 navegación/teclado, 0 violaciones axe; M3/M4 sin incomplete y M7 solo `frame-tested` por iframe externo. Pages run 47327142626 SUCCESS.

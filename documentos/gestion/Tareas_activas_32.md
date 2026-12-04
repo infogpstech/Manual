@@ -1,41 +1,35 @@
-# Tareas activas — continuación 31
+# Tareas activas — continuación 32
 
 Repositorio: infogpstech/Manual  
 Rama: redesign/manual-ux-2026-11-30  
 Base protegida: main (NO MODIFICAR).  
 Fecha: 2026-12-04.
 
-## MAN-UX-RECEPTION-IMG-009 — matriz visual de Parte II
-- **Estado:** matriz de 33 medios inspeccionada y mapeada; privacidad de image11 pendiente.
-- **Auditoría:** `Auditoria_MAN-UX-RECEPTION-IMG-009-MATRIZ-002.md`.
-- **Plan:** `Plan_MAN-UX-RECEPTION-IMG-009-CIERRE-002.md`.
-- Correspondencias principales: herramientas M5; recepción, formularios, inspección y funciones M3; relé M7.
-- Duplicados exactos: image12/image13, image27/image29 e image28/image30.
-- WMF/EMF/WDP convertidos solo en copias de trabajo; no se versionan conversiones.
-- **Bloqueo:** image11.jpeg y `m1_inspeccion_de_vehiculo_4.png` muestran nombre, identificación, teléfonos y dirección. Los valores parecen ficticios, pero no hay confirmación del responsable. No redistribuir ni cerrar la privacidad hasta confirmación o anonimización autorizada.
-- No se identificó necesidad de insertar medios adicionales ni de duplicar recursos.
+## Cierres de implementación y QA
 
-## MAN-BETA-M3-RECEPCION-001
-- Checklist específico añadido en `Pruebas_Beta_Manual.md`.
-- QA automatizado del código M3: run 47323769935 SUCCESS; responsive 71/71, navegación/teclado 129/129, axe 0 violaciones y M3 sin incomplete en 390/1366.
-- Pages para commit documental actual `d8eec85cc569cca07ae164ae1212b079be44ee7c`: run 47324221952 SUCCESS.
-- **Beta física/lector de pantalla:** pendiente; no simulada.
+- **MAN-WORD-MIGRATION-002 partes II–IV:** paridad general cerrada; no se añaden instrucciones de corte/ignición específicas sin validación OEM.
+- **MAN-A11Y-ARIA-GROUP-M3-001:** role=group aplicado al contenedor de comparación de testigos.
+- **MAN-UX-003:** auditoría estructural completada; no requiere migración. Raíz limpia y rutas organizadas.
+- **MAN-UX-004:** panel lateral validado en 12 módulos.
+- **MAN-UX-005:** 79/79 figuras técnicas inspeccionadas; se elimina la duplicación contextual de una imagen L200 en M4, conservada en M7.
+- **MAN-UX-TOOLS-DETAIL-007:** uso correcto/precauciones de herramientas M5 con QA global PASS.
+- **MAN-UX-RECEPTION-008:** recepción, documentación, aseguramiento del área y encendido Smart Key/mecánico con QA global PASS.
 
-## Próximo trabajo de implementación
-- Continuar con `MAN-UX-INTRO-IMG-001` y sus dependencias de cobertura global de medios, evitando repetir la matriz de Parte II.
-- Mantener las pruebas Beta físicas para después de agotar tareas de implementación, según el registro global.
+## QA del HEAD funcional d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90
 
+- Chromium responsive: 71/71 PASS, 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS.
+- Navegación/teclado: 129/129 PASS.
+- axe-core: 0 violaciones y 0 hallazgos críticos; M3/M4 sin incomplete. M7 conserva un incomplete `frame-tested` por iframe externo.
+- GitHub Pages: run 47327142626 SUCCESS.
+- Corrección M4: bloque duplicado L200 retirado de §4.3; comparación inversa byte por byte PASS. M7 conserva la imagen en contexto L200 2025.
+- Rama base `main` sin modificaciones.
 
-## MAN-CP-MAN-REPAIR-TREE-001
-- **Estado:** restauración aplicada; QA de regresión pendiente.
-- Se restauran los dos cambios funcionales que el árbol de los commits documentales había omitido: `role="group"` en M3 y recomendación de batería en M4.
-- La rama queda preservada en HEAD actual; el siguiente commit debe basarse en el árbol del padre inmediato.
+## Pendientes con dependencias externas
 
+- **MAN-UX-RECEPTION-IMG-009:** confirmar con responsable que los datos de ejemplo de image11 son ficticios; hdphoto1.wdp es un relé distinto y no se publica sin pertinencia/derechos.
+- **MAN-UX-PARTV-IMG-006:** cuatro QR contienen enlaces YouTube; falta validar disponibilidad, contenido y autorización. Diagramas/fotografías de fusilera, relé, BCM y CDI dependen de aplicación/OEM. No insertar ni generalizar sin validación.
+- **Beta manual:** prueba física y lector de pantalla requieren dispositivo real; se ejecutarán después de agotar implementación.
 
-## MAN-UX-005 — inspección final de ocho figuras pendientes
-- **Estado:** inspección visual completada; una duplicación contextual retirada de M4.
-- **Evidencia:** capturas Chromium run 47325866054, M3/M4/M7 en 1366/390 px.
-- M3 exterior _21/_22: correctas; en móvil el segundo recurso se alcanza mediante scroll horizontal anunciado y región enfocable.
-- M4 empalmes _3/_6 y terminales _4/_7: correctas y en contexto.
-- M4 terminales _2 y M7 relé _4 son el mismo blob; la imagen es un ejemplo de conexión L200 2025. Se elimina la referencia genérica en M4 y se conserva en M7.
-- **Siguiente:** confirmar diff inverso, QA de regresión y cierre de 79/79 figuras técnicas.
+## Siguiente tarea
+
+Continuar MAN-UX-PARTV-IMG-006 con el cotejo contextual de los cuatro QR y medios dependientes de OEM. Registrar títulos/destino/permiso cuando exista verificación externa; mientras tanto, mantener los QR fuera del manual y avanzar con auditorías editoriales que no requieran esa validación.

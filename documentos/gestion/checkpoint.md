@@ -732,3 +732,13 @@
 - MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 superan QA global.
 - Pendientes externos: privacidad image11, derechos/pertinencia hdphoto1, cuatro QR de Parte V y diagramas dependientes de OEM; Beta física/lector de pantalla.
 - Siguiente: MAN-UX-PARTV-IMG-006, cotejo contextual de los cuatro QR sin insertarlos hasta verificar disponibilidad, contenido y autorización.
+
+
+## MAN-CP-MAN-UX-003 / MAN-UX-005 — cierres y siguiente continuidad (2026-12-04)
+- Commit documental de auditoría: `6d1d7dc7a6214d6987b88b643f88d5b496b8ecb5`; rama `redesign/manual-ux-2026-11-30`.
+- MAN-UX-003 cerrada sin migración: árbol 558 archivos, raíz solo index.html/README.txt, áreas separadas. PDF duplicado en dos rutas conservado por trazabilidad.
+- MAN-UX-005 cerrada: 79/79 figuras técnicas inspeccionadas; una referencia duplicada L200 retirada de M4 y conservada en M7.
+- MAN-UX-004, MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 validadas por QA global.
+- QA funcional d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90: run 47327144457 SUCCESS (71/71 responsive, 129/129 navegación/teclado, axe 0 violaciones; M3/M4 sin incomplete, M7 frame-tested externo); Pages 47327142626 SUCCESS.
+- Pendientes externos: privacidad image11, pertinencia/derechos hdphoto1, QR YouTube y diagramas OEM, Beta física/lector de pantalla.
+- Siguiente tarea: MAN-UX-PARTV-IMG-006, cotejo contextual de cuatro QR sin insertarlos hasta validar disponibilidad, contenido y autorización.

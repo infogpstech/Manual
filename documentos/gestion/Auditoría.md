@@ -5529,3 +5529,20 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Run final 47139830559: 67/67 PASS; navegación/teclado y axe-core SUCCESS; Pages 47139825964 SUCCESS.
 - Hint de desplazamiento móvil validado: texto visible solo móvil, aria-describedby correcto; scrollWidth 812/clientWidth 308 a 390px; imágenes 21/22 cargadas en una fila de 260px. En 1366px ambas aparecen juntas y hint oculto.
 - Cierra el bloque: MAN-IMG-SIZE-ALIGN-001, MAN-IMG-FORM-REPLACE-001, MAN-IMG-HEIGHT-001, MAN-REMOTE-ICON-COPY-001 y MAN-IMG-PAIR-001.
+
+
+### Cierre MAN-UX-005 — inspección de ocho figuras pendientes (2026-12-04)
+- Se inspeccionaron en Chromium las ocho figuras pendientes: M3 `m1_inspeccion_de_vehiculo_21/22.png`; M4 `m2_empalmes_3/6.png` y `m2_uso_de_terminales_remachables_2/4/7.png`; M7 `m2_configuracion_del_relee_4.png`.
+- M3 _21/_22 están en una región horizontal accesible en móvil con hint visible. M4 empalmes y terminales restantes están en contexto correcto.
+- M4 `m2_uso_de_terminales_remachables_2.png` y M7 `m2_configuracion_del_relee_4.png` son el mismo blob; la foto muestra un ejemplo L200 2025. Se retiró la referencia duplicada de M4 y se conservó en M7, donde el texto anterior identifica el modelo.
+- Commit funcional: d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90. QA 47327144457 SUCCESS: 71/71 responsive, 129/129 navegación/teclado, 0 violaciones axe; Pages 47327142626 SUCCESS.
+- MAN-UX-005 queda cerrada con 79/79 figuras técnicas inspeccionadas y 10 iconos warning decorativos preservados.
+
+### Cierre QA MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 (2026-12-04)
+- M5 uso correcto/precauciones y M3 recepción/inspección superan QA global: responsive 71/71, navegación 129/129, axe 0 violaciones; Pages SUCCESS.
+- M3 contiene solicitud de llaves y documentos (revisión vehicular/permiso de tránsito), aseguramiento del área y procedimientos diferenciados de llave mecánica/Smart Key.
+
+### Auditoría MAN-UX-003 — arquitectura actual suficiente (2026-12-04)
+- Árbol de 558 archivos, sin truncamiento. Raíz con solo index.html y README.txt; assets/css, assets/js, assets/images; documentos/fuentes y documentos/gestion; 12 módulos; presentaciones; scripts y workflows separados.
+- Los dos PDFs `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` comparten blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`. Se conservan ambas rutas por referencias históricas no auditadas.
+- Pages y QA de rutas/nav/responsive pasan en la estructura actual. No se recomienda mover archivos; MAN-UX-003 se cierra sin migración.
