@@ -1272,3 +1272,10 @@
 - M8 ya tiene 8.4.1–8.4.6 con advertencias y límites; la auditoría antigua que reportaba solo dos filas quedó desactualizada.
 - 23 medios Parte VII revisados en hoja de contacto; no hay figura específica de diagnóstico de batería/consumo.
 - Validación técnica OEM/modelo pendiente; no añadir procedimientos, umbrales ni cambios de contenido hasta disponer de aprobación documentada.
+
+
+## MAN-CP-MAN-SRC-010 — cierre de acceso a fuentes (2026-12-04)
+- Fuentes PDF y DOCX Parte I–VII confirmadas en la rama.
+- Workflow de extracción `46878861942` SUCCESS; artifact `15602995648` contiene texto extraído, páginas PDF renderizadas y medios DOCX/PDF inspeccionables.
+- La lectura binaria directa de GitHub ya no bloquea el cotejo; el artifact de extracción proporciona contenido legible y recursos visuales.
+- MAN-SRC-010 COMPLETADA. MAN-SRC-009 mantiene pendiente solo la validación técnica OEM/modelo.

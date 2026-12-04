@@ -319,11 +319,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-010 — verificación de acceso a las fuentes maestras
-- **Estado:** archivos primarios localizados en el repositorio, pero contenido binario no disponible mediante la lectura textual de GitHub en esta sesión.
-- **Confirmado:** `documentos/fuentes/Manual Borrador.pdf` y `Manual Borrador_parte I.docx` a `Manual Borrador_parte VII.docx` existen en la rama de trabajo. Parte VII: blob `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`; PDF: blob `2fb4f9e24421a53108803d5e1a4c140c560a8def`.
-- **Límite:** la API de GitHub entrega estos documentos como binarios; no se pudo extraer su texto/páginas desde ese canal. La búsqueda en Biblioteca recupera `Texto pegado.txt`, pero no demuestra que sea copia fiel o versión de la Parte VII.
-- **Decisión:** no asignar páginas, tablas, figuras ni atribuir contenido del texto complementario al DOCX/PDF sin lectura directa. Mantener MAN-SRC-009 abierto.
-- **Siguiente:** obtener una versión textual/legible de Parte VII o leer el PDF/DOCX mediante el visor de archivos; cotejar títulos, párrafos y figuras antes de diseñar M8.
+- **Estado:** COMPLETADA. La extracción automatizada permitió leer el contenido de las fuentes maestras y revisar sus medios.
+- Fuentes confirmadas en la rama: `documentos/fuentes/Manual Borrador.pdf` y `Manual Borrador_parte I.docx` a `Manual Borrador_parte VII.docx`. Parte VII: blob `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`; PDF: blob `2fb4f9e24421a53108803d5e1a4c140c560a8def`.
+- Workflow de extracción `46878861942` SUCCESS; artifact `15602995648` revisado. Contiene texto extraído de las fuentes, páginas PDF renderizadas y medios DOCX/PDF para inspección visual.
+- La fuente se puede leer mediante el artifact; no es necesario asumir que `Texto pegado.txt` sea copia fiel. La relación entre ese archivo y Parte VII se documenta por separado en MAN-SRC-009.
+- MAN-SRC-009 permanece abierta únicamente por validación técnica OEM/modelo, no por falta de acceso documental.
 
 
 ### MAN-SRC-011 — Módulo 1: armonización preinstalación y limpieza

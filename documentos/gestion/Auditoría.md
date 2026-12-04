@@ -5855,3 +5855,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M8 vigente ya contiene 8.4.1–8.4.6 con los conceptos principales, ejemplos y límites no universales; omite el umbral 20 % y la regla de descarte ±0,60 mA. La auditoría histórica que afirmaba que el HTML solo tenía dos filas está obsoleta.
 - Contact sheet de los 23 medios Parte VII revisada: no hay figura específica de diagnóstico de batería/consumo; no se añade imagen por ahora.
 - Pendiente exclusivamente validación técnica por modelo/firmware y OEM: capacidad y carga de batería interna, corriente externa, tiempos de reposo, medición en serie/pinza DC y prueba temporal bajo ignición.
+
+
+### MAN-SRC-010 — cierre de acceso a fuentes maestras (2026-12-04)
+- Se verificó la presencia de PDF y DOCX Parte I–VII en la rama de trabajo.
+- Workflow `46878861942` SUCCESS; artifact `15602995648` descargado y revisado. Incluye texto extraído, páginas PDF renderizadas y medios DOCX/PDF para inspección visual.
+- Parte VII DOCX y PDF compilado se pueden cotejar desde el artifact. Se elimina la limitación anterior de lectura binaria como impedimento de investigación.
+- MAN-SRC-010 COMPLETADA. MAN-SRC-009 sigue abierta por validación técnica, no por acceso a las fuentes.
