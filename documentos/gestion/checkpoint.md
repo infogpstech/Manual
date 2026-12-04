@@ -972,3 +972,12 @@
 - La figura de arnés acompaña tabla de pines/colores exclusiva ST-907; no generalizar a otros modelos.
 - El formulario muestra identificadores de muestra legibles; campos de cliente/identidad/teléfono aparecen vacíos o genéricos, pero no hay confirmación de que todos los datos de vehículo/serie sean ficticios. Mantener pendiente confirmación o anonimización.
 - Sin cambios productivos. Auditoría ampliada en `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-011 — cierre QA M12 (2026-12-04)
+- Commit funcional: `eaebd33fd8ab5a3049017f50def3c098062b867b`; blob final M12 `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`.
+- Respaldo exacto: `ee311e8ac661061c3700653f7f47529b6123284d`. Diff limitado a M12 (+4/-4): una figura duplicada retirada, alt de carretera/LED corregidos, cadena OCR fuera del párrafo DOCX eliminada.
+- QA `47355223257` SUCCESS: responsive 84/84, 0 incidencias; M12 390/768/1366 HTTP 200, 28 imágenes, 0 rotas/alt ausentes, sin overflow ni errores JS. Navegación SUCCESS; axe 0 violaciones/0 críticos-serios. M12 móvil mantiene un incomplete no concluyente de contraste en celdas parcialmente cubiertas; desktop 0 incomplete.
+- Pages `47355222269` SUCCESS.
+- MAN-UX-DASHCAM-ALT-011 cerrada para este bloque. Próximo: completar cotejo visual individual de los demás medios M12 y resolver pendiente de privacidad del formulario ST-907/M11.

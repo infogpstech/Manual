@@ -170,3 +170,13 @@ Fecha: 2026-12-04.
 - La imagen de arnés está asociada a una tabla de pines/colores específica ST-907; no generalizar a otros trackers.
 - El formulario contiene datos de muestra legibles (orden, vehículo, motor/chasis y números de serie); aunque nombre/identidad/teléfonos están vacíos o genéricos, no se confirma que todos los identificadores sean ficticios. Pendiente confirmación o anonimización antes de redistribuir el original.
 - No se modifica M11. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+### Cierre MAN-UX-DASHCAM-ALT-011 — M12 (2026-12-04)
+- **Estado:** COMPLETADA para la corrección puntual y QA automatizado.
+- Se eliminó una referencia duplicada consecutiva a image27/image29 (SHA idéntico), se corrigieron alt de la carretera y del diagrama de LEDs, y se retiró la cadena OCR «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su» que no está en el párrafo DOCX.
+- Solo cambió `modulos/modulo12.html` (+4/-4); respaldo exacto blob `ee311e8ac661061c3700653f7f47529b6123284d`; diff revisado, IDs únicos y HTML balanceado.
+- QA `47355223257` SUCCESS: responsive 84 ejecuciones/0 incidencias; M12 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores JS; navegación SUCCESS; axe 0 violaciones/0 críticos-serios. Un incomplete móvil de contraste en celdas parcialmente cubiertas, sin violación confirmada. Pages `47355222269` SUCCESS.
+- Auditoría: `Auditoria_MAN-UX-DASHCAM-ALT-011.md`; plan: `Plan_MAN-UX-DASHCAM-ALT-011.md`.
+- La auditoría más amplia de los medios Dashcam sigue abierta por validación OEM/procedencia, otras imágenes y alt genéricos.

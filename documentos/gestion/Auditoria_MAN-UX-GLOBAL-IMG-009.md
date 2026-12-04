@@ -38,3 +38,11 @@
 - El DOCX extraído relaciona la imagen de la unidad/arnés con las recomendaciones del ST-907 y vuelve a referenciarla en el bloque de pines. El mapa DOCX identifica también la figura de la orden de trabajo en el párrafo de registro de IMEI/SIM.
 - El PDF extraído presenta cinco recursos; el DOCX media no fue incluido como carpeta independiente en el artefacto, por lo que la correlación binaria DOCX↔WebP de cada figura requiere inspección de los assets publicados antes de cerrar.
 - No se cambia M11. Se mantienen dos verificaciones: procedencia/variante exacta del arnés y confirmación de datos de muestra de la orden.
+
+
+
+### Cierre MAN-UX-DASHCAM-ALT-011 — M12 verificación celular
+- Se elimina una figura duplicada exacta image27/image29; se corrigen alt de la vista de carretera y del diagrama de LEDs; se retira del párrafo la cadena OCR no presente en el DOCX.
+- Comparación contra respaldo exacto y revisión estática PASS; solo M12 cambia (+4/-4).
+- QA run `47355223257` SUCCESS: 84 ejecuciones/0 incidencias; M12 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores JS. Navegación SUCCESS; axe 0 violaciones (M12 móvil conserva 1 incomplete no concluyente de contraste en celdas parcialmente cubiertas); Pages `47355222269` SUCCESS.
+- Las advertencias automáticas en alt del DOCX no prueban por sí solas que el medio sea generado por IA; se requiere revisión visual/procedencia y validación técnica independiente.

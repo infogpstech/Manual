@@ -29,3 +29,14 @@
 - No se declara que las imágenes tengan procedencia OEM confirmada. La corrección solo mejora correspondencia/alternativa textual y elimina una repetición exacta.
 - El respaldo se conserva como blob exacto `ee311e8ac661061c3700653f7f47529b6123284d`; comparación posterior obligatoria.
 - QA responsive, errores JS, imágenes rotas y axe deben ejecutarse después del cambio. Beta/lector de pantalla manual permanece pendiente.
+
+
+
+## Resultado de implementación y QA — 2026-12-04
+- Commit funcional M12: `eaebd33fd8ab5a3049017f50def3c098062b867b`; blob final `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`.
+- Diff frente al respaldo: únicamente `modulos/modulo12.html`, +4/-4 líneas. Se elimina la segunda figura consecutiva idéntica, se limpia la cadena OCR del párrafo y se corrigen dos alt. No se cambia texto técnico fuente.
+- Revisión estática: 23 IDs únicos; HTML balanceado (332 tags de apertura/cierre); 28 referencias de imagen, 28 nombres únicos, todas las rutas existen; una sola referencia al asset de carretera; cadena OCR retirada del párrafo/alt objetivo.
+- QA run `47355223257` SUCCESS: 84 ejecuciones, 0 incidencias. M12 a 390/768/1366 px: HTTP 200, sin overflow, 28 imágenes, 0 rotas, 0 alt ausentes, 0 errores de página/consola. Navegación/teclado SUCCESS.
+- axe-core del mismo run: 0 violaciones y 0 hallazgos críticos/serios. M12 móvil conserva un `incomplete` de `color-contrast` porque axe no puede determinar el fondo de celdas parcialmente cubiertas por la tabla/scroll; M12 escritorio 0 incomplete. No es una violación confirmada ni fue introducida por este cambio.
+- Pages run `47355222269` SUCCESS.
+- Beta/lector de pantalla manual sigue pendiente. MAN-UX-DASHCAM-ALT-011 cerrada para esta corrección puntual.
