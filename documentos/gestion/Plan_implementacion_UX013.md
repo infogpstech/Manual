@@ -140,3 +140,9 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - M2 leyendas 14.82:1; M8 44, M10 10 y M12 119 celdas por viewport, mínimo 13.57:1; 0 centros cubiertos; todas superan 4.5:1.
 - UX013-E mejora a **parcial con contraste automatizado verificado**. Axe mantiene incomplete en M2/M8/M10/M12 por limitación de cálculo de fondo y M7 frame-tested por iframe cross-origin. No sustituye lector de pantalla/manual Beta.
 - Próximo paso: revisión completa de consola, aislar errores locales de ruido externo y ejecutar pruebas manuales disponibles. No cerrar UX013 global.
+
+
+### MAN-UX-CONSOLE-101 — auditoría de trazabilidad (2026-12-04)
+- Se detecta una brecha de observabilidad: `consoleErrors` guarda texto sin origen y el caso especial M5 no escucha eventos console.
+- Run base `47438358708`: 136 ejecuciones, 0 fallos, 0 pageErrors y un mensaje `compute-pressure` en M7/768, aún sin atribución demostrada.
+- Se autoriza ampliar el harness con tipo, texto, URL, línea y columna; mantener visibles todos los errores y no cambiar los criterios de bloqueo. Producción intacta.

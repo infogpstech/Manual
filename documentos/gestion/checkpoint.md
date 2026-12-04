@@ -1630,3 +1630,12 @@
 - Contraste runtime: M2 dos leyendas por viewport 14.82:1; M8 44, M10 10 y M12 119 celdas por viewport, mínimo 13.57:1; 0 centros cubiertos; umbral 4.5:1 superado.
 - Axe REVIEW conserva incomplete M2/M8/M10/M12 por determinación de fondos y M7 por iframe cross-origin. Medición independiente resuelve el contraste inspeccionado; M7 y lector de pantalla quedan para revisión manual. No declarar conformidad WCAG global.
 - MAN-UX-A11Y-100 COMPLETADA en alcance automatizado. Siguiente: revisión de consola propia y avanzar con accesibilidad manual/Beta sin falsificar resultados.
+
+
+## MAN-CP-MAN-UX-CONSOLE-101 — inicio de trazabilidad de consola (2026-12-04)
+- HEAD de inicio: `bc6f81c64e9cc615ad2afc7c008cbbabd1b6438a`; rama `redesign/manual-ux-2026-11-30`; `main` fuera del alcance.
+- Evidencia base: run `47438358708`, 136 ejecuciones, 0 fallos, 0 pageErrors; un console error M7/768 sin ubicación de origen.
+- Hallazgo: listener captura solo el texto; caso M5 especial no captura eventos console.
+- Respaldo exacto previo: `scripts/qa/visual-manual.cjs` blob `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`.
+- Auditoría/plan: `Auditoria_MAN-UX-CONSOLE-101.md`, `Plan_MAN-UX-CONSOLE-101.md`.
+- Próximo paso: añadir ubicación de origen sin filtrar ni suprimir errores y ejecutar CI.

@@ -1416,3 +1416,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Axe mantiene REVIEW por `color-contrast` incomplete en M2/M8/M10/M12 (superado por medición independiente) y `frame-tested` en M7 (iframe cross-origin); no se declara WCAG global ni lector de pantalla aprobado.
 - Artefactos revisados: responsive `qa-visual-manual-179` ID `15897020398`; axe `qa-accessibility-manual-179` ID `15896740058`; navegación `qa-navigation-manual-179` ID `15895759572`.
 - Producción HTML/CSS intacta; cambio limitado al harness y documentación. Siguiente trabajo: revisión de consola propia y accesibilidad manual/Beta cuando el entorno lo permita.
+
+
+### MAN-UX-CONSOLE-101 — trazabilidad de errores de consola (2026-12-04)
+- **Fase:** auditoría y diseño completados; implementación pendiente.
+- Hallazgo: el listener de `scripts/qa/visual-manual.cjs` almacena solo `message.text()`; no registra URL, línea ni columna. El caso especial M5 no captura eventos console.
+- Run base `47438358708`: 136 ejecuciones, 0 fallos y 0 pageErrors; un mensaje console en M7/768 sobre `compute-pressure`. El origen aún no está demostrado.
+- Alcance: instrumentar texto/tipo/ubicación para todos los listeners, incluido M5; conservar todos los errores y criterios actuales. Sin cambios de producción.
+- Respaldo exacto del harness: blob `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`.
+- Auditoría/plan: `Auditoria_MAN-UX-CONSOLE-101.md`, `Plan_MAN-UX-CONSOLE-101.md`.

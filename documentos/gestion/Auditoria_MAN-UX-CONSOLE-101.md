@@ -1,0 +1,30 @@
+# Auditoría MAN-UX-CONSOLE-101 — trazabilidad de errores de consola
+
+Fecha: 2026-12-04  
+Rama: `redesign/manual-ux-2026-11-30`  
+HEAD auditado: `bc6f81c64e9cc615ad2afc7c008cbbabd1b6438a`
+
+## Alcance
+Revisar cómo la suite responsive captura errores de consola y determinar si el informe permite identificar el origen (página propia o recurso externo), sin ocultar errores ni relajar los criterios.
+
+## Evidencia
+- Artifact responsive `qa-visual-manual-179`, run `47438358708`: 136 ejecuciones, 0 fallos, 0 pageErrors.
+- El JSON conserva `consoleErrors` como texto, pero el listener actual solo agrega `message.text()`; no guarda `message.location()`, URL/origen ni clasificación.
+- En los 136 registros solo aparece un error de consola: `Permissions policy violation: compute-pressure is not allowed in this document.` en M7 a 768 px. No hay excepciones JS. El informe no permite atribuirlo de forma demostrable al iframe porque no captura ubicación de origen.
+- El harness captura errores en mockups y páginas productivas M1–M12; el caso especial M5 solo captura `pageerror`, no eventos `console`.
+
+## Hallazgo
+La suite detecta el texto del error, pero no ofrece suficiente trazabilidad para separar errores del documento principal de mensajes emitidos por frames/recursos externos. Clasificarlo como externo sin ubicación sería una inferencia no sustentada.
+
+## Cambio autorizado
+- En el harness responsive, guardar texto, tipo y `location()` de cada error de consola, incluido URL, línea y columna.
+- Conservar un campo textual legible para compatibilidad de los reportes existentes.
+- No descartar, filtrar ni degradar errores; toda entrada continúa visible en el reporte y los fallos JS propios siguen bloqueando.
+- Extender la captura al caso especial M5 para no dejar un hueco de observabilidad.
+- No modificar HTML, CSS ni JS de producción.
+
+## Criterios de aceptación
+1. Cada error conserva mensaje y ubicación disponible.
+2. El informe identifica el URL/origen, permitiendo distinguir frame externo de documento local con evidencia.
+3. No se suprime ningún error ni se cambia el criterio de fallo existente.
+4. Suite responsive y navegación continúan ejecutándose sin regresiones.

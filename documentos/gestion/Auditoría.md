@@ -6066,3 +6066,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Contraste runtime: dos leyendas M2 por viewport 14.82:1; tablas M8 44, M10 10, M12 119 celdas por viewport con mínimo 13.57:1; 0 centros cubiertos. Todas superan 4.5:1.
 - Artifact responsive `15897020398`: 136/136 PASS, 0 incidencias. Navegación artifact `15895759572`: PASS.
 - El contraste de elementos medidos queda verificado por cálculo independiente; M7 cross-origin y lector de pantalla siguen manuales. Sin cambio de producción.
+
+
+### MAN-UX-CONSOLE-101 — trazabilidad de errores de consola (2026-12-04)
+- Run base `47438358708`: 136 ejecuciones, 0 fallos y 0 pageErrors; un mensaje `compute-pressure` en M7/768.
+- El harness almacena solo texto de console y no conserva ubicación; el caso M5 no captura eventos console. No se atribuye el mensaje a un frame externo hasta obtener URL/origen.
+- Cambio autorizado: guardar tipo, texto, URL, línea y columna sin filtrar mensajes ni cambiar criterios de fallo. Sin cambios productivos.

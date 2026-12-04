@@ -2428,3 +2428,6 @@
 
 
 | 2026-12-04 | scripts/qa/accessibility-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-100.md, documentos/gestion/Plan_MAN-UX-A11Y-100.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX013.md | MAN-UX-A11Y-100 | Cierre verificado run 47438358708: responsive 136/136, navegación PASS, axe 26 escaneos/0 violaciones/0 fatales; contraste runtime M2 14.82:1 y tablas M8/M10/M12 mínimo 13.57:1, sin centros cubiertos. Se conservan límites manuales M7/lector de pantalla. | 
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-CONSOLE-101.md, documentos/gestion/Plan_MAN-UX-CONSOLE-101.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-CONSOLE-101 | Se audita captura incompleta de consola: texto sin ubicación y omisión de eventos console en prueba M5. Se registra instrumentación de origen como tarea, sin cambios productivos. |
