@@ -1502,3 +1502,9 @@
 - M10 blob `b8ab67a707390d746a98ff8184701ea6b9f08b11` y M11: wrappers introductorios `section.text-block` sin heading; decisión: convertir a `div` conservando clase y contenido.
 - Auditorías/planes: `Auditoria_MAN-UX-HTML-096.md`, `Plan_MAN-UX-HTML-096.md`, `Auditoria_MAN-UX-SEM-097.md`, `Plan_MAN-UX-SEM-097.md`.
 - Implementación pendiente. MAN-UX-HTML-095 ya aplicada; su QA sigue en curso.
+
+
+## MAN-CP-MAN-UX-HTML-096 — implementación M11 (2026-12-04)
+- Respaldo exacto: `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
+- Eliminado solo el `</div>` no emparejado antes de `</main>`. QA Nu y Chromium pendiente.
+- Siguiente: ejecutar suite y después MAN-UX-SEM-097.

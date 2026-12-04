@@ -1374,3 +1374,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se insertó una única etiqueta `<p>` antes de «III. Identificación del Voltaje de operación» en M3.
 - El texto visible se comparó antes/después y permanece idéntico. Respaldo: blob `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`.
 - Nu HTML Checker y QA Chromium pendientes.
+
+
+### MAN-UX-HTML-096 — corrección M11 aplicada
+- **Estado:** implementación aplicada; Nu y QA Chromium pendientes.
+- Se elimina solo el cierre `</div>` sobrante antes de `</main>`. Respaldo exacto `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.

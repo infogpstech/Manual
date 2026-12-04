@@ -20,3 +20,9 @@ Blob exacto previo: `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - Nu HTML Checker deja de reportar los cuatro errores M11.
 - Ningún texto ni atributo cambia.
 - Repetir QA Chromium responsive, navegación y axe.
+
+
+## Implementación (2026-12-04)
+- Se elimina únicamente el cierre `</div>` adicional inmediatamente anterior a `</main>`. Cierres de los paneles 11.2 y 11.3 y contenedor exterior se mantienen.
+- Diff productivo: una línea eliminada; respaldo `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
+- QA Nu/Chromium pendiente.

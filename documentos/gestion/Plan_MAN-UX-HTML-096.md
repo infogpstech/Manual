@@ -12,3 +12,7 @@
 - Comparación inversa: una línea eliminada; contenido restante idéntico.
 - Ejecutar Nu HTML Checker; verificar 0 errores estructurales M11.
 - Revisar responsive, navegación, axe y Code Review.
+
+
+## Implementación aplicada (2026-12-04)
+- Retirado un único `</div>` no emparejado tras el panel 11.3. Contenido y atributos intactos; QA pendiente.

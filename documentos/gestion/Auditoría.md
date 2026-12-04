@@ -6035,3 +6035,7 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M11: un cierre `</div>` no emparejado después del panel 11.3 genera cuatro errores Nu en cascada; se autoriza retirar solo ese cierre. Respaldo `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - M10/M11: los dos `section.text-block` son wrappers introductorios sin heading propio; se autoriza sustituir section por div sin añadir texto. Respaldos M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`, M11 `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - Auditorías y planes específicos registrados para ambas tareas.
+
+
+### MAN-UX-HTML-096 — implementación (2026-12-04)
+- M11: eliminado un único cierre div extra antes de main; sin cambios en texto, paneles o tablas. QA pendiente.

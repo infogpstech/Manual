@@ -2401,3 +2401,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-HTML-096.md, Plan_MAN-UX-HTML-096.md, Auditoria_MAN-UX-SEM-097.md, Plan_MAN-UX-SEM-097.md, Tareas_activas.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-HTML-096 / MAN-UX-SEM-097 | Auditoría y plan: cierre div extra M11; wrappers section sin heading M10/M11 se clasifican como div genéricos. Respaldos exactos registrados; sin cambios productivos. |
+
+
+| 2026-12-04 | modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-HTML-096.md, Plan_MAN-UX-HTML-096.md, Tareas_activas.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-HTML-096 | Se elimina el cierre div sobrante de M11 antes de main; sin cambios de contenido. QA pendiente. |
