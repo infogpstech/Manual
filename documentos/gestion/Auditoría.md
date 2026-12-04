@@ -5659,3 +5659,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - QA navegador del run `47349228619` (workflow SUCCESS): M1 producción HTTP 200 a 390/768/1366 px; ancho de documento igual al viewport, cero overflow horizontal, cero imágenes rotas, cero alt ausentes, cero errores de página/consola. Un alt vacío corresponde al icono decorativo de advertencia. Pages run `47349227199` SUCCESS.
 - Evidencia visual más reciente: artifact `15849896060`, reporte `qa-visual-manual-150/report.json`; suite global 84 ejecuciones PASS, 0 incidencias.
 - No se modifica HTML/CSS ni assets. Pendiente: lector de pantalla manual/Beta y cotejo global restante de fuentes/módulos. La revisión de M1 no cierra MAN-UX-INTRO-IMG-001.
+
+
+
+### MAN-UX-GLOBAL-IMG-009 — inventario inicial M9–M12
+- M9: un icono decorativo; M10: cero imágenes; M11: dos recursos ST-907; M12: 26 referencias Dashcam JC371 con al menos una repetición de asset.
+- Próxima fase: recuperar relaciones/medios de `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`, cotejar cada imagen única, alt, derechos y datos personales.
+- No se modifica producción hasta confirmar una brecha. Auditoría/plan en `Auditoria_MAN-UX-GLOBAL-IMG-009.md` y `Plan_MAN-UX-GLOBAL-IMG-009.md`.

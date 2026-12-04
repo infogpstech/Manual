@@ -2153,3 +2153,7 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-INTRO-IMG-001 | Reauditoría M1: introducción y presaberes presentes; sin imágenes informativas pendientes; QA M1 responsive PASS a 390/768/1366. No se cambia producción. |
+
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-GLOBAL-IMG-009 | Inventario estático M9–M12 para extender la matriz global; se identifican fuentes ST-907 y Dashcam JC371 para cotejo individual. Sin cambios productivos. |

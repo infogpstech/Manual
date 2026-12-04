@@ -1115,3 +1115,21 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - QA run `47349228619` SUCCESS; M1 390/768/1366: HTTP 200, 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS. Pages `47349227199` SUCCESS. Artifact visual `15849896060` (84 ejecuciones/0 incidencias).
 - **Estado:** revisión M1 y QA automatizado completados; tarea global permanece abierta por cotejo de fuentes/módulos restantes y Beta/lector de pantalla.
 - Siguiente: continuar matriz global de correspondencia DOCX/PDF→M1–M12, evitando repetir Parte V y Parte VII ya auditadas.
+
+
+
+## MAN-UX-GLOBAL-IMG-009 — cotejo visual de M9–M12 con fuentes ST y Dashcam
+- **Fase:** extensión de matriz global de medios.
+- **Estado:** auditoría estática inicial completada; cotejo individual DOCX/PDF y assets pendiente.
+- M9: un icono warning decorativo; M10: sin imágenes; M11: dos referencias (arnés ST-907 y orden de trabajo); M12: 26 referencias de imágenes JC371, con al menos una referencia repetida al mismo asset.
+- Fuentes: `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf`.
+- Se requiere recuperar mapa de relaciones, inspeccionar cada archivo único, comparar SHA/dimensiones, contexto y leyendas; revisar alt genéricos/largos, procedencia/derechos y datos personales.
+- No reordenar ni reemplazar por similitud. No se modifica producción.
+- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; plan: `Plan_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+### MAN-UX-GLOBAL-IMG-009 — inventario inicial M9–M12
+- M9: un icono decorativo; M10: cero imágenes; M11: dos recursos ST-907; M12: 26 referencias Dashcam JC371 con al menos una repetición de asset.
+- Próxima fase: recuperar relaciones/medios de `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`, cotejar cada imagen única, alt, derechos y datos personales.
+- No se modifica producción hasta confirmar una brecha. Auditoría/plan en `Auditoria_MAN-UX-GLOBAL-IMG-009.md` y `Plan_MAN-UX-GLOBAL-IMG-009.md`.

@@ -130,3 +130,14 @@ Fecha: 2026-12-04.
 - Las imágenes de fusileras, relés, BCM, CDI, señales de ignición y ejemplos de vehículos quedan excluidas de publicación general hasta validar marca/modelo/año/configuración, diagrama OEM y aprobación técnica. Los medios sin procedencia/licencia confirmadas también permanecen retenidos.
 - Auditoría de 31 medios y decisiones actualizada en `Matriz_imagenes_Parte_V.md` y `Auditoría.md`. No se modifica HTML/CSS/JS/assets.
 - **Pendiente externo:** comprobación manual de reproducción audiovisual y entrega/validación OEM de cada caso técnico si se pretende publicarlo. No bloquear la siguiente tarea editorial por estos recursos retenidos.
+
+
+
+## MAN-UX-GLOBAL-IMG-009 — cotejo visual de M9–M12 con fuentes ST y Dashcam
+- **Fase:** extensión de matriz global de medios.
+- **Estado:** auditoría estática inicial completada; cotejo individual DOCX/PDF y assets pendiente.
+- M9: un icono warning decorativo; M10: sin imágenes; M11: dos referencias (arnés ST-907 y orden de trabajo); M12: 26 referencias de imágenes JC371, con al menos una referencia repetida al mismo asset.
+- Fuentes: `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf`.
+- Se requiere recuperar mapa de relaciones, inspeccionar cada archivo único, comparar SHA/dimensiones, contexto y leyendas; revisar alt genéricos/largos, procedencia/derechos y datos personales.
+- No reordenar ni reemplazar por similitud. No se modifica producción.
+- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; plan: `Plan_MAN-UX-GLOBAL-IMG-009.md`.
