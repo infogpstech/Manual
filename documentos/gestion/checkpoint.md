@@ -1124,3 +1124,9 @@
 - Tabla con exactamente cuatro registros (1.0, 1.5, 1.6, 1.7) y dos columnas, sin fechas ni autores; 10.5 queda después de 10.4.
 - QA run `47365727349`: M10 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; responsive 84/84 PASS; Pages build/deploy SUCCESS.
 - MAN-UX-DOC-CONTROL-001 COMPLETADA.
+
+
+## MAN-CP-MAN-UX-WARN-CLASS-002 — auditoría ampliada (2026-12-04)
+- Inventario M1–M10: 21 cuadros `.warning-box`, 17 advertencias y 4 notas importantes.
+- Dos cuadros de M4 sin icono (batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina); añadir `warning_icon1.png` en ambos.
+- Respaldo M4 blob `51a23c246381778f6809b887f563bc4ca528f403`; implementación pendiente.

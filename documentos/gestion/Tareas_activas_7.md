@@ -590,12 +590,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-WARN-CLASS-002 — revisión global de notas importantes frente a advertencias
 - **Fase:** auditoría de clasificación semántica y riesgo.
-- **Estado:** implementación de clasificación completada; QA visual responsive pendiente.
+- **Estado:** clasificación completada; auditoría ampliada detecta dos cuadros de riesgo sin icono en M4; implementación puntual pendiente.
 - **Requisito:** `warning_icon.png` identifica «Nota importante» (observación relevante); `warning_icon1.png` identifica «Precaución/Advertencia/Peligro» cuando ignorarla pueda causar una falla, daño al vehículo, riesgo de seguridad o consecuencia operativa significativa.
 - **Alcance:** revisar cada nota de M1–M10 y clasificarla por consecuencia técnica, no solo por su título actual. Corregir etiqueta/icono cuando la semántica no coincida; conservar las observaciones que no constituyan advertencia.
 - **Criterios:** inventario completo con justificación breve de riesgo, 100% de notas clasificadas, referencias de icono correctas, texto técnico preservado salvo aprobación, revisión estática y QA visual. No asumir que la tarea previa MAN-UX-WARN-ICONS-001 cubrió notas fuera de sus 12 bloques.
 
-- **Inventario de cuadros existentes:** 12 en total; ocho ya usan `warning_icon1.png` para riesgo y cuatro usan `warning_icon.png` para observación. La distribución previa se mantiene salvo que el contenido justifique un cambio.
+- **Inventario ampliado:** 21 cuadros `.warning-box` en M1–M10; 17 advertencias y 4 notas importantes. Diecinueve tienen icono correcto; dos cuadros de M4 carecen de icono.
 - **Clasificación revisada:** M1 regla de fusibles = nota importante (sin afirmar que Add-a-Fuse sea universal); M2 precaución de terminal negativa y recomendación de conexión directa por falla de conector = advertencias; M3 nota de seguridad crítica = advertencia; las dos notas de formulario/registro = importantes; M4 riesgos de soldadura = advertencia; M5 medición de multímetro y desconexión de batería = advertencias, mantenimiento de herramientas = importante; M7 relé ilustrativo = advertencia; M9 alto voltaje = peligro.
 - **Hallazgos fuera de cuadro:** M2 discrepancia 8–36 V frente a etiquetas 8–32 V debe destacarse como advertencia; M5 advertencia sobre batería no desconectada automáticamente y cables SRS/airbag deben destacarse con icono de advertencia; M3 dos cuadros etiquetados «PRECAUCIÓN» describen integridad documental/registro, no peligro inmediato y deben renombrarse «IMPORTANTE» manteniendo icono note.
 - **Respaldos exactos:** M2 `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`; M3 `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`; M5 `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
@@ -609,7 +609,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se reescribieron procedimientos ni se cambió la regla Add-a-Fuse. Conteo esperado global: 15 cuadros, 11 advertencias y 4 notas importantes.
 - Comparación inversa M2/M3/M5 byte por byte PASS. QA visual navegador pendiente.
 
-- **Verificación estática posterior al commit:** M1–M10 suman 15 warning-box: 11 usan warning_icon1 y 4 warning_icon. M2=3, M3=3, M5=5. Las dos etiquetas M3 PRECAUCIÓN fueron sustituidas por IMPORTANTE. PASS.
+- **Verificación estática posterior:** 21 cuadros, 17 advertencias y 4 notas; faltan iconos únicamente en M4 líneas 105 y 124. Las dos etiquetas M3 PRECAUCIÓN fueron sustituidas por IMPORTANTE. PASS.
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.
@@ -996,3 +996,6 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M10 §10.5 aparece después de 10.4 y antes del cierre del módulo; tabla de dos columnas con exactamente cuatro filas: 1.0, 1.5, 1.6 y 1.7; sin fechas ni autores.
 - QA run `47365727349`: M10 HTTP 200 en 390/768/1366, sin overflow, imágenes rotas, alt ausentes, errores de página/consola ni fallos locales. Navegación/teclado 156/156 PASS; responsive 84/84 PASS; Pages build/deploy SUCCESS.
 - Code Review estático favorable; `navigation.js` y `main.js` sin cambios. Tarea completada.
+
+- **Auditoría/plan:** `Auditoria_MAN-UX-WARN-CLASS-002.md`, `Plan_MAN-UX-WARN-CLASS-002.md`.
+- **Respaldo M4:** `documentos/gestion/respaldo/2026-12-04_MAN-UX-WARN-CLASS-002/modulos__modulo4.html`, blob `51a23c246381778f6809b887f563bc4ca528f403`.

@@ -5713,3 +5713,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M1 conserva `intro_manual_borrador_i` y su acordeón de presaberes; la tabla de versiones se retiró de M1.
 - M10 incorpora el acordeón 10.5 después de 10.4, con exactamente las versiones 1.0, 1.5, 1.6 y 1.7 en dos columnas, sin fechas/autores.
 - Chromium QA run `47365727349`: M10 HTTP 200 en 390/768/1366, sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; Pages SUCCESS.
+
+
+### MAN-UX-WARN-CLASS-002 — ampliación de inventario (2026-12-04)
+- Se revisaron 21 cuadros `.warning-box` de M1–M10. Clasificación: 17 advertencias y 4 notas importantes.
+- Se detectan dos cuadros de M4 sin icono: batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina. Ambos requieren `warning_icon1.png`.
+- No se modifican textos ni procedimientos. Respaldo M4 blob `51a23c246381778f6809b887f563bc4ca528f403`.

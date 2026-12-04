@@ -2235,3 +2235,6 @@
 
 
 | 2026-12-04 | modulos/modulo1.html, modulos/modulo10.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DOC-CONTROL-001 | Cierre verificado: control documental en M10 §10.5 con cuatro versiones exactas; M1 conserva presaberes; M10 QA 390/768/1366, navegación 156/156, responsive 84/84 y Pages PASS. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Plan_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002 | Inventario ampliado M1–M10: 21 cuadros, 17 advertencias, 4 notas; se detectan dos cuadros de riesgo sin icono en M4. Se registra respaldo y plan de corrección mínima. |
