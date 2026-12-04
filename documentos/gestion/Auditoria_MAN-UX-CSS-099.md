@@ -48,3 +48,13 @@ UX013-B sigue parcial: falta una evidencia independiente y explícita de conform
 ## Primer análisis local css-tree — run 47437482770
 - Parser: instalación correcta; 856 declaraciones inspeccionadas. Los 68 resultados fueron exclusivamente mensajes `Matching for a tree with var() is not supported`, originados por variables CSS legítimas del tema.
 - No se identificó error de sintaxis CSS. Se adapta el cotejo para excluir valores con `var()` del matcher semántico sin excluirlos del parseo; el reporte separa cuántas declaraciones quedan omitidas del cotejo semántico.
+
+
+## Resultado final — run 47437632529
+- **PASS**. css-tree parseó `assets/css/style.css` y el lexer cotejó 788 declaraciones sin errores.
+- 68 declaraciones con referencias `var()` se omitieron del matching semántico por limitación del lexer, pero su estructura fue parseada. El reporte distingue este conteo.
+- Artifact `css-conformance-manual-4` ID `15895812769`: `errors=0`, `status=PASS`.
+- tinycss2 previo: 0 errores; Nu HTML Checker con `--also-check-css`: run `47434486639`, 0 errores/0 warnings globales.
+- W3C CSS Validator no fue utilizable (HTTP 500 repetido); el resultado se limita al parser/lexer local y no se presenta como certificación W3C.
+- Diff de `assets/css/style.css`: cero.
+- Estado: **COMPLETADA** para análisis local de sintaxis y gramática comprobable.

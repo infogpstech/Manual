@@ -1595,3 +1595,11 @@
 - Run `47437482770`: instalación PASS; parser/lexer reportó 68 diagnósticos y todos corresponden a la limitación conocida de css-tree al cotejar valores con `var()`. No son errores confirmados de la hoja.
 - Se ajusta el script para omitir solo el cotejo semántico de declaraciones cuyo valor contiene `var()`, mantener su análisis sintáctico y contabilizarlas separadamente.
 - Siguiente: repetir CI y revisar errores reales, si existen. CSS productivo intacto.
+
+
+## MAN-CP-MAN-UX-CSS-099 — cierre de análisis CSS (2026-12-04)
+- Run `47437632529`, SHA evaluado `7d2f8e5b5c817ca23496bed17912939852ea5023`: **PASS**. css-tree parser/lexer: 788 declaraciones cotejadas, 68 declaraciones con `var()` omitidas solo del matching semántico, 0 errores.
+- Artifact `css-conformance-manual-4` ID `15895812769` revisado: `errors=0`, `status=PASS`.
+- tinycss2: 0 errores previos; Nu HTML Checker run `47434486639` con `--also-check-css`: 0 errores/0 warnings globales.
+- W3C CSS Validator no disponible (HTTP 500 en runs `47436953365` y `47437161394`); no se declara certificación W3C.
+- CSS productivo intacto. MAN-UX-CSS-099 completada en alcance local parser/gramática; UX013-B sigue parcial por revisión completa de consola.

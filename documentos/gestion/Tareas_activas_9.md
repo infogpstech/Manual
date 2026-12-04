@@ -289,3 +289,11 @@
 - Run `47437482770`: el parser analizó la hoja y el lexer inspeccionó 856 declaraciones; los 68 diagnósticos fueron exclusivamente la limitación documentada de css-tree al evaluar `var()`, no errores CSS confirmados.
 - Ajuste: omitir la comparación semántica de valores que contienen `var()` (sin omitir el parseo estructural), registrar el conteo de declaraciones omitidas y volver a ejecutar.
 - Estado: QA en refinamiento; CSS productivo sin cambios.
+
+
+### MAN-UX-CSS-099 — validación CSS local completada (2026-12-04)
+- Run `47437632529`, commit evaluado `7d2f8e5b5c817ca23496bed17912939852ea5023`: **PASS**. Parser/lexer css-tree sin errores.
+- Se cotejaron 788 declaraciones de propiedades/valores; 68 valores que contienen `var()` se omitieron solo del cotejo semántico porque el lexer no resuelve custom properties, pero permanecieron dentro del parseo estructural.
+- Artifact `css-conformance-manual-4`, ID `15895812769`: `errors=0`, `status=PASS`.
+- Evidencia complementaria: tinycss2 previo 0 errores; Nu HTML Checker `--also-check-css` en run `47434486639`, 0 errores/0 warnings globales.
+- `assets/css/style.css` sin modificaciones. Estado: **COMPLETADA** en alcance de análisis sintáctico y gramática comprobable; no equivale a certificación completa W3C (servicio externo HTTP 500).

@@ -32,3 +32,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 ### Refinamiento de css-tree
 - No comparar valores que contienen `var()` con el lexer, porque css-tree no puede resolver referencias a custom properties. Mantener parseo estructural y reportar por separado las declaraciones omitidas del cotejo semántico.
 - No clasificar la limitación del matcher como error de conformidad.
+
+
+## Resultado — 2026-12-04
+- Run `47437632529`: PASS, 788 declaraciones cotejadas, 68 con `var()` excluidas solo del matching semántico, 0 errores.
+- Artifact `css-conformance-manual-4` ID `15895812769` revisado.
+- CSS productivo no se modificó. Se cierra MAN-UX-CSS-099 con la limitación documentada de que no hubo respuesta del W3C CSS Validator.
