@@ -81,3 +81,10 @@ Fecha: 2026-12-04.
 - Run `47327144457` SUCCESS: responsive 71/71; navegación/teclado 129/129; axe 26 escaneos, 0 violaciones/0 críticos/serios.
 - M3 390/1366: 0 incomplete; Pages `47327142626` SUCCESS.
 - Beta física y lector de pantalla siguen pendientes; el informe global de accesibilidad conserva REVIEW por incomplete en M2/M7/M8/M10/M12.
+
+
+## MAN-UX-EDT-140 — cierre QA de higiene y limpieza M6
+- **Estado:** COMPLETADA para implementación y validación automatizada.
+- Run `47332026121` SUCCESS: responsive 83/83, cero incidencias; M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores JS.
+- axe-core M6 390/1366: cero violaciones y cero incomplete; navegación/teclado SUCCESS; Pages `47332023819` SUCCESS.
+- Beta física/lector de pantalla continúan pendientes; accesibilidad global conserva REVIEW por incomplete en otros módulos.

@@ -1049,3 +1049,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run `47327144457` SUCCESS: responsive 71/71, navegación/teclado 129/129, axe 26 escaneos con 0 violaciones y 0 críticos/serios.
 - M3 a 390/1366 px: 0 incomplete; Pages `47327142626` SUCCESS.
 - Accesibilidad global no se cierra: incomplete en M2/M7/M8/M10/M12. Beta física y lector de pantalla pendientes.
+
+
+### Cierre QA MAN-UX-EDT-140 — M6 §6.4
+- **Estado:** implementación, Code Review estático y QA automatizado completados.
+- Run `47332026121` SUCCESS: responsive 83/83, 0 incidencias; M6 a 390/768/1366 px sin overflow, imágenes rotas, alt ausentes o errores JS.
+- axe-core M6 a 390/1366: 0 violaciones y 0 incomplete; navegación/teclado SUCCESS; Pages `47332023819` SUCCESS.
+- Accesibilidad global permanece REVIEW por incomplete en otros módulos. Prueba física y lector de pantalla pendientes de Beta.

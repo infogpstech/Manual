@@ -877,3 +877,10 @@
 - QA run `47327144457` SUCCESS: responsive 71/71; navegación/teclado 129/129; axe 26 escaneos, 0 violaciones y 0 hallazgos críticos/serios.
 - M3 en 390/1366 px: HTTP 200, 0 violaciones y 0 incomplete. Pages `47327142626` SUCCESS.
 - Accesibilidad global permanece REVIEW por incomplete en M2/M7/M8/M10/M12; Beta física y lector de pantalla pendientes.
+
+
+## MAN-CP-MAN-UX-EDT-140 — cierre QA de higiene M6 (2026-12-04)
+- M6 §6.4 `m6-higiene-limpieza` está presente en el HEAD probado `0f434938ca3cb1b274941217bec7e3bc6193f18b`; 6.1–6.3 se conservan.
+- Run QA `47332026121` SUCCESS: responsive 83 ejecuciones/0 incidencias; M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- axe-core M6 390/1366: 0 violaciones y 0 incomplete; navegación/teclado SUCCESS. Pages `47332023819` SUCCESS.
+- Cierre de QA automatizado. Beta física y lector de pantalla pendientes; informe global REVIEW por incomplete en M2/M7/M8/M10/M12.

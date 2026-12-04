@@ -5584,3 +5584,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M3 a 390 y 1366 px: HTTP 200, 0 violaciones y 0 incomplete. El informe global queda REVIEW por incomplete en M2, M7, M8, M10 y M12; no se declara cerrada la accesibilidad global.
 - Pages build/deployment del HEAD probado: run `47327142626` SUCCESS.
 - Se cierra la aceptación automatizada de MAN-UX-RECEPTION-008. La prueba física de recepción y la comprobación manual con lector de pantalla permanecen en Beta; no se simularon.
+
+
+### Cierre QA de navegador — MAN-UX-EDT-140 (2026-12-04)
+- HEAD productivo probado: `0f434938ca3cb1b274941217bec7e3bc6193f18b`; el archivo M6 contiene el acordeón 6.4 `m6-higiene-limpieza` y conserva los apartados 6.1–6.3.
+- QA run `47332026121` SUCCESS: responsive 83 ejecuciones, 0 incidencias; M6 a 390/768/1366 px, HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- axe-core: M6 a 390/1366 px con 0 violaciones, 0 hallazgos críticos/serios y 0 incomplete. El informe global permanece REVIEW por incomplete en M2/M7/M8/M10/M12.
+- Navegación/teclado del mismo run: SUCCESS; Pages build/deployment `47332023819` SUCCESS.
+- Se cierra la validación automatizada del acordeón 6.4. No se declara completada la prueba física de limpieza ni lector de pantalla; permanecen en Beta.
