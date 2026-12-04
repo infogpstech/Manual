@@ -2068,3 +2068,6 @@
 
 
 | 2026-12-04 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se ajusta la concurrencia de extracción para serializar ejecuciones sin cancelar la activa y se prepara reintento de publicación. |
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
