@@ -981,3 +981,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - MAN-UX-CUT-METHODS-005: resumen seguro Parte V implementado y validado; procedimientos detallados 6.5.1–6.5.5 permanecen bloqueados por diagramas OEM/aprobación técnica. M7 §7.1 conserva contenido fuente de Parte IV bajo advertencia específica; no mezclar ambos alcances.
 - MAN-UX-PARTV-IMG-006: los cuatro QR están correlacionados 4/4 con iframes ya existentes en M7. Falta verificar disponibilidad, contenido y autorización; las figuras de fusileras/relés/BCM/CDI siguen pendientes de validación OEM.
 - MAN-UX-INTRO-IMG-001 continúa abierta para el cotejo global restante; no declarar cobertura completa de todas las partes hasta revisar el resto de los módulos/fuentes.
+
+
+### Avance MAN-UX-PERIPHERALS-PARTVII-001 — resumen seguro en M4 (2026-12-04)
+- Se añade el acordeón `4.5. Periféricos adicionales` para micrófono, parlante, buzzer, sensor de temperatura y sensor de nivel de combustible.
+- El micrófono queda limitado a solicitud/contrato; no se añaden instrucciones de ocultamiento.
+- No se trasladan pines 9/10 del parlante ni pin 7/cable café del buzzer sin validación OEM; sensores quedan sujetos a documentación específica.
+- Estado: implementación aplicada; QA y Code Review pendientes.

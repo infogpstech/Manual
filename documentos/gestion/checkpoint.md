@@ -771,3 +771,11 @@
 - Brecha: falta resumen de instalación/compatibilidad para parlante, buzzer, sensor de temperatura y sensor de combustible; micrófono solo se menciona como componente del arnés, sin servicio/consentimiento.
 - Plan: añadir sección segura en M4, solo compatibilidad y autorización; no pinouts 9/10 o 7 sin validación OEM; no instrucciones de ocultamiento del micrófono ni cableado genérico de sensores.
 - Baseline: run 47329906264 nav 150/150, responsive 71/71 en 360/390/768/1366, axe 0 violaciones; Pages 47329904698 SUCCESS.
+
+
+## MAN-CP-MAN-UX-PERIPHERALS-PARTVII-001 — resumen seguro implementado (2026-12-04)
+- M4 incorpora el nuevo acordeón `4.5. Periféricos adicionales` con micrófono, parlante, buzzer, sensor de temperatura y sensor de nivel de combustible.
+- Se limita micrófono a solicitud del cliente/servicio contratado y confidencialidad; no se trasladan instrucciones de ocultamiento ni ubicación encubierta.
+- No se publican pinouts del parlante (9/10) ni buzzer (7/cable café) sin validación OEM/variante. Sensores se describen sin cableado genérico.
+- Respaldo exacto de M4 previo a la inserción: blob `10fcd5e687b59a7d1e23278de42ca665acb87ec9`.
+- QA de regresión y comparación inversa pendientes en el commit de implementación.
