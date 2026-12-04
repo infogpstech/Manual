@@ -680,3 +680,10 @@
 - axe-core report: 0 violaciones, 0 críticas/serias/moderadas/menores; se revisaron reglas incomplete. M3 `aria-prohibited-attr` señaló `aria-label` sobre `div` genérico sin rol válido. M2/M8/M10/M12 tienen verificaciones de contraste incomplete por superposición/scroll; no se reportaron violaciones y el script de contraste no detectó relaciones inferiores a 4.5:1. M7 `frame-tested` queda incomplete por iframes de terceros; todos tienen título descriptivo.
 - Corrección: se añade `role="group"` al contenedor `.dashboard-warning-layout` para dar soporte semántico al nombre accesible existente. Sin cambio visual.
 - Próximo: QA completo y continuar auditoría de parte IV en terminales, batería y límites de instrucciones de corte.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — cierre de paridad partes II–IV (2026-12-04)
+- Auditoría de cobertura cerrada: Parte II herramientas M5 y logística/OT M3; Parte III recepción/inspección M3 y preinstalación M4; Parte IV arnés/empalmes/terminales M4, botón de pánico M2 y criterios generales de señales/corte M7.
+- No se confirman omisiones materiales en el contenido general. Los pasos específicos de corte/ignición y conexiones por color/pin de Parte IV se excluyen de la guía general hasta validación OEM/autorización técnica.
+- M4 commit `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6`: QA axe, navegación, responsive y Pages SUCCESS. Informe axe: 0 violaciones; incomplete revisados. M3 role semántico corregido en commit `fe26a71faddaa2991a3c9b04745f6dfd9aaabc1d`; QA posterior pendiente.
+- Próximo paso: cerrar QA del commit M3 y ejecutar Beta manual de recepción M3 a 390/1366 px. No declarar Beta física.
