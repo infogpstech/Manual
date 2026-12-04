@@ -1,0 +1,26 @@
+# Auditoría inicial — MAN-UX-NAV-092B, TOC interno de M3
+
+- Fecha: 2026-12-04.
+- HEAD: `f20c4c96045b1e0bad1fd7b0c9ec8c05749f1921`; rama `redesign/manual-ux-2026-11-30`.
+- Alcance: añadir cobertura runtime específica a la suite de navegación para los enlaces internos de M3 ya implementados.
+- No se modificará la navegación de producción en esta subfase; solo el test `scripts/qa/navigation-manual.cjs`.
+
+## Archivos auditados
+- `scripts/qa/navigation-manual.cjs`, SHA `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`, 19,353 caracteres. Ya prueba menú, búsqueda, deep links de primer acordeón M1–M12, paginación, formulario ampliado y teclado; no valida el sub-TOC específico de M3.
+- `assets/js/navigation.js`, SHA `6b4c410c1bd7e3907e6f3bade6660d0c64bac22b`. Construye `.toc-sublist` para M3 a partir de headings h2/h3/h4 con id y data-toc-label; `navigateToHash` abre el panel ancestro antes del scroll.
+- `modulos/modulo3.html`, SHA `7604d76307f9be1e535455397e0528713b431339`. Tiene 12 headings etiquetados dentro del panel (10 h2 y 2 h3) que deben aparecer en el sub-TOC; la cifra antigua de diez enlaces no refleja el HTML actual.
+- `assets/css/style.css`, SHA `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`. Ya contiene reglas `.toc-sublist`; no requiere cambio para esta prueba.
+
+## Hallazgos
+1. La funcionalidad de producción estática existe, pero la suite actual no verifica que los 12 enlaces internos se generen con destino único y etiqueta correcta.
+2. La suite no prueba específicamente que un enlace de sub-TOC abra el panel M3 y sitúe el hash en el heading hijo.
+3. El conteo registrado históricamente como diez subenlaces está desactualizado: el selector de producción incluye 12 headings con IDs/data-toc-label.
+
+## Dependencias e impacto
+- Depende de M3, navigation.js, estilos del sub-TOC y servidor local del workflow.
+- Un fallo impediría cerrar MAN-UX-NAV-092; no afecta el contenido del manual.
+- No se detecta necesidad de modificar el código de producción.
+
+## Respaldo
+- Copia exacta del test almacenada como Git blob no referenciado: `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`.
+- No se versiona un archivo temporal de respaldo.

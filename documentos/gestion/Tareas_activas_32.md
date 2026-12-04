@@ -24,3 +24,11 @@ Fecha: 2026-12-04.
 - M3 línea 172 referencia `assets/images/m3_aseguramiento_area_trabajo.webp`; integración commit `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e` (004C).
 - QA global run 47332026121 SUCCESS; responsive, navegación/teclado y axe-core jobs SUCCESS.
 - Se corrige el estado obsoleto de auditoría 004B. No se modifica HTML/assets ni se duplica el medio.
+
+
+## MAN-UX-NAV-092B — QA runtime de sub-TOC M3
+- **Estado:** auditoría y plan completados; prueba pendiente.
+- El script actual `scripts/qa/navigation-manual.cjs` no comprueba los enlaces internos de M3. El HTML tiene 12 headings con ID/data-toc-label, no diez como se registró antes.
+- Se añadirá QA Chromium de conteo, unicidad, etiquetas, destinos, hash y apertura del panel en móvil/tablet. No se modifica producción.
+- Respaldo exacto script: blob `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`.
+- Auditoría: `Auditoria_MAN-UX-NAV-092B.md`; plan: `Plan_MAN-UX-NAV-092B.md`.

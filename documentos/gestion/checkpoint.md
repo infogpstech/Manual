@@ -818,3 +818,11 @@
 - Commit de integración: `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e` (MAN-UX-IMG-MATRIX-004C).
 - QA global posterior: run 47332026121 SUCCESS (responsive, navegación/teclado y axe-core).
 - Se corrige la afirmación obsoleta de 004B: no queda pendiente insertar image16 ni se debe duplicar. Auditoría global actualizada.
+
+
+## MAN-CP-MAN-UX-NAV-092B — inicio QA sub-TOC M3 (2026-12-04)
+- HEAD de inicio `f20c4c96045b1e0bad1fd7b0c9ec8c05749f1921`.
+- Auditoría confirma que el test de navegación no verifica los enlaces internos de M3; el HTML actual contiene 12 headings con ID/data-toc-label, no diez.
+- Se limitará el cambio a `scripts/qa/navigation-manual.cjs`; no se modifica código de producción.
+- Respaldo exacto del script como blob no referenciado: `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`.
+- Auditoría `Auditoria_MAN-UX-NAV-092B.md`; plan `Plan_MAN-UX-NAV-092B.md`.
