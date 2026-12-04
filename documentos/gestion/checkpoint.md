@@ -990,3 +990,14 @@
 - Pendiente: confirmar que los datos son ficticios o autorizar anonimización. No editar ni redistribuir el original sin esa decisión.
 - M12 image32 es logotipo Tracklink con alt incorrecto; image33 es variante no referenciada. Pendiente cotejo de identidad visual/alt.
 - Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; sin cambios productivos.
+
+
+## MAN-CP-MAN-UX-DASHCAM-LOGO-ALT-013 — inicio de auditoría
+- Fecha: 2026-12-04. Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de inicio: `2c4fdf49472ec5b2e7234bfa8a872db09f19315e`.
+- Se confirma que M12 línea 117 usa un logotipo Tracklink con alt copiado del texto «Consideraciones finales».
+- Respaldo exacto de M12: blob `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`.
+- Fuente visual: `Dashcam_JC371_Manual_v2.docx_media/image32.png`, 270×35, SHA-256 `f13fc07518582860f2376508b5576db52c853e3b2ac109a9b2ba08082191249e`. La variante image33 no se selecciona sin confirmación oficial.
+- Alcance previsto: corregir solo alt a «Logotipo Tracklink.»; formulario con datos identificables permanece bloqueado en MAN-UX-DASHCAM-PII-012.
+- Auditoría `Auditoria_MAN-UX-DASHCAM-LOGO-ALT-013.md`; plan `Plan_MAN-UX-DASHCAM-LOGO-ALT-013.md`.
+- Siguiente paso: implementar corrección mínima y ejecutar comparación, Code Review y QA.

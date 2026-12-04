@@ -2175,3 +2175,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-DASHCAM-PII-012 | Se detecta formulario M12 con datos identificables legibles y se bloquea su redistribución hasta confirmar ficción o autorizar anonimización. También se registra alt incorrecto del logotipo. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-LOGO-ALT-013.md, documentos/gestion/Plan_MAN-UX-DASHCAM-LOGO-ALT-013.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-LOGO-ALT-013 | Auditoría y plan para corregir el alt del logotipo Tracklink en M12; respaldo exacto registrado. Sin cambios de producción en esta fase. |
