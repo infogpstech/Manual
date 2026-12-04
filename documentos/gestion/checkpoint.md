@@ -1208,3 +1208,10 @@
 - Salida: lock/unlock PNG y testigo WebP validados; imagen compuesta excluida; sin escritura. Integradores M3/M5/M7 y paridad también SUCCESS.
 - Artefactos `fuentes-extraidas` 15738195784 y `fuentes-texto-trazabilidad` 15737831206.
 - MAN-UX-PARTV-IMG-006C COMPLETADA.
+
+
+## MAN-CP-MAN-UX-CUT-METHODS-005 — cierre (2026-12-04)
+- M7 §7.5 cubre las cinco familias de Parte V con criterios seguros; se eliminó la recomendación genérica de corte de bomba/Main Relay y se añadieron condiciones de detención/escalamiento.
+- No se publican pines, colores, ubicaciones ni pasos de corte. M7 §11 aclara que el esquema de relé es ilustrativo y requiere validación específica; M9 mantiene la evaluación de factibilidad.
+- QA `47349228619`: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos/serios, un incomplete por iframe externo; Pages `47349227199` SUCCESS. Runtime embeds `47347303505`: cuatro embeds HTTP 200, frame cargado/player listo, reproducción manual no certificada.
+- MAN-UX-CUT-METHODS-005 COMPLETADA para el resumen editorial seguro; procedimientos específicos requieren fuente OEM y aprobación técnica.

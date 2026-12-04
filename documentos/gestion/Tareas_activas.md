@@ -840,7 +840,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-CUT-METHODS-005 — recuperar y validar métodos de apagado de Parte V
 - **Fase:** auditoría de cobertura editorial y revisión técnica de seguridad.
-- **Estado:** auditada; implementación pendiente.
+- **Estado:** COMPLETADA. Resumen seguro de cinco familias en M7 §7.5; recomendación genérica de corte retirada; esquema de relé contextualizado y criterios de detención/escalamiento publicados.
 - **Hallazgo:** la fuente Parte V contiene 6.5.1–6.5.5 (Push Start, bomba de combustible, ignición, bloqueo de arranque y motocicletas); M7 no contiene esos apartados y M9 solo aporta criterios generales de casos especiales.
 - **Alcance:** determinar la distribución correcta entre M7 y M9; cotejar el texto fuente con los contenidos publicados; recuperar únicamente los apartados autorizados tras revisión técnica de seguridad. La matriz de imágenes de Parte V se gestiona por separado y en paralelo.
 - **Revisión de seguridad obligatoria:** identificar instrucciones de corte/empalme, pruebas sobre vehículos encendidos, intervención de BCM/CDI, circuito de bomba, señal positiva/negativa y Push Start; conservar límites y advertencias; no incorporar instrucciones genéricas que permitan cortar conductores sin diagramas y validación del modelo. No inventar pinouts, voltajes ni procedimientos.
@@ -1208,3 +1208,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - El cotejo DOCX/PDF y la inspección visual de los 33 medios raster se completaron; se identificaron y documentaron los medios con advertencia de generación automática, duplicados y variantes de logotipo.
 - La duplicación web image27/image29 ya fue resuelta en MAN-UX-DASHCAM-ALT-011; la ilustración de carretera y el diagrama LED tienen alt descriptivos. No se alteran las figuras técnicas de OBD2, masa, fusibles ni cableado.
 - El PDF y DOCX disponibles pertenecen al mismo paquete fuente; no constituyen una verificación OEM independiente. La validación técnica de esos diagramas queda como seguimiento externo, sin bloquear el resto de la edición.
+
+
+### Cierre MAN-UX-CUT-METHODS-005 — resumen seguro de métodos Parte V (2026-12-04)
+- M7 §7.5 contiene las cinco familias de la fuente: Push Start, bomba de combustible, ignición, bloqueo de arranque y motocicletas; conserva condiciones de compatibilidad, detención y escalamiento.
+- Se eliminó la recomendación genérica de cortar bomba/Main Relay. No se publican pines, colores, ubicaciones, pasos de cableado/corte ni pruebas en conductores energizados. M7 §11 advierte que el esquema de relé es ilustrativo y requiere validación específica.
+- M7 §7.1, contenido heredado de Parte IV, se mantiene separado del resumen de Parte V; su ejemplo específico queda contextualizado y no se generaliza.
+- QA run `47349228619`: responsive 84/84 PASS, navegación SUCCESS, axe 0 violaciones/0 críticos/serios; M7 conserva un incomplete por iframe externo. Pages `47349227199` SUCCESS. Run runtime de embeds `47347303505`: cuatro embeds con IDs/host/títulos correctos, HTTP 200, frame cargado y player listo; no se certifica reproducción manual.
+- MAN-UX-CUT-METHODS-005 COMPLETADA para cobertura editorial segura. Los métodos específicos siguen sujetos a diagramas OEM y autorización técnica antes de aplicarse a un vehículo.

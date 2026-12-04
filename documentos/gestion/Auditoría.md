@@ -5792,3 +5792,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-PARTV-IMG-006C — cierre de integridad M7 (2026-12-04)
 - Workflow de extracción `47132382449` SUCCESS; `py_compile` del script, extracción de fuente y ejecución del auditor de integridad completados.
 - Confirmación del log: lock/unlock PNG y testigo motor WebP válidos; imagen compuesta ausente como referencia y archivo; auditor sin escritura.
+
+
+### MAN-UX-CUT-METHODS-005 — cierre verificado (2026-12-04)
+- M7 §7.5 resume las cinco familias de Parte V sin publicar instrucciones de corte, pines, colores, ubicaciones o pruebas en conductores energizados. Se eliminó la recomendación genérica de cortar bomba/Main Relay y se incluyeron criterios de detención/escalamiento.
+- M7 §11 califica el esquema de relé como ilustrativo/no universal; M9 aporta evaluación de factibilidad. M7 §7.1 (contenido de Parte IV) se mantiene diferenciado.
+- QA `47349228619`: responsive 84/84, navegación SUCCESS, axe 0 violaciones y 0 críticos/serios; un incomplete por iframe externo. Pages `47349227199` SUCCESS. Runtime embeds `47347303505`: cuatro frames cargados y reproductores listos; playback no certificado.
+- Tarea completada para el alcance editorial seguro.

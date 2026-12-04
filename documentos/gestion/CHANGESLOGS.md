@@ -2279,3 +2279,6 @@
 
 
 | 2026-12-04 | scripts/integrar_iconos_sleep_mode_m7.py, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoria_MAN-UX-PARTV-IMG-006C-IDEMPOTENCE.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PARTV-IMG-006C | Cierre de integridad: workflow de extracción 47132382449 SUCCESS; py_compile y auditor M7 PASS; iconos lock/unlock y testigo motor validados; imagen compuesta excluida; sin escritura. |
+
+
+| 2026-12-04 | modulos/modulo7.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-CUT-METHODS-005 | Cierre: cinco familias de métodos resumidas con restricciones seguras en M7 §7.5; recomendación genérica de corte retirada; QA responsive 84/84, axe sin violaciones y Pages PASS. |
