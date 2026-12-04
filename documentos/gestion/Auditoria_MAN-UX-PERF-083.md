@@ -20,3 +20,10 @@ HEAD auditado: `147aced9704e43976d289f1f09aa04ef3403c6e8`
 
 ## Resultado
 Auditoría completada; medición runtime real pendiente.
+
+
+## Implementación del harness (2026-12-04)
+- Respaldo exacto no versionado del harness: blob `5d5996e694f2483b3827568ac5205533270c8105`.
+- Se añade una prueba Chromium que retrasa el fetch de M12 durante 2.5 s y verifica el estado `aria-busy`, apertura del drawer, cierre con Escape, restauración de foco y finalización de los 12 grupos sin avisos.
+- Se conserva la prueba existente de ruta fallida/ `role=status` y las pruebas reduced-motion.
+- Solo se modifica el harness; Code Review y QA completos pendientes.

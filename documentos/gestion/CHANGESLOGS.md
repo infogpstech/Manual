@@ -2362,3 +2362,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-PERF-083.md, documentos/gestion/Plan_MAN-UX-PERF-083.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERF-083 | Auditoría confirma listeners antes de loadTOC, grupos progresivos y timeout de 10 s; se registra prueba runtime pendiente para drawer durante fetch lento. Sin cambios de producción. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-PERF-083.md, documentos/gestion/Plan_MAN-UX-PERF-083.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERF-083 | Se añade prueba Chromium con fetch M12 retrasado 2.5 s para verificar apertura/cierre del drawer mientras el TOC está busy; QA pendiente. Solo harness, sin cambios de producción. |

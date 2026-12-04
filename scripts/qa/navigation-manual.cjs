@@ -230,6 +230,31 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Error de carga del índice se comunica con role=status',failureNotice.includes('No se pudieron cargar')&&failureNotice.includes('4'),failureNotice);
   await failurePage.close();
 
+
+  const slowPage=await browser.newPage({viewport:{width:390,height:844}});
+  const slowErrors=[];
+  slowPage.on('pageerror',e=>slowErrors.push(e.message));
+  await slowPage.route('**/modulos/modulo12.html',async route=>{
+   await new Promise(resolve=>setTimeout(resolve,2500));
+   await route.continue();
+  });
+  const slowResponse=await slowPage.goto('http://127.0.0.1:4173/index.html',{waitUntil:'domcontentloaded',timeout:60000});
+  record('Índice HTTP durante carga lenta',slowResponse?.status()===200,String(slowResponse?.status()));
+  await slowPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='true',{timeout:10000});
+  const slowBusyBefore=await slowPage.locator('#manual-toc').getAttribute('aria-busy');
+  record('TOC permanece busy durante respuesta lenta',slowBusyBefore==='true','aria-busy='+slowBusyBefore);
+  const slowToggle=slowPage.locator('#manual-nav-toggle');
+  await slowToggle.click();
+  const slowOpen=await slowPage.evaluate(()=>({expanded:document.querySelector('#manual-nav-toggle')?.getAttribute('aria-expanded'),sidebarHidden:document.querySelector('#manual-sidebar')?.getAttribute('aria-hidden'),isOpen:document.querySelector('#manual-sidebar')?.classList.contains('is-open')}));
+  record('Drawer abre mientras el TOC sigue cargando',slowOpen.expanded==='true'&&slowOpen.sidebarHidden==='false'&&slowOpen.isOpen,JSON.stringify(slowOpen));
+  await slowPage.keyboard.press('Escape');
+  const slowClosed=await slowPage.evaluate(()=>({expanded:document.querySelector('#manual-nav-toggle')?.getAttribute('aria-expanded'),sidebarHidden:document.querySelector('#manual-sidebar')?.getAttribute('aria-hidden'),isOpen:document.querySelector('#manual-sidebar')?.classList.contains('is-open'),focusOnToggle:document.activeElement===document.querySelector('#manual-nav-toggle')}));
+  record('Escape cierra drawer durante carga y restaura foco',slowClosed.expanded==='false'&&slowClosed.sidebarHidden==='true'&&!slowClosed.isOpen&&slowClosed.focusOnToggle,JSON.stringify(slowClosed));
+  await slowPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:20000});
+  const slowFinal=await slowPage.evaluate(()=>({groups:document.querySelectorAll('#manual-toc .toc-group').length,warnings:document.querySelectorAll('#manual-toc .toc-load-warning').length,busy:document.querySelector('#manual-toc')?.getAttribute('aria-busy'),searchEnabled:document.querySelector('#manual-search-input')?.disabled===false}));
+  record('TOC termina tras fetch lento sin avisos',slowFinal.groups===12&&slowFinal.warnings===0&&slowFinal.busy==='false'&&slowFinal.searchEnabled,JSON.stringify(slowFinal));
+  record('Carga lenta sin excepciones JS',slowErrors.length===0,slowErrors.join(' | '));
+  await slowPage.close();
   const motionPage=await browser.newPage({viewport:{width:1366,height:900}});
   await motionPage.addInitScript(()=>{
    window.__scrollIntoViewCalls=[];

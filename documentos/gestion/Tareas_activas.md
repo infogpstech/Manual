@@ -1271,3 +1271,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - El harness ya verifica una ruta fallida y aviso `role=status`, pero no comprueba que el drawer abra/cierre mientras una respuesta sigue pendiente.
 - Alcance: solo `scripts/qa/navigation-manual.cjs`; retrasar un módulo 2.5 s, abrir el panel con `aria-busy=true`, cerrar con Escape y verificar finalización normal.
 - Producción sin cambios. Auditoría: `Auditoria_MAN-UX-PERF-083.md`; plan: `Plan_MAN-UX-PERF-083.md`.
+
+
+### MAN-UX-PERF-083 — prueba runtime añadida (2026-12-04)
+- Se amplía únicamente `scripts/qa/navigation-manual.cjs`: M12 se retrasa 2.5 s para comprobar apertura/cierre del drawer mientras `aria-busy=true`.
+- Se valida Escape, foco restaurado, carga final de 12 grupos y ausencia de avisos/errores. La prueba de ruta fallida existente se conserva.
+- Respaldo exacto no versionado: blob `5d5996e694f2483b3827568ac5205533270c8105`. QA pendiente.

@@ -1405,3 +1405,10 @@
 - Auditoría: los listeners esenciales se registran antes de `loadTOC()`; el TOC crea 12 grupos y procesa respuestas progresivamente; timeout por módulo de 10 s.
 - Brecha: no existe prueba real de que el drawer abra/cierre mientras un fetch sigue pendiente. El caso de ruta fallida ya existe y debe conservarse.
 - Alcance: solo harness Playwright; retraso controlado 2.5 s, estado busy, apertura, Escape, foco y carga final. Sin cambios productivos.
+
+
+## MAN-CP-MAN-UX-PERF-083 — caso Playwright de carga lenta (2026-12-04)
+- HEAD de implementación: `f12682ebe93818a4a4e24c172287e08a434f3fef`; respaldo exacto no versionado del harness: `5d5996e694f2483b3827568ac5205533270c8105`.
+- Se añade un caso de 2.5 s de demora para M12: verificar `aria-busy=true`, apertura del drawer, Escape, restauración de foco, `aria-busy=false`, 12 grupos y cero avisos/errores.
+- Se conserva el test existente de ruta fallida y `role=status`; reduced-motion permanece en la suite.
+- Solo cambia el harness; producción intacta. Code Review y QA pendiente.

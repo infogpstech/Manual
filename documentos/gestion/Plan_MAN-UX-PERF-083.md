@@ -23,3 +23,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 
 ## Fase 4 — Cierre
 Actualizar tarea, auditoría, checkpoint y changelog con SHA y resultados.
+
+
+## Implementación del caso lento (2026-12-04)
+- Se añade una ruta Playwright con demora controlada de 2.5 s en M12, menor al timeout de 10 s.
+- Verificar busy=true, abrir drawer, Escape/foco, busy=false, 12 grupos, cero avisos y cero excepciones.
+- Respaldo: blob `5d5996e694f2483b3827568ac5205533270c8105`. Diff y QA pendientes.
