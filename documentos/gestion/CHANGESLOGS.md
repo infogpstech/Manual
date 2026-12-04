@@ -2056,3 +2056,6 @@
 
 
 | 2026-12-04 | modulos/modulo2.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se completa la referencia de pines adicionales del conector GV300 con advertencias de configuración y uso seguro, cotejada con parte I. |
+
+
+| 2026-12-04 | checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se registra el cotejo de paridad de partes I y VII: se integra la omisión de pines GV300 en M2 y se confirma cobertura de los candidatos de consumo/batería de M8. |

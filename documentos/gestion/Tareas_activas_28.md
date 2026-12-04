@@ -323,3 +323,11 @@ Fecha: 2026-12-03.
 - Se completan los pines 4, 5, 7, 12, 15 y 16 conforme a la tabla 2 de parte I: RXD, TXD, OUT3, IN1 (marcado sin uso), AD1/IN3 y AD2.
 - Se incorpora nota de configuración, verificación de revisión y aislamiento individual de conductores no utilizados.
 - Pendiente: validar visualización, exactitud de colores/pines contra la etiqueta del equipo y QA automatizado.
+
+
+### MAN-WORD-MIGRATION-002 — cotejo de paridad partes I y VII
+- Estado: revisión focalizada completada; no se añaden duplicados donde el contenido ya está cubierto.
+- Parte I: se confirma e integra en M2 el mapa completo de pines adicionales GV300 (4, 5, 7, 12, 15 y 16); los otros candidatos del reporte están cubiertos o parafraseados en sus módulos.
+- Parte VII: los candidatos de consumo acumulado, comparación de consumo parasitario y tensión de batería están presentes en M8 y cotejados con las tablas fuente.
+- Partes III–VI: el informe de paridad no genera candidatos; queda pendiente revisión editorial/Beta más amplia.
+- QA automatizado de M2 pendiente de cierre.

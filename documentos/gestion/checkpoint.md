@@ -606,3 +606,11 @@
 - Se incorporan sus funciones y colores tal como aparecen en la tabla fuente, incluyendo que IN1 se marca «sin uso» en ese mapa y que AD1/IN3 depende de configuración.
 - Se añade una advertencia de que no todos los pines se utilizan y que se debe confirmar revisión/etiqueta antes de conectar; conductores no utilizados deben aislarse individualmente, conforme a los párrafos 317–319.
 - La información se limita a la serie GV300; no se extrapola a GV58LAU/GV75W. QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — cotejo de paridad partes I y VII
+- Se revisaron los 35 candidatos del informe word_html_parity.tsv. Las filas de parte I incluyen el mapa de conexión rápida de la serie GV300; los pines 4, 5, 7, 12, 15 y 16 estaban ausentes en M2 y se integraron en a18117e2c57e5eea129021af7af9b96db8039fc1.
+- Los candidatos restantes de parte I se clasifican como presentes o parafraseados en M2, M4 y M7; no se agregan duplicados a partir de coincidencias heurísticas.
+- Los candidatos de parte VII corresponden a consumo acumulado, comparación de consumo parasitario y tabla de tensión en reposo. Se cotejaron con M8: cálculos 0,58 mA, ejemplo 180/35/145 mA y todos los rangos de tensión están presentes; la redacción añade cautelas para evitar generalizar ejemplos.
+- El informe no generó candidatos de paridad para partes III–VI. Esto no sustituye la revisión editorial completa ni la Beta.
+- QA del commit M2 en ejecución: run 47243564712. Pages pendiente: run 47243562431. Las ejecuciones anteriores aparecen aún activas/en cola, sin conclusión; no se declaran PASS.
