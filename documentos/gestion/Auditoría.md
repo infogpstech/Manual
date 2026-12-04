@@ -5845,3 +5845,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Navegación/teclado 156/156 PASS. Pages `47391786791` SUCCESS.
 - Revisión de referencias en index, módulos M1–M12, CSS y JS: `intro_manual_borrador_i_1.png` y `tracklink_logo.png` no se usan desde el código del sitio. No se eliminan hasta revisar documentación/material de marca.
 - Pendiente: prueba manual de lector de pantalla y decisión final de conservar/archivar los dos activos.
+
+
+### MAN-SRC-009 — cotejo documental actualizado (2026-12-04)
+- Se recuperó `Texto pegado.txt` desde la Biblioteca: 28.244 bytes, SHA-256 `f96628a786c73a87978442685c399811e95d9a10d38ef71551a3719430a19754`.
+- Se cotejó con `Manual Borrador_parte VII.docx` (blob `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`), cuyo texto y 23 medios fueron extraídos por el workflow `46878861942` (artifact `15602995648`). La coincidencia conceptual es alta, pero `Texto pegado.txt` no es copia exacta ni tiene relación de versión/procedencia demostrada.
+- La Parte VII DOCX contiene el bloque de diagnóstico de consumo parasitario y sistema de carga (secciones 2.5.6–2.5.8), batería interna, ejemplo de 0,58 mA, referencias 20–50 mA y 13,8–14,7 V, tabla de tensión en reposo y ejemplo de 180 mA/35 mA. El PDF compilado no contiene ese bloque equivalente en la extracción; no asignar páginas del PDF a este material.
+- Diferencias relevantes: `Texto pegado.txt` añade el umbral de 20 % que no aparece en Parte VII DOCX; presenta ±0,60 mA como regla de descarte. El DOCX, en cambio, dice que ±0,60 mA no debe usarse como criterio universal, aunque luego incluye una frase ambigua que requiere revisión técnica. No utilizarlo como criterio de aceptación ni descarte.
+- M8 vigente ya contiene 8.4.1–8.4.6 con los conceptos principales, ejemplos y límites no universales; omite el umbral 20 % y la regla de descarte ±0,60 mA. La auditoría histórica que afirmaba que el HTML solo tenía dos filas está obsoleta.
+- Contact sheet de los 23 medios Parte VII revisada: no hay figura específica de diagnóstico de batería/consumo; no se añade imagen por ahora.
+- Pendiente exclusivamente validación técnica por modelo/firmware y OEM: capacidad y carga de batería interna, corriente externa, tiempos de reposo, medición en serie/pinza DC y prueba temporal bajo ignición.

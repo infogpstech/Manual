@@ -1263,3 +1263,12 @@
 - Navegación/teclado 156/156 PASS; axe 0 violaciones y 0 críticos/serios; Pages `47391786791` SUCCESS.
 - Los activos `intro_manual_borrador_i_1.png` y `tracklink_logo.png` no están referenciados en index, módulos, CSS o JS; se conservan hasta revisar documentación/material de marca.
 - Pendiente únicamente lector de pantalla manual y decisión de destino de activos huérfanos.
+
+
+## MAN-CP-MAN-SRC-009 — cotejo documental (2026-12-04)
+- `Texto pegado.txt` localizado en Biblioteca, 28.244 bytes, SHA-256 `f96628a786c73a87978442685c399811e95d9a10d38ef71551a3719430a19754`.
+- Parte VII DOCX blob `a1804cb21d53d25f32bb5affb9dc0c79935a5c12` extraído por run `46878861942`, artifact `15602995648`; contiene secciones 2.5.6–2.5.8 y tablas de batería/consumo. El PDF compilado no contiene ese bloque equivalente.
+- `Texto pegado.txt` es similar pero no exacto: añade umbral 20 % ausente en DOCX y convierte ±0,60 mA en regla de descarte; el DOCX advierte que ±0,60 mA no es criterio universal, aunque contiene una frase ambigua posterior. M8 omite ambos criterios y conserva el ejemplo 0,58 mA como lectura puntual no garantizada.
+- M8 ya tiene 8.4.1–8.4.6 con advertencias y límites; la auditoría antigua que reportaba solo dos filas quedó desactualizada.
+- 23 medios Parte VII revisados en hoja de contacto; no hay figura específica de diagnóstico de batería/consumo.
+- Validación técnica OEM/modelo pendiente; no añadir procedimientos, umbrales ni cambios de contenido hasta disponer de aprobación documentada.

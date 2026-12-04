@@ -310,13 +310,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-009 — Módulo 8: diagnóstico de descarga de batería
-- **Estado:** brecha confirmada en HTML; pendiente determinar la fuente primaria del material complementario `Texto pegado.txt`.
-- Verificar su correspondencia exacta con Parte VII DOCX/PDF, versión, páginas, tablas e imágenes.
-- Comparar por separado: diagnóstico GPS, consumo de batería interna, consumo parasitario del vehículo, batería automotriz, sistema de carga y diagnóstico externo.
-- Revisar y no publicar el criterio «±0,60 mA» como descarte: carece de definición reproducible y fundamento documentado.
-- Validar por modelo/firmware el umbral del 20 % y la lógica de carga interna de GV310LAU, GV58LAU y GV75W.
-- Revisar seguridad de medición en serie, uso de pinza DC, tiempo de reposo, estrategia de carga inteligente y prueba temporal bajo ignición.
-- No editar M8 hasta que el cotejo de fuente, la estructura y la aprobación técnica estén completos.
+- **Estado:** cotejo documental completado; validación técnica OEM/modelo pendiente. M8 ya contiene el bloque 8.4.1–8.4.6 con advertencias y límites de aplicación.
+- `Texto pegado.txt` fue localizado en la Biblioteca (28.244 bytes; SHA-256 `f96628a786c73a87978442685c399811e95d9a10d38ef71551a3719430a19754`). Se comparó con Parte VII DOCX (blob `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`) extraído en el artifact `15602995648` del run `46878861942`.
+- El archivo de texto es similar, pero no una copia exacta ni una fuente primaria identificada. Incluye el umbral del 20 % ausente en el DOCX y formula la diferencia ±0,60 mA como descarte; el DOCX advierte que no debe usarse como criterio universal y luego contiene una frase ambigua que requiere revisión técnica. No publicar esa regla como descarte.
+- El DOCX Parte VII respalda los conceptos de batería interna, lectura puntual 0,58 mA, consumo parasitario, tabla de tensión en reposo y sistema de carga. El PDF compilado no contiene el bloque de diagnóstico equivalente; no atribuirle páginas ni tablas que no aparecen en su extracción.
+- M8 ya contiene los conceptos 0,58 mA, capacidades nominales, comparación de consumo, rangos orientativos de batería/carga y causas externas, siempre calificados como ejemplos o referencias no universales. No incluye el umbral 20 % ni la regla ±0,60 mA.
+- Pendiente: validar capacidades/consumo y lógica de carga por modelo/firmware; método de medición y reposo por OEM; prueba temporal bajo ignición y sus efectos funcionales. No ampliar procedimientos sin aprobación técnica documentada.
 
 
 ### MAN-SRC-010 — verificación de acceso a las fuentes maestras

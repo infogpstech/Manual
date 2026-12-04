@@ -2305,3 +2305,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-073 | QA automatizado: 84/84 responsive, navegación 156/156, axe 0 violaciones, Pages SUCCESS; dos activos sin referencias en código quedan para revisión documental y lector de pantalla manual. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-SRC-009.md, documentos/gestion/Plan_MAN-SRC-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-009 | Se recupera y compara Texto pegado.txt con Parte VII DOCX/PDF; se confirma que el texto complementario no es copia exacta, que el PDF no contiene el bloque equivalente y que M8 ya tiene 8.4.1–8.4.6. Validación técnica OEM/modelo sigue pendiente. |
