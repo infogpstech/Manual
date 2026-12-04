@@ -6114,3 +6114,7 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se completan en M7 7.5 las notas faltantes de Parte V sobre retraso del corte de bomba, avisos/códigos, persistencia de sistemas tras corte de ignición, vehículos pesados y señales Shock/CDI/EFI.
 - QA: HTML5 0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos, 0 violaciones/0 críticas-serias. M7 mantiene 1 incomplete por viewport debido a iframes YouTube preexistentes.
 - Code Review favorable; backup exacto comparado y eliminado. Lote 4 completado.
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 5 M12, inicio (2026-12-04)
+- Se detectó que Consideraciones finales estaba repetida dos veces dentro del panel de registro de IMEI y una tercera vez en el acordeón final.
+- Se conserva una sola versión completa en el cierre y se traslada allí el logotipo Tracklink; el panel de registro queda sin el contenido ajeno a su función. QA pendiente.

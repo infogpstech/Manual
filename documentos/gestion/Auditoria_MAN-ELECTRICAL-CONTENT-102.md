@@ -97,3 +97,13 @@
 - Code Review manual favorable: cambios limitados al apartado 7.5; no se agregan pines ni colores y se mantienen advertencias de no universalizar métodos ni activar cortes en movimiento.
 - Comparación: respaldo `c0c428d6b84a62a577a96f27d9e8724edb2183a4` idéntico al blob M7 del HEAD previo. Respaldo temporal eliminado tras comparación y QA.
 - **Resultado:** lote 4 COMPLETADO.
+
+
+## Lote 5 — Eliminar duplicación en M12 Dashcam (2026-12-04)
+
+- **Fuente:** `Dashcam_JC371_Manual_v2.docx.txt` y `Dashcam_JC371_Manual_v2.pdf.txt`, sección de consideraciones finales.
+- **Hallazgo:** el bloque de Consideraciones finales aparecía dos veces seguidas dentro del panel de registro de IMEI y, además, una tercera vez en su propio acordeón final. El logotipo Tracklink también estaba asociado al panel de registro.
+- **Implementación:** se elimina el texto repetido del panel de registro, se conserva íntegra la versión única del acordeón final y se traslada allí el logotipo. Se acorta el título del acordeón de registro de IMEI sin cambiar su contenido.
+- **Control de contenido:** no se elimina información exclusiva; el texto final permanece completo una sola vez y el logotipo se conserva.
+- **Respaldo exacto previo:** se guarda M12 en `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo12.html.bak`.
+- **Estado QA:** pendiente.

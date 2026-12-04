@@ -93,3 +93,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M7 móvil/escritorio sin violaciones ni errores de página; 1 incomplete por viewport en iframes YouTube preexistentes.
 - Code Review manual favorable; cambio limitado a M7 7.5.
 - Lote 4 aceptado y completado; respaldo temporal eliminado.
+
+
+## Registro de ejecución — lote 5 M12 (2026-12-04)
+- Se comparó la sección final del módulo 12 con el manual original JC371.
+- Se eliminó la repetición triple de Consideraciones finales, manteniendo el texto completo una sola vez y reubicando el logotipo en el cierre.
+- Se renombró el acordeón de registro de IMEI para describir mejor su contenido.
+- Respaldo exacto M12: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo12.html.bak`.
+- QA y Code Review pendientes.

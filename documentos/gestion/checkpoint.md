@@ -1722,3 +1722,10 @@
 - Code Review manual favorable; backup M7 comparado byte a byte con baseline blob `c0c428d6b84a62a577a96f27d9e8724edb2183a4` y eliminado.
 - Lote 4 COMPLETADO.
 - Próxima tarea: eliminar la duplicación de Consideraciones finales en M12 conservando una sola versión y el logotipo; después continuar auditoría de medios y paridad de los documentos restantes.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 5 M12 (2026-12-04)
+- HEAD de inicio: `0e73f8dbf319c4bb442f74b45b06daaa8eb339cd`; rama `redesign/manual-ux-2026-11-30`; main protegida.
+- Fuente: manual original Dashcam JC371. Se encontró duplicación triple del texto Consideraciones finales dentro del panel de registro y el cierre final.
+- Se conserva íntegro el texto una sola vez en el acordeón final y se traslada el logotipo Tracklink al cierre. Se acorta el título del acordeón de registro de IMEI.
+- Respaldo exacto M12 temporal: `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo12.html.bak`.
+- Estado: implementación preparada; QA y Code Review pendientes.
