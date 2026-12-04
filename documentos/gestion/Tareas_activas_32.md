@@ -57,3 +57,8 @@ Continuar MAN-UX-PARTV-IMG-006 con el cotejo contextual de los cuatro QR y medio
 - Capturas existentes: `index-360.png` y `index-1366.png`; el título se observa centrado y el panel TOC funciona en ambos.
 - Se amplía la suite de navegación para incluir viewport tablet 768 px, generando `index-768.png` y repitiendo TOC, menú, búsqueda, enlaces profundos y teclado.
 - Estado: ejecución pendiente en el commit que incorpora el viewport 768.
+
+
+## MAN-UX-012 — cobertura tablet de módulos
+- Se amplía el loop productivo M1–M12 en `visual-manual.cjs` a 390, 768 y 1366 px; se abren todos los acordeones y se revisan imágenes, alt, overflow y errores JS.
+- Estado: cambio de QA aplicado; run de regresión pendiente.

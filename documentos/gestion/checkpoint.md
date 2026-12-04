@@ -779,3 +779,9 @@
 - No se publican pinouts del parlante (9/10) ni buzzer (7/cable café) sin validación OEM/variante. Sensores se describen sin cableado genérico.
 - Respaldo exacto de M4 previo a la inserción: blob `10fcd5e687b59a7d1e23278de42ca665acb87ec9`.
 - QA de regresión y comparación inversa pendientes en el commit de implementación.
+
+
+## MAN-CP-MAN-UX-012 — ampliar QA de módulos a tablet (2026-12-04)
+- La suite `scripts/qa/visual-manual.cjs` amplía las pruebas productivas M1–M12 de 390/1366 a 390/768/1366 px, abriendo todos los acordeones, cargando imágenes y comprobando overflow, alt y errores JS.
+- Motivo: la matriz global ya incluía 768 en mockups, pero no en las 12 páginas productivas; se cierra esa brecha para validar tablet realista.
+- El siguiente run debe validar también el nuevo acordeón M4 §4.5 en tablet.

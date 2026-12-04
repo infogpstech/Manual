@@ -78,7 +78,7 @@ const results=[]; const failures=[];
    finally{await page.close();}
   }
   for(let number=1;number<=12;number++){
-   for(const width of [390,1366]){
+   for(const width of [390,768,1366]){
     const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
     const pageErrors=[],localFailures=[],consoleErrors=[];
     page.on('pageerror',e=>pageErrors.push(e.message));

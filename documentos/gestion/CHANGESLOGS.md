@@ -2113,3 +2113,5 @@
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-PERIPHERALS-PARTVII-001.md, documentos/gestion/Plan_MAN-UX-PERIPHERALS-PARTVII-001.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERIPHERALS-PARTVII-001 | Se identifica brecha de cobertura para parlante, buzzer y sensores; se planifica un resumen seguro en M4 sin pinouts no validados ni instrucciones de ocultamiento del micrófono. |
 
 | 2026-12-04 | modulos/modulo4.html, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERIPHERALS-PARTVII-001 | Se añade en M4 un resumen seguro de periféricos adicionales, con criterios de compatibilidad, consentimiento y validación OEM, sin pinouts no verificados ni instrucciones de ocultamiento del micrófono. QA pendiente. |
+
+| 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-012 | Se amplía la prueba productiva de los doce módulos a viewport tablet 768 px, con todos los acordeones abiertos. |
