@@ -2311,3 +2311,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-SRC-010.md, documentos/gestion/Plan_MAN-SRC-010.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-010 | Cierre: workflow de extracción 46878861942 SUCCESS y artifact 15602995648 revisado; texto, páginas PDF y medios DOCX/PDF disponibles para cotejo. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-SRC-011.md, documentos/gestion/Plan_MAN-SRC-011.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011 | Avance: M3 evita usar brillo de probador como medida; M5/M7 distinguen prevención e identificación de cables sensibles; M6 cubre limpieza y almacenamiento. M7 §7.3 y aislamiento de batería siguen pendientes de validación OEM. |

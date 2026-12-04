@@ -1279,3 +1279,12 @@
 - Workflow de extracción `46878861942` SUCCESS; artifact `15602995648` contiene texto extraído, páginas PDF renderizadas y medios DOCX/PDF inspeccionables.
 - La lectura binaria directa de GitHub ya no bloquea el cotejo; el artifact de extracción proporciona contenido legible y recursos visuales.
 - MAN-SRC-010 COMPLETADA. MAN-SRC-009 mantiene pendiente solo la validación técnica OEM/modelo.
+
+
+## MAN-CP-MAN-SRC-011 — avance de armonización (2026-12-04)
+- M3 prohíbe determinar voltaje por brillo de probador; requiere multímetro y documentación del vehículo.
+- M5 conserva la prevención visual coaxial/fibra/CAN; M7 lista coaxial, par trenzado, fibra y CAN como líneas que no deben intervenirse.
+- M6 §6.4.5 contiene higiene/limpieza final y §6.5 almacenamiento temporal separado; no dejar herramientas, tornillos, clips, cables o residuos en el vehículo.
+- M7 §7.3 conserva una prueba genérica de punteo y ON/START; falta validación OEM/modelo. No se modifica hasta obtener revisión técnica.
+- No se localizó instrucción de desconexión de batería en M1; mantener primacía OEM para cualquier aislamiento.
+- MAN-SRC-011 continúa abierta solo por validación técnica de M7/aislamiento y cierre de trazabilidad visual restante.

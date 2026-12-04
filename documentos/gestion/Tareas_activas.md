@@ -326,15 +326,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - MAN-SRC-009 permanece abierta únicamente por validación técnica OEM/modelo, no por falta de acceso documental.
 
 
-### MAN-SRC-011 — Módulo 1: armonización preinstalación y limpieza
-- **Estado:** auditoría ampliada; no autoriza todavía cambios de instrucciones eléctricas.
-- Confirmar con responsable técnico la redacción sobre desconexión/aislamiento de batería, manteniendo la primacía del procedimiento OEM y prohibiendo extrapolar pruebas energizadas a SRS o comunicaciones sensibles.
-- Revisar la explicación de brillo del probador de línea en M3; no describirlo como medición cuantitativa de voltaje sin documentación del instrumento y procedimiento validado.
-- Delimitar el contenido repetido de coaxial/fibra/cables sensibles entre M5 y M7; mantener M5 como prevención visual y M7 como identificación solo si los pasos y advertencias son consistentes.
-- Retirar o reemplazar, tras validación técnica, la prueba de cortar un cable sospechoso e intentar arrancar descrita en M7; no publicarla como método general.
-- Completar el procedimiento de higiene y limpieza final con base en las diapositivas 11–12, una vez confirmada su ubicación editorial. Diferenciar almacenamiento temporal de piezas de la prohibición de dejar tornillos/clips/conectores sueltos sobre superficies.
-- Auditar visualmente figuras de diapositivas 4–12 y su correspondencia con imágenes web antes de cambiar recursos.
-- **Aceptación:** fuente y ubicación precisas, revisión técnica documentada, respaldo exacto, cambio atómico, comparación post-cambio y Code Review favorable.
+### MAN-SRC-011 — armonización de preinstalación, cables sensibles y limpieza
+- **Estado:** avance documental; M3/M5/M6 cotejados. Pendiente validación técnica de pruebas eléctricas genéricas en M7 y confirmación OEM de aislamiento de batería.
+- M3 ya indica que no se determine el voltaje por el brillo de un probador; exige multímetro correctamente configurado y documentación del vehículo. PASS editorial.
+- M5 contiene la figura fuente coaxial/fibra y precauciones sobre CAN, fibra óptica y coaxial; M7 mantiene una lista de cables que no deben intervenirse (coaxial, par trenzado, fibra y CAN). Se mantienen funciones diferenciadas: prevención visual en M5 e identificación/precaución en M7.
+- M6 §6.4.5 cubre higiene y limpieza final; §6.5 separa el almacenamiento temporal de piezas mediante bandejas/recipientes. El texto también prohíbe dejar tornillos, clips, cables y herramientas dentro del vehículo. PASS editorial.
+- M7 §7.3 aún contiene una prueba genérica de «puntear el cable sospechoso» y comprobar ON/START; no se validó para modelos concretos. No ampliar ni aplicar como procedimiento universal. Pendiente fuente OEM y responsable técnico.
+- No se localizó en el HEAD una instrucción expresa de desconexión de batería en M1; la validación de aislamiento/airbag/SRS debe seguir el procedimiento OEM del vehículo.
+- La hoja de contacto de Parte VII (23 medios) y las figuras de las fuentes revisadas permiten cotejo visual; cualquier nuevo recurso debe tener anclaje y pertinencia demostrados.
+- **Siguiente:** obtener validación técnica para M7 §7.3 y el criterio de aislamiento; luego decidir si se reemplaza la prueba genérica. Sin aprobación no se modifican instrucciones eléctricas.
 
 
 ### MAN-UX-TEST-070 — ejecución estática UX013-A/B

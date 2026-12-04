@@ -5862,3 +5862,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Workflow `46878861942` SUCCESS; artifact `15602995648` descargado y revisado. Incluye texto extraído, páginas PDF renderizadas y medios DOCX/PDF para inspección visual.
 - Parte VII DOCX y PDF compilado se pueden cotejar desde el artifact. Se elimina la limitación anterior de lectura binaria como impedimento de investigación.
 - MAN-SRC-010 COMPLETADA. MAN-SRC-009 sigue abierta por validación técnica, no por acceso a las fuentes.
+
+
+### MAN-SRC-011 — revalidación del HEAD (2026-12-04)
+- M3 §3.1.6: no determina voltaje por brillo de probador; utiliza multímetro DC y documentación del vehículo. M5 conserva la prevención visual y la figura coaxial/fibra de la fuente; M7 enumera coaxial, par trenzado, fibra óptica y CAN como conductores que no deben intervenirse.
+- M6 §6.4.5 cubre limpieza final y §6.5 almacenamiento temporal con bandejas/recipientes; se prohíbe dejar herramientas, tornillos, clips, cables o residuos en el vehículo.
+- M7 §7.3 aún contiene «Puntee el cable sospechoso» y prueba ON/START. No hay validación OEM por modelo en la evidencia revisada; mantenerlo como hallazgo abierto y no ampliar su uso como método general.
+- M1 no contiene una instrucción expresa de desconexión de batería; el aislamiento debe validarse con el procedimiento OEM correspondiente.
+- No se cambia código en esta revisión. La validación técnica para M7 §7.3 y aislamiento permanece pendiente.
