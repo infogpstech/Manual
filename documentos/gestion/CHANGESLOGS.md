@@ -2365,3 +2365,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-PERF-083.md, documentos/gestion/Plan_MAN-UX-PERF-083.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERF-083 | Se añade prueba Chromium con fetch M12 retrasado 2.5 s para verificar apertura/cierre del drawer mientras el TOC está busy; QA pendiente. Solo harness, sin cambios de producción. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-PERF-083.md, documentos/gestion/Plan_MAN-UX-PERF-083.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERF-083 | Cierre: carga lenta real simulada en Chromium; navegación 197/197, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales (REVIEW por incomplete en M2/M7/M8/M10/M12). Solo harness, producción intacta. |

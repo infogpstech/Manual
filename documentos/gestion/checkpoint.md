@@ -1412,3 +1412,11 @@
 - Se añade un caso de 2.5 s de demora para M12: verificar `aria-busy=true`, apertura del drawer, Escape, restauración de foco, `aria-busy=false`, 12 grupos y cero avisos/errores.
 - Se conserva el test existente de ruta fallida y `role=status`; reduced-motion permanece en la suite.
 - Solo cambia el harness; producción intacta. Code Review y QA pendiente.
+
+
+## MAN-CP-MAN-UX-PERF-083 — cierre runtime (2026-12-04)
+- Commit de implementación: `fb70cde9fde49e4492f60ffc883070bb9fbb3a34`; respaldo exacto del harness: `5d5996e694f2483b3827568ac5205533270c8105`.
+- Run `47430611393`: navegación/teclado 197/197 PASS; prueba M12 retrasado 2.5 s confirma `aria-busy=true`, apertura, Escape, foco restaurado, 12 grupos y cero avisos/errores. Ruta fallida/`role=status` conserva PASS.
+- Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12, estado REVIEW para evaluación manual adicional.
+- Code Review favorable: solo harness modificado; producción intacta. MAN-UX-PERF-083 COMPLETADA.
+- Siguiente pendiente: MAN-UX-TEST-084 bloqueada por política del entorno local; no intentar eludirla. Continuar con tareas no bloqueadas de accesibilidad o validación automatizable.

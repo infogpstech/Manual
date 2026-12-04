@@ -439,7 +439,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-PERF-083 — desacoplar controles del fetch de TOC
-- **Estado:** controles desacoplados, carga progresiva y harness simulado completados; medición real en navegador pendiente.
+- **Estado:** COMPLETADA; prueba runtime Chromium de carga lenta y ruta fallida completada.
 - Registrar inmediatamente los listeners esenciales de toggle, Escape/cierre y navegación antes de esperar los fetch de módulos.
 - Evaluar carga progresiva del TOC y timeout/aviso por módulo, evitando bloquear el menú por una sola respuesta lenta.
 - Medir en navegador con red lenta y una ruta de módulo fallida; verificar que el panel abre y cierra mientras carga el índice.
@@ -1266,7 +1266,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-PERF-083 — auditoría de carga lenta (2026-12-04)
-- **Estado:** auditoría completada; prueba runtime Playwright pendiente.
+- **Estado:** COMPLETADA.
 - `navigation.js` registra toggle, TOC, Escape, foco y resize antes de `loadTOC()`; el TOC crea 12 grupos y carga cada módulo de forma progresiva, con timeout de 10 s.
 - El harness ya verifica una ruta fallida y aviso `role=status`, pero no comprueba que el drawer abra/cierre mientras una respuesta sigue pendiente.
 - Alcance: solo `scripts/qa/navigation-manual.cjs`; retrasar un módulo 2.5 s, abrir el panel con `aria-busy=true`, cerrar con Escape y verificar finalización normal.
@@ -1277,3 +1277,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se amplía únicamente `scripts/qa/navigation-manual.cjs`: M12 se retrasa 2.5 s para comprobar apertura/cierre del drawer mientras `aria-busy=true`.
 - Se valida Escape, foco restaurado, carga final de 12 grupos y ausencia de avisos/errores. La prueba de ruta fallida existente se conserva.
 - Respaldo exacto no versionado: blob `5d5996e694f2483b3827568ac5205533270c8105`. QA pendiente.
+
+
+### MAN-UX-PERF-083 — cierre runtime (2026-12-04)
+- Run `47430611393`: navegación/teclado 197/197 PASS; incluye fetch M12 retrasado 2.5 s, drawer abierto mientras `aria-busy=true`, Escape, foco restaurado y carga final de 12 grupos sin avisos ni excepciones.
+- La prueba existente de ruta fallida/`role=status` se conserva y pasa.
+- Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones y 0 hallazgos fatales; estado REVIEW por incomplete en M2/M7/M8/M10/M12, ajenos al cambio.
+- Code Review favorable: solo se modifica el harness; producción intacta.
+- Respaldo exacto no versionado: blob `5d5996e694f2483b3827568ac5205533270c8105`. Estado: COMPLETADA.

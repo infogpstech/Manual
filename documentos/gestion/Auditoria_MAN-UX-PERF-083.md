@@ -27,3 +27,11 @@ Auditoría completada; medición runtime real pendiente.
 - Se añade una prueba Chromium que retrasa el fetch de M12 durante 2.5 s y verifica el estado `aria-busy`, apertura del drawer, cierre con Escape, restauración de foco y finalización de los 12 grupos sin avisos.
 - Se conserva la prueba existente de ruta fallida/ `role=status` y las pruebas reduced-motion.
 - Solo se modifica el harness; Code Review y QA completos pendientes.
+
+
+## Cierre de MAN-UX-PERF-083 (2026-12-04)
+- Code Review favorable: diff de 25 líneas añadidas únicamente en `scripts/qa/navigation-manual.cjs`; no se modifica `navigation.js`, HTML, CSS ni contenido.
+- La prueba retrasa M12 2.5 s (timeout por módulo: 10 s), abre el drawer durante `aria-busy=true`, cierra con Escape, confirma foco restaurado y espera carga de 12 grupos sin avisos ni errores.
+- Run `47430611393`: navegación/teclado 197/197 PASS; responsive 84 ejecuciones PASS/0 incidencias; axe 26 escaneos, 0 violaciones/0 fatales. Axe status REVIEW por incomplete en M2/M7/M8/M10/M12; se conserva como revisión manual pendiente ajena al alcance.
+- La prueba de ruta fallida y aviso `role=status` continúa pasando.
+- Resultado: MAN-UX-PERF-083 COMPLETADA. Producción intacta.

@@ -5973,3 +5973,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - El TOC crea sus 12 grupos antes de esperar fetch; los resultados se insertan por módulo conforme responden; `aria-busy` se libera al completar todos. Cada fetch tiene timeout de 10 s.
 - El harness cubre ruta fallida, pero falta comprobar apertura/cierre durante un fetch lento. Se autoriza prueba Playwright con retraso controlado, sin modificar producción.
 - Auditoría/plan: `Auditoria_MAN-UX-PERF-083.md`, `Plan_MAN-UX-PERF-083.md`. QA pendiente.
+
+
+### MAN-UX-PERF-083 — cierre de prueba de carga lenta (2026-12-04)
+- Run `47430611393`: 197/197 navegación/teclado PASS; drawer abre/cierra durante fetch M12 retrasado 2.5 s; Escape restaura foco; 12 grupos cargados, cero avisos y cero excepciones.
+- Responsive 84/84 PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12 conserva estado REVIEW.
+- Code Review favorable, harness únicamente. MAN-UX-PERF-083 COMPLETADA.
