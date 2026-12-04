@@ -5707,3 +5707,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-IMG-LOCK-001 — cierre verificado (2026-12-04)
 - M7 usa `m7_sleep_mode_locks.png` junto a la instrucción de cierre y `m7_sleep_mode_unlocks.png` junto a la instrucción de apertura; recursos presentes, alts contextuales y una referencia de cada uno.
 - No se utiliza el WebP combinado. QA responsive/navegación/axe y Pages verificados en run `47365727349`.
+
+
+### MAN-UX-DOC-CONTROL-001 — cierre verificado (2026-12-04)
+- M1 conserva `intro_manual_borrador_i` y su acordeón de presaberes; la tabla de versiones se retiró de M1.
+- M10 incorpora el acordeón 10.5 después de 10.4, con exactamente las versiones 1.0, 1.5, 1.6 y 1.7 en dos columnas, sin fechas/autores.
+- Chromium QA run `47365727349`: M10 HTTP 200 en 390/768/1366, sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; Pages SUCCESS.

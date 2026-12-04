@@ -2232,3 +2232,6 @@
 
 
 | 2026-12-04 | modulos/modulo7.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-LOCK-001 | Cierre verificado: iconos lock/unlock individuales presentes en sus instrucciones correctas; M7 responsive sin imágenes rotas/alt ausentes; QA 84/84, navegación 156/156, axe sin violaciones; Pages PASS. |
+
+
+| 2026-12-04 | modulos/modulo1.html, modulos/modulo10.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DOC-CONTROL-001 | Cierre verificado: control documental en M10 §10.5 con cuatro versiones exactas; M1 conserva presaberes; M10 QA 390/768/1366, navegación 156/156, responsive 84/84 y Pages PASS. |

@@ -1117,3 +1117,10 @@
 - M7 tiene los dos PNG originales en `assets/images/`; lock junto a la instrucción de cierre y unlock junto a la de apertura. No queda referencia al WebP combinado.
 - QA run `47365727349`: responsive 84/84 PASS; M7 390/768/1366 sin imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; axe 0 violaciones/0 fatales, M7 `frame-tested` incomplete por embeds externos; Pages build/deploy SUCCESS.
 - MAN-UX-IMG-LOCK-001 COMPLETADA.
+
+
+## MAN-CP-MAN-UX-DOC-CONTROL-001 — cierre (2026-12-04)
+- M1 conserva `intro_manual_borrador_i` y el acordeón de presaberes; el control documental se encuentra en M10 §10.5.
+- Tabla con exactamente cuatro registros (1.0, 1.5, 1.6, 1.7) y dos columnas, sin fechas ni autores; 10.5 queda después de 10.4.
+- QA run `47365727349`: M10 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; responsive 84/84 PASS; Pages build/deploy SUCCESS.
+- MAN-UX-DOC-CONTROL-001 COMPLETADA.

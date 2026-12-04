@@ -613,7 +613,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.
-- **Estado:** implementación estática completada; QA visual de navegador pendiente.
+- **Estado:** COMPLETADA. Control documental ubicado en M10 §10.5 y validado en navegador responsive y navegación.
 - **Alcance:** ubicar el bloque de control documental al final del manual, conservando la estructura de diez módulos y la navegación existente cuando sea posible.
 - **Registros permitidos (exactamente cuatro):**
   1. **Versión 1.0 — Documento PDF:** creación del manual, presaberes, herramientas, diagramas de relés, recepción, revisión, instalación y entrega del vehículo.
@@ -989,3 +989,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M7 contiene un uso inline de cada recurso: cierre en «Accione el cierre remoto» y apertura en la nota de desactivación de alarma. No queda referencia al WebP combinado.
 - QA run `47365727349`: responsive 84/84 PASS; M7 a 390/768/1366 sin imágenes rotas, alt ausentes, errores ni fallos locales; navegación 156/156 PASS; axe 26 escaneos, 0 violaciones/0 fatales, M7 `frame-tested` incomplete por embeds externos; Pages build/deploy SUCCESS.
 - Code Review estático favorable; se cierra la tarea de iconos lock/unlock.
+
+
+### Cierre MAN-UX-DOC-CONTROL-001 — QA navegador (2026-12-04)
+- M1 conserva el panel `intro_manual_borrador_i` y el acordeón «1.1. Presaberes»; no queda tabla de versiones en M1.
+- M10 §10.5 aparece después de 10.4 y antes del cierre del módulo; tabla de dos columnas con exactamente cuatro filas: 1.0, 1.5, 1.6 y 1.7; sin fechas ni autores.
+- QA run `47365727349`: M10 HTTP 200 en 390/768/1366, sin overflow, imágenes rotas, alt ausentes, errores de página/consola ni fallos locales. Navegación/teclado 156/156 PASS; responsive 84/84 PASS; Pages build/deploy SUCCESS.
+- Code Review estático favorable; `navigation.js` y `main.js` sin cambios. Tarea completada.

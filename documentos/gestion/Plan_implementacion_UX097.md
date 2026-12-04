@@ -163,3 +163,9 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - CSS `.remote-control-icon` conserva dimensiones inline compactas y alineación vertical; no se referencia el WebP combinado.
 - QA responsive 84/84 PASS; navegación 156/156 PASS; M7 sin imágenes rotas/alt ausentes/errores; axe 0 violaciones, con `frame-tested` incomplete por YouTube; Pages PASS.
 - Tarea completada.
+
+
+## Cierre MAN-UX-DOC-CONTROL-001
+- El control de versiones queda al final de M10 en el acordeón 10.5, con las cuatro versiones permitidas y dos columnas; M1 conserva su panel de presaberes.
+- QA M10 390/768/1366 PASS, sin overflow/errores/recursos rotos; navegación 156/156 y responsive 84/84 PASS; Pages PASS.
+- Tarea completada.
