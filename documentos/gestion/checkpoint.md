@@ -1020,3 +1020,12 @@
 - Code Review estático favorable. Pages no se ejecutó/no se confirmó en este workflow; lector de pantalla manual pendiente de Beta.
 - MAN-UX-DASHCAM-LOGO-ALT-013 cerrada para implementación y QA automatizado. MAN-UX-DASHCAM-PII-012 permanece BLOQUEADA por falta de confirmación/autorización sobre los datos del formulario.
 - Siguiente: continuar cotejo de medios JC371 con validación técnica/procedencia, sin usar imágenes marcadas como generadas por IA como autoridad técnica; no alterar el formulario PII sin decisión del responsable.
+
+
+## MAN-CP-MAN-UX-DASHCAM-AI-010 — inicio de cotejo visual ampliado (2026-12-04)
+- HEAD de inicio: `a2cb9bbfdcca9dd9fcdfa5bad10f341ea7965558`; rama `redesign/manual-ux-2026-11-30`.
+- Artefactos recuperados: medios 15802034200 y trazabilidad 15801679217. Se revisaron 33 raster en hoja de contacto e inspeccionaron individualmente los recursos de mayor riesgo.
+- Se confirma que image27/image29 es una ilustración pixelada de carretera y duplicado exacto; M12 conserva una sola referencia, pero el alt la describe como imagen de video.
+- Respaldo exacto M12: blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
+- Plan: corregir solo el alt de la ilustración. Las figuras técnicas con advertencia IA permanecen sin validación OEM independiente y no se usan como autoridad; image31 continúa bloqueada por privacidad.
+- Auditoría/plan actualizados: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`.

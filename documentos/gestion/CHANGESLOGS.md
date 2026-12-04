@@ -2184,3 +2184,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-LOGO-ALT-013.md, documentos/gestion/Plan_MAN-UX-DASHCAM-LOGO-ALT-013.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-LOGO-ALT-013 | QA cerrado: responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones; se registra REVIEW global por incomplete y lector de pantalla Beta pendiente. Code Review favorable. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Se amplía cotejo visual de 33 medios raster y se determina corregir el alt de la ilustración de carretera; figuras técnicas con advertencia IA quedan retenidas para validación OEM independiente. |

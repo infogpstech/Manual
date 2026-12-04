@@ -34,3 +34,32 @@
 
 ## Próxima acción
 Recuperar imágenes del PDF `Dashcam_JC371_Manual_v2.pdf` y cotejarlas con los originales DOCX y los WebP publicados. Después, decidir con evidencia si las imágenes señaladas se conservan con alt corregido, se sustituyen por una figura oficial verificable o se excluyen. No reconstruir diagramas ni cableado.
+
+
+## Cotejo visual ampliado de medios (2026-12-04)
+
+- HEAD revisado: `a2cb9bbfdcca9dd9fcdfa5bad10f341ea7965558`; M12 blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
+- Se descargó el artefacto `medios-fuentes.zip` (ID 15802034200) y el artefacto de trazabilidad `trazabilidad-fuentes.zip` (ID 15801679217). Se revisó la hoja de contacto de los 33 medios raster y se inspeccionaron individualmente image13, image14, image15, image23, image26, image27, image29, image30, image31, image32 e image33.
+- image9: panel gráfico «Power Cable Installation» con referencias a alimentación desde caja de fusibles/OBD; el alt del DOCX contiene advertencia IA. No hay evidencia OEM independiente para validar el método representado.
+- image13: fotografía de un punto de masa/arnés en un interior vehicular; el alt del DOCX contiene advertencia IA. No se identifica modelo/variante de vehículo ni se valida como procedimiento universal.
+- image14/image15: capturas con instrucciones gráficas de selección de fusible B+ y ACC, respectivamente; ambas tienen advertencia IA en el alt del DOCX. No se validan como autoridad para identificar/reemplazar fusibles en vehículos concretos.
+- image23: diagrama de rutas de cableado para cámara adicional; advertencia IA y sin validación de modelo/variante. No generalizar rutas o colores.
+- image27/image29: ilustración pixelada de carretera, duplicados exactos por SHA; M12 conserva una sola referencia. No es una captura verificable de video real; el alt actual la presenta como «imagen de video», por lo que se corregirá únicamente a descripción explícita de ilustración.
+- image30: diagrama oscuro de la unidad con etiquetas Red/Green/Blue; advertencia IA. No se confirma que las posiciones/indicadores sean exactos respecto de una unidad JC371 oficial.
+- image31: formulario con datos identificables; permanece bloqueado por MAN-UX-DASHCAM-PII-012. No se transcriben los valores.
+- image32: logotipo Tracklink; alt ya corregido por MAN-UX-DASHCAM-LOGO-ALT-013.
+- image33: variante de logotipo no referenciada; no se sustituye sin confirmación de versión oficial.
+
+## Decisión técnica
+
+1. No se dispone en los artefactos del repositorio de una ficha o manual OEM independiente que permita validar los diagramas técnicos. El PDF y el DOCX son parte del mismo paquete fuente y no constituyen validación independiente de autoría/precisión de las figuras.
+2. No se eliminan ni se sustituyen image9, image13, image14, image15, image23 o image30 en esta fase; se mantienen bajo revisión y no deben utilizarse como autoridad técnica. No se añaden instrucciones ni advertencias técnicas al contenido.
+3. Se aprueba una corrección editorial de bajo riesgo para image27: su representación es una ilustración pixelada, no una captura de cámara; el alt debe decir «Ilustración de una carretera sinuosa entre árboles y montañas.»
+4. La corrección no afecta contenido técnico ni la figura fuente; M12 conservará una única referencia al asset.
+5. La validación OEM/procedencia de las figuras técnicas y la privacidad de image31 continúan abiertas.
+
+## Respaldo y alcance
+
+- Respaldo exacto previo a la corrección: blob M12 `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
+- Alcance: cambiar solo el alt de `dashcam_3e069ce2677dd5c8.webp`; no alterar los bytes, ubicación ni cantidad de referencias.
+- Investigación externa: no se pudo consultar un manual OEM externo en esta ejecución; no se inventan fuentes ni se afirma validación del fabricante.
