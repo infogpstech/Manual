@@ -1481,3 +1481,10 @@
 - Tareas derivadas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. HTML productivo sin cambios.
 - QA Chromium autorizado run `47431552425`: navegación 200/200, responsive 84/84, axe 26 escaneos/0 violaciones/0 fatales; incomplete M2/M7/M8/M10/M12.
 - MAN-UX-TEST-087 COMPLETADA; UX013-A sigue abierta hasta resolver los defectos registrados.
+
+
+## MAN-CP-MAN-UX-HTML-095 — inicio (2026-12-04)
+- HEAD de inicio: 073e507c5951903d94b415298156f41450c5d9f9; rama de trabajo redesign/manual-ux-2026-11-30; main protegida.
+- M3 blob auditado: 36f884520687de73ebb1d05f8ae4b97ddf72cbd8. Hallazgo Nu HTML Checker línea 276: </p> sin apertura.
+- Respaldo exacto previo a editar: blob del HTML auditado 36f884520687de73ebb1d05f8ae4b97ddf72cbd8.
+- Corrección autorizada: insertar una sola etiqueta <p> antes de «III. Identificación del Voltaje de operación»; texto y cierre intactos.

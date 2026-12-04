@@ -1357,3 +1357,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Estado COMPLETADA como integración/ejecución del validador y clasificación de hallazgos. UX013-A no se cierra hasta corregir 095/096 y resolver 097.
 - Run `47433424179`: 160 mensajes, 5 errores, 2 warnings, 153 info; JSON estructurado.
 - JS 3/3 PASS; CSS tinycss2 0 errores; QA Chromium run `47431552425`: navegación 200/200, responsive 84/84, axe 0 violaciones/0 fatales.
+
+
+### MAN-UX-HTML-095 — inicio de corrección M3 (2026-12-04)
+- **Estado:** auditada; corrección puntual pendiente.
+- Nu HTML Checker reporta modulos/modulo3.html:276: cierre </p> sin elemento abierto.
+- Archivo auditado blob 36f884520687de73ebb1d05f8ae4b97ddf72cbd8; respaldo exacto no versionado se generará antes de la edición.
+- Cambio autorizado: insertar únicamente <p> antes de «III. Identificación del Voltaje de operación»; texto técnico intacto.
+- Auditoría/plan: Auditoria_MAN-UX-HTML-095.md, Plan_MAN-UX-HTML-095.md.

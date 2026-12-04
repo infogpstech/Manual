@@ -6018,3 +6018,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - 5 errores, 2 warnings y 153 mensajes informativos. Se crean tareas atómicas para M3, M11 y semántica de secciones; no se corrige HTML automáticamente.
 - JS 3/3 PASS; CSS tinycss2 0 errores. QA Chromium autorizado: navegación 200/200, responsive 84/84, axe 0 violaciones/0 fatales.
 - MAN-UX-TEST-087 COMPLETADA como proceso de validación; UX013-A sigue parcial hasta cerrar tareas derivadas.
+
+
+### MAN-UX-HTML-095 — inicio de corrección estructural M3 (2026-12-04)
+- Hallazgo: cierre </p> sin apertura en modulos/modulo3.html:276.
+- Cambio autorizado y delimitado a insertar <p> antes del texto «III. Identificación del Voltaje de operación»; sin modificar texto técnico.
+- Auditoría/plan: Auditoria_MAN-UX-HTML-095.md, Plan_MAN-UX-HTML-095.md. QA pendiente.
