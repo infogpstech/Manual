@@ -2044,3 +2044,6 @@
 
 
 | 2026-12-03 | Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md, Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md, Tareas_activas_28.md, Pruebas_Beta_Manual.md, checkpoint.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se registran extracción, OCR, artefactos sin páginas completas, QA responsive/navegación y limpieza del respaldo M4; axe-core y Beta física pendientes. |
+
+
+| 2026-12-04 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se precisa la orientación segura de la hoja del cúter, en dirección opuesta al cuerpo y al cableado interno, conforme a la parte II del borrador. |

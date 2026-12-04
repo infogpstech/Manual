@@ -580,3 +580,10 @@
 - Se corrige scripts/integrar_dashcam_jc371.py para generar nombres accesibles únicos por tabla y sección. El cambio activa nueva extracción y QA; resultado pendiente.
 - Beta física sigue pendiente y no se simula. Se corrige la lista Beta para retirar expectativas obsoletas de visor PDF en M11.
 - Estado actual remoto antes del commit de corrección: HEAD 5501a46fd0bedaae62bb39d04beb35b0acd893b2.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — precisión de seguridad del cúter
+- Se revisa M5 frente al bloque «Navaja o cutter» de Manual Borrador parte II.
+- Se precisa que la hoja debe orientarse en dirección opuesta al cuerpo y al cableado interno. Se conservan los cortes superficiales/progresivos, longitud mínima de hoja, cutter retráctil con bloqueo y mano fuera de la trayectoria.
+- No se agregan instrucciones ajenas a la fuente. Cambio registrado en el commit de esta actualización.
+- Rama: redesign/manual-ux-2026-11-30. main permanece sin cambios.

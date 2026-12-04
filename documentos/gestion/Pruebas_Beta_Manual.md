@@ -94,3 +94,8 @@
 | Revisión manual en dispositivos físicos | Pendiente; no simulada |
 
 M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 390 y 1366 px. M12 JC371: 29 referencias y 28 WebP únicos; diagramas con rótulos conservados y capturas revisadas a 390 y 1366 px.
+
+
+## M5 — herramientas, lote 2D
+- [ ] Confirmar que la indicación del cúter orienta la hoja en dirección opuesta al cuerpo y al cableado interno.
+- [ ] Verificar lectura y presentación de la sección en móvil y escritorio.

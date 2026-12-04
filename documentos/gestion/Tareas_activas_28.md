@@ -295,3 +295,10 @@ Fecha: 2026-12-03.
 - QA responsive 71/71 PASS; navegación/teclado PASS; axe-core pendiente en instalación Chromium.
 - M11 dos WebP canónicos, sin duplicados; M12 29 referencias/28 imágenes únicas en orden DOCX.
 - Code Review PASS; respaldo temporal M4 retirado y el integrador ya no lo recrea.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, orientación segura del cúter
+- Estado: precisión editorial aplicada en M5.
+- La instrucción ahora indica expresamente orientar la hoja en dirección opuesta al cuerpo y al cableado interno; se conserva el resto de medidas ya integradas.
+- Fuente: Manual Borrador parte II, bloque «Navaja o cutter».
+- Pendiente: continuar cotejo de las siguientes omisiones confirmadas y ejecutar QA automatizado del lote.
