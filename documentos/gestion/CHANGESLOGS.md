@@ -2486,3 +2486,8 @@
 - QA: Nu HTML Checker 0 errores/0 warnings (154 info); tinycss2 0 errores; Chromium responsive 136/136 sin incidencias; navegación/teclado 200/200; axe 26 escaneos, 0 violaciones/0 críticos-serios. M7 tiene 1 incomplete por viewport debido a iframes YouTube preexistentes.
 - Code Review favorable y comparación exacta contra baseline M7 completada. Se elimina el respaldo temporal.
 - Lote 4 cerrado; continúa la auditoría de paridad documental y medios.
+
+## 2026-12-04 — MAN-ELECTRICAL-CONTENT-102 (QA y cierre del lote 5 M12)
+- QA: Nu HTML Checker 0 errores/0 warnings (154 info); tinycss2 0 errores; Chromium responsive 136/136 sin incidencias; navegación/teclado 200/200; axe 26 escaneos, 0 violaciones/0 críticos-serios. M12 móvil mantiene 1 incomplete por contraste no determinable en tabla LED preexistente.
+- Code Review favorable y comparación exacta contra baseline M12 completada. Se elimina el respaldo temporal.
+- Lote 5 cerrado; continúa la auditoría de medios y paridad de las fuentes restantes.

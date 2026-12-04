@@ -107,3 +107,14 @@
 - **Control de contenido:** no se elimina información exclusiva; el texto final permanece completo una sola vez y el logotipo se conserva.
 - **Respaldo exacto previo:** se guarda M12 en `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo12.html.bak`.
 - **Estado QA:** pendiente.
+
+## QA y Code Review — lote 5 M12 (2026-12-04)
+- Commit funcional: `2022f447fa4c50cce444fe1f3af228b92a584521`.
+- Nu HTML Checker run `47449776691`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings. tinycss2 0 errores.
+- Chromium responsive run `47449776762`: SUCCESS; 136 ejecuciones, 0 incidencias.
+- Navegación y teclado: 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 hallazgos críticos/serios. M12 390 px: 0 violaciones, 1 incomplete por contraste no determinable en celdas de la tabla LED preexistente; M12 1366 px: 0 violaciones y 0 incomplete. 0 errores de página.
+- Revisión visual de M12 a 390 px: se conserva la estructura y el logotipo aparece en el cierre; no se observan desbordamientos.
+- Code Review manual favorable: el bloque repetido se eliminó del panel de registro; la sección final completa permanece una sola vez y el logotipo se conserva.
+- Comparación: respaldo `279ee3d53108031bf36bb3a512e5e6b44b54989f` idéntico al blob M12 del HEAD previo. Respaldo temporal eliminado tras comparación y QA.
+- **Resultado:** lote 5 COMPLETADO.

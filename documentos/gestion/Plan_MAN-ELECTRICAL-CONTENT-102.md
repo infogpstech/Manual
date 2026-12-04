@@ -101,3 +101,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Se renombró el acordeón de registro de IMEI para describir mejor su contenido.
 - Respaldo exacto M12: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo12.html.bak`.
 - QA y Code Review pendientes.
+
+## Cierre de aceptación — lote 5 M12 (2026-12-04)
+- Comparación contra respaldo exacto: PASS; backup coincide con el blob original M12 `279ee3d53108031bf36bb3a512e5e6b44b54989f`.
+- Nu HTML Checker 0 errores/0 warnings; tinycss2 0 errores.
+- Chromium responsive 136/136 PASS sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M12 móvil tiene 1 incomplete de contraste no determinable en tabla LED preexistente; escritorio sin incomplete.
+- Code Review manual favorable; duplicación eliminada sin pérdida de contenido, logotipo conservado.
+- Lote 5 aceptado y completado; respaldo temporal eliminado.

@@ -1737,3 +1737,12 @@
 - axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M7 móvil/escritorio 0 violaciones y 0 pageErrors; 1 incomplete por viewport debido a iframes YouTube preexistentes.
 - Code Review manual favorable; backup M7 comparado byte a byte con baseline blob `c0c428d6b84a62a577a96f27d9e8724edb2183a4` y eliminado.
 - Lote 4 COMPLETADO. El lote 5 M12 ya está implementado en commit `2022f447fa4c50cce444fe1f3af228b92a584521`; QA pendiente.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 5 M12 (2026-12-04)
+- Commit funcional: `2022f447fa4c50cce444fe1f3af228b92a584521`; HEAD previo a este commit documental: `e53a3b3fec9ba12b3d2fae50ef8baf209da0d77e`.
+- QA HTML5 run `47449776691` SUCCESS: 154 info, 0 errores/0 warnings; tinycss2 0 errores.
+- QA visual run `47449776762` SUCCESS: responsive 136/136 sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M12 390 px mantiene 1 incomplete por contraste no determinable en tabla LED preexistente; 1366 px sin incomplete; 0 pageErrors.
+- Code Review manual favorable; backup M12 comparado byte a byte con baseline blob `279ee3d53108031bf36bb3a512e5e6b44b54989f` y eliminado.
+- Lote 5 COMPLETADO. El contenido final se conserva una sola vez y el logotipo Tracklink permanece al cierre.
+- Próxima tarea: continuar auditoría de medios y paridad textual de todos los documentos Word/PDF, revisando los 296 contextos de imágenes, 645 registros de medios y 24 páginas PDF renderizadas.
