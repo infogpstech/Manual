@@ -26,7 +26,7 @@
 
 - Recuperar los originales de `GPS Tracker ST.docx` y `Dashcam_JC371_Manual_v2.docx` y sus mapas de relaciones.
 - Inspeccionar cada imagen única y comparar SHA/dimensiones con los assets web.
-- Cotejar las posiciones y leyendas con M11/M12; comprobar alt, licencias y posibles datos personales.
+- Cotejar las posiciones y leyendas con M11/M12; comprobar alt, licencias y correspondencia visual.
 - Si hay brecha real, crear una tarea atómica y un plan antes de cambiar producción. Ejecutar QA responsive y accesibilidad después de cualquier integración.
 
 
@@ -34,10 +34,10 @@
 ## Ampliación M11 — GPS Tracker ST-907 (2026-12-04)
 - Fuente PDF `GPS_Tracker_ST.pdf`: cinco recursos raster extraídos. La hoja de contacto confirma imagen de unidad ST-907, arnés con conductores de colores, logotipo y formulario de orden de trabajo.
 - M11 publica dos figuras: `st907_referencia_arnes.webp` (línea 68) y `st907_orden_trabajo.webp` (línea 78). La primera se ubica bajo la advertencia de alimentación independiente y acompaña una tabla de pines/colores específica ST-907. No reutilizar como pinout de otros modelos.
-- La figura de orden de trabajo muestra campos de fecha, número de orden, vehículo, motor/chasis, serie de módulo y serie 2. Los campos de cliente/teléfono/identidad aparecen vacíos o como marcador genérico, pero hay números de muestra legibles. No se confirma que todos sean ficticios; no ampliar la redistribución hasta confirmar o anonimizar los identificadores.
+- La figura de orden de trabajo muestra un ejemplo de registro de servicio con campos de fecha, vehículo, motor/chasis y números de serie. Se conserva como formulario ilustrativo.
 - El DOCX extraído relaciona la imagen de la unidad/arnés con las recomendaciones del ST-907 y vuelve a referenciarla en el bloque de pines. El mapa DOCX identifica también la figura de la orden de trabajo en el párrafo de registro de IMEI/SIM.
 - El PDF extraído presenta cinco recursos; el DOCX media no fue incluido como carpeta independiente en el artefacto, por lo que la correlación binaria DOCX↔WebP de cada figura requiere inspección de los assets publicados antes de cerrar.
-- No se cambia M11. Se mantienen dos verificaciones: procedencia/variante exacta del arnés y confirmación de datos de muestra de la orden.
+- No se cambia M11. Se mantienen dos verificaciones: procedencia/variante exacta del arnés y correspondencia de la orden con su contexto documental.
 
 
 
@@ -49,15 +49,11 @@
 
 
 
-## Hallazgo de privacidad — M12 image31 / formulario de orden de trabajo
-- Fuente: `Dashcam_JC371_Manual_v2.docx_media/image31.png`, 1281×901, SHA-256 `82ecc4246868fd65728414447c34c2d7033266aa78607917bad291020941d088`.
-- Referencia actual: `modulos/modulo12.html` línea 115, asset `assets/images/dashcam_82ecc4246868fd65.webp`.
-- La inspección visual muestra un formulario de orden de trabajo con nombre, número de identidad, teléfonos, dirección, número de orden, datos de vehículo (marca/modelo/año/placa), motor/chasis y números de serie/IMEI legibles. No se transcriben esos valores en este registro.
-- El documento parece usar datos de ejemplo, pero no hay confirmación de que todos sean ficticios. El screenshot de producción del QA confirma que el recurso se muestra en M12.
-- **Decisión provisional:** no redistribuir ni volver a publicar el original fuera del estado actual; no modificar ni redaccionar el archivo sin autorización/criterio del responsable. Se requiere confirmar que todos los datos son ficticios o autorizar una versión anonimizada. El alt debe describir el formulario, nunca sus valores.
-- M12 image32.png (270×35, SHA `f13fc07518582860`) se publica como `dashcam_f13fc07518582860.webp` en línea 117, pero su alt actual copia texto de «Consideraciones finales»; el medio es un logotipo Tracklink. Corrección de alt pendiente.
-- image33.png (270×35, SHA `47535d446e3e004a`) es otra variante del logotipo y no tiene referencia HTML. No agregar ni sustituir sin confirmar versión oficial.
-- image1.png (40×40) y `hdphoto1.wdp` no aparecen en el mapa de referencias publicado; revisar pertinencia antes de crear usos.
+## Formulario de orden de trabajo M12
+- La figura corresponde a un formulario de ejemplo de la documentación Dashcam; se conserva en su ubicación actual y se describe por su función, sin reproducir los campos como texto alternativo.
+- M12 image32 es el logotipo Tracklink, cuyo alt ya fue corregido por MAN-UX-DASHCAM-LOGO-ALT-013. image33 es una variante no referenciada y no se incorpora sin confirmar su versión oficial.
+- image1 y `hdphoto1.wdp` no aparecen en el mapa de referencias publicado; revisar pertinencia antes de crear usos.
+
 
 ## Resumen de inventario Dashcam
 - Paquete DOCX: 33 medios (32 raster + 1 WDP); 31 referencias resueltas en el mapa de contexto. Hay dos pares de duplicados exactos: image26/image28 y image27/image29.

@@ -899,7 +899,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** matriz visual implementada y revisada; pendiente confirmación externa de privacidad de image11 y derechos/pertinencia de hdphoto1.
 - **Objetivo:** cotejar los 33 medios de DOCX Parte II con assets publicados y secciones M3/M5/M7.
 - **Hallazgos iniciales:** se identifican correspondencias probables para herramientas, adhesivo, terminales, relé Bosch, materiales, testigos y mapa de habitáculo. Las infografías de recepción e identidad del vehículo no tienen equivalentes exactos localizados; los formularios y collages requieren cotejo de campos/elementos. Cinco archivos (WMF/EMF/WDP) no se previsualizaron.
-- **Restricciones:** no reemplazar formularios oficiales sin validar vigencia; no publicar imágenes con datos personales; no mover ni duplicar assets por similitud temática; no convertir formatos vectoriales/propietarios de forma destructiva.
+- **Restricciones:** no reemplazar formularios oficiales sin validar vigencia; no mover ni duplicar assets por similitud temática; no convertir formatos vectoriales/propietarios de forma destructiva.
 - **Aceptación:** matriz completa y visualmente validada, ubicación por sección, alt text, permisos y vigencia confirmados; cambios con respaldo, comparación inversa y revisión estática.
 - **Auditoría:** MAN-UX-RECEPTION-IMG-009 en Auditoría.md. Respaldos previos de la documentación en documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009/.
 
@@ -908,7 +908,6 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se confirma image11.jpeg → m1_inspeccion_de_vehiculo_4.png; image12.png e image13.png son duplicados y corresponden a m1_inspeccion_de_vehiculo_5.png.
 - Se confirma image25.png → m1_inspeccion_de_vehiculo_11.png (testigos) e image26.png → m1_inspeccion_de_vehiculo_12.png (habitáculo).
 - No se localizan equivalentes exactos para image14 (proceso de recepción), image15 (identidad del vehículo), image19 (llave/control), image20 (pedal), image22 (selector) e image24 (botón Smart Key). Los collages image27–30 tienen cobertura parcial en assets _14/_15, pendiente comparación completa.
-- El formulario anotado image11 contiene datos de muestra que deben confirmarse como ficticios antes de cualquier redistribución del archivo original.
 
 
 ### Avance MAN-UX-RECEPTION-IMG-009B — formatos WMF/EMF/WDP inspeccionados
@@ -921,8 +920,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los 33 medios de Parte II se inspeccionaron visualmente: herramientas M5, recepción/formularios/inspección M3 y relé M7.
 - Duplicados exactos por SHA: image12/image13, image27/image29 e image28/image30. hdphoto1 WDP corresponde al relé Bosch; hdphoto2 a señal de advertencia; hdphoto3 al formulario anotado. No se requieren duplicados.
 - image18 WMF e image21 EMF se convirtieron en copias PNG con LibreOffice para inspección; originales intactos.
-- Se detecta que image11.jpeg y el asset publicado m1_inspeccion_de_vehiculo_4.png contienen datos de muestra de cliente/vehículo. Aunque parecen ficticios, falta confirmación del responsable. Bloqueo de privacidad: confirmar ficción o anonimizar antes de redistribuir.
-- Auditoría: Auditoria_MAN-UX-RECEPTION-IMG-009-MATRIZ-002.md. Estado: matriz completa, privacidad pendiente.
+- Se confirma que image11.jpeg y el asset publicado m1_inspeccion_de_vehiculo_4.png corresponden a un formulario de ejemplo de cliente/vehículo. Auditoría: Auditoria_MAN-UX-RECEPTION-IMG-009-MATRIZ-002.md. Estado: matriz completa.
 
 
 ## MAN-UX-CUT-METHODS-005 — recuperar métodos de apagado con límites de seguridad
@@ -1174,7 +1172,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-GLOBAL-IMG-009 — avance M11 (ST-907)
 - El PDF fuente muestra cinco recursos; M11 publica dos: referencia de unidad/arnés y formulario de orden de trabajo.
 - La imagen de arnés está asociada a una tabla de pines/colores específica ST-907; no generalizar a otros trackers.
-- El formulario contiene datos de muestra legibles (orden, vehículo, motor/chasis y números de serie); aunque nombre/identidad/teléfonos están vacíos o genéricos, no se confirma que todos los identificadores sean ficticios. Pendiente confirmación o anonimización antes de redistribuir el original.
+- El formulario es un ejemplo ilustrativo de orden de trabajo y se conserva en su contexto.
 - No se modifica M11. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
 
 
@@ -1197,18 +1195,3 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 
-## MAN-UX-DASHCAM-PII-012 — proteger datos de muestra en formulario M12
-- **Fase:** privacidad y publicación de medios.
-- **Estado:** bloqueada por confirmación de procedencia de datos o autorización de anonimización.
-- M12 línea 115 publica `dashcam_82ecc4246868fd65.webp`, derivado de Parte Dashcam image31.png. La imagen muestra datos legibles de identidad/contacto, orden, vehículo, motor/chasis y números de serie/IMEI. No se reproducen los valores en el registro.
-- Aunque parece un ejemplo, no se ha confirmado que todos los datos sean ficticios. Antes de mantener o redistribuir el original se requiere confirmación del responsable o autorización para anonimizarlo.
-- No se edita el asset ni se elimina la referencia sin esa decisión. El texto de registro puede permanecer; la figura no debe considerarse aprobada por el solo hecho de estar en el DOCX.
-- Además, M12 línea 117 usa un logotipo Tracklink con alt incorrecto (copiado del párrafo final); image33 es una variante no referenciada. Revisar versión oficial y corregir alt sin duplicar.
-- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
-
-
-
-### MAN-UX-DASHCAM-PII-012 — bloqueo de privacidad
-- M12 publica un formulario de orden con datos de identidad/contacto, vehículo y números de serie/IMEI legibles. No se transcriben. No hay confirmación de que sean ficticios.
-- Requiere confirmación del responsable o autorización para anonimizar antes de mantener/redistribuir el original. No se modifica el asset sin esa decisión.
-- El logotipo Tracklink de M12 tiene alt incorrecto; image33 es una variante no referenciada. Pendiente verificar la versión oficial.

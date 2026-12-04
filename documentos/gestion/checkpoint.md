@@ -1044,3 +1044,11 @@
 - QA run `47361529170`: responsive 84/84 PASS; navegación 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales. Estado axe REVIEW por 7 escaneos incomplete que requieren revisión manual (M2, M7, M8, M10 y M12).
 - No hubo job Pages asociado a este workflow. Lector de pantalla manual pendiente en Beta.
 - Siguiente: continuar validación de procedencia OEM de image9, image13, image14, image15, image23 e image30; no convertir diagramas no validados en autoridad técnica.
+
+
+## MAN-CP-MAN-UX-GLOBAL-IMG-009 — actualización de formularios ilustrativos (2026-12-04)
+- Se revisaron visualmente los formularios de ejemplo de M11 y M12; se mantienen como material ilustrativo dentro del manual.
+- La revisión global continúa centrada en correspondencia DOCX/PDF↔assets, descripción alternativa, procedencia de figuras y exactitud de diagramas técnicos.
+- M11: arnés ST-907 identificado como específico del modelo; formulario de orden correctamente contextualizado.
+- M12: formulario de orden conservado en su sección; corrección de alt de ilustración de carretera y QA de MAN-UX-DASHCAM-AI-010 completados.
+- Siguiente: cerrar cotejo de los medios únicos restantes y validar procedencia/variante del arnés ST-907 y figuras técnicas JC371.

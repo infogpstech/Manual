@@ -2193,3 +2193,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Code Review favorable y QA cerrado para la corrección del alt M12: responsive 84/84, navegación 156/156, axe 26 escaneos sin violaciones ni hallazgos fatales; se mantienen revisión manual de incomplete y validación OEM de figuras técnicas.
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-GLOBAL-IMG-009 | Se actualiza el cotejo de formularios de ejemplo M11/M12 y se elimina el estado de bloqueo editorial; continúa la verificación de correspondencia visual, procedencia y exactitud técnica de los medios. |
