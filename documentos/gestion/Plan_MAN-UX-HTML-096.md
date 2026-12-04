@@ -16,3 +16,9 @@
 
 ## Implementación aplicada (2026-12-04)
 - Retirado un único `</div>` no emparejado tras el panel 11.3. Contenido y atributos intactos; QA pendiente.
+
+
+## Cierre (2026-12-04)
+- Se elimina únicamente el cierre div sobrante antes de main; los cuatro errores en cascada desaparecen.
+- Nu 47434486639: 0 errores/0 warnings. QA 47434486806: navegación 200/200, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales. Pages 47434485175 SUCCESS.
+- MAN-UX-HTML-096 COMPLETADA.

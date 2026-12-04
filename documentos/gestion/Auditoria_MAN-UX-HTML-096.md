@@ -26,3 +26,10 @@ Blob exacto previo: `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - Se elimina únicamente el cierre `</div>` adicional inmediatamente anterior a `</main>`. Cierres de los paneles 11.2 y 11.3 y contenedor exterior se mantienen.
 - Diff productivo: una línea eliminada; respaldo `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - QA Nu/Chromium pendiente.
+
+
+## Cierre verificado (2026-12-04)
+- Nu HTML Checker run 47434486639 confirma desaparición de los cuatro errores en cascada de M11; cero errores y cero warnings globales.
+- Diff M11: una línea eliminada, únicamente el cierre div no emparejado; texto, tablas, figuras y contenido técnico intactos.
+- QA Chromium run 47434486806: navegación 200/200 PASS, responsive 84/84 PASS/0 incidencias, axe 26 escaneos/0 violaciones/0 fatales. Pages run 47434485175 SUCCESS.
+- MAN-UX-HTML-096 COMPLETADA.

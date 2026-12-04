@@ -25,3 +25,10 @@ Insertar `<p>` antes de «III. Identificación del Voltaje de operación», mant
 - Se inserta únicamente una etiqueta `<p>` antes de «III. Identificación del Voltaje de operación».
 - Comparación textual antes/después: sin cambios en texto visible; sin cambios en imágenes, enlaces ni estructura adyacente.
 - Respaldo exacto: blob `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`. QA y Code Review final pendientes.
+
+
+## Cierre verificado (2026-12-04)
+- Nu HTML Checker run 47434486639: 0 errores, 0 warnings; el error M3 ya no aparece.
+- QA Chromium run 47434486806: navegación 200/200 PASS, responsive 84/84 PASS/0 incidencias, axe 26 escaneos/0 violaciones/0 fatales. Incomplete: M2 color-contrast, M7 frame-tested, M8/M10/M12 color-contrast; requieren revisión manual.
+- Pages run 47434485175 build/deploy SUCCESS.
+- Diff M3: una etiqueta p añadida; texto visible idéntico. MAN-UX-HTML-095 COMPLETADA.

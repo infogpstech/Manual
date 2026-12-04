@@ -34,3 +34,10 @@ En cada módulo, cambiar solo la etiqueta de apertura `section` por `div` y su c
 - M10 y M11: cada wrapper introductorio cambia `section.text-block` a `div.text-block`, incluido su cierre. Texto y nodos hijos sin cambios.
 - Respaldos exactos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
 - QA Nu y Chromium pendiente.
+
+
+## Cierre verificado (2026-12-04)
+- Nu HTML Checker run 47434486639: desaparecen los dos warnings section sin encabezado en M10/M11; 0 errores/0 warnings globales.
+- M10/M11 cambian solo los wrappers introductorios section.text-block a div.text-block; se conserva clase, texto y todos los descendientes. Sin headings inventados.
+- QA Chromium run 47434486806: navegación 200/200 PASS, responsive 84/84 PASS/0 incidencias, axe 26 escaneos/0 violaciones/0 fatales. Pages run 47434485175 SUCCESS.
+- MAN-UX-SEM-097 COMPLETADA.

@@ -2410,3 +2410,6 @@
 
 
 | 2026-12-04 | modulos/modulo10.html, modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-SEM-097.md, Plan_MAN-UX-SEM-097.md, Tareas_activas.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-SEM-097 | Se cambian a div los dos wrappers introductorios section sin heading en M10/M11; contenido intacto. QA pendiente. |
+
+
+| 2026-12-04 | modulos/modulo3.html, modulos/modulo10.html, modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-HTML-095.md, documentos/gestion/Plan_MAN-UX-HTML-095.md, documentos/gestion/Auditoria_MAN-UX-HTML-096.md, documentos/gestion/Plan_MAN-UX-HTML-096.md, documentos/gestion/Auditoria_MAN-UX-SEM-097.md, documentos/gestion/Plan_MAN-UX-SEM-097.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-HTML-095/096 / MAN-UX-SEM-097 | Cierre: Nu HTML Checker 0 errores/0 warnings; M3, M11 y semántica M10/M11 corregidos; navegación 200/200, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales, Pages SUCCESS. UX013-A completada. |

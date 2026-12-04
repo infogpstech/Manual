@@ -1520,3 +1520,13 @@
 - M10 y M11: reemplazo exclusivo de wrappers section/text-block por div/text-block y cierres correspondientes.
 - Respaldos exactos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
 - Texto y contenido técnico intactos. Nu y QA Chromium pendientes.
+
+
+## MAN-CP-MAN-UX-HTML-095/096 y MAN-UX-SEM-097 — cierre conjunto (2026-12-04)
+- HEAD validado: bac64897cc2a206fc46aaa15e7f20fc9296ebcc0; rama redesign/manual-ux-2026-11-30; main sin modificar.
+- M3: apertura p añadida; M11: cierre div sobrante eliminado; M10/M11: section.text-block convertido a div.text-block. Textos y contenido técnico intactos.
+- Nu HTML Checker 26.11.28 run 47434486639: exit code 0, 0 errores, 0 warnings, 153 info.
+- JS node --check 3/3 PASS; CSS tinycss2 0 errores.
+- QA Chromium run 47434486806: navegación 200/200 PASS; responsive 84/84 PASS, 0 incidencias; axe 26 escaneos/0 violaciones/0 fatales. Incomplete: M2 color-contrast, M7 frame-tested, M8/M10/M12 color-contrast.
+- Pages run 47434485175: build/deploy SUCCESS.
+- MAN-UX-HTML-095, MAN-UX-HTML-096 y MAN-UX-SEM-097 COMPLETADAS. UX013-A HTML5 completada; pendientes globales: CSS formal, responsive 320/375/851/1280 y lector de pantalla manual.
