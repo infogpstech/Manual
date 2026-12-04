@@ -1420,3 +1420,10 @@
 - Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12, estado REVIEW para evaluación manual adicional.
 - Code Review favorable: solo harness modificado; producción intacta. MAN-UX-PERF-083 COMPLETADA.
 - Siguiente pendiente: MAN-UX-TEST-084 bloqueada por política del entorno local; no intentar eludirla. Continuar con tareas no bloqueadas de accesibilidad o validación automatizable.
+
+
+## MAN-CP-MAN-UX-SEM-082 — inicio de validación ARIA runtime (2026-12-04)
+- HEAD de inicio: `20342197ad3ecf205f778d413166f44fb9c2603c`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificar.
+- Auditoría estática: M6 7/7, M7 5/5, M10 5/5 acordeones/paneles con ID y adyacencia conservada.
+- `main.js` establece `aria-controls` y sincroniza `aria-expanded`; falta prueba runtime de los 17 pares y transiciones.
+- Alcance: solo harness Playwright, sin cambios productivos. Auditoría/plan: `Auditoria_MAN-UX-SEM-082.md`, `Plan_MAN-UX-SEM-082.md`.

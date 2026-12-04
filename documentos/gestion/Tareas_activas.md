@@ -1285,3 +1285,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones y 0 hallazgos fatales; estado REVIEW por incomplete en M2/M7/M8/M10/M12, ajenos al cambio.
 - Code Review favorable: solo se modifica el harness; producción intacta.
 - Respaldo exacto no versionado: blob `5d5996e694f2483b3827568ac5205533270c8105`. Estado: COMPLETADA.
+
+
+### MAN-UX-SEM-082 — auditoría runtime de acordeones (2026-12-04)
+- **Estado:** auditoría completada; cobertura Playwright runtime pendiente.
+- M6: 7 acordeones/7 paneles con ID; M7: 5/5; M10: 5/5. Se conserva adyacencia botón/panel.
+- `main.js` asigna `aria-controls` desde el ID del panel y sincroniza `aria-expanded` al alternar; falta verificar los 17 pares en DOM real.
+- Alcance: solo `scripts/qa/navigation-manual.cjs`; validar type=button, IDs únicos, aria-controls, apertura/cierre y restauración de estado inicial.
+- Auditoría: `Auditoria_MAN-UX-SEM-082.md`; plan: `Plan_MAN-UX-SEM-082.md`. Sin cambios productivos.

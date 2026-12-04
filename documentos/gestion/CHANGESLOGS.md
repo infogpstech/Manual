@@ -2368,3 +2368,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-PERF-083.md, documentos/gestion/Plan_MAN-UX-PERF-083.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERF-083 | Cierre: carga lenta real simulada en Chromium; navegación 197/197, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales (REVIEW por incomplete en M2/M7/M8/M10/M12). Solo harness, producción intacta. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-SEM-082.md, documentos/gestion/Plan_MAN-UX-SEM-082.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-082 | Auditoría estática de 17 acordeones en M6/M7/M10; se registra cobertura runtime pendiente para IDs, aria-controls y aria-expanded. Sin cambios de producción. |
