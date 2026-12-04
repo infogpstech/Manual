@@ -25,3 +25,9 @@ Actualizar únicamente los atributos `alt` de las cinco figuras señaladas, con 
 - Referencias y bytes de todos los assets preservados.
 - Diff HTML limitado a cinco atributos `alt`.
 - Comparación inversa, Code Review, QA responsive, navegación y axe.
+
+
+## Implementación (2026-12-04)
+- Se actualizaron exclusivamente los alt de image9, image13, image14, image15 e image23 con descripciones visuales breves.
+- image30 se conserva sin cambios; no se modificaron assets, src, texto técnico, estructura ni estilos.
+- Comparación, Code Review y QA pendientes.

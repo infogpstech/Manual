@@ -1072,3 +1072,9 @@
 - Se inspeccionaron individualmente image9, image13, image14, image15 e image23; image30 ya tiene alt descriptivo.
 - Se planifica actualizar exclusivamente cinco atributos alt en M12, conservando assets, rutas, textos y estructura.
 - Implementación y QA pendientes.
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-015 — implementación (QA pendiente, 2026-12-04)
+- M12: se actualizaron exclusivamente los alt de image9, image13, image14, image15 e image23 con descripciones visuales específicas.
+- image30 no se modificó; se conservaron src, bytes de assets, texto técnico, orden, posición, estilos y estructura.
+- Comparación inversa, Code Review y QA responsive/navegación/axe pendientes.

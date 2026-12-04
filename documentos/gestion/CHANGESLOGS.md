@@ -2205,3 +2205,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-015 | Auditoría visual de cinco figuras M12; se planifica normalizar sus textos alternativos sin alterar imágenes ni contenido técnico. |
+
+
+| 2026-12-04 | modulos/modulo12.html, documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-015 | Se actualizan cinco atributos alt de M12 con descripciones visuales; assets, rutas y contenido técnico permanecen intactos. QA pendiente. |
