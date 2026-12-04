@@ -190,11 +190,55 @@ const results=[]; const failures=[];
     finally{await page.close();}
    }
   }
+ {
+  const expectedEmbeds=[
+   {id:'qtF-RcteLsk',title:'Video: identificación de líneas y Sleep Mode'},
+   {id:'gukqmK_ywoU',title:'Video: bomba de combustible — método tradicional'},
+   {id:'Cn7qpCiL9WU',title:'Video: bomba de combustible — método tipo ignición'},
+   {id:'IfSSr1jprfs',title:'Video: métodos de apagado en motocicletas'}
+  ];
+  const page=await browser.newPage({viewport:{width:1366,height:900},deviceScaleFactor:1});
+  const embedResponses=new Map();
+  page.on('response',response=>{const url=response.url();if(url.includes('youtube-nocookie.com/embed/'))embedResponses.set(url,response.status());});
+  try{
+   const response=await page.goto('http://127.0.0.1:4173/modulos/modulo7.html',{waitUntil:'domcontentloaded',timeout:60000});
+   const buttons=page.locator('.accordion');
+   for(let i=0;i<await buttons.count();i++){const button=buttons.nth(i);if(await button.getAttribute('aria-expanded')!=='true')await button.click();}
+   const iframeData=await page.locator('iframe[src*="youtube-nocookie.com/embed/"]').evaluateAll(frames=>frames.map(frame=>({src:frame.src,title:frame.title,loading:frame.loading})));
+   const ids=iframeData.map(frame=>{try{return new URL(frame.src).pathname.split('/').pop()}catch{return ''}});
+   const uniqueIds=new Set(ids);
+   if(response?.status()!==200)failures.push('M7 embeds: página local HTTP '+(response?.status()??'sin respuesta'));
+   if(iframeData.length!==expectedEmbeds.length)failures.push('M7 embeds: se esperaban 4 iframes YouTube, hay '+iframeData.length);
+   if(uniqueIds.size!==expectedEmbeds.length||expectedEmbeds.some(item=>!ids.includes(item.id)))failures.push('M7 embeds: IDs faltantes, duplicados o inesperados '+JSON.stringify(ids));
+   if(iframeData.some((frame,index)=>frame.title!==expectedEmbeds[index]?.title||new URL(frame.src).hostname!=='www.youtube-nocookie.com'))failures.push('M7 embeds: título u host no coincide con el registro esperado '+JSON.stringify(iframeData));
+   await page.locator('iframe[src*="youtube-nocookie.com/embed/"]').evaluateAll(frames=>frames.forEach(frame=>frame.loading='eager'));
+   const frameResults=[];
+   for(const item of expectedEmbeds){
+    const frameUrl='https://www.youtube-nocookie.com/embed/'+item.id;
+    let frameLoaded=false,frameError=null,videoElementCount=0,playerError='';
+    try{
+     const frame=page.frames().find(candidate=>candidate.url().startsWith(frameUrl));
+     if(!frame)throw new Error('frame no creado');
+     await frame.waitForLoadState('domcontentloaded',{timeout:30000});
+     frameLoaded=true;
+     videoElementCount=await frame.locator('video').count().catch(()=>0);
+     playerError=await frame.locator('.ytp-error').innerText({timeout:1500}).catch(()=> '');
+    }catch(error){frameError=error.message;}
+    const status=embedResponses.get(frameUrl)??null;
+    if(status!==200)failures.push('M7 embed '+item.id+': HTTP externo '+(status??'sin respuesta'));
+    if(!frameLoaded)failures.push('M7 embed '+item.id+': frame no cargó ('+frameError+')');
+    if(playerError.trim())failures.push('M7 embed '+item.id+': reproductor informa error '+playerError.trim().slice(0,180));
+    frameResults.push({id:item.id,title:item.title,httpStatus:status,frameLoaded,videoElementCount,playerReady:videoElementCount>0&&!playerError.trim(),playerError,frameError,playbackVerified:false});
+   }
+   results.push({module:'M7 embeds YouTube',viewport:{width:1366,height:900},httpStatus:response?.status()??null,iframeCount:iframeData.length,uniqueIds:uniqueIds.size,frameResults,playbackVerified:false});
+  }catch(error){failures.push('M7 embeds: '+error.message);results.push({module:'M7 embeds YouTube',viewport:{width:1366,height:900},error:error.message,playbackVerified:false});}
+  finally{await page.close();}
+ }
  } finally {await browser.close();}
- const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,additionalProductionModuleChecks:20,additionalPresentationChecks:4,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,additionalProductionModuleChecks:20,additionalPresentationChecks:4,additionalVideoEmbedChecks:1,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
  fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
  const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
- const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + 3 pruebas de figura/leyenda M5 + 24 páginas productivas M1–M12 + 4 presentaciones = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M12, no el sitio productivo completo.'].join('\n')+'\n';
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + 3 pruebas de figura/leyenda M5 + 24 páginas productivas M1–M12 + 4 presentaciones + 1 prueba de embeds M7 = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- La comprobación de M7 valida URL, HTTP y carga del frame; no simula pulsar Play ni certifica la reproducción completa del video.','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M12, no el sitio productivo completo.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
  console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
  if(failures.length)process.exitCode=1;
