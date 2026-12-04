@@ -30,3 +30,12 @@ Fecha: 2026-12-04.
 - **Estado:** restauración aplicada; QA de regresión pendiente.
 - Se restauran los dos cambios funcionales que el árbol de los commits documentales había omitido: `role="group"` en M3 y recomendación de batería en M4.
 - La rama queda preservada en HEAD actual; el siguiente commit debe basarse en el árbol del padre inmediato.
+
+
+## MAN-UX-005 — inspección final de ocho figuras pendientes
+- **Estado:** inspección visual completada; una duplicación contextual retirada de M4.
+- **Evidencia:** capturas Chromium run 47325866054, M3/M4/M7 en 1366/390 px.
+- M3 exterior _21/_22: correctas; en móvil el segundo recurso se alcanza mediante scroll horizontal anunciado y región enfocable.
+- M4 empalmes _3/_6 y terminales _4/_7: correctas y en contexto.
+- M4 terminales _2 y M7 relé _4 son el mismo blob; la imagen es un ejemplo de conexión L200 2025. Se elimina la referencia genérica en M4 y se conserva en M7.
+- **Siguiente:** confirmar diff inverso, QA de regresión y cierre de 79/79 figuras técnicas.

@@ -94,6 +94,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Pruebas posteriores:** JS 3/3 PASS; CSS balanceado; 89 imágenes, 87 sin alt, cero referencias locales de imagen rotas.
 - **Pendiente transversal:** 79 figuras no quedan aprobadas hasta terminar las ocho pendientes y cotejar la fuente; falta prueba real de navegador, capturas desktop/móvil, zoom de formularios/diagramas y Code Review integral.
 
+### Actualización MAN-UX-005 — inspección final de ocho figuras (2026-12-04)
+- Se inspeccionaron visualmente las ocho figuras pendientes mediante capturas Chromium M3/M4/M7 a 1366 y 390 px.
+- M3 _21/_22: vistas exteriores correctas; el segundo panel en móvil se alcanza mediante scroll horizontal accesible y hint visible.
+- M4 empalmes _3/_6 y terminales _4/_7: contexto correcto.
+- `m2_uso_de_terminales_remachables_2.png` y `m2_configuracion_del_relee_4.png` son el mismo blob (SHA Git `5a9a5f992da4bab600eced5a6e48d886cb6a952b`). Es un ejemplo de conexión específica L200 2025; se elimina su duplicación en M4 y se conserva en M7 bajo ese contexto.
+- Con esta revisión, las 79 figuras técnicas quedan visualmente inspeccionadas; QA global del commit tras el ajuste y cierre de inventario pendientes.
+
 ### Subtarea MAN-UX-005 — accesibilidad de imágenes
 - **Estado:** en implementación.
 - Añadir alt descriptivos a las 71 figuras inspeccionadas; alt vacío a 10 iconos warning decorativos.

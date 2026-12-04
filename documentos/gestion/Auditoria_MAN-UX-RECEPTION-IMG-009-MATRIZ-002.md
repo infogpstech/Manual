@@ -56,3 +56,12 @@
 - Correspondencia temática de los 33 archivos inspeccionada; medios esenciales de Parte II ya tienen cobertura en M3/M5/M7.
 - No se identificó una imagen adicional que deba insertarse ahora. No se duplican imágenes.
 - Estado: matriz visual completada; queda un bloqueo de privacidad para confirmar/anonimizar image11 antes de declarar la tarea completamente cerrada.
+
+
+## Corrección de correspondencias tras cotejo con Auditoría.md y contexto DOCX
+- image3 de Parte II es el pelacables Stanley; image4 corresponde a la herramienta del bloque de remachadora/crimpeado. M5 ya conserva herramientas separadas para pelacables y crimpeadora; no se añaden duplicados.
+- image23/image25/image26 y collages image27–30 ya se habían cotejado con assets M3 _7/_11/_12/_14/_15; los duplicados image27/29 e image28/30 no requieren nuevos recursos.
+- image18 WMF e image21 EMF ya están integrados en M3 como `m3_giro_llave_y_testigos.webp` y `m3_cambio_manual_velocidades.webp`; image14/15/16/17 y image19/20/22/24 también tienen implementaciones WebP previas. Este cross-check no crea assets nuevos.
+- hdphoto1.wdp es un relé diferente al Bosch publicado en M7; no se considera duplicado ni se asigna a M7. Queda como recurso opcional no publicado, sujeto a pertinencia y derechos.
+- hdphoto2.wdp corresponde al icono de advertencia existente; hdphoto3.wdp corresponde al formulario anotado image12/13 ya integrado en M3.
+- image11 y `m1_inspeccion_de_vehiculo_4.png` muestran los mismos datos de ejemplo aparentemente ficticios; se mantiene pendiente confirmación de privacidad antes de redistribución. No se editó el asset.

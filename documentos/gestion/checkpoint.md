@@ -712,3 +712,12 @@
 - Se restauran en esta rama, sin alterar otros archivos: M3 `role="group"` para `.dashboard-warning-layout` y la recomendación expresa de no desconectar la batería en M4.
 - La corrección de M3 ya tuvo QA SUCCESS en commit `fe26a71faddaa2991a3c9b04745f6dfd9aaabc1d`; M4 ya tuvo QA SUCCESS en `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6`. Se ejecutará QA de regresión sobre el nuevo HEAD para verificar ambos cambios simultáneamente.
 - En adelante, crear cada árbol usando el SHA del árbol del HEAD padre inmediato; no reutilizar el árbol base de un commit anterior.
+
+
+## MAN-CP-MAN-UX-005 — inspección final de ocho figuras y corrección de duplicado (2026-12-04)
+- Run 47325866054 QA PASS: responsive, navegación/teclado y axe. Axe: 0 violaciones; M3/M4/M7 sin incomplete a 390/1366. Pages run 47325865731 SUCCESS.
+- Artefacto visual 15835568671: capturas M3/M4/M7 1366/390 inspeccionadas. Las ocho figuras previamente pendientes tienen contexto/alt comprobados.
+- M3 _21/_22 se presentan en región horizontal scrollable móvil con hint y foco; M4 empalmes _3/_6 y terminales _4/_7 correctos.
+- M4 terminales _2 y M7 relé _4 comparten blob `5a9a5f992da4bab600eced5a6e48d886cb6a952b`, imagen específica L200 2025. Se retira solo el contenedor M4; se conserva la referencia M7 contextualizada.
+- M4 y M3 funcionales restaurados y validados en commit 8fa9d91a6a030538d61a99b4e851c278c2f834e1: M4 recomendación de batería y M3 role=group presentes. La corrección de duplicado se registra en commit siguiente.
+- Siguiente: QA de regresión tras retirar la referencia duplicada; actualizar 79/79 figuras y continuar con MAN-UX-003/P2 solo tras revisar las dependencias P1 restantes.
