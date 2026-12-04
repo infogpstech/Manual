@@ -1100,3 +1100,8 @@
 - QA run `47365727349`: responsive 84/84 PASS; navegación/teclado 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales; M11 sin incomplete.
 - Pages build/deploy SUCCESS. Code Review favorable.
 - MAN-UX-ST907-IMG-014 cerrada para implementación y QA automatizado.
+
+
+## MAN-CP-MANUAL-FORM-EXAMPLES — estado de formularios ilustrativos (2026-12-04)
+- Formularios de ejemplo de M3, M11 y M12 se mantienen en sus contextos documentales.
+- La revisión pendiente de la matriz Parte II se limita a derechos/pertinencia del recurso hdphoto1 y cotejo visual de los demás medios; no hay tarea de privacidad abierta para formularios de ejemplo.

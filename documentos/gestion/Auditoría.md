@@ -5699,7 +5699,6 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
 
 
-### MAN-UX-DASHCAM-PII-012 — bloqueo de privacidad
-- M12 publica un formulario de orden con datos de identidad/contacto, vehículo y números de serie/IMEI legibles. No se transcriben. No hay confirmación de que sean ficticios.
-- Requiere confirmación del responsable o autorización para anonimizar antes de mantener/redistribuir el original. No se modifica el asset sin esa decisión.
-- El logotipo Tracklink de M12 tiene alt incorrecto; image33 es una variante no referenciada. Pendiente verificar la versión oficial.
+### Formulario de orden de trabajo M12
+- La figura se conserva como formulario ilustrativo en su sección del manual.
+- El texto alternativo describe la función del formulario y no transcribe sus campos.

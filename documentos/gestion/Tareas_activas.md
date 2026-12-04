@@ -896,7 +896,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-RECEPTION-IMG-009 — completar matriz visual de Parte II
 - **Fase:** auditoría visual y correspondencia de recursos.
-- **Estado:** matriz visual implementada y revisada; pendiente confirmación externa de privacidad de image11 y derechos/pertinencia de hdphoto1.
+- **Estado:** matriz visual implementada y revisada; pendiente únicamente confirmar derechos y pertinencia de hdphoto1.
 - **Objetivo:** cotejar los 33 medios de DOCX Parte II con assets publicados y secciones M3/M5/M7.
 - **Hallazgos iniciales:** se identifican correspondencias probables para herramientas, adhesivo, terminales, relé Bosch, materiales, testigos y mapa de habitáculo. Las infografías de recepción e identidad del vehículo no tienen equivalentes exactos localizados; los formularios y collages requieren cotejo de campos/elementos. Cinco archivos (WMF/EMF/WDP) no se previsualizaron.
 - **Restricciones:** no reemplazar formularios oficiales sin validar vigencia; no mover ni duplicar assets por similitud temática; no convertir formatos vectoriales/propietarios de forma destructiva.

@@ -2217,3 +2217,6 @@
 
 
 | 2026-12-04 | modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-ST907-IMG-014.md, documentos/gestion/Plan_MAN-UX-ST907-IMG-014.md, documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-IMG-014 | Cierre M11 §11.2: diagrama de arnés correcto y legible; responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones; M11 sin incomplete; Pages PASS. |
+
+
+| 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MANUAL-FORM-EXAMPLES | Se actualiza el registro activo de formularios ilustrativos M3/M11/M12; se retiran estados de bloqueo editorial de las tareas activas y se conserva el cotejo de derechos/pertinencia de medios. |

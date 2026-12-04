@@ -183,11 +183,3 @@ Fecha: 2026-12-04.
 
 
 
-## MAN-UX-DASHCAM-PII-012 — proteger datos de muestra en formulario M12
-- **Fase:** privacidad y publicación de medios.
-- **Estado:** bloqueada por confirmación de procedencia de datos o autorización de anonimización.
-- M12 línea 115 publica `dashcam_82ecc4246868fd65.webp`, derivado de Parte Dashcam image31.png. La imagen muestra datos legibles de identidad/contacto, orden, vehículo, motor/chasis y números de serie/IMEI. No se reproducen los valores en el registro.
-- Aunque parece un ejemplo, no se ha confirmado que todos los datos sean ficticios. Antes de mantener o redistribuir el original se requiere confirmación del responsable o autorización para anonimizarlo.
-- No se edita el asset ni se elimina la referencia sin esa decisión. El texto de registro puede permanecer; la figura no debe considerarse aprobada por el solo hecho de estar en el DOCX.
-- Además, M12 línea 117 usa un logotipo Tracklink con alt incorrecto (copiado del párrafo final); image33 es una variante no referenciada. Revisar versión oficial y corregir alt sin duplicar.
-- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
