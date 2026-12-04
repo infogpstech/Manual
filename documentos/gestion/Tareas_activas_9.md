@@ -254,3 +254,11 @@
 - GitHub Pages build/deploy del commit 92c0e33513b42ba1c9f81edf6281613d49134c98: run 46991525030, conclusión success. Esto valida publicación, no QA UX.
 - No existe una lista Beta independiente en documentos/gestion; Plan_QA_visual_UX101.md es la matriz activa.
 - QA navegador real, teclado y lector de pantalla siguen pendientes por ausencia de entorno autorizado; Chromium local bloqueado según Consolidacion_prioridades_UX.md.
+
+
+### MAN-UX-CSS-099 — validación formal CSS3 (2026-12-04)
+- Auditoría: el repositorio contiene una hoja productiva, `assets/css/style.css`. tinycss2 informó 0 errores de sintaxis; Nu HTML Checker usa `--also-check-css`, pero falta evidencia CSS independiente y desglosada.
+- Alcance autorizado: incorporar W3C CSS Validator (perfil CSS3) en CI para el SHA exacto del evento; conservar JSON y resumen como artifact.
+- No se modifica ni autoformatea CSS productivo. Cualquier error detectado se convierte en tarea atómica antes de corregir.
+- Auditoría/plan: `Auditoria_MAN-UX-CSS-099.md`, `Plan_MAN-UX-CSS-099.md`.
+- Estado: workflow integrado en el commit de inicio; ejecución y revisión pendientes.

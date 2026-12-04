@@ -1561,3 +1561,11 @@
 - Se amplía cobertura de M5 y M1–M12 a 320/375/390/768/851/1280/1366 px. Mockups y presentaciones conservan sus viewports.
 - Conteos reportados: 7 pruebas M5, 84 páginas productivas, 136 ejecuciones totales.
 - Solo harness modificado. Code Review/QA pendientes.
+
+
+## MAN-CP-MAN-UX-CSS-099 — auditoría e integración CI (2026-12-04)
+- HEAD de inicio: `1debc3fc1eabd7844432c08b553753373dd60073`; rama `redesign/manual-ux-2026-11-30`. La rama base `main` permanece fuera del alcance.
+- Auditoría: solo existe `assets/css/style.css`; tinycss2 previo reportó 0 errores de sintaxis. Nu HTML Checker incluye `--also-check-css`, pero se requiere evidencia CSS formal independiente.
+- Se incorpora workflow dedicado W3C CSS Validator, perfil CSS3, usando URL raw del SHA evaluado y artifact JSON/resumen. No se modifica CSS productivo.
+- Auditoría/plan: `Auditoria_MAN-UX-CSS-099.md`, `Plan_MAN-UX-CSS-099.md`.
+- Estado: ejecución CI pendiente. MAN-UX-RESP-098 sigue abierta hasta que el job responsive publique sus resultados; run `47436016441`.
