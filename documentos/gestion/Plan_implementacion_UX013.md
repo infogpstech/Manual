@@ -64,3 +64,19 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 - Se extrajeron 144 referencias locales href/src de esas páginas y se solicitaron: 144/144 HTTP 200, cero fallos.
 - El artifact base corresponde al commit `eed0e2e61b6fb091159de49f8fb2669ac4940604`; compare contra la rama actual confirmó que entre ambos solo cambiaron documentos de gestión, por lo que HTML/CSS/JS son iguales.
 - Esto valida la disponibilidad de recursos en el artifact servido localmente; no valida la publicación pública, JS interactivo, responsive ni navegación real.
+
+
+## Seguimiento actualizado — 2026-12-04
+
+| Lote | Estado actual | Evidencia / pendiente |
+|---|---|---|
+| UX013-A — HTML | Parcial | Inventario actual 13/13 páginas: 219 referencias locales válidas, 23 hashes válidos, 0 IDs duplicados, 0 imágenes sin alt, 0 botones sin type y un h1 por página. Falta validador formal HTML5. |
+| UX013-B — JS/CSS | Parcial | Parser CSS/JS anterior sin errores; falta repetir sintaxis en HEAD y validación formal CSS/consola. |
+| UX013-C — navegación | Parcial con runtime CI | GitHub Actions Chromium: navegación 200/200 (run 47431552425), incluidos hash, historial, foco, drawer, fetch fallido, reduced-motion, ARIA y carga lenta. Falta completar escenarios no cubiertos. |
+| UX013-D — móvil/teclado | Parcial con runtime CI | Responsive 84/84, 0 incidencias (run 47431552425). Viewports generales 360/390/768/1366; ampliar a 320/375/851/1280. |
+| UX013-E — accesibilidad | Parcial | Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12. Lector de pantalla manual pendiente. |
+| UX013-F — regresión | En ejecución | Repetición de suites Chromium tras cambios: navegación 200/200, responsive 84/84 y axe SUCCESS. Mantener en cada corrección posterior. |
+
+**Entorno:** GitHub Actions Chromium es el entorno remoto autorizado usado para pruebas automatizadas. No se intenta eludir la política que bloquea localhost en el entorno local. El build/deploy de Pages no se presenta como aceptación UX.
+
+**Siguiente:** ejecutar validador HTML5 de conformidad (MAN-UX-TEST-087) y ampliar responsive a los viewports faltantes. No declarar UX013 finalizada mientras A/B y las pruebas manuales pendientes sigan abiertas.

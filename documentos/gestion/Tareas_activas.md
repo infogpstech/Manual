@@ -446,9 +446,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-TEST-084 — conseguir entorno autorizado para UX013-C/D
-- **Estado:** bloqueado por política del entorno de navegador local; deployment de Pages sí completó.
-- Ejecutar pruebas de navegación, hash, historial, fetch, viewports, teclado, foco, Escape, clic exterior y consola solo cuando exista un navegador/host autorizado.
-- No intentar eludir la política que bloquea localhost ni declarar resultados basados en el deployment.
+- **Estado:** entorno remoto autorizado disponible mediante GitHub Actions Chromium; validación automatizada parcial ejecutada. No se usa ni se intenta eludir el navegador local bloqueado.
+- Ejecutadas en CI: navegación 200/200, responsive 84/84 sin incidencias y axe 26 escaneos/0 violaciones; quedan viewports 320/375/851/1280 y comprobaciones manuales.
+- GitHub Actions es el entorno remoto autorizado; no se intenta eludir la política local ni se confunde Pages con aceptación UX.
 
 
 ### MAN-UX-A11Y-085 — validar landmarks en lector de pantalla
@@ -457,9 +457,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-TEST-086 — seguimiento UX013
-- **Estado:** plan actualizado; auditoría estática en curso.
-- Completar inventario estático y convertir hallazgos en tareas atómicas; mantener A/B como parciales hasta validador HTML/CSS completo.
-- Ejecutar C–F únicamente en entorno de navegador autorizado. No cerrar plan ni declarar aceptación UX antes de pruebas.
+- **Estado:** inventario estático completado; UX013 permanece abierta hasta completar validador formal HTML5/CSS y pendientes manuales.
+- Inventario 13 páginas: 219 referencias locales válidas, 23 hashes válidos, 0 IDs duplicados, 0 imágenes sin alt, 0 botones sin type, un h1 por página.
+- C–F con cobertura parcial en GitHub Actions Chromium: navegación 200/200, responsive 84/84 y axe 26 escaneos/0 violaciones; incomplete en M2/M7/M8/M10/M12 y lector de pantalla manual pendiente.
+- Viewports actuales 360/390/768/1366; ampliar a 320/375/851/1280. No cerrar UX013 antes de completar A/B y pendientes manuales.
 
 
 ### MAN-UX-TEST-087 — cerrar validación sintáctica y completar conformidad
@@ -1305,3 +1306,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones y 0 fatales; estado REVIEW por incomplete en M2/M7/M8/M10/M12, sin relación con el cambio.
 - Code Review favorable: solo se amplía el harness; HTML/JS/CSS productivo sin cambios.
 - Respaldo exacto no versionado: blob `3e8a9f46013460b669b8c819b75c7e195d293519`. Estado: COMPLETADA.
+
+
+### MAN-UX-TEST-086 — inventario estático 2026-12-04
+- Auditoría: `Auditoria_MAN-UX-TEST-086-ESTATICA.md`; plan: `Plan_MAN-UX-TEST-086.md`.
+- Inventario actual index + M1–M12: 219 refs locales válidas, 23 hashes válidos, 0 IDs duplicados, 0 imágenes sin alt, 0 botones sin type, 13/13 páginas con un h1.
+- Los 16 hashes rotos, 8 alt ausentes, 30 botones sin type y 9 paneles sin ID del inventario histórico ya no se reproducen.
+- MAN-UX-TEST-086: inventario estático completado; UX013 sigue abierta por validación HTML5/CSS formal, viewports faltantes y lector de pantalla manual.

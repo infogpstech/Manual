@@ -5991,3 +5991,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Run `47431552425`: 200/200 navegación/teclado PASS; 17 acordeones de M6/M7/M10 con IDs únicos, `aria-controls`, `aria-expanded`, tipo y transiciones correctas.
 - Responsive 84/84 PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12, status REVIEW.
 - Solo se modifica harness; Code Review favorable. MAN-UX-SEM-082 COMPLETADA.
+
+
+## MAN-CP-MAN-UX-TEST-086 — inventario estático actualizado (2026-12-04)
+- HEAD auditado: `0d7f3b01c6e6c199fb195091ee7b934517cfa0c9`; index + M1–M12 inspeccionados.
+- 219 referencias locales, 0 archivos faltantes; 23 fragmentos, 0 hashes rotos; 0 IDs duplicados; 0 imágenes sin alt; 0 botones sin type; 13/13 páginas con un h1.
+- La ruta de M11 con `%20` se resuelve al nombre de archivo con espacio tras decodificación URL; no es fallo.
+- UX013-A/B siguen parciales por validador formal HTML5/CSS; responsive CI actual 360/390/768/1366 y requiere 320/375/851/1280; lector de pantalla manual pendiente.
+- GitHub Actions Chromium remoto se acepta como entorno autorizado para pruebas automáticas; no se elude política local. Auditoría: `Auditoria_MAN-UX-TEST-086-ESTATICA.md`.

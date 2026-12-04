@@ -1441,3 +1441,6 @@
 - Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12, status REVIEW para comprobación manual.
 - Code Review favorable: solo harness, producción intacta. MAN-UX-SEM-082 COMPLETADA.
 - Siguiente pendiente del backlog: MAN-UX-TEST-084 está bloqueada por política del entorno local; MAN-UX-A11Y-085 requiere lector de pantalla manual. Continuar con la siguiente tarea automatizable/no bloqueada.
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-TEST-086-ESTATICA.md, documentos/gestion/Plan_MAN-UX-TEST-086.md, documentos/gestion/Plan_implementacion_UX013.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TEST-086 | Inventario estático index+M1–M12: 219 refs válidas, 23 hashes válidos, 0 IDs duplicados, 0 alt ausentes, 0 botones sin type y un h1 por página. UX013 sigue abierta por validador HTML5/CSS y pruebas manuales/viewports faltantes. |
