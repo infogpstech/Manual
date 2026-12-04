@@ -927,3 +927,13 @@
 - image13: lámina compuesta excluida; se usan iconos individuales existentes. image14: `m7_testigo_motor.webp` ya publicado. image24: duplicado exacto del warning existente.
 - No se sustituyen diagramas M7. Figuras de fusileras/relés/BCM/CDI permanecen retenidas hasta validación OEM por variante y derechos/procedencia. Sin cambios productivos en este cierre.
 - Siguiente: continuar `MAN-UX-INTRO-IMG-001`, auditoría global de introducción, medios Parte I y correspondencia restante entre las siete fuentes y diez módulos; no volver a insertar recursos ya cubiertos.
+
+
+
+## MAN-CP-MAN-UX-INTRO-IMG-001 — reauditoría M1 (2026-12-04)
+- HEAD auditado: `18f09da543c6cb1b840c5ad25624bc57b88726b8`; M1 blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`.
+- Introducción de PDF p. 5: cuatro párrafos visibles antes del primer acordeón; sección semántica e ID/aria correctos.
+- Presaberes 1.1.1–1.1.4 presentes en orden; contenido suplementario preservado.
+- M1 solo contiene icono decorativo warning con alt vacío; sin imágenes informativas faltantes.
+- QA run `47349228619` SUCCESS: M1 390/768/1366 HTTP 200, cero overflow, imágenes rotas, alt ausentes o errores JS. Pages `47349227199` SUCCESS. Suite global 84 ejecuciones PASS/0 incidencias; artifact `15849896060`.
+- No se modifica HTML/CSS/assets. Continúa el cotejo global de las siete partes y diez módulos; Beta/lector de pantalla pendiente.

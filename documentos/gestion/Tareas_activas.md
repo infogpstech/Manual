@@ -1105,3 +1105,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - image13 compuesta excluida; iconos lock/unlock individuales ya existentes. image14 ya publicada como `m7_testigo_motor.webp`. image24 duplicado de warning existente.
 - Diagramas/fotografías de fusileras, relés, BCM/CDI permanecen retenidos hasta validación OEM por modelo/configuración y procedencia/derechos. No cambiar HTML/assets por inferencia.
 - Próxima: `MAN-UX-INTRO-IMG-001`, continuar auditoría global Parte I y correspondencia de fuentes/módulos.
+
+
+
+### MAN-UX-INTRO-IMG-001 — reauditoría M1 y QA (2026-12-04)
+- Introducción: cuatro párrafos fuente de PDF p. 5 visibles en sección semántica antes del primer acordeón; sin duplicación ni reescritura.
+- Presaberes: 1.1.1–1.1.4 presentes y ordenados; MAN-UX-PRESABERES-002 implementada/revisada.
+- Imágenes: M1 no necesita medios informativos adicionales; solo muestra el icono decorativo warning. Los 14 medios de Parte I ya están cotejados en MAN-UX-IMG-MATRIX-004; no insertar por nombre ni duplicar.
+- QA run `47349228619` SUCCESS; M1 390/768/1366: HTTP 200, 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS. Pages `47349227199` SUCCESS. Artifact visual `15849896060` (84 ejecuciones/0 incidencias).
+- **Estado:** revisión M1 y QA automatizado completados; tarea global permanece abierta por cotejo de fuentes/módulos restantes y Beta/lector de pantalla.
+- Siguiente: continuar matriz global de correspondencia DOCX/PDF→M1–M12, evitando repetir Parte V y Parte VII ya auditadas.

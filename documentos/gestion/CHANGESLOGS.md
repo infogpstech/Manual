@@ -2150,3 +2150,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Matriz_imagenes_Parte_V.md, documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PARTV-IMG-006E | Se consolida el cotejo de 31 medios de Parte V; QA de cuatro embeds M7 SUCCESS, con reproducción audiovisual manual no certificada. Las figuras técnicas no validadas permanecen retenidas; sin cambios productivos. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-INTRO-IMG-001 | Reauditoría M1: introducción y presaberes presentes; sin imágenes informativas pendientes; QA M1 responsive PASS a 390/768/1366. No se cambia producción. |

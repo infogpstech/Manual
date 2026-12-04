@@ -5648,3 +5648,14 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - image13 compuesta excluida; iconos lock/unlock individuales ya existentes. image14 ya publicada como `m7_testigo_motor.webp`. image24 duplicado de warning existente.
 - Diagramas/fotografías de fusileras, relés, BCM/CDI permanecen retenidos hasta validación OEM por modelo/configuración y procedencia/derechos. No cambiar HTML/assets por inferencia.
 - Próxima: `MAN-UX-INTRO-IMG-001`, continuar auditoría global Parte I y correspondencia de fuentes/módulos.
+
+
+
+### MAN-UX-INTRO-IMG-001 — reauditoría M1 posterior a restauración (2026-12-04)
+- HEAD auditado: `18f09da543c6cb1b840c5ad25624bc57b88726b8`; archivo `modulos/modulo1.html`, blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`.
+- La introducción ocupa una sección semántica visible antes del primer acordeón: cuatro párrafos, `h2` con `aria-labelledby` e ID único. El texto coincide con la restauración registrada contra PDF maestro p. 5; no requiere otra inserción.
+- Presaberes 1.1.1–1.1.4 aparecen en orden dentro del acordeón 1.1. El material suplementario posterior se conserva; la subfase específica MAN-UX-PRESABERES-002 ya fue implementada y revisada estáticamente.
+- M1 contiene una única imagen: `warning_icon.png` en el bloque de advertencia de 1.2.2. Es decorativa (`alt=""`), no hay imagen informativa pendiente dentro de M1. No crear una figura en M1 por el solo hecho de que existan medios en Parte I; los destinos de los 14 medios fueron asignados a portada/M2/M5 o excluidos por privacidad, duplicidad, marca de agua o derechos.
+- QA navegador del run `47349228619` (workflow SUCCESS): M1 producción HTTP 200 a 390/768/1366 px; ancho de documento igual al viewport, cero overflow horizontal, cero imágenes rotas, cero alt ausentes, cero errores de página/consola. Un alt vacío corresponde al icono decorativo de advertencia. Pages run `47349227199` SUCCESS.
+- Evidencia visual más reciente: artifact `15849896060`, reporte `qa-visual-manual-150/report.json`; suite global 84 ejecuciones PASS, 0 incidencias.
+- No se modifica HTML/CSS ni assets. Pendiente: lector de pantalla manual/Beta y cotejo global restante de fuentes/módulos. La revisión de M1 no cierra MAN-UX-INTRO-IMG-001.
