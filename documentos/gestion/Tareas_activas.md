@@ -1021,3 +1021,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - La suite `scripts/qa/navigation-manual.cjs` ahora valida 12 subenlaces del TOC interno M3, cotejando IDs, orden y etiquetas contra headings fuente; prueba el primer enlace en móvil y el último en tablet, verificando hash, heading visible y apertura del panel.
 - Run `47338830681` SUCCESS: navegación/teclado 156/156, responsive 83 ejecuciones PASS/0 incidencias, axe 0 violaciones; M3 sin incomplete.
 - Pages commit de test `ceea1df5` run `47338830193` SUCCESS. Lector de pantalla/Beta manual continúa pendiente.
+
+
+### MAN-UX-PARTVII-IMG-008 — auditoría visual Parte VII
+- 23 imágenes únicas inspeccionadas y cotejadas con contexto DOCX y M2/M4/M8; no se aprueba ninguna inserción en esta fase.
+- M2 §2.3.3–2.3.6 ya contiene periféricos; M4 §4.5 ya incorpora el resumen; M8 conserva triage sin procedimientos genéricos de fusibles.
+- Se retienen pines sin OEM exacto, etiqueta con identificador visible, imágenes con aviso de posible generación IA y recursos sin licencia/procedencia confirmadas.
+- Auditoría/plan: `Auditoria_MAN-UX-PARTVII-IMG-008.md` y `Plan_MAN-UX-PARTVII-IMG-008.md`. Continúa la matriz global de siete partes.

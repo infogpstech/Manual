@@ -47,3 +47,13 @@ Fecha: 2026-12-04.
 - 12/12 sublinks M3 con IDs únicos, orden/labels fuente; primer enlace móvil y último tablet abren panel y muestran heading con hash.
 - Pages para commit de test `ceea1df5`: run `47338830193` SUCCESS.
 - Accesibilidad global no se cierra: quedan nodos incomplete en otros módulos y prueba de lector de pantalla en Beta.
+
+
+## MAN-UX-PARTVII-IMG-008 — cotejo visual de periféricos y diagnóstico
+- **Estado:** auditoría visual individual completada; sin inserciones autorizadas.
+- Artefactos de fuente: workflow `47254852055`; ZIP medios `15802034200`, trazabilidad `15801679217`.
+- Se inspeccionaron las 23 imágenes únicas de Parte VII y sus contextos DOCX. M2 §2.3.3–2.3.6 ya contiene el detalle de periféricos; M4 §4.5 resume los cinco servicios; M8 mantiene triage sin procedimientos genéricos de fusibles.
+- Se retienen diagramas de pines, etiqueta con identificador visible, material con aviso de posible generación IA, imágenes de fusibles y fotografías de productos por falta de OEM/procedencia/derechos o por incompatibilidad con el alcance seguro.
+- **Resultado:** 23/23 inspeccionadas; 0 publicadas; sin cambios HTML/assets.
+- Auditoría: `Auditoria_MAN-UX-PARTVII-IMG-008.md`; plan: `Plan_MAN-UX-PARTVII-IMG-008.md`.
+- Próximo: continuar cotejo global con las fuentes y módulos restantes; no declarar completada la cobertura de las siete partes.

@@ -842,3 +842,12 @@
 - Pages commit de test `ceea1df5`: run `47338830193` SUCCESS.
 - M3 no tiene incomplete axe. El resultado global mantiene REVIEW por incomplete en M2/M7/M8/M10/M12; lector de pantalla/Beta manual siguen pendientes.
 - Code Review favorable: solo cambia `scripts/qa/navigation-manual.cjs`; no cambia código de producción.
+
+
+## MAN-CP-MAN-UX-PARTVII-IMG-008 — cierre de auditoría visual (2026-12-04)
+- HEAD auditado: `f439f24e8cbe2e8df37ce63de3ee30d04b805d60`; rama `redesign/manual-ux-2026-11-30`.
+- Fuentes Parte VII verificadas con artefactos del workflow `47254852055`: medios `15802034200`, trazabilidad `15801679217`.
+- Inspección visual individual: 23/23 imágenes únicas, con SHA-256 y contexto DOCX documentados en `Auditoria_MAN-UX-PARTVII-IMG-008.md`.
+- M2 §2.3.3–2.3.6 ya contiene el contexto de periféricos; M4 §4.5 cubre el resumen de cinco periféricos; M8 mantiene triage sin procedimiento de fusibles. No se identificó inserción justificada.
+- Se retienen medios sin licencia/procedencia, pines sin OEM exacto, etiqueta con identificador visible y recursos con aviso de posible generación IA. No se modifican HTML/assets.
+- Plan: `Plan_MAN-UX-PARTVII-IMG-008.md`. Siguiente: continuar matriz global de las siete partes; Beta manual/lector de pantalla continúa pendiente.
