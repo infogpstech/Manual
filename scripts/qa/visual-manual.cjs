@@ -16,9 +16,9 @@ const results=[]; const failures=[];
    if(!fs.existsSync(path.join(MOCKUPS,file))){failures.push(file+': archivo inexistente');continue;}
    for(const vp of VIEWPORTS){
     const page=await browser.newPage({viewport:{width:vp.width,height:vp.height},deviceScaleFactor:1});
-    const pageErrors=[],localFailures=[],consoleErrors=[];
+    const pageErrors=[],localFailures=[],consoleErrors=[],consoleErrorDetails=[];
     page.on('pageerror',e=>pageErrors.push(e.message));
-    page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text());});
+    page.on('console',m=>{if(m.type()==='error'){const location=m.location();consoleErrors.push(m.text());consoleErrorDetails.push({type:m.type(),text:m.text(),url:location.url||null,lineNumber:location.lineNumber??null,columnNumber:location.columnNumber??null});}});
     page.on('requestfailed',r=>{const url=r.url(),error=r.failure()?.errorText||'failed';let decodedUrl=url;try{decodedUrl=decodeURIComponent(url)}catch{}const expectedPdfAbort=/\.pdf(?:$|[?#])/i.test(decodedUrl)&&/ERR_ABORTED/i.test(error);if(url.startsWith('http://127.0.0.1:4173/')&&!expectedPdfAbort)localFailures.push(url+': '+error);});
     page.on('response',r=>{if(/\.pdf(?:$|[?#])/i.test(r.url())&&r.url().startsWith('http://127.0.0.1:4173/')&&r.status()>=400)localFailures.push(r.url()+': HTTP '+r.status());});
     let status=null;
@@ -51,14 +51,14 @@ const results=[]; const failures=[];
      }
      if(pageErrors.length)failures.push(file+'/'+vp.name+': errores JS '+pageErrors.join(' | '));
      if(localFailures.length)failures.push(file+'/'+vp.name+': recursos locales fallidos '+localFailures.join(' | '));
-     results.push({module:file,viewport:vp,httpStatus:status,...metrics,pageErrors,consoleErrors,localFailures});
-    } catch(e){failures.push(file+'/'+vp.name+': '+e.message);results.push({module:file,viewport:vp,error:e.message,pageErrors,consoleErrors,localFailures});}
+     results.push({module:file,viewport:vp,httpStatus:status,...metrics,pageErrors,consoleErrors,consoleErrorDetails,localFailures});
+    } catch(e){failures.push(file+'/'+vp.name+': '+e.message);results.push({module:file,viewport:vp,error:e.message,pageErrors,consoleErrors,consoleErrorDetails,localFailures});}
     finally{await page.close();}
    }
   }
   for(const width of PRODUCTION_WIDTHS){
    const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
-   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   const errors=[],consoleErrors=[],consoleErrorDetails=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error'){const location=m.location();consoleErrors.push(m.text());consoleErrorDetails.push({type:m.type(),text:m.text(),url:location.url||null,lineNumber:location.lineNumber??null,columnNumber:location.columnNumber??null});}});
    let status=null;
    try{
     const response=await page.goto('http://127.0.0.1:4173/modulos/modulo5.html',{waitUntil:'networkidle',timeout:60000});
@@ -73,7 +73,7 @@ const results=[]; const failures=[];
     if(!metrics.imageLoaded)failures.push('modulo5.html/'+width+': SVG de multímetro no cargó');
     if(metrics.horizontalOverflow)failures.push('modulo5.html/'+width+': overflow '+metrics.documentWidth+'>'+metrics.viewportWidth);
     if(errors.length)failures.push('modulo5.html/'+width+': errores JS '+errors.join(' | '));
-    results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},httpStatus:status,...metrics,pageErrors:errors});
+    results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},httpStatus:status,...metrics,pageErrors:errors,consoleErrors,consoleErrorDetails});
     await page.screenshot({path:path.join(OUTPUT,'production-m5-'+width+'.png'),fullPage:true,animations:'disabled'});
    }catch(e){failures.push('modulo5.html/'+width+': '+e.message);results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},error:e.message});}
    finally{await page.close();}
@@ -169,8 +169,9 @@ const results=[]; const failures=[];
    if(!fs.existsSync(path.join(ROOT,item.file))){failures.push(item.file+': archivo inexistente');continue;}
    for(const vp of [{name:'mobile-390',width:390,height:844},{name:'desktop-1366',width:1366,height:900}]){
     const page=await browser.newPage({viewport:{width:vp.width,height:vp.height},deviceScaleFactor:1});
-    const pageErrors=[],localFailures=[];
+    const pageErrors=[],localFailures=[],consoleErrors=[],consoleErrorDetails=[];
     page.on('pageerror',e=>pageErrors.push(e.message));
+    page.on('console',m=>{if(m.type()==='error'){const location=m.location();consoleErrors.push(m.text());consoleErrorDetails.push({type:m.type(),text:m.text(),url:location.url||null,lineNumber:location.lineNumber??null,columnNumber:location.columnNumber??null});}});
     page.on('requestfailed',r=>{const url=r.url(),error=r.failure()?.errorText||'failed';let decodedUrl=url;try{decodedUrl=decodeURIComponent(url)}catch{}const expectedPdfAbort=/\.pdf(?:$|[?#])/i.test(decodedUrl)&&/ERR_ABORTED/i.test(error);if(url.startsWith('http://127.0.0.1:4173/')&&!expectedPdfAbort)localFailures.push(url+': '+error);});
     let status=null;
     try{
@@ -185,7 +186,7 @@ const results=[]; const failures=[];
      if(metrics.horizontalOverflow)failures.push(item.file+'/'+vp.name+': overflow horizontal '+metrics.documentWidth+'>'+metrics.viewportWidth);
      if(pageErrors.length)failures.push(item.file+'/'+vp.name+': errores JS '+pageErrors.join(' | '));
      if(localFailures.length)failures.push(item.file+'/'+vp.name+': recursos locales fallidos '+localFailures.join(' | '));
-     results.push({module:item.file,viewport:vp,httpStatus:status,...metrics,pageErrors,localFailures});
+     results.push({module:item.file,viewport:vp,httpStatus:status,...metrics,pageErrors,localFailures,consoleErrors,consoleErrorDetails});
      await page.screenshot({path:path.join(OUTPUT,path.basename(item.file,'.html')+'-'+vp.name+'.png'),fullPage:true,animations:'disabled'});
     }catch(e){failures.push(item.file+'/'+vp.name+': '+e.message);results.push({module:item.file,viewport:vp,error:e.message,pageErrors,localFailures});}
     finally{await page.close();}

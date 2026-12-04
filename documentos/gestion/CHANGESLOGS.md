@@ -2431,3 +2431,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-CONSOLE-101.md, documentos/gestion/Plan_MAN-UX-CONSOLE-101.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-CONSOLE-101 | Se audita captura incompleta de consola: texto sin ubicación y omisión de eventos console en prueba M5. Se registra instrumentación de origen como tarea, sin cambios productivos. |
+
+
+| 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-CONSOLE-101 | Se instrumenta procedencia de errores console (tipo, texto, URL, línea y columna) en mockups, producción, M5 y presentaciones; se mantiene el registro textual y no se filtran eventos. QA pendiente. |

@@ -1639,3 +1639,9 @@
 - Respaldo exacto previo: `scripts/qa/visual-manual.cjs` blob `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`.
 - Auditoría/plan: `Auditoria_MAN-UX-CONSOLE-101.md`, `Plan_MAN-UX-CONSOLE-101.md`.
 - Próximo paso: añadir ubicación de origen sin filtrar ni suprimir errores y ejecutar CI.
+
+
+## MAN-CP-MAN-UX-CONSOLE-101 — instrumentación de origen aplicada (2026-12-04)
+- Respaldo exacto previo del harness: `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`.
+- Se conserva `consoleErrors` textual y se agrega `consoleErrorDetails` con tipo, mensaje, URL, línea y columna; cubre mockups, producción M1–M12, M5 especial y presentaciones.
+- No se filtran mensajes ni se modifica el criterio de fallos. Producción intacta. CI pendiente.

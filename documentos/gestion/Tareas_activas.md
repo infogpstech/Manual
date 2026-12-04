@@ -1425,3 +1425,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Alcance: instrumentar texto/tipo/ubicación para todos los listeners, incluido M5; conservar todos los errores y criterios actuales. Sin cambios de producción.
 - Respaldo exacto del harness: blob `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`.
 - Auditoría/plan: `Auditoria_MAN-UX-CONSOLE-101.md`, `Plan_MAN-UX-CONSOLE-101.md`.
+
+
+### MAN-UX-CONSOLE-101 — instrumentación aplicada (2026-12-04)
+- Se amplía `scripts/qa/visual-manual.cjs` para guardar, en cada evento console de tipo error, texto, tipo, URL, línea y columna de origen cuando Chromium los proporciona.
+- Se conserva `consoleErrors` como arreglo textual compatible y se añade `consoleErrorDetails`; no se filtran mensajes ni se cambia el criterio de bloqueo existente.
+- La captura se extiende al caso M5 y a las presentaciones. Respaldo exacto previo: blob `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`. QA pendiente.
