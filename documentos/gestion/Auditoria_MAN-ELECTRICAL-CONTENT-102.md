@@ -84,5 +84,16 @@
 - **Implementación:** se amplía solo M7 7.5 con el rango orientativo de 30 s–4 min para corte de bomba, posibles testigos EPC/DTC, precaución con circuitos de ignición que mantienen otros sistemas activos, contexto de vehículos pesados con cable mecánico y descripción condicionada de señales Shock/CDI y bomba EFI.
 - **Control de seguridad:** se recalca que el intervalo no es garantía, no activar cortes con el vehículo en movimiento, no universalizar métodos ni intervenir sin diagrama y autorización. No se añaden pines, colores ni instrucciones específicas de cableado.
 - **Control de duplicidad:** se conserva la explicación general de relé y se remite a M4 para su interfaz; no se repite el procedimiento de identificación de señales de M7.
-- **Respaldo exacto previo:** blob M7 `REEMPLAZAR_SHA`; ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
+- **Respaldo exacto previo:** blob M7 `c0c428d6b84a62a577a96f27d9e8724edb2183a4`; ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
 - **Estado QA:** pendiente.
+
+## QA y Code Review — lote 4 M7 (2026-12-04)
+- Commit funcional: `ec9472c3028d9d9b0b36229762d5f57f1bb31398`.
+- Nu HTML Checker run `47448731046`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings. tinycss2 0 errores; scripts de sintaxis completados.
+- Chromium responsive run `47448730906`: SUCCESS; 136 ejecuciones, 0 incidencias.
+- Navegación y teclado: 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 hallazgos críticos/serios. M7 móvil y escritorio: 0 violaciones y 0 pageErrors; 1 incomplete en cada viewport por pruebas pendientes de cuatro iframes de YouTube ya existentes, no por el contenido añadido.
+- Revisión visual de M7 a 390 px: nuevos textos legibles y sin desbordamiento.
+- Code Review manual favorable: cambios limitados al apartado 7.5; no se agregan pines ni colores y se mantienen advertencias de no universalizar métodos ni activar cortes en movimiento.
+- Comparación: respaldo `c0c428d6b84a62a577a96f27d9e8724edb2183a4` idéntico al blob M7 del HEAD previo. Respaldo temporal eliminado tras comparación y QA.
+- **Resultado:** lote 4 COMPLETADO.

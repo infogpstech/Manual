@@ -6109,3 +6109,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-ELECTRICAL-CONTENT-102 — lote 4 M7, inicio (2026-12-04)
 - Parte V bloques 60, 75, 90, 125, 129 y 132 comparados con M7 7.5. Se detectan omisiones de tiempos orientativos del corte de bomba, avisos/códigos, persistencia de sistemas tras corte de ignición y detalles condicionados de vehículos pesados/motocicletas.
 - Se amplía M7 con cautelas y referencias de seguridad, sin introducir pines, colores ni procedimientos universales. QA pendiente.
+
+### MAN-ELECTRICAL-CONTENT-102 — cierre de lote 4 M7 (2026-12-04)
+- Se completan en M7 7.5 las notas faltantes de Parte V sobre retraso del corte de bomba, avisos/códigos, persistencia de sistemas tras corte de ignición, vehículos pesados y señales Shock/CDI/EFI.
+- QA: HTML5 0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos, 0 violaciones/0 críticas-serias. M7 mantiene 1 incomplete por viewport debido a iframes YouTube preexistentes.
+- Code Review favorable; backup exacto comparado y eliminado. Lote 4 completado.

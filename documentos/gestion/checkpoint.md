@@ -1713,3 +1713,12 @@
 - Se amplía M7 7.5 con el retraso orientativo de corte de bomba (30 s–4 min), alertas/códigos posibles, persistencia de sistemas tras corte de ignición, contexto de bloqueo de arranque en vehículos pesados y señales Shock/CDI y EFI en motocicletas.
 - Se evita universalizar los métodos, se prohíbe activarlos en movimiento y se exige diagrama/autorización. No se añaden pines ni colores.
 - Respaldo exacto M7: ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`; QA pendiente.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 4 M7 (2026-12-04)
+- Commit funcional: `ec9472c3028d9d9b0b36229762d5f57f1bb31398`; HEAD previo a este commit documental: `ec9472c3028d9d9b0b36229762d5f57f1bb31398`.
+- QA HTML5 run `47448731046` SUCCESS: 154 info, 0 errores/0 warnings; CSS tinycss2 0 errores.
+- QA visual run `47448730906` SUCCESS: responsive 136/136 sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M7 móvil/escritorio 0 violaciones y 0 pageErrors; 1 incomplete por viewport debido a iframes YouTube preexistentes.
+- Code Review manual favorable; backup M7 comparado byte a byte con baseline blob `c0c428d6b84a62a577a96f27d9e8724edb2183a4` y eliminado.
+- Lote 4 COMPLETADO.
+- Próxima tarea: eliminar la duplicación de Consideraciones finales en M12 conservando una sola versión y el logotipo; después continuar auditoría de medios y paridad de los documentos restantes.

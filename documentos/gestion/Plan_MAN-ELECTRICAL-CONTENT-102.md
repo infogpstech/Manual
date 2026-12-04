@@ -85,3 +85,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Se mantienen advertencias: no activar durante la marcha, no universalizar y no intervenir sin diagrama/autorización.
 - Respaldo exacto M7: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
 - QA y Code Review pendientes.
+
+## Cierre de aceptación — lote 4 M7 (2026-12-04)
+- Comparación contra respaldo exacto: PASS; backup coincide con el blob original M7 `c0c428d6b84a62a577a96f27d9e8724edb2183a4`.
+- Nu HTML Checker 0 errores/0 warnings; tinycss2 0 errores.
+- Chromium responsive 136/136 PASS sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M7 móvil/escritorio sin violaciones ni errores de página; 1 incomplete por viewport en iframes YouTube preexistentes.
+- Code Review manual favorable; cambio limitado a M7 7.5.
+- Lote 4 aceptado y completado; respaldo temporal eliminado.
