@@ -599,3 +599,10 @@
 - Cotejo de Manual Borrador parte II, párrafos 138–148, con M5 confirmó que faltaban los efectos de un crimpeado incorrecto y la finalidad de proteger la conexión frente a humedad, vibración y corrosión.
 - M5 ahora enumera falsos contactos, sobrecalentamiento, caídas de voltaje, fallas intermitentes y desconexión por vibración; la protección se expresa sin imponer un material único.
 - Cambio respaldado por la fuente DOCX; QA pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — completar mapa de pines GV300 en M2
+- El cotejo de la tabla 2 de Manual Borrador parte I confirma que la descripción HTML de la serie GV300 omitía los pines 4 (RXD), 5 (TXD), 7 (OUT3), 12 (IN1), 15 (AD1/IN3) y 16 (AD2).
+- Se incorporan sus funciones y colores tal como aparecen en la tabla fuente, incluyendo que IN1 se marca «sin uso» en ese mapa y que AD1/IN3 depende de configuración.
+- Se añade una advertencia de que no todos los pines se utilizan y que se debe confirmar revisión/etiqueta antes de conectar; conductores no utilizados deben aislarse individualmente, conforme a los párrafos 317–319.
+- La información se limita a la serie GV300; no se extrapola a GV58LAU/GV75W. QA pendiente.

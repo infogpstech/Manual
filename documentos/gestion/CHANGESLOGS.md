@@ -2053,3 +2053,6 @@
 
 
 | 2026-12-04 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se completa la sección Remachadora con fallas de crimpeado y protección de conexiones documentadas en la parte II. |
+
+
+| 2026-12-04 | modulos/modulo2.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se completa la referencia de pines adicionales del conector GV300 con advertencias de configuración y uso seguro, cotejada con parte I. |

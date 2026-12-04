@@ -316,3 +316,10 @@ Fecha: 2026-12-03.
 - Se incorporan las consecuencias descritas en parte II: falsos contactos, sobrecalentamiento, caídas de voltaje, fallas intermitentes y desconexión por vibración.
 - Se precisa que el aislamiento de la conexión protege frente a humedad, vibración y corrosión.
 - Fuente: Manual Borrador parte II, párrafos 138–148. QA pendiente.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, mapa de pines GV300
+- Estado: omisión confirmada e integrada en M2.
+- Se completan los pines 4, 5, 7, 12, 15 y 16 conforme a la tabla 2 de parte I: RXD, TXD, OUT3, IN1 (marcado sin uso), AD1/IN3 y AD2.
+- Se incorpora nota de configuración, verificación de revisión y aislamiento individual de conductores no utilizados.
+- Pendiente: validar visualización, exactitud de colores/pines contra la etiqueta del equipo y QA automatizado.

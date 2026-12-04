@@ -101,3 +101,6 @@ M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 
 - [ ] Verificar lectura y presentación de la sección en móvil y escritorio.
 
 - [ ] M5: verificar que las precauciones de la remachadora describen las fallas por crimpeado incorrecto y la protección frente a humedad, vibración y corrosión.
+
+- [ ] M2: comprobar en la versión física del GV300 la numeración, colores y funciones de los pines 4, 5, 7, 12, 15 y 16 contra la etiqueta/ficha de la revisión instalada.
+- [ ] M2: confirmar que la nota aclara que las entradas/salidas programables no se conectan sin validar su configuración y que los cables no utilizados quedan aislados.
