@@ -2419,3 +2419,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-TEST-087.md, Plan_MAN-UX-TEST-087.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-TEST-087 | Cierre final de Nu HTML Checker: 0 errores/0 warnings en 13 páginas; 153 info, JS 3/3 y CSS 0 errores. UX013-A completada. |
+
+
+| 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoria_MAN-UX-RESP-098.md, Plan_MAN-UX-RESP-098.md, Tareas_activas.md, Auditoría.md, checkpoint.md, Plan_implementacion_UX013.md, CHANGESLOGS.md | MAN-UX-RESP-098 | Auditoría de brecha responsive: producción M1–M12 solo 390/768/1366; se registra ampliación prevista a 320/375/851/1280, sin cambios productivos. |

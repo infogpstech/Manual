@@ -1392,3 +1392,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M3: apertura p insertada, texto intacto. M11: div sobrante eliminado. M10/M11: wrappers section sin heading convertidos a div, contenido intacto.
 - QA Chromium run 47434486806: navegación 200/200, responsive 84/84 sin incidencias, axe 26 escaneos/0 violaciones/0 fatales. Pages run 47434485175 SUCCESS.
 - Las tres tareas quedan COMPLETADAS. UX013-A HTML5 formal completada; UX013 global continúa abierta por CSS formal, viewports adicionales y lector de pantalla manual.
+
+
+## MAN-UX-RESP-098 — ampliar viewports responsive (2026-12-04)
+- **Fase:** auditoría y diseño.
+- **Estado:** auditoría completada; implementación del harness pendiente.
+- Requisito: cubrir 320, 375, 851 y 1280 px además de 390/768/1366 en M1–M12 y prueba especial M5; no cambiar producción.
+- Respaldo exacto: blob `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
+- Auditoría/plan: `Auditoria_MAN-UX-RESP-098.md`, `Plan_MAN-UX-RESP-098.md`.

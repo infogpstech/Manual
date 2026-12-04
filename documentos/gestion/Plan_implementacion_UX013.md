@@ -108,3 +108,9 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 | UX013-F — regresión | En ejecución | Suites completas tras correcciones: navegación, responsive, axe, Nu HTML y Pages. Mantener repetición después de cada cambio posterior. |
 
 Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrada hasta completar B, viewports faltantes y lector de pantalla manual.
+
+
+### MAN-UX-RESP-098 — extensión de viewports pendientes
+- HEAD actual: UX013-A completada; UX013-D parcial por cobertura 390/768/1366 en páginas productivas.
+- Se prepara ampliación del harness a 320/375/851/1280 además de los anchos actuales. No se modifican páginas productivas.
+- Auditoría/plan: `Auditoria_MAN-UX-RESP-098.md`, `Plan_MAN-UX-RESP-098.md`.

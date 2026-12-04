@@ -1546,3 +1546,11 @@
 - Run `47434486639`: Nu HTML Checker 26.11.28, 0 errores/0 warnings, 153 info, artifact `15893901352`.
 - JS 3/3 PASS; CSS tinycss2 0 errores. MAN-UX-TEST-087 y UX013-A COMPLETADAS.
 - Las tareas derivadas M3/M11/semántica M10/M11 están cerradas y probadas en Chromium `47434486806` (200/200 navegación, 84/84 responsive, 0 violaciones axe).
+
+
+## MAN-CP-MAN-UX-RESP-098 — inicio (2026-12-04)
+- HEAD: `d66eaa23165eb8ecc7db31de235f5de29a177979`; rama de trabajo; main protegida.
+- UX013-A completada. Siguiente brecha UX013-D: viewport productivo 320/375/851/1280 no cubierto por el harness actual.
+- Archivo auditado `scripts/qa/visual-manual.cjs`, SHA `5255387431a2aa050a7adb75f71ff3dedec24b5e`; respaldo exacto no versionado del mismo blob.
+- Alcance: añadir anchos a prueba M5 y módulos productivos M1–M12; corregir metadatos de cobertura; conservar criterios actuales y no tocar producción.
+- Auditoría/plan: `Auditoria_MAN-UX-RESP-098.md`, `Plan_MAN-UX-RESP-098.md`.

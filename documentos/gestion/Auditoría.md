@@ -6049,3 +6049,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Nu HTML Checker 26.11.28 run 47434486639: 0 errores y 0 warnings. Se resuelven los errores de M3/M11 y las dos advertencias de M10/M11.
 - QA Chromium run 47434486806: navegación 200/200 PASS, responsive 84/84 PASS/0 incidencias, axe 26 escaneos/0 violaciones/0 fatales. Incomplete en M2/M7/M8/M10/M12 requiere revisión manual.
 - Pages run 47434485175 build/deploy SUCCESS. Code Review favorable: cambios estructurales mínimos, sin texto técnico alterado.
+
+
+### MAN-UX-RESP-098 — auditoría de viewports pendientes (2026-12-04)
+- QA actual cubre producción M1–M12 en 390/768/1366; UX013-D solicita también 320/375/851/1280.
+- M5 específico cubre 360/768/1366; mockups 360/390/768/1366; presentaciones 390/1366.
+- Se autoriza ampliar solo el harness y corregir los metadatos del reporte; no modificar producción.
