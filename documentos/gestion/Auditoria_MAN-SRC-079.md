@@ -21,3 +21,11 @@ M3 ya compara marca, modelo, color, año de fabricación, número de placa y VIN
 - No se modifican procedimientos eléctricos ni se altera la numeración propia 3.1.1–3.1.10.
 
 QA responsive/navegación/axe pendiente para el commit de implementación.
+
+
+## Cierre QA (2026-12-04)
+- QA run `47397117165`: responsive 84/84 PASS, 0 incidencias; M3 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- Navegación/teclado 161/161 PASS; sub-TOC M3 conserva 12 enlaces, IDs únicos y orden.
+- Axe: 0 violaciones y 0 críticos/serios; M3 0 incomplete en 390/1366. Incomplete global en M2/M7/M8/M10/M12.
+- Pages run `47397382305` SUCCESS.
+- MAN-SRC-079 COMPLETADA.

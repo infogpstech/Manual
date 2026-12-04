@@ -2332,3 +2332,6 @@
 
 
 | 2026-12-04 | assets/js/navigation.js, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Cierre: navegación/teclado 161/161 PASS; responsive 84/84 PASS; axe 0 violaciones; Pages SUCCESS. Foco exterior y backdrop verificados en Chromium. |
+
+
+| 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-SRC-079.md, documentos/gestion/Plan_MAN-SRC-079.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-079 | Cierre QA: resumen general de instalación diferenciado de recepción; discrepancias registradas y escaladas; responsive 84/84, navegación 161/161, axe 0 violaciones, Pages SUCCESS. |

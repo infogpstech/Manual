@@ -418,12 +418,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-079 — coherencia del flujo de recepción y verificación de identidad
-- **Estado:** implementación editorial aplicada; QA responsive/navegación/axe pendiente.
+- **Estado:** COMPLETADA. QA responsive 84/84, navegación 161/161, axe sin violaciones y Pages SUCCESS.
 - El flujo de seis pasos se clasificó como resumen general de instalación porque incluye recepción, montaje, pruebas y cierre; se renombró como «Resumen general del proceso de instalación» y se aclaró que no sustituye el protocolo detallado de recepción.
 - El acordeón se renombró «3.1. Recepción y preparación para la instalación».
 - Cotejo con PDF fuente pp. 23–32: la tabla de contenido enumera los pasos 1–6 y 8–11; el número 7 no aparece ni tiene apartado en esas páginas. No se inventa ni se inserta un paso. M3 mantiene su numeración propia y continua 3.1.1–3.1.10.
 - La identidad ya incluye marca, modelo, color, año de fabricación, placa y VIN. La discrepancia ahora exige detener la recepción, registrarla en la OT, reportarla al supervisor y no iniciar la intervención hasta confirmar los datos.
-- Respaldo exacto M3 previo en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`. La validación técnica de procedimientos eléctricos sigue separada.
+- Respaldo exacto M3 previo en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`. QA run `47397117165`: responsive 84/84 PASS, 0 incidencias; navegación 161/161 PASS; axe 0 violaciones y M3 0 incomplete. Pages run `47397382305` SUCCESS. La validación técnica de procedimientos eléctricos sigue separada.
 
 
 ### MAN-UX-SEM-080 — limpieza de contenedores vacíos

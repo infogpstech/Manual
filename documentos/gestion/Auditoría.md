@@ -5913,3 +5913,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Axe-core: 0 violaciones y 0 hallazgos críticos/serios. Incomplete restantes en M2, M7, M8, M10 y M12; M3 no tiene incomplete.
 - Pages run `47396552532` SUCCESS.
 - MAN-UX-NAV-075 COMPLETADA.
+
+
+### MAN-SRC-079 — cierre QA (2026-12-04)
+- M3: flujo general de instalación renombrado y diferenciado del protocolo de recepción; discrepancias de identidad se detienen, registran en OT y reportan al supervisor antes de iniciar.
+- QA run `47397117165`: responsive 84/84 PASS, 0 incidencias; navegación/teclado 161/161 PASS; axe 0 violaciones y 0 hallazgos críticos/serios. M3 0 incomplete a 390/1366.
+- Axe global mantiene incomplete en M2, M7, M8, M10 y M12; no afecta el resultado de M3.
+- Pages run `47397382305` SUCCESS.
+- MAN-SRC-079 COMPLETADA.

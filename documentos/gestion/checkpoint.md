@@ -1329,3 +1329,11 @@
 - QA run `47396555872`: navegación/teclado 161/161 PASS, incluyendo subenlaces M3, drawer oculto, foco, hash directo, recarga, atrás/adelante, backdrop y fetch fallido `role=status`.
 - Responsive 84/84 PASS, 0 incidencias. Axe 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12, M3 sin incomplete. Pages `47396552532` SUCCESS.
 - MAN-UX-NAV-075 COMPLETADA.
+
+
+## MAN-CP-MAN-SRC-079 — cierre (2026-12-04)
+- M3 renombra el resumen general de instalación y aclara que no sustituye la recepción detallada; acordeón «3.1. Recepción y preparación para la instalación».
+- PDF fuente pp. 23–32: secuencia 1–6 y 8–11; paso 7 no aparece. M3 mantiene numeración propia 3.1.1–3.1.10 continua.
+- Identidad incluye año y VIN; discrepancia exige detener, registrar en OT, reportar al supervisor y no iniciar hasta confirmar.
+- QA run `47397117165`: responsive 84/84 PASS, 0 incidencias; navegación 161/161 PASS; axe 0 violaciones/0 críticos/serios, M3 0 incomplete. Pages `47397382305` SUCCESS.
+- MAN-SRC-079 COMPLETADA.
