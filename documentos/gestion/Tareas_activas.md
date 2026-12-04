@@ -511,8 +511,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-094 — resolver función openSection sin uso
-- **Estado:** definición sin invocaciones encontradas.
-- En revisión de código, decidir conservar y adaptar a reduced-motion o retirar la función si no forma parte de API pública/uso externo. No priorizar como defecto de usuario reproducido.
+- **Estado:** COMPLETADA por decisión de compatibilidad.
+- Se inspeccionan index, M1–M12 y scripts productivos: no hay invocaciones internas fuera de la definición global en `main.js`.
+- Se conserva `openSection(id)` porque su disponibilidad global puede ser utilizada por consumidores externos no visibles en el repositorio; no existe evidencia suficiente para retirarla.
+- La función ya respeta `prefers-reduced-motion` y sus dos modos se validaron en MAN-UX-A11Y-093 (run `47429477778`). Sin cambios de código.
+- Auditoría: `Auditoria_MAN-UX-A11Y-094.md`; plan: `Plan_MAN-UX-A11Y-094.md`.
 
 
 ### MAN-UX-TEST-095 — smoke test de rutas completado
@@ -1253,3 +1256,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los cuatro escenarios reduce/no-preference para `navigateToHash` y `openSection` pasan. Pages run `47429475369` build/deploy SUCCESS.
 - Code Review: favorable; diff acotado al harness, sin cambios en `main.js`, `navigation.js`, CSS ni HTML productivo.
 - Respaldos no versionados del harness: `2cb393b66e6e3906e1e3182777e265014708c83c`, `1be33b9d815aed3e3599aa0932afb6f78878561e` y `35282b2de1513cbc410c02ba48a4e151d02b6924`.
+
+
+### MAN-UX-A11Y-094 — cierre de decisión (2026-12-04)
+- Se conserva la función global `openSection(id)` por compatibilidad; la falta de llamadas internas no permite descartar consumidores externos.
+- Inspección de `index.html`, M1–M12 y `main.js`, `navigation.js`, `image-layout.js`: solo se encuentra la definición en `main.js`.
+- La función ya respeta reduced-motion y los cuatro escenarios relacionados pasaron en run `47429477778`.
+- No se modifica código. Auditoría/plan: `Auditoria_MAN-UX-A11Y-094.md`, `Plan_MAN-UX-A11Y-094.md`. Estado: COMPLETADA.

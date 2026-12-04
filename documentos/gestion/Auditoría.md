@@ -5960,3 +5960,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - El harness Chromium verifica ambos puntos de entrada con `reduce` y `no-preference`; los cuatro casos confirman `auto`/ `smooth` según preferencia.
 - Run `47429477778`: navegación 191/191 PASS; responsive 84/84 PASS, 0 incidencias; axe 26 escaneos, 0 violaciones y 0 fatales. Incomplete en M2/M7/M8/M10/M12 conserva estado REVIEW, sin violaciones confirmadas.
 - Pages run `47429475369`: build/deploy SUCCESS. Code Review favorable; solo se modifica el harness. MAN-UX-A11Y-093 COMPLETADA.
+
+
+### MAN-UX-A11Y-094 — decisión sobre openSection (2026-12-04)
+- No se encontraron llamadas internas en index, M1–M12 ni scripts productivos, pero la función se declara globalmente y puede tener consumidores externos desconocidos.
+- Decisión: conservar `openSection(id)` como superficie de compatibilidad. Ya cumple `prefers-reduced-motion` y pasó sus pruebas runtime en MAN-UX-A11Y-093.
+- Sin cambios de código. MAN-UX-A11Y-094 COMPLETADA por decisión documentada.

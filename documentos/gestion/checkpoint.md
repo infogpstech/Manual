@@ -1390,3 +1390,11 @@
 - QA run `47429477778`: navegación/teclado 191/191 PASS; responsive 84 ejecuciones PASS, 0 incidencias; axe 26 escaneos, 0 violaciones/0 fatales. Incomplete en M2/M7/M8/M10/M12; estado REVIEW, sin violaciones detectadas.
 - Pages run `47429475369`: build SUCCESS y deploy SUCCESS.
 - Estado: MAN-UX-A11Y-093 COMPLETADA. Próximo pendiente: MAN-UX-A11Y-094, resolver la decisión sobre conservar `openSection` global; la decisión técnica preliminar es mantenerla por compatibilidad, a falta de registrar revisión atómica.
+
+
+## MAN-CP-MAN-UX-A11Y-094 — cierre por compatibilidad (2026-12-04)
+- Revisión de `index.html`, M1–M12, `main.js`, `navigation.js` e `image-layout.js`: no se encontraron invocaciones internas de `openSection(id)` fuera de su definición global en `main.js`.
+- Se conserva la función como superficie de compatibilidad; no se puede descartar que scripts externos o integraciones la invoquen.
+- Su comportamiento reduced-motion está validado en MAN-UX-A11Y-093, run `47429477778`: `auto` con reduce y `smooth` con no-preference para ambos puntos de entrada.
+- No se modifica código. MAN-UX-A11Y-094 COMPLETADA por decisión documentada.
+- Siguiente: continuar con el backlog priorizado y la siguiente tarea no bloqueada; no adelantar pruebas manuales de lector de pantalla sin entorno/usuario autorizado.
