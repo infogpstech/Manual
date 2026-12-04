@@ -152,3 +152,13 @@ Fecha: 2026-12-04.
 - Duplicados exactos: image26/image28 SHA `4833a141...`; image27/image29 SHA `3e069ce2...`. Confirmar si la repetición es intencional antes de retirar referencias.
 - No se eliminan ni sustituyen imágenes en esta fase. Verificar cada medio contra PDF y manual oficial JC371; no usar imágenes con advertencia como autoridad técnica para OBD2, masa, fusibles o cableado.
 - Auditoría: `Auditoria_MAN-UX-DASHCAM-AI-010.md`; plan: `Plan_MAN-UX-DASHCAM-AI-010.md`.
+
+
+
+## MAN-UX-DASHCAM-ALT-011 — corregir duplicación y alt en verificación de M12
+- **Fase:** corrección editorial/visual puntual.
+- **Estado:** auditoría, plan y respaldo completados; implementación pendiente.
+- Hallazgo: M12 tiene dos figuras consecutivas con el mismo asset `dashcam_3e069ce2677dd5c8.webp`; image27/image29 son duplicados exactos por SHA. El párrafo contiene cadena OCR «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su» que no aparece en el párrafo DOCX. El alt de image30 repite texto OCR, aunque el medio muestra la unidad JC371 y LEDs Red/Green/Blue.
+- Alcance: eliminar una referencia duplicada; corregir alt de carretera y diagrama LED; retirar solo la cadena OCR ajena al texto fuente. Sin cambios de imágenes ni instrucciones técnicas.
+- Respaldo exacto M12: blob `ee311e8ac661061c3700653f7f47529b6123284d`; blob original `ee311e8ac661061c3700653f7f47529b6123284d`.
+- Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-ALT-011.md`, `Plan_MAN-UX-DASHCAM-ALT-011.md`.

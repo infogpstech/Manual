@@ -5673,3 +5673,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M12 publica imágenes que en el DOCX llevan alt con «El contenido generado por IA puede ser incorrecto», incluidas figuras asociadas a OBD2, masa, fusibles y cámara adicional. No se toman como evidencia técnica hasta cotejar PDF/manual oficial.
 - Duplicados exactos image26/image28 y image27/image29; la segunda pareja aparece dos veces en M12. No retirar sin validar contexto.
 - Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`. Sin cambios de producción.
+
+
+
+### MAN-UX-DASHCAM-ALT-011 — corrección puntual M12
+- Respaldo M12: `ee311e8ac661061c3700653f7f47529b6123284d`; blob original `ee311e8ac661061c3700653f7f47529b6123284d`.
+- Se eliminará una figura consecutiva duplicada (image27/image29 SHA idéntico), se corregirán los alt de carretera/indicadores LED y se retirará una cadena OCR que no existe en el párrafo DOCX.
+- Sin cambios de assets ni contenido técnico. Auditoría/plan en `Auditoria_MAN-UX-DASHCAM-ALT-011.md` y `Plan_MAN-UX-DASHCAM-ALT-011.md`.

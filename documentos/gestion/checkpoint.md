@@ -956,3 +956,11 @@
 - Duplicados exactos: image26/image28 SHA `4833a141...`; image27/image29 SHA `3e069ce2...`.
 - No se modifica M12 ni assets. Próximo: cotejar cada original con PDF Dashcam y manual oficial JC371, revisar fidelidad técnica/alt y decidir conservación o exclusión.
 - Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`.
+
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-011 — inicio corrección puntual M12 (2026-12-04)
+- HEAD de inicio: `99707da43ae2cb2cffecc7de58da1be43e71fdc6`; rama `redesign/manual-ux-2026-11-30`.
+- Archivo respaldado: `modulos/modulo12.html`, blob original `ee311e8ac661061c3700653f7f47529b6123284d`; respaldo exacto blob `ee311e8ac661061c3700653f7f47529b6123284d`.
+- Se corregirá una duplicación exacta image27/image29, dos alt no descriptivos y una cadena OCR no presente en el párrafo DOCX. No se cambian imágenes ni pasos técnicos.
+- Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-ALT-011.md`, `Plan_MAN-UX-DASHCAM-ALT-011.md`.
