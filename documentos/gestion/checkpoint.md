@@ -1472,3 +1472,12 @@
 - Run `47433159699` captura JSON correctamente en `report.json`: 160 mensajes, 5 errores, 2 warnings y 153 info; exit code 1 por errores HTML.
 - CSS tinycss2: 0 errores; JS node --check: 3/3 PASS.
 - Se mejora la clasificación del resumen para separar `info/subType=warning` de mensajes informativos. Repetir CI final.
+
+
+## MAN-CP-MAN-UX-TEST-087 — cierre de validador y trazabilidad (2026-12-04)
+- Workflow `.github/workflows/qa-html5-manual.yml` integrado; run `47433424179`, artifact `html5-conformance-manual`, JSON parseado correctamente.
+- Nu HTML Checker 26.11.28: 160 mensajes; 5 errores, 2 warnings, 153 info; exit code 1 por errores HTML. Causas raíz: M3 línea 276 y M11 línea 91; warnings M10/M11 por `section` sin encabezado.
+- JS `node --check` 3/3 PASS; tinycss2 CSS 0 errores.
+- Tareas derivadas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. HTML productivo sin cambios.
+- QA Chromium autorizado run `47431552425`: navegación 200/200, responsive 84/84, axe 26 escaneos/0 violaciones/0 fatales; incomplete M2/M7/M8/M10/M12.
+- MAN-UX-TEST-087 COMPLETADA; UX013-A sigue abierta hasta resolver los defectos registrados.

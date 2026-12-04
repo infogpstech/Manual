@@ -46,3 +46,13 @@ La aceptación UX013-A sigue incompleta porque falta una comprobación formal HT
 - Se conserva el detalle completo en el JSON. Se mejora el resumen para distinguir warning de info y no imprimir los 153 mensajes informativos como si fueran hallazgos accionables.
 - CSS tinycss2: 0 errores; JS node --check: 3/3 PASS. El validator sigue exit code 1 por los 5 errores HTML documentados.
 - El rerun adicional solo ajusta clasificación del resumen; no modifica HTML productivo.
+
+
+## Cierre de MAN-UX-TEST-087 (2026-12-04)
+- Nu HTML Checker 26.11.28 ejecutado por GitHub Actions run `47433424179`; artifact `html5-conformance-manual` contiene JSON estructurado.
+- Resultado: 160 mensajes: 5 errores, 2 warnings y 153 info. Exit code 1 por errores reales; no se presenta como conformidad aprobada.
+- Errores raíz convertidos en tareas: M3 línea 276 (MAN-UX-HTML-095) y M11 línea 91 (MAN-UX-HTML-096; los otros tres mensajes son cascada). Warnings de section sin heading M10/M11 (MAN-UX-SEM-097).
+- Mensajes info: barras finales en elementos vacíos. No se corrigen masivamente.
+- JS `node --check`: 3/3 PASS. CSS tinycss2: 0 errores.
+- Runtime autorizado: run `47431552425` navegación 200/200, responsive 84/84, axe 26 escaneos/0 violaciones/0 fatales; comparación `8a13d10`→HEAD actual confirma solo documentación/workflow, sin cambios productivos.
+- Resultado: tarea 087 COMPLETADA por integración, ejecución, clasificación y creación de tareas derivadas. UX013-A permanece parcial hasta resolver 095/096/097.

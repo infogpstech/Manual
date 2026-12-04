@@ -6011,3 +6011,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Nu HTML Checker 26.11.28 detectó M3 línea 276 (p sin apertura), M11 línea 91 (div sobrante con cascada) y warnings section sin encabezado en M10/M11.
 - 153 mensajes informativos corresponden principalmente a trailing slash en elementos vacíos. JS syntax 3/3 PASS; CSS tinycss2 0 errores.
 - Tareas creadas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. El parser del informe se corrige porque Nu emite JSON por stderr; rerun pendiente.
+
+
+### MAN-UX-TEST-087 — cierre de validador HTML5 (2026-12-04)
+- Nu HTML Checker 26.11.28 ejecutado en GitHub Actions run `47433424179`; JSON estructurado archivado.
+- 5 errores, 2 warnings y 153 mensajes informativos. Se crean tareas atómicas para M3, M11 y semántica de secciones; no se corrige HTML automáticamente.
+- JS 3/3 PASS; CSS tinycss2 0 errores. QA Chromium autorizado: navegación 200/200, responsive 84/84, axe 0 violaciones/0 fatales.
+- MAN-UX-TEST-087 COMPLETADA como proceso de validación; UX013-A sigue parcial hasta cerrar tareas derivadas.

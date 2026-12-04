@@ -464,10 +464,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-TEST-087 — cerrar validación sintáctica y completar conformidad
-- **Estado:** parser HTML tolerante, CSS parser y sintaxis JS previos sin errores; validador formal HTML5 pendiente.
-- Ejecutar Nu HTML Checker en GitHub Actions para index y M1–M12; guardar JSON y registrar errores/warnings por archivo/línea.
-- Repetir node --check y tinycss2 en HEAD actual, identificándolos como pruebas sintácticas.
-- Clasificar hallazgos y crear tareas atómicas; no corregir automáticamente ni confundir parser con conformidad/runtime.
+- **Estado:** COMPLETADA como integración y ejecución de validador; aceptación HTML5 UX013 permanece parcial por hallazgos derivados.
+- Nu HTML Checker 26.11.28 run `47433424179`: 160 mensajes, 5 errores, 2 warnings y 153 info; JSON estructurado guardado como artifact.
+- JS `node --check` 3/3 PASS; CSS tinycss2 0 errores. Runtime Chromium autorizado en run `47431552425`: navegación 200/200, responsive 84/84, axe 0 violaciones/0 fatales.
+- Tareas derivadas: `MAN-UX-HTML-095`, `MAN-UX-HTML-096`, `MAN-UX-SEM-097`. No se modificó HTML productivo.
 - Auditoría/plan: `Auditoria_MAN-UX-TEST-087.md`, `Plan_MAN-UX-TEST-087.md`.
 
 
@@ -1351,3 +1351,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-TEST-087 — resumen JSON clasificado
 - Run `47433159699`: JSON capturado correctamente; 160 mensajes: 5 errores, 2 warnings y 153 info; JS 3/3 PASS; CSS tinycss2 0 errores.
 - Se ajusta la agregación del resumen para separar los warnings de los mensajes info. Rerun final pendiente.
+
+
+### MAN-UX-TEST-087 — cierre verificado (2026-12-04)
+- Estado COMPLETADA como integración/ejecución del validador y clasificación de hallazgos. UX013-A no se cierra hasta corregir 095/096 y resolver 097.
+- Run `47433424179`: 160 mensajes, 5 errores, 2 warnings, 153 info; JSON estructurado.
+- JS 3/3 PASS; CSS tinycss2 0 errores; QA Chromium run `47431552425`: navegación 200/200, responsive 84/84, axe 0 violaciones/0 fatales.

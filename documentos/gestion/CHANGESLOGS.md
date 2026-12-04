@@ -2389,3 +2389,6 @@
 
 
 | 2026-12-04 | .github/workflows/qa-html5-manual.yml, documentos/gestion/Auditoria_MAN-UX-TEST-087.md, documentos/gestion/Plan_MAN-UX-TEST-087.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TEST-087 | Rerun confirma JSON 160 mensajes (5 errores, 2 warnings, 153 info), JS 3/3 y CSS 0 errores; se mejora clasificación por subtipo para resumen final. |
+
+
+| 2026-12-04 | .github/workflows/qa-html5-manual.yml, documentos/gestion/Auditoria_MAN-UX-TEST-087.md, documentos/gestion/Plan_MAN-UX-TEST-087.md, documentos/gestion/Plan_implementacion_UX013.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TEST-087 | Cierre: Nu HTML Checker 26.11.28 genera JSON estructurado; 5 errores, 2 warnings, 153 info; JS 3/3 y CSS 0 errores. Tareas M3/M11/semántica registradas; UX013-A permanece parcial. |

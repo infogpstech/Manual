@@ -40,3 +40,10 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Run `47433159699` captura JSON correctamente; 5 errores, 2 warnings, 153 info.
 - Se ajusta el contador para separar `info/subType=warning` de mensajes informativos y generar resumen por archivo/severidad.
 - Repetir workflow para validar el resumen final.
+
+
+## Cierre de ejecución (2026-12-04)
+- Nu HTML Checker 26.11.28 integrado y ejecutado en GitHub Actions; reporte JSON estructurado generado.
+- 5 errores (dos causas raíz), 2 warnings y 153 info clasificados; tasks 095, 096 y 097 creadas para corrección/decisión semántica.
+- JS 3/3 sin errores; tinycss2 CSS 0 errores. QA runtime Chromium previo sigue vigente porque comparación hasta HEAD actual solo muestra documentación y workflow.
+- MAN-UX-TEST-087 COMPLETADA como tarea de obtención/ejecución del validador. La aceptación HTML5 de UX013 no está completada.

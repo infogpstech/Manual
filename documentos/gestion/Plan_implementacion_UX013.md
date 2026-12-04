@@ -87,3 +87,10 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 - Errores raíz: M3 línea 276 cierre `</p>` sin apertura; M11 línea 91 cierre `</div>` extra que provoca errores en cascada. Warnings: section sin encabezado M10 línea 28 y M11 línea 22.
 - JS `node --check`: 3/3 PASS. CSS tinycss2: 0 errores.
 - Hallazgos convertidos en tareas atómicas MAN-UX-HTML-095/096 y MAN-UX-SEM-097. No se modifica contenido productivo.
+
+
+### Resultado formal HTML5 y descomposición de hallazgos — 2026-12-04
+- Nu HTML Checker 26.11.28 run `47433424179`: 160 mensajes, 5 errores, 2 warnings, 153 info; JSON estructurado conservado como artifact. El exit code 1 se mantiene por errores HTML.
+- Errores raíz: M3 línea 276 (p sin apertura) y M11 línea 91 (div sobrante con tres errores en cascada). Warnings: section sin heading en M10/M11.
+- Tareas atómicas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. No se alteró HTML en la fase de validación.
+- JS node --check 3/3 PASS; CSS tinycss2 0 errores. UX013-A sigue parcial hasta resolver hallazgos y repetir validador.
