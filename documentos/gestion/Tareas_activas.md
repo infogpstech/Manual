@@ -1028,3 +1028,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M2 §2.3.3–2.3.6 ya contiene periféricos; M4 §4.5 ya incorpora el resumen; M8 conserva triage sin procedimientos genéricos de fusibles.
 - Se retienen pines sin OEM exacto, etiqueta con identificador visible, imágenes con aviso de posible generación IA y recursos sin licencia/procedencia confirmadas.
 - Auditoría/plan: `Auditoria_MAN-UX-PARTVII-IMG-008.md` y `Plan_MAN-UX-PARTVII-IMG-008.md`. Continúa la matriz global de siete partes.
+
+
+### MAN-UX-PARTV-QR-011 — QA de los cuatro embeds M7
+- Se identificó que la suite visual no valida carga/HTTP de iframes externos de YouTube. M7 contiene cuatro embeds en líneas 230, 419, 425 y 441.
+- Se añadirá comprobación Playwright de cantidad, IDs, host, títulos, respuesta y carga de frame; no afirmar reproducción real solo por HTTP 200.
+- Auditoría/plan en `Auditoria_MAN-UX-PARTV-QR-011.md` y `Plan_MAN-UX-PARTV-QR-011.md`; respaldo del script en blob `fe4bfd7cab6bc59c742cbb497139302d498be0c6`.

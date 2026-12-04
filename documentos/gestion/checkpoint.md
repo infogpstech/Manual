@@ -851,3 +851,11 @@
 - M2 §2.3.3–2.3.6 ya contiene el contexto de periféricos; M4 §4.5 cubre el resumen de cinco periféricos; M8 mantiene triage sin procedimiento de fusibles. No se identificó inserción justificada.
 - Se retienen medios sin licencia/procedencia, pines sin OEM exacto, etiqueta con identificador visible y recursos con aviso de posible generación IA. No se modifican HTML/assets.
 - Plan: `Plan_MAN-UX-PARTVII-IMG-008.md`. Siguiente: continuar matriz global de las siete partes; Beta manual/lector de pantalla continúa pendiente.
+
+
+## MAN-CP-MAN-UX-PARTV-QR-011 — inicio de QA runtime de videos (2026-12-04)
+- HEAD auditado: `3e2e1e9d97b29d738ff25ca66e5bb380b8f3f3e6`; rama `redesign/manual-ux-2026-11-30`.
+- M7 contiene cuatro iframes YouTube Privacy Enhanced Mode: `qtF-RcteLsk`, `gukqmK_ywoU`, `Cn7qpCiL9WU`, `IfSSr1jprfs`.
+- La suite visual cubre M1–M12, pero no valida respuesta HTTP/carga de frames externos; se añadirá prueba específica sin alterar URLs ni producción.
+- Respaldo exacto de `scripts/qa/visual-manual.cjs`: blob `fe4bfd7cab6bc59c742cbb497139302d498be0c6`; SHA `fe4bfd7cab6bc59c742cbb497139302d498be0c6`.
+- Auditoría/plan: `Auditoria_MAN-UX-PARTV-QR-011.md`, `Plan_MAN-UX-PARTV-QR-011.md`.

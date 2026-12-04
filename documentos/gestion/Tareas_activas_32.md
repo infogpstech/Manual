@@ -57,3 +57,12 @@ Fecha: 2026-12-04.
 - **Resultado:** 23/23 inspeccionadas; 0 publicadas; sin cambios HTML/assets.
 - Auditoría: `Auditoria_MAN-UX-PARTVII-IMG-008.md`; plan: `Plan_MAN-UX-PARTVII-IMG-008.md`.
 - Próximo: continuar cotejo global con las fuentes y módulos restantes; no declarar completada la cobertura de las siete partes.
+
+
+## MAN-UX-PARTV-QR-011 — validar embeds de videos en M7
+- **Estado:** auditoría/plan completados; prueba automatizada pendiente.
+- M7 contiene cuatro embeds `youtube-nocookie.com` en líneas 230, 419, 425 y 441: Sleep Mode, bomba tradicional, bomba tipo ignición y motocicletas.
+- La suite visual actual no valida respuestas HTTP ni carga de frames externos; axe reporta iframe externo como `frame-tested` incomplete. No equivale a fallo del contenido.
+- Se añadirá prueba Playwright para cantidad, IDs, host, títulos, HTTP y carga de frame. HTTP 200/frame cargado no se presentará como reproducción real.
+- Respaldo exacto del script: blob `fe4bfd7cab6bc59c742cbb497139302d498be0c6`; SHA original `fe4bfd7cab6bc59c742cbb497139302d498be0c6`.
+- Auditoría: `Auditoria_MAN-UX-PARTV-QR-011.md`; plan: `Plan_MAN-UX-PARTV-QR-011.md`.
