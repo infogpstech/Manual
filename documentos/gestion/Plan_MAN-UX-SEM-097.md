@@ -13,3 +13,8 @@
 - Diff limitado a cuatro sustituciones.
 - Nu HTML Checker confirma desaparición de ambos warnings.
 - Comparar estilos, estructura y contenido; repetir QA Chromium.
+
+
+## Revalidación (2026-12-04)
+- Se verifica HEAD tras MAN-UX-HTML-096. M10 sin cambios; M11 incluye el cierre div sobrante ya retirado.
+- Respaldo M11 para esta subfase: `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`. Se mantiene la modificación exclusiva de las etiquetas section/div.

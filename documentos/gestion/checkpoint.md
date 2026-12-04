@@ -1508,3 +1508,9 @@
 - Respaldo exacto: `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
 - Eliminado solo el `</div>` no emparejado antes de `</main>`. QA Nu y Chromium pendiente.
 - Siguiente: ejecutar suite y después MAN-UX-SEM-097.
+
+
+## MAN-CP-MAN-UX-SEM-097 — revalidación previa (2026-12-04)
+- HEAD: `79d8df177914e301dce1c0906bfe507494276831`. M10 blob `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 actual tras cierre estructural con respaldo `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
+- Ambos conservan un único wrapper introductorio section/text-block sin heading. Cambio autorizado: section→div y cierre correspondiente, sin modificar hijos.
+- QA Nu de MAN-UX-HTML-096 pendiente de revisión; MAN-UX-SEM-097 se ejecuta en rama de trabajo.

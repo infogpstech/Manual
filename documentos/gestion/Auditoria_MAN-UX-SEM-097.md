@@ -22,3 +22,9 @@ En cada módulo, cambiar solo la etiqueta de apertura `section` por `div` y su c
 - Los dos warnings desaparecen en Nu.
 - No se crean headings ni warnings nuevos.
 - CSS, JS y contenido técnico permanecen intactos.
+
+
+## Revalidación y respaldo antes de implementación (2026-12-04)
+- HEAD actual: `79d8df177914e301dce1c0906bfe507494276831`; M10 mantiene blob `b8ab67a707390d746a98ff8184701ea6b9f08b11` (una sección); M11 incorpora ya la corrección MAN-UX-HTML-096 y contiene una sección introductoria.
+- Respaldo exacto actualizado de M11 previo a la sustitución semántica: `300bc8921f66a7a0ceb6c0bb32c954e1bd7780c0`.
+- El alcance sigue limitado a cambiar el wrapper introductorio section/text-block por div/text-block en cada módulo; se conserva texto y contenido interno.
