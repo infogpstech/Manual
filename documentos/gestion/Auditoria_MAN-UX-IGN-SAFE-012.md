@@ -32,3 +32,13 @@ El HTML modifica el estado del vehículo y el resultado esperado respecto de la 
 3. Alinear el texto con las condiciones de detención de §7.5.
 4. IDs únicos, HTML balanceado y comparación exacta contra el respaldo; diff limitado al párrafo objetivo.
 5. QA Chromium responsive, navegación/teclado y axe-core; Pages build.
+
+
+## Resultado de corrección y QA — 2026-12-04
+- Commit funcional: `832edeab89d2b82f771c017c545e39cb31ce4016`; solo cambia `modulos/modulo7.html` (+2/-2 líneas).
+- Se elimina la prueba de corte del conductor sospechoso y se sustituye por consulta del diagrama/documentación OEM de la configuración exacta, métodos de medición no invasivos autorizados y detención/escalamiento.
+- Comparación del diff: un único párrafo; 9 IDs únicos, un `main` de apertura/cierre y etiquetas balanceadas (144/144); no queda la frase «prueba de corte» ni «corte el cable sospechoso».
+- QA run `47349228619` SUCCESS: responsive 84 ejecuciones PASS, 0 incidencias; navegación/teclado SUCCESS; axe-core SUCCESS con 0 violaciones y 0 hallazgos críticos/serios.
+- M7 conserva 1 nodo `incomplete` en axe en 390/1366 por iframe externo; el informe global queda REVIEW. No atribuirlo a esta corrección ni afirmar accesibilidad global cerrada.
+- Pages build/deployment `47349227199` SUCCESS.
+- Revisión estática del diff: solo el párrafo auditado cambia; el resto de M7 permanece idéntico al respaldo. MAN-UX-IGN-SAFE-012 queda completada. MAN-UX-CUT-METHODS-005 sigue abierta para otros procedimientos específicos pendientes de OEM/aprobación.

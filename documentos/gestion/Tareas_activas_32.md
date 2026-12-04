@@ -97,3 +97,10 @@ Fecha: 2026-12-04.
 - Se sustituirá solo ese párrafo por una verificación documental/no invasiva autorizada para modelo y configuración exactos, con detención y escalamiento si no se confirma. Sin colores, pines ni pasos de cableado.
 - Respaldo exacto de M7: blob `4a3abcb81295cce9766b35cacae744a30a800c8d`; SHA original `4a3abcb81295cce9766b35cacae744a30a800c8d`.
 - Auditoría: `Auditoria_MAN-UX-IGN-SAFE-012.md`; plan: `Plan_MAN-UX-IGN-SAFE-012.md`.
+
+
+### Cierre MAN-UX-IGN-SAFE-012 — prueba de corte de ignición
+- **Estado:** COMPLETADA.
+- Se retiró de M7 §7.2.3 la prueba invasiva de cortar un conductor como método de identificación; se exige documentación OEM exacta, métodos no invasivos autorizados y escalamiento.
+- QA `47349228619` SUCCESS: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos-serios; M7 tiene 1 incomplete por iframe externo. Pages `47349227199` SUCCESS.
+- MAN-UX-CUT-METHODS-005 permanece parcialmente abierta por procedimientos detallados no validados.

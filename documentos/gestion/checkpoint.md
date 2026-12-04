@@ -892,3 +892,12 @@
 - Contradice los límites seguros de M7 §7.5. Se retirará solo la prueba de corte, sustituyéndola por verificación documental/no invasiva OEM y detención/escalamiento.
 - Respaldo M7: blob `4a3abcb81295cce9766b35cacae744a30a800c8d`; SHA `4a3abcb81295cce9766b35cacae744a30a800c8d`.
 - Auditoría/plan: `Auditoria_MAN-UX-IGN-SAFE-012.md`, `Plan_MAN-UX-IGN-SAFE-012.md`.
+
+
+## MAN-CP-MAN-UX-IGN-SAFE-012 — cierre de corrección M7 (2026-12-04)
+- Commit funcional `832edeab89d2b82f771c017c545e39cb31ce4016`; solo cambia el párrafo de M7 §7.2.3 (+2/-2 líneas).
+- Se elimina la prueba de corte genérica y se sustituye por validación documental OEM para vehículo exacto, métodos no invasivos autorizados y detención/escalamiento.
+- Diff revisado: 9 IDs únicos, un main balanceado, 144 tags de apertura/cierre balanceados; sin texto de prueba de corte.
+- Run `47349228619` SUCCESS: responsive 84 ejecuciones/0 incidencias, navegación SUCCESS, axe 0 violaciones/0 críticos-serios. M7 mantiene 1 incomplete por iframe externo; global REVIEW.
+- Pages `47349227199` SUCCESS.
+- MAN-UX-IGN-SAFE-012 cerrada; MAN-UX-CUT-METHODS-005 sigue abierta para contenido OEM específico pendiente.

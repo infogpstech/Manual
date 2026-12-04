@@ -1065,3 +1065,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se sustituirá solo ese párrafo por una verificación documental/no invasiva autorizada para modelo y configuración exactos, con detención y escalamiento si no se confirma. Sin colores, pines ni pasos de cableado.
 - Respaldo exacto de M7: blob `4a3abcb81295cce9766b35cacae744a30a800c8d`; SHA original `4a3abcb81295cce9766b35cacae744a30a800c8d`.
 - Auditoría: `Auditoria_MAN-UX-IGN-SAFE-012.md`; plan: `Plan_MAN-UX-IGN-SAFE-012.md`.
+
+
+### Cierre MAN-UX-IGN-SAFE-012 — retirar prueba de corte genérica en M7
+- **Estado:** COMPLETADA.
+- M7 §7.2.3 ya no recomienda cortar un conductor para identificar ignición; exige documentación OEM de modelo/configuración exactos, medición no invasiva autorizada y detención/escalamiento.
+- Diff limitado al párrafo (+2/-2); 9 IDs únicos y HTML balanceado.
+- Run `47349228619` SUCCESS: responsive 84/84, 0 incidencias; navegación SUCCESS; axe 0 violaciones y 0 críticos/serios. M7 conserva 1 incomplete por iframe externo; accesibilidad global REVIEW.
+- Pages `47349227199` SUCCESS. MAN-UX-CUT-METHODS-005 sigue abierta para procedimientos restantes sujetos a OEM.

@@ -10,3 +10,9 @@ HEAD auditado: `b247a8d5a89d1bf99cf2d1e2d16d937b083487d1`
 4. Comparar el diff con el blob de respaldo; verificar que el resto del contenido no cambia.
 5. Ejecutar QA Chromium responsive, navegación/teclado, axe-core y Pages.
 6. Registrar el resultado y el checkpoint. No cerrar la tarea global de métodos de apagado: los procedimientos OEM específicos siguen bloqueados.
+
+
+## Cierre
+- Corrección aplicada solo al párrafo de M7 §7.2.3; diff +2/-2 líneas.
+- QA `47349228619` SUCCESS: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos-serios; M7 mantiene 1 incomplete por iframe externo.
+- Pages `47349227199` SUCCESS. No se afirma reproducción ni accesibilidad global completa.
