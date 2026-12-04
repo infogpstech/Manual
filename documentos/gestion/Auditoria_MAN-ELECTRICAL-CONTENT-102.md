@@ -63,5 +63,15 @@
 - **Implementación:** se incorpora la función de apertura asociada al conductor amarillo con una advertencia explícita de que presencia, pin y polaridad dependen de la variante y del vehículo. Se remite al procedimiento M7 7.2.2 para identificación y comprobación.
 - **Control de seguridad:** no se añade un número de pin no indicado en la fuente ni se universaliza el color; se exige diagrama específico.
 - **Medios fuente:** las fotografías de arnés GV58LAU/GV300 y el diagrama de conexiones se verificaron visualmente. M4 ya contiene una imagen genérica de arnés; la incorporación de imágenes específicas y la validación de su correspondencia quedan en la auditoría de medios, sin duplicar fotografías.
-- **Respaldo exacto previo:** blob M4 `4d6971a4123bd2a463583240fff05c3fe37da700` (baseline del módulo en el artefacto auditado); se guardará copia exacta en el respaldo temporal.
+- **Respaldo exacto previo:** blob M4 `5a2b3d2fa29c34984ec0b43575afa1af66d344c5` (baseline del módulo en el artefacto auditado); se guardará copia exacta en el respaldo temporal.
 - **Estado QA:** pendiente.
+
+## QA y Code Review — lote 3 M4 (2026-12-04)
+- Commit funcional: `269b8099038902c4b8d61849cf5b870e962af007`.
+- Nu HTML Checker run `47447637098`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings. JavaScript 3/3; tinycss2 0 errores.
+- Chromium responsive run `47447637794`: SUCCESS; 136 ejecuciones, 0 incidencias.
+- Navegación y teclado: 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 hallazgos críticos/serios. M4 a 390 y 1366 px: 0 violaciones, 0 incomplete y 0 errores de página.
+- Code Review manual favorable: cambio limitado al apartado Unidades GV300 de M4; no se añaden pines no documentados ni se universaliza la señal amarilla.
+- Comparación: respaldo `5a2b3d2fa29c34984ec0b43575afa1af66d344c5` idéntico al blob M4 del HEAD previo. Respaldo temporal eliminado tras comparación y QA.
+- **Resultado:** lote 3 COMPLETADO. La incorporación de fotografías específicas del arnés sigue pendiente de auditoría de medios y de correspondencia con assets existentes.

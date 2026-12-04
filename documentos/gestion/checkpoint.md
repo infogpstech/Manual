@@ -1697,3 +1697,12 @@
 - Fotografías de arnés GV58LAU/GV300 verificadas en los medios fuente; su incorporación queda pendiente de auditoría de duplicidad.
 - Respaldo M4 temporal: `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo4.html.bak`.
 - Estado: implementación registrada en este commit; QA y Code Review pendientes.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 3 M4 (2026-12-04)
+- Commit funcional: `269b8099038902c4b8d61849cf5b870e962af007`; HEAD previo a este commit documental: `269b8099038902c4b8d61849cf5b870e962af007`.
+- QA HTML5 run `47447637098` SUCCESS: 154 info, 0 errores/0 warnings; JS 3/3 y CSS tinycss2 0 errores.
+- QA visual run `47447637794` SUCCESS: responsive 136/136 sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M4 390/1366 sin incomplete ni pageErrors.
+- Code Review manual favorable; backup M4 comparado byte a byte con baseline blob `5a2b3d2fa29c34984ec0b43575afa1af66d344c5` y eliminado.
+- Lote 3 COMPLETADO. La salida amarilla de apertura GV300 se documenta como función de referencia condicionada por variante; no se inventa pin ni polaridad.
+- Próxima tarea: migrar detalles faltantes de Parte V a M7 sobre tiempos/advertencias del corte de bomba, particularidades del corte de ignición y condiciones para motocicletas/vehículos pesados. Continuar auditoría de medios para no duplicar figuras.

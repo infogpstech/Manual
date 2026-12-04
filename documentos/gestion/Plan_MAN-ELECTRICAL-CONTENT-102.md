@@ -69,3 +69,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Queda pendiente decidir incorporación de los medios específicos GV58LAU/GV300 tras la auditoría visual de assets; no duplicar la imagen genérica existente.
 - Respaldo exacto M4: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo4.html.bak`.
 - QA y Code Review pendientes.
+
+## Cierre de aceptación — lote 3 M4 (2026-12-04)
+- Comparación contra respaldo exacto: PASS; backup coincide con el blob original M4 `5a2b3d2fa29c34984ec0b43575afa1af66d344c5`.
+- Nu HTML Checker 0 errores/0 warnings; JS 3/3; CSS tinycss2 0 errores.
+- Chromium responsive 136/136 PASS sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M4 390/1366 sin incomplete ni errores de página.
+- Code Review manual favorable; solo se amplió el listado de funciones del arnés GV300.
+- Lote 3 aceptado y completado; respaldo temporal eliminado.

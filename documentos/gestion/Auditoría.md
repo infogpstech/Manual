@@ -6100,3 +6100,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-ELECTRICAL-CONTENT-102 — lote 3 M4, inicio (2026-12-04)
 - Parte III / PDF p. 40 muestra en el esquema GV300 una salida amarilla para apertura de seguros, no listada en M4. Se incorpora su función con advertencia de variación por modelo y sin inventar número de pin; se remite a M7 7.2.2.
 - Las fotografías específicas del arnés GV58LAU/GV300 quedan pendientes de cotejo con los assets actuales para evitar duplicaciones.
+
+### MAN-ELECTRICAL-CONTENT-102 — cierre de lote 3 M4 (2026-12-04)
+- Se incorpora al apartado Unidades GV300 la salida amarilla de apertura de seguros que aparece en Parte III/PDF p. 40, sin fijar pin ni polaridad no confirmados.
+- QA: HTML5 0 errores/0 warnings; JS 3/3; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos, 0 violaciones y 0 críticos/serios. M4 390/1366 sin incomplete ni errores.
+- Code Review manual favorable; backup exacto comparado y eliminado. Lote 3 completado; pendiente migración de M7 y auditoría de imágenes específicas.
