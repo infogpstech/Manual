@@ -31,3 +31,9 @@ Se sustituye únicamente el `src` por el diagrama existente `../assets/images/im
 - M11 §11.2 ahora utiliza el diagrama existente `imagen st907_referencia_arnes2.png` en lugar de la fotografía de la unidad.
 - Alt actualizado a «Diagrama del arnés ST-907 con referencias de pin y color.» y pie a «Diagrama de conexiones del arnés ST-907».
 - La tabla de pines y el texto técnico permanecen intactos. QA pendiente.
+
+
+## Ajuste de presentación detectado en QA visual
+- La primera ejecución midió el diagrama a solo 86 px de ancho en viewport 390 porque estaba como hijo flex de `.warning-box`.
+- Se reubica la figura como elemento independiente inmediatamente después del cuadro de advertencia, conservando orden, alt, pie, ruta y bytes del asset. Se busca que aproveche el ancho disponible.
+- Nueva comparación y QA requeridos.

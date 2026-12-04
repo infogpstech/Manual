@@ -15,3 +15,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 ## Implementación
 - Completada: M11 §11.2 referencia el diagrama existente del arnés, con alt y pie descriptivos. No se añadieron ni modificaron archivos de imagen.
 - Pendiente: Code Review final y QA responsive/navegación/axe.
+
+
+## Ajuste responsive
+- El QA visual detectó que la imagen se reducía a 86 px de ancho al estar dentro del contenedor flex de advertencia.
+- La figura se mueve fuera del `.warning-box` y queda inmediatamente debajo, dentro del mismo bloque de contenido. No se altera la tabla ni el texto.
+- Volver a validar los cuatro viewports.

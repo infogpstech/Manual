@@ -1078,3 +1078,9 @@
 - M12: se actualizaron exclusivamente los alt de image9, image13, image14, image15 e image23 con descripciones visuales específicas.
 - image30 no se modificó; se conservaron src, bytes de assets, texto técnico, orden, posición, estilos y estructura.
 - Comparación inversa, Code Review y QA responsive/navegación/axe pendientes.
+
+
+## MAN-CP-MAN-UX-ST907-IMG-014 — ajuste de presentación tras QA (2026-12-04)
+- El QA responsive inicial mostró el diagrama a 86 px de ancho en móvil porque era hijo flex del cuadro de advertencia.
+- Se movió la figura fuera de `.warning-box`, inmediatamente después del cuadro, para permitir el ancho disponible.
+- Se conservan src, alt, pie, bytes del asset, texto y tabla. Nuevo QA pendiente.
