@@ -1052,3 +1052,10 @@
 - M11: arnés ST-907 identificado como específico del modelo; formulario de orden correctamente contextualizado.
 - M12: formulario de orden conservado en su sección; corrección de alt de ilustración de carretera y QA de MAN-UX-DASHCAM-AI-010 completados.
 - Siguiente: cerrar cotejo de los medios únicos restantes y validar procedencia/variante del arnés ST-907 y figuras técnicas JC371.
+
+
+## MAN-CP-MAN-UX-ST907-IMG-014 — auditoría y plan (2026-12-04)
+- Rama `redesign/manual-ux-2026-11-30`; M11 respaldo blob `582d4efd6328fbd3798a626bc1bced54266d6ec9`.
+- DOCX `GPS Tracker ST.docx`, image2.jpeg, 500×500, SHA-256 `a90f2e57436920630ca3b0ddd428b21c1d7c8cd6ebc11bc5428485c14a2f7934`, representa unidad ST-907 y arnés.
+- La figura M11 actual no coincide con su alt/pie; planificado sustituir solo el src por una copia íntegra del medio DOCX.
+- Implementación y QA pendientes.

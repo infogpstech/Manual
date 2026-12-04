@@ -2196,3 +2196,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-GLOBAL-IMG-009 | Se actualiza el cotejo de formularios de ejemplo M11/M12 y se elimina el estado de bloqueo editorial; continúa la verificación de correspondencia visual, procedencia y exactitud técnica de los medios. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-ST907-IMG-014.md, documentos/gestion/Plan_MAN-UX-ST907-IMG-014.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-IMG-014 | Se identifica discrepancia entre la figura publicada y su descripción en M11 §11.2; la imagen original DOCX muestra unidad y arnés. Se planifica corregir solo la referencia visual. |

@@ -35,3 +35,12 @@ Fecha: 2026-12-04.
 - **QA:** run `47361529170` SUCCESS; responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones/0 hallazgos fatales; estado REVIEW por 7 escaneos con comprobaciones incomplete no confirmadas (M2, M7, M8, M10 y M12).
 - **Code Review:** favorable; diff productivo limitado al atributo alt.
 - **Pendiente:** validación técnica/procedencia OEM de seis figuras; prueba manual de lector de pantalla en Beta.
+
+
+## MAN-UX-ST907-IMG-014 — corregir correspondencia de imagen del arnés M11
+- **Fase:** corrección visual/editorial puntual.
+- **Estado:** auditoría y plan completados; implementación pendiente.
+- **Hallazgo:** la figura actual de la sección 11.2 muestra la unidad ST-907, pero su alt y pie describen unidad y arnés. El medio DOCX `image2.jpeg` (500×500) muestra ambos elementos y coincide con el contexto.
+- **Alcance:** añadir `assets/images/st907_unidad_arnes.jpeg` desde el medio original DOCX y cambiar solo el `src` de la figura de M11. No modificar texto, tabla de pines, alt, pie ni posición.
+- **Respaldo M11:** blob `582d4efd6328fbd3798a626bc1bced54266d6ec9`.
+- **Auditoría:** `Auditoria_MAN-UX-ST907-IMG-014.md`; **Plan:** `Plan_MAN-UX-ST907-IMG-014.md`.
