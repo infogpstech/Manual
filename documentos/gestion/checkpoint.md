@@ -1427,3 +1427,9 @@
 - Auditoría estática: M6 7/7, M7 5/5, M10 5/5 acordeones/paneles con ID y adyacencia conservada.
 - `main.js` establece `aria-controls` y sincroniza `aria-expanded`; falta prueba runtime de los 17 pares y transiciones.
 - Alcance: solo harness Playwright, sin cambios productivos. Auditoría/plan: `Auditoria_MAN-UX-SEM-082.md`, `Plan_MAN-UX-SEM-082.md`.
+
+
+## MAN-CP-MAN-UX-SEM-082 — implementación de prueba runtime (2026-12-04)
+- Respaldo exacto del harness previo: `3e8a9f46013460b669b8c819b75c7e195d293519`.
+- Se añade prueba de 17 acordeones: M6 7, M7 5, M10 5; verifica tipo, adyacencia, IDs únicos, `aria-controls`, `aria-expanded` y restauración del estado.
+- Solo se modifica harness. Code Review y QA pendiente; producción intacta.

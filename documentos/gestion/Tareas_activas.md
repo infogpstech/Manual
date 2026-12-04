@@ -1293,3 +1293,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - `main.js` asigna `aria-controls` desde el ID del panel y sincroniza `aria-expanded` al alternar; falta verificar los 17 pares en DOM real.
 - Alcance: solo `scripts/qa/navigation-manual.cjs`; validar type=button, IDs únicos, aria-controls, apertura/cierre y restauración de estado inicial.
 - Auditoría: `Auditoria_MAN-UX-SEM-082.md`; plan: `Plan_MAN-UX-SEM-082.md`. Sin cambios productivos.
+
+
+### MAN-UX-SEM-082 — cobertura runtime añadida (2026-12-04)
+- Se amplía solo `scripts/qa/navigation-manual.cjs` para recorrer 17 acordeones de M6/M7/M10, validar `type=button`, panel adyacente, ID único, `aria-controls`, `aria-expanded` y transiciones abrir/cerrar/restaurar.
+- Respaldo exacto no versionado: blob `3e8a9f46013460b669b8c819b75c7e195d293519`. QA Chromium pendiente.

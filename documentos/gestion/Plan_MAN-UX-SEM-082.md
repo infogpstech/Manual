@@ -18,3 +18,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 ## Fase 3 — Revisión y cierre
 - Comparar diff, ejecutar navegación, responsive y axe-core.
 - Actualizar tarea, auditoría, checkpoint y changelog con resultados.
+
+
+## Implementación Playwright (2026-12-04)
+- Añadido un caso por módulo M6/M7/M10, con 7/5/5 acordeones esperados.
+- Cada acordeón se activa y vuelve a su estado original; se verifican 17 relaciones y estados ARIA.
+- Respaldo: blob `3e8a9f46013460b669b8c819b75c7e195d293519`. Comparación y QA pendientes.

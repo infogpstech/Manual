@@ -27,3 +27,9 @@ Añadir al harness Playwright una prueba runtime para los 17 acordeones de M6/M7
 - Alternar cada acordeón y restaurar su estado inicial.
 
 Sin cambios productivos.
+
+
+## Implementación del test runtime (2026-12-04)
+- Respaldo exacto no versionado del harness: blob `3e8a9f46013460b669b8c819b75c7e195d293519`.
+- Se añade recorrido Chromium de M6/M7/M10 (17 acordeones): tipo de botón, panel adyacente, ID no vacío/único, `aria-controls`, `aria-expanded` inicial y transiciones abrir/cerrar/restaurar.
+- No se modifica código productivo. Code Review y QA completo pendientes.

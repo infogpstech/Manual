@@ -231,6 +231,40 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await failurePage.close();
 
 
+
+  const ariaPage=await browser.newPage({viewport:{width:1366,height:900}});
+  for(const moduleNumber of [6,7,10]){
+   const response=await ariaPage.goto('http://127.0.0.1:4173/modulos/modulo'+moduleNumber+'.html',{waitUntil:'networkidle',timeout:60000});
+   const ariaResult=await ariaPage.evaluate(()=>{
+    const buttons=Array.from(document.querySelectorAll('.accordion'));
+    const ids=new Set();
+    const issues=[];
+    for(const [index,button] of buttons.entries()){
+     const panel=button.nextElementSibling;
+     const id=panel?.id||'';
+     const expanded=button.getAttribute('aria-expanded');
+     const wasOpen=expanded==='true';
+     if(button.type!=='button')issues.push('botón '+(index+1)+' type='+button.type);
+     if(!panel||!panel.classList.contains('panel'))issues.push('panel adyacente ausente '+(index+1));
+     if(!id)issues.push('panel sin ID '+(index+1));
+     if(id&&ids.has(id))issues.push('ID duplicado '+id);
+     if(id)ids.add(id);
+     if(button.getAttribute('aria-controls')!==id)issues.push('aria-controls incorrecto '+(index+1));
+     if(expanded!==String(button.classList.contains('active')))issues.push('aria-expanded inicial desincronizado '+(index+1));
+     if(!panel)continue;
+     button.click();
+     const opened=button.getAttribute('aria-expanded')==='true'&&button.classList.contains('active')&&panel.style.display==='block';
+     if(!opened)issues.push('no abre correctamente '+(index+1));
+     button.click();
+     const restored=button.getAttribute('aria-expanded')===String(wasOpen)&&button.classList.contains('active')===wasOpen&&(wasOpen?panel.style.display==='block':panel.style.display==='none');
+     if(!restored)issues.push('no restaura estado '+(index+1));
+    }
+    return {count:buttons.length,uniqueIds:ids.size,issues};
+   });
+   const expectedCount=moduleNumber===6?7:5;
+   record('M'+moduleNumber+' relaciones ARIA y toggle runtime',response?.status()===200&&ariaResult.count===expectedCount&&ariaResult.uniqueIds===expectedCount&&ariaResult.issues.length===0,JSON.stringify({status:response?.status(),expectedCount,...ariaResult}));
+  }
+  await ariaPage.close();
   const slowPage=await browser.newPage({viewport:{width:390,height:844}});
   const slowErrors=[];
   slowPage.on('pageerror',e=>slowErrors.push(e.message));

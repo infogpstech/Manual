@@ -2371,3 +2371,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-SEM-082.md, documentos/gestion/Plan_MAN-UX-SEM-082.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-082 | Auditoría estática de 17 acordeones en M6/M7/M10; se registra cobertura runtime pendiente para IDs, aria-controls y aria-expanded. Sin cambios de producción. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-SEM-082.md, documentos/gestion/Plan_MAN-UX-SEM-082.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-082 | Se añade prueba runtime de 17 acordeones en M6/M7/M10 para verificar IDs, aria-controls, aria-expanded y transiciones. Sin cambios de producción. QA pendiente. |
