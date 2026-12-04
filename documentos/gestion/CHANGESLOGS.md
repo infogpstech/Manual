@@ -2074,3 +2074,6 @@
 
 
 | 2026-12-04 | scripts/integrar_dashcam_jc371.py, modulos/modulo12.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se corrige el nombre accesible de la tabla de especificaciones M12 y se ajusta el integrador para asignar etiquetas según los encabezados reales. |
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
