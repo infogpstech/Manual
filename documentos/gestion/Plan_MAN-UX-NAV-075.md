@@ -8,3 +8,9 @@
 6. Simular fallo de fetch y verificar aviso `role=status`: añadido al harness.
 7. Ejecutar QA real Chromium y revisar resultados: pendiente.
 8. Corregir `navigation.js` solo si el navegador demuestra un defecto; volver a ejecutar pruebas y actualizar checkpoint.
+
+
+## Cierre QA (2026-12-04)
+- Navegación/teclado 161/161 PASS en Chromium; incluye foco destino, cierre drawer, hash, recarga, atrás/adelante, backdrop y error `role=status`.
+- Responsive 84/84 PASS, 0 incidencias. Axe 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12; M3 sin incomplete. Pages SUCCESS.
+- Tarea completada.

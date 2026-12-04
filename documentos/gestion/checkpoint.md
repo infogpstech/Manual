@@ -1322,3 +1322,10 @@
 - Identificación: marca, modelo, color, año, placa y VIN; discrepancia obliga a detener, registrar en OT, reportar al supervisor y no iniciar hasta confirmar.
 - M3 anterior respaldado en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`, blob `e568325e00eb16035003b532f7911a9bc81f8d2b`.
 - QA responsive/navegación/axe pendiente.
+
+
+## MAN-CP-MAN-UX-NAV-075 — cierre (2026-12-04)
+- Fix en `navigation.js`: captura del foco en `pointerdown` antes del clic exterior; cierra drawer y restaura foco al toggle si el backdrop no selecciona otro control, o conserva foco en el control elegido.
+- QA run `47396555872`: navegación/teclado 161/161 PASS, incluyendo subenlaces M3, drawer oculto, foco, hash directo, recarga, atrás/adelante, backdrop y fetch fallido `role=status`.
+- Responsive 84/84 PASS, 0 incidencias. Axe 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12, M3 sin incomplete. Pages `47396552532` SUCCESS.
+- MAN-UX-NAV-075 COMPLETADA.

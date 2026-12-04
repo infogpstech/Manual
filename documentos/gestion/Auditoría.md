@@ -5904,3 +5904,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La identificación ya incluía año y VIN; se reforzó el tratamiento de discrepancias: detener, registrar en OT, reportar al supervisor y no iniciar hasta confirmar.
 - Respaldo M3 previo: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`, blob `e568325e00eb16035003b532f7911a9bc81f8d2b`.
 - QA pendiente.
+
+
+### MAN-UX-NAV-075 — cierre Chromium (2026-12-04)
+- Fix de foco en backdrop: el estado previo se captura en `pointerdown`; el cierre devuelve foco al toggle cuando el clic no selecciona otro control y conserva el foco en el control elegido cuando corresponde.
+- QA run `47396555872`: navegación/teclado 161/161 PASS. Se verificaron subenlaces M3, drawer oculto, foco real fuera del panel, hash directo, recarga, atrás/adelante, clic en backdrop y aviso de fetch fallido `role=status`.
+- Responsive 84/84 PASS, 0 incidencias; index y M1–M12 sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- Axe-core: 0 violaciones y 0 hallazgos críticos/serios. Incomplete restantes en M2, M7, M8, M10 y M12; M3 no tiene incomplete.
+- Pages run `47396552532` SUCCESS.
+- MAN-UX-NAV-075 COMPLETADA.

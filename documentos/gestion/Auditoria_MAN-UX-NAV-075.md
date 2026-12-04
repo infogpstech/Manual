@@ -22,3 +22,10 @@ Se amplió `scripts/qa/navigation-manual.cjs` para verificar:
 5. Fetch fallido: aviso de índice con `role=status`.
 
 No se modificó `navigation.js` hasta ejecutar el nuevo QA y observar resultados.
+
+
+## Cierre QA (2026-12-04)
+- Chromium run `47396555872`: 161/161 PASS. Foco real en destino tras TOC entre módulos; drawer oculto; hash directo; recarga; atrás/adelante; clic en backdrop; fetch fallido comunicado con `role=status`.
+- El primer QA encontró que el foco terminaba en `body` al pulsar backdrop. Fix en `navigation.js`: registrar foco previo en `pointerdown` y restaurarlo al toggle si no se selecciona otro control.
+- Responsive 84/84 PASS, 0 incidencias. Axe 0 violaciones y 0 críticos/serios; incomplete en M2/M7/M8/M10/M12, M3 sin incomplete. Pages `47396552532` SUCCESS.
+- MAN-UX-NAV-075 COMPLETADA.
