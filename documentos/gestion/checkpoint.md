@@ -1201,3 +1201,10 @@
 - DOCX/PDF y 33 medios raster cotejados; duplicados, advertencias de generación automática y variantes de logotipo registrados.
 - Duplicado web image27/image29 resuelto en MAN-UX-DASHCAM-ALT-011; carretera/LED con alt corregido. Figuras técnicas de OBD2, masa, fusibles y cableado permanecen sin cambios.
 - La fuente disponible no contiene validación OEM independiente. Auditoría interna completada; la verificación técnica externa continúa por separado.
+
+
+## MAN-CP-MAN-UX-PARTV-IMG-006C — cierre (2026-12-04)
+- Workflow `47132382449` SUCCESS. `py_compile` del auditor M7 y ejecución real después de extraer medios de fuente.
+- Salida: lock/unlock PNG y testigo WebP validados; imagen compuesta excluida; sin escritura. Integradores M3/M5/M7 y paridad también SUCCESS.
+- Artefactos `fuentes-extraidas` 15738195784 y `fuentes-texto-trazabilidad` 15737831206.
+- MAN-UX-PARTV-IMG-006C COMPLETADA.

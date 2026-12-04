@@ -23,3 +23,10 @@ El integrador antiguo pretende publicar una imagen compuesta de varios candados 
 ## Validación
 - Run previo 47131638220 no llegó a M7 porque falló el integrador M5; no hay QA actual de este script.
 - py_compile y workflow completo pendientes.
+
+
+## Validación final (2026-12-04)
+- Workflow `47132382449` SUCCESS. `py_compile` del script y ejecución del auditor de M7 incluidos.
+- Log del auditor confirma: iconos PNG lock/unlock individuales y testigo WebP validados; imagen compuesta excluida; sin escritura.
+- Los integradores y la auditoría de paridad del workflow completaron SUCCESS; artefactos de extracción/trazabilidad publicados.
+- MAN-UX-PARTV-IMG-006C COMPLETADA.

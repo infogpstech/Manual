@@ -981,10 +981,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ### Revalidación de MAN-UX-PARTV-IMG-006C — 2026-12-03
-- Se confirma como criterio vigente la aclaración de MAN-UX-IMG-LOCK-001: la imagen compuesta de candados es una extracción errónea y no debe volver a publicarse.
-- M7 conserva m7_sleep_mode_locks.png y m7_sleep_mode_unlocks.png inline, además de m7_testigo_motor.webp.
-- El integrador automatizado se cambia a auditor de integridad y bloquea la reaparición del WebP compuesto.
-- Sin cambios en HTML, CSS ni assets. QA de extracción pendiente.
+- Criterio vigente: la imagen compuesta de candados es una extracción errónea y no debe volver a publicarse.
+- M7 conserva `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` inline, además de `m7_testigo_motor.webp`.
+- El integrador es un auditor idempotente sin escritura y bloquea la reaparición del WebP compuesto.
+- Workflow de extracción `47132382449` SUCCESS; py_compile, extracción, integradores M3/M5/M7 y auditoría de paridad completados. Salida del auditor: «iconos PNG lock/unlock individuales y testigo WebP están validados; imagen compuesta excluida; sin escritura».
 
 
 ### Cierre MAN-UX-IMG-LOCK-001 — verificación en HEAD (2026-12-04)
@@ -1071,3 +1071,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M10: no tiene referencias de imagen y no necesita una figura adicional para el control documental/glosario.
 - QA run `47374643241`: responsive 84/84 PASS; M8/M9 producción 390/768/1366 y mockups 360/390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; axe 0 violaciones/0 fatales. M8 mantiene una comprobación incompleta de contraste en celdas de tabla móvil, ajena al flujo; M9 sin incomplete. Pages `47374639636` SUCCESS.
 - La auditoría de brechas visuales queda completada para el contenido aprobado. Los medios sin derechos/procedencia o con dependencia técnica se mantienen en matrices específicas; no impiden el cierre editorial de esta tarea.
+
+
+### Cierre MAN-UX-PARTV-IMG-006C — integridad e idempotencia (2026-12-04)
+- Workflow `47132382449` SUCCESS; job único `extract` y todos los pasos PASS.
+- `py_compile` incluyó `scripts/integrar_iconos_sleep_mode_m7.py`; el workflow ejecutó el auditor después de extraer la fuente image14 y los recursos actuales.
+- Salida exacta: `MAN-UX-PARTV-IMG-006C: iconos PNG lock/unlock individuales y testigo WebP están validados; imagen compuesta excluida; sin escritura.`
+- La extracción publicó los artefactos `fuentes-extraidas` (15738195784) y `fuentes-texto-trazabilidad` (15737831206).
+- Sin cambios de producción en M7 por el auditor; tarea COMPLETADA.

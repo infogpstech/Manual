@@ -2276,3 +2276,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MANUAL-DOCS-CLEANUP | Se simplifican registros antiguos de auditoría para mantenerlos centrados en contexto, procedencia y derechos de los medios, sin notas editoriales innecesarias sobre formularios ilustrativos. |
+
+
+| 2026-12-04 | scripts/integrar_iconos_sleep_mode_m7.py, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoria_MAN-UX-PARTV-IMG-006C-IDEMPOTENCE.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PARTV-IMG-006C | Cierre de integridad: workflow de extracción 47132382449 SUCCESS; py_compile y auditor M7 PASS; iconos lock/unlock y testigo motor validados; imagen compuesta excluida; sin escritura. |

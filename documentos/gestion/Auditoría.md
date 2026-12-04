@@ -5787,3 +5787,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - DOCX/PDF y 33 medios raster revisados; los duplicados y advertencias de generación automática están mapeados.
 - image27/image29 conserva una sola referencia web tras MAN-UX-DASHCAM-ALT-011; alt de carretera y LED corregidos. Figuras técnicas sin cambios.
 - Validación OEM independiente no disponible en el paquete fuente; se mantiene como seguimiento externo. Auditoría interna completada.
+
+
+### MAN-UX-PARTV-IMG-006C — cierre de integridad M7 (2026-12-04)
+- Workflow de extracción `47132382449` SUCCESS; `py_compile` del script, extracción de fuente y ejecución del auditor de integridad completados.
+- Confirmación del log: lock/unlock PNG y testigo motor WebP válidos; imagen compuesta ausente como referencia y archivo; auditor sin escritura.
