@@ -641,3 +641,11 @@
 - Respaldo previo: blob M12 f3ab7c7ca166c39830f66bd5b02f0709881aefef; blob del integrador d870f0035a6e2fda4082b48efd31aa826ab0dbb5. Comparación limitada a la etiqueta y a la construcción del aria-label.
 - QA de navegación, responsive y axe del run 47243815924 terminó SUCCESS sobre el commit anterior cd00593505801387560e6cb603f92712c3f7e48d; se requiere nuevo QA sobre esta corrección y sobre el HTML recién integrado.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. main verificada sin cambios en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — QA del commit b92c3dd
+- Extracción run 47254852055: SUCCESS. Los pasos de extracción, mapa DOCX, medios PDF/DOCX, integradores M3/M5/M7/M11/M12/M4, paridad Word→HTML y publicación de artefactos finalizaron correctamente.
+- QA visual run 47254852071: los tres jobs finalizaron SUCCESS: axe-core WCAG M1–M12, navegación/teclado y responsive Chromium.
+- Artefactos de QA publicados: qa-visual-manual-137, qa-navigation-manual-137 y qa-accessibility-manual-137. El éxito del job axe no se interpreta como cero hallazgos; el informe debe conservarse para revisión manual de resultados incomplete.
+- Se valida que M12 mantiene nombres accesibles únicos para sus cuatro tablas y que el integrador aplica etiquetas basadas en encabezados. La tabla de especificaciones conserva «Especificaciones técnicas».
+- Beta física y revisión de lector de pantalla siguen pendientes; no se simulan. Rama de trabajo: redesign/manual-ux-2026-11-30. main protegida sin modificaciones.

@@ -106,3 +106,16 @@ M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 
 - [ ] M2: confirmar que la nota aclara que las entradas/salidas programables no se conectan sin validar su configuración y que los cables no utilizados quedan aislados.
 
 - [ ] M12: comprobar con lector de pantalla que las regiones de identificación, estados LED, accesorios y especificaciones se distinguen por sus nombres accesibles.
+
+
+## Resultados automatizados — extracción y QA (2026-12-04, commit b92c3dd)
+| Verificación | Resultado |
+|---|---|
+| Extracción PDF/DOCX, mapa e integradores M3/M5/M7/M11/M12/M4 | PASS — run 47254852055 |
+| Auditoría de paridad Word→HTML | PASS — run 47254852055 |
+| Navegación y teclado M1–M12 | PASS — run 47254852071 |
+| Responsive Chromium | PASS — run 47254852071 |
+| Axe-core WCAG M1–M12 | Job SUCCESS — run 47254852071; revisar informe y resultados incomplete, no equivale a cero hallazgos |
+| Beta en dispositivos físicos y lector de pantalla | Pendiente; no simulada |
+
+Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-manual-137, qa-navigation-manual-137 y qa-accessibility-manual-137.

@@ -353,3 +353,19 @@ Fecha: 2026-12-03.
 - Se corrige el nombre accesible de la tabla de especificaciones técnicas, que estaba rotulada como parte de «Accesorios».
 - Se actualiza el integrador para deducir etiquetas de tabla desde sus encabezados y conservar nombres únicos y descriptivos tras futuras regeneraciones.
 - Aceptación: cuatro regiones de tabla con nombres únicos y semánticamente correctos; extracción repetible; axe-core sin landmark-unique en móvil y escritorio.
+
+
+### MAN-SOURCE-EXTRACT-SEPARATION-001 — QA de extracción y tablas M12
+- Estado: extracción y tres suites de QA automatizado PASS en commit b92c3dd014d0548dd49a1d6fe65ff496ee0b7ebf.
+- Run 47254852055: todos los pasos de extracción/integración y publicación de artefactos SUCCESS.
+- Run 47254852071: axe-core WCAG M1–M12, navegación/teclado y responsive SUCCESS.
+- Se verifican las cuatro regiones de tabla M12 con nombres accesibles únicos y semánticos; la etiqueta de especificaciones técnicas no hereda «Accesorios».
+- Pendiente: inspeccionar el detalle del informe axe/incomplete, revisión visual de figuras y Beta física/lector de pantalla. No declarar cero hallazgos solo por el estado SUCCESS del job.
+
+### MAN-WORD-MIGRATION-002 — siguiente fase editorial
+- Partes I y VII: cotejo focalizado registrado; omisiones confirmadas de pines GV300 integradas en M2 y candidatos de consumo/batería cubiertos en M8.
+- Parte II lote 2D: cambios de herramientas, crimpeado y prevención de lesiones integrados; QA automatizado global ejecutado en b92c3dd, falta revisión editorial final de fuente y Beta.
+- Parte III: inspección de asientos y preinstalación eléctrica integradas; revisión técnica frente a documentación OEM pendiente.
+- Parte IV: integrador de relé de motocicleta ejecutado con éxito en run 47254852055; QA global PASS, revisión técnica por compatibilidad de modelo pendiente.
+- Partes V–VI: procedimientos de corte específicos permanecen excluidos del manual general por dependencia de modelo/diagrama y riesgo; criterios generales de M7 §7.5 conservados.
+- Siguiente: revisión editorial focalizada de las secciones integradas de partes II–IV y de medios originales; registrar solo discrepancias demostrables, sin duplicar texto ni universalizar procedimientos.
