@@ -1001,3 +1001,10 @@
 - Alcance previsto: corregir solo alt a «Logotipo Tracklink.»; formulario con datos identificables permanece bloqueado en MAN-UX-DASHCAM-PII-012.
 - Auditoría `Auditoria_MAN-UX-DASHCAM-LOGO-ALT-013.md`; plan `Plan_MAN-UX-DASHCAM-LOGO-ALT-013.md`.
 - Siguiente paso: implementar corrección mínima y ejecutar comparación, Code Review y QA.
+
+
+## MAN-CP-MAN-UX-DASHCAM-LOGO-ALT-013 — implementación (QA pendiente)
+- Commit de auditoría/plan: `f04af6f4bf53ab89bbc8a32ded8455fce2c665f5`.
+- M12 modificado desde blob de respaldo `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`; se cambia exclusivamente el alt del logotipo en línea 117 a `Logotipo Tracklink.`. Ruta e imagen conservadas.
+- Comprobaciones estáticas: coincidencia única, alt nuevo, ruta preservada, `<main>` balanceado; diff limitado a un atributo pendiente de confirmación por comparación remota.
+- Commit funcional pendiente de QA automatizado, comparación contra respaldo y Code Review final.
