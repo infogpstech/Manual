@@ -110,3 +110,13 @@ Fecha: 2026-12-04.
 - **Estado:** COMPLETADA para verificación de navegador; lector de pantalla manual pendiente.
 - Run `47332026121` SUCCESS: responsive 83/83, 0 incidencias; M3/M4/M7 a 390/768/1366 sin imágenes rotas ni alt ausentes.
 - axe-core M3/M4 sin incomplete; M7 1 incomplete por iframe externo, 0 violaciones. Navegación y Pages `47332023819` SUCCESS.
+
+
+### MAN-SRC-074 — resultado de cotejo visual y editorial (2026-12-04)
+- **Estado:** correspondencia editorial completada; confirmación OEM Smart Key pendiente.
+- Se renderizaron/inspeccionaron las diapositivas 5–8 y se cotejaron diapositivas 5–13 con el HTML.
+- Corrección de destino: el flujo de recepción está en M3 (modulos/modulo3.html), no en M2 (Sistemas GPS). No duplicar contenido en M2.
+- M3 ya contiene los cinco criterios de área (líneas 161–170), ocho componentes de inspección interior (193–206), pertenencias y evidencia fotográfica (207–214), freno de parking/P/neutral y secuencia de encendido (232–267), testigos, funciones, inspección exterior y comunicación al cliente.
+- No se modifica HTML: no hay omisión editorial que justifique duplicar contenido.
+- Smart Key: el PPTX diap. 8 indica una pulsación con freno/embrague para arrancar; el PDF describe dos pulsaciones sin pedales para activar modo ignición y luego arranque. M3 distingue los dos estados; confirmar procedimiento por OEM/modelo antes de generalizar.
+- Auditoría: Auditoria_MAN-SRC-074.md; plan: Plan_MAN-SRC-074.md.

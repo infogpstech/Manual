@@ -1080,3 +1080,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run `47332026121` SUCCESS: responsive 83/83, 0 incidencias; M3/M4/M7 a 390/768/1366 sin imágenes rotas ni alt ausentes.
 - axe-core M3/M4 sin incomplete; M7 sin violaciones, con 1 incomplete por iframe externo. Navegación y Pages SUCCESS (`47332023819`).
 - Lector de pantalla/manual Beta pendiente; no se declara accesibilidad global completa.
+
+
+### MAN-SRC-074 — cierre de correspondencia editorial (2026-12-04)
+- Diapositivas 5–13 de la presentación de recepción cotejadas con M3; cinco criterios de área, ocho componentes interiores, pertenencias/evidencia, P/neutral, encendido/testigos y comunicación ya están presentes.
+- Se corrige la asignación histórica: el destino es M3, no M2 (Sistemas GPS). No se duplicó contenido ni se modificó HTML.
+- Smart Key permanece pendiente de confirmación OEM/responsable técnico por modelo; el PPTX describe arranque con una pulsación y pedales, mientras que el PDF describe además un modo de ignición de dos pulsaciones.
+- Auditoría/plan: Auditoria_MAN-SRC-074.md, Plan_MAN-SRC-074.md.

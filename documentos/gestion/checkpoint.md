@@ -908,3 +908,12 @@
 - Run `47332026121` SUCCESS: responsive 83 ejecuciones/0 incidencias; M3/M4/M7 390/768/1366 sin imágenes rotas ni alt ausentes.
 - axe-core: M3/M4 sin incomplete; M7 conserva 1 incomplete de iframe externo, sin violaciones. Navegación SUCCESS; Pages `47332023819` SUCCESS.
 - Cierre de QA automatizado; lector de pantalla y pruebas manuales siguen pendientes de Beta.
+
+
+## MAN-CP-MAN-SRC-074 — cotejo de recepción M3 (2026-12-04)
+- HEAD auditado: f767fc7dbf974493f7c6466b8d7fa5b666c750eb; rama redesign/manual-ux-2026-11-30.
+- Fuente PPTX de recepción, diapositivas 5–13, renderizada y cotejada con M3.
+- M3 ya contiene: cinco criterios de área (líneas 161–170); ocho elementos de inspección interior (193–206); pertenencias/daños/faltantes/evidencia fotográfica (207–214); parking, P/neutral, freno/embrague, Smart Key y testigos (232–267); inspección exterior y comunicación al cliente.
+- Corrección de destino: el flujo está en M3, no M2 (Sistemas GPS). No duplicar.
+- No se cambia HTML. Se cierra la correspondencia editorial; Smart Key queda pendiente de confirmación OEM por modelo, ya que PPTX y PDF describen estados distintos (modo ignición y arranque).
+- Auditoría/plan: Auditoria_MAN-SRC-074.md, Plan_MAN-SRC-074.md.
