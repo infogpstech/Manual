@@ -794,3 +794,10 @@
 - axe-core: cero violaciones; M4 sin incomplete. Resultado global REVIEW por incomplete en otros módulos/iframes externos; accesibilidad global y lector de pantalla siguen pendientes.
 - Pages run 47332023819 SUCCESS.
 - Próximo trabajo: MAN-UX-INTRO-IMG-001, cotejo de introducción y medios Parte I con fuentes y M1. Presaberes no se repiten.
+
+
+## MAN-CP-MAN-UX-M6-VISUAL-003 — brecha visual de M6 (2026-12-04)
+- La matriz Parte III identifica image25–42 como conectores, herramientas plásticas, paneles, arneses y secuencias de desmontaje; M6 solo contiene una figura informativa de herramientas plásticas y un icono decorativo.
+- Existe una oportunidad visual, pero no se asigna cada imagen a un subtítulo por inferencia. Licencia/procedencia y contexto exacto no están verificados.
+- No se cambió HTML ni assets. Próximo: inspeccionar archivos originales y mapa DOCX uno por uno, verificar derechos y correspondencia; excluir diagramas de circuitos/cableado sin aprobación OEM.
+- Auditoría: `Auditoria_MAN-UX-M6-VISUAL-003.md`.

@@ -48,3 +48,11 @@ Fecha: 2026-12-04.
 - axe-core: cero violaciones; M4 sin incomplete. Resultado global REVIEW por incomplete externos en otros módulos; accesibilidad global no se cierra.
 - Pages run 47332023819 SUCCESS.
 - Siguiente: continuar MAN-UX-INTRO-IMG-001, iniciando cotejo de la introducción y figuras de Parte I con DOCX/PDF y M1; no repetir las subtareas de presaberes ya completadas.
+
+
+## MAN-UX-M6-VISUAL-003 — inspección de figuras Parte III para M6
+- **Estado:** auditoría preliminar; incorporación bloqueada por verificación de derechos/procedencia y contexto individual.
+- M6 contiene una imagen informativa (herramientas plásticas para desmontaje) y un icono decorativo de advertencia.
+- Parte III image25–42 se describe en la matriz como conectores, herramientas plásticas, paneles, arneses y secuencias de desmontaje; es candidata a cubrir una brecha visual, pero la matriz no asigna cada archivo a un subtítulo exacto de M6.
+- Próximo: recuperar originales y mapa DOCX, inspeccionar uno por uno, confirmar licencia/autoría y correspondencia técnica. Excluir diagramas de circuitos/cableado sin aprobación OEM.
+- No se modificó HTML ni assets. Auditoría: `Auditoria_MAN-UX-M6-VISUAL-003.md`.

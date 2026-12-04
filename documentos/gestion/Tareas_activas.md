@@ -996,3 +996,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - axe-core: cero violaciones y cero hallazgos críticos/serios; M4 sin incomplete. Estado global REVIEW por incomplete en páginas externas/terceros. No se cierra lector de pantalla ni accesibilidad global.
 - Pages run 47332023819 SUCCESS.
 - Siguiente: MAN-UX-INTRO-IMG-001; continuar cotejo global de introducción y figuras Parte I, excluyendo subtareas de presaberes ya terminadas.
+
+
+## MAN-UX-M6-VISUAL-003 — inspección de figuras Parte III para M6
+- **Estado:** auditoría preliminar; incorporación bloqueada por verificación de derechos/procedencia y contexto individual.
+- M6 contiene una imagen informativa (herramientas plásticas para desmontaje) y un icono decorativo de advertencia.
+- Parte III image25–42 se describe en la matriz como conectores, herramientas plásticas, paneles, arneses y secuencias de desmontaje; es candidata a cubrir una brecha visual, pero la matriz no asigna cada archivo a un subtítulo exacto de M6.
+- Próximo: recuperar originales y mapa DOCX, inspeccionar uno por uno, confirmar licencia/autoría y correspondencia técnica. Excluir diagramas de circuitos/cableado sin aprobación OEM.
+- No se modificó HTML ni assets. Auditoría: `Auditoria_MAN-UX-M6-VISUAL-003.md`.
