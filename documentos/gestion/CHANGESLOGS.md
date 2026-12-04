@@ -2267,3 +2267,6 @@
 
 
 | 2026-12-04 | modulos/modulo8.html, modulos/modulo9.html, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-GAPS-001 | Cierre de brechas visuales aprobadas: M1/M10 sin necesidad de nuevas figuras, M6 reutiliza imagen existente, flujos M8/M9 QA PASS; responsive 84/84, navegación 156/156, axe sin violaciones. |
+
+
+| 2026-12-04 | modulos/modulo12.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-011 | Cierre revalidado: duplicado de carretera eliminado, OCR ajeno retirado, alt de carretera/LED corregidos; M12 responsive PASS, axe sin violaciones, Pages SUCCESS. |

@@ -40,3 +40,8 @@
 - axe-core del mismo run: 0 violaciones y 0 hallazgos críticos/serios. M12 móvil conserva un `incomplete` de `color-contrast` porque axe no puede determinar el fondo de celdas parcialmente cubiertas por la tabla/scroll; M12 escritorio 0 incomplete. No es una violación confirmada ni fue introducida por este cambio.
 - Pages run `47355222269` SUCCESS.
 - Beta/lector de pantalla manual sigue pendiente. MAN-UX-DASHCAM-ALT-011 cerrada para esta corrección puntual.
+
+
+## Revalidación de cierre (2026-12-04)
+- HEAD M12 conserva una sola referencia a la carretera y el alt descriptivo; el diagrama LED tiene alt contextual y la cadena OCR no aparece en el párrafo ni en los alt objetivo.
+- QA run `47374643241`: M12 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; axe sin violaciones ni hallazgos fatales, con una comprobación incompleta de contraste de tabla móvil; Pages `47374639636` SUCCESS.

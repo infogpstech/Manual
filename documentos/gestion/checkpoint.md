@@ -1189,3 +1189,9 @@
 - M1 no requiere imágenes informativas adicionales; M6 reutiliza herramienta plástica existente; M8/M9 flujos visuales implementados y verificados; M10 no requiere figuras.
 - QA `47374643241`: responsive 84/84, navegación 156/156, axe 0 violaciones/0 fatales; M8 incomplete de contraste en tabla móvil, M9 sin incomplete; Pages `47374639636` SUCCESS.
 - MAN-UX-IMG-GAPS-001 COMPLETADA para alcance visual aprobado. Candidatos sin procedencia/licencia o dependencia OEM siguen documentados en matrices específicas.
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-011 — cierre (2026-12-04)
+- M12 mantiene una sola referencia de carretera; alt contextual de carretera y diagrama LED; cadena OCR ajena retirada.
+- QA `47374643241`: M12 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; responsive 84/84, navegación 156/156; axe 0 violaciones/0 fatales, una comprobación incomplete de contraste de tabla móvil; Pages `47374639636` SUCCESS.
+- MAN-UX-DASHCAM-ALT-011 COMPLETADA.

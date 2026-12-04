@@ -1154,7 +1154,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-DASHCAM-ALT-011 — corregir duplicación y alt en verificación de M12
 - **Fase:** corrección editorial/visual puntual.
-- **Estado:** auditoría, plan y respaldo completados; implementación pendiente.
+- **Estado:** COMPLETADA. Duplicado eliminado, OCR ajeno retirado, alt de carretera/LED corregidos y QA automatizado satisfactorio.
 - Hallazgo: M12 tiene dos figuras consecutivas con el mismo asset `dashcam_3e069ce2677dd5c8.webp`; image27/image29 son duplicados exactos por SHA. El párrafo contiene cadena OCR «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su» que no aparece en el párrafo DOCX. El alt de image30 repite texto OCR, aunque el medio muestra la unidad JC371 y LEDs Red/Green/Blue.
 - Alcance: eliminar una referencia duplicada; corregir alt de carretera y diagrama LED; retirar solo la cadena OCR ajena al texto fuente. Sin cambios de imágenes ni instrucciones técnicas.
 - Respaldo exacto M12: blob `ee311e8ac661061c3700653f7f47529b6123284d`; blob original `ee311e8ac661061c3700653f7f47529b6123284d`.
@@ -1195,3 +1195,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 
+
+
+### Cierre de MAN-UX-DASHCAM-ALT-011 — revalidación en HEAD (2026-12-04)
+- M12 conserva una sola referencia a `dashcam_3e069ce2677dd5c8.webp`; la figura muestra la carretera y tiene alt descriptivo. La figura `dashcam_fae3a425bd805255.webp` describe la unidad JC371 y sus indicadores LED rojo, verde y azul.
+- La cadena OCR «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su» no aparece en el párrafo de comunicación celular ni en el alt de las figuras objetivo.
+- QA run `47374643241`: M12 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores; responsive global 84/84 PASS; navegación 156/156 PASS. Axe M12 sin violaciones ni hallazgos fatales; una comprobación incompleta de contraste en celdas de tabla móvil, sin violación confirmada. Pages `47374639636` SUCCESS.
+- MAN-UX-DASHCAM-ALT-011 COMPLETADA para su alcance puntual.

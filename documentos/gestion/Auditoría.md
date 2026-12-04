@@ -5776,3 +5776,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M8/M9: flujos de diagnóstico (6 pasos) y factibilidad (5 criterios) con QA responsive PASS; M10 sin necesidad de imágenes.
 - QA run `47374643241`: responsive 84/84, navegación 156/156, axe 0 violaciones/0 fatales; M8 incomplete de contraste en tabla móvil, no en el flujo; M9 sin incomplete. Pages `47374639636` SUCCESS.
 - Tarea completada para el alcance visual aprobado; candidatos sin procedencia/licencia o validación técnica siguen en matrices específicas.
+
+
+### MAN-UX-DASHCAM-ALT-011 — cierre revalidado (2026-12-04)
+- La referencia duplicada de carretera está retirada; la única figura restante tiene alt descriptivo. El diagrama LED identifica la unidad JC371 y los tres colores; OCR ajeno retirado.
+- QA run `47374643241`: M12 responsive 390/768/1366 PASS; suite 84/84, navegación 156/156; axe 0 violaciones/0 fatales con una comprobación incompleta de contraste en tabla móvil; Pages SUCCESS.
