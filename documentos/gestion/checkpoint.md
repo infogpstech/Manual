@@ -1036,3 +1036,11 @@
 - M12 modificado desde respaldo blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`; se cambia exclusivamente el alt de la única referencia `dashcam_3e069ce2677dd5c8.webp` a «Ilustración de una carretera sinuosa entre árboles y montañas.».
 - La referencia sigue siendo única; no se cambian bytes, ruta, posición ni contenido técnico. Comprobaciones estáticas: {"oldGone":true,"newAlt":true,"refCount":true,"mainBalanced":true}.
 - QA responsive/navegación/axe y Code Review final pendientes.
+
+
+## MAN-CP-MAN-UX-DASHCAM-AI-010 — cierre de corrección editorial y QA (2026-12-04)
+- HEAD de cierre: pendiente de commit; rama `redesign/manual-ux-2026-11-30`.
+- M12: alt de ilustración de carretera corregido; comparación inversa y Code Review favorables. El diff productivo contiene exclusivamente el cambio de atributo `alt`.
+- QA run `47361529170`: responsive 84/84 PASS; navegación 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales. Estado axe REVIEW por 7 escaneos incomplete que requieren revisión manual (M2, M7, M8, M10 y M12).
+- No hubo job Pages asociado a este workflow. Lector de pantalla manual pendiente en Beta.
+- Siguiente: continuar validación de procedencia OEM de image9, image13, image14, image15, image23 e image30; no convertir diagramas no validados en autoridad técnica.

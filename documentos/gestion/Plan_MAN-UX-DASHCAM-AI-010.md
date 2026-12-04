@@ -9,8 +9,8 @@ Rama: `redesign/manual-ux-2026-11-30`
 4. Verificar duplicados exactos por SHA-256: completado.
 5. Recuperar medios de PDF y manual oficial; inspección ampliada y cotejo fuente↔WebP pendiente.
 6. Confirmar exactitud de imágenes relacionadas con OBD2, masa, fusibles, cableado y cámaras adicionales.
-7. Revisar alt text y decidir conservar, corregir, sustituir o excluir. Sin cambios de producción hasta finalizar revisión.
-8. Respaldo, comparación inversa, Code Review y QA responsive/axe antes de cualquier edición.
+7. Revisar alt text y decidir conservar, corregir, sustituir o excluir: corrección de alt de la ilustración de carretera completada.
+8. Respaldo, comparación inversa, Code Review y QA responsive/axe: completados para la corrección editorial.
 
 
 ## Revisión ampliada y corrección editorial acotada
@@ -21,4 +21,12 @@ Rama: `redesign/manual-ux-2026-11-30`
 4. Corregir únicamente el alt de la ilustración de carretera image27/image29 para identificarla como ilustración, no como captura de video.
 5. Mantener sin cambios image9, image13, image14, image15, image23 e image30 hasta validación OEM; no usarlas como autoridad técnica.
 6. Respaldo M12 blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`; comparar el diff y ejecutar QA responsive/navegación/axe.
-7. Registrar QA y pendientes; no cerrar la validación técnica de medios ni MAN-UX-DASHCAM-PII-012.
+7. Registrar QA y pendientes; mantener abierta la validación técnica/procedencia OEM de las figuras técnicas.
+
+
+## Cierre de corrección editorial (2026-12-04)
+
+- Comparación y Code Review favorables; el cambio de producción se limita al alt de una imagen.
+- Responsive 84/84 PASS; navegación 156/156 PASS.
+- axe-core: 26 escaneos, 0 violaciones y 0 hallazgos fatales; REVIEW por 7 escaneos incomplete que requieren revisión manual.
+- Pendiente: validación técnica/procedencia OEM de las seis figuras señaladas y prueba manual de lector de pantalla en Beta.

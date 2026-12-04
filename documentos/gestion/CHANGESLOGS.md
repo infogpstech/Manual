@@ -2190,3 +2190,6 @@
 
 
 | 2026-12-04 | modulos/modulo12.html, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Se corrige el alt de la ilustración de carretera para identificarla como ilustración y no como captura de video; se conserva una sola referencia y el asset original. QA pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Code Review favorable y QA cerrado para la corrección del alt M12: responsive 84/84, navegación 156/156, axe 26 escaneos sin violaciones ni hallazgos fatales; se mantienen revisión manual de incomplete y validación OEM de figuras técnicas.

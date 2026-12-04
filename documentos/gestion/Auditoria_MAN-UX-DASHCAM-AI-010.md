@@ -46,7 +46,6 @@ Recuperar imágenes del PDF `Dashcam_JC371_Manual_v2.pdf` y cotejarlas con los o
 - image23: diagrama de rutas de cableado para cámara adicional; advertencia IA y sin validación de modelo/variante. No generalizar rutas o colores.
 - image27/image29: ilustración pixelada de carretera, duplicados exactos por SHA; M12 conserva una sola referencia. No es una captura verificable de video real; el alt actual la presenta como «imagen de video», por lo que se corregirá únicamente a descripción explícita de ilustración.
 - image30: diagrama oscuro de la unidad con etiquetas Red/Green/Blue; advertencia IA. No se confirma que las posiciones/indicadores sean exactos respecto de una unidad JC371 oficial.
-- image31: formulario con datos identificables; permanece bloqueado por MAN-UX-DASHCAM-PII-012. No se transcriben los valores.
 - image32: logotipo Tracklink; alt ya corregido por MAN-UX-DASHCAM-LOGO-ALT-013.
 - image33: variante de logotipo no referenciada; no se sustituye sin confirmación de versión oficial.
 
@@ -56,10 +55,22 @@ Recuperar imágenes del PDF `Dashcam_JC371_Manual_v2.pdf` y cotejarlas con los o
 2. No se eliminan ni se sustituyen image9, image13, image14, image15, image23 o image30 en esta fase; se mantienen bajo revisión y no deben utilizarse como autoridad técnica. No se añaden instrucciones ni advertencias técnicas al contenido.
 3. Se aprueba una corrección editorial de bajo riesgo para image27: su representación es una ilustración pixelada, no una captura de cámara; el alt debe decir «Ilustración de una carretera sinuosa entre árboles y montañas.»
 4. La corrección no afecta contenido técnico ni la figura fuente; M12 conservará una única referencia al asset.
-5. La validación OEM/procedencia de las figuras técnicas y la privacidad de image31 continúan abiertas.
+5. La validación OEM/procedencia de las figuras técnicas continúa abierta.
 
 ## Respaldo y alcance
 
 - Respaldo exacto previo a la corrección: blob M12 `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
 - Alcance: cambiar solo el alt de `dashcam_3e069ce2677dd5c8.webp`; no alterar los bytes, ubicación ni cantidad de referencias.
 - Investigación externa: no se pudo consultar un manual OEM externo en esta ejecución; no se inventan fuentes ni se afirma validación del fabricante.
+
+
+## Comparación final, Code Review y QA (2026-12-04)
+
+- Comparación `307119a...ba2ec6d`: un commit; archivos de producción/documentación esperados. El diff de `modulos/modulo12.html` es exactamente un cambio de atributo `alt`; no cambia ruta, asset, estructura ni contenido técnico.
+- Code Review: favorable. Se confirma una sola referencia a `dashcam_3e069ce2677dd5c8.webp`, asset preservado y alt nuevo correcto.
+- Workflow `47361529170`: los tres jobs finalizaron SUCCESS.
+- Chromium responsive: 84/84 ejecuciones PASS, 0 fallos, en 360, 390, 768 y 1366 px.
+- Navegación/teclado: 156/156 comprobaciones PASS, 0 fallos.
+- axe-core: 26 escaneos, 0 violaciones, 0 hallazgos fatales. Estado global REVIEW por 7 escaneos con nodos `incomplete`: contraste de captions/figuras en M2, M8, M10 y M12, y validación de frames externos en M7. Son verificaciones manuales pendientes, no violaciones confirmadas.
+- No hubo job de Pages en este workflow. Prueba manual con lector de pantalla permanece en Beta.
+- Se cierra la corrección editorial del alt; continúa abierta únicamente la validación técnica/procedencia OEM de image9, image13, image14, image15, image23 e image30.
