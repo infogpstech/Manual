@@ -1337,3 +1337,9 @@
 - Identidad incluye año y VIN; discrepancia exige detener, registrar en OT, reportar al supervisor y no iniciar hasta confirmar.
 - QA run `47397117165`: responsive 84/84 PASS, 0 incidencias; navegación 161/161 PASS; axe 0 violaciones/0 críticos/serios, M3 0 incomplete. Pages `47397382305` SUCCESS.
 - MAN-SRC-079 COMPLETADA.
+
+
+## MAN-CP-MAN-UX-NAV-078 — prueba de retorno por módulo (QA pendiente)
+- HEAD M1–M12: 12 enlaces «Volver al Índice Principal» con `../index.html` sin fragmento; M1 conserva tres anclas `#inicio-modulo`.
+- El conteo de 16 enlaces registrado anteriormente quedó obsoleto frente al HTML actual.
+- Harness ampliado para probar los 12 retornos reales en Chromium; CSS sin cambios y no se crea selector/ID ficticio.

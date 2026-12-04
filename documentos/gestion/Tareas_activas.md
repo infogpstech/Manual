@@ -410,11 +410,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Pruebas: conteo de encabezados, jerarquía por módulo, IDs y data-toc-label preservados, 10 subenlaces M3 conservados, sintaxis JS y parser HTML5; navegador/lector de pantalla real pendiente.
 
 ### MAN-UX-NAV-078 — destino canónico de «Volver al Índice»
-- **Estado:** destino corregido estáticamente en MAN-UX-NAV-104; validación de navegador pendiente.
-- Definir si el control vuelve al portal principal o al inicio/índice del módulo; unificar la etiqueta para que describa la acción.
-- Si se elige el portal, usar ruta relativa correcta `../index.html` sin fragmento inexistente. Si se elige ancla, crearla y verificarla primero.
-- Corregir los 16 enlaces en M2/M3/M4/M5/M7/M8/M9; conservar y revisar los tres enlaces de M1.
-- Retirar o corregir el selector CSS `#contenido-manual` solo cuando exista una tarea de estilo autorizada; no crear un ID ficticio.
+- **Estado:** destino corregido estáticamente; harness ampliado para validar los 12 módulos en Chromium. QA pendiente.
+- El destino acordado es el portal principal: cada módulo debe usar `../index.html` sin fragmento inexistente y el texto «Volver al Índice Principal».
+- Conteo actual del HEAD: 12 enlaces de retorno (uno por módulo M1–M12); la cifra histórica de 16 enlaces no coincide con el HTML vigente. M1 conserva además sus tres anclas `#inicio-modulo`.
+- La prueba recorre M1–M12, valida HTTP, href, etiqueta y visibilidad, pulsa el enlace y confirma que vuelve a `index.html`; también comprueba las tres anclas de M1.
+- No se modifica el selector CSS `#contenido-manual`; no se crea un ID ficticio.
 
 
 ### MAN-SRC-079 — coherencia del flujo de recepción y verificación de identidad

@@ -5921,3 +5921,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Axe global mantiene incomplete en M2, M7, M8, M10 y M12; no afecta el resultado de M3.
 - Pages run `47397382305` SUCCESS.
 - MAN-SRC-079 COMPLETADA.
+
+
+### MAN-UX-NAV-078 — ampliación de QA por módulo (2026-12-04)
+- Revisión estática M1–M12: cada módulo tiene un enlace «Volver al Índice Principal» con `href="../index.html"`, sin fragmento. El conteo vigente es 12 enlaces, no los 16 históricos del registro.
+- M1 conserva tres anclas `#inicio-modulo` para volver al inicio del propio módulo; no se modifican.
+- Se amplió `scripts/qa/navigation-manual.cjs` para abrir cada módulo M1–M12, comprobar HTTP/href/etiqueta/visibilidad, pulsar el retorno y verificar que el portal cargue con TOC listo. QA pendiente.
+- No se cambia CSS ni se crea `#contenido-manual`.

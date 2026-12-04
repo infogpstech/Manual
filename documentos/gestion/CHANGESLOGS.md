@@ -2335,3 +2335,6 @@
 
 
 | 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-SRC-079.md, documentos/gestion/Plan_MAN-SRC-079.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-079 | Cierre QA: resumen general de instalación diferenciado de recepción; discrepancias registradas y escaladas; responsive 84/84, navegación 161/161, axe 0 violaciones, Pages SUCCESS. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-078 | Se amplía QA para validar en Chromium los 12 enlaces «Volver al Índice Principal» y las tres anclas de M1; cifra histórica de 16 enlaces no coincide con HEAD. QA pendiente. |

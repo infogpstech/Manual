@@ -157,6 +157,24 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await routePage.waitForURL('**/modulos/modulo5.html',{timeout:15000});
   record('Anterior navega M6 → M5',new URL(routePage.url()).pathname.endsWith('/modulos/modulo5.html'));
   await routePage.close();
+  const returnPage=await browser.newPage({viewport:{width:1366,height:900}});
+  const returnErrors=[];returnPage.on('pageerror',e=>returnErrors.push(e.message));
+  for(let number=1;number<=12;number++){
+   const response=await returnPage.goto('http://127.0.0.1:4173/modulos/modulo'+number+'.html',{waitUntil:'networkidle',timeout:60000});
+   const back=returnPage.locator('a[href="../index.html"]').first();
+   const backState=await back.evaluate(a=>({href:a.getAttribute('href'),text:a.textContent.trim(),visible:a.getBoundingClientRect().width>0&&a.getBoundingClientRect().height>0}));
+   record('Volver al Índice M'+number+' apunta al portal',response?.status()===200&&await back.count()===1&&backState.href==='../index.html'&&backState.text.includes('Volver al Índice Principal')&&backState.visible,JSON.stringify(backState));
+   if(number===1){
+    const topCount=await returnPage.locator('a[href="#inicio-modulo"]').count();
+    record('M1 conserva tres enlaces de volver al inicio',topCount===3,'count='+topCount);
+   }
+   await back.click();
+   await returnPage.waitForURL('**/index.html',{timeout:15000});
+   await returnPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
+   record('Retorno al índice desde M'+number,new URL(returnPage.url()).pathname.endsWith('/index.html'));
+  }
+  record('Retorno al índice sin excepciones JS M1–M12',returnErrors.length===0,returnErrors.join(' | '));
+  await returnPage.close();
   const deepPage=await browser.newPage({viewport:{width:390,height:844}});
   const deepResponse=await deepPage.goto('http://127.0.0.1:4173/modulos/modulo3.html#tema-m3-1',{waitUntil:'networkidle',timeout:60000});
   await deepPage.waitForFunction(()=>document.activeElement?.id==='tema-m3-1'&&document.querySelector('#tema-m3-1')?.getAttribute('aria-expanded')==='true'&&document.querySelector('#tema-m3-1')?.nextElementSibling?.style.display==='block',{timeout:15000});
