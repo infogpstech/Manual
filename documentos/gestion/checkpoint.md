@@ -1351,3 +1351,13 @@
 - M5 sin h4; M7 sin h5; M8 no contiene el heading «Tabla de Fallas Comunes» ni h4 pendiente.
 - QA `47397117165`: navegación 161/161 PASS; responsive 84/84 PASS; axe 0 violaciones y 0 críticos/serios; incomplete en M2/M7/M8/M10/M12; M3/M4/M5/M6 sin incomplete.
 - Pendiente solo lector de pantalla manual en Beta.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — cierre de corrección de batería M4 (2026-12-04)
+- Estado: COMPLETADA para implementación, Code Review y QA automatizado.
+- Advertencia M4 corregida en commit `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6`; restaurada/preservada en `8fa9d91a6a030538d61a99b4e851c278c2f834e1`. Se mantiene la recomendación expresa de no desconectar la batería durante la instalación.
+- Code Review estático favorable: un párrafo, sin cambios estructurales ni de pinouts, relés, diagramas o compatibilidad.
+- QA run `47397117165`: responsive, navegación/teclado y axe-core M1–M12, tres jobs SUCCESS; axe 0 violaciones/0 críticos/serios. Incomplete en M2/M7/M8/M10/M12; M4 sin incomplete.
+- Pages run `47397382305` SUCCESS. HEAD probado `bee44bcb21562b2a1e72e51db768c3f7d639a8db`; HEAD actual `8682c15a722fc0258d167c7bb16a24e9e11c949c` agrega cuatro commits documentales únicamente, sin cambios de producción.
+- Pendiente global no bloqueante: Beta física y lector de pantalla manual. No declarar validación OEM de procedimientos técnicos dependientes de modelo.
+- Siguiente bloque de implementación: continuar `MAN-UX-INTRO-IMG-001` y la matriz global de correspondencia DOCX/PDF→M1–M12, evitando repetir Parte I, II, V y VII ya cotejadas.

@@ -35,3 +35,12 @@
 - Acción inmediata derivada: corregir la redacción de la advertencia de batería en M4, tras respaldo exacto y revisión delimitada.
 - Mantener pendientes los detalles técnicos de motocicletas, conexiones y terminales que requieren validación OEM/técnica.
 - QA automatizado global previo al inicio: run 47321989608, tres jobs SUCCESS (axe-core, navegación/teclado y responsive); Pages run 47321988054 SUCCESS. Esto valida el HEAD previo a cualquier corrección futura, no la corrección todavía no aplicada.
+
+
+## Cierre de la corrección M4 (2026-12-04)
+- La advertencia vigente indica: «El manual recomienda no desconectar la batería del vehículo durante la instalación», conforme a Parte III, párrafo 56, y `Normas_repositorio.md`.
+- La modificación se aplicó en `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6` y se preservó en `8fa9d91a6a030538d61a99b4e851c278c2f834e1`.
+- Code Review estático: favorable; un párrafo modificado, sin cambios de estructura ni de instrucciones técnicas adyacentes.
+- QA de regresión `47397117165`: tres jobs SUCCESS (responsive, navegación/teclado y axe-core). Axe: 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12; M4 sin incomplete.
+- GitHub Pages `47397382305`: SUCCESS. HEAD actual difiere del commit probado solo en cuatro commits documentales, sin archivos de producción modificados.
+- Resultado: corrección cerrada para el alcance editorial y automatizado. La validación OEM de procedimientos de motocicleta/terminales permanece fuera de alcance; Beta manual global no se declara completada.

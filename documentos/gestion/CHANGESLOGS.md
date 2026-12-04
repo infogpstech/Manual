@@ -2341,3 +2341,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-SEM-077.md, documentos/gestion/Plan_implementacion_UX023.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-077 | Jerarquía estática verificada M2/M3/M4/M5/M7/M8; QA navegación 161/161, responsive 84/84, axe 0 violaciones; queda lector de pantalla manual. |
+
+
+| 2026-12-04 | documentos/gestion/Tareas_activas_29.md, documentos/gestion/Plan_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Cierre documental de la corrección de batería M4: Code Review favorable, responsive/navegación/axe-core 3/3 jobs SUCCESS, 0 violaciones axe y Pages SUCCESS. Se conserva pendiente la Beta manual global. |
