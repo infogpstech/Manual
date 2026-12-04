@@ -199,9 +199,10 @@ const results=[]; const failures=[];
   ];
   const page=await browser.newPage({viewport:{width:1366,height:900},deviceScaleFactor:1});
   const embedResponses=new Map();
-  page.on('response',response=>{const url=response.url();if(url.includes('youtube-nocookie.com/embed/'))embedResponses.set(url,response.status());});
+  page.on('response',response=>{const url=response.url();if(url.includes('youtube-nocookie.com/embed/')){const id=new URL(url).pathname.split('/').pop();embedResponses.set(id,response.status());}});
   try{
    const response=await page.goto('http://127.0.0.1:4173/modulos/modulo7.html',{waitUntil:'domcontentloaded',timeout:60000});
+   const frameWaiters=expectedEmbeds.map(item=>page.waitForEvent('framenavigated',{predicate:frame=>frame.url().startsWith('https://www.youtube-nocookie.com/embed/'+item.id),timeout:30000}).then(()=>true).catch(()=>false));
    const buttons=page.locator('.accordion');
    for(let i=0;i<await buttons.count();i++){const button=buttons.nth(i);if(await button.getAttribute('aria-expanded')!=='true')await button.click();}
    const iframeData=await page.locator('iframe[src*="youtube-nocookie.com/embed/"]').evaluateAll(frames=>frames.map(frame=>({src:frame.src,title:frame.title,loading:frame.loading})));
@@ -212,19 +213,20 @@ const results=[]; const failures=[];
    if(uniqueIds.size!==expectedEmbeds.length||expectedEmbeds.some(item=>!ids.includes(item.id)))failures.push('M7 embeds: IDs faltantes, duplicados o inesperados '+JSON.stringify(ids));
    if(iframeData.some((frame,index)=>frame.title!==expectedEmbeds[index]?.title||new URL(frame.src).hostname!=='www.youtube-nocookie.com'))failures.push('M7 embeds: título u host no coincide con el registro esperado '+JSON.stringify(iframeData));
    await page.locator('iframe[src*="youtube-nocookie.com/embed/"]').evaluateAll(frames=>frames.forEach(frame=>frame.loading='eager'));
+   const navigationResults=await Promise.all(frameWaiters);
    const frameResults=[];
    for(const item of expectedEmbeds){
     const frameUrl='https://www.youtube-nocookie.com/embed/'+item.id;
     let frameLoaded=false,frameError=null,videoElementCount=0,playerError='';
     try{
      const frame=page.frames().find(candidate=>candidate.url().startsWith(frameUrl));
-     if(!frame)throw new Error('frame no creado');
+     if(!frame||!navigationResults[expectedEmbeds.indexOf(item)])throw new Error('frame no completó la navegación externa');
      await frame.waitForLoadState('domcontentloaded',{timeout:30000});
      frameLoaded=true;
      videoElementCount=await frame.locator('video').count().catch(()=>0);
      playerError=await frame.locator('.ytp-error').innerText({timeout:1500}).catch(()=> '');
     }catch(error){frameError=error.message;}
-    const status=embedResponses.get(frameUrl)??null;
+    const status=embedResponses.get(item.id)??null;
     if(status!==200)failures.push('M7 embed '+item.id+': HTTP externo '+(status??'sin respuesta'));
     if(!frameLoaded)failures.push('M7 embed '+item.id+': frame no cargó ('+frameError+')');
     if(playerError.trim())failures.push('M7 embed '+item.id+': reproductor informa error '+playerError.trim().slice(0,180));
