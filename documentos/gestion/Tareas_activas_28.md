@@ -369,3 +369,9 @@ Fecha: 2026-12-03.
 - Parte IV: integrador de relé de motocicleta ejecutado con éxito en run 47254852055; QA global PASS, revisión técnica por compatibilidad de modelo pendiente.
 - Partes V–VI: procedimientos de corte específicos permanecen excluidos del manual general por dependencia de modelo/diagrama y riesgo; criterios generales de M7 §7.5 conservados.
 - Siguiente: revisión editorial focalizada de las secciones integradas de partes II–IV y de medios originales; registrar solo discrepancias demostrables, sin duplicar texto ni universalizar procedimientos.
+
+
+### MAN-WORD-MIGRATION-002 — M5 coherencia de desarmadores
+- Revisión editorial detectó una contradicción entre el párrafo principal y una viñeta de «Desarmadores»: la viñeta permitía palanquear clips con desarmador plano pese a recomendar herramientas plásticas.
+- Se corrige: desarmador plano solo para tapas/puntos de fijación diseñados para él; clips de presión y molduras con herramientas plásticas.
+- Cambio acotado en M5; ejecutar QA de regresión y revisar el resto del lote 2D.

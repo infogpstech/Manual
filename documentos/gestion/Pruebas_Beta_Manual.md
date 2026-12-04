@@ -119,3 +119,7 @@ M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 
 | Beta en dispositivos físicos y lector de pantalla | Pendiente; no simulada |
 
 Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-manual-137, qa-navigation-manual-137 y qa-accessibility-manual-137.
+
+
+## M5 — coherencia de herramientas de desmontaje
+- [ ] Confirmar en móvil y escritorio que la indicación de desarmadores reserva la herramienta plana a tapas/puntos de fijación compatibles y recomienda herramientas plásticas para clips de presión.

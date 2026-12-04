@@ -649,3 +649,9 @@
 - Artefactos de QA publicados: qa-visual-manual-137, qa-navigation-manual-137 y qa-accessibility-manual-137. El éxito del job axe no se interpreta como cero hallazgos; el informe debe conservarse para revisión manual de resultados incomplete.
 - Se valida que M12 mantiene nombres accesibles únicos para sus cuatro tablas y que el integrador aplica etiquetas basadas en encabezados. La tabla de especificaciones conserva «Especificaciones técnicas».
 - Beta física y revisión de lector de pantalla siguen pendientes; no se simulan. Rama de trabajo: redesign/manual-ux-2026-11-30. main protegida sin modificaciones.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — coherencia de uso de desarmadores M5
+- En la revisión editorial posterior al QA global se detectó una contradicción dentro de la subsección «Desarmadores»: el párrafo principal recomendaba herramientas plásticas para clips de presión, pero una viñeta todavía permitía usar un desarmador plano para liberar seguros o grapas.
+- Se corrige la viñeta para reservar el desarmador plano a tapas y puntos de fijación diseñados para esa herramienta; los clips de presión y molduras se liberan con herramientas plásticas.
+- Cambio acotado a una viñeta de M5. No se amplía el procedimiento ni se cambia el alcance técnico. QA de regresión pendiente.

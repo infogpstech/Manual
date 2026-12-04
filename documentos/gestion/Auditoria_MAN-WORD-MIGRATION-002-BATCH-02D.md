@@ -13,3 +13,10 @@ Se aclara que el desarmador plano se usa para tapas o puntos de fijación cuando
 
 ## Pruebas
 Diff acotado a dos frases de la subsección Desarmadores. QA responsive, navegación y axe pendientes.
+
+
+## Revisión editorial posterior — coherencia de indicaciones
+- Se detectó una contradicción residual en la lista «Uso correcto»: permitía usar desarmador plano para liberar seguros o grapas, aunque el texto principal recomendaba herramientas plásticas para clips de presión.
+- Corrección aplicada en M5: el desarmador plano se limita a tapas y puntos de fijación diseñados para esa herramienta; los clips de presión y molduras se liberan con herramientas plásticas.
+- Alcance: una viñeta, sin alterar otras recomendaciones ni introducir instrucciones no respaldadas.
+- Estado: corrección aplicada; QA de regresión pendiente.
