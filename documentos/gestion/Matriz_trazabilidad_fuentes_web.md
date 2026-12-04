@@ -1780,3 +1780,9 @@ Esta actualización añade el estado de implementaciones recientes sin sustituir
 - Parte II, imagen 5, etiqueta tres herramientas: llave de ratchet, llaves fijas milimétricas y palanca saca seguros. M5 ya mostraba una imagen con esas herramientas y una pinza de corte diagonal, pero carecía de nombres en texto corrido.
 - M5 ahora enumera los tres elementos explícitamente etiquetados en la fuente bajo «Otras herramientas», sin atribuir procedimientos no documentados. La pinza de corte diagonal permanece identificada solo en el texto alternativo de su imagen independiente.
 - Materiales terminales/relay/cinta/cinchos ya se incluyen en M5; no se añade adhesivo ni modelo comercial de relay sin datos de uso/compatibilidad.
+
+
+### MAN-SRC-011-G-TOOLS — cotejo final Parte II/M5 (2026-12-04)
+- La imagen 5 es un collage de herramientas con tres etiquetas visibles; M5 ya tenía una imagen equivalente y ahora añade sus nombres como texto.
+- Imagen 6 (adhesivo) y cinta doble cara de imagen 9 no se integran porque la fuente no explica aplicación ni compatibilidad. Imagen 8 identifica un relé comercial 12 V/30 A mientras el texto circundante también dice 12/24 V; no se traslada esa especificación a la guía general. Imagen 10 es un icono de advertencia, no un relé.
+- M5: QA 390/768/1366 PASS; axe 0 violaciones/0 incomplete; responsive 84/84 y navegación 156/156; Pages SUCCESS.

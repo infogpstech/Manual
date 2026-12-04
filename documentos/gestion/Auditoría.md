@@ -5748,3 +5748,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-SRC-011-G-TOOLS — implementación editorial (2026-12-04)
 - M5 añade los nombres de tres herramientas complementarias identificadas explícitamente en el medio de fuente: ratchet, llaves fijas milimétricas y palanca saca seguros. La pinza de corte diagonal permanece descrita únicamente en el alt de su imagen independiente.
 - Cambio limitado a un párrafo y una lista de cuatro elementos; sin procedimientos ni especificaciones no respaldadas.
+
+
+### MAN-SRC-011-G-TOOLS — cierre editorial y QA (2026-12-04)
+- M5 lista las tres herramientas etiquetadas en la fuente bajo «Otras herramientas». El diff de producción es un párrafo y una lista; sin cambios de imágenes, CSS, JS o contenido técnico previo.
+- QA responsive 84/84 PASS; M5 390/768/1366 sin overflow/recursos rotos/alt ausentes/errores. Axe M5 0 violaciones/0 incomplete; navegación 156/156; Pages SUCCESS.
+- MAN-SRC-011-G-TOOLS COMPLETADA.
+
+### MAN-UX-IMG-GAPS-001 — subfases M8/M9 cerradas (2026-12-04)
+- M8 diagnóstico seis pasos y M9 factibilidad cinco pasos verificados en mockups 360/390/768/1366 y producción 390/768/1366. Sin overflow, imágenes rotas, alt ausentes o errores.
+- Responsive 84/84 y navegación 156/156 PASS; axe 0 violaciones/0 fatales. M8 conserva incomplete de contraste en celdas de tabla móvil; M9 sin incomplete. La tarea general continúa parcial por recursos pendientes de procedencia/validación.

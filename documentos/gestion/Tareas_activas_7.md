@@ -857,7 +857,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Diseño:** mantener la lista ordenada semántica y su texto literal; aplicar tarjetas neutras numeradas en una columna responsive. No añadir flechas, decisiones, compatibilidades ni pasos nuevos.
 - **Respaldos:** M9 blob `9831847eeeefcf320926f9bf7f5d01ff554776e8`; CSS blob `3b86ddeac0e75a077b34548c65d5791f00c14799`; mockup M9 blob `c87ba098253a81fea008b721d204bd0715ea2d43`.
 - **Alcance:** clase `.feasibility-flow` en M9 y estilo CSS aislado; mockup alineado. No crear assets, no modificar texto técnico, no cambiar categorías de vehículos ni criterios OEM.
-- **Estado:** auditoría y diseño completados; implementación pendiente.
+- **Estado:** implementación y QA responsive completados; subfase cerrada.
 
 
 ### Resultado MAN-UX-IMG-GAPS-001 — flujo de factibilidad M9 (2026-12-02)
@@ -875,7 +875,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Diseño:** tarjetas numeradas en una columna responsive, lista ordenada semántica; mantener explícita la inspección no invasiva y el paso final condicionado a causa identificada y procedimiento autorizado.
 - **Respaldos:** M8 blob `d25710dd172932ac0b31ee4191dd6be1df4e9213`; CSS blob `8b3a430cf817e3928369bbc55a8eda0f81dc7f81`; mockup M8 blob `86ef1022f7badb0a61bc1e652e52a705092c52d8`.
 - **Alcance:** clase `.diagnostic-flow` en la lista inicial; CSS aislado y mockup alineado. No cambiar la tabla de fallas ni las listas de reclamos.
-- **Estado:** auditoría y diseño completados; implementación pendiente.
+- **Estado:** implementación y QA responsive completados; subfase cerrada.
 
 
 ### Resultado MAN-UX-IMG-GAPS-001 — flujo inicial de diagnóstico M8 (2026-12-02)
@@ -1039,3 +1039,17 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Los materiales de la fuente (terminales, relay, cinta aislante y cinchos) ya están representados en M5 con condición de servicio para el relay/SOS. No se añade el adhesivo ni se especifica un relay comercial/voltaje, porque la fuente no aporta función/compatibilidad suficiente.
 - Respaldo M5 previo: blob `ce145f669110919eae118ca5655dc0061e220339`; copia exacta en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-011-G-TOOLS/modulo5.html`.
 - Pendiente: Code Review y QA responsive/navegación/axe/Pages.
+
+
+### Cierre MAN-SRC-011-G-TOOLS — QA de M5 (2026-12-04)
+- La lista textual de «Otras herramientas» contiene únicamente las tres herramientas explícitamente etiquetadas en Parte II: llave de ratchet, juego de llaves fijas milimétricas y palanca saca seguros. La pinza de corte diagonal se mantiene descrita en el alt de su imagen independiente.
+- Code Review del diff `2b72a9b...90b31bd`: único cambio de producción, un párrafo y una lista de tres elementos en M5; no cambia texto técnico previo, imágenes, CSS, JS ni navegación. Respaldo exacto previo conservado.
+- QA run `47374643241`: responsive 84/84 PASS, 0 incidencias; M5 a 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores.
+- Axe M5: 0 violaciones y 0 incomplete a 390/1366. Navegación/teclado global 156/156 PASS. Pages `47374639636` SUCCESS.
+- MAN-SRC-011-G-TOOLS COMPLETADA.
+
+### MAN-UX-IMG-GAPS-001 — cierre QA de subfases M8/M9 (2026-12-04)
+- M8 §8.1.1 conserva una lista semántica de seis pasos con `.diagnostic-flow`; M9 §9.1 conserva cinco criterios con `.feasibility-flow`. CSS compartido y aislado, sin duplicar contenido.
+- Mockups M8/M9: 360/390/768/1366, HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores. Producción M8/M9: 390/768/1366 con los mismos resultados.
+- QA run `47374643241`: responsive global 84/84 PASS; navegación 156/156 PASS; axe 0 violaciones/0 fatales. M9 sin incomplete; M8 presenta una comprobación `color-contrast` incompleta en celdas de tabla parcialmente cubiertas en móvil, no en el flujo diagnóstico. Pages `47374639636` SUCCESS.
+- Subfases M8 y M9 cerradas; MAN-UX-IMG-GAPS-001 permanece PARCIAL por otros recursos/ubicaciones no integrados (M1/M10 y medios pendientes de procedencia/validación).

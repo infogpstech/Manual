@@ -1162,3 +1162,14 @@
 - M5 «Otras herramientas» enumera ratchet, llaves fijas milimétricas y palanca saca seguros, conforme a los nombres identificados en la imagen fuente. La pinza de corte diagonal mantiene su descripción en el alt de la imagen independiente.
 - Sin instrucciones de uso añadidas ni especificaciones técnicas inferidas. Respaldo exacto M5: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-011-G-TOOLS/modulo5.html` (blob previo `ce145f669110919eae118ca5655dc0061e220339`).
 - Comparación inversa, Code Review y QA pendientes.
+
+
+## MAN-CP-MAN-SRC-011-G-TOOLS — cierre (2026-12-04)
+- M5 incorpora como texto los tres nombres visibles en la fuente Parte II: llave de ratchet, llaves fijas milimétricas y palanca saca seguros. No se infieren funciones ni especificaciones.
+- Code Review: cambio de producción limitado a un párrafo y lista; respaldo M5 disponible. QA run `47374643241`: responsive 84/84 PASS; M5 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; axe M5 0 violaciones/0 incomplete; navegación 156/156 PASS; Pages `47374639636` SUCCESS.
+- MAN-SRC-011-G-TOOLS COMPLETADA.
+
+## MAN-CP-MAN-UX-IMG-GAPS-001 — QA subfases M8/M9 (2026-12-04)
+- M8 `.diagnostic-flow`: seis pasos; M9 `.feasibility-flow`: cinco pasos. Semántica `ol/li` y contenido preservados.
+- QA mockups M8/M9 360/390/768/1366 y producción 390/768/1366 PASS; responsive 84/84, navegación 156/156; axe 0 violaciones/0 fatales. M8 tiene incomplete de contraste en tabla móvil; los flujos no presentan hallazgos. Pages SUCCESS.
+- Subfases M8/M9 cerradas; MAN-UX-IMG-GAPS-001 sigue parcial por otros recursos pendientes.

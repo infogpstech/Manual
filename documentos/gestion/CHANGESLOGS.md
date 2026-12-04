@@ -2256,3 +2256,7 @@
 
 
 | 2026-12-04 | modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011-G-TOOLS | Ajuste de precisión de trazabilidad: la lista textual incluye solo las tres herramientas etiquetadas explícitamente en la fuente; la pinza diagonal queda descrita en su alt independiente. |
+
+
+| 2026-12-04 | modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011-G-TOOLS | Cierre: lista textual de tres herramientas con respaldo en etiquetas de fuente; QA responsive 84/84, navegación 156/156, axe M5 sin violaciones/incomplete y Pages SUCCESS. |
+| 2026-12-04 | modulos/modulo8.html, modulos/modulo9.html, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-GAPS-001 | Cierre QA de flujos M8/M9: seis pasos de diagnóstico y cinco criterios de factibilidad; mockups y producción responsive PASS, navegación PASS, axe sin violaciones; tarea general permanece parcial. |
