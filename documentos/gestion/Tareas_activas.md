@@ -1010,3 +1010,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Inspección visual y trazabilidad de image25–42 completadas; no se aprueba inserción a M6. La imagen de herramientas ya existente cubre image27/31; image29/30 quedan condicionadas a licencia, procedencia y modelo; cableado/instalación se excluye.
 - Duplicados exactos image25/28, image27/31, image29/33.jpeg e image32/36.jpeg.
 - Auditoría y plan en documentos/gestion; sin modificación de HTML/assets. Próximo: MAN-UX-INTRO-IMG-001, siguiente brecha sustentada por matriz global.
+
+
+### Corrección de estado MAN-UX-IMG-MATRIX-004B — image16 M3
+- La afirmación antigua de que image16 Parte II faltaba en M3 quedó obsoleta: ya está publicada como `m3_aseguramiento_area_trabajo.webp`, HTML línea 172, desde commit `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e`.
+- QA global run 47332026121 SUCCESS. No duplicar el recurso ni tratarlo como pendiente.

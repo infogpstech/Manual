@@ -811,3 +811,10 @@
 - Duplicados exactos confirmados: image25/28, image27/31, image29/33.jpeg e image32/36.jpeg.
 - Decisión: no se modifica M6 ni assets; no hay inserción aprobada. Auditoría `Auditoria_MAN-UX-M6-VISUAL-003B.md`, plan `Plan_MAN-UX-M6-VISUAL-003B.md`.
 - Siguiente: continuar MAN-UX-INTRO-IMG-001 con la próxima brecha de medios/módulo sustentada por la matriz global.
+
+
+## MAN-CP-MAN-UX-IMG-MATRIX-004B-CORRECTION — actualización de estado (2026-12-04)
+- La infografía Parte II image16 ya está publicada en M3 como `assets/images/m3_aseguramiento_area_trabajo.webp`, HTML línea 172.
+- Commit de integración: `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e` (MAN-UX-IMG-MATRIX-004C).
+- QA global posterior: run 47332026121 SUCCESS (responsive, navegación/teclado y axe-core).
+- Se corrige la afirmación obsoleta de 004B: no queda pendiente insertar image16 ni se debe duplicar. Auditoría global actualizada.

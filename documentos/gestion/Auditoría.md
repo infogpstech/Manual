@@ -5569,3 +5569,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### Cierre QA MAN-UX-PRESABERES-002 y MAN-UX-TOOLS-003A (2026-12-04)
 - M1 presaberes: los cuatro apartados fuente permanecen en orden; axe 0 violaciones y 0 incomplete en 390/1366; responsive y navegación global PASS. MAN-UX-PRESABERES-002 queda COMPLETADA.
 - M5 multímetro 003A: descripción segura y advertencia sobre escalas de resistencia/corriente en circuitos energizados están presentes; QA global responsive/axe PASS. 003A queda COMPLETADA. La figura original image13 con marca de agua sigue excluida; 003B permanece bloqueada por derechos/procedencia.
+
+
+### Corrección de estado MAN-UX-IMG-MATRIX-004B — infografía M3 image16 (2026-12-04)
+- La auditoría histórica 004B afirmaba que la infografía Parte II image16 no estaba publicada. La revisión actual de `modulos/modulo3.html` confirma que sí está integrada en la línea 172 como `assets/images/m3_aseguramiento_area_trabajo.webp`, con alt que describe las cinco verificaciones.
+- El asset se incorporó en commit `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e` («feat(MAN-UX-IMG-MATRIX-004C): publicar infografía original en M3»), por lo que la limitación de acceso binario registrada en 004B quedó resuelta posteriormente.
+- QA posterior del sitio completo: run 47332026121 SUCCESS; jobs de responsive, navegación/teclado y axe-core completados con éxito. No se afirma revisión manual de cada detalle visual del arte original.
+- Estado corregido: image16 está publicada; no crear una segunda copia ni mantenerla como pendiente. La matriz 004B queda supersedida por la integración 004C y este registro de corrección.

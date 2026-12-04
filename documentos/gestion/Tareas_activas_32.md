@@ -17,3 +17,10 @@ Fecha: 2026-12-04.
 - **Decisión:** M6 no requiere más imágenes de Parte III con la evidencia disponible. No se modificó HTML ni assets.
 - Investigación externa de licencias/OEM no confirmada en esta sesión; no inventar autorizaciones.
 - **Siguiente:** continuar MAN-UX-INTRO-IMG-001, buscar la siguiente brecha documentada en módulos/fuentes sin repetir tareas completadas.
+
+
+## MAN-UX-IMG-MATRIX-004B-CORRECTION — infografía Parte II image16
+- **Estado:** resuelta por integración previa, confirmada en HEAD de esta sesión.
+- M3 línea 172 referencia `assets/images/m3_aseguramiento_area_trabajo.webp`; integración commit `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e` (004C).
+- QA global run 47332026121 SUCCESS; responsive, navegación/teclado y axe-core jobs SUCCESS.
+- Se corrige el estado obsoleto de auditoría 004B. No se modifica HTML/assets ni se duplica el medio.
