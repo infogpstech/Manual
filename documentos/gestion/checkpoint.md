@@ -1314,3 +1314,11 @@
 - Causa: el navegador desenfocaba el control del sidebar antes del evento `click`; la detección de foco era tardía.
 - Fix: capturar `sidebar.contains(document.activeElement)` en `pointerdown` antes del clic exterior; al cerrar, enfocar el toggle solo cuando el clic no selecciona otro control. Se conserva la prioridad de foco para controles externos seleccionados.
 - Harness actualizado para exigir el retorno al toggle en el backdrop no enfocable. QA Chromium pendiente.
+
+
+## MAN-CP-MAN-SRC-079 — implementación editorial (QA pendiente)
+- M3 renombra el flujo de seis pasos como «Resumen general del proceso de instalación» y aclara que no sustituye la recepción detallada; acordeón renombrado «3.1. Recepción y preparación para la instalación».
+- PDF fuente pp. 23–32: pasos 1–6 y 8–11; el paso 7 no aparece en índice ni páginas revisadas. No se inventa paso ni se altera la numeración propia continua 3.1.1–3.1.10.
+- Identificación: marca, modelo, color, año, placa y VIN; discrepancia obliga a detener, registrar en OT, reportar al supervisor y no iniciar hasta confirmar.
+- M3 anterior respaldado en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`, blob `e568325e00eb16035003b532f7911a9bc81f8d2b`.
+- QA responsive/navegación/axe pendiente.

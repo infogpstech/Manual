@@ -5895,3 +5895,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La ejecución Chromium 160/161 mostró un defecto real: el drawer se cerraba, pero el foco terminaba en `body`. El clic en una zona no enfocable del backdrop hace que el navegador retire el foco del control del sidebar antes del evento `click`; por ello, la lectura de `document.activeElement` dentro del listener era tardía.
 - Se añadió un listener `pointerdown` que registra si el foco estaba dentro del sidebar antes del clic exterior. El listener `click` combina ese estado con el foco actual; si el clic no selecciona otro control, devuelve el foco al toggle. Si sí selecciona un control, mantiene el foco en ese control.
 - El test Playwright vuelve a exigir foco en el toggle para clic en backdrop no enfocable. QA pendiente.
+
+
+### MAN-SRC-079 — implementación editorial (2026-12-04)
+- Se confirmó en el PDF fuente pp. 23–32 que el flujo de seis pasos de M3 no corresponde a recepción: incluye etapas de instalación, pruebas y cierre. Se renombró como «Resumen general del proceso de instalación» y se aclaró su relación con el protocolo detallado.
+- El título del acordeón se ajustó a «3.1. Recepción y preparación para la instalación».
+- La fuente PDF enumera 1–6 y 8–11; no aparece un paso 7 en el índice ni en las páginas revisadas. No se inventa contenido ni se renumera la secuencia propia 3.1.1–3.1.10 de M3.
+- La identificación ya incluía año y VIN; se reforzó el tratamiento de discrepancias: detener, registrar en OT, reportar al supervisor y no iniciar hasta confirmar.
+- Respaldo M3 previo: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`, blob `e568325e00eb16035003b532f7911a9bc81f8d2b`.
+- QA pendiente.

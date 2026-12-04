@@ -2326,3 +2326,6 @@
 
 
 | 2026-12-04 | assets/js/navigation.js, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Fix: capturar foco previo al clic exterior en pointerdown para evitar que el foco termine en body; restaurar toggle solo si no se seleccionó otro control. QA pendiente. |
+
+
+| 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-SRC-079.md, documentos/gestion/Plan_MAN-SRC-079.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-079 | Se aclara que el flujo de seis pasos es general de instalación; se renombra; se registra que la fuente salta del paso 6 al 8; se refuerza detención, registro en OT y reporte por discrepancia de identidad. QA pendiente. |

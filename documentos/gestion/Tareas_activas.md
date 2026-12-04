@@ -417,12 +417,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-079 — coherencia del flujo de recepción y verificación de identidad
-- **Estado:** hallazgos editoriales confirmados; implementación pendiente.
-- Definir si el flujo de seis pasos de M3 es un flujo general de instalación o de recepción. Si es general, reubicar/renombrar en la sección correcta; si es de recepción, reemplazarlo por la secuencia de 11 pasos de la fuente aprobada.
-- Confirmar numeración 1,2,3,4,6,7,8,9,10 y determinar si falta apartado 5 o si los títulos se renumeraron parcialmente.
-- Ampliar la lista de identificación para incluir año y VIN cuando corresponda, según formulario y procedimiento vigente.
-- Añadir criterio claro de detener y reportar cuando los datos de orden y vehículo no coincidan, con responsable y registro.
-- Respaldar M3 antes de editar; mantener separada la validación técnica de los procedimientos eléctricos.
+- **Estado:** implementación editorial aplicada; QA responsive/navegación/axe pendiente.
+- El flujo de seis pasos se clasificó como resumen general de instalación porque incluye recepción, montaje, pruebas y cierre; se renombró como «Resumen general del proceso de instalación» y se aclaró que no sustituye el protocolo detallado de recepción.
+- El acordeón se renombró «3.1. Recepción y preparación para la instalación».
+- Cotejo con PDF fuente pp. 23–32: la tabla de contenido enumera los pasos 1–6 y 8–11; el número 7 no aparece ni tiene apartado en esas páginas. No se inventa ni se inserta un paso. M3 mantiene su numeración propia y continua 3.1.1–3.1.10.
+- La identidad ya incluye marca, modelo, color, año de fabricación, placa y VIN. La discrepancia ahora exige detener la recepción, registrarla en la OT, reportarla al supervisor y no iniciar la intervención hasta confirmar los datos.
+- Respaldo exacto M3 previo en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-079/modulos__modulo3.html`. La validación técnica de procedimientos eléctricos sigue separada.
 
 
 ### MAN-UX-SEM-080 — limpieza de contenedores vacíos
