@@ -104,3 +104,9 @@ Fecha: 2026-12-04.
 - Se retiró de M7 §7.2.3 la prueba invasiva de cortar un conductor como método de identificación; se exige documentación OEM exacta, métodos no invasivos autorizados y escalamiento.
 - QA `47349228619` SUCCESS: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos-serios; M7 tiene 1 incomplete por iframe externo. Pages `47349227199` SUCCESS.
 - MAN-UX-CUT-METHODS-005 permanece parcialmente abierta por procedimientos detallados no validados.
+
+
+## MAN-UX-IMG-073 — cierre QA automatizado de alt
+- **Estado:** COMPLETADA para verificación de navegador; lector de pantalla manual pendiente.
+- Run `47332026121` SUCCESS: responsive 83/83, 0 incidencias; M3/M4/M7 a 390/768/1366 sin imágenes rotas ni alt ausentes.
+- axe-core M3/M4 sin incomplete; M7 1 incomplete por iframe externo, 0 violaciones. Navegación y Pages `47332023819` SUCCESS.

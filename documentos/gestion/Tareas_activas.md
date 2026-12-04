@@ -1073,3 +1073,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Diff limitado al párrafo (+2/-2); 9 IDs únicos y HTML balanceado.
 - Run `47349228619` SUCCESS: responsive 84/84, 0 incidencias; navegación SUCCESS; axe 0 violaciones y 0 críticos/serios. M7 conserva 1 incomplete por iframe externo; accesibilidad global REVIEW.
 - Pages `47349227199` SUCCESS. MAN-UX-CUT-METHODS-005 sigue abierta para procedimientos restantes sujetos a OEM.
+
+
+### Cierre QA MAN-UX-IMG-073 — alt M3/M4/M7
+- **Estado:** ocho alt aplicados y QA automatizado completado.
+- Run `47332026121` SUCCESS: responsive 83/83, 0 incidencias; M3/M4/M7 a 390/768/1366 sin imágenes rotas ni alt ausentes.
+- axe-core M3/M4 sin incomplete; M7 sin violaciones, con 1 incomplete por iframe externo. Navegación y Pages SUCCESS (`47332023819`).
+- Lector de pantalla/manual Beta pendiente; no se declara accesibilidad global completa.

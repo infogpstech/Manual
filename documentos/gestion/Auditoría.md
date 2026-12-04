@@ -5592,3 +5592,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - axe-core: M6 a 390/1366 px con 0 violaciones, 0 hallazgos críticos/serios y 0 incomplete. El informe global permanece REVIEW por incomplete en M2/M7/M8/M10/M12.
 - Navegación/teclado del mismo run: SUCCESS; Pages build/deployment `47332023819` SUCCESS.
 - Se cierra la validación automatizada del acordeón 6.4. No se declara completada la prueba física de limpieza ni lector de pantalla; permanecen en Beta.
+
+
+### Cierre QA de navegador — MAN-UX-IMG-073 (2026-12-04)
+- Run `47332026121` SUCCESS: responsive 83 ejecuciones, 0 incidencias; M3/M4/M7 incluidos a 390/768/1366 px, sin imágenes rotas ni atributos alt ausentes.
+- axe-core: M3/M4 sin incomplete en 390/1366; M7 sin violaciones ni hallazgos críticos/serios, pero mantiene 1 `frame-tested` incomplete por iframe externo. No declarar accesibilidad global cerrada.
+- Navegación/teclado SUCCESS; Pages `47332023819` SUCCESS.
+- Se cierra la validación automatizada de presencia de alt y rutas. La prueba manual con lector de pantalla permanece pendiente de Beta.

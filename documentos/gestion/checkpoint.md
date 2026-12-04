@@ -901,3 +901,10 @@
 - Run `47349228619` SUCCESS: responsive 84 ejecuciones/0 incidencias, navegación SUCCESS, axe 0 violaciones/0 críticos-serios. M7 mantiene 1 incomplete por iframe externo; global REVIEW.
 - Pages `47349227199` SUCCESS.
 - MAN-UX-IGN-SAFE-012 cerrada; MAN-UX-CUT-METHODS-005 sigue abierta para contenido OEM específico pendiente.
+
+
+## MAN-CP-MAN-UX-IMG-073 — cierre de QA automatizado (2026-12-04)
+- Los ocho alt descriptivos permanecen aplicados; rutas y atributos comprobados en M3/M4/M7.
+- Run `47332026121` SUCCESS: responsive 83 ejecuciones/0 incidencias; M3/M4/M7 390/768/1366 sin imágenes rotas ni alt ausentes.
+- axe-core: M3/M4 sin incomplete; M7 conserva 1 incomplete de iframe externo, sin violaciones. Navegación SUCCESS; Pages `47332023819` SUCCESS.
+- Cierre de QA automatizado; lector de pantalla y pruebas manuales siguen pendientes de Beta.
