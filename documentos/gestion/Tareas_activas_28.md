@@ -302,3 +302,10 @@ Fecha: 2026-12-03.
 - La instrucción ahora indica expresamente orientar la hoja en dirección opuesta al cuerpo y al cableado interno; se conserva el resto de medidas ya integradas.
 - Fuente: Manual Borrador parte II, bloque «Navaja o cutter».
 - Pendiente: continuar cotejo de las siguientes omisiones confirmadas y ejecutar QA automatizado del lote.
+
+
+### MAN-WORD-MIGRATION-002 — cobertura del auditor Word→HTML M12
+- Estado: corrección aplicada; ejecución pendiente.
+- El auditor scripts/auditar_paridad_word_html.py amplía el recorrido de módulos M1–M11 a M1–M12 para incluir Dashcam JC371.
+- Los estados heurísticos siguen requiriendo validación humana; no se copian automáticamente candidatos.
+- Siguiente: ejecutar extracción/paridad, revisar candidatos confirmados de parte II y continuar partes I–VII.

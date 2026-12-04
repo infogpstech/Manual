@@ -2047,3 +2047,6 @@
 
 
 | 2026-12-04 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se precisa la orientación segura de la hoja del cúter, en dirección opuesta al cuerpo y al cableado interno, conforme a la parte II del borrador. |
+
+
+| 2026-12-04 | scripts/auditar_paridad_word_html.py, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se amplía la auditoría de paridad Word→HTML para incluir el módulo 12; los candidatos siguen sujetos a cotejo humano. |

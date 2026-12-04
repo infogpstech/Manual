@@ -587,3 +587,9 @@
 - Se precisa que la hoja debe orientarse en dirección opuesta al cuerpo y al cableado interno. Se conservan los cortes superficiales/progresivos, longitud mínima de hoja, cutter retráctil con bloqueo y mano fuera de la trayectoria.
 - No se agregan instrucciones ajenas a la fuente. Cambio registrado en el commit de esta actualización.
 - Rama: redesign/manual-ux-2026-11-30. main permanece sin cambios.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — cobertura de auditoría hasta M12
+- Se detecta que scripts/auditar_paridad_word_html.py solo recorría M1–M11 pese a existir M12 JC371.
+- Se amplía el inventario automático a M1–M12; se mantiene la clasificación como candidata y la obligación de cotejo humano, sin convertir POSIBLE_OMISION en omisión confirmada.
+- Validación automatizada pendiente de ejecución en Actions. Rama redesign/manual-ux-2026-11-30; main sin cambios.
