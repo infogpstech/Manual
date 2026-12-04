@@ -33,3 +33,10 @@ Fecha: 2026-12-04.
 ## Siguiente tarea
 
 Continuar MAN-UX-PARTV-IMG-006 con el cotejo contextual de los cuatro QR y medios dependientes de OEM. Registrar títulos/destino/permiso cuando exista verificación externa; mientras tanto, mantener los QR fuera del manual y avanzar con auditorías editoriales que no requieran esa validación.
+
+
+## MAN-UX-PARTV-IMG-006E — correlación QR/embeds
+- **Estado:** correspondencia local 4/4 completada; validación externa pendiente.
+- image10 → video de bomba tradicional; image11 → bomba tipo ignición; image12 → Sleep Mode; image29 → métodos de apagado en motocicletas.
+- Los cuatro IDs coinciden con iframes ya existentes en M7. No insertar QR ni duplicar enlaces.
+- No se afirma que los videos estén disponibles ni autorizados; verificar con responsable y navegador externo antes de liberar.

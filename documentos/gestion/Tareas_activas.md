@@ -968,3 +968,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **MAN-UX-RECEPTION-008:** solicitud de llaves/documentación, aseguramiento del área y procedimientos mecánico/Smart Key presentes en M3; QA global PASS.
 - **MAN-UX-RECEPTION-IMG-009:** matriz de Parte II revisada; image11 mantiene confirmación de privacidad pendiente y hdphoto1 es un relé distinto no publicado.
 - QA run 47327144457: 71/71 responsive, 129/129 navegación/teclado, 0 violaciones axe; M3/M4 sin incomplete y M7 solo `frame-tested` por iframe externo. Pages run 47327142626 SUCCESS.
+
+
+### Avance MAN-UX-PARTV-IMG-006E — QR correlacionados con embeds existentes (2026-12-04)
+- Los cuatro IDs de los QR image10/image11/image12/image29 coinciden exactamente con los cuatro iframes de M7: bomba tradicional, bomba tipo ignición, Sleep Mode e inmovilización en motocicletas.
+- No se insertan QR ni enlaces duplicados. Disponibilidad, contenido audiovisual, derechos y autorización siguen pendientes de validación externa; M7 `frame-tested` continúa incomplete.

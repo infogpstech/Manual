@@ -742,3 +742,10 @@
 - QA funcional d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90: run 47327144457 SUCCESS (71/71 responsive, 129/129 navegación/teclado, axe 0 violaciones; M3/M4 sin incomplete, M7 frame-tested externo); Pages 47327142626 SUCCESS.
 - Pendientes externos: privacidad image11, pertinencia/derechos hdphoto1, QR YouTube y diagramas OEM, Beta física/lector de pantalla.
 - Siguiente tarea: MAN-UX-PARTV-IMG-006, cotejo contextual de cuatro QR sin insertarlos hasta validar disponibilidad, contenido y autorización.
+
+
+## MAN-CP-MAN-UX-PARTV-IMG-006E — correlación local de QR (2026-12-04)
+- Los cuatro QR de Parte V se cotejaron con M7: IDs de YouTube coinciden 4/4 con los embeds existentes (bomba tradicional, bomba tipo ignición, Sleep Mode y métodos de apagado en motocicletas).
+- No se añaden QR ni enlaces duplicados. Disponibilidad, contenido actual y permiso de distribución siguen pendientes; el QA no puede inspeccionar los iframes de terceros (`frame-tested` incomplete).
+- Pages run 47328815875 SUCCESS en commit 4c046b8148ed5a24f13e1029126e630082883a14.
+- Siguiente: continuar cotejo seguro de Parte V y mantener bloqueadas imágenes de fusileras/relés/BCM/CDI sin validación OEM.

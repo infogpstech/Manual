@@ -5546,3 +5546,14 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Árbol de 558 archivos, sin truncamiento. Raíz con solo index.html y README.txt; assets/css, assets/js, assets/images; documentos/fuentes y documentos/gestion; 12 módulos; presentaciones; scripts y workflows separados.
 - Los dos PDFs `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` comparten blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`. Se conservan ambas rutas por referencias históricas no auditadas.
 - Pages y QA de rutas/nav/responsive pasan en la estructura actual. No se recomienda mover archivos; MAN-UX-003 se cierra sin migración.
+
+
+### MAN-UX-PARTV-IMG-006E — correlación de QR con videos ya embebidos en M7 (2026-12-04)
+- Se cotejaron los cuatro IDs decodificados en Parte V contra los `iframe src` de `modulos/modulo7.html`; coincidencia exacta 4/4:
+  - image10 / `gukqmK_ywoU`: bomba de combustible, método tradicional; contexto DOCX describe comportamiento de línea tradicional.
+  - image11 / `Cn7qpCiL9WU`: bomba de combustible, tipo ignición.
+  - image12 / `qtF-RcteLsk`: identificación de líneas y Sleep Mode; contexto DOCX describe alimentación temporizada y reposo de módulos.
+  - image29 / `IfSSr1jprfs`: métodos de apagado en motocicletas; contexto DOCX describe consideraciones de botón de apagado/alternativas.
+- Los cuatro videos ya están representados en M7 por bloques titulados; no insertar QR ni duplicar enlaces.
+- Esta comprobación valida correspondencia de ID y contexto, no disponibilidad actual, contenido íntegro, licencia ni autorización de distribución. El QA axe mantiene `frame-tested` incomplete para iframes de terceros; no se declara validación externa.
+- Decisión: mantener los embeds actuales sin cambios; solicitar/obtener confirmación de disponibilidad, contenido y autorización antes del cierre final.
