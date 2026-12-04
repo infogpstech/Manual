@@ -2288,3 +2288,6 @@
 
 
 | 2026-12-04 | modulos/modulo1.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-INTRO-IMG-001 / MAN-UX-PRESABERES-002 | Cierre M1: introducción y presaberes completos; 14 medios cotejados; QA M1 390/768/1366 PASS, axe 0 violaciones/incomplete, responsive 84/84, navegación 156/156 y Pages SUCCESS. |
+
+
+| 2026-12-04 | modulos/modulo7.html, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IGN-SAFE-012 | Cierre: retirada de prueba invasiva de ignición; verificación documental/no invasiva y detención/escalamiento; QA responsive/navegación/axe/Pages PASS. |

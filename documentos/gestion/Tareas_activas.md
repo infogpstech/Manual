@@ -1057,7 +1057,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ## MAN-UX-IGN-SAFE-012 — retirar prueba invasiva de identificación de ignición
-- **Estado:** auditoría y plan completados; corrección puntual pendiente.
+- **Estado:** COMPLETADA. Se retiró la prueba invasiva y se sustituyó por verificación documental/no invasiva autorizada, con detención y escalamiento.
 - M7 §7.2.3, líneas 348–353, recomienda cortar un conductor sospechoso para identificar la ignición. El DOCX Parte IV §6.2, párrafos 217–219, contiene una instrucción de corte aún más invasiva; el HTML la reformula, pero no elimina el riesgo.
 - La recomendación contradice el criterio de M7 §7.5 que exige diagrama y validación específica y no admite procedimientos universales.
 - Se sustituirá solo ese párrafo por una verificación documental/no invasiva autorizada para modelo y configuración exactos, con detención y escalamiento si no se confirma. Sin colores, pines ni pasos de cableado.

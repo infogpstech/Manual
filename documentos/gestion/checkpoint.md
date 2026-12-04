@@ -1227,3 +1227,9 @@
 - M1: introducción PDF p.5 visible; presaberes I.1.1–I.1.4 completos; 14 medios Parte I cotejados; no se requieren imágenes informativas adicionales.
 - QA `47374643241`: M1 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; axe 390/1366 0 violaciones/0 incomplete; responsive 84/84, navegación 156/156; Pages `47374639636` SUCCESS.
 - MAN-UX-INTRO-IMG-001 y MAN-UX-PRESABERES-002 COMPLETADAS para alcance editorial y QA automatizado. Beta/lector de pantalla manual sigue como fase global.
+
+
+## MAN-CP-MAN-UX-IGN-SAFE-012 — cierre (2026-12-04)
+- M7 §7.2.3 ya no recomienda cortar un conductor para identificar ignición; exige documentación OEM de modelo/configuración exactos, medición no invasiva autorizada y detención/escalamiento.
+- Diff limitado al párrafo; 9 IDs únicos y HTML balanceado. QA `47349228619`: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos/serios, un incomplete por iframe externo; Pages `47349227199` SUCCESS.
+- MAN-UX-IGN-SAFE-012 COMPLETADA.
