@@ -229,6 +229,32 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   const failureNotice=await failurePage.locator('#manual-toc .toc-load-warning[role="status"]').innerText();
   record('Error de carga del índice se comunica con role=status',failureNotice.includes('No se pudieron cargar')&&failureNotice.includes('4'),failureNotice);
   await failurePage.close();
+
+  const motionPage=await browser.newPage({viewport:{width:1366,height:900}});
+  await motionPage.addInitScript(()=>{
+   window.__scrollIntoViewCalls=[];
+   const nativeScrollIntoView=Element.prototype.scrollIntoView;
+   Element.prototype.scrollIntoView=function(options){
+    window.__scrollIntoViewCalls.push({id:this.id||'',behavior:options&&typeof options==='object'?options.behavior:undefined,block:options&&typeof options==='object'?options.block:undefined});
+    return nativeScrollIntoView.call(this,options);
+   };
+  });
+  for(const mode of ['reduce','no-preference']){
+   await motionPage.emulateMedia({reducedMotion:mode});
+   const response=await motionPage.goto('http://127.0.0.1:4173/modulos/modulo1.html#inicio-modulo',{waitUntil:'networkidle',timeout:60000});
+   await motionPage.waitForFunction(()=>window.__scrollIntoViewCalls?.some(call=>call.id==='inicio-modulo'),{timeout:15000});
+   const expected=mode==='reduce'?'auto':'smooth';
+   const navigationCall=await motionPage.evaluate(()=>window.__scrollIntoViewCalls.find(call=>call.id==='inicio-modulo')||null);
+   record('navigateToHash respeta reduced-motion '+mode,response?.status()===200&&navigationCall?.behavior===expected,JSON.stringify({status:response?.status(),expected,call:navigationCall}));
+   const openSectionCall=await motionPage.evaluate(()=>{
+    const panel=document.querySelector('.panel[id]');
+    if(!panel||typeof window.openSection!=='function')return null;
+    window.openSection(panel.id);
+    return window.__scrollIntoViewCalls.at(-1)||null;
+   });
+   record('openSection respeta reduced-motion '+mode,openSectionCall?.behavior===expected,JSON.stringify({expected,call:openSectionCall}));
+  }
+  await motionPage.close();
  }finally{await browser.close();}
  const report={generatedAt:new Date().toISOString(),browser:'Chromium + Playwright',checks:checks.length,passed:checks.filter(x=>x.pass).length,failed:failures.length,status:failures.length?'FAIL':'PASS',failures,results:checks};
  fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,2));
