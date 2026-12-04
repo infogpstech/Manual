@@ -859,3 +859,14 @@
 - La suite visual cubre M1–M12, pero no valida respuesta HTTP/carga de frames externos; se añadirá prueba específica sin alterar URLs ni producción.
 - Respaldo exacto de `scripts/qa/visual-manual.cjs`: blob `fe4bfd7cab6bc59c742cbb497139302d498be0c6`; SHA `fe4bfd7cab6bc59c742cbb497139302d498be0c6`.
 - Auditoría/plan: `Auditoria_MAN-UX-PARTV-QR-011.md`, `Plan_MAN-UX-PARTV-QR-011.md`.
+
+
+## MAN-CP-MAN-UX-PARTV-QR-011 — cierre QA de embeds M7 (2026-12-04)
+- Commit de prueba `fffecf537518a768e290d0c2ff55398adf4e80e3`; solo `scripts/qa/visual-manual.cjs` modificado (+48/-2 líneas).
+- Run QA `47347303505` SUCCESS: 84 ejecuciones, 0 incidencias; navegación/teclado SUCCESS; axe-core SUCCESS.
+- Los cuatro embeds de M7: IDs únicos, títulos/host correctos, HTTP 200, frame cargado, elemento `video` presente y `playerReady=true`.
+- No se simuló pulsar Play ni se validó reproducción audiovisual continua: `playbackVerified=false`. Beta/manual pendiente.
+- Primer run `47347186145` falló por carrera de instrumentación; listeners se registran antes de expandir paneles en el test corregido.
+- Pages run `47347302631` SUCCESS. Código productivo/URLs sin cambios.
+- Auditoría `Auditoria_MAN-UX-PARTV-QR-011.md`, plan `Plan_MAN-UX-PARTV-QR-011.md`.
+- Próximo: continuar MAN-UX-PARTV-IMG-006 con la revisión de figuras técnicas bloqueadas por validación OEM/seguridad, sin generalizar diagramas.

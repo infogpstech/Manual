@@ -1034,3 +1034,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se identificó que la suite visual no valida carga/HTTP de iframes externos de YouTube. M7 contiene cuatro embeds en líneas 230, 419, 425 y 441.
 - Se añadirá comprobación Playwright de cantidad, IDs, host, títulos, respuesta y carga de frame; no afirmar reproducción real solo por HTTP 200.
 - Auditoría/plan en `Auditoria_MAN-UX-PARTV-QR-011.md` y `Plan_MAN-UX-PARTV-QR-011.md`; respaldo del script en blob `fe4bfd7cab6bc59c742cbb497139302d498be0c6`.
+
+
+### Cierre MAN-UX-PARTV-QR-011 — QA runtime de embeds M7
+- **Estado:** prueba automatizada completada; reproducción manual pendiente.
+- Run `47347303505` SUCCESS: 84 ejecuciones/0 incidencias. Cuatro embeds con IDs únicos, títulos/host correctos, HTTP 200, frame cargado y reproductor listo.
+- No se marca reproducción efectiva: no se simuló Play (`playbackVerified=false`). Navegación y axe SUCCESS; Pages `47347302631` SUCCESS.
+- El primer run `47347186145` detectó una carrera del harness; se adelantaron los listeners de navegación y el run posterior pasó.
+- Diff limitado al script QA; sin cambios en M7/URLs. Siguiente: MAN-UX-PARTV-IMG-006, revisar las figuras OEM pendientes.

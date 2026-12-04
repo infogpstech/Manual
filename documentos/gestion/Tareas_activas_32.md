@@ -66,3 +66,11 @@ Fecha: 2026-12-04.
 - Se añadirá prueba Playwright para cantidad, IDs, host, títulos, HTTP y carga de frame. HTTP 200/frame cargado no se presentará como reproducción real.
 - Respaldo exacto del script: blob `fe4bfd7cab6bc59c742cbb497139302d498be0c6`; SHA original `fe4bfd7cab6bc59c742cbb497139302d498be0c6`.
 - Auditoría: `Auditoria_MAN-UX-PARTV-QR-011.md`; plan: `Plan_MAN-UX-PARTV-QR-011.md`.
+
+
+### Cierre MAN-UX-PARTV-QR-011 — QA automatizado de embeds M7
+- **Estado:** COMPLETADA en verificación automatizada; reproducción audiovisual manual pendiente.
+- Run `47347303505` SUCCESS: 84 ejecuciones, 0 incidencias. Los cuatro embeds: HTTP 200, frame cargado, elemento video presente, playerReady true; IDs/títulos/host correctos.
+- No se afirma reproducción real (`playbackVerified=false`). Pages `47347302631` SUCCESS; navegación y axe SUCCESS.
+- Primera ejecución `47347186145` falló por sincronización del harness; corregido el orden de listeners antes de abrir acordeones.
+- Siguiente: continuar MAN-UX-PARTV-IMG-006 con figuras de relés/fusileras/BCM/CDI retenidas por OEM y seguridad.
