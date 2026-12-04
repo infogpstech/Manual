@@ -2220,3 +2220,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MANUAL-FORM-EXAMPLES | Se actualiza el registro activo de formularios ilustrativos M3/M11/M12; se retiran estados de bloqueo editorial de las tareas activas y se conserva el cotejo de derechos/pertinencia de medios. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-GLOBAL-IMG-009 | Cierre del inventario/cotejo editorial M9–M12: M9/M10 sin figuras informativas faltantes; M11/M12 cotejados y corregidos; validaciones OEM/derechos se mantienen en tareas específicas. |

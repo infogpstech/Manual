@@ -1118,7 +1118,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-GLOBAL-IMG-009 — cotejo visual de M9–M12 con fuentes ST y Dashcam
 - **Fase:** extensión de matriz global de medios.
-- **Estado:** auditoría estática inicial completada; cotejo individual DOCX/PDF y assets pendiente.
+- **Estado:** COMPLETADA para inventario y cotejo editorial M9–M12. M9/M10 no presentan figuras informativas faltantes; M11 y M12 revisados y corregidos en tareas atómicas. Las validaciones OEM/derechos permanecen en tareas específicas.
 - M9: un icono warning decorativo; M10: sin imágenes; M11: dos referencias (arnés ST-907 y orden de trabajo); M12: 26 referencias de imágenes JC371, con al menos una referencia repetida al mismo asset.
 - Fuentes: `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf`.
 - Se requiere recuperar mapa de relaciones, inspeccionar cada archivo único, comparar SHA/dimensiones, contexto y leyendas; revisar alt genéricos/largos, procedencia/derechos y datos personales.
