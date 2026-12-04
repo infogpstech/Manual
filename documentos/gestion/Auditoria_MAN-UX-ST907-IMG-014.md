@@ -8,19 +8,26 @@
 ## Evidencia fuente
 
 - DOCX `GPS Tracker ST.docx`, medio `image2.jpeg`, 500×500, SHA-256 `a90f2e57436920630ca3b0ddd428b21c1d7c8cd6ebc11bc5428485c14a2f7934`: muestra la unidad ST-907 junto con el arnés y sus conductores.
+- Asset gráfico ya presente en el repositorio: `assets/images/imagen st907_referencia_arnes2.png`, blob `e8e377577aaefe415655c080b823f43d1dadead9`, 2155×1450; representa el conector y los conductores con referencias visuales de pin/color. Sus referencias de pin/color coinciden con el apartado fuente; el pin 87a continúa descrito explícitamente en la tabla HTML.
 - PDF `GPS_Tracker_ST.pdf`, página 1, contiene una fotografía del arnés/conector y una figura con asignación de pines; ambas corresponden al apartado de conexiones.
-- En M11, la figura publicada como `st907_referencia_arnes.webp` muestra la unidad GPS, pero no el arnés que describe su alt y pie de figura. La imagen fuente DOCX sí coincide con la descripción prevista.
+- En M11, la figura publicada como `st907_referencia_arnes.webp` muestra la unidad GPS, pero no el arnés que describe su alt y pie de figura. El diagrama ya existente `imagen st907_referencia_arnes2.png` sí representa el arnés y corresponde a la sección 11.2.
 - La tabla HTML de pines 86/85/30/87a permanece separada y no se modifica en esta tarea.
 
 ## Hallazgo y alcance
 
 Existe una discrepancia entre la figura publicada y su descripción: el recurso actual muestra solo la unidad, mientras que el alt y el pie indican unidad y arnés. La fuente DOCX contiene una imagen que representa ambos elementos.
 
-Se propone incorporar la imagen original `image2.jpeg` como `assets/images/st907_unidad_arnes.jpeg` y cambiar únicamente el `src` de la figura de M11 para que apunte al nuevo asset. Se conservan alt, pie, posición, tabla de pines y texto técnico.
+Se sustituye únicamente el `src` por el diagrama existente `../assets/images/imagen%20st907_referencia_arnes2.png`; se ajustan alt y pie para describir el diagrama real. No se añaden bytes ni se modifica el texto técnico, tabla de pines o posición.
 
 ## Validación
 
-- Comparar visualmente el asset nuevo con el medio DOCX y el contexto PDF.
+- Comparar visualmente el diagrama existente con el medio DOCX y el contexto PDF.
 - Confirmar integridad de la imagen, ruta, dimensiones y referencia única.
 - Comparar M11 contra el blob de respaldo y revisar que el único cambio HTML sea el `src`.
 - Ejecutar QA responsive, navegación y axe; revisar Pages si existe workflow asociado.
+
+
+## Implementación
+- M11 §11.2 ahora utiliza el diagrama existente `imagen st907_referencia_arnes2.png` en lugar de la fotografía de la unidad.
+- Alt actualizado a «Diagrama del arnés ST-907 con referencias de pin y color.» y pie a «Diagrama de conexiones del arnés ST-907».
+- La tabla de pines y el texto técnico permanecen intactos. QA pendiente.

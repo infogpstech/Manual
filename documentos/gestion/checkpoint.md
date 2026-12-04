@@ -1059,3 +1059,10 @@
 - DOCX `GPS Tracker ST.docx`, image2.jpeg, 500×500, SHA-256 `a90f2e57436920630ca3b0ddd428b21c1d7c8cd6ebc11bc5428485c14a2f7934`, representa unidad ST-907 y arnés.
 - La figura M11 actual no coincide con su alt/pie; planificado sustituir solo el src por una copia íntegra del medio DOCX.
 - Implementación y QA pendientes.
+
+
+## MAN-CP-MAN-UX-ST907-IMG-014 — implementación (QA pendiente)
+- M11 modificado desde respaldo blob `582d4efd6328fbd3798a626bc1bced54266d6ec9`.
+- Se reemplaza la referencia de la fotografía de unidad por el diagrama existente `assets/images/imagen st907_referencia_arnes2.png` (blob `e8e377577aaefe415655c080b823f43d1dadead9`, 2155×1450); alt y pie describen ahora el diagrama del arnés.
+- No se cambian tabla de pines, texto técnico, posición ni archivos de imagen.
+- Comparación/Code Review/QA pendientes.

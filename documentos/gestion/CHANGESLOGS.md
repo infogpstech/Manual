@@ -2199,3 +2199,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-ST907-IMG-014.md, documentos/gestion/Plan_MAN-UX-ST907-IMG-014.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-IMG-014 | Se identifica discrepancia entre la figura publicada y su descripción en M11 §11.2; la imagen original DOCX muestra unidad y arnés. Se planifica corregir solo la referencia visual. |
+
+
+| 2026-12-04 | modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-ST907-IMG-014.md, documentos/gestion/Plan_MAN-UX-ST907-IMG-014.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-IMG-014 | M11 §11.2 pasa a utilizar el diagrama existente del arnés ST-907; se actualizan src, alt y pie sin modificar la tabla de pines ni el contenido técnico. QA pendiente. |
