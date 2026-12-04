@@ -1458,3 +1458,11 @@
 - Nu HTML Checker temporal descarga `vnu.jar`, valida index y M1–M12, incluye CSS referenciado y conserva JSON/stderr/exit code como artifact.
 - Repite `node --check` para main/navigation/image-layout y parseo CSS tinycss2. Sin cambios productivos ni dependencias persistentes.
 - Clasificación de hallazgos y resultados CI pendiente.
+
+
+## MAN-CP-MAN-UX-TEST-087 — clasificación inicial HTML5 (2026-12-04)
+- Run `47432823050`, Nu HTML Checker 26.11.28: 160 mensajes; 5 errores, 2 warnings y 153 info.
+- Errores raíz: M3 línea 276 `</p>` sin apertura; M11 línea 91 `</div>` sobrante (cascada en líneas 21/92/95). Warnings `section` sin encabezado M10 línea 28 y M11 línea 22.
+- Los 153 info son principalmente trailing slash en elementos vacíos. JS `node --check` 3/3 PASS; tinycss2 CSS 0 errores.
+- El JSON fue escrito por Nu a stderr, pero el parser leyó stdout; el artifact inicial conserva el JSON en `stderr.txt`. Workflow corregido para almacenar JSON en `report.json` y generar resumen estructurado; rerun pendiente.
+- Tareas atómicas registradas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. No se modificó HTML productivo.

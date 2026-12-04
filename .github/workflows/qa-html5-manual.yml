@@ -42,7 +42,7 @@ jobs:
         continue-on-error: true
         run: |
           set +e
-          java -jar /tmp/vnu.jar --format json --also-check-css index.html modulos/modulo{1..12}.html > qa-html5/report.json 2> qa-html5/stderr.txt
+          java -jar /tmp/vnu.jar --format json --also-check-css index.html modulos/modulo{1..12}.html > qa-html5/stdout.txt 2> qa-html5/report.json
           code=$?
           printf '%s\n' "$code" > qa-html5/validator-exit-code.txt
           echo "Nu HTML Checker exit code: $code"

@@ -6005,3 +6005,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - El parseo `lxml/libxml2` anterior no acredita conformidad HTML5. Se autoriza Nu HTML Checker en runner GitHub Actions, temporal y sin dependencia de producción.
 - Validar index y M1–M12; conservar JSON con errores/warnings por archivo/línea; repetir node --check y tinycss2 en HEAD actual.
 - Auditoría/plan: `Auditoria_MAN-UX-TEST-087.md`, `Plan_MAN-UX-TEST-087.md`. Ejecución pendiente.
+
+
+### MAN-UX-TEST-087 — hallazgos formales y tareas derivadas (2026-12-04)
+- Nu HTML Checker 26.11.28 detectó M3 línea 276 (p sin apertura), M11 línea 91 (div sobrante con cascada) y warnings section sin encabezado en M10/M11.
+- 153 mensajes informativos corresponden principalmente a trailing slash en elementos vacíos. JS syntax 3/3 PASS; CSS tinycss2 0 errores.
+- Tareas creadas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. El parser del informe se corrige porque Nu emite JSON por stderr; rerun pendiente.

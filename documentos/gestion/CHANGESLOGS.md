@@ -2383,3 +2383,6 @@
 
 
 | 2026-12-04 | .github/workflows/qa-html5-manual.yml, documentos/gestion/Auditoria_MAN-UX-TEST-087.md, documentos/gestion/Plan_MAN-UX-TEST-087.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TEST-087 | Se integra Nu HTML Checker temporal en GitHub Actions para index/M1–M12, reporte JSON y pruebas sintácticas JS/CSS; ejecución pendiente. Sin cambios productivos. |
+
+
+| 2026-12-04 | .github/workflows/qa-html5-manual.yml, documentos/gestion/Auditoria_MAN-UX-TEST-087.md, documentos/gestion/Plan_MAN-UX-TEST-087.md, documentos/gestion/Plan_implementacion_UX013.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TEST-087 | Primera ejecución Nu HTML Checker: 5 errores, 2 warnings, 153 info; JS 3/3 y CSS 0 errores. Se detecta/corrige captura de JSON por stderr; tareas atómicas M3/M11/semántica creadas. Rerun pendiente. |

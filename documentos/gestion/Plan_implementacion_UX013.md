@@ -80,3 +80,10 @@ Definir un método reproducible para validar navegación global, accesibilidad, 
 **Entorno:** GitHub Actions Chromium es el entorno remoto autorizado usado para pruebas automatizadas. No se intenta eludir la política que bloquea localhost en el entorno local. El build/deploy de Pages no se presenta como aceptación UX.
 
 **Siguiente:** ejecutar validador HTML5 de conformidad (MAN-UX-TEST-087) y ampliar responsive a los viewports faltantes. No declarar UX013 finalizada mientras A/B y las pruebas manuales pendientes sigan abiertas.
+
+
+### Resultados formales HTML5 — 2026-12-04
+- Nu HTML Checker 26.11.28: 160 mensajes; 5 errores, 2 warnings, 153 info. El JSON se emitió por stderr; se corrige el workflow para parsearlo desde `report.json`.
+- Errores raíz: M3 línea 276 cierre `</p>` sin apertura; M11 línea 91 cierre `</div>` extra que provoca errores en cascada. Warnings: section sin encabezado M10 línea 28 y M11 línea 22.
+- JS `node --check`: 3/3 PASS. CSS tinycss2: 0 errores.
+- Hallazgos convertidos en tareas atómicas MAN-UX-HTML-095/096 y MAN-UX-SEM-097. No se modifica contenido productivo.

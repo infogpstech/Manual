@@ -1327,3 +1327,22 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se añade `.github/workflows/qa-html5-manual.yml`, ejecutado en GitHub Actions; Nu HTML Checker temporal valida index y M1–M12 y publica JSON con errores/warnings.
 - Repite sintaxis JS (`node --check`) y CSS (`tinycss2`) en HEAD actual.
 - No se añaden dependencias persistentes ni cambios productivos. Run pendiente.
+
+
+### MAN-UX-HTML-095 — M3 cierre de párrafo sin apertura
+- **Estado:** auditada; corrección editorial/estructural pendiente.
+- `modulos/modulo3.html`, línea 276: Nu HTML Checker reporta `No “p” element in scope but a “p” end tag seen`.
+- Ajustar únicamente el párrafo/etiqueta correspondiente tras respaldo y comparación; no alterar texto técnico.
+
+### MAN-UX-HTML-096 — M11 cierre div sobrante
+- **Estado:** auditada; corrección estructural pendiente.
+- `modulos/modulo11.html`, línea 91: cierre `</div>` sobrante; provoca errores en cascada: main sin cerrar, `</main>` y `</div>` sobrantes.
+- Identificar contenedor correcto, respaldar archivo y retirar solo el cierre no emparejado; no alterar contenido.
+
+### MAN-UX-SEM-097 — secciones sin encabezado M10/M11
+- **Estado:** auditada; decisión semántica pendiente.
+- Nu HTML Checker advierte `section` sin encabezado en M10 línea 28 y M11 línea 22.
+- Revisar si son contenedores introductorios; si no requieren título, valorar `div` en lugar de `section`. No inventar encabezados ni texto.
+
+### MAN-UX-TEST-087 — corrección del parser del informe
+- **Estado:** primer run ejecutado; reporte JSON mal capturado, workflow corregido; rerun pendiente.

@@ -29,3 +29,13 @@ La aceptación UX013-A sigue incompleta porque falta una comprobación formal HT
 - Se añade `.github/workflows/qa-html5-manual.yml`: Nu HTML Checker temporal, HTML index+M1–M12, CSS asociado, reporte JSON y artifact aunque existan hallazgos.
 - El workflow repite `node --check` en los tres scripts y `tinycss2` sobre `style.css`; los resultados se distinguen de conformidad HTML5.
 - Sin cambios de HTML/CSS/JS productivo ni dependencias persistentes. Ejecución CI pendiente.
+
+
+## Resultados de Nu HTML Checker — run 47432823050
+- Nu HTML Checker 26.11.28 ejecutó index y M1–M12; exit code 1.
+- Mensajes: 160 (5 errores, 2 warnings, 153 info). Los 153 info son principalmente barras finales en elementos vacíos (`img`, `meta`, `link`), sin impacto de contenido.
+- Errores: M3 línea 276, `</p>` sin elemento p abierto; M11 línea 91, `</div>` extra que desencadena mensajes de main sin cerrar y cierres sobrantes en líneas 92 y 95.
+- Warnings: M10 línea 28 y M11 línea 22, `section` sin encabezado.
+- JS: los tres `node --check` PASS. CSS: tinycss2, 0 errores.
+- Defecto de instrumentación: el validador emite JSON por stderr; el primer workflow lo guardó en `stderr.txt` mientras el parser leía el `report.json` vacío. Se corrige la redirección/parser y se repetirá para conservar el reporte estructurado.
+- Tareas atómicas: MAN-UX-HTML-095 (M3), MAN-UX-HTML-096 (M11), MAN-UX-SEM-097 (semántica section M10/M11). No se modificó HTML productivo.

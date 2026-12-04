@@ -27,3 +27,10 @@ Rama: `redesign/manual-ux-2026-11-30`
 ## Integración CI (2026-12-04)
 - Workflow nuevo `.github/workflows/qa-html5-manual.yml` con Nu HTML Checker `vnu.jar` temporal, JSON por archivo/línea, `node --check` y tinycss2.
 - El reporte se publica como artifact incluso cuando el validador encuentra errores; no se modifican archivos productivos.
+
+
+## Iteración de reporte (2026-12-04)
+- Run inicial `47432823050` produjo JSON en stderr; el parser leyó stdout vacío y escribió `messages=0`, resultado inválido.
+- Se redirige stderr a `report.json`, stdout a `stdout.txt` y se mejora el resumen para contar por `type/subType` y reportar errores/warnings con archivo/línea.
+- Hallazgos reales ya inspeccionados: 5 errores (M3 1, M11 4 en cascada), 2 warnings (M10/M11), 153 info de barras finales.
+- Repetir el workflow para confirmar conteos y artifact estructurado.
