@@ -37,3 +37,9 @@ UX013-B sigue parcial: falta una evidencia independiente y explícita de conform
 - El W3C CSS Validator respondió HTTP 500 en los cuatro intentos de consulta por URL remota. No se obtuvo un reporte de conformidad y no hay evidencia de errores CSS.
 - El fallo corresponde al transporte/servicio externo, no a una evaluación negativa del CSS.
 - Ajuste: cambiar el envío desde `uri=` remota a POST con el contenido local versionado mediante `text=`, incorporando checkout del SHA evaluado. Repetir validación.
+
+
+## Segundo intento CI — run 47437161394
+- El W3C CSS Validator volvió a responder HTTP 500 en cuatro intentos, incluso enviando el contenido CSS por POST. El servicio externo no entregó respuesta JSON.
+- No se interpreta como fallo de CSS. Se sustituye el servicio remoto por análisis local con `css-tree` (parser y lexer de propiedades/valores) para obtener una validación reproducible dentro de CI.
+- tinycss2 previo: 0 errores de sintaxis; Nu HTML Checker ya usa `--also-check-css`. La nueva suite complementa ambas evidencias y no toca CSS productivo.

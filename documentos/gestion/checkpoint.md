@@ -1575,3 +1575,17 @@
 - Primer CI W3C CSS Validator: run `47436953365`, fallo de transporte HTTP 500 tras cuatro intentos al consultar la URL raw. No constituye resultado de validación ni hallazgo CSS.
 - Se modifica el workflow para enviar CSS local desde checkout del SHA evaluado con POST `text=`; se conserva reporte JSON/resumen como artifact.
 - No se modifica `assets/css/style.css`. Repetición CI pendiente.
+
+
+## MAN-CP-MAN-UX-RESP-098 — cierre QA responsive (2026-12-04)
+- Run `47436016441`, commit evaluado `1debc3fc1eabd7844432c08b553753373dd60073`: **136/136 PASS**, cero fallos. Artifact `qa-visual-manual-176` ID `15896455692` revisado.
+- Cobertura: 40 mockups, 7 M5 productivo, 84 pruebas productivas M1–M12, 4 presentaciones, 1 embed. Viewports productivos 320/375/390/768/851/1280/1366.
+- 0 overflow, imágenes rotas, alt ausentes, pageErrors o fallos locales. 2 consoleErrors en M7 (compute-pressure) provienen del iframe externo; se registran no bloqueantes.
+- Navegación run `47436016441`: 200/200 PASS; artifact `qa-navigation-manual-176` ID `15893812744` revisado.
+- Axe: 26 escaneos, 0 violaciones y 0 fatales; incomplete M2 color-contrast, M7 frame-tested, M8/M10/M12 color-contrast. Lector de pantalla manual sigue pendiente.
+- Capturas focales revisadas: M5 320/851 y mockups M3/M10 móvil. MAN-UX-RESP-098 completada en alcance automatizado.
+
+## MAN-CP-MAN-UX-CSS-099 — sustitución de validador externo (2026-12-04)
+- Runs W3C CSS Validator `47436953365` y `47437161394`: HTTP 500 tras reintentos; no hay resultado de conformidad ni diagnóstico CSS.
+- Se cambia a validación local reproducible con `css-tree` (parser + lexer CSS) en CI, con informe JSON y resumen. Se mantiene Nu `--also-check-css` y tinycss2 como evidencia complementaria.
+- CSS productivo intacto. Nuevo workflow y script pendientes de ejecutar/revisar.

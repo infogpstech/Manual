@@ -268,3 +268,18 @@
 - Primer run `47436953365`: W3C CSS Validator respondió HTTP 500 en cuatro intentos al recibir URL remota; no se obtuvo resultado CSS. No se clasifica como defecto de la hoja de estilos.
 - Workflow ajustado para enviar el contenido local del checkout del SHA evaluado mediante POST `text=`, evitando la descarga remota del CSS por el validador.
 - Siguiente: ejecutar y revisar el nuevo artifact. CSS productivo permanece intacto.
+
+
+### MAN-UX-RESP-098 — QA Chromium responsive completado (2026-12-04)
+- Run `47436016441`, commit evaluado `1debc3fc1eabd7844432c08b553753373dd60073`: **136/136 PASS**, cero incidencias automatizadas.
+- Cobertura: 40 mockups M1–M10, 7 comprobaciones M5 productivo, 84 páginas productivas M1–M12, 4 presentaciones y 1 comprobación de embeds M7.
+- Viewports productivos: 320/375/390/768/851/1280/1366 px. Sin overflow horizontal, imágenes rotas, alt ausentes, excepciones JS ni recursos locales fallidos.
+- Artefacto revisado: `qa-visual-manual-176`, ID `15896455692`; informe declara 136 ejecuciones y 0 fallos. Capturas focales de M5 320/851 y mockups M3/M10 móvil revisadas.
+- Dos mensajes de consola de M7: `Permissions policy violation: compute-pressure is not allowed in this document`, emitidos por el contexto del reproductor externo; no son excepciones JS del manual. Registrar como ruido externo no bloqueante.
+- Estado: **COMPLETADA** en su alcance automatizado. Prueba física/Beta y revisión manual integral de capturas permanecen separadas.
+
+### MAN-UX-CSS-099 — alternativa local al servicio W3C
+- W3C CSS Validator devolvió HTTP 500 en dos ejecuciones CI (runs `47436953365` y `47437161394`), tanto con URL remota como con POST del contenido; no produjo diagnóstico CSS.
+- Se sustituye la dependencia externa por `css-tree` en CI: parser con posiciones y lexer de propiedades/valores; se conservan JSON y resumen como artifact.
+- El workflow no modifica ni formatea automáticamente `assets/css/style.css`. La validación con Nu HTML Checker `--also-check-css` y tinycss2 permanece como evidencia complementaria.
+- Estado: tercera implementación de QA; ejecución/revisión pendiente.

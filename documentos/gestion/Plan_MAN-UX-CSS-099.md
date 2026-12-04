@@ -8,8 +8,8 @@ Rama: `redesign/manual-ux-2026-11-30`
 
 ## Fase 2 — Integración CI
 - Crear workflow independiente para W3C CSS Validation Service.
-- Enviar el contenido de `assets/css/style.css` desde el checkout del SHA evaluado mediante POST (`text=`), perfil CSS3.
-- Si el servicio remoto falla, diferenciar indisponibilidad de errores de conformidad y no clasificarlo como CSS inválido.
+- Ejecutar análisis local con `css-tree`: parser CSS con posiciones y lexer de gramática de propiedades/valores.
+- Mantener Nu HTML Checker `--also-check-css` y tinycss2 como verificaciones complementarias; evitar depender del servicio W3C que respondió HTTP 500 repetidamente.
 - Guardar respuesta JSON y resumen de errores/advertencias como artifact.
 - Añadir reintentos, timeout y fallo explícito si el servicio no responde.
 
@@ -22,3 +22,8 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Registrar resultados en tareas y checkpoint.
 - Confirmar diff CSS productivo cero.
 - Mantener UX013-B parcial hasta completar la revisión de consola y cualquier corrección derivada.
+
+
+## Ajuste de estrategia (2026-12-04)
+- El servicio W3C devolvió HTTP 500 en dos ejecuciones CI consecutivas; se descarta como dependencia operativa.
+- Se implementa parser/lexer local `css-tree` para validación reproducible y artifact JSON. El resultado CI determinará si hay errores de sintaxis o valores incompatibles.

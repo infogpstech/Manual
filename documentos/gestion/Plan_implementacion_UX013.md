@@ -119,3 +119,11 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 ### MAN-UX-RESP-098 — implementación en CI
 - Se amplía la prueba productiva M1–M12 y el caso M5 a 320, 375, 851 y 1280 px, manteniendo 390/768/1366. Los mockups y presentaciones mantienen su matriz actual.
 - El reporte JSON/Markdown ahora declara los viewports productivos y 136 ejecuciones esperadas. Pendiente ejecutar Chromium y revisar resultados.
+
+
+### Cierre MAN-UX-RESP-098 — QA responsive ampliado (2026-12-04)
+- Run `47436016441`: 136/136 PASS, 0 incidencias automatizadas; artifact `qa-visual-manual-176` ID `15896455692` revisado.
+- M1–M12 y M5 productivo: 320/375/390/768/851/1280/1366 px. Mockups y presentaciones mantienen su matriz original.
+- Navegación/teclado: 200/200 PASS en el mismo run. Axe: 26 escaneos, 0 violaciones y 0 fatales; quedan incomplete para revisión manual (M2/M7/M8/M10/M12).
+- Consola: dos avisos compute-pressure emitidos por el embed externo M7; no hay excepciones JS propias.
+- UX013-D queda completada en pruebas automatizadas; no equivale a aceptación Beta física ni a cierre global UX013.

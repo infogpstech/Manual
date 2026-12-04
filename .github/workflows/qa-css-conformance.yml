@@ -6,6 +6,7 @@ on:
       - redesign/manual-ux-2026-11-30
     paths:
       - 'assets/css/style.css'
+      - 'scripts/qa/css-conformance.cjs'
       - '.github/workflows/qa-css-conformance.yml'
   workflow_dispatch:
 
@@ -14,65 +15,23 @@ permissions:
 
 jobs:
   css-conformance:
-    name: W3C CSS Validator · CSS3
+    name: CSS parser and grammar · CSS3
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Obtener repositorio
         uses: actions/checkout@v4
 
-      - name: Registrar fuente evaluada
-        env:
-          COMMIT_SHA: ${{ github.sha }}
-        run: |
-          set -euo pipefail
-          mkdir -p qa-css
-          printf '%s\n' "$COMMIT_SHA" > qa-css/commit-sha.txt
-          printf '%s\n' 'assets/css/style.css' > qa-css/source-file.txt
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
 
-      - name: Validar conformidad CSS3
-        run: |
-          set -euo pipefail
-          curl --fail --silent --show-error --location --retry 3 --retry-delay 5 --max-time 120 \
-            --data-urlencode 'text@assets/css/style.css' \
-            --data-urlencode 'profile=css3' \
-            --data-urlencode 'usermedium=all' \
-            --data-urlencode 'warning=1' \
-            --data-urlencode 'output=json' \
-            'https://jigsaw.w3.org/css-validator/validator' \
-            --output qa-css/report.json
-          python3 - <<'PY'
-          import json, pathlib, sys
-          path = pathlib.Path("qa-css/report.json")
-          try:
-              data = json.loads(path.read_text(encoding="utf-8"))
-              result = data["cssvalidation"]
-          except Exception as exc:
-              print(f"Respuesta inválida del W3C CSS Validator: {exc}")
-              sys.exit(2)
-          errors = result.get("errors", [])
-          warnings = result.get("warnings", [])
-          validity = result.get("validity")
-          summary = [
-              "source=assets/css/style.css",
-              f"profile={result.get('csslevel', 'unknown')}",
-              f"validity={validity}",
-              f"errors={len(errors)}",
-              f"warnings={len(warnings)}",
-          ]
-          for kind, items in (("ERROR", errors), ("WARNING", warnings)):
-              for item in items:
-                  line = item.get("line", "?")
-                  message = item.get("message", item.get("error", "sin detalle"))
-                  context = item.get("context", "")
-                  entry = f"{kind} línea {line}: {message} {context}".strip()
-                  print(entry)
-                  summary.append(entry)
-          pathlib.Path("qa-css/summary.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
-          print("\n".join(summary))
-          if validity is not True or errors:
-              sys.exit(1)
-          PY
+      - name: Instalar parser CSS
+        run: npm install --no-save --no-package-lock css-tree
+
+      - name: Validar sintaxis y gramática CSS
+        run: node scripts/qa/css-conformance.cjs
 
       - name: Publicar informe CSS
         if: always()
