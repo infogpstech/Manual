@@ -262,3 +262,9 @@
 - No se modifica ni autoformatea CSS productivo. Cualquier error detectado se convierte en tarea atómica antes de corregir.
 - Auditoría/plan: `Auditoria_MAN-UX-CSS-099.md`, `Plan_MAN-UX-CSS-099.md`.
 - Estado: workflow integrado en el commit de inicio; ejecución y revisión pendientes.
+
+
+### MAN-UX-CSS-099 — ajuste del transporte del validador (2026-12-04)
+- Primer run `47436953365`: W3C CSS Validator respondió HTTP 500 en cuatro intentos al recibir URL remota; no se obtuvo resultado CSS. No se clasifica como defecto de la hoja de estilos.
+- Workflow ajustado para enviar el contenido local del checkout del SHA evaluado mediante POST `text=`, evitando la descarga remota del CSS por el validador.
+- Siguiente: ejecutar y revisar el nuevo artifact. CSS productivo permanece intacto.

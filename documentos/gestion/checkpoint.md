@@ -1569,3 +1569,9 @@
 - Se incorpora workflow dedicado W3C CSS Validator, perfil CSS3, usando URL raw del SHA evaluado y artifact JSON/resumen. No se modifica CSS productivo.
 - Auditoría/plan: `Auditoria_MAN-UX-CSS-099.md`, `Plan_MAN-UX-CSS-099.md`.
 - Estado: ejecución CI pendiente. MAN-UX-RESP-098 sigue abierta hasta que el job responsive publique sus resultados; run `47436016441`.
+
+
+## MAN-CP-MAN-UX-CSS-099 — ajuste tras indisponibilidad del servicio (2026-12-04)
+- Primer CI W3C CSS Validator: run `47436953365`, fallo de transporte HTTP 500 tras cuatro intentos al consultar la URL raw. No constituye resultado de validación ni hallazgo CSS.
+- Se modifica el workflow para enviar CSS local desde checkout del SHA evaluado con POST `text=`; se conserva reporte JSON/resumen como artifact.
+- No se modifica `assets/css/style.css`. Repetición CI pendiente.

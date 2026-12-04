@@ -8,7 +8,8 @@ Rama: `redesign/manual-ux-2026-11-30`
 
 ## Fase 2 — Integración CI
 - Crear workflow independiente para W3C CSS Validation Service.
-- Validar `assets/css/style.css` desde la URL raw asociada a `github.sha`, perfil CSS3.
+- Enviar el contenido de `assets/css/style.css` desde el checkout del SHA evaluado mediante POST (`text=`), perfil CSS3.
+- Si el servicio remoto falla, diferenciar indisponibilidad de errores de conformidad y no clasificarlo como CSS inválido.
 - Guardar respuesta JSON y resumen de errores/advertencias como artifact.
 - Añadir reintentos, timeout y fallo explícito si el servicio no responde.
 

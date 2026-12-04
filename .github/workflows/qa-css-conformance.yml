@@ -18,30 +18,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Obtener CSS del SHA evaluado
+      - name: Obtener repositorio
+        uses: actions/checkout@v4
+
+      - name: Registrar fuente evaluada
         env:
-          REPOSITORY: ${{ github.repository }}
           COMMIT_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
           mkdir -p qa-css
           printf '%s\n' "$COMMIT_SHA" > qa-css/commit-sha.txt
-          printf '%s\n' "https://raw.githubusercontent.com/$REPOSITORY/$COMMIT_SHA/assets/css/style.css" > qa-css/source-url.txt
+          printf '%s\n' 'assets/css/style.css' > qa-css/source-file.txt
 
       - name: Validar conformidad CSS3
-        env:
-          REPOSITORY: ${{ github.repository }}
-          COMMIT_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
-          RAW_URL="https://raw.githubusercontent.com/$REPOSITORY/$COMMIT_SHA/assets/css/style.css"
           curl --fail --silent --show-error --location --retry 3 --retry-delay 5 --max-time 120 \
-            --get 'https://jigsaw.w3.org/css-validator/validator' \
-            --data-urlencode "uri=$RAW_URL" \
+            --data-urlencode 'text@assets/css/style.css' \
             --data-urlencode 'profile=css3' \
             --data-urlencode 'usermedium=all' \
             --data-urlencode 'warning=1' \
             --data-urlencode 'output=json' \
+            'https://jigsaw.w3.org/css-validator/validator' \
             --output qa-css/report.json
           python3 - <<'PY'
           import json, pathlib, sys
@@ -56,7 +54,7 @@ jobs:
           warnings = result.get("warnings", [])
           validity = result.get("validity")
           summary = [
-              f"uri={result.get('uri', 'unknown')}",
+              "source=assets/css/style.css",
               f"profile={result.get('csslevel', 'unknown')}",
               f"validity={validity}",
               f"errors={len(errors)}",

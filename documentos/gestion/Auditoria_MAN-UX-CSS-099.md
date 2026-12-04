@@ -31,3 +31,9 @@ UX013-B sigue parcial: falta una evidencia independiente y explícita de conform
 3. Se reportan conteos de errores y advertencias.
 4. La ejecución termina PASS si no hay errores de conformidad.
 5. El diff productivo CSS es cero.
+
+
+## Primer intento CI — run 47436953365
+- El W3C CSS Validator respondió HTTP 500 en los cuatro intentos de consulta por URL remota. No se obtuvo un reporte de conformidad y no hay evidencia de errores CSS.
+- El fallo corresponde al transporte/servicio externo, no a una evaluación negativa del CSS.
+- Ajuste: cambiar el envío desde `uri=` remota a POST con el contenido local versionado mediante `text=`, incorporando checkout del SHA evaluado. Repetir validación.
