@@ -2202,3 +2202,6 @@
 
 
 | 2026-12-04 | modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-ST907-IMG-014.md, documentos/gestion/Plan_MAN-UX-ST907-IMG-014.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-IMG-014 | M11 §11.2 pasa a utilizar el diagrama existente del arnés ST-907; se actualizan src, alt y pie sin modificar la tabla de pines ni el contenido técnico. QA pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-015 | Auditoría visual de cinco figuras M12; se planifica normalizar sus textos alternativos sin alterar imágenes ni contenido técnico. |

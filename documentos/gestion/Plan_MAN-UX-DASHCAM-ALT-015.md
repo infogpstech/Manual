@@ -1,0 +1,12 @@
+# Plan — MAN-UX-DASHCAM-ALT-015
+
+Fecha: 2026-12-04  
+Rama: `redesign/manual-ux-2026-11-30`
+
+1. Inspeccionar individualmente las cinco figuras M12 y cotejarlas con sus ubicaciones HTML: completado.
+2. Registrar los alts actuales y respaldar `modulos/modulo12.html`.
+3. Corregir solo los cinco atributos alt indicados en la auditoría.
+4. Verificar que rutas, bytes, posición, texto y estilos permanezcan intactos.
+5. Comparar contra respaldo y realizar Code Review.
+6. Ejecutar QA responsive, navegación/teclado y axe; revisar Pages.
+7. Actualizar tarea, auditoría, changelog y checkpoint con los resultados.

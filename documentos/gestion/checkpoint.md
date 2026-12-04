@@ -1066,3 +1066,9 @@
 - Se reemplaza la referencia de la fotografía de unidad por el diagrama existente `assets/images/imagen st907_referencia_arnes2.png` (blob `e8e377577aaefe415655c080b823f43d1dadead9`, 2155×1450); alt y pie describen ahora el diagrama del arnés.
 - No se cambian tabla de pines, texto técnico, posición ni archivos de imagen.
 - Comparación/Code Review/QA pendientes.
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-015 — auditoría (2026-12-04)
+- Se inspeccionaron individualmente image9, image13, image14, image15 e image23; image30 ya tiene alt descriptivo.
+- Se planifica actualizar exclusivamente cinco atributos alt en M12, conservando assets, rutas, textos y estructura.
+- Implementación y QA pendientes.
