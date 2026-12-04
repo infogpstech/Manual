@@ -2187,3 +2187,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Se amplía cotejo visual de 33 medios raster y se determina corregir el alt de la ilustración de carretera; figuras técnicas con advertencia IA quedan retenidas para validación OEM independiente. |
+
+
+| 2026-12-04 | modulos/modulo12.html, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Se corrige el alt de la ilustración de carretera para identificarla como ilustración y no como captura de video; se conserva una sola referencia y el asset original. QA pendiente. |

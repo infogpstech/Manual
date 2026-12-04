@@ -28,7 +28,7 @@ Fecha: 2026-12-04.
 
 ## MAN-UX-DASHCAM-AI-010 — revisión ampliada y alt de ilustración
 - **Fase:** cotejo visual/procedencia y corrección editorial puntual.
-- **Estado:** auditoría ampliada completada; corrección de alt pendiente de implementación y QA.
+- **Estado:** alt corregido; comparación, Code Review y QA automatizado pendientes.
 - **Evidencia:** artefactos de medios 15802034200 y trazabilidad 15801679217; 33 medios raster revisados en hoja de contacto y 11 inspeccionados individualmente.
 - **Hallazgo corregible:** image27/image29 es una ilustración pixelada de carretera, duplicada por SHA; M12 conserva una sola referencia, pero el alt la presenta como imagen de video. Cambiar solo el alt a «Ilustración de una carretera sinuosa entre árboles y montañas.»
 - **Figuras técnicas retenidas:** image9, image13, image14, image15, image23 e image30 tienen advertencia IA en el alt de origen y carecen de validación OEM independiente. No usarlas como autoridad técnica ni eliminarlas/sustituirlas sin una fuente aprobada.
@@ -36,4 +36,5 @@ Fecha: 2026-12-04.
 - **Logotipo:** image32 ya corregido por MAN-UX-DASHCAM-LOGO-ALT-013; image33 variante no confirmada, no usar.
 - **Auditoría:** `Auditoria_MAN-UX-DASHCAM-AI-010.md`; **Plan:** `Plan_MAN-UX-DASHCAM-AI-010.md`.
 - **Respaldo exacto M12:** blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
-- **Pendiente:** corrección de alt, comparación inversa, Code Review y QA.
+- **Implementación:** cambio exclusivo del alt a «Ilustración de una carretera sinuosa entre árboles y montañas.»; referencia única y asset preservados.
+- **Pendiente:** comparación inversa, Code Review y QA.

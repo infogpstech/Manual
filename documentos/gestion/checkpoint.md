@@ -1029,3 +1029,10 @@
 - Respaldo exacto M12: blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
 - Plan: corregir solo el alt de la ilustración. Las figuras técnicas con advertencia IA permanecen sin validación OEM independiente y no se usan como autoridad; image31 continúa bloqueada por privacidad.
 - Auditoría/plan actualizados: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`.
+
+
+## MAN-CP-MAN-UX-DASHCAM-AI-010 — corrección alt de ilustración (QA pendiente)
+- Commit de auditoría ampliada: `307119a266bfcd47d81eb18c00246f36af4ad792`.
+- M12 modificado desde respaldo blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`; se cambia exclusivamente el alt de la única referencia `dashcam_3e069ce2677dd5c8.webp` a «Ilustración de una carretera sinuosa entre árboles y montañas.».
+- La referencia sigue siendo única; no se cambian bytes, ruta, posición ni contenido técnico. Comprobaciones estáticas: {"oldGone":true,"newAlt":true,"refCount":true,"mainBalanced":true}.
+- QA responsive/navegación/axe y Code Review final pendientes.
