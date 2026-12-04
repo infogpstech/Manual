@@ -99,3 +99,5 @@ M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 
 ## M5 — herramientas, lote 2D
 - [ ] Confirmar que la indicación del cúter orienta la hoja en dirección opuesta al cuerpo y al cableado interno.
 - [ ] Verificar lectura y presentación de la sección en móvil y escritorio.
+
+- [ ] M5: verificar que las precauciones de la remachadora describen las fallas por crimpeado incorrecto y la protección frente a humedad, vibración y corrosión.

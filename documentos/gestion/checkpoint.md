@@ -593,3 +593,9 @@
 - Se detecta que scripts/auditar_paridad_word_html.py solo recorría M1–M11 pese a existir M12 JC371.
 - Se amplía el inventario automático a M1–M12; se mantiene la clasificación como candidata y la obligación de cotejo humano, sin convertir POSIBLE_OMISION en omisión confirmada.
 - Validación automatizada pendiente de ejecución en Actions. Rama redesign/manual-ux-2026-11-30; main sin cambios.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — remachadora y fallas de crimpeado
+- Cotejo de Manual Borrador parte II, párrafos 138–148, con M5 confirmó que faltaban los efectos de un crimpeado incorrecto y la finalidad de proteger la conexión frente a humedad, vibración y corrosión.
+- M5 ahora enumera falsos contactos, sobrecalentamiento, caídas de voltaje, fallas intermitentes y desconexión por vibración; la protección se expresa sin imponer un material único.
+- Cambio respaldado por la fuente DOCX; QA pendiente.

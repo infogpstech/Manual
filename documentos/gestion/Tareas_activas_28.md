@@ -309,3 +309,10 @@ Fecha: 2026-12-03.
 - El auditor scripts/auditar_paridad_word_html.py amplía el recorrido de módulos M1–M11 a M1–M12 para incluir Dashcam JC371.
 - Los estados heurísticos siguen requiriendo validación humana; no se copian automáticamente candidatos.
 - Siguiente: ejecutar extracción/paridad, revisar candidatos confirmados de parte II y continuar partes I–VII.
+
+
+### MAN-WORD-MIGRATION-002 — lote 2D, remachadora y fallas de crimpeado
+- Estado: diferencia confirmada e integrada en M5.
+- Se incorporan las consecuencias descritas en parte II: falsos contactos, sobrecalentamiento, caídas de voltaje, fallas intermitentes y desconexión por vibración.
+- Se precisa que el aislamiento de la conexión protege frente a humedad, vibración y corrosión.
+- Fuente: Manual Borrador parte II, párrafos 138–148. QA pendiente.
