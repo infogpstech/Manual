@@ -558,7 +558,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 
 ## MAN-UX-IMG-LOCK-001 — iconos pequeños de cierre y apertura de seguros
-**Estado:** cambio mínimo aplicado en M7 §7.2.1 paso 4; QA Chromium responsive pendiente.
+**Estado:** COMPLETADA. Los dos iconos individuales están integrados en sus menciones correctas y el QA Chromium global valida M7 sin imágenes rotas ni alt ausentes.
 
 - **Auditoría M1–M10:** las menciones que realmente instruyen pulsar un botón del control remoto se localizan en M7: §16, paso 5 (cierre, dos pulsaciones) y el párrafo de Nota técnica adicional (apertura, dos pulsaciones para desactivar la alarma). M2 describe señales de apertura/bloqueo, M3 registra/verifica funciones y M4 incluye checklist; no ordenan pulsar los botones del control remoto.
 - **Ubicación:** icono de cierre inline junto al texto del paso 5; icono de apertura inline junto a la mención de presionar dos veces apertura. El WebP combinado actual aparece como bloque después de la lista y no reemplaza los iconos inline.
@@ -566,13 +566,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Dependencia:** recibir los dos PNG originales para validar dimensiones, transparencia y contenido. Después, reemplazar el WebP combinado si las dos imágenes individuales cubren sus usos.
 - **Criterios de layout:** clase inline dedicada, altura visual compacta, ancho automático, `vertical-align:middle`, margen lateral mínimo, sin afectar altura de línea; alt breve y contextual.
 - **Fase:** auditoría e integración editorial de iconos de controles del vehículo.
-- **Estado:** pendiente de corrección visual puntual M7 §7.2.1; QA responsive global PASS, pero la comparación HTML/mockup detectó que falta el icono lock junto a «Accione el cierre remoto».
+- **Estado:** COMPLETADA. El icono lock está junto a «Accione el cierre remoto» y el icono unlock junto a la instrucción de apertura.
 - **Recursos indicados:** `assets/images/m7_sleep_mode_locks.png` (botón de cierre) y `assets/images/m7_sleep_mode_unlocks.png` (botón de apertura). En el HEAD actual solo existe `m7_sleep_mode_locks.webp`; los dos PNG solicitados aún no aparecen en el árbol de la rama.
 - **Alcance:** sustituir el recurso anterior por los dos iconos individuales; insertarlos junto a cada mención explícita a pulsar cierre/apertura en el control remoto, incluyendo M7 §16 y otras ubicaciones equivalentes verificadas.
 - **Diseño:** iconos inline pequeños, proporción preservada, alineación vertical armónica con la línea de texto, sin alterar altura de línea ni deformar párrafos; responsive.
 - **Restricciones:** no inventar ni reconstruir los PNG; no insertar un icono de cierre en instrucciones de apertura ni viceversa; no alterar procedimientos técnicos.
 - **Criterios:** archivos fuente disponibles y verificados; todas las menciones mapeadas; referencias correctas; alt contextual; CSS específico solo si es necesario; diff mínimo, comparación inversa, Code Review y pruebas responsive.
-- **Dependencia:** incorporar/recuperar los dos PNG originales antes de integración. Plan UX097.
+- **Dependencia:** resuelta; ambos PNG originales están en `assets/images/` y sus referencias cargan correctamente. Plan UX097.
 
 ## MAN-UX-INDICATORS-001 — uso contextual de testigo de motor y EPC
 **Estado:** COMPLETADA. Chromium run 47120405152 valida M3 y M7 en 390/1366; EPC y testigo de motor cargan en su contexto, con alt, sin imágenes rotas, overflow ni errores JS.
@@ -982,3 +982,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M7 conserva m7_sleep_mode_locks.png y m7_sleep_mode_unlocks.png inline, además de m7_testigo_motor.webp.
 - El integrador automatizado se cambia a auditor de integridad y bloquea la reaparición del WebP compuesto.
 - Sin cambios en HTML, CSS ni assets. QA de extracción pendiente.
+
+
+### Cierre MAN-UX-IMG-LOCK-001 — verificación en HEAD (2026-12-04)
+- `assets/images/m7_sleep_mode_locks.png`: blob `3fddedb439eec12475725e66aa8ce292cfea5b01`, 10,201 bytes; `m7_sleep_mode_unlocks.png`: blob `1ef42c5543ada7d9be67a98716709639e3c96e12`, 14,178 bytes.
+- M7 contiene un uso inline de cada recurso: cierre en «Accione el cierre remoto» y apertura en la nota de desactivación de alarma. No queda referencia al WebP combinado.
+- QA run `47365727349`: responsive 84/84 PASS; M7 a 390/768/1366 sin imágenes rotas, alt ausentes, errores ni fallos locales; navegación 156/156 PASS; axe 26 escaneos, 0 violaciones/0 fatales, M7 `frame-tested` incomplete por embeds externos; Pages build/deploy SUCCESS.
+- Code Review estático favorable; se cierra la tarea de iconos lock/unlock.

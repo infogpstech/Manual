@@ -2229,3 +2229,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MANUAL-ACTIVE-TASKS | Se sincroniza el estado consolidado de la matriz visual Parte II y el siguiente frente de continuidad. |
+
+
+| 2026-12-04 | modulos/modulo7.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_UX097.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-LOCK-001 | Cierre verificado: iconos lock/unlock individuales presentes en sus instrucciones correctas; M7 responsive sin imágenes rotas/alt ausentes; QA 84/84, navegación 156/156, axe sin violaciones; Pages PASS. |

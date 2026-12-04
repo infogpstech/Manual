@@ -156,3 +156,10 @@ Registrar y ejecutar cuatro tareas independientes, con auditoría y respaldo ant
 - M10: control documental §10.5 con cuatro registros, dos columnas, sin fecha/autor; M1 sin tabla histórica.
 - Advertencias: inventario actualizado 17 cuadros, 13 advertencias y 4 notas; iconos con dimensiones correctas.
 - Run 47121400697: responsive 67/67, navigation 110/110; Pages 47121400273 SUCCESS; axe 0 violaciones pero REVIEW por tres incomplete. Screen reader, tablas y videos quedan en Beta.
+
+
+## Cierre MAN-UX-IMG-LOCK-001 (2026-12-04)
+- Los dos PNG originales existen en `assets/images/` y se utilizan una vez cada uno en M7, junto a la instrucción correcta.
+- CSS `.remote-control-icon` conserva dimensiones inline compactas y alineación vertical; no se referencia el WebP combinado.
+- QA responsive 84/84 PASS; navegación 156/156 PASS; M7 sin imágenes rotas/alt ausentes/errores; axe 0 violaciones, con `frame-tested` incomplete por YouTube; Pages PASS.
+- Tarea completada.

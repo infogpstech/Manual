@@ -5702,3 +5702,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### Formulario de orden de trabajo M12
 - La figura se conserva como formulario ilustrativo en su sección del manual.
 - El texto alternativo describe la función del formulario y no transcribe sus campos.
+
+
+### MAN-UX-IMG-LOCK-001 — cierre verificado (2026-12-04)
+- M7 usa `m7_sleep_mode_locks.png` junto a la instrucción de cierre y `m7_sleep_mode_unlocks.png` junto a la instrucción de apertura; recursos presentes, alts contextuales y una referencia de cada uno.
+- No se utiliza el WebP combinado. QA responsive/navegación/axe y Pages verificados en run `47365727349`.

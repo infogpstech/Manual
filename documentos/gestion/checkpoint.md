@@ -1111,3 +1111,9 @@
 ## MAN-CP-MANUAL-ACTIVE-TASKS — sincronización de estados (2026-12-04)
 - Se actualiza el registro consolidado de Parte II: formularios de ejemplo mantenidos en contexto; único pendiente de la matriz es pertinencia/derechos de hdphoto1.
 - Siguiente frente de continuidad: MAN-UX-INTRO-IMG-001 y subtareas visuales/editoriales restantes, siguiendo el orden del registro activo.
+
+
+## MAN-CP-MAN-UX-IMG-LOCK-001 — cierre (2026-12-04)
+- M7 tiene los dos PNG originales en `assets/images/`; lock junto a la instrucción de cierre y unlock junto a la de apertura. No queda referencia al WebP combinado.
+- QA run `47365727349`: responsive 84/84 PASS; M7 390/768/1366 sin imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; axe 0 violaciones/0 fatales, M7 `frame-tested` incomplete por embeds externos; Pages build/deploy SUCCESS.
+- MAN-UX-IMG-LOCK-001 COMPLETADA.
