@@ -2250,3 +2250,6 @@
 
 
 | 2026-12-04 | modulos/modulo6.html, modulos/modulo8.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-CONTENT-008 | Cierre QA de contenido seguro M6/M8: 390/768/1366 PASS, responsive 84/84, navegación 156/156, axe sin violaciones, Pages SUCCESS. La cobertura global sigue en MAN-SRC-CONTENT-009. |
+
+
+| 2026-12-04 | modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011-G-TOOLS | M5 incorpora lista textual de cuatro herramientas complementarias identificadas en las imágenes fuente; sin procedimientos ni especificaciones inferidas. |

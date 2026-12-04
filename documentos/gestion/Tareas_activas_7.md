@@ -1031,3 +1031,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Suite responsive global 84/84 PASS; navegación/teclado 156/156 PASS. Axe: 26 escaneos/13 páginas, 0 violaciones y 0 hallazgos fatales; estado REVIEW por comprobaciones incompletas en M2/M7/M8/M10/M12, no atribuibles a la incorporación editorial M6/M8.
 - Pages build/deploy `47373390626` SUCCESS.
 - Se cierra la fase de incorporación segura de Parte VII en M6/M8. El cotejo de las siete partes fuente continúa en MAN-SRC-CONTENT-009.
+
+
+### MAN-SRC-011-G-TOOLS — identificación textual de herramientas complementarias (2026-12-04)
+- La fuente Parte II muestra y etiqueta llave de ratchet, juego de llaves fijas milimétricas y palanca saca seguros; M5 ya contiene además la imagen de una pinza de corte diagonal.
+- Se incorporó una lista textual con esos cuatro nombres debajo de «Otras herramientas», sin asignarles procedimientos ni usos no descritos en la fuente.
+- Los materiales de la fuente (terminales, relay, cinta aislante y cinchos) ya están representados en M5 con condición de servicio para el relay/SOS. No se añade el adhesivo ni se especifica un relay comercial/voltaje, porque la fuente no aporta función/compatibilidad suficiente.
+- Respaldo M5 previo: blob `ce145f669110919eae118ca5655dc0061e220339`; copia exacta en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-011-G-TOOLS/modulo5.html`.
+- Pendiente: Code Review y QA responsive/navegación/axe/Pages.

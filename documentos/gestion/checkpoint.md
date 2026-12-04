@@ -1156,3 +1156,9 @@
 - M6 §§6.6–6.7 y M8 con contenido seguro de Parte VII verificados en Chromium a 390/768/1366: HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores.
 - Responsive global 84/84 PASS; navegación/teclado 156/156 PASS; axe 26 escaneos/13 páginas, 0 violaciones/0 fatales (REVIEW por incomplete en M2/M7/M8/M10/M12); Pages `47373390626` SUCCESS.
 - MAN-SRC-CONTENT-008 COMPLETADA para su alcance editorial seguro. Continuar MAN-SRC-CONTENT-009 y cotejo global DOCX/PDF→M1–M12.
+
+
+## MAN-CP-MAN-SRC-011-G-TOOLS — implementación (QA pendiente)
+- M5 «Otras herramientas» ahora enumera ratchet, llaves fijas milimétricas, palanca saca seguros y pinza de corte diagonal, conforme a los nombres identificados en las imágenes fuente.
+- Sin instrucciones de uso añadidas ni especificaciones técnicas inferidas. Respaldo exacto M5: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-011-G-TOOLS/modulo5.html` (blob previo `ce145f669110919eae118ca5655dc0061e220339`).
+- Comparación inversa, Code Review y QA pendientes.

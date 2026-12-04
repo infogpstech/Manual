@@ -5743,3 +5743,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M6 §§6.6–6.7 y M8: QA Chromium a 390/768/1366, HTTP 200, cero overflow, imágenes rotas, alt ausentes o errores.
 - Suite responsive 84/84 PASS; navegación 156/156 PASS; axe 0 violaciones/0 fatales (REVIEW por incomplete en otros módulos); Pages `47373390626` SUCCESS.
 - Cierre de la fase de contenido seguro incorporado; continúa el cotejo global de fuentes en MAN-SRC-CONTENT-009.
+
+
+### MAN-SRC-011-G-TOOLS — implementación editorial (2026-12-04)
+- M5 añade los nombres de cuatro herramientas complementarias identificadas en los medios de fuente: ratchet, llaves fijas milimétricas, palanca saca seguros y pinza de corte diagonal.
+- Cambio limitado a un párrafo y una lista de cuatro elementos; sin procedimientos ni especificaciones no respaldadas.

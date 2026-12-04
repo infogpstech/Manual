@@ -1774,3 +1774,9 @@ Esta actualización añade el estado de implementaciones recientes sin sustituir
 - El contenido editorial seguro de Parte VII ya incorporado en M6 §§6.6–6.7 y M8 (diagnóstico inicial no invasivo/atención de reclamos) supera QA Chromium.
 - M6 y M8: 390/768/1366, HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores. Responsive global 84/84; navegación 156/156; axe 0 violaciones/0 fatales, REVIEW por incomplete en otros módulos; Pages `47373390626` SUCCESS.
 - Se cierra la fase de implementación segura; la auditoría de cobertura de las partes I–VII sigue en MAN-SRC-CONTENT-009.
+
+
+### MAN-SRC-011-G-TOOLS — cierre de brecha descriptiva (2026-12-04)
+- Parte II, imagen 5, etiqueta tres herramientas: llave de ratchet, llaves fijas milimétricas y palanca saca seguros. M5 ya mostraba una imagen con esas herramientas y una pinza de corte diagonal, pero carecía de nombres en texto corrido.
+- M5 ahora enumera los cuatro elementos en una lista textual bajo «Otras herramientas», sin atribuir procedimientos no documentados.
+- Materiales terminales/relay/cinta/cinchos ya se incluyen en M5; no se añade adhesivo ni modelo comercial de relay sin datos de uso/compatibilidad.
