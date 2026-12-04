@@ -1288,3 +1288,10 @@
 - M7 §7.3 conserva una prueba genérica de punteo y ON/START; falta validación OEM/modelo. No se modifica hasta obtener revisión técnica.
 - No se localizó instrucción de desconexión de batería en M1; mantener primacía OEM para cualquier aislamiento.
 - MAN-SRC-011 continúa abierta solo por validación técnica de M7/aislamiento y cierre de trazabilidad visual restante.
+
+
+## MAN-CP-MAN-UX-NAV-075 — pruebas de foco ampliadas (QA pendiente)
+- `navigation.js` ya incluye cierre del drawer, enfoque de destino, preservación de foco al hacer clic fuera y listeners `hashchange`/`popstate`.
+- La prueba previa no verificaba el foco real tras navegar desde TOC. Se amplió `scripts/qa/navigation-manual.cjs` para comprobar foco, drawer oculto, hash directo, recarga, atrás/adelante, clic fuera y fetch fallido con `role=status`.
+- Respaldo previo: `documentos/gestion/respaldo/2026-12-04_MAN-UX-NAV-075/navigation-manual.cjs`.
+- Sin cambios en `navigation.js`; QA del harness ampliado pendiente.

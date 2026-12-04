@@ -34,9 +34,9 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     const selectedM3=m3SubData[selectedM3Index];
     if(selectedM3){
      await m3SubLinks.nth(selectedM3Index).click();
-     await page.waitForFunction(id=>location.pathname.endsWith('/modulos/modulo3.html')&&location.hash==='#'+id&&!!document.getElementById(id)&&document.getElementById(id).getBoundingClientRect().height>0&&document.getElementById(id).closest('.panel')?.style.display==='block',selectedM3.id,{timeout:15000});
-     const m3Deep=await page.evaluate(id=>({path:location.pathname,hash:location.hash,headingVisible:!!document.getElementById(id)&&document.getElementById(id).getBoundingClientRect().height>0,panelOpen:document.getElementById(id)?.closest('.panel')?.style.display==='block'}),selectedM3.id);
-     record('Sublink M3 abre panel y enfoca destino '+(selectedM3Index+1),m3Deep.path.endsWith('/modulos/modulo3.html')&&m3Deep.hash==='#'+selectedM3.id&&m3Deep.headingVisible&&m3Deep.panelOpen,JSON.stringify(m3Deep));
+     await page.waitForFunction(id=>location.pathname.endsWith('/modulos/modulo3.html')&&location.hash==='#'+id&&!!document.getElementById(id)&&document.getElementById(id).getBoundingClientRect().height>0&&document.getElementById(id).closest('.panel')?.style.display==='block'&&document.activeElement?.id===id&&document.querySelector('#manual-sidebar')?.getAttribute('aria-hidden')==='true',selectedM3.id,{timeout:15000});
+     const m3Deep=await page.evaluate(id=>{const sidebar=document.querySelector('#manual-sidebar'),toggle=document.querySelector('#manual-nav-toggle');return {path:location.pathname,hash:location.hash,headingVisible:!!document.getElementById(id)&&document.getElementById(id).getBoundingClientRect().height>0,panelOpen:document.getElementById(id)?.closest('.panel')?.style.display==='block',focusId:document.activeElement?.id||'',focusInsideSidebar:sidebar?.contains(document.activeElement)||false,sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'&&!sidebar.classList.contains('is-open'),toggleExpanded:toggle?.getAttribute('aria-expanded')};},selectedM3.id);
+     record('Sublink M3 cierra drawer y enfoca destino '+(selectedM3Index+1),m3Deep.path.endsWith('/modulos/modulo3.html')&&m3Deep.hash==='#'+selectedM3.id&&m3Deep.headingVisible&&m3Deep.panelOpen&&m3Deep.focusId===selectedM3.id&&!m3Deep.focusInsideSidebar&&m3Deep.sidebarHidden&&m3Deep.toggleExpanded==='false',JSON.stringify(m3Deep));
      await page.goto('http://127.0.0.1:4173/index.html',{waitUntil:'networkidle',timeout:60000});
      await page.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
      await toggle.click();
@@ -159,10 +159,28 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await routePage.close();
   const deepPage=await browser.newPage({viewport:{width:390,height:844}});
   const deepResponse=await deepPage.goto('http://127.0.0.1:4173/modulos/modulo3.html#tema-m3-1',{waitUntil:'networkidle',timeout:60000});
-  await deepPage.waitForTimeout(500);
-  const state=await deepPage.evaluate(()=>{const button=document.querySelector('#tema-m3-1');const panel=button?.nextElementSibling;return {ready:document.readyState==='complete',buttonFound:!!button,expanded:button?.getAttribute('aria-expanded')==='true',panelOpen:panel?.style.display==='block'};});
+  await deepPage.waitForFunction(()=>document.activeElement?.id==='tema-m3-1'&&document.querySelector('#tema-m3-1')?.getAttribute('aria-expanded')==='true'&&document.querySelector('#tema-m3-1')?.nextElementSibling?.style.display==='block',{timeout:15000});
+  const state=await deepPage.evaluate(()=>{const button=document.querySelector('#tema-m3-1'),panel=button?.nextElementSibling,sidebar=document.querySelector('#manual-sidebar');return {ready:document.readyState==='complete',buttonFound:!!button,expanded:button?.getAttribute('aria-expanded')==='true',panelOpen:panel?.style.display==='block',focusId:document.activeElement?.id||'',sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'};});
   record('Acceso directo M3 HTTP',deepResponse?.status()===200,String(deepResponse?.status()));
-  record('Acceso directo M3 expande sección',state.ready&&state.buttonFound&&state.expanded&&state.panelOpen);
+  record('Acceso directo M3 expande y enfoca destino',state.ready&&state.buttonFound&&state.expanded&&state.panelOpen&&state.focusId==='tema-m3-1'&&state.sidebarHidden,JSON.stringify(state));
+  await deepPage.reload({waitUntil:'networkidle'});
+  await deepPage.waitForFunction(()=>document.activeElement?.id==='tema-m3-1'&&document.querySelector('#tema-m3-1')?.getAttribute('aria-expanded')==='true',{timeout:15000});
+  record('Recarga conserva hash y restaura foco',new URL(deepPage.url()).hash==='#tema-m3-1'&&await deepPage.locator('#tema-m3-1').evaluate(el=>el===document.activeElement));
+  await deepPage.locator('#manual-nav-toggle').click();
+  const sameModuleLink=deepPage.locator('#manual-toc .toc-sublist a[href$="#m3-inicio-procedimiento-instalacion"]').first();
+  await sameModuleLink.click();
+  await deepPage.waitForFunction(()=>location.hash==='#m3-inicio-procedimiento-instalacion'&&document.activeElement?.id==='m3-inicio-procedimiento-instalacion',{timeout:15000});
+  await deepPage.goBack();
+  await deepPage.waitForFunction(()=>location.hash==='#tema-m3-1'&&document.activeElement?.id==='tema-m3-1',{timeout:15000});
+  record('Atrás restaura hash y foco',new URL(deepPage.url()).hash==='#tema-m3-1'&&await deepPage.locator('#tema-m3-1').evaluate(el=>el===document.activeElement));
+  await deepPage.goForward();
+  await deepPage.waitForFunction(()=>location.hash==='#m3-inicio-procedimiento-instalacion'&&document.activeElement?.id==='m3-inicio-procedimiento-instalacion',{timeout:15000});
+  record('Adelante restaura hash y foco',new URL(deepPage.url()).hash==='#m3-inicio-procedimiento-instalacion'&&await deepPage.locator('#m3-inicio-procedimiento-instalacion').evaluate(el=>el===document.activeElement));
+  await deepPage.locator('#manual-nav-toggle').click();
+  const outsideControl=deepPage.locator('button.accordion').first();
+  await outsideControl.click();
+  const outsideState=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),toggle=document.querySelector('#manual-nav-toggle'),control=document.querySelector('button.accordion');return {sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'&&!sidebar.classList.contains('is-open'),toggleExpanded:toggle?.getAttribute('aria-expanded'),focusOnControl:document.activeElement===control,focusInsideSidebar:sidebar?.contains(document.activeElement)||false};});
+  record('Clic fuera cierra drawer y conserva foco en el control elegido',outsideState.sidebarHidden&&outsideState.toggleExpanded==='false'&&outsideState.focusOnControl&&!outsideState.focusInsideSidebar,JSON.stringify(outsideState));
   await deepPage.screenshot({path:path.join(OUT,'deep-link-m3-390.png'),fullPage:true});
   await deepPage.close();
   const searchPage=await browser.newPage({viewport:{width:390,height:844}});
@@ -184,6 +202,13 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Búsqueda sin excepciones JS',searchErrors.length===0,searchErrors.join(' | '));
   await searchPage.screenshot({path:path.join(OUT,'search-results-390.png'),fullPage:true});
   await searchPage.close();
+  const failurePage=await browser.newPage({viewport:{width:390,height:844}});
+  await failurePage.route('**/modulos/modulo4.html',route=>route.abort());
+  await failurePage.goto('http://127.0.0.1:4173/index.html',{waitUntil:'networkidle',timeout:60000});
+  await failurePage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false'&&document.querySelector('#manual-toc .toc-load-warning[role="status"]'),{timeout:30000});
+  const failureNotice=await failurePage.locator('#manual-toc .toc-load-warning[role="status"]').innerText();
+  record('Error de carga del índice se comunica con role=status',failureNotice.includes('No se pudieron cargar')&&failureNotice.includes('4'),failureNotice);
+  await failurePage.close();
  }finally{await browser.close();}
  const report={generatedAt:new Date().toISOString(),browser:'Chromium + Playwright',checks:checks.length,passed:checks.filter(x=>x.pass).length,failed:failures.length,status:failures.length?'FAIL':'PASS',failures,results:checks};
  fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,2));

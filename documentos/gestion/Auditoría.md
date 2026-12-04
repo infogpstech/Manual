@@ -5870,3 +5870,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M7 §7.3 aún contiene «Puntee el cable sospechoso» y prueba ON/START. No hay validación OEM por modelo en la evidencia revisada; mantenerlo como hallazgo abierto y no ampliar su uso como método general.
 - M1 no contiene una instrucción expresa de desconexión de batería; el aislamiento debe validarse con el procedimiento OEM correspondiente.
 - No se cambia código en esta revisión. La validación técnica para M7 §7.3 y aislamiento permanece pendiente.
+
+
+### MAN-UX-NAV-075 — ampliación de pruebas de foco (2026-12-04)
+- La revisión estática de `navigation.js` encontró manejo existente para cerrar el drawer, enfocar el destino de hash, conservar foco en el control elegido al hacer clic fuera y responder a `hashchange`/`popstate`.
+- La batería previa 156/156 no comprobaba el foco real del destino ni el estado oculto del sidebar después de la navegación. El nombre «enfoca destino» era más amplio que la aserción existente (solo comprobaba hash, visibilidad y panel abierto).
+- Se amplió `scripts/qa/navigation-manual.cjs` para exigir foco real, drawer oculto, recarga, atrás/adelante, clic fuera y aviso de fetch fallido con `role=status`.
+- No se cambió `navigation.js` todavía. QA del nuevo harness pendiente.

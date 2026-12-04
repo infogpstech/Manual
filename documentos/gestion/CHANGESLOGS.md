@@ -2314,3 +2314,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-SRC-011.md, documentos/gestion/Plan_MAN-SRC-011.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011 | Avance: M3 evita usar brillo de probador como medida; M5/M7 distinguen prevención e identificación de cables sensibles; M6 cubre limpieza y almacenamiento. M7 §7.3 y aislamiento de batería siguen pendientes de validación OEM. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Se amplía QA para verificar foco real en navegación TOC, drawer oculto, hash directo, recarga, atrás/adelante, clic fuera y error de fetch role=status. QA pendiente. |
