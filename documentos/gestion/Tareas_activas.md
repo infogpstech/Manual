@@ -910,6 +910,14 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Los recursos exactos no representados permanecen como pendientes; no se crean assets duplicados ni se cambia el contenido de M3.
 
 
+### Avance MAN-UX-RECEPTION-IMG-009C — inspección visual de los 33 medios (2026-12-04)
+- Los 33 medios de Parte II se inspeccionaron visualmente: herramientas M5, recepción/formularios/inspección M3 y relé M7.
+- Duplicados exactos por SHA: image12/image13, image27/image29 e image28/image30. hdphoto1 WDP corresponde al relé Bosch; hdphoto2 a señal de advertencia; hdphoto3 al formulario anotado. No se requieren duplicados.
+- image18 WMF e image21 EMF se convirtieron en copias PNG con LibreOffice para inspección; originales intactos.
+- Se detecta que image11.jpeg y el asset publicado m1_inspeccion_de_vehiculo_4.png contienen datos de muestra de cliente/vehículo. Aunque parecen ficticios, falta confirmación del responsable. Bloqueo de privacidad: confirmar ficción o anonimizar antes de redistribuir.
+- Auditoría: Auditoria_MAN-UX-RECEPTION-IMG-009-MATRIZ-002.md. Estado: matriz completa, privacidad pendiente.
+
+
 ## MAN-UX-CUT-METHODS-005 — recuperar métodos de apagado con límites de seguridad
 - Fuente: Manual Borrador, Parte V, secciones 6.5.1–6.5.5.
 - M7 §7.3 contiene una contradicción: prohíbe cortar conductores Push Start sin diagrama, pero recomienda genéricamente cortar bomba de combustible o Main Relay. M9 ya contiene evaluación de factibilidad para vehículos especiales.

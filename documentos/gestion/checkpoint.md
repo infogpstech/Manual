@@ -695,3 +695,13 @@
 - Commit documental de paridad II–IV: `a7d80e1dbde491a89f1d0621e29836036cda6884`.
 - QA actual del commit de corrección semántica: run 47323941780; navegación PASS, axe/responsive en curso al momento del registro. Pages run 47323940785 en curso. No declarar cierre hasta consultar resultados.
 - Beta física y lector de pantalla no se simulan; requieren dispositivo/navegador real y registro de evidencia.
+
+
+## MAN-CP-MAN-UX-RECEPTION-IMG-009 — matriz visual Parte II (2026-12-04)
+- Se inspeccionaron los 33 medios de Parte II desde artifact 15802034200 y sus contextos DOCX; destinos mapeados a M3/M5/M7.
+- Duplicados exactos por SHA: image12/image13, image27/image29 e image28/image30. hdphoto1 WDP (relé Bosch), hdphoto2 WDP (warning) ya tienen cobertura; hdphoto3 WDP corresponde al formulario de recepción.
+- WMF image18 y EMF image21 se convirtieron en copias PNG solo para inspección. No se modificaron los originales ni se añadieron recursos al repositorio.
+- Riesgo pendiente: image11 y el asset publicado m1_inspeccion_de_vehiculo_4.png muestran datos personales de muestra. Parecen valores ficticios, pero no hay confirmación formal; no redistribuir sin confirmar o anonimizar.
+- M3 semántica corregida en fe26a71; QA run 47323769935 SUCCESS: axe 0 violaciones y M3 sin incomplete, responsive 71/71, navegación 129/129. Pages de commit documental d8eec85 run 47324221952 SUCCESS.
+- Beta M3 queda preparada en checklist, pero la prueba física/lector de pantalla no se simula y se difiere hasta completar implementación.
+- Siguiente: MAN-UX-INTRO-IMG-001, continuar cobertura global de medios sin repetir Parte II.

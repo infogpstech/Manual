@@ -123,15 +123,3 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## M5 — coherencia de herramientas de desmontaje
 - [ ] Confirmar en móvil y escritorio que la indicación de desarmadores reserva la herramienta plana a tapas/puntos de fijación compatibles y recomienda herramientas plásticas para clips de presión.
-
-
-## MAN-BETA-M3-RECEPCION-001 — recepción e inspección del vehículo
-- [ ] Abrir M3 desde la portada en móvil de 390 px y escritorio de 1366 px; confirmar que el título, índice y secciones se presentan sin solapamientos ni desplazamiento horizontal inesperado.
-- [ ] Recorrer las secciones de preparación, formulario de Orden de Trabajo y formulario Tracklink; comprobar legibilidad de campos, tablas, capturas y enlaces.
-- [ ] Revisar las secciones de recepción, aproximación al cliente, inspección interior y exterior, comunicación de resultados y firma; confirmar orden lógico y que no falten bloques o figuras.
-- [ ] Comprobar que imágenes y pies de figura corresponden a la explicación inmediata, mantienen proporción y se amplían sin recorte.
-- [ ] Revisar en móvil y escritorio los avisos de seguridad sobre transmisión manual, freno de emergencia, testigos del tablero y condiciones previas; no ejecutar maniobras reales como parte de la prueba visual.
-- [ ] Probar navegación por índice, enlaces profundos, retorno al inicio, acordeones, foco visible y recorrido completo con teclado.
-- [ ] Con lector de pantalla, verificar orden de lectura del contenedor de comparación de testigos del tablero, su nombre accesible y el anuncio de sus imágenes.
-- [ ] Registrar navegador, SO, dispositivo, fecha, URL/commit desplegado, capturas y pasos reproducibles de cada incidencia.
-- [ ] No marcar como validada la inspección física real del vehículo ni la operación de los formularios conectados sin ejecución con usuario/entorno real.
