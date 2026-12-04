@@ -2181,3 +2181,6 @@
 
 
 | 2026-12-04 | modulos/modulo12.html, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-LOGO-ALT-013 | Se corrige exclusivamente el alt del logotipo Tracklink en M12; ruta y bytes de la imagen permanecen sin cambios. QA pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-LOGO-ALT-013.md, documentos/gestion/Plan_MAN-UX-DASHCAM-LOGO-ALT-013.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-LOGO-ALT-013 | QA cerrado: responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones; se registra REVIEW global por incomplete y lector de pantalla Beta pendiente. Code Review favorable. |

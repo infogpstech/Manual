@@ -1008,3 +1008,15 @@
 - M12 modificado desde blob de respaldo `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`; se cambia exclusivamente el alt del logotipo en línea 117 a `Logotipo Tracklink.`. Ruta e imagen conservadas.
 - Comprobaciones estáticas: coincidencia única, alt nuevo, ruta preservada, `<main>` balanceado; diff limitado a un atributo pendiente de confirmación por comparación remota.
 - Commit funcional pendiente de QA automatizado, comparación contra respaldo y Code Review final.
+
+
+## MAN-CP-MAN-UX-DASHCAM-LOGO-ALT-013 — cierre de QA (2026-12-04)
+- HEAD funcional probado: `43c806bf43d6afc613acce30a753679831f988e6`; rama `redesign/manual-ux-2026-11-30`.
+- Commits: auditoría/plan `f04af6f4bf53ab89bbc8a32ded8455fce2c665f5`; implementación `43c806bf43d6afc613acce30a753679831f988e6`.
+- M12 línea 117: alt del logotipo corregido a `Logotipo Tracklink.`. Diff M12: +1/-1; solo cambia el atributo, imagen/ruta preservadas. Respaldo exacto `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`.
+- Verificación estática: 28 imágenes, 28 rutas válidas, 0 alt ausentes.
+- QA run `47360317030` SUCCESS: responsive 84 ejecuciones/0 incidencias; navegación/teclado 156/156; axe 26 escaneos, 0 violaciones, 0 críticos/serios.
+- Axe global conserva REVIEW por incomplete en M2/M7/M8/M10/M12. M12: 1 incomplete `color-contrast` a 390 px por fondo parcialmente oculto de celdas; 0 incomplete a 1366 px. No se atribuye al cambio del logotipo.
+- Code Review estático favorable. Pages no se ejecutó/no se confirmó en este workflow; lector de pantalla manual pendiente de Beta.
+- MAN-UX-DASHCAM-LOGO-ALT-013 cerrada para implementación y QA automatizado. MAN-UX-DASHCAM-PII-012 permanece BLOQUEADA por falta de confirmación/autorización sobre los datos del formulario.
+- Siguiente: continuar cotejo de medios JC371 con validación técnica/procedencia, sin usar imágenes marcadas como generadas por IA como autoridad técnica; no alterar el formulario PII sin decisión del responsable.
