@@ -2253,3 +2253,6 @@
 
 
 | 2026-12-04 | modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011-G-TOOLS | M5 incorpora lista textual de cuatro herramientas complementarias identificadas en las imágenes fuente; sin procedimientos ni especificaciones inferidas. |
+
+
+| 2026-12-04 | modulos/modulo5.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-011-G-TOOLS | Ajuste de precisión de trazabilidad: la lista textual incluye solo las tres herramientas etiquetadas explícitamente en la fuente; la pinza diagonal queda descrita en su alt independiente. |

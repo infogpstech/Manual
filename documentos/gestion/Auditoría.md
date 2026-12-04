@@ -5746,5 +5746,5 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
 
 ### MAN-SRC-011-G-TOOLS — implementación editorial (2026-12-04)
-- M5 añade los nombres de cuatro herramientas complementarias identificadas en los medios de fuente: ratchet, llaves fijas milimétricas, palanca saca seguros y pinza de corte diagonal.
+- M5 añade los nombres de tres herramientas complementarias identificadas explícitamente en el medio de fuente: ratchet, llaves fijas milimétricas y palanca saca seguros. La pinza de corte diagonal permanece descrita únicamente en el alt de su imagen independiente.
 - Cambio limitado a un párrafo y una lista de cuatro elementos; sin procedimientos ni especificaciones no respaldadas.

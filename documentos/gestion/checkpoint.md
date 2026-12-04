@@ -1159,6 +1159,6 @@
 
 
 ## MAN-CP-MAN-SRC-011-G-TOOLS — implementación (QA pendiente)
-- M5 «Otras herramientas» ahora enumera ratchet, llaves fijas milimétricas, palanca saca seguros y pinza de corte diagonal, conforme a los nombres identificados en las imágenes fuente.
+- M5 «Otras herramientas» enumera ratchet, llaves fijas milimétricas y palanca saca seguros, conforme a los nombres identificados en la imagen fuente. La pinza de corte diagonal mantiene su descripción en el alt de la imagen independiente.
 - Sin instrucciones de uso añadidas ni especificaciones técnicas inferidas. Respaldo exacto M5: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-011-G-TOOLS/modulo5.html` (blob previo `ce145f669110919eae118ca5655dc0061e220339`).
 - Comparación inversa, Code Review y QA pendientes.

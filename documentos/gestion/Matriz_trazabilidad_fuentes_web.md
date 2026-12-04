@@ -1778,5 +1778,5 @@ Esta actualización añade el estado de implementaciones recientes sin sustituir
 
 ### MAN-SRC-011-G-TOOLS — cierre de brecha descriptiva (2026-12-04)
 - Parte II, imagen 5, etiqueta tres herramientas: llave de ratchet, llaves fijas milimétricas y palanca saca seguros. M5 ya mostraba una imagen con esas herramientas y una pinza de corte diagonal, pero carecía de nombres en texto corrido.
-- M5 ahora enumera los cuatro elementos en una lista textual bajo «Otras herramientas», sin atribuir procedimientos no documentados.
+- M5 ahora enumera los tres elementos explícitamente etiquetados en la fuente bajo «Otras herramientas», sin atribuir procedimientos no documentados. La pinza de corte diagonal permanece identificada solo en el texto alternativo de su imagen independiente.
 - Materiales terminales/relay/cinta/cinchos ya se incluyen en M5; no se añade adhesivo ni modelo comercial de relay sin datos de uso/compatibilidad.

@@ -1035,7 +1035,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ### MAN-SRC-011-G-TOOLS — identificación textual de herramientas complementarias (2026-12-04)
 - La fuente Parte II muestra y etiqueta llave de ratchet, juego de llaves fijas milimétricas y palanca saca seguros; M5 ya contiene además la imagen de una pinza de corte diagonal.
-- Se incorporó una lista textual con esos cuatro nombres debajo de «Otras herramientas», sin asignarles procedimientos ni usos no descritos en la fuente.
+- Se incorporó una lista textual con los tres nombres explícitamente etiquetados en la imagen fuente debajo de «Otras herramientas». La imagen separada de pinza de corte diagonal se conserva con su texto alternativo, sin incluirla en la lista derivada de Parte II.
 - Los materiales de la fuente (terminales, relay, cinta aislante y cinchos) ya están representados en M5 con condición de servicio para el relay/SOS. No se añade el adhesivo ni se especifica un relay comercial/voltaje, porque la fuente no aporta función/compatibilidad suficiente.
 - Respaldo M5 previo: blob `ce145f669110919eae118ca5655dc0061e220339`; copia exacta en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-011-G-TOOLS/modulo5.html`.
 - Pendiente: Code Review y QA responsive/navegación/axe/Pages.
