@@ -5768,3 +5768,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-IMG-FLOW-003 — cierre de revisión semántica (2026-12-04)
 - 120 contextos productivos M1–M10 revisados con capturas móvil/escritorio; sin gaps negativos ni solapamientos generales.
 - Figuras, secuencias, captions y orden de lectura coherentes; sin cambios JS/CSS por ausencia de defecto confirmado. Tarea completada.
+
+
+### MAN-UX-IMG-GAPS-001 — cierre de brechas visuales aprobadas (2026-12-04)
+- M1: medios existentes suficientes; no se requieren figuras informativas adicionales.
+- M6: se reutiliza la imagen de herramientas plásticas existente; figuras candidatas de desmontaje no se integran sin procedencia/licencia confirmada.
+- M8/M9: flujos de diagnóstico (6 pasos) y factibilidad (5 criterios) con QA responsive PASS; M10 sin necesidad de imágenes.
+- QA run `47374643241`: responsive 84/84, navegación 156/156, axe 0 violaciones/0 fatales; M8 incomplete de contraste en tabla móvil, no en el flujo; M9 sin incomplete. Pages `47374639636` SUCCESS.
+- Tarea completada para el alcance visual aprobado; candidatos sin procedencia/licencia o validación técnica siguen en matrices específicas.

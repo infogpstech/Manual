@@ -1183,3 +1183,9 @@
 ## MAN-CP-MAN-UX-IMG-FLOW-003 — cierre (2026-12-04)
 - 120 contextos de imagen productivos M1–M10 revisados con capturas 390/1366; no se detectaron gaps negativos ni solapamientos generales.
 - Relación semántica imagen→contenido, secuencias, captions y orden de lectura conservados. Sin cambios JS/CSS al no confirmarse defecto. Tarea COMPLETADA.
+
+
+## MAN-CP-MAN-UX-IMG-GAPS-001 — cierre (2026-12-04)
+- M1 no requiere imágenes informativas adicionales; M6 reutiliza herramienta plástica existente; M8/M9 flujos visuales implementados y verificados; M10 no requiere figuras.
+- QA `47374643241`: responsive 84/84, navegación 156/156, axe 0 violaciones/0 fatales; M8 incomplete de contraste en tabla móvil, M9 sin incomplete; Pages `47374639636` SUCCESS.
+- MAN-UX-IMG-GAPS-001 COMPLETADA para alcance visual aprobado. Candidatos sin procedencia/licencia o dependencia OEM siguen documentados en matrices específicas.

@@ -867,7 +867,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M9 producción, CSS y mockup M9 actualizados. No se crea imagen raster ni se añade contenido técnico.
 - Comparación inversa exacta en los tres archivos; 5 pasos en M9/mockup; 0 IDs duplicados; balance de llaves CSS 0; viewport y media query móvil presentes.
 - Code Review estático: 0 bloqueantes y 0 no bloqueantes. QA visual navegador pendiente.
-- Estado de MAN-UX-IMG-GAPS-001: parcial; M9 flujo implementado y M6 recurso reutilizado; M1/M8/M10 y otras figuras siguen pendientes por fuentes, derechos o validación OEM.
+- Estado de MAN-UX-IMG-GAPS-001: COMPLETADA para el alcance visual aprobado; M1 no requiere imágenes informativas adicionales, M6 reutiliza una figura de herramientas existente, M8/M9 tienen flujos visuales y M10 no requiere imágenes. Los medios candidatos sin procedencia/licencia o identidad técnica suficiente se mantienen fuera de la publicación y se rastrean en sus matrices específicas.
 
 
 ### MAN-UX-IMG-GAPS-001 — flujo inicial de diagnóstico M8 (2026-12-02)
@@ -1062,3 +1062,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - La relación imagen→heading/párrafo/paso se mantiene coherente; secuencias y captions se preservan; figuras horizontales, sin contexto y directas de panel se mantienen en bloque. No se detectaron gaps negativos ni solapamientos generales.
 - No se modificaron `image-layout.js` ni CSS; la revisión concluye sin defecto que justifique cambio.
 - MAN-UX-IMG-FLOW-003 COMPLETADA.
+
+
+### Cierre MAN-UX-IMG-GAPS-001 — auditoría visual y QA (2026-12-04)
+- M1: los 14 medios existentes cubren sus contenidos; no se identifican imágenes informativas adicionales necesarias.
+- M6: se reutiliza el recurso de herramientas plásticas existente. Las figuras de desmontaje candidatas de Parte III no se integran porque no tienen procedencia/licencia confirmada; se conservan registradas en la matriz.
+- M8: flujo de diagnóstico de seis pasos; M9: flujo de factibilidad de cinco criterios; ambos conservan listas semánticas y diseño responsive.
+- M10: no tiene referencias de imagen y no necesita una figura adicional para el control documental/glosario.
+- QA run `47374643241`: responsive 84/84 PASS; M8/M9 producción 390/768/1366 y mockups 360/390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; axe 0 violaciones/0 fatales. M8 mantiene una comprobación incompleta de contraste en celdas de tabla móvil, ajena al flujo; M9 sin incomplete. Pages `47374639636` SUCCESS.
+- La auditoría de brechas visuales queda completada para el contenido aprobado. Los medios sin derechos/procedencia o con dependencia técnica se mantienen en matrices específicas; no impiden el cierre editorial de esta tarea.

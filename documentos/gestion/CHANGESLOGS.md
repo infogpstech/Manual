@@ -2264,3 +2264,6 @@
 
 | 2026-12-04 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-CONTENT-009 | Cierre del cotejo textual/visual de Partes II–VI: 202 referencias, 179 medios por nombre, 159 SHA y cuatro grupos de duplicados; OEM/derechos continúan por tareas independientes. |
 | 2026-12-04 | documentos/gestion/Plan_implementacion_MAN-UX-IMG-FLOW-003.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-FLOW-003 | Cierre de revisión semántica de 120 contextos de imagen M1–M10; sin gaps negativos/solapamientos, sin cambios JS/CSS. |
+
+
+| 2026-12-04 | modulos/modulo8.html, modulos/modulo9.html, assets/css/style.css, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-GAPS-001 | Cierre de brechas visuales aprobadas: M1/M10 sin necesidad de nuevas figuras, M6 reutiliza imagen existente, flujos M8/M9 QA PASS; responsive 84/84, navegación 156/156, axe sin violaciones. |
