@@ -2425,3 +2425,6 @@
 
 
 | 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoria_MAN-UX-RESP-098.md, Plan_MAN-UX-RESP-098.md, Tareas_activas.md, Auditoría.md, checkpoint.md, Plan_implementacion_UX013.md, CHANGESLOGS.md | MAN-UX-RESP-098 | Se amplía QA responsive M5 y M1–M12 a 320/375/390/768/851/1280/1366 px; reporte actualizado a 136 ejecuciones. Solo harness; QA pendiente. |
+
+
+| 2026-12-04 | scripts/qa/accessibility-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-100.md, documentos/gestion/Plan_MAN-UX-A11Y-100.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/Plan_implementacion_UX013.md | MAN-UX-A11Y-100 | Cierre verificado run 47438358708: responsive 136/136, navegación PASS, axe 26 escaneos/0 violaciones/0 fatales; contraste runtime M2 14.82:1 y tablas M8/M10/M12 mínimo 13.57:1, sin centros cubiertos. Se conservan límites manuales M7/lector de pantalla. | 

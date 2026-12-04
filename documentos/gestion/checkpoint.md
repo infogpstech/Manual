@@ -1621,3 +1621,12 @@
 - Run `47437948314` reveló defecto del harness: regex de rgb/rgba doblemente escapada causó ratios 0 artificiales; leyendas M2 tampoco se incluían en JSON.
 - Se corrige regex y persistencia de `imageCaptionContrastChecks`. El conteo M12 se había corregido separadamente para aceptar las 119 celdas reales.
 - Los fallos del run 177 son falsos positivos del test, no defectos productivos confirmados. Repetir CI con código corregido.
+
+
+## MAN-CP-MAN-UX-A11Y-100 — cierre verificado (2026-12-04)
+- HEAD de inicio de cierre: `a32ed97e6e03b874ebf97058edd3b7e908dd264e`; rama `redesign/manual-ux-2026-11-30`; base `main` sin modificar.
+- Run `47438358708`: tres jobs completados SUCCESS. Responsive 136/136, 0 incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones y 0 fatales.
+- Artifact responsive `qa-visual-manual-179` ID `15897020398` y axe `qa-accessibility-manual-179` ID `15896740058` descargados e inspeccionados; navegación artifact `qa-navigation-manual-179` ID `15895759572`.
+- Contraste runtime: M2 dos leyendas por viewport 14.82:1; M8 44, M10 10 y M12 119 celdas por viewport, mínimo 13.57:1; 0 centros cubiertos; umbral 4.5:1 superado.
+- Axe REVIEW conserva incomplete M2/M8/M10/M12 por determinación de fondos y M7 por iframe cross-origin. Medición independiente resuelve el contraste inspeccionado; M7 y lector de pantalla quedan para revisión manual. No declarar conformidad WCAG global.
+- MAN-UX-A11Y-100 COMPLETADA en alcance automatizado. Siguiente: revisión de consola propia y avanzar con accesibilidad manual/Beta sin falsificar resultados.

@@ -29,3 +29,12 @@ Los incomplete de axe no demuestran por sí mismos un defecto de contraste, pero
 3. Si un centro aparece cubierto o el fondo no puede determinarse, el resultado queda marcado para revisión, no se declara aprobado.
 4. El informe JSON conserva datos detallados y el resumen Markdown separa resultados automatizados de límites manuales.
 5. Sin cambios de producción.
+
+
+## Resultado de ejecución y revisión — 2026-12-04
+- Run: `47438358708`; commit evaluado: `a32ed97e6e03b874ebf97058edd3b7e908dd264e`.
+- Responsive: 136/136 PASS, 0 incidencias; cobertura productiva M1–M12 en 320/375/390/768/851/1280/1366 px, mockups, presentaciones y embed M7.
+- Axe: 26/26 escaneos; 0 violaciones y 0 hallazgos fatales. Estado REVIEW por incomplete M2/M7/M8/M10/M12.
+- Contraste medido: M2 2 leyendas por viewport a 14.82:1; M8 44, M10 10 y M12 119 celdas por viewport, mínimo 13.57:1. Ningún centro cubierto; todos superan 4.5:1.
+- M7 conserva incomplete `frame-tested` por contenido cross-origin; requiere comprobación manual del reproductor. La suite no sustituye lector de pantalla ni evaluación WCAG completa.
+- Conclusión: criterios automatizables de esta tarea cumplidos. Sin cambios HTML/CSS productivos.

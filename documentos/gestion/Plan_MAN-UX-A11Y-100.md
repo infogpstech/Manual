@@ -19,3 +19,10 @@
 ## Fase 4 — Cierre
 - Actualizar matriz UX013, tareas y checkpoint.
 - No cerrar accesibilidad global hasta lector de pantalla y revisión manual Beta.
+
+
+## Resultado y cierre (2026-12-04)
+- Implementación del harness completada y corregida; run `47438358708` completó los tres jobs.
+- Responsive 136/136 PASS; navegación/teclado PASS; axe 26 escaneos, 0 violaciones/0 fatales.
+- M2: 2 captions por viewport, 14.82:1. M8: 44 celdas; M10: 10; M12: 119; mínimo 13.57:1. 0 centros cubiertos.
+- **MAN-UX-A11Y-100 COMPLETADA** para contraste automatizable. No cerrar accesibilidad global: M7 cross-origin y lector de pantalla requieren evaluación manual.

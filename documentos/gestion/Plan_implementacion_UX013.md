@@ -133,3 +133,10 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - Axe-core run `47436016441`: 0 violaciones/0 fatales; `color-contrast` quedó incomplete en M2/M8/M10/M12 por fondos no determinables ante solapamientos.
 - Se amplía harness para medición runtime de leyendas M2 y celdas de tablas M8/M10/M12, con umbral 4.5:1 y detección de cobertura del centro.
 - Revisión manual de lector de pantalla y frames externos M7 sigue pendiente. No declarar UX013-E completa hasta resolver estos límites.
+
+
+### Cierre MAN-UX-A11Y-100 — contraste runtime (2026-12-04)
+- Run `47438358708`: responsive 136/136 PASS, navegación PASS, axe 26 escaneos, 0 violaciones/0 fatales.
+- M2 leyendas 14.82:1; M8 44, M10 10 y M12 119 celdas por viewport, mínimo 13.57:1; 0 centros cubiertos; todas superan 4.5:1.
+- UX013-E mejora a **parcial con contraste automatizado verificado**. Axe mantiene incomplete en M2/M8/M10/M12 por limitación de cálculo de fondo y M7 frame-tested por iframe cross-origin. No sustituye lector de pantalla/manual Beta.
+- Próximo paso: revisión completa de consola, aislar errores locales de ruido externo y ejecutar pruebas manuales disponibles. No cerrar UX013 global.

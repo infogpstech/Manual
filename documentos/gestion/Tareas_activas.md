@@ -1407,3 +1407,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M5 y M1–M12 ahora prueban 320, 375, 390, 768, 851, 1280 y 1366 px. Mockups y presentaciones conservan sus anchos previos.
 - Reporte actualizado a 136 ejecuciones (40 mockups + 7 M5 + 84 páginas productivas + 4 presentaciones + 1 embeds).
 - Respaldo exacto: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
+
+
+### MAN-UX-A11Y-100 — cierre de contraste runtime (2026-12-04)
+- **Estado:** COMPLETADA en alcance automatizado.
+- Run Chromium `47438358708`: responsive 136/136 PASS, 0 incidencias; navegación/teclado PASS; axe 26/26 escaneos, 0 violaciones, 0 hallazgos fatales.
+- Contraste runtime: M2 dos leyendas por viewport a 14.82:1; M8 44 celdas, M10 10 y M12 119 celdas por viewport, mínimo 13.57:1; ningún centro cubierto y todos superan 4.5:1.
+- Axe mantiene REVIEW por `color-contrast` incomplete en M2/M8/M10/M12 (superado por medición independiente) y `frame-tested` en M7 (iframe cross-origin); no se declara WCAG global ni lector de pantalla aprobado.
+- Artefactos revisados: responsive `qa-visual-manual-179` ID `15897020398`; axe `qa-accessibility-manual-179` ID `15896740058`; navegación `qa-navigation-manual-179` ID `15895759572`.
+- Producción HTML/CSS intacta; cambio limitado al harness y documentación. Siguiente trabajo: revisión de consola propia y accesibilidad manual/Beta cuando el entorno lo permita.

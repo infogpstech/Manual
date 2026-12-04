@@ -6059,3 +6059,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
 ### MAN-UX-RESP-098 — implementación QA (2026-12-04)
 - Se amplía el harness responsive a 320/375/851/1280 px en M5 y M1–M12; se conservan los anchos existentes y aserciones. QA pendiente.
+
+
+### MAN-UX-A11Y-100 — cierre de medición independiente (2026-12-04)
+- Run `47438358708`, artifact axe `15896740058`: 26 escaneos, 0 violaciones, 0 fatales. Estado REVIEW por incomplete M2/M7/M8/M10/M12.
+- Contraste runtime: dos leyendas M2 por viewport 14.82:1; tablas M8 44, M10 10, M12 119 celdas por viewport con mínimo 13.57:1; 0 centros cubiertos. Todas superan 4.5:1.
+- Artifact responsive `15897020398`: 136/136 PASS, 0 incidencias. Navegación artifact `15895759572`: PASS.
+- El contraste de elementos medidos queda verificado por cálculo independiente; M7 cross-origin y lector de pantalla siguen manuales. Sin cambio de producción.
