@@ -35,3 +35,11 @@
 - Acción inmediata derivada: corregir la redacción de la advertencia de batería en M4, tras respaldo exacto y revisión delimitada.
 - Mantener pendientes los detalles técnicos de motocicletas, conexiones y terminales que requieren validación OEM/técnica.
 - QA automatizado global previo al inicio: run 47321989608, tres jobs SUCCESS (axe-core, navegación/teclado y responsive); Pages run 47321988054 SUCCESS. Esto valida el HEAD previo a cualquier corrección futura, no la corrección todavía no aplicada.
+
+
+## Implementación editorial M4 — 2026-12-04
+- Respaldo exacto no versionado: blob `467ba52cd2b82c69da33bf44759d2c57128a0a59`.
+- Se sustituye un único párrafo de la advertencia de batería para reflejar la recomendación de no desconectarla durante la instalación.
+- Comparación estática: una coincidencia exacta reemplazada; conteos de etiquetas estructurales div/p/ul/li/h2/figure sin variación.
+- No se cambian otros apartados, imágenes, IDs, enlaces, pinouts ni configuraciones de relé.
+- Estado: implementación aplicada; Code Review y QA automatizado posteriores pendientes.

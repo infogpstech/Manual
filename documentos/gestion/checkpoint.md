@@ -666,3 +666,11 @@
 - No se modificó código en esta fase de auditoría. Plan y tarea registrados en `Plan_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md` y `Tareas_activas_29.md`.
 - Próximo paso exacto: respaldo no versionado de `modulos/modulo4.html`, corrección mínima de la advertencia de batería, comparación inversa, Code Review y rerun de QA.
 - Mantener bloqueados pinouts y procedimientos eléctricos/motocicleta dependientes de OEM o validación técnica.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — corrección de recomendación sobre batería M4 (2026-12-04)
+- Respaldo exacto no versionado de `modulos/modulo4.html`: blob `467ba52cd2b82c69da33bf44759d2c57128a0a59`; blob anterior `467ba52cd2b82c69da33bf44759d2c57128a0a59`.
+- Se reemplaza únicamente el párrafo de la advertencia de batería para expresar la recomendación explícita de no desconectarla durante la instalación, conforme a Parte III párrafo 56 y `Normas_repositorio.md`.
+- No se añaden procedimientos alternativos ni se cambian pinouts, relés, compatibilidad o diagramas.
+- Comparación estática: sustitución exacta 1/1; conteos de etiquetas estructurales sin cambios. Code Review y QA global posteriores al commit pendientes.
+- Rama `redesign/manual-ux-2026-11-30`; `main` sin modificar.

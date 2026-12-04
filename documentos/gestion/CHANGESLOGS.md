@@ -2085,3 +2085,5 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/Plan_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/Tareas_activas_29.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se registra auditoría focalizada de partes II–IV; se identifica discrepancia entre la advertencia de batería M4, la fuente Parte III y las normas del repositorio. Sin cambios de código en esta fase. |
+
+| 2026-12-04 | modulos/modulo4.html, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_29.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md | MAN-WORD-MIGRATION-002 | Se ajusta la advertencia de batería M4 para reflejar la recomendación expresa de no desconectarla durante la instalación, conforme a la fuente Parte III y a las normas del repositorio. Cambio limitado a un párrafo. |

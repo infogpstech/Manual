@@ -16,3 +16,12 @@ Fecha: 2026-12-04.
 - **Restricciones:** no cambiar pinouts, procedimientos de relé, compatibilidad de motocicletas ni instrucciones eléctricas sin fuente OEM/validación técnica. No generalizar ejemplos particulares.
 - **QA previo del HEAD auditado:** run 47321989608 con axe-core, navegación/teclado y responsive SUCCESS; Pages run 47321988054 SUCCESS. Repetir QA después de la corrección.
 - **Criterio de cierre:** diff limitado, Code Review favorable, tres suites QA PASS y registros/checkpoint actualizados.
+
+
+### MAN-WORD-MIGRATION-002 — corrección de batería M4
+- **Estado:** implementada; Code Review/QA posterior pendiente.
+- Cambio único en `modulos/modulo4.html`: la advertencia ahora expresa que el manual recomienda no desconectar la batería durante la instalación y conserva la consulta al responsable técnico si una intervención exige un procedimiento distinto.
+- Fuente: Parte III, párrafo 56; norma: `Normas_repositorio.md`.
+- Respaldo exacto no versionado: blob `467ba52cd2b82c69da33bf44759d2c57128a0a59`.
+- Comparación: un párrafo sustituido; estructura HTML y conteos de etiquetas sin cambios.
+- No se modifican pinouts, diagramas ni procedimientos de motocicleta.
