@@ -674,3 +674,9 @@
 - No se añaden procedimientos alternativos ni se cambian pinouts, relés, compatibilidad o diagramas.
 - Comparación estática: sustitución exacta 1/1; conteos de etiquetas estructurales sin cambios. Code Review y QA global posteriores al commit pendientes.
 - Rama `redesign/manual-ux-2026-11-30`; `main` sin modificar.
+
+## MAN-CP-MAN-A11Y-ARIA-GROUP-M3-001 — corrección semántica (2026-12-04)
+- QA run 47323089607 y Pages run 47323087868 sobre commit `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6`: tres suites Chromium SUCCESS y Pages SUCCESS.
+- axe-core report: 0 violaciones, 0 críticas/serias/moderadas/menores; se revisaron reglas incomplete. M3 `aria-prohibited-attr` señaló `aria-label` sobre `div` genérico sin rol válido. M2/M8/M10/M12 tienen verificaciones de contraste incomplete por superposición/scroll; no se reportaron violaciones y el script de contraste no detectó relaciones inferiores a 4.5:1. M7 `frame-tested` queda incomplete por iframes de terceros; todos tienen título descriptivo.
+- Corrección: se añade `role="group"` al contenedor `.dashboard-warning-layout` para dar soporte semántico al nombre accesible existente. Sin cambio visual.
+- Próximo: QA completo y continuar auditoría de parte IV en terminales, batería y límites de instrucciones de corte.
