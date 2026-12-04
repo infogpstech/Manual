@@ -1451,3 +1451,10 @@
 - Inventario actual index+M1–M12: 219 refs válidas, 23 hashes válidos, 0 IDs duplicados, 0 alt ausentes, 0 botones sin type.
 - Parser previo `lxml/libxml2` no es validador de conformidad. Se integra Nu HTML Checker temporal en GitHub Actions, con artifact JSON y sin dependencia productiva.
 - Repetir node --check y tinycss2 en HEAD; clasificar resultados y no corregir automáticamente.
+
+
+## MAN-CP-MAN-UX-TEST-087 — integración de validador CI (2026-12-04)
+- Commit de integración: pendiente de asignación en este commit; workflow `.github/workflows/qa-html5-manual.yml` creado.
+- Nu HTML Checker temporal descarga `vnu.jar`, valida index y M1–M12, incluye CSS referenciado y conserva JSON/stderr/exit code como artifact.
+- Repite `node --check` para main/navigation/image-layout y parseo CSS tinycss2. Sin cambios productivos ni dependencias persistentes.
+- Clasificación de hallazgos y resultados CI pendiente.

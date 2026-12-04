@@ -22,3 +22,8 @@ Rama: `redesign/manual-ux-2026-11-30`
 ## Fase 4 — Cierre
 - Actualizar Plan UX013, tarea, auditoría, checkpoint y changelog.
 - Mantener UX013-A parcial hasta resolver errores bloqueantes y documentar advertencias restantes.
+
+
+## Integración CI (2026-12-04)
+- Workflow nuevo `.github/workflows/qa-html5-manual.yml` con Nu HTML Checker `vnu.jar` temporal, JSON por archivo/línea, `node --check` y tinycss2.
+- El reporte se publica como artifact incluso cuando el validador encuentra errores; no se modifican archivos productivos.

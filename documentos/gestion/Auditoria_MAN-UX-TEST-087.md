@@ -23,3 +23,9 @@ La aceptación UX013-A sigue incompleta porque falta una comprobación formal HT
 ## Riesgos
 - La versión más reciente de Nu HTML Checker puede reportar errores heredados del HTML existente; no corregir automáticamente sin clasificación y tarea atómica.
 - No confundir warnings del checker con errores bloqueantes ni parsers sintácticos con validación de conformidad.
+
+
+## Integración CI del validador (2026-12-04)
+- Se añade `.github/workflows/qa-html5-manual.yml`: Nu HTML Checker temporal, HTML index+M1–M12, CSS asociado, reporte JSON y artifact aunque existan hallazgos.
+- El workflow repite `node --check` en los tres scripts y `tinycss2` sobre `style.css`; los resultados se distinguen de conformidad HTML5.
+- Sin cambios de HTML/CSS/JS productivo ni dependencias persistentes. Ejecución CI pendiente.

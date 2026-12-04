@@ -1321,3 +1321,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se confirma que `lxml/libxml2` anterior es parser, no validador HTML5 de conformidad.
 - Alcance: Nu HTML Checker (`vnu.jar`) temporal en GitHub Actions para index y M1–M12; artifact JSON siempre disponible; repetir sintaxis JS y CSS en HEAD actual.
 - No añadir dependencias al sitio ni modificar HTML productivo en esta fase. Auditoría/plan: `Auditoria_MAN-UX-TEST-087.md`, `Plan_MAN-UX-TEST-087.md`.
+
+
+### MAN-UX-TEST-087 — workflow formal HTML5 añadido (2026-12-04)
+- Se añade `.github/workflows/qa-html5-manual.yml`, ejecutado en GitHub Actions; Nu HTML Checker temporal valida index y M1–M12 y publica JSON con errores/warnings.
+- Repite sintaxis JS (`node --check`) y CSS (`tinycss2`) en HEAD actual.
+- No se añaden dependencias persistentes ni cambios productivos. Run pendiente.
