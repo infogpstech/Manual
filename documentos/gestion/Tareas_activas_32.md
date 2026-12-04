@@ -40,3 +40,14 @@ Continuar MAN-UX-PARTV-IMG-006 con el cotejo contextual de los cuatro QR y medio
 - image10 → video de bomba tradicional; image11 → bomba tipo ignición; image12 → Sleep Mode; image29 → métodos de apagado en motocicletas.
 - Los cuatro IDs coinciden con iframes ya existentes en M7. No insertar QR ni duplicar enlaces.
 - No se afirma que los videos estén disponibles ni autorizados; verificar con responsable y navegador externo antes de liberar.
+
+
+## Aclaración de seguridad — MAN-UX-CUT-METHODS-005
+- M7 §7.1 contiene contenido fuente previo de Parte IV sobre relé de cinco pines y caso específico L200 2025, con advertencia visible de que no es universal y requiere diagrama OEM/validación técnica. No forma parte de los nuevos métodos Parte V 6.5.1–6.5.5.
+- M7 §7.5 es el resumen seguro de Parte V y no incluye pines, colores, ubicaciones ni pasos de corte.
+- Se conserva la distinción de alcance; no se cambia el pinout de Parte IV sin tarea separada y validación OEM.
+
+## Cierres adicionales
+- MAN-UX-PRESABERES-002: QA PASS; 0 axe violations/incomplete en M1 390/1366.
+- MAN-UX-TOOLS-003A: QA global PASS; image13 original con marca de agua continúa excluida y 003B bloqueada.
+- MAN-UX-CUT-METHODS-005: resumen seguro de Parte V PASS; procedimientos detallados OEM pendientes.

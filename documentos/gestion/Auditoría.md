@@ -5557,3 +5557,15 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Los cuatro videos ya están representados en M7 por bloques titulados; no insertar QR ni duplicar enlaces.
 - Esta comprobación valida correspondencia de ID y contexto, no disponibilidad actual, contenido íntegro, licencia ni autorización de distribución. El QA axe mantiene `frame-tested` incomplete para iframes de terceros; no se declara validación externa.
 - Decisión: mantener los embeds actuales sin cambios; solicitar/obtener confirmación de disponibilidad, contenido y autorización antes del cierre final.
+
+
+### Aclaración de alcance MAN-UX-CUT-METHODS-005 — M7 §7.1 frente a §7.5 (2026-12-04)
+- Se detectaron en M7 §7.1 descripciones y asignaciones de terminales del relé de cinco pines, incluida una configuración específica Mitsubishi L200 2025. No deben confundirse con los métodos nuevos de Parte V 6.5.1–6.5.5.
+- La fuente Parte IV, párrafos 106–107, ya contiene una conexión específica de conductores blanco/café a terminales 85 y 30; M7 §7.1 conserva contenido fuente previo y presenta una advertencia visible: esquema ilustrativo/no universal, validar diagrama del fabricante por marca-modelo-año y no intervenir sistemas críticos. El caso L200 está identificado como ejemplo particular.
+- M7 §7.5, que corresponde al resumen seguro de Parte V, contiene solo criterios generales para Push Start, bomba, ignición, bloqueo de arranque y motocicletas; no incorpora pinouts, colores, ubicaciones ni pasos de corte. Incluye condiciones de detención/escalamiento y referencia a M9.
+- Decisión: no retirar contenido de Parte IV dentro de la tarea de Parte V. Mantener la distinción de alcance; cualquier revisión futura del pinout fuente de Parte IV requiere una tarea técnica/OEM separada. No se añaden conexiones nuevas.
+- QA run 47327144457: M7 0 violaciones axe en 390/1366; queda un `frame-tested` incomplete por iframes externos. No equivale a validación del contenido de los videos.
+
+### Cierre QA MAN-UX-PRESABERES-002 y MAN-UX-TOOLS-003A (2026-12-04)
+- M1 presaberes: los cuatro apartados fuente permanecen en orden; axe 0 violaciones y 0 incomplete en 390/1366; responsive y navegación global PASS. MAN-UX-PRESABERES-002 queda COMPLETADA.
+- M5 multímetro 003A: descripción segura y advertencia sobre escalas de resistencia/corriente en circuitos energizados están presentes; QA global responsive/axe PASS. 003A queda COMPLETADA. La figura original image13 con marca de agua sigue excluida; 003B permanece bloqueada por derechos/procedencia.

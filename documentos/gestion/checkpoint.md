@@ -749,3 +749,12 @@
 - No se añaden QR ni enlaces duplicados. Disponibilidad, contenido actual y permiso de distribución siguen pendientes; el QA no puede inspeccionar los iframes de terceros (`frame-tested` incomplete).
 - Pages run 47328815875 SUCCESS en commit 4c046b8148ed5a24f13e1029126e630082883a14.
 - Siguiente: continuar cotejo seguro de Parte V y mantener bloqueadas imágenes de fusileras/relés/BCM/CDI sin validación OEM.
+
+
+## MAN-CP-MAN-UX-PARTV-IMG-006E / CUT-METHODS-005 — alcance y QA (2026-12-04)
+- Los cuatro QR de Parte V coinciden 4/4 con embeds ya existentes en M7; disponibilidad, contenido audiovisual y autorización de distribución siguen sin validación externa.
+- Aclaración de alcance: M7 §7.1 conserva contenido fuente previo de Parte IV sobre relé de cinco pines y caso L200 2025 bajo advertencia de no universalidad/validación OEM. M7 §7.5 es el resumen seguro de Parte V y no añade pinouts ni pasos de corte. No mezclar ambos ámbitos ni retirar contenido de Parte IV dentro de la tarea Parte V.
+- MAN-UX-PRESABERES-002 completada por QA global; M1 390/1366 axe 0 violaciones y 0 incomplete.
+- MAN-UX-TOOLS-003A completada por QA global; image13 con marca de agua sigue excluida (003B bloqueada).
+- M7 §7.5 mantiene restricciones y stop conditions; axe 0 violaciones, un incomplete `frame-tested` por iframe externo.
+- Siguiente: continuar MAN-UX-INTRO-IMG-001 con el cotejo global restante de fuentes/módulos; no insertar recursos o procedimientos no validados.

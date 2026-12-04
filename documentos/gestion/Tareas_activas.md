@@ -973,3 +973,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### Avance MAN-UX-PARTV-IMG-006E — QR correlacionados con embeds existentes (2026-12-04)
 - Los cuatro IDs de los QR image10/image11/image12/image29 coinciden exactamente con los cuatro iframes de M7: bomba tradicional, bomba tipo ignición, Sleep Mode e inmovilización en motocicletas.
 - No se insertan QR ni enlaces duplicados. Disponibilidad, contenido audiovisual, derechos y autorización siguen pendientes de validación externa; M7 `frame-tested` continúa incomplete.
+
+
+### Estado consolidado de subtareas — 2026-12-04
+- MAN-UX-PRESABERES-002: COMPLETADA; M1 axe 0 violaciones/0 incomplete en 390/1366 y QA global PASS.
+- MAN-UX-TOOLS-003A: COMPLETADA; texto seguro de multímetro validado por QA global. MAN-UX-TOOLS-003B sigue bloqueada por derechos/procedencia de image13 con marca de agua.
+- MAN-UX-CUT-METHODS-005: resumen seguro Parte V implementado y validado; procedimientos detallados 6.5.1–6.5.5 permanecen bloqueados por diagramas OEM/aprobación técnica. M7 §7.1 conserva contenido fuente de Parte IV bajo advertencia específica; no mezclar ambos alcances.
+- MAN-UX-PARTV-IMG-006: los cuatro QR están correlacionados 4/4 con iframes ya existentes en M7. Falta verificar disponibilidad, contenido y autorización; las figuras de fusileras/relés/BCM/CDI siguen pendientes de validación OEM.
+- MAN-UX-INTRO-IMG-001 continúa abierta para el cotejo global restante; no declarar cobertura completa de todas las partes hasta revisar el resto de los módulos/fuentes.
