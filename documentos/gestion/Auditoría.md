@@ -5828,3 +5828,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M3 cubre preparación del área, ocho componentes interiores, pertenencias visibles, daños/faltantes, evidencia fotográfica, P/neutral, testigos, funciones eléctricas, inspección exterior y comunicación/firma.
 - Se retiró la secuencia Smart Key de pulsaciones fijas; el procedimiento remite al fabricante. Validación OEM específica permanece en MAN-SRC-079.
 - QA del commit posterior pendiente.
+
+
+### Cierre MAN-UX-IMG-072 — figuras de preinstalación (2026-12-04)
+- PDF p.35: diagrama coaxial/fibra integrado en M5 como recurso fuente con alt y pie; DOCX image22 con marca de agua Teachoo excluido.
+- PDF p.34: imágenes de tablero/toma son ejemplos de vehículo específico; M3 ya explica las referencias y confirma con multímetro. No se incorpora un visual genérico ni se publica la técnica de brillo del probador incandescente.
+- PDF p.37: higiene/limpieza cubierta en M6 §6.4.5.
+- QA run `47391789303`: responsive 84/84 PASS, 0 incidencias; M3/M5/M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; navegación 156/156 PASS; axe 0 violaciones y M3/M5/M6 0 incomplete. Pages `47391786791` SUCCESS.
+- MAN-UX-IMG-072 COMPLETADA sin cambios adicionales de código.

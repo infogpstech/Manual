@@ -356,11 +356,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-IMG-072 — figuras faltantes de preinstalación
-- **Estado:** auditoría visual de fuentes completada; decisión de edición pendiente.
-- Localizar si existe recurso web equivalente al esquema de coaxial/fibra óptica de PDF p.35; revisar todos los activos sin uso y sus nombres antes de proponer reutilización.
-- Evaluar si se incorpora figura de métodos de verificación de voltaje (tablero/toma/probador) en M3; no reutilizar ni crear imagen sin confirmar pertinencia y derechos/fuente.
-- Completar bloque y recursos de higiene/limpieza final en el destino editorial aprobado, a partir de PDF p.37 y PPTX diapositivas 11–12.
-- Inspeccionar visualmente cada PNG candidato y comprobar contexto, calidad, alt y responsive antes de cambiar HTML.
+- **Estado:** COMPLETADA. Cotejo de fuente, destino visual y QA responsive cerrados.
+- PDF p.35: el diagrama coaxial/fibra ya está integrado en M5 como `m5_cable_coaxial_fibra_optica.webp`, con alt y pie. El diagrama DOCX image22 con marca de agua Teachoo no se reutiliza.
+- PDF p.34: las imágenes de tablero y toma de 12 V son ejemplos de vehículos concretos; el texto de M3 ya describe ambos puntos y exige confirmar con multímetro. No se incorporan imágenes genéricas que puedan sugerir una lectura universal. Las fotos de brillo de probador incandescente no se publican como método de medición.
+- Higiene y limpieza final está cubierta en M6 §6.4.5; no se duplica.
+- QA run `47391789303`: responsive 84/84 PASS, 0 incidencias; M3/M5/M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores JS. Navegación/teclado 156/156 PASS. Axe: 0 violaciones y 0 hallazgos críticos/serios; M3/M5/M6 0 incomplete. Pages run `47391786791` SUCCESS.
+- No se requieren cambios adicionales de HTML ni activos para esta tarea.
 
 
 ### MAN-UX-IMG-073 — completar alt y verificar activos huérfanos
@@ -371,12 +372,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-074 — recepción: área, pertenencias y evidencia
-- **Estado:** COMPLETADA para correspondencia editorial y redacción general. Diapositivas 5–13 correctamente asignadas a M3; no se requiere duplicar contenido en M2.
+- **Estado:** COMPLETADA. Correspondencia editorial, redacción Smart Key y QA responsive/navegación/axe/Pages satisfactorios. Diapositivas 5–13 correctamente asignadas a M3; no se requiere duplicar contenido en M2.
 - M3 contiene los cinco criterios del área, ocho componentes interiores (incluidos empaques, techo y palanca), pertenencias visibles, daños/faltantes con evidencia fotográfica, P/neutral, testigos, funciones eléctricas, inspección exterior y comunicación/firma.
 - Smart Key se redactó sin número fijo de pulsaciones: seguir el procedimiento del fabricante y considerar variaciones por modelo. La validación OEM específica continúa en MAN-SRC-079.
 - Los recursos PNG web 16–19 y 21–22 ya fueron cotejados en la matriz visual; no se requieren reubicaciones para esta tarea.
 - Cambio aplicado solo en dos frases de M3; sin cambios de estructura, CSS, JS, imágenes ni navegación.
 - Respaldo M3: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`.
+- QA run `47391789303`: responsive 84/84 PASS, 0 incidencias; M3 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; axe M3 0 violaciones/0 incomplete. Pages run `47391786791` SUCCESS.
 
 
 ### MAN-UX-NAV-075 — foco después de navegación desde TOC

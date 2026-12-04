@@ -49,3 +49,11 @@ Matriz visual completa; imágenes originales identificadas; ubicación editorial
 - PDF p.37 y DOCX Parte III 4.4 confirman el texto de higiene; Parte VII confirma que pertenece a Unidad VI. Se implementó en M6 mediante MAN-UX-EDT-140.
 - No se confirma figura de voltaje apta. No se inspeccionaron los 84 activos web completos: el artifact contiene ocho PNG web exportados y los medios DOCX/PDF descritos.
 - Estado de MAN-UX-IMG-072: parcial; solo pendientes visuales legítimos y trazabilidad de los recursos restantes.
+
+
+## Cierre MAN-UX-IMG-072 (2026-12-04)
+- El diagrama coaxial/fibra de PDF p.35 está publicado en M5 como `m5_cable_coaxial_fibra_optica.webp`, con alt y pie; el recurso DOCX image22 con marca de agua se excluye.
+- Las imágenes de tablero/toma de PDF p.34 son ejemplos de un vehículo concreto. M3 ya explica las referencias y exige confirmación con multímetro; no se añade una figura genérica que pueda sugerir valores o métodos universales. Las imágenes del probador incandescente por brillo se excluyen.
+- Higiene/limpieza de PDF p.37 ya está cubierta en M6 §6.4.5.
+- QA run `47391789303`: 84/84 responsive PASS, 0 incidencias; M3/M5/M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS; axe 0 violaciones y M3/M5/M6 0 incomplete. Pages `47391786791` SUCCESS.
+- Decisión final: no se requieren nuevos medios ni cambios de código. Tarea completada.

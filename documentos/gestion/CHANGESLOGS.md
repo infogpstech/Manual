@@ -2297,3 +2297,8 @@
 
 
 | 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-SRC-074.md, documentos/gestion/Plan_MAN-SRC-074.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-074 | Se elimina la secuencia Smart Key de pulsaciones fijas y se remite al procedimiento OEM; se confirma cobertura editorial de recepción en M3, sin duplicar en M2. QA pendiente. |
+
+
+| 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-SRC-074.md, documentos/gestion/Plan_MAN-SRC-074.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-074 | Cierre QA: Smart Key remite al fabricante sin pulsaciones fijas; M3/M5/M6 responsive PASS, navegación 156/156, axe sin violaciones/incomplete en M3 y Pages SUCCESS. |
+
+| 2026-12-04 | modulos/modulo5.html, modulos/modulo6.html, documentos/gestion/Plan_implementacion_UX031.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-IMG-072 | Cierre: diagrama coaxial/fibra ya integrado en M5; imágenes genéricas de voltaje no se añaden; higiene/limpieza ya está en M6; QA 84/84 responsive, navegación 156/156, axe sin violaciones y Pages PASS. |

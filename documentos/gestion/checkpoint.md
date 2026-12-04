@@ -1249,3 +1249,10 @@
 - Se sustituyeron las dos secuencias Smart Key con número fijo de pulsaciones por instrucciones que remiten al procedimiento del fabricante y reconocen variación por modelo.
 - M3 previo respaldado en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`, blob `7604d76307f9be1e535455397e0528713b431339`.
 - Sin cambios CSS/JS/medios. QA responsive/navegación/axe/Pages pendiente.
+
+
+## MAN-CP-MAN-UX-IMG-072 / MAN-SRC-074 — cierre (2026-12-04)
+- MAN-UX-IMG-072: diagrama coaxial/fibra PDF p.35 integrado en M5; imagen DOCX con marca de agua excluida; M3 mantiene explicación textual de tablero/toma sin imágenes universales ni método de brillo; higiene/limpieza ya está en M6 §6.4.5.
+- MAN-SRC-074: M3 remite Smart Key al procedimiento del fabricante sin pulsaciones fijas; cobertura de recepción 5 criterios de área, 8 componentes interiores, pertenencias, daños/faltantes, evidencia, P/neutral y comunicación.
+- QA run `47391789303`: responsive 84/84 PASS, 0 incidencias; M3/M5/M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; navegación 156/156 PASS; axe 0 violaciones/0 críticos/serios, M3/M5/M6 0 incomplete. Pages run `47391786791` SUCCESS.
+- Ambas tareas COMPLETADAS para su alcance editorial y QA automatizado. Validación OEM Smart Key específica permanece en MAN-SRC-079.

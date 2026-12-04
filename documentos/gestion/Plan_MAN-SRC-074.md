@@ -13,3 +13,9 @@
 - Se ajustó Smart Key: se retiró la secuencia fija de pulsaciones para activar ignición y el número fijo de pulsaciones para arrancar; ambas acciones remiten al procedimiento del fabricante.
 - No se duplicó contenido en M2. Respaldo exacto previo de M3 en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`.
 - QA responsive/navegación/axe y Pages pendiente para el nuevo commit.
+
+
+## QA final (2026-12-04)
+- Responsive run `47391789303`: M3 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; 84/84 PASS global.
+- Navegación 156/156 PASS; axe M3 0 violaciones/0 incomplete; Pages run `47391786791` SUCCESS.
+- Cierre editorial/QA completado; validación OEM específica Smart Key sigue separada en MAN-SRC-079.
