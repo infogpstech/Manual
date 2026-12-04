@@ -37,3 +37,13 @@ Se sustituye únicamente el `src` por el diagrama existente `../assets/images/im
 - La primera ejecución midió el diagrama a solo 86 px de ancho en viewport 390 porque estaba como hijo flex de `.warning-box`.
 - Se reubica la figura como elemento independiente inmediatamente después del cuadro de advertencia, conservando orden, alt, pie, ruta y bytes del asset. Se busca que aproveche el ancho disponible.
 - Nueva comparación y QA requeridos.
+
+
+## Code Review y QA final (2026-12-04)
+- Comparación inversa y Code Review favorables: el cambio de producción en M11 se limita a la referencia visual, su alt/pie y su ubicación fuera del contenedor flex de advertencia. La tabla de pines y el texto técnico no cambian.
+- QA run `47365727349`: responsive 84/84 PASS, 0 fallos; navegación/teclado 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales.
+- M11 axe: 0 violaciones y 0 incomplete en 390 y 1366 px.
+- M11 responsive: sin imágenes rotas, alts ausentes, errores de página ni overflow horizontal. El diagrama se muestra a 308×234 px en 390, 670×478 px en 768 y 914×538 px en 1366.
+- axe global mantiene REVIEW por 7 comprobaciones incomplete en M2, M7, M8, M10 y M12; no son violaciones confirmadas.
+- GitHub Pages build/deploy SUCCESS para el commit funcional.
+- MAN-UX-ST907-IMG-014 completada para implementación y QA automatizado.

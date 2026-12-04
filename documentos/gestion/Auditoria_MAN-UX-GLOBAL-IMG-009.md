@@ -59,3 +59,10 @@
 - Paquete DOCX: 33 medios (32 raster + 1 WDP); 31 referencias resueltas en el mapa de contexto. Hay dos pares de duplicados exactos: image26/image28 y image27/image29.
 - M12 actual: 28 referencias a 28 assets únicos tras la corrección MAN-UX-DASHCAM-ALT-011; todas las rutas existen.
 - QA run `47355223257` SUCCESS: 84 ejecuciones, 0 incidencias; M12 a 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores JS.
+
+
+## Cierre de figura ST-907 M11 (2026-12-04)
+- M11 §11.2 ahora utiliza el diagrama existente `assets/images/imagen st907_referencia_arnes2.png`, con alt y pie específicos.
+- La figura se presenta fuera del cuadro flex de advertencia para ocupar el ancho disponible; la tabla de pines y el contenido técnico permanecen sin cambios.
+- QA responsive 84/84 PASS; navegación 156/156 PASS; axe 26 escaneos sin violaciones ni hallazgos fatales; M11 sin incomplete.
+- Pages build/deploy SUCCESS. La corrección de correspondencia visual queda cerrada.

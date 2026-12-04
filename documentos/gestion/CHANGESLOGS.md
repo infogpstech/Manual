@@ -2214,3 +2214,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-015.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-015 | Cierre favorable: cinco alt M12 corregidos; responsive 84/84, navegación 156/156, axe 26 escaneos sin violaciones ni hallazgos fatales; Pages PASS. Se documenta REVIEW por incomplete manuales y Beta de lector de pantalla pendiente. |
+
+
+| 2026-12-04 | modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-ST907-IMG-014.md, documentos/gestion/Plan_MAN-UX-ST907-IMG-014.md, documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Plan_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_33.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-ST907-IMG-014 | Cierre M11 §11.2: diagrama de arnés correcto y legible; responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones; M11 sin incomplete; Pages PASS. |

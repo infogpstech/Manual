@@ -39,9 +39,11 @@ Fecha: 2026-12-04.
 
 ## MAN-UX-ST907-IMG-014 — corregir correspondencia de imagen del arnés M11
 - **Fase:** corrección visual/editorial puntual.
-- **Estado:** implementación y ajuste responsive completados; comparación final y QA del último commit pendientes.
+- **Estado:** COMPLETADA para implementación, Code Review y QA automatizado.
 - **Hallazgo:** la figura anterior mostraba la unidad ST-907, pero su alt y pie describían unidad y arnés. El diagrama existente `assets/images/imagen st907_referencia_arnes2.png` representa el conector y sus conductores, por lo que corresponde a la sección 11.2.
-- **Alcance aplicado:** cambio de `src`, alt y pie de la figura. Se conservan texto, tabla de pines y posición; no se añaden ni modifican assets.
+- **Alcance aplicado:** cambio de `src`, alt y pie de la figura, y separación del cuadro flex para permitir escala completa en móvil. Se conservan texto y tabla de pines; no se añaden ni modifican assets.
+- **QA:** run `47365727349` SUCCESS; responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones/0 fatales; M11 sin incomplete. Pages build/deploy SUCCESS.
+- **Code Review:** favorable; diff de producción limitado a la figura y su presentación.
 - **Respaldo M11:** blob `582d4efd6328fbd3798a626bc1bced54266d6ec9`.
 - **Auditoría:** `Auditoria_MAN-UX-ST907-IMG-014.md`; **Plan:** `Plan_MAN-UX-ST907-IMG-014.md`.
 

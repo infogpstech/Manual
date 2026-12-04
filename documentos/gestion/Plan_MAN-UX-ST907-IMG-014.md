@@ -21,3 +21,10 @@ Rama: `redesign/manual-ux-2026-11-30`
 - El QA visual detectó que la imagen se reducía a 86 px de ancho al estar dentro del contenedor flex de advertencia.
 - La figura se mueve fuera del `.warning-box` y queda inmediatamente debajo, dentro del mismo bloque de contenido. No se altera la tabla ni el texto.
 - Volver a validar los cuatro viewports.
+
+
+## Cierre
+- Revisión visual confirmó escala adecuada del diagrama tras separarlo del contenedor flex: 308×234 px (390), 670×478 px (768) y 914×538 px (1366).
+- Responsive 84/84 PASS; navegación 156/156 PASS; axe 26 escaneos sin violaciones ni hallazgos fatales; M11 sin incomplete.
+- Pages build/deploy SUCCESS. Code Review favorable.
+- Tarea cerrada para implementación y QA automatizado.

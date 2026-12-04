@@ -1173,7 +1173,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - El PDF fuente muestra cinco recursos; M11 publica dos: referencia de unidad/arnés y formulario de orden de trabajo.
 - La imagen de arnés está asociada a una tabla de pines/colores específica ST-907; no generalizar a otros trackers.
 - El formulario es un ejemplo ilustrativo de orden de trabajo y se conserva en su contexto.
-- No se modifica M11. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
+- M11 §11.2 corregido en MAN-UX-ST907-IMG-014: se utiliza el diagrama de arnés existente, con alt/pie adecuados y escala responsive validada. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
 
 
 

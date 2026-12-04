@@ -1092,3 +1092,11 @@
 - QA run `47365406208`: responsive 84/84 PASS; navegación/teclado 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales; estado REVIEW por 7 incomplete (M2, M7, M8, M10 y M12).
 - Pages build/deploy SUCCESS. Code Review favorable.
 - MAN-UX-DASHCAM-ALT-015 cerrada para implementación/QA automatizado; lector de pantalla manual pendiente en Beta.
+
+
+## MAN-CP-MAN-UX-ST907-IMG-014 — cierre de QA (2026-12-04)
+- Commit funcional probado: `f30b51ba5508ce687b2e5bd03f61b50bac106932`.
+- M11 §11.2 utiliza el diagrama existente del arnés ST-907; figura separada del cuadro flex, con ancho responsive 308 px (390), 670 px (768) y 914 px (1366).
+- QA run `47365727349`: responsive 84/84 PASS; navegación/teclado 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales; M11 sin incomplete.
+- Pages build/deploy SUCCESS. Code Review favorable.
+- MAN-UX-ST907-IMG-014 cerrada para implementación y QA automatizado.
