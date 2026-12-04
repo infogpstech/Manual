@@ -572,3 +572,11 @@
 - Code Review PASS: integrador M4 ya no crea respaldos versionados. Blob histórico de recuperación 467ba52cd2b82c69da33bf44759d2c57128a0a59.
 - M11: dos imágenes WebP canónicas, sin duplicados. M12: 29 referencias/28 imágenes únicas, alt específico y orden XML DOCX.
 - Pendiente: resultado axe-core y pruebas Beta físicas. Próxima tarea tras cerrar QA: MAN-WORD-MIGRATION-002 — lote 2D, prevención de lesiones.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — revisión axe-core y corrección M12
+- Run QA 47226823167, commit evaluado 07ea28168cab8675a42c533a8bf9d2048d5384cf: los tres jobs terminaron SUCCESS (axe-core, navegación/teclado y responsive).
+- El informe axe no equivale a cero hallazgos: M12 presentó una violación moderada landmark-unique porque varias regiones de tabla compartían el mismo aria-label. Se registraron además incomplete en M2/M3/M7/M8/M10/M12; las cuatro comprobaciones frame-tested de M7 requieren revisión externa/manual. No se detectaron violaciones críticas ni serias.
+- Se corrige scripts/integrar_dashcam_jc371.py para generar nombres accesibles únicos por tabla y sección. El cambio activa nueva extracción y QA; resultado pendiente.
+- Beta física sigue pendiente y no se simula. Se corrige la lista Beta para retirar expectativas obsoletas de visor PDF en M11.
+- Estado actual remoto antes del commit de corrección: HEAD 5501a46fd0bedaae62bb39d04beb35b0acd893b2.

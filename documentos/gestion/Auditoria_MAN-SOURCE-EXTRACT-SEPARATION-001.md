@@ -114,3 +114,11 @@ Auditoría completada sin modificar código productivo. Se confirma que la causa
 ## 8. Dictamen actualizado
 
 La extracción ya no convierte páginas completas en imágenes y el pipeline separa texto y medios. La ubicación de las imágenes intervenidas conserva el orden/contexto DOCX y pasó QA responsive y navegación. El cierre técnico queda condicionado al resultado axe-core y a la revisión Beta manual.
+
+
+## 9. Revisión del informe axe-core
+
+- Run 47226823167: los tres jobs de QA terminaron SUCCESS (axe-core, navegación/teclado y responsive).
+- El informe detallado quedó en estado REVIEW, no PASS sin observaciones: detectó una violación moderada landmark-unique en M12 porque las tablas compartían el mismo nombre accesible. No se detectaron violaciones críticas ni serias.
+- Se registraron elementos incomplete en M2, M3, M7, M8, M10 y M12. Los cuatro iframes de vídeo externos de M7 permanecen como frame-tested, lo que requiere comprobación manual del contenido externo; no es una violación confirmada.
+- Corrección iniciada en el integrador M12: cada región de tabla recibirá un aria-label único con número y título de sección. Debe confirmarse con una nueva ejecución de QA.

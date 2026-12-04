@@ -259,14 +259,14 @@ Fecha: 2026-12-03.
 
 
 ## MAN-SOURCE-EXTRACT-SEPARATION-001 — separación de texto e imágenes PDF/Word
-- Estado: implementación/extracción PASS; QA responsive y navegación PASS; axe-core y Beta manual pendientes.
+- Estado: implementación/extracción PASS; QA responsive y navegación PASS; axe-core job SUCCESS con una violación moderada landmark-unique en M12 en corrección; Beta manual pendiente.
 - Prioridad: crítica para la calidad de contenido; afecta al workflow de extracción y a los integradores M11/M12.
 - Objetivo: extraer el texto como texto estructurado y las imágenes como recursos independientes. Prohibido exportar páginas completas como imágenes.
 - Requisitos: OCR para PDF escaneados; diagramas/iconos/señalizaciones conservan su texto gráfico; orden de párrafos/tablas/figuras Word preservado; imagen en su contexto exacto; sin frases de procedencia/editoriales en el manual.
 - Hallazgos: documentos/gestion/Auditoria_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
 - Plan: documentos/gestion/Plan_MAN-SOURCE-EXTRACT-SEPARATION-001.md.
 - Archivos auditados: .github/workflows/extraccion-fuentes.yml, scripts/extraer_medios_fuentes.py, scripts/extraer_imagenes_fuentes_local.py, scripts/mapear_imagenes_docx.py, scripts/integrar_st907_sin_pdf.py, scripts/integrar_dashcam_jc371.py.
-- Siguiente paso: cerrar axe-core y Beta manual; después continuar con MAN-WORD-MIGRATION-002 — lote 2D, prevención de lesiones.
+- Siguiente paso: corregir landmark-unique M12, repetir QA axe-core y continuar QA editorial del lote 2D; Beta física queda como validación post-despliegue.
 - Criterio de cierre: cero páginas completas en medios publicados, texto seleccionable, imágenes independientes y contextualizadas, revisión visual y QA/Code Review PASS.
 
 

@@ -44,7 +44,7 @@ def main():
      row=[clean(''.join(t.text or '' for t in tc.iter(W+'t'))) for tc in tr.findall('w:tc',{'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'})]
      if any(row): rows.append(row)
     if rows: blocks.append(('table',rows,'',[]))
-  sections=[]; cur={'title':'Introducción','parts':[]}
+  sections=[]; cur={'title':'Introducción','parts':[]}; table_count=0
   heading=re.compile(r'^(?:\d+(?:\.\d+)*[.)]?\s+|DESCRIPCI[ÓO]N|COMPONENTES|ADVERTENCIA|PRECAUCI[ÓO]N|INSTALACI[ÓO]N|FUNCIONAMIENTO|ESPECIFICACIONES|PRUEBAS|OPERACI[ÓO]N)',re.I)
   def flush():
    if cur['parts']: sections.append(dict(cur))
@@ -75,7 +75,8 @@ def main():
       cur['parts'].append('<figure class="source-image-figure"><img loading="lazy" src="../assets/images/'+e(name)+'" alt="'+e(alt_text)+'"></figure>')
    else:
     if val:
-     rows=val[1:]; table='<div class="table-scroll" role="region" aria-label="Tabla del manual Dashcam JC371" tabindex="0"><table class="control-table"><thead><tr>'+''.join('<th scope="col">'+e(c)+'</th>' for c in val[0])+'</tr></thead><tbody>'
+     table_count+=1
+     rows=val[1:]; table='<div class="table-scroll" role="region" aria-label="Tabla '+str(table_count)+' — '+e(cur['title'])+' — Dashcam JC371" tabindex="0"><table class="control-table"><thead><tr>'+''.join('<th scope="col">'+e(c)+'</th>' for c in val[0])+'</tr></thead><tbody>'
      for row in rows: table+='<tr>'+''.join('<td>'+e(c)+'</td>' for c in row)+'</tr>'
      cur['parts'].append(table+'</tbody></table></div>')
   flush()

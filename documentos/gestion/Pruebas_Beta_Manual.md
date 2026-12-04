@@ -15,7 +15,7 @@
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
 - [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.
 - [ ] Confirmar que no haya imágenes rotas, recortes ni superposiciones.
-- [ ] M11: abrir el manual desplegado en un navegador real y confirmar que los dos visores PDF muestran las páginas 1 y 2 en móvil y escritorio; comprobar zoom, carga y ausencia de overflow horizontal. Si el visor no funciona, sustituirlo por image2.jpeg e image3.png originales, una vez cada uno.
+- [ ] M11: abrir el manual desplegado en un navegador real y confirmar que las dos imágenes estáticas (unidad/arnés y orden de trabajo) cargan en móvil y escritorio; comprobar zoom, proporción y ausencia de overflow horizontal.
 
 ## Navegación y operación
 - [ ] Abrir cada módulo desde la portada.
@@ -28,7 +28,7 @@
 ## Contenido y medios
 - [ ] M7: confirmar que los cuatro videos externos (Sleep Mode, bomba de combustible — método tradicional y tipo ignición, y motocicletas) cargan y reproducen el contenido esperado; registrar pantallas negras, errores o restricciones de acceso.
 - [ ] Confirmar que cada imagen corresponde al paso o explicación junto a la que aparece.
-- [ ] M11: verificar que las referencias al PDF fuente ST-907 abren las páginas correctas y que el documento original se puede consultar.
+- [ ] M11: confirmar que no hay visor PDF, iframe, embed, object ni enlace al PDF fuente en la interfaz.
 - [ ] Revisar que los avisos críticos e importantes estén presentes y sean legibles.
 - [ ] Comprobar títulos, numeración, tablas y pies de figura.
 - [ ] Registrar cualquier discrepancia con módulo, sección y captura.
@@ -90,7 +90,7 @@
 | Imágenes rotas | 0 |
 | Imágenes sin alt | 0 |
 | Navegación y teclado | PASS |
-| Axe-core WCAG | En ejecución; informe pendiente |
+| Axe-core WCAG | Job SUCCESS; 1 violación moderada landmark-unique en M12, corrección en curso |
 | Revisión manual en dispositivos físicos | Pendiente; no simulada |
 
 M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 390 y 1366 px. M12 JC371: 29 referencias y 28 WebP únicos; diagramas con rótulos conservados y capturas revisadas a 390 y 1366 px.
