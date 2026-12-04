@@ -8,7 +8,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
  fs.mkdirSync(OUT,{recursive:true});
  const browser=await chromium.launch({headless:true});
  try{
-  for(const width of [360,1366]){
+  for(const width of [360,768,1366]){
    const page=await browser.newPage({viewport:{width,height:900}});
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
    const response=await page.goto('http://127.0.0.1:4173/index.html',{waitUntil:'networkidle',timeout:60000});

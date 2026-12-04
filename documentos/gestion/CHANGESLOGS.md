@@ -2107,3 +2107,5 @@
 | 2026-12-04 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PARTV-IMG-006E | Se correlacionan los cuatro QR de Parte V con los cuatro embeds ya existentes en M7 (4/4 IDs). No se duplican recursos; disponibilidad, contenido y autorización externa siguen pendientes. |
 
 | 2026-12-04 | documentos/gestion/Auditoría.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PRESABERES-002 / MAN-UX-TOOLS-003A / MAN-UX-CUT-METHODS-005 | Se cierran QA de presaberes M1 y multímetro textual M5; se aclara la separación entre relé fuente Parte IV en M7 §7.1 y resumen seguro Parte V en §7.5. |
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-009/010/011 | Se añade viewport tablet de 768 px a la suite de navegación para capturar portada y validar menú/TOC en móvil, tablet y escritorio. |

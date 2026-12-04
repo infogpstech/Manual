@@ -758,3 +758,9 @@
 - MAN-UX-TOOLS-003A completada por QA global; image13 con marca de agua sigue excluida (003B bloqueada).
 - M7 §7.5 mantiene restricciones y stop conditions; axe 0 violaciones, un incomplete `frame-tested` por iframe externo.
 - Siguiente: continuar MAN-UX-INTRO-IMG-001 con el cotejo global restante de fuentes/módulos; no insertar recursos o procedimientos no validados.
+
+
+## MAN-CP-MAN-UX-009/010/011 — captura de portada en tablet (2026-12-04)
+- La prueba de navegación `scripts/qa/navigation-manual.cjs` se amplía de 360/1366 a 360/768/1366 para generar `index-768.png` y comprobar menú, TOC, búsqueda, enlaces profundos y retorno también en tablet.
+- Motivo: MAN-UX-011 exige evidencia visual en móvil, tablet y escritorio. El QA responsive ya incluye 768 px, pero la suite de navegación solo capturaba 360 y 1366.
+- No cambia el producto; solo la matriz de pruebas. El siguiente run determinará PASS/FAIL.

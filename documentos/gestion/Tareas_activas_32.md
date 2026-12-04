@@ -51,3 +51,9 @@ Continuar MAN-UX-PARTV-IMG-006 con el cotejo contextual de los cuatro QR y medio
 - MAN-UX-PRESABERES-002: QA PASS; 0 axe violations/incomplete en M1 390/1366.
 - MAN-UX-TOOLS-003A: QA global PASS; image13 original con marca de agua continúa excluida y 003B bloqueada.
 - MAN-UX-CUT-METHODS-005: resumen seguro de Parte V PASS; procedimientos detallados OEM pendientes.
+
+
+## MAN-UX-009/010/011 — ampliar evidencia de portada
+- Capturas existentes: `index-360.png` y `index-1366.png`; el título se observa centrado y el panel TOC funciona en ambos.
+- Se amplía la suite de navegación para incluir viewport tablet 768 px, generando `index-768.png` y repitiendo TOC, menú, búsqueda, enlaces profundos y teclado.
+- Estado: ejecución pendiente en el commit que incorpora el viewport 768.
