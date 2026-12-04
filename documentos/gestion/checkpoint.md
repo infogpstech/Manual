@@ -1215,3 +1215,9 @@
 - No se publican pines, colores, ubicaciones ni pasos de corte. M7 §11 aclara que el esquema de relé es ilustrativo y requiere validación específica; M9 mantiene la evaluación de factibilidad.
 - QA `47349228619`: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos/serios, un incomplete por iframe externo; Pages `47349227199` SUCCESS. Runtime embeds `47347303505`: cuatro embeds HTTP 200, frame cargado/player listo, reproducción manual no certificada.
 - MAN-UX-CUT-METHODS-005 COMPLETADA para el resumen editorial seguro; procedimientos específicos requieren fuente OEM y aprobación técnica.
+
+
+## MAN-CP-MAN-UX-TOOLS-DETAIL-007 / MAN-UX-RECEPTION-008 — revalidación y cierre (2026-12-04)
+- M5 y M3 verificados en QA `47374643241`: 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; responsive global 84/84 PASS; navegación 156/156 PASS.
+- Axe M3/M5: 0 violaciones y 0 incomplete en 390/1366. Pages `47374639636` SUCCESS.
+- MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 COMPLETADAS para su alcance editorial/automatizado; Beta manual sigue separada.

@@ -874,7 +874,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-TOOLS-DETAIL-007 — completar uso correcto y precauciones de herramientas M5
 - **Fase:** recuperación editorial basada en fuente.
-- **Estado:** implementación/revisión estática completadas; QA global Chromium/axe/responsive PASS (run 47327144457), Pages PASS (47327142626).
+- **Estado:** COMPLETADA. Uso correcto y precauciones de las cuatro herramientas cotejados con Parte II; QA actual M5 PASS.
 - **Hallazgo:** M5 resume la función de desarmadores, cutter, pelacables y remachadora, pero omite los bloques de uso correcto y precauciones que figuran en DOCX Parte II.
 - **Alcance:** añadir instrucciones breves y ordenadas de uso correcto y precauciones para las cuatro herramientas, antes de la sección «Otras Herramientas».
 - **Restricciones:** usar solo la fuente; no añadir procedimientos eléctricos ni técnicas nuevas. Conservar todas las descripciones e imágenes actuales. No incluir instrucciones de corte de cables con cuchilla; enfatizar cortes superficiales y alejados del cableado interno, protección de superficies, selección correcta de herramienta/calibre y control de calidad de crimpeado.
@@ -885,7 +885,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-RECEPTION-008 — completar protocolo de recepción del vehículo en M3
 - **Fase:** recuperación editorial basada en DOCX Parte II.
-- **Estado:** implementación y revisión estática completadas; QA de navegador pendiente.
+- **Estado:** COMPLETADA. Recepción/inspección M3 y QA Chromium responsive, navegación y axe satisfactorios.
 - **Hallazgo:** M3 no solicita documentos de identificación del vehículo, no contiene un paso explícito para asegurar el área de trabajo y no distingue el encendido con llave mecánica del sistema Smart Key.
 - **Alcance:** añadir la solicitud de documentos junto con llaves/control; incorporar un paso de aseguramiento del área antes de inspeccionar; diferenciar encendido mecánico y Smart Key usando únicamente el contenido de la fuente.
 - **Restricciones:** no pedir retener documentos originales ni recopilar datos adicionales; no inventar procedimientos para Smart Key; conservar confirmación de identidad, inspección, testigos y funcionalidades existentes.
@@ -1216,3 +1216,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M7 §7.1, contenido heredado de Parte IV, se mantiene separado del resumen de Parte V; su ejemplo específico queda contextualizado y no se generaliza.
 - QA run `47349228619`: responsive 84/84 PASS, navegación SUCCESS, axe 0 violaciones/0 críticos/serios; M7 conserva un incomplete por iframe externo. Pages `47349227199` SUCCESS. Run runtime de embeds `47347303505`: cuatro embeds con IDs/host/títulos correctos, HTTP 200, frame cargado y player listo; no se certifica reproducción manual.
 - MAN-UX-CUT-METHODS-005 COMPLETADA para cobertura editorial segura. Los métodos específicos siguen sujetos a diagramas OEM y autorización técnica antes de aplicarse a un vehículo.
+
+
+### Revalidación de MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 (2026-12-04)
+- M5 y M3 revalidados en QA run `47374643241`: responsive global 84/84 PASS; M5 y M3 a 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS.
+- Axe M5 y M3: 0 violaciones y 0 incomplete en 390/1366. Pages `47374639636` SUCCESS.
+- MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 COMPLETADAS para su alcance editorial/automatizado; Beta física y lector de pantalla manual siguen como pruebas generales.

@@ -2282,3 +2282,6 @@
 
 
 | 2026-12-04 | modulos/modulo7.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-CUT-METHODS-005 | Cierre: cinco familias de métodos resumidas con restricciones seguras en M7 §7.5; recomendación genérica de corte retirada; QA responsive 84/84, axe sin violaciones y Pages PASS. |
+
+
+| 2026-12-04 | modulos/modulo3.html, modulos/modulo5.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TOOLS-DETAIL-007 / MAN-UX-RECEPTION-008 | Cierre revalidado: M3/M5 responsive PASS, navegación 156/156, axe 0 violaciones/0 incomplete en ambos módulos y Pages SUCCESS. |
