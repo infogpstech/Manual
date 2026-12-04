@@ -1,0 +1,32 @@
+# Plan de ejecución — MAN-ELECTRICAL-CONTENT-102
+
+## Prioridad
+Migrar el contenido técnico faltante de PDF/DOCX antes de la auditoría editorial integral y antes de producir la serie de mockups comparativos.
+
+## Fase 1 — Paridad y selección de bloques
+1. Verificar hashes de los siete DOCX y PDF contra HEAD.
+2. Revisar `word_html_parity.tsv` y los contextos de imagen; validar candidatos por párrafo, tabla, advertencia y figura.
+3. Clasificar cada bloque como cubierto, parcial, omisión confirmada, contradictorio, específico de modelo o no aplicable.
+4. Mapear cada omisión al módulo correcto; no duplicar contenido.
+
+## Fase 2 — Fundamentos de electrónica vehicular
+Completar, según fuente y sin contradecir procedimientos vigentes: corriente continua (polaridad y sentido convencional), voltaje nominal y valores habituales, diferencia entre voltaje/corriente/resistencia, batería y bornes, fusibles y fusileras, relés, alimentación constante, ACC, ignición, masa/chasis, alternador y sistema de carga. Explicar función y ubicación habitual orientativa de cada componente; aclarar que la ubicación exacta depende de marca/modelo/año y se confirma con manual/diagrama. Separar valores orientativos de especificaciones de fabricante.
+
+## Fase 3 — Procedimientos y tipos de corte
+Cotejar los procedimientos de Parte I y partes posteriores para identificar líneas y distinguir ignición, bomba/combustible, Smart Key, pulso negativo/motocicletas y otros métodos descritos. Migrar únicamente contenido respaldado y aplicable; mantener restricciones de compatibilidad, validación OEM y aptitud del vehículo. No universalizar colores, pines ni ubicaciones. Prevalecen los procedimientos vigentes y la norma de no desconectar la batería.
+
+## Fase 4 — Recursos visuales
+Migrar diagramas e imágenes originales en contexto, con orden, proporción, pie y texto alternativo correctos. No agrupar imágenes lado a lado si generan desplazamiento horizontal de página. Para imágenes horizontales, adaptar al ancho del contenedor; si la lectura exige escala, disponerlas verticalmente o en secuencia accesible sin scroll del documento.
+
+## Fase 5 — Acordeón y navegación
+Auditar `assets/js/navigation.js` y el comportamiento real de los acordeones. Implementar apertura del siguiente tema al alcanzar el final del panel actual, conservando el panel lateral, hash, historial, teclado, ARIA y posibilidad de navegar manualmente. Evitar apertura prematura y ciclos al desplazarse.
+
+## Fase 6 — Mockups editoriales por módulo
+Tras completar la migración, generar un mockup comparativo por módulo (manual web actual vs fuente PDF/DOCX), registrar diferencias de composición, texto, orden, figuras y duplicaciones y aplicar correcciones por lote. La auditoría integral final queda al final, según instrucción del responsable.
+
+## Aceptación por lote
+- Fuente, apartado/página, párrafo o figura identificados.
+- Diferencia de paridad justificada y contenido no duplicado.
+- Respaldo exacto de cada archivo antes de modificarlo.
+- Code Review favorable, comparación contra respaldo y QA HTML/CSS/JS, responsive, navegación, axe y Pages.
+- Checkpoint y changelog actualizados. No cerrar tareas con QA pendiente.

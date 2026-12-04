@@ -1645,3 +1645,11 @@
 - Respaldo exacto previo del harness: `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`.
 - Se conserva `consoleErrors` textual y se agrega `consoleErrorDetails` con tipo, mensaje, URL, línea y columna; cubre mockups, producción M1–M12, M5 especial y presentaciones.
 - No se filtran mensajes ni se modifica el criterio de fallos. Producción intacta. CI pendiente.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio de migración prioritaria (2026-12-04)
+- HEAD: `063759f170248c8fba3594c830aeee3217f9cadd`; rama `redesign/manual-ux-2026-11-30`; base `main` protegida y fuera del alcance.
+- Se recuperó artifact `fuentes-texto-trazabilidad` ID `15739955147` del run `47132772301`; contiene texto de las siete partes DOCX, PDF consolidado, contextos e inventario de medios y matriz Word→HTML.
+- Auditoría inicial: M4 ya resume sistemas 12/24 V, batería en serie/paralelo y selección de relé; M5 documenta multímetro; M7 documenta relé de ignición y compatibilidad. La paridad completa de procedimientos de combustible/ignición/Smart Key sigue sin demostrar.
+- Se crea MAN-ELECTRICAL-CONTENT-102 y se prioriza por encima de la revisión editorial integral. Mockups por módulo y auditoría final quedan posteriores a la migración.
+- Siguiente: validar hashes de fuentes contra HEAD y comenzar el primer lote de fundamentos eléctricos, respaldando el HTML antes de modificarlo.

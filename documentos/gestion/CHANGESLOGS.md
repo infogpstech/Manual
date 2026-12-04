@@ -2434,3 +2434,9 @@
 
 
 | 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-CONSOLE-101 | Se instrumenta procedencia de errores console (tipo, texto, URL, línea y columna) en mockups, producción, M5 y presentaciones; se mantiene el registro textual y no se filtran eventos. QA pendiente. |
+
+
+## 2026-12-04 — MAN-ELECTRICAL-CONTENT-102 (inicio de migración)
+- Archivos nuevos: `documentos/gestion/Auditoria_MAN-ELECTRICAL-CONTENT-102.md`, `documentos/gestion/Plan_MAN-ELECTRICAL-CONTENT-102.md`.
+- Registro: `documentos/gestion/Tareas_activas_33.md`; checkpoint: `documentos/gestion/checkpoint.md`.
+- Se recuperó la extracción de fuentes Word/PDF y se identificaron brechas de paridad para fundamentos eléctricos y procedimientos de corte. Sin cambios productivos en este commit.

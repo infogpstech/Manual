@@ -57,3 +57,14 @@ Fecha: 2026-12-04.
 - **QA:** run `47365406208` SUCCESS; responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones/0 fatales; REVIEW por 7 incomplete en M2/M7/M8/M10/M12. Pages build/deploy SUCCESS.
 - **Code Review:** favorable. Prueba manual con lector de pantalla pendiente en Beta.
 - **Auditoría:** `Auditoria_MAN-UX-DASHCAM-ALT-015.md`; **Plan:** `Plan_MAN-UX-DASHCAM-ALT-015.md`.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — migración prioritaria de electrónica vehicular y procedimientos
+- **Fase:** migración documental prioritaria, antes de la auditoría editorial final.
+- **Estado:** auditoría inicial y plan registrados; implementación por lotes iniciada en la siguiente fase.
+- **Requisitos iniciales:** ampliar fundamentos de corriente continua, voltajes habituales, batería, fusileras, fusibles, relés, alimentación, masa, ignición y componentes relevantes; explicar función y ubicación habitual. Migrar contenido faltante de PDF/DOCX, especialmente identificación de líneas y tipos de corte documentados.
+- **Requisitos derivados:** cotejo por párrafo/figura; no duplicar contenido; preservar diagramas y orden de fuente; no universalizar colores/pines/ubicaciones; mantener procedimientos vigentes y recomendación de no desconectar batería; respetar compatibilidad y validación OEM.
+- **Auditoría:** Parte I incluye fundamentos eléctricos y lista procedimientos de apagado; M4 cubre parcialmente 12/24 V, batería y relé; M5 cubre multímetro; M7 cubre relé de corte de ignición y advertencias de compatibilidad. Paridad total aún no demostrada.
+- **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102.md`.
+- **Orden de ejecución:** fundamentos eléctricos → procedimientos faltantes y diagramas → disposición responsive de imágenes → acordeón automático → mockups editoriales M1–M12 → auditoría integral final.
+- **Pendientes:** validar extracción/hash contra HEAD; ejecutar primer lote de implementación; QA y Code Review por lote.
