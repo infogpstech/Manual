@@ -2165,3 +2165,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-DASHCAM-ALT-011 | Se audita M12 y se respalda el HTML antes de una corrección delimitada de duplicado exacto, alt y OCR ajeno al párrafo fuente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-GLOBAL-IMG-009 | Se coteja el contenido visual de las figuras ST-907; se documenta especificidad de arnés y posible dato de muestra en orden de trabajo. Sin cambios productivos. |

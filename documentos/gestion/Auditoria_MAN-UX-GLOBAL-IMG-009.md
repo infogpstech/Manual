@@ -28,3 +28,13 @@
 - Inspeccionar cada imagen única y comparar SHA/dimensiones con los assets web.
 - Cotejar las posiciones y leyendas con M11/M12; comprobar alt, licencias y posibles datos personales.
 - Si hay brecha real, crear una tarea atómica y un plan antes de cambiar producción. Ejecutar QA responsive y accesibilidad después de cualquier integración.
+
+
+
+## Ampliación M11 — GPS Tracker ST-907 (2026-12-04)
+- Fuente PDF `GPS_Tracker_ST.pdf`: cinco recursos raster extraídos. La hoja de contacto confirma imagen de unidad ST-907, arnés con conductores de colores, logotipo y formulario de orden de trabajo.
+- M11 publica dos figuras: `st907_referencia_arnes.webp` (línea 68) y `st907_orden_trabajo.webp` (línea 78). La primera se ubica bajo la advertencia de alimentación independiente y acompaña una tabla de pines/colores específica ST-907. No reutilizar como pinout de otros modelos.
+- La figura de orden de trabajo muestra campos de fecha, número de orden, vehículo, motor/chasis, serie de módulo y serie 2. Los campos de cliente/teléfono/identidad aparecen vacíos o como marcador genérico, pero hay números de muestra legibles. No se confirma que todos sean ficticios; no ampliar la redistribución hasta confirmar o anonimizar los identificadores.
+- El DOCX extraído relaciona la imagen de la unidad/arnés con las recomendaciones del ST-907 y vuelve a referenciarla en el bloque de pines. El mapa DOCX identifica también la figura de la orden de trabajo en el párrafo de registro de IMEI/SIM.
+- El PDF extraído presenta cinco recursos; el DOCX media no fue incluido como carpeta independiente en el artefacto, por lo que la correlación binaria DOCX↔WebP de cada figura requiere inspección de los assets publicados antes de cerrar.
+- No se cambia M11. Se mantienen dos verificaciones: procedencia/variante exacta del arnés y confirmación de datos de muestra de la orden.

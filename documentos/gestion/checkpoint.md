@@ -964,3 +964,11 @@
 - Archivo respaldado: `modulos/modulo12.html`, blob original `ee311e8ac661061c3700653f7f47529b6123284d`; respaldo exacto blob `ee311e8ac661061c3700653f7f47529b6123284d`.
 - Se corregirá una duplicación exacta image27/image29, dos alt no descriptivos y una cadena OCR no presente en el párrafo DOCX. No se cambian imágenes ni pasos técnicos.
 - Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-ALT-011.md`, `Plan_MAN-UX-DASHCAM-ALT-011.md`.
+
+
+
+## MAN-CP-MAN-UX-GLOBAL-IMG-009 — avance M11 ST-907 (2026-12-04)
+- M11 publica dos figuras: unidad/arnés ST-907 y formulario de orden de trabajo.
+- La figura de arnés acompaña tabla de pines/colores exclusiva ST-907; no generalizar a otros modelos.
+- El formulario muestra identificadores de muestra legibles; campos de cliente/identidad/teléfono aparecen vacíos o genéricos, pero no hay confirmación de que todos los datos de vehículo/serie sean ficticios. Mantener pendiente confirmación o anonimización.
+- Sin cambios productivos. Auditoría ampliada en `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
