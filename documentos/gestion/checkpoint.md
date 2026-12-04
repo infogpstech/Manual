@@ -1603,3 +1603,10 @@
 - tinycss2: 0 errores previos; Nu HTML Checker run `47434486639` con `--also-check-css`: 0 errores/0 warnings globales.
 - W3C CSS Validator no disponible (HTTP 500 en runs `47436953365` y `47437161394`); no se declara certificación W3C.
 - CSS productivo intacto. MAN-UX-CSS-099 completada en alcance local parser/gramática; UX013-B sigue parcial por revisión completa de consola.
+
+
+## MAN-CP-MAN-UX-A11Y-100 — análisis de axe incomplete de contraste (2026-12-04)
+- HEAD: `17d556c337423d40fa853e1ddcdd7d278037d2c4`; se revisó artifact axe `qa-accessibility-manual-176`.
+- M2/M8/M10/M12: axe dejó `color-contrast` incomplete por fondos parcialmente oscurecidos. M8/M10/M12 tenían contraste computado mínimo 13.57:1 en reporte; M2 captions contraste teórico 14.82:1.
+- Se amplía `scripts/qa/accessibility-manual.cjs` para medir captions M2 y celdas M8/M10/M12, registrar ratio y detección de centro cubierto. Criterio 4.5:1. No se toca producción.
+- Pendiente ejecutar CI y revisar cada elemento; M7 frame-tested y lector de pantalla siguen manuales.

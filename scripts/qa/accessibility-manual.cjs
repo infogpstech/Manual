@@ -29,17 +29,30 @@ const scans=[],fatal=[];
      if(frameInfo.iframesMissingTitle.length)fatal.push(target.name+'/'+width+': '+frameInfo.iframesMissingTitle.length+' iframes sin title');
      await page.addScriptTag({content:axe.source});
      const results=await page.evaluate(async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','best-practice']}}));
-     const tableContrastChecks=await page.evaluate(()=>{
-      const parse=color=>{const m=color.match(/rgba?\(([^)]+)\)/);if(!m)return null;const p=m[1].split(',').map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};};
+     const contrastChecks=await page.evaluate(()=>{
+      const parse=color=>{const m=color.match(/rgba?\\(([^)]+)\\)/);if(!m)return null;const p=m[1].split(',').map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};};
       const opaqueBackground=el=>{for(let node=el;node;node=node.parentElement){const c=parse(getComputedStyle(node).backgroundColor);if(c&&c.a>=0.98)return c;}return {r:255,g:255,b:255,a:1};};
       const luminance=c=>{const f=v=>{v/=255;return v<=0.04045?v/12.92:Math.pow((v+0.055)/1.055,2.4);};return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b);};
-      return Array.from(document.querySelectorAll('.table-scroll .control-table th,.table-scroll .control-table td')).map(cell=>{const fg=parse(getComputedStyle(cell).color),bg=opaqueBackground(cell);if(!fg)return {text:(cell.innerText||'').trim(),ratio:0,foreground:getComputedStyle(cell).color,background:bg};const a=luminance(fg),b=luminance(bg);return {text:(cell.innerText||'').trim().slice(0,100),foreground:getComputedStyle(cell).color,background:'rgb('+bg.r+', '+bg.g+', '+bg.b+')',ratio:Number(((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)).toFixed(2))};});
+      const measure=el=>{const fg=parse(getComputedStyle(el).color),bg=opaqueBackground(el),r=el.getBoundingClientRect(),hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2),centerCovered=!!hit&&!(el===hit||el.contains(hit));if(!fg)return {text:(el.innerText||'').trim().slice(0,100),ratio:0,foreground:getComputedStyle(el).color,background:bg,centerCovered};const a=luminance(fg),b=luminance(bg);return {text:(el.innerText||'').trim().slice(0,100),foreground:getComputedStyle(el).color,background:'rgb('+bg.r+', '+bg.g+', '+bg.b+')',ratio:Number(((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)).toFixed(2)),centerCovered};};
+      return {
+       tableCells:Array.from(document.querySelectorAll('.table-scroll .control-table th,.table-scroll .control-table td')).map(measure),
+       imageCaptions:Array.from(document.querySelectorAll('.image-caption')).map(measure)
+      };
      });
-     if(target.name==='M8'||target.name==='M10'){
+     const tableContrastChecks=contrastChecks.tableCells;
+     const imageCaptionContrastChecks=contrastChecks.imageCaptions;
+     if(target.name==='M2'){
+      if(imageCaptionContrastChecks.length!==2)fatal.push('M2/'+width+': se esperaban 2 leyendas, encontradas '+imageCaptionContrastChecks.length);
+      const low=imageCaptionContrastChecks.filter(c=>c.ratio<4.5||c.centerCovered);
+      if(low.length)fatal.push('M2/'+width+': leyenda con contraste bajo o centro cubierto '+JSON.stringify(low));
+     }
+     if(target.name==='M8'||target.name==='M10'||target.name==='M12'){
       const expected=target.name==='M8'?44:10;
       if(tableContrastChecks.length!==expected)fatal.push(target.name+'/'+width+': celdas de tabla esperadas '+expected+', encontradas '+tableContrastChecks.length);
       const low=tableContrastChecks.filter(c=>c.ratio<4.5);
+      const uncertain=tableContrastChecks.filter(c=>c.centerCovered);
       if(low.length)fatal.push(target.name+'/'+width+': contraste de tabla inferior a 4.5:1 '+JSON.stringify(low));
+      if(uncertain.length)fatal.push(target.name+'/'+width+': celdas cubiertas por otro elemento '+JSON.stringify(uncertain));
      }
      const violations=results.violations.map(v=>({id:v.id,impact:v.impact,help:v.help,helpUrl:v.helpUrl,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary||'',html:n.html}))}));
      const counts={critical:0,serious:0,moderate:0,minor:0};
@@ -56,7 +69,7 @@ const scans=[],fatal=[];
  const report={generatedAt:new Date().toISOString(),engine:'Chromium + axe-core',pages:targets.length,scans:scans.length,totalViolations:total,fatalFindings:fatal.length,status:fatal.length?'FAIL':'REVIEW',fatal,scans};
  fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,2));
  const rows=scans.map(s=>'| '+s.page+' | '+(s.viewport?.width||'-')+' | '+(s.httpStatus??'-')+' | '+(s.violations??'-')+' | '+(s.counts?.critical||0)+' | '+(s.counts?.serious||0)+' | '+(s.counts?.moderate||0)+' | '+(s.counts?.minor||0)+' | '+(s.incomplete??'-')+' |');
- const md=['# Auditoría automatizada de accesibilidad','', '- Motor: '+report.engine,'- Cobertura: '+report.pages+' páginas × 2 viewports = '+report.scans+' escaneos','- Resultado: **'+report.status+'** (REVIEW requiere analizar moderados/menores e incomplete)','- Violaciones axe-core: '+report.totalViolations,'- Hallazgos críticos/bloqueantes: '+report.fatalFindings,'','| Página | Ancho | HTTP | Violaciones | Críticas | Serias | Moderadas | Menores | Incomplete |','|---|---:|---:|---:|---:|---:|---:|---:|---:|',...rows,'','## Contraste manual de tablas M8/M10','- Se inspecciona el color computado de texto y el fondo opaco efectivo de cada celda, incluso cuando la región tiene scroll horizontal. Umbral aplicado: 4.5:1.','- Las comprobaciones se incluyen en report.json y las celdas por debajo del umbral fallan el job.','','## Hallazgos críticos/serios',...(fatal.length?fatal.map(x=>'- '+x):['- Ninguno detectado por los criterios automáticos.']),'','## Límites','- axe-core no evalúa de forma completa calidad de contenido alternativo, experiencia real de lector de pantalla, usabilidad cognitiva ni todos los requisitos WCAG.','- Revisar manualmente todos los elementos incomplete y las violaciones moderadas/menores antes de cerrar accesibilidad.'].join('\n')+'\n';
+ const md=['# Auditoría automatizada de accesibilidad','', '- Motor: '+report.engine,'- Cobertura: '+report.pages+' páginas × 2 viewports = '+report.scans+' escaneos','- Resultado: **'+report.status+'** (REVIEW requiere analizar moderados/menores e incomplete)','- Violaciones axe-core: '+report.totalViolations,'- Hallazgos críticos/bloqueantes: '+report.fatalFindings,'','| Página | Ancho | HTTP | Violaciones | Críticas | Serias | Moderadas | Menores | Incomplete |','|---|---:|---:|---:|---:|---:|---:|---:|---:|',...rows,'','## Comprobación de contraste computado M2/M8/M10/M12','- Se inspecciona el color computado de texto y fondo opaco de las celdas M8/M10/M12 y las leyendas M2. Umbral aplicado: 4.5:1; se registra si el centro está cubierto por otro elemento.','- Las comprobaciones se incluyen en report.json y las celdas por debajo del umbral fallan el job.','','## Hallazgos críticos/serios',...(fatal.length?fatal.map(x=>'- '+x):['- Ninguno detectado por los criterios automáticos.']),'','## Límites','- axe-core no evalúa de forma completa calidad de contenido alternativo, experiencia real de lector de pantalla, usabilidad cognitiva ni todos los requisitos WCAG.','- Revisar manualmente todos los elementos incomplete y las violaciones moderadas/menores antes de cerrar accesibilidad.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUT,'report.md'),md);
  console.log('AXE '+report.status+': '+report.scans+' escaneos, '+report.totalViolations+' violaciones, '+fatal.length+' críticas/serias.');
  if(fatal.length)process.exitCode=1;

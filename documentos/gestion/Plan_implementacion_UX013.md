@@ -127,3 +127,9 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - Navegación/teclado: 200/200 PASS en el mismo run. Axe: 26 escaneos, 0 violaciones y 0 fatales; quedan incomplete para revisión manual (M2/M7/M8/M10/M12).
 - Consola: dos avisos compute-pressure emitidos por el embed externo M7; no hay excepciones JS propias.
 - UX013-D queda completada en pruebas automatizadas; no equivale a aceptación Beta física ni a cierre global UX013.
+
+
+### MAN-UX-A11Y-100 — comprobación adicional de contraste
+- Axe-core run `47436016441`: 0 violaciones/0 fatales; `color-contrast` quedó incomplete en M2/M8/M10/M12 por fondos no determinables ante solapamientos.
+- Se amplía harness para medición runtime de leyendas M2 y celdas de tablas M8/M10/M12, con umbral 4.5:1 y detección de cobertura del centro.
+- Revisión manual de lector de pantalla y frames externos M7 sigue pendiente. No declarar UX013-E completa hasta resolver estos límites.

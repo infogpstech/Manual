@@ -297,3 +297,11 @@
 - Artifact `css-conformance-manual-4`, ID `15895812769`: `errors=0`, `status=PASS`.
 - Evidencia complementaria: tinycss2 previo 0 errores; Nu HTML Checker `--also-check-css` en run `47434486639`, 0 errores/0 warnings globales.
 - `assets/css/style.css` sin modificaciones. Estado: **COMPLETADA** en alcance de análisis sintáctico y gramática comprobable; no equivale a certificación completa W3C (servicio externo HTTP 500).
+
+
+### MAN-UX-A11Y-100 — contraste en axe incomplete (2026-12-04)
+- Auditoría del run `47436016441`: M2/M8/M10/M12 conservan incomplete `color-contrast` porque axe no pudo determinar fondos ante elementos parcialmente superpuestos.
+- Evidencia previa: M8 44 celdas y M10 10 celdas, ratio mínimo 13.57:1; M12 119 celdas, mínimo 13.57:1, pero no se aplicaba criterio bloqueante. M2 dos leyendas con contraste teórico 14.82:1, sin medición runtime explícita.
+- Se amplía harness para medir M2 captions y M8/M10/M12 tables, registrar ratio y posible cobertura del centro. Sin cambios productivos.
+- Auditoría/plan: `Auditoria_MAN-UX-A11Y-100.md`, `Plan_MAN-UX-A11Y-100.md`.
+- Estado: implementación de pruebas; CI pendiente.
