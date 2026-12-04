@@ -1706,3 +1706,10 @@
 - Code Review manual favorable; backup M4 comparado byte a byte con baseline blob `5a2b3d2fa29c34984ec0b43575afa1af66d344c5` y eliminado.
 - Lote 3 COMPLETADO. La salida amarilla de apertura GV300 se documenta como función de referencia condicionada por variante; no se inventa pin ni polaridad.
 - Próxima tarea: migrar detalles faltantes de Parte V a M7 sobre tiempos/advertencias del corte de bomba, particularidades del corte de ignición y condiciones para motocicletas/vehículos pesados. Continuar auditoría de medios para no duplicar figuras.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 4 M7 (2026-12-04)
+- HEAD de inicio: `331b605d21e8a37563a487e8f82cb910b1ec391e`; rama `redesign/manual-ux-2026-11-30`; main protegida.
+- Fuente: Parte V bloques 60, 75, 90, 125, 129 y 132.
+- Se amplía M7 7.5 con el retraso orientativo de corte de bomba (30 s–4 min), alertas/códigos posibles, persistencia de sistemas tras corte de ignición, contexto de bloqueo de arranque en vehículos pesados y señales Shock/CDI y EFI en motocicletas.
+- Se evita universalizar los métodos, se prohíbe activarlos en movimiento y se exige diagrama/autorización. No se añaden pines ni colores.
+- Respaldo exacto M7: ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`; QA pendiente.

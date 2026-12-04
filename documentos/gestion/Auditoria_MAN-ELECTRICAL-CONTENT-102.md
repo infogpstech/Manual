@@ -75,3 +75,14 @@
 - Code Review manual favorable: cambio limitado al apartado Unidades GV300 de M4; no se añaden pines no documentados ni se universaliza la señal amarilla.
 - Comparación: respaldo `5a2b3d2fa29c34984ec0b43575afa1af66d344c5` idéntico al blob M4 del HEAD previo. Respaldo temporal eliminado tras comparación y QA.
 - **Resultado:** lote 3 COMPLETADO. La incorporación de fotografías específicas del arnés sigue pendiente de auditoría de medios y de correspondencia con assets existentes.
+
+
+## Lote 4 — Completar criterios de corte de bomba, ignición y motocicletas en M7 (2026-12-04)
+
+- **Fuente:** `Manual Borrador_parte V.docx.txt`, bloques 60, 75, 90, 125, 129 y 132; contrastados con el PDF consolidado y la cobertura actual de M7 7.5 y M4.
+- **Cobertura previa:** M7 ya describía las estrategias generales de corte de bomba, corte de ignición, bloqueo de arranque y motocicletas, pero omitía el retraso orientativo del corte de bomba, posibles avisos/códigos, permanencia de sistemas activos tras cortar ignición y ejemplos de arquitectura de vehículos pesados/motocicletas.
+- **Implementación:** se amplía solo M7 7.5 con el rango orientativo de 30 s–4 min para corte de bomba, posibles testigos EPC/DTC, precaución con circuitos de ignición que mantienen otros sistemas activos, contexto de vehículos pesados con cable mecánico y descripción condicionada de señales Shock/CDI y bomba EFI.
+- **Control de seguridad:** se recalca que el intervalo no es garantía, no activar cortes con el vehículo en movimiento, no universalizar métodos ni intervenir sin diagrama y autorización. No se añaden pines, colores ni instrucciones específicas de cableado.
+- **Control de duplicidad:** se conserva la explicación general de relé y se remite a M4 para su interfaz; no se repite el procedimiento de identificación de señales de M7.
+- **Respaldo exacto previo:** blob M7 `REEMPLAZAR_SHA`; ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
+- **Estado QA:** pendiente.

@@ -6105,3 +6105,7 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se incorpora al apartado Unidades GV300 la salida amarilla de apertura de seguros que aparece en Parte III/PDF p. 40, sin fijar pin ni polaridad no confirmados.
 - QA: HTML5 0 errores/0 warnings; JS 3/3; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos, 0 violaciones y 0 críticos/serios. M4 390/1366 sin incomplete ni errores.
 - Code Review manual favorable; backup exacto comparado y eliminado. Lote 3 completado; pendiente migración de M7 y auditoría de imágenes específicas.
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 4 M7, inicio (2026-12-04)
+- Parte V bloques 60, 75, 90, 125, 129 y 132 comparados con M7 7.5. Se detectan omisiones de tiempos orientativos del corte de bomba, avisos/códigos, persistencia de sistemas tras corte de ignición y detalles condicionados de vehículos pesados/motocicletas.
+- Se amplía M7 con cautelas y referencias de seguridad, sin introducir pines, colores ni procedimientos universales. QA pendiente.

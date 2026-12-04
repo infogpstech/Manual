@@ -77,3 +77,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M4 390/1366 sin incomplete ni errores de página.
 - Code Review manual favorable; solo se amplió el listado de funciones del arnés GV300.
 - Lote 3 aceptado y completado; respaldo temporal eliminado.
+
+
+## Registro de ejecución — lote 4 M7 (2026-12-04)
+- Se cotejaron bloques 60, 75, 90, 125, 129 y 132 de Parte V con M7 7.5 y el contenido de relés de M4.
+- Se incorporaron únicamente los detalles ausentes: demora orientativa del corte de bomba, posibles alertas/códigos, sistemas que pueden permanecer activos tras cortar ignición, ejemplos condicionados de bloqueo de arranque en pesados y señales Shock/CDI y EFI en motocicletas.
+- Se mantienen advertencias: no activar durante la marcha, no universalizar y no intervenir sin diagrama/autorización.
+- Respaldo exacto M7: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
+- QA y Code Review pendientes.
