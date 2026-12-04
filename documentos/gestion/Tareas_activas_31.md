@@ -24,3 +24,9 @@ Fecha: 2026-12-04.
 ## Próximo trabajo de implementación
 - Continuar con `MAN-UX-INTRO-IMG-001` y sus dependencias de cobertura global de medios, evitando repetir la matriz de Parte II.
 - Mantener las pruebas Beta físicas para después de agotar tareas de implementación, según el registro global.
+
+
+## MAN-CP-MAN-REPAIR-TREE-001
+- **Estado:** restauración aplicada; QA de regresión pendiente.
+- Se restauran los dos cambios funcionales que el árbol de los commits documentales había omitido: `role="group"` en M3 y recomendación de batería en M4.
+- La rama queda preservada en HEAD actual; el siguiente commit debe basarse en el árbol del padre inmediato.

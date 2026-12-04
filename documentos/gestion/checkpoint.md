@@ -705,3 +705,10 @@
 - M3 semántica corregida en fe26a71; QA run 47323769935 SUCCESS: axe 0 violaciones y M3 sin incomplete, responsive 71/71, navegación 129/129. Pages de commit documental d8eec85 run 47324221952 SUCCESS.
 - Beta M3 queda preparada en checklist, pero la prueba física/lector de pantalla no se simula y se difiere hasta completar implementación.
 - Siguiente: MAN-UX-INTRO-IMG-001, continuar cobertura global de medios sin repetir Parte II.
+
+
+## MAN-CP-MAN-REPAIR-TREE-001 — restauración de cambios funcionales (2026-12-04)
+- Revisión del árbol del commit `06389e4896c8fe6e117d3cc409ec9937ad6957de` detectó que dos commits documentales se habían creado desde un árbol base antiguo y no preservaron dos cambios funcionales recientes.
+- Se restauran en esta rama, sin alterar otros archivos: M3 `role="group"` para `.dashboard-warning-layout` y la recomendación expresa de no desconectar la batería en M4.
+- La corrección de M3 ya tuvo QA SUCCESS en commit `fe26a71faddaa2991a3c9b04745f6dfd9aaabc1d`; M4 ya tuvo QA SUCCESS en `9c374db1742e09a9b8fa2dcd8e485c520cf1e4c6`. Se ejecutará QA de regresión sobre el nuevo HEAD para verificar ambos cambios simultáneamente.
+- En adelante, crear cada árbol usando el SHA del árbol del HEAD padre inmediato; no reutilizar el árbol base de un commit anterior.
