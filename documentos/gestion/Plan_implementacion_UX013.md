@@ -114,3 +114,8 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - HEAD actual: UX013-A completada; UX013-D parcial por cobertura 390/768/1366 en páginas productivas.
 - Se prepara ampliación del harness a 320/375/851/1280 además de los anchos actuales. No se modifican páginas productivas.
 - Auditoría/plan: `Auditoria_MAN-UX-RESP-098.md`, `Plan_MAN-UX-RESP-098.md`.
+
+
+### MAN-UX-RESP-098 — implementación en CI
+- Se amplía la prueba productiva M1–M12 y el caso M5 a 320, 375, 851 y 1280 px, manteniendo 390/768/1366. Los mockups y presentaciones mantienen su matriz actual.
+- El reporte JSON/Markdown ahora declara los viewports productivos y 136 ejecuciones esperadas. Pendiente ejecutar Chromium y revisar resultados.

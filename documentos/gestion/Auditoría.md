@@ -6055,3 +6055,7 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - QA actual cubre producción M1–M12 en 390/768/1366; UX013-D solicita también 320/375/851/1280.
 - M5 específico cubre 360/768/1366; mockups 360/390/768/1366; presentaciones 390/1366.
 - Se autoriza ampliar solo el harness y corregir los metadatos del reporte; no modificar producción.
+
+
+### MAN-UX-RESP-098 — implementación QA (2026-12-04)
+- Se amplía el harness responsive a 320/375/851/1280 px en M5 y M1–M12; se conservan los anchos existentes y aserciones. QA pendiente.

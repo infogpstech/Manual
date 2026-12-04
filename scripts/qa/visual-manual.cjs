@@ -5,6 +5,7 @@ const ROOT = process.cwd();
 const MOCKUPS = path.join(ROOT, 'documentos/gestion/mockups');
 const OUTPUT = path.join(ROOT, 'resultados-qa-visual');
 const VIEWPORTS = [{name:'mobile-360',width:360,height:800},{name:'mobile-390',width:390,height:844},{name:'tablet-768',width:768,height:1024},{name:'desktop-1366',width:1366,height:900}];
+const PRODUCTION_WIDTHS = [320,375,390,768,851,1280,1366];
 const MODULES = Array.from({length:10}, (_,i) => 'mockup_editorial_m'+(i+1)+'.html');
 const results=[]; const failures=[];
 (async()=>{
@@ -55,7 +56,7 @@ const results=[]; const failures=[];
     finally{await page.close();}
    }
   }
-  for(const width of [360,768,1366]){
+  for(const width of PRODUCTION_WIDTHS){
    const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
    let status=null;
@@ -78,7 +79,7 @@ const results=[]; const failures=[];
    finally{await page.close();}
   }
   for(let number=1;number<=12;number++){
-   for(const width of [390,768,1366]){
+   for(const width of PRODUCTION_WIDTHS){
     const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
     const pageErrors=[],localFailures=[],consoleErrors=[];
     page.on('pageerror',e=>pageErrors.push(e.message));
@@ -237,10 +238,10 @@ const results=[]; const failures=[];
   finally{await page.close();}
  }
  } finally {await browser.close();}
- const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,additionalProductionChecks:3,additionalProductionModuleChecks:20,additionalPresentationChecks:4,additionalVideoEmbedChecks:1,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,productionViewports:PRODUCTION_WIDTHS,additionalProductionChecks:PRODUCTION_WIDTHS.length,additionalProductionModuleChecks:12*PRODUCTION_WIDTHS.length,additionalPresentationChecks:4,additionalVideoEmbedChecks:1,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
  fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
  const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
- const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + 3 pruebas de figura/leyenda M5 + 24 páginas productivas M1–M12 + 4 presentaciones + 1 prueba de embeds M7 = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- La comprobación de M7 valida URL, HTTP y carga del frame; no simula pulsar Play ni certifica la reproducción completa del video.','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M12, no el sitio productivo completo.'].join('\n')+'\n';
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + '+PRODUCTION_WIDTHS.length+' pruebas de figura/leyenda M5 + '+(12*PRODUCTION_WIDTHS.length)+' páginas productivas M1–M12 ('+PRODUCTION_WIDTHS.join('/')+' px) + 4 presentaciones + 1 prueba de embeds M7 = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- La comprobación de M7 valida URL, HTTP y carga del frame; no simula pulsar Play ni certifica la reproducción completa del video.','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M12, no el sitio productivo completo.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
  console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
  if(failures.length)process.exitCode=1;

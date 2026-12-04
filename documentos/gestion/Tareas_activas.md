@@ -1400,3 +1400,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Requisito: cubrir 320, 375, 851 y 1280 px además de 390/768/1366 en M1–M12 y prueba especial M5; no cambiar producción.
 - Respaldo exacto: blob `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 - Auditoría/plan: `Auditoria_MAN-UX-RESP-098.md`, `Plan_MAN-UX-RESP-098.md`.
+
+
+### MAN-UX-RESP-098 — harness ampliado
+- **Estado:** implementación aplicada; QA Chromium pendiente.
+- M5 y M1–M12 ahora prueban 320, 375, 390, 768, 851, 1280 y 1366 px. Mockups y presentaciones conservan sus anchos previos.
+- Reporte actualizado a 136 ejecuciones (40 mockups + 7 M5 + 84 páginas productivas + 4 presentaciones + 1 embeds).
+- Respaldo exacto: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.

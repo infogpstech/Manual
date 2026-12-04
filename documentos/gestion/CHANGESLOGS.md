@@ -2422,3 +2422,6 @@
 
 
 | 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoria_MAN-UX-RESP-098.md, Plan_MAN-UX-RESP-098.md, Tareas_activas.md, Auditoría.md, checkpoint.md, Plan_implementacion_UX013.md, CHANGESLOGS.md | MAN-UX-RESP-098 | Auditoría de brecha responsive: producción M1–M12 solo 390/768/1366; se registra ampliación prevista a 320/375/851/1280, sin cambios productivos. |
+
+
+| 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/Auditoria_MAN-UX-RESP-098.md, Plan_MAN-UX-RESP-098.md, Tareas_activas.md, Auditoría.md, checkpoint.md, Plan_implementacion_UX013.md, CHANGESLOGS.md | MAN-UX-RESP-098 | Se amplía QA responsive M5 y M1–M12 a 320/375/390/768/851/1280/1366 px; reporte actualizado a 136 ejecuciones. Solo harness; QA pendiente. |

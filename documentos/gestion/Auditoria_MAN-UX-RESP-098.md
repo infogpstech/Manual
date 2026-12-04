@@ -35,3 +35,10 @@ Blob exacto previo no versionado: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 - Cada módulo M1–M12 se comprueba en los siete anchos.
 - M5 conserva sus aserciones de figura/leyenda en los mismos siete anchos.
 - Code Review sin bloqueantes; QA CI ejecutado y artifact revisado.
+
+
+## Implementación del harness (2026-12-04)
+- Se define `PRODUCTION_WIDTHS=[320,375,390,768,851,1280,1366]` y se reutiliza en la prueba especial M5 y en los doce módulos productivos.
+- El reporte registra `productionViewports`, 7 pruebas M5, 84 comprobaciones productivas M1–M12 y 136 ejecuciones totales.
+- Mockups (360/390/768/1366), presentaciones (390/1366) y embeds M7 mantienen su cobertura previa.
+- Diff de producción: ninguno; solo harness. QA pendiente.

@@ -1554,3 +1554,10 @@
 - Archivo auditado `scripts/qa/visual-manual.cjs`, SHA `5255387431a2aa050a7adb75f71ff3dedec24b5e`; respaldo exacto no versionado del mismo blob.
 - Alcance: añadir anchos a prueba M5 y módulos productivos M1–M12; corregir metadatos de cobertura; conservar criterios actuales y no tocar producción.
 - Auditoría/plan: `Auditoria_MAN-UX-RESP-098.md`, `Plan_MAN-UX-RESP-098.md`.
+
+
+## MAN-CP-MAN-UX-RESP-098 — implementación (2026-12-04)
+- Respaldo exacto `scripts/qa/visual-manual.cjs`: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
+- Se amplía cobertura de M5 y M1–M12 a 320/375/390/768/851/1280/1366 px. Mockups y presentaciones conservan sus viewports.
+- Conteos reportados: 7 pruebas M5, 84 páginas productivas, 136 ejecuciones totales.
+- Solo harness modificado. Code Review/QA pendientes.

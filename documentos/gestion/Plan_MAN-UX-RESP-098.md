@@ -20,3 +20,8 @@
 ## Fase 4 — Cierre
 - Actualizar tareas, auditoría, plan, checkpoint y changelog.
 - Si hay defectos responsive reales, abrir tareas atómicas con auditoría y respaldo propios.
+
+
+## Implementación aplicada (2026-12-04)
+- Los siete anchos productivos se aplican a M5 y a M1–M12; el JSON/Markdown de resultados refleja los anchos y conteos correctos.
+- Total esperado: 136 ejecuciones. QA Chromium pendiente.
