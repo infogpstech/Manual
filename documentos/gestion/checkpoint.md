@@ -1540,3 +1540,9 @@
 - QA Chromium run 47434486806: navegación 200/200 PASS; responsive 84/84 PASS, 0 incidencias; axe 26 escaneos/0 violaciones/0 fatales. Incomplete: M2 color-contrast, M7 frame-tested, M8/M10/M12 color-contrast.
 - Pages run 47434485175: build/deploy SUCCESS.
 - MAN-UX-HTML-095, MAN-UX-HTML-096 y MAN-UX-SEM-097 COMPLETADAS. UX013-A HTML5 completada; pendientes globales: CSS formal, responsive 320/375/851/1280 y lector de pantalla manual.
+
+
+## MAN-CP-MAN-UX-TEST-087 — cierre documental final (2026-12-04)
+- Run `47434486639`: Nu HTML Checker 26.11.28, 0 errores/0 warnings, 153 info, artifact `15893901352`.
+- JS 3/3 PASS; CSS tinycss2 0 errores. MAN-UX-TEST-087 y UX013-A COMPLETADAS.
+- Las tareas derivadas M3/M11/semántica M10/M11 están cerradas y probadas en Chromium `47434486806` (200/200 navegación, 84/84 responsive, 0 violaciones axe).

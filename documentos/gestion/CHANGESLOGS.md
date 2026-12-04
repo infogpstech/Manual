@@ -2416,3 +2416,6 @@
 
 
 | 2026-12-04 | modulos/modulo3.html, modulos/modulo10.html, modulos/modulo11.html, documentos/gestion/Auditoria_MAN-UX-HTML-095.md, documentos/gestion/Plan_MAN-UX-HTML-095.md, documentos/gestion/Auditoria_MAN-UX-HTML-096.md, documentos/gestion/Plan_MAN-UX-HTML-096.md, documentos/gestion/Auditoria_MAN-UX-SEM-097.md, documentos/gestion/Plan_MAN-UX-SEM-097.md, documentos/gestion/Plan_implementacion_UX013.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-HTML-095/096 / MAN-UX-SEM-097 | Cierre: Nu HTML Checker 0 errores/0 warnings; M3, M11 y semántica M10/M11 corregidos; navegación 200/200, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales, Pages SUCCESS. UX013-A completada. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-TEST-087.md, Plan_MAN-UX-TEST-087.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-TEST-087 | Cierre final de Nu HTML Checker: 0 errores/0 warnings en 13 páginas; 153 info, JS 3/3 y CSS 0 errores. UX013-A completada. |

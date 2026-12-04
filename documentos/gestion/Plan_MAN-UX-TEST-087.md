@@ -47,3 +47,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 - 5 errores (dos causas raíz), 2 warnings y 153 info clasificados; tasks 095, 096 y 097 creadas para corrección/decisión semántica.
 - JS 3/3 sin errores; tinycss2 CSS 0 errores. QA runtime Chromium previo sigue vigente porque comparación hasta HEAD actual solo muestra documentación y workflow.
 - MAN-UX-TEST-087 COMPLETADA como tarea de obtención/ejecución del validador. La aceptación HTML5 de UX013 no está completada.
+
+
+## Cierre (2026-12-04)
+- La captura y clasificación del JSON quedó verificada en run `47434486639`: 0 errores/0 warnings, 153 info, artifact `15893901352`.
+- JS 3/3 PASS; CSS tinycss2 0 errores. Las correcciones derivadas se completaron y el validador se ejecuta sin hallazgos bloqueantes.
+- MAN-UX-TEST-087 COMPLETADA.

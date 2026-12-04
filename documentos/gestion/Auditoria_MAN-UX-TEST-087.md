@@ -56,3 +56,9 @@ La aceptación UX013-A sigue incompleta porque falta una comprobación formal HT
 - JS `node --check`: 3/3 PASS. CSS tinycss2: 0 errores.
 - Runtime autorizado: run `47431552425` navegación 200/200, responsive 84/84, axe 26 escaneos/0 violaciones/0 fatales; comparación `8a13d10`→HEAD actual confirma solo documentación/workflow, sin cambios productivos.
 - Resultado: tarea 087 COMPLETADA por integración, ejecución, clasificación y creación de tareas derivadas. UX013-A permanece parcial hasta resolver 095/096/097.
+
+
+## Resultado final verificado (2026-12-04)
+- Run `47434486639`: Nu HTML Checker 26.11.28, index + M1–M12, 0 errores, 0 warnings, 153 mensajes informativos; artifact `15893901352`.
+- JS 3/3 PASS y CSS tinycss2 0 errores. Los hallazgos se resolvieron en MAN-UX-HTML-095/096 y MAN-UX-SEM-097.
+- MAN-UX-TEST-087 y UX013-A COMPLETADAS.
