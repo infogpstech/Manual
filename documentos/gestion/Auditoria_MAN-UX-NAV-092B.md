@@ -32,3 +32,13 @@
 - Sub-TOC M3: 12/12 enlaces generados; 12 IDs únicos, orden y etiquetas coinciden con los headings fuente; el primer enlace en móvil y el último en tablet abren M3, conservan hash, muestran heading y expanden panel.
 - axe-core: job SUCCESS; reporte pendiente de inspección final, no se declara accesibilidad global.
 - Responsive job del mismo run continúa en ejecución al registrar este checkpoint. No cerrar aún hasta resultado final de workflow.
+
+
+## Resultado final de QA — MAN-UX-NAV-092B (2026-12-04)
+- Workflow QA run `47338830681`: SUCCESS.
+- Navegación/teclado: `156/156 PASS`. Sub-TOC M3: 12/12 enlaces, IDs únicos, orden y etiquetas iguales a la fuente. Primer sublink probado en móvil y último en tablet: hash correcto, heading visible y panel expandido.
+- Responsive: `83 ejecuciones PASS, 0 incidencias`.
+- axe-core: `0 violaciones`, 0 hallazgos críticos/serios; M3 sin incomplete en 390/1366. El informe global conserva REVIEW por incomplete en M2/M7/M8/M10/M12; no declarar accesibilidad global cerrada.
+- Pages del commit de test `ceea1df5bc01ba70e0c716aad81701f73d2db155`: run `47338830193` SUCCESS.
+- Code Review: 0 blocking, 0 non-blocking y 0 nitpicks; el diff solo amplía la suite de pruebas.
+- Estado: sub-TOC M3 validado en Chromium y tarea de prueba cerrada. Lector de pantalla sigue pendiente de Beta manual.

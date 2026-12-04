@@ -39,3 +39,11 @@ Fecha: 2026-12-04.
 - Chromium navegación/teclado PASS 156/156 (run 47338830681).
 - 12/12 enlaces de sub-TOC M3 generados y cotejados con headings fuente; IDs únicos y etiquetas/orden correctos. Primer enlace probado en móvil y último en tablet: hash, heading visible y panel abierto PASS.
 - axe-core job SUCCESS. Responsive del mismo run todavía en ejecución; tarea permanece abierta hasta revisar su resultado.
+
+
+### MAN-UX-NAV-092B — cierre QA runtime
+- **Estado:** COMPLETADA para subnavegación M3.
+- Run `47338830681` SUCCESS: navegación 156/156, responsive 83/83, axe 0 violaciones.
+- 12/12 sublinks M3 con IDs únicos, orden/labels fuente; primer enlace móvil y último tablet abren panel y muestran heading con hash.
+- Pages para commit de test `ceea1df5`: run `47338830193` SUCCESS.
+- Accesibilidad global no se cierra: quedan nodos incomplete en otros módulos y prueba de lector de pantalla en Beta.

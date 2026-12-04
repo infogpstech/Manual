@@ -833,3 +833,12 @@
 - Run 47338830681: navegación/teclado SUCCESS 156/156; sub-TOC M3 12/12 enlaces y destinos/labels correctos; primer enlace móvil y último tablet abren el panel y muestran el heading.
 - axe-core job SUCCESS; reporte pendiente de inspección.
 - Responsive job aún en ejecución. Mantener tarea abierta hasta conclusión del run y Pages.
+
+
+## MAN-CP-MAN-UX-NAV-092B — cierre QA sub-TOC M3 (2026-12-04)
+- Commit de test: `ceea1df5bc01ba70e0c716aad81701f73d2db155`.
+- Run QA `47338830681` SUCCESS: navegación/teclado 156/156, responsive 83 ejecuciones/0 incidencias, axe 0 violaciones.
+- Sub-TOC M3: 12 enlaces generados, IDs/labels/orden coincidentes con fuente; primer enlace en móvil y último en tablet expanden panel y dejan heading visible con hash correcto.
+- Pages commit de test `ceea1df5`: run `47338830193` SUCCESS.
+- M3 no tiene incomplete axe. El resultado global mantiene REVIEW por incomplete en M2/M7/M8/M10/M12; lector de pantalla/Beta manual siguen pendientes.
+- Code Review favorable: solo cambia `scripts/qa/navigation-manual.cjs`; no cambia código de producción.

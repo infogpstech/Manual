@@ -1015,3 +1015,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### Corrección de estado MAN-UX-IMG-MATRIX-004B — image16 M3
 - La afirmación antigua de que image16 Parte II faltaba en M3 quedó obsoleta: ya está publicada como `m3_aseguramiento_area_trabajo.webp`, HTML línea 172, desde commit `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e`.
 - QA global run 47332026121 SUCCESS. No duplicar el recurso ni tratarlo como pendiente.
+
+
+### Cierre MAN-UX-NAV-092B — sub-TOC interno M3 (2026-12-04)
+- La suite `scripts/qa/navigation-manual.cjs` ahora valida 12 subenlaces del TOC interno M3, cotejando IDs, orden y etiquetas contra headings fuente; prueba el primer enlace en móvil y el último en tablet, verificando hash, heading visible y apertura del panel.
+- Run `47338830681` SUCCESS: navegación/teclado 156/156, responsive 83 ejecuciones PASS/0 incidencias, axe 0 violaciones; M3 sin incomplete.
+- Pages commit de test `ceea1df5` run `47338830193` SUCCESS. Lector de pantalla/Beta manual continúa pendiente.
