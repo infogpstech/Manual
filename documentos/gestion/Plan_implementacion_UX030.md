@@ -53,3 +53,24 @@ La consistencia terminológica y la validez técnica de términos adicionales (i
 - Se documentan 4 términos suplementarios: Homologación, GSM/LTE, LBS y Plataforma de Monitoreo. GSM/LTE y Plataforma de Monitoreo se explican en la introducción de la fuente; Homologación y LBS no se localizaron en el texto extraído.
 - Se documentan tres diferencias de alcance: Ubicación y Telemática vs Ubicación (Pooling); Pruebas vs Pruebas de Plataforma; Datos de Orden de Trabajo vs Datos de instalación.
 - No se modifica el glosario. Requiere validación editorial antes de eliminar o reescribir entradas.
+
+
+## Cierre de cotejo terminológico MAN-142 (2026-12-04)
+
+### Fuente cotejada
+- PDF fuente Parte I, página 8, apartado «3. Términos y conceptos claves».
+- DOCX fuente Parte I, mismo apartado.
+- HTML vigente: `modulos/modulo1.html`, acordeón 1.4.
+
+### Resultado
+- Fuente: 14 términos. HTML vigente: 14 filas. Correspondencia conceptual 14/14 y mismo orden.
+- La cifra histórica de 18 entradas/cuatro suplementarias no corresponde al HTML actual; la integración del glosario en commit `523b842aaa694d8326fbda8e929f51ec0c6c4549` dejó 14 términos.
+- «Bloqueo de motor» conserva el concepto con redacción general y condicionada a autorización/compatibilidad; «Consulta de ubicación» normaliza la expresión fuente «Ubicación (Pooling)» y evita prometer tiempo real/exactitud que no está garantizada por la definición web.
+- Las otras 12 entradas mantienen correspondencia de término y concepto; solo hay normalización de mayúsculas/estilo.
+
+### QA
+- Run `47374643241`: M1 390/768/1366 PASS; sin overflow, imágenes rotas, alt ausentes ni errores. Axe M1 0 violaciones y 0 incomplete a 390/1366; responsive 84/84 y navegación 156/156 PASS.
+- Pages run `47374639636` SUCCESS.
+
+### Decisión
+Cotejo terminológico cerrado. No se requiere cambio de código ni eliminación de entradas en el glosario vigente.

@@ -736,16 +736,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 
-### MAN-UX-EDT-137 — corregir numeración y errata del glosario M1
-- **Estado:** numeración/errata completadas y Code Review favorable (MAN-137/138); Pages build/deploy success. Cotejo terminológico de términos añadidos permanece pendiente.
-- Numeración corregida a 1–18 y «aLTErnativo» corregido a «alternativo».
-- No se reescriben definiciones: el PDF fuente p. 8 contiene 14 términos y no es equivalente al glosario web de 18 entradas.
-- Plan: `documentos/gestion/Plan_implementacion_UX030.md`.
-- Revisión de términos añadidos y validación terminológica pendiente.
-
-
-
-- **Cotejo MAN-142:** fuente DOCX/PDF contiene 14 términos; HTML mantiene 18. Se identifican cuatro entradas suplementarias y tres diferencias de alcance (11, 16 y 18). Sin cambios de contenido; requiere validación editorial para normalizar.
+### MAN-UX-EDT-137 / MAN-142 — cotejo terminológico y cierre del glosario M1
+- **Estado:** COMPLETADA. El HTML vigente contiene 14 entradas y la fuente DOCX/PDF Parte I contiene las mismas 14 entradas conceptuales; la discrepancia histórica de 18 entradas quedó obsoleta tras la integración de glosario del commit `523b842aaa694d8326fbda8e929f51ec0c6c4549`.
+- La comparación actual confirma correspondencia 14/14 en orden. Se conservan los términos operativos; «Bloqueo de motor» omite «(Corte)» y mantiene una definición condicionada a autorización/compatibilidad; «Consulta de ubicación» normaliza «Ubicación (Pooling)» y evita prometer coordenadas exactas en tiempo real.
+- No se detectan cuatro entradas suplementarias en el HTML actual ni se requiere eliminar entradas. No se modificaron definiciones ni se alteró el módulo en esta revisión.
+- QA run `47374643241`: M1 a 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; axe M1 0 violaciones/0 incomplete en 390/1366; responsive 84/84 y navegación 156/156 PASS. Pages run `47374639636` SUCCESS.
+- Plan: `documentos/gestion/Plan_implementacion_UX030.md`. Cotejo y revisión terminológica cerrados para el glosario vigente.
 
 ### MAN-UX-IMG-072 — avance tras recuperación de artefacto
 - **Estado:** inspección textual y visual de fuentes recuperada; correspondencia de coaxial/fibra identificada, pero la figura original tiene marca de agua Teachoo y no se reutiliza sin licencia. La brecha visual de métodos de voltaje continúa sin recurso apto confirmado.

@@ -1233,3 +1233,11 @@
 - M7 §7.2.3 ya no recomienda cortar un conductor para identificar ignición; exige documentación OEM de modelo/configuración exactos, medición no invasiva autorizada y detención/escalamiento.
 - Diff limitado al párrafo; 9 IDs únicos y HTML balanceado. QA `47349228619`: responsive 84/84, navegación SUCCESS, axe 0 violaciones/0 críticos/serios, un incomplete por iframe externo; Pages `47349227199` SUCCESS.
 - MAN-UX-IGN-SAFE-012 COMPLETADA.
+
+
+## MAN-CP-MAN-UX-EDT-137 / MAN-142 — cierre de glosario M1 (2026-12-04)
+- Se cotejó el glosario HTML vigente de M1 con PDF p.8 y DOCX Parte I: 14 términos fuente y 14 filas HTML; correspondencia conceptual 14/14 en el mismo orden.
+- El registro previo de 18 entradas/cuatro términos suplementarios quedó obsoleto tras el commit `523b842aaa694d8326fbda8e929f51ec0c6c4549`; no se requieren eliminaciones ni reescrituras.
+- «Bloqueo de motor» conserva definición condicionada a autorización/compatibilidad; «Consulta de ubicación» normaliza «Ubicación (Pooling)» sin promesa de tiempo real.
+- QA run `47374643241`: M1 390/768/1366 sin overflow/errores/recursos rotos/alt ausentes; axe M1 0 violaciones y 0 incomplete en 390/1366; responsive 84/84, navegación 156/156 PASS. Pages `47374639636` SUCCESS.
+- MAN-UX-EDT-137 / MAN-142 COMPLETADAS.

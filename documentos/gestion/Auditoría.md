@@ -5812,3 +5812,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Los 14 medios de Parte I fueron cotejados; M1 no requiere figuras informativas adicionales.
 - QA `47374643241`: M1 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores; axe 390/1366 0 violaciones/0 incomplete; navegación 156/156; responsive 84/84; Pages `47374639636` SUCCESS.
 - Ambas tareas COMPLETADAS para alcance editorial/automatizado; Beta manual se mantiene global.
+
+
+### MAN-UX-EDT-137 / MAN-142 — cierre de cotejo terminológico M1 (2026-12-04)
+- Se cotejó el glosario vigente de `modulos/modulo1.html` contra el apartado «3. Términos y conceptos claves» del PDF fuente Parte I, p. 8, y el DOCX Parte I.
+- Conteo vigente: 14 filas de términos en HTML y 14 términos en fuente. Correspondencia conceptual 14/14 y mismo orden; el registro histórico de 18 entradas/cuatro suplementarias ya no describe el HEAD actual.
+- Correspondencias con normalización: «Bloqueo de Motor (Corte)» → «Bloqueo de motor» (se conserva el concepto con definición condicionada a autorización y compatibilidad); «Ubicación (Pooling)» → «Consulta de ubicación» (se elimina la expresión impropia y se describe la posición reportada por la plataforma). Mayúsculas y estilo se normalizan en el resto.
+- No se modificó HTML ni definiciones durante este cotejo. No se detectan entradas suplementarias que deban eliminarse.
+- QA run `47374643241`: M1 responsive 390/768/1366 PASS, sin overflow, imágenes rotas, alt ausentes ni errores; axe M1 0 violaciones/0 incomplete a 390/1366; responsive global 84/84, navegación 156/156. Pages run `47374639636` SUCCESS.
+- Resultado: MAN-UX-EDT-137 / MAN-142 COMPLETADAS para el glosario vigente.
