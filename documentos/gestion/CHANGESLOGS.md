@@ -2065,3 +2065,6 @@
 
 
 | 2026-12-04 | modulos/modulo2.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se ordena numéricamente la lista de pines GV300 en M2 para facilitar la consulta técnica. |
+
+
+| 2026-12-04 | .github/workflows/extraccion-fuentes.yml, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se ajusta la concurrencia de extracción para serializar ejecuciones sin cancelar la activa y se prepara reintento de publicación. |

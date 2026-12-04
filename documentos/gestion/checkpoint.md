@@ -625,3 +625,10 @@
 
 ## MAN-CP-MAN-WORD-MIGRATION-002 — orden numérico de la referencia GV300
 - Se ordena la lista ampliada de pines de M2 por numeración ascendente (4, 5, 7, 8, 9/10, 11–16) para facilitar consulta y cotejo en campo. No se modifica ninguna función ni asignación de color.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — concurrencia de extracción
+- Run 47242996566 ejecutó extracción, self-test, mapa DOCX, extracción de medios y paridad correctamente; falló al publicar M12 porque la rama avanzó mientras la ejecución trabajaba sobre un checkout anterior (rechazo non-fast-forward).
+- No hubo pérdida del árbol remoto ni modificación de main. El commit local de Actions no se publicó.
+- Se cambia `cancel-in-progress` a `false` para que una nueva ejecución no interrumpa la extracción activa y quede en cola. Se vuelve a disparar desde el HEAD vigente.
+- Para esta ejecución se evita realizar commits manuales hasta que el integrador publique y finalice; después se retoma la edición.

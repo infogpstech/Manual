@@ -340,3 +340,9 @@ Fecha: 2026-12-03.
 - QA requerido: axe-core en móvil y escritorio, sin landmark-unique.
 
 - Ajuste de presentación M2: lista complementaria de pines GV300 ordenada numéricamente; sin cambio de contenido técnico.
+
+
+### MAN-SOURCE-EXTRACT-SEPARATION-001 — reintento de extracción y publicación
+- Estado: reintento activado tras fallo non-fast-forward del run 47242996566.
+- Los pasos de extracción y paridad finalizaron; falló únicamente el push del integrador M12 por avance concurrente de la rama.
+- Se desactiva la cancelación del run activo dentro del grupo de concurrencia. El reintento debe ejecutarse sobre el HEAD vigente y publicar M12/M4 antes de continuar con nuevas ediciones.

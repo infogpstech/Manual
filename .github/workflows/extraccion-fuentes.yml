@@ -1,10 +1,11 @@
 # MAN-UX-IMG-MATRIX-004B-EXT: trigger documental para extracción verificable de medios DOCX/PDF.
 # MAN-WORD-MIGRATION-002: rerun limpio tras commit parcial M11; verificar M12 y M4.
+# MAN-SOURCE-EXTRACT-SEPARATION-001: serializar extracciones sin cancelar el run activo; publicar desde HEAD de rama.
 name: Extraccion de fuentes del manual
 
 concurrency:
   group: manual-extraction-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 on:
   push:
     branches:
