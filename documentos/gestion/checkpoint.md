@@ -621,3 +621,7 @@
 - Se corrige directamente modulos/modulo12.html con nombres accesibles únicos: identificación física, estados LED, accesorios y especificaciones técnicas.
 - Se mantiene el cambio en scripts/integrar_dashcam_jc371.py para que futuras regeneraciones preserven la unicidad.
 - QA nuevo activado por cambio M12; no se declara resuelto hasta confirmar cero landmark-unique en ambos viewports.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — orden numérico de la referencia GV300
+- Se ordena la lista ampliada de pines de M2 por numeración ascendente (4, 5, 7, 8, 9/10, 11–16) para facilitar consulta y cotejo en campo. No se modifica ninguna función ni asignación de color.

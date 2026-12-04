@@ -338,3 +338,5 @@ Fecha: 2026-12-03.
 - Se sustituyen las cuatro etiquetas repetidas por nombres únicos y descriptivos para identificación de la unidad, estados LED, accesorios y especificaciones técnicas.
 - Se conserva la corrección del integrador para regeneraciones futuras.
 - QA requerido: axe-core en móvil y escritorio, sin landmark-unique.
+
+- Ajuste de presentación M2: lista complementaria de pines GV300 ordenada numéricamente; sin cambio de contenido técnico.
