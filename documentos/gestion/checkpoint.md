@@ -721,3 +721,14 @@
 - M4 terminales _2 y M7 relé _4 comparten blob `5a9a5f992da4bab600eced5a6e48d886cb6a952b`, imagen específica L200 2025. Se retira solo el contenedor M4; se conserva la referencia M7 contextualizada.
 - M4 y M3 funcionales restaurados y validados en commit 8fa9d91a6a030538d61a99b4e851c278c2f834e1: M4 recomendación de batería y M3 role=group presentes. La corrección de duplicado se registra en commit siguiente.
 - Siguiente: QA de regresión tras retirar la referencia duplicada; actualizar 79/79 figuras y continuar con MAN-UX-003/P2 solo tras revisar las dependencias P1 restantes.
+
+
+## MAN-CP-MAN-UX-005 / MAN-UX-003 — cierre visual y auditoría estructural (2026-12-04)
+- Commit funcional validado: `d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90`.
+- M4: se retiró un contenedor duplicado de la imagen L200 en §4.3; respaldo exacto M4 blob `5c94e91830f295f94e9edec1b373530e93facf5d`. La comparación inversa al reinsertar el bloque reconstruye el HTML byte por byte; M7 conserva una referencia contextualizada al mismo blob.
+- QA run 47327144457 SUCCESS: 71/71 responsive, 129/129 navegación/teclado, axe 0 violaciones; M3/M4 sin incomplete y M7 un incomplete `frame-tested` por iframe externo. Pages run 47327142626 SUCCESS.
+- MAN-UX-005: 79/79 figuras técnicas inspeccionadas; 10 iconos warning decorativos preservados. Tarea cerrada.
+- MAN-UX-003: 558 archivos; raíz con index.html/README.txt y áreas separadas. No se requiere migración. PDF duplicado se conserva por trazabilidad.
+- MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 superan QA global.
+- Pendientes externos: privacidad image11, derechos/pertinencia hdphoto1, cuatro QR de Parte V y diagramas dependientes de OEM; Beta física/lector de pantalla.
+- Siguiente: MAN-UX-PARTV-IMG-006, cotejo contextual de los cuatro QR sin insertarlos hasta verificar disponibilidad, contenido y autorización.

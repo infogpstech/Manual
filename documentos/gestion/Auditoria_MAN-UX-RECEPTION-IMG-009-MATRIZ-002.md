@@ -17,7 +17,7 @@
 | image5.png | Ratchet, llaves y palanca plástica | M5 `m1_herramientas_necesarias_3.png`; correspondencia temática |
 | image6.png | Adhesivo instantáneo | M3 `m1_inspeccion_de_vehiculo_3.png`; correspondencia |
 | image7.png | Terminales hembra, unión y anillo | M3 `m1_inspeccion_de_vehiculo_2.png`; correspondencia |
-| image8.png + hdphoto1.wdp | Relé Bosch de 5 pines | M7 `m2_configuracion_del_relee_1.png`; un único concepto, no añadir copia |
+| image8.png | Relé Bosch de 5 pines | M7 `m2_configuracion_del_relee_1.png`; correspondencia visual directa |
 | image9.png | Cinta aislante, bridas y cinta doble cara | M3 `m1_inspeccion_de_vehiculo_1.png`; correspondencia |
 | image10.png + hdphoto2.wdp | Señal de advertencia | Icono de advertencia existente; no duplicar |
 | image11.jpeg | Ejemplo rellenado de orden de instalación | M3 `m1_inspeccion_de_vehiculo_4.png`; ver observación de privacidad |
@@ -34,10 +34,15 @@
 | image23.png | Posiciones del switch de encendido | M3 `m1_inspeccion_de_vehiculo_7.png` |
 | image24.jpeg | Botón Start/Stop | M3 `m3_boton_start_stop.webp` |
 | image25.png | Testigos del tablero | M3 `m3_testigos_tablero_compacto.webp` |
-| image26.png | Diagrama de habitáculo y mandos | M3 `m1_inspeccion_de_vehiculo_12.png` |
+| image23.png | Posiciones del interruptor de encendido | M3 `m1_inspeccion_de_vehiculo_7.png`; correspondencia visual confirmada |
 | image27.png / image29.png | Collage de funciones: luz interior, cámara, claxon, emergencia, limpiaparabrisas | SHA-256 idéntico; M3 `m1_inspeccion_de_vehiculo_14.png` |
 | image28.png / image30.png | Collage de controles: llave, audio, ventanas, luces y clima | SHA-256 idéntico; M3 `m1_inspeccion_de_vehiculo_15.png` |
-| hdphoto3.wdp | Formulario Tracklink anotado con campos y firmas | Correspondencia visual con el formulario de recepción publicado en M3; no requiere asset adicional |
+| hdphoto3.wdp | Formulario Tracklink anotado con campos y firmas | Correspondencia con image12/image13 y formulario M3; no requiere asset adicional |
+| image25.png | Testigos del tablero | M3 `m1_inspeccion_de_vehiculo_11.png`; coincidencia visual/pixel-identical |
+| image26.png | Diagrama de habitáculo y mandos | M3 `m1_inspeccion_de_vehiculo_12.png`; coincidencia visual/pixel-identical |
+| image27.png / image29.png | Collage de comprobaciones de funciones | M3 `m1_inspeccion_de_vehiculo_14.png`; duplicados exactos |
+| image28.png / image30.png | Collage de controles interiores | M3 `m1_inspeccion_de_vehiculo_15.png`; duplicados exactos |
+
 
 ## Duplicados y formatos
 - Duplicados exactos confirmados por SHA-256: image12/image13 (`97e8f40d…`), image27/image29 (`f41d1f48…`) e image28/image30 (`10f1e7f6…`).
@@ -62,6 +67,6 @@
 - image3 de Parte II es el pelacables Stanley; image4 corresponde a la herramienta del bloque de remachadora/crimpeado. M5 ya conserva herramientas separadas para pelacables y crimpeadora; no se añaden duplicados.
 - image23/image25/image26 y collages image27–30 ya se habían cotejado con assets M3 _7/_11/_12/_14/_15; los duplicados image27/29 e image28/30 no requieren nuevos recursos.
 - image18 WMF e image21 EMF ya están integrados en M3 como `m3_giro_llave_y_testigos.webp` y `m3_cambio_manual_velocidades.webp`; image14/15/16/17 y image19/20/22/24 también tienen implementaciones WebP previas. Este cross-check no crea assets nuevos.
-- hdphoto1.wdp es un relé diferente al Bosch publicado en M7; no se considera duplicado ni se asigna a M7. Queda como recurso opcional no publicado, sujeto a pertinencia y derechos.
+- hdphoto1.wdp es un relé diferente al Bosch de image8 y al asset publicado en M7; no se considera duplicado ni se asigna a M7. Queda como recurso opcional no publicado, sujeto a pertinencia y derechos.
 - hdphoto2.wdp corresponde al icono de advertencia existente; hdphoto3.wdp corresponde al formulario anotado image12/13 ya integrado en M3.
 - image11 y `m1_inspeccion_de_vehiculo_4.png` muestran los mismos datos de ejemplo aparentemente ficticios; se mantiene pendiente confirmación de privacidad antes de redistribución. No se editó el asset.
