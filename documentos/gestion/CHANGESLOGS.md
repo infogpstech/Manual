@@ -2115,3 +2115,5 @@
 | 2026-12-04 | modulos/modulo4.html, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERIPHERALS-PARTVII-001 | Se añade en M4 un resumen seguro de periféricos adicionales, con criterios de compatibilidad, consentimiento y validación OEM, sin pinouts no verificados ni instrucciones de ocultamiento del micrófono. QA pendiente. |
 
 | 2026-12-04 | scripts/qa/visual-manual.cjs, documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-012 | Se amplía la prueba productiva de los doce módulos a viewport tablet 768 px, con todos los acordeones abiertos. |
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-PERIPHERALS-PARTVII-001-QA.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_31.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERIPHERALS-PARTVII-001 | Revisión estática y QA automatizado de M4 §4.5; visual 83 ejecuciones PASS, navegación PASS, axe sin violaciones; se documenta REVIEW global por nodos incomplete externos. |

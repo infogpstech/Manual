@@ -785,3 +785,12 @@
 - La suite `scripts/qa/visual-manual.cjs` amplía las pruebas productivas M1–M12 de 390/1366 a 390/768/1366 px, abriendo todos los acordeones, cargando imágenes y comprobando overflow, alt y errores JS.
 - Motivo: la matriz global ya incluía 768 en mockups, pero no en las 12 páginas productivas; se cierra esa brecha para validar tablet realista.
 - El siguiente run debe validar también el nuevo acordeón M4 §4.5 en tablet.
+
+
+## MAN-CP-MAN-UX-PERIPHERALS-PARTVII-001 — QA cerrado (2026-12-04)
+- HEAD probado: `0f434938ca3cb1b274941217bec7e3bc6193f18b`.
+- M4 §4.5 revisado estáticamente; el contenido de los cinco periféricos respeta compatibilidad específica y límites de seguridad, sin pinouts universales ni instrucciones de ocultamiento.
+- QA run 47332026121 SUCCESS: visual 83 ejecuciones PASS, cero incidencias; M4 producción 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores JS; navegación/teclado PASS.
+- axe-core: cero violaciones; M4 sin incomplete. Resultado global REVIEW por incomplete en otros módulos/iframes externos; accesibilidad global y lector de pantalla siguen pendientes.
+- Pages run 47332023819 SUCCESS.
+- Próximo trabajo: MAN-UX-INTRO-IMG-001, cotejo de introducción y medios Parte I con fuentes y M1. Presaberes no se repiten.

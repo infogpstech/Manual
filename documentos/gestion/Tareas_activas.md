@@ -988,3 +988,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - El micrófono queda limitado a solicitud/contrato; no se añaden instrucciones de ocultamiento.
 - No se trasladan pines 9/10 del parlante ni pin 7/cable café del buzzer sin validación OEM; sensores quedan sujetos a documentación específica.
 - Estado: implementación aplicada; QA y Code Review pendientes.
+
+
+### Cierre MAN-UX-PERIPHERALS-PARTVII-001 — QA (2026-12-04)
+- M4 §4.5 revisado estáticamente: cinco periféricos, límites de compatibilidad por modelo/firmware, confidencialidad del micrófono, sin pinouts genéricos ni instrucciones de ocultamiento.
+- Run 47332026121 SUCCESS: visual 83 ejecuciones PASS; M4 a 390/768/1366 px sin overflow, imágenes rotas, alt ausentes ni errores JS; navegación/teclado PASS.
+- axe-core: cero violaciones y cero hallazgos críticos/serios; M4 sin incomplete. Estado global REVIEW por incomplete en páginas externas/terceros. No se cierra lector de pantalla ni accesibilidad global.
+- Pages run 47332023819 SUCCESS.
+- Siguiente: MAN-UX-INTRO-IMG-001; continuar cotejo global de introducción y figuras Parte I, excluyendo subtareas de presaberes ya terminadas.
