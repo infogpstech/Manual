@@ -1365,3 +1365,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Archivo auditado blob 36f884520687de73ebb1d05f8ae4b97ddf72cbd8; respaldo exacto no versionado se generará antes de la edición.
 - Cambio autorizado: insertar únicamente <p> antes de «III. Identificación del Voltaje de operación»; texto técnico intacto.
 - Auditoría/plan: Auditoria_MAN-UX-HTML-095.md, Plan_MAN-UX-HTML-095.md.
+
+
+### MAN-UX-HTML-095 — corrección aplicada
+- Se insertó una única etiqueta `<p>` antes de «III. Identificación del Voltaje de operación» en M3.
+- El texto visible se comparó antes/después y permanece idéntico. Respaldo: blob `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`.
+- Nu HTML Checker y QA Chromium pendientes.

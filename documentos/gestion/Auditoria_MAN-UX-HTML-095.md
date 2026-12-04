@@ -19,3 +19,9 @@ Insertar `<p>` antes de «III. Identificación del Voltaje de operación», mant
 - Texto visible byte a byte sin cambios.
 - Nu HTML Checker deja de reportar este error M3.
 - QA de navegación, responsive y axe-core se repite.
+
+
+## Implementación (2026-12-04)
+- Se inserta únicamente una etiqueta `<p>` antes de «III. Identificación del Voltaje de operación».
+- Comparación textual antes/después: sin cambios en texto visible; sin cambios en imágenes, enlaces ni estructura adyacente.
+- Respaldo exacto: blob `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`. QA y Code Review final pendientes.

@@ -1488,3 +1488,9 @@
 - M3 blob auditado: 36f884520687de73ebb1d05f8ae4b97ddf72cbd8. Hallazgo Nu HTML Checker línea 276: </p> sin apertura.
 - Respaldo exacto previo a editar: blob del HTML auditado 36f884520687de73ebb1d05f8ae4b97ddf72cbd8.
 - Corrección autorizada: insertar una sola etiqueta <p> antes de «III. Identificación del Voltaje de operación»; texto y cierre intactos.
+
+
+## MAN-CP-MAN-UX-HTML-095 — implementación M3 (2026-12-04)
+- Se añade una sola etiqueta `<p>` antes de «III. Identificación del Voltaje de operación»; se conserva cierre existente.
+- Texto visible comparado antes/después: idéntico. Respaldo exacto: `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`.
+- Sin cambios de contenido, imágenes, enlaces o procedimientos. QA y Code Review pendientes.

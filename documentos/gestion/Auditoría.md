@@ -6024,3 +6024,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Hallazgo: cierre </p> sin apertura en modulos/modulo3.html:276.
 - Cambio autorizado y delimitado a insertar <p> antes del texto «III. Identificación del Voltaje de operación»; sin modificar texto técnico.
 - Auditoría/plan: Auditoria_MAN-UX-HTML-095.md, Plan_MAN-UX-HTML-095.md. QA pendiente.
+
+
+### MAN-UX-HTML-095 — implementación editorial M3 (2026-12-04)
+- Se añade únicamente apertura `<p>` para emparejar el cierre existente en M3. Texto visible intacto; respaldo SHA blob `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`.
+- QA pendiente.

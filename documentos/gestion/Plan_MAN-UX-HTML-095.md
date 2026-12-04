@@ -20,3 +20,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 
 ## Fase 4 — Cierre
 Actualizar tarea, auditoría, checkpoint y changelog en el commit de cierre.
+
+
+## Implementación (2026-12-04)
+- Cambio aplicado: una etiqueta de apertura `<p>` antes del bloque señalado; cierre existente se conserva.
+- Comparación de texto visible sin diferencias. Diff funcional limitado a una línea.
+- Respaldo: blob `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`. QA pendiente.

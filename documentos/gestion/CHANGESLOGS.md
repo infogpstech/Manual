@@ -2395,3 +2395,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-HTML-095.md, documentos/gestion/Plan_MAN-UX-HTML-095.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-HTML-095 | Auditoría y respaldo de M3: Nu HTML Checker detecta cierre </p> sin apertura en línea 276; se autoriza insertar una sola etiqueta <p> sin alterar texto. |
+
+
+| 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-UX-HTML-095.md, documentos/gestion/Plan_MAN-UX-HTML-095.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-HTML-095 | Corrección estructural M3: apertura `<p>` añadida para emparejar cierre existente; texto visible sin cambios. QA pendiente. |
