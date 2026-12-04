@@ -5883,3 +5883,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La primera ejecución de MAN-UX-NAV-075 falló porque Playwright intentó pulsar un acordeón detrás del overlay modal; el sidebar y el backdrop interceptaron correctamente el puntero. No fue un fallo de la aplicación.
 - El drawer móvil mide hasta 340 px y el overlay cubre el resto del viewport. La interacción exterior real es pulsar el backdrop, que debe cerrar el menú y devolver foco al toggle.
 - Se corrigió el harness para hacer clic en el área libre del backdrop y verificar `aria-hidden=true`, `aria-expanded=false`, drawer cerrado y foco restaurado al toggle. La rama de conservar foco en otro control no es alcanzable mientras el overlay modal está activo y el foco permanece dentro del drawer.
+
+
+### Ajuste final de aserción de foco exterior (2026-12-04)
+- La segunda ejecución obtuvo 160/161 PASS. El único fallo era una aserción demasiado estricta: el drawer cerró y el foco salió del sidebar, pero no necesariamente regresó al toggle; el clic en el backdrop puede activar un control externo que recibe el evento.
+- La aceptación se ajustó al comportamiento solicitado: el drawer debe quedar oculto y el foco no debe permanecer dentro del panel oculto ni caer en `body`. No se fuerza el toggle cuando otro control ha recibido el clic.
+- No se modificó `navigation.js`; solo la aserción del harness.

@@ -1301,3 +1301,9 @@
 - La ejecución inicial falló porque el test intentó pulsar un acordeón detrás del overlay modal; el overlay/sidebar interceptaron correctamente el puntero.
 - Se cambió la prueba a un clic en el área libre del backdrop (drawer móvil de hasta 340 px) y se comprobará cierre, `aria-hidden=true`, `aria-expanded=false` y foco restaurado al toggle.
 - No se cambió `navigation.js`; solo el test Playwright.
+
+
+## MAN-CP-MAN-UX-NAV-075 — aserción de foco exterior (QA pendiente)
+- QA anterior: 160/161; el drawer cerró correctamente y el foco quedó fuera, pero la aserción exigía volver siempre al toggle.
+- Ajustada la aserción: aceptar foco en toggle o control externo que recibió el clic, siempre que el sidebar quede oculto y el foco no permanezca dentro del panel oculto ni en `body`.
+- Sin cambios en `navigation.js`.

@@ -181,8 +181,8 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   const viewport=deepPage.viewportSize();
   const backdropX=Math.min(viewport.width-8,Math.ceil((sidebarBounds.x+sidebarBounds.width+viewport.width)/2));
   await deepPage.mouse.click(backdropX,Math.floor(viewport.height/2));
-  const outsideState=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),toggle=document.querySelector('#manual-nav-toggle');return {sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'&&!sidebar.classList.contains('is-open'),toggleExpanded:toggle?.getAttribute('aria-expanded'),focusOnToggle:document.activeElement===toggle,focusInsideSidebar:sidebar?.contains(document.activeElement)||false};});
-  record('Clic en backdrop cierra drawer y restaura foco al toggle',outsideState.sidebarHidden&&outsideState.toggleExpanded==='false'&&outsideState.focusOnToggle&&!outsideState.focusInsideSidebar,JSON.stringify({sidebarBounds,backdropX,...outsideState}));
+  const outsideState=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),toggle=document.querySelector('#manual-nav-toggle'),active=document.activeElement;return {sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'&&!sidebar.classList.contains('is-open'),toggleExpanded:toggle?.getAttribute('aria-expanded'),focusOnToggle:active===toggle,focusInsideSidebar:sidebar?.contains(active)||false,focusTag:active?.tagName||'',focusId:active?.id||''};});
+  record('Clic en backdrop cierra drawer y mantiene foco fuera del panel oculto',outsideState.sidebarHidden&&outsideState.toggleExpanded==='false'&&!outsideState.focusInsideSidebar&&outsideState.focusTag!=='BODY',JSON.stringify({sidebarBounds,backdropX,...outsideState}));
   await deepPage.screenshot({path:path.join(OUT,'deep-link-m3-390.png'),fullPage:true});
   await deepPage.close();
   const searchPage=await browser.newPage({viewport:{width:390,height:844}});

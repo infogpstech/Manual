@@ -2320,3 +2320,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Se corrige prueba de clic exterior: se pulsa el backdrop modal, no un control cubierto por el overlay; QA Chromium pendiente. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Se flexibiliza la aserción de clic exterior: valida drawer oculto y foco fuera del panel, sin forzar el toggle si otro control recibió el clic. QA pendiente. |
