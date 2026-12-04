@@ -5821,3 +5821,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - No se modificó HTML ni definiciones durante este cotejo. No se detectan entradas suplementarias que deban eliminarse.
 - QA run `47374643241`: M1 responsive 390/768/1366 PASS, sin overflow, imágenes rotas, alt ausentes ni errores; axe M1 0 violaciones/0 incomplete a 390/1366; responsive global 84/84, navegación 156/156. Pages run `47374639636` SUCCESS.
 - Resultado: MAN-UX-EDT-137 / MAN-142 COMPLETADAS para el glosario vigente.
+
+
+### Cierre MAN-SRC-074 — recepción y evidencia (2026-12-04)
+- Diapositivas 5–13 cotejadas y asignadas a M3; no se duplica contenido en M2.
+- M3 cubre preparación del área, ocho componentes interiores, pertenencias visibles, daños/faltantes, evidencia fotográfica, P/neutral, testigos, funciones eléctricas, inspección exterior y comunicación/firma.
+- Se retiró la secuencia Smart Key de pulsaciones fijas; el procedimiento remite al fabricante. Validación OEM específica permanece en MAN-SRC-079.
+- QA del commit posterior pendiente.

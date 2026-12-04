@@ -1241,3 +1241,11 @@
 - «Bloqueo de motor» conserva definición condicionada a autorización/compatibilidad; «Consulta de ubicación» normaliza «Ubicación (Pooling)» sin promesa de tiempo real.
 - QA run `47374643241`: M1 390/768/1366 sin overflow/errores/recursos rotos/alt ausentes; axe M1 0 violaciones y 0 incomplete en 390/1366; responsive 84/84, navegación 156/156 PASS. Pages `47374639636` SUCCESS.
 - MAN-UX-EDT-137 / MAN-142 COMPLETADAS.
+
+
+## MAN-CP-MAN-SRC-074 — actualización editorial Smart Key (QA pendiente)
+- M3 se mantiene como destino correcto para diapositivas 5–13; M2 no recibe contenido duplicado.
+- La lista de recepción ya contiene los cinco criterios de área, ocho componentes interiores, pertenencias visibles, daños/faltantes, evidencia fotográfica, P/neutral y comunicación/firma.
+- Se sustituyeron las dos secuencias Smart Key con número fijo de pulsaciones por instrucciones que remiten al procedimiento del fabricante y reconocen variación por modelo.
+- M3 previo respaldado en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`, blob `7604d76307f9be1e535455397e0528713b431339`.
+- Sin cambios CSS/JS/medios. QA responsive/navegación/axe/Pages pendiente.

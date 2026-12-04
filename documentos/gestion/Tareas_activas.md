@@ -371,12 +371,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-SRC-074 — recepción: área, pertenencias y evidencia
-- **Estado:** cotejo visual completado; ajuste editorial pendiente.
-- Comparar M2 con los cinco criterios de seguridad del área de diapositiva 5 y completar solo los que falten con evidencia de fuente.
-- Evaluar ampliar M3 para documentar pertenencias visibles, daños/faltantes y evidencia fotográfica previa a la intervención; diferenciarlo del paso genérico ya existente de registro fotográfico/firma.
-- Completar la lista de inspección interior (empaques de puertas, techo y palanca) y la posición P para automáticos tras revisión del procedimiento.
-- Resolver Smart Key únicamente con fuente OEM o responsable técnico; no inferir el número de pulsaciones.
-- Inspeccionar los PNG web 16–19 y 21–22 antes de ajustar alt o reubicar figuras.
+- **Estado:** COMPLETADA para correspondencia editorial y redacción general. Diapositivas 5–13 correctamente asignadas a M3; no se requiere duplicar contenido en M2.
+- M3 contiene los cinco criterios del área, ocho componentes interiores (incluidos empaques, techo y palanca), pertenencias visibles, daños/faltantes con evidencia fotográfica, P/neutral, testigos, funciones eléctricas, inspección exterior y comunicación/firma.
+- Smart Key se redactó sin número fijo de pulsaciones: seguir el procedimiento del fabricante y considerar variaciones por modelo. La validación OEM específica continúa en MAN-SRC-079.
+- Los recursos PNG web 16–19 y 21–22 ya fueron cotejados en la matriz visual; no se requieren reubicaciones para esta tarea.
+- Cambio aplicado solo en dos frases de M3; sin cambios de estructura, CSS, JS, imágenes ni navegación.
+- Respaldo M3: `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`.
 
 
 ### MAN-UX-NAV-075 — foco después de navegación desde TOC

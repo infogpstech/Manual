@@ -2294,3 +2294,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/Plan_implementacion_UX030.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-EDT-137 / MAN-142 | Cierre de cotejo: PDF/DOCX Parte I y glosario M1 tienen 14 términos en correspondencia 14/14; discrepancia histórica de 18 entradas obsoleta; QA M1 responsive/axe/navegación PASS y Pages SUCCESS. |
+
+
+| 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-SRC-074.md, documentos/gestion/Plan_MAN-SRC-074.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-074 | Se elimina la secuencia Smart Key de pulsaciones fijas y se remite al procedimiento OEM; se confirma cobertura editorial de recepción en M3, sin duplicar en M2. QA pendiente. |

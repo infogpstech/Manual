@@ -32,3 +32,13 @@
 2. No modificar HTML: todos los puntos editoriales de diapositivas 5–13 ya están representados en M3.
 3. Corregir la asignación histórica M2→M3 en el registro.
 4. Cerrar la correspondencia editorial de MAN-SRC-074; mantener abierta únicamente la confirmación OEM/autoridad técnica de Smart Key, coordinada con MAN-SRC-079.
+
+
+## Cierre editorial (2026-12-04)
+
+- Se verificó la correspondencia de las diapositivas 5–13 de la presentación de recepción con M3. El destino correcto es M3, no M2; M2 no debe recibir contenido duplicado.
+- M3 contiene los cinco criterios de preparación del área, ocho componentes interiores (incluidos empaques de puertas, techo y palanca), registro de pertenencias visibles, daños/faltantes y evidencia fotográfica previa a la intervención, verificación de P/neutral, funciones eléctricas, inspección exterior y comunicación/firma.
+- Se actualizó la redacción Smart Key para retirar la secuencia fija de dos pulsaciones y el supuesto de una pulsación universal para arrancar. Ahora remite al procedimiento del fabricante y aclara que la secuencia varía por modelo.
+- No se añadieron pines, conexiones ni pasos eléctricos. No se cambió CSS, JavaScript, imágenes ni navegación.
+- La validación OEM específica de Smart Key sigue separada y se coordina con MAN-SRC-079; el manual no presenta una secuencia universal.
+- Respaldo M3 previo: blob `7604d76307f9be1e535455397e0528713b431339`, guardado en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`.

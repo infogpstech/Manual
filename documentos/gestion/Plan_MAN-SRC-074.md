@@ -6,3 +6,10 @@
 4. Evitar duplicar el contenido en M2: completado.
 5. Mantener pendiente la secuencia Smart Key exacta hasta confirmación OEM/responsable técnico; no inventar pulsaciones.
 6. No modificar HTML porque el contenido editorial ya está presente. Registrar correspondencia y actualizar checkpoint.
+
+
+## Implementación y cierre editorial (2026-12-04)
+- M3 confirma la cobertura de los criterios de área, inspección interior, pertenencias, daños/faltantes, evidencia fotográfica, P/neutral y comunicación.
+- Se ajustó Smart Key: se retiró la secuencia fija de pulsaciones para activar ignición y el número fijo de pulsaciones para arrancar; ambas acciones remiten al procedimiento del fabricante.
+- No se duplicó contenido en M2. Respaldo exacto previo de M3 en `documentos/gestion/respaldo/2026-12-04_MAN-SRC-074/modulos__modulo3.html`.
+- QA responsive/navegación/axe y Pages pendiente para el nuevo commit.
