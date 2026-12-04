@@ -45,3 +45,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - axe-core: 26 escaneos, 0 violaciones, 0 críticas/serias, 0 pageErrors. M1 390/1366: 0 violaciones y 0 incomplete. Estado global REVIEW por 7 incomplete preexistentes en M2/M7/M8/M10/M12.
 - Code Review manual favorable; no se detectan cambios fuera del alcance M1 1.2.
 - Lote 1 aceptado y completado. Se elimina el respaldo temporal tras su comparación. La tarea principal sigue abierta para la migración integral.
+
+
+## Registro de ejecución — lote 2 M8 (2026-12-04)
+- Se cotejaron los apartados 2.5.6 y 2.5.7 de Parte VII contra M8 8.4.4–8.4.6.
+- Se incorporaron únicamente los pasos de preparación y reposo del vehículo que faltaban, y la secuencia de medición de tensión con motor apagado y al ralentí, junto con la inspección de elementos del sistema de carga.
+- No se migró la medición en serie que implique desconexión de batería; prevalece la normativa del manual.
+- Respaldo exacto M8: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo8.html.bak`.
+- QA y Code Review pendientes.

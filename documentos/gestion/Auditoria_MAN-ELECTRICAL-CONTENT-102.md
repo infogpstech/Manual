@@ -32,3 +32,14 @@
 - Code Review manual: favorable; cambio productivo limitado al bloque 1.2 de M1. No se detectan IDs duplicados; se preservan encabezados previos, acordeones, navegación, assets y la recomendación sobre batería.
 - Comparación: respaldo `c0ec5194ab0e29665bf486b0b08f08e5cee2def6` verificado idéntico al archivo M1 de HEAD previo. El respaldo temporal se elimina tras la comparación y QA.
 - **Resultado:** lote 1 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN hasta completar el cotejo/migración de los restantes contenidos y figuras de DOCX/PDF.
+
+
+## Lote 2 — Completar diagnóstico de batería y sistema de carga en M8 (2026-12-04)
+
+- **Fuente:** `Manual Borrador_parte VII.docx.txt`, apartados 2.5.6 (preparación del vehículo para evaluar consumo parasitario) y 2.5.7 (diagnóstico del sistema de carga y alternador); contenido contrastado con `Manual Borrador.pdf.txt` y `word_html_parity.tsv`.
+- **Cobertura previa:** M8 8.4.4 ya incluye comparación de consumo con GPS conectado/desconectado, condiciones equivalentes, espera de reposo y precauciones; M8 8.4.6 ya explica el rango orientativo de carga, alternadores inteligentes y uso de pinza amperimétrica. No se copia nuevamente esa información.
+- **Brechas confirmadas:** faltaba explicitar la verificación del sensor del capó y accesos electrónicos, mantener apagadas las luces interiores, evitar accionar mandos durante el reposo y repetir la espera si el vehículo sale del modo de reposo. En 8.4.6 faltaba el orden de comprobación de tensión con motor apagado y luego al ralentí, así como la inspección de correa, terminales, fusibles y caídas de tensión.
+- **Respaldo exacto previo:** blob M8 `720367fd99a606bc47e2a974603a27166c9cd171`; archivo `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo8.html.bak`.
+- **Implementación:** se amplía solo M8 8.4.4 y 8.4.6 con los detalles faltantes de la fuente. Se mantienen los valores como orientativos y la prioridad de especificaciones del fabricante.
+- **Exclusión por normativa vigente:** no se migra el procedimiento de medición en serie que requiera desconectar la batería ni se recomienda desconectarla; prevalece la regla del manual de no desconexión de batería. Se mantiene la advertencia existente sobre autorización y compatibilidad antes de comparar GPS conectado/desconectado.
+- **Estado QA:** pendiente. No cerrar el lote hasta comparación contra respaldo, Code Review y QA CI.

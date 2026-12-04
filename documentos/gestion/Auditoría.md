@@ -6085,3 +6085,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - QA: Nu HTML Checker 0 errores/0 warnings; JS 3/3; CSS tinycss2 0 errores; Chromium responsive 136/136 sin incidencias; navegación 200/200 PASS.
 - axe-core: 26 escaneos, 0 violaciones y 0 críticos/serios. M1 móvil/escritorio sin violaciones, incomplete ni pageErrors; el reporte global mantiene 7 incomplete en M2/M7/M8/M10/M12.
 - Code Review manual favorable. Lote 1 completado; la migración integral continúa abierta.
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 2 M8, inicio de migración (2026-12-04)
+- Fuente Parte VII, apartados 2.5.6 y 2.5.7, contrastada con M8 8.4.4–8.4.6. Se detectan omisiones puntuales en condiciones de reposo (sensor del capó, accesos, luces y reactivación de módulos) y secuencia de medición del sistema de carga.
+- Se autoriza ampliar únicamente M8 con esos elementos. No se migrará el procedimiento en serie que requiera desconectar la batería, por prevalencia de la norma del manual.
+- Respaldo exacto M8 blob `720367fd99a606bc47e2a974603a27166c9cd171`; QA pendiente.

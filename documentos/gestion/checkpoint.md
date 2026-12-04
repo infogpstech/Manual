@@ -1672,3 +1672,11 @@
 - Code Review manual favorable; backup M1 comparado byte a byte con el baseline (blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`) y eliminado tras aceptación.
 - Lote 1 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN para cotejo/migración de los contenidos y figuras restantes de todos los DOCX/PDF hacia M1–M12.
 - Próxima acción: continuar la matriz de paridad desde las omisiones y paráfrasis revisables de Word/PDF; conservar el principio de no duplicar contenido.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 2 M8 (2026-12-04)
+- HEAD de inicio: `0855ec2a1a506c27d87ae1f13200a276318cd27d`; rama `redesign/manual-ux-2026-11-30`; main protegida y fuera del alcance.
+- Siguiente bloque priorizado tras completar M1: cotejo Parte VII 2.5.6–2.5.7 con M8 8.4.4–8.4.6.
+- Hallazgos: M8 ya cubre gran parte de consumo parasitario y alternador; faltan condiciones específicas de sensores/accesos y repetición de espera al despertar módulos, además de la secuencia de medición de tensión y revisión física del sistema de carga.
+- Alcance: modificar solo M8 8.4.4 y 8.4.6. No trasladar la medición en serie que requiera desconectar batería, por prevalencia de la norma vigente.
+- Respaldo exacto M8: blob `720367fd99a606bc47e2a974603a27166c9cd171`, ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo8.html.bak`.
+- Estado: implementación preparada en este commit; QA y Code Review pendientes.
