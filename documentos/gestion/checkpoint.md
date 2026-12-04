@@ -1256,3 +1256,10 @@
 - MAN-SRC-074: M3 remite Smart Key al procedimiento del fabricante sin pulsaciones fijas; cobertura de recepción 5 criterios de área, 8 componentes interiores, pertenencias, daños/faltantes, evidencia, P/neutral y comunicación.
 - QA run `47391789303`: responsive 84/84 PASS, 0 incidencias; M3/M5/M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; navegación 156/156 PASS; axe 0 violaciones/0 críticos/serios, M3/M5/M6 0 incomplete. Pages run `47391786791` SUCCESS.
 - Ambas tareas COMPLETADAS para su alcance editorial y QA automatizado. Validación OEM Smart Key específica permanece en MAN-SRC-079.
+
+
+## MAN-CP-MAN-UX-IMG-073 — avance QA automatizado (2026-12-04)
+- Ocho alt aplicados previamente; QA Chromium `47391789303`: responsive 84/84 PASS, 0 incidencias, páginas productivas M1–M12 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- Navegación/teclado 156/156 PASS; axe 0 violaciones y 0 críticos/serios; Pages `47391786791` SUCCESS.
+- Los activos `intro_manual_borrador_i_1.png` y `tracklink_logo.png` no están referenciados en index, módulos, CSS o JS; se conservan hasta revisar documentación/material de marca.
+- Pendiente únicamente lector de pantalla manual y decisión de destino de activos huérfanos.

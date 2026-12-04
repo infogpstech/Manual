@@ -365,10 +365,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-IMG-073 — completar alt y verificar activos huérfanos
-- **Estado:** ocho alt aplicados y verificados estáticamente en MAN-117; prueba de lector de pantalla/navegador pendiente.
-- Inspeccionar las ocho imágenes informativas sin alt listadas en MAN-UX-IMG-073 y redactar descripciones concretas que comuniquen el propósito/contenido visual, sin inventar detalles.
-- Verificar si `intro_manual_borrador_i_1.png` y `tracklink_logo.png` se usan desde CSS, JS, documentación o material de marca antes de decidir conservar, mover o eliminar.
-- Realizar respaldo antes de cambios de HTML/activos y validar rutas/alt tras la edición.
+- **Estado:** ocho alt aplicados y verificados estáticamente en MAN-117; QA automatizado de navegador completado. Pendiente solo prueba manual con lector de pantalla y decisión de conservación de activos no referenciados.
+- QA run `47391789303`: 84/84 responsive PASS, 0 incidencias; las páginas productivas M1–M12 cargan en 390/768/1366 sin imágenes rotas, alt ausentes, overflow ni errores JS. Axe: 0 violaciones y 0 críticos/serios.
+- `intro_manual_borrador_i_1.png` y `tracklink_logo.png` no aparecen referenciados en index, módulos M1–M12, CSS ni JavaScript del HEAD. No se eliminan: falta completar búsqueda en documentación/material de marca y confirmar su destino.
+- La validación con lector de pantalla real permanece en la fase Beta global; no se presenta como prueba automatizada.
 
 
 ### MAN-SRC-074 — recepción: área, pertenencias y evidencia

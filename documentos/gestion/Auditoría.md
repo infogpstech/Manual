@@ -5836,3 +5836,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - PDF p.37: higiene/limpieza cubierta en M6 §6.4.5.
 - QA run `47391789303`: responsive 84/84 PASS, 0 incidencias; M3/M5/M6 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; navegación 156/156 PASS; axe 0 violaciones y M3/M5/M6 0 incomplete. Pages `47391786791` SUCCESS.
 - MAN-UX-IMG-072 COMPLETADA sin cambios adicionales de código.
+
+
+### MAN-UX-IMG-073 — avance QA automatizado (2026-12-04)
+- Los ocho atributos alt previamente aplicados permanecen en HEAD.
+- Chromium run `47391789303`: responsive 84/84 PASS, 0 incidencias; páginas productivas M1–M12 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores JS.
+- Axe-core: 0 violaciones y 0 hallazgos críticos/serios. Los incomplete restantes corresponden a M2/M7/M8/M10/M12; no hay incompletos en las páginas de foco M3/M5/M6.
+- Navegación/teclado 156/156 PASS. Pages `47391786791` SUCCESS.
+- Revisión de referencias en index, módulos M1–M12, CSS y JS: `intro_manual_borrador_i_1.png` y `tracklink_logo.png` no se usan desde el código del sitio. No se eliminan hasta revisar documentación/material de marca.
+- Pendiente: prueba manual de lector de pantalla y decisión final de conservar/archivar los dos activos.
