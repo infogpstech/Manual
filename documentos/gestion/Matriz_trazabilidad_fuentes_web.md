@@ -1786,3 +1786,10 @@ Esta actualización añade el estado de implementaciones recientes sin sustituir
 - La imagen 5 es un collage de herramientas con tres etiquetas visibles; M5 ya tenía una imagen equivalente y ahora añade sus nombres como texto.
 - Imagen 6 (adhesivo) y cinta doble cara de imagen 9 no se integran porque la fuente no explica aplicación ni compatibilidad. Imagen 8 identifica un relé comercial 12 V/30 A mientras el texto circundante también dice 12/24 V; no se traslada esa especificación a la guía general. Imagen 10 es un icono de advertencia, no un relé.
 - M5: QA 390/768/1366 PASS; axe 0 violaciones/0 incomplete; responsive 84/84 y navegación 156/156; Pages SUCCESS.
+
+
+### MAN-SRC-CONTENT-009 — cierre de cotejo de medios II–VI (2026-12-04)
+- Matriz de 202 referencias revisada: Parte II 43, Parte III 58, Parte IV 37, Parte V 34, Parte VI 30; 179 medios por nombre, 159 SHA distintas, cuatro grupos de duplicados exactos entre partes.
+- Parte II: imagen 5 identifica ratchet, llaves fijas milimétricas y palanca saca seguros; M5 ya mostraba imagen equivalente y ahora añade los nombres en texto. Imágenes 6–10 desglosadas: adhesivo sin aplicación confirmada; terminales cubiertos; relé comercial 12 V/30 A no generalizable; cinta/cinchos cubiertos; imagen10 es icono de advertencia.
+- Parte III–VI: se mantiene el mapa de cobertura y las decisiones de reutilización/exclusión de la matriz. No se publican diagramas específicos de circuito/pinout ni imágenes de procedencia/licencia no confirmada.
+- El inventario y cotejo editorial II–VI queda completado. Las validaciones OEM/derechos de recursos específicos siguen en tareas independientes y no reabren esta auditoría.

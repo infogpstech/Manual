@@ -5758,3 +5758,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-IMG-GAPS-001 — subfases M8/M9 cerradas (2026-12-04)
 - M8 diagnóstico seis pasos y M9 factibilidad cinco pasos verificados en mockups 360/390/768/1366 y producción 390/768/1366. Sin overflow, imágenes rotas, alt ausentes o errores.
 - Responsive 84/84 y navegación 156/156 PASS; axe 0 violaciones/0 fatales. M8 conserva incomplete de contraste en celdas de tabla móvil; M9 sin incomplete. La tarea general continúa parcial por recursos pendientes de procedencia/validación.
+
+
+### MAN-SRC-CONTENT-009 — cierre de cotejo II–VI (2026-12-04)
+- 202 referencias de imagen mapeadas; 179 medios por nombre, 159 huellas SHA y cuatro grupos de duplicados exactos entre partes.
+- Se actualiza el cotejo de Parte II: M5 incorpora tres nombres de herramientas etiquetados en fuente; no se añade adhesivo ni modelo/voltaje de relé no generalizable.
+- Las decisiones de reutilización/exclusión de Partes II–VI quedan documentadas en la matriz. La auditoría editorial se cierra; las verificaciones OEM/derechos de medios específicos siguen por separado.
+
+### MAN-UX-IMG-FLOW-003 — cierre de revisión semántica (2026-12-04)
+- 120 contextos productivos M1–M10 revisados con capturas móvil/escritorio; sin gaps negativos ni solapamientos generales.
+- Figuras, secuencias, captions y orden de lectura coherentes; sin cambios JS/CSS por ausencia de defecto confirmado. Tarea completada.

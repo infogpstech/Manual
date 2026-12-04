@@ -1173,3 +1173,13 @@
 - M8 `.diagnostic-flow`: seis pasos; M9 `.feasibility-flow`: cinco pasos. Semántica `ol/li` y contenido preservados.
 - QA mockups M8/M9 360/390/768/1366 y producción 390/768/1366 PASS; responsive 84/84, navegación 156/156; axe 0 violaciones/0 fatales. M8 tiene incomplete de contraste en tabla móvil; los flujos no presentan hallazgos. Pages SUCCESS.
 - Subfases M8/M9 cerradas; MAN-UX-IMG-GAPS-001 sigue parcial por otros recursos pendientes.
+
+
+## MAN-CP-MAN-SRC-CONTENT-009 — cierre de cotejo II–VI (2026-12-04)
+- Matriz de 202 referencias visuales II–VI revisada: 179 medios por nombre, 159 huellas SHA, cuatro grupos de duplicados exactos entre partes.
+- Parte II/M5: lista textual de tres herramientas etiquetadas en fuente; materiales ya cubiertos; no se añade adhesivo ni se generaliza modelo/voltaje de relé.
+- Decisiones de reutilización/exclusión por parte documentadas. El cotejo editorial II–VI se cierra; OEM/derechos de medios específicos siguen en tareas independientes.
+
+## MAN-CP-MAN-UX-IMG-FLOW-003 — cierre (2026-12-04)
+- 120 contextos de imagen productivos M1–M10 revisados con capturas 390/1366; no se detectaron gaps negativos ni solapamientos generales.
+- Relación semántica imagen→contenido, secuencias, captions y orden de lectura conservados. Sin cambios JS/CSS al no confirmarse defecto. Tarea COMPLETADA.

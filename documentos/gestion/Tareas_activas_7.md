@@ -684,7 +684,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se incorporan comandos, pinouts ni instrucciones eléctricas; contenido conceptual de Parte I, sin dependencia OEM.
 
 ## MAN-SRC-CONTENT-009 — cotejo granular de cobertura de Partes II–VI
-- **Estado:** cotejo textual y visual II–VI avanzado; brecha segura de periféricos incorporada en M2. La validación de derechos, OEM y modelos específicos sigue abierta.
+- **Estado:** COTEJO TEXTUAL Y VISUAL II–VI COMPLETADO. Las brechas editoriales seguras detectadas se incorporaron en M2 y M5; validaciones OEM/derechos de recursos concretos continúan en tareas específicas.
 - **Motivo:** confirmar por fragmentos qué contenido ya está representado, qué brechas editoriales pueden cubrirse sin duplicación y qué procedimientos o recursos requieren validación OEM/empresa.
 - **Cobertura preliminar:** Parte II (modelos GPS y recepción) en M2/M3; Parte III (inspección, preinstalación, tipos de cable e higiene) en M3/M5/M6/M7; Partes IV–VI (arnés, empalmes, terminales, señales, relés y métodos de bloqueo) en M4/M7.
 - **Restricción:** no incorporar instrucciones de corte, relé, pinout, Smart Key, bomba de combustible o motocicletas sin validación OEM/empresa; mantener las tareas P0 registradas.
@@ -692,8 +692,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Brecha segura incorporada:** M2 §2.3 ahora agrupa botón de pánico, antena GPS externa (2.3.2) y servicio de micrófono (2.3.3). Se añadieron compatibilidad condicionada, montaje/protección del cable y comprobación final. No se publican asignaciones de pines ni conexiones basadas solo en colores.
 - **QA estática M2:** PASS; H1 «2. Sistemas GPS», 4 acordeones/4 paneles, 47 div de apertura y 47 de cierre, títulos 2.3.1–2.3.3 únicos y sección 2.4 conservada.
 - **No incorporado:** lista de modelos específicos con restricción de bloqueo de Parte VI, porque el borrador no aporta año, versión, mercado ni respaldo OEM para cada caso; tampoco se copian instrucciones de corte, relé, bomba, Smart Key o motocicletas.
-- **Pendiente:** cotejo individual de figuras/tablas y validación técnica de los modelos restringidos; mantener procedimientos invasivos bajo las tareas P0.
-- **Siguiente:** auditar el mapa de contexto de imágenes de Partes II–VI y decidir publicar/reutilizar/excluir cada recurso con identidad y ubicación verificadas.
+- **Cierre de auditoría:** mapa de contexto de 202 referencias II–VI revisado; 179 medios por nombre, 159 huellas SHA y cuatro grupos de duplicados exactos entre partes. Cada grupo y bloque temático tiene decisión de reutilizar, no duplicar o mantener fuera de la guía general.
+- **Brechas seguras incorporadas:** M2 §2.3 (periféricos con compatibilidad condicionada) y M5 «Otras herramientas» (tres nombres explícitamente etiquetados en fuente). No se importaron imágenes ni se copiaron especificaciones no confirmadas.
+- **Seguimiento independiente:** fichas OEM, derechos/procedencia de medios y validación de variantes concretas se mantienen en tareas específicas; el inventario/cotejo II–VI no queda pendiente por esas decisiones.
+- **Siguiente:** continuar MAN-UX-IMG-GAPS-001 y los pendientes editoriales aprobados sin reabrir el inventario II–VI.
 
 
 ### Resultado de implementación MAN-UX-IMG-LOCK-001 — 2026-12-02
@@ -1053,3 +1055,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Mockups M8/M9: 360/390/768/1366, HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores. Producción M8/M9: 390/768/1366 con los mismos resultados.
 - QA run `47374643241`: responsive global 84/84 PASS; navegación 156/156 PASS; axe 0 violaciones/0 fatales. M9 sin incomplete; M8 presenta una comprobación `color-contrast` incompleta en celdas de tabla parcialmente cubiertas en móvil, no en el flujo diagnóstico. Pages `47374639636` SUCCESS.
 - Subfases M8 y M9 cerradas; MAN-UX-IMG-GAPS-001 permanece PARCIAL por otros recursos/ubicaciones no integrados (M1/M10 y medios pendientes de procedencia/validación).
+
+
+### Cierre MAN-UX-IMG-FLOW-003 — revisión semántica de figuras (2026-12-04)
+- Plan `Plan_implementacion_MAN-UX-IMG-FLOW-003.md`: revisión de los 120 contextos de imagen productivos M1–M10 y capturas móviles/escritorio completada.
+- La relación imagen→heading/párrafo/paso se mantiene coherente; secuencias y captions se preservan; figuras horizontales, sin contexto y directas de panel se mantienen en bloque. No se detectaron gaps negativos ni solapamientos generales.
+- No se modificaron `image-layout.js` ni CSS; la revisión concluye sin defecto que justifique cambio.
+- MAN-UX-IMG-FLOW-003 COMPLETADA.
