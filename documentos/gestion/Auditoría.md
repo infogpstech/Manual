@@ -5999,3 +5999,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La ruta de M11 con `%20` se resuelve al nombre de archivo con espacio tras decodificación URL; no es fallo.
 - UX013-A/B siguen parciales por validador formal HTML5/CSS; responsive CI actual 360/390/768/1366 y requiere 320/375/851/1280; lector de pantalla manual pendiente.
 - GitHub Actions Chromium remoto se acepta como entorno autorizado para pruebas automáticas; no se elude política local. Auditoría: `Auditoria_MAN-UX-TEST-086-ESTATICA.md`.
+
+
+### MAN-UX-TEST-087 — auditoría formal HTML5 (2026-12-04)
+- El parseo `lxml/libxml2` anterior no acredita conformidad HTML5. Se autoriza Nu HTML Checker en runner GitHub Actions, temporal y sin dependencia de producción.
+- Validar index y M1–M12; conservar JSON con errores/warnings por archivo/línea; repetir node --check y tinycss2 en HEAD actual.
+- Auditoría/plan: `Auditoria_MAN-UX-TEST-087.md`, `Plan_MAN-UX-TEST-087.md`. Ejecución pendiente.

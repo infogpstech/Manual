@@ -464,9 +464,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-TEST-087 — cerrar validación sintáctica y completar conformidad
-- **Estado:** parser HTML tolerante, CSS parser y sintaxis JS sin errores; aceptación completa pendiente.
-- Obtener validador HTML5 de conformidad y registrar errores/warnings por archivo.
-- Ejecutar runtime y consola en navegador autorizado; no confundir parser sintáctico con pruebas de interacción.
+- **Estado:** parser HTML tolerante, CSS parser y sintaxis JS previos sin errores; validador formal HTML5 pendiente.
+- Ejecutar Nu HTML Checker en GitHub Actions para index y M1–M12; guardar JSON y registrar errores/warnings por archivo/línea.
+- Repetir node --check y tinycss2 en HEAD actual, identificándolos como pruebas sintácticas.
+- Clasificar hallazgos y crear tareas atómicas; no corregir automáticamente ni confundir parser con conformidad/runtime.
+- Auditoría/plan: `Auditoria_MAN-UX-TEST-087.md`, `Plan_MAN-UX-TEST-087.md`.
 
 
 ### MAN-UX-PLAN-088 — ejecución del backlog priorizado
@@ -1313,3 +1315,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Inventario actual index + M1–M12: 219 refs locales válidas, 23 hashes válidos, 0 IDs duplicados, 0 imágenes sin alt, 0 botones sin type, 13/13 páginas con un h1.
 - Los 16 hashes rotos, 8 alt ausentes, 30 botones sin type y 9 paneles sin ID del inventario histórico ya no se reproducen.
 - MAN-UX-TEST-086: inventario estático completado; UX013 sigue abierta por validación HTML5/CSS formal, viewports faltantes y lector de pantalla manual.
+
+
+### MAN-UX-TEST-087 — auditoría de validador formal (2026-12-04)
+- Se confirma que `lxml/libxml2` anterior es parser, no validador HTML5 de conformidad.
+- Alcance: Nu HTML Checker (`vnu.jar`) temporal en GitHub Actions para index y M1–M12; artifact JSON siempre disponible; repetir sintaxis JS y CSS en HEAD actual.
+- No añadir dependencias al sitio ni modificar HTML productivo en esta fase. Auditoría/plan: `Auditoria_MAN-UX-TEST-087.md`, `Plan_MAN-UX-TEST-087.md`.

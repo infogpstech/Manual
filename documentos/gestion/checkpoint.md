@@ -1444,3 +1444,10 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-TEST-086-ESTATICA.md, documentos/gestion/Plan_MAN-UX-TEST-086.md, documentos/gestion/Plan_implementacion_UX013.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TEST-086 | Inventario estático index+M1–M12: 219 refs válidas, 23 hashes válidos, 0 IDs duplicados, 0 alt ausentes, 0 botones sin type y un h1 por página. UX013 sigue abierta por validador HTML5/CSS y pruebas manuales/viewports faltantes. |
+
+
+## MAN-CP-MAN-UX-TEST-087 — inicio de validador formal HTML5 (2026-12-04)
+- HEAD de inicio: `${parent}`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Inventario actual index+M1–M12: 219 refs válidas, 23 hashes válidos, 0 IDs duplicados, 0 alt ausentes, 0 botones sin type.
+- Parser previo `lxml/libxml2` no es validador de conformidad. Se integra Nu HTML Checker temporal en GitHub Actions, con artifact JSON y sin dependencia productiva.
+- Repetir node --check y tinycss2 en HEAD; clasificar resultados y no corregir automáticamente.
