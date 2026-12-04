@@ -1494,3 +1494,11 @@
 - Se añade una sola etiqueta `<p>` antes de «III. Identificación del Voltaje de operación»; se conserva cierre existente.
 - Texto visible comparado antes/después: idéntico. Respaldo exacto: `36f884520687de73ebb1d05f8ae4b97ddf72cbd8`.
 - Sin cambios de contenido, imágenes, enlaces o procedimientos. QA y Code Review pendientes.
+
+
+## MAN-CP-MAN-UX-HTML-096 / MAN-UX-SEM-097 — auditoría y respaldo (2026-12-04)
+- HEAD: `dcd7160ad31a65f690329265f5bd1b1035d3b57e`; rama de trabajo; main protegida.
+- M11 blob `fd7af99cff8a2b56e9e419f5ad950e29017169e9`: un `</div>` extra inmediatamente antes de `</main>`, causante de cuatro errores en cascada.
+- M10 blob `b8ab67a707390d746a98ff8184701ea6b9f08b11` y M11: wrappers introductorios `section.text-block` sin heading; decisión: convertir a `div` conservando clase y contenido.
+- Auditorías/planes: `Auditoria_MAN-UX-HTML-096.md`, `Plan_MAN-UX-HTML-096.md`, `Auditoria_MAN-UX-SEM-097.md`, `Plan_MAN-UX-SEM-097.md`.
+- Implementación pendiente. MAN-UX-HTML-095 ya aplicada; su QA sigue en curso.

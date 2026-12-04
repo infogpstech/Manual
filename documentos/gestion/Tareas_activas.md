@@ -1335,14 +1335,17 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Ajustar únicamente el párrafo/etiqueta correspondiente tras respaldo y comparación; no alterar texto técnico.
 
 ### MAN-UX-HTML-096 — M11 cierre div sobrante
-- **Estado:** auditada; corrección estructural pendiente.
-- `modulos/modulo11.html`, línea 91: cierre `</div>` sobrante; provoca errores en cascada: main sin cerrar, `</main>` y `</div>` sobrantes.
-- Identificar contenedor correcto, respaldar archivo y retirar solo el cierre no emparejado; no alterar contenido.
+- **Estado:** auditoría/plan completos; corrección pendiente.
+- `modulos/modulo11.html`: cierre `</div>` adicional después del panel 11.3 y antes de `</main>`; genera cuatro mensajes de conformidad en cascada.
+- Respaldo exacto: blob `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
+- Auditoría/plan: `Auditoria_MAN-UX-HTML-096.md`, `Plan_MAN-UX-HTML-096.md`. Retirar solo ese cierre.
 
 ### MAN-UX-SEM-097 — secciones sin encabezado M10/M11
-- **Estado:** auditada; decisión semántica pendiente.
-- Nu HTML Checker advierte `section` sin encabezado en M10 línea 28 y M11 línea 22.
-- Revisar si son contenedores introductorios; si no requieren título, valorar `div` en lugar de `section`. No inventar encabezados ni texto.
+- **Estado:** auditoría/plan completos; corrección semántica pendiente.
+- Nu HTML Checker advierte `section` sin encabezado en M10 línea 28 y M11 línea 22; ambos son wrappers introductorios sin título propio.
+- Se decide usar `div` para conservar agrupación sin inventar headings.
+- Respaldos: M10 `b8ab67a707390d746a98ff8184701ea6b9f08b11`; M11 `fd7af99cff8a2b56e9e419f5ad950e29017169e9`.
+- Auditoría/plan: `Auditoria_MAN-UX-SEM-097.md`, `Plan_MAN-UX-SEM-097.md`.
 
 ### MAN-UX-TEST-087 — corrección del parser del informe
 - **Estado:** primer run ejecutado; reporte JSON mal capturado, workflow corregido; rerun pendiente.

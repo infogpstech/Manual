@@ -2398,3 +2398,6 @@
 
 
 | 2026-12-04 | modulos/modulo3.html, documentos/gestion/Auditoria_MAN-UX-HTML-095.md, documentos/gestion/Plan_MAN-UX-HTML-095.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-HTML-095 | Corrección estructural M3: apertura `<p>` añadida para emparejar cierre existente; texto visible sin cambios. QA pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-HTML-096.md, Plan_MAN-UX-HTML-096.md, Auditoria_MAN-UX-SEM-097.md, Plan_MAN-UX-SEM-097.md, Tareas_activas.md, Auditoría.md, checkpoint.md, CHANGESLOGS.md | MAN-UX-HTML-096 / MAN-UX-SEM-097 | Auditoría y plan: cierre div extra M11; wrappers section sin heading M10/M11 se clasifican como div genéricos. Respaldos exactos registrados; sin cambios productivos. |
