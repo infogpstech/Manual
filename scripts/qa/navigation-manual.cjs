@@ -177,10 +177,12 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await deepPage.waitForFunction(()=>location.hash==='#m3-inicio-procedimiento-instalacion'&&document.activeElement?.id==='m3-inicio-procedimiento-instalacion',{timeout:15000});
   record('Adelante restaura hash y foco',new URL(deepPage.url()).hash==='#m3-inicio-procedimiento-instalacion'&&await deepPage.locator('#m3-inicio-procedimiento-instalacion').evaluate(el=>el===document.activeElement));
   await deepPage.locator('#manual-nav-toggle').click();
-  const outsideControl=deepPage.locator('button.accordion').first();
-  await outsideControl.click();
-  const outsideState=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),toggle=document.querySelector('#manual-nav-toggle'),control=document.querySelector('button.accordion');return {sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'&&!sidebar.classList.contains('is-open'),toggleExpanded:toggle?.getAttribute('aria-expanded'),focusOnControl:document.activeElement===control,focusInsideSidebar:sidebar?.contains(document.activeElement)||false};});
-  record('Clic fuera cierra drawer y conserva foco en el control elegido',outsideState.sidebarHidden&&outsideState.toggleExpanded==='false'&&outsideState.focusOnControl&&!outsideState.focusInsideSidebar,JSON.stringify(outsideState));
+  const sidebarBounds=await deepPage.locator('#manual-sidebar').boundingBox();
+  const viewport=deepPage.viewportSize();
+  const backdropX=Math.min(viewport.width-8,Math.ceil((sidebarBounds.x+sidebarBounds.width+viewport.width)/2));
+  await deepPage.mouse.click(backdropX,Math.floor(viewport.height/2));
+  const outsideState=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),toggle=document.querySelector('#manual-nav-toggle');return {sidebarHidden:sidebar?.getAttribute('aria-hidden')==='true'&&!sidebar.classList.contains('is-open'),toggleExpanded:toggle?.getAttribute('aria-expanded'),focusOnToggle:document.activeElement===toggle,focusInsideSidebar:sidebar?.contains(document.activeElement)||false};});
+  record('Clic en backdrop cierra drawer y restaura foco al toggle',outsideState.sidebarHidden&&outsideState.toggleExpanded==='false'&&outsideState.focusOnToggle&&!outsideState.focusInsideSidebar,JSON.stringify({sidebarBounds,backdropX,...outsideState}));
   await deepPage.screenshot({path:path.join(OUT,'deep-link-m3-390.png'),fullPage:true});
   await deepPage.close();
   const searchPage=await browser.newPage({viewport:{width:390,height:844}});

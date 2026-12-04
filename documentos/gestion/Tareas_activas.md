@@ -383,7 +383,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-NAV-075 — foco después de navegación desde TOC
 - **Estado:** harness ampliado para probar foco real y estados del drawer; QA Chromium pendiente.
 - La implementación existente cierra el sidebar al seleccionar un enlace, enfoca destinos de hash y mantiene el foco en el control externo seleccionado al cerrar por clic fuera. Se verificará en navegador, no solo por inspección estática.
-- La prueba ahora comprueba: navegación entre módulos desde TOC, drawer oculto, foco fuera del sidebar, hash directo, recarga, atrás/adelante, clic fuera y comunicación de fetch fallido mediante `role=status`.
+- La prueba ahora comprueba: navegación entre módulos desde TOC, drawer oculto, foco fuera del sidebar, hash directo, recarga, atrás/adelante, clic en el backdrop y comunicación de fetch fallido mediante `role=status`. El drawer móvil es modal y el backdrop cubre el contenido; el cierre por clic exterior se prueba en el área libre del overlay.
 - Script: `scripts/qa/navigation-manual.cjs`. Respaldo previo: `documentos/gestion/respaldo/2026-12-04_MAN-UX-NAV-075/navigation-manual.cjs`.
 - No se cambia `navigation.js` en esta fase; solo se amplía la cobertura automatizada para detectar defectos reales.
 

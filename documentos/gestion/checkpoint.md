@@ -1295,3 +1295,9 @@
 - La prueba previa no verificaba el foco real tras navegar desde TOC. Se amplió `scripts/qa/navigation-manual.cjs` para comprobar foco, drawer oculto, hash directo, recarga, atrás/adelante, clic fuera y fetch fallido con `role=status`.
 - Respaldo previo: `documentos/gestion/respaldo/2026-12-04_MAN-UX-NAV-075/navigation-manual.cjs`.
 - Sin cambios en `navigation.js`; QA del harness ampliado pendiente.
+
+
+## MAN-CP-MAN-UX-NAV-075 — corrección del test de backdrop (QA pendiente)
+- La ejecución inicial falló porque el test intentó pulsar un acordeón detrás del overlay modal; el overlay/sidebar interceptaron correctamente el puntero.
+- Se cambió la prueba a un clic en el área libre del backdrop (drawer móvil de hasta 340 px) y se comprobará cierre, `aria-hidden=true`, `aria-expanded=false` y foco restaurado al toggle.
+- No se cambió `navigation.js`; solo el test Playwright.

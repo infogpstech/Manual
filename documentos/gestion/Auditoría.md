@@ -5877,3 +5877,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La batería previa 156/156 no comprobaba el foco real del destino ni el estado oculto del sidebar después de la navegación. El nombre «enfoca destino» era más amplio que la aserción existente (solo comprobaba hash, visibilidad y panel abierto).
 - Se amplió `scripts/qa/navigation-manual.cjs` para exigir foco real, drawer oculto, recarga, atrás/adelante, clic fuera y aviso de fetch fallido con `role=status`.
 - No se cambió `navigation.js` todavía. QA del nuevo harness pendiente.
+
+
+### Ajuste del test de clic exterior (2026-12-04)
+- La primera ejecución de MAN-UX-NAV-075 falló porque Playwright intentó pulsar un acordeón detrás del overlay modal; el sidebar y el backdrop interceptaron correctamente el puntero. No fue un fallo de la aplicación.
+- El drawer móvil mide hasta 340 px y el overlay cubre el resto del viewport. La interacción exterior real es pulsar el backdrop, que debe cerrar el menú y devolver foco al toggle.
+- Se corrigió el harness para hacer clic en el área libre del backdrop y verificar `aria-hidden=true`, `aria-expanded=false`, drawer cerrado y foco restaurado al toggle. La rama de conservar foco en otro control no es alcanzable mientras el overlay modal está activo y el foco permanece dentro del drawer.
