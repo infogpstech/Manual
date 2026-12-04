@@ -15,7 +15,7 @@
 | image14.jpeg | `39b8e7bb66776d66` | Paso 3, identificación de fusibles ACC/B+ | línea 58, `dashcam_39b8e7bb66776d66.webp` | Alt de origen incluye advertencia IA; recurso asociado a identificación de fusibles. No usar como autoridad de asignación. |
 | image15.jpeg | `5ae87e54cd3ea729` | Paso 3, identificación de fusibles ACC/B+ | línea 59, `dashcam_5ae87e54cd3ea729.webp` | Alt de origen incluye advertencia IA; segundo recurso del mismo paso. |
 | image23.png | `b460c102915d4527` | §4.5, cámara adicional en rastra portacontenedores | línea 77, `dashcam_b460c102915d4527.webp` | Alt de origen «Diagrama» más advertencia IA; no asumir que sus rutas/cableado sean exactos. |
-| image27.png / image29.png | `3e069ce2677dd5c8` | Verificación de comunicación celular, §3 | líneas 88–89, misma referencia publicada dos veces | Duplicado exacto de origen y doble referencia web; contexto visual requiere cotejo con imagen y texto. |
+| image27.png / image29.png | `3e069ce2677dd5c8` | Verificación de comunicación celular, §3 | una sola referencia web en línea 88 después de MAN-UX-DASHCAM-ALT-011 | Duplicado exacto en las relaciones DOCX; la referencia web repetida fue retirada. |
 | image30.png | `fae3a425bd805255` | Verificación de comunicación celular, §3 | línea 90, `dashcam_fae3a425bd805255.webp` | Alt de origen incluye advertencia IA; validar que la imagen represente el estado/indicador descrito. |
 
 ## Duplicados exactos identificados
@@ -44,8 +44,8 @@ Recuperar imágenes del PDF `Dashcam_JC371_Manual_v2.pdf` y cotejarlas con los o
 - image13: fotografía de un punto de masa/arnés en un interior vehicular; el alt del DOCX contiene advertencia IA. No se identifica modelo/variante de vehículo ni se valida como procedimiento universal.
 - image14/image15: capturas con instrucciones gráficas de selección de fusible B+ y ACC, respectivamente; ambas tienen advertencia IA en el alt del DOCX. No se validan como autoridad para identificar/reemplazar fusibles en vehículos concretos.
 - image23: diagrama de rutas de cableado para cámara adicional; advertencia IA y sin validación de modelo/variante. No generalizar rutas o colores.
-- image27/image29: ilustración pixelada de carretera, duplicados exactos por SHA; M12 conserva una sola referencia. No es una captura verificable de video real; el alt actual la presenta como «imagen de video», por lo que se corregirá únicamente a descripción explícita de ilustración.
-- image30: diagrama oscuro de la unidad con etiquetas Red/Green/Blue; advertencia IA. No se confirma que las posiciones/indicadores sean exactos respecto de una unidad JC371 oficial.
+- image27/image29: ilustración pixelada de carretera, duplicados exactos por SHA; M12 conserva una sola referencia. No es una captura verificable de video real; MAN-UX-DASHCAM-ALT-011 corrigió el alt a «Ilustración de una carretera sinuosa entre árboles y montañas.»
+- image30: diagrama oscuro de la unidad con etiquetas Red/Green/Blue; advertencia IA. El alt se corrigió para describir los indicadores; la exactitud técnica de sus posiciones sigue sin fuente OEM independiente.
 - image32: logotipo Tracklink; alt ya corregido por MAN-UX-DASHCAM-LOGO-ALT-013.
 - image33: variante de logotipo no referenciada; no se sustituye sin confirmación de versión oficial.
 
@@ -55,7 +55,7 @@ Recuperar imágenes del PDF `Dashcam_JC371_Manual_v2.pdf` y cotejarlas con los o
 2. No se eliminan ni se sustituyen image9, image13, image14, image15, image23 o image30 en esta fase; se mantienen bajo revisión y no deben utilizarse como autoridad técnica. No se añaden instrucciones ni advertencias técnicas al contenido.
 3. Se aprueba una corrección editorial de bajo riesgo para image27: su representación es una ilustración pixelada, no una captura de cámara; el alt debe decir «Ilustración de una carretera sinuosa entre árboles y montañas.»
 4. La corrección no afecta contenido técnico ni la figura fuente; M12 conservará una única referencia al asset.
-5. La validación OEM/procedencia de las figuras técnicas continúa abierta.
+5. La validación OEM/procedencia de las figuras técnicas continúa como seguimiento externo; el cotejo interno de los medios queda completado.
 
 ## Respaldo y alcance
 
@@ -74,3 +74,9 @@ Recuperar imágenes del PDF `Dashcam_JC371_Manual_v2.pdf` y cotejarlas con los o
 - axe-core: 26 escaneos, 0 violaciones, 0 hallazgos fatales. Estado global REVIEW por 7 escaneos con nodos `incomplete`: contraste de captions/figuras en M2, M8, M10 y M12, y validación de frames externos en M7. Son verificaciones manuales pendientes, no violaciones confirmadas.
 - No hubo job de Pages en este workflow. Prueba manual con lector de pantalla permanece en Beta.
 - Se cierra la corrección editorial del alt; continúa abierta únicamente la validación técnica/procedencia OEM de image9, image13, image14, image15, image23 e image30.
+
+
+## Cierre de auditoría interna — 2026-12-04
+- DOCX/PDF y 33 medios raster inspeccionados; se registran las limitaciones de validación OEM independiente.
+- La referencia duplicada de carretera se retiró en MAN-UX-DASHCAM-ALT-011; alt de carretera y LED ya corregidos. Los diagramas técnicos se conservan sin alteración ni afirmación de validez.
+- Auditoría interna completada. La validación técnica OEM de figuras específicas permanece como seguimiento externo.

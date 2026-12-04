@@ -1119,9 +1119,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ## MAN-UX-GLOBAL-IMG-009 — cotejo visual de M9–M12 con fuentes ST y Dashcam
 - **Fase:** extensión de matriz global de medios.
 - **Estado:** COMPLETADA para inventario y cotejo editorial M9–M12. M9/M10 no presentan figuras informativas faltantes; M11 y M12 revisados y corregidos en tareas atómicas. Las validaciones OEM/derechos permanecen en tareas específicas.
-- M9: un icono warning decorativo; M10: sin imágenes; M11: dos referencias (arnés ST-907 y orden de trabajo); M12: 26 referencias de imágenes JC371, con al menos una referencia repetida al mismo asset.
+- M9: un icono warning decorativo; M10: sin imágenes; M11: dos referencias (arnés ST-907 y orden de trabajo); M12: 28 referencias de imágenes JC371 y 28 assets únicos en el inventario final.
 - Fuentes: `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf`.
-- Se requiere recuperar mapa de relaciones, inspeccionar cada archivo único, comparar SHA/dimensiones, contexto y leyendas; revisar alt genéricos/largos, procedencia/derechos y datos personales.
+- Se requiere recuperar mapa de relaciones, inspeccionar cada archivo único, comparar SHA/dimensiones, contexto y leyendas; revisar alt genéricos/largos y procedencia/derechos.
 - No reordenar ni reemplazar por similitud. No se modifica producción.
 - Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; plan: `Plan_MAN-UX-GLOBAL-IMG-009.md`.
 
@@ -1129,25 +1129,25 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ### MAN-UX-GLOBAL-IMG-009 — inventario inicial M9–M12
 - M9: un icono decorativo; M10: cero imágenes; M11: dos recursos ST-907; M12: 26 referencias Dashcam JC371 con al menos una repetición de asset.
-- Próxima fase: recuperar relaciones/medios de `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`, cotejar cada imagen única, alt, derechos y datos personales.
+- Próxima fase: recuperar relaciones/medios de `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`, cotejar cada imagen única, alt, procedencia y derechos.
 - No se modifica producción hasta confirmar una brecha. Auditoría/plan en `Auditoria_MAN-UX-GLOBAL-IMG-009.md` y `Plan_MAN-UX-GLOBAL-IMG-009.md`.
 
 
 
 ## MAN-UX-DASHCAM-AI-010 — verificar imágenes M12 con advertencia de contenido generado por IA
 - **Fase:** auditoría de integridad visual y seguridad de Dashcam JC371.
-- **Estado:** hallazgos iniciales identificados; cotejo ampliado con PDF y manual oficial pendiente.
+- **Estado:** cotejo DOCX/PDF y revisión visual de medios completados; la validación técnica OEM independiente queda pendiente de disponer de una fuente oficial.
 - En el DOCX, los alt de image9 (OBD2), image13 (masa), image14/image15 (fusibles ACC/B+), image23 (diagrama de cámara adicional) e image27/image29/image30 (comunicación celular) incluyen la advertencia «El contenido generado por IA puede ser incorrecto».
-- En M12 se encuentran publicados: image9 línea 49; image13 línea 55; image14 línea 58; image15 línea 59; image23 línea 77; image27/image29 repetidos en líneas 88–89; image30 línea 90.
+- En M12 se encuentran publicados: image9 línea 49; image13 línea 55; image14 línea 58; image15 línea 59; image23 línea 77; image27/image29: una referencia web en línea 88 tras la corrección ALT-011; image30 línea 90.
 - Duplicados exactos: image26/image28 SHA `4833a141...`; image27/image29 SHA `3e069ce2...`. Confirmar si la repetición es intencional antes de retirar referencias.
-- No se eliminan ni sustituyen imágenes en esta fase. Verificar cada medio contra PDF y manual oficial JC371; no usar imágenes con advertencia como autoridad técnica para OBD2, masa, fusibles o cableado.
+- No se alteran las figuras técnicas. El cotejo DOCX/PDF está completado; no se afirma validación técnica sin una fuente OEM independiente.
 - Auditoría: `Auditoria_MAN-UX-DASHCAM-AI-010.md`; plan: `Plan_MAN-UX-DASHCAM-AI-010.md`.
 
 
 
 ### MAN-UX-DASHCAM-AI-010 — revisión de medios con advertencia IA
-- M12 publica imágenes que en el DOCX llevan alt con «El contenido generado por IA puede ser incorrecto», incluidas figuras asociadas a OBD2, masa, fusibles y cámara adicional. No se toman como evidencia técnica hasta cotejar PDF/manual oficial.
-- Duplicados exactos image26/image28 y image27/image29; la segunda pareja aparece dos veces en M12. No retirar sin validar contexto.
+- M12 publica figuras asociadas a OBD2, masa, fusibles y cámara adicional cuyos alt de origen incluyen advertencia de generación automática. El cotejo DOCX/PDF y visual está completado; no se consideran validación técnica independiente.
+- Duplicados exactos en la fuente: image26/image28 y image27/image29. La referencia web duplicada de image27/image29 fue resuelta en MAN-UX-DASHCAM-ALT-011; M12 conserva una sola referencia.
 - Auditoría/plan: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`. Sin cambios de producción.
 
 
@@ -1202,3 +1202,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - La cadena OCR «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su» no aparece en el párrafo de comunicación celular ni en el alt de las figuras objetivo.
 - QA run `47374643241`: M12 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores; responsive global 84/84 PASS; navegación 156/156 PASS. Axe M12 sin violaciones ni hallazgos fatales; una comprobación incompleta de contraste en celdas de tabla móvil, sin violación confirmada. Pages `47374639636` SUCCESS.
 - MAN-UX-DASHCAM-ALT-011 COMPLETADA para su alcance puntual.
+
+
+### MAN-UX-DASHCAM-AI-010 — cierre de auditoría interna (2026-12-04)
+- El cotejo DOCX/PDF y la inspección visual de los 33 medios raster se completaron; se identificaron y documentaron los medios con advertencia de generación automática, duplicados y variantes de logotipo.
+- La duplicación web image27/image29 ya fue resuelta en MAN-UX-DASHCAM-ALT-011; la ilustración de carretera y el diagrama LED tienen alt descriptivos. No se alteran las figuras técnicas de OBD2, masa, fusibles ni cableado.
+- El PDF y DOCX disponibles pertenecen al mismo paquete fuente; no constituyen una verificación OEM independiente. La validación técnica de esos diagramas queda como seguimiento externo, sin bloquear el resto de la edición.

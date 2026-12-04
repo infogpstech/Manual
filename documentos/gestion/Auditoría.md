@@ -5781,3 +5781,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-DASHCAM-ALT-011 — cierre revalidado (2026-12-04)
 - La referencia duplicada de carretera está retirada; la única figura restante tiene alt descriptivo. El diagrama LED identifica la unidad JC371 y los tres colores; OCR ajeno retirado.
 - QA run `47374643241`: M12 responsive 390/768/1366 PASS; suite 84/84, navegación 156/156; axe 0 violaciones/0 fatales con una comprobación incompleta de contraste en tabla móvil; Pages SUCCESS.
+
+
+### MAN-UX-DASHCAM-AI-010 — cierre de auditoría interna (2026-12-04)
+- DOCX/PDF y 33 medios raster revisados; los duplicados y advertencias de generación automática están mapeados.
+- image27/image29 conserva una sola referencia web tras MAN-UX-DASHCAM-ALT-011; alt de carretera y LED corregidos. Figuras técnicas sin cambios.
+- Validación OEM independiente no disponible en el paquete fuente; se mantiene como seguimiento externo. Auditoría interna completada.

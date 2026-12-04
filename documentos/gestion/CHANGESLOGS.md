@@ -2270,3 +2270,6 @@
 
 
 | 2026-12-04 | modulos/modulo12.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Plan_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-011 | Cierre revalidado: duplicado de carretera eliminado, OCR ajeno retirado, alt de carretera/LED corregidos; M12 responsive PASS, axe sin violaciones, Pages SUCCESS. |
+
+
+| 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Cierre de auditoría interna DOCX/PDF y 33 medios raster; duplicado de carretera ya resuelto y alt de carretera/LED corregidos; validación OEM independiente queda como seguimiento externo. |
