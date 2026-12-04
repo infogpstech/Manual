@@ -2338,3 +2338,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-078 | Se amplía QA para validar en Chromium los 12 enlaces «Volver al Índice Principal» y las tres anclas de M1; cifra histórica de 16 enlaces no coincide con HEAD. QA pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-SEM-077.md, documentos/gestion/Plan_implementacion_UX023.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-077 | Jerarquía estática verificada M2/M3/M4/M5/M7/M8; QA navegación 161/161, responsive 84/84, axe 0 violaciones; queda lector de pantalla manual. |

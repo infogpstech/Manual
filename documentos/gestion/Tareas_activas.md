@@ -396,18 +396,13 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-SEM-077 — normalización semántica de headings
-- **Estado:** implementación estática y Code Review favorables (MAN-120/MAN-121); prueba real de lector de pantalla/navegador pendiente en UX013.
-- Normalizar jerarquía h1/h2/h3/h4 en M2/M3/M4/M5/M7/M8 sin modificar textos técnicos.
-- M2: convertir siete h3 de secciones principales a h2.
-- M3: convertir encabezados de secciones principales a h2; mantener «Formulario de Tracklink» como h3 subordinado; separar descripciones y subtítulos que hoy están dentro de siete encabezados.
-- M4: convertir tres h3 principales a h2.
-- M5: convertir siete h4 de herramientas/materiales a h2.
-- M7: convertir h3 principales a h2, h4 numerados a h3 y h5 subordinados a h4.
-- M8: convertir «Tabla de Fallas Comunes» de h4 a h2.
-- Actualizar el selector de sub-TOC de M3 para incluir h2 y conservar los IDs/data-toc-label existentes.
-- No modificar textos técnicos, numeración, IDs, data-toc-label, clases, estructura de acordeones ni estilos CSS.
-- Respaldos exactos por blob SHA registrados en Plan_implementacion_UX023.md.
-- Pruebas: conteo de encabezados, jerarquía por módulo, IDs y data-toc-label preservados, 10 subenlaces M3 conservados, sintaxis JS y parser HTML5; navegador/lector de pantalla real pendiente.
+- **Estado:** estructura estática verificada y QA automatizado de navegador completado; pendiente únicamente evaluación manual con lector de pantalla.
+- M2/M3/M4/M5/M7/M8: conteo actual confirma un h1 por módulo, encabezados no vacíos, IDs de heading únicos y ninguna omisión de nivel en la secuencia.
+- M3 conserva «Formulario de Tracklink» como h3 subordinado; el sub-TOC conserva 12 enlaces con IDs únicos, orden y etiquetas fuente (no 10).
+- M5 no conserva headings h4 de herramientas/materiales; M7 no tiene h5 y mantiene h4 subordinados; M8 no contiene actualmente un heading «Tabla de Fallas Comunes» ni h4 pendiente de conversión.
+- QA run `47397117165`: navegación/teclado 161/161 PASS, responsive 84/84 PASS, axe 0 violaciones y 0 hallazgos críticos/serios. M2/M7/M8/M10/M12 mantienen incomplete que requieren revisión específica; M3/M4/M5/M6 no presentan incomplete.
+- No se modifican textos técnicos, numeración, IDs, data-toc-label, clases, estructura de acordeones ni CSS.
+- Respaldo y detalle en `Plan_implementacion_UX023.md`; la prueba manual de lector de pantalla permanece en Beta.
 
 ### MAN-UX-NAV-078 — destino canónico de «Volver al Índice»
 - **Estado:** destino corregido estáticamente; harness ampliado para validar los 12 módulos en Chromium. QA pendiente.

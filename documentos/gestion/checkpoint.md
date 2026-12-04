@@ -1343,3 +1343,11 @@
 - HEAD M1–M12: 12 enlaces «Volver al Índice Principal» con `../index.html` sin fragmento; M1 conserva tres anclas `#inicio-modulo`.
 - El conteo de 16 enlaces registrado anteriormente quedó obsoleto frente al HTML actual.
 - Harness ampliado para probar los 12 retornos reales en Chromium; CSS sin cambios y no se crea selector/ID ficticio.
+
+
+## MAN-CP-MAN-UX-SEM-077 — verificación de headings (2026-12-04)
+- M2/M3/M4/M5/M7/M8: un h1 por módulo, headings no vacíos, IDs únicos y ninguna omisión de nivel en la secuencia.
+- M3 mantiene «Formulario de Tracklink» como h3; sub-TOC M3 12 enlaces con IDs/orden/etiquetas conservados.
+- M5 sin h4; M7 sin h5; M8 no contiene el heading «Tabla de Fallas Comunes» ni h4 pendiente.
+- QA `47397117165`: navegación 161/161 PASS; responsive 84/84 PASS; axe 0 violaciones y 0 críticos/serios; incomplete en M2/M7/M8/M10/M12; M3/M4/M5/M6 sin incomplete.
+- Pendiente solo lector de pantalla manual en Beta.

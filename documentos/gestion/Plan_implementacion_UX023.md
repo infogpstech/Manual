@@ -72,3 +72,20 @@ La jerarquía semántica no presenta saltos en los seis módulos; los textos té
 - Texto visible: comparación normalizada idéntica contra respaldos.
 - GitHub Pages build/deploy run 46722001446: success.
 - Resultado: favorable; no requiere cambios adicionales de código.
+
+
+## Verificación final de jerarquía (2026-12-04)
+
+| Módulo | Headings | h1 | h2 | h3 | h4 | h5 | Vacíos | IDs duplicados | Saltos |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| M2 | 18 | 1 | 2 | 10 | 5 | 0 | 0 | 0 | 0 |
+| M3 | 31 | 1 | 11 | 19 | 0 | 0 | 0 | 0 | 0 |
+| M4 | 28 | 1 | 10 | 14 | 3 | 0 | 0 | 0 | 0 |
+| M5 | 19 | 1 | 8 | 10 | 0 | 0 | 0 | 0 | 0 |
+| M7 | 21 | 1 | 4 | 9 | 7 | 0 | 0 | 0 | 0 |
+| M8 | 17 | 1 | 2 | 14 | 0 | 0 | 0 | 0 | 0 |
+
+- M3 conserva «Formulario de Tracklink» en h3; sub-TOC M3 12 enlaces únicos y ordenados.
+- El HTML vigente no tiene h4 «Tabla de Fallas Comunes» en M8; no hay conversión pendiente.
+- QA run `47397117165`: navegación 161/161 PASS, responsive 84/84 PASS, axe 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12. M3/M4/M5/M6 sin incomplete.
+- Estado: revisión automatizada completada; lector de pantalla manual pendiente.
