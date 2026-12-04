@@ -1194,3 +1194,21 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Comparación contra respaldo exacto y revisión estática PASS; solo M12 cambia (+4/-4).
 - QA run `47355223257` SUCCESS: 84 ejecuciones/0 incidencias; M12 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores JS. Navegación SUCCESS; axe 0 violaciones (M12 móvil conserva 1 incomplete no concluyente de contraste en celdas parcialmente cubiertas); Pages `47355222269` SUCCESS.
 - Las advertencias automáticas en alt del DOCX no prueban por sí solas que el medio sea generado por IA; se requiere revisión visual/procedencia y validación técnica independiente.
+
+
+
+## MAN-UX-DASHCAM-PII-012 — proteger datos de muestra en formulario M12
+- **Fase:** privacidad y publicación de medios.
+- **Estado:** bloqueada por confirmación de procedencia de datos o autorización de anonimización.
+- M12 línea 115 publica `dashcam_82ecc4246868fd65.webp`, derivado de Parte Dashcam image31.png. La imagen muestra datos legibles de identidad/contacto, orden, vehículo, motor/chasis y números de serie/IMEI. No se reproducen los valores en el registro.
+- Aunque parece un ejemplo, no se ha confirmado que todos los datos sean ficticios. Antes de mantener o redistribuir el original se requiere confirmación del responsable o autorización para anonimizarlo.
+- No se edita el asset ni se elimina la referencia sin esa decisión. El texto de registro puede permanecer; la figura no debe considerarse aprobada por el solo hecho de estar en el DOCX.
+- Además, M12 línea 117 usa un logotipo Tracklink con alt incorrecto (copiado del párrafo final); image33 es una variante no referenciada. Revisar versión oficial y corregir alt sin duplicar.
+- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
+
+
+
+### MAN-UX-DASHCAM-PII-012 — bloqueo de privacidad
+- M12 publica un formulario de orden con datos de identidad/contacto, vehículo y números de serie/IMEI legibles. No se transcriben. No hay confirmación de que sean ficticios.
+- Requiere confirmación del responsable o autorización para anonimizar antes de mantener/redistribuir el original. No se modifica el asset sin esa decisión.
+- El logotipo Tracklink de M12 tiene alt incorrecto; image33 es una variante no referenciada. Pendiente verificar la versión oficial.

@@ -2172,3 +2172,6 @@
 
 
 | 2026-12-04 | modulos/modulo12.html, documentos/gestion/Auditoria_MAN-UX-DASHCAM-ALT-011.md, documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-ALT-011 | M12: se retira duplicado exacto, se corrigen dos alt y se elimina OCR ajeno al párrafo fuente. QA 84/84 PASS, Pages PASS. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-GLOBAL-IMG-009.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md, documentos/gestion/Auditoría.md | MAN-UX-DASHCAM-PII-012 | Se detecta formulario M12 con datos identificables legibles y se bloquea su redistribución hasta confirmar ficción o autorizar anonimización. También se registra alt incorrecto del logotipo. |

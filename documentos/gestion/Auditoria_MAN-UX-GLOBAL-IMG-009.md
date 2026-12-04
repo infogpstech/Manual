@@ -46,3 +46,20 @@
 - Comparación contra respaldo exacto y revisión estática PASS; solo M12 cambia (+4/-4).
 - QA run `47355223257` SUCCESS: 84 ejecuciones/0 incidencias; M12 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores JS. Navegación SUCCESS; axe 0 violaciones (M12 móvil conserva 1 incomplete no concluyente de contraste en celdas parcialmente cubiertas); Pages `47355222269` SUCCESS.
 - Las advertencias automáticas en alt del DOCX no prueban por sí solas que el medio sea generado por IA; se requiere revisión visual/procedencia y validación técnica independiente.
+
+
+
+## Hallazgo de privacidad — M12 image31 / formulario de orden de trabajo
+- Fuente: `Dashcam_JC371_Manual_v2.docx_media/image31.png`, 1281×901, SHA-256 `82ecc4246868fd65728414447c34c2d7033266aa78607917bad291020941d088`.
+- Referencia actual: `modulos/modulo12.html` línea 115, asset `assets/images/dashcam_82ecc4246868fd65.webp`.
+- La inspección visual muestra un formulario de orden de trabajo con nombre, número de identidad, teléfonos, dirección, número de orden, datos de vehículo (marca/modelo/año/placa), motor/chasis y números de serie/IMEI legibles. No se transcriben esos valores en este registro.
+- El documento parece usar datos de ejemplo, pero no hay confirmación de que todos sean ficticios. El screenshot de producción del QA confirma que el recurso se muestra en M12.
+- **Decisión provisional:** no redistribuir ni volver a publicar el original fuera del estado actual; no modificar ni redaccionar el archivo sin autorización/criterio del responsable. Se requiere confirmar que todos los datos son ficticios o autorizar una versión anonimizada. El alt debe describir el formulario, nunca sus valores.
+- M12 image32.png (270×35, SHA `f13fc07518582860`) se publica como `dashcam_f13fc07518582860.webp` en línea 117, pero su alt actual copia texto de «Consideraciones finales»; el medio es un logotipo Tracklink. Corrección de alt pendiente.
+- image33.png (270×35, SHA `47535d446e3e004a`) es otra variante del logotipo y no tiene referencia HTML. No agregar ni sustituir sin confirmar versión oficial.
+- image1.png (40×40) y `hdphoto1.wdp` no aparecen en el mapa de referencias publicado; revisar pertinencia antes de crear usos.
+
+## Resumen de inventario Dashcam
+- Paquete DOCX: 33 medios (32 raster + 1 WDP); 31 referencias resueltas en el mapa de contexto. Hay dos pares de duplicados exactos: image26/image28 y image27/image29.
+- M12 actual: 28 referencias a 28 assets únicos tras la corrección MAN-UX-DASHCAM-ALT-011; todas las rutas existen.
+- QA run `47355223257` SUCCESS: 84 ejecuciones, 0 incidencias; M12 a 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores JS.

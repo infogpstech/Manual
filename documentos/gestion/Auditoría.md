@@ -5696,3 +5696,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Comparación contra respaldo exacto y revisión estática PASS; solo M12 cambia (+4/-4).
 - QA run `47355223257` SUCCESS: 84 ejecuciones/0 incidencias; M12 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores JS. Navegación SUCCESS; axe 0 violaciones (M12 móvil conserva 1 incomplete no concluyente de contraste en celdas parcialmente cubiertas); Pages `47355222269` SUCCESS.
 - Las advertencias automáticas en alt del DOCX no prueban por sí solas que el medio sea generado por IA; se requiere revisión visual/procedencia y validación técnica independiente.
+
+
+
+### MAN-UX-DASHCAM-PII-012 — bloqueo de privacidad
+- M12 publica un formulario de orden con datos de identidad/contacto, vehículo y números de serie/IMEI legibles. No se transcriben. No hay confirmación de que sean ficticios.
+- Requiere confirmación del responsable o autorización para anonimizar antes de mantener/redistribuir el original. No se modifica el asset sin esa decisión.
+- El logotipo Tracklink de M12 tiene alt incorrecto; image33 es una variante no referenciada. Pendiente verificar la versión oficial.

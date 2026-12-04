@@ -981,3 +981,12 @@
 - QA `47355223257` SUCCESS: responsive 84/84, 0 incidencias; M12 390/768/1366 HTTP 200, 28 imágenes, 0 rotas/alt ausentes, sin overflow ni errores JS. Navegación SUCCESS; axe 0 violaciones/0 críticos-serios. M12 móvil mantiene un incomplete no concluyente de contraste en celdas parcialmente cubiertas; desktop 0 incomplete.
 - Pages `47355222269` SUCCESS.
 - MAN-UX-DASHCAM-ALT-011 cerrada para este bloque. Próximo: completar cotejo visual individual de los demás medios M12 y resolver pendiente de privacidad del formulario ST-907/M11.
+
+
+
+## MAN-CP-MAN-UX-DASHCAM-PII-012 — bloqueo de privacidad M12 (2026-12-04)
+- HEAD auditado: `ce853b2d74f060c9666441eb83333c5cb635a404`; M12 referencia `assets/images/dashcam_82ecc4246868fd65.webp` en línea 115.
+- La figura muestra campos y valores legibles de identidad/contacto, orden, vehículo y series/IMEI. Se evita transcribirlos. No hay confirmación de que todos sean ficticios.
+- Pendiente: confirmar que los datos son ficticios o autorizar anonimización. No editar ni redistribuir el original sin esa decisión.
+- M12 image32 es logotipo Tracklink con alt incorrecto; image33 es variante no referenciada. Pendiente cotejo de identidad visual/alt.
+- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; sin cambios productivos.
