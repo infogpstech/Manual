@@ -30,3 +30,10 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Respaldo exacto de cada archivo antes de modificarlo.
 - Code Review favorable, comparación contra respaldo y QA HTML/CSS/JS, responsive, navegación, axe y Pages.
 - Checkpoint y changelog actualizados. No cerrar tareas con QA pendiente.
+
+
+## Registro de ejecución — lote 1 (2026-12-04)
+- Alcance ejecutado: ampliación conceptual de M1, apartado 1.2, después de cotejar la extracción Word/PDF y la cobertura existente en M3/M4/M5/M7.
+- Se priorizó explicar el funcionamiento integrado del sistema eléctrico y la función/ubicación orientativa de sus componentes; los procedimientos de medición, selección, conexión e intervención permanecen en sus módulos.
+- Respaldo exacto previo creado para M1: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`.
+- Aceptación pendiente: revisar diff frente al respaldo, validar HTML, ejecutar QA CI y Code Review; no cerrar el lote hasta disponer de resultados.

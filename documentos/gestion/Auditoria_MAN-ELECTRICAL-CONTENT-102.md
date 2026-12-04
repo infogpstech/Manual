@@ -9,3 +9,15 @@
 - Riesgos: duplicar explicaciones ya incorporadas; convertir datos de un vehículo/modelo en regla universal; alterar la recomendación de no desconectar batería; introducir instrucciones de corte que contradigan normas o procedimientos vigentes.
 - Respaldo de auditoría: blobs consultados en HEAD para M4 `5a2b3d2fa29c34984ec0b43575afa1af66d344c5`, M5 `b97bd50176a3beedd4f809930229bf61559afde8`, M7 `c0c428d6b84a62a577a96f27d9e8724edb2183a4`; no se modifican en esta fase.
 - Resultado: autorizar migración por lotes, primero fundamentos eléctricos faltantes y después procedimientos documentados; cotejo humano obligatorio, sin inserción automática basada en similitud.
+
+
+## Lote 1 — Fundamentos de electrónica vehicular en M1 (2026-12-04)
+
+- **Fuente de referencia:** artefacto `fuentes-texto-trazabilidad`, workflow run `47132772301`, artifact ID `15739955147`; extracción revisada en `Manual Borrador_parte I.docx.txt`, `Manual Borrador.pdf.txt`, `Manual Borrador_parte VII.docx.txt` y `word_html_parity.tsv`.
+- **Paridad fuente→manual:** Parte I, bloque 109 (fundamentos de electricidad) y bloque 111 (batería/caja de fusibles/arranque) aparecen ya resumidos en M1. No se vuelven a copiar. Los apartados de voltaje, batería y relé de la Parte I están representados parcialmente en M4/M3; el multímetro se desarrolla en M5. Parte VII incluye el diagnóstico del sistema de carga/alternador y batería; se toma solo la explicación conceptual básica para M1, reservando las pruebas diagnósticas para su módulo correspondiente.
+- **Baseline M1:** blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`; respaldo exacto: `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`.
+- **Brecha:** M1 1.2 explicaba magnitudes y señales de forma muy breve, pero no describía el recorrido general de energía, almacenamiento, sistema de carga, distribución/protección, relés, retorno a masa ni ubicaciones orientativas de componentes.
+- **Implementación:** se amplía únicamente `modulos/modulo1.html`, dentro de 1.2, con los apartados 1.2.3–1.2.10: funcionamiento general, batería, alternador/sistema de carga, fusileras/fusibles, relés, masa, BAT+/ACC/IGN y tabla de ubicaciones orientativas.
+- **Control de duplicidad:** no se replica la selección de relés ni el cálculo de 12/24 V y baterías en serie/paralelo de M4; no se repiten el uso del multímetro de M5 ni los procedimientos de señales/cortes de M7. Se añaden referencias cruzadas a esos módulos.
+- **Cautelas editoriales:** se evita presentar ubicaciones como universales; no se añaden colores ni pines; se conserva la prioridad de diagramas OEM y procedimientos vigentes. No se modifica la recomendación existente sobre batería.
+- **Estado QA:** implementación preparada; validación HTML5, responsive, navegación, axe, comparación contra respaldo y Code Review pendientes de ejecución.

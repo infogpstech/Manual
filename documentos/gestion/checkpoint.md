@@ -1653,3 +1653,13 @@
 - Auditoría inicial: M4 ya resume sistemas 12/24 V, batería en serie/paralelo y selección de relé; M5 documenta multímetro; M7 documenta relé de ignición y compatibilidad. La paridad completa de procedimientos de combustible/ignición/Smart Key sigue sin demostrar.
 - Se crea MAN-ELECTRICAL-CONTENT-102 y se prioriza por encima de la revisión editorial integral. Mockups por módulo y auditoría final quedan posteriores a la migración.
 - Siguiente: validar hashes de fuentes contra HEAD y comenzar el primer lote de fundamentos eléctricos, respaldando el HTML antes de modificarlo.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — lote 1 M1 (2026-12-04)
+- HEAD de inicio: `392b7078fdaaa3c8c6c9681b112fdf872bca91af`; rama `redesign/manual-ux-2026-11-30`; base `main` protegida y fuera del alcance.
+- Se descargó e inspeccionó el artefacto `fuentes-texto-trazabilidad` ID `15739955147` del run `47132772301`; se consultaron los textos de Parte I y Parte VII y la matriz `word_html_parity.tsv`.
+- Se corrigió el foco de ejecución: el primer lote es la expansión conceptual de electrónica vehicular en M1, apartado 1.2, no la migración de procedimientos de corte.
+- M1 amplía 1.2.3–1.2.10: recorrido eléctrico, batería, alternador/carga, distribución y fusileras, fusibles, relés, masa, BAT+/ACC/IGN y ubicaciones orientativas.
+- Se evitó repetir M4 (12/24 V, baterías y relés), M5 (multímetro) y M7 (identificación de señales/cortes); el detalle de diagnóstico del alternador permanece para el módulo correspondiente.
+- Respaldo exacto M1: blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`, guardado en `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`.
+- **Estado:** implementación registrada; QA, Code Review y comparación final pendientes. Siguiente: ejecutar CI y corregir hallazgos sin ampliar el alcance.

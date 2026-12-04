@@ -61,7 +61,7 @@ Fecha: 2026-12-04.
 
 ## MAN-ELECTRICAL-CONTENT-102 — migración prioritaria de electrónica vehicular y procedimientos
 - **Fase:** migración documental prioritaria, antes de la auditoría editorial final.
-- **Estado:** auditoría inicial y plan registrados; implementación por lotes iniciada en la siguiente fase.
+- **Estado:** EN EJECUCIÓN; lote 1 de fundamentos conceptuales implementado en M1, QA pendiente.
 - **Requisitos iniciales:** ampliar fundamentos de corriente continua, voltajes habituales, batería, fusileras, fusibles, relés, alimentación, masa, ignición y componentes relevantes; explicar función y ubicación habitual. Migrar contenido faltante de PDF/DOCX, especialmente identificación de líneas y tipos de corte documentados.
 - **Requisitos derivados:** cotejo por párrafo/figura; no duplicar contenido; preservar diagramas y orden de fuente; no universalizar colores/pines/ubicaciones; mantener procedimientos vigentes y recomendación de no desconectar batería; respetar compatibilidad y validación OEM.
 - **Auditoría:** Parte I incluye fundamentos eléctricos y lista procedimientos de apagado; M4 cubre parcialmente 12/24 V, batería y relé; M5 cubre multímetro; M7 cubre relé de corte de ignición y advertencias de compatibilidad. Paridad total aún no demostrada.

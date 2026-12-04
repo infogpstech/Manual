@@ -2440,3 +2440,9 @@
 - Archivos nuevos: `documentos/gestion/Auditoria_MAN-ELECTRICAL-CONTENT-102.md`, `documentos/gestion/Plan_MAN-ELECTRICAL-CONTENT-102.md`.
 - Registro: `documentos/gestion/Tareas_activas_33.md`; checkpoint: `documentos/gestion/checkpoint.md`.
 - Se recuperó la extracción de fuentes Word/PDF y se identificaron brechas de paridad para fundamentos eléctricos y procedimientos de corte. Sin cambios productivos en este commit.
+
+
+## 2026-12-04 — MAN-ELECTRICAL-CONTENT-102 (lote 1: fundamentos M1)
+- Archivos: `modulos/modulo1.html`, `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`, auditoría, plan, tareas activas, Auditoría.md y checkpoint.md.
+- Se amplía el apartado 1.2 con el funcionamiento del sistema eléctrico, batería, alternador/sistema de carga, fusileras/fusibles, relés, masa, señales BAT+/ACC/IGN y tabla de ubicaciones orientativas. Se conservan procedimientos y explicaciones detalladas en M3/M4/M5/M7 para evitar duplicaciones.
+- QA HTML5, responsive, navegación, axe y Code Review pendientes; el lote no se declara cerrado.

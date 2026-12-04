@@ -6072,3 +6072,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Run base `47438358708`: 136 ejecuciones, 0 fallos y 0 pageErrors; un mensaje `compute-pressure` en M7/768.
 - El harness almacena solo texto de console y no conserva ubicación; el caso M5 no captura eventos console. No se atribuye el mensaje a un frame externo hasta obtener URL/origen.
 - Cambio autorizado: guardar tipo, texto, URL, línea y columna sin filtrar mensajes ni cambiar criterios de fallo. Sin cambios productivos.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 1, fundamentos M1 (2026-12-04)
+- Se cotejaron los bloques de presaberes de Parte I con M1 y las secciones de batería/relé ya presentes en M3/M4, además de la herramienta de medición de M5 y los procedimientos de M7.
+- Se detectó que M1 resumía voltaje/corriente/resistencia y señales, pero no explicaba el funcionamiento integrado del sistema eléctrico ni la función y ubicación orientativa de sus componentes.
+- Se amplía M1 1.2 con conceptos básicos de circuito, batería, alternador/sistema de carga, fusileras/fusibles, relés, masa y líneas BAT+/ACC/IGN. Se conserva el detalle operativo en sus módulos respectivos y se evita duplicarlo.
+- Respaldo exacto de M1: blob previo `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`, archivo `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`. QA y Code Review pendientes.
