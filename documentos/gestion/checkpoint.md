@@ -1130,3 +1130,9 @@
 - Inventario M1–M10: 21 cuadros `.warning-box`, 17 advertencias y 4 notas importantes.
 - Dos cuadros de M4 sin icono (batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina); añadir `warning_icon1.png` en ambos.
 - Respaldo M4 blob `51a23c246381778f6809b887f563bc4ca528f403`; implementación pendiente.
+
+
+## MAN-CP-MAN-UX-WARN-CLASS-002 — implementación (QA pendiente)
+- M4: dos cuadros de riesgo ahora incluyen `warning_icon1.png` (batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina).
+- Sin cambios de texto, procedimientos, CSS ni otros módulos. M4 respaldado en `documentos/gestion/respaldo/2026-12-04_MAN-UX-WARN-CLASS-002/modulos__modulo4.html`.
+- Conteo esperado M1–M10: 21 cuadros, 17 advertencias y 4 notas. Comparación/Code Review/QA pendientes.

@@ -10,3 +10,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 5. Comparar contra respaldo y realizar Code Review.
 6. Ejecutar QA responsive, navegación/teclado, axe y Pages.
 7. Registrar resultados y cerrar la tarea.
+
+
+## Implementación
+- Completada: se insertó `warning_icon1.png` en los dos cuadros de M4 identificados.
+- No se modificaron textos, procedimientos, CSS ni otros módulos.
+- Comparación/Code Review y QA responsive, navegación, axe y Pages pendientes.

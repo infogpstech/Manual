@@ -29,3 +29,10 @@ Añadir únicamente el icono `warning_icon1.png` a los dos cuadros sin icono de 
 - Respaldo exacto: `documentos/gestion/respaldo/2026-12-04_MAN-UX-WARN-CLASS-002/modulos__modulo4.html`.
 - Después del cambio: 21/21 cuadros con icono; 17 warning_icon1 y 4 warning_icon.
 - Diff de producción limitado a dos inserciones de img; comparación inversa, Code Review, responsive, navegación, axe y Pages.
+
+
+## Implementación (2026-12-04)
+- Se añadió `warning_icon1.png` a los dos cuadros de riesgo M4 que carecían de icono: batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina.
+- No se modificó texto, título, estructura interna, CSS ni otros módulos.
+- Resultado estático esperado: 21/21 cuadros con icono; 17 warning_icon1 y 4 warning_icon.
+- Comparación, Code Review y QA pendientes.

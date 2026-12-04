@@ -590,7 +590,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-WARN-CLASS-002 — revisión global de notas importantes frente a advertencias
 - **Fase:** auditoría de clasificación semántica y riesgo.
-- **Estado:** clasificación completada; auditoría ampliada detecta dos cuadros de riesgo sin icono en M4; implementación puntual pendiente.
+- **Estado:** implementación puntual completada; comparación, Code Review y QA pendientes.
 - **Requisito:** `warning_icon.png` identifica «Nota importante» (observación relevante); `warning_icon1.png` identifica «Precaución/Advertencia/Peligro» cuando ignorarla pueda causar una falla, daño al vehículo, riesgo de seguridad o consecuencia operativa significativa.
 - **Alcance:** revisar cada nota de M1–M10 y clasificarla por consecuencia técnica, no solo por su título actual. Corregir etiqueta/icono cuando la semántica no coincida; conservar las observaciones que no constituyan advertencia.
 - **Criterios:** inventario completo con justificación breve de riesgo, 100% de notas clasificadas, referencias de icono correctas, texto técnico preservado salvo aprobación, revisión estática y QA visual. No asumir que la tarea previa MAN-UX-WARN-ICONS-001 cubrió notas fuera de sus 12 bloques.
@@ -999,3 +999,9 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 - **Auditoría/plan:** `Auditoria_MAN-UX-WARN-CLASS-002.md`, `Plan_MAN-UX-WARN-CLASS-002.md`.
 - **Respaldo M4:** `documentos/gestion/respaldo/2026-12-04_MAN-UX-WARN-CLASS-002/modulos__modulo4.html`, blob `51a23c246381778f6809b887f563bc4ca528f403`.
+
+
+### Resultado de implementación MAN-UX-WARN-CLASS-002 (2026-12-04)
+- M4: se insertó `warning_icon1.png` en los cuadros «Precaución con la batería y los sistemas de seguridad» y «Advertencia técnica».
+- No se alteraron textos ni procedimientos; solo dos inserciones de icono.
+- Conteo esperado M1–M10: 21 cuadros con icono, 17 warning_icon1 y 4 warning_icon.

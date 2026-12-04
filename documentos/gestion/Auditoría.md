@@ -5719,3 +5719,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se revisaron 21 cuadros `.warning-box` de M1–M10. Clasificación: 17 advertencias y 4 notas importantes.
 - Se detectan dos cuadros de M4 sin icono: batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina. Ambos requieren `warning_icon1.png`.
 - No se modifican textos ni procedimientos. Respaldo M4 blob `51a23c246381778f6809b887f563bc4ca528f403`.
+
+
+### MAN-UX-WARN-CLASS-002 — implementación (2026-12-04)
+- M4 incorpora `warning_icon1.png` en sus dos cuadros de riesgo que carecían de icono.
+- Sin cambios de texto, procedimientos, CSS ni otros módulos. QA pendiente.
