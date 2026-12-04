@@ -1084,3 +1084,11 @@
 - El QA responsive inicial mostró el diagrama a 86 px de ancho en móvil porque era hijo flex del cuadro de advertencia.
 - Se movió la figura fuera de `.warning-box`, inmediatamente después del cuadro, para permitir el ancho disponible.
 - Se conservan src, alt, pie, bytes del asset, texto y tabla. Nuevo QA pendiente.
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-015 — cierre QA (2026-12-04)
+- Commit funcional probado: `393cb63abb7764c46e5a189eb15d975487581986`.
+- M12: cinco atributos alt corregidos; rutas y bytes de los assets conservados; image30 sin cambios.
+- QA run `47365406208`: responsive 84/84 PASS; navegación/teclado 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales; estado REVIEW por 7 incomplete (M2, M7, M8, M10 y M12).
+- Pages build/deploy SUCCESS. Code Review favorable.
+- MAN-UX-DASHCAM-ALT-015 cerrada para implementación/QA automatizado; lector de pantalla manual pendiente en Beta.

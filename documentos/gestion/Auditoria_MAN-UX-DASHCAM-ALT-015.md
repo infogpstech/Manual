@@ -31,3 +31,11 @@ Actualizar únicamente los atributos `alt` de las cinco figuras señaladas, con 
 - Se actualizaron exclusivamente los alt de image9, image13, image14, image15 e image23 con descripciones visuales breves.
 - image30 se conserva sin cambios; no se modificaron assets, src, texto técnico, estructura ni estilos.
 - Comparación, Code Review y QA pendientes.
+
+
+## Code Review y QA (2026-12-04)
+- Code Review favorable: el diff de producción en `modulos/modulo12.html` se limita a cinco atributos `alt`; no cambia rutas, assets, textos técnicos, estructura ni estilos.
+- QA run `47365406208`: responsive 84/84 PASS, 0 fallos; navegación/teclado 156/156 PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales.
+- Estado axe REVIEW por 7 escaneos incomplete: M2 (390/1366, color-contrast), M7 (390/1366, frame-tested), M8 (390, color-contrast), M10 (390, color-contrast) y M12 (390, color-contrast). Son comprobaciones manuales no concluyentes, no violaciones confirmadas.
+- GitHub Pages build/deploy SUCCESS para el commit funcional.
+- MAN-UX-DASHCAM-ALT-015 queda completada para implementación y QA automatizado; prueba manual con lector de pantalla se mantiene para Beta.

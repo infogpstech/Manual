@@ -48,7 +48,10 @@ Fecha: 2026-12-04.
 
 ## MAN-UX-DASHCAM-ALT-015 — normalizar alt de figuras M12
 - **Fase:** accesibilidad editorial.
-- **Estado:** implementación completada; comparación, Code Review y QA pendientes.
+- **Estado:** COMPLETADA para implementación, Code Review y QA automatizado; prueba manual con lector de pantalla pendiente en Beta.
 - **Alcance:** corregir exclusivamente los alt de image9, image13, image14, image15 e image23; image30 ya tiene una descripción adecuada y no se modifica.
 - **Criterio:** descripciones visuales breves, específicas y sin duplicar el texto técnico contiguo.
+- **Resultado:** diff de M12 limitado a cinco atributos alt; assets y rutas preservados.
+- **QA:** run `47365406208` SUCCESS; responsive 84/84, navegación 156/156, axe 26 escaneos/0 violaciones/0 fatales; REVIEW por 7 incomplete en M2/M7/M8/M10/M12. Pages build/deploy SUCCESS.
+- **Code Review:** favorable. Prueba manual con lector de pantalla pendiente en Beta.
 - **Auditoría:** `Auditoria_MAN-UX-DASHCAM-ALT-015.md`; **Plan:** `Plan_MAN-UX-DASHCAM-ALT-015.md`.
