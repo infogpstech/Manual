@@ -305,3 +305,8 @@
 - Se amplía harness para medir M2 captions y M8/M10/M12 tables, registrar ratio y posible cobertura del centro. Sin cambios productivos.
 - Auditoría/plan: `Auditoria_MAN-UX-A11Y-100.md`, `Plan_MAN-UX-A11Y-100.md`.
 - Estado: implementación de pruebas; CI pendiente.
+
+
+### MAN-UX-A11Y-100 — Code Review de conteos (2026-12-04)
+- Se detectó que M12 tiene 119 celdas en la tabla de contraste; el conteo fijo 10 corresponde solo a M10. Se limita la aserción de conteo exacto a M8 (44) y M10 (10); M12 conserva la comprobación de ratio y cobertura sin un conteo fijo incorrecto.
+- Corrección exclusiva del harness; reejecutar suite antes de aceptar resultados.

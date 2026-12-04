@@ -47,8 +47,10 @@ const scans=[],fatal=[];
       if(low.length)fatal.push('M2/'+width+': leyenda con contraste bajo o centro cubierto '+JSON.stringify(low));
      }
      if(target.name==='M8'||target.name==='M10'||target.name==='M12'){
-      const expected=target.name==='M8'?44:10;
-      if(tableContrastChecks.length!==expected)fatal.push(target.name+'/'+width+': celdas de tabla esperadas '+expected+', encontradas '+tableContrastChecks.length);
+      if(target.name==='M8'||target.name==='M10'){
+       const expected=target.name==='M8'?44:10;
+       if(tableContrastChecks.length!==expected)fatal.push(target.name+'/'+width+': celdas de tabla esperadas '+expected+', encontradas '+tableContrastChecks.length);
+      }
       const low=tableContrastChecks.filter(c=>c.ratio<4.5);
       const uncertain=tableContrastChecks.filter(c=>c.centerCovered);
       if(low.length)fatal.push(target.name+'/'+width+': contraste de tabla inferior a 4.5:1 '+JSON.stringify(low));

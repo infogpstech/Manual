@@ -1610,3 +1610,8 @@
 - M2/M8/M10/M12: axe dejó `color-contrast` incomplete por fondos parcialmente oscurecidos. M8/M10/M12 tenían contraste computado mínimo 13.57:1 en reporte; M2 captions contraste teórico 14.82:1.
 - Se amplía `scripts/qa/accessibility-manual.cjs` para medir captions M2 y celdas M8/M10/M12, registrar ratio y detección de centro cubierto. Criterio 4.5:1. No se toca producción.
 - Pendiente ejecutar CI y revisar cada elemento; M7 frame-tested y lector de pantalla siguen manuales.
+
+
+## MAN-CP-MAN-UX-A11Y-100 — ajuste de aserción M12 (2026-12-04)
+- Code Review detectó conteo esperado incorrecto: M12 contiene 119 celdas, no 10. La aserción exacta se limita a M8/M10; M12 valida todas las celdas encontradas sin conteo rígido.
+- Solo se modifica el harness y los registros; producción intacta. Nueva ejecución CI requerida.
