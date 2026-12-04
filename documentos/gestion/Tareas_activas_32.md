@@ -32,3 +32,10 @@ Fecha: 2026-12-04.
 - Se añadirá QA Chromium de conteo, unicidad, etiquetas, destinos, hash y apertura del panel en móvil/tablet. No se modifica producción.
 - Respaldo exacto script: blob `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`.
 - Auditoría: `Auditoria_MAN-UX-NAV-092B.md`; plan: `Plan_MAN-UX-NAV-092B.md`.
+
+
+### MAN-UX-NAV-092B — resultado parcial de QA (2026-12-04)
+- Commit de test: `ceea1df5bc01ba70e0c716aad81701f73d2db155`.
+- Chromium navegación/teclado PASS 156/156 (run 47338830681).
+- 12/12 enlaces de sub-TOC M3 generados y cotejados con headings fuente; IDs únicos y etiquetas/orden correctos. Primer enlace probado en móvil y último en tablet: hash, heading visible y panel abierto PASS.
+- axe-core job SUCCESS. Responsive del mismo run todavía en ejecución; tarea permanece abierta hasta revisar su resultado.

@@ -24,3 +24,11 @@
 ## Respaldo
 - Copia exacta del test almacenada como Git blob no referenciado: `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`.
 - No se versiona un archivo temporal de respaldo.
+
+
+## Resultado parcial de QA — run 47338830681
+- Code Review del diff: solo se agregan 20 líneas al test de navegación; sin cambios en producción ni en las suites existentes.
+- Chromium navegación/teclado: SUCCESS, 156/156 comprobaciones PASS.
+- Sub-TOC M3: 12/12 enlaces generados; 12 IDs únicos, orden y etiquetas coinciden con los headings fuente; el primer enlace en móvil y el último en tablet abren M3, conservan hash, muestran heading y expanden panel.
+- axe-core: job SUCCESS; reporte pendiente de inspección final, no se declara accesibilidad global.
+- Responsive job del mismo run continúa en ejecución al registrar este checkpoint. No cerrar aún hasta resultado final de workflow.

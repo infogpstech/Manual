@@ -826,3 +826,10 @@
 - Se limitará el cambio a `scripts/qa/navigation-manual.cjs`; no se modifica código de producción.
 - Respaldo exacto del script como blob no referenciado: `8ff8c3f3eafd662d2162b3fcf21dd7aea974f242`.
 - Auditoría `Auditoria_MAN-UX-NAV-092B.md`; plan `Plan_MAN-UX-NAV-092B.md`.
+
+
+## MAN-CP-MAN-UX-NAV-092B — QA runtime parcial (2026-12-04)
+- Commit de implementación de test: `ceea1df5bc01ba70e0c716aad81701f73d2db155`; rama `redesign/manual-ux-2026-11-30`.
+- Run 47338830681: navegación/teclado SUCCESS 156/156; sub-TOC M3 12/12 enlaces y destinos/labels correctos; primer enlace móvil y último tablet abren el panel y muestran el heading.
+- axe-core job SUCCESS; reporte pendiente de inspección.
+- Responsive job aún en ejecución. Mantener tarea abierta hasta conclusión del run y Pages.
