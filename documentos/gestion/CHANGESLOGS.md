@@ -2353,3 +2353,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Se aísla la navegación HTTP por preferencia de movimiento mediante query string distintivo; el comportamiento smooth ya estaba confirmado. Sin cambios de producción. Rerun pendiente. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Cierre: cuatro escenarios reduced-motion PASS; navegación 191/191, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales (REVIEW por incomplete en otros módulos), Pages build/deploy SUCCESS. Solo cambia el harness; producción intacta. |

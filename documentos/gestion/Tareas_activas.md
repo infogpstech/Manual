@@ -504,7 +504,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-093 — unificar desplazamiento y reduced-motion
-- **Estado:** segundo punto de entrada confirmado.
+- **Estado:** COMPLETADA.
 - Revisar `navigation.js:navigateToHash` y `main.js:openSection`; aplicar el mismo criterio para movimiento reducido y desplazamiento suave.
 - No duplicar lógica incompatible; validar hash inicial, TOC y llamada openSection con preferencia reduce y no-preference.
 - Resolver IDs de panel en la misma tarea ARIA o en una tarea atómica coordinada.
@@ -521,18 +521,18 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-A11Y-093 — unificar desplazamiento y reduced-motion
-- **Estado:** implementación iniciada tras MAN-CP-UX-AUD-096.
+- **Estado:** implementación de producción validada; cobertura runtime completada.
 - **Decisión:** conservar `openSection(id)` como función global de compatibilidad; no se localizaron llamadas internas, pero no se descartan consumidores externos.
 - **Alcance:** actualizar únicamente el argumento `behavior` de `scrollIntoView` en `main.js:openSection` y `navigation.js:navigateToHash`: `auto` con preferencia reduce y `smooth` en caso contrario.
 - **Respaldos:** main.js blob `6841e7e1c419323160f7952dd81b9f97ebf0c160`; navigation.js blob `f53bd7f9faaba5a1ca964a657293b986f7b61295`.
-- **Pruebas:** sintaxis JS, simulación de ambas preferencias y comparación de diff. Browser test real sigue pendiente.
+- **Pruebas:** sintaxis JS, simulación reduce/no-preference y QA Chromium runtime PASS 191/191; responsive 84/84 PASS; axe 26 escaneos, 0 violaciones/0 fatales. Pages SUCCESS.
 
 ### MAN-UX-A11Y-093 — resultado de implementación
-- Estado: implementación estática completada; validación de navegador pendiente.
+- Estado: COMPLETADA para implementación y QA automatizado.
 - Ambos puntos de entrada (navigation.js:navigateToHash y main.js:openSection) seleccionan auto con prefers-reduced-motion: reduce y smooth sin esa preferencia.
 - openSection se conserva como función global de compatibilidad.
 - Pruebas: ambos scripts compilan en V8; simulación reduce/no-preference pasa.
-- Pendiente: validar hash, TOC y desplazamiento en navegador autorizado; no declarar aceptación runtime.
+- Validación runtime: `navigateToHash` y `openSection` enviaron `auto` con reduce y `smooth` con no-preference. No se modificó producción.
 ### MAN-UX-NAV-092 — mejorar navegación interna de M3
 - Estado: auditoría completada; implementación iniciada tras MAN-CP-UX-AUD-098.
 - Asignar IDs estables y data-toc-label a los dos h3 y ocho h4 del panel M3, sin cambiar sus textos.
@@ -1244,3 +1244,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run `47429150097`: navegación 190/191 PASS. Los ajustes de aserciones anteriores pasan; la llamada no-preference a `navigateToHash` envía `smooth` y `matchMedia` confirma `false`.
 - El único fallo es la ausencia de Response al navegar dos veces a la misma URL. Se añade query string distinto por modo para aislar cada navegación HTTP; no se cambia producción.
 - Respaldo exacto previo: blob `35282b2de1513cbc410c02ba48a4e151d02b6924`. Rerun completo pendiente.
+
+
+### MAN-UX-A11Y-093 — cierre verificado (2026-12-04)
+- **Estado:** COMPLETADA.
+- Harness actualizado únicamente en `scripts/qa/navigation-manual.cjs`; se conserva la llamada nativa a `scrollIntoView` y se registran los argumentos reales.
+- Run `47429477778`: navegación/teclado 191/191 PASS; responsive 84 ejecuciones PASS, 0 incidencias; axe 26 escaneos, 0 violaciones y 0 hallazgos fatales. Estado axe REVIEW por incomplete en M2/M7/M8/M10/M12, ajenos al cambio y registrados en el informe.
+- Los cuatro escenarios reduce/no-preference para `navigateToHash` y `openSection` pasan. Pages run `47429475369` build/deploy SUCCESS.
+- Code Review: favorable; diff acotado al harness, sin cambios en `main.js`, `navigation.js`, CSS ni HTML productivo.
+- Respaldos no versionados del harness: `2cb393b66e6e3906e1e3182777e265014708c83c`, `1be33b9d815aed3e3599aa0932afb6f78878561e` y `35282b2de1513cbc410c02ba48a4e151d02b6924`.

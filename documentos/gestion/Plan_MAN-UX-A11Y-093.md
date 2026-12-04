@@ -37,3 +37,11 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Run `47429150097`: navegación 190/191 PASS. El único fallo es que el segundo `page.goto` a la misma URL no entrega Response, aunque el comportamiento `smooth` se verificó correctamente.
 - Añadir query string distintivo por modo (`?motion=reduce` / `?motion=no-preference`) para que cada navegación sea independiente y el estado HTTP verificable.
 - Repetir workflow completo y revisar todos los informes.
+
+
+## Cierre (2026-12-04)
+- Harness comparado contra respaldo; cambio limitado a instrumentación de scrollIntoView, cuatro casos de preferencia y normalización de tres aserciones obsoletas detectadas en la primera ejecución.
+- Code Review favorable; `main.js` y `navigation.js` permanecen sin cambios.
+- Run `47429477778`: navegación 191/191 PASS; responsive 84 ejecuciones PASS/0 incidencias; axe 26 escaneos/0 violaciones/0 fatales. Incomplete en M2/M7/M8/M10/M12 mantiene el estado global REVIEW, sin bloquear esta tarea.
+- Pages `47429475369`: build y deploy SUCCESS.
+- Estado: COMPLETADA.

@@ -41,3 +41,11 @@ Validar en Chromium el comportamiento de desplazamiento de los dos puntos de ent
 - Único fallo: el segundo `page.goto` reutilizó exactamente la misma URL y Playwright no entregó un objeto Response en esa navegación; el evento `hashchange` sí registró `behavior: smooth` y `matchMedia` confirmó no-preference. No es un fallo de producción.
 - Se diferencia la URL de cada modo mediante un query string de prueba para obtener respuesta HTTP independiente, manteniendo el mismo documento y hash.
 - Respaldo exacto del harness antes de esta iteración: blob `35282b2de1513cbc410c02ba48a4e151d02b6924`. Producción intacta; rerun pendiente.
+
+
+## Cierre y resultados finales (2026-12-04)
+- Code Review favorable: solo se modifica `scripts/qa/navigation-manual.cjs`; el hook de prueba registra `behavior`/`block` y delega la llamada nativa. No se modifican `main.js`, `navigation.js` ni archivos productivos.
+- Se corrigieron tres aserciones antiguas del harness (conteo M1 y capitalización de M11/M12) y se aisló la respuesta HTTP por modo de movimiento.
+- QA final run `47429477778`: navegación/teclado 191/191 PASS, incluidas las cuatro pruebas reduce/no-preference; responsive 84/84 PASS, 0 incidencias; axe 26 escaneos, 0 violaciones/0 fatales. Axe mantiene estado REVIEW por incomplete en M2/M7/M8/M10/M12, sin relación con esta tarea.
+- GitHub Pages run `47429475369`: build SUCCESS y deploy SUCCESS.
+- Resultado: MAN-UX-A11Y-093 COMPLETADA. No se modifica código de producción.

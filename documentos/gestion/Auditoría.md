@@ -5954,3 +5954,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-A11Y-093 — segunda iteración de QA (2026-12-04)
 - Run `47429150097`: 190/191 comprobaciones. `navigateToHash` y `openSection` pasan para reduce; `openSection` pasa para no-preference. `navigateToHash` también produce `smooth` correctamente, pero la aserción HTTP no recibe Response al repetir URL idéntica.
 - Se diferencia la URL por modo en el harness; no se identifica defecto de producción.
+
+
+### MAN-UX-A11Y-093 — cierre de validación reduced-motion (2026-12-04)
+- El harness Chromium verifica ambos puntos de entrada con `reduce` y `no-preference`; los cuatro casos confirman `auto`/ `smooth` según preferencia.
+- Run `47429477778`: navegación 191/191 PASS; responsive 84/84 PASS, 0 incidencias; axe 26 escaneos, 0 violaciones y 0 fatales. Incomplete en M2/M7/M8/M10/M12 conserva estado REVIEW, sin violaciones confirmadas.
+- Pages run `47429475369`: build/deploy SUCCESS. Code Review favorable; solo se modifica el harness. MAN-UX-A11Y-093 COMPLETADA.

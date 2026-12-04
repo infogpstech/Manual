@@ -1381,3 +1381,12 @@
 - Run `47429150097`: navegación 190/191; los cuatro escenarios de comportamiento están verificados en los registros, pero la aserción no-preference falla solo porque el segundo `goto` a URL idéntica no devuelve Response.
 - La prueba usa query string distinto por modo para aislar la navegación y conservar verificación HTTP. Código de producción sin cambios.
 - Respaldo harness: `35282b2de1513cbc410c02ba48a4e151d02b6924`; QA completo pendiente.
+
+
+## MAN-CP-MAN-UX-A11Y-093 — cierre runtime (2026-12-04)
+- HEAD probado: `99bc9d274808610ec1f7d0c5eb60b96ccc089c17`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` sin modificar.
+- Se instrumenta `Element.prototype.scrollIntoView` en el contexto Playwright, registrando opciones y delegando la función nativa. Los cuatro escenarios pasan: `navigateToHash` y `openSection` con reduce → `auto`; ambos con no-preference → `smooth`.
+- Code Review favorable: solo `scripts/qa/navigation-manual.cjs` modificado; no se cambia producción.
+- QA run `47429477778`: navegación/teclado 191/191 PASS; responsive 84 ejecuciones PASS, 0 incidencias; axe 26 escaneos, 0 violaciones/0 fatales. Incomplete en M2/M7/M8/M10/M12; estado REVIEW, sin violaciones detectadas.
+- Pages run `47429475369`: build SUCCESS y deploy SUCCESS.
+- Estado: MAN-UX-A11Y-093 COMPLETADA. Próximo pendiente: MAN-UX-A11Y-094, resolver la decisión sobre conservar `openSection` global; la decisión técnica preliminar es mantenerla por compatibilidad, a falta de registrar revisión atómica.
