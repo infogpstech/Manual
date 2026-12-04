@@ -1106,3 +1106,8 @@
 - M12: inventario de 28 referencias/28 assets únicos; correcciones de alt, duplicado y figura de carretera registradas en tareas específicas.
 - QA de correcciones: responsive 84/84 PASS; navegación 156/156 PASS; axe 26 escaneos/0 violaciones/0 fatales, REVIEW por 7 incomplete en otros módulos; Pages PASS.
 - MAN-UX-GLOBAL-IMG-009 cerrada como auditoría de inventario/cotejo editorial. Validación OEM de diagramas JC371 y derechos/pertinencia de medios no utilizados continúan en tareas específicas.
+
+
+## MAN-CP-MANUAL-ACTIVE-TASKS — sincronización de estados (2026-12-04)
+- Se actualiza el registro consolidado de Parte II: formularios de ejemplo mantenidos en contexto; único pendiente de la matriz es pertinencia/derechos de hdphoto1.
+- Siguiente frente de continuidad: MAN-UX-INTRO-IMG-001 y subtareas visuales/editoriales restantes, siguiendo el orden del registro activo.

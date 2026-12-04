@@ -2226,3 +2226,6 @@
 
 
 | 2026-12-04 | documentos/gestion/checkpoint.md, documentos/gestion/Tareas_activas_32.md, documentos/gestion/Auditoría.md, documentos/gestion/CHANGESLOGS.md | MANUAL-FORM-EXAMPLES | Se actualizan los registros históricos de M11/M12 para mantener los formularios en su contexto ilustrativo y retirar referencias a bloqueos editoriales ya no aplicables. |
+
+
+| 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MANUAL-ACTIVE-TASKS | Se sincroniza el estado consolidado de la matriz visual Parte II y el siguiente frente de continuidad. |

@@ -964,7 +964,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **MAN-UX-005:** 79/79 figuras técnicas inspeccionadas; 10 iconos warning decorativos preservados. Se elimina de M4 la referencia duplicada a la imagen L200 que se conserva contextualizada en M7. QA responsive 71/71 PASS.
 - **MAN-UX-TOOLS-DETAIL-007:** bloques de uso correcto y precauciones M5 validados por QA global.
 - **MAN-UX-RECEPTION-008:** solicitud de llaves/documentación, aseguramiento del área y procedimientos mecánico/Smart Key presentes en M3; QA global PASS.
-- **MAN-UX-RECEPTION-IMG-009:** matriz de Parte II revisada; image11 mantiene confirmación de privacidad pendiente y hdphoto1 es un relé distinto no publicado.
+- **MAN-UX-RECEPTION-IMG-009:** matriz de Parte II revisada; los formularios de ejemplo se mantienen en su contexto; hdphoto1 es un relé distinto cuya pertinencia/derechos siguen en revisión.
 - QA run 47327144457: 71/71 responsive, 129/129 navegación/teclado, 0 violaciones axe; M3/M4 sin incomplete y M7 solo `frame-tested` por iframe externo. Pages run 47327142626 SUCCESS.
 
 
