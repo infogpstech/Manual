@@ -2347,3 +2347,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Se auditan los dos puntos de entrada de desplazamiento y el harness; se registra la brecha de cobertura runtime para reduce/no-preference. Sin cambios de producción. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Se diagnostican cuatro fallos de la primera ejecución: tres expectativas obsoletas del harness y una captura no aislada para no-preference. Se ajustan las pruebas, sin cambios de producción. Rerun pendiente. |

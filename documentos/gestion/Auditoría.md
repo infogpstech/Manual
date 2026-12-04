@@ -5943,3 +5943,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La suite Playwright de navegación no instrumenta `scrollIntoView`; no hay evidencia runtime específica de los dos modos ni de ambos puntos de entrada.
 - Se autoriza ampliar solo `scripts/qa/navigation-manual.cjs`, con instrumentación que registre opciones y delegue la llamada nativa. Producción intacta.
 - Auditoría/plan: `Auditoria_MAN-UX-A11Y-093.md`, `Plan_MAN-UX-A11Y-093.md`. QA pendiente.
+
+
+### MAN-UX-A11Y-093 — diagnóstico de QA inicial (2026-12-04)
+- Run `47428754043`: navegación 187/191; los tres fallos de M1/M11/M12 corresponden a expectativas obsoletas del harness, no a rutas o etiquetas rotas.
+- La llamada inicial de `navigateToHash` para no-preference no quedó aislada de la carga previa; se ajusta la prueba para verificar `matchMedia`, limpiar el registro y disparar `hashchange` controlado.
+- Reduce validado en navegación y `openSection`; no-preference validado en `openSection`. Sin cambios de producción.

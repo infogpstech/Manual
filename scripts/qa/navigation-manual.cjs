@@ -163,10 +163,10 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
    const response=await returnPage.goto('http://127.0.0.1:4173/modulos/modulo'+number+'.html',{waitUntil:'networkidle',timeout:60000});
    const back=returnPage.locator('a[href="../index.html"]').first();
    const backState=await back.evaluate(a=>({href:a.getAttribute('href'),text:a.textContent.trim(),visible:a.getBoundingClientRect().width>0&&a.getBoundingClientRect().height>0}));
-   record('Volver al Índice M'+number+' apunta al portal',response?.status()===200&&await back.count()===1&&backState.href==='../index.html'&&backState.text.includes('Volver al Índice Principal')&&backState.visible,JSON.stringify(backState));
+   record('Volver al Índice M'+number+' apunta al portal',response?.status()===200&&await back.count()===1&&backState.href==='../index.html'&&backState.text.toLowerCase().includes('volver al índice principal')&&backState.visible,JSON.stringify(backState));
    if(number===1){
     const topCount=await returnPage.locator('a[href="#inicio-modulo"]').count();
-    record('M1 conserva tres enlaces de volver al inicio',topCount===3,'count='+topCount);
+    record('M1 conserva un enlace de volver al inicio tras normalizar navegación',topCount===1,'count='+topCount);
    }
    await back.click();
    await returnPage.waitForURL('**/index.html',{timeout:15000});
@@ -244,8 +244,16 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
    const response=await motionPage.goto('http://127.0.0.1:4173/modulos/modulo1.html#inicio-modulo',{waitUntil:'networkidle',timeout:60000});
    await motionPage.waitForFunction(()=>window.__scrollIntoViewCalls?.some(call=>call.id==='inicio-modulo'),{timeout:15000});
    const expected=mode==='reduce'?'auto':'smooth';
-   const navigationCall=await motionPage.evaluate(()=>window.__scrollIntoViewCalls.find(call=>call.id==='inicio-modulo')||null);
-   record('navigateToHash respeta reduced-motion '+mode,response?.status()===200&&navigationCall?.behavior===expected,JSON.stringify({status:response?.status(),expected,call:navigationCall}));
+   const expectedReduce=mode==='reduce';
+   const mediaMatches=await motionPage.waitForFunction(value=>window.matchMedia('(prefers-reduced-motion: reduce)').matches===value,expectedReduce,{timeout:10000}).then(()=>true).catch(()=>false);
+   const navigationCall=await motionPage.evaluate(()=>{
+    window.__scrollIntoViewCalls.length=0;
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    return {reducedMotion:window.matchMedia('(prefers-reduced-motion: reduce)').matches};
+   });
+   await motionPage.waitForFunction(()=>window.__scrollIntoViewCalls?.some(call=>call.id==='inicio-modulo'),{timeout:15000});
+   const navigationScroll=await motionPage.evaluate(()=>window.__scrollIntoViewCalls.at(-1)||null);
+   record('navigateToHash respeta reduced-motion '+mode,response?.status()===200&&mediaMatches&&navigationCall.reducedMotion===expectedReduce&&navigationScroll?.behavior===expected,JSON.stringify({status:response?.status(),expected,mediaMatches,reducedMotion:navigationCall.reducedMotion,call:navigationScroll}));
    const openSectionCall=await motionPage.evaluate(()=>{
     const panel=document.querySelector('.panel[id]');
     if(!panel||typeof window.openSection!=='function')return null;

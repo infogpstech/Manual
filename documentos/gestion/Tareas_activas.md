@@ -1232,3 +1232,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Archivos auditados: `assets/js/main.js` blob `86320c08cb439c053dff8c8008c7a2b435e1d559`; `assets/js/navigation.js` blob `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`; harness blob `2cb393b66e6e3906e1e3182777e265014708c83c`; workflow blob `9a7cd72ed046d2c6531f6b20b2fe0f3fa15e54ce`.
 - Auditoría: `Auditoria_MAN-UX-A11Y-093.md`; plan: `Plan_MAN-UX-A11Y-093.md`.
 - No se modifica código de producción. Prueba Chromium pendiente.
+
+
+### MAN-UX-A11Y-093 — ajuste del harness tras primera ejecución (2026-12-04)
+- Run `47428754043`: navegación 187/191 PASS; tres aserciones heredadas no coinciden con el DOM vigente (M1 un único enlace de retorno y texto de M11/M12 con capitalización distinta); el caso no-preference requiere aislar la llamada tras `hashchange` y verificar `matchMedia`.
+- Reduce pasó en `navigateToHash` y `openSection`; no-preference pasó en `openSection`. No se identificó defecto en producción.
+- Respaldo exacto del harness antes de la iteración: blob `1be33b9d815aed3e3599aa0932afb6f78878561e`. Se ajusta solo el script de QA; rerun pendiente.

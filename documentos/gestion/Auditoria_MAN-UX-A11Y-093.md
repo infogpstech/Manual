@@ -25,3 +25,12 @@ Validar en Chromium el comportamiento de desplazamiento de los dos puntos de ent
 - Código de producción: implementación existente y coherente en ambos puntos de entrada.
 - Brecha confirmada: falta cobertura automatizada específica de `reduce` y `no-preference`.
 - No se modifica producción en esta fase.
+
+
+## Diagnóstico de la primera ejecución Chromium (run 47428754043)
+- Navegación: 187/191 comprobaciones PASS; 4 fallos identificados.
+- Tres fallos eran aserciones históricas del propio harness: M1 ya expone un único enlace `#inicio-modulo` después de normalizar la navegación; M11/M12 usan «Volver al índice principal» con «índice» en minúscula. El HTML y el destino `../index.html` son correctos.
+- El caso `no-preference` leyó la primera llamada capturada durante la carga, sin aislar una nueva invocación del listener `hashchange`. Se corrige el harness para verificar primero el estado real de `matchMedia`, limpiar el registro y disparar un evento de hash controlado antes de evaluar `scrollIntoView`.
+- Reduce pasó para ambos puntos de entrada; `openSection` también pasó en no-preference. No se identifica fallo en código de producción.
+- Respaldo exacto del harness antes de esta iteración: blob `1be33b9d815aed3e3599aa0932afb6f78878561e`; el respaldo inicial sigue siendo `2cb393b66e6e3906e1e3182777e265014708c83c`.
+- Revisión y QA repetidos pendientes; producción permanece sin cambios.

@@ -1369,3 +1369,9 @@
 - Brecha: el harness de navegación no verifica los argumentos de `scrollIntoView` en ambos modos ni en los dos puntos de entrada.
 - Alcance de implementación: solo `scripts/qa/navigation-manual.cjs`; respaldo exacto no versionado obligatorio; instrumentación debe delegar la llamada original.
 - Auditoría: `Auditoria_MAN-UX-A11Y-093.md`; plan: `Plan_MAN-UX-A11Y-093.md`. Sin cambios de producción.
+
+
+## MAN-CP-MAN-UX-A11Y-093 — diagnóstico de QA inicial (2026-12-04)
+- Run `47428754043`: navegación 187/191. Los cuatro fallos se clasifican en tres aserciones obsoletas (conteo M1 y capitalización M11/M12) y una prueba no aislada para `navigateToHash` en no-preference.
+- Reduce pasó en `navigateToHash` y `openSection`; no-preference pasó en `openSection`. No se identifica defecto en producción.
+- Respaldo del harness antes de la iteración: `1be33b9d815aed3e3599aa0932afb6f78878561e`. Se actualizan las expectativas y se aisla la llamada de hash; QA completo pendiente.

@@ -25,3 +25,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Actualizar tarea, auditoría, changelog y checkpoint con SHA, resultados y pendientes.
 - Eliminar respaldos temporales no versionados.
 - Continuar con el siguiente pendiente priorizado.
+
+
+## Iteración tras primera ejecución (2026-12-04)
+- Run `47428754043` detectó 4 aserciones fallidas: tres expectativas antiguas del harness (un enlace M1 y capitalización del texto M11/M12) y una captura no aislada para no-preference.
+- Corregir únicamente las expectativas para que reflejen el DOM vigente y aislar la prueba de navegación mediante `hashchange`, verificando el estado efectivo de `matchMedia` antes de medir.
+- Repetir comparación, Code Review y workflow completo.
