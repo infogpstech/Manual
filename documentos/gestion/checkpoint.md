@@ -655,3 +655,14 @@
 - En la revisión editorial posterior al QA global se detectó una contradicción dentro de la subsección «Desarmadores»: el párrafo principal recomendaba herramientas plásticas para clips de presión, pero una viñeta todavía permitía usar un desarmador plano para liberar seguros o grapas.
 - Se corrige la viñeta para reservar el desarmador plano a tapas y puntos de fijación diseñados para esa herramienta; los clips de presión y molduras se liberan con herramientas plásticas.
 - Cambio acotado a una viñeta de M5. No se amplía el procedimiento ni se cambia el alcance técnico. QA de regresión pendiente.
+
+
+## MAN-CP-MAN-WORD-MIGRATION-002 — continuidad tras QA M5 y auditoría partes II–IV (2026-12-04)
+- HEAD verificado: `14efefff3ff80f3829b9947a06ea8b4871119875`; rama `redesign/manual-ux-2026-11-30`. La rama base `main` no se modificó.
+- Último cambio de producto: coherencia de desarmadores M5, commit `14efefff3ff80f3829b9947a06ea8b4871119875`.
+- QA del commit: run 47321989608 SUCCESS en axe-core M1–M12, navegación/teclado y responsive Chromium; Pages run 47321988054 SUCCESS. Artefactos: qa-accessibility-manual-138 (15834445916), qa-navigation-manual-138 (15833873503), qa-visual-manual-138 (15832958967). El informe axe debe revisarse; SUCCESS no significa cero hallazgos.
+- Auditoría focalizada II–IV: extracción trazable del run 47254852055 cotejada con M3/M4/M5. Desarmadores, remachadora, inspección de asientos y medios de motocicleta presentan correspondencia dentro del alcance revisado.
+- Hallazgo abierto: advertencia de batería M4 demasiado permisiva frente a Parte III párrafo 56 y `Normas_repositorio.md`; requiere ajuste editorial para expresar la recomendación de no desconectar durante la instalación.
+- No se modificó código en esta fase de auditoría. Plan y tarea registrados en `Plan_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md` y `Tareas_activas_29.md`.
+- Próximo paso exacto: respaldo no versionado de `modulos/modulo4.html`, corrección mínima de la advertencia de batería, comparación inversa, Code Review y rerun de QA.
+- Mantener bloqueados pinouts y procedimientos eléctricos/motocicleta dependientes de OEM o validación técnica.

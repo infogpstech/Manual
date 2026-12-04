@@ -2082,3 +2082,6 @@
 | 2026-12-04 | checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md, Pruebas_Beta_Manual.md | MAN-SOURCE-EXTRACT-SEPARATION-001 / MAN-WORD-MIGRATION-002 | Se registran extracción e integradores PASS y QA axe-core, navegación/teclado y responsive SUCCESS en M1–M12; queda revisión del detalle axe/incomplete y Beta manual. |
 
 | 2026-12-04 | modulos/modulo5.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md, Auditoria_MAN-WORD-MIGRATION-002-BATCH-02D.md | MAN-WORD-MIGRATION-002 | Se elimina contradicción en M5: el desarmador plano queda limitado a tapas/puntos de fijación diseñados para él y los clips de presión se liberan con herramientas plásticas. QA de regresión pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/Plan_MAN-WORD-MIGRATION-002-REVISION-II-IV-001.md, documentos/gestion/Tareas_activas_29.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se registra auditoría focalizada de partes II–IV; se identifica discrepancia entre la advertencia de batería M4, la fuente Parte III y las normas del repositorio. Sin cambios de código en esta fase. |
