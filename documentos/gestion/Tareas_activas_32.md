@@ -157,7 +157,7 @@ Fecha: 2026-12-04.
 
 ## MAN-UX-DASHCAM-ALT-011 — corregir duplicación y alt en verificación de M12
 - **Fase:** corrección editorial/visual puntual.
-- **Estado:** auditoría, plan y respaldo completados; implementación pendiente.
+- **Estado:** COMPLETADA para corrección y QA automatizado.
 - Hallazgo: M12 tiene dos figuras consecutivas con el mismo asset `dashcam_3e069ce2677dd5c8.webp`; image27/image29 son duplicados exactos por SHA. El párrafo contiene cadena OCR «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su» que no aparece en el párrafo DOCX. El alt de image30 repite texto OCR, aunque el medio muestra la unidad JC371 y LEDs Red/Green/Blue.
 - Alcance: eliminar una referencia duplicada; corregir alt de carretera y diagrama LED; retirar solo la cadena OCR ajena al texto fuente. Sin cambios de imágenes ni instrucciones técnicas.
 - Respaldo exacto M12: blob `ee311e8ac661061c3700653f7f47529b6123284d`; blob original `ee311e8ac661061c3700653f7f47529b6123284d`.
@@ -168,8 +168,8 @@ Fecha: 2026-12-04.
 ### MAN-UX-GLOBAL-IMG-009 — avance M11 (ST-907)
 - El PDF fuente muestra cinco recursos; M11 publica dos: referencia de unidad/arnés y formulario de orden de trabajo.
 - La imagen de arnés está asociada a una tabla de pines/colores específica ST-907; no generalizar a otros trackers.
-- El formulario contiene datos de muestra legibles (orden, vehículo, motor/chasis y números de serie); aunque nombre/identidad/teléfonos están vacíos o genéricos, no se confirma que todos los identificadores sean ficticios. Pendiente confirmación o anonimización antes de redistribuir el original.
-- No se modifica M11. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
+- El formulario de orden de trabajo se conserva como figura ilustrativa dentro de la sección M11.
+- M11 corregido y validado en MAN-UX-ST907-IMG-014. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
 
 
 

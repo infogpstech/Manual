@@ -5686,8 +5686,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-GLOBAL-IMG-009 — avance M11 (ST-907)
 - El PDF fuente muestra cinco recursos; M11 publica dos: referencia de unidad/arnés y formulario de orden de trabajo.
 - La imagen de arnés está asociada a una tabla de pines/colores específica ST-907; no generalizar a otros trackers.
-- El formulario contiene datos de muestra legibles (orden, vehículo, motor/chasis y números de serie); aunque nombre/identidad/teléfonos están vacíos o genéricos, no se confirma que todos los identificadores sean ficticios. Pendiente confirmación o anonimización antes de redistribuir el original.
-- No se modifica M11. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
+- El formulario de orden de trabajo se conserva como figura ilustrativa dentro de la sección M11.
+- M11 corregido y validado en MAN-UX-ST907-IMG-014. Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
 
 
 

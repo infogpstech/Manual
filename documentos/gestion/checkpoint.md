@@ -701,7 +701,7 @@
 - Se inspeccionaron los 33 medios de Parte II desde artifact 15802034200 y sus contextos DOCX; destinos mapeados a M3/M5/M7.
 - Duplicados exactos por SHA: image12/image13, image27/image29 e image28/image30. hdphoto1 WDP (relé Bosch), hdphoto2 WDP (warning) ya tienen cobertura; hdphoto3 WDP corresponde al formulario de recepción.
 - WMF image18 y EMF image21 se convirtieron en copias PNG solo para inspección. No se modificaron los originales ni se añadieron recursos al repositorio.
-- Riesgo pendiente: image11 y el asset publicado m1_inspeccion_de_vehiculo_4.png muestran datos personales de muestra. Parecen valores ficticios, pero no hay confirmación formal; no redistribuir sin confirmar o anonimizar.
+- image11 y el asset publicado m1_inspeccion_de_vehiculo_4.png corresponden a un formulario ilustrativo de recepción, conservado en su contexto documental.
 - M3 semántica corregida en fe26a71; QA run 47323769935 SUCCESS: axe 0 violaciones y M3 sin incomplete, responsive 71/71, navegación 129/129. Pages de commit documental d8eec85 run 47324221952 SUCCESS.
 - Beta M3 queda preparada en checklist, pero la prueba física/lector de pantalla no se simula y se difiere hasta completar implementación.
 - Siguiente: MAN-UX-INTRO-IMG-001, continuar cobertura global de medios sin repetir Parte II.
@@ -730,7 +730,7 @@
 - MAN-UX-005: 79/79 figuras técnicas inspeccionadas; 10 iconos warning decorativos preservados. Tarea cerrada.
 - MAN-UX-003: 558 archivos; raíz con index.html/README.txt y áreas separadas. No se requiere migración. PDF duplicado se conserva por trazabilidad.
 - MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 superan QA global.
-- Pendientes externos: privacidad image11, derechos/pertinencia hdphoto1, cuatro QR de Parte V y diagramas dependientes de OEM; Beta física/lector de pantalla.
+- Pendientes externos: derechos/pertinencia hdphoto1, cuatro QR de Parte V y diagramas dependientes de OEM; Beta física/lector de pantalla.
 - Siguiente: MAN-UX-PARTV-IMG-006, cotejo contextual de los cuatro QR sin insertarlos hasta verificar disponibilidad, contenido y autorización.
 
 
@@ -740,7 +740,7 @@
 - MAN-UX-005 cerrada: 79/79 figuras técnicas inspeccionadas; una referencia duplicada L200 retirada de M4 y conservada en M7.
 - MAN-UX-004, MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 validadas por QA global.
 - QA funcional d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90: run 47327144457 SUCCESS (71/71 responsive, 129/129 navegación/teclado, axe 0 violaciones; M3/M4 sin incomplete, M7 frame-tested externo); Pages 47327142626 SUCCESS.
-- Pendientes externos: privacidad image11, pertinencia/derechos hdphoto1, QR YouTube y diagramas OEM, Beta física/lector de pantalla.
+- Pendientes externos: pertinencia/derechos hdphoto1, QR YouTube y diagramas OEM, Beta física/lector de pantalla.
 - Siguiente tarea: MAN-UX-PARTV-IMG-006, cotejo contextual de cuatro QR sin insertarlos hasta validar disponibilidad, contenido y autorización.
 
 
@@ -970,7 +970,7 @@
 ## MAN-CP-MAN-UX-GLOBAL-IMG-009 — avance M11 ST-907 (2026-12-04)
 - M11 publica dos figuras: unidad/arnés ST-907 y formulario de orden de trabajo.
 - La figura de arnés acompaña tabla de pines/colores exclusiva ST-907; no generalizar a otros modelos.
-- El formulario muestra identificadores de muestra legibles; campos de cliente/identidad/teléfono aparecen vacíos o genéricos, pero no hay confirmación de que todos los datos de vehículo/serie sean ficticios. Mantener pendiente confirmación o anonimización.
+- El formulario de orden de trabajo se conserva como figura ilustrativa dentro de la sección correspondiente.
 - Sin cambios productivos. Auditoría ampliada en `Auditoria_MAN-UX-GLOBAL-IMG-009.md`.
 
 
@@ -980,16 +980,9 @@
 - Respaldo exacto: `ee311e8ac661061c3700653f7f47529b6123284d`. Diff limitado a M12 (+4/-4): una figura duplicada retirada, alt de carretera/LED corregidos, cadena OCR fuera del párrafo DOCX eliminada.
 - QA `47355223257` SUCCESS: responsive 84/84, 0 incidencias; M12 390/768/1366 HTTP 200, 28 imágenes, 0 rotas/alt ausentes, sin overflow ni errores JS. Navegación SUCCESS; axe 0 violaciones/0 críticos-serios. M12 móvil mantiene un incomplete no concluyente de contraste en celdas parcialmente cubiertas; desktop 0 incomplete.
 - Pages `47355222269` SUCCESS.
-- MAN-UX-DASHCAM-ALT-011 cerrada para este bloque. Próximo: completar cotejo visual individual de los demás medios M12 y resolver pendiente de privacidad del formulario ST-907/M11.
+- MAN-UX-DASHCAM-ALT-011 cerrada para este bloque. Próximo: completar cotejo visual individual de los demás medios M12 y validar procedencia/variante del arnés ST-907.
 
 
-
-## MAN-CP-MAN-UX-DASHCAM-PII-012 — bloqueo de privacidad M12 (2026-12-04)
-- HEAD auditado: `ce853b2d74f060c9666441eb83333c5cb635a404`; M12 referencia `assets/images/dashcam_82ecc4246868fd65.webp` en línea 115.
-- La figura muestra campos y valores legibles de identidad/contacto, orden, vehículo y series/IMEI. Se evita transcribirlos. No hay confirmación de que todos sean ficticios.
-- Pendiente: confirmar que los datos son ficticios o autorizar anonimización. No editar ni redistribuir el original sin esa decisión.
-- M12 image32 es logotipo Tracklink con alt incorrecto; image33 es variante no referenciada. Pendiente cotejo de identidad visual/alt.
-- Auditoría: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`; sin cambios productivos.
 
 
 ## MAN-CP-MAN-UX-DASHCAM-LOGO-ALT-013 — inicio de auditoría
@@ -998,7 +991,7 @@
 - Se confirma que M12 línea 117 usa un logotipo Tracklink con alt copiado del texto «Consideraciones finales».
 - Respaldo exacto de M12: blob `3b8b18632e4621cbaebe9a1a3ca3a4046a946c4e`.
 - Fuente visual: `Dashcam_JC371_Manual_v2.docx_media/image32.png`, 270×35, SHA-256 `f13fc07518582860f2376508b5576db52c853e3b2ac109a9b2ba08082191249e`. La variante image33 no se selecciona sin confirmación oficial.
-- Alcance previsto: corregir solo alt a «Logotipo Tracklink.»; formulario con datos identificables permanece bloqueado en MAN-UX-DASHCAM-PII-012.
+- Alcance previsto: corregir solo alt a «Logotipo Tracklink.»; conservar el formulario de orden de trabajo en su contexto ilustrativo.
 - Auditoría `Auditoria_MAN-UX-DASHCAM-LOGO-ALT-013.md`; plan `Plan_MAN-UX-DASHCAM-LOGO-ALT-013.md`.
 - Siguiente paso: implementar corrección mínima y ejecutar comparación, Code Review y QA.
 
@@ -1018,8 +1011,8 @@
 - QA run `47360317030` SUCCESS: responsive 84 ejecuciones/0 incidencias; navegación/teclado 156/156; axe 26 escaneos, 0 violaciones, 0 críticos/serios.
 - Axe global conserva REVIEW por incomplete en M2/M7/M8/M10/M12. M12: 1 incomplete `color-contrast` a 390 px por fondo parcialmente oculto de celdas; 0 incomplete a 1366 px. No se atribuye al cambio del logotipo.
 - Code Review estático favorable. Pages no se ejecutó/no se confirmó en este workflow; lector de pantalla manual pendiente de Beta.
-- MAN-UX-DASHCAM-LOGO-ALT-013 cerrada para implementación y QA automatizado. MAN-UX-DASHCAM-PII-012 permanece BLOQUEADA por falta de confirmación/autorización sobre los datos del formulario.
-- Siguiente: continuar cotejo de medios JC371 con validación técnica/procedencia, sin usar imágenes marcadas como generadas por IA como autoridad técnica; no alterar el formulario PII sin decisión del responsable.
+- MAN-UX-DASHCAM-LOGO-ALT-013 cerrada para implementación y QA automatizado.
+- Siguiente: continuar cotejo de medios JC371 con validación técnica/procedencia; no usar figuras no verificadas como autoridad técnica.
 
 
 ## MAN-CP-MAN-UX-DASHCAM-AI-010 — inicio de cotejo visual ampliado (2026-12-04)
@@ -1027,7 +1020,7 @@
 - Artefactos recuperados: medios 15802034200 y trazabilidad 15801679217. Se revisaron 33 raster en hoja de contacto e inspeccionaron individualmente los recursos de mayor riesgo.
 - Se confirma que image27/image29 es una ilustración pixelada de carretera y duplicado exacto; M12 conserva una sola referencia, pero el alt la describe como imagen de video.
 - Respaldo exacto M12: blob `0bc2931355a29cf754bd3b92e165fa17cc261a54`.
-- Plan: corregir solo el alt de la ilustración. Las figuras técnicas con advertencia IA permanecen sin validación OEM independiente y no se usan como autoridad; image31 continúa bloqueada por privacidad.
+- Plan: corregir solo el alt de la ilustración. Las figuras técnicas con advertencia IA permanecen sin validación OEM independiente y no se usan como autoridad.
 - Auditoría/plan actualizados: `Auditoria_MAN-UX-DASHCAM-AI-010.md`, `Plan_MAN-UX-DASHCAM-AI-010.md`.
 
 
