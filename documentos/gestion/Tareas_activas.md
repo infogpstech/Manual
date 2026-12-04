@@ -1042,3 +1042,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - No se marca reproducción efectiva: no se simuló Play (`playbackVerified=false`). Navegación y axe SUCCESS; Pages `47347302631` SUCCESS.
 - El primer run `47347186145` detectó una carrera del harness; se adelantaron los listeners de navegación y el run posterior pasó.
 - Diff limitado al script QA; sin cambios en M7/URLs. Siguiente: MAN-UX-PARTV-IMG-006, revisar las figuras OEM pendientes.
+
+
+### Cierre QA MAN-UX-RECEPTION-008 — navegador (2026-12-04)
+- **Estado:** implementación, revisión estática y QA automatizado completados.
+- Run `47327144457` SUCCESS: responsive 71/71, navegación/teclado 129/129, axe 26 escaneos con 0 violaciones y 0 críticos/serios.
+- M3 a 390/1366 px: 0 incomplete; Pages `47327142626` SUCCESS.
+- Accesibilidad global no se cierra: incomplete en M2/M7/M8/M10/M12. Beta física y lector de pantalla pendientes.

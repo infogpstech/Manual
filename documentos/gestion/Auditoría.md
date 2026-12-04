@@ -5576,3 +5576,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - El asset se incorporó en commit `b92122d4f21f9e8a18b24aae8fb183c7765a3a4e` («feat(MAN-UX-IMG-MATRIX-004C): publicar infografía original en M3»), por lo que la limitación de acceso binario registrada en 004B quedó resuelta posteriormente.
 - QA posterior del sitio completo: run 47332026121 SUCCESS; jobs de responsive, navegación/teclado y axe-core completados con éxito. No se afirma revisión manual de cada detalle visual del arte original.
 - Estado corregido: image16 está publicada; no crear una segunda copia ni mantenerla como pendiente. La matriz 004B queda supersedida por la integración 004C y este registro de corrección.
+
+
+### Cierre de QA de navegador — MAN-UX-RECEPTION-008 (2026-12-04)
+- HEAD probado: `d71fa0c684ed08ae26cd0af8fa1ad1be09ceff90`.
+- Run `47327144457` SUCCESS: responsive 71 ejecuciones PASS/0 incidencias; navegación/teclado 129/129 PASS; axe-core 26 escaneos, 0 violaciones y 0 hallazgos críticos/serios.
+- M3 a 390 y 1366 px: HTTP 200, 0 violaciones y 0 incomplete. El informe global queda REVIEW por incomplete en M2, M7, M8, M10 y M12; no se declara cerrada la accesibilidad global.
+- Pages build/deployment del HEAD probado: run `47327142626` SUCCESS.
+- Se cierra la aceptación automatizada de MAN-UX-RECEPTION-008. La prueba física de recepción y la comprobación manual con lector de pantalla permanecen en Beta; no se simularon.

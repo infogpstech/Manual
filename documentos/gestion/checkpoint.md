@@ -870,3 +870,10 @@
 - Pages run `47347302631` SUCCESS. Código productivo/URLs sin cambios.
 - Auditoría `Auditoria_MAN-UX-PARTV-QR-011.md`, plan `Plan_MAN-UX-PARTV-QR-011.md`.
 - Próximo: continuar MAN-UX-PARTV-IMG-006 con la revisión de figuras técnicas bloqueadas por validación OEM/seguridad, sin generalizar diagramas.
+
+
+## MAN-CP-MAN-UX-RECEPTION-008 — cierre QA de navegador (2026-12-04)
+- Implementación: commit `983a17eeae5af89225a95ffaa54a24f0de42e04b`; comparación contra respaldo y Code Review estático favorables.
+- QA run `47327144457` SUCCESS: responsive 71/71; navegación/teclado 129/129; axe 26 escaneos, 0 violaciones y 0 hallazgos críticos/serios.
+- M3 en 390/1366 px: HTTP 200, 0 violaciones y 0 incomplete. Pages `47327142626` SUCCESS.
+- Accesibilidad global permanece REVIEW por incomplete en M2/M7/M8/M10/M12; Beta física y lector de pantalla pendientes.

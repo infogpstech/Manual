@@ -74,3 +74,10 @@ Fecha: 2026-12-04.
 - No se afirma reproducción real (`playbackVerified=false`). Pages `47347302631` SUCCESS; navegación y axe SUCCESS.
 - Primera ejecución `47347186145` falló por sincronización del harness; corregido el orden de listeners antes de abrir acordeones.
 - Siguiente: continuar MAN-UX-PARTV-IMG-006 con figuras de relés/fusileras/BCM/CDI retenidas por OEM y seguridad.
+
+
+## MAN-UX-RECEPTION-008 — cierre de QA automatizado
+- **Estado:** COMPLETADA para implementación y pruebas automatizadas.
+- Run `47327144457` SUCCESS: responsive 71/71; navegación/teclado 129/129; axe 26 escaneos, 0 violaciones/0 críticos/serios.
+- M3 390/1366: 0 incomplete; Pages `47327142626` SUCCESS.
+- Beta física y lector de pantalla siguen pendientes; el informe global de accesibilidad conserva REVIEW por incomplete en M2/M7/M8/M10/M12.
