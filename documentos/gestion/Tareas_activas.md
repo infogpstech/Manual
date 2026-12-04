@@ -1263,3 +1263,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Inspección de `index.html`, M1–M12 y `main.js`, `navigation.js`, `image-layout.js`: solo se encuentra la definición en `main.js`.
 - La función ya respeta reduced-motion y los cuatro escenarios relacionados pasaron en run `47429477778`.
 - No se modifica código. Auditoría/plan: `Auditoria_MAN-UX-A11Y-094.md`, `Plan_MAN-UX-A11Y-094.md`. Estado: COMPLETADA.
+
+
+### MAN-UX-PERF-083 — auditoría de carga lenta (2026-12-04)
+- **Estado:** auditoría completada; prueba runtime Playwright pendiente.
+- `navigation.js` registra toggle, TOC, Escape, foco y resize antes de `loadTOC()`; el TOC crea 12 grupos y carga cada módulo de forma progresiva, con timeout de 10 s.
+- El harness ya verifica una ruta fallida y aviso `role=status`, pero no comprueba que el drawer abra/cierre mientras una respuesta sigue pendiente.
+- Alcance: solo `scripts/qa/navigation-manual.cjs`; retrasar un módulo 2.5 s, abrir el panel con `aria-busy=true`, cerrar con Escape y verificar finalización normal.
+- Producción sin cambios. Auditoría: `Auditoria_MAN-UX-PERF-083.md`; plan: `Plan_MAN-UX-PERF-083.md`.

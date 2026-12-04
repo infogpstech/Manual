@@ -5966,3 +5966,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - No se encontraron llamadas internas en index, M1–M12 ni scripts productivos, pero la función se declara globalmente y puede tener consumidores externos desconocidos.
 - Decisión: conservar `openSection(id)` como superficie de compatibilidad. Ya cumple `prefers-reduced-motion` y pasó sus pruebas runtime en MAN-UX-A11Y-093.
 - Sin cambios de código. MAN-UX-A11Y-094 COMPLETADA por decisión documentada.
+
+
+### MAN-UX-PERF-083 — auditoría runtime de carga progresiva (2026-12-04)
+- Los listeners esenciales de toggle, TOC, Escape, foco y resize se registran antes de iniciar `loadTOC()`.
+- El TOC crea sus 12 grupos antes de esperar fetch; los resultados se insertan por módulo conforme responden; `aria-busy` se libera al completar todos. Cada fetch tiene timeout de 10 s.
+- El harness cubre ruta fallida, pero falta comprobar apertura/cierre durante un fetch lento. Se autoriza prueba Playwright con retraso controlado, sin modificar producción.
+- Auditoría/plan: `Auditoria_MAN-UX-PERF-083.md`, `Plan_MAN-UX-PERF-083.md`. QA pendiente.

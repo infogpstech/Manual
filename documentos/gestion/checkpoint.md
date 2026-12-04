@@ -1398,3 +1398,10 @@
 - Su comportamiento reduced-motion está validado en MAN-UX-A11Y-093, run `47429477778`: `auto` con reduce y `smooth` con no-preference para ambos puntos de entrada.
 - No se modifica código. MAN-UX-A11Y-094 COMPLETADA por decisión documentada.
 - Siguiente: continuar con el backlog priorizado y la siguiente tarea no bloqueada; no adelantar pruebas manuales de lector de pantalla sin entorno/usuario autorizado.
+
+
+## MAN-CP-MAN-UX-PERF-083 — inicio de medición de carga lenta (2026-12-04)
+- HEAD de inicio: `147aced9704e43976d289f1f09aa04ef3403c6e8`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificar.
+- Auditoría: los listeners esenciales se registran antes de `loadTOC()`; el TOC crea 12 grupos y procesa respuestas progresivamente; timeout por módulo de 10 s.
+- Brecha: no existe prueba real de que el drawer abra/cierre mientras un fetch sigue pendiente. El caso de ruta fallida ya existe y debe conservarse.
+- Alcance: solo harness Playwright; retraso controlado 2.5 s, estado busy, apertura, Escape, foco y carga final. Sin cambios productivos.

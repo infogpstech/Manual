@@ -2359,3 +2359,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-A11Y-094.md, documentos/gestion/Plan_MAN-UX-A11Y-094.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-094 | Se conserva `openSection(id)` como función global de compatibilidad pese a no tener llamadas internas; la ausencia de uso interno no descarta consumidores externos. Sin cambios de código. |
+
+
+| 2026-12-04 | documentos/gestion/Auditoria_MAN-UX-PERF-083.md, documentos/gestion/Plan_MAN-UX-PERF-083.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-PERF-083 | Auditoría confirma listeners antes de loadTOC, grupos progresivos y timeout de 10 s; se registra prueba runtime pendiente para drawer durante fetch lento. Sin cambios de producción. |
