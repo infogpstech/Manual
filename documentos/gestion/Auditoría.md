@@ -5633,3 +5633,18 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 2. No modificar HTML: todos los puntos editoriales de diapositivas 5–13 ya están representados en M3.
 3. Corregir la asignación histórica M2→M3 en el registro.
 4. Cerrar la correspondencia editorial de MAN-SRC-074; mantener abierta únicamente la confirmación OEM/autoridad técnica de Smart Key, coordinada con MAN-SRC-079.
+
+
+### MAN-UX-PARTV-IMG-006E — cierre de cotejo visual
+- En HEAD `f6cb59368b3bf4b1bfd8de382350e7e994df2642`, 31 medios de Parte V quedan cotejados individualmente con su contexto DOCX y destino potencial; decisiones y restricciones en `Matriz_imagenes_Parte_V.md`.
+- QR integrados: QA `47347303505` SUCCESS, cuatro frames HTTP 200/cargados/playerReady; reproducción audiovisual no certificada. Pages `47347302631` SUCCESS.
+- image13 compuesta excluida; lock/unlock ya representados por iconos individuales. image14 ya publicada como `m7_testigo_motor.webp`; image24 duplicado exacto del warning existente.
+- Fusileras, relés, BCM y CDI no se publican sin OEM/modelo/configuración y derechos. Sin cambios HTML/assets.
+
+
+
+### MAN-UX-PARTV-IMG-006E — cotejo Parte V
+- Auditoría visual individual y contexto DOCX de los 31 medios completados; QR integrados y verificados por QA runtime (run `47347303505` SUCCESS, 84/84, HTTP 200/frame cargado). Reproducción audiovisual manual no certificada.
+- image13 compuesta excluida; iconos lock/unlock individuales ya existentes. image14 ya publicada como `m7_testigo_motor.webp`. image24 duplicado de warning existente.
+- Diagramas/fotografías de fusileras, relés, BCM/CDI permanecen retenidos hasta validación OEM por modelo/configuración y procedencia/derechos. No cambiar HTML/assets por inferencia.
+- Próxima: `MAN-UX-INTRO-IMG-001`, continuar auditoría global Parte I y correspondencia de fuentes/módulos.

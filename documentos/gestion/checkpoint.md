@@ -917,3 +917,13 @@
 - Corrección de destino: el flujo está en M3, no M2 (Sistemas GPS). No duplicar.
 - No se cambia HTML. Se cierra la correspondencia editorial; Smart Key queda pendiente de confirmación OEM por modelo, ya que PPTX y PDF describen estados distintos (modo ignición y arranque).
 - Auditoría/plan: Auditoria_MAN-SRC-074.md, Plan_MAN-SRC-074.md.
+
+
+
+## MAN-CP-MAN-UX-PARTV-IMG-006E — cotejo visual Parte V (2026-12-04)
+- HEAD auditado: `f6cb59368b3bf4b1bfd8de382350e7e994df2642`; rama `redesign/manual-ux-2026-11-30`.
+- Inspección visual y mapa DOCX de los 31 medios completados; las decisiones individuales están en `Matriz_imagenes_Parte_V.md` y `Auditoría.md`.
+- QR: run `47347303505` SUCCESS, 84 ejecuciones/0 incidencias; cuatro embeds HTTP 200, frame cargado y `playerReady=true`; no se certifica reproducción (`playbackVerified=false`). Pages `47347302631` SUCCESS.
+- image13: lámina compuesta excluida; se usan iconos individuales existentes. image14: `m7_testigo_motor.webp` ya publicado. image24: duplicado exacto del warning existente.
+- No se sustituyen diagramas M7. Figuras de fusileras/relés/BCM/CDI permanecen retenidas hasta validación OEM por variante y derechos/procedencia. Sin cambios productivos en este cierre.
+- Siguiente: continuar `MAN-UX-INTRO-IMG-001`, auditoría global de introducción, medios Parte I y correspondencia restante entre las siete fuentes y diez módulos; no volver a insertar recursos ya cubiertos.

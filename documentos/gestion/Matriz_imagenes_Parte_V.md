@@ -53,3 +53,13 @@
 - Los QR image10/11/12/29 están integrados como reproductores YouTube Privacy Enhanced Mode; reproducción, disponibilidad y restricciones de inserción siguen pendientes de QA en navegador real.
 - Las demás figuras técnicas mantienen sus restricciones de identificación de vehículo, validación OEM, seguridad y derechos. Esta matriz no autoriza su publicación.
 - La integración existente de image13/image14 consta en MAN-UX-PARTV-IMG-006C y en el checkpoint. Esta actualización solo corrige la trazabilidad documental; no modifica HTML, CSS ni assets.
+
+
+## Actualización de verificación — 2026-12-04 (MAN-UX-PARTV-IMG-006E/QR-011)
+- Se confirma en `modulos/modulo7.html` que los cuatro QR están representados por los embeds únicos `qtF-RcteLsk`, `gukqmK_ywoU`, `Cn7qpCiL9WU` e `IfSSr1jprfs`, con títulos y host `www.youtube-nocookie.com` correctos.
+- QA runtime `47347303505` SUCCESS: 84 ejecuciones, 0 incidencias; los cuatro frames respondieron HTTP 200, cargaron y expusieron elemento de video / `playerReady=true`. `playbackVerified=false`: no se simula reproducción audiovisual completa. Pages `47347302631` SUCCESS.
+- M7 tiene 11 etiquetas `img` en HTML, de las cuales 10 son informativas/visuales y una es icono decorativo con alt vacío. Las figuras de relé y cableado ya publicadas pertenecen a contexto anterior y permanecen con sus advertencias de no universalidad; no se sustituyen por medios de Parte V.
+- image13 se mantiene excluida como lámina compuesta; M7 usa los dos iconos individuales lock/unlock existentes. image14 está publicada como `m7_testigo_motor.webp`, con transparencia y alt descriptivo.
+- image24 es duplicado exacto de `warning_icon.png`; no duplicar.
+- La inspección individual y el mapa fuente→contexto de los 31 medios están completados. Las figuras técnicas no integradas siguen retenidas por falta de documentación OEM/variante exacta, confirmación de terminales/polaridad, procedencia/licencia o pertinencia contextual. La matriz registra la decisión de exclusión/retención; no constituye autorización para publicar.
+- No se realizan cambios en HTML/CSS/JS ni assets en esta actualización documental.

@@ -851,7 +851,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-PARTV-IMG-006 — cotejar y ubicar figuras del DOCX Parte V
 - **Fase:** auditoría de recursos visuales.
-- **Estado:** abierta; contacto visual e inventario preliminar realizados.
+- **Estado:** subfase de inventario/cotejo completada; publicación selectiva de medios técnicos permanece bloqueada por validación OEM, procedencia/derechos y reproducción audiovisual manual.
 - **Objetivo:** relacionar los 31 medios del DOCX Parte V con los assets existentes y las secciones correctas de M7/M9 u otros módulos, identificando recursos sin uso, QR, duplicados y figuras que requieren exclusión.
 - **Hallazgos iniciales:** M7 referencia 7 imágenes. Los diagramas fuente de relé image4/image18/image23 no son intercambiables por similitud; las fotografías de fusileras y cableado requieren cotejo con sus apartados; los QR requieren validar destino y permisos; el asset m2_empalmes_2 no es la misma fotografía que image26.
 - **Restricciones:** no asignar por nombre ni orden de archivo; no publicar QR con destino desconocido; no reemplazar diagramas de relay/ignición sin validar terminales, polaridad y aplicación; no reconstruir fotografías ni pinouts.
@@ -1087,3 +1087,21 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se corrige la asignación histórica: el destino es M3, no M2 (Sistemas GPS). No se duplicó contenido ni se modificó HTML.
 - Smart Key permanece pendiente de confirmación OEM/responsable técnico por modelo; el PPTX describe arranque con una pulsación y pedales, mientras que el PDF describe además un modo de ignición de dos pulsaciones.
 - Auditoría/plan: Auditoria_MAN-SRC-074.md, Plan_MAN-SRC-074.md.
+
+
+
+### MAN-UX-PARTV-IMG-006E — cierre de cotejo visual y estado de publicación (2026-12-04)
+- **Estado:** inventario y cotejo contextual de los 31 medios completados; integración selectiva ya realizada para image13 (iconos individuales) e image14 (testigo). La subfase de auditoría queda cerrada; la publicación de las figuras retenidas continúa bloqueada por requisitos OEM/derechos/pertinencia.
+- QA de QR: run `47347303505` SUCCESS (84 ejecuciones, 0 incidencias); los cuatro embeds con IDs únicos, títulos/host correctos, HTTP 200, frame cargado y reproductor listo. No se certifica reproducción audiovisual (`playbackVerified=false`). Pages `47347302631` SUCCESS.
+- M7 revisado en HEAD `f6cb59368b3bf4b1bfd8de382350e7e994df2642`: las figuras existentes de relé/cableado no se sustituyen por figuras de Parte V. image24 reutiliza el warning existente; no se crea duplicado.
+- Las imágenes de fusileras, relés, BCM, CDI, señales de ignición y ejemplos de vehículos quedan excluidas de publicación general hasta validar marca/modelo/año/configuración, diagrama OEM y aprobación técnica. Los medios sin procedencia/licencia confirmadas también permanecen retenidos.
+- Auditoría de 31 medios y decisiones actualizada en `Matriz_imagenes_Parte_V.md` y `Auditoría.md`. No se modifica HTML/CSS/JS/assets.
+- **Pendiente externo:** comprobación manual de reproducción audiovisual y entrega/validación OEM de cada caso técnico si se pretende publicarlo. No bloquear la siguiente tarea editorial por estos recursos retenidos.
+
+
+
+### MAN-UX-PARTV-IMG-006E — cotejo Parte V
+- Auditoría visual individual y contexto DOCX de los 31 medios completados; QR integrados y verificados por QA runtime (run `47347303505` SUCCESS, 84/84, HTTP 200/frame cargado). Reproducción audiovisual manual no certificada.
+- image13 compuesta excluida; iconos lock/unlock individuales ya existentes. image14 ya publicada como `m7_testigo_motor.webp`. image24 duplicado de warning existente.
+- Diagramas/fotografías de fusileras, relés, BCM/CDI permanecen retenidos hasta validación OEM por modelo/configuración y procedencia/derechos. No cambiar HTML/assets por inferencia.
+- Próxima: `MAN-UX-INTRO-IMG-001`, continuar auditoría global Parte I y correspondencia de fuentes/módulos.

@@ -120,3 +120,13 @@ Fecha: 2026-12-04.
 - No se modifica HTML: no hay omisión editorial que justifique duplicar contenido.
 - Smart Key: el PPTX diap. 8 indica una pulsación con freno/embrague para arrancar; el PDF describe dos pulsaciones sin pedales para activar modo ignición y luego arranque. M3 distingue los dos estados; confirmar procedimiento por OEM/modelo antes de generalizar.
 - Auditoría: Auditoria_MAN-SRC-074.md; plan: Plan_MAN-SRC-074.md.
+
+
+
+### MAN-UX-PARTV-IMG-006E — cierre de cotejo visual y estado de publicación (2026-12-04)
+- **Estado:** inventario y cotejo contextual de los 31 medios completados; integración selectiva ya realizada para image13 (iconos individuales) e image14 (testigo). La subfase de auditoría queda cerrada; la publicación de las figuras retenidas continúa bloqueada por requisitos OEM/derechos/pertinencia.
+- QA de QR: run `47347303505` SUCCESS (84 ejecuciones, 0 incidencias); los cuatro embeds con IDs únicos, títulos/host correctos, HTTP 200, frame cargado y reproductor listo. No se certifica reproducción audiovisual (`playbackVerified=false`). Pages `47347302631` SUCCESS.
+- M7 revisado en HEAD `f6cb59368b3bf4b1bfd8de382350e7e994df2642`: las figuras existentes de relé/cableado no se sustituyen por figuras de Parte V. image24 reutiliza el warning existente; no se crea duplicado.
+- Las imágenes de fusileras, relés, BCM, CDI, señales de ignición y ejemplos de vehículos quedan excluidas de publicación general hasta validar marca/modelo/año/configuración, diagrama OEM y aprobación técnica. Los medios sin procedencia/licencia confirmadas también permanecen retenidos.
+- Auditoría de 31 medios y decisiones actualizada en `Matriz_imagenes_Parte_V.md` y `Auditoría.md`. No se modifica HTML/CSS/JS/assets.
+- **Pendiente externo:** comprobación manual de reproducción audiovisual y entrega/validación OEM de cada caso técnico si se pretende publicarlo. No bloquear la siguiente tarea editorial por estos recursos retenidos.
