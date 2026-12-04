@@ -1142,3 +1142,11 @@
 - Run `47365727349`: navegación/teclado 156/156 PASS, 0 fallos.
 - Retorno desktop desde M1 mantiene sidebar y TOC visibles: 280 px, 12 grupos, 88 enlaces; screenshot revisado. Drawer móvil sigue funcionando a 360 px.
 - Deep links M1–M12, búsqueda, foco/teclado y anterior/siguiente PASS. MAN-UX-NAV-INDEX-001 COMPLETADA.
+
+
+## MAN-CP-MAN-UX-WARN-CLASS-002 — cierre (2026-12-04)
+- M1–M10: 21 cuadros `.warning-box`, 17 advertencias y 4 notas importantes; 21/21 con el icono correcto.
+- M4: dos iconos faltantes incorporados. Code Review confirma solo dos inserciones HTML; no cambian textos, procedimientos, CSS, JS ni assets.
+- QA run `47368371395`: responsive 84/84 PASS; M4 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; iconos 34×34 px. Navegación/teclado 156/156 PASS.
+- Axe 26 escaneos/13 páginas: 0 violaciones/0 fatales; REVIEW por incompletos en M2/M7/M8/M10/M12; M4 sin incompletos.
+- Pages build/deploy del HEAD `9222beb` SUCCESS. MAN-UX-WARN-CLASS-002 COMPLETADA.

@@ -36,3 +36,12 @@ Añadir únicamente el icono `warning_icon1.png` a los dos cuadros sin icono de 
 - No se modificó texto, título, estructura interna, CSS ni otros módulos.
 - Resultado estático esperado: 21/21 cuadros con icono; 17 warning_icon1 y 4 warning_icon.
 - Comparación, Code Review y QA pendientes.
+
+
+## Code Review y QA final (2026-12-04)
+- Diff de producción: solo dos inserciones del icono `warning_icon1.png` en M4; no hay cambios de contenido técnico, CSS, JavaScript ni assets.
+- Conteo estático M1–M10: 21/21 cuadros con icono; 17 advertencias y 4 notas.
+- QA run `47368371395`: responsive 84/84 PASS, sin incidencias; M4 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes o errores; iconos de 34×34 px.
+- Navegación/teclado 156/156 PASS. Axe: 26 escaneos, 0 violaciones/0 fatales; estado REVIEW por comprobaciones incompletas en M2, M7, M8, M10 y M12; M4 sin incompletos.
+- Pages build/deploy para HEAD `9222beb` SUCCESS.
+- MAN-UX-WARN-CLASS-002 COMPLETADA.

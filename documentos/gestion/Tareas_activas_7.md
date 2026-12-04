@@ -590,12 +590,12 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-WARN-CLASS-002 — revisión global de notas importantes frente a advertencias
 - **Fase:** auditoría de clasificación semántica y riesgo.
-- **Estado:** implementación puntual completada; comparación, Code Review y QA pendientes.
+- **Estado:** COMPLETADA. Comparación inversa, Code Review y QA automatizado satisfactorios.
 - **Requisito:** `warning_icon.png` identifica «Nota importante» (observación relevante); `warning_icon1.png` identifica «Precaución/Advertencia/Peligro» cuando ignorarla pueda causar una falla, daño al vehículo, riesgo de seguridad o consecuencia operativa significativa.
 - **Alcance:** revisar cada nota de M1–M10 y clasificarla por consecuencia técnica, no solo por su título actual. Corregir etiqueta/icono cuando la semántica no coincida; conservar las observaciones que no constituyan advertencia.
 - **Criterios:** inventario completo con justificación breve de riesgo, 100% de notas clasificadas, referencias de icono correctas, texto técnico preservado salvo aprobación, revisión estática y QA visual. No asumir que la tarea previa MAN-UX-WARN-ICONS-001 cubrió notas fuera de sus 12 bloques.
 
-- **Inventario ampliado:** 21 cuadros `.warning-box` en M1–M10; 17 advertencias y 4 notas importantes. Diecinueve tienen icono correcto; dos cuadros de M4 carecen de icono.
+- **Inventario final:** 21 cuadros `.warning-box` en M1–M10; los 21 tienen icono correcto: 17 advertencias (`warning_icon1.png`) y 4 notas importantes (`warning_icon.png`).
 - **Clasificación revisada:** M1 regla de fusibles = nota importante (sin afirmar que Add-a-Fuse sea universal); M2 precaución de terminal negativa y recomendación de conexión directa por falla de conector = advertencias; M3 nota de seguridad crítica = advertencia; las dos notas de formulario/registro = importantes; M4 riesgos de soldadura = advertencia; M5 medición de multímetro y desconexión de batería = advertencias, mantenimiento de herramientas = importante; M7 relé ilustrativo = advertencia; M9 alto voltaje = peligro.
 - **Hallazgos fuera de cuadro:** M2 discrepancia 8–36 V frente a etiquetas 8–32 V debe destacarse como advertencia; M5 advertencia sobre batería no desconectada automáticamente y cables SRS/airbag deben destacarse con icono de advertencia; M3 dos cuadros etiquetados «PRECAUCIÓN» describen integridad documental/registro, no peligro inmediato y deben renombrarse «IMPORTANTE» manteniendo icono note.
 - **Respaldos exactos:** M2 `a4b85de49a4edf5442ddbcbd9f71f19bb8aaefd6`; M3 `67cc1b96601f64e9dde4b16d3e5f046977bcfdf3`; M5 `1cf9ad6ae0aaf4e52c698738e7e3456d48fa2ca7`.
@@ -609,7 +609,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - No se reescribieron procedimientos ni se cambió la regla Add-a-Fuse. Conteo esperado global: 15 cuadros, 11 advertencias y 4 notas importantes.
 - Comparación inversa M2/M3/M5 byte por byte PASS. QA visual navegador pendiente.
 
-- **Verificación estática posterior:** 21 cuadros, 17 advertencias y 4 notas; faltan iconos únicamente en M4 líneas 105 y 124. Las dos etiquetas M3 PRECAUCIÓN fueron sustituidas por IMPORTANTE. PASS.
+- **Verificación estática final:** 21/21 cuadros con icono; M1=1 nota, M2=3 advertencias, M3=1 advertencia/2 notas, M4=4 advertencias, M5=4 advertencias/1 nota, M6=1 advertencia, M7=1 advertencia, M8=2 advertencias, M9=1 advertencia, M10=0. Las dos etiquetas M3 PRECAUCIÓN fueron sustituidas por IMPORTANTE. PASS.
 
 ## MAN-UX-DOC-CONTROL-001 — control documental al final del manual
 - **Fase:** auditoría y reubicación de control de versiones.
@@ -1013,3 +1013,13 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Captura `index-return-desktop-1366.png` revisada: sidebar y tabla de contenido visibles al retornar. En móvil 360 px el panel permanece en el drawer previsto y el botón «Contenido» lo abre.
 - Sin excepciones JS en el retorno; deep links M1–M12, TOC, búsqueda, foco/teclado y anterior/siguiente PASS.
 - Tarea completada; no se requirieron cambios adicionales de código.
+
+
+### Cierre MAN-UX-WARN-CLASS-002 — Code Review y QA (2026-12-04)
+- Comparación `659f18c...a2205b2`: cambio de producción limitado a dos inserciones de `<img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/>` en M4; no cambian textos, títulos, procedimientos, CSS ni scripts. Respaldo previo disponible y revisión inversa satisfactoria.
+- Conteo estático final en M1–M10: 21 cuadros, 17 warning_icon1 y 4 warning_icon; 21/21 contienen el icono correspondiente.
+- QA run `47368371395` (commit `a2205b2`): Chromium responsive 84/84 PASS, 0 incidencias; M4 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; cuatro iconos de 34×34 px en cada viewport, sin discrepancias.
+- Navegación/teclado 156/156 PASS, 0 fallos.
+- Axe-core: 26 escaneos en 13 páginas, 0 violaciones y 0 hallazgos fatales. Estado global REVIEW por comprobaciones incompletas en M2 (contraste de captions parcialmente cubiertas), M7 (iframes externos no auditables por axe) y M8/M10/M12 (contraste de celdas parcialmente cubiertas); M4 no presenta violaciones ni comprobaciones incompletas.
+- Pages build/deploy del HEAD documental `9222beb` SUCCESS.
+- Tarea cerrada.

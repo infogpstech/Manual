@@ -2244,3 +2244,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_MAN-UX-NAV-INDEX-001-QA.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-INDEX-001 | Cierre QA: navegación 156/156 PASS; retorno desktop conserva sidebar/TOC, drawer móvil y deep links funcionan; sin excepciones JS. |
+
+
+| 2026-12-04 | modulos/modulo4.html, documentos/gestion/Auditoria_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Plan_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002 | Cierre: 21/21 cuadros M1–M10 con icono correcto; Code Review solo dos inserciones M4; responsive 84/84, navegación 156/156, axe 0 violaciones y Pages PASS. |
