@@ -54,3 +54,14 @@
 - Code Review manual: favorable; cambio productivo limitado a M8 8.4.4 y 8.4.6, sin IDs duplicados ni alteración de otras secciones.
 - Comparación: respaldo `720367fd99a606bc47e2a974603a27166c9cd171` verificado idéntico al M8 de HEAD previo. Respaldo temporal eliminado tras comparación y QA.
 - **Resultado:** lote 2 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 continúa EN EJECUCIÓN para el cotejo y migración integral de fuentes DOCX/PDF.
+
+
+## Lote 3 — Completar referencia de apertura en arnés GV300 (2026-12-04)
+
+- **Fuente:** `Manual Borrador_parte III.docx.txt`, sección 2. Ensamble del Arnés Eléctrico / 2.2 Conexiones Principales; corroborado en la página 40 del PDF consolidado y en la imagen fuente `image37.png`.
+- **Cobertura previa:** M4 ya enumera pines 11/6, 14, 3 y 13 para GV300W/GV310LAU, pero no reflejaba la salida amarilla de apertura de seguros que aparece en el esquema de referencia.
+- **Implementación:** se incorpora la función de apertura asociada al conductor amarillo con una advertencia explícita de que presencia, pin y polaridad dependen de la variante y del vehículo. Se remite al procedimiento M7 7.2.2 para identificación y comprobación.
+- **Control de seguridad:** no se añade un número de pin no indicado en la fuente ni se universaliza el color; se exige diagrama específico.
+- **Medios fuente:** las fotografías de arnés GV58LAU/GV300 y el diagrama de conexiones se verificaron visualmente. M4 ya contiene una imagen genérica de arnés; la incorporación de imágenes específicas y la validación de su correspondencia quedan en la auditoría de medios, sin duplicar fotografías.
+- **Respaldo exacto previo:** blob M4 `4d6971a4123bd2a463583240fff05c3fe37da700` (baseline del módulo en el artefacto auditado); se guardará copia exacta en el respaldo temporal.
+- **Estado QA:** pendiente.

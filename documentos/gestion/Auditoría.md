@@ -6096,3 +6096,7 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - QA: HTML5 0 errores/0 warnings; JS 3/3; CSS 0 errores; responsive 136/136 sin incidencias; navegación 200/200; axe 26 escaneos, 0 violaciones/0 críticas-serias. M8 móvil conserva 1 incomplete de contraste en tabla ancha preexistente; escritorio sin incomplete.
 - Code Review manual favorable; backup comparado exactamente y eliminado.
 - Lote 2 completado. Pendiente migración documental integral y auditoría de imágenes/medios.
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 3 M4, inicio (2026-12-04)
+- Parte III / PDF p. 40 muestra en el esquema GV300 una salida amarilla para apertura de seguros, no listada en M4. Se incorpora su función con advertencia de variación por modelo y sin inventar número de pin; se remite a M7 7.2.2.
+- Las fotografías específicas del arnés GV58LAU/GV300 quedan pendientes de cotejo con los assets actuales para evitar duplicaciones.

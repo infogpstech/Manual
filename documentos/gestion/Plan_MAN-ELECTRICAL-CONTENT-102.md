@@ -61,3 +61,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M8 390 px presenta 1 incomplete de contraste en una tabla ancha ya existente; M8 1366 px sin incomplete. Sin errores de página.
 - Code Review manual favorable; solo se modificaron M8 8.4.4 y 8.4.6.
 - Lote 2 aceptado y completado; respaldo temporal eliminado tras su comparación.
+
+
+## Registro de ejecución — lote 3 M4 (2026-12-04)
+- Se cotejó el esquema de arnés GV300 de Parte III/PDF p. 40 con el apartado Unidades GV300 de M4.
+- Se incorporó la salida amarilla de apertura de seguros como función condicionada a variante y vehículo, sin asignar un pin no confirmado. Se enlaza conceptualmente con M7 7.2.2.
+- Queda pendiente decidir incorporación de los medios específicos GV58LAU/GV300 tras la auditoría visual de assets; no duplicar la imagen genérica existente.
+- Respaldo exacto M4: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo4.html.bak`.
+- QA y Code Review pendientes.

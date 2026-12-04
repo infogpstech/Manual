@@ -1689,3 +1689,11 @@
 - Code Review manual favorable; backup M8 comparado byte a byte con baseline (blob `720367fd99a606bc47e2a974603a27166c9cd171`) y eliminado.
 - Lote 2 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN.
 - Próxima etapa: cotejo completo de contenido y figuras; revisar 296 referencias de imágenes DOCX, 645 registros de medios y 24 páginas PDF fallback. Ocho WDP y dos vectores WMF/EMF se convirtieron para inspección; falta confirmar correspondencia visual con los assets actuales antes de decidir reutilización o incorporación.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 3 M4 (2026-12-04)
+- HEAD de inicio: `04cd1abaa184ac9bce4ece0acc5e5184b49a6a12`; rama `redesign/manual-ux-2026-11-30`; main protegida.
+- Fuente: Parte III, sección 2.2, y PDF consolidado página 40. El esquema GV300 muestra una salida amarilla para apertura de seguros, no incluida en el listado M4.
+- Se añade la función con advertencia de variación por variante y vehículo; no se inventa pin ni polaridad. Se remite a M7 7.2.2.
+- Fotografías de arnés GV58LAU/GV300 verificadas en los medios fuente; su incorporación queda pendiente de auditoría de duplicidad.
+- Respaldo M4 temporal: `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo4.html.bak`.
+- Estado: implementación registrada en este commit; QA y Code Review pendientes.

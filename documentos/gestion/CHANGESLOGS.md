@@ -2460,3 +2460,7 @@
 - QA: Nu HTML Checker 0 errores/0 warnings (154 info); JavaScript 3/3; tinycss2 0 errores; Chromium responsive 136/136 sin incidencias; navegación/teclado 200/200; axe 26 escaneos, 0 violaciones y 0 críticos/serios. M8 móvil conserva 1 incomplete de contraste en una tabla ancha preexistente; escritorio sin incomplete.
 - Code Review favorable y comparación exacta contra el baseline M8 completada. Se elimina el respaldo temporal.
 - Lote 2 cerrado; continúa la migración integral y el cotejo de medios fuente.
+
+## 2026-12-04 — MAN-ELECTRICAL-CONTENT-102 (lote 3: función de apertura GV300)
+- Archivo: `modulos/modulo4.html`; se añade la salida amarilla para apertura de seguros que aparece en el esquema de arnés GV300, condicionada a la variante y al vehículo, sin asignar pin no confirmado y remitiendo a M7 7.2.2.
+- QA pendiente; medios específicos de arnés quedan para auditoría de imágenes.
