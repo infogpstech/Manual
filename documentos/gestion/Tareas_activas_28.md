@@ -331,3 +331,10 @@ Fecha: 2026-12-03.
 - Parte VII: los candidatos de consumo acumulado, comparación de consumo parasitario y tensión de batería están presentes en M8 y cotejados con las tablas fuente.
 - Partes III–VI: el informe de paridad no genera candidatos; queda pendiente revisión editorial/Beta más amplia.
 - QA automatizado de M2 pendiente de cierre.
+
+
+### MAN-SOURCE-EXTRACT-SEPARATION-001 — M12, etiquetas de regiones de tabla
+- Estado: corrección directa del HTML aplicada; validación axe pendiente.
+- Se sustituyen las cuatro etiquetas repetidas por nombres únicos y descriptivos para identificación de la unidad, estados LED, accesorios y especificaciones técnicas.
+- Se conserva la corrección del integrador para regeneraciones futuras.
+- QA requerido: axe-core en móvil y escritorio, sin landmark-unique.

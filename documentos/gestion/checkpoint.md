@@ -614,3 +614,10 @@
 - Los candidatos de parte VII corresponden a consumo acumulado, comparación de consumo parasitario y tabla de tensión en reposo. Se cotejaron con M8: cálculos 0,58 mA, ejemplo 180/35/145 mA y todos los rangos de tensión están presentes; la redacción añade cautelas para evitar generalizar ejemplos.
 - El informe no generó candidatos de paridad para partes III–VI. Esto no sustituye la revisión editorial completa ni la Beta.
 - QA del commit M2 en ejecución: run 47243564712. Pages pendiente: run 47243562431. Las ejecuciones anteriores aparecen aún activas/en cola, sin conclusión; no se declaran PASS.
+
+
+## MAN-CP-MAN-SOURCE-EXTRACT-SEPARATION-001 — landmark-unique M12 aplicado en HTML
+- El informe QA 133 (run 47243176172, commit 5a12ea72) confirmó que el HTML remoto todavía contenía cuatro regiones con aria-label genérico repetido, aunque el integrador ya tenía una corrección prevista. La extracción que debía regenerar M12 seguía activa y no había publicado el resultado.
+- Se corrige directamente modulos/modulo12.html con nombres accesibles únicos: identificación física, estados LED, accesorios y especificaciones técnicas.
+- Se mantiene el cambio en scripts/integrar_dashcam_jc371.py para que futuras regeneraciones preserven la unicidad.
+- QA nuevo activado por cambio M12; no se declara resuelto hasta confirmar cero landmark-unique en ambos viewports.

@@ -104,3 +104,5 @@ M11 ST-907: dos imágenes WebP canónicas, sin duplicados; capturas revisadas a 
 
 - [ ] M2: comprobar en la versión física del GV300 la numeración, colores y funciones de los pines 4, 5, 7, 12, 15 y 16 contra la etiqueta/ficha de la revisión instalada.
 - [ ] M2: confirmar que la nota aclara que las entradas/salidas programables no se conectan sin validar su configuración y que los cables no utilizados quedan aislados.
+
+- [ ] M12: comprobar con lector de pantalla que las regiones de identificación, estados LED, accesorios y especificaciones se distinguen por sus nombres accesibles.

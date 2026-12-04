@@ -2059,3 +2059,6 @@
 
 
 | 2026-12-04 | checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-WORD-MIGRATION-002 | Se registra el cotejo de paridad de partes I y VII: se integra la omisión de pines GV300 en M2 y se confirma cobertura de los candidatos de consumo/batería de M8. |
+
+
+| 2026-12-04 | modulos/modulo12.html, checkpoint.md, Tareas_activas_28.md, CHANGESLOGS.md | MAN-SOURCE-EXTRACT-SEPARATION-001 | Se corrigen las cuatro etiquetas accesibles repetidas de M12 en el HTML y se mantiene la protección en el integrador. |
