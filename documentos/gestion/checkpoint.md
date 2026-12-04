@@ -944,7 +944,7 @@
 - HEAD auditado: `24ea15524b947964b237d4c7e861b4cf2affce1a`; rama `redesign/manual-ux-2026-11-30`.
 - Inventario estático: M9 una imagen decorativa; M10 ninguna; M11 dos referencias ST-907; M12 26 referencias JC371, con repetición de `dashcam_3e069ce2677dd5c8.webp`.
 - Fuentes a recuperar: `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf`.
-- Pendiente: mapa DOCX, inspección visual individual, SHA/dimensiones, contexto, derechos, datos personales y revisión de alt.
+- Pendiente en ese punto: mapa DOCX, inspección visual individual, SHA/dimensiones, contexto, procedencia/derechos y revisión de alt.
 - Sin cambios HTML/assets. Auditoría/plan: `Auditoria_MAN-UX-GLOBAL-IMG-009.md`, `Plan_MAN-UX-GLOBAL-IMG-009.md`.
 - Se mantiene MAN-UX-INTRO-IMG-001 abierta; M1, Parte V y Parte VII ya revisadas en sus subfases documentadas.
 
@@ -1097,7 +1097,7 @@
 
 ## MAN-CP-MANUAL-FORM-EXAMPLES — estado de formularios ilustrativos (2026-12-04)
 - Formularios de ejemplo de M3, M11 y M12 se mantienen en sus contextos documentales.
-- La revisión pendiente de la matriz Parte II se limita a derechos/pertinencia del recurso hdphoto1 y cotejo visual de los demás medios; no hay tarea de privacidad abierta para formularios de ejemplo.
+- La revisión pendiente de la matriz Parte II se limita a derechos/pertinencia del recurso hdphoto1 y cotejo visual de los demás medios; los formularios de ejemplo se conservan en su contexto documental.
 
 
 ## MAN-CP-MAN-UX-GLOBAL-IMG-009 — cierre de inventario editorial M9–M12 (2026-12-04)

@@ -2273,3 +2273,6 @@
 
 
 | 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoria_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Plan_MAN-UX-DASHCAM-AI-010.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-DASHCAM-AI-010 | Cierre de auditoría interna DOCX/PDF y 33 medios raster; duplicado de carretera ya resuelto y alt de carretera/LED corregidos; validación OEM independiente queda como seguimiento externo. |
+
+
+| 2026-12-04 | documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MANUAL-DOCS-CLEANUP | Se simplifican registros antiguos de auditoría para mantenerlos centrados en contexto, procedencia y derechos de los medios, sin notas editoriales innecesarias sobre formularios ilustrativos. |

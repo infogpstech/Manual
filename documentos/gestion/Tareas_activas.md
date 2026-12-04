@@ -834,7 +834,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - La inspección confirma que muestra la etiqueta GV300W, su conector y la tabla lateral de pines. El contexto de origen la relaciona con la familia GV300.
 - La misma fotografía ya está publicada como `assets/images/m2_etiqueta_gv300w_redacted.webp`, bajo «Identificación de etiquetas GV300LAU y GV300W» en M2. El asset publicado difumina el código de barras y el IMEI.
 - Decisión: reutilizar el asset existente; no publicar el original con el identificador legible ni crear una copia. Ubicación y pie de imagen existentes son adecuados.
-- Inspección visual fuente/asset, contexto y privacidad: PASS. La matriz 004 permanece abierta para image1.jpeg, hdphoto1.wdp e image14.
+- Inspección visual de fuente/asset y contexto: PASS. La matriz 004 permanece abierta para image1.jpeg, hdphoto1.wdp e image14.
 - Plan: `documentos/gestion/Plan_implementacion_UX076.md`.
 
 
