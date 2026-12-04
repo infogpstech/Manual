@@ -178,13 +178,24 @@ document.addEventListener("DOMContentLoaded", () => {
     const active = toc.querySelector(`a[href$="#${CSS.escape(decodeURIComponent(location.hash.slice(1)))}"]`);
     if (active) active.setAttribute("aria-current", "location");
   }
+  let focusWasInsideSidebarBeforeOutsideClick = false;
+  layout.addEventListener("pointerdown", event => {
+    focusWasInsideSidebarBeforeOutsideClick =
+      layout.classList.contains("nav-open") &&
+      !sidebar.contains(event.target) &&
+      !toggle.contains(event.target) &&
+      sidebar.contains(document.activeElement);
+  });
   layout.addEventListener("click", event => {
     if (layout.classList.contains("nav-open") && !sidebar.contains(event.target) && !toggle.contains(event.target)) {
       const clickedControl = event.target.closest('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
-      const focusWasInsideSidebar = sidebar.contains(document.activeElement);
+      const focusWasInsideSidebar = sidebar.contains(document.activeElement) || focusWasInsideSidebarBeforeOutsideClick;
+      focusWasInsideSidebarBeforeOutsideClick = false;
       closeMenu();
       if (clickedControl) focusElement(clickedControl);
       else if (focusWasInsideSidebar) toggle.focus();
+    } else {
+      focusWasInsideSidebarBeforeOutsideClick = false;
     }
   });
   document.addEventListener("keydown", event => {

@@ -1307,3 +1307,10 @@
 - QA anterior: 160/161; el drawer cerró correctamente y el foco quedó fuera, pero la aserción exigía volver siempre al toggle.
 - Ajustada la aserción: aceptar foco en toggle o control externo que recibió el clic, siempre que el sidebar quede oculto y el foco no permanezca dentro del panel oculto ni en `body`.
 - Sin cambios en `navigation.js`.
+
+
+## MAN-CP-MAN-UX-NAV-075 — fix de foco en backdrop (QA pendiente)
+- Reproducción real: 160/161; el drawer cerraba pero el foco terminaba en `body` al pulsar el backdrop.
+- Causa: el navegador desenfocaba el control del sidebar antes del evento `click`; la detección de foco era tardía.
+- Fix: capturar `sidebar.contains(document.activeElement)` en `pointerdown` antes del clic exterior; al cerrar, enfocar el toggle solo cuando el clic no selecciona otro control. Se conserva la prioridad de foco para controles externos seleccionados.
+- Harness actualizado para exigir el retorno al toggle en el backdrop no enfocable. QA Chromium pendiente.

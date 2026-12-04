@@ -2323,3 +2323,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Se flexibiliza la aserción de clic exterior: valida drawer oculto y foco fuera del panel, sin forzar el toggle si otro control recibió el clic. QA pendiente. |
+
+
+| 2026-12-04 | assets/js/navigation.js, scripts/qa/navigation-manual.cjs, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-075 | Fix: capturar foco previo al clic exterior en pointerdown para evitar que el foco termine en body; restaurar toggle solo si no se seleccionó otro control. QA pendiente. |

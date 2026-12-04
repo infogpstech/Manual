@@ -381,11 +381,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-NAV-075 — foco después de navegación desde TOC
-- **Estado:** harness ampliado para probar foco real y estados del drawer; QA Chromium pendiente.
-- La implementación existente cierra el sidebar al seleccionar un enlace, enfoca destinos de hash y mantiene el foco en el control externo seleccionado al cerrar por clic fuera. Se verificará en navegador, no solo por inspección estática.
+- **Estado:** corrección implementada tras reproducir un defecto real de foco en clic exterior; QA Chromium pendiente.
+- La implementación cierra el sidebar al seleccionar un enlace, enfoca destinos de hash y mantiene el foco en el control externo seleccionado al cerrar por clic fuera. Se corrigió la pérdida de foco al pulsar el backdrop: el estado del foco se captura en `pointerdown` antes de que el navegador lo traslade a `body`. Se verificará en navegador, no solo por inspección estática.
 - La prueba ahora comprueba: navegación entre módulos desde TOC, drawer oculto, foco fuera del sidebar, hash directo, recarga, atrás/adelante, clic en el backdrop y comunicación de fetch fallido mediante `role=status`. El drawer móvil es modal; al pulsar el backdrop se valida que cierre y que el foco no permanezca dentro del panel oculto. Puede quedar en el toggle o en el control externo que recibió el clic.
 - Script: `scripts/qa/navigation-manual.cjs`. Respaldo previo: `documentos/gestion/respaldo/2026-12-04_MAN-UX-NAV-075/navigation-manual.cjs`.
-- No se cambia `navigation.js` en esta fase; solo se amplía la cobertura automatizada para detectar defectos reales.
+- Se modifica `navigation.js` para capturar el foco previo al clic exterior; el harness exige ahora que el backdrop cierre el drawer y restaure foco al toggle cuando no se selecciona otro control.
 
 
 ### MAN-UX-A11Y-076 — contraste y accesibilidad visual

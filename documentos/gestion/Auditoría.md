@@ -5889,3 +5889,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - La segunda ejecución obtuvo 160/161 PASS. El único fallo era una aserción demasiado estricta: el drawer cerró y el foco salió del sidebar, pero no necesariamente regresó al toggle; el clic en el backdrop puede activar un control externo que recibe el evento.
 - La aceptación se ajustó al comportamiento solicitado: el drawer debe quedar oculto y el foco no debe permanecer dentro del panel oculto ni caer en `body`. No se fuerza el toggle cuando otro control ha recibido el clic.
 - No se modificó `navigation.js`; solo la aserción del harness.
+
+
+### MAN-UX-NAV-075 — corrección real de foco en backdrop (2026-12-04)
+- La ejecución Chromium 160/161 mostró un defecto real: el drawer se cerraba, pero el foco terminaba en `body`. El clic en una zona no enfocable del backdrop hace que el navegador retire el foco del control del sidebar antes del evento `click`; por ello, la lectura de `document.activeElement` dentro del listener era tardía.
+- Se añadió un listener `pointerdown` que registra si el foco estaba dentro del sidebar antes del clic exterior. El listener `click` combina ese estado con el foco actual; si el clic no selecciona otro control, devuelve el foco al toggle. Si sí selecciona un control, mantiene el foco en ese control.
+- El test Playwright vuelve a exigir foco en el toggle para clic en backdrop no enfocable. QA pendiente.
