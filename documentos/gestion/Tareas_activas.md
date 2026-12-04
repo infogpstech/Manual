@@ -770,7 +770,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-INTRO-IMG-001 — restaurar introducción y correspondencia de imágenes
 - **Fase:** implementación editorial y visual, previa a Beta.
-- **Estado:** en curso; auditoría inicial registrada en `Auditoría.md`.
+- **Estado:** IMPLEMENTACIÓN Y AUDITORÍA VISUAL COMPLETADAS. Introducción, presaberes y correspondencia de imágenes M1–M12 cotejadas; QA automatizado PASS. Beta manual se ejecuta al finalizar los pendientes de implementación global.
 - **Objetivo 1 — Introducción:** incorporar en M1, visible al abrir la página y sin depender de un acordeón, los cuatro párrafos originales de «INTRODUCCIÓN» (PDF maestro, p. 5); conservar el texto fuente, encabezado semántico y lectura fluida en móvil/escritorio.
 - **Objetivo 2 — Presaberes:** cotejar DOCX Parte I y PDF pp. 6–8 con el HTML M1; recuperar secciones omitidas y corregir jerarquía/ordinales solo con respaldo documental.
 - **Objetivo 3 — Imágenes:** inspeccionar los 14 medios gráficos recuperados de Parte I; asignar cada figura a sección/módulo según contenido y contexto; incorporar las faltantes y reubicar las incorrectas. No publicar medios con marca de agua o derechos no confirmados.
@@ -784,12 +784,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-UX-INTRO-IMG-001 — avance de implementación
 - Se restauró la introducción completa del PDF maestro p. 5 en M1 mediante una sección visible anterior al primer acordeón (commit `f0154bb2cd4a4cae7ff2438feacfb36ac84ceec3`).
 - Verificación estática: texto fuente inicial y final presentes, posición correcta, cero IDs duplicados.
-- **No cerrar:** faltan presaberes, imágenes, cotejo del resto de módulos, pruebas de navegador y revisión final.
+- **Cierre de implementación:** presaberes I.1.1–I.1.4 completados; los 14 medios de Parte I cotejados; M1 no requiere imágenes informativas adicionales; matriz global de fuentes y medios II–VII revisada en tareas correspondientes. Las figuras sin procedencia/licencia u OEM suficiente se registran en matrices específicas y no se incorporan por inferencia.
 
 
 ## MAN-UX-PRESABERES-002 — completar jerarquía fuente de presaberes en M1
 - **Fase:** recuperación editorial basada en fuente.
-- **Estado:** implementación y revisión estática completadas; QA real pendiente.
+- **Estado:** COMPLETADA. Cuatro apartados en orden, cotejados con Parte I; QA Chromium y axe de M1 PASS.
 - **Hallazgo:** M1 omite los apartados I.1.1–I.1.4 del DOCX Parte I, aunque contiene material suplementario posterior.
 - **Alcance:** incorporar fielmente definición del sistema de rastreo, fundamentos de funcionamiento, componentes del sistema en el vehículo y diferenciación de usos, antes del material suplementario ya existente.
 - **Restricciones:** no eliminar ni reescribir el contenido SMS/GPS vs. rastreador; no añadir instrucciones de instalación, valores eléctricos ni procedimientos no presentes en la fuente.
@@ -1222,3 +1222,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - M5 y M3 revalidados en QA run `47374643241`: responsive global 84/84 PASS; M5 y M3 a 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; navegación 156/156 PASS.
 - Axe M5 y M3: 0 violaciones y 0 incomplete en 390/1366. Pages `47374639636` SUCCESS.
 - MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 COMPLETADAS para su alcance editorial/automatizado; Beta física y lector de pantalla manual siguen como pruebas generales.
+
+
+### Cierre MAN-UX-INTRO-IMG-001 y MAN-UX-PRESABERES-002 — QA M1 (2026-12-04)
+- Introducción PDF p.5 visible antes del primer acordeón; presaberes I.1.1–I.1.4 completos y ordenados. Las 14 imágenes de Parte I están cotejadas; M1 no requiere figuras informativas adicionales.
+- QA run `47374643241`: M1 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores. Axe M1 390/1366: 0 violaciones y 0 incomplete. Navegación global 156/156 PASS; responsive 84/84 PASS; Pages `47374639636` SUCCESS.
+- MAN-UX-INTRO-IMG-001 y MAN-UX-PRESABERES-002 completadas para el alcance editorial y QA automatizado. Beta manual/lector de pantalla permanece en la fase global final.

@@ -2285,3 +2285,6 @@
 
 
 | 2026-12-04 | modulos/modulo3.html, modulos/modulo5.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-TOOLS-DETAIL-007 / MAN-UX-RECEPTION-008 | Cierre revalidado: M3/M5 responsive PASS, navegación 156/156, axe 0 violaciones/0 incomplete en ambos módulos y Pages SUCCESS. |
+
+
+| 2026-12-04 | modulos/modulo1.html, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-INTRO-IMG-001 / MAN-UX-PRESABERES-002 | Cierre M1: introducción y presaberes completos; 14 medios cotejados; QA M1 390/768/1366 PASS, axe 0 violaciones/incomplete, responsive 84/84, navegación 156/156 y Pages SUCCESS. |

@@ -5805,3 +5805,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M5 uso correcto/precauciones y M3 recepción/inspección revalidados en QA `47374643241`: responsive global 84/84; ambos módulos 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores.
 - Navegación 156/156 PASS; axe M3/M5 0 violaciones y 0 incomplete en 390/1366; Pages `47374639636` SUCCESS.
 - Ambas tareas completadas para alcance editorial y QA automatizado.
+
+
+### MAN-UX-INTRO-IMG-001 / MAN-UX-PRESABERES-002 — cierre de M1 (2026-12-04)
+- Introducción completa visible antes del primer acordeón; presaberes I.1.1–I.1.4 completos y en orden.
+- Los 14 medios de Parte I fueron cotejados; M1 no requiere figuras informativas adicionales.
+- QA `47374643241`: M1 390/768/1366 HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores; axe 390/1366 0 violaciones/0 incomplete; navegación 156/156; responsive 84/84; Pages `47374639636` SUCCESS.
+- Ambas tareas COMPLETADAS para alcance editorial/automatizado; Beta manual se mantiene global.

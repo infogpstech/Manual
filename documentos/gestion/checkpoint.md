@@ -1221,3 +1221,9 @@
 - M5 y M3 verificados en QA `47374643241`: 390/768/1366 sin overflow, imágenes rotas, alt ausentes o errores; responsive global 84/84 PASS; navegación 156/156 PASS.
 - Axe M3/M5: 0 violaciones y 0 incomplete en 390/1366. Pages `47374639636` SUCCESS.
 - MAN-UX-TOOLS-DETAIL-007 y MAN-UX-RECEPTION-008 COMPLETADAS para su alcance editorial/automatizado; Beta manual sigue separada.
+
+
+## MAN-CP-MAN-UX-INTRO-IMG-001 / MAN-UX-PRESABERES-002 — cierre (2026-12-04)
+- M1: introducción PDF p.5 visible; presaberes I.1.1–I.1.4 completos; 14 medios Parte I cotejados; no se requieren imágenes informativas adicionales.
+- QA `47374643241`: M1 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; axe 390/1366 0 violaciones/0 incomplete; responsive 84/84, navegación 156/156; Pages `47374639636` SUCCESS.
+- MAN-UX-INTRO-IMG-001 y MAN-UX-PRESABERES-002 COMPLETADAS para alcance editorial y QA automatizado. Beta/lector de pantalla manual sigue como fase global.
