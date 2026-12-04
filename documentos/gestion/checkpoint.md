@@ -1375,3 +1375,9 @@
 - Run `47428754043`: navegación 187/191. Los cuatro fallos se clasifican en tres aserciones obsoletas (conteo M1 y capitalización M11/M12) y una prueba no aislada para `navigateToHash` en no-preference.
 - Reduce pasó en `navigateToHash` y `openSection`; no-preference pasó en `openSection`. No se identifica defecto en producción.
 - Respaldo del harness antes de la iteración: `1be33b9d815aed3e3599aa0932afb6f78878561e`. Se actualizan las expectativas y se aisla la llamada de hash; QA completo pendiente.
+
+
+## MAN-CP-MAN-UX-A11Y-093 — segunda iteración (2026-12-04)
+- Run `47429150097`: navegación 190/191; los cuatro escenarios de comportamiento están verificados en los registros, pero la aserción no-preference falla solo porque el segundo `goto` a URL idéntica no devuelve Response.
+- La prueba usa query string distinto por modo para aislar la navegación y conservar verificación HTTP. Código de producción sin cambios.
+- Respaldo harness: `35282b2de1513cbc410c02ba48a4e151d02b6924`; QA completo pendiente.

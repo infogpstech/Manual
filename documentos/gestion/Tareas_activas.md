@@ -1238,3 +1238,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run `47428754043`: navegación 187/191 PASS; tres aserciones heredadas no coinciden con el DOM vigente (M1 un único enlace de retorno y texto de M11/M12 con capitalización distinta); el caso no-preference requiere aislar la llamada tras `hashchange` y verificar `matchMedia`.
 - Reduce pasó en `navigateToHash` y `openSection`; no-preference pasó en `openSection`. No se identificó defecto en producción.
 - Respaldo exacto del harness antes de la iteración: blob `1be33b9d815aed3e3599aa0932afb6f78878561e`. Se ajusta solo el script de QA; rerun pendiente.
+
+
+### MAN-UX-A11Y-093 — aislamiento de respuesta HTTP (2026-12-04)
+- Run `47429150097`: navegación 190/191 PASS. Los ajustes de aserciones anteriores pasan; la llamada no-preference a `navigateToHash` envía `smooth` y `matchMedia` confirma `false`.
+- El único fallo es la ausencia de Response al navegar dos veces a la misma URL. Se añade query string distinto por modo para aislar cada navegación HTTP; no se cambia producción.
+- Respaldo exacto previo: blob `35282b2de1513cbc410c02ba48a4e151d02b6924`. Rerun completo pendiente.

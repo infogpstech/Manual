@@ -31,3 +31,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Run `47428754043` detectó 4 aserciones fallidas: tres expectativas antiguas del harness (un enlace M1 y capitalización del texto M11/M12) y una captura no aislada para no-preference.
 - Corregir únicamente las expectativas para que reflejen el DOM vigente y aislar la prueba de navegación mediante `hashchange`, verificando el estado efectivo de `matchMedia` antes de medir.
 - Repetir comparación, Code Review y workflow completo.
+
+
+## Iteración de aislamiento HTTP (2026-12-04)
+- Run `47429150097`: navegación 190/191 PASS. El único fallo es que el segundo `page.goto` a la misma URL no entrega Response, aunque el comportamiento `smooth` se verificó correctamente.
+- Añadir query string distintivo por modo (`?motion=reduce` / `?motion=no-preference`) para que cada navegación sea independiente y el estado HTTP verificable.
+- Repetir workflow completo y revisar todos los informes.

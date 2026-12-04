@@ -2350,3 +2350,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Se diagnostican cuatro fallos de la primera ejecución: tres expectativas obsoletas del harness y una captura no aislada para no-preference. Se ajustan las pruebas, sin cambios de producción. Rerun pendiente. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-A11Y-093.md, documentos/gestion/Plan_MAN-UX-A11Y-093.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-A11Y-093 | Se aísla la navegación HTTP por preferencia de movimiento mediante query string distintivo; el comportamiento smooth ya estaba confirmado. Sin cambios de producción. Rerun pendiente. |

@@ -241,7 +241,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   });
   for(const mode of ['reduce','no-preference']){
    await motionPage.emulateMedia({reducedMotion:mode});
-   const response=await motionPage.goto('http://127.0.0.1:4173/modulos/modulo1.html#inicio-modulo',{waitUntil:'networkidle',timeout:60000});
+   const response=await motionPage.goto('http://127.0.0.1:4173/modulos/modulo1.html?motion='+mode+'#inicio-modulo',{waitUntil:'networkidle',timeout:60000});
    await motionPage.waitForFunction(()=>window.__scrollIntoViewCalls?.some(call=>call.id==='inicio-modulo'),{timeout:15000});
    const expected=mode==='reduce'?'auto':'smooth';
    const expectedReduce=mode==='reduce';

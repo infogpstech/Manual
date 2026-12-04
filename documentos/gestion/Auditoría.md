@@ -5949,3 +5949,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Run `47428754043`: navegación 187/191; los tres fallos de M1/M11/M12 corresponden a expectativas obsoletas del harness, no a rutas o etiquetas rotas.
 - La llamada inicial de `navigateToHash` para no-preference no quedó aislada de la carga previa; se ajusta la prueba para verificar `matchMedia`, limpiar el registro y disparar `hashchange` controlado.
 - Reduce validado en navegación y `openSection`; no-preference validado en `openSection`. Sin cambios de producción.
+
+
+### MAN-UX-A11Y-093 — segunda iteración de QA (2026-12-04)
+- Run `47429150097`: 190/191 comprobaciones. `navigateToHash` y `openSection` pasan para reduce; `openSection` pasa para no-preference. `navigateToHash` también produce `smooth` correctamente, pero la aserción HTTP no recibe Response al repetir URL idéntica.
+- Se diferencia la URL por modo en el harness; no se identifica defecto de producción.

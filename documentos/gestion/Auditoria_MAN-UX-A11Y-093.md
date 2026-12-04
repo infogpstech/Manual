@@ -34,3 +34,10 @@ Validar en Chromium el comportamiento de desplazamiento de los dos puntos de ent
 - Reduce pasó para ambos puntos de entrada; `openSection` también pasó en no-preference. No se identifica fallo en código de producción.
 - Respaldo exacto del harness antes de esta iteración: blob `1be33b9d815aed3e3599aa0932afb6f78878561e`; el respaldo inicial sigue siendo `2cb393b66e6e3906e1e3182777e265014708c83c`.
 - Revisión y QA repetidos pendientes; producción permanece sin cambios.
+
+
+## Segunda ejecución Chromium — aislamiento de navegación (run 47429150097)
+- Navegación: 190/191 PASS. Las cuatro comprobaciones previas de la iteración anterior ya pasan; los cuatro escenarios de movimiento se ejecutan y tres validan correctamente.
+- Único fallo: el segundo `page.goto` reutilizó exactamente la misma URL y Playwright no entregó un objeto Response en esa navegación; el evento `hashchange` sí registró `behavior: smooth` y `matchMedia` confirmó no-preference. No es un fallo de producción.
+- Se diferencia la URL de cada modo mediante un query string de prueba para obtener respuesta HTTP independiente, manteniendo el mismo documento y hash.
+- Respaldo exacto del harness antes de esta iteración: blob `35282b2de1513cbc410c02ba48a4e151d02b6924`. Producción intacta; rerun pendiente.
