@@ -1729,3 +1729,11 @@
 - Se conserva íntegro el texto una sola vez en el acordeón final y se traslada el logotipo Tracklink al cierre. Se acorta el título del acordeón de registro de IMEI.
 - Respaldo exacto M12 temporal: `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo12.html.bak`.
 - Estado: implementación preparada; QA y Code Review pendientes.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre QA lote 4 M7 (2026-12-04)
+- Commit funcional: `ec9472c3028d9d9b0b36229762d5f57f1bb31398`.
+- QA HTML5 run `47448731046` SUCCESS: 154 info, 0 errores/0 warnings; CSS tinycss2 0 errores.
+- QA visual run `47448730906` SUCCESS: responsive 136/136 sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M7 móvil/escritorio 0 violaciones y 0 pageErrors; 1 incomplete por viewport debido a iframes YouTube preexistentes.
+- Code Review manual favorable; backup M7 comparado byte a byte con baseline blob `c0c428d6b84a62a577a96f27d9e8724edb2183a4` y eliminado.
+- Lote 4 COMPLETADO. El lote 5 M12 ya está implementado en commit `2022f447fa4c50cce444fe1f3af228b92a584521`; QA pendiente.
