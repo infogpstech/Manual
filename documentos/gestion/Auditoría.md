@@ -5724,3 +5724,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-UX-WARN-CLASS-002 — implementación (2026-12-04)
 - M4 incorpora `warning_icon1.png` en sus dos cuadros de riesgo que carecían de icono.
 - Sin cambios de texto, procedimientos, CSS ni otros módulos. QA pendiente.
+
+
+### MAN-UX-NAV-INDEX-001 — cierre verificado (2026-12-04)
+- Run `47365727349`: 156/156 comprobaciones PASS. El retorno al índice desde M1 conserva sidebar y TOC visibles en escritorio; captura revisada. Móvil mantiene drawer responsive.
+- Deep links M1–M12, búsqueda, foco/teclado, anterior/siguiente y retorno al índice sin excepciones JS.

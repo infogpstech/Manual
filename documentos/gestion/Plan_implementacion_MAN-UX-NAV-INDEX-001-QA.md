@@ -40,3 +40,9 @@ Sidebar visible tras volver desde M1 en escritorio; TOC cargado; no hay errores 
 - Workflow completo: responsive 67/67 PASS; navegación 110/110 PASS; Pages run 47120403215 SUCCESS.
 - axe-core: 0 violaciones y 0 hallazgos fatales; estado REVIEW por tres nodos incomplete (iframes M7 y tablas M8/M10), que requieren revisión manual y no se declaran aprobados.
 - Resultado: MAN-UX-NAV-INDEX-001 COMPLETADA.
+
+
+## Cierre MAN-UX-NAV-INDEX-001
+- QA Chromium 156/156 PASS; el retorno desktop mantiene sidebar/TOC visibles (280 px, 12 grupos, 88 enlaces), sin excepciones JS.
+- Móvil conserva el drawer responsive; botón «Contenido» y búsqueda funcionan.
+- Tarea completada sin cambios adicionales de código.

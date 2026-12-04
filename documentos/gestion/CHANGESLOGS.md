@@ -2241,3 +2241,6 @@
 
 
 | 2026-12-04 | modulos/modulo4.html, documentos/gestion/Auditoria_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Plan_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002 | Se añaden los iconos de advertencia faltantes a dos cuadros de riesgo M4; sin cambios de texto, procedimientos ni CSS. QA pendiente. |
+
+
+| 2026-12-04 | documentos/gestion/Tareas_activas_7.md, documentos/gestion/Plan_implementacion_MAN-UX-NAV-INDEX-001-QA.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-NAV-INDEX-001 | Cierre QA: navegación 156/156 PASS; retorno desktop conserva sidebar/TOC, drawer móvil y deep links funcionan; sin excepciones JS. |

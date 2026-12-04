@@ -418,7 +418,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 
 ## MAN-UX-NAV-INDEX-001 — conservar sidebar al volver al índice principal
 - **Fase:** UX096 — navegación.
-- **Estado:** implementación CSS y Code Review estático completados; QA visual real en navegador pendiente.
+- **Estado:** COMPLETADA. QA Chromium confirma sidebar visible al volver al índice en escritorio y comportamiento móvil correcto.
 - **Requisitos iniciales:** al activar «Volver al índice principal», navegar al inicio como ahora, pero conservar visible el panel lateral de contenido en escritorio.
 - **Requisitos derivados:** determinar si el cierre procede de lógica de navegación, detección de viewport, estado persistente o inicialización; mantener el comportamiento móvil actual salvo necesidad; no romper deep links, hash, foco, accesibilidad ni navegación entre módulos.
 - **Criterios de aceptación:** en escritorio el índice carga con sidebar visible y estado correcto; navegación directa y retorno funcionan; en móvil el panel conserva el comportamiento responsive previsto; sin duplicar listeners ni estados.
@@ -1005,3 +1005,11 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - M4: se insertó `warning_icon1.png` en los cuadros «Precaución con la batería y los sistemas de seguridad» y «Advertencia técnica».
 - No se alteraron textos ni procedimientos; solo dos inserciones de icono.
 - Conteo esperado M1–M10: 21 cuadros con icono, 17 warning_icon1 y 4 warning_icon.
+
+
+### Cierre MAN-UX-NAV-INDEX-001 — QA Chromium (2026-12-04)
+- Run `47365727349`: navegación 156/156 PASS, 0 fallos.
+- Prueba específica: «Retorno desktop conserva sidebar y TOC» PASS; sidebar visible, `aria-hidden=false`, 280 px, 12 grupos y 88 enlaces al volver desde M1.
+- Captura `index-return-desktop-1366.png` revisada: sidebar y tabla de contenido visibles al retornar. En móvil 360 px el panel permanece en el drawer previsto y el botón «Contenido» lo abre.
+- Sin excepciones JS en el retorno; deep links M1–M12, TOC, búsqueda, foco/teclado y anterior/siguiente PASS.
+- Tarea completada; no se requirieron cambios adicionales de código.

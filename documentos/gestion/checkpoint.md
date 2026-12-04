@@ -1136,3 +1136,9 @@
 - M4: dos cuadros de riesgo ahora incluyen `warning_icon1.png` (batería/sistemas de seguridad y advertencia técnica de CDI/ECU/bobina).
 - Sin cambios de texto, procedimientos, CSS ni otros módulos. M4 respaldado en `documentos/gestion/respaldo/2026-12-04_MAN-UX-WARN-CLASS-002/modulos__modulo4.html`.
 - Conteo esperado M1–M10: 21 cuadros, 17 advertencias y 4 notas. Comparación/Code Review/QA pendientes.
+
+
+## MAN-CP-MAN-UX-NAV-INDEX-001 — cierre (2026-12-04)
+- Run `47365727349`: navegación/teclado 156/156 PASS, 0 fallos.
+- Retorno desktop desde M1 mantiene sidebar y TOC visibles: 280 px, 12 grupos, 88 enlaces; screenshot revisado. Drawer móvil sigue funcionando a 360 px.
+- Deep links M1–M12, búsqueda, foco/teclado y anterior/siguiente PASS. MAN-UX-NAV-INDEX-001 COMPLETADA.
