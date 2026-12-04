@@ -1663,3 +1663,12 @@
 - Se evitó repetir M4 (12/24 V, baterías y relés), M5 (multímetro) y M7 (identificación de señales/cortes); el detalle de diagnóstico del alternador permanece para el módulo correspondiente.
 - Respaldo exacto M1: blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`, guardado en `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`.
 - **Estado:** implementación registrada; QA, Code Review y comparación final pendientes. Siguiente: ejecutar CI y corregir hallazgos sin ampliar el alcance.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 1 M1 (2026-12-04)
+- Commit funcional: `aecaf8057cd765621c5b9a81473443428eadfce9`; HEAD de cierre de QA antes de este commit documental: `aecaf8057cd765621c5b9a81473443428eadfce9`.
+- QA HTML5 run `47444435813` SUCCESS: 154 info, 0 errores/0 warnings; JS 3/3 y CSS tinycss2 0 errores.
+- QA visual run `47444435734` SUCCESS: responsive 136/136, 0 incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios, 0 pageErrors. M1 390/1366 sin violaciones ni incomplete (46/51 reglas PASS). REVIEW global por 7 incomplete preexistentes en M2/M7/M8/M10/M12.
+- Code Review manual favorable; backup M1 comparado byte a byte con el baseline (blob `c0ec5194ab0e29665bf486b0b08f08e5cee2def6`) y eliminado tras aceptación.
+- Lote 1 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN para cotejo/migración de los contenidos y figuras restantes de todos los DOCX/PDF hacia M1–M12.
+- Próxima acción: continuar la matriz de paridad desde las omisiones y paráfrasis revisables de Word/PDF; conservar el principio de no duplicar contenido.

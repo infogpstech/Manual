@@ -37,3 +37,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Se priorizó explicar el funcionamiento integrado del sistema eléctrico y la función/ubicación orientativa de sus componentes; los procedimientos de medición, selección, conexión e intervención permanecen en sus módulos.
 - Respaldo exacto previo creado para M1: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`.
 - Aceptación pendiente: revisar diff frente al respaldo, validar HTML, ejecutar QA CI y Code Review; no cerrar el lote hasta disponer de resultados.
+
+## Cierre de aceptación — lote 1 (2026-12-04)
+- Comparación contra respaldo exacto: PASS; el respaldo coincide con el blob original de M1.
+- Nu HTML Checker: 0 errores, 0 warnings; 154 info. JavaScript 3/3 PASS; tinycss2 0 errores.
+- Chromium: responsive 136/136 PASS, 0 incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticas/serias, 0 pageErrors. M1 390/1366: 0 violaciones y 0 incomplete. Estado global REVIEW por 7 incomplete preexistentes en M2/M7/M8/M10/M12.
+- Code Review manual favorable; no se detectan cambios fuera del alcance M1 1.2.
+- Lote 1 aceptado y completado. Se elimina el respaldo temporal tras su comparación. La tarea principal sigue abierta para la migración integral.

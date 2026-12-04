@@ -2446,3 +2446,8 @@
 - Archivos: `modulos/modulo1.html`, `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo1.html.bak`, auditoría, plan, tareas activas, Auditoría.md y checkpoint.md.
 - Se amplía el apartado 1.2 con el funcionamiento del sistema eléctrico, batería, alternador/sistema de carga, fusileras/fusibles, relés, masa, señales BAT+/ACC/IGN y tabla de ubicaciones orientativas. Se conservan procedimientos y explicaciones detalladas en M3/M4/M5/M7 para evitar duplicaciones.
 - QA HTML5, responsive, navegación, axe y Code Review pendientes; el lote no se declara cerrado.
+
+## 2026-12-04 — MAN-ELECTRICAL-CONTENT-102 (QA y cierre del lote 1 M1)
+- QA: Nu HTML Checker 0 errores/0 warnings (154 info); JavaScript 3/3; tinycss2 0 errores; responsive 136/136 sin incidencias; navegación/teclado 200/200; axe 26 escaneos, 0 violaciones y 0 críticos/serios. M1 390/1366 sin violaciones ni incomplete.
+- Code Review manual favorable y comparación exacta contra el respaldo original completada. Se elimina el respaldo temporal de M1 tras la verificación.
+- El lote 1 se cierra; MAN-ELECTRICAL-CONTENT-102 continúa abierta para la migración integral de fuentes Word/PDF.

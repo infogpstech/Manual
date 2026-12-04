@@ -21,3 +21,14 @@
 - **Control de duplicidad:** no se replica la selección de relés ni el cálculo de 12/24 V y baterías en serie/paralelo de M4; no se repiten el uso del multímetro de M5 ni los procedimientos de señales/cortes de M7. Se añaden referencias cruzadas a esos módulos.
 - **Cautelas editoriales:** se evita presentar ubicaciones como universales; no se añaden colores ni pines; se conserva la prioridad de diagramas OEM y procedimientos vigentes. No se modifica la recomendación existente sobre batería.
 - **Estado QA:** implementación preparada; validación HTML5, responsive, navegación, axe, comparación contra respaldo y Code Review pendientes de ejecución.
+
+## QA y Code Review — lote 1 M1 (2026-12-04)
+- Commit funcional: `aecaf8057cd765621c5b9a81473443428eadfce9`.
+- Nu HTML Checker run `47444435813`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings. Sintaxis JS 3/3 y tinycss2 0 errores CSS.
+- Chromium responsive run `47444435734`: SUCCESS; 136 ejecuciones, 0 incidencias.
+- Navegación y teclado: 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 hallazgos críticos/serios y 0 pageErrors. M1 móvil 390 px y escritorio 1366 px: 0 violaciones, 0 incomplete; 46 y 51 reglas PASS respectivamente. El reporte global conserva estado REVIEW por 7 comprobaciones incomplete en M2/M7/M8/M10/M12, ajenas al cambio M1.
+- Revisión visual de capturas M1 a 390 y 1366 px: contenido y tabla legibles dentro del flujo; el QA responsive global no detecta overflow ni incidencias.
+- Code Review manual: favorable; cambio productivo limitado al bloque 1.2 de M1. No se detectan IDs duplicados; se preservan encabezados previos, acordeones, navegación, assets y la recomendación sobre batería.
+- Comparación: respaldo `c0ec5194ab0e29665bf486b0b08f08e5cee2def6` verificado idéntico al archivo M1 de HEAD previo. El respaldo temporal se elimina tras la comparación y QA.
+- **Resultado:** lote 1 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN hasta completar el cotejo/migración de los restantes contenidos y figuras de DOCX/PDF.
