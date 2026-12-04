@@ -43,3 +43,14 @@
 - **Implementación:** se amplía solo M8 8.4.4 y 8.4.6 con los detalles faltantes de la fuente. Se mantienen los valores como orientativos y la prioridad de especificaciones del fabricante.
 - **Exclusión por normativa vigente:** no se migra el procedimiento de medición en serie que requiera desconectar la batería ni se recomienda desconectarla; prevalece la regla del manual de no desconexión de batería. Se mantiene la advertencia existente sobre autorización y compatibilidad antes de comparar GPS conectado/desconectado.
 - **Estado QA:** pendiente. No cerrar el lote hasta comparación contra respaldo, Code Review y QA CI.
+
+## QA y Code Review — lote 2 M8 (2026-12-04)
+- Commit funcional: `04005d5dc80668f7bd0f759d58a8000d5d6587ab`.
+- Nu HTML Checker run `47445784016`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings. JavaScript 3/3; tinycss2 0 errores.
+- Chromium responsive run `47445783957`: SUCCESS; 136 ejecuciones, 0 incidencias.
+- Navegación y teclado: 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 hallazgos críticos/serios. M8 390 px: 0 violaciones, 1 incomplete de contraste en tabla ancha preexistente fuera de los párrafos nuevos; M8 1366 px: 0 violaciones y 0 incomplete. 0 errores de página.
+- Revisión visual de capturas M8 a 390 y 1366 px: contenido integrado sin desbordamiento ni incidencias reportadas por Chromium.
+- Code Review manual: favorable; cambio productivo limitado a M8 8.4.4 y 8.4.6, sin IDs duplicados ni alteración de otras secciones.
+- Comparación: respaldo `720367fd99a606bc47e2a974603a27166c9cd171` verificado idéntico al M8 de HEAD previo. Respaldo temporal eliminado tras comparación y QA.
+- **Resultado:** lote 2 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 continúa EN EJECUCIÓN para el cotejo y migración integral de fuentes DOCX/PDF.

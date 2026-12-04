@@ -6090,3 +6090,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Fuente Parte VII, apartados 2.5.6 y 2.5.7, contrastada con M8 8.4.4–8.4.6. Se detectan omisiones puntuales en condiciones de reposo (sensor del capó, accesos, luces y reactivación de módulos) y secuencia de medición del sistema de carga.
 - Se autoriza ampliar únicamente M8 con esos elementos. No se migrará el procedimiento en serie que requiera desconectar la batería, por prevalencia de la norma del manual.
 - Respaldo exacto M8 blob `720367fd99a606bc47e2a974603a27166c9cd171`; QA pendiente.
+
+### MAN-ELECTRICAL-CONTENT-102 — cierre de lote 2 M8 (2026-12-04)
+- Se completa la migración de los detalles faltantes de Parte VII 2.5.6–2.5.7 a M8 8.4.4 y 8.4.6.
+- QA: HTML5 0 errores/0 warnings; JS 3/3; CSS 0 errores; responsive 136/136 sin incidencias; navegación 200/200; axe 26 escaneos, 0 violaciones/0 críticas-serias. M8 móvil conserva 1 incomplete de contraste en tabla ancha preexistente; escritorio sin incomplete.
+- Code Review manual favorable; backup comparado exactamente y eliminado.
+- Lote 2 completado. Pendiente migración documental integral y auditoría de imágenes/medios.

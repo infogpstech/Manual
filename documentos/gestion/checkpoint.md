@@ -1680,3 +1680,12 @@
 - Alcance: modificar solo M8 8.4.4 y 8.4.6. No trasladar la medición en serie que requiera desconectar batería, por prevalencia de la norma vigente.
 - Respaldo exacto M8: blob `720367fd99a606bc47e2a974603a27166c9cd171`, ruta `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo8.html.bak`.
 - Estado: implementación preparada en este commit; QA y Code Review pendientes.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 2 M8 (2026-12-04)
+- Commit funcional: `04005d5dc80668f7bd0f759d58a8000d5d6587ab`; HEAD previo a este commit documental: `04005d5dc80668f7bd0f759d58a8000d5d6587ab`.
+- QA HTML5 run `47445784016` SUCCESS: 154 info, 0 errores/0 warnings; JS 3/3 y CSS tinycss2 0 errores.
+- QA visual run `47445783957` SUCCESS: responsive 136/136 sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M8 390 px tiene 1 incomplete de contraste en tabla ancha preexistente; M8 1366 px sin incomplete; 0 pageErrors.
+- Code Review manual favorable; backup M8 comparado byte a byte con baseline (blob `720367fd99a606bc47e2a974603a27166c9cd171`) y eliminado.
+- Lote 2 COMPLETADO. MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN.
+- Próxima etapa: cotejo completo de contenido y figuras; revisar 296 referencias de imágenes DOCX, 645 registros de medios y 24 páginas PDF fallback. Ocho WDP y dos vectores WMF/EMF se convirtieron para inspección; falta confirmar correspondencia visual con los assets actuales antes de decidir reutilización o incorporación.

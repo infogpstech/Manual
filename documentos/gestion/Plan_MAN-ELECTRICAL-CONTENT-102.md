@@ -53,3 +53,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - No se migró la medición en serie que implique desconexión de batería; prevalece la normativa del manual.
 - Respaldo exacto M8: `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo8.html.bak`.
 - QA y Code Review pendientes.
+
+## Cierre de aceptación — lote 2 M8 (2026-12-04)
+- Comparación contra respaldo exacto: PASS; backup coincide con blob original M8.
+- Nu HTML Checker 0 errores/0 warnings; JS 3/3; CSS tinycss2 0 errores.
+- Chromium responsive 136/136 PASS sin incidencias; navegación/teclado 200/200 PASS.
+- axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M8 390 px presenta 1 incomplete de contraste en una tabla ancha ya existente; M8 1366 px sin incomplete. Sin errores de página.
+- Code Review manual favorable; solo se modificaron M8 8.4.4 y 8.4.6.
+- Lote 2 aceptado y completado; respaldo temporal eliminado tras su comparación.
