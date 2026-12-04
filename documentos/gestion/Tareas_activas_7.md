@@ -660,7 +660,7 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - **Criterios:** text-align: justify solo en el párrafo de introducción; no alterar otros textos de navegación ni el bloque principal de introducción de M1.
 
 ## MAN-SRC-CONTENT-008 — incorporar contenido faltante de fuentes Word
-- **Estado:** contenido seguro de Parte VII incorporado en M6/M8 y verificado estáticamente; QA de navegador pendiente.
+- **Estado:** COMPLETADA para la fase editorial segura. QA Chromium responsive/navegación y Pages verificados; cotejo de los siete DOCX continúa en MAN-SRC-CONTENT-009.
 - **Fuentes:** documentos/fuentes/Manual Borrador_parte I.docx a Manual Borrador_parte VII.docx; artifact de extracción existente 15596249451 (fuentes-extraidas), consultado y descomprimido. Los siete TXT se inspeccionaron; los documentos originales permanecen intactos.
 - **Requisito:** completar el manual web con contenido existente en las partes Word segmentadas, evitando omisiones y duplicaciones.
 - **Brechas confirmadas:** Parte VII contiene capítulos VIII Desinstalación, IX Reactivación y X Revisiones por falla. M6 solo cubre desmontaje de paneles/almacenamiento; M8 contiene triage inicial y tabla de ocho síntomas, pero no desarrolla la revisión editorial segura del dispositivo y la atención del reclamo.
@@ -674,7 +674,8 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Texto de introducción del sidebar justificado.
 - Contenido seguro de Parte VII incorporado en M6 (desinstalación/reactivación) y M8 (fallas/reclamos).
 - Validación estructural final: H1 1–10; acordeones M1–M10 [2,4,1,4,4,7,5,3,2,5]; M6/M8 contienen las secciones nuevas; revisión estática sin alteraciones en las diez páginas restantes fuera de numeración.
-- **Pendientes:** QA de navegador real en desktop/móvil; cotejo editorial completo de los siete DOCX para detectar otras brechas; procedimientos eléctricos OEM/empresa permanecen bloqueados.
+- **QA:** M6 y M8 HTTP 200 en 390/768/1366, sin overflow, imágenes rotas, alt ausentes ni errores; responsive global 84/84 PASS, navegación 156/156 PASS; axe 0 violaciones/0 fatales (REVIEW por incomplete en otros módulos); Pages SUCCESS.
+- **Siguiente:** el cotejo global de brechas continúa en MAN-SRC-CONTENT-009; los procedimientos que requieren validación técnica se gestionan por separado.
 
 ### MAN-SRC-CONTENT-008-A — competencias previas (Parte I)
 - Se detectó que Parte I, sección 2.1 «Conocimientos y Habilidades Básicas», no tenía un apartado equivalente completo en M1.
@@ -1023,3 +1024,10 @@ Continúa Tareas_activas.md y sus continuaciones 2–6. Registro de la auditorí
 - Axe-core: 26 escaneos en 13 páginas, 0 violaciones y 0 hallazgos fatales. Estado global REVIEW por comprobaciones incompletas en M2 (contraste de captions parcialmente cubiertas), M7 (iframes externos no auditables por axe) y M8/M10/M12 (contraste de celdas parcialmente cubiertas); M4 no presenta violaciones ni comprobaciones incompletas.
 - Pages build/deploy del HEAD documental `9222beb` SUCCESS.
 - Tarea cerrada.
+
+
+### Cierre QA MAN-SRC-CONTENT-008 (2026-12-04)
+- QA run `47368371395`: M6 y M8 a 390/768/1366 con HTTP 200, cero overflow horizontal, cero imágenes rotas, cero alt ausentes y cero errores de página/consola/locales.
+- Suite responsive global 84/84 PASS; navegación/teclado 156/156 PASS. Axe: 26 escaneos/13 páginas, 0 violaciones y 0 hallazgos fatales; estado REVIEW por comprobaciones incompletas en M2/M7/M8/M10/M12, no atribuibles a la incorporación editorial M6/M8.
+- Pages build/deploy `47373390626` SUCCESS.
+- Se cierra la fase de incorporación segura de Parte VII en M6/M8. El cotejo de las siete partes fuente continúa en MAN-SRC-CONTENT-009.

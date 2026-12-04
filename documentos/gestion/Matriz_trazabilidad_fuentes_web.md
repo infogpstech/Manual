@@ -1768,3 +1768,9 @@ Esta actualización añade el estado de implementaciones recientes sin sustituir
 | M9 líneas 33–41 | Criterios generales de factibilidad, documentación y suspensión. | Cobertura general; no se inventa lista de modelos. |
 
 **Blobs revisados:** M2 `e7a45ecd639fc13c6a1eb9ee2d6b1ded6a0f95aa`; M4 `3d5e18f4ecc31617200b123123d01262273acf52`; M7 `d8eb475cafe7e4bb69c6bfda485c84c9adacc006`; M9 `9831847eeeefcf320926f9bf7f5d01ff554776e8`. La única diferencia relevante de referencias respecto a la revisión anterior es la nueva numeración de M7 tras la retirada de la imagen compuesta de candados. No se hicieron pruebas eléctricas ni cambios funcionales.
+
+
+### MAN-SRC-CONTENT-008 — QA de M6/M8 (2026-12-04)
+- El contenido editorial seguro de Parte VII ya incorporado en M6 §§6.6–6.7 y M8 (diagnóstico inicial no invasivo/atención de reclamos) supera QA Chromium.
+- M6 y M8: 390/768/1366, HTTP 200, sin overflow, imágenes rotas, alt ausentes ni errores. Responsive global 84/84; navegación 156/156; axe 0 violaciones/0 fatales, REVIEW por incomplete en otros módulos; Pages `47373390626` SUCCESS.
+- Se cierra la fase de implementación segura; la auditoría de cobertura de las partes I–VII sigue en MAN-SRC-CONTENT-009.

@@ -2247,3 +2247,6 @@
 
 
 | 2026-12-04 | modulos/modulo4.html, documentos/gestion/Auditoria_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Plan_MAN-UX-WARN-CLASS-002.md, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-WARN-CLASS-002 | Cierre: 21/21 cuadros M1–M10 con icono correcto; Code Review solo dos inserciones M4; responsive 84/84, navegación 156/156, axe 0 violaciones y Pages PASS. |
+
+
+| 2026-12-04 | modulos/modulo6.html, modulos/modulo8.html, documentos/gestion/Tareas_activas_7.md, documentos/gestion/Matriz_trazabilidad_fuentes_web.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-SRC-CONTENT-008 | Cierre QA de contenido seguro M6/M8: 390/768/1366 PASS, responsive 84/84, navegación 156/156, axe sin violaciones, Pages SUCCESS. La cobertura global sigue en MAN-SRC-CONTENT-009. |

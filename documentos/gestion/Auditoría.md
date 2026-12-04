@@ -5737,3 +5737,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Chromium responsive 84/84 PASS; M4 390/768/1366 sin overflow, imágenes rotas, alt ausentes ni errores; iconos 34×34 px.
 - Navegación/teclado 156/156 PASS. Axe: 26 escaneos, 0 violaciones y 0 fatales; REVIEW por incomplete en M2/M7/M8/M10/M12, no en M4.
 - Pages build/deploy HEAD `9222beb` SUCCESS. Tarea completada.
+
+
+### MAN-SRC-CONTENT-008 — cierre QA (2026-12-04)
+- M6 §§6.6–6.7 y M8: QA Chromium a 390/768/1366, HTTP 200, cero overflow, imágenes rotas, alt ausentes o errores.
+- Suite responsive 84/84 PASS; navegación 156/156 PASS; axe 0 violaciones/0 fatales (REVIEW por incomplete en otros módulos); Pages `47373390626` SUCCESS.
+- Cierre de la fase de contenido seguro incorporado; continúa el cotejo global de fuentes en MAN-SRC-CONTENT-009.
