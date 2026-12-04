@@ -801,3 +801,13 @@
 - Existe una oportunidad visual, pero no se asigna cada imagen a un subtítulo por inferencia. Licencia/procedencia y contexto exacto no están verificados.
 - No se cambió HTML ni assets. Próximo: inspeccionar archivos originales y mapa DOCX uno por uno, verificar derechos y correspondencia; excluir diagramas de circuitos/cableado sin aprobación OEM.
 - Auditoría: `Auditoria_MAN-UX-M6-VISUAL-003.md`.
+
+
+## MAN-CP-MAN-UX-M6-VISUAL-003B — cotejo individual de medios Parte III (2026-12-04)
+- Rama `redesign/manual-ux-2026-11-30`; HEAD de inicio `9eb10b9f6bf8f974edb5fbbec881be047f92a611`.
+- Recuperados artefactos 15802034200 (medios) y 15801679217 (trazabilidad); inspeccionados individualmente los medios image25–42 de Parte III y sus párrafos DOCX.
+- M6 línea 41 ya contiene herramientas plásticas; image27/image31 son duplicados exactos y redundantes. image29/image33.jpeg y image30 podrían ilustrar clips/paneles, pero carecen de modelo/procedencia/licencia acreditados; se retienen.
+- image32/image36.jpeg y image35–42 se excluyen por pertenecer a cableado/instalación; image33.png contiene metadato de posible generación IA; image34/image38 son iconos de advertencia redundantes.
+- Duplicados exactos confirmados: image25/28, image27/31, image29/33.jpeg e image32/36.jpeg.
+- Decisión: no se modifica M6 ni assets; no hay inserción aprobada. Auditoría `Auditoria_MAN-UX-M6-VISUAL-003B.md`, plan `Plan_MAN-UX-M6-VISUAL-003B.md`.
+- Siguiente: continuar MAN-UX-INTRO-IMG-001 con la próxima brecha de medios/módulo sustentada por la matriz global.

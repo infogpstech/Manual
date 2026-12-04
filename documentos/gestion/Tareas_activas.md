@@ -1004,3 +1004,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Parte III image25–42 se describe en la matriz como conectores, herramientas plásticas, paneles, arneses y secuencias de desmontaje; es candidata a cubrir una brecha visual, pero la matriz no asigna cada archivo a un subtítulo exacto de M6.
 - Próximo: recuperar originales y mapa DOCX, inspeccionar uno por uno, confirmar licencia/autoría y correspondencia técnica. Excluir diagramas de circuitos/cableado sin aprobación OEM.
 - No se modificó HTML ni assets. Auditoría: `Auditoria_MAN-UX-M6-VISUAL-003.md`.
+
+
+### MAN-UX-M6-VISUAL-003B — inspección individual Parte III (2026-12-04)
+- Inspección visual y trazabilidad de image25–42 completadas; no se aprueba inserción a M6. La imagen de herramientas ya existente cubre image27/31; image29/30 quedan condicionadas a licencia, procedencia y modelo; cableado/instalación se excluye.
+- Duplicados exactos image25/28, image27/31, image29/33.jpeg e image32/36.jpeg.
+- Auditoría y plan en documentos/gestion; sin modificación de HTML/assets. Próximo: MAN-UX-INTRO-IMG-001, siguiente brecha sustentada por matriz global.
