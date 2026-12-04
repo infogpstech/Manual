@@ -2374,3 +2374,6 @@
 
 
 | 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-SEM-082.md, documentos/gestion/Plan_MAN-UX-SEM-082.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-082 | Se añade prueba runtime de 17 acordeones en M6/M7/M10 para verificar IDs, aria-controls, aria-expanded y transiciones. Sin cambios de producción. QA pendiente. |
+
+
+| 2026-12-04 | scripts/qa/navigation-manual.cjs, documentos/gestion/Auditoria_MAN-UX-SEM-082.md, documentos/gestion/Plan_MAN-UX-SEM-082.md, documentos/gestion/Tareas_activas.md, documentos/gestion/Auditoría.md, documentos/gestion/checkpoint.md, documentos/gestion/CHANGESLOGS.md | MAN-UX-SEM-082 | Cierre: 17 relaciones ARIA de M6/M7/M10 verificadas; navegación 200/200, responsive 84/84 sin incidencias, axe 0 violaciones/0 fatales (REVIEW por incomplete en M2/M7/M8/M10/M12). Solo harness, producción intacta. |

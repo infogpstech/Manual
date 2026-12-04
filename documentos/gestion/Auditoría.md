@@ -5985,3 +5985,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M6/M7/M10 contienen 17 acordeones con paneles adyacentes y IDs: 7, 5 y 5 respectivamente.
 - `main.js` asigna `aria-controls` al ID del panel y actualiza `aria-expanded`; la cobertura automatizada aún no verifica las relaciones reales en Chromium.
 - Se autoriza prueba runtime en harness para 17 pares, sin cambios de producción. Auditoría/plan: `Auditoria_MAN-UX-SEM-082.md`, `Plan_MAN-UX-SEM-082.md`.
+
+
+### MAN-UX-SEM-082 — cierre de relaciones ARIA (2026-12-04)
+- Run `47431552425`: 200/200 navegación/teclado PASS; 17 acordeones de M6/M7/M10 con IDs únicos, `aria-controls`, `aria-expanded`, tipo y transiciones correctas.
+- Responsive 84/84 PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12, status REVIEW.
+- Solo se modifica harness; Code Review favorable. MAN-UX-SEM-082 COMPLETADA.

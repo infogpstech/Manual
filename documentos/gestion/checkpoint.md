@@ -1433,3 +1433,11 @@
 - Respaldo exacto del harness previo: `3e8a9f46013460b669b8c819b75c7e195d293519`.
 - Se añade prueba de 17 acordeones: M6 7, M7 5, M10 5; verifica tipo, adyacencia, IDs únicos, `aria-controls`, `aria-expanded` y restauración del estado.
 - Solo se modifica harness. Code Review y QA pendiente; producción intacta.
+
+
+## MAN-CP-MAN-UX-SEM-082 — cierre runtime ARIA (2026-12-04)
+- Commit de implementación: `8a13d10ba9d2585841bf5cf756a52072ff1092af`; respaldo exacto del harness: `3e8a9f46013460b669b8c819b75c7e195d293519`.
+- Run `47431552425`: navegación/teclado 200/200 PASS; M6 7/7, M7 5/5, M10 5/5. Todos los acordeones cumplen `type=button`, ID único, `aria-controls`, `aria-expanded` y toggle con restauración.
+- Responsive 84 ejecuciones PASS, 0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12, status REVIEW para comprobación manual.
+- Code Review favorable: solo harness, producción intacta. MAN-UX-SEM-082 COMPLETADA.
+- Siguiente pendiente del backlog: MAN-UX-TEST-084 está bloqueada por política del entorno local; MAN-UX-A11Y-085 requiere lector de pantalla manual. Continuar con la siguiente tarea automatizable/no bloqueada.

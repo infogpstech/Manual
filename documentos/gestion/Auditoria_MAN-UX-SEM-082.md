@@ -33,3 +33,10 @@ Sin cambios productivos.
 - Respaldo exacto no versionado del harness: blob `3e8a9f46013460b669b8c819b75c7e195d293519`.
 - Se añade recorrido Chromium de M6/M7/M10 (17 acordeones): tipo de botón, panel adyacente, ID no vacío/único, `aria-controls`, `aria-expanded` inicial y transiciones abrir/cerrar/restaurar.
 - No se modifica código productivo. Code Review y QA completo pendientes.
+
+
+## Cierre de MAN-UX-SEM-082 (2026-12-04)
+- Code Review favorable: cambio limitado al harness Playwright; no se modifica HTML, CSS ni JavaScript productivo.
+- Run `47431552425`: navegación/teclado 200/200 PASS. Los 17 acordeones de M6/M7/M10 cumplen `type=button`, ID único, `aria-controls` correcto, estado `aria-expanded` sincronizado y alternancia abrir/cerrar con restauración.
+- Responsive 84 ejecuciones PASS/0 incidencias. Axe 26 escaneos, 0 violaciones/0 fatales; incomplete en M2/M7/M8/M10/M12 mantiene status REVIEW para evaluación manual adicional.
+- Resultado: MAN-UX-SEM-082 COMPLETADA.

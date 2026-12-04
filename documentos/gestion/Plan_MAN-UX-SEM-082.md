@@ -24,3 +24,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Añadido un caso por módulo M6/M7/M10, con 7/5/5 acordeones esperados.
 - Cada acordeón se activa y vuelve a su estado original; se verifican 17 relaciones y estados ARIA.
 - Respaldo: blob `3e8a9f46013460b669b8c819b75c7e195d293519`. Comparación y QA pendientes.
+
+
+## Cierre (2026-12-04)
+- Respaldo exacto: blob `3e8a9f46013460b669b8c819b75c7e195d293519`. Diff limitado al harness y revisión estática favorable.
+- Run `47431552425`: navegación 200/200 PASS; M6/M7/M10 validan 17 relaciones y transiciones ARIA; responsive 84/84 PASS, 0 incidencias; axe 26 escaneos, 0 violaciones/0 fatales, incomplete en M2/M7/M8/M10/M12.
+- Estado: COMPLETADA, sin cambios de producción.
