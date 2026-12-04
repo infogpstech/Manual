@@ -1466,3 +1466,9 @@
 - Los 153 info son principalmente trailing slash en elementos vacíos. JS `node --check` 3/3 PASS; tinycss2 CSS 0 errores.
 - El JSON fue escrito por Nu a stderr, pero el parser leyó stdout; el artifact inicial conserva el JSON en `stderr.txt`. Workflow corregido para almacenar JSON en `report.json` y generar resumen estructurado; rerun pendiente.
 - Tareas atómicas registradas: MAN-UX-HTML-095, MAN-UX-HTML-096, MAN-UX-SEM-097. No se modificó HTML productivo.
+
+
+## MAN-CP-MAN-UX-TEST-087 — reporte JSON confirmado
+- Run `47433159699` captura JSON correctamente en `report.json`: 160 mensajes, 5 errores, 2 warnings y 153 info; exit code 1 por errores HTML.
+- CSS tinycss2: 0 errores; JS node --check: 3/3 PASS.
+- Se mejora la clasificación del resumen para separar `info/subType=warning` de mensajes informativos. Repetir CI final.

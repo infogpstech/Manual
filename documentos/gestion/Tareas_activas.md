@@ -1346,3 +1346,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ### MAN-UX-TEST-087 — corrección del parser del informe
 - **Estado:** primer run ejecutado; reporte JSON mal capturado, workflow corregido; rerun pendiente.
+
+
+### MAN-UX-TEST-087 — resumen JSON clasificado
+- Run `47433159699`: JSON capturado correctamente; 160 mensajes: 5 errores, 2 warnings y 153 info; JS 3/3 PASS; CSS tinycss2 0 errores.
+- Se ajusta la agregación del resumen para separar los warnings de los mensajes info. Rerun final pendiente.

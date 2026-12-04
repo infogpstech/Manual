@@ -61,14 +61,18 @@ jobs:
                       messages.extend(item.get("messages", []) if isinstance(item, dict) else item if isinstance(item, list) else [])
                   except Exception:
                       pass
-          counts=collections.Counter(str(m.get("type","unknown")) for m in messages)
+          counts=collections.Counter((str(m.get("type","unknown")),str(m.get("subType",""))) for m in messages)
           print("HTML5 messages:", len(messages), dict(counts))
           by_file=collections.defaultdict(collections.Counter)
+          summary=["messages="+str(len(messages)), "counts="+repr(dict(counts))]
           for m in messages:
               source=m.get("url") or m.get("file") or m.get("source") or "archivo no indicado"
-              by_file[source][str(m.get("type","unknown"))]+=1
-              print(f"{source}:{m.get('lastLine',m.get('firstLine','?'))}:{m.get('lastColumn',m.get('firstColumn','?'))} [{m.get('type','unknown')}] {m.get('message','')}")
-          summary=["messages="+str(len(messages)), "counts="+repr(dict(counts))]
+              kind=(str(m.get("type","unknown")),str(m.get("subType","")))
+              by_file[source][kind]+=1
+              if m.get("type")=="error" or m.get("subType")=="warning":
+                  detail=f"{source}:{m.get('lastLine',m.get('firstLine','?'))}:{m.get('lastColumn',m.get('firstColumn','?'))} [{kind}] {m.get('message','')}"
+                  print(detail)
+                  summary.append(detail)
           for source, tally in sorted(by_file.items()):
               summary.append(source+" "+repr(dict(tally)))
           pathlib.Path("qa-html5/summary.txt").write_text("\n".join(summary)+"\n")

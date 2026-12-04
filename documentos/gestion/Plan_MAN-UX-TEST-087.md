@@ -34,3 +34,9 @@ Rama: `redesign/manual-ux-2026-11-30`
 - Se redirige stderr a `report.json`, stdout a `stdout.txt` y se mejora el resumen para contar por `type/subType` y reportar errores/warnings con archivo/línea.
 - Hallazgos reales ya inspeccionados: 5 errores (M3 1, M11 4 en cascada), 2 warnings (M10/M11), 153 info de barras finales.
 - Repetir el workflow para confirmar conteos y artifact estructurado.
+
+
+## Clasificación del resumen (2026-12-04)
+- Run `47433159699` captura JSON correctamente; 5 errores, 2 warnings, 153 info.
+- Se ajusta el contador para separar `info/subType=warning` de mensajes informativos y generar resumen por archivo/severidad.
+- Repetir workflow para validar el resumen final.

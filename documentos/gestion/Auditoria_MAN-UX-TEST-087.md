@@ -39,3 +39,10 @@ La aceptación UX013-A sigue incompleta porque falta una comprobación formal HT
 - JS: los tres `node --check` PASS. CSS: tinycss2, 0 errores.
 - Defecto de instrumentación: el validador emite JSON por stderr; el primer workflow lo guardó en `stderr.txt` mientras el parser leía el `report.json` vacío. Se corrige la redirección/parser y se repetirá para conservar el reporte estructurado.
 - Tareas atómicas: MAN-UX-HTML-095 (M3), MAN-UX-HTML-096 (M11), MAN-UX-SEM-097 (semántica section M10/M11). No se modificó HTML productivo.
+
+
+## Segundo rerun y clasificación (2026-12-04)
+- Run `47433159699` confirma que el JSON se guarda correctamente en `report.json`: 160 mensajes, 5 errores, 2 warnings (`info/subType=warning`) y 153 info.
+- Se conserva el detalle completo en el JSON. Se mejora el resumen para distinguir warning de info y no imprimir los 153 mensajes informativos como si fueran hallazgos accionables.
+- CSS tinycss2: 0 errores; JS node --check: 3/3 PASS. El validator sigue exit code 1 por los 5 errores HTML documentados.
+- El rerun adicional solo ajusta clasificación del resumen; no modifica HTML productivo.
