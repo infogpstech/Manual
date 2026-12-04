@@ -283,3 +283,9 @@
 - Se sustituye la dependencia externa por `css-tree` en CI: parser con posiciones y lexer de propiedades/valores; se conservan JSON y resumen como artifact.
 - El workflow no modifica ni formatea automáticamente `assets/css/style.css`. La validación con Nu HTML Checker `--also-check-css` y tinycss2 permanece como evidencia complementaria.
 - Estado: tercera implementación de QA; ejecución/revisión pendiente.
+
+
+### MAN-UX-CSS-099 — revisión del primer reporte css-tree (2026-12-04)
+- Run `47437482770`: el parser analizó la hoja y el lexer inspeccionó 856 declaraciones; los 68 diagnósticos fueron exclusivamente la limitación documentada de css-tree al evaluar `var()`, no errores CSS confirmados.
+- Ajuste: omitir la comparación semántica de valores que contienen `var()` (sin omitir el parseo estructural), registrar el conteo de declaraciones omitidas y volver a ejecutar.
+- Estado: QA en refinamiento; CSS productivo sin cambios.

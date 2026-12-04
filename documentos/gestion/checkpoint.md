@@ -1589,3 +1589,9 @@
 - Runs W3C CSS Validator `47436953365` y `47437161394`: HTTP 500 tras reintentos; no hay resultado de conformidad ni diagnóstico CSS.
 - Se cambia a validación local reproducible con `css-tree` (parser + lexer CSS) en CI, con informe JSON y resumen. Se mantiene Nu `--also-check-css` y tinycss2 como evidencia complementaria.
 - CSS productivo intacto. Nuevo workflow y script pendientes de ejecutar/revisar.
+
+
+## MAN-CP-MAN-UX-CSS-099 — ajuste de gramática css-tree (2026-12-04)
+- Run `47437482770`: instalación PASS; parser/lexer reportó 68 diagnósticos y todos corresponden a la limitación conocida de css-tree al cotejar valores con `var()`. No son errores confirmados de la hoja.
+- Se ajusta el script para omitir solo el cotejo semántico de declaraciones cuyo valor contiene `var()`, mantener su análisis sintáctico y contabilizarlas separadamente.
+- Siguiente: repetir CI y revisar errores reales, si existen. CSS productivo intacto.

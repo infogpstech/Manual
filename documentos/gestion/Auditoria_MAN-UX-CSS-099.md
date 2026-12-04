@@ -43,3 +43,8 @@ UX013-B sigue parcial: falta una evidencia independiente y explícita de conform
 - El W3C CSS Validator volvió a responder HTTP 500 en cuatro intentos, incluso enviando el contenido CSS por POST. El servicio externo no entregó respuesta JSON.
 - No se interpreta como fallo de CSS. Se sustituye el servicio remoto por análisis local con `css-tree` (parser y lexer de propiedades/valores) para obtener una validación reproducible dentro de CI.
 - tinycss2 previo: 0 errores de sintaxis; Nu HTML Checker ya usa `--also-check-css`. La nueva suite complementa ambas evidencias y no toca CSS productivo.
+
+
+## Primer análisis local css-tree — run 47437482770
+- Parser: instalación correcta; 856 declaraciones inspeccionadas. Los 68 resultados fueron exclusivamente mensajes `Matching for a tree with var() is not supported`, originados por variables CSS legítimas del tema.
+- No se identificó error de sintaxis CSS. Se adapta el cotejo para excluir valores con `var()` del matcher semántico sin excluirlos del parseo; el reporte separa cuántas declaraciones quedan omitidas del cotejo semántico.

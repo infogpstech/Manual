@@ -11,6 +11,7 @@ fs.mkdirSync(outputDir, { recursive: true });
 const css = fs.readFileSync(sourcePath, 'utf8');
 const diagnostics = [];
 let declarationsChecked = 0;
+let declarationsSkippedForVariables = 0;
 let ast;
 
 try {
@@ -40,13 +41,19 @@ if (ast) {
     enter(node) {
       // Custom properties intentionally accept arbitrary token streams.
       if (node.property.startsWith('--')) return;
+      const valueText = csstree.generate(node.value);
+      // css-tree's lexer cannot resolve var() references; parsing still validates their token structure.
+      if (/\bvar\s*\(/i.test(valueText)) {
+        declarationsSkippedForVariables += 1;
+        return;
+      }
       declarationsChecked += 1;
       const match = csstree.lexer.matchProperty(node.property, node.value);
       if (match && match.error) {
         diagnostics.push({
           kind: 'property-value',
           property: node.property,
-          value: csstree.generate(node.value),
+          value: valueText,
           line: node.loc?.start?.line || null,
           column: node.loc?.start?.column || null,
           message: match.error.message || match.error.rawMessage || 'Valor incompatible con la gramática CSS conocida'
@@ -60,6 +67,7 @@ const report = {
   source: 'assets/css/style.css',
   engine: 'css-tree parser + CSS lexer',
   declarationsChecked,
+  declarationsSkippedForVariables,
   errors: diagnostics,
   errorCount: diagnostics.length,
   status: diagnostics.length === 0 ? 'PASS' : 'FAIL'
@@ -70,6 +78,7 @@ const summary = [
   'source=assets/css/style.css',
   'engine=css-tree parser + CSS lexer',
   'declarationsChecked=' + declarationsChecked,
+  'declarationsSkippedForVariables=' + declarationsSkippedForVariables,
   'errors=' + diagnostics.length,
   'status=' + report.status,
   ...diagnostics.map(item => {

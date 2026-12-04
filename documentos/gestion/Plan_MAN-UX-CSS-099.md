@@ -27,3 +27,8 @@ Rama: `redesign/manual-ux-2026-11-30`
 ## Ajuste de estrategia (2026-12-04)
 - El servicio W3C devolvió HTTP 500 en dos ejecuciones CI consecutivas; se descarta como dependencia operativa.
 - Se implementa parser/lexer local `css-tree` para validación reproducible y artifact JSON. El resultado CI determinará si hay errores de sintaxis o valores incompatibles.
+
+
+### Refinamiento de css-tree
+- No comparar valores que contienen `var()` con el lexer, porque css-tree no puede resolver referencias a custom properties. Mantener parseo estructural y reportar por separado las declaraciones omitidas del cotejo semántico.
+- No clasificar la limitación del matcher como error de conformidad.
