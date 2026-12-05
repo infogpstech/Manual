@@ -21,9 +21,9 @@
 | image12.png | 96 | QR/identificación de líneas y estado de reposo | Embed insertado en M7, junto a Sleep Mode; reproducción pendiente de QA |
 | image13.png | 98, 100 | Extracción compuesta errónea de candados para bloqueo/desbloqueo durante Sleep Mode | Excluida: no publicar como lámina compuesta. El usuario confirmó que la fuente original estaba recortada para mostrar iconos individuales; M7 utiliza los PNG lock/unlock individuales como referencias de botón. DOCX fuente sin alterar. |
 | image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Integrada en M7 como `assets/images/m7_testigo_motor.webp` (MAN-UX-PARTV-IMG-006C); WebP lossless, transparencia y alt verificados. QA visual responsive pendiente. |
-| image15.png | 125 | Tabla de fusibles; fuente indicada: Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
-| image16.png | 133 | Distribución de fusibles/relés Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
-| image17.png | 151 | Fotografía de fusilera en el contexto Ford Territory 2025 | Retener: específico de modelo |
+| image15.png | 125 | Tabla de relés Ford Territory 2025; RY02 = relé de encendido n.º 1 | Integrada en M7 como WebP; ejemplo limitado a Ford Territory 2025 y cotejo OEM obligatorio |
+| image16.png | 133 | Tabla/esquema de fusibles Ford Territory 2025; F29 = 10 A, fusible principal de encendido bajo el capó | Integrada en M7 como WebP; ejemplo limitado a Ford Territory 2025 y cotejo OEM obligatorio |
+| image17.png | 151 | Fotografía de fusilera en el contexto Ford Territory 2025 | Retenida: no se ha confirmado la correspondencia exacta con tabla y esquema; no publicar hasta validar |
 | image18.png | 167 | Diagrama de relé recomendado para Ford Territory híbrido | Retener: diagrama técnico específico; validación independiente |
 | image19.png | 177 | Corte negativo de bobina de relé de ignición Ford Territory híbrido | Retener: intervención específica; no generalizar |
 | image20.jpg | 191 | Corte de ignición al BCM Toyota Tacoma | Retener: intervención específica al BCM; revisión OEM obligatoria |
@@ -87,3 +87,9 @@
 - image30.jpg: señal Shock en conector con referencia de color; modelo no identificado, no publicar el color como asignación.
 - image31.png: caja de fusibles Honda Africa Twin 2022; identifica FUEL PUMP de 10 A. Ejemplo específico que requiere conservar marca/modelo/año en su pie y alt.
 - No se integran binarios en esta actualización; queda pendiente comprobar procedencia y publicar solo medios que mantengan contexto y trazabilidad.
+
+
+## Actualización de integración de medios — 2026-12-05
+- image15 e image16 publicadas en M7 como figuras separadas con alt y pies; no son diagramas universales.
+- image31 (Honda Africa Twin 2022, FUEL PUMP 10 A) también está integrada en su contexto EFI.
+- image17 permanece retenida. image5/image6 continúan excluidas por marcas de agua. No modificar el DOCX fuente.
