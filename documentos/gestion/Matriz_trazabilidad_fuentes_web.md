@@ -127,7 +127,7 @@
 | IV.1.2 | Formulario de Tracklink | Módulo 3 | Pendiente de cotejo | Confirmar formulario, campos y evidencia |
 | V.1 | Aproximación inicial, saludo, presentación y solicitud de llaves | Módulo 3 | Parcial | Cotejar secuencia y textos exactos |
 | V.2 | Confirmación de identidad del vehículo | Módulo 3 | Parcial | Confirmar campos/validación |
-| V.3 | Asegurar área de trabajo | Módulo 3 | No localizado | Recuperar procedimiento |
+| V.3 | Asegurar área de trabajo | M3 §3.1.3 | Contenido web localizado; cotejo de fuente pendiente | El HTML contiene preparación/delimitación del área, acceso despejado, organización de herramientas, cinco verificaciones y una infografía local; comparar secuencia y requisitos con el DOCX fuente antes de declarar paridad |
 | V.4–V.8 | Inspección interior, encendido, testigos, funciones y aspectos | Módulo 3 | Parcial | Verificar checklist y figuras de inspección |
 | V.9–V.10 | Inspección física interior/exterior | Módulo 3 | Parcial | Cotejar cada punto y formularios/fotos |
 | V.11 | Comunicación de resultados, observaciones, contacto y firma | Módulo 3 | Parcial | Verificar que reporte, contacto y firma estén completos |
@@ -1875,3 +1875,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - [x] PDF 109–115 / lote 30: M8 §§8.2–8.3 incorpora los criterios de REC, señal IGN/movimiento falso, botón de pánico y causas externas, dentro del alcance no invasivo documentado.
 - [ ] Pendientes no cerrados: validar pinouts/diagramas mediante hoja OEM exacta; identificar estados LED por modelo y firmware; aceptar visualmente M7/M11 en navegador real; completar pruebas físicas y Beta manual.
 - Las marcas [x] indican reconciliación documental/estática de contenido, no pruebas físicas ni aprobación Beta.
+
+
+## Auditoría estática focalizada — Parte V.3 / área de trabajo (2026-12-05)
+
+- **Ubicación verificada:** `modulos/modulo3.html`, §3.1.3 «Recepción del Vehículo», líneas aproximadas 162–174 en el archivo inspeccionado.
+- **Contenido localizado:** preparación y delimitación del área; espacio para abrir puertas y acceder al vehículo; herramientas/materiales organizados; cinco verificaciones (vehículo estacionado, apertura de puertas, tránsito de personas, trabajos simultáneos y capacidad de encendido); figura `assets/images/m3_aseguramiento_area_trabajo.webp` con texto alternativo descriptivo.
+- **Resultado:** la fila V.3 deja de figurar como «No localizado». Esto solo confirma presencia en el HTML actual; no acredita correspondencia completa con la fuente DOCX, procedencia de la figura ni aceptación en práctica real.
+- **Pendiente:** cotejo literal/semántico de la sección fuente, revisión de procedencia/consistencia de la infografía y validación práctica del espacio de trabajo. No se modificó el módulo productivo.
