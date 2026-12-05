@@ -52,3 +52,11 @@ La suite detecta el texto del error, pero no ofrece suficiente trazabilidad para
 - Responsive: `QA PASS: 136 ejecuciones; 0 incidencias`. Navegación/teclado: 230/230. Axe: 28 escaneos, 0 violaciones y 0 críticas/serias.
 - La referencia a M7 dejó de producir el ReferenceError. El artefacto visual se conserva en Actions (243,878,393 bytes); no se descargó para evitar una transferencia de gran tamaño y presión innecesaria de memoria.
 - La verificación de la procedencia concreta de cada evento queda pendiente de emitir el resumen compacto de `consoleDiagnostics` en el log CI; no se atribuye el aviso compute-pressure a un origen sin esa evidencia.
+
+
+## Cierre — run 47520500769 (2026-12-05)
+- Los tres jobs finalizaron SUCCESS: responsive Chromium, navegación/teclado y axe-core.
+- Responsive: `QA PASS: 136 ejecuciones; 0 incidencias`. Navegación/teclado: 230/230. Axe-core: 28 escaneos, 0 violaciones y 0 críticas/serias.
+- El resumen `CONSOLE_DIAGNOSTICS` del log identifica un único error: módulo producción M7, viewport 768 px, texto `Permissions policy violation: compute-pressure is not allowed in this document.`, URL `https://www.youtube-nocookie.com/s/player/05692067/player_embed_tcl.vflset/en_US/base.js`, línea 5163, columna 0. Clasificación: `externo/otro`. La URL demuestra que el mensaje procede del reproductor externo YouTube, no del documento local del manual.
+- Criterios 1–4 satisfechos: mensaje y ubicación disponibles, origen identificable, errores conservados y sin cambio en reglas de bloqueo. No se descargó el artefacto visual de ~244 MB; el log contiene la evidencia puntual necesaria.
+- Sin cambios en HTML/CSS/JS de producción. Tarea cerrada en alcance automatizado; pruebas manuales globales de Beta/lector de pantalla permanecen independientes.

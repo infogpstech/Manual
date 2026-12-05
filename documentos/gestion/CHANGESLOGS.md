@@ -246,3 +246,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reejecución MAN-UX-CONSOLE-101
 - Responsive Chromium 136/136 PASS, 0 incidencias; navegación 230/230; axe 28 escaneos, 0 violaciones. Se corrige el fallo de inicialización del bloque M7.
 - Se añade una salida compacta de diagnósticos de consola al log CI para validar la procedencia sin descargar el artefacto visual de gran tamaño.
+
+
+## 2026-12-05 — norma visual-first y cierre MAN-UX-CONSOLE-101
+- Se incorpora a `Normas_repositorio.md` el flujo de implementación visual-first: inspección directa de código/contenido, mockups basados en estilos reales, revisión de proporciones/alineación/responsive y QA automatizado proporcional al riesgo, sin repetir suites completas innecesariamente ni reducir calidad.
+- MAN-UX-CONSOLE-101 cerrada con run 47520500769: responsive 136/136, navegación 230/230, axe 28 escaneos/0 violaciones. El único error de consola observado en M7/768 se atribuye con evidencia al reproductor externo YouTube (línea 5163, columna 0), no al manual.

@@ -324,3 +324,11 @@ Fecha: 2026-12-04.
 - Run `47519066150`: responsive Chromium SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado SUCCESS (230/230); axe SUCCESS (28 escaneos, 0 violaciones/0 críticas-serias).
 - Se elimina el ReferenceError del bloque especial M7. Artefacto visual (243,878,393 bytes) conservado en Actions, sin descarga local por eficiencia de memoria.
 - Para completar aceptación de trazabilidad, se añade salida compacta de `consoleDiagnostics` al log CI y se repetirá el workflow; la clasificación del evento compute-pressure aún no se declara verificada.
+
+
+### MAN-UX-CONSOLE-101 — CERRADA (2026-12-05)
+- Run final `47520500769`: responsive 136 ejecuciones/0 incidencias; navegación/teclado 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias. Los tres jobs SUCCESS.
+- Diagnóstico confirmado: único error console en producción M7/768, URL del reproductor externo `youtube-nocookie.com/.../player_embed_tcl.../base.js`, línea 5163, columna 0. Origen externo/otro; no es un error emitido por el documento local.
+- Instrumentación de texto/tipo/URL/línea/columna disponible en todas las rutas del harness. Sin supresión de mensajes ni modificación del criterio de bloqueo. Sin cambios productivos.
+- No se descargó el artefacto de ~244 MB: el log compacto contiene el diagnóstico necesario.
+- **Siguiente:** continuar MAN-ELECTRICAL-CONTENT-102 con cotejo de Partes V–VII y medios, comparando primero los lotes 4, 6, 8 y 9 para evitar auditorías duplicadas.

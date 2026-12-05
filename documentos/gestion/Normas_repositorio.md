@@ -51,6 +51,18 @@
 - **Desconexión de batería:** respetar la recomendación del manual de no desconectar la batería. La razón técnica indicada es que, en determinados modelos, desconectarla y volverla a conectar puede encender testigos del tablero. En algunos vehículos Honda, esos testigos solo se apagan después de conducir el vehículo; el técnico no tiene permitido conducirlo. Este ejemplo debe considerarse al explicar o revisar el procedimiento: no recomendar la desconexión como alternativa ni resolver la aparición de testigos indicando que el técnico conduzca el vehículo. No convertir el ejemplo en una regla universal para todos los modelos; conservar el alcance indicado por el manual.
 
 
+## Flujo de implementación visual-first y QA proporcional
+
+La prioridad del ciclo es implementar mejoras y contenido útil. Las verificaciones deben aportar evidencia proporcional al riesgo y no convertirse en una fase repetitiva que desplace la implementación.
+
+- Antes de modificar, inspeccionar directamente el código, estructura, contenido, estilos, recursos y dependencias relacionados con el alcance.
+- Para cambios visuales, crear o actualizar un mockup/página de previsualización que reutilice los estilos y componentes reales siempre que sea viable. Revisar visualmente escritorio y móvil, incluyendo dimensiones y proporciones de imágenes, alineación, ubicación, márgenes, espaciado, iconos, desbordamientos y jerarquía del contenido.
+- Verificar en el código y en la previsualización que el contenido solicitado realmente se haya incorporado y que no se haya perdido ni duplicado contenido existente.
+- Corregir los defectos encontrados durante la inspección y volver a revisar únicamente el área afectada.
+- Ejecutar validaciones automatizadas selectivas según el tipo, alcance y riesgo del cambio. Preferir comprobaciones locales, rápidas y focalizadas; reservar suites completas para cambios transversales, regresiones relevantes o cierres que realmente las requieran.
+- No repetir suites completas cuando el código y el alcance no hayan cambiado de forma relevante. Aprovechar resultados recientes y evidencia vigente.
+- Esta norma no autoriza a omitir controles necesarios, reducir cobertura/umbrales, silenciar errores ni declarar aprobaciones sin evidencia. Registrar qué se inspeccionó, qué pruebas se ejecutaron y cuáles quedaron pendientes.
+
 ## Gestión eficiente de memoria y artefactos
 
 Para reducir el consumo de RAM durante el desarrollo y las sesiones de revisión, aplicar estas medidas sin reducir la cobertura ni la calidad:

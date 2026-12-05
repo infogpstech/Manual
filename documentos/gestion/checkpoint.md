@@ -242,3 +242,6 @@
 - Artifact visual de 243,781,426 bytes no descargado; logs identificaron la causa. Se evita cargar un ZIP de 243 MB en el contexto.
 - Run 47519066150 SUCCESS: responsive 136 ejecuciones/0 incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias. Corregido ReferenceError de M7. Artifact visual 243,878,393 bytes conservado en Actions y no descargado para proteger memoria.
 - Paso siguiente: añadir resumen compacto consoleDiagnostics al stdout CI y repetir workflow para verificar procedencia/origen; no atribuir compute-pressure sin esa evidencia.
+- Cierre confirmado con run 47520500769: responsive 136/136 sin incidencias; navegación 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias. El único error de M7/768 procede de `youtube-nocookie.com/.../base.js`, línea 5163, columna 0: reproductor externo, no código local. MAN-UX-CONSOLE-101 cerrada; no se descargó artefacto de ~244 MB.
+- Nueva norma registrada: priorizar inspección directa y mockups visuales; ejecutar QA automatizado selectivo/proporcional y evitar suites completas repetidas sin cambios relevantes, sin degradar cobertura ni calidad.
+- Próximo: MAN-ELECTRICAL-CONTENT-102, cotejo de Partes V–VII y medios, evitando duplicar lotes 4, 6, 8 y 9.
