@@ -1934,3 +1934,11 @@
 ## MAN-CP-MAN-DEV-RESOURCE-EFFICIENCY-001 — norma de uso eficiente de memoria (2026-12-05)
 - Se añade una sección a `Normas_repositorio.md` con límites operativos para lecturas, descargas, concurrencia, procesamiento de artefactos y presentación de resultados.
 - Se mantiene como requisito que ninguna prueba se omita y que no se alteren workflows/artefactos sin auditoría previa.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 13 M2 (2026-12-05)
+- HEAD de inicio: `3bca3c76f50824840919a921fd4bec7e644f90bc`; rama `redesign/manual-ux-2026-11-30`; `main` permanece fuera del alcance.
+- Fuente: Parte IV §5.5, ubicaciones del botón de pánico. Destino: M2 §2.3.1.
+- Hallazgo: M2 solo presenta «debajo del volante»; faltan tres alternativas de la fuente (tapa/panel desmontable, base/lateral del asiento, consola central/apoyabrazos).
+- Auditoría y plan creados en este commit. Sin cambios productivos.
+- Próximo: crear backup exacto de M2, insertar solo las tres alternativas y ejecutar comparación, Code Review y QA.

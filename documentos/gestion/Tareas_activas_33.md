@@ -227,3 +227,12 @@ Fecha: 2026-12-04.
 - **Criterios:** consultas por ruta/rango; un archivo grande por vez; no descargar ZIP/artefactos voluminosos si bastan logs, resúmenes o metadatos; filtrar resultados antes de mostrarlos; limitar concurrencia a respuestas pequeñas; evitar repetir descargas de contenido sin cambios; procesar datos en bloques acotados.
 - **Restricción:** no omitir pruebas ni declarar PASS sin evidencia. No cambiar el tamaño/retención de artefactos ni los workflows sin auditoría independiente.
 - **Norma relacionada:** `Normas_repositorio.md`, sección «Gestión eficiente de memoria y artefactos».
+
+
+### Lote 13 — Parte IV §5.5: ubicaciones del botón de pánico en M2 (2026-12-05)
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- **Hallazgo:** M2 §2.3.1 solo documenta la ubicación debajo del volante; Parte IV §5.5 contiene tres alternativas adicionales: detrás de tapa/panel desmontable, base/lateral del asiento del conductor y consola central/apoyabrazos.
+- **Alcance:** agregar esas tres alternativas como ejemplos orientativos, sujetos al diseño del vehículo y al acceso del conductor. No modificar cableado, polaridad, imágenes ni otros módulos.
+- **Backup M2:** pendiente de creación inmediatamente antes de la edición.
+- **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE13-PARTEIV.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE13.md`.
+- **Siguiente:** crear backup, implementar lista ampliada, comparar, Code Review y QA.

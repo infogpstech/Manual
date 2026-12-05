@@ -247,3 +247,7 @@ M3 actualizado con el criterio de comunicación y registro en OT. Una inserción
  
 ### Avance lote 12
 Nota puntual insertada en M4 para distribuir los componentes sin concentrarlos en una sola zona. Comparación contra backup, Code Review y QA pendientes.
+
+
+## Lote 13 — Parte IV §5.5 / M2
+Auditar y completar las ubicaciones orientativas del botón de pánico: conservar «debajo del volante» e incorporar las tres alternativas documentadas (tapa/panel desmontable, base/lateral del asiento del conductor y consola central/apoyabrazos). Backup exacto, diff acotado, Code Review y QA requeridos. Sin modificar conexiones ni otras secciones.

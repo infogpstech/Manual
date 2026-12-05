@@ -161,3 +161,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-DEV-RESOURCE-EFFICIENCY-001
 - Se incorpora a `Normas_repositorio.md` un procedimiento para reducir consumo de memoria durante consultas, descargas y análisis de QA, sin omitir verificaciones ni degradar criterios de aceptación.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 13)
+- Fuente: Parte IV §5.5; destino: M2 §2.3.1 «Botón de pánico».
+- Hallazgo: faltan tres ubicaciones orientativas presentes en la fuente. Auditoría y plan registrados; sin cambios productivos.

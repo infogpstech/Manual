@@ -294,3 +294,10 @@ Se añadió un párrafo en «VI. Aspectos y funcionalidades» para comunicar ano
  
 ### Implementación lote 12 M4
 Se añadió una nota de distribución de componentes en el bloque de tendido del cableado. Sin ubicaciones concretas ni procedimientos de ocultamiento. Comparación y QA pendientes.
+
+
+## Lote 13 — Parte IV §5.5, ubicaciones del botón de pánico (2026-12-05)
+- Hallazgo: M2 §2.3.1 solo presenta «debajo del volante»; Parte IV §5.5 documenta además tapa/panel desmontable, base/lateral del asiento del conductor y consola central/apoyabrazos.
+- Destino y alcance: agregar únicamente esas tres alternativas a la lista de ubicaciones de M2; presentarlas como ejemplos sujetos al diseño del vehículo y al acceso del conductor.
+- No cambiar conexiones, polaridad, imágenes ni otros módulos. Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE13-PARTEIV.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE13.md`.
+- Estado: auditoría completada; implementación y QA pendientes.
