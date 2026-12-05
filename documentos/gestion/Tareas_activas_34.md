@@ -453,3 +453,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Evidencia:** M5 describe coaxial, fibra óptica y conductores comunes, y advierte sobre cables trenzados de sensores, SRS/airbag y líneas sensibles. Se conserva la prohibición de cortar o probar conductores desconocidos.
 - **Resultado:** matriz y Beta actualizadas; no se modificó producción.
 - **Pendiente:** revisión visual de la figura comparativa y práctica supervisada sin intervenir líneas sensibles.
+
+
+## Reconciliación de fuente — Parte III, VII.1.1–1.6 / desmontaje de paneles (2026-12-05)
+- **Estado:** COBERTURA IMPLEMENTADA EN ALCANCE SEGURO; prueba práctica pendiente.
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 163–193.
+- **Destino:** M6 §§6.1–6.5.
+- **Evidencia:** herramientas plásticas, fijaciones ocultas, fuerza gradual, protección de superficies, apagado antes de desconectar periféricos, fotografías de referencia, almacenamiento ordenado y reporte de daños al superior.
+- **Diferencia:** no se incorpora la sugerencia de lubricante en aerosol para clips rígidos sin validación de compatibilidad con plásticos/superficies.
+- **Resultado:** matriz y Beta actualizadas; no se modificó producción.
+- **Pendiente:** prueba supervisada con vehículo de prueba y revisión visual del flujo.
