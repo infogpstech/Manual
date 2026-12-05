@@ -776,3 +776,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3 §3.1.6 referencia el recurso en el bloque de verificación de testigos. El texto alternativo enumera siete categorías, pero la imagen puede no mostrarse.
 - Fuente de recuperación: Parte II DOCX image25.png, 148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
 - Sin reemplazo ni cambios productivos hasta recuperar y validar la fuente original.
+
+
+
+## 2026-12-05 — GV58LAU / inspección visual de etiqueta
+- Se inspeccionó `m1_modelos_de_gps_y_sus_funciones_8.png`: la etiqueta identifica rojo/VIN y los demás conductores, pero no muestra rango numérico de alimentación.
+- El rango 8–32 V procede de la tabla textual; el encabezado GV58LAU contrasta con la mención «GV50Lau» del párrafo introductorio.
+- Se conserva la advertencia de confirmar ficha técnica/etiqueta de la revisión exacta. Sin cambio productivo; validación OEM pendiente.

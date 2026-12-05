@@ -2058,3 +2058,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - La cabecera RIFF/WebP declara 9,044 bytes; el archivo no puede decodificarse con el lector de imágenes. Incidencia confirmada.
 - Fuente primaria para recuperación: Parte II `word/media/image25.png`, 148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
 - Estado: recurso dañado; no se reemplaza por la presentación derivada. Pendiente extraer fuente primaria, reconstruir WebP y revisar M3 responsive.
+
+
+
+## Revisión de evidencia visual — GV58LAU (2026-12-05)
+- La imagen de M2 identifica rojo como VIN, negro/GND, blanco/IGN, verde/OUT1, amarillo/OUT2 y naranja/IN1-OUT3.
+- No contiene un rango numérico 8–32 V. El rango se mantiene como dato de la tabla textual y no queda confirmado por la imagen.
+- La ambigüedad «GV50Lau»/«GV58LAU» permanece; no se extiende la especificación a otros modelos. Validación OEM y revisión responsive pendientes.
