@@ -405,3 +405,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Hallazgo:** la matriz mantenía el bloque completo como parcial, aunque ambos instrumentos y sus advertencias ya estaban desarrollados en M5 y revisados estáticamente.
 - **Resultado:** se actualiza la matriz. Se conserva la corrección técnica ya introducida: resistencia/continuidad solo con circuito desenergizado; corriente en serie, dentro de los límites del instrumento. No se reproduce la instrucción contradictoria de la fuente.
 - **Pendiente:** práctica supervisada con instrumentos reales y validación Beta de uso; no se declara ejecutada.
+
+
+## Reconciliación de trazabilidad — Parte II, V.1 / aproximación inicial (2026-12-05)
+- **Estado:** COBERTURA TEXTUAL LOCALIZADA E IMPLEMENTADA; cotejo de figura y Beta práctica pendientes.
+- **Fuente:** `Manual Borrador_parte II.docx`, párrafos 182–205.
+- **Destino:** M3 §3.1.4.
+- **Evidencia:** el HTML contempla taller/domicilio, acercamiento cordial, saludo y presentación formal, solicitud de llaves/control y documentación vehicular.
+- **Resultado:** matriz y lista Beta actualizadas; no se modificó contenido productivo.
+- **Pendiente:** cotejar la infografía fuente y validar la secuencia en recepción supervisada.
