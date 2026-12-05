@@ -323,3 +323,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: se incorpora la regla de no desconectar la batería durante la instalación y se limita el ejemplo Honda; no se indica conducir el vehículo para apagar testigos.
 - [ ] Validar el flujo con un vehículo de prueba y responsable autorizado, sin desconectar batería ni ejecutar procedimientos no autorizados.
 - Nota: las marcas [x] confirman contenido HTML; la práctica de campo permanece pendiente.
+
+
+## M4 — higiene y limpieza durante/después de instalación (2026-12-05)
+- [x] Revisión estática: el apartado 4.4.5 incluye protección de superficies, guantes cuando corresponda, orden de herramientas y retiro inmediato de residuos.
+- [x] Revisión estática: incluye limpieza final, revisión de tablero/puertas/asientos/alfombras/consola, retiro de adhesivos ajenos a la instalación y checklist de entrega.
+- [ ] Verificar en una instalación supervisada que el vehículo se entrega limpio, sin herramientas/residuos y con superficies en condición equivalente a la inicial.
+- Nota: las marcas [x] confirman presencia del contenido en HTML, no una inspección física de vehículo.
