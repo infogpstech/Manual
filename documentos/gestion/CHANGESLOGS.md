@@ -419,3 +419,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-A11Y-105, incidencia de sintaxis
 - El primer workflow run 47541663899 no llegó a ejecutar axe: SyntaxError en accessibility-manual.cjs por secuencia literal `\\n` insertada entre sentencias console.log. Se registra como defecto del harness; corregir y repetir.
+
+
+## 2026-12-05 — cierre MAN-UX-A11Y-105
+- El resumen axe usa `report.scans.length` y agrega reglas incomplete por ID/páginas/anchos/nodos, sin descargar artifact grande. Run 47541808858 axe SUCCESS: 28 escaneos, 0 violaciones/0 críticas-serias; color-contrast 36 nodos en M10/M12/M2/M8/editorial-mockup; frame-tested 8 nodos en M7. REVIEW conservado.
+- Primer SyntaxError del harness corregido; no hay cambios productivos. Navegación SUCCESS; responsive del run aún en ejecución.

@@ -166,3 +166,10 @@ Capturas finales: artifact `qa-navigation-manual-207.zip`, ID `15935029682` (`in
 | axe-core | 28 escaneos, 0 violaciones/0 críticas-serias; REVIEW por incomplete |
 
 La prueba física, orientación horizontal/vertical, zoom y lector de pantalla siguen pendientes; CI no sustituye Beta.
+
+
+## Accesibilidad automatizada — transferencia de pendientes (2026-12-05)
+- axe-core run `47541808858`: 28 escaneos, 0 violaciones, 0 críticas/serias; estado REVIEW.
+- Revisión pendiente `color-contrast`: M10, M12, M2, M8 y prototipo editorial; 36 nodos agregados en anchos 390/1366. Las celdas/leyendas productivas de M2/M8/M10/M12 ya cuentan con medición runtime independiente (mínimo 13.57:1 en tablas y 14.82:1 en leyendas; sin centros cubiertos). El prototipo editorial queda pendiente de revisión visual manual.
+- Revisión pendiente `frame-tested`: M7, 8 nodos en 390/1366; revisar reproductor externo cross-origin, nombre accesible, controles y carga. axe no puede inspeccionar su DOM interno.
+- Mantener pendientes las pruebas con lector de pantalla real (M3, M7, M8 y M10) y dispositivos físicos. No marcar ejecutadas por resultados de CI.

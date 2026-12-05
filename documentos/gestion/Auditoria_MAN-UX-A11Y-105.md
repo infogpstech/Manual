@@ -37,3 +37,13 @@ Auditoría completada; implementación pendiente.
 - Causa: se insertó el texto literal `\\n` entre dos sentencias `console.log`, fuera de una cadena JavaScript.
 - axe no ejecutó los escaneos; no se interpreta el resultado como fallo de accesibilidad ni como PASS. Sin cambios productivos.
 - Corrección: separar las sentencias con salto de línea real, ejecutar `node --check` y repetir la suite.
+
+
+## Corrección y QA final — 2026-12-05
+- Se corrigió la sintaxis de la primera implementación (run 47541663899); el primer job no llegó a ejecutar axe. En el segundo commit el script pasa y se ejecuta correctamente.
+- Run `47541808858`, job `145741521149`: SUCCESS. Log final: `AXE REVIEW: 28 escaneos, 0 violaciones, 0 críticas/serias.`
+- Resumen agregado: `color-contrast` en M10/M12/M2/M8/editorial-mockup, viewports 390/1366, 36 nodos; `frame-tested` en M7, viewports 390/1366, 8 nodos.
+- El conteo de escaneos usa `report.scans.length`; los detalles completos por nodo permanecen en report.json y la sección Markdown agrega ID/páginas/anchos/nodos.
+- Navegación/teclado del mismo workflow: SUCCESS. Responsive aún en ejecución al momento del registro.
+- No se cambia axe, tags, umbrales, páginas, viewports ni criterios FAIL. Sin cambios productivos.
+- **Estado:** COMPLETADA para observabilidad del reporte y ejecución axe automatizada. El estado REVIEW se mantiene correctamente.

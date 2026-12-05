@@ -3,20 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `70394239fe358ab977a184fdc3d8a57ecdc62f65`; ESLint integrado y validado en los tres scripts. MAN-UX-JS-104 cerrada en alcance automatizado; UX013 continúa por accesibilidad manual/Beta.
+- Último HEAD verificado: `2c877ff929fae248d8d3041c4c6e2ba145f15887`; MAN-UX-A11Y-105 completada para resumen axe. El job axe PASS; navegación PASS; responsive del workflow run `47541808858` continúa en ejecución.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 14 M4 (2026-12-05)
-- HEAD de inicio: `7580d0af7f35c86013b177b25a753b4a42a254b3`; rama `redesign/manual-ux-2026-11-30`; `main` fuera del alcance.
-- Fuente: Parte III §2.5 «Elección de Cables y Terminales». Destino: M4 4.1.
-- Hallazgo: falta el criterio general de dimensionamiento del calibre según corriente y aislamiento adecuado. M4 4.3 y M5 ya cubren compatibilidad de terminal/herramienta.
-- Los calibres 16/22 y color café de la fuente no se universalizan sin datos técnicos de carga, longitud, aislamiento y variante.
-- Auditoría y plan creados en este commit; sin cambios productivos.
-- Próximo: crear backup exacto M4, insertar párrafo general y ejecutar comparación, Code Review y QA.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 14 M4 (2026-12-05)
 - Commit de auditoría/inicio: `bbfc80f15457884baf0ab9b2c685583437e5b52a`.
@@ -269,3 +261,11 @@
 - No se llegó a ejecutar axe; no hay resultado nuevo de accesibilidad. No afecta código productivo.
 - Backup exacto: blob `3ddcf7f644d0718a1ba378d77536b296aee3b537`.
 - Próximo: separar correctamente las dos instrucciones, validar sintaxis con node --check y repetir workflow.
+
+## MAN-CP-MAN-UX-A11Y-105 — cierre del resumen accionable axe (2026-12-05)
+- Commit de implementación: `2c877ff929fae248d8d3041c4c6e2ba145f15887`; workflow run `47541808858`, job axe `145741521149` SUCCESS.
+- Corrección: el resumen usa `report.scans.length` y agrega reglas incomplete por ID, páginas, anchos y nodos; conserva el detalle por nodo en JSON y lo refleja en Markdown.
+- Resultado: `AXE REVIEW: 28 escaneos, 0 violaciones, 0 críticas/serias`. Incomplete: `color-contrast` en M10/M12/M2/M8/editorial-mockup, anchos 390/1366, 36 nodos; `frame-tested` en M7, anchos 390/1366, 8 nodos.
+- El primer intento de este cambio falló por SyntaxError en el script; se corrigió la secuencia de salto de línea y el rerun confirmó sintaxis y ejecución. Sin cambios productivos.
+- Navegación/teclado del mismo run: SUCCESS. Responsive del run `47541808858` sigue en ejecución al registrar este checkpoint.
+- Próximo: revisar resultado responsive; transferir a Beta el lector de pantalla, el iframe M7 y el prototipo editorial; no declarar WCAG global.

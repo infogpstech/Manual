@@ -185,3 +185,10 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - Axe automatizado mantiene 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por reglas incomplete. Contraste runtime M2/M8/M10/M12 ya se midió por separado; M7 contiene iframe cross-origin.
 - Se inicia MAN-UX-A11Y-105 para hacer visible en logs/Markdown el resumen agregado de reglas incomplete, páginas, viewports y nodos, sin descargar el artifact grande ni alterar el criterio REVIEW.
 - Lector de pantalla, revisión del iframe externo y pruebas físicas continúan pendientes de Beta.
+
+
+## Cierre MAN-UX-A11Y-105 — 2026-12-05
+- axe reporta 28 escaneos, 0 violaciones, 0 críticas/serias; estado REVIEW. Log agregado de incomplete: color-contrast en M10/M12/M2/M8/editorial-mockup (36 nodos, 390/1366); frame-tested M7 (8 nodos, 390/1366).
+- El informe ahora muestra conteo real y reglas/páginas/anchos/nodos; JSON conserva detalle por nodo. La corrección del primer SyntaxError quedó validada.
+- Navegación/teclado SUCCESS; responsive run 47541808858 aún en ejecución al registrar.
+- UX013-E sigue sin cierre global: requiere lector de pantalla real, revisión del reproductor externo M7 y revisión del prototipo editorial. No declarar conformidad WCAG global.

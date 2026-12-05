@@ -7602,3 +7602,13 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - La lectura ampliada de M2 §2.3.1 (líneas 292–344) confirmó las cuatro ubicaciones de botón de pánico ya descritas por Parte IV §5.5.
 - El hallazgo inicial fue un falso positivo por inspección parcial de dos listas separadas por imágenes. No se modificó producción, no se creó backup ni se ejecutaron pruebas de implementación.
 - Lote 13 cerrado como CONTENIDO YA CUBIERTO. Continuar cotejo de otros bloques no auditados de Partes I–IV.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registro previo al cierre MAN-UX-A11Y-105
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 14 M4 (2026-12-05)
+- HEAD de inicio: `7580d0af7f35c86013b177b25a753b4a42a254b3`; rama `redesign/manual-ux-2026-11-30`; `main` fuera del alcance.
+- Fuente: Parte III §2.5 «Elección de Cables y Terminales». Destino: M4 4.1.
+- Hallazgo: falta el criterio general de dimensionamiento del calibre según corriente y aislamiento adecuado. M4 4.3 y M5 ya cubren compatibilidad de terminal/herramienta.
+- Los calibres 16/22 y color café de la fuente no se universalizan sin datos técnicos de carga, longitud, aislamiento y variante.
+- Auditoría y plan creados en este commit; sin cambios productivos.
+- Próximo: crear backup exacto M4, insertar párrafo general y ejecutar comparación, Code Review y QA.
