@@ -8,3 +8,11 @@
 6. No descargar el artefacto completo de 181,774,337 bytes ni recrear la figura. No declarar revisión visual hasta inspeccionar los dos archivos reales.
 
 Estado inicial: metadatos y texto cotejados; extracción binaria selectiva y comparación visual pendientes.
+
+
+## Continuidad — extracción selectiva en CI (2026-12-05)
+
+- Se habilita un paso aislado en el workflow existente para extraer solo `word/media/image16.png` desde el DOCX fuente.
+- Precondiciones: tamaño 1,751,641 bytes y SHA-256 `61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad`.
+- El paso publica el PNG en un artifact dedicado `parte-ii-image16-selectiva`; el artifact general de extracción no se descarga.
+- El commit usa `[parity-only]` para omitir integradores productivos. Tras CI: descargar únicamente el artifact selectivo, verificar hash, inspeccionar el PNG y compararlo con el WebP del repositorio.

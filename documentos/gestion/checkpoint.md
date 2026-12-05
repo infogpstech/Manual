@@ -327,3 +327,10 @@
 - Se cotejaron los párrafos 241–294 de Parte III. La topología 30/87a y puente 30–85 se contradice con la excepción L200 2025 descrita en la misma fuente, que exige otra configuración.
 - M7 §7.5 ya establece la selección según arquitectura y documentación OEM exacta. Se excluyen pines, puentes y colores de cualquier regla general; no hubo cambios productivos ni QA de código.
 - Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md` y `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md`. Próximo: extracción selectiva de image16.png para M3 §3.1.3.
+
+
+### Continuidad MAN-ELECTRICAL-CONTENT-102 — extracción selectiva M3 image16 (2026-12-05)
+- HEAD de inicio: `cafdaf43d50f3d805b7516ef93e7f5ba30299173`; rama `redesign/manual-ux-2026-11-30`; `main` sin modificaciones.
+- Se inspeccionó el workflow de extracción y se confirmó que la fuente DOCX original está versionada. Para evitar descargar el artifact general de 181,774,337 bytes, se añadió un paso que extrae únicamente `word/media/image16.png`, valida SHA-256 y tamaño conocidos y publica un artifact selectivo.
+- El commit documental usa `[parity-only]` para impedir que se ejecuten los integradores productivos. No se modifican módulos, CSS ni assets.
+- Estado: extracción selectiva preparada; ejecución CI y comparación visual pendientes. Próximo: revisar exclusivamente el artifact `parte-ii-image16-selectiva`; después continuar la siguiente brecha fuente no bloqueada.

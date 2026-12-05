@@ -32,3 +32,11 @@ La cobertura textual de las cinco verificaciones está presente en M3. Sin los b
 - Comparación visual fuente→WebP: pendiente; no simulada.
 - Cambios productivos: ninguno.
 - Estado: PARIDAD TEXTUAL PRESENTE; VALIDACIÓN VISUAL DE FIGURA PENDIENTE.
+
+
+## Continuidad — extracción selectiva habilitada (2026-12-05)
+
+- La descarga del artefacto completo de 181,774,337 bytes continúa prohibida por proporcionalidad; el artefacto de trazabilidad pequeño confirma metadatos, pero no incluye el PNG.
+- El DOCX original está versionado en `documentos/fuentes/Manual Borrador_parte II.docx`. Se inspeccionó el workflow `.github/workflows/extraccion-fuentes.yml`: acepta push sobre la rama de trabajo y ejecuta la extracción.
+- Se añade una extracción selectiva en CI que lee directamente `word/media/image16.png` desde el DOCX, valida tamaño y SHA-256 esperados y publica un artifact independiente de aproximadamente 1.75 MB. El mensaje `[parity-only]` evita ejecutar integradores productivos; no se modifican HTML, CSS ni assets.
+- La extracción y comparación visual siguen pendientes hasta revisar el artifact específico. No se declara éxito anticipado.

@@ -345,3 +345,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: se contempla proteger superficies, fotografiar conectores cuando sea necesario, ordenar piezas y reportar daños accidentales al superior.
 - [ ] Validar el procedimiento en vehículo de prueba autorizado, incluyendo clips/fijaciones específicos del modelo y almacenamiento de piezas.
 - Nota: no se recomienda aplicar lubricantes en clips sin validación de compatibilidad; las marcas [x] son verificaciones del HTML, no práctica de desmontaje.
+
+
+## M3 — aseguramiento del área de trabajo / figura fuente image16 (2026-12-05)
+- [ ] Confirmar que el workflow publica el artifact selectivo `parte-ii-image16-selectiva`.
+- [ ] Verificar SHA-256 `61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad` y tamaño 1,751,641 bytes del PNG extraído.
+- [ ] Comparar visualmente la figura fuente con `m3_aseguramiento_area_trabajo.webp`; registrar diferencias de contenido, no solo de formato/compresión.
+- [ ] Confirmar que los cinco criterios textuales de M3 reflejan la figura sin omisiones ni añadidos.
+- Nota: no se declara equivalencia visual hasta inspeccionar ambos recursos reales.

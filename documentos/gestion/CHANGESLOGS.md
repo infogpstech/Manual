@@ -639,3 +639,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se cotejó la configuración de relé de la fuente y se identificó que la topología genérica cambia en el ejemplo Mitsubishi L200 2025.
 - Se documentó la exclusión de pines, puentes y colores sin identificación de GPS/arnés, relé, variante y diagrama OEM. M7 §7.5 conserva el criterio seguro vigente.
 - No se modificó código ni contenido productivo; no se ejecutaron pruebas de código.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 / extracción selectiva M3 image16
+- Se instrumenta el workflow existente para extraer únicamente `word/media/image16.png` del DOCX Parte II, comprobar SHA-256/tamaño y publicar un artifact independiente.
+- Se evita descargar el artifact general de 181 MB; se usa `[parity-only]` para omitir integradores productivos. Sin cambios de producción.
+- Comparación visual fuente→WebP pendiente de ejecución y revisión del artifact selectivo.
