@@ -2035,3 +2035,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Cotejo visual directo: seis campos, textos, iconos, ilustración del vehículo, marca, regla inferior y distribución coincidentes; sin omisiones/añadidos relevantes. Los datos año 2020, placa HAB 1234 y VIN 000 son ejemplos.
 - M3 detiene recepción, registra y reporta discrepancias antes de intervenir; coincide con la regla de la fuente.
 - Estado: cotejo visual COMPLETADO; sin cambios productivos. Beta responsive/práctica pendiente.
+
+
+
+## Revisión visual secundaria — Parte II V.6–V.8 (2026-12-05)
+- `m1_inspeccion_de_vehiculo_12.png` coincide con el diagrama de tablero/mandos de la diapositiva 9 de la presentación derivada.
+- `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png` corresponden a los grupos de funciones de la diapositiva 10.
+- La presentación derivada no demuestra paridad de los originales DOCX image25–image30. `m3_testigos_tablero_compacto.webp` queda sin inspección visual por truncamiento de la descarga.
+- Estado: correspondencia secundaria parcial; cotejo primario y responsive pendientes.

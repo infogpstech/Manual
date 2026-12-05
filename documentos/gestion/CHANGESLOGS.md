@@ -753,3 +753,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se recuperó el artifact selectivo `15950883092` (run `47563230602`) y se verificó el PNG image15: 1,386,998 bytes, 1047 × 1203 px, SHA-256 exacto.
 - Comparación visual directa con `m3_identificacion_vehiculo.webp`: seis campos, textos, iconos, vehículo, marca, regla y distribución coincidentes. Datos de ejemplo preservados como ilustrativos.
 - Sin cambios de HTML ni assets; cotejo visual cerrado. Beta responsive/práctica continúa pendiente.
+
+
+
+## 2026-12-05 — revisión visual secundaria M3 Parte II V.6–V.8
+- Se inspeccionaron los recursos M3 `m1_inspeccion_de_vehiculo_12.png`, `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png`.
+- Coinciden visualmente con las láminas de tablero/mandos y funciones de la presentación derivada (diapositivas 9–10). La comparación no sustituye los originales DOCX image25–image30.
+- `m3_testigos_tablero_compacto.webp` no pudo visualizarse por truncamiento de la respuesta base64; se mantiene pendiente.
+- Sin cambios productivos; cotejo primario y responsive siguen abiertos.
