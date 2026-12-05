@@ -606,3 +606,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación M3 / procedimiento de encendido
 - Se documenta la cobertura existente del arranque con llave mecánica, el procedimiento Smart Key dependiente del fabricante, la aplicación de freno/embrague cuando corresponda y el registro de testigos persistentes.
 - Se evita generalizar una secuencia fija de pulsaciones Smart Key. La inspección del resto de V.4–V.8 y la práctica real siguen pendientes.
+
+
+## 2026-12-05 — M3 / advertencia de no desconectar batería
+- M3 incorpora la regla de no desconectar la batería durante la instalación, conforme a la fuente Parte III y a `Normas_repositorio.md`.
+- Se documenta el riesgo condicional de testigos en determinados modelos y el caso de algunos vehículos Honda, sin generalizar ni indicar que el técnico conduzca para apagarlos.
+- Se actualizan matriz, tareas y Beta; práctica con vehículo real sigue pendiente.
