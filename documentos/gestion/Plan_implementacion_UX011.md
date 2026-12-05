@@ -41,3 +41,11 @@ Verificar y asegurar que el título principal de la portada se presente centrado
 3. La alineación se conserva en escritorio, tablet y móvil.
 4. No hay desbordamiento, recorte ni desplazamiento visual.
 5. No se introducen cambios fuera del alcance.
+
+
+## Adenda visual — 2026-12-05
+- Artifact real `qa-navigation-manual-205.zip` (run 47524748894): 360 px muestra el título en tres líneas; 768 y 1366 px muestran dos líneas centradas.
+- La causa está en el clamp de la media query móvil, no en el HTML ni en el eje de centrado.
+- Respaldo exacto: `assets/css/style.css` blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; no modificar `index.html`.
+- Corrección mínima: reemplazar solo `clamp(1.85rem,8vw,2.65rem)` por `clamp(1.5rem,7vw,2.65rem)` dentro de `@media(max-width:760px)`.
+- Verificar capturas 320/360/390/430/768/1366, eje central, interlineado y ausencia de overflow; no tocar escritorio.

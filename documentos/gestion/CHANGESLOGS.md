@@ -346,3 +346,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-UX-009 y MAN-UX-RESP-098
 - TOC de portada validado en navegador: 230/230 pruebas de navegación/teclado; 12 grupos del índice y enlaces profundos verificados; Pages SUCCESS.
 - Harness responsive ampliado: 136/136, 0 incidencias. Artifact de 245 MB no descargado; logs revisados y limitación documentada.
+
+
+## 2026-12-05 — inicio MAN-UX-011
+- Captura de portada a 360 px revela que el título ocupa tres líneas; 768 y 1366 px cumplen dos líneas centradas. Se autoriza ajuste tipográfico móvil mínimo, sin tocar HTML.

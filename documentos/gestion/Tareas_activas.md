@@ -207,13 +207,16 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-011 — Verificación del centrado del título principal
 - **Fase:** Auditoría visual y validación responsive de portada.
-- **Estado:** Registrada; auditoría estática inicial realizada; prueba visual pendiente.
+- **Estado:** AUDITORÍA VISUAL COMPLETADA; corrección responsive puntual pendiente.
 - **Requisito solicitado:** el título debe presentarse centrado en dos líneas: «Manual de capacitación» y «Técnica».
 - **Alcance:** portada `index.html`; reglas `.cover-page`, `.cover-copy` y `.cover-copy h1` en `assets/css/style.css`.
 - **Criterios de aceptación:** ambas líneas comparten eje central; alineación respecto a la portada en escritorio, tablet y móvil; sin desbordamiento, recorte ni desplazamiento; mantener jerarquía y legibilidad; no duplicar reglas ni modificar elementos ajenos.
-- **Auditoría inicial:** HTML contiene el h1 con salto de línea explícito y span para «Técnica». CSS define `text-align:center`, `margin:0 auto`, contenedor centrado y media query móvil. La evidencia estática confirma intención de centrado, pero no demuestra el resultado visual en navegador.
+- **Auditoría inicial:** el HTML conserva el salto explícito y el span para «Técnica»; escritorio y tablet están centrados. La captura real de 360 px revela que «Manual de capacitación» se parte en dos líneas y el título completo ocupa tres; 768/1366 mantienen dos líneas.
 - **Plan:** `documentos/gestion/Plan_implementacion_UX011.md`.
-- **Pendientes:** prueba visual en escritorio, tablet y móvil; comprobar el eje común de ambas líneas, escalado, interlineado y ausencia de desplazamiento. Corregir solo si la prueba detecta una diferencia.
+- **Evidencia:** artifact `qa-navigation-manual-205.zip`, run `47524748894`, ID `15934367179`; `index-360.png` (3 líneas), `index-768.png` y `index-1366.png` (2 líneas).
+- **Respaldo exacto CSS:** blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; `index.html` sin cambios.
+- **Corrección autorizada:** ajustar solo el clamp de la media query móvil para que la primera frase permanezca en una línea. No cambiar HTML ni estilos de escritorio.
+- **Pendiente:** implementación, diff, capturas post-cambio y QA.
 
 - **Revisión estática adicional 2026-12-01:** la cascada final de `style.css` mantiene `text-align:center` y `max-width:none` para el H1; el HTML conserva las dos líneas solicitadas. Se detectaron declaraciones repetidas en líneas 53–65 y 97–102 (MAN-UX-AUD-035). No se confirma resultado visual; siguen pendientes capturas y validación real en escritorio, tablet y móvil.
 

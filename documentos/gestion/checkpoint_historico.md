@@ -7519,3 +7519,13 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
 - Lote 10 COMPLETADO. Beta físico y lector de pantalla siguen pendientes en Pruebas_Beta_Manual.md.
 - Próximo: cotejo de bloques aún no auditados en Partes I–IV, sin duplicar auditorías cerradas ni importar procedimientos que requieran validación OEM.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registro anterior a MAN-UX-011
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 11, Parte II / funciones eléctricas M3 (2026-12-05)
+- HEAD auditado: c37185db57c9ca62871eca17ce41908f11708ecf; rama redesign/manual-ux-2026-11-30; main permanece protegida.
+- Fuente: Parte II §7–8 y láminas 27–28. Destino: M3 «VI. Aspectos y funcionalidades».
+- Hallazgo: las ilustraciones ya están presentes, pero falta la instrucción de comunicar anomalías de funciones eléctricas al cliente, superior o encargado y registrarlas en la OT.
+- Backup M3 previo a edición: 31a34c1272da78ceb85c32c813a76628cc1856f4, coincide con M3 en HEAD auditado (SHA 31a34c1272da78ceb85c32c813a76628cc1856f4).
+- Auditoría y plan lote 11 creados. No hay cambios de producción en el commit de inicio.
+- Próximo: insertar un párrafo acotado, comparar backup, Code Review y ejecutar QA automatizado completo.
