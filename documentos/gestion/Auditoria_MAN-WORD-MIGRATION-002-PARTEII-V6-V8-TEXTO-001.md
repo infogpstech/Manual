@@ -30,3 +30,12 @@
 - La revisión secundaria respalda la cobertura temática general y no revela una omisión textual obvia. No se declara paridad exacta de image25/image26/image27–image30: falta comparar los binarios originales del DOCX con cada asset publicado, su composición y orden.
 - Precaución: la diapositiva 9 agrupa «Rayo / sistema eléctrico» dentro de su panel de testigos, mientras el texto M3 enumera siete categorías distintas. Resolver cualquier diferencia solo contra el DOCX original; no agregar un octavo testigo a partir de la presentación derivada.
 - Estado: cobertura textual confirmada; contraste visual secundario completado; cotejo visual primario y responsive Beta pendientes. Sin cambios productivos.
+
+
+## Inspección visual de recursos M3 frente a presentación derivada (2026-12-05)
+- Se recuperaron y visualizaron los recursos M3 `m1_inspeccion_de_vehiculo_12.png` (blob `7736a8d394592daec7557480e59ed88692599742`), `m1_inspeccion_de_vehiculo_14.png` (blob `35da835f0f9bb3f7cdc0b1326f2c0f927ccf4bcb`) y `m1_inspeccion_de_vehiculo_15.png` (blob `5372d1fc8aa7d93416366ec5e912338e204fdf29`).
+- `m1_inspeccion_de_vehiculo_12.png` coincide visualmente con la lámina de tablero/mandos de la diapositiva 9 de la presentación derivada.
+- `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png` reproducen los grupos de funciones y controles mostrados en la diapositiva 10; el contenido se reparte entre ambas imágenes M3 sin omisiones temáticas evidentes en la referencia secundaria.
+- La imagen `m3_testigos_tablero_compacto.webp` no pudo visualizarse: la respuesta base64 recibida quedó truncada respecto del tamaño declarado en el encabezado RIFF/WebP. No se declara inspección visual de ese recurso.
+- Límite: las diapositivas 9–10 son referencia derivada, no los PNG originales image25–image30 del DOCX. Por tanto, no demuestran paridad exacta de los medios primarios, orden ni procedencia.
+- Estado: correspondencia visual secundaria confirmada para image26 y grupos image27–image30 en el nivel de recursos/tema; image25 y cotejo primario del DOCX siguen pendientes. Sin cambios productivos.

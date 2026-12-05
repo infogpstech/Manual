@@ -15,3 +15,11 @@
 4. Recuperar image25/image26/image27–image30 directamente del DOCX, verificar sus hashes y compararlos con los assets M3: pendiente.
 5. Revisar el orden de los recursos y su legibilidad/responsive en móvil y escritorio: pendiente.
 6. Mantener los duplicados image27=image29 e image28=image30 sin duplicar archivos publicados.
+
+
+## Revisión de recursos M3 (referencia secundaria) (2026-12-05)
+1. Recuperar/inspeccionar `m1_inspeccion_de_vehiculo_12.png`, `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png`: completado.
+2. Comparar visualmente con las diapositivas derivadas 9–10: coincidencia temática/visual confirmada.
+3. Recuperar y visualizar `m3_testigos_tablero_compacto.webp`: pendiente; la respuesta base64 fue truncada.
+4. Recuperar image25/image26/image27–image30 directamente del DOCX y comparar cada original con el asset M3: pendiente.
+5. Revisar orden, procedencia y responsive: pendiente.
