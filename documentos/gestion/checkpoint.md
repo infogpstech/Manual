@@ -314,12 +314,13 @@
 - **Reconciliación siguiente — Parte III, VII.1.1–1.6 / desmontaje:** cotejo de `Manual Borrador_parte III.docx`, párrafos 163–193, con M6 §§6.1–6.5 confirmó herramientas plásticas, fijaciones ocultas, fuerza gradual, protección de superficies, desconexión segura, fotos de referencia, almacenamiento y reporte de daños. La matriz y Beta se actualizaron. Se excluye la sugerencia de lubricante en aerosol sin validación de compatibilidad. Prueba práctica y revisión visual pendientes. Commits: matriz `3b3e8cc6b908721f187879f275577f519ac7a198`; Beta `091770fa06c0ec5a4ef5248dda0d3a6d87266993`; tareas `1984a042ecd4c7624add447f7cd7a78b7ac9a432`; changelog `8a4542037ba7ea8bce98325ec84f643b32531890`.
 
 
-### Continuidad de fuente→M3 — MAN-ELECTRICAL-CONTENT-102 / figura de área de trabajo (2026-12-05)
-- HEAD verificado: `5f14213dce0b77134577a7e25fda3b09c8014c14`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
-- M3 §3.1.3 conserva las cinco verificaciones de preparación del área. La figura publicada tiene blob `1d18362f106989747527ef2bc2da527ad0391a1b`; la fuente identifica `word/media/image16.png` con SHA-256 `61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad` y tamaño 1,751,641 bytes.
-- El encabezado de fuente está en párrafo 224 y la imagen en párrafo 226; `docx_image_context.tsv` registra índice 240. Se documenta la diferencia de indexación.
-- No se descargó el artefacto de 181 MB ni se modificó producción. La paridad textual está presente; la comparación visual sigue pendiente hasta recuperar únicamente el PNG original.
-- Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md` y `Plan_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md`. Próximo: extracción selectiva de image16.png; continuar con la siguiente brecha no bloqueada.
+### Cierre MAN-ELECTRICAL-CONTENT-102 — M3 §3.1.3 / figura de área de trabajo (2026-12-05)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
+- Extracción selectiva: workflow `47561905399` SUCCESS; artifact `parte-ii-image16-selectiva` ID `15950236500`. PNG recuperado: 1,751,641 bytes, 1090 × 1042 px, SHA-256 exacto `61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad`.
+- Cotejo visual con `assets/images/m3_aseguramiento_area_trabajo.webp` (blob `1d18362f106989747527ef2bc2da527ad0391a1b`): cinco bloques, textos, iconografía, fotografías, marca y orden coinciden; no se detectan omisiones ni añadidos. Sin cambios de producción.
+- La diferencia de indexación TSV (240) frente al párrafo DOCX (226) se conserva como discrepancia de metadatos.
+- Auditoría, plan, tareas, Beta y changelog actualizados. Validación de figura cerrada; aceptación práctica y responsive en dispositivos reales sigue pendiente.
+- Próxima tarea: continuar la siguiente actividad editorial/UX no bloqueada, sin reabrir lotes completados.
 
 
 ### Continuidad de fuente→M7 — MAN-ELECTRICAL-CONTENT-102 / relé Parte III §2.6–2.8 (2026-12-05)

@@ -40,3 +40,13 @@ La cobertura textual de las cinco verificaciones está presente en M3. Sin los b
 - El DOCX original está versionado en `documentos/fuentes/Manual Borrador_parte II.docx`. Se inspeccionó el workflow `.github/workflows/extraccion-fuentes.yml`: acepta push sobre la rama de trabajo y ejecuta la extracción.
 - Se añade una extracción selectiva en CI que lee directamente `word/media/image16.png` desde el DOCX, valida tamaño y SHA-256 esperados y publica un artifact independiente de aproximadamente 1.75 MB. El mensaje `[parity-only]` evita ejecutar integradores productivos; no se modifican HTML, CSS ni assets.
 - La extracción y comparación visual siguen pendientes hasta revisar el artifact específico. No se declara éxito anticipado.
+
+
+## Resultado de extracción y cotejo visual (2026-12-05)
+
+- Workflow: `47561905399` SUCCESS; extracción selectiva y publicación SUCCESS; integradores productivos SKIPPED por `[parity-only]`.
+- Artifact selectivo: `parte-ii-image16-selectiva`, ID `15950236500`. PNG: 1,751,641 bytes, 1090 × 1042 px, SHA-256 `61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad`; coincide con la referencia fuente.
+- Cotejo visual directo PNG→WebP: coinciden composición, cinco bloques numerados, títulos, descripciones, iconografía, fotografías, marca y orden. No se observan omisiones ni elementos añadidos.
+- Decisión: el WebP publicado es visualmente fiel a image16.png en el contenido observado. No se requiere sustituir asset ni modificar M3/HTML/CSS.
+- La comparación visual no equivale a aceptación Beta en dispositivo ni validación práctica del área de trabajo.
+- Estado: VALIDACIÓN DE FIGURA COMPLETADA; aceptación práctica/responsive permanece independiente.

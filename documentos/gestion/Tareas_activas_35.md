@@ -5,18 +5,18 @@ Rama: `redesign/manual-ux-2026-11-30`
 Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-ELECTRICAL-CONTENT-102 — M3 §3.1.3 / validación de figura de área de trabajo (2026-12-05)
-- **Estado:** PARIDAD TEXTUAL PRESENTE; VALIDACIÓN VISUAL PENDIENTE.
+- **Estado:** VALIDACIÓN DE FIGURA COMPLETADA; ACEPTACIÓN PRÁCTICA/RESPONSIVE BETA PENDIENTE.
 - **Fuente:** `Manual Borrador_parte II.docx`, encabezado en párrafo 224 y figura `word/media/image16.png` en párrafo 226; SHA-256 `61bbbe5d18d6e31b8d20f9fed98c3b05b566862716d0fbc34e9e651282433cad`, 1,751,641 bytes.
 - **Trazabilidad:** artifact `15933674195`, run `47522657129`. El TSV registra índice de párrafo 240 para la misma figura; la diferencia de indexación queda documentada.
 - **Destino:** `modulos/modulo3.html`, §3.1.3; figura actual `assets/images/m3_aseguramiento_area_trabajo.webp`, blob `1d18362f106989747527ef2bc2da527ad0391a1b`, 163,410 bytes.
-- **Hallazgo:** M3 contiene las cinco verificaciones textuales de preparación del área. No se dispone del binario individual de la figura fuente dentro del artefacto pequeño de trazabilidad, por lo que no puede afirmarse que la figura WebP sea visualmente equivalente.
+- **Hallazgo y resultado:** M3 contiene las cinco verificaciones textuales. La extracción selectiva obtuvo el PNG original con SHA/tamaño exactos; la comparación visual confirmó los cinco bloques, textos, iconos, fotografías, marca y orden con el WebP publicado. No se detectan omisiones ni añadidos.
 - **Restricción de memoria:** no descargar el ZIP completo `fuentes-extraidas` (181,774,337 bytes) para recuperar una sola imagen.
 - **Acción ejecutada:** se instrumenta el workflow existente para extraer directamente `word/media/image16.png` desde el DOCX y publicar un artifact dedicado de 1.75 MB. La extracción se ejecutará en el push documental con etiqueta `[parity-only]`, que omite integradores productivos.
 - **Pendiente:** verificar resultado CI, hash y tamaño; descargar solo el artifact selectivo y comparar visualmente contra el WebP publicado. No recrear ni sustituir la figura por inferencia.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md`.
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md`.
-- **Pruebas realizadas:** inspección estática del HTML y metadatos de fuente/asset. Comparación visual pendiente; no simulada.
-- **Siguiente:** resolver extracción selectiva de image16.png; después continuar con la siguiente brecha fuente no bloqueada, sin reabrir lotes ya completados.
+- **Pruebas realizadas:** workflow `47561905399` SUCCESS; artifact selectivo `15950236500`; SHA-256/tamaño verificados; cotejo visual fuente→WebP completado. Sin cambios productivos.
+- **Siguiente:** continuar la siguiente actividad editorial/UX no bloqueada; mantener aceptación responsive y práctica real como Beta independiente.
 
 
 ## MAN-ELECTRICAL-CONTENT-102 — Parte III §2.6–2.8 / configuración de relé (2026-12-05)

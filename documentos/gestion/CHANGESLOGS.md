@@ -645,3 +645,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se instrumenta el workflow existente para extraer únicamente `word/media/image16.png` del DOCX Parte II, comprobar SHA-256/tamaño y publicar un artifact independiente.
 - Se evita descargar el artifact general de 181 MB; se usa `[parity-only]` para omitir integradores productivos. Sin cambios de producción.
 - Comparación visual fuente→WebP pendiente de ejecución y revisión del artifact selectivo.
+
+
+## 2026-12-05 — cierre de validación visual M3 image16
+- Se extrajo únicamente `word/media/image16.png` mediante CI; run `47561905399` SUCCESS, artifact `15950236500`.
+- SHA-256/tamaño del PNG coinciden con la fuente. El cotejo visual con el WebP de M3 confirma cinco bloques, textos, iconos, fotografías, marca y secuencia coincidentes.
+- No se modificaron HTML, CSS ni assets productivos. La figura queda validada; aceptación responsive y práctica real permanecen en Beta.

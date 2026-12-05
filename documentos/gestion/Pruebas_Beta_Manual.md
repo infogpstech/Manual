@@ -353,3 +353,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comparar visualmente la figura fuente con `m3_aseguramiento_area_trabajo.webp`; registrar diferencias de contenido, no solo de formato/compresión.
 - [ ] Confirmar que los cinco criterios textuales de M3 reflejan la figura sin omisiones ni añadidos.
 - Nota: no se declara equivalencia visual hasta inspeccionar ambos recursos reales.
+
+
+### M3 — aseguramiento del área de trabajo / figura fuente image16 (2026-12-05)
+- [x] Extraer selectivamente el PNG fuente mediante workflow CI y verificar SHA-256/tamaño.
+- [x] Comparar visualmente el PNG original con el WebP publicado: cinco bloques, textos, iconos, fotografías, marca y orden coincidentes; sin omisiones/añadidos detectados.
+- [ ] Validar la comprensión y aplicación de los criterios en un área de trabajo real.
+- [ ] Revisar presentación responsive en navegador/dispositivos móvil y escritorio.
+- Nota: la comparación de archivos no equivale a aceptación práctica ni Beta responsive.
