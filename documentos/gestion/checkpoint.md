@@ -3,9 +3,9 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `f0f124a30f527807833c1a0a86933f17b58e0254`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. Lote 17 M4 §4.5 micrófono implementado; Beta M11 mantiene aceptación manual pendiente.
+- Último HEAD verificado: `ed91533cd2dcc6b83017cf1239074d6b448f9785`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. Lote 17 M4 §4.5 micrófono implementado; Beta M11 mantiene aceptación manual pendiente.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
-- MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
+- MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; las integraciones selectivas posteriores añaden medios y aclaraciones sin publicar procedimientos universales dependientes de modelo.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia de trabajo: priorizar implementación y trazabilidad de brechas reales de Word/PDF; pruebas locales solo con mockups e inspección manual focalizada. No esperar GitHub Actions. Lote 17: M4 §4.5, micrófono coordinado solo con titular/contratante; no divulgar el servicio a terceros ajenos al contrato. Estrategia RAM: leer rangos concretos, evitar artefactos grandes y eliminar temporales.
