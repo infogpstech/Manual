@@ -761,3 +761,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Coinciden visualmente con las láminas de tablero/mandos y funciones de la presentación derivada (diapositivas 9–10). La comparación no sustituye los originales DOCX image25–image30.
 - `m3_testigos_tablero_compacto.webp` no pudo visualizarse por truncamiento de la respuesta base64; se mantiene pendiente.
 - Sin cambios productivos; cotejo primario y responsive siguen abiertos.
+
+
+
+## 2026-12-05 — revisión visual secundaria M3 Parte II V.5
+- Se visualizaron los siete recursos actuales de M3 §3.1.6: freno, selector, cambio manual, llave/testigos, posiciones de llave, pedal y botón Start/Stop.
+- Correspondencia temática confirmada con la diapositiva 8 de la presentación derivada. La diferencia Smart Key se mantiene pendiente de resolución contra el DOCX primario; no se adopta una secuencia de pulsaciones fija.
+- No se inspeccionaron los originales image18–image24 del DOCX. Sin cambios productivos; cotejo primario pendiente.

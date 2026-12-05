@@ -2043,3 +2043,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png` corresponden a los grupos de funciones de la diapositiva 10.
 - La presentación derivada no demuestra paridad de los originales DOCX image25–image30. `m3_testigos_tablero_compacto.webp` queda sin inspección visual por truncamiento de la descarga.
 - Estado: correspondencia secundaria parcial; cotejo primario y responsive pendientes.
+
+
+
+## Revisión visual secundaria — Parte II V.5 / procedimiento de encendido (2026-12-05)
+- Los recursos M3 de freno de estacionamiento, selector P, cambio manual, giro de llave/testigos, posiciones LOCK/ACC/IGN/START, pedal y botón Start/Stop fueron inspeccionados.
+- La presentación derivada diapositiva 8 muestra familias visuales correspondientes. Su secuencia Smart Key concreta difiere de la redacción conservadora de M3; no se adopta sin cotejo DOCX.
+- Estado: assets M3 revisados secundariamente; cotejo primario image18–image24, procedencia y marcas de agua pendientes.
