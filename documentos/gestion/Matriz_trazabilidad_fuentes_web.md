@@ -142,7 +142,7 @@
 | VI.3 | Selección del relé adecuado | Módulos 3 y 7 | Parcial / validación | Confirmar bobina/contactos, corriente, polaridad y aplicación |
 | VI.4.1–4.3 | Coaxial, fibra óptica y conductores comunes | M5, bloque «Identificación de Cables» | Implementado en texto con advertencias de seguridad | Describe estructura, conectores y rasgos de coaxial/fibra/conductor común; advierte no cortar ni probar líneas sensibles, trenzadas, SRS/airbag o comunicaciones sin identificar el circuito y seguir procedimiento autorizado |
 | VI.4.4 | Higiene y limpieza durante/después de instalación | M4 §4.4.5 | Implementado en texto | Cubre limpieza durante el trabajo, protección de superficies, orden de herramientas, retiro inmediato de residuos, limpieza final, retiro de adhesivos ajenos a la instalación y verificación de entrega |
-| VII.1.1–1.6 | Técnicas de desmontaje, herramientas, clips, fuerza gradual, conectores y almacenamiento | Módulo 6 y módulo 5 | Parcial | Desarrollar todos los pasos y advertencias OEM |
+| VII.1.1–1.6 | Técnicas de desmontaje, herramientas, clips, fuerza gradual, conectores y almacenamiento | M6 §§6.1–6.5 | Implementado en alcance seguro | Herramientas plásticas, localización de fijaciones ocultas, fuerza gradual, protección de superficies, apagado antes de desconectar periféricos, fotos de referencia, almacenamiento ordenado y escalamiento por daño accidental; se omiten sugerencias químicas no validadas |
 
 ### Parte IV — arnés, empalmes, terminales y señales
 
@@ -1952,3 +1952,12 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Cobertura estática:** estructura y rasgos de cables coaxiales, fibra óptica y conductores eléctricos comunes; comparación visual; advertencias sobre fibra/coaxial, sensores trenzados y circuitos SRS/airbag.
 - **Resultado:** la matriz pasa de parcial a implementado en texto con advertencias. No se publican colores universales ni se recomienda cortar/probar líneas desconocidas.
 - **Pendiente:** revisión visual/legibilidad y validación práctica supervisada de reconocimiento de conductores; no se declara aceptación Beta física.
+
+
+## Reconciliación de fuente — Parte III, VII.1.1–1.6 / desmontaje de paneles (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 163–193.
+- **Destino:** M6 §§6.1–6.5.
+- **Cobertura estática:** herramientas plásticas/trim tools, clips y fijaciones ocultas, fuerza suave y gradual, protección de superficies, orientación y desconexión segura de conectores, fotos de referencia, almacenamiento ordenado y aviso inmediato al superior ante daño accidental.
+- **Diferencia controlada:** la fuente menciona lubricante en aerosol para clips rígidos; M6 no reproduce esa sugerencia sin validación de compatibilidad con plásticos/superficies del vehículo.
+- **Resultado:** fila actualizada a implementado en alcance seguro. Beta práctica y revisión visual siguen pendientes.
