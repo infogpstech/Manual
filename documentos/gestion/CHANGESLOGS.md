@@ -727,3 +727,15 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001
 - Reconciliación de Parte II V.6–V.8 con M3: las instrucciones de inspección de testigos, revisión de funciones eléctricas y registro de anomalías ya están presentes. Sin cambios productivos.
 - Se registraron hashes de medios y duplicados para evitar migración repetida. Paridad visual pendiente.
+
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102-PARTEII-V5 / revisión estática
+- Se inspeccionó M3 §3.1.6 y se confirmó cobertura textual de freno de estacionamiento, posición P/neutral, llave mecánica START, Smart Key según fabricante y registro de testigos persistentes.
+- Una presentación derivada muestra una secuencia Smart Key concreta que difiere de la redacción conservadora de M3. No se cambia producción; resolver contra el DOCX primario y las siete figuras image18–image24.
+- Se abandona la dependencia de GitHub Actions para la extracción; las ejecuciones anteriores fallaron antes de crear jobs. El cotejo visual primario sigue abierto.
+
+
+## 2026-12-05 — MAN-WORD-MIGRATION-002-PARTEII-V6-V8 / revisión visual secundaria
+- Se inspeccionaron las diapositivas 9–10 de la presentación derivada: panel de testigos, diagrama interior y grupos de funciones del vehículo.
+- Los grupos temáticos se corresponden con el texto y referencias de M3; se mantiene pendiente el cotejo directo de los originales DOCX image25–image30. Sin cambios productivos.

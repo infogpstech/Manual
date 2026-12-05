@@ -2010,3 +2010,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Estado textual: COBERTURA PRESENTE. M3 enumera los testigos, requiere registrar los persistentes tras el arranque y revisar/comunicar/documentar anomalías de funciones eléctricas.
 - Medios originales: image25 148,181 B SHA `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`; image26 306,804 B SHA `c2f882e0a7381f5717e4fbce3f929041151517e7bfcd9bc88e07035d61bb7d69`; image27/29 duplicados SHA `f41d1f489e5a24a39fb2495b0c3e6949c725616e4666148bf081e8735cb2cf02`; image28/30 duplicados SHA `10f1e7f6c980d443cb2e0d8d7213f03510e41cd9c3d67892fa891a0ad045dab9`.
 - Pendiente: inspección visual de equivalencia, orden y composición responsive; no duplicar recursos por nombre.
+
+
+
+## Revisión secundaria — Parte II V.5 y V.6–V.8 (2026-12-05)
+- M3 §3.1.6 se inspeccionó estáticamente: contempla freno de estacionamiento, P/neutral, llave mecánica START, Smart Key conforme al fabricante, pedales cuando corresponda y registro de testigos persistentes.
+- La presentación derivada muestra una secuencia Smart Key más específica; no se adopta como instrucción normativa sin cotejar el DOCX original.
+- Las diapositivas 9–10 de la presentación derivada muestran testigos y controles/funciones con correspondencia temática general a M3. No prueban paridad de las figuras originales image25–image30.
+- Estado: evidencia secundaria registrada; extracción/cotejo visual primario y responsive pendientes. No se alteran contenidos ni assets por inferencia.
