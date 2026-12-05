@@ -477,3 +477,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Decisión: conservar recurso M3; sin cambios productivos.
 - [ ] Revisar responsive en móvil/escritorio y comprensión en Beta real.
 - Nota: el cotejo de archivo no sustituye la aceptación práctica ni responsive.
+
+
+
+### M3 — Parte II V.6–V.8 / contraste de assets secundarios
+- [x] Visualizar `m1_inspeccion_de_vehiculo_12.png` y contrastar con lámina de tablero/mandos de presentación derivada.
+- [x] Visualizar `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png`; coinciden con los grupos de funciones de la diapositiva 10.
+- [ ] Inspeccionar `m3_testigos_tablero_compacto.webp`; la descarga base64 recibida quedó truncada.
+- [ ] Cotejar los originales DOCX image25–image30 con los recursos M3.
+- [ ] Revisar responsive móvil/escritorio.
+- Nota: revisión secundaria no sustituye cotejo primario.

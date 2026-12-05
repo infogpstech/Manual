@@ -62,3 +62,12 @@ Base protegida: `main` (NO MODIFICAR).
 - Los datos de ejemplo de año/placa/VIN se mantienen como ilustrativos.
 - Sin cambios productivos. Auditoría/plan actualizados.
 - **Siguiente:** continuar V.5 cotejo primario image18–image24; mantener V.6–V.8 en espera de comparación de image25–image30.
+
+
+
+## MAN-WORD-MIGRATION-002-PARTEII-V6-V8 — inspección visual secundaria
+- **Estado:** recursos M3 12/14/15 contrastados visualmente con presentación derivada; image25 y paridad primaria DOCX pendientes.
+- `m1_inspeccion_de_vehiculo_12.png` coincide con la lámina de tablero/mandos de la diapositiva 9.
+- `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png` corresponden visualmente a los grupos de funciones de la diapositiva 10.
+- `m3_testigos_tablero_compacto.webp` no pudo visualizarse por respuesta base64 truncada; no se declara revisada.
+- No se declaran cotejados los originales image25–image30 del DOCX. Sin cambios productivos.
