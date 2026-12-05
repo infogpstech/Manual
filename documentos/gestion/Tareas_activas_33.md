@@ -282,3 +282,12 @@ Fecha: 2026-12-04.
 
 
 - **MAN-UX-ACCORDION-AUTONEXT-001 — COMPLETADA (2026-12-05):** autoavance al final del panel con intención de scroll descendente; preserva panel anterior, foco, hash, historial, navegación manual y ARIA. Code Review favorable. HTML5/JS/CSS SUCCESS; navegación 213/213; responsive 136/136; axe 26 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete). Sin despliegue Pages.
+
+
+### MAN-CP-CHECKPOINT-ROLLING-2026-12-05 — compactación checkpoint (COMPLETADA)
+- **Estado:** COMPLETADA conforme a Normas_repositorio.md (máximo 30 registros activos).
+- Antes: checkpoint 254 registros (1 duplicado exacto); histórico 716 (2 duplicados exactos); cero solapamientos exactos entre ambos.
+- Después: checkpoint 30 registros (29 recientes + 1 registro de mantenimiento); histórico 938 registros únicos; se trasladaron 224 registros y se preservaron las notas previas.
+- Backups exactos: checkpoint 26a85923c77e975b0e8d747209a2c0544727c4a2; histórico 3dca831eaad5c36f50a73e66b938e7bf9fa934a5.
+- Repeticiones de identificador MAN-CP con contenido diferente se conservan porque representan hitos distintos; solo se eliminaron bloques idénticos.
+- **Siguiente etapa:** auditoría editorial/visual de M1–M12 conforme al plan del rediseño; pruebas Beta físicas siguen pendientes.

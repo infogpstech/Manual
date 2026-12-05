@@ -209,3 +209,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — cierre MAN-UX-ACCORDION-AUTONEXT-001
 - Autoavance de acordeones implementado y QA completo: navegación 213/213, responsive 136/136, axe 0 violaciones/0 críticas-serias (REVIEW por incomplete), HTML5/JS/CSS correctos. Code Review favorable. Fix de hash directo incorporado; no se modificó navigation.js ni CSS. Pages no ejecutado.
+
+
+## 2026-12-05 — compactación de checkpoint
+- checkpoint.md reducido de 254 a 30 registros; 224 archivados. checkpoint_historico.md queda con 938 registros. Se eliminaron solo 3 bloques exactamente duplicados; todo contenido único preservado. Backups íntegros registrados en Auditoria_checkpoint.md.

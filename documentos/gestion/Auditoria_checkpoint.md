@@ -12,3 +12,21 @@ El checkpoint contenía 93 registros encabezados (90 H3 y 3 H2), superando el l�
 
 ## Acción
 Trasladar los primeros 64 registros íntegros al final de `checkpoint_historico.md`, conservar los 29 registros más recientes y añadir un nuevo registro de archivo. El checkpoint queda con 30 registros. No se elimina ni reescribe información histórica.
+
+
+## Auditoría de compactación — 2026-12-05
+
+### Estado previo verificado
+- checkpoint.md SHA 26a85923c77e975b0e8d747209a2c0544727c4a2: 254 registros MAN-CP; 1 bloque exactamente duplicado; 1067 caracteres de notas previas fuera de los registros.
+- checkpoint_historico.md SHA 3dca831eaad5c36f50a73e66b938e7bf9fa934a5: 716 registros; 2 bloques exactamente duplicados.
+- Solapamiento de bloques exactos entre activo e histórico: 0. Los IDs de tarea repetidos con contenido diferente representan actualizaciones distintas y no se eliminan.
+
+### Operación
+- Backups exactos: checkpoint 26a85923c77e975b0e8d747209a2c0544727c4a2; histórico 3dca831eaad5c36f50a73e66b938e7bf9fa934a5.
+- Se eliminaron solo 1 bloque duplicado exacto del checkpoint y 2 del histórico.
+- De 253 registros activos únicos, 224 antiguos se trasladaron al histórico y 29 recientes permanecen activos; se agrega un nuevo registro de mantenimiento: 30 activos exactos.
+- Histórico final: 714 registros previos únicos + 224 trasladados = 938; cero bloques exactamente duplicados.
+- Las notas previas (1067 caracteres) también se preservan en el histórico. No se perdió contenido.
+
+### Resultado
+COMPLETADO. Se cumple la norma de máximo 30 registros recientes en checkpoint.md. Los archivos de respaldo conservan el estado anterior íntegro. La fecha y conteos reemplazan la estimación antigua de 93 registros de la auditoría inicial, que quedó desactualizada por commits posteriores.
