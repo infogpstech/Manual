@@ -285,3 +285,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Cotejar los cinco criterios y la secuencia contra el documento DOCX fuente; la presencia en HTML no demuestra paridad completa.
 - [ ] Validar la comprensión y aplicación de los criterios en un área de trabajo real, además de la presentación visual en móvil/escritorio.
 - Nota: las marcas [x] corresponden exclusivamente a inspección estática del HTML, no a aceptación Beta práctica.
+
+
+## M2 — unidades descontinuadas (2026-12-05)
+- [x] Revisión estática: la definición contempla tanto el retiro de suministro para nuevas instalaciones como la obsolescencia de tecnología de comunicación, con 2G/apagón tecnológico como ejemplo contextual.
+- [x] Revisión estática: se conserva el flujo de reemplazo por modelo vigente y reporte a Central de Monitoreo y a un superior ante fallas de comunicación, reinicios o daño físico.
+- [ ] Confirmar en revisión editorial que el ejemplo de redes 2G se interpreta como caso contextual y no como regla universal de compatibilidad.
+- Nota: las marcas [x] reflejan el texto del HTML y su comparación con la fuente; no constituyen prueba de operación de equipos ni aceptación Beta visual.
