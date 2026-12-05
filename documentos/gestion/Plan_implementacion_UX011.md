@@ -49,3 +49,9 @@ Verificar y asegurar que el título principal de la portada se presente centrado
 - Respaldo exacto: `assets/css/style.css` blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; no modificar `index.html`.
 - Corrección mínima: reemplazar solo `clamp(1.85rem,8vw,2.65rem)` por `clamp(1.5rem,7vw,2.65rem)` dentro de `@media(max-width:760px)`.
 - Verificar capturas 320/360/390/430/768/1366, eje central, interlineado y ausencia de overflow; no tocar escritorio.
+
+
+## Implementación aplicada
+- Cambio único: `clamp(1.85rem,8vw,2.65rem)` → `clamp(1.5rem,7vw,2.65rem)` en la media query móvil.
+- Diff limitado al valor del clamp; HTML, regla desktop/tablet, logo, subtítulo y portada sin cambios.
+- Pendiente: capturas post-cambio y pruebas visuales 320/360/390/430/768/1366.

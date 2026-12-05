@@ -350,3 +350,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — inicio MAN-UX-011
 - Captura de portada a 360 px revela que el título ocupa tres líneas; 768 y 1366 px cumplen dos líneas centradas. Se autoriza ajuste tipográfico móvil mínimo, sin tocar HTML.
+
+
+## 2026-12-05 — MAN-UX-011 implementación
+- Se reduce el tamaño del H1 solo en la media query móvil para mantener «Manual de capacitación» en una línea y «Técnica» en la segunda. Diff limitado a un valor CSS; QA visual pendiente.

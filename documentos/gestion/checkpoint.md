@@ -256,4 +256,6 @@
 - Hallazgo: media query `@media(max-width:760px)` fija `font-size:clamp(1.85rem,8vw,2.65rem)`; a 360 px el tamaño resultante impide mantener la primera frase en una sola línea.
 - Backup exacto CSS: blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; `index.html` blob `eedfca97895088f3e4faf336c5336bcd350f5caf` no requiere cambios.
 - Cambio propuesto: ajustar únicamente el clamp de la regla móvil a `clamp(1.5rem,7vw,2.65rem)`; escritorio/tablet fuera de la media query permanece igual.
-- Próximo: implementar, comparar contra backup, capturar 320/360/390/430/768/1366 y ejecutar QA proporcional.
+- **Implementación aplicada:** en `assets/css/style.css`, el clamp de `.cover-copy h1` dentro de `@media(max-width:760px)` cambia de `clamp(1.85rem,8vw,2.65rem)` a `clamp(1.5rem,7vw,2.65rem)`. Solo cambia ese valor; `index.html` permanece intacto.
+- Comparación normalizada contra backup CSS: PASS; no hay diferencias fuera del valor del clamp.
+- **QA:** pendiente; siguiente capturar 320/360/390/430/768/1366 y comprobar 2 líneas centradas.

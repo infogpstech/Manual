@@ -207,7 +207,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-011 — Verificación del centrado del título principal
 - **Fase:** Auditoría visual y validación responsive de portada.
-- **Estado:** AUDITORÍA VISUAL COMPLETADA; corrección responsive puntual pendiente.
+- **Estado:** IMPLEMENTACIÓN APLICADA; QA visual pendiente.
 - **Requisito solicitado:** el título debe presentarse centrado en dos líneas: «Manual de capacitación» y «Técnica».
 - **Alcance:** portada `index.html`; reglas `.cover-page`, `.cover-copy` y `.cover-copy h1` en `assets/css/style.css`.
 - **Criterios de aceptación:** ambas líneas comparten eje central; alineación respecto a la portada en escritorio, tablet y móvil; sin desbordamiento, recorte ni desplazamiento; mantener jerarquía y legibilidad; no duplicar reglas ni modificar elementos ajenos.
@@ -216,7 +216,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Evidencia:** artifact `qa-navigation-manual-205.zip`, run `47524748894`, ID `15934367179`; `index-360.png` (3 líneas), `index-768.png` y `index-1366.png` (2 líneas).
 - **Respaldo exacto CSS:** blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; `index.html` sin cambios.
 - **Corrección autorizada:** ajustar solo el clamp de la media query móvil para que la primera frase permanezca en una línea. No cambiar HTML ni estilos de escritorio.
-- **Pendiente:** implementación, diff, capturas post-cambio y QA.
+- **Implementación:** solo se ajustó el clamp móvil a `clamp(1.5rem,7vw,2.65rem)`. Diff CSS limitado a un valor; HTML y escritorio intactos.
+- **Pendiente:** capturas post-cambio y QA.
 
 - **Revisión estática adicional 2026-12-01:** la cascada final de `style.css` mantiene `text-align:center` y `max-width:none` para el H1; el HTML conserva las dos líneas solicitadas. Se detectaron declaraciones repetidas en líneas 53–65 y 97–102 (MAN-UX-AUD-035). No se confirma resultado visual; siguen pendientes capturas y validación real en escritorio, tablet y móvil.
 

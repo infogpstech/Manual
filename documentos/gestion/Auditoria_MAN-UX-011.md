@@ -32,3 +32,9 @@ En `assets/css/style.css`, la regla móvil `@media(max-width:760px)` aplica a `.
 
 ## Estado
 Auditoría visual completada; implementación pendiente.
+
+
+## Implementación — 2026-12-05
+- Se ajustó únicamente el clamp móvil de `.cover-copy h1` a `clamp(1.5rem,7vw,2.65rem)` en `@media(max-width:760px)`.
+- Comparación contra backup: solo cambió ese valor; `index.html` no se modificó.
+- QA visual post-cambio pendiente.
