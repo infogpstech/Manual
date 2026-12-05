@@ -1,0 +1,12 @@
+# Plan — MAN-UX-JS-104
+
+**Rama:** `redesign/manual-ux-2026-11-30`  
+**Base protegida:** `main` (NO MODIFICAR).
+
+1. Crear configuración ESLint temporal/reutilizable bajo `scripts/qa/`, sin package.json ni dependencia runtime.
+2. Declarar globals de navegador que aparezcan realmente en los tres scripts.
+3. Habilitar solo reglas objetivas de defectos; no formato ni autofix.
+4. Añadir paso a `qa-html5-manual.yml`, guardar reporte y propagar errores.
+5. Ejecutar CI; revisar cada hallazgo antes de modificar scripts.
+6. Si hay errores reales, respaldar archivo, corregir mínimo, comparar y repetir CI.
+7. Actualizar UX013, tarea, auditoría, changelog y checkpoint.

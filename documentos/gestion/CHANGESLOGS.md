@@ -398,3 +398,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-UX-CSS-103
 - Stylelint 16 agregado a `qa-html5-manual.yml` con nueve reglas semánticas; el informe JSON se captura desde stdout/stderr y los fallos de parseo/lint detienen el job. Run 47540902420 SUCCESS: 1 CSS, 0 warnings, 0 opciones inválidas, 0 parse errors.
 - Nu HTML Checker 154 info/0 errores/0 warnings; tinycss2 0 errores; JS 3/3 PASS. CSS productivo sin cambios.
+
+
+## 2026-12-05 — inicio MAN-UX-JS-104
+- Auditoría de UX013-B detecta que `node --check` valida sintaxis de los tres scripts, pero no lint estático. Se registra integración ESLint temporal en CI con reglas objetivas, sin autofix ni cambios de producción.

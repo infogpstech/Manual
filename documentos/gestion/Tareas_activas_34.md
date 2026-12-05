@@ -61,3 +61,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **QA final:** run 47540902420 SUCCESS. Stylelint: 1 archivo, 0 warnings, 0 opciones inválidas, 0 parse errors. tinycss2: 0 errores; Nu HTML Checker: 154 info, 0 errores/0 warnings; JS node --check 3/3 PASS.
 - **Code Review:** favorable; CSS productivo no se modificó y no se aplicaron excepciones.
 - **Estado:** COMPLETADA para integración y QA automatizado.
+
+
+## MAN-UX-JS-104 — lint estático de scripts JavaScript para UX013-B
+- **Fase:** auditoría completada; integración QA pendiente.
+- **Hallazgo:** el workflow ejecuta `node --check` en tres scripts, lo que valida sintaxis, pero no reglas estáticas como variables no definidas, código inalcanzable, claves duplicadas, casos duplicados o errores de estructura.
+- **Archivos:** `assets/js/main.js` (1 líneas; blob `e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55`); `assets/js/navigation.js` (1 líneas; blob `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`); `assets/js/image-layout.js` (1 líneas; blob `e3ab9c3baa9cec1187c6ce1a79aa16f8603625ca`).
+- **Requisito:** integrar ESLint temporal en CI con reglas objetivas de errores, globals del navegador declaradas, sin reglas de formato ni autofix.
+- **Restricciones:** no modificar comportamiento ni código productivo salvo defecto real confirmado; no añadir dependencia runtime ni package.json; mantener node --check.
+- **Auditoría:** `Auditoria_MAN-UX-JS-104.md`; **Plan:** `Plan_MAN-UX-JS-104.md`.
+- **Criterios:** los tres scripts pasan ESLint; sin globals falsamente declaradas; workflow falla ante errores; Code Review favorable; UX013 global permanece abierta por lector de pantalla/Beta.

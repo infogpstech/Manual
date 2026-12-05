@@ -10,13 +10,6 @@
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 12 M4 (2026-12-05)
-- Commit de auditoría/inicio: 8d19ac4842473441254fcbdce17bf28eb05f76a6.
-- Backup exacto M4 previo: 384074acaf23c57fd5f9e322203ec141c1005c9f.
-- Se añade una nota en «Distribución, tendido y protección del cableado» para evitar concentrar unidad GPS, puntos de alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un mismo panel.
-- El texto no especifica ubicaciones concretas ni instrucciones de ocultamiento; condiciona la distribución al diseño del vehículo y al mantenimiento.
-- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 12 M4 (2026-12-05)
 - HEAD validado de implementación: `76a2794f8eb59c0cde4857be346121228395492b`; rama `redesign/manual-ux-2026-11-30`.
 - Backup exacto M4 previo: `384074acaf23c57fd5f9e322203ec141c1005c9f`; SHA final M4: `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
@@ -264,3 +257,12 @@
 - Nu HTML Checker: exit 0, 154 informativos, 0 errores/0 warnings. JavaScript `node --check` 3/3 PASS. tinycss2: 0 errores de sintaxis.
 - CSS productivo intacto; no se necesitaron excepciones ni reformatos. Code Review favorable de config/workflow y manejo de errores.
 - Próximo: verificar Pages del commit; actualizar Plan UX013; continuar únicamente con verificaciones manuales Beta pendientes, sin repetir suites automatizadas sin cambios.
+
+## MAN-CP-MAN-UX-JS-104 — auditoría de lint estático JavaScript (2026-12-05)
+- HEAD de inicio: `b0e0c5d654f739252ce214adecde5ffecf60f6db`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+- MAN-UX-CSS-103 cerrada: Stylelint 1 archivo, 0 warnings; tinycss2 0; Nu HTML 0 errores/0 warnings; JS `node --check` 3/3; Pages run `47540901596` SUCCESS.
+- UX013-B conserva brecha: los tres scripts tienen comprobación sintáctica con `node --check`, pero no lint estático JavaScript con reglas de errores objetivas.
+- Inventario: `main.js` blob `e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55` (6,899 bytes/215 líneas); `navigation.js` blob `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf` (19,758 bytes/456 líneas); `image-layout.js` blob `e3ab9c3baa9cec1187c6ce1a79aa16f8603625ca` (4,348 bytes/112 líneas).
+- Respaldo workflow: `f11cf660194dc2983fd0ba0439565278afd0eeee`. Sin cambios de producción en esta fase.
+- Alcance: añadir ESLint temporal a CI con reglas de defectos objetivos; declarar explícitamente globals de navegador usadas; no aplicar formato ni cambios automáticos.
+- Próximo: auditar globals/compatibilidad, integrar configuración aislada, ejecutar CI y corregir únicamente errores reales.
