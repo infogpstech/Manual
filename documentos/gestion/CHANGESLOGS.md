@@ -217,3 +217,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — delimitación del archivo checkpoint
 - Se añadió un marcador MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 para separar el histórico previo de los 224 registros trasladados; checkpoint activo permanece en 30.
+
+
+## 2026-12-05 — inicio MAN-UX-EDITORIAL-MOCKUPS-001
+- Auditoría estructural y visual inicial de M1–M12; inventario editorial y plan de prototipo registrados. Sin cambios en módulos de producción.

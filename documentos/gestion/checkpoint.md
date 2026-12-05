@@ -3,18 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente antes del mantenimiento: d3609a906d09e975835c2ef27e83caf80c980499.
+- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente: 5c5b9fd0cedb3396b06c103799db752cf4bfae0b.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: bloques cotejados de Partes I–IV documentados; continuar la siguiente fase editorial/visual conforme al plan y mantener las exclusiones técnicas no validadas.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 8, paridad textual Word/PDF (2026-12-05)
-- HEAD de inicio: `00baad41af12f03b8a355cfdbcf2906d8a7283a4`; rama `redesign/manual-ux-2026-11-30`; no modificar `main`.
-- Se inicia cotejo actualizado de Parte V, secciones 6.5.1–6.5.5, contra M2/M4/M7. La matriz `word_html_parity.tsv` del run `47132772301` es anterior a los cambios recientes y no se toma como prueba de omisión.
-- La tarea revisará cobertura real, paráfrasis, duplicidad, contenido obsoleto y puntos que requieren confirmación técnica. No se trasladan instrucciones exploratorias de corte ni datos de cableado sin validación OEM.
-- Próximo paso: comparar cada bloque de Parte V con el HTML actual y registrar una matriz de decisiones textual.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 8, auditoría textual Parte V/VI (2026-12-05)
 - HEAD de inicio: `8005bad9223b10b0e09f793a3c65709dcdeedcb0`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
@@ -239,3 +233,11 @@
 - Histórico: 938 registros de trabajo (714 previos únicos + 224 trasladados) más 1 marcador de archivo = 939 encabezados; cero bloques exactamente duplicados con el checkpoint activo.
 - No se descarta contenido: todo registro trasladado queda preservado en checkpoint_historico.md. La retención de 30 cumple Normas_repositorio.md.
 - Próximo: auditoría editorial/visual M1–M12 conforme al plan; conservar Beta físico como pendiente hasta validación real.
+
+## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — inicio de auditoría editorial
+- Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 5c5b9fd0cedb3396b06c103799db752cf4bfae0b.
+- Fase previa MAN-UX-ACCORDION-AUTONEXT-001 completada con navegación 213/213, responsive 136/136 y axe 0 violaciones.
+- Auditoría estructural M1–M12: 12 H1; 55 H2; 93 H3; 22 H4; 154 imágenes; 11 tablas; 99 listas; 64 acordeones emparejados.
+- CSS base existente: paleta neutral y tipografía system-ui, layout lateral responsivo, paneles/accordions, warning-box, control-table, img-container, image-sequence, inspection-image-pair, procedure-steps, source-image-figure y table-scroll.
+- Hallazgo: el sistema base es consistente, pero los módulos varían en jerarquía y componentes editoriales especializados; no forzar conteos idénticos ni modificar contenido técnico. Crear primero un prototipo de referencia reutilizando CSS y componentes existentes.
+- Próximo: crear Mockup_Editorial_M1-M12.html autocontenido en documentos/gestion/mockups, probar 390/768/1366, teclado, ARIA y overflow; no tocar HTML de producción hasta validar el patrón.

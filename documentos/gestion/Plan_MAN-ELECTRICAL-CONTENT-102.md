@@ -274,3 +274,9 @@ Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M
 - Se implementará en `main.js` sin modificar el comportamiento de hash, historial, foco ni menú lateral de `navigation.js`.
 - El avance solo se activa por desplazamiento descendente del usuario y al llegar cerca del final del panel activo; scroll programático de hash, apertura por clic y scroll ascendente no deben dispararlo.
 - QA de navegación se ampliará con pruebas automatizadas para no apertura prematura, avance, cierre manual, teclado y viewport móvil/escritorio.
+
+
+## Fase 6 — mockups editoriales M1–M12 (inicio 2026-12-05)
+- La fase de autoavance de acordeones queda completada con QA.
+- Se inicia MAN-UX-EDITORIAL-MOCKUPS-001: auditoría de estructura y CSS de M1–M12 completada; se registran inventario y componentes existentes.
+- Siguiente paso: prototipo HTML independiente que reutilice style.css y main.js, sin modificar módulos de producción hasta validar responsive, accesibilidad y jerarquía editorial.
