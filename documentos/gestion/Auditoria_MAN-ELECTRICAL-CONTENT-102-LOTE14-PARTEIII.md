@@ -29,3 +29,10 @@ Añadir en M4 4.1 un único párrafo con el criterio general de seleccionar el c
 - Investigación externa no requerida para el cambio genérico: no se publicarán calibres específicos ni se sustituirá la validación del fabricante por supuestos.
 
 Estado: auditoría completada; implementación, backup, comparación, Code Review y QA pendientes.
+
+
+## Implementación — lote 14 M4
+- Backup exacto previo: blob `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`, coincide con el SHA M4 auditado.
+- Se añade un subtítulo y un párrafo en 4.1 con el criterio general de seleccionar el calibre según corriente requerida y especificaciones del dispositivo/vehículo, aislamiento adecuado y no sustitución por conductor de menor capacidad.
+- No se incorporan los valores 16/22 ni el color café; quedan pendientes de validación técnica específica.
+- Diff: dos líneas añadidas, cero eliminadas. Code Review y QA pendientes.

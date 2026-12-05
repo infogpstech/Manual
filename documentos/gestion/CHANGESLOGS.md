@@ -174,3 +174,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 14)
 - Fuente: Parte III §2.5; destino: M4 4.1. Se registra la brecha del criterio general de selección de calibre/aislamiento. Valores específicos 16/22 y color café quedan sujetos a validación técnica; no hay cambios productivos en este commit.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (implementación lote 14)
+- Archivo: `modulos/modulo4.html`, panel 4.1. Dos líneas añadidas, cero eliminadas. Backup M4: `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
+- Cambio: criterio general de calibre según corriente/especificaciones, aislamiento adecuado y no sustitución por conductor de menor capacidad. Calibres 16/22 y color café no migrados sin validación específica. QA pendiente.

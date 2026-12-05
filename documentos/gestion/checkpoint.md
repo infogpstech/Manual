@@ -1957,3 +1957,11 @@
 - Los calibres 16/22 y color café de la fuente no se universalizan sin datos técnicos de carga, longitud, aislamiento y variante.
 - Auditoría y plan creados en este commit; sin cambios productivos.
 - Próximo: crear backup exacto M4, insertar párrafo general y ejecutar comparación, Code Review y QA.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 14 M4 (2026-12-05)
+- Commit de auditoría/inicio: `bbfc80f15457884baf0ab9b2c685583437e5b52a`.
+- Backup exacto previo M4: blob `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`, igual al SHA auditado.
+- Se inserta en 4.1 un subtítulo y un párrafo: selección del calibre según corriente requerida/especificaciones y aislamiento adecuado; no sustituir por conductor de menor capacidad.
+- No se incluyen calibres 16/22 ni color café por falta de validación técnica universal.
+- Diff preparado: dos líneas añadidas, cero eliminadas. Code Review y QA pendientes.

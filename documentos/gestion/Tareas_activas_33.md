@@ -244,3 +244,6 @@ Fecha: 2026-12-04.
 - **Backup M4:** pendiente de creación inmediatamente antes de editar.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE14-PARTEIII.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE14.md`.
 - **Siguiente:** crear backup, implementar párrafo, comparar, Code Review y QA.
+
+
+- **Implementación lote 14:** M4 4.1 incorpora el criterio general de selección del calibre según corriente/especificaciones y aislamiento adecuado. No se migran los valores 16/22 ni color café sin validación técnica. Backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`; diff preparado de dos líneas añadidas, cero eliminadas. Code Review/QA pendientes.

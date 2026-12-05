@@ -10,3 +10,7 @@
 8. Comparar contra backup: solo inserción prevista, cero eliminaciones.
 9. Ejecutar Code Review y QA HTML5/CSS, responsive, navegación/teclado, axe-core y Pages según workflows disponibles.
 10. Actualizar auditoría, tarea, changelog y checkpoint; commit en rama de trabajo.
+
+
+## Estado de implementación — lote 14
+Un subtítulo y un párrafo insertados en M4 4.1. No se trasladan calibres 16/22 ni color café sin validación específica. Backup exacto registrado; diff de dos líneas añadidas y cero eliminadas. Code Review y QA pendientes.
