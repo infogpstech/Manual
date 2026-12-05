@@ -31,3 +31,9 @@
 
 ## Criterio de cierre
 La reconciliación documental queda completada. La aceptación Beta manual permanece abierta hasta obtener evidencia de navegador/dispositivo real. No modificar producción sin evidencia de un defecto.
+
+
+## Reconciliación estática adicional — 2026-12-05
+- Se volvió a comprobar el HTML vigente: no contiene referencias `.pdf` ni `iframe`; la figura del arnés `imagen st907_referencia_arnes2.png` mantiene alt y figcaption, y la tabla de pines está presente.
+- El binario existe en `assets/images/` (blob `e8e377577aaefe415655c080b823f43d1dadead9`).
+- La lista Beta distingue estas verificaciones estáticas de la aceptación en navegador real. No se marca como aprobada la carga visual, ampliación, legibilidad, proporción, tabla en móvil ni ausencia de overflow hasta obtener evidencia de dispositivo.
