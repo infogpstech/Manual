@@ -257,3 +257,11 @@
 - Respaldo exacto del workflow: `d041a1f1f4fbf8f9e9847498d77a9b408c266265`. No se modifica producción en esta fase.
 - Alcance propuesto: integrar validación Stylelint acotada a errores objetivos (propiedades, at-rules, media features, pseudo-selectors, funciones/unidades desconocidas, hex inválidos y declaraciones duplicadas), sin reglas de formato, orden o estilo.
 - Próximo: crear config QA aislada y workflow; ejecutar CI; corregir únicamente defectos reales y estrictamente necesarios; actualizar UX013 y Beta según resultados.
+
+## MAN-CP-MAN-UX-CSS-103-R1 — corregir captura del reporte Stylelint (2026-12-05)
+- Commit de integración inicial: `335b5d63e79c20fa215574f55ff73273ff3dd29e`; workflow run `47540704965`, job `145738096227`.
+- Stylelint se ejecutó contra `assets/css/style.css`, pero la salida JSON llegó por stderr mientras el workflow solo redirigía stdout. El parser intentó leer archivo vacío y falló.
+- Defecto adicional: después del fallo del parser se ejecutó `exit $code` con el código 0 de Stylelint, ocultando el fallo de procesamiento. El job quedó SUCCESS sin interpretar el resultado.
+- Evidencia: logs muestran JSON válido de Stylelint con `errored=false` y `warnings=[]`, pero parser JSON lanzó `JSONDecodeError`. No se certifica aún el resultado.
+- Respaldo workflow: blob `b551ad2c011621a854636914a8020220dccdbcbf`; config: `a0563fda83462f8d862db655f7523fbd4cbc057d`.
+- Próximo: capturar stdout y stderr por separado, seleccionar JSON válido, fallar si no se puede interpretar y propagar código del linter/parser; repetir CI.

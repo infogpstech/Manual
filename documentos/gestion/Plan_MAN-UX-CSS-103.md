@@ -10,3 +10,10 @@
 5. Code Review de config, workflow y resultados.
 6. Actualizar Plan UX013, tarea, auditoría, changelog y checkpoint.
 7. UX013 seguirá abierta por lector de pantalla y pruebas físicas Beta, aunque CSS automatizado quede completado.
+
+
+## Corrección requerida tras primer CI
+- Capturar stdout y stderr en archivos separados; interpretar el JSON desde el primero que contenga un documento válido.
+- Si ningún canal contiene JSON válido, fallar el step.
+- Propagar el código de Stylelint y los errores de análisis del reporte; nunca ocultar un error de parser con el exit code del linter.
+- Reejecutar el workflow y revisar el conteo real de warnings/errores.

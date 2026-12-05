@@ -389,3 +389,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — inicio MAN-UX-CSS-103
 - Auditoría de UX013-B detecta que tinycss2 solo valida sintaxis; falta lint semántico objetivo para la única hoja `assets/css/style.css`. Se registra integración Stylelint temporal de CI, sin reglas de formato ni cambios productivos especulativos.
+
+
+## 2026-12-05 — MAN-UX-CSS-103, incidencia del primer CI
+- Stylelint se ejecutó, pero emitió JSON por stderr; el parser leyó stdout vacío y falló. El workflow ocultó el fallo al salir con el código 0 del linter. Se registra como incidencia de instrumentación; el QA no se considera aprobado. Se corrige captura de ambos canales y propagación de errores.

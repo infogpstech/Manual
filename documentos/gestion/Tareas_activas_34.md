@@ -49,11 +49,12 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 ## MAN-UX-CSS-103 — validación semántica CSS para UX013-B
-- **Fase:** auditoría completada; integración QA pendiente.
+- **Fase:** integración aplicada; corrección del parser de reporte pendiente.
 - **Hallazgo:** `qa-html5-manual.yml` ejecuta tinycss2 sobre `assets/css/style.css`, que comprueba parseo sintáctico, pero no detecta propiedades, at-rules, media features, pseudo-selectors, funciones/unidades desconocidas, colores hex inválidos ni declaraciones duplicadas.
 - **Inventario:** `assets/css/style.css` es la única hoja CSS en `assets/css/`; 24,341 bytes, 372 líneas, blob `68ce91ef7a76ef094f92082922e594f37addf151`.
 - **Requisito:** agregar análisis semántico con Stylelint, con reglas objetivas y acotadas. No aplicar reglas de formato, orden, nombres, indentación o estilo visual.
 - **Restricciones:** no modificar CSS productivo salvo que el validador demuestre un defecto real; no debilitar reglas ni ocultar errores; herramienta temporal de CI, sin dependencia runtime.
 - **Respaldo:** workflow blob `d041a1f1f4fbf8f9e9847498d77a9b408c266265`.
 - **Auditoría:** `Auditoria_MAN-UX-CSS-103.md`; **Plan:** `Plan_MAN-UX-CSS-103.md`.
-- **Criterios:** Stylelint completa en CI; cero errores semánticos objetivos o defectos corregidos con respaldo/diff; tinycss2 y Nu HTML Checker se conservan; Code Review favorable.
+- **Primer CI:** run 47540704965 ejecutó Stylelint, pero el JSON salió por stderr; el parser leyó stdout vacío y lanzó JSONDecodeError. El step quedó falsamente SUCCESS porque se propagó el código 0 del linter en lugar del fallo del parser. No se acepta como QA PASS.
+- **Criterios:** capturar stdout/stderr, parsear salida JSON válida, fallar ante reporte ilegible o errores de lint; conservar tinycss2 y Nu HTML Checker; Code Review favorable.

@@ -41,3 +41,11 @@ No activar reglas de formato, orden, convenciones de nombres o estilo visual. Ma
 
 ## Estado
 Auditoría completada. Integración pendiente.
+
+
+## Primer intento CI — 2026-12-05
+- Commit: `335b5d63e79c20fa215574f55ff73273ff3dd29e`; run `47540704965`; job `145738096227`.
+- Nu HTML Checker: exit 0; 154 mensajes informativos, 0 errores y 0 warnings. JS node --check PASS; tinycss2 0 errores.
+- Stylelint se ejecutó y generó JSON válido con `errored=false` y `warnings=[]`, pero la salida se emitió por stderr y el workflow redirigió solo stdout. El parser leyó un archivo vacío y produjo `JSONDecodeError`.
+- El step quedó SUCCESS de forma incorrecta porque el script terminó con el código 0 de Stylelint tras fallar el parser. La validación semántica no se considera aprobada hasta corregir la captura y hacer que el fallo del parser detenga el job.
+- No se detecta por este resultado ningún defecto CSS confirmado; el reporte debe procesarse antes de cerrar.
