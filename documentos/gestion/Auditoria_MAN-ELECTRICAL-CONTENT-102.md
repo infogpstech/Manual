@@ -150,3 +150,15 @@
 - QR `image10.png`, `image11.png`, `image12.png` y `image29.png` se clasifican como recursos audiovisuales, no como diagramas técnicos autónomos.
 - Varios medios contienen advertencias de generación IA en los metadatos/alt de origen. No se utilizarán como fuente técnica ni se insertarán como autoridad de cableado.
 - **Decisión:** no integrar ni sustituir imágenes en producción durante esta auditoría preliminar. Continuar con matriz individual y validación OEM/documental.
+
+
+## Reconciliación de auditoría visual — Parte V (2026-12-05)
+- Se consultó la matriz existente `Matriz_imagenes_Parte_V.md`, actualizada el 2026-12-04. La auditoría individual de los 31 medios y sus 34 ubicaciones ya constaba como completada; esta sesión confirmó su estado y restricciones, sin crear una segunda matriz.
+- Decisiones vigentes: image13 excluida como lámina compuesta; iconos lock/unlock individuales ya utilizados; image14 integrada como `m7_testigo_motor.webp`; image24 duplicado exacto de `warning_icon.png`; QR image10/11/12/29 integrados como embeds. La prueba runtime previa confirmó HTTP 200, frame cargado y playerReady, no reproducción completa.
+- Los diagramas/fotos de Ford Territory 2025/híbrido, Toyota Tacoma, Buick Envision, BAIC X55, Yamaha WR155, Italika DM150 y Honda Africa Twin 2022 se mantienen condicionados a variante exacta, fuente OEM, procedencia y derechos. Los medios con aviso IA no se utilizan como autoridad técnica.
+- **Resultado:** auditoría visual de Parte V COMPLETADA en el alcance documental. No se modifica HTML/CSS/JS/assets. La retención de figuras específicas no bloquea el cotejo textual.
+
+## Inicio de cotejo de paridad textual — lote 8 (2026-12-05)
+- La matriz `word_html_parity.tsv` del artefacto `fuentes-texto-trazabilidad` (run `47132772301`) es una fotografía anterior a los últimos cambios de M1/M4/M7/M8/M12. Sus estados automáticos son señales de revisión, no prueba de omisión.
+- Se inicia cotejo actualizado de Parte V contra M2/M4/M7, bloque por bloque; después se extiende a las siete partes DOCX y los PDF correspondientes.
+- No se migran automáticamente instrucciones de corte exploratorio, pruebas que puedan apagar el motor, conexiones directas a BCM/ECU, pines o colores sin fuente OEM específica. Las diferencias de procedimiento o términos se documentan para resolverlas según las normas del manual.

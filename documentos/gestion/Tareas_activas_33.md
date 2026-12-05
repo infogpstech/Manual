@@ -89,3 +89,17 @@ Fecha: 2026-12-04.
 - **Hallazgos:** hay códigos QR que deben tratarse como enlaces audiovisuales, imágenes con advertencia de generación IA, diagramas sin procedencia confirmada y ejemplos específicos de Ford Territory 2025/híbrido, Toyota Tacoma, Buick Envision, Yamaha WR155, Italika DM150 y Honda Africa Twin 2022.
 - **Criterio:** no publicar imágenes con advertencia IA como autoridad técnica; no generalizar diagramas/fotos de un modelo a otros; no añadir imágenes sin validar fuente OEM, variante, legibilidad, derechos y correspondencia con el texto. Las tres referencias repetidas se mantienen sin deduplicar hasta confirmar su función contextual.
 - **Pendiente:** construir la matriz individual de decisión de los 31 medios y cotejar los ejemplos de fusileras/BCM/relés con documentación OEM verificable. No se modifica HTML, CSS, JS ni assets en esta fase.
+
+
+### Cierre lote 7 — auditoría visual de medios Parte V (2026-12-05)
+- **Estado:** COMPLETADO para inventario, trazabilidad y decisión de publicación; sin cambios de producción.
+- Se verificó la matriz existente `Matriz_imagenes_Parte_V.md`, que documenta los 31 medios únicos, sus 34 contextos, las tres referencias repetidas y las decisiones individuales.
+- Se confirma: image13 se excluye como lámina compuesta y se conservan los iconos lock/unlock individuales; image14 ya está integrada como `m7_testigo_motor.webp`; image24 reutiliza `warning_icon.png`; los cuatro QR están integrados como embeds, con HTTP 200/frame cargado/playerReady, pero sin certificar reproducción completa.
+- Las demás figuras específicas de vehículos, diagramas con advertencia IA, medios sin procedencia/licencia confirmada y ejemplos sin validación OEM permanecen retenidos. No duplicar ni sustituir assets existentes.
+- **Resultado:** la auditoría de medios de Parte V no bloquea la siguiente fase textual. La matriz conserva sus restricciones de publicación.
+
+### Lote 8 — paridad textual de documentos Word/PDF (inicio 2026-12-05)
+- **Fase:** cotejo textual actualizado contra el HEAD real, priorizando Parte V y sus destinos M2/M4/M7, seguido por las partes y módulos restantes.
+- El archivo `word_html_parity.tsv` del artefacto `fuentes-texto-trazabilidad` fue generado antes de los cambios recientes y sus estados POSIBLE_OMISION/REVISAR_PARAFRASIS son candidatos, no omisiones confirmadas.
+- **Criterio:** volver a comprobar cada bloque contra el HTML actual; conservar procedimientos y términos fuente; no duplicar; no trasladar pruebas exploratorias de corte ni asignaciones de pines/colores sin validación OEM; documentar diferencias ambiguas en vez de completarlas por suposición.
+- **Siguiente paso:** revisar los bloques de Parte V por sección, comparar contra M2/M4/M7 y registrar omisiones reales, paráfrasis correctas, contenido obsoleto o contenido que requiere confirmación técnica.

@@ -139,3 +139,21 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 8. Continuar en paralelo el cotejo textual de Parte V y los documentos restantes, manteniendo fuera del manual cualquier procedimiento no validado o que contradiga las normas vigentes.
 
 **Estado de fase:** EN EJECUCIÓN. No se modificó producción.
+
+
+## Cierre de fase 7 — auditoría de medios Parte V (2026-12-05)
+- Se confirma como completa la matriz existente `Matriz_imagenes_Parte_V.md`: 31 medios únicos, 34 ubicaciones y decisiones individuales.
+- image13 queda excluida como lámina compuesta; image14 ya está integrada; image24 reutiliza el icono existente; los cuatro QR están representados por embeds con validación de carga, sin afirmar reproducción completa.
+- Los demás diagramas y fotos específicos permanecen retenidos hasta contar con verificación OEM, variante exacta, procedencia y derechos. No se modifican assets ni HTML en esta fase.
+- Fase 7 COMPLETADA en alcance de auditoría y trazabilidad.
+
+## Fase 8 — cotejo textual actualizado de Word/PDF
+1. Usar las extracciones de las siete partes DOCX y el PDF consolidado como fuentes; la matriz de paridad previa es orientativa y debe recalcularse conceptualmente contra el HEAD actual.
+2. Revisar Parte V por bloques y secciones, comparando con M2/M4/M7; marcar cada bloque como cubierto, cubierto con paráfrasis, omisión real, duplicado, contenido obsoleto o requiere confirmación.
+3. Separar los procedimientos de Smart Key, bomba, ignición, BCM, apertura/cierre, bloqueo de arranque y motocicletas; no confundir ubicación documental con autorización para intervenir.
+4. Conservar el alcance de marca/modelo/año/configuración; no publicar colores/pines ni procedimientos de corte exploratorio sin validación OEM.
+5. Migrar únicamente las omisiones confirmadas y técnicamente compatibles con las normas; respaldar los HTML antes de cada cambio y validar cada lote.
+6. Continuar con Partes I–VII, Dashcam JC371 y GPS Tracker ST, evitando duplicidad y conservando la relación texto/figura.
+7. Tras cada lote: comparar contra respaldo, Code Review, QA HTML5/CSS/JS, responsive, navegación, axe y actualización documental.
+
+**Estado de fase 8:** EN EJECUCIÓN. Próximo bloque: Parte V, secciones 6.5.1–6.5.5, cotejo actualizado con M2/M4/M7.

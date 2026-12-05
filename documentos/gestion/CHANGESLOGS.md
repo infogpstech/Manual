@@ -2508,3 +2508,13 @@
 - Recuperados y revisados los inventarios de fuentes: 31 imágenes únicas, 34 contextos y tres referencias repetidas; 645 registros de medios globales.
 - Se clasifican preliminarmente QR, recursos con advertencia IA y ejemplos de vehículos concretos. No se insertan medios por falta de validación OEM/procedencia/licencia.
 - Auditoría y plan ampliados; producción sin cambios. Próximo: matriz individual de los medios y cotejo OEM.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre lote 7: auditoría visual Parte V)
+- Se confirma la matriz de medios ya existente: 31 medios únicos, 34 contextos y decisiones individuales. No se duplican auditorías ni se alteran assets.
+- image13 excluida como lámina compuesta; image14 ya integrada; image24 reutiliza el icono existente; cuatro QR tienen validación de carga/frame/playerReady, no reproducción audiovisual completa.
+- Las figuras específicas de vehículos y los diagramas con advertencia IA/procedencia pendiente permanecen retenidos. Fase visual cerrada sin cambios de producción.
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 8: paridad textual Word/PDF)
+- Se inicia cotejo actualizado de Parte V 6.5.1–6.5.5 contra M2/M4/M7; la matriz de paridad previa se considera orientativa por ser anterior a los últimos cambios.
+- Se registrarán omisiones reales, paráfrasis correctas, duplicidades y puntos pendientes de validación técnica. Sin cambios de producción en este checkpoint.

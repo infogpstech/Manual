@@ -1771,3 +1771,17 @@
 - Revisión preliminar: hoja de contacto de 31 medios y seis inspecciones individuales de alta resolución. Ejemplos rotulados Ford Territory 2025/híbrido, Toyota Tacoma, Buick Envision, Yamaha WR155, Italika DM150 y Honda Twin Africa 2022 requieren verificación OEM independiente y procedencia/licencia.
 - Decisión provisional: no insertar medios ni modificar producción; QR se tratan como recursos audiovisuales; las imágenes con aviso IA no son autoridad técnica; no universalizar ejemplos específicos.
 - Siguiente paso: completar matriz de decisión individual de los 31 medios, verificar los contextos repetidos y localizar documentación OEM/permiso de uso para cada candidato.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 7, auditoría visual Parte V (2026-12-05)
+- HEAD: `00baad41af12f03b8a355cfdbcf2906d8a7283a4`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Se revisó la matriz `Matriz_imagenes_Parte_V.md`, que ya registra 31 medios únicos, 34 contextos y decisiones individuales.
+- image13 excluida como lámina compuesta; iconos lock/unlock individuales conservados; image14 integrada; image24 reutiliza el icono existente; cuatro QR integrados como embeds con carga HTTP/frame/playerReady verificada, reproducción completa no certificada.
+- Figuras de vehículos y diagramas específicos permanecen retenidos hasta validación OEM, variante, procedencia y derechos.
+- No se modificó producción. **Lote 7 COMPLETADO** en alcance de auditoría visual y trazabilidad.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 8, paridad textual Word/PDF (2026-12-05)
+- HEAD de inicio: `00baad41af12f03b8a355cfdbcf2906d8a7283a4`; rama `redesign/manual-ux-2026-11-30`; no modificar `main`.
+- Se inicia cotejo actualizado de Parte V, secciones 6.5.1–6.5.5, contra M2/M4/M7. La matriz `word_html_parity.tsv` del run `47132772301` es anterior a los cambios recientes y no se toma como prueba de omisión.
+- La tarea revisará cobertura real, paráfrasis, duplicidad, contenido obsoleto y puntos que requieren confirmación técnica. No se trasladan instrucciones exploratorias de corte ni datos de cableado sin validación OEM.
+- Próximo paso: comparar cada bloque de Parte V con el HTML actual y registrar una matriz de decisiones textual.

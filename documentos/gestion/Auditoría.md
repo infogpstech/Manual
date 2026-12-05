@@ -6144,3 +6144,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Inventario: 31 medios únicos, 34 contextos y tres referencias repetidas; se revisó hoja de contacto y seis medios en alta resolución.
 - Se detectaron QR audiovisuales, avisos de generación IA y ejemplos específicos de vehículos. Los candidatos Ford Territory, Toyota Tacoma, Buick Envision y Honda Twin Africa no se generalizan ni se publican sin verificación OEM y procedencia/licencia.
 - Sin cambios en producción. Continúa matriz individual de medios y validación documental.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — cierre de auditoría visual Parte V (2026-12-05)
+- La matriz `Matriz_imagenes_Parte_V.md` ya contiene la revisión individual de 31 medios y 34 contextos. Se confirma su estado: cuatro QR integrados como embeds con carga verificada (no reproducción completa); image14 integrada; image13 excluida como lámina compuesta; image24 reutiliza un icono existente.
+- Los demás medios técnicos específicos permanecen retenidos por validación OEM, variante, procedencia o derechos. No se modifica producción.
+
+### MAN-ELECTRICAL-CONTENT-102 — inicio de cotejo textual actualizado (2026-12-05)
+- Se inicia Parte V 6.5.1–6.5.5 contra M2/M4/M7. La matriz de paridad anterior no se considera vigente para los módulos modificados después de su generación.
+- Próximo paso: verificar bloque por bloque las omisiones candidatas y registrar decisiones antes de editar.
