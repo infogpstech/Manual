@@ -7,3 +7,15 @@
 5. Revisar atribución/marcas de agua y correspondencia de cada figura antes de integración.
 6. Si la información coincide, conservar los recursos actuales; si hay diferencias, documentar corrección separada.
 7. Actualizar checkpoint, tareas, Beta, matriz y changelog en cada commit.
+
+
+## Revisión estática y ruta alternativa (2026-12-05)
+1. Inspeccionar el bloque vigente de M3 §3.1.6 y registrar las referencias de imágenes y secuencia: completado.
+2. No volver a activar el workflow fallido ni depender de Actions.
+3. Obtener el DOCX original desde una copia local o medio binario accesible; extraer únicamente image18–image24 con una herramienta ZIP local.
+4. Verificar individualmente tamaño y SHA-256 contra el inventario de la auditoría.
+5. Convertir copias de WMF/EMF únicamente para visualización; conservar originales intactos.
+6. Comparar cada original con los recursos M3, registrando correspondencia, orden, textos, marcas de agua y procedencia.
+7. Resolver la discrepancia Smart Key de la presentación derivada únicamente con la fuente DOCX primaria y el procedimiento vigente; no fijar pulsaciones universales por inferencia.
+8. Si existe diferencia demostrada, crear tarea de corrección específica y respaldar los assets/HTML antes de implementar. Si no, cerrar cotejo sin tocar producción.
+9. Actualizar tareas, Beta, matriz, changelog y checkpoint en el commit de resultado.
