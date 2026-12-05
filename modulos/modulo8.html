@@ -143,6 +143,18 @@
     <div class="panel" id="m8-atencion-reclamos">
      <div class="text-block">
       <p>Cuando un cliente reporte una anomalía y la relacione con el GPS, el técnico debe escuchar el reclamo, comprender cuándo ocurre y evitar atribuir la causa al dispositivo antes de realizar una evaluación. Una falla puede estar relacionada con el equipo, sus accesorios, la instalación o un sistema independiente del vehículo.</p>
+      <h3>El vehículo no arranca después de una prueba de bloqueo</h3>
+      <p>Si el vehículo no arranca después de una prueba autorizada de bloqueo, suspenda nuevas pruebas de inmovilización y mantenga el vehículo detenido en un lugar seguro. No repita la orden de bloqueo, no puentee conductores ni intente invertir conexiones para recuperar el arranque. El problema puede relacionarse con una protección abierta, una conexión defectuosa, un relé con funcionamiento incorrecto o una condición independiente del GPS; se debe confirmar la causa antes de intervenir.</p>
+      <ol>
+       <li>Registre cuándo ocurrió la falla, qué función se estaba comprobando y qué comportamiento presentó el vehículo.</li>
+       <li>Realice únicamente una inspección visual inicial de las conexiones y componentes accesibles. Si hay conductores expuestos, olor a quemado, calentamiento o daño visible, suspenda la intervención.</li>
+       <li>Consulte el manual del vehículo y el diagrama OEM para identificar las protecciones relacionadas con el circuito que se estaba evaluando. Según la arquitectura pueden existir referencias de ignición, arranque, ECU o bomba de combustible; los nombres y ubicaciones cambian entre modelos. Consulte M7 §7.5 como orientación para interpretar las leyendas, no como asignación universal.</li>
+       <li>La comprobación de un fusible debe realizarse con el instrumento y el estado eléctrico indicados por el fabricante. No utilice continuidad en un circuito energizado. La ausencia de tensión en ambos puntos de prueba no demuestra por sí sola que el fusible esté fundido: confirme si el circuito debía estar alimentado en ese estado.</li>
+       <li>Si se confirma que un fusible está abierto, sustituya únicamente por el mismo tipo y amperaje especificado. Nunca instale uno de mayor capacidad ni puentee sus terminales. Si el reemplazo vuelve a abrirse, detenga la prueba y solicite diagnóstico técnico.</li>
+       <li>La revisión del relé debe basarse en el diagrama exacto de la instalación y del vehículo. No cambie terminales, invierta conductores ni aplique pinouts genéricos para intentar recuperar el arranque.</li>
+       <li>Después de corregir una causa confirmada, un técnico autorizado deberá verificar la restauración del circuito y coordinar con Monitoreo las pruebas correspondientes antes de cerrar el reclamo.</li>
+      </ol>
+      <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>DETENER Y ESCALAR:</strong><p>Si no se identifica con certeza el fusible, el relé o el circuito afectado, o si la falla persiste después de la comprobación autorizada, no continúe con pruebas exploratorias. Solicite el diagrama de servicio y apoyo del responsable técnico.</p></div></div>
       <h3>Evaluación de un relé con zumbido o vibración</h3>
       <p>Si durante una prueba el relé produce un zumbido, una vibración repetitiva o un sonido anormal al recibir la señal de bloqueo, la prueba debe suspenderse. Este comportamiento puede estar relacionado con una configuración incorrecta, una alimentación inestable o una conexión que provoca cambios repetidos en el estado del relé; no debe asumirse una causa única sin revisar el circuito.</p>
       <ul>

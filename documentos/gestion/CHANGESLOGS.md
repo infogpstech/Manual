@@ -475,3 +475,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre documental lote 25
 - Matriz de trazabilidad Parte VII 305–366 actualizada a implementado en M4 §§4.4.1–4.4.8.
 - Lista Beta incorpora revisión del criterio de aceptación; sigue pendiente de ejecución manual.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 26 / Parte VII
+- M8 §8.3 añade flujo seguro para vehículo que no arranca después de una prueba de bloqueo: detener, registrar, identificar fusible OEM, verificar de forma adecuada y escalar.
+- Se excluyen pinout 87a e inversión genérica de terminales; no se permiten puentes ni fusibles de mayor capacidad.

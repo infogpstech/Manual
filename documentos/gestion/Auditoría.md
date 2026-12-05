@@ -6287,3 +6287,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Cambio: M4 §4.4.8 reúne seguridad, instalación eléctrica, arnés, componentes, integridad física, pruebas, documentación y limpieza. M4 §4.4.6 ya no permite interpretar una incidencia pendiente como instalación aprobada.
 - Backup exacto M4: `b981d70b70d94340698d1b2260f199ce4b148c62`.
 - Revisión estática y cotejo de fuente; sin suites locales ni Actions. Matriz/Beta pendientes.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 26 / Parte VII: vehículo no arranca después de bloqueo (2026-12-05)
+- Fuente: Parte VII DOCX, fallas de instalación 515–592, «El vehículo no enciende después de realizar el corte»; artifact 15596249451 / run 46871152142.
+- M8 ya cubría el relé con zumbido, accesorios y registro de reclamos; faltaba un flujo específico de parada y diagnóstico inicial para el no-arranque posterior a una prueba de bloqueo.
+- Cambio: M8 §8.3 añade parada de pruebas, registro, inspección visual, consulta OEM, verificación de fusibles según estado eléctrico, reemplazo solo con mismo tipo/amperaje y escalamiento.
+- No se trasladó el pinout 87a ni la instrucción de invertir terminales de la fuente por depender de configuración específica no validada.
+- Backup exacto M8: `8722422c83ceaaca129bb32cd65b138585027cc1`.
+- Revisión estática y cotejo de fuente; sin suites locales ni Actions.

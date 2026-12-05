@@ -241,3 +241,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] M4 §4.4.6 corregido para no declarar aprobada una instalación con prueba obligatoria pendiente o falla sin corregir.
 - [x] Matriz de trazabilidad actualizada: Parte VII 305–366 pasa a implementado en texto.
 - [x] Beta manual actualizada con revisión de aceptación; la ejecución física sigue pendiente.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 26, Parte VII / vehículo no arranca después de prueba de bloqueo
+- **Estado:** IMPLEMENTADO EN TEXTO en M8 §8.3.
+- **Fuente:** Parte VII DOCX, bloque de fallas de instalación (515–592), apartado «El vehículo no enciende después de realizar el corte»; artifact 15596249451 / run 46871152142.
+- **Hallazgo:** M8 ya incluía reclamos, fallas de periféricos y relé con zumbido, pero no tenía un flujo específico de parada/escalamiento ante un vehículo que no arranca después de una prueba de bloqueo.
+- **Implementación:** se añadió un flujo seguro para suspender nuevas pruebas, registrar el evento, revisar documentación OEM, identificar la protección aplicable, verificar fusibles según estado eléctrico, sustituir solo por mismo tipo/amperaje y escalar si la falla persiste. Se vincula con M7 §7.5 sin asignar fusibles universales.
+- **Restricciones:** no se trasladó el pinout 87a ni la instrucción de invertir terminales de la fuente, porque depende de una configuración específica y requiere validación OEM.
+- **Backup exacto M8:** blob `8722422c83ceaaca129bb32cd65b138585027cc1`.
+- **Pruebas:** cotejo del DOCX y revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** actualizar matriz/Beta y continuar con las causas de instalación y periféricos que no requieran pinouts no validados.
