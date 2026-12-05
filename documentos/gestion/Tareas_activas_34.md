@@ -340,12 +340,17 @@ Base protegida: `main` (NO MODIFICAR).
 - **Seguridad:** no se propone medición improvisada en circuitos de alta corriente; se deriva a pinza adecuada o personal calificado.
 - **Revisión:** HTML estático; Beta de procedimiento y práctica con instrumento pendientes.
 
-## MAN-MEDIA-FUEL-IGNITION-001 — procedencia de figuras de bomba/ignición
-- **Estado:** CONTEXTO IDENTIFICADO; integración binaria pendiente.
+## MAN-MEDIA-FUEL-IGNITION-001 — procedencia e integración de figuras de bomba/ignición
+- **Estado:** INTEGRACIÓN BINARIA COMPLETADA; aceptación visual Beta pendiente.
 - **Fuente:** Parte V DOCX y artifact de medios `15933803623`.
-- **image15:** Ford Territory 2025, relé RY02 de encendido n.º 1.
-- **image16:** Ford Territory 2025, fusible F29 de 10 A, fusible principal de encendido bajo el capó.
-- **image31:** Honda Africa Twin 2022, fusible FUEL PUMP de 10 A.
-- **image17:** fotografía de fusilera; no publicar hasta confirmar su correspondencia exacta con la tabla/diagrama.
-- **Implementación textual:** M7 diferencia ambos ejemplos y prohíbe extrapolar números, amperajes o ubicación a otros modelos/años.
-- **Pendiente:** incorporar los binarios originales al repositorio y comprobar proporción, legibilidad, pie y presentación responsive. No recrear ni sustituir las imágenes.
+- **image15:** Ford Territory 2025, relé RY02 de encendido n.º 1; publicada como `assets/images/ford-territory-2025-rele-encendido-ry02.webp`.
+- **image16:** Ford Territory 2025, fusible F29 de 10 A, fusible principal de encendido bajo el capó; publicada como `assets/images/ford-territory-2025-fusible-encendido-f29.webp`.
+- **image31:** Honda Africa Twin 2022, fusible FUEL PUMP de 10 A; publicada como `assets/images/honda-africa-twin-2022-fusible-bomba-combustible.webp`.
+- **Verificación estática:** cada recurso existe en el repositorio y M7 lo referencia con alt, figcaption y carga diferida. CSS `.m7-source-figure` conserva proporción y limita el alto a 75vh; no se modificó código productivo durante esta revisión.
+- **image17:** fotografía de fusilera retenida hasta confirmar correspondencia exacta con la tabla/diagrama. image5/image6 excluidas por marcas de agua.
+- **Pendiente:** aceptación visual en navegador móvil/escritorio y dispositivos reales. La revisión estática no se considera prueba visual Beta. No recrear ni sustituir las imágenes.
+
+## MAN-MEDIA-FUEL-IGNITION-001 — reconciliación de checkpoint (2026-12-05)
+- La integración binaria ya estaba completada en el HEAD real; el estado de “pendiente” de esta entrada era histórico y quedó corregido.
+- Se actualiza el checkpoint con HEAD real y evidencias de los tres blobs. La auditoría visual en navegador continúa pendiente.
+- Próxima actividad no bloqueada: reconciliar la matriz de trazabilidad y el changelog con el estado integrado; después continuar con aceptación Beta y las tareas de accesibilidad/dispositivos reales.
