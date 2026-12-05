@@ -435,3 +435,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-CONTENT-PARITY-PART-III-001-BATERIA.md`; **Plan:** `Plan_MAN-CONTENT-PARITY-PART-III-001-BATERIA.md`.
 - **Code Review:** favorable; una advertencia añadida en el bloque de voltaje; sin cambios en mediciones, imágenes ni otros módulos.
 - **Pendiente:** práctica Beta con vehículo real bajo autorización; no se ha ejecutado.
+
+
+## Reconciliación de fuente — Parte III, VI.4.4 / higiene y limpieza (2026-12-05)
+- **Estado:** COBERTURA TEXTUAL IMPLEMENTADA; verificación física de entrega pendiente.
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 136–161.
+- **Destino:** M4 §4.4.5.
+- **Evidencia:** M4 contempla protección de superficies, guantes, orden de herramientas, retiro de residuos durante el trabajo, limpieza final, revisión de zonas intervenidas, retiro de cinta/adhesivos ajenos a la instalación y checklist de entrega.
+- **Resultado:** matriz y Beta actualizadas; no se modificó contenido productivo.
+- **Pendiente:** verificar estos criterios en una instalación supervisada.
