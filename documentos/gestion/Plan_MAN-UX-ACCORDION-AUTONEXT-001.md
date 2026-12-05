@@ -16,3 +16,11 @@
 - No cerrar automáticamente paneles anteriores.
 - No cambiar el menú lateral, TOC, rutas, hash, historial ni el orden de los módulos.
 - No abrir paneles por clic de apertura, carga inicial o scroll programático.
+
+
+## Estado de implementación
+- Backup main.js: 86320c08cb439c053dff8c8008c7a2b435e1d559; backup navigation QA: ef486ce9b2154f17c2c8f1bf0814e9a63753173f.
+- Main.js actualizado con control de intención de scroll y avance progresivo; no se modificó navigation.js ni CSS.
+- navigation-manual.cjs ampliado con pruebas desktop/móvil, hash, foco, no cascada, cierre manual y PageDown.
+- Blobs preparados: main 581d395838f54f126907b8beee23ee1f98d5afe1; QA 16575dedbcba958de622195913b01f3a254f74bc.
+- Code Review y QA pendientes.

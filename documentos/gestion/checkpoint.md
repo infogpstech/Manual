@@ -2000,3 +2000,12 @@
 - Conteo verificado: 64 acordeones en M1–M12, 64 paneles adyacentes, 0 anidados.
 - Próximo: implementar avance automático solo tras intención de desplazamiento descendente del usuario y al aproximarse al final del panel activo; no abrir al hacer clic ni durante navegación hash programática.
 - Preservar ARIA, teclado, hash/historial, panel lateral, apertura/cierre manual y posibilidad de dejar paneles anteriores abiertos. QA de navegación deberá comprobar todos los casos antes de cerrar.
+
+
+## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — implementación (2026-12-05)
+- HEAD auditado: 1797a57c5dae64f4ef1c8e282e0bdb907ddd638f.
+- Backups exactos: main.js 86320c08cb439c053dff8c8008c7a2b435e1d559; navigation-manual.cjs ef486ce9b2154f17c2c8f1bf0814e9a63753173f.
+- Main.js nuevo blob 581d395838f54f126907b8beee23ee1f98d5afe1; QA script nuevo blob 16575dedbcba958de622195913b01f3a254f74bc.
+- Lógica preparada: autoavance por scroll descendente explícito, umbral cerca del final, sin apertura prematura, sin cascada, conserva panel anterior/foco/hash/history/ARIA y manual toggle.
+- Pruebas añadidas a navigation-manual.cjs: no apertura al click, avance al final, foco/hash, no cascada, scroll ascendente, cierre manual, hash programático y PageDown.
+- Próximo: commit de implementación con checkpoint, Code Review y QA completo.

@@ -197,3 +197,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-ACCORDION-AUTONEXT-001
 - Auditoría de `main.js`, `navigation.js`, CSS y estructura de acordeones completada. Se registra la ausencia de avance automático y el diseño de preservación de navegación/ARIA. Implementación pendiente.
+
+
+## 2026-12-05 — MAN-UX-ACCORDION-AUTONEXT-001
+- Preparada lógica de avance automático en main.js y ampliación de navigation-manual.cjs. Backups exactos registrados. Code Review y QA pendientes.

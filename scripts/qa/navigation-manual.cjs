@@ -265,6 +265,73 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
    record('M'+moduleNumber+' relaciones ARIA y toggle runtime',response?.status()===200&&ariaResult.count===expectedCount&&ariaResult.uniqueIds===expectedCount&&ariaResult.issues.length===0,JSON.stringify({status:response?.status(),expectedCount,...ariaResult}));
   }
   await ariaPage.close();
+
+  const autoPage=await browser.newPage({viewport:{width:390,height:844}});
+  const autoErrors=[];
+  autoPage.on('pageerror',e=>autoErrors.push(e.message));
+  await autoPage.goto('http://127.0.0.1:4173/modulos/modulo1.html',{waitUntil:'networkidle',timeout:60000});
+  const autoFirst=autoPage.locator('.accordion').nth(0);
+  const autoSecond=autoPage.locator('.accordion').nth(1);
+  const autoThird=autoPage.locator('.accordion').nth(2);
+  await autoFirst.click();
+  await autoPage.waitForTimeout(250);
+  record('Autoavance no abre el siguiente al hacer clic',await autoSecond.getAttribute('aria-expanded')==='false');
+  const autoInitial=await autoPage.evaluate(()=>({hash:location.hash,focusId:document.activeElement?.id||''}));
+  const autoGeometry=await autoFirst.evaluate(button=>({bottom:button.nextElementSibling.getBoundingClientRect().bottom,viewport:innerHeight}));
+  const autoThreshold=autoGeometry.viewport-Math.min(160,Math.max(80,autoGeometry.viewport*.15));
+  await autoPage.mouse.wheel(0,Math.max(80,autoGeometry.bottom-autoThreshold+20));
+  await autoPage.waitForFunction(()=>document.querySelectorAll('.accordion')[1]?.getAttribute('aria-expanded')==='true',{timeout:15000});
+  const autoOpened=await autoPage.evaluate(()=>({first:document.querySelectorAll('.accordion')[0].getAttribute('aria-expanded'),second:document.querySelectorAll('.accordion')[1].getAttribute('aria-expanded'),third:document.querySelectorAll('.accordion')[2].getAttribute('aria-expanded'),firstPanel:document.querySelectorAll('.accordion')[0].nextElementSibling.style.display,secondPanel:document.querySelectorAll('.accordion')[1].nextElementSibling.style.display,hash:location.hash,focusId:document.activeElement?.id||''}));
+  record('Autoavance abre el siguiente al llegar al final',autoOpened.first==='true'&&autoOpened.second==='true'&&autoOpened.firstPanel==='block'&&autoOpened.secondPanel==='block',JSON.stringify(autoOpened));
+  record('Autoavance conserva foco y hash',autoOpened.hash===autoInitial.hash&&autoOpened.focusId===autoInitial.focusId,JSON.stringify({before:autoInitial,after:autoOpened}));
+  await autoPage.waitForTimeout(250);
+  record('Un gesto no abre paneles en cascada',autoOpened.third==='false'&&await autoThird.getAttribute('aria-expanded')==='false');
+  await autoPage.mouse.wheel(0,-180);
+  await autoPage.waitForTimeout(200);
+  record('Scroll ascendente no abre el siguiente tema',await autoThird.getAttribute('aria-expanded')==='false');
+  await autoSecond.click();
+  await autoPage.mouse.wheel(0,220);
+  await autoPage.waitForTimeout(250);
+  record('Cerrar el panel activo desarma el autoavance',await autoSecond.getAttribute('aria-expanded')==='false'&&await autoThird.getAttribute('aria-expanded')==='false');
+  await autoSecond.click();
+  await autoThird.click();
+  record('Apertura manual sigue funcionando después del autoavance',await autoThird.getAttribute('aria-expanded')==='true');
+  record('Autoavance sin excepciones JS',autoErrors.length===0,autoErrors.join(' | '));
+  await autoPage.close();
+
+  const hashAutoPage=await browser.newPage({viewport:{width:390,height:844}});
+  const hashAutoErrors=[];
+  hashAutoPage.on('pageerror',e=>hashAutoErrors.push(e.message));
+  await hashAutoPage.goto('http://127.0.0.1:4173/modulos/modulo1.html#tema-m1-1',{waitUntil:'networkidle',timeout:60000});
+  await hashAutoPage.waitForFunction(()=>document.querySelector('#tema-m1-1')?.getAttribute('aria-expanded')==='true'&&document.querySelector('#tema-m1-1')?.nextElementSibling?.style.display==='block',{timeout:15000});
+  await hashAutoPage.waitForTimeout(500);
+  const hashAutoInitial=await hashAutoPage.evaluate(()=>({hash:location.hash,next:document.querySelectorAll('.accordion')[1]?.getAttribute('aria-expanded')}));
+  record('Hash programático no abre prematuramente el siguiente panel',hashAutoInitial.hash==='#tema-m1-1'&&hashAutoInitial.next==='false',JSON.stringify(hashAutoInitial));
+  const hashPanelGeometry=await hashAutoPage.locator('#tema-m1-1').evaluate(button=>({bottom:button.nextElementSibling.getBoundingClientRect().bottom,viewport:innerHeight}));
+  const hashThreshold=hashPanelGeometry.viewport-Math.min(160,Math.max(80,hashPanelGeometry.viewport*.15));
+  await hashAutoPage.mouse.wheel(0,Math.max(80,hashPanelGeometry.bottom-hashThreshold+20));
+  await hashAutoPage.waitForFunction(()=>document.querySelectorAll('.accordion')[1]?.getAttribute('aria-expanded')==='true',{timeout:15000});
+  record('Autoavance tras hash requiere scroll del usuario y conserva hash',await hashAutoPage.evaluate(()=>location.hash==='#tema-m1-1'));
+  record('Hash autoavance sin excepciones JS',hashAutoErrors.length===0,hashAutoErrors.join(' | '));
+  await hashAutoPage.close();
+
+  const keyboardAutoPage=await browser.newPage({viewport:{width:1366,height:900}});
+  const keyboardAutoErrors=[];
+  keyboardAutoPage.on('pageerror',e=>keyboardAutoErrors.push(e.message));
+  await keyboardAutoPage.goto('http://127.0.0.1:4173/modulos/modulo4.html',{waitUntil:'networkidle',timeout:60000});
+  const keyboardFirst=keyboardAutoPage.locator('.accordion').nth(0);
+  const keyboardSecond=keyboardAutoPage.locator('.accordion').nth(1);
+  await keyboardFirst.click();
+  let keyboardAdvanced=false;
+  for(let i=0;i<8&&!keyboardAdvanced;i++){
+    await keyboardAutoPage.keyboard.press('PageDown');
+    await keyboardAutoPage.waitForTimeout(100);
+    keyboardAdvanced=await keyboardSecond.getAttribute('aria-expanded')==='true';
+  }
+  record('PageDown permite avanzar al siguiente acordeón',keyboardAdvanced,'segundo='+await keyboardSecond.getAttribute('aria-expanded'));
+  record('Autoavance por teclado sin excepciones JS',keyboardAutoErrors.length===0,keyboardAutoErrors.join(' | '));
+  await keyboardAutoPage.close();
+
   const slowPage=await browser.newPage({viewport:{width:390,height:844}});
   const slowErrors=[];
   slowPage.on('pageerror',e=>slowErrors.push(e.message));

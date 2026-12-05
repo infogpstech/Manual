@@ -273,3 +273,6 @@ Fecha: 2026-12-04.
 - **Alcance:** implementar en `assets/js/main.js` el avance automático tras desplazamiento descendente del usuario y proximidad real al final del panel activo. Mantener apertura manual, paneles anteriores, foco, hash, historial, menú lateral y ARIA.
 - **QA:** ampliar `scripts/qa/navigation-manual.cjs` con pruebas de no apertura prematura, avance al final, scroll ascendente, cierre manual, teclado, hash y móvil/escritorio.
 - **Auditoría:** `Auditoria_MAN-UX-ACCORDION-AUTONEXT-001.md`; **Plan:** `Plan_MAN-UX-ACCORDION-AUTONEXT-001.md`.
+
+
+- MAN-UX-ACCORDION-AUTONEXT-001 — implementación preparada: backups exactos main.js 86320c08cb439c053dff8c8008c7a2b435e1d559 y navigation-manual.cjs ef486ce9b2154f17c2c8f1bf0814e9a63753173f. Main.js y QA ampliados; no se modifica navigation.js/CSS. Code Review y QA pendientes.

@@ -64,3 +64,15 @@ Ampliar `scripts/qa/navigation-manual.cjs` para comprobar en desktop y móvil:
 - Sin excepciones JS en M1–M12.
 
 Estado: auditoría completada; implementación pendiente.
+
+
+## Implementación preparada — fase 5
+- Backup exacto de assets/js/main.js: 86320c08cb439c053dff8c8008c7a2b435e1d559.
+- Backup exacto de scripts/qa/navigation-manual.cjs: ef486ce9b2154f17c2c8f1bf0814e9a63753173f.
+- Nueva implementación de main.js: blob 581d395838f54f126907b8beee23ee1f98d5afe1.
+- QA ampliado: blob 16575dedbcba958de622195913b01f3a254f74bc.
+- El avance automático se arma solo con intención de desplazamiento descendente; contempla rueda, touch y PageDown/End/ArrowDown/Space. Se ignora scroll ascendente y scroll programático de hash.
+- Se mantiene un acordeón activo, el anterior permanece abierto y se requiere un nuevo gesto para avanzar otra vez. No se altera foco, hash ni historial.
+- El click manual, openSection, enlaces locales con hash y navegación atrás/adelante actualizan el acordeón activo.
+- QA añade casos para no apertura prematura, avance, no cascada, scroll ascendente, cierre manual, hash y teclado.
+- Estado: implementación preparada; Code Review y QA pendientes.
