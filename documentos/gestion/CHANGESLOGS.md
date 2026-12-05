@@ -443,3 +443,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M9 incorpora §9.4 Desinstalación del dispositivo GPS y §9.5 Reactivación del servicio GPS.
 - Se añadieron localización, identificación de accesorios, restauración de circuitos, pruebas, OT, evidencia, notificación a Monitoreo, evaluación de unidad, REC, reprogramación autorizada y cierre.
 - Se actualiza la matriz de trazabilidad. IMEI/SIM y evidencia fotográfica sensible quedan restringidos a sistemas corporativos internos.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 22 / Parte VII
+- M4 §4.4.1 amplía las pruebas manuales con comunicación y posicionamiento GNSS, y registro por función instalada/no aplicable.
+- Se aclara que los LEDs no acreditan ubicación y que la prueba manual no sustituye la validación remota de Monitoreo.
+- Sin pruebas invasivas, cortes, puentes, cambios CSS/JS ni otros módulos.

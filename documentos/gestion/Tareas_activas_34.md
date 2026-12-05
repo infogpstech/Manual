@@ -183,3 +183,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M9:** blob `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a` (archivo previo `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a`).
 - **Revisión:** inspección del DOCX fuente, revisión estática del HTML y actualización de la matriz de trazabilidad. Sin suites automatizadas locales ni Actions.
 - **Pendiente:** prueba Beta de navegación/lectura y revisar si la ubicación final M9 es la mejor agrupación editorial; continuar con la siguiente brecha de Parte VII.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 22, Parte VII / pruebas manuales y monitoreo
+- **Estado:** IMPLEMENTADO EN TEXTO en M4 §4.4.1; flujo con Monitoreo ya existente en §4.4.6 y reconciliación de matriz pendiente de registrar.
+- **Fuente:** Parte VII DOCX, «6. Pruebas de funcionamiento» (144–155) y «8.4 Pruebas con Monitoreo» (204–227); artifact 15596249451 / run 46871152142.
+- **Hallazgo:** M4 cubría alimentación, ignición, bloqueo, apertura, pánico y periféricos, pero omitía comunicación y posicionamiento GNSS y no diferenciaba resultados correctos, con incidencia y no aplicables.
+- **Implementación:** checklist ampliado con alimentación, IGN, comunicación, GNSS, bloqueo, apertura, pánico, micrófono, parlante, buzzer y otros accesorios, condicionados a la configuración instalada. Se aclaró que LED no demuestra ubicación y que las pruebas manuales no sustituyen la validación remota.
+- **Seguridad:** sin pruebas por corte/puente, pruebas en movimiento ni afirmaciones de capacidades no documentadas. Datos sensibles permanecen en canales internos autorizados.
+- **Backup exacto M4:** blob `61aea080354dadb416cf184643d9bcfb6a28a70e` (versión previa intacta en Git).
+- **Pruebas:** cotejo fuente y revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** actualizar la matriz de trazabilidad y lista Beta; prueba manual de cada función según el servicio; continuar con puesta en marcha/estados LED y registro de OT.

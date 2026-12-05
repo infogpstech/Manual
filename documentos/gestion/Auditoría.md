@@ -6253,3 +6253,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Backup exacto M9: `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a`; blob previo: `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a`.
 - Revisión estática del HTML, cotejo de fuente y actualización de matriz. No se ejecutaron suites locales ni Actions.
 - Estado: texto implementado; Beta manual y revisión de agrupación editorial pendientes.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 22 / Parte VII: pruebas manuales y Monitoreo (2026-12-05)
+- Fuente: Parte VII DOCX, «6. Pruebas de funcionamiento» y «8.4 Pruebas con Monitoreo»; artifact 15596249451 / run 46871152142.
+- M4 §4.4.1 ya cubría alimentación, IGN, bloqueo, apertura, pánico y periféricos; faltaba comunicación y GNSS como pruebas explícitas y la distinción de estado por función instalada.
+- Cambio: se amplió el checklist con comunicación, posicionamiento GNSS, periféricos específicos y registro correcto/con incidencia/no aplicable. Se aclaró que LEDs no prueban ubicación y que la prueba manual no reemplaza la validación de Monitoreo.
+- M4 §4.4.6 ya cubre canal autorizado, confirmación, coordinación y validación remota; queda pendiente actualizar la matriz para reflejarlo.
+- Backup exacto M4: `61aea080354dadb416cf184643d9bcfb6a28a70e`.
+- Revisión estática y cotejo documental. Sin suites locales ni Actions; Beta manual pendiente.
