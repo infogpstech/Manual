@@ -195,3 +195,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comprobar la continuidad visual del contenido M11, la tabla de pines y el pie/alternativo de la figura.
 - [x] Auditoría estática: confirmar que M11 ya no contiene visor PDF/iframe; commit histórico de retirada `4063dceb7fcea7e2af7fe5077b604acb8c37a153`.
 - Nota: se elimina de esta lista la comprobación de renderizado de dos PDF embebidos porque esos visores ya no existen en el HTML vigente. La comprobación real de figura/dispositivo sigue pendiente y no se marca como ejecutada por CI.
+
+
+## Parte VII — reconciliación Beta posterior a lotes 21–24
+- [ ] M4 §4.4.1: verificar comunicación, GNSS y cada periférico instalado, registrando correcto/con incidencia/no aplicable.
+- [ ] M4 §§4.4.2–4.4.4: comprobar tendido del arnés, fijación, ausencia de tensión/rozamiento, conectores y reinstalación de paneles/mecanismos.
+- [ ] M9 §§9.4–9.5: revisar navegación y lectura de desinstalación/reactivación; no utilizar datos reales IMEI/SIM ni fotografías sensibles en evidencia pública.
+- [ ] M8 §8.4.5: confirmar que la advertencia de autodescarga no se interpreta como autorización para desconectar una batería instalada sin procedimiento OEM.

@@ -460,3 +460,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 24 / Parte VII
 - M4 §§4.4.2–4.4.4 amplía tendido y protección del arnés, seguridad de conectores, reinstalación de paneles y comprobación de mecanismos.
 - Sin cambios CSS/JS, imágenes ni diagramas; validación física pendiente.
+
+
+## 2026-12-05 — reconciliación de trazabilidad Parte VII (lotes 21–24)
+- Se agrega una sección de estado vigente en la matriz para pruebas manuales, documentación, Monitoreo, ocultamiento, reinstalación, desinstalación, reactivación y diagnóstico de batería.
+- Se conservan los registros históricos; se separan los elementos implementados de los bloqueados por OEM y de las pruebas Beta pendientes.

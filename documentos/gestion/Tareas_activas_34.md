@@ -216,3 +216,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Restricciones:** sin puntos de instalación universales ni indicaciones para zonas de airbag; se mantienen como criterios de inspección dependientes del vehículo.
 - **Pruebas:** cotejo fuente y revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** actualizar matriz de trazabilidad y continuar con requisitos de aceptación/diagnóstico de Parte VII.
+
+
+## Reconciliación de trazabilidad — lotes 21 a 24 (2026-12-05)
+- [x] Parte VII 144–304: pruebas manuales, OT/evidencias, Monitoreo, ocultamiento, protección, reinstalación y verificación actualizados según M4.
+- [x] Parte VII 367–481: desinstalación y reactivación implementadas en M9 §§9.4–9.5.
+- [x] Parte VII 482–661: diagnóstico de dispositivo y reclamos ya cubiertos en M8; se actualiza el estado.
+- [x] Parte VII 662–924: M8 ya contenía la mayoría de tablas/cálculos y diagnóstico; Lote23 añade autodescarga 24–48 h condicionada a banco/OEM.
+- [ ] Pendientes: criterios de aceptación 305–366; estados LED específicos sin modelo/firmware; causas de instalación/periféricos que requieran validación OEM; valores contradictorios.
