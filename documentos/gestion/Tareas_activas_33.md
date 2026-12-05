@@ -236,3 +236,11 @@ Fecha: 2026-12-04.
 - No crear backup ni editar M2. No se requiere Code Review ni QA de implementación.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE13-PARTEIV.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE13.md`.
 - **Siguiente:** continuar el cotejo de bloques todavía no verificados de Partes I–IV, sin reabrir secciones ya cubiertas.
+
+### Lote 14 — Parte III §2.5: selección de cables y terminales en M4 (2026-12-05)
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- **Hallazgo:** M4 4.1 no explicita el criterio general de seleccionar el calibre del conductor según la corriente requerida ni el aislamiento adecuado. M4 4.3 y M5 ya cubren la compatibilidad del terminal y la selección de cavidad de herramienta.
+- **Alcance:** un párrafo general en M4 4.1; no migrar calibres 16/22 ni color café como valores universales por falta de datos técnicos de carga, longitud, aislamiento y variante.
+- **Backup M4:** pendiente de creación inmediatamente antes de editar.
+- **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE14-PARTEIII.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE14.md`.
+- **Siguiente:** crear backup, implementar párrafo, comparar, Code Review y QA.

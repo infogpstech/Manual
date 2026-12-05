@@ -302,3 +302,11 @@ Se añadió una nota de distribución de componentes en el bloque de tendido del
 - Resultado: contenido ya cubierto; no existe omisión real. No modificar M2 ni duplicar ubicaciones.
 - Auditoría específica: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE13-PARTEIV.md`.
 - Estado: AUDITORÍA COMPLETADA — sin cambios productivos. Continuar cotejo de otras secciones pendientes.
+
+## Lote 14 — Parte III §2.5, selección de cables y terminales (2026-12-05)
+- Hallazgo: M4 4.1 no expresa de forma explícita el criterio general de seleccionar calibre según corriente requerida ni la exigencia de aislamiento adecuado.
+- Destino: M4 4.1. M5 ya cubre la selección de cavidad de herramienta y M4 4.3 la compatibilidad de terminal con calibre.
+- Decisión: añadir un párrafo general sobre calibre/corriente, aislamiento y no sustituir por conductor de menor capacidad.
+- Se excluyen los valores fuente calibre 16 café y calibre 22 como estándar universal por falta de datos técnicos que permitan validarlos para todas las configuraciones.
+- Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE14-PARTEIII.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE14.md`.
+- Estado: auditoría completada; implementación pendiente.

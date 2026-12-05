@@ -251,3 +251,6 @@ Nota puntual insertada en M4 para distribuir los componentes sin concentrarlos e
 
 ## Lote 13 — Parte IV §5.5 / M2
 Cotejo completado. M2 §2.3.1 ya contiene las cuatro ubicaciones de la fuente, aunque distribuidas en dos listas separadas por imágenes. No hay omisión; no crear backup ni modificar producción. Registrar como contenido cubierto y continuar con el siguiente bloque de fuente pendiente.
+
+## Lote 14 — Parte III §2.5 / M4
+Añadir un único párrafo en 4.1 que establezca selección de calibre según corriente requerida, especificaciones aplicables y aislamiento adecuado; no sustituir por conductor de menor capacidad. No migrar calibre 16/22 ni color café sin validación técnica. Backup exacto, diff acotado, Code Review y QA requeridos.

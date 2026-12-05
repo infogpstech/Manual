@@ -170,3 +170,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre auditoría lote 13)
 - M2 §2.3.1 ya contiene las cuatro ubicaciones del botón de pánico de Parte IV §5.5. El hallazgo inicial se corrigió tras leer el bloque completo; no hubo cambios productivos.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 14)
+- Fuente: Parte III §2.5; destino: M4 4.1. Se registra la brecha del criterio general de selección de calibre/aislamiento. Valores específicos 16/22 y color café quedan sujetos a validación técnica; no hay cambios productivos en este commit.
