@@ -310,3 +310,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se actualizan siete atributos `alt` en `modulos/modulo12.html` para describir los elementos visibles de las figuras de accesorios, cámaras, esquema de habitáculo, caja de fusibles, vehículo pesado y formulario.
 - No se modifican imágenes, rutas, estructura, estilos, orden ni contenido técnico. Comparación normalizada contra el blob previo confirma que solo cambiaron atributos `alt`.
 - Code Review y QA HTML5 puntual pendientes. La confirmación/anonimización del formulario queda fuera de alcance.
+
+
+## 2026-12-05 — MAN-UX-DASHCAM-ALT-016, QA parcial
+- HTML5 run 47523880589 SUCCESS: 154 info, 0 errores/0 warnings; JS syntax PASS; CSS 0 errores. Navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticos-serios (REVIEW por incomplete); Pages run 47523880259 SUCCESS.
+- Responsive run 47523880703 permanece en ejecución; no se declara PASS hasta su conclusión. Diff M12 limitado a siete atributos alt; siete assets preservados.
+
+## 2026-12-05 — MAN-IMG-GROUPS-AUDIT-003, reauditoría M3
+- Inspección visual de las imágenes 21/22 de M3 confirma que representan vistas complementarias del vehículo y deben permanecer en pareja horizontal. CSS actual conserva proporción, altura 260 px, foco, scroll interno y ayuda móvil. Sin cambios productivos.
+- El inventario de secuencias del informe anterior no coincide con las clases actuales; se inicia re-inventario de bloques consecutivos en M2/M4/M5/M7.

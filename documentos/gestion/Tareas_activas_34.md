@@ -6,7 +6,7 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-UX-DASHCAM-ALT-016 — normalizar textos alternativos restantes de M12
 - **Fase:** corrección editorial/accesibilidad puntual.
-- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review y QA pendientes.
+- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review interno favorable; HTML5, navegación, axe y Pages completados; responsive Chromium pendiente.
 - **Origen:** observación pendiente de `Auditoria_MAN-UX-DASHCAM-AI-010.md`: revisar etiquetas genéricas. La tarea MAN-UX-DASHCAM-ALT-015 corrigió cinco figuras diferentes; este alcance cubre siete alts restantes.
 - **Hallazgo:** siete figuras de `modulos/modulo12.html` usan alts genéricos «Ilustración relacionada con…», sin describir los elementos visibles.
 - **Alcance:** corregir exclusivamente los siete atributos `alt` de las líneas 33, 39, 40, 51, 61, 80 y 115. Assets: `dashcam_f3c5dec7a4dd9960.webp`, `dashcam_50c1ba8f4a4b8043.webp`, `dashcam_d20d1cd430800cda.webp`, `dashcam_554ef4ce0cbce7b7.webp`, `dashcam_452938b3841dbf04.webp`, `dashcam_3b1b2c4f74d94abc.webp`, `dashcam_82ecc4246868fd65.webp`.
@@ -18,5 +18,16 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-UX-DASHCAM-ALT-016.md`.
 - **Aceptación:** diff limitado a siete valores alt; assets y estructura intactos; Code Review favorable; HTML5 puntual y QA proporcional PASS.
 - **Checkpoint de inicio:** commit documental `f68d20688aec8abd990f049a127d7e30e42780f0`.
-- **Implementación:** siete alts sustituidos; comparación normalizada confirma cero cambios fuera de atributos alt. Assets, rutas, bytes y estructura preservados. Code Review y QA pendientes.
+- **Implementación:** siete alts sustituidos; comparación normalizada confirma cero cambios fuera de atributos alt. Assets, rutas, bytes y estructura preservados.
+- **Code Review:** favorable; descripciones específicas, breves y no inferenciales.
+- **QA:** HTML5 run 47523880589 SUCCESS (154 info, 0 errores/warnings); navegación run 47523880703 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run 47523880259 SUCCESS. Responsive run 47523880703 aún en ejecución; cierre final pendiente.
 - **Siguiente:** aplicar correcciones, revisar diff y QA; después continuar la auditoría editorial/visual M1–M12.
+
+
+## MAN-IMG-GROUPS-AUDIT-003 — reauditoría de grupos visuales M1–M11
+- **Fase:** auditoría visual/manual sobre el markup vigente.
+- **Estado:** EN CURSO; revisión visual de M3 §3.1.8.1 completada; re-inventario de otros bloques pendiente.
+- **Hallazgo actualizado:** el inventario de 2026-12-03 está obsoleto respecto al HEAD actual. No hay clases `.image-sequence` en M1–M12; M3 conserva un par explícito `.inspection-image-pair`; M5 `.figure-block-horizontal` es una figura individual.
+- **M3:** inspección visual de imagen 21 (vista frontal/lateral) e imagen 22 (vista posterior/lateral) confirma que son complementarias y están en el orden correcto. CSS mantiene altura 260 px, proporción natural, scroll interno, foco y hint móvil. Sin cambios de producción.
+- **Pendiente:** cotejar agrupaciones de imágenes consecutivas en M2/M4/M5/M7 y verificar si existe overflow o pérdida de legibilidad en el HEAD actual. No cambiar CSS sin defecto reproducible.
+- **Auditoría:** `Auditoria_MAN-IMG-GROUPS-AUDIT-003.md`.

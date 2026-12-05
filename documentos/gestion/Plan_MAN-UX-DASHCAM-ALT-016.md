@@ -19,3 +19,11 @@ Base protegida: `main` (NO MODIFICAR).
 - Siete atributos `alt` actualizados conforme a la inspección visual individual.
 - Comparación normalizada contra el blob de respaldo: PASS; no hay diferencias fuera de los siete atributos `alt`.
 - Pendiente: Code Review final y QA HTML5 puntual; verificar rutas y número de imágenes sin descargar ni modificar los assets.
+
+
+## Resultados de validación (2026-12-05)
+- HTML5: run `47523880589` SUCCESS, 154 info, 0 errores/0 warnings; JS PASS; CSS 0 errores.
+- Navegación/teclado: run `47523880703` 230/230 PASS.
+- axe: 28 escaneos, 0 violaciones y 0 críticos/serios; estado REVIEW por incomplete.
+- Pages: run `47523880259` SUCCESS.
+- Responsive: run `47523880703` continúa en ejecución; esperar conclusión antes de cerrar la tarea.

@@ -45,3 +45,13 @@ Auditoría completada. Sin modificaciones productivas en el commit de inicio.
 - La comparación normalizada del HTML previo y posterior, ocultando solo los valores de atributos `alt`, resulta idéntica: el único cambio son siete atributos `alt`.
 - Los siete assets, sus rutas y sus blobs permanecen intactos. No se alteran estructura, estilos, orden ni texto técnico.
 - Code Review y QA HTML5 puntual pendientes.
+
+
+## Code Review y QA — 2026-12-05
+- Code Review interno favorable: los siete alts describen los elementos visibles sin convertir ilustraciones en instrucciones ni transcribir datos del formulario.
+- HTML5 run `47523880589`: Nu HTML Checker exit 0, 154 info, 0 errores/0 warnings; JavaScript syntax PASS; CSS tinycss2 0 errores.
+- Navegación/teclado run `47523880703`: 230/230 PASS.
+- axe-core run `47523880703`: 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW, no certificación WCAG global.
+- Pages run `47523880259`: build/deploy SUCCESS.
+- Responsive Chromium run `47523880703`: pendiente al momento de este registro. No cerrar hasta consultar el resultado final.
+- Revisión estática: 28 imágenes con alt, 0 ausentes, 0 alts genéricos; 23 IDs únicos; siete assets con SHA idéntico al respaldo de inicio.

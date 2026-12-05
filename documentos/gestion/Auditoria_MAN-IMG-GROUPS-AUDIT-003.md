@@ -28,3 +28,20 @@ El informe productivo identifica grupos de imágenes en M2 (4), M3 (3), M4 (4), 
 ## Revalidación posterior
 - Run `47198693799`, commit `59306d848f2e5948bdc85d90cb12872e78d68d5e`: 69/69 PASS, cero incidencias.
 - La limpieza editorial M3 §3.1.1 no introduce overflow ni errores. El hallazgo de scrollWidth 924/clientWidth 914 en M3 grupo 2 escritorio permanece como observación visual menor para cotejo manual.
+
+
+## Reauditoría visual sobre HEAD `bbf4f49c6fd76f45a8f4785f8872612f71ba7404` — 2026-12-05
+
+### M3 — par exterior de inspección
+- Se abrieron individualmente los assets `m1_inspeccion_de_vehiculo_21.png` (blob `6678b183b77388fe1c7768ec45b84cb75ac534f8`) y `m1_inspeccion_de_vehiculo_22.png` (blob `4626ee27613e557bc40ca4feb8874b6b062f73f0`). El primero muestra la vista frontal/lateral del vehículo y el segundo la vista posterior/lateral, ambos con anotaciones de inspección. Orden y complementariedad: PASS.
+- HTML M3 §3.1.8.1: contenedor `.inspection-image-pair`, región con nombre accesible, foco por teclado y hint para desplazamiento móvil.
+- CSS actual: flex sin wrap, gap 16 px, scroll interno horizontal, imagen a 260 px de alto con proporción natural. No hay indicios de recorte o deformación en los assets inspeccionados.
+- La medición previa 924/914 no se reproduce mediante el CSS/medidas actuales; no se aplica un override especulativo. La suite responsive run `47523880703` está en curso y se añadirá su resultado cuando termine.
+
+### Inventario del markup actual
+- Revisión de clases de imágenes en M1–M12: no se encuentra uso actual de `.image-sequence`; M3 mantiene `.inspection-image-pair`; M5 `.figure-block-horizontal` contiene una sola figura con caption.
+- Los conteos previos de secuencias/grupos del informe de 2026-12-03 deben considerarse históricos hasta cotejar los bloques consecutivos de imágenes del HEAD actual.
+- Sin cambios HTML/CSS/assets en esta reauditoría.
+
+### Pendiente
+Cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 con su texto y fuente, y revisar el resultado responsive actual antes de cerrar MAN-IMG-GROUPS-AUDIT-003.

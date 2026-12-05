@@ -3,22 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `76486046a53bcaee136f020ca1d81ee898e95557` (commit documental más reciente; rama de trabajo). `main` permanece protegida y sin cambios.
+- Último HEAD verificado: `bbf4f49c6fd76f45a8f4785f8872612f71ba7404`; commit de implementación de MAN-UX-DASHCAM-ALT-016. Rama de trabajo confirmada; `main` permanece sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 10, Parte I / unidades obsoletas (2026-12-05)
-- HEAD auditado: a6e78b40a311dec379b512660ae2dff0f10a0132; rama redesign/manual-ux-2026-11-30; main protegida en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 y fuera del alcance.
-- Normas de desarrollo y repositorio revisadas; README real del proyecto es README.txt (no existe README.md).
-- Fuente: documentos/fuentes/Manual Borrador_parte I.docx, Parte I §II.1.1–1.2. Destino: M2 «Unidades Descontinuadas».
-- Hallazgo: falta el protocolo de reporte a Central de Monitoreo y superior y reemplazo de unidad descontinuada ante fallas de comunicación, reinicios constantes o daños físicos.
-- M1/M2 fueron cotejados para evitar duplicar presaberes, glosario, consulta de ubicación, modelos, funciones y pines. La expresión fuente «Pooling» se conserva como ambigua, sin reinterpretación.
-- Backup exacto M2 previo a edición: blob 114b1b08eaabbf52754737103224598bab58ec37, coincide con SHA de M2 en HEAD.
-- Auditoría y plan lote 10 creados. Producción sin cambios en el commit de inicio.
-- Próximo paso: implementar el único párrafo faltante en M2, comparar backup, Code Review y ejecutar QA completo.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 10 M2 (2026-12-05)
 - Commit de auditoría/inicio: cf0993408aada94d9f4cc531b3e8b3a6b2e2531d.
@@ -254,3 +244,21 @@
 - Comparación normalizada del HTML contra el respaldo: PASS; al normalizar los valores `alt`, ambos archivos son idénticos. No cambian rutas, bytes de assets, texto técnico, orden, estructura, estilos ni IDs.
 - **QA y Code Review:** pendientes; el formulario conserva sus bytes y los datos visibles no se reproducen en el alt. Sigue pendiente confirmar si sus valores son ficticios; anonimización fuera del alcance.
 - Próximo: validar HTML5/atributos y realizar Code Review; después actualizar cierre y continuar la siguiente tarea editorial prioritaria.
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-016 — QA parcial y continuidad (2026-12-05)
+- Commit de implementación: `bbf4f49c6fd76f45a8f4785f8872612f71ba7404`; módulo M12 blob `cc86bef92d66350584dc2773e73c80df85420d81`.
+- Code Review interno favorable: siete descripciones concisas y visualmente respaldadas; no se reproducen valores del formulario ni se infieren funciones eléctricas.
+- HTML5 run `47523880589` SUCCESS: Nu HTML Checker exit 0, 154 mensajes informativos, 0 errores y 0 warnings; JS syntax PASS; CSS tinycss2 0 errores.
+- Navegación/teclado run `47523880703`: 230/230 PASS. axe-core: 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por comprobaciones incompletas.
+- Pages run `47523880259` SUCCESS (build/deploy).
+- Responsive Chromium del mismo run `47523880703` continúa en ejecución; no cerrar la tarea ni declarar 136/136 hasta consultar su conclusión.
+- Los siete assets mantienen sus SHA originales; diff normalizado confirma solo siete atributos alt. Datos de formulario con apariencia personal/vehicular quedan pendientes de confirmar como ficticios o anonimizar por tarea independiente.
+- Próximo: obtener conclusión responsive y cerrar MAN-UX-DASHCAM-ALT-016; continuar auditoría visual de grupos de imágenes M1–M11.
+
+
+## MAN-CP-MAN-IMG-GROUPS-AUDIT-003 — reauditoría visual sobre HEAD actual (2026-12-05)
+- Inicio desde HEAD `bbf4f49c6fd76f45a8f4785f8872612f71ba7404`, rama `redesign/manual-ux-2026-11-30`; sin cambios productivos.
+- Se inspeccionaron visualmente los dos assets del par exterior M3 §3.1.8.1: imagen 21 muestra vista frontal/lateral con etiquetas de inspección; imagen 22 muestra vista posterior/lateral. Son complementarias, están en orden y no son duplicados.
+- El HTML actual usa `.inspection-image-pair` con región accesible, foco por teclado, hint móvil, flex sin wrap, scroll horizontal interno y altura editorial de 260 px. Las imágenes conservan proporción; no se justifica modificar CSS por la antigua medición 924/914 sin reproducirla en el HEAD actual.
+- Recuento actual de clases agrupadoras: no hay `.image-sequence` en M1–M12; el único wrapper explícito de pareja es M3 `.inspection-image-pair`. M5 `.figure-block-horizontal` contiene una figura única, no una secuencia.
+- La auditoría de 2026-12-03 requiere actualizar su inventario: los conteos previos de grupos no describen el markup actual. Próximo: cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 y revisar el responsive run actual; no cambiar CSS sin defecto reproducible.
