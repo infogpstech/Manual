@@ -19,3 +19,12 @@
 7. Resolver la discrepancia Smart Key de la presentación derivada únicamente con la fuente DOCX primaria y el procedimiento vigente; no fijar pulsaciones universales por inferencia.
 8. Si existe diferencia demostrada, crear tarea de corrección específica y respaldar los assets/HTML antes de implementar. Si no, cerrar cotejo sin tocar producción.
 9. Actualizar tareas, Beta, matriz, changelog y checkpoint en el commit de resultado.
+
+
+## Inspección visual secundaria de assets M3 (2026-12-05)
+1. Visualizar las siete imágenes actuales usadas en §3.1.6: completado.
+2. Confirmar correspondencia temática con los cuatro pasos visuales de la diapositiva 8 derivada: completado.
+3. Mantener el tratamiento Smart Key dependiente del fabricante; no adoptar pulsaciones fijas de la presentación: completado.
+4. Recuperar image18–image24 del DOCX primario, verificar hashes y comparar cada original con los assets M3: pendiente.
+5. Revisar marcas de agua, procedencia, atribución y orden de cada original: pendiente.
+6. No modificar producción hasta contar con evidencia primaria: vigente.

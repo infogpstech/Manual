@@ -44,3 +44,12 @@ Base protegida: `main` (NO MODIFICAR).
 - Los intentos de workflow `47571712792` y `47571842258` fallaron antes de crear jobs; no produjeron artefactos. Conforme a `Normas_repositorio.md`, no se dependerá de GitHub Actions para continuar.
 - La extracción visual primaria de los siete medios sigue pendiente de acceso local al DOCX binario. El inventario de tamaños/SHA ya está disponible para validar cualquier extracción alternativa.
 - Estado: auditoría estática del HTML completada; cotejo visual primario abierto. Sin cambios productivos. Mantener los recursos y el procedimiento actual hasta resolver la discrepancia con la fuente primaria.
+
+
+## Inspección visual secundaria de recursos M3 (2026-12-05)
+- Se recuperaron y visualizaron los recursos vigentes: `m3_freno_estacionamiento.webp` (blob `25942d9c278fc1d6db5a9b8a50e11bd5053104c3`), `m3_selector_cambios.webp` (`50094a0763b5d0014c895df726fea3790fa2342f`), `m3_cambio_manual_velocidades.webp` (`66da4b84af7968820a68794ead1dff47f32a3875`), `m3_giro_llave_y_testigos.webp` (`9f894faf0736f8d1a72ff75387963039638d8d37`), `m1_inspeccion_de_vehiculo_7.png` (`ccce3eca59d64454f8d56e56fe1197a4bcfb4128`), `m3_pedal_freno_arranque.webp` (`ff3a27ccab5175048244ebfc2736a61d0994874c`) y `m3_boton_start_stop.webp` (`9a7942ed9e815800cf10a96d5ef29097da29ac4c`).
+- Las imágenes cubren visualmente los pasos que M3 describe: freno de estacionamiento, selector P, palanca manual, llave/indicadores, posiciones LOCK/ACC/IGN/START, pedal y botón Start/Stop.
+- Comparación con la diapositiva 8 de la presentación derivada: los recursos M3 corresponden a las mismas familias de acciones/ilustraciones. No se detecta una omisión visual obvia en esta referencia secundaria.
+- La presentación derivada presenta una secuencia Smart Key concreta; M3 conserva la instrucción dependiente del fabricante. No modificar el texto por esta referencia.
+- Límite: esta comparación no incluye los siete originales DOCX image18–image24; no demuestra fidelidad, procedencia, marcas de agua ni equivalencia exacta.
+- Estado: inspección visual secundaria de assets M3 completada; cotejo primario de figuras DOCX pendiente. Sin cambios productivos.
