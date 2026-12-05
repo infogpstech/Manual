@@ -258,3 +258,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Parte VII 305–366: M4 §4.4.8 incorpora criterio de aceptación; pruebas obligatorias pendientes/fallas no corregidas impiden declarar instalación aprobada.
 - [x] Parte VII 515–592: M8 §8.3 incorpora flujo seguro para vehículo que no arranca después de prueba de bloqueo; pinout 87a e inversión genérica de terminales permanecen excluidos.
 - [x] Matriz y Beta actualizadas; pruebas físicas pendientes.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 27, PDF páginas 63–68 / localización de bomba e ignición
+- **Estado:** IMPLEMENTADO EN TEXTO en M7 §7.5; integración de imágenes originales sigue pendiente.
+- **Fuente:** `Manual Borrador.pdf`, páginas 63–68, cotejadas con Parte V DOCX §§6.5.2–6.5.3; artifact 15596249451 / run 46871152142.
+- **Hallazgo:** M7 describía etiquetas y ejemplos de fusibles/relés, pero faltaba una secuencia clara y segura para localizar la protección de bomba en el diagrama, distinguir fusible/relé/módulo de control y relacionar la caja con el arnés.
+- **Implementación:** se añadieron referencias Fuel Pump/Fuel PMP, Fuel Pump Relay/R Fuel Pump, contraste de tapa/manual, identificación OEM por modelo/año/motor, acceso posterior de fusilera según servicio, recorrido variable del arnés y condiciones estrictas para una prueba de continuidad desenergizada.
+- **Seguridad:** no se incorporan instrucciones de corte, selección por color/calibre, pruebas en vivo de cables desconocidos ni el procedimiento de simulación de pestillo de puerta. Se mantiene el bloqueo por falta de diagrama exacto.
+- **Backup exacto M7:** blob `59c854809cce87b335cd90d36982e9db141d9267`.
+- **Pruebas:** cotejo directo de páginas PDF 63–68 y DOCX, revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** integrar figuras originales aprobadas (Honda Africa Twin 2022 FUEL PUMP 10 A; Ford Territory 2025 RY02/F29) y mockup responsive; continuar cotejo PDF.

@@ -6296,3 +6296,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - No se trasladó el pinout 87a ni la instrucción de invertir terminales de la fuente por depender de configuración específica no validada.
 - Backup exacto M8: `8722422c83ceaaca129bb32cd65b138585027cc1`.
 - Revisión estática y cotejo de fuente; sin suites locales ni Actions.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 27 / PDF páginas 63–68: localización de bomba e ignición (2026-12-05)
+- Fuente: Manual Borrador.pdf, páginas 63–68, cotejadas con Parte V DOCX §§6.5.2–6.5.3.
+- M7 ya describía etiquetas y ejemplos de fusibles/relés; faltaba el flujo de localización documental y la distinción entre fusible, relé y módulo de control de bomba.
+- Cambio: M7 §7.5 añade referencias Fuel Pump/Fuel PMP y Fuel Pump Relay/R Fuel Pump, consulta de tapa/manual, identificación OEM por variante, acceso a fusilera y recorrido de arnés no universal; continuidad solo con circuito desenergizado y procedimiento OEM.
+- Se excluyen pruebas en vivo sobre cables desconocidos, corte por color/calibre, pinouts y simulación de pestillo de puerta.
+- Backup exacto M7: `59c854809cce87b335cd90d36982e9db141d9267`.
+- Revisión documental y estática; sin suites locales ni Actions. Imágenes pendientes.

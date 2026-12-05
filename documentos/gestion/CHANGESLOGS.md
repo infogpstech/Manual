@@ -486,3 +486,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Parte VII 305–366 pasa a implementado en M4 §4.4.8.
 - Parte VII 515–592 refleja el nuevo flujo seguro de no-arranque en M8 §8.3; pinout 87a e inversión genérica permanecen excluidos.
 - Lista Beta actualizada; pruebas físicas pendientes.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 27 / PDF páginas 63–68
+- M7 §7.5 añade flujo de localización documental del fusible/relé de bomba y relación con la caja/arnés.
+- Se restringe continuidad a circuito desenergizado y procedimiento OEM; se excluyen pruebas exploratorias, colores y cortes genéricos.
