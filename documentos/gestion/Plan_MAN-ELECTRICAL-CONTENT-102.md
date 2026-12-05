@@ -250,4 +250,4 @@ Nota puntual insertada en M4 para distribuir los componentes sin concentrarlos e
 
 
 ## Lote 13 — Parte IV §5.5 / M2
-Auditar y completar las ubicaciones orientativas del botón de pánico: conservar «debajo del volante» e incorporar las tres alternativas documentadas (tapa/panel desmontable, base/lateral del asiento del conductor y consola central/apoyabrazos). Backup exacto, diff acotado, Code Review y QA requeridos. Sin modificar conexiones ni otras secciones.
+Cotejo completado. M2 §2.3.1 ya contiene las cuatro ubicaciones de la fuente, aunque distribuidas en dos listas separadas por imágenes. No hay omisión; no crear backup ni modificar producción. Registrar como contenido cubierto y continuar con el siguiente bloque de fuente pendiente.

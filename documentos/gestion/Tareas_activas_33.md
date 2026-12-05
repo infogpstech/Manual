@@ -230,9 +230,9 @@ Fecha: 2026-12-04.
 
 
 ### Lote 13 — Parte IV §5.5: ubicaciones del botón de pánico en M2 (2026-12-05)
-- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
-- **Hallazgo:** M2 §2.3.1 solo documenta la ubicación debajo del volante; Parte IV §5.5 contiene tres alternativas adicionales: detrás de tapa/panel desmontable, base/lateral del asiento del conductor y consola central/apoyabrazos.
-- **Alcance:** agregar esas tres alternativas como ejemplos orientativos, sujetos al diseño del vehículo y al acceso del conductor. No modificar cableado, polaridad, imágenes ni otros módulos.
-- **Backup M2:** pendiente de creación inmediatamente antes de la edición.
+- **Estado:** AUDITORÍA COMPLETADA — contenido ya cubierto; sin cambios productivos.
+- **Resultado:** M2 §2.3.1 ya incluye las cuatro ubicaciones de Parte IV §5.5: debajo del volante, detrás de tapa/panel desmontable, base/lateral del asiento y consola central.
+- **Causa del falso positivo inicial:** la lista está dividida en dos bloques `<ol>` separados por imágenes; la primera lectura solo abarcó el primer bloque.
+- No crear backup ni editar M2. No se requiere Code Review ni QA de implementación.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE13-PARTEIV.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE13.md`.
-- **Siguiente:** crear backup, implementar lista ampliada, comparar, Code Review y QA.
+- **Siguiente:** continuar el cotejo de bloques todavía no verificados de Partes I–IV, sin reabrir secciones ya cubiertas.

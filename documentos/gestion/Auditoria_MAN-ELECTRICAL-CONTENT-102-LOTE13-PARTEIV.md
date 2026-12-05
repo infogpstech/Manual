@@ -6,27 +6,25 @@
 - Destino: `modulos/modulo2.html`, §2.3.1 «Botón de pánico», líneas 292–333.
 - SHA M2 auditado: `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
 
-## Hallazgo confirmado
+## Resultado de verificación ampliada
 
-M2 ya explica que el pulsador genera generalmente un pulso negativo mientras permanece presionado, su conexión a la entrada de pánico del GPS y a una referencia negativa constante, así como el criterio de acceso discreto para el conductor. La sección solo presenta una ubicación orientativa: debajo del volante.
+La primera lectura parcial de M2 §2.3.1 mostró únicamente la primera ubicación porque la lista está dividida en dos bloques `<ol>` separados por imágenes. La lectura completa de las líneas 292–344 confirma que M2 ya incluye las cuatro ubicaciones de la fuente:
 
-La fuente Parte IV §5.5 presenta cuatro ejemplos de ubicación: debajo del volante; detrás de una tapa o panel desmontable; en la base o lateral del asiento del conductor; y dentro de la consola central o apoyabrazos. Por tanto, faltan tres alternativas expresamente documentadas.
+1. Debajo del volante.
+2. Detrás de una tapa o panel desmontable.
+3. En la base o lateral del asiento.
+4. Dentro de la consola central.
 
-## Dependencias y riesgos
-
-- La ubicación debe permitir al conductor acceder al pulsador cuando lo necesite y evitar que quede expuesto a accionamientos accidentales.
-- Los paneles, asientos y consolas varían entre vehículos; las ubicaciones de la fuente son ejemplos, no puntos universales.
-- La ampliación no debe alterar el circuito, polaridad, cableado, imágenes ni procedimiento de conexión ya descritos en M2.
-- No añadir ubicaciones distintas de las cuatro documentadas ni inferir instrucciones de desmontaje o perforación.
+No existe omisión de contenido en este apartado. Las cuatro ubicaciones están presentes y se corresponden con Parte IV §5.5. La aparente ausencia se debió a una inspección incompleta del bloque HTML.
 
 ## Decisión y alcance
 
-Añadir únicamente las tres alternativas faltantes a la lista existente de M2 §2.3.1, manteniendo la ubicación debajo del volante y formulando las cuatro como ejemplos orientativos sujetos al diseño del vehículo, acceso del conductor y fijación segura. No modificar M4 ni otros módulos.
+No modificar M2 ni duplicar la lista. Cerrar esta auditoría como «contenido ya cubierto» y continuar el cotejo de otros bloques aún no verificados de Partes I–IV.
 
 ## Investigación y trazabilidad
 
-- Evidencia primaria: DOCX Parte IV §5.5 y su texto extraído en el artefacto indicado.
-- Evidencia del destino: M2 en HEAD auditado, §2.3.1.
-- No se requiere incorporar investigación externa: el cambio se limita a trasladar ubicaciones ya definidas por la fuente del proyecto; no se introducirán recomendaciones técnicas adicionales.
+- Fuente primaria: DOCX Parte IV §5.5, líneas 55–73 del texto extraído en el artefacto `fuentes-texto-trazabilidad`, run `47132772301`, artifact `15739955147`.
+- Destino verificado: M2 §2.3.1, líneas 292–344; SHA auditado `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
+- No se requiere investigación externa: no hay modificación ni nueva recomendación técnica.
 
-Estado: auditoría completada; plan registrado; implementación, backup, comparación, Code Review y QA pendientes.
+Estado: AUDITORÍA COMPLETADA — contenido ya cubierto; sin cambios productivos, backup ni QA de implementación.
