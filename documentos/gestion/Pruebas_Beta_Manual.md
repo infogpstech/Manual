@@ -380,8 +380,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 ### M3 §3.1.5 — cotejo de figura fuente Parte II V.4
-- [ ] Extraer `word/media/image17.png` de Parte II DOCX y verificar SHA-256/tamaño.
-- [ ] Comparar visualmente con `m3_protocolo_inspeccion_visual_interior.webp` (pasos, textos, iconos, fotografías, marca y orden).
-- [ ] Confirmar que la figura corresponde a inspección interior y no duplica/confunde el procedimiento de encendido §3.1.6/V.5.
-- [ ] Registrar decisión; no modificar el asset hasta confirmar diferencias.
-- Nota: OCR y contexto textual no sustituyen la inspección visual del PNG original.
+- [x] Extraer image17 de Parte II y verificar SHA-256/tamaño (run `47562891291`, artifact `15951076975`).
+- [x] Comparar PNG original con WebP M3: título, objetivo, ilustración, ocho componentes, pertenencias y registro fotográfico coincidentes.
+- [x] Separar la lectura OCR adyacente de los pasos de encendido; no pertenecen a la imagen V.4.
+- [x] Decisión: conservar el recurso actual; sin cambios productivos.
+- [ ] Revisar presentación responsive y comprensión en Beta real.
+- Nota: cotejo de archivo completado; no equivale a aceptación práctica/dispositivo.

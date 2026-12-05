@@ -1968,3 +1968,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Destino: M3 §3.1.5, recurso `m3_protocolo_inspeccion_visual_interior.webp`.
 - El HTML contiene inspección de componentes, pertenencias y registro fotográfico. El contexto OCR de la figura refiere cuatro pasos relacionados con preparación/ignición; falta inspección visual directa para resolver correspondencia y posible solapamiento con §3.1.6/V.5.
 - Estado: auditoría y plan iniciados; no se modifica producción antes del cotejo visual.
+
+
+## Cierre visual — Parte II V.4 / M3 §3.1.5 (2026-12-05)
+- Extracción selectiva: run `47562891291`, artifact `15951076975`; PNG 9,103,894 bytes, 2398×3198 px; SHA-256 exacto `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
+- Comparación visual fuente→WebP `m3_protocolo_inspeccion_visual_interior.webp`: título, objetivo, ilustración, ocho componentes, pertenencias y registro fotográfico coinciden en contenido y orden; no se observan omisiones/añadidos.
+- El OCR de pasos de encendido proviene de texto contextual adyacente, no de la imagen V.4. El encendido permanece separado en M3 §3.1.6/V.5.
+- Estado: cotejo de figura COMPLETADO; no se modifica producción. Aceptación responsive/práctica Beta pendiente.

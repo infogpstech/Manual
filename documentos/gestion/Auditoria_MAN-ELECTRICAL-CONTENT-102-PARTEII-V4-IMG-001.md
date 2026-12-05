@@ -32,3 +32,13 @@ HEAD auditado: `7d2a0013a51a04e3c8dcec56412f2a2b9d6c095a`
 
 ## Pruebas
 Cotejo binario/visual de fuente y recurso publicado. Navegador y Beta práctica son validaciones separadas; no bloquean esta revisión de archivo.
+
+
+## Resultado de extracción y cotejo visual (2026-12-05)
+
+- Workflow `47562891291`: SUCCESS; extracción selectiva y publicación del artifact SUCCESS. Los integradores productivos quedaron omitidos por `[parity-only]`.
+- Artifact `parte-ii-image17-selectiva`, ID `15951076975`, tamaño ZIP 9,087,808 bytes; PNG extraído 9,103,894 bytes, 2398 × 3198 px. SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`, coincide exactamente con inventario fuente.
+- Comparación visual directa PNG fuente → `m3_protocolo_inspeccion_visual_interior.webp` (blob `c3e71059d3939709c47431ac5ae56ef46aa4db50`): composición coincidente; título, objetivo, ilustración, ocho componentes numerados, pertenencias del cliente y registro obligatorio de daños/faltantes/fotografías aparecen en el mismo orden. No se observan omisiones ni elementos añadidos.
+- El recurso publicado es visualmente fiel al original en el contenido observado. No se requiere reemplazar imagen, cambiar alt ni modificar M3.
+- Aclaración: el OCR/contexto TSV mezcla texto de párrafos adyacentes (incluye pasos de encendido) y no representa el contenido visual de image17. El procedimiento de encendido pertenece al bloque V.5 y se mantiene separado en M3 §3.1.6.
+- **Decisión:** cotejo visual de V.4 COMPLETADO; sin cambios productivos. La aceptación responsive/práctica sigue siendo Beta independiente.

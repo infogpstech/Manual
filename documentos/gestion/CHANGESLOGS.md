@@ -673,3 +673,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — instrumentación de extracción selectiva Parte II image17
 - Archivo: `.github/workflows/extraccion-fuentes.yml`; se añade extracción del PNG original V.4 con verificación de SHA-256/tamaño y artifact independiente `parte-ii-image17-selectiva`.
 - Respaldo: blob `4d7d188958280e90aff49ff7b6dcfdcab0fb7952`. Sin cambios productivos.
+
+
+## 2026-12-05 — cierre de cotejo Parte II V.4 / M3 §3.1.5
+- Workflow `47562891291` SUCCESS; artifact selectivo `15951076975`; PNG original verificado por SHA-256/tamaño.
+- Comparación visual directa con el WebP publicado confirma título, objetivo, ilustración, ocho componentes, pertenencias y registro fotográfico en el mismo orden. Sin omisiones ni añadidos observables.
+- El OCR TSV contenía texto de pasos de encendido de párrafos adyacentes; la imagen V.4 no contiene esa secuencia. Se conserva el procedimiento separado en §3.1.6/V.5.
+- Sin cambios productivos. Cotejo de figura completado; Beta responsive/práctica pendiente.

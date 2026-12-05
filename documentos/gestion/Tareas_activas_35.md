@@ -43,7 +43,7 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 ## MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 — cotejo de figura M3 §3.1.5
-- **Estado:** auditoría completada; extracción selectiva y cotejo visual pendientes.
+- **Estado:** COTEJO VISUAL COMPLETADO; recurso M3 fiel a la fuente. Sin cambios productivos; Beta responsive/práctica pendiente.
 - **Fuente:** Parte II DOCX, §V.4, párrafo 234; `word/media/image17.png`; 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
 - **Destino:** `modulos/modulo3.html`, §3.1.5; `assets/images/m3_protocolo_inspeccion_visual_interior.webp`.
 - **Hallazgo:** el HTML cubre componentes, pertenencias y evidencia fotográfica. El contexto de la figura registra cuatro pasos asociados a inspección/preparación; falta cotejo visual para confirmar correspondencia y evitar confusión con §3.1.6/V.5.

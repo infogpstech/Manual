@@ -25,3 +25,11 @@ Actualizar auditoría, plan, matriz, tareas, Beta, changelog y checkpoint. Cada 
 - Paso añadido para extraer solo Parte II `word/media/image17.png`, validar bytes y SHA-256, y publicar artifact `parte-ii-image17-selectiva`.
 - El commit que active el workflow debe incluir `[parity-only]` para omitir integradores productivos.
 - Resultado CI y cotejo visual pendientes; no hay cambios de producción.
+
+
+## Resultado y cierre de cotejo (2026-12-05)
+
+- Run `47562891291` SUCCESS; artifact `15951076975`; PNG 9,103,894 bytes, 2398×3198 px, SHA-256 verificado.
+- La comparación visual directa confirma correspondencia de título, objetivo, ilustración, ocho componentes, pertenencias y registro fotográfico obligatorio con el WebP de M3. Sin omisiones ni añadidos observables.
+- La información OCR de cuatro pasos de encendido se atribuye al contexto de párrafos adyacentes, no a la imagen V.4. M3 §3.1.6 conserva el encendido separado.
+- **Estado:** cotejo visual de figura V.4 COMPLETADO; no se modifica producción. Beta responsive/práctica pendiente por separado.

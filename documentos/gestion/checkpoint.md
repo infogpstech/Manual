@@ -1,12 +1,12 @@
 # Checkpoint de continuidad — Manual
 
-## Inicio — MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 (2026-12-05)
-- HEAD auditado: `7d2a0013a51a04e3c8dcec56412f2a2b9d6c095a`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
-- Siguiente brecha prioritaria: Parte II §V.4 / M3 §3.1.5, cotejo de `word/media/image17.png` contra `m3_protocolo_inspeccion_visual_interior.webp`.
-- Fuente: 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
-- Auditoría y plan de inicio registrados. No se modifica producción antes de inspección visual directa.
-- Extracción selectiva añadida al workflow con validación estricta de tamaño/SHA y artifact `parte-ii-image17-selectiva`; commit de instrumentación documentado a continuación.
-- Próximo paso: revisar ejecución/artifact y comparar el PNG con el WebP M3.
+## Cierre — MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 (2026-12-05)
+- HEAD de inicio: `7d2a0013a51a04e3c8dcec56412f2a2b9d6c095a`; instrumentación: `47256df0271c0414e90407c79aed9d46e891e89c`.
+- Workflow `47562891291` SUCCESS; artifact selectivo `15951076975`; PNG 9,103,894 bytes, 2398×3198 px, SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
+- Cotejo visual directo con WebP M3 blob `c3e71059d3939709c47431ac5ae56ef46aa4db50`: título, objetivo, ilustración, ocho componentes, pertenencias y registro obligatorio coinciden en contenido y orden; sin omisiones/añadidos observados.
+- El OCR TSV mezclaba texto adyacente de encendido; no corresponde al contenido de image17 V.4. Encendido sigue en M3 §3.1.6/V.5.
+- Decisión: conservar recurso actual; sin cambios productivos. Cotejo de figura V.4 cerrado; Beta responsive/práctica independiente pendiente.
+- Próxima brecha: continuar cotejo individual de Parte II V.2 y V.6–V.12 según dependencias y evidencia fuente; no reabrir V.4.
 
 
 ## MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001 — cierre verificado (2026-12-05)
