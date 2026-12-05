@@ -1452,3 +1452,11 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Run `47518416195`: navegación 230/230 y axe 28 escaneos/0 violaciones. Responsive completó las verificaciones, pero falló al serializar M7 por arreglos de consola no inicializados.
 - Se inicializaron `consoleErrors`/`consoleErrorDetails` y se conectó listener con `location()` para el bloque de embeds.
 - Artifact visual de 243,781,426 bytes no descargado; se usaron los logs para diagnóstico. Backup `da877eb9152b07b767d2f25d2622b02a53797199`; nuevo blob `2781b985cc6b0502ff0312c9c5774778d3b69d73`. QA rerun pendiente.
+
+
+
+### MAN-MEDIA-FUEL-IGNITION-001 — binarios integrados
+- **Estado:** medios integrados en M7; verificación visual Beta pendiente.
+- Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
+- M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
+- Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
