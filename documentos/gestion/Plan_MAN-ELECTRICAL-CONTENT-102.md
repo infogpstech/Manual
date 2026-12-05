@@ -258,3 +258,7 @@ Añadir un único párrafo en 4.1 que establezca selección de calibre según co
 
 ## Lote 15 — Parte IV §5.3 y §6.2–6.5 / M4–M7
 Auditar las conexiones específicas de relé y las instrucciones de identificación/corte de ignición. No trasladar asignaciones de cables a 85/30 ni pasos de corte/prueba sin diagrama OEM, modelo de GPS/arnés, variante del relé y validación técnica. Mantener la exigencia de métodos no invasivos autorizados de M7. Registrar exclusiones; sin cambios productivos.
+
+
+### Cierre lote 14
+M4 4.1 actualizado con criterio general de selección de calibre y aislamiento. Backup exacto; dos líneas añadidas, cero eliminadas; Code Review favorable. HTML5/CSS/JS correctos, responsive 136/136, navegación 200/200, axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Pages no ejecutado. Siguiente: continuar auditoría de fuentes restantes y exclusiones técnicas documentadas.

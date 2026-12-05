@@ -183,3 +183,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre auditoría lote 15)
 - Parte IV §5.3 y §6.2–6.5 revisados. Se excluyen asignaciones de cables/pines y procedimientos de corte no validados para modelo/arnés/vehículo; M7 conserva validación OEM y métodos no invasivos. Sin cambios productivos.
+
+
+## 2026-12-05 — cierre lote 14 M4
+- QA HTML5, CSS, JS, responsive 136/136, navegación 200/200 y axe finalizados; responsive y navegación PASS, axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Code Review favorable.
+- Backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`; diff dos inserciones, cero eliminaciones. Pages no ejecutado.

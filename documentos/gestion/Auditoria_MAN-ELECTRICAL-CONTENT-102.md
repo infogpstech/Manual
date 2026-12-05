@@ -319,3 +319,10 @@ Se añadió una nota de distribución de componentes en el bloque de tendido del
 - §6.5 Smart Key se considera cubierto conceptualmente por M7 con variación por arquitectura y validación OEM.
 - Resultado: sin cambios productivos; los detalles de conexión/corte quedan sujetos a validación técnica específica y no bloquean contenido independiente.
 - Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE15-PARTEIV.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE15.md`.
+
+
+### Cierre lote 14 — Parte III §2.5 / M4 (2026-12-05)
+- Estado: COMPLETADO para implementación, comparación, Code Review y QA automatizado.
+- Cambio: subtítulo y párrafo de selección de calibre según corriente/especificaciones y aislamiento adecuado; no sustituir por conductor de menor capacidad.
+- Backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`; diff 2 inserciones, 0 eliminaciones.
+- HTML5 154 informativos/0 errores/0 warnings; JS 3/3; CSS 0 errores; responsive 136/136; navegación/teclado 200/200; axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Pages no ejecutado.

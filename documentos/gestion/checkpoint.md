@@ -1972,3 +1972,13 @@
 - No se migran asignaciones de cables blanco/café a pines 85/30 ni procedimientos de corte/prueba por falta de identificación suficiente del equipo, arnés, relé y diagrama OEM; M7 mantiene el criterio de validación documental y métodos no invasivos autorizados.
 - §6.5 Smart Key está cubierto conceptualmente en M7 con validación según arquitectura.
 - Lote 15 cerrado como exclusión técnica documentada; sin cambios productivos ni QA de implementación.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 14 M4 (2026-12-05)
+- Commit funcional: `fc6331279df9ec38c256820d803b45f654e0e8df`; backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
+- Diff: dos líneas añadidas, cero eliminadas. Code Review favorable.
+- QA HTML5 run `47483809354`: 154 informativos, 0 errores/0 warnings; JS 3/3; CSS 0 errores.
+- QA Chromium run `47483809369`: responsive 136/136 PASS, 0 incidencias; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
+- Pages no ejecutado en este commit. Lote 14 COMPLETADO para implementación, comparación, Code Review y QA automatizado.
+- Lote 15 auditó Parte IV §5.3 y §6.2–6.5; exclusiones técnicas registradas, sin cambios productivos.
+- Próximo: continuar cotejo de los bloques fuente restantes y cerrar la migración prioritaria sin introducir conexiones/cortes no validados.

@@ -14,3 +14,11 @@
 
 ## Estado de implementación — lote 14
 Un subtítulo y un párrafo insertados en M4 4.1. No se trasladan calibres 16/22 ni color café sin validación específica. Backup exacto registrado; diff de dos líneas añadidas y cero eliminadas. Code Review y QA pendientes.
+
+
+## Cierre lote 14
+- Implementación M4 4.1 completada. Backup exacto `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`; diff 2 inserciones/0 eliminaciones.
+- Code Review favorable.
+- HTML5 154 informativos/0 errores/0 warnings; JS 3/3; CSS 0 errores.
+- Responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
+- Pages no ejecutado en este commit. Lote 14 COMPLETADO en alcance automatizado.
