@@ -20,3 +20,13 @@
 - Migración textual V.6–V.8: COBERTURA PRESENTE; no se requieren inserciones textuales adicionales.
 - Paridad visual de image25/image26/image27–image30: pendiente de comparación directa.
 - No se declara verificación Beta física/responsive por esta auditoría.
+
+
+## Inspección visual secundaria de referencia (2026-12-05)
+
+- Se inspeccionó `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx`, diapositivas 9 y 10, extrayendo únicamente las imágenes embebidas para revisión. Este PPTX es una presentación derivada; no reemplaza la fuente primaria `Manual Borrador_parte II.docx`.
+- Diapositiva 9: muestra los testigos Check Engine, control de estabilidad, presión de neumáticos, ABS, airbag, batería y presión de aceite; además incluye un diagrama interior del tablero y mandos. M3 enumera esas siete categorías y referencia `m3_testigos_tablero_compacto.webp`, `EPC_CHECK.png` y `m1_inspeccion_de_vehiculo_12.png`.
+- Diapositiva 10: ilustra control remoto, radio/audio, ventanas/seguros, luces, climatización, luz de cabina, testigos del odómetro, cámara de retroceso, claxon, emergencia y limpiaparabrisas. M3 referencia `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png`, cuyos textos alternativos cubren esas familias de funciones.
+- La revisión secundaria respalda la cobertura temática general y no revela una omisión textual obvia. No se declara paridad exacta de image25/image26/image27–image30: falta comparar los binarios originales del DOCX con cada asset publicado, su composición y orden.
+- Precaución: la diapositiva 9 agrupa «Rayo / sistema eléctrico» dentro de su panel de testigos, mientras el texto M3 enumera siete categorías distintas. Resolver cualquier diferencia solo contra el DOCX original; no agregar un octavo testigo a partir de la presentación derivada.
+- Estado: cobertura textual confirmada; contraste visual secundario completado; cotejo visual primario y responsive Beta pendientes. Sin cambios productivos.

@@ -6,3 +6,12 @@
 4. Identificar duplicados visuales por SHA-256: completado; no duplicar image27/29 ni image28/30.
 5. Mantener el HTML sin cambios al no existir omisión textual confirmada: completado.
 6. Cotejar visualmente las figuras fuente con los assets de M3 y revisar composición responsive: pendiente.
+
+
+## Inspección visual secundaria (2026-12-05)
+1. Revisar las diapositivas 9 y 10 de la presentación derivada: completado.
+2. Registrar categorías visuales y compararlas con el texto/alt y referencias de M3: completado a nivel temático.
+3. No usar la presentación derivada para modificar ni declarar equivalencia con los medios del DOCX: completado.
+4. Recuperar image25/image26/image27–image30 directamente del DOCX, verificar sus hashes y compararlos con los assets M3: pendiente.
+5. Revisar el orden de los recursos y su legibilidad/responsive en móvil y escritorio: pendiente.
+6. Mantener los duplicados image27=image29 e image28=image30 sin duplicar archivos publicados.
