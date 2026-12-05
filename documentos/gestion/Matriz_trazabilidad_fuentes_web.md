@@ -114,7 +114,7 @@
 | II.1 | Clasificación/capacidades | Módulo 2 | Implementado en texto; cotejo pendiente | Se detallan localización, alertas/conducción, comunicación/seguridad y telemetría/sensores, condicionadas por modelo y servicio |
 | II.1.1 | Unidades descontinuadas y reemplazo técnico | M2 §2.2 | Implementado en texto | Se define el retiro de suministro para nuevas instalaciones y la obsolescencia de tecnología de comunicación (ejemplo 2G/apagón tecnológico); ante fallas, se conserva reemplazo por modelo vigente y reporte a Central de Monitoreo y superior |
 | II.2.1 | Funcionalidades | Módulo 2 | Parcial / ampliado | Grupos funcionales descritos; cotejar lista restante y límites por modelo/firmware |
-| II.2.2 | Guía de conexión rápida | Módulo 2 | Parcial | Recuperar flujo de verificación, aislamiento de cables no usados y precauciones |
+| II.2.2 | Guía de conexión rápida | M2, bloque GV300 | Implementado en alcance documental seguro | Se indica cotejar el arnés con la infografía lateral antes de energizar, confirmar asignaciones en etiqueta/ficha de la variante exacta y aislar conductores no utilizados; pinouts y valores deben verificarse para modelo/revisión OEM |
 | II.2.3 | Pines de uso común y tablas de GV300 | Módulo 2 y módulo 4 | Parcial / validación | Mantener tablas/figuras y verificar modelo/revisión; pin de pánico pin 13 corregido en M4 |
 | II.2.4–2.5 | GV58LAU y GV75W | Módulo 2 | Parcial / validación | Verificar pinout, versiones, cableado y advertencias contra fichas OEM |
 | III | Herramientas y equipamiento técnico, uso y precaución | Módulo 5 | Parcial | Cotejar herramienta por herramienta, función, uso correcto y precaución |
@@ -1891,3 +1891,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Destino:** M2, panel «Arquitectura de Hardware: Modelos de GPS», bloque «Unidades Descontinuadas».
 - **Implementación:** definición ampliada; el párrafo existente de reemplazo por modelo vigente y reporte a Central de Monitoreo y a un superior se conserva sin cambios.
 - **Revisión:** diff de M2 limitado a un párrafo. No se modifican imágenes, modelos, pines ni instrucciones de conexión.
+
+
+## Reconciliación de fuente — Parte I, II.2.2 / guía de conexión rápida GV300 (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte I.docx`, párrafos 276–279 y 317–319. La fuente pide comparar el arnés de 16 pines con la infografía lateral antes de energizar, y señala que las funciones utilizadas/configuradas dependen del servicio.
+- **Destino:** M2, bloque «Serie GV300» y advertencia de identificación de pines.
+- **Implementación:** se añadió el cotejo previo a energizar, condicionado a la etiqueta y ficha técnica de la variante/revisión exactas. M2 ya indicaba que los pines adicionales no se usan en todas las instalaciones y que los conductores no utilizados deben aislarse individualmente.
+- **Límites:** no se modificaron tablas, colores, pinouts, imágenes ni especificaciones. La confirmación OEM por unidad continúa siendo obligatoria.
