@@ -141,7 +141,7 @@
 | VI.2–2.1 | Verificación de baterías y voltaje en cabina | M3, preinstalación | Implementado con aclaraciones técnicas | Cubre configuraciones serie/paralelo, indicadores de tablero y toma de encendedor; exige confirmar con multímetro/documentación y no usar el brillo del probador para inferir voltaje. No desconectar batería; ejemplo Honda condicionado y sin conducir el vehículo para apagar testigos |
 | VI.3 | Selección del relé adecuado | Módulos 3 y 7 | Parcial / validación | Confirmar bobina/contactos, corriente, polaridad y aplicación |
 | VI.4.1–4.3 | Coaxial, fibra óptica y conductores comunes | Módulos 5 y 7 | Parcial | Precisar identificación sin manipulación ni pruebas no autorizadas |
-| VI.4.4 | Higiene y limpieza durante/después de instalación | Módulo 4/5, fragmentos | Parcial | Incorporar retirada de residuos, cinta y adhesivos ajenos a la instalación |
+| VI.4.4 | Higiene y limpieza durante/después de instalación | M4 §4.4.5 | Implementado en texto | Cubre limpieza durante el trabajo, protección de superficies, orden de herramientas, retiro inmediato de residuos, limpieza final, retiro de adhesivos ajenos a la instalación y verificación de entrega |
 | VII.1.1–1.6 | Técnicas de desmontaje, herramientas, clips, fuerza gradual, conectores y almacenamiento | Módulo 6 y módulo 5 | Parcial | Desarrollar todos los pasos y advertencias OEM |
 
 ### Parte IV — arnés, empalmes, terminales y señales
@@ -1935,3 +1935,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Correcciones técnicas:** M3 explica capacidad Ah en serie/paralelo y prohíbe inferir voltaje por brillo del probador de línea; exige multímetro y documentación del vehículo.
 - **Implementación de seguridad:** se añade advertencia explícita de no desconectar batería durante la instalación. Se indica que ciertos modelos pueden mostrar testigos tras desconexión/reconexión; el caso Honda se limita a algunos vehículos y no se sugiere conducir para apagarlos.
 - **Pendiente:** validación de práctica con vehículo real y responsable autorizado; no se declara ejecutada.
+
+
+## Reconciliación de fuente — Parte III, VI.4.4 / higiene y limpieza (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 136–161.
+- **Destino:** M4 §4.4.5 «Higiene, herramientas y limpieza».
+- **Cobertura estática:** manos/guantes, protectores, organización de herramientas, evitar piezas sobre superficies, no consumir alimentos/bebidas, retiro inmediato de residuos, limpieza final, inspección de tablero/puertas/asientos/alfombras/consola, retiro de cinta/adhesivos ajenos a la instalación y entrega limpia.
+- **Resultado:** la fila VI.4.4 pasa de parcial a implementado en texto. M4 incluye además una verificación final checklist. La aceptación Beta en vehículo real sigue pendiente.
