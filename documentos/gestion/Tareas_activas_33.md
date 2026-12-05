@@ -318,3 +318,9 @@ Fecha: 2026-12-04.
 
 
 - **MAN-UX-CONSOLE-101 — corrección de primer QA:** run 47518416195; navegación 230/230 y axe 28 escaneos/0 violaciones. Responsive terminó con `ReferenceError: consoleErrors is not defined` en el bloque de embeds M7. Se inicializaron los arreglos y se añadió listener con ubicación. Backup `da877eb9152b07b767d2f25d2622b02a53797199`; nuevo blob `2781b985cc6b0502ff0312c9c5774778d3b69d73`. Artefacto visual 243.8 MB no descargado; logs suficientes. QA rerun pendiente.
+
+
+### MAN-UX-CONSOLE-101 — reejecución CI tras corrección M7 (2026-12-05)
+- Run `47519066150`: responsive Chromium SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado SUCCESS (230/230); axe SUCCESS (28 escaneos, 0 violaciones/0 críticas-serias).
+- Se elimina el ReferenceError del bloque especial M7. Artefacto visual (243,878,393 bytes) conservado en Actions, sin descarga local por eficiencia de memoria.
+- Para completar aceptación de trazabilidad, se añade salida compacta de `consoleDiagnostics` al log CI y se repetirá el workflow; la clasificación del evento compute-pressure aún no se declara verificada.

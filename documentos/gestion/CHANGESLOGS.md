@@ -241,3 +241,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — fix de instrumentación M7
 - Corregida la inicialización de los arreglos de errores de consola en la verificación especial de embeds M7. QA completo pendiente de repetición.
+
+
+## 2026-12-05 — reejecución MAN-UX-CONSOLE-101
+- Responsive Chromium 136/136 PASS, 0 incidencias; navegación 230/230; axe 28 escaneos, 0 violaciones. Se corrige el fallo de inicialización del bloque M7.
+- Se añade una salida compacta de diagnósticos de consola al log CI para validar la procedencia sin descargar el artefacto visual de gran tamaño.

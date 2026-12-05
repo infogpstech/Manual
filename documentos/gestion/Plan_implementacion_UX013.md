@@ -146,3 +146,8 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - Se detecta una brecha de observabilidad: `consoleErrors` guarda texto sin origen y el caso especial M5 no escucha eventos console.
 - Run base `47438358708`: 136 ejecuciones, 0 fallos, 0 pageErrors y un mensaje `compute-pressure` en M7/768, aún sin atribución demostrada.
 - Se autoriza ampliar el harness con tipo, texto, URL, línea y columna; mantener visibles todos los errores y no cambiar los criterios de bloqueo. Producción intacta.
+
+
+### MAN-UX-CONSOLE-101 — reejecución CI y observabilidad
+- Run `47519066150`: responsive 136/136 PASS, navegación 230/230 PASS y axe 28 escaneos, 0 violaciones/0 críticas-serias. El ReferenceError de instrumentación M7 queda corregido.
+- El artefacto visual se mantiene en GitHub Actions sin descarga local por su tamaño (243.9 MB). Para confirmar el origen de los errores de consola, se añade salida compacta del inventario JSON al log CI; pendiente reejecutar.

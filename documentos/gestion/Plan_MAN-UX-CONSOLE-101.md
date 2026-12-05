@@ -30,3 +30,9 @@
 - Run 47518416195: navegación 230/230 y axe 28/28 sin violaciones. El responsive recorrió las páginas, pero falló al construir el registro M7 por `ReferenceError: consoleErrors is not defined`.
 - Causa aislada: el bloque especial de embeds M7 incluía `consoleErrors`/`consoleErrorDetails` en el resultado sin inicializarlos ni conectar listener. Se añadió captura idéntica a los demás contextos.
 - Artifact de 243.8 MB no descargado; logs suficientes para identificar el error. Repetir las tres suites en el siguiente commit.
+
+
+## Verificación CI tras el fix M7
+- Run `47519066150`: responsive PASS, 136 ejecuciones/0 incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias.
+- El fallo de instrumentación M7 está resuelto. Se evita descargar el artefacto visual de 243.9 MB para mantener el uso de memoria bajo.
+- Paso de cierre: publicar el resumen compacto de `consoleDiagnostics` en stdout y repetir el workflow para verificar la ubicación/origen sin descargar capturas.

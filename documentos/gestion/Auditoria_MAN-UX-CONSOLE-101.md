@@ -45,3 +45,10 @@ La suite detecta el texto del error, pero no ofrece suficiente trazabilidad para
 - Responsive: el recorrido completó las páginas y verificaciones, pero el script terminó con `ReferenceError: consoleErrors is not defined` al serializar el resultado de los embeds M7. La causa fue que el listener especial M7 usaba arreglos no declarados; no se trata de una incidencia del manual ni de las páginas productivas.
 - Se añade la declaración y el listener `location()` para M7; backup del harness anterior: `da877eb9152b07b767d2f25d2622b02a53797199`; nuevo blob: `2781b985cc6b0502ff0312c9c5774778d3b69d73`.
 - El artifact visual generado fue de 243,781,426 bytes. No se descargó: el log identificó la causa exacta y descargar 243 MB de capturas no aportaba valor proporcional; se conserva el artefacto en GitHub y se repetirá QA tras el fix.
+
+
+## Reejecución tras corrección M7 — run 47519066150
+- Los tres jobs finalizaron en SUCCESS: responsive Chromium, navegación/teclado y axe-core.
+- Responsive: `QA PASS: 136 ejecuciones; 0 incidencias`. Navegación/teclado: 230/230. Axe: 28 escaneos, 0 violaciones y 0 críticas/serias.
+- La referencia a M7 dejó de producir el ReferenceError. El artefacto visual se conserva en Actions (243,878,393 bytes); no se descargó para evitar una transferencia de gran tamaño y presión innecesaria de memoria.
+- La verificación de la procedencia concreta de cada evento queda pendiente de emitir el resumen compacto de `consoleDiagnostics` en el log CI; no se atribuye el aviso compute-pressure a un origen sin esa evidencia.

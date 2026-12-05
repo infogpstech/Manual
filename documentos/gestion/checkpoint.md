@@ -240,4 +240,5 @@
 - Run 47518416195: navegación 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias. Responsive terminó con ReferenceError en M7 porque consoleErrors/consoleErrorDetails no estaban declarados en el bloque especial de embeds.
 - Corregido: arreglos declarados y listener `location()` conectado para M7. Backup `scripts/qa/visual-manual.cjs`: da877eb9152b07b767d2f25d2622b02a53797199. Blob corregido: 2781b985cc6b0502ff0312c9c5774778d3b69d73.
 - Artifact visual de 243,781,426 bytes no descargado; logs identificaron la causa. Se evita cargar un ZIP de 243 MB en el contexto.
-- Próximo: repetir workflow visual; inspeccionar logs y reporte JSON/Markdown, confirmando que todas las entradas de consola tengan detalle y ubicación cuando Chromium la suministre.
+- Run 47519066150 SUCCESS: responsive 136 ejecuciones/0 incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias. Corregido ReferenceError de M7. Artifact visual 243,878,393 bytes conservado en Actions y no descargado para proteger memoria.
+- Paso siguiente: añadir resumen compacto consoleDiagnostics al stdout CI y repetir workflow para verificar procedencia/origen; no atribuir compute-pressure sin esa evidencia.
