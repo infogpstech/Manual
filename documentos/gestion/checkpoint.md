@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `ed91533cd2dcc6b83017cf1239074d6b448f9785`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. Lote 17 M4 §4.5 micrófono implementado; Beta M11 mantiene aceptación manual pendiente.
+- Último HEAD verificado: `e8e5e15de9d8fd07cfe538b6a4f6c79411fac5d5`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. Lote 17 M4 §4.5 micrófono implementado; Beta M11 mantiene aceptación manual pendiente.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; las integraciones selectivas posteriores añaden medios y aclaraciones sin publicar procedimientos universales dependientes de modelo.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -534,3 +534,5 @@
 - La revisión estática de M7 confirma los tres archivos y pies/alt. Beta visual en navegador móvil/escritorio sigue pendiente.
 - Auditoría Partes V–VI: los pasos fuente de corte de bomba, Push Start, señal positiva/negativa, relé y CDI no se publican como instrucciones generales por depender de modelo y arquitectura. Se conserva el flujo seguro de identificación documental y se incorporan ejemplos específicos sin universalizar.
 - Próximo: cotejar contenido restante no condicionado por modelo de Partes II–VI y corregir brechas reales en módulos, priorizando herramientas, recepción, preinstalación, instalación y pruebas. Mantener la validación visual focalizada; no esperar CI para implementar.
+
+- Actualización de trazabilidad M7 (lote 18): auditoría y matriz de imágenes de Parte V reconciliadas con los binarios publicados; image15/image16/image31 integradas, image17 retenida y image5/image6 excluidas por marcas de agua. La explicación de lectura de las tablas se encuentra en M7 §7.5. Beta visual pendiente.
