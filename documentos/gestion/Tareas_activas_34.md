@@ -424,3 +424,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Adaptación:** se evita indicar un número fijo de pulsaciones Smart Key; la secuencia varía por modelo y se remite a la guía del fabricante.
 - **Resultado:** matriz y Beta actualizadas. No se modificó producción en esta reconciliación.
 - **Pendiente:** cotejo de los demás apartados V.4–V.8 y prueba supervisada en modelos autorizados.
+
+
+## MAN-CONTENT-PARITY-PART-III-001-BATERIA — advertencia de no desconectar batería (2026-12-05)
+- **Estado:** IMPLEMENTADO; Code Review focalizado favorable.
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 50–62; `Normas_repositorio.md`, regla «Desconexión de batería».
+- **Hallazgo:** M3 cubría voltaje 12/24 V, serie/paralelo y comprobaciones en cabina, pero omitía la advertencia explícita de no desconectar la batería.
+- **Implementación:** se incorpora la advertencia antes de las verificaciones de batería. Se aclara el riesgo condicional de testigos tras desconexión/reconexión y el caso de algunos vehículos Honda; no se sugiere que el técnico conduzca para apagarlos y se remite a escalamiento autorizado.
+- **Respaldo:** `documentos/gestion/respaldo/2026-12-05_MAN-CONTENT-PARITY-PART-III-001-BATERIA/modulos__modulo3.html`; blob previo `4fe6cf8156f6a67cc529b0040e91022e11f10d77`.
+- **Auditoría:** `Auditoria_MAN-CONTENT-PARITY-PART-III-001-BATERIA.md`; **Plan:** `Plan_MAN-CONTENT-PARITY-PART-III-001-BATERIA.md`.
+- **Code Review:** favorable; una advertencia añadida en el bloque de voltaje; sin cambios en mediciones, imágenes ni otros módulos.
+- **Pendiente:** práctica Beta con vehículo real bajo autorización; no se ha ejecutado.
