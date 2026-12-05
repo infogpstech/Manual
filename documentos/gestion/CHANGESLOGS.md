@@ -380,3 +380,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-012 implementación de matriz
 - `scripts/qa/visual-manual.cjs` actualizado a ocho anchos productivos 320/360/390/430/768/850/1024/1440; checks desktop ahora verifican 1440. Total esperado 148 ejecuciones; QA pendiente.
+
+
+## 2026-12-05 — cierre MAN-UX-012 matriz responsive
+- Harness M1–M12 actualizado a 320/360/390/430/768/850/1024/1440; run 47527518399 SUCCESS: 149 ejecuciones, 0 incidencias. Navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
+- Artifact visual de 251,658,240 bytes no descargado; logs y resumen revisados. Beta físico/orientación/zoom/lector de pantalla pendiente.

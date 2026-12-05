@@ -61,3 +61,9 @@ Blob exacto previo no versionado: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 - La matriz productiva se actualizó a 8 anchos (320/360/390/430/768/850/1024/1440); el total esperado pasa a 148 ejecuciones.
 - Se conservan los viewports de mockups y presentaciones; checks de hints de escritorio actualizados a 1440.
 - QA pendiente.
+
+
+## Cierre de matriz MAN-UX-012 — 2026-12-05
+- Matriz productiva final: 320/360/390/430/768/850/1024/1440 px.
+- Run `47527518399`: responsive 149/149 PASS, 0 incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
+- Artifact visual 251,658,240 bytes no descargado por eficiencia; logs revisados.

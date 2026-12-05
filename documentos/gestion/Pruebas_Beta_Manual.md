@@ -12,7 +12,8 @@
 - [ ] MAN-UX-011: confirmar que «Manual de capacitación» queda en una línea y «Técnica» en segunda, centradas, sin recorte ni overflow a 360/390 px.
 - [ ] Portada y navegación en tablet (768 px).
 - [ ] MAN-UX-010/011: confirmar las dos líneas centradas del título y la presentación compacta de la portada a 768/1366 px.
-- [ ] M1–M12 en escritorio (1366 px).
+- [ ] M1–M12 en escritorio (1440 px).
+- [ ] M1–M12: comprobar en 320, 360, 390, 430, 768, 850, 1024 y 1440 px; repetir orientación vertical/horizontal y zoom en dispositivos físicos.
 - [ ] Comprobar que no exista desplazamiento horizontal inesperado.
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
 - [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.
@@ -155,3 +156,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 | GitHub Pages build/deploy | SUCCESS — run 47526513015 |
 
 Capturas finales: artifact `qa-navigation-manual-207.zip`, ID `15935029682` (`index-360.png`, `index-768.png`, `index-1366.png`). La inspección física en dispositivos reales y lector de pantalla sigue pendiente; CI no se considera sustituto de Beta.
+
+
+## QA automatizada — matriz responsive de ocho anchos (2026-12-05, commit `da77eec631fd5f0bf815149af7db545bbef58a6f`)
+| Verificación | Resultado |
+|---|---|
+| Responsive Chromium M1–M12 y M5 | PASS — 149 ejecuciones, 0 incidencias; run 47527518399 |
+| Navegación/teclado | PASS — 230/230; run 47527518399 |
+| axe-core | 28 escaneos, 0 violaciones/0 críticas-serias; REVIEW por incomplete |
+
+La prueba física, orientación horizontal/vertical, zoom y lector de pantalla siguen pendientes; CI no sustituye Beta.

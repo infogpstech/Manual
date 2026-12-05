@@ -1411,8 +1411,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ### MAN-UX-RESP-098 — harness ampliado
-- **Estado:** QA Chromium PASS (136 ejecuciones, 0 incidencias) en run `47523880703`; el siguiente ajuste alinea los anchos productivos con la matriz de ocho tamaños de MAN-UX-012. El artifact visual `qa-visual-manual-203` pesa 244,981,018 bytes y no se descargó para evitar una transferencia desproporcionada; se revisaron logs y resumen. Revisión individual del artifact queda diferida, sin reejecutar la suite.
-- M5 y M1–M12 ahora prueban 320, 375, 390, 768, 851, 1280 y 1366 px. Mockups y presentaciones conservan sus anchos previos.
+- **Estado:** QA Chromium PASS (136 ejecuciones, 0 incidencias) en run `47523880703`; el siguiente ajuste alinea los anchos productivos con la matriz de ocho tamaños de MAN-UX-012. El artifact visual `qa-visual-manual` del run 47527518399 pesa 251,658,240 bytes y no se descargó para evitar una transferencia desproporcionada; se revisaron logs y resumen. Revisión individual del artifact queda diferida, sin reejecutar la suite.
+- M5 y M1–M12 ahora prueban 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Mockups y presentaciones conservan sus anchos previos.
 - Reporte actualizado a 136 ejecuciones (40 mockups + 7 M5 + 84 páginas productivas + 4 presentaciones + 1 embeds). HTML5 run `47523880589` SUCCESS; responsive 136/136, navegación 230/230 y axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
 - Respaldo exacto: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 

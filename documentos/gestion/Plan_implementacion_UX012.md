@@ -43,3 +43,10 @@ En assets/js/navigation.js, evitar sustituir textContent del botón de portada: 
 - Matriz productiva actualizada a los ocho anchos requeridos: 320/360/390/430/768/850/1024/1440.
 - Checks desktop de hints actualizados de 1366 a 1440; sin cambios a mockups/presentaciones/embeds ni a asserts.
 - Total esperado: 148; QA pendiente.
+
+
+## Cierre MAN-UX-012 — 2026-12-05
+- Matriz aplicada: 320/360/390/430/768/850/1024/1440 px.
+- Run responsive `47527518399`: 149 ejecuciones, 0 incidencias; navegación 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete).
+- El artifact visual (251,658,240 bytes) no se descargó; logs y resumen revisados. No se repite la suite.
+- **Estado:** automatización completada. Beta físico, orientación/zoom y lector de pantalla permanecen pendientes.

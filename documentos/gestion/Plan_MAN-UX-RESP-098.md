@@ -41,3 +41,9 @@
 ## Implementación de matriz de ocho anchos
 - PRODUCTION_WIDTHS actualizado; total esperado 148 ejecuciones. No se modifica el número de mockups, presentaciones ni embeds.
 - Ejecutar una vez el workflow responsive y registrar el resultado.
+
+
+## Resultado final de la matriz
+- Ocho anchos productivos: 320/360/390/430/768/850/1024/1440.
+- Run 47527518399: 149/149 PASS, 0 incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
+- Artifact 251,658,240 bytes no descargado; resumen/logs revisados.

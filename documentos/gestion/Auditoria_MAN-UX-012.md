@@ -36,3 +36,12 @@ Auditoría completada; implementación pendiente.
 - Los dos checks de visibilidad de hints de scroll que antes trataban 1366 como escritorio ahora verifican 1440.
 - `VIEWPORTS` de mockups, presentaciones y embeds permanecen sin cambios.
 - Comparación contra backup: solo cambia la lista y dos comparaciones de ancho desktop. QA 148 ejecuciones pendiente.
+
+
+## Cierre QA — 2026-12-05
+- `PRODUCTION_WIDTHS`: `[320,360,390,430,768,850,1024,1440]`.
+- Run `47527518399` SUCCESS: **149 ejecuciones, 0 incidencias**.
+- Navegación/teclado: 230/230 PASS.
+- axe-core: 28 escaneos, 0 violaciones y 0 críticos/serios; REVIEW por incomplete, no certificación WCAG global.
+- Artifact visual de 251,658,240 bytes no descargado; logs y resumen revisados. La revisión física/orientación/zoom/lector de pantalla queda en Beta.
+- **Estado:** COMPLETADA en alcance automatizado.

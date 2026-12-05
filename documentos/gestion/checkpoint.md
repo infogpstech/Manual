@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `4ff2913d889250c56802da7136e863bfcb94c708`; inicia ajuste de matriz responsive MAN-UX-012 para cubrir los ocho anchos requeridos. `main` sin cambios.
+- Último HEAD verificado: `da77eec631fd5f0bf815149af7db545bbef58a6f`; matriz responsive de MAN-UX-012 completada a ocho anchos (149/149 PASS). `main` permanece sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
