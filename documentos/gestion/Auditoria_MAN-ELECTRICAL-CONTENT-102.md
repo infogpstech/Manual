@@ -196,3 +196,14 @@
 - M9 cubre restricciones de vehículos 6.5.6; M4 terminales/empalmes 6.6; M7 positivo constante 6.7; M2 antena/micrófono 6.10; M7 apertura 6.9.
 - Omisión confirmada en 6.8: la entrada IGN del GPS debe ser independiente del circuito usado para el bloqueo y no interrumpirse al activar la función.
 - No se copiará la cifra fija de fusible 10 A sin verificar equipo, conductor y protección. Próximo: backup M7 y aclaración 7.2.1/7.2.3.
+
+ 
+## Lote 9 — auditoría Parte VI 6.7–6.8, M7 (2026-12-05)
+- **Archivo:** `modulos/modulo7.html`.
+- **7.2.1, líneas 199–202:** describe alimentación positiva constante y exclusión de líneas temporizadas, pero no especifica que la protección se seleccione según la especificación del GPS y la capacidad del conductor. La fuente incluye una cifra fija de 10 A o superior; no se traslada como regla universal porque no se valida para todos los equipos ni calibres.
+- **7.2.3, líneas 323–361:** define BAT+, ACC, IGN y START y exige confirmación documental/no invasiva. Falta explicitar que la entrada IGN del GPS debe ser independiente del tramo de circuito que el bloqueo interrumpe, para que la activación del bloqueo no suprima esa referencia.
+- **Dependencias:** alimentación del dispositivo, entrada de detección IGN, salida de bloqueo y arquitectura del vehículo; deben contrastarse con manual del GPS y diagrama OEM de marca/modelo/año/configuración.
+- **Impacto:** sin la aclaración, puede confundirse la señal IGN de detección del GPS con el circuito que se interrumpe al inmovilizar; una selección inadecuada de fusible puede no proteger correctamente el equipo o conductor.
+- **Decisión:** dos inserciones aclaratorias en M7 7.2.1 y 7.2.3. No se modifican procedimientos, pines, colores, polaridades ni valores universales; no se recomienda desconectar batería.
+- **Backup exacto previo a edición:** blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`, coincidente con SHA del M7 en HEAD `386088ef9329784d29f9c4c5e2d835aef22c6bcd`.
+- **Estado:** auditoría completada; implementación y verificación pendientes.

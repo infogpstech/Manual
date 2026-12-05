@@ -185,3 +185,13 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Omisión real: entrada IGN del GPS independiente del circuito de bloqueo y sin interrupción al activar el bloqueo.
 - La cifra fija 10 A de la fuente no se adopta sin validar GPS, calibre y protección.
 - Cambio previsto: M7 7.2.1 y 7.2.3; backup exacto y QA completo.
+
+ 
+## Lote 9 — Parte VI 6.7–6.8, M7 (2026-12-05)
+1. Auditar M7 7.2.1 y 7.2.3 contra Parte VI y las condiciones normativas del repositorio.
+2. Crear y verificar backup exacto del HTML de M7 antes de modificarlo.
+3. Añadir en 7.2.1 que el fusible de alimentación se dimensiona según especificación del GPS y capacidad del conductor; no universalizar el valor 10 A de la fuente.
+4. Añadir en 7.2.3 que la entrada IGN del GPS debe ser independiente del tramo que interrumpe el bloqueo y conservar la referencia requerida cuando se activa la función.
+5. No alterar los procedimientos vigentes, no asignar pines/colores ni introducir cortes exploratorios; no recomendar desconectar la batería.
+6. Comparar HTML con backup, ejecutar Code Review, validación HTML/CSS/JS, responsive, navegación/teclado, axe y Pages. Actualizar tarea, auditoría, changelog y checkpoint en el mismo commit documental/funcional.
+**Aceptación:** diff limitado a los dos bloques, backup exacto, Code Review favorable y QA documentado. No cerrar el lote si quedan pruebas fallidas o pendientes sin explicar.

@@ -1818,3 +1818,11 @@
 - Omisión confirmada 6.8: la entrada IGN del GPS debe ser independiente del circuito de bloqueo y no interrumpirse cuando se active.
 - La cifra de fusible 10 A o superior no se copiará sin validar equipo y conductor.
 - Próximo paso: backup M7 y aclaración 7.2.1/7.2.3.
+
+ 
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 9 M7 (2026-12-05)
+- HEAD de inicio: `386088ef9329784d29f9c4c5e2d835aef22c6bcd`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Auditoría M7: 7.2.1 (líneas 199–202) carecía de criterio explícito para dimensionar fusible según GPS/conductor; 7.2.3 (323–361) no separaba la entrada IGN del GPS del circuito interrumpido por el bloqueo.
+- Backup exacto M7 creado antes de editar: blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`, coincide con SHA de M7 en HEAD de inicio.
+- Cambios acotados: 7.2.1 especifica fusible según fabricante/equipo y capacidad del conductor, sin valor universal; 7.2.3 separa la referencia IGN del GPS del tramo interrumpido y evita que el bloqueo suprima esa señal.
+- **Estado:** cambios preparados; comparación post-edición, Code Review y QA pendientes. No cerrar lote hasta resultados.

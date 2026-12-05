@@ -137,3 +137,11 @@ Fecha: 2026-12-04.
 - 6.8: M7 cubre ACC/IGN/START, pero falta aclarar que la entrada IGN del GPS debe ser independiente del circuito interrumpido por el bloqueo y no desaparecer al activarlo.
 - 6.9: apertura actualizada en lote 8; 6.10: antena y micrófono cubiertos por M2 2.3.2/2.3.3.
 - Próximo cambio: añadir en M7 7.2.1 dimensionamiento de protección según fabricante y en 7.2.3 independencia de la entrada IGN.
+
+ 
+### Lote 9 — implementación M7, Parte VI 6.7–6.8 (2026-12-05)
+- **Auditoría:** M7 7.2.1 localiza alimentación positiva constante, pero no expresa el criterio de dimensionamiento del fusible según especificación del GPS y capacidad del conductor. M7 7.2.3 define IGN del vehículo, pero no separa expresamente la entrada IGN del GPS del tramo que se interrumpe mediante el bloqueo.
+- **Requisito:** proteger la alimentación según fabricante/equipo y conductor, sin universalizar 10 A; dejar claro que la referencia IGN del GPS debe ser independiente del circuito de bloqueo y no perderse por la activación de este.
+- **Alcance:** solo M7 7.2.1 y 7.2.3; conservar pasos y restricciones existentes. Sin asignar pines, colores, amperajes universales ni procedimientos de corte.
+- **Respaldo exacto previo M7:** blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`.
+- **Estado:** implementación preparada; comparación, Code Review y QA pendientes.

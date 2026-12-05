@@ -6173,3 +6173,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Lote 8: HTML5 0 errores/0 warnings, CSS 0 errores, responsive 136/136 PASS, navegación/teclado PASS, axe 0 violaciones/0 críticos-serios; incomplete M2/M7 y otros módulos.
 - Se confirma la omisión de que la entrada IGN del GPS debe ser independiente del circuito de bloqueo.
 - La fuente fija 10 A o superior no se adopta sin validar especificación del equipo y calibre. Se prepara actualización M7 7.2.1/7.2.3 con backup previo.
+
+ 
+### MAN-ELECTRICAL-CONTENT-102 — lote 9, auditoría e implementación M7 (2026-12-05)
+- Auditoría de M7 7.2.1/7.2.3: faltaba criterio de protección de alimentación dimensionada por fabricante y conductor, y separar la entrada IGN del GPS del circuito que se interrumpe por el bloqueo.
+- Se añade únicamente esa aclaración en los dos apartados. No se adopta un fusible fijo de 10 A ni se modifican procedimientos/pines/colores.
+- Backup exacto M7 previo: `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`. Verificación y QA pendientes.

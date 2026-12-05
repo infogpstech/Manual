@@ -2540,3 +2540,10 @@
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 9 Parte VI)
 - M9/M4/M2 cubren restricciones, terminales/empalmes y periféricos; M7 cubre parcialmente alimentación e ignición.
 - Falta explicitar que la entrada IGN del GPS sea independiente del circuito de bloqueo. La cifra 10 A de la fuente no se adopta sin validación de equipo y conductor.
+
+ 
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (lote 9: aclaraciones M7 Parte VI 6.7–6.8)
+- `modulos/modulo7.html` 7.2.1: se añade criterio de selección del fusible según especificación del GPS y capacidad del conductor, sin asumir 10 A universal.
+- M7 7.2.3: se aclara que la entrada IGN del GPS debe ser independiente del tramo interrumpido por el bloqueo y conservar la referencia requerida al activar la función.
+- Backup exacto previo: blob M7 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`. Sin cambios en procedimientos, pines o colores.
+- QA y Code Review pendientes.
