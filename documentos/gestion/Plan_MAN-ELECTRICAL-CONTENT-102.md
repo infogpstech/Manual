@@ -299,3 +299,11 @@ Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M
 - Implementación puntual en M4 §4.4.2: verificación de indicadores del GPS conforme al modelo y servicio; no asumir secuencia universal.
 - Requisitos de fotografías Tracklink/ControlCar quedan pendientes de confirmar con formularios y proceso operativo vigente.
 - Revisión proporcional: inspección estática del cambio; no repetir suites completas para esta inserción textual.
+
+
+## Cierre general — 2026-12-05
+- Fases de cotejo y migración general de las Partes I–VII completadas mediante lotes 1–16.
+- Se integraron las omisiones generales verificadas; los contenidos ya cubiertos se conservaron sin duplicar. Las figuras y procedimientos dependientes de modelo/variante sin validación OEM o licencia permanecen excluidos y documentados.
+- M4 §4.4.2 y §4.4.7 cierran las brechas de puesta en marcha e imágenes de evidencia por servicio, con protección de datos sensibles en repositorio público.
+- HTML5 final de la adenda: run 47522222484 SUCCESS; 154 info, 0 errores, 0 warnings; CSS 0 errores.
+- Estado: COMPLETADO para migración documental general segura. Validación OEM de medios retenidos y pruebas Beta físicas/lector de pantalla continúan como seguimientos independientes.

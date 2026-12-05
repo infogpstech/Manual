@@ -257,3 +257,5 @@
 - Integridad del árbol: el commit intermedio `429b5b6` se creó con una base de árbol incorrecta y generó una instantánea incompleta. Se restauró inmediatamente con `53c1195`, usando el árbol completo de su padre. La comparación entre `7dc4b80` y `53c1195` confirma únicamente seis archivos modificados; todos los demás archivos del repositorio están presentes. La rama `main` no fue modificada.
 
 - MAN-SOURCE-EXTRACT-IDEMPOTENCE-004: run 47522222504 extrajo texto/medios con 0 errores (645 registros), pero el paso ST-907 falló por buscar una figura antigua de M11. Se corrigió el integrador para conservar la figura vigente y se extendió `[parity-only]` a ST-907/Dashcam/motocicletas. Validación de extracción pendiente; no hubo commit automático ni cambios productivos por ese fallo.
+
+- MAN-ELECTRICAL-CONTENT-102: cierre global para migración documental general segura. Partes I–IV (lotes 1–15) y V–VII (lote 16 + adenda fotográfica) completados. HTML5 run 47522222484 SUCCESS (154 info, 0 errores/0 warnings; CSS 0). OEM/licencias de medios y Beta física/lector de pantalla permanecen independientes.

@@ -276,3 +276,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-SOURCE-EXTRACT-IDEMPOTENCE-004
 - Se corrige el integrador ST-907 para reconocer la figura de arnés vigente en M11 y se hace consistente el modo `[parity-only]` para omitir también los integradores ST-907, Dashcam y motocicletas.
 - El fallo anterior ocurrió después de extraer/inventariar fuentes sin errores y antes de cualquier commit automático; no se modificó producción.
+
+
+## 2026-12-05 — cierre MAN-ELECTRICAL-CONTENT-102
+- Se cierra el cotejo y migración documental general segura de Partes I–VII (lotes 1–16). Contenido general integrado sin duplicar bloques existentes; exclusiones OEM, licencias y evidencia sensible documentadas.
+- Último cambio M4 §4.4.7 validado con HTML5: 154 info, 0 errores, 0 warnings; CSS 0 errores. Beta física/lector de pantalla y validaciones OEM quedan separadas.

@@ -61,15 +61,15 @@ Fecha: 2026-12-04.
 
 ## MAN-ELECTRICAL-CONTENT-102 — migración prioritaria de electrónica vehicular y procedimientos
 - **Fase:** migración documental prioritaria, antes de la auditoría editorial final.
-- **Estado:** EN EJECUCIÓN; lote 1 de fundamentos conceptuales de M1 COMPLETADO tras QA y Code Review. Migración documental integral sigue abierta.
+- **Estado:** COMPLETADA para el cotejo y migración documental general segura de las Partes I–VII (lotes 1–16, 2026-12-05). Las exclusiones OEM, licencias de medios y pruebas Beta físicas/lector de pantalla se mantienen como seguimientos independientes.
 - **Requisitos iniciales:** ampliar fundamentos de corriente continua, voltajes habituales, batería, fusileras, fusibles, relés, alimentación, masa, ignición y componentes relevantes; explicar función y ubicación habitual. Migrar contenido faltante de PDF/DOCX, especialmente identificación de líneas y tipos de corte documentados.
 - **Requisitos derivados:** cotejo por párrafo/figura; no duplicar contenido; preservar diagramas y orden de fuente; no universalizar colores/pines/ubicaciones; mantener procedimientos vigentes y recomendación de no desconectar batería; respetar compatibilidad y validación OEM.
-- **Auditoría:** Parte I incluye fundamentos eléctricos y lista procedimientos de apagado; M4 cubre parcialmente 12/24 V, batería y relé; M5 cubre multímetro; M7 cubre relé de corte de ignición y advertencias de compatibilidad. Paridad total aún no demostrada.
+- **Cobertura final:** Partes I–IV revisadas por lotes 1–15; Partes V–VII reconciliadas en lote 16 contra M2–M9. La paridad se resolvió por contenido aplicable, cobertura existente, paráfrasis válida o exclusión técnica justificada; los candidatos automáticos no se trataron como omisiones sin cotejo.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102.md`.
 - **Orden de ejecución:** fundamentos eléctricos → procedimientos faltantes y diagramas → disposición responsive de imágenes → acordeón automático → mockups editoriales M1–M12 → auditoría integral final.
 - **Lotes completados:** M1 fundamentos; M8 diagnóstico de consumo/carga; M4 función de apertura GV300; M7 criterios de corte de bomba/ignición/motocicletas; M12 deduplicación. Todos con QA y Code Review documentados.
-- **Lote 6 en ejecución:** M7 ampliado con guía de localización documental de fusibles/relés de bomba e ignición, señales de BCM y cierre centralizado. QA pendiente.
-- **Pendientes prioritarios:** auditar e integrar con criterio las imágenes de Parte V (fusileras, BCM, relé IG1 y arneses); continuar paridad textual/visual del resto de DOCX/PDF y completar procedimientos específicos que falten.
+- **Lotes 1–16:** completados en el alcance documental seguro; medios de Parte V y VII revisados y las exclusiones OEM/licencias registradas.
+- **Seguimientos independientes:** validación OEM de diagramas/figuras retenidas, comprobación de derechos/procedencia de medios y Beta física/lector de pantalla. No reabrir los lotes cerrados sin nueva evidencia.
 
  
 ### Cierre de lote 6 M7 — localización documental (2026-12-05)
@@ -361,3 +361,9 @@ Fecha: 2026-12-04.
 - **Corrección:** el integrador reconoce y conserva la figura de arnés actual `imagen st907_referencia_arnes2.png`; el workflow aplica el modo `[parity-only]` a ST-907, Dashcam y motocicletas para que una extracción de paridad no modifique módulos.
 - **Auditoría:** `Auditoria_MAN-SOURCE-EXTRACT-IDEMPOTENCE-004.md`; **Plan:** `Plan_MAN-SOURCE-EXTRACT-IDEMPOTENCE-004.md`.
 - **Estado:** implementación aplicada; validación de extracción pendiente.
+
+
+### Cierre global MAN-ELECTRICAL-CONTENT-102 — 2026-12-05
+- Partes I–IV: lotes 1–15 completados. Partes V–VII: lote 16 completado y adenda fotográfica implementada en M4 §4.4.7.
+- Última validación puntual: HTML5 run 47522222484 SUCCESS, 154 informativos, 0 errores/0 warnings; CSS 0 errores.
+- La migración general segura queda COMPLETADA. Los pinouts/cortes/diagramas específicos sin validación OEM, medios sin licencia/procedencia confirmada y pruebas Beta físicas/lector de pantalla quedan como seguimientos separados.
