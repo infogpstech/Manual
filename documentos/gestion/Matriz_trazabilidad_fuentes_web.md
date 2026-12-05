@@ -117,7 +117,7 @@
 | II.2.2 | Guía de conexión rápida | M2, bloque GV300 | Implementado en alcance documental seguro | Se indica cotejar el arnés con la infografía lateral antes de energizar, confirmar asignaciones en etiqueta/ficha de la variante exacta y aislar conductores no utilizados; pinouts y valores deben verificarse para modelo/revisión OEM |
 | II.2.3 | Pines de uso común y tablas de GV300 | Módulo 2 y módulo 4 | Parcial / validación | Mantener tablas/figuras y verificar modelo/revisión; pin de pánico pin 13 corregido en M4 |
 | II.2.4–2.5 | GV58LAU y GV75W | Módulo 2 | Parcial / validación | Verificar pinout, versiones, cableado y advertencias contra fichas OEM |
-| III | Herramientas y equipamiento técnico, uso y precaución | Módulo 5 | Parcial | Cotejar herramienta por herramienta, función, uso correcto y precaución |
+| III | Herramientas y equipamiento técnico, uso y precaución | M5 §§Multímetro digital y Probador de línea | Implementado en el alcance textual de la fuente, con correcciones de seguridad | La fuente enumera multímetro digital y probador de línea; M5 cubre función, uso y precauciones. Se corrige la instrucción imprecisa de medición de corriente/resistencia: continuidad/resistencia con circuito desenergizado y corriente en serie; pruebas físicas Beta pendientes |
 
 ### Parte II — protocolo, formularios y recepción (continuación editorial del material fuente)
 
@@ -1899,3 +1899,12 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Destino:** M2, bloque «Serie GV300» y advertencia de identificación de pines.
 - **Implementación:** se añadió el cotejo previo a energizar, condicionado a la etiqueta y ficha técnica de la variante/revisión exactas. M2 ya indicaba que los pines adicionales no se usan en todas las instalaciones y que los conductores no utilizados deben aislarse individualmente.
 - **Límites:** no se modificaron tablas, colores, pinouts, imágenes ni especificaciones. La confirmación OEM por unidad continúa siendo obligatoria.
+
+
+## Reconciliación de fuente — Parte I, III / herramientas y equipamiento técnico (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte I.docx`, párrafos 419–476. La sección enumera dos herramientas: multímetro digital y probador de línea, con función, uso correcto y precauciones.
+- **Destino:** M5, apartados «Multímetro digital» y «Probador de línea».
+- **Cobertura verificada:** M5 describe voltaje, resistencia/continuidad y corriente; bornes, fusible, límites, medición en serie, restricciones para corriente elevada y restitución de la punta roja. El probador de línea incluye tipos, limitaciones, confirmación con multímetro y advertencias sobre circuitos electrónicos/multiplexados.
+- **Diferencia técnica controlada:** la fuente agrupa de forma imprecisa resistencia y corriente como mediciones no permitidas en circuitos energizados. M5 distingue correctamente resistencia/continuidad en circuito desenergizado de medición de corriente en serie. No se replica la indicación contradictoria.
+- **Pendiente:** práctica supervisada con multímetro/probador real; no se declara aceptación física.
