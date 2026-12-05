@@ -710,3 +710,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — inicio Parte II V.5 / procedimiento de encendido
 - Se registra auditoría/plan para cotejar siete figuras originales (image18–image24) con M3 §3.1.6.
 - Se añade extracción selectiva con validación estricta de bytes/SHA-256 y artifact dedicado. Sin cambios productivos.
+
+
+## 2026-12-05 — reversión de instrumentación V.5
+- El workflow modificado falló antes de crear jobs; no hay artifact V.5 disponible.
+- Se restaura `.github/workflows/extraccion-fuentes.yml` al blob conocido como válido `a1f2f882bcf9099e5faa67d750a9edc2c26be015`.
+- Auditoría/plan V.5 permanecen abiertos; no hay cambios productivos.

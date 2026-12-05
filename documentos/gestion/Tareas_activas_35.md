@@ -84,3 +84,8 @@ Base protegida: `main` (NO MODIFICAR).
 - Alcance: verificar secuencia mecánica/Smart Key, testigos y registro posterior; revisar procedencia y marcas de agua. No universalizar procedimientos Smart Key ni requisitos de embrague.
 - Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`; Plan: `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`.
 - Siguiente: validar CI, descargar artifact selectivo y cotejar cada figura antes de cualquier cambio productivo.
+
+
+### Incidencia de instrumentación V.5 (2026-12-05)
+- Los runs `47571712792` y `47571842258` fallaron antes de crear jobs; no existe artifact V.5. Se retira el bloque de workflow añadido y se restaura la versión anterior válida.
+- No se han validado ni descargado las siete figuras. Mantener tarea abierta y rediseñar la extracción.

@@ -387,3 +387,9 @@
 - Próxima tarea editorial: cotejar Parte II V.5 / M3 §3.1.6, procedimiento de encendido. Fuente image18–image24; siete archivos, dos vectoriales WMF/EMF.
 - Se crea auditoría/plan y se instrumenta extracción selectiva con validación de SHA-256/tamaño por archivo. Activar con commit `[parity-only]`; integradores productivos quedan omitidos.
 - No se modifica producción hasta inspección y cotejo.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V5 — fallo de validación del workflow (2026-12-05)
+- Las ejecuciones `47571712792` y `47571842258` terminaron FAILURE sin jobs/artifacts; no se generó extracción selectiva. El fallo ocurrió antes de iniciar el job.
+- Se restaura `.github/workflows/extraccion-fuentes.yml` a la versión conocida como válida, blob `a1f2f882bcf9099e5faa67d750a9edc2c26be015`. No se modifica contenido productivo.
+- V.5 permanece abierta. Próximo: rediseñar instrumentación y validar el workflow antes de reintentar. `main` permanece intacta.
