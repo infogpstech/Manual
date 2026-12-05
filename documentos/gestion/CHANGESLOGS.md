@@ -622,3 +622,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación M5 / identificación de conductores
 - Se actualiza la matriz para reflejar la cobertura existente de coaxial, fibra óptica y conductores comunes en M5, con advertencias para líneas sensibles, sensores trenzados y SRS/airbag.
 - Se mantiene pendiente la inspección visual de la figura y la práctica supervisada; no se declara aceptación física.
+
+
+## 2026-12-05 — reconciliación M6 / desmontaje de paneles
+- Se actualiza la matriz para reflejar la cobertura de herramientas plásticas, fijaciones ocultas, fuerza gradual, desconexión segura de periféricos, almacenamiento y reporte de daños en M6 §§6.1–6.5.
+- No se incorpora la sugerencia de lubricante en aerosol de la fuente sin validación de compatibilidad. Prueba práctica y revisión visual siguen pendientes.
