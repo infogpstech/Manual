@@ -165,3 +165,8 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - Se revisó el único candidato marcado `POSIBLE_OMISION` en `word_html_parity.tsv`: la tabla 4 de Parte I registra «Rojo | Positivo 8–32 Voltios» dentro del apartado GV58LAU. M2 ya incluía el conductor rojo como positivo, pero omitía el rango en texto.
 - Se integró el rango en M2 con verificación de etiqueta/ficha técnica de la revisión exacta. La fuente presenta una inconsistencia editorial: el párrafo que introduce la tabla escribe «GV50Lau», aunque el encabezado/contexto es GV58LAU. La discrepancia no se corrige por inferencia.
 - Respaldo M2 blob `0273c2f491102fe0b8b45c172f0004f8bc6d76e1`; auditoría/plan específicos creados. QA visual y confirmación OEM pendientes.
+
+
+## Reconciliación textual — Parte II V.6–V.8 (2026-12-05)
+- La revisión directa de M3 confirma que el texto fuente de V.6 (testigos), V.7 (funciones eléctricas) y V.8 (aspectos/funcionalidades) ya está cubierto en el bloque previo a §3.1.7. No se añade texto duplicado.
+- Se detectan duplicados de medios en la fuente por SHA-256: image27=image29 e image28=image30. La auditoría visual se mantiene como fase separada; no se sustituye ni duplica ningún asset sin cotejo.

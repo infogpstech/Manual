@@ -14,3 +14,15 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001.md`; **Plan:** `Plan_MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001.md`.
 - **Code Review:** focalizado, sin bloqueantes; una frase en un único elemento de lista.
 - **Pendiente:** inspección visual móvil/escritorio y confirmación OEM del rango para la revisión física; no se declara prueba práctica.
+
+
+## MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001 — conciliación textual
+- **Estado:** COBERTURA TEXTUAL CONFIRMADA; cotejo visual pendiente.
+- Fuente: Parte II DOCX, párrafos 248–259; run `47522657129`, artifact `15933674195`.
+- Destino: M3, bloque de testigos del tablero/funciones eléctricas anterior a §3.1.7.
+- V.6: siete categorías de testigos y registro de los que persisten tras el arranque ya están en M3.
+- V.7: revisar componentes eléctricos, comunicar anomalías y registrarlas ya está en M3.
+- V.8: revisar funciones disponibles y registrar anomalías ya está en M3.
+- Medios fuente: image25/image26 y grupos duplicados image27=image29, image28=image30. Hashes y tamaños registrados en la auditoría.
+- Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001.md` / `Plan_MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001.md`.
+- **Siguiente:** cotejar visualmente los originales contra los recursos M3; no añadir texto redundante ni duplicar imágenes.

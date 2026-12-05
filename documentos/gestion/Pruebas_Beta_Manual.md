@@ -426,3 +426,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisar diff: una frase añadida, sin cambios adyacentes.
 - [ ] Revisar presentación visual en escritorio/móvil.
 - [ ] Confirmar el rango contra la ficha técnica/etiqueta de la revisión exacta de la unidad; no declarar validación OEM hasta disponer de esa evidencia.
+
+
+### M3 — Parte II V.6–V.8 / testigos y funciones eléctricas
+- [x] Confirmar cobertura textual de testigos del tablero y registro de los que persisten tras el arranque.
+- [x] Confirmar instrucción de revisar, comunicar y registrar anomalías eléctricas.
+- [x] Confirmar revisión de funciones disponibles y figuras relacionadas en M3.
+- [x] Identificar duplicados de medios por SHA-256 para evitar repetición.
+- [ ] Comparar visualmente image25/image26/image27–image30 con los recursos publicados en M3.
+- [ ] Revisar legibilidad y composición responsive en móvil/escritorio.

@@ -722,3 +722,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Archivo: `modulos/modulo2.html`, bloque GV58LAU, lista de código de colores.
 - Se añade al conductor rojo el rango 8–32 V registrado en la tabla 4 de Parte I, con confirmación de etiqueta y ficha técnica de la revisión exacta.
 - Diff: una frase. Respaldo previo blob `0273c2f491102fe0b8b45c172f0004f8bc6d76e1`. Se documenta discrepancia de fuente «GV50Lau»/«GV58LAU» sin corregirla por inferencia.
+
+
+## 2026-12-05 — MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001
+- Reconciliación de Parte II V.6–V.8 con M3: las instrucciones de inspección de testigos, revisión de funciones eléctricas y registro de anomalías ya están presentes. Sin cambios productivos.
+- Se registraron hashes de medios y duplicados para evitar migración repetida. Paridad visual pendiente.

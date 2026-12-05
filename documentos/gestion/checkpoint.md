@@ -402,3 +402,11 @@
 - Ambigüedad preservada: el párrafo 373 llama «GV50Lau» al modelo, aunque el encabezado/contexto identifica GV58LAU. No se normaliza sin confirmación.
 - Respaldo exacto M2: blob `0273c2f491102fe0b8b45c172f0004f8bc6d76e1`. Code Review focalizado sin bloqueantes; inspección visual y validación OEM pendientes.
 - Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001.md` / `Plan_MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001.md`.
+
+
+## MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001 — conciliación textual (2026-12-05)
+- Fuente Parte II, párrafos 248–259; artifact de trazabilidad `15933674195`, run `47522657129`.
+- V.6 testigos: M3 ya enumera los indicadores y exige registrar los que persisten tras el arranque. V.7 funciones eléctricas: M3 ya requiere revisar, comunicar y registrar anomalías. V.8 aspectos/funciones: M3 ya requiere revisar funciones disponibles y documentar anomalías.
+- Resultado: cobertura textual existente; sin cambios de producción ni duplicación de texto.
+- Medios: image25 SHA `e465472c...`; image26 SHA `c2f882e0...`; image27/29 duplicados SHA `f41d1f48...`; image28/30 duplicados SHA `10f1e7f6...`. Paridad visual y responsive pendiente.
+- Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001.md` / `Plan_MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001.md`.

@@ -2002,3 +2002,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Destino: `modulos/modulo2.html`, «Modelo GV58LAU». Los seis colores y funciones ya estaban presentes; se añade el rango 8–32 V al conductor rojo.
 - Ambigüedad: párrafo 373 denomina «GV50Lau» al modelo, frente al encabezado GV58LAU. Se mantiene registrada sin inferir equivalencia. El rango no se extiende a otros equipos y requiere confirmar etiqueta/ficha de la revisión exacta.
 - Estado: migración textual complementaria implementada; revisión visual y validación OEM pendientes.
+
+
+## MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001 — Parte II / M3
+- Fuente: Parte II DOCX, párrafos 248–259. V.6 testigos, V.7 funciones eléctricas, V.8 aspectos y funcionalidades.
+- Destino: M3, bloque de inspección del tablero/funciones antes de §3.1.7.
+- Estado textual: COBERTURA PRESENTE. M3 enumera los testigos, requiere registrar los persistentes tras el arranque y revisar/comunicar/documentar anomalías de funciones eléctricas.
+- Medios originales: image25 148,181 B SHA `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`; image26 306,804 B SHA `c2f882e0a7381f5717e4fbce3f929041151517e7bfcd9bc88e07035d61bb7d69`; image27/29 duplicados SHA `f41d1f489e5a24a39fb2495b0c3e6949c725616e4666148bf081e8735cb2cf02`; image28/30 duplicados SHA `10f1e7f6c980d443cb2e0d8d7213f03510e41cd9c3d67892fa891a0ad045dab9`.
+- Pendiente: inspección visual de equivalencia, orden y composición responsive; no duplicar recursos por nombre.
