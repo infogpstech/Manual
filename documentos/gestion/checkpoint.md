@@ -359,3 +359,8 @@
 - Fuente: Parte II DOCX §V.2, image15.png, 1,386,998 bytes, SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
 - Destino: M3 §3.1.6.1, `m3_identificacion_vehiculo.webp` blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`.
 - Auditoría/plan registrados; sin cambios productivos. Siguiente: extracción selectiva y cotejo visual.
+
+### MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 — extracción selectiva instrumentada (2026-12-05)
+- Respaldo exacto del workflow antes del cambio: blob `4d7d188958280e90aff49ff7b6dcfdcab0fb7952` (secuencia previa de instrumentación).
+- Se añade extracción aislada de Parte II `word/media/image15.png`, validación de 1,386,998 bytes y SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`, artifact `parte-ii-image15-selectiva`.
+- Ejecutar con `[parity-only]`; no se modifican módulos ni assets productivos.

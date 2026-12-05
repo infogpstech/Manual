@@ -685,3 +685,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — inicio cotejo Parte II V.2 / identidad del vehículo
 - Auditoría y plan para comparar image15.png original con la infografía M3 publicada.
 - Tamaño/hash fuente inventariados; no se modifica producción antes de cotejo visual.
+
+
+## 2026-12-05 — instrumentación selectiva Parte II image15
+- Workflow `.github/workflows/extraccion-fuentes.yml`: extracción aislada de la figura de identidad del vehículo con validación estricta de SHA-256/tamaño y artifact dedicado.
+- Sin cambios productivos; el commit de activación utiliza `[parity-only]`.

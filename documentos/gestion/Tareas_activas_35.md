@@ -60,4 +60,5 @@ Base protegida: `main` (NO MODIFICAR).
 - **Destino:** M3 §3.1.6.1; `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`).
 - **Alcance:** comparar campos, textos, iconos, orden y datos de ejemplo. No añadir requisitos ni modificar producción antes del cotejo.
 - **Auditoría:** `documentos/gestion/Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`; **Plan:** `documentos/gestion/Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`.
-- **Siguiente:** extraer únicamente image15, validar integridad y cotejarla con el WebP publicado.
+- **Instrumentación:** workflow añade extracción aislada y artifact `parte-ii-image15-selectiva`, con validación estricta de tamaño/SHA; activar mediante `[parity-only]`.
+- **Siguiente:** revisar artifact y cotejar con el WebP publicado.

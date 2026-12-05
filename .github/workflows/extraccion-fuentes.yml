@@ -84,6 +84,33 @@ jobs:
           path: extraccion/seleccionada/parte-ii-image16.png
           if-no-files-found: error
           retention-days: 5
+      - name: Extract only Parte II image15 for vehicle identity comparison
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib
+          source = Path("documentos/fuentes/Manual Borrador_parte II.docx")
+          member = "word/media/image15.png"
+          expected_sha = "3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3"
+          expected_size = 1386998
+          with ZipFile(source) as archive:
+              data = archive.read(member)
+          actual_sha = hashlib.sha256(data).hexdigest()
+          if len(data) != expected_size or actual_sha != expected_sha:
+              raise SystemExit(f"BLOCKING: Parte II image15 mismatch: bytes={len(data)} sha256={actual_sha}")
+          output = Path("extraccion/seleccionada/parte-ii-image15.png")
+          output.parent.mkdir(parents=True, exist_ok=True)
+          output.write_bytes(data)
+          print(f"PASS: {output} bytes={len(data)} sha256={actual_sha}")
+          PY
+      - name: Publish focused Parte II image15 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-ii-image15-selectiva
+          path: extraccion/seleccionada/parte-ii-image15.png
+          if-no-files-found: error
+          retention-days: 5
       - name: Extract only Parte II image17 for M3 interior-inspection comparison
         run: |
           python - <<'PY'
