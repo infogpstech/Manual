@@ -80,3 +80,14 @@ Base protegida: `main` (NO MODIFICAR).
 - Los recursos corresponden temáticamente a la secuencia de la presentación derivada. Esta no sustituye el DOCX original ni permite cerrar la fidelidad de los siete medios.
 - Se mantiene Smart Key sujeto al fabricante; no se adoptan pulsaciones fijas de la presentación.
 - Sin cambios productivos. Auditoría/plan actualizados.
+
+
+
+## MAN-IMG-ASSET-TESTIGOS-001 — recurso WebP truncado en M3
+- **Estado:** INCIDENCIA CONFIRMADA; reparación pendiente de recuperar el PNG original.
+- Archivo afectado: `assets/images/m3_testigos_tablero_compacto.webp`, blob `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`, tamaño 5,817 bytes. La cabecera RIFF/WebP declara 9,044 bytes y el decodificador rechaza el archivo.
+- Destino: `modulos/modulo3.html`, bloque de testigos (§3.1.6).
+- Fuente primaria: Parte II DOCX `word/media/image25.png`, 148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- No reemplazar por recorte de presentación secundaria ni por imagen aproximada.
+- Auditoría/plan: `Auditoria_MAN-IMG-ASSET-TESTIGOS-001.md` / `Plan_MAN-IMG-ASSET-TESTIGOS-001.md`.
+- Siguiente: recuperar image25 original, verificar hash, reconstruir WebP, validar decodificación y revisar M3 móvil/escritorio.

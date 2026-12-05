@@ -498,3 +498,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comparar cada original con su asset M3 y revisar procedencia/marcas de agua.
 - [ ] Revisar responsive móvil/escritorio.
 - Nota: la inspección secundaria no demuestra paridad primaria.
+
+
+
+### M3 — recurso de testigos del tablero / incidencia de imagen
+- [x] Comprobar referencia HTML a `m3_testigos_tablero_compacto.webp`.
+- [x] Verificar tamaño reportado por GitHub (5,817 bytes) y cabecera RIFF/WebP (9,044 bytes declarados).
+- [x] Confirmar que el decodificador no puede abrir el archivo.
+- [ ] Recuperar image25.png original y verificar SHA-256/tamaño.
+- [ ] Reconstruir WebP desde la fuente primaria y verificar que se decodifique.
+- [ ] Comparar contenido y revisar presentación responsive.
+- Nota: no usar imágenes de la presentación derivada como sustituto de la fuente original.
