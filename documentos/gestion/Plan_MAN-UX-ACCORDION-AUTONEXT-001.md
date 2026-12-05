@@ -24,3 +24,7 @@
 - navigation-manual.cjs ampliado con pruebas desktop/móvil, hash, foco, no cascada, cierre manual y PageDown.
 - Blobs preparados: main 581d395838f54f126907b8beee23ee1f98d5afe1; QA 16575dedbcba958de622195913b01f3a254f74bc.
 - Code Review y QA pendientes.
+
+
+## Corrección de sincronización de hash
+La primera ejecución detectó que los IDs sintéticos de acordeón se generan de forma asíncrona en navigation.js; la sincronización inicial de main.js ocurría antes. Se añade una segunda llamada a activateFromHash mediante requestAnimationFrame, después de la carga inicial, sin modificar navigation.js. Backup main.js 581d395838f54f126907b8beee23ee1f98d5afe1; nuevo blob e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55. QA pendiente.

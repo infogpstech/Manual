@@ -201,3 +201,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-ACCORDION-AUTONEXT-001
 - Preparada lógica de avance automático en main.js y ampliación de navigation-manual.cjs. Backups exactos registrados. Code Review y QA pendientes.
+
+
+## 2026-12-05 — MAN-UX-ACCORDION-AUTONEXT-001 (corrección de hash)
+- QA detectó un caso límite de hash directo por IDs dinámicos. main.js re-sincroniza tras DOMContentLoaded mediante requestAnimationFrame; navigation.js no se modifica. QA rerun pendiente.

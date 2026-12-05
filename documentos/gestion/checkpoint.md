@@ -2009,3 +2009,11 @@
 - Lógica preparada: autoavance por scroll descendente explícito, umbral cerca del final, sin apertura prematura, sin cascada, conserva panel anterior/foco/hash/history/ARIA y manual toggle.
 - Pruebas añadidas a navigation-manual.cjs: no apertura al click, avance al final, foco/hash, no cascada, scroll ascendente, cierre manual, hash programático y PageDown.
 - Próximo: commit de implementación con checkpoint, Code Review y QA completo.
+
+
+## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — corrección de hash (2026-12-05)
+- Primera QA run 47485332914: job de navegación falló en el caso de autoavance tras hash directo; el timeout ocurrió en la espera del segundo panel.
+- Causa: IDs tema-mN-X creados de forma asíncrona por navigation.js después de la primera sincronización de main.js.
+- Fix: segunda llamada requestAnimationFrame(activateFromHash) tras DOMContentLoaded. navigation.js permanece sin cambios.
+- Backup main.js previo: 581d395838f54f126907b8beee23ee1f98d5afe1; nuevo blob: e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55.
+- Próximo: commit con checkpoint y repetir los tres jobs QA; revisar cualquier nuevo fallo.

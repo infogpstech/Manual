@@ -276,3 +276,6 @@ Fecha: 2026-12-04.
 
 
 - MAN-UX-ACCORDION-AUTONEXT-001 — implementación preparada: backups exactos main.js 86320c08cb439c053dff8c8008c7a2b435e1d559 y navigation-manual.cjs ef486ce9b2154f17c2c8f1bf0814e9a63753173f. Main.js y QA ampliados; no se modifica navigation.js/CSS. Code Review y QA pendientes.
+
+
+- **MAN-UX-ACCORDION-AUTONEXT-001 — corrección:** QA detectó timeout solo en autoavance después de hash directo; la causa fue la generación asíncrona de IDs en navigation.js. main.js ahora re-sincroniza activeAccordion con requestAnimationFrame después de DOMContentLoaded. Backup 581d395838f54f126907b8beee23ee1f98d5afe1; QA rerun pendiente.

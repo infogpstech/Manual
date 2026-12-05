@@ -76,3 +76,11 @@ Estado: auditoría completada; implementación pendiente.
 - El click manual, openSection, enlaces locales con hash y navegación atrás/adelante actualizan el acordeón activo.
 - QA añade casos para no apertura prematura, avance, no cascada, scroll ascendente, cierre manual, hash y teclado.
 - Estado: implementación preparada; Code Review y QA pendientes.
+
+
+## Corrección tras primera ejecución QA
+- Run visual: 47485332914; job navegación 145565554624 falló en la prueba de autoavance tras hash directo (timeout al esperar apertura del segundo panel). Los casos de apertura manual previos alcanzaron el test; HTML5/JS/CSS finalizaron SUCCESS.
+- Causa raíz: navigation.js genera los IDs sintéticos tema-mN-X durante su carga asíncrona. main.js ejecutaba activateFromHash antes de que existiera el ID en el DOM y dejaba activeAccordion sin referencia.
+- Corrección: programar una segunda sincronización con requestAnimationFrame(activateFromHash), que se ejecuta tras los callbacks DOMContentLoaded y la asignación de IDs por navigation.js. navigation.js permanece intacto.
+- Backup exacto de main.js previo a esta corrección: 581d395838f54f126907b8beee23ee1f98d5afe1. Nuevo blob main.js: e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55.
+- QA rerun pendiente; no cerrar hasta que navegación, responsive y axe terminen.
