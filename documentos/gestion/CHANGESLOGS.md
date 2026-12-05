@@ -491,3 +491,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 27 / PDF páginas 63–68
 - M7 §7.5 añade flujo de localización documental del fusible/relé de bomba y relación con la caja/arnés.
 - Se restringe continuidad a circuito desenergizado y procedimiento OEM; se excluyen pruebas exploratorias, colores y cortes genéricos.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 28 / PDF páginas 74–76
+- M9 §9.1 concreta la restricción de GPS convencional para motocross 2T sin alimentación DC/batería adecuada y orienta al servicio GPS Móvil.
+- Sin pinouts ni instrucciones de corte.

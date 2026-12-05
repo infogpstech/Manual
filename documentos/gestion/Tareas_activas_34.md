@@ -269,3 +269,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M7:** blob `59c854809cce87b335cd90d36982e9db141d9267`.
 - **Pruebas:** cotejo directo de páginas PDF 63–68 y DOCX, revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** integrar figuras originales aprobadas (Honda Africa Twin 2022 FUEL PUMP 10 A; Ford Territory 2025 RY02/F29) y mockup responsive; continuar cotejo PDF.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 28, PDF páginas 74–76 / motocross 2T y servicio alternativo
+- **Estado:** IMPLEMENTADO EN TEXTO en M9 §9.1.
+- **Fuente:** Manual Borrador.pdf, páginas 74–76; Parte V DOCX §6.5.5–6.5.6; artifact 15596249451 / run 46871152142.
+- **Hallazgo:** M9 advertía que algunas motocicletas de competición requieren servicio alternativo, pero no identificaba el caso documentado de motocross de dos tiempos sin sistema DC/batería adecuada para GPS convencional.
+- **Implementación:** se amplió el criterio y se indica no forzar instalación convencional; evaluar y ofrecer GPS Móvil según compatibilidad y disponibilidad.
+- **Backup exacto M9:** blob `f8db617f565e57ed347842ab50292078033c467f`.
+- **Seguridad:** no se agregaron conexiones de CDI, bobina de alta, colores, terminales ni procedimientos de corte.
+- **Pruebas:** cotejo PDF/DOCX y revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** actualizar matriz/Beta y continuar con el siguiente bloque PDF no cubierto.

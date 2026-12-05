@@ -6305,3 +6305,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se excluyen pruebas en vivo sobre cables desconocidos, corte por color/calibre, pinouts y simulación de pestillo de puerta.
 - Backup exacto M7: `59c854809cce87b335cd90d36982e9db141d9267`.
 - Revisión documental y estática; sin suites locales ni Actions. Imágenes pendientes.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 28 / PDF páginas 74–76: motocross 2T (2026-12-05)
+- Fuente: Manual Borrador.pdf páginas 74–76, cotejadas con Parte V DOCX §§6.5.5–6.5.6.
+- M9 ya mencionaba motocicletas de competición con servicio alternativo; faltaba identificar el caso de motocross 2T sin sistema DC/batería adecuada para GPS convencional.
+- Cambio: M9 §9.1 aclara que no se debe forzar la instalación estándar y que debe evaluarse/ofrecerse GPS Móvil según disponibilidad y compatibilidad.
+- Backup exacto M9: `f8db617f565e57ed347842ab50292078033c467f`.
+- No se añadieron pinouts, colores, terminales ni cortes de CDI/bobina de alta.
+- Revisión documental/estática; sin suites locales ni Actions.

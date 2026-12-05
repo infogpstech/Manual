@@ -426,3 +426,12 @@
 - Implementación: M7 §7.5 amplía la localización de fusibles/relés de bomba, consulta de diagrama OEM, identificación por variante, acceso a fusilera, recorrido de arnés y restricciones de continuidad.
 - No se añadieron cortes, pinouts, colores, pruebas en vivo ni simulación manual de pestillos.
 - Próximo: actualizar matriz/Beta, integrar medios originales aprobados y continuar cotejo PDF.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102-LOTE28 — PDF páginas 74–76 / motocross 2T (2026-12-05)
+- HEAD de inicio: `e8b7d8594cb7537cd2901290b83170c20714ae98`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios (`9371492ebe968f9b4f6913d1d6f5e319c5e063e9`).
+- Fuente: Manual Borrador.pdf páginas 74–76; Parte V DOCX §§6.5.5–6.5.6.
+- Archivo productivo: `modulos/modulo9.html`; backup exacto: `f8db617f565e57ed347842ab50292078033c467f`.
+- Implementación: M9 §9.1 especifica restricción para motocross de competición 2T sin DC/batería compatible y alternativa GPS Móvil.
+- No se añadieron procedimientos eléctricos específicos de CDI/bobina ni pinouts.
+- Próximo: actualizar matriz/Beta y continuar cotejo PDF.
