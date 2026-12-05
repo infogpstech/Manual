@@ -656,3 +656,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-MEDIA-FUEL-IGNITION-001 / extracción selectiva image17
 - Se añade al workflow la extracción aislada de `word/media/image17.png` de Parte V DOCX, con verificación de SHA-256/tamaño y artifact dedicado.
 - Se mantiene la fotografía excluida hasta comprobar la correspondencia exacta de variante con las figuras Ford Territory image15/image16. No hay cambios de producción.
+
+
+## 2026-12-05 — cierre de cotejo visual image17 Parte V
+- Extracción selectiva completada en run `47562251079` SUCCESS; artifact `15951310143`; integridad del PNG verificada.
+- La fotografía muestra una caja de fusibles/relés y una flecha, pero no identifica de forma legible vehículo/variante o referencia de caja. El contexto textual Ford Territory 2025 no prueba correspondencia exacta con image15/image16.
+- Decisión: mantener excluida. Sin cambios productivos; reabrir solo con evidencia OEM verificable.

@@ -32,10 +32,11 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 ## MAN-MEDIA-FUEL-IGNITION-001 — image17 Parte V / cotejo selectivo
-- **Estado:** extracción selectiva preparada; revisión visual pendiente.
+- **Estado:** extracción e inspección visual completadas; image17 permanece excluida por correspondencia OEM/variante no demostrada.
 - **Fuente:** `Manual Borrador_parte V.docx`, `word/media/image17.png`, índice 151; 1,105,773 bytes; SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`.
 - **Hallazgo previo:** fotografía de caja de fusibles en contexto Ford Territory 2025; no se ha demostrado que la variante fotografiada corresponda exactamente a la tabla image15 y al esquema image16.
 - **Acción:** workflow extrae solo el PNG y publica artifact `parte-v-image17-selectiva`; el commit usa `[parity-only]` para omitir integradores productivos.
 - **Criterio:** inspeccionar la fotografía y el texto/contexto fuente; mantener excluida si la identificación de variante no es demostrable. No publicar por inferencia.
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE19-PARTEV-BOMBA-IGNICION.md`; **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md`.
-- **Siguiente:** descargar únicamente el artifact selectivo y resolver la correspondencia visual.
+- **Resultado:** run `47562251079` SUCCESS; artifact `15951310143`; PNG 1,105,773 bytes, 755×947 px, SHA-256 coincidente. La foto muestra una caja de fusibles/relés y flecha naranja, pero no identifica de forma legible vehículo, variante o referencia de caja. El encabezado contextual Ford Territory 2025 no demuestra por sí solo la correspondencia exacta con image15/image16.
+- **Decisión:** mantener excluida. No se modifica M7 ni se publica la fotografía por inferencia. Reconsiderar solo con evidencia OEM/identificación verificable.

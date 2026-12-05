@@ -369,3 +369,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar si la variante fotografiada coincide con tabla image15 y esquema image16; si no es demostrable, mantener excluida.
 - [ ] Si se aprueba su integración en una tarea separada, revisar presentación responsive en móvil/escritorio.
 - Nota: no inferir compatibilidad ni publicar una correspondencia OEM que la imagen no demuestre.
+
+
+### M7 — fotografía de fusilera image17 Parte V
+- [x] Extraer selectivamente image17 y verificar SHA-256/tamaño.
+- [x] Revisar la fotografía: caja de fusibles/relés y flecha naranja visibles.
+- [x] Evaluar correspondencia con image15/image16: no se identifica de forma legible modelo, variante o referencia de caja; no queda demostrada la correspondencia exacta.
+- [x] Decisión Beta/documental: mantener la imagen excluida; no publicar por inferencia.
+- [ ] Reconsiderar únicamente si se obtiene evidencia OEM que identifique la variante y confirme la correspondencia.

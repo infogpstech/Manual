@@ -35,3 +35,13 @@ IMPLEMENTADO PARCIALMENTE: ampliación textual integrada; incorporación de imá
 - Matriz de Parte V: image17.png, párrafo/índice de fuente 151, fotografía de caja de fusibles en el contexto Ford Territory 2025; tamaño 1,105,773 bytes, SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`.
 - Se habilita extracción selectiva del miembro `word/media/image17.png` desde `Manual Borrador_parte V.docx` y artifact dedicado `parte-v-image17-selectiva`. Se omite el ZIP general y se ejecuta en `[parity-only]` para no activar integradores productivos.
 - La extracción y revisión visual quedan pendientes. No publicar ni asignar la foto a la tabla/diagrama Ford hasta comprobar que muestra la misma variante y que su contexto visual no induce a una correspondencia no demostrada.
+
+
+## Resultado de inspección visual image17.png (2026-12-05)
+
+- Workflow de extracción: run `47562251079` SUCCESS; artifact `parte-v-image17-selectiva`, ID `15951310143`.
+- Integridad: 1,105,773 bytes; 755 × 947 px; SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`, coincidente con el inventario de la fuente.
+- La imagen muestra una fotografía cercana de una caja de fusibles/relés, con una flecha naranja que señala un componente y cableado visible. No se distinguen una etiqueta de vehículo, referencia de caja ni datos que permitan identificar de forma independiente el modelo, año, motor o variante.
+- Aunque el texto contiguo la sitúa bajo el encabezado de información del Ford Territory 2025, la fotografía por sí sola no demuestra que la caja fotografiada corresponda exactamente a la variante de la tabla image15 y el esquema image16.
+- **Decisión:** mantener image17 excluida de M7. La extracción y revisión visual quedan completadas; la correspondencia OEM permanece no demostrada. No añadir flechas, pines, ubicaciones o procedimientos derivados de inferencia.
+- Sin cambios en HTML, CSS ni assets productivos.

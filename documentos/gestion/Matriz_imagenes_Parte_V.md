@@ -23,7 +23,7 @@
 | image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Integrada en M7 como `assets/images/m7_testigo_motor.webp` (MAN-UX-PARTV-IMG-006C); WebP lossless, transparencia y alt verificados. QA visual responsive pendiente. |
 | image15.png | 125 | Tabla de relés Ford Territory 2025; RY02 = relé de encendido n.º 1 | Integrada en M7 como WebP; ejemplo limitado a Ford Territory 2025 y cotejo OEM obligatorio |
 | image16.png | 133 | Tabla/esquema de fusibles Ford Territory 2025; F29 = 10 A, fusible principal de encendido bajo el capó | Integrada en M7 como WebP; ejemplo limitado a Ford Territory 2025 y cotejo OEM obligatorio |
-| image17.png | 151 | Fotografía de fusilera en el contexto Ford Territory 2025 | Retenida para cotejo visual; 1,105,773 bytes, SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`; no publicar hasta confirmar correspondencia exacta con tabla/esquema |
+| image17.png | 151 | Fotografía de caja de fusibles/relés en contexto Ford Territory 2025 | Inspección visual completada; 755×947 px, SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`. Sin identificación legible de modelo/variante o referencia de caja; mantener excluida, correspondencia con image15/image16 no demostrada |
 | image18.png | 167 | Diagrama de relé recomendado para Ford Territory híbrido | Retener: diagrama técnico específico; validación independiente |
 | image19.png | 177 | Corte negativo de bobina de relé de ignición Ford Territory híbrido | Retener: intervención específica; no generalizar |
 | image20.jpg | 191 | Corte de ignición al BCM Toyota Tacoma | Retener: intervención específica al BCM; revisión OEM obligatoria |

@@ -38,3 +38,11 @@
 3. Contrastar con el ejemplo de tabla/diagrama Ford Territory 2025 image15/image16 y con el texto fuente inmediato; no inferir modelo/variante si la fotografía no lo demuestra.
 4. Si no puede acreditarse la correspondencia exacta, mantener image17 excluida y registrar el motivo. Si se confirma, abrir una tarea de integración separada con backup, diff, Code Review y previsualización responsive.
 5. No publicar procedimientos, ubicaciones de pines, puentes ni instrucciones de corte derivados de la imagen.
+
+
+## Resultado del cotejo selectivo image17 (2026-12-05)
+
+- Run `47562251079` SUCCESS; artifact selectivo `15951310143`; SHA-256/tamaño verificados.
+- Inspección visual: fotografía de caja de fusibles/relés con flecha naranja; no hay identificación legible de vehículo, referencia de caja o variante.
+- El encabezado contextual Ford Territory 2025 no basta para probar que la fotografía y las tablas/esquemas correspondan a la misma variante exacta.
+- Decisión: conservar image17 sin publicar. No se abre tarea de integración ni se modifica producción. Solo reconsiderar con evidencia OEM/identificación verificable de la variante.
