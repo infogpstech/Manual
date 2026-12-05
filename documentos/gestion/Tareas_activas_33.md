@@ -279,3 +279,6 @@ Fecha: 2026-12-04.
 
 
 - **MAN-UX-ACCORDION-AUTONEXT-001 — corrección:** QA detectó timeout solo en autoavance después de hash directo; la causa fue la generación asíncrona de IDs en navigation.js. main.js ahora re-sincroniza activeAccordion con requestAnimationFrame después de DOMContentLoaded. Backup 581d395838f54f126907b8beee23ee1f98d5afe1; QA rerun pendiente.
+
+
+- **MAN-UX-ACCORDION-AUTONEXT-001 — COMPLETADA (2026-12-05):** autoavance al final del panel con intención de scroll descendente; preserva panel anterior, foco, hash, historial, navegación manual y ARIA. Code Review favorable. HTML5/JS/CSS SUCCESS; navegación 213/213; responsive 136/136; axe 26 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete). Sin despliegue Pages.

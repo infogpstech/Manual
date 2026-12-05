@@ -2017,3 +2017,12 @@
 - Fix: segunda llamada requestAnimationFrame(activateFromHash) tras DOMContentLoaded. navigation.js permanece sin cambios.
 - Backup main.js previo: 581d395838f54f126907b8beee23ee1f98d5afe1; nuevo blob: e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55.
 - Próximo: commit con checkpoint y repetir los tres jobs QA; revisar cualquier nuevo fallo.
+
+
+## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — cierre de fase 5 (2026-12-05)
+- Commit de implementación: 8e444a9d1c9f1459f81c0d9532044a19bca98e31; corrección de hash: 4c8484958c338dd66a895e7657965647e4232a17.
+- Code Review favorable. main.js original respaldado (86320c08cb439c053dff8c8008c7a2b435e1d559); backup previo al fix 581d395838f54f126907b8beee23ee1f98d5afe1. navigation-manual.cjs respaldado (ef486ce9b2154f17c2c8f1bf0814e9a63753173f).
+- QA final: HTML5 154 informativos/0 errores; JS syntax PASS; CSS 0 errores; navegación 213/213; responsive 136/136, 0 incidencias; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
+- Primera falla de hash directo corregida mediante sincronización RAF después de IDs dinámicos; navigation.js/CSS sin cambios.
+- Tarea MAN-UX-ACCORDION-AUTONEXT-001 COMPLETADA. Pages no ejecutado.
+- **Siguiente tarea:** auditoría/mantenimiento de checkpoint.md según Plan_checkpoint.md y límites normativos de retención; conservar el histórico sin duplicados y mantener checkpoint compacto.

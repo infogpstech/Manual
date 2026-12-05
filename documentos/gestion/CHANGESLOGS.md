@@ -205,3 +205,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-ACCORDION-AUTONEXT-001 (corrección de hash)
 - QA detectó un caso límite de hash directo por IDs dinámicos. main.js re-sincroniza tras DOMContentLoaded mediante requestAnimationFrame; navigation.js no se modifica. QA rerun pendiente.
+
+
+## 2026-12-05 — cierre MAN-UX-ACCORDION-AUTONEXT-001
+- Autoavance de acordeones implementado y QA completo: navegación 213/213, responsive 136/136, axe 0 violaciones/0 críticas-serias (REVIEW por incomplete), HTML5/JS/CSS correctos. Code Review favorable. Fix de hash directo incorporado; no se modificó navigation.js ni CSS. Pages no ejecutado.

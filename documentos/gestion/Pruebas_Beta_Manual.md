@@ -123,3 +123,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## M5 — coherencia de herramientas de desmontaje
 - [ ] Confirmar en móvil y escritorio que la indicación de desarmadores reserva la herramienta plana a tapas/puntos de fijación compatibles y recomienda herramientas plásticas para clips de presión.
+
+
+## QA automatizada — autoavance de acordeones (2026-12-05)
+- Commit validado: 4c8484958c338dd66a895e7657965647e4232a17.
+- HTML5 run 47485788240: SUCCESS; 154 mensajes informativos, 0 errores; node --check de JS PASS; CSS tinycss2 0 errores.
+- Chromium run 47485788227: navegación/teclado 213/213 PASS; responsive 136/136 PASS, 0 incidencias; axe 26 escaneos, 0 violaciones y 0 críticas/serias, REVIEW por incomplete.
+- Casos añadidos: no apertura al clic, autoavance al final, no cascada, scroll ascendente, cierre manual, hash directo, conservación de foco/hash y PageDown.
+- Las pruebas físicas en vehículos, lectores de pantalla reales y validación en dispositivos GPS quedan como pruebas Beta manuales; no se marcan como realizadas por CI.

@@ -84,3 +84,13 @@ Estado: auditoría completada; implementación pendiente.
 - Corrección: programar una segunda sincronización con requestAnimationFrame(activateFromHash), que se ejecuta tras los callbacks DOMContentLoaded y la asignación de IDs por navigation.js. navigation.js permanece intacto.
 - Backup exacto de main.js previo a esta corrección: 581d395838f54f126907b8beee23ee1f98d5afe1. Nuevo blob main.js: e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55.
 - QA rerun pendiente; no cerrar hasta que navegación, responsive y axe terminen.
+
+
+## Cierre Code Review y QA — fase 5
+- Code Review favorable. El fix de sincronización es una sola línea adicional: segunda llamada requestAnimationFrame(activateFromHash) después de la sincronización inicial. navigation.js y CSS permanecen intactos.
+- Backup original main.js: 86320c08cb439c053dff8c8008c7a2b435e1d559; backup previo al fix: 581d395838f54f126907b8beee23ee1f98d5afe1. Backup QA navigation-manual.cjs: ef486ce9b2154f17c2c8f1bf0814e9a63753173f.
+- Primera QA run 47485332914 detectó un timeout en hash directo; causa raíz: IDs dinámicos generados por navigation.js después de DOMContentLoaded. Corregido sin modificar navigation.js.
+- QA final run 47485788240: SUCCESS; HTML5 154 mensajes informativos, 0 errores; node --check main/navigation/image-layout PASS; CSS tinycss2 0 errores. Se registran advertencias externas de deprecación en Actions/Node, no atribuibles al cambio.
+- QA visual run 47485788227: SUCCESS. Navegación/teclado 213/213 PASS; responsive 136 ejecuciones, 0 incidencias; axe 26 escaneos, 0 violaciones y 0 críticas/serias (REVIEW por incomplete).
+- Sin cambios en hash/history, menú lateral, foco, paneles anteriores o navegación manual. No se ejecutó despliegue Pages.
+- **Resultado:** MAN-UX-ACCORDION-AUTONEXT-001 COMPLETADO.
