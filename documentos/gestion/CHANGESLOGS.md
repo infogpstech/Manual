@@ -229,3 +229,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — ajuste de prueba del mockup editorial
 - El escenario de autoavance ahora activa explícitamente el primer acordeón mediante cierre/reapertura antes del scroll. Sin cambios a main.js ni a módulos de producción.
+
+
+## 2026-12-05 — cierre MAN-UX-EDITORIAL-MOCKUPS-001
+- Prototipo editorial validado: navegación 230/230, responsive 136/136, axe 28 escaneos sin violaciones; HTML5 0 errores. Sin cambios en módulos de producción.

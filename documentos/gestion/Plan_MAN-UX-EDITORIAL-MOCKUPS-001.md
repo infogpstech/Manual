@@ -41,3 +41,11 @@ Definir y validar un patrón editorial compartido para los doce módulos, conser
 
 ## Ajuste de QA
 La primera prueba de autoavance expiró porque el panel inicial estaba abierto por markup y el escenario no confirmaba una activación manual explícita. La prueba ahora realiza cierre y reapertura del primer acordeón antes del scroll. No se modifica main.js; repetir las suites para validar el escenario corregido y el comportamiento.
+
+
+## Cierre de validación — 2026-12-05
+- Prototipo y suites ampliadas completados.
+- Run visual 47488536686 SUCCESS: navegación 230/230, responsive 136/136 sin incidencias y axe 28 escaneos, 0 violaciones/0 críticas-serias.
+- Run HTML5 47488083869 SUCCESS: 0 errores; JS y CSS sin errores.
+- Comparación M1/M3/M8/M12 realizada. No se fuerza integración productiva donde ya existen patrones accesibles ni se agregan pies duplicados al alt.
+- La tarea queda cerrada en alcance automatizado. La integración editorial específica de captions, si se requiere, se tratará como tarea independiente con revisión contextual.

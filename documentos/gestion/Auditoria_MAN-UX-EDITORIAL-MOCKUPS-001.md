@@ -69,3 +69,14 @@ Crear primero un prototipo editorial de referencia, fuera de la navegación de p
 - HTML5: SUCCESS, 0 errores; JS syntax PASS; CSS 0 errores.
 - Navegación visual: timeout en autoavance del mockup. La prueba partía de un panel ya abierto por markup y dependía de un enlace hash para armar el estado activo. Se ajustó el escenario para cerrar y reabrir manualmente el primer acordeón antes de medir el avance, replicando la interacción real del usuario.
 - No se cambió main.js ni el comportamiento de producción. Nueva ejecución pendiente para determinar el resultado con el escenario corregido.
+
+
+## Cierre QA — 2026-12-05
+- Commit de corrección de escenario: f629c8c9798a3fc1bd7dd3380b8fb2b54176e583.
+- GitHub Actions run 47488536686: SUCCESS.
+- Navegación y teclado: 230/230 PASS; responsive: 136 ejecuciones PASS, 0 incidencias; axe-core: 28 escaneos, 0 violaciones, 0 críticas/serias.
+- Nu HTML Checker del commit anterior del prototipo (run 47488083869): SUCCESS, 0 errores; JS syntax PASS; CSS 0 errores.
+- El escenario ahora activa el acordeón por cierre y reapertura manual antes de medir autoavance. No fue necesario modificar main.js ni ningún módulo de producción.
+- Comparación de referencia M1/M3/M8/M12: los módulos ya implementan wrappers de tabla accesibles; M3 cuenta con pasos y medios asociados; M12 mantiene imágenes con alt descriptivo. El prototipo sirve como patrón de referencia, no como mandato para duplicar captions o uniformar jerarquías.
+- Auditoría transversal M1–M12: 0 imágenes sin atributo alt; tablas en todos los módulos que las contienen dentro de regiones table-scroll con role, aria-label y tabindex. Se detectaron 32 figuras sin figcaption (4 en M3 y 28 en M12), pero los alt existentes describen las imágenes; no se añadieron pies redundantes automáticamente. Revisión editorial de captions queda como mejora futura si aporta información distinta.
+- Estado: COMPLETADA para prototipo, auditoría editorial y QA automatizado. Sin cambios en HTML/CSS/JS productivo. Beta manual/lector de pantalla permanece pendiente global.

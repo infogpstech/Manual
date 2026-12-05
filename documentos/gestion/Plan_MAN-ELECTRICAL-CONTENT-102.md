@@ -286,3 +286,9 @@ Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M
 - Mockup_Editorial_M1-M12.html creado como página independiente en documentos/gestion/mockups/.
 - Reutiliza style.css y main.js; incluye placeholders locales y componentes editoriales representativos.
 - QA HTML5, axe y navegación/responsive ampliado para validar el prototipo; integración en M1–M12 permanece pendiente hasta revisar resultados.
+
+
+## Cierre de fase 6 — prototipo editorial (2026-12-05)
+- MAN-UX-EDITORIAL-MOCKUPS-001 completada en alcance automatizado: QA navegación 230/230, responsive 136/136, axe 28 escaneos sin violaciones; HTML5 0 errores.
+- La comparación de módulos de referencia confirma que los patrones accesibles existentes deben conservarse; no se fuerza una refactorización productiva ni se añaden captions redundantes.
+- La siguiente tarea UX pendiente registrada es MAN-UX-CONSOLE-101; la auditoría de Partes V–VII continúa en el plan eléctrico y no se considera cerrada.

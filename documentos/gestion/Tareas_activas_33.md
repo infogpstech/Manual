@@ -308,3 +308,7 @@ Fecha: 2026-12-04.
 
 
 - **MAN-UX-EDITORIAL-MOCKUPS-001 — ajuste QA:** la primera ejecución HTML5 pasó; navegación falló en el autoavance del prototipo. Se modificó el test para cerrar/reabrir el panel inicial y armar el estado activo por interacción real. Repetir QA; no se modificó lógica de producción.
+
+
+- **MAN-UX-EDITORIAL-MOCKUPS-001 — COMPLETADA (2026-12-05):** prototipo independiente validado. QA run 47488536686: navegación 230/230, responsive 136/136, axe 28 escaneos/0 violaciones/0 críticas-serias. HTML5 run 47488083869: 0 errores. Comparación M1/M3/M8/M12 completada. Sin cambios productivos; Beta manual sigue pendiente.
+- **Siguiente tarea:** MAN-UX-CONSOLE-101 — completar QA de trazabilidad de errores de consola en scripts/qa/visual-manual.cjs, inspeccionar artefacto y actualizar registros.

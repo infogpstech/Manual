@@ -10,12 +10,6 @@
 - Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 8 (2026-12-05)
-- HEAD funcional `130e6fd37fa5860778535e197dd990ac0ad96f0e`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
-- M2/M7 respaldados antes de editar; Code Review favorable.
-- HTML5 0 errores/0 warnings, 154 info; CSS 0 errores; visual 136/136 PASS, 0 incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones/0 críticos-serios. Incomplete en M2/M7 y otros módulos; REVIEW global.
-- Pages build SUCCESS. Lote 8 COMPLETADO.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 9 Parte VI (2026-12-05)
 - M9 cubre 6.5.6; M4 cubre 6.6; M7 cubre 6.7; M7/M2 cubren 6.9/6.10.
 - Omisión confirmada 6.8: la entrada IGN del GPS debe ser independiente del circuito de bloqueo y no interrumpirse cuando se active.
@@ -238,3 +232,10 @@
 - Ajuste de QA: el primer panel está abierto por defecto; la prueba ahora lo cierra y vuelve a abrir manualmente para armar el acordeón activo, y después desplaza hasta el umbral. Esto elimina ambigüedad entre estado visual inicial y activación por usuario.
 - No se modifica main.js ni el comportamiento de producción. Backup navigation-manual.cjs: 8708df6e59b82e54d4907cce875480f1312f44b4; nuevo blob: b2bae5dbbfdd9b0de43227aaa593a3e87124db56.
 - Próximo: repetir navegación, axe y responsive; confirmar si el problema estaba en el escenario o en la lógica compartida.
+
+## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — cierre QA y continuidad
+- Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: f629c8c9798a3fc1bd7dd3380b8fb2b54176e583.
+- QA run 47488536686 SUCCESS: navegación/teclado 230/230; responsive 136/136, 0 incidencias; axe 28 escaneos, 0 violaciones y 0 críticas/serias. Nu HTML Checker run 47488083869: 0 errores; JS syntax PASS; CSS 0 errores.
+- Comparación M1/M3/M8/M12 realizada. Auditoría M1–M12: cero imágenes sin atributo alt; tablas existentes dentro de regiones accesibles. 32 figuras sin figcaption (M3 4, M12 28) tienen alt descriptivo; no se añadieron pies redundantes.
+- Sin cambios en módulos de producción. Prototipo editorial queda COMPLETADO en alcance automatizado. Beta manual y lector de pantalla siguen pendientes globales.
+- Siguiente: MAN-UX-CONSOLE-101 — validar instrumentación de errores de consola, revisar artefacto y ejecutar suites.
