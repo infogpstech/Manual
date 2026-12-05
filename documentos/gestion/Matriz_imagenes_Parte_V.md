@@ -1,0 +1,65 @@
+# Matriz visual — Parte V del Manual
+
+**Fuente:** Manual Borrador_parte V.docx  
+**Artifact:** GitHub Actions 46871152142 / 15596249451  
+**Mapa:** docx_image_context.tsv (260 referencias en las siete fuentes DOCX; 260 OK, 0 relaciones sin resolver).  
+**Criterio:** la posición de origen está confirmada por el mapa XML; la publicación sigue condicionada a contexto, identificación del vehículo, validación técnica y derechos.
+
+| Medio | Párrafo fuente | Contexto confirmado | Decisión |
+|---|---:|---|---|
+| image1.jpg | 11 | 6.5.1, señal única del botón Push Start | Pendiente: fotografía de conexión; validar circuito/modelo y seguridad |
+| image2.jpeg | 23 | 6.5.1, señal doble | Pendiente: fotografía de conexión; validar aplicación exacta |
+| image3.jpeg | 26 | 6.5.1, señal positiva | Pendiente: fotografía de conexión; validar conmutación y aplicación |
+| image4.png | 31 | Diagrama del relé para señal positiva | No sustituir diagramas M7; cotejo técnico individual |
+| image5.png | 42 | Localización de fusible/relé de bomba | Pendiente: identificar vehículo y fuente OEM |
+| image6.png | 42 | Localización de fusible/relé de bomba | Pendiente: identificar vehículo y fuente OEM |
+| image7.png | 44 | Diagrama de fusilera | Pendiente: confirmar modelo/año y sección |
+| image8.jpeg | 55 | Acceso a parte posterior de fusilera/relé de bomba | Pendiente: foto de cableado, modelo no confirmado |
+| image9.jpg | 64 | Ejemplo rotulado «Corte de bomba de combustible BAIC X55» | Solo con identificación del modelo y validación técnica |
+| image10.png | 69 | QR, sección de bomba tradicional | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
+| image11.png | 78 | QR, sección de bomba tipo ignición | Embed insertado en M7 §7.3; reproducción en navegador pendiente de QA |
+| image12.png | 96 | QR/identificación de líneas y estado de reposo | Embed insertado en M7, junto a Sleep Mode; reproducción pendiente de QA |
+| image13.png | 98, 100 | Extracción compuesta errónea de candados para bloqueo/desbloqueo durante Sleep Mode | Excluida: no publicar como lámina compuesta. El usuario confirmó que la fuente original estaba recortada para mostrar iconos individuales; M7 utiliza los PNG lock/unlock individuales como referencias de botón. DOCX fuente sin alterar. |
+| image14.png | 108 | Advertencia/testigo de motor tras corte de bomba | Integrada en M7 como `assets/images/m7_testigo_motor.webp` (MAN-UX-PARTV-IMG-006C); WebP lossless, transparencia y alt verificados. QA visual responsive pendiente. |
+| image15.png | 125 | Tabla de fusibles; fuente indicada: Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
+| image16.png | 133 | Distribución de fusibles/relés Ford Territory 2025 | Retener: específico de modelo y fuente OEM |
+| image17.png | 151 | Fotografía de fusilera en el contexto Ford Territory 2025 | Retener: específico de modelo |
+| image18.png | 167 | Diagrama de relé recomendado para Ford Territory híbrido | Retener: diagrama técnico específico; validación independiente |
+| image19.png | 177 | Corte negativo de bobina de relé de ignición Ford Territory híbrido | Retener: intervención específica; no generalizar |
+| image20.jpg | 191 | Corte de ignición al BCM Toyota Tacoma | Retener: intervención específica al BCM; revisión OEM obligatoria |
+| image21.jpg | 191 | Corte de ignición al BCM Buick Evision | Retener: intervención específica al BCM; revisión OEM obligatoria |
+| image22.png | 212 | 6.5.4, bloqueo de arranque | Pendiente: identificar vehículo y correspondencia con el texto |
+| image23.png | 223 | Diagrama de relé para bloqueo de arranque | Retener hasta validar cada terminal y variante |
+| image24.png | 229, 260 | Icono de advertencia en dos posiciones | Duplicado exacto de assets/images/warning_icon.png; reutilizar el existente |
+| image25.png | 232 | 6.5.5, corte de ignición en motocicletas | Pendiente: identificar motocicleta/modelo y confirmar uso |
+| image26.png | 240 | Identificación del Kill Switch en mando derecho | Pendiente: confirmar modelo/contexto |
+| image27.png | 241 | Acceso al cableado del botón Kill Switch | Pendiente: confirmar modelo/contexto |
+| image28.png | 246 | Ejemplo rotulado Yamaha WR155 | Solo como caso específico, con validación técnica |
+| image29.png | 253 | QR, sección de métodos de apagado en motocicletas | Embed insertado en M7 §7.3, subsección Motocicletas; reproducción pendiente de QA |
+| image30.jpg | 265 | Señal de ahogador, Italika DM150 | Solo como caso específico, con validación técnica |
+| image31.png | 284 | Fusilera Honda Africa Twin 2022 | Retener: específico de modelo/año y fuente OEM |
+
+## Resultado del cotejo
+- Los diagramas de relé image4, image18 e image23 pertenecen a contextos diferentes; no son intercambiables ni sustituyen automáticamente los diagramas actuales de M7.
+- Las figuras de fusileras image5–7 y image15–17/image31 son ejemplos específicos o no identificados; no deben presentarse como universales.
+- Los ejemplos de BCM, Ford Territory híbrido, Yamaha WR155, Italika DM150 y BAIC X55 requieren conservar explícitamente su alcance por modelo y validar la fuente técnica.
+- image24 se reutiliza mediante el icono existente; no se crea duplicado.
+- Los cuatro QR se decodificaron y sus destinos se integraron como reproductores YouTube Privacy Enhanced Mode en M7. El usuario confirmó la propiedad de los videos. La reproducción efectiva, disponibilidad pública y restricciones de inserción requieren QA en navegador real; no se declara validación audiovisual del contenido.
+
+## Estado actualizado — 2026-12-02
+- La relación medio→párrafo fuente queda trazada.
+- image13 queda excluida como lámina compuesta; los dos iconos PNG individuales lock/unlock se utilizan en M7, M3 y M4 conforme a MAN-UX-IMG-LOCK-001. No reconstruir ni publicar la extracción compuesta.
+- image14 ya está integrada en M7 como `m7_testigo_motor.webp`; no solicitarla ni crear una copia adicional.
+- Los QR image10/11/12/29 están integrados como reproductores YouTube Privacy Enhanced Mode; reproducción, disponibilidad y restricciones de inserción siguen pendientes de QA en navegador real.
+- Las demás figuras técnicas mantienen sus restricciones de identificación de vehículo, validación OEM, seguridad y derechos. Esta matriz no autoriza su publicación.
+- La integración existente de image13/image14 consta en MAN-UX-PARTV-IMG-006C y en el checkpoint. Esta actualización solo corrige la trazabilidad documental; no modifica HTML, CSS ni assets.
+
+
+## Actualización de verificación — 2026-12-04 (MAN-UX-PARTV-IMG-006E/QR-011)
+- Se confirma en `modulos/modulo7.html` que los cuatro QR están representados por los embeds únicos `qtF-RcteLsk`, `gukqmK_ywoU`, `Cn7qpCiL9WU` e `IfSSr1jprfs`, con títulos y host `www.youtube-nocookie.com` correctos.
+- QA runtime `47347303505` SUCCESS: 84 ejecuciones, 0 incidencias; los cuatro frames respondieron HTTP 200, cargaron y expusieron elemento de video / `playerReady=true`. `playbackVerified=false`: no se simula reproducción audiovisual completa. Pages `47347302631` SUCCESS.
+- M7 tiene 11 etiquetas `img` en HTML, de las cuales 10 son informativas/visuales y una es icono decorativo con alt vacío. Las figuras de relé y cableado ya publicadas pertenecen a contexto anterior y permanecen con sus advertencias de no universalidad; no se sustituyen por medios de Parte V.
+- image13 se mantiene excluida como lámina compuesta; M7 usa los dos iconos individuales lock/unlock existentes. image14 está publicada como `m7_testigo_motor.webp`, con transparencia y alt descriptivo.
+- image24 es duplicado exacto de `warning_icon.png`; no duplicar.
+- La inspección individual y el mapa fuente→contexto de los 31 medios están completados. Las figuras técnicas no integradas siguen retenidas por falta de documentación OEM/variante exacta, confirmación de terminales/polaridad, procedencia/licencia o pertinencia contextual. La matriz registra la decisión de exclusión/retención; no constituye autorización para publicar.
+- No se realizan cambios en HTML/CSS/JS ni assets en esta actualización documental.

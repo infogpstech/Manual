@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Multímetro digital</title>
+  <desc id="desc">Ilustración referencial de un multímetro digital con pantalla, selector y puntas de prueba.</desc>
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f04b50"/>
+      <stop offset="1" stop-color="#b92332"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34424d"/>
+      <stop offset="1" stop-color="#202a33"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="28" fill="#f5f6f7"/>
+  <rect x="105" y="38" width="365" height="505" rx="48" fill="url(#case)" stroke="#8e202b" stroke-width="9"/>
+  <rect x="139" y="72" width="297" height="435" rx="30" fill="url(#panel)"/>
+  <rect x="166" y="100" width="243" height="112" rx="12" fill="#dce7df" stroke="#101820" stroke-width="8"/>
+  <text x="287" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#293b32">--.--</text>
+  <circle cx="287" cy="330" r="91" fill="#151d24" stroke="#7b8790" stroke-width="9"/>
+  <circle cx="287" cy="330" r="66" fill="#38434d" stroke="#aab2b8" stroke-width="5"/>
+  <path d="M287 330 L337 281" stroke="#f1f3f4" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="287" cy="330" r="13" fill="#e6e9eb"/>
+  <g fill="#eef1f3" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="287" y="229">V</text>
+    <text x="389" y="334">Ω</text>
+    <text x="287" y="442">A</text>
+  </g>
+  <path d="M215 490 C175 540 230 565 335 555 C460 545 525 465 720 120" fill="none" stroke="#252d35" stroke-width="13" stroke-linecap="round"/>
+  <path d="M287 490 C260 545 330 585 430 570 C530 555 600 465 635 90" fill="none" stroke="#e33440" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="215" cy="474" r="17" fill="#111820" stroke="#aeb7be" stroke-width="5"/>
+  <circle cx="287" cy="474" r="17" fill="#c9d1d6" stroke="#111820" stroke-width="5"/>
+  <circle cx="359" cy="474" r="17" fill="#c9d1d6" stroke="#111820" stroke-width="5"/>
+  <g transform="translate(600 90)">
+    <path d="M35 0 L48 190" stroke="#252d35" stroke-width="18" stroke-linecap="round"/>
+    <path d="M35 0 L48 190" stroke="#e33440" stroke-width="5" stroke-linecap="round"/>
+    <path d="M48 190 L54 225 L42 225 Z" fill="#252d35"/>
+    <rect x="18" y="-18" width="34" height="55" rx="12" fill="#e33440"/>
+  </g>
+  <g transform="translate(690 120)">
+    <path d="M30 0 L10 190" stroke="#252d35" stroke-width="18" stroke-linecap="round"/>
+    <path d="M30 0 L10 190" stroke="#111820" stroke-width="5" stroke-linecap="round"/>
+    <path d="M10 190 L4 225 L17 225 Z" fill="#252d35"/>
+    <rect x="13" y="-18" width="34" height="55" rx="12" fill="#252d35"/>
+  </g>
+</svg>

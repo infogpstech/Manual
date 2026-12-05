@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Introducción
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="manual-layout">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>1. Introducción</h1>
+   </header>
+   <main>
+    <section class="text-block" id="m1-introduccion" aria-labelledby="m1-introduccion-titulo">
+     <h2 id="m1-introduccion-titulo">Propósito del manual</h2>
+     <p>El presente manual técnico nace de la necesidad de estandarizar los procedimientos de instalación de sistemas GPS de rastreo y dispositivos de seguridad vehicular, ofreciendo una guía clara, práctica y profesional dirigida a técnicos instaladores. Constituye una recopilación estructurada de criterios técnicos y buenas prácticas orientadas a ejecutar instalaciones seguras, confiables y profesionalmente presentadas, sin pretender sustituir la formación especializada en electrónica vehicular.</p>
+     <p>Su propósito fundamental es elevar la calidad de las instalaciones, reducir errores operativos, mitigar riesgos eléctricos y asegurar el desempeño estable de los equipos en diversas tipologías de vehículos. El instalador encontrará orientaciones precisas para la identificación de señales eléctricas, el manejo adecuado del instrumental técnico, la aplicación de protocolos de conexión segura y la prevención de fallas críticas.</p>
+     <p>La información contenida proviene de experiencia directa en campo, procedimientos reales de instalación, diagnóstico electrónico automotriz y prácticas consolidadas en sistemas de rastreo y seguridad vehicular. Integra criterios destinados a preservar la integridad de los módulos electrónicos del vehículo, garantizando instalaciones ordenadas, funcionales y estéticamente cuidadas. La adopción de estos estándares permite eliminar errores frecuentes durante el proceso de conexión, proteger los sistemas electrónicos del vehículo, asegurar la durabilidad del trabajo realizado, unificar los tiempos de ejecución y fortalecer la imagen técnica de la empresa frente al cliente.</p>
+     <p>Este documento se concibe como una herramienta dinámica, actualizable conforme a la evolución tecnológica del sector, y constituye una base sólida para el desarrollo profesional del técnico en el ámbito de la electrónica vehicular.</p>
+    </section>
+    <button class="accordion" type="button">
+     1.1. Presaberes
+    </button>
+    <div class="panel" id="intro_manual_borrador_i">
+     <div class="text-block">
+      <h3>
+       Conceptos básicos del rastreo GPS
+      </h3>
+      <h4 id="m1-presaberes-que-es-rastreo-gps">1.1.1. ¿Qué es el Sistema de Rastreo GPS?</h4>
+      <p>Antes de iniciar el proceso de instalación, es fundamental comprender que el sistema de posicionamiento global (GPS) en el ámbito profesional no es una simple ayuda de navegación para el conductor, sino una herramienta crítica de telemetría y seguridad.</p>
+      <p>En el entorno automotriz actual, el dispositivo GPS funciona como un receptor de señales satelitales que permite la gestión de flotas, la recuperación de activos y el monitoreo de eventos en tiempo real.</p>
+      <h4 id="m1-presaberes-fundamentos-funcionamiento">1.1.2. Fundamentos de Funcionamiento</h4>
+      <ul>
+       <li><strong>Triangulación:</strong> El módulo GPS calcula su posición exacta (latitud, longitud y altitud) basándose en la diferencia de tiempo entre las señales recibidas de una red de satélites en órbita.</li>
+       <li><strong>Sincronización de Tiempo:</strong> El sistema depende de relojes atómicos ultra precisos en los satélites. El receptor ajusta la hora continuamente; cualquier interferencia en esta sincronización puede generar errores en el reporte de ubicación o rutas imprecisas.</li>
+      </ul>
+      <h4 id="m1-presaberes-componentes-vehiculo">1.1.3. Componentes del Sistema en el Vehículo</h4>
+      <p>Para el técnico instalador, es vital identificar los componentes que permiten la operación del equipo:</p>
+      <ul>
+       <li><strong>Módulo Receptor (GPS Tracker):</strong> Es el hardware principal que procesa las señales. A diferencia de los sistemas de navegación integrados, este módulo se instala de forma oculta y se integra a los sistemas eléctricos del vehículo.</li>
+       <li><strong>Antenas (GNSS y GSM):</strong>
+        <ul>
+         <li><strong>Antena GNSS (GPS):</strong> Se encarga de captar la señal de los satélites. Su ubicación es crítica: debe estar orientada hacia el exterior y libre de obstrucciones metálicas densas.</li>
+         <li><strong>Antena GSM/LTE:</strong> Permite que el dispositivo envíe la información procesada a la plataforma de monitoreo mediante la red de telefonía móvil.</li>
+        </ul>
+       </li>
+       <li><strong>Plataforma de Monitoreo:</strong> Es el software centralizado donde se reciben los datos para gestionar alertas de seguridad, recorridos y comandos remotos.</li>
+      </ul>
+      <h4 id="m1-presaberes-diferenciacion-usos">1.1.4. Diferenciación de Usos</h4>
+      <p>Es indispensable no confundir estas tecnologías:</p>
+      <ol>
+       <li><strong>Navegación:</strong> Ayuda visual al conductor para llegar a un destino (mapas).</li>
+       <li><strong>Rastreo y Seguridad:</strong> Sistema autónomo y oculto para ubicación en tiempo real, recuperación por robo y ejecución de acciones remotas (como el corte de combustible).</li>
+      </ol>
+      
+      <h4>
+       GPS vs. Rastreador (Tracker)
+      </h4>
+      <p>
+       Un navegador GPS sólo recibe señales. Un
+       <strong>
+        Rastreador
+       </strong>
+       recibe y
+       <strong>
+        transmite
+       </strong>
+       datos via celular (GSM/LTE). Sin SIM o cobertura, el equipo no reporta.
+      </p>
+      <ul>
+       <li>
+        <strong>
+         GNSS:
+        </strong>
+        Constelaciones GPS (EEUU), GLONASS (Rusia), Galileo (UE) y BeiDou (China).
+       </li>
+       <li>
+        <strong>
+         A-GPS:
+        </strong>
+        Usa la red celular para acelerar la fijación de satélites (TTFF).
+       </li>
+       <li>
+        <strong>
+         Identificadores:
+        </strong>
+        <strong>
+         IMEI
+        </strong>
+        (Serie del equipo) e
+        <strong>
+         ICCID
+        </strong>
+        (Serie del SIM).
+       </li>
+      </ul>
+      <p>
+       Antes de proceder con la práctica de instalación, es imperativo que el técnico domine los conceptos fundamentales de los sistemas de rastreo y seguridad vehicular. A diferencia de los navegadores GPS convencionales, los dispositivos abordados en este manual son unidades de telemática diseñadas para el monitoreo de ubicación, rastreo en tiempo real, inmovilización remota y gestión de flotas.
+      </p>
+      <ul>
+       <li>
+        <strong>
+         Posicionamiento Híbrido y Comunicación:
+        </strong>
+        Estos equipos no dependen exclusivamente de la señal satelital GPS. Funcionan mediante una arquitectura de tres pilares:
+        <ol>
+         <li>
+          <strong>
+           GNSS (GPS/GLONASS):
+          </strong>
+          Captación de señales satelitales para obtener coordenadas de alta precisión.
+         </li>
+         <li>
+          <strong>
+           Redes Móviles (GSM/LTE):
+          </strong>
+          Uso de módem celular integrado para transmitir los datos recolectados hacia servidores centrales y recibir comandos de control.
+         </li>
+         <li>
+          <strong>
+           LBS (Location Based Services):
+          </strong>
+          Triangulación por antenas de telefonía móvil, que permite obtener una ubicación aproximada incluso en lugares sin visión al cielo (sótanos, túneles) donde el GPS pierde señal.
+         </li>
+        </ol>
+       </li>
+       <li>
+        <strong>
+         Interacción de Sistemas y Seguridad:
+        </strong>
+        La unidad de rastreo procesa constantemente las coordenadas y el estado de los sensores (ignición, pánico). Esta información es enviada mediante la red celular hacia una plataforma de monitoreo. En caso de requerir seguridad activa, la plataforma envía un comando de vuelta al dispositivo que, mediante un relé externo, permite la inmovilización o apagado remoto del vehículo de forma segura.
+       </li>
+       <li>
+        <strong>
+         Electrónica Automotriz:
+        </strong>
+        Se requiere comprensión profunda de la Ley de Ohm, identificación de circuitos (ignición, accesorios, constante) y el uso correcto del multímetro y probador de línea.
+       </li>
+       <li>
+        <strong>
+         Sistemas del Vehículo:
+        </strong>
+        Conocimiento de la arquitectura eléctrica, ubicación de cajas de fusibles y protocolos de desarmado de interiores para evitar daños estéticos o estructurales.
+       </li>
+      </ul>
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+    
+    <button class="accordion" type="button">
+     1.2. Fundamentos de Electrónica Vehicular
+    </button>
+    <div class="panel" id="m1_fundamentos_electronica">
+     <div class="text-block">
+      <h3>1.2.1. Magnitudes Eléctricas</h3>
+      <ul>
+       <li>
+        <strong>
+         Voltaje (V):
+        </strong>
+        Diferencia de potencial. 12V (Ligeros), 24V (Pesados).
+       </li>
+       <li>
+        <strong>
+         Corriente (I):
+        </strong>
+        Flujo de electrones (Amperios).
+       </li>
+       <li>
+        <strong>
+         Potencia (P):
+        </strong>
+        P = V × I (Vatios).
+       </li>
+       <li>
+        <strong>
+         Ley de Ohm:
+        </strong>
+        V = I × R. Explica por qué una mala tierra causa caídas de voltaje.
+       </li>
+      </ul>
+      <h3>1.2.2. Señales Críticas</h3>
+      <ul>
+       <li>
+        <strong>
+         BAT+ (Constante):
+        </strong>
+        Siempre presente.
+       </li>
+       <li>
+        <strong>
+         IGN (Ignición):
+        </strong>
+        Presente en ON/START.
+       </li>
+       <li>
+        <strong>
+         Señales Analógicas:
+        </strong>
+        Varían de forma continua (0V a 12V). Ejemplo: Flotador de combustible analógico.
+       </li>
+       <li>
+        <strong>
+         Señales Digitales:
+        </strong>
+        Tienen sólo dos estados (ON/OFF o 0/1). Ejemplo: Botón de pánico o sensor de puerta.
+       </li>
+       <li>
+        <strong>
+         PWM:
+        </strong>
+        Señal pulsante (Luces modernas). No usar para reporte de ignición.
+       </li>
+      </ul>
+      <div class="warning-box">
+       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+       <div>
+        <strong>
+         REGLA DE FUSIBLES:
+        </strong>
+        <p>
+         Micro2, Mini y JCASE son estándares modernos. Use siempre Add-a-Fuse.
+        </p>
+       </div>
+      </div>
+      <h3>1.2.3. Cómo funciona el sistema eléctrico del vehículo</h3>
+      <p>El sistema eléctrico suministra, distribuye y controla la energía que necesitan el motor y los equipos del vehículo. En la mayoría de los vehículos convencionales, la energía se almacena en una o varias baterías y se distribuye mediante cables, fusibles, relés y módulos electrónicos. Cuando el motor está en funcionamiento, el sistema de carga contribuye a alimentar los consumidores y recuperar la energía utilizada de la batería.</p>
+      <p>El circuito eléctrico necesita un recorrido completo: la corriente sale de la fuente de alimentación, atraviesa el componente que realiza el trabajo y regresa por el conductor de retorno, que puede ser un cable dedicado o la conexión a masa del vehículo. Si el circuito se interrumpe, el componente deja de funcionar; si existe una resistencia no prevista en una conexión, puede producirse una caída de tensión y un funcionamiento irregular.</p>
+      <p>En los esquemas eléctricos se utiliza normalmente el sentido convencional de la corriente, desde el positivo hacia el negativo. El movimiento físico de los electrones en un conductor metálico ocurre en sentido contrario. Esta convención no cambia la forma de identificar la polaridad ni de interpretar las mediciones.</p>
+
+      <h3>1.2.4. Batería y almacenamiento de energía</h3>
+      <p>La batería almacena energía química y la entrega como energía eléctrica. Su función principal es proporcionar la corriente elevada que requiere el motor de arranque y alimentar los sistemas eléctricos cuando el motor está apagado. También ayuda a estabilizar la tensión del sistema durante los cambios de demanda eléctrica.</p>
+      <ul>
+       <li><strong>Borne positivo (+):</strong> punto de salida de la alimentación positiva hacia los circuitos del vehículo, normalmente protegido mediante fusibles principales o enlaces fusibles.</li>
+       <li><strong>Borne negativo (−):</strong> se conecta al sistema de retorno eléctrico y, en muchos vehículos, a la carrocería o al chasis mediante cables de masa.</li>
+       <li><strong>Terminales y conexiones:</strong> deben conservar un contacto firme y limpio. La corrosión, el aflojamiento o una conexión deteriorada pueden aumentar la resistencia y provocar caídas de tensión.</li>
+      </ul>
+      <p>La batería suele encontrarse en el compartimiento del motor, aunque algunos fabricantes la ubican en el maletero, debajo de un asiento o en otro compartimiento protegido. La posición y el tipo de batería deben confirmarse en la documentación del modelo. La cantidad de baterías y su conexión también determinan la tensión nominal del conjunto; este punto se desarrolla en el apartado de preinstalación del módulo 4.</p>
+
+      <h3>1.2.5. Sistema de carga y alternador</h3>
+      <p>En los vehículos convencionales con motor de combustión, el alternador transforma la energía mecánica del motor en energía eléctrica. Su salida se rectifica para alimentar el sistema de corriente continua y, junto con el regulador de tensión, permite mantener la alimentación de los consumidores y recargar la batería mientras el motor funciona.</p>
+      <p>El sistema de carga incluye, según el diseño del vehículo, el alternador, el regulador de tensión, la correa de accionamiento, el cableado, las conexiones y los elementos de protección. Una correa deteriorada, terminales corroídas, conexiones deficientes o una falla del alternador o del regulador pueden impedir que la batería recupere correctamente la energía utilizada.</p>
+      <p>Algunos vehículos modernos utilizan estrategias de carga inteligente que modifican la tensión de carga según las condiciones de funcionamiento. Por ello, no debe diagnosticarse el alternador a partir de un único valor universal; las comprobaciones y los valores aceptables deben compararse con la información técnica del fabricante. El diagnóstico detallado del sistema de carga corresponde al módulo de diagnóstico.</p>
+
+      <h3>1.2.6. Distribución de energía, fusibles y fusileras</h3>
+      <p>La energía de la batería se distribuye a los diferentes circuitos mediante conductores y puntos de distribución. Las cajas de fusibles, también llamadas fusileras, agrupan elementos de protección y, según el diseño, relés y conexiones de distribución. Es habitual encontrar una caja en el compartimiento del motor y otra en el habitáculo, debajo del tablero o en un lateral; algunos modelos incorporan ubicaciones adicionales.</p>
+      <p>El fusible protege el conductor y el circuito frente a una corriente superior a la prevista, interrumpiendo el paso de corriente cuando se supera su capacidad de protección. No aumenta la capacidad del circuito ni debe sustituirse por otro de mayor amperaje para evitar que se funda. El tipo y la capacidad del fusible deben corresponder al diseño original y a la documentación del vehículo.</p>
+      <p>La ubicación, distribución y denominación de los fusibles varían entre fabricantes, modelos y años. Para identificar un circuito se debe consultar el diagrama de la tapa, el manual o el esquema eléctrico correspondiente; no se debe deducir su función únicamente por la posición o el color del fusible. Los tipos de fusibles y los criterios de conexión para la instalación se amplían en los módulos de instalación y herramientas.</p>
+
+      <h3>1.2.7. Relés y control de cargas eléctricas</h3>
+      <p>Un relé es un interruptor accionado eléctricamente. En un relé electromecánico, una corriente de control energiza una bobina y produce el movimiento de un contacto que abre o cierra otro circuito. De esta manera, una señal de control puede accionar una carga sin que toda la corriente de esa carga tenga que circular por el interruptor de mando.</p>
+      <p>Los relés pueden encontrarse en las cajas de fusibles, en módulos de distribución o integrados en arneses y conjuntos eléctricos. Su función y disposición de terminales dependen del vehículo y del componente instalado. Antes de identificar o intervenir un relé, debe consultarse el diagrama correspondiente; la numeración de terminales y las configuraciones de conexión se explican en el módulo 4.</p>
+
+      <h3>1.2.8. Masa o retorno eléctrico</h3>
+      <p>La masa es el camino de retorno de la corriente hacia el negativo de la batería. En muchos vehículos, la carrocería y el chasis forman parte de este recorrido mediante puntos de conexión metálicos y cables de masa. Otros circuitos utilizan conductores de retorno dedicados, por lo que no debe suponerse que cualquier pieza metálica constituye un punto de masa válido.</p>
+      <p>Una conexión de masa floja, corroída, pintada o con contacto insuficiente puede introducir resistencia, provocar caídas de tensión y generar fallas intermitentes. La ubicación de los puntos de masa varía según el diseño y suele documentarse en los diagramas eléctricos. Para una instalación, se debe utilizar únicamente un punto cuya función y continuidad hayan sido verificadas mediante el procedimiento y las herramientas correspondientes.</p>
+
+      <h3>1.2.9. Tipos de alimentación y señales habituales</h3>
+      <p>Los circuitos del vehículo no permanecen todos energizados en las mismas condiciones. Para comprender la integración de un equipo GPS, es importante distinguir las líneas de alimentación y las señales de estado:</p>
+      <ul>
+       <li><strong>Alimentación constante (BAT+):</strong> mantiene tensión aunque el vehículo esté apagado, siempre que la batería y el circuito estén en condiciones normales.</li>
+       <li><strong>ACC (accesorios):</strong> se activa en la posición o condición destinada a alimentar determinados accesorios. Su comportamiento depende del sistema de encendido del vehículo.</li>
+       <li><strong>IGN (ignición):</strong> indica una condición de encendido definida por el fabricante. No siempre equivale a que el motor esté en marcha.</li>
+       <li><strong>Señales de control:</strong> pueden ser positivas, negativas, analógicas, digitales o pulsadas. En vehículos modernos algunas se gestionan mediante módulos electrónicos y redes de comunicación, por lo que no deben tratarse como líneas convencionales sin confirmar su naturaleza.</li>
+      </ul>
+      <p>Las denominaciones BAT+, ACC e IGN describen funciones eléctricas, no colores universales de cable. La identificación debe realizarse con el diagrama y las comprobaciones indicadas para el vehículo. Los procedimientos de identificación y conexión se desarrollan en los módulos correspondientes.</p>
+
+      <h3>1.2.10. Ubicación orientativa de los componentes eléctricos</h3>
+      <div class="table-scroll" role="region" aria-label="Ubicación habitual de componentes eléctricos del vehículo" tabindex="0">
+       <table class="control-table">
+        <thead><tr><th scope="col">Componente</th><th scope="col">Función principal</th><th scope="col">Ubicación habitual orientativa</th></tr></thead>
+        <tbody>
+         <tr><th scope="row">Batería</th><td>Almacena y suministra energía eléctrica.</td><td>Compartimiento del motor, maletero o debajo de un asiento.</td></tr>
+         <tr><th scope="row">Alternador</th><td>Genera energía eléctrica cuando el motor está funcionando y contribuye a recargar la batería.</td><td>Compartimiento del motor, acoplado al motor y accionado normalmente por una correa.</td></tr>
+         <tr><th scope="row">Fusilera principal</th><td>Distribuye y protege circuitos de potencia.</td><td>Compartimiento del motor, cerca de la batería u otra zona definida por el fabricante.</td></tr>
+         <tr><th scope="row">Fusilera del habitáculo</th><td>Protege y distribuye circuitos de accesorios y sistemas interiores.</td><td>Debajo del tablero, en un lateral del tablero o detrás de una cubierta.</td></tr>
+         <tr><th scope="row">Relés</th><td>Conmutan circuitos eléctricos mediante una señal de control.</td><td>En cajas de fusibles, módulos de distribución o arneses específicos.</td></tr>
+         <tr><th scope="row">Puntos de masa</th><td>Proporcionan el retorno eléctrico hacia el negativo de la batería.</td><td>En carrocería, chasis, compartimiento del motor o puntos definidos en el arnés.</td></tr>
+         <tr><th scope="row">Módulos electrónicos</th><td>Supervisan y controlan funciones del motor, carrocería y otros sistemas.</td><td>En distintas zonas del vehículo, según el sistema y el fabricante.</td></tr>
+        </tbody>
+       </table>
+      </div>
+      <p class="table-scroll-hint">Desliza horizontalmente para consultar las columnas.</p>
+      <div class="warning-box">
+       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+       <div><strong>Importante: la ubicación no es universal</strong><p>La disposición de baterías, fusileras, relés, puntos de masa y módulos cambia según la marca, el modelo, el año y la versión del vehículo. Esta tabla ofrece referencias generales, no instrucciones para intervenir. Antes de conectar o modificar un circuito, confirme su función en el diagrama eléctrico y siga el procedimiento vigente del manual.</p></div>
+      </div>
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+
+    <button class="accordion" type="button">
+     1.3. Conocimientos y habilidades básicas para la instalación
+    </button>
+    <div class="panel" id="m1-conocimientos-habilidades">
+     <div class="text-block">
+      <p>Antes de realizar una instalación, el técnico debe contar con conocimientos y habilidades que le permitan trabajar de forma ordenada, proteger los sistemas originales del vehículo y documentar correctamente el servicio.</p>
+      <ol>
+       <li><strong>Fundamentos de electricidad vehicular:</strong> comprender los conceptos básicos de voltaje, corriente y resistencia, así como el comportamiento general de los circuitos eléctricos.</li>
+       <li><strong>Familiaridad con los sistemas del vehículo:</strong> reconocer los componentes principales del sistema eléctrico y mecánico, como la batería, la caja de fusibles y los sistemas de arranque. También debe conocer las precauciones para trabajar con vehículos de transmisión manual y automática.</li>
+       <li><strong>Manejo de herramientas:</strong> conocer el uso y las limitaciones de herramientas manuales y de diagnóstico, especialmente el multímetro y el probador de línea. Consultar el M5 para las características y precauciones de cada herramienta.</li>
+       <li><strong>Interpretación de diagramas:</strong> comprender la información de esquemas eléctricos y documentación técnica del fabricante. La selección de conexiones debe basarse en el diagrama correspondiente al vehículo, no en suposiciones ni en colores universales.</li>
+       <li><strong>Seguridad y prevención de riesgos:</strong> aplicar medidas para evitar cortocircuitos, daños en módulos electrónicos y lesiones personales. Cada intervención debe seguir el procedimiento autorizado y mantener las conexiones correctamente protegidas.</li>
+       <li><strong>Comunicación y documentación:</strong> interactuar profesionalmente con el cliente, registrar las condiciones iniciales del vehículo y documentar el servicio mediante la Orden de Trabajo y las evidencias requeridas.</li>
+       <li><strong>Diagnóstico y resolución de problemas:</strong> observar los síntomas, analizar la información disponible y distinguir cuándo una anomalía requiere detener el trabajo y solicitar apoyo técnico.</li>
+      </ol>
+      <p>Estas competencias se desarrollan en los módulos de herramientas, recepción, instalación y diagnóstico. Esta sección funciona como una guía de conocimientos previos y no sustituye los procedimientos específicos de cada etapa.</p>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     1.4. Glosario de términos operativos
+    </button>
+    <div class="panel" id="m1-glosario-terminos">
+     <div class="text-block">
+      <p>Este glosario reúne los términos utilizados en las órdenes de trabajo y en los procedimientos de instalación, mantenimiento y atención de servicios GPS. Su finalidad es facilitar una comunicación técnica clara y mantener criterios uniformes entre el personal.</p>
+      <div class="table-scroll" role="region" aria-label="Glosario de términos operativos" tabindex="0">
+       <table class="control-table">
+        <thead>
+         <tr><th scope="col">Término</th><th scope="col">Definición</th></tr>
+        </thead>
+        <tbody>
+         <tr><th scope="row">Instalación nueva</th><td>Montaje y conexión inicial de un dispositivo GPS y de los accesorios autorizados en un vehículo.</td></tr>
+         <tr><th scope="row">Desinstalación</th><td>Retiro técnico del equipo y sus accesorios, con revisión y restauración de los circuitos intervenidos según el procedimiento aplicable.</td></tr>
+         <tr><th scope="row">Reinstalación</th><td>Instalación nuevamente de un equipo que ya había sido retirado, previa comprobación del estado del cableado, los componentes y la compatibilidad.</td></tr>
+         <tr><th scope="row">Traspaso</th><td>Retiro del sistema de rastreo de un vehículo para instalarlo en otro, actualizando los datos del nuevo vehículo y del servicio en los registros correspondientes.</td></tr>
+         <tr><th scope="row">Revisión por falla</th><td>Proceso de diagnóstico para identificar y corregir un problema del dispositivo, sus accesorios, la instalación o la comunicación.</td></tr>
+         <tr><th scope="row">Revisión preventiva</th><td>Inspección programada del estado de las conexiones, el cableado, la batería de respaldo y las funciones del equipo.</td></tr>
+         <tr><th scope="row">Bloqueo de motor</th><td>Función de seguridad que, cuando está autorizada y es compatible con el vehículo, permite inmovilizarlo mediante un sistema de control previamente validado.</td></tr>
+         <tr><th scope="row">Apertura de seguros</th><td>Función que permite accionar el sistema de cierre centralizado del vehículo mediante una orden remota, cuando el equipo y el vehículo son compatibles.</td></tr>
+         <tr><th scope="row">Botón de pánico (SOS)</th><td>Accesorio que permite enviar una señal de alerta al centro de monitoreo cuando se activa.</td></tr>
+         <tr><th scope="row">Consulta de ubicación</th><td>Solicitud o visualización de la posición reportada por el dispositivo en la plataforma de monitoreo.</td></tr>
+         <tr><th scope="row">Pruebas manuales</th><td>Comprobaciones realizadas en el vehículo para verificar alimentación, señales y funcionamiento de las conexiones y accesorios instalados.</td></tr>
+         <tr><th scope="row">Pruebas de plataforma</th><td>Validaciones coordinadas con el centro de monitoreo para confirmar la recepción de ubicación, eventos y funciones habilitadas en el servicio.</td></tr>
+         <tr><th scope="row">Orden de Trabajo (OT)</th><td>Registro operativo del servicio solicitado y realizado, que contiene los datos del cliente y del vehículo, el trabajo efectuado, los componentes instalados y las observaciones.</td></tr>
+         <tr><th scope="row">Datos de instalación</th><td>Información técnica y logística necesaria para preparar el servicio, identificar correctamente el vehículo y comprobar que los componentes correspondan a la instalación solicitada.</td></tr>
+        </tbody>
+       </table>
+      </div>
+      <p class="table-scroll-hint">Desliza horizontalmente para consultar las columnas.</p>
+      <p>Los términos describen actividades generales. Los procedimientos específicos, las autorizaciones y las comprobaciones requeridas se desarrollan en los módulos correspondientes.</p>
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">↑ Volver al inicio del módulo</a>
+     </div>
+    </div>
+   </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>

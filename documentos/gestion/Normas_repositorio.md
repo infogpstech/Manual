@@ -1,0 +1,79 @@
+# Normas de desarrollo del repositorio
+
+## Ciclo obligatorio
+1. Registrar la tarea en `documentacion/Tareas_activas.md` (crear archivo si falta), conservando requisitos y detalle.
+2. Investigar soluciones similares, herramientas, plataformas, funciones, requisitos técnicos, opiniones, incidencias y sugerencias. Documentar fuente y fecha; distinguir evidencia de hipótesis. Si la consulta externa no está disponible, registrar la limitación y no inventar fuentes.
+3. Traducir hallazgos a requisitos técnicos verificables.
+4. Actualizar la tarea con requisitos iniciales y derivados.
+5. Auditar los archivos antes de editar; comprobar cumplimiento, ausencia, implementación parcial, dependencias y riesgos.
+6. Registrar auditoría y hallazgos.
+7. Diseñar y documentar un plan por fase en `documentacion/Plan_implementacion_Px.md`.
+8. Respaldar archivos de trabajo antes de cambios; no versionar copias temporales.
+9. Registrar checkpoint de inicio (sesión, checkpoint, fase y tarea) y commit documental equivalente.
+10. Implementar cambios controlados.
+11. Comparar contra respaldos para detectar regresiones y cambios fuera del alcance.
+12. CodeReview: sintaxis, lógica, dependencias, código duplicado, funciones huérfanas, errores y condiciones de carrera. Corregir y repetir hasta aprobar.
+13. Pruebas locales con GitHub Actions, CLI, Node u otros medios adecuados. Los bloqueos deben resolverse cambiando método, no debilitando calidad.
+14. Registrar cambios y resultados en `CHANGESLOGS.md`.
+15. Eliminar respaldos temporales.
+16. Checkpoint final con IDs, fase, tarea, estado, pendientes y próxima tarea; commit equivalente.
+17. Continuar con la siguiente tarea/fase automáticamente, cuando el alcance y el acceso permitan hacerlo sin comprometer calidad.
+
+## Beta y bloqueos
+- Las verificaciones que requieren desplegar servicios de Apps Script se realizarán en beta y no mantendrán por sí solas una tarea abierta.
+- Bloqueos de pruebas locales o GitHub Actions no detienen el ciclo: diagnosticar, usar alternativa, corregir y probar de nuevo.
+- Resolver bloqueos de escritura/comunicación con GitHub mediante estrategias compatibles con permisos; no simular acciones exitosas.
+
+## CSS, UX y visual
+- CSS en archivos dedicados y centralizados; no duplicar bloques o reglas de un mismo elemento.
+- Botones compactos, consistentes, con nombres cortos y claros; evitar labels descriptivos extensos.
+- Sombras, si se usan, únicamente grises discretos. Paleta sobria, contraste suficiente y animaciones coherentes/no intrusivas.
+- Evitar espacios innecesarios en tarjetas, divs, botones, imágenes y textos. Texto del manual justificado.
+- Imágenes fieles a su fuente, tamaño y ubicación; responsive y sin bloquear la lectura en móvil.
+- Navegación diferenciada para escritorio y móvil, enlaces internos funcionales y títulos que identifiquen el tema.
+- Logo Tracklink de tamaño consistente, encabezado compacto y pie de página discreto con autoocultación solo si no perjudica accesibilidad.
+
+## Reglas de gestión documental
+- **checkpoint.md:** mantener normas y hasta 30 registros recientes; trasladar registros antiguos a histórico sin borrar normas.
+- **Tareas_activas.md:** tareas con ID, fase, requisitos iniciales y requisitos derivados de investigación, auditoría, plan, estado y pendientes. No eliminar registros. Si supera 10,000 caracteres, continuar en `Tareas_activas_2.md` y sucesivos.
+- **Planes:** un documento por fase en `documentacion/`.
+- **Changelog:** registros incrementales; no borrar entradas previas.
+- Marcar tareas como completadas solo tras la implementación y pruebas correspondientes; declarar limitaciones beta explícitamente.
+
+
+## Normas editoriales y de interpretación del contenido técnico
+- No agregar términos, obligaciones, advertencias ni interpretaciones legales que no estén expresamente establecidos en el manual o solicitados por el responsable del proyecto. No convertir una instrucción técnica en una explicación o requisito legal por iniciativa propia.
+- Las ampliaciones permitidas son de carácter técnico: pueden aclarar procedimientos, conceptos, dependencias, riesgos técnicos y criterios de verificación, siempre que respeten el alcance, los términos y el sentido indicados por el manual. No sustituir términos del manual por conceptos distintos ni inferir reglas que no estén documentadas.
+- Si un tema no está suficientemente definido, conservar el criterio escrito y señalar la ambigüedad para consulta; no completarla con suposiciones legales ni con interpretaciones personales.
+- Micrófono: respetar la instrucción operativa del manual. El técnico coordina y trata el servicio únicamente con el titular del vehículo/contrato o la persona contratante indicada; no debe comunicar la existencia o el servicio del micrófono a conductores, usuarios u otras personas ajenas al contrato. No añadir explicaciones legales ni requisitos individuales de autorización que no figuren en el manual.
+
+- **Prevalencia de los procesos del manual:** ninguna explicación, aclaración, recomendación o interpretación técnica puede contradecir, sustituir ni alterar un proceso establecido en el manual. Las explicaciones pueden ampliar o aclarar conceptos, pero los pasos, restricciones y decisiones operativas deben conservarse tal como están definidos. Si una explicación parece entrar en conflicto con un proceso, prevalece el proceso documentado; se debe señalar la discrepancia y consultar antes de proponer cambios.
+- **Desconexión de batería:** respetar la recomendación del manual de no desconectar la batería. La razón técnica indicada es que, en determinados modelos, desconectarla y volverla a conectar puede encender testigos del tablero. En algunos vehículos Honda, esos testigos solo se apagan después de conducir el vehículo; el técnico no tiene permitido conducirlo. Este ejemplo debe considerarse al explicar o revisar el procedimiento: no recomendar la desconexión como alternativa ni resolver la aparición de testigos indicando que el técnico conduzca el vehículo. No convertir el ejemplo en una regla universal para todos los modelos; conservar el alcance indicado por el manual.
+
+
+## Flujo de implementación visual-first y QA proporcional
+
+La prioridad del ciclo es implementar mejoras y contenido útil. Las verificaciones deben aportar evidencia proporcional al riesgo y no convertirse en una fase repetitiva que desplace la implementación.
+
+- Antes de modificar, inspeccionar directamente el código, estructura, contenido, estilos, recursos y dependencias relacionados con el alcance.
+- Para cambios visuales, crear o actualizar un mockup/página de previsualización que reutilice los estilos y componentes reales siempre que sea viable. Revisar visualmente escritorio y móvil, incluyendo dimensiones y proporciones de imágenes, alineación, ubicación, márgenes, espaciado, iconos, desbordamientos y jerarquía del contenido.
+- Verificar en el código y en la previsualización que el contenido solicitado realmente se haya incorporado y que no se haya perdido ni duplicado contenido existente.
+- Corregir los defectos encontrados durante la inspección y volver a revisar únicamente el área afectada.
+- Ejecutar validaciones automatizadas selectivas según el tipo, alcance y riesgo del cambio. Preferir comprobaciones locales, rápidas y focalizadas; reservar suites completas para cambios transversales, regresiones relevantes o cierres que realmente las requieran.
+- No repetir suites completas cuando el código y el alcance no hayan cambiado de forma relevante. Aprovechar resultados recientes y evidencia vigente.
+- Esta norma no autoriza a omitir controles necesarios, reducir cobertura/umbrales, silenciar errores ni declarar aprobaciones sin evidencia. Registrar qué se inspeccionó, qué pruebas se ejecutaron y cuáles quedaron pendientes.
+
+## Gestión eficiente de memoria y artefactos
+
+Para reducir el consumo de RAM durante el desarrollo y las sesiones de revisión, aplicar estas medidas sin reducir la cobertura ni la calidad:
+
+- Consultar únicamente los archivos, rutas y rangos necesarios; evitar listar o descargar directorios completos cuando baste una consulta dirigida.
+- Leer los archivos grandes individualmente y por rangos cuando sea posible. No mantener varios documentos extensos ni varios artefactos abiertos/procesados simultáneamente.
+- Preferir metadatos, resúmenes, resultados de jobs y fragmentos de logs antes de descargar artefactos completos. Descargar solo el artefacto estrictamente necesario para una inspección que no pueda resolverse de otra manera.
+- Evitar descargar ZIP, capturas o reportes voluminosos si su contenido puede verificarse mediante los logs, conteos, informes resumidos o una selección pequeña de archivos. No descargar artefactos de cientos de MB de forma rutinaria.
+- Filtrar y resumir los resultados en el momento de la consulta; no imprimir ni conservar en el contexto el contenido completo de archivos extensos cuando solo se necesitan secciones concretas.
+- Limitar la concurrencia cuando las respuestas sean grandes. Las consultas paralelas se reservan para metadatos o archivos pequeños; procesar de forma secuencial los documentos y artefactos voluminosos.
+- Evitar volver a descargar archivos cuyo SHA/blob no haya cambiado. Usar los SHA de Git para comprobar identidad y detectar cambios.
+- No generar copias, capturas, exportaciones ni archivos intermedios innecesarios. Eliminar los temporales creados para análisis al finalizar, según el ciclo de limpieza.
+- En QA, conservar evidencia suficiente y trazable. Reducir memoria mediante selección de logs y artefactos, no desactivando suites, reduciendo casos, relajando umbrales ni declarando pruebas no ejecutadas como aprobadas.
+- No cambiar compresión, tamaño, cantidad o retención de artefactos de GitHub Actions sin una auditoría y tarea específica que demuestre que no se pierde evidencia necesaria.
