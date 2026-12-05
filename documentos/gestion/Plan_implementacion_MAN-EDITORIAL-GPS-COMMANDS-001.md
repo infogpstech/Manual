@@ -19,4 +19,11 @@ Completada. El único bloque de comandos SMS específicos está en M1, líneas 7
 - Registrar el resultado y actualizar checkpoint.
 
 ## Estado
-Pendiente de implementación. Sin cambios productivos realizados.
+COMPLETADA — implementación, revisión de contenido y QA automatizado verificados el 2026-12-05.
+
+## Evidencia de cierre
+- Commit de implementación: `77b3320e5c31fe84950c327c3a074159463a5ec0`.
+- Búsqueda M1–M10: 0 ocurrencias de `AT+APN`, `AT+SERVER`, `AT+REPORT` y «Configuración vía SMS».
+- Chromium run `47135012339`: axe, navegación/teclado y responsive SUCCESS.
+- Nu HTML Checker run `47522222484`: 0 errores/0 warnings. Pages run `47542200843`: SUCCESS.
+- Sin cambios adicionales de producción en el cierre documental.

@@ -50,3 +50,10 @@ Auditoría completada; no se ha modificado aún el contenido productivo.
 - Se conservaron las secciones adyacentes, definiciones IMEI/ICCID y referencias generales de M6/M10.
 - No se modificaron CSS, JavaScript ni otros módulos.
 - Diff limitado al rango auditado; búsqueda global, Code Review y QA final pendientes.
+
+
+## Verificación final — 2026-12-05
+- La eliminación se encuentra aplicada desde el commit `77b3320e5c31fe84950c327c3a074159463a5ec0`.
+- Revisión del contenido vigente M1–M10: cero ocurrencias de los tres comandos y del encabezado «Configuración vía SMS». Las definiciones generales IMEI/ICCID y referencias conceptuales no operativas se conservan.
+- QA del commit de implementación: workflow Chromium `47135012339` SUCCESS (axe, navegación/teclado y responsive). QA posterior de HTML5 `47522222484` SUCCESS (0 errores/0 warnings); QA visual posterior `47541808858` SUCCESS; Pages `47542200843` SUCCESS.
+- Code Review del alcance: favorable; el cambio sigue delimitado al bloque identificado. **Estado: COMPLETADA.**

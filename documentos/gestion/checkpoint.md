@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `d41ec49041b281d682df5402d946cb795b0676f6`; MAN-UX-A11Y-105 y QA completo (axe, navegación/teclado y responsive) SUCCESS; Pages build/deploy SUCCESS. Pendientes manuales de accesibilidad y Beta permanecen abiertos.
+- Último HEAD verificado: `91f344b289b4b3e9946c6e68c4f8df6887226813`; QA responsive/axe/navegación y Pages SUCCESS. MAN-UX-A11Y-105 cerrada en alcance automatizado; tareas editoriales de comandos SMS y Beta M11 en revisión documental.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -278,3 +278,12 @@
 - MAN-UX-A11Y-105 queda cerrada para resumen y validación automatizada; UX013-E sigue abierta para lector de pantalla real, revisión visual del prototipo editorial y reproductor externo M7. Beta física sigue pendiente.
 - No se descargaron artefactos grandes ni se modificó código productivo en este cierre.
 - Próximo: continuar tareas abiertas no bloqueadas del registro; no repetir suites completas sin cambios relevantes.
+
+
+## MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001 — cierre verificado (2026-12-05)
+- HEAD de inicio: `91f344b289b4b3e9946c6e68c4f8df6887226813`; rama de trabajo `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
+- Implementación original en commit `77b3320e5c31fe84950c327c3a074159463a5ec0`: retiro exclusivo del bloque de configuración SMS y comandos AT no universales de M1.
+- Revisión del HEAD actual: M1 conserva continuidad entre «Diferenciación de Usos» y «GPS vs. Rastreador»; definiciones generales IMEI/ICCID y contenido posterior permanecen. Búsqueda literal en M1–M10: 0 ocurrencias de `AT+APN`, `AT+SERVER`, `AT+REPORT` y «Configuración vía SMS».
+- QA del commit de implementación: workflow Chromium run `47135012339` SUCCESS; axe, navegación/teclado y responsive SUCCESS. Regresión posterior: Nu HTML Checker run `47522222484` SUCCESS (0 errores/0 warnings); QA visual run `47541808858` SUCCESS; Pages run `47542200843` SUCCESS.
+- Auditoría y plan actualizados para corregir su estado contradictorio. MAN-EDITORIAL-GPS-COMMANDS-001 COMPLETADA. Sin cambios productivos adicionales en este cierre.
+- Próximo: revisar la tarea Beta M11 y los demás pendientes manuales sin simular pruebas de navegador/dispositivo.

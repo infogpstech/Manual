@@ -96,3 +96,11 @@ Base protegida: `main` (NO MODIFICAR).
 - axe-core: job `145741521149` SUCCESS; 28 escaneos, 0 violaciones, 0 críticas/serias; estado REVIEW por reglas incomplete detalladas en el informe.
 - GitHub Pages build/deploy: run `47542200843` SUCCESS sobre commit `d41ec49041b281d682df5402d946cb795b0676f6`.
 - **Estado:** MAN-UX-A11Y-105 COMPLETADA en su alcance automatizado. Se mantienen pendientes independientes: lector de pantalla real (M3/M7/M8/M10), revisión del iframe cross-origin M7, revisión visual del mockup editorial y pruebas Beta en dispositivos físicos.
+
+
+## MAN-EDITORIAL-GPS-COMMANDS-001 — cierre de verificación (2026-12-05)
+- **Estado:** COMPLETADA para implementación, revisión de contenido y QA automatizado.
+- Commit de implementación: `77b3320e5c31fe84950c327c3a074159463a5ec0`; diff productivo limitado al bloque SMS/APN/Servidor/Frecuencia de M1.
+- Revisión actual M1–M10: cero ocurrencias de `AT+APN`, `AT+SERVER`, `AT+REPORT` y «Configuración vía SMS». Se conservan conceptos generales IMEI/ICCID y las referencias conceptuales/administrativas de otros módulos.
+- QA Chromium run `47135012339`: axe, navegación/teclado y responsive SUCCESS. Regresión de HTML5 run `47522222484`: 0 errores/0 warnings. Pages run `47542200843`: SUCCESS.
+- Auditoría y plan sincronizados con el estado real; no se requieren cambios adicionales en producción.
