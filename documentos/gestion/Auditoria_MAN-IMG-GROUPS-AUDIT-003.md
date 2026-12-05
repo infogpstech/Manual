@@ -51,3 +51,9 @@ Cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 con su texto y fuente, 
 - En `modulos/modulo2.html`, el grupo contiguo de líneas 116–120 muestra primero `m1_modelos_de_gps_y_sus_funciones_6.png`, cuyo propio rótulo es «IMAGEN 3», y después `m1_modelos_de_gps_y_sus_funciones_5.png`, que contiene «IMAGEN 1» y «IMAGEN 2».
 - La fuente `Manual Borrador_parte I.docx` confirma que el texto presenta primero las imágenes 1 y 2 de la disposición de pines del conector y después la infografía lateral identificada como Imagen 3. Evidencia: artifact `15933674195`, archivo `docx_image_context.tsv` y extracción textual de la Parte I.
 - Se crea MAN-IMG-GROUP-ORDER-004 para invertir únicamente el orden de esos dos contenedores. No se cambia el contenido ni se interpreta el pinout.
+
+
+## Continuidad — cierre de MAN-UX-DASHCAM-ALT-016 y hallazgo M2
+- MAN-UX-DASHCAM-ALT-016 queda completada en alcance automatizado: responsive 136/136, navegación 230/230, HTML5 SUCCESS, axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete), Pages SUCCESS.
+- M2 grupo GV300: corregido el orden de imagen 1/2 antes de imagen 3 mediante MAN-IMG-GROUP-ORDER-004. Code Review favorable; QA Chromium del commit funcional en curso.
+- M3 par exterior ya inspeccionado. Pendiente reauditar bloques consecutivos en M4/M5/M7 y confirmar el resultado de QA del commit M2.

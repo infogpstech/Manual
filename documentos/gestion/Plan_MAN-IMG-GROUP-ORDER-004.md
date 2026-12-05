@@ -18,3 +18,8 @@ Fuera de alcance: corregir pines, colores, funciones eléctricas o contenido té
 - Orden corregido: imagen 1/2 → imagen 3.
 - El resto de M2 coincide con el backup exacto al excluir los dos contenedores movidos.
 - Pendiente: Code Review final y workflows HTML5/Chromium/Pages.
+
+
+## Validación inicial
+- HTML5 run `47524748899` SUCCESS.
+- Chromium responsive/navegación/axe run `47524748894` en ejecución. Esperar resultados antes del cierre.

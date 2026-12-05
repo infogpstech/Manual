@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `95d90f3bc84ac72adf8647d5268523e5cb04040d`; se inicia corrección puntual del orden de figuras M2. `main` permanece protegida y sin cambios.
+- Último HEAD verificado: `25df091a59d48c18541ad0cc6c5886837009a4c1`; MAN-UX-DASHCAM-ALT-016 completada y MAN-IMG-GROUP-ORDER-004 implementada con QA Chromium en curso. `main` permanece protegida y sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -234,9 +234,10 @@
 - HTML5 run `47523880589` SUCCESS: Nu HTML Checker exit 0, 154 mensajes informativos, 0 errores y 0 warnings; JS syntax PASS; CSS tinycss2 0 errores.
 - Navegación/teclado run `47523880703`: 230/230 PASS. axe-core: 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por comprobaciones incompletas.
 - Pages run `47523880259` SUCCESS (build/deploy).
-- Responsive Chromium del mismo run `47523880703` continúa en ejecución; no cerrar la tarea ni declarar 136/136 hasta consultar su conclusión.
+- Responsive Chromium run `47523880703` SUCCESS: 136 ejecuciones, 0 incidencias. MAN-UX-DASHCAM-ALT-016 queda COMPLETADA en su alcance automatizado.
 - Los siete assets mantienen sus SHA originales; diff normalizado confirma solo siete atributos alt. Datos de formulario con apariencia personal/vehicular quedan pendientes de confirmar como ficticios o anonimizar por tarea independiente.
-- Próximo: obtener conclusión responsive y cerrar MAN-UX-DASHCAM-ALT-016; continuar auditoría visual de grupos de imágenes M1–M11.
+- Cierre MAN-UX-DASHCAM-ALT-016: HTML5, JS/CSS, navegación 230/230, responsive 136/136, axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete) y Pages SUCCESS. Beta física/lector de pantalla y confirmación de anonimización del formulario siguen como seguimientos independientes.
+- MAN-IMG-GROUP-ORDER-004: implementación aplicada en commit `25df091a59d48c18541ad0cc6c5886837009a4c1`; HTML5 run `47524748899` SUCCESS; Chromium run `47524748894` en ejecución.
 
 
 ## MAN-CP-MAN-IMG-GROUPS-AUDIT-003 — reauditoría visual sobre HEAD actual (2026-12-05)
@@ -252,5 +253,5 @@
 - **Implementación aplicada:** en M2 §Serie GV300 se movió el bloque `m1_modelos_de_gps_y_sus_funciones_5.png` (IMAGEN 1/2) antes de `m1_modelos_de_gps_y_sus_funciones_6.png` (IMAGEN 3), conforme al orden del DOCX fuente.
 - Comparación contra el backup: PASS; al retirar ambos bloques, el resto del HTML es idéntico. Los 18 src y 18 alt se preservan como conjunto; solo cambia el orden de esos dos contenedores.
 - Sin cambios en texto técnico, pines, colores, rutas, assets, CSS, JS, IDs ni estructura de los contenedores.
-- Code Review y QA HTML5/Chromium/Pages pendientes.
+- Code Review interno favorable: orden 1/2→3 coincide con fuente DOCX y rótulos visibles. HTML5 run `47524748899` SUCCESS; Chromium responsive/navegación/axe run `47524748894` en ejecución; Pages pendiente de resultado del commit funcional.
 - Próximo: revisar el diff, ejecutar workflows y actualizar el cierre; continuar reauditoría de los grupos restantes.

@@ -38,3 +38,12 @@ La figura de línea 115 contiene datos rellenados de apariencia personal, vehicu
 
 ## Estado
 Auditoría completada. Sin modificaciones productivas en el commit de inicio.
+
+
+## Cierre QA automatizado — 2026-12-05
+- Responsive Chromium run `47523880703`: SUCCESS, 136 ejecuciones, 0 incidencias.
+- HTML5 run `47523880589`: SUCCESS, Nu HTML Checker exit 0, 154 info, 0 errores/0 warnings; JS syntax PASS; CSS 0 errores.
+- Navegación/teclado run `47523880703`: 230/230 PASS.
+- axe-core: 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por comprobaciones incompletas. No se declara conformidad WCAG global.
+- Pages run `47523880259`: build/deploy SUCCESS.
+- **Estado:** COMPLETADA para implementación, Code Review y QA automatizado. Prueba física/lector de pantalla Beta y confirmación de anonimización del formulario quedan como seguimientos separados.

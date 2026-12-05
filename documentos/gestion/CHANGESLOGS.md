@@ -329,3 +329,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-IMG-GROUP-ORDER-004 (implementación)
 - Se corrige el orden de las figuras del conector GV300 en M2 para respetar la fuente: IMAGEN 1/2 antes de IMAGEN 3. El diff se limita al movimiento de dos contenedores; sin cambios en assets ni contenido técnico.
 - Code Review y QA HTML5/Chromium/Pages pendientes.
+
+
+## 2026-12-05 — cierre MAN-UX-DASHCAM-ALT-016
+- HTML5 SUCCESS (154 info/0 errores/0 warnings), JS PASS, CSS 0 errores; navegación 230/230; responsive 136/136 sin incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages build/deploy SUCCESS.
+- Seguimientos externos: Beta físico/lector de pantalla y confirmación de que los datos visibles en el formulario son ficticios o deben anonimizarse.
+
+## 2026-12-05 — MAN-IMG-GROUP-ORDER-004, QA inicial
+- HTML5 run 47524748899 SUCCESS; Chromium responsive/navegación/axe run 47524748894 en ejecución.

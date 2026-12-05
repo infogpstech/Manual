@@ -6,13 +6,13 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-UX-DASHCAM-ALT-016 — normalizar textos alternativos restantes de M12
 - **Fase:** corrección editorial/accesibilidad puntual.
-- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review interno favorable; HTML5, navegación, axe y Pages completados; responsive Chromium pendiente.
+- **Estado:** COMPLETADA para implementación, Code Review y QA automatizado.
 - **Origen:** observación pendiente de `Auditoria_MAN-UX-DASHCAM-AI-010.md`: revisar etiquetas genéricas. La tarea MAN-UX-DASHCAM-ALT-015 corrigió cinco figuras diferentes; este alcance cubre siete alts restantes.
 - **Hallazgo:** siete figuras de `modulos/modulo12.html` usan alts genéricos «Ilustración relacionada con…», sin describir los elementos visibles.
 - **Alcance:** corregir exclusivamente los siete atributos `alt` de las líneas 33, 39, 40, 51, 61, 80 y 115. Assets: `dashcam_f3c5dec7a4dd9960.webp`, `dashcam_50c1ba8f4a4b8043.webp`, `dashcam_d20d1cd430800cda.webp`, `dashcam_554ef4ce0cbce7b7.webp`, `dashcam_452938b3841dbf04.webp`, `dashcam_3b1b2c4f74d94abc.webp`, `dashcam_82ecc4246868fd65.webp`.
 - **Requisitos derivados:** descripciones concisas basadas en inspección visual individual; no repetir instrucciones del texto contiguo; no inferir aplicación OEM, función de fusibles ni asignación de conductores; no transcribir datos del formulario.
 - **Restricciones:** no cambiar imágenes, bytes, rutas, orden, estructura, estilos, contenido técnico, IDs ni otras etiquetas.
-- **Riesgo separado:** la figura de formulario de línea 115 contiene valores rellenados de apariencia personal/vehicular. Parecen datos de ejemplo, pero no se ha confirmado que sean ficticios. No reproducirlos ni editar el binario; confirmar y, si corresponde, anonimizar mediante tarea independiente.
+- **Seguimiento separado de privacidad:** la figura de formulario de línea 115 contiene valores rellenados de apariencia personal/vehicular. Parecen datos de ejemplo, pero no se ha confirmado que sean ficticios. No se reproducen ni se alteran sus bytes; confirmar y, si corresponde, anonimizar mediante tarea independiente.
 - **Respaldo exacto:** blob M12 `ca4d3f54a7c9c7bfc68d62d8b1e3b081f00bb504`.
 - **Auditoría:** `Auditoria_MAN-UX-DASHCAM-ALT-016.md`.
 - **Plan:** `Plan_MAN-UX-DASHCAM-ALT-016.md`.
@@ -20,7 +20,7 @@ Base protegida: `main` (NO MODIFICAR).
 - **Checkpoint de inicio:** commit documental `f68d20688aec8abd990f049a127d7e30e42780f0`.
 - **Implementación:** siete alts sustituidos; comparación normalizada confirma cero cambios fuera de atributos alt. Assets, rutas, bytes y estructura preservados.
 - **Code Review:** favorable; descripciones específicas, breves y no inferenciales.
-- **QA:** HTML5 run 47523880589 SUCCESS (154 info, 0 errores/warnings); navegación run 47523880703 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run 47523880259 SUCCESS. Responsive run 47523880703 aún en ejecución; cierre final pendiente.
+- **QA:** HTML5 run 47523880589 SUCCESS (154 info, 0 errores/warnings); navegación run 47523880703 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run 47523880259 SUCCESS. Responsive run 47523880703 SUCCESS: 136 ejecuciones, 0 incidencias. **Cierre:** implementación y QA automatizado completados.
 - **Siguiente:** aplicar correcciones, revisar diff y QA; después continuar la auditoría editorial/visual M1–M12.
 
 
@@ -35,12 +35,14 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-IMG-GROUP-ORDER-004 — corregir orden de imágenes del conector GV300 en M2
 - **Fase:** corrección editorial/visual de secuencia.
-- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review y QA pendientes.
+- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review favorable; HTML5 PASS; Chromium responsive/navegación/axe en ejecución.
 - **Hallazgo:** en `modulos/modulo2.html`, la figura `m1_modelos_de_gps_y_sus_funciones_6.png` (marcada «IMAGEN 3») aparece antes de `m1_modelos_de_gps_y_sus_funciones_5.png` (composición «IMAGEN 1» y «IMAGEN 2»).
 - **Evidencia:** artifact `fuentes-texto-trazabilidad` run `47522657129`, ID `15933674195`; `docx_image_context.tsv` vincula la fuente Parte I: primero se muestran las imágenes 1 y 2 de la disposición de colores del conector y después se presenta la infografía lateral como Imagen 3. El texto extraído conserva ese orden.
 - **Alcance:** intercambiar únicamente los dos bloques `img-container` adyacentes en M2 para dejar imagen 1/2 antes de imagen 3.
 - **Restricciones:** conservar exactamente src, alt, bytes, texto circundante, estructura de los contenedores, estilos y scripts. No cambiar el contenido técnico de pines ni colores.
 - **Respaldo exacto M2:** blob `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
-- **Implementación:** los dos contenedores se reordenaron a `_5.png` (IMAGEN 1/2) → `_6.png` (IMAGEN 3). Comparación normalizada confirma que el resto de M2 es idéntico; 18 imágenes y sus alts se conservan. Code Review/QA pendientes.
+- **Implementación:** los dos contenedores se reordenaron a `_5.png` (IMAGEN 1/2) → `_6.png` (IMAGEN 3). Comparación contra backup confirma que el resto de M2 es idéntico; 18 imágenes y sus alts se conservan.
+- **Code Review:** favorable; orden coincide con fuente DOCX y rótulos de los assets.
+- **QA:** HTML5 run 47524748899 SUCCESS; Chromium run 47524748894 (responsive, navegación y axe) en ejecución. Pages run del commit funcional pendiente.
 - **Auditoría:** `Auditoria_MAN-IMG-GROUP-ORDER-004.md`; **Plan:** `Plan_MAN-IMG-GROUP-ORDER-004.md`.
 - **Aceptación:** diff limitado al movimiento de los dos bloques; orden resultante 1/2→3; Code Review favorable; QA HTML5 y responsive/navegación PASS.

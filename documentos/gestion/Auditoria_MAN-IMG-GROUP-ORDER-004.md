@@ -38,3 +38,9 @@ Auditoría completada. Sin cambios productivos en el commit de inicio.
 - Comparación estructural contra el backup exacto: al retirar ambos bloques de ambas versiones, el resto del HTML coincide byte por byte. El cambio solo invierte la posición de esos dos contenedores.
 - Se mantienen los 18 recursos y sus atributos alt; no se modifica texto, CSS, JS ni otros módulos.
 - Code Review y QA pendientes.
+
+
+## Code Review y QA inicial — 2026-12-05
+- Code Review interno favorable: orden de figuras 1/2→3 confirmado por texto y contexto del DOCX fuente; no se altera contenido técnico.
+- HTML5 run `47524748899` SUCCESS. Chromium responsive/navegación/axe run `47524748894` en ejecución al actualizar este registro.
+- Diff de producción limitado al movimiento de dos bloques contiguos; backup exacto y assets preservados.

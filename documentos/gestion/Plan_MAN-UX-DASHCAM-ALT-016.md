@@ -13,3 +13,8 @@ Base protegida: `main` (NO MODIFICAR).
 8. **Continuidad:** continuar con la siguiente tarea editorial/visual prioritaria sin esperar la Beta física.
 
 **Límite de seguridad:** la imagen del formulario parece contener datos de ejemplo, pero su carácter ficticio no está acreditado. No se alterarán sus bytes en esta tarea. La anonimización o sustitución del recurso requiere confirmación y tarea independiente.
+
+
+## Cierre — 2026-12-05
+- HTML5, JS/CSS, navegación 230/230, responsive 136/136 sin incidencias, axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete) y Pages build/deploy SUCCESS.
+- Tarea completada en alcance automatizado. Beta físico/lector de pantalla y verificación de datos de ejemplo del formulario permanecen independientes.
