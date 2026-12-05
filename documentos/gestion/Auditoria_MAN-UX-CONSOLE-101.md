@@ -28,3 +28,12 @@ La suite detecta el texto del error, pero no ofrece suficiente trazabilidad para
 2. El informe identifica el URL/origen, permitiendo distinguir frame externo de documento local con evidencia.
 3. No se suprime ningún error ni se cambia el criterio de fallo existente.
 4. Suite responsive y navegación continúan ejecutándose sin regresiones.
+
+
+## Revisión de instrumentación — 2026-12-05
+- La revisión de HEAD encontró que el primer cambio no había cubierto el listener de las páginas productivas M1–M12: conservaba solo texto y omitía `location()`. La presentación, mockups y prueba M5 sí tenían detalle.
+- Se corrige para que todos los listeners (mockups, M5, M1–M12, presentaciones y verificación de embeds M7) registren `type`, `text`, `url`, `lineNumber` y `columnNumber` cuando Chromium los proporciona.
+- JSON y Markdown incluyen un inventario de errores con clasificación basada en URL: `local`, `externo/otro` o `sin ubicación`. No se presume origen externo cuando la URL falta.
+- Se añade una comprobación de consistencia entre el arreglo legible `consoleErrors` y `consoleErrorDetails`; no filtra ni silencia mensajes. El criterio de bloqueo de errores JS permanece sin cambios.
+- Backup exacto del harness: `94378a487cf0d1276518d47830455f197d0659a8`. Nuevo blob final: `da877eb9152b07b767d2f25d2622b02a53797199`.
+- No se modifican HTML, CSS ni JS de producción. Ejecución CI pendiente.

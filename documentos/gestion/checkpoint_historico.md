@@ -7456,3 +7456,9 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - M2/M7 respaldados antes de editar; Code Review favorable.
 - HTML5 0 errores/0 warnings, 154 info; CSS 0 errores; visual 136/136 PASS, 0 incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones/0 críticos-serios. Incomplete en M2/M7 y otros módulos; REVIEW global.
 - Pages build SUCCESS. Lote 8 COMPLETADO.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 9 Parte VI (2026-12-05)
+- M9 cubre 6.5.6; M4 cubre 6.6; M7 cubre 6.7; M7/M2 cubren 6.9/6.10.
+- Omisión confirmada 6.8: la entrada IGN del GPS debe ser independiente del circuito de bloqueo y no interrumpirse cuando se active.
+- La cifra de fusible 10 A o superior no se copiará sin validar equipo y conductor.
+- Próximo paso: backup M7 y aclaración 7.2.1/7.2.3.

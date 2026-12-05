@@ -17,3 +17,10 @@
 ## Fase 4 — Cierre
 - Actualizar tareas, auditoría, matriz UX013, changelog y checkpoint.
 - No modificar archivos productivos.
+
+
+## Implementación completada — QA pendiente
+- Todos los listeners de consola registran mensaje, tipo y ubicación disponible, incluidos M1–M12, M5 especial, mockups, presentaciones y embeds M7.
+- JSON y Markdown exponen URL, línea, columna y clasificación prudente del origen. Se comprueba la correspondencia entre mensaje y detalle.
+- No se modifican criterios de bloqueo ni se suprimen mensajes. Sin cambios productivos.
+- Ejecutar QA visual responsive, navegación y axe; inspeccionar el artefacto JSON/Markdown y confirmar que el error compute-pressure de M7 tenga procedencia verificable.

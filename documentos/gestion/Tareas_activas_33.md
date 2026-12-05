@@ -312,3 +312,6 @@ Fecha: 2026-12-04.
 
 - **MAN-UX-EDITORIAL-MOCKUPS-001 — COMPLETADA (2026-12-05):** prototipo independiente validado. QA run 47488536686: navegación 230/230, responsive 136/136, axe 28 escaneos/0 violaciones/0 críticas-serias. HTML5 run 47488083869: 0 errores. Comparación M1/M3/M8/M12 completada. Sin cambios productivos; Beta manual sigue pendiente.
 - **Siguiente tarea:** MAN-UX-CONSOLE-101 — completar QA de trazabilidad de errores de consola en scripts/qa/visual-manual.cjs, inspeccionar artefacto y actualizar registros.
+
+
+- **MAN-UX-CONSOLE-101 — instrumentación corregida:** todos los listeners responsive guardan texto/tipo/URL/línea/columna; incluye M1–M12, M5, mockups, presentaciones y embeds. Reporte JSON/Markdown clasifica el origen solo cuando la URL lo permite y verifica consistencia. Backup `94378a487cf0d1276518d47830455f197d0659a8`; nuevo blob `da877eb9152b07b767d2f25d2622b02a53797199`. QA pendiente.

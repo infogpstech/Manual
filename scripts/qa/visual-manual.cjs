@@ -75,15 +75,15 @@ const results=[]; const failures=[];
     if(errors.length)failures.push('modulo5.html/'+width+': errores JS '+errors.join(' | '));
     results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},httpStatus:status,...metrics,pageErrors:errors,consoleErrors,consoleErrorDetails});
     await page.screenshot({path:path.join(OUTPUT,'production-m5-'+width+'.png'),fullPage:true,animations:'disabled'});
-   }catch(e){failures.push('modulo5.html/'+width+': '+e.message);results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},error:e.message});}
+   }catch(e){failures.push('modulo5.html/'+width+': '+e.message);results.push({module:'modulos/modulo5.html (producción)',viewport:{width,height:900},error:e.message,pageErrors:errors,consoleErrors,consoleErrorDetails});}
    finally{await page.close();}
   }
   for(let number=1;number<=12;number++){
    for(const width of PRODUCTION_WIDTHS){
     const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});
-    const pageErrors=[],localFailures=[],consoleErrors=[];
+    const pageErrors=[],localFailures=[],consoleErrors=[],consoleErrorDetails=[];
     page.on('pageerror',e=>pageErrors.push(e.message));
-    page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text());});
+    page.on('console',m=>{if(m.type()==='error'){const location=m.location();consoleErrors.push(m.text());consoleErrorDetails.push({type:m.type(),text:m.text(),url:location.url||null,lineNumber:location.lineNumber??null,columnNumber:location.columnNumber??null});}});
     page.on('requestfailed',r=>{const url=r.url(),error=r.failure()?.errorText||'failed';let decodedUrl=url;try{decodedUrl=decodeURIComponent(url)}catch{}const expectedPdfAbort=/\.pdf(?:$|[?#])/i.test(decodedUrl)&&/ERR_ABORTED/i.test(error);if(url.startsWith('http://127.0.0.1:4173/')&&!expectedPdfAbort)localFailures.push(url+': '+error);});
     let status=null;
     try{
@@ -153,10 +153,10 @@ const results=[]; const failures=[];
      }
      if(pageErrors.length)failures.push('production M'+number+'/'+width+': errores JS '+pageErrors.join(' | '));
      if(localFailures.length)failures.push('production M'+number+'/'+width+': recursos locales fallidos '+localFailures.join(' | '));
-     results.push({module:'producción M'+number,viewport:{width,height:900},httpStatus:status,...metrics,pageErrors,consoleErrors,localFailures});
+     results.push({module:'producción M'+number,viewport:{width,height:900},httpStatus:status,...metrics,pageErrors,consoleErrors,consoleErrorDetails,localFailures});
      await page.evaluate(()=>window.scrollTo(0,0));
      await page.screenshot({path:path.join(OUTPUT,'production-module-m'+number+'-'+width+'.png'),fullPage:true,animations:'disabled'});
-    }catch(e){failures.push('production M'+number+'/'+width+': '+e.message);results.push({module:'producción M'+number,viewport:{width,height:900},error:e.message,pageErrors,consoleErrors,localFailures});}
+    }catch(e){failures.push('production M'+number+'/'+width+': '+e.message);results.push({module:'producción M'+number,viewport:{width,height:900},error:e.message,pageErrors,consoleErrors,consoleErrorDetails,localFailures});}
     finally{await page.close();}
    }
   }
@@ -188,7 +188,7 @@ const results=[]; const failures=[];
      if(localFailures.length)failures.push(item.file+'/'+vp.name+': recursos locales fallidos '+localFailures.join(' | '));
      results.push({module:item.file,viewport:vp,httpStatus:status,...metrics,pageErrors,localFailures,consoleErrors,consoleErrorDetails});
      await page.screenshot({path:path.join(OUTPUT,path.basename(item.file,'.html')+'-'+vp.name+'.png'),fullPage:true,animations:'disabled'});
-    }catch(e){failures.push(item.file+'/'+vp.name+': '+e.message);results.push({module:item.file,viewport:vp,error:e.message,pageErrors,localFailures});}
+    }catch(e){failures.push(item.file+'/'+vp.name+': '+e.message);results.push({module:item.file,viewport:vp,error:e.message,pageErrors,consoleErrors,consoleErrorDetails,localFailures});}
     finally{await page.close();}
    }
   }
@@ -234,15 +234,21 @@ const results=[]; const failures=[];
     if(playerError.trim())failures.push('M7 embed '+item.id+': reproductor informa error '+playerError.trim().slice(0,180));
     frameResults.push({id:item.id,title:item.title,httpStatus:status,frameLoaded,videoElementCount,playerReady:videoElementCount>0&&!playerError.trim(),playerError,frameError,playbackVerified:false});
    }
-   results.push({module:'M7 embeds YouTube',viewport:{width:1366,height:900},httpStatus:response?.status()??null,iframeCount:iframeData.length,uniqueIds:uniqueIds.size,frameResults,playbackVerified:false});
-  }catch(error){failures.push('M7 embeds: '+error.message);results.push({module:'M7 embeds YouTube',viewport:{width:1366,height:900},error:error.message,playbackVerified:false});}
+   results.push({module:'M7 embeds YouTube',viewport:{width:1366,height:900},httpStatus:response?.status()??null,iframeCount:iframeData.length,uniqueIds:uniqueIds.size,frameResults,playbackVerified:false,consoleErrors,consoleErrorDetails});
+  }catch(error){failures.push('M7 embeds: '+error.message);results.push({module:'M7 embeds YouTube',viewport:{width:1366,height:900},error:error.message,playbackVerified:false,consoleErrors,consoleErrorDetails});}
   finally{await page.close();}
  }
  } finally {await browser.close();}
- const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',testedModules:10,testedViewports:VIEWPORTS,productionViewports:PRODUCTION_WIDTHS,additionalProductionChecks:PRODUCTION_WIDTHS.length,additionalProductionModuleChecks:12*PRODUCTION_WIDTHS.length,additionalPresentationChecks:4,additionalVideoEmbedChecks:1,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ for (const result of results) {
+  const messages=result.consoleErrors||[],details=result.consoleErrorDetails||[];
+  if(messages.length!==details.length)failures.push(result.module+': captura de consola incompleta ('+messages.length+'/'+details.length+')');
+  for(let i=0;i<Math.min(messages.length,details.length);i++)if(messages[i]!==details[i].text)failures.push(result.module+': detalle de consola '+(i+1)+' no coincide con el mensaje');
+ }
+ const consoleDiagnostics=results.flatMap(result=>(result.consoleErrorDetails||[]).map(detail=>({module:result.module,viewport:result.viewport?.width??null,...detail,origin:!detail.url?'sin ubicación':detail.url.startsWith('http://127.0.0.1:4173/')?'local':'externo/otro'})));
+ const report={generatedAt:new Date().toISOString(),browser:'Chromium (Playwright)',consoleErrorCount:consoleDiagnostics.length,consoleDiagnostics,testedModules:10,testedViewports:VIEWPORTS,productionViewports:PRODUCTION_WIDTHS,additionalProductionChecks:PRODUCTION_WIDTHS.length,additionalProductionModuleChecks:12*PRODUCTION_WIDTHS.length,additionalPresentationChecks:4,additionalVideoEmbedChecks:1,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
  fs.writeFileSync(path.join(OUTPUT,'report.json'),JSON.stringify(report,null,2));
  const rows=results.map(r=>'| '+r.module+' | '+(r.viewport?.width||'-')+'×'+(r.viewport?.height||'-')+' | '+(r.httpStatus??'-')+' | '+(r.documentWidth??'-')+' | '+(r.horizontalOverflow?'Sí':'No')+' | '+(r.brokenImages?.length??'-')+' | '+(r.missingAlt?.length??'-')+' | '+(r.pageErrors?.length??'-')+' |');
- const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + '+PRODUCTION_WIDTHS.length+' pruebas de figura/leyenda M5 + '+(12*PRODUCTION_WIDTHS.length)+' páginas productivas M1–M12 ('+PRODUCTION_WIDTHS.join('/')+' px) + 4 presentaciones + 1 prueba de embeds M7 = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- La comprobación de M7 valida URL, HTTP y carga del frame; no simula pulsar Play ni certifica la reproducción completa del video.','- Errores de consola se conservan en JSON como diagnóstico, no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M12, no el sitio productivo completo.'].join('\n')+'\n';
+ const md=['# QA visual responsive — manual','', '- Fecha UTC: '+report.generatedAt,'- Motor: '+report.browser,'- Cobertura: 40 mockups M1–M10 + '+PRODUCTION_WIDTHS.length+' pruebas de figura/leyenda M5 + '+(12*PRODUCTION_WIDTHS.length)+' páginas productivas M1–M12 ('+PRODUCTION_WIDTHS.join('/')+' px) + 4 presentaciones + 1 prueba de embeds M7 = '+results.length+' ejecuciones','- Resultado: **'+report.status+'**','- Incidencias: '+failures.length,'','| Mockup | Viewport | HTTP | Ancho doc. | Overflow | Img. rotas | Alt ausente | Errores JS |','|---|---:|---:|---:|---|---:|---:|---:|',...rows,'','## Errores de consola (diagnóstico)',...(consoleDiagnostics.length?consoleDiagnostics.map((e,i)=>'- '+e.module+' / '+(e.viewport??'sin viewport')+' px — '+e.type+' — '+e.text+' — origen: '+e.origin+' — URL: '+(e.url||'no disponible')+' — línea: '+(e.lineNumber??'n/d')+' — columna: '+(e.columnNumber??'n/d')):['- Ninguno registrado.']),'','## Incidencias',...(failures.length?failures.map(x=>'- '+x):['- Ninguna en controles automatizados.']),'','## Límites','- La comprobación de M7 valida URL, HTTP y carga del frame; no simula pulsar Play ni certifica la reproducción completa del video.','- Los errores de consola se conservan en JSON y Markdown con texto, tipo, URL, línea y columna disponibles; se clasifican como local, externo/otro o sin ubicación. Son diagnósticos y no bloquean automáticamente por posibles embeds externos.','- Detección de elementos enfocables no sustituye prueba manual de teclado, lector de pantalla ni auditoría WCAG.','- La prueba cubre mockups M1–M10 y páginas productivas M1–M12, no el sitio productivo completo.'].join('\n')+'\n';
  fs.writeFileSync(path.join(OUTPUT,'report.md'),md);
  console.log('QA '+report.status+': '+results.length+' ejecuciones; '+failures.length+' incidencias.');
  if(failures.length)process.exitCode=1;

@@ -1431,3 +1431,10 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se amplía `scripts/qa/visual-manual.cjs` para guardar, en cada evento console de tipo error, texto, tipo, URL, línea y columna de origen cuando Chromium los proporciona.
 - Se conserva `consoleErrors` como arreglo textual compatible y se añade `consoleErrorDetails`; no se filtran mensajes ni se cambia el criterio de bloqueo existente.
 - La captura se extiende al caso M5 y a las presentaciones. Respaldo exacto previo: blob `ad007ecd14de8d159bbc36e3996fa9cf0fa223e4`. QA pendiente.
+
+
+### MAN-UX-CONSOLE-101 — cobertura integral del harness (2026-12-05)
+- La revisión detectó que el listener de páginas productivas M1–M12 aún no guardaba `location()`, aunque M5, mockups y presentaciones ya lo hacían.
+- Se amplía la captura a todos los listeners: texto, tipo, URL, línea y columna; M7 embeds incluido. JSON y Markdown incluyen el diagnóstico con clasificación prudente del origen y verificación de consistencia.
+- No se alteran criterios de bloqueo ni código de producción. Backup `94378a487cf0d1276518d47830455f197d0659a8`; nuevo blob `da877eb9152b07b767d2f25d2622b02a53797199`.
+- Estado: implementación aplicada; QA y revisión de artefactos pendientes.

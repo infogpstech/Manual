@@ -233,3 +233,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — cierre MAN-UX-EDITORIAL-MOCKUPS-001
 - Prototipo editorial validado: navegación 230/230, responsive 136/136, axe 28 escaneos sin violaciones; HTML5 0 errores. Sin cambios en módulos de producción.
+
+
+## 2026-12-05 — MAN-UX-CONSOLE-101
+- Ampliada la trazabilidad de errores de consola en todas las rutas del harness responsive; reporte JSON/Markdown incluye ubicación y origen cuando está disponible. Sin cambios productivos.

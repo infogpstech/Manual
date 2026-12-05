@@ -10,12 +10,6 @@
 - Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 9 Parte VI (2026-12-05)
-- M9 cubre 6.5.6; M4 cubre 6.6; M7 cubre 6.7; M7/M2 cubren 6.9/6.10.
-- Omisión confirmada 6.8: la entrada IGN del GPS debe ser independiente del circuito de bloqueo y no interrumpirse cuando se active.
-- La cifra de fusible 10 A o superior no se copiará sin validar equipo y conductor.
-- Próximo paso: backup M7 y aclaración 7.2.1/7.2.3.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 9 M7 (2026-12-05)
 - HEAD de inicio: `386088ef9329784d29f9c4c5e2d835aef22c6bcd`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
 - Auditoría M7: 7.2.1 (líneas 199–202) carecía de criterio explícito para dimensionar fusible según GPS/conductor; 7.2.3 (323–361) no separaba la entrada IGN del GPS del circuito interrumpido por el bloqueo.
@@ -239,3 +233,11 @@
 - Comparación M1/M3/M8/M12 realizada. Auditoría M1–M12: cero imágenes sin atributo alt; tablas existentes dentro de regiones accesibles. 32 figuras sin figcaption (M3 4, M12 28) tienen alt descriptivo; no se añadieron pies redundantes.
 - Sin cambios en módulos de producción. Prototipo editorial queda COMPLETADO en alcance automatizado. Beta manual y lector de pantalla siguen pendientes globales.
 - Siguiente: MAN-UX-CONSOLE-101 — validar instrumentación de errores de consola, revisar artefacto y ejecutar suites.
+
+## MAN-CP-MAN-UX-CONSOLE-101 — instrumentación completa; QA pendiente
+- Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 062aa92478446bcbb3d669747625b1aedca4d3b5.
+- Se detectó una omisión en el primer cambio: el listener del recorrido productivo M1–M12 aún solo guardaba texto. Se corrige para que todos los listeners del harness capturen tipo, texto, URL, línea y columna disponibles.
+- Cobertura: mockups M1–M10, M5 específico, páginas productivas M1–M12, presentaciones y embeds M7. El reporte JSON/Markdown muestra origen local/externo-otro/sin ubicación sin inferir cuando no hay URL.
+- Se añade control de consistencia entre mensajes legibles y detalles; no se suprimen errores ni se altera el criterio de bloqueo. Sin cambios productivos.
+- Backup scripts/qa/visual-manual.cjs: 94378a487cf0d1276518d47830455f197d0659a8. Blob corregido: da877eb9152b07b767d2f25d2622b02a53797199.
+- Próximo: ejecutar CI responsive, navegación y axe; inspeccionar artefacto y confirmar procedencia del mensaje compute-pressure.
