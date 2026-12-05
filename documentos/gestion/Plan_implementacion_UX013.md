@@ -151,3 +151,11 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 ### MAN-UX-CONSOLE-101 — reejecución CI y observabilidad
 - Run `47519066150`: responsive 136/136 PASS, navegación 230/230 PASS y axe 28 escaneos, 0 violaciones/0 críticas-serias. El ReferenceError de instrumentación M7 queda corregido.
 - El artefacto visual se mantiene en GitHub Actions sin descarga local por su tamaño (243.9 MB). Para confirmar el origen de los errores de consola, se añade salida compacta del inventario JSON al log CI; pendiente reejecutar.
+
+
+## Actualización UX013-B — 2026-12-05
+- JS: node --check 3/3 PASS en ejecuciones HTML5 recientes.
+- CSS: tinycss2 0 errores sintácticos; pendiente validación semántica objetiva mediante MAN-UX-CSS-103. No se considerará tinycss2 como lint semántico.
+- Responsive UX013-D: matriz productiva de ocho anchos completada en MAN-UX-012, run 47527518399 SUCCESS, 149 ejecuciones/0 incidencias.
+- Navegación: 230/230 PASS. Axe: 28 escaneos, 0 violaciones/0 críticos-serios; REVIEW por incomplete. Lectores de pantalla y pruebas físicas permanecen pendientes de Beta.
+- UX013 global continúa abierta hasta cerrar CSS semántico y las verificaciones manuales de accesibilidad/Beta; no declarar conformidad WCAG global.

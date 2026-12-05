@@ -10,14 +10,6 @@
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 12, Parte III / distribución de arnés M4 (2026-12-05)
-- HEAD auditado: fc28b9825fc237d86633e3ac636871aadf215ead; rama redesign/manual-ux-2026-11-30; main protegida e intacta.
-- Fuente: Parte III §2.2–2.3. Destino: M4, tendido/distribución del arnés.
-- Hallazgo: falta la nota de planificación para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en un único punto.
-- Backup exacto M4: 384074acaf23c57fd5f9e322203ec141c1005c9f, coincide con SHA auditado 384074acaf23c57fd5f9e322203ec141c1005c9f.
-- Auditoría y plan de lote 12 creados; no hay cambios productivos en el commit de inicio.
-- Próximo: implementar una nota breve sin instrucciones de ocultamiento encubierto ni ubicaciones concretas; comparar backup, Code Review y QA.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 11 M3 (2026-12-05)
 - Commit funcional probado: fc28b9825fc237d86633e3ac636871aadf215ead; HEAD documental posterior: 8d19ac4842473441254fcbdce17bf28eb05f76a6.
 - Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4. Comparación: 1 inserción, 0 eliminaciones. Code Review favorable.
@@ -258,4 +250,10 @@
 - Alcance: cambiar solo `PRODUCTION_WIDTHS` y los dos checks que consideran 1366 como escritorio para que usen 1440. No modificar VIEWPORTS de mockups, presentaciones ni embeds.
 - **Implementación aplicada:** `PRODUCTION_WIDTHS` actualizado a `[320,360,390,430,768,850,1024,1440]`; los dos checks de hint desktop pasan a 1440. No se modifica VIEWPORTS de mockups, presentaciones ni embeds.
 - Comparación contra backup `4d688ddb549ef42890f671980ce3af92d99b79e7`: PASS; diff limitado a la lista y dos comparaciones desktop.
-- **QA:** pendiente; total esperado 148 ejecuciones.
+- **QA:** pendiente; total esperado 148 ejecuciones.## MAN-CP-MAN-UX-CSS-103 — auditoría de validación CSS formal (2026-12-05)
+- HEAD de inicio: `649afd04ed4a73a516e20a10e3442768b0e935af`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
+- Tarea: MAN-UX-CSS-103, cerrar brecha de validación CSS en UX013-B sin reformatar ni alterar estilos productivos.
+- Auditoría: `assets/css/style.css` (blob `68ce91ef7a76ef094f92082922e594f37addf151`, 24,341 bytes/372 líneas) es la única hoja de estilos en `assets/css/`. El workflow `qa-html5-manual.yml` solo usa tinycss2 para parseo sintáctico; no ejecuta reglas semánticas CSS.
+- Respaldo exacto del workflow: `d041a1f1f4fbf8f9e9847498d77a9b408c266265`. No se modifica producción en esta fase.
+- Alcance propuesto: integrar validación Stylelint acotada a errores objetivos (propiedades, at-rules, media features, pseudo-selectors, funciones/unidades desconocidas, hex inválidos y declaraciones duplicadas), sin reglas de formato, orden o estilo.
+- Próximo: crear config QA aislada y workflow; ejecutar CI; corregir únicamente defectos reales y estrictamente necesarios; actualizar UX013 y Beta según resultados.

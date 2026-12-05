@@ -385,3 +385,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-UX-012 matriz responsive
 - Harness M1–M12 actualizado a 320/360/390/430/768/850/1024/1440; run 47527518399 SUCCESS: 149 ejecuciones, 0 incidencias. Navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
 - Artifact visual de 251,658,240 bytes no descargado; logs y resumen revisados. Beta físico/orientación/zoom/lector de pantalla pendiente.
+
+
+## 2026-12-05 — inicio MAN-UX-CSS-103
+- Auditoría de UX013-B detecta que tinycss2 solo valida sintaxis; falta lint semántico objetivo para la única hoja `assets/css/style.css`. Se registra integración Stylelint temporal de CI, sin reglas de formato ni cambios productivos especulativos.

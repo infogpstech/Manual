@@ -46,3 +46,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **QA:** HTML5 run 47524748899 SUCCESS; responsive run 47524748894 SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado 230/230 PASS; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run 47524748851 SUCCESS. **Cierre:** tarea completada.
 - **Auditoría:** `Auditoria_MAN-IMG-GROUP-ORDER-004.md`; **Plan:** `Plan_MAN-IMG-GROUP-ORDER-004.md`.
 - **Aceptación:** diff limitado al movimiento de los dos bloques; orden resultante 1/2→3; Code Review favorable; HTML5, responsive, navegación, axe y Pages ejecutados.
+
+
+## MAN-UX-CSS-103 — validación semántica CSS para UX013-B
+- **Fase:** auditoría completada; integración QA pendiente.
+- **Hallazgo:** `qa-html5-manual.yml` ejecuta tinycss2 sobre `assets/css/style.css`, que comprueba parseo sintáctico, pero no detecta propiedades, at-rules, media features, pseudo-selectors, funciones/unidades desconocidas, colores hex inválidos ni declaraciones duplicadas.
+- **Inventario:** `assets/css/style.css` es la única hoja CSS en `assets/css/`; 24,341 bytes, 372 líneas, blob `68ce91ef7a76ef094f92082922e594f37addf151`.
+- **Requisito:** agregar análisis semántico con Stylelint, con reglas objetivas y acotadas. No aplicar reglas de formato, orden, nombres, indentación o estilo visual.
+- **Restricciones:** no modificar CSS productivo salvo que el validador demuestre un defecto real; no debilitar reglas ni ocultar errores; herramienta temporal de CI, sin dependencia runtime.
+- **Respaldo:** workflow blob `d041a1f1f4fbf8f9e9847498d77a9b408c266265`.
+- **Auditoría:** `Auditoria_MAN-UX-CSS-103.md`; **Plan:** `Plan_MAN-UX-CSS-103.md`.
+- **Criterios:** Stylelint completa en CI; cero errores semánticos objetivos o defectos corregidos con respaldo/diff; tinycss2 y Nu HTML Checker se conservan; Code Review favorable.
