@@ -485,7 +485,7 @@
 ## MAN-CONTENT-PARITY-PART-III-001 — medición segura de corriente (2026-12-05)
 - HEAD de inicio: `7f8dd7928e780b180715c23795815a4f22075ced`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
 - Fuente: `Manual Borrador_parte I.docx`, Parte III, párrafos 423–444; artifact `15933674195`, run `47522657129`.
-- Archivo productivo: `modulos/modulo5.html`; backup exacto: blob `(registrado en el historial de este commit)`.
+- Archivo productivo: `modulos/modulo5.html`; backup exacto: blob `b97bd50176a3beedd4f809930229bf61559afde8`.
 - Implementación: M5 distingue mediciones de resistencia/continuidad (circuito desenergizado) de medición de corriente (circuito energizado y multímetro en serie). Añade límites de rango, bornes, fusible interno, prohibición de colocar el amperímetro en paralelo con batería, exclusión de corrientes de arranque y restauración de la punta roja al borne V/Ω.
 - La medición de consumo en reposo queda condicionada a tiempos y estados definidos por el fabricante del vehículo.
 - Revisión: bloque HTML localizado y advertencia corregida; no se realizaron mediciones físicas ni pruebas Beta.
