@@ -61,3 +61,10 @@ Verificar y asegurar que el título principal de la portada se presente centrado
 - El primer ajuste de clamp por sí solo no evitó el salto en 360 px.
 - Nueva corrección móvil: H1 con ancho `calc(100% + 32px)`, márgenes simétricos `-16px` y `white-space:nowrap`, manteniendo el clamp ya aplicado.
 - Esta ampliación recupera el padding horizontal interior del contenedor sin tocar el logo, subtítulo ni imagen. Verificar visualmente 360/768/1366 y ausencia de overflow antes de cerrar.
+
+
+## Cierre visual parcial — 2026-12-05
+- Segunda iteración CSS del commit `3db59fae5f5de79bc38a9d251189adcbfa6272da` recupera el padding interior del contenedor para el H1 móvil y evita el salto de la primera frase.
+- Capturas del artifact `qa-navigation-manual-207.zip` (run 47526513791, ID 15935029682) confirman dos líneas centradas en 360, 768 y 1366 px.
+- HTML5/CSS PASS; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
+- La suite responsive global 47526513791 sigue ejecutándose; no declarar su PASS hasta consultar el resultado. La aceptación visual específica del título está satisfecha.

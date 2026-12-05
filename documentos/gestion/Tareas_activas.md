@@ -195,7 +195,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 
 ## MAN-UX-010 — Ajuste editorial y compacto de portada
-- **Estado:** implementación aplicada; revisión estática aprobada; beta visual pendiente.
+- **Estado:** COMPLETADA para implementación y revisión visual/funcional. Capturas del artifact `qa-navigation-manual-207` (360/768/1366) confirman botón compacto «Contenido», título centrado en dos líneas y subtítulo correcto; navegación/teclado 230/230 PASS. Beta física queda independiente.
 - **Requisitos:** botón de contenido corto «Contenido», icono hamburger de tres líneas y estilo compacto; título centrado en dos líneas «Manual de capacitación» / «Técnica»; retiro de «Guía de capacitación», «Manual de formación técnica» y leyenda de vehículos; subtítulo «Manual de Capacitación de técnico instalador de sistemas GPS».
 - **Respaldos previos:** documentos/gestion/respaldo_MAN-UX-010/index.html.bak y style.css.bak.
 - **Plan:** MAN-UX-010 en Plan_implementacion_P1.md.
@@ -207,7 +207,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-011 — Verificación del centrado del título principal
 - **Fase:** Auditoría visual y validación responsive de portada.
-- **Estado:** SEGUNDA ITERACIÓN CSS APLICADA; QA visual pendiente.
+- **Estado:** ACEPTACIÓN VISUAL PASS; suite responsive global en ejecución.
 - **Requisito solicitado:** el título debe presentarse centrado en dos líneas: «Manual de capacitación» y «Técnica».
 - **Alcance:** portada `index.html`; reglas `.cover-page`, `.cover-copy` y `.cover-copy h1` en `assets/css/style.css`.
 - **Criterios de aceptación:** ambas líneas comparten eje central; alineación respecto a la portada en escritorio, tablet y móvil; sin desbordamiento, recorte ni desplazamiento; mantener jerarquía y legibilidad; no duplicar reglas ni modificar elementos ajenos.
@@ -218,7 +218,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Corrección autorizada:** ajustar solo el clamp de la media query móvil para que la primera frase permanezca en una línea. No cambiar HTML ni estilos de escritorio.
 - **Primera iteración:** reducir el clamp móvil no bastó; la captura 360 px mantuvo tres líneas.
 - **Segunda iteración:** se amplió el ancho del H1 móvil 32 px para recuperar el padding interior y se fijó `white-space:nowrap`; clamp móvil conservado. HTML y escritorio intactos.
-- **Pendiente:** capturas post-cambio y QA.
+- **Evidencia final:** artifact `qa-navigation-manual-207.zip`, run 47526513791, ID 15935029682; capturas 360/768/1366 muestran dos líneas centradas.
+- **QA:** HTML5 47526513685 SUCCESS; CSS 47526513718 SUCCESS; navegación/teclado 230/230 PASS; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages 47526513015 SUCCESS. Responsive global run 47526513791 sigue en ejecución.
+- **Estado:** aceptación visual específica completada; esperar conclusión responsive antes del cierre automatizado global.
 
 - **Revisión estática adicional 2026-12-01:** la cascada final de `style.css` mantiene `text-align:center` y `max-width:none` para el H1; el HTML conserva las dos líneas solicitadas. Se detectaron declaraciones repetidas en líneas 53–65 y 97–102 (MAN-UX-AUD-035). No se confirma resultado visual; siguen pendientes capturas y validación real en escritorio, tablet y móvil.
 

@@ -358,3 +358,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-011, segunda iteración
 - La primera reducción de fuente no evitó que el título se dividiera en tres líneas a 360 px. Se amplió el ancho del H1 móvil 32 px, con márgenes laterales simétricos y `white-space:nowrap`; QA visual pendiente.
+
+
+## 2026-12-05 — cierre visual MAN-UX-010/011
+- Capturas index 360/768/1366 del artifact qa-navigation-manual-207 confirman el título en dos líneas centradas y la portada compacta; navegación/teclado 230/230 PASS.
+- CSS/HTML5 SUCCESS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS. Responsive suite global run 47526513791 sigue en curso.

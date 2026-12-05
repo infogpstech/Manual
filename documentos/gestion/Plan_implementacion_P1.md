@@ -73,3 +73,9 @@
 4. Revisión estática de textos removidos, etiqueta, icono, contraste, estructura y responsive CSS.
 5. Code review y comparación con respaldo; registrar limitaciones de prueba visual real.
 6. Actualizar auditoría, tarea, changelog y checkpoint.
+
+
+## Cierre visual MAN-UX-010 — 2026-12-05
+- Artifact `qa-navigation-manual-207.zip`, run 47526513791, ID 15935029682: capturas index-360/768/1366 verifican botón «Contenido» compacto con icono hamburger, título en dos líneas centradas, subtítulo correcto y ausencia de textos antiguos.
+- Navegación/teclado 230/230 PASS; HTML5 47526513685 SUCCESS; CSS 47526513718 SUCCESS; Pages 47526513015 SUCCESS.
+- **Estado:** completada para implementación y validación visual/funcional automatizada. Beta física permanece independiente.

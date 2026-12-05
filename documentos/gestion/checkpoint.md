@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `9db3bbcef08f57ef25f95f2d970a751719395977`; inicia ajuste responsive del título de portada MAN-UX-011. `main` permanece sin cambios.
+- Último HEAD verificado: `3db59fae5f5de79bc38a9d251189adcbfa6272da`; portada MAN-UX-010/011 revisada visualmente; responsive suite global aún en curso. `main` sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -250,14 +250,10 @@
 - **QA:** HTML5 run `47524748899` SUCCESS; responsive run `47524748894` SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run `47524748851` SUCCESS.
 - **Estado:** COMPLETADA para implementación, revisión y QA automatizado.
 
-## MAN-CP-MAN-UX-011 — corrección de título a dos líneas en móvil (2026-12-05)
-- HEAD de inicio: `9db3bbcef08f57ef25f95f2d970a751719395977`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin cambios.
-- Evidencia visual: artifact `qa-navigation-manual-205.zip`, run `47524748894`, artifact ID `15934367179`. Captura `index-360.png` muestra «Manual de capacitación» partido en dos líneas y «Técnica» en tercera; capturas 768 y 1366 muestran las dos líneas correctas.
-- Hallazgo: media query `@media(max-width:760px)` fija `font-size:clamp(1.85rem,8vw,2.65rem)`; a 360 px el tamaño resultante impide mantener la primera frase en una sola línea.
-- Backup exacto CSS: blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; `index.html` blob `eedfca97895088f3e4faf336c5336bcd350f5caf` no requiere cambios.
-- Cambio propuesto: ajustar únicamente el clamp de la regla móvil a `clamp(1.5rem,7vw,2.65rem)`; escritorio/tablet fuera de la media query permanece igual.
-- **Implementación aplicada:** en `assets/css/style.css`, el clamp de `.cover-copy h1` dentro de `@media(max-width:760px)` cambia de `clamp(1.85rem,8vw,2.65rem)` a `clamp(1.5rem,7vw,2.65rem)`. Solo cambia ese valor; `index.html` permanece intacto.
-- Primera iteración (solo clamp) no resolvió el salto a 3 líneas en la captura 360 px del artifact `qa-navigation-manual-206`.
-- **Segunda corrección aplicada:** el H1 móvil recupera 16 px de padding interior a cada lado mediante `width:calc(100% + 32px)` y márgenes laterales `-16px`; `white-space:nowrap` mantiene la primera frase en una sola línea. El clamp móvil se conserva.
-- Solo cambia la regla H1 dentro de `@media(max-width:760px)`; HTML y estilos desktop/tablet permanecen intactos.
-- **QA:** pendiente; capturar nuevamente 360/768/1366 y comprobar el resultado.
+## MAN-CP-MAN-UX-011 — resultado visual de portada (2026-12-05)
+- Commit CSS final: `3db59fae5f5de79bc38a9d251189adcbfa6272da`; commit de registro: `3db59fae5f5de79bc38a9d251189adcbfa6272da`; rama `redesign/manual-ux-2026-11-30`.
+- La primera iteración solo redujo el clamp y no resolvió el salto a tres líneas. La segunda amplió el H1 móvil hasta el padding interior disponible (`width:calc(100% + 32px)`, márgenes `-16px`, `white-space:nowrap`), conservando el clamp móvil.
+- **Evidencia final:** artifact `qa-navigation-manual-207.zip`, run `47526513791`, ID `15935029682`; capturas `index-360.png`, `index-768.png`, `index-1366.png`. Las tres muestran «Manual de capacitación» en la primera línea y «Técnica» en la segunda, con eje central común.
+- **QA:** HTML5 run `47526513685` SUCCESS; CSS run `47526513718` SUCCESS; navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run `47526513015` SUCCESS.
+- Responsive Chromium run `47526513791` sigue en ejecución al registrar; no declarar 136/136 hasta su conclusión. La validación visual específica del título sí está satisfecha.
+- **Estado:** aceptación visual de MAN-UX-011 satisfecha; suite responsive global pendiente. MAN-UX-010 queda validada visual y funcionalmente con las mismas capturas y navegación.

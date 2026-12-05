@@ -45,3 +45,12 @@ Auditoría visual completada; implementación pendiente.
 - Se amplía el ancho disponible del H1 móvil hasta los bordes interiores de `.portal-container` (32 px adicionales), con márgenes simétricos de -16 px y `white-space:nowrap`. Se conserva el clamp de 25.2 px a 360 px.
 - La regla solo aplica bajo 760 px; no cambia HTML ni el diseño de escritorio/tablet.
 - Requiere nueva captura y verificación visual; no declarar PASS hasta inspeccionar el nuevo artifact.
+
+
+## Evidencia final — segunda iteración (2026-12-05)
+- Artifact `qa-navigation-manual-207.zip`, run `47526513791`, ID `15935029682`.
+- `index-360.png`: primera línea «Manual de capacitación», segunda «Técnica»; ambas centradas, sin corte ni overflow horizontal.
+- `index-768.png` y `index-1366.png`: misma jerarquía de dos líneas, centrado conservado.
+- El H1 móvil utiliza ancho `calc(100% + 32px)`, márgenes simétricos `-16px` y `white-space:nowrap`; el clamp móvil se mantiene. HTML no modificado.
+- Navegación/teclado 230/230 PASS; HTML5 y CSS SUCCESS; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
+- Responsive Chromium run `47526513791` permanece en ejecución; la aceptación visual específica está satisfecha.
