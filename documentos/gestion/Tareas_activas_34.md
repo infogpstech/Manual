@@ -280,3 +280,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Seguridad:** no se agregaron conexiones de CDI, bobina de alta, colores, terminales ni procedimientos de corte.
 - **Pruebas:** cotejo PDF/DOCX y revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** actualizar matriz/Beta y continuar con el siguiente bloque PDF no cubierto.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 29, PDF páginas 97–98 / coordinación con Monitoreo
+- **Estado:** IMPLEMENTADO EN TEXTO en M4 §4.4.6.
+- **Fuente:** Manual Borrador.pdf, páginas 97–98; Parte VII, sección 8.4.
+- **Hallazgo:** M4 ya indicaba el canal autorizado, funciones instaladas, confirmación y permanencia del técnico, pero faltaba un modelo de mensaje y la indicación explícita de proporcionar ubicación física y puntos de referencia para comparar con la plataforma.
+- **Implementación:** se añadió un mensaje con campos editables para tipo de trabajo, servicio, funciones, lugar y consideraciones; se añadió la referencia de ubicación y puntos cercanos para la prueba GNSS.
+- **Privacidad:** no incluir IMEI/SIM, ubicación ni fotos identificables en canales no autorizados.
+- **Backup exacto M4:** blob `242098d632d9e2191f8aaa772e7485853db687fa`.
+- **Pruebas:** cotejo PDF/DOCX y revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** actualizar matriz/Beta y continuar con las brechas PDF restantes.

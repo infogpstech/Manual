@@ -435,3 +435,12 @@
 - Implementación: M9 §9.1 especifica restricción para motocross de competición 2T sin DC/batería compatible y alternativa GPS Móvil.
 - No se añadieron procedimientos eléctricos específicos de CDI/bobina ni pinouts.
 - Próximo: actualizar matriz/Beta y continuar cotejo PDF.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102-LOTE29 — PDF páginas 97–98 / coordinación Monitoreo (2026-12-05)
+- HEAD de inicio: `2abc2a037e666467a7daa9005913b155ffd89f9f`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios (`9371492ebe968f9b4f6913d1d6f5e319c5e063e9`).
+- Fuente: Manual Borrador.pdf páginas 97–98; Parte VII §8.4.
+- Archivo productivo: `modulos/modulo4.html`; backup exacto: `242098d632d9e2191f8aaa772e7485853db687fa`.
+- Implementación: M4 §4.4.6 añade modelo de mensaje con campos editables y referencia de ubicación/puntos cercanos para comparación GNSS.
+- Privacidad: datos identificables solo en canales/sistemas corporativos autorizados.
+- Próximo: actualizar matriz/Beta y continuar revisión del PDF.

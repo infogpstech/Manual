@@ -496,3 +496,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 28 / PDF páginas 74–76
 - M9 §9.1 concreta la restricción de GPS convencional para motocross 2T sin alimentación DC/batería adecuada y orienta al servicio GPS Móvil.
 - Sin pinouts ni instrucciones de corte.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 29 / PDF páginas 97–98
+- M4 §4.4.6 incorpora mensaje modelo para solicitar pruebas a Monitoreo y la referencia de ubicación/puntos cercanos para validar GNSS.
+- Se mantiene la restricción de datos sensibles a canales autorizados.

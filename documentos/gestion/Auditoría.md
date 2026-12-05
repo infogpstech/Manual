@@ -6314,3 +6314,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Backup exacto M9: `f8db617f565e57ed347842ab50292078033c467f`.
 - No se añadieron pinouts, colores, terminales ni cortes de CDI/bobina de alta.
 - Revisión documental/estática; sin suites locales ni Actions.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 29 / PDF páginas 97–98: coordinación con Monitoreo (2026-12-05)
+- Fuente: Manual Borrador.pdf páginas 97–98; Parte VII §8.4.
+- M4 §4.4.6 ya describía coordinación, canal autorizado, confirmación y permanencia del técnico; faltaba un mensaje modelo y la referencia de ubicación/puntos cercanos para la prueba GNSS.
+- Cambio: M4 §4.4.6 incorpora mensaje con campos editables y solicitud de ubicación física/puntos de referencia para comparar con plataforma.
+- Privacidad: no se incluyen datos reales ni se permite compartir IMEI/SIM, ubicación o fotos identificables en canales no autorizados.
+- Backup exacto M4: `242098d632d9e2191f8aaa772e7485853db687fa`.
+- Revisión estática y cotejo documental; sin suites locales ni Actions.
