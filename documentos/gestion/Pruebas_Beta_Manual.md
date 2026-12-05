@@ -487,3 +487,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Cotejar los originales DOCX image25–image30 con los recursos M3.
 - [ ] Revisar responsive móvil/escritorio.
 - Nota: revisión secundaria no sustituye cotejo primario.
+
+
+
+### M3 §3.1.6 — V.5 / contraste visual secundario de assets
+- [x] Visualizar los siete recursos actuales usados en el procedimiento de encendido.
+- [x] Confirmar correspondencia temática con freno de estacionamiento, P/neutral, llave, testigos, pedal y Start/Stop.
+- [x] Mantener Smart Key conforme al fabricante, sin adoptar pulsaciones fijas de la presentación derivada.
+- [ ] Extraer image18–image24 del DOCX primario y verificar tamaño/SHA-256.
+- [ ] Comparar cada original con su asset M3 y revisar procedencia/marcas de agua.
+- [ ] Revisar responsive móvil/escritorio.
+- Nota: la inspección secundaria no demuestra paridad primaria.

@@ -71,3 +71,12 @@ Base protegida: `main` (NO MODIFICAR).
 - `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png` corresponden visualmente a los grupos de funciones de la diapositiva 10.
 - `m3_testigos_tablero_compacto.webp` no pudo visualizarse por respuesta base64 truncada; no se declara revisada.
 - No se declaran cotejados los originales image25–image30 del DOCX. Sin cambios productivos.
+
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — inspección visual secundaria
+- **Estado:** assets M3 §3.1.6 inspeccionados; cotejo de image18–image24 del DOCX primario pendiente.
+- Se visualizaron freno de estacionamiento, selector P, palanca manual, giro de llave/testigos, diagrama LOCK/ACC/IGN/START, pedal y botón Start/Stop.
+- Los recursos corresponden temáticamente a la secuencia de la presentación derivada. Esta no sustituye el DOCX original ni permite cerrar la fidelidad de los siete medios.
+- Se mantiene Smart Key sujeto al fabricante; no se adoptan pulsaciones fijas de la presentación.
+- Sin cambios productivos. Auditoría/plan actualizados.
