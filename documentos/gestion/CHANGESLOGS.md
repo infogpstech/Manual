@@ -739,3 +739,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-WORD-MIGRATION-002-PARTEII-V6-V8 / revisión visual secundaria
 - Se inspeccionaron las diapositivas 9–10 de la presentación derivada: panel de testigos, diagrama interior y grupos de funciones del vehículo.
 - Los grupos temáticos se corresponden con el texto y referencias de M3; se mantiene pendiente el cotejo directo de los originales DOCX image25–image30. Sin cambios productivos.
+
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102-PARTEII-V2 / referencia secundaria
+- Se inspeccionó la diapositiva 4 de la presentación derivada: marca, modelo, color, año, placa y VIN, con regla de comparación y reporte de discrepancias.
+- M3 §3.1.6.1 contiene los seis campos y exige detener recepción, registrar/reportar y confirmar antes de intervenir.
+- Se mantiene pendiente el cotejo primario image15 del DOCX contra el WebP M3; no se copian datos de ejemplo ni se sustituye el recurso.

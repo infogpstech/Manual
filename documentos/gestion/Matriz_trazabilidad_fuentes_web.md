@@ -2018,3 +2018,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - La presentación derivada muestra una secuencia Smart Key más específica; no se adopta como instrucción normativa sin cotejar el DOCX original.
 - Las diapositivas 9–10 de la presentación derivada muestran testigos y controles/funciones con correspondencia temática general a M3. No prueban paridad de las figuras originales image25–image30.
 - Estado: evidencia secundaria registrada; extracción/cotejo visual primario y responsive pendientes. No se alteran contenidos ni assets por inferencia.
+
+
+
+## Revisión secundaria — Parte II V.2 / identidad del vehículo (2026-12-05)
+- La diapositiva 4 de la presentación derivada contiene seis campos de identificación y la regla de comparación con el vehículo físico.
+- M3 §3.1.6.1 cubre los seis campos y el flujo de detener/registrar/reportar discrepancias antes de intervenir.
+- Los datos visibles de la diapositiva son ejemplos y no se migran como datos reales.
+- Estado: cobertura semántica y referencia secundaria verificadas; cotejo primario image15↔WebP y responsive pendientes.
