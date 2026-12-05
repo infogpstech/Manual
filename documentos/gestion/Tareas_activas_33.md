@@ -291,3 +291,6 @@ Fecha: 2026-12-04.
 - Backups exactos: checkpoint 26a85923c77e975b0e8d747209a2c0544727c4a2; histórico 3dca831eaad5c36f50a73e66b938e7bf9fa934a5.
 - Repeticiones de identificador MAN-CP con contenido diferente se conservan porque representan hitos distintos; solo se eliminaron bloques idénticos.
 - **Siguiente etapa:** auditoría editorial/visual de M1–M12 conforme al plan del rediseño; pruebas Beta físicas siguen pendientes.
+
+
+- **Ajuste del histórico (2026-12-05):** se añadió marcador MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 para delimitar el lote trasladado sin extender el último registro anterior. Activo: 30; histórico: 938 registros de trabajo + 1 marcador.

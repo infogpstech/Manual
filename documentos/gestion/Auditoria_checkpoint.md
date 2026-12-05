@@ -30,3 +30,7 @@ Trasladar los primeros 64 registros íntegros al final de `checkpoint_historico.
 
 ### Resultado
 COMPLETADO. Se cumple la norma de máximo 30 registros recientes en checkpoint.md. Los archivos de respaldo conservan el estado anterior íntegro. La fecha y conteos reemplazan la estimación antigua de 93 registros de la auditoría inicial, que quedó desactualizada por commits posteriores.
+
+
+### Delimitación del lote archivado
+Se añadió un marcador de archivo MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 entre el histórico previo y los 224 registros trasladados. Así, el último registro histórico previo conserva su límite exacto. Conteo: 938 registros de trabajo históricos + 1 marcador = 939 encabezados; checkpoint activo permanece en 30. La verificación de preservación se realiza por bloques normalizados y contenido completo.

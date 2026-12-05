@@ -213,3 +213,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — compactación de checkpoint
 - checkpoint.md reducido de 254 a 30 registros; 224 archivados. checkpoint_historico.md queda con 938 registros. Se eliminaron solo 3 bloques exactamente duplicados; todo contenido único preservado. Backups íntegros registrados en Auditoria_checkpoint.md.
+
+
+## 2026-12-05 — delimitación del archivo checkpoint
+- Se añadió un marcador MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 para separar el histórico previo de los 224 registros trasladados; checkpoint activo permanece en 30.

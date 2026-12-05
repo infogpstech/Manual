@@ -5844,7 +5844,11 @@ Se traslada el registro más antiguo para conservar 30 registros recientes. Cont
 
 - Ajuste de revisión estática: se corrige el escape de la expresión regular usada para normalizar el texto de contexto de los `aria-label`; debe colapsar espacios en blanco reales (`/\s+/g`). La validación automatizada queda pendiente.
 
-## ARCHIVO CHECKPOINT — traslado 2026-12-05
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — traslado de 224 registros
+- Fecha: 2026-12-05.
+- Delimita el histórico previo del lote de 224 registros trasladados desde checkpoint.md.
+- Backups de origen: checkpoint 26a85923c77e975b0e8d747209a2c0544727c4a2; histórico 3dca831eaad5c36f50a73e66b938e7bf9fa934a5.
+- Registros de trabajo históricos: 938; este marcador suma un encabezado independiente.
 
 Se trasladan 224 registros antiguos desde checkpoint.md al histórico, manteniendo el orden original. Se conservaron los 29 registros más recientes en el checkpoint activo y se añadirá allí el registro de esta operación. Se eliminaron únicamente bloques de registro exactamente duplicados; no se eliminaron actualizaciones distintas que comparten el mismo identificador de tarea.
 

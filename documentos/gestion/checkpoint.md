@@ -236,6 +236,6 @@
 - Backups exactos previos: checkpoint.md 26a85923c77e975b0e8d747209a2c0544727c4a2; checkpoint_historico.md 3dca831eaad5c36f50a73e66b938e7bf9fa934a5.
 - Conteo previo: 254 registros activos y 716 históricos. Se detectó 1 bloque exactamente duplicado en el checkpoint y 2 en el histórico; se conserva una sola copia de cada bloque idéntico. Repeticiones de MAN-CP con contenido diferente son actualizaciones distintas y se preservan.
 - Resultado: 253 registros activos únicos; se trasladan los 224 más antiguos y se conservan los 29 más recientes. Se añade este registro: checkpoint activo queda en 30 registros.
-- Histórico: 714 registros únicos tras deduplicar bloques exactos; se anexan 224 registros y las notas previas. Total histórico esperado: 938 registros; cero bloques exactos duplicados con el checkpoint activo.
+- Histórico: 938 registros de trabajo (714 previos únicos + 224 trasladados) más 1 marcador de archivo = 939 encabezados; cero bloques exactamente duplicados con el checkpoint activo.
 - No se descarta contenido: todo registro trasladado queda preservado en checkpoint_historico.md. La retención de 30 cumple Normas_repositorio.md.
 - Próximo: auditoría editorial/visual M1–M12 conforme al plan; conservar Beta físico como pendiente hasta validación real.
