@@ -768,3 +768,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se visualizaron los siete recursos actuales de M3 §3.1.6: freno, selector, cambio manual, llave/testigos, posiciones de llave, pedal y botón Start/Stop.
 - Correspondencia temática confirmada con la diapositiva 8 de la presentación derivada. La diferencia Smart Key se mantiene pendiente de resolución contra el DOCX primario; no se adopta una secuencia de pulsaciones fija.
 - No se inspeccionaron los originales image18–image24 del DOCX. Sin cambios productivos; cotejo primario pendiente.
+
+
+
+## 2026-12-05 — MAN-IMG-ASSET-TESTIGOS-001 / incidencia confirmada
+- Se auditó `assets/images/m3_testigos_tablero_compacto.webp`: GitHub reporta 5,817 bytes; la cabecera RIFF/WebP declara 9,044 bytes y el decodificador rechaza el archivo.
+- M3 §3.1.6 referencia el recurso en el bloque de verificación de testigos. El texto alternativo enumera siete categorías, pero la imagen puede no mostrarse.
+- Fuente de recuperación: Parte II DOCX image25.png, 148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- Sin reemplazo ni cambios productivos hasta recuperar y validar la fuente original.

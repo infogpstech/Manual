@@ -2050,3 +2050,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Los recursos M3 de freno de estacionamiento, selector P, cambio manual, giro de llave/testigos, posiciones LOCK/ACC/IGN/START, pedal y botón Start/Stop fueron inspeccionados.
 - La presentación derivada diapositiva 8 muestra familias visuales correspondientes. Su secuencia Smart Key concreta difiere de la redacción conservadora de M3; no se adopta sin cotejo DOCX.
 - Estado: assets M3 revisados secundariamente; cotejo primario image18–image24, procedencia y marcas de agua pendientes.
+
+
+
+## Incidencia visual — M3 / imagen compacta de testigos (2026-12-05)
+- Archivo actual: `assets/images/m3_testigos_tablero_compacto.webp`, blob `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`, 5,817 bytes.
+- La cabecera RIFF/WebP declara 9,044 bytes; el archivo no puede decodificarse con el lector de imágenes. Incidencia confirmada.
+- Fuente primaria para recuperación: Parte II `word/media/image25.png`, 148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- Estado: recurso dañado; no se reemplaza por la presentación derivada. Pendiente extraer fuente primaria, reconstruir WebP y revisar M3 responsive.
