@@ -257,3 +257,10 @@
 - `main` permanece intacta en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
 - Beta físico y lector de pantalla siguen pendientes según `Pruebas_Beta_Manual.md`; son validaciones manuales externas y no se consideran ejecutadas.
 - Siguiente: continuar el cotejo de contenido fuente aún no verificado en Partes I–IV, evitando duplicar los lotes/auditorías cerrados y respetando las exclusiones técnicas de OEM.
+
+
+## Lote 11 — Parte II §7–8, M3 funciones eléctricas (2026-12-05)
+- Brecha confirmada: M3 muestra las funciones en imágenes, pero omite la instrucción fuente de comunicar las anomalías encontradas al cliente, superior o encargado y registrarlas en la OT.
+- Se conservarán las imágenes y solo se añadirá un párrafo en el bloque VI de M3. Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4.
+- Auditoría detallada: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE11-PARTEII.md; plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE11.md.
+- Estado: auditoría completada; implementación pendiente.

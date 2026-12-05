@@ -227,3 +227,7 @@ Implementación puntual preparada en M2. Falta comparar contra backup y ejecutar
  
 ### Cierre lote 10
 Lote 10 completado en M2. Una sola inserción, sin eliminaciones; backup exacto conservado. Code Review favorable. HTML5/CSS, responsive (136 ejecuciones), navegación/teclado (200/200), axe (0 violaciones; 7 incomplete documentados) y GitHub Pages: SUCCESS. Pendiente global: Beta físico y lector de pantalla; siguiente tarea, cotejo de bloques restantes de Partes I–IV.
+
+
+### Lote 11 — Parte II §7–8 / M3
+Completar el criterio de comunicación y registro de anomalías de funciones eléctricas en la OT. Cambio previsto: un solo párrafo bajo «VI. Aspectos y funcionalidades». Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4. Auditoría y plan específicos del lote 11; implementación y QA pendientes.

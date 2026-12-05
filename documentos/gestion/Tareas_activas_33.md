@@ -180,3 +180,12 @@ Fecha: 2026-12-04.
 - QA HEAD `beef7a4`: HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 0 violaciones/0 críticas-serias y 7 incomplete documentados; Pages SUCCESS.
 - Beta físico/lector de pantalla siguen pendientes.
 - **Siguiente:** retomar el cotejo de fuente en Partes I–IV para bloques sin auditoría previa.
+
+
+### Lote 11 — Parte II §7–8: verificación de funciones eléctricas en M3 (2026-12-05)
+- Estado: AUDITORÍA COMPLETADA; implementación pendiente.
+- Hallazgo: M3 contiene las dos láminas con ejemplos de funciones, pero falta explicitar que las anomalías encontradas deben comunicarse al cliente, a un superior o al encargado y registrarse en la OT, conforme a Parte II §7.
+- Alcance: un párrafo en «VI. Aspectos y funcionalidades», sin convertir los ejemplos en equipamiento universal ni añadir reparaciones/diagnósticos.
+- Backup M3 previo: 31a34c1272da78ceb85c32c813a76628cc1856f4; SHA auditado 31a34c1272da78ceb85c32c813a76628cc1856f4.
+- Auditoría/plan: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE11-PARTEII.md y Plan_MAN-ELECTRICAL-CONTENT-102-LOTE11.md.
+- Siguiente: insertar párrafo, comparar backup, Code Review y QA.
