@@ -414,3 +414,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Evidencia:** el HTML contempla taller/domicilio, acercamiento cordial, saludo y presentación formal, solicitud de llaves/control y documentación vehicular.
 - **Resultado:** matriz y lista Beta actualizadas; no se modificó contenido productivo.
 - **Pendiente:** cotejar la infografía fuente y validar la secuencia en recepción supervisada.
+
+
+## Reconciliación de fuente — Parte II, V.5 / procedimiento de encendido (2026-12-05)
+- **Estado:** CONTENIDO TEXTUAL IMPLEMENTADO; verificación práctica OEM pendiente.
+- **Fuente:** `Manual Borrador_parte II.docx`, párrafos 239–245.
+- **Destino:** M3, bloque «Procedimiento de encendido».
+- **Cobertura:** llave mecánica en START y observación de testigos; Smart Key conforme al fabricante; freno/embrague cuando corresponda; registro de testigos persistentes.
+- **Adaptación:** se evita indicar un número fijo de pulsaciones Smart Key; la secuencia varía por modelo y se remite a la guía del fabricante.
+- **Resultado:** matriz y Beta actualizadas. No se modificó producción en esta reconciliación.
+- **Pendiente:** cotejo de los demás apartados V.4–V.8 y prueba supervisada en modelos autorizados.
