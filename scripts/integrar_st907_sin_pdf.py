@@ -14,7 +14,7 @@ html=MODULE.read_text(encoding="utf-8")
 # La migración anterior sustituyó el recurso previsto originalmente por el script;
 # reconocer ese estado evita fallar al regenerar fuentes sobre el HEAD actual.
 current_arnes_figure=bool(re.search(
- r'<figure\\b[^>]*>.*?<img\\b[^>]*src=["\\']../assets/images/imagen(?:%20|\\s)st907_referencia_arnes2\\.png["\\'].*?</figure>',
+ r"<figure\\b[^>]*>.*?<img\\b[^>]*src=['\\"]../assets/images/imagen(?:%20|\\s)st907_referencia_arnes2\\.png['\\"].*?</figure>",
  html, flags=re.S
 ))
 items=[
