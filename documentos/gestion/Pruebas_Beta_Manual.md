@@ -315,3 +315,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: se indica registrar en la hoja de trabajo los testigos que permanezcan encendidos después del arranque.
 - [ ] Validar la secuencia con modelos de vehículo de prueba autorizados y confirmar que el procedimiento OEM se sigue correctamente.
 - Nota: las marcas [x] verifican texto HTML; no representan arranque real ni aceptación Beta de vehículo.
+
+
+## M3 — voltaje y verificación del sistema de baterías (2026-12-05)
+- [x] Revisión estática: el contenido distingue sistemas de 12/24 V y explica configuraciones de baterías en serie/paralelo.
+- [x] Revisión estática: la tensión se confirma con instrumento/documentación; no se recomienda inferirla por el brillo de un probador de línea.
+- [x] Revisión estática: se incorpora la regla de no desconectar la batería durante la instalación y se limita el ejemplo Honda; no se indica conducir el vehículo para apagar testigos.
+- [ ] Validar el flujo con un vehículo de prueba y responsable autorizado, sin desconectar batería ni ejecutar procedimientos no autorizados.
+- Nota: las marcas [x] confirman contenido HTML; la práctica de campo permanece pendiente.
