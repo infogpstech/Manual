@@ -531,3 +531,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se identifican en los medios originales de Parte V las figuras Ford Territory 2025 (RY02 y F29 10 A) y Honda Africa Twin 2022 (FUEL PUMP 10 A).
 - M7 incorpora contexto textual restringido a esos modelos/años; se mantiene pendiente la publicación de los binarios.
 - La fotografía image17 queda retenida hasta confirmar su correspondencia con el esquema. No se usan recreaciones.
+
+
+| 2026-12-03 | scripts/integrar_st907_sin_pdf.py, modulos/modulo11.html, assets/images/st907_referencia_arnes.webp, assets/images/st907_orden_trabajo.webp, checkpoint.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se reemplazan figuras de página completa por medios DOCX independientes y se conserva el texto operativo en HTML. QA pendiente. |

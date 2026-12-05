@@ -500,3 +500,7 @@
 - image17 (foto de caja Ford) queda pendiente de validar correspondencia exacta con el diagrama antes de publicación. image5/image6 siguen excluidas por marcas de agua.
 - Los binarios image15/image16/image31 todavía no se han incorporado al árbol del sitio; pendiente el flujo de transferencia/publicación de medios. La revisión visual confirma contenido, no calidad final responsive en el manual.
 - Próximo: resolver integración de los tres binarios y después revisar visualmente M7 en móvil/escritorio.
+
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
+- Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.
