@@ -1995,3 +1995,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Destino: M3 §3.1.6, procedimiento de encendido.
 - Extracción selectiva instrumentada con validación individual de tamaño/SHA-256; CI y cotejo pendientes.
 - Criterio: respetar diferencias de sistemas de arranque, mantener Smart Key sujeto al fabricante y revisar procedencia/atribución antes de publicar medios.
+
+
+## MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001 — Parte I / M2
+- Fuente: `Manual Borrador_parte I.docx`, blob `49f85292df0ae2eabe6e7ec538f9025ef462ce84`, tabla 4 del apartado GV58LAU: rojo = positivo 8–32 V; verde = salida 1/bloqueo; amarillo = salida 2/apertura; negro = negativo; blanco = ignición; naranja = pánico.
+- Destino: `modulos/modulo2.html`, «Modelo GV58LAU». Los seis colores y funciones ya estaban presentes; se añade el rango 8–32 V al conductor rojo.
+- Ambigüedad: párrafo 373 denomina «GV50Lau» al modelo, frente al encabezado GV58LAU. Se mantiene registrada sin inferir equivalencia. El rango no se extiende a otros equipos y requiere confirmar etiqueta/ficha de la revisión exacta.
+- Estado: migración textual complementaria implementada; revisión visual y validación OEM pendientes.

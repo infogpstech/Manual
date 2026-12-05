@@ -393,3 +393,12 @@
 - Las ejecuciones `47571712792` y `47571842258` terminaron FAILURE sin jobs/artifacts; no se generó extracción selectiva. El fallo ocurrió antes de iniciar el job.
 - Se restaura `.github/workflows/extraccion-fuentes.yml` a la versión conocida como válida, blob `a1f2f882bcf9099e5faa67d750a9edc2c26be015`. No se modifica contenido productivo.
 - V.5 permanece abierta. Próximo: rediseñar instrumentación y validar el workflow antes de reintentar. `main` permanece intacta.
+
+
+## MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001 — migración complementaria iniciada (2026-12-05)
+- Fuente: Parte I DOCX, blob `49f85292df0ae2eabe6e7ec538f9025ef462ce84`; tabla 4 del bloque GV58LAU registra conductor rojo como positivo 8–32 V. Extracción run `47522657129`, artifact `15933674195`.
+- Destino: M2, bloque «Modelo GV58LAU». Los seis colores ya estaban migrados; faltaba expresar el rango en texto.
+- Cambio: una frase en el elemento «Rojo» registra 8–32 V y exige confirmar etiqueta/ficha técnica de la revisión exacta. No se extrapola a otros modelos.
+- Ambigüedad preservada: el párrafo 373 llama «GV50Lau» al modelo, aunque el encabezado/contexto identifica GV58LAU. No se normaliza sin confirmación.
+- Respaldo exacto M2: blob `0273c2f491102fe0b8b45c172f0004f8bc6d76e1`. Code Review focalizado sin bloqueantes; inspección visual y validación OEM pendientes.
+- Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001.md` / `Plan_MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001.md`.

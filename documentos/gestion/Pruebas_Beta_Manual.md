@@ -418,3 +418,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar procedencia, marcas de agua y atribución de recursos.
 - [ ] Confirmar que M3 no fija pulsaciones Smart Key ni aplica embrague a todos los vehículos.
 - [ ] Revisar responsive y legibilidad en Beta real.
+
+
+### M2 — GV58LAU / rango de alimentación (MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001)
+- [x] Confirmar tabla fuente de Parte I y lista existente en M2.
+- [x] Incorporar rango 8–32 V en el conductor rojo, con alcance limitado al bloque GV58LAU y verificación de etiqueta/ficha técnica.
+- [x] Revisar diff: una frase añadida, sin cambios adyacentes.
+- [ ] Revisar presentación visual en escritorio/móvil.
+- [ ] Confirmar el rango contra la ficha técnica/etiqueta de la revisión exacta de la unidad; no declarar validación OEM hasta disponer de esa evidencia.

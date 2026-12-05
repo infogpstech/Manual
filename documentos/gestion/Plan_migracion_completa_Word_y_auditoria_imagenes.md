@@ -159,3 +159,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - [x] Aclarar que los desarmadores planos se usan solo cuando el diseño lo permite.
 - [x] Priorizar herramientas plásticas para liberar clips de presión y actualizar la identificación de clips ocultos.
 - [ ] Code Review y QA.
+
+
+## Reconciliación complementaria — Parte I / GV58LAU (2026-12-05)
+- Se revisó el único candidato marcado `POSIBLE_OMISION` en `word_html_parity.tsv`: la tabla 4 de Parte I registra «Rojo | Positivo 8–32 Voltios» dentro del apartado GV58LAU. M2 ya incluía el conductor rojo como positivo, pero omitía el rango en texto.
+- Se integró el rango en M2 con verificación de etiqueta/ficha técnica de la revisión exacta. La fuente presenta una inconsistencia editorial: el párrafo que introduce la tabla escribe «GV50Lau», aunque el encabezado/contexto es GV58LAU. La discrepancia no se corrige por inferencia.
+- Respaldo M2 blob `0273c2f491102fe0b8b45c172f0004f8bc6d76e1`; auditoría/plan específicos creados. QA visual y confirmación OEM pendientes.

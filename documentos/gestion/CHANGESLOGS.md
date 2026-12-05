@@ -716,3 +716,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El workflow modificado falló antes de crear jobs; no hay artifact V.5 disponible.
 - Se restaura `.github/workflows/extraccion-fuentes.yml` al blob conocido como válido `a1f2f882bcf9099e5faa67d750a9edc2c26be015`.
 - Auditoría/plan V.5 permanecen abiertos; no hay cambios productivos.
+
+
+## 2026-12-05 — MAN-WORD-MIGRATION-002-GV58LAU-VOLTAGE-001
+- Archivo: `modulos/modulo2.html`, bloque GV58LAU, lista de código de colores.
+- Se añade al conductor rojo el rango 8–32 V registrado en la tabla 4 de Parte I, con confirmación de etiqueta y ficha técnica de la revisión exacta.
+- Diff: una frase. Respaldo previo blob `0273c2f491102fe0b8b45c172f0004f8bc6d76e1`. Se documenta discrepancia de fuente «GV50Lau»/«GV58LAU» sin corregirla por inferencia.
