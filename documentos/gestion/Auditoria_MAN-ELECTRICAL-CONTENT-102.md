@@ -162,3 +162,14 @@
 - La matriz `word_html_parity.tsv` del artefacto `fuentes-texto-trazabilidad` (run `47132772301`) es una fotografía anterior a los últimos cambios de M1/M4/M7/M8/M12. Sus estados automáticos son señales de revisión, no prueba de omisión.
 - Se inicia cotejo actualizado de Parte V contra M2/M4/M7, bloque por bloque; después se extiende a las siete partes DOCX y los PDF correspondientes.
 - No se migran automáticamente instrucciones de corte exploratorio, pruebas que puedan apagar el motor, conexiones directas a BCM/ECU, pines o colores sin fuente OEM específica. Las diferencias de procedimiento o términos se documentan para resolverlas según las normas del manual.
+
+
+## Lote 8 — auditoría de paridad textual Parte V/VI (2026-12-05)
+- Apertura: M7 7.2.2 ya cubre variación por estado, verificación doble, no unir señales directamente y relé conmutador. Parte VI añade señales negativas/positivas/resistivas, seguros eléctricos OEM o alarma postventa y uso condicionado de salida UNLOCK dedicada. Omisión parcial, no total.
+- Localización: Parte VI menciona arnés de puerta, fusilera interior y zona multimedia como ubicaciones posibles; se presentarán solo como referencias orientativas, nunca puntos universales.
+- BCM: M2 2.4 contiene «Fuente ideal de señales de seguros», generalización que puede inducir a una conexión incorrecta. Se corrige con consulta OEM y exclusión de alimentación general y CAN/LIN.
+- Bomba/ignición: M7 7.5 ya contiene nombres Fuel Pump/FUEL PMP, Fuel Pump Relay, IGN/IG1/IG2/Main Relay, temporización y restricciones. Se añadirá criterio conceptual de evaluar el mando de un relé documentado antes que una línea de potencia, sin asumir pines/polaridad; además, advertencia de fusibles compartidos.
+- Push Start/BCM: se explicitarán variantes de uno o varios conductores y polaridad positiva/negativa, sin describir pruebas de aplicación de señal.
+- Bloqueo de arranque/motocicletas: M7 ya distingue bloqueo de arranque de apagado en marcha, vehículos pesados y CDI/EFI/SHOCK/Kill Switch. No se añaden procedimientos de corte ni asignaciones de cable.
+- Se excluyen pruebas con señales en cables desconocidos, apagar motor para identificar, probar CDI con motor en marcha, desconectar sensores o puentear sin OEM.
+- Resultado: dos correcciones/aclaraciones puntuales; no reescribir secciones ya cubiertas.

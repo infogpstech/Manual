@@ -157,3 +157,12 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 7. Tras cada lote: comparar contra respaldo, Code Review, QA HTML5/CSS/JS, responsive, navegación, axe y actualización documental.
 
 **Estado de fase 8:** EN EJECUCIÓN. Próximo bloque: Parte V, secciones 6.5.1–6.5.5, cotejo actualizado con M2/M4/M7.
+
+
+## Fase 8 — hallazgos y plan de implementación (2026-12-05)
+- Parte V 6.5.2–6.5.5 está parcialmente cubierta en M7 7.5: nombres de fusibles/relés, advertencias de bomba, temporización, ignición, bloqueo de arranque, pesados y motocicletas.
+- Parte VI 6.9 está parcialmente cubierta en M7 7.2.2: estados apagado/encendido y selección de señal. Falta precisar señales positivas/negativas/resistivas, alarmas postventa con salida UNLOCK y ubicaciones documentales orientativas.
+- M2 2.4 requiere corregir «BCM: fuente ideal de señales de seguros» por una explicación condicional y no universal.
+- Backups exactos de M2 y M7 creados antes de editar. Cambios limitados a aclaraciones no invasivas; no migrar cortes exploratorios, pruebas con motor en marcha, desconexión de sensores ni colores/pines sin OEM.
+- Implementación: M2 2.4 (BCM); M7 7.2.2 (apertura); M7 7.5 (relé/fusible, BCM y Push Start).
+- QA: HTML5, CSS, responsive, navegación/teclado, axe, enlaces/iframes, Code Review y comparación contra ambos backups.

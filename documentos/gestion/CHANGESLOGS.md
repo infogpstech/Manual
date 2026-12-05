@@ -2518,3 +2518,9 @@
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 8: paridad textual Word/PDF)
 - Se inicia cotejo actualizado de Parte V 6.5.1–6.5.5 contra M2/M4/M7; la matriz de paridad previa se considera orientativa por ser anterior a los últimos cambios.
 - Se registrarán omisiones reales, paráfrasis correctas, duplicidades y puntos pendientes de validación técnica. Sin cambios de producción en este checkpoint.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 8: paridad textual Parte V/VI)
+- Se identifican omisiones parciales sobre apertura (tipos de señal, ubicaciones orientativas y salida UNLOCK de alarma postventa) y una generalización en M2 sobre BCM como «fuente ideal».
+- M7 ya cubre gran parte de bomba/ignición, bloqueo de arranque y motocicletas; se ampliarán solo criterios de relé/fusible, BCM y Push Start.
+- Backups M2/M7 creados antes de editar; pruebas exploratorias y pines/colores sin OEM quedan excluidos.

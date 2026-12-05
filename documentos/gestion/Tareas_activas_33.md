@@ -103,3 +103,12 @@ Fecha: 2026-12-04.
 - El archivo `word_html_parity.tsv` del artefacto `fuentes-texto-trazabilidad` fue generado antes de los cambios recientes y sus estados POSIBLE_OMISION/REVISAR_PARAFRASIS son candidatos, no omisiones confirmadas.
 - **Criterio:** volver a comprobar cada bloque contra el HTML actual; conservar procedimientos y términos fuente; no duplicar; no trasladar pruebas exploratorias de corte ni asignaciones de pines/colores sin validación OEM; documentar diferencias ambiguas en vez de completarlas por suposición.
 - **Siguiente paso:** revisar los bloques de Parte V por sección, comparar contra M2/M4/M7 y registrar omisiones reales, paráfrasis correctas, contenido obsoleto o contenido que requiere confirmación técnica.
+
+
+### Lote 8 — auditoría textual Parte V/VI y destinos M2/M4/M7 (2026-12-05)
+- M7 7.2.2 ya cubre apertura con vehículo apagado/encendido, no unir señales directamente y usar relé conmutador cuando corresponda. Falta precisar tipos de señal, ubicaciones documentales orientativas y compatibilidad con salida UNLOCK de alarma postventa.
+- M2 2.4 describe el BCM como «Fuente ideal de señales de seguros», afirmación demasiado general. Se corregirá: algunos BCM gestionan cierre centralizado, pero no son punto de conexión universal ni deben intervenirse sus alimentaciones o líneas de datos.
+- M7 7.5 ya contiene nomenclaturas de bomba/ignición, temporización y criterios no invasivos. Se ampliará con el criterio relé de mando vs circuito de potencia, diferencia entre señal BCM y alimentación del módulo, y variantes Push Start.
+- Se excluyen pruebas de corte exploratorias, aplicar señales a conductores desconocidos, probar CDI/BCM con motor en marcha, desconectar sensores/forzar pestillos y asignaciones de color/pin sin documentación OEM.
+- Backups previos: M2 SHA `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 SHA `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`, guardados como `modulo2_lote8.html.bak` y `modulo7_lote8.html.bak`.
+- Siguiente: implementar aclaraciones acotadas, comparar contra backups y ejecutar QA completo.

@@ -1785,3 +1785,12 @@
 - Se inicia cotejo actualizado de Parte V, secciones 6.5.1–6.5.5, contra M2/M4/M7. La matriz `word_html_parity.tsv` del run `47132772301` es anterior a los cambios recientes y no se toma como prueba de omisión.
 - La tarea revisará cobertura real, paráfrasis, duplicidad, contenido obsoleto y puntos que requieren confirmación técnica. No se trasladan instrucciones exploratorias de corte ni datos de cableado sin validación OEM.
 - Próximo paso: comparar cada bloque de Parte V con el HTML actual y registrar una matriz de decisiones textual.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 8, auditoría textual Parte V/VI (2026-12-05)
+- HEAD de inicio: `8005bad9223b10b0e09f793a3c65709dcdeedcb0`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Backups previos a edición: M2 SHA `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 SHA `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
+- M7 7.2.2 cubre apertura por estado, no unir señales y relé conmutador; se precisarán tipos de señal, ubicaciones documentales y salida UNLOCK de alarma postventa.
+- M2 2.4 presenta BCM como «fuente ideal de señales de seguros»; se corregirá la generalización. M7 7.5 ampliará criterios de relé/fusible, BCM y Push Start.
+- Se excluyen pruebas de corte exploratorias, aplicar señales a cables desconocidos, probar CDI con motor en marcha, desconectar sensores/forzar pestillos y usar colores/pines sin OEM.
+- Próximo paso: implementar aclaraciones acotadas, comparar backups y ejecutar QA completo.

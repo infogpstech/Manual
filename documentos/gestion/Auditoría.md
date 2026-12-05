@@ -6153,3 +6153,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-ELECTRICAL-CONTENT-102 — inicio de cotejo textual actualizado (2026-12-05)
 - Se inicia Parte V 6.5.1–6.5.5 contra M2/M4/M7. La matriz de paridad anterior no se considera vigente para los módulos modificados después de su generación.
 - Próximo paso: verificar bloque por bloque las omisiones candidatas y registrar decisiones antes de editar.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — hallazgos de paridad textual Parte V/VI (2026-12-05)
+- M7 7.2.2 cubre apertura en ambos estados, pero requiere aclarar tipos de señal y salida UNLOCK dedicada en alarmas postventa.
+- M2 2.4 califica al BCM como «fuente ideal» de señales de seguros; se reemplazará por una descripción condicional.
+- M7 7.5 ya contiene la mayor parte de bomba, ignición, bloqueo de arranque y motocicletas; se agregan criterios y advertencias no invasivas.
+- Backups exactos de M2/M7 creados antes de editar. Sin cambios de producción en este checkpoint.
