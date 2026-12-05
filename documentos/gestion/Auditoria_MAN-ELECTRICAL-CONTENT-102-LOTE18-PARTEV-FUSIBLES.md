@@ -28,3 +28,10 @@ IMPLEMENTADO PARCIALMENTE: ampliación textual integrada; incorporación de imá
 - Para Honda se explica la lectura de la etiqueta FUEL PUMP y la comprobación de posición/valor en el diagrama de la variante exacta.
 - No se publica image17 ni se añaden instrucciones de extracción, puentes, cortes o pinouts. La revisión visual Beta sigue pendiente.
 - Estado: IMPLEMENTACIÓN TEXTUAL Y BINARIA COMPLETADA; aceptación visual manual pendiente.
+
+
+## Seguimiento de image17.png — extracción selectiva (2026-12-05)
+
+- Matriz de Parte V: image17.png, párrafo/índice de fuente 151, fotografía de caja de fusibles en el contexto Ford Territory 2025; tamaño 1,105,773 bytes, SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`.
+- Se habilita extracción selectiva del miembro `word/media/image17.png` desde `Manual Borrador_parte V.docx` y artifact dedicado `parte-v-image17-selectiva`. Se omite el ZIP general y se ejecuta en `[parity-only]` para no activar integradores productivos.
+- La extracción y revisión visual quedan pendientes. No publicar ni asignar la foto a la tabla/diagrama Ford hasta comprobar que muestra la misma variante y que su contexto visual no induce a una correspondencia no demostrada.

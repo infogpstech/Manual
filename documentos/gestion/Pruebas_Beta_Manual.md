@@ -361,3 +361,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Validar la comprensión y aplicación de los criterios en un área de trabajo real.
 - [ ] Revisar presentación responsive en navegador/dispositivos móvil y escritorio.
 - Nota: la comparación de archivos no equivale a aceptación práctica ni Beta responsive.
+
+
+### M7 — fotografía de fusilera image17 Parte V
+- [ ] Ejecutar extracción selectiva y verificar SHA-256/tamaño de image17.png.
+- [ ] Revisar visualmente caja, etiquetas y elementos identificables frente al contexto fuente Ford Territory 2025.
+- [ ] Confirmar si la variante fotografiada coincide con tabla image15 y esquema image16; si no es demostrable, mantener excluida.
+- [ ] Si se aprueba su integración en una tarea separada, revisar presentación responsive en móvil/escritorio.
+- Nota: no inferir compatibilidad ni publicar una correspondencia OEM que la imagen no demuestre.

@@ -29,3 +29,12 @@
 - image17 sigue retenida hasta confirmar correspondencia exacta; image5/image6 se excluyen por marcas de agua.
 - **Criterio pendiente:** inspección visual real en móvil y escritorio y aceptación Beta. La inspección estática no sustituye esa prueba.
 - No se requieren cambios de producción adicionales para la integración de estos tres medios.
+
+
+## Seguimiento image17 — cotejo visual selectivo (2026-12-05)
+
+1. Extraer únicamente `word/media/image17.png` desde Parte V DOCX mediante CI, validando SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131` y 1,105,773 bytes.
+2. Descargar solo el artifact `parte-v-image17-selectiva` y revisar visualmente la fotografía, etiquetas, caja y elementos identificables.
+3. Contrastar con el ejemplo de tabla/diagrama Ford Territory 2025 image15/image16 y con el texto fuente inmediato; no inferir modelo/variante si la fotografía no lo demuestra.
+4. Si no puede acreditarse la correspondencia exacta, mantener image17 excluida y registrar el motivo. Si se confirma, abrir una tarea de integración separada con backup, diff, Code Review y previsualización responsive.
+5. No publicar procedimientos, ubicaciones de pines, puentes ni instrucciones de corte derivados de la imagen.

@@ -29,3 +29,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md`.
 - **Pruebas:** cotejo de fuente y contraste estático con M7 §7.5; no aplican pruebas de código al no haber cambios.
 - **Siguiente:** resolver extracción selectiva de la figura M3 §3.1.3 pendiente y continuar con la siguiente brecha no bloqueada.
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — image17 Parte V / cotejo selectivo
+- **Estado:** extracción selectiva preparada; revisión visual pendiente.
+- **Fuente:** `Manual Borrador_parte V.docx`, `word/media/image17.png`, índice 151; 1,105,773 bytes; SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`.
+- **Hallazgo previo:** fotografía de caja de fusibles en contexto Ford Territory 2025; no se ha demostrado que la variante fotografiada corresponda exactamente a la tabla image15 y al esquema image16.
+- **Acción:** workflow extrae solo el PNG y publica artifact `parte-v-image17-selectiva`; el commit usa `[parity-only]` para omitir integradores productivos.
+- **Criterio:** inspeccionar la fotografía y el texto/contexto fuente; mantener excluida si la identificación de variante no es demostrable. No publicar por inferencia.
+- **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE19-PARTEV-BOMBA-IGNICION.md`; **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md`.
+- **Siguiente:** descargar únicamente el artifact selectivo y resolver la correspondencia visual.

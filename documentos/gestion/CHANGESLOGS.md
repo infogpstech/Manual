@@ -651,3 +651,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se extrajo únicamente `word/media/image16.png` mediante CI; run `47561905399` SUCCESS, artifact `15950236500`.
 - SHA-256/tamaño del PNG coinciden con la fuente. El cotejo visual con el WebP de M3 confirma cinco bloques, textos, iconos, fotografías, marca y secuencia coincidentes.
 - No se modificaron HTML, CSS ni assets productivos. La figura queda validada; aceptación responsive y práctica real permanecen en Beta.
+
+
+## 2026-12-05 — MAN-MEDIA-FUEL-IGNITION-001 / extracción selectiva image17
+- Se añade al workflow la extracción aislada de `word/media/image17.png` de Parte V DOCX, con verificación de SHA-256/tamaño y artifact dedicado.
+- Se mantiene la fotografía excluida hasta comprobar la correspondencia exacta de variante con las figuras Ford Territory image15/image16. No hay cambios de producción.

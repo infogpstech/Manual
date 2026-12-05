@@ -328,6 +328,8 @@
 - Se cotejaron los párrafos 241–294 de Parte III. La topología 30/87a y puente 30–85 se contradice con la excepción L200 2025 descrita en la misma fuente, que exige otra configuración.
 - M7 §7.5 ya establece la selección según arquitectura y documentación OEM exacta. Se excluyen pines, puentes y colores de cualquier regla general; no hubo cambios productivos ni QA de código.
 - Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md` y `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md`. Próximo: extracción selectiva de image16.png para M3 §3.1.3.
+- **Siguiente actividad no bloqueada:** cotejo visual selectivo de image17.png de Parte V para confirmar si la fotografía de fusilera corresponde a la variante Ford Territory de las figuras image15/image16. Extracción dedicada instrumentada en el workflow; no publicar si la variante no se demuestra.
+
 
 
 ### Continuidad MAN-ELECTRICAL-CONTENT-102 — extracción selectiva M3 image16 (2026-12-05)

@@ -84,6 +84,33 @@ jobs:
           path: extraccion/seleccionada/parte-ii-image16.png
           if-no-files-found: error
           retention-days: 5
+      - name: Extract only Parte V image17 for focused source review
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib
+          source = Path("documentos/fuentes/Manual Borrador_parte V.docx")
+          member = "word/media/image17.png"
+          expected_sha = "f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131"
+          expected_size = 1105773
+          with ZipFile(source) as archive:
+              data = archive.read(member)
+          actual_sha = hashlib.sha256(data).hexdigest()
+          if len(data) != expected_size or actual_sha != expected_sha:
+              raise SystemExit(f"BLOCKING: image17 mismatch: bytes={len(data)} sha256={actual_sha}")
+          output = Path("extraccion/seleccionada/parte-v-image17.png")
+          output.parent.mkdir(parents=True, exist_ok=True)
+          output.write_bytes(data)
+          print(f"PASS: {output} bytes={len(data)} sha256={actual_sha}")
+          PY
+      - name: Publish focused Parte V image17 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-v-image17-selectiva
+          path: extraccion/seleccionada/parte-v-image17.png
+          if-no-files-found: error
+          retention-days: 5
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
       - name: Integrate verified image16 and image17 into M3
