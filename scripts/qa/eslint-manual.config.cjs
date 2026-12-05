@@ -7,6 +7,8 @@ module.exports = [
       globals: {
         window: "readonly",
         document: "readonly",
+        CSS: "readonly",
+        DOMParser: "readonly",
         Element: "readonly",
         location: "readonly",
         performance: "readonly",
