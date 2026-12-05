@@ -20,3 +20,11 @@ Inspección estática del fragmento y del diff de M7. No se ejecutaron suites au
 
 ## Estado
 IMPLEMENTADO PARCIALMENTE: ampliación textual integrada; incorporación de imágenes originales pendiente por disponibilidad de archivos.
+
+
+## Cierre de medios y ampliación didáctica — 2026-12-05
+- Binarios integrados: `ford-territory-2025-rele-encendido-ry02.webp` y `ford-territory-2025-fusible-encendido-f29.webp`; Honda Africa Twin 2022 `FUEL PUMP 10 A` se integra en el mismo bloque de ejemplos.
+- M7 añade una secuencia de lectura: confirmar encabezado/modelo de tabla, buscar RY02 en tabla de relés, localizar F29 y su amperaje en el esquema de fusibles, y cotejar la caja física con el manual OEM.
+- Para Honda se explica la lectura de la etiqueta FUEL PUMP y la comprobación de posición/valor en el diagrama de la variante exacta.
+- No se publica image17 ni se añaden instrucciones de extracción, puentes, cortes o pinouts. La revisión visual Beta sigue pendiente.
+- Estado: IMPLEMENTACIÓN TEXTUAL Y BINARIA COMPLETADA; aceptación visual manual pendiente.
