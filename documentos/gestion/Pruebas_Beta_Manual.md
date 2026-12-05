@@ -277,3 +277,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## Reconciliación estática M1/M2/M5 — 2026-12-05
 - Se comprobaron los criterios textuales de GNSS/glosario, conectores GV58LAU/GV75W y uso seguro del multímetro directamente en los HTML vigentes.
 - Las comprobaciones de lectura, desplazamiento, responsive y práctica con multímetro real permanecen abiertas. No se declara aceptación Beta visual ni práctica.
+
+
+## M3 — aseguramiento del área de trabajo (revisión estática 2026-12-05)
+- [x] Confirmar en HTML que M3 §3.1.3 contiene preparación/delimitación del área y condiciones de acceso despejado.
+- [x] Confirmar que aparecen cinco verificaciones previas y la figura local `m3_aseguramiento_area_trabajo.webp` con texto alternativo.
+- [ ] Cotejar los cinco criterios y la secuencia contra el documento DOCX fuente; la presencia en HTML no demuestra paridad completa.
+- [ ] Validar la comprensión y aplicación de los criterios en un área de trabajo real, además de la presentación visual en móvil/escritorio.
+- Nota: las marcas [x] corresponden exclusivamente a inspección estática del HTML, no a aceptación Beta práctica.
