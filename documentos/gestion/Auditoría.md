@@ -6179,3 +6179,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Auditoría de M7 7.2.1/7.2.3: faltaba criterio de protección de alimentación dimensionada por fabricante y conductor, y separar la entrada IGN del GPS del circuito que se interrumpe por el bloqueo.
 - Se añade únicamente esa aclaración en los dos apartados. No se adopta un fusible fijo de 10 A ni se modifican procedimientos/pines/colores.
 - Backup exacto M7 previo: `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`. Verificación y QA pendientes.
+
+ 
+### MAN-ELECTRICAL-CONTENT-102 — addendum lote 9, ubicaciones IGN (2026-12-05)
+- Se detecta en Parte VI 6.8 una omisión de ubicaciones orientativas de señal IGN. M7 incorpora tablero/odómetro, posapié, fusilera interna y arnés de infoentretenimiento como ejemplos sujetos a diagrama OEM.
+- No se incluyen procedimientos de desmontaje ni ubicaciones universales. Backup exacto previo M7: `48386a484baf2c82f9b4015d03371945ea77b7a7`. QA pendiente.

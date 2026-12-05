@@ -2547,3 +2547,9 @@
 - M7 7.2.3: se aclara que la entrada IGN del GPS debe ser independiente del tramo interrumpido por el bloqueo y conservar la referencia requerida al activar la función.
 - Backup exacto previo: blob M7 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`. Sin cambios en procedimientos, pines o colores.
 - QA y Code Review pendientes.
+
+ 
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (addendum lote 9: ubicaciones orientativas IGN)
+- Cotejo completo de Parte VI 6.8 detectó ubicaciones de referencia no reflejadas en M7: tablero/odómetro, posapié del conductor, fusilera interna y arnés de infoentretenimiento.
+- Se agregan como ejemplos orientativos sujetos a diagrama OEM; no se universalizan ni se añaden procedimientos de desmontaje.
+- Backup exacto previo M7: blob `48386a484baf2c82f9b4015d03371945ea77b7a7`. QA del nuevo commit pendiente.

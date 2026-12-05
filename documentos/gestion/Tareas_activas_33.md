@@ -145,3 +145,6 @@ Fecha: 2026-12-04.
 - **Alcance:** solo M7 7.2.1 y 7.2.3; conservar pasos y restricciones existentes. Sin asignar pines, colores, amperajes universales ni procedimientos de corte.
 - **Respaldo exacto previo M7:** blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`.
 - **Estado:** implementación preparada; comparación, Code Review y QA pendientes.
+
+ 
+- **Ampliación de auditoría lote 9:** Parte VI 6.8 incluye ubicaciones orientativas de IGN (tablero/odómetro, posapié del conductor, fusilera interna y arnés de infoentretenimiento) que no estaban descritas en M7. Se añade una lista breve como referencias no universales, condicionadas a diagrama OEM. Backup M7 previo a esta ampliación: blob `48386a484baf2c82f9b4015d03371945ea77b7a7`. QA de la primera implementación sigue en curso; ejecutar nuevamente tras este commit.

@@ -207,3 +207,12 @@
 - **Decisión:** dos inserciones aclaratorias en M7 7.2.1 y 7.2.3. No se modifican procedimientos, pines, colores, polaridades ni valores universales; no se recomienda desconectar batería.
 - **Backup exacto previo a edición:** blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`, coincidente con SHA del M7 en HEAD `386088ef9329784d29f9c4c5e2d835aef22c6bcd`.
 - **Estado:** auditoría completada; implementación y verificación pendientes.
+
+ 
+### Addendum de auditoría lote 9 — ubicaciones de señal IGN (2026-12-05)
+- **Fuente:** Parte VI, sección 6.8, apartado «Ubicación de la señal».
+- **Hallazgo adicional:** la fuente cita como ubicaciones habituales detrás del odómetro/tablero, área del posapié del conductor, detrás de la fusilera interna y arneses de infoentretenimiento. En M7 7.2.3/7.3 no se encontraron estas referencias (búsqueda literal y revisión del bloque).
+- **Riesgo:** omitirlas reduce la paridad documental; presentarlas como puntos universales podría inducir a una búsqueda incorrecta.
+- **Decisión:** añadirlas únicamente como ejemplos orientativos, sujetos a marca/modelo/año/configuración y confirmación mediante diagrama OEM. No añadir instrucciones de desmontaje, pruebas en motor en marcha, calibres concretos ni procedimientos de conexión.
+- **Backup exacto M7 antes de esta ampliación:** blob `48386a484baf2c82f9b4015d03371945ea77b7a7`, correspondiente al HEAD de rama tras commit `517dc0e93970afcbbbdcfa08ba057e3cc660ebad`.
+- **Estado:** hallazgo registrado; inserción preparada; QA del commit anterior en curso y nueva validación pendiente.

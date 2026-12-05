@@ -195,3 +195,10 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 5. No alterar los procedimientos vigentes, no asignar pines/colores ni introducir cortes exploratorios; no recomendar desconectar la batería.
 6. Comparar HTML con backup, ejecutar Code Review, validación HTML/CSS/JS, responsive, navegación/teclado, axe y Pages. Actualizar tarea, auditoría, changelog y checkpoint en el mismo commit documental/funcional.
 **Aceptación:** diff limitado a los dos bloques, backup exacto, Code Review favorable y QA documentado. No cerrar el lote si quedan pruebas fallidas o pendientes sin explicar.
+
+ 
+### Addendum lote 9 — paridad de ubicación IGN
+- Añadir a M7 7.2.3 referencias orientativas de la fuente: detrás del tablero/odómetro, área del posapié del conductor, detrás de la fusilera interna y arneses de infoentretenimiento.
+- Presentarlas como ejemplos no universales; la ubicación y la señal se confirman con el diagrama eléctrico de marca/modelo/año/configuración.
+- Excluir instrucciones de desmontaje, pruebas con motor en marcha, calibre universal y cualquier procedimiento no validado.
+- Crear backup exacto, comparar diff, ejecutar Code Review y repetir QA completo sobre el HEAD nuevo.

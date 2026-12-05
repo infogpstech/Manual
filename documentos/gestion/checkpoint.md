@@ -1826,3 +1826,10 @@
 - Backup exacto M7 creado antes de editar: blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`, coincide con SHA de M7 en HEAD de inicio.
 - Cambios acotados: 7.2.1 especifica fusible según fabricante/equipo y capacidad del conductor, sin valor universal; 7.2.3 separa la referencia IGN del GPS del tramo interrumpido y evita que el bloqueo suprima esa señal.
 - **Estado:** cambios preparados; comparación post-edición, Code Review y QA pendientes. No cerrar lote hasta resultados.
+
+ 
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — addendum lote 9, ubicación IGN (2026-12-05)
+- Revisión directa del texto completo de Parte VI 6.8 encontró una omisión adicional: ubicaciones orientativas (tablero/odómetro, posapié, fusilera interna y arnés de infoentretenimiento) no presentes en M7.
+- Se añade solo como lista de referencias no universales, condicionada a diagrama OEM y configuración exacta; sin procedimientos de desmontaje ni pruebas adicionales.
+- Backup M7 exacto previo a esta ampliación: blob `48386a484baf2c82f9b4015d03371945ea77b7a7`; HEAD de base `517dc0e93970afcbbbdcfa08ba057e3cc660ebad`.
+- La primera suite de QA del commit anterior continúa ejecutándose; se repetirá tras esta ampliación.
