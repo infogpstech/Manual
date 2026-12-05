@@ -31,3 +31,11 @@
 - M4 §4.4.7 incorpora los requisitos resumidos por servicio y referencia el formulario vigente; no se inventa el formato ControlCar.
 - Por ser público el repositorio, los IMEI/SIM, formularios, ubicación precisa del GPS y del botón de pánico se tratan como evidencia interna restringida. No se publican imágenes ni detalles que permitan localizar equipos.
 - Revisión estática focalizada del HTML; sin cambios de CSS, imágenes o scripts. No repetir suites completas para el cambio textual.
+
+
+## Cierre del Lote 16 — 2026-12-05
+- Reconciliación de Partes V–VII completada en el alcance documentado; listas fotográficas Tracklink/ControlCar cotejadas con Parte VII §8.3 e integradas de forma resumida en M4 §4.4.7.
+- Evidencia sensible protegida: IMEI/SIM, formularios, ubicación precisa del GPS y botón de pánico solo en sistemas internos autorizados y restringidos. No se publican ejemplos sensibles en el repositorio público.
+- HTML5 run 47522222484 SUCCESS: Nu HTML Checker 154 informativos, 0 errores, 0 warnings; CSS 0 errores.
+- Sin suites responsive/axe repetidas para este cambio textual. No se declara Beta física ni lector de pantalla como ejecutados.
+- Las exclusiones OEM y de medios sin procedencia/licencia/compatibilidad verificadas permanecen en sus auditorías independientes.

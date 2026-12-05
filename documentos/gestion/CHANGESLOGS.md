@@ -263,3 +263,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Parte VII §8.3 cotejada con la fuente primaria; M4 §4.4.7 incorpora requisitos fotográficos resumidos y diferenciados para Tracklink y ControlCar.
 - Se agrega tratamiento de evidencia restringida: IMEI/SIM, formularios, ubicación precisa del GPS y del botón de pánico solo por canales internos autorizados; no se publican fotos sensibles ni plantillas no verificadas en el repositorio público.
 - Inspección estática focalizada; sin cambios de CSS/JS ni suite completa innecesaria.
+
+
+## Cierre de adenda fotográfica — validación puntual (2026-12-05)
+- Run HTML5 `47522222484`, commit `53c1195183bddbd61fa5a035e60410cc669365e4`: Nu HTML Checker exit 0; 154 mensajes informativos, 0 errores y 0 warnings. CSS tinycss2: 0 errores.
+- El job `html5-conformance` terminó SUCCESS. El alcance del validador incluyó index, M1–M12 y el mockup editorial.
+- No se ejecutó una suite responsive/axe adicional para esta modificación exclusivamente textual. El workflow visual iniciado por el push no se usa como criterio de aceptación de esta adenda.
+- Lote 16 queda COMPLETADO en su alcance documental y de validación HTML5; quedan aparte las pruebas físicas/Beta y las validaciones OEM de medios excluidos.
+- Integridad del árbol: el commit intermedio `429b5b6` se creó con una base de árbol incorrecta y generó una instantánea incompleta. Se restauró inmediatamente con `53c1195`, usando el árbol completo de su padre. La comparación entre `7dc4b80` y `53c1195` confirma únicamente seis archivos modificados; todos los demás archivos del repositorio están presentes. La rama `main` no fue modificada.

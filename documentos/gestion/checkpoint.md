@@ -235,7 +235,7 @@
 - Backup scripts/qa/visual-manual.cjs: 94378a487cf0d1276518d47830455f197d0659a8. Blob corregido: da877eb9152b07b767d2f25d2622b02a53797199.
 - Próximo: ejecutar CI responsive, navegación y axe; inspeccionar artefacto y confirmar procedencia del mensaje compute-pressure.
 
-## MAN-CP-MAN-UX-CONSOLE-101 — corrección M7 tras primera ejecución
+## MAN-CP-CONTINUIDAD-MANUAL-2026-12-05 — cierre de consola y avance de contenido
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 58a270aae6926ace73c8bc198c134940bb967b47.
 - Run 47518416195: navegación 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias. Responsive terminó con ReferenceError en M7 porque consoleErrors/consoleErrorDetails no estaban declarados en el bloque especial de embeds.
 - Corregido: arreglos declarados y listener `location()` conectado para M7. Backup `scripts/qa/visual-manual.cjs`: da877eb9152b07b767d2f25d2622b02a53797199. Blob corregido: 2781b985cc6b0502ff0312c9c5774778d3b69d73.
@@ -249,9 +249,9 @@
 - Continuidad iniciada: MAN-ELECTRICAL-CONTENT-102, lote 16, cotejo final Partes V–VII. Se reconciliaron lotes 4/6/8/9 y auditorías previas; se detectó y corrigió la omisión de comprobación general de indicadores LED en M4 §4.4.2, condicionada a la documentación del modelo/servicio. Requisitos fotográficos específicos por servicio quedan pendientes de cotejo operativo.
 
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — adenda de evidencias fotográficas
-- Fecha: 2026-12-05. Rama: `redesign/manual-ux-2026-11-30`. Commit padre: `7dc4b80923a308fa3a2637bce92596f5bcc5271f`.
-- Se cotejó Parte VII §8.3 en el texto fuente extraído del artifact `15739955147`: Tracklink exige evidencia de chasis, ambos lados del GPS (IMEI/SIM), botón de pánico y formulario; ControlCar añade vista general, odómetro, orden/formulario, ambos lados del GPS, conexiones y registro de instalación.
-- M4 §4.4.7 resume los requisitos diferenciados y establece que las imágenes con identificadores, formularios o ubicación precisa del equipo/botón se almacenen solo en sistemas internos autorizados con acceso restringido. El repositorio es público; no se publican ejemplos ni ubicaciones sensibles.
-- No se inventa el formulario ControlCar ni se insertan fotografías sensibles. El fragmento HTML fue revisado directamente; sin cambios CSS/JS/recursos. Se omite repetir suites amplias; el workflow HTML5 del commit actual servirá como comprobación puntual.
-- Próximo: revisar el siguiente pendiente activo de MAN-ELECTRICAL-CONTENT-102 y mantener fuera del repositorio público toda evidencia operativa identificable.
+## Cierre de adenda fotográfica — validación puntual (2026-12-05)
+- Run HTML5 `47522222484`, commit `53c1195183bddbd61fa5a035e60410cc669365e4`: Nu HTML Checker exit 0; 154 mensajes informativos, 0 errores y 0 warnings. CSS tinycss2: 0 errores.
+- El job `html5-conformance` terminó SUCCESS. El alcance del validador incluyó index, M1–M12 y el mockup editorial.
+- No se ejecutó una suite responsive/axe adicional para esta modificación exclusivamente textual. El workflow visual iniciado por el push no se usa como criterio de aceptación de esta adenda.
+- Lote 16 queda COMPLETADO en su alcance documental y de validación HTML5; quedan aparte las pruebas físicas/Beta y las validaciones OEM de medios excluidos.
+- Integridad del árbol: el commit intermedio `429b5b6` se creó con una base de árbol incorrecta y generó una instantánea incompleta. Se restauró inmediatamente con `53c1195`, usando el árbol completo de su padre. La comparación entre `7dc4b80` y `53c1195` confirma únicamente seis archivos modificados; todos los demás archivos del repositorio están presentes. La rama `main` no fue modificada.

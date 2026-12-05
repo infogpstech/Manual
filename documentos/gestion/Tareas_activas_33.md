@@ -347,3 +347,10 @@ Fecha: 2026-12-04.
 - Añadido M4 §4.4.7 con requisitos resumidos por servicio y protección de evidencia sensible. No se inventa el formulario ControlCar ni se publican identificadores, fotos o ubicaciones precisas.
 - El repositorio es público: evidencia de IMEI/SIM, formularios y ubicación precisa del GPS/botón de pánico debe permanecer en canales internos autorizados y con acceso restringido.
 - Estado: cambio implementado y revisado estáticamente; QA HTML5 puntual pendiente del workflow de este commit. No se ejecuta suite completa responsive/axe por una inserción textual.
+
+
+### Cierre Lote 16 — MAN-ELECTRICAL-CONTENT-102 (2026-12-05)
+- Parte VII §8.3 cotejada con la fuente primaria y resumida en M4 §4.4.7 para Tracklink y ControlCar; se protege la evidencia con identificadores, formularios y ubicación sensible debido a que el repositorio es público.
+- HTML5 run `47522222484` SUCCESS: Nu HTML Checker 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores.
+- Lote 16 COMPLETADO para cotejo documental e implementación. Beta física/lector de pantalla y validaciones OEM de medios excluidos siguen pendientes de forma independiente.
+- Integridad de rama: `53c1195` restauró el árbol completo tras detectar el error de base_tree en el commit intermedio `429b5b6`. Compare `7dc4b80...53c1195`: solo seis archivos modificados; `main` sin cambios.
