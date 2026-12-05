@@ -455,3 +455,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M8 §8.4.5 añade una nota de autodescarga de 24–48 h condicionada a procedimiento de banco y autorización OEM.
 - Se advierte que desconectar la batería del vehículo puede afectar módulos y memorias; la caída de tensión no es diagnóstico definitivo.
 - Las tablas y comparaciones ya presentes no se duplicaron.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 24 / Parte VII
+- M4 §§4.4.2–4.4.4 amplía tendido y protección del arnés, seguridad de conectores, reinstalación de paneles y comprobación de mecanismos.
+- Sin cambios CSS/JS, imágenes ni diagramas; validación física pendiente.

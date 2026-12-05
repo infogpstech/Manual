@@ -6271,3 +6271,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Backup exacto M8: `a41e830800a0b30c1c651598170ba647b1de8835`.
 - Revisión estática y cotejo de fuente. Sin suites locales ni Actions.
 - Estado: texto implementado; matriz pendiente de reconciliación.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 24 / Parte VII: protección, tendido y reinstalación (2026-12-05)
+- Fuente: Parte VII DOCX §§8.5–8.7; artifact 15596249451 / run 46871152142.
+- M4 ya cubría ocultamiento, sujeción, reinstalación de paneles, clips/tornillos e inspección visual. Se identificaron omisiones en tendido del arnés, puntos de aplastamiento, protección de conectores, reconexión y holgura de mecanismos.
+- Cambio: M4 §§4.4.2–4.4.4 amplía ruta y protección del arnés, acceso de mantenimiento, presión sobre conectores, reinstalación y comprobación de funciones/mecanismos.
+- Backup exacto M4: `315762ce25d713a671e284dd79a3651b2311b290`.
+- Revisión estática y cotejo de fuente; sin suites locales ni Actions. Beta física pendiente.

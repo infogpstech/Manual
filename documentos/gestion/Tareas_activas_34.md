@@ -205,3 +205,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Restricciones:** no se incorpora como procedimiento universal de desconexión de batería; no se modifican valores ni tablas ya existentes.
 - **Pruebas:** cotejo de la fuente, inspección del contenido M8 y revisión estática del fragmento. Sin suites locales ni Actions.
 - **Pendiente:** actualizar la matriz para reflejar cobertura ya existente y esta ampliación; continuar con los demás bloques de diagnóstico y desinstalación/reclamaciones.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 24, Parte VII / protección, tendido y reinstalación
+- **Estado:** IMPLEMENTADO EN TEXTO en M4 §§4.4.2–4.4.4.
+- **Fuente:** Parte VII DOCX, §§8.5–8.7 (ocultamiento, protección de unidad/arnés y reinstalación de paneles); artifact 15596249451 / run 46871152142.
+- **Hallazgo:** M4 ya incluía ocultamiento, sujeción, reinstalación de clips/tornillos e inspección visual, pero faltaban criterios explícitos de recorrido del arnés, puntos de aplastamiento, protección de terminales, conectores atrapados y verificación de mecanismos tras reinstalar paneles.
+- **Implementación:** se ampliaron los criterios de ubicación discreta/accesible, rutas similares al arnés original, separación de bordes y mecanismos móviles, protección sin presión excesiva, reconexión de conectores y comprobación de holguras/funciones.
+- **Backup exacto M4:** blob `315762ce25d713a671e284dd79a3651b2311b290`.
+- **Restricciones:** sin puntos de instalación universales ni indicaciones para zonas de airbag; se mantienen como criterios de inspección dependientes del vehículo.
+- **Pruebas:** cotejo fuente y revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** actualizar matriz de trazabilidad y continuar con requisitos de aceptación/diagnóstico de Parte VII.
