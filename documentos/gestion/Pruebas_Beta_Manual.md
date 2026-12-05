@@ -509,3 +509,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Reconstruir WebP desde la fuente primaria y verificar que se decodifique.
 - [ ] Comparar contenido y revisar presentación responsive.
 - Nota: no usar imágenes de la presentación derivada como sustituto de la fuente original.
+
+
+
+### M2 — GV58LAU / revisión visual de etiqueta
+- [x] Inspeccionar la imagen M2 del equipo y registrar que el rótulo visible identifica rojo como VIN.
+- [x] Confirmar que la etiqueta visual no contiene un rango numérico 8–32 V.
+- [x] Mantener el rango únicamente en el bloque textual GV58LAU y sujeto a la revisión exacta.
+- [ ] Confirmar 8–32 V con ficha técnica oficial/etiqueta de la unidad física correspondiente.
+- [ ] Resolver la discrepancia documental «GV50Lau»/«GV58LAU» con evidencia OEM/editorial.
+- [ ] Revisar el bloque en móvil/escritorio.
+- Nota: la imagen respalda identificación de conductores, no la especificación de voltaje.

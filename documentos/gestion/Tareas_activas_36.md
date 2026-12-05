@@ -91,3 +91,10 @@ Base protegida: `main` (NO MODIFICAR).
 - No reemplazar por recorte de presentación secundaria ni por imagen aproximada.
 - Auditoría/plan: `Auditoria_MAN-IMG-ASSET-TESTIGOS-001.md` / `Plan_MAN-IMG-ASSET-TESTIGOS-001.md`.
 - Siguiente: recuperar image25 original, verificar hash, reconstruir WebP, validar decodificación y revisar M3 móvil/escritorio.
+
+
+
+### Actualización de auditoría — etiqueta GV58LAU (2026-12-05)
+- La imagen M2 `m1_modelos_de_gps_y_sus_funciones_8.png` muestra rojo/VIN, pero no rango numérico. El rango 8–32 V procede de la tabla textual; la etiqueta no lo confirma por sí sola.
+- Se mantiene la advertencia de verificar la ficha técnica de la revisión física exacta. La discrepancia «GV50Lau»/«GV58LAU» sigue abierta.
+- Sin cambio productivo; no se declara validación OEM.
