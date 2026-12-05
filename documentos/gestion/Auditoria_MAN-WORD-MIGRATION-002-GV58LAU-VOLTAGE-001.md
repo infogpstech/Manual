@@ -25,3 +25,11 @@ El encabezado/contexto identifica GV58LAU, pero el párrafo 373 introduce la tab
 - Comparación estática antes/después: una frase añadida únicamente al elemento «Rojo».
 - No se ejecutaron pruebas automatizadas ni se declara QA Beta; no hubo cambios CSS/JS ni de estructura.
 - Pendiente: inspección visual focalizada y validación del dato con la ficha técnica de la revisión física correspondiente.
+
+
+## Contraste visual de etiqueta M2 y limitación OEM (2026-12-05)
+- Se inspeccionó `assets/images/m1_modelos_de_gps_y_sus_funciones_8.png`, blob `58f7748fc085bd31ee6fcd2d815fabe828d270ba`, usado por M2 para ilustrar el GV58LAU y el arnés de seis cables.
+- La etiqueta visible muestra los colores naranja/IN1-OUT3, amarillo/OUT2, verde/OUT1, blanco/IGN, negro/GND y rojo/VIN. La imagen no muestra un rango numérico de alimentación 8–32 V.
+- La tabla 4 del DOCX, por su parte, registra rojo/positivo 8–32 V, pero el texto introductorio del párrafo 373 usa «GV50Lau» mientras el encabezado y el bloque de destino son GV58LAU.
+- Interpretación segura: la etiqueta apoya la identificación de los conductores, pero no confirma por sí sola el rango 8–32 V ni resuelve la discrepancia de denominación. No se declara validación OEM.
+- Se conserva el texto acotado ya migrado con advertencia de verificar etiqueta/ficha técnica de la revisión exacta. No se modifica el asset ni se extiende el rango a otros modelos.
