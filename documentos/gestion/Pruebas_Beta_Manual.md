@@ -18,7 +18,7 @@
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
 - [ ] Confirmar que diagramas, formularios e infografías se puedan leer y ampliar cuando corresponda.
 - [ ] Confirmar que no haya imágenes rotas, recortes ni superposiciones.
-- [ ] M11: abrir el manual desplegado en un navegador real y confirmar que las dos imágenes estáticas (unidad/arnés y orden de trabajo) cargan en móvil y escritorio; comprobar zoom, proporción y ausencia de overflow horizontal.
+- [ ] M11: abrir el manual desplegado en un navegador real y confirmar que la figura local del arnés ST-907 cargan en móvil y escritorio; comprobar zoom, proporción y ausencia de overflow horizontal.
 
 ## Navegación y operación
 - [ ] Abrir cada módulo desde la portada.
@@ -52,10 +52,10 @@
 - [ ] M7: revisar manualmente los reproductores externos que axe marca como incomplete y confirmar carga/reproducción de los cuatro videos.
 
 
-## M11 — referencias visuales ST-907 sin visor PDF
-- [ ] Confirmar que aparecen las dos imágenes estáticas (unidad/arnés y orden de trabajo) en móvil y escritorio.
-- [ ] Ampliar las imágenes y comprobar legibilidad, proporción y ausencia de recorte.
-- [ ] Confirmar que M11 no contiene visor PDF ni enlaces de apertura del PDF fuente.
+## M11 — referencia visual ST-907 sin visor PDF
+- [ ] Confirmar que aparece la única figura local vigente del arnés ST-907 en móvil y escritorio.
+- [ ] Ampliar la figura y comprobar legibilidad de las referencias, proporción y ausencia de recorte.
+- [x] Confirmar estáticamente que M11 no contiene visor PDF, iframe ni enlace al PDF fuente (no sustituye la prueba visual desplegada).
 
 
 ## M12 — Dashcam JC371

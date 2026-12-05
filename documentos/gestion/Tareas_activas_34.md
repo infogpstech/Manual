@@ -111,3 +111,11 @@ Base protegida: `main` (NO MODIFICAR).
 - La auditoría original describía dos visores PDF ST-907, pero el commit `4063dceb7fcea7e2af7fe5077b604acb8c37a153` ya los retiró. El HTML vigente de M11 no contiene iframes, rutas PDF ni controles de visor.
 - El contenido actual utiliza la figura local `imagen st907_referencia_arnes2.png`, con alt y figcaption. La prueba manual debe centrarse en su carga, legibilidad, proporción y presentación responsive, además de la navegación/contenido M11.
 - Responsive automatizado actual: 149 ejecuciones en ocho anchos, 0 incidencias (run `47527518399`); QA visual posterior `47541808858` SUCCESS. La aceptación física y navegador real permanece pendiente.
+
+
+## MAN-BETA-TESTS-M11-001 — reconciliación documental final (2026-12-05)
+- **Estado:** documentación corregida; aceptación Beta manual pendiente.
+- La lista Beta describe una única figura local del arnés ST-907, no dos imágenes estáticas ni visores PDF.
+- M11 vigente contiene una figura `imagen st907_referencia_arnes2.png` con alt y figcaption, además de tabla de pines.
+- La ausencia de iframe/PDF se verificó estáticamente; navegador real, zoom, legibilidad, proporción, tabla y responsive físico siguen pendientes.
+- QA relacionada: responsive 149 ejecuciones/0 incidencias (run `47527518399`); QA visual `47541808858` SUCCESS; Pages `47542200843` SUCCESS. No equivalen a aceptación Beta manual.
