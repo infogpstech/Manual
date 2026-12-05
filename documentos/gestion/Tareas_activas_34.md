@@ -261,14 +261,14 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 ## MAN-ELECTRICAL-CONTENT-102 — lote 27, PDF páginas 63–68 / localización de bomba e ignición
-- **Estado:** IMPLEMENTADO EN TEXTO en M7 §7.5; integración de imágenes originales sigue pendiente.
+- **Estado:** TEXTO Y FIGURAS APROBADAS INTEGRADOS en M7 §7.5; aceptación visual Beta pendiente.
 - **Fuente:** `Manual Borrador.pdf`, páginas 63–68, cotejadas con Parte V DOCX §§6.5.2–6.5.3; artifact 15596249451 / run 46871152142.
 - **Hallazgo:** M7 describía etiquetas y ejemplos de fusibles/relés, pero faltaba una secuencia clara y segura para localizar la protección de bomba en el diagrama, distinguir fusible/relé/módulo de control y relacionar la caja con el arnés.
 - **Implementación:** se añadieron referencias Fuel Pump/Fuel PMP, Fuel Pump Relay/R Fuel Pump, contraste de tapa/manual, identificación OEM por modelo/año/motor, acceso posterior de fusilera según servicio, recorrido variable del arnés y condiciones estrictas para una prueba de continuidad desenergizada.
 - **Seguridad:** no se incorporan instrucciones de corte, selección por color/calibre, pruebas en vivo de cables desconocidos ni el procedimiento de simulación de pestillo de puerta. Se mantiene el bloqueo por falta de diagrama exacto.
 - **Backup exacto M7:** blob `59c854809cce87b335cd90d36982e9db141d9267`.
 - **Pruebas:** cotejo directo de páginas PDF 63–68 y DOCX, revisión estática del HTML. Sin suites locales ni Actions.
-- **Pendiente:** integrar figuras originales aprobadas (Honda Africa Twin 2022 FUEL PUMP 10 A; Ford Territory 2025 RY02/F29) y mockup responsive; continuar cotejo PDF.
+- **Pendiente:** aceptación visual en navegador móvil/escritorio (carga, proporción, legibilidad, recorte y responsive). image17 sigue retenida; image5/image6 excluidas. Continuar cotejo de otras brechas no bloqueadas.
 
 
 ## MAN-ELECTRICAL-CONTENT-102 — lote 28, PDF páginas 74–76 / motocross 2T y servicio alternativo
@@ -290,7 +290,7 @@ Base protegida: `main` (NO MODIFICAR).
 - **Privacidad:** no incluir IMEI/SIM, ubicación ni fotos identificables en canales no autorizados.
 - **Backup exacto M4:** blob `242098d632d9e2191f8aaa772e7485853db687fa`.
 - **Pruebas:** cotejo PDF/DOCX y revisión estática del HTML. Sin suites locales ni Actions.
-- **Pendiente:** actualizar matriz/Beta y continuar con las brechas PDF restantes.
+- **Pendiente:** matriz de trazabilidad reconciliada; completar la verificación Beta visual/física cuando haya navegador y vehículo de prueba autorizados. Continuar con otras brechas documentales no bloqueadas.
 
 
 ## MAN-ELECTRICAL-CONTENT-102 — lote 30, PDF páginas 109–115 / diagnóstico por falla
@@ -301,7 +301,7 @@ Base protegida: `main` (NO MODIFICAR).
 - **Seguridad:** cualquier aislamiento del GPS o restauración del circuito queda condicionado a procedimiento autorizado; no se agregan pinouts, colores ni reparaciones mecánicas fuera de competencia.
 - **Backup exacto M8:** blob `f82d7cb91f7a60a4257d41ca9872334552fae297`.
 - **Pruebas:** cotejo de PDF/Word y revisión estática del HTML. Sin suites locales ni Actions.
-- **Pendiente:** actualizar matriz/Beta y continuar con el siguiente bloque del PDF.
+- **Pendiente:** matriz de trazabilidad reconciliada; aceptación Beta visual/operativa sigue pendiente. Continuar con el siguiente bloque documental no bloqueado.
 
 
 ## Reconciliación PDF — páginas 63–115 / lotes 27–30 (2026-12-05)
@@ -354,3 +354,10 @@ Base protegida: `main` (NO MODIFICAR).
 - La integración binaria ya estaba completada en el HEAD real; el estado de “pendiente” de esta entrada era histórico y quedó corregido.
 - Se actualiza el checkpoint con HEAD real y evidencias de los tres blobs. La auditoría visual en navegador continúa pendiente.
 - Próxima actividad no bloqueada: reconciliar la matriz de trazabilidad y el changelog con el estado integrado; después continuar con aceptación Beta y las tareas de accesibilidad/dispositivos reales.
+
+
+## Reconciliación documental — lotes 27–30 y medios M7 (2026-12-05)
+- La matriz de trazabilidad ahora refleja que PDF 63–68/lote 27 cuenta con texto y figuras image15/image16/image31 integradas en M7 §7.5; queda pendiente la aceptación visual real.
+- Los lotes 28–30 mantienen su implementación textual documentada en M9 §9.1, M4 §4.4.6 y M8 §§8.2–8.3. La matriz fue reconciliada sin convertir revisiones estáticas en pruebas físicas.
+- Se mantienen bloqueados los pinouts/diagramas sin documentación OEM exacta y los estados LED sin identificación de modelo/firmware.
+- image17 permanece retenida por correspondencia no confirmada; image5/image6 siguen excluidas por marcas de agua.
