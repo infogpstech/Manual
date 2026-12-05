@@ -504,3 +504,9 @@
 
 ## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
 - Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.
+
+
+## MAN-MODULE-JC371-001 — M12 integrado
+- Se genera modulos/modulo12.html desde el DOCX fuente, con 18 secciones, 29 referencias de imagen y 28 WebP únicas.
+- Inventario y SHA-256: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
+- QA pendiente; ubicación de montaje no se declara definitiva.
