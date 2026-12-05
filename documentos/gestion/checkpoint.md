@@ -1,5 +1,13 @@
 # Checkpoint de continuidad — Manual
 
+## Inicio — MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 (2026-12-05)
+- HEAD auditado: `7d2a0013a51a04e3c8dcec56412f2a2b9d6c095a`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Siguiente brecha prioritaria: Parte II §V.4 / M3 §3.1.5, cotejo de `word/media/image17.png` contra `m3_protocolo_inspeccion_visual_interior.webp`.
+- Fuente: 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
+- Auditoría y plan de inicio registrados. No se modifica producción antes de inspección visual directa.
+- Próximo paso: añadir extracción selectiva a `.github/workflows/extraccion-fuentes.yml`, validar integridad y obtener solo el artifact PNG.
+
+
 ## MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001 — cierre verificado (2026-12-05)
 - HEAD de inicio: `91f344b289b4b3e9946c6e68c4f8df6887226813`; rama de trabajo `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
 - Implementación original en commit `77b3320e5c31fe84950c327c3a074159463a5ec0`: retiro exclusivo del bloque de configuración SMS y comandos AT no universales de M1.

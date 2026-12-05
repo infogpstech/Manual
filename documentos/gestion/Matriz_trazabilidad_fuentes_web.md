@@ -1961,3 +1961,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Cobertura estática:** herramientas plásticas/trim tools, clips y fijaciones ocultas, fuerza suave y gradual, protección de superficies, orientación y desconexión segura de conectores, fotos de referencia, almacenamiento ordenado y aviso inmediato al superior ante daño accidental.
 - **Diferencia controlada:** la fuente menciona lubricante en aerosol para clips rígidos; M6 no reproduce esa sugerencia sin validación de compatibilidad con plásticos/superficies del vehículo.
 - **Resultado:** fila actualizada a implementado en alcance seguro. Beta práctica y revisión visual siguen pendientes.
+
+
+## Reconciliación visual pendiente — Parte II V.4 / M3 §3.1.5 (2026-12-05)
+- Fuente: `Manual Borrador_parte II.docx`, párrafo 234, `word/media/image17.png`; 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
+- Destino: M3 §3.1.5, recurso `m3_protocolo_inspeccion_visual_interior.webp`.
+- El HTML contiene inspección de componentes, pertenencias y registro fotográfico. El contexto OCR de la figura refiere cuatro pasos relacionados con preparación/ignición; falta inspección visual directa para resolver correspondencia y posible solapamiento con §3.1.6/V.5.
+- Estado: auditoría y plan iniciados; no se modifica producción antes del cotejo visual.

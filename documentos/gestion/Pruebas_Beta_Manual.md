@@ -377,3 +377,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Evaluar correspondencia con image15/image16: no se identifica de forma legible modelo, variante o referencia de caja; no queda demostrada la correspondencia exacta.
 - [x] Decisión Beta/documental: mantener la imagen excluida; no publicar por inferencia.
 - [ ] Reconsiderar únicamente si se obtiene evidencia OEM que identifique la variante y confirme la correspondencia.
+
+
+### M3 §3.1.5 — cotejo de figura fuente Parte II V.4
+- [ ] Extraer `word/media/image17.png` de Parte II DOCX y verificar SHA-256/tamaño.
+- [ ] Comparar visualmente con `m3_protocolo_inspeccion_visual_interior.webp` (pasos, textos, iconos, fotografías, marca y orden).
+- [ ] Confirmar que la figura corresponde a inspección interior y no duplica/confunde el procedimiento de encendido §3.1.6/V.5.
+- [ ] Registrar decisión; no modificar el asset hasta confirmar diferencias.
+- Nota: OCR y contexto textual no sustituyen la inspección visual del PNG original.

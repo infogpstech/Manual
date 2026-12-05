@@ -662,3 +662,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Extracción selectiva completada en run `47562251079` SUCCESS; artifact `15951310143`; integridad del PNG verificada.
 - La fotografía muestra una caja de fusibles/relés y una flecha, pero no identifica de forma legible vehículo/variante o referencia de caja. El contexto textual Ford Territory 2025 no prueba correspondencia exacta con image15/image16.
 - Decisión: mantener excluida. Sin cambios productivos; reabrir solo con evidencia OEM verificable.
+
+
+## 2026-12-05 — inicio MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001
+- Auditoría y plan para cotejar la figura original Parte II §V.4 image17.png contra el WebP de M3 §3.1.5.
+- Fuente inventariada: 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
+- No se modifica producción; extracción visual pendiente.

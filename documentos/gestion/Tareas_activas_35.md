@@ -40,3 +40,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE19-PARTEV-BOMBA-IGNICION.md`; **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md`.
 - **Resultado:** run `47562251079` SUCCESS; artifact `15951310143`; PNG 1,105,773 bytes, 755×947 px, SHA-256 coincidente. La foto muestra una caja de fusibles/relés y flecha naranja, pero no identifica de forma legible vehículo, variante o referencia de caja. El encabezado contextual Ford Territory 2025 no demuestra por sí solo la correspondencia exacta con image15/image16.
 - **Decisión:** mantener excluida. No se modifica M7 ni se publica la fotografía por inferencia. Reconsiderar solo con evidencia OEM/identificación verificable.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 — cotejo de figura M3 §3.1.5
+- **Estado:** auditoría completada; extracción selectiva y cotejo visual pendientes.
+- **Fuente:** Parte II DOCX, §V.4, párrafo 234; `word/media/image17.png`; 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
+- **Destino:** `modulos/modulo3.html`, §3.1.5; `assets/images/m3_protocolo_inspeccion_visual_interior.webp`.
+- **Hallazgo:** el HTML cubre componentes, pertenencias y evidencia fotográfica. El contexto de la figura registra cuatro pasos asociados a inspección/preparación; falta cotejo visual para confirmar correspondencia y evitar confusión con §3.1.6/V.5.
+- **Criterio:** no cambiar producción hasta inspeccionar el PNG original; mantener instrucciones Smart Key sujetas al fabricante.
+- **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001.md`.
+- **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001.md`.
+- **Siguiente:** extraer solo image17 de Parte II, verificar hash/tamaño y comparar visualmente con el WebP M3.
