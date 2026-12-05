@@ -173,3 +173,12 @@
 - Bloqueo de arranque/motocicletas: M7 ya distingue bloqueo de arranque de apagado en marcha, vehículos pesados y CDI/EFI/SHOCK/Kill Switch. No se añaden procedimientos de corte ni asignaciones de cable.
 - Se excluyen pruebas con señales en cables desconocidos, apagar motor para identificar, probar CDI con motor en marcha, desconectar sensores o puentear sin OEM.
 - Resultado: dos correcciones/aclaraciones puntuales; no reescribir secciones ya cubiertas.
+
+
+## Implementación — lote 8 M2/M7 (2026-12-05)
+- Backups previos creados en `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo2_lote8.html.bak` y `modulo7_lote8.html.bak`; coinciden con los SHA de inicio M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3` y M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
+- M2 2.4 reemplaza «Fuente ideal de señales de seguros» por descripción condicional del BCM; advierte contra líneas CAN/LIN y alimentación general.
+- M7 7.2.2 añade tipos de señal, ubicaciones orientativas y salida UNLOCK dedicada para alarma postventa.
+- M7 7.5 añade criterio de control de bobina de relé solo cuando OEM lo autorice, advierte de fusibles/relés compartidos, separa señal BCM de alimentación general y precisa variantes Push Start.
+- No se migran pruebas exploratorias, colores/pines ni procedimientos de corte no verificados.
+- **Estado:** cambios preparados; Code Review y QA pendientes.

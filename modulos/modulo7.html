@@ -259,7 +259,13 @@
        Muchos vehículos modernos incorporan sistemas de Central Lock avanzados donde la señal de apertura de seguros puede variar sustancialmente dependiendo de si el vehículo se encuentra encendido o apagado.
       </p>
       <p>
+       La función de apertura solo es aplicable cuando el vehículo dispone de seguros eléctricos de fábrica o de un sistema de cierre/alarma instalado posteriormente con una salida dedicada y documentada de desbloqueo. Según la arquitectura, la señal puede ser negativa, positiva, resistiva o estar gestionada por un módulo electrónico/multiplexado; no asuma una polaridad universal.
+      </p>
+      <p>
        Para identificar correctamente el cable de apertura funcional con el vehículo apagado, debe realizarse el mismo procedimiento de simulación de cierre y espera (Sleep Mode) utilizado para localizar la alimentación constante.
+      </p>
+      <p>
+       El diagrama de servicio puede situar el circuito en el módulo de cierre o BCM y en conectores asociados al arnés de puerta, la fusilera interior o la zona multimedia. Son ubicaciones orientativas, no puntos universales. Confirme conector y terminal en el esquema OEM antes de acceder al arnés; no identifique la función por color, calibre o proximidad.
       </p>
       <h4>
        Procedimiento de verificación de doble estado:
@@ -284,6 +290,9 @@
       <h4>
        Consideraciones importantes sobre la conexión:
       </h4>
+      <p>
+       Si hay una alarma postventa, utilice solo su salida UNLOCK dedicada y documentada, si existe, y confirme que la interfaz del GPS es compatible. No conecte a cables de sirena, alimentación o datos por compartir ubicación física.
+      </p>
       <ul>
        <li>
         <strong>
@@ -413,6 +422,7 @@
        <p>Antes de buscar un conductor, confirme la marca, modelo, año, motorización y versión del vehículo. Consulte primero el manual del propietario para ubicar las cajas de fusibles y revisar sus leyendas; después, utilice el diagrama eléctrico o manual de servicio correspondiente para confirmar la función de cada fusible, relé, módulo y conector. La tapa de la fusilera puede mostrar solo una parte de la información.</p>
        <ul>
         <li><strong>Bomba de combustible:</strong> en la leyenda pueden aparecer nombres como Fuel Pump Fuse, Fuel Pump, FUEL PMP o equivalentes. El relé puede identificarse como Fuel Pump Relay, R Fuel Pump o una designación propia del fabricante. No confunda el fusible con el relé ni suponga que todos los vehículos tienen un relé independiente; algunos utilizan módulos electrónicos de control de la bomba.</li>
+        <li><strong>Selección del punto de control de la bomba:</strong> si el diagrama confirma un relé independiente, evalúe el circuito de mando de su bobina antes que la línea de potencia de la bomba. No asuma que existe un relé separado ni que los terminales o la polaridad son estándar; algunos vehículos utilizan módulos integrados. Cualquier intervención requiere procedimiento OEM y autorización.</li>
         <li><strong>Relé de ignición:</strong> busque designaciones como IGN, IG1, IG2, Ignition Relay o Main Relay. La nomenclatura y la función exacta cambian según el fabricante; confirme en el diagrama qué circuito controla y si se trata de un relé de ignición, alimentación principal o accesorios.</li>
         <li><strong>BCM:</strong> el módulo de control de carrocería puede gestionar señales de ignición, cierre centralizado y otras funciones. El diagrama debe identificar el conector, la función del terminal y el tipo de señal. No deduzca un punto de intervención por la ubicación del módulo ni por el color del conductor.</li>
         <li><strong>Apertura de seguros:</strong> consulte el esquema de cierre centralizado para localizar las señales de bloqueo y desbloqueo y determinar si son positivas, negativas, multiplexadas o controladas por el BCM. Mantenga la comprobación de doble estado descrita en el apartado 7.2.2; no una directamente conductores o salidas sin una interfaz aprobada.</li>
@@ -427,7 +437,7 @@
         <li>No realice cortes exploratorios, puentes ni pruebas que puedan detener el motor o alterar sistemas de seguridad. Cualquier intervención posterior requiere autorización, compatibilidad documentada y procedimiento específico.</li>
        </ol>
        <h3>Señal en sistemas Push Start</h3>
-       <p>Las señales del botón pueden ser de bajo voltaje o digitales y su comportamiento varía según el vehículo. No cortar, empalmar ni aplicar señales a esos conductores sin un diagrama técnico del fabricante y un procedimiento validado para el modelo. No asumir polaridad ni función por el color del cable.</p>
+       <p>Las señales del botón pueden ser de bajo voltaje o digitales y su comportamiento varía según el vehículo. Puede existir un conductor de mando o varios, y la señal puede ser positiva o negativa. No pruebe la función aplicando tensión ni conecte directamente la salida GPS: consulte el diagrama OEM y utilice únicamente la interfaz validada para el modelo. No asuma polaridad ni función por el color del cable.</p>
        <h3>Corte a la bomba de combustible</h3>
        <p>Este método no es aplicable a muchos motores turbodiésel ni a vehículos con sistema LPG y, en algunos modelos, puede activar testigos de avería. Solo debe considerarse cuando el diagrama del fabricante y la autorización técnica confirmen su compatibilidad; no se recomienda como alternativa genérica.</p>
        <p>La interrupción de la alimentación de la bomba no apaga el motor de forma inmediata. Según el vehículo, puede continuar funcionando aproximadamente entre 30 segundos y 4 minutos. Algunos modelos pueden mostrar el testigo de avería del motor, EPC o mensajes del sistema de potencia. Al restablecer la conexión y volver a arrancar, estas alertas suelen desaparecer, aunque algunos códigos pueden quedar almacenados y requerir lectura o eliminación mediante el procedimiento de diagnóstico autorizado. El intervalo es orientativo, no una garantía; nunca active el corte mientras el vehículo esté en movimiento.</p>
@@ -450,6 +460,9 @@
        <h3>Corte de ignición</h3>
        <p>El circuito de ignición puede alimentar o controlar varios sistemas electrónicos. Una intervención no validada puede generar fallas o afectar funciones del vehículo. No seleccionar conductores ni puntos de corte sin diagrama específico y aprobación técnica.</p>
        <p>Cuando la intervención se realiza mediante el fusible de ignición, algunos vehículos pueden mantener activos otros sistemas después de detener el motor. Esto puede dificultar confirmar cuándo el vehículo está completamente apagado, especialmente en modelos modernos y silenciosos; también pueden aparecer testigos o códigos de falla. No confunda la detención del motor con la desenergización total del vehículo. Consulte el diagrama específico y siga el procedimiento autorizado antes de intervenir.</p>
+       <p>Cuando el esquema identifique un relé dedicado, valore el circuito de mando de la bobina solo si el procedimiento OEM lo permite. Un fusible puede alimentar varios módulos y un relé puede controlar varias funciones; no elija el punto por la leyenda únicamente ni asuma numeración 85/86, polaridad o carga.</p>
+       <h4>Señales gestionadas por BCM</h4>
+       <p>En algunos modelos la ignición o el cierre centralizado se gestionan mediante el BCM. No confunda una señal de control específica con la alimentación general del módulo: interrumpir su alimentación puede afectar múltiples funciones de carrocería y generar fallas. No se recomienda cortar la alimentación del BCM como método genérico. Solo se podrá evaluar una señal de control concreta si el diagrama OEM del modelo exacto la identifica, la intervención está autorizada y se utiliza una interfaz compatible. Nunca aplique tensión ni use lámpara de prueba en CAN/LIN u otras líneas de comunicación.</p>
        <h3>Bloqueo de arranque</h3>
        <p>Este método impide un nuevo arranque después de que el motor se ha apagado; no detiene el vehículo mientras está en marcha. Solo debe evaluarse en modelos donde exista un procedimiento aprobado y nunca debe utilizarse para detener un vehículo en movimiento.</p>
        <p>Este tipo de solución puede encontrarse en algunos autobuses, camiones pesados y vehículos diésel antiguos, incluidos ciertos modelos con motores Cummins, cuyo apagado se realiza mediante un cable mecánico vinculado al sistema de encendido. Esta referencia no autoriza a intervenir dicho cable sin un procedimiento específico y comprobado para el modelo.</p>

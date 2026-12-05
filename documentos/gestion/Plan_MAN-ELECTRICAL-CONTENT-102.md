@@ -166,3 +166,10 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Backups exactos de M2 y M7 creados antes de editar. Cambios limitados a aclaraciones no invasivas; no migrar cortes exploratorios, pruebas con motor en marcha, desconexión de sensores ni colores/pines sin OEM.
 - Implementación: M2 2.4 (BCM); M7 7.2.2 (apertura); M7 7.5 (relé/fusible, BCM y Push Start).
 - QA: HTML5, CSS, responsive, navegación/teclado, axe, enlaces/iframes, Code Review y comparación contra ambos backups.
+
+
+## Implementación lote 8 — M2/M7
+- M2 2.4 corrige la generalización del BCM como fuente ideal de señales de seguros.
+- M7 7.2.2 aclara arquitectura de señal de apertura, ubicaciones documentales orientativas y salida UNLOCK de alarmas postventa.
+- M7 7.5 amplía criterios de selección relé/fusible, BCM y Push Start sin añadir pines, colores ni procedimientos de corte exploratorio.
+- Backups de ambos módulos creados antes de editar; QA y Code Review pendientes.

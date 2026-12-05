@@ -112,3 +112,12 @@ Fecha: 2026-12-04.
 - Se excluyen pruebas de corte exploratorias, aplicar señales a conductores desconocidos, probar CDI/BCM con motor en marcha, desconectar sensores/forzar pestillos y asignaciones de color/pin sin documentación OEM.
 - Backups previos: M2 SHA `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 SHA `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`, guardados como `modulo2_lote8.html.bak` y `modulo7_lote8.html.bak`.
 - Siguiente: implementar aclaraciones acotadas, comparar contra backups y ejecutar QA completo.
+
+
+### Lote 8 — implementación puntual M2/M7 (2026-12-05)
+- M2 2.4: se elimina la afirmación universal de que el BCM es «fuente ideal» de señales de seguros y se aclara su gestión condicional del cierre, con consulta OEM y exclusión de CAN/LIN/alimentación general.
+- M7 7.2.2: se documentan señales negativas, positivas, resistivas y multiplexadas; ubicaciones documentales orientativas; compatibilidad de alarma postventa mediante salida UNLOCK dedicada y documentada.
+- M7 7.5: se incorpora criterio conceptual de mando de relé vs potencia, advertencia de fusibles/relés compartidos y diferencia entre señal de control BCM y alimentación general. Push Start explicita variantes de uno o varios conductores sin pruebas por aplicación de tensión.
+- Backups exactos previos: M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
+- Blobs modificados: M2 `114b1b08eaabbf52754737103224598bab58ec37`; M7 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`.
+- **Estado:** implementación preparada; Code Review y QA pendientes.

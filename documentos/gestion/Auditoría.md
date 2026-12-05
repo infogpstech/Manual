@@ -6160,3 +6160,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M2 2.4 califica al BCM como «fuente ideal» de señales de seguros; se reemplazará por una descripción condicional.
 - M7 7.5 ya contiene la mayor parte de bomba, ignición, bloqueo de arranque y motocicletas; se agregan criterios y advertencias no invasivas.
 - Backups exactos de M2/M7 creados antes de editar. Sin cambios de producción en este checkpoint.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — implementación lote 8 M2/M7 (2026-12-05)
+- Se corrige en M2 la generalización del BCM como fuente ideal de seguros.
+- Se amplía M7 con arquitectura de señales de apertura, alarma postventa UNLOCK, criterios relé/fusible y separación entre señal de control BCM y alimentación del módulo.
+- Backups exactos M2/M7 creados antes de editar. Sin instrucciones de corte exploratorio ni pines/colores no verificados.
+- QA y Code Review pendientes.

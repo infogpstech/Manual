@@ -2524,3 +2524,10 @@
 - Se identifican omisiones parciales sobre apertura (tipos de señal, ubicaciones orientativas y salida UNLOCK de alarma postventa) y una generalización en M2 sobre BCM como «fuente ideal».
 - M7 ya cubre gran parte de bomba/ignición, bloqueo de arranque y motocicletas; se ampliarán solo criterios de relé/fusible, BCM y Push Start.
 - Backups M2/M7 creados antes de editar; pruebas exploratorias y pines/colores sin OEM quedan excluidos.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (lote 8: actualización M2/M7)
+- M2 2.4 aclara que el BCM puede gestionar el cierre centralizado en algunos vehículos, pero no es fuente universal ni punto de conexión directo.
+- M7 7.2.2 incorpora tipos de señal, ubicaciones orientativas y uso condicionado de salida UNLOCK de alarma postventa.
+- M7 7.5 amplía criterios de relé/fusible, BCM y Push Start con restricciones OEM.
+- Backups M2/M7 preservados antes de modificar. QA y Code Review pendientes.

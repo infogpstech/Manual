@@ -1794,3 +1794,14 @@
 - M2 2.4 presenta BCM como «fuente ideal de señales de seguros»; se corregirá la generalización. M7 7.5 ampliará criterios de relé/fusible, BCM y Push Start.
 - Se excluyen pruebas de corte exploratorias, aplicar señales a cables desconocidos, probar CDI con motor en marcha, desconectar sensores/forzar pestillos y usar colores/pines sin OEM.
 - Próximo paso: implementar aclaraciones acotadas, comparar backups y ejecutar QA completo.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 8 M2/M7 (2026-12-05)
+- HEAD de inicio de implementación: `c2a97e2175a12dcd093a3b04ce6d545c79fe134f`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Backups exactos M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3` y M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
+- M2 2.4 corrige la afirmación de BCM como «fuente ideal».
+- M7 7.2.2 añade tipos de señal, ubicaciones documentales no universales y salida UNLOCK dedicada para alarmas postventa.
+- M7 7.5 amplía criterio de relé de mando, fusibles/relés compartidos, diferencia entre señal BCM y alimentación del módulo, y variantes Push Start.
+- Cambios limitados a documentación y precauciones; no se incluyen instrucciones exploratorias ni asignaciones de pines/colores.
+- Blobs funcionales: M2 `114b1b08eaabbf52754737103224598bab58ec37`; M7 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`.
+- **Estado:** Code Review y QA pendientes; no cerrar el lote hasta comparación contra ambos respaldos y pruebas.
