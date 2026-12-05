@@ -241,3 +241,19 @@
  
 ### Implementación lote 10 M2
 - Se añade un único párrafo al bloque «Unidades Descontinuadas», sin cambios en otros contenidos. Comparación, Code Review y QA pendientes.
+
+ 
+## Cierre de lote 10 — Parte I / M2 (2026-12-05)
+- Estado: **COMPLETADO** para implementación, comparación, Code Review y QA automatizado.
+- HEAD funcional validado: beef7a4d78320f7575867fd905f1efbc710df0fb.
+- Diff funcional: una única inserción en M2 bajo «Unidades Descontinuadas», sin eliminaciones; backup previo exacto `114b1b08eaabbf52754737103224598bab58ec37`.
+- Code Review: favorable. Texto limitado a los síntomas de fuente (fallas de comunicación, reinicios constantes, daños físicos), reporte a Central de Monitoreo y superior y reemplazo por modelo vigente. Sin condiciones inventadas.
+- HTML5 run `47459474065`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings.
+- CSS tinycss2: 0 errores.
+- Responsive Chromium run `47459474102`: SUCCESS, 136 ejecuciones, 0 incidencias.
+- Navegación/teclado: SUCCESS, 200/200.
+- axe-core: SUCCESS, 26 escaneos, 0 violaciones, 0 críticas/serias; quedan 7 comprobaciones incomplete en M2/M7/M8/M10/M12, incluyendo el iframe externo de M7. REVIEW/incomplete no se presenta como certificación WCAG.
+- GitHub Pages run `47459472964`: build, report y deploy SUCCESS; URL publicada: https://infogpstech.github.io/Manual/.
+- `main` permanece intacta en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- Beta físico y lector de pantalla siguen pendientes según `Pruebas_Beta_Manual.md`; son validaciones manuales externas y no se consideran ejecutadas.
+- Siguiente: continuar el cotejo de contenido fuente aún no verificado en Partes I–IV, evitando duplicar los lotes/auditorías cerrados y respetando las exclusiones técnicas de OEM.

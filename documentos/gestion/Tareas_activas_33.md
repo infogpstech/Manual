@@ -171,3 +171,12 @@ Fecha: 2026-12-04.
 - Siguiente: insertar el párrafo acotado, comparar contra backup, Code Review y QA automatizado completo.
 
 - **Implementación lote 10:** M2 incorpora el protocolo de reporte a Central de Monitoreo y a un superior y reemplazo por modelo vigente ante los síntomas especificados en Parte I §II.1.2. Diff y QA pendientes.
+
+ 
+### Cierre lote 10 — Parte I / M2 (2026-12-05)
+- Estado: **COMPLETADO** (implementación, Code Review y QA automatizado).
+- Cambio: un párrafo en M2 «Unidades Descontinuadas» con reporte a Central de Monitoreo/superior y reemplazo por modelo vigente ante fallas de comunicación, reinicios constantes o daños físicos.
+- Diff: 1 inserción, 0 eliminaciones. Backup M2: `114b1b08eaabbf52754737103224598bab58ec37`.
+- QA HEAD `beef7a4`: HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 0 violaciones/0 críticas-serias y 7 incomplete documentados; Pages SUCCESS.
+- Beta físico/lector de pantalla siguen pendientes.
+- **Siguiente:** retomar el cotejo de fuente en Partes I–IV para bloques sin auditoría previa.

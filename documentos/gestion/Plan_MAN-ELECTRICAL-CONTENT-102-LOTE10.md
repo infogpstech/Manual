@@ -28,3 +28,7 @@ Cambio limitado al párrafo del protocolo; respaldo exacto conservado para compa
  
 ## Estado de implementación
 Se insertó el párrafo aprobado bajo «Unidades Descontinuadas». La aceptación sigue pendiente hasta completar comparación contra el backup, Code Review y suites de QA.
+
+ 
+## Verificación y cierre
+Lote 10 aceptado. Comparación de M2 contra backup: exactamente un párrafo añadido y cero líneas eliminadas. Code Review favorable. QA: HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos/0 violaciones/0 críticas-serias con 7 incomplete documentados; Pages deploy SUCCESS. Beta física y lector de pantalla continúan pendientes.

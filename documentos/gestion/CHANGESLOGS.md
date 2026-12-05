@@ -2570,3 +2570,9 @@
 - Archivo modificado: modulos/modulo2.html, bloque «Unidades Descontinuadas», inmediatamente después de la definición.
 - Cambio: un párrafo añadido con reporte a Central de Monitoreo y superior y reemplazo por modelo vigente ante fallas de comunicación, reinicios constantes o daños físicos.
 - No se modificaron modelos, tablas de pines, imágenes ni procedimientos de conexión. Comparación/QA pendientes.
+
+ 
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre lote 10)
+- Cierre de contenido M2 «Unidades Descontinuadas» y registros de auditoría/plan/checkpoint.
+- QA en HEAD beef7a4: HTML5 154 informativos, 0 errores/0 warnings; CSS 0 errores; responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias y 7 incomplete; Pages build/deploy SUCCESS.
+- Code Review favorable; una inserción en M2, cero eliminaciones. Beta físico/lector de pantalla pendiente.
