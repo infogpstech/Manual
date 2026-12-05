@@ -257,3 +257,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cotejo final de Partes V–VII contra M2–M9, sin duplicar lotes 4, 6, 8 y 9 ni auditorías previas de periféricos/medios.
 - M4 §4.4.2 incorpora verificación de indicadores del GPS según documentación del modelo/servicio, sin universalizar secuencias LED. Sin cambios visuales ni de estilos.
 - Se documenta como pendiente operativo el detalle de fotografías Tracklink/ControlCar hasta cotejar formularios vigentes.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, adenda de evidencias por servicio
+- Parte VII §8.3 cotejada con la fuente primaria; M4 §4.4.7 incorpora requisitos fotográficos resumidos y diferenciados para Tracklink y ControlCar.
+- Se agrega tratamiento de evidencia restringida: IMEI/SIM, formularios, ubicación precisa del GPS y del botón de pánico solo por canales internos autorizados; no se publican fotos sensibles ni plantillas no verificadas en el repositorio público.
+- Inspección estática focalizada; sin cambios de CSS/JS ni suite completa innecesaria.

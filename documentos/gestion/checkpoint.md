@@ -247,3 +247,11 @@
 - Próximo: MAN-ELECTRICAL-CONTENT-102, cotejo de Partes V–VII y medios, evitando duplicar lotes 4, 6, 8 y 9.
 
 - Continuidad iniciada: MAN-ELECTRICAL-CONTENT-102, lote 16, cotejo final Partes V–VII. Se reconciliaron lotes 4/6/8/9 y auditorías previas; se detectó y corrigió la omisión de comprobación general de indicadores LED en M4 §4.4.2, condicionada a la documentación del modelo/servicio. Requisitos fotográficos específicos por servicio quedan pendientes de cotejo operativo.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — adenda de evidencias fotográficas
+- Fecha: 2026-12-05. Rama: `redesign/manual-ux-2026-11-30`. Commit padre: `7dc4b80923a308fa3a2637bce92596f5bcc5271f`.
+- Se cotejó Parte VII §8.3 en el texto fuente extraído del artifact `15739955147`: Tracklink exige evidencia de chasis, ambos lados del GPS (IMEI/SIM), botón de pánico y formulario; ControlCar añade vista general, odómetro, orden/formulario, ambos lados del GPS, conexiones y registro de instalación.
+- M4 §4.4.7 resume los requisitos diferenciados y establece que las imágenes con identificadores, formularios o ubicación precisa del equipo/botón se almacenen solo en sistemas internos autorizados con acceso restringido. El repositorio es público; no se publican ejemplos ni ubicaciones sensibles.
+- No se inventa el formulario ControlCar ni se insertan fotografías sensibles. El fragmento HTML fue revisado directamente; sin cambios CSS/JS/recursos. Se omite repetir suites amplias; el workflow HTML5 del commit actual servirá como comprobación puntual.
+- Próximo: revisar el siguiente pendiente activo de MAN-ELECTRICAL-CONTENT-102 y mantener fuera del repositorio público toda evidencia operativa identificable.

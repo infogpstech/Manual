@@ -24,3 +24,10 @@
 3. No se generalizan pinouts, estados LED, ubicaciones o procedimientos específicos.
 4. Se preservan las normas de desconexión de batería y seguridad eléctrica vigentes.
 5. Auditoría, plan, tareas, changelog y checkpoint quedan sincronizados.
+
+
+## Lote 16 — adenda fotográfica de servicios (2026-12-05)
+- Fuente primaria Parte VII §8.3 recuperada del artefacto de trazabilidad: listas distintas para Tracklink y ControlCar confirmadas.
+- M4 §4.4.7 incorpora los requisitos resumidos por servicio y referencia el formulario vigente; no se inventa el formato ControlCar.
+- Por ser público el repositorio, los IMEI/SIM, formularios, ubicación precisa del GPS y del botón de pánico se tratan como evidencia interna restringida. No se publican imágenes ni detalles que permitan localizar equipos.
+- Revisión estática focalizada del HTML; sin cambios de CSS, imágenes o scripts. No repetir suites completas para el cambio textual.

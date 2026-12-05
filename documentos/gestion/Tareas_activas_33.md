@@ -340,3 +340,10 @@ Fecha: 2026-12-04.
 - Las listas de fotografías Tracklink/ControlCar requieren cotejo con formularios/proceso operativo vigente antes de convertirse en obligación común.
 - Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE16-PARTES-V-VII.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE16.md`.
 - Estado: cambio implementado; revisión estática favorable. No se repiten suites completas para esta inserción textual; validación automatizada selectiva pendiente.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — Lote 16, adenda fotográfica (2026-12-05)
+- Confirmada en Parte VII §8.3 la lista diferenciada de evidencias Tracklink y ControlCar mediante el texto fuente extraído del artifact `15739955147`.
+- Añadido M4 §4.4.7 con requisitos resumidos por servicio y protección de evidencia sensible. No se inventa el formulario ControlCar ni se publican identificadores, fotos o ubicaciones precisas.
+- El repositorio es público: evidencia de IMEI/SIM, formularios y ubicación precisa del GPS/botón de pánico debe permanecer en canales internos autorizados y con acceso restringido.
+- Estado: cambio implementado y revisado estáticamente; QA HTML5 puntual pendiente del workflow de este commit. No se ejecuta suite completa responsive/axe por una inserción textual.

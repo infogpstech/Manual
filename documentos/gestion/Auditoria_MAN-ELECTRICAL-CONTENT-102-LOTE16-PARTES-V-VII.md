@@ -55,3 +55,28 @@
 - Cambio puntual implementado; revisión estática del diff favorable.
 - Requisitos fotográficos por servicio quedan como consulta operativa separada; no bloquean este cambio.
 - No se repiten suites completas para una inserción textual aislada. Validación HTML local/automatizada selectiva pendiente si el entorno local está disponible; QA global, Beta y lector de pantalla no se declaran ejecutados.
+
+
+## Adenda — requisitos fotográficos de Parte VII §8.3 (2026-12-05)
+
+### Confirmación en fuente primaria
+Se recuperó y examinó el texto extraído de `Manual Borrador_parte VII.docx.txt` del artefacto de trazabilidad del run `47132772301` (artifact `15739955147`). La sección 8.3 define listas diferenciadas:
+
+- **Tracklink:** chasis, ambos lados del GPS para identificación IMEI/SIM, botón de pánico y formulario Tracklink completado.
+- **ControlCar:** chasis, vista general del vehículo, odómetro, datos de la orden, formulario ControlCar, ambos lados del GPS para IMEI/SIM, conexiones eléctricas y registro de la ubicación de instalación.
+
+### Decisión editorial y de seguridad
+- Se incorpora en M4 §4.4.7 una lista resumida y diferenciada por servicio, vinculada al formulario vigente; no se recrea ni inventa el formulario ControlCar, que no está disponible como recurso verificable en el repositorio.
+- La fuente menciona fotografías de ubicación del dispositivo y del botón de pánico. El repositorio del manual es **público**; por ello no se publican instrucciones, imágenes de ejemplo ni ubicaciones precisas. Se exige conservar esas evidencias únicamente en el sistema interno aprobado con acceso restringido.
+- Se añaden controles de minimización de datos: fotografiar solo lo necesario, limitar destinatarios, no publicar IMEI/SIM, formularios ni ubicación sensible en repositorios o canales abiertos y comprobar correspondencia entre evidencia, vehículo y servicio.
+- La referencia a la ubicación de instalación en ControlCar queda expresada como registro interno conforme al procedimiento autorizado, sin exponer dónde ocultar o cómo localizar el equipo.
+
+### Implementación y revisión
+- Archivo modificado: `modulos/modulo4.html`, sección 4.4.7, inmediatamente después de las pruebas con monitoreo.
+- Cambio solo textual/estructural: un encabezado, dos listas cortas y un párrafo de protección de evidencias; no se modificaron CSS, imágenes ni scripts.
+- Inspección directa del fragmento: inserción dentro del bloque de texto de M4 §4.4, listas HTML correctamente abiertas/cerradas, continuidad del párrafo de cierre preservada y sin duplicar el paso de envío de evidencias de §4.4.6.
+- HTML5 workflow del commit anterior finalizó SUCCESS; no se repite suite responsive/axe completa por esta ampliación textual. Se aprovecha la validación HTML5 disparada por este commit y se revisará solo su resultado.
+
+### Estado
+- Requisito fotográfico cotejado con la fuente primaria y resumido en M4 con distinción por servicio.
+- No se insertan formularios, identificadores, fotografías sensibles ni datos personales en el repositorio público.
