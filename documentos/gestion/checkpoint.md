@@ -255,3 +255,5 @@
 - No se ejecutó una suite responsive/axe adicional para esta modificación exclusivamente textual. El workflow visual iniciado por el push no se usa como criterio de aceptación de esta adenda.
 - Lote 16 queda COMPLETADO en su alcance documental y de validación HTML5; quedan aparte las pruebas físicas/Beta y las validaciones OEM de medios excluidos.
 - Integridad del árbol: el commit intermedio `429b5b6` se creó con una base de árbol incorrecta y generó una instantánea incompleta. Se restauró inmediatamente con `53c1195`, usando el árbol completo de su padre. La comparación entre `7dc4b80` y `53c1195` confirma únicamente seis archivos modificados; todos los demás archivos del repositorio están presentes. La rama `main` no fue modificada.
+
+- MAN-SOURCE-EXTRACT-IDEMPOTENCE-004: run 47522222504 extrajo texto/medios con 0 errores (645 registros), pero el paso ST-907 falló por buscar una figura antigua de M11. Se corrigió el integrador para conservar la figura vigente y se extendió `[parity-only]` a ST-907/Dashcam/motocicletas. Validación de extracción pendiente; no hubo commit automático ni cambios productivos por ese fallo.

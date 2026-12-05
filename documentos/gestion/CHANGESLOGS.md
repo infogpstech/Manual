@@ -271,3 +271,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se ejecutó una suite responsive/axe adicional para esta modificación exclusivamente textual. El workflow visual iniciado por el push no se usa como criterio de aceptación de esta adenda.
 - Lote 16 queda COMPLETADO en su alcance documental y de validación HTML5; quedan aparte las pruebas físicas/Beta y las validaciones OEM de medios excluidos.
 - Integridad del árbol: el commit intermedio `429b5b6` se creó con una base de árbol incorrecta y generó una instantánea incompleta. Se restauró inmediatamente con `53c1195`, usando el árbol completo de su padre. La comparación entre `7dc4b80` y `53c1195` confirma únicamente seis archivos modificados; todos los demás archivos del repositorio están presentes. La rama `main` no fue modificada.
+
+
+## 2026-12-05 — MAN-SOURCE-EXTRACT-IDEMPOTENCE-004
+- Se corrige el integrador ST-907 para reconocer la figura de arnés vigente en M11 y se hace consistente el modo `[parity-only]` para omitir también los integradores ST-907, Dashcam y motocicletas.
+- El fallo anterior ocurrió después de extraer/inventariar fuentes sin errores y antes de cualquier commit automático; no se modificó producción.

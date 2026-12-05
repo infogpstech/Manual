@@ -354,3 +354,10 @@ Fecha: 2026-12-04.
 - HTML5 run `47522222484` SUCCESS: Nu HTML Checker 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores.
 - Lote 16 COMPLETADO para cotejo documental e implementación. Beta física/lector de pantalla y validaciones OEM de medios excluidos siguen pendientes de forma independiente.
 - Integridad de rama: `53c1195` restauró el árbol completo tras detectar el error de base_tree en el commit intermedio `429b5b6`. Compare `7dc4b80...53c1195`: solo seis archivos modificados; `main` sin cambios.
+
+
+## MAN-SOURCE-EXTRACT-IDEMPOTENCE-004 — corrección de integradores de extracción
+- **Hallazgo:** run 47522222504 completó extracción e inventario (645 registros; 0 errores) pero falló en `integrar_st907_sin_pdf.py` porque el script esperaba una figura antigua que M11 ya no utiliza.
+- **Corrección:** el integrador reconoce y conserva la figura de arnés actual `imagen st907_referencia_arnes2.png`; el workflow aplica el modo `[parity-only]` a ST-907, Dashcam y motocicletas para que una extracción de paridad no modifique módulos.
+- **Auditoría:** `Auditoria_MAN-SOURCE-EXTRACT-IDEMPOTENCE-004.md`; **Plan:** `Plan_MAN-SOURCE-EXTRACT-IDEMPOTENCE-004.md`.
+- **Estado:** implementación aplicada; validación de extracción pendiente.

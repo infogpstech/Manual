@@ -10,10 +10,22 @@ for src_name,out_name in [("image2.jpeg","st907_referencia_arnes.webp"),("image3
  if not src.is_file():raise SystemExit("Falta medio DOCX independiente: "+str(src))
  with Image.open(src) as im:im.convert("RGB").save(ASSETS/out_name,"WEBP",quality=94,method=6)
 html=MODULE.read_text(encoding="utf-8")
+# M11 ya usa una figura de arnés aprobada (imagen st907_referencia_arnes2.png).
+# La migración anterior sustituyó el recurso previsto originalmente por el script;
+# reconocer ese estado evita fallar al regenerar fuentes sobre el HEAD actual.
+current_arnes_figure=bool(re.search(
+ r'<figure\\b[^>]*>.*?<img\\b[^>]*src=["\\']../assets/images/imagen(?:%20|\\s)st907_referencia_arnes2\\.png["\\'].*?</figure>',
+ html, flags=re.S
+))
 items=[
 (r'<figure class="source-image-figure"><img src="../assets/images/st907_referencia_arnes\.webp".*?</figure>','<figure class="source-image-figure"><img src="../assets/images/st907_referencia_arnes.webp" alt="Unidad GPS ST-907 y arnés eléctrico con sus conductores identificados." loading="lazy"><figcaption>Unidad ST-907 y arnés de conexiones</figcaption></figure>'),
 (r'<figure class="source-image-figure"><img src="../assets/images/st907_orden_trabajo\.webp".*?</figure>','<figure class="source-image-figure"><img src="../assets/images/st907_orden_trabajo.webp" alt="Formulario de orden de trabajo con campos de identificación del vehículo y números de serie." loading="lazy"><figcaption>Campos de identificación de la unidad en la orden de trabajo</figcaption></figure>')]
-for pattern,replacement in items:
+for index,(pattern,replacement) in enumerate(items):
+ if index==0 and current_arnes_figure:
+  if not (SOURCE/"image2.jpeg").is_file():
+   raise SystemExit("Falta medio DOCX independiente: "+str(SOURCE/"image2.jpeg"))
+  print("Se conserva la figura de arnés ST-907 ya validada en M11.")
+  continue
  html,count=re.subn(pattern,replacement,html,count=1,flags=re.S)
  if count!=1:raise SystemExit("No se encontró figura ST-907 para reemplazo.")
 if re.search(r'<iframe[^>]+(?:\.pdf|GPS%20Tracker)|GPS%20Tracker%20ST\.pdf#page=',html,re.I):raise SystemExit("Queda visor/enlace PDF en M11.")
