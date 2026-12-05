@@ -364,3 +364,11 @@
 - Respaldo exacto del workflow antes del cambio: blob `4d7d188958280e90aff49ff7b6dcfdcab0fb7952` (secuencia previa de instrumentación).
 - Se añade extracción aislada de Parte II `word/media/image15.png`, validación de 1,386,998 bytes y SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`, artifact `parte-ii-image15-selectiva`.
 - Ejecutar con `[parity-only]`; no se modifican módulos ni assets productivos.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 — extracción y cotejo semántico parcial (2026-12-05)
+- Rama `redesign/manual-ux-2026-11-30`; HEAD de instrumentación `54a658699068a52a1d16875a1f3ba06ef5ef196c`. Base `main` sin modificaciones.
+- Workflow `47563230602` SUCCESS; artifact `15950883092` (`parte-ii-image15-selectiva`). PNG: 1,386,998 bytes; SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- La figura contiene marca/fabricante, modelo, color, año, placa y VIN; incluye comparación con orden de trabajo/vehículo físico y reporte inmediato de discrepancias. M3 cubre semánticamente esos seis campos y exige detener recepción, registrar/reportar discrepancias antes de intervenir.
+- **Pendiente:** comparación visual directa con `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`) porque no se logró recuperar el binario WebP en esta sesión. No marcar cotejo visual completo ni modificar producción.
+- Próximo: recuperar WebP y terminar cotejo gráfico; luego continuar V.5–V.8 de Parte II.

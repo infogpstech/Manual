@@ -1981,3 +1981,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Fuente: Parte II DOCX §V.2, `word/media/image15.png`; 1,386,998 bytes; SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
 - Destino: M3 §3.1.6.1, `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`).
 - Estado: auditoría/plan iniciados; cotejo visual pendiente. No se modifica producción.
+
+
+## Resultado de trazabilidad — Parte II V.2 / M3 §3.1.6.1 (2026-12-05)
+- Fuente: `Manual Borrador_parte II.docx`, `word/media/image15.png`; 1,386,998 bytes; SHA-256 exacto `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`. Artifact selectivo `15950883092`, run `47563230602` SUCCESS.
+- Contenido fuente: marca/fabricante, modelo, color, año, placa, VIN y regla de contraste de orden con vehículo físico y reporte de discrepancias.
+- Destino M3: seis campos incluidos en texto/alt; procedimiento escrito detiene recepción y requiere registrar/reportar discrepancia antes de intervenir.
+- Estado: cobertura semántica verificada; comparación gráfica del WebP pendiente por falta de recuperación del binario. No declarar paridad visual ni modificar producción.

@@ -690,3 +690,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — instrumentación selectiva Parte II image15
 - Workflow `.github/workflows/extraccion-fuentes.yml`: extracción aislada de la figura de identidad del vehículo con validación estricta de SHA-256/tamaño y artifact dedicado.
 - Sin cambios productivos; el commit de activación utiliza `[parity-only]`.
+
+
+## 2026-12-05 — resultado parcial Parte II V.2 / identidad del vehículo
+- Workflow `47563230602` SUCCESS; artifact `15950883092` extraído y PNG verificado por tamaño/SHA-256.
+- Confirmada cobertura semántica de seis campos y regla de contraste/reportar discrepancias en M3. La comparación gráfica del WebP no pudo ejecutarse al no recuperarse su binario.
+- No se modifica producción; cotejo visual permanece abierto.

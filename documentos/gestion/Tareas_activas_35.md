@@ -62,3 +62,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `documentos/gestion/Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`; **Plan:** `documentos/gestion/Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`.
 - **Instrumentación:** workflow añade extracción aislada y artifact `parte-ii-image15-selectiva`, con validación estricta de tamaño/SHA; activar mediante `[parity-only]`.
 - **Siguiente:** revisar artifact y cotejar con el WebP publicado.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 — identidad del vehículo
+- **Estado:** EXTRACCIÓN Y COBERTURA SEMÁNTICA VERIFICADAS; COTEJO VISUAL PENDIENTE.
+- Workflow `47563230602` SUCCESS; artifact `15950883092`; PNG 1,386,998 bytes, SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- La fuente muestra seis datos (marca, modelo, color, año, placa y VIN) y la regla de comparar orden/documentación con el vehículo físico, reportando discrepancias. El bloque M3 y su alt cubren los seis campos y la detención/registro/reporte previo a intervenir.
+- No se pudo recuperar el WebP destino para cotejo gráfico; no se afirma coincidencia de iconos, orden visual ni datos de ejemplo. Sin cambios productivos.
+- Auditoría/plan actualizados. **Siguiente:** recuperar el binario WebP y completar comparación lado a lado; después avanzar V.5–V.8.

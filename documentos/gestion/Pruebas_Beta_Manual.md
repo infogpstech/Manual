@@ -393,3 +393,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comparar visualmente con m3_identificacion_vehiculo.webp: campos, textos, iconos, orden y datos de ejemplo.
 - [ ] Confirmar que la figura no incorpora ni omite requisitos de identificación frente a la fuente.
 - [ ] Registrar decisión y mantener datos de ejemplo sin tratarlos como datos reales.
+
+
+### M3 §3.1.6.1 — identidad del vehículo (revisión fuente)
+- [x] Ejecutar extracción selectiva y verificar tamaño/SHA-256 (run `47563230602`, artifact `15950883092`).
+- [x] Confirmar los seis campos de la fuente: marca, modelo, color, año, placa y VIN.
+- [x] Confirmar que M3 documenta comparación con orden/documentos y detención/registro/reporte de discrepancias antes de intervenir.
+- [ ] Recuperar WebP destino y comparar visualmente textos, iconos, orden y datos de ejemplo.
+- [ ] Revisar presentación responsive en Beta real.
+- Nota: la cobertura semántica no sustituye cotejo visual ni aceptación práctica.

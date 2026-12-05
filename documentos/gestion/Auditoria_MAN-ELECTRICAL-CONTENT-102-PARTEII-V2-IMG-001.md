@@ -20,3 +20,12 @@ HEAD auditado: `1efbc59cf6cadbc05909e3556f58bbfe1e352d5e`
 - No añadir requisitos de identificación no presentes en la fuente ni eliminar verificaciones actuales sin evidencia.
 - No convertir datos de ejemplo de la figura en valores reales ni publicar datos personales.
 - No modificar producción antes del cotejo directo.
+
+
+## Resultado de extracción y revisión de contenido (2026-12-05)
+- Workflow `47563230602` SUCCESS; artifact selectivo `15950883092` (`parte-ii-image15-selectiva`).
+- PNG descargado: 1,386,998 bytes; SHA-256 verificado `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- La figura original contiene seis campos: marca/fabricante, modelo, color, año, número de placa y VIN. Incluye la regla de comparar la orden de trabajo con el vehículo físico y reportar discrepancias inmediatamente a un superior o vendedor encargado. Los valores gráficos (p. ej., año/placa/VIN de ejemplo) no deben tratarse como datos reales.
+- El contenido textual del bloque M3 y su texto alternativo cubren los seis campos y establecen detener la recepción, registrar y reportar discrepancias antes de intervenir. La regla de servicio se refleja en el procedimiento escrito.
+- **Límite del cotejo:** no se pudo recuperar el binario WebP publicado para inspección visual lado a lado en esta sesión. Por tanto, se confirma correspondencia semántica/cobertura textual, pero quedan pendientes fidelidad gráfica, iconos, orden visual y datos de ejemplo del WebP. No declarar el cotejo visual cerrado ni modificar producción.
+- Recurso destino permanece en blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`.

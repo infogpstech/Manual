@@ -11,3 +11,10 @@
 ## Instrumentación de extracción (2026-12-05)
 - Se añade paso selectivo para `word/media/image15.png` en el workflow, con validación de 1,386,998 bytes y SHA-256 exacto, artifact `parte-ii-image15-selectiva`.
 - Activar con `[parity-only]` para omitir integradores productivos. Resultado CI y cotejo visual pendientes.
+
+
+## Resultado parcial (2026-12-05)
+- Extracción selectiva y validación exacta completadas (run `47563230602`, artifact `15950883092`).
+- Cobertura semántica confirmada: seis campos de identidad y regla de contraste/reportar discrepancias están presentes en la fuente y en el texto/alt de M3.
+- No se obtuvo el binario WebP destino para comparación visual directa. No cerrar el cotejo gráfico ni cambiar producción.
+- Siguiente acción: habilitar recuperación/inspección local del WebP del branch; cotejar iconos, textos, secuencia y datos de ejemplo. Solo entonces cerrar o abrir corrección productiva.
