@@ -1809,7 +1809,7 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 | 247–254 | M4 §4.4.2 | Implementado en texto | Protección de unidad, arnés, conectores y terminales sin presión excesiva ni tensión. |
 | 255–270 | M4 §§4.4.3–4.4.4 | Implementado en texto | Clips, tornillos, conectores, holguras, paneles y funciones/mecanismos verificados. |
 | 271–304 | M4 §§4.4.1–4.4.4 y §4.4.6 | Implementado en texto | Checklist de funciones, integridad física, reinstalación y validación con Monitoreo. |
-| 305–366 | M4 §§4.4.1–4.4.7 | Parcial | Falta convertir todos los criterios de aceptación de la fuente en una lista verificable con evidencia y resultado. |
+| 305–366 | M4 §§4.4.1–4.4.8 | Implementado en texto | Criterio de aceptación consolidado por seguridad, electricidad, arnés, componentes, integridad física, pruebas, documentación y limpieza; falla/prueba obligatoria pendiente impide aceptación |
 | 367–464 | M9 §9.4 | Implementado en texto | Localización, identificación, restauración, pruebas, OT, evidencia y notificación. |
 | 465–481 | M9 §9.5 | Implementado en texto | Vigencia/descontinuación, REC, autorización, compatibilidad, reprogramación/reemplazo y pruebas. |
 | 482–514 | M8 §§8.2.1–8.2.2 | Implementado en texto | Fallas de ubicación, soporte, alimentación, GNSS, programación y cobertura. |
@@ -1821,4 +1821,4 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 | 856–880 | M8 §8.4.6 | Implementado en texto | Referencia convencional 13,8–14,7 V, alternadores inteligentes y validación del fabricante. |
 | 881–924 | M8 §§8.4.2–8.4.6 | Parcial | Causas, conclusiones y tablas principales cubiertas; valores contradictorios o sin contexto no se generalizan. |
 
-**Pendientes prioritarios:** completar criterios de aceptación 305–366; resolver identificación OEM de estados LED; documentar solo las causas de instalación/periféricos que no requieran pinouts no validados; revisar valores y tablas contradictorios antes de publicarlos.
+**Pendientes prioritarios:** resolver identificación OEM de estados LED; documentar solo las causas de instalación/periféricos que no requieran pinouts no validados; revisar valores y tablas contradictorios antes de publicarlos.

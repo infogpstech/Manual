@@ -202,3 +202,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] M4 §§4.4.2–4.4.4: comprobar tendido del arnés, fijación, ausencia de tensión/rozamiento, conectores y reinstalación de paneles/mecanismos.
 - [ ] M9 §§9.4–9.5: revisar navegación y lectura de desinstalación/reactivación; no utilizar datos reales IMEI/SIM ni fotografías sensibles en evidencia pública.
 - [ ] M8 §8.4.5: confirmar que la advertencia de autodescarga no se interpreta como autorización para desconectar una batería instalada sin procedimiento OEM.
+
+
+## M4 — criterio de aceptación de instalación en norma
+- [ ] Confirmar que M4 §4.4.8 reúne seguridad, electricidad, arnés, componentes, integridad física, pruebas, documentación y limpieza.
+- [ ] Verificar que una prueba obligatoria pendiente, falla sin corregir o documentación incompleta impide declarar la instalación aprobada.
+- [ ] Comprobar en navegador real que el nuevo apartado 4.4.8 aparece en el acordeón correcto y mantiene lectura en móvil/escritorio.

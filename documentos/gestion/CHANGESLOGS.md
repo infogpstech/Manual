@@ -470,3 +470,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 25 / Parte VII
 - M4 §4.4.8 incorpora criterios de aceptación de instalación en norma; §4.4.6 aclara que una prueba obligatoria pendiente impide declarar la instalación aprobada.
 - Sin cambios CSS/JS ni diagramas.
+
+
+## 2026-12-05 — cierre documental lote 25
+- Matriz de trazabilidad Parte VII 305–366 actualizada a implementado en M4 §§4.4.1–4.4.8.
+- Lista Beta incorpora revisión del criterio de aceptación; sigue pendiente de ejecución manual.

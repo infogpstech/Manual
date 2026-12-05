@@ -234,3 +234,10 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M4:** blob `b981d70b70d94340698d1b2260f199ce4b148c62`.
 - **Pruebas:** cotejo del DOCX, revisión estática del HTML y comparación del bloque sustituido. Sin suites locales ni Actions.
 - **Pendiente:** actualizar la matriz y Beta; continuar con la siguiente brecha de Parte VII no cubierta.
+
+
+## Cierre documental — MAN-ELECTRICAL-CONTENT-102 lote 25 (2026-12-05)
+- [x] M4 §4.4.8 incorporado con criterio de aceptación de instalación en norma.
+- [x] M4 §4.4.6 corregido para no declarar aprobada una instalación con prueba obligatoria pendiente o falla sin corregir.
+- [x] Matriz de trazabilidad actualizada: Parte VII 305–366 pasa a implementado en texto.
+- [x] Beta manual actualizada con revisión de aceptación; la ejecución física sigue pendiente.
