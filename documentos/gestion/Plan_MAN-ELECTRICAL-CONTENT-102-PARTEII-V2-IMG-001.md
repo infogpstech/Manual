@@ -27,3 +27,13 @@
 4. Recuperar el PNG image15 del DOCX original y verificar SHA-256/tamaño: pendiente.
 5. Comparar el PNG original con el WebP M3, incluyendo iconos, composición, textos, orden y datos de ejemplo: pendiente.
 6. Revisar presentación responsive en móvil y escritorio: pendiente.
+
+
+## Resultado del cotejo visual primario (2026-12-05)
+1. Recuperar artifact selectivo `15950883092` y verificar PNG: completado.
+2. Confirmar tamaño, dimensiones y SHA-256: completado.
+3. Comparar PNG original con WebP M3: completado; campos, textos, iconos, vehículo, marca, regla y distribución coinciden.
+4. Verificar datos de ejemplo: completado; se conservan como ilustrativos y no se interpretan como datos reales.
+5. Corregir M3 si se detectan diferencias: no aplica; no se observaron diferencias relevantes.
+6. Cerrar cotejo visual sin cambios productivos: completado.
+7. Revisar responsive móvil/escritorio y comprensión en Beta real: pendiente independiente.

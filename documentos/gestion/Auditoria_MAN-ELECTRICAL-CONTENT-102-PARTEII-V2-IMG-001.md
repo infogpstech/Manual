@@ -38,3 +38,13 @@ HEAD auditado: `1efbc59cf6cadbc05909e3556f58bbfe1e352d5e`
 - La diapositiva contiene datos ilustrativos (año 2020, placa HAB 1234 y VIN 000); no deben copiarse como datos reales ni inferirse dentro del asset M3.
 - Estado: cobertura semántica confirmada y referencia visual secundaria revisada. El cotejo primario del PNG image15 contra `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`) sigue pendiente: iconos, composición, textos exactos, orden visual y datos de ejemplo no están verificados.
 - Sin cambios productivos; no reemplazar el WebP por la imagen de la presentación derivada.
+
+
+## Cierre del cotejo visual primario image15 (2026-12-05)
+- Se recuperó el artifact selectivo existente `15950883092` del run `47563230602`, sin descargar el artifact general de fuentes.
+- PNG original: 1,386,998 bytes, 1047 × 1203 px; SHA-256 verificado `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- Destino: `assets/images/m3_identificacion_vehiculo.webp`, blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`. El WebP se recuperó por la API de contenido en base64 y se inspeccionó directamente.
+- Comparación visual fuente PNG → WebP M3: coinciden los seis bloques numerados, textos, iconos, ilustración del vehículo, marca Tracklink, regla inferior y distribución. Los ejemplos (Toyota Corolla, año 2020, placa HAB 1234 y VIN 000) aparecen como datos ilustrativos en ambos; no se interpretan como datos reales. No se detectan omisiones ni añadidos visuales relevantes.
+- La regla de servicio del original (comparar orden con vehículo físico y reportar discrepancias inmediatamente) coincide con el texto M3, que exige detener recepción, registrar y reportar al supervisor antes de intervenir.
+- **Decisión:** COTEJO VISUAL COMPLETADO. Se conserva el WebP actual; no se modifica HTML ni asset.
+- Pendiente independiente: aceptación responsive móvil/escritorio y comprensión en Beta real. No se declara prueba práctica.
