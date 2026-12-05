@@ -578,3 +578,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se localiza en el HTML el bloque de preparación del área, cinco verificaciones previas y la infografía asociada; la matriz deja de clasificar V.3 como no localizado.
 - Se actualiza la lista Beta para separar presencia estática de cotejo DOCX, validación de figura, presentación responsive y práctica real, que siguen pendientes.
 - No se modifica contenido productivo ni se declara paridad con la fuente sin cotejo.
+
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-II-002 / unidades descontinuadas
+- M2 amplía la definición de unidad descontinuada para incluir la obsolescencia de tecnología de comunicación, con el ejemplo contextual de redes 2G en zonas con apagón tecnológico.
+- Se conserva el criterio de reemplazo por modelo vigente y el reporte a Central de Monitoreo y a un superior; el cambio productivo se limita a un párrafo.
+- Auditoría, plan, respaldo y checks estáticos Beta registrados.
