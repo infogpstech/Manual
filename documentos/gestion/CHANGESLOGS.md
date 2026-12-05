@@ -617,3 +617,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación M4 §4.4.5 / higiene y limpieza
 - Se actualiza la matriz para reflejar que M4 §4.4.5 cubre los requisitos textuales de limpieza durante y después de la instalación de Parte III, párrafos 136–161.
 - La lista Beta incorpora verificaciones estáticas de contenido y mantiene pendiente la inspección de entrega en un vehículo real.
+
+
+## 2026-12-05 — reconciliación M5 / identificación de conductores
+- Se actualiza la matriz para reflejar la cobertura existente de coaxial, fibra óptica y conductores comunes en M5, con advertencias para líneas sensibles, sensores trenzados y SRS/airbag.
+- Se mantiene pendiente la inspección visual de la figura y la práctica supervisada; no se declara aceptación física.
