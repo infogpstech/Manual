@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `2c877ff929fae248d8d3041c4c6e2ba145f15887`; MAN-UX-A11Y-105 completada para resumen axe. El job axe PASS; navegación PASS; responsive del workflow run `47541808858` continúa en ejecución.
+- Último HEAD verificado: `d41ec49041b281d682df5402d946cb795b0676f6`; MAN-UX-A11Y-105 y QA completo (axe, navegación/teclado y responsive) SUCCESS; Pages build/deploy SUCCESS. Pendientes manuales de accesibilidad y Beta permanecen abiertos.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -269,3 +269,12 @@
 - El primer intento de este cambio falló por SyntaxError en el script; se corrigió la secuencia de salto de línea y el rerun confirmó sintaxis y ejecución. Sin cambios productivos.
 - Navegación/teclado del mismo run: SUCCESS. Responsive del run `47541808858` sigue en ejecución al registrar este checkpoint.
 - Próximo: revisar resultado responsive; transferir a Beta el lector de pantalla, el iframe M7 y el prototipo editorial; no declarar WCAG global.
+
+
+## MAN-CP-MAN-UX-A11Y-105 — cierre de QA responsive y publicación (2026-12-05)
+- HEAD base verificado: `d41ec49041b281d682df5402d946cb795b0676f6`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin modificaciones.
+- QA visual run `47541808858`: axe job `145741521149` SUCCESS (28 escaneos, 0 violaciones, 0 críticas/serias; REVIEW por incomplete); navegación/teclado job `145741521361` SUCCESS; responsive job `145741521405` SUCCESS.
+- Pages build/deploy run `47542200843` SUCCESS sobre HEAD `d41ec49041b281d682df5402d946cb795b0676f6`.
+- MAN-UX-A11Y-105 queda cerrada para resumen y validación automatizada; UX013-E sigue abierta para lector de pantalla real, revisión visual del prototipo editorial y reproductor externo M7. Beta física sigue pendiente.
+- No se descargaron artefactos grandes ni se modificó código productivo en este cierre.
+- Próximo: continuar tareas abiertas no bloqueadas del registro; no repetir suites completas sin cambios relevantes.

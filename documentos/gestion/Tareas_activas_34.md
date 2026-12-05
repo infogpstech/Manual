@@ -88,3 +88,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Navegación:** job 145741521361 SUCCESS. Responsive del mismo run aún en ejecución al cierre documental.
 - **Code Review:** favorable; conteo usa `.length`, resumen agrega ID/páginas/anchos/nodos y conserva detalles JSON/Markdown; no cambia criterio de axe ni hallazgos.
 - **Estado:** COMPLETADA para resumen y QA axe automatizada; lector de pantalla, iframe M7 y revisión del prototipo editorial siguen en Beta.
+
+
+## MAN-UX-A11Y-105 — actualización final de QA (2026-12-05)
+- Responsive Chromium: job `145741521405`, run `47541808858` SUCCESS.
+- Navegación/teclado: job `145741521361` SUCCESS.
+- axe-core: job `145741521149` SUCCESS; 28 escaneos, 0 violaciones, 0 críticas/serias; estado REVIEW por reglas incomplete detalladas en el informe.
+- GitHub Pages build/deploy: run `47542200843` SUCCESS sobre commit `d41ec49041b281d682df5402d946cb795b0676f6`.
+- **Estado:** MAN-UX-A11Y-105 COMPLETADA en su alcance automatizado. Se mantienen pendientes independientes: lector de pantalla real (M3/M7/M8/M10), revisión del iframe cross-origin M7, revisión visual del mockup editorial y pruebas Beta en dispositivos físicos.
