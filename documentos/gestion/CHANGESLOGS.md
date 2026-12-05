@@ -696,3 +696,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Workflow `47563230602` SUCCESS; artifact `15950883092` extraído y PNG verificado por tamaño/SHA-256.
 - Confirmada cobertura semántica de seis campos y regla de contraste/reportar discrepancias en M3. La comparación gráfica del WebP no pudo ejecutarse al no recuperarse su binario.
 - No se modifica producción; cotejo visual permanece abierto.
+
+
+### M3 §3.1.6 — procedimiento de encendido (Parte II V.5)
+- [ ] Ejecutar extracción selectiva de image18–image24 y verificar tamaño/SHA-256 de cada original.
+- [ ] Inspeccionar las cinco figuras del párrafo 239 y las dos del párrafo 245; convertir copias WMF/EMF solo para visualización.
+- [ ] Comparar secuencia de llave mecánica, Smart Key, pedales y registro de testigos con M3.
+- [ ] Revisar procedencia, marcas de agua y atribución de recursos.
+- [ ] Confirmar que M3 no fija pulsaciones Smart Key ni aplica embrague a todos los vehículos.
+- [ ] Revisar responsive y legibilidad en Beta real.

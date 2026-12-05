@@ -372,3 +372,12 @@
 - La figura contiene marca/fabricante, modelo, color, año, placa y VIN; incluye comparación con orden de trabajo/vehículo físico y reporte inmediato de discrepancias. M3 cubre semánticamente esos seis campos y exige detener recepción, registrar/reportar discrepancias antes de intervenir.
 - **Pendiente:** comparación visual directa con `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`) porque no se logró recuperar el binario WebP en esta sesión. No marcar cotejo visual completo ni modificar producción.
 - Próximo: recuperar WebP y terminar cotejo gráfico; luego continuar V.5–V.8 de Parte II.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — procedimiento de encendido
+- **Estado:** AUDITORÍA/PLAN Y EXTRACCIÓN SELECTIVA INSTRUMENTADOS; CI y cotejo visual pendientes.
+- Fuente: Parte II DOCX §V.5, párrafo 239 y párrafos 241–245; image18.wmf, image19.png, image20.jpeg, image21.emf, image22.jpeg, image23.png, image24.jpeg.
+- Destino: M3 §3.1.6, procedimiento de encendido.
+- Alcance: verificar secuencia mecánica/Smart Key, testigos y registro posterior; revisar procedencia y marcas de agua. No universalizar procedimientos Smart Key ni requisitos de embrague.
+- Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`; Plan: `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`.
+- Siguiente: validar CI, descargar artifact selectivo y cotejar cada figura antes de cualquier cambio productivo.

@@ -402,3 +402,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Recuperar WebP destino y comparar visualmente textos, iconos, orden y datos de ejemplo.
 - [ ] Revisar presentación responsive en Beta real.
 - Nota: la cobertura semántica no sustituye cotejo visual ni aceptación práctica.
+
+
+## Reconciliación pendiente — Parte II V.5 / M3 §3.1.6 (2026-12-05)
+- Fuente: Parte II DOCX §§V.5, párrafos 239–245; siete figuras image18–image24 (WMF/PNG/JPEG/EMF).
+- Destino: M3 §3.1.6, procedimiento de encendido.
+- Extracción selectiva instrumentada con validación individual de tamaño/SHA-256; CI y cotejo pendientes.
+- Criterio: respetar diferencias de sistemas de arranque, mantener Smart Key sujeto al fabricante y revisar procedencia/atribución antes de publicar medios.

@@ -70,3 +70,8 @@ Base protegida: `main` (NO MODIFICAR).
 - La fuente muestra seis datos (marca, modelo, color, año, placa y VIN) y la regla de comparar orden/documentación con el vehículo físico, reportando discrepancias. El bloque M3 y su alt cubren los seis campos y la detención/registro/reporte previo a intervenir.
 - No se pudo recuperar el WebP destino para cotejo gráfico; no se afirma coincidencia de iconos, orden visual ni datos de ejemplo. Sin cambios productivos.
 - Auditoría/plan actualizados. **Siguiente:** recuperar el binario WebP y completar comparación lado a lado; después avanzar V.5–V.8.
+
+
+## 2026-12-05 — inicio Parte II V.5 / procedimiento de encendido
+- Se registra auditoría/plan para cotejar siete figuras originales (image18–image24) con M3 §3.1.6.
+- Se añade extracción selectiva con validación estricta de bytes/SHA-256 y artifact dedicado. Sin cambios productivos.

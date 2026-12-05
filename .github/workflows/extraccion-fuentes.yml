@@ -165,6 +165,40 @@ jobs:
           path: extraccion/seleccionada/parte-v-image17.png
           if-no-files-found: error
           retention-days: 5
+      - name: Extract Parte II V5 ignition figures for focused source review
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib
+          source = Path("documentos/fuentes/Manual Borrador_parte II.docx")
+          expected = {
+              "image18.wmf": (1521196, "eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52"),
+              "image19.png": (334473, "721a736a085ed612cb4cc0f8a1b65ed3807c7598326fbed967e8e8779dbf99d0"),
+              "image20.jpeg": (40195, "a6eab392e1c7ad09a28f1f54addd7d825e7cd81d0a6a2f80de882e5960c69c1e"),
+              "image21.emf": (528896, "5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540"),
+              "image22.jpeg": (78435, "b1d2e34748d3e06abaa2aa37051ef8b0b34245e18ae393b10b8215d85545d1e6"),
+              "image23.png": (83003, "993a1ce9d5caab6178ff56bf0f3caaff59d84d03cb1517430ef303918c4d5239"),
+              "image24.jpeg": (36387, "1ed9c92b1e658ca9714c45219f9a279886e4572554e30f964a62751ebe469150"),
+          }
+          output_dir = Path("extraccion/seleccionada/parte-ii-v5")
+          output_dir.mkdir(parents=True, exist_ok=True)
+          with ZipFile(source) as archive:
+              for name, (expected_size, expected_sha) in expected.items():
+                  data = archive.read("word/media/" + name)
+                  actual_sha = hashlib.sha256(data).hexdigest()
+                  if len(data) != expected_size or actual_sha != expected_sha:
+                      raise SystemExit(f"BLOCKING: {name} mismatch: bytes={len(data)} sha256={actual_sha}")
+                  (output_dir / name).write_bytes(data)
+                  print(f"PASS: {name} bytes={len(data)} sha256={actual_sha}")
+          PY
+      - name: Publish focused Parte II V5 ignition artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-ii-v5-ignicion-selectiva
+          path: extraccion/seleccionada/parte-ii-v5/
+          if-no-files-found: error
+          retention-days: 5
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
       - name: Integrate verified image16 and image17 into M3
@@ -238,3 +272,9 @@ jobs:
             extraccion/*.tsv
           if-no-files-found: error
           retention-days: 5
+
+
+## Inicio MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 (2026-12-05)
+- Próxima tarea editorial: cotejar Parte II V.5 / M3 §3.1.6, procedimiento de encendido. Fuente image18–image24; siete archivos, dos vectoriales WMF/EMF.
+- Se crea auditoría/plan y se instrumenta extracción selectiva con validación de SHA-256/tamaño por archivo. Activar con commit `[parity-only]`; integradores productivos quedan omitidos.
+- No se modifica producción hasta inspección y cotejo.
