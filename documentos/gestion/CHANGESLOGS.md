@@ -295,3 +295,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - HTML5 run 47522222484: SUCCESS, 154 informativos, 0 errores, 0 warnings; CSS tinycss2 0 errores.
 - Pages build/deploy run 47522221647: SUCCESS.
 - Artefacto visual de 244,980,691 bytes no descargado; se conservaron logs compactos y resultados resumidos.
+
+
+## 2026-12-05 — Beta manual M4, indicadores y evidencia fotográfica
+- Se añadieron puntos de revisión física/editorial para M4 §4.4.2, §4.4.6 y §4.4.7, incluida la protección de IMEI/SIM, formularios y ubicaciones sensibles. Las pruebas permanecen pendientes; no se marcan como ejecutadas.

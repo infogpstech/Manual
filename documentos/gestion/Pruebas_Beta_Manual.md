@@ -131,3 +131,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Chromium run 47485788227: navegación/teclado 213/213 PASS; responsive 136/136 PASS, 0 incidencias; axe 26 escaneos, 0 violaciones y 0 críticas/serias, REVIEW por incomplete.
 - Casos añadidos: no apertura al clic, autoavance al final, no cascada, scroll ascendente, cierre manual, hash directo, conservación de foco/hash y PageDown.
 - Las pruebas físicas en vehículos, lectores de pantalla reales y validación en dispositivos GPS quedan como pruebas Beta manuales; no se marcan como realizadas por CI.
+
+
+## M4 — verificación final y evidencias por servicio
+- [ ] §4.4.2: comprobar que la indicación de verificar los LED remite a la documentación del modelo y la configuración del servicio; no presenta colores ni secuencias universales.
+- [ ] §4.4.6: confirmar que la solicitud de pruebas y el envío de evidencias se describen mediante canales internos autorizados y destinatarios correspondientes.
+- [ ] §4.4.7: comprobar que la lista Tracklink se distingue de la lista ControlCar y que ambas remiten al formulario vigente.
+- [ ] Confirmar que el manual no publica IMEI/SIM reales, formularios completados, fotos de vehículos ni ubicaciones precisas del GPS o del botón de pánico.
+- [ ] Verificar que las evidencias operativas reales se conservan únicamente en el sistema interno aprobado con acceso restringido. No usar datos reales ni fotografías sensibles en la prueba pública.
