@@ -330,3 +330,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: incluye limpieza final, revisión de tablero/puertas/asientos/alfombras/consola, retiro de adhesivos ajenos a la instalación y checklist de entrega.
 - [ ] Verificar en una instalación supervisada que el vehículo se entrega limpio, sin herramientas/residuos y con superficies en condición equivalente a la inicial.
 - Nota: las marcas [x] confirman presencia del contenido en HTML, no una inspección física de vehículo.
+
+
+## M5 — identificación de coaxial, fibra óptica y conductores comunes (2026-12-05)
+- [x] Revisión estática: el contenido diferencia estructura y características de cables coaxiales, fibra óptica y conductores eléctricos comunes.
+- [x] Revisión estática: se advierte sobre cables de sensores trenzados, circuitos SRS/airbag y líneas sensibles; no se recomienda cortar ni probar conductores desconocidos.
+- [ ] Verificar la legibilidad de la figura comparativa en móvil/escritorio y validar el reconocimiento de conductores con práctica supervisada, sin intervenir líneas sensibles.
+- Nota: las marcas [x] confirman presencia de contenido y advertencias en HTML, no una prueba práctica.
