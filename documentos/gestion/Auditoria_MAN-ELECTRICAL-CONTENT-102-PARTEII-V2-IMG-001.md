@@ -29,3 +29,12 @@ HEAD auditado: `1efbc59cf6cadbc05909e3556f58bbfe1e352d5e`
 - El contenido textual del bloque M3 y su texto alternativo cubren los seis campos y establecen detener la recepción, registrar y reportar discrepancias antes de intervenir. La regla de servicio se refleja en el procedimiento escrito.
 - **Límite del cotejo:** no se pudo recuperar el binario WebP publicado para inspección visual lado a lado en esta sesión. Por tanto, se confirma correspondencia semántica/cobertura textual, pero quedan pendientes fidelidad gráfica, iconos, orden visual y datos de ejemplo del WebP. No declarar el cotejo visual cerrado ni modificar producción.
 - Recurso destino permanece en blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`.
+
+
+## Inspección visual secundaria de referencia (2026-12-05)
+- Se inspeccionó la diapositiva 4 de `Modulo1_Presentacion_2_Recepcion_e_Inspeccion.pptx`, presentación derivada de la capacitación. No sustituye el DOCX primario ni demuestra paridad de la imagen original image15.
+- La infografía derivada presenta seis campos en orden: marca/fabricante, modelo/línea, color, año, número de placa y VIN; incorpora una regla de comparar los datos de la orden con el vehículo físico y detener/reportar ante discrepancias.
+- M3 §3.1.6.1 enumera los seis campos, exige cotejarlos con orden/documentos y detener recepción, registrar y reportar discrepancias antes de intervenir. La cobertura temática y la secuencia textual coinciden.
+- La diapositiva contiene datos ilustrativos (año 2020, placa HAB 1234 y VIN 000); no deben copiarse como datos reales ni inferirse dentro del asset M3.
+- Estado: cobertura semántica confirmada y referencia visual secundaria revisada. El cotejo primario del PNG image15 contra `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`) sigue pendiente: iconos, composición, textos exactos, orden visual y datos de ejemplo no están verificados.
+- Sin cambios productivos; no reemplazar el WebP por la imagen de la presentación derivada.

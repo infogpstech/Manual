@@ -18,3 +18,12 @@
 - Cobertura semántica confirmada: seis campos de identidad y regla de contraste/reportar discrepancias están presentes en la fuente y en el texto/alt de M3.
 - No se obtuvo el binario WebP destino para comparación visual directa. No cerrar el cotejo gráfico ni cambiar producción.
 - Siguiente acción: habilitar recuperación/inspección local del WebP del branch; cotejar iconos, textos, secuencia y datos de ejemplo. Solo entonces cerrar o abrir corrección productiva.
+
+
+## Inspección visual secundaria (2026-12-05)
+1. Inspeccionar la diapositiva 4 de la presentación derivada y registrar los seis campos y regla de discrepancia: completado.
+2. Comparar la cobertura temática con M3 §3.1.6.1: completado; seis campos y detención/registro/reporte presentes.
+3. No copiar valores ilustrativos ni sustituir el recurso M3 con la imagen de la presentación: completado.
+4. Recuperar el PNG image15 del DOCX original y verificar SHA-256/tamaño: pendiente.
+5. Comparar el PNG original con el WebP M3, incluyendo iconos, composición, textos, orden y datos de ejemplo: pendiente.
+6. Revisar presentación responsive en móvil y escritorio: pendiente.
