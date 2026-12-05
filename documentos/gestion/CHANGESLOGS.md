@@ -511,3 +511,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación de cobertura PDF páginas 63–115
 - Se agrega mapa de cobertura para M7, M9, M4 y M8, con bloqueos OEM y medios pendientes identificados.
 - Se actualiza el registro de tareas y Beta; pruebas físicas no ejecutadas.
+
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-I-001 / precisión GNSS y glosario
+- M1 §1.1.2 corrige la explicación de triangulación por trilateración y aclara el papel de las señales satelitales y constelaciones GNSS.
+- Se precisa que A-GPS aporta datos de asistencia, sin sustituir el cálculo satelital, y se agregan términos técnicos al glosario.
+- Se refuerza el manejo autorizado de IMEI e ICCID. Sin cambios CSS/JS ni cableados.

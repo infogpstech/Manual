@@ -223,3 +223,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] M4 §§4.4.1–4.4.8: ejecutar checklist de pruebas, Monitoreo, tendido, paneles y aceptación en un vehículo de prueba autorizado.
 - [ ] M8 §§8.2–8.4: revisar los flujos de no ubicación, no-arranque, movimiento falso, botón de pánico y batería.
 - [ ] Medios: confirmar procedencia y variante de image15–17/image31; no incorporar imágenes con marca de agua ni diagramas genéricos de pinout.
+
+
+## M1 — precisión GNSS y glosario (2026-12-05)
+- [ ] Confirmar que la explicación distingue GNSS/constelaciones, trilateración y comunicación móvil GSM/LTE.
+- [ ] Verificar que A-GPS se presenta como asistencia y no como sustituto del posicionamiento satelital.
+- [ ] Revisar la legibilidad y el desplazamiento de las siete nuevas entradas del glosario en móvil y escritorio.
+- [ ] Confirmar que IMEI e ICCID se describen como identificadores y que la advertencia de uso de canales autorizados es visible.
+- Nota: implementación textual revisada estáticamente; estas comprobaciones Beta no se han ejecutado.

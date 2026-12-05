@@ -108,9 +108,9 @@
 | ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
 |---|---|---|---|---|
 | I.Intro | Dedicatoria, agradecimientos e introducción | Portada y módulo 1 | Pendiente de cotejo | Verificar tratamiento editorial y contenido introductorio |
-| I.1.1–1.4 | Sistema GPS, fundamentos, componentes del vehículo, navegación vs rastreo | Módulo 1 | Parcial | Reconciliar explicación satelital, GNSS y comunicación celular |
-| I.2.1 | Siete competencias/conocimientos para instalación | Módulo 1 y otros | Parcial | Comprobar que estén todas las siete competencias y no se pierdan |
-| I.3 | Glosario de términos | Módulo 1 | Parcial | Unificar definiciones, términos y numeración |
+| I.1.1–1.4 | Sistema GPS, fundamentos, componentes del vehículo, navegación vs rastreo | Módulo 1 | Implementado en texto; cotejo editorial pendiente | Se aclara trilateración, constelaciones GNSS, función de A-GPS y diferencia entre posicionamiento satelital y comunicación móvil |
+| I.2.1 | Siete competencias/conocimientos para instalación | Módulo 1 y otros | Implementado en texto | M1 contiene las siete competencias de la fuente: electricidad, sistemas del vehículo, herramientas, diagramas, seguridad, comunicación/documentación y diagnóstico; revisión Beta pendiente |
+| I.3 | Glosario de términos | Módulo 1 | Ampliado; cotejo pendiente | Se añaden GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID; revisar el resto de términos y numeración |
 | II.1 | Clasificación/capacidades | Módulo 2 | Parcial | Incluir cuatro capacidades y diferencias por modelo |
 | II.1.1 | Unidades descontinuadas y reemplazo técnico | Módulo 2 | Parcial | Añadir protocolo ante unidades obsoletas |
 | II.2.1 | Funcionalidades | Módulo 2 | Parcial | Cotejar lista y límites por modelo |

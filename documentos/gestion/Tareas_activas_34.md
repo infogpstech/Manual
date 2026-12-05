@@ -312,3 +312,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] 94–108: pruebas, Monitoreo, aceptación, desinstalación y reactivación implementadas en M4/M9.
 - [x] 109–115: diagnóstico por falla, REC, no-arranque, movimiento falso, botón de pánico y causas externas implementados en M8.
 - [ ] Pendientes: integrar binarios aprobados de las imágenes OEM, identificar estados LED por modelo/firmware, validar pinouts con hojas técnicas y ejecutar Beta manual.
+
+
+## MAN-CONTENT-PARITY-PART-I-001 — precisión GNSS y glosario
+- **Estado:** IMPLEMENTADO EN TEXTO en M1 §1.1.2 y §1.4.
+- **Fuente:** `Manual Borrador_parte I.docx`, §§1.1–1.3 y términos técnicos; extracción del run `47522657129`.
+- **Hallazgo:** la fuente y la versión web utilizaban «triangulación» para describir el cálculo de posición por tiempos de llegada. La formulación técnica adecuada para el receptor GNSS es trilateración. El glosario web tampoco reunía los términos técnicos básicos de la fuente.
+- **Implementación:** se explica el cálculo por tiempos/distancias, se nombran constelaciones GNSS, se aclara A-GPS y se añaden definiciones de GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID.
+- **Seguridad:** IMEI e ICCID se identifican como datos que deben circular solo por canales autorizados. Sin incorporación de pinouts ni cableados.
+- **Backup exacto M1:** blob `c4a427dc75945600818d3421c263a0c7c470aab7`.
+- **Revisión:** HTML estático y reemplazos exactos; Beta visual y cotejo de redacción pendientes.
+- **Siguiente:** continuar revisión de contenidos Parte I–II y confirmar diferencias de conexiones exclusivamente con documentación del modelo.
