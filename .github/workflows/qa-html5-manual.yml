@@ -13,6 +13,7 @@ on:
       - assets/js/*.js
       - scripts/qa/html5-conformance.py
       - scripts/qa/stylelint-manual.config.cjs
+      - scripts/qa/eslint-manual.config.cjs
       - .github/workflows/qa-html5-manual.yml
   workflow_dispatch:
 
@@ -148,6 +149,52 @@ jobs:
           for item in parse_errors_css:
               print("Stylelint parse error:",item)
           if code or warnings or invalid_options or parse_errors_css:
+              raise SystemExit(1)
+          PY
+
+      - name: Analizar JavaScript con ESLint
+        run: |
+          set +e
+          npx --yes eslint@9 --no-config-lookup --config scripts/qa/eslint-manual.config.cjs --format json assets/js/main.js assets/js/navigation.js assets/js/image-layout.js > qa-html5/eslint-stdout.json 2> qa-html5/eslint-stderr.txt
+          eslint_code=$?
+          python3 - "$eslint_code" <<'PY'
+          import json, pathlib, sys
+          code=int(sys.argv[1])
+          candidates=[
+              pathlib.Path("qa-html5/eslint-stdout.json"),
+              pathlib.Path("qa-html5/eslint-stderr.txt")
+          ]
+          report=None
+          failures=[]
+          for candidate in candidates:
+              raw=candidate.read_text(errors="replace") if candidate.exists() else ""
+              if not raw.strip():
+                  continue
+              try:
+                  parsed=json.loads(raw)
+                  if isinstance(parsed,list):
+                      report=parsed
+                      break
+              except Exception as exc:
+                  failures.append(f"{candidate}: {exc}")
+          if report is None:
+              print("ERROR: ESLint no produjo un JSON interpretable.")
+              for failure in failures:
+                  print(failure)
+              for candidate in candidates:
+                  if candidate.exists():
+                      print(candidate, candidate.read_text(errors="replace")[:2000])
+              raise SystemExit(2)
+          errors=sum(item.get("errorCount",0) for item in report)
+          warnings=sum(item.get("warningCount",0) for item in report)
+          fatal=sum(item.get("fatalErrorCount",0) for item in report)
+          summary=f"files={len(report)} errors={errors} warnings={warnings} fatal={fatal} eslint_exit={code}"
+          pathlib.Path("qa-html5/eslint-summary.txt").write_text(summary+"\\n")
+          print("ESLint:",summary)
+          for item in report:
+              for message in item.get("messages",[]):
+                  print(f"{item.get('filePath','')}:{message.get('line')}:{message.get('column')}: {message.get('severity')}: {message.get('message')} ({message.get('ruleId')})")
+          if code or errors or warnings or fatal:
               raise SystemExit(1)
           PY
 
