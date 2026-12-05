@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `86868f44dd1f975355a1655bf8ea958e1f0a3c71`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. Lote 17 M4 §4.5 micrófono implementado; Beta M11 mantiene aceptación manual pendiente.
+- Último HEAD verificado: `f0f124a30f527807833c1a0a86933f17b58e0254`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. Lote 17 M4 §4.5 micrófono implementado; Beta M11 mantiene aceptación manual pendiente.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -524,3 +524,13 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## Continuidad de implementación — 2026-12-05, actualización M7 y lotes de medios
+- HEAD verificado: `f0f124a30f527807833c1a0a86933f17b58e0254`; rama `redesign/manual-ux-2026-11-30`; `main` intacta en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- MAN-MEDIA-FUEL-IGNITION-001 completado en binarios: imágenes originales image15/image16 (Ford Territory 2025 RY02/F29 10 A) e image31 (Honda Africa Twin 2022 FUEL PUMP 10 A) integradas como WebP en `assets/images/`; image17 sigue retenida por correspondencia no confirmada.
+- M7 §7.5 amplía la explicación didáctica de lectura de las tablas y el diagrama: identificación de la caja, consulta separada de relés/fusibles y verificación OEM. La referencia Honda se limita al modelo/año documentado. No incluye instrucciones de corte ni conexiones.
+- Flujo de extracción run `47554689750` SUCCESS. Commits automatizados: `78440390394092d1a123b9774fd5c9285e1559ef` (ST-907), `962e7e77c98611ea14a6aa5fcbdc3514477cf762` (Dashcam JC371 M12), `83f75800eb83bf9d7617610336c4bfc0b9dcd482` (relé motocicletas M4), `887c0f8e032a9cac7c8061c49b42cec00a7af35e` (medios M7).
+- La revisión estática de M7 confirma los tres archivos y pies/alt. Beta visual en navegador móvil/escritorio sigue pendiente.
+- Auditoría Partes V–VI: los pasos fuente de corte de bomba, Push Start, señal positiva/negativa, relé y CDI no se publican como instrucciones generales por depender de modelo y arquitectura. Se conserva el flujo seguro de identificación documental y se incorporan ejemplos específicos sin universalizar.
+- Próximo: cotejar contenido restante no condicionado por modelo de Partes II–VI y corregir brechas reales en módulos, priorizando herramientas, recepción, preinstalación, instalación y pruebas. Mantener la validación visual focalizada; no esperar CI para implementar.
