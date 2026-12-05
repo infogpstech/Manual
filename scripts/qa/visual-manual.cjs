@@ -5,7 +5,7 @@ const ROOT = process.cwd();
 const MOCKUPS = path.join(ROOT, 'documentos/gestion/mockups');
 const OUTPUT = path.join(ROOT, 'resultados-qa-visual');
 const VIEWPORTS = [{name:'mobile-360',width:360,height:800},{name:'mobile-390',width:390,height:844},{name:'tablet-768',width:768,height:1024},{name:'desktop-1366',width:1366,height:900}];
-const PRODUCTION_WIDTHS = [320,375,390,768,851,1280,1366];
+const PRODUCTION_WIDTHS = [320,360,390,430,768,850,1024,1440];
 const MODULES = Array.from({length:10}, (_,i) => 'mockup_editorial_m'+(i+1)+'.html');
 const results=[]; const failures=[];
 (async()=>{
@@ -106,7 +106,7 @@ const results=[]; const failures=[];
      if(number===8||number===10){
       const visibleHints=metrics.tableScrollHints.filter(h=>h.visible&&h.display!=='none'&&h.text.includes('Desliza'));
       if(width===390&&visibleHints.length!==1)failures.push('production M'+number+'/'+width+': falta la indicación visible de desplazamiento horizontal');
-      if(width===1366&&metrics.tableScrollHints.some(h=>h.visible&&h.display!=='none'))failures.push('production M'+number+'/'+width+': la indicación móvil no debe mostrarse en escritorio');
+      if(width===1440&&metrics.tableScrollHints.some(h=>h.visible&&h.display!=='none'))failures.push('production M'+number+'/'+width+': la indicación móvil no debe mostrarse en escritorio');
      }
      if(number===5){
       const diagram=page.locator('img[src*="m5_cable_coaxial_fibra_optica.webp"]');
@@ -118,7 +118,7 @@ const results=[]; const failures=[];
      const sequenceLabels=metrics.imageSequences.map(g=>g.ariaLabel);if(new Set(sequenceLabels).size!==sequenceLabels.length)failures.push('production M'+number+'/'+width+': las regiones de grupos de imágenes deben tener nombres accesibles únicos');
       if(metrics.imageSequences.some(g=>g.images.length<2||g.images.some(i=>!i.loaded)||g.images.some(i=>Math.abs(i.top-g.images[0].top)>1)||g.role!=='region'||!g.ariaLabel?.startsWith('Imágenes relacionadas: ')||g.tabIndex!==0||!['auto','scroll'].includes(g.overflowX)))failures.push('production M'+number+'/'+width+': grupo de imágenes apilado, incompleto o sin accesibilidad '+JSON.stringify(metrics.imageSequences.filter(g=>g.images.length<2||g.images.some(i=>!i.loaded)||g.images.some(i=>Math.abs(i.top-g.images[0].top)>1)||g.role!=='region'||g.tabIndex!==0)));
      if(width===390&&metrics.imageSequences.some(g=>g.hintText!=='Desliza horizontalmente para ver las demás imágenes.'||g.hintDisplay==='none'))failures.push('production M'+number+'/'+width+': grupo horizontal sin aviso móvil visible');
-     if(width===1366&&metrics.imageSequences.some(g=>g.hintDisplay!=='none'))failures.push('production M'+number+'/'+width+': aviso de desplazamiento visible en escritorio');
+     if(width===1440&&metrics.imageSequences.some(g=>g.hintDisplay!=='none'))failures.push('production M'+number+'/'+width+': aviso de desplazamiento visible en escritorio');
      if(number===7){const requiredPairs=[['m2_configuracion_del_relee_1.png','m2_configuracion_del_relee_2.png'],['m2_configuracion_del_relee_4.png','m2_configuracion_del_relee_5.png'],['m2_empalmes_1.png','m2_empalmes_2.png']];const grouped=metrics.imageSequences.map(g=>g.images.map(i=>i.src));if(requiredPairs.some(pair=>!grouped.some(group=>pair.every(src=>group.includes(src)))))failures.push('production M7/'+width+': las tres parejas requeridas no comparten cada una una fila horizontal '+JSON.stringify(grouped));}
 
      if(metrics.brokenImages.length)failures.push('production M'+number+'/'+width+': '+metrics.brokenImages.length+' imágenes rotas');

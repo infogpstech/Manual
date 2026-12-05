@@ -55,3 +55,9 @@ Blob exacto previo no versionado: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 - La matriz de ocho anchos del plan no coincide con la lista actual de siete anchos de `PRODUCTION_WIDTHS`.
 - Se registra el ajuste mínimo: sustituir la lista por `[320,360,390,430,768,850,1024,1440]` y cambiar los dos checks desktop de 1366 a 1440.
 - El total sube de 136 a 148 (+12 ejecuciones); no se modifica la cobertura de mockups, presentaciones ni embeds.
+
+
+## Implementación MAN-UX-012 — 2026-12-05
+- La matriz productiva se actualizó a 8 anchos (320/360/390/430/768/850/1024/1440); el total esperado pasa a 148 ejecuciones.
+- Se conservan los viewports de mockups y presentaciones; checks de hints de escritorio actualizados a 1440.
+- QA pendiente.

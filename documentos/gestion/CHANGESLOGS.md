@@ -376,3 +376,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — inicio ajuste de matriz MAN-UX-012
 - El baseline responsive de 136 ejecuciones usa siete anchos y no cubre exactamente la matriz solicitada. Se autoriza sustituirlos por 320/360/390/430/768/850/1024/1440, total previsto 148.
+
+
+## 2026-12-05 — MAN-UX-012 implementación de matriz
+- `scripts/qa/visual-manual.cjs` actualizado a ocho anchos productivos 320/360/390/430/768/850/1024/1440; checks desktop ahora verifican 1440. Total esperado 148 ejecuciones; QA pendiente.

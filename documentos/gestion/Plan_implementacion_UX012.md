@@ -37,3 +37,9 @@ En assets/js/navigation.js, evitar sustituir textContent del botón de portada: 
 - Cambiar los checks de hint desktop de 1366 a 1440; los demás umbrales se mantienen.
 - Recuento previsto: 40 mockups + 7 M5 + 96 páginas productivas + 4 presentaciones + 1 embed = 148 ejecuciones.
 - No se modifican reglas de aceptación ni se relajan asserts.
+
+
+## Implementación aplicada
+- Matriz productiva actualizada a los ocho anchos requeridos: 320/360/390/430/768/850/1024/1440.
+- Checks desktop de hints actualizados de 1366 a 1440; sin cambios a mockups/presentaciones/embeds ni a asserts.
+- Total esperado: 148; QA pendiente.

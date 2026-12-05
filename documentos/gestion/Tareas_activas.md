@@ -238,7 +238,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Estado:** Registrada; inspección estática iniciada; prueba real pendiente.
 - **Alcance:** portada y diez módulos; botones, panel lateral, índice, enlaces, acordeones, estados ARIA, teclado, foco, scroll, tablas, imágenes y contenido.
 - **Matriz visual requerida:** 320, 360, 390, 430, 768, 850, 1024 y 1440 px; orientación vertical/horizontal y zoom.
-- **Cobertura base actual:** `[320,375,390,768,851,1280,1366]`; run 47526513791 136/136 PASS. Se reemplazará por la matriz requerida de ocho anchos (+12 ejecuciones, 148 total estimado).
+- **Cobertura base actual:** `[320,375,390,768,851,1280,1366]`; run 47526513791 136/136 PASS. Se reemplazó por la matriz requerida de ocho anchos (+12 ejecuciones, 148 total estimado).
 - **Hallazgos iniciales:** (1) el cierre del panel de portada sustituía el contenido del botón y eliminaba icono/etiqueta; corregido en assets/js/navigation.js. (2) el overlay z-index 55 cubría el botón z-index 50 al abrir el panel; corregido en assets/css/style.css elevando el botón a z-index 65 en estado abierto. Aceptación pendiente de navegador.
 - **Plan:** Plan_implementacion_UX012.md.
 - **Criterios:** menú completo, controles accesibles, panel desplazable, enlaces y hashes funcionales, sin recortes/solapamientos, capturas y resultados reproducibles.

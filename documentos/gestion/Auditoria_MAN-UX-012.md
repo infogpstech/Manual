@@ -29,3 +29,10 @@ El plan de MAN-UX-012 exige ocho anchos productivos: `320, 360, 390, 430, 768, 8
 
 ## Estado
 Auditoría completada; implementación pendiente.
+
+
+## Implementación — 2026-12-05
+- `PRODUCTION_WIDTHS` queda en `[320,360,390,430,768,850,1024,1440]`.
+- Los dos checks de visibilidad de hints de scroll que antes trataban 1366 como escritorio ahora verifican 1440.
+- `VIEWPORTS` de mockups, presentaciones y embeds permanecen sin cambios.
+- Comparación contra backup: solo cambia la lista y dos comparaciones de ancho desktop. QA 148 ejecuciones pendiente.

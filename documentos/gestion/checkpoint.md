@@ -256,4 +256,6 @@
 - La matriz de `MAN-UX-012` requiere `[320,360,390,430,768,850,1024,1440]`; se autoriza sustituir la lista por los ocho anchos requeridos; aumenta la cobertura productiva de 84 a 96 ejecuciones y el total de 136 a 148 (+12).
 - Backup exacto de `scripts/qa/visual-manual.cjs`: blob `4d688ddb549ef42890f671980ce3af92d99b79e7`.
 - Alcance: cambiar solo `PRODUCTION_WIDTHS` y los dos checks que consideran 1366 como escritorio para que usen 1440. No modificar VIEWPORTS de mockups, presentaciones ni embeds.
-- Próximo: implementar, comparar diff, ejecutar QA visual responsive y registrar 148/148.
+- **Implementación aplicada:** `PRODUCTION_WIDTHS` actualizado a `[320,360,390,430,768,850,1024,1440]`; los dos checks de hint desktop pasan a 1440. No se modifica VIEWPORTS de mockups, presentaciones ni embeds.
+- Comparación contra backup `4d688ddb549ef42890f671980ce3af92d99b79e7`: PASS; diff limitado a la lista y dos comparaciones desktop.
+- **QA:** pendiente; total esperado 148 ejecuciones.

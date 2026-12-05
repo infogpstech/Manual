@@ -36,3 +36,8 @@
 ## Actualización de matriz MAN-UX-012 — 2026-12-05
 - La lista productiva pasará de siete anchos a los ocho solicitados: 320/360/390/430/768/850/1024/1440.
 - Total previsto: 148 ejecuciones. El baseline de 136/136 PASS se conserva como referencia; ejecutar una sola vez la nueva suite tras el cambio.
+
+
+## Implementación de matriz de ocho anchos
+- PRODUCTION_WIDTHS actualizado; total esperado 148 ejecuciones. No se modifica el número de mockups, presentaciones ni embeds.
+- Ejecutar una vez el workflow responsive y registrar el resultado.
