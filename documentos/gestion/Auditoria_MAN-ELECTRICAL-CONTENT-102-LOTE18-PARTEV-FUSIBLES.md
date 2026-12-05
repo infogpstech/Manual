@@ -1,0 +1,22 @@
+# Auditoría MAN-ELECTRICAL-CONTENT-102 — lote 18 / Parte V: localización documental de fusibles (2026-12-05)
+
+## Alcance
+Cotejo de la Parte V del Word y las páginas 63–68 del PDF fuente con el módulo 7, especialmente §7.5.
+
+## Hallazgo
+M7 ya contenía criterios generales de identificación y restricciones de intervención, pero faltaba desarrollar el recorrido documental para localizar la caja correcta, leer la orientación/posición del esquema y distinguir fusible, relé y módulo electrónico. La Parte V también contiene ejemplos visuales de la leyenda de bomba y del Ford Territory 2025.
+
+## Implementación
+- Se amplió M7 §7.5 con pasos de consulta del manual del propietario y correspondencia entre esquema y caja física.
+- Se añadió una distinción conceptual entre fusible, relé y control electrónico, y aclaración de etiquetas Fuel Pump, IG1/IG2/IGN y Main Relay.
+- Se incorporó el alcance limitado del ejemplo Ford Territory 2025.
+- Se conservaron las restricciones OEM y no se agregaron colores, pinouts ni instrucciones universales de corte.
+
+## Medios
+El inventario de fuentes confirma las imágenes originales de Parte V: image5.png, image15.png, image16.png e image17.png. Sus archivos binarios no están presentes en los medios desplegados de la rama ni en el artefacto de extracción textual disponible. No se inventaron imágenes ni rutas; recuperar e integrar esos originales queda pendiente.
+
+## Revisión
+Inspección estática del fragmento y del diff de M7. No se ejecutaron suites automatizadas locales ni GitHub Actions, conforme a la prioridad vigente. No se declara validación visual de imágenes porque los originales no están disponibles.
+
+## Estado
+IMPLEMENTADO PARCIALMENTE: ampliación textual integrada; incorporación de imágenes originales pendiente por disponibilidad de archivos.

@@ -136,3 +136,13 @@ Base protegida: `main` (NO MODIFICAR).
 - Se conservaron compatibilidad, coordinación de pruebas con monitoreo y registro en la Orden de Trabajo. No se añadieron requisitos legales ni autorizaciones no documentadas.
 - Diff limitado a un párrafo; sin cambios en pines, colores, imágenes, CSS, JS ni otros módulos.
 - No se ejecutaron suites automatizadas locales ni GitHub Actions. Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE17-PARTEVII-MICROFONO.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE17-PARTEVII-MICROFONO.md`.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 18, Parte V / localización de fusibles y relés (2026-12-05)
+- **Estado:** IMPLEMENTADO PARCIALMENTE; ampliación textual integrada en M7 §7.5.
+- Se añadieron pasos para ubicar cajas de fusibles, cotejar la leyenda con la caja física, leer referencias y distinguir fusible, relé y módulo de control.
+- Se aclararon las etiquetas Fuel Pump, IG1/IG2/IGN y Main Relay, además del carácter exclusivamente ilustrativo del ejemplo Ford Territory 2025.
+- Se preservan las restricciones OEM; no se agregaron pinouts, colores ni instrucciones universales de intervención.
+- Las imágenes originales de Parte V (image5, image15, image16, image17) están identificadas en el inventario, pero no se dispone de sus binarios en los medios desplegados. No se recrearon ni se inventaron rutas. Pendiente recuperar e integrar originales.
+- Revisión estática/manual focalizada. Sin suites automatizadas locales ni GitHub Actions.
+- Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md; plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md.
