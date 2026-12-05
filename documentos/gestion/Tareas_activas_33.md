@@ -191,3 +191,11 @@ Fecha: 2026-12-04.
 - Siguiente: insertar párrafo, comparar backup, Code Review y QA.
 
 - **Implementación lote 11:** M3 incorpora la instrucción de revisar las funciones eléctricas disponibles y comunicar/registrar anomalías en la OT. Diff y QA pendientes.
+
+
+### Lote 12 — Parte III §2.2–2.3: distribución del arnés en M4 (2026-12-05)
+- Estado: AUDITORÍA COMPLETADA; implementación pendiente.
+- Hallazgo: M4 cubre tendido ordenado y ubicación de GPS, pero no la recomendación de planificar la distribución para evitar concentrar unidad, alimentación, conexiones, relé y botón de pánico en un único punto.
+- Alcance: una nota breve en tendido/distribución, sin instrucciones de ocultamiento encubierto ni ubicaciones concretas.
+- Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f; SHA auditado 384074acaf23c57fd5f9e322203ec141c1005c9f.
+- Auditoría/plan: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE12-PARTEIII.md y Plan_MAN-ELECTRICAL-CONTENT-102-LOTE12.md.

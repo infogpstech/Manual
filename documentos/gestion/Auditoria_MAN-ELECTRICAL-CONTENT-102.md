@@ -268,3 +268,10 @@
  
 ### Implementación lote 11 M3
 Se añadió un párrafo en «VI. Aspectos y funcionalidades» para comunicar anomalías y registrarlas en la OT. Comparación y QA pendientes.
+
+
+## Lote 12 — Parte III §2.2–2.3, distribución del arnés M4 (2026-12-05)
+- Brecha: M4 cubre el tendido, la fijación y la ubicación del GPS, pero no la planificación para evitar concentrar unidad, alimentación, conexiones, relé y botón de pánico en un solo punto.
+- Se propone una nota breve de distribución, sin instrucciones de ocultamiento encubierto ni ubicaciones concretas. Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f.
+- Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE12-PARTEIII.md; plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE12.md.
+- Estado: auditoría completada; implementación pendiente.

@@ -134,3 +134,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Archivo modificado: modulos/modulo3.html, bloque «VI. Aspectos y funcionalidades».
 - Cambio: un párrafo para revisar las funciones disponibles y comunicar/registrar anomalías en la OT.
 - Imágenes, otras secciones y scripts permanecen sin cambios. Comparación/QA pendientes.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 12, auditoría Parte III)
+- Archivos: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE12-PARTEIII.md, Plan_MAN-ELECTRICAL-CONTENT-102-LOTE12.md, tareas, checkpoint y registros globales.
+- Hallazgo M4: falta recomendación de distribución de componentes del arnés; backup exacto de M4 creado antes de cualquier cambio de producción.

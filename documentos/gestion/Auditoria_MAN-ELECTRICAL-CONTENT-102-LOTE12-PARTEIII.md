@@ -1,0 +1,30 @@
+# Auditoría MAN-ELECTRICAL-CONTENT-102 — lote 12, Parte III / distribución del arnés
+
+- Fecha: 2026-12-05.
+- Rama: redesign/manual-ux-2026-11-30; HEAD auditado: fc28b9825fc237d86633e3ac636871aadf215ead.
+- Fuente primaria: `documentos/fuentes/Manual Borrador_parte III.docx`, §2.2 «Conexiones principales», párrafo de planificación de componentes, y §2.3 «Extensión de arnés», párrafos 123–130.
+- Destino: `modulos/modulo4.html`, bloques de tendido del cableado y ubicación/fijación de la unidad GPS.
+- SHA M4 auditado: 384074acaf23c57fd5f9e322203ec141c1005c9f.
+- Backup exacto previo: blob 384074acaf23c57fd5f9e322203ec141c1005c9f.
+
+## Hallazgo confirmado
+
+M4 ya indica seguir, cuando sea posible, la ruta del arnés original, asegurar los cables, evitar calor, humedad, bordes cortantes y piezas móviles, y dejar holgura para no tensionar conectores. También establece que la unidad GPS debe quedar firmemente sujeta y en una ubicación que permita mantenimiento o diagnóstico.
+
+La fuente Parte III añade una regla de planificación no expresada en M4: evitar concentrar la unidad GPS, sus puntos de alimentación, conexiones, relé y botón de pánico en un único lugar o detrás de un mismo panel; planificar la distribución de esos componentes en diferentes puntos.
+
+## Decisión editorial y límites
+
+Añadir una nota breve en el bloque de tendido/distribución del arnés para indicar que la planificación debe evitar concentrar todos los componentes en un solo punto, considerando el diseño del vehículo y las necesidades de mantenimiento.
+
+No trasladar instrucciones de ocultamiento encubierto, no indicar ubicaciones concretas, no interferir con circuitos de seguridad ni convertir la recomendación en una regla rígida para todos los vehículos. La distribución final debe respetar el diseño y la documentación aplicables.
+
+## Revisión de cobertura
+
+- M4 ya contiene tendido ordenado, fijación, protección ambiental, holgura y ubicación de la unidad.
+- No se duplican las ubicaciones orientativas de IGN auditadas en lote 9.
+- No se añaden pines, colores, calibres ni procedimientos de corte.
+- No se modifica M7 ni los apartados de periféricos.
+- No se modifica producción en el commit de inicio.
+
+Estado: auditoría completada; implementación, comparación, Code Review y QA pendientes.

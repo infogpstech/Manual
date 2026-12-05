@@ -1892,3 +1892,12 @@
 - Se añade un solo párrafo en «VI. Aspectos y funcionalidades» indicando revisar las funciones disponibles, comunicar anomalías al cliente/superior/encargado y registrarlas en la OT.
 - No se modifican imágenes, listas de funciones, otros apartados, CSS ni scripts.
 - Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 12, Parte III / distribución de arnés M4 (2026-12-05)
+- HEAD auditado: fc28b9825fc237d86633e3ac636871aadf215ead; rama redesign/manual-ux-2026-11-30; main protegida e intacta.
+- Fuente: Parte III §2.2–2.3. Destino: M4, tendido/distribución del arnés.
+- Hallazgo: falta la nota de planificación para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en un único punto.
+- Backup exacto M4: 384074acaf23c57fd5f9e322203ec141c1005c9f, coincide con SHA auditado 384074acaf23c57fd5f9e322203ec141c1005c9f.
+- Auditoría y plan de lote 12 creados; no hay cambios productivos en el commit de inicio.
+- Próximo: implementar una nota breve sin instrucciones de ocultamiento encubierto ni ubicaciones concretas; comparar backup, Code Review y QA.

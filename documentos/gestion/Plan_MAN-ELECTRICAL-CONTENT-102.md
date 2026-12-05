@@ -235,3 +235,7 @@ Completar el criterio de comunicación y registro de anomalías de funciones el�
  
 ### Avance lote 11
 Párrafo puntual insertado en M3. Comparación contra backup, Code Review y QA pendientes.
+
+
+### Lote 12 — Parte III §2.2–2.3 / M4
+Añadir nota breve de planificación de distribución del arnés para no concentrar todos los componentes en un único punto, manteniendo requisitos de mantenimiento y diseño del vehículo. Sin instrucciones de ocultamiento encubierto ni ubicaciones concretas. Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f; auditoría y plan de lote 12.
