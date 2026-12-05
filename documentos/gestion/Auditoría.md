@@ -6279,3 +6279,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Cambio: M4 §§4.4.2–4.4.4 amplía ruta y protección del arnés, acceso de mantenimiento, presión sobre conectores, reinstalación y comprobación de funciones/mecanismos.
 - Backup exacto M4: `315762ce25d713a671e284dd79a3651b2311b290`.
 - Revisión estática y cotejo de fuente; sin suites locales ni Actions. Beta física pendiente.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 25 / Parte VII: criterio de aceptación (2026-12-05)
+- Fuente: Parte VII DOCX §§8.8–8.9; artifact 15596249451 / run 46871152142.
+- M4 ya contenía los checklists parciales de pruebas, componentes, paneles, higiene, evidencias y monitoreo. Faltaba un criterio consolidado y una condición clara de no aceptación ante pruebas obligatorias pendientes.
+- Cambio: M4 §4.4.8 reúne seguridad, instalación eléctrica, arnés, componentes, integridad física, pruebas, documentación y limpieza. M4 §4.4.6 ya no permite interpretar una incidencia pendiente como instalación aprobada.
+- Backup exacto M4: `b981d70b70d94340698d1b2260f199ce4b148c62`.
+- Revisión estática y cotejo de fuente; sin suites locales ni Actions. Matriz/Beta pendientes.

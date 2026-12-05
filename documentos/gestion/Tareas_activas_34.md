@@ -224,3 +224,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Parte VII 482–661: diagnóstico de dispositivo y reclamos ya cubiertos en M8; se actualiza el estado.
 - [x] Parte VII 662–924: M8 ya contenía la mayoría de tablas/cálculos y diagnóstico; Lote23 añade autodescarga 24–48 h condicionada a banco/OEM.
 - [ ] Pendientes: criterios de aceptación 305–366; estados LED específicos sin modelo/firmware; causas de instalación/periféricos que requieran validación OEM; valores contradictorios.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 25, Parte VII / criterio de aceptación de instalación
+- **Estado:** IMPLEMENTADO EN TEXTO en M4 §4.4.8; reconciliación de matriz pendiente.
+- **Fuente:** Parte VII DOCX, §§8.8 «Verificación Post Instalación» y 8.9 «Requisitos de una instalación en norma» (contenido 305–366); artifact 15596249451 / run 46871152142.
+- **Hallazgo:** M4 ya contenía checklist de pruebas, componentes, paneles, higiene, documentación y Monitoreo, pero no tenía un criterio de aceptación consolidado ni impedía explícitamente declarar aprobada una instalación con pruebas obligatorias pendientes.
+- **Implementación:** se añadió M4 §4.4.8 con criterios de seguridad, instalación eléctrica, arnés/componentes, integridad física, pruebas, documentación y limpieza. Se corrigió el cierre de §4.4.6 para que una incidencia pendiente no se presente como instalación aprobada.
+- **Backup exacto M4:** blob `b981d70b70d94340698d1b2260f199ce4b148c62`.
+- **Pruebas:** cotejo del DOCX, revisión estática del HTML y comparación del bloque sustituido. Sin suites locales ni Actions.
+- **Pendiente:** actualizar la matriz y Beta; continuar con la siguiente brecha de Parte VII no cubierta.

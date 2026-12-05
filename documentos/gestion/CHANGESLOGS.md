@@ -465,3 +465,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación de trazabilidad Parte VII (lotes 21–24)
 - Se agrega una sección de estado vigente en la matriz para pruebas manuales, documentación, Monitoreo, ocultamiento, reinstalación, desinstalación, reactivación y diagnóstico de batería.
 - Se conservan los registros históricos; se separan los elementos implementados de los bloqueados por OEM y de las pruebas Beta pendientes.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 25 / Parte VII
+- M4 §4.4.8 incorpora criterios de aceptación de instalación en norma; §4.4.6 aclara que una prueba obligatoria pendiente impide declarar la instalación aprobada.
+- Sin cambios CSS/JS ni diagramas.
