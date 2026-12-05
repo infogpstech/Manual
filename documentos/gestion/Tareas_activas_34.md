@@ -128,3 +128,11 @@ Base protegida: `main` (NO MODIFICAR).
 - Las pruebas locales se limitan a mockups/previsualizaciones e inspección manual focalizada. No ejecutar baterías automatizadas locales ni depender de GitHub Actions para continuar.
 - Mantener exclusiones justificadas para procedimientos incompatibles con las normas vigentes, pinouts/colores sin validación OEM y medios sin procedencia/licencia/compatibilidad acreditadas.
 - Actualizar auditoría, plan, registro de tareas y checkpoint con los bloques realmente implementados. Tras cada bloque, continuar con el siguiente pendiente no bloqueado.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 17, Parte VII / micrófono (2026-12-05)
+- **Estado:** IMPLEMENTADO; revisión estática/manual completada.
+- M4 §4.5 precisó que el servicio se coordina únicamente con el titular del vehículo/contrato o la persona contratante indicada; no se comunica la existencia del micrófono ni los detalles del servicio a conductores, usuarios u otras personas ajenas al contrato.
+- Se conservaron compatibilidad, coordinación de pruebas con monitoreo y registro en la Orden de Trabajo. No se añadieron requisitos legales ni autorizaciones no documentadas.
+- Diff limitado a un párrafo; sin cambios en pines, colores, imágenes, CSS, JS ni otros módulos.
+- No se ejecutaron suites automatizadas locales ni GitHub Actions. Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE17-PARTEVII-MICROFONO.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE17-PARTEVII-MICROFONO.md`.
