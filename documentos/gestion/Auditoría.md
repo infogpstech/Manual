@@ -6133,3 +6133,14 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Parte V confirma brecha de contenido en M7: no existía una guía clara para localizar y distinguir fusibles/relés de bomba e ignición ni para documentar señales administradas por BCM.
 - Se añade orientación de consulta OEM, nomenclaturas de leyenda y validación no invasiva. Se excluyen cortes exploratorios, puentes y aplicación de tensión a líneas electrónicas.
 - Las figuras de Parte V se mantienen en revisión de procedencia/precisión; no se incorporan diagramas de autoría dudosa ni se presentan ejemplos específicos como universales.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — cierre lote 6 M7 (2026-12-05)
+- Se verificó que el respaldo de M7 coincide con el archivo del HEAD de inicio; el diff contiene únicamente la nueva guía documental de M7 7.5.
+- QA: HTML5 0 errores/0 warnings; responsive 136/136, navegación/teclado PASS; axe 0 violaciones y 0 críticos/serios. Incomplete externos y de otros módulos siguen identificados.
+- Code Review favorable. Lote 6 completado.
+
+### MAN-ELECTRICAL-CONTENT-102 — auditoría preliminar de medios Parte V (2026-12-05)
+- Inventario: 31 medios únicos, 34 contextos y tres referencias repetidas; se revisó hoja de contacto y seis medios en alta resolución.
+- Se detectaron QR audiovisuales, avisos de generación IA y ejemplos específicos de vehículos. Los candidatos Ford Territory, Toyota Tacoma, Buick Envision y Honda Twin Africa no se generalizan ni se publican sin verificación OEM y procedencia/licencia.
+- Sin cambios en producción. Continúa matriz individual de medios y validación documental.

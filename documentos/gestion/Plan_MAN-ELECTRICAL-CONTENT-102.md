@@ -118,3 +118,24 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Los recursos visuales de Parte V quedan en auditoría de procedencia, precisión y correspondencia con el vehículo antes de su incorporación.
 - Respaldo exacto M7 guardado en `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
 - QA pendiente.
+
+
+## Cierre de aceptación — lote 6 M7 (2026-12-05)
+- Comparación exacta contra respaldo: PASS; SHA previo `a3cfc2318fa0132293890ccdcc6fd75bf946122f` coincide con M7 en el HEAD de inicio.
+- Diff controlado: una única inserción en M7 7.5; 3,448 caracteres agregados, cero eliminaciones.
+- Nu HTML Checker: 0 errores/0 warnings; tinycss2 0 errores.
+- Chromium responsive: 136/136 PASS, 0 incidencias; navegación/teclado PASS.
+- Axe-core: 0 violaciones y 0 hallazgos críticos/serios; incomplete de iframes externos y otros módulos se mantiene para revisión específica.
+- Code Review favorable. Lote 6 cerrado.
+
+## Fase 7 — auditoría de medios de Parte V
+1. Conciliar los 31 archivos únicos con los 34 contextos del DOCX y los 645 registros globales; identificar repeticiones y hashes.
+2. Clasificar cada imagen: foto contextual, diagrama, captura OEM, icono, QR/video o recurso con advertencia IA.
+3. Verificar cada caso de vehículo con documentación OEM exacta (marca, modelo, año, motorización, variante y mercado). No extrapolar pines, fusibles, relés ni colores.
+4. Comprobar procedencia y permiso de uso antes de publicar medios.
+5. Comparar los candidatos con los assets ya presentes en M7 para evitar duplicados y asociaciones incorrectas.
+6. Registrar decisión individual: integrar con contexto específico, conservar como referencia no publicable, sustituir por fuente autorizada o descartar por duplicidad/irrelevancia.
+7. Solo después de aprobar la matriz, preparar respaldos y una tarea de integración puntual; ejecutar QA responsive, HTML5, axe, Code Review y comparación contra respaldo.
+8. Continuar en paralelo el cotejo textual de Parte V y los documentos restantes, manteniendo fuera del manual cualquier procedimiento no validado o que contradiga las normas vigentes.
+
+**Estado de fase:** EN EJECUCIÓN. No se modificó producción.

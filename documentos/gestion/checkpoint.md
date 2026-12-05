@@ -1755,3 +1755,19 @@
 - No se insertan imágenes de Parte V en este lote: algunos diagramas tienen avisos de IA o procedencia de terceros; fotos y ejemplos específicos requieren revisión de precisión, modelo y derechos antes de su publicación.
 - Respaldo M7 guardado en `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
 - Estado: implementación registrada; QA y Code Review pendientes.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 6 M7 (2026-12-05)
+- HEAD funcional: `14544adec5bac61812c6ccf1cd8e8f96ee9dd407`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y fuera del alcance.
+- Respaldo M7 SHA `a3cfc2318fa0132293890ccdcc6fd75bf946122f`, idéntico al archivo en HEAD de inicio `a9e3a86d78e9bf2ed08ec0bd0684eefba8a653b3`.
+- Diff validado: solo se insertó el bloque de localización documental en M7 7.5; 3,448 caracteres añadidos, cero eliminados.
+- QA HTML5 run `47453984053` SUCCESS; CSS tinycss2 0 errores. QA visual run `47453984087` SUCCESS: 136/136, 0 incidencias; navegación/teclado PASS. Axe 26 escaneos, 0 violaciones/0 críticos-serios; M7 conserva incomplete de iframe externo preexistente.
+- Code Review favorable. **Lote 6 COMPLETADO** en alcance automatizado.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 7, auditoría de medios Parte V (2026-12-05)
+- HEAD de inicio: `14544adec5bac61812c6ccf1cd8e8f96ee9dd407`; rama `redesign/manual-ux-2026-11-30`; no modificar `main`.
+- Artefactos recuperados: `fuentes-texto-trazabilidad` ID `15739955147` y `fuentes-extraidas` ID `15738585405`, run `47132772301`.
+- Inventario Parte V: 31 medios únicos, 34 contextos, 3 referencias repetidas (`image4.png`, `image13.png`, `image24.png`). Inventario global: 645 registros de medios; matriz de contextos: 296 registros.
+- Revisión preliminar: hoja de contacto de 31 medios y seis inspecciones individuales de alta resolución. Ejemplos rotulados Ford Territory 2025/híbrido, Toyota Tacoma, Buick Envision, Yamaha WR155, Italika DM150 y Honda Twin Africa 2022 requieren verificación OEM independiente y procedencia/licencia.
+- Decisión provisional: no insertar medios ni modificar producción; QR se tratan como recursos audiovisuales; las imágenes con aviso IA no son autoridad técnica; no universalizar ejemplos específicos.
+- Siguiente paso: completar matriz de decisión individual de los 31 medios, verificar los contextos repetidos y localizar documentación OEM/permiso de uso para cada candidato.

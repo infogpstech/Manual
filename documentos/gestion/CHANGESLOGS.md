@@ -2496,3 +2496,15 @@
 - Se amplía M7 7.5 con guía para localizar en documentación OEM circuitos de bomba de combustible, relés/fusibles de ignición, señales BCM y cierre centralizado.
 - Se agregan nomenclaturas habituales, diferencias entre arquitecturas y criterios de validación no invasiva. No se incluyen instrucciones de corte exploratorio ni aplicación de tensión a circuitos electrónicos.
 - Auditoría, plan, tareas y checkpoint actualizados. QA pendiente.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (QA y cierre del lote 6 M7)
+- Archivo: `modulos/modulo7.html`; se incorpora guía documental de localización de fusibles/relés de bomba e ignición, consulta de señales BCM y cierre centralizado.
+- Comparación con respaldo exacto: una única inserción de 3,448 caracteres; 0 eliminaciones y 0 cambios fuera de alcance.
+- QA: HTML5 0 errores/0 warnings; CSS 0 errores; responsive 136/136 sin incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones/0 críticos-serios. Incomplete de iframe externo M7 y otros módulos permanece sujeto a revisión.
+- Code Review favorable. Lote 6 completado.
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 7: auditoría de medios Parte V)
+- Recuperados y revisados los inventarios de fuentes: 31 imágenes únicas, 34 contextos y tres referencias repetidas; 645 registros de medios globales.
+- Se clasifican preliminarmente QR, recursos con advertencia IA y ejemplos de vehículos concretos. No se insertan medios por falta de validación OEM/procedencia/licencia.
+- Auditoría y plan ampliados; producción sin cambios. Próximo: matriz individual de los medios y cotejo OEM.

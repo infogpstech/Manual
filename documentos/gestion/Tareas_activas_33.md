@@ -70,3 +70,22 @@ Fecha: 2026-12-04.
 - **Lotes completados:** M1 fundamentos; M8 diagnóstico de consumo/carga; M4 función de apertura GV300; M7 criterios de corte de bomba/ignición/motocicletas; M12 deduplicación. Todos con QA y Code Review documentados.
 - **Lote 6 en ejecución:** M7 ampliado con guía de localización documental de fusibles/relés de bomba e ignición, señales de BCM y cierre centralizado. QA pendiente.
 - **Pendientes prioritarios:** auditar e integrar con criterio las imágenes de Parte V (fusileras, BCM, relé IG1 y arneses); continuar paridad textual/visual del resto de DOCX/PDF y completar procedimientos específicos que falten.
+
+ 
+### Cierre de lote 6 M7 — localización documental (2026-12-05)
+- **Estado:** COMPLETADO para implementación, Code Review y QA automatizado.
+- **Commit funcional:** `14544adec5bac61812c6ccf1cd8e8f96ee9dd407`.
+- **Alcance:** M7 7.5 incorpora consulta de manual del propietario y diagramas OEM para localizar fusibles/relés de bomba e ignición, reconocer nomenclaturas Fuel Pump/FUEL PMP, IGN/IG1/IG2/Main Relay y documentar señales BCM/cierre centralizado.
+- **Code Review:** favorable. La comparación automática del HTML actual contra el respaldo confirmó una única inserción contigua de 3,448 caracteres; cero líneas eliminadas y ninguna modificación fuera del bloque añadido.
+- **Respaldo:** SHA del archivo previo `a3cfc2318fa0132293890ccdcc6fd75bf946122f`; coincide exactamente con `modulos/modulo7.html` en el HEAD de inicio `a9e3a86d78e9bf2ed08ec0bd0684eefba8a653b3`.
+- **QA:** HTML5 0 errores/0 warnings; CSS tinycss2 0 errores; Chromium responsive 136/136 PASS, 0 incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones y 0 hallazgos críticos/serios. M7 conserva 1 incomplete por viewport por iframe externo preexistente; el informe global mantiene REVIEW por incomplete en M2, M7, M8, M10 y M12. No se declara conformidad WCAG global.
+- **Evidencias:** HTML5 run `47453984053`; visual run `47453984087`; artifacts `qa-visual-manual-186` y `qa-accessibility-manual-186`.
+- **Siguiente fase:** auditoría visual y de procedencia de los medios de Parte V, sin insertar figuras hasta validar precisión OEM, correspondencia de modelo y derechos.
+
+### Lote 7 — auditoría de medios de Parte V (inicio 2026-12-05)
+- **Fase:** auditoría visual/documental; producción sin cambios.
+- **Inventario:** 31 archivos de imagen únicos, 34 contextos de inserción y 3 referencias repetidas (`image4.png`, `image13.png`, `image24.png`). El inventario global contiene 645 registros de medios y la matriz de contexto 296 referencias.
+- **Revisión preliminar:** hoja de contacto de los 31 medios y revisión individual en alta resolución de `image15.png`, `image16.png`, `image19.png`, `image20.jpg`, `image21.jpg` y `image31.png`.
+- **Hallazgos:** hay códigos QR que deben tratarse como enlaces audiovisuales, imágenes con advertencia de generación IA, diagramas sin procedencia confirmada y ejemplos específicos de Ford Territory 2025/híbrido, Toyota Tacoma, Buick Envision, Yamaha WR155, Italika DM150 y Honda Africa Twin 2022.
+- **Criterio:** no publicar imágenes con advertencia IA como autoridad técnica; no generalizar diagramas/fotos de un modelo a otros; no añadir imágenes sin validar fuente OEM, variante, legibilidad, derechos y correspondencia con el texto. Las tres referencias repetidas se mantienen sin deduplicar hasta confirmar su función contextual.
+- **Pendiente:** construir la matriz individual de decisión de los 31 medios y cotejar los ejemplos de fusileras/BCM/relés con documentación OEM verificable. No se modifica HTML, CSS, JS ni assets en esta fase.

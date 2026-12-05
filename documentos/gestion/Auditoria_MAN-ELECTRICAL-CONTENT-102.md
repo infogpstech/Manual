@@ -129,3 +129,24 @@
 - **Recursos visuales revisados:** Parte V incluye ejemplos de fusileras Volvo/Kia y Ford Territory 2025, además de fotografías de BCM, relé IG1 y arneses. No se insertan aún: algunos diagramas tienen procedencia/autoría de terceros o avisos de generación IA, y otros requieren confirmar modelo/legibilidad y evitar confundir un ejemplo con una asignación universal.
 - **Respaldo exacto previo:** `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`; blob previo registrado por el HEAD de inicio.
 - **Estado QA:** pendiente; no cerrar el lote hasta CI, revisión del diff y comparación contra respaldo.
+
+
+## QA y Code Review — lote 6 M7 (2026-12-05)
+- Commit funcional: `14544adec5bac61812c6ccf1cd8e8f96ee9dd407`.
+- Respaldo previo `a3cfc2318fa0132293890ccdcc6fd75bf946122f` verificado contra el archivo M7 en el HEAD de inicio `a9e3a86d78e9bf2ed08ec0bd0684eefba8a653b3`.
+- Comparación post-modificación: el respaldo completo es prefijo/sufijo coincidente del archivo modificado salvo un único bloque insertado en M7 7.5; 3,448 caracteres agregados, 0 eliminados y sin cambios adicionales.
+- Code Review manual favorable: bloque centrado en consulta documental, validación no invasiva y límites de intervención; no agrega pines, colores ni instrucciones exploratorias.
+- Nu HTML Checker run `47453984053`: SUCCESS; 0 errores y 0 warnings.
+- Chromium run `47453984087`: SUCCESS; responsive 136/136, 0 incidencias; navegación/teclado PASS.
+- Axe-core: 26 escaneos, 0 violaciones, 0 críticos/serios. M7 conserva 1 incomplete por viewport por iframe YouTube externo preexistente; no se interpreta como aprobación manual del reproductor.
+- **Resultado:** lote 6 COMPLETADO dentro del alcance automatizado.
+
+## Auditoría preliminar de medios — Parte V (2026-12-05)
+- Se recuperaron los artefactos `fuentes-texto-trazabilidad` (`15739955147`) y `fuentes-extraidas` (`15738585405`) del run `47132772301`.
+- `docx_image_context.tsv`: 34 ubicaciones/contextos para Parte V; 31 medios únicos. Repeticiones: `image4.png`, `image13.png` e `image24.png`, cada uno con dos referencias.
+- `inventario_medios_fuentes.tsv`: 645 registros globales; 31 medios DOCX asociados a Parte V.
+- Hoja de contacto revisada para los 31 archivos. Inspección individual adicional: `image15.png` y `image16.png` muestran referencias de fusibles/relés del manual indicado como Ford Territory 2025; `image19.png` muestra un área de arnés sin identificación visible de terminal; `image20.jpg` y `image21.jpg` son fotos de conectores/arneses en contextos rotulados Toyota Tacoma y Buick Envision; `image31.png` muestra una leyenda de fusilera rotulada Honda Twin Africa 2022 y un fusible Fuel Pump 10A.
+- Las referencias de modelo no bastan para certificar compatibilidad: faltan confirmaciones independientes de mercado, versión, motorización, diagrama OEM aplicable y procedencia/licencia de las imágenes.
+- QR `image10.png`, `image11.png`, `image12.png` y `image29.png` se clasifican como recursos audiovisuales, no como diagramas técnicos autónomos.
+- Varios medios contienen advertencias de generación IA en los metadatos/alt de origen. No se utilizarán como fuente técnica ni se insertarán como autoridad de cableado.
+- **Decisión:** no integrar ni sustituir imágenes en producción durante esta auditoría preliminar. Continuar con matriz individual y validación OEM/documental.
