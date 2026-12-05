@@ -6222,3 +6222,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
  
 - Implementación lote 12: M4 recibe una nota de distribución de componentes en el bloque de tendido. QA pendiente.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 19 / Parte V: bomba e ignición (2026-12-05)
+- Fuente textual: `Manual Borrador_parte V.docx`, §§6.5.2–6.5.3; artifact de extracción 15596249451, run 46871152142.
+- Destino auditado: `modulos/modulo7.html`, panel 7.5. El texto existente resumía el corte a bomba, pero no distinguía claramente los tres comportamientos de alimentación descritos en la fuente ni explicitaba el ejemplo de fusible/relé de ignición.
+- Medios inspeccionados: image5 (1291×718) y image6 (927×550) presentan marcas de agua de terceros y se excluyen; image7 (583×1090) muestra una leyenda Kia con «FUEL PUMP», sin modelo/año identificable; image15 (745×232) identifica RY02 como relé de encendido n.º 1; image16 (1581×946) identifica F29 de 10 A como fusible principal de encendido bajo el capó; image17 (755×947) es una fotografía de la caja física en el contexto Ford Territory 2025. image8 e image9 no se generalizan por no disponer de identificación suficiente para el procedimiento.
+- Cambio: se añadieron criterios de reconocimiento para bomba tradicional, tipo ignición y alimentación temporizada; se amplió la lectura de IG1/IG2/IGN y se delimitó el ejemplo Ford Territory 2025. No se incorporaron procedimientos de corte, puentes, pinouts ni asignaciones de color.
+- Respaldo M7: blob `ac6d43ff76d4df4b62e4322c9800601fd9c7e358`.
+- Revisión: lectura del DOCX extraído, inspección visual de los activos seleccionados, dimensiones y revisión focalizada del HTML. No se ejecutaron suites automatizadas locales ni GitHub Actions.
+- Estado: texto complementario implementado; publicación de imágenes y previsualización responsive pendientes de validación de procedencia/variante e integración binaria.

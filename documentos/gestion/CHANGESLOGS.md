@@ -424,3 +424,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-UX-A11Y-105
 - El resumen axe usa `report.scans.length` y agrega reglas incomplete por ID/páginas/anchos/nodos, sin descargar artifact grande. Run 47541808858 axe SUCCESS: 28 escaneos, 0 violaciones/0 críticas-serias; color-contrast 36 nodos en M10/M12/M2/M8/editorial-mockup; frame-tested 8 nodos en M7. REVIEW conservado.
 - Primer SyntaxError del harness corregido; no hay cambios productivos. Navegación SUCCESS; responsive del run aún en ejecución.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 19 / Parte V
+- Archivo: `modulos/modulo7.html`, panel 7.5.
+- Cambio: se amplían los criterios de lectura de alimentación de bomba (tradicional, tipo ignición y temporizada) y localización de fusibles/relés de ignición; se documenta el ejemplo Ford Territory 2025 (RY02 y F29 10 A) con alcance específico.
+- No se modificaron CSS, JavaScript, otros módulos ni diagramas. No se agregaron pinouts, colores ni instrucciones de corte exploratorio.
+- Medios originales inspeccionados; image5/image6 excluidas por marca de agua. La integración de image15–17 permanece pendiente.

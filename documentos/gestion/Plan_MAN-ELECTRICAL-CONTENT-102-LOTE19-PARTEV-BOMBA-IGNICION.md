@@ -1,0 +1,23 @@
+# Plan — MAN-ELECTRICAL-CONTENT-102, lote 19 / Parte V: bomba e ignición
+
+- Rama: `redesign/manual-ux-2026-11-30`; base protegida `main` (NO MODIFICAR).
+- Fuente: `Manual Borrador_parte V.docx`, §§6.5.2–6.5.3; artifact de extracción 15596249451.
+- Destino: `modulos/modulo7.html`, panel 7.5.
+
+## Auditoría y alcance
+1. Cotejar el texto fuente sobre comportamiento de alimentación de bomba y localización de fusibles/relés de ignición.
+2. Añadir únicamente criterios de lectura y reconocimiento que no contradigan las normas de seguridad del repositorio.
+3. Delimitar el ejemplo Ford Territory 2025 a su modelo/año documentado: RY02 relé de encendido n.º 1 y F29 10 A fusible principal de encendido bajo el capó.
+4. Inspeccionar los medios originales, excluir los que tienen marcas de agua y no generalizar ejemplos sin identificación de vehículo.
+5. Respaldar M7, implementar, comparar y registrar checkpoint/changelog en el mismo commit.
+
+## Resultado de esta fase
+- Incorporadas tres categorías de comportamiento de alimentación de bomba: tradicional, tipo ignición y temporizada, expresadas como referencias no universales.
+- Ampliada la lectura de referencias IGN/IG1/IG2 y el ejemplo Ford Territory 2025.
+- Se excluyen image5 e image6 por marcas de agua; image7 queda sin modelo/año confirmado; image15–17 quedan identificadas para uso únicamente contextual, pendiente procedencia/variante e integración binaria.
+- No se agregaron procedimientos de corte, puentes, pinouts ni asignaciones de color.
+
+## Pendientes
+- Validar procedencia y correspondencia de los medios antes de publicación.
+- Integrar los binarios originales y generar previsualización responsive con estilos reales.
+- Continuar el cotejo de la siguiente sección fuente no cubierta.

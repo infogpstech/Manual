@@ -146,3 +146,16 @@ Base protegida: `main` (NO MODIFICAR).
 - Las imágenes originales de Parte V (image5, image15, image16, image17) están identificadas en el inventario, pero no se dispone de sus binarios en los medios desplegados. No se recrearon ni se inventaron rutas. Pendiente recuperar e integrar originales.
 - Revisión estática/manual focalizada. Sin suites automatizadas locales ni GitHub Actions.
 - Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md; plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE18-PARTEV-FUSIBLES.md.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 19, Parte V / bomba e ignición
+- **Fase:** cotejo ampliado de contenido fuente y recuperación de medios.
+- **Estado:** IMPLEMENTACIÓN TEXTUAL COMPLEMENTARIA; integración de imágenes originales pendiente de validación de procedencia/variante y carga binaria al repositorio.
+- **Fuente:** `Manual Borrador_parte V.docx`, sección 6.5.2–6.5.3; artifact de extracción `15596249451` (run `46871152142`), SHA-256 `72f654a610a28087df2d87b1ddb1dd4345e880eee91f281812cc39e95504f375`.
+- **Destino:** `modulos/modulo7.html`, panel 7.5.
+- **Hallazgos:** la fuente diferencia bomba tradicional, alimentación tipo ignición y alimentación temporizada; amplía el reconocimiento de fusibles/relés IGN y documenta el ejemplo Ford Territory 2025 (RY02, F29 10 A).
+- **Implementación:** se añadieron las tres pautas de comportamiento como criterios de lectura no universales; se amplió la identificación de fusibles/relés de ignición y se delimitó el ejemplo Ford Territory al año/versión fuente. No se agregaron instrucciones de corte exploratorio, pinouts, colores ni pruebas que puedan apagar el motor.
+- **Medios inspeccionados:** image7 (leyenda Kia, año/modelo no identificado); image15 (tabla RY02); image16 (F29 10 A); image17 (foto de fusilera). image5 e image6 excluidas por marcas de agua; image8/9 no se generalizan por falta de identificación/alcance. Dimensiones verificadas: image7 583×1090; image15 745×232; image16 1581×946; image17 755×947.
+- **Respaldo exacto M7:** blob `ac6d43ff76d4df4b62e4322c9800601fd9c7e358` (igual al blob previo `ac6d43ff76d4df4b62e4322c9800601fd9c7e358`).
+- **Pendientes:** confirmar procedencia y correspondencia de las figuras publicables; integrar los binarios originales; crear previsualización responsive de la sección ilustrada; continuar con la siguiente brecha fuente no bloqueada.
+- **Pruebas:** inspección directa de texto fuente y de los activos originales; revisión estática focalizada del HTML. No se ejecutaron suites automatizadas locales ni GitHub Actions.

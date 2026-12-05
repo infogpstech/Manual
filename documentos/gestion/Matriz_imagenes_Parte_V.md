@@ -63,3 +63,14 @@
 - image24 es duplicado exacto de `warning_icon.png`; no duplicar.
 - La inspección individual y el mapa fuente→contexto de los 31 medios están completados. Las figuras técnicas no integradas siguen retenidas por falta de documentación OEM/variante exacta, confirmación de terminales/polaridad, procedencia/licencia o pertinencia contextual. La matriz registra la decisión de exclusión/retención; no constituye autorización para publicar.
 - No se realizan cambios en HTML/CSS/JS ni assets en esta actualización documental.
+
+
+## Actualización de inspección visual — 2026-12-05 / MAN-ELECTRICAL-CONTENT-102 lote 19
+- image5.png (1291×718): diagrama de fusibles con marca de agua ManualsLib; excluir.
+- image6.png (927×550): foto de fusilera Volvo con marca de agua RustyAutos; excluir.
+- image7.png (583×1090): leyenda de fusibles Kia con «FUEL PUMP»; modelo/año no identificados, no usar como asignación para otros vehículos.
+- image15.png (745×232): tabla que identifica RY02 como relé de encendido n.º 1 en el ejemplo Ford Territory 2025.
+- image16.png (1581×946): tabla y diagrama que identifican F29, 10 A, como fusible principal de encendido debajo del capó en el ejemplo Ford Territory 2025.
+- image17.png (755×947): fotografía de la caja de fusibles en el mismo contexto de fuente; confirmar variante antes de publicar.
+- image8.jpeg (1626×3629) e image9.jpg (4096×3072): fotos de cableado/caso específico; no se publican ni generalizan sin identificación y validación.
+- Las figuras sin marca de agua no se han integrado todavía en assets; conservarlas pendientes hasta confirmar procedencia y correspondencia exacta.
