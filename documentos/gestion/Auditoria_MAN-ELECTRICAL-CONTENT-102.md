@@ -403,3 +403,20 @@ Estado: auditoría completada; plan registrado; implementación y QA pendientes.
 - HTML5 run 47522222484: SUCCESS, 154 informativos, 0 errores, 0 warnings; CSS tinycss2 0 errores.
 - Pages build/deploy run 47522221647: SUCCESS.
 - Artefacto visual de 244,980,691 bytes no descargado; se conservaron logs compactos y resultados resumidos.
+
+
+## Reconciliación de medios M7 — MAN-MEDIA-FUEL-IGNITION-001 (2026-12-05)
+
+### Alcance revisado
+- `modulos/modulo7.html`: tres referencias de figuras, cada una con `alt`, `figcaption`, `loading="lazy"` y `decoding="async"`.
+- `assets/images/ford-territory-2025-rele-encendido-ry02.webp` — blob `7d953d10a47beb036076d958bc78071c2dfa6235`.
+- `assets/images/ford-territory-2025-fusible-encendido-f29.webp` — blob `b19f4e8c2f52bbd8e1998db7f9e5217533ce10aa`.
+- `assets/images/honda-africa-twin-2022-fusible-bomba-combustible.webp` — blob `2a397a72b0f658e566da466472deef0935ab449`.
+- `assets/css/style.css`: `.m7-source-figure` mantiene ancho máximo, imagen fluida, altura automática, `object-fit:contain`, máximo 75vh y pies legibles.
+
+### Resultado
+La integración binaria y su vinculación contextual ya están completadas. Se corrige el estado histórico de “integración pendiente”. No se realizaron cambios en producción durante esta auditoría. image17 permanece retenida por falta de confirmación de correspondencia; image5/image6 siguen excluidas por marcas de agua.
+
+### Límite de verificación
+Se realizó inspección estática de HTML, CSS, referencias y blobs. No se ejecutó navegador visual ni prueba en dispositivo físico; por tanto, la aceptación responsive Beta continúa pendiente y no se declara aprobada.
+
