@@ -510,3 +510,9 @@
 - Se genera modulos/modulo12.html desde el DOCX fuente, con 18 secciones, 29 referencias de imagen y 28 WebP únicas.
 - Inventario y SHA-256: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
 - QA pendiente; ubicación de montaje no se declara definitiva.
+
+
+## MAN-WORD-MIGRATION-002-PARTE-IV-MOTO
+- M4 incorpora configuración de relé para motocicletas con pulso negativo, dos imágenes originales del DOCX y advertencias de aplicación por modelo.
+- Auditoría: documentos/gestion/Auditoria_MAN-WORD-MIGRATION-002-PARTE-IV-MOTO.md. Respaldo temporal no versionado.
+- QA responsive, navegación y axe pendientes.
