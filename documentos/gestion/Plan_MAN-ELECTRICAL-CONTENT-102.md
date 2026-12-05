@@ -266,3 +266,11 @@ M4 4.1 actualizado con criterio general de selección de calibre y aislamiento. 
 
 ## Hito de continuidad — Partes I–IV (2026-12-05)
 Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M7, o registrados como exclusiones técnicas justificadas. Lotes 1–15 documentan cambios, verificaciones y decisiones. No reabrir los bloques cerrados. Próxima fase: cotejo de bloques restantes de Partes V–VII y medios asociados; contrastar primero con los lotes 4, 6, 8 y 9 para evitar duplicidad.
+
+
+## Fase 5 — apertura automática progresiva de acordeones (inicio 2026-12-05)
+- Auditoría de `main.js` y `navigation.js` completada. No existe avance automático al final de panel.
+- Estructura verificada: 64 acordeones en M1–M12, todos emparejados y sin anidamiento.
+- Se implementará en `main.js` sin modificar el comportamiento de hash, historial, foco ni menú lateral de `navigation.js`.
+- El avance solo se activa por desplazamiento descendente del usuario y al llegar cerca del final del panel activo; scroll programático de hash, apertura por clic y scroll ascendente no deben dispararlo.
+- QA de navegación se ampliará con pruebas automatizadas para no apertura prematura, avance, cierre manual, teclado y viewport móvil/escritorio.

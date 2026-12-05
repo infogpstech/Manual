@@ -1990,3 +1990,13 @@
 - Parte III §2.5 en M4 actualizado y QA cerrado en lote 14.
 - Parte IV §5.3/§6.2–6.5 exclusiones de conexiones/pasos de corte no validados registradas en lote 15.
 - Próxima fase: continuar cotejo de Partes V–VII y medios, reutilizando auditorías existentes y evitando descargas masivas.
+
+
+## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — inicio de fase 5 (2026-12-05)
+- HEAD de inicio: `e8c903023671374a07e01e852f340e03ebdd8839`.
+- `main.js` SHA `86320c08cb439c053dff8c8008c7a2b435e1d559`: toggles manuales, sin avance automático.
+- `navigation.js` SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`: TOC, hash, historial y foco; conservar.
+- CSS SHA `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`: paneles con overflow visible y scroll de documento.
+- Conteo verificado: 64 acordeones en M1–M12, 64 paneles adyacentes, 0 anidados.
+- Próximo: implementar avance automático solo tras intención de desplazamiento descendente del usuario y al aproximarse al final del panel activo; no abrir al hacer clic ni durante navegación hash programática.
+- Preservar ARIA, teclado, hash/historial, panel lateral, apertura/cierre manual y posibilidad de dejar paneles anteriores abiertos. QA de navegación deberá comprobar todos los casos antes de cerrar.

@@ -264,3 +264,12 @@ Fecha: 2026-12-04.
 - Bloques revisados en Partes I–IV: cubiertos, completados o documentados como exclusiones técnicas justificadas. Lotes 1–15 mantienen trazabilidad.
 - No reabrir los lotes cerrados ni duplicar contenido.
 - **Siguiente etapa:** continuar cotejo de Partes V–VII y medios, contrastando con auditorías/lotes 4, 6, 8 y 9 ya registrados.
+
+
+## MAN-UX-ACCORDION-AUTONEXT-001 — apertura progresiva de acordeones (2026-12-05)
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- **Hallazgo:** `main.js` solo alterna manualmente cada panel; no existe apertura automática del siguiente tema al alcanzar el final del panel actual.
+- **Estructura:** 64 acordeones en M1–M12, todos emparejados con un panel adyacente; no se detectaron acordeones anidados.
+- **Alcance:** implementar en `assets/js/main.js` el avance automático tras desplazamiento descendente del usuario y proximidad real al final del panel activo. Mantener apertura manual, paneles anteriores, foco, hash, historial, menú lateral y ARIA.
+- **QA:** ampliar `scripts/qa/navigation-manual.cjs` con pruebas de no apertura prematura, avance al final, scroll ascendente, cierre manual, teclado, hash y móvil/escritorio.
+- **Auditoría:** `Auditoria_MAN-UX-ACCORDION-AUTONEXT-001.md`; **Plan:** `Plan_MAN-UX-ACCORDION-AUTONEXT-001.md`.

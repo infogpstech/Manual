@@ -193,3 +193,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — hito MAN-ELECTRICAL-CONTENT-102 Partes I–IV
 - Bloques cotejados de Partes I–IV: cubiertos o con exclusiones técnicas documentadas. Lotes 1–15 registrados.
 - Próxima fase: Partes V–VII y medios, sin repetir auditorías cerradas.
+
+
+## 2026-12-05 — MAN-UX-ACCORDION-AUTONEXT-001
+- Auditoría de `main.js`, `navigation.js`, CSS y estructura de acordeones completada. Se registra la ausencia de avance automático y el diseño de preservación de navegación/ARIA. Implementación pendiente.

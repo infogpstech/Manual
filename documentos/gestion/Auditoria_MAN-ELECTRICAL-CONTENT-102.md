@@ -335,3 +335,25 @@ Se añadió una nota de distribución de componentes en el bloque de tendido del
 - **Parte IV:** configuración general de relé, empalmes, encintado y terminales cubiertos en M4/M7; botón de pánico ya incluye las cuatro ubicaciones (lote 13, sin cambio); asignaciones de relé y cortes específicos de fuente se excluyen hasta validación OEM (lote 15).
 - **Exclusiones técnicas:** no universalizar calibre 16/22 ni color café; no publicar conexiones blanco/café a pines 85/30 sin identificar equipo/arnés/relé/diagrama; no migrar cortes de prueba de ignición.
 - **Resultado del hito:** los bloques revisados de Partes I–IV están cubiertos, corregidos o documentados como exclusión. La tarea global continúa con el cotejo de fuentes de Partes V–VII y recursos asociados.
+
+
+## Inicio de fase 5 — MAN-UX-ACCORDION-AUTONEXT-001 (2026-12-05)
+La revisión del plan de ejecución confirma que la siguiente fase es abrir automáticamente el siguiente acordeón al llegar al final del panel actual, preservando navegación manual y lateral.
+
+### Estado actual
+- `assets/js/main.js` SHA `86320c08cb439c053dff8c8008c7a2b435e1d559`: solo alterna `.active`, `aria-expanded` y `display`; no implementa avance automático.
+- `assets/js/navigation.js` SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`: controla TOC, enlaces profundos, hash/history, foco y drawer; no modificar su comportamiento existente.
+- `assets/css/style.css` SHA `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`: paneles con `overflow: visible`; el desplazamiento ocurre en la página.
+- M1–M12: 64 botones acordeón, 64 paneles adyacentes, sin acordeones anidados.
+
+### Criterios de aceptación
+1. Abrir un panel no abre inmediatamente el siguiente.
+2. El siguiente panel se abre al aproximarse el usuario al final del panel activo mediante scroll descendente (rueda, touch o teclado).
+3. Scroll ascendente, scroll programático de hash y navegación del índice no provocan avance prematuro.
+4. El panel anterior permanece abierto; el foco no salta y no se altera hash ni historial.
+5. El usuario puede abrir/cerrar cualquier acordeón manualmente; cerrar el panel activo desarma el avance.
+6. Actualizar `aria-expanded` y `.active` de forma sincronizada.
+7. Evitar apertura en cascada por un solo gesto, ciclos o autoavance de paneles fuera del ámbito actual.
+8. Probar desktop, móvil, teclado, enlaces profundos y drawer.
+
+Estado: auditoría completada; plan registrado; implementación y QA pendientes.
