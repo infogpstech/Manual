@@ -31,3 +31,10 @@ En M2, dentro de la sección «Serie GV300», aparecen dos contenedores consecut
 
 ## Estado
 Auditoría completada. Sin cambios productivos en el commit de inicio.
+
+
+## Implementación (2026-12-05)
+- Se movió el contenedor `_5.png` (IMAGEN 1/2) delante de `_6.png` (IMAGEN 3).
+- Comparación estructural contra el backup exacto: al retirar ambos bloques de ambas versiones, el resto del HTML coincide byte por byte. El cambio solo invierte la posición de esos dos contenedores.
+- Se mantienen los 18 recursos y sus atributos alt; no se modifica texto, CSS, JS ni otros módulos.
+- Code Review y QA pendientes.

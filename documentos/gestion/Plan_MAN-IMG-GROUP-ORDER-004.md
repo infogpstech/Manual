@@ -12,3 +12,9 @@ Base protegida: `main` (NO MODIFICAR).
 7. Registrar resultados en auditoría, tarea, changelog y checkpoint; continuar la siguiente revisión de grupos.
 
 Fuera de alcance: corregir pines, colores, funciones eléctricas o contenido técnico; modificar imágenes o estilos.
+
+
+## Implementación aplicada
+- Orden corregido: imagen 1/2 → imagen 3.
+- El resto de M2 coincide con el backup exacto al excluir los dos contenedores movidos.
+- Pendiente: Code Review final y workflows HTML5/Chromium/Pages.

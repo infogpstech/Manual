@@ -324,3 +324,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — inicio MAN-IMG-GROUP-ORDER-004
 - Auditoría de M2 confirma que la figura marcada IMAGEN 3 aparece antes de la composición IMAGEN 1/2. El DOCX fuente y su texto extraído establecen el orden 1/2→3.
 - Se autoriza únicamente mover los dos bloques de imagen en `modulos/modulo2.html`; sin cambios de contenido técnico ni assets.
+
+
+## 2026-12-05 — MAN-IMG-GROUP-ORDER-004 (implementación)
+- Se corrige el orden de las figuras del conector GV300 en M2 para respetar la fuente: IMAGEN 1/2 antes de IMAGEN 3. El diff se limita al movimiento de dos contenedores; sin cambios en assets ni contenido técnico.
+- Code Review y QA HTML5/Chromium/Pages pendientes.

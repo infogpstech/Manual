@@ -35,11 +35,12 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-IMG-GROUP-ORDER-004 — corregir orden de imágenes del conector GV300 en M2
 - **Fase:** corrección editorial/visual de secuencia.
-- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review y QA pendientes.
 - **Hallazgo:** en `modulos/modulo2.html`, la figura `m1_modelos_de_gps_y_sus_funciones_6.png` (marcada «IMAGEN 3») aparece antes de `m1_modelos_de_gps_y_sus_funciones_5.png` (composición «IMAGEN 1» y «IMAGEN 2»).
 - **Evidencia:** artifact `fuentes-texto-trazabilidad` run `47522657129`, ID `15933674195`; `docx_image_context.tsv` vincula la fuente Parte I: primero se muestran las imágenes 1 y 2 de la disposición de colores del conector y después se presenta la infografía lateral como Imagen 3. El texto extraído conserva ese orden.
 - **Alcance:** intercambiar únicamente los dos bloques `img-container` adyacentes en M2 para dejar imagen 1/2 antes de imagen 3.
 - **Restricciones:** conservar exactamente src, alt, bytes, texto circundante, estructura de los contenedores, estilos y scripts. No cambiar el contenido técnico de pines ni colores.
 - **Respaldo exacto M2:** blob `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
+- **Implementación:** los dos contenedores se reordenaron a `_5.png` (IMAGEN 1/2) → `_6.png` (IMAGEN 3). Comparación normalizada confirma que el resto de M2 es idéntico; 18 imágenes y sus alts se conservan. Code Review/QA pendientes.
 - **Auditoría:** `Auditoria_MAN-IMG-GROUP-ORDER-004.md`; **Plan:** `Plan_MAN-IMG-GROUP-ORDER-004.md`.
 - **Aceptación:** diff limitado al movimiento de los dos bloques; orden resultante 1/2→3; Code Review favorable; QA HTML5 y responsive/navegación PASS.

@@ -246,10 +246,11 @@
 - Recuento actual de clases agrupadoras: no hay `.image-sequence` en M1–M12; el único wrapper explícito de pareja es M3 `.inspection-image-pair`. M5 `.figure-block-horizontal` contiene una figura única, no una secuencia.
 - La auditoría de 2026-12-03 requiere actualizar su inventario: los conteos previos de grupos no describen el markup actual. Próximo: cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 y revisar el responsive run actual; no cambiar CSS sin defecto reproducible.
 
-## MAN-CP-MAN-IMG-GROUP-ORDER-004 — inicio de corrección de orden de figuras M2 (2026-12-05)
-- HEAD de inicio: `95d90f3bc84ac72adf8647d5268523e5cb04040d`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
-- Auditoría de `MAN-IMG-GROUPS-AUDIT-003` detecta inversión de orden en M2 §Serie GV300: el HTML coloca primero la figura marcada «IMAGEN 3» y después la figura compuesta por «IMAGEN 1» y «IMAGEN 2».
-- Evidencia primaria: artefacto `fuentes-texto-trazabilidad`, run `47522657129`, artifact `15933674195`, `docx_image_context.tsv` y `Manual Borrador_parte I.docx.txt`: el texto presenta imágenes 1 y 2 antes de la referencia a Imagen 3.
-- Backup exacto de `modulos/modulo2.html`: blob `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
-- Alcance: reordenar solo los dos bloques de imagen consecutivos, colocando `m1_modelos_de_gps_y_sus_funciones_5.png` (IMAGEN 1/2) antes de `m1_modelos_de_gps_y_sus_funciones_6.png` (IMAGEN 3). Sin cambiar src, alt, texto, CSS, JS ni assets.
-- Próximo: implementar, comparar contra respaldo, Code Review y QA visual/responsive/HTML5; registrar el cierre y continuar la auditoría de grupos restantes.
+## MAN-CP-MAN-IMG-GROUP-ORDER-004 — implementación del orden de figuras M2 (2026-12-05)
+- HEAD de inicio: `95d90f3bc84ac72adf8647d5268523e5cb04040d`; commit documental de auditoría: `a7be1097b0c6ba587ceebbe3d207c58b0e87299a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+- Backup M2 exacto: `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
+- **Implementación aplicada:** en M2 §Serie GV300 se movió el bloque `m1_modelos_de_gps_y_sus_funciones_5.png` (IMAGEN 1/2) antes de `m1_modelos_de_gps_y_sus_funciones_6.png` (IMAGEN 3), conforme al orden del DOCX fuente.
+- Comparación contra el backup: PASS; al retirar ambos bloques, el resto del HTML es idéntico. Los 18 src y 18 alt se preservan como conjunto; solo cambia el orden de esos dos contenedores.
+- Sin cambios en texto técnico, pines, colores, rutas, assets, CSS, JS, IDs ni estructura de los contenedores.
+- Code Review y QA HTML5/Chromium/Pages pendientes.
+- Próximo: revisar el diff, ejecutar workflows y actualizar el cierre; continuar reauditoría de los grupos restantes.
