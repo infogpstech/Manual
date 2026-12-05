@@ -33,13 +33,15 @@ def main():
             raise SystemExit(f"Conversión inválida: {target_name}")
     html = HTML.read_text(encoding="utf-8")
     if ITEMS[0][1] not in html:
-        anchor = "Ese valor corresponde únicamente al ejemplo identificado y no debe trasladarse a otras motocicletas."
+        anchor = "Estas referencias pertenecen exclusivamente al ejemplo documentado y deben cotejarse con el manual OEM de la unidad exacta.</p>"
         if anchor not in html:
-            raise SystemExit("No se encontró el ancla editorial M7.")
+            raise SystemExit("No se encontró el párrafo documental Ford en M7.")
         html = html.replace(anchor, anchor + figure(ITEMS[0][1],
             "Tabla Ford Territory 2025 con RY02 señalado como relé de encendido n.º 1.", ITEMS[0][2]) +
             figure(ITEMS[1][1],
             "Tabla y esquema Ford Territory 2025 con F29 de 10 A señalado como fusible principal de encendido.", ITEMS[1][2]), 1)
+        pending = "tienen procedencia y contexto identificados; su publicación queda pendiente de incorporar los binarios y validar su presentación."
+        html = html.replace(pending, "tienen procedencia y contexto identificados y se integran en esta sección con sus pies y referencias específicas.")
         honda_anchor = "no debe trasladarse a otras motocicletas.</li>"
         if honda_anchor not in html:
             raise SystemExit("No se encontró el cierre del ejemplo Honda EFI.")
