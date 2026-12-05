@@ -42,3 +42,13 @@ Base protegida: `main` (NO MODIFICAR).
 - Diapositivas 9–10 revisadas: los grupos de testigos y funciones tienen correspondencia temática con el texto y los recursos referenciados por M3.
 - La presentación derivada no sustituye el DOCX ni permite declarar paridad exacta de image25–image30. Resolver el grupo «Rayo / sistema eléctrico» únicamente con la fuente primaria.
 - Siguiente: cotejo binario/visual de los originales DOCX con assets M3 y revisión responsive focalizada.
+
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 — identidad del vehículo / referencia secundaria
+- **Estado:** cobertura semántica confirmada; inspección visual secundaria completada; cotejo primario de image15 pendiente.
+- La diapositiva 4 de la presentación derivada muestra marca, modelo, color, año, placa y VIN, además de la regla de comparar con el vehículo físico y detener/reportar discrepancias.
+- M3 §3.1.6.1 ya cubre los seis campos y exige detener recepción, registrar/reportar y no intervenir hasta confirmar los datos.
+- No copiar datos ilustrativos de la diapositiva ni sustituir `m3_identificacion_vehiculo.webp`.
+- Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md` / `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`.
+- Siguiente: recuperar el PNG original image15, validar hash y cotejarlo gráficamente con el WebP publicado.

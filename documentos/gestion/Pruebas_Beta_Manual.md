@@ -455,3 +455,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Resolver cualquier diferencia de agrupación solo con la fuente DOCX primaria.
 - [ ] Revisar legibilidad y composición responsive en móvil/escritorio.
 - Nota: no declarar equivalencia exacta por comparación con la presentación derivada.
+
+
+
+### M3 §3.1.6.1 — identidad del vehículo / revisión secundaria
+- [x] Inspeccionar la diapositiva 4 de la presentación derivada y confirmar los seis campos de identificación.
+- [x] Confirmar cobertura textual en M3: marca, modelo, color, año, placa y VIN.
+- [x] Confirmar regla de detener, registrar y reportar discrepancias antes de intervenir.
+- [ ] Recuperar image15.png del DOCX original y validar tamaño/SHA-256.
+- [ ] Comparar el PNG original con `m3_identificacion_vehiculo.webp`: textos, iconos, orden, composición y datos ilustrativos.
+- [ ] Revisar responsive móvil/escritorio.
+- Nota: la presentación derivada solo aporta referencia secundaria; no prueba paridad del original.
