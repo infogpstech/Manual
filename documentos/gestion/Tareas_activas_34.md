@@ -365,9 +365,22 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-ELECTRICAL-CONTENT-102 — revisión estática Parte V.3 / aseguramiento del área de trabajo (2026-12-05)
 - **Estado:** CONTENIDO WEB LOCALIZADO; cotejo de fuente y aceptación Beta pendientes.
+- **Fuente:** `Manual Borrador_parte II.docx`, párrafo 224 e imagen16; la extracción textual confirma encabezado e imagen, no el contenido visual de esta última.
 - **Destino:** `modulos/modulo3.html`, §3.1.3 «Recepción del Vehículo».
 - **Hallazgo:** la matriz marcaba V.3 como «No localizado», pero el HTML actual contiene un bloque de preparación y aseguramiento del área con cinco verificaciones y una infografía.
 - **Evidencia estática:** delimitación y despeje del área, espacio de acceso/puertas, organización de herramientas y materiales; vehículo estacionado, apertura completa de puertas, área sin tránsito, ausencia de trabajos simultáneos y capacidad de encendido. Figura `assets/images/m3_aseguramiento_area_trabajo.webp` con alt descriptivo.
 - **Acción documental:** se corrigió el estado de la matriz y se añadieron checks estáticos separados de la aceptación práctica.
 - **Restricción:** no se declara paridad con la fuente DOCX hasta cotejar el apartado exacto; tampoco se declara validada la infografía ni la aplicación en campo. No se modificó HTML/CSS/JS productivo.
-- **Pendiente:** recuperar/cotejar el apartado V.3 de la fuente y revisar la figura; luego validar aplicación práctica y presentación responsive.
+- **Pendiente:** inspeccionar visualmente image16 del DOCX para cotejar la infografía y los criterios; luego validar aplicación práctica y presentación responsive.
+
+
+## MAN-CONTENT-PARITY-PART-II-002 — definición de unidades descontinuadas (2026-12-05)
+- **Estado:** IMPLEMENTADO; revisión de diff favorable.
+- **Fuente:** `Manual Borrador_parte I.docx`, párrafos 210–216.
+- **Hallazgo:** M2 definía la unidad descontinuada solo como equipo retirado del catálogo; omitía el supuesto de tecnología de comunicación obsoleta.
+- **Implementación:** M2 amplía la definición para incluir equipos que el fabricante ya no suministra para nuevas instalaciones o cuya tecnología de comunicación quedó obsoleta, con el ejemplo 2G en zonas con apagón tecnológico documentado en la fuente.
+- **Flujo preservado:** el párrafo existente de reemplazo por modelo vigente ante fallas de comunicación/reinicios/daño y reporte a Central de Monitoreo y a un superior permanece intacto.
+- **Respaldo exacto:** `documentos/gestion/respaldo/2026-12-05_MAN-CONTENT-PARITY-PART-II-002/modulos__modulo2.html`; blob original `3e3481fae46f9887ad11c6a90e7b6bd27b00c6ac`.
+- **Auditoría:** `Auditoria_MAN-CONTENT-PARITY-PART-II-002.md`; **Plan:** `Plan_MAN-CONTENT-PARITY-PART-II-002.md`.
+- **Code Review:** favorable; diff único en el primer párrafo de «Unidades Descontinuadas», sin cambios colaterales.
+- **Pruebas:** comparación del diff y cotejo del texto con los párrafos fuente; no se ejecutaron suites automatizadas locales ni GitHub Actions.
