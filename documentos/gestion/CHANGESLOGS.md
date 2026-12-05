@@ -590,3 +590,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2 indica cotejar el arnés con la infografía lateral de la unidad antes de energizar y confirmar cada asignación con etiqueta/ficha técnica de la variante y revisión exactas.
 - No se modifican tablas, pinouts, colores, imágenes ni especificaciones; se mantiene el aislamiento individual de conductores no utilizados.
 - Auditoría, plan, respaldo y checks estáticos Beta registrados; validación eléctrica OEM sigue pendiente.
+
+
+## 2026-12-05 — reconciliación de herramientas Parte I, III / M5
+- La matriz se actualiza para reflejar la cobertura existente de multímetro digital y probador de línea en M5, incluidas sus funciones y precauciones.
+- Se documenta la diferencia técnica frente a la redacción imprecisa de la fuente sobre medición de corriente/resistencia: continuidad/resistencia con circuito desenergizado y corriente en serie.
+- La práctica supervisada con instrumentos reales permanece pendiente; no se declara aceptación física.
