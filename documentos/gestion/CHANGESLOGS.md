@@ -501,3 +501,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 29 / PDF páginas 97–98
 - M4 §4.4.6 incorpora mensaje modelo para solicitar pruebas a Monitoreo y la referencia de ubicación/puntos cercanos para validar GNSS.
 - Se mantiene la restricción de datos sensibles a canales autorizados.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 30 / PDF páginas 109–115
+- M8 §§8.2–8.3 incorpora reemplazo preferente por REC, diagnóstico de señal IGN/movimiento falso, botón de pánico y causas externas al GPS.
+- Se mantiene la derivación de fallas externas y la restricción de intervenir solo bajo procedimientos autorizados.

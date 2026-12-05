@@ -444,3 +444,12 @@
 - Implementación: M4 §4.4.6 añade modelo de mensaje con campos editables y referencia de ubicación/puntos cercanos para comparación GNSS.
 - Privacidad: datos identificables solo en canales/sistemas corporativos autorizados.
 - Próximo: actualizar matriz/Beta y continuar revisión del PDF.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102-LOTE30 — PDF páginas 109–115 / revisión por falla (2026-12-05)
+- HEAD de inicio: `93a040f1d099ff8eaebdb2d0b20bdc6292a35034`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios (`9371492ebe968f9b4f6913d1d6f5e319c5e063e9`).
+- Fuente: Manual Borrador.pdf páginas 109–115; Parte VII sección X.
+- Archivo productivo: `modulos/modulo8.html`; backup exacto: `f82d7cb91f7a60a4257d41ca9872334552fae297`.
+- Implementación: M8 §§8.2–8.3 amplía REC, señal IGN/movimiento falso, botón de pánico y causas externas al GPS.
+- No se incorporan pinouts, colores, pruebas de corte ni reparación mecánica fuera de competencia.
+- Próximo: actualizar matriz/Beta y continuar cotejo de las páginas restantes del PDF.

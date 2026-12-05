@@ -291,3 +291,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M4:** blob `242098d632d9e2191f8aaa772e7485853db687fa`.
 - **Pruebas:** cotejo PDF/DOCX y revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** actualizar matriz/Beta y continuar con las brechas PDF restantes.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 30, PDF páginas 109–115 / diagnóstico por falla
+- **Estado:** IMPLEMENTADO EN TEXTO en M8 §§8.2–8.3.
+- **Fuente:** Manual Borrador.pdf páginas 109–115; Parte VII, sección X «Revisión por Falla».
+- **Hallazgos:** M8 ya cubría fallas de ubicación, retrasos, no-arranque posterior a bloqueo, relé y accesorios; faltaban criterios explícitos de reemplazo REC, diagnóstico de movimiento con vehículo apagado, botón de pánico con alerta constante/sin respuesta y causas externas al GPS.
+- **Implementación:** se añadió preferencia por unidad REC cuando el equipo esté descontinuado o se confirme daño; flujo para revisar señal IGN y conexión; diagnóstico físico/funcional del botón de pánico; y lista de causas externas con derivación a taller competente.
+- **Seguridad:** cualquier aislamiento del GPS o restauración del circuito queda condicionado a procedimiento autorizado; no se agregan pinouts, colores ni reparaciones mecánicas fuera de competencia.
+- **Backup exacto M8:** blob `f82d7cb91f7a60a4257d41ca9872334552fae297`.
+- **Pruebas:** cotejo de PDF/Word y revisión estática del HTML. Sin suites locales ni Actions.
+- **Pendiente:** actualizar matriz/Beta y continuar con el siguiente bloque del PDF.

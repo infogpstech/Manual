@@ -6323,3 +6323,11 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Privacidad: no se incluyen datos reales ni se permite compartir IMEI/SIM, ubicación o fotos identificables en canales no autorizados.
 - Backup exacto M4: `242098d632d9e2191f8aaa772e7485853db687fa`.
 - Revisión estática y cotejo documental; sin suites locales ni Actions.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 30 / PDF páginas 109–115: revisión por falla (2026-12-05)
+- Fuente: Manual Borrador.pdf páginas 109–115; Parte VII sección X.
+- M8 ya cubría ubicación, retrasos, relé, accesorios y no-arranque tras bloqueo. Se añadieron: reemplazo preferente por REC tras confirmar equipo descontinuado/dañado; movimiento falso por señal IGN; diagnóstico físico y funcional del botón de pánico; causas externas de arranque y derivación a taller competente.
+- El aislamiento del GPS/restauración del circuito se mantiene condicionado a procedimiento autorizado. No se añadieron pinouts, colores ni reparación mecánica fuera de competencia.
+- Backup exacto M8: `f82d7cb91f7a60a4257d41ca9872334552fae297`.
+- Revisión documental/estática; sin suites locales ni Actions.

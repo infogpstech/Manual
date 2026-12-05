@@ -1,0 +1,15 @@
+# Plan — MAN-ELECTRICAL-CONTENT-102, lote 30 / PDF páginas 109–115: revisión por falla
+
+- Rama: `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Fuente: Manual Borrador.pdf páginas 109–115, sección X «Revisión por Falla».
+- Destino: M8 §§8.2–8.3.
+
+## Auditoría
+M8 ya cubría pérdida de ubicación, retrasos, relé, periféricos y no-arranque tras bloqueo. La fuente agrega preferencia REC, movimiento falso por señal IGN, fallas del botón de pánico y causas externas de arranque.
+
+## Implementación
+- Incorporar reemplazo preferente por REC tras confirmar descontinuación/daño.
+- Añadir revisión segura de señal IGN para alertas de movimiento con vehículo apagado.
+- Añadir causas y correcciones del botón de pánico.
+- Añadir causas externas y criterios de derivación cuando la falla no se atribuya al GPS.
+- Mantener aislamiento/restauración solo bajo procedimiento autorizado; sin pinouts ni reparaciones fuera de competencia.

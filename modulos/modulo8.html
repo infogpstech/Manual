@@ -125,6 +125,7 @@
        <li>Solicitar al centro de monitoreo la revisión del estado del dispositivo y de la información disponible en plataforma.</li>
        <li>Confirmar con el responsable técnico si el modelo continúa vigente y cuenta con soporte.</li>
       </ul>
+      <p>Si el modelo está descontinuado y ya no cuenta con soporte, o si se confirma una falla física del equipo después de las comprobaciones correspondientes, gestione el reemplazo por una unidad vigente y compatible. Se debe preferir una unidad REC (reprogramada y recuperada); una unidad nueva se reserva para casos excepcionales en los que no exista una REC disponible o el servicio requiera específicamente una unidad nueva.</p>
       <h3>8.2.2. La unidad reporta ubicaciones con saltos o retrasos</h3>
       <p>Este comportamiento puede relacionarse con los intervalos de transmisión configurados, la cobertura de la red de comunicación, las condiciones de recepción de la señal GNSS o una falla del dispositivo. La plataforma puede mostrar posiciones desactualizadas aunque el equipo haya obtenido una ubicación posteriormente.</p>
       <ul>
@@ -154,7 +155,38 @@
        <li>La revisión del relé debe basarse en el diagrama exacto de la instalación y del vehículo. No cambie terminales, invierta conductores ni aplique pinouts genéricos para intentar recuperar el arranque.</li>
        <li>Después de corregir una causa confirmada, un técnico autorizado deberá verificar la restauración del circuito y coordinar con Monitoreo las pruebas correspondientes antes de cerrar el reclamo.</li>
       </ol>
+      <p>Si el procedimiento autorizado permite aislar el equipo y restaurar por completo las conexiones originales, pero el vehículo continúa sin arrancar, la causa puede ser independiente del GPS. No continúe modificando la instalación: derive el vehículo a diagnóstico automotriz. Entre las causas externas posibles se encuentran batería descargada o dañada, terminales flojas o corroídas, fallas del sistema de encendido, falta de combustible, restricciones de admisión, inmovilizador, sensores, módulos o problemas mecánicos. Estas condiciones deben ser evaluadas por personal competente y no se deben atribuir al GPS sin evidencia.</p>
       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>DETENER Y ESCALAR:</strong><p>Si no se identifica con certeza el fusible, el relé o el circuito afectado, o si la falla persiste después de la comprobación autorizada, no continúe con pruebas exploratorias. Solicite el diagrama de servicio y apoyo del responsable técnico.</p></div></div>
+      <h3>Movimiento registrado con el vehículo apagado</h3>
+      <p>Cuando la plataforma registra movimiento mientras el vehículo está apagado, una posible causa es una señal de ignición inestable o un falso contacto en su conexión. No se debe asumir que el GPS detecta movimiento físico incorrectamente sin revisar primero la referencia de encendido.</p>
+      <ul>
+       <li>Registre cuándo aparece la alerta y compare el estado mostrado en plataforma con la condición real del vehículo.</li>
+       <li>Revise visualmente el conector principal, el aislamiento y el empalme de la señal IGN; busque holgura, humedad, corrosión o tensión mecánica.</li>
+       <li>Solicite a personal autorizado la comprobación de la señal con el vehículo apagado, en IGN y con el motor en marcha, siguiendo el procedimiento OEM.</li>
+       <li>Si el comportamiento es intermitente, revise la estabilidad de la conexión y el recorrido del arnés. No deduzca la función por color ni utilice pinouts genéricos.</li>
+       <li>Después de una corrección autorizada, confirme el estado de ignición con Monitoreo y registre el resultado.</li>
+      </ul>
+      <h3>Botón de pánico con alertas constantes o sin respuesta</h3>
+      <p>La falla puede deberse a un botón atascado o permanentemente presionado, un cable remachado o aplastado, aislamiento deteriorado, contacto accidental con el chasis, falso contacto o pérdida de fijación.</p>
+      <ul>
+       <li>Compruebe el estado físico del botón y confirme que no quede presionado, obstruido o desprendido.</li>
+       <li>Inspeccione visualmente el cableado, los empalmes, el aislamiento y los puntos donde el arnés pueda quedar aplastado o rozar con piezas del vehículo.</li>
+       <li>Coordine con Monitoreo una prueba manual para confirmar si la señal se recibe de forma correcta o permanece activa sin pulsar el botón.</li>
+       <li>Según el diagnóstico, reemplace el botón, rehaga la conexión o cambie su ubicación y fijación. Sujete el cableado para evitar vibraciones y nuevos daños.</li>
+       <li>Repita la prueba manual y la validación remota antes de cerrar el reclamo.</li>
+      </ul>
+      <h3>Fallas externas al dispositivo GPS</h3>
+      <p>Si la instalación y el dispositivo no presentan una falla comprobada, la anomalía puede originarse en otro sistema del vehículo. El técnico instalador debe limitarse a reconocer posibles causas y orientar al cliente; no debe realizar reparaciones mecánicas o electrónicas fuera de su competencia.</p>
+      <ul>
+       <li>Batería descargada, deteriorada o con capacidad insuficiente.</li>
+       <li>Terminales de batería flojas, sucias o corroídas.</li>
+       <li>Fallas en bobinas, sistema de encendido, fusibles o relés propios del vehículo.</li>
+       <li>Falta de combustible o fallas en el sistema de alimentación.</li>
+       <li>Restricciones en la admisión de aire.</li>
+       <li>Problemas de reconocimiento de llave o inmovilizador.</li>
+       <li>Fallas de sensores, módulos electrónicos o componentes mecánicos.</li>
+      </ul>
+      <p>Registre los hallazgos y recomiende una evaluación en un taller o agencia competente cuando la causa exceda el alcance del técnico GPS. La coincidencia temporal con la instalación no demuestra que el GPS haya provocado la falla.</p>
       <h3>Evaluación de un relé con zumbido o vibración</h3>
       <p>Si durante una prueba el relé produce un zumbido, una vibración repetitiva o un sonido anormal al recibir la señal de bloqueo, la prueba debe suspenderse. Este comportamiento puede estar relacionado con una configuración incorrecta, una alimentación inestable o una conexión que provoca cambios repetidos en el estado del relé; no debe asumirse una causa única sin revisar el circuito.</p>
       <ul>
