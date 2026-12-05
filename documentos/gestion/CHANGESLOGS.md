@@ -128,3 +128,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 11, auditoría Parte II)
 - Archivos documentales: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE11-PARTEII.md, Plan_MAN-ELECTRICAL-CONTENT-102-LOTE11.md, Tareas_activas_33.md, auditoría/plan global, Auditoría.md y checkpoint.md.
 - Hallazgo M3: falta el criterio explícito de comunicación y registro en OT de anomalías de funciones eléctricas. Backup exacto M3 creado antes de cualquier cambio de producción.
+
+ 
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (lote 11: implementación M3)
+- Archivo modificado: modulos/modulo3.html, bloque «VI. Aspectos y funcionalidades».
+- Cambio: un párrafo para revisar las funciones disponibles y comunicar/registrar anomalías en la OT.
+- Imágenes, otras secciones y scripts permanecen sin cambios. Comparación/QA pendientes.

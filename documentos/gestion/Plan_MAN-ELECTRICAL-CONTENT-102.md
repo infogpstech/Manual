@@ -231,3 +231,7 @@ Lote 10 completado en M2. Una sola inserción, sin eliminaciones; backup exacto 
 
 ### Lote 11 — Parte II §7–8 / M3
 Completar el criterio de comunicación y registro de anomalías de funciones eléctricas en la OT. Cambio previsto: un solo párrafo bajo «VI. Aspectos y funcionalidades». Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4. Auditoría y plan específicos del lote 11; implementación y QA pendientes.
+
+ 
+### Avance lote 11
+Párrafo puntual insertado en M3. Comparación contra backup, Code Review y QA pendientes.

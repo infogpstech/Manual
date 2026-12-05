@@ -6208,3 +6208,6 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-ELECTRICAL-CONTENT-102 — lote 11 Parte II (2026-12-05)
 - M3 ya contiene las láminas de funciones eléctricas, pero falta la instrucción explícita de comunicar anomalías al cliente/superior/encargado y registrarlas en la OT. Se respalda M3 antes de implementar un párrafo acotado.
 - Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4; auditoría y plan lote 11.
+
+ 
+- Implementación lote 11: un párrafo añadido en M3 para comunicar anomalías de funciones eléctricas y registrarlas en la OT. QA pendiente.

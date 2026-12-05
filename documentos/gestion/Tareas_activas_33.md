@@ -189,3 +189,5 @@ Fecha: 2026-12-04.
 - Backup M3 previo: 31a34c1272da78ceb85c32c813a76628cc1856f4; SHA auditado 31a34c1272da78ceb85c32c813a76628cc1856f4.
 - Auditoría/plan: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE11-PARTEII.md y Plan_MAN-ELECTRICAL-CONTENT-102-LOTE11.md.
 - Siguiente: insertar párrafo, comparar backup, Code Review y QA.
+
+- **Implementación lote 11:** M3 incorpora la instrucción de revisar las funciones eléctricas disponibles y comunicar/registrar anomalías en la OT. Diff y QA pendientes.

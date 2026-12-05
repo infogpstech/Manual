@@ -264,3 +264,7 @@
 - Se conservarán las imágenes y solo se añadirá un párrafo en el bloque VI de M3. Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4.
 - Auditoría detallada: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE11-PARTEII.md; plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE11.md.
 - Estado: auditoría completada; implementación pendiente.
+
+ 
+### Implementación lote 11 M3
+Se añadió un párrafo en «VI. Aspectos y funcionalidades» para comunicar anomalías y registrarlas en la OT. Comparación y QA pendientes.

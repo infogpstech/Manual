@@ -9,3 +9,7 @@
 7. Code Review de contenido y estructura HTML.
 8. QA HTML5/CSS, responsive Chromium, navegación/teclado, axe-core y GitHub Pages.
 9. Actualizar tarea, auditoría global, plan, changelog y checkpoint en el commit de cierre.
+
+ 
+## Estado de implementación
+Párrafo único insertado antes de las imágenes existentes. Falta verificar diff frente al backup, Code Review y QA.

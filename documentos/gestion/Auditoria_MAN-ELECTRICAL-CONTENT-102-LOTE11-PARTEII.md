@@ -30,3 +30,9 @@ No convertir las láminas en una lista universal de equipamiento; no exigir func
 - Sin cambios a la producción en este commit de inicio.
 
 Estado: auditoría completada; implementación, comparación, Code Review y QA pendientes.
+
+ 
+## Implementación
+- Se añade un único párrafo después de la introducción de «VI. Aspectos y funcionalidades» y antes de las imágenes fuente.
+- El texto ordena revisar las funciones disponibles y comunicar/registrar anomalías en la OT, sin introducir diagnóstico o reparación.
+- Las dos imágenes se conservan sin cambios. Comparación, Code Review y QA pendientes.
