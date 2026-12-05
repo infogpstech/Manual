@@ -572,3 +572,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se actualiza la matriz para reflejar la integración de las figuras originales image15/image16/image31 en M7 §7.5 y corregir estados históricos de binarios pendientes.
 - Se registra la implementación textual ya documentada en M9 §9.1 (lote 28), M4 §4.4.6 (lote 29) y M8 §§8.2–8.3 (lote 30), sin declarar pruebas físicas.
 - Se mantienen pendientes la aceptación visual real, validación OEM de pinouts/diagramas y estados LED por modelo/firmware; image17 sigue retenida y image5/image6 excluidas.
+
+
+## 2026-12-05 — auditoría estática M3 §3.1.3 / aseguramiento del área
+- Se localiza en el HTML el bloque de preparación del área, cinco verificaciones previas y la infografía asociada; la matriz deja de clasificar V.3 como no localizado.
+- Se actualiza la lista Beta para separar presencia estática de cotejo DOCX, validación de figura, presentación responsive y práctica real, que siguen pendientes.
+- No se modifica contenido productivo ni se declara paridad con la fuente sin cotejo.
