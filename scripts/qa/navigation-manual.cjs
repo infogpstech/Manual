@@ -332,6 +332,51 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Autoavance por teclado sin excepciones JS',keyboardAutoErrors.length===0,keyboardAutoErrors.join(' | '));
   await keyboardAutoPage.close();
 
+
+  for(const width of [390,768,1366]){
+    const mockPage=await browser.newPage({viewport:{width,height:900}});
+    const mockErrors=[],externalRequests=[];
+    mockPage.on('pageerror',e=>mockErrors.push(e.message));
+    mockPage.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4173/'))externalRequests.push(r.url());});
+    await mockPage.goto('http://127.0.0.1:4173/documentos/gestion/mockups/Mockup_Editorial_M1-M12.html',{waitUntil:'networkidle',timeout:60000});
+    const mockLayout=await mockPage.evaluate(()=>{
+      const table=document.querySelector('.table-scroll');
+      const sequence=document.querySelector('.image-sequence');
+      return {
+        h1:document.querySelectorAll('h1').length,
+        accordions:document.querySelectorAll('.accordion').length,
+        panels:document.querySelectorAll('.accordion + .panel').length,
+        pageWidth:document.documentElement.scrollWidth,
+        viewportWidth:innerWidth,
+        tableClient:table?.clientWidth||0,
+        tableScroll:table?.scrollWidth||0,
+        sequenceClient:sequence?.clientWidth||0,
+        sequenceScroll:sequence?.scrollWidth||0
+      };
+    });
+    record('Mockup editorial estructura semántica '+width,mockLayout.h1===1&&mockLayout.accordions===3&&mockLayout.panels===3,JSON.stringify(mockLayout));
+    record('Mockup editorial sin desbordamiento de página '+width,mockLayout.pageWidth<=mockLayout.viewportWidth,JSON.stringify(mockLayout));
+    record('Mockup editorial solo usa recursos locales '+width,externalRequests.length===0,externalRequests.join(' | '));
+    if(width===390){
+      const mockSecond=mockPage.locator('#tema-editorial-2');
+      record('Mockup no abre el siguiente tema antes del scroll',await mockSecond.getAttribute('aria-expanded')==='false');
+      await mockPage.locator('.mockup-note a[href="#tema-editorial-1"]').click();
+      const geometry=await mockPage.locator('#tema-editorial-1').evaluate(button=>({bottom:button.nextElementSibling.getBoundingClientRect().bottom,viewport:innerHeight}));
+      const threshold=geometry.viewport-Math.min(160,Math.max(80,geometry.viewport*.15));
+      await mockPage.mouse.wheel(0,Math.max(10,geometry.bottom-threshold+10));
+      await mockPage.waitForFunction(()=>document.querySelector('#tema-editorial-2')?.getAttribute('aria-expanded')==='true',{timeout:15000});
+      record('Mockup demuestra autoavance al final del panel',await mockSecond.getAttribute('aria-expanded')==='true');
+      const innerScroll=await mockPage.evaluate(()=>({table:document.querySelector('.table-scroll').scrollWidth>document.querySelector('.table-scroll').clientWidth,sequence:document.querySelector('.image-sequence').scrollWidth>document.querySelector('.image-sequence').clientWidth}));
+      record('Tablas y secuencias desplazan dentro de su contenedor',innerScroll.table&&innerScroll.sequence,JSON.stringify(innerScroll));
+      const mockThird=mockPage.locator('#tema-editorial-3');
+      await mockThird.focus();
+      await mockPage.keyboard.press('Enter');
+      record('Mockup conserva apertura de acordeón por teclado',await mockThird.getAttribute('aria-expanded')==='true');
+    }
+    record('Mockup editorial sin excepciones JavaScript '+width,mockErrors.length===0,mockErrors.join(' | '));
+    await mockPage.close();
+  }
+
   const slowPage=await browser.newPage({viewport:{width:390,height:844}});
   const slowErrors=[];
   slowPage.on('pageerror',e=>slowErrors.push(e.message));

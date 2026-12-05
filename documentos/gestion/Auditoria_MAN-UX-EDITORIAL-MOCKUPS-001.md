@@ -55,3 +55,11 @@ El CSS ya define una identidad neutral consistente:
 ## Decisión
 
 Crear primero un prototipo editorial de referencia, fuera de la navegación de producción, que reutilice style.css y main.js y presente componentes representativos. Usar placeholders locales, sin imágenes externas ni diagramas técnicos inventados. No modificar todavía modulos/modulo1.html a modulo12.html.
+
+
+## Prototipo implementado — 2026-12-05
+- Archivo: documentos/gestion/mockups/Mockup_Editorial_M1-M12.html.
+- Reutiliza style.css y main.js; no incorpora navigation.js ni se agrega al índice de producción.
+- Componentes representados: portada, navegación de muestra, acordeones, warning-box, procedure-steps, control-table con table-scroll, source-image-figure, image-sequence y pies descriptivos.
+- Los recursos visuales son placeholders locales con nombres accesibles; no se usan imágenes ni fuentes externas y no se alteran módulos M1–M12.
+- QA preparado: HTML5 incluye el prototipo; axe incluye 390/1366; navegación visual incluye 390/768/1366, overflow, recursos locales, autoavance y teclado. Resultado pendiente.

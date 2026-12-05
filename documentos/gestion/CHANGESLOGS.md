@@ -221,3 +221,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — inicio MAN-UX-EDITORIAL-MOCKUPS-001
 - Auditoría estructural y visual inicial de M1–M12; inventario editorial y plan de prototipo registrados. Sin cambios en módulos de producción.
+
+
+## 2026-12-05 — prototipo editorial M1–M12
+- Creado Mockup_Editorial_M1-M12.html independiente; QA HTML5, accesibilidad y responsive/navegación ampliado. Sin cambios en módulos de producción.

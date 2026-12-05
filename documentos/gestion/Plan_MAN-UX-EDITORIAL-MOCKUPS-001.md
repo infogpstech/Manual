@@ -30,3 +30,10 @@ Definir y validar un patrón editorial compartido para los doce módulos, conser
 - No alterar colores de marca ni introducir efectos decorativos innecesarios.
 - No hacer refactor global de style.css en esta fase.
 - No integrar placeholders como imágenes finales ni sustituir diagramas sin procedencia verificable.
+
+
+## Estado de prototipo
+- Fase 1 completada: Mockup_Editorial_M1-M12.html creado en documentos/gestion/mockups/.
+- Reutiliza CSS y JS existentes, no carga navegación lateral y permanece fuera de la navegación de producción.
+- Incluye los componentes representativos y placeholders locales descritos en el plan.
+- QA ampliado en accessibility-manual.cjs, navigation-manual.cjs y qa-html5-manual.yml. Pendiente ejecutar y revisar resultados antes de integrar patrones en módulos reales.

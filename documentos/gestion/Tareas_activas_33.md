@@ -302,3 +302,6 @@ Fecha: 2026-12-04.
 - **Hallazgos:** 12 H1, 55 H2, 93 H3, 22 H4, 154 IMG, 11 tablas, 99 listas y 64 acordeones. El CSS ya ofrece una base neutral y componentes reutilizables; las jerarquías varían por tema y no deben forzarse a conteos iguales.
 - **Próximo:** crear mockup independiente en documentos/gestion/mockups/Mockup_Editorial_M1-M12.html y probar 390/768/1366, teclado, ARIA y overflow.
 - **Documentos:** Auditoria_MAN-UX-EDITORIAL-MOCKUPS-001.md, Plan_MAN-UX-EDITORIAL-MOCKUPS-001.md y Matriz_editorial_M1-M12.md.
+
+
+- **MAN-UX-EDITORIAL-MOCKUPS-001 — prototipo creado:** documentos/gestion/mockups/Mockup_Editorial_M1-M12.html. Sin cambios en módulos de producción. QA HTML5, axe y responsive/navegación preparado; ejecución pendiente.

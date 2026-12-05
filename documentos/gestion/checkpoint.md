@@ -3,20 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente: 5c5b9fd0cedb3396b06c103799db752cf4bfae0b.
+- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente: 8fe465f95d0efab5a9c0231826e1b7f4f7b68748.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: bloques cotejados de Partes I–IV documentados; continuar la siguiente fase editorial/visual conforme al plan y mantener las exclusiones técnicas no validadas.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 8, auditoría textual Parte V/VI (2026-12-05)
-- HEAD de inicio: `8005bad9223b10b0e09f793a3c65709dcdeedcb0`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
-- Backups previos a edición: M2 SHA `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 SHA `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
-- M7 7.2.2 cubre apertura por estado, no unir señales y relé conmutador; se precisarán tipos de señal, ubicaciones documentales y salida UNLOCK de alarma postventa.
-- M2 2.4 presenta BCM como «fuente ideal de señales de seguros»; se corregirá la generalización. M7 7.5 ampliará criterios de relé/fusible, BCM y Push Start.
-- Se excluyen pruebas de corte exploratorias, aplicar señales a cables desconocidos, probar CDI con motor en marcha, desconectar sensores/forzar pestillos y usar colores/pines sin OEM.
-- Próximo paso: implementar aclaraciones acotadas, comparar backups y ejecutar QA completo.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 8 M2/M7 (2026-12-05)
 - HEAD de inicio de implementación: `c2a97e2175a12dcd093a3b04ce6d545c79fe134f`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
@@ -241,3 +233,11 @@
 - CSS base existente: paleta neutral y tipografía system-ui, layout lateral responsivo, paneles/accordions, warning-box, control-table, img-container, image-sequence, inspection-image-pair, procedure-steps, source-image-figure y table-scroll.
 - Hallazgo: el sistema base es consistente, pero los módulos varían en jerarquía y componentes editoriales especializados; no forzar conteos idénticos ni modificar contenido técnico. Crear primero un prototipo de referencia reutilizando CSS y componentes existentes.
 - Próximo: crear Mockup_Editorial_M1-M12.html autocontenido en documentos/gestion/mockups, probar 390/768/1366, teclado, ARIA y overflow; no tocar HTML de producción hasta validar el patrón.
+
+## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — prototipo creado; QA pendiente
+- Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 8fe465f95d0efab5a9c0231826e1b7f4f7b68748.
+- Prototipo creado: documentos/gestion/mockups/Mockup_Editorial_M1-M12.html. Reutiliza assets/css/style.css y assets/js/main.js; no carga navegación.js ni modifica módulos de producción.
+- Componentes: introducción, acordeones, warning-box, pasos con medios, tabla accesible, figura con pie y secuencia horizontal; placeholders locales, sin recursos externos.
+- QA ampliado: accessibility-manual.cjs incluye el prototipo; navigation-manual.cjs prueba 390/768/1366, overflow interno, recursos locales, autoavance y teclado; qa-html5-manual.yml valida el HTML.
+- Backups: accessibility-manual.cjs 30eefa89f0c96fd86cd3dca515efcfdf0104658f; navigation-manual.cjs 16575dedbcba958de622195913b01f3a254f74bc; qa-html5-manual.yml 19fef7ba001d7b944bce1ba67bd7984e2e4bb881; checkpoint  cf582dcc5556a352f3a40d8837289536211d6390; histórico e1e15e30836433520948ef3f6893cb16468f55f6.
+- Próximo: ejecutar las tres suites y corregir hallazgos antes de integrar patrones en producción.

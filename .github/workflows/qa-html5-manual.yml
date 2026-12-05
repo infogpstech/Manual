@@ -7,6 +7,7 @@ on:
     paths:
       - index.html
       - modulos/**/*.html
+      - documentos/gestion/mockups/**/*.html
       - assets/css/**/*.css
       - assets/css/*.css
       - assets/js/*.js
@@ -42,7 +43,7 @@ jobs:
         continue-on-error: true
         run: |
           set +e
-          java -jar /tmp/vnu.jar --format json --also-check-css index.html modulos/modulo{1..12}.html > qa-html5/stdout.txt 2> qa-html5/report.json
+          java -jar /tmp/vnu.jar --format json --also-check-css index.html modulos/modulo{1..12}.html documentos/gestion/mockups/Mockup_Editorial_M1-M12.html > qa-html5/stdout.txt 2> qa-html5/report.json
           code=$?
           printf '%s\n' "$code" > qa-html5/validator-exit-code.txt
           echo "Nu HTML Checker exit code: $code"

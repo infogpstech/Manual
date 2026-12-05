@@ -3,7 +3,7 @@ const path=require('node:path');
 const {chromium}=require('playwright');
 const axe=require('axe-core');
 const OUT=path.join(process.cwd(),'resultados-qa-accesibilidad');
-const targets=[{name:'index',url:'/index.html',viewports:[390,1366]}];
+const targets=[{name:'index',url:'/index.html',viewports:[390,1366]},{name:'editorial-mockup',url:'/documentos/gestion/mockups/Mockup_Editorial_M1-M12.html',viewports:[390,1366]}];
 for(let n=1;n<=12;n++)targets.push({name:'M'+n,url:'/modulos/modulo'+n+'.html',viewports:[390,1366]});
 const scans=[],fatal=[];
 (async()=>{

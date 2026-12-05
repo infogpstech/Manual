@@ -280,3 +280,9 @@ Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M
 - La fase de autoavance de acordeones queda completada con QA.
 - Se inicia MAN-UX-EDITORIAL-MOCKUPS-001: auditoría de estructura y CSS de M1–M12 completada; se registran inventario y componentes existentes.
 - Siguiente paso: prototipo HTML independiente que reutilice style.css y main.js, sin modificar módulos de producción hasta validar responsive, accesibilidad y jerarquía editorial.
+
+
+## Fase 6 — prototipo editorial creado (2026-12-05)
+- Mockup_Editorial_M1-M12.html creado como página independiente en documentos/gestion/mockups/.
+- Reutiliza style.css y main.js; incluye placeholders locales y componentes editoriales representativos.
+- QA HTML5, axe y navegación/responsive ampliado para validar el prototipo; integración en M1–M12 permanece pendiente hasta revisar resultados.
