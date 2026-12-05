@@ -276,3 +276,5 @@
 - **HEAD posterior:** `8e14f284d17498252a5167889c8a46b6ccdf30be`. No se ejecutó ni simuló una aceptación visual Beta.
 - **Beta M11:** verificación estática adicional confirma el binario del arnés (blob `e8e377577aaefe415655c080b823f43d1dadead9`), alt, pie, tabla de pines y ausencia de PDF/iframe. La lista Beta y el plan separan esos hechos de la inspección visual real, que continúa pendiente. Commits: lista `b5adb0afe165222507836f258a3e3ad151ba46c8`; plan `a565362d8536d4be6c8326f006e40c893b5f812b`.
 - **HEAD posterior:** `a565362d8536d4be6c8326f006e40c893b5f812b`. No se ejecutó ni simuló aceptación visual Beta para M7 ni M11.
+- **Beta M1/M2/M5:** verificación estática del contenido HTML completada para precisión GNSS/A-GPS/IMEI-ICCID, conectores GV58LAU/GV75W y seguridad del multímetro. La lista Beta mantiene pendientes la revisión responsive/legibilidad y la práctica supervisada con instrumento real. Commits: checklist `08d7d6323ecfdfd4aa05e2db8658e7d682c3aa1a`; changelog `e3e22b0f7e59b41e68a192af57a6a1049f0d4405`.
+- **HEAD posterior:** `e3e22b0f7e59b41e68a192af57a6a1049f0d4405`. No se declara aceptación visual ni práctica de M1/M2/M5/M7/M11.
