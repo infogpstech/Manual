@@ -3,29 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente: 7106e7ccbf6c29c3c14cb443f3dc00a1df692e3a.
+- Último HEAD verificado: `76486046a53bcaee136f020ca1d81ee898e95557` (commit documental más reciente; rama de trabajo). `main` permanece protegida y sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
-- MAN-ELECTRICAL-CONTENT-102: bloques cotejados de Partes I–IV documentados; continuar la siguiente fase editorial/visual conforme al plan y mantener las exclusiones técnicas no validadas.
+- MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
-- Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
+- Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — addendum lote 9, ubicación IGN (2026-12-05)
-- Revisión directa del texto completo de Parte VI 6.8 encontró una omisión adicional: ubicaciones orientativas (tablero/odómetro, posapié, fusilera interna y arnés de infoentretenimiento) no presentes en M7.
-- Se añade solo como lista de referencias no universales, condicionada a diagrama OEM y configuración exacta; sin procedimientos de desmontaje ni pruebas adicionales.
-- Backup M7 exacto previo a esta ampliación: blob `48386a484baf2c82f9b4015d03371945ea77b7a7`; HEAD de base `517dc0e93970afcbbbdcfa08ba057e3cc660ebad`.
-- La primera suite de QA del commit anterior continúa ejecutándose; se repetirá tras esta ampliación.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 9 M7 (2026-12-05)
-- HEAD funcional final del lote: `4c01551198939f8a82161fdee448ca3f83666c5a`; rama `redesign/manual-ux-2026-11-30`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`, sin cambios.
-- Commits de lote: `517dc0e93970afcbbbdcfa08ba057e3cc660ebad` y `4c01551198939f8a82161fdee448ca3f83666c5a`.
-- Backups exactos: `d1b7ef798978879a17c8c863e2d85d8d0c896bfc` (antes del lote) y `48386a484baf2c82f9b4015d03371945ea77b7a7` (antes del addendum).
-- Diff M7 limitado a tres párrafos en 7.2.1/7.2.3; Code Review favorable.
-- HTML5 run `47457787409`: 0 errores/0 warnings, 154 informativos; CSS 0 errores.
-- Responsive run `47457787462`: 136/136 PASS, 0 incidencias; navegación/teclado 200/200 PASS.
-- Axe: 26 escaneos, 0 violaciones/0 críticos-serios; REVIEW por 7 incomplete en M2/M7/M8/M10/M12. Pages run `47457786533` SUCCESS.
-- **Lote 9 COMPLETADO** para implementación y QA automatizado. Beta física y lector de pantalla permanecen pendientes en la lista Beta.
-- Próximo: auditoría de bloques de fuente todavía no cotejados en Partes I–IV; mantener intactos los procedimientos restringidos y no repetir auditorías ya cerradas.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 10, Parte I / unidades obsoletas (2026-12-05)
 - HEAD auditado: a6e78b40a311dec379b512660ae2dff0f10a0132; rama redesign/manual-ux-2026-11-30; main protegida en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 y fuera del alcance.
@@ -261,3 +244,22 @@
 - MAN-ELECTRICAL-CONTENT-102: cierre global para migración documental general segura. Partes I–IV (lotes 1–15) y V–VII (lote 16 + adenda fotográfica) completados. QA run 47522222483: responsive 136/136 sin incidencias, navegación 230/230, axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); HTML5 run 47522222484: 154 info/0 errores/0 warnings, CSS 0; Pages 47522221647 SUCCESS. Artefacto visual ~245 MB no descargado. OEM/licencias de medios y Beta física/lector de pantalla permanecen independientes.
 
 - Beta manual actualizado con comprobaciones M4 §4.4.2, §4.4.6 y §4.4.7: LED según modelo/servicio, canal autorizado para evidencias y separación de listas Tracklink/ControlCar; verificación explícita de que no se publiquen identificadores ni ubicaciones sensibles.
+
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-016 — inicio de corrección de textos alternativos M12 (2026-12-05)
+- HEAD de inicio: `76486046a53bcaee136f020ca1d81ee898e95557`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
+- Se recuperó la observación pendiente de la auditoría MAN-UX-DASHCAM-AI-010 sobre alts genéricos de M12. Inspección visual individual de siete assets publicados y cotejo con sus contextos HTML.
+- M12 blob previo exacto: `ca4d3f54a7c9c7bfc68d62d8b1e3b081f00bb504`. Assets y blobs registrados en `Auditoria_MAN-UX-DASHCAM-ALT-016.md`.
+- Hallazgo: siete imágenes usan el texto genérico «Ilustración relacionada con…»; se preparan descripciones visuales breves sin inferir procedimientos ni validar técnicamente los diagramas.
+- Observación independiente: el formulario de la última figura muestra datos de ejemplo con apariencia personal/vehicular; no se determina si son ficticios. No se alteran bytes ni se reproducen valores; queda pendiente confirmar si el recurso requiere anonimización.
+- Alcance: cambiar únicamente siete atributos `alt`; preservar rutas, bytes, orden, texto técnico, estructura y estilos.
+- Próximo: crear respaldo exacto, aplicar descripciones, comparar diff, Code Review y QA proporcional; registrar cierre y continuar la siguiente tarea editorial pendiente.
+
+## MAN-CP-MAN-UX-DASHCAM-ALT-016 — inicio de corrección de textos alternativos M12 (2026-12-05)
+- HEAD de inicio: `76486046a53bcaee136f020ca1d81ee898e95557`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
+- Se recuperó la observación pendiente de la auditoría MAN-UX-DASHCAM-AI-010 sobre alts genéricos de M12. Inspección visual individual de siete assets publicados y cotejo con sus contextos HTML.
+- M12 blob previo exacto: `ca4d3f54a7c9c7bfc68d62d8b1e3b081f00bb504`. Assets y blobs registrados en `Auditoria_MAN-UX-DASHCAM-ALT-016.md`.
+- Hallazgo: siete imágenes usan el texto genérico «Ilustración relacionada con…»; se preparan descripciones visuales breves sin inferir procedimientos ni validar técnicamente los diagramas.
+- Observación independiente: el formulario de la última figura muestra datos de ejemplo con apariencia personal/vehicular; no se determina si son ficticios. No se alteran bytes ni se reproducen valores; queda pendiente confirmar si el recurso requiere anonimización.
+- Alcance: cambiar únicamente siete atributos `alt`; preservar rutas, bytes, orden, texto técnico, estructura y estilos.
+- Próximo: crear respaldo exacto, aplicar descripciones, comparar diff, Code Review y QA proporcional; registrar cierre y continuar la siguiente tarea editorial pendiente.

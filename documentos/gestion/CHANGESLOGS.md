@@ -299,3 +299,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — Beta manual M4, indicadores y evidencia fotográfica
 - Se añadieron puntos de revisión física/editorial para M4 §4.4.2, §4.4.6 y §4.4.7, incluida la protección de IMEI/SIM, formularios y ubicaciones sensibles. Las pruebas permanecen pendientes; no se marcan como ejecutadas.
+
+
+## 2026-12-05 — inicio MAN-UX-DASHCAM-ALT-016
+- Auditoría visual individual de siete imágenes de M12 con alt genérico; se prepara corrección exclusivamente de atributos alt. No se modificarán assets ni contenido técnico.
+- Se registra aparte la necesidad de confirmar si los datos visibles en el formulario de ejemplo son sintéticos; no se reproducen valores ni se alteran bytes en esta tarea.
