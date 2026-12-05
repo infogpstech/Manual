@@ -337,3 +337,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: se advierte sobre cables de sensores trenzados, circuitos SRS/airbag y líneas sensibles; no se recomienda cortar ni probar conductores desconocidos.
 - [ ] Verificar la legibilidad de la figura comparativa en móvil/escritorio y validar el reconocimiento de conductores con práctica supervisada, sin intervenir líneas sensibles.
 - Nota: las marcas [x] confirman presencia de contenido y advertencias en HTML, no una prueba práctica.
+
+
+## M6 — desmontaje de paneles y almacenamiento de piezas (2026-12-05)
+- [x] Revisión estática: se indican herramientas plásticas, localización de tornillos/retenciones ocultas y aplicación gradual de fuerza.
+- [x] Revisión estática: se indica apagar el vehículo antes de desconectar periféricos, revisar seguros/orientación y no tirar de cables.
+- [x] Revisión estática: se contempla proteger superficies, fotografiar conectores cuando sea necesario, ordenar piezas y reportar daños accidentales al superior.
+- [ ] Validar el procedimiento en vehículo de prueba autorizado, incluyendo clips/fijaciones específicos del modelo y almacenamiento de piezas.
+- Nota: no se recomienda aplicar lubricantes en clips sin validación de compatibilidad; las marcas [x] son verificaciones del HTML, no práctica de desmontaje.
