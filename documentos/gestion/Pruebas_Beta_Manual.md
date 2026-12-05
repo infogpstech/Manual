@@ -292,3 +292,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: se conserva el flujo de reemplazo por modelo vigente y reporte a Central de Monitoreo y a un superior ante fallas de comunicación, reinicios o daño físico.
 - [ ] Confirmar en revisión editorial que el ejemplo de redes 2G se interpreta como caso contextual y no como regla universal de compatibilidad.
 - Nota: las marcas [x] reflejan el texto del HTML y su comparación con la fuente; no constituyen prueba de operación de equipos ni aceptación Beta visual.
+
+
+## M2 — guía de conexión rápida GV300 (2026-12-05)
+- [x] Revisión estática: el texto indica comparar el arnés con la infografía lateral de la unidad antes de energizar.
+- [x] Revisión estática: la comprobación queda condicionada a etiqueta y ficha técnica de la variante/revisión exactas; los conductores no utilizados deben aislarse individualmente.
+- [ ] En una instalación de prueba autorizada, confirmar que el técnico identifica el arnés y consulta la documentación OEM de la unidad real antes de energizar; no usar pinouts genéricos.
+- Nota: las marcas [x] reflejan presencia y alcance del texto HTML, no validación eléctrica de conexiones.
