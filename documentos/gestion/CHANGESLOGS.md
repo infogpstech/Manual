@@ -746,3 +746,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se inspeccionó la diapositiva 4 de la presentación derivada: marca, modelo, color, año, placa y VIN, con regla de comparación y reporte de discrepancias.
 - M3 §3.1.6.1 contiene los seis campos y exige detener recepción, registrar/reportar y confirmar antes de intervenir.
 - Se mantiene pendiente el cotejo primario image15 del DOCX contra el WebP M3; no se copian datos de ejemplo ni se sustituye el recurso.
+
+
+
+## 2026-12-05 — cierre visual Parte II V.2 / M3 §3.1.6.1
+- Se recuperó el artifact selectivo `15950883092` (run `47563230602`) y se verificó el PNG image15: 1,386,998 bytes, 1047 × 1203 px, SHA-256 exacto.
+- Comparación visual directa con `m3_identificacion_vehiculo.webp`: seis campos, textos, iconos, vehículo, marca, regla y distribución coincidentes. Datos de ejemplo preservados como ilustrativos.
+- Sin cambios de HTML ni assets; cotejo visual cerrado. Beta responsive/práctica continúa pendiente.

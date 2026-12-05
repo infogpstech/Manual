@@ -2026,3 +2026,12 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - M3 §3.1.6.1 cubre los seis campos y el flujo de detener/registrar/reportar discrepancias antes de intervenir.
 - Los datos visibles de la diapositiva son ejemplos y no se migran como datos reales.
 - Estado: cobertura semántica y referencia secundaria verificadas; cotejo primario image15↔WebP y responsive pendientes.
+
+
+
+## Cierre visual — Parte II V.2 / M3 §3.1.6.1 (2026-12-05)
+- Fuente: `Manual Borrador_parte II.docx`, image15.png, 1,386,998 bytes, 1047 × 1203 px; SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`; artifact selectivo `15950883092`, run `47563230602`.
+- Destino: `assets/images/m3_identificacion_vehiculo.webp`, blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`.
+- Cotejo visual directo: seis campos, textos, iconos, ilustración del vehículo, marca, regla inferior y distribución coincidentes; sin omisiones/añadidos relevantes. Los datos año 2020, placa HAB 1234 y VIN 000 son ejemplos.
+- M3 detiene recepción, registra y reporta discrepancias antes de intervenir; coincide con la regla de la fuente.
+- Estado: cotejo visual COMPLETADO; sin cambios productivos. Beta responsive/práctica pendiente.
