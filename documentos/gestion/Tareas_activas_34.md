@@ -396,3 +396,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Code Review:** favorable; diff único en el párrafo de infografía GV300. No se modificaron tablas, pinouts, colores, imágenes ni especificaciones.
 - **Pruebas:** cotejo de fuente y revisión del diff; sin suites automatizadas locales ni GitHub Actions.
 - **Pendiente independiente:** validar las asignaciones de cada unidad mediante documentación OEM exacta; no se declara prueba eléctrica ni aceptación física.
+
+
+## Reconciliación de trazabilidad — Parte I, III / herramientas M5 (2026-12-05)
+- **Estado:** COBERTURA TEXTUAL RECONCILIADA; práctica Beta pendiente.
+- **Fuente:** `Manual Borrador_parte I.docx`, párrafos 419–476.
+- **Destino:** M5, «Multímetro digital» y «Probador de línea».
+- **Hallazgo:** la matriz mantenía el bloque completo como parcial, aunque ambos instrumentos y sus advertencias ya estaban desarrollados en M5 y revisados estáticamente.
+- **Resultado:** se actualiza la matriz. Se conserva la corrección técnica ya introducida: resistencia/continuidad solo con circuito desenergizado; corriente en serie, dentro de los límites del instrumento. No se reproduce la instrucción contradictoria de la fuente.
+- **Pendiente:** práctica supervisada con instrumentos reales y validación Beta de uso; no se declara ejecutada.
