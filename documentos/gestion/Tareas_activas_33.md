@@ -360,7 +360,7 @@ Fecha: 2026-12-04.
 - **Hallazgo:** run 47522222504 completó extracción e inventario (645 registros; 0 errores) pero falló en `integrar_st907_sin_pdf.py` porque el script esperaba una figura antigua que M11 ya no utiliza.
 - **Corrección:** el integrador reconoce y conserva la figura de arnés actual `imagen st907_referencia_arnes2.png`; el workflow aplica el modo `[parity-only]` a ST-907, Dashcam y motocicletas para que una extracción de paridad no modifique módulos.
 - **Auditoría:** `Auditoria_MAN-SOURCE-EXTRACT-IDEMPOTENCE-004.md`; **Plan:** `Plan_MAN-SOURCE-EXTRACT-IDEMPOTENCE-004.md`.
-- **Estado:** implementación aplicada; validación de extracción pendiente.
+- **Estado:** COMPLETADA (2026-12-05). Run 47522657129 SUCCESS: py_compile/self-test PASS; extracción y mapeo SUCCESS; inventario 645 filas, 0 errores; paridad Word→HTML 35 bloques. Todos los integradores productivos SKIPPED en modo [parity-only], sin commits automáticos.
 
 
 ### Cierre global MAN-ELECTRICAL-CONTENT-102 — 2026-12-05

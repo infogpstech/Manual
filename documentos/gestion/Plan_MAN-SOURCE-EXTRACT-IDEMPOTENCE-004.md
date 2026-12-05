@@ -7,3 +7,9 @@
 5. No ejecutar suites visuales completas ni regenerar módulos en un cambio de automatización documental.
 
 Aceptación: extracción y paridad pueden ejecutarse sin sobrescribir M11/M12/M4 cuando el commit está marcado como paridad; las integraciones productivas continúan disponibles para commits normales.
+
+
+## Cierre — 2026-12-05
+- Run `47522657129` SUCCESS. Compilación Python y self-test PASS; extracción, mapeo, inventario y paridad SUCCESS; 645 registros de medios y 0 errores.
+- Confirmado que los integradores productivos M3/M5/M7, ST-907, Dashcam y motocicletas se omiten en modo `[parity-only]`; no hubo escrituras ni commits automáticos.
+- Estado: COMPLETADA.

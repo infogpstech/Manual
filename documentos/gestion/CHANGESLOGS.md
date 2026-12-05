@@ -281,3 +281,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-ELECTRICAL-CONTENT-102
 - Se cierra el cotejo y migración documental general segura de Partes I–VII (lotes 1–16). Contenido general integrado sin duplicar bloques existentes; exclusiones OEM, licencias y evidencia sensible documentadas.
 - Último cambio M4 §4.4.7 validado con HTML5: 154 info, 0 errores, 0 warnings; CSS 0 errores. Beta física/lector de pantalla y validaciones OEM quedan separadas.
+
+
+## 2026-12-05 — cierre MAN-SOURCE-EXTRACT-IDEMPOTENCE-004
+- Run 47522657129 SUCCESS: compilación Python/self-test PASS, extracción y mapeo SUCCESS, inventario 645 filas/0 errores y paridad Word→HTML de 35 bloques.
+- Los integradores productivos M3/M5/M7, ST-907, Dashcam y motocicletas fueron omitidos por el modo `[parity-only]`; sin escrituras ni commits automáticos.

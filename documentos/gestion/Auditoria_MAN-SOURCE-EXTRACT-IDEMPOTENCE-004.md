@@ -25,5 +25,11 @@
 
 ## Estado
 
-- Corrección implementada; validación del workflow pendiente.
+- Corrección implementada y validada con run `47522657129` SUCCESS (commit `231bdd1b08a4fe40a08c1f4e6c0ab84ba400a696`).
+- `py_compile` de todos los scripts: SUCCESS; self-test del extractor: PASS; extracción de texto y mapeo de imágenes: SUCCESS; inventario 645 filas, 293 medios PDF nuevos, 24 páginas fallback, 261 medios DOCX auditados, 97 duplicados reutilizados, 0 errores; auditoría Word→HTML: 35 bloques.
+- En modo `[parity-only]`, los integradores M3/M5/M7, ST-907, Dashcam y motocicletas quedaron SKIPPED; auditoría y publicación de artefactos SUCCESS. No se generaron commits automáticos ni se modificaron módulos/assets.
 - El fallo inicial no afectó archivos productivos: ocurrió antes de los integradores posteriores y no produjo commit automático.
+
+
+## Resultado final
+- El modo `[parity-only]` se ejecutó correctamente: extracción/paridad sí; todos los integradores productivos omitidos. La corrección de idempotencia y las condiciones del workflow quedan aceptadas.
