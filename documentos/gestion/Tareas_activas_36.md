@@ -52,3 +52,13 @@ Base protegida: `main` (NO MODIFICAR).
 - No copiar datos ilustrativos de la diapositiva ni sustituir `m3_identificacion_vehiculo.webp`.
 - Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md` / `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`.
 - Siguiente: recuperar el PNG original image15, validar hash y cotejarlo gráficamente con el WebP publicado.
+
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 — cotejo visual cerrado
+- **Estado:** COTEJO VISUAL PRIMARIO COMPLETADO; Beta responsive/práctica pendiente.
+- Artifact selectivo `15950883092`, run `47563230602`; PNG 1,386,998 bytes, 1047 × 1203 px; SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- Comparación directa con `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`): seis bloques, textos, iconos, vehículo, marca, regla y distribución coincidentes; no se observan omisiones/añadidos relevantes.
+- Los datos de ejemplo de año/placa/VIN se mantienen como ilustrativos.
+- Sin cambios productivos. Auditoría/plan actualizados.
+- **Siguiente:** continuar V.5 cotejo primario image18–image24; mantener V.6–V.8 en espera de comparación de image25–image30.

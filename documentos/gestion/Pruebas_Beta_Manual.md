@@ -466,3 +466,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comparar el PNG original con `m3_identificacion_vehiculo.webp`: textos, iconos, orden, composición y datos ilustrativos.
 - [ ] Revisar responsive móvil/escritorio.
 - Nota: la presentación derivada solo aporta referencia secundaria; no prueba paridad del original.
+
+
+
+### M3 §3.1.6.1 — identidad del vehículo / cotejo primario
+- [x] Recuperar artifact selectivo `15950883092` y verificar PNG original.
+- [x] Confirmar tamaño, dimensiones y SHA-256.
+- [x] Comparar visualmente image15 con `m3_identificacion_vehiculo.webp`: seis campos, textos, iconos, ilustración, marca, regla y distribución coincidentes.
+- [x] Confirmar que los datos de ejemplo permanecen ilustrativos.
+- [x] Decisión: conservar recurso M3; sin cambios productivos.
+- [ ] Revisar responsive en móvil/escritorio y comprensión en Beta real.
+- Nota: el cotejo de archivo no sustituye la aceptación práctica ni responsive.
