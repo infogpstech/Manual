@@ -6219,3 +6219,6 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 
  
 - **Cierre lote 11 (2026-12-05):** M3 incorpora el criterio de comunicar anomalías de funciones eléctricas y registrarlas en la OT. Diff: una inserción, cero eliminaciones. HTML5 0 errores/0 warnings, CSS 0 errores, responsive 136/136, navegación 200/200, axe 0 violaciones/0 críticas-serias y Pages SUCCESS. Code Review favorable.
+
+ 
+- Implementación lote 12: M4 recibe una nota de distribución de componentes en el bloque de tendido. QA pendiente.

@@ -145,3 +145,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cierre de M3 §VI «Aspectos y funcionalidades»: una inserción, cero eliminaciones; imágenes preservadas.
 - QA en fc28b98: HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages build/deploy SUCCESS.
 - Code Review favorable.
+
+ 
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (lote 12: implementación M4)
+- Archivo modificado: modulos/modulo4.html, bloque «Distribución, tendido y protección del cableado».
+- Cambio: un párrafo para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un panel.
+- Sin ubicaciones concretas, instrucciones de ocultamiento ni cambios de cableado. Comparación/QA pendientes.

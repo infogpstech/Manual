@@ -8,3 +8,7 @@
 6. No modificar pines, colores, calibres, procedimientos de corte, imágenes ni scripts.
 7. Comparar contra backup: aceptar solo una inserción y cero eliminaciones.
 8. Code Review y QA HTML5/CSS, responsive, navegación/teclado, axe-core y Pages.
+
+ 
+## Estado de implementación
+Nota única insertada en el bloque «Distribución, tendido y protección del cableado». Falta comparar contra backup, Code Review y QA.

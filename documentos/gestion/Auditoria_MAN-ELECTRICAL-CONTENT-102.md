@@ -290,3 +290,7 @@ Se añadió un párrafo en «VI. Aspectos y funcionalidades» para comunicar ano
 - El commit 8d19ac4 posterior a fc28b98 solo agrega documentación de auditoría/plan del lote 12; no modifica producción, por lo que no altera el alcance del QA del lote 11.
 - main permanece protegida e intacta.
 - Siguiente: continuar lote 12, Parte III §2.2–2.3, distribución del arnés en M4; auditoría y backup ya registrados en 8d19ac4.
+
+ 
+### Implementación lote 12 M4
+Se añadió una nota de distribución de componentes en el bloque de tendido del cableado. Sin ubicaciones concretas ni procedimientos de ocultamiento. Comparación y QA pendientes.

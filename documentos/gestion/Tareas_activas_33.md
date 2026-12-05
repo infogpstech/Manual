@@ -207,3 +207,5 @@ Fecha: 2026-12-04.
 - Diff: 1 inserción, 0 eliminaciones; backup M3 31a34c1272da78ceb85c32c813a76628cc1856f4.
 - QA commit fc28b98: HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos/0 violaciones/0 críticas-serias, REVIEW por incomplete; Pages SUCCESS.
 - Siguiente: lote 12 M4 distribución del arnés, auditoría ya registrada en 8d19ac4.
+
+- **Implementación lote 12:** M4 incorpora una nota de planificación para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un panel. Diff y QA pendientes.

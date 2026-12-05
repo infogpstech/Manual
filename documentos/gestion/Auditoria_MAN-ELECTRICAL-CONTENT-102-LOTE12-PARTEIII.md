@@ -28,3 +28,9 @@ No trasladar instrucciones de ocultamiento encubierto, no indicar ubicaciones co
 - No se modifica producción en el commit de inicio.
 
 Estado: auditoría completada; implementación, comparación, Code Review y QA pendientes.
+
+ 
+## Implementación
+- Se añade un único párrafo después de la lista de tendido del cableado y antes de «Ubicación y fijación de la unidad GPS».
+- El párrafo recomienda no concentrar todos los componentes en una sola zona o detrás de un mismo panel y ajustar la distribución al diseño del vehículo y al mantenimiento.
+- No se agregan ubicaciones específicas, pasos de ocultamiento, pinouts ni procedimientos de conexión. Comparación, Code Review y QA pendientes.

@@ -1911,3 +1911,11 @@
 - Pages run 47465902155 SUCCESS.
 - Lote 11 COMPLETADO. main protegida e intacta.
 - Lote 12 ya iniciado: Parte III §2.2–2.3, M4 distribución del arnés; backup exacto M4 384074acaf23c57fd5f9e322203ec141c1005c9f; auditoría/plan en commit 8d19ac4.
+
+ 
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 12 M4 (2026-12-05)
+- Commit de auditoría/inicio: 8d19ac4842473441254fcbdce17bf28eb05f76a6.
+- Backup exacto M4 previo: 384074acaf23c57fd5f9e322203ec141c1005c9f.
+- Se añade una nota en «Distribución, tendido y protección del cableado» para evitar concentrar unidad GPS, puntos de alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un mismo panel.
+- El texto no especifica ubicaciones concretas ni instrucciones de ocultamiento; condiciona la distribución al diseño del vehículo y al mantenimiento.
+- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.

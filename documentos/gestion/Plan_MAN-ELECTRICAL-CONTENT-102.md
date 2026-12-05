@@ -243,3 +243,7 @@ Añadir nota breve de planificación de distribución del arnés para no concent
  
 ### Cierre lote 11
 M3 actualizado con el criterio de comunicación y registro en OT. Una inserción, cero eliminaciones; Code Review favorable. HTML5/CSS, responsive (136 ejecuciones), navegación/teclado (200/200), axe (0 violaciones; incomplete documentados) y Pages: SUCCESS. Siguiente: lote 12, M4 distribución del arnés.
+
+ 
+### Avance lote 12
+Nota puntual insertada en M4 para distribuir los componentes sin concentrarlos en una sola zona. Comparación contra backup, Code Review y QA pendientes.
