@@ -29,3 +29,11 @@ Base protegida: `main` (NO MODIFICAR).
 - Incidencia confirmada; no se modifica producción hasta recuperar el PNG original.
 - Próximo: obtener image25 por un método selectivo/local, verificar SHA-256 y dimensiones, reconstruir WebP desde el original, inspeccionar el resultado y actualizar HTML solo si fuera necesario.
 - Pruebas: inspección de cabecera/tamaño y decodificación visual; después revisión focalizada del bloque M3 en móvil/escritorio.
+
+
+## Recuperación visual desde PDF secundario (2026-12-05)
+- Se encontró en Library el archivo `Modulo 1.pdf` (6,494,549 bytes), versión PDF del manual. La página física 8 (página impresa 28) contiene el panel de siete testigos correspondiente a image25.
+- Se extrajo el objeto de imagen PDF xref 125: JPEG 889×377 px, 36,320 bytes, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- El objeto contiene los siete testigos y rótulos: Check Engine, control de estabilidad, TMS (presión de neumáticos), ABS, Airbag, batería y presión de aceite. Coincide con la enumeración del HTML M3 y con la página de referencia.
+- El PDF es fuente secundaria; el PNG DOCX image25 (148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) no se recuperó como binario. No se afirma identidad binaria ni paridad de compresión con el DOCX.
+- Se autoriza reconstrucción conservadora del WebP desde el objeto PDF, manteniendo exactamente los siete símbolos y rótulos, sin redibujar ni añadir contenido. Registrar la procedencia secundaria y conservar el blob dañado como respaldo Git.
