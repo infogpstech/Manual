@@ -34,3 +34,10 @@ Añadir un párrafo acotado bajo «Unidades Descontinuadas» que reproduzca el c
 - Coincide con el archivo del HEAD auditado a6e78b40a311dec379b512660ae2dff0f10a0132.
 
 Estado: auditoría completada; implementación, comparación, Code Review y QA pendientes.
+
+ 
+## Implementación
+- M2 recibe un único párrafo inmediatamente después de la definición de «Unidades Descontinuadas».
+- El texto incluye únicamente fallas de comunicación, reinicios constantes o daños físicos, reporte a Central de Monitoreo y a un superior y reemplazo por un modelo vigente como procedimiento estándar.
+- No se agregan condiciones de garantía, tiempos, autorizaciones ni excepciones.
+- Comparación post-cambio, Code Review y QA pendientes.

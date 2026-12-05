@@ -2564,3 +2564,9 @@
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 10, auditoría Parte I)
 - Archivos documentales: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md, Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md, Tareas_activas_33.md, auditoría global, plan global, Auditoría.md y checkpoint.md.
 - Hallazgo en M2: falta el protocolo de reporte y reemplazo de unidades descontinuadas descrito en Parte I §II.1.2. Se creó backup exacto de M2 antes de modificar; no se modificó producción en este commit.
+
+ 
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (lote 10: implementación M2)
+- Archivo modificado: modulos/modulo2.html, bloque «Unidades Descontinuadas», inmediatamente después de la definición.
+- Cambio: un párrafo añadido con reporte a Central de Monitoreo y superior y reemplazo por modelo vigente ante fallas de comunicación, reinicios constantes o daños físicos.
+- No se modificaron modelos, tablas de pines, imágenes ni procedimientos de conexión. Comparación/QA pendientes.

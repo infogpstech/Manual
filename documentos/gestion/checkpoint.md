@@ -1856,3 +1856,11 @@
 - Backup exacto M2 previo a edición: blob 114b1b08eaabbf52754737103224598bab58ec37, coincide con SHA de M2 en HEAD.
 - Auditoría y plan lote 10 creados. Producción sin cambios en el commit de inicio.
 - Próximo paso: implementar el único párrafo faltante en M2, comparar backup, Code Review y ejecutar QA completo.
+
+ 
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 10 M2 (2026-12-05)
+- Commit de auditoría/inicio: cf0993408aada94d9f4cc531b3e8b3a6b2e2531d.
+- Backup exacto previo M2: blob 114b1b08eaabbf52754737103224598bab58ec37.
+- Se inserta un único párrafo bajo «Unidades Descontinuadas» con el criterio de reemplazo por modelo vigente y reporte a Central de Monitoreo/superior, limitado a los síntomas descritos en Parte I §II.1.2.
+- No se modifican tablas, pines, modelos, imágenes ni otros procedimientos.
+- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.

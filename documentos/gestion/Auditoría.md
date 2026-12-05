@@ -6197,3 +6197,6 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M2 «Unidades Descontinuadas» solo definía los equipos retirados del catálogo; Parte I §II.1.2 añade el criterio de reporte a Central de Monitoreo y superior y reemplazo por modelo vigente ante fallas de comunicación, reinicios constantes o daños físicos.
 - M1 y los demás bloques de M2 cotejados sin omisión adicional confirmada; «Pooling» queda como ambigüedad de fuente, no se fuerza su uso.
 - Backup exacto M2 previo: 114b1b08eaabbf52754737103224598bab58ec37. Auditoría/plan específicos del lote 10.
+
+ 
+- Implementación lote 10: un párrafo añadido a M2 bajo «Unidades Descontinuadas»; reporte y reemplazo según fuente. QA pendiente.

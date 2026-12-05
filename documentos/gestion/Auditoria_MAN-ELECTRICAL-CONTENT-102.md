@@ -237,3 +237,7 @@
 - M2 ya cubre modelos actuales, funcionalidades, variantes, conexión rápida y pines con advertencias de revisión/etiqueta. No se reabren esos bloques.
 - Backup M2: blob 114b1b08eaabbf52754737103224598bab58ec37; auditoría detallada Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md; plan Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md.
 - Estado: auditoría completada; implementación y QA pendientes.
+
+ 
+### Implementación lote 10 M2
+- Se añade un único párrafo al bloque «Unidades Descontinuadas», sin cambios en otros contenidos. Comparación, Code Review y QA pendientes.

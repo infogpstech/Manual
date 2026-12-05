@@ -24,3 +24,7 @@ Completar en M2 el protocolo fuente para unidades GPS descontinuadas, sin amplia
 
 ## Aceptación
 Cambio limitado al párrafo del protocolo; respaldo exacto conservado para comparación; Code Review favorable; pruebas ejecutadas y resultados documentados. Si alguna suite falla, diagnosticar y corregir antes de cerrar.
+
+ 
+## Estado de implementación
+Se insertó el párrafo aprobado bajo «Unidades Descontinuadas». La aceptación sigue pendiente hasta completar comparación contra el backup, Code Review y suites de QA.

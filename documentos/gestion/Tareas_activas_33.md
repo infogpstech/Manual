@@ -169,3 +169,5 @@ Fecha: 2026-12-04.
 - Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md; Plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md.
 - Backup M2 previo: blob 114b1b08eaabbf52754737103224598bab58ec37, idéntico a M2 en HEAD a6e78b40a311dec379b512660ae2dff0f10a0132.
 - Siguiente: insertar el párrafo acotado, comparar contra backup, Code Review y QA automatizado completo.
+
+- **Implementación lote 10:** M2 incorpora el protocolo de reporte a Central de Monitoreo y a un superior y reemplazo por modelo vigente ante los síntomas especificados en Parte I §II.1.2. Diff y QA pendientes.
