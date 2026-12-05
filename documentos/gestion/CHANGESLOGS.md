@@ -627,3 +627,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación M6 / desmontaje de paneles
 - Se actualiza la matriz para reflejar la cobertura de herramientas plásticas, fijaciones ocultas, fuerza gradual, desconexión segura de periféricos, almacenamiento y reporte de daños en M6 §§6.1–6.5.
 - No se incorpora la sugerencia de lubricante en aerosol de la fuente sin validación de compatibilidad. Prueba práctica y revisión visual siguen pendientes.
+
+
+## 2026-12-05 — auditoría M3 §3.1.3 / figura de aseguramiento del área
+- Se confirmó que M3 contiene las cinco verificaciones textuales de preparación del área.
+- Se documentó la referencia de la figura fuente image16.png (SHA-256 y tamaño) y la figura WebP actualmente publicada; no se afirmó equivalencia visual porque el PNG original no estaba disponible en el artefacto ligero.
+- No se descargó el artefacto completo de 181 MB y no se modificó HTML ni assets de producción. Comparación visual pendiente de extracción selectiva.
