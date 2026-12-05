@@ -148,3 +148,14 @@ Fecha: 2026-12-04.
 
  
 - **Ampliación de auditoría lote 9:** Parte VI 6.8 incluye ubicaciones orientativas de IGN (tablero/odómetro, posapié del conductor, fusilera interna y arnés de infoentretenimiento) que no estaban descritas en M7. Se añade una lista breve como referencias no universales, condicionadas a diagrama OEM. Backup M7 previo a esta ampliación: blob `48386a484baf2c82f9b4015d03371945ea77b7a7`. QA de la primera implementación sigue en curso; ejecutar nuevamente tras este commit.
+
+ 
+### Cierre de lote 9 — M7, Parte VI 6.7–6.8 (2026-12-05)
+- **Estado:** COMPLETADO para implementación, Code Review y QA automatizado.
+- **Commits funcionales/documentales:** `517dc0e93970afcbbbdcfa08ba057e3cc660ebad` (protección de alimentación e IGN independiente) y `4c01551198939f8a82161fdee448ca3f83666c5a` (ubicaciones orientativas de IGN).
+- **Alcance:** M7 7.2.1 aclara dimensionamiento de fusible según especificación del GPS y capacidad del conductor, sin amperaje universal. M7 7.2.3 aclara que la entrada IGN del GPS debe ser independiente del circuito interrumpido por el bloqueo y añade ubicaciones orientativas sujetas al diagrama OEM.
+- **Backups exactos:** M7 antes de lote 9 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`; M7 antes del addendum de ubicaciones `48386a484baf2c82f9b4015d03371945ea77b7a7`. Comparación de commits: solo tres párrafos añadidos en los dos bloques; sin eliminaciones ni cambios de procedimientos.
+- **Code Review:** favorable; no se añaden pines, colores, calibres universales ni pasos de corte; no se recomienda desconectar batería.
+- **QA final HEAD 4c01551:** HTML5 run `47457787409` SUCCESS, 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores; responsive run `47457787462` SUCCESS, 136/136 PASS y 0 incidencias; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones y 0 críticos/serios. Estado axe REVIEW por 7 incomplete en M2, M7, M8, M10 y M12 (M7 por iframe externo); no equivale a certificación WCAG global. Pages run `47457786533` SUCCESS.
+- **Beta:** las verificaciones físicas y de lector de pantalla continúan pendientes según `Pruebas_Beta_Manual.md`; no bloquean este lote.
+- **Siguiente:** continuar el cotejo textual global de los bloques aún no verificados de Partes I–IV, sin reabrir integraciones ya auditadas ni trasladar procedimientos/pinouts que requieren validación OEM.

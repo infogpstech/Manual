@@ -6184,3 +6184,10 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-ELECTRICAL-CONTENT-102 — addendum lote 9, ubicaciones IGN (2026-12-05)
 - Se detecta en Parte VI 6.8 una omisión de ubicaciones orientativas de señal IGN. M7 incorpora tablero/odómetro, posapié, fusilera interna y arnés de infoentretenimiento como ejemplos sujetos a diagrama OEM.
 - No se incluyen procedimientos de desmontaje ni ubicaciones universales. Backup exacto previo M7: `48386a484baf2c82f9b4015d03371945ea77b7a7`. QA pendiente.
+
+ 
+### MAN-ELECTRICAL-CONTENT-102 — cierre lote 9 M7 (2026-12-05)
+- Se completa la aclaración de protección de alimentación e independencia de la entrada IGN en M7 7.2.1/7.2.3, junto con ubicaciones orientativas sujetas a diagrama OEM.
+- Diff limitado a tres párrafos añadidos; backups exactos comparados; Code Review favorable.
+- HTML5/CSS sin errores; responsive 136/136 y navegación 200/200 PASS; axe 0 violaciones/0 críticos-serios, 7 incomplete documentados; Pages SUCCESS.
+- Lote 9 completado; continúa la migración global de fuentes.

@@ -202,3 +202,12 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - Presentarlas como ejemplos no universales; la ubicación y la señal se confirman con el diagrama eléctrico de marca/modelo/año/configuración.
 - Excluir instrucciones de desmontaje, pruebas con motor en marcha, calibre universal y cualquier procedimiento no validado.
 - Crear backup exacto, comparar diff, ejecutar Code Review y repetir QA completo sobre el HEAD nuevo.
+
+ 
+## Cierre de aceptación — lote 9 M7 (2026-12-05)
+- Se completan M7 7.2.1 y 7.2.3: protección según fabricante/equipo y conductor; entrada IGN independiente del circuito interrumpido; ubicaciones orientativas no universales sujetas a diagrama OEM.
+- Backups exactos verificados y diff limitado a tres párrafos añadidos.
+- Code Review favorable.
+- QA final: HTML5 0 errores/0 warnings (154 info); CSS 0 errores; responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos/0 violaciones/0 críticos-serios con 7 incomplete en M2/M7/M8/M10/M12; Pages build/deploy SUCCESS.
+- Lote 9 COMPLETADO. La tarea global MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN.
+- Próximo bloque: identificar mediante auditoría los bloques de Partes I–IV aún no contrastados contra el HEAD actual; no repetir auditorías cerradas ni migrar pasos eléctricos/pinouts que requieran validación OEM.

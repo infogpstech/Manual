@@ -216,3 +216,16 @@
 - **Decisión:** añadirlas únicamente como ejemplos orientativos, sujetos a marca/modelo/año/configuración y confirmación mediante diagrama OEM. No añadir instrucciones de desmontaje, pruebas en motor en marcha, calibres concretos ni procedimientos de conexión.
 - **Backup exacto M7 antes de esta ampliación:** blob `48386a484baf2c82f9b4015d03371945ea77b7a7`, correspondiente al HEAD de rama tras commit `517dc0e93970afcbbbdcfa08ba057e3cc660ebad`.
 - **Estado:** hallazgo registrado; inserción preparada; QA del commit anterior en curso y nueva validación pendiente.
+
+ 
+## Cierre de lote 9 — QA y Code Review M7 (2026-12-05)
+- Commits: `517dc0e93970afcbbbdcfa08ba057e3cc660ebad` y `4c01551198939f8a82161fdee448ca3f83666c5a`.
+- Comparación contra backups exactos: el primer cambio añade dos párrafos (protección de alimentación e independencia de IGN); el addendum añade un párrafo de ubicaciones orientativas. Cero eliminaciones y cero cambios fuera de M7 7.2.1/7.2.3.
+- Code Review: favorable. La entrada IGN del GPS se distingue del circuito de bloqueo; no se incluyen pines, colores, valores universales ni procedimientos invasivos.
+- Nu HTML Checker run `47457787409`: SUCCESS; 154 mensajes informativos, 0 errores y 0 warnings. CSS tinycss2: 0 errores.
+- Chromium responsive run `47457787462`: SUCCESS; 136/136 ejecuciones, 0 incidencias.
+- Navegación/teclado: 200/200 PASS.
+- Axe-core: 26 escaneos, 0 violaciones, 0 críticas/serias. Informe REVIEW por 7 incomplete: M2 (dos viewports), M7 (dos viewports, iframe externo), M8 (móvil), M10 (móvil) y M12 (móvil). No se declara conformidad WCAG global.
+- GitHub Pages run `47457786533`: build/deploy SUCCESS.
+- Backups: M7 baseline de lote `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`; baseline antes del addendum `48386a484baf2c82f9b4015d03371945ea77b7a7`.
+- **Resultado:** lote 9 COMPLETADO para alcance documental y automatizado. Beta física/lector de pantalla sigue pendiente y está registrada aparte.
