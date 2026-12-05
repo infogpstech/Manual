@@ -680,3 +680,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Comparación visual directa con el WebP publicado confirma título, objetivo, ilustración, ocho componentes, pertenencias y registro fotográfico en el mismo orden. Sin omisiones ni añadidos observables.
 - El OCR TSV contenía texto de pasos de encendido de párrafos adyacentes; la imagen V.4 no contiene esa secuencia. Se conserva el procedimiento separado en §3.1.6/V.5.
 - Sin cambios productivos. Cotejo de figura completado; Beta responsive/práctica pendiente.
+
+
+## 2026-12-05 — inicio cotejo Parte II V.2 / identidad del vehículo
+- Auditoría y plan para comparar image15.png original con la infografía M3 publicada.
+- Tamaño/hash fuente inventariados; no se modifica producción antes de cotejo visual.

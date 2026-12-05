@@ -1975,3 +1975,9 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Comparación visual fuente→WebP `m3_protocolo_inspeccion_visual_interior.webp`: título, objetivo, ilustración, ocho componentes, pertenencias y registro fotográfico coinciden en contenido y orden; no se observan omisiones/añadidos.
 - El OCR de pasos de encendido proviene de texto contextual adyacente, no de la imagen V.4. El encendido permanece separado en M3 §3.1.6/V.5.
 - Estado: cotejo de figura COMPLETADO; no se modifica producción. Aceptación responsive/práctica Beta pendiente.
+
+
+## Reconciliación visual pendiente — Parte II V.2 / M3 §3.1.6.1 (2026-12-05)
+- Fuente: Parte II DOCX §V.2, `word/media/image15.png`; 1,386,998 bytes; SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- Destino: M3 §3.1.6.1, `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`).
+- Estado: auditoría/plan iniciados; cotejo visual pendiente. No se modifica producción.

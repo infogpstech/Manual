@@ -6,7 +6,8 @@
 - Cotejo visual directo con WebP M3 blob `c3e71059d3939709c47431ac5ae56ef46aa4db50`: título, objetivo, ilustración, ocho componentes, pertenencias y registro obligatorio coinciden en contenido y orden; sin omisiones/añadidos observados.
 - El OCR TSV mezclaba texto adyacente de encendido; no corresponde al contenido de image17 V.4. Encendido sigue en M3 §3.1.6/V.5.
 - Decisión: conservar recurso actual; sin cambios productivos. Cotejo de figura V.4 cerrado; Beta responsive/práctica independiente pendiente.
-- Próxima brecha: continuar cotejo individual de Parte II V.2 y V.6–V.12 según dependencias y evidencia fuente; no reabrir V.4.
+- Próxima brecha: Parte II V.2 / M3 §3.1.6.1, figura `word/media/image15.png` contra `m3_identificacion_vehiculo.webp`; auditoría/plan iniciados.
+
 
 
 ## MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001 — cierre verificado (2026-12-05)
@@ -352,3 +353,9 @@
 - Se añadió un paso aislado para extraer `word/media/image17.png` de Parte II DOCX, verificar 9,103,894 bytes y SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`, y publicar `parte-ii-image17-selectiva` (retención 5 días).
 - El commit de workflow debe usar `[parity-only]` para impedir que se ejecuten integradores productivos.
 - Sin cambios en módulos ni assets.
+
+### Inicio — MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 (2026-12-05)
+- HEAD auditado: `1efbc59cf6cadbc05909e3556f58bbfe1e352d5e`; rama de trabajo exclusiva; `main` intacta.
+- Fuente: Parte II DOCX §V.2, image15.png, 1,386,998 bytes, SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- Destino: M3 §3.1.6.1, `m3_identificacion_vehiculo.webp` blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`.
+- Auditoría/plan registrados; sin cambios productivos. Siguiente: extracción selectiva y cotejo visual.

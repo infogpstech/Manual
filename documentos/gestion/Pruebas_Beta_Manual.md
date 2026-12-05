@@ -386,3 +386,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Decisión: conservar el recurso actual; sin cambios productivos.
 - [ ] Revisar presentación responsive y comprensión en Beta real.
 - Nota: cotejo de archivo completado; no equivale a aceptación práctica/dispositivo.
+
+
+### M3 §3.1.6.1 — figura de confirmación de identidad del vehículo
+- [ ] Extraer image15.png de Parte II y verificar SHA-256/tamaño.
+- [ ] Comparar visualmente con m3_identificacion_vehiculo.webp: campos, textos, iconos, orden y datos de ejemplo.
+- [ ] Confirmar que la figura no incorpora ni omite requisitos de identificación frente a la fuente.
+- [ ] Registrar decisión y mantener datos de ejemplo sin tratarlos como datos reales.

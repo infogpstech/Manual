@@ -52,3 +52,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001.md`.
 - **Instrumentación:** workflow añade extracción aislada de Parte II image17, validación de SHA-256/tamaño y artifact `parte-ii-image17-selectiva`; ejecutar mediante commit `[parity-only]`.
 - **Siguiente:** revisar resultado y comparar visualmente el PNG original con el WebP M3.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001 — figura de identidad del vehículo
+- **Estado:** auditoría completada; extracción y cotejo visual pendientes.
+- **Fuente:** Parte II DOCX §V.2, párrafo 219; `word/media/image15.png`; 1,386,998 bytes; SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`.
+- **Destino:** M3 §3.1.6.1; `m3_identificacion_vehiculo.webp` (blob `95cf1e1c30e5e83c949f73a2da30f256ef61b82c`).
+- **Alcance:** comparar campos, textos, iconos, orden y datos de ejemplo. No añadir requisitos ni modificar producción antes del cotejo.
+- **Auditoría:** `documentos/gestion/Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`; **Plan:** `documentos/gestion/Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V2-IMG-001.md`.
+- **Siguiente:** extraer únicamente image15, validar integridad y cotejarla con el WebP publicado.
