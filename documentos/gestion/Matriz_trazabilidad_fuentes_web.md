@@ -128,7 +128,7 @@
 | V.1 | Aproximación inicial, saludo, presentación y solicitud de llaves/documentos | M3 §3.1.4 | Implementado en texto | Coinciden el alcance de taller/domicilio, saludo y presentación formal, solicitud de llaves/control y documentos de identificación del vehículo; cotejo visual de la infografía y Beta práctica pendientes |
 | V.2 | Confirmación de identidad del vehículo | Módulo 3 | Parcial | Confirmar campos/validación |
 | V.3 | Asegurar área de trabajo | Fuente: Parte II DOCX, párrafo 224 e imagen16; destino M3 §3.1.3 | Contenido web localizado; cotejo de fuente pendiente | El HTML contiene preparación/delimitación del área, acceso despejado, organización de herramientas, cinco verificaciones y una infografía local; la fuente DOCX registra la sección como encabezado más imagen. Revisar visualmente image16 del documento antes de declarar paridad |
-| V.4–V.8 | Inspección interior, encendido, testigos, funciones y aspectos | Módulo 3 | Parcial | Verificar checklist y figuras de inspección |
+| V.4–V.8 | Inspección interior, encendido, testigos, funciones y aspectos | M3 §§3.1.5–3.1.8 | Parcial; procedimiento de encendido y registro de testigos implementados | M3 incluye posición segura de transmisión/freno, arranque con llave, Smart Key conforme al fabricante y registro de testigos persistentes. Continúa el cotejo individual de inspección interior, funciones y figuras fuente |
 | V.9–V.10 | Inspección física interior/exterior | Módulo 3 | Parcial | Cotejar cada punto y formularios/fotos |
 | V.11 | Comunicación de resultados, observaciones, contacto y firma | Módulo 3 | Parcial | Verificar que reporte, contacto y firma estén completos |
 | V.12 | Inicio del procedimiento de instalación | Módulo 3 | Pendiente de cotejo | Comprobar transición formal a instalación |
@@ -1916,3 +1916,12 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Destino:** M3 §3.1.4 «Aproximación Inicial con el Cliente».
 - **Cobertura estática:** proceso aplicable a taller y domicilio; acercamiento cordial; saludo y presentación formal del técnico; solicitud de llaves/control y documentos del vehículo.
 - **Resultado:** la fila V.1 deja de figurar como parcial para el contenido textual localizado. La figura fuente y la aplicación práctica quedan pendientes de cotejo/aceptación Beta.
+
+
+## Reconciliación de fuente — Parte II, V.5 / procedimiento de encendido (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte II.docx`, párrafos 239–245.
+- **Destino:** M3, bloque «Procedimiento de encendido».
+- **Cobertura estática:** llave mecánica en START y observación de testigos; modo de ignición Smart Key según instrucciones del fabricante; arranque con freno/embrague cuando corresponda; registro de testigos que permanezcan encendidos.
+- **Adaptación segura:** no se reproduce una cantidad fija de pulsaciones Smart Key porque la secuencia depende del vehículo. M3 remite al procedimiento OEM.
+- **Pendiente:** cotejar el conjunto V.4–V.8, incluyendo figuras, checklist de inspección y funciones; la reconciliación de V.5 no cierra todo el rango.
