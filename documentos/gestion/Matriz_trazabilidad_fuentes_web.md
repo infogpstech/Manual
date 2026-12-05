@@ -1847,3 +1847,19 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 ### Parte V — figuras de fusibles y relés (actualización 2026-12-05)
 - image15: tabla Ford Territory 2025, RY02 relé de encendido n.º 1; image16: F29 de 10 A, fusible principal de encendido bajo el capó; image31: Honda Africa Twin 2022, fusible FUEL PUMP 10 A.
 - Procedencia/contexto revisados visualmente. Binarios pendientes de integración al sitio; image17 queda en revisión por correspondencia del diagrama/foto. No extrapolar los ejemplos a otros modelos.
+
+
+## Reconciliación de figuras Parte V — MAN-MEDIA-FUEL-IGNITION-001 (2026-12-05)
+
+La información de las filas históricas que indicaban binarios pendientes queda actualizada por esta adenda, que prevalece sobre esos estados anteriores.
+
+| Medio fuente | Evidencia de publicación | Estado |
+|---|---|---|
+| image15 | `assets/images/ford-territory-2025-rele-encendido-ry02.webp`; blob `7d953d10a47beb036076d958bc78071c2dfa6235`; M7 §7.5 con alt y pie | Integrado |
+| image16 | `assets/images/ford-territory-2025-fusible-encendido-f29.webp`; blob `b19f4e8c2f52bbd8e1998db7f9e5217533ce10aa`; M7 §7.5 con alt y pie | Integrado |
+| image31 | `assets/images/honda-africa-twin-2022-fusible-bomba-combustible.webp`; blob `2a397a72b0f658e566da466472deef0935ab4499`; M7 §7.5 con alt y pie | Integrado |
+| image17 | Correspondencia exacta con la tabla/diagrama aún no confirmada | Retenido |
+| image5/image6 | Marcas de agua de terceros | Excluidas |
+
+La revisión de `modulos/modulo7.html` confirma las referencias, atributos alternativos, pies y `loading="lazy"`. `assets/css/style.css` aplica `.m7-source-figure` con ancho máximo del contenedor, imagen al 100%, altura automática, `object-fit:contain` y máximo 75vh. Esta es una revisión estática del repositorio; no demuestra carga visual ni legibilidad en navegador/dispositivo real. La aceptación Beta móvil/escritorio sigue pendiente.
+
