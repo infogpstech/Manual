@@ -1828,7 +1828,7 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 
 | Páginas PDF | Destino web | Estado actualizado | Observaciones |
 |---|---|---|---|
-| 63–68 | M7 §7.5 | Texto implementado | Localización documental de fusible/relé de bomba, distinción de módulo de control, recorrido de arnés y condiciones de continuidad desenergizada; figuras OEM pendientes de integración binaria. |
+| 63–68 | M7 §7.5 | Texto y figuras OEM integrados | Localización documental de fusible/relé de bomba, distinción de módulo de control, recorrido de arnés y condiciones de continuidad desenergizada. Figuras Ford Territory 2025 (RY02/F29) y Honda Africa Twin 2022 (FUEL PUMP) publicadas; aceptación visual Beta pendiente. |
 | 69–76 | M7 §7.5 y M9 §§9.1/9.3 | Parcial/implementado | BCM, bloqueo de arranque, motocicletas, 2T y restricciones de modelos cubiertos en texto; pinouts 85/86, 87a, señales CDI y diagramas específicos excluidos sin validación OEM. |
 | 77–81 | M4 §§4.4.2–4.4.4 y M7 §§7.2–7.4 | Implementado con límites | Terminales, alimentación constante, señal IGN y apertura cubiertas en criterios generales; no se incorporan pruebas con pestillos/sensores ni conexiones genéricas. |
 | 82–93 | M2/M4 §§4.5 y M4 §4.4.8 | Parcial | Accesorios y aceptación cubiertos; pinouts específicos de parlante/buzzer/sensores pendientes de hoja técnica exacta por modelo. |
@@ -1836,7 +1836,7 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 | 101–108 | M4 §4.4.8 y M9 §§9.4–9.5 | Implementado en texto | Checklist, aceptación, desinstalación y reactivación. Datos sensibles solo en sistemas internos autorizados. |
 | 109–115 | M8 §§8.2–8.3 | Implementado en texto | Revisión por falla, REC, no ubicación, retrasos, no-arranque, movimiento falso, botón de pánico, periféricos y causas externas. Pruebas físicas/Beta pendientes. |
 
-**Medios aún pendientes:** image15–17 (Ford Territory 2025) e image31 (Honda Africa Twin 2022) son candidatos contextuales; confirmar procedencia/variante y añadir los binarios al repositorio antes de publicar. image5/image6 se excluyen por marca de agua; image7 no tiene año/modelo confirmado; image23/29 y diagramas de pinout no se publican.
+**Estado de medios (reconciliación 2026-12-05):** image15, image16 e image31 están integradas como WebP en `assets/images/` y referenciadas en M7 §7.5 con alt y pie. image17 permanece retenida por correspondencia no confirmada; image5/image6 se excluyen por marcas de agua; image7 no tiene año/modelo confirmado; image23/29 y diagramas de pinout no se publican.
 
 
 ### Parte III — multímetro digital (actualización 2026-12-05)
@@ -1846,7 +1846,9 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 
 ### Parte V — figuras de fusibles y relés (actualización 2026-12-05)
 - image15: tabla Ford Territory 2025, RY02 relé de encendido n.º 1; image16: F29 de 10 A, fusible principal de encendido bajo el capó; image31: Honda Africa Twin 2022, fusible FUEL PUMP 10 A.
-- Procedencia/contexto revisados visualmente. Binarios pendientes de integración al sitio; image17 queda en revisión por correspondencia del diagrama/foto. No extrapolar los ejemplos a otros modelos.
+- Procedencia/contexto revisados visualmente. Los tres binarios están integrados en el sitio y M7 §7.5 los referencia con alt y pie. image17 queda retenida por correspondencia no confirmada. No extrapolar los ejemplos a otros modelos.
+
+**Reconciliación documental posterior (2026-12-05):** esta actualización prevalece sobre las filas históricas que indicaban integración binaria pendiente. La verificación estática confirma las rutas, referencias HTML, alt, pies y carga diferida; no acredita renderizado ni aceptación visual en navegador.
 
 
 ## Reconciliación de figuras Parte V — MAN-MEDIA-FUEL-IGNITION-001 (2026-12-05)
@@ -1863,3 +1865,13 @@ La información de las filas históricas que indicaban binarios pendientes queda
 
 La revisión de `modulos/modulo7.html` confirma las referencias, atributos alternativos, pies y `loading="lazy"`. `assets/css/style.css` aplica `.m7-source-figure` con ancho máximo del contenedor, imagen al 100%, altura automática, `object-fit:contain` y máximo 75vh. Esta es una revisión estática del repositorio; no demuestra carga visual ni legibilidad en navegador/dispositivo real. La aceptación Beta móvil/escritorio sigue pendiente.
 
+
+
+## Reconciliación de trazabilidad — lotes 27–30 y medios M7 (2026-12-05)
+
+- [x] PDF 63–68 / lote 27: texto de M7 §7.5 y las tres figuras aprobadas (image15, image16 e image31) están integrados; la aceptación visual de navegador sigue pendiente.
+- [x] PDF 74–76 / lote 28: M9 §9.1 incorpora el criterio específico para motocross 2T sin alimentación DC/batería adecuada y la alternativa GPS Móvil, sin instrucciones de CDI ni cableado.
+- [x] PDF 97–98 / lote 29: M4 §4.4.6 incluye el mensaje modelo y referencia de ubicación para coordinar la validación GNSS con Monitoreo.
+- [x] PDF 109–115 / lote 30: M8 §§8.2–8.3 incorpora los criterios de REC, señal IGN/movimiento falso, botón de pánico y causas externas, dentro del alcance no invasivo documentado.
+- [ ] Pendientes no cerrados: validar pinouts/diagramas mediante hoja OEM exacta; identificar estados LED por modelo y firmware; aceptar visualmente M7/M11 en navegador real; completar pruebas físicas y Beta manual.
+- Las marcas [x] indican reconciliación documental/estática de contenido, no pruebas físicas ni aprobación Beta.
