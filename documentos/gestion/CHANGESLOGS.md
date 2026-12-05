@@ -612,3 +612,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3 incorpora la regla de no desconectar la batería durante la instalación, conforme a la fuente Parte III y a `Normas_repositorio.md`.
 - Se documenta el riesgo condicional de testigos en determinados modelos y el caso de algunos vehículos Honda, sin generalizar ni indicar que el técnico conduzca para apagarlos.
 - Se actualizan matriz, tareas y Beta; práctica con vehículo real sigue pendiente.
+
+
+## 2026-12-05 — reconciliación M4 §4.4.5 / higiene y limpieza
+- Se actualiza la matriz para reflejar que M4 §4.4.5 cubre los requisitos textuales de limpieza durante y después de la instalación de Parte III, párrafos 136–161.
+- La lista Beta incorpora verificaciones estáticas de contenido y mantiene pendiente la inspección de entrega en un vehículo real.
