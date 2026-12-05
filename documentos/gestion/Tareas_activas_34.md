@@ -384,3 +384,15 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-CONTENT-PARITY-PART-II-002.md`; **Plan:** `Plan_MAN-CONTENT-PARITY-PART-II-002.md`.
 - **Code Review:** favorable; diff único en el primer párrafo de «Unidades Descontinuadas», sin cambios colaterales.
 - **Pruebas:** comparación del diff y cotejo del texto con los párrafos fuente; no se ejecutaron suites automatizadas locales ni GitHub Actions.
+
+
+## MAN-CONTENT-PARITY-PART-II-003 — cotejo previo a energizar del arnés GV300 (2026-12-05)
+- **Estado:** IMPLEMENTADO; Code Review focalizado favorable.
+- **Fuente:** `Manual Borrador_parte I.docx`, párrafos 276–279 y 317–319.
+- **Hallazgo:** M2 describía la infografía lateral y exigía confirmar pines/colores en etiqueta y ficha exacta, pero no indicaba explícitamente comparar el arnés con la infografía antes de energizar.
+- **Implementación:** se añadió esa comprobación al párrafo de presentación de la infografía, condicionándola a la unidad, variante y revisión exactas.
+- **Respaldo:** `documentos/gestion/respaldo/2026-12-05_MAN-CONTENT-PARITY-PART-II-003/modulos__modulo2.html`; blob previo `5cc6e5ede29a70b255ce72499818a8ec86776a83`.
+- **Auditoría:** `Auditoria_MAN-CONTENT-PARITY-PART-II-003.md`; **Plan:** `Plan_MAN-CONTENT-PARITY-PART-II-003.md`.
+- **Code Review:** favorable; diff único en el párrafo de infografía GV300. No se modificaron tablas, pinouts, colores, imágenes ni especificaciones.
+- **Pruebas:** cotejo de fuente y revisión del diff; sin suites automatizadas locales ni GitHub Actions.
+- **Pendiente independiente:** validar las asignaciones de cada unidad mediante documentación OEM exacta; no se declara prueba eléctrica ni aceptación física.
