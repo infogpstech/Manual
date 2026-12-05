@@ -239,3 +239,7 @@ Párrafo puntual insertado en M3. Comparación contra backup, Code Review y QA p
 
 ### Lote 12 — Parte III §2.2–2.3 / M4
 Añadir nota breve de planificación de distribución del arnés para no concentrar todos los componentes en un único punto, manteniendo requisitos de mantenimiento y diseño del vehículo. Sin instrucciones de ocultamiento encubierto ni ubicaciones concretas. Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f; auditoría y plan de lote 12.
+
+ 
+### Cierre lote 11
+M3 actualizado con el criterio de comunicación y registro en OT. Una inserción, cero eliminaciones; Code Review favorable. HTML5/CSS, responsive (136 ejecuciones), navegación/teclado (200/200), axe (0 violaciones; incomplete documentados) y Pages: SUCCESS. Siguiente: lote 12, M4 distribución del arnés.

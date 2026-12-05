@@ -6216,3 +6216,6 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 ### MAN-ELECTRICAL-CONTENT-102 — lote 12 Parte III (2026-12-05)
 - M4 ya cubre tendido y fijación, pero falta la recomendación de distribución de componentes para evitar concentrarlos en un solo punto. Se crea backup antes de editar; el alcance propuesto excluye instrucciones de ocultamiento encubierto y ubicaciones concretas.
 - Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f; auditoría/plan específicos del lote 12.
+
+ 
+- **Cierre lote 11 (2026-12-05):** M3 incorpora el criterio de comunicar anomalías de funciones eléctricas y registrarlas en la OT. Diff: una inserción, cero eliminaciones. HTML5 0 errores/0 warnings, CSS 0 errores, responsive 136/136, navegación 200/200, axe 0 violaciones/0 críticas-serias y Pages SUCCESS. Code Review favorable.

@@ -199,3 +199,11 @@ Fecha: 2026-12-04.
 - Alcance: una nota breve en tendido/distribución, sin instrucciones de ocultamiento encubierto ni ubicaciones concretas.
 - Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f; SHA auditado 384074acaf23c57fd5f9e322203ec141c1005c9f.
 - Auditoría/plan: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE12-PARTEIII.md y Plan_MAN-ELECTRICAL-CONTENT-102-LOTE12.md.
+
+ 
+### Cierre lote 11 — Parte II / M3 (2026-12-05)
+- Estado: **COMPLETADO** (implementación, Code Review y QA automatizado).
+- Cambio: un párrafo en «VI. Aspectos y funcionalidades» con instrucción de revisar funciones disponibles, comunicar anomalías y registrarlas en OT.
+- Diff: 1 inserción, 0 eliminaciones; backup M3 31a34c1272da78ceb85c32c813a76628cc1856f4.
+- QA commit fc28b98: HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos/0 violaciones/0 críticas-serias, REVIEW por incomplete; Pages SUCCESS.
+- Siguiente: lote 12 M4 distribución del arnés, auditoría ya registrada en 8d19ac4.

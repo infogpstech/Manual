@@ -275,3 +275,18 @@ Se añadió un párrafo en «VI. Aspectos y funcionalidades» para comunicar ano
 - Se propone una nota breve de distribución, sin instrucciones de ocultamiento encubierto ni ubicaciones concretas. Backup M4: 384074acaf23c57fd5f9e322203ec141c1005c9f.
 - Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE12-PARTEIII.md; plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE12.md.
 - Estado: auditoría completada; implementación pendiente.
+
+ 
+## Cierre de lote 11 — Parte II / M3 funciones eléctricas (2026-12-05)
+- Estado: **COMPLETADO** para implementación, comparación, Code Review y QA automatizado.
+- Commit funcional probado: fc28b9825fc237d86633e3ac636871aadf215ead.
+- Diff M3 contra backup exacto 31a34c1272da78ceb85c32c813a76628cc1856f4: una única inserción en «VI. Aspectos y funcionalidades», cero eliminaciones. Las dos imágenes y el resto del módulo permanecen intactos.
+- Code Review: favorable; el párrafo se limita a revisar funciones disponibles, comunicar anomalías al cliente/superior/encargado y registrarlas en la OT. No añade diagnóstico ni reparación.
+- HTML5 run 47465902325 SUCCESS: 154 mensajes informativos, 0 errores y 0 warnings; CSS tinycss2 0 errores.
+- Responsive run 47465902294 SUCCESS: 136 ejecuciones, 0 incidencias.
+- Navegación/teclado: SUCCESS, 200/200.
+- axe-core: SUCCESS, 26 escaneos, 0 violaciones y 0 críticas/serias. El informe conserva estado REVIEW por comprobaciones incomplete; no se declara certificación WCAG.
+- GitHub Pages run 47465902155: build/report/deploy SUCCESS.
+- El commit 8d19ac4 posterior a fc28b98 solo agrega documentación de auditoría/plan del lote 12; no modifica producción, por lo que no altera el alcance del QA del lote 11.
+- main permanece protegida e intacta.
+- Siguiente: continuar lote 12, Parte III §2.2–2.3, distribución del arnés en M4; auditoría y backup ya registrados en 8d19ac4.
