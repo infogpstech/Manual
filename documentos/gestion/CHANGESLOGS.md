@@ -546,3 +546,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-05 — M7: explicación de lectura de referencias de fusibles
+- Se amplía el ejemplo Ford Territory 2025 con una secuencia de lectura de RY02 y F29 (10 A), distinguiendo tabla de relés y esquema de fusibles y remitiendo a la verificación física OEM.
+- Se amplía el ejemplo Honda Africa Twin 2022 para explicar la lectura de la etiqueta FUEL PUMP y el cotejo de posición/valor en documentación de la variante exacta.
+- No se añaden conexiones, pinouts ni instrucciones de corte.
