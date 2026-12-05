@@ -437,3 +437,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M7 §7.5 amplía bloqueo de arranque y motocicletas: START frente a alimentación del switch, localización orientativa de fusilera, Kill Switch, señal Shock, EFI y precauciones de acceso.
 - Se documenta Honda Africa Twin 2022 FUEL PUMP 10 A como ejemplo exclusivo del modelo/año.
 - Sin pinouts, colores, procedimientos de corte ni cambios en CSS/JS/otros módulos. Imágenes pendientes de validación e integración.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 21 / Parte VII
+- M9 incorpora §9.4 Desinstalación del dispositivo GPS y §9.5 Reactivación del servicio GPS.
+- Se añadieron localización, identificación de accesorios, restauración de circuitos, pruebas, OT, evidencia, notificación a Monitoreo, evaluación de unidad, REC, reprogramación autorizada y cierre.
+- Se actualiza la matriz de trazabilidad. IMEI/SIM y evidencia fotográfica sensible quedan restringidos a sistemas corporativos internos.

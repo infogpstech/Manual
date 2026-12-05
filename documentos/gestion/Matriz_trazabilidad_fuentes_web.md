@@ -297,8 +297,8 @@ La extracción de DOCX presenta errores de numeración y referencias (por ejempl
 | 255–270 | Reinstalación de paneles | Parcial | Añadir comprobación de conectores, fijaciones, holguras y funciones afectadas |
 | 271–304 | Verificación post instalación | Parcial | Desglosar checklist; identificar solapamiento con 8.1 y 8.9 |
 | 305–366 | Requisitos de instalación en norma/aceptación | Parcial | Convertir criterios a lista verificable con evidencia y resultado |
-| 367–464 | Desinstalación 1.1–1.11 | Ausente | Crear flujo completo con identificación segura, restauración, pruebas, OT, fotos, notificación y cierre |
-| 465–481 | Reactivación | Ausente | Crear flujo por unidad vigente/descontinuada, autoridad, compatibilidad, reprogramación/reemplazo y pruebas |
+| 367–464 | Desinstalación 1.1–1.11 | M9 §9.4 | Implementado en texto; resguardo de IMEI/SIM y fotos solo en sistemas internos autorizados |
+| 465–481 | Reactivación | M9 §9.5 | Implementado en texto: unidad vigente/descontinuada, autorización, REC, compatibilidad, reprogramación/reemplazo y pruebas |
 | 482–514 | Fallas del dispositivo: sin ubicación, saltos/retrasos | Parcial | M8 no separa causas de equipo, programación, cobertura y GNSS |
 | 515–592 | Fallas de instalación, relay y periféricos | Parcial | Desarrollar causas/diagnóstico/solución; corregir numeración duplicada y punto vacío en fuente tras confirmar estructura |
 | 593–661 | Reclamos: no arranca, movimiento falso, botón pánico | Parcial | Verificar secuencia de desconexión/restauración y pin 85 con diagrama autorizado |

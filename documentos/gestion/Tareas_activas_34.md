@@ -172,3 +172,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Restricciones:** sin pinouts, colores, instrucciones de corte, pruebas con motor en marcha ni asignaciones universales. No se añadieron diagramas genéricos.
 - **Pruebas:** cotejo del texto fuente, inspección visual de medios y revisión estática focalizada del HTML; sin suites automatizadas locales ni GitHub Actions.
 - **Pendientes:** integrar solo las imágenes con procedencia/variante confirmadas y crear mockup responsive; continuar con la siguiente sección fuente no integrada.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 21, Parte VII / desinstalación y reactivación
+- **Estado:** IMPLEMENTADO EN TEXTO en M9 §9.4–9.5; validación Beta manual posterior.
+- **Fuente:** `Manual Borrador_parte VII.docx`, secciones VIII (líneas de contenido 367–464) y IX (465–481); artifact de extracción 15596249451 / run 46871152142.
+- **Hallazgo:** la matriz de trazabilidad clasificaba ambos flujos como ausentes. No existían procedimientos web para localizar y retirar el GPS, restaurar circuitos, documentar/notificar el retiro o reactivar un servicio suspendido.
+- **Implementación:** se agregaron paneles en M9 para desinstalación (localización, inventario de componentes, restauración, pruebas, OT, evidencia, notificación y cierre) y reactivación (vigencia del equipo, REC, autorización de reprogramación, compatibilidad, pruebas y actualización documental).
+- **Gobernanza:** IMEI/SIM, fotos identificables y evidencia sensible solo en sistemas corporativos autorizados; no publicar en el repositorio público. No se añadieron conexiones eléctricas ni procedimientos de reparación específicos.
+- **Backup exacto M9:** blob `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a` (archivo previo `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a`).
+- **Revisión:** inspección del DOCX fuente, revisión estática del HTML y actualización de la matriz de trazabilidad. Sin suites automatizadas locales ni Actions.
+- **Pendiente:** prueba Beta de navegación/lectura y revisar si la ubicación final M9 es la mejor agrupación editorial; continuar con la siguiente brecha de Parte VII.

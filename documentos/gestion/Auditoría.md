@@ -6242,3 +6242,14 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Backup M7: `f19f802ea64c3a9162c35d0151750b1a33384887`; blob previo: `f19f802ea64c3a9162c35d0151750b1a33384887`.
 - Revisión estática/manual y visual de fuentes. Sin suites automatizadas locales ni GitHub Actions.
 - Estado: texto complementario integrado; imágenes pendientes de procedencia/variante e integración binaria.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 21 / Parte VII: desinstalación y reactivación (2026-12-05)
+- Fuente: Parte VII DOCX, secciones VIII (desinstalación 1.1–1.11) y IX (reactivación); artifact 15596249451 / run 46871152142.
+- La matriz identificaba ambas secciones como ausentes. Se añadieron en M9 §9.4–9.5 para conservar la arquitectura de doce módulos y agruparlas como procedimientos especiales de servicio.
+- Desinstalación: localización mediante OT/fotos y apoyo técnico, inventario de unidad/accesorios, retiro ordenado, restauración de circuitos originales, pruebas de funciones afectadas, registro, evidencia, notificación obligatoria a Monitoreo y cierre.
+- Reactivación: servicio vencido/suspendido ≥1 mes, evaluación de modelo/soporte, reemplazo de unidad descontinuada, preferencia REC, reprogramación de unidades vigentes por personal autorizado, excepción con autorización superior, pruebas y actualización documental.
+- Privacidad: IMEI/SIM y fotografías identificables solo en sistemas internos autorizados; no se publican datos reales en el repositorio.
+- Backup exacto M9: `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a`; blob previo: `ed8624efcdf9fee70fe7e8ede50201e3a66aa15a`.
+- Revisión estática del HTML, cotejo de fuente y actualización de matriz. No se ejecutaron suites locales ni Actions.
+- Estado: texto implementado; Beta manual y revisión de agrupación editorial pendientes.
