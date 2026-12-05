@@ -228,25 +228,25 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 ## M1 — precisión GNSS y glosario (2026-12-05)
-- [ ] Confirmar que la explicación distingue GNSS/constelaciones, trilateración y comunicación móvil GSM/LTE.
-- [ ] Verificar que A-GPS se presenta como asistencia y no como sustituto del posicionamiento satelital.
+- [x] Revisión estática: M1 distingue GNSS/constelaciones, trilateración y comunicación móvil GSM/LTE.
+- [x] Revisión estática: A-GPS se presenta como asistencia y no como sustituto de las señales satelitales.
 - [ ] Revisar la legibilidad y el desplazamiento de las siete nuevas entradas del glosario en móvil y escritorio.
-- [ ] Confirmar que IMEI e ICCID se describen como identificadores y que la advertencia de uso de canales autorizados es visible.
-- Nota: implementación textual revisada estáticamente; estas comprobaciones Beta no se han ejecutado.
+- [x] Revisión estática: IMEI e ICCID se definen como identificadores y su uso/registro se limita a canales o sistemas corporativos autorizados.
+- Nota: los checks marcados corresponden al contenido HTML; la presentación y el desplazamiento siguen pendientes de Beta real.
 
 ## M2 — capacidades y conectores GV58LAU/GV75W (2026-12-05)
-- [ ] Confirmar que las cuatro áreas funcionales se interpretan como capacidades posibles, no como funciones habilitadas en todos los equipos.
-- [ ] Revisar el aviso de conector GV75W dañado: debe detenerse la instalación y solicitar repuesto/procedimiento aprobado, sin empalme improvisado.
-- [ ] Confirmar que la secuencia de conexión GV58LAU remite a la ficha técnica exacta y no a una regla universal por color.
+- [x] Revisión estática: las cuatro áreas funcionales se describen como capacidades posibles dependientes del modelo, accesorios, configuración y servicio.
+- [x] Revisión estática: ante holgura, daño o falso contacto del GV75W, se indica suspender la instalación y solicitar un conector/arnés compatible; se prohíben empalmes directos como solución general.
+- [x] Revisión estática: GV58LAU remite a la etiqueta/ficha técnica de la revisión instalada y descarta una secuencia universal basada solo en color.
 - [ ] Verificar presentación responsive de los nuevos párrafos y listas en M2.
 
 
 ## M5 — multímetro digital y medición de corriente (2026-12-05)
-- [ ] Confirmar que resistencia/continuidad se indican solo con circuito desenergizado.
-- [ ] Confirmar que corriente se mide en serie y nunca colocando el multímetro en paralelo con los bornes de batería.
-- [ ] Revisar que los límites del instrumento, bornes, fusible interno y corrientes de arranque estén explicados.
-- [ ] Verificar en práctica supervisada que el técnico restaura la punta roja al borne V/Ω después de la medición.
-- Nota: implementación textual revisada; práctica real pendiente y no simulada.
+- [x] Revisión estática: resistencia/continuidad se realizan solo con circuito desenergizado y aislado según el procedimiento del fabricante.
+- [x] Revisión estática: la corriente se mide en serie; se prohíbe conectar el amperímetro en paralelo con la batería.
+- [x] Revisión estática: se explican borne de corriente, límite del instrumento, fusible interno, rango inicial y exclusión de corrientes elevadas de arranque.
+- [x] Revisión estática: al terminar, se indica desenergizar, retirar el instrumento y devolver la punta roja al borne de voltaje/resistencia.
+- [ ] Verificar el procedimiento en práctica supervisada con un multímetro real; no se simula la prueba.
 
 
 ## M7 — medios originales de bomba e ignición
@@ -272,3 +272,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## Reconciliación estática M11 — 2026-12-05
 - La figura `imagen st907_referencia_arnes2.png` está presente (blob `e8e377577aaefe415655c080b823f43d1dadead9`) y su HTML contiene alt y pie. La sección conserva la tabla de pines; no hay referencias PDF ni iframe.
 - La verificación de carga en navegador, zoom, legibilidad, proporción y responsive continúa pendiente de Beta manual.
+
+
+## Reconciliación estática M1/M2/M5 — 2026-12-05
+- Se comprobaron los criterios textuales de GNSS/glosario, conectores GV58LAU/GV75W y uso seguro del multímetro directamente en los HTML vigentes.
+- Las comprobaciones de lectura, desplazamiento, responsive y práctica con multímetro real permanecen abiertas. No se declara aceptación Beta visual ni práctica.
