@@ -360,10 +360,14 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     if(width===390){
       const mockSecond=mockPage.locator('#tema-editorial-2');
       record('Mockup no abre el siguiente tema antes del scroll',await mockSecond.getAttribute('aria-expanded')==='false');
-      await mockPage.locator('.mockup-note a[href="#tema-editorial-1"]').click();
-      const geometry=await mockPage.locator('#tema-editorial-1').evaluate(button=>({bottom:button.nextElementSibling.getBoundingClientRect().bottom,viewport:innerHeight}));
+      const mockFirst=mockPage.locator('#tema-editorial-1');
+      await mockFirst.click();
+      await mockFirst.click();
+      await mockPage.waitForTimeout(100);
+      record('Mockup activa el panel por toggle manual',await mockFirst.getAttribute('aria-expanded')==='true'&&await mockSecond.getAttribute('aria-expanded')==='false');
+      const geometry=await mockFirst.evaluate(button=>({bottom:button.nextElementSibling.getBoundingClientRect().bottom,viewport:innerHeight}));
       const threshold=geometry.viewport-Math.min(160,Math.max(80,geometry.viewport*.15));
-      await mockPage.mouse.wheel(0,Math.max(10,geometry.bottom-threshold+10));
+      await mockPage.mouse.wheel(0,Math.max(80,geometry.bottom-threshold+20));
       await mockPage.waitForFunction(()=>document.querySelector('#tema-editorial-2')?.getAttribute('aria-expanded')==='true',{timeout:15000});
       record('Mockup demuestra autoavance al final del panel',await mockSecond.getAttribute('aria-expanded')==='true');
       const innerScroll=await mockPage.evaluate(()=>({table:document.querySelector('.table-scroll').scrollWidth>document.querySelector('.table-scroll').clientWidth,sequence:document.querySelector('.image-sequence').scrollWidth>document.querySelector('.image-sequence').clientWidth}));

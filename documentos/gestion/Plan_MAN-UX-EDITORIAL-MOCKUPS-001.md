@@ -37,3 +37,7 @@ Definir y validar un patrón editorial compartido para los doce módulos, conser
 - Reutiliza CSS y JS existentes, no carga navegación lateral y permanece fuera de la navegación de producción.
 - Incluye los componentes representativos y placeholders locales descritos en el plan.
 - QA ampliado en accessibility-manual.cjs, navigation-manual.cjs y qa-html5-manual.yml. Pendiente ejecutar y revisar resultados antes de integrar patrones en módulos reales.
+
+
+## Ajuste de QA
+La primera prueba de autoavance expiró porque el panel inicial estaba abierto por markup y el escenario no confirmaba una activación manual explícita. La prueba ahora realiza cierre y reapertura del primer acordeón antes del scroll. No se modifica main.js; repetir las suites para validar el escenario corregido y el comportamiento.

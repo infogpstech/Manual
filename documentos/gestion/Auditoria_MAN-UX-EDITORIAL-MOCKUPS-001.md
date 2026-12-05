@@ -63,3 +63,9 @@ Crear primero un prototipo editorial de referencia, fuera de la navegación de p
 - Componentes representados: portada, navegación de muestra, acordeones, warning-box, procedure-steps, control-table con table-scroll, source-image-figure, image-sequence y pies descriptivos.
 - Los recursos visuales son placeholders locales con nombres accesibles; no se usan imágenes ni fuentes externas y no se alteran módulos M1–M12.
 - QA preparado: HTML5 incluye el prototipo; axe incluye 390/1366; navegación visual incluye 390/768/1366, overflow, recursos locales, autoavance y teclado. Resultado pendiente.
+
+
+## Primera ejecución QA y ajuste
+- HTML5: SUCCESS, 0 errores; JS syntax PASS; CSS 0 errores.
+- Navegación visual: timeout en autoavance del mockup. La prueba partía de un panel ya abierto por markup y dependía de un enlace hash para armar el estado activo. Se ajustó el escenario para cerrar y reabrir manualmente el primer acordeón antes de medir el avance, replicando la interacción real del usuario.
+- No se cambió main.js ni el comportamiento de producción. Nueva ejecución pendiente para determinar el resultado con el escenario corregido.

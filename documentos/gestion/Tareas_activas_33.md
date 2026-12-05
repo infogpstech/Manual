@@ -305,3 +305,6 @@ Fecha: 2026-12-04.
 
 
 - **MAN-UX-EDITORIAL-MOCKUPS-001 — prototipo creado:** documentos/gestion/mockups/Mockup_Editorial_M1-M12.html. Sin cambios en módulos de producción. QA HTML5, axe y responsive/navegación preparado; ejecución pendiente.
+
+
+- **MAN-UX-EDITORIAL-MOCKUPS-001 — ajuste QA:** la primera ejecución HTML5 pasó; navegación falló en el autoavance del prototipo. Se modificó el test para cerrar/reabrir el panel inicial y armar el estado activo por interacción real. Repetir QA; no se modificó lógica de producción.

@@ -225,3 +225,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — prototipo editorial M1–M12
 - Creado Mockup_Editorial_M1-M12.html independiente; QA HTML5, accesibilidad y responsive/navegación ampliado. Sin cambios en módulos de producción.
+
+
+## 2026-12-05 — ajuste de prueba del mockup editorial
+- El escenario de autoavance ahora activa explícitamente el primer acordeón mediante cierre/reapertura antes del scroll. Sin cambios a main.js ni a módulos de producción.

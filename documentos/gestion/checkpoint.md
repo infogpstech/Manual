@@ -3,22 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente: 8fe465f95d0efab5a9c0231826e1b7f4f7b68748.
+- Último commit de producto: 4c8484958c338dd66a895e7657965647e4232a17; commit documental más reciente: 7106e7ccbf6c29c3c14cb443f3dc00a1df692e3a.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: bloques cotejados de Partes I–IV documentados; continuar la siguiente fase editorial/visual conforme al plan y mantener las exclusiones técnicas no validadas.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 8 M2/M7 (2026-12-05)
-- HEAD de inicio de implementación: `c2a97e2175a12dcd093a3b04ce6d545c79fe134f`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
-- Backups exactos M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3` y M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
-- M2 2.4 corrige la afirmación de BCM como «fuente ideal».
-- M7 7.2.2 añade tipos de señal, ubicaciones documentales no universales y salida UNLOCK dedicada para alarmas postventa.
-- M7 7.5 amplía criterio de relé de mando, fusibles/relés compartidos, diferencia entre señal BCM y alimentación del módulo, y variantes Push Start.
-- Cambios limitados a documentación y precauciones; no se incluyen instrucciones exploratorias ni asignaciones de pines/colores.
-- Blobs funcionales: M2 `114b1b08eaabbf52754737103224598bab58ec37`; M7 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`.
-- **Estado:** Code Review y QA pendientes; no cerrar el lote hasta comparación contra ambos respaldos y pruebas.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 8 (2026-12-05)
 - HEAD funcional `130e6fd37fa5860778535e197dd990ac0ad96f0e`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
@@ -241,3 +231,10 @@
 - QA ampliado: accessibility-manual.cjs incluye el prototipo; navigation-manual.cjs prueba 390/768/1366, overflow interno, recursos locales, autoavance y teclado; qa-html5-manual.yml valida el HTML.
 - Backups: accessibility-manual.cjs 30eefa89f0c96fd86cd3dca515efcfdf0104658f; navigation-manual.cjs 16575dedbcba958de622195913b01f3a254f74bc; qa-html5-manual.yml 19fef7ba001d7b944bce1ba67bd7984e2e4bb881; checkpoint  cf582dcc5556a352f3a40d8837289536211d6390; histórico e1e15e30836433520948ef3f6893cb16468f55f6.
 - Próximo: ejecutar las tres suites y corregir hallazgos antes de integrar patrones en producción.
+
+## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — ajuste del escenario de autoavance
+- Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 7106e7ccbf6c29c3c14cb443f3dc00a1df692e3a.
+- QA run 47488083915: HTML5 SUCCESS (154 informativos, 0 errores; JS syntax PASS; CSS 0 errores). Navegación falló en el autoavance del mockup, timeout en el waitForFunction del segundo panel.
+- Ajuste de QA: el primer panel está abierto por defecto; la prueba ahora lo cierra y vuelve a abrir manualmente para armar el acordeón activo, y después desplaza hasta el umbral. Esto elimina ambigüedad entre estado visual inicial y activación por usuario.
+- No se modifica main.js ni el comportamiento de producción. Backup navigation-manual.cjs: 8708df6e59b82e54d4907cce875480f1312f44b4; nuevo blob: b2bae5dbbfdd9b0de43227aaa593a3e87124db56.
+- Próximo: repetir navegación, axe y responsive; confirmar si el problema estaba en el escenario o en la lógica compartida.
