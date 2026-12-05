@@ -125,7 +125,7 @@
 |---|---|---|---|---|
 | IV.1.1 | Formulario de Orden de Trabajo | Módulo 3 | Parcial | Comparar todos los campos y datos requeridos |
 | IV.1.2 | Formulario de Tracklink | Módulo 3 | Pendiente de cotejo | Confirmar formulario, campos y evidencia |
-| V.1 | Aproximación inicial, saludo, presentación y solicitud de llaves | Módulo 3 | Parcial | Cotejar secuencia y textos exactos |
+| V.1 | Aproximación inicial, saludo, presentación y solicitud de llaves/documentos | M3 §3.1.4 | Implementado en texto | Coinciden el alcance de taller/domicilio, saludo y presentación formal, solicitud de llaves/control y documentos de identificación del vehículo; cotejo visual de la infografía y Beta práctica pendientes |
 | V.2 | Confirmación de identidad del vehículo | Módulo 3 | Parcial | Confirmar campos/validación |
 | V.3 | Asegurar área de trabajo | Fuente: Parte II DOCX, párrafo 224 e imagen16; destino M3 §3.1.3 | Contenido web localizado; cotejo de fuente pendiente | El HTML contiene preparación/delimitación del área, acceso despejado, organización de herramientas, cinco verificaciones y una infografía local; la fuente DOCX registra la sección como encabezado más imagen. Revisar visualmente image16 del documento antes de declarar paridad |
 | V.4–V.8 | Inspección interior, encendido, testigos, funciones y aspectos | Módulo 3 | Parcial | Verificar checklist y figuras de inspección |
@@ -1908,3 +1908,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Cobertura verificada:** M5 describe voltaje, resistencia/continuidad y corriente; bornes, fusible, límites, medición en serie, restricciones para corriente elevada y restitución de la punta roja. El probador de línea incluye tipos, limitaciones, confirmación con multímetro y advertencias sobre circuitos electrónicos/multiplexados.
 - **Diferencia técnica controlada:** la fuente agrupa de forma imprecisa resistencia y corriente como mediciones no permitidas en circuitos energizados. M5 distingue correctamente resistencia/continuidad en circuito desenergizado de medición de corriente en serie. No se replica la indicación contradictoria.
 - **Pendiente:** práctica supervisada con multímetro/probador real; no se declara aceptación física.
+
+
+## Reconciliación de fuente — Parte II, V.1 / aproximación inicial (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte II.docx`, párrafos 182–205.
+- **Destino:** M3 §3.1.4 «Aproximación Inicial con el Cliente».
+- **Cobertura estática:** proceso aplicable a taller y domicilio; acercamiento cordial; saludo y presentación formal del técnico; solicitud de llaves/control y documentos del vehículo.
+- **Resultado:** la fila V.1 deja de figurar como parcial para el contenido textual localizado. La figura fuente y la aplicación práctica quedan pendientes de cotejo/aceptación Beta.
