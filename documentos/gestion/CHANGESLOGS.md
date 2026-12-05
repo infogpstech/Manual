@@ -506,3 +506,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 30 / PDF páginas 109–115
 - M8 §§8.2–8.3 incorpora reemplazo preferente por REC, diagnóstico de señal IGN/movimiento falso, botón de pánico y causas externas al GPS.
 - Se mantiene la derivación de fallas externas y la restricción de intervenir solo bajo procedimientos autorizados.
+
+
+## 2026-12-05 — reconciliación de cobertura PDF páginas 63–115
+- Se agrega mapa de cobertura para M7, M9, M4 y M8, con bloqueos OEM y medios pendientes identificados.
+- Se actualiza el registro de tareas y Beta; pruebas físicas no ejecutadas.

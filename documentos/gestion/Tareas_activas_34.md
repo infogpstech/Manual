@@ -302,3 +302,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M8:** blob `f82d7cb91f7a60a4257d41ca9872334552fae297`.
 - **Pruebas:** cotejo de PDF/Word y revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** actualizar matriz/Beta y continuar con el siguiente bloque del PDF.
+
+
+## Reconciliación PDF — páginas 63–115 / lotes 27–30 (2026-12-05)
+- [x] 63–68: M7 §7.5 localización de bomba, referencias de fusible/relé y recorrido de arnés con límites OEM.
+- [x] 69–76: M7/M9 cubren BCM, bloqueo, motocicletas y restricciones; pinouts y procedimientos de CDI quedan bloqueados.
+- [x] 77–81: alimentación constante, señal IGN y apertura cubiertas en M7/M4 con exclusión de pruebas exploratorias.
+- [x] 82–93: accesorios y requisitos generales cubiertos; pinouts específicos permanecen pendientes de hojas técnicas.
+- [x] 94–108: pruebas, Monitoreo, aceptación, desinstalación y reactivación implementadas en M4/M9.
+- [x] 109–115: diagnóstico por falla, REC, no-arranque, movimiento falso, botón de pánico y causas externas implementados en M8.
+- [ ] Pendientes: integrar binarios aprobados de las imágenes OEM, identificar estados LED por modelo/firmware, validar pinouts con hojas técnicas y ejecutar Beta manual.

@@ -215,3 +215,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que la identificación de fusible/relé remite al manual y diagrama OEM, sin asignaciones universales.
 - [ ] Confirmar que solo se permite fusible del mismo tipo/amperaje y que no se sugieren puentes ni inversión de terminales.
 - [ ] Comprobar que el caso se escala cuando la falla persiste o no se identifica el circuito.
+
+
+## PDF — revisión de cobertura 63–115
+- [ ] M7 §7.5: revisar en navegador la sección de localización de bomba/ignición y sus ejemplos específicos.
+- [ ] M9 §9.1/9.3: verificar restricciones de vehículos y motocross 2T; confirmar que GPS Móvil aparece como alternativa cuando corresponde.
+- [ ] M4 §§4.4.1–4.4.8: ejecutar checklist de pruebas, Monitoreo, tendido, paneles y aceptación en un vehículo de prueba autorizado.
+- [ ] M8 §§8.2–8.4: revisar los flujos de no ubicación, no-arranque, movimiento falso, botón de pánico y batería.
+- [ ] Medios: confirmar procedencia y variante de image15–17/image31; no incorporar imágenes con marca de agua ni diagramas genéricos de pinout.

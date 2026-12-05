@@ -1822,3 +1822,18 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 | 881–924 | M8 §§8.4.2–8.4.6 | Parcial | Causas, conclusiones y tablas principales cubiertas; valores contradictorios o sin contexto no se generalizan. |
 
 **Pendientes prioritarios:** resolver identificación OEM de estados LED; documentar solo las causas de instalación/periféricos que no requieran pinouts no validados; revisar valores y tablas contradictorios antes de publicarlos.
+
+
+## Cobertura PDF — páginas 63–115 (actualización 2026-12-05)
+
+| Páginas PDF | Destino web | Estado actualizado | Observaciones |
+|---|---|---|---|
+| 63–68 | M7 §7.5 | Texto implementado | Localización documental de fusible/relé de bomba, distinción de módulo de control, recorrido de arnés y condiciones de continuidad desenergizada; figuras OEM pendientes de integración binaria. |
+| 69–76 | M7 §7.5 y M9 §§9.1/9.3 | Parcial/implementado | BCM, bloqueo de arranque, motocicletas, 2T y restricciones de modelos cubiertos en texto; pinouts 85/86, 87a, señales CDI y diagramas específicos excluidos sin validación OEM. |
+| 77–81 | M4 §§4.4.2–4.4.4 y M7 §§7.2–7.4 | Implementado con límites | Terminales, alimentación constante, señal IGN y apertura cubiertas en criterios generales; no se incorporan pruebas con pestillos/sensores ni conexiones genéricas. |
+| 82–93 | M2/M4 §§4.5 y M4 §4.4.8 | Parcial | Accesorios y aceptación cubiertos; pinouts específicos de parlante/buzzer/sensores pendientes de hoja técnica exacta por modelo. |
+| 94–100 | M4 §§4.4.1–4.4.8 | Implementado en texto | Pruebas manuales seguras, documentación, Monitoreo, ocultamiento, protección, reinstalación y aceptación. Estados LED siguen bloqueados por falta de modelo/firmware. |
+| 101–108 | M4 §4.4.8 y M9 §§9.4–9.5 | Implementado en texto | Checklist, aceptación, desinstalación y reactivación. Datos sensibles solo en sistemas internos autorizados. |
+| 109–115 | M8 §§8.2–8.3 | Implementado en texto | Revisión por falla, REC, no ubicación, retrasos, no-arranque, movimiento falso, botón de pánico, periféricos y causas externas. Pruebas físicas/Beta pendientes. |
+
+**Medios aún pendientes:** image15–17 (Ford Territory 2025) e image31 (Honda Africa Twin 2022) son candidatos contextuales; confirmar procedencia/variante y añadir los binarios al repositorio antes de publicar. image5/image6 se excluyen por marca de agua; image7 no tiene año/modelo confirmado; image23/29 y diagramas de pinout no se publican.
