@@ -299,3 +299,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisión estática: la comprobación queda condicionada a etiqueta y ficha técnica de la variante/revisión exactas; los conductores no utilizados deben aislarse individualmente.
 - [ ] En una instalación de prueba autorizada, confirmar que el técnico identifica el arnés y consulta la documentación OEM de la unidad real antes de energizar; no usar pinouts genéricos.
 - Nota: las marcas [x] reflejan presencia y alcance del texto HTML, no validación eléctrica de conexiones.
+
+
+## M3 — aproximación inicial con el cliente (2026-12-05)
+- [x] Revisión estática: M3 §3.1.4 contempla atención en taller y domicilio, saludo cordial, presentación del técnico y solicitud de llaves/control.
+- [x] Revisión estática: se solicita documentación vehicular para confirmar los datos antes de continuar con la inspección.
+- [ ] Comparar la infografía fuente de Parte II con la figura web y confirmar que no se omite ningún paso visual.
+- [ ] Validar la secuencia en una recepción real supervisada y revisar su lectura en móvil/escritorio.
+- Nota: las marcas [x] confirman solo presencia del texto HTML, no ejecución de recepción real.
