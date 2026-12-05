@@ -34,3 +34,15 @@ Estado: auditoría completada; implementación, comparación, Code Review y QA p
 - Se añade un único párrafo después de la lista de tendido del cableado y antes de «Ubicación y fijación de la unidad GPS».
 - El párrafo recomienda no concentrar todos los componentes en una sola zona o detrás de un mismo panel y ajustar la distribución al diseño del vehículo y al mantenimiento.
 - No se agregan ubicaciones específicas, pasos de ocultamiento, pinouts ni procedimientos de conexión. Comparación, Code Review y QA pendientes.
+
+
+## Cierre lote 12 — MAN-ELECTRICAL-CONTENT-102 (2026-12-05)
+- Estado: COMPLETADO para implementación, comparación, Code Review y QA automatizado.
+- M4: una inserción en «Distribución, tendido y protección del cableado»; cero eliminaciones y ningún cambio fuera del alcance.
+- Backup exacto previo M4: `384074acaf23c57fd5f9e322203ec141c1005c9f`; confirmado mediante fetch_file. Blob M4 resultante: `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
+- Code Review: favorable; texto acotado a la planificación de distribución, sin ubicaciones específicas, pinouts, procedimientos de conexión ni instrucciones de ocultamiento.
+- QA en HEAD `76a2794`: HTML5 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores; responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, estado REVIEW por comprobaciones incomplete.
+- Los jobs de HTML5 y los tres jobs Chromium finalizaron SUCCESS. No se descargaron los artefactos de 243 MB; se revisaron logs y metadatos para evitar consumo innecesario de memoria.
+- No hubo ejecución de Pages asociada al commit `76a2794`; no se declara despliegue nuevo.
+- `main` observada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no modificada.
+- Siguiente: continuar cotejo textual de bloques aún no auditados de Partes I–IV, priorizando diferencias confirmadas y evitando repetir lotes cerrados.

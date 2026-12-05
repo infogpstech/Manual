@@ -209,3 +209,21 @@ Fecha: 2026-12-04.
 - Siguiente: lote 12 M4 distribución del arnés, auditoría ya registrada en 8d19ac4.
 
 - **Implementación lote 12:** M4 incorpora una nota de planificación para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un panel. Diff y QA pendientes.
+
+
+### Cierre MAN-ELECTRICAL-CONTENT-102 — lote 12 M4 (2026-12-05)
+- **Estado:** COMPLETADO para implementación y QA automatizado.
+- **Cambio:** una nota en «Distribución, tendido y protección del cableado» para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en una sola zona.
+- **Backup exacto:** M4 `384074acaf23c57fd5f9e322203ec141c1005c9f`; blob final `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
+- **Comparación:** una inserción, cero eliminaciones. Code Review favorable.
+- **QA HEAD 76a2794:** HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación/teclado 200/200; axe 26 escaneos/0 violaciones/0 críticas-serias, REVIEW por incomplete. Los jobs de Actions finalizaron SUCCESS.
+- **Limitación:** no se ejecutó Pages en este commit; Beta física y lector de pantalla siguen pendientes.
+- **Siguiente:** continuar auditoría de paridad textual de las Partes I–IV en bloques todavía no revisados.
+
+## MAN-DEV-RESOURCE-EFFICIENCY-001 — reducir consumo de memoria durante el desarrollo
+- **Fase:** mejora de proceso documental.
+- **Estado:** norma incorporada; verificar su aplicación en sesiones posteriores.
+- **Requisito:** minimizar descargas y procesamiento simultáneo de archivos y artefactos sin reducir cobertura ni calidad de QA.
+- **Criterios:** consultas por ruta/rango; un archivo grande por vez; no descargar ZIP/artefactos voluminosos si bastan logs, resúmenes o metadatos; filtrar resultados antes de mostrarlos; limitar concurrencia a respuestas pequeñas; evitar repetir descargas de contenido sin cambios; procesar datos en bloques acotados.
+- **Restricción:** no omitir pruebas ni declarar PASS sin evidencia. No cambiar el tamaño/retención de artefactos ni los workflows sin auditoría independiente.
+- **Norma relacionada:** `Normas_repositorio.md`, sección «Gestión eficiente de memoria y artefactos».

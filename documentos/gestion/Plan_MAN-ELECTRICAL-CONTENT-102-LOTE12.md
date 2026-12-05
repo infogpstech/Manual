@@ -12,3 +12,7 @@
  
 ## Estado de implementación
 Nota única insertada en el bloque «Distribución, tendido y protección del cableado». Falta comparar contra backup, Code Review y QA.
+
+
+## Cierre lote 12
+Comparación contra el respaldo exacto: una inserción y cero eliminaciones. Code Review favorable. HTML5, CSS, responsive (136/136), navegación/teclado (200/200) y axe finalizaron sin errores bloqueantes; axe conserva estado REVIEW por incomplete. No se modificaron otros apartados ni recursos.

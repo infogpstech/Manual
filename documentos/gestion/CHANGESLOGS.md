@@ -151,3 +151,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Archivo modificado: modulos/modulo4.html, bloque «Distribución, tendido y protección del cableado».
 - Cambio: un párrafo para evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un panel.
 - Sin ubicaciones concretas, instrucciones de ocultamiento ni cambios de cableado. Comparación/QA pendientes.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre lote 12)
+- Archivo modificado: `modulos/modulo4.html`, bloque «Distribución, tendido y protección del cableado».
+- Cambio: una inserción, cero eliminaciones; respaldo M4 `384074acaf23c57fd5f9e322203ec141c1005c9f`.
+- Code Review favorable. QA: HTML5 0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación/teclado 200/200; axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Jobs de Actions SUCCESS.
+- No se declara despliegue Pages nuevo. main sin cambios.
+
+## 2026-12-05 — MAN-DEV-RESOURCE-EFFICIENCY-001
+- Se incorpora a `Normas_repositorio.md` un procedimiento para reducir consumo de memoria durante consultas, descargas y análisis de QA, sin omitir verificaciones ni degradar criterios de aceptación.

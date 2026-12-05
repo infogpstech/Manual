@@ -49,3 +49,19 @@
 
 - **Prevalencia de los procesos del manual:** ninguna explicación, aclaración, recomendación o interpretación técnica puede contradecir, sustituir ni alterar un proceso establecido en el manual. Las explicaciones pueden ampliar o aclarar conceptos, pero los pasos, restricciones y decisiones operativas deben conservarse tal como están definidos. Si una explicación parece entrar en conflicto con un proceso, prevalece el proceso documentado; se debe señalar la discrepancia y consultar antes de proponer cambios.
 - **Desconexión de batería:** respetar la recomendación del manual de no desconectar la batería. La razón técnica indicada es que, en determinados modelos, desconectarla y volverla a conectar puede encender testigos del tablero. En algunos vehículos Honda, esos testigos solo se apagan después de conducir el vehículo; el técnico no tiene permitido conducirlo. Este ejemplo debe considerarse al explicar o revisar el procedimiento: no recomendar la desconexión como alternativa ni resolver la aparición de testigos indicando que el técnico conduzca el vehículo. No convertir el ejemplo en una regla universal para todos los modelos; conservar el alcance indicado por el manual.
+
+
+## Gestión eficiente de memoria y artefactos
+
+Para reducir el consumo de RAM durante el desarrollo y las sesiones de revisión, aplicar estas medidas sin reducir la cobertura ni la calidad:
+
+- Consultar únicamente los archivos, rutas y rangos necesarios; evitar listar o descargar directorios completos cuando baste una consulta dirigida.
+- Leer los archivos grandes individualmente y por rangos cuando sea posible. No mantener varios documentos extensos ni varios artefactos abiertos/procesados simultáneamente.
+- Preferir metadatos, resúmenes, resultados de jobs y fragmentos de logs antes de descargar artefactos completos. Descargar solo el artefacto estrictamente necesario para una inspección que no pueda resolverse de otra manera.
+- Evitar descargar ZIP, capturas o reportes voluminosos si su contenido puede verificarse mediante los logs, conteos, informes resumidos o una selección pequeña de archivos. No descargar artefactos de cientos de MB de forma rutinaria.
+- Filtrar y resumir los resultados en el momento de la consulta; no imprimir ni conservar en el contexto el contenido completo de archivos extensos cuando solo se necesitan secciones concretas.
+- Limitar la concurrencia cuando las respuestas sean grandes. Las consultas paralelas se reservan para metadatos o archivos pequeños; procesar de forma secuencial los documentos y artefactos voluminosos.
+- Evitar volver a descargar archivos cuyo SHA/blob no haya cambiado. Usar los SHA de Git para comprobar identidad y detectar cambios.
+- No generar copias, capturas, exportaciones ni archivos intermedios innecesarios. Eliminar los temporales creados para análisis al finalizar, según el ciclo de limpieza.
+- En QA, conservar evidencia suficiente y trazable. Reducir memoria mediante selección de logs y artefactos, no desactivando suites, reduciendo casos, relajando umbrales ni declarando pruebas no ejecutadas como aprobadas.
+- No cambiar compresión, tamaño, cantidad o retención de artefactos de GitHub Actions sin una auditoría y tarea específica que demuestre que no se pierde evidencia necesaria.
