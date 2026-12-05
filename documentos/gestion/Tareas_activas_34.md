@@ -444,3 +444,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Evidencia:** M4 contempla protección de superficies, guantes, orden de herramientas, retiro de residuos durante el trabajo, limpieza final, revisión de zonas intervenidas, retiro de cinta/adhesivos ajenos a la instalación y checklist de entrega.
 - **Resultado:** matriz y Beta actualizadas; no se modificó contenido productivo.
 - **Pendiente:** verificar estos criterios en una instalación supervisada.
+
+
+## Reconciliación de fuente — Parte III, VI.4.1–4.3 / identificación de conductores (2026-12-05)
+- **Estado:** COBERTURA TEXTUAL IMPLEMENTADA; inspección visual y práctica supervisada pendientes.
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 108–131.
+- **Destino:** M5, bloque «Identificación de Cables».
+- **Evidencia:** M5 describe coaxial, fibra óptica y conductores comunes, y advierte sobre cables trenzados de sensores, SRS/airbag y líneas sensibles. Se conserva la prohibición de cortar o probar conductores desconocidos.
+- **Resultado:** matriz y Beta actualizadas; no se modificó producción.
+- **Pendiente:** revisión visual de la figura comparativa y práctica supervisada sin intervenir líneas sensibles.
