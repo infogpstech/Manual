@@ -566,3 +566,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2: capacidades dependientes de configuración, tratamiento del conector GV75W dañado y remisión del GV58LAU a ficha técnica exacta verificados estáticamente.
 - M5: condiciones de resistencia/continuidad, medición de corriente en serie, límites del multímetro y devolución de punta al borne de voltaje/resistencia verificados estáticamente.
 - M7/M11: se mantienen separados los checks estáticos de los de navegador real. Responsive visual, legibilidad y práctica supervisada siguen pendientes.
+
+
+## 2026-12-05 — reconciliación de trazabilidad MAN-ELECTRICAL-CONTENT-102, lotes 27–30
+- Se actualiza la matriz para reflejar la integración de las figuras originales image15/image16/image31 en M7 §7.5 y corregir estados históricos de binarios pendientes.
+- Se registra la implementación textual ya documentada en M9 §9.1 (lote 28), M4 §4.4.6 (lote 29) y M8 §§8.2–8.3 (lote 30), sin declarar pruebas físicas.
+- Se mantienen pendientes la aceptación visual real, validación OEM de pinouts/diagramas y estados LED por modelo/firmware; image17 sigue retenida y image5/image6 excluidas.
