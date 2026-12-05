@@ -42,3 +42,10 @@ Blob exacto previo no versionado: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 - El reporte registra `productionViewports`, 7 pruebas M5, 84 comprobaciones productivas M1–M12 y 136 ejecuciones totales.
 - Mockups (360/390/768/1366), presentaciones (390/1366) y embeds M7 mantienen su cobertura previa.
 - Diff de producción: ninguno; solo harness. QA pendiente.
+
+
+## Validación del harness — 2026-12-05
+- Commit con el harness ampliado probado en run `47523880703`: 136 ejecuciones, 0 incidencias; siete viewports productivos en M1–M12 y M5.
+- HTML5 run `47523880589` SUCCESS; navegación/teclado 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
+- Artifact `qa-visual-manual-203`: 244,981,018 bytes. No descargado para evitar transferencia de 245 MB; logs y resumen del workflow revisados. La inspección individual de capturas queda diferida; no se repite la suite.
+- No se modificó producción ni se relajaron aserciones.

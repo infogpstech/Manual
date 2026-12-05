@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `25df091a59d48c18541ad0cc6c5886837009a4c1`; MAN-UX-DASHCAM-ALT-016 completada y MAN-IMG-GROUP-ORDER-004 implementada con QA Chromium en curso. `main` permanece protegida y sin cambios.
+- Último HEAD verificado: `8da307812e7e4acce9855a368a7db2f08adce5d3`; MAN-UX-DASHCAM-ALT-016, MAN-IMG-GROUP-ORDER-004 y MAN-IMG-GROUPS-AUDIT-003 cerradas en alcance automatizado/manual documentado. `main` sigue sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -240,18 +240,20 @@
 - MAN-IMG-GROUP-ORDER-004: implementación aplicada en commit `25df091a59d48c18541ad0cc6c5886837009a4c1`; HTML5 run `47524748899` SUCCESS; Chromium run `47524748894` en ejecución.
 
 
-## MAN-CP-MAN-IMG-GROUPS-AUDIT-003 — reauditoría visual sobre HEAD actual (2026-12-05)
-- Inicio desde HEAD `bbf4f49c6fd76f45a8f4785f8872612f71ba7404`, rama `redesign/manual-ux-2026-11-30`; sin cambios productivos.
-- Se inspeccionaron visualmente los dos assets del par exterior M3 §3.1.8.1: imagen 21 muestra vista frontal/lateral con etiquetas de inspección; imagen 22 muestra vista posterior/lateral. Son complementarias, están en orden y no son duplicados.
-- El HTML actual usa `.inspection-image-pair` con región accesible, foco por teclado, hint móvil, flex sin wrap, scroll horizontal interno y altura editorial de 260 px. Las imágenes conservan proporción; no se justifica modificar CSS por la antigua medición 924/914 sin reproducirla en el HEAD actual.
-- Recuento actual de clases agrupadoras: no hay `.image-sequence` en M1–M12; el único wrapper explícito de pareja es M3 `.inspection-image-pair`. M5 `.figure-block-horizontal` contiene una figura única, no una secuencia.
-- La auditoría de 2026-12-03 requiere actualizar su inventario: los conteos previos de grupos no describen el markup actual. Próximo: cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 y revisar el responsive run actual; no cambiar CSS sin defecto reproducible.
-
-## MAN-CP-MAN-IMG-GROUP-ORDER-004 — implementación del orden de figuras M2 (2026-12-05)
-- HEAD de inicio: `95d90f3bc84ac72adf8647d5268523e5cb04040d`; commit documental de auditoría: `a7be1097b0c6ba587ceebbe3d207c58b0e87299a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+## MAN-CP-MAN-IMG-GROUPS-AUDIT-003 — cierre de revisión visual de grupos (2026-12-05)
+- HEAD de revisión: `25df091a59d48c18541ad0cc6c5886837009a4c1`; commit de registro: `8da307812e7e4acce9855a368a7db2f08adce5d3`.
+- `assets/js/image-layout.js` crea dinámicamente `.image-sequence` a partir de `.img-container` consecutivos dentro de `.text-block` y `.panel`; añade región accesible, nombre contextual, foco y hint móvil.
+- Revisión visual de M2/M3/M4/M5/M7 completada; M1/M6/M8/M9/M10/M11 no contienen secuencias adyacentes de este tipo.
+- M2 cuatro grupos coherentes; el orden invertido de IMAGEN 1/2 y 3 se corrigió en MAN-IMG-GROUP-ORDER-004.
+- M3 tres secuencias coherentes: materiales 1–3; collages de funciones 14/15; interior 16–19. El grupo 14/15 mide 924 px frente a 914 px disponibles (10 px de scroll interno); visualmente los collages son complementarios y el texto sigue legible, por lo que se conserva altura 260 px. El par exterior 21/22 usa wrapper propio y cabe en escritorio; el scroll móvil es intencional.
+- M4 cuatro grupos coherentes; M5 siete grupos coherentes; M7 tres grupos coherentes. No se detecta otra inversión de orden que justifique cambios. No se modifica CSS/JS.
+- **QA del commit M2:** HTML5 SUCCESS; responsive 136/136 sin incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
+- **Estado:** COMPLETADA para revisión manual y QA disponible.
+## MAN-CP-MAN-IMG-GROUP-ORDER-004 — cierre de corrección de orden de figuras M2 (2026-12-05)
+- Commit de implementación: `25df091a59d48c18541ad0cc6c5886837009a4c1`; commit de registro: `8da307812e7e4acce9855a368a7db2f08adce5d3`; rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
 - Backup M2 exacto: `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
-- **Implementación aplicada:** en M2 §Serie GV300 se movió el bloque `m1_modelos_de_gps_y_sus_funciones_5.png` (IMAGEN 1/2) antes de `m1_modelos_de_gps_y_sus_funciones_6.png` (IMAGEN 3), conforme al orden del DOCX fuente.
-- Comparación contra el backup: PASS; al retirar ambos bloques, el resto del HTML es idéntico. Los 18 src y 18 alt se preservan como conjunto; solo cambia el orden de esos dos contenedores.
-- Sin cambios en texto técnico, pines, colores, rutas, assets, CSS, JS, IDs ni estructura de los contenedores.
-- Code Review interno favorable: orden 1/2→3 coincide con fuente DOCX y rótulos visibles. HTML5 run `47524748899` SUCCESS; Chromium responsive/navegación/axe run `47524748894` en ejecución; Pages pendiente de resultado del commit funcional.
-- Próximo: revisar el diff, ejecutar workflows y actualizar el cierre; continuar reauditoría de los grupos restantes.
+- **Implementación:** en M2 §Serie GV300, orden corregido a `_5.png` (IMAGEN 1/2) → `_6.png` (IMAGEN 3), conforme al DOCX fuente.
+- **Diff:** al retirar ambos bloques, el resto de M2 es idéntico; los 18 src y alt se conservan; solo cambia la posición de los dos contenedores.
+- **Code Review:** favorable; orden comprobado contra el texto fuente y rótulos visibles.
+- **QA:** HTML5 run `47524748899` SUCCESS; responsive run `47524748894` SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run `47524748851` SUCCESS.
+- **Estado:** COMPLETADA para implementación, revisión y QA automatizado.

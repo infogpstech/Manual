@@ -337,3 +337,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-IMG-GROUP-ORDER-004, QA inicial
 - HTML5 run 47524748899 SUCCESS; Chromium responsive/navegación/axe run 47524748894 en ejecución.
+
+
+## 2026-12-05 — MAN-IMG-GROUP-ORDER-004 y MAN-IMG-GROUPS-AUDIT-003
+- M2 GV300: orden 1/2→3 corregido; HTML5 SUCCESS; responsive 136/136 sin incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
+- Revisión manual de secuencias M2/M3/M4/M5/M7 completada; grupos coherentes, sin otros cambios de CSS/JS. M3 grupo 14/15 conserva 10 px de scroll interno para preservar legibilidad.
+
+## 2026-12-05 — MAN-UX-009 y MAN-UX-RESP-098
+- TOC de portada validado en navegador: 230/230 pruebas de navegación/teclado; 12 grupos del índice y enlaces profundos verificados; Pages SUCCESS.
+- Harness responsive ampliado: 136/136, 0 incidencias. Artifact de 245 MB no descargado; logs revisados y limitación documentada.

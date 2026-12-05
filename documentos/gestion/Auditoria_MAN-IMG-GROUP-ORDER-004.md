@@ -44,3 +44,13 @@ Auditoría completada. Sin cambios productivos en el commit de inicio.
 - Code Review interno favorable: orden de figuras 1/2→3 confirmado por texto y contexto del DOCX fuente; no se altera contenido técnico.
 - HTML5 run `47524748899` SUCCESS. Chromium responsive/navegación/axe run `47524748894` en ejecución al actualizar este registro.
 - Diff de producción limitado al movimiento de dos bloques contiguos; backup exacto y assets preservados.
+
+
+## Cierre QA — 2026-12-05
+- HTML5 run `47524748899` SUCCESS.
+- Chromium responsive run `47524748894` SUCCESS: 136 ejecuciones, 0 incidencias.
+- Navegación/teclado: 230/230 PASS.
+- axe-core: 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por comprobaciones incompletas, sin certificación WCAG global.
+- Pages run `47524748851` SUCCESS.
+- Code Review favorable; el diff se limita a mover los dos bloques y mantiene intactos atributos, assets y contenido técnico.
+- **Estado:** COMPLETADA.

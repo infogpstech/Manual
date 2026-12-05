@@ -21,21 +21,21 @@ Base protegida: `main` (NO MODIFICAR).
 - **Implementación:** siete alts sustituidos; comparación normalizada confirma cero cambios fuera de atributos alt. Assets, rutas, bytes y estructura preservados.
 - **Code Review:** favorable; descripciones específicas, breves y no inferenciales.
 - **QA:** HTML5 run 47523880589 SUCCESS (154 info, 0 errores/warnings); navegación run 47523880703 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run 47523880259 SUCCESS. Responsive run 47523880703 SUCCESS: 136 ejecuciones, 0 incidencias. **Cierre:** implementación y QA automatizado completados.
-- **Siguiente:** aplicar correcciones, revisar diff y QA; después continuar la auditoría editorial/visual M1–M12.
+- **Siguiente:** continuar con la próxima tarea abierta y no bloqueada del registro principal; los seguimientos OEM/licencias y Beta permanecen independientes.
 
 
 ## MAN-IMG-GROUPS-AUDIT-003 — reauditoría de grupos visuales M1–M11
 - **Fase:** auditoría visual/manual sobre el markup vigente.
-- **Estado:** EN CURSO; revisión visual de M3 §3.1.8.1 completada; re-inventario de otros bloques pendiente.
-- **Hallazgo actualizado:** el inventario de 2026-12-03 está obsoleto respecto al HEAD actual. No hay clases `.image-sequence` en M1–M12; M3 conserva un par explícito `.inspection-image-pair`; M5 `.figure-block-horizontal` es una figura individual.
+- **Estado:** COMPLETADA para revisión visual y QA disponible.
+- **Hallazgo actualizado:** `.image-sequence` se crea dinámicamente en `image-layout.js` a partir de `.img-container` consecutivos dentro de `.text-block`/`.panel`; el wrapper no aparece en el HTML estático. M3 conserva además el par explícito `.inspection-image-pair` y el layout de testigos.
 - **M3:** inspección visual de imagen 21 (vista frontal/lateral) e imagen 22 (vista posterior/lateral) confirma que son complementarias y están en el orden correcto. CSS mantiene altura 260 px, proporción natural, scroll interno, foco y hint móvil. Sin cambios de producción.
-- **Pendiente:** cotejar agrupaciones de imágenes consecutivas en M2/M4/M5/M7 y verificar si existe overflow o pérdida de legibilidad en el HEAD actual. No cambiar CSS sin defecto reproducible.
+- **Cierre:** M2/M3/M4/M5/M7 revisados visualmente; M1/M6/M8/M9/M10/M11 sin secuencias adyacentes de este tipo. El overflow interno de 10 px de M3 14/15 se conserva por legibilidad; no hay overflow del documento. Sin cambios CSS/JS.
 - **Auditoría:** `Auditoria_MAN-IMG-GROUPS-AUDIT-003.md`.
 
 
 ## MAN-IMG-GROUP-ORDER-004 — corregir orden de imágenes del conector GV300 en M2
 - **Fase:** corrección editorial/visual de secuencia.
-- **Estado:** IMPLEMENTACIÓN APLICADA; Code Review favorable; HTML5 PASS; Chromium responsive/navegación/axe en ejecución.
+- **Estado:** COMPLETADA para implementación, Code Review y QA automatizado.
 - **Hallazgo:** en `modulos/modulo2.html`, la figura `m1_modelos_de_gps_y_sus_funciones_6.png` (marcada «IMAGEN 3») aparece antes de `m1_modelos_de_gps_y_sus_funciones_5.png` (composición «IMAGEN 1» y «IMAGEN 2»).
 - **Evidencia:** artifact `fuentes-texto-trazabilidad` run `47522657129`, ID `15933674195`; `docx_image_context.tsv` vincula la fuente Parte I: primero se muestran las imágenes 1 y 2 de la disposición de colores del conector y después se presenta la infografía lateral como Imagen 3. El texto extraído conserva ese orden.
 - **Alcance:** intercambiar únicamente los dos bloques `img-container` adyacentes en M2 para dejar imagen 1/2 antes de imagen 3.
@@ -43,6 +43,6 @@ Base protegida: `main` (NO MODIFICAR).
 - **Respaldo exacto M2:** blob `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
 - **Implementación:** los dos contenedores se reordenaron a `_5.png` (IMAGEN 1/2) → `_6.png` (IMAGEN 3). Comparación contra backup confirma que el resto de M2 es idéntico; 18 imágenes y sus alts se conservan.
 - **Code Review:** favorable; orden coincide con fuente DOCX y rótulos de los assets.
-- **QA:** HTML5 run 47524748899 SUCCESS; Chromium run 47524748894 (responsive, navegación y axe) en ejecución. Pages run del commit funcional pendiente.
+- **QA:** HTML5 run 47524748899 SUCCESS; responsive run 47524748894 SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado 230/230 PASS; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run 47524748851 SUCCESS. **Cierre:** tarea completada.
 - **Auditoría:** `Auditoria_MAN-IMG-GROUP-ORDER-004.md`; **Plan:** `Plan_MAN-IMG-GROUP-ORDER-004.md`.
-- **Aceptación:** diff limitado al movimiento de los dos bloques; orden resultante 1/2→3; Code Review favorable; QA HTML5 y responsive/navegación PASS.
+- **Aceptación:** diff limitado al movimiento de los dos bloques; orden resultante 1/2→3; Code Review favorable; HTML5, responsive, navegación, axe y Pages ejecutados.

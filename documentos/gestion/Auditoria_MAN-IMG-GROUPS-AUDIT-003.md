@@ -57,3 +57,36 @@ Cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 con su texto y fuente, 
 - MAN-UX-DASHCAM-ALT-016 queda completada en alcance automatizado: responsive 136/136, navegación 230/230, HTML5 SUCCESS, axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete), Pages SUCCESS.
 - M2 grupo GV300: corregido el orden de imagen 1/2 antes de imagen 3 mediante MAN-IMG-GROUP-ORDER-004. Code Review favorable; QA Chromium del commit funcional en curso.
 - M3 par exterior ya inspeccionado. Pendiente reauditar bloques consecutivos en M4/M5/M7 y confirmar el resultado de QA del commit M2.
+
+
+## Revisión visual manual — cierre 2026-12-05
+
+### Funcionamiento real del agrupador
+`assets/js/image-layout.js` procesa los hijos directos de `.text-block` y `.panel`. Cada secuencia de dos o más `.img-container` consecutivos se envuelve dinámicamente en `.image-sequence`, con `role=region`, nombre contextual, `tabIndex=0` y hint de desplazamiento. Por eso no se encuentra la clase en el HTML estático; el inventario de grupos del informe anterior sigue siendo válido.
+
+### M2
+- Cuatro grupos revisados: familias de unidades GPS retiradas; modelos vigentes; conectores GV300; botón de pánico físico/instalado. Todos tienen relación contextual.
+- En el grupo de conectores, el orden original estaba invertido. MAN-IMG-GROUP-ORDER-004 corrigió a IMAGEN 1/2 antes de IMAGEN 3; QA completo PASS.
+
+### M3
+- Tres secuencias dinámicas revisadas: consumibles/terminales/adhesivo (1–3); collages de funciones y controles (14/15); vistas interiores y diagrama de asiento/herramientas (16–19). Todas son pertinentes y complementarias.
+- La secuencia 14/15 mide 449 + 459 + 16 = 924 px, frente a 914 px disponibles en escritorio. El desplazamiento interno de 10 px es pequeño; ambas láminas contienen etiquetas y varias funciones, por lo que reducir la altura podría perjudicar legibilidad. Se conserva 260 px; no se cambia CSS.
+- El par exterior 21/22 es un componente independiente con scroll interno en móvil; en escritorio ocupa aproximadamente 812 px y cabe en 914 px. La composición de testigos Check Engine/EPC mantiene su layout dedicado.
+
+### M4
+Cuatro secuencias revisadas: empalme y trenzado; arnés/encintado; tipos de terminal; aplicaciones de terminales en arnés, chasis y batería. Orden y relación visual aceptables; sin cambios.
+
+### M5
+Siete secuencias revisadas: herramientas; medidas de seguridad; herramientas aisladas/probador; tablero y uso de destornillador/protección de superficies; conectores y cables trenzados; herramientas/plásticos/desmontaje; palanca/panel de fusibles/desmontaje. Orden visual coherente; sin cambios.
+
+### M7
+Tres secuencias revisadas: relé y vista de terminales; conector de ejemplo y diagrama; diagrama para motocicleta e interruptor corta corriente. Parejas complementarias; sin reordenar contenido técnico.
+
+### Resto de módulos
+M1, M6 y M8–M11 no presentan secuencias de `.img-container` consecutivos que active este agrupador. No se añaden wrappers manuales ni CSS.
+
+## Resultado
+- Revisión manual completada para el inventario productivo indicado.
+- No se detectan otros errores de orden o agrupación que justifiquen cambios.
+- QA del commit funcional M2: HTML5 SUCCESS; responsive 136/136, 0 incidencias; navegación 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
+- **Estado:** COMPLETADA. No se modificó CSS ni JS.

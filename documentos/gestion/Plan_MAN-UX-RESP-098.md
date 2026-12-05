@@ -25,3 +25,9 @@
 ## Implementación aplicada (2026-12-04)
 - Los siete anchos productivos se aplican a M5 y a M1–M12; el JSON/Markdown de resultados refleja los anchos y conteos correctos.
 - Total esperado: 136 ejecuciones. QA Chromium pendiente.
+
+
+## Resultado de QA — 2026-12-05
+- Chromium responsive: 136 ejecuciones, 0 incidencias (run `47523880703`).
+- HTML5 SUCCESS; navegación 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete).
+- El artifact visual de 245 MB no se descargó por eficiencia de recursos; se revisó el resumen/log. La revisión de capturas queda como seguimiento opcional si se detecta un problema visual concreto.
