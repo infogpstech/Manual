@@ -584,3 +584,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2 amplía la definición de unidad descontinuada para incluir la obsolescencia de tecnología de comunicación, con el ejemplo contextual de redes 2G en zonas con apagón tecnológico.
 - Se conserva el criterio de reemplazo por modelo vigente y el reporte a Central de Monitoreo y a un superior; el cambio productivo se limita a un párrafo.
 - Auditoría, plan, respaldo y checks estáticos Beta registrados.
+
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-II-003 / guía rápida GV300
+- M2 indica cotejar el arnés con la infografía lateral de la unidad antes de energizar y confirmar cada asignación con etiqueta/ficha técnica de la variante y revisión exactas.
+- No se modifican tablas, pinouts, colores, imágenes ni especificaciones; se mantiene el aislamiento individual de conductores no utilizados.
+- Auditoría, plan, respaldo y checks estáticos Beta registrados; validación eléctrica OEM sigue pendiente.
