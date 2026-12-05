@@ -361,3 +361,13 @@ Base protegida: `main` (NO MODIFICAR).
 - Los lotes 28–30 mantienen su implementación textual documentada en M9 §9.1, M4 §4.4.6 y M8 §§8.2–8.3. La matriz fue reconciliada sin convertir revisiones estáticas en pruebas físicas.
 - Se mantienen bloqueados los pinouts/diagramas sin documentación OEM exacta y los estados LED sin identificación de modelo/firmware.
 - image17 permanece retenida por correspondencia no confirmada; image5/image6 siguen excluidas por marcas de agua.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — revisión estática Parte V.3 / aseguramiento del área de trabajo (2026-12-05)
+- **Estado:** CONTENIDO WEB LOCALIZADO; cotejo de fuente y aceptación Beta pendientes.
+- **Destino:** `modulos/modulo3.html`, §3.1.3 «Recepción del Vehículo».
+- **Hallazgo:** la matriz marcaba V.3 como «No localizado», pero el HTML actual contiene un bloque de preparación y aseguramiento del área con cinco verificaciones y una infografía.
+- **Evidencia estática:** delimitación y despeje del área, espacio de acceso/puertas, organización de herramientas y materiales; vehículo estacionado, apertura completa de puertas, área sin tránsito, ausencia de trabajos simultáneos y capacidad de encendido. Figura `assets/images/m3_aseguramiento_area_trabajo.webp` con alt descriptivo.
+- **Acción documental:** se corrigió el estado de la matriz y se añadieron checks estáticos separados de la aceptación práctica.
+- **Restricción:** no se declara paridad con la fuente DOCX hasta cotejar el apartado exacto; tampoco se declara validada la infografía ni la aplicación en campo. No se modificó HTML/CSS/JS productivo.
+- **Pendiente:** recuperar/cotejar el apartado V.3 de la fuente y revisar la figura; luego validar aplicación práctica y presentación responsive.
