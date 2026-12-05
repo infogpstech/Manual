@@ -1837,3 +1837,8 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 | 109–115 | M8 §§8.2–8.3 | Implementado en texto | Revisión por falla, REC, no ubicación, retrasos, no-arranque, movimiento falso, botón de pánico, periféricos y causas externas. Pruebas físicas/Beta pendientes. |
 
 **Medios aún pendientes:** image15–17 (Ford Territory 2025) e image31 (Honda Africa Twin 2022) son candidatos contextuales; confirmar procedencia/variante y añadir los binarios al repositorio antes de publicar. image5/image6 se excluyen por marca de agua; image7 no tiene año/modelo confirmado; image23/29 y diagramas de pinout no se publican.
+
+
+### Parte III — multímetro digital (actualización 2026-12-05)
+- La función de voltaje se mide en paralelo según el procedimiento del fabricante; resistencia/continuidad solo con el circuito desenergizado; corriente mediante conexión en serie y dentro de los límites del instrumento.
+- M5 incorpora advertencias sobre bornes, fusible interno, corrientes elevadas y medición de consumo en reposo. Práctica Beta pendiente.

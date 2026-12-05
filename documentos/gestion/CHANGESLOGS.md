@@ -522,3 +522,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2 detalla cuatro grupos de capacidades de los equipos GPS y aclara que dependen de modelo, accesorios, configuración y servicio.
 - Se elimina la recomendación general de suprimir el conector GV75W para empalmar directamente y se sustituye por escalamiento y repuesto/procedimiento aprobado.
 - Se elimina la secuencia universal de conexión basada en color para GV58LAU; se remite a la ficha técnica de la revisión exacta.
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-III-001 / multímetro digital
+- M5 diferencia correctamente las condiciones para medir resistencia/continuidad y corriente.
+- Se incorpora procedimiento seguro de medición de consumo en serie, límites del instrumento y advertencia contra conectar el amperímetro en paralelo con la batería.

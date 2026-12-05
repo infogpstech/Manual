@@ -331,3 +331,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Criterio seguro:** ante conector dañado, detener y solicitar repuesto compatible o procedimiento aprobado. La secuencia de conexión depende de la documentación del modelo/revisión.
 - **Backup exacto M2:** blob `7468584ab01020cddd5675eb37e2e11ac881c069`.
 - **Revisión:** cambios localizados y lectura estática; pruebas Beta en equipo real pendientes.
+
+## MAN-CONTENT-PARITY-PART-III-001 — medición segura de corriente
+- **Estado:** IMPLEMENTADO EN TEXTO en M5, apartado Multímetro digital.
+- **Fuente:** Parte III, párrafos 423–444 de `Manual Borrador_parte I.docx`.
+- **Hallazgo:** la advertencia previa agrupaba resistencia y corriente como mediciones prohibidas en todo circuito energizado. Eso era impreciso: la corriente se mide con el circuito energizado y el instrumento en serie, mientras que resistencia/continuidad requieren circuito desenergizado.
+- **Implementación:** se explica conexión en serie, bornes y fusible del instrumento, rango inicial, prohibición de conexión en paralelo a batería, exclusión de corriente de arranque y restitución de la punta al borne V/Ω.
+- **Seguridad:** no se propone medición improvisada en circuitos de alta corriente; se deriva a pinza adecuada o personal calificado.
+- **Revisión:** HTML estático; Beta de procedimiento y práctica con instrumento pendientes.

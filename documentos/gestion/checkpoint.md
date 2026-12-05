@@ -481,3 +481,12 @@
 - Seguridad: se elimina la instrucción genérica de suprimir el conector GV75W y empalmar directamente; se indica detener y solicitar conector/arnés compatible o procedimiento aprobado. Se sustituye la secuencia universal de conexión por color en GV58LAU por referencia a ficha técnica y secuencia del fabricante.
 - Revisión: cambios textuales exactos y HTML estático; pinouts existentes no se han ampliado ni generalizado. Beta visual y verificación de hardware pendientes.
 - Próximo: continuar cotejo de Parte II, revisar periféricos y avanzar a Parte III herramientas.
+
+## MAN-CONTENT-PARITY-PART-III-001 — medición segura de corriente (2026-12-05)
+- HEAD de inicio: `7f8dd7928e780b180715c23795815a4f22075ced`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Fuente: `Manual Borrador_parte I.docx`, Parte III, párrafos 423–444; artifact `15933674195`, run `47522657129`.
+- Archivo productivo: `modulos/modulo5.html`; backup exacto: blob `(registrado en el historial de este commit)`.
+- Implementación: M5 distingue mediciones de resistencia/continuidad (circuito desenergizado) de medición de corriente (circuito energizado y multímetro en serie). Añade límites de rango, bornes, fusible interno, prohibición de colocar el amperímetro en paralelo con batería, exclusión de corrientes de arranque y restauración de la punta roja al borne V/Ω.
+- La medición de consumo en reposo queda condicionada a tiempos y estados definidos por el fabricante del vehículo.
+- Revisión: bloque HTML localizado y advertencia corregida; no se realizaron mediciones físicas ni pruebas Beta.
+- Próximo: continuar con las herramientas restantes de Parte III y el cotejo de las Partes IV–VI.

@@ -237,3 +237,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar el aviso de conector GV75W dañado: debe detenerse la instalación y solicitar repuesto/procedimiento aprobado, sin empalme improvisado.
 - [ ] Confirmar que la secuencia de conexión GV58LAU remite a la ficha técnica exacta y no a una regla universal por color.
 - [ ] Verificar presentación responsive de los nuevos párrafos y listas en M2.
+
+
+## M5 — multímetro digital y medición de corriente (2026-12-05)
+- [ ] Confirmar que resistencia/continuidad se indican solo con circuito desenergizado.
+- [ ] Confirmar que corriente se mide en serie y nunca colocando el multímetro en paralelo con los bornes de batería.
+- [ ] Revisar que los límites del instrumento, bornes, fusible interno y corrientes de arranque estén explicados.
+- [ ] Verificar en práctica supervisada que el técnico restaura la punta roja al borne V/Ω después de la medición.
+- Nota: implementación textual revisada; práctica real pendiente y no simulada.
