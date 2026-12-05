@@ -93,6 +93,7 @@ jobs:
             echo "ST-907 ya está integrado; no hay cambios."
           else
             git commit -m "docs(manual): retirar visor PDF del ST-907"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Integrate Dashcam JC371 as module 12
@@ -112,6 +113,7 @@ jobs:
             echo "M7 media already integrated."
           else
             git commit -m "docs(manual): integrate original fuel and ignition figures in M7"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - uses: actions/upload-artifact@v4
