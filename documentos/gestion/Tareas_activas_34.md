@@ -49,12 +49,15 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 ## MAN-UX-CSS-103 — validación semántica CSS para UX013-B
-- **Fase:** integración aplicada; corrección del parser de reporte pendiente.
+- **Fase:** COMPLETADA para integración y validación automatizada.
 - **Hallazgo:** `qa-html5-manual.yml` ejecuta tinycss2 sobre `assets/css/style.css`, que comprueba parseo sintáctico, pero no detecta propiedades, at-rules, media features, pseudo-selectors, funciones/unidades desconocidas, colores hex inválidos ni declaraciones duplicadas.
 - **Inventario:** `assets/css/style.css` es la única hoja CSS en `assets/css/`; 24,341 bytes, 372 líneas, blob `68ce91ef7a76ef094f92082922e594f37addf151`.
 - **Requisito:** agregar análisis semántico con Stylelint, con reglas objetivas y acotadas. No aplicar reglas de formato, orden, nombres, indentación o estilo visual.
 - **Restricciones:** no modificar CSS productivo salvo que el validador demuestre un defecto real; no debilitar reglas ni ocultar errores; herramienta temporal de CI, sin dependencia runtime.
 - **Respaldo:** workflow blob `d041a1f1f4fbf8f9e9847498d77a9b408c266265`.
 - **Auditoría:** `Auditoria_MAN-UX-CSS-103.md`; **Plan:** `Plan_MAN-UX-CSS-103.md`.
-- **Primer CI:** run 47540704965 ejecutó Stylelint, pero el JSON salió por stderr; el parser leyó stdout vacío y lanzó JSONDecodeError. El step quedó falsamente SUCCESS porque se propagó el código 0 del linter en lugar del fallo del parser. No se acepta como QA PASS.
-- **Criterios:** capturar stdout/stderr, parsear salida JSON válida, fallar ante reporte ilegible o errores de lint; conservar tinycss2 y Nu HTML Checker; Code Review favorable.
+- **Incidencia del primer CI:** run 47540704965 mostró que Stylelint emitía JSON por stderr y que el parser fallaba; el código 0 del linter ocultó el error. Se corrigió en un commit separado.
+- **Corrección:** workflow captura stdout/stderr por separado, interpreta el canal con JSON válido y propaga errores del linter, parser, opciones y parseo CSS. El parser falla si no encuentra un JSON válido.
+- **QA final:** run 47540902420 SUCCESS. Stylelint: 1 archivo, 0 warnings, 0 opciones inválidas, 0 parse errors. tinycss2: 0 errores; Nu HTML Checker: 154 info, 0 errores/0 warnings; JS node --check 3/3 PASS.
+- **Code Review:** favorable; CSS productivo no se modificó y no se aplicaron excepciones.
+- **Estado:** COMPLETADA para integración y QA automatizado.

@@ -3,21 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `da77eec631fd5f0bf815149af7db545bbef58a6f`; matriz responsive de MAN-UX-012 completada a ocho anchos (149/149 PASS). `main` permanece sin cambios.
+- Último HEAD verificado: `45f342eb21c7e3fe77afe39553f33aaeb4d8048e`; Stylelint integrado y validado en CI sin errores. MAN-UX-CSS-103 cerrada en alcance automatizado; UX013 continúa por pruebas manuales de accesibilidad/Beta.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 11 M3 (2026-12-05)
-- Commit funcional probado: fc28b9825fc237d86633e3ac636871aadf215ead; HEAD documental posterior: 8d19ac4842473441254fcbdce17bf28eb05f76a6.
-- Backup M3: 31a34c1272da78ceb85c32c813a76628cc1856f4. Comparación: 1 inserción, 0 eliminaciones. Code Review favorable.
-- HTML5 run 47465902325 SUCCESS: 154 informativos, 0 errores/0 warnings; CSS 0 errores.
-- Responsive run 47465902294 SUCCESS: 136 ejecuciones, 0 incidencias. Navegación/teclado 200/200 PASS. Axe 26 escaneos, 0 violaciones/0 críticas-serias; REVIEW por incomplete.
-- Pages run 47465902155 SUCCESS.
-- Lote 11 COMPLETADO. main protegida e intacta.
-- Lote 12 ya iniciado: Parte III §2.2–2.3, M4 distribución del arnés; backup exacto M4 384074acaf23c57fd5f9e322203ec141c1005c9f; auditoría/plan en commit 8d19ac4.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 12 M4 (2026-12-05)
 - Commit de auditoría/inicio: 8d19ac4842473441254fcbdce17bf28eb05f76a6.
@@ -265,3 +256,11 @@
 - Evidencia: logs muestran JSON válido de Stylelint con `errored=false` y `warnings=[]`, pero parser JSON lanzó `JSONDecodeError`. No se certifica aún el resultado.
 - Respaldo workflow: blob `b551ad2c011621a854636914a8020220dccdbcbf`; config: `a0563fda83462f8d862db655f7523fbd4cbc057d`.
 - Próximo: capturar stdout y stderr por separado, seleccionar JSON válido, fallar si no se puede interpretar y propagar código del linter/parser; repetir CI.
+
+## MAN-CP-MAN-UX-CSS-103 — cierre de validación semántica CSS (2026-12-05)
+- Commit de integración corregida: `45f342eb21c7e3fe77afe39553f33aaeb4d8048e`; run HTML5 `47540902420`, job `145738712617` SUCCESS.
+- Stylelint 16 con nueve reglas objetivas: `files=1 warnings=0 invalid_options=0 parse_errors=0 stylelint_exit=0`.
+- Captura corregida: stdout/stderr separados, JSON leído desde el canal válido; parser falla explícitamente si no hay JSON; errores del linter, opciones y parser CSS propagan fallo al job. La incidencia del primer intento queda registrada y resuelta.
+- Nu HTML Checker: exit 0, 154 informativos, 0 errores/0 warnings. JavaScript `node --check` 3/3 PASS. tinycss2: 0 errores de sintaxis.
+- CSS productivo intacto; no se necesitaron excepciones ni reformatos. Code Review favorable de config/workflow y manejo de errores.
+- Próximo: verificar Pages del commit; actualizar Plan UX013; continuar únicamente con verificaciones manuales Beta pendientes, sin repetir suites automatizadas sin cambios.

@@ -49,3 +49,14 @@ Auditoría completada. Integración pendiente.
 - Stylelint se ejecutó y generó JSON válido con `errored=false` y `warnings=[]`, pero la salida se emitió por stderr y el workflow redirigió solo stdout. El parser leyó un archivo vacío y produjo `JSONDecodeError`.
 - El step quedó SUCCESS de forma incorrecta porque el script terminó con el código 0 de Stylelint tras fallar el parser. La validación semántica no se considera aprobada hasta corregir la captura y hacer que el fallo del parser detenga el job.
 - No se detecta por este resultado ningún defecto CSS confirmado; el reporte debe procesarse antes de cerrar.
+
+
+## Corrección del reporte y QA final — 2026-12-05
+- Se corrige el workflow para capturar stdout y stderr por separado, analizar el canal que contenga JSON válido y fallar ante salida ilegible, advertencias Stylelint, opciones inválidas o parse errors. Ya no se oculta el fallo del parser con el código de salida del linter.
+- Run `47540902420`, job `145738712617`: SUCCESS.
+- Stylelint: `files=1 warnings=0 invalid_options=0 parse_errors=0 stylelint_exit=0`.
+- tinycss2: 0 errores de sintaxis CSS.
+- Nu HTML Checker: exit 0, 154 info, 0 errores y 0 warnings.
+- JavaScript: `node --check` 3/3 PASS.
+- Code Review: favorable; config limitada a nueve reglas semánticas objetivas; sin reglas de formato/orden; CSS productivo intacto.
+- **Estado:** COMPLETADA en alcance automatizado. UX013 global continúa abierta por accesibilidad manual/Beta.

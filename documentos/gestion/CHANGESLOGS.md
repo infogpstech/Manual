@@ -393,3 +393,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-CSS-103, incidencia del primer CI
 - Stylelint se ejecutó, pero emitió JSON por stderr; el parser leyó stdout vacío y falló. El workflow ocultó el fallo al salir con el código 0 del linter. Se registra como incidencia de instrumentación; el QA no se considera aprobado. Se corrige captura de ambos canales y propagación de errores.
+
+
+## 2026-12-05 — cierre MAN-UX-CSS-103
+- Stylelint 16 agregado a `qa-html5-manual.yml` con nueve reglas semánticas; el informe JSON se captura desde stdout/stderr y los fallos de parseo/lint detienen el job. Run 47540902420 SUCCESS: 1 CSS, 0 warnings, 0 opciones inválidas, 0 parse errors.
+- Nu HTML Checker 154 info/0 errores/0 warnings; tinycss2 0 errores; JS 3/3 PASS. CSS productivo sin cambios.

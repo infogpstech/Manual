@@ -17,3 +17,10 @@
 - Si ningún canal contiene JSON válido, fallar el step.
 - Propagar el código de Stylelint y los errores de análisis del reporte; nunca ocultar un error de parser con el exit code del linter.
 - Reejecutar el workflow y revisar el conteo real de warnings/errores.
+
+
+## Cierre — 2026-12-05
+- Stylelint 16 integrado en workflow y verificado: 1 archivo, 0 warnings, 0 opciones inválidas, 0 errores de parseo.
+- Captura robusta de stdout/stderr y propagación de errores; el defecto de instrumentación del primer intento quedó corregido.
+- Nu HTML Checker 0 errores/0 warnings; tinycss2 0 errores; JS 3/3 PASS.
+- No se modificó `assets/css/style.css`. MAN-UX-CSS-103 COMPLETADA para QA automatizado.
