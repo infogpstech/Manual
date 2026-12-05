@@ -1460,3 +1460,16 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — cierre de integración documental
+- **Estado:** binarios y explicación de lectura integrados; Beta visual pendiente.
+- Se publican las figuras originales Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP, con texto alternativo, pies y carga diferida.
+- M7 explica cómo leer por separado la tabla de relés, el esquema de fusibles y la referencia FUEL PUMP, y exige cotejo con manual/diagrama OEM exacto.
+- image17 permanece excluida hasta validar su correspondencia. No se publican pinouts ni procedimientos universales de corte.
+
+## MAN-WORD-MIGRATION-002 — revisión de Partes IV–VI
+- **Estado:** migración selectiva realizada; procedimientos dependientes de modelo bloqueados para publicación general.
+- Parte IV: relé para motocicletas y dos imágenes fuente integrados en M4 con alcance condicionado al modelo.
+- Partes V–VI: Push Start, corte de bomba, señales de mando y CDI auditados; no convertir secuencias de prueba/corte ni pines de relé en guía universal. Mantener referencias de M7 y M9 y escalar los casos sin documentación OEM.
+- Próximo bloque: revisar brechas de contenido común en Partes II–VI frente a M2–M7, sin duplicar lo ya presente.
