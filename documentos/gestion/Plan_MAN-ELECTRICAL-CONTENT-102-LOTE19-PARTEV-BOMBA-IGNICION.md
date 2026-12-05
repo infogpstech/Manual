@@ -21,3 +21,11 @@
 - Validar procedencia y correspondencia de los medios antes de publicación.
 - Integrar los binarios originales y generar previsualización responsive con estilos reales.
 - Continuar el cotejo de la siguiente sección fuente no cubierta.
+
+
+## Reconciliación de medios — 2026-12-05
+- **Estado:** integración binaria completada en el HEAD de trabajo.
+- image15/image16/image31 están publicadas como WebP en `assets/images/` y referenciadas en M7 §7.5 con alt y pie. La auditoría estática confirma carga diferida y CSS responsive con proporción conservada.
+- image17 sigue retenida hasta confirmar correspondencia exacta; image5/image6 se excluyen por marcas de agua.
+- **Criterio pendiente:** inspección visual real en móvil y escritorio y aceptación Beta. La inspección estática no sustituye esa prueba.
+- No se requieren cambios de producción adicionales para la integración de estos tres medios.
