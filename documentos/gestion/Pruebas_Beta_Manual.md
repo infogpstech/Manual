@@ -252,3 +252,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comprobar pies de figura, texto alternativo, proporción, legibilidad y responsive en móvil/escritorio.
 - [ ] Mantener image17 fuera de publicación hasta confirmar su correspondencia con el diagrama y la caja física.
 - [ ] Confirmar que el texto advierte que números, amperajes y ubicación son específicos del modelo/año.
+
+
+## M7 — lectura guiada de las referencias OEM (2026-12-05)
+- [ ] En navegador, comprobar que las dos figuras Ford aparecen inmediatamente después del ejemplo Ford y que los cuatro pasos de lectura se entienden en móvil/escritorio.
+- [ ] Confirmar que la figura Honda aparece junto a la referencia EFI y que el texto limita FUEL PUMP 10 A a Africa Twin 2022.
+- [ ] Verificar carga, proporción, legibilidad y texto alternativo de las tres imágenes WebP.
+- [ ] Confirmar que no se presenta image17 ni se sugieren pruebas de corte, puentes o pinouts universales.
