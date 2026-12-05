@@ -558,3 +558,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigen los estados históricos de la integración de image15/image16/image31: los tres WebP ya existen en `assets/images/` y están referenciados en M7 §7.5 con alt y pie.
 - Se actualizan la matriz de trazabilidad y la auditoría global. image17 permanece retenida; image5/image6 excluidas.
 - La revisión fue estática; la aceptación visual Beta en navegador móvil/escritorio y dispositivos reales sigue pendiente.
+
+
+## 2026-12-05 — reconciliación de verificación estática Beta M1/M2/M5/M7/M11
+- Se actualizaron las listas Beta para separar verificaciones de contenido/markup observables en el repositorio de pruebas visuales o prácticas que requieren navegador y dispositivos reales.
+- M1: GNSS/trilateración, GSM/LTE, A-GPS e identificadores IMEI/ICCID/canales autorizados verificados estáticamente.
+- M2: capacidades dependientes de configuración, tratamiento del conector GV75W dañado y remisión del GV58LAU a ficha técnica exacta verificados estáticamente.
+- M5: condiciones de resistencia/continuidad, medición de corriente en serie, límites del multímetro y devolución de punta al borne de voltaje/resistencia verificados estáticamente.
+- M7/M11: se mantienen separados los checks estáticos de los de navegador real. Responsive visual, legibilidad y práctica supervisada siguen pendientes.
