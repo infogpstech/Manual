@@ -10,11 +10,6 @@
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — resultado lote 13, Parte IV §5.5 (2026-12-05)
-- La lectura ampliada de M2 §2.3.1 (líneas 292–344) confirmó las cuatro ubicaciones de botón de pánico ya descritas por Parte IV §5.5.
-- El hallazgo inicial fue un falso positivo por inspección parcial de dos listas separadas por imágenes. No se modificó producción, no se creó backup ni se ejecutaron pruebas de implementación.
-- Lote 13 cerrado como CONTENIDO YA CUBIERTO. Continuar cotejo de otros bloques no auditados de Partes I–IV.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 14 M4 (2026-12-05)
 - HEAD de inicio: `7580d0af7f35c86013b177b25a753b4a42a254b3`; rama `redesign/manual-ux-2026-11-30`; `main` fuera del alcance.
 - Fuente: Parte III §2.5 «Elección de Cables y Terminales». Destino: M4 4.1.
@@ -267,3 +262,10 @@
 - Auditoría del harness `scripts/qa/accessibility-manual.cjs` (blob `64752b7eb453a7d236cddd6e73cd1530e1df124d`): el reporte conserva `incompleteRules` en JSON, pero el resumen final concatena `report.scans` (array) en vez de `report.scans.length`, por lo que el log muestra `[object Object]` repetidos. El Markdown solo muestra el conteo por scan, no enumera las reglas incomplete.
 - Alcance: corregir resumen del conteo y agregar un resumen agregado de reglas incomplete por ID, páginas, anchos y nodos, manteniendo los detalles completos en JSON. No cambiar criterios de aceptación ni ignorar findings.
 - Próximo: implementar, ejecutar QA de accesibilidad y revisar el resumen en logs; mantener explícito que axe incomplete requiere revisión manual.
+
+## MAN-CP-MAN-UX-A11Y-105-R1 — corregir sintaxis del resumen axe (2026-12-05)
+- Commit del cambio: `7c2e0a3b4199a12aa09b4d2bfec9d590aae1aa48`; workflow run `47541663899`, job `145741062546`.
+- La suite de accesibilidad falló al cargar `accessibility-manual.cjs`: `SyntaxError: Invalid or unexpected token` en el log final. El bloque de resumen insertó dos instrucciones console.log separadas por la secuencia literal `\\n` fuera de una cadena, no por un salto de línea JavaScript.
+- No se llegó a ejecutar axe; no hay resultado nuevo de accesibilidad. No afecta código productivo.
+- Backup exacto: blob `3ddcf7f644d0718a1ba378d77536b296aee3b537`.
+- Próximo: separar correctamente las dos instrucciones, validar sintaxis con node --check y repetir workflow.

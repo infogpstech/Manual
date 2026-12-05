@@ -29,3 +29,11 @@ No cambiar tags axe, páginas, viewports, criterios de contraste, criterios FAIL
 
 ## Estado
 Auditoría completada; implementación pendiente.
+
+
+## Primer intento de QA — 2026-12-05
+- Commit `7c2e0a3b4199a12aa09b4d2bfec9d590aae1aa48`; run `47541663899`; job `145741062546`.
+- El job instaló Playwright/axe y Chromium, inició servidor HTTP, pero falló al cargar el script con `SyntaxError: Invalid or unexpected token` en la zona final del resumen.
+- Causa: se insertó el texto literal `\\n` entre dos sentencias `console.log`, fuera de una cadena JavaScript.
+- axe no ejecutó los escaneos; no se interpreta el resultado como fallo de accesibilidad ni como PASS. Sin cambios productivos.
+- Corrección: separar las sentencias con salto de línea real, ejecutar `node --check` y repetir la suite.

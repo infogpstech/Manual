@@ -415,3 +415,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — inicio MAN-UX-A11Y-105
 - Auditoría del harness axe detecta que el log imprime el array de escaneos como `[object Object]` y el Markdown no agrega reglas incomplete. Se registra corrección de observabilidad, sin modificar criterios ni resultados de accesibilidad.
+
+
+## 2026-12-05 — MAN-UX-A11Y-105, incidencia de sintaxis
+- El primer workflow run 47541663899 no llegó a ejecutar axe: SyntaxError en accessibility-manual.cjs por secuencia literal `\\n` insertada entre sentencias console.log. Se registra como defecto del harness; corregir y repetir.

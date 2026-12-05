@@ -7595,3 +7595,10 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Hallazgo: M2 solo presenta «debajo del volante»; faltan tres alternativas de la fuente (tapa/panel desmontable, base/lateral del asiento, consola central/apoyabrazos).
 - Auditoría y plan creados en este commit. Sin cambios productivos.
 - Próximo: crear backup exacto de M2, insertar solo las tres alternativas y ejecutar comparación, Code Review y QA.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registro previo a corrección de sintaxis del resumen axe
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — resultado lote 13, Parte IV §5.5 (2026-12-05)
+- La lectura ampliada de M2 §2.3.1 (líneas 292–344) confirmó las cuatro ubicaciones de botón de pánico ya descritas por Parte IV §5.5.
+- El hallazgo inicial fue un falso positivo por inspección parcial de dos listas separadas por imágenes. No se modificó producción, no se creó backup ni se ejecutaron pruebas de implementación.
+- Lote 13 cerrado como CONTENIDO YA CUBIERTO. Continuar cotejo de otros bloques no auditados de Partes I–IV.

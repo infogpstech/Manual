@@ -77,10 +77,11 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 ## MAN-UX-A11Y-105 — resumen accionable de reglas axe incomplete
-- **Fase:** auditoría completada; ajuste del harness pendiente.
+- **Fase:** ajuste aplicado; corrección de sintaxis pendiente.
 - **Hallazgo:** `scripts/qa/accessibility-manual.cjs` guarda los detalles `incompleteRules` en JSON, pero el log final concatena `report.scans` (array) en lugar de `report.scans.length`, generando `[object Object]`. El Markdown no lista reglas incomplete agregadas.
 - **Alcance:** corregir conteo de escaneos y agregar resumen agregado por regla (ID), páginas, viewports y número de nodos; conservar detalle íntegro JSON. No cambiar axe tags, umbrales, reglas, páginas, viewports ni criterio REVIEW/FAIL.
 - **Restricciones:** no descargar el artefacto de 55 MB solo para extraer JSON; revisar logs compactos. No convertir incomplete en PASS ni ocultar findings.
 - **Respaldo:** blob `64752b7eb453a7d236cddd6e73cd1530e1df124d`.
 - **Auditoría:** `Auditoria_MAN-UX-A11Y-105.md`; **Plan:** `Plan_MAN-UX-A11Y-105.md`.
-- **Aceptación:** log muestra cantidad real de escaneos; resumen identifica reglas/páginas/anchos/nodos; JSON conserva detalle; CI no debilita criterios; Code Review favorable.
+- **Primer QA:** run 47541663899 falló al cargar el script por `SyntaxError: Invalid or unexpected token`; las dos instrucciones console.log quedaron separadas por `\\n` literal en vez de un salto de línea real. axe no llegó a ejecutarse; no se registra como PASS.
+- **Aceptación:** corregir sintaxis, validar con node --check y repetir workflow; log muestra cantidad real de escaneos y resumen de reglas/páginas/anchos/nodos; JSON conserva detalle; CI no debilita criterios; Code Review favorable.
