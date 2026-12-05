@@ -74,3 +74,16 @@
 - image17.png (755×947): fotografía de la caja de fusibles en el mismo contexto de fuente; confirmar variante antes de publicar.
 - image8.jpeg (1626×3629) e image9.jpg (4096×3072): fotos de cableado/caso específico; no se publican ni generalizan sin identificación y validación.
 - Las figuras sin marca de agua no se han integrado todavía en assets; conservarlas pendientes hasta confirmar procedencia y correspondencia exacta.
+
+
+## Actualización de inspección visual — 2026-12-05 / Lote 20, Parte V
+- image22.png: cable mecánico de apagado en vehículo pesado; no se identifica el modelo, conservar como referencia no publicable hasta validar.
+- image23.png: esquema genérico de relé con terminales 30/85/86/87a; excluir del manual como pinout genérico.
+- image25.png: fusilera de motocicleta con referencia IGNITION 15 A; no se identifica modelo/año, no publicar el amperaje como regla.
+- image26.png: botón Kill Switch en manillar; modelo no identificado.
+- image27.png: vista de entrada/salida del mando Kill Switch; modelo no identificado, sin asignaciones de color.
+- image28.png: arnés de Yamaha WR155; caso específico, no generalizar colores ni terminales.
+- image29.png: QR sin destino/contenido verificable; excluir.
+- image30.jpg: señal Shock en conector con referencia de color; modelo no identificado, no publicar el color como asignación.
+- image31.png: caja de fusibles Honda Africa Twin 2022; identifica FUEL PUMP de 10 A. Ejemplo específico que requiere conservar marca/modelo/año en su pie y alt.
+- No se integran binarios en esta actualización; queda pendiente comprobar procedencia y publicar solo medios que mantengan contexto y trazabilidad.

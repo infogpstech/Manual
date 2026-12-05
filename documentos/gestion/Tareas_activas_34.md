@@ -159,3 +159,16 @@ Base protegida: `main` (NO MODIFICAR).
 - **Respaldo exacto M7:** blob `ac6d43ff76d4df4b62e4322c9800601fd9c7e358` (igual al blob previo `ac6d43ff76d4df4b62e4322c9800601fd9c7e358`).
 - **Pendientes:** confirmar procedencia y correspondencia de las figuras publicables; integrar los binarios originales; crear previsualización responsive de la sección ilustrada; continuar con la siguiente brecha fuente no bloqueada.
 - **Pruebas:** inspección directa de texto fuente y de los activos originales; revisión estática focalizada del HTML. No se ejecutaron suites automatizadas locales ni GitHub Actions.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 20, Parte V / bloqueo de arranque y motocicletas
+- **Estado:** IMPLEMENTACIÓN TEXTUAL COMPLEMENTARIA; medios visuales específicos pendientes de validación e integración.
+- **Fuente:** `Manual Borrador_parte V.docx`, §§6.5.4–6.5.5; artifact de extracción 15596249451 / run 46871152142.
+- **Destino:** `modulos/modulo7.html`, panel 7.5.
+- **Hallazgos:** el texto existente resumía el bloqueo de arranque y las alternativas de motocicletas, pero no diferenciaba la señal START de la alimentación del switch, ni explicaba la localización orientativa de fusibles, el Kill Switch y las precauciones de acceso.
+- **Implementación:** se añadieron esos criterios como información orientativa, no como procedimiento de cableado; se incorporó la advertencia de no conectar directamente la salida GPS a la señal Shock y el ejemplo Honda Africa Twin 2022 (FUEL PUMP 10 A) limitado a ese modelo/año.
+- **Medios inspeccionados:** image22 (cable mecánico de apagado, modelo no identificado); image25 (fusilera de motocicleta con IGNITION 15 A, modelo no identificado); image26–27 (Kill Switch y entrada/salida, modelo no identificado); image28 (arnés Yamaha WR155, no generalizar colores); image30 (señal Shock con color/conductor no generalizable); image31 (Honda Africa Twin 2022, FUEL PUMP 10 A). image23 excluida como diagrama genérico de terminales de relé; image29 es un QR sin contenido verificable.
+- **Respaldo exacto M7:** blob `f19f802ea64c3a9162c35d0151750b1a33384887` (blob de producción previo `f19f802ea64c3a9162c35d0151750b1a33384887`).
+- **Restricciones:** sin pinouts, colores, instrucciones de corte, pruebas con motor en marcha ni asignaciones universales. No se añadieron diagramas genéricos.
+- **Pruebas:** cotejo del texto fuente, inspección visual de medios y revisión estática focalizada del HTML; sin suites automatizadas locales ni GitHub Actions.
+- **Pendientes:** integrar solo las imágenes con procedencia/variante confirmadas y crear mockup responsive; continuar con la siguiente sección fuente no integrada.

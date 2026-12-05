@@ -6232,3 +6232,13 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Respaldo M7: blob `ac6d43ff76d4df4b62e4322c9800601fd9c7e358`.
 - Revisión: lectura del DOCX extraído, inspección visual de los activos seleccionados, dimensiones y revisión focalizada del HTML. No se ejecutaron suites automatizadas locales ni GitHub Actions.
 - Estado: texto complementario implementado; publicación de imágenes y previsualización responsive pendientes de validación de procedencia/variante e integración binaria.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 20 / Parte V: bloqueo de arranque y motocicletas (2026-12-05)
+- Fuente: Parte V DOCX §§6.5.4–6.5.5; artifact 15596249451 / run 46871152142.
+- M7 ya describía que el bloqueo de arranque impide un nuevo encendido y que las motocicletas pueden utilizar ignición, Kill Switch, Shock o EFI. Faltaban la distinción conceptual entre señal START y alimentación del switch, los criterios de localización orientativa de fusilera, el tratamiento específico del Kill Switch y las precauciones de acceso.
+- Cambio: se amplió el contenido sin convertirlo en instrucciones de conexión. Se añadió la advertencia de no conectar directamente la salida GPS a la señal Shock por el riesgo de apagado durante la marcha; se documentó el ejemplo Honda Africa Twin 2022 con referencia FUEL PUMP de 10 A, limitado a ese modelo/año.
+- Medios revisados: image22 cable mecánico (modelo no identificado); image25 fusilera con IGNITION 15 A (modelo no identificado); image26–27 Kill Switch y sus conductores (modelo no identificado); image28 arnés Yamaha WR155 (colores no generalizables); image30 señal Shock (no generalizar color); image31 fusilera Honda Africa Twin 2022 con FUEL PUMP 10 A. image23 excluida como diagrama genérico de terminales; image29 QR sin contenido verificable.
+- Backup M7: `f19f802ea64c3a9162c35d0151750b1a33384887`; blob previo: `f19f802ea64c3a9162c35d0151750b1a33384887`.
+- Revisión estática/manual y visual de fuentes. Sin suites automatizadas locales ni GitHub Actions.
+- Estado: texto complementario integrado; imágenes pendientes de procedencia/variante e integración binaria.

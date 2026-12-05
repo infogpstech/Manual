@@ -431,3 +431,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cambio: se amplían los criterios de lectura de alimentación de bomba (tradicional, tipo ignición y temporizada) y localización de fusibles/relés de ignición; se documenta el ejemplo Ford Territory 2025 (RY02 y F29 10 A) con alcance específico.
 - No se modificaron CSS, JavaScript, otros módulos ni diagramas. No se agregaron pinouts, colores ni instrucciones de corte exploratorio.
 - Medios originales inspeccionados; image5/image6 excluidas por marca de agua. La integración de image15–17 permanece pendiente.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 20 / Parte V
+- M7 §7.5 amplía bloqueo de arranque y motocicletas: START frente a alimentación del switch, localización orientativa de fusilera, Kill Switch, señal Shock, EFI y precauciones de acceso.
+- Se documenta Honda Africa Twin 2022 FUEL PUMP 10 A como ejemplo exclusivo del modelo/año.
+- Sin pinouts, colores, procedimientos de corte ni cambios en CSS/JS/otros módulos. Imágenes pendientes de validación e integración.
