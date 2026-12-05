@@ -286,3 +286,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-SOURCE-EXTRACT-IDEMPOTENCE-004
 - Run 47522657129 SUCCESS: compilación Python/self-test PASS, extracción y mapeo SUCCESS, inventario 645 filas/0 errores y paridad Word→HTML de 35 bloques.
 - Los integradores productivos M3/M5/M7, ST-907, Dashcam y motocicletas fueron omitidos por el modo `[parity-only]`; sin escrituras ni commits automáticos.
+
+
+### QA final del cambio M4 §4.4.7 — run 47522222483
+- Responsive Chromium: SUCCESS, `QA PASS: 136 ejecuciones; 0 incidencias`.
+- Navegación/teclado: SUCCESS, `230/230`.
+- axe-core: SUCCESS, 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios. El informe mantiene estado REVIEW por comprobaciones incomplete; no se declara certificación WCAG global.
+- HTML5 run 47522222484: SUCCESS, 154 informativos, 0 errores, 0 warnings; CSS tinycss2 0 errores.
+- Pages build/deploy run 47522221647: SUCCESS.
+- Artefacto visual de 244,980,691 bytes no descargado; se conservaron logs compactos y resultados resumidos.

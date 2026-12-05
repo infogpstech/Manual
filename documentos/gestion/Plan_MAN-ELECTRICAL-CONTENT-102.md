@@ -307,3 +307,9 @@ Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M
 - M4 §4.4.2 y §4.4.7 cierran las brechas de puesta en marcha e imágenes de evidencia por servicio, con protección de datos sensibles en repositorio público.
 - HTML5 final de la adenda: run 47522222484 SUCCESS; 154 info, 0 errores, 0 warnings; CSS 0 errores.
 - Estado: COMPLETADO para migración documental general segura. Validación OEM de medios retenidos y pruebas Beta físicas/lector de pantalla continúan como seguimientos independientes.
+
+
+## Evidencia final de QA del Lote 16
+- Run responsive `47522222483`: 136/136, 0 incidencias; navegación/teclado 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias, estado REVIEW por incomplete.
+- HTML5 `47522222484`: 154 info, 0 errores/0 warnings; CSS 0 errores. Pages build/deploy `47522221647` SUCCESS.
+- No se descargó el artefacto visual de ~245 MB.

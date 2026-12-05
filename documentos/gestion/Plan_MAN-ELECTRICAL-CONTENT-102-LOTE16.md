@@ -39,3 +39,9 @@
 - HTML5 run 47522222484 SUCCESS: Nu HTML Checker 154 informativos, 0 errores, 0 warnings; CSS 0 errores.
 - Sin suites responsive/axe repetidas para este cambio textual. No se declara Beta física ni lector de pantalla como ejecutados.
 - Las exclusiones OEM y de medios sin procedencia/licencia/compatibilidad verificadas permanecen en sus auditorías independientes.
+
+
+## Evidencia final de QA — Lote 16
+- Responsive 136 ejecuciones/0 incidencias; navegación/teclado 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete, sin declarar WCAG global).
+- HTML5 154 informativos/0 errores/0 warnings; CSS 0 errores; Pages build/deploy SUCCESS.
+- Artefacto visual de ~245 MB conservado en Actions, sin descarga local.

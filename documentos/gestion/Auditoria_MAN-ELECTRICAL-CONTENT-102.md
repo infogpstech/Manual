@@ -394,3 +394,12 @@ Estado: auditoría completada; plan registrado; implementación y QA pendientes.
 - Los lotes anteriores mantienen sus evidencias de QA y Code Review en sus registros respectivos.
 
 **Resultado:** migración y cotejo documental general de MAN-ELECTRICAL-CONTENT-102 COMPLETADOS en el alcance aplicable y seguro. No se declara validación OEM ni Beta física donde no existe evidencia.
+
+
+### QA final del cambio M4 §4.4.7 — run 47522222483
+- Responsive Chromium: SUCCESS, `QA PASS: 136 ejecuciones; 0 incidencias`.
+- Navegación/teclado: SUCCESS, `230/230`.
+- axe-core: SUCCESS, 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios. El informe mantiene estado REVIEW por comprobaciones incomplete; no se declara certificación WCAG global.
+- HTML5 run 47522222484: SUCCESS, 154 informativos, 0 errores, 0 warnings; CSS tinycss2 0 errores.
+- Pages build/deploy run 47522221647: SUCCESS.
+- Artefacto visual de 244,980,691 bytes no descargado; se conservaron logs compactos y resultados resumidos.

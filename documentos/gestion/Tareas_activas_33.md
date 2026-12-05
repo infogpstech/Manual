@@ -352,7 +352,7 @@ Fecha: 2026-12-04.
 ### Cierre Lote 16 — MAN-ELECTRICAL-CONTENT-102 (2026-12-05)
 - Parte VII §8.3 cotejada con la fuente primaria y resumida en M4 §4.4.7 para Tracklink y ControlCar; se protege la evidencia con identificadores, formularios y ubicación sensible debido a que el repositorio es público.
 - HTML5 run `47522222484` SUCCESS: Nu HTML Checker 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores.
-- Lote 16 COMPLETADO para cotejo documental e implementación. Beta física/lector de pantalla y validaciones OEM de medios excluidos siguen pendientes de forma independiente.
+- Lote 16 COMPLETADO para cotejo documental e implementación. Beta física/lector de pantalla y validaciones OEM de medios excluidos siguen pendientes de forma independiente. Artefacto visual ~245 MB no descargado.
 - Integridad de rama: `53c1195` restauró el árbol completo tras detectar el error de base_tree en el commit intermedio `429b5b6`. Compare `7dc4b80...53c1195`: solo seis archivos modificados; `main` sin cambios.
 
 
@@ -365,5 +365,5 @@ Fecha: 2026-12-04.
 
 ### Cierre global MAN-ELECTRICAL-CONTENT-102 — 2026-12-05
 - Partes I–IV: lotes 1–15 completados. Partes V–VII: lote 16 completado y adenda fotográfica implementada en M4 §4.4.7.
-- Última validación puntual: HTML5 run 47522222484 SUCCESS, 154 informativos, 0 errores/0 warnings; CSS 0 errores.
+- QA final: responsive run 47522222483 136/136 sin incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); HTML5 run 47522222484 154 info/0 errores/0 warnings; CSS 0 errores; Pages run 47522221647 SUCCESS.
 - La migración general segura queda COMPLETADA. Los pinouts/cortes/diagramas específicos sin validación OEM, medios sin licencia/procedencia confirmada y pruebas Beta físicas/lector de pantalla quedan como seguimientos separados.

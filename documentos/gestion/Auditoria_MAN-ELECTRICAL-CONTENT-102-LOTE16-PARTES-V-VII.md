@@ -88,3 +88,12 @@ Se recuperó y examinó el texto extraído de `Manual Borrador_parte VII.docx.tx
 - No se ejecutó una suite responsive/axe adicional para esta modificación exclusivamente textual. El workflow visual iniciado por el push no se usa como criterio de aceptación de esta adenda.
 - Lote 16 queda COMPLETADO en su alcance documental y de validación HTML5; quedan aparte las pruebas físicas/Beta y las validaciones OEM de medios excluidos.
 - Integridad del árbol: el commit intermedio `429b5b6` se creó con una base de árbol incorrecta y generó una instantánea incompleta. Se restauró inmediatamente con `53c1195`, usando el árbol completo de su padre. La comparación entre `7dc4b80` y `53c1195` confirma únicamente seis archivos modificados; todos los demás archivos del repositorio están presentes. La rama `main` no fue modificada.
+
+
+### QA final del cambio M4 §4.4.7 — run 47522222483
+- Responsive Chromium: SUCCESS, `QA PASS: 136 ejecuciones; 0 incidencias`.
+- Navegación/teclado: SUCCESS, `230/230`.
+- axe-core: SUCCESS, 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios. El informe mantiene estado REVIEW por comprobaciones incomplete; no se declara certificación WCAG global.
+- HTML5 run 47522222484: SUCCESS, 154 informativos, 0 errores, 0 warnings; CSS tinycss2 0 errores.
+- Pages build/deploy run 47522221647: SUCCESS.
+- Artefacto visual de 244,980,691 bytes no descargado; se conservaron logs compactos y resultados resumidos.
