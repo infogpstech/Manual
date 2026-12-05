@@ -179,3 +179,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (implementación lote 14)
 - Archivo: `modulos/modulo4.html`, panel 4.1. Dos líneas añadidas, cero eliminadas. Backup M4: `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
 - Cambio: criterio general de calibre según corriente/especificaciones, aislamiento adecuado y no sustitución por conductor de menor capacidad. Calibres 16/22 y color café no migrados sin validación específica. QA pendiente.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre auditoría lote 15)
+- Parte IV §5.3 y §6.2–6.5 revisados. Se excluyen asignaciones de cables/pines y procedimientos de corte no validados para modelo/arnés/vehículo; M7 conserva validación OEM y métodos no invasivos. Sin cambios productivos.

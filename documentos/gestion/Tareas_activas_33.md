@@ -247,3 +247,11 @@ Fecha: 2026-12-04.
 
 
 - **Implementación lote 14:** M4 4.1 incorpora el criterio general de selección del calibre según corriente/especificaciones y aislamiento adecuado. No se migran los valores 16/22 ni color café sin validación técnica. Backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`; diff preparado de dos líneas añadidas, cero eliminadas. Code Review/QA pendientes.
+
+
+### Lote 15 — Parte IV §5.3 y §6.2–6.5: conexiones de relé y corte de ignición (2026-12-05)
+- **Estado:** AUDITORÍA COMPLETADA; sin cambios productivos.
+- **Hallazgo:** la fuente contiene asignaciones específicas de cables blanco/café a pines 85/30 sin identificar de forma suficiente modelo, variante de arnés, relé o diagrama OEM. También describe pruebas y cortes de ignición que no deben trasladarse como procedimiento general.
+- **Decisión:** no migrar esos pasos hasta disponer de validación técnica específica. Mantener M7 7.2.3: confirmación documental y métodos no invasivos autorizados; no realizar cortes de prueba.
+- **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE15-PARTEIV.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE15.md`.
+- **Siguiente:** continuar el cotejo de bloques fuente aún no auditados, priorizando contenido que pueda trasladarse sin crear reglas eléctricas universales.

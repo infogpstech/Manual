@@ -1965,3 +1965,10 @@
 - Se inserta en 4.1 un subtítulo y un párrafo: selección del calibre según corriente requerida/especificaciones y aislamiento adecuado; no sustituir por conductor de menor capacidad.
 - No se incluyen calibres 16/22 ni color café por falta de validación técnica universal.
 - Diff preparado: dos líneas añadidas, cero eliminadas. Code Review y QA pendientes.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 15, Parte IV (2026-12-05)
+- Se revisaron las asignaciones específicas de relé de Parte IV §5.3 y las instrucciones de identificación/corte de §6.2–6.5.
+- No se migran asignaciones de cables blanco/café a pines 85/30 ni procedimientos de corte/prueba por falta de identificación suficiente del equipo, arnés, relé y diagrama OEM; M7 mantiene el criterio de validación documental y métodos no invasivos autorizados.
+- §6.5 Smart Key está cubierto conceptualmente en M7 con validación según arquitectura.
+- Lote 15 cerrado como exclusión técnica documentada; sin cambios productivos ni QA de implementación.

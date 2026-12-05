@@ -310,3 +310,12 @@ Se añadió una nota de distribución de componentes en el bloque de tendido del
 - Se excluyen los valores fuente calibre 16 café y calibre 22 como estándar universal por falta de datos técnicos que permitan validarlos para todas las configuraciones.
 - Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE14-PARTEIII.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE14.md`.
 - Estado: auditoría completada; implementación pendiente.
+
+
+## Lote 15 — Parte IV §5.3 y §6.2–6.5, revisión de conexiones específicas y procedimientos de corte (2026-12-05)
+- Se cotejaron las instrucciones de conexión de cables blanco/café a terminales 85/30 del relé y los procedimientos de identificación/corte de ignición con M4/M7.
+- La asignación de cables y terminales de §5.3 no identifica modelo exacto de GPS/arnés, variante de relé ni diagrama de vehículo; no se migra como regla general porque puede entrar en conflicto con otras configuraciones documentadas.
+- Las instrucciones de prueba mediante corte, separación de extremos y conexión posterior de §6.2–6.4 no se trasladan: M7 ya exige confirmación documental y métodos no invasivos autorizados, y prohíbe cortes de prueba.
+- §6.5 Smart Key se considera cubierto conceptualmente por M7 con variación por arquitectura y validación OEM.
+- Resultado: sin cambios productivos; los detalles de conexión/corte quedan sujetos a validación técnica específica y no bloquean contenido independiente.
+- Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE15-PARTEIV.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE15.md`.

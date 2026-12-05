@@ -254,3 +254,7 @@ Cotejo completado. M2 §2.3.1 ya contiene las cuatro ubicaciones de la fuente, a
 
 ## Lote 14 — Parte III §2.5 / M4
 Añadir un único párrafo en 4.1 que establezca selección de calibre según corriente requerida, especificaciones aplicables y aislamiento adecuado; no sustituir por conductor de menor capacidad. No migrar calibre 16/22 ni color café sin validación técnica. Backup exacto, diff acotado, Code Review y QA requeridos.
+
+
+## Lote 15 — Parte IV §5.3 y §6.2–6.5 / M4–M7
+Auditar las conexiones específicas de relé y las instrucciones de identificación/corte de ignición. No trasladar asignaciones de cables a 85/30 ni pasos de corte/prueba sin diagrama OEM, modelo de GPS/arnés, variante del relé y validación técnica. Mantener la exigencia de métodos no invasivos autorizados de M7. Registrar exclusiones; sin cambios productivos.
