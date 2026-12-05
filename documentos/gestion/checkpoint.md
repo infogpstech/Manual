@@ -10,13 +10,6 @@
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 13 M2 (2026-12-05)
-- HEAD de inicio: `3bca3c76f50824840919a921fd4bec7e644f90bc`; rama `redesign/manual-ux-2026-11-30`; `main` permanece fuera del alcance.
-- Fuente: Parte IV §5.5, ubicaciones del botón de pánico. Destino: M2 §2.3.1.
-- Hallazgo: M2 solo presenta «debajo del volante»; faltan tres alternativas de la fuente (tapa/panel desmontable, base/lateral del asiento, consola central/apoyabrazos).
-- Auditoría y plan creados en este commit. Sin cambios productivos.
-- Próximo: crear backup exacto de M2, insertar solo las tres alternativas y ejecutar comparación, Code Review y QA.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — resultado lote 13, Parte IV §5.5 (2026-12-05)
 - La lectura ampliada de M2 §2.3.1 (líneas 292–344) confirmó las cuatro ubicaciones de botón de pánico ya descritas por Parte IV §5.5.
 - El hallazgo inicial fue un falso positivo por inspección parcial de dos listas separadas por imágenes. No se modificó producción, no se creó backup ni se ejecutaron pruebas de implementación.
@@ -267,3 +260,10 @@
 - Stylelint: 1 archivo, 0 warnings/opciones inválidas/parse errors. tinycss2: 0 errores. Nu HTML Checker: 154 info, 0 errores/0 warnings. `node --check` 3/3 PASS.
 - Pages del commit `70394239fe358ab977a184fdc3d8a57ecdc62f65` sigue en ejecución al registrar este checkpoint.
 - Próximo: confirmar Pages; continuar revisión de accesibilidad manual/Beta, que no puede certificarse mediante CI.
+
+## MAN-CP-MAN-UX-A11Y-105 — hacer accionable el resumen de axe incomplete (2026-12-05)
+- HEAD de inicio: `86f93f3b8e715888bb4e6aaf673a955a1fe99a2f`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` intacta.
+- MAN-UX-CSS-103 y MAN-UX-JS-104 completadas en QA automatizado; UX013 sigue abierta por revisión manual de accesibilidad/Beta.
+- Auditoría del harness `scripts/qa/accessibility-manual.cjs` (blob `64752b7eb453a7d236cddd6e73cd1530e1df124d`): el reporte conserva `incompleteRules` en JSON, pero el resumen final concatena `report.scans` (array) en vez de `report.scans.length`, por lo que el log muestra `[object Object]` repetidos. El Markdown solo muestra el conteo por scan, no enumera las reglas incomplete.
+- Alcance: corregir resumen del conteo y agregar un resumen agregado de reglas incomplete por ID, páginas, anchos y nodos, manteniendo los detalles completos en JSON. No cambiar criterios de aceptación ni ignorar findings.
+- Próximo: implementar, ejecutar QA de accesibilidad y revisar el resumen en logs; mantener explícito que axe incomplete requiere revisión manual.

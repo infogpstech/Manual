@@ -179,3 +179,9 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - Se declararon como readonly los globals estándar `CSS` y `DOMParser` tras comprobar sus usos; ningún cambio en scripts productivos.
 - Stylelint 0 warnings; tinycss2 0 errores; Nu HTML Checker 154 info/0 errores/0 warnings; node --check 3/3 PASS.
 - UX013-B queda completada en comprobaciones automatizadas de sintaxis/lint y diagnóstico de consola. UX013 global sigue abierta por lector de pantalla, revisión de frames externos M7 y pruebas Beta en dispositivos reales. No se declara conformidad WCAG global.
+
+
+## Continuidad UX013-E — detalle de axe incomplete (2026-12-05)
+- Axe automatizado mantiene 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; estado REVIEW por reglas incomplete. Contraste runtime M2/M8/M10/M12 ya se midió por separado; M7 contiene iframe cross-origin.
+- Se inicia MAN-UX-A11Y-105 para hacer visible en logs/Markdown el resumen agregado de reglas incomplete, páginas, viewports y nodos, sin descargar el artifact grande ni alterar el criterio REVIEW.
+- Lector de pantalla, revisión del iframe externo y pruebas físicas continúan pendientes de Beta.

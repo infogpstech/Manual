@@ -411,3 +411,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-UX-JS-104
 - ESLint 9 integrado en `qa-html5-manual.yml` con reglas objetivas y globals explícitas. Run 47541337201 SUCCESS: 3 archivos, 0 errores/0 warnings/0 fatales. No se modificaron scripts productivos.
 - Se mantienen node --check, Stylelint, tinycss2 y Nu HTML Checker; todos PASS. CSS/JS productivos intactos.
+
+
+## 2026-12-05 — inicio MAN-UX-A11Y-105
+- Auditoría del harness axe detecta que el log imprime el array de escaneos como `[object Object]` y el Markdown no agrega reglas incomplete. Se registra corrección de observabilidad, sin modificar criterios ni resultados de accesibilidad.
