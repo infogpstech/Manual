@@ -182,3 +182,17 @@
 - M7 7.5 añade criterio de control de bobina de relé solo cuando OEM lo autorice, advierte de fusibles/relés compartidos, separa señal BCM de alimentación general y precisa variantes Push Start.
 - No se migran pruebas exploratorias, colores/pines ni procedimientos de corte no verificados.
 - **Estado:** cambios preparados; Code Review y QA pendientes.
+
+
+## QA y Code Review — lote 8 M2/M7 (2026-12-05)
+- Commit `130e6fd37fa5860778535e197dd990ac0ad96f0e`; backups previos M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3` y M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
+- Code Review favorable; diff limitado a las aclaraciones planificadas.
+- Nu HTML Checker run `47456146451`: 0 errores, 0 warnings, 154 informativos. CSS tinycss2: 0 errores.
+- Chromium run `47456146472`: responsive 136/136 PASS, 0 incidencias; navegación/teclado PASS.
+- Axe: 26 escaneos, 0 violaciones, 0 críticos/serios. Incomplete M2: captions de dos figuras con fondo parcialmente cubierto; M7: iframes externos no evaluados por axe; también incomplete en M8/M10/M12. Sin errores de página.
+- Pages build/deploy run `47456145395`: SUCCESS. Lote 8 COMPLETADO; no se declara conformidad WCAG global.
+
+## Inicio lote 9 — Parte VI (2026-12-05)
+- M9 cubre restricciones de vehículos 6.5.6; M4 terminales/empalmes 6.6; M7 positivo constante 6.7; M2 antena/micrófono 6.10; M7 apertura 6.9.
+- Omisión confirmada en 6.8: la entrada IGN del GPS debe ser independiente del circuito usado para el bloqueo y no interrumpirse al activar la función.
+- No se copiará la cifra fija de fusible 10 A sin verificar equipo, conductor y protección. Próximo: backup M7 y aclaración 7.2.1/7.2.3.

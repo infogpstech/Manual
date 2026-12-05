@@ -121,3 +121,19 @@ Fecha: 2026-12-04.
 - Backups exactos previos: M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`.
 - Blobs modificados: M2 `114b1b08eaabbf52754737103224598bab58ec37`; M7 `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`.
 - **Estado:** implementación preparada; Code Review y QA pendientes.
+
+
+### Cierre lote 8 — M2/M7 (2026-12-05)
+- Estado: COMPLETADO. Commit funcional `130e6fd37fa5860778535e197dd990ac0ad96f0e`.
+- M2 2.4 corrige la afirmación universal sobre BCM; M7 7.2.2 amplía señales y ubicaciones de apertura y salida UNLOCK postventa; M7 7.5 precisa relé/fusible, BCM y Push Start.
+- Backups exactos previos: M2 `4f835def9349abb5af26a8db0d4ab90b5cd5ceb3`; M7 `4f108d2c9cff31db47c40350a25ce4f1532ab2e6`. Code Review favorable.
+- QA: HTML5 0 errores/0 warnings (154 info); CSS 0 errores; responsive 136/136 PASS, 0 incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones y 0 críticos/serios. Incomplete en leyendas M2 e iframes M7, además de M8/M10/M12. Estado global axe REVIEW, no certificación WCAG. Pages build SUCCESS.
+- **Siguiente:** lote 9, cotejo Parte VI 6.5.6–6.10.
+
+### Lote 9 — auditoría Parte VI (inicio 2026-12-05)
+- 6.5.6: restricciones de vehículos especiales ya cubiertas por M9 9.1/9.3.
+- 6.6: terminales remachables y empalmes tipo T cubiertos por M4.
+- 6.7: positivo constante/Sleep Mode cubiertos por M7 7.2.1. No migrar la cifra fija «10 A o superior» sin validar equipo, calibre y protección.
+- 6.8: M7 cubre ACC/IGN/START, pero falta aclarar que la entrada IGN del GPS debe ser independiente del circuito interrumpido por el bloqueo y no desaparecer al activarlo.
+- 6.9: apertura actualizada en lote 8; 6.10: antena y micrófono cubiertos por M2 2.3.2/2.3.3.
+- Próximo cambio: añadir en M7 7.2.1 dimensionamiento de protección según fabricante y en 7.2.3 independencia de la entrada IGN.

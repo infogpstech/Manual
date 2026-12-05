@@ -2531,3 +2531,12 @@
 - M7 7.2.2 incorpora tipos de señal, ubicaciones orientativas y uso condicionado de salida UNLOCK de alarma postventa.
 - M7 7.5 amplía criterios de relé/fusible, BCM y Push Start con restricciones OEM.
 - Backups M2/M7 preservados antes de modificar. QA y Code Review pendientes.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (cierre lote 8)
+- HTML5 0 errores/0 warnings (154 informativos); CSS 0 errores; responsive 136/136 sin incidencias; navegación/teclado PASS; axe 26 escaneos, 0 violaciones/0 críticos-serios. Incomplete en captions M2 e iframes M7 y otros módulos; REVIEW global.
+- Pages build/deploy SUCCESS. Backups M2/M7 preservados y Code Review favorable. Lote 8 completado.
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 9 Parte VI)
+- M9/M4/M2 cubren restricciones, terminales/empalmes y periféricos; M7 cubre parcialmente alimentación e ignición.
+- Falta explicitar que la entrada IGN del GPS sea independiente del circuito de bloqueo. La cifra 10 A de la fuente no se adopta sin validación de equipo y conductor.

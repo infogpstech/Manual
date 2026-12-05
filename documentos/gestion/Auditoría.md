@@ -6167,3 +6167,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se amplía M7 con arquitectura de señales de apertura, alarma postventa UNLOCK, criterios relé/fusible y separación entre señal de control BCM y alimentación del módulo.
 - Backups exactos M2/M7 creados antes de editar. Sin instrucciones de corte exploratorio ni pines/colores no verificados.
 - QA y Code Review pendientes.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — cierre lote 8 e inicio lote 9 (2026-12-05)
+- Lote 8: HTML5 0 errores/0 warnings, CSS 0 errores, responsive 136/136 PASS, navegación/teclado PASS, axe 0 violaciones/0 críticos-serios; incomplete M2/M7 y otros módulos.
+- Se confirma la omisión de que la entrada IGN del GPS debe ser independiente del circuito de bloqueo.
+- La fuente fija 10 A o superior no se adopta sin validar especificación del equipo y calibre. Se prepara actualización M7 7.2.1/7.2.3 con backup previo.

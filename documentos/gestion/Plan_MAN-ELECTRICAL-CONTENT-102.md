@@ -173,3 +173,15 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - M7 7.2.2 aclara arquitectura de señal de apertura, ubicaciones documentales orientativas y salida UNLOCK de alarmas postventa.
 - M7 7.5 amplía criterios de selección relé/fusible, BCM y Push Start sin añadir pines, colores ni procedimientos de corte exploratorio.
 - Backups de ambos módulos creados antes de editar; QA y Code Review pendientes.
+
+
+## Cierre lote 8 — M2/M7 (2026-12-05)
+- Code Review favorable; backups exactos conservados.
+- HTML5 0 errores/0 warnings (154 info); CSS 0 errores; responsive 136/136 PASS; navegación/teclado PASS; axe 26 escaneos, 0 violaciones/0 críticos-serios. Incomplete en M2, M7, M8, M10 y M12; REVIEW global.
+- Pages build SUCCESS. Lote 8 cerrado.
+
+## Fase 9 — Parte VI 6.5.6–6.10
+- M9 ya cubre restricciones; M4 cubre terminales/empalmes; M2 cubre antena/micrófono; M7 cubre alimentación constante y apertura.
+- Omisión real: entrada IGN del GPS independiente del circuito de bloqueo y sin interrupción al activar el bloqueo.
+- La cifra fija 10 A de la fuente no se adopta sin validar GPS, calibre y protección.
+- Cambio previsto: M7 7.2.1 y 7.2.3; backup exacto y QA completo.
