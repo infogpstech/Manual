@@ -326,3 +326,12 @@ Se añadió una nota de distribución de componentes en el bloque de tendido del
 - Cambio: subtítulo y párrafo de selección de calibre según corriente/especificaciones y aislamiento adecuado; no sustituir por conductor de menor capacidad.
 - Backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`; diff 2 inserciones, 0 eliminaciones.
 - HTML5 154 informativos/0 errores/0 warnings; JS 3/3; CSS 0 errores; responsive 136/136; navegación/teclado 200/200; axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Pages no ejecutado.
+
+
+## Hito de cotejo — bloques revisados de Partes I–IV (2026-12-05)
+- **Parte I:** fundamentos y capacidades revisados en M1/M2/M4/M5/M8; protocolo de unidades descontinuadas completado en lote 10. No reabrir los bloques ya aceptados.
+- **Parte II:** herramientas cotejadas con M5; preparación y recepción del vehículo cotejadas con M3; comunicación/registro de anomalías de funciones eléctricas completado en lote 11.
+- **Parte III:** inspección y comunicación con cliente cubiertas en M3; preinstalación, arnés, empalmes, terminales y limpieza cubiertos en M4; desmontaje y herramientas en M5. Lote 12 y lote 14 completados.
+- **Parte IV:** configuración general de relé, empalmes, encintado y terminales cubiertos en M4/M7; botón de pánico ya incluye las cuatro ubicaciones (lote 13, sin cambio); asignaciones de relé y cortes específicos de fuente se excluyen hasta validación OEM (lote 15).
+- **Exclusiones técnicas:** no universalizar calibre 16/22 ni color café; no publicar conexiones blanco/café a pines 85/30 sin identificar equipo/arnés/relé/diagrama; no migrar cortes de prueba de ignición.
+- **Resultado del hito:** los bloques revisados de Partes I–IV están cubiertos, corregidos o documentados como exclusión. La tarea global continúa con el cotejo de fuentes de Partes V–VII y recursos asociados.

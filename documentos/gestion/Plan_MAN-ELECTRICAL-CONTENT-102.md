@@ -262,3 +262,7 @@ Auditar las conexiones específicas de relé y las instrucciones de identificaci
 
 ### Cierre lote 14
 M4 4.1 actualizado con criterio general de selección de calibre y aislamiento. Backup exacto; dos líneas añadidas, cero eliminadas; Code Review favorable. HTML5/CSS/JS correctos, responsive 136/136, navegación 200/200, axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Pages no ejecutado. Siguiente: continuar auditoría de fuentes restantes y exclusiones técnicas documentadas.
+
+
+## Hito de continuidad — Partes I–IV (2026-12-05)
+Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M7, o registrados como exclusiones técnicas justificadas. Lotes 1–15 documentan cambios, verificaciones y decisiones. No reabrir los bloques cerrados. Próxima fase: cotejo de bloques restantes de Partes V–VII y medios asociados; contrastar primero con los lotes 4, 6, 8 y 9 para evitar duplicidad.

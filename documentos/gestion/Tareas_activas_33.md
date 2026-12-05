@@ -258,3 +258,9 @@ Fecha: 2026-12-04.
 
 
 - **Cierre lote 14 (2026-12-05):** COMPLETADO para implementación, comparación, Code Review y QA automatizado. M4 4.1: 2 inserciones/0 eliminaciones; backup `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`. HTML5 154 info/0 errores/0 warnings; CSS 0; JS 3/3; responsive 136/136; navegación 200/200; axe 0 violaciones/0 críticas-serias (REVIEW por incomplete). Pages no ejecutado. Calibres 16/22 y color café no se universalizan.
+
+
+### Hito de cotejo Partes I–IV (2026-12-05)
+- Bloques revisados en Partes I–IV: cubiertos, completados o documentados como exclusiones técnicas justificadas. Lotes 1–15 mantienen trazabilidad.
+- No reabrir los lotes cerrados ni duplicar contenido.
+- **Siguiente etapa:** continuar cotejo de Partes V–VII y medios, contrastando con auditorías/lotes 4, 6, 8 y 9 ya registrados.
