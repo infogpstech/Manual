@@ -247,19 +247,10 @@
 
 
 ## MAN-CP-MAN-UX-DASHCAM-ALT-016 — inicio de corrección de textos alternativos M12 (2026-12-05)
-- HEAD de inicio: `76486046a53bcaee136f020ca1d81ee898e95557`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
+- HEAD de inicio: `76486046a53bcaee136f020ca1d81ee898e95557`; commit documental de inicio: `f68d20688aec8abd990f049a127d7e30e42780f0`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
 - Se recuperó la observación pendiente de la auditoría MAN-UX-DASHCAM-AI-010 sobre alts genéricos de M12. Inspección visual individual de siete assets publicados y cotejo con sus contextos HTML.
 - M12 blob previo exacto: `ca4d3f54a7c9c7bfc68d62d8b1e3b081f00bb504`. Assets y blobs registrados en `Auditoria_MAN-UX-DASHCAM-ALT-016.md`.
-- Hallazgo: siete imágenes usan el texto genérico «Ilustración relacionada con…»; se preparan descripciones visuales breves sin inferir procedimientos ni validar técnicamente los diagramas.
-- Observación independiente: el formulario de la última figura muestra datos de ejemplo con apariencia personal/vehicular; no se determina si son ficticios. No se alteran bytes ni se reproducen valores; queda pendiente confirmar si el recurso requiere anonimización.
-- Alcance: cambiar únicamente siete atributos `alt`; preservar rutas, bytes, orden, texto técnico, estructura y estilos.
-- Próximo: crear respaldo exacto, aplicar descripciones, comparar diff, Code Review y QA proporcional; registrar cierre y continuar la siguiente tarea editorial pendiente.
-
-## MAN-CP-MAN-UX-DASHCAM-ALT-016 — inicio de corrección de textos alternativos M12 (2026-12-05)
-- HEAD de inicio: `76486046a53bcaee136f020ca1d81ee898e95557`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
-- Se recuperó la observación pendiente de la auditoría MAN-UX-DASHCAM-AI-010 sobre alts genéricos de M12. Inspección visual individual de siete assets publicados y cotejo con sus contextos HTML.
-- M12 blob previo exacto: `ca4d3f54a7c9c7bfc68d62d8b1e3b081f00bb504`. Assets y blobs registrados en `Auditoria_MAN-UX-DASHCAM-ALT-016.md`.
-- Hallazgo: siete imágenes usan el texto genérico «Ilustración relacionada con…»; se preparan descripciones visuales breves sin inferir procedimientos ni validar técnicamente los diagramas.
-- Observación independiente: el formulario de la última figura muestra datos de ejemplo con apariencia personal/vehicular; no se determina si son ficticios. No se alteran bytes ni se reproducen valores; queda pendiente confirmar si el recurso requiere anonimización.
-- Alcance: cambiar únicamente siete atributos `alt`; preservar rutas, bytes, orden, texto técnico, estructura y estilos.
-- Próximo: crear respaldo exacto, aplicar descripciones, comparar diff, Code Review y QA proporcional; registrar cierre y continuar la siguiente tarea editorial pendiente.
+- **Implementación aplicada:** se reemplazaron exclusivamente los siete atributos `alt` por descripciones visuales específicas de accesorios, unidad/cables, cámaras opcionales, esquema de habitáculo, caja de fusibles, camión y formulario.
+- Comparación normalizada del HTML contra el respaldo: PASS; al normalizar los valores `alt`, ambos archivos son idénticos. No cambian rutas, bytes de assets, texto técnico, orden, estructura, estilos ni IDs.
+- **QA y Code Review:** pendientes; el formulario conserva sus bytes y los datos visibles no se reproducen en el alt. Sigue pendiente confirmar si sus valores son ficticios; anonimización fuera del alcance.
+- Próximo: validar HTML5/atributos y realizar Code Review; después actualizar cierre y continuar la siguiente tarea editorial prioritaria.

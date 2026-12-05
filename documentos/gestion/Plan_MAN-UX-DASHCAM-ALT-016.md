@@ -13,3 +13,9 @@ Base protegida: `main` (NO MODIFICAR).
 8. **Continuidad:** continuar con la siguiente tarea editorial/visual prioritaria sin esperar la Beta física.
 
 **Límite de seguridad:** la imagen del formulario parece contener datos de ejemplo, pero su carácter ficticio no está acreditado. No se alterarán sus bytes en esta tarea. La anonimización o sustitución del recurso requiere confirmación y tarea independiente.
+
+
+## Implementación aplicada
+- Siete atributos `alt` actualizados conforme a la inspección visual individual.
+- Comparación normalizada contra el blob de respaldo: PASS; no hay diferencias fuera de los siete atributos `alt`.
+- Pendiente: Code Review final y QA HTML5 puntual; verificar rutas y número de imágenes sin descargar ni modificar los assets.

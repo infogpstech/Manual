@@ -38,3 +38,10 @@ La figura de línea 115 contiene datos rellenados de apariencia personal, vehicu
 
 ## Estado
 Auditoría completada. Sin modificaciones productivas en el commit de inicio.
+
+
+## Implementación (2026-12-05)
+- Se sustituyeron los siete alts genéricos de M12 por descripciones visuales breves, sin reproducir los datos visibles en el formulario.
+- La comparación normalizada del HTML previo y posterior, ocultando solo los valores de atributos `alt`, resulta idéntica: el único cambio son siete atributos `alt`.
+- Los siete assets, sus rutas y sus blobs permanecen intactos. No se alteran estructura, estilos, orden ni texto técnico.
+- Code Review y QA HTML5 puntual pendientes.

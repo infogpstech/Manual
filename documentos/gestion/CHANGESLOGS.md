@@ -304,3 +304,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — inicio MAN-UX-DASHCAM-ALT-016
 - Auditoría visual individual de siete imágenes de M12 con alt genérico; se prepara corrección exclusivamente de atributos alt. No se modificarán assets ni contenido técnico.
 - Se registra aparte la necesidad de confirmar si los datos visibles en el formulario de ejemplo son sintéticos; no se reproducen valores ni se alteran bytes en esta tarea.
+
+
+## 2026-12-05 — MAN-UX-DASHCAM-ALT-016 (implementación)
+- Se actualizan siete atributos `alt` en `modulos/modulo12.html` para describir los elementos visibles de las figuras de accesorios, cámaras, esquema de habitáculo, caja de fusibles, vehículo pesado y formulario.
+- No se modifican imágenes, rutas, estructura, estilos, orden ni contenido técnico. Comparación normalizada contra el blob previo confirma que solo cambiaron atributos `alt`.
+- Code Review y QA HTML5 puntual pendientes. La confirmación/anonimización del formulario queda fuera de alcance.
