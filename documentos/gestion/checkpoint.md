@@ -5,7 +5,8 @@
 - Siguiente brecha prioritaria: Parte II §V.4 / M3 §3.1.5, cotejo de `word/media/image17.png` contra `m3_protocolo_inspeccion_visual_interior.webp`.
 - Fuente: 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
 - Auditoría y plan de inicio registrados. No se modifica producción antes de inspección visual directa.
-- Próximo paso: añadir extracción selectiva a `.github/workflows/extraccion-fuentes.yml`, validar integridad y obtener solo el artifact PNG.
+- Extracción selectiva añadida al workflow con validación estricta de tamaño/SHA y artifact `parte-ii-image17-selectiva`; commit de instrumentación documentado a continuación.
+- Próximo paso: revisar ejecución/artifact y comparar el PNG con el WebP M3.
 
 
 ## MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001 — cierre verificado (2026-12-05)
@@ -345,3 +346,9 @@
 - Se inspeccionó el workflow de extracción y se confirmó que la fuente DOCX original está versionada. Para evitar descargar el artifact general de 181,774,337 bytes, se añadió un paso que extrae únicamente `word/media/image16.png`, valida SHA-256 y tamaño conocidos y publica un artifact selectivo.
 - El commit documental usa `[parity-only]` para impedir que se ejecuten los integradores productivos. No se modifican módulos, CSS ni assets.
 - Estado: extracción selectiva preparada; ejecución CI y comparación visual pendientes. Próximo: revisar exclusivamente el artifact `parte-ii-image16-selectiva`; después continuar la siguiente brecha fuente no bloqueada.
+
+### MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 — extracción selectiva instrumentada (2026-12-05)
+- Respaldo exacto del workflow antes del cambio: blob `4d7d188958280e90aff49ff7b6dcfdcab0fb7952`.
+- Se añadió un paso aislado para extraer `word/media/image17.png` de Parte II DOCX, verificar 9,103,894 bytes y SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`, y publicar `parte-ii-image17-selectiva` (retención 5 días).
+- El commit de workflow debe usar `[parity-only]` para impedir que se ejecuten integradores productivos.
+- Sin cambios en módulos ni assets.

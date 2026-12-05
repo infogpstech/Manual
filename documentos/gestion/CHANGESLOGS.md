@@ -668,3 +668,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Auditoría y plan para cotejar la figura original Parte II §V.4 image17.png contra el WebP de M3 §3.1.5.
 - Fuente inventariada: 9,103,894 bytes; SHA-256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`.
 - No se modifica producción; extracción visual pendiente.
+
+
+## 2026-12-05 — instrumentación de extracción selectiva Parte II image17
+- Archivo: `.github/workflows/extraccion-fuentes.yml`; se añade extracción del PNG original V.4 con verificación de SHA-256/tamaño y artifact independiente `parte-ii-image17-selectiva`.
+- Respaldo: blob `4d7d188958280e90aff49ff7b6dcfdcab0fb7952`. Sin cambios productivos.

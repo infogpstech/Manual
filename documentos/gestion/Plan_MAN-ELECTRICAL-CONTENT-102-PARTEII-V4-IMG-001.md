@@ -18,3 +18,10 @@
 
 ## Fase 4 — trazabilidad
 Actualizar auditoría, plan, matriz, tareas, Beta, changelog y checkpoint. Cada commit incluye checkpoint. No depender de Actions para continuar trabajo editorial independiente.
+
+
+## Implementación de extracción (2026-12-05)
+- Workflow: `.github/workflows/extraccion-fuentes.yml`; respaldo previo blob `4d7d188958280e90aff49ff7b6dcfdcab0fb7952`.
+- Paso añadido para extraer solo Parte II `word/media/image17.png`, validar bytes y SHA-256, y publicar artifact `parte-ii-image17-selectiva`.
+- El commit que active el workflow debe incluir `[parity-only]` para omitir integradores productivos.
+- Resultado CI y cotejo visual pendientes; no hay cambios de producción.

@@ -50,4 +50,5 @@ Base protegida: `main` (NO MODIFICAR).
 - **Criterio:** no cambiar producción hasta inspeccionar el PNG original; mantener instrucciones Smart Key sujetas al fabricante.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001.md`.
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001.md`.
-- **Siguiente:** extraer solo image17 de Parte II, verificar hash/tamaño y comparar visualmente con el WebP M3.
+- **Instrumentación:** workflow añade extracción aislada de Parte II image17, validación de SHA-256/tamaño y artifact `parte-ii-image17-selectiva`; ejecutar mediante commit `[parity-only]`.
+- **Siguiente:** revisar resultado y comparar visualmente el PNG original con el WebP M3.
