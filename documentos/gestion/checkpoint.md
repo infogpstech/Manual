@@ -1746,3 +1746,12 @@
 - Code Review manual favorable; backup M12 comparado byte a byte con baseline blob `279ee3d53108031bf36bb3a512e5e6b44b54989f` y eliminado.
 - Lote 5 COMPLETADO. El contenido final se conserva una sola vez y el logotipo Tracklink permanece al cierre.
 - Próxima tarea: continuar auditoría de medios y paridad textual de todos los documentos Word/PDF, revisando los 296 contextos de imágenes, 645 registros de medios y 24 páginas PDF renderizadas.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 6 M7 (2026-12-04)
+- HEAD de inicio: `a9e3a86d78e9bf2ed08ec0bd0684eefba8a653b3`; rama `redesign/manual-ux-2026-11-30`; main protegida.
+- Fuente: Parte V, apartados de localización de bomba de combustible, comparación relé/fusible de ignición y BCM; inventario visual `docx_image_context.tsv` y `inventario_medios_fuentes.tsv`.
+- Brecha: M7 ya explica señales y métodos, pero no explica con suficiente orden cómo localizar e interpretar los circuitos en leyendas de fusileras y diagramas OEM.
+- Se añade en 7.5 nomenclatura habitual de bomba y relés, criterios de diferenciación, búsqueda de señales BCM/cierre y validación no invasiva, sin universalizar nombres o comportamiento.
+- No se insertan imágenes de Parte V en este lote: algunos diagramas tienen avisos de IA o procedencia de terceros; fotos y ejemplos específicos requieren revisión de precisión, modelo y derechos antes de su publicación.
+- Respaldo M7 guardado en `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
+- Estado: implementación registrada; QA y Code Review pendientes.

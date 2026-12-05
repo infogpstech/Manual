@@ -118,3 +118,14 @@
 - Code Review manual favorable: el bloque repetido se eliminó del panel de registro; la sección final completa permanece una sola vez y el logotipo se conserva.
 - Comparación: respaldo `279ee3d53108031bf36bb3a512e5e6b44b54989f` idéntico al blob M12 del HEAD previo. Respaldo temporal eliminado tras comparación y QA.
 - **Resultado:** lote 5 COMPLETADO.
+
+
+## Lote 6 — Localización documental de circuitos y módulos en M7 (2026-12-04)
+
+- **Fuente:** `Manual Borrador_parte V.docx.txt`, apartados de identificación del circuito de bomba, relé/fusible de ignición y corte de ignición al BCM; figuras y contextos de medios del mismo documento.
+- **Cobertura previa:** M7 ya explicaba las señales de ignición, apertura de seguros, métodos de apagado y restricciones generales. Faltaba una guía transversal para interpretar las leyendas de fusileras, distinguir fusible/relé, reconocer nomenclaturas de bomba/ignición y ubicar la documentación requerida para circuitos gestionados por BCM.
+- **Implementación:** se añade en M7 7.5 una guía documental para identificar Fuel Pump/FUEL PMP, Fuel Pump Relay, IGN/IG1/IG2/Main Relay y señales de BCM/cierre centralizado. Se incorporan criterios de validación de comportamiento sin imponer patrones universales.
+- **Seguridad:** no se migran instrucciones de corte exploratorio, puentes ni aplicación de tensión a terminales. Se exige documentación OEM exacta, métodos no invasivos, herramientas de alta impedancia en circuitos electrónicos y escalamiento si la señal no se identifica inequívocamente.
+- **Recursos visuales revisados:** Parte V incluye ejemplos de fusileras Volvo/Kia y Ford Territory 2025, además de fotografías de BCM, relé IG1 y arneses. No se insertan aún: algunos diagramas tienen procedencia/autoría de terceros o avisos de generación IA, y otros requieren confirmar modelo/legibilidad y evitar confundir un ejemplo con una asignación universal.
+- **Respaldo exacto previo:** `documentos/gestion/respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`; blob previo registrado por el HEAD de inicio.
+- **Estado QA:** pendiente; no cerrar el lote hasta CI, revisión del diff y comparación contra respaldo.

@@ -6128,3 +6128,8 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Se elimina la duplicación de Consideraciones finales en el panel de registro de IMEI; el texto se conserva íntegro una sola vez y el logotipo Tracklink se traslada al cierre.
 - QA: HTML5 0 errores/0 warnings; CSS 0 errores; responsive 136/136; navegación 200/200; axe 26 escaneos, 0 violaciones/0 críticas-serias. M12 móvil mantiene 1 incomplete por contraste no determinable en tabla LED preexistente; escritorio sin incomplete.
 - Code Review favorable; backup exacto comparado y eliminado. Lote 5 completado.
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 6 M7, localización documental (2026-12-04)
+- Parte V confirma brecha de contenido en M7: no existía una guía clara para localizar y distinguir fusibles/relés de bomba e ignición ni para documentar señales administradas por BCM.
+- Se añade orientación de consulta OEM, nomenclaturas de leyenda y validación no invasiva. Se excluyen cortes exploratorios, puentes y aplicación de tensión a líneas electrónicas.
+- Las figuras de Parte V se mantienen en revisión de procedencia/precisión; no se incorporan diagramas de autoría dudosa ni se presentan ejemplos específicos como universales.

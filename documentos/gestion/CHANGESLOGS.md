@@ -2491,3 +2491,8 @@
 - QA: Nu HTML Checker 0 errores/0 warnings (154 info); tinycss2 0 errores; Chromium responsive 136/136 sin incidencias; navegación/teclado 200/200; axe 26 escaneos, 0 violaciones/0 críticos-serios. M12 móvil mantiene 1 incomplete por contraste no determinable en tabla LED preexistente.
 - Code Review favorable y comparación exacta contra baseline M12 completada. Se elimina el respaldo temporal.
 - Lote 5 cerrado; continúa la auditoría de medios y paridad de las fuentes restantes.
+
+## 2026-12-04 — MAN-ELECTRICAL-CONTENT-102 (lote 6: localización documental M7)
+- Se amplía M7 7.5 con guía para localizar en documentación OEM circuitos de bomba de combustible, relés/fusibles de ignición, señales BCM y cierre centralizado.
+- Se agregan nomenclaturas habituales, diferencias entre arquitecturas y criterios de validación no invasiva. No se incluyen instrucciones de corte exploratorio ni aplicación de tensión a circuitos electrónicos.
+- Auditoría, plan, tareas y checkpoint actualizados. QA pendiente.

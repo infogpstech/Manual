@@ -67,4 +67,6 @@ Fecha: 2026-12-04.
 - **Auditoría:** Parte I incluye fundamentos eléctricos y lista procedimientos de apagado; M4 cubre parcialmente 12/24 V, batería y relé; M5 cubre multímetro; M7 cubre relé de corte de ignición y advertencias de compatibilidad. Paridad total aún no demostrada.
 - **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102.md`; **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102.md`.
 - **Orden de ejecución:** fundamentos eléctricos → procedimientos faltantes y diagramas → disposición responsive de imágenes → acordeón automático → mockups editoriales M1–M12 → auditoría integral final.
-- **Pendientes:** validar extracción/hash contra HEAD; ejecutar primer lote de implementación; QA y Code Review por lote.
+- **Lotes completados:** M1 fundamentos; M8 diagnóstico de consumo/carga; M4 función de apertura GV300; M7 criterios de corte de bomba/ignición/motocicletas; M12 deduplicación. Todos con QA y Code Review documentados.
+- **Lote 6 en ejecución:** M7 ampliado con guía de localización documental de fusibles/relés de bomba e ignición, señales de BCM y cierre centralizado. QA pendiente.
+- **Pendientes prioritarios:** auditar e integrar con criterio las imágenes de Parte V (fusileras, BCM, relé IG1 y arneses); continuar paridad textual/visual del resto de DOCX/PDF y completar procedimientos específicos que falten.

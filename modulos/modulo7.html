@@ -409,6 +409,23 @@
      <div class="panel" id="m7-senales-push-start">
       <div class="text-block">
        <p>El método de apagado debe seleccionarse según la arquitectura eléctrica del vehículo y contar con documentación del fabricante y validación técnica específica. No existe un procedimiento universal aplicable a todas las marcas, modelos y años.</p>
+       <h3>Localización documental de fusibles, relés y circuitos</h3>
+       <p>Antes de buscar un conductor, confirme la marca, modelo, año, motorización y versión del vehículo. Consulte primero el manual del propietario para ubicar las cajas de fusibles y revisar sus leyendas; después, utilice el diagrama eléctrico o manual de servicio correspondiente para confirmar la función de cada fusible, relé, módulo y conector. La tapa de la fusilera puede mostrar solo una parte de la información.</p>
+       <ul>
+        <li><strong>Bomba de combustible:</strong> en la leyenda pueden aparecer nombres como Fuel Pump Fuse, Fuel Pump, FUEL PMP o equivalentes. El relé puede identificarse como Fuel Pump Relay, R Fuel Pump o una designación propia del fabricante. No confunda el fusible con el relé ni suponga que todos los vehículos tienen un relé independiente; algunos utilizan módulos electrónicos de control de la bomba.</li>
+        <li><strong>Relé de ignición:</strong> busque designaciones como IGN, IG1, IG2, Ignition Relay o Main Relay. La nomenclatura y la función exacta cambian según el fabricante; confirme en el diagrama qué circuito controla y si se trata de un relé de ignición, alimentación principal o accesorios.</li>
+        <li><strong>BCM:</strong> el módulo de control de carrocería puede gestionar señales de ignición, cierre centralizado y otras funciones. El diagrama debe identificar el conector, la función del terminal y el tipo de señal. No deduzca un punto de intervención por la ubicación del módulo ni por el color del conductor.</li>
+        <li><strong>Apertura de seguros:</strong> consulte el esquema de cierre centralizado para localizar las señales de bloqueo y desbloqueo y determinar si son positivas, negativas, multiplexadas o controladas por el BCM. Mantenga la comprobación de doble estado descrita en el apartado 7.2.2; no una directamente conductores o salidas sin una interfaz aprobada.</li>
+       </ul>
+       <p>Los ejemplos de leyendas y diagramas son referencias de lectura, no asignaciones universales. Una misma denominación puede proteger circuitos diferentes entre modelos y años. Si la documentación no permite identificar inequívocamente el componente, detenga la intervención y solicite el diagrama técnico correcto o apoyo especializado.</p>
+       <h4>Validación antes de intervenir</h4>
+       <ol>
+        <li>Compare la leyenda de la caja de fusibles con el diagrama eléctrico del vehículo exacto y confirme la ubicación del componente.</li>
+        <li>Verifique la función mediante métodos de medición no invasivos y herramientas adecuadas al tipo de circuito, siguiendo el procedimiento del fabricante.</li>
+        <li>En señales de bomba, considere que algunos sistemas activan la alimentación durante unos segundos, otros solo con el motor en marcha y otros mantienen módulos temporizados. Registre el comportamiento en los estados previstos por el fabricante; no aplique un patrón universal.</li>
+        <li>En circuitos de BCM o ECU, utilice instrumentos de alta impedancia y procedimientos de diagnóstico aprobados. No utilice lámparas de prueba de alto consumo ni aplique tensión a líneas de datos o comunicación.</li>
+        <li>No realice cortes exploratorios, puentes ni pruebas que puedan detener el motor o alterar sistemas de seguridad. Cualquier intervención posterior requiere autorización, compatibilidad documentada y procedimiento específico.</li>
+       </ol>
        <h3>Señal en sistemas Push Start</h3>
        <p>Las señales del botón pueden ser de bajo voltaje o digitales y su comportamiento varía según el vehículo. No cortar, empalmar ni aplicar señales a esos conductores sin un diagrama técnico del fabricante y un procedimiento validado para el modelo. No asumir polaridad ni función por el color del cable.</p>
        <h3>Corte a la bomba de combustible</h3>

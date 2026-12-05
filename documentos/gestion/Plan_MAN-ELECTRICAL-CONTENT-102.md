@@ -109,3 +109,12 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - axe-core 26 escaneos, 0 violaciones y 0 críticas/serias. M12 móvil tiene 1 incomplete de contraste no determinable en tabla LED preexistente; escritorio sin incomplete.
 - Code Review manual favorable; duplicación eliminada sin pérdida de contenido, logotipo conservado.
 - Lote 5 aceptado y completado; respaldo temporal eliminado.
+
+
+## Registro de ejecución — lote 6 M7: localizar circuitos y módulos (2026-12-04)
+- Se cotejó Parte V con M7 7.2.2–7.5. Se confirmó que existían criterios de señales y cortes, pero no una guía compacta para leer leyendas de fusileras y distinguir relés/fusibles de bomba, ignición y señales administradas por BCM.
+- Se añade guía documental con nomenclaturas habituales (Fuel Pump/FUEL PMP, Fuel Pump Relay, IGN/IG1/IG2/Main Relay), con advertencia de variación por fabricante.
+- Se incorporan criterios de validación no invasiva para señales temporizadas de bomba y circuitos BCM/ECU; se prohíben pruebas de corte exploratorias y aplicación de tensión a líneas de datos.
+- Los recursos visuales de Parte V quedan en auditoría de procedencia, precisión y correspondencia con el vehículo antes de su incorporación.
+- Respaldo exacto M7 guardado en `respaldo_MAN-ELECTRICAL-CONTENT-102/modulo7.html.bak`.
+- QA pendiente.
