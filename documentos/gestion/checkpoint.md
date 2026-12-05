@@ -7,7 +7,7 @@
 - V.6–V.8: presentación derivada diapositivas 9–10 inspeccionada como referencia secundaria; cobertura temática coincide en términos generales con M3. No sustituye DOCX ni demuestra paridad de image25–image30.
 - Los workflows V.5 fallaron antes de crear jobs; no se reintentarán. Normas priorizan QA local/manual focalizado sin dependencia de Actions.
 - Sin cambios productivos. Cotejo visual primario de V.5, V.6–V.8 y responsive permanecen abiertos.
-- Commits de continuidad documental: compactación/checkpoint `1c025ab568278b54e9984bd26493f066d69b2a23`; auditoría/plan V.5 `f2121001edf782d3747f5c7dd1aa777343a719e3`.
+- Commits de continuidad documental: compactación/checkpoint `1c025ab568278b54e9984bd26493f066d69b2a23`; auditoría/plan V.5 `f2121001edf782d3747f5c7dd1aa777343a719e3`; auditoría/plan V.6–V.8 `a965426efe6aeee47786c0a6ba86484e8c3d4d1e`.
 - Próximo: obtener el DOCX original por un medio local, extraer solo image18–image30, verificar SHA-256 y comparar con assets M3; resolver discrepancias contra la fuente primaria.
 
 

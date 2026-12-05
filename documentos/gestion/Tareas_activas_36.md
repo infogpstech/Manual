@@ -26,3 +26,19 @@ Base protegida: `main` (NO MODIFICAR).
 - Medios fuente: image25/image26 y grupos duplicados image27=image29, image28=image30. Hashes y tamaños registrados en la auditoría.
 - Auditoría/plan: `Auditoria_MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001.md` / `Plan_MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001.md`.
 - **Siguiente:** cotejar visualmente los originales contra los recursos M3; no añadir texto redundante ni duplicar imágenes.
+
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — revisión estática y cotejo primario pendiente
+- **Estado:** revisión estática del destino M3 completada; cotejo visual de image18–image24 pendiente.
+- M3 §3.1.6 ya contempla freno de estacionamiento, P/neutral, llave mecánica START, Smart Key según fabricante, freno/embrague cuando corresponda y registro de testigos persistentes.
+- Se detectó una diferencia con la diapositiva 8 de una presentación derivada: esta muestra una secuencia Smart Key concreta. No es fuente primaria y no autoriza cambiar el procedimiento vigente.
+- No reintentar GitHub Actions; las ejecuciones previas fallaron antes de crear jobs. Obtener DOCX localmente, extraer siete medios y verificar sus hashes.
+- Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md` / `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`.
+
+
+## MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001 — contraste visual secundario
+- **Estado:** cobertura textual confirmada y revisión temática de la presentación derivada completada; paridad visual primaria pendiente.
+- Diapositivas 9–10 revisadas: los grupos de testigos y funciones tienen correspondencia temática con el texto y los recursos referenciados por M3.
+- La presentación derivada no sustituye el DOCX ni permite declarar paridad exacta de image25–image30. Resolver el grupo «Rayo / sistema eléctrico» únicamente con la fuente primaria.
+- Siguiente: cotejo binario/visual de los originales DOCX con assets M3 y revisión responsive focalizada.

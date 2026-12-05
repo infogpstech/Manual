@@ -435,3 +435,23 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Identificar duplicados de medios por SHA-256 para evitar repetición.
 - [ ] Comparar visualmente image25/image26/image27–image30 con los recursos publicados en M3.
 - [ ] Revisar legibilidad y composición responsive en móvil/escritorio.
+
+
+
+### M3 §3.1.6 — V.5 / revisión estática del procedimiento de encendido
+- [x] Inspeccionar el bloque M3 de preparación, freno de estacionamiento, transmisión, llave mecánica, Smart Key y registro de testigos persistentes.
+- [x] Confirmar que M3 no fija pulsaciones Smart Key universales ni exige embrague en todos los vehículos.
+- [x] Registrar la discrepancia de la presentación derivada sin trasladarla al procedimiento normativo.
+- [ ] Extraer y verificar image18–image24 desde el DOCX original.
+- [ ] Comparar los siete medios originales con los recursos publicados en M3 y revisar procedencia/atribución.
+- [ ] Revisar responsive en móvil y escritorio.
+- Nota: la revisión estática no equivale a cotejo visual primario ni a prueba práctica.
+
+
+### M3 — Parte II V.6–V.8 / inspección visual secundaria
+- [x] Inspeccionar las diapositivas 9–10 de la presentación derivada como referencia secundaria.
+- [x] Confirmar cobertura temática general de testigos y grupos de funciones con texto/alt de M3.
+- [ ] Cotejar image25/image26/image27–image30 del DOCX original contra assets M3.
+- [ ] Resolver cualquier diferencia de agrupación solo con la fuente DOCX primaria.
+- [ ] Revisar legibilidad y composición responsive en móvil/escritorio.
+- Nota: no declarar equivalencia exacta por comparación con la presentación derivada.
