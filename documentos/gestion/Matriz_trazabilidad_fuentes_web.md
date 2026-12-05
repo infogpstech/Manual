@@ -137,8 +137,8 @@
 
 | ID fuente | Contenido de fuente | Ubicación web | Estado | Acción |
 |---|---|---|---|---|
-| VI.1 | Identificación de voltaje de operación | Módulo 3 | Parcial | Confirmar criterios de 12/24 V y vehículos especiales |
-| VI.2–2.1 | Verificación de baterías y voltaje en cabina | Módulo 3 | Parcial | Cotejar mediciones, conexiones serie/paralelo y seguridad |
+| VI.1 | Identificación de voltaje de operación | M3, preinstalación | Implementado en texto | Diferencia sistemas de 12/24 V y remite a la identificación según el vehículo; incorpora la restricción de no desconectar la batería durante la instalación |
+| VI.2–2.1 | Verificación de baterías y voltaje en cabina | M3, preinstalación | Implementado con aclaraciones técnicas | Cubre configuraciones serie/paralelo, indicadores de tablero y toma de encendedor; exige confirmar con multímetro/documentación y no usar el brillo del probador para inferir voltaje. No desconectar batería; ejemplo Honda condicionado y sin conducir el vehículo para apagar testigos |
 | VI.3 | Selección del relé adecuado | Módulos 3 y 7 | Parcial / validación | Confirmar bobina/contactos, corriente, polaridad y aplicación |
 | VI.4.1–4.3 | Coaxial, fibra óptica y conductores comunes | Módulos 5 y 7 | Parcial | Precisar identificación sin manipulación ni pruebas no autorizadas |
 | VI.4.4 | Higiene y limpieza durante/después de instalación | Módulo 4/5, fragmentos | Parcial | Incorporar retirada de residuos, cinta y adhesivos ajenos a la instalación |
@@ -1925,3 +1925,13 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Cobertura estática:** llave mecánica en START y observación de testigos; modo de ignición Smart Key según instrucciones del fabricante; arranque con freno/embrague cuando corresponda; registro de testigos que permanezcan encendidos.
 - **Adaptación segura:** no se reproduce una cantidad fija de pulsaciones Smart Key porque la secuencia depende del vehículo. M3 remite al procedimiento OEM.
 - **Pendiente:** cotejar el conjunto V.4–V.8, incluyendo figuras, checklist de inspección y funciones; la reconciliación de V.5 no cierra todo el rango.
+
+
+## Reconciliación de fuente — Parte III, VI.1–2.1 / voltaje y batería (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 50–62 y 85–104; normativa `Normas_repositorio.md`, regla «Desconexión de batería».
+- **Destino:** M3, bloque de identificación de voltaje, verificación del sistema de baterías y voltaje en cabina.
+- **Cobertura:** sistemas de 12/24 V; identificación de baterías en serie/paralelo; métodos de referencia en tablero/toma de encendedor; selección de relé según voltaje.
+- **Correcciones técnicas:** M3 explica capacidad Ah en serie/paralelo y prohíbe inferir voltaje por brillo del probador de línea; exige multímetro y documentación del vehículo.
+- **Implementación de seguridad:** se añade advertencia explícita de no desconectar batería durante la instalación. Se indica que ciertos modelos pueden mostrar testigos tras desconexión/reconexión; el caso Honda se limita a algunos vehículos y no se sugiere conducir para apagarlos.
+- **Pendiente:** validación de práctica con vehículo real y responsable autorizado; no se declara ejecutada.
