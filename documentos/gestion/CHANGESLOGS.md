@@ -601,3 +601,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — reconciliación M3 §3.1.4 / aproximación inicial
 - Se actualiza la matriz para reflejar la cobertura textual ya presente de atención en taller/domicilio, saludo, presentación, solicitud de llaves y documentos del vehículo.
 - La lista Beta distingue el contenido HTML verificado del cotejo visual de la infografía y la recepción práctica, que siguen pendientes.
+
+
+## 2026-12-05 — reconciliación M3 / procedimiento de encendido
+- Se documenta la cobertura existente del arranque con llave mecánica, el procedimiento Smart Key dependiente del fabricante, la aplicación de freno/embrague cuando corresponda y el registro de testigos persistentes.
+- Se evita generalizar una secuencia fija de pulsaciones Smart Key. La inspección del resto de V.4–V.8 y la práctica real siguen pendientes.
