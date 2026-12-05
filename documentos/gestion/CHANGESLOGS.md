@@ -526,3 +526,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-CONTENT-PARITY-PART-III-001 / multímetro digital
 - M5 diferencia correctamente las condiciones para medir resistencia/continuidad y corriente.
 - Se incorpora procedimiento seguro de medición de consumo en serie, límites del instrumento y advertencia contra conectar el amperímetro en paralelo con la batería.
+
+## 2026-12-05 — MAN-MEDIA-FUEL-IGNITION-001 / trazabilidad visual
+- Se identifican en los medios originales de Parte V las figuras Ford Territory 2025 (RY02 y F29 10 A) y Honda Africa Twin 2022 (FUEL PUMP 10 A).
+- M7 incorpora contexto textual restringido a esos modelos/años; se mantiene pendiente la publicación de los binarios.
+- La fotografía image17 queda retenida hasta confirmar su correspondencia con el esquema. No se usan recreaciones.

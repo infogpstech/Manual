@@ -1842,3 +1842,8 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 ### Parte III — multímetro digital (actualización 2026-12-05)
 - La función de voltaje se mide en paralelo según el procedimiento del fabricante; resistencia/continuidad solo con el circuito desenergizado; corriente mediante conexión en serie y dentro de los límites del instrumento.
 - M5 incorpora advertencias sobre bornes, fusible interno, corrientes elevadas y medición de consumo en reposo. Práctica Beta pendiente.
+
+
+### Parte V — figuras de fusibles y relés (actualización 2026-12-05)
+- image15: tabla Ford Territory 2025, RY02 relé de encendido n.º 1; image16: F29 de 10 A, fusible principal de encendido bajo el capó; image31: Honda Africa Twin 2022, fusible FUEL PUMP 10 A.
+- Procedencia/contexto revisados visualmente. Binarios pendientes de integración al sitio; image17 queda en revisión por correspondencia del diagrama/foto. No extrapolar los ejemplos a otros modelos.

@@ -245,3 +245,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar que los límites del instrumento, bornes, fusible interno y corrientes de arranque estén explicados.
 - [ ] Verificar en práctica supervisada que el técnico restaura la punta roja al borne V/Ω después de la medición.
 - Nota: implementación textual revisada; práctica real pendiente y no simulada.
+
+
+## M7 — medios originales de bomba e ignición
+- [ ] Integrar image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A) desde los medios originales, sin recreación.
+- [ ] Comprobar pies de figura, texto alternativo, proporción, legibilidad y responsive en móvil/escritorio.
+- [ ] Mantener image17 fuera de publicación hasta confirmar su correspondencia con el diagrama y la caja física.
+- [ ] Confirmar que el texto advierte que números, amperajes y ubicación son específicos del modelo/año.

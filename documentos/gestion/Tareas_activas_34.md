@@ -339,3 +339,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Implementación:** se explica conexión en serie, bornes y fusible del instrumento, rango inicial, prohibición de conexión en paralelo a batería, exclusión de corriente de arranque y restitución de la punta al borne V/Ω.
 - **Seguridad:** no se propone medición improvisada en circuitos de alta corriente; se deriva a pinza adecuada o personal calificado.
 - **Revisión:** HTML estático; Beta de procedimiento y práctica con instrumento pendientes.
+
+## MAN-MEDIA-FUEL-IGNITION-001 — procedencia de figuras de bomba/ignición
+- **Estado:** CONTEXTO IDENTIFICADO; integración binaria pendiente.
+- **Fuente:** Parte V DOCX y artifact de medios `15933803623`.
+- **image15:** Ford Territory 2025, relé RY02 de encendido n.º 1.
+- **image16:** Ford Territory 2025, fusible F29 de 10 A, fusible principal de encendido bajo el capó.
+- **image31:** Honda Africa Twin 2022, fusible FUEL PUMP de 10 A.
+- **image17:** fotografía de fusilera; no publicar hasta confirmar su correspondencia exacta con la tabla/diagrama.
+- **Implementación textual:** M7 diferencia ambos ejemplos y prohíbe extrapolar números, amperajes o ubicación a otros modelos/años.
+- **Pendiente:** incorporar los binarios originales al repositorio y comprobar proporción, legibilidad, pie y presentación responsive. No recrear ni sustituir las imágenes.
