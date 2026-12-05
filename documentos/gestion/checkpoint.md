@@ -3,12 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `0e460f37c9f4ddc641883c86227653e1290bb4e2`; QA visual/responsive, axe, navegación/teclado y Pages SUCCESS. MAN-UX-A11Y-105 y MAN-EDITORIAL-GPS-COMMANDS-001 cerradas en alcance automatizado; Beta M11 reorientada a la página vigente sin visor PDF.
+- Último HEAD verificado: `86868f44dd1f975355a1655bf8ea958e1f0a3c71`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Prioridad vigente: implementar el contenido Word/PDF pendiente; pruebas locales limitadas a mockups e inspección manual, sin depender de GitHub Actions. MAN-UX-A11Y-105 y MAN-EDITORIAL-GPS-COMMANDS-001 cerradas en sus alcances; Beta M11 mantiene aceptación manual pendiente.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
-- Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
+- Estrategia de trabajo: priorizar implementación y trazabilidad de brechas reales de Word/PDF; pruebas locales solo con mockups e inspección manual focalizada. No esperar GitHub Actions. Estrategia RAM: leer rangos concretos, evitar artefactos grandes y eliminar temporales.
 
 ## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — inicio de fase 5 (2026-12-05)
 - HEAD de inicio: `e8c903023671374a07e01e852f340e03ebdd8839`.

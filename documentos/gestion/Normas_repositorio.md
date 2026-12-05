@@ -77,3 +77,16 @@ Para reducir el consumo de RAM durante el desarrollo y las sesiones de revisión
 - No generar copias, capturas, exportaciones ni archivos intermedios innecesarios. Eliminar los temporales creados para análisis al finalizar, según el ciclo de limpieza.
 - En QA, conservar evidencia suficiente y trazable. Reducir memoria mediante selección de logs y artefactos, no desactivando suites, reduciendo casos, relajando umbrales ni declarando pruebas no ejecutadas como aprobadas.
 - No cambiar compresión, tamaño, cantidad o retención de artefactos de GitHub Actions sin una auditoría y tarea específica que demuestre que no se pierde evidencia necesaria.
+
+
+## Prioridad de implementación y pruebas sin dependencia de GitHub Actions
+
+La prioridad del trabajo es completar e integrar el contenido pendiente de los documentos fuente Word y PDF en los módulos correspondientes. Las auditorías deben servir para localizar omisiones concretas y pasar directamente a su implementación; no deben convertirse en ciclos prolongados de validación que retrasen el avance del manual.
+
+- Priorizar el cotejo de contenido fuente→módulo, la incorporación de información faltante y la corrección de omisiones o duplicaciones confirmadas.
+- No considerar una migración general anterior como prueba de que todas las secciones de Word/PDF ya están incorporadas. Mantener la trazabilidad por parte, sección, bloque y módulo, y continuar con la siguiente brecha real.
+- Las pruebas locales quedan limitadas a la generación y revisión visual de mockups/previsualizaciones y a la inspección manual focalizada del resultado. Revisar jerarquía, alineación, ubicación, dimensiones y proporciones de imágenes, legibilidad y presentación móvil/escritorio cuando el cambio lo requiera.
+- No ejecutar baterías automatizadas locales, suites repetitivas ni ciclos de validación que desplacen la implementación. No depender de GitHub Actions, de sus resultados ni de despliegues para continuar, aceptar el avance de trabajo o decidir el siguiente paso.
+- La revisión del código y del diff, la comparación con el respaldo y la inspección manual del contenido siguen siendo obligatorias y proporcionales al cambio. Registrar con transparencia cualquier comprobación no realizada; nunca afirmar que una prueba se ejecutó si no fue así.
+- Las restricciones de seguridad, compatibilidad OEM, procedencia/licencia de medios y prevalencia de los procedimientos vigentes siguen siendo obligatorias. No completar vacíos de las fuentes mediante suposiciones.
+- Después de implementar un bloque, actualizar su trazabilidad y continuar con el siguiente bloque pendiente no bloqueado, sin detener el trabajo para esperar GitHub Actions.

@@ -119,3 +119,12 @@ Base protegida: `main` (NO MODIFICAR).
 - M11 vigente contiene una figura `imagen st907_referencia_arnes2.png` con alt y figcaption, además de tabla de pines.
 - La ausencia de iframe/PDF se verificó estáticamente; navegador real, zoom, legibilidad, proporción, tabla y responsive físico siguen pendientes.
 - QA relacionada: responsive 149 ejecuciones/0 incidencias (run `47527518399`); QA visual `47541808858` SUCCESS; Pages `47542200843` SUCCESS. No equivalen a aceptación Beta manual.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — prioridad de migración de contenido fuente
+- **Estado:** EN EJECUCIÓN; prioridad inmediata de implementación.
+- **Directriz vigente (2026-12-05):** concentrar el trabajo en incorporar el contenido que aún falta de los documentos Word y PDF. No asumir que la migración general previa completó todas las secciones.
+- Continuar el cotejo por parte/sección y módulo, identificar omisiones confirmadas y aplicar cambios concretos en producción, evitando reabrir bloques ya cerrados o duplicar contenido existente.
+- Las pruebas locales se limitan a mockups/previsualizaciones e inspección manual focalizada. No ejecutar baterías automatizadas locales ni depender de GitHub Actions para continuar.
+- Mantener exclusiones justificadas para procedimientos incompatibles con las normas vigentes, pinouts/colores sin validación OEM y medios sin procedencia/licencia/compatibilidad acreditadas.
+- Actualizar auditoría, plan, registro de tareas y checkpoint con los bloques realmente implementados. Tras cada bloque, continuar con el siguiente pendiente no bloqueado.
