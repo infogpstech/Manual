@@ -75,3 +75,12 @@ Base protegida: `main` (NO MODIFICAR).
 ## 2026-12-05 — inicio Parte II V.5 / procedimiento de encendido
 - Se registra auditoría/plan para cotejar siete figuras originales (image18–image24) con M3 §3.1.6.
 - Se añade extracción selectiva con validación estricta de bytes/SHA-256 y artifact dedicado. Sin cambios productivos.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — procedimiento de encendido
+- **Estado:** AUDITORÍA/PLAN Y EXTRACCIÓN SELECTIVA INSTRUMENTADOS; CI y cotejo visual pendientes.
+- Fuente: Parte II DOCX §V.5, párrafo 239 y párrafos 241–245; image18.wmf, image19.png, image20.jpeg, image21.emf, image22.jpeg, image23.png, image24.jpeg.
+- Destino: M3 §3.1.6, procedimiento de encendido.
+- Alcance: verificar secuencia mecánica/Smart Key, testigos y registro posterior; revisar procedencia y marcas de agua. No universalizar procedimientos Smart Key ni requisitos de embrague.
+- Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`; Plan: `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`.
+- Siguiente: validar CI, descargar artifact selectivo y cotejar cada figura antes de cualquier cambio productivo.

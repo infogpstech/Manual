@@ -381,3 +381,9 @@
 - Alcance: verificar secuencia mecánica/Smart Key, testigos y registro posterior; revisar procedencia y marcas de agua. No universalizar procedimientos Smart Key ni requisitos de embrague.
 - Auditoría: `Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`; Plan: `Plan_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md`.
 - Siguiente: validar CI, descargar artifact selectivo y cotejar cada figura antes de cualquier cambio productivo.
+
+
+## Inicio MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 (2026-12-05)
+- Próxima tarea editorial: cotejar Parte II V.5 / M3 §3.1.6, procedimiento de encendido. Fuente image18–image24; siete archivos, dos vectoriales WMF/EMF.
+- Se crea auditoría/plan y se instrumenta extracción selectiva con validación de SHA-256/tamaño por archivo. Activar con commit `[parity-only]`; integradores productivos quedan omitidos.
+- No se modifica producción hasta inspección y cotejo.

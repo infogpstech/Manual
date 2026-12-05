@@ -705,3 +705,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - [ ] Revisar procedencia, marcas de agua y atribución de recursos.
 - [ ] Confirmar que M3 no fija pulsaciones Smart Key ni aplica embrague a todos los vehículos.
 - [ ] Revisar responsive y legibilidad en Beta real.
+
+
+## 2026-12-05 — inicio Parte II V.5 / procedimiento de encendido
+- Se registra auditoría/plan para cotejar siete figuras originales (image18–image24) con M3 §3.1.6.
+- Se añade extracción selectiva con validación estricta de bytes/SHA-256 y artifact dedicado. Sin cambios productivos.

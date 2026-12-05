@@ -409,3 +409,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - Destino: M3 §3.1.6, procedimiento de encendido.
 - Extracción selectiva instrumentada con validación individual de tamaño/SHA-256; CI y cotejo pendientes.
 - Criterio: respetar diferencias de sistemas de arranque, mantener Smart Key sujeto al fabricante y revisar procedencia/atribución antes de publicar medios.
+
+
+### M3 §3.1.6 — procedimiento de encendido (Parte II V.5)
+- [ ] Ejecutar extracción selectiva de image18–image24 y verificar tamaño/SHA-256 de cada original.
+- [ ] Inspeccionar las cinco figuras del párrafo 239 y las dos del párrafo 245; convertir copias WMF/EMF solo para visualización.
+- [ ] Comparar secuencia de llave mecánica, Smart Key, pedales y registro de testigos con M3.
+- [ ] Revisar procedencia, marcas de agua y atribución de recursos.
+- [ ] Confirmar que M3 no fija pulsaciones Smart Key ni aplica embrague a todos los vehículos.
+- [ ] Revisar responsive y legibilidad en Beta real.

@@ -1988,3 +1988,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Contenido fuente: marca/fabricante, modelo, color, año, placa, VIN y regla de contraste de orden con vehículo físico y reporte de discrepancias.
 - Destino M3: seis campos incluidos en texto/alt; procedimiento escrito detiene recepción y requiere registrar/reportar discrepancia antes de intervenir.
 - Estado: cobertura semántica verificada; comparación gráfica del WebP pendiente por falta de recuperación del binario. No declarar paridad visual ni modificar producción.
+
+
+## Reconciliación pendiente — Parte II V.5 / M3 §3.1.6 (2026-12-05)
+- Fuente: Parte II DOCX §§V.5, párrafos 239–245; siete figuras image18–image24 (WMF/PNG/JPEG/EMF).
+- Destino: M3 §3.1.6, procedimiento de encendido.
+- Extracción selectiva instrumentada con validación individual de tamaño/SHA-256; CI y cotejo pendientes.
+- Criterio: respetar diferencias de sistemas de arranque, mantener Smart Key sujeto al fabricante y revisar procedencia/atribución antes de publicar medios.
