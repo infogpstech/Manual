@@ -13,17 +13,3 @@ Base protegida: `main` (NO MODIFICAR).
 8. **Continuidad:** continuar con la siguiente tarea editorial/visual prioritaria sin esperar la Beta física.
 
 **Límite de seguridad:** la imagen del formulario parece contener datos de ejemplo, pero su carácter ficticio no está acreditado. No se alterarán sus bytes en esta tarea. La anonimización o sustitución del recurso requiere confirmación y tarea independiente.
-
-
-## Implementación aplicada
-- Siete atributos `alt` actualizados conforme a la inspección visual individual.
-- Comparación normalizada contra el blob de respaldo: PASS; no hay diferencias fuera de los siete atributos `alt`.
-- Pendiente: Code Review final y QA HTML5 puntual; verificar rutas y número de imágenes sin descargar ni modificar los assets.
-
-
-## Resultados de validación (2026-12-05)
-- HTML5: run `47523880589` SUCCESS, 154 info, 0 errores/0 warnings; JS PASS; CSS 0 errores.
-- Navegación/teclado: run `47523880703` 230/230 PASS.
-- axe: 28 escaneos, 0 violaciones y 0 críticos/serios; estado REVIEW por incomplete.
-- Pages: run `47523880259` SUCCESS.
-- Responsive: run `47523880703` continúa en ejecución; esperar conclusión antes de cerrar la tarea.

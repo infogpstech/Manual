@@ -3,29 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `bbf4f49c6fd76f45a8f4785f8872612f71ba7404`; commit de implementación de MAN-UX-DASHCAM-ALT-016. Rama de trabajo confirmada; `main` permanece sin cambios.
+- Último HEAD verificado: `95d90f3bc84ac72adf8647d5268523e5cb04040d`; se inicia corrección puntual del orden de figuras M2. `main` permanece protegida y sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 10 M2 (2026-12-05)
-- Commit de auditoría/inicio: cf0993408aada94d9f4cc531b3e8b3a6b2e2531d.
-- Backup exacto previo M2: blob 114b1b08eaabbf52754737103224598bab58ec37.
-- Se inserta un único párrafo bajo «Unidades Descontinuadas» con el criterio de reemplazo por modelo vigente y reporte a Central de Monitoreo/superior, limitado a los síntomas descritos en Parte I §II.1.2.
-- No se modifican tablas, pines, modelos, imágenes ni otros procedimientos.
-- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 10 M2 (2026-12-05)
-- HEAD funcional validado: beef7a4d78320f7575867fd905f1efbc710df0fb; rama redesign/manual-ux-2026-11-30.
-- Backup M2 preedición: 114b1b08eaabbf52754737103224598bab58ec37. Comparación: una inserción en «Unidades Descontinuadas», cero eliminaciones; Code Review favorable.
-- HTML5 run 47459474065 SUCCESS: 154 informativos, 0 errores, 0 warnings. CSS tinycss2 0 errores.
-- Responsive run 47459474102 SUCCESS: 136 ejecuciones, 0 incidencias. Navegación/teclado 200/200 PASS. Axe 26 escaneos, 0 violaciones/0 críticas-serias; 7 incomplete en M2/M7/M8/M10/M12, sin afirmar certificación WCAG.
-- Pages run 47459472964 SUCCESS (build/report/deploy); https://infogpstech.github.io/Manual/.
-- main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
-- Lote 10 COMPLETADO. Beta físico y lector de pantalla siguen pendientes en Pruebas_Beta_Manual.md.
-- Próximo: cotejo de bloques aún no auditados en Partes I–IV, sin duplicar auditorías cerradas ni importar procedimientos que requieran validación OEM.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 11, Parte II / funciones eléctricas M3 (2026-12-05)
 - HEAD auditado: c37185db57c9ca62871eca17ce41908f11708ecf; rama redesign/manual-ux-2026-11-30; main permanece protegida.
@@ -262,3 +245,11 @@
 - El HTML actual usa `.inspection-image-pair` con región accesible, foco por teclado, hint móvil, flex sin wrap, scroll horizontal interno y altura editorial de 260 px. Las imágenes conservan proporción; no se justifica modificar CSS por la antigua medición 924/914 sin reproducirla en el HEAD actual.
 - Recuento actual de clases agrupadoras: no hay `.image-sequence` en M1–M12; el único wrapper explícito de pareja es M3 `.inspection-image-pair`. M5 `.figure-block-horizontal` contiene una figura única, no una secuencia.
 - La auditoría de 2026-12-03 requiere actualizar su inventario: los conteos previos de grupos no describen el markup actual. Próximo: cotejar bloques consecutivos de imágenes en M2/M4/M5/M7 y revisar el responsive run actual; no cambiar CSS sin defecto reproducible.
+
+## MAN-CP-MAN-IMG-GROUP-ORDER-004 — inicio de corrección de orden de figuras M2 (2026-12-05)
+- HEAD de inicio: `95d90f3bc84ac72adf8647d5268523e5cb04040d`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
+- Auditoría de `MAN-IMG-GROUPS-AUDIT-003` detecta inversión de orden en M2 §Serie GV300: el HTML coloca primero la figura marcada «IMAGEN 3» y después la figura compuesta por «IMAGEN 1» y «IMAGEN 2».
+- Evidencia primaria: artefacto `fuentes-texto-trazabilidad`, run `47522657129`, artifact `15933674195`, `docx_image_context.tsv` y `Manual Borrador_parte I.docx.txt`: el texto presenta imágenes 1 y 2 antes de la referencia a Imagen 3.
+- Backup exacto de `modulos/modulo2.html`: blob `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
+- Alcance: reordenar solo los dos bloques de imagen consecutivos, colocando `m1_modelos_de_gps_y_sus_funciones_5.png` (IMAGEN 1/2) antes de `m1_modelos_de_gps_y_sus_funciones_6.png` (IMAGEN 3). Sin cambiar src, alt, texto, CSS, JS ni assets.
+- Próximo: implementar, comparar contra respaldo, Code Review y QA visual/responsive/HTML5; registrar el cierre y continuar la auditoría de grupos restantes.

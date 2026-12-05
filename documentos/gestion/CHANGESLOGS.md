@@ -319,3 +319,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-IMG-GROUPS-AUDIT-003, reauditoría M3
 - Inspección visual de las imágenes 21/22 de M3 confirma que representan vistas complementarias del vehículo y deben permanecer en pareja horizontal. CSS actual conserva proporción, altura 260 px, foco, scroll interno y ayuda móvil. Sin cambios productivos.
 - El inventario de secuencias del informe anterior no coincide con las clases actuales; se inicia re-inventario de bloques consecutivos en M2/M4/M5/M7.
+
+
+## 2026-12-05 — inicio MAN-IMG-GROUP-ORDER-004
+- Auditoría de M2 confirma que la figura marcada IMAGEN 3 aparece antes de la composición IMAGEN 1/2. El DOCX fuente y su texto extraído establecen el orden 1/2→3.
+- Se autoriza únicamente mover los dos bloques de imagen en `modulos/modulo2.html`; sin cambios de contenido técnico ni assets.

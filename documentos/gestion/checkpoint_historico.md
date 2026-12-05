@@ -7500,3 +7500,22 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Backup exacto M2 previo a edición: blob 114b1b08eaabbf52754737103224598bab58ec37, coincide con SHA de M2 en HEAD.
 - Auditoría y plan lote 10 creados. Producción sin cambios en el commit de inicio.
 - Próximo paso: implementar el único párrafo faltante en M2, comparar backup, Code Review y ejecutar QA completo.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registros anteriores a MAN-IMG-GROUP-ORDER-004
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 10 M2 (2026-12-05)
+- Commit de auditoría/inicio: cf0993408aada94d9f4cc531b3e8b3a6b2e2531d.
+- Backup exacto previo M2: blob 114b1b08eaabbf52754737103224598bab58ec37.
+- Se inserta un único párrafo bajo «Unidades Descontinuadas» con el criterio de reemplazo por modelo vigente y reporte a Central de Monitoreo/superior, limitado a los síntomas descritos en Parte I §II.1.2.
+- No se modifican tablas, pines, modelos, imágenes ni otros procedimientos.
+- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 10 M2 (2026-12-05)
+- HEAD funcional validado: beef7a4d78320f7575867fd905f1efbc710df0fb; rama redesign/manual-ux-2026-11-30.
+- Backup M2 preedición: 114b1b08eaabbf52754737103224598bab58ec37. Comparación: una inserción en «Unidades Descontinuadas», cero eliminaciones; Code Review favorable.
+- HTML5 run 47459474065 SUCCESS: 154 informativos, 0 errores, 0 warnings. CSS tinycss2 0 errores.
+- Responsive run 47459474102 SUCCESS: 136 ejecuciones, 0 incidencias. Navegación/teclado 200/200 PASS. Axe 26 escaneos, 0 violaciones/0 críticas-serias; 7 incomplete en M2/M7/M8/M10/M12, sin afirmar certificación WCAG.
+- Pages run 47459472964 SUCCESS (build/report/deploy); https://infogpstech.github.io/Manual/.
+- main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+- Lote 10 COMPLETADO. Beta físico y lector de pantalla siguen pendientes en Pruebas_Beta_Manual.md.
+- Próximo: cotejo de bloques aún no auditados en Partes I–IV, sin duplicar auditorías cerradas ni importar procedimientos que requieran validación OEM.
