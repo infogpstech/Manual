@@ -249,13 +249,19 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 ## M7 — medios originales de bomba e ignición
 - [x] Integrar image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A) desde los medios originales, sin recreación.
-- [ ] Comprobar pies de figura, texto alternativo, proporción, legibilidad y responsive en móvil/escritorio.
-- [ ] Mantener image17 fuera de publicación hasta confirmar su correspondencia con el diagrama y la caja física.
-- [ ] Confirmar que el texto advierte que números, amperajes y ubicación son específicos del modelo/año.
+- [x] Revisión estática de HTML: las tres figuras tienen texto alternativo, pie descriptivo y carga diferida; los pies conservan modelo/año y los valores fuente.
+- [x] Confirmar estáticamente que image17 no se publica como figura y que su correspondencia exacta sigue pendiente.
+- [x] Confirmar que el texto limita números, amperajes y ubicación a los modelos/años documentados y remite a verificación OEM.
+- [ ] En navegador real, comprobar carga, proporción, legibilidad, recorte, pies y responsive en móvil/escritorio.
 
 
 ## M7 — lectura guiada de las referencias OEM (2026-12-05)
 - [ ] En navegador, comprobar que las dos figuras Ford aparecen inmediatamente después del ejemplo Ford y que los cuatro pasos de lectura se entienden en móvil/escritorio.
 - [ ] Confirmar que la figura Honda aparece junto a la referencia EFI y que el texto limita FUEL PUMP 10 A a Africa Twin 2022.
 - [ ] Verificar carga, proporción, legibilidad y texto alternativo de las tres imágenes WebP.
-- [ ] Confirmar que no se presenta image17 ni se sugieren pruebas de corte, puentes o pinouts universales.
+- [x] Revisión estática: image17 no se presenta como figura y no se sugieren pruebas de corte, puentes ni pinouts universales.
+
+
+## Reconciliación estática M7 — 2026-12-05
+- Se marcan como verificadas únicamente las condiciones observables en el repositorio: rutas y figuras, alt, pies, carga diferida, límites de modelo/año y ausencia de publicación de image17.
+- Las comprobaciones de carga real, proporción renderizada, legibilidad, recorte y responsive en navegador/dispositivos siguen sin marcar y requieren aceptación Beta real.
