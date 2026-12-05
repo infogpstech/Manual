@@ -194,3 +194,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M4:** blob `61aea080354dadb416cf184643d9bcfb6a28a70e` (versión previa intacta en Git).
 - **Pruebas:** cotejo fuente y revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** actualizar la matriz de trazabilidad y lista Beta; prueba manual de cada función según el servicio; continuar con puesta en marcha/estados LED y registro de OT.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — lote 23, Parte VII / autodescarga de batería
+- **Estado:** IMPLEMENTADO EN TEXTO en M8 §8.4.5; reconciliación de matriz pendiente.
+- **Fuente:** Parte VII DOCX, bloque de batería/estado de carga (líneas de contenido 806–829); artifact 15596249451 / run 46871152142.
+- **Auditoría:** M8 ya contenía la tabla acumulada a 0,58 mA, comparación 180/35/145 mA, tabla de tensión en reposo, evaluación de conductancia/carga, consumo parasitario y sistema de carga. Faltaba tratar el método fuente de reposo de 24–48 h para autodescarga.
+- **Implementación:** se añadió una nota condicionada a procedimiento de banco y autorización OEM; se advierte que desconectar la batería del vehículo puede afectar módulos, alarmas, llaves y memorias, y que la caída de tensión no es diagnóstico definitivo.
+- **Backup exacto M8:** blob `a41e830800a0b30c1c651598170ba647b1de8835`.
+- **Restricciones:** no se incorpora como procedimiento universal de desconexión de batería; no se modifican valores ni tablas ya existentes.
+- **Pruebas:** cotejo de la fuente, inspección del contenido M8 y revisión estática del fragmento. Sin suites locales ni Actions.
+- **Pendiente:** actualizar la matriz para reflejar cobertura ya existente y esta ampliación; continuar con los demás bloques de diagnóstico y desinstalación/reclamaciones.

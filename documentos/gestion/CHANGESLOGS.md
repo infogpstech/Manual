@@ -449,3 +449,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M4 §4.4.1 amplía las pruebas manuales con comunicación y posicionamiento GNSS, y registro por función instalada/no aplicable.
 - Se aclara que los LEDs no acreditan ubicación y que la prueba manual no sustituye la validación remota de Monitoreo.
 - Sin pruebas invasivas, cortes, puentes, cambios CSS/JS ni otros módulos.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 23 / Parte VII
+- M8 §8.4.5 añade una nota de autodescarga de 24–48 h condicionada a procedimiento de banco y autorización OEM.
+- Se advierte que desconectar la batería del vehículo puede afectar módulos y memorias; la caída de tensión no es diagnóstico definitivo.
+- Las tablas y comparaciones ya presentes no se duplicaron.

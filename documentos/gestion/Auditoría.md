@@ -6262,3 +6262,12 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - M4 §4.4.6 ya cubre canal autorizado, confirmación, coordinación y validación remota; queda pendiente actualizar la matriz para reflejarlo.
 - Backup exacto M4: `61aea080354dadb416cf184643d9bcfb6a28a70e`.
 - Revisión estática y cotejo documental. Sin suites locales ni Actions; Beta manual pendiente.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 23 / Parte VII: autodescarga de batería (2026-12-05)
+- Fuente: Parte VII DOCX, estado de batería/autodescarga (806–829); artifact 15596249451 / run 46871152142.
+- Auditoría M8: ya estaban presentes el cálculo acumulado de 0,58 mA, la comparación de consumo 180/35/145 mA, la tabla de tensión de 12 V, la comparación de consumo parasitario, las referencias de carga y las causas externas. No se repitieron.
+- Cambio: M8 §8.4.5 ahora describe la comprobación de autodescarga de 24–48 h solo como método de banco autorizado, advierte sobre los efectos de desconectar la batería del vehículo y evita concluir un diagnóstico a partir de una sola lectura.
+- Backup exacto M8: `a41e830800a0b30c1c651598170ba647b1de8835`.
+- Revisión estática y cotejo de fuente. Sin suites locales ni Actions.
+- Estado: texto implementado; matriz pendiente de reconciliación.
