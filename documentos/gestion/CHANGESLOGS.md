@@ -363,3 +363,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre visual MAN-UX-010/011
 - Capturas index 360/768/1366 del artifact qa-navigation-manual-207 confirman el título en dos líneas centradas y la portada compacta; navegación/teclado 230/230 PASS.
 - CSS/HTML5 SUCCESS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS. Responsive suite global run 47526513791 sigue en curso.
+
+
+## 2026-12-05 — cierre MAN-UX-011
+- La segunda iteración del H1 móvil mantiene «Manual de capacitación» en una línea y «Técnica» en la segunda; capturas 360/768/1366 revisadas.
+- HTML5/CSS SUCCESS; navegación 230/230; responsive 136/136, 0 incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.

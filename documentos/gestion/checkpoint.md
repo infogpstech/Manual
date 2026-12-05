@@ -3,7 +3,7 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `3db59fae5f5de79bc38a9d251189adcbfa6272da`; portada MAN-UX-010/011 revisada visualmente; responsive suite global aún en curso. `main` sin cambios.
+- Último HEAD verificado: `0eb71de4114d6909649385110b17b2ec3a7c66ae`; MAN-UX-010/011 completadas con QA visual responsive. `main` permanece sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
@@ -255,5 +255,6 @@
 - La primera iteración solo redujo el clamp y no resolvió el salto a tres líneas. La segunda amplió el H1 móvil hasta el padding interior disponible (`width:calc(100% + 32px)`, márgenes `-16px`, `white-space:nowrap`), conservando el clamp móvil.
 - **Evidencia final:** artifact `qa-navigation-manual-207.zip`, run `47526513791`, ID `15935029682`; capturas `index-360.png`, `index-768.png`, `index-1366.png`. Las tres muestran «Manual de capacitación» en la primera línea y «Técnica» en la segunda, con eje central común.
 - **QA:** HTML5 run `47526513685` SUCCESS; CSS run `47526513718` SUCCESS; navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run `47526513015` SUCCESS.
-- Responsive Chromium run `47526513791` sigue en ejecución al registrar; no declarar 136/136 hasta su conclusión. La validación visual específica del título sí está satisfecha.
-- **Estado:** aceptación visual de MAN-UX-011 satisfecha; suite responsive global pendiente. MAN-UX-010 queda validada visual y funcionalmente con las mismas capturas y navegación.
+- Responsive Chromium run `47526513791` SUCCESS: 136 ejecuciones, 0 incidencias.
+- **QA final:** HTML5 `47526513685` SUCCESS; CSS `47526513718` SUCCESS; navegación/teclado 230/230 PASS; responsive 136/136 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages `47526513015` SUCCESS.
+- **Estado:** MAN-UX-011 y MAN-UX-010 completadas para implementación, revisión visual y QA automatizado. Pruebas físicas/Beta permanecen independientes.

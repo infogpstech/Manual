@@ -54,3 +54,12 @@ Auditoría visual completada; implementación pendiente.
 - El H1 móvil utiliza ancho `calc(100% + 32px)`, márgenes simétricos `-16px` y `white-space:nowrap`; el clamp móvil se mantiene. HTML no modificado.
 - Navegación/teclado 230/230 PASS; HTML5 y CSS SUCCESS; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
 - Responsive Chromium run `47526513791` permanece en ejecución; la aceptación visual específica está satisfecha.
+
+
+## Cierre de QA — 2026-12-05
+- Run responsive Chromium `47526513791` SUCCESS: 136 ejecuciones, 0 incidencias.
+- HTML5 `47526513685` SUCCESS; CSS `47526513718` SUCCESS.
+- Navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete, sin certificación WCAG global).
+- Pages `47526513015` SUCCESS.
+- Capturas `index-360.png`, `index-768.png`, `index-1366.png` del artifact `qa-navigation-manual-207.zip` verifican dos líneas centradas.
+- **Estado:** COMPLETADA para implementación, revisión visual y QA automatizado.

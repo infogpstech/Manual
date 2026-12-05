@@ -207,7 +207,7 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 
 ## MAN-UX-011 — Verificación del centrado del título principal
 - **Fase:** Auditoría visual y validación responsive de portada.
-- **Estado:** ACEPTACIÓN VISUAL PASS; suite responsive global en ejecución.
+- **Estado:** COMPLETADA para implementación, Code Review y QA automatizado.
 - **Requisito solicitado:** el título debe presentarse centrado en dos líneas: «Manual de capacitación» y «Técnica».
 - **Alcance:** portada `index.html`; reglas `.cover-page`, `.cover-copy` y `.cover-copy h1` en `assets/css/style.css`.
 - **Criterios de aceptación:** ambas líneas comparten eje central; alineación respecto a la portada en escritorio, tablet y móvil; sin desbordamiento, recorte ni desplazamiento; mantener jerarquía y legibilidad; no duplicar reglas ni modificar elementos ajenos.
@@ -219,8 +219,8 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - **Primera iteración:** reducir el clamp móvil no bastó; la captura 360 px mantuvo tres líneas.
 - **Segunda iteración:** se amplió el ancho del H1 móvil 32 px para recuperar el padding interior y se fijó `white-space:nowrap`; clamp móvil conservado. HTML y escritorio intactos.
 - **Evidencia final:** artifact `qa-navigation-manual-207.zip`, run 47526513791, ID 15935029682; capturas 360/768/1366 muestran dos líneas centradas.
-- **QA:** HTML5 47526513685 SUCCESS; CSS 47526513718 SUCCESS; navegación/teclado 230/230 PASS; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages 47526513015 SUCCESS. Responsive global run 47526513791 sigue en ejecución.
-- **Estado:** aceptación visual específica completada; esperar conclusión responsive antes del cierre automatizado global.
+- **QA:** HTML5 47526513685 SUCCESS; CSS 47526513718 SUCCESS; navegación/teclado 230/230 PASS; responsive 136/136 PASS, 0 incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages 47526513015 SUCCESS.
+- **Cierre:** tarea completada. Prueba física en dispositivos reales queda como Beta independiente.
 
 - **Revisión estática adicional 2026-12-01:** la cascada final de `style.css` mantiene `text-align:center` y `max-width:none` para el H1; el HTML conserva las dos líneas solicitadas. Se detectaron declaraciones repetidas en líneas 53–65 y 97–102 (MAN-UX-AUD-035). No se confirma resultado visual; siguen pendientes capturas y validación real en escritorio, tablet y móvil.
 
