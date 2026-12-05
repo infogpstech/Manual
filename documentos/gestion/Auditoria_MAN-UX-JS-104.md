@@ -34,3 +34,11 @@ El workflow ejecuta `node --check` en los tres archivos y confirma sintaxis, per
 
 ## Estado
 Auditoría completada; integración pendiente.
+
+
+## Primer CI — hallazgos de globals (2026-12-05)
+- Run `47541219512`, job `145739692118`: Stylelint SUCCESS; ESLint ejecutó tres scripts y reportó 2 errores `no-undef`, 0 warnings y 0 errores fatales.
+- `navigation.js:178`: `CSS` usado en `CSS.escape(...)` para escapar el hash del selector.
+- `navigation.js:344`: `DOMParser` usado para convertir el HTML obtenido mediante fetch a un documento de análisis.
+- Inspección directa confirma que ambos son globals estándar de navegador; la configuración no los había declarado. No se trata de errores de lógica ni de nombres mal escritos.
+- Corrección autorizada: añadir solo `CSS` y `DOMParser` como readonly en ESLint config. No modificar código productivo.

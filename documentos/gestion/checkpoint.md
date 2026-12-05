@@ -3,22 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `45f342eb21c7e3fe77afe39553f33aaeb4d8048e`; Stylelint integrado y validado en CI sin errores. MAN-UX-CSS-103 cerrada en alcance automatizado; UX013 continúa por pruebas manuales de accesibilidad/Beta.
+- Último HEAD verificado: `df67a78cba10f5f1bb54d9ebb186d6addcda1747`; primera ejecución ESLint detectó dos globals del navegador no declaradas en la configuración (`CSS`, `DOMParser`); corrección de config en curso.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 12 M4 (2026-12-05)
-- HEAD validado de implementación: `76a2794f8eb59c0cde4857be346121228395492b`; rama `redesign/manual-ux-2026-11-30`.
-- Backup exacto M4 previo: `384074acaf23c57fd5f9e322203ec141c1005c9f`; SHA final M4: `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
-- Comparación: una inserción, cero eliminaciones. Code Review favorable.
-- QA run HTML5 `47466752395`: 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores.
-- QA run Chromium `47466752465`: responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
-- Artefactos grandes no descargados; se revisaron logs y metadatos para limitar RAM. No se ejecutó Pages en este commit. Beta física y lector de pantalla siguen pendientes.
-- Lote 12 COMPLETADO para implementación, comparación, Code Review y QA automatizado.
-- Próximo: cotejo textual de bloques no auditados de Partes I–IV, sin repetir auditorías cerradas ni inferir procedimientos no respaldados.
 
 ## MAN-CP-MAN-DEV-RESOURCE-EFFICIENCY-001 — norma de uso eficiente de memoria (2026-12-05)
 - Se añade una sección a `Normas_repositorio.md` con límites operativos para lecturas, descargas, concurrencia, procesamiento de artefactos y presentación de resultados.
@@ -266,3 +256,10 @@
 - Respaldo workflow: `f11cf660194dc2983fd0ba0439565278afd0eeee`. Sin cambios de producción en esta fase.
 - Alcance: añadir ESLint temporal a CI con reglas de defectos objetivos; declarar explícitamente globals de navegador usadas; no aplicar formato ni cambios automáticos.
 - Próximo: auditar globals/compatibilidad, integrar configuración aislada, ejecutar CI y corregir únicamente errores reales.
+
+## MAN-CP-MAN-UX-JS-104-R1 — completar globals del navegador en ESLint (2026-12-05)
+- Commit de integración inicial: `df67a78cba10f5f1bb54d9ebb186d6addcda1747`; workflow run `47541219512`, job `145739692118`.
+- Stylelint y tinycss2 completaron correctamente; ESLint ejecutó los tres archivos y detectó solo dos referencias globales faltantes en `navigation.js`: `CSS` línea 178 y `DOMParser` línea 344.
+- Inspección de código confirma que son APIs estándar del navegador usadas como `CSS.escape()` y `new DOMParser()`; no son variables locales ni errores productivos.
+- Reporte: 3 archivos, 2 errores no-undef, 0 warnings, 0 errores fatales. No se modificó JS productivo.
+- Próximo: declarar únicamente ambos globals como readonly en configuración ESLint y repetir workflow.

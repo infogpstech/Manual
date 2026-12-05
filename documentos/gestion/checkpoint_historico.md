@@ -7568,3 +7568,15 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Se añade una nota en «Distribución, tendido y protección del cableado» para evitar concentrar unidad GPS, puntos de alimentación, conexiones, relé y botón de pánico en una sola zona o detrás de un mismo panel.
 - El texto no especifica ubicaciones concretas ni instrucciones de ocultamiento; condiciona la distribución al diseño del vehículo y al mantenimiento.
 - Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registro previo a corrección ESLint
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 12 M4 (2026-12-05)
+- HEAD validado de implementación: `76a2794f8eb59c0cde4857be346121228395492b`; rama `redesign/manual-ux-2026-11-30`.
+- Backup exacto M4 previo: `384074acaf23c57fd5f9e322203ec141c1005c9f`; SHA final M4: `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
+- Comparación: una inserción, cero eliminaciones. Code Review favorable.
+- QA run HTML5 `47466752395`: 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores.
+- QA run Chromium `47466752465`: responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
+- Artefactos grandes no descargados; se revisaron logs y metadatos para limitar RAM. No se ejecutó Pages en este commit. Beta física y lector de pantalla siguen pendientes.
+- Lote 12 COMPLETADO para implementación, comparación, Code Review y QA automatizado.
+- Próximo: cotejo textual de bloques no auditados de Partes I–IV, sin repetir auditorías cerradas ni inferir procedimientos no respaldados.

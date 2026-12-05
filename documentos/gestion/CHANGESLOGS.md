@@ -402,3 +402,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — inicio MAN-UX-JS-104
 - Auditoría de UX013-B detecta que `node --check` valida sintaxis de los tres scripts, pero no lint estático. Se registra integración ESLint temporal en CI con reglas objetivas, sin autofix ni cambios de producción.
+
+
+## 2026-12-05 — MAN-UX-JS-104, primer lint
+- ESLint run 47541219512 detectó únicamente dos globals estándar de navegador no declaradas en config: CSS y DOMParser en navigation.js. Inspección confirma usos legítimos; sin cambios productivos. Se ajusta configuración y se repite.

@@ -10,3 +10,8 @@
 5. Ejecutar CI; revisar cada hallazgo antes de modificar scripts.
 6. Si hay errores reales, respaldar archivo, corregir mínimo, comparar y repetir CI.
 7. Actualizar UX013, tarea, auditoría, changelog y checkpoint.
+
+
+## Ajuste posterior a primer CI
+- Añadir `CSS` y `DOMParser` como globals readonly, ya que navigation.js usa `CSS.escape()` y `new DOMParser()` como APIs de navegador.
+- Repetir CI; mantener `no-undef` activo y no silenciar los hallazgos.
