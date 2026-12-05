@@ -9,7 +9,9 @@
 
 ## Presentación y responsive
 - [ ] Portada y navegación en móvil (360 y 390 px).
+- [ ] MAN-UX-011: confirmar que «Manual de capacitación» queda en una línea y «Técnica» en segunda, centradas, sin recorte ni overflow a 360/390 px.
 - [ ] Portada y navegación en tablet (768 px).
+- [ ] MAN-UX-010/011: confirmar las dos líneas centradas del título y la presentación compacta de la portada a 768/1366 px.
 - [ ] M1–M12 en escritorio (1366 px).
 - [ ] Comprobar que no exista desplazamiento horizontal inesperado.
 - [ ] Revisar alineación de títulos, párrafos, tarjetas, tablas, avisos e imágenes.
@@ -28,6 +30,7 @@
 ## Contenido y medios
 - [ ] M7: confirmar que los cuatro videos externos (Sleep Mode, bomba de combustible — método tradicional y tipo ignición, y motocicletas) cargan y reproducen el contenido esperado; registrar pantallas negras, errores o restricciones de acceso.
 - [ ] Confirmar que cada imagen corresponde al paso o explicación junto a la que aparece.
+- [ ] M2 §Serie GV300: confirmar que las vistas «IMAGEN 1» y «IMAGEN 2» aparecen antes de «IMAGEN 3» y que las figuras se leen completas.
 - [ ] M11: confirmar que no hay visor PDF, iframe, embed, object ni enlace al PDF fuente en la interfaz.
 - [ ] Revisar que los avisos críticos e importantes estén presentes y sean legibles.
 - [ ] Comprobar títulos, numeración, tablas y pies de figura.
@@ -139,3 +142,16 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - [ ] §4.4.7: comprobar que la lista Tracklink se distingue de la lista ControlCar y que ambas remiten al formulario vigente.
 - [ ] Confirmar que el manual no publica IMEI/SIM reales, formularios completados, fotos de vehículos ni ubicaciones precisas del GPS o del botón de pánico.
 - [ ] Verificar que las evidencias operativas reales se conservan únicamente en el sistema interno aprobado con acceso restringido. No usar datos reales ni fotografías sensibles en la prueba pública.
+
+
+## QA automatizada — portada y secuencias visuales (2026-12-05, commit `3db59fae5f5de79bc38a9d251189adcbfa6272da`)
+| Verificación | Resultado |
+|---|---|
+| HTML5 | SUCCESS — run 47526513685 |
+| CSS | SUCCESS — run 47526513718 |
+| Navegación/teclado | PASS — 230/230, run 47526513791 |
+| Responsive Chromium | PASS — 136/136, 0 incidencias, run 47526513791 |
+| axe-core | 28 escaneos, 0 violaciones y 0 hallazgos críticos/serios; REVIEW por comprobaciones incomplete |
+| GitHub Pages build/deploy | SUCCESS — run 47526513015 |
+
+Capturas finales: artifact `qa-navigation-manual-207.zip`, ID `15935029682` (`index-360.png`, `index-768.png`, `index-1366.png`). La inspección física en dispositivos reales y lector de pantalla sigue pendiente; CI no se considera sustituto de Beta.

@@ -368,3 +368,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — cierre MAN-UX-011
 - La segunda iteración del H1 móvil mantiene «Manual de capacitación» en una línea y «Técnica» en la segunda; capturas 360/768/1366 revisadas.
 - HTML5/CSS SUCCESS; navegación 230/230; responsive 136/136, 0 incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
+
+
+## 2026-12-05 — transferencia a Beta MAN-UX-010/011 y M2
+- Actualizada `Pruebas_Beta_Manual.md` con verificación de título de portada en 360/390/768/1366 y orden de figuras 1/2→3 de M2. QA automatizado de commit 3db59: HTML5/CSS/Pages SUCCESS; navegación 230/230; responsive 136/136 sin incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete). Pruebas físicas/lector de pantalla pendientes.
