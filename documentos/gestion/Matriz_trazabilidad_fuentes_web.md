@@ -112,7 +112,7 @@
 | I.2.1 | Siete competencias/conocimientos para instalación | Módulo 1 y otros | Implementado en texto | M1 contiene las siete competencias de la fuente: electricidad, sistemas del vehículo, herramientas, diagramas, seguridad, comunicación/documentación y diagnóstico; revisión Beta pendiente |
 | I.3 | Glosario de términos | Módulo 1 | Ampliado; cotejo pendiente | Se añaden GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID; revisar el resto de términos y numeración |
 | II.1 | Clasificación/capacidades | Módulo 2 | Implementado en texto; cotejo pendiente | Se detallan localización, alertas/conducción, comunicación/seguridad y telemetría/sensores, condicionadas por modelo y servicio |
-| II.1.1 | Unidades descontinuadas y reemplazo técnico | Módulo 2 | Parcial | Añadir protocolo ante unidades obsoletas |
+| II.1.1 | Unidades descontinuadas y reemplazo técnico | M2 §2.2 | Implementado en texto | Se define el retiro de suministro para nuevas instalaciones y la obsolescencia de tecnología de comunicación (ejemplo 2G/apagón tecnológico); ante fallas, se conserva reemplazo por modelo vigente y reporte a Central de Monitoreo y superior |
 | II.2.1 | Funcionalidades | Módulo 2 | Parcial / ampliado | Grupos funcionales descritos; cotejar lista restante y límites por modelo/firmware |
 | II.2.2 | Guía de conexión rápida | Módulo 2 | Parcial | Recuperar flujo de verificación, aislamiento de cables no usados y precauciones |
 | II.2.3 | Pines de uso común y tablas de GV300 | Módulo 2 y módulo 4 | Parcial / validación | Mantener tablas/figuras y verificar modelo/revisión; pin de pánico pin 13 corregido en M4 |
@@ -127,7 +127,7 @@
 | IV.1.2 | Formulario de Tracklink | Módulo 3 | Pendiente de cotejo | Confirmar formulario, campos y evidencia |
 | V.1 | Aproximación inicial, saludo, presentación y solicitud de llaves | Módulo 3 | Parcial | Cotejar secuencia y textos exactos |
 | V.2 | Confirmación de identidad del vehículo | Módulo 3 | Parcial | Confirmar campos/validación |
-| V.3 | Asegurar área de trabajo | M3 §3.1.3 | Contenido web localizado; cotejo de fuente pendiente | El HTML contiene preparación/delimitación del área, acceso despejado, organización de herramientas, cinco verificaciones y una infografía local; comparar secuencia y requisitos con el DOCX fuente antes de declarar paridad |
+| V.3 | Asegurar área de trabajo | Fuente: Parte II DOCX, párrafo 224 e imagen16; destino M3 §3.1.3 | Contenido web localizado; cotejo de fuente pendiente | El HTML contiene preparación/delimitación del área, acceso despejado, organización de herramientas, cinco verificaciones y una infografía local; la fuente DOCX registra la sección como encabezado más imagen. Revisar visualmente image16 del documento antes de declarar paridad |
 | V.4–V.8 | Inspección interior, encendido, testigos, funciones y aspectos | Módulo 3 | Parcial | Verificar checklist y figuras de inspección |
 | V.9–V.10 | Inspección física interior/exterior | Módulo 3 | Parcial | Cotejar cada punto y formularios/fotos |
 | V.11 | Comunicación de resultados, observaciones, contacto y firma | Módulo 3 | Parcial | Verificar que reporte, contacto y firma estén completos |
@@ -1883,3 +1883,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Contenido localizado:** preparación y delimitación del área; espacio para abrir puertas y acceder al vehículo; herramientas/materiales organizados; cinco verificaciones (vehículo estacionado, apertura de puertas, tránsito de personas, trabajos simultáneos y capacidad de encendido); figura `assets/images/m3_aseguramiento_area_trabajo.webp` con texto alternativo descriptivo.
 - **Resultado:** la fila V.3 deja de figurar como «No localizado». Esto solo confirma presencia en el HTML actual; no acredita correspondencia completa con la fuente DOCX, procedencia de la figura ni aceptación en práctica real.
 - **Pendiente:** cotejo literal/semántico de la sección fuente, revisión de procedencia/consistencia de la infografía y validación práctica del espacio de trabajo. No se modificó el módulo productivo.
+
+
+## Reconciliación de fuente — Parte I, II.1.1 / unidades descontinuadas (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte I.docx`, párrafos 210–216. La definición comprende equipos que el fabricante ya no suministra para nuevas instalaciones o cuya tecnología de comunicación quedó obsoleta (ejemplo: redes 2G en zonas con apagón tecnológico).
+- **Destino:** M2, panel «Arquitectura de Hardware: Modelos de GPS», bloque «Unidades Descontinuadas».
+- **Implementación:** definición ampliada; el párrafo existente de reemplazo por modelo vigente y reporte a Central de Monitoreo y a un superior se conserva sin cambios.
+- **Revisión:** diff de M2 limitado a un párrafo. No se modifican imágenes, modelos, pines ni instrucciones de conexión.
