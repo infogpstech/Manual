@@ -315,3 +315,6 @@ Fecha: 2026-12-04.
 
 
 - **MAN-UX-CONSOLE-101 — instrumentación corregida:** todos los listeners responsive guardan texto/tipo/URL/línea/columna; incluye M1–M12, M5, mockups, presentaciones y embeds. Reporte JSON/Markdown clasifica el origen solo cuando la URL lo permite y verifica consistencia. Backup `94378a487cf0d1276518d47830455f197d0659a8`; nuevo blob `da877eb9152b07b767d2f25d2622b02a53797199`. QA pendiente.
+
+
+- **MAN-UX-CONSOLE-101 — corrección de primer QA:** run 47518416195; navegación 230/230 y axe 28 escaneos/0 violaciones. Responsive terminó con `ReferenceError: consoleErrors is not defined` en el bloque de embeds M7. Se inicializaron los arreglos y se añadió listener con ubicación. Backup `da877eb9152b07b767d2f25d2622b02a53797199`; nuevo blob `2781b985cc6b0502ff0312c9c5774778d3b69d73`. Artefacto visual 243.8 MB no descargado; logs suficientes. QA rerun pendiente.

@@ -1438,3 +1438,9 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Se amplía la captura a todos los listeners: texto, tipo, URL, línea y columna; M7 embeds incluido. JSON y Markdown incluyen el diagnóstico con clasificación prudente del origen y verificación de consistencia.
 - No se alteran criterios de bloqueo ni código de producción. Backup `94378a487cf0d1276518d47830455f197d0659a8`; nuevo blob `da877eb9152b07b767d2f25d2622b02a53797199`.
 - Estado: implementación aplicada; QA y revisión de artefactos pendientes.
+
+
+### MAN-UX-CONSOLE-101 — corrección del bloque M7 (2026-12-05)
+- Run `47518416195`: navegación 230/230 y axe 28 escaneos/0 violaciones. Responsive completó las verificaciones, pero falló al serializar M7 por arreglos de consola no inicializados.
+- Se inicializaron `consoleErrors`/`consoleErrorDetails` y se conectó listener con `location()` para el bloque de embeds.
+- Artifact visual de 243,781,426 bytes no descargado; se usaron los logs para diagnóstico. Backup `da877eb9152b07b767d2f25d2622b02a53797199`; nuevo blob `2781b985cc6b0502ff0312c9c5774778d3b69d73`. QA rerun pendiente.

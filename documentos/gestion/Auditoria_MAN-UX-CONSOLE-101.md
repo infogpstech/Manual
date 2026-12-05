@@ -37,3 +37,11 @@ La suite detecta el texto del error, pero no ofrece suficiente trazabilidad para
 - Se añade una comprobación de consistencia entre el arreglo legible `consoleErrors` y `consoleErrorDetails`; no filtra ni silencia mensajes. El criterio de bloqueo de errores JS permanece sin cambios.
 - Backup exacto del harness: `94378a487cf0d1276518d47830455f197d0659a8`. Nuevo blob final: `da877eb9152b07b767d2f25d2622b02a53797199`.
 - No se modifican HTML, CSS ni JS de producción. Ejecución CI pendiente.
+
+
+## Primera ejecución completa — run 47518416195
+- Navegación/teclado: SUCCESS, 230/230.
+- Axe-core: SUCCESS, 28 escaneos, 0 violaciones y 0 críticas/serias.
+- Responsive: el recorrido completó las páginas y verificaciones, pero el script terminó con `ReferenceError: consoleErrors is not defined` al serializar el resultado de los embeds M7. La causa fue que el listener especial M7 usaba arreglos no declarados; no se trata de una incidencia del manual ni de las páginas productivas.
+- Se añade la declaración y el listener `location()` para M7; backup del harness anterior: `da877eb9152b07b767d2f25d2622b02a53797199`; nuevo blob: `2781b985cc6b0502ff0312c9c5774778d3b69d73`.
+- El artifact visual generado fue de 243,781,426 bytes. No se descargó: el log identificó la causa exacta y descargar 243 MB de capturas no aportaba valor proporcional; se conserva el artefacto en GitHub y se repetirá QA tras el fix.

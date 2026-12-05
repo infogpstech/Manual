@@ -24,3 +24,9 @@
 - JSON y Markdown exponen URL, línea, columna y clasificación prudente del origen. Se comprueba la correspondencia entre mensaje y detalle.
 - No se modifican criterios de bloqueo ni se suprimen mensajes. Sin cambios productivos.
 - Ejecutar QA visual responsive, navegación y axe; inspeccionar el artefacto JSON/Markdown y confirmar que el error compute-pressure de M7 tenga procedencia verificable.
+
+
+## Corrección tras primera ejecución
+- Run 47518416195: navegación 230/230 y axe 28/28 sin violaciones. El responsive recorrió las páginas, pero falló al construir el registro M7 por `ReferenceError: consoleErrors is not defined`.
+- Causa aislada: el bloque especial de embeds M7 incluía `consoleErrors`/`consoleErrorDetails` en el resultado sin inicializarlos ni conectar listener. Se añadió captura idéntica a los demás contextos.
+- Artifact de 243.8 MB no descargado; logs suficientes para identificar el error. Repetir las tres suites en el siguiente commit.

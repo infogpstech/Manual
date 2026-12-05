@@ -237,3 +237,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-CONSOLE-101
 - Ampliada la trazabilidad de errores de consola en todas las rutas del harness responsive; reporte JSON/Markdown incluye ubicación y origen cuando está disponible. Sin cambios productivos.
+
+
+## 2026-12-05 — fix de instrumentación M7
+- Corregida la inicialización de los arreglos de errores de consola en la verificación especial de embeds M7. QA completo pendiente de repetición.

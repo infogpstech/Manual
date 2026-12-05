@@ -200,7 +200,8 @@ const results=[]; const failures=[];
    {id:'IfSSr1jprfs',title:'Video: métodos de apagado en motocicletas'}
   ];
   const page=await browser.newPage({viewport:{width:1366,height:900},deviceScaleFactor:1});
-  const embedResponses=new Map();
+  const embedResponses=new Map(),consoleErrors=[],consoleErrorDetails=[];
+   page.on('console',m=>{if(m.type()==='error'){const location=m.location();consoleErrors.push(m.text());consoleErrorDetails.push({type:m.type(),text:m.text(),url:location.url||null,lineNumber:location.lineNumber??null,columnNumber:location.columnNumber??null});}});
   page.on('response',response=>{const url=response.url();if(url.includes('youtube-nocookie.com/embed/')){const id=new URL(url).pathname.split('/').pop();embedResponses.set(id,response.status());}});
   try{
    const response=await page.goto('http://127.0.0.1:4173/modulos/modulo7.html',{waitUntil:'domcontentloaded',timeout:60000});

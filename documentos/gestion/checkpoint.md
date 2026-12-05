@@ -10,13 +10,6 @@
 - Retención normativa: hasta 30 registros recientes en este archivo; registros anteriores en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 9 M7 (2026-12-05)
-- HEAD de inicio: `386088ef9329784d29f9c4c5e2d835aef22c6bcd`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
-- Auditoría M7: 7.2.1 (líneas 199–202) carecía de criterio explícito para dimensionar fusible según GPS/conductor; 7.2.3 (323–361) no separaba la entrada IGN del GPS del circuito interrumpido por el bloqueo.
-- Backup exacto M7 creado antes de editar: blob `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`, coincide con SHA de M7 en HEAD de inicio.
-- Cambios acotados: 7.2.1 especifica fusible según fabricante/equipo y capacidad del conductor, sin valor universal; 7.2.3 separa la referencia IGN del GPS del tramo interrumpido y evita que el bloqueo suprima esa señal.
-- **Estado:** cambios preparados; comparación post-edición, Code Review y QA pendientes. No cerrar lote hasta resultados.
-
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — addendum lote 9, ubicación IGN (2026-12-05)
 - Revisión directa del texto completo de Parte VI 6.8 encontró una omisión adicional: ubicaciones orientativas (tablero/odómetro, posapié, fusilera interna y arnés de infoentretenimiento) no presentes en M7.
 - Se añade solo como lista de referencias no universales, condicionada a diagrama OEM y configuración exacta; sin procedimientos de desmontaje ni pruebas adicionales.
@@ -241,3 +234,10 @@
 - Se añade control de consistencia entre mensajes legibles y detalles; no se suprimen errores ni se altera el criterio de bloqueo. Sin cambios productivos.
 - Backup scripts/qa/visual-manual.cjs: 94378a487cf0d1276518d47830455f197d0659a8. Blob corregido: da877eb9152b07b767d2f25d2622b02a53797199.
 - Próximo: ejecutar CI responsive, navegación y axe; inspeccionar artefacto y confirmar procedencia del mensaje compute-pressure.
+
+## MAN-CP-MAN-UX-CONSOLE-101 — corrección M7 tras primera ejecución
+- Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 58a270aae6926ace73c8bc198c134940bb967b47.
+- Run 47518416195: navegación 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias. Responsive terminó con ReferenceError en M7 porque consoleErrors/consoleErrorDetails no estaban declarados en el bloque especial de embeds.
+- Corregido: arreglos declarados y listener `location()` conectado para M7. Backup `scripts/qa/visual-manual.cjs`: da877eb9152b07b767d2f25d2622b02a53797199. Blob corregido: 2781b985cc6b0502ff0312c9c5774778d3b69d73.
+- Artifact visual de 243,781,426 bytes no descargado; logs identificaron la causa. Se evita cargar un ZIP de 243 MB en el contexto.
+- Próximo: repetir workflow visual; inspeccionar logs y reporte JSON/Markdown, confirmando que todas las entradas de consola tengan detalle y ubicación cuando Chromium la suministre.
