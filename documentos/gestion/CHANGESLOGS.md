@@ -596,3 +596,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La matriz se actualiza para reflejar la cobertura existente de multímetro digital y probador de línea en M5, incluidas sus funciones y precauciones.
 - Se documenta la diferencia técnica frente a la redacción imprecisa de la fuente sobre medición de corriente/resistencia: continuidad/resistencia con circuito desenergizado y corriente en serie.
 - La práctica supervisada con instrumentos reales permanece pendiente; no se declara aceptación física.
+
+
+## 2026-12-05 — reconciliación M3 §3.1.4 / aproximación inicial
+- Se actualiza la matriz para reflejar la cobertura textual ya presente de atención en taller/domicilio, saludo, presentación, solicitud de llaves y documentos del vehículo.
+- La lista Beta distingue el contenido HTML verificado del cotejo visual de la infografía y la recepción práctica, que siguen pendientes.
