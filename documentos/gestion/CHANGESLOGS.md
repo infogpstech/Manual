@@ -552,3 +552,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se amplía el ejemplo Ford Territory 2025 con una secuencia de lectura de RY02 y F29 (10 A), distinguiendo tabla de relés y esquema de fusibles y remitiendo a la verificación física OEM.
 - Se amplía el ejemplo Honda Africa Twin 2022 para explicar la lectura de la etiqueta FUEL PUMP y el cotejo de posición/valor en documentación de la variante exacta.
 - No se añaden conexiones, pinouts ni instrucciones de corte.
+
+
+## 2026-12-05 — reconciliación documental MAN-MEDIA-FUEL-IGNITION-001
+- Se corrigen los estados históricos de la integración de image15/image16/image31: los tres WebP ya existen en `assets/images/` y están referenciados en M7 §7.5 con alt y pie.
+- Se actualizan la matriz de trazabilidad y la auditoría global. image17 permanece retenida; image5/image6 excluidas.
+- La revisión fue estática; la aceptación visual Beta en navegador móvil/escritorio y dispositivos reales sigue pendiente.
