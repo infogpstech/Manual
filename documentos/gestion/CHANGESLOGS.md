@@ -406,3 +406,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-JS-104, primer lint
 - ESLint run 47541219512 detectó únicamente dos globals estándar de navegador no declaradas en config: CSS y DOMParser en navigation.js. Inspección confirma usos legítimos; sin cambios productivos. Se ajusta configuración y se repite.
+
+
+## 2026-12-05 — cierre MAN-UX-JS-104
+- ESLint 9 integrado en `qa-html5-manual.yml` con reglas objetivas y globals explícitas. Run 47541337201 SUCCESS: 3 archivos, 0 errores/0 warnings/0 fatales. No se modificaron scripts productivos.
+- Se mantienen node --check, Stylelint, tinycss2 y Nu HTML Checker; todos PASS. CSS/JS productivos intactos.

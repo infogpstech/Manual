@@ -15,3 +15,10 @@
 ## Ajuste posterior a primer CI
 - Añadir `CSS` y `DOMParser` como globals readonly, ya que navigation.js usa `CSS.escape()` y `new DOMParser()` como APIs de navegador.
 - Repetir CI; mantener `no-undef` activo y no silenciar los hallazgos.
+
+
+## Cierre — 2026-12-05
+- ESLint 9 integrado en CI con `no-undef` y reglas objetivas de errores. Los tres scripts pasan: 0 errores, 0 warnings, 0 fatales.
+- Globals de navegador `CSS` y `DOMParser` añadidas tras verificación directa; no se modificó JS productivo.
+- Nu HTML, tinycss2, Stylelint y node --check PASS.
+- MAN-UX-JS-104 COMPLETADA para validación automatizada.

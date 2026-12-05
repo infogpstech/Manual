@@ -42,3 +42,13 @@ Auditoría completada; integración pendiente.
 - `navigation.js:344`: `DOMParser` usado para convertir el HTML obtenido mediante fetch a un documento de análisis.
 - Inspección directa confirma que ambos son globals estándar de navegador; la configuración no los había declarado. No se trata de errores de lógica ni de nombres mal escritos.
 - Corrección autorizada: añadir solo `CSS` y `DOMParser` como readonly en ESLint config. No modificar código productivo.
+
+
+## Ajuste y cierre — 2026-12-05
+- Se añadieron como readonly únicamente los globals estándar `CSS` y `DOMParser`, tras verificar los usos `CSS.escape()` y `new DOMParser()` en `navigation.js`. No se modificaron scripts productivos.
+- Run `47541337201`, job `145740059037`: SUCCESS.
+- ESLint 9: 3 archivos, 0 errores, 0 warnings, 0 fatales.
+- Stylelint: 1 archivo, 0 warnings, 0 opciones inválidas, 0 parse errors.
+- tinycss2: 0 errores; Nu HTML Checker: 154 info, 0 errores/0 warnings; node --check 3/3 PASS.
+- Code Review: favorable; no se habilitaron reglas de formato, no se aplicó autofix ni se alteró comportamiento.
+- **Estado:** COMPLETADA en alcance automatizado. UX013 global sigue abierta por lector de pantalla, frames externos M7 y Beta física.

@@ -3,16 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `df67a78cba10f5f1bb54d9ebb186d6addcda1747`; primera ejecución ESLint detectó dos globals del navegador no declaradas en la configuración (`CSS`, `DOMParser`); corrección de config en curso.
+- Último HEAD verificado: `70394239fe358ab977a184fdc3d8a57ecdc62f65`; ESLint integrado y validado en los tres scripts. MAN-UX-JS-104 cerrada en alcance automatizado; UX013 continúa por accesibilidad manual/Beta.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-DEV-RESOURCE-EFFICIENCY-001 — norma de uso eficiente de memoria (2026-12-05)
-- Se añade una sección a `Normas_repositorio.md` con límites operativos para lecturas, descargas, concurrencia, procesamiento de artefactos y presentación de resultados.
-- Se mantiene como requisito que ninguna prueba se omita y que no se alteren workflows/artefactos sin auditoría previa.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 13 M2 (2026-12-05)
 - HEAD de inicio: `3bca3c76f50824840919a921fd4bec7e644f90bc`; rama `redesign/manual-ux-2026-11-30`; `main` permanece fuera del alcance.
@@ -263,3 +259,11 @@
 - Inspección de código confirma que son APIs estándar del navegador usadas como `CSS.escape()` y `new DOMParser()`; no son variables locales ni errores productivos.
 - Reporte: 3 archivos, 2 errores no-undef, 0 warnings, 0 errores fatales. No se modificó JS productivo.
 - Próximo: declarar únicamente ambos globals como readonly en configuración ESLint y repetir workflow.
+
+## MAN-CP-MAN-UX-JS-104 — cierre de lint estático JavaScript (2026-12-05)
+- Commit de configuración final: `70394239fe358ab977a184fdc3d8a57ecdc62f65`; workflow run `47541337201`, job `145740059037` SUCCESS.
+- ESLint 9 en `main.js`, `navigation.js`, `image-layout.js`: 3 archivos, 0 errores, 0 warnings, 0 errores fatales. Se declararon únicamente los globals del navegador usados, incluidos `CSS` y `DOMParser` tras revisión de sus usos.
+- No se modificaron scripts productivos. Code Review favorable de configuración y reglas objetivas; sin formato ni autofix.
+- Stylelint: 1 archivo, 0 warnings/opciones inválidas/parse errors. tinycss2: 0 errores. Nu HTML Checker: 154 info, 0 errores/0 warnings. `node --check` 3/3 PASS.
+- Pages del commit `70394239fe358ab977a184fdc3d8a57ecdc62f65` sigue en ejecución al registrar este checkpoint.
+- Próximo: confirmar Pages; continuar revisión de accesibilidad manual/Beta, que no puede certificarse mediante CI.

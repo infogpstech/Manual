@@ -172,3 +172,10 @@ Pages run 47434485175 build/deploy SUCCESS. No declarar UX013 globalmente cerrad
 - CSS semántico automatizado completado mediante MAN-UX-CSS-103: Stylelint 0 warnings, tinycss2 0 errores, Nu HTML 0 errores/0 warnings.
 - JavaScript: `node --check` 3/3 PASS y diagnóstico runtime de consola completado; se inicia MAN-UX-JS-104 para añadir lint estático objetivo y completar la comprobación automatizada.
 - Responsive: 149 ejecuciones/0 incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticos-serios (REVIEW por incomplete). Lector de pantalla y Beta física siguen pendientes.
+
+
+## Cierre MAN-UX-JS-104 — 2026-12-05
+- ESLint 9: `main.js`, `navigation.js`, `image-layout.js`; 3 archivos, 0 errores, 0 warnings y 0 fatales. Run `47541337201` SUCCESS.
+- Se declararon como readonly los globals estándar `CSS` y `DOMParser` tras comprobar sus usos; ningún cambio en scripts productivos.
+- Stylelint 0 warnings; tinycss2 0 errores; Nu HTML Checker 154 info/0 errores/0 warnings; node --check 3/3 PASS.
+- UX013-B queda completada en comprobaciones automatizadas de sintaxis/lint y diagnóstico de consola. UX013 global sigue abierta por lector de pantalla, revisión de frames externos M7 y pruebas Beta en dispositivos reales. No se declara conformidad WCAG global.

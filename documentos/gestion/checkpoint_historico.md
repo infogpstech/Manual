@@ -7580,3 +7580,9 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Artefactos grandes no descargados; se revisaron logs y metadatos para limitar RAM. No se ejecutó Pages en este commit. Beta física y lector de pantalla siguen pendientes.
 - Lote 12 COMPLETADO para implementación, comparación, Code Review y QA automatizado.
 - Próximo: cotejo textual de bloques no auditados de Partes I–IV, sin repetir auditorías cerradas ni inferir procedimientos no respaldados.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registro previo al cierre MAN-UX-JS-104
+## MAN-CP-MAN-DEV-RESOURCE-EFFICIENCY-001 — norma de uso eficiente de memoria (2026-12-05)
+- Se añade una sección a `Normas_repositorio.md` con límites operativos para lecturas, descargas, concurrencia, procesamiento de artefactos y presentación de resultados.
+- Se mantiene como requisito que ninguna prueba se omita y que no se alteren workflows/artefactos sin auditoría previa.
