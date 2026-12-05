@@ -3,41 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `91f344b289b4b3e9946c6e68c4f8df6887226813`; QA responsive/axe/navegación y Pages SUCCESS. MAN-UX-A11Y-105 cerrada en alcance automatizado; tareas editoriales de comandos SMS y Beta M11 en revisión documental.
+- Último HEAD verificado: `0e460f37c9f4ddc641883c86227653e1290bb4e2`; QA visual/responsive, axe, navegación/teclado y Pages SUCCESS. MAN-UX-A11Y-105 y MAN-EDITORIAL-GPS-COMMANDS-001 cerradas en alcance automatizado; Beta M11 reorientada a la página vigente sin visor PDF.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 14 M4 (2026-12-05)
-- Commit de auditoría/inicio: `bbfc80f15457884baf0ab9b2c685583437e5b52a`.
-- Backup exacto previo M4: blob `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`, igual al SHA auditado.
-- Se inserta en 4.1 un subtítulo y un párrafo: selección del calibre según corriente requerida/especificaciones y aislamiento adecuado; no sustituir por conductor de menor capacidad.
-- No se incluyen calibres 16/22 ni color café por falta de validación técnica universal.
-- Diff preparado: dos líneas añadidas, cero eliminadas. Code Review y QA pendientes.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 15, Parte IV (2026-12-05)
-- Se revisaron las asignaciones específicas de relé de Parte IV §5.3 y las instrucciones de identificación/corte de §6.2–6.5.
-- No se migran asignaciones de cables blanco/café a pines 85/30 ni procedimientos de corte/prueba por falta de identificación suficiente del equipo, arnés, relé y diagrama OEM; M7 mantiene el criterio de validación documental y métodos no invasivos autorizados.
-- §6.5 Smart Key está cubierto conceptualmente en M7 con validación según arquitectura.
-- Lote 15 cerrado como exclusión técnica documentada; sin cambios productivos ni QA de implementación.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 14 M4 (2026-12-05)
-- Commit funcional: `fc6331279df9ec38c256820d803b45f654e0e8df`; backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
-- Diff: dos líneas añadidas, cero eliminadas. Code Review favorable.
-- QA HTML5 run `47483809354`: 154 informativos, 0 errores/0 warnings; JS 3/3; CSS 0 errores.
-- QA Chromium run `47483809369`: responsive 136/136 PASS, 0 incidencias; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
-- Pages no ejecutado en este commit. Lote 14 COMPLETADO para implementación, comparación, Code Review y QA automatizado.
-- Lote 15 auditó Parte IV §5.3 y §6.2–6.5; exclusiones técnicas registradas, sin cambios productivos.
-- Próximo: continuar cotejo de los bloques fuente restantes y cerrar la migración prioritaria sin introducir conexiones/cortes no validados.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — hito Partes I–IV y siguiente fase (2026-12-05)
-- Lotes 1–15: bloques revisados de Partes I–IV cubiertos, completados o excluidos por falta de validación técnica; no reabrir lotes cerrados.
-- Parte IV §5.5 en M2 ya contiene las cuatro ubicaciones; lote 13 cerrado sin cambio.
-- Parte III §2.5 en M4 actualizado y QA cerrado en lote 14.
-- Parte IV §5.3/§6.2–6.5 exclusiones de conexiones/pasos de corte no validados registradas en lote 15.
-- Próxima fase: continuar cotejo de Partes V–VII y medios, reutilizando auditorías existentes y evitando descargas masivas.
 
 ## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — inicio de fase 5 (2026-12-05)
 - HEAD de inicio: `e8c903023671374a07e01e852f340e03ebdd8839`.
@@ -48,6 +19,7 @@
 - Próximo: implementar avance automático solo tras intención de desplazamiento descendente del usuario y al aproximarse al final del panel activo; no abrir al hacer clic ni durante navegación hash programática.
 - Preservar ARIA, teclado, hash/historial, panel lateral, apertura/cierre manual y posibilidad de dejar paneles anteriores abiertos. QA de navegación deberá comprobar todos los casos antes de cerrar.
 
+
 ## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — implementación (2026-12-05)
 - HEAD auditado: 1797a57c5dae64f4ef1c8e282e0bdb907ddd638f.
 - Backups exactos: main.js 86320c08cb439c053dff8c8008c7a2b435e1d559; navigation-manual.cjs ef486ce9b2154f17c2c8f1bf0814e9a63753173f.
@@ -56,12 +28,14 @@
 - Pruebas añadidas a navigation-manual.cjs: no apertura al click, avance al final, foco/hash, no cascada, scroll ascendente, cierre manual, hash programático y PageDown.
 - Próximo: commit de implementación con checkpoint, Code Review y QA completo.
 
+
 ## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — corrección de hash (2026-12-05)
 - Primera QA run 47485332914: job de navegación falló en el caso de autoavance tras hash directo; el timeout ocurrió en la espera del segundo panel.
 - Causa: IDs tema-mN-X creados de forma asíncrona por navigation.js después de la primera sincronización de main.js.
 - Fix: segunda llamada requestAnimationFrame(activateFromHash) tras DOMContentLoaded. navigation.js permanece sin cambios.
 - Backup main.js previo: 581d395838f54f126907b8beee23ee1f98d5afe1; nuevo blob: e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55.
 - Próximo: commit con checkpoint y repetir los tres jobs QA; revisar cualquier nuevo fallo.
+
 
 ## MAN-CP-MAN-UX-ACCORDION-AUTONEXT-001 — cierre de fase 5 (2026-12-05)
 - Commit de implementación: 8e444a9d1c9f1459f81c0d9532044a19bca98e31; corrección de hash: 4c8484958c338dd66a895e7657965647e4232a17.
@@ -70,6 +44,7 @@
 - Primera falla de hash directo corregida mediante sincronización RAF después de IDs dinámicos; navigation.js/CSS sin cambios.
 - Tarea MAN-UX-ACCORDION-AUTONEXT-001 COMPLETADA. Pages no ejecutado.
 - **Siguiente tarea:** auditoría/mantenimiento de checkpoint.md según Plan_checkpoint.md y límites normativos de retención; conservar el histórico sin duplicados y mantener checkpoint compacto.
+
 
 ## MAN-CP-CHECKPOINT-ROLLING-2026-12-05 — compactación y archivo
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: d3609a906d09e975835c2ef27e83caf80c980499.
@@ -80,6 +55,7 @@
 - No se descarta contenido: todo registro trasladado queda preservado en checkpoint_historico.md. La retención de 30 cumple Normas_repositorio.md.
 - Próximo: auditoría editorial/visual M1–M12 conforme al plan; conservar Beta físico como pendiente hasta validación real.
 
+
 ## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — inicio de auditoría editorial
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 5c5b9fd0cedb3396b06c103799db752cf4bfae0b.
 - Fase previa MAN-UX-ACCORDION-AUTONEXT-001 completada con navegación 213/213, responsive 136/136 y axe 0 violaciones.
@@ -87,6 +63,7 @@
 - CSS base existente: paleta neutral y tipografía system-ui, layout lateral responsivo, paneles/accordions, warning-box, control-table, img-container, image-sequence, inspection-image-pair, procedure-steps, source-image-figure y table-scroll.
 - Hallazgo: el sistema base es consistente, pero los módulos varían en jerarquía y componentes editoriales especializados; no forzar conteos idénticos ni modificar contenido técnico. Crear primero un prototipo de referencia reutilizando CSS y componentes existentes.
 - Próximo: crear Mockup_Editorial_M1-M12.html autocontenido en documentos/gestion/mockups, probar 390/768/1366, teclado, ARIA y overflow; no tocar HTML de producción hasta validar el patrón.
+
 
 ## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — prototipo creado; QA pendiente
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 8fe465f95d0efab5a9c0231826e1b7f4f7b68748.
@@ -96,12 +73,14 @@
 - Backups: accessibility-manual.cjs 30eefa89f0c96fd86cd3dca515efcfdf0104658f; navigation-manual.cjs 16575dedbcba958de622195913b01f3a254f74bc; qa-html5-manual.yml 19fef7ba001d7b944bce1ba67bd7984e2e4bb881; checkpoint  cf582dcc5556a352f3a40d8837289536211d6390; histórico e1e15e30836433520948ef3f6893cb16468f55f6.
 - Próximo: ejecutar las tres suites y corregir hallazgos antes de integrar patrones en producción.
 
+
 ## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — ajuste del escenario de autoavance
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 7106e7ccbf6c29c3c14cb443f3dc00a1df692e3a.
 - QA run 47488083915: HTML5 SUCCESS (154 informativos, 0 errores; JS syntax PASS; CSS 0 errores). Navegación falló en el autoavance del mockup, timeout en el waitForFunction del segundo panel.
 - Ajuste de QA: el primer panel está abierto por defecto; la prueba ahora lo cierra y vuelve a abrir manualmente para armar el acordeón activo, y después desplaza hasta el umbral. Esto elimina ambigüedad entre estado visual inicial y activación por usuario.
 - No se modifica main.js ni el comportamiento de producción. Backup navigation-manual.cjs: 8708df6e59b82e54d4907cce875480f1312f44b4; nuevo blob: b2bae5dbbfdd9b0de43227aaa593a3e87124db56.
 - Próximo: repetir navegación, axe y responsive; confirmar si el problema estaba en el escenario o en la lógica compartida.
+
 
 ## MAN-CP-MAN-UX-EDITORIAL-MOCKUPS-001 — cierre QA y continuidad
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: f629c8c9798a3fc1bd7dd3380b8fb2b54176e583.
@@ -110,6 +89,7 @@
 - Sin cambios en módulos de producción. Prototipo editorial queda COMPLETADO en alcance automatizado. Beta manual y lector de pantalla siguen pendientes globales.
 - Siguiente: MAN-UX-CONSOLE-101 — validar instrumentación de errores de consola, revisar artefacto y ejecutar suites.
 
+
 ## MAN-CP-MAN-UX-CONSOLE-101 — instrumentación completa; QA pendiente
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 062aa92478446bcbb3d669747625b1aedca4d3b5.
 - Se detectó una omisión en el primer cambio: el listener del recorrido productivo M1–M12 aún solo guardaba texto. Se corrige para que todos los listeners del harness capturen tipo, texto, URL, línea y columna disponibles.
@@ -117,6 +97,7 @@
 - Se añade control de consistencia entre mensajes legibles y detalles; no se suprimen errores ni se altera el criterio de bloqueo. Sin cambios productivos.
 - Backup scripts/qa/visual-manual.cjs: 94378a487cf0d1276518d47830455f197d0659a8. Blob corregido: da877eb9152b07b767d2f25d2622b02a53797199.
 - Próximo: ejecutar CI responsive, navegación y axe; inspeccionar artefacto y confirmar procedencia del mensaje compute-pressure.
+
 
 ## MAN-CP-CONTINUIDAD-MANUAL-2026-12-05 — cierre de consola y avance de contenido
 - Fecha: 2026-12-05. Rama: redesign/manual-ux-2026-11-30. Commit padre: 58a270aae6926ace73c8bc198c134940bb967b47.
@@ -130,6 +111,7 @@
 - Próximo: MAN-ELECTRICAL-CONTENT-102, cotejo de Partes V–VII y medios, evitando duplicar lotes 4, 6, 8 y 9.
 
 - Continuidad iniciada: MAN-ELECTRICAL-CONTENT-102, lote 16, cotejo final Partes V–VII. Se reconciliaron lotes 4/6/8/9 y auditorías previas; se detectó y corrigió la omisión de comprobación general de indicadores LED en M4 §4.4.2, condicionada a la documentación del modelo/servicio. Requisitos fotográficos específicos por servicio quedan pendientes de cotejo operativo.
+
 
 
 ## Cierre de adenda fotográfica — validación puntual (2026-12-05)
@@ -146,6 +128,7 @@
 - Beta manual actualizado con comprobaciones M4 §4.4.2, §4.4.6 y §4.4.7: LED según modelo/servicio, canal autorizado para evidencias y separación de listas Tracklink/ControlCar; verificación explícita de que no se publiquen identificadores ni ubicaciones sensibles.
 
 
+
 ## MAN-CP-MAN-UX-DASHCAM-ALT-016 — inicio de corrección de textos alternativos M12 (2026-12-05)
 - HEAD de inicio: `76486046a53bcaee136f020ca1d81ee898e95557`; commit documental de inicio: `f68d20688aec8abd990f049a127d7e30e42780f0`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
 - Se recuperó la observación pendiente de la auditoría MAN-UX-DASHCAM-AI-010 sobre alts genéricos de M12. Inspección visual individual de siete assets publicados y cotejo con sus contextos HTML.
@@ -154,6 +137,7 @@
 - Comparación normalizada del HTML contra el respaldo: PASS; al normalizar los valores `alt`, ambos archivos son idénticos. No cambian rutas, bytes de assets, texto técnico, orden, estructura, estilos ni IDs.
 - **QA y Code Review:** pendientes; el formulario conserva sus bytes y los datos visibles no se reproducen en el alt. Sigue pendiente confirmar si sus valores son ficticios; anonimización fuera del alcance.
 - Próximo: validar HTML5/atributos y realizar Code Review; después actualizar cierre y continuar la siguiente tarea editorial prioritaria.
+
 
 ## MAN-CP-MAN-UX-DASHCAM-ALT-016 — QA parcial y continuidad (2026-12-05)
 - Commit de implementación: `bbf4f49c6fd76f45a8f4785f8872612f71ba7404`; módulo M12 blob `cc86bef92d66350584dc2773e73c80df85420d81`.
@@ -167,6 +151,7 @@
 - MAN-IMG-GROUP-ORDER-004: implementación aplicada en commit `25df091a59d48c18541ad0cc6c5886837009a4c1`; HTML5 run `47524748899` SUCCESS; Chromium run `47524748894` en ejecución.
 
 
+
 ## MAN-CP-MAN-IMG-GROUPS-AUDIT-003 — cierre de revisión visual de grupos (2026-12-05)
 - HEAD de revisión: `25df091a59d48c18541ad0cc6c5886837009a4c1`; commit de registro: `8da307812e7e4acce9855a368a7db2f08adce5d3`.
 - `assets/js/image-layout.js` crea dinámicamente `.image-sequence` a partir de `.img-container` consecutivos dentro de `.text-block` y `.panel`; añade región accesible, nombre contextual, foco y hint móvil.
@@ -176,6 +161,7 @@
 - M4 cuatro grupos coherentes; M5 siete grupos coherentes; M7 tres grupos coherentes. No se detecta otra inversión de orden que justifique cambios. No se modifica CSS/JS.
 - **QA del commit M2:** HTML5 SUCCESS; responsive 136/136 sin incidencias; navegación 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
 - **Estado:** COMPLETADA para revisión manual y QA disponible.
+
 ## MAN-CP-MAN-IMG-GROUP-ORDER-004 — cierre de corrección de orden de figuras M2 (2026-12-05)
 - Commit de implementación: `25df091a59d48c18541ad0cc6c5886837009a4c1`; commit de registro: `8da307812e7e4acce9855a368a7db2f08adce5d3`; rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
 - Backup M2 exacto: `f26444e986c28532dacdcf0010fe2d1fd0aee89d`.
@@ -185,12 +171,14 @@
 - **QA:** HTML5 run `47524748899` SUCCESS; responsive run `47524748894` SUCCESS (136 ejecuciones, 0 incidencias); navegación/teclado 230/230 PASS; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages run `47524748851` SUCCESS.
 - **Estado:** COMPLETADA para implementación, revisión y QA automatizado.
 
+
 ## MAN-CP-MAN-UX-011 — cierre visual y transferencia a Beta (2026-12-05)
 - Commit CSS: `3db59fae5f5de79bc38a9d251189adcbfa6272da`; commit de cierre documental: `3bb0e43d20608dcad064079306870f5d32050c42`.
 - Capturas finales artifact `qa-navigation-manual-207.zip`, ID `15935029682`: 360/768/1366 muestran el título en dos líneas centradas.
 - HTML5/CSS SUCCESS; navegación 230/230; responsive 136/136, 0 incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
 - MAN-UX-010/011 cerradas para implementación y QA automatizado. Prueba física y lector de pantalla quedan en Beta.
 - `Pruebas_Beta_Manual.md` actualizada con comprobación específica de portada y orden de figuras M2.
+
 
 ## MAN-CP-MAN-UX-012 — completar matriz responsive de ocho anchos (2026-12-05)
 - HEAD de inicio: `4ff2913d889250c56802da7136e863bfcb94c708`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
@@ -208,6 +196,7 @@
 - Alcance propuesto: integrar validación Stylelint acotada a errores objetivos (propiedades, at-rules, media features, pseudo-selectors, funciones/unidades desconocidas, hex inválidos y declaraciones duplicadas), sin reglas de formato, orden o estilo.
 - Próximo: crear config QA aislada y workflow; ejecutar CI; corregir únicamente defectos reales y estrictamente necesarios; actualizar UX013 y Beta según resultados.
 
+
 ## MAN-CP-MAN-UX-CSS-103-R1 — corregir captura del reporte Stylelint (2026-12-05)
 - Commit de integración inicial: `335b5d63e79c20fa215574f55ff73273ff3dd29e`; workflow run `47540704965`, job `145738096227`.
 - Stylelint se ejecutó contra `assets/css/style.css`, pero la salida JSON llegó por stderr mientras el workflow solo redirigía stdout. El parser intentó leer archivo vacío y falló.
@@ -216,6 +205,7 @@
 - Respaldo workflow: blob `b551ad2c011621a854636914a8020220dccdbcbf`; config: `a0563fda83462f8d862db655f7523fbd4cbc057d`.
 - Próximo: capturar stdout y stderr por separado, seleccionar JSON válido, fallar si no se puede interpretar y propagar código del linter/parser; repetir CI.
 
+
 ## MAN-CP-MAN-UX-CSS-103 — cierre de validación semántica CSS (2026-12-05)
 - Commit de integración corregida: `45f342eb21c7e3fe77afe39553f33aaeb4d8048e`; run HTML5 `47540902420`, job `145738712617` SUCCESS.
 - Stylelint 16 con nueve reglas objetivas: `files=1 warnings=0 invalid_options=0 parse_errors=0 stylelint_exit=0`.
@@ -223,6 +213,7 @@
 - Nu HTML Checker: exit 0, 154 informativos, 0 errores/0 warnings. JavaScript `node --check` 3/3 PASS. tinycss2: 0 errores de sintaxis.
 - CSS productivo intacto; no se necesitaron excepciones ni reformatos. Code Review favorable de config/workflow y manejo de errores.
 - Próximo: verificar Pages del commit; actualizar Plan UX013; continuar únicamente con verificaciones manuales Beta pendientes, sin repetir suites automatizadas sin cambios.
+
 
 ## MAN-CP-MAN-UX-JS-104 — auditoría de lint estático JavaScript (2026-12-05)
 - HEAD de inicio: `b0e0c5d654f739252ce214adecde5ffecf60f6db`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
@@ -233,12 +224,14 @@
 - Alcance: añadir ESLint temporal a CI con reglas de defectos objetivos; declarar explícitamente globals de navegador usadas; no aplicar formato ni cambios automáticos.
 - Próximo: auditar globals/compatibilidad, integrar configuración aislada, ejecutar CI y corregir únicamente errores reales.
 
+
 ## MAN-CP-MAN-UX-JS-104-R1 — completar globals del navegador en ESLint (2026-12-05)
 - Commit de integración inicial: `df67a78cba10f5f1bb54d9ebb186d6addcda1747`; workflow run `47541219512`, job `145739692118`.
 - Stylelint y tinycss2 completaron correctamente; ESLint ejecutó los tres archivos y detectó solo dos referencias globales faltantes en `navigation.js`: `CSS` línea 178 y `DOMParser` línea 344.
 - Inspección de código confirma que son APIs estándar del navegador usadas como `CSS.escape()` y `new DOMParser()`; no son variables locales ni errores productivos.
 - Reporte: 3 archivos, 2 errores no-undef, 0 warnings, 0 errores fatales. No se modificó JS productivo.
 - Próximo: declarar únicamente ambos globals como readonly en configuración ESLint y repetir workflow.
+
 
 ## MAN-CP-MAN-UX-JS-104 — cierre de lint estático JavaScript (2026-12-05)
 - Commit de configuración final: `70394239fe358ab977a184fdc3d8a57ecdc62f65`; workflow run `47541337201`, job `145740059037` SUCCESS.
@@ -248,12 +241,14 @@
 - Pages del commit `70394239fe358ab977a184fdc3d8a57ecdc62f65` sigue en ejecución al registrar este checkpoint.
 - Próximo: confirmar Pages; continuar revisión de accesibilidad manual/Beta, que no puede certificarse mediante CI.
 
+
 ## MAN-CP-MAN-UX-A11Y-105 — hacer accionable el resumen de axe incomplete (2026-12-05)
 - HEAD de inicio: `86f93f3b8e715888bb4e6aaf673a955a1fe99a2f`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` intacta.
 - MAN-UX-CSS-103 y MAN-UX-JS-104 completadas en QA automatizado; UX013 sigue abierta por revisión manual de accesibilidad/Beta.
 - Auditoría del harness `scripts/qa/accessibility-manual.cjs` (blob `64752b7eb453a7d236cddd6e73cd1530e1df124d`): el reporte conserva `incompleteRules` en JSON, pero el resumen final concatena `report.scans` (array) en vez de `report.scans.length`, por lo que el log muestra `[object Object]` repetidos. El Markdown solo muestra el conteo por scan, no enumera las reglas incomplete.
 - Alcance: corregir resumen del conteo y agregar un resumen agregado de reglas incomplete por ID, páginas, anchos y nodos, manteniendo los detalles completos en JSON. No cambiar criterios de aceptación ni ignorar findings.
 - Próximo: implementar, ejecutar QA de accesibilidad y revisar el resumen en logs; mantener explícito que axe incomplete requiere revisión manual.
+
 
 ## MAN-CP-MAN-UX-A11Y-105-R1 — corregir sintaxis del resumen axe (2026-12-05)
 - Commit del cambio: `7c2e0a3b4199a12aa09b4d2bfec9d590aae1aa48`; workflow run `47541663899`, job `145741062546`.
@@ -262,6 +257,7 @@
 - Backup exacto: blob `3ddcf7f644d0718a1ba378d77536b296aee3b537`.
 - Próximo: separar correctamente las dos instrucciones, validar sintaxis con node --check y repetir workflow.
 
+
 ## MAN-CP-MAN-UX-A11Y-105 — cierre del resumen accionable axe (2026-12-05)
 - Commit de implementación: `2c877ff929fae248d8d3041c4c6e2ba145f15887`; workflow run `47541808858`, job axe `145741521149` SUCCESS.
 - Corrección: el resumen usa `report.scans.length` y agrega reglas incomplete por ID, páginas, anchos y nodos; conserva el detalle por nodo en JSON y lo refleja en Markdown.
@@ -269,6 +265,7 @@
 - El primer intento de este cambio falló por SyntaxError en el script; se corrigió la secuencia de salto de línea y el rerun confirmó sintaxis y ejecución. Sin cambios productivos.
 - Navegación/teclado del mismo run: SUCCESS. Responsive del run `47541808858` sigue en ejecución al registrar este checkpoint.
 - Próximo: revisar resultado responsive; transferir a Beta el lector de pantalla, el iframe M7 y el prototipo editorial; no declarar WCAG global.
+
 
 
 ## MAN-CP-MAN-UX-A11Y-105 — cierre de QA responsive y publicación (2026-12-05)
@@ -280,6 +277,7 @@
 - Próximo: continuar tareas abiertas no bloqueadas del registro; no repetir suites completas sin cambios relevantes.
 
 
+
 ## MAN-CP-MAN-EDITORIAL-GPS-COMMANDS-001 — cierre verificado (2026-12-05)
 - HEAD de inicio: `91f344b289b4b3e9946c6e68c4f8df6887226813`; rama de trabajo `redesign/manual-ux-2026-11-30`; base protegida `main` sin modificaciones.
 - Implementación original en commit `77b3320e5c31fe84950c327c3a074159463a5ec0`: retiro exclusivo del bloque de configuración SMS y comandos AT no universales de M1.
@@ -287,3 +285,11 @@
 - QA del commit de implementación: workflow Chromium run `47135012339` SUCCESS; axe, navegación/teclado y responsive SUCCESS. Regresión posterior: Nu HTML Checker run `47522222484` SUCCESS (0 errores/0 warnings); QA visual run `47541808858` SUCCESS; Pages run `47542200843` SUCCESS.
 - Auditoría y plan actualizados para corregir su estado contradictorio. MAN-EDITORIAL-GPS-COMMANDS-001 COMPLETADA. Sin cambios productivos adicionales en este cierre.
 - Próximo: revisar la tarea Beta M11 y los demás pendientes manuales sin simular pruebas de navegador/dispositivo.
+
+
+## MAN-CP-MAN-BETA-TESTS-M11-001 — reconciliación de alcance (2026-12-05)
+- HEAD de inicio: `0e460f37c9f4ddc641883c86227653e1290bb4e2`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- La auditoría del 2026-12-03 indicaba dos visores PDF embebidos. El historial de M11 muestra el commit `4063dceb7fcea7e2af7fe5077b604acb8c37a153` («retirar visor PDF del ST-907») el 2026-12-03; el HTML vigente no contiene `iframe`, `.pdf` ni enlaces de visor.
+- M11 vigente contiene la figura local `../assets/images/imagen%20st907_referencia_arnes2.png`, con texto alternativo y pie descriptivos. La prueba Beta debe comprobar carga/legibilidad de esa figura, presentación responsive y continuidad del contenido, no el renderizado de PDFs inexistentes.
+- QA automatizada actual: responsive 149/149 en matriz de ocho anchos (run `47527518399`); QA visual posterior run `47541808858` SUCCESS, incluyendo axe/navegación/responsive; Pages `47542200843` SUCCESS. Estas ejecuciones no sustituyen prueba manual en navegador/dispositivo.
+- **Estado:** alcance estático reconciliado; aceptación Beta real pendiente de ejecución humana. No se sustituye la figura ni se modifica producción.

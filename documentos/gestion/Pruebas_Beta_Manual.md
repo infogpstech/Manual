@@ -188,3 +188,10 @@ La prueba física, orientación horizontal/vertical, zoom y lector de pantalla s
 | Pruebas físicas, orientación, zoom y uso real | Pendiente; no simuladas |
 
 El resultado automatizado no equivale a conformidad WCAG global ni sustituye la aceptación Beta manual.
+
+
+## M11 — reconciliación de prueba Beta ST-907 (2026-12-05)
+- [ ] Verificar en navegador real que la figura local del arnés ST-907 carga correctamente, conserva proporción y permite leer las referencias en móvil y escritorio.
+- [ ] Comprobar la continuidad visual del contenido M11, la tabla de pines y el pie/alternativo de la figura.
+- [x] Auditoría estática: confirmar que M11 ya no contiene visor PDF/iframe; commit histórico de retirada `4063dceb7fcea7e2af7fe5077b604acb8c37a153`.
+- Nota: se elimina de esta lista la comprobación de renderizado de dos PDF embebidos porque esos visores ya no existen en el HTML vigente. La comprobación real de figura/dispositivo sigue pendiente y no se marca como ejecutada por CI.

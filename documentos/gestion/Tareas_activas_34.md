@@ -104,3 +104,10 @@ Base protegida: `main` (NO MODIFICAR).
 - Revisión actual M1–M10: cero ocurrencias de `AT+APN`, `AT+SERVER`, `AT+REPORT` y «Configuración vía SMS». Se conservan conceptos generales IMEI/ICCID y las referencias conceptuales/administrativas de otros módulos.
 - QA Chromium run `47135012339`: axe, navegación/teclado y responsive SUCCESS. Regresión de HTML5 run `47522222484`: 0 errores/0 warnings. Pages run `47542200843`: SUCCESS.
 - Auditoría y plan sincronizados con el estado real; no se requieren cambios adicionales en producción.
+
+
+## MAN-BETA-TESTS-M11-001 — reconciliación del visor PDF (2026-12-05)
+- **Estado:** auditoría estática actualizada; aceptación manual Beta pendiente.
+- La auditoría original describía dos visores PDF ST-907, pero el commit `4063dceb7fcea7e2af7fe5077b604acb8c37a153` ya los retiró. El HTML vigente de M11 no contiene iframes, rutas PDF ni controles de visor.
+- El contenido actual utiliza la figura local `imagen st907_referencia_arnes2.png`, con alt y figcaption. La prueba manual debe centrarse en su carga, legibilidad, proporción y presentación responsive, además de la navegación/contenido M11.
+- Responsive automatizado actual: 149 ejecuciones en ocho anchos, 0 incidencias (run `47527518399`); QA visual posterior `47541808858` SUCCESS. La aceptación física y navegador real permanece pendiente.

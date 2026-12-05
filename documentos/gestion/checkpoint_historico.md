@@ -7612,3 +7612,40 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Los calibres 16/22 y color café de la fuente no se universalizan sin datos técnicos de carga, longitud, aislamiento y variante.
 - Auditoría y plan creados en este commit; sin cambios productivos.
 - Próximo: crear backup exacto M4, insertar párrafo general y ejecutar comparación, Code Review y QA.
+
+
+# Archivo de checkpoint — registros anteriores trasladados el 2026-12-05
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 14 M4 (2026-12-05)
+- Commit de auditoría/inicio: `bbfc80f15457884baf0ab9b2c685583437e5b52a`.
+- Backup exacto previo M4: blob `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`, igual al SHA auditado.
+- Se inserta en 4.1 un subtítulo y un párrafo: selección del calibre según corriente requerida/especificaciones y aislamiento adecuado; no sustituir por conductor de menor capacidad.
+- No se incluyen calibres 16/22 ni color café por falta de validación técnica universal.
+- Diff preparado: dos líneas añadidas, cero eliminadas. Code Review y QA pendientes.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 15, Parte IV (2026-12-05)
+- Se revisaron las asignaciones específicas de relé de Parte IV §5.3 y las instrucciones de identificación/corte de §6.2–6.5.
+- No se migran asignaciones de cables blanco/café a pines 85/30 ni procedimientos de corte/prueba por falta de identificación suficiente del equipo, arnés, relé y diagrama OEM; M7 mantiene el criterio de validación documental y métodos no invasivos autorizados.
+- §6.5 Smart Key está cubierto conceptualmente en M7 con validación según arquitectura.
+- Lote 15 cerrado como exclusión técnica documentada; sin cambios productivos ni QA de implementación.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — cierre lote 14 M4 (2026-12-05)
+- Commit funcional: `fc6331279df9ec38c256820d803b45f654e0e8df`; backup M4 `8d7e203433fe7ce2d42fe3e2d50f6b3676fb2346`.
+- Diff: dos líneas añadidas, cero eliminadas. Code Review favorable.
+- QA HTML5 run `47483809354`: 154 informativos, 0 errores/0 warnings; JS 3/3; CSS 0 errores.
+- QA Chromium run `47483809369`: responsive 136/136 PASS, 0 incidencias; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticas-serias, REVIEW por incomplete.
+- Pages no ejecutado en este commit. Lote 14 COMPLETADO para implementación, comparación, Code Review y QA automatizado.
+- Lote 15 auditó Parte IV §5.3 y §6.2–6.5; exclusiones técnicas registradas, sin cambios productivos.
+- Próximo: continuar cotejo de los bloques fuente restantes y cerrar la migración prioritaria sin introducir conexiones/cortes no validados.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — hito Partes I–IV y siguiente fase (2026-12-05)
+- Lotes 1–15: bloques revisados de Partes I–IV cubiertos, completados o excluidos por falta de validación técnica; no reabrir lotes cerrados.
+- Parte IV §5.5 en M2 ya contiene las cuatro ubicaciones; lote 13 cerrado sin cambio.
+- Parte III §2.5 en M4 actualizado y QA cerrado en lote 14.
+- Parte IV §5.3/§6.2–6.5 exclusiones de conexiones/pasos de corte no validados registradas en lote 15.
+- Próxima fase: continuar cotejo de Partes V–VII y medios, reutilizando auditorías existentes y evitando descargas masivas.
+
+
