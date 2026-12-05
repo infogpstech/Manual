@@ -140,7 +140,7 @@
 | VI.1 | Identificación de voltaje de operación | M3, preinstalación | Implementado en texto | Diferencia sistemas de 12/24 V y remite a la identificación según el vehículo; incorpora la restricción de no desconectar la batería durante la instalación |
 | VI.2–2.1 | Verificación de baterías y voltaje en cabina | M3, preinstalación | Implementado con aclaraciones técnicas | Cubre configuraciones serie/paralelo, indicadores de tablero y toma de encendedor; exige confirmar con multímetro/documentación y no usar el brillo del probador para inferir voltaje. No desconectar batería; ejemplo Honda condicionado y sin conducir el vehículo para apagar testigos |
 | VI.3 | Selección del relé adecuado | Módulos 3 y 7 | Parcial / validación | Confirmar bobina/contactos, corriente, polaridad y aplicación |
-| VI.4.1–4.3 | Coaxial, fibra óptica y conductores comunes | Módulos 5 y 7 | Parcial | Precisar identificación sin manipulación ni pruebas no autorizadas |
+| VI.4.1–4.3 | Coaxial, fibra óptica y conductores comunes | M5, bloque «Identificación de Cables» | Implementado en texto con advertencias de seguridad | Describe estructura, conectores y rasgos de coaxial/fibra/conductor común; advierte no cortar ni probar líneas sensibles, trenzadas, SRS/airbag o comunicaciones sin identificar el circuito y seguir procedimiento autorizado |
 | VI.4.4 | Higiene y limpieza durante/después de instalación | M4 §4.4.5 | Implementado en texto | Cubre limpieza durante el trabajo, protección de superficies, orden de herramientas, retiro inmediato de residuos, limpieza final, retiro de adhesivos ajenos a la instalación y verificación de entrega |
 | VII.1.1–1.6 | Técnicas de desmontaje, herramientas, clips, fuerza gradual, conectores y almacenamiento | Módulo 6 y módulo 5 | Parcial | Desarrollar todos los pasos y advertencias OEM |
 
@@ -1943,3 +1943,12 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - **Destino:** M4 §4.4.5 «Higiene, herramientas y limpieza».
 - **Cobertura estática:** manos/guantes, protectores, organización de herramientas, evitar piezas sobre superficies, no consumir alimentos/bebidas, retiro inmediato de residuos, limpieza final, inspección de tablero/puertas/asientos/alfombras/consola, retiro de cinta/adhesivos ajenos a la instalación y entrega limpia.
 - **Resultado:** la fila VI.4.4 pasa de parcial a implementado en texto. M4 incluye además una verificación final checklist. La aceptación Beta en vehículo real sigue pendiente.
+
+
+## Reconciliación de fuente — Parte III, VI.4.1–4.3 / tipos de conductores (2026-12-05)
+
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 108–131.
+- **Destino:** M5, bloque «Identificación de Cables».
+- **Cobertura estática:** estructura y rasgos de cables coaxiales, fibra óptica y conductores eléctricos comunes; comparación visual; advertencias sobre fibra/coaxial, sensores trenzados y circuitos SRS/airbag.
+- **Resultado:** la matriz pasa de parcial a implementado en texto con advertencias. No se publican colores universales ni se recomienda cortar/probar líneas desconocidas.
+- **Pendiente:** revisión visual/legibilidad y validación práctica supervisada de reconocimiento de conductores; no se declara aceptación Beta física.
