@@ -38,3 +38,10 @@ Auditoría visual completada; implementación pendiente.
 - Se ajustó únicamente el clamp móvil de `.cover-copy h1` a `clamp(1.5rem,7vw,2.65rem)` en `@media(max-width:760px)`.
 - Comparación contra backup: solo cambió ese valor; `index.html` no se modificó.
 - QA visual post-cambio pendiente.
+
+
+## Resultado de primera captura post-cambio y segunda corrección — 2026-12-05
+- La captura `index-360.png` del artifact `qa-navigation-manual-206` (run `47526120903`) todavía muestra «Manual de capacitación» dividido en dos líneas; por tanto, el primer ajuste de tamaño no satisface la aceptación.
+- Se amplía el ancho disponible del H1 móvil hasta los bordes interiores de `.portal-container` (32 px adicionales), con márgenes simétricos de -16 px y `white-space:nowrap`. Se conserva el clamp de 25.2 px a 360 px.
+- La regla solo aplica bajo 760 px; no cambia HTML ni el diseño de escritorio/tablet.
+- Requiere nueva captura y verificación visual; no declarar PASS hasta inspeccionar el nuevo artifact.

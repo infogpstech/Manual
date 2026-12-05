@@ -354,3 +354,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — MAN-UX-011 implementación
 - Se reduce el tamaño del H1 solo en la media query móvil para mantener «Manual de capacitación» en una línea y «Técnica» en la segunda. Diff limitado a un valor CSS; QA visual pendiente.
+
+
+## 2026-12-05 — MAN-UX-011, segunda iteración
+- La primera reducción de fuente no evitó que el título se dividiera en tres líneas a 360 px. Se amplió el ancho del H1 móvil 32 px, con márgenes laterales simétricos y `white-space:nowrap`; QA visual pendiente.

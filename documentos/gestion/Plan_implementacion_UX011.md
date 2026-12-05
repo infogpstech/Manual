@@ -55,3 +55,9 @@ Verificar y asegurar que el título principal de la portada se presente centrado
 - Cambio único: `clamp(1.85rem,8vw,2.65rem)` → `clamp(1.5rem,7vw,2.65rem)` en la media query móvil.
 - Diff limitado al valor del clamp; HTML, regla desktop/tablet, logo, subtítulo y portada sin cambios.
 - Pendiente: capturas post-cambio y pruebas visuales 320/360/390/430/768/1366.
+
+
+## Segunda iteración tras captura — 2026-12-05
+- El primer ajuste de clamp por sí solo no evitó el salto en 360 px.
+- Nueva corrección móvil: H1 con ancho `calc(100% + 32px)`, márgenes simétricos `-16px` y `white-space:nowrap`, manteniendo el clamp ya aplicado.
+- Esta ampliación recupera el padding horizontal interior del contenedor sin tocar el logo, subtítulo ni imagen. Verificar visualmente 360/768/1366 y ausencia de overflow antes de cerrar.

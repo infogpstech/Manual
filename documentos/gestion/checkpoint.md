@@ -257,5 +257,7 @@
 - Backup exacto CSS: blob `92ea3ae1f91dc11f5332fb890a6c32c83a61618d`; `index.html` blob `eedfca97895088f3e4faf336c5336bcd350f5caf` no requiere cambios.
 - Cambio propuesto: ajustar únicamente el clamp de la regla móvil a `clamp(1.5rem,7vw,2.65rem)`; escritorio/tablet fuera de la media query permanece igual.
 - **Implementación aplicada:** en `assets/css/style.css`, el clamp de `.cover-copy h1` dentro de `@media(max-width:760px)` cambia de `clamp(1.85rem,8vw,2.65rem)` a `clamp(1.5rem,7vw,2.65rem)`. Solo cambia ese valor; `index.html` permanece intacto.
-- Comparación normalizada contra backup CSS: PASS; no hay diferencias fuera del valor del clamp.
-- **QA:** pendiente; siguiente capturar 320/360/390/430/768/1366 y comprobar 2 líneas centradas.
+- Primera iteración (solo clamp) no resolvió el salto a 3 líneas en la captura 360 px del artifact `qa-navigation-manual-206`.
+- **Segunda corrección aplicada:** el H1 móvil recupera 16 px de padding interior a cada lado mediante `width:calc(100% + 32px)` y márgenes laterales `-16px`; `white-space:nowrap` mantiene la primera frase en una sola línea. El clamp móvil se conserva.
+- Solo cambia la regla H1 dentro de `@media(max-width:760px)`; HTML y estilos desktop/tablet permanecen intactos.
+- **QA:** pendiente; capturar nuevamente 360/768/1366 y comprobar el resultado.
