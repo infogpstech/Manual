@@ -274,3 +274,5 @@
 - **HEAD posterior a los cambios anteriores:** `3b60018b13e1a02f482d6274e2fe649bdfc3d023`. `main` continúa en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9` y no fue modificada.
 - **Beta M7:** `Pruebas_Beta_Manual.md` ahora separa lo verificado estáticamente (alt, pies, carga diferida, límites de modelo/año, image17 retenida y ausencia de instrucciones universales) de lo que requiere navegador/dispositivo real (carga, proporción renderizada, legibilidad y responsive). Commit: `8e14f284d17498252a5167889c8a46b6ccdf30be`.
 - **HEAD posterior:** `8e14f284d17498252a5167889c8a46b6ccdf30be`. No se ejecutó ni simuló una aceptación visual Beta.
+- **Beta M11:** verificación estática adicional confirma el binario del arnés (blob `e8e377577aaefe415655c080b823f43d1dadead9`), alt, pie, tabla de pines y ausencia de PDF/iframe. La lista Beta y el plan separan esos hechos de la inspección visual real, que continúa pendiente. Commits: lista `b5adb0afe165222507836f258a3e3ad151ba46c8`; plan `a565362d8536d4be6c8326f006e40c893b5f812b`.
+- **HEAD posterior:** `a565362d8536d4be6c8326f006e40c893b5f812b`. No se ejecutó ni simuló aceptación visual Beta para M7 ni M11.
