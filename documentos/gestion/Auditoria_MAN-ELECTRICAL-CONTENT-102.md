@@ -357,3 +357,11 @@ La revisión del plan de ejecución confirma que la siguiente fase es abrir auto
 8. Probar desktop, móvil, teclado, enlaces profundos y drawer.
 
 Estado: auditoría completada; plan registrado; implementación y QA pendientes.
+
+
+## Lote 16 — cotejo final de Partes V–VII (2026-12-05)
+- Reconciliados lotes 4, 6, 8 y 9, auditoría de periféricos y auditoría de 23 imágenes para evitar duplicar trabajo. Los métodos de apagado específicos y sus pinouts permanecen excluidos sin validación OEM.
+- Parte VI §6.5.6–6.10 se encuentra cubierta por M9, M4/M5, M7 y M4 §4.5. Parte VII §8.4 y diagnóstico de batería ya están cubiertos por M8; §§8.5–8.9 por M4; desinstalación/reactivación por M6; fallas por M8.
+- Hallazgo puntual: Parte VII §8.2 describe luces de arranque sin identificar todas las variantes de modelo/firmware. M4 §4.4.2 no explicitaba esta comprobación. Se añade una instrucción general para verificar indicadores según documentación exacta, sin universalizar colores ni secuencias.
+- Evidencia fotográfica de Tracklink/ControlCar queda pendiente de cotejo con formularios/proceso operativo vigente; no se convierte en lista común ni se publican ubicaciones/identificadores sensibles por inferencia.
+- Nuevo informe: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE16-PARTES-V-VII.md`; plan: `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE16.md`.

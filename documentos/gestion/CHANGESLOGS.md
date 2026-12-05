@@ -251,3 +251,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — norma visual-first y cierre MAN-UX-CONSOLE-101
 - Se incorpora a `Normas_repositorio.md` el flujo de implementación visual-first: inspección directa de código/contenido, mockups basados en estilos reales, revisión de proporciones/alineación/responsive y QA automatizado proporcional al riesgo, sin repetir suites completas innecesariamente ni reducir calidad.
 - MAN-UX-CONSOLE-101 cerrada con run 47520500769: responsive 136/136, navegación 230/230, axe 28 escaneos/0 violaciones. El único error de consola observado en M7/768 se atribuye con evidencia al reproductor externo YouTube (línea 5163, columna 0), no al manual.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 16
+- Cotejo final de Partes V–VII contra M2–M9, sin duplicar lotes 4, 6, 8 y 9 ni auditorías previas de periféricos/medios.
+- M4 §4.4.2 incorpora verificación de indicadores del GPS según documentación del modelo/servicio, sin universalizar secuencias LED. Sin cambios visuales ni de estilos.
+- Se documenta como pendiente operativo el detalle de fotografías Tracklink/ControlCar hasta cotejar formularios vigentes.

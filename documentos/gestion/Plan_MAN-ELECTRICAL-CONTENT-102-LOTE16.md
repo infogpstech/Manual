@@ -1,0 +1,26 @@
+# Plan MAN-ELECTRICAL-CONTENT-102 — Lote 16: cotejo final de Partes V–VII
+
+## Fase 1 — Reconciliar auditorías existentes
+- Contrastar lotes 4, 6, 8 y 9 y auditorías de periféricos/medios con las secciones fuente para evitar duplicidad.
+- Marcar como cubiertas las secciones con correspondencia en M2–M9; conservar exclusiones OEM y de medios.
+
+## Fase 2 — Detectar brechas no cubiertas
+- Cotejar puesta en marcha, pruebas manuales, documentación, monitoreo, protección/reinstalación, desinstalación, reactivación y diagnóstico.
+- Diferenciar requisitos generales de secuencias/pinouts dependientes de modelo, firmware, servicio o documentación OEM.
+
+## Fase 3 — Implementación puntual
+- M4 §4.4.2: añadir el criterio de verificar indicadores del dispositivo según documentación exacta del modelo y configuración del servicio.
+- No publicar secuencias universales de LED ni tiempos/colores sin soporte por modelo.
+- No importar listas fotográficas por servicio sin cotejar formularios y proceso operativo vigente.
+
+## Fase 4 — Revisión proporcional
+- Inspección estática del punto de inserción, estructura de lista, diff y ausencia de cambios fuera del alcance.
+- Para esta inserción textual no repetir suites responsive, navegación y axe completas; reservar suites transversales para cambios estructurales o regresiones relevantes.
+- Registrar limitaciones y pendientes sin declarar pruebas no ejecutadas como aprobadas.
+
+## Criterios de aceptación
+1. Los lotes previos quedan reconciliados sin reabrir trabajo cerrado.
+2. Toda brecha nueva queda implementada o documentada con razón verificable.
+3. No se generalizan pinouts, estados LED, ubicaciones o procedimientos específicos.
+4. Se preservan las normas de desconexión de batería y seguridad eléctrica vigentes.
+5. Auditoría, plan, tareas, changelog y checkpoint quedan sincronizados.

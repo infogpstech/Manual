@@ -245,3 +245,5 @@
 - Cierre confirmado con run 47520500769: responsive 136/136 sin incidencias; navegación 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias. El único error de M7/768 procede de `youtube-nocookie.com/.../base.js`, línea 5163, columna 0: reproductor externo, no código local. MAN-UX-CONSOLE-101 cerrada; no se descargó artefacto de ~244 MB.
 - Nueva norma registrada: priorizar inspección directa y mockups visuales; ejecutar QA automatizado selectivo/proporcional y evitar suites completas repetidas sin cambios relevantes, sin degradar cobertura ni calidad.
 - Próximo: MAN-ELECTRICAL-CONTENT-102, cotejo de Partes V–VII y medios, evitando duplicar lotes 4, 6, 8 y 9.
+
+- Continuidad iniciada: MAN-ELECTRICAL-CONTENT-102, lote 16, cotejo final Partes V–VII. Se reconciliaron lotes 4/6/8/9 y auditorías previas; se detectó y corrigió la omisión de comprobación general de indicadores LED en M4 §4.4.2, condicionada a la documentación del modelo/servicio. Requisitos fotográficos específicos por servicio quedan pendientes de cotejo operativo.

@@ -292,3 +292,10 @@ Los bloques cotejados de Partes I–IV están cubiertos en M1–M8/M2/M3/M4/M5/M
 - MAN-UX-EDITORIAL-MOCKUPS-001 completada en alcance automatizado: QA navegación 230/230, responsive 136/136, axe 28 escaneos sin violaciones; HTML5 0 errores.
 - La comparación de módulos de referencia confirma que los patrones accesibles existentes deben conservarse; no se fuerza una refactorización productiva ni se añaden captions redundantes.
 - La siguiente tarea UX pendiente registrada es MAN-UX-CONSOLE-101; la auditoría de Partes V–VII continúa en el plan eléctrico y no se considera cerrada.
+
+
+## Lote 16 — cotejo final de Partes V–VII
+- Reconciliación de lotes 4, 6, 8 y 9 y auditorías previas de periféricos/medios; no se reabren procedimientos ya cubiertos ni exclusiones OEM.
+- Implementación puntual en M4 §4.4.2: verificación de indicadores del GPS conforme al modelo y servicio; no asumir secuencia universal.
+- Requisitos de fotografías Tracklink/ControlCar quedan pendientes de confirmar con formularios y proceso operativo vigente.
+- Revisión proporcional: inspección estática del cambio; no repetir suites completas para esta inserción textual.
