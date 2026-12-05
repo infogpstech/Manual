@@ -53,9 +53,11 @@
 
 
 ## M11 — referencia visual ST-907 sin visor PDF
-- [ ] Confirmar que aparece la única figura local vigente del arnés ST-907 en móvil y escritorio.
-- [ ] Ampliar la figura y comprobar legibilidad de las referencias, proporción y ausencia de recorte.
+- [x] Confirmar estáticamente que la figura local del arnés existe en el repositorio y que M11 la referencia con alt y figcaption descriptivos; la tabla de pines también está presente.
 - [x] Confirmar estáticamente que M11 no contiene visor PDF, iframe ni enlace al PDF fuente (no sustituye la prueba visual desplegada).
+- [ ] Confirmar en navegador real que la figura aparece en móvil y escritorio.
+- [ ] Ampliar la figura y comprobar legibilidad de las referencias, proporción y ausencia de recorte.
+- [ ] Revisar la tabla de pines y registrar navegador, dispositivo, resolución, fecha y evidencia..
 
 
 ## M12 — Dashcam JC371
@@ -265,3 +267,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## Reconciliación estática M7 — 2026-12-05
 - Se marcan como verificadas únicamente las condiciones observables en el repositorio: rutas y figuras, alt, pies, carga diferida, límites de modelo/año y ausencia de publicación de image17.
 - Las comprobaciones de carga real, proporción renderizada, legibilidad, recorte y responsive en navegador/dispositivos siguen sin marcar y requieren aceptación Beta real.
+
+
+## Reconciliación estática M11 — 2026-12-05
+- La figura `imagen st907_referencia_arnes2.png` está presente (blob `e8e377577aaefe415655c080b823f43d1dadead9`) y su HTML contiene alt y pie. La sección conserva la tabla de pines; no hay referencias PDF ni iframe.
+- La verificación de carga en navegador, zoom, legibilidad, proporción y responsive continúa pendiente de Beta manual.
