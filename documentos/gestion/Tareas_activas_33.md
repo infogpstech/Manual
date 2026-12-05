@@ -159,3 +159,13 @@ Fecha: 2026-12-04.
 - **QA final HEAD 4c01551:** HTML5 run `47457787409` SUCCESS, 154 informativos, 0 errores/0 warnings; CSS tinycss2 0 errores; responsive run `47457787462` SUCCESS, 136/136 PASS y 0 incidencias; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones y 0 críticos/serios. Estado axe REVIEW por 7 incomplete en M2, M7, M8, M10 y M12 (M7 por iframe externo); no equivale a certificación WCAG global. Pages run `47457786533` SUCCESS.
 - **Beta:** las verificaciones físicas y de lector de pantalla continúan pendientes según `Pruebas_Beta_Manual.md`; no bloquean este lote.
 - **Siguiente:** continuar el cotejo textual global de los bloques aún no verificados de Partes I–IV, sin reabrir integraciones ya auditadas ni trasladar procedimientos/pinouts que requieren validación OEM.
+
+
+### Lote 10 — Parte I §II.1.1–1.2: protocolo ante unidades obsoletas (2026-12-05)
+- Estado: AUDITORÍA COMPLETADA; implementación pendiente.
+- Hallazgo: M2 «Unidades Descontinuadas» solo define equipos retirados del catálogo. Falta el procedimiento de Parte I §II.1.2 para reportar a Central de Monitoreo y a un superior los equipos descontinuados con fallas de comunicación, reinicios constantes o daños físicos y gestionar su reemplazo por un modelo vigente.
+- Alcance: un párrafo en M2 inmediatamente después de la definición existente. Sin agregar condiciones de garantía, responsables nominales, tiempos ni excepciones no documentadas.
+- Cobertura revisada: M1 ya cubre presaberes, competencias, glosario y consulta de ubicación (equivalente editorial a «Ubicación (Pooling)»); M2 cubre modelos vigentes, funcionalidades, conexiones y pines con cautelas por variante. «Pooling» se conserva como ambigüedad terminológica de la fuente y no se fuerza.
+- Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md; Plan: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md.
+- Backup M2 previo: blob 114b1b08eaabbf52754737103224598bab58ec37, idéntico a M2 en HEAD a6e78b40a311dec379b512660ae2dff0f10a0132.
+- Siguiente: insertar el párrafo acotado, comparar contra backup, Code Review y QA automatizado completo.

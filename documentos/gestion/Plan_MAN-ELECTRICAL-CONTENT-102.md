@@ -211,3 +211,11 @@ Tras completar la migración, generar un mockup comparativo por módulo (manual 
 - QA final: HTML5 0 errores/0 warnings (154 info); CSS 0 errores; responsive 136/136 PASS; navegación/teclado 200/200 PASS; axe 26 escaneos/0 violaciones/0 críticos-serios con 7 incomplete en M2/M7/M8/M10/M12; Pages build/deploy SUCCESS.
 - Lote 9 COMPLETADO. La tarea global MAN-ELECTRICAL-CONTENT-102 permanece EN EJECUCIÓN.
 - Próximo bloque: identificar mediante auditoría los bloques de Partes I–IV aún no contrastados contra el HEAD actual; no repetir auditorías cerradas ni migrar pasos eléctricos/pinouts que requieran validación OEM.
+
+
+## Lote 10 — Parte I §II.1.1–1.2, M2
+- Completar el protocolo de unidades GPS descontinuadas: reportar a Central de Monitoreo y superior ante fallas de comunicación, reinicios constantes o daños físicos; reemplazar por un modelo vigente como procedimiento estándar.
+- Cambio acotado a un párrafo bajo «Unidades Descontinuadas». No añadir requisitos de garantía, tiempos, autorizaciones ni excepciones no documentadas.
+- Backup exacto M2: 114b1b08eaabbf52754737103224598bab58ec37.
+- Auditoría: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md; plan detallado: Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md.
+- Estado: auditoría completada; implementación pendiente.

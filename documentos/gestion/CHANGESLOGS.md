@@ -2559,3 +2559,8 @@
 - M7 7.2.1/7.2.3: tres párrafos añadidos en dos commits; backups exactos comparados; sin eliminaciones ni cambios fuera del alcance; Code Review favorable.
 - QA HTML5: 0 errores/0 warnings (154 info); CSS 0 errores; responsive 136/136 sin incidencias; navegación/teclado 200/200 PASS; axe 26 escaneos, 0 violaciones/0 críticos-serios y 7 incomplete en M2/M7/M8/M10/M12; Pages build/deploy SUCCESS.
 - Lote 9 completado. Beta física/lector de pantalla sigue pendiente.
+
+
+## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102 (inicio lote 10, auditoría Parte I)
+- Archivos documentales: Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md, Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md, Tareas_activas_33.md, auditoría global, plan global, Auditoría.md y checkpoint.md.
+- Hallazgo en M2: falta el protocolo de reporte y reemplazo de unidades descontinuadas descrito en Parte I §II.1.2. Se creó backup exacto de M2 antes de modificar; no se modificó producción en este commit.

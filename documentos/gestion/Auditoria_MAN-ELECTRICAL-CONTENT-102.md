@@ -229,3 +229,11 @@
 - GitHub Pages run `47457786533`: build/deploy SUCCESS.
 - Backups: M7 baseline de lote `d1b7ef798978879a17c8c863e2d85d8d0c896bfc`; baseline antes del addendum `48386a484baf2c82f9b4015d03371945ea77b7a7`.
 - **Resultado:** lote 9 COMPLETADO para alcance documental y automatizado. Beta física/lector de pantalla sigue pendiente y está registrada aparte.
+
+
+## Lote 10 — auditoría de Parte I, unidades descontinuadas (2026-12-05)
+- Se confirma que M2 define «Unidades Descontinuadas» pero omite el protocolo fuente ante fallas de comunicación, reinicios constantes o daños físicos: reportar a Central de Monitoreo y a un superior y gestionar reemplazo por un modelo vigente.
+- M1 ya cubre presaberes, competencias, glosario y consulta de ubicación. «Pooling» se considera ambigüedad terminológica y no se introduce como término operativo.
+- M2 ya cubre modelos actuales, funcionalidades, variantes, conexión rápida y pines con advertencias de revisión/etiqueta. No se reabren esos bloques.
+- Backup M2: blob 114b1b08eaabbf52754737103224598bab58ec37; auditoría detallada Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE10-PARTEI.md; plan Plan_MAN-ELECTRICAL-CONTENT-102-LOTE10.md.
+- Estado: auditoría completada; implementación y QA pendientes.

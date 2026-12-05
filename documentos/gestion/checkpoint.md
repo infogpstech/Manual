@@ -1845,3 +1845,14 @@
 - Axe: 26 escaneos, 0 violaciones/0 críticos-serios; REVIEW por 7 incomplete en M2/M7/M8/M10/M12. Pages run `47457786533` SUCCESS.
 - **Lote 9 COMPLETADO** para implementación y QA automatizado. Beta física y lector de pantalla permanecen pendientes en la lista Beta.
 - Próximo: auditoría de bloques de fuente todavía no cotejados en Partes I–IV; mantener intactos los procedimientos restringidos y no repetir auditorías ya cerradas.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 10, Parte I / unidades obsoletas (2026-12-05)
+- HEAD auditado: a6e78b40a311dec379b512660ae2dff0f10a0132; rama redesign/manual-ux-2026-11-30; main protegida en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 y fuera del alcance.
+- Normas de desarrollo y repositorio revisadas; README real del proyecto es README.txt (no existe README.md).
+- Fuente: documentos/fuentes/Manual Borrador_parte I.docx, Parte I §II.1.1–1.2. Destino: M2 «Unidades Descontinuadas».
+- Hallazgo: falta el protocolo de reporte a Central de Monitoreo y superior y reemplazo de unidad descontinuada ante fallas de comunicación, reinicios constantes o daños físicos.
+- M1/M2 fueron cotejados para evitar duplicar presaberes, glosario, consulta de ubicación, modelos, funciones y pines. La expresión fuente «Pooling» se conserva como ambigua, sin reinterpretación.
+- Backup exacto M2 previo a edición: blob 114b1b08eaabbf52754737103224598bab58ec37, coincide con SHA de M2 en HEAD.
+- Auditoría y plan lote 10 creados. Producción sin cambios en el commit de inicio.
+- Próximo paso: implementar el único párrafo faltante en M2, comparar backup, Code Review y ejecutar QA completo.

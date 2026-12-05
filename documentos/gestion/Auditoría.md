@@ -6191,3 +6191,9 @@ Rama auditada: redesign/manual-ux-2026-11-30. HEAD previo: d2d2b2e262ece745dd898
 - Diff limitado a tres párrafos añadidos; backups exactos comparados; Code Review favorable.
 - HTML5/CSS sin errores; responsive 136/136 y navegación 200/200 PASS; axe 0 violaciones/0 críticos-serios, 7 incomplete documentados; Pages SUCCESS.
 - Lote 9 completado; continúa la migración global de fuentes.
+
+
+### MAN-ELECTRICAL-CONTENT-102 — lote 10 Parte I (2026-12-05)
+- M2 «Unidades Descontinuadas» solo definía los equipos retirados del catálogo; Parte I §II.1.2 añade el criterio de reporte a Central de Monitoreo y superior y reemplazo por modelo vigente ante fallas de comunicación, reinicios constantes o daños físicos.
+- M1 y los demás bloques de M2 cotejados sin omisión adicional confirmada; «Pooling» queda como ambigüedad de fuente, no se fuerza su uso.
+- Backup exacto M2 previo: 114b1b08eaabbf52754737103224598bab58ec37. Auditoría/plan específicos del lote 10.
