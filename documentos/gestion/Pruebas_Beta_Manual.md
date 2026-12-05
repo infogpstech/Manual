@@ -307,3 +307,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comparar la infografía fuente de Parte II con la figura web y confirmar que no se omite ningún paso visual.
 - [ ] Validar la secuencia en una recepción real supervisada y revisar su lectura en móvil/escritorio.
 - Nota: las marcas [x] confirman solo presencia del texto HTML, no ejecución de recepción real.
+
+
+## M3 — procedimiento de encendido y registro de testigos (2026-12-05)
+- [x] Revisión estática: el procedimiento diferencia llave mecánica y Smart Key.
+- [x] Revisión estática: para Smart Key, la activación de ignición/arranque remite a instrucciones OEM y evita fijar una secuencia universal de pulsaciones.
+- [x] Revisión estática: se indica registrar en la hoja de trabajo los testigos que permanezcan encendidos después del arranque.
+- [ ] Validar la secuencia con modelos de vehículo de prueba autorizados y confirmar que el procedimiento OEM se sigue correctamente.
+- Nota: las marcas [x] verifican texto HTML; no representan arranque real ni aceptación Beta de vehículo.
