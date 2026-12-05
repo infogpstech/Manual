@@ -323,3 +323,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M1:** blob `c4a427dc75945600818d3421c263a0c7c470aab7`.
 - **Revisión:** HTML estático y reemplazos exactos; Beta visual y cotejo de redacción pendientes.
 - **Siguiente:** continuar revisión de contenidos Parte I–II y confirmar diferencias de conexiones exclusivamente con documentación del modelo.
+
+## MAN-CONTENT-PARITY-PART-II-001 — capacidades y seguridad de conectores
+- **Estado:** IMPLEMENTADO EN TEXTO en M2.
+- **Fuente:** Parte II de `Manual Borrador_parte I.docx`, clasificación/capacidades y apartados GV58LAU/GV75W.
+- **Implementación:** se explicitan cuatro grupos de capacidades y sus dependencias de modelo/servicio. Se corrigen dos indicaciones que podían interpretarse como universales: retirar el conector GV75W para empalmar directamente y conectar primero el negativo GV58 por regla de color.
+- **Criterio seguro:** ante conector dañado, detener y solicitar repuesto compatible o procedimiento aprobado. La secuencia de conexión depende de la documentación del modelo/revisión.
+- **Backup exacto M2:** blob `7468584ab01020cddd5675eb37e2e11ac881c069`.
+- **Revisión:** cambios localizados y lectura estática; pruebas Beta en equipo real pendientes.

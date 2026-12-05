@@ -231,3 +231,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar la legibilidad y el desplazamiento de las siete nuevas entradas del glosario en móvil y escritorio.
 - [ ] Confirmar que IMEI e ICCID se describen como identificadores y que la advertencia de uso de canales autorizados es visible.
 - Nota: implementación textual revisada estáticamente; estas comprobaciones Beta no se han ejecutado.
+
+## M2 — capacidades y conectores GV58LAU/GV75W (2026-12-05)
+- [ ] Confirmar que las cuatro áreas funcionales se interpretan como capacidades posibles, no como funciones habilitadas en todos los equipos.
+- [ ] Revisar el aviso de conector GV75W dañado: debe detenerse la instalación y solicitar repuesto/procedimiento aprobado, sin empalme improvisado.
+- [ ] Confirmar que la secuencia de conexión GV58LAU remite a la ficha técnica exacta y no a una regla universal por color.
+- [ ] Verificar presentación responsive de los nuevos párrafos y listas en M2.

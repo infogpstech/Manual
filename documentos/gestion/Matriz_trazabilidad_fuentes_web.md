@@ -111,9 +111,9 @@
 | I.1.1–1.4 | Sistema GPS, fundamentos, componentes del vehículo, navegación vs rastreo | Módulo 1 | Implementado en texto; cotejo editorial pendiente | Se aclara trilateración, constelaciones GNSS, función de A-GPS y diferencia entre posicionamiento satelital y comunicación móvil |
 | I.2.1 | Siete competencias/conocimientos para instalación | Módulo 1 y otros | Implementado en texto | M1 contiene las siete competencias de la fuente: electricidad, sistemas del vehículo, herramientas, diagramas, seguridad, comunicación/documentación y diagnóstico; revisión Beta pendiente |
 | I.3 | Glosario de términos | Módulo 1 | Ampliado; cotejo pendiente | Se añaden GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID; revisar el resto de términos y numeración |
-| II.1 | Clasificación/capacidades | Módulo 2 | Parcial | Incluir cuatro capacidades y diferencias por modelo |
+| II.1 | Clasificación/capacidades | Módulo 2 | Implementado en texto; cotejo pendiente | Se detallan localización, alertas/conducción, comunicación/seguridad y telemetría/sensores, condicionadas por modelo y servicio |
 | II.1.1 | Unidades descontinuadas y reemplazo técnico | Módulo 2 | Parcial | Añadir protocolo ante unidades obsoletas |
-| II.2.1 | Funcionalidades | Módulo 2 | Parcial | Cotejar lista y límites por modelo |
+| II.2.1 | Funcionalidades | Módulo 2 | Parcial / ampliado | Grupos funcionales descritos; cotejar lista restante y límites por modelo/firmware |
 | II.2.2 | Guía de conexión rápida | Módulo 2 | Parcial | Recuperar flujo de verificación, aislamiento de cables no usados y precauciones |
 | II.2.3 | Pines de uso común y tablas de GV300 | Módulo 2 y módulo 4 | Parcial / validación | Mantener tablas/figuras y verificar modelo/revisión; pin de pánico pin 13 corregido en M4 |
 | II.2.4–2.5 | GV58LAU y GV75W | Módulo 2 | Parcial / validación | Verificar pinout, versiones, cableado y advertencias contra fichas OEM |

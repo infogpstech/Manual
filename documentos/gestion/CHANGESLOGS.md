@@ -517,3 +517,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M1 §1.1.2 corrige la explicación de triangulación por trilateración y aclara el papel de las señales satelitales y constelaciones GNSS.
 - Se precisa que A-GPS aporta datos de asistencia, sin sustituir el cálculo satelital, y se agregan términos técnicos al glosario.
 - Se refuerza el manejo autorizado de IMEI e ICCID. Sin cambios CSS/JS ni cableados.
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-II-001 / capacidades y seguridad de conectores
+- M2 detalla cuatro grupos de capacidades de los equipos GPS y aclara que dependen de modelo, accesorios, configuración y servicio.
+- Se elimina la recomendación general de suprimir el conector GV75W para empalmar directamente y se sustituye por escalamiento y repuesto/procedimiento aprobado.
+- Se elimina la secuencia universal de conexión basada en color para GV58LAU; se remite a la ficha técnica de la revisión exacta.
