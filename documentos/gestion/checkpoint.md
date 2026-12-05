@@ -320,3 +320,10 @@
 - El encabezado de fuente está en párrafo 224 y la imagen en párrafo 226; `docx_image_context.tsv` registra índice 240. Se documenta la diferencia de indexación.
 - No se descargó el artefacto de 181 MB ni se modificó producción. La paridad textual está presente; la comparación visual sigue pendiente hasta recuperar únicamente el PNG original.
 - Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md` y `Plan_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md`. Próximo: extracción selectiva de image16.png; continuar con la siguiente brecha no bloqueada.
+
+
+### Continuidad de fuente→M7 — MAN-ELECTRICAL-CONTENT-102 / relé Parte III §2.6–2.8 (2026-12-05)
+- HEAD de inicio: `15abe160a66fd2fe696dbc106b9c3b9fc254b89e`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+- Se cotejaron los párrafos 241–294 de Parte III. La topología 30/87a y puente 30–85 se contradice con la excepción L200 2025 descrita en la misma fuente, que exige otra configuración.
+- M7 §7.5 ya establece la selección según arquitectura y documentación OEM exacta. Se excluyen pines, puentes y colores de cualquier regla general; no hubo cambios productivos ni QA de código.
+- Auditoría/plan: `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md` y `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md`. Próximo: extracción selectiva de image16.png para M3 §3.1.3.

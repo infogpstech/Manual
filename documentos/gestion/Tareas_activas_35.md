@@ -16,3 +16,15 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-M3-V3-IMG-001.md`.
 - **Pruebas realizadas:** inspección estática del HTML y metadatos de fuente/asset. Comparación visual pendiente; no simulada.
 - **Siguiente:** resolver extracción selectiva de image16.png; después continuar con la siguiente brecha fuente no bloqueada, sin reabrir lotes ya completados.
+
+
+## MAN-ELECTRICAL-CONTENT-102 — Parte III §2.6–2.8 / configuración de relé (2026-12-05)
+- **Estado:** EXCLUIDO POR DEPENDENCIA OEM/VARIANTE; decisión documental completada.
+- **Fuente:** `Manual Borrador_parte III.docx`, párrafos 241–294; artifact `15933674195`, run `47522657129`.
+- **Hallazgo:** la fuente propone una topología 30/87a, puente 30–85 y salidas específicas GV300/GV58LAU; después introduce una excepción Mitsubishi L200 2025 con llave que elimina ese puente y requiere alimentación de bobina independiente.
+- **Decisión:** no publicar asignaciones de pines, puentes ni colores como reglas generales. El bloque requiere identificación exacta del GPS/arnés, relé y variante de vehículo, además de diagrama OEM y validación técnica.
+- **Destino:** M7 §7.5 ya establece que el método debe seleccionarse por arquitectura y documentación específica, sin procedimiento universal. No se modifica producción ni se duplica contenido.
+- **Auditoría:** `Auditoria_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md`.
+- **Plan:** `Plan_MAN-ELECTRICAL-CONTENT-102-LOTE31-PARTEIII-RELAY.md`.
+- **Pruebas:** cotejo de fuente y contraste estático con M7 §7.5; no aplican pruebas de código al no haber cambios.
+- **Siguiente:** resolver extracción selectiva de la figura M3 §3.1.3 pendiente y continuar con la siguiente brecha no bloqueada.

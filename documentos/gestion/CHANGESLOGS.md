@@ -633,3 +633,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se confirmó que M3 contiene las cinco verificaciones textuales de preparación del área.
 - Se documentó la referencia de la figura fuente image16.png (SHA-256 y tamaño) y la figura WebP actualmente publicada; no se afirmó equivalencia visual porque el PNG original no estaba disponible en el artefacto ligero.
 - No se descargó el artefacto completo de 181 MB y no se modificó HTML ni assets de producción. Comparación visual pendiente de extracción selectiva.
+
+
+## 2026-12-05 — auditoría Parte III §2.6–2.8 / configuración de relé
+- Se cotejó la configuración de relé de la fuente y se identificó que la topología genérica cambia en el ejemplo Mitsubishi L200 2025.
+- Se documentó la exclusión de pines, puentes y colores sin identificación de GPS/arnés, relé, variante y diagrama OEM. M7 §7.5 conserva el criterio seguro vigente.
+- No se modificó código ni contenido productivo; no se ejecutaron pruebas de código.
