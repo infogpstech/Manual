@@ -49,3 +49,9 @@ Blob exacto previo no versionado: `5255387431a2aa050a7adb75f71ff3dedec24b5e`.
 - HTML5 run `47523880589` SUCCESS; navegación/teclado 230/230; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete).
 - Artifact `qa-visual-manual-203`: 244,981,018 bytes. No descargado para evitar transferencia de 245 MB; logs y resumen del workflow revisados. La inspección individual de capturas queda diferida; no se repite la suite.
 - No se modificó producción ni se relajaron aserciones.
+
+
+## Adenda MAN-UX-012 — 2026-12-05
+- La matriz de ocho anchos del plan no coincide con la lista actual de siete anchos de `PRODUCTION_WIDTHS`.
+- Se registra el ajuste mínimo: sustituir la lista por `[320,360,390,430,768,850,1024,1440]` y cambiar los dos checks desktop de 1366 a 1440.
+- El total sube de 136 a 148 (+12 ejecuciones); no se modifica la cobertura de mockups, presentaciones ni embeds.

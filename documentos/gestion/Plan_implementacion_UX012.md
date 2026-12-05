@@ -30,3 +30,10 @@ En assets/js/navigation.js, evitar sustituir textContent del botón de portada: 
 - No hay recortes, superposiciones ni scroll horizontal involuntario en el contenido.
 - Se revisan consola y errores de red.
 - Se adjuntan capturas y resultados de cada viewport.
+
+## Adenda de matriz — 2026-12-05
+- La matriz solicitada es `[320,360,390,430,768,850,1024,1440]`.
+- La lista actual `[320,375,390,768,851,1280,1366]` no cubre 360/430/850/1024/1440 exactamente. Se reemplazará por los ocho anchos requeridos, manteniendo VIEWPORTS de mockups y presentaciones sin cambios.
+- Cambiar los checks de hint desktop de 1366 a 1440; los demás umbrales se mantienen.
+- Recuento previsto: 40 mockups + 7 M5 + 96 páginas productivas + 4 presentaciones + 1 embed = 148 ejecuciones.
+- No se modifican reglas de aceptación ni se relajan asserts.

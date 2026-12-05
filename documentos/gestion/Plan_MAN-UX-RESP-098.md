@@ -31,3 +31,8 @@
 - Chromium responsive: 136 ejecuciones, 0 incidencias (run `47523880703`).
 - HTML5 SUCCESS; navegación 230/230; axe 28 escaneos, 0 violaciones/0 críticas-serias (REVIEW por incomplete).
 - El artifact visual de 245 MB no se descargó por eficiencia de recursos; se revisó el resumen/log. La revisión de capturas queda como seguimiento opcional si se detecta un problema visual concreto.
+
+
+## Actualización de matriz MAN-UX-012 — 2026-12-05
+- La lista productiva pasará de siete anchos a los ocho solicitados: 320/360/390/430/768/850/1024/1440.
+- Total previsto: 148 ejecuciones. El baseline de 136/136 PASS se conserva como referencia; ejecutar una sola vez la nueva suite tras el cambio.

@@ -7529,3 +7529,12 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Backup M3 previo a edición: 31a34c1272da78ceb85c32c813a76628cc1856f4, coincide con M3 en HEAD auditado (SHA 31a34c1272da78ceb85c32c813a76628cc1856f4).
 - Auditoría y plan lote 11 creados. No hay cambios de producción en el commit de inicio.
 - Próximo: insertar un párrafo acotado, comparar backup, Code Review y ejecutar QA automatizado completo.
+
+
+## MAN-CP-CHECKPOINT-ARCHIVE-2026-12-05 — registro anterior a MAN-UX-012
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 11 M3 (2026-12-05)
+- Commit de auditoría/inicio: 5965466d42f977f2645b0ebcc77f7666b5f0d4f0.
+- Backup exacto M3 previo: 31a34c1272da78ceb85c32c813a76628cc1856f4.
+- Se añade un solo párrafo en «VI. Aspectos y funcionalidades» indicando revisar las funciones disponibles, comunicar anomalías al cliente/superior/encargado y registrarlas en la OT.
+- No se modifican imágenes, listas de funciones, otros apartados, CSS ni scripts.
+- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.

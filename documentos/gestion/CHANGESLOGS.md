@@ -372,3 +372,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-05 — transferencia a Beta MAN-UX-010/011 y M2
 - Actualizada `Pruebas_Beta_Manual.md` con verificación de título de portada en 360/390/768/1366 y orden de figuras 1/2→3 de M2. QA automatizado de commit 3db59: HTML5/CSS/Pages SUCCESS; navegación 230/230; responsive 136/136 sin incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete). Pruebas físicas/lector de pantalla pendientes.
+
+
+## 2026-12-05 — inicio ajuste de matriz MAN-UX-012
+- El baseline responsive de 136 ejecuciones usa siete anchos y no cubre exactamente la matriz solicitada. Se autoriza sustituirlos por 320/360/390/430/768/850/1024/1440, total previsto 148.

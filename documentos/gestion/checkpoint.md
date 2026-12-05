@@ -3,19 +3,12 @@
 ## Estado actual — 2026-12-05
 - Repositorio: infogpstech/Manual.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. Rama protegida main sin modificaciones.
-- Último HEAD verificado: `3bb0e43d20608dcad064079306870f5d32050c42`; MAN-UX-010/011 y MAN-IMG-GROUPS-AUDIT-003 completadas en alcance automatizado; Beta list actualizada con verificaciones específicas. `main` sin cambios.
+- Último HEAD verificado: `4ff2913d889250c56802da7136e863bfcb94c708`; inicia ajuste de matriz responsive MAN-UX-012 para cubrir los ocho anchos requeridos. `main` sin cambios.
 - MAN-UX-ACCORDION-AUTONEXT-001 completado; autoavance, navegación 213/213, responsive 136/136 y axe sin violaciones críticas/serias.
 - MAN-ELECTRICAL-CONTENT-102: migración documental general segura de Partes I–VII completada; validaciones OEM/licencias y Beta permanecen como seguimientos independientes.
 - Pruebas Beta físicas y validaciones con dispositivos reales siguen pendientes; no se declaran como ejecutadas por CI.
 - Retención normativa: máximo 30 registros recientes en este archivo; registros anteriores preservados en checkpoint_historico.md.
 - Estrategia RAM: leer rangos concretos, consultar logs/metadatos, no descargar artefactos grandes si no son necesarios, no hacer descargas masivas en paralelo y eliminar temporales al terminar.
-
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — implementación lote 11 M3 (2026-12-05)
-- Commit de auditoría/inicio: 5965466d42f977f2645b0ebcc77f7666b5f0d4f0.
-- Backup exacto M3 previo: 31a34c1272da78ceb85c32c813a76628cc1856f4.
-- Se añade un solo párrafo en «VI. Aspectos y funcionalidades» indicando revisar las funciones disponibles, comunicar anomalías al cliente/superior/encargado y registrarlas en la OT.
-- No se modifican imágenes, listas de funciones, otros apartados, CSS ni scripts.
-- Estado: implementación preparada; comparación post-cambio, Code Review y QA pendientes.
 
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102 — inicio lote 12, Parte III / distribución de arnés M4 (2026-12-05)
 - HEAD auditado: fc28b9825fc237d86633e3ac636871aadf215ead; rama redesign/manual-ux-2026-11-30; main protegida e intacta.
@@ -256,3 +249,11 @@
 - HTML5/CSS SUCCESS; navegación 230/230; responsive 136/136, 0 incidencias; axe 28 escaneos/0 violaciones/0 críticas-serias (REVIEW por incomplete); Pages SUCCESS.
 - MAN-UX-010/011 cerradas para implementación y QA automatizado. Prueba física y lector de pantalla quedan en Beta.
 - `Pruebas_Beta_Manual.md` actualizada con comprobación específica de portada y orden de figuras M2.
+
+## MAN-CP-MAN-UX-012 — completar matriz responsive de ocho anchos (2026-12-05)
+- HEAD de inicio: `4ff2913d889250c56802da7136e863bfcb94c708`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- QA actual de M1–M12: responsive 136/136 PASS (run `47526513791`), con siete anchos productivos `[320,375,390,768,851,1280,1366]`.
+- La matriz de `MAN-UX-012` requiere `[320,360,390,430,768,850,1024,1440]`; se autoriza sustituir la lista por los ocho anchos requeridos; aumenta la cobertura productiva de 84 a 96 ejecuciones y el total de 136 a 148 (+12).
+- Backup exacto de `scripts/qa/visual-manual.cjs`: blob `4d688ddb549ef42890f671980ce3af92d99b79e7`.
+- Alcance: cambiar solo `PRODUCTION_WIDTHS` y los dos checks que consideran 1366 como escritorio para que usen 1440. No modificar VIEWPORTS de mockups, presentaciones ni embeds.
+- Próximo: implementar, comparar diff, ejecutar QA visual responsive y registrar 148/148.
