@@ -252,3 +252,9 @@ Base protegida: `main` (NO MODIFICAR).
 - **Backup exacto M8:** blob `8722422c83ceaaca129bb32cd65b138585027cc1`.
 - **Pruebas:** cotejo del DOCX y revisión estática del HTML. Sin suites locales ni Actions.
 - **Pendiente:** actualizar matriz/Beta y continuar con las causas de instalación y periféricos que no requieran pinouts no validados.
+
+
+## Reconciliación — lotes 25–26 (2026-12-05)
+- [x] Parte VII 305–366: M4 §4.4.8 incorpora criterio de aceptación; pruebas obligatorias pendientes/fallas no corregidas impiden declarar instalación aprobada.
+- [x] Parte VII 515–592: M8 §8.3 incorpora flujo seguro para vehículo que no arranca después de prueba de bloqueo; pinout 87a e inversión genérica de terminales permanecen excluidos.
+- [x] Matriz y Beta actualizadas; pruebas físicas pendientes.

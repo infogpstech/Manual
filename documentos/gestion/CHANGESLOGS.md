@@ -480,3 +480,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — MAN-ELECTRICAL-CONTENT-102, lote 26 / Parte VII
 - M8 §8.3 añade flujo seguro para vehículo que no arranca después de una prueba de bloqueo: detener, registrar, identificar fusible OEM, verificar de forma adecuada y escalar.
 - Se excluyen pinout 87a e inversión genérica de terminales; no se permiten puentes ni fusibles de mayor capacidad.
+
+
+## 2026-12-05 — reconciliación de trazabilidad lotes 25–26
+- Parte VII 305–366 pasa a implementado en M4 §4.4.8.
+- Parte VII 515–592 refleja el nuevo flujo seguro de no-arranque en M8 §8.3; pinout 87a e inversión genérica permanecen excluidos.
+- Lista Beta actualizada; pruebas físicas pendientes.

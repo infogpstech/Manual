@@ -1809,11 +1809,11 @@ Esta sección prevalece sobre estados históricos anteriores de las mismas filas
 | 247–254 | M4 §4.4.2 | Implementado en texto | Protección de unidad, arnés, conectores y terminales sin presión excesiva ni tensión. |
 | 255–270 | M4 §§4.4.3–4.4.4 | Implementado en texto | Clips, tornillos, conectores, holguras, paneles y funciones/mecanismos verificados. |
 | 271–304 | M4 §§4.4.1–4.4.4 y §4.4.6 | Implementado en texto | Checklist de funciones, integridad física, reinstalación y validación con Monitoreo. |
-| 305–366 | M4 §§4.4.1–4.4.8 | Implementado en texto | Criterio de aceptación consolidado por seguridad, electricidad, arnés, componentes, integridad física, pruebas, documentación y limpieza; falla/prueba obligatoria pendiente impide aceptación |
+| 305–366 | M4 §§4.4.1–4.4.8 | Implementado en texto | Criterio de aceptación consolidado por seguridad, electricidad, arnés, componentes, integridad física, pruebas, documentación y limpieza; prueba obligatoria pendiente impide aceptación |
 | 367–464 | M9 §9.4 | Implementado en texto | Localización, identificación, restauración, pruebas, OT, evidencia y notificación. |
 | 465–481 | M9 §9.5 | Implementado en texto | Vigencia/descontinuación, REC, autorización, compatibilidad, reprogramación/reemplazo y pruebas. |
 | 482–514 | M8 §§8.2.1–8.2.2 | Implementado en texto | Fallas de ubicación, soporte, alimentación, GNSS, programación y cobertura. |
-| 515–592 | M8 §§8.2.3 y 8.3 | Parcial | Inspección y registro cubiertos; pinouts y correcciones eléctricas específicas siguen bloqueados por validación OEM. |
+| 515–592 | M8 §8.3 | Parcial, implementado el flujo seguro de no-arranque tras bloqueo, revisión de relé/periféricos y escalamiento; pinout 87a e inversión de terminales excluidos por depender de configuración OEM |
 | 593–661 | M8 §8.3 | Implementado en texto | Flujo de reclamo, inspección y Monitoreo; sin pruebas de corte ni intervención de relés sin procedimiento aprobado. |
 | 662–805 | M8 §§8.4.2–8.4.6 | Implementado parcialmente | Cálculo 0,58 mA, comparación 180/35/145 mA, tabla de tensión, consumo parasitario, alternador y otras causas ya presentes. El valor contradictorio ±0,60 mA se excluye. |
 | 806–829 | M8 §8.4.5 | Parcial / OEM | Autodescarga 24–48 h solo bajo procedimiento de banco autorizado; no desconectar batería instalada sin procedimiento OEM. Confirmar con conductancia/carga. |

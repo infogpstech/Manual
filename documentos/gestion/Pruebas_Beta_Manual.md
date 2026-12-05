@@ -208,3 +208,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que M4 §4.4.8 reúne seguridad, electricidad, arnés, componentes, integridad física, pruebas, documentación y limpieza.
 - [ ] Verificar que una prueba obligatoria pendiente, falla sin corregir o documentación incompleta impide declarar la instalación aprobada.
 - [ ] Comprobar en navegador real que el nuevo apartado 4.4.8 aparece en el acordeón correcto y mantiene lectura en móvil/escritorio.
+
+
+## M8 — diagnóstico de no-arranque posterior a bloqueo
+- [ ] Confirmar que el flujo indica detener nuevas pruebas y mantener el vehículo detenido en lugar seguro.
+- [ ] Verificar que la identificación de fusible/relé remite al manual y diagrama OEM, sin asignaciones universales.
+- [ ] Confirmar que solo se permite fusible del mismo tipo/amperaje y que no se sugieren puentes ni inversión de terminales.
+- [ ] Comprobar que el caso se escala cuando la falla persiste o no se identifica el circuito.
