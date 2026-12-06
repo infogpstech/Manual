@@ -872,3 +872,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se amplió el procedimiento de identificación del Kill Switch y su cableado hacia CDI/ECU.
 - Se amplió la explicación de señal de ahogador/CDI y el uso de relé de interfaz, con condiciones de comprobación segura.
 - Se reforzaron los criterios de acceso y selección de circuito en motocicletas.
+
+
+## 2026-12-06 — norma de fidelidad visual de imágenes fuente
+- Se amplió `documentos/gestion/Normas_repositorio.md` con criterios obligatorios para conservar dimensiones de referencia, proporciones, orientación, alineación, orden y ubicación contextual de las imágenes originales.
+- Se prohíbe agrupar figuras independientes en galerías/carruseles/filas horizontales cuando la fuente las presenta separadas; se exige presentación responsive sin desplazamiento horizontal ni recortes arbitrarios.
+- Se registra la tarea MAN-M7-IMG-LAYOUT-002 para auditar y corregir la disposición visual de las imágenes ya migradas. La incorporación de la norma no implica que la revisión visual esté completada.
