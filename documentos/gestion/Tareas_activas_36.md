@@ -298,3 +298,11 @@ Base protegida: `main` (NO MODIFICAR).
 - M12: 28 recursos visuales técnicos del PDF representados en 28 assets WebP únicos (29 referencias HTML); se excluyen dos logos y ocho recursos negros/transparentes sin contenido. Texto final de PDF p.15 integrado. Commit `e492fe9ab3497bdeefd7510997113395890f898f`.
 - Dashcam DOCX 69 bloques / PDF 56; candidatos automáticos de omisión 1.2 LED presentes en M12. ST DOCX 7 / PDF 8; contenido cubierto en M11.
 - Pages build/deploy run `47674857613` SUCCESS. No iniciar todavía auditoría visual/editorial global; continuar con las fuentes generales e históricas pendientes.
+
+
+## MAN-PDF-MEDIA-M4-M7-001 — medios PDF exclusivos (2026-12-06)
+- **Estado:** artefacto selectivo preparado; inspección y migración pendientes.
+- Páginas objetivo: 41–42, 67–68 y 72–73 del PDF consolidado; 14 medios PDF únicos asociados.
+- Destinos candidatos: M4 (rutas/tendido del arnés) y M7 (ejemplos de fusilera/ignición, Yamaha WR155 y señal Shock/CDI).
+- Workflow publica `main-pdf-m4-m7-media`; no descargar el artefacto global.
+- No publicar diagramas ni métodos de corte como universales. Ver plan/auditoría específicos.

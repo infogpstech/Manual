@@ -126,3 +126,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Cotejo textual: Dashcam DOCX 69 bloques / PDF 56; los candidatos de omisión 1.2 LED están en M12. ST DOCX 7 / PDF 8; no hay omisiones candidatas automáticas y los pines/registro/prueba de ubicación están en M11.
 - Commits: M12 `e492fe9ab3497bdeefd7510997113395890f898f`; M11 `0472e663a16711a89f550e21023afbfdd470a45d`. Pages build/deploy `47674857613` SUCCESS.
 - Esta evidencia cierra únicamente la migración de fuentes de dispositivo; no equivale al cierre de las 14 fuentes ni a la auditoría visual global.
+
+
+## Siguiente lote de medios PDF — M4/M7 (2026-12-06)
+- Se detectaron 14 medios PDF únicos en páginas 41–42, 67–68 y 72–73, no duplicados en medios Word.
+- Contextos: localizaciones de instalación/tendido del arnés; ejemplo de caja de fusibles Ford Territory 2025; ejemplo Yamaha WR155 con QR; señal de ahogador/CDI.
+- Se añadió artefacto selectivo al workflow para inspeccionar estos recursos sin descargar el ZIP completo.
+- Estado: pendiente de inspección; no se declara que falten del manual hasta cotejar cada imagen con los assets existentes.

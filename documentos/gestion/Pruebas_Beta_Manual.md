@@ -822,3 +822,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar diagrama de arnés, registro R2, tabla de pines y prueba de monitoreo limitada a ubicación en M11.
 - [x] Confirmar candidatos automáticos 1.2 LED en M12.
 - [x] Verificar integradores y Pages build/deploy exitosos.
+
+
+### MAN-PDF-MEDIA-M4-M7-001
+- [ ] Confirmar artefacto selectivo PDF páginas 41–42, 67–68 y 72–73.
+- [ ] Cotejar recursos con M4/M7 y las fuentes Word; registrar los que ya estén representados.
+- [ ] Verificar contexto Ford Territory 2025 y Yamaha WR155 sin extrapolar configuraciones.
+- [ ] Confirmar QR/video y procedencia antes de enlazar o publicar.
+- [ ] Revisar estructura y referencias de imagen tras integración.

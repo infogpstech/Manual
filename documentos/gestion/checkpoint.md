@@ -685,3 +685,11 @@
 - Dashcam DOCX 69 bloques / PDF 56; los dos candidatos 1.2 LED están cubiertos. ST DOCX 7 / PDF 8; sin omisiones candidatas pendientes.
 - Run Pages build/deploy `47674857613` SUCCESS.
 - Siguiente: continuar cotejo/migración de las siete partes Word, PDF consolidado y dos PDF históricos. No iniciar auditoría visual global hasta cerrar las 14 fuentes.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-001 — checkpoint (2026-12-06)
+- Siguiente lote de migración: PDF consolidado páginas 41–42, 67–68 y 72–73.
+- Se añadió artefacto selectivo `main-pdf-m4-m7-media` para extraer únicamente los medios PDF únicos de esas páginas (14 recursos), evitando descargar `fuentes-extraidas` de 255 MB.
+- Destinos candidatos: M4 (ubicación/ruta/tendido del arnés) y M7 (Ford Territory 2025, Yamaha WR155 y señal Shock/CDI).
+- Pendiente ejecutar workflow, inspeccionar medios, comparar con Word y módulos actuales, e integrar solo diferencias útiles con contexto.
+- La auditoría visual/editorial global sigue aplazada hasta cerrar las 14 fuentes.

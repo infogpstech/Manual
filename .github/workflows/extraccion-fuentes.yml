@@ -266,6 +266,46 @@ jobs:
           path: extraccion/seleccionada/device-docx-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Prepare selective unique PDF media for M4 and M7 review
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          from shutil import copy2
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          output = Path("extraccion/seleccionada/main-pdf-m4-m7-media")
+          output.mkdir(parents=True, exist_ok=True)
+          wanted_pages = {"41", "42", "67", "68", "72", "73"}
+          selected = []
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["documento"] != "Manual Borrador.pdf":
+                      continue
+                  if row["tipo"] != "PDF_EMBEDDED" or row["estado"] != "EXTRAIDA_UNICA_VERIFICADA":
+                      continue
+                  if row["pagina"] not in wanted_pages:
+                      continue
+                  source = Path(row["medio"])
+                  if not source.is_file():
+                      raise SystemExit(f"Missing source media: {source}")
+                  target_name = f"p{row['pagina'].zfill(3)}__{source.name}"
+                  copy2(source, output / target_name)
+                  selected.append({**row, "archivo_publicado": target_name})
+          if not selected:
+              raise SystemExit("No unique embedded PDF media found for selected pages")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(selected)
+          print(f"Main PDF M4/M7 review media: {len(selected)} files")
+          PY
+      - name: Publish selective unique PDF media for M4 and M7 review
+        uses: actions/upload-artifact@v4
+        with:
+          name: main-pdf-m4-m7-media
+          path: extraccion/seleccionada/main-pdf-m4-m7-media/
+          if-no-files-found: error
+          retention-days: 5
       - name: Integrate verified image16 and image17 into M3
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_infografia_m3.py

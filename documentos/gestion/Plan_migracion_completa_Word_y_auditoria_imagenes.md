@@ -214,3 +214,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - M12 cubre los 28 medios técnicos únicos PDF; se excluyen justificadamente dos logos y ocho recursos negros/transparentes sin contenido. Consideraciones finales PDF p.15 integradas.
 - M11 integra la fotografía interna ST-907 y mantiene diagrama, tabla de pines, registro R2 y prueba limitada a ubicación.
 - Siguiente lote: revisar fuentes generales e históricas y resolver candidatos de omisión reales. No comenzar todavía la auditoría/editoría visual global.
+
+
+## Lote siguiente — PDF páginas 41–42 y 67–73
+- Se abre cotejo de 14 medios PDF únicos en M4/M7. La revisión debe determinar correspondencia exacta con medios Word/HTML y registrar recursos decorativos o no autorizados sin insertarlos.
+- Se priorizan el contexto de tendido del arnés, la referencia Ford Territory 2025, el rótulo Yamaha WR155/QR y las figuras de señal Shock/CDI.
+- Los ejemplos de corte/relé se mantienen limitados a la fuente/modelo y no se transforman en procedimientos universales.

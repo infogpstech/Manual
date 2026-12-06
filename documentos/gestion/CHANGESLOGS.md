@@ -1049,3 +1049,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M11 integra fotografía interna ST-907 desde PDF p.1 image1 con hash verificado; diagrama de arnés, tabla de pines, registro R2 y prueba de ubicación están presentes.
 - M12: 28 imágenes técnicas únicas del PDF representadas; 29 referencias HTML. Dos logos y ocho elementos negros/transparentes se excluyen como decorativos/sin información. El texto de Consideraciones finales PDF p.15 está integrado.
 - Commits de integración: M11 `0472e663a16711a89f550e21023afbfdd470a45d`; M12 `e492fe9ab3497bdeefd7510997113395890f898f`. Pages deploy run `47674857613` SUCCESS.
+
+
+## 2026-12-06 — apertura cotejo de medios PDF M4/M7
+- Se añadió artefacto selectivo `main-pdf-m4-m7-media` para recursos PDF únicos de páginas 41–42, 67–68 y 72–73.
+- Objetivo: cotejar medios no duplicados en DOCX, conservar contexto Ford Territory 2025/Yamaha WR155 y completar M4/M7 sin universalizar diagramas o métodos de corte.
