@@ -429,3 +429,5 @@
 - No se ha realizado revisión visual en navegador móvil/escritorio, validación OEM ni prueba eléctrica/física.
 
 - Precisión documental añadida en M7 §7.1, commit deb9586f01fcd6d92e47421d19a8920fe77f5b5b: se conserva y señala explícitamente la discrepancia interna de la fuente L200 entre los párrafos 268 (30–86) y 288 (85–30); queda pendiente cotejo de figura original/diagrama exacto, sin resolver por inferencia.
+
+- Registro de tareas actualizado tras el hallazgo de discrepancia L200: commit d7f847bfca45e5ceb4b459b94663cc9d3aa4beb8. La tarea MAN-M7-IMG-SOURCE-001 continúa ABIERTA.
