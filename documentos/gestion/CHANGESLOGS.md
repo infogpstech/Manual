@@ -802,3 +802,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se verificaron tamaños/SHA-256 y se inspeccionaron copias de WMF/EMF sin modificar originales.
 - No se detectaron omisiones visuales relevantes ni se justifican duplicaciones/reemplazos. No se modificó HTML/CSS/assets.
 - Se mantiene Smart Key sujeto al procedimiento OEM. Beta responsive y práctica supervisada continúan pendientes.
+
+
+## 2026-12-05 — cierre de cotejo visual primario Parte II V.6–V.8
+- Se recuperaron image25–image30 del DOCX original y se verificaron hashes/tamaños.
+- image25 se comparó con un WebP candidato reconstruido desde el PNG primario; siete testigos y precaución preservados. image26 y los grupos duplicados image27–30 coinciden con los recursos existentes.
+- No se duplican figuras ni se modifica HTML/CSS. La publicación del WebP corregido y Beta responsive siguen pendientes; no se declara reparación productiva.
