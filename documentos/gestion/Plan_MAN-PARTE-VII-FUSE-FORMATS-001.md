@@ -35,3 +35,6 @@ Migrar en texto los nombres de los formatos físicos comunes de fusibles que apa
 - No se generaliza la tabla de colores/amperajes ni se asignan cargas protegidas por color.
 - Diff contra backup: bloque nuevo, sin eliminaciones; Code Review focalizado PASS.
 - Beta móvil/escritorio pendiente.
+
+- Commit de implementación: `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220`.
+- HTML5 conformance run `47708996207`: success; QA visual responsive run `47708996131`: in progress.

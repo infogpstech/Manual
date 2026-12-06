@@ -1650,7 +1650,7 @@
 ## MAN-CP-MAN-PDF-BLOCK-ACTIVE-LOCK-001 — migración completada (2026-12-06)
 - Commit de auditoría/plan: `70b889fa72e038d8e76f10b57912dc2deb0999b7`.
 - M8 §8.1.2 amplía la fila «Vehículo no enciende después de activar el bloqueo» con el contexto de solicitudes vigentes de usuarios o terceros autorizados según el servicio.
-- Commit de implementación: pendiente de publicación en este registro.
+- Commit de implementación: `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220`.
 - Backup exacto M8: blob `d32b7f544d775282aff73e0fb0d567f96d801e5a`; diff: una celda modificada, sin filas agregadas/eliminadas.
 - Code Review focalizado PASS; se mantiene la consulta a Monitoreo y la prohibición de modificar relés/fusibles durante el triage.
 - Beta de tabla móvil/escritorio pendiente.
@@ -1685,3 +1685,14 @@
 - Backup exacto M7: blob `a10c1cdd7c96551f43e013beae98ad637981a3c9`; diff aditivo, sin eliminaciones.
 - Code Review focalizado PASS; Beta de lectura móvil/escritorio pendiente.
 - Siguiente: continuar el cotejo visual del lote A de medios Word (Partes VII y VI), sin declarar los candidatos perceptuales como omisiones automáticas.
+
+
+## MAN-CP-MAN-PARTE-VII-FUSE-TEST-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220`; rama `redesign/manual-ux-2026-11-30`.
+- `main` protegida verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se modifica.
+- Fuente: Parte VII, imágenes 20–21. Destino: M7, sección de fusibles.
+- Omisión confirmada: falta el procedimiento de inspección visual y comprobación de un fusible sospechoso.
+- Auditoría: `Auditoria_MAN-PARTE-VII-FUSE-TEST-001.md`; plan: `Plan_MAN-PARTE-VII-FUSE-TEST-001.md`.
+- Backup exacto M7: blob `251ffadde407ea560697b24523063f422dd03d8d`.
+- Límites: no universalizar llave/tierra/indicador de prueba; continuidad solo con circuito desenergizado según OEM; no desconectar batería como paso general; no aumentar amperaje ni puentear.
+- Próximo: añadir la subsección y verificar el diff.

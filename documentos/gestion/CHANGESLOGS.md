@@ -1609,3 +1609,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se excluye la tabla de colores/amperajes como regla universal.
 - Cambio aditivo, backup exacto y Code Review focalizado PASS.
 - Beta de lectura móvil/escritorio pendiente.
+
+
+## 2026-12-06 — apertura MAN-PARTE-VII-FUSE-TEST-001
+- Se abre la migración del procedimiento de inspección visual y comprobación de fusibles desde las imágenes 20–21 de Parte VII hacia M7.
+- La implementación condicionará posición de llave, tierra de referencia y uso de instrumentos al procedimiento OEM; continuidad solo con circuito desenergizado.
+- Se registra el commit `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220` de formatos físicos de fusibles (HTML5 PASS; QA responsive en ejecución).

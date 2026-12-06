@@ -45,6 +45,9 @@ La imagen 22 de la misma fuente contiene una tabla de colores/amperajes y asigna
 - Diff contra backup `a10c1cdd7c96551f43e013beae98ad637981a3c9`: bloque nuevo de lista y advertencia; ninguna línea previa eliminada o modificada fuera del punto de inserción.
 - Code Review focalizado: **PASS**.
 - Pendiente: validación Beta de lectura en móvil/escritorio.
-- Commit de implementación: se registrará en el checkpoint de cierre.
+- Commit de implementación: `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220`.
 
 **Estado:** migración textual implementada; Beta pendiente.
+
+- Workflow HTML5 conformance: run `47708996207`, conclusión **success**.
+- QA visual responsive: run `47708996131`, en ejecución al registrar esta auditoría.

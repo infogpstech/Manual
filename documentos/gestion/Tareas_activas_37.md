@@ -152,3 +152,16 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparar contra backup y realizar Code Review focalizado PASS.
 - [ ] Validación Beta de lectura en móvil/escritorio pendiente.
 - **Estado:** migración textual implementada.
+
+
+- **Commit de implementación MAN-PARTE-VII-FUSE-FORMATS-001:** `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220` (HTML5 PASS; QA responsive en ejecución).
+
+## MAN-PARTE-VII-FUSE-TEST-001 — inspección y comprobación de fusibles
+- **Fase:** migración Parte VII, imágenes 20–21 → M7.
+- **Brecha:** M7 explica la localización de fusibles y sus formatos, pero no la secuencia de inspección visual y comprobación de un fusible sospechoso.
+- **Migración prevista:** inspección del elemento fusible, uso condicionado de probador/multímetro y sustitución por el mismo formato/capacidad OEM.
+- **Límites:** no fijar posición de llave o tierra universal; no probar continuidad con circuito energizado; no recomendar desconexión general de batería; no aumentar amperaje ni puentear.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-FUSE-TEST-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-FUSE-TEST-001.md`.
+- **Backup M7:** blob `251ffadde407ea560697b24523063f422dd03d8d`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

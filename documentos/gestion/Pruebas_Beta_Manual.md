@@ -1114,3 +1114,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que se indique confirmar formato, amperaje y especificación en la documentación OEM.
 - [ ] Confirmar que no se utilice el color para inferir el circuito ni se sugiera intercambiar formatos.
 - [ ] Revisar legibilidad en móvil y escritorio.
+
+
+### MAN-PARTE-VII-FUSE-TEST-001 — comprobación de fusibles
+- [ ] Confirmar que la inspección visual no se presenta como única prueba concluyente.
+- [ ] Verificar que el probador/multímetro se use según instrucciones del instrumento y OEM.
+- [ ] Confirmar que la continuidad solo se pruebe con el circuito desenergizado.
+- [ ] Confirmar que se sustituya por el mismo formato y capacidad; sin puentes ni mayor amperaje.
+- [ ] Revisar legibilidad en móvil y escritorio.
