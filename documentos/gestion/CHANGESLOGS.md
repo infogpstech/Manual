@@ -1548,3 +1548,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadió en §7.1 la explicación del ciclo repetitivo cuando la bobina depende del circuito que el relé conmuta, junto con pasos de revisión y criterios de verificación.
 - La corrección de conexiones quedó condicionada al diagrama del vehículo y a la configuración real; no se estableció inversión universal de terminales.
 - Archivo: `modulos/modulo7.html`; comparación contra respaldo PASS; sin cambios en diagramas, imágenes, estilos o scripts.
+
+
+## 2026-12-06 — diagnóstico de no arranque y fusibles en M7
+- Se añadió un procedimiento para revisar el circuito intervenido, identificar fusibles y comprobarlos con instrumento adecuado.
+- Se incorporaron criterios de interpretación de tensión, reemplazo por mismo tipo/amperaje y suspensión si el fusible vuelve a abrirse.
+- Se mantienen las precauciones de no medir continuidad en circuito energizado, no puentear fusibles y no recomendar desconexión de batería.
+- Archivo: `modulos/modulo7.html`; comparación contra respaldo PASS; M8 sin cambios.
