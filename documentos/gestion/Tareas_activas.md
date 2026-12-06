@@ -1486,3 +1486,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - MAN-SRC-007 permanece ABIERTA hasta completar cotejo de fuentes, procedimientos e imágenes de M7.
 - Pendiente: identificar e integrar las imágenes fuente que faltan para localizar e identificar relés y fusibles de bomba de combustible e ignición, señales de botones, Kill Switch/señal de ahogador, bloqueo de arranque, señales/circuitos relacionados con BCM y demás métodos de corte. Mantener cada ejemplo asociado a su modelo/versión y no sustituir imágenes originales por recreaciones.
 - Las correcciones de seguridad se añadirán como contexto complementario, nunca suprimiendo contenido fuente. No declarar Beta visual ni validación eléctrica/OEM sin ejecutarlas.
+
+
+## MAN-M7-IMG-SOURCE-001 — migración de imágenes fuente faltantes de Parte V
+- **Estado:** ABIERTA / inventario completado; migración pendiente.
+- **Auditoría:** be0492360bf904a1ec6e280b6e1b494043a25e27.
+- **Plan:** 8fc4782db29965906d0979ecfc38246512317574.
+- **Alcance:** incorporar las figuras originales faltantes para Push Start, identificación de fusibles/relés de bomba, alimentación de bomba, relés/fusibles de ignición, BCM, bloqueo de arranque, Kill Switch, señal de ahogador/CDI y bomba EFI en motocicletas.
+- **Regla obligatoria:** conservar instrucciones e imágenes fuente. No sustituir por recreaciones ni eliminar material por falta de validación externa; añadir advertencias y contexto sin suprimir la fuente. Identificar modelo/año/variante cuando corresponda.
+- **Siguiente paso:** verificar binarios existentes en assets/images frente a las figuras del DOCX Parte V, recuperar los medios faltantes y ubicarlos junto a sus procedimientos en M7.
