@@ -574,3 +574,15 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar condición de completar inspección e informar al cliente antes de instalar.
 - [ ] Ejecutar Beta visual responsive móvil/escritorio y prueba práctica supervisada.
 - Nota: paridad documental/HTML estática completada; no equivale a aceptación Beta.
+
+
+### Parte III — sección VI / consideraciones pre-instalación
+- [x] Confirmar cobertura de 12/24 V, serie/paralelo y capacidad Ah.
+- [x] Confirmar medición de tensión con multímetro; no usar brillo de probador como estimación de voltaje.
+- [x] Confirmar selección de relé por tensión operativa.
+- [x] Unificar criterio de desconexión de batería bajo procedimiento OEM, sin regla automática.
+- [x] Añadir precaución para identificación/manipulación de CAN, coaxial y fibra óptica.
+- [x] Revisar diffs y Code Review focalizado.
+- [x] Validar sintaxis HTML de fragmentos modificados con HTMLParser.
+- [ ] Validación práctica OEM y Beta visual móvil/escritorio.
+- Nota: PASS estático no equivale a prueba en vehículo.
