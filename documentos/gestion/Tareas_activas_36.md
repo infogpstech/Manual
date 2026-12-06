@@ -655,3 +655,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Mantener numeración y acordeones; comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PARTE-VII-RELAY-CHATTER-001 — diagnóstico de zumbido del relé
+- **Fase:** migración textual Parte VII → M7 §7.1.
+- **Fuente:** Parte VII, bloques de paridad 509–521.
+- **Brecha confirmada:** M7 describe terminales y configuraciones, pero no explica el zumbido/vibración causado por un ciclo repetitivo cuando la bobina depende de la alimentación que el propio relé conmuta.
+- **Requisitos derivados:** explicar el ciclo; detener la prueba ante vibración o calentamiento; revisar la conexión con el sistema apagado; condicionar cualquier corrección al diagrama y topología exactos; verificar conmutación estable y recuperación del funcionamiento.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-RELAY-CHATTER-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-RELAY-CHATTER-001.md`.
+- **Backup:** M7 blob `26dad755f40d03a6dba967e23123c6d09deea433`.
+- **Estado:** auditoría y plan completados; implementación pendiente.
