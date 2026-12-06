@@ -101,3 +101,11 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - Las imágenes originales que acompañan estos pasos siguen pendientes de incorporación binaria; no se han reemplazado por ilustraciones genéricas.
 
 - Ajuste fino del recorte RY02 en commit a2cd12dbb0779a6e2259970d4d791fcf08766284: se corrigió el porcentaje de desplazamiento considerando que el margen CSS porcentual se calcula respecto al contenedor. Vista previa estática del recorte basada en las dimensiones originales confirma que se conserva la tabla completa; la verificación en navegador sigue pendiente.
+
+
+## Migración textual adicional de motocicletas (2026-12-06)
+
+- M7 actualizado en commit 5d6251761d10c71cf7b7d1038e47cd1e28309932: se amplió el procedimiento de identificación de entrada/salida del Kill Switch, incluyendo recorrido hacia CDI/ECU, comprobación del calibre y ruta, y criterios para detener la prueba si puede apagar el motor.
+- Se amplió el contenido de señal de ahogador/CDI: se conserva la función de la señal negativa y el uso de relé de interfaz, con advertencias para no realizar pruebas exploratorias ni provocar apagados fuera de un entorno de taller controlado.
+- Se reforzó la recomendación de priorizar fusible/relé de ignición y se incluyeron consideraciones de acceso en motocicletas de alta cilindrada.
+- Se reutiliza el diagrama de relé negativo ya presente en assets como apoyo complementario; no reemplaza las figuras originales faltantes de CDI/ahogador ni las fotografías de acceso al mando y arnés.
