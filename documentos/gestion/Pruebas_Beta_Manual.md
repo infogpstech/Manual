@@ -625,3 +625,17 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que cada imagen conserve el contexto exacto de marca, modelo, año y variante, con pie explicativo.
 - [ ] Ejecutar revisión visual real de M7 en móvil y escritorio tras completar la migración.
 - [ ] Validación técnica/OEM y prueba práctica supervisada: pendientes; no marcar como aprobadas por la revisión estática.
+
+
+## MAN-M7-IMG-SOURCE-001 — cobertura visual pendiente
+- [ ] Push Start: figuras fuente para identificación de señal y configuración positiva.
+- [ ] Bomba de combustible: leyenda de fusilera, fusible/relé, acceso posterior y conductor asociado.
+- [ ] Alimentación de bomba: figuras de estados y comportamiento de las variantes documentadas.
+- [ ] Ignición: identificación de relé/fusible, bobina y circuito IG1.
+- [ ] BCM: figuras fuente y contexto del caso.
+- [ ] Bloqueo de arranque: cable mecánico, circuito START y alimentación del switch.
+- [ ] Motocicletas: fusible de ignición, Kill Switch, conductores de entrada/salida y recorrido.
+- [ ] Señal de ahogador/CDI y relé de interfaz.
+- [ ] Bomba EFI de motocicleta y ejemplo de fusible.
+- [ ] Revisar cada imagen en móvil/escritorio, con texto alternativo y pie contextual.
+- [ ] Prueba Beta visual real y revisión técnica/OEM cuando aplique.
