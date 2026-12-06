@@ -127,3 +127,13 @@ Base protegida: `main` (NO MODIFICAR).
 - No se duplican ni reemplazan figuras; M3 §3.1.6 conserva las referencias actuales.
 - Smart Key continúa sujeto al procedimiento OEM; no se adopta la secuencia de pulsaciones de la presentación derivada.
 - **Pendiente:** revisión responsive real móvil/escritorio y validación práctica supervisada. No se afirma ejecución Beta.
+
+
+## MAN-CONTENT-PARITY-PART-III-INSPECTION-001 — inspección y comunicación (2026-12-05)
+- **Estado:** COBERTURA TEXTUAL COMPLETA; sin cambios productivos.
+- Fuente: Parte III DOCX, párrafos 1–49, §§9–12; artifact `15933803623`.
+- Destino: M3 §3.1.7–3.1.10. Se confirmó paridad de inspección interior (paneles, parabrisas/polarizado, tapizados/asientos, herramientas y repuesto), exterior (carrocería, faros, retrovisores, insignias y neumáticos), comunicación al cliente, teléfono, firma y condición previa al inicio de instalación.
+- M3 incluye además elementos de inspección exterior complementarios, sin omitir contenido de la fuente.
+- Auditoría/plan: `Auditoria_MAN-CONTENT-PARITY-PART-III-INSPECTION-001.md` / `Plan_MAN-CONTENT-PARITY-PART-III-INSPECTION-001.md`.
+- No se modifica HTML/CSS/assets. Beta visual y práctica siguen sujetas a validación independiente.
+- **Siguiente:** Parte III, sección VI — consideraciones pre-instalación: voltaje, baterías, relé y precauciones de cableado.
