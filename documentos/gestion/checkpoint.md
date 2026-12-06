@@ -910,3 +910,11 @@
 - Se identificaron dos llamadas `git pull --rebase` en pasos de integración distintos. Ambas se retiraron para que los archivos temporales de `extraccion/` no bloqueen la publicación.
 - Se mantiene push directo fast-forward, sin force; un cambio concurrente no fast-forward será rechazado.
 - Próximo: repetir workflow y verificar commit remoto con M7 y los dos PNG.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
