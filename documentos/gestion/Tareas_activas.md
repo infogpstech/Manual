@@ -1670,3 +1670,14 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+## MAN-PDF-MEDIA-M4-M7-001 — inspección del artefacto (2026-12-06)
+- [x] Confirmar artefacto selectivo PDF (run `47678069602`, SUCCESS) con 14 medios de pp.41–42, 67–68 y 72–73.
+- [x] Confirmar correspondencia M4 para puntos de conexión p.41 y ruta de cableado p.42.
+- [x] Confirmar figuras equivalentes en M7 para advertencia, Ford Territory 2025, Yamaha WR155 e Italika DM150.
+- [x] Recuperar QR Yamaha desde render de página completa; decodificación coincide con enlace publicado en M7.
+- [ ] Resolver si p.73 img003 es figura exclusiva (diagrama con leyenda «No es necesario cortar ningún cable») y migrarla si no existe equivalente exacto.
+- [ ] Contrastar los cuatro recursos oscuros contra los renders completos de página para confirmar si son transparentes/decorativos o si la extracción individual los dañó.
+- [ ] En etapa auditor/editor, comparar orden PDF F29→RY02 contra Word/M7 RY02→F29; no reordenar durante migración.
+- [ ] Verificar QR y figuras M4/M7 en móvil/escritorio tras el cierre de migración.

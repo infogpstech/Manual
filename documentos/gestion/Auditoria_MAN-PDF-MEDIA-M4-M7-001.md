@@ -58,3 +58,31 @@ Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 
 ## Caption PDF Ford Territory 2025 — 2026-12-06
 - Se preservó el rótulo de la página PDF que identifica la información como obtenida del manual de usuario del Ford Territory 2025; se añadió a la figura F29 ya integrada.
 - El orden visual de las figuras difiere entre PDF y Word: el PDF presenta F29 antes de RY02; M7 conserva el orden Word (RY02 antes de F29). Registrar para comparación visual/editorial, sin reordenar en esta etapa.
+
+
+## Resultado de inspección visual individual — 2026-12-06
+
+Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `47678069602`, SUCCESS), con estas decisiones:
+
+| Recurso PDF | Resultado de cotejo | Destino/decisión |
+|---|---|---|
+| p.41 img001 (124×121) | Recurso oscuro sin información visual recuperable en la extracción | No insertar por ahora; revisar render de página completa si el auditor detecta discrepancia |
+| p.41 img002 | Símbolo de advertencia | Representado por `m7_advertencia_circuito.png`; no duplicar |
+| p.41 img003 | Fotografía con puntos de conexión del vehículo | Representada en M4 por `m4_puntos_conexion_arnes.jpg` |
+| p.42 img001 | Fotografía del recorrido del arnés en puerta/estribo | Representada en M4 por `m4_ruta_cableado_puerta_estribo.jpg` |
+| p.67 img001–img002 | Tablas Ford Territory 2025 / referencia RY02-F29 | Figuras equivalentes ya integradas en M7; PDF las ordena F29→RY02, Word/M7 RY02→F29. Mantener registrada la diferencia para la auditoría/editoría; no reordenar aún |
+| p.68 img001 | Fotografía de la fusilera física Ford Territory 2025 | Representada en M7 por `ford-territory-2025-fusilera-fisica.webp` |
+| p.68 img002 | Recurso oscuro sin información visual recuperable | No insertar; revisar render de página completa si se requiere |
+| p.68 img003 | Diagrama de relé con terminales 30/85/86/87/87a | Diagrama de la misma familia funcional ya representada en M7; verificar en auditoría visual si la composición/leyendas exactas coinciden. No tratar como pinout universal |
+| p.72 img002 | Recurso oscuro sin información visual recuperable | No insertar; el QR Yamaha se recuperó separadamente desde el render de página completa y se decodificó al destino ya enlazado en M7 |
+| p.72 img003 | Fotografía de localización del conductor en Yamaha WR155 | Representada en M7 por `m7_moto_kill_switch_arnes.png`; pie identifica WR155 y pide validar la versión atendida |
+| p.73 img001 | Recurso oscuro sin información visual recuperable | No insertar; revisar render completo si es necesario |
+| p.73 img002 | Fotografía del conector/circuito de Italika DM150 | Representada en M7 por `m7_moto_cdi_senal_apagado.jpg`; pie identifica DM150 y limita el ejemplo al caso ilustrado |
+| p.73 img003 | Diagrama de relé con leyendas adicionales, incluida «No es necesario cortar ningún cable» | Candidato a figura exclusiva. No se da por duplicado hasta comparar la composición exacta con los diagramas actuales de M7; queda pendiente de integración o justificación explícita en la etapa de migración |
+
+### Resultado
+- 10 de los 14 recursos tienen contenido técnico/visual identificable; 9 se encuentran representados por figuras actuales equivalentes. El recurso p.73 img003 permanece como posible figura exclusiva pendiente de cotejo exacto.
+- Los cuatro recursos oscuros no se eliminan de la fuente; solo se excluyen temporalmente de la publicación porque la extracción individual no aporta información visual legible. Las páginas completas quedan como evidencia para la etapa auditor/editor.
+- El QR Yamaha fue recuperado de la página renderizada, decodifica a `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6` y coincide con el enlace ya publicado en M7.
+- El workflow de extracción finalizó SUCCESS (run `47678069602`) y Pages build/deploy para HEAD `c3c32fa9f1fc16d295655427adaa11130fab5450` finalizó SUCCESS (run `47683786933`).
+- **Estado del lote: PARCIALMENTE COTEJADO; no cerrar hasta resolver p.73 img003 y hacer la comparación visual global de orden/figuras en fase auditor/editor.**

@@ -798,3 +798,13 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-002 — checkpoint (2026-12-06)
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD comprobado antes del commit documental: `c3c32fa9f1fc16d295655427adaa11130fab5450`. Base protegida `main` sin modificar.
+- Run extracción selectiva `47678069602` SUCCESS; artefacto `main-pdf-m4-m7-media` con 14 recursos revisado.
+- M4: imágenes de puntos de conexión p.41 y recorrido de cableado p.42 ya están integradas. M7: figuras de advertencia, Ford Territory, Yamaha WR155 e Italika DM150 ya tienen equivalentes; QR Yamaha decodificado y coincide con el enlace.
+- Pendientes de migración: cotejar p.73 img003 (diagrama de relé con leyenda «No es necesario cortar ningún cable») contra las figuras actuales e integrarlo si es exclusivo; revisar cuatro recursos oscuros en renders de página completa.
+- Diferencia registrada para auditoría/editoría: PDF ordena F29→RY02; Word/M7 RY02→F29. No reordenar aún.
+- Pages build/deploy run `47683786933` SUCCESS.
+- Siguiente: resolver el diagrama p.73 y los recursos oscuros; después continuar inspección de los 37 medios de los PDF históricos. No iniciar aún la auditoría visual/editorial global.

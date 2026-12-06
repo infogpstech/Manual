@@ -873,3 +873,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### M7 — Ford Territory 2025: procedencia y orden de figuras
 - [ ] Confirmar que el rótulo de procedencia del manual de usuario Ford Territory 2025 aparece junto a F29.
 - [ ] Comparar el orden de figuras con PDF y Word; no modificarlo sin cerrar el cotejo de ambas fuentes.
+
+
+### MAN-PDF-MEDIA-M4-M7-001 — inspección del artefacto selectivo
+- [x] Artefacto del run `47678069602` completado y 14 recursos inspeccionados.
+- [x] Figuras M4 p.41/p.42 representadas en el módulo.
+- [x] Figuras M7 de advertencia, Ford Territory, Yamaha WR155 e Italika DM150 cotejadas con recursos actuales.
+- [x] QR Yamaha decodificado y destino coincidente con el enlace M7.
+- [ ] Resolver p.73 img003: comparar la variante de relé con los diagramas existentes y migrar si es exclusiva.
+- [ ] Revisar los cuatro recursos oscuros en el render de página completa para descartar pérdida de visualización.
+- [ ] Revisar orden de figuras Ford y responsive M4/M7 en la fase auditor/editor.

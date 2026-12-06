@@ -50,3 +50,13 @@ La extracción selectiva y los renders de página completa completaron en run `4
 ## Caption PDF Ford Territory 2025 — 2026-12-06
 - Añadido el rótulo fuente del manual de usuario Ford Territory 2025 a la figura F29.
 - Se registra una diferencia de orden: PDF F29→RY02; Word/M7 RY02→F29. Se conserva el orden Word para revisión en la etapa auditor/editor.
+
+
+## Inspección de los 14 recursos — resultado (2026-12-06)
+- Artefacto `main-pdf-m4-m7-media` del run `47678069602` inspeccionado individualmente.
+- M4: puntos de conexión p.41 y ruta de cableado p.42 ya están representados por figuras actuales.
+- M7: símbolo de advertencia, tablas/relés Ford Territory, fusilera física, foto Yamaha WR155 y foto Italika DM150 están representados. QR Yamaha fue recuperado desde el render completo, decodificado y coincide con el enlace del módulo.
+- Diferencia de orden Ford: PDF F29→RY02; Word/M7 RY02→F29. Se conserva pendiente para auditoría/editoría, sin alterar el orden durante migración.
+- Cuatro recursos oscuros no aportan información visual recuperable al extraerlos individualmente; se conservan como pendientes de contraste contra render de página completa.
+- p.73 img003 contiene un diagrama de relé con leyendas adicionales (incluye «No es necesario cortar ningún cable»). Su equivalencia exacta con los diagramas M7 no está demostrada: cotejar e integrar si es exclusivo.
+- Estado: cotejo parcial; no cerrar este lote hasta resolver p.73 img003 y revisar los recursos oscuros en el render completo.
