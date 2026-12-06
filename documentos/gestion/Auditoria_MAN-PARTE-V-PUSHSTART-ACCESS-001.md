@@ -17,3 +17,13 @@ Añadir una oración en la introducción Push Start: el acceso puede requerir de
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- Se añadió una oración en la introducción Push Start de M7 para advertir que el acceso al conector puede requerir desmontar paneles interiores y remitir a las técnicas de desmontaje/protección de M5.
+- Diff: una oración; no se modificaron los ejemplos de señal única/doble/positiva ni las precauciones eléctricas.
+- Backup M7 blob `654329e9450fd770f1ecb6036f846a51c5d38475`: PASS; al revertir la oración nueva se recupera exactamente el archivo anterior.
+- Code Review focalizado: PASS; no se añadieron procedimientos eléctricos ni conexiones nuevas.
+- Inspección estática: PASS. Beta visual pendiente.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA.

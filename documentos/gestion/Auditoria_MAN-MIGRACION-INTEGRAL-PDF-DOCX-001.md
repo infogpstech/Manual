@@ -214,3 +214,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Fuente: Parte III, párrafo 294. M7 incorpora el método de marcar un único conductor, preferentemente pin 30, para distinguir las líneas switch/arranque en la configuración L200 GL 2025.
 - Backup M7: blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`; auditoría y plan específicos creados.
 - Diff y Code Review focalizado PASS; Beta visual pendiente.
+
+
+## Migración Parte V — acceso al conector Push Start (2026-12-06)
+- Fuente: Parte V, bloque 3. M7 advierte ahora que el acceso al conector puede requerir desmontar paneles y remite al procedimiento de M5.
+- Backup M7 blob: `654329e9450fd770f1ecb6036f846a51c5d38475`; auditoría y plan específicos creados.
+- Diff y Code Review focalizado PASS; Beta visual pendiente. Se excluyó la prueba genérica de aplicación de señal negativa de la fuente por riesgo y falta de especificidad OEM.

@@ -1522,3 +1522,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar identificación del conductor del relé en M7
 - M7 incorpora el marcado de un único conductor, preferentemente pin 30, después de retirar parcialmente el aislante para distinguir líneas switch/arranque en la configuración específica documentada.
 - Cambio limitado a una frase; sin cambios de diagramas, imágenes, estilos o scripts.
+
+
+## 2026-12-06 — acceso al conector Push Start en M7
+- Se añadió advertencia de que acceder al conector puede requerir desmontar paneles interiores y referencia a las técnicas de M5.
+- Cambio de una oración; sin cambios de imágenes, estilos, scripts ni configuraciones eléctricas.

@@ -1427,3 +1427,12 @@
 - Backup exacto M7: blob `654329e9450fd770f1ecb6036f846a51c5d38475`.
 - Criterio de seguridad: no migrar la prueba genérica de aplicar señal negativa del DOCX; M7 exige esquema OEM y método aprobado.
 - Próximo: añadir una sola oración y remitir a M5; validar diff y Code Review.
+
+
+## MAN-CP-MAN-PARTE-V-PUSHSTART-ACCESS-001 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `ca35aac322d6a2e73d3101bc83422ac5363b3fea`.
+- M7 advierte que el acceso al conector Push Start puede requerir desmontar paneles interiores y remite a las técnicas de desmontaje/protección de M5.
+- Backup M7: blob `654329e9450fd770f1ecb6036f846a51c5d38475`.
+- Diff de una oración; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
+- No se migró la prueba genérica de aplicar señal negativa del DOCX; se mantiene el requisito de diagrama OEM y método aprobado.
+- Siguiente: continuar el cotejo de Parte V y Parte VI; verificar los detalles de bomba/ignición que ya cuentan con cobertura equivalente o fueron restringidos por seguridad antes de añadir más contenido.

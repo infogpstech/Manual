@@ -585,3 +585,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PARTE-V-PUSHSTART-ACCESS-001.md`.
 - **Backup:** M7 blob `654329e9450fd770f1ecb6036f846a51c5d38475`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-V-PUSHSTART-ACCESS-001 — acceso al conector Push Start
+- [x] Advertir que el acceso puede requerir desmontar paneles interiores.
+- [x] Remitir a técnicas de desmontaje/protección de M5 sin duplicarlas.
+- [x] Mantener intactas las salvaguardas eléctricas de M7.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta visual pendiente.
+- **Estado:** migración textual completada.
