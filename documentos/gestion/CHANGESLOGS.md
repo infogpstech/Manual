@@ -1336,3 +1336,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — instrumentar integración contextual WDP en M7
 - Se crea `scripts/integrar_medios_wdp_m7.py` para integrar tres imágenes únicas de relés y comprobación eléctrica desde los DOCX, validando SHA-256 de los originales y convirtiendo con ImageMagick.
 - El workflow instala la dependencia, compila el script y ejecuta el paso al finalizar las integraciones M4/M7.
+
+
+## 2026-12-06 — corregir trigger YAML del integrador WDP
+- Se corrige una secuencia `\\n` literal que impedía interpretar el workflow; se añade el script WDP a la validación `py_compile`.

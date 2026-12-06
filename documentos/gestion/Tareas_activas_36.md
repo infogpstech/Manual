@@ -415,3 +415,10 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Añadir el integrador al workflow y a su prueba de compilación.
 - [ ] Confirmar ejecución del integrador y publicación de los tres PNG.
 - [ ] Verificar HTML5/Pages y revisión Beta de M7.
+
+
+## MAN-WDP-WORKFLOW-YAML-001 — corrección de trigger y compilación
+- [x] Diagnosticar fallo de parseo YAML: secuencia literal `\\n` en `paths`.
+- [x] Corregir el salto de línea real entre las rutas del workflow.
+- [x] Añadir el nuevo integrador WDP a `py_compile`.
+- [ ] Repetir workflow y confirmar integración de los tres medios.

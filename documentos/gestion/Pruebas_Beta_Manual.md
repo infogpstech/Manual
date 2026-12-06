@@ -1011,3 +1011,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar referencias y pies en M7, sin duplicados.
 - [ ] Verificar lectura en móvil/escritorio y Pages build.
 - [ ] Revisar técnicamente en fase editorial el uso de brillo del probador como referencia de voltaje.
+
+
+### MAN-WDP-WORKFLOW-YAML-001 — sintaxis y compilación
+- [x] Corregir trigger YAML con salto de línea real.
+- [x] Añadir el integrador WDP a py_compile.
+- [ ] Confirmar run SUCCESS y conversión de medios.

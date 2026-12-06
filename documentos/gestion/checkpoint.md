@@ -1009,3 +1009,10 @@
 - El workflow instala ImageMagick, compila el integrador y ejecuta el paso después de las integraciones M4/M7.
 - Commit de creación del integrador: `a1e4025430d90ef8d9d4ff61ff9e78d734f2731d`.
 - Próximo: confirmar ejecución, publicación de los tres PNG, QA HTML5/Pages y revisión Beta. La afirmación fuente sobre brillo/voltaje queda reservada para auditoría editorial.
+
+
+## MAN-CP-WDP-WORKFLOW-YAML-001 — corrección de sintaxis del workflow (2026-12-06)
+- Run `47696455107` falló antes de crear jobs porque el trigger `paths` contenía el texto literal `\\n` en lugar de un salto de línea YAML.
+- Se corrige el salto de línea y se incorpora `scripts/integrar_medios_wdp_m7.py` al comando `py_compile`.
+- La dependencia ImageMagick y el paso de integración WDP permanecen definidos.
+- Próximo: repetir workflow y validar compilación/conversión de los tres recursos.
