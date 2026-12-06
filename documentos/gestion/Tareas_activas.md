@@ -1893,3 +1893,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Code Review focalizado PASS.
 - [ ] Validación visual/Beta y comprobación técnica del método específico de unión.
 - **Estado:** migración textual completada; seguimientos visual y técnico permanecen abiertos.
+
+
+### MAN-M2-SPK-001 — soporte estructural del parlante
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafos 81–89. Destino: M2 §2.3.4.
+- Omisión confirmada: especificar bastidor o soporte metálico fijo que sostiene el tablero; el módulo ya prohíbe paneles móviles/desmontables y cubre propagación de sonido y acceso a mantenimiento.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-001/modulo2.html`; auditoría y plan específicos creados.
+- Próximo: añadir la precisión en un único párrafo, comparar diff y registrar Code Review/checkpoint en el mismo commit.

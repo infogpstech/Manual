@@ -1166,3 +1166,12 @@
 - Code Review focalizado: PASS.
 - No se ejecutaron pruebas de navegador, físicas ni Beta; quedan pendientes la revisión visual y la comprobación técnica del método específico de unión.
 - Siguiente brecha: continuar cotejo fuente→módulo de las partes pendientes, priorizando candidatos confirmados y no falsos positivos automáticos.
+
+
+## MAN-CP-M2-SPK-001 — auditoría del soporte del parlante (2026-12-06)
+- HEAD auditado: `aa113a9d3fccd86fac908297ea0243e706e18d2e`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo Parte VII, párrafos 81–89, con M2 §2.3.4: el módulo ya cubre protección, propagación de sonido, fijación firme y exclusión de paneles móviles/desmontables.
+- Omisión confirmada: la fuente especifica bastidor o tubo metálico fijo que sostiene el tablero; M2 no precisaba el material/estructura del soporte.
+- Backup exacto de M2 creado en `documentos/gestion/respaldo_MAN-M2-SPK-001/modulo2.html`, blob `a56008b09d2fad56e9d96b68a7bc11328bc30f7e`.
+- Auditoría: `Auditoria_MAN-M2-SPK-001.md`; plan: `Plan_MAN-M2-SPK-001.md`.
+- Siguiente: añadir una precisión acotada en el párrafo de ubicación, sin crear puntos de montaje universales ni alterar otros apartados.
