@@ -2020,3 +2020,10 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-M5-SCREW-001 — precaución sobre cinceles y herramientas de impacto
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte II, bloque 21. Destino: M5, precauciones del desarmador.
+- Brecha confirmada: la fuente prohíbe expresamente cinceles; M5 ya prohíbe palanca excesiva e impacto, pero no menciona cinceles.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M5-SCREW-001/modulo5.html`; auditoría y plan creados.

@@ -1302,3 +1302,10 @@
 - Diff: un párrafo añadido; Code Review focalizado PASS; sin cambios ajenos.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar cotejo de omisiones confirmadas de Parte II y fuentes restantes.
+
+
+## MAN-CP-M5-SCREW-001 — auditoría de herramientas de desmontaje (2026-12-06)
+- HEAD auditado: `64c8074dc42fe372d03be6c8cecd9d7ebfcc71fc`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Parte II, bloque 21, añade prohibición expresa de cinceles durante el desmontaje. M5 ya prohíbe palanca excesiva y herramienta de impacto, pero no menciona cinceles.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M5-SCREW-001/modulo5.html`, blob `9b522f3bcb5bf1181fbf1b60c7b7a5ded7a20b92`; auditoría y plan creados.
+- Próximo: ampliar una viñeta de precauciones y registrar diff/Code Review.
