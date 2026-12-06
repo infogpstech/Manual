@@ -875,3 +875,10 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-004B — checkpoint (2026-12-06)
+- Run `47685986095`: el integrador terminó y generó los PNG, pero el paso de Git falló al ejecutar `git pull --rebase` porque los dos assets nuevos no estaban incluidos en `git add`.
+- Respaldo del workflow antes de corrección: SHA blob `94a34b08d7d53ac0f53ef48fb49ee9f12d3e61c8`.
+- Corrección: validar que M7 referencia ambos recursos y que los archivos existen; agregar explícitamente `m7_interruptor_ignicion_conectores.png` y `m7_moto_rele_sin_corte.png` al staging.
+- Siguiente: repetir workflow; confirmar commit de módulo+assets y build Pages.

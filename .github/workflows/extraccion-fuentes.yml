@@ -392,9 +392,23 @@ jobs:
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: |
           python scripts/integrar_medios_pdf_m4_m7.py
+          python - <<'PY'
+          from pathlib import Path
+          html = Path("modulos/modulo7.html").read_text(encoding="utf-8")
+          expected = [
+              "m7_interruptor_ignicion_conectores.png",
+              "m7_moto_rele_sin_corte.png",
+          ]
+          for name in expected:
+              if name not in html:
+                  raise SystemExit(f"BLOCKING: M7 no referencia el recurso integrado: {name}")
+              if not (Path("assets/images") / name).is_file():
+                  raise SystemExit(f"BLOCKING: falta el asset generado: {name}")
+          print("PASS: ambos recursos PDF exclusivos existen y están referenciados en M7.")
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add modulos/modulo4.html modulos/modulo7.html assets/images/m4_puntos_conexion_arnes.jpg assets/images/m4_ruta_cableado_puerta_estribo.jpg assets/images/m7_yamaha_wr155_video_qr.png documentos/gestion/Plan_MAN-PDF-MEDIA-M4-M7-001.md documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md documentos/gestion/Tareas_activas_36.md documentos/gestion/Tareas_activas.md documentos/gestion/Pruebas_Beta_Manual.md documentos/gestion/CHANGESLOGS.md documentos/gestion/checkpoint.md documentos/gestion/Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md
+          git add modulos/modulo4.html modulos/modulo7.html assets/images/m4_puntos_conexion_arnes.jpg assets/images/m4_ruta_cableado_puerta_estribo.jpg assets/images/m7_yamaha_wr155_video_qr.png assets/images/m7_interruptor_ignicion_conectores.png assets/images/m7_moto_rele_sin_corte.png documentos/gestion/Plan_MAN-PDF-MEDIA-M4-M7-001.md documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md documentos/gestion/Tareas_activas_36.md documentos/gestion/Tareas_activas.md documentos/gestion/Pruebas_Beta_Manual.md documentos/gestion/CHANGESLOGS.md documentos/gestion/checkpoint.md documentos/gestion/Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md
           if git diff --cached --quiet; then
             echo "PDF M4/M7 media already integrated."
           else

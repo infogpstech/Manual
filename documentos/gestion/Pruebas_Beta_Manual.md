@@ -928,3 +928,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar las dos nuevas referencias de imagen en M7 sin duplicados.
 - [ ] Confirmar HTML5/Pages y ausencia de enlaces rotos.
 - [ ] Revisar ambas figuras y pies en móvil/escritorio.
+
+
+### MAN-PDF-MEDIA-M4-M7-004 — corrección de publicación
+- [x] Diagnosticar fallo: PNG generados no estaban incluidos en `git add`.
+- [ ] Repetir workflow y confirmar que M7 y los dos assets se publican en el mismo commit.
+- [ ] Confirmar Pages build/deploy SUCCESS.
