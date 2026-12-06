@@ -808,3 +808,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se recuperaron image25–image30 del DOCX original y se verificaron hashes/tamaños.
 - image25 se comparó con un WebP candidato reconstruido desde el PNG primario; siete testigos y precaución preservados. image26 y los grupos duplicados image27–30 coinciden con los recursos existentes.
 - No se duplican figuras ni se modifica HTML/CSS. La publicación del WebP corregido y Beta responsive siguen pendientes; no se declara reparación productiva.
+
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-III-INSPECTION-001
+- Cotejados los párrafos 1–49 de Parte III (§§9–12) contra M3 §3.1.7–3.1.10.
+- Se confirmó cobertura de inspección interior/exterior, registro en orden de trabajo, comunicación al cliente, teléfono, firma y condición de inicio.
+- Sin cambios HTML/CSS/assets; Beta responsive y práctica siguen pendientes.
