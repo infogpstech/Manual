@@ -1601,8 +1601,23 @@
 
 ## MAN-CP-MAN-PARTE-VII-PARKING-AREA-CLEANUP-001 — migración completada (2026-12-06)
 - M4 §4.4.5 incorpora la revisión del área donde estuvo estacionado el vehículo y la retirada de recortes/restos de cable.
-- Commit de implementación: pendiente de publicación en este registro.
+- Commit de implementación: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
 - Backup exacto M4: blob `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`; diff: una línea agregada, ninguna eliminada.
 - Code Review focalizado PASS; no se modificaron procedimientos eléctricos ni la limpieza interior.
 - Beta visual/operativa pendiente; no se declara validación de navegador ni prueba de campo.
 - Siguiente: continuar con la siguiente omisión confirmada de Parte VII/PDF consolidado y mantener aplazada la auditoría visual global.
+
+
+## MAN-CP-MAN-PARTE-VII-GPS-STARTUP-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`; rama `redesign/manual-ux-2026-11-30`.
+- `main` protegida verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se modifica.
+- Fuente: Parte VII, párrafos 264–279. Destino: M4 §4.4.2.
+- Cobertura parcial: el módulo ya exige verificar indicadores por modelo y no usar secuencias universales, pero falta expresar que se debe esperar el inicio y la comunicación antes de continuar con las pruebas.
+- Auditoría: `Auditoria_MAN-PARTE-VII-GPS-STARTUP-001.md`; plan: `Plan_MAN-PARTE-VII-GPS-STARTUP-001.md`.
+- Backup exacto M4: blob `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`.
+- Límite: no generalizar los estados LED ni la instrucción de no encender el vehículo; no recomendar desconectar la batería.
+- Próximo: añadir el párrafo de puesta en marcha en M4 §4.4.2, revisar el diff y realizar Code Review focalizado.
+
+## Trazabilidad de MAN-PARTE-VII-PARKING-AREA-CLEANUP-001
+- Commit de implementación confirmado: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
+- Auditoría, plan y registro de tareas vinculados a ese commit; Beta visual/operativa continúa pendiente.

@@ -48,6 +48,8 @@ Conservar los puntos existentes sobre limpieza interior, herramientas, tornillos
 - El contenido anterior coincide exactamente con el backup `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`; el diff se verificó contra ese blob.
 - Code Review focalizado: **PASS**. Ubicación correcta dentro de «Limpieza al finalizar el trabajo»; no duplica la lista de residuos interiores ni introduce procedimientos eléctricos.
 - Pendiente: validación Beta visual/móvil y confirmación operativa en campo.
-- Commit de implementación: se registra al publicar este cierre.
+- Commit de implementación: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
 
 **Estado:** migración textual implementada; Beta pendiente.
+
+- Commit de implementación confirmado: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.

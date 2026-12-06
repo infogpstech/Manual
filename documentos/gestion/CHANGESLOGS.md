@@ -1572,3 +1572,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M4 §4.4.5 ahora incluye la revisión del área donde estuvo estacionado el vehículo y el retiro de recortes/restos de cable.
 - Cambio aditivo de una línea, sin eliminaciones; backup exacto y Code Review focalizado PASS.
 - Beta visual/operativa pendiente.
+
+
+## 2026-12-06 — trazabilidad y apertura MAN-PARTE-VII-GPS-STARTUP-001
+- Se registra el commit `03a4fd57398948f9e80a6e35375fdfddea5ebb83` de limpieza del área de estacionamiento en M4.
+- Se abre la migración de la secuencia de puesta en marcha del GPS desde Parte VII, párrafos 264–279, hacia M4 §4.4.2. Auditoría y plan creados; implementación pendiente.

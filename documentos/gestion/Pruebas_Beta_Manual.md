@@ -1093,3 +1093,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que M4 §4.4.5 indica revisar el área donde estuvo estacionado el vehículo y retirar restos de cable de la instalación.
 - [ ] Comprobar que el punto no duplica la lista de residuos dentro del vehículo ni altera el resto del apartado.
 - [ ] Revisar legibilidad en móvil y escritorio durante la Beta del módulo M4.
+
+
+### MAN-PARTE-VII-GPS-STARTUP-001 — puesta en marcha del dispositivo
+- [ ] Confirmar que M4 indique asegurar el conector y esperar el inicio/comunicación antes de continuar con las pruebas.
+- [ ] Verificar que los indicadores LED se remitan a la documentación del modelo y servicio, sin secuencia universal.
+- [ ] Confirmar que no se recomiende desconectar la batería.
+- [ ] Revisar legibilidad en móvil y escritorio.

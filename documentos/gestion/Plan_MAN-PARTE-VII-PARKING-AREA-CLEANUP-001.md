@@ -33,3 +33,7 @@ Migrar el requisito explícito de retirar restos de cable del área donde estuvo
 - Implementación completada en M4 §4.4.5 con un único punto de revisión del área de estacionamiento.
 - Diff contra el backup exacto: una adición y ninguna eliminación; Code Review focalizado PASS.
 - Beta visual/operativa pendiente.
+
+- Commit de implementación: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
+
+- Commit de implementación: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.

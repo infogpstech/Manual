@@ -74,3 +74,17 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Code Review focalizado PASS.
 - [ ] Validación Beta visual/operativa pendiente.
 - **Estado:** migración textual implementada.
+
+- **Commit de implementación:** `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
+
+
+## MAN-PARTE-VII-GPS-STARTUP-001 — secuencia de puesta en marcha del GPS
+- **Fase:** migración textual Parte VII → M4 §4.4.2.
+- **Fuente:** Parte VII, párrafos 264–279.
+- **Brecha:** M4 verifica los indicadores según el modelo, pero no expresa el orden de esperar el inicio y la comunicación antes de continuar con las pruebas.
+- **Migración prevista:** confirmar el conector, esperar la inicialización/comunicación y remitir estados anormales a M8/Monitoreo.
+- **Límite técnico:** no copiar secuencias LED como universales ni recomendar desconectar la batería; condicionar la conexión con vehículo apagado al procedimiento del modelo.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-GPS-STARTUP-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-GPS-STARTUP-001.md`.
+- **Backup M4:** blob `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`.
+- **Estado:** auditoría y plan completados; implementación pendiente.
