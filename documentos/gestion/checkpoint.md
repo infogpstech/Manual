@@ -1,5 +1,17 @@
 # Checkpoint de continuidad — Manual
 
+## MAN-CP-MAN-CONTINUITY-2026-12-05 — V6–V8 y Parte III §§9–12 (2026-12-05)
+- HEAD de inicio de esta continuación: `bffff98edb84e319dcda8b659b9eb259513facd2`; rama `redesign/manual-ux-2026-11-30`; `main` continúa protegida.
+- **MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001:** cotejo visual primario image25–image30 completado. image25 original recuperado del artifact `15933803623` (148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3d76a0aa5ad5bb30ba39c7db5e65540183e3444609`). Candidato WebP generado (33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`), siete testigos/precaución preservados y decodificación/RIFF PASS. image26 corresponde a bloque ya publicado; image27=image29 e image28=image30 duplicados exactos y corresponden a grupos existentes. No se duplican figuras ni se cambia HTML/CSS.
+- La publicación del WebP sigue pendiente: el asset remoto continúa siendo el blob truncado `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`. La extracción ZIP ahora está disponible localmente; el conector permite crear blobs Git, pero el paso de transferencia del binario al contenido de la acción aún no se ha completado. No declarar reparación productiva.
+- Registros V6–V8 actualizados: auditoría commit `0581f2375b61554d42250365e4f87ddbd07d2413`; plan `42e31cb501c16a45c14cc3fb20cedebfab70a165`; Beta `10e1c4e6c246c7e22180d7b23185d262d8a70e8d`; matriz `5339ecd6816588fd1ae28d009c815a8684d57700`; changelog `2e4e65af634df31d3ecc42916d0053cc1f5f40c1`.
+- **MAN-CONTENT-PARITY-PART-III-INSPECTION-001:** cotejo de Parte III, párrafos 1–49 (§§9–12), con M3 §3.1.7–3.1.10 completado. Inspección interior/exterior, herramientas/repuesto, registro, comunicación, teléfono, firma y condición previa al inicio están cubiertos. No se requiere cambio productivo.
+- Auditoría Parte III commit `ef1d1ee8d173d908b7e1ae369015b258c642ab3a`; plan `505e1edb3d21e360a997d24c07fe40fdcfb7313e`; tareas `fd22ce34981775630897266faa20610c2feeaba1`; Beta `77b6068877563f843a2308e55731456b8e800308`; matriz `fac6715f32ba8de838823d1644785b1a62616ea0`; changelog `7e6cc326f8df54877fdb5ddeff38716ab93596ee`.
+- Beta real móvil/escritorio y prueba práctica siguen pendientes; no se marcan PASS.
+- **Siguiente tarea:** cotejar Parte III sección VI (consideraciones pre-instalación) con M3/M2/M5: voltaje operativo 12/24 V, configuración de baterías, selección de relé, métodos de verificación y advertencias de cableado/coaxial/fibra óptica. Revisar cada instrucción eléctrica contra fuente y normas de seguridad; no generalizar pinouts ni recomendar desconexión de batería.
+- Checkpoint actualizado desde HEAD `7e6cc326f8df54877fdb5ddeff38716ab93596ee`.
+
+
 ## MAN-CP-MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — cotejo visual primario completado (2026-12-05)
 - HEAD de inicio: `77c533603a64655c639e9e5ad94ceb868e0811c3`; HEAD documental previo: `ee3480127147a21639bf671bb58b48e8c9c02e0c`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
 - Fuente primaria image18–image24 recuperada del artifact `15933803623`; tamaños y SHA-256 coinciden con el inventario de auditoría. WMF/EMF convertidos únicamente en copias de inspección.
