@@ -1251,3 +1251,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-06 — retirar rebase en pasos de integración
+- Se eliminaron ambas llamadas `git pull --rebase` de los pasos automáticos de integración; se mantiene push directo fast-forward bajo concurrencia serializada.

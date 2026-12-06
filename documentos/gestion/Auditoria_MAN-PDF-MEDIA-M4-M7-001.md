@@ -115,3 +115,7 @@ Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `476
 ## Incidencia de rebase — run 47686519302
 - Staging corregido: ambos PNG y M7 quedaron incluidos en el commit local generado por el integrador.
 - El rebase falló porque `extraccion/` mantiene artefactos no rastreados; se retira el pull/rebase y se conserva push directo fast-forward con control de concurrencia.
+
+
+## Corrección final del flujo Git
+- Se retiraron ambas llamadas a `git pull --rebase` de los pasos automáticos de integración; los artefactos temporales de extracción no deben intervenir en la actualización de la rama.

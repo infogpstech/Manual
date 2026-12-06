@@ -386,7 +386,7 @@ jobs:
             echo "M7 media already integrated."
           else
             git commit -m "docs(manual): integrate original fuel and ignition figures in M7"
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            # Push directo fast-forward: los artefactos temporales de extraccion/ impiden rebase.
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Integrate PDF-only harness and motorcycle media into M4/M7
@@ -414,7 +414,7 @@ jobs:
             echo "PDF M4/M7 media already integrated."
           else
             git commit -m "docs(manual): integrate PDF-only harness and Yamaha media"
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            # Push directo fast-forward: los artefactos temporales de extraccion/ impiden rebase.
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - uses: actions/upload-artifact@v4

@@ -940,3 +940,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar staging correcto: commit local incluyó ambos PNG y cambios HTML.
 - [ ] Repetir workflow con push directo fast-forward, sin pull/rebase sobre artefactos no rastreados.
 - [ ] Confirmar commit remoto y Pages deploy.
+
+
+### MAN-PDF-MEDIA-M4-M7-004 — validación de push
+- [x] Identificar y retirar las dos llamadas a `git pull --rebase` que impedían publicar commits de integración.
+- [ ] Repetir extracción/integración y confirmar push remoto fast-forward.

@@ -904,3 +904,9 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-004D — checkpoint (2026-12-06)
+- Se identificaron dos llamadas `git pull --rebase` en pasos de integración distintos. Ambas se retiraron para que los archivos temporales de `extraccion/` no bloqueen la publicación.
+- Se mantiene push directo fast-forward, sin force; un cambio concurrente no fast-forward será rechazado.
+- Próximo: repetir workflow y verificar commit remoto con M7 y los dos PNG.
