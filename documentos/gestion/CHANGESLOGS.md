@@ -878,3 +878,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se amplió `documentos/gestion/Normas_repositorio.md` con criterios obligatorios para conservar dimensiones de referencia, proporciones, orientación, alineación, orden y ubicación contextual de las imágenes originales.
 - Se prohíbe agrupar figuras independientes en galerías/carruseles/filas horizontales cuando la fuente las presenta separadas; se exige presentación responsive sin desplazamiento horizontal ni recortes arbitrarios.
 - Se registra la tarea MAN-M7-IMG-LAYOUT-002 para auditar y corregir la disposición visual de las imágenes ya migradas. La incorporación de la norma no implica que la revisión visual esté completada.
+
+
+## 2026-12-06 — continuidad de migración M7: L200 y bomba de combustible
+- `modulos/modulo7.html`: se restableció el orden de las dos figuras del caso Mitsubishi L200 GL 2025 para que coincida con la secuencia original (diagrama y luego fotografía). Commit 9017762629b967b446b6b2fbd0515fbd2fe8e857.
+- `modulos/modulo7.html`: se ajustó el intervalo orientativo de apagado por corte de bomba de 30 segundos–4 minutos a 30 segundos–3 minutos, conforme al rango documentado. Commit 4860b9bd4ff00c0a2879ed1758abaaabb4299eaa.
+- Cambios puntuales; no se eliminaron textos ni recursos gráficos. Inspección visual responsive y migración de las figuras restantes siguen pendientes.
