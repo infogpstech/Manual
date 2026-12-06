@@ -53,3 +53,15 @@ Base protegida: `main` (NO MODIFICAR).
 - **Decisiones:** no duplicar texto; no generalizar pinout de arnés; no usar ±0,60 mA como umbral universal; no recomendar desconexión de batería en el vehículo como prueba general.
 - **Auditoría:** adenda en `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
 - **Estado:** triage textual de estos grupos completado; cotejo gráfico y revisión por modelo pendientes.
+
+
+
+## MAN-PARTE-VII-PARKING-AREA-CLEANUP-001 — limpieza del área de estacionamiento
+- **Fase:** migración textual Parte VII → M4 §4.4.5.
+- **Fuente:** Parte VII, párrafos 536–539; el párrafo 539 exige retirar restos de cable del área donde estuvo estacionado el vehículo.
+- **Brecha:** M4 ya cubre residuos dentro del vehículo y limpieza de superficies, pero no identifica expresamente el área exterior de estacionamiento.
+- **Migración prevista:** añadir un único punto en la lista de limpieza final para revisar esa zona y retirar recortes/restos de cable de la instalación.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-PARKING-AREA-CLEANUP-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-PARKING-AREA-CLEANUP-001.md`.
+- **Backup M4:** blob `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

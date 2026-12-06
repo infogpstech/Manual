@@ -1586,3 +1586,14 @@
 - Se documentó que el criterio ±0,60 mA no debe usarse como umbral universal y que la prueba de batería aislada 24–48 h no se aplica automáticamente en el vehículo.
 - Auditoría actualizada: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; registro de tarea: `Tareas_activas_37.md`.
 - Siguiente: continuar el triage restante de Parte VII y luego cotejo gráfico de las fuentes; no iniciar rediseño visual global todavía.
+
+
+## MAN-CP-MAN-PARTE-VII-PARKING-AREA-CLEANUP-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `f2c1c3874c930ff040231f0fc58c83685516b2e5`; rama `redesign/manual-ux-2026-11-30`.
+- `main` protegida verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se modifica.
+- Fuente: Parte VII, párrafos 536–539. Destino: M4 §4.4.5.
+- Omisión confirmada: la limpieza de M4 contempla residuos dentro del vehículo, pero no exige expresamente revisar el área donde estuvo estacionado y retirar restos de cable.
+- Auditoría: `Auditoria_MAN-PARTE-VII-PARKING-AREA-CLEANUP-001.md`; plan: `Plan_MAN-PARTE-VII-PARKING-AREA-CLEANUP-001.md`.
+- Backup exacto de M4: blob `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`.
+- Alcance: añadir un único punto de limpieza exterior; no alterar procedimientos eléctricos ni duplicar la limpieza interior.
+- Próximo: implementar el punto en M4 §4.4.5, comparar contra el respaldo y realizar Code Review focalizado.

@@ -1086,3 +1086,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar axe-core sin salto de encabezado en M12.
 - [ ] Revisar visualmente las figuras dentro de listas en M7 para asegurar que no alteran el diseño.
 - [ ] Revisar resultados incomplete de iframes y contraste.
+
+
+
+### MAN-PARTE-VII-PARKING-AREA-CLEANUP-001 — limpieza del área de estacionamiento
+- [ ] Confirmar que M4 §4.4.5 indica revisar el área donde estuvo estacionado el vehículo y retirar restos de cable de la instalación.
+- [ ] Comprobar que el punto no duplica la lista de residuos dentro del vehículo ni altera el resto del apartado.
+- [ ] Revisar legibilidad en móvil y escritorio durante la Beta del módulo M4.

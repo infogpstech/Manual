@@ -1561,3 +1561,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadió en §8.4.4 una prueba temporal y opcional para evaluar el comportamiento del GPS durante el estacionamiento.
 - Se condicionó al modelo/firmware y autorización, con coordinación de Monitoreo, advertencia de funciones que pueden dejar de operar y restauración/verificación al finalizar.
 - Archivo: `modulos/modulo8.html`; comparación contra respaldo PASS; sin cambios de cableado, pines, imágenes, estilos o scripts.
+
+
+## 2026-12-06 — MAN-PARTE-VII-PARKING-AREA-CLEANUP-001
+- Se abre una migración acotada desde Parte VII, párrafos 536–539, para explicitar la limpieza del área donde estuvo estacionado el vehículo y retirar restos de cable.
+- Auditoría y plan creados; implementación pendiente en M4 §4.4.5. No se modifica ningún procedimiento eléctrico.
