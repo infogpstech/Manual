@@ -366,3 +366,4 @@
 - Retirados el procedimiento genérico de puentes/señal negativa, el caso Mitsubishi L200 2025 y las figuras operativas de cableado asociadas. Se conserva explicación general de terminales, criterios de validación y bloque independiente de motocicletas.
 - Revisión del diff: cambios localizados en el bloque de configuración básica y dos figuras del caso L200. Falta revisión de referencias/enlaces y estructura HTML final, actualización de Beta/changelog y cierre documental.
 - No se ejecutó prueba OEM, vehículo ni Beta física.
+- Ajuste posterior M7 commit `7151e761d6c3638423726c67a487f14c15828f8f`: el enlace de remisión desde §7.1 apunta ahora al ancla real de §7.5 (`m7-senales-push-start`).
