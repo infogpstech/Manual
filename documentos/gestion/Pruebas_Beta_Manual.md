@@ -606,3 +606,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisión visual móvil/escritorio en navegador desplegado.
 - [ ] Validación OEM para cualquier futuro procedimiento específico y prueba práctica solo bajo autorización técnica.
 - Nota: verificación estática de contenido/HTML; no se realizó conexión ni prueba eléctrica.
+
+
+### M7 — MAN-SRC-007A / bloqueo de arranque y medición IGN (2026-12-06)
+- [x] Confirmar que el bloqueo de arranque se describe como impedimento de un nuevo arranque, no como método para detener un vehículo en marcha.
+- [x] Confirmar que la medición IGN exige punto de prueba autorizado y método no invasivo, sin perforar aislamiento.
+- [ ] Validar valores ON/START y secuencia de medición contra el diagrama OEM de cada variante aplicable.
+- [ ] Revisión visual móvil/escritorio del módulo desplegado.
+- Nota: corrección y revisión estática del texto; no se realizó medición eléctrica ni prueba en vehículo.
