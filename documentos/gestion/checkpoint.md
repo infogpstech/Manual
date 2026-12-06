@@ -370,3 +370,5 @@
 - Registro de tareas actualizado en `Tareas_activas.md` (commit `b56a304afeb94a58ed69b7102f0bbbb210c0d3e4`): cierre parcial del conflicto de relés M7; restantes puntos MAN-SRC-007 siguen abiertos.
 - Beta manual actualizada (commit `1246c59b6a480df61b292df142bf8d3af0b14cd8`): comprobaciones estáticas del bloque de relés marcadas; revisión visual desplegada y validación OEM/vehículo permanecen pendientes.
 - Changelog actualizado con el alcance, respaldo, commits y límites de verificación (commit `84cd373eede5ec125cc858e439e3ebb64ea279c7`).
+
+- Auditoría LOTE31 cerrada para la corrección documental/estática (commit `fec00da7ba76ffe8a487ac0e204960ace24474b4`); se mantienen explícitamente pendientes la validación OEM y la Beta visual/vehículo.
