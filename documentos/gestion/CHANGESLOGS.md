@@ -1054,3 +1054,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — apertura cotejo de medios PDF M4/M7
 - Se añadió artefacto selectivo `main-pdf-m4-m7-media` para recursos PDF únicos de páginas 41–42, 67–68 y 72–73.
 - Objetivo: cotejar medios no duplicados en DOCX, conservar contexto Ford Territory 2025/Yamaha WR155 y completar M4/M7 sin universalizar diagramas o métodos de corte.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
