@@ -332,3 +332,14 @@
 - Respaldo M5 exacto previo al cambio: blob `19eb8df5ee828ddcea4113bdab1b4d9175c38b21`.
 - Cobertura confirmada: M5 incluye desmontaje seguro de paneles, clips/tornillos, fotografías de orientación, almacenamiento de piezas y reporte de daños; M4 incluye ensamble, empalmes, selección de cable, tendido, fijación y distribución del arnés. No migrar colores, calibres ni puntos de conexión como reglas universales.
 - Único cambio previsto: sustituir recomendación genérica de aerosol para clips rígidos por instrucción de no forzar y usar productos solo si fabricante confirma compatibilidad.
+
+## MAN-CP-MAN-CONTENT-PARITY-PART-III-INSTALL-001 — cierre (2026-12-05)
+- HEAD de inicio: `74ea7624fa5716ca33541c274ad3ed271b03233f`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Auditoría/plan: `1441176f68a6ba233eb8a79a2297cde566cb3480` / `fb3f9994269758c2458491af506dcd6fbd3d3c86`; cierre de auditoría/plan `ce9214da80e853f94b196af08374265a7ef520d5` / `dc51a23393b181a28d27b9e49c1ae56f5df69098`.
+- Respaldo M5: blob `19eb8df5ee828ddcea4113bdab1b4d9175c38b21`; M5 cambio commit `d7f076c334f9f18e201599455d3dc1ca027272b5`.
+- M5 sustituye el consejo genérico de aplicar aerosol o girar clips rígidos por no forzar, consultar el método OEM y usar solo productos con compatibilidad confirmada para plásticos, acabados y componentes cercanos. Diff de una línea; Code Review y HTMLParser PASS.
+- M5 cubre desmontaje, herramientas plásticas, clips/tornillos, fotografías de conectores, almacenamiento y reporte de daños. M4 cubre ensamble, empalmes, selección de cable por corriente/especificación, tendido, fijación y protección del arnés. No se generalizan colores, calibres ni puntos de conexión.
+- Registros: tareas `24b55274c56b662b3a403f12d1e30a26bda1dc8f`; Beta `54ad266fb6717f1dc9da8ca8e8026b39ff849f7b`; matriz `47b3aac89ce69e92b2b95c0df53170ee09515edb`; changelog `a86f8937cd3153425520a52dd67fa43a34584120`.
+- Beta práctica de desmontaje/reensamble y confirmación OEM de productos compatibles pendientes.
+- **Siguiente:** revisar la continuación de Parte III después del párrafo 234 (calibre, empalmes y cableado) y los apartados siguientes del DOCX; cotejar con M4, sin introducir instrucciones universales de color/pinout.
+- Checkpoint actualizado desde HEAD `a86f8937cd3153425520a52dd67fa43a34584120`.
