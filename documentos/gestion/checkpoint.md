@@ -1534,3 +1534,11 @@
 - Backup M7: blob `26dad755f40d03a6dba967e23123c6d09deea433`.
 - Alcance: añadir diagnóstico y criterios de verificación; no prescribir inversión universal de terminales ni cambiar topologías existentes.
 - Próximo: implementar el bloque, comparar con el respaldo y realizar Code Review focalizado.
+
+
+## MAN-CP-MAN-PARTE-VII-RELAY-CHATTER-001 — migración completada (2026-12-06)
+- HEAD de implementación: `63973e5c3e0af8fa024ff0a49a2a563cb90ac96a`; commit de auditoría/plan: `f1b542d79e947bbdd43dd8418ed71b902dc9b729` / `a2669fd7c7ca75557ab28915e44f149818a6477a`.
+- M7 §7.1 incorpora diagnóstico de zumbido/vibración del relé por ciclo repetitivo de alimentación de bobina, revisión condicionada al diagrama y verificación de funcionamiento estable.
+- Backup M7: blob `26dad755f40d03a6dba967e23123c6d09deea433`; comparación exacta PASS al retirar el bloque agregado.
+- Code Review focalizado PASS. Beta visual/práctica pendiente; no se declara validación de navegador ni prueba física.
+- Siguiente: continuar triage de los bloques restantes de Parte VII, priorizando los grupos de diagnóstico de fallas 471–521 y verificando cada instrucción frente a M7/M8 antes de migrar.
