@@ -1103,3 +1103,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se detectó que el primer recorte QR Yamaha tomó la fotografía en lugar del código; integrador corregido para recortar la región del QR desde el render completo de PDF p.72.
 - Se añadió al workflow la publicación selectiva de 37 medios PDF únicos de los dos PDF históricos.
 - QA base run 47680583399: navegación PASS; axe-core FAIL (4 violaciones); responsive FAIL (24 incidencias). Pendiente repetir tras la corrección.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
