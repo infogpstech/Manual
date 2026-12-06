@@ -246,3 +246,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Sensor de combustible cubierto por M2 mediante compatibilidad y remisión a documentación específica; no se crea un procedimiento genérico.
 - No se migran pruebas con lámpara incandescente como regla general ni cortes BCM sin validación OEM.
 - Sigue abierta la lectura de los 231 candidatos automáticos de Parte VII y la paridad gráfica.
+
+
+## Migración PDF consolidado — reinstalación de paneles (2026-12-06)
+- Fuente: bloque de paridad 548. M6 §6.2 incorpora checklist de reinstalación de paneles, fijaciones, alineación, arnés/conectores y daños visibles; limpieza remite a 6.4.
+- Backup M6 blob: `6c9104e99cd06d92386bca2686b8bd5415f2d28c`; auditoría y plan específicos creados.
+- Diff y Code Review focalizado PASS; Beta visual pendiente.

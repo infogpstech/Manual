@@ -14,3 +14,13 @@ Añadir un checklist de reinstalación en el mismo panel de procedimiento de des
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- Se añadió un checklist de reinstalación dentro del panel 6.2: fijaciones y tornillos en su posición, encaje sin fuerza excesiva, clips sin deformar, piezas alineadas, arnés/conectores sin presión, reconexión y revisión de daños visibles.
+- La limpieza remite a 6.4; no se duplicó el contenido de higiene ni se alteró la numeración de acordeones.
+- Backup M6 blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`: PASS; retirar el bloque añadido recupera exactamente el archivo previo.
+- Code Review focalizado: PASS; el contenido complementa el desmontaje con reinstalación y control de daños.
+- Inspección estática: PASS. Beta visual pendiente.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA.

@@ -646,3 +646,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PDF-PANEL-REASSEMBLY-001.md`.
 - **Backup:** M6 blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PDF-PANEL-REASSEMBLY-001 — reinstalación de paneles
+- [x] Añadir checklist de fijaciones, tornillos, alineación y encaje sin fuerza.
+- [x] Incluir control de presión sobre arnés/conectores y reconexión de periféricos.
+- [x] Incluir inspección de daños visibles y remisión de limpieza a 6.4.
+- [x] Mantener numeración y acordeones; comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta visual pendiente.
+- **Estado:** migración textual completada.

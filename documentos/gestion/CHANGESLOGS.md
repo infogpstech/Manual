@@ -1537,3 +1537,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — señal CDI AC/pulsante en M7
 - Se añadió advertencia de que algunas señales CDI–bobina de alta son AC pulsantes y varían con RPM; no deben tratarse como DC constante ni conectarse con interfaces genéricas sin validar compatibilidad.
 - Cambio de un párrafo; sin modificaciones de diagramas, estilos o scripts.
+
+
+## 2026-12-06 — checklist de reinstalación de paneles en M6
+- Se añadió una lista para reinstalar paneles y fijaciones, proteger el arnés, reconectar periféricos y revisar daños visibles.
+- La limpieza remite a 6.4; no se renumeraron acordeones.

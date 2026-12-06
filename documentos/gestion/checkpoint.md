@@ -1507,3 +1507,11 @@
 - Backup M6: blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
 - Alcance: añadir checklist compacto sin renumerar acordeones; limpieza remite a 6.4.
 - Próximo: implementar y revisar diff.
+
+
+## MAN-CP-MAN-PDF-PANEL-REASSEMBLY-001 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `9606762bc3ba06a217d9e3ebbfeb3260b635e102`.
+- M6 §6.2 incluye ahora checklist de reinstalación de paneles y componentes: fijaciones, tornillos, alineación, clips, arnés, conectores y daños visibles; limpieza remite a 6.4.
+- Backup M6: blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
+- Diff de un bloque compacto; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
+- Próximo: continuar cotejo del PDF consolidado con M3/M4/M7/M8/M9; priorizar brechas de checklist de entrega y pruebas con monitoreo que no estén ya cubiertas.
