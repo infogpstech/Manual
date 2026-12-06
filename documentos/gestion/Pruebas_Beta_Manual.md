@@ -1079,3 +1079,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que las referencias de pines de audio y buzzer mantienen advertencia de verificación por modelo/revisión.
 - [ ] Resolver técnicamente la discrepancia de empalme tipo «cola de rata».
 - [ ] Continuar triage de los candidatos restantes de Parte VII.
+
+
+### MAN-A11Y-M7-M12-001 — listas y encabezados
+- [ ] Confirmar axe-core sin violaciones de lista en M7.
+- [ ] Confirmar axe-core sin salto de encabezado en M12.
+- [ ] Revisar visualmente las figuras dentro de listas en M7 para asegurar que no alteran el diseño.
+- [ ] Revisar resultados incomplete de iframes y contraste.

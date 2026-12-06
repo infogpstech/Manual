@@ -1138,3 +1138,10 @@
 - QA visual 47699430166: navegación/teclado 229/230; el único fallo fue «PageDown permite avanzar al siguiente acordeón» en M4.
 - El test tenía un límite fijo de 8 pulsaciones, insuficiente tras ampliar el contenido del primer panel M4. Se ajusta para recorrer hasta 24 páginas, comprobar progreso de scroll y detenerse al final real del documento; no se altera la lógica de navegación del manual.
 - Próximo: ejecutar nuevamente QA visual y comprobar si el autoavance ocurre antes de alcanzar el final del panel.
+
+
+## MAN-CP-A11Y-M7-M12-001 — corrección de estructura semántica (2026-12-06)
+- Auditoría axe-core run 47699430166: M7 presentó tres listas con figuras como hijos directos de `ol/ul` (impacto serious); M12 presentó salto de jerarquía h1→h3 (impacto moderate).
+- M7: las figuras de apoyo se reubican dentro del elemento `li` al que ilustran, sin cambiar texto ni recursos.
+- M12: los encabezados de sección se normalizan a nivel h2 para no saltar el nivel desde el h1 del módulo.
+- La revisión PageDown se amplió para paneles largos; ejecución del QA actualizado pendiente.

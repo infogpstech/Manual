@@ -1455,3 +1455,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — robustecer prueba de teclado para paneles largos
 - La prueba PageDown deja de asumir que un panel M4 cabe en ocho páginas; recorre hasta 24 y verifica el avance del scroll sin modificar el comportamiento de la interfaz.
+
+
+## 2026-12-06 — correcciones de accesibilidad semántica M7/M12
+- Se reubican figuras dentro de sus elementos de lista en M7 para cumplir estructura HTML válida.
+- Se corrige la jerarquía de encabezados de M12, evitando saltos de h1 a h3.

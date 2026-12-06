@@ -511,3 +511,10 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Identificar único fallo 229/230: PageDown no alcanzó el segundo acordeón en ocho pulsaciones.
 - [x] Ajustar prueba para paneles largos, hasta 24 pulsaciones, con verificación de progreso y límite de documento.
 - [ ] Repetir QA visual y confirmar el autoavance real.
+
+
+## MAN-A11Y-M7-M12-001 — semántica de listas y encabezados
+- [x] Corregir ocho figuras que eran hijas directas de listas en M7, ubicándolas dentro del `li` correspondiente.
+- [x] Corregir los nueve encabezados de sección M12 para mantener jerarquía semántica desde h1.
+- [ ] Repetir axe-core y confirmar que desaparecen las violaciones `list` y `heading-order`.
+- [ ] Revisar los resultados incompletos de iframes y contraste.
