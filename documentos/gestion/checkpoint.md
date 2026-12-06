@@ -460,3 +460,14 @@
 - Pendientes prioritarios: integrar binario de fotografía física Ford; migrar figuras de Push Start, bomba, alimentación temporizada, ignición, BCM, START, motocicletas, Kill Switch y CDI/ahogador. Las referencias existentes no sustituyen las figuras originales faltantes.
 - M7 no debe contener referencias editoriales a Word/PDF, nombres de archivos, números de párrafo ni IDs internos. Mantener trazabilidad solo en gestión.
 - No se declara prueba visual en navegador, validación OEM ni prueba física.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — continuidad textual BCM/START (2026-12-06)
+
+- M7 commit 0920620fbb737309e5b3d7472d7eaeed2d85d398: se completó la explicación de señales gestionadas por BCM y se restituyeron las dos configuraciones de relé para bloqueo de arranque descritas en el contenido didáctico (START con 85/86 independientes y positivo de switch con puente 30–85 y 87a), siempre condicionadas al diagrama exacto del vehículo y del relé.
+- Auditoría actualizada c22024b1eb7051f03e1d9307aea95dc783b03203.
+- Plan actualizado 1c4512b5527d004f71aaa9b281ba4e3e455bcabd.
+- Tareas actualizadas cad0de90b825111c512e505fb710098170fb21ed.
+- Beta actualizada a6773b6ed6c0b3d6f7fbc5bb09af517d20ddbc52.
+- Changelog actualizado d9e1323d96549cbd0c81fff0a76f8e30506e83cd.
+- Pendiente: incorporar imágenes originales de BCM y bloqueo de arranque; la migración textual no cierra la tarea.
