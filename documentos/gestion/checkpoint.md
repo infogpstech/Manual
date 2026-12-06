@@ -1044,3 +1044,11 @@
 - Run `47697038182` SUCCESS a nivel workflow, pero el integrador volvió a informar referencias/assets ausentes y terminó sin cambios staged; el HEAD remoto sigue sin las tres figuras.
 - Se añade staging forzado de los PNG y registro de referencias, tamaños, estado Git y diff staged. Si faltan medios pero no hay diff, el integrador fallará en lugar de declarar éxito.
 - Próximo: repetir y revisar el diagnóstico exacto del job antes de marcar integración.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
