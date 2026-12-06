@@ -398,3 +398,11 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Mantener push fast-forward; ante rechazo, fallar de forma segura sin resolver conflictos automáticamente.
 - [ ] Repetir extracción y confirmar éxito de integración M12 y publicación de artefactos.
 - **Estado:** corrección aplicada; prueba de repetición pendiente.
+
+
+## MAN-DASHCAM-PUSH-003 — reintento de integración sin cambios concurrentes
+- [x] Confirmar que el run 47695486153 falló únicamente porque el HEAD local quedó detrás del remoto.
+- [x] Confirmar que el push fast-forward rechazado no sobrescribió la rama.
+- [x] Incorporar previamente la entrada de changelog que el integrador esperaba añadir.
+- [ ] Repetir el workflow desde el HEAD actualizado y verificar que M12 no requiera un commit adicional.
+- [ ] Confirmar extracción y publicación del informe OOXML con contexto.

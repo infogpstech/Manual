@@ -985,3 +985,10 @@
 - Corrección: retirar el pull/rebase interno y usar push fast-forward directo; si la rama avanzó, el paso falla de forma segura y se repite desde el HEAD remoto actual.
 - Commit de corrección: `b80e17c682876c1ad0df9546aa68e0c43b7ea81f`.
 - Siguiente: repetir el workflow y verificar el artefacto OOXML con contexto de párrafo. El commit local fallido no debe confundirse con una publicación remota.
+
+
+## MAN-CP-DASHCAM-PUSH-003 — reintento desde HEAD actualizado (2026-12-06)
+- Run `47695486153`: la extracción llegó a la integración M12; el nuevo push fast-forward fue rechazado porque el job había iniciado desde el commit `b80e17c` y la rama avanzó con commits documentales concurrentes.
+- La corrección de no usar rebase funcionó como barrera de seguridad: no sobrescribió ni mezcló los cambios remotos. No hubo publicación de commit M12 desde ese job.
+- Se prepara un nuevo run desde el HEAD actual. La entrada de changelog que el integrador añade si falta queda incorporada previamente para evitar un commit documental redundante.
+- Próximo: confirmar que M12 no genera diff y que el workflow alcanza los pasos de publicación del artefacto OOXML ampliado.
