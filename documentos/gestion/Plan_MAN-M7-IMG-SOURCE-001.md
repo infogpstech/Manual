@@ -67,3 +67,9 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [ ] Migrar las imágenes originales que acompañan esos procedimientos. Las imágenes existentes de botón y relé son referencias complementarias, no sustituyen todas las figuras originales.
 - [ ] Mantener image5/image6 con marcas de agua dentro del inventario de migración; no excluirlas por esa condición. Revisar atribución/licencia y publicarlas sin alterar si corresponde.
 - [ ] Incorporar la fotografía física Ford Territory y las figuras restantes de bomba, ignición, BCM, START y motocicletas.
+
+
+## Migración textual BCM y bloqueo de arranque
+- [x] Diferenciar señal de ignición controlada por BCM de la alimentación positiva del módulo.
+- [x] Restituir configuraciones descritas para START y alimentación positiva del switch, con advertencias de aplicación exclusiva al diagrama exacto.
+- [ ] Migrar las figuras originales asociadas a BCM y bloqueo de arranque; no sustituirlas por esquemas genéricos.
