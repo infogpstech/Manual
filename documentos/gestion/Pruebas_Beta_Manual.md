@@ -693,3 +693,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que imágenes originalmente separadas no estén agrupadas en galería/carrusel/fila horizontal.
 - [ ] En móvil, comprobar que las imágenes se adapten proporcionalmente, permanezcan completas y no generen scroll horizontal.
 - [ ] Revisar escritorio y móvil; registrar las diferencias y no marcar el bloque como aprobado sin inspección visual.
+
+
+### M7 — continuidad de ejemplos BCM e ignición (2026-12-06)
+- [x] Confirmar que M7 incorpora Toyota Tacoma y Buick Envision como ejemplos de casos BCM, y Ford Territory híbrido como ejemplo de terminal negativo de bobina del relé de ignición.
+- [x] Confirmar que los ejemplos se presentan como casos particulares y no como asignaciones universales.
+- [ ] Cotejar e integrar las figuras originales asociadas a BCM/ignición.
+- [ ] Verificar dimensiones, proporciones, alineación, orden y ubicación contextual de cada figura en móvil y escritorio.
+- Nota: revisión documental/estática; no equivale a validación OEM ni prueba eléctrica.

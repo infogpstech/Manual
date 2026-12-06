@@ -516,3 +516,13 @@
 ## MAN-CP-M7-BCM-EXAMPLES — continuidad de migración (2026-12-06)
 - M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f: se recuperaron los ejemplos nominales Toyota Tacoma y Buick Envision (BCM), y Ford Territory híbrido (terminal negativo de bobina del relé de ignición), condicionados a identificación de variante y diagrama exacto.
 - Pendiente: incorporar las dos figuras originales de BCM y las demás figuras fuente que faltan. No se han creado referencias a archivos binarios inexistentes.
+
+
+## MAN-CP-M7-BCM-EXAMPLES — checkpoint documental de continuidad (2026-12-06)
+- HEAD verificado antes del registro: `d62d3e91ff8555b6a5ef2f4403fd60b0619022b6`; rama `redesign/manual-ux-2026-11-30`; la rama protegida `main` no se modifica.
+- M7 commit productivo `1deb23a7c035fe126ab6c733a18c847c4c85ec2f`: se recuperaron los ejemplos nominales Toyota Tacoma y Buick Envision (BCM), y Ford Territory híbrido (terminal negativo de bobina del relé de ignición), condicionados a identificación de variante y diagrama exacto.
+- Se actualizan tareas, Beta, changelog y plan para mantener trazabilidad del avance.
+- Tarea principal abierta: `MAN-M7-IMG-SOURCE-001`; continuar con recuperación e integración de figuras originales pendientes.
+- Tarea visual transversal abierta: `MAN-M7-IMG-LAYOUT-002`; comparar cada imagen con su disposición fuente, conservar dimensiones relativas, proporciones, orientación, alineación, orden y ubicación contextual; no agrupar figuras independientes ni producir scroll horizontal.
+- Pendientes: binario de fotografía física Ford Territory; figuras fuente de bomba/ignición/Push Start/BCM/START/motocicletas/CDI; revisión visual móvil/escritorio. No se declara prueba OEM, física ni Beta real.
+- Próximo paso: localizar y recuperar el siguiente conjunto pequeño de figuras fuente, cotejar sus recursos existentes por contenido/hash y migrarlas individualmente al apartado correcto de M7.

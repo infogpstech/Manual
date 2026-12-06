@@ -83,3 +83,10 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [x] Ampliar señal de ahogador/CDI y función del relé de interfaz.
 - [x] Reforzar acceso en motocicletas de alta cilindrada y prioridad del fusible/relé de ignición.
 - [ ] Integrar las fotografías y diagramas originales faltantes de Kill Switch, CDI/ahogador y recorrido del arnés.
+
+
+## Continuidad — ejemplos BCM e ignición (2026-12-06)
+- [x] Registrar en el módulo los ejemplos Toyota Tacoma y Buick Envision (BCM) y Ford Territory híbrido (terminal negativo de bobina del relé de ignición), sin convertirlos en procedimientos universales.
+- [ ] Recuperar e integrar las figuras originales correspondientes; cotejar por contenido, dimensiones y contexto, no solo por nombre.
+- [ ] Continuar con las figuras pendientes de bomba, ignición, Push Start, fusilera Ford Territory, START y motocicletas.
+- [ ] Auditar la disposición visual conforme a MAN-M7-IMG-LAYOUT-002 y comprobar móvil/escritorio sin scroll horizontal.

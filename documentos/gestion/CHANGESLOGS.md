@@ -903,3 +903,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se incorporaron las referencias de Toyota Tacoma y Buick Envision como ejemplos de intervención BCM, y Ford Territory híbrido como ejemplo de intervención en el terminal negativo de la bobina del relé de ignición.
 - Se añadió aclaración de que son casos particulares y no asignaciones universales; se exige confirmar año, versión, motorización y diagrama.
 - M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f. Las figuras originales de BCM continúan pendientes de incorporación binaria.
+
+
+## 2026-12-06 — MAN-M7-IMG-SOURCE-001 / ejemplos BCM e ignición
+- Archivo: `modulos/modulo7.html`.
+- Se incorporaron referencias nominales de Toyota Tacoma y Buick Envision para los casos BCM, y Ford Territory híbrido para el caso del terminal negativo de la bobina del relé de ignición.
+- Se condicionan a la identificación exacta de marca, modelo, año, variante y diagrama; no se presentan como conexiones universales.
+- Commit productivo: `1deb23a7c035fe126ab6c733a18c847c4c85ec2f`.
+- Pendiente: integrar las figuras originales asociadas y revisar su presentación conforme a MAN-M7-IMG-LAYOUT-002. No se declara Beta visual ni validación OEM.

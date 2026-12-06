@@ -158,3 +158,12 @@ Base protegida: `main` (NO MODIFICAR).
 - Respaldo M5: blob `19eb8df5ee828ddcea4113bdab1b4d9175c38b21`. Code Review y HTMLParser PASS.
 - Auditoría/plan: `Auditoria_MAN-CONTENT-PARITY-PART-III-INSTALL-001.md` / `Plan_MAN-CONTENT-PARITY-PART-III-INSTALL-001.md`.
 - **Pendiente:** Beta real de desmontaje/reensamble y confirmación OEM de productos compatibles.
+
+
+## MAN-M7-IMG-SOURCE-001 — continuidad BCM/ignición (2026-12-06)
+- [x] Incorporar en M7 los ejemplos nominales Toyota Tacoma y Buick Envision (BCM), y Ford Territory híbrido (terminal negativo de la bobina del relé de ignición), limitados a sus casos y variantes documentados.
+- [x] Registrar que los ejemplos no constituyen asignaciones universales de pines o terminales.
+- [ ] Recuperar e integrar las figuras originales de BCM y las figuras pendientes de bomba, ignición, Push Start, fusilera Ford Territory, START y motocicletas.
+- [ ] Auditar la disposición de cada figura contra la fuente: dimensiones, proporción, orientación, alineación, orden y ubicación contextual; prohibido agrupar figuras originalmente independientes.
+- [ ] Revisar presentación móvil/escritorio sin scroll horizontal y ejecutar Beta visual real cuando esté disponible.
+- Estado: migración visual ABIERTA. Commit M7 asociado: 1deb23a7c035fe126ab6c733a18c847c4c85ec2f. No se declara validación OEM ni prueba física.
