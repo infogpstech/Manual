@@ -443,3 +443,20 @@
 - M7 quedó sin referencias textuales a Word, PDF, Parte V, "documento fuente" o "material fuente". La trazabilidad está en este checkpoint y auditoría.
 - Próxima tarea inmediata: incorporar el archivo binario original de la fotografía Ford Territory y revisar la imagen que el usuario reporta como negra; luego seguir con figuras faltantes de bomba, ignición, BCM, START, Kill Switch y CDI/ahogador.
 - No se declara terminada la migración visual ni ejecutada la revisión Beta móvil/escritorio.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — avance continuo 2026-12-06
+
+- Corrección RY02 Ford Territory: commit M7 81bd001f78ca0f5f385e222f65ade622dadff149. El bloque negro estaba en el margen de la tabla; se recorta visualmente sin sobrescribir el recurso. La fotografía física de la fusilera está correcta en el original (755×947, RGB) pero su binario aún no se incorpora a assets/images.
+- Migración textual relé/fusible y bobina de ignición: commit a02eb23003842d727f6e6449a3dbd9f52eacd083.
+- Migración textual Push Start (señal única/doble/positiva, ejemplo ZNA Rich 6/7, medidas de seguridad): commit bc547996e8fe1c590a81376b2eb082b6dd70398a.
+- Precisión de colores de salida GPS por modelo: commit c5d65b40104db3b89eed6788b51f9a0bd343265a (GV310LAU azul, GV58LAU verde; verificar siempre el esquema del equipo).
+- Auditoría actualizada: c8f71f57f82027db1cc3f2c4989e1f37bddb2c27.
+- Plan actualizado: a220eb625c9e06fe9d870e595872c09bab1ca63e.
+- Registro de tareas actualizado: ce3bb331b0bd2a4b466c9ca22dd4c57ef3079693.
+- Beta actualizada: 5a7dff6dbd0423feb44730269a15defa0047b7f9.
+- Changelog actualizado: ecde51b67db77adfb0f4e69814fc4d9dcd50a085.
+- Norma de conservación aplicada: image5/image6 con marcas de agua no se excluyen por esa sola condición; deben conservarse y cualquier consideración de atribución/licencia se registra sin eliminar el recurso.
+- Pendientes prioritarios: integrar binario de fotografía física Ford; migrar figuras de Push Start, bomba, alimentación temporizada, ignición, BCM, START, motocicletas, Kill Switch y CDI/ahogador. Las referencias existentes no sustituyen las figuras originales faltantes.
+- M7 no debe contener referencias editoriales a Word/PDF, nombres de archivos, números de párrafo ni IDs internos. Mantener trazabilidad solo en gestión.
+- No se declara prueba visual en navegador, validación OEM ni prueba física.
