@@ -639,3 +639,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Bomba EFI de motocicleta y ejemplo de fusible.
 - [ ] Revisar cada imagen en móvil/escritorio, con texto alternativo y pie contextual.
 - [ ] Prueba Beta visual real y revisión técnica/OEM cuando aplique.
+
+### Integración parcial verificada
+- [x] Imagen de referencia del botón Start/Stop añadida a la sección Push Start.
+- [x] Imagen de referencia del mando Kill Switch añadida al apartado de motocicletas.
+- [x] Diagrama de relé de pulso negativo para motocicleta añadido con advertencia de no extrapolar.
+- [x] Comprobación estática: 17 referencias únicas, 0 recursos faltantes, div 35/35, p 65/65, figure 6/6.
+- [ ] Completar el resto de imágenes fuente y ejecutar revisión visual móvil/escritorio.
