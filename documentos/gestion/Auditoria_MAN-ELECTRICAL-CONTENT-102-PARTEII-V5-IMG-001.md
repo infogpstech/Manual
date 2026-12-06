@@ -53,3 +53,13 @@ Base protegida: `main` (NO MODIFICAR).
 - La presentación derivada presenta una secuencia Smart Key concreta; M3 conserva la instrucción dependiente del fabricante. No modificar el texto por esta referencia.
 - Límite: esta comparación no incluye los siete originales DOCX image18–image24; no demuestra fidelidad, procedencia, marcas de agua ni equivalencia exacta.
 - Estado: inspección visual secundaria de assets M3 completada; cotejo primario de figuras DOCX pendiente. Sin cambios productivos.
+
+
+## Cotejo visual primario DOCX — 2026-12-05
+- Se extrajeron image18.wmf, image19.png, image20.jpeg, image21.emf, image22.jpeg, image23.png e image24.jpeg desde el artifact de medios `15933803623`.
+- Los siete archivos coinciden en tamaño y SHA-256 con el inventario de esta auditoría. WMF/EMF se convirtieron únicamente en copias PDF/PNG para inspección; los originales no se alteraron.
+- Correspondencia visual con recursos vigentes M3: image18 → `m3_giro_llave_y_testigos.webp` (llave y tablero); image19 → `m3_freno_estacionamiento.webp`; image20 → `m3_pedal_freno_arranque.webp`; image21 → `m3_cambio_manual_velocidades.webp`; image22 → `m3_selector_cambios.webp`; image23 → `m1_inspeccion_de_vehiculo_7.png` (posiciones LOCK/ACC/IGN/START); image24 → `m3_boton_start_stop.webp`.
+- La inspección visual no detecta omisiones ni diferencias relevantes en la representación de cada paso; no se observaron marcas de agua en los siete recursos inspeccionados. La comparación es visual, no identidad binaria entre formatos fuente y WebP.
+- M3 §3.1.6 conserva el contenido y las referencias adecuadas. No se justifica duplicar ni reemplazar imágenes; no se modifica HTML/CSS/assets.
+- La discrepancia con la presentación derivada queda resuelta en cuanto a alcance: no se adopta una secuencia fija de pulsaciones Smart Key; prevalece el criterio de M3 de seguir las instrucciones OEM del vehículo.
+- **Estado:** cotejo visual primario de image18–image24 COMPLETADO; sin cambio productivo. Beta responsive/práctica real pendiente.
