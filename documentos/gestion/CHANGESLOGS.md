@@ -1602,3 +1602,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se abre la migración de los formatos físicos de fusibles desde Parte VII, imagen 23, hacia M7. La tabla de colores/amperajes de la imagen 22 queda excluida como regla universal.
 - Se registra el cotejo inicial de 221 imágenes Word frente a 170 recursos actuales: 18 coincidencias exactas, 133 perceptuales preliminares y 88 candidatos pendientes de revisión contextual.
 - El commit `6d99740d90377e58338dde17261284bbb8ca301b` implementa el contexto de bloqueo activo en M8; HTML5 conformance PASS y QA responsive en ejecución.
+
+
+## 2026-12-06 — implementación MAN-PARTE-VII-FUSE-FORMATS-001
+- M7 incorpora la lista de formatos físicos comunes de fusibles y la advertencia de verificar formato, amperaje y especificación OEM.
+- Se excluye la tabla de colores/amperajes como regla universal.
+- Cambio aditivo, backup exacto y Code Review focalizado PASS.
+- Beta de lectura móvil/escritorio pendiente.

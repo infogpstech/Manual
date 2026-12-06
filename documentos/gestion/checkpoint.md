@@ -1676,3 +1676,12 @@
 ## Trazabilidad MAN-PDF-BLOCK-ACTIVE-LOCK-001
 - Commit de implementación confirmado: `6d99740d90377e58338dde17261284bbb8ca301b`.
 - HTML5 conformance run `47707958293`: success; QA visual responsive run `47707958348`: en ejecución.
+
+
+## MAN-CP-MAN-PARTE-VII-FUSE-FORMATS-001 — migración completada (2026-12-06)
+- M7 enumera los siete formatos físicos de fusibles y exige confirmar formato, amperaje y especificación OEM.
+- No se incorporó la tabla de colores/amperajes y cargas protegidas de la imagen 22.
+- Commit de implementación: pendiente de publicación en este registro.
+- Backup exacto M7: blob `a10c1cdd7c96551f43e013beae98ad637981a3c9`; diff aditivo, sin eliminaciones.
+- Code Review focalizado PASS; Beta de lectura móvil/escritorio pendiente.
+- Siguiente: continuar el cotejo visual del lote A de medios Word (Partes VII y VI), sin declarar los candidatos perceptuales como omisiones automáticas.

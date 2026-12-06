@@ -27,3 +27,11 @@ Migrar en texto los nombres de los formatos físicos comunes de fusibles que apa
 - Solo se modifica la sección prevista.
 
 **Estado:** listo para implementación.
+
+
+## Cierre — 2026-12-06
+
+- Lista de siete formatos y advertencia de compatibilidad añadidas en M7.
+- No se generaliza la tabla de colores/amperajes ni se asignan cargas protegidas por color.
+- Diff contra backup: bloque nuevo, sin eliminaciones; Code Review focalizado PASS.
+- Beta móvil/escritorio pendiente.

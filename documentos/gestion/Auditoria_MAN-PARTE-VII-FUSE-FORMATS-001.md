@@ -35,3 +35,16 @@ La imagen 22 de la misma fuente contiene una tabla de colores/amperajes y asigna
 4. Añadir prueba Beta de lectura de la lista y tabla en móvil/escritorio.
 
 **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+## Cierre de implementación — 2026-12-06
+
+- M7 incorpora los siete formatos físicos de fusibles enumerados en la fuente: Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC Blade, Maxi Blade y PAL (terminal hembra).
+- Se advierte que el formato no confirma compatibilidad ni capacidad; se debe comprobar formato, amperaje y especificación OEM.
+- No se incorporó la tabla de colores/amperajes y cargas protegidas de la imagen 22.
+- Diff contra backup `a10c1cdd7c96551f43e013beae98ad637981a3c9`: bloque nuevo de lista y advertencia; ninguna línea previa eliminada o modificada fuera del punto de inserción.
+- Code Review focalizado: **PASS**.
+- Pendiente: validación Beta de lectura en móvil/escritorio.
+- Commit de implementación: se registrará en el checkpoint de cierre.
+
+**Estado:** migración textual implementada; Beta pendiente.

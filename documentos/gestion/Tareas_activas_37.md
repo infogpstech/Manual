@@ -143,3 +143,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-DOCX-MEDIA-CROSSCHECK-001.md`.
 - **Plan:** `Plan_MAN-DOCX-MEDIA-CROSSCHECK-001.md`.
 - **Estado:** cotejo visual/contextual por lotes pendiente; los 88 candidatos no se consideran omisiones confirmadas hasta revisarlos.
+
+
+### Cierre MAN-PARTE-VII-FUSE-FORMATS-001 — formatos físicos de fusibles
+- [x] Enumerar Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade y PAL.
+- [x] Advertir que se deben confirmar formato, amperaje y especificación OEM.
+- [x] No copiar la tabla de colores/amperajes como regla universal.
+- [x] Comparar contra backup y realizar Code Review focalizado PASS.
+- [ ] Validación Beta de lectura en móvil/escritorio pendiente.
+- **Estado:** migración textual implementada.

@@ -1107,3 +1107,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que la referencia a una entidad financiera sea condicional al contrato.
 - [ ] Confirmar que no se instruya a desactivar/puentear el bloqueo ni a modificar relés/fusibles durante el triage.
 - [ ] Revisar legibilidad de la tabla en móvil y escritorio.
+
+
+### MAN-PARTE-VII-FUSE-FORMATS-001 — formatos físicos de fusibles
+- [ ] Confirmar que M7 enumere Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade y PAL.
+- [ ] Verificar que se indique confirmar formato, amperaje y especificación en la documentación OEM.
+- [ ] Confirmar que no se utilice el color para inferir el circuito ni se sugiera intercambiar formatos.
+- [ ] Revisar legibilidad en móvil y escritorio.
