@@ -511,3 +511,8 @@
 - M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd: se ampliaron los comportamientos originales de bomba tradicional y alimentación tipo ignición, incluyendo el ciclo de IGN, la no reactivación hasta arrancar, la caída leve durante arranque y la ausencia de voltaje en IGN sin arranque.
 - Se recuperó el paso de simular cierre del pestillo cuando se trabaja con puerta abierta, con precaución de no forzarlo y restablecerlo antes de cerrar.
 - Verificación estructural focalizada: div 35/35, p 80/80, figure 7/7, ol 10/10, ul 11/11, li 84/84. Inspección visual responsive pendiente.
+
+
+## MAN-CP-M7-BCM-EXAMPLES — continuidad de migración (2026-12-06)
+- M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f: se recuperaron los ejemplos nominales Toyota Tacoma y Buick Envision (BCM), y Ford Territory híbrido (terminal negativo de bobina del relé de ignición), condicionados a identificación de variante y diagrama exacto.
+- Pendiente: incorporar las dos figuras originales de BCM y las demás figuras fuente que faltan. No se han creado referencias a archivos binarios inexistentes.
