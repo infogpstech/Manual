@@ -251,3 +251,8 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 ## Actualización de trazabilidad PDF M4/M7 e históricos (2026-12-06)
 - M7: se añadió el rótulo de procedencia del manual de usuario Ford Territory 2025 junto a F29. Se registra diferencia de orden entre PDF (F29→RY02) y Word/M7 (RY02→F29) para auditoría visual.
 - Histórico: el primer artefacto registró 37 filas pero publicó 36 archivos por colisión de nombre entre ambos documentos; el workflow se corrigió con prefijos exactos y control de unicidad.
+
+
+## Comparación cruzada de medios — siguiente etapa
+- Se preparan 221 medios Word verificados, 10 formatos no estándar y assets actuales de M1–M12 para compararlos con los 37 medios PDF históricos.
+- Los recursos no estándar (8 WDP, 2 WMF/EMF) requieren inspección/conversión antes de declararlos cubiertos.

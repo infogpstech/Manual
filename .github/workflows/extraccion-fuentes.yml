@@ -450,6 +450,133 @@ jobs:
           path: extraccion/seleccionada/historical-pdf-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Prepare verified DOCX media for source comparison
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          from shutil import copy2
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          output = Path("extraccion/seleccionada/docx-media-verified")
+          output.mkdir(parents=True, exist_ok=True)
+          selected = []
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["tipo"] != "DOCX_MEDIA" or row["estado"] != "EXTRAIDA_VERIFICADA":
+                      continue
+                  source = Path(row["medio"])
+                  if not source.is_file():
+                      raise SystemExit(f"Missing verified DOCX media: {source}")
+                  prefix = Path(row["documento"]).stem.replace(" ", "_")
+                  target_name = prefix + "__" + source.name
+                  copy2(source, output / target_name)
+                  selected.append({**row, "archivo_publicado": target_name})
+          if len(selected) != 221:
+              raise SystemExit(f"Expected 221 verified DOCX media, got {len(selected)}")
+          names = [row["archivo_publicado"] for row in selected]
+          if len(set(names)) != len(selected):
+              raise SystemExit("Verified DOCX media filename collision detected")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(selected)
+          print(f"Verified DOCX media: {len(selected)}")
+          PY
+      - name: Publish verified DOCX media
+        uses: actions/upload-artifact@v4
+        with:
+          name: docx-media-verified
+          path: extraccion/seleccionada/docx-media-verified/
+          if-no-files-found: error
+          retention-days: 5
+      - name: Prepare nonstandard DOCX media for inspection
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          from shutil import copy2
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          output = Path("extraccion/seleccionada/docx-media-nonstandard")
+          output.mkdir(parents=True, exist_ok=True)
+          states = {"EXTRAIDA_FORMATO_NO_VALIDADO", "EXTRAIDA_VECTORIAL_REQUIERE_CONVERSION"}
+          selected = []
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["tipo"] != "DOCX_MEDIA" or row["estado"] not in states:
+                      continue
+                  source = Path(row["medio"])
+                  if not source.is_file():
+                      raise SystemExit(f"Missing nonstandard DOCX media: {source}")
+                  prefix = Path(row["documento"]).stem.replace(" ", "_")
+                  target_name = prefix + "__" + source.name
+                  copy2(source, output / target_name)
+                  selected.append({**row, "archivo_publicado": target_name})
+          if len(selected) != 10:
+              raise SystemExit(f"Expected 10 nonstandard DOCX media, got {len(selected)}")
+          names = [row["archivo_publicado"] for row in selected]
+          if len(set(names)) != len(selected):
+              raise SystemExit("Nonstandard DOCX media filename collision detected")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(selected)
+          print(f"Nonstandard DOCX media: {len(selected)}")
+          PY
+      - name: Publish nonstandard DOCX media
+        uses: actions/upload-artifact@v4
+        with:
+          name: docx-media-nonstandard
+          path: extraccion/seleccionada/docx-media-nonstandard/
+          if-no-files-found: error
+          retention-days: 5
+      - name: Prepare images referenced by current manual modules
+        run: |
+          python - <<'PY'
+          import csv, re, hashlib
+          from pathlib import Path
+          from shutil import copy2
+          output = Path("extraccion/seleccionada/manual-assets-current")
+          output.mkdir(parents=True, exist_ok=True)
+          assets = {}
+          for html_path in sorted(Path("modulos").glob("modulo*.html")):
+              html = html_path.read_text(encoding="utf-8")
+              for tag in re.findall(r"<img\b[^>]*>", html, flags=re.I):
+                  src_m = re.search(r"src=[\"']([^\"']+)[\"']", tag, flags=re.I)
+                  if not src_m:
+                      continue
+                  src = src_m.group(1).split("?")[0]
+                  if "../assets/images/" not in src and not src.startswith("assets/images/"):
+                      continue
+                  name = Path(src).name
+                  source = Path("assets/images") / name
+                  if not source.is_file():
+                      raise SystemExit(f"Missing referenced module image: {html_path} -> {source}")
+                  alt_m = re.search(r"alt=[\"']([^\"']*)[\"']", tag, flags=re.I)
+                  row = assets.setdefault(name, {"archivo": name, "alt": alt_m.group(1) if alt_m else "", "modules": []})
+                  row["modules"].append(html_path.stem)
+          if not assets:
+              raise SystemExit("No current module image assets found")
+          rows = []
+          for name, row in sorted(assets.items()):
+              source = Path("assets/images") / name
+              copy2(source, output / name)
+              row["modules"] = ",".join(sorted(set(row["modules"])))
+              row["bytes"] = source.stat().st_size
+              row["sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
+              rows.append(row)
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(rows)
+          print(f"Current module image assets: {len(rows)}")
+          PY
+      - name: Publish current manual module image assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: manual-assets-current
+          path: extraccion/seleccionada/manual-assets-current/
+          if-no-files-found: error
+          retention-days: 5
       - name: Publish text and traceability extracts
         uses: actions/upload-artifact@v4
         with:

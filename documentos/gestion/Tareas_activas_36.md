@@ -349,3 +349,8 @@ Base protegida: `main` (NO MODIFICAR).
 ## MAN-PDF-FORD-TERRITORY-CAPTION-001
 - [x] Añadir rótulo de procedencia del manual de usuario Ford Territory 2025 a la figura F29.
 - [ ] Revisar en auditoría visual la diferencia de orden PDF (F29→RY02) y Word/M7 (RY02→F29).
+
+
+## MAN-HISTORICAL-PDF-MEDIA-001 — comparación cruzada pendiente
+- Workflow añadirá artefactos: docx-media-verified (221), docx-media-nonstandard (10: 8 WDP y 2 WMF/EMF) y manual-assets-current (imágenes referenciadas por M1–M12).
+- Comparar los 37 medios PDF históricos contra Word y assets actuales; clasificar cada uno como duplicado, único para integrar o no vigente.

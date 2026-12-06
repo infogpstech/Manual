@@ -784,3 +784,9 @@
 ## MAN-CP-PDF-FORD-CAPTION-001
 - M7 conserva el rótulo fuente del manual de usuario Ford Territory 2025 en la figura F29.
 - Diferencia pendiente de cotejo visual: el PDF ordena F29 antes de RY02; el Word/M7 ordena RY02 antes de F29. No reordenar hasta la etapa auditor/editor.
+
+
+## MAN-CP-HISTORICAL-PDF-MEDIA-002 — comparación cruzada
+- Los 37 medios PDF históricos ya se publican sin colisiones (11 + 26).
+- Workflow ampliado para publicar 221 medios DOCX verificados, 10 no estándar (8 WDP y 2 WMF/EMF) y assets de imágenes referenciados por M1–M12.
+- Próximo: cotejar los 37 PDF con los 221 Word y assets actuales; resolver formatos no estándar; integrar solo recursos únicos vigentes y documentar duplicados/obsoletos.

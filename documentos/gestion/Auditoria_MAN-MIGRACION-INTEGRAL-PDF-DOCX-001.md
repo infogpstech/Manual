@@ -169,3 +169,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 ## PDF p.67 — caption y orden de imágenes Ford Territory (2026-12-06)
 - M7 incorpora el rótulo de procedencia del manual de usuario Ford Territory 2025 junto a la figura F29.
 - Se conserva el orden de Word/M7 (RY02→F29), aunque el PDF presenta F29→RY02. Esta diferencia queda pendiente para la fase de auditor/editor.
+
+
+## Comparación cruzada de medios históricos — preparación (2026-12-06)
+- 37 medios PDF históricos (11 + 26) extraídos y sin colisiones.
+- Se añaden artefactos selectivos de 221 medios DOCX verificados, 10 medios no estándar y assets actuales referenciados por M1–M12 para cotejo visual/perceptual.
+- La migración histórica sigue abierta hasta clasificar cada recurso.

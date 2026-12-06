@@ -43,3 +43,9 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 - El primer artefacto registró 37 filas pero publicó 36 archivos: el sufijo endswith("I.pdf") asignó ambos documentos al prefijo historico_I y una imagen se sobrescribió.
 - Workflow corregido para comparar el nombre completo del documento, comprobar nombres únicos y exigir que el número de archivos publicados coincida con el inventario.
 - Se repetirá la publicación antes de iniciar el cotejo visual; el artefacto anterior no se considera completo.
+
+
+## Comparación cruzada de imágenes preparada (2026-12-06)
+- Workflow ampliado para publicar 221 medios DOCX verificados, 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF) y todas las imágenes referenciadas actualmente por M1–M12 con índice de módulo/alt/hash.
+- Estos artefactos se compararán contra los 37 medios PDF históricos (11 del histórico I y 26 del histórico II) para identificar duplicados, omisiones reales y recursos obsoletos.
+- No se declarará la migración histórica cerrada hasta clasificar los 37 recursos y revisar los 10 formatos no estándar.
