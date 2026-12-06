@@ -946,3 +946,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — corrección de publicación de image17
 - El workflow generó el WebP de la fotografía física Ford Territory, pero la lista explícita de `git add` omitía ese nombre; el recurso no quedó en el commit automático.
 - Se corrigió `.github/workflows/extraccion-fuentes.yml` para incluir el archivo nuevo en la publicación M7. Confirmación final pendiente de la siguiente ejecución.
+
+
+## 2026-12-06 — extracción selectiva de imágenes Parte V
+- Se añadió al workflow la publicación de los medios originales de Parte V en el artefacto `parte-v-m7-media-selective`, separado del artefacto completo para evitar transferencias voluminosas innecesarias.
+- Los binarios se copian sin transformación; la inspección y migración contextual quedan pendientes.

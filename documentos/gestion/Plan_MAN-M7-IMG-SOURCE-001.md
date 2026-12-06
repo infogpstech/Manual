@@ -114,3 +114,10 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [x] Identificar que el workflow no añadía el nuevo WebP al commit, aunque el integrador lo generaba.
 - [x] Añadir `assets/images/ford-territory-2025-fusilera-fisica.webp` al `git add` explícito del paso M7.
 - [ ] Confirmar en la siguiente ejecución que el archivo aparece en el árbol Git y que la ruta HTML se resuelve.
+
+
+## Parte V — extracción selectiva de medios restantes
+- [x] Añadir un paso de workflow que copie los medios originales de Parte V a un artefacto selectivo independiente.
+- [x] Publicar el artefacto con retención de cinco días, sin alterar los binarios originales.
+- [ ] Descargar e inspeccionar los recursos de Parte V pendientes y cotejarlos con el inventario de contexto.
+- [ ] Integrar únicamente tras identificar su función y ubicación en el módulo.

@@ -165,6 +165,31 @@ jobs:
           path: extraccion/seleccionada/parte-v-image17.png
           if-no-files-found: error
           retention-days: 5
+      - name: Prepare selective Parte V media for migration review
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from shutil import copy2
+          source = Path("extraccion/Manual Borrador_parte V.docx_media")
+          output = Path("extraccion/seleccionada/parte-v-m7-media")
+          if not source.is_dir():
+              raise SystemExit(f"Missing extracted Parte V media directory: {source}")
+          output.mkdir(parents=True, exist_ok=True)
+          files = sorted(p for p in source.glob("image*") if p.is_file())
+          if not files:
+              raise SystemExit("No Parte V media available for selective review")
+          for path in files:
+              copy2(path, output / path.name)
+          total = sum((output / p.name).stat().st_size for p in files)
+          print(f"Parte V selective media: {len(files)} files, {total} bytes")
+          PY
+      - name: Publish selective Parte V media artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-v-m7-media-selective
+          path: extraccion/seleccionada/parte-v-m7-media/
+          if-no-files-found: error
+          retention-days: 5
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
       - name: Integrate verified image16 and image17 into M3

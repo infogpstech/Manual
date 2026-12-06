@@ -733,3 +733,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-M7-IMG-SOURCE-001 — publicación binaria Ford Territory image17
 - [ ] Confirmar que el workflow publique `assets/images/ford-territory-2025-fusilera-fisica.webp` (no basta con que el script la genere localmente).
 - [ ] Confirmar que la ruta referenciada en M7 exista en el árbol Git.
+
+
+### MAN-M7-IMG-SOURCE-001 — medios selectivos Parte V
+- [ ] Confirmar publicación del artefacto `parte-v-m7-media-selective`.
+- [ ] Inspeccionar todos los medios fuente incluidos y reconciliar cada uno con el contexto del DOCX y M7.

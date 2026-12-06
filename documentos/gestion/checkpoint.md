@@ -566,3 +566,8 @@
 - El workflow `47668179742` terminó sus pasos de extracción y el integrador M7, pero la comprobación del árbol mostró que el nuevo WebP image17 no quedó versionado: faltaba en la lista explícita de `git add`.
 - Se corrige el workflow para incluir el asset. La figura HTML ya está preparada, pero su migración solo se marcará completa cuando el binario aparezca en Git y la ruta quede verificada.
 - La migración integral PDF/DOCX continúa como prioridad; la auditoría visual global sigue aplazada.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — medios selectivos Parte V
+- Se añadió al workflow un artefacto selectivo de los medios originales de Parte V para inspección y migración, evitando descargar el ZIP completo de extracción.
+- El siguiente run debe confirmar el número de archivos y tamaño del artefacto; después se revisarán los recursos por hash y contexto y se integrarán en M7.

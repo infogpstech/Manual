@@ -166,3 +166,9 @@ Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota T
 - La inspección del árbol Git posterior confirmó que el HTML referenciaba `ford-territory-2025-fusilera-fisica.webp`, pero el archivo no estaba publicado. Causa: el paso `git add` del workflow enumeraba explícitamente los tres assets anteriores y omitía el nuevo nombre image17.
 - Corrección: añadir el asset image17 a la lista explícita de archivos del commit automático. El nuevo workflow debe confirmar el binario publicado; hasta entonces, no marcar la migración del recurso como terminada.
 - Respaldo exacto del workflow previo: blob obtenido antes de la modificación en este lote; se registra en el historial Git del archivo.
+
+
+## MAN-M7-IMG-SOURCE-001 — extracción selectiva de medios Parte V
+- Se amplía el workflow para publicar un artefacto selectivo con los medios DOCX de Parte V, separado del ZIP completo de extracción (195 MB aprox.).
+- Objetivo: inspeccionar los recursos originales que aún faltan en M7 sin descargar el artefacto masivo. La extracción conserva los bytes originales y los nombres imageN; no altera el DOCX.
+- Pendiente: revisar los medios individualmente y registrar hash/contexto antes de convertir o insertar.

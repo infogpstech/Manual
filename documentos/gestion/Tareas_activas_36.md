@@ -201,3 +201,9 @@ Base protegida: `main` (NO MODIFICAR).
 - **Hallazgo:** el workflow completó la conversión de image17, pero no publicó el WebP porque su lista explícita de `git add` no incluía el archivo nuevo. La ruta HTML quedó preparada pero sin binario en el commit automático.
 - **Corrección aplicada:** incluir `assets/images/ford-territory-2025-fusilera-fisica.webp` en la lista de archivos del workflow.
 - **Estado:** pendiente confirmar publicación en la siguiente ejecución; no marcar como migrado hasta verificar blob y referencia.
+
+
+## MAN-M7-IMG-SOURCE-001 — extracción selectiva de medios Parte V
+- **Cambio:** el workflow publicará `parte-v-m7-media-selective` con los binarios originales de la carpeta de medios Parte V.
+- **Motivo:** evitar descargar el artefacto global de extracción; disponer de los recursos fuente pendientes para completar la migración de imágenes M7.
+- **Estado:** paso añadido; confirmar artefacto en la ejecución siguiente.
