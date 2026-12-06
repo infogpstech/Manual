@@ -1883,3 +1883,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - La fuente menciona soldadura con estaño y empalme «cola de rata»; su aplicación no se universaliza por discrepancia con el estándar mecánico automotriz vigente de M4. La redacción deberá conservar el dato como referencia condicionada, sin recomendarlo como sustituto automático del método aprobado.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-MIC-001/modulo2.html`; auditoría y plan específicos creados.
 - Próximo: insertar un único párrafo en M2, comparar el diff, realizar Code Review focalizado y actualizar registros/checkpoint en el mismo commit.
+
+
+### Cierre MAN-M2-MIC-001 — preparación y aislamiento de uniones del micrófono (2026-12-06)
+- [x] Añadir preparación previa del micrófono unido al arnés cuando la logística lo permita.
+- [x] Conservar las técnicas citadas en la fuente como referencias condicionadas, sin universalizarlas ni contradecir el estándar mecánico automotriz de M4.
+- [x] Incorporar aislamiento individual completo de cada unión para evitar contacto entre terminales.
+- [x] Comparar contra backup exacto: un párrafo añadido, cero eliminaciones y cero cambios ajenos.
+- [x] Code Review focalizado PASS.
+- [ ] Validación visual/Beta y comprobación técnica del método específico de unión.
+- **Estado:** migración textual completada; seguimientos visual y técnico permanecen abiertos.

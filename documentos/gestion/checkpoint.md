@@ -1155,3 +1155,14 @@
 - Se creó respaldo exacto de M2 en `documentos/gestion/respaldo_MAN-M2-MIC-001/modulo2.html`, blob original `edbb838834eea1c697aa6b0c65cf2cf57ba31315`.
 - Auditoría: `Auditoria_MAN-M2-MIC-001.md`; plan: `Plan_MAN-M2-MIC-001.md`.
 - Siguiente: implementar un párrafo acotado en M2 §2.3.3, revisar el diff y registrar el Code Review.
+
+
+## MAN-CP-M2-MIC-001 — implementación de preparación y aislamiento (2026-12-06)
+- Commit de auditoría/respaldo: `4fe35326dda54313b37d3b8c52175dd844a9d00d`.
+- M2 §2.3.3 recibe un único párrafo con la preparación previa del micrófono unido al arnés, los métodos de unión mencionados en la fuente como referencias condicionadas y el aislamiento individual completo de cada unión.
+- No se universaliza soldadura con estaño ni empalme «cola de rata»; la selección queda subordinada al estándar mecánico automotriz de M4, a las especificaciones de los conductores y al procedimiento aprobado.
+- Backup exacto conservado: `documentos/gestion/respaldo_MAN-M2-MIC-001/modulo2.html`, blob `edbb838834eea1c697aa6b0c65cf2cf57ba31315`.
+- Diff: un párrafo añadido, cero eliminaciones; imágenes, IDs, enlaces, estilos y scripts intactos. Comparación de reversibilidad contra el backup: PASS.
+- Code Review focalizado: PASS.
+- No se ejecutaron pruebas de navegador, físicas ni Beta; quedan pendientes la revisión visual y la comprobación técnica del método específico de unión.
+- Siguiente brecha: continuar cotejo fuente→módulo de las partes pendientes, priorizando candidatos confirmados y no falsos positivos automáticos.

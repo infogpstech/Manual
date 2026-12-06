@@ -29,3 +29,15 @@ Añadir un único párrafo a M2 §2.3.3 que preserve la preparación previa del 
 ## Estado
 
 AUDITORÍA COMPLETADA. Implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.3 recibe un único párrafo después de la protección del recorrido y antes de «Autorización del servicio».
+- Se conserva la preparación previa del micrófono unido al arnés y el aislamiento individual completo con termorretráctil o cinta aislante adecuada.
+- Se mantienen explícitas las técnicas mencionadas en la fuente (soldadura con estaño y empalme «cola de rata»), pero se condiciona su uso al estándar mecánico automotriz vigente, las especificaciones de los conductores y un procedimiento aprobado; no se presentan como recomendación universal.
+- Diff productivo: un único párrafo añadido; cero eliminaciones; sin cambios de imágenes, IDs, enlaces, estilos, JavaScript ni otros apartados.
+- Code Review focalizado: PASS. El cambio se limita al alcance auditado y no contradice el estándar general de M4.
+- Verificación realizada: comparación textual automatizada del archivo contra el respaldo exacto; comprobado que al retirar el párrafo nuevo se recupera exactamente el HTML anterior. Inspección estática del contexto y orden del bloque completada.
+- No se ejecutó navegador, prueba física ni Beta; no se declaran.
+
+**Estado:** MIGRACIÓN TEXTUAL DEL BLOQUE COMPLETADA; validación visual/Beta y comprobación OEM del método de unión permanecen pendientes.
