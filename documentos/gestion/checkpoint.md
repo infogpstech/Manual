@@ -1132,3 +1132,9 @@
 - No se migra automáticamente la recomendación de empalme «cola de rata» del bloque 4 porque no coincide con el estándar mecánico actual de M4; queda pendiente de validación técnica.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
 - El cotejo solo resuelve los grupos enumerados; Parte VII sigue abierta y la auditoría visual global continúa aplazada hasta completar las 14 fuentes.
+
+
+## MAN-CP-QA-PAGEDOWN-001 — prueba de autoavance con panel largo (2026-12-06)
+- QA visual 47699430166: navegación/teclado 229/230; el único fallo fue «PageDown permite avanzar al siguiente acordeón» en M4.
+- El test tenía un límite fijo de 8 pulsaciones, insuficiente tras ampliar el contenido del primer panel M4. Se ajusta para recorrer hasta 24 páginas, comprobar progreso de scroll y detenerse al final real del documento; no se altera la lógica de navegación del manual.
+- Próximo: ejecutar nuevamente QA visual y comprobar si el autoavance ocurre antes de alcanzar el final del panel.

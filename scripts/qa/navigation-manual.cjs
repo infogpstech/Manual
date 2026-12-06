@@ -323,12 +323,19 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   const keyboardSecond=keyboardAutoPage.locator('.accordion').nth(1);
   await keyboardFirst.click();
   let keyboardAdvanced=false;
-  for(let i=0;i<8&&!keyboardAdvanced;i++){
+  let previousScrollY=await keyboardAutoPage.evaluate(()=>window.scrollY);
+  let scrollProgress=false;
+  // M4 contiene procedimientos largos; recorrer el panel completo sin asumir una altura fija.
+  for(let i=0;i<24&&!keyboardAdvanced;i++){
     await keyboardAutoPage.keyboard.press('PageDown');
-    await keyboardAutoPage.waitForTimeout(100);
+    await keyboardAutoPage.waitForTimeout(160);
+    const state=await keyboardAutoPage.evaluate(()=>({y:window.scrollY,max:document.documentElement.scrollHeight-window.innerHeight}));
+    if(state.y>previousScrollY) scrollProgress=true;
+    previousScrollY=state.y;
     keyboardAdvanced=await keyboardSecond.getAttribute('aria-expanded')==='true';
+    if(state.y>=state.max&&!keyboardAdvanced) break;
   }
-  record('PageDown permite avanzar al siguiente acordeón',keyboardAdvanced,'segundo='+await keyboardSecond.getAttribute('aria-expanded'));
+  record('PageDown permite avanzar al siguiente acordeón',keyboardAdvanced,'segundo='+await keyboardSecond.getAttribute('aria-expanded')+'; scroll='+scrollProgress+'; y='+previousScrollY);
   record('Autoavance por teclado sin excepciones JS',keyboardAutoErrors.length===0,keyboardAutoErrors.join(' | '));
   await keyboardAutoPage.close();
 

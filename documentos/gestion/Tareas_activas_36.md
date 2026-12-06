@@ -505,3 +505,9 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validar técnicamente si se incorpora con límites o se excluye la unión «cola de rata».
 - [ ] Continuar triage de los demás candidatos de Parte VII; no declarar cerrada la fuente.
 - **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
+
+
+## MAN-QA-PAGEDOWN-001 — robustecer prueba de panel extenso
+- [x] Identificar único fallo 229/230: PageDown no alcanzó el segundo acordeón en ocho pulsaciones.
+- [x] Ajustar prueba para paneles largos, hasta 24 pulsaciones, con verificación de progreso y límite de documento.
+- [ ] Repetir QA visual y confirmar el autoavance real.

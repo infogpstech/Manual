@@ -1451,3 +1451,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — triage de periféricos de Parte VII
 - Se verificó cobertura equivalente de micrófono, parlante, buzzer y sensor de temperatura en M2, y de criterios generales de instalación en M4.
 - La recomendación fuente de empalme tipo «cola de rata» queda pendiente de validación por discrepancia con el estándar mecánico automotriz vigente del manual.
+
+
+## 2026-12-06 — robustecer prueba de teclado para paneles largos
+- La prueba PageDown deja de asumir que un panel M4 cabe en ocho páginas; recorre hasta 24 y verifica el avance del scroll sin modificar el comportamiento de la interfaz.
