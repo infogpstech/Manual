@@ -148,3 +148,13 @@ Base protegida: `main` (NO MODIFICAR).
 - Code Review y HTMLParser de los fragmentos: PASS. No se ejecutó Beta real ni validación OEM de vehículo concreto.
 - Auditoría/plan: `Auditoria_MAN-CONTENT-PARITY-PART-III-PREINSTALL-001.md` / `Plan_MAN-CONTENT-PARITY-PART-III-PREINSTALL-001.md`.
 - **Siguiente:** continuar Parte III, sección VII (desmontaje de paneles y ensamble de arnés), revisar riesgos de SRS, conectores, clips y distribución de componentes sin generalizar cableados.
+
+
+## MAN-CONTENT-PARITY-PART-III-INSTALL-001 — desmontaje y arnés (2026-12-05)
+- **Estado:** COBERTURA REVISADA; ajuste puntual en M5 completado; Beta práctica pendiente.
+- M5 cubre herramientas plásticas, clips/tornillos ocultos, desmontaje gradual, fotografías de conectores, almacenamiento de piezas y reporte de daños.
+- M4 cubre ensamble del arnés, agrupación funcional, selección de calibre según corriente/especificación, tendido, protección, holgura, fijación y empalmes. No se importan colores/calibres/puntos de conexión de la fuente como reglas universales.
+- M5 commit `d7f076c334f9f18e201599455d3dc1ca027272b5`: se sustituyó el consejo genérico de aerosol para clips rígidos por uso exclusivo de método/producto compatible y aprobado por fabricante.
+- Respaldo M5: blob `19eb8df5ee828ddcea4113bdab1b4d9175c38b21`. Code Review y HTMLParser PASS.
+- Auditoría/plan: `Auditoria_MAN-CONTENT-PARITY-PART-III-INSTALL-001.md` / `Plan_MAN-CONTENT-PARITY-PART-III-INSTALL-001.md`.
+- **Pendiente:** Beta real de desmontaje/reensamble y confirmación OEM de productos compatibles.
