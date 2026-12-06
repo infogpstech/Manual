@@ -956,3 +956,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — corrección de concurrencia al publicar M12
 - Se identificó que `scripts/integrar_dashcam_jc371.py` hacía push directo y fallaba si la rama avanzaba durante el workflow.
 - Se añadió sincronización pull --rebase y hasta tres intentos acotados de publicación. Respaldo previo del integrador: `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
