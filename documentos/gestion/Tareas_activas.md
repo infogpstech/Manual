@@ -1978,3 +1978,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-M2-SPK-PRE-001 — preparación previa del arnés del parlante
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafo 77. Destino: M2 §2.3.4.
+- Brecha confirmada: preparación previa de los conductores de señal unidos al arnés cuando el trabajo se realiza fuera del taller.
+- La fuente menciona soldadura; su aplicación queda subordinada al estándar mecánico automotriz de M4 y al procedimiento aprobado.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-PRE-001/modulo2.html`; auditoría y plan creados.

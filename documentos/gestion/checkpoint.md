@@ -1257,3 +1257,11 @@
 - Diff: un párrafo sustituido; Code Review focalizado PASS; sin cambios ajenos.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar cotejo de información faltante en fuentes restantes.
+
+
+## MAN-CP-M2-SPK-PRE-001 — auditoría de preparación previa del parlante (2026-12-06)
+- HEAD auditado: `45fc8080567152425ec3653fa07cf6a374b7840d`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Parte VII, párrafo 77, añade que para trabajos fuera del taller los conductores de señal del parlante pueden prepararse previamente junto al arnés. M2 no expresa este flujo logístico.
+- La fuente menciona soldadura con estaño; su uso no se universaliza y queda subordinado al estándar mecánico automotriz de M4 y al procedimiento aprobado.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-PRE-001/modulo2.html`, blob `b696311eb5c4d193cd5a9d3bd47f80d542a2a1e6`; auditoría y plan creados.
+- Próximo: añadir la preparación previa sin modificar pinouts ni convertir la soldadura en método general.
