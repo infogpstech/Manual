@@ -172,3 +172,14 @@ Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota T
 - Se amplía el workflow para publicar un artefacto selectivo con los medios DOCX de Parte V, separado del ZIP completo de extracción (195 MB aprox.).
 - Objetivo: inspeccionar los recursos originales que aún faltan en M7 sin descargar el artefacto masivo. La extracción conserva los bytes originales y los nombres imageN; no altera el DOCX.
 - Pendiente: revisar los medios individualmente y registrar hash/contexto antes de convertir o insertar.
+
+
+## Lote de figuras Parte V — integración contextual preparada (2026-12-06)
+- Se preparó la incorporación de 26 medios originales adicionales (image1–13 e image18–30), preservando bytes originales y verificando SHA-256 desde la extracción DOCX.
+- Cobertura del inventario completo de 31 medios Parte V: image1–13 y image18–30 se incorporan en este lote; image14 ya está migrada como `m7_testigo_motor.webp` con hash fuente verificado por MAN-UX-PARTV-IMG-006C; image15, image16, image17 e image31 ya están representadas por assets derivados y validados. La publicación de este lote aún debe confirmarse en el árbol Git para declarar 31/31.
+- Se conservaron las repeticiones de origen: image4 en Push Start y señal de ahogador; image13 en los dos pasos de bloqueo/desbloqueo; image24 en dos contextos de advertencia. Las referencias comparten un único binario original por imagen.
+- Se reincorpora image13.png (iconografía compuesta de bloqueo/desbloqueo) como medio fuente independiente. Los PNG lock/unlock individuales existentes se mantienen; el compuesto original no es un duplicado binario ni se elimina por preferencia de maquetación.
+- Se preservan los cuatro QR originales y sus destinos decodificados: bomba tradicional, bomba tipo ignición, alimentación temporizada y métodos de apagado en motocicletas. Los QR abren los mismos videos mediante enlace, además de conservar el recurso escaneable.
+- Se añade el texto contextual del ejemplo Ford Territory híbrido: acceso a la parte posterior de la fusilera y referencia al conductor negativo de la bobina del relé IG1, condicionado a diagrama y variante exactos.
+- No se inicia auditoría visual comparativa global; la colocación de figuras responde a su contexto fuente y queda pendiente la fase editorial/visual posterior a la migración integral.
+- Pendiente: ejecución del workflow, confirmación de los 26 binarios, rutas HTML válidas y commit automático.

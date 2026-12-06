@@ -121,3 +121,14 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [x] Publicar el artefacto con retención de cinco días, sin alterar los binarios originales.
 - [ ] Descargar e inspeccionar los recursos de Parte V pendientes y cotejarlos con el inventario de contexto.
 - [ ] Integrar únicamente tras identificar su función y ubicación en el módulo.
+
+
+## Parte V — lote integral de figuras (2026-12-06)
+- [x] Mapear los 31 medios de Parte V por párrafo, contexto, tamaño y SHA-256.
+- [x] Identificar las figuras ya migradas: image14, image15, image16, image17 e image31.
+- [x] Preparar 26 recursos originales restantes (image1–13, image18–30), con verificación de hash y copia binaria sin conversión ni recorte.
+- [x] Insertar figuras en los apartados Push Start, bomba, ignición, Ford Territory híbrido, BCM, bloqueo de arranque y motocicletas.
+- [x] Preservar repeticiones de image4, image13 e image24 en sus posiciones de origen; conservar el composite image13 además de los iconos individuales existentes.
+- [x] Mantener QR originales y asociar enlaces decodificados a sus videos.
+- [ ] Confirmar que los 26 assets se publicaron en Git y que cada referencia HTML resuelve.
+- [ ] Revisar integridad de contenido textual Parte V frente al DOCX/PDF (la auditoría editorial global sigue pospuesta hasta cerrar todas las fuentes).

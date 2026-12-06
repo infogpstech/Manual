@@ -213,3 +213,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Hallazgo:** el workflow `47668423722` extrajo correctamente las fuentes, pero falló al publicar M12 porque el integrador Dashcam hizo push sin rebase y la rama había avanzado.
 - **Corrección:** añadir pull --rebase y reintentos acotados al integrador; respaldo previo blob `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
 - **Estado:** corrección pendiente de confirmar en el siguiente workflow. La migración de Dashcam no se marca como completada hasta confirmar M12 en la rama.
+
+
+## MAN-M7-IMG-SOURCE-001 — lote integral de medios Parte V (2026-12-06)
+- **Estado:** HTML e integrador preparados; publicación binaria pendiente de confirmar.
+- Se añadieron al M7 las figuras originales image1–13 e image18–30 (26 recursos). El integrador copia los bytes originales desde la extracción y valida SHA-256; no los recrea ni los recorta.
+- image14 (testigo motor), image15/16/17 (Ford Territory) e image31 (Honda Africa Twin) ya tenían cobertura verificada. El objetivo es comprobar 31/31 recursos fuente representados.
+- Se conservan las apariciones repetidas image4, image13 e image24. Se conserva image13 compuesta además de los iconos lock/unlock separados.
+- Los QR 10/11/12/29 se mantienen como imágenes escaneables y enlaces a sus destinos decodificados.
+- Se amplió el ejemplo Ford Territory híbrido para incluir el acceso a la fusilera y la referencia del negativo de bobina IG1, limitada al caso documentado.
+- Próximo: confirmar ejecución del integrador y commit con los 26 archivos; revisar referencias rotas estáticamente y continuar con otras fuentes. No iniciar todavía auditoría visual global.

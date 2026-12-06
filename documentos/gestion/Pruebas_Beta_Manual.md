@@ -743,3 +743,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 — publicación M12
 - [ ] Confirmar que el integrador Dashcam publique M12 sin rechazo non-fast-forward.
 - [ ] Revisar el contenido de M12 frente al DOCX y PDF; la generación desde DOCX por sí sola no demuestra paridad PDF.
+
+
+### MAN-M7-IMG-SOURCE-001 — lote Parte V image1–13 y image18–30
+- [ ] Confirmar commit de los 26 medios originales y sus hashes.
+- [ ] Confirmar que M7 referencia todos los recursos y que no hay rutas inexistentes.
+- [x] Preservar QR originales y sus enlaces de video; no sustituir los QR por el reproductor embebido.
+- [x] Mantener image13 compuesta como recurso original junto a los iconos lock/unlock individuales.
+- [ ] Tras la migración de todas las fuentes, realizar cotejo editorial y visual global contra Word/PDF.
