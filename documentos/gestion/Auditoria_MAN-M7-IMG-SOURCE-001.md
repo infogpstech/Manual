@@ -136,3 +136,8 @@ Se registra como criterio obligatorio para la migración visual: cada imagen deb
 - Alimentación tipo ignición: se detalló la caída leve de tensión durante arranque, sin interrupción ni parpadeo, y la ausencia de voltaje al seleccionar IGN sin arrancar.
 - Alimentación temporizada: se incorporó el paso de simulación de cierre del pestillo cuando se requiere mantener una puerta abierta, con precaución de no forzar el mecanismo y restablecerlo antes de cerrar.
 - M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd. Sin prueba física ni validación OEM; revisión visual responsive pendiente.
+
+
+## Cotejo adicional de ejemplos BCM e ignición (2026-12-06)
+
+Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota Tacoma y Buick Envision con intervención BCM, y Ford Territory híbrido con intervención en el terminal negativo de la bobina del relé de ignición. Se presentan como ejemplos particulares, no como asignaciones universales. M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f. Las figuras originales asociadas a los casos BCM continúan pendientes de incorporación binaria; no se afirma que estén publicadas.
