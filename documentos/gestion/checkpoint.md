@@ -1471,3 +1471,14 @@
 - Backup M7: blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
 - Diff de un párrafo; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
 - Siguiente: revisar las restantes fuentes de Parte VI y luego los candidatos del PDF consolidado; mantener la revisión visual global en espera del cierre de migración.
+
+
+## MAN-CP-MIGRATION-CURRENT-2026-12-06 — estado consolidado y continuidad
+- HEAD verificado: `8c6b8ae96066e85ecce25cadf99165b10ba31336` en `redesign/manual-ux-2026-11-30`; `main` protegida permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9` (sin modificaciones).
+- Migración más reciente: Parte VI, párrafos 3–5 → M7, advertencia de que ciertas señales CDI–bobina de alta pueden ser AC pulsantes y variar con RPM. Commit de auditoría/plan `93d5fd4d9bffd467606de5400e26b5987d57c831`; implementación `8c6b8ae96066e85ecce25cadf99165b10ba31336`; backup M7 blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
+- Revisión del párrafo Parte VI sobre señal IGN: cobertura equivalente ya existe en M7 (la entrada IGN del GPS debe ser independiente del circuito interrumpido); no duplicar.
+- Revisión de antena/periféricos Parte V: cobertura ya existe entre M8 y M9; no duplicar.
+- Migraciones textuales previas: M4 fajillas/discreción/planificación del arnés; M7 marcado del conductor en caso L200 GL 2025; M7 acceso a conector Push Start y referencia a M5; M4 conservación de hebras al remachar.
+- Checkpoint previo contenía registros históricos de inicio/implementación, pero no identificaba el HEAD actual; este registro consolida el punto de continuación.
+- Pruebas del commit `8c6b8ae96066e85ecce25cadf99165b10ba31336`: HTML5, QA visual responsive y Pages en ejecución al actualizar este checkpoint; no declarar resultados hasta su cierre. Beta visual de las migraciones anteriores sigue pendiente.
+- Siguiente prioridad: completar triage de los párrafos restantes de Parte VI (incluyendo restricciones de vehículos, procedimiento de apertura y conexiones), luego Parte VII y PDF consolidado; migrar solo brechas confirmadas y no duplicar contenido ya cubierto.
