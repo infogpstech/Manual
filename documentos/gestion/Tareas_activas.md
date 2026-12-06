@@ -1695,3 +1695,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Se verificó que el workflow ya contiene pasos para publicar `docx-media-verified` (221 medios), `docx-media-nonstandard` (10 recursos) y `manual-assets-current` (imágenes referenciadas por M1–M12).
 - El run histórico anterior terminó antes de publicar estos artefactos; se actualiza el marcador documental del workflow para ejecutar la versión que sí contiene los pasos de comparación.
 - Próximo: usar esos artefactos para cotejo por SHA, dimensiones y comparación visual; no descargar el ZIP global de fuentes.
+
+
+
+### MAN-MEDIA-FUEL-IGNITION-001 — binarios integrados
+- **Estado:** medios integrados en M7; verificación visual Beta pendiente.
+- Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
+- M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
+- Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.

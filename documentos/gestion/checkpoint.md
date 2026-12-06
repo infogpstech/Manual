@@ -823,3 +823,11 @@
 - Se confirmó que el workflow incluye pasos de publicación de 221 DOCX verificados, 10 medios no estándar y todos los assets referenciados por M1–M12; esos pasos no existían en la versión ejecutada por el run histórico previo.
 - Se agregó comentario identificador sin efecto funcional para disparar la extracción actualizada por push.
 - Siguiente: revisar run nuevo y recuperar solo los tres artefactos selectivos; comparar por hash/dimensiones y visualmente contra los 37 recursos históricos.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
