@@ -1,5 +1,17 @@
 # Checkpoint de continuidad — Manual
 
+## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — cotejo de medios y revisión responsive estática (2026-12-05)
+- HEAD de inicio verificado: `5ec6fde963f09a5ed866ce10f8f0e89062ce4114`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Comparación: 2,493 commits ahead / 4 behind; no se sincroniza ni modifica main.
+- Fuente primaria image25 extraída del artifact `15933803623`: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`. Se verifican los siete testigos y la precaución integrada.
+- WebP candidato reproducido desde image25 con calidad 88/método 6: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; decodificación PASS, RIFF declarado = 33,328 B, dimensiones 889×523 y revisión visual PASS.
+- Cotejo visual de image26–image30 contra el bloque vigente de M3: image26 corresponde al diagrama del habitáculo ya publicado como `m1_inspeccion_de_vehiculo_12.png`; image27=image29 son el mismo grupo de seis funciones ya representado por `m1_inspeccion_de_vehiculo_14.png`; image28=image30 son el mismo grupo de controles ya representado por `m1_inspeccion_de_vehiculo_15.png`. No se detecta una brecha que justifique duplicar esos grupos.
+- M3 HTML conserva la referencia/alt de testigos y las tres figuras ya existentes. CSS revisado: `.dashboard-warning-layout` usa grid adaptable, ancho máximo 680 px, columna lateral de 96 px (72 px hasta 480 px), y la imagen se ajusta al 100% sin alterar proporción. La revisión es estática; no equivale a prueba real en navegador/dispositivo.
+- El WebP primario aún no se publicó: el conector GitHub disponible no expone una acción de transferencia directa de archivo binario y no se simula un commit de asset. El blob productivo truncado `662b9d5544cebf14fe07e9a6ccd186e1a5241c43` permanece sin cambios. No se modificaron HTML/CSS ni recursos productivos.
+- Estado: fuente primaria y candidato validados; cotejo de image26–30 sin duplicación completado; publicación binaria y Beta responsive real pendientes. Auditoría/plan/tareas/Beta/matriz/changelog previos conservan sus registros; actualizar con el cierre de publicación.
+- Próximo: resolver una ruta de transferencia binaria compatible, reemplazar el WebP manteniendo respaldo, inspeccionar el diff/Code Review y ejecutar revisión visual móvil/escritorio; después continuar con la siguiente brecha no bloqueada de las fuentes Parte II.
+- Checkpoint actualizado desde HEAD `5ec6fde963f09a5ed866ce10f8f0e89062ce4114`.
+
+
 ## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — fuente primaria recuperada (2026-12-05)
 - HEAD de inicio: `f321836b402e3374e2cfd2dd4fe603496bd2285a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. No se modificó main ni se sincronizó la divergencia.
 - Artifact GitHub Actions `15933803623` recuperado. Se extrajo DOCX Parte II image25 y se confirmó el hash primario registrado: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
