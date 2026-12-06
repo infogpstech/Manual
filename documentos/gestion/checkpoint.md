@@ -1407,3 +1407,14 @@
 - Backup M7: blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`.
 - Diff de una frase; comparación y Code Review focalizado PASS. Beta visual pendiente.
 - Siguiente: continuar el triage de los candidatos restantes de Parte III; resolver solo omisiones verificadas y documentar diferencias técnicas no autorizadas.
+
+
+## MAN-CP-MIGRATION-BATCH-PART-III-003 — cierre de lote y continuidad (2026-12-06)
+- HEAD de implementación verificado: `1e81baf863c90e4be8c4e5837e2a39ad32e3e6d2`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin cambios (`9371492ebe968f9b4f6913d1d6f5e319c5e063e9`).
+- Migraciones completadas en M4: fajillas/sujetadores adecuados; condición de que GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles; planificación previa por modelo GPS, funciones y accesorios (micrófono, altavoz, antenas y botón de pánico).
+- Migración completada en M7: marcado de un único conductor, preferentemente pin 30, para distinguir líneas switch/arranque en la configuración específica L200 GL 2025.
+- Commits de auditoría/inicio: `7f9ba882c8fb1f153a3fcc332d75d70de6617e3d`, `1543bc44aae312f81ac976e9324514e6d0248571`, `53d2aaf150fb40a8db60e834efa3721d83d71a6f`. Commits de implementación: `815d85be572820ed212b604fbfcfd5d5f52a58e5`, `3011874fc167b4ffbb39d136b6b308bf8c6287be`, `1e81baf863c90e4be8c4e5837e2a39ad32e3e6d2`.
+- Respaldos exactos M4/M7: `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`, `037b06fb830b5264a76cb4562a22b60938ec8ef0`, `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`. Auditorías y planes individuales registrados; diffs acotados y Code Review focalizado PASS.
+- HTML5 conformance run `47704071255`: SUCCESS. Pages run `47704070187` y QA visual responsive `47704071335`: en ejecución al registrar este checkpoint; no declarar resultados aún.
+- La matriz de las 14 fuentes sigue abierta. Continúa el triage de candidatos de Parte III–VII y el PDF consolidado; las discrepancias técnicas no verificadas permanecen pendientes OEM. No iniciar auditoría visual global antes del cierre textual/gráfico.
+- Siguiente: continuar el cotejo de Parte IV/V y los candidatos restantes de Parte III; integrar solo omisiones confirmadas, con prioridad en contenido fuente→módulo.
