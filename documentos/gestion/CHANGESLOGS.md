@@ -1068,3 +1068,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — cotejo de medios PDF M4/M7
 - Se revisaron 14 medios de páginas 41–42 y 67–73. Se identificaron dos posibles omisiones (diagrama de ubicaciones p.41 y fotografía de ruta p.42); los demás recursos útiles coinciden con assets actuales o son iconos duplicados.
 - Cuatro imágenes aparecen negras al extraerlas. Se añadieron renders de página completa al workflow para verificar el PDF original antes de descartarlas.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
