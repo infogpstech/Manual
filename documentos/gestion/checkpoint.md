@@ -668,3 +668,11 @@
 - Se actualizó el integrador M12 para reinsertar los encabezados 01–06, 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento en cada ejecución; pendiente publicar/verificar.
 - Se añadió el artefacto `device-docx-media` para cotejo directo de los medios Word de ST/Dashcam.
 - No iniciar auditoría visual global hasta cerrar migración de todas las fuentes.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
