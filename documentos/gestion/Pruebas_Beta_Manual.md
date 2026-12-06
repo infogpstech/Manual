@@ -728,3 +728,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar publicación binaria de `ford-territory-2025-fusilera-fisica.webp` y su referencia en M7 tras el workflow.
 - [x] Preparar inserción contextual después de F29, con texto alternativo y pie, sin recreación.
 - [ ] Continuar la migración de figuras originales restantes de Parte V.
+
+
+### MAN-M7-IMG-SOURCE-001 — publicación binaria Ford Territory image17
+- [ ] Confirmar que el workflow publique `assets/images/ford-territory-2025-fusilera-fisica.webp` (no basta con que el script la genere localmente).
+- [ ] Confirmar que la ruta referenciada en M7 exista en el árbol Git.

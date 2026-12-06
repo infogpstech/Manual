@@ -216,7 +216,7 @@ jobs:
           python scripts/integrar_medios_bomba_ignicion_m7.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add modulos/modulo7.html assets/css/style.css assets/images/ford-territory-2025-rele-encendido-ry02.webp assets/images/ford-territory-2025-fusible-encendido-f29.webp assets/images/honda-africa-twin-2022-fusible-bomba-combustible.webp documentos/gestion/checkpoint.md documentos/gestion/Tareas_activas.md documentos/gestion/Pruebas_Beta_Manual.md documentos/gestion/CHANGESLOGS.md
+          git add modulos/modulo7.html assets/css/style.css assets/images/ford-territory-2025-rele-encendido-ry02.webp assets/images/ford-territory-2025-fusible-encendido-f29.webp assets/images/honda-africa-twin-2022-fusible-bomba-combustible.webp assets/images/ford-territory-2025-fusilera-fisica.webp documentos/gestion/checkpoint.md documentos/gestion/Tareas_activas.md documentos/gestion/Pruebas_Beta_Manual.md documentos/gestion/CHANGESLOGS.md
           if git diff --cached --quiet; then
             echo "M7 media already integrated."
           else

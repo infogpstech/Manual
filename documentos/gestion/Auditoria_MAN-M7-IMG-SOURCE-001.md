@@ -159,3 +159,10 @@ Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota T
 - Corrección: añadir image17 a la lista de medios validados y un bloque de inserción independiente e idempotente después de F29; incorporar la figura al HTML en el punto contextual, sin recrearla ni alterar el archivo fuente.
 - Respaldo previo del integrador: blob `57a140ad19ad761e1f7e8e960f9c62906eba0012`.
 - Pendiente: confirmar ejecución del workflow, publicación del asset y referencia en la rama. Este lote es migración de un recurso, no auditoría visual global.
+
+
+## MAN-M7-IMG-SOURCE-001 — ajuste de publicación binaria image17 (2026-12-06)
+- La ejecución del workflow `47668179742` completó extracción y conversión sin error, y el integrador ejecutó el lote M7 correctamente.
+- La inspección del árbol Git posterior confirmó que el HTML referenciaba `ford-territory-2025-fusilera-fisica.webp`, pero el archivo no estaba publicado. Causa: el paso `git add` del workflow enumeraba explícitamente los tres assets anteriores y omitía el nuevo nombre image17.
+- Corrección: añadir el asset image17 a la lista explícita de archivos del commit automático. El nuevo workflow debe confirmar el binario publicado; hasta entonces, no marcar la migración del recurso como terminada.
+- Respaldo exacto del workflow previo: blob obtenido antes de la modificación en este lote; se registra en el historial Git del archivo.

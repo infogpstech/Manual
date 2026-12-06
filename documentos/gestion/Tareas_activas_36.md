@@ -195,3 +195,9 @@ Base protegida: `main` (NO MODIFICAR).
 - Se corrigió el integrador para incluir el recurso y para insertar la figura aunque las otras imágenes del bloque ya existan.
 - Respaldo del integrador previo: blob `57a140ad19ad761e1f7e8e960f9c62906eba0012`.
 - Pendiente: confirmar commit del workflow y asset publicado; seguir con las demás figuras fuente. No iniciar auditoría visual global.
+
+
+## MAN-M7-IMG-SOURCE-001 — corrección publicación image17 (2026-12-06)
+- **Hallazgo:** el workflow completó la conversión de image17, pero no publicó el WebP porque su lista explícita de `git add` no incluía el archivo nuevo. La ruta HTML quedó preparada pero sin binario en el commit automático.
+- **Corrección aplicada:** incluir `assets/images/ford-territory-2025-fusilera-fisica.webp` en la lista de archivos del workflow.
+- **Estado:** pendiente confirmar publicación en la siguiente ejecución; no marcar como migrado hasta verificar blob y referencia.

@@ -559,3 +559,10 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — corrección de publicación image17 (2026-12-06)
+- Último commit antes de la corrección: `1f4908478f83e583f05ab0af2f4e3eb6e005470d`.
+- El workflow `47668179742` terminó sus pasos de extracción y el integrador M7, pero la comprobación del árbol mostró que el nuevo WebP image17 no quedó versionado: faltaba en la lista explícita de `git add`.
+- Se corrige el workflow para incluir el asset. La figura HTML ya está preparada, pero su migración solo se marcará completa cuando el binario aparezca en Git y la ruta quede verificada.
+- La migración integral PDF/DOCX continúa como prioridad; la auditoría visual global sigue aplazada.
