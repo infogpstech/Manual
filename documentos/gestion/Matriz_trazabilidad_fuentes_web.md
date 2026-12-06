@@ -2108,3 +2108,11 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - M5 añade confirmación por etiquetas/conectores/diagrama OEM para CAN/coaxial/fibra óptica; no identificar solo por apariencia ni cortar/probar sin procedimiento autorizado.
 - Commits: M3 `a0cea03696a62249ccd1bdbb789096dfbc3574fb`; M5 `620c60ecf4136b7b28571f7e50cfa7a9c7f2ca4e`.
 - Estado: correcciones estáticas PASS; validación OEM/práctica pendiente.
+
+
+## MAN-CONTENT-PARITY-PART-III-INSTALL-001 — Parte III §VII
+- Fuente: Parte III DOCX, párrafos 163–234.
+- Destinos: M5 (desmontaje de paneles, clips, conectores, almacenamiento) y M4 (ensamble, empalmes, selección y tendido del arnés).
+- Cobertura presente. No generalizar colores, calibres ni ubicaciones de conexiones; prevalecen diagramas OEM y especificaciones de la variante.
+- Ajuste M5: clips rígidos no deben forzarse ni lubricarse con productos genéricos; utilizar solo método/producto compatible aprobado para el material.
+- Estado: Code Review/HTMLParser PASS; Beta práctica pendiente.
