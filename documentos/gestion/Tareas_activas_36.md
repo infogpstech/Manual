@@ -635,3 +635,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PDF-PANEL-REASSEMBLY-001 — checklist de reinstalación de paneles
+- **Fase:** migración textual PDF consolidado → M6.
+- **Fuente:** `Manual Borrador.pdf.txt`, bloque de paridad 548.
+- **Brecha:** M6 cubre desmontaje, pero no una lista explícita para reinstalar paneles, clips, grapas, tornillos y conectores sin dañar ni presionar el arnés.
+- **Migración prevista:** checklist compacto dentro del panel 6.2; remitir a 6.4 para higiene final.
+- **Auditoría:** `Auditoria_MAN-PDF-PANEL-REASSEMBLY-001.md`.
+- **Plan:** `Plan_implementacion_MAN-PDF-PANEL-REASSEMBLY-001.md`.
+- **Backup:** M6 blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

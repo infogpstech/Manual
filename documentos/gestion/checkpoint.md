@@ -1498,3 +1498,12 @@
 - M2 ya cubre sensor de combustible con compatibilidad condicionada y documentación específica; no crear método único.
 - Las pruebas con lámpara incandescente y los cortes BCM no se migran como instrucciones universales; requieren método OEM y evaluación del circuito.
 - Continúa abierta la revisión de candidatos restantes de Parte VII y PDF consolidado.
+
+
+## MAN-CP-MAN-PDF-PANEL-REASSEMBLY-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `78462d4fa057cad8d811778a8fd888a24d256fbb`; rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+- Fuente: PDF consolidado, bloque de paridad 548; destino M6, panel 6.2.
+- Brecha: M6 contiene desmontaje, pero no checklist de reinstalación de paneles/fijaciones/conectores.
+- Backup M6: blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
+- Alcance: añadir checklist compacto sin renumerar acordeones; limpieza remite a 6.4.
+- Próximo: implementar y revisar diff.
