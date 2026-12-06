@@ -41,3 +41,11 @@ Revisar candidatos 61–120, manteniendo prioridad a brechas técnicas no cubier
 - Acumulado: 180/231 revisados; 179 cubiertos/migrados y 1 retenido por privacidad.
 - Pendientes: 51.
 - Próximo: candidatos 181–231.
+
+
+## Cierre de triage — 2026-12-06
+
+- Lotes 1–4 completados: 231/231 candidatos revisados.
+- 230 cubiertos/migrados o clasificados como no universales/específicos de modelo; 1 retenido por privacidad/aviso.
+- No quedan candidatos sin revisar en el conjunto automático de Parte VII.
+- **Estado:** triage cerrado; la decisión sobre el bloque de micrófono oculto queda fuera de la migración hasta revisión de privacidad.

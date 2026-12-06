@@ -1655,3 +1655,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — triage textual Parte VII, lote 3
 - Se revisaron los candidatos 121–180; todos tienen cobertura equivalente en los módulos actuales.
 - Acumulado: 180/231 revisados, 179 cubiertos/migrados y 1 retenido por privacidad; 51 pendientes.
+
+
+## 2026-12-06 — cierre de triage textual Parte VII
+- Se revisaron y clasificaron los 231 candidatos automáticos de Parte VII: 230 cubiertos/migrados o condicionados por modelo; 1 retenido por privacidad/aviso.
+- No se migra la instrucción de ocultamiento del micrófono.

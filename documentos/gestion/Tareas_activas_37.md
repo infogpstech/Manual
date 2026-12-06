@@ -231,3 +231,10 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Confirmar cobertura en M2/M3/M4/M5/M6/M7/M8/M9/M12 para diagnóstico, batería, sistema de carga, arnés, documentación, monitoreo y retiro.
 - **Acumulado:** 180/231 revisados; 179 cubiertos/migrados y 1 retenido por privacidad; 51 pendientes.
 - **Siguiente:** candidatos 181–231.
+
+
+### Cierre MAN-PARTE-VII-TRIAGE-BATCH-001
+- [x] Revisar los 231 candidatos automáticos de Parte VII en cuatro lotes.
+- [x] Confirmar cobertura o migración para 230 candidatos.
+- [x] Registrar el bloque 9 como pendiente de privacidad/aviso; no migrar el requisito de ocultamiento del micrófono.
+- **Estado:** triage textual completado; 231/231 clasificados.

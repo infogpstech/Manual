@@ -128,3 +128,16 @@ Cada cambio productivo cuenta con respaldo exacto, auditoría, plan, registro de
 - Retiro de dispositivos, restauración de circuitos y evaluación de unidad REC/soporte: cubierto en M6/M8/M9.
 - Resultado acumulado: **180/231 revisados; 179 cubiertos o migrados y 1 retenido por privacidad**. Quedan 51 candidatos para triage.
 
+
+
+## Triage textual Parte VII — cierre de los 231 candidatos
+
+- Lote 1: 60 revisados; 59 cubiertos/migrados y 1 retenido por privacidad.
+- Lote 2: 60 revisados; 60 cubiertos.
+- Lote 3: 60 revisados; 60 cubiertos.
+- Lote 4: 51 revisados; 51 cubiertos.
+- Total: **231/231 revisados; 230 cubiertos/migrados o clasificados como no universal/modelo-específico; 1 retenido por privacidad/aviso**.
+- El bloque de micrófono oculto no se incorpora como instrucción de ocultamiento. La ubicación del micrófono se mantiene sujeta a autorización del servicio y requisitos de privacidad aplicables.
+- No se identificó otra omisión textual segura durante el triage.
+
+**Estado:** triage textual Parte VII completado; pendiente únicamente la resolución de privacidad del bloque señalado.

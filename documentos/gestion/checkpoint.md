@@ -1764,3 +1764,10 @@
 - Acumulado: 180/231; 179 cubiertos/migrados y 1 retenido por privacidad; 51 pendientes.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
 - Próximo: candidatos 181–231.
+
+
+## MAN-CP-MAN-PARTE-VII-TRIAGE-BATCH-001 — cierre (2026-12-06)
+- 231/231 candidatos textuales de Parte VII revisados.
+- 230 cubiertos/migrados o clasificados como específicos/no universales; 1 retenido por privacidad/aviso (micrófono oculto).
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
+- Siguiente prioridad: triage de otras fuentes Word y del PDF consolidado; el candidato GV50LAU sigue pendiente de confirmación operativa/OEM.

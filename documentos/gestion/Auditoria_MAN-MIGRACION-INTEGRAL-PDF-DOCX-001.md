@@ -337,3 +337,10 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - Lotes 1–3: 180/231 candidatos revisados.
 - 179 cubiertos o migrados; 1 retenido por privacidad/aviso.
 - Quedan 51 candidatos; siguiente lote 181–231.
+
+
+## Cierre del triage Parte VII y primera pasada PDF
+
+- Parte VII: 231/231 candidatos automáticos revisados; 230 cubiertos/migrados o clasificados por especificidad/no universalidad; 1 retenido por privacidad/aviso.
+- PDF consolidado: primera pasada de 288 candidatos automáticos revisada en cinco lotes; se detectó el candidato de modelo GV50LAU (bloques 54–56), pendiente de confirmación operativa y ficha OEM. No se añadirá su pinout hasta resolver esa dependencia.
+- El triage de las demás partes Word continúa; no se declara terminada la migración integral.
