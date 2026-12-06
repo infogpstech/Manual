@@ -1497,3 +1497,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — preparación previa del arnés del parlante
 - M2 §2.3.4 incorpora la preparación previa de los conductores de señal para trabajos fuera del taller, condicionada al método de unión aprobado.
 - No se universaliza la soldadura; se mantienen pinouts y contenido existente.
+
+
+## 2026-12-06 — completar el primer paso de recepción del vehículo en M3
+- M3 §3.1.3 incorpora saludo cordial y presentación profesional antes de la inspección y el registro.
+- Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.

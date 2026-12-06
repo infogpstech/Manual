@@ -2012,3 +2012,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Fuente: Parte II, párrafos 189–190. Destino: M3 §3.1.3.
 - Brecha confirmada: saludo al cliente y presentación formal del técnico como primer paso de recepción.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M3-RECEPTION-001/modulo3.html`; auditoría y plan creados.
+
+
+### Cierre MAN-M3-RECEPTION-001 — saludo y presentación en la recepción (2026-12-06)
+- [x] Añadir saludo cordial y presentación profesional al inicio de M3 §3.1.3.
+- [x] Mantener la secuencia de recepción existente y no añadir requisitos comerciales.
+- [x] Diff acotado y Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.

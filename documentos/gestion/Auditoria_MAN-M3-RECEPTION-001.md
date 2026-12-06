@@ -17,3 +17,12 @@ Cotejo directo de párrafos 189–190; backup exacto; diff de un párrafo; Code 
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M3 §3.1.3 incorpora un párrafo inicial para saludar al cliente, presentarse profesionalmente y mantener comunicación respetuosa antes de inspección/registro.
+- Diff: un párrafo añadido en el punto correcto; sin cambios de imágenes, IDs, enlaces, estilos, JavaScript ni otras secciones.
+- Code Review focalizado: PASS; al retirar el párrafo nuevo se recupera exactamente el archivo previo.
+- Inspección estática del contexto: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.

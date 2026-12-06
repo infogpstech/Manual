@@ -1293,3 +1293,12 @@
 - Parte II, párrafos 189–190, describe saludo cordial y presentación formal del técnico. M3 §3.1.3 no lo expresa antes de las verificaciones de recepción.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M3-RECEPTION-001/modulo3.html`, blob `cbaf01f78fe5bb4b45f7cd374f6036e9921dbfd7`; auditoría y plan creados.
 - Próximo: añadir un párrafo breve al inicio de §3.1.3 y registrar diff/Code Review.
+
+
+## MAN-CP-M3-RECEPTION-001 — implementación de saludo y presentación (2026-12-06)
+- Commit de auditoría/respaldo: `f188b705ef8789eb98f1cf3be804fa5e8799c72e`.
+- M3 §3.1.3 incorpora saludo cordial, presentación profesional y comunicación respetuosa antes de inspección y registro.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M3-RECEPTION-001/modulo3.html`, blob `cbaf01f78fe5bb4b45f7cd374f6036e9921dbfd7`.
+- Diff: un párrafo añadido; Code Review focalizado PASS; sin cambios ajenos.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar cotejo de omisiones confirmadas de Parte II y fuentes restantes.
