@@ -431,3 +431,15 @@
 - Precisión documental añadida en M7 §7.1, commit deb9586f01fcd6d92e47421d19a8920fe77f5b5b: se conserva y señala explícitamente la discrepancia interna de la fuente L200 entre los párrafos 268 (30–86) y 288 (85–30); queda pendiente cotejo de figura original/diagrama exacto, sin resolver por inferencia.
 
 - Registro de tareas actualizado tras el hallazgo de discrepancia L200: commit d7f847bfca45e5ceb4b459b94663cc9d3aa4beb8. La tarea MAN-M7-IMG-SOURCE-001 continúa ABIERTA.
+
+
+## MAN-CP-M7-CONTENT-PRESERVATION-2026-12-06 — norma de conservación y fusilera Ford
+
+- Rama: redesign/manual-ux-2026-11-30. La rama main permanece protegida y sin cambios.
+- Norma añadida a documentos/gestion/NORMAS_DESARROLLO.md: conservar contenido e imágenes de los documentos originales; solo retirar duplicados u obsoletos demostrados y documentados. Las dudas no autorizan eliminación.
+- La trazabilidad de Word/PDF se mantiene solo en registros internos; el manual publicado no debe mencionar los archivos, párrafos o IDs de imágenes.
+- Commits: norma 175728d231be61fa900d491cf4e79ac91baf8a20; limpieza editorial M7 e9edc15d97308e242cffb33de306f075a2f076f7; tareas 370c5904334abaa5975d5927665bd1342448cf2f; Beta 6a4afc2c64b1ff2d87521b44f594d1df69cc22ee; changelog 38131f9bb2a9910f9cecc88c24a8fa18b91f59de; auditoría 66b31301f2dc5b1b8c0580dedc2a92a5c4025d2c; plan 3576739f5bafa1134602607dec8257581c47ae34.
+- Ford Territory 2025: image17.png inspeccionada y reconocida como fotografía física de la fusilera, con relés/fusibles visibles y señalamiento original. El binario no está incorporado todavía en assets/images; no se añadió una referencia HTML rota. Pendiente transferir el original y publicarlo junto a las referencias RY02/F29.
+- M7 quedó sin referencias textuales a Word, PDF, Parte V, "documento fuente" o "material fuente". La trazabilidad está en este checkpoint y auditoría.
+- Próxima tarea inmediata: incorporar el archivo binario original de la fotografía Ford Territory y revisar la imagen que el usuario reporta como negra; luego seguir con figuras faltantes de bomba, ignición, BCM, START, Kill Switch y CDI/ahogador.
+- No se declara terminada la migración visual ni ejecutada la revisión Beta móvil/escritorio.
