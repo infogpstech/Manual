@@ -1366,3 +1366,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — diagnóstico de staging de medios WDP
 - El integrador WDP añade staging forzado y reportes de referencias HTML, tamaño de assets, estado Git y diff staged; no permite terminar en éxito si los medios siguen ausentes y no hay cambios registrados.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
