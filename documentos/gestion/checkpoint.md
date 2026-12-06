@@ -374,3 +374,10 @@
 - Auditoría LOTE31 cerrada para la corrección documental/estática (commit `fec00da7ba76ffe8a487ac0e204960ace24474b4`); se mantienen explícitamente pendientes la validación OEM y la Beta visual/vehículo.
 
 - Plan LOTE31 actualizado a COMPLETADO para la corrección documental (commit `2148c5b0440bcd52abfe20155bb21b0729a5ce2c`). Siguiente: continuar los puntos restantes de MAN-SRC-007 (prueba de cable sospechoso, simulación de pestillo, afirmación de corte de arranque en carretera, mediciones/Push Start y numeración), sin alterar contenido hasta auditar cada uno.
+
+
+## MAN-SRC-007A — inicio (2026-12-06)
+- Auditoría creada: `Auditoria_MAN-SRC-007A.md`, commit `9654dc4fde92fa0bb808bb39c88bbc132c6c6620`.
+- Alcance: corregir la frase ambigua «El más seguro en carretera» para el bloqueo de arranque y sustituir «Puntee el cable sospechoso» por medición no invasiva en punto autorizado.
+- Respaldo exacto M7: blob `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`.
+- Valores ON/START, cableado, diagramas y procedimientos específicos siguen fuera de alcance hasta validación OEM.
