@@ -29,3 +29,12 @@ Migrar la inspección visual y comprobación de un fusible sospechoso, conservan
 - Solo se modifica la sección prevista.
 
 **Estado:** listo para implementación.
+
+
+## Cierre — 2026-12-06
+
+- Secuencia de inspección y comprobación añadida en M7.
+- Se condiciona el uso de instrumentos al procedimiento OEM y se prohíbe la prueba de continuidad con el circuito energizado.
+- Se conserva la sustitución por el mismo formato y capacidad, sin puentes ni mayor amperaje.
+- Diff aditivo, sin eliminaciones; Code Review focalizado PASS.
+- Beta móvil/escritorio pendiente.

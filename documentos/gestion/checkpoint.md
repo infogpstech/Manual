@@ -1696,3 +1696,12 @@
 - Backup exacto M7: blob `251ffadde407ea560697b24523063f422dd03d8d`.
 - Límites: no universalizar llave/tierra/indicador de prueba; continuidad solo con circuito desenergizado según OEM; no desconectar batería como paso general; no aumentar amperaje ni puentear.
 - Próximo: añadir la subsección y verificar el diff.
+
+
+## MAN-CP-MAN-PARTE-VII-FUSE-TEST-001 — migración completada (2026-12-06)
+- M7 incluye inspección visual, uso condicionado de probador/multímetro y sustitución por el mismo formato/capacidad OEM.
+- No se universalizaron posición de llave, tierra de referencia ni patrón de iluminación de un extremo.
+- Commit de implementación: pendiente de publicación en este registro.
+- Backup exacto M7: blob `251ffadde407ea560697b24523063f422dd03d8d`; diff aditivo, sin eliminaciones.
+- Code Review focalizado PASS; Beta de lectura móvil/escritorio pendiente.
+- Siguiente: continuar el cotejo visual del lote A de medios Word (Partes VII y VI).

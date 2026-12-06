@@ -165,3 +165,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-VII-FUSE-TEST-001.md`.
 - **Backup M7:** blob `251ffadde407ea560697b24523063f422dd03d8d`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VII-FUSE-TEST-001 — inspección y comprobación de fusibles
+- [x] Añadir inspección visual y comprobación con instrumento adecuado según OEM.
+- [x] Condicionar la continuidad a circuito desenergizado.
+- [x] Mantener sustitución por mismo formato/capacidad; sin mayor amperaje, adaptaciones ni puentes.
+- [x] Comparar contra backup y realizar Code Review focalizado PASS.
+- [ ] Validación Beta móvil/escritorio pendiente.
+- **Estado:** migración textual implementada.

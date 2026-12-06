@@ -47,3 +47,18 @@ No se fijará una posición de llave, tierra de referencia o patrón de luces co
 4. Añadir prueba Beta de lectura en móvil/escritorio.
 
 **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+## Cierre de implementación — 2026-12-06
+
+- M7 incorpora una secuencia de comprobación visual e instrumental de un fusible sospechoso.
+- La inspección visual no se considera concluyente por sí sola; el uso del probador/multímetro queda sujeto a las instrucciones del instrumento y del fabricante.
+- La continuidad se mide solo con el circuito desenergizado según el procedimiento OEM.
+- La sustitución exige el mismo formato y capacidad; no se permite aumentar amperaje, adaptar formatos ni puentear.
+- No se universalizaron la posición de llave, la tierra de referencia ni el patrón de iluminación de un extremo.
+- Diff contra backup `251ffadde407ea560697b24523063f422dd03d8d`: una subsección nueva, sin eliminaciones.
+- Code Review focalizado: **PASS**.
+- Pendiente: validación Beta de lectura en móvil/escritorio.
+- Commit de implementación: se registrará en el checkpoint de cierre.
+
+**Estado:** migración textual implementada; Beta pendiente.

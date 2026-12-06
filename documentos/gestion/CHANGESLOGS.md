@@ -1615,3 +1615,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se abre la migración del procedimiento de inspección visual y comprobación de fusibles desde las imágenes 20–21 de Parte VII hacia M7.
 - La implementación condicionará posición de llave, tierra de referencia y uso de instrumentos al procedimiento OEM; continuidad solo con circuito desenergizado.
 - Se registra el commit `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220` de formatos físicos de fusibles (HTML5 PASS; QA responsive en ejecución).
+
+
+## 2026-12-06 — implementación MAN-PARTE-VII-FUSE-TEST-001
+- M7 incorpora la inspección visual y comprobación de fusibles con instrumentos adecuados según OEM.
+- La continuidad solo se verifica con el circuito desenergizado; la sustitución exige el mismo formato y capacidad.
+- No se permiten puentes, adaptaciones ni fusibles de mayor amperaje.
+- Cambio aditivo, backup exacto y Code Review focalizado PASS; Beta pendiente.
