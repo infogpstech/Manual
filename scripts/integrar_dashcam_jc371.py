@@ -81,15 +81,34 @@ def main():
      cur['parts'].append(table+'</tbody></table></div>')
   flush()
   if not sections or not seen: raise SystemExit('BLOCKING: no se recuperó contenido o imagen del DOCX')
+  # Preservar el encabezado fuente 1.2, que aparece dentro del bloque de tabla en algunas versiones DOCX.
+  if not any('1.2 Indicación de luces LED' in part for section in sections for part in section['parts']):
+   first=next((section for section in sections if section['title'].startswith('1.1 Descripción')),None)
+   if first is None: raise SystemExit('BLOCKING: falta sección 1.1 para insertar encabezado 1.2')
+   pos=next((i for i,part in enumerate(first['parts']) if 'Estados de los indicadores LED' in part),None)
+   if pos is None: raise SystemExit('BLOCKING: falta tabla de indicadores LED para insertar encabezado 1.2')
+   first['parts'].insert(pos,'<h3>1.2 Indicación de luces LED</h3>')
  main=['<main>']
  for i,s in enumerate(sections,1):
   main.append('<button class="accordion" type="button">'+e(s['title'])+'</button><div class="panel" id="m12-'+slug(s['title'])+'-'+str(i)+'"><div class="text-block">'+'\n'.join(s['parts'])+'</div></div>')
+ def inject_before(prefix, headings):
+  idx=next((i for i,section in enumerate(sections) if section['title'].startswith(prefix)),None)
+  if idx is None: raise SystemExit('BLOCKING: no se encontró sección destino para encabezados '+prefix)
+  main[1+idx:1+idx]=['<div class="text-block"><h3>'+e(title)+'</h3></div>' for title in headings]
+ inject_before('1.1 Descripción',['01 / Descripción General'])
+ inject_before('2.1 Accesorios',['02 / Componentes'])
+ inject_before('4.1 Nota',['03 / Información de operación','04 / Instalación','4.1 Avisos'])
+ inject_before('1. Verificación de la alimentación',['4.7 Pruebas de funcionamiento'])
+ inject_before('5.1 Operación básica',['05 / Funciones Básicas'])
+ inject_before('6.1 Registro de la información',['06 / Orden de trabajo'])
  main.append('<button class="accordion" type="button">Consideraciones finales</button><div class="panel" id="m12-consideraciones-finales"><div class="text-block"><p>La correcta instalación de un dispositivo GPS o de una dashcam depende de la aplicación adecuada de los procedimientos descritos en este manual. Cada etapa, desde la planificación del arnés y la identificación de los circuitos hasta la verificación del funcionamiento, contribuye a obtener una instalación segura, confiable y de apariencia profesional.</p><p>Las características eléctricas y la distribución del cableado pueden variar entre fabricantes y modelos de vehículos. Por ello, antes de realizar cualquier conexión, se recomienda verificar el funcionamiento de cada circuito mediante las herramientas de medición correspondientes y adaptar el procedimiento a las condiciones específicas del vehículo.</p><p>Este manual constituye una guía de referencia para las instalaciones descritas. Cuando se presenten configuraciones no contempladas o sistemas electrónicos con características particulares, el procedimiento deberá complementarse con la documentación técnica del fabricante y las buenas prácticas de instalación automotriz.</p><p>La aplicación consistente de estas recomendaciones contribuirá a mejorar la calidad de las instalaciones, reducir errores de conexión y facilitar futuras labores de diagnóstico, mantenimiento o reemplazo de los equipos.</p></div></div>')
  main.append('</main>')
  doc=BASE.read_text(encoding='utf-8')
  doc=re.sub(r'<title>.*?</title>','<title>12. Dashcam JC371 | Manual Técnico GPS</title>',doc,count=1,flags=re.S)
  doc=re.sub(r'(<header[^>]*>.*?<h1[^>]*>).*?(</h1>)',r'\g<1>12. Dashcam JC371\g<2>',doc,count=1,flags=re.S)
  doc=re.sub(r'<main>.*?</main>','\n'.join(main),doc,count=1,flags=re.S)
+ required_headings=['01 / Descripción General','1.2 Indicación de luces LED','02 / Componentes','03 / Información de operación','04 / Instalación','4.1 Avisos','4.7 Pruebas de funcionamiento','05 / Funciones Básicas','06 / Orden de trabajo']
+ if any(title not in doc for title in required_headings): raise SystemExit('BLOCKING: falta encabezado fuente en M12')
  if '.pdf' in doc.lower(): raise SystemExit('BLOCKING: referencia PDF detectada en M12')
  OUT.write_text(doc,encoding='utf-8')
  if len(seen)<1 or image_count<1: raise SystemExit('BLOCKING: sin imágenes contextuales')
@@ -101,15 +120,15 @@ def main():
  audit.write_text('\n'.join(lines)+'\n',encoding='utf-8')
  cp=Path('documentos/gestion/checkpoint.md'); old=cp.read_text(encoding='utf-8')
  if '## MAN-MODULE-JC371-001 — M12 integrado' not in old: cp.write_text(old+'\n\n## MAN-MODULE-JC371-001 — M12 integrado\n- Se genera modulos/modulo12.html desde el DOCX fuente, con '+str(len(sections))+' secciones, '+str(image_count)+' referencias de imagen y '+str(len(seen))+' WebP únicas.\n- Inventario y SHA-256: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.\n- QA pendiente; ubicación de montaje no se declara definitiva.\n',encoding='utf-8')
- task=Path('documentos/gestion/Tareas_activas_28.md'); t=task.read_text(encoding='utf-8')
+ task=Path('documentos/gestion/Tareas_activas_36.md'); t=task.read_text(encoding='utf-8')
  if '### MAN-MODULE-JC371-001 — M12 integrado' not in t: task.write_text(t+'\n\n### MAN-MODULE-JC371-001 — M12 integrado\n- Estado: implementación generada desde DOCX; QA pendiente.\n- Texto, tablas e imágenes se trasladan en contexto; '+str(image_count)+' referencias visuales, '+str(len(seen))+' medios WebP únicos.\n- Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.\n- Ubicación de montaje pendiente de validación; OBD2 opcional; SOS/relé remoto excluidos.\n',encoding='utf-8')
  ch=Path('documentos/gestion/CHANGESLOGS.md'); c=ch.read_text(encoding='utf-8')
- if 'MAN-MODULE-JC371-001 | M12' not in c: ch.write_text(c+'\n\n| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |\n',encoding='utf-8')
+ if 'MAN-MODULE-JC371-001 | M12' not in c: ch.write_text(c+'\n\n| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |\n',encoding='utf-8')
  beta=Path('documentos/gestion/Pruebas_Beta_Manual.md'); b=beta.read_text(encoding='utf-8')
  if '## M12 — Dashcam JC371' not in b: beta.write_text(b+'\n\n## M12 — Dashcam JC371\n- [ ] Revisar texto, tablas e imágenes frente al DOCX y PDF fuente.\n- [ ] Verificar carga y ampliación de imágenes en 360/390/768/1366 px.\n- [ ] Verificar navegación, teclado, axe y ausencia de visor PDF.\n- [ ] Validar ubicación de montaje antes de presentarla como definitiva.\n',encoding='utf-8')
  readme=Path('README.txt'); r=readme.read_text(encoding='utf-8').replace('once módulos','doce módulos').replace('once páginas HTML','doce páginas HTML');readme.write_text(r,encoding='utf-8')
  subprocess.run(['git','config','user.name','github-actions[bot]'],check=True);subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
- subprocess.run(['git','add','modulos/modulo12.html','assets/images','documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md','documentos/gestion/Pruebas_Beta_Manual.md','README.txt'],check=True)
+ subprocess.run(['git','add','modulos/modulo12.html','assets/images','documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_36.md','documentos/gestion/CHANGESLOGS.md','documentos/gestion/Pruebas_Beta_Manual.md','README.txt'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:
   subprocess.run(['git','commit','-m','feat(manual): integrar Dashcam JC371 como modulo 12'],check=True)
   # Sincronizar cambios remotos antes de publicar el módulo; otro paso puede avanzar la rama.

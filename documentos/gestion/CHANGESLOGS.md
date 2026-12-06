@@ -1025,3 +1025,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-06 — revisión de medios PDF de dispositivos
+- Se corrigió el inventario: 43 medios PDF únicos (38 Dashcam, 5 ST-907), no 14.
+- M11 integra la fotografía interna del ST-907 desde un medio PDF incrustado independiente, con hash verificado; no se usan capturas de página completa.
+- Se clasifican como no técnicos el logotipo y la imagen negra sin información; el formulario manuscrito se considera representado por el formulario de trabajo sin datos manuscritos.
+- Los 38 medios únicos Dashcam siguen pendientes de comparación contra DOCX/M12.
+- Se corrigió el integrador M12 para conservar los encabezados fuente en cada generación; publicación pendiente.

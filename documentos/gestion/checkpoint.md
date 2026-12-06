@@ -659,3 +659,12 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-DEVICE-PDF-MEDIA-001 — checkpoint (2026-12-06)
+- Inventario corregido de medios PDF únicos ST/Dashcam: 43 (38 Dashcam, 5 ST-907). El recuento anterior de 14 era incorrecto.
+- M11: se prepara integración de fotografía interna ST-907 desde PDF p.1 image1, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`; diagrama de arnés ya representado; formulario manuscrito no se duplica; logo y figura negra se excluyen como no técnicos.
+- M12: 38 medios PDF únicos pendientes de cotejo con los 33 medios raster DOCX y las 29 referencias actuales del módulo.
+- Se actualizó el integrador M12 para reinsertar los encabezados 01–06, 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento en cada ejecución; pendiente publicar/verificar.
+- Se añadió el artefacto `device-docx-media` para cotejo directo de los medios Word de ST/Dashcam.
+- No iniciar auditoría visual global hasta cerrar migración de todas las fuentes.

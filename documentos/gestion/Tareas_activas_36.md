@@ -270,3 +270,11 @@ Base protegida: `main` (NO MODIFICAR).
 - Workflow `47672550114`: extracción e inventario SUCCESS (752 filas; 330 PDF únicos; 261 DOCX medios; 156 duplicados; 0 errores).
 - El paso de publicación selectiva ST/Dashcam falló por usar `"\\t"` como delimitador literal. Se corrigió a `delimiter=chr(9)`; falta confirmar artefacto en el siguiente run.
 - M8: se aplicó lote textual PDF pp.110–115 (batería interna, reubicación autorizada, antena externa si procede, aislamiento GPS/restauración, 30/87a condicionados, cable blanco/café-pin85 condicionado, botón de pánico). Publicación pendiente de commit actual.
+
+
+## MAN-DEVICE-PDF-MEDIA-001 — cotejo de imágenes PDF de ST-907 y Dashcam (2026-12-06)
+- **Estado:** comparación parcial; M11 recibe una imagen nueva; M12 pendiente de cotejo integral.
+- Inventario corregido: 43 medios PDF únicos (38 Dashcam + 5 ST-907), no 14.
+- M11: integrar fotografía interna del ST-907 PDF p.1 image1, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`; verificar visualmente que el arnés existente corresponde a PDF p.1 image2; conservar formulario sin datos manuscritos; omitir logo y recurso negro sin contenido.
+- M12: cotejar los 38 medios PDF únicos con los medios DOCX y las 29 referencias actuales del módulo. Priorizar diagrama de componentes p.2, diagramas eléctricos/accesorios p.6, fusilera/instalación pp.7–9, cámaras adicionales pp.10–11 y registros/LED pp.12–14. No declarar migración PDF completa hasta resolver cada recurso.
+- Artefacto `device-docx-media` pendiente de publicación para cotejo directo.

@@ -109,3 +109,11 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Falló el paso adicional de publicación selectiva de medios PDF únicos de GPS Tracker ST/Dashcam por un delimitador TSV de dos caracteres (`"\\t"`), no por ausencia de imágenes ni por fallo de extracción.
 - Corrección aplicada al workflow: usar `delimiter=chr(9)`. El siguiente run debe publicar el artefacto `device-pdf-unique-media` y confirmar las 14 imágenes únicas de ambos manuales.
 - M8 recibió el lote de texto de PDF pp.110–115; M9 ya cubría la reactivación de p.109. Respaldo previo M8: `addddcfd0ea55a5155b927f14a82be13d93e7f7b`.
+
+
+## Cotejo de medios PDF de manuales de dispositivo (2026-12-06)
+- Corrección de inventario: el artefacto selectivo contiene 43 medios PDF únicos, 38 de Dashcam JC371 y 5 de GPS Tracker ST-907; el recuento inicial de 14 queda invalidado.
+- M11: la fotografía interna del ST-907 (PDF p.1 image1) no estaba en el módulo; se integra como recurso incrustado independiente, con SHA-256 verificado. El diagrama de arnés ya está representado y el formulario lleno se considera cubierto por el formulario sin datos manuscritos.
+- M12: los 38 medios únicos del PDF deben cotejarse con los medios DOCX y las 29 referencias actuales; varios son diagramas/fotos técnicos que podrían no estar representados.
+- Se amplía el workflow para publicar también los medios DOCX originales de ST/Dashcam, permitiendo comparación directa sin descargar el artefacto completo.
+- El integrador M12 fue actualizado para restituir la jerarquía fuente en cada ejecución; la generación anterior había reemplazado los encabezados insertados manualmente.

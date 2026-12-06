@@ -199,3 +199,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - El integrador M12 actual procesa DOCX, no PDF. El bloque de consideraciones finales se considera texto editorial provisional hasta cotejarlo con el medio PDF.
 - Workflow actualizado para publicar los medios PDF únicos de ST/Dashcam de forma selectiva.
 - M12 recibe los encabezados fuente faltantes para conservar la jerarquía 01–06 y las subsecciones 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento.
+
+
+## Medios PDF exclusivos de manuales de dispositivo — actualización 2026-12-06
+- El inventario corregido de ST-907 y Dashcam contiene 43 medios PDF únicos (38 Dashcam y 5 ST-907).
+- Se integra la fotografía interna del ST-907 cuando se confirme la ejecución del integrador; se omiten logo, imagen negra sin información y formulario manuscrito ya representado por la plantilla sin datos.
+- Los 38 medios PDF Dashcam deben compararse con los medios Word y las imágenes actuales de M12. La cobertura no se da por cerrada solo por tener 29 referencias HTML.
+- El integrador M12 debe preservar la jerarquía de secciones fuente 01–06 y sus subsecciones en cada regeneración.

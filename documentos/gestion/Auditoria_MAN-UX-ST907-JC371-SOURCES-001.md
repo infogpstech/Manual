@@ -95,3 +95,11 @@ Fuentes:
 - El integrador Dashcam actual no lee el PDF directamente; el bloque `Consideraciones finales` que añade es texto editorial, no una transcripción comprobada del PDF. No se debe atribuir al PDF hasta revisar el medio de página 15.
 - Se amplía el workflow para publicar selectivamente los medios PDF únicos de GPS Tracker ST y Dashcam, sin descargar el artefacto masivo.
 - Pendiente: inspeccionar los 14 medios únicos PDF de los manuales de dispositivo, determinar si image15 añade contenido visual, y ajustar M12 solo si procede. El cotejo visual final sigue aplazado.
+
+
+## Corrección del alcance de medios PDF y M11 (2026-12-06)
+- El artefacto selectivo contiene 43 medios PDF únicos: 38 Dashcam y 5 ST-907 (no 14 como se había registrado inicialmente).
+- En ST-907 se identifica una fotografía interna del equipo en PDF p.1, no presente en las dos figuras actuales de M11. Se añade como recurso independiente con SHA-256 verificado; el diagrama del arnés ya tiene una figura equivalente y el formulario lleno se representa mediante el formulario sin datos manuscritos.
+- El logotipo y la imagen negra sin información no se incorporan como contenido técnico.
+- Dashcam: 38 medios únicos requieren comparación con los medios Word; no se declara cobertura PDF completa.
+- Los encabezados M12 añadidos manualmente fueron reemplazados por el integrador automático. Se actualiza el script para inyectarlos de forma persistente en cada generación; publicación pendiente del siguiente workflow.

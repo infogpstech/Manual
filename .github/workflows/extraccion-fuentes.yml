@@ -230,6 +230,42 @@ jobs:
           path: extraccion/seleccionada/device-pdf-unique-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Prepare DOCX media from device manuals
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          from shutil import copy2
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          output = Path("extraccion/seleccionada/device-docx-media")
+          output.mkdir(parents=True, exist_ok=True)
+          wanted = {"GPS Tracker ST.docx", "Dashcam_JC371_Manual_v2.docx"}
+          selected = []
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["documento"] not in wanted or row["tipo"] != "DOCX_MEDIA":
+                      continue
+                  source = Path(row["medio"])
+                  if not source.is_file():
+                      raise SystemExit(f"Missing DOCX media: {source}")
+                  target_name = Path(row["documento"]).stem + "__" + source.name
+                  copy2(source, output / target_name)
+                  selected.append({**row, "archivo_publicado": target_name})
+          if not selected:
+              raise SystemExit("No DOCX media found for GPS/Dashcam manuals")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(selected)
+          print(f"Device DOCX media: {len(selected)} files")
+          PY
+      - name: Publish DOCX media from device manuals
+        uses: actions/upload-artifact@v4
+        with:
+          name: device-docx-media
+          path: extraccion/seleccionada/device-docx-media/
+          if-no-files-found: error
+          retention-days: 5
       - name: Integrate verified image16 and image17 into M3
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_infografia_m3.py
@@ -259,7 +295,7 @@ jobs:
           python scripts/integrar_st907_sin_pdf.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add modulos/modulo11.html assets/css/style.css assets/images/st907_referencia_arnes.webp assets/images/st907_orden_trabajo.webp documentos/gestion/checkpoint.md documentos/gestion/CHANGESLOGS.md documentos/gestion/Tareas_activas_28.md documentos/gestion/Pruebas_Beta_Manual.md
+          git add modulos/modulo11.html assets/css/style.css assets/images/st907_referencia_arnes.webp assets/images/st907_orden_trabajo.webp assets/images/st907_dispositivo_interno.jpeg documentos/gestion/checkpoint.md documentos/gestion/CHANGESLOGS.md documentos/gestion/Tareas_activas_36.md documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md documentos/gestion/Pruebas_Beta_Manual.md
           if git diff --cached --quiet; then
             echo "ST-907 ya está integrado; no hay cambios."
           else

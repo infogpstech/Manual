@@ -799,3 +799,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 ### MAN-PDF-DEVICE-MEDIA-SELECTIVE-001
 - [ ] Confirmar que el workflow publique el artefacto `device-pdf-unique-media` tras corregir el delimitador TSV.
+
+
+### M11/M12 — medios PDF únicos de manuales de dispositivo
+- [ ] Confirmar que M11 incluye la fotografía interna del ST-907 con hash fuente verificado.
+- [ ] Confirmar que el diagrama de arnés y el formulario de trabajo del ST-907 están representados; no duplicar el formulario manuscrito.
+- [ ] Cotejar los 38 medios PDF únicos de Dashcam con las imágenes DOCX y M12.
+- [ ] Confirmar que las figuras relevantes de componentes, cableado, fusilera, instalación y cámaras adicionales están representadas.
+- [ ] Confirmar que M12 genera encabezados 01–06 y subsecciones 1.2/4.1/4.7 en cada ejecución del integrador.

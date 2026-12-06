@@ -17,3 +17,16 @@
 - Extracción e inventario: PASS.
 - Publicación selectiva: pendiente de nuevo run tras la corrección.
 - Migración de cualquier imagen PDF única: pendiente de inspección y cotejo contextual.
+
+
+## Corrección de inventario tras inspección del artefacto (2026-12-06)
+- **Total real:** 43 medios PDF únicos, no 14: 38 de `Dashcam_JC371_Manual_v2.pdf` y 5 de `GPS Tracker ST.pdf`. El primer recuento de 14 fue incorrecto y queda sustituido.
+- Se inspeccionó la hoja de contacto y los recursos individuales del ST-907:
+  - p.1 image1: fotografía interna del equipo (8,924 bytes, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`); se integra en M11.
+  - p.1 image2: diagrama del arnés; M11 ya tiene una figura equivalente, pendiente cotejo visual con el original PDF.
+  - p.1 image3: logotipo; elemento de marca decorativo, no se inserta como contenido técnico.
+  - p.2 image2: imagen negra sin información visible; no se migra como contenido.
+  - p.2 image3: formulario con datos manuscritos de ejemplo; M11 ya muestra el formulario de trabajo sin datos manuscritos, por lo que no se duplica el ejemplo rellenado.
+- Dashcam: 38 medios únicos; se observan diagramas de identificación de componentes, accesorios, cableado, fusileras, instalación y cámaras adicionales, además de imágenes de marca/registro. **No se consideran migrados** hasta cotejarlos uno a uno con los 33 medios raster del DOCX y las 29 referencias de imagen actuales de M12.
+- PDF Dashcam p.15 image2 es el logotipo Tracklink; no es contenido técnico y no requiere una figura adicional en M12.
+- El artefacto `device-docx-media` se añade para comparar las imágenes originales DOCX con los medios PDF únicos.

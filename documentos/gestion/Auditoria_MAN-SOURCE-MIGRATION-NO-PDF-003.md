@@ -80,3 +80,10 @@ Auditoría completada sin modificar archivos productivos. Se autoriza iniciar el
 - La página 15 del PDF Dashcam contiene un medio incrustado único `p015_img002_xref146.png` (7,885 bytes; SHA-256 `544394cb2c45fbfdb46d2379b43570b352d65b6c41d0b1f277bd7ed0e2bb14aa`). Su contenido aún no ha sido inspeccionado.
 - Por tanto, la afirmación previa de que el contenido de página 15 estaba recuperado no está demostrada. El bloque genérico se conserva provisionalmente, pero no se presenta como contenido extraído de PDF hasta cotejar la imagen.
 - Se añadió un artefacto selectivo para inspeccionar imágenes PDF únicas de ST/Dashcam. Pendiente validar y migrar el recurso si aporta contenido técnico.
+
+
+## Rectificación de inventario de imágenes y uso de medios PDF incrustados (2026-12-06)
+- El inventario correcto de medios PDF únicos de GPS Tracker ST y Dashcam es 43 (38 Dashcam + 5 ST), no 14.
+- Se autoriza integrar medios PDF incrustados independientes cuando aporten contenido que no esté representado en Word; no se deben insertar capturas de página completa ni visores PDF.
+- M11 incorpora la fotografía interna del ST-907 (PDF p.1 image1) con hash validado. El diagrama de arnés ya está representado y el formulario lleno no se duplica porque M11 conserva el formulario sin datos manuscritos.
+- M12 tiene 38 medios PDF únicos pendientes de comparación contra los medios DOCX; varios contienen diagramas y fotos técnicas que pueden no estar representados.
