@@ -1344,3 +1344,17 @@
 - No existe evidencia OEM, número de parte, boletín ni revisión que permita resolver la contradicción. No se modifica M2 para no promover una reparación potencialmente no autorizada ni comprometer IP67/garantía.
 - Auditoría creada: `Auditoria_MAN-PDF-GV75W-CONNECTOR-001.md`.
 - Siguiente: obtener documentación OEM de la revisión exacta antes de decidir migración.
+
+
+## MAN-CP-MIGRACION-14-FUENTES-002 — continuidad tras lote M2/M3/M5 y PDF (2026-12-06)
+- HEAD auditado antes de esta actualización: `ea985141c83f614bd45b9f87522d1a700da72600`; rama de trabajo `redesign/manual-ux-2026-11-30`.
+- M2: siete brechas confirmadas de Parte VII migradas; respaldos, auditorías, planes, tareas y Code Reviews focalizados registrados.
+- M3: saludo y presentación del técnico añadidos al inicio de la recepción del vehículo.
+- M5: prohibición explícita de cinceles y herramientas de impacto añadida a precauciones de desmontaje.
+- Parte II: ocho candidatos automáticos triageados manualmente; 8/8 resueltos dentro del alcance, dos precisiones migradas.
+- PDF consolidado: dos instrucciones específicas permanecen pendientes OEM: GV58LAU (fusible/orden de terminal negativa) y GV75W (empalme directo por supuesto defecto del conector). No se modificó contenido productivo por falta de documentación oficial.
+- Auditoría global actualizada: `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`.
+- La migración de 14 fuentes no está cerrada. Parte VII conserva 231 candidatos por triage; los candidatos automáticos no se tratan como omisiones confirmadas.
+- No se ejecutó navegador, prueba física ni Beta; las validaciones visuales siguen pendientes.
+- `main` no se modificó; no se hizo merge ni force push.
+- Siguiente: continuar con el cotejo de contenido único del PDF consolidado y las partes restantes, priorizando omisiones reales y validación OEM para discrepancias técnicas.

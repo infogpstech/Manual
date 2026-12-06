@@ -175,3 +175,23 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - 37 medios PDF históricos (11 + 26) extraídos y sin colisiones.
 - Se añaden artefactos selectivos de 221 medios DOCX verificados, 10 medios no estándar y assets actuales referenciados por M1–M12 para cotejo visual/perceptual.
 - La migración histórica sigue abierta hasta clasificar cada recurso.
+
+
+## Adenda de continuidad — lote de contenido faltante y cotejo PDF (2026-12-06)
+
+### Cambios productivos confirmados
+- M2 §2.3.3–2.3.6: siete brechas puntuales de Parte VII migradas (preparación/aislamiento de micrófono; soporte metálico del parlante; ejemplo de buzzer por velocidad configurada; sensor de temperatura en tiempo real y variaciones de carga; aislamiento/verificación de parlante; alcance del sensor de combustible; preparación previa del arnés del parlante).
+- M3 §3.1.3: saludo cordial y presentación profesional del técnico antes de la recepción.
+- M5: prohibición expresa de cinceles y herramientas de impacto al desmontar paneles o clips.
+- Parte II: ocho candidatos automáticos revisados manualmente; 8/8 triageados, con dos precisiones productivas (M3 saludo y M5 cinceles). Auditoría: `Auditoria_MAN-PARIDAD-PARTE-II-001.md`.
+
+### Candidatos del PDF consolidado que no se migran sin OEM
+- GV58LAU p.13: ausencia de fusible aéreo y orden «terminal negativa primero» en versiones sin conector. La frase es ambigua y no aclara si se refiere al arnés GPS o a bornes de batería. Auditoría: `Auditoria_MAN-PDF-GV58LAU-CONNECTION-SEQUENCE-001.md`.
+- GV75W p.14: el PDF ordena empalmes directos por supuesta vulnerabilidad del conector de fábrica; M2 prohíbe esa solución como regla general y requiere validar el arnés/conector. No hay boletín/manual OEM ni revisión que respalde la excepción. Auditoría: `Auditoria_MAN-PDF-GV75W-CONNECTOR-001.md`.
+- Ambos hallazgos permanecen abiertos y no alteran contenido productivo hasta obtener documentación OEM exacta.
+
+### Trazabilidad y alcance
+- Cada cambio productivo cuenta con respaldo exacto, auditoría/plan, tarea, changelog y checkpoint en el commit correspondiente; Code Review focalizado estático PASS.
+- No se declara QA de navegador, prueba física ni Beta para estos cambios.
+- La migración integral de las 14 fuentes sigue ABIERTA. La matriz automática mantiene candidatos que requieren triage humano; Parte VII conserva 231 candidatos no cerrados. No iniciar auditoría editorial/visual global hasta cerrar migración textual y gráfica.
+- Próximo lote: continuar el cotejo de candidatos únicos del PDF consolidado y las fuentes generales, resolviendo solo omisiones confirmadas y dejando las discrepancias técnicas como pendientes OEM.

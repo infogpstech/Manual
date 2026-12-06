@@ -2062,3 +2062,15 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Riesgo: modificar arnés o comprometer estanqueidad IP67/garantía. No universalizar.
 - Auditoría: `Auditoria_MAN-PDF-GV75W-CONNECTOR-001.md`.
 - Próximo: validar con boletín/manual OEM y número de parte antes de cualquier cambio.
+
+
+### MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 — actualización de continuidad 2026-12-06
+- [x] Migrar siete brechas confirmadas de Parte VII en M2 §2.3.3–2.3.6.
+- [x] Migrar saludo/presentación de recepción en M3 §3.1.3.
+- [x] Completar precaución sobre cinceles/herramientas de impacto en M5.
+- [x] Triage manual de los ocho candidatos de Parte II.
+- [x] Registrar dos discrepancias del PDF que requieren documentación OEM (GV58LAU y GV75W), sin publicar instrucciones inseguras/no verificadas.
+- [ ] Continuar triage de candidatos del PDF consolidado y de las demás fuentes.
+- [ ] Cerrar los 231 candidatos automáticos de Parte VII mediante revisión humana.
+- [ ] Completar trazabilidad textual y gráfica de las 14 fuentes.
+- **Estado:** migración integral ABIERTA; prioridad actual, información faltante confirmada y discrepancias OEM.
