@@ -543,3 +543,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Publicar WebP primario; el asset productivo sigue truncado.
 - [ ] Cotejar image26–image30 con recursos M3 y verificar que no se dupliquen figuras.
 - [ ] Ejecutar Beta responsive móvil/escritorio y revisar legibilidad.
+
+
+### M3 — V.5 encendido y preparación del arranque / cotejo primario DOCX
+- [x] Extraer image18–image24 y validar tamaño/SHA-256 contra inventario.
+- [x] Comparar visualmente las siete figuras originales con los recursos vigentes M3; correspondencia de cada paso confirmada.
+- [x] Verificar que WMF/EMF se inspeccionaron mediante copias y que los originales permanecen intactos.
+- [x] Confirmar que no se adopta una secuencia fija de pulsaciones Smart Key; seguir instrucciones OEM del vehículo.
+- [ ] Revisar legibilidad y distribución de las figuras en navegador móvil y escritorio.
+- [ ] Validar el procedimiento en vehículo de prueba autorizado y bajo supervisión.
+- Nota: el cotejo visual de fuente no equivale a prueba práctica ni a aceptación Beta.
