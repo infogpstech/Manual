@@ -795,3 +795,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Recuperado image25 del artifact `15933803623`: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
 - Candidato WebP local desde el PNG primario: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`. Validación de decodificación/RIFF PASS.
 - Se recuperaron image26–image30; image27=image29 e image28=image30 son duplicados exactos. No se publicó binario; la reparación productiva y Beta siguen pendientes.
+
+
+## 2026-12-05 — M3 §3.1.6 / cotejo visual primario V.5
+- Se cotejaron image18–image24 del DOCX Parte II con los siete recursos visuales ya utilizados por M3.
+- Se verificaron tamaños/SHA-256 y se inspeccionaron copias de WMF/EMF sin modificar originales.
+- No se detectaron omisiones visuales relevantes ni se justifican duplicaciones/reemplazos. No se modificó HTML/CSS/assets.
+- Se mantiene Smart Key sujeto al procedimiento OEM. Beta responsive y práctica supervisada continúan pendientes.
