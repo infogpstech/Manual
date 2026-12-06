@@ -518,3 +518,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Corregir los nueve encabezados de sección M12 para mantener jerarquía semántica desde h1.
 - [ ] Repetir axe-core y confirmar que desaparecen las violaciones `list` y `heading-order`.
 - [ ] Revisar los resultados incompletos de iframes y contraste.
+
+
+## MAN-PARTE-III-HARNESS-ROUTING-002 — completar distribución y sujeción del arnés
+- **Fase:** migración textual Parte III → M4.
+- **Requisitos iniciales:** cotejar bloques 114 y 122–124 de Parte III con M4.
+- **Requisitos derivados:** nombrar fajillas/sujetadores adecuados; conservar recorrido del arnés original; indicar que GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles, sin impedir mantenimiento.
+- **Auditoría:** `Auditoria_MAN-PARTE-III-HARNESS-ROUTING-002.md`.
+- **Plan:** `Plan_implementacion_MAN-PARTE-III-HARNESS-ROUTING-002.md`.
+- **Backup:** blob previo M4 `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

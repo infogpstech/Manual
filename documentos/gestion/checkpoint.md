@@ -1358,3 +1358,11 @@
 - No se ejecutó navegador, prueba física ni Beta; las validaciones visuales siguen pendientes.
 - `main` no se modificó; no se hizo merge ni force push.
 - Siguiente: continuar con el cotejo de contenido único del PDF consolidado y las partes restantes, priorizando omisiones reales y validación OEM para discrepancias técnicas.
+
+
+## MAN-CP-MAN-PARTE-III-HARNESS-ROUTING-002 — inicio de migración textual (2026-12-06)
+- HEAD de inicio: `4ee46cbac6e10a7a9462bd0d0df77f3af0173489`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Fuente: Parte III, bloques 114 y 122–124; destino M4, «Distribución, tendido y protección del cableado».
+- Hallazgos: falta especificar fajillas/sujetadores y completar la condición de que los componentes no queden visibles ni fácilmente accesibles. M4 ya cubre el recorrido original, riesgos físicos y no concentración en un solo panel.
+- Backup exacto M4: blob `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`.
+- Auditoría y plan creados. Próximo: cambio acotado a una viñeta y un párrafo; comparar y revisar.
