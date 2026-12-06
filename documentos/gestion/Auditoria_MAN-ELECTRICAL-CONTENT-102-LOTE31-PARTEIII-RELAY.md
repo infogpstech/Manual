@@ -43,3 +43,13 @@ M7 §7.5 exige seleccionar el método según arquitectura eléctrica, documentac
 - Alcance propuesto: retirar de §7.1 las secuencias de conexión y diagramas operativos no validados; conservar explicación funcional general y remitir a §7.5. No alterar la sección independiente de motocicletas ni los diagramas descriptivos de terminales del relé.
 - Calibres/empalmes §2.5: M4 §§4.2–4.3 ya contienen técnicas de empalme, selección de terminal por calibre y criterios de cableado. No trasladar calibre 16/color café ni calibre 22 como asignaciones universales; confirmar especificación de corriente, aislamiento y arnés.
 - Estado de auditoría complementaria: hallazgo confirmado; implementación controlada requerida para eliminar la contradicción publicada.
+
+
+## Resultado de la corrección complementaria (2026-12-06)
+
+- M7 §7.1 commit inicial `a5c148f29a07292711a4c9a4cc9cfae78373017b`; ajuste de enlace a §7.5 commit `7151e761d6c3638423726c67a487f14c15828f8f`.
+- Se retiró el pinout operativo genérico, el caso L200 2025 y las figuras de cableado asociadas. Permanecen las definiciones generales de terminales y la sección de motocicletas.
+- Revisión focalizada del diff: cambios limitados al bloque de configuración básica y a las figuras operativas del caso no validado.
+- Revisión estática del archivo: etiquetas div 32/32, p 63/63, h2 6/6; sin referencias a los tres recursos retirados, sin instrucciones de puente genérico ni menciones L200; anclas internas con destino.
+- Registros actualizados: tareas `b56a304afeb94a58ed69b7102f0bbbb210c0d3e4`; Beta `1246c59b6a480df61b292df142bf8d3af0b14cd8`; changelog `84cd373eede5ec125cc858e439e3ebb64ea279c7`.
+- **Estado:** corrección documental/estática completada. No equivale a validación OEM, prueba física ni Beta visual desplegada.
