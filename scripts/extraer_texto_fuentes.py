@@ -13,6 +13,12 @@ from docx.text.paragraph import Paragraph
 from docx.table import Table
 zipfile.ZipExtFile._update_crc=lambda self,data:None
 ROOT,OUT=Path("documentos/fuentes"),Path("extraccion")
+def relative_key(path):
+ try: rel=path.relative_to(ROOT)
+ except ValueError: rel=Path(path.name)
+ return rel.as_posix().replace("/", "__")
+def text_path(path): return OUT/(relative_key(path)+".txt")
+def media_path(path): return OUT/(relative_key(path)+"_media")
 def clean(s):return " ".join((s or "").replace("\t"," ").replace("\r"," ").split())
 def paragraph_images(p,doc):
  out=[]
@@ -41,11 +47,11 @@ def extract_docx(path):
       vals.extend(f"[IMAGEN: {x}]" for x in paragraph_images(p,doc))
      cells.append(" / ".join(vals))
     lines.append(" | ".join(cells))
- media=OUT/(path.name+"_media");media.mkdir(parents=True,exist_ok=True)
+ media=media_path(path);media.mkdir(parents=True,exist_ok=True)
  with zipfile.ZipFile(path) as z:
   for item in sorted(n for n in z.namelist() if n.startswith("word/media/") and not n.endswith("/")):
    (media/Path(item).name).write_bytes(z.read(item))
- (OUT/(path.name+".txt")).write_text("\n".join(lines).strip()+"\n",encoding="utf-8")
+ text_path(path).write_text("\n".join(lines).strip()+"\n",encoding="utf-8")
 def extract_pdf(path,report):
  doc=fitz.open(path);lines=[]
  for pn,page in enumerate(doc,1):
@@ -64,8 +70,8 @@ def extract_pdf(path,report):
    else:method="OCR_NO_TEXT"
   lines.append(f"===== PAGINA {pn} | {method} =====")
   if txt:lines.append(txt)
-  report.append({"documento":path.name,"pagina":pn,"metodo":method,"caracteres":len(txt),"confianza_media":conf})
- (OUT/(path.name+".txt")).write_text("\n\n".join(lines).strip()+"\n",encoding="utf-8")
+  report.append({"documento":relative_key(path),"pagina":pn,"metodo":method,"caracteres":len(txt),"confianza_media":conf})
+ text_path(path).write_text("\n\n".join(lines).strip()+"\n",encoding="utf-8")
 def self_test():
  import extraer_medios_fuentes as extractor
  from tempfile import TemporaryDirectory
@@ -101,7 +107,7 @@ def self_test():
  print("SELF-TEST PASS: páginas completas excluidas, figuras independientes y orden DOCX.")
 def main():
  OUT.mkdir(parents=True,exist_ok=True);report=[]
- for p in sorted(ROOT.iterdir()):
+ for p in sorted(ROOT.rglob("*")):
   if p.is_file() and p.suffix.lower()==".docx":extract_docx(p)
   elif p.is_file() and p.suffix.lower()==".pdf":extract_pdf(p,report)
  with (OUT/"pdf_ocr_report.tsv").open("w",encoding="utf-8",newline="") as h:

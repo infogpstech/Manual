@@ -42,10 +42,42 @@ def similarity(source_words, target_words):
         return 0.0
     return len(source_words & target_words) / len(source_words)
 
+def source_blocks(raw):
+    raw = raw.replace(chr(92) + "n", chr(10))
+    blocks, current = [], []
+    def flush():
+        value = " ".join(" ".join(current).split())
+        if len(norm(value)) >= 24:
+            blocks.append(value)
+        current.clear()
+    for line in raw.splitlines():
+        line = line.strip()
+        if not line:
+            flush()
+            continue
+        if line.startswith("====="):
+            flush()
+            continue
+        paragraph = re.match(r"^\[PARRAFO\s+\d+\]\s*(.*)$", line)
+        if paragraph:
+            flush()
+            value = paragraph.group(1).strip()
+            if len(norm(value)) >= 24:
+                blocks.append(value)
+            continue
+        if re.match(r"^\[TABLA\s+\d+\]$", line) or line.startswith("[IMAGEN"):
+            flush()
+            continue
+        if line.startswith("["):
+            continue
+        current.append(line)
+    flush()
+    return blocks
+
 def main():
-    source_files = sorted(SRC.glob("Manual Borrador_parte *.docx.txt"))
+    source_files = sorted(p for p in SRC.iterdir() if p.is_file() and p.name.endswith((".docx.txt", ".pdf.txt")) )
     if not source_files:
-        raise SystemExit("No se encontraron los siete TXT DOCX en extraccion/")
+        raise SystemExit("No se encontraron archivos TXT PDF/DOCX en extraccion/")
     modules = {}
     for path in MODULES:
         parser = Parser()
@@ -57,10 +89,9 @@ def main():
     rows, summary = [], defaultdict(Counter)
     for source_path in source_files:
         raw = source_path.read_text(encoding="utf-8", errors="replace")
-        raw = raw.replace(chr(92) + "n", chr(10))
-        for index, source in enumerate((x.strip() for x in raw.splitlines()), 1):
+        for index, source in enumerate(source_blocks(raw), 1):
             n = norm(source)
-            if not source or len(n) < 24 or source.startswith("[") or re.fullmatch("[0-9 .:/-]+", source):
+            if not source or len(n) < 24 or re.fullmatch("[0-9 .:/-]+", source):
                 continue
             source_words = words(source)
             best_score, best_module, best_match = 0.0, "", ""
@@ -89,8 +120,8 @@ def main():
         writer = csv.DictWriter(f, fieldnames=fields, delimiter=chr(9), lineterminator=chr(10))
         writer.writeheader()
         writer.writerows(rows)
-    lines = ["# Auditoría candidata de paridad Word → HTML", "",
-        "Los estados POSIBLE_OMISION y REVISAR_PARAFRASIS requieren cotejo humano. No autorizan copiar automáticamente contenido técnico, inseguro, obsoleto, específico de modelo o sin derechos.", "",
+    lines = ["# Auditoría candidata de paridad PDF/Word → HTML", "",
+        "Incluye extractos PDF y DOCX. Los estados POSIBLE_OMISION y REVISAR_PARAFRASIS requieren cotejo humano; no autorizan copiar automáticamente contenido técnico, inseguro, obsoleto, específico de modelo o sin derechos.", "",
         "Bloques revisados: **" + str(len(rows)) + "**", "",
         "| Fuente | Exactos | Probables | Revisar paráfrasis | Posibles omisiones |",
         "|---|---:|---:|---:|---:|"]
@@ -101,7 +132,7 @@ def main():
         if row["estado"] in {"POSIBLE_OMISION","REVISAR_PARAFRASIS"}:
             lines.append("- **" + row["documento"] + "** bloque " + str(row["indice_bloque"]) + " (" + row["estado"] + ", " + row["puntuacion"] + ", " + (row["modulo_candidato"] or "sin módulo") + "): " + row["texto_fuente"][:240])
     MD.write_text(chr(10).join(lines) + chr(10), encoding="utf-8")
-    print("Paridad Word→HTML:", len(rows), "bloques. Reporte:", OUT, "Resumen:", MD)
+    print("Paridad PDF/Word→HTML:", len(rows), "bloques de", len(source_files), "archivos fuente. Reporte:", OUT, "Resumen:", MD)
     for doc, counts in sorted(summary.items()):
         print(doc, dict(counts))
 

@@ -760,3 +760,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] QR de los cuatro videos conservados como imágenes y enlaces.
 - [ ] Paridad textual Parte V con DOCX/PDF.
 - [ ] Auditoría visual comparativa manual móvil/escritorio, que se realizará después de la migración integral.
+
+
+## MAN-MIGRACION-EXTRACT-ALL-001 — cobertura real de fuentes
+- [ ] Confirmar extracción de los siete DOCX de partes I–VII.
+- [ ] Confirmar extracción del PDF consolidado y los dos PDF históricos.
+- [ ] Confirmar extracción DOCX/PDF de GPS Tracker ST y Dashcam JC371.
+- [ ] Confirmar que el comparador registra bloques de las siete partes (sin descartar `[PARRAFO N]`) y todos los PDF/DOCX disponibles.
+- [ ] Revisar páginas OCR_NO_TEXT, páginas escaneadas y medios PDF pendientes.
+- [ ] Crear matriz final de cobertura antes de modo auditor/editor.

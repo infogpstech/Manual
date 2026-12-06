@@ -12,6 +12,10 @@ OUT = Path("extraccion")
 PDF_OUT = OUT / "pdf_media"
 DOCX_MEDIA = OUT
 REPORT = OUT / "inventario_medios_fuentes.tsv"
+
+def relative_key(path):
+    try: return path.relative_to(ROOT).as_posix()
+    except ValueError: return path.name
 FIELDS = ["documento", "tipo", "pagina", "apartado_contexto", "medio", "formato",
           "bytes", "sha256", "estado", "alternativa_manual"]
 
@@ -107,6 +111,7 @@ def has_meaningful_vector_drawings(page):
 
 
 def extract_pdf(path, rows, seen):
+    doc_label = relative_key(path)
     doc = fitz.open(path)
     folder = PDF_OUT / safe_name(path.name)
     folder.mkdir(parents=True, exist_ok=True)
@@ -143,7 +148,7 @@ def extract_pdf(path, rows, seen):
                         pass
                 extracted[xref] = (data, ext)
             except Exception as exc:
-                add(rows, path.name, "PDF_EMBEDDED", page_no, context,
+                add(rows, doc_label, "PDF_EMBEDDED", page_no, context,
                     f"xref:{xref}", "UNKNOWN", b"", "ERROR_EXTRACCION",
                     f"Revisar página {page_no}, apartado «{context}»; subir como {safe_name(path.stem)}_p{page_no:03d}_img{xref:03d}.png")
                 print(f"WARN PDF {path.name} p.{page_no} xref {xref}: {exc}")
@@ -160,24 +165,24 @@ def extract_pdf(path, rows, seen):
         except Exception:
             pass
         for index, (xref, (data, ext)) in enumerate(sorted(extracted.items()), 1):
-            save_pdf_image(rows, path.name, page_no, index, xref, data, ext, context, seen)
+            save_pdf_image(rows, doc_label, page_no, index, xref, data, ext, context, seen)
         if skipped_fullpage:
             for xref, coverage in skipped_fullpage:
-                add(rows, path.name, "PDF_PAGE_SCAN", page_no, context, f"xref:{xref}",
+                add(rows, doc_label, "PDF_PAGE_SCAN", page_no, context, f"xref:{xref}",
                     "SCAN", b"", "PAGINA_COMPLETA_NO_EXPORTADA",
                     f"Escaneo ({coverage:.1%}); texto por OCR y figuras pendientes de recorte independiente.")
         if not extracted:
             drawings = has_meaningful_vector_drawings(page)
             state = "REVISION_VECTORIAL" if drawings else "SIN_FIGURAS_INDEPENDIENTES"
-            add(rows, path.name, "PDF_PAGE_REVIEW", page_no, context, "", "", b"", state,
+            add(rows, doc_label, "PDF_PAGE_REVIEW", page_no, context, "", "", b"", state,
                 f"{len(drawings)} objetos vectoriales no decorativos; revisar regiones." if drawings else "Solo marcas finas de encabezado/pie o ningún dibujo; no hay figura independiente.")
     print(f"PDF {path.name}: {len(doc)} páginas procesadas")
 
 
 def audit_docx(rows, path, docx_seen):
-    media_dir = DOCX_MEDIA / (path.name + "_media")
+    media_dir = DOCX_MEDIA / (relative_key(path).replace("/", "__") + "_media")
     if not media_dir.is_dir():
-        add(rows, path.name, "DOCX_MEDIA", "", "Documento Word", "", "", b"",
+        add(rows, relative_key(path), "DOCX_MEDIA", "", "Documento Word", "", "", b"",
             "CARPETA_MEDIA_AUSENTE", "Revisar documento completo y subir cada imagen como " + safe_name(path.stem) + "_imgNN.ext")
         return
     for file in sorted(p for p in media_dir.rglob("*") if p.is_file()):
@@ -211,7 +216,7 @@ def audit_docx(rows, path, docx_seen):
             report_data = data
             report_ext = ext
             report_path = str(file)
-        add(rows, path.name, "DOCX_MEDIA", "", "Ver docx_image_context.tsv para párrafo/tabla",
+        add(rows, relative_key(path), "DOCX_MEDIA", "", "Ver docx_image_context.tsv para párrafo/tabla",
             report_path, report_ext, report_data, state)
 
 
@@ -223,7 +228,7 @@ def main():
     # Las imágenes PDF visualmente idénticas reutilizan la copia DOCX ya extraída.
     seen = {}
     docx_seen = {}
-    for docx_path in sorted(ROOT.glob("*.docx")):
+    for docx_path in sorted(ROOT.rglob("*.docx")):
         media_dir = DOCX_MEDIA / (docx_path.name + "_media")
         if media_dir.is_dir():
             for media_file in sorted(p for p in media_dir.rglob("*") if p.is_file()):
@@ -232,14 +237,14 @@ def main():
                     seen.setdefault(visual_digest(data), str(media_file))
                 except Exception as exc:
                     print(f"WARN index DOCX {docx_path.name}/{media_file.name}: {exc}")
-    for path in sorted(ROOT.glob("*")):
+    for path in sorted(ROOT.rglob("*")):
         if not path.is_file():
             continue
         if path.suffix.lower() == ".pdf":
             try:
                 extract_pdf(path, rows, seen)
             except Exception as exc:
-                add(rows, path.name, "PDF", "", "Documento PDF", "", "", b"",
+                add(rows, relative_key(path), "PDF", "", "Documento PDF", "", "", b"",
                     "ERROR_DOCUMENTO", f"Revisar PDF completo; si no puede recuperarse, subir imagen como {safe_name(path.stem)}_pNNN_imgNN.png")
                 print(f"WARN PDF {path.name}: {type(exc).__name__}: {exc}")
         elif path.suffix.lower() == ".docx":

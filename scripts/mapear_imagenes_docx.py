@@ -77,6 +77,7 @@ def paragraph_alt(paragraph):
 
 def map_document(path):
     rows = []
+    doc_label = path.relative_to(ROOT).as_posix()
     with ZipFile(path) as archive:
         names = set(archive.namelist())
         document = ET.fromstring(archive.read("word/document.xml"))
@@ -111,7 +112,7 @@ def map_document(path):
             for media in item["images"]:
                 if media not in names:
                     rows.append({
-                        "documento": path.name, "indice_parrafo": item["index"], "indice_tabla": item["table"],
+                        "documento": doc_label, "indice_parrafo": item["index"], "indice_tabla": item["table"],
                         "medio": media, "alt": item["alt"], "texto_anterior": previous[i],
                         "texto_parrafo": item["text"], "texto_siguiente": following[i],
                         "bytes": "", "sha256": "", "estado": "RELACION_NO_RESUELTA",
@@ -119,7 +120,7 @@ def map_document(path):
                     continue
                 data = archive.read(media)
                 rows.append({
-                    "documento": path.name, "indice_parrafo": item["index"], "indice_tabla": item["table"],
+                    "documento": doc_label, "indice_parrafo": item["index"], "indice_tabla": item["table"],
                     "medio": media, "alt": item["alt"], "texto_anterior": previous[i],
                     "texto_parrafo": item["text"], "texto_siguiente": following[i],
                     "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), "estado": "OK",
@@ -130,7 +131,7 @@ def map_document(path):
 def main():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     rows = []
-    for path in sorted(ROOT.glob("*.docx")):
+    for path in sorted(ROOT.rglob("*.docx")):
         try:
             rows.extend(map_document(path))
         except Exception as exc:

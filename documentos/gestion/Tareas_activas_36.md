@@ -230,3 +230,12 @@ Base protegida: `main` (NO MODIFICAR).
 - Verificación estática: 48 referencias de imagen, 44 nombres únicos, cero rutas requeridas ausentes. Se conservan las repeticiones de origen y los cuatro QR.
 - HTML5 conformance SUCCESS (`47669742505`); extracción SUCCESS (`47669742439`).
 - No equivale a paridad textual completa ni a auditoría visual final. Continúan pendientes el cotejo de texto Parte V con DOCX/PDF y la migración de las otras fuentes.
+
+
+## MAN-MIGRACION-EXTRACT-ALL-001 — corregir extracción y paridad de las 14 fuentes (2026-12-06)
+- **Estado:** corrección preparada; workflow pendiente de confirmación.
+- **Problema 1:** el informe anterior solo contaba 35 bloques de Partes I y VII; el comparador descartaba los renglones `[PARRAFO N]` de Partes II–VI.
+- **Problema 2:** los PDF históricos en la subcarpeta `historico/` no se extraían porque el recorrido no era recursivo.
+- **Corrección:** cuatro scripts actualizados para extracción recursiva, nombres de salida seguros, mapa de imágenes recursivo y paridad PDF/Word→HTML que elimina marcadores.
+- **Siguiente:** confirmar un run exitoso con los 14 archivos; revisar reporte por fuente, páginas OCR sin texto, figuras PDF no exportadas y referencias DOCX no resueltas. Después crear matriz de cobertura por archivo/sección/página/bloque/tabla/figura.
+- No iniciar modo auditor/editor global hasta completar la matriz y resolver omisiones confirmadas.

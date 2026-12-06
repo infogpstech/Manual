@@ -93,3 +93,12 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Subtarea de medios Parte V en M7 completada: 31/31 imágenes originales representadas; 26 recursos nuevos publicados y cinco recursos previos con trazabilidad. Commit de publicación: `9c933f6bbe47d19066338f135c2effcc0760c3a4`.
 - Verificación estática de HTML: 48 referencias, 44 nombres únicos, cero referencias requeridas faltantes; repeticiones y QR conservados.
 - HTML5 conformance SUCCESS. Esto no cierra la paridad textual de Parte V ni la migración integral de las 14 fuentes. La auditoría visual comparativa se mantiene pospuesta.
+
+
+## Corrección de cobertura del extractor y paridad (2026-12-06)
+- Hallazgo: el informe anterior `word_html_parity.tsv` solo contenía 35 bloques de Partes I y VII. La causa fue que el comparador descartaba todas las líneas que comenzaban con `[`, incluidas las etiquetas `[PARRAFO N]` que introducen el contenido de Partes II–VI.
+- Hallazgo adicional: los extractores recorrían `documentos/fuentes/` con `iterdir()/glob` no recursivos. Los dos PDF históricos en `documentos/fuentes/historico/` quedaban fuera del texto y del inventario de medios.
+- Corrección preparada en cuatro scripts: extracción PDF/DOCX recursiva con nombres de salida seguros para subcarpetas; mapa DOCX recursivo; inventario de medios recursivo; comparador que elimina marcadores DOCX y analiza todos los TXT PDF/DOCX.
+- Respaldos exactos previos: `extraer_texto_fuentes.py` `1e657fa9e120b5241220e9e0b2519d990d228409`; `mapear_imagenes_docx.py` `ce84a097f42e0303261ae0ce0c19cf5ed72d0b97`; `extraer_medios_fuentes.py` `3e5f44394e58dcb26673a835609d10942ac7ed92`; `auditar_paridad_word_html.py` `da1b8fcf98d52ae86da5743376ecdec1616573f8`.
+- Nuevas versiones: `ae8c13310a6586c6c3bd48ae21bd05fece269261`, `9e62a866c3ad5ececb3c3ed716a83ea2e8b6a8d8`, `fd56c24388a749aedf9e7f040b361e66983f1fb3`, `eb71a985b7c57ca3bed9090bbd89fcdd718e8323`.
+- Estado: correcciones preparadas; el siguiente workflow debe demostrar extracción de los 14 archivos y generar candidatos de paridad para todas las fuentes. No declarar migración completa a partir del reporte anterior.

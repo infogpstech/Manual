@@ -185,3 +185,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - Se detectó un rechazo non-fast-forward al publicar el commit generado por `integrar_dashcam_jc371.py` durante una ejecución con cambios remotos concurrentes.
 - Se modifica el integrador para sincronizar mediante `git pull --rebase` antes del push y reintentar de forma acotada. No se relajan validaciones ni se omite contenido.
 - Pendiente: confirmar ejecución exitosa, commit M12 y ausencia de pérdida de cambios concurrentes.
+
+
+## Corrección del proceso de extracción y comparación de fuentes (2026-12-06)
+- El comparador anterior omitía las partes Word II–VI por no retirar el marcador `[PARRAFO N]`; el resultado de 35 bloques no era cobertura suficiente.
+- Los dos PDF históricos estaban excluidos porque el extractor solo recorría el directorio raíz de fuentes.
+- Se actualizan los cuatro scripts para recorrer subdirectorios, conservar nombres únicos, mapear todos los medios y comparar todos los TXT PDF/DOCX con los marcadores eliminados.
+- Próximo paso: ejecutar workflow y comprobar presencia de 14 archivos de texto fuente, resumen de paridad por archivo, inventario de medios y OCR por página. Los estados automáticos siguen siendo candidatos que requieren cotejo humano.

@@ -613,3 +613,10 @@
 - Workflow HTML5 conformance `47669742505` SUCCESS y extracción `47669742439` SUCCESS.
 - La migración visual de Parte V queda completada; no se declara paridad textual total ni auditoría visual final. La migración integral de las 14 fuentes sigue abierta.
 - Próximo: corregir extracción/paridad para incluir las siete partes Word, PDF consolidado, dos PDF históricos y manuales GPS/Dashcam; después resolver omisiones de texto y medios en otras fuentes.
+
+
+## MAN-CP-MIGRACION-EXTRACT-ALL-001 — cobertura integral (2026-12-06)
+- Se identificó que el comparador omitía el texto de Partes II–VI por marcadores `[PARRAFO N]` y que los extractores no recorrían `documentos/fuentes/historico/`.
+- Se prepararon correcciones en cuatro scripts para recorrer todas las subcarpetas, extraer PDFs históricos, mapear imágenes y generar paridad PDF/Word→HTML con marcadores eliminados.
+- Próximo: workflow actualizado; confirmar que el nuevo artefacto contiene 14 archivos fuente y que el informe incluye las siete partes Word, PDF consolidado, históricos y manuales GPS/Dashcam. Revisar OCR y medios antes de cualquier cierre.
+- La auditoría/editoría global sigue aplazada hasta finalizar la migración y la verificación de integridad.

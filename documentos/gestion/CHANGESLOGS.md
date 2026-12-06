@@ -987,3 +987,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se publicaron 26 imágenes originales adicionales de Parte V en M7 y se verificó la cobertura de 31/31 medios fuente.
 - Verificación estática: 48 referencias de imagen, 44 nombres únicos, cero referencias requeridas ausentes; repeticiones de origen y QR conservados.
 - HTML5 conformance SUCCESS; extracción de fuentes SUCCESS. La paridad textual y auditoría visual global siguen abiertas.
+
+
+## 2026-12-06 — corrección de extracción integral PDF/Word
+- Se corrigieron los recorridos de extracción para incluir subcarpetas, incluidos los PDF históricos.
+- Se corrigió el comparador para retirar marcadores `[PARRAFO N]` y analizar todos los archivos TXT PDF/DOCX, no solo bloques de Partes I y VII.
+- Workflow de verificación pendiente; el reporte anterior no se considera evidencia de integridad.
