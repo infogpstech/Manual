@@ -1768,3 +1768,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 ## MAN-PDF-MEDIA-M4-M7-004 — corrección de publicación (segunda incidencia)
 - Run `47686519302` validó que los dos PNG existen y están referenciados; el commit local incluyó los dos assets, pero falló antes de hacer push porque `git pull --rebase` detectó archivos extraídos no rastreados en `extraccion/`.
 - La extracción está serializada por el grupo de concurrencia del workflow. Se elimina el pull/rebase innecesario y se conserva el push directo fast-forward; si la rama cambia concurrentemente, GitHub rechazará el push sin sobrescribir trabajo ajeno.
+
+
+
+### MAN-MEDIA-FUEL-IGNITION-001 — binarios integrados
+- **Estado:** medios integrados en M7; verificación visual Beta pendiente.
+- Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
+- M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
+- Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
