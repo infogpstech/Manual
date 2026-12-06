@@ -381,3 +381,4 @@
 - Alcance: corregir la frase ambigua «El más seguro en carretera» para el bloqueo de arranque y sustituir «Puntee el cable sospechoso» por medición no invasiva en punto autorizado.
 - Respaldo exacto M7: blob `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`.
 - Valores ON/START, cableado, diagramas y procedimientos específicos siguen fuera de alcance hasta validación OEM.
+- Plan creado: `Plan_MAN-SRC-007A.md`, commit `eb726388891284d767e36f0d518c4daa7685f72b`.
