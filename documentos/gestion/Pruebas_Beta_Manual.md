@@ -934,3 +934,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Diagnosticar fallo: PNG generados no estaban incluidos en `git add`.
 - [ ] Repetir workflow y confirmar que M7 y los dos assets se publican en el mismo commit.
 - [ ] Confirmar Pages build/deploy SUCCESS.
+
+
+### MAN-PDF-MEDIA-M4-M7-004 — publicación directa
+- [x] Confirmar staging correcto: commit local incluyó ambos PNG y cambios HTML.
+- [ ] Repetir workflow con push directo fast-forward, sin pull/rebase sobre artefactos no rastreados.
+- [ ] Confirmar commit remoto y Pages deploy.

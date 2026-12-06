@@ -365,7 +365,8 @@ jobs:
             echo "ST-907 ya está integrado; no hay cambios."
           else
             git commit -m "docs(manual): retirar visor PDF del ST-907"
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            # Extraction runs are serialized by concurrency; direct push is fast-forward only.
+            # Do not pull/rebase while the generated extraccion/ directory is untracked.
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Integrate Dashcam JC371 as module 12

@@ -890,3 +890,9 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-004C — checkpoint (2026-12-06)
+- Run `47686519302`: el script generó los dos PNG y el commit local los incluyó correctamente (8 archivos), pero `git pull --rebase` falló porque la extracción deja archivos no rastreados en `extraccion/`.
+- Corrección: retirar pull/rebase y hacer push directo fast-forward. El workflow ya serializa extracciones; un push no fast-forward se rechazará sin forzar ni sobrescribir.
+- Siguiente: ejecutar workflow, verificar commit remoto y build Pages.

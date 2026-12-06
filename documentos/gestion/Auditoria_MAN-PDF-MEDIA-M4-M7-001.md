@@ -110,3 +110,8 @@ Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `476
 ## Incidencia de staging — run 47685986095
 - El script generó las imágenes y terminó con PASS, pero el step de Git falló al hacer pull/rebase porque los dos nuevos PNG no estaban incluidos en la lista `git add`.
 - Corrección en workflow: validar referencias HTML/archivos y agregar ambos assets al staging antes del commit.
+
+
+## Incidencia de rebase — run 47686519302
+- Staging corregido: ambos PNG y M7 quedaron incluidos en el commit local generado por el integrador.
+- El rebase falló porque `extraccion/` mantiene artefactos no rastreados; se retira el pull/rebase y se conserva push directo fast-forward con control de concurrencia.
