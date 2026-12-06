@@ -484,3 +484,11 @@
 - Beta actualizada f8392eea998e7048a6e01090adcfbbb3a2decd83.
 - Changelog actualizado bffa6aa8e78e258479e8d49e039aefc99e33c1c3.
 - Pendiente migración de figuras originales de mando, cableado, CDI/ahogador y recorrido del arnés; la imagen de relé de interfaz existente es complementaria.
+
+
+## MAN-CP-M7-IMG-LAYOUT-002 — norma de fidelidad visual (2026-12-06)
+- Norma registrada en `documentos/gestion/Normas_repositorio.md`, commit 9db981ea267e2ff06c6e9b98b0c665c1bfea325c.
+- Las imágenes deben conservar dimensiones de referencia, proporciones, orientación, alineación, orden y posición relativa al texto/figuras de Word/PDF. No agrupar figuras separadas en carruseles, galerías o filas con scroll horizontal.
+- En móvil, reducir proporcionalmente y respetar el flujo original; evitar recortes, deformaciones y desbordamiento horizontal.
+- Tarea MAN-M7-IMG-LAYOUT-002 abierta: auditar las imágenes ya migradas y corregir su composición. No se afirma que la inspección visual de módulos esté completada.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece sin modificar.
