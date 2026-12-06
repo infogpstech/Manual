@@ -1,0 +1,27 @@
+# Plan — MAN-PARIDAD-PARTE-VII-001
+
+## Objetivo
+
+Cerrar de forma controlada los 231 candidatos automáticos `POSIBLE_OMISION` de Parte VII mediante cotejo contextual con M1–M12. La similitud automática solo prioriza; no demuestra una omisión.
+
+## Método por lotes
+
+1. Ordenar candidatos por menor puntuación y agrupar por sección/tema para evitar duplicados.
+2. Verificar el contenido fuente completo y la ubicación actual en M1–M12.
+3. Clasificar cada candidato como: cubierto, migrado previamente, omisión confirmada, discrepancia OEM, privacidad/aviso, no universal/no seguro o duplicado.
+4. Migrar solo omisiones confirmadas y seguras, con backup, auditoría, plan, Code Review, Beta y checkpoint por commit.
+5. Mantener las discrepancias técnicas como pendientes OEM; no inventar pinouts, secuencias LED ni valores universales.
+6. Al cerrar cada lote, actualizar el contador restante y continuar con el siguiente sin reiniciar los ya revisados.
+
+## Estado
+
+- Total: 231 candidatos.
+- Lote 1: primeros 60 revisados; 59 cubiertos/migrados y 1 retenido por privacidad (bloque 9).
+- Pendientes: 171.
+- Auditoría principal: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
+
+## Próximo paso
+
+Revisar candidatos 61–120, manteniendo prioridad a brechas técnicas no cubiertas y dejando fuera instrucciones de intervención que requieran validación OEM o autorización de privacidad.
+
+**Estado:** en ejecución.

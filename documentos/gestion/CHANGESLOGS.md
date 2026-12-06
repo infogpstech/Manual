@@ -1640,3 +1640,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — hallazgo pendiente GV50LAU
 - Se detecta contenido fuente específico del GV50LAU (bloques 54–56) ausente de M2.
 - No se migra todavía: requiere confirmar vigencia operativa, variante exacta y pinout OEM.
+
+
+## 2026-12-06 — triage textual Parte VII, lote 1
+- Se revisaron los primeros 60/231 candidatos; 59 tienen cobertura equivalente o migración previa y 1 queda retenido por privacidad (instrucción de ocultamiento del micrófono).
+- El siguiente lote comprende los candidatos 61–120.

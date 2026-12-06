@@ -318,3 +318,8 @@ Continuar el triage de bloques restantes del PDF consolidado, validar cada posib
 ## Candidato de modelo pendiente — GV50LAU
 
 El PDF consolidado contiene precauciones y pinout del GV50LAU (bloques 54–56), pero M1–M12 no documenta este modelo. Se abrió `MAN-PDF-GV50LAU-VALIDATION-001`; no se incorporará su secuencia de conexión hasta confirmar vigencia, variante y ficha técnica OEM. La migración de otros bloques continúa.
+
+
+## Progreso del triage textual Parte VII — lote 1
+
+Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se confirmó cobertura o migración previa para 59; el bloque 9, que exige ocultar el micrófono a simple vista, queda retenido para revisión de privacidad/aviso. Quedan 171 candidatos para triage humano. La auditoría específica se actualizó en `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.

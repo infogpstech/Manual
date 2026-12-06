@@ -207,3 +207,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PDF-GV50LAU-VALIDATION-001.md`.
 - **Backup M2:** blob `37059a661acf464fc40e4b36cdc355880615243a`.
 - **Estado:** pendiente de confirmación operativa; el triage de otros bloques continúa.
+
+
+## MAN-PARTE-VII-TRIAGE-BATCH-001 — primer lote de candidatos textuales
+- **Fuente:** Parte VII, primeros 60 de 231 candidatos `POSIBLE_OMISION` ordenados por menor similitud.
+- **Resultado:** 59 cubiertos o migrados en M1–M9; 1 retenido por privacidad (bloque 9, instrucción de ocultar micrófono).
+- **Auditoría:** adenda en `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
+- **Plan:** `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
+- **Siguiente:** revisar candidatos 61–120; no duplicar contenido ya cubierto.
+- **Estado:** lote 1 completado; 171 candidatos pendientes de triage.

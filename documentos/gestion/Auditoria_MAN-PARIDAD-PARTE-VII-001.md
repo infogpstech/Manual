@@ -86,3 +86,19 @@ Cada cambio productivo cuenta con respaldo exacto, auditoría, plan, registro de
 - Resultado: paridad textual de la mayor parte del grupo confirmada; las discrepancias específicas indicadas quedan registradas y no justifican duplicar contenido.
 
 **Alcance:** este triage resuelve los grupos descritos, pero no cierra todos los 231 candidatos automáticos de Parte VII ni la paridad gráfica de las 14 fuentes.
+
+
+## Triage textual Parte VII — lote prioritario 1 (bloques de menor similitud)
+
+- Alcance: primeros 60 de los 231 candidatos `POSIBLE_OMISION` de Parte VII, ordenados por menor puntuación automática.
+- Resultado: cobertura equivalente confirmada en M1–M9 para recepción/fotografías, instalación, periféricos, cierre de paneles, diagnóstico de no arranque, consumo parasitario, relay con zumbido, batería y coordinación con Monitoreo.
+- El bloque 564 (solicitud vigente de bloqueo por usuario/tercero autorizado) quedó migrado a M8 §8.1.2 en `MAN-PDF-BLOCK-ACTIVE-LOCK-001`.
+- Los bloques 464, 624, 703, 723, 756, 802 y 805 tienen cobertura en M8 §8.2/8.4; no duplicar métricas ni umbrales como valores universales.
+- Los bloques 249, 236, 248, 250, 241, 184, 229 y 333 están cubiertos por M4/M5/M6, incluyendo reinstalación, cuidado de piezas, documentación y limpieza exterior.
+- Los bloques 153, 149 y 150 se cubren mediante el procedimiento de puesta en marcha; no se copia una secuencia LED universal.
+- Los bloques 32, 30 y 40 están cubiertos en M2 (parlante y sensor de temperatura).
+- Los bloques 568 y 513 están cubiertos por M8 (evaluación de relé con zumbido/vibración y cambios repetidos de estado).
+- El bloque 9 (micrófono oculto a simple vista) queda **pendiente de revisión de privacidad/aviso**; no se migra como requisito de ocultamiento.
+- Resultado del lote: **59 candidatos cubiertos o migrados; 1 retenido por privacidad**. No se detectó otra omisión segura nueva en este lote.
+
+**Alcance:** el lote no cierra los 171 candidatos restantes de Parte VII.

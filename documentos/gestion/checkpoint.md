@@ -1742,3 +1742,11 @@
 - No migrar pinout ni orden de conexión hasta confirmar vigencia, variante exacta y ficha OEM.
 - Auditoría y plan: `Auditoria_MAN-PDF-GV50LAU-VALIDATION-001.md` y `Plan_MAN-PDF-GV50LAU-VALIDATION-001.md`.
 - El triage del resto de candidatos continúa.
+
+
+## MAN-CP-MAN-PARTE-VII-TRIAGE-BATCH-001 — primer lote textual (2026-12-06)
+- 60/231 candidatos de Parte VII revisados, priorizados por menor similitud automática.
+- 59 cubiertos o migrados en M1–M9; bloque 9 retenido por privacidad/aviso (micrófono oculto).
+- Bloque 564 ya migrado a M8 §8.1.2 en commit `6d99740d90377e58338dde17261284bbb8ca301b`.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
+- Siguiente: candidatos 61–120; continuar sin duplicar contenido ni generalizar secuencias/modelos.
