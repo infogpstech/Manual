@@ -820,3 +820,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3: unificado el criterio de desconexión de batería bajo procedimiento OEM; no se aplica como regla automática y se mantienen precauciones para Honda, SRS/airbag y líneas sensibles.
 - M5: añadida precaución para no identificar CAN/coaxial/fibra óptica solo por apariencia y confirmar con documentación del fabricante antes de intervenir.
 - Respaldos por blob registrados en auditoría. Diff limitado a un párrafo de M3 y un elemento de lista de M5. Code Review y HTMLParser PASS; Beta física pendiente.
+
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-III-INSTALL-001
+- Se cotejaron instrucciones de desmontaje de Parte III con M5 y ensamble/tendido del arnés con M4.
+- M5: sustituido consejo de aerosol genérico para clips rígidos por instrucción de no forzar y confirmar compatibilidad OEM del método/producto.
+- Sin cambios en diagramas, imágenes, colores, calibres o pinouts. Code Review y HTMLParser PASS; Beta práctica pendiente.
