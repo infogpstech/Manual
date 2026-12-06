@@ -1016,3 +1016,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La extracción recursiva y el inventario de medios completaron: 752 filas, 330 medios PDF únicos, 261 medios DOCX auditados, 156 duplicados reutilizados y cero errores.
 - El artefacto selectivo de imágenes PDF ST/Dashcam falló por un delimitador TSV incorrecto; workflow corregido con `delimiter=chr(9)`.
 - M8 recibió detalles textuales de PDF pp.110–115; M9 ya cubría reactivación de p.109. Verificación de publicación pendiente.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
