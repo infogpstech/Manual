@@ -1551,3 +1551,11 @@
 - Auditoría: `Auditoria_MAN-PARTE-VII-NOSTART-FUSE-001.md`; plan: `Plan_MAN-PARTE-VII-NOSTART-FUSE-001.md`; registro: `Tareas_activas_37.md`.
 - No recomendar desconexión de batería; no medir continuidad con circuito energizado; no puentear ni sobredimensionar fusibles.
 - Próximo: respaldar M7, implementar el diagnóstico acotado y revisar el diff.
+
+
+## MAN-CP-MAN-PARTE-VII-NOSTART-FUSE-001 — migración completada (2026-12-06)
+- HEAD de implementación: `6bc518aee963177ae0fe6ef250ccc9572fe66748`; auditoría/plan: `ba98d0aea49cc6594376e9d8f9672cf6e6690c4e` / `964e603890edb6d918f81c8e962927ba1556c0ad`.
+- M7 §7.1 incorpora diagnóstico de no arranque posterior al bloqueo, comprobación de fusibles y criterios de sustitución segura. M8 no se modificó.
+- Backup M7: blob `df0916fce3ed9a38f902ef6c59b94377065e93a4`; comparación exacta PASS al retirar el bloque agregado.
+- Code Review focalizado PASS. Beta visual/práctica pendiente; no se declara prueba física ni QA de navegador.
+- Siguiente: continuar el triage de Parte VII, en particular los bloques 471–521 restantes y grupos de periféricos/diagnóstico; cotejar cada grupo con M2/M4/M7/M8 antes de decidir migración.
