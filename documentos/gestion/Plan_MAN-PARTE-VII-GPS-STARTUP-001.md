@@ -38,3 +38,6 @@ Añadir el orden de puesta en marcha posterior a la conexión del arnés. La sec
 - No se recomienda desconectar la batería.
 - Diff contra backup: un párrafo agregado y ninguna eliminación; Code Review focalizado PASS.
 - Beta visual pendiente.
+
+- Commit de implementación: `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
+- HTML5 conformance run `47707652312`: success; QA visual responsive run `47707652342`: in progress.

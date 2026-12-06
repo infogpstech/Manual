@@ -1584,3 +1584,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se excluye la secuencia de colores como regla universal y no se recomienda desconectar la batería.
 - Diff aditivo de un párrafo; backup exacto y Code Review focalizado PASS.
 - Beta visual pendiente.
+
+
+## 2026-12-06 — trazabilidad y apertura MAN-PDF-BLOCK-ACTIVE-LOCK-001
+- Se registra el commit `967e12dcde21b4acd4ab3d4726b74efcef181ae0` de puesta en marcha del GPS en M4; HTML5 conformance PASS y QA responsive en ejecución.
+- Se abre la migración del contexto de bloqueo activo del PDF consolidado, bloque 627, hacia M8 §8.1.2. Auditoría y plan creados; implementación pendiente.

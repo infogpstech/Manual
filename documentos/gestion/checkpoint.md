@@ -1626,8 +1626,22 @@
 ## MAN-CP-MAN-PARTE-VII-GPS-STARTUP-001 — migración completada (2026-12-06)
 - Commit de auditoría/plan: `aebc68a69ae23fa99ce7e6866a3e9d63fb0aba79`.
 - M4 §4.4.2 incorpora la puesta en marcha posterior a conectar el arnés: conector asegurado, espera de inicio/comunicación y derivación de estados anormales a M8/Monitoreo.
-- Commit de implementación: pendiente de publicación en este registro.
+- Commit de implementación: `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
 - Backup exacto M4: blob `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`; diff: un párrafo agregado, ninguna eliminación.
 - Code Review focalizado PASS. La conexión con vehículo apagado se condiciona al procedimiento del modelo; no se generalizan los colores LED ni se recomienda desconectar la batería.
 - Beta visual pendiente; no se declara validación de navegador ni prueba de campo.
 - Siguiente: continuar el triage de contenido faltante de Parte VII y del PDF consolidado.
+
+
+## MAN-CP-MAN-PDF-BLOCK-ACTIVE-LOCK-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `967e12dcde21b4acd4ab3d4726b74efcef181ae0`; rama `redesign/manual-ux-2026-11-30`.
+- `main` protegida verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se modifica.
+- Fuente: PDF consolidado, bloque de paridad 627. Destino: M8 §8.1.2.
+- Cobertura parcial: la fila actual ya remite a Monitoreo para confirmar el bloqueo, pero falta el contexto de solicitudes vigentes de usuarios autorizados o terceros autorizados conforme al servicio.
+- Auditoría: `Auditoria_MAN-PDF-BLOCK-ACTIVE-LOCK-001.md`; plan: `Plan_MAN-PDF-BLOCK-ACTIVE-LOCK-001.md`.
+- Backup exacto M8: blob `d32b7f544d775282aff73e0fb0d567f96d801e5a`.
+- Próximo: ampliar solo la celda existente; no instruir a eludir el bloqueo ni intervenir relés/fusibles durante el triage.
+
+## Trazabilidad de MAN-PARTE-VII-GPS-STARTUP-001
+- Commit de implementación confirmado: `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
+- HTML5 conformance run `47707652312`: success; QA visual responsive run `47707652342`: en ejecución.

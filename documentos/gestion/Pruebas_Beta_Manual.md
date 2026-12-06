@@ -1100,3 +1100,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que los indicadores LED se remitan a la documentación del modelo y servicio, sin secuencia universal.
 - [ ] Confirmar que no se recomiende desconectar la batería.
 - [ ] Revisar legibilidad en móvil y escritorio.
+
+
+### MAN-PDF-BLOCK-ACTIVE-LOCK-001 — confirmación de bloqueo activo
+- [ ] Confirmar que M8 indique consultar con Monitoreo si existe una solicitud vigente de bloqueo emitida por un usuario autorizado o tercero autorizado según el servicio.
+- [ ] Verificar que la referencia a una entidad financiera sea condicional al contrato.
+- [ ] Confirmar que no se instruya a desactivar/puentear el bloqueo ni a modificar relés/fusibles durante el triage.
+- [ ] Revisar legibilidad de la tabla en móvil y escritorio.

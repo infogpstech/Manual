@@ -99,3 +99,17 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta visual pendiente.
 - **Estado:** migración textual implementada.
+
+- **Commit de implementación MAN-PARTE-VII-GPS-STARTUP-001:** `967e12dcde21b4acd4ab3d4726b74efcef181ae0` (HTML5 PASS; QA responsive en ejecución).
+
+
+## MAN-PDF-BLOCK-ACTIVE-LOCK-001 — contexto de bloqueo activo por solicitud autorizada
+- **Fase:** migración del PDF consolidado → M8 §8.1.2.
+- **Fuente:** `Manual Borrador.pdf`, bloque de paridad 627.
+- **Brecha:** M8 ya indica confirmar el estado del bloqueo con Monitoreo, pero no conserva que puede existir una solicitud vigente de otro usuario autorizado o de un tercero autorizado según el contrato.
+- **Migración prevista:** ampliar la celda existente para confirmar la solicitud con Monitoreo, registrar el resultado y mantener el procedimiento eléctrico autorizado.
+- **Límite técnico:** no indicar cómo desactivar o eludir el bloqueo; no tocar relés/fusibles durante el triage.
+- **Auditoría:** `Auditoria_MAN-PDF-BLOCK-ACTIVE-LOCK-001.md`.
+- **Plan:** `Plan_MAN-PDF-BLOCK-ACTIVE-LOCK-001.md`.
+- **Backup M8:** blob `d32b7f544d775282aff73e0fb0d567f96d801e5a`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

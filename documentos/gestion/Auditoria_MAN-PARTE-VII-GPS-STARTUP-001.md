@@ -58,6 +58,9 @@ La conexión con el vehículo apagado se expresará únicamente como condición 
 - Diff contra el backup `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`: un párrafo agregado, cero eliminaciones.
 - Code Review focalizado: **PASS**; el texto respeta la verificación de indicadores ya existente y no duplica el diagnóstico de M8.
 - Pendiente: validación Beta visual y lectura en móvil/escritorio.
-- Commit de implementación: se registrará en el checkpoint de cierre.
+- Commit de implementación: `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
 
 **Estado:** migración textual implementada; Beta pendiente.
+
+- Workflow HTML5 conformance: run `47707652312`, conclusión **success**.
+- QA visual responsive: run `47707652342`, en ejecución al registrar esta auditoría.
