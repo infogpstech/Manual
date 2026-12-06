@@ -816,3 +816,10 @@
 - No se declara que los 37 recursos estén duplicados ni migrados: falta cotejo individual contra 221 medios DOCX y assets HTML actuales.
 - Pendientes: resolver 8 WDP y 2 WMF/EMF; integrar recursos exclusivos vigentes; justificar exclusiones/supersesiones; mantener la auditoría/editoría global aplazada hasta terminar la migración.
 - Siguiente: obtener el artefacto de comparación cruzada de medios DOCX verificados y sus índices; completar matriz por SHA/contenido visual.
+
+
+## MAN-CP-HISTORICAL-PDF-CROSSCHECK-002 — checkpoint (2026-12-06)
+- Estado rama antes de este commit: `4cbbc7b9935e7416af62a92d70181fefb5032f31`.
+- Se confirmó que el workflow incluye pasos de publicación de 221 DOCX verificados, 10 medios no estándar y todos los assets referenciados por M1–M12; esos pasos no existían en la versión ejecutada por el run histórico previo.
+- Se agregó comentario identificador sin efecto funcional para disparar la extracción actualizada por push.
+- Siguiente: revisar run nuevo y recuperar solo los tres artefactos selectivos; comparar por hash/dimensiones y visualmente contra los 37 recursos históricos.

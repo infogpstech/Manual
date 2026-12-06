@@ -891,3 +891,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Cotejar uno a uno con los 221 medios Word y los assets M1–M12.
 - [ ] Revisar los 10 medios no estándar WDP/WMF/EMF.
 - [ ] Integrar las imágenes exclusivas vigentes o justificar cada exclusión.
+
+
+### MAN-HISTORICAL-PDF-CROSSCHECK-002
+- [ ] Run de extracción actualizado termina SUCCESS.
+- [ ] Confirmar artefactos `docx-media-verified` (221), `docx-media-nonstandard` (10) y `manual-assets-current`.
+- [ ] Comparar los 37 medios PDF históricos con DOCX y HTML actuales; documentar coincidencias exactas, equivalencias visuales y recursos exclusivos.

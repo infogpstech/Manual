@@ -1171,3 +1171,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Artefacto corregido `historical-pdf-media` del run `47682674969`: 37 imágenes únicas + índice, sin colisión de nombres. Hoja de contacto revisada.
 - Mapeo preliminar de figuras a M2–M7 documentado en `Auditoria_MAN-HISTORICAL-PDF-MIGRATION-001.md`.
 - Sigue pendiente el cotejo exacto contra 221 medios Word y assets M1–M12, además de 8 WDP y 2 WMF/EMF. No declarar migración visual histórica cerrada.
+
+
+## 2026-12-06 — preparación de comparación cruzada histórica
+- Se confirmó que el workflow actual incluye publicación de 221 medios DOCX verificados, 10 medios no estándar y assets actuales M1–M12. El run anterior no ejecutó esos pasos; se añadió un marcador documental no funcional al workflow para disparar la extracción actualizada.

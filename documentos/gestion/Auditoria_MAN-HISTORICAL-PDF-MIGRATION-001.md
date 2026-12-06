@@ -89,3 +89,8 @@ Se descargó el artefacto corregido `historical-pdf-media` del run `47682674969`
 4. No retirar ni resumir imágenes por ser antiguas: registrar por separado los casos reemplazados por la fuente Word vigente.
 
 **Estado:** inspección visual preliminar completada; cotejo exacto e integración de diferencias todavía abiertos.
+
+
+## Preparación del cotejo cruzado (2026-12-06)
+- Se verificó que el workflow incluye los tres artefactos necesarios: 221 medios DOCX verificados, 10 no estándar y assets de imagen referenciados por M1–M12.
+- El run anterior se ejecutó antes de incorporar estos pasos; se agregó un comentario marcador para que el próximo push ejecute la versión actualizada. No cambia la lógica de extracción ni los documentos fuente.

@@ -1689,3 +1689,9 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Comparar los 37 medios individualmente contra 221 medios Word y assets M1–M12; similitud temática no equivale a duplicación exacta.
 - [ ] Resolver los 10 medios Word no estándar (8 WDP y 2 WMF/EMF).
 - [ ] Migrar medios históricos exclusivos vigentes que no estén en Word ni en HTML; documentar justificación si se excluye un elemento.
+
+
+## MAN-HISTORICAL-PDF-CROSSCHECK-002 — extracción de entradas de comparación
+- Se verificó que el workflow ya contiene pasos para publicar `docx-media-verified` (221 medios), `docx-media-nonstandard` (10 recursos) y `manual-assets-current` (imágenes referenciadas por M1–M12).
+- El run histórico anterior terminó antes de publicar estos artefactos; se actualiza el marcador documental del workflow para ejecutar la versión que sí contiene los pasos de comparación.
+- Próximo: usar esos artefactos para cotejo por SHA, dimensiones y comparación visual; no descargar el ZIP global de fuentes.
