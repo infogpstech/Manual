@@ -1061,3 +1061,12 @@
 - Verificación remota del HEAD: existen `m7_rele_carcasa_sellada.png`, `m7_probador_linea_brillo_alto.png`, `m7_reles_prolink_12v_24v.png`; los tres nombres también aparecen referenciados en `modulos/modulo7.html`.
 - Auditoría contextual: `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.
 - Pendiente: Pages build `47697588816` y pruebas visuales responsive; revisar editorialmente la afirmación fuente sobre brillo del probador antes de la fase final.
+
+
+## MAN-CP-PARIDAD-PARTE-I-001 — omisión confirmada y discrepancias de fuente (2026-12-06)
+- Se contrastaron los candidatos de Parte I con M1/M2/M3/M4/M5/M10.
+- Omisión confirmada: «Datos de instalación», incorporada como término 19 del glosario de M10.
+- Las definiciones operativas, modelos GV300/GV58LAU/GV75W, multímetro y tipos de probador revisados ya tienen cobertura equivalente; no se duplican.
+- Pendientes técnicos: identificar si «GV50Lau» es modelo distinto o error de rotulación frente al arnés GV58LAU de seis conductores; validar la explicación fuente del diodo LED en probadores digitales.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-I-001.md`.
+- No se declara cerrada toda la paridad de los 53 candidatos automatizados; se continúa con los candidatos restantes y otras fuentes.

@@ -1036,3 +1036,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar workflow de extracción SUCCESS.
 - [ ] Confirmar Pages build 47697588816.
 - [ ] Revisar legibilidad de marcados de relé y comportamiento responsive.
+
+
+### MAN-PARIDAD-PARTE-I-001 — término de glosario M10
+- [ ] Confirmar visualización del término 19 en el glosario M10.
+- [ ] Revisar que no duplique «Datos de Orden de Trabajo».
+- [ ] Confirmar el ajuste de la lista numerada y navegación responsive.
+- [ ] Mantener sin publicar una tabla GV50Lau separada hasta validación del modelo.

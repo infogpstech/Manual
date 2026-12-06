@@ -444,3 +444,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Confirmar workflow de extracción 47697403455 SUCCESS y commit 132b794.
 - [ ] Confirmar Pages build y revisión Beta responsive.
 - [ ] Mantener señalada para revisión técnica editorial la relación entre brillo del probador y estimación de voltaje.
+
+
+## MAN-PARIDAD-PARTE-I-001 — triage de candidatos y término faltante
+- [x] Contrastar los grupos de definiciones operativas, modelos GPS, herramientas y medición.
+- [x] Confirmar cobertura equivalente en M1/M2/M5 de los conceptos ya presentes.
+- [x] Incorporar «Datos de instalación» como término 19 del glosario M10.
+- [ ] Confirmar en fuente técnica primaria si GV50Lau es modelo independiente o error de rotulación frente a GV58LAU.
+- [ ] Validar la explicación sobre diodo LED en probadores digitales antes de incorporarla.
+- [ ] Continuar el triage de los demás candidatos de Parte I y de las restantes fuentes.
+- **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-I-001.md`.

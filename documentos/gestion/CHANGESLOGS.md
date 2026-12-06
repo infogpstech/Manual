@@ -1386,3 +1386,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M7 recibe tres figuras exclusivas recuperadas de los DOCX: relé de carcasa sellada, probador de línea con brillo alto y dos relés ProLink con marcados.
 - Integración reproducible con validación SHA-256 de los WDP fuente; commit `132b79470bdb1d3b5b3c5785f6e8a31a8eee472a`.
 - Workflow `47697403455` SUCCESS; referencias y assets confirmados en el HEAD remoto.
+
+
+## 2026-12-06 — completar término de glosario de Parte I
+- M10 incorpora «19. Datos de instalación», omitido en la versión web y diferenciado de «Datos de Orden de Trabajo».
+- Se documenta el triage dirigido de candidatos de Parte I y se dejan pendientes las discrepancias de identificación GV50Lau/GV58LAU y la descripción del probador digital LED.
