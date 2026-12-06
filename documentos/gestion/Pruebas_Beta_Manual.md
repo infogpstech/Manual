@@ -586,3 +586,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Validar sintaxis HTML de fragmentos modificados con HTMLParser.
 - [ ] Validación práctica OEM y Beta visual móvil/escritorio.
 - Nota: PASS estático no equivale a prueba en vehículo.
+
+
+### Parte III — sección VII / desmontaje y ensamble de arnés
+- [x] Confirmar herramientas plásticas, liberación de clips, tornillos ocultos y fuerza gradual en M5.
+- [x] Confirmar fotos de orientación de conectores, almacenamiento ordenado y reporte de daños.
+- [x] Confirmar ensamble, selección de calibre por especificación, tendido y protección del arnés en M4.
+- [x] Retirar consejo genérico de lubricante; exigir compatibilidad OEM para plásticos/acabados.
+- [x] Revisar diff y Code Review focalizado.
+- [x] HTMLParser del fragmento modificado: PASS.
+- [ ] Beta de desmontaje/reensamble en vehículo y validación de producto compatible.
