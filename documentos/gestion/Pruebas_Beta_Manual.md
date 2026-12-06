@@ -663,3 +663,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar que la fotografía física original de la fusilera se ve correctamente al inspeccionar el recurso original.
 - [ ] Incorporar la fotografía física original como asset independiente.
 - [ ] Comprobar RY02, F29 y fotografía física en navegador móvil y escritorio.
+
+
+### M7 — cobertura textual adicional
+- [x] Comparación relé frente a fusible y consideraciones de bobina 85/86 añadidas.
+- [x] Variantes Push Start señal única, doble y positiva añadidas.
+- [x] Ejemplo ZNA Rich 6/Rich 7 incorporado como caso específico.
+- [x] Ejemplos de cable de salida GPS GV310LAU azul y GV58LAU verde aclarados como referencias del equipo, no del cableado del vehículo.
+- [ ] Comprobar las figuras originales que acompañan estos procedimientos y migrarlas sin omitirlas.
+- [ ] Mantener en la migración image5/image6 con marcas de agua; revisar atribución sin eliminarlas.
