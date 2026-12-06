@@ -54,3 +54,7 @@ Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 
 ## PDF p.67 — rótulo Ford Territory (2026-12-06)
 - Se añade a la figura F29 el rótulo de procedencia «Información obtenida del manual de usuario del vehículo Ford Territory 2025».
 - Diferencia de orden para la auditoría visual: el PDF presenta F29 antes de RY02; el Word y M7 mantienen RY02 antes de F29. Se conserva por ahora el orden de Word y se deja registrada la discrepancia.
+
+## Caption PDF Ford Territory 2025 — 2026-12-06
+- Se preservó el rótulo de la página PDF que identifica la información como obtenida del manual de usuario del Ford Territory 2025; se añadió a la figura F29 ya integrada.
+- El orden visual de las figuras difiere entre PDF y Word: el PDF presenta F29 antes de RY02; M7 conserva el orden Word (RY02 antes de F29). Registrar para comparación visual/editorial, sin reordenar en esta etapa.

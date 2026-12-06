@@ -780,3 +780,7 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+## MAN-CP-PDF-FORD-CAPTION-001
+- M7 conserva el rótulo fuente del manual de usuario Ford Territory 2025 en la figura F29.
+- Diferencia pendiente de cotejo visual: el PDF ordena F29 antes de RY02; el Word/M7 ordena RY02 antes de F29. No reordenar hasta la etapa auditor/editor.
