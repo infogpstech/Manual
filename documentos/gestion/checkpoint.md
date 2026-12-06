@@ -651,3 +651,11 @@
 - M8 lote PDF pp.110–115 actualizado; M9 §9.5 ya cubre reactivación de p.109. M8 y M12 HTML pendientes de commit en este lote.
 - El bloque genérico de consideraciones finales M12 no se considera transcripción verificada del PDF p.15; imagen única p015_img002_xref146.png pendiente de inspección.
 - La auditoría visual global sigue aplazada hasta finalizar la migración de todas las fuentes.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
