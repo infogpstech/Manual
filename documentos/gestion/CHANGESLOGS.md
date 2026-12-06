@@ -1302,3 +1302,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-06 — cotejo cruzado de medios PDF históricos y DOCX
+- Se documenta `Auditoria_MAN-HISTORICAL-PDF-CROSSCHECK-002.md`: los 37 medios históricos se cotejaron contra 166 assets actuales; 36 coincidencias SHA-256 y el recurso restante ya estaba integrado en M7.
+- Se corrigió la lectura de estado: el lote histórico tiene cobertura gráfica completa, sin duplicados pendientes.
+- Extracción DOCX no estándar confirmada en 11/11 recursos y 11/11 relaciones REFERENCED; se identificó que Parte II hdphoto2 es duplicado binario exacto de Parte I hdphoto1.
+- Se mantienen pendientes cuatro relaciones con imágenes de relés/prueba eléctrica para recuperar contexto OOXML antes de decidir integración. No se declaran cerradas por mera equivalencia temática.
