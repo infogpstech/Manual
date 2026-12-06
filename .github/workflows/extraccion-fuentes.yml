@@ -620,6 +620,7 @@ jobs:
           ns_doc = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
           exts = {".wdp", ".wmf", ".emf"}
           rows = []
+          ns_w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
           for docx in sorted(Path("documentos/fuentes").glob("*.docx")):
               with ZipFile(docx) as archive:
                   names = set(archive.namelist())
@@ -639,25 +640,37 @@ jobs:
                           resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source_part), target))
                           if resolved in media:
                               targets.setdefault(resolved, []).append((source_part, rel.attrib.get("Id", ""), rel_path))
+                  xml_cache = {}
                   for media_path in media:
                       matches = targets.get(media_path, [])
                       if not matches:
-                          rows.append([docx.name, media_path, Path(media_path).suffix.lower(), "", "", "", "ORPHAN_NO_RELATION"])
+                          rows.append([docx.name, media_path, Path(media_path).suffix.lower(), "", "", "", "ORPHAN_NO_RELATION", "", "", ""])
                           continue
                       for source_part, rid, rel_path in matches:
                           used = 0
+                          paragraph_hits = []
                           try:
-                              root = ET.fromstring(archive.read(source_part))
-                              used = sum(1 for node in root.iter() for value in node.attrib.values() if value == rid)
+                              if source_part not in xml_cache:
+                                  xml_cache[source_part] = ET.fromstring(archive.read(source_part))
+                              root = xml_cache[source_part]
+                              for index, paragraph in enumerate(root.findall(f".//{ns_w}p"), start=1):
+                                  attrs = [value for node in paragraph.iter() for value in node.attrib.values()]
+                                  if rid in attrs:
+                                      used += 1
+                                      paragraph_text = "".join(node.text or "" for node in paragraph.findall(f".//{ns_w}t"))
+                                      paragraph_hits.append(f"p{index}: {paragraph_text[:500]}")
                           except (KeyError, ET.ParseError):
                               pass
                           status = "REFERENCED" if used else "RELATION_UNUSED"
-                          rows.append([docx.name, media_path, Path(media_path).suffix.lower(), source_part, rid, rel_path, status])
+                          rows.append([
+                              docx.name, media_path, Path(media_path).suffix.lower(), source_part, rid, rel_path, status,
+                              used, " || ".join(paragraph_hits), ""
+                          ])
           output = Path("extraccion/seleccionada/docx-nonstandard-reference-audit.tsv")
           output.parent.mkdir(parents=True, exist_ok=True)
           with output.open("w", encoding="utf-8", newline="") as f:
               writer = csv.writer(f, delimiter=chr(9))
-              writer.writerow(["documento", "medio", "formato", "parte_xml", "relationship_id", "relaciones_xml", "estado"])
+              writer.writerow(["documento", "medio", "formato", "parte_xml", "relationship_id", "relaciones_xml", "estado", "usos", "contexto_parrafo", "reserva"])
               writer.writerows(rows)
           print(f"OOXML nonstandard media reference audit: {len(rows)} rows")
           for row in rows:
