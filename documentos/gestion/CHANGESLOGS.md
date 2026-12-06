@@ -1314,3 +1314,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — trazabilidad contextual de medios OOXML
 - El workflow de extracción ahora captura el índice de párrafo y texto adyacente para cada relación WDP/WMF/EMF, además de rId, parte XML, cantidad de usos y estado.
 - El TSV ampliado permitirá resolver la ubicación real de las imágenes pendientes sin asumir equivalencias por tema.
+
+
+## 2026-12-06 — publicación segura del integrador Dashcam
+- `scripts/integrar_dashcam_jc371.py`: se elimina `git pull --rebase` interno, que había causado conflicto con CHANGESLOG.md durante el run 47695257183.
+- Se mantiene push fast-forward directo; ante avance concurrente, el integrador detiene el paso de forma segura y permite repetir el workflow desde el HEAD actual.
