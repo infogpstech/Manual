@@ -1742,3 +1742,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Integrador: validar ambos medios por tamaño/hash, copiar a assets/images e insertar figuras una sola vez en el contexto correcto de M7.
 - Pruebas: integrador de Actions, referencias HTML, build Pages y verificación de imágenes/pies en Beta.
 - Respaldo: script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`; M7 `f21d46006616373981628e0140f3aac1afb3920b`.
+
+
+
+### MAN-MEDIA-FUEL-IGNITION-001 — binarios integrados
+- **Estado:** medios integrados en M7; verificación visual Beta pendiente.
+- Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
+- M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
+- Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.

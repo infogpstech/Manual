@@ -867,3 +867,11 @@
 - Se actualiza el integrador para incorporar dos recursos PDF no representados: foto del conector del interruptor (histórico II p.25) y diagrama de relé p.73.
 - Validación estricta de tamaño/SHA; inserción idempotente; pies limitan interpretación técnica y preservan leyendas fuente.
 - Siguiente: ejecutar workflow de extracción/integración, revisar los cambios automáticos, confirmar referencias y pruebas de despliegue.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
