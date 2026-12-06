@@ -959,3 +959,13 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-HISTORICAL-CROSSCHECK-002 — conciliación de medios históricos y DOCX (2026-12-06)
+- Run `47693991502` SUCCESS. El artefacto `manual-assets-current` contiene 166 recursos; el ZIP histórico contiene 37 medios únicos.
+- PDF históricos: 36/37 coincidencias binarias SHA-256 con assets actuales; el recurso distinto de histórico II p.25 img001 ya está integrado en M7 con hash validado. Cobertura gráfica histórica 37/37 resuelta, sin duplicar recursos.
+- DOCX no estándar: extracción completa de 11/11 recursos WDP/WMF/EMF y auditoría OOXML con 11/11 relaciones REFERENCED. Parte II hdphoto2 es duplicado binario exacto de Parte I hdphoto1 (SHA-256 `8bc29505ea87bb8c6b759b513c9e41aa89b4a45598773f846fa717b026e3cebf`).
+- Decisiones de no duplicación documentadas para logos, formularios diligenciados/ya limpios, advertencia repetida e ilustraciones equivalentes de inspección M3.
+- Pendiente recuperar contexto OOXML de rId13/rId23/rId25/rId27 para resolver el relé gris y las fotografías de relés/prueba eléctrica; no se cierra todavía la cobertura semántica de esos recursos.
+- Auditoría: `Auditoria_MAN-HISTORICAL-PDF-CROSSCHECK-002.md`.
+- Próxima tarea: completar el contexto de las relaciones pendientes y continuar la matriz de paridad textual de las 14 fuentes. La auditoría visual/editorial global sigue bloqueada hasta cerrar la migración completa.
