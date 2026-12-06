@@ -672,3 +672,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Ejemplos de cable de salida GPS GV310LAU azul y GV58LAU verde aclarados como referencias del equipo, no del cableado del vehículo.
 - [ ] Comprobar las figuras originales que acompañan estos procedimientos y migrarlas sin omitirlas.
 - [ ] Mantener en la migración image5/image6 con marcas de agua; revisar atribución sin eliminarlas.
+
+
+### M7 — BCM y bloqueo de arranque
+- [x] Diferenciar intervención sobre señal de ignición BCM y alimentación positiva del módulo.
+- [x] Incorporar las dos configuraciones documentadas de relé para START y positivo del switch, con advertencias de aplicación específica.
+- [ ] Incorporar y revisar las figuras originales asociadas.
