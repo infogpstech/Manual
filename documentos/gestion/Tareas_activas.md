@@ -1725,3 +1725,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+## MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — figura de interruptor de encendido
+- Estado: auditada; integración pendiente en M7.
+- Fuente: histórico II PDF p.25 img001; 800×452, 577,445 bytes; SHA-256 `8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39`.
+- El recurso no coincide por SHA con ningún asset actual; el texto M7 ya cubre 12V+, ACC, IGN y START.
+- Integrar la imagen original junto al bloque de identificación de señales, con pie que aclare que es una referencia de acceso al conector y que la función de cada conductor debe confirmarse mediante diagrama y método no invasivo. No inferir funciones por color ni por la fotografía.
+- Modificar integrador para validar bytes/SHA e insertar la figura una sola vez.
+- Respaldo: M7 `f21d46006616373981628e0140f3aac1afb3920b`; script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.

@@ -910,3 +910,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Diagnosticar fallo de extracción: ruta `src` percent-encoded no se resolvió.
 - [ ] Repetir extracción y confirmar publicación de `manual-assets-current`.
 - [ ] Confirmar éxito completo del job y conservar artefactos de comparación.
+
+
+### MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001
+- [ ] Integrar fotografía original del interruptor de encendido PDF histórico II p.25 img001 en M7.
+- [ ] Validar tamaño (577,445 bytes) y SHA-256 `8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39`.
+- [ ] Añadir pie contextual: la foto no identifica por sí sola 12V+, ACC, IGN ni START; validar con diagrama y método no invasivo.
+- [ ] Verificar inserción idempotente del integrador y presentación responsive.
+
+### MAN-PDF-MEDIA-M4-M7-003
+- [ ] Integrar diagrama original PDF consolidado p.73 img003 (69,768 bytes; SHA-256 `136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681`).
+- [ ] Conservar la leyenda «No es necesario cortar ningún cable» y limitarla al circuito representado.

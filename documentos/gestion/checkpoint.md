@@ -852,3 +852,11 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-HISTORICAL-UNIQUE-IMAGE-001 — checkpoint (2026-12-06)
+- Cruce SHA-256 de 37 medios PDF históricos: 36 coinciden exactamente con assets web actuales; uno no coincide: histórico II p.25 img001 (foto del conjunto del interruptor de encendido y conectores).
+- La foto p.25 se integrará en M7 junto al bloque 12V+/ACC/IGN/START, con pie que limita su uso a referencia visual y exige confirmar funciones con diagrama/método no invasivo.
+- También se integrará en M7 el diagrama PDF consolidado p.73 img003 con leyenda «No es necesario cortar ningún cable», manteniendo alcance específico.
+- Respaldos M7/script: `f21d46006616373981628e0140f3aac1afb3920b` / `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
+- Pendiente: actualizar integrador idempotente, integrar ambos recursos originales y ejecutar workflow/QA. 10 medios DOCX no estándar siguen abiertos.

@@ -101,3 +101,13 @@ Se descargó el artefacto corregido `historical-pdf-media` del run `47682674969`
 - Los 37 PDF históricos, 221 DOCX verificados y 10 medios no estándar se publicaron antes del fallo.
 - Causa: el script no decodificaba percent-encoding de los atributos `src` HTML.
 - Corrección propuesta: `urllib.parse.unquote` previo a resolver el path. No modificar el nombre ni el archivo fuente.
+
+
+## Comparación exacta PDF histórico vs assets web (2026-12-06)
+- Se cruzaron los SHA-256 del índice de 37 medios PDF históricos contra `web_assets_manifest.tsv` de los módulos actuales y el inventario de medios DOCX.
+- **36/37** recursos PDF coinciden exactamente por SHA-256 con un asset web ya existente y referenciado en M1–M12. Las coincidencias incluyen dispositivos/pines, herramientas, inspección del vehículo, seguridad, empalmes, relés y botón de pánico. No duplicar estos recursos.
+- **0/37** coinciden byte a byte con medios DOCX originales; esto no demuestra ausencia en Word, ya que los recursos de Word pueden estar transformados o exportados con otra codificación. La coincidencia exacta con assets web es evidencia más fuerte para 36 casos.
+- Único recurso sin coincidencia exacta en assets web: histórico II p.25 img001, 800×452, 577,445 bytes, SHA-256 `8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39`. Es una fotografía del conjunto del interruptor de encendido/conectores con una punta de probador. Se asocia a la sección de identificación 12V+, ACC, IGN y START; M7 contiene el texto, pero no una figura equivalente referenciada.
+- Decisión: integrar la fotografía en M7 como referencia visual del conector del interruptor, con pie que indique que la imagen no identifica por sí sola las funciones y que deben confirmarse con diagrama y método no invasivo del vehículo. No presentarla como autorización para perforar aislamiento, cortar o sondear conductores.
+- También se migra por separado el diagrama PDF consolidado p.73 img003 (ver auditoría M4/M7); no forma parte de los 37 históricos.
+- Los 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF) siguen pendientes de revisión y conversión fiel.

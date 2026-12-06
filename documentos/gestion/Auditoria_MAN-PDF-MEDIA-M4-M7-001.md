@@ -98,3 +98,10 @@ Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `476
 - Respaldo previo a cambios: M7 blob `f21d46006616373981628e0140f3aac1afb3920b`; script blob `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
 - Riesgo: omitir la leyenda de «no cortar» pierde parte del contenido gráfico; interpretar el diagrama como universal puede inducir conexiones incorrectas. Mitigación: mantener texto/imagen originales y contexto explícito de configuración.
 - Estado: hallazgo auditado; implementación pendiente.
+
+
+## Resolución de p.73 img003 — decisión de migración (2026-12-06)
+- Se inspeccionó la figura original de 69,768 bytes (SHA-256 `136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681`).
+- La composición incluye leyendas operativas adicionales y la indicación «No es necesario cortar ningún cable» que no están garantizadas por las figuras actuales. Se migra como recurso separado, junto al bloque de señal Shock/Italika DM150, sin reemplazar los diagramas existentes.
+- El pie debe conservar el alcance de la configuración representada y evitar extrapolar terminales a otros relés/CDI.
+- Implementación prevista en `scripts/integrar_medios_pdf_m4_m7.py` y `modulos/modulo7.html`; respaldos previos: script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`, M7 `f21d46006616373981628e0140f3aac1afb3920b`.
