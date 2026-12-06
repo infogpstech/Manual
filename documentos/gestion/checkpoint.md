@@ -343,3 +343,8 @@
 - Beta práctica de desmontaje/reensamble y confirmación OEM de productos compatibles pendientes.
 - **Siguiente:** revisar la continuación de Parte III después del párrafo 234 (calibre, empalmes y cableado) y los apartados siguientes del DOCX; cotejar con M4, sin introducir instrucciones universales de color/pinout.
 - Checkpoint actualizado desde HEAD `a86f8937cd3153425520a52dd67fa43a34584120`.
+
+## Nota de continuidad — Parte III §VII, subetapa de relés (2026-12-05)
+- Durante la lectura continua de la fuente Parte III se confirmó que, después del párrafo 234, siguen selección de calibre/empalmes, advertencia calibre 16/22 y §§2.6–2.8 de configuración del relé, incluidos diagramas y un caso Mitsubishi L200 2025.
+- M4 ya contiene ensamble y tendido del arnés con criterios por corriente/especificación, y una referencia de configuración Mitsubishi L200 2025. La siguiente auditoría debe comparar los pines/diagramas de la fuente con M4, verificar que el caso sea estrictamente específico y no convertirlo en procedimiento universal. No aplicar instrucciones de puente/polaridad sin validar documentación OEM y diagrama de la variante.
+- El checkpoint previo que decía continuar tras el párrafo 234 se precisa: el siguiente punto exacto es Parte III §§2.5–2.8 (calibres, empalmes y configuración de relé), con prioridad en la revisión de seguridad del relay.
