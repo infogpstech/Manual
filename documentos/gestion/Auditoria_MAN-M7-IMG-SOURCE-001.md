@@ -1,0 +1,53 @@
+# Auditoría MAN-M7-IMG-SOURCE-001 — brecha de imágenes Parte V
+
+Fecha: 2026-12-06  
+Rama: redesign/manual-ux-2026-11-30  
+Fuente primaria: documentos/fuentes/Manual Borrador_parte V.docx  
+Destino: modulos/modulo7.html
+
+## Objetivo
+
+Cotejar las figuras del documento fuente sobre identificación de circuitos y métodos de corte con las imágenes que realmente se muestran en M7. No basta con que un archivo exista en assets/images: debe estar referenciado en el módulo, acompañado por contexto, texto y pie que identifique el modelo/variante cuando corresponda.
+
+## Hallazgos de la fuente
+
+El DOCX Parte V contiene imágenes y procedimientos vinculados a estos temas:
+
+| Tema | Figuras de la fuente | Párrafos fuente |
+|---|---|---|
+| Señales de botones de encendido / Push Start | image1.jpg, image2.jpeg, image3.jpeg, image4.png | 11, 23, 26, 31–33 |
+| Identificación de fusible/relé de bomba de combustible | image5.png, image6.png, image7.png, image8.jpeg, image9.jpg | 42–63 |
+| Comportamiento de alimentación de bomba | image10.png, image11.png, image12.png, image13.png, image14.png | 67–100 |
+| Ejemplos de leyendas y fusileras / identificación de relé y fusible de ignición | image15.png, image16.png, image17.png, image18.png, image19.png | 117–161 |
+| Corte de ignición asociado a BCM | image20.jpg, image21.jpg | 164–171 |
+| Bloqueo de arranque / circuito START y alimentación del switch | image22.png, image23.png, image24.png | 189–207 |
+| Corte de ignición en motocicleta | image25.png | 210 |
+| Identificación de Kill Switch y conductores de entrada/salida | image26.png, image27.png, image28.png, image29.png | 218–229 |
+| Señal de ahogador / CDI y uso de relé | image30.jpg, image4.png | 236–243 |
+| Fusible de bomba en motocicleta EFI | image31.png | 252 |
+
+Las imágenes image10–image12 y image29 son códigos QR/recursos gráficos, no deben confundirse con fotografías de componentes. Las figuras image5/image6 contienen marcas de agua visibles en la inspección de la extracción; no se deben recortar ni alterar para ocultarlas. Su tratamiento debe conservar procedencia y decidirse con la regla editorial vigente, no descartarlas silenciosamente.
+
+## Contraste con M7 publicado
+
+La revisión estática de modulos/modulo7.html detecta 14 referencias de imagen. M7 ya muestra las referencias Ford Territory 2025 (RY02/F29), Honda Africa Twin 2022 (FUEL PUMP 10 A), el testigo de motor, controles de Sleep Mode y las cinco figuras de configuración/terminales de relé. No obstante, el conjunto de procedimientos de Parte V no está ilustrado de forma completa.
+
+La restitución de las tres imágenes de relé de Parte III se realizó en commit df51741ed3e58fa823e98a2fdeb65ea97b28ed9c. Esa corrección no cierra esta auditoría.
+
+## Brechas confirmadas
+
+1. Push Start: falta completar el conjunto de imágenes que muestra la identificación de la señal y la configuración positiva con relé.
+2. Bomba de combustible: falta el recorrido visual desde la leyenda de la fusilera hasta el fusible/relé y el conductor correspondiente; falta ilustrar los estados de medición y las variantes de alimentación descritas en la fuente.
+3. Ignición: falta integrar figuras del acceso posterior a la fusilera, identificación de bobina/relé IG1 y sus conductores.
+4. BCM: faltan las dos figuras fuente del caso ilustrado.
+5. Bloqueo de arranque: faltan las figuras del cable mecánico, el diagrama de START y el esquema de alimentación del switch.
+6. Motocicletas: falta el procedimiento ilustrado de fusible de ignición, Kill Switch, entrada/salida de señal, recorrido del conductor y señal de ahogador/CDI.
+7. Cada figura debe tener texto alternativo y pie descriptivo; los ejemplos específicos deben identificar modelo, año y variante. No asignar terminales ni colores a otros modelos por analogía.
+
+## Criterio de conservación
+
+No eliminar instrucciones ni imágenes por falta de validación externa. Conservar el contenido fuente y añadir advertencias/contexto cuando sean necesarios. No sustituir las imágenes originales por recreaciones. No mostrar una imagen como disponible si su archivo binario no se ha incorporado o no se puede verificar.
+
+## Estado
+
+ABIERTA. Inventario de brechas completado; migración visual y verificación de correspondencia pendientes. La revisión de inventario no equivale a validación OEM, prueba eléctrica ni Beta visual.
