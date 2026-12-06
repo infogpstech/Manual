@@ -121,3 +121,10 @@ Se registra como criterio obligatorio para la migración visual: cada imagen deb
 - Mitsubishi L200 GL 2025: se verificó que la secuencia original presenta primero el diagrama del relé (392 × 459 px) y luego la fotografía del montaje (1200 × 1600 px). En M7 se invirtió el orden; se corrigió para reproducir la secuencia, manteniendo ambos recursos. Commit 9017762629b967b446b6b2fbd0515fbd2fe8e857.
 - Bomba de combustible: el texto original indica que el apagado puede tardar de 30 segundos a 3 minutos según el modelo y condiciones ambientales. M7 indicaba 30 segundos a 4 minutos; se restituyó el rango original en commit 4860b9bd4ff00c0a2879ed1758abaaabb4299eaa.
 - Estos cambios son cotejos de contenido y orden; no constituyen validación OEM ni aprobación visual responsive. Las figuras fuente restantes continúan pendientes.
+
+
+## Cotejo adicional de alimentación temporizada de bomba (2026-12-06)
+
+- La fuente presenta dos intervalos en contextos distintos: 30 s–3 min en la descripción del comportamiento al cortar el relé de bomba y 30 s–4 min en las consideraciones generales. M7 conserva ahora ambas referencias diferenciadas; no se unificaron ni se descartó una de ellas.
+- Se añadió el procedimiento de comprobación de alimentación temporizada: registrar conductores con voltaje, bloquear el vehículo, esperar 2–3 min para el reposo de módulos, volver a medir y verificar qué conductor recupera alimentación al desbloquear.
+- Commits M7: 34c629e73c75561661fac1fb78c03593b14808d3 y fc5790ee919747ebd1d3c559790f0b9edf1bc3e0. Verificación estructural estática correcta; inspección visual responsive pendiente.
