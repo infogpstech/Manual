@@ -114,3 +114,10 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 ## Nuevo requisito de fidelidad de composición visual (2026-12-06)
 
 Se registra como criterio obligatorio para la migración visual: cada imagen debe conservar las dimensiones de referencia, proporción, orientación, alineación, orden y ubicación relativa que presenta en el documento original. Las figuras independientes no deben convertirse en galerías, carruseles, mosaicos ni filas horizontales desplazables. La adaptación móvil debe reducir proporcionalmente cada figura, mantener su composición completa y evitar scroll horizontal. La verificación debe comparar la fuente con el módulo en escritorio y móvil. La disposición actual de las figuras de M7 queda pendiente de auditoría específica; esta anotación no certifica que ya cumpla.
+
+
+## Cotejo adicional de secuencia y dato operativo (2026-12-06)
+
+- Mitsubishi L200 GL 2025: se verificó que la secuencia original presenta primero el diagrama del relé (392 × 459 px) y luego la fotografía del montaje (1200 × 1600 px). En M7 se invirtió el orden; se corrigió para reproducir la secuencia, manteniendo ambos recursos. Commit 9017762629b967b446b6b2fbd0515fbd2fe8e857.
+- Bomba de combustible: el texto original indica que el apagado puede tardar de 30 segundos a 3 minutos según el modelo y condiciones ambientales. M7 indicaba 30 segundos a 4 minutos; se restituyó el rango original en commit 4860b9bd4ff00c0a2879ed1758abaaabb4299eaa.
+- Estos cambios son cotejos de contenido y orden; no constituyen validación OEM ni aprobación visual responsive. Las figuras fuente restantes continúan pendientes.
