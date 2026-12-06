@@ -932,3 +932,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se actualizó `scripts/integrar_medios_bomba_ignicion_m7.py` para validar y convertir el medio original image17 de Parte V y agregarlo de forma idempotente después de la figura F29.
 - Se incorporó la figura en `modulos/modulo7.html` junto al contexto que la anuncia, con alt y pie descriptivo.
 - Respaldo previo del integrador: blob `57a140ad19ad761e1f7e8e960f9c62906eba0012`. Publicación binaria y commit automático pendientes de confirmar por el workflow.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
