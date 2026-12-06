@@ -387,3 +387,4 @@
 - Beta MAN-SRC-007A actualizada (commit `55690189306b8732b0ed4e45394e4a82bd090e8b`); validación OEM de ON/START y revisión visual desplegada siguen pendientes.
 - Changelog MAN-SRC-007A actualizado (commit `18f88f3f77f5a57f96b3f429a1316a136af93be3`).
 - Auditoría MAN-SRC-007A cerrada para las dos correcciones documentales (commit `23fd71cf621183bb463ee0e3f8f15de83ed3bd8b`); validación OEM/vehículo no realizada.
+- Plan MAN-SRC-007A cerrado (commit `f04ff57efebb84c8940c49ede6191e47dee6e075`). Próxima subetapa: auditar valores y secuencia ON/START en M7 §§7.2–7.4 por variante, además de los restantes puntos de MAN-SRC-007; no generalizar mediciones ni conexiones sin documentación OEM.
