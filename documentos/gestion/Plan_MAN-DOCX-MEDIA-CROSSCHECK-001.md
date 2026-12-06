@@ -44,3 +44,13 @@ Comparar las 221 imágenes únicas extraídas de los documentos Word con los rec
 Los 20 candidatos perceptuales de Parte VII fueron revisados y clasificados. El informe está en `Auditoria_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`. No se considera cerrada la integración visual: algunos elementos están cubiertos por texto, otros requieren validación por modelo y la instrucción de ocultamiento del micrófono requiere revisión de privacidad.
 
 **Siguiente:** Lote A2 — Parte VI (21 candidatos), con validación de modelo/revisión para diagramas de conexión.
+
+
+## Cierre de clasificación inicial — 2026-12-06
+
+- 88/88 candidatos sin coincidencia perceptual cercana quedaron revisados y clasificados.
+- Se confirmó la equivalencia visual de seis pares atípicos con pHash cercano y SSIM bajo.
+- Los contenidos que aportaban información no presente se migraron a M7 (fusibles); las demás figuras se consideraron representadas en texto/recursos actuales, específicas de modelo, obsoletas, decorativas o pendientes de privacidad.
+- No se subieron ni eliminaron recursos gráficos en esta etapa.
+
+**Estado:** cotejo y clasificación inicial completados. La migración integral de contenido continúa con el triage textual del PDF consolidado y las verificaciones Beta pendientes.

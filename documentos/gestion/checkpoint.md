@@ -1722,3 +1722,12 @@
 - La información de imágenes 20–21 y 23 ya se migró en texto a M7; imagen 22 se excluye como tabla universal; LED/sensor combustible requieren validación de modelo y la instrucción de ocultar el micrófono queda pendiente de privacidad/aviso.
 - Auditoría: `Auditoria_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`; plan: `Plan_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`.
 - Siguiente: Parte VI, lote A2 (21 candidatos); no declarar cerrada la integración visual.
+
+
+## MAN-CP-MAN-DOCX-MEDIA-CROSSCHECK-001 — clasificación inicial completada (2026-12-06)
+- 221 imágenes únicas fuente comparadas con 170 recursos gráficos actuales.
+- 18 coincidencias exactas SHA-256; 133 coincidencias perceptuales; 88 candidatos sin coincidencia cercana.
+- Los 88 candidatos fueron revisados y clasificados por fuente; seis pares atípicos se inspeccionaron visualmente y se confirmaron equivalentes tras diferencias de compresión/recorte.
+- No se integraron imágenes duplicadas ni se eliminaron recursos. Se documentaron los casos pendientes de privacidad/modelo y las figuras cuyo contenido ya está representado.
+- Auditoría: `Auditoria_MAN-DOCX-MEDIA-CROSSCHECK-001.md`; plan: `Plan_MAN-DOCX-MEDIA-CROSSCHECK-001.md`.
+- Siguiente: continuar el triage textual del PDF consolidado, empezando por el siguiente lote de bloques con baja cobertura.

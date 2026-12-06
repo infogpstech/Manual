@@ -50,3 +50,31 @@ Se revisaron los 20 candidatos sin coincidencia perceptual cercana de Parte VII.
 - Las restantes figuras tienen cobertura textual; la integración visual no se declara cerrada.
 
 **Candidatos de otros documentos pendientes de cotejo contextual: 68.** Este número es el remanente del conjunto preseleccionado y no representa omisiones confirmadas.
+
+
+## Cierre de cotejo contextual de los 88 candidatos — 2026-12-06
+
+La preselección visual se refinó con SSIM y revisión de los pares atípicos:
+- 133 coincidencias perceptuales preliminares (incluyen 18 coincidencias exactas SHA-256).
+- 119 pares con SSIM ≥0.95 y 122 con SSIM ≥0.85.
+- Se inspeccionaron visualmente seis pares que tenían pHash cercano pero SSIM bajo; las seis parejas corresponden a la misma figura con diferencias de tamaño, recorte o compresión.
+- Los 88 candidatos sin coincidencia perceptual cercana fueron revisados y clasificados por fuente:
+  - Parte VII: 20.
+  - Parte VI: 21.
+  - Parte IV: 20.
+  - Parte III: 13.
+  - Parte I: 4.
+  - Parte II: 4.
+  - GPS Tracker ST: 2.
+  - Dashcam JC371: 4 (incluye un icono PDF decorativo y el logotipo Tracklink).
+- Total: **88/88 candidatos clasificados**.
+
+### Disposiciones principales
+- Parte VII: información de imágenes 20–21 y 23 migrada en texto a M7; imagen 22 excluida como tabla universal; secuencia LED y sensores específicos condicionados a modelo/revisión; ocultamiento del micrófono pendiente de privacidad/aviso.
+- Parte VI: diagramas de ignición, bloqueo, antena y micrófono tienen cobertura textual en M2/M4/M7; no se generalizan calibres fijos, pinouts ni colores de cables.
+- Parte IV: empalmes, terminales, cinta, botón de pánico y alimentación están cubiertos en M2/M4/M7; el ejemplo de Ford Escape 2013–2019 no se migra sin validación OEM específica.
+- Parte III: baterías en serie/paralelo, verificación de voltaje, GV58LAU/GV300, relé y herramientas tienen cobertura en M2/M4/M5/M7; no se usa el brillo del probador como medición cuantitativa.
+- Partes I–II y GPS Tracker ST: portadas, herramientas, inspección y relé tienen cobertura o son elementos decorativos; el diagrama ST se considera representado por el esquema actual más claro.
+- Dashcam JC371: los diagramas de indicadores se corresponden con recursos actuales; capturas de interfaz quedan sujetas a vigencia de versión; icono PDF y logotipo no se integran como contenido técnico.
+
+**Resultado:** cotejo de los candidatos sin coincidencia cercano completado. Esto no significa que se hayan incorporado todas las imágenes originales: se conservaron como texto los contenidos ya representados y se documentaron exclusiones por duplicidad, vigencia, privacidad o dependencia de modelo. No se modificaron ni eliminaron recursos gráficos existentes.

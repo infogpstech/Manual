@@ -188,3 +188,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`.
 - **Siguiente:** Parte VI, lote A2 (21 candidatos).
 - **Estado:** lote revisado y clasificado; integración visual sigue abierta.
+
+
+## MAN-DOCX-MEDIA-CROSSCHECK-001 — clasificación inicial cerrada
+- [x] Inventariar 221 imágenes únicas de los documentos Word.
+- [x] Comparar con 170 recursos gráficos actuales mediante SHA-256 y pHash.
+- [x] Refinar coincidencias con SSIM y revisión visual de seis pares atípicos.
+- [x] Revisar y clasificar 88/88 candidatos sin coincidencia perceptual cercana.
+- [x] Registrar las exclusiones por privacidad, especificidad de modelo, vigencia y contenido ya representado.
+- **Resultado:** clasificación inicial completa; no se añadieron ni eliminaron recursos gráficos. La migración integral sigue abierta por el triage textual y Beta.

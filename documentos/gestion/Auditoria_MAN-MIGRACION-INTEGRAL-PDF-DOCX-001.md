@@ -289,3 +289,27 @@ El triage se limita a estos bloques prioritarios; no cierra todos los candidatos
 3. Continuar el triage de candidatos textuales restantes del PDF consolidado y Partes I–VII.
 
 **La migración integral continúa abierta.**
+
+
+## Estado de continuidad — 2026-12-06
+
+### Migraciones implementadas
+1. Parte VII → M4 §4.4.5: limpieza del área de estacionamiento y retiro de restos de cable — `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
+2. Parte VII → M4 §4.4.2: puesta en marcha del GPS, conector asegurado y espera de inicio/comunicación — `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
+3. PDF consolidado → M8 §8.1.2: confirmar con Monitoreo solicitudes vigentes de bloqueo — `6d99740d90377e58338dde17261284bbb8ca301b`.
+4. Parte VII → M7: formatos físicos comunes de fusibles — `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220`.
+5. Parte VII → M7: inspección y comprobación segura de fusibles, apagado antes de retirar, revisión de conexiones y suspensión si el fusible vuelve a fundirse — `f1374f98d475370a39e2f7f198b66e2e134fc611`, `bfa45b632714221fcd2bbb4db4f44107542c41bf`.
+
+### Pruebas automatizadas
+- HTML5 conformance: **PASS** en los commits de implementación verificados.
+- axe-core WCAG y navegación/teclado: **PASS** en los workflows de M7/M8.
+- QA visual responsive: **FAIL con 32 incidencias** en el commit `f1374f98`. Un workflow anterior del branch, commit `3672a913`, ya presentaba 32 incidencias; no se observa aumento del conteo, por lo que el fallo antecede a estas migraciones. La ejecución del commit `bfa45b6` estaba en curso en la última consulta.
+- Diagnóstico de consola: errores observados proceden de un embed externo YouTube (`compute-pressure`); no se atribuyen a los cambios de texto. El detalle completo de las 32 incidencias permanece en el artefacto del workflow.
+
+### Medios Word
+- Inventario de 221 imágenes; 88/88 candidatos sin coincidencia cercana revisados y clasificados.
+- Se migró a texto el contenido útil de las imágenes de fusibles; se documentaron las exclusiones y dependencias de modelo/privacidad.
+- El cotejo inicial queda cerrado; la migración integral de texto sigue abierta.
+
+### Siguiente prioridad
+Continuar el triage de bloques restantes del PDF consolidado, validar cada posible omisión contra M1–M12 y migrar solo los contenidos realmente ausentes y técnicamente seguros. Después, ejecutar la Beta visual/manual pendiente.

@@ -270,3 +270,12 @@ Se inicia la clasificación de formatos físicos de fusibles de Parte VII en M7.
 El cotejo de medios Word arroja 221 imágenes únicas frente a 170 recursos actuales: 18 coincidencias exactas por hash, 133 coincidencias perceptuales preliminares y 88 candidatos que requieren revisión visual/contextual. El pHash es solo una preselección; no equivale a declarar una omisión.
 
 **Próxima etapa:** implementar la lista de formatos de fusibles y continuar el lote A del cotejo visual (Partes VII y VI). La migración de contenido y medios no está cerrada.
+
+
+## Cierre del cotejo inicial de medios y siguiente etapa — 2026-12-06
+
+La comparación de medios Word quedó clasificada: 221 imágenes únicas fuente; 133 coincidencias perceptuales con recursos actuales; 88 candidatos sin coincidencia cercana revisados y clasificados. No se añadieron imágenes redundantes ni se eliminaron recursos. Los casos específicos de modelo, interfaz antigua y privacidad permanecen documentados.
+
+Se completaron cinco migraciones textuales en esta continuidad (M4 §4.4.5, M4 §4.4.2, M8 §8.1.2 y dos apartados de M7 sobre fusibles). La migración integral no está cerrada.
+
+**Siguiente etapa:** continuar el triage textual del PDF consolidado y Partes I–VII; contrastar cada bloque con la cobertura actual, registrar omisiones reales y migrarlas con respaldo, Code Review y pruebas. La QA responsive conserva un fallo previo de 32 incidencias; HTML5, axe-core y navegación/teclado pasan.
