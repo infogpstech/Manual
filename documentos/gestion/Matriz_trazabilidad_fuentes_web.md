@@ -2098,3 +2098,13 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Destino: M3 §3.1.7–3.1.10.
 - Cobertura: inspección interior/exterior, herramientas y llanta de repuesto, registro de anomalías, comunicación al cliente, teléfono de contacto, firma y autorización/condición previa al inicio de instalación.
 - Estado: COBERTURA TEXTUAL COMPLETA; sin cambios productivos. Beta responsive/práctica pendiente.
+
+
+## MAN-CONTENT-PARITY-PART-III-PREINSTALL-001 — Parte III §VI
+- Fuente: Parte III DOCX, párrafos 50–121.
+- Destinos: M3 (voltaje, sistema de baterías, medición y selección de relé) y M5 (herramientas y precauciones de cableado).
+- M3 mantiene 12/24 V, diferencia serie/paralelo y capacidad Ah; sustituye el brillo del probador como estimación por multímetro y documentación del vehículo.
+- Criterio de batería unificado: no desconectar automáticamente; seguir procedimiento OEM y aislar solo cuando corresponda; protección de SRS/airbag y líneas sensibles.
+- M5 añade confirmación por etiquetas/conectores/diagrama OEM para CAN/coaxial/fibra óptica; no identificar solo por apariencia ni cortar/probar sin procedimiento autorizado.
+- Commits: M3 `a0cea03696a62249ccd1bdbb789096dfbc3574fb`; M5 `620c60ecf4136b7b28571f7e50cfa7a9c7f2ca4e`.
+- Estado: correcciones estáticas PASS; validación OEM/práctica pendiente.
