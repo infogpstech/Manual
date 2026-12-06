@@ -646,3 +646,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Diagrama de relé de pulso negativo para motocicleta añadido con advertencia de no extrapolar.
 - [x] Comprobación estática: 17 referencias únicas, 0 recursos faltantes, div 35/35, p 65/65, figure 6/6.
 - [ ] Completar el resto de imágenes fuente y ejecutar revisión visual móvil/escritorio.
+
+
+## Norma de conservación y Ford Territory 2025 — seguimiento
+- [x] Añadir norma: no retirar contenido ni imágenes salvo duplicado u obsoleto demostrado; documentos originales como fuente de verdad.
+- [x] Retirar del contenido visible de M7 las referencias editoriales a archivos Word/PDF y notas internas de cotejo.
+- [ ] Incorporar el archivo binario original de la fotografía de fusilera Ford Territory 2025 (image17.png) en assets/images, sin recreación.
+- [ ] Mostrar la fotografía junto a la tabla RY02 y el esquema F29, con pie y texto alternativo.
+- [ ] Revisar la visualización de la fotografía en móvil y escritorio y corregir la imagen que se ve negra.
+- [ ] Completar figuras faltantes de bomba, ignición, BCM, START, Kill Switch y CDI/ahogador.
