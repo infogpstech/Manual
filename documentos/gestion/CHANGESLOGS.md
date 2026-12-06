@@ -850,3 +850,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se depuró M7 para retirar notas editoriales internas.
 - Se identificó image17.png como fotografía física de la fusilera del Ford Territory 2025. Su archivo binario original aún no está incorporado en assets/images; la integración permanece pendiente y no se presenta como completada.
 - Continúa abierta la migración visual de M7.
+
+
+## 2026-12-06 — corrección visual parcial Ford Territory 2025
+- Se ajustó el recorte de presentación de la tabla RY02 para ocultar el margen negro sin modificar ni eliminar el recurso original.
+- Se inspeccionó la fotografía física de la fusilera: está legible y no presenta el defecto. Su archivo binario aún no se ha incorporado a los assets publicados; la integración permanece pendiente.
