@@ -1514,3 +1514,6 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 
 
 - Avance 2026-12-06 en MAN-M7-IMG-SOURCE-001: M7 commits a02eb23003842d727f6e6449a3dbd9f52eacd083 (bobina relé/relé frente a fusible), bc547996e8fe1c590a81376b2eb082b6dd70398a (Push Start señal única/doble/positiva y ZNA Rich 6/7) y c5d65b40104db3b89eed6788b51f9a0bd343265a (ejemplos GV310LAU azul y GV58LAU verde). Las figuras originales correspondientes siguen pendientes de migración. Rectificación: image5/image6 con marcas de agua deben permanecer en el inventario y no excluirse solo por tenerlas.
+
+
+- Avance adicional MAN-M7-IMG-SOURCE-001: M7 commit 0920620fbb737309e5b3d7472d7eaeed2d85d398 restituye criterios BCM y las configuraciones descritas para bloqueo de arranque (START y positivo del switch), condicionadas al diagrama exacto. Figuras originales de estos pasos pendientes.
