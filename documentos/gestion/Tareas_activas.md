@@ -1495,3 +1495,5 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - **Alcance:** incorporar las figuras originales faltantes para Push Start, identificación de fusibles/relés de bomba, alimentación de bomba, relés/fusibles de ignición, BCM, bloqueo de arranque, Kill Switch, señal de ahogador/CDI y bomba EFI en motocicletas.
 - **Regla obligatoria:** conservar instrucciones e imágenes fuente. No sustituir por recreaciones ni eliminar material por falta de validación externa; añadir advertencias y contexto sin suprimir la fuente. Identificar modelo/año/variante cuando corresponda.
 - **Siguiente paso:** verificar binarios existentes en assets/images frente a las figuras del DOCX Parte V, recuperar los medios faltantes y ubicarlos junto a sus procedimientos en M7.
+
+- Avance parcial 2026-12-06: commit M7 916892c62770479f918baf87bd16e2e9b753b0fc integró m3_boton_start_stop.webp, moto_kill_switch_referencia.webp y moto_rele_pulso_negativo.webp con pies y texto alternativo. Auditoría actualizada 976caab68f5137ad0027528e2823d2a66bd9ca2f; plan actualizado 5ad07cb5e1f98fb65d208427e61d04065abeb828. El resto de las figuras fuente permanece pendiente.
