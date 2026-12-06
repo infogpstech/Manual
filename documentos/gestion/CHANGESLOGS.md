@@ -783,3 +783,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se inspeccionó `m1_modelos_de_gps_y_sus_funciones_8.png`: la etiqueta identifica rojo/VIN y los demás conductores, pero no muestra rango numérico de alimentación.
 - El rango 8–32 V procede de la tabla textual; el encabezado GV58LAU contrasta con la mención «GV50Lau» del párrafo introductorio.
 - Se conserva la advertencia de confirmar ficha técnica/etiqueta de la revisión exacta. Sin cambio productivo; validación OEM pendiente.
+
+
+## 2026-12-05 — MAN-IMG-ASSET-TESTIGOS-001 / recuperación local
+- Se extrajo xref125 de `Modulo 1.pdf` (página física 8 / impresa 28), JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- Se generó WebP local 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`. Siete testigos/rótulos confirmados; decodificación y RIFF PASS.
+- El binario aún no se publica; el asset de rama permanece dañado. No se modificó HTML. DOCX image25 y Beta responsive pendientes.

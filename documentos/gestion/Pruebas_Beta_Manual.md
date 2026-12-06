@@ -520,3 +520,15 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Resolver la discrepancia documental «GV50Lau»/«GV58LAU» con evidencia OEM/editorial.
 - [ ] Revisar el bloque en móvil/escritorio.
 - Nota: la imagen respalda identificación de conductores, no la especificación de voltaje.
+
+
+### M3 — MAN-IMG-ASSET-TESTIGOS-001 / recuperación secundaria local
+- [x] Extraer xref125 de `Modulo 1.pdf`, página física 8 / impresa 28.
+- [x] Verificar visualmente los siete símbolos y rótulos.
+- [x] Generar WebP 889×377 (20,056 B); SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`.
+- [x] Comprobar decodificación y coincidencia del tamaño RIFF con bytes reales.
+- [x] Confirmar que M3 HTML mantiene referencia y texto alternativo correctos.
+- [ ] Publicar el nuevo WebP en la rama de trabajo; el binario productivo sigue dañado.
+- [ ] Recuperar DOCX image25 y cotejar; prevalece la fuente primaria.
+- [ ] Revisar responsive móvil/escritorio y lectura en Beta.
+- Nota: recuperación local secundaria; no equivale a paridad primaria ni a aceptación Beta.

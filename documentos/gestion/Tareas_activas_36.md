@@ -98,3 +98,12 @@ Base protegida: `main` (NO MODIFICAR).
 - La imagen M2 `m1_modelos_de_gps_y_sus_funciones_8.png` muestra rojo/VIN, pero no rango numérico. El rango 8–32 V procede de la tabla textual; la etiqueta no lo confirma por sí sola.
 - Se mantiene la advertencia de verificar la ficha técnica de la revisión física exacta. La discrepancia «GV50Lau»/«GV58LAU» sigue abierta.
 - Sin cambio productivo; no se declara validación OEM.
+
+
+## MAN-IMG-ASSET-TESTIGOS-001 — recuperación local del recurso M3 (2026-12-05)
+- **Estado:** ARCHIVO RECONSTRUIDO LOCALMENTE; publicación y cotejo primario pendientes.
+- Fuente secundaria: `Modulo 1.pdf`, página física 8 / impresa 28, xref125; JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- WebP generado: 889×377, 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; decodificación y RIFF PASS. Siete símbolos/rótulos revisados visualmente.
+- Blob dañado original conservado: `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`. El nuevo binario aún no está publicado en GitHub; no se afirma reparación productiva.
+- HTML M3 sin cambios. DOCX image25 prevalece y queda pendiente de recuperación/cotejo.
+- **Siguiente:** publicar el binario, recuperar/cotejar image25 y revisar Beta móvil/escritorio.

@@ -37,3 +37,13 @@ Base protegida: `main` (NO MODIFICAR).
 - El objeto contiene los siete testigos y rótulos: Check Engine, control de estabilidad, TMS (presión de neumáticos), ABS, Airbag, batería y presión de aceite. Coincide con la enumeración del HTML M3 y con la página de referencia.
 - El PDF es fuente secundaria; el PNG DOCX image25 (148,181 bytes, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) no se recuperó como binario. No se afirma identidad binaria ni paridad de compresión con el DOCX.
 - Se autoriza reconstrucción conservadora del WebP desde el objeto PDF, manteniendo exactamente los siete símbolos y rótulos, sin redibujar ni añadir contenido. Registrar la procedencia secundaria y conservar el blob dañado como respaldo Git.
+
+
+## Recuperación local conservadora desde PDF secundario — 2026-12-05
+- Se extrajo el objeto PDF xref125 de `Modulo 1.pdf`, página física 8 / impresa 28: JPEG 889×377 px, 36,320 bytes, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- Se verificaron visualmente los siete símbolos/rótulos: Check Engine, control de estabilidad, TMS, ABS, Airbag, batería y presión de aceite.
+- Se generó localmente un WebP 889×377, 20,056 bytes, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; decodificación correcta y tamaño RIFF declarado = tamaño real.
+- El blob productivo dañado sigue siendo `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`; se conserva como respaldo Git. El nuevo binario todavía no se ha publicado en la rama, por lo que no se declara reparación productiva.
+- HTML M3 inspeccionado; referencia y texto alternativo correctos, sin cambios necesarios.
+- PDF es fuente secundaria. DOCX image25 (148,181 B, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) sigue siendo prioritario y pendiente de cotejo.
+- QA local del archivo generado: dimensiones, decodificación, RIFF/tamaño y revisión visual PASS. Publicación binaria y Beta responsive móvil/escritorio pendientes.

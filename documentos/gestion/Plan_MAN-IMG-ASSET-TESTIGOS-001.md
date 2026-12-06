@@ -18,3 +18,13 @@
 5. Verificar que el nuevo WebP se decodifique, que el tamaño RIFF coincida con el archivo y que se visualice completo: pendiente de commit.
 6. Cuando el PNG DOCX image25 esté disponible, cotejarlo con el PDF extraído; si hay diferencias, prevalece el DOCX.
 7. Revisar responsive móvil/escritorio y actualizar tareas/Beta/matriz/changelog/checkpoint.
+
+
+## Ejecución local — recuperación secundaria 2026-12-05
+1. Extracción xref125: completada; JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+2. Verificación visual de siete símbolos/rótulos: completada.
+3. Conversión local WebP: completada; 889×377, 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`.
+4. Decodificación y consistencia RIFF: PASS; tamaño declarado y real 20,056 B.
+5. Respaldo del recurso anterior: blob Git `662b9d5544cebf14fe07e9a6ccd186e1a5241c43` permanece disponible.
+6. Publicación del binario en la rama: pendiente; no se declara reparación productiva.
+7. HTML M3 no requiere cambios. DOCX image25 y Beta responsive móvil/escritorio pendientes.

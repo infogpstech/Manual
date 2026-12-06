@@ -1,17 +1,14 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-V6V8 — continuidad y auditoría (2026-12-05)
-- HEAD verificado al cierre: `e9c0b494e13aaeae9245e5919ced867c685c2acf`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. La comparación indica rama de trabajo divergida (2,489 commits ahead / 4 behind); no se modificó `main`.
-- Normas y README revisados: `README.txt` es el README real; no existe `README.md` en la raíz. Se conservan los 30 registros activos y se archivaron 8 antiguos en `checkpoint_historico.md`.
-- V.2 / image15: COTEJO VISUAL PRIMARIO COMPLETADO. Artifact `15950883092`, run `47563230602`; PNG 1,386,998 B, 1047×1203, SHA-256 `3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3`. Coincide visualmente con `m3_identificacion_vehiculo.webp`; sin cambios productivos. Beta responsive/práctica pendiente.
-- V.5: M3 §3.1.6 y siete assets actuales revisados; coincidencia temática secundaria con la presentación derivada. Cotejo primario image18–image24 del DOCX sigue pendiente; no fijar pulsaciones Smart Key por inferencia.
-- V.6–V.8: texto y assets M3 12/14/15 revisados secundariamente; originales DOCX image25–image30 aún no cotejados. La imagen compacta de testigos está dañada: `m3_testigos_tablero_compacto.webp`, 5,817 B frente a 9,044 B declarados por RIFF; no reemplazar sin image25 original (148,181 B, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`).
-- GV58LAU: M2 incorpora 8–32 V únicamente en su bloque textual; la imagen de etiqueta muestra rojo/VIN sin rango numérico. Persiste «GV50Lau»/«GV58LAU»; validación OEM de revisión exacta pendiente.
-- MAN-IMG-ASSET-TESTIGOS-001: se localizó el panel de siete testigos en `Modulo 1.pdf`, página impresa 28, objeto xref125 (JPEG 889×377, 36,320 B). Se usará como recuperación secundaria conservadora; DOCX image25 sigue siendo la fuente prioritaria para cotejo posterior.
-- No se realizaron cambios productivos en HTML/assets durante esta continuidad; se actualizaron auditorías, planes, tareas, Beta, matriz y changelog. Los workflows V.5 fallaron antes de crear jobs; no se depende de Actions para aceptar trabajo.
-- Commits de esta continuidad: `1c025ab568278b54e9984bd26493f066d69b2a23`, `f2121001edf782d3747f5c7dd1aa777343a719e3`, `a965426efe6aeee47786c0a6ba86484e8c3d4d1e`, `1799fc84498f8294c55721a89cd93508fbf8b04f`, `89cf9cc78c8fe00a267b29d3a973499be66a92cc`, `14882fb16dc463705299b81c876176ca425eaa68`, `aa555314bbe603e9c46e24774bd0e78b6ac8083a`, `d0ea5b720a9a9a8938d5e3626c92b31faae13063`, `142b16813bcfaf2a7bf7aead45a2da9b1cb89e14`, `eb1a84a58188ab6c55fbe531660c6e9713985d40`, `4a77cd762890e28f62d7cdab8c2ae722578b6836`, `8bab6f82283784a2380ab2708ac2d3cbf311ee76`, `a89035cdfa19ed92a232acd192012a1eefd896fe`, `3dc3c6be8ef26707c9ed7b575ab94b387520e36a`, `c2f272bd5a91e3e3a1131eced44410deb90a73a6`, `d43df39b30070c1bbb54b235496115aaa6805743`, `1f88123c56a185e6674ff9cceecf8ee0dc1ff7fe`, `0e3230942886d33d3eb4d1ff55d9f97d0eab2ce9`, `09121298185f5d3912212575c8234397701b32bd`, `0fccb35b3b39bdf19703bd2e3993911f6910af28`, `84abd8e4415a67f15b52ce5e8c2a37cdecd91d3d`, `787df9396630599ade9ac77b667f4cce3cffc99a`, `e9c0b494e13aaeae9245e5919ced867c685c2acf`.
-- Siguiente: recuperar image18–image24 y image25 del DOCX mediante extracción local/selectiva; reparar el WebP de testigos desde su fuente original; después cotejar image26–image30, validar OEM GV58LAU y ejecutar Beta responsive real.
-
+## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — recuperación local secundaria (2026-12-05)
+- HEAD de inicio: `13a6a269daee62a23f65329f6758a8d94873be1e`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Rama divergida 2,491 ahead / 4 behind; no se sincroniza ni modifica main.
+- Asset `m3_testigos_tablero_compacto.webp` truncado; blob actual de respaldo `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`. HTML M3 inspeccionado: referencia y alt correctos, sin edición.
+- PDF secundario `Modulo 1.pdf`, página física 8 / impresa 28, xref125: JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- WebP generado localmente: 889×377, 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; siete símbolos/rótulos verificados; decodificación y RIFF/tamaño PASS.
+- El nuevo binario todavía no está publicado en GitHub; no se declara reparación productiva. DOCX image25 (148,181 B, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) sigue pendiente y prevalece si difiere.
+- Auditoría, plan, tareas, Beta, matriz y changelog actualizados. Beta responsive pendiente.
+- Próximo: publicar el WebP reconstruido; recuperar/cotejar image25 y continuar cotejo image18–image24.
+- Este checkpoint queda incluido en el commit documental de cierre de esta etapa.
 
 ## Cierre — MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 (2026-12-05)
 - HEAD de inicio: `7d2a0013a51a04e3c8dcec56412f2a2b9d6c095a`; instrumentación: `47256df0271c0414e90407c79aed9d46e891e89c`.

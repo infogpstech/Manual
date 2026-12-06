@@ -2065,3 +2065,9 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - La imagen de M2 identifica rojo como VIN, negro/GND, blanco/IGN, verde/OUT1, amarillo/OUT2 y naranja/IN1-OUT3.
 - No contiene un rango numérico 8–32 V. El rango se mantiene como dato de la tabla textual y no queda confirmado por la imagen.
 - La ambigüedad «GV50Lau»/«GV58LAU» permanece; no se extiende la especificación a otros modelos. Validación OEM y revisión responsive pendientes.
+
+
+## Evidencia local — MAN-IMG-ASSET-TESTIGOS-001 (2026-12-05)
+- PDF secundario `Modulo 1.pdf`, página 8 / impresa 28, xref125: JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- WebP reconstruido localmente: 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; siete testigos/rótulos visualmente confirmados; decodificación y RIFF PASS.
+- El binario no se ha publicado; el asset productivo continúa dañado. DOCX image25 y revisión Beta responsive pendientes.
