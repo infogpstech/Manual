@@ -2091,3 +2091,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - image25 (889×523) se comparó con el WebP candidato reconstruido desde el original: siete testigos y precaución preservados; candidato decodificable, RIFF y dimensiones válidos. Hash del candidato: `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`.
 - image26 coincide con el bloque de inspección interior ya representado; image27=image29 e image28=image30 son duplicados exactos y se corresponden con los dos grupos visuales M3 ya existentes. Sin omisiones que requieran duplicar imágenes.
 - **Cotejo visual primario: COMPLETADO.** La publicación del WebP corregido y la Beta responsive permanecen pendientes; el asset remoto aún no se declara reparado.
+
+
+## MAN-CONTENT-PARITY-PART-III-INSPECTION-001 — Parte III §§9–12
+- Fuente: `Manual Borrador_parte III.docx`, párrafos 1–49.
+- Destino: M3 §3.1.7–3.1.10.
+- Cobertura: inspección interior/exterior, herramientas y llanta de repuesto, registro de anomalías, comunicación al cliente, teléfono de contacto, firma y autorización/condición previa al inicio de instalación.
+- Estado: COBERTURA TEXTUAL COMPLETA; sin cambios productivos. Beta responsive/práctica pendiente.
