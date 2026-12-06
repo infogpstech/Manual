@@ -790,3 +790,11 @@
 - Los 37 medios PDF históricos ya se publican sin colisiones (11 + 26).
 - Workflow ampliado para publicar 221 medios DOCX verificados, 10 no estándar (8 WDP y 2 WMF/EMF) y assets de imágenes referenciados por M1–M12.
 - Próximo: cotejar los 37 PDF con los 221 Word y assets actuales; resolver formatos no estándar; integrar solo recursos únicos vigentes y documentar duplicados/obsoletos.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
