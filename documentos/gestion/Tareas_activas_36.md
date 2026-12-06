@@ -278,3 +278,8 @@ Base protegida: `main` (NO MODIFICAR).
 - M11: integrar fotografía interna del ST-907 PDF p.1 image1, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`; verificar visualmente que el arnés existente corresponde a PDF p.1 image2; conservar formulario sin datos manuscritos; omitir logo y recurso negro sin contenido.
 - M12: cotejar los 38 medios PDF únicos con los medios DOCX y las 29 referencias actuales del módulo. Priorizar diagrama de componentes p.2, diagramas eléctricos/accesorios p.6, fusilera/instalación pp.7–9, cámaras adicionales pp.10–11 y registros/LED pp.12–14. No declarar migración PDF completa hasta resolver cada recurso.
 - Artefacto `device-docx-media` pendiente de publicación para cotejo directo.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios PDF independientes
+- Estado: imagen interna del ST-907 incorporada desde un recurso incrustado independiente del PDF; QA visual pendiente.
+- M11 conserva el diagrama de arnés y el formulario de orden de trabajo; la imagen de unidad interna se verifica por SHA-256.

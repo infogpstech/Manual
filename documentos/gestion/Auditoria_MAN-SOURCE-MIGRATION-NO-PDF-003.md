@@ -87,3 +87,10 @@ Auditoría completada sin modificar archivos productivos. Se autoriza iniciar el
 - Se autoriza integrar medios PDF incrustados independientes cuando aporten contenido que no esté representado en Word; no se deben insertar capturas de página completa ni visores PDF.
 - M11 incorpora la fotografía interna del ST-907 (PDF p.1 image1) con hash validado. El diagrama de arnés ya está representado y el formulario lleno no se duplica porque M11 conserva el formulario sin datos manuscritos.
 - M12 tiene 38 medios PDF únicos pendientes de comparación contra los medios DOCX; varios contienen diagramas y fotos técnicas que pueden no estar representados.
+
+
+## Medio PDF independiente ST-907 incorporado (2026-12-06)
+- Se incorpora únicamente la imagen incrustada individual del equipo, no una captura de página PDF.
+- Recurso fuente: `p001_img001_xref35.jpeg`, 8,924 bytes, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`.
+- La imagen del arnés ya está representada en M11; el logotipo es decorativo; la imagen negra de página 2 no aporta contenido; el formulario lleno se considera representado por el formulario de trabajo sin datos manuscritos.
+- La inspección visual final se mantiene pendiente.

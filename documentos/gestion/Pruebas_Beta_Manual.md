@@ -807,3 +807,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Cotejar los 38 medios PDF únicos de Dashcam con las imágenes DOCX y M12.
 - [ ] Confirmar que las figuras relevantes de componentes, cableado, fusilera, instalación y cámaras adicionales están representadas.
 - [ ] Confirmar que M12 genera encabezados 01–06 y subsecciones 1.2/4.1/4.7 en cada ejecución del integrador.
+
+
+### M11 — imagen interna ST-907 desde PDF
+- [ ] Confirmar que la imagen interna del equipo corresponde al recurso PDF original y se muestra correctamente.
+- [ ] Verificar que el diagrama de arnés y el formulario siguen presentes sin visor PDF.
