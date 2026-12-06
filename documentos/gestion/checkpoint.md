@@ -505,3 +505,9 @@
 - M7 commits 34c629e73c75561661fac1fb78c03593b14808d3 y fc5790ee919747ebd1d3c559790f0b9edf1bc3e0: se recuperaron por separado los rangos originales 30 s–3 min (descripción del corte por relé) y 30 s–4 min (consideraciones generales), y se añadió la espera de 2–3 min y la comprobación tras bloquear/desbloquear para la alimentación temporizada.
 - Verificación estática: estructura HTML balanceada (div 35/35, p 80/80, figure 7/7, ol 10/10, ul 11/11, li 84/84, h2 6/6, h3 12/12, h4 19/19, h5 1/1); sin lista vacía. No equivale a inspección visual en navegador.
 - Pendiente: migración de figuras originales restantes y revisión de dimensiones/alineación/orden en escritorio y móvil, sin scroll horizontal. Rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+
+
+## MAN-CP-M7-FUEL-PUMP-BEHAVIOR — continuación de migración (2026-12-06)
+- M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd: se ampliaron los comportamientos originales de bomba tradicional y alimentación tipo ignición, incluyendo el ciclo de IGN, la no reactivación hasta arrancar, la caída leve durante arranque y la ausencia de voltaje en IGN sin arranque.
+- Se recuperó el paso de simular cierre del pestillo cuando se trabaja con puerta abierta, con precaución de no forzarlo y restablecerlo antes de cerrar.
+- Verificación estructural focalizada: div 35/35, p 80/80, figure 7/7, ol 10/10, ul 11/11, li 84/84. Inspección visual responsive pendiente.
