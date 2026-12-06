@@ -951,3 +951,11 @@
 - La auditoría OOXML del run `47687812487` encontró 11 relaciones de medios WDP/WMF/EMF, todas referenciadas. Sin embargo, el ZIP de inspección solo contiene 10 archivos: falta `Manual Borrador_parte_II__hdphoto2.wdp` (rId16).
 - Se corrige el workflow para extraer directamente todos los medios no estándar desde cada ZIP DOCX, con índice de relaciones y hash; se elimina el conteo fijo de 10 y la dependencia del inventario derivado.
 - Próximo: ejecutar extracción, inspeccionar el recurso faltante y resolver individualmente los 11 recursos antes de cerrar el lote.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
