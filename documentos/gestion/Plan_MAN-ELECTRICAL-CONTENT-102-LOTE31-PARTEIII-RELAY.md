@@ -18,3 +18,13 @@ Estado: decisión de exclusión completada; no se requieren cambios productivos.
 5. Comparar el diff con el respaldo; revisar estructura HTML del bloque y verificar que no queden referencias huérfanas a figuras retiradas.
 6. Code Review estático focalizado. No declarar validación OEM, prueba física ni Beta real.
 7. Estado complementario: implementación y revisión local pendientes; la exclusión original del caso L200 se mantiene.
+
+## Cierre de implementación complementaria (2026-12-06)
+
+1. Respaldo M7 previo: `fe0d8b4822591b8debeb35f95d15a429a4d8b935` — registrado.
+2. Sustitución del procedimiento genérico por explicación funcional y remisión a §7.5: completada.
+3. Retiro del caso L200 2025 y figuras de cableado no validadas: completado.
+4. Conservación de descripción general de terminales y apartado independiente de motocicletas: verificada.
+5. Diff focalizado y revisión estática de estructura/anclas/recursos: PASS.
+6. Registros de tareas, Beta, changelog, auditoría y checkpoints: actualizados.
+7. **Estado:** COMPLETADA la corrección documental. Validación OEM, Beta visual desplegada y prueba física no realizadas y no declaradas.
