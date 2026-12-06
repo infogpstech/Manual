@@ -1203,3 +1203,11 @@
 - Diff: un párrafo ampliado, sin cambios ajenos; Code Review focalizado PASS.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar con el cotejo de brechas confirmadas de Parte VII y fuentes generales.
+
+
+## MAN-CP-M2-TEMP-001 — auditoría del sensor de temperatura (2026-12-06)
+- HEAD auditado: `e1a91785aae7dfec7aadb7f46c50ac7ce4449dbd`; rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+- Parte VII, párrafos 113–120, confirma dos detalles faltantes en M2 §2.3.6: registro de temperatura en tiempo real y detección de variaciones que puedan afectar la conservación de la carga.
+- La sección ya cubre vehículos refrigerados, interfaz/módulo adicional, compatibilidad y asociación/configuración en plataforma.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-TEMP-001/modulo2.html`, blob `e3461bdb1b7dba901a0390f8485fa7c69f77d940`; auditoría y plan creados.
+- Siguiente: ampliar solo el primer párrafo, sin inventar rangos ni especificaciones.

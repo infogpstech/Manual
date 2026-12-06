@@ -1927,3 +1927,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-M2-TEMP-001 — finalidad y registro del sensor de temperatura
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafos 113–120. Destino: M2 §2.3.6.
+- Brecha confirmada: la medición/registro en tiempo real y la detección de variaciones que puedan afectar la conservación de la carga no están expresadas en el módulo.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-TEMP-001/modulo2.html`; auditoría y plan específicos creados.
+- Próximo: ampliar un único párrafo sin inventar rangos, umbrales ni intervalos.
