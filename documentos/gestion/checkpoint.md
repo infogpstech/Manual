@@ -388,3 +388,16 @@
 - Changelog MAN-SRC-007A actualizado (commit `18f88f3f77f5a57f96b3f429a1316a136af93be3`).
 - Auditoría MAN-SRC-007A cerrada para las dos correcciones documentales (commit `23fd71cf621183bb463ee0e3f8f15de83ed3bd8b`); validación OEM/vehículo no realizada.
 - Plan MAN-SRC-007A cerrado (commit `f04ff57efebb84c8940c49ede6191e47dee6e075`). Próxima subetapa: auditar valores y secuencia ON/START en M7 §§7.2–7.4 por variante, además de los restantes puntos de MAN-SRC-007; no generalizar mediciones ni conexiones sin documentación OEM.
+
+
+## MAN-CP-M7-SOURCE-RESTORE-2026-12-06 — restitución de procedimientos e imágenes fuente
+
+- Rama: redesign/manual-ux-2026-11-30. La rama main continúa protegida y sin modificaciones.
+- Hallazgo rectificado: la decisión anterior de retirar el procedimiento general de relay, el caso Mitsubishi L200 GL 2025 y las imágenes asociadas fue incorrecta. La fuente primaria documentos/fuentes/Manual Borrador_parte III.docx contiene los párrafos 241–294 y las figuras correspondientes.
+- M7 §7.1 restaurado en commit df51741ed3e58fa823e98a2fdeb65ea97b28ed9c: configuración general, descripción de terminales, secuencia y funcionamiento, excepción L200 GL 2025 y advertencias complementarias.
+- Referencias visuales 3, 4 y 5 restauradas; los assets ya existían en assets/images/ y no se recrearon.
+- Plan rectificado commit 438777fbbcf55033d6fd3a00695f7dd4294576c8; auditoría rectificada b5b266ca85a8c9bdf930516f0ad966080b231fd5; tareas reabiertas 82532cdee3623217f4df5b90fffdd739e3a972ea; Beta actualizada 9fafe8bb0779e53ed12e5aaa04c872c82812c10d.
+- Verificación estática de M7: 35/35 etiquetas div, 65/65 etiquetas p; presencia de procedimiento general=true; mención de variante L200=true; referencias a imágenes restauradas=true, true, true.
+- Alcance pendiente y abierto: cotejar Parte V y demás fuentes, recuperar/incorporar figuras faltantes de identificación de relés y fusibles de bomba e ignición, señales de botones, Kill Switch/ahogador, corte de arranque, BCM y otros métodos. Mantener los ejemplos ligados a modelo/año/versión; no reemplazar imágenes fuente por recreaciones.
+- Beta visual móvil/escritorio, validación OEM y prueba práctica permanecen pendientes. La revisión estática no equivale a validación eléctrica.
+- Próximo paso: auditar los medios originales de Parte III y Parte V contra las referencias reales de M7, elaborar inventario de figuras faltantes y continuar la migración sin eliminar instrucciones fuente.
