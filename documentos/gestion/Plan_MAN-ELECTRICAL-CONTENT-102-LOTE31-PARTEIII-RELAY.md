@@ -7,3 +7,14 @@
 5. Mientras tanto, conservar M7 §7.5 como criterio vigente y continuar con contenido independiente no condicionado por OEM.
 
 Estado: decisión de exclusión completada; no se requieren cambios productivos.
+
+
+## Complemento de implementación — coherencia M7 §7.1/§7.5 (2026-12-06)
+
+1. Respaldar M7 mediante su blob previo `fe0d8b4822591b8debeb35f95d15a429a4d8b935`.
+2. Sustituir en §7.1 el procedimiento de conexión genérico (30/85/86/87/87a) por una explicación funcional no operativa y remisión a §7.5.
+3. Retirar las instrucciones particulares de Mitsubishi L200 2025 y las figuras 3–5 que muestran cableado/configuración no validada; conservar imágenes descriptivas del relé/terminales y el contenido independiente de motocicletas.
+4. No modificar asignaciones de calibres o colores: M4 §4.2–4.3 cubre el criterio general de empalmes/terminales; calibre 16/color café y calibre 22 permanecen ejemplos de la fuente, no reglas universales.
+5. Comparar el diff con el respaldo; revisar estructura HTML del bloque y verificar que no queden referencias huérfanas a figuras retiradas.
+6. Code Review estático focalizado. No declarar validación OEM, prueba física ni Beta real.
+7. Estado complementario: implementación y revisión local pendientes; la exclusión original del caso L200 se mantiene.
