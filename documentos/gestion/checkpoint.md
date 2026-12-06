@@ -385,3 +385,4 @@
 - Implementación M7 MAN-SRC-007A: commit `cf2a767fac2106e3f84c4ecfc9d7cf5e65b9d567`; respaldo exacto `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`. Se aclaró el alcance del bloqueo de arranque y se eliminó la ambigüedad de perforar/puntear el cable.
 - Tareas MAN-SRC-007 actualizadas (commit `ef416ae1dc289d650e3c95f6bc9427ee30b66cae`): frase de bloqueo de arranque y medición IGN marcadas como correcciones completadas; otros puntos permanecen abiertos.
 - Beta MAN-SRC-007A actualizada (commit `55690189306b8732b0ed4e45394e4a82bd090e8b`); validación OEM de ON/START y revisión visual desplegada siguen pendientes.
+- Changelog MAN-SRC-007A actualizado (commit `18f88f3f77f5a57f96b3f429a1316a136af93be3`).
