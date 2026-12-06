@@ -1098,3 +1098,11 @@
 - Run `47698457154` llegó a la conversión e integración de image41/image42, generó M4 y los dos PNG, pero el push falló después del commit local `4dadbc4` por `NameError: os is not defined`.
 - Se añade el import faltante y se cambian los marcadores de documentación a `002` para que el commit publicado registre el cierre real en checkpoint, tareas, changelog y Beta.
 - El commit local fallido no se publicó; el siguiente workflow repetirá la integración desde el HEAD remoto y hará push fast-forward.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
