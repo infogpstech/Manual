@@ -252,3 +252,19 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Fuente: bloque de paridad 548. M6 §6.2 incorpora checklist de reinstalación de paneles, fijaciones, alineación, arnés/conectores y daños visibles; limpieza remite a 6.4.
 - Backup M6 blob: `6c9104e99cd06d92386bca2686b8bd5415f2d28c`; auditoría y plan específicos creados.
 - Diff y Code Review focalizado PASS; Beta visual pendiente.
+
+
+## Triage focalizado del PDF consolidado — 2026-12-06
+
+Se revisaron los candidatos de mayor extensión asociados a M3/M4/M6/M7/M8/M9/M12. Los conteos automáticos se trataron como candidatos, no como omisiones.
+
+| Bloque de paridad | Hallazgo | Decisión |
+|---|---|---|
+| 548 | Checklist de reinstalación de paneles, fijaciones, conectores, arnés y daños visibles. | Omisión confirmada; migrada a M6 §6.2 mediante `MAN-PDF-PANEL-REASSEMBLY-001`. |
+| 531 y 558 | Pruebas coordinadas con Monitoreo, ubicación, funciones instaladas, documentación y limpieza. | Cobertura equivalente en M4 §4.4.6 y controles de cierre; no duplicar. |
+| 580 | Pruebas posteriores a la desinstalación/restauración de circuitos. | Cubierto por M6, pruebas posteriores y restauración; continuar revisión visual. |
+| 616 y 642 | Diagnóstico inicial, verificación de accesorios y coordinación con Monitoreo. | Cobertura equivalente en M8; no duplicar. |
+| 332 y 338 | Intervención de bobina de relé y corte en BCM. | No trasladar como procedimiento universal; la arquitectura y validación OEM son indispensables, M7 mantiene restricciones. |
+| 69 | Uso de probador incandescente para señales de apertura. | No migrar como regla general; evitar carga de prueba en circuitos electrónicos sensibles y conservar métodos autorizados/no invasivos. |
+
+El triage se limita a estos bloques prioritarios; no cierra todos los candidatos del PDF consolidado ni la paridad de medios gráficos.

@@ -1515,3 +1515,12 @@
 - Backup M6: blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
 - Diff de un bloque compacto; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
 - Próximo: continuar cotejo del PDF consolidado con M3/M4/M7/M8/M9; priorizar brechas de checklist de entrega y pruebas con monitoreo que no estén ya cubiertas.
+
+
+## MAN-CP-PDF-TRIAGE-2026-12-06
+- HEAD de implementación: `6dbbb2402759d29e76523ca6841b59cdc9df2f08`; `main` protegida permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- PDF consolidado: bloque 548 confirmado como omisión y migrado a M6 §6.2 (reinstalación de paneles). Bloques 531/558, 580, 616/642 tienen cobertura equivalente en M4/M6/M8.
+- Se excluyen como instrucciones universales los cortes BCM, intervenciones de bobina sin procedimiento de modelo y pruebas con lámpara incandescente en líneas electrónicas.
+- Implementación M6 commit `6dbbb2402759d29e76523ca6841b59cdc9df2f08`; backup blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
+- HTML5, QA responsive y Pages para el commit de implementación están en ejecución al registrar este checkpoint.
+- Siguiente: continuar triage de candidatos PDF de menor puntuación/longitud y candidatos restantes Parte VII; luego cotejo gráfico de 14 fuentes.
