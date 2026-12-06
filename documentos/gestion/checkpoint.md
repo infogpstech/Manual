@@ -1309,3 +1309,12 @@
 - Parte II, bloque 21, añade prohibición expresa de cinceles durante el desmontaje. M5 ya prohíbe palanca excesiva y herramienta de impacto, pero no menciona cinceles.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M5-SCREW-001/modulo5.html`, blob `9b522f3bcb5bf1181fbf1b60c7b7a5ded7a20b92`; auditoría y plan creados.
 - Próximo: ampliar una viñeta de precauciones y registrar diff/Code Review.
+
+
+## MAN-CP-M5-SCREW-001 — implementación de precaución sobre cinceles (2026-12-06)
+- Commit de auditoría/respaldo: `429047d3108e580f440ca98eac9b5520b66538d1`.
+- M5 amplía una viñeta para prohibir cinceles y herramientas de impacto al desmontar paneles o clips; conserva la prohibición de palanca excesiva y la preferencia por herramientas plásticas.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M5-SCREW-001/modulo5.html`, blob `9b522f3bcb5bf1181fbf1b60c7b7a5ded7a20b92`.
+- Diff: una viñeta sustituida; Code Review focalizado PASS; sin cambios ajenos.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: cerrar la matriz de candidatos revisados de Parte II y continuar con las partes III–VI.

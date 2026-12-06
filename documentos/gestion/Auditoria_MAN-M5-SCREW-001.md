@@ -17,3 +17,13 @@ Cotejo de bloque 21; backup exacto; diff limitado a una lista; Code Review e ins
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M5, precauciones del desarmador, ahora prohíbe expresamente usar cinceles o herramientas de impacto para desmontar paneles o clips.
+- Se conserva la prohibición de utilizar el desarmador como palanca excesiva y se explicita el riesgo de deformar molduras y dañar componentes cercanos.
+- Diff: una viñeta sustituida; sin cambios en imágenes, IDs, enlaces, estilos, JavaScript ni otros apartados.
+- Code Review focalizado: PASS; al revertir la viñeta nueva se recupera exactamente el archivo previo.
+- Inspección estática: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.

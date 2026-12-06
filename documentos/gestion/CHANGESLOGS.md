@@ -1502,3 +1502,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar el primer paso de recepción del vehículo en M3
 - M3 §3.1.3 incorpora saludo cordial y presentación profesional antes de la inspección y el registro.
 - Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.
+
+
+## 2026-12-06 — completar precaución de desmontaje en M5
+- M5 prohíbe explícitamente el uso de cinceles y herramientas de impacto al desmontar paneles o clips, además de evitar el uso excesivo del desarmador como palanca.
+- Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.
