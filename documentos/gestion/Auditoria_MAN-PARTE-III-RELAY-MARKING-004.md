@@ -14,3 +14,13 @@ La indicación debe permanecer dentro del contexto de identificación del circui
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M7 incorpora el método fuente de retirar parcialmente el aislante y marcar un solo conductor, preferentemente el correspondiente al pin 30, después de explicar la identificación de las líneas switch/arranque.
+- Diff: una frase añadida al párrafo de configuración especial L200 GL 2025; sin cambios de pinout, diagramas, imágenes ni otras secciones.
+- Backup blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`: PASS; al retirar la frase nueva se recupera exactamente el archivo anterior.
+- Code Review focalizado: PASS; se mantiene el alcance de identificación y señalización.
+- Inspección estática: PASS. Beta visual pendiente.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA.

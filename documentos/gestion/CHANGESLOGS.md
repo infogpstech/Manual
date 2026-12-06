@@ -1517,3 +1517,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar planificación de funciones del arnés en M4
 - M4 explicita la selección previa del modelo GPS, las funciones de bloqueo/apertura y los accesorios requeridos antes de integrar físicamente el arnés.
 - Cambio limitado a un párrafo; sin cambios de imágenes, estilos o scripts.
+
+
+## 2026-12-06 — completar identificación del conductor del relé en M7
+- M7 incorpora el marcado de un único conductor, preferentemente pin 30, después de retirar parcialmente el aislante para distinguir líneas switch/arranque en la configuración específica documentada.
+- Cambio limitado a una frase; sin cambios de diagramas, imágenes, estilos o scripts.

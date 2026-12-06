@@ -1399,3 +1399,11 @@
 - M7 ya pide identificar y señalizar las líneas switch/arranque, pero falta el método de marcar un solo conductor, preferentemente pin 30, tras retirar parcialmente el aislante.
 - Backup M7: blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`.
 - Próximo: añadir una frase acotada sin cambiar el diagrama/topología, revisar diff y Code Review.
+
+
+## MAN-CP-MAN-PARTE-III-RELAY-MARKING-004 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `53d2aaf150fb40a8db60e834efa3721d83d71a6f`.
+- M7, configuración especial L200 GL 2025: se añadió la instrucción de retirar parcialmente el aislante y marcar un solo conductor, preferentemente el pin 30, para distinguir líneas switch/arranque.
+- Backup M7: blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`.
+- Diff de una frase; comparación y Code Review focalizado PASS. Beta visual pendiente.
+- Siguiente: continuar el triage de los candidatos restantes de Parte III; resolver solo omisiones verificadas y documentar diferencias técnicas no autorizadas.

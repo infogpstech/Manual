@@ -208,3 +208,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Fuente: Parte III, bloque 106. M4 ahora explicita la definición previa del modelo GPS, bloqueo, apertura de seguros y accesorios micrófono/altavoz/antenas/botón de pánico.
 - Backup M4: blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`; auditoría y plan específicos creados.
 - Diff y Code Review focalizado PASS; Beta visual pendiente.
+
+
+## Migración Parte III — identificación del conductor del relé (2026-12-06)
+- Fuente: Parte III, párrafo 294. M7 incorpora el método de marcar un único conductor, preferentemente pin 30, para distinguir las líneas switch/arranque en la configuración L200 GL 2025.
+- Backup M7: blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`; auditoría y plan específicos creados.
+- Diff y Code Review focalizado PASS; Beta visual pendiente.

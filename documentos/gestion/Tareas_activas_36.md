@@ -566,3 +566,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PARTE-III-RELAY-MARKING-004.md`.
 - **Backup:** M7 blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-III-RELAY-MARKING-004 — identificación de conductor en M7
+- [x] Incorporar retirada parcial del aislante y marcado de un solo conductor, preferentemente pin 30.
+- [x] Mantener la instrucción dentro del contexto L200 GL 2025 y sin cambiar topología.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Beta visual pendiente.
+- **Estado:** migración textual completada.
