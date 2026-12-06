@@ -1,5 +1,17 @@
 # Checkpoint de continuidad — Manual
 
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — cotejo visual primario completado (2026-12-05)
+- HEAD de inicio: `77c533603a64655c639e9e5ad94ceb868e0811c3`; HEAD documental previo: `ee3480127147a21639bf671bb58b48e8c9c02e0c`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- Fuente primaria image18–image24 recuperada del artifact `15933803623`; tamaños y SHA-256 coinciden con el inventario de auditoría. WMF/EMF convertidos únicamente en copias de inspección.
+- Correspondencias visuales confirmadas con los siete recursos existentes de M3: image18 llave/tablero; image19 freno de estacionamiento; image20 pedal; image21 cambio manual; image22 selector automático; image23 posiciones LOCK/ACC/IGN/START; image24 botón Start/Stop. No se detectan omisiones visuales relevantes ni marcas de agua visibles; no se modifican HTML/CSS/assets.
+- Smart Key continúa condicionado a instrucciones OEM; no se adopta secuencia fija de pulsaciones de la presentación derivada.
+- Auditoría, plan, Beta, matriz, changelog y registro Tareas_activas_36 actualizados. Commits documentales: `914245400b4094180fe664623c44eebc60ee5f35`, `9e2ea45e69436432707553c1de59627609583c0d`, `32e8a30a3d509c33a7b40e4c3c9685c8685d728e`, `e22f10b93e2b42feb56205837ca7bc0ecbabecc5`, `ee3480127147a21639bf671bb58b48e8c9c02e0c`, `b6d7a93c6fb1a034f3166084d5dd06e689a19a4e`.
+- Beta responsive móvil/escritorio y prueba práctica supervisada siguen pendientes; no se declaran ejecutadas.
+- La tarea independiente `MAN-IMG-ASSET-TESTIGOS-001` sigue abierta solo por publicación del WebP primario; image25 y candidato están verificados localmente, pero la transferencia binaria al repositorio sigue sin ruta directa en el conector.
+- Próximo: resolver publicación binaria de image25 sin alterar `main`; después continuar con la siguiente brecha no bloqueada de las fuentes Parte II.
+- Checkpoint actualizado desde HEAD `b6d7a93c6fb1a034f3166084d5dd06e689a19a4e`.
+
+
 ## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — cotejo de medios y revisión responsive estática (2026-12-05)
 - HEAD de inicio verificado: `5ec6fde963f09a5ed866ce10f8f0e89062ce4114`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Comparación: 2,493 commits ahead / 4 behind; no se sincroniza ni modifica main.
 - Fuente primaria image25 extraída del artifact `15933803623`: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`. Se verifican los siete testigos y la precaución integrada.
