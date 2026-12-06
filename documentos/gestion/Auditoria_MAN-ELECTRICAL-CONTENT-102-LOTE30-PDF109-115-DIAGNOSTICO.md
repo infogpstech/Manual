@@ -25,3 +25,11 @@
 - Publicación y revisión estática pendientes de workflow.
 - Las imágenes PDF de estas páginas se cotejarán mediante el inventario selectivo; no se declara todavía su migración.
 - Esta auditoría es de cobertura textual, no de apariencia visual ni validación OEM/física.
+
+
+## Hallazgo adicional de PDF p.115 — implementado (2026-12-06)
+- Omisión confirmada: el HTML enumeraba batería, terminales, encendido, combustible, admisión e inmovilizador, pero no incluía el desarrollo individual de batería descargada, terminales defectuosas y batería dañada, ni las referencias a compresión/sincronización.
+- Corrección: M8 §8.3 incorpora los tres subtítulos y sus descripciones; incluye revisión de voltaje en reposo sin desconectar batería, condiciones de terminales con mal contacto y falla interna de batería que impide almacenar carga. Se añade la referencia a compresión/sincronización.
+- Respaldo: blob M8 9253ec5865d662d2ad2ae57d55162f21aef7c125.
+- Nueva versión: blob M8 8e2760edec760546ff3ef772affdaad57bae9bb1.
+- Revisión estática focalizada y HTML5/Pages pendientes del commit de integración.

@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Integra contenido y medios PDF exclusivos en M4/M7 con trazabilidad verificable."""
+from __future__ import annotations
+import hashlib
+import shutil
+from pathlib import Path
+import fitz
+
+ROOT = Path(".")
+PDF = ROOT / "documentos/fuentes/Manual Borrador.pdf"
+ASSETS = ROOT / "assets/images"
+QR_XREF = 607
+QR_URL = "https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6"
+QR_OUTPUT = ASSETS / "m7_yamaha_wr155_video_qr.png"
+SOURCE_MEDIA = [
+    (ROOT / "extraccion/pdf_media/Manual_Borrador.pdf/p041_img003_xref400.jpeg",
+     ASSETS / "m4_puntos_conexion_arnes.jpg", 127680,
+     "be107d2c711d39fdfa4f20443f1c50b05c92c8a600a8408901d2e4ba9467c43e"),
+    (ROOT / "extraccion/pdf_media/Manual_Borrador.pdf/p042_img001_xref403.jpeg",
+     ASSETS / "m4_ruta_cableado_puerta_estribo.jpg", 66007,
+     "74b62e9560cd2b0349d7567d3b5dbb79df514a09248f0d4d7e82e18691bd6531"),
+]
+
+def sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+def append_once(path: str, marker: str, block: str) -> None:
+    target = ROOT / path
+    content = target.read_text(encoding="utf-8")
+    if marker not in content:
+        target.write_text(content.rstrip() + "\n\n" + block.strip() + "\n", encoding="utf-8")
+
+def integrate_source_images():
+    ASSETS.mkdir(parents=True, exist_ok=True)
+    results = []
+    for source, target, expected_size, expected_hash in SOURCE_MEDIA:
+        if not source.is_file():
+            raise SystemExit(f"BLOCKING: falta medio PDF fuente {source}")
+        data = source.read_bytes()
+        actual_hash = sha256(data)
+        if len(data) != expected_size or actual_hash != expected_hash:
+            raise SystemExit(f"BLOCKING: medio fuente alterado {source}: bytes={len(data)} sha256={actual_hash}")
+        if not target.is_file() or sha256(target.read_bytes()) != expected_hash:
+            shutil.copy2(source, target)
+        if sha256(target.read_bytes()) != expected_hash:
+            raise SystemExit(f"BLOCKING: copia no coincide {target}")
+        results.append((target.name, actual_hash))
+    return results
+
+def recover_yamaha_qr():
+    if not PDF.is_file():
+        raise SystemExit(f"BLOCKING: no se encontró el PDF fuente {PDF}")
+    doc = fitz.open(PDF)
+    if len(doc) < 72:
+        raise SystemExit("BLOCKING: el PDF no contiene la página 72")
+    page = doc[71]
+    rects = page.get_image_rects(QR_XREF)
+    rect = max(rects, key=lambda r: r.width * r.height) if rects else fitz.Rect(394, 388, 577, 571)
+    pix = page.get_pixmap(matrix=fitz.Matrix(3, 3), clip=rect, alpha=False)
+    if pix.width < 400 or pix.height < 400:
+        raise SystemExit(f"BLOCKING: recorte QR insuficiente: {pix.width}x{pix.height}")
+    if len(set(pix.samples[0::3])) < 2:
+        raise SystemExit("BLOCKING: el recorte del QR continúa sin información visible")
+    QR_OUTPUT.write_bytes(pix.tobytes("png"))
+    result_hash = sha256(QR_OUTPUT.read_bytes())
+    if QR_OUTPUT.stat().st_size < 5000:
+        raise SystemExit("BLOCKING: el QR recuperado tiene un tamaño inesperadamente pequeño")
+    print(f"PASS: QR Yamaha WR155 recuperado desde PDF p.72, {pix.width}x{pix.height}, sha256={result_hash}, url={QR_URL}")
+    return result_hash
+
+def update_m4():
+    path = ROOT / "modulos/modulo4.html"
+    html = path.read_text(encoding="utf-8")
+    extension = """      <h3>Extensión del arnés</h3>
+      <p>El tamaño del arnés debe calcularse en función de la ubicación de los puntos de conexión y del recorrido que seguirá el cableado hasta el lugar donde se instalará el dispositivo GPS. Se debe considerar todo el trayecto para garantizar una longitud suficiente que permita una instalación segura, ordenada y sin tensión en los conductores.</p>
+      <p>A continuación, se presentan algunos puntos del vehículo donde pueden identificarse las conexiones necesarias para la alimentación, el corte de motor, la apertura de seguros y otras funciones del dispositivo GPS:</p>
+      <ol>
+       <li><strong>Switch de encendido o botón de encendido:</strong> en estos puntos es posible realizar el corte de ignición para el apagado remoto. En vehículos con sistema Push Start, también puede encontrarse la señal de ignición, siempre que el sistema electrónico del vehículo lo permita.</li>
+       <li><strong>Detrás del clúster (odómetro):</strong> en algunos vehículos, el arnés principal pasa por detrás del clúster de instrumentos. En esta zona suelen encontrarse cables de ignición, alimentación positiva, puntos de conexión a tierra y, en algunos casos, el cable para realizar el corte de ignición.</li>
+       <li><strong>Fusilera de cabina:</strong> generalmente ubicada en el lado del conductor, concentra diversos circuitos eléctricos del vehículo. En este punto es común encontrar alimentación protegida, cables para el bloqueo remoto (corte de corriente) y, en algunos modelos, las señales para la apertura de seguros.</li>
+       <li><strong>Posapié o estribos:</strong> en muchos vehículos, especialmente en el estribo izquierdo, pasa el cableado de alimentación de la bomba de combustible, lo que permite realizar el corte para la inmovilización remota. Además, en esta zona pueden encontrarse líneas de alimentación y, debido a la proximidad con el cableado de la puerta del conductor, señales para la apertura de los seguros.</li>
+      </ol>
+      <figure class="img-container m7-source-figure">
+       <img src="../assets/images/m4_puntos_conexion_arnes.jpg" alt="Ubicaciones de referencia para identificar conexiones: switch o botón Push Start, detrás del odómetro, fusilera de cabina y posapié del piloto." loading="lazy" decoding="async">
+       <figcaption>Puntos del vehículo donde pueden localizarse conexiones para las funciones del GPS.</figcaption>
+      </figure>
+      <p>Al ensamblar el arnés, considere los puntos de conexión previamente definidos, la longitud adicional de los conductores y la ubicación del botón de pánico, las conexiones para la apertura de seguros, el punto de corte de motor y los puntos de alimentación. Esta planificación permite que el arnés tenga la longitud adecuada y facilite una instalación ordenada y segura.</p>
+"""
+    marker = "      <h2>\n       Distribución, tendido y protección del cableado"
+    if "<h3>Extensión del arnés</h3>" not in html:
+        if marker not in html:
+            raise SystemExit("BLOCKING: no se encontró el punto de inserción de extensión del arnés en M4")
+        html = html.replace(marker, extension + marker, 1)
+    route_anchor = """      </ul>
+      <p>Al planificar la distribución del sistema, evite concentrar"""
+    route_figure = """      </ul>
+      <figure class="img-container m7-source-figure">
+       <img src="../assets/images/m4_ruta_cableado_puerta_estribo.jpg" alt="Ejemplo de tendido del cableado por la zona de puerta y estribo, integrado con el recorrido del arnés del vehículo." loading="lazy" decoding="async">
+       <figcaption>Ejemplo de recorrido y aseguramiento del arnés en la zona de puerta y estribo.</figcaption>
+      </figure>
+      <p>Al planificar la distribución del sistema, evite concentrar"""
+    if "m4_ruta_cableado_puerta_estribo.jpg" not in html:
+        if route_anchor not in html:
+            raise SystemExit("BLOCKING: no se encontró el punto de inserción de la figura de tendido en M4")
+        html = html.replace(route_anchor, route_figure, 1)
+    path.write_text(html, encoding="utf-8")
+
+def update_m7(qr_hash):
+    path = ROOT / "modulos/modulo7.html"
+    html = path.read_text(encoding="utf-8")
+    old_alt = 'alt="Ejemplo de localización del conductor de salida del Kill Switch en el arnés principal de la motocicleta."'
+    new_alt = 'alt="Ejemplo de localización del conductor de salida del Kill Switch en una Yamaha WR155."'
+    old_caption = "<figcaption>Recorrido del conductor hacia el arnés principal; verifique función y calibre.</figcaption>"
+    new_caption = "<figcaption>Ejemplo de localización del conductor de salida del botón de apagado en Yamaha WR155; verifique función y calibre en la versión atendida.</figcaption>"
+    old_shock = "<figcaption>Ejemplo de señal de apagado en CDI; el color del conductor solo corresponde al caso representado.</figcaption>"
+    new_shock = "<figcaption>Ejemplo de señal al ahogador (Shock) en Italika DM150; el cable y el conector corresponden únicamente al caso representado.</figcaption>"
+    for old, new in ((old_alt, new_alt), (old_caption, new_caption), (old_shock, new_shock)):
+        if old in html:
+            html = html.replace(old, new, 1)
+        elif new not in html:
+            raise SystemExit(f"BLOCKING: no se encontró contenido de origen para actualizar en M7: {old}")
+    qr_figure = f"""        <figure class="img-container m7-source-figure">
+         <img src="../assets/images/m7_yamaha_wr155_video_qr.png" alt="Código QR del video de referencia para el ejemplo Yamaha WR155." loading="lazy" decoding="async">
+         <figcaption>Video de referencia del ejemplo Yamaha WR155. <a href="{QR_URL}" target="_blank" rel="noopener noreferrer">Abrir video</a>.</figcaption>
+        </figure>
+"""
+    qr_anchor = """        </li>
+        <li><strong>Señal de ahogador (Shock):</strong>"""
+    if "m7_yamaha_wr155_video_qr.png" not in html:
+        if qr_anchor not in html:
+            raise SystemExit("BLOCKING: no se encontró el cierre del bloque Kill Switch en M7")
+        html = html.replace(qr_anchor, qr_figure + qr_anchor, 1)
+    path.write_text(html, encoding="utf-8")
+
+def update_records(image_hashes, qr_hash):
+    media = "\n".join(f"- {name} — SHA-256 {digest}." for name, digest in image_hashes)
+    completion = f"""## Cierre de cotejo PDF M4/M7 — MAN-PDF-MEDIA-M4-M7-001 (2026-12-06)
+- Se integró en M4 el texto PDF de extensión del arnés y los cuatro puntos de localización de conexiones (switch/Push Start, clúster, fusilera y posapié/estribo).
+- Se incorporaron las dos imágenes PDF que no estaban representadas:
+{media}
+- M7 conserva los recursos Ford Territory y motocicleta que ya estaban representados. Se añadieron los contextos PDF Yamaha WR155 e Italika DM150 a sus figuras existentes.
+- El XObject QR de p.72 se extraía negro; el render de la página completa mostró el código legible. Se recuperó el QR mediante recorte de la página original renderizada y se vinculó al destino decodificado {QR_URL}. SHA-256 del PNG recuperado: {qr_hash}.
+- p.41 img001, p.68 img002 y p.73 img001 no aparecen como contenido visible en el render de sus páginas; se registran como recursos sin contenido visible. p.72 img002 queda recuperado como QR.
+- No se duplican los iconos, tablas, diagramas ni fotografías ya representados en M7.
+- Respaldo M4: af81f3369aabf9c5dd55c2707208a1a94f54cb61. Respaldo M7: 6e91dcab58b4af3c8fcdedaa6452687e596d860c.
+- Estado: migración de contenido y medios de este lote completada; Beta visual responsive pendiente.
+"""
+    append_once("documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Cierre de cotejo PDF M4/M7 — MAN-PDF-MEDIA-M4-M7-001", completion)
+    append_once("documentos/gestion/Plan_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Cierre de integración — 2026-12-06",
+                """## Cierre de integración — 2026-12-06
+- Texto e imágenes de extensión/tendido del arnés de páginas 41–42 integrados en M4.
+- Yamaha WR155 e Italika DM150 identificados como ejemplos específicos en M7; QR de Yamaha recuperado del render PDF y enlazado.
+- Recursos restantes cotejados como duplicados de assets existentes o sin contenido visible en la página renderizada.
+- Migración del lote completada. Pendiente Beta visual móvil/escritorio y verificación de lectura del QR desplegado.
+""")
+    append_once("documentos/gestion/Tareas_activas_36.md",
+                "## MAN-PDF-MEDIA-M4-M7-001 — cierre de migración",
+                """## MAN-PDF-MEDIA-M4-M7-001 — cierre de migración (2026-12-06)
+- Estado: migración textual y gráfica completada; Beta visual pendiente.
+- M4: añadidos extensión del arnés, cuatro puntos de localización, planificación de longitud y dos imágenes PDF originales.
+- M7: añadidos contextos Yamaha WR155 e Italika DM150; QR recuperado del render PDF y enlazado.
+- Recursos Ford Territory y motocicleta ya representados se mantienen sin duplicar; los XObjects negros no visibles en página se documentan.
+""")
+    append_once("documentos/gestion/Tareas_activas.md",
+                "## MAN-PDF-MEDIA-M4-M7-001 — cierre de migración",
+                """## MAN-PDF-MEDIA-M4-M7-001 — cierre de migración (2026-12-06)
+- Estado: migración textual/gráfica completada; Beta visual pendiente.
+- M4 integra extensión del arnés, puntos de conexión y figuras PDF de las páginas 41–42.
+- M7 añade los contextos Yamaha WR155/Italika DM150; QR recuperado del render PDF con enlace al video.
+""")
+    append_once("documentos/gestion/Pruebas_Beta_Manual.md",
+                "### M4/M7 — cotejo de medios PDF páginas 41–73",
+                """### M4/M7 — cotejo de medios PDF páginas 41–73
+- [ ] Revisar en móvil y escritorio las dos nuevas figuras de M4: proporción, nitidez, contexto y pies.
+- [ ] Revisar la figura Yamaha WR155 y la figura Italika DM150 en M7.
+- [ ] Escanear el QR Yamaha WR155 desde el manual desplegado y confirmar que abre el video esperado.
+- [ ] Confirmar que las imágenes no generan desbordamiento horizontal.
+""")
+    append_once("documentos/gestion/CHANGESLOGS.md",
+                "## 2026-12-06 — migración PDF M4/M7 páginas 41–73",
+                f"""## 2026-12-06 — migración PDF M4/M7 páginas 41–73
+- modulos/modulo4.html: añadido el bloque de extensión del arnés, puntos de localización y dos figuras originales PDF.
+- modulos/modulo7.html: añadidos contextos Yamaha WR155 e Italika DM150; QR recuperado y enlazado.
+- Assets: m4_puntos_conexion_arnes.jpg, m4_ruta_cableado_puerta_estribo.jpg, m7_yamaha_wr155_video_qr.png. SHA-256 QR: {qr_hash}.
+- Script de integración reproducible: scripts/integrar_medios_pdf_m4_m7.py.
+""")
+    append_once("documentos/gestion/checkpoint.md",
+                "## MAN-CP-PDF-MEDIA-M4-M7-001 — cierre",
+                f"""## MAN-CP-PDF-MEDIA-M4-M7-001 — cierre (2026-12-06)
+- M4 incorpora extensión del arnés, cuatro puntos de localización y dos imágenes originales de PDF.
+- M7 incorpora los contextos Yamaha WR155 e Italika DM150; QR recuperado del render de p.72 y enlazado a {QR_URL} (SHA-256 {qr_hash}).
+- Los recursos duplicados se mantienen representados por assets existentes; los XObjects negros no visibles en página render se documentan.
+- Migración de este lote completada; Beta visual pendiente.
+- Siguiente: inspeccionar 37 medios únicos de los dos PDF históricos y continuar cotejo del PDF consolidado.
+""")
+    append_once("documentos/gestion/Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md",
+                "## Cierre de cotejo PDF M4/M7 — 2026-12-06",
+                f"""## Cierre de cotejo PDF M4/M7 — 2026-12-06
+- Se completó el lote de medios y texto PDF pp.41–42 y 67–73. M4 incorpora el texto de extensión del arnés y dos imágenes; M7 añade contextos Yamaha WR155/Italika DM150 y QR recuperado.
+- El QR se decodificó como {QR_URL} y se conserva como imagen escaneable más enlace.
+- Las imágenes Ford Territory y motocicleta restantes ya estaban representadas en M7; los XObjects sin contenido visible se documentan.
+- Migración del lote cerrada; Beta visual pendiente.
+""")
+    append_once("documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md",
+                "## PDF consolidado — lote M4/M7 pp.41–73",
+                """## PDF consolidado — lote M4/M7 pp.41–73
+- Texto e imágenes de extensión/tendido del arnés incorporados en M4.
+- Recursos Ford Territory y motocicleta cotejados con assets existentes en M7; se añadieron los rótulos Yamaha WR155 e Italika DM150 y se recuperó el QR del video Yamaha desde el render PDF.
+- Resto de medios duplicados o sin contenido visible documentados.
+- Migración de este lote completada; la auditoría visual global sigue pendiente hasta terminar las 14 fuentes.
+""")
+
+def main():
+    image_hashes = integrate_source_images()
+    qr_hash = recover_yamaha_qr()
+    update_m4()
+    update_m7(qr_hash)
+    update_records(image_hashes, qr_hash)
+    print("PASS: contenido PDF de M4/M7 integrado; HTML y registros actualizados.")
+
+if __name__ == "__main__":
+    main()

@@ -226,3 +226,12 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - 14 medios únicos de pp.41–42 y 67–73 extraídos. Posibles faltantes: diagrama de ubicaciones p.41 y fotografía de ruta de cableado p.42.
 - Los demás recursos relevantes se corresponden visualmente con figuras actuales de M7; se añade el rótulo Yamaha WR155 como contexto, no como procedimiento universal.
 - Cuatro recursos negros pendientes de cotejo contra el render original de la página.
+
+
+## PDF p.115 — diagnóstico externo M8 (2026-12-06)
+- Se añadió a M8 el desarrollo de batería descargada, terminales defectuosas, batería dañada y compresión/sincronización, manteniendo la medición en reposo sin desconectar batería y la derivación fuera del alcance GPS.
+- Backup M8: 9253ec5865d662d2ad2ae57d55162f21aef7c125; nueva versión preparada: 8e2760edec760546ff3ef772affdaad57bae9bb1.
+
+## PDF consolidado — lote M4/M7 pp.41–73
+- Se preparó integración reproducible para añadir texto e imágenes de extensión/tendido del arnés (M4), contextos Yamaha WR155/Italika DM150 y QR de video (M7).
+- Artefactos de medios y renders revisados; publicación final pendiente del workflow de integración.

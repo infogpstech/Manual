@@ -310,7 +310,14 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-PDF-MEDIA-M4-M7-001 — cotejo preliminar de 14 medios (2026-12-06)
 - Run `47678069602` SUCCESS; artefacto selectivo `main-pdf-m4-m7-media` publicado.
-- p.41 img003 (diagrama de ubicaciones) y p.42 img001 (ruta de cableado) son posibles omisiones de M7/M4.
+- p.41 img003 (diagrama de ubicaciones) y p.42 img001 (ruta de cableado) son posibles omisiones de M4.
 - Los recursos Ford Territory de pp.67–68 y los recursos de motocicleta de pp.72–73 se corresponden visualmente con assets existentes; se documentan como duplicados, añadiendo el contexto Yamaha WR155 a la figura ya representada.
 - Cuatro recursos (p.41 img001, p.68 img002, p.72 img002, p.73 img001) aparecen completamente negros al extraerlos. Se añadió al workflow render de página completa de las seis páginas para confirmar si el PDF original también los muestra así.
 - No cerrar hasta revisar los renders y, si procede, integrar los dos medios nuevos.
+
+
+## MAN-ELECTRICAL-CONTENT-102-LOTE30 — complemento PDF p.115 (2026-12-06)
+- Estado: texto adicional implementado en M8; revisión HTML5/Pages pendiente.
+- Se detectó omisión en el diagnóstico externo de PDF p.115: el HTML solo enumeraba causas, sin desarrollar batería descargada, terminales defectuosas, batería dañada y compresión/sincronización.
+- M8 §8.3 incorpora esas descripciones y la comprobación inicial de voltaje en reposo sin desconectar la batería.
+- Backup M8: 9253ec5865d662d2ad2ae57d55162f21aef7c125; nueva versión 8e2760edec760546ff3ef772affdaad57bae9bb1.

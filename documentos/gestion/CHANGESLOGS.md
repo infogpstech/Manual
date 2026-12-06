@@ -1077,3 +1077,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-06 — M8 diagnóstico externo PDF p.115
+- Se completó la brecha textual de diagnóstico externo: batería descargada, terminales defectuosas, batería dañada, compresión y sincronización.
+- La medición inicial de batería se describe en reposo sin recomendar desconexión. Revisión automatizada pendiente del commit de integración.

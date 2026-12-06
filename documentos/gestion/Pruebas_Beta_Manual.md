@@ -839,3 +839,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Integrar el diagrama de localización p.41 y la fotografía de ruta p.42 si el cotejo final confirma que no están representados.
 - [ ] Añadir contexto Yamaha WR155 al recurso ya integrado si corresponde al mismo ejemplo.
 - [ ] Ejecutar revisión estática de referencias y registrar cierre.
+
+
+### M8 — PDF consolidado p.115: diagnóstico externo
+- [x] Incorporar explicación de batería descargada y medición inicial de voltaje en reposo sin desconectar batería.
+- [x] Incorporar terminales flojas, corroídas, sucias o con mal contacto.
+- [x] Incorporar batería dañada con pérdida de capacidad de almacenamiento/descarga rápida.
+- [x] Incorporar causas mecánicas relacionadas con compresión y sincronización.
+- [ ] Confirmar HTML5/Pages tras publicar el cambio.
+- [ ] Validar en Beta lectura y jerarquía de los nuevos subtítulos.

@@ -6,7 +6,7 @@
 
 ## Inventario y primer cotejo
 - 14 recursos PDF únicos en las páginas seleccionadas.
-- p.41: img001 es completamente negro (314 B); img002 es el icono de advertencia ya representado por `warning_icon1.png`/M7; img003 es un diagrama de localización de puntos de acceso en el vehículo, sin figura equivalente localizada en M7.
+- p.41: img001 es completamente negro (314 B); img002 es el icono de advertencia ya representado por `warning_icon1.png`/M7; img003 es un diagrama de localización de puntos de acceso en el vehículo, sin figura equivalente localizada en M4.
 - p.42: img001 es una fotografía de ruta del cableado en zona de puerta/estribo; no hay figura equivalente localizada en M4.
 - pp.67–68: tablas/diagrama RY02, F29 y foto de fusilera coinciden visualmente con tres assets Ford Territory ya integrados en M7. El diagrama de relé p.68 img003 coincide con `m7_rele_ignicion_bobina_diagrama.png`.
 - p.72 img003 coincide visualmente con `m7_moto_kill_switch_arnes.png`; el texto PDF añade el contexto específico Yamaha WR155. p.72 img002 es completamente negro (1585 B).
@@ -14,7 +14,7 @@
 - p.68 img002 también es completamente negro (1109 B).
 
 ## Verificación obligatoria de recursos negros
-Las cuatro imágenes completamente negras deben contrastarse con el render de página completa del PDF original. Se añadió al workflow la publicación de renders de páginas 41, 42, 67, 68, 72 y 73. No se eliminarán ni sustituirán medios hasta confirmar si el contenido de página está realmente negro o si el extractor no lo representa correctamente.
+Los renders de página completa confirmaron que p.41 img001, p.68 img002 y p.73 img001 no contienen información visible. El XObject p.72 img002 se extraía negro, pero el render de la página muestra un QR legible; fue decodificado y se recupera desde el render original.
 
 ## Implementación prevista
 1. Confirmar con renders la apariencia de los cuatro recursos negros.
@@ -24,4 +24,4 @@ Las cuatro imágenes completamente negras deben contrastarse con el render de p�
 5. Actualizar registros y checkpoint en el commit de cierre.
 
 ## Estado
-Artefactos selectivos publicados en run `47678069602`; renders de página completa añadidos al siguiente run para verificar los recursos negros. No se declara todavía cierre de este lote.
+La extracción selectiva y los renders de página completa completaron en run `47679120901`. Se confirmó la correspondencia visual de los recursos existentes y se identificaron dos imágenes PDF nuevas para M4, el contexto Yamaha WR155 y el QR del video. Integración automática preparada; Beta visual pendiente.

@@ -29,6 +29,7 @@ on:
       - "scripts/integrar_dashcam_jc371.py"
       - "scripts/integrar_parte_iv_motocicletas.py"
       - "scripts/integrar_medios_bomba_ignicion_m7.py"
+      - "scripts/integrar_medios_pdf_m4_m7.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -50,7 +51,7 @@ jobs:
           pip install python-docx pymupdf pillow pytesseract
       - name: Validate and test local deduplicating extractor
         run: |
-          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py
+          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py scripts/integrar_medios_pdf_m4_m7.py
           python scripts/extraer_texto_fuentes.py --self-test
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
       - name: Extract DOCX and PDF text in source order
@@ -383,6 +384,20 @@ jobs:
             echo "M7 media already integrated."
           else
             git commit -m "docs(manual): integrate original fuel and ignition figures in M7"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - name: Integrate PDF-only harness and motorcycle media into M4/M7
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        run: |
+          python scripts/integrar_medios_pdf_m4_m7.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modulos/modulo4.html modulos/modulo7.html assets/images/m4_puntos_conexion_arnes.jpg assets/images/m4_ruta_cableado_puerta_estribo.jpg assets/images/m7_yamaha_wr155_video_qr.png documentos/gestion/Plan_MAN-PDF-MEDIA-M4-M7-001.md documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md documentos/gestion/Tareas_activas_36.md documentos/gestion/Tareas_activas.md documentos/gestion/Pruebas_Beta_Manual.md documentos/gestion/CHANGESLOGS.md documentos/gestion/checkpoint.md documentos/gestion/Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md
+          if git diff --cached --quiet; then
+            echo "PDF M4/M7 media already integrated."
+          else
+            git commit -m "docs(manual): integrate PDF-only harness and Yamaha media"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi

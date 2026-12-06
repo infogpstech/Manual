@@ -1596,3 +1596,8 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+## MAN-ELECTRICAL-CONTENT-102-LOTE30 — complemento PDF p.115 (2026-12-06)
+- Estado: texto adicional implementado en M8; revisión HTML5/Pages pendiente.
+- Se añadieron los detalles de diagnóstico externo: batería descargada, terminales defectuosas, batería dañada y causas de compresión/sincronización.

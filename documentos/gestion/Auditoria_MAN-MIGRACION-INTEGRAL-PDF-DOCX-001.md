@@ -139,3 +139,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - 14 medios únicos revisados en páginas 41–42 y 67–73. Dos recursos aparentemente nuevos: diagrama de ubicaciones de instalación p.41 y fotografía de ruta de cableado p.42.
 - Los recursos Ford Territory de pp.67–68 coinciden visualmente con las tres figuras actuales de M7. Los medios de motocicleta pp.72–73 coinciden con figuras existentes; se debe incorporar el contexto textual Yamaha WR155.
 - Cuatro medios aparecen negros en extracción. El nuevo workflow genera renders de páginas completas para comprobar si la fuente PDF los presenta así antes de clasificarlos como vacíos.
+
+
+## Corrección adicional de PDF p.115 — diagnóstico externo (2026-12-06)
+- Se detectó que M8 enumeraba causas externas, pero omitía el desarrollo de batería descargada, terminales defectuosas y batería dañada, así como la referencia a compresión/sincronización.
+- Se añadió a M8 §8.3 la explicación de estas causas y la medición de voltaje en reposo sin desconectar la batería.
+- El texto mantiene la derivación a taller/agencia para causas fuera del alcance GPS.
+- Backup: 9253ec5865d662d2ad2ae57d55162f21aef7c125; nueva versión: 8e2760edec760546ff3ef772affdaad57bae9bb1.
