@@ -1078,3 +1078,9 @@
 - El workflow incluye el script en paths, py_compile y un paso posterior a la integración WDP de M7.
 - Commit de creación del integrador: `17f671932a559264a09d4ad8e2b6d6cdf7fcd0e7`.
 - Pendiente: ejecutar el workflow y validar el commit con M4, los dos PNG y los registros.
+
+
+## MAN-CP-WDP-YAML-006 — corrección preventiva del trigger M4 (2026-12-06)
+- Al registrar el integrador M4 se detectó que la nueva ruta del trigger había quedado como texto literal `\\n`, no como salto de línea YAML.
+- Se corrigió el separador antes de ejecutar el workflow; la lista `py_compile` ya incluye el script.
+- Próximo: confirmar parseo del workflow y ejecución de `integrar_medios_parte_iii_m4.py`.

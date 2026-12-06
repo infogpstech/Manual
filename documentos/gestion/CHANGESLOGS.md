@@ -1395,3 +1395,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — instrumentar integración de calibres y empalmes de Parte III
 - Se incorpora `scripts/integrar_medios_parte_iii_m4.py` al workflow para verificar SHA-256, migrar dos imágenes originales y registrar el contenido de calibres en M4.
+
+
+## 2026-12-06 — corrección preventiva de YAML para integrador M4
+- Se corrige el salto de línea de la ruta `scripts/integrar_medios_parte_iii_m4.py` en el trigger para mantener YAML válido.

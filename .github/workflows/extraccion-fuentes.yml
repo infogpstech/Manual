@@ -31,7 +31,8 @@ on:
       - "scripts/integrar_parte_iv_motocicletas.py"
       - "scripts/integrar_medios_bomba_ignicion_m7.py"
       - "scripts/integrar_medios_pdf_m4_m7.py"
-      - "scripts/integrar_medios_wdp_m7.py"\n      - "scripts/integrar_medios_parte_iii_m4.py"
+      - "scripts/integrar_medios_wdp_m7.py"
+      - "scripts/integrar_medios_parte_iii_m4.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.

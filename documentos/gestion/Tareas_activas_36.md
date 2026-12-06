@@ -461,3 +461,9 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Incorporar el script al trigger del workflow y a py_compile.
 - [x] Añadir paso de integración posterior a los recursos WDP de M7.
 - [ ] Ejecutar workflow y verificar M4, dos PNG y auditoría en el HEAD remoto.
+
+
+## MAN-WDP-YAML-006 — corregir separador del trigger M4
+- [x] Corregir secuencia literal `\\n` en la lista `paths` antes de la ejecución.
+- [x] Mantener el nuevo script en py_compile.
+- [ ] Confirmar workflow y migración M4.
