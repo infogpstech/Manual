@@ -842,3 +842,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M7 §7.3: se sustituyó «Puntee el cable sospechoso» por medición en punto de prueba autorizado mediante método no invasivo, sin perforar aislamiento ni dañar el conductor.
 - Respaldo M7: blob `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`; commit productivo `cf2a767fac2106e3f84c4ecfc9d7cf5e65b9d567`.
 - Se mantienen sin cambios los valores ON/START y demás procedimientos pendientes de validación OEM. No se realizaron pruebas eléctricas ni Beta física.
+
+
+## 2026-12-06 — conservación de contenido y depuración editorial M7
+- Se añadió a NORMAS_DESARROLLO.md la regla de conservación: no eliminar contenido ni imágenes originales salvo duplicado u obsoleto demostrado y registrado.
+- Se separó la trazabilidad interna de la presentación pública: M7 no debe mencionar documentos Word/PDF, nombres de archivos ni identificadores de párrafos o imágenes.
+- Se depuró M7 para retirar notas editoriales internas.
+- Se identificó image17.png como fotografía física de la fusilera del Ford Territory 2025. Su archivo binario original aún no está incorporado en assets/images; la integración permanece pendiente y no se presenta como completada.
+- Continúa abierta la migración visual de M7.
