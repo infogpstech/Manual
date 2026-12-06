@@ -195,3 +195,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - No se declara QA de navegador, prueba física ni Beta para estos cambios.
 - La migración integral de las 14 fuentes sigue ABIERTA. La matriz automática mantiene candidatos que requieren triage humano; Parte VII conserva 231 candidatos no cerrados. No iniciar auditoría editorial/visual global hasta cerrar migración textual y gráfica.
 - Próximo lote: continuar el cotejo de candidatos únicos del PDF consolidado y las fuentes generales, resolviendo solo omisiones confirmadas y dejando las discrepancias técnicas como pendientes OEM.
+
+
+## Migración Parte III — distribución y sujeción del arnés (2026-12-06)
+- Fuente: Parte III, bloques 114 y 122–124. Destino M4, «Distribución, tendido y protección del cableado».
+- M4 ahora nombra fajillas/sujetadores adecuados para la fijación y completa la condición de que GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles.
+- Backup blob M4: `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`; auditoría/plan en `Auditoria_MAN-PARTE-III-HARNESS-ROUTING-002.md` y `Plan_implementacion_MAN-PARTE-III-HARNESS-ROUTING-002.md`.
+- Diff y Code Review focalizado PASS. Beta visual pendiente.

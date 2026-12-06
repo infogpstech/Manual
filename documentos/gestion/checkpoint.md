@@ -1366,3 +1366,12 @@
 - Hallazgos: falta especificar fajillas/sujetadores y completar la condición de que los componentes no queden visibles ni fácilmente accesibles. M4 ya cubre el recorrido original, riesgos físicos y no concentración en un solo panel.
 - Backup exacto M4: blob `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`.
 - Auditoría y plan creados. Próximo: cambio acotado a una viñeta y un párrafo; comparar y revisar.
+
+
+## MAN-CP-MAN-PARTE-III-HARNESS-ROUTING-002 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `7f9ba882c8fb1f153a3fcc332d75d70de6617e3d`.
+- M4, distribución/tendido del arnés: se especifican fajillas o sujetadores adecuados y que GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles.
+- Backup M4: blob `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`.
+- Diff acotado: una viñeta y un párrafo; comparación PASS; Code Review focalizado PASS.
+- No se ejecutó Beta visual.
+- Siguiente prioridad: continuar el cotejo de bloques fuente de Parte III y IV con M4/M7, después seguir con las partes V y VI; la matriz de 14 fuentes continúa abierta.

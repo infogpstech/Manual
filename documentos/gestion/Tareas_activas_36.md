@@ -528,3 +528,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PARTE-III-HARNESS-ROUTING-002.md`.
 - **Backup:** blob previo M4 `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-III-HARNESS-ROUTING-002 — migración Parte III a M4
+- [x] Especificar fajillas/sujetadores adecuados para fijar el arnés.
+- [x] Completar la condición de discreción: componentes no visibles ni fácilmente accesibles.
+- [x] Mantener el recorrido original y la compatibilidad con mantenimiento.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta visual pendiente.
+- **Estado:** migración textual completada.

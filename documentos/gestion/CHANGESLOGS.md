@@ -1507,3 +1507,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar precaución de desmontaje en M5
 - M5 prohíbe explícitamente el uso de cinceles y herramientas de impacto al desmontar paneles o clips, además de evitar el uso excesivo del desarmador como palanca.
 - Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.
+
+
+## 2026-12-06 — completar distribución y sujeción del arnés en M4
+- M4 especifica el uso de fajillas o sujetadores adecuados y completa la condición de que la unidad GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles.
+- Cambio textual acotado a una viñeta y un párrafo; sin modificaciones de imágenes, estilos ni scripts.
