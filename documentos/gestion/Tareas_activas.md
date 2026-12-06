@@ -1874,3 +1874,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+### MAN-M2-MIC-001 — completar preparación y aislamiento de uniones del micrófono
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafos 3–7. Destino: M2 §2.3.3.
+- Brecha confirmada: preparación previa del micrófono unido al arnés y aislamiento individual de cada unión.
+- La fuente menciona soldadura con estaño y empalme «cola de rata»; su aplicación no se universaliza por discrepancia con el estándar mecánico automotriz vigente de M4. La redacción deberá conservar el dato como referencia condicionada, sin recomendarlo como sustituto automático del método aprobado.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-MIC-001/modulo2.html`; auditoría y plan específicos creados.
+- Próximo: insertar un único párrafo en M2, comparar el diff, realizar Code Review focalizado y actualizar registros/checkpoint en el mismo commit.

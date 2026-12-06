@@ -1145,3 +1145,13 @@
 - M7: las figuras de apoyo se reubican dentro del elemento `li` al que ilustran, sin cambiar texto ni recursos.
 - M12: los encabezados de sección se normalizan a nivel h2 para no saltar el nivel desde el h1 del módulo.
 - La revisión PageDown se amplió para paneles largos; ejecución del QA actualizado pendiente.
+
+
+## MAN-CP-M2-MIC-001 — auditoría de preparación y aislamiento del micrófono (2026-12-06)
+- HEAD auditado: `5ba4632f488fceeaeb38edce0c2b22f2e891384f`; rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece fuera de alcance.
+- Se cotejaron Parte VII, párrafos 3–7, con M2 §2.3.3. La sección ya cubre compatibilidad, diagrama, protección del recorrido, autorización, confidencialidad, ubicación y prueba.
+- Omisión confirmada: preparación previa del micrófono unido al arnés y aislamiento individual de las uniones para evitar contacto entre terminales.
+- La fuente menciona soldadura con estaño y empalme «cola de rata». Su traslado queda condicionado al estándar mecánico automotriz vigente de M4; no se presentarán como métodos universales ni como sustitutos automáticos de terminales aprobados.
+- Se creó respaldo exacto de M2 en `documentos/gestion/respaldo_MAN-M2-MIC-001/modulo2.html`, blob original `edbb838834eea1c697aa6b0c65cf2cf57ba31315`.
+- Auditoría: `Auditoria_MAN-M2-MIC-001.md`; plan: `Plan_MAN-M2-MIC-001.md`.
+- Siguiente: implementar un párrafo acotado en M2 §2.3.3, revisar el diff y registrar el Code Review.
