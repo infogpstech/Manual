@@ -137,3 +137,14 @@ Base protegida: `main` (NO MODIFICAR).
 - Auditoría/plan: `Auditoria_MAN-CONTENT-PARITY-PART-III-INSPECTION-001.md` / `Plan_MAN-CONTENT-PARITY-PART-III-INSPECTION-001.md`.
 - No se modifica HTML/CSS/assets. Beta visual y práctica siguen sujetas a validación independiente.
 - **Siguiente:** Parte III, sección VI — consideraciones pre-instalación: voltaje, baterías, relé y precauciones de cableado.
+
+
+## MAN-CONTENT-PARITY-PART-III-PREINSTALL-001 — correcciones de seguridad textual (2026-12-05)
+- **Estado:** IMPLEMENTACIÓN Y CODE REVIEW ESTÁTICO COMPLETADOS; Beta OEM/práctica pendiente.
+- M3: se reemplazó la instrucción absoluta de no desconectar la batería por el criterio OEM no automático. Se distingue entre comprobaciones que requieren alimentación y tareas que exigen aislamiento; se conservan advertencias Honda y límites SRS/airbag/líneas sensibles.
+- M5: se añadió que CAN/coaxial/fibra óptica no se identifican únicamente por apariencia; se exige confirmar con etiquetas/conectores/diagrama OEM y detener/escalar si no hay certeza.
+- Respaldos: M3 blob `5973ec12135cc5ed603680f1ee6393ad7cf44d41`; M5 blob `94901a907a0986001a7b9e0efb8d795a68903040`.
+- Commits productivos: M3 `a0cea03696a62249ccd1bdbb789096dfbc3574fb`; M5 `620c60ecf4136b7b28571f7e50cfa7a9c7f2ca4e`.
+- Code Review y HTMLParser de los fragmentos: PASS. No se ejecutó Beta real ni validación OEM de vehículo concreto.
+- Auditoría/plan: `Auditoria_MAN-CONTENT-PARITY-PART-III-PREINSTALL-001.md` / `Plan_MAN-CONTENT-PARITY-PART-III-PREINSTALL-001.md`.
+- **Siguiente:** continuar Parte III, sección VII (desmontaje de paneles y ensamble de arnés), revisar riesgos de SRS, conectores, clips y distribución de componentes sin generalizar cableados.
