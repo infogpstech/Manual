@@ -44,3 +44,10 @@
 - QA de regresión `47397117165`: tres jobs SUCCESS (responsive, navegación/teclado y axe-core). Axe: 0 violaciones/0 críticos/serios; incomplete en M2/M7/M8/M10/M12; M4 sin incomplete.
 - GitHub Pages `47397382305`: SUCCESS. HEAD actual difiere del commit probado solo en cuatro commits documentales, sin archivos de producción modificados.
 - Resultado: corrección cerrada para el alcance editorial y automatizado. La validación OEM de procedimientos de motocicleta/terminales permanece fuera de alcance; Beta manual global no se declara completada.
+
+
+## Cierre de consistencia M3/M5 con recomendación de batería (2026-12-06)
+- La corrección M4 de 2026-12-04 ya indicaba que el manual recomienda no desconectar la batería durante la instalación.
+- Se armonizaron M3 y M5: no recomendar desconexión general ni como alternativa para facilitar identificación; solo aislar un circuito cuando el procedimiento OEM específico lo exija. Se conserva el aviso sobre Honda y la prohibición de conducir el vehículo para apagar testigos.
+- Respaldo M3 `31a1530b2c68670fc5b420b7687b8fa7fd1432db`; respaldo M5 `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.
+- Estado: consistencia textual corregida en los tres módulos; Beta práctica y revisión técnica por modelo siguen pendientes.

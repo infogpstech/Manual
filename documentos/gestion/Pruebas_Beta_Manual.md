@@ -769,3 +769,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que el comparador registra bloques de las siete partes (sin descartar `[PARRAFO N]`) y todos los PDF/DOCX disponibles.
 - [ ] Revisar páginas OCR_NO_TEXT, páginas escaneadas y medios PDF pendientes.
 - [ ] Crear matriz final de cobertura antes de modo auditor/editor.
+
+
+### MAN-BATTERY-CONSISTENCY-M3-M5-001
+- [ ] Confirmar que M3 y M5 no recomiendan desconexión general ni la presentan como alternativa para identificar líneas.
+- [ ] Confirmar que la excepción queda limitada a aislamiento requerido por procedimiento OEM específico.
+- [ ] Confirmar que se conserva la advertencia Honda: el técnico no conduce el vehículo para apagar testigos.
+- [ ] Revisar consistencia con M4 y `Normas_repositorio.md`.

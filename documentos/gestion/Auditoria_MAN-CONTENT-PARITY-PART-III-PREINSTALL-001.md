@@ -26,3 +26,10 @@
 - Code Review: PASS; alcance exacto, sin cambios ajenos.
 - Prueba de sintaxis: HTMLParser PASS en ambos fragmentos modificados. Inspección remota posterior confirma presencia del nuevo texto y ausencia de la instrucción absoluta antigua.
 - Beta física y validación por modelo/OEM: no realizadas; permanecen fuera del PASS estático.
+
+
+## Cierre de consistencia con Normas_repositorio.md (2026-12-06)
+- Hallazgo: M3 y M5 mantenían la expresión «no debe aplicarse como regla automática» y M5 describía desconectar como método «sensato y útil». Aunque advertían de riesgos, esa redacción era más permisiva que la norma vigente y la política expresa del manual.
+- Corrección: M3 y M5 ahora establecen que el manual no recomienda desconectar la batería de forma general durante la instalación ni como alternativa para facilitar identificación. Solo se contempla aislar un circuito cuando el procedimiento OEM específico lo exija; se mantienen las advertencias SRS/airbag, CAN/LIN y el caso Honda sin recomendar conducir el vehículo.
+- Respaldo M3: blob `31a1530b2c68670fc5b420b7687b8fa7fd1432db`; respaldo M5: blob `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.
+- Diff limitado a tres párrafos de M3/M5; sin cambios de imágenes, estructura, CSS ni JavaScript.

@@ -993,3 +993,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigieron los recorridos de extracción para incluir subcarpetas, incluidos los PDF históricos.
 - Se corrigió el comparador para retirar marcadores `[PARRAFO N]` y analizar todos los archivos TXT PDF/DOCX, no solo bloques de Partes I y VII.
 - Workflow de verificación pendiente; el reporte anterior no se considera evidencia de integridad.
+
+
+## 2026-12-06 — armonización de recomendación sobre batería
+- Se corrigieron M3 y M5 para alinearlos con M4 y `Normas_repositorio.md`: no recomendar desconexión general de batería durante la instalación ni como alternativa para identificar líneas.
+- La excepción queda limitada a procedimientos OEM específicos que exijan aislar un circuito. Se mantienen las precauciones SRS/airbag, CAN/LIN y el caso Honda sin conducir el vehículo.
+- Respaldos M3/M5: `31a1530b2c68670fc5b420b7687b8fa7fd1432db` / `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.

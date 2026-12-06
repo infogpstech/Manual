@@ -620,3 +620,10 @@
 - Se prepararon correcciones en cuatro scripts para recorrer todas las subcarpetas, extraer PDFs históricos, mapear imágenes y generar paridad PDF/Word→HTML con marcadores eliminados.
 - Próximo: workflow actualizado; confirmar que el nuevo artefacto contiene 14 archivos fuente y que el informe incluye las siete partes Word, PDF consolidado, históricos y manuales GPS/Dashcam. Revisar OCR y medios antes de cualquier cierre.
 - La auditoría/editoría global sigue aplazada hasta finalizar la migración y la verificación de integridad.
+
+
+## MAN-CP-BATTERY-CONSISTENCY-M3-M5-001 — checkpoint (2026-12-06)
+- M3 y M5 actualizados para expresar que el manual no recomienda desconectar la batería de forma general durante la instalación ni como alternativa para facilitar identificación. Solo se contempla aislamiento cuando lo exija el procedimiento OEM específico.
+- Se conservaron los avisos de SRS/airbag y CAN/LIN y la instrucción de no conducir vehículos Honda para apagar testigos.
+- Respaldos exactos previos: M3 `31a1530b2c68670fc5b420b7687b8fa7fd1432db`; M5 `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.
+- Próximo: verificar diffs y consistencia estática, cerrar las auditorías; luego continuar con los bloques fuente pendientes. No iniciar aún auditoría visual global.

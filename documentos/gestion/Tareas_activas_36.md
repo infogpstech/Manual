@@ -239,3 +239,10 @@ Base protegida: `main` (NO MODIFICAR).
 - **Corrección:** cuatro scripts actualizados para extracción recursiva, nombres de salida seguros, mapa de imágenes recursivo y paridad PDF/Word→HTML que elimina marcadores.
 - **Siguiente:** confirmar un run exitoso con los 14 archivos; revisar reporte por fuente, páginas OCR sin texto, figuras PDF no exportadas y referencias DOCX no resueltas. Después crear matriz de cobertura por archivo/sección/página/bloque/tabla/figura.
 - No iniciar modo auditor/editor global hasta completar la matriz y resolver omisiones confirmadas.
+
+
+## MAN-BATTERY-CONSISTENCY-M3-M5-001 — armonizar recomendación de batería (2026-12-06)
+- **Estado:** corrección editorial aplicada; verificación estática pendiente.
+- M3 y M5 ahora expresan la misma política que M4 y `Normas_repositorio.md`: el manual no recomienda desconectar la batería de forma general durante la instalación ni como alternativa para identificar líneas.
+- Solo se contempla aislar un circuito si el procedimiento OEM específico lo exige; se mantienen las advertencias SRS/airbag/CAN/LIN y el caso Honda sin indicar que el técnico conduzca el vehículo.
+- Respaldos: M3 blob `31a1530b2c68670fc5b420b7687b8fa7fd1432db`; M5 blob `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.
