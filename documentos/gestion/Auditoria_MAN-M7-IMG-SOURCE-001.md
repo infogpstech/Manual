@@ -92,3 +92,10 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - Se eliminó del HTML una nota editorial interna incompleta que mencionaba el control de medios; la trazabilidad permanece en esta auditoría.
 - Rectificación de conservación: las figuras image5 e image6 que tienen marcas de agua no deben excluirse de la migración por ese solo motivo. La norma exige conservar las imágenes originales; mantenerlas sin alterar y registrar cualquier consideración de atribución/licencia sin descartarlas.
 - Figuras aún pendientes de incorporación binaria desde el material original: image1–image14 (Push Start y bomba), image17 (fotografía física de fusilera Ford), image18–image24 (relé de ignición/BCM/bloqueo de arranque), image25–image31 (motocicletas, Kill Switch, CDI/ahogador y EFI). Algunas imágenes existentes ya cubren parte de los temas, pero no sustituyen las figuras fuente faltantes.
+
+
+## Migración textual adicional BCM y bloqueo de arranque (2026-12-06)
+
+- M7 actualizado en commit 0920620fbb737309e5b3d7472d7eaeed2d85d398: se completó la explicación del uso de señales gestionadas por BCM, diferenciando la señal de ignición de la alimentación positiva del módulo y aclarando que la intervención positiva es excepcional.
+- Se restituyeron las dos configuraciones de relé descritas para bloqueo de arranque: circuito START con alimentaciones 85/86 independientes y sin puente 30–85; y alimentación positiva del switch con el puente 30–85 y salida 87a hacia el cilindro. Se conservaron también las precauciones de positivo constante y secuencia de conexión, condicionadas al esquema exacto del vehículo y relé.
+- Las imágenes originales que acompañan estos pasos siguen pendientes de incorporación binaria; no se han reemplazado por ilustraciones genéricas.
