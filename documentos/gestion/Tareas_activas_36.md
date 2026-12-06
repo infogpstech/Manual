@@ -390,3 +390,11 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Ejecutar workflow y revisar contexto exacto de rId13/rId23/rId25/rId27.
 - [ ] Resolver integración o exclusión de cada recurso con evidencia contextual.
 - **Estado:** instrumentación implementada; extracción/decisión pendientes.
+
+
+## MAN-DASHCAM-PUSH-002 — eliminar rebase interno del integrador
+- [x] Reproducir y diagnosticar conflicto de `CHANGESLOGS.md` durante el run 47695257183.
+- [x] Retirar `git pull --rebase` del integrador `scripts/integrar_dashcam_jc371.py`.
+- [x] Mantener push fast-forward; ante rechazo, fallar de forma segura sin resolver conflictos automáticamente.
+- [ ] Repetir extracción y confirmar éxito de integración M12 y publicación de artefactos.
+- **Estado:** corrección aplicada; prueba de repetición pendiente.
