@@ -862,3 +862,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se incorporaron las variantes Push Start de señal única, doble y positiva, incluyendo el ejemplo ZNA Rich 6/Rich 7.
 - Se precisaron los ejemplos de salida GPS para GV310LAU y GV58LAU.
 - Se corrigió el criterio de conservación de figuras con marcas de agua: permanecen en el inventario y no se excluyen por esa sola condición.
+
+
+## 2026-12-06 — migración textual BCM y bloqueo de arranque
+- Se amplió la explicación sobre señales de ignición gestionadas por BCM y se restituyeron las configuraciones descritas para START y alimentación positiva del switch, con condiciones de aplicación al diagrama exacto.
