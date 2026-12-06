@@ -1454,3 +1454,12 @@
 - Diff de una oración; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
 - No se migró la asignación de cables blanco/café a pines 85/30 por ser una configuración específica sin contexto suficiente para generalizar.
 - Siguiente: continuar Parte IV/V con los candidatos restantes, y después completar el triage de Parte VI y el PDF consolidado.
+
+
+## MAN-CP-MAN-PARTE-VI-MOTO-CDI-AC-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `e5b25dd60985ed5ee8209abd15bb32e9a3daab19`; rama `redesign/manual-ux-2026-11-30`; base protegida `main` sin cambios.
+- Fuente: Parte VI, párrafos 3–5; destino M7, apartado de señal CDI/ahogador.
+- M7 ya contempla el riesgo de apagado accidental y el uso de interfaz validada; falta explicar que ciertas señales CDI–bobina pueden ser AC/pulsantes y variar con RPM.
+- Backup M7: blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
+- Criterio: no migrar un método universal de corte ni asignación de pines; advertir sobre compatibilidad eléctrica y procedimiento OEM.
+- Próximo: añadir advertencia contextual y revisar diff.

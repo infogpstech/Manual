@@ -614,3 +614,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PARTE-VI-MOTO-CDI-AC-001 — advertencia sobre señal CDI AC/pulsante
+- **Fase:** migración textual Parte VI → M7.
+- **Fuente:** Parte VI, párrafos 3–5.
+- **Brecha:** M7 ya advierte sobre el apagado inesperado y exige interfaz/diagrama específico, pero no distingue señales CDI–bobina de alta que pueden ser AC y pulsantes, con frecuencia variable según RPM.
+- **Migración prevista:** advertencia breve para no tratar estas señales como DC constante ni aplicar relés genéricos sin validar compatibilidad.
+- **Auditoría:** `Auditoria_MAN-PARTE-VI-MOTO-CDI-AC-001.md`.
+- **Plan:** `Plan_implementacion_MAN-PARTE-VI-MOTO-CDI-AC-001.md`.
+- **Backup:** M7 blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
+- **Estado:** auditoría y plan completados; implementación pendiente.
