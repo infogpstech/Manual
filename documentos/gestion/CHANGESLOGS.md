@@ -1482,3 +1482,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar finalidad del sensor de temperatura en M2
 - M2 §2.3.6 especifica registro en tiempo real y supervisión de variaciones de temperatura que puedan afectar la conservación de la carga.
 - Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.
+
+
+## 2026-12-06 — completar verificación y aislamiento de conexiones del parlante
+- M2 §2.3.4 exige comprobar la correspondencia conductor-pin con el diagrama exacto y aislar cada unión para evitar contactos entre circuitos/falsos contactos.
+- Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.

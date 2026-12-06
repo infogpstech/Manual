@@ -1229,3 +1229,13 @@
 - La sección ya exige diagrama de modelo/revisión exactos y protección de conectores; no se modifican pinouts.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-ISO-001/modulo2.html`, blob `ddc89449a8d1325739b3fc8d144eeb81b1e8a799`; auditoría y plan creados.
 - Próximo: insertar una instrucción breve y registrar diff/Code Review.
+
+
+## MAN-CP-M2-SPK-ISO-001 — implementación de aislamiento del parlante (2026-12-06)
+- Commit de auditoría/respaldo: `4d8426aa1906d3ba2801c31d302766f535bf3981`.
+- M2 §2.3.4 añade la verificación de correspondencia conductor-pin según diagrama exacto y aislamiento completo de cada unión para evitar contactos entre circuitos y falsos contactos.
+- No se alteran pinouts ni asignaciones condicionadas.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-ISO-001/modulo2.html`, blob `ddc89449a8d1325739b3fc8d144eeb81b1e8a799`.
+- Diff: un párrafo añadido; Code Review focalizado PASS; sin cambios ajenos.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar cotejo de información fuente faltante en módulos restantes.

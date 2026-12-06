@@ -1952,3 +1952,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Brecha confirmada: verificación final de correspondencia conductor-pin y aislamiento completo de cada unión para prevenir contactos entre circuitos/falsos contactos.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-ISO-001/modulo2.html`; auditoría y plan creados.
 - Próximo: añadir una instrucción acotada sin convertir pinouts específicos en universales.
+
+
+### Cierre MAN-M2-SPK-ISO-001 — aislamiento de conexiones del parlante (2026-12-06)
+- [x] Añadir verificación de correspondencia conductor-pin con el diagrama exacto.
+- [x] Exigir aislamiento completo de cada unión para evitar contactos entre circuitos y falsos contactos.
+- [x] Mantener intactas las asignaciones condicionadas y no universalizar pinouts.
+- [x] Diff acotado y Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.

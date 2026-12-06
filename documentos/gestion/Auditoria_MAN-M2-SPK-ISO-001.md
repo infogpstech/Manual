@@ -17,3 +17,13 @@ Cotejo de párrafos 68–71; backup exacto; diff limitado a un párrafo; Code Re
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.4 incorpora una instrucción de cierre para verificar correspondencia conductor-pin con el diagrama de la unidad/revisión exactas y aislamiento completo de cada unión.
+- Se explicita la prevención de contactos entre circuitos y falsos contactos; no se alteran ni amplían asignaciones de pines.
+- Diff: un párrafo añadido; sin cambios en imágenes, IDs, enlaces, estilos, JavaScript ni otros apartados.
+- Code Review focalizado: PASS. Al retirar el párrafo añadido se recupera exactamente el archivo previo.
+- Inspección estática del contexto: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.
