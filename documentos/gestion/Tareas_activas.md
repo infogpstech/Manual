@@ -2035,3 +2035,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-PARIDAD-PARTE-II-001 — triage dirigido de Parte II
+- [x] Revisar los ocho candidatos `POSIBLE_OMISION` del informe automático contra M3/M5.
+- [x] Migrar saludo/presentación del técnico en M3 §3.1.3.
+- [x] Migrar prohibición expresa de cinceles en M5.
+- [x] Registrar equivalencias y decisiones en auditoría central.
+- [x] Code Review focalizado y checkpoints de cada commit.
+- **Estado:** 8/8 candidatos triageados; alcance Parte II cerrado para esta tanda. No equivale a paridad integral de las 14 fuentes.

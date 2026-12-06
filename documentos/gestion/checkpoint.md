@@ -1318,3 +1318,13 @@
 - Diff: una viñeta sustituida; Code Review focalizado PASS; sin cambios ajenos.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: cerrar la matriz de candidatos revisados de Parte II y continuar con las partes III–VI.
+
+
+## MAN-CP-PARIDAD-PARTE-II-001 — cierre de triage de Parte II (2026-12-06)
+- HEAD previo: `3672a913e6861f184925b313796e7d6ad2fb9c7b`; rama de trabajo `redesign/manual-ux-2026-11-30`.
+- Se revisaron manualmente los ocho bloques `POSIBLE_OMISION` de Parte II del informe de paridad. Siete tenían equivalencia suficiente o eran resumen sin instrucción adicional; dos requirieron precisión: saludo/presentación del técnico en M3 y prohibición de cinceles en M5.
+- Cambios productivos: M3 commit `64c8074dc42fe372d03be6c8cecd9d7ebfcc71fc`; M5 commit `3672a913e6861f184925b313796e7d6ad2fb9c7b`.
+- Code Review focalizado PASS; respaldos exactos y registros por tarea creados.
+- Auditoría nueva: `Auditoria_MAN-PARIDAD-PARTE-II-001.md`.
+- No se ejecutó navegador ni Beta. El cierre se limita a estos ocho candidatos, no a la migración integral de las 14 fuentes.
+- Siguiente: continuar el cotejo dirigido de las partes restantes y los candidatos del PDF consolidado.
