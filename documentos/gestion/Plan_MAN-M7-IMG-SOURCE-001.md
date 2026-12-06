@@ -35,3 +35,12 @@ EN CURSO. La restitución de las figuras 3–5 de relé de Parte III ya se compl
 - Cada imagen incluye texto alternativo y pie de contexto; no se ha afirmado que los ejemplos sean universales.
 - Verificación estática: 17 referencias únicas, 0 assets faltantes, div 35/35, p 65/65, figure 6/6.
 - La tarea permanece ABIERTA por las figuras fuente no integradas de bomba, ignición, BCM, bloqueo de arranque y CDI/ahogador.
+
+
+## Norma de conservación y corrección Ford Territory (2026-12-06)
+
+- La migración debe conservar cada figura original, salvo duplicación u obsolescencia comprobada y documentada. La duda o falta de validación no autoriza a omitirla.
+- El contenido público de M7 no debe mencionar archivos Word/PDF ni identificadores de figuras o párrafos. Mantener esa trazabilidad solo en auditoría, tareas, plan y checkpoint.
+- image17.png está identificada visualmente como fotografía física de la fusilera Ford Territory 2025. Pendiente incorporar el binario original en assets/images y ubicarlo junto a las referencias RY02/F29.
+- No usar una ruta de imagen hasta confirmar que el asset existe en el repositorio. No sustituir por recreación.
+- M7 limpiado de referencias editoriales internas en commit e9edc15d97308e242cffb33de306f075a2f076f7. Norma añadida en commit 175728d231be61fa900d491cf4e79ac91baf8a20.
