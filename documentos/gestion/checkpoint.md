@@ -937,3 +937,11 @@
 - 9 de 10 medios no estándar resueltos visualmente; único pendiente `Manual Borrador_parte_II__hdphoto1.wdp` (relé gris), sin contexto en el índice de imágenes.
 - Se incorpora al workflow una auditoría OOXML de todas las relaciones de medios no estándar para identificar si el archivo está referenciado, sin relación o con relación no utilizada.
 - Siguiente: revisar artefacto `docx-nonstandard-reference-audit`; si el WDP es huérfano, documentar y cerrar; si está referenciado, migrar según contexto.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
