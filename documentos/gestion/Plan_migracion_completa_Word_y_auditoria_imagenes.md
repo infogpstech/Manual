@@ -179,3 +179,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - Ninguna fuente histórica se descarta por nombre/ubicación: comparar primero y registrar duplicidad/obsolescencia con evidencia.
 - Referencia detallada e inventario/hash: `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`.
 - Estado: migración integral ABIERTA. No se declara paridad completa.
+
+
+## Ajuste de publicación de M12 — concurrencia Git (2026-12-06)
+- Se detectó un rechazo non-fast-forward al publicar el commit generado por `integrar_dashcam_jc371.py` durante una ejecución con cambios remotos concurrentes.
+- Se modifica el integrador para sincronizar mediante `git pull --rebase` antes del push y reintentar de forma acotada. No se relajan validaciones ni se omite contenido.
+- Pendiente: confirmar ejecución exitosa, commit M12 y ausencia de pérdida de cambios concurrentes.

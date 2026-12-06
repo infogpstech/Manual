@@ -571,3 +571,10 @@
 ## MAN-CP-M7-IMG-SOURCE-001 — medios selectivos Parte V
 - Se añadió al workflow un artefacto selectivo de los medios originales de Parte V para inspección y migración, evitando descargar el ZIP completo de extracción.
 - El siguiente run debe confirmar el número de archivos y tamaño del artefacto; después se revisarán los recursos por hash y contexto y se integrarán en M7.
+
+
+## MAN-CP-M12-PUBLISH-REBASE — continuidad (2026-12-06)
+- Workflow `47668423722`: extracción DOCX/PDF y mapa de medios PASS; el integrador M12 generó un commit local, pero el push fue rechazado por avance concurrente de la rama.
+- Se corrigió el integrador para ejecutar pull --rebase antes de publicar y reintentar hasta tres veces. Respaldo previo: blob `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
+- Próximo: confirmar ejecución satisfactoria y commit M12; después cotejar diferencias PDF vs DOCX y seguir con las fuentes restantes.
+- La auditoría/editoría visual global continúa pospuesta hasta finalizar la migración integral.

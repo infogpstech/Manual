@@ -738,3 +738,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-M7-IMG-SOURCE-001 — medios selectivos Parte V
 - [ ] Confirmar publicación del artefacto `parte-v-m7-media-selective`.
 - [ ] Inspeccionar todos los medios fuente incluidos y reconciliar cada uno con el contexto del DOCX y M7.
+
+
+### MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 — publicación M12
+- [ ] Confirmar que el integrador Dashcam publique M12 sin rechazo non-fast-forward.
+- [ ] Revisar el contenido de M12 frente al DOCX y PDF; la generación desde DOCX por sí sola no demuestra paridad PDF.

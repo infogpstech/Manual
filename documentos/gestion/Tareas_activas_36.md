@@ -207,3 +207,9 @@ Base protegida: `main` (NO MODIFICAR).
 - **Cambio:** el workflow publicará `parte-v-m7-media-selective` con los binarios originales de la carpeta de medios Parte V.
 - **Motivo:** evitar descargar el artefacto global de extracción; disponer de los recursos fuente pendientes para completar la migración de imágenes M7.
 - **Estado:** paso añadido; confirmar artefacto en la ejecución siguiente.
+
+
+## MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 — incidencia de concurrencia M12 (2026-12-06)
+- **Hallazgo:** el workflow `47668423722` extrajo correctamente las fuentes, pero falló al publicar M12 porque el integrador Dashcam hizo push sin rebase y la rama había avanzado.
+- **Corrección:** añadir pull --rebase y reintentos acotados al integrador; respaldo previo blob `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
+- **Estado:** corrección pendiente de confirmar en el siguiente workflow. La migración de Dashcam no se marca como completada hasta confirmar M12 en la rama.

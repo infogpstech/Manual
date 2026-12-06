@@ -112,7 +112,16 @@ def main():
  subprocess.run(['git','add','modulos/modulo12.html','assets/images','documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md','documentos/gestion/checkpoint.md','documentos/gestion/Tareas_activas_28.md','documentos/gestion/CHANGESLOGS.md','documentos/gestion/Pruebas_Beta_Manual.md','README.txt'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:
   subprocess.run(['git','commit','-m','feat(manual): integrar Dashcam JC371 como modulo 12'],check=True)
-  subprocess.run(['git','push','origin','HEAD:refs/heads/'+os.environ['GITHUB_REF_NAME']],check=True)
+  # Sincronizar cambios remotos antes de publicar el módulo; otro paso puede avanzar la rama.
+  pushed = False
+  for attempt in range(3):
+   subprocess.run(['git','pull','--rebase','origin',os.environ['GITHUB_REF_NAME']],check=True)
+   result = subprocess.run(['git','push','origin','HEAD:refs/heads/'+os.environ['GITHUB_REF_NAME']],check=False)
+   if result.returncode == 0:
+    pushed = True
+    break
+  if not pushed:
+   raise SystemExit('BLOCKING: no se pudo publicar M12 tras tres intentos con rebase')
  print('M12:',len(sections),'secciones,',image_count,'referencias,',len(seen),'imágenes únicas')
 if __name__=='__main__':
  main()

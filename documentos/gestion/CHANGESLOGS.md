@@ -951,3 +951,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — extracción selectiva de imágenes Parte V
 - Se añadió al workflow la publicación de los medios originales de Parte V en el artefacto `parte-v-m7-media-selective`, separado del artefacto completo para evitar transferencias voluminosas innecesarias.
 - Los binarios se copian sin transformación; la inspección y migración contextual quedan pendientes.
+
+
+## 2026-12-06 — corrección de concurrencia al publicar M12
+- Se identificó que `scripts/integrar_dashcam_jc371.py` hacía push directo y fallaba si la rama avanzaba durante el workflow.
+- Se añadió sincronización pull --rebase y hasta tres intentos acotados de publicación. Respaldo previo del integrador: `1c1da3d559de30c356b7c03c417547aca9ce50ce`.

@@ -80,3 +80,10 @@ La cobertura textual no implica cobertura de imágenes, ni viceversa. Un element
 ## 7. Próxima acción
 
 Revisar el workflow de extracción y las herramientas ya existentes para producir, desde el HEAD vigente, un manifiesto ligero y selectivo con texto, tablas, referencias de figuras y hashes por fuente. A continuación iniciar Lote A y continuar automáticamente con las omisiones confirmadas, sin esperar al cierre visual global.
+
+
+## Hallazgo de concurrencia — integrador Dashcam JC371 (2026-12-06)
+- Workflow `47668423722` falló en `scripts/integrar_dashcam_jc371.py` después de generar un commit local M12: el push fue rechazado porque la rama remota avanzó durante la ejecución.
+- Causa: el integrador ejecutaba `git push` sin sincronizar/rebasar previamente los cambios remotos. No se trata de una omisión de contenido del DOCX.
+- Corrección preparada: pull --rebase antes de publicar y hasta tres intentos de push, con error explícito si no se puede completar. Respaldo previo del script: blob `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
+- La extracción de texto, el mapeo de imágenes y la auditoría de medios del workflow sí completaron correctamente. La etapa Dashcam no se considera publicada hasta confirmar el commit de M12 y su contenido.
