@@ -1540,3 +1540,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Migración adicional de §6.5.2: M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd recupera el comportamiento detallado de la bomba tradicional (activación breve en IGN y condición de no reactivación hasta arrancar) y de la línea tipo ignición (caída leve durante arranque sin interrupción/parpadeo; sin alimentación en IGN sin arranque). También se conservó la indicación original de simular el cierre del pestillo cuando se trabaja con puerta abierta, añadiendo que no se fuerce y que se restablezca antes de cerrar. Estructura HTML focalizada balanceada; QA visual pendiente.
 
 - Migración adicional §6.5.3 BCM/ignición: M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f recupera las referencias nominales de casos incluidos en el material didáctico: Toyota Tacoma y Buick Envision (BCM), y Ford Territory híbrido (terminal negativo de bobina del relé de ignición). Se mantienen como ejemplos, sin asignar terminales/pines universales ni sustituir la validación por diagrama exacto. Las dos figuras originales BCM siguen pendientes de integración binaria.
+
+
+
+### MAN-MEDIA-FUEL-IGNITION-001 — binarios integrados
+- **Estado:** medios integrados en M7; verificación visual Beta pendiente.
+- Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
+- M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
+- Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.

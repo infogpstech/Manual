@@ -551,3 +551,11 @@
 - El integrador no procesaba image17 y su inserción HTML dependía de la ausencia de image15. Se corrigió para incluir el recurso e insertarlo de forma independiente e idempotente después de F29.
 - M7 incorpora la figura en el punto de lectura adecuado; la ejecución del workflow y publicación binaria se confirmarán en el siguiente checkpoint.
 - Este lote continúa la migración de contenido visual. No inicia la auditoría editorial/visual global solicitada para después de la migración integral.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
