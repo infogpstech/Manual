@@ -47,3 +47,14 @@ Base protegida: `main` (NO MODIFICAR).
 - HTML M3 inspeccionado; referencia y texto alternativo correctos, sin cambios necesarios.
 - PDF es fuente secundaria. DOCX image25 (148,181 B, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) sigue siendo prioritario y pendiente de cotejo.
 - QA local del archivo generado: dimensiones, decodificación, RIFF/tamaño y revisión visual PASS. Publicación binaria y Beta responsive móvil/escritorio pendientes.
+
+
+## Recuperación de fuente primaria y reconstrucción candidata — 2026-12-05
+- Se localizó el artifact de GitHub Actions `15933803623` (run de extracción previo), ZIP `manual-source-media.zip`, y se extrajo `Manual Borrador_parte II.docx_media/image25.png`.
+- **Fuente primaria verificada:** 148,181 bytes, 889×523 px, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`; coincide exactamente con el tamaño/hash registrados en el inventario y la auditoría.
+- La imagen primaria muestra los siete testigos (Check Engine, control de estabilidad, TMS/presión de neumáticos, ABS, Airbag, batería y presión de aceite) y la precaución integrada. Se verificó visualmente.
+- Se generó candidato WebP local desde el PNG primario, sin redibujar ni recortar: 889×523, 33,328 bytes, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; decodificación PASS y RIFF declarado = tamaño real.
+- El candidato aún no se publicó en GitHub. El asset de rama sigue siendo el blob truncado `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`; el WebP secundario anterior no debe usarse para reemplazar la fuente primaria.
+- Image26: 306,804 B, 923×635, SHA-256 `c2f882e0a7381f5717e4fbce3f929041151517e7bfcd9bc88e07035d61bb7d69`. Image27=image29 exactos (622,800 B, 979×567, SHA-256 `f41d1f489e5a24a39fb2495b0c3e6949c725616e4666148bf081e8735cb2cf02`). Image28=image30 exactos (334,942 B, 711×403, SHA-256 `10f1e7f6c980d443cb2e0d8d7213f03510e41cd9c3d67892fa891a0ad045dab9`).
+- El contexto DOCX sitúa image25 en V.6 testigos, image26 en V.7 funciones eléctricas y image27–30 como dos grupos visuales repetidos en V.8. No duplicar imágenes idénticas; cotejar contra el destino antes de decidir integración.
+- QA realizado: extracción ZIP, tamaño, dimensiones, SHA-256, igualdad binaria de pares duplicados, decodificación WebP, integridad RIFF y revisión visual. Beta responsive queda pendiente.

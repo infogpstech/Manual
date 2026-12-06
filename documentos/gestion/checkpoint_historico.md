@@ -8102,3 +8102,17 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Siguiente: recuperar image18–image24 y image25 del DOCX mediante extracción local/selectiva; reparar el WebP de testigos desde su fuente original; después cotejar image26–image30, validar OEM GV58LAU y ejecutar Beta responsive real.
 
 
+
+
+## MAN-CP-ARCHIVE-2026-12-05-PRIMARY-IMAGE25 — checkpoint previo a recuperar la fuente primaria
+
+## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — recuperación local secundaria (2026-12-05)
+- HEAD de inicio: `13a6a269daee62a23f65329f6758a8d94873be1e`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Rama divergida 2,491 ahead / 4 behind; no se sincroniza ni modifica main.
+- Asset `m3_testigos_tablero_compacto.webp` truncado; blob actual de respaldo `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`. HTML M3 inspeccionado: referencia y alt correctos, sin edición.
+- PDF secundario `Modulo 1.pdf`, página física 8 / impresa 28, xref125: JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
+- WebP generado localmente: 889×377, 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; siete símbolos/rótulos verificados; decodificación y RIFF/tamaño PASS.
+- El nuevo binario todavía no está publicado en GitHub; no se declara reparación productiva. DOCX image25 (148,181 B, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) sigue pendiente y prevalece si difiere.
+- Auditoría, plan, tareas, Beta, matriz y changelog actualizados. Beta responsive pendiente.
+- Próximo: publicar el WebP reconstruido; recuperar/cotejar image25 y continuar cotejo image18–image24.
+- Este checkpoint queda incluido en el commit documental de cierre de esta etapa.
+

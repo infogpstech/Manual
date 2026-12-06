@@ -532,3 +532,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Recuperar DOCX image25 y cotejar; prevalece la fuente primaria.
 - [ ] Revisar responsive móvil/escritorio y lectura en Beta.
 - Nota: recuperación local secundaria; no equivale a paridad primaria ni a aceptación Beta.
+
+
+### M3 — MAN-IMG-ASSET-TESTIGOS-001 / fuente primaria DOCX
+- [x] Recuperar artifact de medios `15933803623`.
+- [x] Extraer image25 y verificar tamaño/hash/dimensiones contra inventario.
+- [x] Revisar visualmente siete testigos y precaución integrada.
+- [x] Generar candidato WebP desde image25; decodificación e integridad RIFF PASS.
+- [x] Extraer image26–image30 y verificar hash/tamaño/dimensiones; confirmar duplicados image27=image29 e image28=image30.
+- [ ] Publicar WebP primario; el asset productivo sigue truncado.
+- [ ] Cotejar image26–image30 con recursos M3 y verificar que no se dupliquen figuras.
+- [ ] Ejecutar Beta responsive móvil/escritorio y revisar legibilidad.

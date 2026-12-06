@@ -28,3 +28,13 @@
 5. Respaldo del recurso anterior: blob Git `662b9d5544cebf14fe07e9a6ccd186e1a5241c43` permanece disponible.
 6. Publicación del binario en la rama: pendiente; no se declara reparación productiva.
 7. HTML M3 no requiere cambios. DOCX image25 y Beta responsive móvil/escritorio pendientes.
+
+
+## Continuación — fuente primaria recuperada (2026-12-05)
+1. Descargar artifact de extracción de medios `15933803623`: PASS.
+2. Extraer image25 desde DOCX: PASS; 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+3. Revisar visualmente image25 y confirmar siete testigos más precaución integrada: PASS.
+4. Generar candidato WebP local desde fuente primaria: PASS; 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; decodificación y RIFF PASS.
+5. Recuperar y verificar image26–image30: PASS. image27=image29 y image28=image30 son duplicados binarios exactos; no deben duplicarse en destino sin justificación.
+6. Publicar el candidato WebP en el repositorio: pendiente por falta de ruta de transferencia binaria directa en la sesión actual.
+7. Cotejar image26–image30 con los assets existentes de M3 y revisar Beta responsive: pendiente.

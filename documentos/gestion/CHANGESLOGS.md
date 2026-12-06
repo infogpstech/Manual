@@ -789,3 +789,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se extrajo xref125 de `Modulo 1.pdf` (página física 8 / impresa 28), JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
 - Se generó WebP local 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`. Siete testigos/rótulos confirmados; decodificación y RIFF PASS.
 - El binario aún no se publica; el asset de rama permanece dañado. No se modificó HTML. DOCX image25 y Beta responsive pendientes.
+
+
+## 2026-12-05 — MAN-IMG-ASSET-TESTIGOS-001 / recuperación de fuente primaria
+- Recuperado image25 del artifact `15933803623`: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- Candidato WebP local desde el PNG primario: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`. Validación de decodificación/RIFF PASS.
+- Se recuperaron image26–image30; image27=image29 e image28=image30 son duplicados exactos. No se publicó binario; la reparación productiva y Beta siguen pendientes.

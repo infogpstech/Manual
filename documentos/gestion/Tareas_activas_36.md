@@ -107,3 +107,13 @@ Base protegida: `main` (NO MODIFICAR).
 - Blob dañado original conservado: `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`. El nuevo binario aún no está publicado en GitHub; no se afirma reparación productiva.
 - HTML M3 sin cambios. DOCX image25 prevalece y queda pendiente de recuperación/cotejo.
 - **Siguiente:** publicar el binario, recuperar/cotejar image25 y revisar Beta móvil/escritorio.
+
+
+## MAN-IMG-ASSET-TESTIGOS-001 — fuente primaria recuperada (2026-12-05)
+- **Estado:** FUENTE PRIMARIA RECUPERADA Y CANDIDATO WEBP VALIDADO LOCALMENTE; publicación y Beta pendientes.
+- Artifact de medios GitHub Actions: `15933803623`; fuente `Manual Borrador_parte II.docx_media/image25.png`.
+- image25: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`; verificado contra inventario y auditoría.
+- Candidato WebP derivado de la fuente primaria: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; decodificación/RIFF PASS. Aún no publicado; asset productivo sigue truncado.
+- image26: 306,804 B, 923×635, SHA-256 `c2f882e0a7381f5717e4fbce3f929041151517e7bfcd9bc88e07035d61bb7d69`.
+- image27=image29 (622,800 B, 979×567, SHA-256 `f41d1f489e5a24a39fb2495b0c3e6949c725616e4666148bf081e8735cb2cf02`); image28=image30 (334,942 B, 711×403, SHA-256 `10f1e7f6c980d443cb2e0d8d7213f03510e41cd9c3d67892fa891a0ad045dab9`).
+- Siguiente: publicar image25 WebP primario; cotejar image26–30 con M3 evitando duplicados; Beta responsive.

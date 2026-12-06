@@ -2071,3 +2071,9 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - PDF secundario `Modulo 1.pdf`, página 8 / impresa 28, xref125: JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
 - WebP reconstruido localmente: 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; siete testigos/rótulos visualmente confirmados; decodificación y RIFF PASS.
 - El binario no se ha publicado; el asset productivo continúa dañado. DOCX image25 y revisión Beta responsive pendientes.
+
+
+## Evidencia primaria — MAN-IMG-ASSET-TESTIGOS-001 (2026-12-05)
+- Artifact de medios `15933803623` permitió recuperar image25 del DOCX Parte II: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- WebP candidato local desde fuente primaria: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; siete testigos y precaución preservados, decodificación/RIFF PASS.
+- image27=image29 e image28=image30 son duplicados binarios exactos. Publicación y Beta responsive pendientes.

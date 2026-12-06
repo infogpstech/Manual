@@ -1,14 +1,14 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — recuperación local secundaria (2026-12-05)
-- HEAD de inicio: `13a6a269daee62a23f65329f6758a8d94873be1e`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. Rama divergida 2,491 ahead / 4 behind; no se sincroniza ni modifica main.
-- Asset `m3_testigos_tablero_compacto.webp` truncado; blob actual de respaldo `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`. HTML M3 inspeccionado: referencia y alt correctos, sin edición.
-- PDF secundario `Modulo 1.pdf`, página física 8 / impresa 28, xref125: JPEG 889×377, 36,320 B, SHA-256 `d2638c1b65e617ce9131689da65145745265692b3f38394ec0cca10c33ca931c`.
-- WebP generado localmente: 889×377, 20,056 B, SHA-256 `ab7603ac32f8837ac490716fc2358f88b9e1599c8d410ceae2dcca35eb2b4fc2`; siete símbolos/rótulos verificados; decodificación y RIFF/tamaño PASS.
-- El nuevo binario todavía no está publicado en GitHub; no se declara reparación productiva. DOCX image25 (148,181 B, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`) sigue pendiente y prevalece si difiere.
+## MAN-CP-MAN-IMG-ASSET-TESTIGOS-001 — fuente primaria recuperada (2026-12-05)
+- HEAD de inicio: `f321836b402e3374e2cfd2dd4fe603496bd2285a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`. No se modificó main ni se sincronizó la divergencia.
+- Artifact GitHub Actions `15933803623` recuperado. Se extrajo DOCX Parte II image25 y se confirmó el hash primario registrado: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- Candidato WebP local desde image25: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; siete testigos + precaución integrada preservados; decodificación y RIFF PASS.
+- Image26–30 recuperadas. image27=image29 (622,800 B, 979×567, SHA-256 `f41d1f489e5a24a39fb2495b0c3e6949c725616e4666148bf081e8735cb2cf02`); image28=image30 (334,942 B, 711×403, SHA-256 `10f1e7f6c980d443cb2e0d8d7213f03510e41cd9c3d67892fa891a0ad045dab9`). Image26: 306,804 B, 923×635, SHA-256 `c2f882e0a7381f5717e4fbce3f929041151517e7bfcd9bc88e07035d61bb7d69`.
+- La fuente primaria image25 ya está recuperada; el WebP candidato aún no se publicó. El asset productivo de rama sigue truncado (blob `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`).
 - Auditoría, plan, tareas, Beta, matriz y changelog actualizados. Beta responsive pendiente.
-- Próximo: publicar el WebP reconstruido; recuperar/cotejar image25 y continuar cotejo image18–image24.
-- Este checkpoint queda incluido en el commit documental de cierre de esta etapa.
+- Próximo: resolver transferencia binaria y publicar el candidato WebP; después cotejar image26–30 con M3 y revisar responsive sin duplicar grupos.
+- Checkpoint incluido en este commit documental.
 
 ## Cierre — MAN-ELECTRICAL-CONTENT-102-PARTEII-V4-IMG-001 (2026-12-05)
 - HEAD de inicio: `7d2a0013a51a04e3c8dcec56412f2a2b9d6c095a`; instrumentación: `47256df0271c0414e90407c79aed9d46e891e89c`.
