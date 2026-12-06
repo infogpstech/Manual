@@ -38,3 +38,14 @@ No se encontró, en M1–M10, una explicación de la prueba temporal descrita en
 - Blob previo de M8: `8e2760edec760546ff3ef772affdaad57bae9bb1`.
 - Se inspeccionaron los módulos M1–M10 para descartar cobertura equivalente.
 - No se ha modificado M8 durante esta auditoría.
+
+
+## Cierre de implementación — 2026-12-06
+
+- Implementación: commit `0d635eb5bc6bc2b39f7637848b1aecda61611eb4`; archivo `modulos/modulo8.html`, §8.4.4.
+- Se incorporó la prueba temporal de alimentación por ignición verificada, condicionada al modelo/firmware y al procedimiento autorizado; incluye coordinación con Monitoreo, efectos posibles sobre funciones de estacionamiento y alertas, restauración y comprobación final.
+- No se añadieron instrucciones de cableado, pines ni cortes. No se convirtió la prueba en una configuración permanente ni universal.
+- Comparación contra el respaldo blob `8e2760edec760546ff3ef772affdaad57bae9bb1`: PASS. Al retirar el bloque nuevo, el archivo coincide exactamente con el contenido previo.
+- Code Review focalizado: PASS, sin bloqueantes. Se verificó coherencia con la advertencia existente sobre no desconectar batería/GPS sin autorización y con el alcance de §8.4.
+- Beta visual/práctica pendiente; no se declara prueba física ni QA de navegador.
+- **Estado:** migración textual implementada; revisión estática completada.
