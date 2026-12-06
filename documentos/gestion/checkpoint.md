@@ -1275,3 +1275,14 @@
 - Diff: un párrafo añadido; Code Review focalizado PASS; sin cambios ajenos.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar cotejo de contenido faltante de las fuentes generales.
+
+
+## MAN-CP-PARTE-VII-M2-BATCH-001 — cierre de lote de brechas confirmadas (2026-12-06)
+- HEAD de trabajo tras el lote: `3bf3f33fe9584eaf6f7a9c5a2b2c3c6dbd143a33`.
+- M2 §2.3.3–2.3.6 recibió siete correcciones de información confirmada en Parte VII: preparación/aislamiento del micrófono; soporte metálico del parlante; ejemplo de buzzer por velocidad configurada; registro de temperatura en tiempo real y conservación de carga; verificación conductor-pin y aislamiento del parlante; alcance del sensor de combustible; preparación previa del arnés del parlante.
+- Cada cambio productivo tiene backup exacto, auditoría/plan, registro de tareas, changelog y checkpoint en el commit respectivo. Code Review focalizado estático PASS.
+- No se ejecutó navegador, prueba física ni Beta; validación visual pendiente.
+- La auditoría central `Auditoria_MAN-PARIDAD-PARTE-VII-001.md` recibió adenda con la trazabilidad del lote.
+- La migración integral sigue ABIERTA: triage de 231 candidatos Parte VII y paridad textual de 14 fuentes pendiente. La auditoría visual/editorial global no inicia hasta completar migración.
+- Rama protegida `main` no fue modificada. No se hizo merge ni force push.
+- Siguiente: continuar cotejo de brechas confirmadas en las fuentes generales y registrar cada cambio con respaldo y checkpoint.

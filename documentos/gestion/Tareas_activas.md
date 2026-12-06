@@ -1995,3 +1995,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-PARIDAD-PARTE-VII-001 — actualización de lote M2 (2026-12-06)
+- [x] Cotejar en fuente primaria y migrar siete brechas confirmadas en M2 §2.3.3–2.3.6.
+- [x] Crear respaldo exacto, auditoría/plan y checkpoint por tarea.
+- [x] Actualizar changelog y Code Review focalizado por cambio.
+- [ ] Resolver técnicamente «cola de rata» frente al estándar mecánico M4.
+- [ ] Continuar triage de los 231 candidatos automáticos restantes de Parte VII.
+- [ ] Completar matriz textual de las 14 fuentes antes de auditoría editorial/visual global.
+- **Estado:** lote M2 completado; migración integral continúa abierta.
