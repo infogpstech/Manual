@@ -197,3 +197,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Revisar y clasificar 88/88 candidatos sin coincidencia perceptual cercana.
 - [x] Registrar las exclusiones por privacidad, especificidad de modelo, vigencia y contenido ya representado.
 - **Resultado:** clasificación inicial completa; no se añadieron ni eliminaron recursos gráficos. La migración integral sigue abierta por el triage textual y Beta.
+
+
+## MAN-PDF-GV50LAU-VALIDATION-001 — validar vigencia del modelo
+- **Fuente:** PDF consolidado, bloques 54–56.
+- **Hallazgo:** la fuente contiene pinout y precauciones del GV50LAU; el modelo no aparece en M1–M12 ni en M2.
+- **Riesgo:** instrucciones de conexión específicas de modelo/versión; no migrar sin confirmar vigencia y ficha OEM.
+- **Auditoría:** `Auditoria_MAN-PDF-GV50LAU-VALIDATION-001.md`.
+- **Plan:** `Plan_MAN-PDF-GV50LAU-VALIDATION-001.md`.
+- **Backup M2:** blob `37059a661acf464fc40e4b36cdc355880615243a`.
+- **Estado:** pendiente de confirmación operativa; el triage de otros bloques continúa.

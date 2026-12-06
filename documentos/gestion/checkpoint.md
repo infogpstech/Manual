@@ -1731,3 +1731,14 @@
 - No se integraron imágenes duplicadas ni se eliminaron recursos. Se documentaron los casos pendientes de privacidad/modelo y las figuras cuyo contenido ya está representado.
 - Auditoría: `Auditoria_MAN-DOCX-MEDIA-CROSSCHECK-001.md`; plan: `Plan_MAN-DOCX-MEDIA-CROSSCHECK-001.md`.
 - Siguiente: continuar el triage textual del PDF consolidado, empezando por el siguiente lote de bloques con baja cobertura.
+
+
+## MAN-CP-MAN-PDF-GV50LAU-VALIDATION-001 — validación pendiente (2026-12-06)
+- HEAD de análisis: `abf9779a9b51d9be6d32a3ded98e265d8261477e`; rama `redesign/manual-ux-2026-11-30`.
+- `main` protegida: `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; sin cambios.
+- Fuente: PDF consolidado, bloques 54–56.
+- M2 no incluye GV50LAU y no se encontraron referencias en M1–M12.
+- Backup M2: blob `37059a661acf464fc40e4b36cdc355880615243a`.
+- No migrar pinout ni orden de conexión hasta confirmar vigencia, variante exacta y ficha OEM.
+- Auditoría y plan: `Auditoria_MAN-PDF-GV50LAU-VALIDATION-001.md` y `Plan_MAN-PDF-GV50LAU-VALIDATION-001.md`.
+- El triage del resto de candidatos continúa.

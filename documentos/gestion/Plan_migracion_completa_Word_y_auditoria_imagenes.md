@@ -279,3 +279,8 @@ La comparación de medios Word quedó clasificada: 221 imágenes únicas fuente;
 Se completaron cinco migraciones textuales en esta continuidad (M4 §4.4.5, M4 §4.4.2, M8 §8.1.2 y dos apartados de M7 sobre fusibles). La migración integral no está cerrada.
 
 **Siguiente etapa:** continuar el triage textual del PDF consolidado y Partes I–VII; contrastar cada bloque con la cobertura actual, registrar omisiones reales y migrarlas con respaldo, Code Review y pruebas. La QA responsive conserva un fallo previo de 32 incidencias; HTML5, axe-core y navegación/teclado pasan.
+
+
+## Candidato pendiente de validación — GV50LAU
+
+Antes de seguir migrando modelos, validar si GV50LAU permanece en inventario/servicio. Si está vigente, migrar su pinout en una subsección independiente y condicionada a la versión; si está descontinuado, registrar su exclusión o referencia histórica. No publicar instrucciones de conexión sin confirmación OEM.

@@ -1635,3 +1635,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — cotejo de medios Parte VII (lote A1)
 - Se revisaron y clasificaron 20 imágenes fuente; 3 contenidos se migraron en texto a M7, una tabla de colores se excluyó como universal y varios recursos quedaron sujetos a validación de modelo o privacidad.
 - El siguiente lote del cotejo visual es Parte VI.
+
+
+## 2026-12-06 — hallazgo pendiente GV50LAU
+- Se detecta contenido fuente específico del GV50LAU (bloques 54–56) ausente de M2.
+- No se migra todavía: requiere confirmar vigencia operativa, variante exacta y pinout OEM.
