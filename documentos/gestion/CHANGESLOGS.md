@@ -855,3 +855,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — corrección visual parcial Ford Territory 2025
 - Se ajustó el recorte de presentación de la tabla RY02 para ocultar el margen negro sin modificar ni eliminar el recurso original.
 - Se inspeccionó la fotografía física de la fusilera: está legible y no presenta el defecto. Su archivo binario aún no se ha incorporado a los assets publicados; la integración permanece pendiente.
+
+
+## 2026-12-06 — migración textual M7
+- Se ampliaron las consideraciones sobre relé frente a fusible y la bobina de ignición.
+- Se incorporaron las variantes Push Start de señal única, doble y positiva, incluyendo el ejemplo ZNA Rich 6/Rich 7.
+- Se precisaron los ejemplos de salida GPS para GV310LAU y GV58LAU.
+- Se corrigió el criterio de conservación de figuras con marcas de agua: permanecen en el inventario y no se excluyen por esa sola condición.
