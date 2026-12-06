@@ -56,3 +56,14 @@ EN CURSO. La restitución de las figuras 3–5 de relé de Parte III ya se compl
 6. [ ] Verificar en navegador móvil y escritorio que no existan zonas negras, deformación ni pérdida de legibilidad.
 
 La imagen física no se marca como integrada hasta que el binario exista en la rama y la ruta esté verificada.
+
+
+## Avance de migración textual (2026-12-06)
+
+- [x] Restituir la comparación entre relé y fusible y ampliar las consideraciones de la bobina de ignición, con medición de terminales 85/86 y comprobación de alimentación positiva constante.
+- [x] Restituir las variantes Push Start: señal única, señal doble y señal positiva; incluir el caso ZNA Rich 6/Rich 7 como ejemplo específico.
+- [x] Añadir los ejemplos de identificación de salida GPS: cable azul GV310LAU y verde GV58LAU, condicionados al diagrama del modelo exacto.
+- [x] Eliminar una nota editorial interna incompleta del HTML.
+- [ ] Migrar las imágenes originales que acompañan esos procedimientos. Las imágenes existentes de botón y relé son referencias complementarias, no sustituyen todas las figuras originales.
+- [ ] Mantener image5/image6 con marcas de agua dentro del inventario de migración; no excluirlas por esa condición. Revisar atribución/licencia y publicarlas sin alterar si corresponde.
+- [ ] Incorporar la fotografía física Ford Territory y las figuras restantes de bomba, ignición, BCM, START y motocicletas.
