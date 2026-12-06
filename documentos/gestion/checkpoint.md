@@ -1542,3 +1542,12 @@
 - Backup M7: blob `26dad755f40d03a6dba967e23123c6d09deea433`; comparación exacta PASS al retirar el bloque agregado.
 - Code Review focalizado PASS. Beta visual/práctica pendiente; no se declara validación de navegador ni prueba física.
 - Siguiente: continuar triage de los bloques restantes de Parte VII, priorizando los grupos de diagnóstico de fallas 471–521 y verificando cada instrucción frente a M7/M8 antes de migrar.
+
+
+## MAN-CP-MAN-PARTE-VII-NOSTART-FUSE-001 — inicio de migración (2026-12-06)
+- HEAD documental de inicio: `c06c193b93c0b89bb2cd960132f9c1d996b93008`; rama `redesign/manual-ux-2026-11-30`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- Fuente: Parte VII, bloques 479–508; destino M7 §7.1. M8 mantiene el triage y remite al procedimiento autorizado.
+- Brecha: falta el diagnóstico técnico de no arranque posterior a intervenir ignición/bomba y la comprobación segura de fusibles.
+- Auditoría: `Auditoria_MAN-PARTE-VII-NOSTART-FUSE-001.md`; plan: `Plan_MAN-PARTE-VII-NOSTART-FUSE-001.md`; registro: `Tareas_activas_37.md`.
+- No recomendar desconexión de batería; no medir continuidad con circuito energizado; no puentear ni sobredimensionar fusibles.
+- Próximo: respaldar M7, implementar el diagnóstico acotado y revisar el diff.
