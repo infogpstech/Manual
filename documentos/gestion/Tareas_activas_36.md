@@ -335,3 +335,8 @@ Base protegida: `main` (NO MODIFICAR).
 
 ## MAN-HISTORICAL-PDF-MEDIA-001 — siguiente lote
 - Workflow actualizado para publicar 37 medios PDF únicos de los dos históricos (11 + 26). Inspección pendiente.
+
+
+## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001 — incidencia del workflow
+- Run 47681791751: el recorte QR se generó, pero el integrador falló al registrar dimensiones por NameError (referencia residual a pix.width/pix.height). Script corregido a qr.width/qr.height; pendiente repetir.
+- El artefacto historical-pdf-media quedó omitido por el fallo anterior; volverá a generarse tras corregir.

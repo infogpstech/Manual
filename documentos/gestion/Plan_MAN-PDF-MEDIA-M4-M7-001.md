@@ -31,3 +31,8 @@ La extracción selectiva y los renders de página completa completaron en run `4
 - Yamaha WR155 e Italika DM150 identificados como ejemplos específicos en M7; QR de Yamaha identificado y enlazado; el asset se corrige desde el render completo porque el primer recorte tomó la fotografía.
 - Recursos restantes cotejados como duplicados de assets existentes o sin contenido visible en la página renderizada.
 - Migración del lote completada. Pendiente Beta visual móvil/escritorio y verificación de lectura del QR desplegado.
+
+
+## Incidencia de ejecución del integrador — run 47681791751 (2026-12-06)
+- La extracción y los integradores previos finalizaron; el nuevo script recuperó el recorte QR, pero falló en el mensaje de log por una referencia residual a la variable pix (NameError). No se publicó el commit M4/M7 del script ni el artefacto histórico.
+- Corrección aplicada: el log usa qr.width/qr.height. El siguiente run repetirá el integrador de forma idempotente y publicará los 37 medios históricos.

@@ -159,3 +159,8 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - QA visual run 47680583399: navegación/teclado PASS; axe-core FAIL (4 violaciones); responsive FAIL (24 incidencias en 149 ejecuciones). El run precede a la integración final M4/M7.
 - Se detectó que el primer recorte QR Yamaha seleccionó la fotografía; integrador corregido para recortar la región QR desde el render completo.
 - Workflow añade artefacto selectivo de 37 medios PDF históricos para siguiente lote.
+
+
+## Incidencia de integrador QR y artefacto histórico — 2026-12-06
+- Run 47681791751: el integrador PDF M4/M7 generó el recorte QR y falló posteriormente por NameError en el log (pix.width/pix.height). El script se corrigió a qr.width/qr.height.
+- El paso de publicación de 37 medios históricos quedó skipped debido al fallo. Se repetirá tras la corrección.

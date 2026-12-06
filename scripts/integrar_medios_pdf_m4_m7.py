@@ -72,7 +72,7 @@ def recover_yamaha_qr():
     result_hash = sha256(QR_OUTPUT.read_bytes())
     if QR_OUTPUT.stat().st_size < 5000:
         raise SystemExit("BLOCKING: el QR recuperado tiene un tamaño inesperadamente pequeño")
-    print(f"PASS: QR Yamaha WR155 recuperado desde PDF p.72, {pix.width}x{pix.height}, sha256={result_hash}, url={QR_URL}")
+    print(f"PASS: QR Yamaha WR155 recuperado desde PDF p.72, {qr.width}x{qr.height}, sha256={result_hash}, url={QR_URL}")
     return result_hash
 
 def update_m4():

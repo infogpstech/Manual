@@ -862,3 +862,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - Responsive: FAIL, 24 incidencias en 149 ejecuciones; revisar artefacto y repetir después de la integración final M4/M7.
 - [ ] Confirmar QR Yamaha corregido y escaneable desde la versión desplegada.
 - [ ] Repetir QA HTML5, accesibilidad y responsive después del recorte corregido.
+
+
+### Repetición del integrador M4/M7
+- [ ] Confirmar que el recorte QR corregido se genera y se registra sin error.
+- [ ] Confirmar publicación del artefacto historical-pdf-media con 37 recursos.
+- [ ] Repetir HTML5/Pages y QA visual después del commit final.

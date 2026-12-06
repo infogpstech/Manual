@@ -38,3 +38,8 @@ Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 
 - No se duplican los iconos, tablas, diagramas ni fotografías ya representados en M7.
 - Respaldo M4: af81f3369aabf9c5dd55c2707208a1a94f54cb61. Respaldo M7: 6e91dcab58b4af3c8fcdedaa6452687e596d860c.
 - Estado: migración de contenido y medios de este lote completada; Beta visual responsive pendiente.
+
+
+## Incidencia de ejecución del integrador — run 47681791751 (2026-12-06)
+- La extracción y los integradores previos finalizaron; el nuevo script recuperó el recorte QR, pero falló en el mensaje de log por una referencia residual a la variable pix (NameError). No se publicó el commit M4/M7 del script ni el artefacto histórico.
+- Corrección aplicada: el log usa qr.width/qr.height. El siguiente run repetirá el integrador de forma idempotente y publicará los 37 medios históricos.

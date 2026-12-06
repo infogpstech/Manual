@@ -32,3 +32,8 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 ## Preparación de medios (2026-12-06)
 - Se añadió al workflow el artefacto historical-pdf-media para publicar exactamente 37 medios PDF únicos (11 del histórico I y 26 del histórico II), con índice TSV y verificación de archivos.
 - La inspección visual de los 37 medios queda pendiente; no se declara la migración histórica completa.
+
+
+## Incidencia de ejecución del artefacto (2026-12-06)
+- El run 47681791751 se detuvo en el integrador M4/M7 por un NameError en el log del QR, antes de preparar/publicar los 37 medios históricos.
+- Se corrigió la variable de dimensiones y el siguiente run debe publicar el artefacto historical-pdf-media.

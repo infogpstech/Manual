@@ -241,3 +241,8 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - El recorte QR de Yamaha fue corregido en el integrador tras detectar que la primera ejecución seleccionó la fotografía; falta confirmar el nuevo PNG.
 - Se añade el artefacto selectivo de 37 medios PDF históricos (11 + 26) para su cotejo.
 - QA automatizada de base: navegación PASS, accesibilidad FAIL (4 violaciones) y responsive FAIL (24 incidencias). Repetir tras la corrección y antes de auditoría visual global.
+
+
+## Estado de ejecución del lote M4/M7 e históricos (2026-12-06)
+- El primer run del script corregido falló al registrar las dimensiones del QR por una variable residual; el script ya está corregido.
+- El artefacto de 37 medios históricos no se publicó en ese run; permanece pendiente de repetición.
