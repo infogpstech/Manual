@@ -471,3 +471,5 @@
 - Beta actualizada a6773b6ed6c0b3d6f7fbc5bb09af517d20ddbc52.
 - Changelog actualizado d9e1323d96549cbd0c81fff0a76f8e30506e83cd.
 - Pendiente: incorporar imágenes originales de BCM y bloqueo de arranque; la migración textual no cierra la tarea.
+
+- Ajuste fino final de recorte RY02: commit a2cd12dbb0779a6e2259970d4d791fcf08766284. Se corrigió el desplazamiento porcentual CSS; la vista previa estática basada en la imagen original muestra la tabla sin el margen negro. No equivale a validación en navegador real.
