@@ -1117,3 +1117,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — corrección del integrador QR
 - Run 47681791751: la extracción y los integradores previos completaron; el nuevo script falló al imprimir dimensiones del QR por una referencia residual a pix.width/pix.height. Corregido a qr.width/qr.height.
 - El artefacto histórico quedó omitido por el fallo; se repetirá con el siguiente run.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
