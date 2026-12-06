@@ -2053,3 +2053,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - No hay documentación oficial del fabricante en el repositorio. No convertir la frase en instrucción de conexión a batería ni recomendar omitir fusibles.
 - Auditoría: `Auditoria_MAN-PDF-GV58LAU-CONNECTION-SEQUENCE-001.md`.
 - Próximo: obtener documentación OEM de la variante exacta y resolver antes de migrar.
+
+
+### MAN-PDF-GV75W-CONNECTOR-001 — discrepancia sobre reparación del conector
+- **Estado:** PENDIENTE DE VALIDACIÓN OEM; no migrar la instrucción contradictoria.
+- Fuente: Manual Borrador.pdf, p.14, sección GV75W. Afirma vulnerabilidad del conector de fábrica y exige empalmes directos.
+- M2 actualmente indica detener la intervención ante holgura/daño/falso contacto y confirmar arnés/conector compatible; la fuente no aporta boletín OEM ni revisión concreta.
+- Riesgo: modificar arnés o comprometer estanqueidad IP67/garantía. No universalizar.
+- Auditoría: `Auditoria_MAN-PDF-GV75W-CONNECTOR-001.md`.
+- Próximo: validar con boletín/manual OEM y número de parte antes de cualquier cambio.

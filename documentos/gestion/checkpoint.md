@@ -1336,3 +1336,11 @@
 - La redacción es ambigua y puede ser riesgosa si se interpreta como secuencia de conexión a bornes de batería; no existe documentación OEM de la variante exacta en el repositorio.
 - Se crea `Auditoria_MAN-PDF-GV58LAU-CONNECTION-SEQUENCE-001.md`. No se modifica contenido productivo ni se convierte la frase en procedimiento.
 - Siguiente: validar con ficha/manual oficial de GV58LAU y revisar la discrepancia de denominación GV50Lau antes de decidir migración.
+
+
+## MAN-CP-PDF-GV75W-CONNECTOR-001 — discrepancia de conector pendiente (2026-12-06)
+- HEAD auditado: `44ddaf57c19f488a8a6d211e2168cb4e38a56d5b`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- El PDF consolidado p.14 exige empalmes directos por una supuesta vulnerabilidad del conector GV75W; M2 prohíbe esa solución como regla general y exige validar arnés/conector compatible.
+- No existe evidencia OEM, número de parte, boletín ni revisión que permita resolver la contradicción. No se modifica M2 para no promover una reparación potencialmente no autorizada ni comprometer IP67/garantía.
+- Auditoría creada: `Auditoria_MAN-PDF-GV75W-CONNECTOR-001.md`.
+- Siguiente: obtener documentación OEM de la revisión exacta antes de decidir migración.
