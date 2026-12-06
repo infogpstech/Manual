@@ -73,3 +73,5 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [x] Diferenciar señal de ignición controlada por BCM de la alimentación positiva del módulo.
 - [x] Restituir configuraciones descritas para START y alimentación positiva del switch, con advertencias de aplicación exclusiva al diagrama exacto.
 - [ ] Migrar las figuras originales asociadas a BCM y bloqueo de arranque; no sustituirlas por esquemas genéricos.
+
+- Recorte RY02 ajustado en commit a2cd12dbb0779a6e2259970d4d791fcf08766284; la vista previa estática muestra la tabla sin el bloque negro. Falta comprobar el resultado en navegador real y tamaños móviles.
