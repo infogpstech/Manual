@@ -34,3 +34,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md`.
 - **Backup:** M8 blob `8e2760edec760546ff3ef772affdaad57bae9bb1`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VII-BATTERY-IGN-TRIAL-001 — prueba temporal de alimentación
+- [x] Añadir prueba opcional condicionada al modelo, firmware y procedimiento autorizado.
+- [x] Incluir coordinación con Monitoreo y advertir sobre funciones de estacionamiento/alertas.
+- [x] Exigir restaurar configuración y verificar funciones antes del cierre.
+- [x] Comparación exacta contra respaldo PASS; Code Review focalizado PASS.
+- [ ] Validación Beta visual/práctica pendiente.
+- **Implementación:** commit `0d635eb5bc6bc2b39f7637848b1aecda61611eb4`.
+- **Estado:** migración textual implementada.
