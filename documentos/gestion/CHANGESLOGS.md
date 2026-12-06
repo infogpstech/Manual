@@ -1149,3 +1149,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — comparación cruzada de medios históricos
 - Workflow ampliado para publicar 221 medios DOCX verificados, 10 medios no estándar (8 WDP y 2 WMF/EMF) y todas las imágenes referenciadas por los módulos M1–M12.
 - Próximo cotejo: comparar esos recursos con los 37 medios PDF históricos para clasificar duplicados, omisiones y recursos obsoletos.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
