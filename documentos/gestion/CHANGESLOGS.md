@@ -897,3 +897,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se precisó el comportamiento tipo ignición: caída leve durante el arranque sin interrupción/parpadeo y ausencia de voltaje al seleccionar IGN sin arrancar.
 - Se recuperó el paso de simulación de cierre del pestillo para permitir el reposo de módulos con puerta abierta, incluyendo precaución de no forzarlo y restablecerlo antes de cerrar.
 - M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd. Estructura HTML balanceada; revisión visual en navegador pendiente.
+
+
+## 2026-12-06 — migración adicional M7: ejemplos BCM e ignición
+- Se incorporaron las referencias de Toyota Tacoma y Buick Envision como ejemplos de intervención BCM, y Ford Territory híbrido como ejemplo de intervención en el terminal negativo de la bobina del relé de ignición.
+- Se añadió aclaración de que son casos particulares y no asignaciones universales; se exige confirmar año, versión, motorización y diagrama.
+- M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f. Las figuras originales de BCM continúan pendientes de incorporación binaria.
