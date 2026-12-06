@@ -123,3 +123,23 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta de tabla en móvil/escritorio pendiente.
 - **Estado:** migración textual implementada.
+
+
+- **Commit de implementación MAN-PDF-BLOCK-ACTIVE-LOCK-001:** `6d99740d90377e58338dde17261284bbb8ca301b` (HTML5 PASS; QA responsive en ejecución).
+
+## MAN-PARTE-VII-FUSE-FORMATS-001 — formatos físicos de fusibles
+- **Fase:** migración Parte VII → M7.
+- **Fuente:** Parte VII, imagen 23 / párrafo 838.
+- **Brecha:** M7 no enumera Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade y PAL.
+- **Migración prevista:** incorporar la lista en texto y advertir que formato, amperaje y especificación deben coincidir con la documentación OEM.
+- **Exclusión:** no copiar la tabla de colores y cargas protegidas de la imagen 22 como regla universal.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-FUSE-FORMATS-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-FUSE-FORMATS-001.md`.
+- **Backup M7:** blob `a10c1cdd7c96551f43e013beae98ad637981a3c9`.
+- **Estado:** auditoría y plan completados; implementación pendiente.
+
+## MAN-DOCX-MEDIA-CROSSCHECK-001 — cotejo de imágenes fuente y recursos actuales
+- **Inventario:** 221 medios únicos Word; 170 recursos actuales; 18 coincidencias SHA-256 exactas; 133 coincidencias perceptuales preliminares; 88 candidatos sin coincidencia cercana.
+- **Auditoría:** `Auditoria_MAN-DOCX-MEDIA-CROSSCHECK-001.md`.
+- **Plan:** `Plan_MAN-DOCX-MEDIA-CROSSCHECK-001.md`.
+- **Estado:** cotejo visual/contextual por lotes pendiente; los 88 candidatos no se consideran omisiones confirmadas hasta revisarlos.

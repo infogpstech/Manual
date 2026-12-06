@@ -1596,3 +1596,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se mantiene la verificación con Monitoreo y no se añaden instrucciones para eludir el bloqueo o intervenir relés/fusibles.
 - Cambio limitado a una celda; backup exacto y Code Review focalizado PASS.
 - Beta de tabla móvil/escritorio pendiente.
+
+
+## 2026-12-06 — apertura MAN-PARTE-VII-FUSE-FORMATS-001 y auditoría de medios
+- Se abre la migración de los formatos físicos de fusibles desde Parte VII, imagen 23, hacia M7. La tabla de colores/amperajes de la imagen 22 queda excluida como regla universal.
+- Se registra el cotejo inicial de 221 imágenes Word frente a 170 recursos actuales: 18 coincidencias exactas, 133 perceptuales preliminares y 88 candidatos pendientes de revisión contextual.
+- El commit `6d99740d90377e58338dde17261284bbb8ca301b` implementa el contexto de bloqueo activo en M8; HTML5 conformance PASS y QA responsive en ejecución.

@@ -268,3 +268,24 @@ Se revisaron los candidatos de mayor extensión asociados a M3/M4/M6/M7/M8/M9/M1
 | 69 | Uso de probador incandescente para señales de apertura. | No migrar como regla general; evitar carga de prueba en circuitos electrónicos sensibles y conservar métodos autorizados/no invasivos. |
 
 El triage se limita a estos bloques prioritarios; no cierra todos los candidatos del PDF consolidado ni la paridad de medios gráficos.
+
+
+## Avance de migración — 2026-12-06
+
+### Migraciones textuales completadas en esta continuidad
+- Parte VII → M4 §4.4.5: limpieza del área donde estuvo estacionado el vehículo y retiro de restos de cable. Commit `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
+- Parte VII → M4 §4.4.2: puesta en marcha del GPS, conexión segura y espera de inicio/comunicación; indicadores condicionados al modelo/servicio. Commit `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
+- PDF consolidado → M8 §8.1.2: confirmación con Monitoreo de solicitudes vigentes de bloqueo por usuarios/terceros autorizados según el servicio. Commit `6d99740d90377e58338dde17261284bbb8ca301b`.
+
+### Cotejo inicial de medios Word
+- 221 imágenes únicas de fuente frente a 170 recursos actuales.
+- 18 coincidencias exactas SHA-256; 133 coincidencias perceptuales preliminares; 88 candidatos sin coincidencia cercana.
+- Los 88 candidatos requieren cotejo visual/contextual y no se declaran faltantes automáticamente.
+- Se abre `MAN-DOCX-MEDIA-CROSSCHECK-001`; auditoría y plan asociados en documentos de gestión.
+
+### Siguiente prioridad
+1. Implementar la clasificación textual de formatos físicos de fusibles en M7 (Parte VII, imagen 23).
+2. Continuar el lote A del cotejo visual de medios (Partes VII y VI).
+3. Continuar el triage de candidatos textuales restantes del PDF consolidado y Partes I–VII.
+
+**La migración integral continúa abierta.**

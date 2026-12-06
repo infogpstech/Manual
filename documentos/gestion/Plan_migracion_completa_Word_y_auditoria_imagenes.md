@@ -256,3 +256,17 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 ## Comparación cruzada de medios — siguiente etapa
 - Se preparan 221 medios Word verificados, 10 formatos no estándar y assets actuales de M1–M12 para compararlos con los 37 medios PDF históricos.
 - Los recursos no estándar (8 WDP, 2 WMF/EMF) requieren inspección/conversión antes de declararlos cubiertos.
+
+
+## Actualización de continuidad — 2026-12-06
+
+Se completaron tres migraciones textuales adicionales:
+- Parte VII → M4 §4.4.5 (limpieza del área de estacionamiento).
+- Parte VII → M4 §4.4.2 (puesta en marcha del GPS, sin secuencia LED universal).
+- PDF consolidado → M8 §8.1.2 (confirmación de bloqueo activo con Monitoreo y solicitudes autorizadas).
+
+Se inicia la clasificación de formatos físicos de fusibles de Parte VII en M7. La tabla de colores/amperajes de la fuente no se incorporará como regla general, porque las cargas protegidas dependen del vehículo y del estándar utilizado.
+
+El cotejo de medios Word arroja 221 imágenes únicas frente a 170 recursos actuales: 18 coincidencias exactas por hash, 133 coincidencias perceptuales preliminares y 88 candidatos que requieren revisión visual/contextual. El pHash es solo una preselección; no equivale a declarar una omisión.
+
+**Próxima etapa:** implementar la lista de formatos de fusibles y continuar el lote A del cotejo visual (Partes VII y VI). La migración de contenido y medios no está cerrada.

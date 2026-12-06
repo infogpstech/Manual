@@ -1655,3 +1655,24 @@
 - Code Review focalizado PASS; se mantiene la consulta a Monitoreo y la prohibición de modificar relés/fusibles durante el triage.
 - Beta de tabla móvil/escritorio pendiente.
 - Siguiente: continuar con el siguiente candidato de omisión confirmado del PDF consolidado y verificar cobertura antes de modificar.
+
+
+## MAN-CP-MAN-PARTE-VII-FUSE-FORMATS-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `6d99740d90377e58338dde17261284bbb8ca301b`; rama `redesign/manual-ux-2026-11-30`.
+- `main` protegida verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se modifica.
+- Fuente: Parte VII, imagen 23 / párrafo 838. Destino: M7, sección de localización documental de fusibles.
+- Omisión confirmada: M7 no enumera los formatos físicos comunes de fusibles que aparecen en la fuente.
+- Auditoría: `Auditoria_MAN-PARTE-VII-FUSE-FORMATS-001.md`; plan: `Plan_MAN-PARTE-VII-FUSE-FORMATS-001.md`.
+- Backup exacto M7: blob `a10c1cdd7c96551f43e013beae98ad637981a3c9`.
+- Límite: no migrar la tabla de colores/amperajes y cargas protegidas de la imagen 22 como regla universal.
+- Próximo: añadir la lista textual de formatos y la advertencia de compatibilidad; comparar el diff y realizar Code Review.
+
+## MAN-DOCX-MEDIA-CROSSCHECK-001 — estado de medios (2026-12-06)
+- 221 imágenes únicas Word cotejadas contra 170 recursos gráficos actuales.
+- 18 coincidencias exactas SHA-256; 133 coincidencias perceptuales preliminares (incluyen las exactas); 88 candidatos sin coincidencia cercana.
+- Los 88 candidatos no son omisiones confirmadas: requieren revisión visual/contextual por lotes.
+- Lote A: Parte VII y Parte VI. No eliminar ni reemplazar recursos existentes durante el cotejo.
+
+## Trazabilidad MAN-PDF-BLOCK-ACTIVE-LOCK-001
+- Commit de implementación confirmado: `6d99740d90377e58338dde17261284bbb8ca301b`.
+- HTML5 conformance run `47707958293`: success; QA visual responsive run `47707958348`: en ejecución.
