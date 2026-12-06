@@ -553,3 +553,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar legibilidad y distribución de las figuras en navegador móvil y escritorio.
 - [ ] Validar el procedimiento en vehículo de prueba autorizado y bajo supervisión.
 - Nota: el cotejo visual de fuente no equivale a prueba práctica ni a aceptación Beta.
+
+
+### M3 — V.6–V.8 / cotejo visual primario DOCX
+- [x] Recuperar image25–image30 directamente del artifact de medios del DOCX y validar los hashes/tamaños registrados.
+- [x] Comparar image25 con el candidato WebP generado desde la fuente primaria; siete indicadores y precaución preservados, decodificación/RIFF PASS.
+- [x] Comparar image26 con el recurso de inspección interior ya existente en M3/M1.
+- [x] Confirmar duplicados image27=image29 e image28=image30 y su correspondencia con los dos grupos ya publicados; no duplicar medios.
+- [x] Cerrar cotejo visual primario de fuente; no se requieren cambios HTML por contenido faltante.
+- [ ] Publicar el WebP de image25 y verificar la recuperación del recurso en GitHub.
+- [ ] Ejecutar Beta responsive móvil/escritorio en navegador y dispositivo.
+- Nota: cotejo visual estático completado no equivale a reparación productiva ni aceptación Beta.
