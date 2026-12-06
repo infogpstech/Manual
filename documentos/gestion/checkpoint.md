@@ -1038,3 +1038,9 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-WDP-M7-005 — forzar staging y diagnóstico de publicación (2026-12-06)
+- Run `47697038182` SUCCESS a nivel workflow, pero el integrador volvió a informar referencias/assets ausentes y terminó sin cambios staged; el HEAD remoto sigue sin las tres figuras.
+- Se añade staging forzado de los PNG y registro de referencias, tamaños, estado Git y diff staged. Si faltan medios pero no hay diff, el integrador fallará en lugar de declarar éxito.
+- Próximo: repetir y revisar el diagnóstico exacto del job antes de marcar integración.

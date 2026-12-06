@@ -1023,3 +1023,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que el HEAD remoto contiene las tres referencias WDP en M7.
 - [ ] Confirmar que los tres PNG existen y no están vacíos.
 - [ ] Confirmar que los pies y textos alternativos están presentes.
+
+
+### MAN-WDP-M7-005 — staging y publicación
+- [ ] Confirmar staging de M7 y los tres PNG en el commit del integrador.
+- [ ] Confirmar referencias y tamaños remotos después del push.

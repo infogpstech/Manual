@@ -428,3 +428,9 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Detectar discrepancia entre el mensaje «sin cambios» del paso y la ausencia de referencias en el HEAD remoto.
 - [x] Cambiar detección idempotente para comparar referencias HTML y archivos de imagen por separado.
 - [ ] Repetir workflow y verificar los tres assets en el árbol remoto y sus referencias en M7.
+
+
+## MAN-WDP-M7-005 — asegurar staging real de imágenes
+- [x] Confirmar que el run 47697038182 no publicó los tres medios pese a completar el paso.
+- [x] Añadir git add forzado y diagnóstico de archivos/referencias/diff staged.
+- [ ] Repetir workflow y comprobar commit real con M7 y los tres PNG.

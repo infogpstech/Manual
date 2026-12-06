@@ -176,8 +176,16 @@ La fuente relaciona el brillo de un probador de línea con la estimación de vol
 - Auditoría contextual y hashes: `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.""")
     subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
-    subprocess.run(["git", "add", "modulos/modulo7.html", "assets/images/m7_rele_carcasa_sellada.png", "assets/images/m7_probador_linea_brillo_alto.png", "assets/images/m7_reles_prolink_12v_24v.png", "documentos/gestion/Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md", "documentos/gestion/checkpoint.md", "documentos/gestion/Tareas_activas_36.md", "documentos/gestion/Pruebas_Beta_Manual.md", "documentos/gestion/CHANGESLOGS.md"], check=True)
-    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode:
+    print("WDP M7 post-write refs:", [item["name"] for item in SOURCES if item["name"] in module.read_text(encoding="utf-8")])
+    print("WDP M7 post-write assets:", [(item["name"], (images / item["name"]).exists(), (images / item["name"]).stat().st_size if (images / item["name"]).exists() else 0) for item in SOURCES])
+    subprocess.run(["git", "add", "-f", "modulos/modulo7.html", "assets/images/m7_rele_carcasa_sellada.png", "assets/images/m7_probador_linea_brillo_alto.png", "assets/images/m7_reles_prolink_12v_24v.png", "documentos/gestion/Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md", "documentos/gestion/checkpoint.md", "documentos/gestion/Tareas_activas_36.md", "documentos/gestion/Pruebas_Beta_Manual.md", "documentos/gestion/CHANGESLOGS.md"], check=True)
+    status = subprocess.check_output(["git", "status", "--short"], text=True)
+    diff_stat = subprocess.check_output(["git", "diff", "--cached", "--stat"], text=True)
+    print("WDP M7 git status:", status)
+    print("WDP M7 staged diff:", diff_stat)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        if missing_refs or missing_assets:
+            raise SystemExit("BLOCKING: se detectaron medios WDP ausentes, pero git no registró cambios tras la integración")
         print("WDP M7 already integrated; no changes.")
         return
     subprocess.run(["git", "commit", "-m", "feat(manual): integrar medios WDP de relés y prueba eléctrica en M7"], check=True)
