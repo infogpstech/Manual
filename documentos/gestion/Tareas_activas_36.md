@@ -264,3 +264,9 @@ Base protegida: `main` (NO MODIFICAR).
 ## MAN-DASHCAM-STRUCTURE-001 — restituir encabezados fuente (2026-12-06)
 - Se preparó M12 con los encabezados fuente 01–06, 1.2 Indicación de luces LED, 4.1 Avisos y 4.7 Pruebas de funcionamiento, que faltaban como encabezados explícitos aunque parte del contenido estaba presente.
 - Pendiente confirmar publicación del HTML y verificar que todos los bloques de prueba permanezcan bajo la sección 4.7.
+
+
+## Seguimiento workflow de medios PDF únicos — corrección delimitador (2026-12-06)
+- Workflow `47672550114`: extracción e inventario SUCCESS (752 filas; 330 PDF únicos; 261 DOCX medios; 156 duplicados; 0 errores).
+- El paso de publicación selectiva ST/Dashcam falló por usar `"\\t"` como delimitador literal. Se corrigió a `delimiter=chr(9)`; falta confirmar artefacto en el siguiente run.
+- M8: se aplicó lote textual PDF pp.110–115 (batería interna, reubicación autorizada, antena externa si procede, aislamiento GPS/restauración, 30/87a condicionados, cable blanco/café-pin85 condicionado, botón de pánico). Publicación pendiente de commit actual.

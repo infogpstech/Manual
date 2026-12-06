@@ -102,3 +102,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Respaldos exactos previos: `extraer_texto_fuentes.py` `1e657fa9e120b5241220e9e0b2519d990d228409`; `mapear_imagenes_docx.py` `ce84a097f42e0303261ae0ce0c19cf5ed72d0b97`; `extraer_medios_fuentes.py` `3e5f44394e58dcb26673a835609d10942ac7ed92`; `auditar_paridad_word_html.py` `da1b8fcf98d52ae86da5743376ecdec1616573f8`.
 - Nuevas versiones: `ae8c13310a6586c6c3bd48ae21bd05fece269261`, `9e62a866c3ad5ececb3c3ed716a83ea2e8b6a8d8`, `fd56c24388a749aedf9e7f040b361e66983f1fb3`, `eb71a985b7c57ca3bed9090bbd89fcdd718e8323`.
 - Estado: correcciones preparadas; el siguiente workflow debe demostrar extracción de los 14 archivos y generar candidatos de paridad para todas las fuentes. No declarar migración completa a partir del reporte anterior.
+
+
+## Resultados de inventario de medios y fallo del artefacto selectivo (2026-12-06)
+- Workflow `47672550114`: extracción recursiva y auditoría de medios SUCCESS; 752 filas de inventario, 330 medios PDF únicos, 261 medios DOCX auditados, 156 duplicados reutilizados y cero errores.
+- Falló el paso adicional de publicación selectiva de medios PDF únicos de GPS Tracker ST/Dashcam por un delimitador TSV de dos caracteres (`"\\t"`), no por ausencia de imágenes ni por fallo de extracción.
+- Corrección aplicada al workflow: usar `delimiter=chr(9)`. El siguiente run debe publicar el artefacto `device-pdf-unique-media` y confirmar las 14 imágenes únicas de ambos manuales.
+- M8 recibió el lote de texto de PDF pp.110–115; M9 ya cubría la reactivación de p.109. Respaldo previo M8: `addddcfd0ea55a5155b927f14a82be13d93e7f7b`.

@@ -204,7 +204,7 @@ jobs:
           wanted = {"GPS Tracker ST.pdf", "Dashcam_JC371_Manual_v2.pdf"}
           selected = []
           with inventory.open(encoding="utf-8", newline="") as f:
-              for row in csv.DictReader(f, delimiter="\\t"):
+              for row in csv.DictReader(f, delimiter=chr(9)):
                   if row["documento"] not in wanted or row["tipo"] != "PDF_EMBEDDED":
                       continue
                   if row["estado"] != "EXTRAIDA_UNICA_VERIFICADA":
@@ -218,7 +218,7 @@ jobs:
           if not selected:
               raise SystemExit("No unique embedded images found in GPS/Dashcam PDFs")
           with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
-              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter="\\t")
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
               writer.writeheader()
               writer.writerows(selected)
           print(f"Device PDF unique media: {len(selected)} images")

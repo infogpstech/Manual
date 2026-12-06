@@ -1010,3 +1010,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se preparó la restitución de encabezados fuente 01–06 y subsecciones 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento en M12.
 - Se identificó un medio PDF único en página 15 (`p015_img002_xref146.png`, 7,885 bytes) que aún debe inspeccionarse. El bloque genérico `Consideraciones finales` del integrador no es una extracción comprobada del PDF.
 - Se añadió al workflow un artefacto selectivo de medios PDF únicos de GPS Tracker ST y Dashcam para evitar descargar el paquete completo.
+
+
+## 2026-12-06 — extracción de medios y corrección de artefacto selectivo
+- La extracción recursiva y el inventario de medios completaron: 752 filas, 330 medios PDF únicos, 261 medios DOCX auditados, 156 duplicados reutilizados y cero errores.
+- El artefacto selectivo de imágenes PDF ST/Dashcam falló por un delimitador TSV incorrecto; workflow corregido con `delimiter=chr(9)`.
+- M8 recibió detalles textuales de PDF pp.110–115; M9 ya cubría reactivación de p.109. Verificación de publicación pendiente.

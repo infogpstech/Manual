@@ -117,13 +117,14 @@
      <div class="text-block">
       <p>Cuando el dispositivo presenta pérdida de ubicación, reportes retrasados o funcionamiento irregular, el objetivo inicial es identificar el síntoma y reunir información suficiente para orientar la revisión. No se debe sustituir el equipo ni modificar la instalación antes de confirmar el origen de la falla.</p>
       <h3>8.2.1. La unidad no obtiene ubicación</h3>
-      <p>Entre las posibles causas se encuentran una unidad que ya no cuenta con soporte, un daño físico, una interrupción de alimentación, condiciones de recepción GNSS desfavorables o una anomalía que requiere revisión técnica. La ausencia de ubicación por sí sola no confirma que el dispositivo esté dañado.</p>
+      <p>Entre las posibles causas se encuentran una unidad que ya no cuenta con soporte, un daño físico, una interrupción de alimentación, condiciones de recepción GNSS desfavorables o una anomalía que requiere revisión técnica. La ausencia de ubicación por sí sola no confirma que el dispositivo esté dañado. En algunos equipos, la batería interna puede mantener temporalmente la operación después de perder alimentación externa; al agotarse, la unidad puede dejar de reportar. Compruebe la alimentación externa y no atribuya el problema a daño interno sin pruebas.</p>
       <ul>
        <li>Registrar el modelo del equipo, el estado visible de sus indicadores y las condiciones en las que se presenta la falla.</li>
        <li>Considerar una posible interrupción de alimentación cuando los indicadores o la información disponible lo sugieran. Registrar el hallazgo y derivar cualquier comprobación eléctrica a personal autorizado y al procedimiento aprobado para el vehículo; no desconectar ni reconectar conductores durante el triage inicial.</li>
        <li>Comprobar si el problema ocurre en una ubicación específica o si se mantiene en diferentes lugares.</li>
        <li>Solicitar al centro de monitoreo la revisión del estado del dispositivo y de la información disponible en plataforma.</li>
        <li>Confirmar con el responsable técnico si el modelo continúa vigente y cuenta con soporte.</li>
+       <li>Si la desconexión se relaciona con trabajos posteriores en el vehículo realizados por personal externo, documente el hallazgo y evalúe con el responsable técnico una ubicación alternativa más protegida y oculta, para reducir el riesgo de nueva manipulación o desconexión accidental. No reubique el equipo sin autorización y registro.</li>
       </ul>
       <p>Si el modelo está descontinuado y ya no cuenta con soporte, o si se confirma una falla física del equipo después de las comprobaciones correspondientes, gestione el reemplazo por una unidad vigente y compatible. Se debe preferir una unidad REC (reprogramada y recuperada); una unidad nueva se reserva para casos excepcionales en los que no exista una REC disponible o el servicio requiera específicamente una unidad nueva.</p>
       <h3>8.2.2. La unidad reporta ubicaciones con saltos o retrasos</h3>
@@ -132,7 +133,7 @@
        <li>Registrar fecha, hora, ubicación y frecuencia con la que se observa el retraso.</li>
        <li>Comparar si el comportamiento se presenta en una zona determinada o durante todo el recorrido.</li>
        <li>Solicitar a monitoreo la revisión de los reportes recibidos y de los parámetros que puedan comprobarse desde la plataforma.</li>
-       <li>Remitir cualquier cambio de configuración o evaluación de antena a personal autorizado y al procedimiento correspondiente al modelo.</li>
+       <li>Cuando la cobertura y el modelo lo justifiquen, solicitar a personal autorizado que evalúe la configuración de transmisión y la posible instalación de una antena GPS externa para mejorar la recepción GNSS. Confirmar compatibilidad y procedimiento específico antes de intervenir.</li>
       </ul>
       <h3>8.2.3. La unidad presenta funcionamiento irregular</h3>
       <p>Si el dispositivo pierde comunicación o presenta indicadores anormales, registre el comportamiento y realice únicamente una inspección visual externa. No desconecte conectores ni manipule circuitos durante el triage inicial. Si se observan daños, humedad, cables expuestos o señales de manipulación, suspenda la intervención y solicite revisión técnica.</p>
@@ -149,16 +150,19 @@
       <ol>
        <li>Registre cuándo ocurrió la falla, qué función se estaba comprobando y qué comportamiento presentó el vehículo.</li>
        <li>Realice únicamente una inspección visual inicial de las conexiones y componentes accesibles. Si hay conductores expuestos, olor a quemado, calentamiento o daño visible, suspenda la intervención.</li>
+       <li>Si el procedimiento autorizado lo permite, aísle el equipo GPS de forma segura y restaure las conexiones originales del vehículo antes de volver a intentar el arranque. No desconecte la batería como alternativa ni puentee conductores.</li>
        <li>Consulte el manual del vehículo y el diagrama OEM para identificar las protecciones relacionadas con el circuito que se estaba evaluando. Según la arquitectura pueden existir referencias de ignición, arranque, ECU o bomba de combustible; los nombres y ubicaciones cambian entre modelos. Consulte M7 §7.5 como orientación para interpretar las leyendas, no como asignación universal.</li>
        <li>La comprobación de un fusible debe realizarse con el instrumento y el estado eléctrico indicados por el fabricante. No utilice continuidad en un circuito energizado. La ausencia de tensión en ambos puntos de prueba no demuestra por sí sola que el fusible esté fundido: confirme si el circuito debía estar alimentado en ese estado.</li>
        <li>Si se confirma que un fusible está abierto, sustituya únicamente por el mismo tipo y amperaje especificado. Nunca instale uno de mayor capacidad ni puentee sus terminales. Si el reemplazo vuelve a abrirse, detenga la prueba y solicite diagnóstico técnico.</li>
        <li>La revisión del relé debe basarse en el diagrama exacto de la instalación y del vehículo. No cambie terminales, invierta conductores ni aplique pinouts genéricos para intentar recuperar el arranque.</li>
+       <li>Cuando el diagrama de la instalación y el tipo de relé lo contemplen, verifique el estado de los terminales 30 y 87a. Confirme la configuración exacta antes de medir; no extrapole esta referencia a otros relés o vehículos.</li>
        <li>Después de corregir una causa confirmada, un técnico autorizado deberá verificar la restauración del circuito y coordinar con Monitoreo las pruebas correspondientes antes de cerrar el reclamo.</li>
       </ol>
       <p>Si el procedimiento autorizado permite aislar el equipo y restaurar por completo las conexiones originales, pero el vehículo continúa sin arrancar, la causa puede ser independiente del GPS. No continúe modificando la instalación: derive el vehículo a diagnóstico automotriz. Entre las causas externas posibles se encuentran batería descargada o dañada, terminales flojas o corroídas, fallas del sistema de encendido, falta de combustible, restricciones de admisión, inmovilizador, sensores, módulos o problemas mecánicos. Estas condiciones deben ser evaluadas por personal competente y no se deben atribuir al GPS sin evidencia.</p>
       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>DETENER Y ESCALAR:</strong><p>Si no se identifica con certeza el fusible, el relé o el circuito afectado, o si la falla persiste después de la comprobación autorizada, no continúe con pruebas exploratorias. Solicite el diagrama de servicio y apoyo del responsable técnico.</p></div></div>
       <h3>Movimiento registrado con el vehículo apagado</h3>
       <p>Cuando la plataforma registra movimiento mientras el vehículo está apagado, una posible causa es una señal de ignición inestable o un falso contacto en su conexión. No se debe asumir que el GPS detecta movimiento físico incorrectamente sin revisar primero la referencia de encendido.</p>
+      <p>En la configuración descrita en este manual, cuando el cable blanco del arnés del GPS se empalma con el cable café que llega al pin 85 del relé, revise esa unión; si el cable blanco se conecta directamente a un conductor de ignición, inspeccione ese empalme. Confirme el cableado real y el diagrama antes de intervenir: no es una asignación universal.</p>
       <ul>
        <li>Registre cuándo aparece la alerta y compare el estado mostrado en plataforma con la condición real del vehículo.</li>
        <li>Revise visualmente el conector principal, el aislamiento y el empalme de la señal IGN; busque holgura, humedad, corrosión o tensión mecánica.</li>
@@ -167,12 +171,12 @@
        <li>Después de una corrección autorizada, confirme el estado de ignición con Monitoreo y registre el resultado.</li>
       </ul>
       <h3>Botón de pánico con alertas constantes o sin respuesta</h3>
-      <p>La falla puede deberse a un botón atascado o permanentemente presionado, un cable remachado o aplastado, aislamiento deteriorado, contacto accidental con el chasis, falso contacto o pérdida de fijación.</p>
+      <p>La falla puede deberse a un botón atascado o permanentemente presionado, un cable remachado o aplastado, aislamiento deteriorado, contacto accidental con el chasis, falso contacto, conexiones expuestas o incorrectamente aisladas, o desprendimiento del adhesivo de fijación.</p>
       <ul>
        <li>Compruebe el estado físico del botón y confirme que no quede presionado, obstruido o desprendido.</li>
        <li>Inspeccione visualmente el cableado, los empalmes, el aislamiento y los puntos donde el arnés pueda quedar aplastado o rozar con piezas del vehículo.</li>
        <li>Coordine con Monitoreo una prueba manual para confirmar si la señal se recibe de forma correcta o permanece activa sin pulsar el botón.</li>
-       <li>Según el diagnóstico, reemplace el botón, rehaga la conexión o cambie su ubicación y fijación. Sujete el cableado para evitar vibraciones y nuevos daños.</li>
+       <li>Según el diagnóstico, reemplace el botón, rehaga las conexiones, cambie su ubicación o vuelva a fijarlo. Si el cableado queda expuesto a vibración, aplastamiento o roce, reubíquelo y asegúrelo con cinta aislante y fajillas plásticas, sin comprimir ni dañar el aislamiento.</li>
        <li>Repita la prueba manual y la validación remota antes de cerrar el reclamo.</li>
       </ul>
       <h3>Fallas externas al dispositivo GPS</h3>

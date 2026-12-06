@@ -643,3 +643,11 @@
 - Se añadió artefacto selectivo para medios PDF únicos de ST/Dashcam.
 - Próximo: confirmar workflow, inspeccionar los 14 medios únicos PDF de ambos manuales de dispositivo y migrar contenido faltante.
 - La auditoría visual global permanece aplazada hasta cerrar todas las fuentes.
+
+
+## MAN-CP-PDF-DEVICE-MEDIA-SELECTIVE-001 — checkpoint (2026-12-06)
+- Workflow `47672550114`: extracción recursiva SUCCESS; inventario 752 filas, 330 medios PDF únicos, 261 medios DOCX, 156 duplicados reutilizados, cero errores.
+- El paso selectivo de imágenes PDF únicas ST/Dashcam falló por delimitador TSV de dos caracteres; workflow corregido a `delimiter=chr(9)`. Próximo run debe publicar `device-pdf-unique-media`.
+- M8 lote PDF pp.110–115 actualizado; M9 §9.5 ya cubre reactivación de p.109. M8 y M12 HTML pendientes de commit en este lote.
+- El bloque genérico de consideraciones finales M12 no se considera transcripción verificada del PDF p.15; imagen única p015_img002_xref146.png pendiente de inspección.
+- La auditoría visual global sigue aplazada hasta finalizar la migración de todas las fuentes.

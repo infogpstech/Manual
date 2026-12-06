@@ -13,3 +13,8 @@ M8 ya cubría pérdida de ubicación, retrasos, relé, periféricos y no-arranqu
 - Añadir causas y correcciones del botón de pánico.
 - Añadir causas externas y criterios de derivación cuando la falla no se atribuya al GPS.
 - Mantener aislamiento/restauración solo bajo procedimiento autorizado; sin pinouts ni reparaciones fuera de competencia.
+
+
+## Ejecución de extracción y corrección del artefacto selectivo (2026-12-06)
+- La extracción de fuentes y el inventario de medios completaron correctamente en el workflow `47672550114`: 752 filas, 330 medios PDF únicos, 261 medios DOCX auditados, 156 duplicados reutilizados y cero errores.
+- Falló únicamente el paso que publica el artefacto selectivo de imágenes PDF de ST/Dashcam, porque el delimitador TSV se pasó como dos caracteres. Se corrigió el workflow para usar `delimiter=chr(9)`; publicación pendiente de la siguiente ejecución.

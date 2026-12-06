@@ -789,3 +789,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Inspeccionar el medio único del PDF Dashcam página 15 y decidir si contiene información que deba migrarse.
 - [ ] Revisar los 14 medios PDF únicos de GPS Tracker ST y Dashcam frente a sus módulos.
 - [ ] No marcar la migración PDF Dashcam completa hasta documentar el recurso de página 15.
+
+
+### MAN-ELECTRICAL-CONTENT-102-LOTE30 — PDF pp.109–115
+- [ ] Confirmar publicación del lote de texto M8 y que M9 §9.5 mantiene la reactivación.
+- [ ] Revisar referencias a terminales 30/87a y cable blanco/café-pin85: siempre condicionadas al diagrama exacto.
+- [ ] Confirmar que no se recomienda desconectar batería ni puentear conductores.
+- [ ] Revisar recursos gráficos PDF únicos de las páginas cuando el artefacto selectivo se publique.
+
+### MAN-PDF-DEVICE-MEDIA-SELECTIVE-001
+- [ ] Confirmar que el workflow publique el artefacto `device-pdf-unique-media` tras corregir el delimitador TSV.
