@@ -44,3 +44,12 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validación Beta visual/práctica pendiente.
 - **Implementación:** commit `0d635eb5bc6bc2b39f7637848b1aecda61611eb4`.
 - **Estado:** migración textual implementada.
+
+
+## MAN-PARTE-VII-DIAGNOSTIC-TRIAGE-002 — cotejo de periféricos, no arranque y descarga de batería
+- **Fase:** conciliación textual Parte VII → M2/M4/M7/M8.
+- **Fuente:** Parte VII, bloques 522–808.
+- **Resultado:** bloques 522–533 cubiertos en M2/M4/M8; 535–571 cubiertos en M8 con las brechas de fusibles y zumbido ya migradas a M7; 572–592 con cobertura general en M2/M4/M7/M8, quedan pendientes referencias de cable blanco/café/pin 85 por configuración exacta; 593–808 cubiertos mayoritariamente en M8 §8.4, con la prueba temporal por ignición integrada.
+- **Decisiones:** no duplicar texto; no generalizar pinout de arnés; no usar ±0,60 mA como umbral universal; no recomendar desconexión de batería en el vehículo como prueba general.
+- **Auditoría:** adenda en `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
+- **Estado:** triage textual de estos grupos completado; cotejo gráfico y revisión por modelo pendientes.
