@@ -59,3 +59,30 @@ Cada cambio productivo cuenta con respaldo exacto, auditoría, plan, registro de
 - Cortes sobre BCM: no migrar como método genérico; requiere procedimiento OEM y evaluación específica por su interacción con múltiples sistemas.
 
 **Resultado:** la discrepancia de «cola de rata» queda resuelta por exclusión técnica. El triage de periféricos enumerado en esta auditoría queda documentado; no cierra los 231 candidatos automáticos de Parte VII ni la paridad gráfica.
+
+
+## Triage adicional de bloques 522–808 — diagnóstico y descarga de batería (2026-12-06)
+
+### Bloques 522–533 — periféricos
+- M8 §8.1 contiene una tabla de primera verificación para accesorios que no responden; M2 §2.3 cubre instalación y compatibilidad de micrófono, parlante, buzzer, sensor y periféricos; M4 cubre calidad de conexiones, fijación y protección del arnés.
+- La recomendación de rehacer una instalación completa cuando existan múltiples conexiones defectuosas se mantiene como criterio de intervención ya cubierto por las normas de calidad de M4; no se añade texto duplicado.
+- Resultado: cobertura general equivalente; queda pendiente cotejo gráfico de los recursos de la fuente.
+
+### Bloques 535–571 — reclamo de no arranque
+- M8 §8.1 ya contempla confirmar la falla, revisar la instalación, aislar el GPS solo cuando el procedimiento autorizado lo permita, restaurar conexiones originales y escalar cuando el vehículo continúe sin arrancar.
+- La revisión de fusibles y el diagnóstico de zumbido del relé, antes omitidos, se integraron en M7 mediante las tareas `MAN-PARTE-VII-NOSTART-FUSE-001` y `MAN-PARTE-VII-RELAY-CHATTER-001`.
+- No se duplican las verificaciones de voltaje/terminales que ya están cubiertas por M7 y M8. Toda desconexión o restauración del GPS queda sujeta al procedimiento autorizado; no se recomienda desconectar la batería.
+
+### Bloques 572–592 — señal IGN y botón de pánico
+- M8 contiene una primera verificación para movimiento registrado con el vehículo apagado y remite a la revisión de la señal de ignición; M7 ya identifica la entrada IGN independiente y las verificaciones de estado.
+- M2 y M4 cubren instalación, fijación y protección del botón de pánico y su cableado; M8 incluye comprobación de estado físico y recepción de señal con Monitoreo.
+- No se generalizan las referencias concretas de unión de cable blanco/café/pin 85, porque dependen de la configuración del arnés y del dispositivo. La revisión detallada de esos casos específicos queda pendiente de cotejo por modelo.
+
+### Bloques 593–808 — descarga de batería y consumo parasitario
+- M8 §8.4.1–8.4.6 ya contiene la distinción entre batería interna del GPS y batería del vehículo, cálculo de consumo acumulado, revisión de instalación y líneas, comparación de consumo con GPS conectado/desconectado, medición segura, evaluación de batería, sistema de carga y causas externas.
+- Los valores de ejemplo 0,58 mA, 180/35 mA y 20–50 mA aparecen como referencias orientativas, no como límites universales. M8 evita utilizar una diferencia fija de ±0,60 mA como criterio universal.
+- La fuente menciona aislar la batería del vehículo durante 24–48 horas. M8 conserva esa posibilidad únicamente como prueba de banco autorizada y advierte que no debe aplicarse automáticamente en el vehículo, debido a los efectos posibles sobre módulos y memorias. Esto respeta la norma de no recomendar la desconexión de batería como paso general.
+- La prueba temporal de alimentación por ignición verificada, coordinación con Monitoreo y restauración de funciones se integró en M8 §8.4.4 mediante `MAN-PARTE-VII-BATTERY-IGN-TRIAL-001`.
+- Resultado: paridad textual de la mayor parte del grupo confirmada; las discrepancias específicas indicadas quedan registradas y no justifican duplicar contenido.
+
+**Alcance:** este triage resuelve los grupos descritos, pero no cierra todos los 231 candidatos automáticos de Parte VII ni la paridad gráfica de las 14 fuentes.
