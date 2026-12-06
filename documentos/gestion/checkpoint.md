@@ -1482,3 +1482,11 @@
 - Checkpoint previo contenía registros históricos de inicio/implementación, pero no identificaba el HEAD actual; este registro consolida el punto de continuación.
 - Pruebas del commit `8c6b8ae96066e85ecce25cadf99165b10ba31336`: HTML5, QA visual responsive y Pages en ejecución al actualizar este checkpoint; no declarar resultados hasta su cierre. Beta visual de las migraciones anteriores sigue pendiente.
 - Siguiente prioridad: completar triage de los párrafos restantes de Parte VI (incluyendo restricciones de vehículos, procedimiento de apertura y conexiones), luego Parte VII y PDF consolidado; migrar solo brechas confirmadas y no duplicar contenido ya cubierto.
+
+
+## MAN-CP-PARTE-VI-TRIAGE-CLOSE-2026-12-06
+- HEAD antes de registro: `d2804685c079f507940ba33dcd0ef05faf86c23a`; `main` protegida en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9` (sin cambios).
+- Parte VI: triage textual de contenido restante cerrado. Cobertura confirmada de IGN independiente, señales de apertura, pruebas, antenas y micrófono; no se duplican apartados existentes.
+- No se migraron procedimientos de forzar pestillos/desconectar sensores ni pruebas invasivas con lámpara incandescente; M7 mantiene procedimientos OEM y no invasivos.
+- La brecha CDI AC/pulsante se integró en M7 mediante commit `8c6b8ae96066e85ecce25cadf99165b10ba31336`; checkpoint de estado anterior `d2804685c079f507940ba33dcd0ef05faf86c23a`.
+- Pendiente: gráficos y Beta de Parte VI; seguir con triage Parte VII y PDF consolidado.

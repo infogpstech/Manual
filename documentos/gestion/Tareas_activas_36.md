@@ -493,7 +493,8 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Separar expresamente instalación de ubicación GPS y función de bloqueo.
 - [x] Evitar instrucciones universales de conexión directa a batería.
 - [ ] Confirmar HTML5/Pages y revisión Beta responsive.
-- [ ] Continuar el cotejo de los bloques restantes de Parte VI y las demás fuentes.
+- [x] Completar el triage textual restante de Parte VI: cobertura equivalente confirmada en M4/M7/M8/M2 para ignición independiente, apertura, pruebas, antenas y micrófono; no duplicar.
+- [ ] Continuar el triage de Parte VII y del PDF consolidado.
 - **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-VI-001.md`.
 
 

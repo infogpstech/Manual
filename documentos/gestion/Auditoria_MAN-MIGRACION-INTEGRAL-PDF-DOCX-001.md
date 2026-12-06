@@ -232,3 +232,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Fuente: Parte VI, párrafos 3–5. M7 advierte ahora que algunas señales CDI–bobina pueden ser AC pulsantes y variar con RPM; exige validar compatibilidad de interfaz para el modelo exacto.
 - Backup M7 blob: `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`; auditoría y plan específicos creados.
 - Diff y Code Review focalizado PASS; Beta visual pendiente. No se añadieron puntos de corte ni pines universales.
+
+
+## Cierre de triage textual Parte VI — 2026-12-06
+- Cobertura equivalente confirmada en M7 para IGN independiente, apertura negativa/positiva/resistiva y verificación de doble estado; en M2/M8 para periféricos y antena.
+- Los procedimientos de manipular sensores/pestillos y usar lámparas incandescentes o pruebas invasivas no se migraron: M7 conserva procedimientos OEM/no invasivos más seguros.
+- Se migró la advertencia CDI AC/pulsante a M7 (tarea `MAN-PARTE-VI-MOTO-CDI-AC-001`).
+- Triage textual restante de Parte VI cerrado sin más omisiones seguras confirmadas. Recursos gráficos y Beta visual aún pendientes; migración integral de fuentes sigue abierta.

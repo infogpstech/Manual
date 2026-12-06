@@ -23,3 +23,19 @@ La fuente menciona conectar directamente a batería como ejemplo para vehículos
 - La sección se inserta antes del apartado de identificación de cables especiales y circuitos sensibles.
 - No se agregan pinouts, puntos de conexión ni instrucciones específicas de modelos.
 - Pendiente: HTML5, Pages y revisión Beta responsive.
+
+
+## Cierre de triage restante — 2026-12-06
+
+Se revisaron los grupos restantes de Parte VI contra los módulos vigentes:
+
+| Contenido fuente | Cobertura / decisión |
+|---|---|
+| Señal IGN independiente del circuito interrumpido (párrs. 148–160) | M7 ya exige que la entrada IGN del GPS sea independiente del tramo interrumpido y no se tome del lado que queda abierto. Cubierto. |
+| Señales de apertura, polaridad negativa/positiva/resistiva y comportamiento en estados apagado/encendido (párrs. 174–231) | M7 §7.2.2 contempla polaridades y sistemas resistivos/multiplexados, verificación de doble estado, salida UNLOCK documentada y riesgos de unir líneas. Cubierto. |
+| Sensor de puerta/pestillo para simular cierre (párrs. 120, 182–184) | No migrar el método de desmontar/desconectar sensores o forzar el pestillo con herramientas. M7 contiene una advertencia expresa de no desconectar sensores ni forzar el mecanismo; usar modo de servicio OEM o detenerse. |
+| Prueba de señales con métodos invasivos o lámpara de prueba incandescente (párrs. 141, 196–198 y 244–262) | No trasladar como procedimiento genérico. M7 exige medición no invasiva, instrumentos adecuados y procedimientos OEM; evitar carga de prueba sobre circuitos electrónicos. |
+| Antena externa y periféricos de audio (párrs. 237–286) | Cobertura correspondiente en M8/M2 y referencias de instalación/compatibilidad. No duplicar. |
+| CDI–bobina de alta AC/pulsante (párrs. 3–5) | Migrado a M7 mediante `MAN-PARTE-VI-MOTO-CDI-AC-001`; se añadió advertencia de frecuencia variable con RPM y compatibilidad de interfaz. |
+
+**Resultado:** no se identifican otras omisiones seguras y confirmadas en los grupos restantes revisados. El triage textual de Parte VI queda completado; la inspección de recursos gráficos y Beta visual continúa pendiente. No equivale a cierre global de las 14 fuentes.
