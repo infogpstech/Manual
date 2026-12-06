@@ -473,3 +473,14 @@
 - Pendiente: incorporar imágenes originales de BCM y bloqueo de arranque; la migración textual no cierra la tarea.
 
 - Ajuste fino final de recorte RY02: commit a2cd12dbb0779a6e2259970d4d791fcf08766284. Se corrigió el desplazamiento porcentual CSS; la vista previa estática basada en la imagen original muestra la tabla sin el margen negro. No equivale a validación en navegador real.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — migración textual motocicletas (2026-12-06)
+
+- M7 commit 5d6251761d10c71cf7b7d1038e47cd1e28309932: se amplió Kill Switch (identificación de entrada/salida, recorrido hacia CDI/ECU, calibre y ruta del conductor), señal de ahogador/CDI, relé de interfaz y condiciones de comprobación segura.
+- Auditoría actualizada ccdfad94f788f59ae55648cf3859f47d14ad1296.
+- Plan actualizado 2d8301930f51ca6a10c0caa5af2cfa0f9eda7284.
+- Tareas actualizadas bbb83b46dfb59950f745d5007ff7a3dd32dbc785.
+- Beta actualizada f8392eea998e7048a6e01090adcfbbb3a2decd83.
+- Changelog actualizado bffa6aa8e78e258479e8d49e039aefc99e33c1c3.
+- Pendiente migración de figuras originales de mando, cableado, CDI/ahogador y recorrido del arnés; la imagen de relé de interfaz existente es complementaria.
