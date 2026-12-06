@@ -1065,3 +1065,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar Pages build/deploy posterior a los commits M12/WDP/M4.
 - [ ] Revisar legibilidad y responsive de las figuras nuevas en Beta móvil y escritorio.
 - [ ] Continuar paridad semántica de las fuentes restantes antes de auditoría visual global.
+
+
+### MAN-PARIDAD-PARTE-VI-001 — viabilidad del bloqueo remoto en M4
+- [ ] Confirmar que la sección distingue ubicación GPS y bloqueo remoto.
+- [ ] Revisar que vehículos eléctricos/alta tensión no reciben instrucciones de intervención.
+- [ ] Verificar que los criterios se leen correctamente en 360/390/768/1366 px.
+- [ ] Confirmar navegación, encabezados y ausencia de desbordamiento.

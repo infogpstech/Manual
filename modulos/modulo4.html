@@ -126,6 +126,17 @@
        <li>Seleccione un relé cuya bobina corresponda al voltaje real del vehículo (12 V o 24 V). Un relé con tensión nominal incorrecta puede funcionar de forma inestable o dañarse.</li>
       </ul>
       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>Precaución con la batería y los sistemas de seguridad</strong><p>El manual recomienda no desconectar la batería del vehículo durante la instalación. En algunos modelos, la desconexión y posterior reconexión puede ocasionar pérdida de configuraciones o encender testigos del tablero. Mantenga el sistema eléctrico en las condiciones requeridas para identificar las líneas y realizar las comprobaciones previstas; si una intervención exige un procedimiento distinto, deténgase y consulte al responsable técnico antes de continuar. Nunca realice pruebas ni cortes en circuitos de bolsas de aire, sensores de seguridad u otros sistemas críticos; si no puede identificar un conductor con certeza, detenga el trabajo.</p></div></div>
+      <section class="text-block" id="m4-viabilidad-bloqueo-remoto">
+       <h2>Evaluación de viabilidad del bloqueo remoto</h2>
+       <p>No todos los vehículos admiten una función de apagado o bloqueo remoto. Antes de considerar esta intervención, evalúe la arquitectura eléctrica y electrónica, el sistema de encendido, la alimentación disponible, el método previsto y la documentación técnica específica del modelo. Una conexión no comprobada puede provocar fallas, códigos de error o pérdida de comunicación entre módulos.</p>
+       <p><strong>Si no existe un método de inmovilización documentado y comprobado, no improvise ni intervenga el circuito.</strong> Detenga la función de bloqueo cuando pueda afectar sistemas críticos o cuando una conexión incorrecta pueda exigir diagnóstico, programación o reparación especializada.</p>
+       <ul>
+        <li><strong>Vehículos completamente eléctricos:</strong> no implemente bloqueo remoto en sistemas de accesorios que superen 36 V. Nunca intervenga circuitos de alta tensión ni sistemas relacionados con la propulsión eléctrica. Si existe un circuito auxiliar compatible de 12 a 36 V y la instalación puede realizarse sin afectar sistemas críticos, evalúe únicamente el servicio de ubicación, sin bloqueo.</li>
+        <li><strong>Vehículos de arquitectura electrónica avanzada o alta integración:</strong> si no existe un procedimiento de bloqueo validado para el modelo, limite el servicio a ubicación GPS. Utilice únicamente una alimentación autorizada, compatible y protegida; no intervenga líneas de encendido, autorización de arranque o inmovilización.</li>
+        <li><strong>Vehículos sin diagramas o antecedentes técnicos fiables:</strong> no realice cortes ni derivaciones para inmovilización. Escale la evaluación al responsable técnico o al fabricante cuando sea necesario.</li>
+       </ul>
+       <p><strong>Importante:</strong> la viabilidad de instalar el GPS y la viabilidad de activar el bloqueo remoto son decisiones independientes. Un vehículo puede admitir el servicio de ubicación y no ser apto para la función de bloqueo.</p>
+      </section>
       <h2>Identificación de cables especiales y circuitos sensibles</h2>
       <p>Antes de cortar, pelar o probar un conductor, identifique el tipo de cable y su función. No todos los conductores de un arnés son líneas eléctricas convencionales.</p>
       <ul>

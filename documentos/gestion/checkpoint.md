@@ -1116,3 +1116,11 @@
 - M12: integración Dashcam JC371 publicada en commit `f7fa1cb5a54ecd20d55f3939135b650e6b9212cc`; se preservó la sección de consideraciones finales y las imágenes técnicas ya cotejadas.
 - El run de Pages `47698791505` SUCCESS es anterior a los commits M12/WDP/M4 más recientes; run posterior `47698959112` quedó WAITING. No se declara todavía validación de despliegue final.
 - La extracción de medios no estándar y las integraciones M4/M7/M12 quedan cerradas a nivel de migración técnica; sigue pendiente el cotejo semántico de texto de las 14 fuentes y las pruebas visuales Beta. No iniciar aún la auditoría visual global.
+
+
+## MAN-CP-PARIDAD-PARTE-VI-001 — criterios de viabilidad de bloqueo migrados a M4 (2026-12-06)
+- Omisión confirmada en Parte VI: no estaba explícita la separación entre viabilidad de instalación GPS y viabilidad del bloqueo remoto.
+- M4 incorpora criterios de no improvisar, no intervenir alta tensión/propulsión, limitar a ubicación en vehículos sin método validado y evaluar únicamente alimentación auxiliar compatible de 12–36 V sin afectar sistemas críticos.
+- Se ajustó editorialmente la referencia fuente a conexión directa a batería para evitar convertirla en regla universal; se exige alimentación autorizada, compatible y protegida.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VI-001.md`.
+- Pendiente: pruebas HTML5/Pages y Beta; continúa la paridad de las otras fuentes.

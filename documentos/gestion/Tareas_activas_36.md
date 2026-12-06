@@ -485,3 +485,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Confirmar Pages build/deploy de los commits más recientes.
 - [ ] Continuar triage de texto y cobertura de las fuentes Word/PDF restantes; los conteos automáticos de POSIBLE_OMISION son candidatos, no omisiones confirmadas.
 - [ ] Tras completar la migración de las 14 fuentes, iniciar modo auditor/editor visual global.
+
+
+## MAN-PARIDAD-PARTE-VI-001 — criterios de viabilidad del bloqueo
+- [x] Confirmar omisión del criterio en M4/M7/M9.
+- [x] Migrar los criterios de evaluación y exclusión de bloqueo desde Parte VI a M4.
+- [x] Separar expresamente instalación de ubicación GPS y función de bloqueo.
+- [x] Evitar instrucciones universales de conexión directa a batería.
+- [ ] Confirmar HTML5/Pages y revisión Beta responsive.
+- [ ] Continuar el cotejo de los bloques restantes de Parte VI y las demás fuentes.
+- **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-VI-001.md`.

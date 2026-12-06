@@ -1441,3 +1441,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M7 recibe tres imágenes WDP seleccionadas por contexto; se documentan las exclusiones por duplicidad, equivalencia o datos manuscritos.
 - M4 recibe contenido y figuras de calibres/empalmes de Parte III; M12 recibe el módulo de Dashcam JC371.
 - La validación final de Pages y Beta queda pendiente de los commits más recientes; la paridad textual de las 14 fuentes continúa abierta.
+
+
+## 2026-12-06 — migrar criterios de viabilidad del bloqueo remoto a M4
+- Se añade una sección que distingue la instalación de ubicación GPS de la función de bloqueo, con criterios de exclusión para vehículos eléctricos, arquitecturas avanzadas y modelos sin método validado.
+- Se evita recomendar conexiones directas a batería como regla general.
