@@ -36,3 +36,8 @@ La extracción selectiva y los renders de página completa completaron en run `4
 ## Incidencia de ejecución del integrador — run 47681791751 (2026-12-06)
 - La extracción y los integradores previos finalizaron; el nuevo script recuperó el recorte QR, pero falló en el mensaje de log por una referencia residual a la variable pix (NameError). No se publicó el commit M4/M7 del script ni el artefacto histórico.
 - Corrección aplicada: el log usa qr.width/qr.height. El siguiente run repetirá el integrador de forma idempotente y publicará los 37 medios históricos.
+
+## Corrección de recuperación del QR Yamaha WR155 — 2026-12-06
+- La primera ejecución tomó el rectángulo de la fotografía y no el QR; se detectó al inspeccionar el asset generado.
+- Se corrigió el recorte desde la región del código visible en el render completo de PDF p.72 a 3x, con margen blanco.
+- Nuevo SHA-256 del QR recuperado: 04bddb72e6c61806dd1e1aa7257e63a15b98662a2bc1cf116d8ab3cc7e079d84; destino decodificado: https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6.

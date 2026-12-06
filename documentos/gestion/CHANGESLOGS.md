@@ -1126,3 +1126,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+## 2026-12-06 — corrección del QR Yamaha WR155
+- Se corrigió el recorte del QR de p.72; la primera ejecución había seleccionado la fotografía por un rectángulo de XObject incorrecto.
+- El asset actual se obtiene del render completo de la página PDF y se conserva escaneable. SHA-256: 04bddb72e6c61806dd1e1aa7257e63a15b98662a2bc1cf116d8ab3cc7e079d84.
