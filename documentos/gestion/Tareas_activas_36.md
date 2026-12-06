@@ -434,3 +434,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Confirmar que el run 47697038182 no publicó los tres medios pese a completar el paso.
 - [x] Añadir git add forzado y diagnóstico de archivos/referencias/diff staged.
 - [ ] Repetir workflow y comprobar commit real con M7 y los tres PNG.
+
+
+## MAN-DOCX-WDP-M7-006 — integración publicada
+- [x] Integrar relé de carcasa sellada de Parte II.
+- [x] Integrar probador de línea con brillo alto de Parte III.
+- [x] Integrar pareja de relés ProLink de Parte III.
+- [x] Verificar los tres archivos en el árbol remoto y sus referencias en M7.
+- [x] Confirmar workflow de extracción 47697403455 SUCCESS y commit 132b794.
+- [ ] Confirmar Pages build y revisión Beta responsive.
+- [ ] Mantener señalada para revisión técnica editorial la relación entre brillo del probador y estimación de voltaje.

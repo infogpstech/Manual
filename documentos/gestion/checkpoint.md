@@ -1052,3 +1052,12 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-DOCX-WDP-M7-006 — integración verificada en remoto (2026-12-06)
+- Run de extracción `47697403455`: SUCCESS.
+- El integrador `scripts/integrar_medios_wdp_m7.py` generó y validó los tres PNG desde los WDP originales, registró los hashes fuente y realizó push fast-forward.
+- Commit de integración: `132b79470bdb1d3b5b3c5785f6e8a31a8eee472a`.
+- Verificación remota del HEAD: existen `m7_rele_carcasa_sellada.png`, `m7_probador_linea_brillo_alto.png`, `m7_reles_prolink_12v_24v.png`; los tres nombres también aparecen referenciados en `modulos/modulo7.html`.
+- Auditoría contextual: `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.
+- Pendiente: Pages build `47697588816` y pruebas visuales responsive; revisar editorialmente la afirmación fuente sobre brillo del probador antes de la fase final.

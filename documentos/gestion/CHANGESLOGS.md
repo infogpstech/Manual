@@ -1380,3 +1380,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se incorporan tres recursos originales de Parte II/III: relé de carcasa sellada, probador de línea con brillo alto y pareja de relés ProLink.
 - Se conservan exclusiones justificadas de logotipos, formularios diligenciados, duplicados y figuras equivalentes de M3.
 - Auditoría contextual y hashes: `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.
+
+
+## 2026-12-06 — integración WDP de relés y prueba eléctrica
+- M7 recibe tres figuras exclusivas recuperadas de los DOCX: relé de carcasa sellada, probador de línea con brillo alto y dos relés ProLink con marcados.
+- Integración reproducible con validación SHA-256 de los WDP fuente; commit `132b79470bdb1d3b5b3c5785f6e8a31a8eee472a`.
+- Workflow `47697403455` SUCCESS; referencias y assets confirmados en el HEAD remoto.

@@ -1028,3 +1028,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-WDP-M7-005 — staging y publicación
 - [ ] Confirmar staging de M7 y los tres PNG en el commit del integrador.
 - [ ] Confirmar referencias y tamaños remotos después del push.
+
+
+### MAN-DOCX-WDP-M7-006 — validación de publicación
+- [x] Confirmar tres PNG publicados en assets/images.
+- [x] Confirmar las tres referencias en modulo7.html.
+- [x] Confirmar workflow de extracción SUCCESS.
+- [ ] Confirmar Pages build 47697588816.
+- [ ] Revisar legibilidad de marcados de relé y comportamiento responsive.
