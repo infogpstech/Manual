@@ -186,3 +186,14 @@ Todos los cambios deben documentarse de forma obligatoria:
 - **Prohibición absoluta:** Está estrictamente prohibido modificar, borrar o agregar contenido dentro de las instrucciones establecidas en este documento.
 
 El incumplimiento de cualquier etapa invalida automáticamente el proceso completo.
+
+
+## Conservación del contenido fuente y presentación del manual
+
+- Los documentos originales Word y PDF del proyecto son la fuente de verdad para la migración de contenido, procedimientos, ejemplos y recursos gráficos. Antes de modificar o completar un módulo, cotejar el contenido correspondiente con esos documentos y conservar su sentido, alcance, pasos e imágenes.
+- Está prohibido eliminar, omitir, resumir hasta perder pasos, sustituir o descartar contenido o imágenes que estén presentes en los documentos originales, salvo cuando se compruebe que el elemento está duplicado u obsoleto. La duplicación u obsolescencia debe justificarse y registrarse en la auditoría y en la tarea correspondiente antes de retirarlo.
+- La falta de validación externa, una duda técnica, una preferencia editorial o una decisión unilateral no justifican eliminar instrucciones ni imágenes. Si existe una ambigüedad o discrepancia, conservar el contenido y registrar la consulta pendiente; no resolverla por suposición.
+- Las advertencias y aclaraciones técnicas pueden añadirse como complemento, sin contradecir, reemplazar ni borrar el procedimiento original.
+- La trazabilidad de la migración (nombre de archivos Word/PDF, secciones, párrafos, figuras, identificadores y decisiones editoriales) pertenece exclusivamente a los registros internos de desarrollo: tareas, auditorías, planes y checkpoints.
+- El manual publicado no debe mencionar que su contenido o sus imágenes proceden de archivos Word o PDF, ni incluir nombres de esos archivos, números de párrafo, identificadores internos de imágenes o notas editoriales de cotejo. Debe presentar directamente el procedimiento, ejemplo o figura como parte natural del contenido didáctico.
+- Si una imagen fuente se visualiza incorrectamente, por ejemplo en negro, ilegible o deformada, verificar el archivo original y corregir su incorporación o visualización sin reemplazarla por una recreación ni eliminarla. Mantener el recurso original y su contexto.
