@@ -945,3 +945,9 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-DOCX-NONSTANDARD-OOXML-002 — corrección de extracción (2026-12-06)
+- La auditoría OOXML del run `47687812487` encontró 11 relaciones de medios WDP/WMF/EMF, todas referenciadas. Sin embargo, el ZIP de inspección solo contiene 10 archivos: falta `Manual Borrador_parte_II__hdphoto2.wdp` (rId16).
+- Se corrige el workflow para extraer directamente todos los medios no estándar desde cada ZIP DOCX, con índice de relaciones y hash; se elimina el conteo fijo de 10 y la dependencia del inventario derivado.
+- Próximo: ejecutar extracción, inspeccionar el recurso faltante y resolver individualmente los 11 recursos antes de cerrar el lote.

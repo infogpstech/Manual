@@ -968,3 +968,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-DOCX-NONSTANDARD-MEDIA-001 — relaciones OOXML
 - [ ] Run actualizado termina SUCCESS y publica `docx-nonstandard-reference-audit`.
 - [ ] Revisar estado REFERENCED/ORPHAN_NO_RELATION de `Manual Borrador_parte II.docx` hdphoto1.wdp.
+
+
+### Migración de medios DOCX no estándar
+- [ ] Verificar que el artefacto incluya los 11 medios que reporta la auditoría OOXML, sin omisiones.
+- [ ] Confirmar conversión visual de WDP/WMF/EMF y correspondencia con el contexto original.
+- [ ] Comprobar que cada recurso útil esté representado en el módulo correcto o tenga una exclusión documentada.

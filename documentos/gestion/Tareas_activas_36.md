@@ -354,3 +354,11 @@ Base protegida: `main` (NO MODIFICAR).
 ## MAN-HISTORICAL-PDF-MEDIA-001 — comparación cruzada pendiente
 - Workflow añadirá artefactos: docx-media-verified (221), docx-media-nonstandard (10: 8 WDP y 2 WMF/EMF) y manual-assets-current (imágenes referenciadas por M1–M12).
 - Comparar los 37 medios PDF históricos contra Word y assets actuales; clasificar cada uno como duplicado, único para integrar o no vigente.
+
+
+## MAN-DOCX-NONSTANDARD-OOXML-002 — extracción completa pendiente
+- [x] Ejecutar auditoría OOXML de relaciones: 11 medios no estándar relacionados, todos REFERENCED.
+- [x] Convertir/renderizar 10 archivos publicados para inspección visual.
+- [ ] Corregir selección: el artefacto contiene 10 de 11; falta Parte II `hdphoto2.wdp` (rId16).
+- [ ] Inspeccionar el recurso faltante y cotejar los 11 contra M1–M12.
+- [ ] Documentar equivalencias, exclusiones justificadas y cualquier omisión que deba integrarse.

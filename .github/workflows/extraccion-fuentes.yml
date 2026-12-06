@@ -508,27 +508,44 @@ jobs:
       - name: Prepare nonstandard DOCX media for inspection
         run: |
           python - <<'PY'
-          import csv
+          import csv, hashlib, posixpath
           from pathlib import Path
-          from shutil import copy2
-          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          from zipfile import ZipFile
+          from xml.etree import ElementTree as ET
           output = Path("extraccion/seleccionada/docx-media-nonstandard")
           output.mkdir(parents=True, exist_ok=True)
-          states = {"EXTRAIDA_FORMATO_NO_VALIDADO", "EXTRAIDA_VECTORIAL_REQUIERE_CONVERSION"}
+          ns_rel = "{http://schemas.openxmlformats.org/package/2006/relationships}"
+          exts = {".wdp", ".wmf", ".emf"}
           selected = []
-          with inventory.open(encoding="utf-8", newline="") as f:
-              for row in csv.DictReader(f, delimiter=chr(9)):
-                  if row["tipo"] != "DOCX_MEDIA" or row["estado"] not in states:
-                      continue
-                  source = Path(row["medio"])
-                  if not source.is_file():
-                      raise SystemExit(f"Missing nonstandard DOCX media: {source}")
-                  prefix = Path(row["documento"]).stem.replace(" ", "_")
-                  target_name = prefix + "__" + source.name
-                  copy2(source, output / target_name)
-                  selected.append({**row, "archivo_publicado": target_name})
-          if len(selected) != 10:
-              raise SystemExit(f"Expected 10 nonstandard DOCX media, got {len(selected)}")
+          for docx in sorted(Path("documentos/fuentes").glob("*.docx")):
+              with ZipFile(docx) as archive:
+                  members = set(archive.namelist())
+                  media = sorted(n for n in members if n.startswith("word/media/") and Path(n).suffix.lower() in exts)
+                  for member in media:
+                      data = archive.read(member)
+                      target_name = docx.stem.replace(" ", "_") + "__" + Path(member).name
+                      target = output / target_name
+                      target.write_bytes(data)
+                      # Resolve OOXML relationship targets from every relationship part.
+                      refs = []
+                      for rel_path in (n for n in members if n.endswith(".rels")):
+                          source_part = rel_path.replace("/_rels/", "/")[:-5]
+                          try:
+                              root = ET.fromstring(archive.read(rel_path))
+                          except ET.ParseError:
+                              continue
+                          for rel in root.findall(f"{ns_rel}Relationship"):
+                              resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source_part), rel.attrib.get("Target", "")))
+                              if resolved == member:
+                                  refs.append(rel.attrib.get("Id", ""))
+                      selected.append({
+                          "documento": docx.name, "medio": member, "formato": Path(member).suffix.lower(),
+                          "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                          "relaciones": ",".join(refs), "estado": "REFERENCED" if refs else "ORPHAN_NO_RELATION",
+                          "archivo_publicado": target_name
+                      })
+          if not selected:
+              raise SystemExit("No nonstandard DOCX media found")
           names = [row["archivo_publicado"] for row in selected]
           if len(set(names)) != len(selected):
               raise SystemExit("Nonstandard DOCX media filename collision detected")
@@ -536,7 +553,9 @@ jobs:
               writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
               writer.writeheader()
               writer.writerows(selected)
-          print(f"Nonstandard DOCX media: {len(selected)}")
+          print(f"Nonstandard DOCX media extracted directly from OOXML packages: {len(selected)}")
+          for row in selected:
+              print(row)
           PY
       - name: Publish nonstandard DOCX media
         uses: actions/upload-artifact@v4
