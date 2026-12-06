@@ -323,3 +323,10 @@ El PDF consolidado contiene precauciones y pinout del GV50LAU (bloques 54–56),
 ## Progreso del triage textual Parte VII — lote 1
 
 Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se confirmó cobertura o migración previa para 59; el bloque 9, que exige ocultar el micrófono a simple vista, queda retenido para revisión de privacidad/aviso. Quedan 171 candidatos para triage humano. La auditoría específica se actualizó en `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
+
+
+## Triage textual Parte VII — avance acumulado
+
+- Lotes 1 y 2: 120/231 candidatos revisados.
+- 119 cubiertos o migrados; 1 retenido por privacidad/aviso (instrucción de ocultamiento del micrófono).
+- Quedan 111 candidatos; siguiente lote 121–180.

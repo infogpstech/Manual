@@ -102,3 +102,16 @@ Cada cambio productivo cuenta con respaldo exacto, auditoría, plan, registro de
 - Resultado del lote: **59 candidatos cubiertos o migrados; 1 retenido por privacidad**. No se detectó otra omisión segura nueva en este lote.
 
 **Alcance:** el lote no cierra los 171 candidatos restantes de Parte VII.
+
+
+## Triage textual Parte VII — lote prioritario 2 (candidatos 61–120)
+
+- Alcance: candidatos 61–120 de 231, ordenados por menor puntuación automática.
+- Resultado: los 60 bloques tienen cobertura equivalente en M1–M9 o corresponden a encabezados/acciones ya integradas; no se confirma una nueva omisión segura.
+- Cableado: los calibres 16 AWG para el tramo de relé y 22 AWG para extensiones de señal, además de la conservación del código de colores, están cubiertos en M4.
+- Alimentación y batería: no desconectar batería como paso general, verificar puntos de alimentación y esperar reposo del vehículo están cubiertos en M4/M8.
+- Señales y periféricos: antena, parlante, botón de pánico, señales de ignición/bloqueo y funciones de inmovilización están cubiertos en M2/M7.
+- Arranque y diagnóstico: indicadores condicionados por modelo, pruebas posteriores, consumo parasitario, activación de relé y fallas de arranque están cubiertos en M4/M8.
+- El bloque de ocultamiento del micrófono del lote 1 sigue retenido por privacidad/aviso.
+- Resultado acumulado: **120/231 revisados; 119 cubiertos o migrados y 1 retenido por privacidad**. Quedan 111 candidatos para triage.
+

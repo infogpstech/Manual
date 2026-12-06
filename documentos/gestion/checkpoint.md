@@ -1750,3 +1750,10 @@
 - Bloque 564 ya migrado a M8 §8.1.2 en commit `6d99740d90377e58338dde17261284bbb8ca301b`.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
 - Siguiente: candidatos 61–120; continuar sin duplicar contenido ni generalizar secuencias/modelos.
+
+
+## MAN-CP-MAN-PARTE-VII-TRIAGE-BATCH-001 — lote 2 (2026-12-06)
+- Candidatos 61–120 revisados; 60/60 tienen cobertura equivalente o son encabezados/acciones ya integradas.
+- Acumulado: 120/231; 119 cubiertos/migrados y 1 retenido por privacidad (micrófono oculto); 111 pendientes.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
+- Próximo: candidatos 121–180.

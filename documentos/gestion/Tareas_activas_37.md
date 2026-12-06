@@ -216,3 +216,11 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
 - **Siguiente:** revisar candidatos 61–120; no duplicar contenido ya cubierto.
 - **Estado:** lote 1 completado; 171 candidatos pendientes de triage.
+
+
+### MAN-PARTE-VII-TRIAGE-BATCH-001 — lote 2
+- [x] Revisar candidatos 61–120.
+- [x] Confirmar cobertura en M2/M4/M7/M8/M9 para calibres 16/22 AWG, antena, periféricos, bloqueo, alimentación, batería y diagnóstico.
+- [x] No duplicar secuencias LED, pinouts ni valores específicos de modelo.
+- **Acumulado:** 120/231 revisados; 119 cubiertos/migrados y 1 retenido por privacidad; 111 pendientes.
+- **Siguiente:** candidatos 121–180.

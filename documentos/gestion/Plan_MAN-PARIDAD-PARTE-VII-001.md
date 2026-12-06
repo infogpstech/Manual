@@ -25,3 +25,11 @@ Cerrar de forma controlada los 231 candidatos automáticos `POSIBLE_OMISION` de 
 Revisar candidatos 61–120, manteniendo prioridad a brechas técnicas no cubiertas y dejando fuera instrucciones de intervención que requieran validación OEM o autorización de privacidad.
 
 **Estado:** en ejecución.
+
+
+## Lote 2 completado
+
+- Candidatos 61–120: 60 revisados; todos cubiertos por M1–M9 o corresponden a encabezados/acciones ya integradas.
+- Acumulado: 120/231 revisados; 119 cubiertos/migrados y 1 retenido por privacidad.
+- Pendientes: 111.
+- Próximo: candidatos 121–180.
