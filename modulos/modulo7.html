@@ -338,6 +338,10 @@
         Proporciona un pulso de 12V únicamente mientras se mantiene la llave en la posición de arranque para accionar el motor.
        </li>
       </ul>
+      <figure class="img-container m7-source-figure">
+       <img src="../assets/images/m7_interruptor_ignicion_conectores.png" alt="Vista del conjunto del interruptor de encendido y sus conectores en un vehículo." loading="lazy" decoding="async">
+       <figcaption>Referencia visual de acceso al conjunto del interruptor de encendido. La fotografía no identifica por sí sola las señales 12V+, ACC, IGN ni START; confirme cada conductor con el diagrama y un método de medición no invasivo autorizado para el vehículo.</figcaption>
+      </figure>
       <p>
        <strong>
         Verificación de la señal de ignición:
@@ -593,6 +597,11 @@
          <p>Cuando el CDI no dispone de una señal de ignición identificable, el procedimiento descrito contempla localizar la señal de apagado y comprobar su función con el método específico del fabricante. Algunas configuraciones utilizan una señal negativa para detener el motor. Esta comprobación puede apagar la motocicleta; por ello, no debe realizarse en circulación ni mediante pruebas exploratorias sobre terminales desconocidos. Solo se permite en un entorno de taller controlado, con la motocicleta inmovilizada y el procedimiento de diagnóstico aprobado para ese modelo.</p>
        <figure class="img-container m7-source-figure"><img src="../assets/images/m7_moto_cdi_senal_apagado.jpg" alt="Ejemplo de identificación de la señal de apagado en el CDI, con el conductor del caso señalado." loading="lazy" decoding="async"><figcaption>Ejemplo de señal al ahogador (Shock) en Italika DM150; el cable y el conector corresponden únicamente al caso representado.</figcaption></figure>
          <p>No conecte directamente la salida de apagado del GPS a esta señal: una activación accidental o una interferencia podría detener el motor durante la marcha. Utilice un relé de interfaz cuando el diseño lo requiera, de forma que la salida GPS controle la interfaz y esta genere la señal compatible. La configuración del relé debe corresponder al diagrama exacto del CDI y del dispositivo GPS.</p>
+       <figure class="img-container m7-source-figure">
+        <img src="../assets/images/m7_moto_rele_sin_corte.png" alt="Diagrama de relé para la señal de ignición y apagado del GPS; la configuración ilustrada indica que no es necesario cortar el cable señalado." loading="lazy" decoding="async">
+        <figcaption>Ejemplo de conexión de relé para la configuración ilustrada. El diagrama indica que no es necesario cortar el cable señalado; confirme las conexiones con el esquema de la motocicleta atendida.</figcaption>
+       </figure>
+
        <figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_interfaz_senal_positiva.png" alt="Diagrama original de relé de interfaz utilizado como referencia de señal de apagado." loading="lazy" decoding="async"><figcaption>Diagrama de relé de interfaz asociado al método de apagado descrito; confirme la lógica del circuito.</figcaption></figure>
          <figure class="img-container m7-source-figure">
           <img src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de relé de interfaz para generar una señal negativa de apagado en una motocicleta." loading="lazy" decoding="async"/>

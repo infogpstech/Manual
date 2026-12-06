@@ -1789,3 +1789,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+## MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — integración completada (2026-12-06)
+- M7 integra la fotografía histórica II p.25 img001 como m7_interruptor_ignicion_conectores.png; SHA-256 verificado por el integrador.
+- Pie contextual limita la imagen a referencia visual del conector y exige confirmar 12V+/ACC/IGN/START mediante diagrama y método no invasivo.
+
+## MAN-PDF-MEDIA-M4-M7-003 — integración completada (2026-12-06)
+- M7 integra el diagrama original PDF p.73 img003 como m7_moto_rele_sin_corte.png; SHA-256 verificado por el integrador.
+- Se conserva la leyenda «No es necesario cortar ningún cable» y se limita al circuito representado.

@@ -918,3 +918,8 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+## MAN-CP-PDF-MEDIA-M7-UNIQUE-002 — integración (2026-12-06)
+- M7 integra dos recursos fuente antes no referenciados: histórico II p.25 img001 (foto del conector del interruptor) y PDF consolidado p.73 img003 (diagrama de relé con leyenda «No es necesario cortar ningún cable»).
+- Assets: m7_interruptor_ignicion_conectores.png (577,445 bytes, SHA-256 8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39); m7_moto_rele_sin_corte.png (69,768 bytes, SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681).
+- El integrador valida tamaño/hash y evita duplicar las figuras. Beta visual pendiente.

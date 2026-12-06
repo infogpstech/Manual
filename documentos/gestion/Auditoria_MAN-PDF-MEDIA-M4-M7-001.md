@@ -119,3 +119,8 @@ Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `476
 
 ## Corrección final del flujo Git
 - Se retiraron ambas llamadas a `git pull --rebase` de los pasos automáticos de integración; los artefactos temporales de extracción no deben intervenir en la actualización de la rama.
+
+## Integración reproducible de diagrama PDF p.73 img003 — 2026-12-06
+- Se incorporó el recurso original p.73 img003 (69,768 bytes; SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681) como m7_moto_rele_sin_corte.png.
+- Se conserva la leyenda fuente «No es necesario cortar ningún cable» y se limita la figura a la configuración ilustrada.
+- No reemplaza ni altera los diagramas de relé existentes.

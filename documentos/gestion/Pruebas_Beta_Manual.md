@@ -945,3 +945,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-PDF-MEDIA-M4-M7-004 — validación de push
 - [x] Identificar y retirar las dos llamadas a `git pull --rebase` que impedían publicar commits de integración.
 - [ ] Repetir extracción/integración y confirmar push remoto fast-forward.
+
+### MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — integración
+- [x] Integrador copia el PNG histórico II p.25 con tamaño/SHA validados.
+- [x] Figura incluida en M7 junto al bloque 12V+/ACC/IGN/START.
+- [x] Pie evita inferir señales por la imagen y exige diagrama/método no invasivo.
+- [ ] Revisar presentación móvil/escritorio y lectura del pie.
+
+### MAN-PDF-MEDIA-M4-M7-003 — integración
+- [x] Integrador copia el PNG PDF p.73 con tamaño/SHA validados.
+- [x] Figura incluida en el bloque de señal Shock y conserva la leyenda «No es necesario cortar ningún cable».
+- [ ] Revisar legibilidad del diagrama en móvil/escritorio.
