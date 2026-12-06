@@ -34,3 +34,8 @@ Si está vigente, crear una subsección propia en M2 con pinout y advertencia co
 - No se modifica ningún módulo en esta etapa.
 
 **Estado:** omisión fuente detectada; migración bloqueada únicamente por validación de vigencia y versión del modelo.
+
+
+## Fuente adicional de Parte I
+
+La auditoría de Parte I confirma una tabla de seis conductores bajo el rótulo «GV50Lau» (bloque 147), además de los bloques 54–56 del PDF consolidado bajo «GV50LAU». La coincidencia de colores con GV58LAU no demuestra que sean el mismo modelo. Se mantiene la validación pendiente hasta obtener inventario y ficha técnica del equipo exacto.

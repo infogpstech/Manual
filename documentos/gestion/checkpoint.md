@@ -1779,3 +1779,11 @@
 - 2 validaciones abiertas: GV50Lau/GV50LAU vs GV58LAU y explicación del diodo LED interno de probadores digitales.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-I-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-I-001.md`.
 - Siguiente prioridad: continuar triage de Parte III y resolver en paralelo las validaciones técnicas sin generalizar pinouts.
+
+
+## MAN-CP-MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001 — validación pendiente (2026-12-06)
+- Fuente: Parte I, bloque 172.
+- La afirmación sobre polarización/retorno por el diodo LED depende del circuito interno del probador; M5 no la generaliza.
+- No migrar sin marca/modelo y ficha técnica del instrumento.
+- Auditoría y plan: `Auditoria_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md` y `Plan_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md`.
+- El triage de otras partes continúa.

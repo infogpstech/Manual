@@ -57,3 +57,5 @@ El encabezado «1.2. Protocolo ante Unidades Obsoletas» aparece como bloque ais
 - M1 ya cubre sincronización de tiempo y trilateración con terminología corregida; M2 cubre los modelos/pinouts vigentes; M5 cubre las limitaciones y riesgos de probadores.
 
 **Estado:** triage de Parte I completado; dos validaciones técnicas permanecen abiertas, sin bloquear el triage de otras partes.
+
+- La validación GV50Lau/GV50LAU queda agrupada con `MAN-PDF-GV50LAU-VALIDATION-001`, que ahora incluye también los bloques 54–56 del PDF consolidado.

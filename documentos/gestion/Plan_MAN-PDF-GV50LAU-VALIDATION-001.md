@@ -18,3 +18,10 @@ Determinar si el contenido GV50LAU de los bloques 54–56 del PDF debe incorpora
 No se publica ningún pinout ni orden de conexión hasta verificar la vigencia del modelo y su documentación exacta.
 
 **Estado:** pendiente de validación operativa/OEM; el resto del triage continúa.
+
+
+## Fuente adicional
+
+- Parte I, bloque 147: tabla de seis conductores rotulada «GV50Lau».
+- PDF consolidado, bloques 54–56: precauciones y pinout «GV50LAU».
+- No asumir que GV50Lau/GV50LAU sea GV58LAU por coincidencia de colores; confirmar modelo y variante en etiqueta/ficha OEM.

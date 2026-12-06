@@ -247,3 +247,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validar GV50Lau/GV50LAU frente a GV58LAU y ficha OEM (tarea `MAN-PDF-GV50LAU-VALIDATION-001`).
 - [ ] Validar la afirmación sobre el diodo LED interno de probadores digitales antes de migrarla.
 - **Estado:** triage de 52/52 completado; dos validaciones técnicas abiertas.
+
+
+## MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001 — validar función interna del probador
+- **Fuente:** Parte I, bloque 172.
+- **Afirmación fuente:** el diodo LED del probador digital polariza la corriente y evita retornos eléctricos hacia las líneas del vehículo.
+- **Cobertura actual:** M5 explica el uso, limitaciones y riesgos de probadores digitales; no generaliza el circuito interno.
+- **Decisión:** no migrar la afirmación como característica universal sin conocer marca/modelo y ficha técnica del probador utilizado.
+- **Auditoría:** `Auditoria_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md`.
+- **Plan:** `Plan_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md`.
+- **Estado:** pendiente de identificar el probador exacto; no bloquea el triage de otras partes.

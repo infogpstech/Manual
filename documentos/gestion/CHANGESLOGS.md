@@ -1665,3 +1665,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — cierre de triage Parte I
 - Se revisaron los 52 candidatos vigentes de Parte I; una omisión ya migrada a M10, 48 cubiertos/no técnicos y dos validaciones técnicas abiertas (GV50LAU y diodo LED de probador).
 - Se corrige el conteo anterior de 53, que provenía de una extracción previa.
+
+
+## 2026-12-06 — validación pendiente de probador digital LED
+- Se abre revisión de la afirmación de Parte I sobre la función interna del diodo LED en probadores digitales. No se incorporará como característica universal sin identificar el modelo exacto y su ficha técnica.
+- La discrepancia GV50Lau/GV50LAU se agrupa con la validación de modelo ya abierta.
