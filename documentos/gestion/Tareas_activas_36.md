@@ -574,3 +574,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PARTE-V-PUSHSTART-ACCESS-001 — advertencia de acceso al conector Push Start
+- **Fase:** migración textual Parte V → M7.
+- **Fuente:** Parte V, bloque 3.
+- **Brecha:** M7 describe configuraciones de señal Push Start, pero no advierte que acceder al conector puede requerir desmontar paneles interiores.
+- **Migración prevista:** añadir advertencia contextual y remisión a técnicas de desmontaje de M5; no duplicar el procedimiento.
+- **Auditoría:** `Auditoria_MAN-PARTE-V-PUSHSTART-ACCESS-001.md`.
+- **Plan:** `Plan_implementacion_MAN-PARTE-V-PUSHSTART-ACCESS-001.md`.
+- **Backup:** M7 blob `654329e9450fd770f1ecb6036f846a51c5d38475`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

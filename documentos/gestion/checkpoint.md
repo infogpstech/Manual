@@ -1418,3 +1418,12 @@
 - HTML5 conformance run `47704071255`: SUCCESS. Pages run `47704070187` y QA visual responsive `47704071335`: en ejecución al registrar este checkpoint; no declarar resultados aún.
 - La matriz de las 14 fuentes sigue abierta. Continúa el triage de candidatos de Parte III–VII y el PDF consolidado; las discrepancias técnicas no verificadas permanecen pendientes OEM. No iniciar auditoría visual global antes del cierre textual/gráfico.
 - Siguiente: continuar el cotejo de Parte IV/V y los candidatos restantes de Parte III; integrar solo omisiones confirmadas, con prioridad en contenido fuente→módulo.
+
+
+## MAN-CP-MAN-PARTE-V-PUSHSTART-ACCESS-001 — inicio de migración (2026-12-06)
+- HEAD de inicio: `995942e377af0cf87cb110e40c064de89bb0d610`; rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+- Fuente: Parte V, bloque 3; destino M7, introducción de apagado remoto Push Start.
+- Brecha confirmada: falta advertir que el acceso al conector puede requerir desmontar paneles; M5 ya contiene el procedimiento general de desmontaje.
+- Backup exacto M7: blob `654329e9450fd770f1ecb6036f846a51c5d38475`.
+- Criterio de seguridad: no migrar la prueba genérica de aplicar señal negativa del DOCX; M7 exige esquema OEM y método aprobado.
+- Próximo: añadir una sola oración y remitir a M5; validar diff y Code Review.
