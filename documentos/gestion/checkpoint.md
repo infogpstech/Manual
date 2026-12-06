@@ -1,5 +1,13 @@
 # Checkpoint de continuidad — Manual
 
+## MAN-CP-MAN-CONTENT-PARITY-PART-III-PREINSTALL-001 — inicio de implementación controlada (2026-12-05)
+- HEAD al iniciar: `ddb8b4f59ac1e514943837ecbf5af52108afc93a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Auditoría y plan creados: `Auditoria_MAN-CONTENT-PARITY-PART-III-PREINSTALL-001.md` (commit `256bbe52323be1fdcba92048ae509aeb8108f402`) y `Plan_MAN-CONTENT-PARITY-PART-III-PREINSTALL-001.md` (commit `ddb8b4f59ac1e514943837ecbf5af52108afc93a`).
+- Respaldos exactos por blob inmutable: M3 `5973ec12135cc5ed603680f1ee6393ad7cf44d41`; M5 `94901a907a0986001a7b9e0efb8d795a68903040`.
+- Alcance autorizado: corregir contradicción de desconexión de batería en M3 para adoptar criterio OEM no automático, y añadir en M5 advertencia de no identificar CAN/coaxial/fibra óptica solo por apariencia; confirmar con etiquetas/diagrama OEM y no cortar/probar/empalmar sin autorización. No alterar cableados específicos, imágenes ni estilos.
+- Cobertura ya confirmada sin cambios: sistemas 12/24 V, serie/paralelo (M3 expresa correctamente tensión y capacidad Ah), multímetro para medición de tensión y selección de relé por voltaje. No reintroducir estimación por brillo del probador de línea.
+- Próximo inmediato: aplicar dos cambios textuales mínimos, revisar diffs frente a los blobs de respaldo y ejecutar validación HTML/Code Review.
+
 ## MAN-CP-MAN-CONTINUITY-2026-12-05 — V6–V8 y Parte III §§9–12 (2026-12-05)
 - HEAD de inicio de esta continuación: `bffff98edb84e319dcda8b659b9eb259513facd2`; rama `redesign/manual-ux-2026-11-30`; `main` continúa protegida.
 - **MAN-WORD-MIGRATION-002-PARTEII-V6-V8-TEXTO-001:** cotejo visual primario image25–image30 completado. image25 original recuperado del artifact `15933803623` (148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3d76a0aa5ad5bb30ba39c7db5e65540183e3444609`). Candidato WebP generado (33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`), siete testigos/precaución preservados y decodificación/RIFF PASS. image26 corresponde a bloque ya publicado; image27=image29 e image28=image30 duplicados exactos y corresponden a grupos existentes. No se duplican figuras ni se cambia HTML/CSS.
