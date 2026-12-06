@@ -28,3 +28,13 @@
 4. Recuperar image18–image24 del DOCX primario, verificar hashes y comparar cada original con los assets M3: pendiente.
 5. Revisar marcas de agua, procedencia, atribución y orden de cada original: pendiente.
 6. No modificar producción hasta contar con evidencia primaria: vigente.
+
+
+## Resultado del cotejo primario — 2026-12-05
+1. Extracción selectiva image18–image24 y validación de tamaños/SHA-256: PASS.
+2. Conversión temporal de WMF/EMF para inspección sin alterar originales: PASS.
+3. Comparación visual individual contra las siete figuras M3: PASS; correspondencias documentadas en Auditoria_MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001.md.
+4. Revisión de orden, contenido y marcas de agua visibles: PASS; no se detectan omisiones ni diferencias relevantes.
+5. Smart Key: se conserva la instrucción dependiente del fabricante; no se adopta número fijo de pulsaciones de la presentación secundaria.
+6. Implementación productiva: no necesaria; HTML/CSS/assets permanecen intactos.
+7. Beta móvil/escritorio y prueba práctica supervisada: pendientes; no se declaran ejecutadas.
