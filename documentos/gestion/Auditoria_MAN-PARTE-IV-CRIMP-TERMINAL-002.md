@@ -14,3 +14,13 @@ La indicación se generalizará con una condición necesaria: no recortar hebras
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- Se añadió que no deben cortarse hebras para forzar dos conductores dentro de un terminal; se exige terminal dimensionado/especificado para la cantidad y calibre, o una conexión aprobada alternativa.
+- Diff: una oración añadida al párrafo de técnicas de remachado; no se añadió el esquema específico de cable blanco/café ni pines 85/30.
+- Backup M4 blob `f50d296ecfc5500c8b4bfd3b29784e28b5710185`: PASS; la reversión exacta de la oración recupera el archivo anterior.
+- Code Review focalizado: PASS; evita el recorte de conductores y no autoriza sobrecargar terminales.
+- Inspección estática: PASS. Beta visual pendiente.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA.

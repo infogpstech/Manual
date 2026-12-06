@@ -1445,3 +1445,12 @@
 - Backup M4: blob `f50d296ecfc5500c8b4bfd3b29784e28b5710185`.
 - Criterio: terminal apto para la cantidad y calibre de conductores; no migrar la configuración de colores/pines 85/30 por falta de contexto universal.
 - Próximo: añadir una oración condicionada y revisar diff.
+
+
+## MAN-CP-MAN-PARTE-IV-CRIMP-TERMINAL-002 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `df7e4f076a0d2641a7f47776366b3e5f96824f26`.
+- M4 indica no cortar hebras para forzar dos conductores en un terminal y exige que este sea apto para la cantidad y calibre; si no caben sin forzar, usar conexión aprobada alternativa.
+- Backup M4: blob `f50d296ecfc5500c8b4bfd3b29784e28b5710185`.
+- Diff de una oración; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
+- No se migró la asignación de cables blanco/café a pines 85/30 por ser una configuración específica sin contexto suficiente para generalizar.
+- Siguiente: continuar Parte IV/V con los candidatos restantes, y después completar el triage de Parte VI y el PDF consolidado.

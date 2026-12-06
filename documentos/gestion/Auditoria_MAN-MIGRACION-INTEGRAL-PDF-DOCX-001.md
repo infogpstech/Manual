@@ -220,3 +220,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Fuente: Parte V, bloque 3. M7 advierte ahora que el acceso al conector puede requerir desmontar paneles y remite al procedimiento de M5.
 - Backup M7 blob: `654329e9450fd770f1ecb6036f846a51c5d38475`; auditoría y plan específicos creados.
 - Diff y Code Review focalizado PASS; Beta visual pendiente. Se excluyó la prueba genérica de aplicación de señal negativa de la fuente por riesgo y falta de especificidad OEM.
+
+
+## Migración Parte IV — conservación de hebras al remachar (2026-12-06)
+- Fuente: Parte IV, párrafo 107. M4 ahora prohíbe cortar hebras para forzar el ajuste de dos conductores y exige terminal compatible con cantidad y calibre.
+- Backup M4 blob: `f50d296ecfc5500c8b4bfd3b29784e28b5710185`; auditoría y plan específicos creados.
+- Diff y Code Review focalizado PASS; Beta visual pendiente. La asignación específica de cables blanco/café a pines 85/30 no se generalizó.

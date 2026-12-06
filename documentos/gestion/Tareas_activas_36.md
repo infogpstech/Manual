@@ -605,3 +605,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PARTE-IV-CRIMP-TERMINAL-002.md`.
 - **Backup:** M4 blob `f50d296ecfc5500c8b4bfd3b29784e28b5710185`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-IV-CRIMP-TERMINAL-002 — conservación de hebras al remachar
+- [x] Incorporar la prohibición de cortar hebras para forzar conductores.
+- [x] Condicionar la unión a terminal dimensionado/especificado para cantidad y calibre.
+- [x] Excluir el esquema específico blanco/café y pines 85/30 por falta de contexto universal.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta visual pendiente.
+- **Estado:** migración textual completada.

@@ -1527,3 +1527,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — acceso al conector Push Start en M7
 - Se añadió advertencia de que acceder al conector puede requerir desmontar paneles interiores y referencia a las técnicas de M5.
 - Cambio de una oración; sin cambios de imágenes, estilos, scripts ni configuraciones eléctricas.
+
+
+## 2026-12-06 — conservar hebras al remachar terminales en M4
+- Se añadió que no deben cortarse hebras para forzar dos conductores en un terminal y que debe utilizarse uno dimensionado para cantidad/calibre.
+- Cambio de una oración; sin cambios de imágenes, estilos o scripts.
