@@ -1309,3 +1309,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió la lectura de estado: el lote histórico tiene cobertura gráfica completa, sin duplicados pendientes.
 - Extracción DOCX no estándar confirmada en 11/11 recursos y 11/11 relaciones REFERENCED; se identificó que Parte II hdphoto2 es duplicado binario exacto de Parte I hdphoto1.
 - Se mantienen pendientes cuatro relaciones con imágenes de relés/prueba eléctrica para recuperar contexto OOXML antes de decidir integración. No se declaran cerradas por mera equivalencia temática.
+
+
+## 2026-12-06 — trazabilidad contextual de medios OOXML
+- El workflow de extracción ahora captura el índice de párrafo y texto adyacente para cada relación WDP/WMF/EMF, además de rId, parte XML, cantidad de usos y estado.
+- El TSV ampliado permitirá resolver la ubicación real de las imágenes pendientes sin asumir equivalencias por tema.
