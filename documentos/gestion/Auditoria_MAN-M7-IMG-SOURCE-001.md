@@ -128,3 +128,11 @@ Se registra como criterio obligatorio para la migración visual: cada imagen deb
 - La fuente presenta dos intervalos en contextos distintos: 30 s–3 min en la descripción del comportamiento al cortar el relé de bomba y 30 s–4 min en las consideraciones generales. M7 conserva ahora ambas referencias diferenciadas; no se unificaron ni se descartó una de ellas.
 - Se añadió el procedimiento de comprobación de alimentación temporizada: registrar conductores con voltaje, bloquear el vehículo, esperar 2–3 min para el reposo de módulos, volver a medir y verificar qué conductor recupera alimentación al desbloquear.
 - Commits M7: 34c629e73c75561661fac1fb78c03593b14808d3 y fc5790ee919747ebd1d3c559790f0b9edf1bc3e0. Verificación estructural estática correcta; inspección visual responsive pendiente.
+
+
+## Cotejo adicional de estados eléctricos de bomba (2026-12-06)
+
+- Bomba tradicional: se restituyó el comportamiento de activación breve en IGN y la condición de que, al repetir IGN sin arrancar, la línea puede no reactivarse hasta que el vehículo vuelva a ponerse en marcha.
+- Alimentación tipo ignición: se detalló la caída leve de tensión durante arranque, sin interrupción ni parpadeo, y la ausencia de voltaje al seleccionar IGN sin arrancar.
+- Alimentación temporizada: se incorporó el paso de simulación de cierre del pestillo cuando se requiere mantener una puerta abierta, con precaución de no forzar el mecanismo y restablecerlo antes de cerrar.
+- M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd. Sin prueba física ni validación OEM; revisión visual responsive pendiente.
