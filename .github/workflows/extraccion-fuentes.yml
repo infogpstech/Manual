@@ -30,7 +30,7 @@ on:
       - "scripts/integrar_dashcam_jc371.py"
       - "scripts/integrar_parte_iv_motocicletas.py"
       - "scripts/integrar_medios_bomba_ignicion_m7.py"
-      - "scripts/integrar_medios_pdf_m4_m7.py"
+      - "scripts/integrar_medios_pdf_m4_m7.py"\n      - "scripts/integrar_medios_wdp_m7.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -48,7 +48,7 @@ jobs:
           python-version: "3.12"
       - run: |
           sudo apt-get update
-          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa imagemagick
           pip install python-docx pymupdf pillow pytesseract
       - name: Validate and test local deduplicating extractor
         run: |
@@ -417,6 +417,9 @@ jobs:
             # Push directo fast-forward: los artefactos temporales de extraccion/ impiden rebase.
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
+      - name: Integrate contextual WDP media into M7
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        run: python scripts/integrar_medios_wdp_m7.py
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas

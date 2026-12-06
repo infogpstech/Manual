@@ -1331,3 +1331,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-06 — instrumentar integración contextual WDP en M7
+- Se crea `scripts/integrar_medios_wdp_m7.py` para integrar tres imágenes únicas de relés y comprobación eléctrica desde los DOCX, validando SHA-256 de los originales y convirtiendo con ImageMagick.
+- El workflow instala la dependencia, compila el script y ejecuta el paso al finalizar las integraciones M4/M7.

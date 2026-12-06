@@ -1004,3 +1004,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificar que el integrador ya no ejecuta pull/rebase.
 - [ ] Repetir el workflow desde el HEAD actualizado y confirmar push fast-forward de M12.
 - [ ] Confirmar que no se alteró main.
+
+
+### MAN-DOCX-WDP-M7-003 — ejecución de integrador
+- [ ] Confirmar conversión de los tres WDP a PNG y hash de origen.
+- [ ] Confirmar referencias y pies en M7, sin duplicados.
+- [ ] Verificar lectura en móvil/escritorio y Pages build.
+- [ ] Revisar técnicamente en fase editorial el uso de brillo del probador como referencia de voltaje.

@@ -406,3 +406,12 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Incorporar previamente la entrada de changelog que el integrador esperaba añadir.
 - [ ] Repetir el workflow desde el HEAD actualizado y verificar que M12 no requiera un commit adicional.
 - [ ] Confirmar extracción y publicación del informe OOXML con contexto.
+
+
+## MAN-DOCX-WDP-M7-003 — instrumentar integración de medios WDP
+- [x] Recuperar el contexto de los cuatro rId pendientes.
+- [x] Seleccionar tres imágenes adicionales y pertinentes para M7; excluir duplicados y equivalencias.
+- [x] Crear integrador reproducible con verificación SHA-256 y conversión desde WDP original.
+- [x] Añadir el integrador al workflow y a su prueba de compilación.
+- [ ] Confirmar ejecución del integrador y publicación de los tres PNG.
+- [ ] Verificar HTML5/Pages y revisión Beta de M7.

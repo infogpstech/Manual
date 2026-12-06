@@ -1000,3 +1000,12 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-DOCX-WDP-M7-003 — instrumentación de integración (2026-12-06)
+- El informe OOXML ampliado del run `47695747574` recuperó los párrafos de uso de las relaciones WDP/WMF/EMF.
+- Se identificaron tres imágenes con valor visual adicional: relé de carcasa sellada (Parte II rId13), probador con brillo alto (Parte III rId23) y pareja de relés ProLink (Parte III rId27). La vista de brillo tenue (rId25) ya está representada en M2.
+- Se crea `scripts/integrar_medios_wdp_m7.py`, que valida los SHA-256 fuente, convierte WDP con ImageMagick e inserta las tres imágenes en M7 de forma idempotente.
+- El workflow instala ImageMagick, compila el integrador y ejecuta el paso después de las integraciones M4/M7.
+- Commit de creación del integrador: `a1e4025430d90ef8d9d4ff61ff9e78d734f2731d`.
+- Próximo: confirmar ejecución, publicación de los tres PNG, QA HTML5/Pages y revisión Beta. La afirmación fuente sobre brillo/voltaje queda reservada para auditoría editorial.
