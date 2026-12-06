@@ -1530,3 +1530,7 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Responsive: adaptar solo el ancho disponible, conservar proporción y composición completa; sin recortes arbitrarios ni scroll horizontal. En móvil, apilar cuando corresponda al flujo original.
 - QA pendiente para M7 y módulos migrados: comparar fuente/previsualización en escritorio y móvil, corregir agrupaciones/desbordamientos y registrar diferencias inevitables. No declarar conformidad visual hasta verificar dimensiones relativas, alineación, separación y ubicación junto al texto.
 - Estado: norma registrada; auditoría e implementación correctiva de las figuras existentes pendiente.
+
+
+- Continuidad de migración M7 (2026-12-06): se cotejó el bloque especial Mitsubishi L200 GL 2025 con la secuencia original; las dos figuras estaban en orden inverso. M7 commit 9017762629b967b446b6b2fbd0515fbd2fe8e857 cambia únicamente el orden de presentación: primero diagrama, después fotografía del montaje; no elimina ni reemplaza imágenes.
+- Cotejo de §6.5.2 bomba de combustible: el rango de apagado que aparece en la fuente es de 30 segundos a 3 minutos; M7 indicaba hasta 4 minutos. Corregido para conservar el rango original. M7 commit 4860b9bd4ff00c0a2879ed1758abaaabb4299eaa. Continúa pendiente la migración binaria y disposición fiel de las figuras originales.
