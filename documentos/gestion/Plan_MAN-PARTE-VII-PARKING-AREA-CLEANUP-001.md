@@ -26,3 +26,10 @@ Migrar el requisito explícito de retirar restos de cable del área donde estuvo
 - La fuente Word queda trazada y el respaldo permanece identificable.
 
 **Estado:** listo para implementación.
+
+
+## Cierre — 2026-12-06
+
+- Implementación completada en M4 §4.4.5 con un único punto de revisión del área de estacionamiento.
+- Diff contra el backup exacto: una adición y ninguna eliminación; Code Review focalizado PASS.
+- Beta visual/operativa pendiente.

@@ -1597,3 +1597,12 @@
 - Backup exacto de M4: blob `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`.
 - Alcance: añadir un único punto de limpieza exterior; no alterar procedimientos eléctricos ni duplicar la limpieza interior.
 - Próximo: implementar el punto en M4 §4.4.5, comparar contra el respaldo y realizar Code Review focalizado.
+
+
+## MAN-CP-MAN-PARTE-VII-PARKING-AREA-CLEANUP-001 — migración completada (2026-12-06)
+- M4 §4.4.5 incorpora la revisión del área donde estuvo estacionado el vehículo y la retirada de recortes/restos de cable.
+- Commit de implementación: pendiente de publicación en este registro.
+- Backup exacto M4: blob `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`; diff: una línea agregada, ninguna eliminada.
+- Code Review focalizado PASS; no se modificaron procedimientos eléctricos ni la limpieza interior.
+- Beta visual/operativa pendiente; no se declara validación de navegador ni prueba de campo.
+- Siguiente: continuar con la siguiente omisión confirmada de Parte VII/PDF consolidado y mantener aplazada la auditoría visual global.

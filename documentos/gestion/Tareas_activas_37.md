@@ -65,3 +65,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-VII-PARKING-AREA-CLEANUP-001.md`.
 - **Backup M4:** blob `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VII-PARKING-AREA-CLEANUP-001 — limpieza del área de estacionamiento
+- [x] Añadir la revisión del área donde estuvo estacionado el vehículo y retirar restos de cable.
+- [x] Mantener intacta la lista de limpieza interior y el resto del módulo.
+- [x] Comparación exacta contra backup PASS: una línea agregada y cero eliminaciones.
+- [x] Code Review focalizado PASS.
+- [ ] Validación Beta visual/operativa pendiente.
+- **Estado:** migración textual implementada.

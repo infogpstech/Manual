@@ -39,3 +39,15 @@ Conservar los puntos existentes sobre limpieza interior, herramientas, tornillos
 4. Registrar la comprobación en Beta; no declarar validación visual o de campo hasta realizarla.
 
 **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+## Cierre de implementación — 2026-12-06
+
+- M4 §4.4.5 incorpora el requisito de revisar el área donde estuvo estacionado el vehículo y retirar los recortes/restos de cable generados durante la instalación.
+- Cambio estrictamente aditivo: una línea HTML agregada; cero líneas eliminadas o modificadas en el resto del módulo.
+- El contenido anterior coincide exactamente con el backup `fbe99e9e3eb87f7a5a662ad5a803ae8bd4cbf1c2`; el diff se verificó contra ese blob.
+- Code Review focalizado: **PASS**. Ubicación correcta dentro de «Limpieza al finalizar el trabajo»; no duplica la lista de residuos interiores ni introduce procedimientos eléctricos.
+- Pendiente: validación Beta visual/móvil y confirmación operativa en campo.
+- Commit de implementación: se registra al publicar este cierre.
+
+**Estado:** migración textual implementada; Beta pendiente.
