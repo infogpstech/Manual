@@ -835,3 +835,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Verificación estática: 32/32 etiquetas div, 63/63 párrafos y 6/6 encabezados h2; no quedan menciones L200, puentes genéricos ni referencias a las tres figuras retiradas; todas las anclas internas verificadas tienen destino.
 - M4 §4.2–4.3 ya cubre empalmes y terminales por calibre/especificación. No se generalizan calibre 16/color café ni calibre 22 de la fuente.
 - No se ejecutó prueba OEM, conexión física, vehículo ni Beta visual desplegada. Estas validaciones siguen pendientes.
+
+
+## 2026-12-06 — MAN-SRC-007A / precisión de seguridad M7
+- M7 §7.1: se sustituyó «El más seguro en carretera» por una descripción precisa: el bloqueo de arranque impide un nuevo arranque después de apagar el motor y no detiene el vehículo en marcha.
+- M7 §7.3: se sustituyó «Puntee el cable sospechoso» por medición en punto de prueba autorizado mediante método no invasivo, sin perforar aislamiento ni dañar el conductor.
+- Respaldo M7: blob `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`; commit productivo `cf2a767fac2106e3f84c4ecfc9d7cf5e65b9d567`.
+- Se mantienen sin cambios los valores ON/START y demás procedimientos pendientes de validación OEM. No se realizaron pruebas eléctricas ni Beta física.
