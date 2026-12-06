@@ -556,3 +556,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PARTE-III-RELAY-MARKING-004 — completar identificación del conductor del relé
+- **Fase:** migración textual Parte III → M7.
+- **Fuente:** Parte III, párrafo 294 / bloque 152.
+- **Brecha:** M7 ya indica identificar y señalizar las líneas switch/arranque, pero no incorpora el método fuente de retirar parcialmente el aislante y marcar un solo conductor, preferentemente pin 30.
+- **Auditoría:** `Auditoria_MAN-PARTE-III-RELAY-MARKING-004.md`.
+- **Plan:** `Plan_implementacion_MAN-PARTE-III-RELAY-MARKING-004.md`.
+- **Backup:** M7 blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

@@ -1391,3 +1391,11 @@
 - Backup M4: blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`.
 - Diff de un párrafo; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
 - Siguiente: continuar triage de los candidatos de Parte III, especialmente los pasos de preparación/desmontaje que aún no tienen cobertura demostrada; después seguir con Parte IV.
+
+
+## MAN-CP-MAN-PARTE-III-RELAY-MARKING-004 — inicio de migración textual (2026-12-06)
+- HEAD de inicio: `3011874fc167b4ffbb39d136b6b308bf8c6287be`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Fuente: Parte III, párrafo 294; destino M7, configuración especial L200 GL 2025.
+- M7 ya pide identificar y señalizar las líneas switch/arranque, pero falta el método de marcar un solo conductor, preferentemente pin 30, tras retirar parcialmente el aislante.
+- Backup M7: blob `409d3d06c6b680bc30f291d7fa4a3b0b3c36afff`.
+- Próximo: añadir una frase acotada sin cambiar el diagrama/topología, revisar diff y Code Review.
