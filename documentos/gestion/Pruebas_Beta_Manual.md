@@ -990,3 +990,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar duplicado binario Parte II hdphoto2 / Parte I hdphoto1 mediante SHA-256.
 - [ ] Recuperar contexto y destino de rId13, rId23, rId25 y rId27.
 - [ ] Verificar si el relé gris y las imágenes de relés/prueba eléctrica requieren integración adicional.
+
+
+### MAN-OOXML-CONTEXT-001 — prueba de trazabilidad
+- [ ] Workflow SUCCESS con TSV OOXML ampliado.
+- [ ] El TSV registra usos y párrafo de contexto para las 11 relaciones.
+- [ ] Confirmar que rId13/rId23/rId25/rId27 quedan asociados a párrafos y texto legible.
+- [ ] Validar que el informe no clasifique como huérfano un recurso con relación presente y uso en el XML.
