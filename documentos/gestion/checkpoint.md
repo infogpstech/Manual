@@ -1030,3 +1030,11 @@
 - Run `47696585396` SUCCESS, pero el paso WDP terminó sin cambios staged; verificación posterior en el HEAD remoto confirmó que las tres referencias no estaban publicadas en M7.
 - Se fortalece el integrador: informa referencias y assets faltantes por separado, convierte cualquier asset ausente e inserta cada figura únicamente si su referencia falta.
 - Próximo: repetir workflow y verificar por lectura remota que M7 referencia los tres PNG y que los tres archivos existen en el árbol remoto.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
