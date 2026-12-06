@@ -614,3 +614,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Validar valores ON/START y secuencia de medición contra el diagrama OEM de cada variante aplicable.
 - [ ] Revisión visual móvil/escritorio del módulo desplegado.
 - Nota: corrección y revisión estática del texto; no se realizó medición eléctrica ni prueba en vehículo.
+
+
+## M7 — rectificación de contenido fuente e imágenes (2026-12-06)
+
+- [x] Restituir en M7 §7.1 la configuración general del relé y el caso particular Mitsubishi L200 GL 2025 desde la fuente Parte III.
+- [x] Restituir las referencias a las figuras m2_configuracion_del_relee_3.png, _4.png y _5.png; los assets existen en assets/images/.
+- [ ] Cotejar y migrar las imágenes originales faltantes de identificación de relés/fusibles de bomba de combustible e ignición.
+- [ ] Incorporar las figuras fuente para señales de botones, Kill Switch/señal de ahogador, bloqueo de arranque, BCM y demás tipos de corte.
+- [ ] Verificar que cada imagen conserve el contexto exacto de marca, modelo, año y variante, con pie explicativo.
+- [ ] Ejecutar revisión visual real de M7 en móvil y escritorio tras completar la migración.
+- [ ] Validación técnica/OEM y prueba práctica supervisada: pendientes; no marcar como aprobadas por la revisión estática.
