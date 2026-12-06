@@ -890,3 +890,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se conservaron diferenciados los dos intervalos originales: 30 s–3 min en la descripción del corte mediante relé y 30 s–4 min en las consideraciones generales.
 - Se añadió el paso de espera de 2–3 min para permitir el reposo de módulos, volver a medir y confirmar la reactivación tras desbloquear el vehículo.
 - M7 commits 34c629e73c75561661fac1fb78c03593b14808d3 y fc5790ee919747ebd1d3c559790f0b9edf1bc3e0. Revisión estática focalizada: etiquetas div/p/figure/ol/ul/li/h2–h5 balanceadas; sin contenedor de lista vacío. Revisión visual en navegador pendiente.
+
+
+## 2026-12-06 — migración adicional M7: comportamientos de alimentación de bomba
+- Se detalló el ciclo de la bomba tradicional: activación breve al seleccionar IGN, desactivación automática y condición de no reactivación hasta volver a arrancar.
+- Se precisó el comportamiento tipo ignición: caída leve durante el arranque sin interrupción/parpadeo y ausencia de voltaje al seleccionar IGN sin arrancar.
+- Se recuperó el paso de simulación de cierre del pestillo para permitir el reposo de módulos con puerta abierta, incluyendo precaución de no forzarlo y restablecerlo antes de cerrar.
+- M7 commit bea0178c6391ea071c2e14595aeaa4cdce5647dd. Estructura HTML balanceada; revisión visual en navegador pendiente.
