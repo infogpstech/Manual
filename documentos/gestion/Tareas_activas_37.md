@@ -23,3 +23,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validación Beta visual/práctica pendiente.
 - **Implementación:** commit `6bc518aee963177ae0fe6ef250ccc9572fe66748`.
 - **Estado:** migración textual implementada.
+
+
+## MAN-PARTE-VII-BATTERY-IGN-TRIAL-001 — prueba temporal de alimentación por ignición
+- **Fase:** migración textual Parte VII → M8 §8.4.4.
+- **Fuente:** Parte VII, bloques de paridad 706–720.
+- **Brecha confirmada:** M8 cubre la comparación de consumo y el diagnóstico de batería/carga, pero no documenta la prueba temporal opcional de alimentar el GPS desde una línea de ignición verificada ni la coordinación con Monitoreo para comandos de ahorro.
+- **Requisitos derivados:** prueba solo autorizada y compatible con modelo/firmware; advertir pérdida de funciones de estacionamiento y alertas; coordinar cambios con Monitoreo; no convertirla en configuración permanente; restaurar y verificar funciones al finalizar.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md`.
+- **Backup:** M8 blob `8e2760edec760546ff3ef772affdaad57bae9bb1`.
+- **Estado:** auditoría y plan completados; implementación pendiente.
