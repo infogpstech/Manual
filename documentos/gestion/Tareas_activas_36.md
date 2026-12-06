@@ -467,3 +467,10 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Corregir secuencia literal `\\n` en la lista `paths` antes de la ejecución.
 - [x] Mantener el nuevo script en py_compile.
 - [ ] Confirmar workflow y migración M4.
+
+
+## MAN-PARTE-III-CABLES-002 — corregir push y registrar cierre
+- [x] Confirmar que las imágenes se extraen, validan y se insertan localmente.
+- [x] Corregir import `os` faltante en el integrador.
+- [x] Cambiar los marcadores para que el commit final actualice checkpoint/tareas/Beta/changelog.
+- [ ] Repetir workflow y verificar push fast-forward con M4 y ambos PNG.

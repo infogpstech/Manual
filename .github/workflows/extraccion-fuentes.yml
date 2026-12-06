@@ -615,7 +615,7 @@ jobs:
           print(f"Current module image assets: {len(rows)}")
           PY
       - name: Audit OOXML references for nonstandard DOCX media
-        # MAN-OOXML-CONTEXT-001: capturar párrafos que usan cada relación de imagen. MAN-WDP-M7-004/005: verificar referencias, archivos y staging real.
+        # MAN-OOXML-CONTEXT-001: capturar párrafos que usan cada relación de imagen. MAN-WDP-M7-004/005: verificar referencias, archivos y staging real. MAN-PARTE-III-CABLES-002: corregir import y registrar cierre.
         run: |
           python - <<'PY'
           import csv

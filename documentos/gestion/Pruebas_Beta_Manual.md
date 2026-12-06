@@ -1049,3 +1049,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar workflow SUCCESS y publicación de image41/image42.
 - [ ] Confirmar que M4 muestra calibre 16, calibre 22 y la advertencia de sustitución.
 - [ ] Revisar imágenes y pies en móvil y escritorio.
+
+
+### MAN-PARTE-III-CABLES-002 — reintento de publicación
+- [ ] Confirmar push fast-forward del commit con M4 y dos PNG.
+- [ ] Confirmar registro actualizado de checkpoint y tareas.

@@ -2,7 +2,7 @@
 """Migra los calibres de cable y los empalmes escalonados de Parte III a M4."""
 from pathlib import Path
 from zipfile import ZipFile
-import hashlib, subprocess
+import hashlib, os, subprocess
 
 from PIL import Image
 
@@ -116,25 +116,25 @@ Fuente: Manual Borrador_parte III.docx, párrafos 227–236 y medios image41.png
 """, encoding="utf-8")
 
     checkpoint = Path("documentos/gestion/checkpoint.md")
-    append_once(checkpoint, "## MAN-CP-PARTE-III-CABLES-001", """## MAN-CP-PARTE-III-CABLES-001 — calibres y empalmes de Parte III (2026-12-06)
+    append_once(checkpoint, "## MAN-CP-PARTE-III-CABLES-002", """## MAN-CP-PARTE-III-CABLES-001 — calibres y empalmes de Parte III (2026-12-06)
 - Se incorporan a M4 las referencias de calibre 16 café para relé/corte y calibre 22 para extensión del arnés; se conserva la advertencia de no sustituir 16 por 22 en el circuito de corte.
 - Se integran las imágenes originales image41 (calibres) e image42 (empalmes escalonados), con SHA-256 verificado.
 - Auditoría: documentos/gestion/Auditoria_MAN-PARTE-III-CABLES-EMPALMES-001.md.
 - Próximo: validar workflow, HTML5, Pages y visual responsive.""")
     tasks = Path("documentos/gestion/Tareas_activas_36.md")
-    append_once(tasks, "## MAN-PARTE-III-CABLES-001", """## MAN-PARTE-III-CABLES-001 — migrar calibres y empalmes escalonados
+    append_once(tasks, "## MAN-PARTE-III-CABLES-002", """## MAN-PARTE-III-CABLES-001 — migrar calibres y empalmes escalonados
 - [x] Integrar referencia de calibre 16 café para relé/corte y calibre 22 para extensión del arnés.
 - [x] Mantener advertencia de no sustituir calibre 16 por 22 en el circuito de corte.
 - [x] Integrar image41 (calibres) e image42 (empalmes escalonados) con SHA-256 validado.
 - [ ] Confirmar workflow, HTML5, Pages y revisión Beta responsive.""")
     beta = Path("documentos/gestion/Pruebas_Beta_Manual.md")
-    append_once(beta, "### MAN-PARTE-III-CABLES-001", """### MAN-PARTE-III-CABLES-001 — figuras y texto de cableado
+    append_once(beta, "### MAN-PARTE-III-CABLES-002", """### MAN-PARTE-III-CABLES-001 — figuras y texto de cableado
 - [ ] Verificar legibilidad de los rótulos calibre 16 y calibre 22 en móvil.
 - [ ] Confirmar que la advertencia de no sustituir 16 por 22 queda visible.
 - [ ] Revisar proporción y pie de la figura de empalmes escalonados.
 - [ ] Confirmar ausencia de imágenes rotas en M4.""")
     log = Path("documentos/gestion/CHANGESLOGS.md")
-    append_once(log, "MAN-PARTE-III-CABLES-001", """## 2026-12-06 — migrar calibres de cable y empalmes escalonados
+    append_once(log, "MAN-PARTE-III-CABLES-002", """## 2026-12-06 — migrar calibres de cable y empalmes escalonados
 - M4 incorpora los calibres y advertencias documentados en Parte III, además de dos imágenes originales con hashes verificados.""")
     subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
