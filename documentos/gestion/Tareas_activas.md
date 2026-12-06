@@ -1910,3 +1910,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-M2-BUZ-001 — ejemplo de activación del buzzer
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafos 95–98. Destino: M2 §2.3.5.
+- Brecha confirmada: ejemplo de alerta audible cuando se supera la velocidad máxima previamente programada; M2 ya cubre el concepto general de eventos configurados.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-BUZ-001/modulo2.html`; auditoría y plan específicos creados.
+- Próximo: insertar una oración condicional, sin fijar umbrales ni universalizar la función.

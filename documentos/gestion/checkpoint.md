@@ -1185,3 +1185,11 @@
 - Diff: un párrafo sustituido; cero cambios ajenos. Code Review focalizado PASS.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar el cotejo de candidatos confirmados de las fuentes generales antes de auditoría visual global.
+
+
+## MAN-CP-M2-BUZ-001 — auditoría de ejemplo funcional del buzzer (2026-12-06)
+- HEAD auditado: `32594f6eaca98351215ea69dc00e19f8a22da4ce`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Parte VII, párrafos 95–98, confirma un ejemplo no expresado en M2 §2.3.5: alerta audible al superar una velocidad máxima previamente programada.
+- M2 ya cubre el comportamiento general por eventos configurados; se añadirá solo el ejemplo, condicionado a la disponibilidad y habilitación del dispositivo/servicio.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-BUZ-001/modulo2.html`, blob `3f6a3e0ea72b6102c1f16b9de5648a6b8b81c842`; auditoría y plan creados.
+- Próximo: añadir una oración sin valores de velocidad ni pinouts universales y registrar el diff/Code Review.
