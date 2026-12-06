@@ -1961,3 +1961,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-M2-FUEL-001 — alcance del sensor de nivel de combustible
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafos 125–133. Destino: M2 §2.3.6.
+- Brecha confirmada: referencias condicionadas a GV300W/GV310LAU, uso poco frecuente y ausencia de procedimiento único por variación entre sensores/módulos.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-FUEL-001/modulo2.html`; auditoría y plan creados.
+- Próximo: añadir precisión condicionada, sin inventar pinouts ni parámetros de calibración.

@@ -1239,3 +1239,11 @@
 - Diff: un párrafo añadido; Code Review focalizado PASS; sin cambios ajenos.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar cotejo de información fuente faltante en módulos restantes.
+
+
+## MAN-CP-M2-FUEL-001 — auditoría del sensor de nivel de combustible (2026-12-06)
+- HEAD auditado: `9635ac1b0430269277f5744871a1667eb7d74757`; rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+- Parte VII, párrafos 125–133, añade información no explícita en M2 §2.3.6: integración descrita para GV300W/GV310LAU (sujeta a revisión exacta), uso poco frecuente y ausencia de procedimiento único por variación de sensores y módulos.
+- M2 ya exige compatibilidad, documentación específica y no usar pinouts/calibraciones genéricos.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-FUEL-001/modulo2.html`, blob `ba69c15e3c8930a00040280d3b279863072cd2ec`; auditoría y plan creados.
+- Próximo: completar el párrafo descriptivo con esas restricciones sin introducir conexiones ni parámetros.
