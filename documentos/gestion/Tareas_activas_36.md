@@ -537,3 +537,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PARTE-III-HARNESS-CONFIG-003 — completar planificación de funciones del arnés
+- **Fase:** migración textual Parte III → M4.
+- **Requisitos iniciales:** cotejar bloque 106 con el párrafo de introducción del ensamble en M4.
+- **Requisitos derivados:** explicitar que se define modelo GPS y funciones (bloqueo/apertura de seguros) y accesorios (micrófono, altavoz, antenas, botón de pánico) antes de integrar físicamente el arnés.
+- **Auditoría:** `Auditoria_MAN-PARTE-III-HARNESS-CONFIG-003.md`.
+- **Plan:** `Plan_implementacion_MAN-PARTE-III-HARNESS-CONFIG-003.md`.
+- **Backup:** blob M4 `037b06fb830b5264a76cb4562a22b60938ec8ef0`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

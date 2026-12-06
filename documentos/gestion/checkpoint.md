@@ -1375,3 +1375,11 @@
 - Diff acotado: una viñeta y un párrafo; comparación PASS; Code Review focalizado PASS.
 - No se ejecutó Beta visual.
 - Siguiente prioridad: continuar el cotejo de bloques fuente de Parte III y IV con M4/M7, después seguir con las partes V y VI; la matriz de 14 fuentes continúa abierta.
+
+
+## MAN-CP-MAN-PARTE-III-HARNESS-CONFIG-003 — inicio de migración textual (2026-12-06)
+- HEAD de inicio: `815d85be572820ed212b604fbfcfd5d5f52a58e5`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Fuente: Parte III, bloque 106; destino M4, introducción de «Ensamble del arnés».
+- Brecha: el párrafo solo enumera relés, botón de pánico y micrófonos; falta hacer explícitos el modelo GPS, las funciones de bloqueo/apertura y los accesorios altavoz y antenas.
+- Backup M4: blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`.
+- Próximo: sustituir solo el párrafo introductorio, cotejar diff y revisar.
