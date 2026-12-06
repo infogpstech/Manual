@@ -1072,3 +1072,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar que vehículos eléctricos/alta tensión no reciben instrucciones de intervención.
 - [ ] Verificar que los criterios se leen correctamente en 360/390/768/1366 px.
 - [ ] Confirmar navegación, encabezados y ausencia de desbordamiento.
+
+
+### MAN-PARIDAD-PARTE-VII-001 — periféricos y uniones
+- [ ] Revisar en Beta la ubicación y figuras de micrófono/parlante en M2.
+- [ ] Confirmar que las referencias de pines de audio y buzzer mantienen advertencia de verificación por modelo/revisión.
+- [ ] Resolver técnicamente la discrepancia de empalme tipo «cola de rata».
+- [ ] Continuar triage de los candidatos restantes de Parte VII.

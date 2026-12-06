@@ -495,3 +495,13 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Confirmar HTML5/Pages y revisión Beta responsive.
 - [ ] Continuar el cotejo de los bloques restantes de Parte VI y las demás fuentes.
 - **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-VI-001.md`.
+
+
+## MAN-PARIDAD-PARTE-VII-001 — triage de periféricos y empalmes
+- [x] Confirmar cobertura equivalente de micrófono y privacidad en M2.
+- [x] Confirmar cobertura de parlante, ubicación/fijación y referencia de pines condicionada al modelo.
+- [x] Confirmar cobertura de buzzer y sensor de temperatura.
+- [x] Identificar discrepancia de la unión «cola de rata» frente al estándar mecánico actual de M4.
+- [ ] Validar técnicamente si se incorpora con límites o se excluye la unión «cola de rata».
+- [ ] Continuar triage de los demás candidatos de Parte VII; no declarar cerrada la fuente.
+- **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.

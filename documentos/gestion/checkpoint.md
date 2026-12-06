@@ -1124,3 +1124,11 @@
 - Se ajustó editorialmente la referencia fuente a conexión directa a batería para evitar convertirla en regla universal; se exige alimentación autorizada, compatible y protegida.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VI-001.md`.
 - Pendiente: pruebas HTML5/Pages y Beta; continúa la paridad de las otras fuentes.
+
+
+## MAN-CP-PARIDAD-PARTE-VII-001 — triage de periféricos (2026-12-06)
+- Se contrastaron grupos de micrófono, parlante, buzzer, sensor de temperatura y requisitos generales de instalación de Parte VII con M2/M4.
+- La cobertura es equivalente en M2 §2.3.3–2.3.6 y M4; se evitan duplicados y se mantienen referencias de pin condicionadas al modelo/revisión exactos.
+- No se migra automáticamente la recomendación de empalme «cola de rata» del bloque 4 porque no coincide con el estándar mecánico actual de M4; queda pendiente de validación técnica.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
+- El cotejo solo resuelve los grupos enumerados; Parte VII sigue abierta y la auditoría visual global continúa aplazada hasta completar las 14 fuentes.

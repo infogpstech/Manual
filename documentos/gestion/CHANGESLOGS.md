@@ -1446,3 +1446,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — migrar criterios de viabilidad del bloqueo remoto a M4
 - Se añade una sección que distingue la instalación de ubicación GPS de la función de bloqueo, con criterios de exclusión para vehículos eléctricos, arquitecturas avanzadas y modelos sin método validado.
 - Se evita recomendar conexiones directas a batería como regla general.
+
+
+## 2026-12-06 — triage de periféricos de Parte VII
+- Se verificó cobertura equivalente de micrófono, parlante, buzzer y sensor de temperatura en M2, y de criterios generales de instalación en M4.
+- La recomendación fuente de empalme tipo «cola de rata» queda pendiente de validación por discrepancia con el estándar mecánico automotriz vigente del manual.
