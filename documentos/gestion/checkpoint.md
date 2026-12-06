@@ -382,3 +382,4 @@
 - Respaldo exacto M7: blob `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`.
 - Valores ON/START, cableado, diagramas y procedimientos específicos siguen fuera de alcance hasta validación OEM.
 - Plan creado: `Plan_MAN-SRC-007A.md`, commit `eb726388891284d767e36f0d518c4daa7685f72b`.
+- Implementación M7 MAN-SRC-007A: commit `cf2a767fac2106e3f84c4ecfc9d7cf5e65b9d567`; respaldo exacto `8ac8fe0ca9f78870658c39dcb9a04c676f84359b`. Se aclaró el alcance del bloqueo de arranque y se eliminó la ambigüedad de perforar/puntear el cable.
