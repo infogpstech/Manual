@@ -427,3 +427,5 @@
 - Beta actualizada: 154202cc3079486d5fb31e8eedd8689a0f7738af.
 - Pendiente: incorporar figuras originales de fusibles/relés de bomba, comportamiento de alimentación de bomba, identificación de relés/fusibles de ignición, BCM, bloqueo de arranque, Kill Switch/cableado detallado, señal de ahogador/CDI y demás casos de Parte V. Mantener la tarea ABIERTA.
 - No se ha realizado revisión visual en navegador móvil/escritorio, validación OEM ni prueba eléctrica/física.
+
+- Precisión documental añadida en M7 §7.1, commit deb9586f01fcd6d92e47421d19a8920fe77f5b5b: se conserva y señala explícitamente la discrepancia interna de la fuente L200 entre los párrafos 268 (30–86) y 288 (85–30); queda pendiente cotejo de figura original/diagrama exacto, sin resolver por inferencia.
