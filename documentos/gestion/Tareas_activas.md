@@ -1711,3 +1711,9 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Mantener la leyenda fuente «No es necesario cortar ningún cable» y aclarar que la figura solo corresponde a la configuración representada; no universalizar terminales.
 - Actualizar `scripts/integrar_medios_pdf_m4_m7.py` con validación de tamaño/SHA y operación idempotente.
 - Respaldo: M7 `f21d46006616373981628e0140f3aac1afb3920b`; script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
+
+
+## MAN-EXTRACTION-URL-DECODE-001 — corrección de artefacto assets actuales
+- Run `47685114685` publicó con éxito los artefactos PDF históricos (37), DOCX verificados (221) y DOCX no estándar (10), pero falló al preparar `manual-assets-current` por una ruta HTML codificada: `imagen%20st907_referencia_arnes2.png`.
+- Hallazgo: el paso extrae el nombre de archivo desde `src` sin decodificar percent-encoding; la ruta real contiene espacio.
+- Corrección delimitada: aplicar `urllib.parse.unquote` al valor de `src` antes de resolver el archivo local. No cambia los assets ni el HTML.

@@ -1189,3 +1189,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — hallazgo adicional PDF M7 p.73
 - Se identificó una figura de relé p.73 img003 con leyenda «No es necesario cortar ningún cable» cuya equivalencia exacta no está demostrada por los diagramas M7 actuales.
 - Se registró como posible omisión y se preparó su integración en M7 con validación SHA-256 y contexto específico.
+
+
+## 2026-12-06 — corrección de extracción de assets con espacios
+- Workflow `.github/workflows/extraccion-fuentes.yml`: decodificar URL-encoding del atributo `src` antes de resolver el nombre del asset local. Corrige el fallo `imagen%20st907_referencia_arnes2.png` sin alterar el recurso.

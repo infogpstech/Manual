@@ -838,3 +838,9 @@
 - M7 tiene diagramas cercanos, pero no se ha demostrado equivalencia completa. Se considera posible omisión de imagen.
 - Próximo: integrar el recurso original en M7, validar hash/tamaño, agregar pie contextual y modificar integrador para reproducibilidad/idempotencia.
 - Respaldos: M7 blob `f21d46006616373981628e0140f3aac1afb3920b`; script blob `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
+
+
+## MAN-CP-EXTRACTION-URL-DECODE-001 — checkpoint (2026-12-06)
+- Run `47685114685`: los artefactos `historical-pdf-media` (37), `docx-media-verified` (221) y `docx-media-nonstandard` (10) se publicaron correctamente; el job terminó FAILURE al preparar `manual-assets-current` porque un `src` con espacio estaba codificado como `%20`.
+- Respaldo workflow: blob `40d84ea73c404aa5650f172b167e164a76374e6a`.
+- Corrección: usar `urllib.parse.unquote` para decodificar el atributo `src` antes de obtener el nombre del archivo. Repetir el workflow y confirmar los tres artefactos.

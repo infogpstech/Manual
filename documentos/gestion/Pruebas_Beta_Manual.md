@@ -904,3 +904,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar hash SHA-256 y tamaño del PNG copiado.
 - [ ] Confirmar pie conserva «No es necesario cortar ningún cable» y limita el ejemplo al circuito representado.
 - [ ] Verificar que el integrador es idempotente y que no duplica la figura.
+
+
+### MAN-EXTRACTION-URL-DECODE-001
+- [x] Diagnosticar fallo de extracción: ruta `src` percent-encoded no se resolvió.
+- [ ] Repetir extracción y confirmar publicación de `manual-assets-current`.
+- [ ] Confirmar éxito completo del job y conservar artefactos de comparación.

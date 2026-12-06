@@ -534,6 +534,7 @@ jobs:
         run: |
           python - <<'PY'
           import csv, re, hashlib
+          from urllib.parse import unquote
           from pathlib import Path
           from shutil import copy2
           output = Path("extraccion/seleccionada/manual-assets-current")
@@ -545,7 +546,7 @@ jobs:
                   src_m = re.search(r"src=[\"']([^\"']+)[\"']", tag, flags=re.I)
                   if not src_m:
                       continue
-                  src = src_m.group(1).split("?")[0]
+                  src = unquote(src_m.group(1).split("?")[0])
                   if "../assets/images/" not in src and not src.startswith("assets/images/"):
                       continue
                   name = Path(src).name

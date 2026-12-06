@@ -94,3 +94,10 @@ Se descargó el artefacto corregido `historical-pdf-media` del run `47682674969`
 ## Preparación del cotejo cruzado (2026-12-06)
 - Se verificó que el workflow incluye los tres artefactos necesarios: 221 medios DOCX verificados, 10 no estándar y assets de imagen referenciados por M1–M12.
 - El run anterior se ejecutó antes de incorporar estos pasos; se agregó un comentario marcador para que el próximo push ejecute la versión actualizada. No cambia la lógica de extracción ni los documentos fuente.
+
+
+## Incidencia — assets con espacio codificado (run 47685114685)
+- El job falló en `Prepare images referenced by current manual modules`: `modulos/modulo11.html` referencia `imagen%20st907_referencia_arnes2.png`, mientras el archivo del repositorio contiene espacio literal.
+- Los 37 PDF históricos, 221 DOCX verificados y 10 medios no estándar se publicaron antes del fallo.
+- Causa: el script no decodificaba percent-encoding de los atributos `src` HTML.
+- Corrección propuesta: `urllib.parse.unquote` previo a resolver el path. No modificar el nombre ni el archivo fuente.
