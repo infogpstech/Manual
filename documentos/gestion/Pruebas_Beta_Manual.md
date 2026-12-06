@@ -564,3 +564,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Publicar el WebP de image25 y verificar la recuperación del recurso en GitHub.
 - [ ] Ejecutar Beta responsive móvil/escritorio en navegador y dispositivo.
 - Nota: cotejo visual estático completado no equivale a reparación productiva ni aceptación Beta.
+
+
+### M3 — Parte III §§9–12 / inspección y comunicación
+- [x] Comparar inspección interior: paneles, parabrisas/polarizado, asientos/tapizados, herramientas y llanta de repuesto.
+- [x] Comparar inspección exterior: carrocería, daños, faros, retrovisores, insignias y neumáticos.
+- [x] Confirmar registro de anomalías en orden de trabajo.
+- [x] Confirmar comunicación de observaciones, teléfono de contacto y firma del cliente.
+- [x] Confirmar condición de completar inspección e informar al cliente antes de instalar.
+- [ ] Ejecutar Beta visual responsive móvil/escritorio y prueba práctica supervisada.
+- Nota: paridad documental/HTML estática completada; no equivale a aceptación Beta.
