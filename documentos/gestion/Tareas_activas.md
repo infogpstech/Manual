@@ -1519,3 +1519,6 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Avance adicional MAN-M7-IMG-SOURCE-001: M7 commit 0920620fbb737309e5b3d7472d7eaeed2d85d398 restituye criterios BCM y las configuraciones descritas para bloqueo de arranque (START y positivo del switch), condicionadas al diagrama exacto. Figuras originales de estos pasos pendientes.
 
 - Ajuste fino del recorte RY02: commit a2cd12dbb0779a6e2259970d4d791fcf08766284. La vista previa estática confirma la tabla completa sin el margen negro; navegador móvil/escritorio pendiente.
+
+
+- Avance adicional MAN-M7-IMG-SOURCE-001: M7 commit 5d6251761d10c71cf7b7d1038e47cd1e28309932 amplía el procedimiento Kill Switch (entrada/salida, recorrido CDI/ECU, calibre y ruta) y la señal de ahogador/CDI con relé de interfaz y condiciones seguras de comprobación. Las figuras originales correspondientes continúan pendientes.
