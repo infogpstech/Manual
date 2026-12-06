@@ -1555,3 +1555,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se incorporaron criterios de interpretación de tensión, reemplazo por mismo tipo/amperaje y suspensión si el fusible vuelve a abrirse.
 - Se mantienen las precauciones de no medir continuidad en circuito energizado, no puentear fusibles y no recomendar desconexión de batería.
 - Archivo: `modulos/modulo7.html`; comparación contra respaldo PASS; M8 sin cambios.
+
+
+## 2026-12-06 — prueba temporal de alimentación por ignición en M8
+- Se añadió en §8.4.4 una prueba temporal y opcional para evaluar el comportamiento del GPS durante el estacionamiento.
+- Se condicionó al modelo/firmware y autorización, con coordinación de Monitoreo, advertencia de funciones que pueden dejar de operar y restauración/verificación al finalizar.
+- Archivo: `modulos/modulo8.html`; comparación contra respaldo PASS; sin cambios de cableado, pines, imágenes, estilos o scripts.
