@@ -1175,3 +1175,13 @@
 - Backup exacto de M2 creado en `documentos/gestion/respaldo_MAN-M2-SPK-001/modulo2.html`, blob `a56008b09d2fad56e9d96b68a7bc11328bc30f7e`.
 - Auditoría: `Auditoria_MAN-M2-SPK-001.md`; plan: `Plan_MAN-M2-SPK-001.md`.
 - Siguiente: añadir una precisión acotada en el párrafo de ubicación, sin crear puntos de montaje universales ni alterar otros apartados.
+
+
+## MAN-CP-M2-SPK-001 — implementación del soporte del parlante (2026-12-06)
+- Commit de auditoría/respaldo: `e2acb78ac7b3afe2e197cf422b7e85c0ae5a24c4`.
+- M2 §2.3.4 precisa fijación al bastidor principal o al tubo/soporte metálico fijo que sostiene el tablero, cuando el diseño del vehículo lo permita.
+- Se conserva la propagación del sonido y la exclusión de paneles plásticos móviles/desmontables. No se prescriben puntos universales ni perforaciones.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-001/modulo2.html`, blob `a56008b09d2fad56e9d96b68a7bc11328bc30f7e`.
+- Diff: un párrafo sustituido; cero cambios ajenos. Code Review focalizado PASS.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar el cotejo de candidatos confirmados de las fuentes generales antes de auditoría visual global.

@@ -1901,3 +1901,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Omisión confirmada: especificar bastidor o soporte metálico fijo que sostiene el tablero; el módulo ya prohíbe paneles móviles/desmontables y cubre propagación de sonido y acceso a mantenimiento.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-001/modulo2.html`; auditoría y plan específicos creados.
 - Próximo: añadir la precisión en un único párrafo, comparar diff y registrar Code Review/checkpoint en el mismo commit.
+
+
+### Cierre MAN-M2-SPK-001 — soporte estructural del parlante (2026-12-06)
+- [x] Precisar fijación al bastidor o soporte metálico fijo que sostiene el tablero, cuando el diseño lo permita.
+- [x] Mantener propagación del sonido y evitar paneles plásticos móviles/desmontables.
+- [x] Comparar contra backup: un párrafo sustituido, sin cambios ajenos.
+- [x] Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.

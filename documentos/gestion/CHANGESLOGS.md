@@ -1466,3 +1466,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2 §2.3.3 incorpora la preparación previa del micrófono unido al arnés y el aislamiento individual de las uniones.
 - Se preservan las técnicas mencionadas en la fuente como referencias condicionadas; no se convierten en métodos universales ni sustituyen el estándar mecánico automotriz vigente de M4.
 - Cambio limitado a un párrafo; sin modificaciones de imágenes, estructura externa, CSS o JavaScript.
+
+
+## 2026-12-06 — completar ubicación y fijación del parlante en M2
+- M2 §2.3.4 especifica el bastidor o soporte metálico fijo del tablero como estructura de fijación cuando el diseño del vehículo lo permita.
+- Se conserva la propagación del sonido y se excluyen paneles plásticos móviles/desmontables.
+- Cambio limitado a un párrafo; sin modificaciones de imágenes, CSS o JavaScript.

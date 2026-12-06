@@ -28,3 +28,13 @@ Añadir al párrafo de ubicación que, cuando la configuración del vehículo lo
 ## Estado
 
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.4 actualiza únicamente el párrafo de ubicación: precisa la fijación al bastidor principal o al tubo/soporte metálico fijo que sostiene el tablero, cuando el diseño del vehículo lo permita.
+- Se mantiene la propagación del sonido y se prohíbe fijar el parlante a paneles plásticos móviles o desmontables. No se indican puntos universales, perforaciones ni instrucciones de desmontaje.
+- Diff productivo: un párrafo sustituido; cero bloques eliminados; sin cambios de imágenes, IDs, enlaces, CSS, JavaScript ni otras secciones.
+- Code Review focalizado: PASS. Al revertir únicamente el párrafo nuevo se recupera exactamente el contenido del respaldo.
+- Inspección estática del bloque y su contexto: PASS. No se ejecutaron pruebas de navegador, físicas ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.
