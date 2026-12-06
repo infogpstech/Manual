@@ -132,3 +132,13 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [x] Mantener QR originales y asociar enlaces decodificados a sus videos.
 - [ ] Confirmar que los 26 assets se publicaron en Git y que cada referencia HTML resuelve.
 - [ ] Revisar integridad de contenido textual Parte V frente al DOCX/PDF (la auditoría editorial global sigue pospuesta hasta cerrar todas las fuentes).
+
+
+## Cierre de medios originales Parte V — 2026-12-06
+- [x] Integrar y publicar los 31 medios originales de Parte V en sus contextos M7; 26 nuevos binarios copiados sin transformación y cinco recursos previamente migrados.
+- [x] Verificar SHA-256 de los 26 medios copiados y los cinco medios ya existentes según auditorías previas.
+- [x] Confirmar 31/31 nombres requeridos presentes en HTML, 0 referencias faltantes; 48 referencias/44 nombres únicos.
+- [x] Conservar las apariciones repetidas image4, image13 e image24, además de los cuatro QR y sus destinos decodificados.
+- [x] Añadir el texto contextual del caso Ford Territory híbrido y la figura de bobina IG1.
+- [ ] Paridad textual completa Parte V frente a DOCX y PDF; se verificará dentro de la matriz global antes de modo auditor/editor.
+- [ ] Auditoría visual comparativa manual móvil/escritorio, pospuesta hasta completar las 14 fuentes.

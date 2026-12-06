@@ -223,3 +223,10 @@ Base protegida: `main` (NO MODIFICAR).
 - Los QR 10/11/12/29 se mantienen como imágenes escaneables y enlaces a sus destinos decodificados.
 - Se amplió el ejemplo Ford Territory híbrido para incluir el acceso a la fusilera y la referencia del negativo de bobina IG1, limitada al caso documentado.
 - Próximo: confirmar ejecución del integrador y commit con los 26 archivos; revisar referencias rotas estáticamente y continuar con otras fuentes. No iniciar todavía auditoría visual global.
+
+
+## MAN-M7-IMG-SOURCE-001 — cierre de medios Parte V (2026-12-06)
+- **Estado: MEDIOS COMPLETADOS.** 31/31 imágenes fuente de Parte V están representadas en M7; 26 nuevos recursos publicados en `9c933f6bbe47d19066338f135c2effcc0760c3a4`, cinco recursos ya existentes verificados en sus auditorías.
+- Verificación estática: 48 referencias de imagen, 44 nombres únicos, cero rutas requeridas ausentes. Se conservan las repeticiones de origen y los cuatro QR.
+- HTML5 conformance SUCCESS (`47669742505`); extracción SUCCESS (`47669742439`).
+- No equivale a paridad textual completa ni a auditoría visual final. Continúan pendientes el cotejo de texto Parte V con DOCX/PDF y la migración de las otras fuentes.

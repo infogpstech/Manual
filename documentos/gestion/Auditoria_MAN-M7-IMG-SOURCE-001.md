@@ -183,3 +183,14 @@ Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota T
 - Se añade el texto contextual del ejemplo Ford Territory híbrido: acceso a la parte posterior de la fusilera y referencia al conductor negativo de la bobina del relé IG1, condicionado a diagrama y variante exactos.
 - No se inicia auditoría visual comparativa global; la colocación de figuras responde a su contexto fuente y queda pendiente la fase editorial/visual posterior a la migración integral.
 - Pendiente: ejecución del workflow, confirmación de los 26 binarios, rutas HTML válidas y commit automático.
+
+
+## Cierre de migración de medios Parte V en M7 (2026-12-06)
+- **Resultado:** 31/31 medios originales de Parte V representados en M7, con hashes fuente verificados y correspondencia contextual registrada.
+- Se publicaron 26 recursos originales adicionales (image1–13, image18–30) en bytes originales, sin recorte ni conversión. Commit de los assets: `9c933f6bbe47d19066338f135c2effcc0760c3a4`.
+- Los cinco restantes ya estaban migrados: image14 `m7_testigo_motor.webp` (hash fuente validado por MAN-UX-PARTV-IMG-006C), image15/16/17 (Ford Territory) e image31 (Honda Africa Twin).
+- Verificación HTML estática: 48 referencias de imagen, 44 nombres únicos; 31/31 recursos requeridos presentes; cero referencias faltantes. Repeticiones conservadas: image4, image13 e image24, dos apariciones cada una. Los cuatro QR se conservan y sus destinos se enlazan.
+- Se incorporó el ejemplo contextual Ford Territory híbrido y su fotografía de intervención sobre el negativo de bobina IG1.
+- Workflow HTML5 conformance `47669742505`: SUCCESS. El workflow de extracción `47669742439`: SUCCESS.
+- **Alcance no cubierto:** no se declara auditoría visual manual, comparación de proporciones/dimensiones con Word/PDF ni QA móvil/escritorio final. La auditoría global sigue aplazada hasta terminar la migración de las 14 fuentes.
+- Estado de esta sub-tarea: **MEDIOS PARTE V EN M7 COMPLETADOS**; paridad textual Parte V y migración integral global siguen abiertas.

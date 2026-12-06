@@ -604,3 +604,12 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — medios Parte V completados (2026-12-06)
+- Commit de medios M7: `9c933f6bbe47d19066338f135c2effcc0760c3a4`; 26 assets originales nuevos publicados.
+- Cobertura de medios Parte V: 31/31 presentes (image14, image15, image16, image17 e image31 ya existían; image1–13 e image18–30 añadidas). SHA-256 de los 26 nuevos recursos verificados contra el manifiesto de extracción.
+- HTML M7: 48 referencias, 44 nombres únicos, cero referencias requeridas faltantes; image4, image13 e image24 conservan dos apariciones; los cuatro QR se conservan con enlaces.
+- Workflow HTML5 conformance `47669742505` SUCCESS y extracción `47669742439` SUCCESS.
+- La migración visual de Parte V queda completada; no se declara paridad textual total ni auditoría visual final. La migración integral de las 14 fuentes sigue abierta.
+- Próximo: corregir extracción/paridad para incluir las siete partes Word, PDF consolidado, dos PDF históricos y manuales GPS/Dashcam; después resolver omisiones de texto y medios en otras fuentes.

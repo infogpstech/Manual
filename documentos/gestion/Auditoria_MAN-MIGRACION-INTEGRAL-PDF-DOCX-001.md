@@ -87,3 +87,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Causa: el integrador ejecutaba `git push` sin sincronizar/rebasar previamente los cambios remotos. No se trata de una omisión de contenido del DOCX.
 - Corrección preparada: pull --rebase antes de publicar y hasta tres intentos de push, con error explícito si no se puede completar. Respaldo previo del script: blob `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
 - La extracción de texto, el mapeo de imágenes y la auditoría de medios del workflow sí completaron correctamente. La etapa Dashcam no se considera publicada hasta confirmar el commit de M12 y su contenido.
+
+
+## Actualización de alcance — figuras Parte V en M7 (2026-12-06)
+- Subtarea de medios Parte V en M7 completada: 31/31 imágenes originales representadas; 26 recursos nuevos publicados y cinco recursos previos con trazabilidad. Commit de publicación: `9c933f6bbe47d19066338f135c2effcc0760c3a4`.
+- Verificación estática de HTML: 48 referencias, 44 nombres únicos, cero referencias requeridas faltantes; repeticiones y QR conservados.
+- HTML5 conformance SUCCESS. Esto no cierra la paridad textual de Parte V ni la migración integral de las 14 fuentes. La auditoría visual comparativa se mantiene pospuesta.

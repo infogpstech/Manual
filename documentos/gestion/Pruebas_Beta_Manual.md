@@ -751,3 +751,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Preservar QR originales y sus enlaces de video; no sustituir los QR por el reproductor embebido.
 - [x] Mantener image13 compuesta como recurso original junto a los iconos lock/unlock individuales.
 - [ ] Tras la migración de todas las fuentes, realizar cotejo editorial y visual global contra Word/PDF.
+
+
+### MAN-M7-IMG-SOURCE-001 — medios Parte V publicados
+- [x] 31/31 imágenes fuente de Parte V representadas en M7 (26 nuevos recursos y cinco recursos previamente migrados).
+- [x] 48 referencias de imagen y 44 nombres únicos; cero referencias faltantes en el inventario requerido.
+- [x] Hashes fuente validados para los 26 archivos originales copiados; se conservan los cinco recursos previos con trazabilidad.
+- [x] QR de los cuatro videos conservados como imágenes y enlaces.
+- [ ] Paridad textual Parte V con DOCX/PDF.
+- [ ] Auditoría visual comparativa manual móvil/escritorio, que se realizará después de la migración integral.
