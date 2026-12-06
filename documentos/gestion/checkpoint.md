@@ -368,3 +368,4 @@
 - No se ejecutó prueba OEM, vehículo ni Beta física.
 - Ajuste posterior M7 commit `7151e761d6c3638423726c67a487f14c15828f8f`: el enlace de remisión desde §7.1 apunta ahora al ancla real de §7.5 (`m7-senales-push-start`).
 - Registro de tareas actualizado en `Tareas_activas.md` (commit `b56a304afeb94a58ed69b7102f0bbbb210c0d3e4`): cierre parcial del conflicto de relés M7; restantes puntos MAN-SRC-007 siguen abiertos.
+- Beta manual actualizada (commit `1246c59b6a480df61b292df142bf8d3af0b14cd8`): comprobaciones estáticas del bloque de relés marcadas; revisión visual desplegada y validación OEM/vehículo permanecen pendientes.
