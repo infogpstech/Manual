@@ -15,7 +15,7 @@ Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 
 | p.68 img001 | Fotografía de fusilera Ford Territory | Visualmente representada en `ford-territory-2025-fusilera-fisica.webp` |
 | p.68 img002, 1109 B | XObject negro; no aparece como contenido visible en el render completo de p.68 |
 | p.68 img003 | Diagrama de conexión de relé | Visualmente representado en `m7_rele_ignicion_bobina_diagrama.png` |
-| p.72 img002, 1585 B | XObject extraído negro; el render de p.72 muestra un QR legible, recuperado del render |
+| p.72 img002, 1585 B | XObject extraído negro; el render de p.72 muestra un QR legible y el destino fue decodificado. El primer asset tomó la fotografía; recorte corregido pendiente |
 | p.72 img003 | Fotografía de arnés de motocicleta Yamaha | Visualmente representada por `m7_moto_kill_switch_arnes.png`; el rótulo PDF añade Yamaha WR155 |
 | p.73 img001, 1173 B | XObject negro; no aparece como contenido visible en el render completo de p.73 |
 | p.73 img002 | Fotografía de señal en CDI | Visualmente representada por `m7_moto_cdi_senal_apagado.jpg` |
@@ -23,8 +23,8 @@ Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 
 
 ## Estado de verificación
 - Run `47678069602`: extracción SUCCESS; artefacto `main-pdf-m4-m7-media` publicado con 14 medios.
-- Los renders de página completa confirmaron tres XObjects sin contenido visible (p.41 img001, p.68 img002, p.73 img001). El recurso p.72 img002 sí corresponde a un QR visible; se decodificó como https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6.
-- Los recursos duplicados se documentan para evitar duplicación visual; los dos medios nuevos (p.41 img003 y p.42 img001) se mantienen pendientes de integración.
+- Los renders de página completa confirmaron tres XObjects sin contenido visible (p.41 img001, p.68 img002, p.73 img001). El recurso p.72 img002 corresponde a un QR visible y se decodificó como https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6. El primer PNG generado no era el QR; el siguiente run lo reemplazará con el recorte correcto.
+- Los recursos duplicados se documentan para evitar duplicación visual; los dos medios nuevos (p.41 img003 y p.42 img001) ya están integrados en M4.
 - No se publica ningún pinout como universal; se conserva el contexto específico de la fuente y el modelo.
 
 ## Cierre de cotejo PDF M4/M7 — MAN-PDF-MEDIA-M4-M7-001 (2026-12-06)

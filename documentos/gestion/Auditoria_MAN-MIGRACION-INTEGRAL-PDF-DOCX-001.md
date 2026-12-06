@@ -152,3 +152,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - El QR se decodificó como https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6 y se conserva como imagen escaneable más enlace.
 - Las imágenes Ford Territory y motocicleta restantes ya estaban representadas en M7; los XObjects sin contenido visible se documentan.
 - Migración del lote cerrada; Beta visual pendiente.
+
+
+## QA de base y corrección QR — 2026-12-06
+- QA HTML5 run 47680583377: ejecución completada; el informe registra 9 errores existentes (8 de estructura de listas/figuras M7 y 1 de jerarquía de encabezados M12), sin errores CSS/ESLint/Stylelint.
+- QA visual run 47680583399: navegación/teclado PASS; axe-core FAIL (4 violaciones); responsive FAIL (24 incidencias en 149 ejecuciones). El run precede a la integración final M4/M7.
+- Se detectó que el primer recorte QR Yamaha seleccionó la fotografía; integrador corregido para recortar la región QR desde el render completo.
+- Workflow añade artefacto selectivo de 37 medios PDF históricos para siguiente lote.

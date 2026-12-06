@@ -738,3 +738,10 @@
 - Los recursos duplicados se mantienen representados por assets existentes; los XObjects negros no visibles en página render se documentan.
 - Migración de este lote completada; Beta visual pendiente.
 - Siguiente: inspeccionar 37 medios únicos de los dos PDF históricos y continuar cotejo del PDF consolidado.
+
+
+## MAN-CP-PDF-M4-M7-QR-CORRECTION-001 — corrección de QR
+- El primer asset QR de Yamaha se generó desde el rectángulo de la fotografía; se detectó al inspeccionar el PNG. El script ahora recorta la región QR visible en el render completo de p.72 a 3x, con margen blanco.
+- El destino decodificado sigue siendo https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6. Asset corregido pendiente del siguiente run.
+- Se añadió workflow para publicar 37 medios históricos (11 + 26).
+- QA base run 47680583399: navegación PASS; axe-core FAIL (4 violaciones); responsive FAIL (24 incidencias). Repetir después de corregir QR.

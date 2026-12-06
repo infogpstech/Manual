@@ -5,11 +5,11 @@ import hashlib
 import shutil
 from pathlib import Path
 import fitz
+from PIL import Image
 
 ROOT = Path(".")
 PDF = ROOT / "documentos/fuentes/Manual Borrador.pdf"
 ASSETS = ROOT / "assets/images"
-QR_XREF = 607
 QR_URL = "https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6"
 QR_OUTPUT = ASSETS / "m7_yamaha_wr155_video_qr.png"
 SOURCE_MEDIA = [
@@ -54,14 +54,21 @@ def recover_yamaha_qr():
     if len(doc) < 72:
         raise SystemExit("BLOCKING: el PDF no contiene la página 72")
     page = doc[71]
-    rects = page.get_image_rects(QR_XREF)
-    rect = max(rects, key=lambda r: r.width * r.height) if rects else fitz.Rect(394, 388, 577, 571)
-    pix = page.get_pixmap(matrix=fitz.Matrix(3, 3), clip=rect, alpha=False)
-    if pix.width < 400 or pix.height < 400:
-        raise SystemExit(f"BLOCKING: recorte QR insuficiente: {pix.width}x{pix.height}")
-    if len(set(pix.samples[0::3])) < 2:
-        raise SystemExit("BLOCKING: el recorte del QR continúa sin información visible")
-    QR_OUTPUT.write_bytes(pix.tobytes("png"))
+    # El XObject aislado del QR se extrae como negro. Se recupera el código
+    # desde el render completo de la página, no desde el rectángulo del XObject.
+    page_pix = page.get_pixmap(matrix=fitz.Matrix(3, 3), alpha=False)
+    rendered = Image.frombytes("RGB", (page_pix.width, page_pix.height), page_pix.samples)
+    # Región QR verificada visualmente y decodificada en el render a 1.25x;
+    # coordenadas escaladas a 3x con margen blanco para conservar la zona quieta.
+    qr = rendered.crop((1164, 1145, 1750, 1733))
+    if qr.width < 500 or qr.height < 500 or abs(qr.width - qr.height) > 5:
+        raise SystemExit(f"BLOCKING: recorte QR insuficiente: {qr.width}x{qr.height}")
+    gray = qr.convert("L")
+    histogram = gray.histogram()
+    binary_pixels = sum(histogram[:60]) + sum(histogram[196:])
+    if binary_pixels / (qr.width * qr.height) < 0.75:
+        raise SystemExit("BLOCKING: el recorte no parece contener el QR blanco/negro del PDF")
+    qr.save(QR_OUTPUT, format="PNG")
     result_hash = sha256(QR_OUTPUT.read_bytes())
     if QR_OUTPUT.stat().st_size < 5000:
         raise SystemExit("BLOCKING: el QR recuperado tiene un tamaño inesperadamente pequeño")
@@ -202,6 +209,47 @@ def update_records(image_hashes, qr_hash):
 - El QR se decodificó como {QR_URL} y se conserva como imagen escaneable más enlace.
 - Las imágenes Ford Territory y motocicleta restantes ya estaban representadas en M7; los XObjects sin contenido visible se documentan.
 - Migración del lote cerrada; Beta visual pendiente.
+""")
+    append_once("documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Corrección de recuperación del QR Yamaha WR155 — 2026-12-06",
+                f"""## Corrección de recuperación del QR Yamaha WR155 — 2026-12-06
+- La primera ejecución tomó el rectángulo de la fotografía y no el QR; se detectó al inspeccionar el asset generado.
+- Se corrigió el recorte: ahora se usa la región del código visible en el render completo de PDF p.72 a 3x, con margen blanco. La región se verificó y decodifica a {QR_URL}.
+- Nuevo SHA-256 del QR recuperado: {qr_hash}.
+- El enlace de M7 apunta al mismo destino decodificado. No se modifica el contenido del video ni se afirma que haya sido auditado externamente.
+""")
+    append_once("documentos/gestion/Plan_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Corrección de recuperación del QR Yamaha WR155 — 2026-12-06",
+                f"""## Corrección de recuperación del QR Yamaha WR155 — 2026-12-06
+- La primera ejecución tomó el rectángulo de la fotografía y no el QR; se detectó al inspeccionar el asset generado.
+- Se corrigió el recorte desde la región del código visible en el render completo de PDF p.72 a 3x, con margen blanco.
+- Nuevo SHA-256 del QR recuperado: {qr_hash}; destino decodificado: {QR_URL}.
+""")
+    append_once("documentos/gestion/checkpoint.md",
+                "## MAN-CP-PDF-M4-M7-QR-CORRECTION-001",
+                f"""## MAN-CP-PDF-M4-M7-QR-CORRECTION-001 — corrección de recorte QR
+- Se corrigió el asset QR: el primer recorte tomó la fotografía por un rectángulo de XObject incorrecto.
+- El recorte actual usa la región del QR en el render completo de PDF p.72 a 3x, con margen blanco; destino decodificado {QR_URL}.
+- SHA-256 actualizado: {qr_hash}.
+""")
+    append_once("documentos/gestion/CHANGESLOGS.md",
+                "## 2026-12-06 — corrección del QR Yamaha WR155",
+                f"""## 2026-12-06 — corrección del QR Yamaha WR155
+- Se corrigió el recorte del QR de p.72; la primera ejecución había seleccionado la fotografía por un rectángulo de XObject incorrecto.
+- El asset actual se obtiene del render completo de la página PDF y se conserva escaneable. SHA-256: {qr_hash}.
+""")
+    append_once("documentos/gestion/Tareas_activas_36.md",
+                "## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001",
+                f"""## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001
+- [x] Corregir el recorte QR Yamaha WR155 desde la región del código en el render completo de PDF p.72.
+- [x] Verificar que el QR decodifica al destino {QR_URL}.
+- [ ] Confirmar escaneo del QR desde la versión desplegada del manual.
+""")
+    append_once("documentos/gestion/Tareas_activas.md",
+                "## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001",
+                f"""## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001
+- Corregido el recorte QR Yamaha WR155 desde el render completo de PDF p.72; destino decodificado {QR_URL}.
+- Pendiente confirmar escaneo desde el manual desplegado.
 """)
     append_once("documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md",
                 "## PDF consolidado — lote M4/M7 pp.41–73",

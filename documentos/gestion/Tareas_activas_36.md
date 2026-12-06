@@ -327,3 +327,11 @@ Base protegida: `main` (NO MODIFICAR).
 - M4: añadidos extensión del arnés, cuatro puntos de localización, planificación de longitud y dos imágenes PDF originales.
 - M7: añadidos contextos Yamaha WR155 e Italika DM150; QR recuperado del render PDF y enlazado.
 - Recursos Ford Territory y motocicleta ya representados se mantienen sin duplicar; los XObjects negros no visibles en página se documentan.
+
+
+## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001 — corrección en curso
+- Se detectó que el primer asset QR Yamaha era la fotografía y no el código. El integrador fue corregido para recortar la región QR desde el render completo de p.72.
+- Pendiente confirmar el nuevo PNG, su hash y escaneo desde la versión desplegada.
+
+## MAN-HISTORICAL-PDF-MEDIA-001 — siguiente lote
+- Workflow actualizado para publicar 37 medios PDF únicos de los dos históricos (11 + 26). Inspección pendiente.

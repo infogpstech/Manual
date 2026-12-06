@@ -37,3 +37,8 @@ Los PDF históricos son versiones anteriores de contenido posteriormente revisad
 ## Resultado
 - Texto: revisión comparativa preliminar completada; sin cambios productivos.
 - Imágenes: pendiente; no declarar migración histórica completa hasta revisar los 37 recursos.
+
+
+## Preparación del artefacto de medios históricos (2026-12-06)
+- Workflow modificado para seleccionar y publicar los 37 medios PDF únicos de ambos históricos, con control de conteo y existencia de cada archivo.
+- Artefacto esperado: historical-pdf-media. Revisión de contacto, correspondencia y exclusiones pendientes.

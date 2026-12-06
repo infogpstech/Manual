@@ -1614,3 +1614,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Estado: migración textual/gráfica completada; Beta visual pendiente.
 - M4 integra extensión del arnés, puntos de conexión y figuras PDF de las páginas 41–42.
 - M7 añade los contextos Yamaha WR155/Italika DM150; QR recuperado del render PDF con enlace al video.
+
+
+## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001
+- El primer asset QR se generó con el rectángulo de la fotografía; el script fue corregido para usar el recorte del QR visible en el render completo de p.72.
+- Pendiente confirmar el asset corregido y su escaneo.
+
+## MAN-HISTORICAL-PDF-MEDIA-001
+- Se añadirá artefacto selectivo con 37 medios PDF únicos de los dos históricos para inspección visual.

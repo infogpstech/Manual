@@ -854,3 +854,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar la figura Yamaha WR155 y la figura Italika DM150 en M7.
 - [ ] Escanear el QR Yamaha WR155 desde el manual desplegado y confirmar que abre el video esperado.
 - [ ] Confirmar que las imágenes no generan desbordamiento horizontal.
+
+
+### Estado de QA automatizada de base — run 47680583399
+- Navegación/teclado: PASS.
+- axe-core: FAIL, 4 violaciones (estructura de listas/figuras en M7 y contraste en M10/M12/M2/M8); revisar en etapa de auditor/editor.
+- Responsive: FAIL, 24 incidencias en 149 ejecuciones; revisar artefacto y repetir después de la integración final M4/M7.
+- [ ] Confirmar QR Yamaha corregido y escaneable desde la versión desplegada.
+- [ ] Repetir QA HTML5, accesibilidad y responsive después del recorte corregido.

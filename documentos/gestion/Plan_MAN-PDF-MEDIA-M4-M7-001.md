@@ -14,7 +14,7 @@
 - p.68 img002 también es completamente negro (1109 B).
 
 ## Verificación obligatoria de recursos negros
-Los renders de página completa confirmaron que p.41 img001, p.68 img002 y p.73 img001 no contienen información visible. El XObject p.72 img002 se extraía negro, pero el render de la página muestra un QR legible; fue decodificado y se recupera desde el render original.
+Los renders de página completa confirmaron que p.41 img001, p.68 img002 y p.73 img001 no contienen información visible. El XObject p.72 img002 se extraía negro, pero el render de la página muestra un QR legible y se decodificó su destino. El primer asset generado tomó la fotografía por un rectángulo de XObject incorrecto; el script se corrigió para recortar la región QR del render completo.
 
 ## Implementación prevista
 1. Confirmar con renders la apariencia de los cuatro recursos negros.
@@ -24,10 +24,10 @@ Los renders de página completa confirmaron que p.41 img001, p.68 img002 y p.73 
 5. Actualizar registros y checkpoint en el commit de cierre.
 
 ## Estado
-La extracción selectiva y los renders de página completa completaron en run `47679120901`. Se confirmó la correspondencia visual de los recursos existentes y se identificaron dos imágenes PDF nuevas para M4, el contexto Yamaha WR155 y el QR del video. Integración automática preparada; Beta visual pendiente.
+La extracción selectiva y los renders de página completa completaron en run `47679120901`. Se confirmó la correspondencia visual de los recursos existentes y se identificaron dos imágenes PDF nuevas para M4, el contexto Yamaha WR155 y el QR del video. Integración M4/M7 ejecutada; el QR debe reemplazarse por el recorte corregido en el siguiente run. Beta visual pendiente.
 
 ## Cierre de integración — 2026-12-06
 - Texto e imágenes de extensión/tendido del arnés de páginas 41–42 integrados en M4.
-- Yamaha WR155 e Italika DM150 identificados como ejemplos específicos en M7; QR de Yamaha recuperado del render PDF y enlazado.
+- Yamaha WR155 e Italika DM150 identificados como ejemplos específicos en M7; QR de Yamaha identificado y enlazado; el asset se corrige desde el render completo porque el primer recorte tomó la fotografía.
 - Recursos restantes cotejados como duplicados de assets existentes o sin contenido visible en la página renderizada.
 - Migración del lote completada. Pendiente Beta visual móvil/escritorio y verificación de lectura del QR desplegado.

@@ -1097,3 +1097,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - modulos/modulo7.html: añadidos contextos Yamaha WR155 e Italika DM150; QR recuperado y enlazado.
 - Assets: m4_puntos_conexion_arnes.jpg, m4_ruta_cableado_puerta_estribo.jpg, m7_yamaha_wr155_video_qr.png. SHA-256 QR: ca644a5e30dbea1508bb4d292ba5ab089e89266ad2318d4ed554086b46edc5ce.
 - Script de integración reproducible: scripts/integrar_medios_pdf_m4_m7.py.
+
+
+## 2026-12-06 — corrección QR y siguiente lote histórico
+- Se detectó que el primer recorte QR Yamaha tomó la fotografía en lugar del código; integrador corregido para recortar la región del QR desde el render completo de PDF p.72.
+- Se añadió al workflow la publicación selectiva de 37 medios PDF únicos de los dos PDF históricos.
+- QA base run 47680583399: navegación PASS; axe-core FAIL (4 violaciones); responsive FAIL (24 incidencias). Pendiente repetir tras la corrección.

@@ -27,3 +27,8 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 - Cotejo textual preliminar: completado a nivel de página/sección; sin nuevas instrucciones exclusivas confirmadas.
 - Cotejo visual: pendiente de artefacto selectivo de 37 medios únicos.
 - No se inicia aún auditoría visual/editorial global.
+
+
+## Preparación de medios (2026-12-06)
+- Se añadió al workflow el artefacto historical-pdf-media para publicar exactamente 37 medios PDF únicos (11 del histórico I y 26 del histórico II), con índice TSV y verificación de archivos.
+- La inspección visual de los 37 medios queda pendiente; no se declara la migración histórica completa.

@@ -235,3 +235,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 ## PDF consolidado — lote M4/M7 pp.41–73
 - Se preparó integración reproducible para añadir texto e imágenes de extensión/tendido del arnés (M4), contextos Yamaha WR155/Italika DM150 y QR de video (M7).
 - Artefactos de medios y renders revisados; publicación final pendiente del workflow de integración.
+
+
+## Corrección QR y lote histórico (2026-12-06)
+- El recorte QR de Yamaha fue corregido en el integrador tras detectar que la primera ejecución seleccionó la fotografía; falta confirmar el nuevo PNG.
+- Se añade el artefacto selectivo de 37 medios PDF históricos (11 + 26) para su cotejo.
+- QA automatizada de base: navegación PASS, accesibilidad FAIL (4 violaciones) y responsive FAIL (24 incidencias). Repetir tras la corrección y antes de auditoría visual global.
