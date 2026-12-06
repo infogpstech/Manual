@@ -766,3 +766,9 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-HISTORICAL-PDF-MEDIA-001 — corrección de colisión
+- El primer artefacto historical-pdf-media contenía 37 filas de índice pero 36 archivos por colisión entre p009_img002 de los dos PDF.
+- Workflow corregido: prefijos exactos según documento y validación de 37 nombres/archivos únicos. Repetir publicación antes de inspeccionar.
+- M7 incorpora rótulo de procedencia del manual de usuario Ford Territory 2025 en F29; queda por cotejar el orden PDF F29→RY02 frente a Word/M7 RY02→F29.

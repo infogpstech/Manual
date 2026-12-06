@@ -121,7 +121,9 @@ def update_m7(qr_hash):
     new_caption = "<figcaption>Ejemplo de localización del conductor de salida del botón de apagado en Yamaha WR155; verifique función y calibre en la versión atendida.</figcaption>"
     old_shock = "<figcaption>Ejemplo de señal de apagado en CDI; el color del conductor solo corresponde al caso representado.</figcaption>"
     new_shock = "<figcaption>Ejemplo de señal al ahogador (Shock) en Italika DM150; el cable y el conector corresponden únicamente al caso representado.</figcaption>"
-    for old, new in ((old_alt, new_alt), (old_caption, new_caption), (old_shock, new_shock)):
+    old_ford = "<figcaption>Ford Territory 2025: F29 de 10 A figura como fusible principal de encendido bajo el capó.</figcaption>"
+    new_ford = "<figcaption>Información obtenida del manual de usuario del vehículo Ford Territory 2025. F29 de 10 A figura como fusible principal de encendido bajo el capó.</figcaption>"
+    for old, new in ((old_alt, new_alt), (old_caption, new_caption), (old_shock, new_shock), (old_ford, new_ford)):
         if old in html:
             html = html.replace(old, new, 1)
         elif new not in html:
@@ -250,6 +252,48 @@ def update_records(image_hashes, qr_hash):
                 f"""## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001
 - Corregido el recorte QR Yamaha WR155 desde el render completo de PDF p.72; destino decodificado {QR_URL}.
 - Pendiente confirmar escaneo desde el manual desplegado.
+""")
+    append_once("documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Caption PDF Ford Territory 2025 — 2026-12-06",
+                """## Caption PDF Ford Territory 2025 — 2026-12-06
+- Se preservó el rótulo de la página PDF que identifica la información como obtenida del manual de usuario del Ford Territory 2025; se añadió a la figura F29 ya integrada.
+- El orden visual de las figuras difiere entre PDF y Word: el PDF presenta F29 antes de RY02; M7 conserva el orden Word (RY02 antes de F29). Registrar para comparación visual/editorial, sin reordenar en esta etapa.
+""")
+    append_once("documentos/gestion/Plan_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Caption PDF Ford Territory 2025 — 2026-12-06",
+                """## Caption PDF Ford Territory 2025 — 2026-12-06
+- Añadido el rótulo fuente del manual de usuario Ford Territory 2025 a la figura F29.
+- Se registra una diferencia de orden: PDF F29→RY02; Word/M7 RY02→F29. Se conserva el orden Word para revisión en la etapa auditor/editor.
+""")
+    append_once("documentos/gestion/checkpoint.md",
+                "## MAN-CP-PDF-FORD-CAPTION-001",
+                """## MAN-CP-PDF-FORD-CAPTION-001
+- M7 conserva el rótulo fuente del manual de usuario Ford Territory 2025 en la figura F29.
+- Diferencia pendiente de cotejo visual: el PDF ordena F29 antes de RY02; el Word/M7 ordena RY02 antes de F29. No reordenar hasta la etapa auditor/editor.
+""")
+    append_once("documentos/gestion/CHANGESLOGS.md",
+                "## 2026-12-06 — rótulo PDF Ford Territory",
+                """## 2026-12-06 — rótulo PDF Ford Territory
+- M7: se añadió a la figura F29 el rótulo de procedencia del manual de usuario Ford Territory 2025.
+- Se registró para auditoría la diferencia de orden de figuras PDF/Word (F29→RY02 frente a RY02→F29).
+""")
+    append_once("documentos/gestion/Tareas_activas_36.md",
+                "## MAN-PDF-FORD-TERRITORY-CAPTION-001",
+                """## MAN-PDF-FORD-TERRITORY-CAPTION-001
+- [x] Incorporar el rótulo de procedencia del manual de usuario Ford Territory 2025 en la figura F29.
+- [ ] Comparar en auditoría visual el orden PDF F29→RY02 con el orden Word/M7 RY02→F29 y resolver si procede.
+""")
+    append_once("documentos/gestion/Tareas_activas.md",
+                "## MAN-PDF-FORD-TERRITORY-CAPTION-001",
+                """## MAN-PDF-FORD-TERRITORY-CAPTION-001
+- Añadido el rótulo del manual de usuario Ford Territory 2025 a la figura F29.
+- Pendiente cotejar la diferencia de orden de figuras PDF/Word.
+""")
+    append_once("documentos/gestion/Pruebas_Beta_Manual.md",
+                "### M7 — Ford Territory 2025: procedencia y orden de figuras",
+                """### M7 — Ford Territory 2025: procedencia y orden de figuras
+- [ ] Confirmar que el rótulo de procedencia del manual de usuario Ford Territory 2025 aparece junto a F29.
+- [ ] Comparar el orden de figuras con PDF y Word; no modificarlo sin cerrar el cotejo de ambas fuentes.
 """)
     append_once("documentos/gestion/Plan_migracion_completa_Word_y_auditoria_imagenes.md",
                 "## PDF consolidado — lote M4/M7 pp.41–73",

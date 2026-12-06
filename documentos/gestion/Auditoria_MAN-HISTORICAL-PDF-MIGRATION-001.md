@@ -42,3 +42,9 @@ Los PDF históricos son versiones anteriores de contenido posteriormente revisad
 ## Preparación del artefacto de medios históricos (2026-12-06)
 - Workflow modificado para seleccionar y publicar los 37 medios PDF únicos de ambos históricos, con control de conteo y existencia de cada archivo.
 - Artefacto esperado: historical-pdf-media. Revisión de contacto, correspondencia y exclusiones pendientes.
+
+
+## Corrección de nombres del artefacto histórico (2026-12-06)
+- El primer artefacto registró 37 filas pero publicó 36 archivos: el sufijo endswith("I.pdf") asignó ambos documentos al prefijo historico_I y una imagen se sobrescribió.
+- Workflow corregido para comparar el nombre completo del documento, comprobar nombres únicos y exigir que el número de archivos publicados coincida con el inventario.
+- Se repetirá la publicación antes de iniciar el cotejo visual; el artefacto anterior no se considera completo.

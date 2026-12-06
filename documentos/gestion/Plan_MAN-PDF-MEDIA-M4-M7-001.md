@@ -41,3 +41,8 @@ La extracción selectiva y los renders de página completa completaron en run `4
 - La primera ejecución tomó el rectángulo de la fotografía y no el QR; se detectó al inspeccionar el asset generado.
 - Se corrigió el recorte desde la región del código visible en el render completo de PDF p.72 a 3x, con margen blanco.
 - Nuevo SHA-256 del QR recuperado: 04bddb72e6c61806dd1e1aa7257e63a15b98662a2bc1cf116d8ab3cc7e079d84; destino decodificado: https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6.
+
+
+## PDF p.67 — rótulo Ford Territory (2026-12-06)
+- Se añade a la figura F29 el rótulo de procedencia «Información obtenida del manual de usuario del vehículo Ford Territory 2025».
+- Diferencia de orden para la auditoría visual: el PDF presenta F29 antes de RY02; el Word y M7 mantienen RY02 antes de F29. Se conserva por ahora el orden de Word y se deja registrada la discrepancia.

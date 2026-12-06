@@ -340,3 +340,12 @@ Base protegida: `main` (NO MODIFICAR).
 ## MAN-PDF-MEDIA-M4-M7-QR-CORRECTION-001 — incidencia del workflow
 - Run 47681791751: el recorte QR se generó, pero el integrador falló al registrar dimensiones por NameError (referencia residual a pix.width/pix.height). Script corregido a qr.width/qr.height; pendiente repetir.
 - El artefacto historical-pdf-media quedó omitido por el fallo anterior; volverá a generarse tras corregir.
+
+
+## MAN-HISTORICAL-PDF-MEDIA-001 — corrección de artefacto
+- El primer ZIP tenía 37 filas en el índice, pero solo 36 archivos por colisión de nombre entre p009_img002 de ambos históricos.
+- Workflow corregido con prefijos exactos I/II y comprobación de unicidad; repetir antes de revisar.
+
+## MAN-PDF-FORD-TERRITORY-CAPTION-001
+- [x] Añadir rótulo de procedencia del manual de usuario Ford Territory 2025 a la figura F29.
+- [ ] Revisar en auditoría visual la diferencia de orden PDF (F29→RY02) y Word/M7 (RY02→F29).

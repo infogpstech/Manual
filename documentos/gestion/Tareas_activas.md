@@ -1642,3 +1642,10 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+## MAN-HISTORICAL-PDF-MEDIA-001 — corrección de artefacto
+- El primer ZIP publicó 36 archivos para 37 filas por colisión de nombre entre ambos documentos; el workflow ya se corrigió para usar prefijos exactos y verificar unicidad.
+
+## MAN-PDF-FORD-TERRITORY-CAPTION-001
+- Añadido el rótulo de procedencia del manual de usuario Ford Territory 2025 a la figura F29; orden PDF/Word pendiente de cotejo visual.

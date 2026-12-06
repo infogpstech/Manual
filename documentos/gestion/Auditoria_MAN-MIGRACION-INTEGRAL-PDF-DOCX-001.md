@@ -164,3 +164,8 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 ## Incidencia de integrador QR y artefacto histórico — 2026-12-06
 - Run 47681791751: el integrador PDF M4/M7 generó el recorte QR y falló posteriormente por NameError en el log (pix.width/pix.height). El script se corrigió a qr.width/qr.height.
 - El paso de publicación de 37 medios históricos quedó skipped debido al fallo. Se repetirá tras la corrección.
+
+
+## PDF p.67 — caption y orden de imágenes Ford Territory (2026-12-06)
+- M7 incorpora el rótulo de procedencia del manual de usuario Ford Territory 2025 junto a la figura F29.
+- Se conserva el orden de Word/M7 (RY02→F29), aunque el PDF presenta F29→RY02. Esta diferencia queda pendiente para la fase de auditor/editor.

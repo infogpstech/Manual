@@ -868,3 +868,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que el recorte QR corregido se genera y se registra sin error.
 - [ ] Confirmar publicación del artefacto historical-pdf-media con 37 recursos.
 - [ ] Repetir HTML5/Pages y QA visual después del commit final.
+
+
+### M7 — Ford Territory 2025: procedencia y orden de figuras
+- [ ] Confirmar que el rótulo de procedencia del manual de usuario Ford Territory 2025 aparece junto a F29.
+- [ ] Comparar el orden de figuras con PDF y Word; no modificarlo sin cerrar el cotejo de ambas fuentes.

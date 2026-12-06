@@ -1130,3 +1130,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — corrección del QR Yamaha WR155
 - Se corrigió el recorte del QR de p.72; la primera ejecución había seleccionado la fotografía por un rectángulo de XObject incorrecto.
 - El asset actual se obtiene del render completo de la página PDF y se conserva escaneable. SHA-256: 04bddb72e6c61806dd1e1aa7257e63a15b98662a2bc1cf116d8ab3cc7e079d84.
+
+
+## 2026-12-06 — rótulo PDF Ford Territory
+- M7: se añadió a la figura F29 la procedencia del manual de usuario del vehículo Ford Territory 2025.
+- Se registró para auditoría la diferencia de orden de figuras PDF/Word (PDF F29→RY02; Word/M7 RY02→F29).

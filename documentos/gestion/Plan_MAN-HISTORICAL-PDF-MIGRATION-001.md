@@ -37,3 +37,9 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 ## Incidencia de ejecución del artefacto (2026-12-06)
 - El run 47681791751 se detuvo en el integrador M4/M7 por un NameError en el log del QR, antes de preparar/publicar los 37 medios históricos.
 - Se corrigió la variable de dimensiones y el siguiente run debe publicar el artefacto historical-pdf-media.
+
+
+## Corrección de nombres del artefacto histórico (2026-12-06)
+- El primer artefacto registró 37 filas pero publicó 36 archivos: el sufijo endswith("I.pdf") asignó ambos documentos al prefijo historico_I y una imagen se sobrescribió.
+- Workflow corregido para comparar el nombre completo del documento, comprobar nombres únicos y exigir que el número de archivos publicados coincida con el inventario.
+- Se repetirá la publicación antes de iniciar el cotejo visual; el artefacto anterior no se considera completo.

@@ -246,3 +246,8 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 ## Estado de ejecución del lote M4/M7 e históricos (2026-12-06)
 - El primer run del script corregido falló al registrar las dimensiones del QR por una variable residual; el script ya está corregido.
 - El artefacto de 37 medios históricos no se publicó en ese run; permanece pendiente de repetición.
+
+
+## Actualización de trazabilidad PDF M4/M7 e históricos (2026-12-06)
+- M7: se añadió el rótulo de procedencia del manual de usuario Ford Territory 2025 junto a F29. Se registra diferencia de orden entre PDF (F29→RY02) y Word/M7 (RY02→F29) para auditoría visual.
+- Histórico: el primer artefacto registró 37 filas pero publicó 36 archivos por colisión de nombre entre ambos documentos; el workflow se corrigió con prefijos exactos y control de unicidad.

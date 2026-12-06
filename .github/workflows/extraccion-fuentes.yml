@@ -426,17 +426,22 @@ jobs:
                   source = Path(row["medio"])
                   if not source.is_file():
                       raise SystemExit(f"Missing historical PDF media: {source}")
-                  prefix = "historico_I" if row["documento"].endswith("I.pdf") else "historico_II"
+                  prefix = "historico_I" if row["documento"] == "historico/Manual Borrador I.pdf" else "historico_II"
                   target_name = prefix + "__" + source.name
                   copy2(source, output / target_name)
                   selected.append({**row, "archivo_publicado": target_name})
           if len(selected) != 37:
               raise SystemExit(f"Expected 37 unique historical PDF media, got {len(selected)}")
+          names = [row["archivo_publicado"] for row in selected]
+          if len(set(names)) != len(selected):
+              raise SystemExit("Historical PDF media filename collision detected")
           with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
               writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
               writer.writeheader()
               writer.writerows(selected)
-          print(f"Historical PDF media: {len(selected)}")
+          if len(list(output.glob("*"))) != len(selected) + 1:
+              raise SystemExit("Historical PDF media output file count does not match inventory")
+          print(f"Historical PDF media: {len(selected)} unique files")
           PY
       - name: Publish unique media from historical PDF sources
         uses: actions/upload-artifact@v4
