@@ -974,3 +974,19 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que el artefacto incluya los 11 medios que reporta la auditoría OOXML, sin omisiones.
 - [ ] Confirmar conversión visual de WDP/WMF/EMF y correspondencia con el contexto original.
 - [ ] Comprobar que cada recurso útil esté representado en el módulo correcto o tenga una exclusión documentada.
+
+
+### MAN-HISTORICAL-PDF-CROSSCHECK-002 — verificación documental
+- [x] Artefacto histórico corregido contiene 37 medios únicos.
+- [x] Contrastar los 37 medios con 166 assets actuales; 36 coincidencias SHA-256 y un recurso único ya integrado en M7.
+- [x] Confirmar referencias de imagen de M1–M12 y registrar las decisiones en auditoría.
+- [x] Run de extracción 47693991502 SUCCESS.
+- [ ] Resolver contexto OOXML de las cuatro relaciones WDP pendientes antes de cerrar el lote DOCX.
+- [ ] En fase posterior, revisar visualmente orden, pies, escala y responsive de las figuras; esta prueba no reemplaza la migración.
+
+### MAN-DOCX-NONSTANDARD-OOXML-002 — verificación de medios
+- [x] Confirmar 11/11 relaciones WDP/WMF/EMF con estado REFERENCED.
+- [x] Confirmar 11/11 archivos presentes en el artefacto corregido.
+- [x] Confirmar duplicado binario Parte II hdphoto2 / Parte I hdphoto1 mediante SHA-256.
+- [ ] Recuperar contexto y destino de rId13, rId23, rId25 y rId27.
+- [ ] Verificar si el relé gris y las imágenes de relés/prueba eléctrica requieren integración adicional.
