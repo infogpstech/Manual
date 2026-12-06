@@ -1524,3 +1524,13 @@
 - Implementación M6 commit `6dbbb2402759d29e76523ca6841b59cdc9df2f08`; backup blob `6c9104e99cd06d92386bca2686b8bd5415f2d28c`.
 - HTML5, QA responsive y Pages para el commit de implementación están en ejecución al registrar este checkpoint.
 - Siguiente: continuar triage de candidatos PDF de menor puntuación/longitud y candidatos restantes Parte VII; luego cotejo gráfico de 14 fuentes.
+
+
+## MAN-CP-MAN-PARTE-VII-RELAY-CHATTER-001 — inicio de migración (2026-12-06)
+- HEAD de inicio de tarea: `07c360700d0d246dfc70531bf154cd637aad9a25`; rama `redesign/manual-ux-2026-11-30`; `main` protegida permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- Fuente: Parte VII, bloques 509–521; destino M7 §7.1.
+- Omisión confirmada: diagnóstico de zumbido/vibración del relé por ciclo repetitivo de activación y desactivación cuando la bobina depende del circuito conmutado.
+- Auditoría: `Auditoria_MAN-PARTE-VII-RELAY-CHATTER-001.md`; plan: `Plan_MAN-PARTE-VII-RELAY-CHATTER-001.md`.
+- Backup M7: blob `26dad755f40d03a6dba967e23123c6d09deea433`.
+- Alcance: añadir diagnóstico y criterios de verificación; no prescribir inversión universal de terminales ni cambiar topologías existentes.
+- Próximo: implementar el bloque, comparar con el respaldo y realizar Code Review focalizado.
