@@ -814,3 +814,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cotejados los párrafos 1–49 de Parte III (§§9–12) contra M3 §3.1.7–3.1.10.
 - Se confirmó cobertura de inspección interior/exterior, registro en orden de trabajo, comunicación al cliente, teléfono, firma y condición de inicio.
 - Sin cambios HTML/CSS/assets; Beta responsive y práctica siguen pendientes.
+
+
+## 2026-12-05 — MAN-CONTENT-PARITY-PART-III-PREINSTALL-001
+- M3: unificado el criterio de desconexión de batería bajo procedimiento OEM; no se aplica como regla automática y se mantienen precauciones para Honda, SRS/airbag y líneas sensibles.
+- M5: añadida precaución para no identificar CAN/coaxial/fibra óptica solo por apariencia y confirmar con documentación del fabricante antes de intervenir.
+- Respaldos por blob registrados en auditoría. Diff limitado a un párrafo de M3 y un elemento de lista de M5. Code Review y HTMLParser PASS; Beta física pendiente.
