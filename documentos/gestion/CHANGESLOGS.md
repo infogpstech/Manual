@@ -1165,3 +1165,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se confirmaron equivalentes actuales en M4 para p.41/p.42 y en M7 para advertencia, Ford Territory, Yamaha WR155 e Italika DM150. QR Yamaha recuperado del render, decodificado y coincidente con el enlace M7.
 - Pendiente: resolver posible figura exclusiva p.73 img003, contrastar cuatro recursos oscuros contra páginas completas y documentar discrepancia de orden Ford PDF/Word para la fase auditor/editor.
 - Pages build/deploy run `47683786933` SUCCESS.
+
+
+## 2026-12-06 — primera inspección visual de PDF históricos
+- Artefacto corregido `historical-pdf-media` del run `47682674969`: 37 imágenes únicas + índice, sin colisión de nombres. Hoja de contacto revisada.
+- Mapeo preliminar de figuras a M2–M7 documentado en `Auditoria_MAN-HISTORICAL-PDF-MIGRATION-001.md`.
+- Sigue pendiente el cotejo exacto contra 221 medios Word y assets M1–M12, además de 8 WDP y 2 WMF/EMF. No declarar migración visual histórica cerrada.

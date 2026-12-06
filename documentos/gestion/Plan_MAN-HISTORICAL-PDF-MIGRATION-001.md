@@ -49,3 +49,10 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 - Workflow ampliado para publicar 221 medios DOCX verificados, 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF) y todas las imágenes referenciadas actualmente por M1–M12 con índice de módulo/alt/hash.
 - Estos artefactos se compararán contra los 37 medios PDF históricos (11 del histórico I y 26 del histórico II) para identificar duplicados, omisiones reales y recursos obsoletos.
 - No se declarará la migración histórica cerrada hasta clasificar los 37 recursos y revisar los 10 formatos no estándar.
+
+
+## Primera pasada visual — artefacto histórico (2026-12-06)
+- Run fuente: `47682674969` SUCCESS. Artefacto `historical-pdf-media`: 37 archivos de imagen únicos + índice; hoja de contacto revisada.
+- Mapeo preliminar: histórico I → M2 (dispositivos/pines), M5 (herramientas/simbología), M4/M7 (referencia técnica/relés) y M3 (inspección interior). Histórico II → M3 (recepción e inspección), M5 (herramientas), M4 (empalmes/arnés), M6 (botón de pánico/ubicaciones) y M7 (fusilera/ignición).
+- La hoja de contacto permite reconocer el tema, pero no demuestra duplicación exacta. No marcar los 37 recursos como migrados ni como obsoletos todavía.
+- Próximo: comparación individual contra 221 medios Word verificados y referencias HTML actuales; revisar también 8 WDP y 2 WMF/EMF.

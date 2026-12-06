@@ -883,3 +883,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Resolver p.73 img003: comparar la variante de relé con los diagramas existentes y migrar si es exclusiva.
 - [ ] Revisar los cuatro recursos oscuros en el render de página completa para descartar pérdida de visualización.
 - [ ] Revisar orden de figuras Ford y responsive M4/M7 en la fase auditor/editor.
+
+
+### MAN-HISTORICAL-PDF-MIGRATION-001 — comparación visual
+- [x] Confirmar artefacto corregido con 37 imágenes únicas y revisar hoja de contacto.
+- [x] Asignar mapeo preliminar por página a M2–M7.
+- [ ] Cotejar uno a uno con los 221 medios Word y los assets M1–M12.
+- [ ] Revisar los 10 medios no estándar WDP/WMF/EMF.
+- [ ] Integrar las imágenes exclusivas vigentes o justificar cada exclusión.

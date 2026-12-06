@@ -1681,3 +1681,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Contrastar los cuatro recursos oscuros contra los renders completos de página para confirmar si son transparentes/decorativos o si la extracción individual los dañó.
 - [ ] En etapa auditor/editor, comparar orden PDF F29→RY02 contra Word/M7 RY02→F29; no reordenar durante migración.
 - [ ] Verificar QR y figuras M4/M7 en móvil/escritorio tras el cierre de migración.
+
+
+## MAN-HISTORICAL-PDF-MIGRATION-001 — primera pasada visual
+- [x] Descargar el artefacto corregido `historical-pdf-media` (run `47682674969`): 37 recursos únicos + índice.
+- [x] Revisar hoja de contacto y asignar tema/destino probable a cada grupo de imágenes de los PDF históricos.
+- [ ] Comparar los 37 medios individualmente contra 221 medios Word y assets M1–M12; similitud temática no equivale a duplicación exacta.
+- [ ] Resolver los 10 medios Word no estándar (8 WDP y 2 WMF/EMF).
+- [ ] Migrar medios históricos exclusivos vigentes que no estén en Word ni en HTML; documentar justificación si se excluye un elemento.

@@ -808,3 +808,11 @@
 - Diferencia registrada para auditoría/editoría: PDF ordena F29→RY02; Word/M7 RY02→F29. No reordenar aún.
 - Pages build/deploy run `47683786933` SUCCESS.
 - Siguiente: resolver el diagrama p.73 y los recursos oscuros; después continuar inspección de los 37 medios de los PDF históricos. No iniciar aún la auditoría visual/editorial global.
+
+
+## MAN-CP-HISTORICAL-PDF-MIGRATION-002 — checkpoint (2026-12-06)
+- Artefacto histórico corregido del run `47682674969` descargado e inspeccionado: 37 medios PDF únicos, sin colisión de nombres.
+- Hoja de contacto revisada y mapeo preliminar de temas a M2–M7 registrado en la auditoría histórica.
+- No se declara que los 37 recursos estén duplicados ni migrados: falta cotejo individual contra 221 medios DOCX y assets HTML actuales.
+- Pendientes: resolver 8 WDP y 2 WMF/EMF; integrar recursos exclusivos vigentes; justificar exclusiones/supersesiones; mantener la auditoría/editoría global aplazada hasta terminar la migración.
+- Siguiente: obtener el artefacto de comparación cruzada de medios DOCX verificados y sus índices; completar matriz por SHA/contenido visual.

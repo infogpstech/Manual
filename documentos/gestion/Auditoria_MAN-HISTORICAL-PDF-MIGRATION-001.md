@@ -54,3 +54,38 @@ Los PDF históricos son versiones anteriores de contenido posteriormente revisad
 - Workflow ampliado para publicar 221 medios DOCX verificados, 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF) y todas las imágenes referenciadas actualmente por M1–M12 con índice de módulo/alt/hash.
 - Estos artefactos se compararán contra los 37 medios PDF históricos (11 del histórico I y 26 del histórico II) para identificar duplicados, omisiones reales y recursos obsoletos.
 - No se declarará la migración histórica cerrada hasta clasificar los 37 recursos y revisar los 10 formatos no estándar.
+
+
+## Primera inspección visual de los 37 medios — 2026-12-06
+
+Se descargó el artefacto corregido `historical-pdf-media` del run `47682674969`. El ZIP contiene 37 imágenes únicas y un índice; no hay colisión entre documentos. Se generó hoja de contacto y se revisaron visualmente los 37 recursos. Esta primera pasada identifica tema y destino probable, pero no certifica duplicación exacta frente a los 221 medios DOCX: esa comparación cruzada sigue pendiente.
+
+### Mapeo preliminar por documento y páginas
+
+| PDF histórico | Página(s) / recursos | Contenido visual observado | Destino probable en manual actual |
+|---|---|---|---|
+| Histórico I | p.7 img001–002 | Fotografías de dispositivos GPS y equipo GMT100 | M2 — modelos y dispositivos |
+| Histórico I | p.9 img002 | Etiqueta/diagrama de identificación de conductores del dispositivo | M2 — identificación de pines |
+| Histórico I | p.10 img001 | Símbolo de tierra/masa | M5 — simbología y seguridad eléctrica |
+| Histórico I | p.14 img003–005 | Herramientas manuales de corte/pelado | M5 — herramientas |
+| Histórico I | p.17 img002 | Captura de referencia técnica/etiquetado de cableado | M4/M7 — confirmar por contexto de página |
+| Histórico I | p.21 img001 | Relés de referencia | M7 — relés e ignición |
+| Histórico I | p.24 img002–003 | Fotografías del interior y mandos del vehículo | M3 — inspección interior |
+| Histórico II | p.1 img001–003 | Vehículo para recepción, guantes y uniforme | M3 — recepción; M5 — equipo/herramientas de protección |
+| Histórico II | p.2 img002 | Objeto personal dentro del vehículo | M3 — inspección de pertenencias |
+| Histórico II | p.3 img001–003 | Comparación de probador, pinza y prueba eléctrica | M5 — herramientas y verificación |
+| Histórico II | p.4 img001–002; p.5 img001 | Tablero, empalme y referencia de manipulación del vehículo | M3/M4 — inspección y arnés |
+| Histórico II | p.8 img001; p.9 img002 | Herramientas para retirar molduras y palanca plástica | M5 — herramientas |
+| Histórico II | p.9 img003; p.11 img001 | Fusilera/relés y diagrama de relé | M7 — identificación y circuito de relé |
+| Histórico II | p.15 img002; p.17 img001–003; p.18 img003; p.19 img002–003 | Empalme, encintado, termocontráctil y conexiones de arnés | M4 — construcción y tendido del arnés |
+| Histórico II | p.20 img001 | Accesorio/herramienta eléctrica | M5/M6 — confirmar con el contexto textual exacto |
+| Histórico II | p.21 img002–003; p.22 img001 | Botón de pánico y ejemplos de ubicación en el vehículo | M6 — botón de pánico y ubicaciones |
+| Histórico II | p.25 img001 | Conexiones en zona de llave/ignición | M7 — identificación de señal de ignición |
+
+### Pendientes de la comparación cruzada
+1. Cotejar cada uno de los 37 recursos contra los 221 medios Word verificados y los assets actuales M1–M12 usando hashes y comparación visual; una similitud temática no basta para declarar duplicación.
+2. Revisar los 10 medios Word no estándar (8 WDP y 2 WMF/EMF) y convertirlos solo si el contenido visual se puede recuperar fielmente.
+3. Identificar cualquier imagen histórica que no exista en las fuentes Word actuales y decidir si es exclusiva, vigente y necesaria; conservarla si no hay prueba de obsolescencia.
+4. No retirar ni resumir imágenes por ser antiguas: registrar por separado los casos reemplazados por la fuente Word vigente.
+
+**Estado:** inspección visual preliminar completada; cotejo exacto e integración de diferencias todavía abiertos.
