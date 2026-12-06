@@ -1508,3 +1508,6 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - M7 depurado para retirar notas editoriales y referencias internas, commit e9edc15d97308e242cffb33de306f075a2f076f7.
 - Hallazgo de imagen: image17.png corresponde a una fotografía real de la fusilera del Ford Territory 2025. La fotografía no está integrada actualmente en assets/images; el HTML no debe referenciarla hasta que el archivo binario original se incorpore. Pendiente: transferir la imagen original sin recrearla, integrarla junto a RY02/F29 y revisar su presentación para corregir la visualización oscura/negra reportada.
 - La migración de figuras de bomba, ignición, BCM, START y motocicletas continúa ABIERTA.
+
+
+- Seguimiento Ford Territory 2025: corregido el margen negro de la tabla RY02 mediante recorte CSS en M7, commit 81bd001f78ca0f5f385e222f65ade622dadff149. La fotografía física de la fusilera fue inspeccionada y está correcta en el material original (755 × 947 px), pero el binario aún no está en assets/images. Incorporación y prueba visual quedan pendientes.
