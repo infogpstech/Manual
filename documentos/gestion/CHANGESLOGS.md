@@ -1242,3 +1242,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — evitar rebase sobre extracción temporal
 - Workflow de extracción: eliminar `git pull --rebase` en el paso de integración, ya que el directorio `extraccion/` contiene archivos generados no rastreados y bloquea el rebase.
 - El grupo de concurrencia serializa los runs; el push directo fast-forward evita sobrescrituras y fallará de forma segura si HEAD remoto cambió.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
