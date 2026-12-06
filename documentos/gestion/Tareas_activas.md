@@ -1734,3 +1734,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Integrar la imagen original junto al bloque de identificación de señales, con pie que aclare que es una referencia de acceso al conector y que la función de cada conductor debe confirmarse mediante diagrama y método no invasivo. No inferir funciones por color ni por la fotografía.
 - Modificar integrador para validar bytes/SHA e insertar la figura una sola vez.
 - Respaldo: M7 `f21d46006616373981628e0140f3aac1afb3920b`; script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
+
+
+## MAN-PDF-MEDIA-M4-M7-004 — implementar dos figuras fuente en M7
+- Estado: en implementación mediante integrador reproducible.
+- Recursos: PDF histórico II p.25 img001 (577,445 bytes; SHA-256 8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39) y PDF consolidado p.73 img003 (69,768 bytes; SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681).
+- Integrador: validar ambos medios por tamaño/hash, copiar a assets/images e insertar figuras una sola vez en el contexto correcto de M7.
+- Pruebas: integrador de Actions, referencias HTML, build Pages y verificación de imágenes/pies en Beta.
+- Respaldo: script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`; M7 `f21d46006616373981628e0140f3aac1afb3920b`.

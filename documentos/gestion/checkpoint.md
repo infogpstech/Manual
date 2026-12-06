@@ -860,3 +860,10 @@
 - También se integrará en M7 el diagrama PDF consolidado p.73 img003 con leyenda «No es necesario cortar ningún cable», manteniendo alcance específico.
 - Respaldos M7/script: `f21d46006616373981628e0140f3aac1afb3920b` / `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
 - Pendiente: actualizar integrador idempotente, integrar ambos recursos originales y ejecutar workflow/QA. 10 medios DOCX no estándar siguen abiertos.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-004 — inicio implementación (2026-12-06)
+- Respaldo script: `e0abe3e7547fecc81a503fb51b3a7924c0fce490`; respaldo M7: `f21d46006616373981628e0140f3aac1afb3920b`.
+- Se actualiza el integrador para incorporar dos recursos PDF no representados: foto del conector del interruptor (histórico II p.25) y diagrama de relé p.73.
+- Validación estricta de tamaño/SHA; inserción idempotente; pies limitan interpretación técnica y preservan leyendas fuente.
+- Siguiente: ejecutar workflow de extracción/integración, revisar los cambios automáticos, confirmar referencias y pruebas de despliegue.

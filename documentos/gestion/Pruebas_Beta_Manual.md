@@ -921,3 +921,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-PDF-MEDIA-M4-M7-003
 - [ ] Integrar diagrama original PDF consolidado p.73 img003 (69,768 bytes; SHA-256 `136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681`).
 - [ ] Conservar la leyenda «No es necesario cortar ningún cable» y limitarla al circuito representado.
+
+
+### MAN-PDF-MEDIA-M4-M7-004
+- [ ] Ejecutar integrador M4/M7 y validar tamaño/SHA de ambos recursos.
+- [ ] Confirmar las dos nuevas referencias de imagen en M7 sin duplicados.
+- [ ] Confirmar HTML5/Pages y ausencia de enlaces rotos.
+- [ ] Revisar ambas figuras y pies en móvil/escritorio.

@@ -1208,3 +1208,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Comparación SHA-256: 36/37 medios PDF históricos coinciden exactamente con assets web actuales; el único no coincidente es la foto del interruptor de encendido histórico II p.25 img001, que se integrará en M7 como referencia contextual.
 - Se decidió migrar también el diagrama de relé PDF consolidado p.73 img003 por sus leyendas adicionales; no sustituye los diagramas existentes.
 - Pendiente revisar 10 medios DOCX no estándar WDP/WMF/EMF y validar Beta visual.
+
+
+## 2026-12-06 — implementación de dos figuras PDF exclusivas en M7
+- scripts/integrar_medios_pdf_m4_m7.py: añade validación por bytes/SHA para la fotografía histórica del interruptor (p.25) y el diagrama de relé «No es necesario cortar ningún cable» (p.73).
+- El integrador agrega las figuras de forma idempotente, en los apartados de identificación 12V+/ACC/IGN/START y señal Shock, respectivamente.
+- modulos/modulo7.html y assets/images se actualizarán automáticamente al ejecutar el integrador.

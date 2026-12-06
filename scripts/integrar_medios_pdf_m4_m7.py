@@ -19,6 +19,12 @@ SOURCE_MEDIA = [
     (ROOT / "extraccion/pdf_media/Manual_Borrador.pdf/p042_img001_xref403.jpeg",
      ASSETS / "m4_ruta_cableado_puerta_estribo.jpg", 66007,
      "74b62e9560cd2b0349d7567d3b5dbb79df514a09248f0d4d7e82e18691bd6531"),
+    (ROOT / "extraccion/pdf_media/historico_Manual_Borrador_II.pdf/p025_img001_xref201.png",
+     ASSETS / "m7_interruptor_ignicion_conectores.png", 577445,
+     "8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39"),
+    (ROOT / "extraccion/pdf_media/Manual_Borrador.pdf/p073_img003_xref617.png",
+     ASSETS / "m7_moto_rele_sin_corte.png", 69768,
+     "136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681"),
 ]
 
 def sha256(data: bytes) -> str:
@@ -128,6 +134,32 @@ def update_m7(qr_hash):
             html = html.replace(old, new, 1)
         elif new not in html:
             raise SystemExit(f"BLOCKING: no se encontró contenido de origen para actualizar en M7: {old}")
+
+    ignition_photo = """      <figure class="img-container m7-source-figure">
+       <img src="../assets/images/m7_interruptor_ignicion_conectores.png" alt="Vista del conjunto del interruptor de encendido y sus conectores en un vehículo." loading="lazy" decoding="async">
+       <figcaption>Referencia visual de acceso al conjunto del interruptor de encendido. La fotografía no identifica por sí sola las señales 12V+, ACC, IGN ni START; confirme cada conductor con el diagrama y un método de medición no invasivo autorizado para el vehículo.</figcaption>
+      </figure>
+"""
+    ignition_anchor = """      </ul>
+      <p>
+       <strong>
+        Verificación de la señal de ignición:
+"""
+    if "m7_interruptor_ignicion_conectores.png" not in html:
+        if ignition_anchor not in html:
+            raise SystemExit("BLOCKING: no se encontró el punto de inserción para la foto del interruptor de encendido en M7")
+        html = html.replace(ignition_anchor, ignition_anchor.replace("      <p>", ignition_photo + "      <p>", 1), 1)
+
+    relay_source_figure = """       <figure class="img-container m7-source-figure">
+        <img src="../assets/images/m7_moto_rele_sin_corte.png" alt="Diagrama de relé para la señal de ignición y apagado del GPS; la configuración ilustrada indica que no es necesario cortar el cable señalado." loading="lazy" decoding="async">
+        <figcaption>Ejemplo de conexión de relé para la configuración ilustrada. El diagrama indica que no es necesario cortar el cable señalado; confirme las conexiones con el esquema de la motocicleta atendida.</figcaption>
+       </figure>
+"""
+    relay_anchor = "La configuración del relé debe corresponder al diagrama exacto del CDI y del dispositivo GPS.</p>"
+    if "m7_moto_rele_sin_corte.png" not in html:
+        if relay_anchor not in html:
+            raise SystemExit("BLOCKING: no se encontró el párrafo de contexto para el diagrama de relé PDF p.73 en M7")
+        html = html.replace(relay_anchor, relay_anchor + "\n" + relay_source_figure, 1)
     qr_figure = f"""        <figure class="img-container m7-source-figure">
          <img src="../assets/images/m7_yamaha_wr155_video_qr.png" alt="Código QR del video de referencia para el ejemplo Yamaha WR155." loading="lazy" decoding="async">
          <figcaption>Video de referencia del ejemplo Yamaha WR155. <a href="{QR_URL}" target="_blank" rel="noopener noreferrer">Abrir video</a>.</figcaption>
@@ -302,6 +334,62 @@ def update_records(image_hashes, qr_hash):
 - Recursos Ford Territory y motocicleta cotejados con assets existentes en M7; se añadieron los rótulos Yamaha WR155 e Italika DM150 y se recuperó el QR del video Yamaha desde el render PDF.
 - Resto de medios duplicados o sin contenido visible documentados.
 - Migración de este lote completada; la auditoría visual global sigue pendiente hasta terminar las 14 fuentes.
+""")
+
+
+    append_once("documentos/gestion/Auditoria_MAN-PDF-MEDIA-M4-M7-001.md",
+                "## Integración reproducible de diagrama PDF p.73 img003",
+                """## Integración reproducible de diagrama PDF p.73 img003 — 2026-12-06
+- Se incorporó el recurso original p.73 img003 (69,768 bytes; SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681) como m7_moto_rele_sin_corte.png.
+- Se conserva la leyenda fuente «No es necesario cortar ningún cable» y se limita la figura a la configuración ilustrada.
+- No reemplaza ni altera los diagramas de relé existentes.
+""")
+    append_once("documentos/gestion/Auditoria_MAN-HISTORICAL-PDF-MIGRATION-001.md",
+                "## Integración reproducible de fotografía PDF histórico II p.25",
+                """## Integración reproducible de fotografía PDF histórico II p.25 — 2026-12-06
+- Se incorporó el recurso original histórico II p.25 img001 (577,445 bytes; SHA-256 8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39) como m7_interruptor_ignicion_conectores.png.
+- Se ubicó junto al bloque 12V+/ACC/IGN/START. El pie aclara que la fotografía no identifica por sí sola las señales y exige confirmar con diagrama y método no invasivo.
+""")
+    append_once("documentos/gestion/Tareas_activas.md",
+                "## MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — integración completada",
+                """## MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — integración completada (2026-12-06)
+- M7 integra la fotografía histórica II p.25 img001 como m7_interruptor_ignicion_conectores.png; SHA-256 verificado por el integrador.
+- Pie contextual limita la imagen a referencia visual del conector y exige confirmar 12V+/ACC/IGN/START mediante diagrama y método no invasivo.
+""")
+    append_once("documentos/gestion/Tareas_activas.md",
+                "## MAN-PDF-MEDIA-M4-M7-003 — integración completada",
+                """## MAN-PDF-MEDIA-M4-M7-003 — integración completada (2026-12-06)
+- M7 integra el diagrama original PDF p.73 img003 como m7_moto_rele_sin_corte.png; SHA-256 verificado por el integrador.
+- Se conserva la leyenda «No es necesario cortar ningún cable» y se limita al circuito representado.
+""")
+    append_once("documentos/gestion/Pruebas_Beta_Manual.md",
+                "### MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — integración",
+                """### MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 — integración
+- [x] Integrador copia el PNG histórico II p.25 con tamaño/SHA validados.
+- [x] Figura incluida en M7 junto al bloque 12V+/ACC/IGN/START.
+- [x] Pie evita inferir señales por la imagen y exige diagrama/método no invasivo.
+- [ ] Revisar presentación móvil/escritorio y lectura del pie.
+""")
+    append_once("documentos/gestion/Pruebas_Beta_Manual.md",
+                "### MAN-PDF-MEDIA-M4-M7-003 — integración",
+                """### MAN-PDF-MEDIA-M4-M7-003 — integración
+- [x] Integrador copia el PNG PDF p.73 con tamaño/SHA validados.
+- [x] Figura incluida en el bloque de señal Shock y conserva la leyenda «No es necesario cortar ningún cable».
+- [ ] Revisar legibilidad del diagrama en móvil/escritorio.
+""")
+    append_once("documentos/gestion/CHANGESLOGS.md",
+                "## 2026-12-06 — integración de figuras PDF adicionales en M7",
+                """## 2026-12-06 — integración de figuras PDF adicionales en M7
+- modulos/modulo7.html: añadidas fotografía del conector del interruptor de encendido (histórico II p.25) y figura de relé «No es necesario cortar ningún cable» (PDF consolidado p.73).
+- assets/images: m7_interruptor_ignicion_conectores.png y m7_moto_rele_sin_corte.png; ambos recursos se validan por tamaño y SHA-256 desde el integrador.
+- scripts/integrar_medios_pdf_m4_m7.py: copia e inserción idempotente de ambos recursos.
+""")
+    append_once("documentos/gestion/checkpoint.md",
+                "## MAN-CP-PDF-MEDIA-M7-UNIQUE-002 — integración",
+                """## MAN-CP-PDF-MEDIA-M7-UNIQUE-002 — integración (2026-12-06)
+- M7 integra dos recursos fuente antes no referenciados: histórico II p.25 img001 (foto del conector del interruptor) y PDF consolidado p.73 img003 (diagrama de relé con leyenda «No es necesario cortar ningún cable»).
+- Assets: m7_interruptor_ignicion_conectores.png (577,445 bytes, SHA-256 8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39); m7_moto_rele_sin_corte.png (69,768 bytes, SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681).
+- El integrador valida tamaño/hash y evita duplicar las figuras. Beta visual pendiente.
 """)
 
 def main():
