@@ -51,3 +51,12 @@ No eliminar instrucciones ni imágenes por falta de validación externa. Conserv
 ## Estado
 
 ABIERTA. Inventario de brechas completado; migración visual y verificación de correspondencia pendientes. La revisión de inventario no equivale a validación OEM, prueba eléctrica ni Beta visual.
+
+
+## Avance parcial de integración visual (2026-12-06)
+
+- M7 actualizado en commit 916892c62770479f918baf87bd16e2e9b753b0fc.
+- Se añadieron referencias a tres recursos ya existentes, inspeccionados visualmente: m3_boton_start_stop.webp (referencia visual del botón Start/Stop), moto_kill_switch_referencia.webp (mando derecho/Kill Switch) y moto_rele_pulso_negativo.webp (diagrama de relé de interfaz para pulso negativo).
+- Se añadieron pies que aclaran que las imágenes identifican el mando o muestran un ejemplo, pero no sustituyen el diagrama de la variante atendida.
+- Verificación estática posterior: 17 referencias de imagen únicas; 0 recursos inexistentes; div 35/35, p 65/65 y figure 6/6.
+- Estado sigue ABIERTA: faltan las figuras fuente específicas de bomba, relés/fusibles de ignición, BCM, bloqueo de arranque y señal de ahogador/CDI, entre otras. No se considera completada la migración de Parte V.
