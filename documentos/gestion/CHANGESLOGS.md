@@ -866,3 +866,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — migración textual BCM y bloqueo de arranque
 - Se amplió la explicación sobre señales de ignición gestionadas por BCM y se restituyeron las configuraciones descritas para START y alimentación positiva del switch, con condiciones de aplicación al diagrama exacto.
+
+
+## 2026-12-06 — migración textual de procedimientos de motocicletas
+- Se amplió el procedimiento de identificación del Kill Switch y su cableado hacia CDI/ECU.
+- Se amplió la explicación de señal de ahogador/CDI y el uso de relé de interfaz, con condiciones de comprobación segura.
+- Se reforzaron los criterios de acceso y selección de circuito en motocicletas.
