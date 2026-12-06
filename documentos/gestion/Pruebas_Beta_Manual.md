@@ -956,3 +956,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Integrador copia el PNG PDF p.73 con tamaño/SHA validados.
 - [x] Figura incluida en el bloque de señal Shock y conserva la leyenda «No es necesario cortar ningún cable».
 - [ ] Revisar legibilidad del diagrama en móvil/escritorio.
+
+
+### MAN-DOCX-NONSTANDARD-MEDIA-001
+- [x] Convertir y revisar visualmente los 10 medios no estándar sin alterar originales.
+- [x] Registrar nueve decisiones de duplicación/no publicación.
+- [ ] Confirmar si `Manual_Borrador_parte_II__hdphoto1.wdp` está referenciado en OOXML y determinar su destino.
+- [ ] Ejecutar prueba final de referencias una vez resuelto el WDP pendiente.

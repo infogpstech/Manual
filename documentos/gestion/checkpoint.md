@@ -923,3 +923,11 @@
 - M7 integra dos recursos fuente antes no referenciados: histórico II p.25 img001 (foto del conector del interruptor) y PDF consolidado p.73 img003 (diagrama de relé con leyenda «No es necesario cortar ningún cable»).
 - Assets: m7_interruptor_ignicion_conectores.png (577,445 bytes, SHA-256 8587ad985594b45e8f40885b4b8c9841fa5fc0f2817a2e72b757683c8d031a39); m7_moto_rele_sin_corte.png (69,768 bytes, SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681).
 - El integrador valida tamaño/hash y evita duplicar las figuras. Beta visual pendiente.
+
+
+## MAN-CP-NONSTANDARD-MEDIA-001 — checkpoint (2026-12-06)
+- M4/M7 y PDF históricos: migración de medios completada. Commit integración `4ba87284b08a8085334fc4e878e56fbef21c9b23`; extracción SUCCESS run `47687194942`; Pages deploy SUCCESS run `47687354139`.
+- M7 añade foto de interruptor (histórico II p.25) y diagrama de relé p.73, con pies contextualizados y validación SHA-256.
+- Los 37 medios históricos: 36 coinciden por SHA con assets web; el único no coincidente fue integrado. Cuatro XObjects oscuros no son visibles en renders de página completa.
+- 10 medios Word no estándar inspeccionados: nueve resueltos por duplicación, marca o formulario de ejemplo ya representado limpio; queda `Manual Borrador_parte II.docx` `hdphoto1.wdp` (relé gris) pendiente de confirmar relación OOXML y contexto.
+- Siguiente: resolver WDP gris; después cerrar migración de las 14 fuentes y entrar en auditoría/editoría global de contenido, figuras, orden, proporciones y presentación móvil/escritorio.

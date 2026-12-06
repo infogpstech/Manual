@@ -1269,3 +1269,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - modulos/modulo7.html: añadidas fotografía del conector del interruptor de encendido (histórico II p.25) y figura de relé «No es necesario cortar ningún cable» (PDF consolidado p.73).
 - assets/images: m7_interruptor_ignicion_conectores.png y m7_moto_rele_sin_corte.png; ambos recursos se validan por tamaño y SHA-256 desde el integrador.
 - scripts/integrar_medios_pdf_m4_m7.py: copia e inserción idempotente de ambos recursos.
+
+
+## 2026-12-06 — cierre de medios PDF y revisión de formatos Word no estándar
+- M4/M7: integración de fotografía del interruptor histórico II p.25 y diagrama de relé PDF p.73 completada; hashes validados. Pages deploy SUCCESS.
+- PDF históricos: 36/37 medios ya coincidían exactamente con assets web; el recurso único p.25 fue integrado. Los cuatro XObjects oscuros no aparecen en páginas completas.
+- DOCX no estándar: 10 medios inspeccionados; nueve resueltos como duplicados/elementos de marca/formulario llenado; un WDP de relé gris en Parte II requiere confirmar relación OOXML.

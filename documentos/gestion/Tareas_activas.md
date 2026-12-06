@@ -1797,3 +1797,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 ## MAN-PDF-MEDIA-M4-M7-003 — integración completada (2026-12-06)
 - M7 integra el diagrama original PDF p.73 img003 como m7_moto_rele_sin_corte.png; SHA-256 verificado por el integrador.
 - Se conserva la leyenda «No es necesario cortar ningún cable» y se limita al circuito representado.
+
+
+## MAN-DOCX-NONSTANDARD-MEDIA-001 — revisión de formatos no estándar
+- [x] Inspeccionar los 8 WDP, 1 WMF y 1 EMF del artefacto `docx-media-nonstandard`.
+- [x] Confirmar duplicados visuales: logotipo, símbolo de advertencia, formulario anotado, giro de llave/tablero, selector de cambios, probador de línea y pareja de relés.
+- [x] Documentar que el formulario ST-907 llenado no se publica; M11 contiene la versión limpia.
+- [ ] Verificar relaciones OOXML de `Manual Borrador_parte II.docx` para resolver `hdphoto1.wdp` (relé gris) sin contexto de párrafo.
+- [ ] Cerrar migración Word cuando el último recurso esté resuelto.

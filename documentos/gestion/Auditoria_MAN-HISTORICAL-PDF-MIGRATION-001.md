@@ -111,3 +111,11 @@ Se descargó el artefacto corregido `historical-pdf-media` del run `47682674969`
 - Decisión: integrar la fotografía en M7 como referencia visual del conector del interruptor, con pie que indique que la imagen no identifica por sí sola las funciones y que deben confirmarse con diagrama y método no invasivo del vehículo. No presentarla como autorización para perforar aislamiento, cortar o sondear conductores.
 - También se migra por separado el diagrama PDF consolidado p.73 img003 (ver auditoría M4/M7); no forma parte de los 37 históricos.
 - Los 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF) siguen pendientes de revisión y conversión fiel.
+
+
+## Cierre de migración de imágenes históricas (2026-12-06)
+- 36/37 medios históricos coinciden exactamente por SHA-256 con assets web actuales.
+- El único recurso sin coincidencia exacta, histórico II p.25 img001, se integró en M7 como `m7_interruptor_ignicion_conectores.png` con pie contextual y validación SHA-256.
+- El diagrama PDF consolidado p.73 img003, no perteneciente al conjunto histórico de 37, se integró como `m7_moto_rele_sin_corte.png` y conserva la leyenda «No es necesario cortar ningún cable».
+- Los cuatro recursos oscuros de p.41/p.68/p.72/p.73 se contrastaron contra renders completos: no aparecen como contenido visible. No se descartaron figuras visibles.
+- Estado: medios PDF históricos y lote PDF M4/M7 migrados. La revisión global de presentación se mantiene para la fase auditor/editor.

@@ -56,3 +56,9 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 - Mapeo preliminar: histórico I → M2 (dispositivos/pines), M5 (herramientas/simbología), M4/M7 (referencia técnica/relés) y M3 (inspección interior). Histórico II → M3 (recepción e inspección), M5 (herramientas), M4 (empalmes/arnés), M6 (botón de pánico/ubicaciones) y M7 (fusilera/ignición).
 - La hoja de contacto permite reconocer el tema, pero no demuestra duplicación exacta. No marcar los 37 recursos como migrados ni como obsoletos todavía.
 - Próximo: comparación individual contra 221 medios Word verificados y referencias HTML actuales; revisar también 8 WDP y 2 WMF/EMF.
+
+
+## Resultado adicional — medios PDF M4/M7
+- Se integraron dos imágenes originales en M7: fotografía del interruptor de encendido histórico II p.25 y diagrama de relé del PDF consolidado p.73.
+- Se verificaron páginas completas 41/42/67/68/72/73; los cuatro recursos oscuros extraídos no aparecen como figuras visibles.
+- La migración de los medios PDF queda completada; los ajustes de orden/presentación pasan a la fase auditor/editor.

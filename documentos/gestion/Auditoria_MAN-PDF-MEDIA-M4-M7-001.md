@@ -124,3 +124,11 @@ Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `476
 - Se incorporó el recurso original p.73 img003 (69,768 bytes; SHA-256 136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681) como m7_moto_rele_sin_corte.png.
 - Se conserva la leyenda fuente «No es necesario cortar ningún cable» y se limita la figura a la configuración ilustrada.
 - No reemplaza ni altera los diagramas de relé existentes.
+
+
+## Cierre de cotejo PDF M4/M7 (2026-12-06)
+- Se inspeccionaron las páginas completas 41, 42, 67, 68, 72 y 73 del PDF consolidado. Los cuatro XObjects oscuros extraídos individualmente (p.41 img001, p.68 img002, p.72 img002 y p.73 img001) no aparecen como figuras visibles en los renders completos; no se omite contenido visible.
+- M4 mantiene las figuras de puntos de conexión p.41 y tendido p.42. M7 mantiene advertencia, Ford Territory, Yamaha WR155, Italika DM150 y QR.
+- Se añadieron a M7 dos recursos originales antes no referenciados: `m7_interruptor_ignicion_conectores.png` (histórico II p.25, 577,445 bytes; SHA-256 validado) y `m7_moto_rele_sin_corte.png` (PDF consolidado p.73, 69,768 bytes; SHA-256 validado).
+- Integrador reproducible ejecutado en run `47687194942` SUCCESS; commit de integración `4ba87284b08a8085334fc4e878e56fbef21c9b23`; Pages build/deploy run `47687354139` SUCCESS.
+- El lote de medios PDF M4/M7 queda migrado. Revisión de presentación y orden de figuras queda para auditoría/editoría global.
