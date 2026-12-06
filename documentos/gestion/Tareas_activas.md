@@ -1522,3 +1522,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 
 
 - Avance adicional MAN-M7-IMG-SOURCE-001: M7 commit 5d6251761d10c71cf7b7d1038e47cd1e28309932 amplía el procedimiento Kill Switch (entrada/salida, recorrido CDI/ECU, calibre y ruta) y la señal de ahogador/CDI con relé de interfaz y condiciones seguras de comprobación. Las figuras originales correspondientes continúan pendientes.
+ 
+
+## MAN-M7-IMG-LAYOUT-002 — fidelidad dimensional y disposición de imágenes fuente (2026-12-06)
+- Requisito normativo: cada figura debe conservar dimensiones de referencia, proporción, orientación, alineación, orden y ubicación contextual del original Word/PDF.
+- Prohibido agrupar figuras originalmente independientes en galerías, carruseles, mosaicos o filas horizontales desplazables. Mantenerlas independientes y en su secuencia/contexto original.
+- Responsive: adaptar solo el ancho disponible, conservar proporción y composición completa; sin recortes arbitrarios ni scroll horizontal. En móvil, apilar cuando corresponda al flujo original.
+- QA pendiente para M7 y módulos migrados: comparar fuente/previsualización en escritorio y móvil, corregir agrupaciones/desbordamientos y registrar diferencias inevitables. No declarar conformidad visual hasta verificar dimensiones relativas, alineación, separación y ubicación junto al texto.
+- Estado: norma registrada; auditoría e implementación correctiva de las figuras existentes pendiente.
