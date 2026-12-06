@@ -357,3 +357,5 @@
 - M4 §4.2–4.3 ya cubre empalmes y terminales; no generalizar calibres 16/22 ni color café. El contenido debe seleccionarse por corriente/especificación del equipo y vehículo.
 - Próximo paso: plan complementario y neutralización de las instrucciones/figuras no validadas en M7 §7.1, conservando descripción general del relé y la sección independiente de motocicletas.
 - `main` permanece protegida y sin escrituras.
+
+- Plan complementario actualizado: `30d9a8fba80b2589ada85c9f8684cc5a672ca895`; alcance limitado a retirar el pinout genérico y el caso L200 no validados de M7 §7.1, manteniendo las referencias descriptivas y la sección de motocicletas.
