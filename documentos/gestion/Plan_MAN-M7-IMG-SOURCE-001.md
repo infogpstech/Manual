@@ -75,3 +75,11 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [ ] Migrar las figuras originales asociadas a BCM y bloqueo de arranque; no sustituirlas por esquemas genéricos.
 
 - Recorte RY02 ajustado en commit a2cd12dbb0779a6e2259970d4d791fcf08766284; la vista previa estática muestra la tabla sin el bloque negro. Falta comprobar el resultado en navegador real y tamaños móviles.
+
+
+## Migración textual motocicletas
+- [x] Ampliar identificación de entrada/salida del Kill Switch y seguimiento de salida hacia CDI/ECU.
+- [x] Incorporar comprobación de calibre y recorrido y condiciones para detener pruebas inseguras.
+- [x] Ampliar señal de ahogador/CDI y función del relé de interfaz.
+- [x] Reforzar acceso en motocicletas de alta cilindrada y prioridad del fusible/relé de ignición.
+- [ ] Integrar las fotografías y diagramas originales faltantes de Kill Switch, CDI/ahogador y recorrido del arnés.
