@@ -362,3 +362,23 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Corregir selección: el artefacto contiene 10 de 11; falta Parte II `hdphoto2.wdp` (rId16).
 - [ ] Inspeccionar el recurso faltante y cotejar los 11 contra M1–M12.
 - [ ] Documentar equivalencias, exclusiones justificadas y cualquier omisión que deba integrarse.
+
+
+## MAN-HISTORICAL-PDF-CROSSCHECK-002 — cotejo gráfico histórico (2026-12-06)
+- [x] Confirmar 37/37 medios PDF históricos y contrastarlos con los 166 medios actuales M1–M12.
+- [x] Confirmar 36 coincidencias binarias SHA-256 con recursos web existentes.
+- [x] Confirmar que el único recurso distinto (histórico II p.25 img001) ya fue integrado en M7 y validado por hash.
+- [x] Documentar recursos negros no visibles y no duplicar figuras ya representadas.
+- [ ] Completar contexto OOXML de las fotografías WDP de relés y lámpara de prueba de Partes II/III.
+- [ ] Decidir con evidencia si el relé gris de Parte II y la foto de dos relés de Parte III aportan una vista técnica distinta que deba integrarse.
+- **Auditoría:** `Auditoria_MAN-HISTORICAL-PDF-CROSSCHECK-002.md`.
+- **Estado:** cotejo de PDF históricos cerrado a nivel de cobertura de medios; decisión semántica de WDP pendiente.
+
+## MAN-DOCX-NONSTANDARD-OOXML-002 — extracción completa y cotejo (2026-12-06)
+- [x] Corregir extracción para leer todos los medios WDP/WMF/EMF directamente de los paquetes DOCX.
+- [x] Confirmar 11/11 relaciones OOXML en estado REFERENCED y 11/11 archivos publicados.
+- [x] Confirmar que Parte II `hdphoto2.wdp` es duplicado binario exacto de Parte I `hdphoto1.wdp` (SHA-256 documentado).
+- [x] Resolver visualmente logo, formulario diligenciado, formularios de marca y advertencia repetida sin publicar duplicados ni datos manuscritos.
+- [ ] Recuperar contexto exacto de rId13, rId23, rId25 y rId27; cerrar decisión de imágenes de relés y pruebas eléctricas.
+- **Auditoría:** `Auditoria_MAN-HISTORICAL-PDF-CROSSCHECK-002.md`.
+- **Estado:** extracción completa; cotejo semántico pendiente de cuatro relaciones.
