@@ -12,3 +12,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-PARTE-VII-NOSTART-FUSE-001.md`.
 - **Plan:** `Plan_MAN-PARTE-VII-NOSTART-FUSE-001.md`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VII-NOSTART-FUSE-001 — diagnóstico de no arranque y fusibles
+- [x] Incorporar causas posibles y revisión del circuito intervenido sin atribución automática al GPS.
+- [x] Añadir identificación y comprobación de fusibles con interpretación de ambos lados.
+- [x] Prohibir continuidad en circuito energizado, puentes y fusibles de mayor capacidad.
+- [x] Exigir reemplazo por mismo tipo/amperaje y detenerse si vuelve a abrirse.
+- [x] Comparación exacta contra respaldo PASS; Code Review focalizado PASS.
+- [ ] Validación Beta visual/práctica pendiente.
+- **Implementación:** commit `6bc518aee963177ae0fe6ef250ccc9572fe66748`.
+- **Estado:** migración textual implementada.
