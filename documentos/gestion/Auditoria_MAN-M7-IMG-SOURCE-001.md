@@ -109,3 +109,8 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - Se amplió el contenido de señal de ahogador/CDI: se conserva la función de la señal negativa y el uso de relé de interfaz, con advertencias para no realizar pruebas exploratorias ni provocar apagados fuera de un entorno de taller controlado.
 - Se reforzó la recomendación de priorizar fusible/relé de ignición y se incluyeron consideraciones de acceso en motocicletas de alta cilindrada.
 - Se reutiliza el diagrama de relé negativo ya presente en assets como apoyo complementario; no reemplaza las figuras originales faltantes de CDI/ahogador ni las fotografías de acceso al mando y arnés.
+
+
+## Nuevo requisito de fidelidad de composición visual (2026-12-06)
+
+Se registra como criterio obligatorio para la migración visual: cada imagen debe conservar las dimensiones de referencia, proporción, orientación, alineación, orden y ubicación relativa que presenta en el documento original. Las figuras independientes no deben convertirse en galerías, carruseles, mosaicos ni filas horizontales desplazables. La adaptación móvil debe reducir proporcionalmente cada figura, mantener su composición completa y evitar scroll horizontal. La verificación debe comparar la fuente con el módulo en escritorio y móvil. La disposición actual de las figuras de M7 queda pendiente de auditoría específica; esta anotación no certifica que ya cumpla.
