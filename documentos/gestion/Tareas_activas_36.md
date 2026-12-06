@@ -117,3 +117,13 @@ Base protegida: `main` (NO MODIFICAR).
 - image26: 306,804 B, 923×635, SHA-256 `c2f882e0a7381f5717e4fbce3f929041151517e7bfcd9bc88e07035d61bb7d69`.
 - image27=image29 (622,800 B, 979×567, SHA-256 `f41d1f489e5a24a39fb2495b0c3e6949c725616e4666148bf081e8735cb2cf02`); image28=image30 (334,942 B, 711×403, SHA-256 `10f1e7f6c980d443cb2e0d8d7213f03510e41cd9c3d67892fa891a0ad045dab9`).
 - Siguiente: publicar image25 WebP primario; cotejar image26–30 con M3 evitando duplicados; Beta responsive.
+
+
+## MAN-ELECTRICAL-CONTENT-102-PARTEII-V5-IMG-001 — cotejo visual primario cerrado (2026-12-05)
+- **Estado:** COTEJO VISUAL PRIMARIO COMPLETADO; sin cambios productivos. Beta responsive/práctica pendiente.
+- Se extrajeron image18–image24 del DOCX Parte II y los siete tamaños/SHA-256 coinciden con el inventario de auditoría.
+- Correspondencias verificadas: image18 llave/tablero → `m3_giro_llave_y_testigos.webp`; image19 freno de estacionamiento → `m3_freno_estacionamiento.webp`; image20 pedal → `m3_pedal_freno_arranque.webp`; image21 cambio manual → `m3_cambio_manual_velocidades.webp`; image22 selector automático → `m3_selector_cambios.webp`; image23 posiciones LOCK/ACC/IGN/START → `m1_inspeccion_de_vehiculo_7.png`; image24 botón Start/Stop → `m3_boton_start_stop.webp`.
+- WMF/EMF se rasterizaron solo como copias de inspección. No se observaron marcas de agua ni omisiones visuales relevantes.
+- No se duplican ni reemplazan figuras; M3 §3.1.6 conserva las referencias actuales.
+- Smart Key continúa sujeto al procedimiento OEM; no se adopta la secuencia de pulsaciones de la presentación derivada.
+- **Pendiente:** revisión responsive real móvil/escritorio y validación práctica supervisada. No se afirma ejecución Beta.
