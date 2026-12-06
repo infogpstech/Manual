@@ -1487,3 +1487,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar verificación y aislamiento de conexiones del parlante
 - M2 §2.3.4 exige comprobar la correspondencia conductor-pin con el diagrama exacto y aislar cada unión para evitar contactos entre circuitos/falsos contactos.
 - Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.
+
+
+## 2026-12-06 — completar alcance del sensor de nivel de combustible en M2
+- M2 §2.3.6 precisa compatibilidad documentada para GV300W/GV310LAU, condicionada a revisión exacta, uso poco frecuente y variabilidad de instalación/calibración.
+- No se añaden pinouts ni parámetros genéricos.

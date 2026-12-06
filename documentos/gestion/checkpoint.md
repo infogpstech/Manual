@@ -1247,3 +1247,13 @@
 - M2 ya exige compatibilidad, documentación específica y no usar pinouts/calibraciones genéricos.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-FUEL-001/modulo2.html`, blob `ba69c15e3c8930a00040280d3b279863072cd2ec`; auditoría y plan creados.
 - Próximo: completar el párrafo descriptivo con esas restricciones sin introducir conexiones ni parámetros.
+
+
+## MAN-CP-M2-FUEL-001 — implementación del alcance del sensor de combustible (2026-12-06)
+- Commit de auditoría/respaldo: `d417c7e94b5421ff839ef8faf1e0021e64b676f6`.
+- M2 §2.3.6 indica que la integración se describe para GV300W/GV310LAU, condicionada a la revisión exacta; añade uso poco frecuente y ausencia de procedimiento único por variación de sensor/tanque/módulo.
+- Se mantienen consulta de documentación técnica y restricciones contra pinouts/calibraciones genéricos.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-FUEL-001/modulo2.html`, blob `ba69c15e3c8930a00040280d3b279863072cd2ec`.
+- Diff: un párrafo sustituido; Code Review focalizado PASS; sin cambios ajenos.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar cotejo de información faltante en fuentes restantes.

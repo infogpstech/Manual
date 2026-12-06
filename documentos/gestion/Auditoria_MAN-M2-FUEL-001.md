@@ -17,3 +17,14 @@ Cotejo de párrafos 125–133; backup exacto; diff limitado al párrafo de descr
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.6 incorpora las referencias condicionadas a GV300W/GV310LAU, sujetas a compatibilidad de la revisión exacta.
+- Se aclara que es un periférico de uso poco frecuente y que no existe procedimiento único de instalación/calibración, porque depende del sensor, tanque y módulo.
+- Se mantienen las instrucciones existentes de consultar documentación técnica específica y no usar pinouts/calibraciones genéricos.
+- Diff: un único párrafo sustituido; sin cambios de imágenes, IDs, enlaces, estilos, JavaScript ni otros apartados.
+- Code Review focalizado: PASS; al revertir el párrafo nuevo se recupera exactamente el contenido del backup.
+- Inspección estática: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.

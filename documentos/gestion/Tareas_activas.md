@@ -1969,3 +1969,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Brecha confirmada: referencias condicionadas a GV300W/GV310LAU, uso poco frecuente y ausencia de procedimiento único por variación entre sensores/módulos.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-FUEL-001/modulo2.html`; auditoría y plan creados.
 - Próximo: añadir precisión condicionada, sin inventar pinouts ni parámetros de calibración.
+
+
+### Cierre MAN-M2-FUEL-001 — alcance del sensor de nivel de combustible (2026-12-06)
+- [x] Incorporar referencia condicionada a GV300W/GV310LAU, sujeta a revisión exacta.
+- [x] Explicar uso poco frecuente y ausencia de procedimiento único por variación de sensor/tanque/módulo.
+- [x] Mantener consulta de documentación técnica y prohibición de pinouts/parámetros genéricos.
+- [x] Diff acotado y Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.
