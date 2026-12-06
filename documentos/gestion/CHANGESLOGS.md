@@ -826,3 +826,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se cotejaron instrucciones de desmontaje de Parte III con M5 y ensamble/tendido del arnés con M4.
 - M5: sustituido consejo de aerosol genérico para clips rígidos por instrucción de no forzar y confirmar compatibilidad OEM del método/producto.
 - Sin cambios en diagramas, imágenes, colores, calibres o pinouts. Code Review y HTMLParser PASS; Beta práctica pendiente.
+
+
+## 2026-12-06 — MAN-ELECTRICAL-CONTENT-102-LOTE31 / coherencia de relés M7
+- Auditoría complementaria detectó que M7 §7.1 aún publicaba un esquema genérico de puente 30–85/activación por señal negativa en 86 y una variante Mitsubishi L200 2025 no validada, en contradicción con el criterio de §7.5 y la exclusión OEM documentada.
+- M7 §7.1 sustituye las instrucciones de conexión por explicación funcional no operativa y remisión a §7.5. Se retiran las figuras de cableado no validadas asociadas a esa configuración; se conservan la descripción general de terminales y el bloque independiente de motocicletas.
+- Respaldo exacto previo: blob `fe0d8b4822591b8debeb35f95d15a429a4d8b935`. Commits productivos: `a5c148f29a07292711a4c9a4cc9cfae78373017b` y `7151e761d6c3638423726c67a487f14c15828f8f`.
+- Verificación estática: 32/32 etiquetas div, 63/63 párrafos y 6/6 encabezados h2; no quedan menciones L200, puentes genéricos ni referencias a las tres figuras retiradas; todas las anclas internas verificadas tienen destino.
+- M4 §4.2–4.3 ya cubre empalmes y terminales por calibre/especificación. No se generalizan calibre 16/color café ni calibre 22 de la fuente.
+- No se ejecutó prueba OEM, conexión física, vehículo ni Beta visual desplegada. Estas validaciones siguen pendientes.
