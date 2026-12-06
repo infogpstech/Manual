@@ -1293,3 +1293,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — corrección de extracción OOXML no estándar
 - La auditoría de relaciones detectó 11 medios WDP/WMF/EMF referenciados, pero el ZIP de inspección contenía solo 10.
 - Se actualiza el workflow para copiar directamente desde los paquetes DOCX cada medio no estándar, registrar relaciones y hashes y evitar conteos fijos derivados de un inventario incompleto.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
