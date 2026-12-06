@@ -72,3 +72,13 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - Se inspeccionó visualmente image17.png: corresponde a la fotografía física de la fusilera del Ford Territory 2025, no a un diagrama negro. El archivo original es visible y contiene los relés y fusibles instalados; incluye marcas de señalamiento en la propia imagen, que se mantienen.
 - El archivo binario todavía no está en assets/images. No crear una referencia rota ni sustituirlo por una recreación. Próximo paso: incorporar el binario original, enlazarlo junto a las referencias RY02/F29 y comprobar la presentación visual.
 - La integración de image17 queda ABIERTA; no afirmar que la foto ya está publicada.
+
+
+## Corrección de imagen Ford Territory RY02 y verificación de fusilera física (2026-12-06)
+
+- Se inspeccionó el recurso publicado ford-territory-2025-rele-encendido-ry02.webp. El bloque negro visible corresponde a un margen incluido en la composición de la tabla RY02, no a la fotografía física de la fusilera.
+- M7 actualizado en commit 81bd001f78ca0f5f385e222f65ade622dadff149: el contenedor recorta el margen izquierdo negro para presentar el área útil de la tabla. El archivo original no se eliminó ni se sobrescribió.
+- Se extrajo e inspeccionó la fotografía física de la fusilera del Ford Territory 2025 (image17.png): 755 × 947 px, RGB, 1,105,773 bytes. La imagen está visible y no presenta el bloque negro; muestra la caja física, fusibles y relés, con el señalamiento naranja que ya forma parte de la fotografía.
+- La fotografía física todavía no está incorporada en assets/images de la rama. No se agregó una ruta inexistente al HTML. Su incorporación binaria y figura correspondiente siguen ABIERTAS.
+- La tabla F29 se visualiza correctamente y contiene el resaltado de F29 (10 A). La tabla RY02 ahora oculta el margen negro mediante recorte de presentación.
+- No se ha hecho una prueba visual en navegador real ni se ha comprobado la imagen en todos los tamaños de pantalla.
