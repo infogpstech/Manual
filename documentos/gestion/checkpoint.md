@@ -414,3 +414,16 @@
 - M7 actualmente tiene referencias a 14 imágenes y no presenta referencias rotas, pero el inventario demuestra que faltan figuras fuente para varios procedimientos. Los ejemplos Ford Territory 2025 (RY02/F29) y Honda Africa Twin 2022 (FUEL PUMP 10 A) ya están presentes; esto no cubre la totalidad de las figuras fuente.
 - Próximo paso: verificar visualmente y por hash las imágenes originales frente a los assets existentes; incorporar binarios que falten y añadir cada figura en su sección correspondiente con texto alternativo y pie. No eliminar ni recrear las imágenes fuente.
 - Pendientes: migración de figuras, revisión visual móvil/escritorio, Beta real y validación técnica/OEM. No declaradas como completadas.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — integración parcial de figuras existentes (2026-12-06)
+
+- M7 productivo commit: 916892c62770479f918baf87bd16e2e9b753b0fc.
+- Recursos incorporados y visualmente inspeccionados: m3_boton_start_stop.webp, moto_kill_switch_referencia.webp y moto_rele_pulso_negativo.webp. Se añadieron texto alternativo y pies aclaratorios para evitar extrapolar ejemplos.
+- Verificación estática posterior: 17 referencias únicas, 0 recursos inexistentes; div 35/35, p 65/65 y figure 6/6.
+- Auditoría actualizada: 976caab68f5137ad0027528e2823d2a66bd9ca2f.
+- Plan actualizado: 5ad07cb5e1f98fb65d208427e61d04065abeb828.
+- Registro de tareas actualizado: 4418be9b54b23b7cb6ba90777f095fdc32800b26.
+- Beta actualizada: 154202cc3079486d5fb31e8eedd8689a0f7738af.
+- Pendiente: incorporar figuras originales de fusibles/relés de bomba, comportamiento de alimentación de bomba, identificación de relés/fusibles de ignición, BCM, bloqueo de arranque, Kill Switch/cableado detallado, señal de ahogador/CDI y demás casos de Parte V. Mantener la tarea ABIERTA.
+- No se ha realizado revisión visual en navegador móvil/escritorio, validación OEM ni prueba eléctrica/física.
