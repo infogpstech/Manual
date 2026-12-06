@@ -1,0 +1,28 @@
+# Plan MAN-M7-IMG-SOURCE-001 — migración de figuras fuente Parte V
+
+## Alcance
+
+Completar en M7 la presentación visual de los procedimientos de Parte V, manteniendo todas las instrucciones e imágenes de las fuentes Word/PDF. No retirar material fuente; las advertencias técnicas se agregan como contexto.
+
+## Secuencia de trabajo
+
+1. Recuperar cada figura desde el DOCX Parte V y conservar una copia binaria original.
+2. Verificar visualmente el contenido, orientación, legibilidad, dimensiones y correspondencia con el párrafo fuente.
+3. Comprobar si el archivo equivalente ya existe en assets/images. Si existe, verificar que sea la misma figura; no inferir equivalencia por nombre.
+4. Incorporar las figuras faltantes sin marcas de agua recortadas ni alteraciones que cambien su significado. Mantener la procedencia y el contexto de las figuras con marcas de agua.
+5. Integrar en M7 en el apartado correspondiente: Push Start; fusible/relé de bomba; comportamiento de alimentación; relé/fusible de ignición; BCM; bloqueo de arranque; Kill Switch; señal de ahogador/CDI; bomba EFI en motocicletas.
+6. Añadir texto alternativo y pies que identifiquen la función y, cuando proceda, marca/modelo/año/variante. No convertir ejemplos específicos en instrucciones universales.
+7. Verificar que cada imagen exista, esté referenciada y aparezca junto al procedimiento correcto. Revisar anclas, etiquetas HTML, móvil y escritorio.
+8. Actualizar auditoría, registro de tareas, Beta, changelog y checkpoint.
+
+## Restricciones
+
+- No modificar la rama main.
+- No eliminar instrucciones ni imágenes presentes en los DOCX/PDF fuente.
+- No sustituir fotografías o diagramas originales por recreaciones.
+- No inventar asignaciones de cables, colores, terminales o valores.
+- No declarar validación OEM, prueba física o Beta visual sin ejecutarlas.
+
+## Estado
+
+EN CURSO. La restitución de las figuras 3–5 de relé de Parte III ya se completó en commit df51741ed3e58fa823e98a2fdeb65ea97b28ed9c. Las figuras restantes de Parte V están inventariadas; migración e integración pendientes.
