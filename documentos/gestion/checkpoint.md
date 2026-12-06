@@ -1559,3 +1559,12 @@
 - Backup M7: blob `df0916fce3ed9a38f902ef6c59b94377065e93a4`; comparación exacta PASS al retirar el bloque agregado.
 - Code Review focalizado PASS. Beta visual/práctica pendiente; no se declara prueba física ni QA de navegador.
 - Siguiente: continuar el triage de Parte VII, en particular los bloques 471–521 restantes y grupos de periféricos/diagnóstico; cotejar cada grupo con M2/M4/M7/M8 antes de decidir migración.
+
+
+## MAN-CP-MAN-PARTE-VII-BATTERY-IGN-TRIAL-001 — inicio de migración (2026-12-06)
+- HEAD documental de inicio: `8c4cce9bb0c0f3f9f1f12ba64aae500132b6d577`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+- Fuente: Parte VII, bloques 706–720; destino M8 §8.4.4. El resto del diagnóstico de consumo parasitario ya está cubierto en M8 §8.4.
+- Brecha: falta documentar la prueba temporal y opcional de alimentar el GPS desde ignición verificada, con coordinación de Monitoreo y restauración de funciones.
+- Auditoría/plan: `Auditoria_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md` / `Plan_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md`.
+- Backup M8: blob `8e2760edec760546ff3ef772affdaad57bae9bb1`.
+- Próximo: implementar el bloque sin instrucciones de conexión física y sin cambiar configuración permanente por defecto.
