@@ -85,10 +85,34 @@
       <img src="../assets/images/m2_configuracion_del_relee_2.png" alt="Vista inferior de un relé con las terminales 30, 85, 86, 87 y 87a identificadas."/>
      </div>
      <div class="text-block">
-      <h2>Configuración de un circuito de corte</h2>
-      <p>La conexión de un relé para inmovilización depende del circuito que se intervendrá, del tipo de señal y de la configuración exacta del vehículo, del dispositivo GPS y del arnés. La numeración 30, 85, 86, 87 y 87a describe funciones de terminales, pero no determina por sí sola cómo debe cablearse el sistema.</p>
-      <p>No aplique como esquema general puentes entre terminales, asignaciones de conductores por color ni conexiones de activación positiva o negativa. Tampoco utilice una configuración tomada de otro vehículo como referencia de conexión. Antes de intervenir, confirme el diagrama del fabricante del vehículo, la ficha técnica del GPS y del arnés, y el diagrama impreso del relé específico.</p>
-      <p>La configuración básica y las variantes particulares que no cuenten con documentación OEM y validación técnica para la versión exacta del vehículo no se presentan como procedimientos de instalación. Consulte los criterios de selección y validación del apartado <a href="#m7-senales-push-start">7.5</a>; si la conexión no está identificada de forma inequívoca, detenga el trabajo y escale al responsable técnico.</p>
+      <h2>Configuración básica para corte de ignición</h2>
+      <p>La siguiente configuración corresponde al procedimiento general descrito en el material fuente y se utiliza en muchos vehículos cuya arquitectura eléctrica coincide con este esquema. Puede emplearse para interrumpir la alimentación de ignición o de la bomba de combustible, siempre que el circuito y el tipo de señal hayan sido identificados para el vehículo atendido. No debe asumirse como una conexión universal: existen modelos que requieren una configuración distinta, como el caso particular de la Mitsubishi L200 GL 2025 con encendido de llave que se explica más adelante.</p>
+      <ol>
+       <li><strong>Pin 30:</strong> se conecta a la línea de alimentación de ignición del vehículo o de la bomba de combustible. Es la entrada de corriente al relé.</li>
+       <li><strong>Pin 87a:</strong> se conecta al circuito de ignición del vehículo, por ejemplo, a la línea que lleva la corriente al encendido. Con el relé desactivado, la corriente fluye de 30 a 87a y el vehículo puede arrancar normalmente.</li>
+       <li><strong>Pin 87:</strong> se deja desconectado o se utiliza para una función adicional cuando el diseño lo requiera. En esta configuración no se necesita para realizar el corte.</li>
+       <li><strong>Pin 85:</strong> en el esquema general de la fuente se realiza un puente con el pin 30 para alimentar la bobina. La fuente también contempla conectar en este punto la señal de ignición (cable blanco), según la configuración del arnés y del equipo.</li>
+       <li><strong>Pin 86:</strong> se utiliza como activador y recibe la salida negativa del GPS. La fuente identifica como ejemplos el cable azul del GV300 y el cable verde del GV58LAU; confirmar siempre el modelo y el diagrama del dispositivo instalado.</li>
+      </ol>
+      <div class="img-container">
+       <img src="../assets/images/m2_configuracion_del_relee_3.png" alt="Diagrama de la configuración general del relé para corte de ignición, con terminales 30, 85, 86, 87 y 87a." loading="lazy" decoding="async"/>
+      </div>
+      <h3>Funcionamiento de la configuración general</h3>
+      <ol>
+       <li><strong>Relé desactivado:</strong> el pin 30 mantiene continuidad eléctrica con el pin 87a. La corriente llega a la línea de ignición y el sistema opera con normalidad.</li>
+       <li><strong>Relé activado:</strong> el contacto cambia de 30–87a a 30–87, interrumpiendo la continuidad hacia 87a y realizando el corte del circuito intervenido.</li>
+      </ol>
+      <h3>Configuración especial: Mitsubishi L200 GL 2025 con encendido de llave</h3>
+      <p>En algunos modelos es necesario modificar la configuración del relé según las características del circuito de ignición. El material fuente documenta como caso particular la Mitsubishi L200 GL modelo 2025 con encendido de llave, donde la señal que llega al switch de encendido corresponde a una señal negativa. Debido a esta característica, no se realiza el puente entre los pines 30 y 86. Esta variante no debe generalizarse a otras versiones, años o modelos de L200.</p>
+      <p>En el esquema particular de la fuente, los pines 85 y 30 ya no comparten un puente; por ello, la alimentación de la bobina debe ser independiente, recomendablemente mediante un positivo constante, según el diagrama representado. También cambia la disposición de las conexiones de 30 y 87a respecto de la configuración general. Identifique y señalice correctamente la línea que proviene del switch y la que continúa hacia el circuito de arranque para evitar invertirlas.</p>
+      <div class="img-container">
+       <img src="../assets/images/m2_configuracion_del_relee_4.png" alt="Ejemplo físico de un relé y su cableado correspondiente a la configuración especial documentada para Mitsubishi L200 2025." loading="lazy" decoding="async"/>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_configuracion_del_relee_5.png" alt="Diagrama de la configuración especial del relé para Mitsubishi L200 GL 2025 con encendido de llave." loading="lazy" decoding="async"/>
+      </div>
+      <p><strong>Importante:</strong> esta ilustración representa el caso específico documentado. Antes de aplicarlo, confirme que el vehículo corresponde a la versión indicada y que el cableado coincide con el esquema fuente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
+      <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
       <h2>
        Estrategias de Inmovilización
       </h2>
