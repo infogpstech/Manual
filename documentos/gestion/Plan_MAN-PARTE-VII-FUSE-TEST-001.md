@@ -38,3 +38,11 @@ Migrar la inspección visual y comprobación de un fusible sospechoso, conservan
 - Se conserva la sustitución por el mismo formato y capacidad, sin puentes ni mayor amperaje.
 - Diff aditivo, sin eliminaciones; Code Review focalizado PASS.
 - Beta móvil/escritorio pendiente.
+
+
+## Ampliación del alcance — 2026-12-06
+
+- Apagar el vehículo antes de retirar o sustituir el fusible, según las precauciones OEM.
+- Revisar el cableado y las conexiones intervenidas antes de volver a encender.
+- Si el fusible nuevo vuelve a fundirse, suspender las pruebas y localizar la causa.
+- No recomendar desconexión general de la batería.

@@ -1622,3 +1622,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La continuidad solo se verifica con el circuito desenergizado; la sustitución exige el mismo formato y capacidad.
 - No se permiten puentes, adaptaciones ni fusibles de mayor amperaje.
 - Cambio aditivo, backup exacto y Code Review focalizado PASS; Beta pendiente.
+
+
+## 2026-12-06 — precisión de seguridad MAN-PARTE-VII-FUSE-TEST-001
+- M7 ahora indica apagar el vehículo antes de retirar/sustituir el fusible, revisar conexiones antes de reiniciar y suspender pruebas si el fusible vuelve a fundirse.
+- Se conserva la instrucción de no desconectar la batería como paso general.

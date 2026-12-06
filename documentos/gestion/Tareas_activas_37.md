@@ -174,3 +174,6 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparar contra backup y realizar Code Review focalizado PASS.
 - [ ] Validación Beta móvil/escritorio pendiente.
 - **Estado:** migración textual implementada.
+
+
+- **Ampliación MAN-PARTE-VII-FUSE-TEST-001:** se añade apagado del vehículo antes de retirar/sustituir, revisión de conexiones antes de reiniciar y suspensión de pruebas si el fusible vuelve a fundirse. No se recomienda desconexión general de batería.

@@ -2,7 +2,7 @@
 
 Fecha: 2026-12-06  
 Rama: `redesign/manual-ux-2026-11-30`  
-Fuente: `Manual Borrador_parte VII.docx`, imágenes 20–21, apartado de comprobación visual y prueba de fusibles.  
+Fuente: `Manual Borrador_parte VII.docx`, imágenes 20–21 y párrafos 821–830, apartado de comprobación visual y prueba de fusibles.  
 Destino: `modulos/modulo7.html`, sección de localización documental de fusibles, junto a los formatos físicos.
 
 ## Hallazgo
@@ -62,3 +62,8 @@ No se fijará una posición de llave, tierra de referencia o patrón de luces co
 - Commit de implementación: se registrará en el checkpoint de cierre.
 
 **Estado:** migración textual implementada; Beta pendiente.
+
+
+## Ampliación de verificación — 2026-12-06
+
+Se incorpora también el requisito de los párrafos 821, 825 y 826: apagar el vehículo antes de retirar o sustituir el fusible, revisar las conexiones de instalación antes de volver a encender y suspender las pruebas si el fusible nuevo vuelve a fundirse. No se recomienda desconectar la batería como paso general.

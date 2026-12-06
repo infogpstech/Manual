@@ -1705,3 +1705,10 @@
 - Backup exacto M7: blob `251ffadde407ea560697b24523063f422dd03d8d`; diff aditivo, sin eliminaciones.
 - Code Review focalizado PASS; Beta de lectura móvil/escritorio pendiente.
 - Siguiente: continuar el cotejo visual del lote A de medios Word (Partes VII y VI).
+
+
+## MAN-CP-MAN-PARTE-VII-FUSE-TEST-001 — ampliación de seguridad (2026-12-06)
+- Se precisa apagar el vehículo antes de retirar/sustituir el fusible.
+- Antes de volver a encender, revisar cableado y conexiones intervenidas; si el fusible nuevo vuelve a fundirse, suspender pruebas y localizar la causa.
+- No se recomienda desconectar la batería como paso general.
+- Backup de esta revisión M7: blob `71f4faf579ea1e4a789f5513795b0a1193e03f6c`; la corrección se limita al paso de inspección y al paso de verificación antes de reiniciar.
