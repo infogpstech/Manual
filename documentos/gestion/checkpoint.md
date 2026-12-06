@@ -1576,3 +1576,13 @@
 - Backup M8: blob `8e2760edec760546ff3ef772affdaad57bae9bb1`; comparación exacta PASS al retirar el bloque agregado.
 - Code Review focalizado PASS. Beta visual/práctica pendiente; no se declara prueba física ni QA de navegador.
 - Siguiente: continuar triage de los bloques de Parte VII sobre diagnóstico de descarga de batería y periféricos, separando cobertura existente, omisiones reales y recomendaciones incompatibles con las normas del manual.
+
+
+## MAN-CP-MAN-PARTE-VII-DIAGNOSTIC-TRIAGE-002 — conciliación de bloques 522–808 (2026-12-06)
+- HEAD al iniciar este registro: rama `redesign/manual-ux-2026-11-30`; `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- Se cotejaron bloques 522–808 de Parte VII contra M2/M4/M7/M8. La cobertura de periféricos, no arranque, movimiento con vehículo apagado y descarga de batería se encuentra mayoritariamente integrada.
+- Brechas ya migradas: zumbido del relé → M7 (`6bc518aee963177ae0fe6ef250ccc9572fe66748`); diagnóstico de fusibles/no arranque → M7 (`6bc518aee963177ae0fe6ef250ccc9572fe66748`); prueba temporal por ignición → M8 (`0d635eb5bc6bc2b39f7637848b1aecda61611eb4`).
+- No se generalizan los casos específicos de cable blanco/café/pin 85; quedan pendientes de cotejo por modelo. La paridad gráfica continúa pendiente.
+- Se documentó que el criterio ±0,60 mA no debe usarse como umbral universal y que la prueba de batería aislada 24–48 h no se aplica automáticamente en el vehículo.
+- Auditoría actualizada: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; registro de tarea: `Tareas_activas_37.md`.
+- Siguiente: continuar el triage restante de Parte VII y luego cotejo gráfico de las fuentes; no iniciar rediseño visual global todavía.
