@@ -1472,3 +1472,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2 §2.3.4 especifica el bastidor o soporte metálico fijo del tablero como estructura de fijación cuando el diseño del vehículo lo permita.
 - Se conserva la propagación del sonido y se excluyen paneles plásticos móviles/desmontables.
 - Cambio limitado a un párrafo; sin modificaciones de imágenes, CSS o JavaScript.
+
+
+## 2026-12-06 — completar ejemplo funcional del buzzer en M2
+- M2 §2.3.5 incorpora alerta audible por superar una velocidad máxima previamente configurada, condicionada a disponibilidad y habilitación del equipo/servicio.
+- Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.

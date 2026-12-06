@@ -1918,3 +1918,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Brecha confirmada: ejemplo de alerta audible cuando se supera la velocidad máxima previamente programada; M2 ya cubre el concepto general de eventos configurados.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-BUZ-001/modulo2.html`; auditoría y plan específicos creados.
 - Próximo: insertar una oración condicional, sin fijar umbrales ni universalizar la función.
+
+
+### Cierre MAN-M2-BUZ-001 — ejemplo de activación del buzzer (2026-12-06)
+- [x] Incorporar el ejemplo de alerta al superar la velocidad configurada.
+- [x] Condicionar su funcionamiento a disponibilidad y habilitación del equipo/servicio.
+- [x] No introducir umbrales, pinouts ni asignaciones universales.
+- [x] Diff acotado y Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.

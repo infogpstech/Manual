@@ -17,3 +17,13 @@ Cotejo de los párrafos 95–98; backup exacto; diff limitado al párrafo del bu
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.5 incorpora el ejemplo de alerta audible cuando el vehículo supera una velocidad máxima previamente programada, condicionado a disponibilidad y habilitación para el equipo y servicio.
+- No se añade umbral numérico, pinout, color ni comportamiento universal.
+- Diff: un párrafo ampliado; sin cambios en imágenes, IDs, enlaces, estilos, JavaScript ni otros apartados.
+- Code Review focalizado: PASS. Comparación contra el backup confirma que al retirar la oración añadida se recupera exactamente el párrafo previo.
+- Inspección estática del contexto: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.

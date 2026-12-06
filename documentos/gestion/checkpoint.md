@@ -1193,3 +1193,13 @@
 - M2 ya cubre el comportamiento general por eventos configurados; se añadirá solo el ejemplo, condicionado a la disponibilidad y habilitación del dispositivo/servicio.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-BUZ-001/modulo2.html`, blob `3f6a3e0ea72b6102c1f16b9de5648a6b8b81c842`; auditoría y plan creados.
 - Próximo: añadir una oración sin valores de velocidad ni pinouts universales y registrar el diff/Code Review.
+
+
+## MAN-CP-M2-BUZ-001 — implementación del ejemplo funcional (2026-12-06)
+- Commit de auditoría/respaldo: `346cdd535864041b53383b94f7b4dbc54d7f09ad`.
+- M2 §2.3.5 incorpora el ejemplo de alerta audible al superar una velocidad máxima previamente programada, sujeto a disponibilidad y habilitación del equipo/servicio.
+- No se añaden umbrales numéricos ni asignaciones de conexión universales.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-BUZ-001/modulo2.html`, blob `3f6a3e0ea72b6102c1f16b9de5648a6b8b81c842`.
+- Diff: un párrafo ampliado, sin cambios ajenos; Code Review focalizado PASS.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar con el cotejo de brechas confirmadas de Parte VII y fuentes generales.
