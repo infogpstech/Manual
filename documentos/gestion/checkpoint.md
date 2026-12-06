@@ -1024,3 +1024,9 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-WDP-M7-004 — corregir detección idempotente del integrador (2026-12-06)
+- Run `47696585396` SUCCESS, pero el paso WDP terminó sin cambios staged; verificación posterior en el HEAD remoto confirmó que las tres referencias no estaban publicadas en M7.
+- Se fortalece el integrador: informa referencias y assets faltantes por separado, convierte cualquier asset ausente e inserta cada figura únicamente si su referencia falta.
+- Próximo: repetir workflow y verificar por lectura remota que M7 referencia los tres PNG y que los tres archivos existen en el árbol remoto.

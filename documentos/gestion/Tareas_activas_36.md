@@ -422,3 +422,9 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Corregir el salto de línea real entre las rutas del workflow.
 - [x] Añadir el nuevo integrador WDP a `py_compile`.
 - [ ] Repetir workflow y confirmar integración de los tres medios.
+
+
+## MAN-WDP-M7-004 — corregir detección y verificación del integrador
+- [x] Detectar discrepancia entre el mensaje «sin cambios» del paso y la ausencia de referencias en el HEAD remoto.
+- [x] Cambiar detección idempotente para comparar referencias HTML y archivos de imagen por separado.
+- [ ] Repetir workflow y verificar los tres assets en el árbol remoto y sus referencias en M7.

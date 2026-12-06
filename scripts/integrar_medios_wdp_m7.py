@@ -72,28 +72,35 @@ def main():
     if not module.is_file():
         raise SystemExit("BLOCKING: falta modulos/modulo7.html")
     html = module.read_text(encoding="utf-8")
-    if not all(item["name"] in html for item in SOURCES):
+    missing_refs = [item for item in SOURCES if item["name"] not in html]
+    missing_assets = [item for item in SOURCES if not (images / item["name"]).is_file()]
+    print("WDP M7 missing refs:", [item["name"] for item in missing_refs])
+    print("WDP M7 missing assets:", [item["name"] for item in missing_assets])
+    if missing_refs or missing_assets:
         with tempfile.TemporaryDirectory(prefix="manual-wdp-") as temp_dir:
-            for item in SOURCES:
+            for item in missing_assets:
                 convert_media(item, temp_dir, images)
 
         # Las fotografías físicas de relé complementan las vistas de componentes ya existentes.
-        anchor = '<div class="img-container">\n      <img src="../assets/images/m2_configuracion_del_relee_2.png"'
-        if html.count(anchor) != 1:
-            raise SystemExit("BLOCKING: no se encontró de forma única la vista inferior del relé para insertar referencias físicas")
-        start = html.index(anchor)
-        end = html.index("</div>", start) + len("</div>")
-        relay_figures = "\n" + figure(SOURCES[0]) + "\n" + figure(SOURCES[2])
-        html = html[:end] + relay_figures + html[end:]
+        relay_items = [item for item in (SOURCES[0], SOURCES[2]) if item["name"] in [x["name"] for x in missing_refs]]
+        if relay_items:
+            anchor = '<div class="img-container">\n      <img src="../assets/images/m2_configuracion_del_relee_2.png"'
+            if html.count(anchor) != 1:
+                raise SystemExit("BLOCKING: no se encontró de forma única la vista inferior del relé para insertar referencias físicas")
+            start = html.index(anchor)
+            end = html.index("</div>", start) + len("</div>")
+            relay_figures = "\n" + "\n".join(figure(item) for item in relay_items)
+            html = html[:end] + relay_figures + html[end:]
 
         # La fotografía de mayor brillo completa la comparación visual de la fuente; la variante tenue ya está en M2.
-        strategy = '<h2>\n       Estrategias de Inmovilización\n      </h2>'
-        if html.count(strategy) != 1:
-            raise SystemExit("BLOCKING: no se encontró de forma única el bloque de estrategias de inmovilización")
-        html = html.replace(strategy, figure(SOURCES[1]) + "\n      " + strategy, 1)
+        if any(item["name"] == SOURCES[1]["name"] for item in missing_refs):
+            strategy = '<h2>\n       Estrategias de Inmovilización\n      </h2>'
+            if html.count(strategy) != 1:
+                raise SystemExit("BLOCKING: no se encontró de forma única el bloque de estrategias de inmovilización")
+            html = html.replace(strategy, figure(SOURCES[1]) + "\n      " + strategy, 1)
         for item in SOURCES:
-            if item["name"] not in html:
-                raise SystemExit(f"BLOCKING: no se insertó {item['name']}")
+            if item["name"] not in html or not (images / item["name"]).is_file():
+                raise SystemExit(f"BLOCKING: no se insertó o generó {item['name']}")
         module.write_text(html, encoding="utf-8")
 
     audit = Path("documentos/gestion/Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md")

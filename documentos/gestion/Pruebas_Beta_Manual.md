@@ -1017,3 +1017,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Corregir trigger YAML con salto de línea real.
 - [x] Añadir el integrador WDP a py_compile.
 - [ ] Confirmar run SUCCESS y conversión de medios.
+
+
+### MAN-WDP-M7-004 — verificación de publicación
+- [ ] Confirmar que el HEAD remoto contiene las tres referencias WDP en M7.
+- [ ] Confirmar que los tres PNG existen y no están vacíos.
+- [ ] Confirmar que los pies y textos alternativos están presentes.
