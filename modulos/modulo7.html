@@ -142,6 +142,14 @@
      En algunos modelos de motocicletas, el apagado se realiza enviando un pulso negativo al botón corta corriente, o a la bobina de alta, cabe aclarar que, si bien el apagado podría funcionar sin el relay, se recomienda utilizar el relay para aislar la señal de GPS y la del apagado de la moto, de lo contrario podría ocurrir apagados inesperados.
      A continuación, una configuración sobre el caso de motos con apagado con negativo
      </div>
+     <figure class="img-container m7-source-figure">
+      <img src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho del manillar de una motocicleta con el interruptor Kill Switch identificado." loading="lazy" decoding="async"/>
+      <figcaption>Referencia visual del Kill Switch en el mando derecho. La función y los conductores deben confirmarse con el diagrama de la motocicleta atendida.</figcaption>
+     </figure>
+     <figure class="img-container m7-source-figure">
+      <img src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de relé de interfaz para enviar un pulso negativo al circuito Kill Switch de una motocicleta." loading="lazy" decoding="async"/>
+      <figcaption>Ejemplo de interfaz con relé para una señal negativa de apagado en motocicleta. No extrapolar terminales ni conexiones sin comprobar el esquema del modelo.</figcaption>
+     </figure>
      <div class="img-container">
       <img src="../assets/images/m2_empalmes_1.png" alt="Diagrama de relé para motocicleta que muestra las conexiones al interruptor corta corriente y los terminales 30, 85, 86 y 87a."/>
      </div>
@@ -452,6 +460,10 @@
        </ol>
        <h3>Señal en sistemas Push Start</h3>
        <p>Las señales del botón pueden ser de bajo voltaje o digitales y su comportamiento varía según el vehículo. Puede existir un conductor de mando o varios, y la señal puede ser positiva o negativa. No pruebe la función aplicando tensión ni conecte directamente la salida GPS: consulte el diagrama OEM y utilice únicamente la interfaz validada para el modelo. No asuma polaridad ni función por el color del cable.</p>
+       <figure class="img-container m7-source-figure">
+        <img src="../assets/images/m3_boton_start_stop.webp" alt="Botón de encendido Start/Stop instalado en el tablero de un vehículo." loading="lazy" decoding="async"/>
+        <figcaption>Referencia visual del botón Start/Stop. La imagen permite ubicar el mando, pero no identifica por sí sola sus conductores ni la polaridad de la señal.</figcaption>
+       </figure>
        <h3>Corte a la bomba de combustible</h3>
        <p>Este método no es aplicable a muchos motores turbodiésel ni a vehículos con sistema LPG y, en algunos modelos, puede activar testigos de avería. Solo debe considerarse cuando el diagrama del fabricante y la autorización técnica confirmen su compatibilidad; no se recomienda como alternativa genérica.</p>
        <h4>Cómo localizar el fusible o relé de la bomba</h4>
