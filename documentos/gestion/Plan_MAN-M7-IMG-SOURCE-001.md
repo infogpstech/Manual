@@ -44,3 +44,15 @@ EN CURSO. La restitución de las figuras 3–5 de relé de Parte III ya se compl
 - image17.png está identificada visualmente como fotografía física de la fusilera Ford Territory 2025. Pendiente incorporar el binario original en assets/images y ubicarlo junto a las referencias RY02/F29.
 - No usar una ruta de imagen hasta confirmar que el asset existe en el repositorio. No sustituir por recreación.
 - M7 limpiado de referencias editoriales internas en commit e9edc15d97308e242cffb33de306f075a2f076f7. Norma añadida en commit 175728d231be61fa900d491cf4e79ac91baf8a20.
+
+
+## Ford Territory — corrección parcial de imágenes (2026-12-06)
+
+1. [x] Inspeccionar la imagen publicada RY02 y localizar el bloque negro del margen.
+2. [x] Ajustar el recorte visual de la tabla RY02 sin sobrescribir ni eliminar el archivo original (commit 81bd001f78ca0f5f385e222f65ade622dadff149).
+3. [x] Inspeccionar la fotografía original de la fusilera física: imagen legible, 755 × 947 px, sin bloque negro.
+4. [ ] Incorporar el archivo binario original de la fotografía física en assets/images.
+5. [ ] Añadir la figura de fusilera física junto a las tablas RY02/F29, con texto alternativo y pie descriptivo.
+6. [ ] Verificar en navegador móvil y escritorio que no existan zonas negras, deformación ni pérdida de legibilidad.
+
+La imagen física no se marca como integrada hasta que el binario exista en la rama y la ruta esté verificada.
