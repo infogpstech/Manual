@@ -401,3 +401,16 @@
 - Alcance pendiente y abierto: cotejar Parte V y demás fuentes, recuperar/incorporar figuras faltantes de identificación de relés y fusibles de bomba e ignición, señales de botones, Kill Switch/ahogador, corte de arranque, BCM y otros métodos. Mantener los ejemplos ligados a modelo/año/versión; no reemplazar imágenes fuente por recreaciones.
 - Beta visual móvil/escritorio, validación OEM y prueba práctica permanecen pendientes. La revisión estática no equivale a validación eléctrica.
 - Próximo paso: auditar los medios originales de Parte III y Parte V contra las referencias reales de M7, elaborar inventario de figuras faltantes y continuar la migración sin eliminar instrucciones fuente.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — inventario de figuras faltantes Parte V (2026-12-06)
+
+- Fuente primaria revisada: Manual Borrador_parte V.docx y su directorio de medios extraídos.
+- Auditoría creada: be0492360bf904a1ec6e280b6e1b494043a25e27.
+- Plan creado: 8fc4782db29965906d0979ecfc38246512317574.
+- Registro de tareas actualizado: a537ea34bf8d09722723301656c2cbbcee03b4db.
+- Beta ampliada: 72926ef36640584bca335637b4c38fa3454bb76a.
+- Inventario fuente: figuras para señales Push Start (image1–4), bomba (image5–14), ignición/fusilera/relé (image15–19), BCM (image20–21), bloqueo de arranque (image22–24), motocicletas/Kill Switch (image25–29), señal de ahogador/CDI (image30) y bomba EFI de motocicleta (image31).
+- M7 actualmente tiene referencias a 14 imágenes y no presenta referencias rotas, pero el inventario demuestra que faltan figuras fuente para varios procedimientos. Los ejemplos Ford Territory 2025 (RY02/F29) y Honda Africa Twin 2022 (FUEL PUMP 10 A) ya están presentes; esto no cubre la totalidad de las figuras fuente.
+- Próximo paso: verificar visualmente y por hash las imágenes originales frente a los assets existentes; incorporar binarios que falten y añadir cada figura en su sección correspondiente con texto alternativo y pie. No eliminar ni recrear las imágenes fuente.
+- Pendientes: migración de figuras, revisión visual móvil/escritorio, Beta real y validación técnica/OEM. No declaradas como completadas.
