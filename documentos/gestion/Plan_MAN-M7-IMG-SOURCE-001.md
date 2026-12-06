@@ -90,3 +90,12 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [ ] Recuperar e integrar las figuras originales correspondientes; cotejar por contenido, dimensiones y contexto, no solo por nombre.
 - [ ] Continuar con las figuras pendientes de bomba, ignición, Push Start, fusilera Ford Territory, START y motocicletas.
 - [ ] Auditar la disposición visual conforme a MAN-M7-IMG-LAYOUT-002 y comprobar móvil/escritorio sin scroll horizontal.
+
+
+## MAN-M7-IMG-LAYOUT-002 — corrección RY02 (2026-12-06)
+- [x] Auditar el recorte aplicado a la tabla RY02.
+- [x] Respaldar el HTML previo (blob `e93a153508d801d67eafd0d5a0418a404bf59aef`).
+- [x] Retirar ampliación 132%, desplazamiento negativo y contenedor con recorte; presentar la tabla completa y conservar su proporción.
+- [ ] Comparar visualmente con la fuente en escritorio y móvil; confirmar tamaño relativo, alineación y ubicación.
+- [ ] Integrar la fotografía física original image17 cuando se disponga del binario verificable.
+- [ ] Continuar con las demás figuras fuente de M7 y revisar que cada una permanezca independiente y en el orden original.

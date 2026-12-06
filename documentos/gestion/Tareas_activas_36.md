@@ -167,3 +167,11 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Auditar la disposición de cada figura contra la fuente: dimensiones, proporción, orientación, alineación, orden y ubicación contextual; prohibido agrupar figuras originalmente independientes.
 - [ ] Revisar presentación móvil/escritorio sin scroll horizontal y ejecutar Beta visual real cuando esté disponible.
 - Estado: migración visual ABIERTA. Commit M7 asociado: 1deb23a7c035fe126ab6c733a18c847c4c85ec2f. No se declara validación OEM ni prueba física.
+
+
+## MAN-M7-IMG-LAYOUT-002 — corrección de presentación RY02 (2026-12-06)
+- [x] Eliminar el recorte CSS/inline de la tabla RY02 Ford Territory 2025; mostrar el recurso completo y mantener proporción.
+- [x] Registrar respaldo previo del módulo 7: blob `e93a153508d801d67eafd0d5a0418a404bf59aef`.
+- [ ] Inspección visual real móvil/escritorio pendiente.
+- [ ] Incorporar la fotografía física original de la fusilera (image17) cuando el binario esté disponible; no crear una ruta rota.
+- [ ] Continuar cotejo y migración de figuras originales restantes.

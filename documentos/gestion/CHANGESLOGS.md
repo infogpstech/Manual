@@ -911,3 +911,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se condicionan a la identificación exacta de marca, modelo, año, variante y diagrama; no se presentan como conexiones universales.
 - Commit productivo: `1deb23a7c035fe126ab6c733a18c847c4c85ec2f`.
 - Pendiente: integrar las figuras originales asociadas y revisar su presentación conforme a MAN-M7-IMG-LAYOUT-002. No se declara Beta visual ni validación OEM.
+
+
+## 2026-12-06 — MAN-M7-IMG-LAYOUT-002 / presentación completa de RY02
+- Archivo: `modulos/modulo7.html`.
+- Se retiró el escalado al 132%, el desplazamiento negativo y el recorte `overflow:hidden` de la figura RY02 Ford Territory 2025.
+- La figura vuelve a mostrar el recurso completo, dentro de un contenedor independiente y con proporción natural.
+- Respaldo previo: blob `e93a153508d801d67eafd0d5a0418a404bf59aef`. Inspección visual real móvil/escritorio pendiente.
+- La fotografía física de la fusilera continúa pendiente de integración binaria; no se añadió una referencia inexistente.

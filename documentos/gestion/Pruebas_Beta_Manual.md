@@ -701,3 +701,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Cotejar e integrar las figuras originales asociadas a BCM/ignición.
 - [ ] Verificar dimensiones, proporciones, alineación, orden y ubicación contextual de cada figura en móvil y escritorio.
 - Nota: revisión documental/estática; no equivale a validación OEM ni prueba eléctrica.
+
+
+### M7 — MAN-M7-IMG-LAYOUT-002 / tabla RY02 (2026-12-06)
+- [x] Confirmar que la tabla RY02 se presenta completa, sin ampliación ni recorte CSS/inline.
+- [x] Confirmar que el elemento conserva un contenedor de figura independiente y texto alternativo/pie.
+- [ ] Verificar visualmente dimensiones relativas, alineación y proporción en navegador móvil/escritorio.
+- [ ] Confirmar incorporación de la fotografía física original image17 junto a RY02/F29; permanece pendiente mientras no esté publicado el binario.
+- Nota: revisión estática de HTML; no equivale a Beta visual real.

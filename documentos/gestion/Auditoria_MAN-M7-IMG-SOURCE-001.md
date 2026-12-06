@@ -141,3 +141,12 @@ Se registra como criterio obligatorio para la migración visual: cada imagen deb
 ## Cotejo adicional de ejemplos BCM e ignición (2026-12-06)
 
 Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota Tacoma y Buick Envision con intervención BCM, y Ford Territory híbrido con intervención en el terminal negativo de la bobina del relé de ignición. Se presentan como ejemplos particulares, no como asignaciones universales. M7 commit 1deb23a7c035fe126ab6c733a18c847c4c85ec2f. Las figuras originales asociadas a los casos BCM continúan pendientes de incorporación binaria; no se afirma que estén publicadas.
+
+
+## MAN-M7-IMG-LAYOUT-002 — hallazgo RY02 (2026-12-06)
+- Archivo: `modulos/modulo7.html`, figura Ford Territory 2025 RY02.
+- Respaldo exacto previo: blob `e93a153508d801d67eafd0d5a0418a404bf59aef`.
+- Hallazgo: la figura se presentaba con `width:132%`, `max-width:none`, desplazamiento negativo y `overflow:hidden`; la composición se ampliaba y recortaba, por lo que no conservaba el recurso completo ni su dimensión relativa.
+- Corrección: retirar el recorte y los estilos inline; mostrar la imagen completa dentro de su figura independiente, con escalado proporcional del estilo general.
+- La fotografía física image17 sigue sin binario publicado; el texto no debe dar a entender que ya aparece como figura hasta incorporar el recurso original.
+- Alcance: corrección puntual de presentación, no reconstrucción ni modificación del archivo gráfico. Revisión real en navegador móvil/escritorio pendiente.

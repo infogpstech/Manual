@@ -526,3 +526,12 @@
 - Tarea visual transversal abierta: `MAN-M7-IMG-LAYOUT-002`; comparar cada imagen con su disposición fuente, conservar dimensiones relativas, proporciones, orientación, alineación, orden y ubicación contextual; no agrupar figuras independientes ni producir scroll horizontal.
 - Pendientes: binario de fotografía física Ford Territory; figuras fuente de bomba/ignición/Push Start/BCM/START/motocicletas/CDI; revisión visual móvil/escritorio. No se declara prueba OEM, física ni Beta real.
 - Próximo paso: localizar y recuperar el siguiente conjunto pequeño de figuras fuente, cotejar sus recursos existentes por contenido/hash y migrarlas individualmente al apartado correcto de M7.
+
+
+## MAN-CP-M7-IMG-LAYOUT-002 — corrección estática RY02 (2026-12-06)
+- HEAD previo: `44d131584d4e57f72f673ae8add28570c98b9093`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+- Respaldo exacto de `modulos/modulo7.html`: blob `e93a153508d801d67eafd0d5a0418a404bf59aef`.
+- Se eliminó el recorte de presentación de la figura RY02 (ampliación 132%, margen negativo y `overflow:hidden`). El HTML vuelve a mostrar el recurso completo y proporcional dentro de una figura independiente.
+- Se actualizaron auditoría, plan, tareas, Beta y changelog en este mismo commit.
+- Pendiente: inspección visual en navegador móvil/escritorio; incorporación del binario original de la fotografía física Ford Territory; migración de las demás figuras fuente de M7.
+- Próximo: continuar la recuperación/cotejo de las figuras fuente faltantes y revisar cada composición sin agrupar imágenes independientes ni producir desplazamiento horizontal.
