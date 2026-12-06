@@ -53,3 +53,16 @@ M7 §7.5 exige seleccionar el método según arquitectura eléctrica, documentac
 - Revisión estática del archivo: etiquetas div 32/32, p 63/63, h2 6/6; sin referencias a los tres recursos retirados, sin instrucciones de puente genérico ni menciones L200; anclas internas con destino.
 - Registros actualizados: tareas `b56a304afeb94a58ed69b7102f0bbbb210c0d3e4`; Beta `1246c59b6a480df61b292df142bf8d3af0b14cd8`; changelog `84cd373eede5ec125cc858e439e3ebb64ea279c7`.
 - **Estado:** corrección documental/estática completada. No equivale a validación OEM, prueba física ni Beta visual desplegada.
+
+## Rectificación de auditoría — preservación de instrucciones fuente (2026-12-06)
+
+La conclusión de excluir y retirar las instrucciones del material publicado fue incorrecta. El cotejo del DOCX fuente completo confirma que los párrafos 250–294 sí contienen la configuración general del relé y la variante Mitsubishi L200 GL 2025, y que incluyen figuras originales asociadas. La auditoría previa identificó correctamente la necesidad de distinguir variantes, pero aplicó una medida editorial equivocada: eliminar contenido fuente en lugar de conservarlo con contexto y advertencias.
+
+La fuente no debe modificarse ni reinterpretarse por una falta de validación externa. La publicación debe preservar el procedimiento que enseña el material original, distinguir el esquema general de la excepción L200 y dejar claro el alcance de cada ejemplo. Las advertencias de seguridad deben añadirse como complemento, sin borrar las instrucciones o sus imágenes.
+
+- Fuente cotejada: documentos/fuentes/Manual Borrador_parte III.docx, párrafos 241–294; texto extraído del DOCX y medios asociados.
+- Se confirma la presencia de la secuencia general 30/87a/87/85/86, explicación de funcionamiento, y excepción Mitsubishi L200 GL 2025 con encendido de llave.
+- M7 §7.1 restaurado en commit df51741ed3e58fa823e98a2fdeb65ea97b28ed9c.
+- Figuras 3–5 referenciadas de nuevo; los recursos ya existían en assets/images/.
+- El registro de la tarea queda reabierto para completar el cotejo visual y la migración de otras figuras y procedimientos de M7.
+- La revisión de código solo confirma texto, estructura y referencias; no representa validación OEM ni prueba eléctrica.
