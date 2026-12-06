@@ -186,3 +186,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Pendiente inicial:** extracción ligera actualizada desde HEAD `1d6c2805c609986fbe6af338eb8723beb97dcfeb`; el artefacto conocido run 46871152142 procede de HEAD anterior y no acredita el estado actual.
 - **Siguiente:** Lote A, matriz de cobertura de texto, tablas, listas, notas y figuras para siete partes Word frente a M1–M12; continuar luego PDF consolidado, PDFs históricos, ST y Dashcam.
 - Auditoría: `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`; plan: `Plan_migracion_completa_Word_y_auditoria_imagenes.md`.
+
+
+## MAN-M7-IMG-SOURCE-001 — image17 Ford Territory (2026-12-06)
+- **Estado:** integración preparada; ejecución de extracción/publicación pendiente de confirmar.
+- Fuente: Parte V DOCX, `word/media/image17.png`, párrafo 151; SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`, 1,105,773 bytes, 755×947 RGB.
+- Destino: M7, inmediatamente después de la figura F29 y antes de la guía «Cómo leer este ejemplo», según el contexto de la fuente.
+- Se corrigió el integrador para incluir el recurso y para insertar la figura aunque las otras imágenes del bloque ya existan.
+- Respaldo del integrador previo: blob `57a140ad19ad761e1f7e8e960f9c62906eba0012`.
+- Pendiente: confirmar commit del workflow y asset publicado; seguir con las demás figuras fuente. No iniciar auditoría visual global.

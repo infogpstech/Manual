@@ -544,3 +544,10 @@
 - Estado: MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 ABIERTA y prioritaria. Las tareas visuales globales se posponen; inspecciones puntuales de recursos durante integración siguen permitidas.
 - El último artefacto conocido de extracción (run 46871152142, HEAD 7d65df3026b7e5e9a103c1510f003fd8fae4a54d) no corresponde al HEAD actual y no sirve para certificar la extracción actual.
 - Próximo: generar extracción ligera verificable desde el HEAD actual; crear matriz fuente→M1–M12 por bloques y medios; continuar la integración de omisiones confirmadas. No marcar contenido como omitido/obsoleto por similitud automática ni descartar fuentes históricas sin comparar.
+
+
+## MAN-CP-M7-IMG-SOURCE-001 — preparación de integración image17 (2026-12-06)
+- Fuente image17 de Parte V verificada en el manifiesto: SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`, 1,105,773 bytes, 755×947 RGB, párrafo 151.
+- El integrador no procesaba image17 y su inserción HTML dependía de la ausencia de image15. Se corrigió para incluir el recurso e insertarlo de forma independiente e idempotente después de F29.
+- M7 incorpora la figura en el punto de lectura adecuado; la ejecución del workflow y publicación binaria se confirmarán en el siguiente checkpoint.
+- Este lote continúa la migración de contenido visual. No inicia la auditoría editorial/visual global solicitada para después de la migración integral.

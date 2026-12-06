@@ -99,3 +99,12 @@ La imagen física no se marca como integrada hasta que el binario exista en la r
 - [ ] Comparar visualmente con la fuente en escritorio y móvil; confirmar tamaño relativo, alineación y ubicación.
 - [ ] Integrar la fotografía física original image17 cuando se disponga del binario verificable.
 - [ ] Continuar con las demás figuras fuente de M7 y revisar que cada una permanezca independiente y en el orden original.
+
+
+## Ford Territory — integración de image17 (2026-12-06)
+- [x] Confirmar procedencia y contexto de image17: Parte V, párrafo 151, después del texto de interpretación de la caja y antes de «II. Relay vs Fusible».
+- [x] Auditar el integrador: solo procesaba image15/image16/image31 y la inserción HTML dependía de que image15 no existiera.
+- [x] Ampliar el integrador para validar/publicar image17 e insertarla de forma independiente e idempotente después de F29.
+- [x] Preparar la figura en HTML con alt y pie contextual.
+- [ ] Confirmar ejecución del workflow, asset publicado y referencia en rama.
+- [ ] Continuar con las figuras restantes de Parte V; esta integración no cierra la migración de imágenes de la parte.

@@ -722,3 +722,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Matriz final de cobertura sin omisiones confirmadas sin resolver.
 - **Regla de secuencia:** no iniciar la auditoría/editoría visual global hasta que los puntos de migración e integridad anteriores estén completos.
 - Las verificaciones de esta lista son puertas de control; no se marcan PASS sin evidencia trazable.
+
+
+### MAN-M7-IMG-SOURCE-001 — Ford Territory image17
+- [ ] Confirmar publicación binaria de `ford-territory-2025-fusilera-fisica.webp` y su referencia en M7 tras el workflow.
+- [x] Preparar inserción contextual después de F29, con texto alternativo y pie, sin recreación.
+- [ ] Continuar la migración de figuras originales restantes de Parte V.

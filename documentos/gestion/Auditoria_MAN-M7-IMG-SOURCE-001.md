@@ -150,3 +150,12 @@ Se recuperaron en el texto de M7 las referencias nominales de los casos Toyota T
 - Corrección: retirar el recorte y los estilos inline; mostrar la imagen completa dentro de su figura independiente, con escalado proporcional del estilo general.
 - La fotografía física image17 sigue sin binario publicado; el texto no debe dar a entender que ya aparece como figura hasta incorporar el recurso original.
 - Alcance: corrección puntual de presentación, no reconstrucción ni modificación del archivo gráfico. Revisión real en navegador móvil/escritorio pendiente.
+
+
+## MAN-M7-IMG-SOURCE-001 — integración de image17 Ford Territory (2026-12-06)
+- Fuente: `Manual Borrador_parte V.docx`, párrafo 151, `word/media/image17.png`; SHA-256 `f1c89c5d4dc981ccd2d375139a0dacc01bce748d80de321da736fad4d3ecd131`; 1,105,773 bytes; 755 × 947 px RGB.
+- Contexto: después de la explicación de identificación del fusible/relé en Ford Territory 2025 y antes del apartado «II. Relay vs Fusible». El texto M7 ya anunciaba la fotografía física, pero la figura no estaba publicada.
+- Hallazgo del integrador: solo procesaba image15, image16 e image31; además, su inserción HTML dependía de que image15 aún no existiera.
+- Corrección: añadir image17 a la lista de medios validados y un bloque de inserción independiente e idempotente después de F29; incorporar la figura al HTML en el punto contextual, sin recrearla ni alterar el archivo fuente.
+- Respaldo previo del integrador: blob `57a140ad19ad761e1f7e8e960f9c62906eba0012`.
+- Pendiente: confirmar ejecución del workflow, publicación del asset y referencia en la rama. Este lote es migración de un recurso, no auditoría visual global.

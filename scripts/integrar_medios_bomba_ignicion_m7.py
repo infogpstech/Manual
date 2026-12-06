@@ -12,6 +12,8 @@ ITEMS = [
      "Ford Territory 2025: F29 de 10 A figura como fusible principal de encendido bajo el capó."),
     ("image31.png", "honda-africa-twin-2022-fusible-bomba-combustible.webp",
      "Honda Africa Twin 2022: la fusilera identifica FUEL PUMP de 10 A; referencia exclusiva de este modelo y año."),
+    ("image17.png", "ford-territory-2025-fusilera-fisica.webp",
+     "Ford Territory 2025: fotografía física de la caja de fusibles y relés, con señalamiento original."),
 ]
 def figure(name, alt, caption):
     return ('\n       <figure class="img-container m7-source-figure">'
@@ -47,6 +49,16 @@ def main():
             raise SystemExit("No se encontró el cierre del ejemplo Honda EFI.")
         html = html.replace(honda_anchor, "no debe trasladarse a otras motocicletas." +
             figure(ITEMS[2][1], "Caja de fusibles Honda Africa Twin 2022 con FUEL PUMP de 10 A señalado.", ITEMS[2][2]) + "</li>", 1)
+        HTML.write_text(html, encoding="utf-8")
+    if ITEMS[3][1] not in html:
+        anchor = "<figure class=\"img-container m7-source-figure\"><img src=\"../assets/images/ford-territory-2025-fusible-encendido-f29.webp\" alt=\"Tabla y esquema Ford Territory 2025 con F29 de 10 A señalado como fusible principal de encendido.\" loading=\"lazy\" decoding=\"async\"><figcaption>Ford Territory 2025: F29 de 10 A figura como fusible principal de encendido bajo el capó.</figcaption></figure>" + chr(10) + '<div class="procedure-steps m7-lookup-walkthrough">'
+        if anchor not in html:
+            raise SystemExit("No se encontró la figura F29 seguida de la guía de lectura para insertar la fotografía física Ford.")
+        replacement = anchor.replace(chr(10) + '<div class="procedure-steps m7-lookup-walkthrough">',
+            figure(ITEMS[3][1],
+                "Fotografía física de la caja de fusibles y relés del Ford Territory 2025, con señalamiento original.",
+                ITEMS[3][2]) + chr(10) + '<div class="procedure-steps m7-lookup-walkthrough">')
+        html = html.replace(anchor, replacement, 1)
         HTML.write_text(html, encoding="utf-8")
     css = Path("assets/css/style.css")
     styles = css.read_text(encoding="utf-8")

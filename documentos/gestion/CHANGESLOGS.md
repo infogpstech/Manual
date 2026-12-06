@@ -926,3 +926,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se inventariaron 14 archivos fuente en `documentos/fuentes/` y se registraron sus SHA Git y tamaños en `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`.
 - Se amplió el alcance para incluir PDF consolidado, PDF históricos, GPS Tracker ST y Dashcam JC371, además de las siete partes DOCX.
 - No se declara terminada ninguna migración global ni se descartan fuentes históricas sin cotejo.
+
+
+## 2026-12-06 — M7: integrar fotografía física Ford Territory
+- Se actualizó `scripts/integrar_medios_bomba_ignicion_m7.py` para validar y convertir el medio original image17 de Parte V y agregarlo de forma idempotente después de la figura F29.
+- Se incorporó la figura en `modulos/modulo7.html` junto al contexto que la anuncia, con alt y pie descriptivo.
+- Respaldo previo del integrador: blob `57a140ad19ad761e1f7e8e960f9c62906eba0012`. Publicación binaria y commit automático pendientes de confirmar por el workflow.
