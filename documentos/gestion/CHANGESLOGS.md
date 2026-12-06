@@ -884,3 +884,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo7.html`: se restableció el orden de las dos figuras del caso Mitsubishi L200 GL 2025 para que coincida con la secuencia original (diagrama y luego fotografía). Commit 9017762629b967b446b6b2fbd0515fbd2fe8e857.
 - `modulos/modulo7.html`: se ajustó el intervalo orientativo de apagado por corte de bomba de 30 segundos–4 minutos a 30 segundos–3 minutos, conforme al rango documentado. Commit 4860b9bd4ff00c0a2879ed1758abaaabb4299eaa.
 - Cambios puntuales; no se eliminaron textos ni recursos gráficos. Inspección visual responsive y migración de las figuras restantes siguen pendientes.
+
+
+## 2026-12-06 — migración adicional M7: alimentación temporizada de bomba
+- Se conservaron diferenciados los dos intervalos originales: 30 s–3 min en la descripción del corte mediante relé y 30 s–4 min en las consideraciones generales.
+- Se añadió el paso de espera de 2–3 min para permitir el reposo de módulos, volver a medir y confirmar la reactivación tras desbloquear el vehículo.
+- M7 commits 34c629e73c75561661fac1fb78c03593b14808d3 y fc5790ee919747ebd1d3c559790f0b9edf1bc3e0. Revisión estática focalizada: etiquetas div/p/figure/ol/ul/li/h2–h5 balanceadas; sin contenedor de lista vacío. Revisión visual en navegador pendiente.
