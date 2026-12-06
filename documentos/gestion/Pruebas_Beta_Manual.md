@@ -596,3 +596,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisar diff y Code Review focalizado.
 - [x] HTMLParser del fragmento modificado: PASS.
 - [ ] Beta de desmontaje/reensamble en vehículo y validación de producto compatible.
+
+
+### M7 — MAN-ELECTRICAL-CONTENT-102-LOTE31 / coherencia de relés (2026-12-06)
+- [x] Confirmar que M7 §7.1 ya no publica el puente genérico 30–85 ni la activación negativa por pin 86 como procedimiento universal.
+- [x] Confirmar que el caso Mitsubishi L200 2025 y sus figuras de cableado no permanecen en el contenido visible de §7.1.
+- [x] Confirmar que se conserva la descripción general de terminales y la sección independiente de motocicletas.
+- [x] Confirmar que el enlace de remisión a criterios OEM en §7.5 funciona y que no hay enlaces internos rotos.
+- [ ] Revisión visual móvil/escritorio en navegador desplegado.
+- [ ] Validación OEM para cualquier futuro procedimiento específico y prueba práctica solo bajo autorización técnica.
+- Nota: verificación estática de contenido/HTML; no se realizó conexión ni prueba eléctrica.
