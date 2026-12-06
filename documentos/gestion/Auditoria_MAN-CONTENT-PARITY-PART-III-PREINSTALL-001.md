@@ -17,3 +17,12 @@
 ## Riesgos y pruebas
 - Riesgo principal: interpretaciones contradictorias sobre desconectar batería y manipular redes SRS/CAN.
 - Verificación: diff limitado a dos párrafos; HTML parse/estructura, revisión de anclas y Code Review focalizado. Beta física queda fuera de esta revisión.
+
+
+## Implementación y Code Review — 2026-12-05
+- M3: se sustituyó la prohibición absoluta de desconectar batería por el criterio de no hacerlo automáticamente, consultar procedimiento OEM y distinguir verificaciones energizadas de tareas que requieren aislamiento. Se conservaron la advertencia específica Honda y la prohibición de conducir el vehículo para apagar testigos; se añadieron límites explícitos para SRS/airbag y líneas sensibles.
+- M5: se añadió que CAN/coaxial/fibra óptica no se identifican solo por color, grosor o apariencia; se requiere confirmar etiquetas/conectores/diagrama OEM y detener/escalar si no hay identificación segura. No cortar, perforar, empalmar ni probar sin procedimiento autorizado.
+- Diff revisado: M3 una línea de texto sustituida; M5 una línea de lista añadida. Sin cambios de estilos, imágenes, anclas ni lógica.
+- Code Review: PASS; alcance exacto, sin cambios ajenos.
+- Prueba de sintaxis: HTMLParser PASS en ambos fragmentos modificados. Inspección remota posterior confirma presencia del nuevo texto y ausencia de la instrucción absoluta antigua.
+- Beta física y validación por modelo/OEM: no realizadas; permanecen fuera del PASS estático.
