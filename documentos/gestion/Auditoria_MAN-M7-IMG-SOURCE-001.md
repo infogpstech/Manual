@@ -62,3 +62,13 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - Estado sigue ABIERTA: faltan las figuras fuente específicas de bomba, relés/fusibles de ignición, BCM, bloqueo de arranque y señal de ahogador/CDI, entre otras. No se considera completada la migración de Parte V.
 
 - Nota adicional de cotejo: M7 ahora deja constancia de una discrepancia interna en la fuente L200: el párrafo 268 menciona que no se haga puente 30–86, mientras el párrafo 288 indica que 85 y 30 ya no comparten puente. No se corrigió por inferencia; queda pendiente cotejar la figura original y el diagrama exacto. Commit M7: deb9586f01fcd6d92e47421d19a8920fe77f5b5b.
+
+
+## Corrección de presentación editorial y hallazgo de fusilera Ford Territory (2026-12-06)
+
+- Se establece en la norma de desarrollo que los originales son la referencia de verdad y que no se elimina contenido/imagen salvo duplicado u obsoleto demostrado.
+- El manual publicado no debe mencionar Word/PDF ni identificadores internos; las referencias de procedencia se conservan en esta auditoría y en la gestión interna.
+- M7 depurado de notas y menciones editoriales internas. Commit: e9edc15d97308e242cffb33de306f075a2f076f7.
+- Se inspeccionó visualmente image17.png: corresponde a la fotografía física de la fusilera del Ford Territory 2025, no a un diagrama negro. El archivo original es visible y contiene los relés y fusibles instalados; incluye marcas de señalamiento en la propia imagen, que se mantienen.
+- El archivo binario todavía no está en assets/images. No crear una referencia rota ni sustituirlo por una recreación. Próximo paso: incorporar el binario original, enlazarlo junto a las referencias RY02/F29 y comprobar la presentación visual.
+- La integración de image17 queda ABIERTA; no afirmar que la foto ya está publicada.
