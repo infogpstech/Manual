@@ -776,3 +776,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que la excepción queda limitada a aislamiento requerido por procedimiento OEM específico.
 - [ ] Confirmar que se conserva la advertencia Honda: el técnico no conduce el vehículo para apagar testigos.
 - [ ] Revisar consistencia con M4 y `Normas_repositorio.md`.
+
+
+### M2 — cierre de cobertura textual Parte I
+- [x] Confirmar definición de unidades descontinuadas con obsolescencia de red (ejemplo 2G) y flujo de reemplazo/reporte.
+- [x] Confirmar cotejo del arnés GV300 con infografía lateral de la unidad exacta antes de energizar.
+- [ ] Comparación visual manual de estos recursos con el Word/PDF, reservada para la fase auditor/editor posterior a la migración integral.

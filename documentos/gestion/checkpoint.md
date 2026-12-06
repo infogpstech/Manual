@@ -627,3 +627,11 @@
 - Se conservaron los avisos de SRS/airbag y CAN/LIN y la instrucción de no conducir vehículos Honda para apagar testigos.
 - Respaldos exactos previos: M3 `31a1530b2c68670fc5b420b7687b8fa7fd1432db`; M5 `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.
 - Próximo: verificar diffs y consistencia estática, cerrar las auditorías; luego continuar con los bloques fuente pendientes. No iniciar aún auditoría visual global.
+
+
+## MAN-CP-M2-PART-I-COVERAGE-002-003 — cierre textual (2026-12-06)
+- M2 contiene los criterios de obsolescencia de unidades por retiro de catálogo o tecnología de comunicación obsoleta (ejemplo 2G), y el flujo de reemplazo/reporte.
+- M2 también exige cotejar el arnés GV300 con la infografía lateral de la unidad exacta antes de energizar y confirmar etiqueta/ficha técnica de variante/revisión.
+- Auditorías MAN-CONTENT-PARITY-PART-II-002 y -003 cerradas como cobertura textual presente; sin cambios productivos.
+- En el mismo lote, M3/M5 fueron armonizados con la recomendación de no desconectar la batería de forma general; commit `ed3d27dcab6921cc126cd74a8087bcddbaa28edd`.
+- La auditoría visual global sigue pospuesta hasta terminar la migración integral.

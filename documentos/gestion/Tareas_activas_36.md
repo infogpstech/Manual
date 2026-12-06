@@ -246,3 +246,9 @@ Base protegida: `main` (NO MODIFICAR).
 - M3 y M5 ahora expresan la misma política que M4 y `Normas_repositorio.md`: el manual no recomienda desconectar la batería de forma general durante la instalación ni como alternativa para identificar líneas.
 - Solo se contempla aislar un circuito si el procedimiento OEM específico lo exige; se mantienen las advertencias SRS/airbag/CAN/LIN y el caso Honda sin indicar que el técnico conduzca el vehículo.
 - Respaldos: M3 blob `31a1530b2c68670fc5b420b7687b8fa7fd1432db`; M5 blob `d8e01bf6fb5d5a3eb582b9a4c6216fb832903d71`.
+
+
+## Cierre de auditorías de cobertura M2 — Parte I (2026-12-06)
+- MAN-CONTENT-PARITY-PART-II-002: cobertura confirmada en M2 para retiro de catálogo y obsolescencia de red (ejemplo 2G); flujo de reemplazo/reporte presente.
+- MAN-CONTENT-PARITY-PART-II-003: cobertura confirmada en M2 para cotejar el arnés con la infografía lateral exacta antes de energizar y confirmar etiqueta/ficha de variante.
+- Ambas auditorías se cierran como cobertura textual presente; no se alteran pinouts ni imágenes. La comparación visual global sigue pospuesta.

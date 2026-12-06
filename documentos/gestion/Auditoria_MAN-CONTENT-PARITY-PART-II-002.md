@@ -29,3 +29,9 @@ Sustituir el primer párrafo para incluir ambos criterios de la fuente: retiro d
 - Confirmar que el diff se limita al primer párrafo del bloque.
 - Revisar el texto contra los párrafos fuente 210–216.
 - Code Review focalizado; sin suites automatizadas locales ni dependencia de GitHub Actions.
+
+
+## Cierre de implementación — 2026-12-06
+- Verificación del HTML vigente: el bloque «Unidades Descontinuadas» define ambas condiciones de la fuente: retiro del catálogo para nuevas instalaciones y obsolescencia de tecnología de comunicación; conserva el ejemplo 2G como caso contextual.
+- El párrafo de actuación y reporte permanece intacto.
+- Resultado: cobertura textual confirmada; no se requieren cambios productivos adicionales. La auditoría visual del bloque sigue dentro de la fase posterior.

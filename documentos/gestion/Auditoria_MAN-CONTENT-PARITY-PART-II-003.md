@@ -22,3 +22,8 @@ Añadir una oración al párrafo que presenta la infografía lateral. No alterar
 ## Verificación
 
 Comparación con respaldo exacto, revisión del diff limitado al párrafo, cotejo con fuente 276–279 y Code Review focalizado. Sin suites automatizadas locales ni dependencia de GitHub Actions.
+
+
+## Cierre de implementación — 2026-12-06
+- Verificación del HTML vigente: el texto de la infografía GV300 indica cotejar el arnés antes de energizar, con la infografía de esa unidad y confirmar asignaciones en etiqueta/ficha técnica de variante y revisión exactas.
+- Resultado: requisito de la fuente presente; no se requieren cambios productivos adicionales. No se añadieron pinouts, colores ni rangos genéricos.
