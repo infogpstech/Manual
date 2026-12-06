@@ -1043,3 +1043,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar que no duplique «Datos de Orden de Trabajo».
 - [ ] Confirmar el ajuste de la lista numerada y navegación responsive.
 - [ ] Mantener sin publicar una tabla GV50Lau separada hasta validación del modelo.
+
+
+### MAN-PARTE-III-CABLES-001 — ejecución del integrador M4
+- [ ] Confirmar workflow SUCCESS y publicación de image41/image42.
+- [ ] Confirmar que M4 muestra calibre 16, calibre 22 y la advertencia de sustitución.
+- [ ] Revisar imágenes y pies en móvil y escritorio.

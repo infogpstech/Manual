@@ -1391,3 +1391,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar término de glosario de Parte I
 - M10 incorpora «19. Datos de instalación», omitido en la versión web y diferenciado de «Datos de Orden de Trabajo».
 - Se documenta el triage dirigido de candidatos de Parte I y se dejan pendientes las discrepancias de identificación GV50Lau/GV58LAU y la descripción del probador digital LED.
+
+
+## 2026-12-06 — instrumentar integración de calibres y empalmes de Parte III
+- Se incorpora `scripts/integrar_medios_parte_iii_m4.py` al workflow para verificar SHA-256, migrar dos imágenes originales y registrar el contenido de calibres en M4.

@@ -1070,3 +1070,11 @@
 - Pendientes técnicos: identificar si «GV50Lau» es modelo distinto o error de rotulación frente al arnés GV58LAU de seis conductores; validar la explicación fuente del diodo LED en probadores digitales.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-I-001.md`.
 - No se declara cerrada toda la paridad de los 53 candidatos automatizados; se continúa con los candidatos restantes y otras fuentes.
+
+
+## MAN-CP-PARTE-III-CABLES-001 — instrumentar integración de calibre/empalmes (2026-12-06)
+- Se crea `scripts/integrar_medios_parte_iii_m4.py` para migrar image41/image42 de Parte III a M4 con validación SHA-256.
+- El script incorpora calibre 16 café para relé/corte, calibre 22 para extensión del arnés y la advertencia de no sustituir 16 por 22 en el circuito de corte; también añade la figura de empalmes escalonados.
+- El workflow incluye el script en paths, py_compile y un paso posterior a la integración WDP de M7.
+- Commit de creación del integrador: `17f671932a559264a09d4ad8e2b6d6cdf7fcd0e7`.
+- Pendiente: ejecutar el workflow y validar el commit con M4, los dos PNG y los registros.

@@ -454,3 +454,10 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validar la explicación sobre diodo LED en probadores digitales antes de incorporarla.
 - [ ] Continuar el triage de los demás candidatos de Parte I y de las restantes fuentes.
 - **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-I-001.md`.
+
+
+## MAN-PARTE-III-CABLES-001 — instrumentar migración a M4
+- [x] Crear integrador reproducible para image41/image42 con hashes SHA-256.
+- [x] Incorporar el script al trigger del workflow y a py_compile.
+- [x] Añadir paso de integración posterior a los recursos WDP de M7.
+- [ ] Ejecutar workflow y verificar M4, dos PNG y auditoría en el HEAD remoto.
