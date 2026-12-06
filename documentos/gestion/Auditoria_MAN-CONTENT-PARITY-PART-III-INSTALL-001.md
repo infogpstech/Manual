@@ -20,3 +20,12 @@
 - Cambio productivo requerido: una frase de M5 para evitar uso indiscriminado de lubricante en plásticos.
 - Sin cambios en diagramas, imágenes, pinouts, colores ni calibre específico.
 - Beta de desmontaje/reensamble y revisión de vehículo real pendiente.
+
+
+## Implementación y revisión — 2026-12-05
+- M5 commit `d7f076c334f9f18e201599455d3dc1ca027272b5`: se retiró la sugerencia genérica de aplicar aerosol o girar clips rígidos. Ahora se indica no forzar y consultar el método OEM; usar productos solo con compatibilidad confirmada para plástico, acabado y componentes cercanos.
+- Diff: una sola línea textual; el resto de las instrucciones de desmontaje y los recursos visuales no cambian.
+- Code Review: PASS; cambio dentro del alcance y sin alterar procedimientos de arnés.
+- HTMLParser sobre el fragmento modificado: PASS.
+- M4 permanece sin cambios; sus secciones 4.1–4.2 cubren ensamble, selección por corriente/especificación, distribución y protección del cableado, empalmes y comprobaciones. Los ejemplos de color/calibre/puntos fuente no se generalizan.
+- Beta de desmontaje/reensamble y validación de compatibilidad de productos en vehículo: pendiente.
