@@ -202,3 +202,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - M4 ahora nombra fajillas/sujetadores adecuados para la fijación y completa la condición de que GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles.
 - Backup blob M4: `1b2f52a41fa7363d0f4e1e8e6f424346154a7e60`; auditoría/plan en `Auditoria_MAN-PARTE-III-HARNESS-ROUTING-002.md` y `Plan_implementacion_MAN-PARTE-III-HARNESS-ROUTING-002.md`.
 - Diff y Code Review focalizado PASS. Beta visual pendiente.
+
+
+## Migración Parte III — planificación de funciones del arnés (2026-12-06)
+- Fuente: Parte III, bloque 106. M4 ahora explicita la definición previa del modelo GPS, bloqueo, apertura de seguros y accesorios micrófono/altavoz/antenas/botón de pánico.
+- Backup M4: blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`; auditoría y plan específicos creados.
+- Diff y Code Review focalizado PASS; Beta visual pendiente.

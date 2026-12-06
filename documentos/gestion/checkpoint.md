@@ -1383,3 +1383,11 @@
 - Brecha: el párrafo solo enumera relés, botón de pánico y micrófonos; falta hacer explícitos el modelo GPS, las funciones de bloqueo/apertura y los accesorios altavoz y antenas.
 - Backup M4: blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`.
 - Próximo: sustituir solo el párrafo introductorio, cotejar diff y revisar.
+
+
+## MAN-CP-MAN-PARTE-III-HARNESS-CONFIG-003 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `1543bc44aae312f81ac976e9324514e6d0248571`.
+- M4 introduce la definición previa del modelo GPS, funciones de bloqueo/apertura y accesorios (micrófono, altavoz, antenas, botón de pánico) antes del ensamble físico.
+- Backup M4: blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`.
+- Diff de un párrafo; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
+- Siguiente: continuar triage de los candidatos de Parte III, especialmente los pasos de preparación/desmontaje que aún no tienen cobertura demostrada; después seguir con Parte IV.

@@ -547,3 +547,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PARTE-III-HARNESS-CONFIG-003.md`.
 - **Backup:** blob M4 `037b06fb830b5264a76cb4562a22b60938ec8ef0`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-III-HARNESS-CONFIG-003 — planificación de funciones del arnés
+- [x] Añadir selección previa del modelo GPS.
+- [x] Enumerar bloqueo, apertura de seguros y accesorios (micrófono, altavoz, antenas, botón de pánico).
+- [x] Mantener intactos los pasos posteriores del ensamble.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Beta visual pendiente.
+- **Estado:** migración textual completada.

@@ -1512,3 +1512,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar distribución y sujeción del arnés en M4
 - M4 especifica el uso de fajillas o sujetadores adecuados y completa la condición de que la unidad GPS, alimentación, conexiones, relé y botón de pánico no queden visibles ni fácilmente accesibles.
 - Cambio textual acotado a una viñeta y un párrafo; sin modificaciones de imágenes, estilos ni scripts.
+
+
+## 2026-12-06 — completar planificación de funciones del arnés en M4
+- M4 explicita la selección previa del modelo GPS, las funciones de bloqueo/apertura y los accesorios requeridos antes de integrar físicamente el arnés.
+- Cambio limitado a un párrafo; sin cambios de imágenes, estilos o scripts.

@@ -17,3 +17,13 @@ Reescribir únicamente el párrafo de introducción del ensamble para indicar qu
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M4 reemplaza el párrafo introductorio para indicar que, antes del ensamble físico, se define el modelo GPS y las funciones (bloqueo y apertura de seguros), además de accesorios (micrófono, altavoz, antenas y botón de pánico).
+- Diff: un solo párrafo; lista de planificación/agrupación/preparación/protección sin cambios.
+- Backup blob `037b06fb830b5264a76cb4562a22b60938ec8ef0`: PASS; al revertir el nuevo párrafo se recupera el archivo previo.
+- Code Review focalizado: PASS; no se añadieron pinouts, conexiones ni compatibilidades.
+- Inspección estática del contenido: PASS. Beta visual pendiente.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA.
