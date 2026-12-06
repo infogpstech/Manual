@@ -758,3 +758,11 @@
 ## MAN-CP-PDF-M4-M7-QR-CORRECTION-001 — incidencia de ejecución
 - Run 47681791751: el integrador recuperó el recorte QR, pero terminó con NameError en el log (pix.width/pix.height). El script se corrigió para usar qr.width/qr.height.
 - El paso de medios históricos se omitió al detenerse el job; el próximo run debe completar la integración y publicar historical-pdf-media (37 recursos).
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
