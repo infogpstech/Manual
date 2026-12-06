@@ -2077,3 +2077,10 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Artifact de medios `15933803623` permitió recuperar image25 del DOCX Parte II: 148,181 B, 889×523, SHA-256 `e465472c14e16dfd91019d3e76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
 - WebP candidato local desde fuente primaria: 33,328 B, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; siete testigos y precaución preservados, decodificación/RIFF PASS.
 - image27=image29 e image28=image30 son duplicados binarios exactos. Publicación y Beta responsive pendientes.
+
+
+## Parte II V.5 — cotejo visual primario de medios (2026-12-05)
+- Fuente primaria: `Manual Borrador_parte II.docx`, image18.wmf–image24.jpeg/png; tamaños y SHA-256 coinciden con el inventario de auditoría.
+- Destino: M3 §3.1.6. Correspondencias: llave/tablero, freno de estacionamiento, pedal de freno, cambio manual, selector automático, posiciones LOCK/ACC/IGN/START y botón Start/Stop con los siete recursos ya publicados.
+- Estado: paridad visual primaria confirmada; sin omisiones relevantes ni necesidad de duplicar/reemplazar medios. Smart Key permanece sujeto a instrucciones OEM, sin secuencia universal.
+- Pendiente: Beta responsive móvil/escritorio y práctica supervisada; no se declaran ejecutadas.
