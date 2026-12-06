@@ -1499,3 +1499,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Avance parcial 2026-12-06: commit M7 916892c62770479f918baf87bd16e2e9b753b0fc integró m3_boton_start_stop.webp, moto_kill_switch_referencia.webp y moto_rele_pulso_negativo.webp con pies y texto alternativo. Auditoría actualizada 976caab68f5137ad0027528e2823d2a66bd9ca2f; plan actualizado 5ad07cb5e1f98fb65d208427e61d04065abeb828. El resto de las figuras fuente permanece pendiente.
 
 - Hallazgo adicional 2026-12-06: la fuente L200 presenta discrepancia entre párrafo 268 (puente 30–86) y párrafo 288 (85 y 30 sin puente). M7 la señala sin corregirla por inferencia; cotejo con figura/diagrama exacto pendiente. Commit: deb9586f01fcd6d92e47421d19a8920fe77f5b5b.
+
+
+## Norma de conservación y corrección de fusilera Ford Territory (2026-12-06)
+
+- Norma añadida a NORMAS_DESARROLLO.md en commit 175728d231be61fa900d491cf4e79ac91baf8a20: conservar todo contenido e imagen de los documentos originales, salvo duplicado u obsoleto demostrado; las dudas no autorizan eliminación.
+- Se establece que la trazabilidad de documentos Word/PDF pertenece únicamente a la gestión interna. El manual publicado no debe mencionar esos archivos ni identificadores internos.
+- M7 depurado para retirar notas editoriales y referencias internas, commit e9edc15d97308e242cffb33de306f075a2f076f7.
+- Hallazgo de imagen: image17.png corresponde a una fotografía real de la fusilera del Ford Territory 2025. La fotografía no está integrada actualmente en assets/images; el HTML no debe referenciarla hasta que el archivo binario original se incorpore. Pendiente: transferir la imagen original sin recrearla, integrarla junto a RY02/F29 y revisar su presentación para corregir la visualización oscura/negra reportada.
+- La migración de figuras de bomba, ignición, BCM, START y motocicletas continúa ABIERTA.
