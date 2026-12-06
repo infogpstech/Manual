@@ -177,3 +177,5 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 - **Ampliación MAN-PARTE-VII-FUSE-TEST-001:** se añade apagado del vehículo antes de retirar/sustituir, revisión de conexiones antes de reiniciar y suspensión de pruebas si el fusible vuelve a fundirse. No se recomienda desconexión general de batería.
+
+- **Commits de implementación MAN-PARTE-VII-FUSE-TEST-001:** `f1374f98d475370a39e2f7f198b66e2e134fc611` y `bfa45b632714221fcd2bbb4db4f44107542c41bf`.

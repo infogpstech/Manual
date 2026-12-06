@@ -1627,3 +1627,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — precisión de seguridad MAN-PARTE-VII-FUSE-TEST-001
 - M7 ahora indica apagar el vehículo antes de retirar/sustituir el fusible, revisar conexiones antes de reiniciar y suspender pruebas si el fusible vuelve a fundirse.
 - Se conserva la instrucción de no desconectar la batería como paso general.
+
+## 2026-12-06 — cierre técnico MAN-PARTE-VII-FUSE-TEST-001
+- Commits `f1374f98d475370a39e2f7f198b66e2e134fc611` y `bfa45b632714221fcd2bbb4db4f44107542c41bf` incorporan comprobación de fusibles y verificaciones antes de reiniciar el vehículo.

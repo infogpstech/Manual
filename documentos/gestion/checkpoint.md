@@ -1681,7 +1681,7 @@
 ## MAN-CP-MAN-PARTE-VII-FUSE-FORMATS-001 — migración completada (2026-12-06)
 - M7 enumera los siete formatos físicos de fusibles y exige confirmar formato, amperaje y especificación OEM.
 - No se incorporó la tabla de colores/amperajes y cargas protegidas de la imagen 22.
-- Commit de implementación: pendiente de publicación en este registro.
+- Commits de implementación: `f1374f98d475370a39e2f7f198b66e2e134fc611` y `bfa45b632714221fcd2bbb4db4f44107542c41bf`.
 - Backup exacto M7: blob `a10c1cdd7c96551f43e013beae98ad637981a3c9`; diff aditivo, sin eliminaciones.
 - Code Review focalizado PASS; Beta de lectura móvil/escritorio pendiente.
 - Siguiente: continuar el cotejo visual del lote A de medios Word (Partes VII y VI), sin declarar los candidatos perceptuales como omisiones automáticas.
@@ -1712,3 +1712,6 @@
 - Antes de volver a encender, revisar cableado y conexiones intervenidas; si el fusible nuevo vuelve a fundirse, suspender pruebas y localizar la causa.
 - No se recomienda desconectar la batería como paso general.
 - Backup de esta revisión M7: blob `71f4faf579ea1e4a789f5513795b0a1193e03f6c`; la corrección se limita al paso de inspección y al paso de verificación antes de reiniciar.
+
+## Trazabilidad MAN-PARTE-VII-FUSE-FORMATS-001
+- Commit de implementación confirmado: `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220` (HTML5 conformance PASS; QA visual responsive run `47708996131` en ejecución al último chequeo).

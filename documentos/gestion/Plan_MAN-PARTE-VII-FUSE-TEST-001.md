@@ -46,3 +46,5 @@ Migrar la inspección visual y comprobación de un fusible sospechoso, conservan
 - Revisar el cableado y las conexiones intervenidas antes de volver a encender.
 - Si el fusible nuevo vuelve a fundirse, suspender las pruebas y localizar la causa.
 - No recomendar desconexión general de la batería.
+
+- Commits de implementación: `f1374f98d475370a39e2f7f198b66e2e134fc611` y `bfa45b632714221fcd2bbb4db4f44107542c41bf`.

@@ -67,3 +67,5 @@ No se fijará una posición de llave, tierra de referencia o patrón de luces co
 ## Ampliación de verificación — 2026-12-06
 
 Se incorpora también el requisito de los párrafos 821, 825 y 826: apagar el vehículo antes de retirar o sustituir el fusible, revisar las conexiones de instalación antes de volver a encender y suspender las pruebas si el fusible nuevo vuelve a fundirse. No se recomienda desconectar la batería como paso general.
+
+- Commits de implementación: `f1374f98d475370a39e2f7f198b66e2e134fc611` (procedimiento inicial) y `bfa45b632714221fcd2bbb4db4f44107542c41bf` (precisión de seguridad y reinicio).
