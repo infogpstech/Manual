@@ -972,3 +972,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadieron figuras contextuales para Push Start, bomba, ignición, Ford Territory híbrido, BCM, bloqueo de arranque y motocicletas.
 - Se preservan repeticiones de image4/image13/image24, la imagen compuesta original image13 y los cuatro QR con sus enlaces decodificados.
 - Publicación binaria y validación de rutas pendientes del workflow.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_28.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
