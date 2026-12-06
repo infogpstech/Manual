@@ -992,3 +992,11 @@
 - La corrección de no usar rebase funcionó como barrera de seguridad: no sobrescribió ni mezcló los cambios remotos. No hubo publicación de commit M12 desde ese job.
 - Se prepara un nuevo run desde el HEAD actual. La entrada de changelog que el integrador añade si falta queda incorporada previamente para evitar un commit documental redundante.
 - Próximo: confirmar que M12 no genera diff y que el workflow alcanza los pasos de publicación del artefacto OOXML ampliado.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
