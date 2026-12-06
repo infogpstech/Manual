@@ -596,3 +596,11 @@
 - Se preservan las apariciones repetidas de image4, image13 e image24, la composición original de image13 y los cuatro QR con enlaces decodificados.
 - Se añade texto del ejemplo Ford Territory híbrido sobre acceso a la fusilera y conductor negativo de la bobina IG1, condicionado a la variante exacta.
 - Próximo: esperar el workflow, confirmar 26 binarios en Git y verificar referencias. No comenzar la auditoría visual global hasta completar la migración de todas las fuentes.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
