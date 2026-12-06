@@ -1033,3 +1033,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se clasifican como no técnicos el logotipo y la imagen negra sin información; el formulario manuscrito se considera representado por el formulario de trabajo sin datos manuscritos.
 - Los 38 medios únicos Dashcam siguen pendientes de comparación contra DOCX/M12.
 - Se corrigió el integrador M12 para conservar los encabezados fuente en cada generación; publicación pendiente.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |

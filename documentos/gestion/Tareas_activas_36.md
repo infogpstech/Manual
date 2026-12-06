@@ -283,3 +283,10 @@ Base protegida: `main` (NO MODIFICAR).
 ### MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios PDF independientes
 - Estado: imagen interna del ST-907 incorporada desde un recurso incrustado independiente del PDF; QA visual pendiente.
 - M11 conserva el diagrama de arnés y el formulario de orden de trabajo; la imagen de unidad interna se verifica por SHA-256.
+
+
+### MAN-MODULE-JC371-001 — M12 integrado
+- Estado: implementación generada desde DOCX; QA pendiente.
+- Texto, tablas e imágenes se trasladan en contexto; 29 referencias visuales, 28 medios WebP únicos.
+- Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
+- Ubicación de montaje pendiente de validación; OBD2 opcional; SOS/relé remoto excluidos.
