@@ -1,0 +1,29 @@
+# Plan — MAN-HISTORICAL-PDF-MIGRATION-001
+
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; base `main` protegida.
+- Fuentes: `documentos/fuentes/historico/Manual Borrador I.pdf` (26 páginas) y `Manual Borrador II.pdf` (28 páginas).
+- Fuentes vigentes de contraste: `Manual Borrador_parte I–VII.docx` y módulos M1–M12.
+
+## Objetivo
+Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vigente y no está representado en las fuentes Word actuales ni en el manual web. No duplicar versiones anteriores ni reintroducir instrucciones reemplazadas.
+
+## Revisión textual inicial
+- Se recuperaron 54 páginas con capa de texto; el informe OCR no reporta páginas sin texto ni necesidad de OCR en estos dos archivos.
+- La comparación página→DOCX vigente vincula el PDF histórico I con Partes I–III y el histórico II con Partes II–VII.
+- Los casos de menor similitud se contrastaron manualmente: inspección exterior (histórico I p.25) ya está en M3; prevención de cortocircuito y técnica de herramientas (histórico II pp.3–4) están en M5; empalme Wester Short (histórico II p.15) está en M4.
+- La versión histórica incluye medidas y procedimientos anteriores que no deben reintroducirse si la fuente Word vigente los actualizó (por ejemplo, longitud fija de pelado en el Wester Short).
+
+## Medios gráficos
+- Inventario: histórico I, 11 medios PDF únicos; histórico II, 26 medios PDF únicos. Otros recursos se registran como duplicados reutilizados o páginas sin figuras independientes.
+- No se declara la migración visual completa hasta inspeccionar los 37 medios únicos y cotejarlos con los assets Word/HTML actuales.
+
+## Criterios de decisión
+1. Migrar solo contenido vigente y exclusivo, con trazabilidad de página y contexto.
+2. Registrar como supersedido lo que ya está representado o fue reemplazado por la fuente Word vigente.
+3. No reutilizar diagramas eléctricos históricos si la variante/modelo no es identificable o el recurso puede inducir a una conexión universal.
+4. No publicar fotografías con datos personales/IMEI/SIM ni recursos sin derechos/procedencia suficiente.
+
+## Estado
+- Cotejo textual preliminar: completado a nivel de página/sección; sin nuevas instrucciones exclusivas confirmadas.
+- Cotejo visual: pendiente de artefacto selectivo de 37 medios únicos.
+- No se inicia aún auditoría visual/editorial global.

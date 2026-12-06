@@ -1,0 +1,39 @@
+# Auditoría — MAN-HISTORICAL-PDF-MIGRATION-001
+
+## Fuentes y cobertura
+- `historico/Manual Borrador I.pdf`: 26 páginas con capa de texto.
+- `historico/Manual Borrador II.pdf`: 28 páginas con capa de texto.
+- Total: 54 páginas; no se requieren páginas OCR adicionales según `pdf_ocr_report.tsv`.
+
+## Mapeo temático
+| Fuente | Bloques/temas | Destino vigente |
+|---|---|---|
+| Histórico I pp.1–3 | Portada, tabla de contenido e introducción | Portada/índice y M1 |
+| Histórico I pp.4–7 | Presaberes y términos | M1 y M10 |
+| Histórico I pp.8–12 | Modelos, funciones y pines GV300/GV58/GV75 | M2 |
+| Histórico I pp.13–15 | Herramientas y materiales | M5/M4 |
+| Histórico I pp.16–17 | Orden de trabajo | M3 |
+| Histórico I pp.18–26 | Recepción, inspección y comunicación de resultados | M3 |
+| Histórico II pp.1–5 | Seguridad, prevención de cortocircuito y técnicas de herramientas | M5 |
+| Histórico II pp.6–14 | Arnés, relés y motocicletas | M4/M7 |
+| Histórico II pp.15–20 | Wester Short, empalmes y terminales | M4 |
+| Histórico II pp.21–22 | Botón de pánico y ubicación | M6 |
+| Histórico II pp.23–28 | Funciones y reconocimiento de circuitos | M2/M4/M7 |
+
+## Comprobaciones de menor similitud
+- Histórico I p.25: título de inspección física exterior y revisión de carrocería; M3 conserva el apartado y las figuras de inspección exterior.
+- Histórico II p.3: prevención de cortocircuito; M5 conserva la sección y precauciones.
+- Histórico II p.4: técnica de herramientas y protección de superficies; M5 conserva ambos contenidos.
+- Histórico II p.15: procedimiento Wester Short; M4 conserva la técnica, mientras que la longitud fija 4–5 cm de la versión antigua no se reintroduce porque la fuente vigente fue reconciliada con longitud necesaria.
+
+## Decisión textual
+Los PDF históricos son versiones anteriores de contenido posteriormente revisado en los siete DOCX vigentes. No se confirma contenido textual exclusivo que deba añadirse al manual en esta pasada. Se conservan como fuentes de contraste histórico; no se copian de nuevo los bloques duplicados ni instrucciones superadas.
+
+## Medios pendientes
+- Histórico I: 11 medios únicos.
+- Histórico II: 26 medios únicos.
+- Total: 37 medios únicos pendientes de inspección individual y comparación con DOCX/HTML.
+
+## Resultado
+- Texto: revisión comparativa preliminar completada; sin cambios productivos.
+- Imágenes: pendiente; no declarar migración histórica completa hasta revisar los 37 recursos.

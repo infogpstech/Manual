@@ -220,3 +220,9 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - Se abre cotejo de 14 medios PDF únicos en M4/M7. La revisión debe determinar correspondencia exacta con medios Word/HTML y registrar recursos decorativos o no autorizados sin insertarlos.
 - Se priorizan el contexto de tendido del arnés, la referencia Ford Territory 2025, el rótulo Yamaha WR155/QR y las figuras de señal Shock/CDI.
 - Los ejemplos de corte/relé se mantienen limitados a la fuente/modelo y no se transforman en procedimientos universales.
+
+
+## Lote de medios PDF M4/M7 — revisión preliminar
+- 14 medios únicos de pp.41–42 y 67–73 extraídos. Posibles faltantes: diagrama de ubicaciones p.41 y fotografía de ruta de cableado p.42.
+- Los demás recursos relevantes se corresponden visualmente con figuras actuales de M7; se añade el rótulo Yamaha WR155 como contexto, no como procedimiento universal.
+- Cuatro recursos negros pendientes de cotejo contra el render original de la página.

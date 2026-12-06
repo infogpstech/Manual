@@ -299,6 +299,29 @@ jobs:
               writer.writerows(selected)
           print(f"Main PDF M4/M7 review media: {len(selected)} files")
           PY
+      - name: Render selected PDF pages to verify extracted black images
+        run: |
+          python - <<'PY'
+          import fitz
+          from pathlib import Path
+          source = Path("documentos/fuentes/Manual Borrador.pdf")
+          output = Path("extraccion/seleccionada/main-pdf-m4-m7-page-renders")
+          output.mkdir(parents=True, exist_ok=True)
+          pages = {41, 42, 67, 68, 72, 73}
+          pdf = fitz.open(source)
+          for page_number in sorted(pages):
+              page = pdf[page_number - 1]
+              pix = page.get_pixmap(matrix=fitz.Matrix(1.25, 1.25), alpha=False)
+              pix.save(output / f"pagina-{page_number:03d}.png")
+              print(f"Rendered PDF page {page_number}: {pix.width}x{pix.height}")
+          PY
+      - name: Publish selected PDF page renders
+        uses: actions/upload-artifact@v4
+        with:
+          name: main-pdf-m4-m7-page-renders
+          path: extraccion/seleccionada/main-pdf-m4-m7-page-renders/
+          if-no-files-found: error
+          retention-days: 5
       - name: Publish selective unique PDF media for M4 and M7 review
         uses: actions/upload-artifact@v4
         with:

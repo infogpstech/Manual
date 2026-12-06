@@ -1,15 +1,28 @@
 # Auditoría — MAN-PDF-MEDIA-M4-M7-001
 
 ## Alcance
-Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 67–73, contra las siete fuentes Word y los módulos M4/M7.
+Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 67–73, contra las fuentes Word y módulos M4/M7.
 
-## Hallazgos iniciales
-- Páginas 41–42: tres medios únicos en p.41 y uno en p.42, asociados a switch/cluster/fusilera y tendido del arnés. Destino candidato M4; falta confirmar si duplican visualmente imágenes ya publicadas.
-- Páginas 67–68: cinco medios únicos, junto a un ejemplo que el PDF identifica como información obtenida del manual de usuario Ford Territory 2025. Destino candidato M7; requiere conservar el contexto de ese modelo y no extrapolar ubicaciones o diagramas.
-- Página 72: dos medios únicos, asociados al rótulo «Corte a ignición, salida del botón de apagado Yamaha WR155» y a un QR de video. Destino candidato M7 §7.5; revisar si el QR es legible/activo y si el video está autorizado.
-- Página 73: tres medios únicos vinculados a señal de ahogador (Shock)/CDI y al procedimiento descrito. Revisión técnica y de procedencia antes de publicación.
+## Inventario y correspondencia visual
+| Página/medio | Resultado del cotejo | Destino/decisión |
+|---|---|---|
+| p.41 img001, 314 B | Imagen completamente negra | Pendiente confirmar mediante render de página |
+| p.41 img002 | Icono triangular de advertencia | Ya representado por el icono de advertencia de M7; no duplicar |
+| p.41 img003 | Diagrama de ubicaciones: switch/Push Start, clúster, fusilera y posapié | Posible omisión en M7; integrar tras validar render y respaldo |
+| p.42 img001 | Fotografía del recorrido de cableado en puerta/estribo | Posible omisión en M4; integrar tras validar render y respaldo |
+| p.67 img001 | Tabla F29/diagrama de fusilera Ford Territory | Visualmente representado en `ford-territory-2025-fusible-encendido-f29.webp` |
+| p.67 img002 | Tabla RY02 | Visualmente representado en `ford-territory-2025-rele-encendido-ry02.webp` |
+| p.68 img001 | Fotografía de fusilera Ford Territory | Visualmente representada en `ford-territory-2025-fusilera-fisica.webp` |
+| p.68 img002, 1109 B | Imagen completamente negra | Pendiente confirmar mediante render |
+| p.68 img003 | Diagrama de conexión de relé | Visualmente representado en `m7_rele_ignicion_bobina_diagrama.png` |
+| p.72 img002, 1585 B | Imagen completamente negra; asociada al texto «Escanea este código QR» | Pendiente confirmar si el PDF renderizado contiene un QR legible |
+| p.72 img003 | Fotografía de arnés de motocicleta Yamaha | Visualmente representada por `m7_moto_kill_switch_arnes.png`; el rótulo PDF añade Yamaha WR155 |
+| p.73 img001, 1173 B | Imagen completamente negra | Pendiente confirmar mediante render |
+| p.73 img002 | Fotografía de señal en CDI | Visualmente representada por `m7_moto_cdi_senal_apagado.jpg` |
+| p.73 img003 | Diagrama de relé para señal Shock | Visualmente representado por `m7_rele_interfaz_senal_positiva.png` |
 
-## Estado
-- Pendiente de artefacto selectivo `main-pdf-m4-m7-media` y revisión de los 14 recursos.
-- Ningún medio se considera migrado todavía.
-- No se publica un pinout o método de corte como universal; cualquier referencia debe quedar limitada a su ejemplo original y conservar advertencias.
+## Estado de verificación
+- Run `47678069602`: extracción SUCCESS; artefacto `main-pdf-m4-m7-media` publicado con 14 medios.
+- Los cuatro recursos completamente negros no se consideran descartados hasta contrastar los renders de página completa.
+- Los recursos duplicados se documentan para evitar duplicación visual; los dos posibles medios nuevos se mantienen pendientes de integración.
+- No se publica ningún pinout como universal; se conserva el contexto específico de la fuente y el modelo.

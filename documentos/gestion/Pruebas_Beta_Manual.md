@@ -830,3 +830,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar contexto Ford Territory 2025 y Yamaha WR155 sin extrapolar configuraciones.
 - [ ] Confirmar QR/video y procedencia antes de enlazar o publicar.
 - [ ] Revisar estructura y referencias de imagen tras integración.
+
+
+### MAN-PDF-MEDIA-M4-M7-001
+- [x] Extraer y revisar 14 medios PDF únicos de páginas 41–42 y 67–73.
+- [x] Identificar duplicados visuales Ford Territory y motocicleta contra assets actuales.
+- [ ] Revisar renders de páginas completas para resolver cuatro imágenes extraídas en negro.
+- [ ] Integrar el diagrama de localización p.41 y la fotografía de ruta p.42 si el cotejo final confirma que no están representados.
+- [ ] Añadir contexto Yamaha WR155 al recurso ya integrado si corresponde al mismo ejemplo.
+- [ ] Ejecutar revisión estática de referencias y registrar cierre.

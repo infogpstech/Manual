@@ -133,3 +133,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Contextos: localizaciones de instalación/tendido del arnés; ejemplo de caja de fusibles Ford Territory 2025; ejemplo Yamaha WR155 con QR; señal de ahogador/CDI.
 - Se añadió artefacto selectivo al workflow para inspeccionar estos recursos sin descargar el ZIP completo.
 - Estado: pendiente de inspección; no se declara que falten del manual hasta cotejar cada imagen con los assets existentes.
+
+
+## PDF consolidado — lote de medios M4/M7, revisión preliminar
+- 14 medios únicos revisados en páginas 41–42 y 67–73. Dos recursos aparentemente nuevos: diagrama de ubicaciones de instalación p.41 y fotografía de ruta de cableado p.42.
+- Los recursos Ford Territory de pp.67–68 coinciden visualmente con las tres figuras actuales de M7. Los medios de motocicleta pp.72–73 coinciden con figuras existentes; se debe incorporar el contexto textual Yamaha WR155.
+- Cuatro medios aparecen negros en extracción. El nuevo workflow genera renders de páginas completas para comprobar si la fuente PDF los presenta así antes de clasificarlos como vacíos.

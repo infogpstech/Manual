@@ -306,3 +306,11 @@ Base protegida: `main` (NO MODIFICAR).
 - Destinos candidatos: M4 (rutas/tendido del arnés) y M7 (ejemplos de fusilera/ignición, Yamaha WR155 y señal Shock/CDI).
 - Workflow publica `main-pdf-m4-m7-media`; no descargar el artefacto global.
 - No publicar diagramas ni métodos de corte como universales. Ver plan/auditoría específicos.
+
+
+## MAN-PDF-MEDIA-M4-M7-001 — cotejo preliminar de 14 medios (2026-12-06)
+- Run `47678069602` SUCCESS; artefacto selectivo `main-pdf-m4-m7-media` publicado.
+- p.41 img003 (diagrama de ubicaciones) y p.42 img001 (ruta de cableado) son posibles omisiones de M7/M4.
+- Los recursos Ford Territory de pp.67–68 y los recursos de motocicleta de pp.72–73 se corresponden visualmente con assets existentes; se documentan como duplicados, añadiendo el contexto Yamaha WR155 a la figura ya representada.
+- Cuatro recursos (p.41 img001, p.68 img002, p.72 img002, p.73 img001) aparecen completamente negros al extraerlos. Se añadió al workflow render de página completa de las seis páginas para confirmar si el PDF original también los muestra así.
+- No cerrar hasta revisar los renders y, si procede, integrar los dos medios nuevos.

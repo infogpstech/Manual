@@ -701,3 +701,10 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-001 — checkpoint (2026-12-06)
+- Run `47678069602` SUCCESS; 14 medios PDF únicos seleccionados de páginas 41–42 y 67–73.
+- Cotejo preliminar: posibles omisiones M7 p.41 img003 (diagrama de ubicaciones) y M4 p.42 img001 (ruta de cableado). Ford Territory pp.67–68 y las fotos/diagramas de motocicleta pp.72–73 ya están representados visualmente; el rótulo Yamaha WR155 debe incorporarse como contexto al recurso existente.
+- Cuatro imágenes negras requieren verificación contra render de página completa. Se añadió un artefacto de renders selectivos al workflow.
+- Próximo: revisar los renders y completar la integración de las dos imágenes no representadas; luego avanzar a los medios históricos (37 únicos).
