@@ -17,3 +17,14 @@ Cotejo de párrafos 113–120; backup exacto; diff limitado al primer párrafo; 
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.6 ahora expresa que el sensor mide/registra temperatura en tiempo real y que la información permite supervisar la carga y detectar variaciones que puedan afectar su conservación.
+- Se conserva la condición de que la integración puede requerir interfaz o módulo adicional.
+- No se añaden rangos, precisión, intervalos, umbrales ni especificaciones no documentadas.
+- Diff: un único párrafo ampliado; sin cambios de imágenes, IDs, enlaces, estilos, JavaScript ni otros apartados.
+- Code Review focalizado: PASS; al retirar el texto añadido se recupera exactamente el párrafo previo.
+- Inspección estática del bloque: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.

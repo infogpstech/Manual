@@ -1477,3 +1477,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar ejemplo funcional del buzzer en M2
 - M2 §2.3.5 incorpora alerta audible por superar una velocidad máxima previamente configurada, condicionada a disponibilidad y habilitación del equipo/servicio.
 - Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.
+
+
+## 2026-12-06 — completar finalidad del sensor de temperatura en M2
+- M2 §2.3.6 especifica registro en tiempo real y supervisión de variaciones de temperatura que puedan afectar la conservación de la carga.
+- Cambio textual acotado; sin modificaciones de imágenes, CSS o JavaScript.

@@ -1211,3 +1211,13 @@
 - La sección ya cubre vehículos refrigerados, interfaz/módulo adicional, compatibilidad y asociación/configuración en plataforma.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-TEMP-001/modulo2.html`, blob `e3461bdb1b7dba901a0390f8485fa7c69f77d940`; auditoría y plan creados.
 - Siguiente: ampliar solo el primer párrafo, sin inventar rangos ni especificaciones.
+
+
+## MAN-CP-M2-TEMP-001 — implementación de información del sensor de temperatura (2026-12-06)
+- Commit de auditoría/respaldo: `2ccdddb0b0e5f14673d290b2bb5eab11ac590ac5`.
+- M2 §2.3.6 incorpora registro de temperatura en tiempo real y supervisión de variaciones que puedan afectar la conservación de la carga.
+- Se conserva la posible necesidad de interfaz/módulo adicional; no se inventan rangos ni parámetros.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-TEMP-001/modulo2.html`, blob `e3461bdb1b7dba901a0390f8485fa7c69f77d940`.
+- Diff: un párrafo ampliado; Code Review focalizado PASS; sin cambios ajenos.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar cotejo de brechas confirmadas en fuentes generales.

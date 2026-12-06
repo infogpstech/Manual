@@ -1935,3 +1935,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Brecha confirmada: la medición/registro en tiempo real y la detección de variaciones que puedan afectar la conservación de la carga no están expresadas en el módulo.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-TEMP-001/modulo2.html`; auditoría y plan específicos creados.
 - Próximo: ampliar un único párrafo sin inventar rangos, umbrales ni intervalos.
+
+
+### Cierre MAN-M2-TEMP-001 — finalidad y registro del sensor de temperatura (2026-12-06)
+- [x] Expresar medición y registro en tiempo real.
+- [x] Añadir la utilidad de supervisar condiciones de la carga y detectar variaciones que afecten su conservación.
+- [x] Mantener la posible necesidad de interfaz/módulo adicional, sin inventar especificaciones.
+- [x] Diff acotado y Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.
