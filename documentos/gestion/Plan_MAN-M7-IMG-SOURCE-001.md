@@ -26,3 +26,12 @@ Completar en M7 la presentación visual de los procedimientos de Parte V, manten
 ## Estado
 
 EN CURSO. La restitución de las figuras 3–5 de relé de Parte III ya se completó en commit df51741ed3e58fa823e98a2fdeb65ea97b28ed9c. Las figuras restantes de Parte V están inventariadas; migración e integración pendientes.
+
+
+## Avance parcial de implementación (2026-12-06)
+
+- Commit productivo M7: 916892c62770479f918baf87bd16e2e9b753b0fc.
+- Integradas tres imágenes existentes y verificadas visualmente: botón Start/Stop, mando Kill Switch y diagrama de relé para pulso negativo en motocicleta.
+- Cada imagen incluye texto alternativo y pie de contexto; no se ha afirmado que los ejemplos sean universales.
+- Verificación estática: 17 referencias únicas, 0 assets faltantes, div 35/35, p 65/65, figure 6/6.
+- La tarea permanece ABIERTA por las figuras fuente no integradas de bomba, ignición, BCM, bloqueo de arranque y CDI/ahogador.
