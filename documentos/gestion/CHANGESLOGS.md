@@ -1542,3 +1542,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — checklist de reinstalación de paneles en M6
 - Se añadió una lista para reinstalar paneles y fijaciones, proteger el arnés, reconectar periféricos y revisar daños visibles.
 - La limpieza remite a 6.4; no se renumeraron acordeones.
+
+
+## 2026-12-06 — diagnóstico de zumbido/vibración del relé en M7
+- Se añadió en §7.1 la explicación del ciclo repetitivo cuando la bobina depende del circuito que el relé conmuta, junto con pasos de revisión y criterios de verificación.
+- La corrección de conexiones quedó condicionada al diagrama del vehículo y a la configuración real; no se estableció inversión universal de terminales.
+- Archivo: `modulos/modulo7.html`; comparación contra respaldo PASS; sin cambios en diagramas, imágenes, estilos o scripts.
