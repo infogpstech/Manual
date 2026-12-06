@@ -2044,3 +2044,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Registrar equivalencias y decisiones en auditoría central.
 - [x] Code Review focalizado y checkpoints de cada commit.
 - **Estado:** 8/8 candidatos triageados; alcance Parte II cerrado para esta tanda. No equivale a paridad integral de las 14 fuentes.
+
+
+### MAN-PDF-GV58LAU-CONNECTION-SEQUENCE-001 — validación de advertencia eléctrica GV58LAU
+- **Estado:** PENDIENTE DE VALIDACIÓN OEM; no migrar aún.
+- Fuente: Manual Borrador.pdf, p.13, sección GV58LAU. La fuente afirma ausencia de fusible aéreo y orden de terminal negativa primero en versiones sin conector.
+- Riesgos: ambigüedad sobre qué terminal se refiere, protección eléctrica no verificada y discrepancia GV58LAU/GV50Lau en el bloque contiguo.
+- No hay documentación oficial del fabricante en el repositorio. No convertir la frase en instrucción de conexión a batería ni recomendar omitir fusibles.
+- Auditoría: `Auditoria_MAN-PDF-GV58LAU-CONNECTION-SEQUENCE-001.md`.
+- Próximo: obtener documentación OEM de la variante exacta y resolver antes de migrar.

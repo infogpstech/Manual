@@ -1328,3 +1328,11 @@
 - Auditoría nueva: `Auditoria_MAN-PARIDAD-PARTE-II-001.md`.
 - No se ejecutó navegador ni Beta. El cierre se limita a estos ocho candidatos, no a la migración integral de las 14 fuentes.
 - Siguiente: continuar el cotejo dirigido de las partes restantes y los candidatos del PDF consolidado.
+
+
+## MAN-CP-PDF-GV58LAU-CONNECTION-SEQUENCE-001 — advertencia pendiente de validación (2026-12-06)
+- HEAD auditado: `be8e7ba907615eadfb008f8f0bd273d7978f2413`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- El PDF consolidado p.13 contiene una advertencia de que GV58LAU no tiene fusible aéreo y de conectar primero la terminal negativa en versiones sin conector. No aparece en el DOCX Parte I ni en M2.
+- La redacción es ambigua y puede ser riesgosa si se interpreta como secuencia de conexión a bornes de batería; no existe documentación OEM de la variante exacta en el repositorio.
+- Se crea `Auditoria_MAN-PDF-GV58LAU-CONNECTION-SEQUENCE-001.md`. No se modifica contenido productivo ni se convierte la frase en procedimiento.
+- Siguiente: validar con ficha/manual oficial de GV58LAU y revisar la discrepancia de denominación GV50Lau antes de decidir migración.
