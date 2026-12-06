@@ -40,3 +40,15 @@ M8 incluye una fila de triage que indica confirmar con monitoreo el estado del b
 - M7: blob previo `df0916fce3ed9a38f902ef6c59b94377065e93a4` (después de la migración de diagnóstico del relé).
 - M8: revisar blob actual antes de cualquier modificación; no se prevé editarlo.
 - No se modifica ningún módulo durante esta auditoría.
+
+
+## Cierre de implementación — 2026-12-06
+
+- Implementación: commit `6bc518aee963177ae0fe6ef250ccc9572fe66748`; archivo `modulos/modulo7.html`.
+- Se incorporó diagnóstico del no arranque posterior a intervenir ignición/bomba, identificación y comprobación de fusibles, interpretación de mediciones, reemplazo por mismo tipo/amperaje y condición de detenerse si vuelve a abrirse.
+- Se conserva M8 sin cambios: su tabla mantiene el triage y deriva la revisión eléctrica al procedimiento técnico.
+- Se respetó la norma de no recomendar desconexión de batería. Se añadió que no debe medirse continuidad en un circuito energizado, puentear fusibles ni sustituirlos por mayor capacidad.
+- Comparación contra el respaldo blob `df0916fce3ed9a38f902ef6c59b94377065e93a4`: PASS. Al retirar el bloque agregado, el archivo coincide exactamente con el contenido previo.
+- Code Review focalizado: PASS, sin bloqueantes. Se revisó el alcance del diagnóstico, el criterio de medición y la coherencia con M8 y M7.
+- Beta visual/práctica pendiente; no se declara prueba física ni QA de navegador.
+- **Estado:** migración textual implementada; revisión estática completada.
