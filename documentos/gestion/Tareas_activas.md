@@ -301,12 +301,12 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 ### MAN-SRC-007 — módulo 7: revisión técnica prioritaria
 - **Estado:** auditoría estática completada; cambios bloqueados hasta validación técnica.
 - [x] Resolver la contradicción publicada de bobina 85/86 y variantes de puente/alimentación: retiradas de M7 §7.1 las instrucciones genéricas y el caso Mitsubishi L200 2025 no validados; conservar la revisión OEM como requisito para cualquier futura configuración específica.
-- Revisar y suspender como instrucción general la prueba de corte de un cable sospechoso y la simulación de cierre con destornillador en pestillo.
-- Reformular la afirmación sobre «corte de motor de arranque más seguro en carretera» para evitar cualquier interpretación de apagado durante la marcha.
+- [x] Sustituir «Puntee el cable sospechoso» por medición no invasiva en punto de prueba autorizado. La revisión de cualquier otro procedimiento de prueba exploratoria continúa pendiente.
+- [x] Reformular la afirmación sobre corte de motor de arranque: ahora aclara que solo impide un nuevo arranque y no detiene el vehículo en marcha.
 - Validar medición de positivo/ACC/IGN/START, exclusiones SRS/CAN/LIN y recomendaciones para sistemas Push Start por fabricante/modelo.
 - Imagen `m2_configuracion_del_relee_4.png` inspeccionada: contiene nota manuscrita sobre conexiones L200; no transcribirla ni ampliar alt técnico sin cotejo autorizado.
 - Confirmar numeración 11/16/7.1–7.3 con el índice y fuente maestra.
-- **Cierre parcial 2026-12-06:** M7 §7.1 neutralizado para evitar la aplicación de pinouts no verificados; el resto de los puntos de auditoría MAN-SRC-007 continúa pendiente. Commit productivo `7151e761d6c3638423726c67a487f14c15828f8f`.
+- **Cierre parcial 2026-12-06:** M7 §7.1 neutralizado para evitar la aplicación de pinouts no verificados; bloqueo de arranque y medición IGN precisados en MAN-SRC-007A. Otros puntos de auditoría MAN-SRC-007 continúan pendientes. Commit productivo `7151e761d6c3638423726c67a487f14c15828f8f`.
 
 
 ### MAN-SRC-008 — módulos 8–10: diagnóstico, HV y datos OEM
