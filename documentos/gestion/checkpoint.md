@@ -1621,3 +1621,13 @@
 ## Trazabilidad de MAN-PARTE-VII-PARKING-AREA-CLEANUP-001
 - Commit de implementación confirmado: `03a4fd57398948f9e80a6e35375fdfddea5ebb83`.
 - Auditoría, plan y registro de tareas vinculados a ese commit; Beta visual/operativa continúa pendiente.
+
+
+## MAN-CP-MAN-PARTE-VII-GPS-STARTUP-001 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `aebc68a69ae23fa99ce7e6866a3e9d63fb0aba79`.
+- M4 §4.4.2 incorpora la puesta en marcha posterior a conectar el arnés: conector asegurado, espera de inicio/comunicación y derivación de estados anormales a M8/Monitoreo.
+- Commit de implementación: pendiente de publicación en este registro.
+- Backup exacto M4: blob `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`; diff: un párrafo agregado, ninguna eliminación.
+- Code Review focalizado PASS. La conexión con vehículo apagado se condiciona al procedimiento del modelo; no se generalizan los colores LED ni se recomienda desconectar la batería.
+- Beta visual pendiente; no se declara validación de navegador ni prueba de campo.
+- Siguiente: continuar el triage de contenido faltante de Parte VII y del PDF consolidado.

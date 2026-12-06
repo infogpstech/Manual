@@ -1577,3 +1577,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — trazabilidad y apertura MAN-PARTE-VII-GPS-STARTUP-001
 - Se registra el commit `03a4fd57398948f9e80a6e35375fdfddea5ebb83` de limpieza del área de estacionamiento en M4.
 - Se abre la migración de la secuencia de puesta en marcha del GPS desde Parte VII, párrafos 264–279, hacia M4 §4.4.2. Auditoría y plan creados; implementación pendiente.
+
+
+## 2026-12-06 — implementación MAN-PARTE-VII-GPS-STARTUP-001
+- M4 §4.4.2 ahora documenta la secuencia de puesta en marcha después de conectar el arnés, con indicadores condicionados al modelo y servicio.
+- Se excluye la secuencia de colores como regla universal y no se recomienda desconectar la batería.
+- Diff aditivo de un párrafo; backup exacto y Code Review focalizado PASS.
+- Beta visual pendiente.

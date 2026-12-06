@@ -29,3 +29,12 @@ Añadir el orden de puesta en marcha posterior a la conexión del arnés. La sec
 - No se duplica el diagnóstico existente en M8.
 
 **Estado:** listo para implementación.
+
+
+## Cierre — 2026-12-06
+
+- Párrafo de puesta en marcha añadido en M4 §4.4.2.
+- Se conserva el criterio de indicadores por modelo y servicio; no se generaliza la secuencia LED.
+- No se recomienda desconectar la batería.
+- Diff contra backup: un párrafo agregado y ninguna eliminación; Code Review focalizado PASS.
+- Beta visual pendiente.

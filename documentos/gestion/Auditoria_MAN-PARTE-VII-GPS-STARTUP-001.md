@@ -48,3 +48,16 @@ La conexión con el vehículo apagado se expresará únicamente como condición 
 4. Añadir prueba Beta de lectura y comprensión en móvil/escritorio.
 
 **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+## Cierre de implementación — 2026-12-06
+
+- M4 §4.4.2 incorpora la secuencia de conexión asegurada, espera de inicio/comunicación y derivación de estados anormales a M8/Monitoreo.
+- La conexión con el vehículo apagado queda condicionada al procedimiento del modelo.
+- No se copiaron los estados verde/rojo/azul como secuencia universal ni se añadió desconexión de batería.
+- Diff contra el backup `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`: un párrafo agregado, cero eliminaciones.
+- Code Review focalizado: **PASS**; el texto respeta la verificación de indicadores ya existente y no duplica el diagnóstico de M8.
+- Pendiente: validación Beta visual y lectura en móvil/escritorio.
+- Commit de implementación: se registrará en el checkpoint de cierre.
+
+**Estado:** migración textual implementada; Beta pendiente.

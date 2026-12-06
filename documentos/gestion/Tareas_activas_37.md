@@ -88,3 +88,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-VII-GPS-STARTUP-001.md`.
 - **Backup M4:** blob `ecf9d1bebfe1d6174adccc27e981295a891fc3d3`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VII-GPS-STARTUP-001 — puesta en marcha del GPS
+- [x] Confirmar conector completamente insertado y asegurado.
+- [x] Indicar espera de inicio y comunicación antes de continuar con las pruebas.
+- [x] Condicionar conexión con vehículo apagado al procedimiento del modelo.
+- [x] Mantener indicadores según documentación exacta; no copiar secuencia LED universal.
+- [x] No recomendar desconexión de batería; remitir incidencias a M8/Monitoreo.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta visual pendiente.
+- **Estado:** migración textual implementada.
