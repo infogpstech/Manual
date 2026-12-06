@@ -1630,3 +1630,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — cierre técnico MAN-PARTE-VII-FUSE-TEST-001
 - Commits `f1374f98d475370a39e2f7f198b66e2e134fc611` y `bfa45b632714221fcd2bbb4db4f44107542c41bf` incorporan comprobación de fusibles y verificaciones antes de reiniciar el vehículo.
+
+
+## 2026-12-06 — cotejo de medios Parte VII (lote A1)
+- Se revisaron y clasificaron 20 imágenes fuente; 3 contenidos se migraron en texto a M7, una tabla de colores se excluyó como universal y varios recursos quedaron sujetos a validación de modelo o privacidad.
+- El siguiente lote del cotejo visual es Parte VI.

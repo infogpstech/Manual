@@ -36,3 +36,17 @@ La imagen 23 de Parte VII contiene una clasificación de siete formatos físicos
 - No eliminar ni sustituir recursos actuales durante esta fase.
 
 **Estado:** auditoría inicial completada; cotejo visual y migración de medios en curso.
+
+
+## Lote A1 — Parte VII (2026-12-06)
+
+Se revisaron los 20 candidatos sin coincidencia perceptual cercana de Parte VII. La clasificación detallada está en `Auditoria_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`.
+
+- Información de imágenes 20–21 migrada en M7 (comprobación segura de fusibles).
+- Información de imagen 23 migrada en M7 (formatos físicos).
+- Imagen 22 excluida como tabla universal de colores/amperajes.
+- Imágenes 10–11 sujetas a validación de sensor/modelo; imagen 14 sujeta a validación de LED/modelo.
+- Instrucción de ocultamiento del micrófono pendiente de revisión de privacidad/aviso.
+- Las restantes figuras tienen cobertura textual; la integración visual no se declara cerrada.
+
+**Candidatos de otros documentos pendientes de cotejo contextual: 68.** Este número es el remanente del conjunto preseleccionado y no representa omisiones confirmadas.

@@ -179,3 +179,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Ampliación MAN-PARTE-VII-FUSE-TEST-001:** se añade apagado del vehículo antes de retirar/sustituir, revisión de conexiones antes de reiniciar y suspensión de pruebas si el fusible vuelve a fundirse. No se recomienda desconexión general de batería.
 
 - **Commits de implementación MAN-PARTE-VII-FUSE-TEST-001:** `f1374f98d475370a39e2f7f198b66e2e134fc611` y `bfa45b632714221fcd2bbb4db4f44107542c41bf`.
+
+
+## MAN-PARTE-VII-MEDIA-TRIAGE-001 — cotejo de 20 imágenes fuente
+- **Fuente:** Parte VII, 20 imágenes sin coincidencia perceptual cercana.
+- **Resultado:** 20 casos revisados y clasificados; 3 imágenes migradas en texto (20, 21 y 23), 1 tabla excluida como universal (22), LED/sensor combustible sujetos a validación y ocultamiento del micrófono pendiente de revisión de privacidad.
+- **Auditoría:** `Auditoria_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`.
+- **Plan:** `Plan_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`.
+- **Siguiente:** Parte VI, lote A2 (21 candidatos).
+- **Estado:** lote revisado y clasificado; integración visual sigue abierta.

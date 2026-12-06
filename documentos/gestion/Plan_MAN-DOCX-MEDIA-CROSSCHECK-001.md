@@ -37,3 +37,10 @@ Comparar las 221 imágenes únicas extraídas de los documentos Word con los rec
 - La auditoría final cubre los 221 medios y los recursos actuales referenciados.
 
 **Estado:** inventario y preselección completados; lote A pendiente de revisión visual.
+
+
+## Lote A1 — Parte VII completado (2026-12-06)
+
+Los 20 candidatos perceptuales de Parte VII fueron revisados y clasificados. El informe está en `Auditoria_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`. No se considera cerrada la integración visual: algunos elementos están cubiertos por texto, otros requieren validación por modelo y la instrucción de ocultamiento del micrófono requiere revisión de privacidad.
+
+**Siguiente:** Lote A2 — Parte VI (21 candidatos), con validación de modelo/revisión para diagramas de conexión.

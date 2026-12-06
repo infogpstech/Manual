@@ -1715,3 +1715,10 @@
 
 ## Trazabilidad MAN-PARTE-VII-FUSE-FORMATS-001
 - Commit de implementación confirmado: `d3147433f112b90d6c2f90c0ddeaaa9f0a5d8220` (HTML5 conformance PASS; QA visual responsive run `47708996131` en ejecución al último chequeo).
+
+
+## MAN-CP-MAN-PARTE-VII-MEDIA-TRIAGE-001 — lote A1 (2026-12-06)
+- 20 imágenes fuente de Parte VII revisadas y clasificadas.
+- La información de imágenes 20–21 y 23 ya se migró en texto a M7; imagen 22 se excluye como tabla universal; LED/sensor combustible requieren validación de modelo y la instrucción de ocultar el micrófono queda pendiente de privacidad/aviso.
+- Auditoría: `Auditoria_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`; plan: `Plan_MAN-PARTE-VII-MEDIA-TRIAGE-001.md`.
+- Siguiente: Parte VI, lote A2 (21 candidatos); no declarar cerrada la integración visual.
