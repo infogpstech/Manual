@@ -372,3 +372,5 @@
 - Changelog actualizado con el alcance, respaldo, commits y límites de verificación (commit `84cd373eede5ec125cc858e439e3ebb64ea279c7`).
 
 - Auditoría LOTE31 cerrada para la corrección documental/estática (commit `fec00da7ba76ffe8a487ac0e204960ace24474b4`); se mantienen explícitamente pendientes la validación OEM y la Beta visual/vehículo.
+
+- Plan LOTE31 actualizado a COMPLETADO para la corrección documental (commit `2148c5b0440bcd52abfe20155bb21b0729a5ce2c`). Siguiente: continuar los puntos restantes de MAN-SRC-007 (prueba de cable sospechoso, simulación de pestillo, afirmación de corte de arranque en carretera, mediciones/Push Start y numeración), sin alterar contenido hasta auditar cada uno.
