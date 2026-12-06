@@ -678,3 +678,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Diferenciar intervención sobre señal de ignición BCM y alimentación positiva del módulo.
 - [x] Incorporar las dos configuraciones documentadas de relé para START y positivo del switch, con advertencias de aplicación específica.
 - [ ] Incorporar y revisar las figuras originales asociadas.
+
+
+### M7 — procedimientos de motocicletas
+- [x] Ampliar identificación de entrada y salida del Kill Switch y recorrido hacia CDI/ECU.
+- [x] Añadir criterios de calibre, ruta y detención ante pruebas que puedan apagar el motor.
+- [x] Ampliar señal de ahogador/CDI y uso de relé de interfaz.
+- [ ] Integrar fotografías originales de mando, cableado, CDI/ahogador y recorrido del arnés.
+- [ ] Revisar visualmente el procedimiento completo en móvil y escritorio.
