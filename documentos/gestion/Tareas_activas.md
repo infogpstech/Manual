@@ -1548,3 +1548,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+
+### MAN-MEDIA-FUEL-IGNITION-001 — binarios integrados
+- **Estado:** medios integrados en M7; verificación visual Beta pendiente.
+- Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
+- M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
+- Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.

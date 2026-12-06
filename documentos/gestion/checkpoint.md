@@ -578,3 +578,11 @@
 - Se corrigió el integrador para ejecutar pull --rebase antes de publicar y reintentar hasta tres veces. Respaldo previo: blob `1c1da3d559de30c356b7c03c417547aca9ce50ce`.
 - Próximo: confirmar ejecución satisfactoria y commit M12; después cotejar diferencias PDF vs DOCX y seguir con las fuentes restantes.
 - La auditoría/editoría visual global continúa pospuesta hasta finalizar la migración integral.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
