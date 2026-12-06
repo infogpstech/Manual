@@ -325,3 +325,10 @@
 - **Siguiente:** Parte III, sección VII — desmontaje de paneles y ensamble de arnés. Cotejar herramientas plásticas, clips/tornillos, conectores, almacenamiento de piezas, daños accidentales, configuración de arnés y conexiones principales; mantener restricciones de SRS, CAN, especificaciones OEM y no generalizar colores/pinouts.
 - Checkpoint actualizado desde HEAD `4e8f5214bb286e7f6b994957b914efe0afc79a82`.
 
+
+## MAN-CP-MAN-CONTENT-PARITY-PART-III-INSTALL-001 — inicio (2026-12-05)
+- HEAD al iniciar: `fb3f9994269758c2458491af506dcd6fbd3d3c86`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Auditoría/plan creados: `1441176f68a6ba233eb8a79a2297cde566cb3480` / `fb3f9994269758c2458491af506dcd6fbd3d3c86`.
+- Respaldo M5 exacto previo al cambio: blob `19eb8df5ee828ddcea4113bdab1b4d9175c38b21`.
+- Cobertura confirmada: M5 incluye desmontaje seguro de paneles, clips/tornillos, fotografías de orientación, almacenamiento de piezas y reporte de daños; M4 incluye ensamble, empalmes, selección de cable, tendido, fijación y distribución del arnés. No migrar colores, calibres ni puntos de conexión como reglas universales.
+- Único cambio previsto: sustituir recomendación genérica de aerosol para clips rígidos por instrucción de no forzar y usar productos solo si fabricante confirma compatibilidad.
