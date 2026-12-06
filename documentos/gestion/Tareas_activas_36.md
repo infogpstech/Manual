@@ -594,3 +594,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Comparación contra backup y Code Review focalizado PASS.
 - [ ] Validación Beta visual pendiente.
 - **Estado:** migración textual completada.
+
+
+## MAN-PARTE-IV-CRIMP-TERMINAL-002 — no recortar hebras para ajustar dos conductores
+- **Fase:** migración textual Parte IV → M4.
+- **Fuente:** Parte IV, párrafo 107.
+- **Brecha:** M4 explica cómo entrelazar y peinar dos conductores para el remachado, pero no advierte expresamente que no deben cortarse hebras para hacerlos caber.
+- **Migración prevista:** añadir criterio de terminal compatible con cantidad/calibre y prohibición de forzar el ajuste mediante recorte de hebras.
+- **Auditoría:** `Auditoria_MAN-PARTE-IV-CRIMP-TERMINAL-002.md`.
+- **Plan:** `Plan_implementacion_MAN-PARTE-IV-CRIMP-TERMINAL-002.md`.
+- **Backup:** M4 blob `f50d296ecfc5500c8b4bfd3b29784e28b5710185`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

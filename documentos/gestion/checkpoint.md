@@ -1436,3 +1436,12 @@
 - Diff de una oración; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
 - No se migró la prueba genérica de aplicar señal negativa del DOCX; se mantiene el requisito de diagrama OEM y método aprobado.
 - Siguiente: continuar el cotejo de Parte V y Parte VI; verificar los detalles de bomba/ignición que ya cuentan con cobertura equivalente o fueron restringidos por seguridad antes de añadir más contenido.
+
+
+## MAN-CP-MAN-PARTE-IV-CRIMP-TERMINAL-002 — inicio de migración (2026-12-06)
+- HEAD de inicio: `a0056b1630fd6d56393f3946afb61420a422d9d9`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Fuente: Parte IV, párrafo 107; destino M4, «Técnicas para remachar».
+- M4 ya explica entrelazar/peinar las hebras al unir dos conductores; falta advertir que no deben cortarse para forzar el ajuste.
+- Backup M4: blob `f50d296ecfc5500c8b4bfd3b29784e28b5710185`.
+- Criterio: terminal apto para la cantidad y calibre de conductores; no migrar la configuración de colores/pines 85/30 por falta de contexto universal.
+- Próximo: añadir una oración condicionada y revisar diff.
