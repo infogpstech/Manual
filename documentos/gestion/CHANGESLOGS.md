@@ -1589,3 +1589,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — trazabilidad y apertura MAN-PDF-BLOCK-ACTIVE-LOCK-001
 - Se registra el commit `967e12dcde21b4acd4ab3d4726b74efcef181ae0` de puesta en marcha del GPS en M4; HTML5 conformance PASS y QA responsive en ejecución.
 - Se abre la migración del contexto de bloqueo activo del PDF consolidado, bloque 627, hacia M8 §8.1.2. Auditoría y plan creados; implementación pendiente.
+
+
+## 2026-12-06 — implementación MAN-PDF-BLOCK-ACTIVE-LOCK-001
+- M8 §8.1.2 conserva el contexto de solicitudes de bloqueo vigentes de usuarios/terceros autorizados, con entidad financiera condicionada al contrato.
+- Se mantiene la verificación con Monitoreo y no se añaden instrucciones para eludir el bloqueo o intervenir relés/fusibles.
+- Cambio limitado a una celda; backup exacto y Code Review focalizado PASS.
+- Beta de tabla móvil/escritorio pendiente.

@@ -42,3 +42,16 @@ Conservar la prohibición actual de modificar relés o fusibles durante el triag
 4. Añadir comprobación Beta de comprensión y lectura móvil/escritorio.
 
 **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+## Cierre de implementación — 2026-12-06
+
+- La fila existente de M8 §8.1.2 ahora contempla que el bloqueo puede mantenerse activo por una solicitud vigente de un usuario autorizado o de un tercero autorizado conforme al servicio; la entidad financiera se menciona solo cuando el contrato lo contemple.
+- Se mantiene la consulta a Monitoreo, el registro del resultado y la derivación eléctrica al procedimiento aprobado.
+- No se agregaron instrucciones para desactivar/eludir el bloqueo ni para modificar relés/fusibles durante el triage.
+- Diff contra backup `d32b7f544d775282aff73e0fb0d567f96d801e5a`: una celda modificada, sin filas agregadas o eliminadas.
+- Code Review focalizado: **PASS**.
+- Pendiente: validación Beta de lectura de tabla en móvil/escritorio.
+- Commit de implementación: se registrará en el checkpoint de cierre.
+
+**Estado:** migración textual implementada; Beta pendiente.

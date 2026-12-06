@@ -113,3 +113,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PDF-BLOCK-ACTIVE-LOCK-001.md`.
 - **Backup M8:** blob `d32b7f544d775282aff73e0fb0d567f96d801e5a`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PDF-BLOCK-ACTIVE-LOCK-001 — contexto de bloqueo activo
+- [x] Ampliar la fila existente de M8 §8.1.2 con la verificación de solicitudes vigentes de usuarios/terceros autorizados.
+- [x] Condicionar el ejemplo de entidad financiera a las condiciones del contrato.
+- [x] Mantener consulta y registro con Monitoreo y derivación eléctrica autorizada.
+- [x] No añadir pasos para eludir el bloqueo ni modificar relés/fusibles durante el triage.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta de tabla en móvil/escritorio pendiente.
+- **Estado:** migración textual implementada.

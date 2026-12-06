@@ -28,3 +28,12 @@ Preservar el contexto operativo de que un bloqueo puede permanecer activo por un
 - Solo cambia la celda de la fila existente.
 
 **Estado:** listo para implementación.
+
+
+## Cierre — 2026-12-06
+
+- Celda de la fila de bloqueo activo ampliada en M8 §8.1.2.
+- La autorización se confirma con Monitoreo; el ejemplo de entidad financiera queda condicionado al contrato.
+- No se instruye a eludir el bloqueo ni a intervenir relés/fusibles durante el triage.
+- Diff: una celda modificada, sin cambios estructurales; Code Review focalizado PASS.
+- Beta de tabla móvil/escritorio pendiente.

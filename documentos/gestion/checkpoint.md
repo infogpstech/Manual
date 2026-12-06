@@ -1645,3 +1645,13 @@
 ## Trazabilidad de MAN-PARTE-VII-GPS-STARTUP-001
 - Commit de implementación confirmado: `967e12dcde21b4acd4ab3d4726b74efcef181ae0`.
 - HTML5 conformance run `47707652312`: success; QA visual responsive run `47707652342`: en ejecución.
+
+
+## MAN-CP-MAN-PDF-BLOCK-ACTIVE-LOCK-001 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `70b889fa72e038d8e76f10b57912dc2deb0999b7`.
+- M8 §8.1.2 amplía la fila «Vehículo no enciende después de activar el bloqueo» con el contexto de solicitudes vigentes de usuarios o terceros autorizados según el servicio.
+- Commit de implementación: pendiente de publicación en este registro.
+- Backup exacto M8: blob `d32b7f544d775282aff73e0fb0d567f96d801e5a`; diff: una celda modificada, sin filas agregadas/eliminadas.
+- Code Review focalizado PASS; se mantiene la consulta a Monitoreo y la prohibición de modificar relés/fusibles durante el triage.
+- Beta de tabla móvil/escritorio pendiente.
+- Siguiente: continuar con el siguiente candidato de omisión confirmado del PDF consolidado y verificar cobertura antes de modificar.
