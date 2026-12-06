@@ -46,3 +46,16 @@ Cada cambio productivo cuenta con respaldo exacto, auditoría, plan, registro de
 - Continuar triage de los 231 candidatos automáticos de Parte VII, verificando cada uno contra su contexto y evitando duplicar contenido ya cubierto.
 - Completar la matriz de trazabilidad textual de las 14 fuentes. Esta adenda no cierra la migración integral.
 - Mantener pospuesta la auditoría editorial/visual global hasta terminar la migración textual y gráfica de las fuentes.
+
+
+## Resolución de la discrepancia «cola de rata» — 2026-12-06
+
+**Decisión: NO MIGRAR como alternativa general.** La fuente la presenta como sustituto de soldadura, pero no establece un método verificable de alivio de tensión, resistencia a vibración ni retención mecánica para el entorno automotriz. M4 ya establece un estándar más controlado mediante terminales/remachado y empalmes mecánicos, con aislamiento y sujeción. No se recomienda una unión basada únicamente en torsión de conductores dentro de un arnés expuesto a vibración. La unión solo podría considerarse en un procedimiento específico aprobado que defina terminal, retención mecánica, protección y condiciones de uso; la fuente no aporta esa validación.
+
+## Triage adicional de Parte VII
+- Sensor de nivel de combustible: M2 limita correctamente la instalación a los modelos compatibles y remite a documentación específica del sensor/módulo; no inventar un procedimiento único.
+- Lista de pruebas finales y requisitos de instalación: cobertura general en M4, M7 y M8; verificar recursos gráficos y checklist durante la fase de paridad visual.
+- Pruebas con lámpara incandescente: no convertirlas en procedimiento universal sobre líneas electrónicas; priorizar los métodos de medición y límites de M5/M7.
+- Cortes sobre BCM: no migrar como método genérico; requiere procedimiento OEM y evaluación específica por su interacción con múltiples sistemas.
+
+**Resultado:** la discrepancia de «cola de rata» queda resuelta por exclusión técnica. El triage de periféricos enumerado en esta auditoría queda documentado; no cierra los 231 candidatos automáticos de Parte VII ni la paridad gráfica.

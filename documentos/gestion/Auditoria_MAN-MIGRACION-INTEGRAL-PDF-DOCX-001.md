@@ -239,3 +239,10 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Los procedimientos de manipular sensores/pestillos y usar lámparas incandescentes o pruebas invasivas no se migraron: M7 conserva procedimientos OEM/no invasivos más seguros.
 - Se migró la advertencia CDI AC/pulsante a M7 (tarea `MAN-PARTE-VI-MOTO-CDI-AC-001`).
 - Triage textual restante de Parte VI cerrado sin más omisiones seguras confirmadas. Recursos gráficos y Beta visual aún pendientes; migración integral de fuentes sigue abierta.
+
+
+## Parte VII — resolución de discrepancia de empalme y triage complementario (2026-12-06)
+- Se excluye el empalme «cola de rata» como alternativa general: la fuente no define retención mecánica, alivio de tensión ni resistencia a vibración; M4 conserva métodos mecánicos controlados.
+- Sensor de combustible cubierto por M2 mediante compatibilidad y remisión a documentación específica; no se crea un procedimiento genérico.
+- No se migran pruebas con lámpara incandescente como regla general ni cortes BCM sin validación OEM.
+- Sigue abierta la lectura de los 231 candidatos automáticos de Parte VII y la paridad gráfica.

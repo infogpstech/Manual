@@ -503,7 +503,7 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Confirmar cobertura de parlante, ubicación/fijación y referencia de pines condicionada al modelo.
 - [x] Confirmar cobertura de buzzer y sensor de temperatura.
 - [x] Identificar discrepancia de la unión «cola de rata» frente al estándar mecánico actual de M4.
-- [ ] Validar técnicamente si se incorpora con límites o se excluye la unión «cola de rata».
+- [x] Resolver la discrepancia: excluir «cola de rata» como método general del arnés automotriz; conservar las uniones mecánicas aprobadas y el aislamiento/protección descritos en M4.
 - [ ] Continuar triage de los demás candidatos de Parte VII; no declarar cerrada la fuente.
 - **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`.
 

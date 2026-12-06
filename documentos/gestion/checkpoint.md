@@ -1490,3 +1490,11 @@
 - No se migraron procedimientos de forzar pestillos/desconectar sensores ni pruebas invasivas con lámpara incandescente; M7 mantiene procedimientos OEM y no invasivos.
 - La brecha CDI AC/pulsante se integró en M7 mediante commit `8c6b8ae96066e85ecce25cadf99165b10ba31336`; checkpoint de estado anterior `d2804685c079f507940ba33dcd0ef05faf86c23a`.
 - Pendiente: gráficos y Beta de Parte VI; seguir con triage Parte VII y PDF consolidado.
+
+
+## MAN-CP-PARTE-VII-CRIMP-DECISION-2026-12-06
+- HEAD de inicio del registro: `58cb9b242769a7d78222055b14588fb0fe3d12ba`; rama `redesign/manual-ux-2026-11-30`; `main` no modificada.
+- Discrepancia «cola de rata» de Parte VII resuelta: no migrar como alternativa general, por falta de especificación de retención mecánica, alivio de tensión y resistencia a vibración automotriz.
+- M2 ya cubre sensor de combustible con compatibilidad condicionada y documentación específica; no crear método único.
+- Las pruebas con lámpara incandescente y los cortes BCM no se migran como instrucciones universales; requieren método OEM y evaluación del circuito.
+- Continúa abierta la revisión de candidatos restantes de Parte VII y PDF consolidado.
