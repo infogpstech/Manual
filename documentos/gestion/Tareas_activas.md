@@ -1805,3 +1805,8 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Documentar que el formulario ST-907 llenado no se publica; M11 contiene la versión limpia.
 - [ ] Verificar relaciones OOXML de `Manual Borrador_parte II.docx` para resolver `hdphoto1.wdp` (relé gris) sin contexto de párrafo.
 - [ ] Cerrar migración Word cuando el último recurso esté resuelto.
+
+
+## MAN-DOCX-NONSTANDARD-MEDIA-001 — auditoría de relaciones OOXML
+- Se añade un paso al workflow para recorrer relaciones de todas las partes DOCX (documento, encabezados, pies y otras partes), y determinar si cada WDP/WMF/EMF está realmente referenciado o es huérfano.
+- El artefacto `docx-nonstandard-reference-audit` resolverá el único WDP sin contexto de párrafo antes de cerrar la migración Word.

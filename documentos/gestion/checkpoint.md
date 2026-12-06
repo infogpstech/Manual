@@ -931,3 +931,9 @@
 - Los 37 medios históricos: 36 coinciden por SHA con assets web; el único no coincidente fue integrado. Cuatro XObjects oscuros no son visibles en renders de página completa.
 - 10 medios Word no estándar inspeccionados: nueve resueltos por duplicación, marca o formulario de ejemplo ya representado limpio; queda `Manual Borrador_parte II.docx` `hdphoto1.wdp` (relé gris) pendiente de confirmar relación OOXML y contexto.
 - Siguiente: resolver WDP gris; después cerrar migración de las 14 fuentes y entrar en auditoría/editoría global de contenido, figuras, orden, proporciones y presentación móvil/escritorio.
+
+
+## MAN-CP-DOCX-NONSTANDARD-OOXML-001 — checkpoint (2026-12-06)
+- 9 de 10 medios no estándar resueltos visualmente; único pendiente `Manual Borrador_parte_II__hdphoto1.wdp` (relé gris), sin contexto en el índice de imágenes.
+- Se incorpora al workflow una auditoría OOXML de todas las relaciones de medios no estándar para identificar si el archivo está referenciado, sin relación o con relación no utilizada.
+- Siguiente: revisar artefacto `docx-nonstandard-reference-audit`; si el WDP es huérfano, documentar y cerrar; si está referenciado, migrar según contexto.

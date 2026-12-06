@@ -587,6 +587,70 @@ jobs:
               writer.writerows(rows)
           print(f"Current module image assets: {len(rows)}")
           PY
+      - name: Audit OOXML references for nonstandard DOCX media
+        run: |
+          python - <<'PY'
+          import csv
+          import posixpath
+          import re
+          from pathlib import Path
+          from zipfile import ZipFile
+          from xml.etree import ElementTree as ET
+
+          ns_rel = "{http://schemas.openxmlformats.org/package/2006/relationships}"
+          ns_doc = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
+          exts = {".wdp", ".wmf", ".emf"}
+          rows = []
+          for docx in sorted(Path("documentos/fuentes").glob("*.docx")):
+              with ZipFile(docx) as archive:
+                  names = set(archive.namelist())
+                  media = [n for n in names if n.startswith("word/media/") and Path(n).suffix.lower() in exts]
+                  rels = [n for n in names if n.endswith(".rels")]
+                  targets = {}
+                  for rel_path in rels:
+                      source_part = rel_path.replace("/_rels/", "/")[:-5]
+                      try:
+                          root = ET.fromstring(archive.read(rel_path))
+                      except ET.ParseError:
+                          continue
+                      for rel in root.findall(f"{ns_rel}Relationship"):
+                          target = rel.attrib.get("Target", "")
+                          if not target:
+                              continue
+                          resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source_part), target))
+                          if resolved in media:
+                              targets.setdefault(resolved, []).append((source_part, rel.attrib.get("Id", ""), rel_path))
+                  for media_path in media:
+                      matches = targets.get(media_path, [])
+                      if not matches:
+                          rows.append([docx.name, media_path, Path(media_path).suffix.lower(), "", "", "", "ORPHAN_NO_RELATION"])
+                          continue
+                      for source_part, rid, rel_path in matches:
+                          used = 0
+                          try:
+                              root = ET.fromstring(archive.read(source_part))
+                              used = sum(1 for node in root.iter() for value in node.attrib.values() if value == rid)
+                          except (KeyError, ET.ParseError):
+                              pass
+                          status = "REFERENCED" if used else "RELATION_UNUSED"
+                          rows.append([docx.name, media_path, Path(media_path).suffix.lower(), source_part, rid, rel_path, status])
+          output = Path("extraccion/seleccionada/docx-nonstandard-reference-audit.tsv")
+          output.parent.mkdir(parents=True, exist_ok=True)
+          with output.open("w", encoding="utf-8", newline="") as f:
+              writer = csv.writer(f, delimiter=chr(9))
+              writer.writerow(["documento", "medio", "formato", "parte_xml", "relationship_id", "relaciones_xml", "estado"])
+              writer.writerows(rows)
+          print(f"OOXML nonstandard media reference audit: {len(rows)} rows")
+          for row in rows:
+              print(row)
+          PY
+      - name: Publish OOXML nonstandard media reference audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: docx-nonstandard-reference-audit
+          path: extraccion/seleccionada/docx-nonstandard-reference-audit.tsv
+          if-no-files-found: error
+          retention-days: 5
       - name: Publish current manual module image assets
         uses: actions/upload-artifact@v4
         with:

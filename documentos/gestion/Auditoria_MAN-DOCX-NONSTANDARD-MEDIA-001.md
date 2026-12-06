@@ -27,3 +27,8 @@ Inspección visual de los 10 recursos DOCX no estándar publicados en el artefac
 - 9 recursos resueltos por duplicación visual, presencia en el encabezado o sustitución por el formulario limpio ya publicado.
 - 1 recurso WDP (relé gris de Parte II) queda pendiente de confirmar si está referenciado en el DOCX o es un medio huérfano. No se descarta hasta revisar relaciones XML.
 - No se declara cerrada la migración de las fuentes Word mientras este único recurso no esté resuelto.
+
+
+## Auditoría de relaciones OOXML pendiente
+- Se añade verificación de relaciones de todos los medios WDP/WMF/EMF, incluyendo parts document.xml, headers, footers y otros XML. El artefacto indicará REFERENCED, RELATION_UNUSED u ORPHAN_NO_RELATION.
+- Objetivo: resolver `Manual Borrador_parte_II__hdphoto1.wdp` antes de cerrar la migración Word.

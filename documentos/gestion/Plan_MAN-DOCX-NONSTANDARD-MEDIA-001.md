@@ -13,3 +13,8 @@ Resolver los 10 medios no estándar extraídos de las siete fuentes Word sin per
 2. Si está referenciado, localizar su párrafo/tabla y comparar con M1–M12. Integrarlo en el módulo correspondiente si aporta una figura distinta y vigente.
 3. Si no está referenciado, registrar la condición de medio huérfano y no incorporarlo al manual; conservar la justificación en auditoría.
 4. Cerrar el inventario de medios no estándar y continuar con la auditoría integral de paridad texto/figuras.
+
+
+## Paso técnico de auditoría OOXML
+- Workflow `.github/workflows/extraccion-fuentes.yml`: se añade un paso Python con stdlib para mapear relaciones de los medios WDP/WMF/EMF contra todas las partes XML del DOCX y contar el uso de cada relationship id.
+- Artefacto esperado: `docx-nonstandard-reference-audit` (TSV pequeño); no se descarga ni modifica el DOCX completo.

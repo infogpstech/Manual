@@ -963,3 +963,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Registrar nueve decisiones de duplicación/no publicación.
 - [ ] Confirmar si `Manual_Borrador_parte_II__hdphoto1.wdp` está referenciado en OOXML y determinar su destino.
 - [ ] Ejecutar prueba final de referencias una vez resuelto el WDP pendiente.
+
+
+### MAN-DOCX-NONSTANDARD-MEDIA-001 — relaciones OOXML
+- [ ] Run actualizado termina SUCCESS y publica `docx-nonstandard-reference-audit`.
+- [ ] Revisar estado REFERENCED/ORPHAN_NO_RELATION de `Manual Borrador_parte II.docx` hdphoto1.wdp.

@@ -1275,3 +1275,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M4/M7: integración de fotografía del interruptor histórico II p.25 y diagrama de relé PDF p.73 completada; hashes validados. Pages deploy SUCCESS.
 - PDF históricos: 36/37 medios ya coincidían exactamente con assets web; el recurso único p.25 fue integrado. Los cuatro XObjects oscuros no aparecen en páginas completas.
 - DOCX no estándar: 10 medios inspeccionados; nueve resueltos como duplicados/elementos de marca/formulario llenado; un WDP de relé gris en Parte II requiere confirmar relación OOXML.
+
+
+## 2026-12-06 — auditoría de referencias OOXML para medios no estándar
+- Se añade verificación por relaciones OOXML de los 10 medios WDP/WMF/EMF; se publicará artefacto pequeño con el estado real de cada archivo, incluyendo referencias en headers/footers.
