@@ -969,3 +969,11 @@
 - Pendiente recuperar contexto OOXML de rId13/rId23/rId25/rId27 para resolver el relé gris y las fotografías de relés/prueba eléctrica; no se cierra todavía la cobertura semántica de esos recursos.
 - Auditoría: `Auditoria_MAN-HISTORICAL-PDF-CROSSCHECK-002.md`.
 - Próxima tarea: completar el contexto de las relaciones pendientes y continuar la matriz de paridad textual de las 14 fuentes. La auditoría visual/editorial global sigue bloqueada hasta cerrar la migración completa.
+
+
+## MAN-CP-OOXML-CONTEXT-001 — contexto de párrafo en relaciones DOCX (2026-12-06)
+- Se amplía el paso `Audit OOXML references for nonstandard DOCX media` para registrar, además del estado de la relación, cuántos párrafos usan cada rId y el texto del párrafo donde aparece.
+- La salida `docx-nonstandard-reference-audit.tsv` ahora incluye `usos` y `contexto_parrafo`; el objetivo es ubicar los WDP/WMF/EMF sin inferir su destino por similitud temática.
+- Commit workflow: `fab5a644dc1d7e2f2cb1d5faab59c35579d8524f`.
+- Pendiente: ejecutar el workflow, recuperar los párrafos de rId13/rId23/rId25/rId27 y decidir integración con base en el contexto real.
+- Se mantiene la restricción: no iniciar auditoría visual/editorial global hasta terminar la matriz de cobertura de las 14 fuentes.
