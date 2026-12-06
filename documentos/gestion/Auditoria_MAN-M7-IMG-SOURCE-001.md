@@ -82,3 +82,13 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - La fotografía física todavía no está incorporada en assets/images de la rama. No se agregó una ruta inexistente al HTML. Su incorporación binaria y figura correspondiente siguen ABIERTAS.
 - La tabla F29 se visualiza correctamente y contiene el resaltado de F29 (10 A). La tabla RY02 ahora oculta el margen negro mediante recorte de presentación.
 - No se ha hecho una prueba visual en navegador real ni se ha comprobado la imagen en todos los tamaños de pantalla.
+
+
+## Migración de contenido textual adicional — Push Start y relé de ignición (2026-12-06)
+
+- M7 actualizado en commit a02eb23003842d727f6e6449a3dbd9f52eacd083: se restituye y desarrolla la comparación relé/fusible y las consideraciones de la bobina de ignición (85/86), incluyendo la posibilidad de alimentación positiva constante y la necesidad de medir ambos terminales.
+- M7 actualizado en commit bc547996e8fe1c590a81376b2eb082b6dd70398a: se amplían las variantes Push Start de señal única, doble y positiva; se agrega el ejemplo ZNA Rich 6/Rich 7 y la nota de seguridad para identificación con vehículo inmovilizado.
+- M7 actualizado en commit c5d65b40104db3b89eed6788b51f9a0bd343265a: se precisan los ejemplos de cable de salida de bloqueo azul para GV310LAU y verde para GV58LAU, aclarando que se debe confirmar el modelo y el diagrama del dispositivo.
+- Se eliminó del HTML una nota editorial interna incompleta que mencionaba el control de medios; la trazabilidad permanece en esta auditoría.
+- Rectificación de conservación: las figuras image5 e image6 que tienen marcas de agua no deben excluirse de la migración por ese solo motivo. La norma exige conservar las imágenes originales; mantenerlas sin alterar y registrar cualquier consideración de atribución/licencia sin descartarlas.
+- Figuras aún pendientes de incorporación binaria desde el material original: image1–image14 (Push Start y bomba), image17 (fotografía física de fusilera Ford), image18–image24 (relé de ignición/BCM/bloqueo de arranque), image25–image31 (motocicletas, Kill Switch, CDI/ahogador y EFI). Algunas imágenes existentes ya cubren parte de los temas, pero no sustituyen las figuras fuente faltantes.
