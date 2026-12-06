@@ -1221,3 +1221,11 @@
 - Diff: un párrafo ampliado; Code Review focalizado PASS; sin cambios ajenos.
 - No se ejecutó navegador ni Beta; validación visual pendiente.
 - Siguiente: continuar cotejo de brechas confirmadas en fuentes generales.
+
+
+## MAN-CP-M2-SPK-ISO-001 — auditoría de aislamiento de conexiones del parlante (2026-12-06)
+- HEAD auditado: `5cb7475583b5c9e9c318ea9432089a83d1597c8e`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Parte VII, párrafos 68–71, confirma que M2 §2.3.4 debe explicitar la verificación conductor-pin y el aislamiento completo de cada unión para evitar contactos entre circuitos y falsos contactos.
+- La sección ya exige diagrama de modelo/revisión exactos y protección de conectores; no se modifican pinouts.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-ISO-001/modulo2.html`, blob `ddc89449a8d1325739b3fc8d144eeb81b1e8a799`; auditoría y plan creados.
+- Próximo: insertar una instrucción breve y registrar diff/Code Review.

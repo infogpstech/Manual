@@ -1944,3 +1944,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Diff acotado y Code Review focalizado PASS.
 - [ ] Validación visual/Beta.
 - **Estado:** migración textual completada; validación visual pendiente.
+
+
+### MAN-M2-SPK-ISO-001 — verificación y aislamiento de conexiones del parlante
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte VII, párrafos 68–71. Destino: M2 §2.3.4.
+- Brecha confirmada: verificación final de correspondencia conductor-pin y aislamiento completo de cada unión para prevenir contactos entre circuitos/falsos contactos.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-ISO-001/modulo2.html`; auditoría y plan creados.
+- Próximo: añadir una instrucción acotada sin convertir pinouts específicos en universales.
