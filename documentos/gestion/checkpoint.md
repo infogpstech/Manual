@@ -1463,3 +1463,11 @@
 - Backup M7: blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
 - Criterio: no migrar un método universal de corte ni asignación de pines; advertir sobre compatibilidad eléctrica y procedimiento OEM.
 - Próximo: añadir advertencia contextual y revisar diff.
+
+
+## MAN-CP-MAN-PARTE-VI-MOTO-CDI-AC-001 — migración completada (2026-12-06)
+- Commit de auditoría/plan: `93d5fd4d9bffd467606de5400e26b5987d57c831`.
+- M7 advierte que algunas señales CDI–bobina de alta son AC pulsantes y varían con RPM; no tratarlas como DC constante ni usar interfaz genérica sin verificar compatibilidad con documentación del modelo.
+- Backup M7: blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
+- Diff de un párrafo; comparación PASS; Code Review focalizado PASS. Beta visual pendiente.
+- Siguiente: revisar las restantes fuentes de Parte VI y luego los candidatos del PDF consolidado; mantener la revisión visual global en espera del cierre de migración.

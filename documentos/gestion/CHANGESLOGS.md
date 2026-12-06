@@ -1532,3 +1532,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — conservar hebras al remachar terminales en M4
 - Se añadió que no deben cortarse hebras para forzar dos conductores en un terminal y que debe utilizarse uno dimensionado para cantidad/calibre.
 - Cambio de una oración; sin cambios de imágenes, estilos o scripts.
+
+
+## 2026-12-06 — señal CDI AC/pulsante en M7
+- Se añadió advertencia de que algunas señales CDI–bobina de alta son AC pulsantes y varían con RPM; no deben tratarse como DC constante ni conectarse con interfaces genéricas sin validar compatibilidad.
+- Cambio de un párrafo; sin modificaciones de diagramas, estilos o scripts.

@@ -625,3 +625,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_implementacion_MAN-PARTE-VI-MOTO-CDI-AC-001.md`.
 - **Backup:** M7 blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VI-MOTO-CDI-AC-001 — señal CDI AC/pulsante
+- [x] Añadir advertencia sobre señales AC/pulsantes y frecuencia variable según RPM.
+- [x] Prohibir tratarlas como DC constante o usar interfaz genérica sin validar compatibilidad.
+- [x] Mantener los procedimientos de corte y asignación de pines fuera de una regla universal.
+- [x] Comparación contra backup y Code Review focalizado PASS.
+- [ ] Validación Beta visual pendiente.
+- **Estado:** migración textual completada.

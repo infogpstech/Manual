@@ -14,3 +14,13 @@ Añadir una advertencia breve y contextual: el tipo de señal puede ser AC/pulsa
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- Se añadió una advertencia de que algunas señales CDI–bobina de alta pueden ser AC pulsantes y variar con RPM; no deben tratarse como DC constante ni conectarse con relés/interfases genéricos sin validar compatibilidad en la documentación del modelo.
+- Diff: un párrafo añadido al contexto existente de señal de ahogador/CDI; no se incorporaron puntos de corte ni asignaciones universales de pines.
+- Backup M7 blob `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`: PASS; al retirar el párrafo nuevo se recupera exactamente el archivo anterior.
+- Code Review focalizado: PASS; advertencia técnica, sin nuevas instrucciones de conexión.
+- Inspección estática: PASS. Beta visual pendiente.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA.

@@ -226,3 +226,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Fuente: Parte IV, párrafo 107. M4 ahora prohíbe cortar hebras para forzar el ajuste de dos conductores y exige terminal compatible con cantidad y calibre.
 - Backup M4 blob: `f50d296ecfc5500c8b4bfd3b29784e28b5710185`; auditoría y plan específicos creados.
 - Diff y Code Review focalizado PASS; Beta visual pendiente. La asignación específica de cables blanco/café a pines 85/30 no se generalizó.
+
+
+## Migración Parte VI — señal CDI AC/pulsante (2026-12-06)
+- Fuente: Parte VI, párrafos 3–5. M7 advierte ahora que algunas señales CDI–bobina pueden ser AC pulsantes y variar con RPM; exige validar compatibilidad de interfaz para el modelo exacto.
+- Backup M7 blob: `e5d6dcbb1d7c6c84c4e3a210d36791a56e2db57d`; auditoría y plan específicos creados.
+- Diff y Code Review focalizado PASS; Beta visual pendiente. No se añadieron puntos de corte ni pines universales.
