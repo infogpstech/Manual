@@ -312,3 +312,16 @@
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
 
 
+
+## MAN-CP-MAN-CONTENT-PARITY-PART-III-PREINSTALL-001 — cierre estático (2026-12-05)
+- HEAD previo a esta etapa: `62e09507038b3cde5ae8dedda9a9ec979ca99ec2`; rama `redesign/manual-ux-2026-11-30`; `main` no modificada.
+- Auditoría/plan: `256bbe52323be1fdcba92048ae509aeb8108f402` / `ddb8b4f59ac1e514943837ecbf5af52108afc93a`; cierre de auditoría/plan: `3c43222bbea8bebedd3d4fed01d317af31e7d60e` / `7cef89dffdae3fba20cfec9c1239c2715730c5a1`.
+- Respaldos inmutables: M3 `5973ec12135cc5ed603680f1ee6393ad7cf44d41`; M5 `94901a907a0986001a7b9e0efb8d795a68903040`.
+- M3 commit `a0cea03696a62249ccd1bdbb789096dfbc3574fb`: desconexión de batería deja de ser una prohibición absoluta; se indica no desconectar automáticamente y consultar procedimiento OEM según tarea, distinguir mediciones energizadas/aislamiento y respetar límites SRS/airbag/líneas sensibles. Se conservan advertencias específicas Honda y escalamiento sin conducir el vehículo.
+- M5 commit `620c60ecf4136b7b28571f7e50cfa7a9c7f2ca4e`: añadido criterio para no identificar CAN/coaxial/fibra óptica solo por apariencia; confirmar etiquetas/conectores/diagrama OEM y detener/escalar si no hay certeza.
+- Cobertura sin cambios: 12/24 V, serie/paralelo y capacidad Ah, medición con multímetro y selección de relé por voltaje. No se adopta el brillo del probador de línea como medición.
+- Code Review: PASS; diff limitado a un párrafo M3 y un elemento de lista M5. HTMLParser en ambos fragmentos: PASS. Beta de navegador/vehículo y validación OEM concreta: pendiente.
+- Registros: tareas `35f95e7302ffefd09c2bae511bb49e3441f9fd73`; Beta `55ecddaf11e4351d926901373ef0b9abe29faa68`; matriz `61f1d478f60f75fc78021118f20194fbe52f6768`; changelog `4e8f5214bb286e7f6b994957b914efe0afc79a82`.
+- **Siguiente:** Parte III, sección VII — desmontaje de paneles y ensamble de arnés. Cotejar herramientas plásticas, clips/tornillos, conectores, almacenamiento de piezas, daños accidentales, configuración de arnés y conexiones principales; mantener restricciones de SRS, CAN, especificaciones OEM y no generalizar colores/pinouts.
+- Checkpoint actualizado desde HEAD `4e8f5214bb286e7f6b994957b914efe0afc79a82`.
+
