@@ -23,3 +23,13 @@
 3. Recuperar y visualizar `m3_testigos_tablero_compacto.webp`: pendiente; la respuesta base64 fue truncada.
 4. Recuperar image25/image26/image27–image30 directamente del DOCX y comparar cada original con el asset M3: pendiente.
 5. Revisar orden, procedencia y responsive: pendiente.
+
+
+## Cotejo visual primario DOCX — resultado (2026-12-05)
+1. Recuperar image25–image30 desde el artifact fuente y verificar hash/tamaño: completado.
+2. Comparar image25 con el WebP candidato generado desde el PNG primario: completado; siete testigos y precaución conservados, decodificación/RIFF PASS.
+3. Comparar image26 con el recurso M3 de inspección interior: correspondencia visual confirmada.
+4. Comparar image27–image30 con los grupos M3; duplicados image27=image29 e image28=image30 confirmados y no duplicados: completado.
+5. Cotejo visual primario: COMPLETADO. No se requieren cambios de contenido HTML ni incorporación duplicada de figuras.
+6. Publicar el WebP de image25 y verificar el asset en GitHub: pendiente; el archivo productivo aún es el blob truncado.
+7. Ejecutar revisión responsive real móvil/escritorio: pendiente.
