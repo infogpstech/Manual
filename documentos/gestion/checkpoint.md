@@ -1568,3 +1568,11 @@
 - Auditoría/plan: `Auditoria_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md` / `Plan_MAN-PARTE-VII-BATTERY-IGN-TRIAL-001.md`.
 - Backup M8: blob `8e2760edec760546ff3ef772affdaad57bae9bb1`.
 - Próximo: implementar el bloque sin instrucciones de conexión física y sin cambiar configuración permanente por defecto.
+
+
+## MAN-CP-MAN-PARTE-VII-BATTERY-IGN-TRIAL-001 — migración completada (2026-12-06)
+- HEAD de implementación: `0d635eb5bc6bc2b39f7637848b1aecda61611eb4`; auditoría/plan: `ae8a06e0bb7ba530591dafcbf67a003e6853f8ea` / `55f2626f5a62af9c346b232fe40e9ce8c97ed067`.
+- M8 §8.4.4 incorpora prueba temporal y autorizada de alimentación por ignición, coordinación con Monitoreo, efectos sobre funciones de estacionamiento/alertas y restauración final.
+- Backup M8: blob `8e2760edec760546ff3ef772affdaad57bae9bb1`; comparación exacta PASS al retirar el bloque agregado.
+- Code Review focalizado PASS. Beta visual/práctica pendiente; no se declara prueba física ni QA de navegador.
+- Siguiente: continuar triage de los bloques de Parte VII sobre diagnóstico de descarga de batería y periféricos, separando cobertura existente, omisiones reales y recomendaciones incompatibles con las normas del manual.
