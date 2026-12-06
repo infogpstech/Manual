@@ -1004,3 +1004,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — cierre de cobertura textual M2 Parte I
 - Se verificó que M2 ya contiene los dos puntos de Parte I documentados en MAN-CONTENT-PARITY-PART-II-002 y -003: criterio de obsolescencia por red 2G y cotejo del arnés con la infografía GV300 exacta antes de energizar.
 - Se cerraron ambas auditorías sin cambios productivos adicionales.
+
+
+## 2026-12-06 — M12 estructura fuente y revisión PDF Dashcam
+- Se preparó la restitución de encabezados fuente 01–06 y subsecciones 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento en M12.
+- Se identificó un medio PDF único en página 15 (`p015_img002_xref146.png`, 7,885 bytes) que aún debe inspeccionarse. El bloque genérico `Consideraciones finales` del integrador no es una extracción comprobada del PDF.
+- Se añadió al workflow un artefacto selectivo de medios PDF únicos de GPS Tracker ST y Dashcam para evitar descargar el paquete completo.

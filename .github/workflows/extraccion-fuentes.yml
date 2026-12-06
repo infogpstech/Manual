@@ -192,6 +192,44 @@ jobs:
           retention-days: 5
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
+      - name: Prepare unique embedded images from device PDFs
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          from shutil import copy2
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          output = Path("extraccion/seleccionada/device-pdf-unique-media")
+          output.mkdir(parents=True, exist_ok=True)
+          wanted = {"GPS Tracker ST.pdf", "Dashcam_JC371_Manual_v2.pdf"}
+          selected = []
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter="\\t"):
+                  if row["documento"] not in wanted or row["tipo"] != "PDF_EMBEDDED":
+                      continue
+                  if row["estado"] != "EXTRAIDA_UNICA_VERIFICADA":
+                      continue
+                  source = Path(row["medio"])
+                  if not source.is_file():
+                      raise SystemExit(f"Missing PDF media: {source}")
+                  target_name = Path(row["documento"]).stem + "__" + source.name
+                  copy2(source, output / target_name)
+                  selected.append({**row, "archivo_publicado": target_name})
+          if not selected:
+              raise SystemExit("No unique embedded images found in GPS/Dashcam PDFs")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter="\\t")
+              writer.writeheader()
+              writer.writerows(selected)
+          print(f"Device PDF unique media: {len(selected)} images")
+          PY
+      - name: Publish unique embedded images from device PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: device-pdf-unique-media
+          path: extraccion/seleccionada/device-pdf-unique-media/
+          if-no-files-found: error
+          retention-days: 5
       - name: Integrate verified image16 and image17 into M3
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_infografia_m3.py

@@ -782,3 +782,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar definición de unidades descontinuadas con obsolescencia de red (ejemplo 2G) y flujo de reemplazo/reporte.
 - [x] Confirmar cotejo del arnés GV300 con infografía lateral de la unidad exacta antes de energizar.
 - [ ] Comparación visual manual de estos recursos con el Word/PDF, reservada para la fase auditor/editor posterior a la migración integral.
+
+
+### MAN-DASHCAM-STRUCTURE-001 / MAN-DASHCAM-PDF-P15-001
+- [ ] Confirmar publicación de los encabezados 01–06 y subsecciones 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento.
+- [ ] Inspeccionar el medio único del PDF Dashcam página 15 y decidir si contiene información que deba migrarse.
+- [ ] Revisar los 14 medios PDF únicos de GPS Tracker ST y Dashcam frente a sus módulos.
+- [ ] No marcar la migración PDF Dashcam completa hasta documentar el recurso de página 15.

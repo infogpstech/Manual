@@ -635,3 +635,11 @@
 - Auditorías MAN-CONTENT-PARITY-PART-II-002 y -003 cerradas como cobertura textual presente; sin cambios productivos.
 - En el mismo lote, M3/M5 fueron armonizados con la recomendación de no desconectar la batería de forma general; commit `ed3d27dcab6921cc126cd74a8087bcddbaa28edd`.
 - La auditoría visual global sigue pospuesta hasta terminar la migración integral.
+
+
+## MAN-CP-M12-PDF-P15-001 — continuidad (2026-12-06)
+- M12: se preparó la restitución de encabezados 01–06 y subsecciones 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento.
+- El PDF Dashcam página 15 contiene un medio único `p015_img002_xref146.png` (7,885 bytes; SHA-256 `544394cb2c45fbfdb46d2379b43570b352d65b6c41d0b1f277bd7ed0e2bb14aa`). Pendiente inspección; no se atribuye aún al PDF el bloque genérico de consideraciones finales del integrador.
+- Se añadió artefacto selectivo para medios PDF únicos de ST/Dashcam.
+- Próximo: confirmar workflow, inspeccionar los 14 medios únicos PDF de ambos manuales de dispositivo y migrar contenido faltante.
+- La auditoría visual global permanece aplazada hasta cerrar todas las fuentes.

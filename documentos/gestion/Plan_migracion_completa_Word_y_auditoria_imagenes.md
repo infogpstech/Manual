@@ -192,3 +192,10 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - Los dos PDF históricos estaban excluidos porque el extractor solo recorría el directorio raíz de fuentes.
 - Se actualizan los cuatro scripts para recorrer subdirectorios, conservar nombres únicos, mapear todos los medios y comparar todos los TXT PDF/DOCX con los marcadores eliminados.
 - Próximo paso: ejecutar workflow y comprobar presencia de 14 archivos de texto fuente, resumen de paridad por archivo, inventario de medios y OCR por página. Los estados automáticos siguen siendo candidatos que requieren cotejo humano.
+
+
+## Dashcam / GPS Tracker — cotejo de medios PDF únicos (2026-12-06)
+- Se identificó un recurso único incrustado en página 15 del PDF Dashcam; pendiente inspección y posible integración.
+- El integrador M12 actual procesa DOCX, no PDF. El bloque de consideraciones finales se considera texto editorial provisional hasta cotejarlo con el medio PDF.
+- Workflow actualizado para publicar los medios PDF únicos de ST/Dashcam de forma selectiva.
+- M12 recibe los encabezados fuente faltantes para conservar la jerarquía 01–06 y las subsecciones 1.2, 4.1 Avisos y 4.7 Pruebas de funcionamiento.

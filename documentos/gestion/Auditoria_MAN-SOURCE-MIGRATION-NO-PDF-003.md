@@ -73,3 +73,10 @@
 
 ## 5. Decisión de auditoría
 Auditoría completada sin modificar archivos productivos. Se autoriza iniciar el plan por fases. Primera implementación productiva: M11, sustitución de los dos visores PDF por recursos estáticos extraídos y accesibles. Después, integración modular de Dashcam como M12, sin fijar la ubicación controvertida, y continuación de la matriz Word→HTML de los siete documentos.
+
+
+## Rectificación de trazabilidad PDF Dashcam (2026-12-06)
+- El integrador `scripts/integrar_dashcam_jc371.py` genera M12 a partir del DOCX y agrega un bloque genérico `Consideraciones finales`; no extrae ni procesa el PDF.
+- La página 15 del PDF Dashcam contiene un medio incrustado único `p015_img002_xref146.png` (7,885 bytes; SHA-256 `544394cb2c45fbfdb46d2379b43570b352d65b6c41d0b1f277bd7ed0e2bb14aa`). Su contenido aún no ha sido inspeccionado.
+- Por tanto, la afirmación previa de que el contenido de página 15 estaba recuperado no está demostrada. El bloque genérico se conserva provisionalmente, pero no se presenta como contenido extraído de PDF hasta cotejar la imagen.
+- Se añadió un artefacto selectivo para inspeccionar imágenes PDF únicas de ST/Dashcam. Pendiente validar y migrar el recurso si aporta contenido técnico.

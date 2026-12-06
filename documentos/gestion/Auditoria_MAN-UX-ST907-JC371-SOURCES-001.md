@@ -87,3 +87,11 @@ Fuentes:
 - Los dos recursos se recuperaron del artefacto `fuentes-extraidas`; sus hashes SHA-256 coinciden con los registrados.
 - QA responsive/navegación/axe PASS 69/69 (run 47200306280); Pages build 47201395343 SUCCESS.
 - Las capturas headless muestran los iframes PDF en blanco. Se conserva el PDF y sus enlaces directos hasta verificar el visor en navegador real/Beta; no se presume fallo de renderizado solo por headless.
+
+
+## Ajuste estructural M12 y hallazgo PDF página 15 (2026-12-06)
+- Se preparó la restitución de la jerarquía fuente en M12: 01 Descripción General, 1.2 Indicación de luces LED, 02 Componentes, 03 Información de operación, 04 Instalación, 4.1 Avisos, 4.7 Pruebas de funcionamiento, 05 Funciones Básicas y 06 Orden de trabajo.
+- Hallazgo PDF: página 15 contiene un medio incrustado único `p015_img002_xref146.png`, 7,885 bytes, SHA-256 `544394cb2c45fbfdb46d2379b43570b352d65b6c41d0b1f277bd7ed0e2bb14aa`, con contexto `Consideraciones finales`. El texto extraído de esa página no contiene texto independiente adicional.
+- El integrador Dashcam actual no lee el PDF directamente; el bloque `Consideraciones finales` que añade es texto editorial, no una transcripción comprobada del PDF. No se debe atribuir al PDF hasta revisar el medio de página 15.
+- Se amplía el workflow para publicar selectivamente los medios PDF únicos de GPS Tracker ST y Dashcam, sin descargar el artefacto masivo.
+- Pendiente: inspeccionar los 14 medios únicos PDF de los manuales de dispositivo, determinar si image15 añade contenido visual, y ajustar M12 solo si procede. El cotejo visual final sigue aplazado.

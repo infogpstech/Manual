@@ -252,3 +252,15 @@ Base protegida: `main` (NO MODIFICAR).
 - MAN-CONTENT-PARITY-PART-II-002: cobertura confirmada en M2 para retiro de catálogo y obsolescencia de red (ejemplo 2G); flujo de reemplazo/reporte presente.
 - MAN-CONTENT-PARITY-PART-II-003: cobertura confirmada en M2 para cotejar el arnés con la infografía lateral exacta antes de energizar y confirmar etiqueta/ficha de variante.
 - Ambas auditorías se cierran como cobertura textual presente; no se alteran pinouts ni imágenes. La comparación visual global sigue pospuesta.
+
+
+## MAN-DASHCAM-PDF-P15-001 — completar cotejo del PDF Dashcam (2026-12-06)
+- **Estado:** pendiente de inspección del recurso PDF único.
+- PDF página 15 contiene `p015_img002_xref146.png`, 7,885 bytes, SHA-256 `544394cb2c45fbfdb46d2379b43570b352d65b6c41d0b1f277bd7ed0e2bb14aa`.
+- El integrador M12 no procesa el PDF; el texto `Consideraciones finales` fue añadido manualmente y no está verificado contra la imagen.
+- Workflow actualizado para publicar 14 medios PDF únicos de GPS Tracker ST/Dashcam en artefacto selectivo.
+- Próximo: inspeccionar los medios; integrar el contenido útil de la página 15, si lo hay, y documentar duplicados/elementos decorativos con evidencia.
+
+## MAN-DASHCAM-STRUCTURE-001 — restituir encabezados fuente (2026-12-06)
+- Se preparó M12 con los encabezados fuente 01–06, 1.2 Indicación de luces LED, 4.1 Avisos y 4.7 Pruebas de funcionamiento, que faltaban como encabezados explícitos aunque parte del contenido estaba presente.
+- Pendiente confirmar publicación del HTML y verificar que todos los bloques de prueba permanezcan bajo la sección 4.7.
