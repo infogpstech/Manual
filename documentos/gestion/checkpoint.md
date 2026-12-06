@@ -676,3 +676,12 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-DEVICE-PDF-MEDIA-001 — cierre (2026-12-06)
+- Inventario y artefactos confirmados en run `47674695819`: 43 medios PDF únicos (38 Dashcam, 5 ST-907), medios DOCX originales y trazabilidad de 14 fuentes publicados.
+- M11: fotografía interna ST-907 añadida desde PDF p.1 image1 con SHA-256 verificado; diagrama de arnés, tabla de pines, registro R2 y prueba de ubicación ya están presentes. Commit `0472e663a16711a89f550e21023afbfdd470a45d`.
+- M12: 28 recursos técnicos únicos del PDF Dashcam están representados en 28 assets WebP únicos (29 referencias); se excluyen dos logos y ocho recursos negros/transparentes sin contenido útil. El texto de Consideraciones finales PDF p.15 está migrado. Commit `e492fe9ab3497bdeefd7510997113395890f898f`.
+- Dashcam DOCX 69 bloques / PDF 56; los dos candidatos 1.2 LED están cubiertos. ST DOCX 7 / PDF 8; sin omisiones candidatas pendientes.
+- Run Pages build/deploy `47674857613` SUCCESS.
+- Siguiente: continuar cotejo/migración de las siete partes Word, PDF consolidado y dos PDF históricos. No iniciar auditoría visual global hasta cerrar las 14 fuentes.

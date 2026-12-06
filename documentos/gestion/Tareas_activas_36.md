@@ -290,3 +290,11 @@ Base protegida: `main` (NO MODIFICAR).
 - Texto, tablas e imágenes se trasladan en contexto; 29 referencias visuales, 28 medios WebP únicos.
 - Auditoría: documentos/gestion/Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md.
 - Ubicación de montaje pendiente de validación; OBD2 opcional; SOS/relé remoto excluidos.
+
+
+## MAN-DEVICE-PDF-MEDIA-001 — cierre migración ST-907 / Dashcam (2026-12-06)
+- **Estado: MIGRACIÓN DE MEDIOS COMPLETADA.** Run `47674695819` SUCCESS; artefactos selectivos PDF, DOCX y trazabilidad publicados.
+- M11: imagen interna ST-907 incorporada desde PDF p.1 image1 (SHA-256 verificado); diagrama de arnés y formulario representados. Se excluyen logo, recurso negro y formulario manuscrito duplicado. Commit `0472e663a16711a89f550e21023afbfdd470a45d`.
+- M12: 28 recursos visuales técnicos del PDF representados en 28 assets WebP únicos (29 referencias HTML); se excluyen dos logos y ocho recursos negros/transparentes sin contenido. Texto final de PDF p.15 integrado. Commit `e492fe9ab3497bdeefd7510997113395890f898f`.
+- Dashcam DOCX 69 bloques / PDF 56; candidatos automáticos de omisión 1.2 LED presentes en M12. ST DOCX 7 / PDF 8; contenido cubierto en M11.
+- Pages build/deploy run `47674857613` SUCCESS. No iniciar todavía auditoría visual/editorial global; continuar con las fuentes generales e históricas pendientes.

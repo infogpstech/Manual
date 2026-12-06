@@ -94,3 +94,10 @@ Auditoría completada sin modificar archivos productivos. Se autoriza iniciar el
 - Recurso fuente: `p001_img001_xref35.jpeg`, 8,924 bytes, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`.
 - La imagen del arnés ya está representada en M11; el logotipo es decorativo; la imagen negra de página 2 no aporta contenido; el formulario lleno se considera representado por el formulario de trabajo sin datos manuscritos.
 - La inspección visual final se mantiene pendiente.
+
+
+## Verificación final de la migración ST-907 (2026-12-06)
+- Se integró la fotografía interna del dispositivo desde el recurso incrustado PDF p.1 image1 con hash SHA-256 verificado.
+- El diagrama de arnés y el formulario de orden de trabajo ya están presentes; el formulario manuscrito del PDF se representa mediante el formulario de trabajo sin datos de ejemplo.
+- Se cotejaron las cinco imágenes PDF únicas: imagen interna y arnés migrados; logo, imagen negra y duplicado del formulario se excluyen justificadamente.
+- Integrador ST-907 SUCCESS y commit publicado `0472e663a16711a89f550e21023afbfdd470a45d`.

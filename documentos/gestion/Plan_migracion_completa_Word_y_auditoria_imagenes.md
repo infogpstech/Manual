@@ -206,3 +206,11 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 - Se integra la fotografía interna del ST-907 cuando se confirme la ejecución del integrador; se omiten logo, imagen negra sin información y formulario manuscrito ya representado por la plantilla sin datos.
 - Los 38 medios PDF Dashcam deben compararse con los medios Word y las imágenes actuales de M12. La cobertura no se da por cerrada solo por tener 29 referencias HTML.
 - El integrador M12 debe preservar la jerarquía de secciones fuente 01–06 y sus subsecciones en cada regeneración.
+
+
+## Cierre de lote — GPS Tracker ST y Dashcam JC371 (2026-12-06)
+- Se cierra la migración de texto y medios de los dos manuales de dispositivo: M11 y M12.
+- Evidencia: extracción/integración run `47674695819` SUCCESS; Pages build/deploy run `47674857613` SUCCESS; commits M11 `0472e663a16711a89f550e21023afbfdd470a45d` y M12 `e492fe9ab3497bdeefd7510997113395890f898f`.
+- M12 cubre los 28 medios técnicos únicos PDF; se excluyen justificadamente dos logos y ocho recursos negros/transparentes sin contenido. Consideraciones finales PDF p.15 integradas.
+- M11 integra la fotografía interna ST-907 y mantiene diagrama, tabla de pines, registro R2 y prueba limitada a ubicación.
+- Siguiente lote: revisar fuentes generales e históricas y resolver candidatos de omisión reales. No comenzar todavía la auditoría/editoría visual global.

@@ -812,3 +812,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### M11 — imagen interna ST-907 desde PDF
 - [ ] Confirmar que la imagen interna del equipo corresponde al recurso PDF original y se muestra correctamente.
 - [ ] Verificar que el diagrama de arnés y el formulario siguen presentes sin visor PDF.
+
+
+### M11/M12 — cierre de migración de manuales de dispositivo
+- [x] Cotejar 38 medios PDF únicos Dashcam con 33 imágenes raster Word y 29 referencias HTML; 28 recursos técnicos únicos están representados en M12.
+- [x] Documentar exclusión de dos logotipos y ocho recursos negros/transparentes sin información visual útil.
+- [x] Confirmar texto de Consideraciones finales PDF p.15 en M12.
+- [x] Incorporar fotografía interna del ST-907 desde PDF p.1 image1 con SHA-256 verificado.
+- [x] Confirmar diagrama de arnés, registro R2, tabla de pines y prueba de monitoreo limitada a ubicación en M11.
+- [x] Confirmar candidatos automáticos 1.2 LED en M12.
+- [x] Verificar integradores y Pages build/deploy exitosos.

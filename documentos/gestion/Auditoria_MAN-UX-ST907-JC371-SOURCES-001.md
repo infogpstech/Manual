@@ -103,3 +103,10 @@ Fuentes:
 - El logotipo y la imagen negra sin información no se incorporan como contenido técnico.
 - Dashcam: 38 medios únicos requieren comparación con los medios Word; no se declara cobertura PDF completa.
 - Los encabezados M12 añadidos manualmente fueron reemplazados por el integrador automático. Se actualiza el script para inyectarlos de forma persistente en cada generación; publicación pendiente del siguiente workflow.
+
+
+## Cotejo final de medios PDF y Word (2026-12-06)
+- M11 contiene la fotografía interna del ST-907 procedente del medio PDF p.1 image1, con SHA-256 verificado. El arnés y formulario se mantienen; el formulario manuscrito no se duplica.
+- M12 contiene 28 recursos visuales únicos (29 referencias HTML). Los 28 medios técnicos del PDF Dashcam están representados; dos logos y ocho elementos negros/transparentes sin contenido útil se excluyen.
+- Texto ST-907: 7 bloques DOCX y 8 PDF; sin candidatos de omisión pendientes. La tabla de pines, alimentación independiente, registro R2 y prueba de ubicación están en M11.
+- Publicación confirmada: M11 commit `0472e663a1677bdeefd7510997113395890f898f`; M12 commit `e492fe9ab3497bdeefd7510997113395890f898f` (ver commits de rama para SHA exacto); Pages build/deploy SUCCESS.

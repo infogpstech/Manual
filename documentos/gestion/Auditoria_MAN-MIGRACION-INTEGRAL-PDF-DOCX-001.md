@@ -117,3 +117,12 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - M12: los 38 medios únicos del PDF deben cotejarse con los medios DOCX y las 29 referencias actuales; varios son diagramas/fotos técnicos que podrían no estar representados.
 - Se amplía el workflow para publicar también los medios DOCX originales de ST/Dashcam, permitiendo comparación directa sin descargar el artefacto completo.
 - El integrador M12 fue actualizado para restituir la jerarquía fuente en cada ejecución; la generación anterior había reemplazado los encabezados insertados manualmente.
+
+
+## Cierre de migración de manuales de dispositivo ST-907 / Dashcam (2026-12-06)
+- Run `47674695819` generó extracción e inventarios selectivos con éxito; 43 recursos PDF únicos (38 Dashcam, 5 ST-907) y los medios Word originales están disponibles para comparación.
+- M12: 29 referencias HTML / 28 recursos WebP únicos. Los 28 recursos técnicos del PDF Dashcam están representados; se excluyen dos logotipos y ocho recursos negros/transparentes sin información visual. El texto de Consideraciones finales del PDF p.15 sí está integrado.
+- M11: imagen interna ST-907 extraída del PDF e integrada con SHA-256 verificado; el diagrama de arnés y formulario de orden ya estaban representados. Se excluyen logo, imagen negra y duplicación del formulario manuscrito.
+- Cotejo textual: Dashcam DOCX 69 bloques / PDF 56; los candidatos de omisión 1.2 LED están en M12. ST DOCX 7 / PDF 8; no hay omisiones candidatas automáticas y los pines/registro/prueba de ubicación están en M11.
+- Commits: M12 `e492fe9ab3497bdeefd7510997113395890f898f`; M11 `0472e663a16711a89f550e21023afbfdd470a45d`. Pages build/deploy `47674857613` SUCCESS.
+- Esta evidencia cierra únicamente la migración de fuentes de dispositivo; no equivale al cierre de las 14 fuentes ni a la auditoría visual global.
