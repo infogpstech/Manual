@@ -60,3 +60,5 @@ ABIERTA. Inventario de brechas completado; migración visual y verificación de 
 - Se añadieron pies que aclaran que las imágenes identifican el mando o muestran un ejemplo, pero no sustituyen el diagrama de la variante atendida.
 - Verificación estática posterior: 17 referencias de imagen únicas; 0 recursos inexistentes; div 35/35, p 65/65 y figure 6/6.
 - Estado sigue ABIERTA: faltan las figuras fuente específicas de bomba, relés/fusibles de ignición, BCM, bloqueo de arranque y señal de ahogador/CDI, entre otras. No se considera completada la migración de Parte V.
+
+- Nota adicional de cotejo: M7 ahora deja constancia de una discrepancia interna en la fuente L200: el párrafo 268 menciona que no se haga puente 30–86, mientras el párrafo 288 indica que 85 y 30 ya no comparten puente. No se corrigió por inferencia; queda pendiente cotejar la figura original y el diagrama exacto. Commit M7: deb9586f01fcd6d92e47421d19a8920fe77f5b5b.
