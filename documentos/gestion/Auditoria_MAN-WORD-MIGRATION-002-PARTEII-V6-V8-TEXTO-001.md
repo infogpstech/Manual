@@ -39,3 +39,11 @@
 - La imagen `m3_testigos_tablero_compacto.webp` no pudo visualizarse: la respuesta base64 recibida quedó truncada respecto del tamaño declarado en el encabezado RIFF/WebP. No se declara inspección visual de ese recurso.
 - Límite: las diapositivas 9–10 son referencia derivada, no los PNG originales image25–image30 del DOCX. Por tanto, no demuestran paridad exacta de los medios primarios, orden ni procedencia.
 - Estado: correspondencia visual secundaria confirmada para image26 y grupos image27–image30 en el nivel de recursos/tema; image25 y cotejo primario del DOCX siguen pendientes. Sin cambios productivos.
+
+
+## Cotejo visual primario DOCX — 2026-12-05
+- Se recuperó el artifact de medios `15933803623` del run de extracción y se extrajo directamente `Manual Borrador_parte II.docx_media/image25.png`: 148,181 bytes, 889×523, SHA-256 `e465472c14e16dfd91019d3d76a0aa5ad5bb30ba39c7db5e65540183e3444609`.
+- Se reconstruyó el candidato `m3_testigos_tablero_compacto.webp` desde ese PNG primario: 33,328 bytes, SHA-256 `34993f9c6f61961aa42478df4864379851365a22d39e49cac8fdfd3e0f1231ae`; decodificación, dimensiones y RIFF correctos. Comparación visual: siete indicadores y precaución integrados preservados; no se usó la presentación derivada.
+- image26 corresponde al bloque/diagrama de inspección interior ya representado por `m1_inspeccion_de_vehiculo_12.png`. image27=image29 son duplicados exactos y se corresponden con el grupo ya representado por `m1_inspeccion_de_vehiculo_14.png`; image28=image30 son duplicados exactos y se corresponden con `m1_inspeccion_de_vehiculo_15.png`. No se requiere duplicar medios.
+- **Resultado:** cotejo visual primario de image25–image30 COMPLETADO; orden y correspondencia visual con recursos existentes confirmados. No se modifica HTML/CSS. El archivo WebP productivo continúa corrupto hasta que se publique el candidato verificado; por tanto, no se declara reparación productiva.
+- Beta responsive móvil/escritorio sigue pendiente; esta revisión estática de fuente no equivale a prueba en navegador.
