@@ -330,3 +330,10 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - Lotes 1 y 2: 120/231 candidatos revisados.
 - 119 cubiertos o migrados; 1 retenido por privacidad/aviso (instrucción de ocultamiento del micrófono).
 - Quedan 111 candidatos; siguiente lote 121–180.
+
+
+## Triage textual Parte VII — avance acumulado
+
+- Lotes 1–3: 180/231 candidatos revisados.
+- 179 cubiertos o migrados; 1 retenido por privacidad/aviso.
+- Quedan 51 candidatos; siguiente lote 181–231.

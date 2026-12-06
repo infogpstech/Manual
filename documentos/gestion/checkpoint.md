@@ -1757,3 +1757,10 @@
 - Acumulado: 120/231; 119 cubiertos/migrados y 1 retenido por privacidad (micrófono oculto); 111 pendientes.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
 - Próximo: candidatos 121–180.
+
+
+## MAN-CP-MAN-PARTE-VII-TRIAGE-BATCH-001 — lote 3 (2026-12-06)
+- Candidatos 121–180 revisados; 60/60 tienen cobertura equivalente en M1–M12.
+- Acumulado: 180/231; 179 cubiertos/migrados y 1 retenido por privacidad; 51 pendientes.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
+- Próximo: candidatos 181–231.

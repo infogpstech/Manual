@@ -1650,3 +1650,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — triage textual Parte VII, lote 2
 - Se revisaron los candidatos 61–120; todos tienen cobertura equivalente o están integrados en M1–M9.
 - Acumulado: 120/231 revisados, 119 cubiertos/migrados y 1 retenido por privacidad; 111 pendientes.
+
+
+## 2026-12-06 — triage textual Parte VII, lote 3
+- Se revisaron los candidatos 121–180; todos tienen cobertura equivalente en los módulos actuales.
+- Acumulado: 180/231 revisados, 179 cubiertos/migrados y 1 retenido por privacidad; 51 pendientes.

@@ -115,3 +115,16 @@ Cada cambio productivo cuenta con respaldo exacto, auditoría, plan, registro de
 - El bloque de ocultamiento del micrófono del lote 1 sigue retenido por privacidad/aviso.
 - Resultado acumulado: **120/231 revisados; 119 cubiertos o migrados y 1 retenido por privacidad**. Quedan 111 candidatos para triage.
 
+
+
+## Triage textual Parte VII — lote prioritario 3 (candidatos 121–180)
+
+- Alcance: candidatos 121–180 de 231.
+- Resultado: 60/60 tienen cobertura equivalente en M1–M12; no se confirma una nueva omisión segura.
+- Diagnóstico de ubicación, pérdida de cobertura, retrasos y antena externa: cubierto en M2/M8.
+- Seguridad de conexiones, calibre, aislamiento, recorrido del arnés, empalmes y relés discretos: cubierto en M4/M5/M7.
+- Comprobación de batería: umbrales orientativos, sistema de carga, consumo, períodos de estacionamiento y trayectos cortos cubiertos en M8; las lecturas se presentan como orientativas y no como diagnóstico único.
+- Formularios Tracklink/ControlCar, comunicación con Monitoreo, recepción de fotografías y verificación funcional: cubierto en M3/M4/M12.
+- Retiro de dispositivos, restauración de circuitos y evaluación de unidad REC/soporte: cubierto en M6/M8/M9.
+- Resultado acumulado: **180/231 revisados; 179 cubiertos o migrados y 1 retenido por privacidad**. Quedan 51 candidatos para triage.
+

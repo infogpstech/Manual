@@ -224,3 +224,10 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] No duplicar secuencias LED, pinouts ni valores específicos de modelo.
 - **Acumulado:** 120/231 revisados; 119 cubiertos/migrados y 1 retenido por privacidad; 111 pendientes.
 - **Siguiente:** candidatos 121–180.
+
+
+### MAN-PARTE-VII-TRIAGE-BATCH-001 — lote 3
+- [x] Revisar candidatos 121–180.
+- [x] Confirmar cobertura en M2/M3/M4/M5/M6/M7/M8/M9/M12 para diagnóstico, batería, sistema de carga, arnés, documentación, monitoreo y retiro.
+- **Acumulado:** 180/231 revisados; 179 cubiertos/migrados y 1 retenido por privacidad; 51 pendientes.
+- **Siguiente:** candidatos 181–231.

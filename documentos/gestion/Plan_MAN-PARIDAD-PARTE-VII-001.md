@@ -33,3 +33,11 @@ Revisar candidatos 61–120, manteniendo prioridad a brechas técnicas no cubier
 - Acumulado: 120/231 revisados; 119 cubiertos/migrados y 1 retenido por privacidad.
 - Pendientes: 111.
 - Próximo: candidatos 121–180.
+
+
+## Lote 3 completado
+
+- Candidatos 121–180: 60 revisados; todos tienen cobertura equivalente en M1–M12.
+- Acumulado: 180/231 revisados; 179 cubiertos/migrados y 1 retenido por privacidad.
+- Pendientes: 51.
+- Próximo: candidatos 181–231.
