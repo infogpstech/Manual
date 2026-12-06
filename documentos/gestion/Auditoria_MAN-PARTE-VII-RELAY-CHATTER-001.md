@@ -37,3 +37,14 @@ La inspección de M7 confirma que el módulo explica los terminales y las config
 - Blob exacto previo de M7: `26dad755f40d03a6dba967e23123c6d09deea433`.
 - La comparación de contenido se realizó sobre M7 completo y los bloques fuente 509–521.
 - No se ha modificado el módulo durante esta auditoría.
+
+
+## Cierre de implementación — 2026-12-06
+
+- Implementación: commit `63973e5c3e0af8fa024ff0a49a2a563cb90ac96a`; archivo `modulos/modulo7.html`.
+- Se añadió diagnóstico del zumbido/vibración por ciclo repetitivo de la bobina, revisión con sistema apagado y verificación de conmutación estable, ausencia de vibración/calentamiento y recuperación del circuito al desactivar el bloqueo.
+- La corrección quedó condicionada al diagrama del fabricante, esquema del relé y configuración real; no se trasladó como regla universal la inversión de extremos de la fuente.
+- Comparación contra el respaldo blob `26dad755f40d03a6dba967e23123c6d09deea433`: PASS. Al retirar el bloque añadido, el archivo resultante coincide exactamente con el contenido previo; no hay cambios fuera de alcance.
+- Code Review focalizado: PASS, sin bloqueantes. Se verificó ubicación dentro de §7.1, coherencia con las advertencias de M7 y ausencia de cambios en diagramas, pines o configuraciones existentes.
+- Validación Beta visual/práctica: pendiente. No se declara prueba física ni QA de navegador.
+- **Estado:** migración textual implementada; revisión estática completada.
