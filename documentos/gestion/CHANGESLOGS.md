@@ -1214,3 +1214,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - scripts/integrar_medios_pdf_m4_m7.py: añade validación por bytes/SHA para la fotografía histórica del interruptor (p.25) y el diagrama de relé «No es necesario cortar ningún cable» (p.73).
 - El integrador agrega las figuras de forma idempotente, en los apartados de identificación 12V+/ACC/IGN/START y señal Shock, respectivamente.
 - modulos/modulo7.html y assets/images se actualizarán automáticamente al ejecutar el integrador.
+
+
+| 2026-12-03 | modulos/modulo12.html, assets/images/dashcam_*.webp, Auditoria_MAN-MODULE-JC371-IMPLEMENTATION-001.md, checkpoint.md, Tareas_activas_36.md | MAN-MODULE-JC371-001 | Se integra contenido DOCX JC371 en M12 con imágenes contextualizadas; QA pendiente. |
