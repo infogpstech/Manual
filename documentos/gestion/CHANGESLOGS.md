@@ -1660,3 +1660,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — cierre de triage textual Parte VII
 - Se revisaron y clasificaron los 231 candidatos automáticos de Parte VII: 230 cubiertos/migrados o condicionados por modelo; 1 retenido por privacidad/aviso.
 - No se migra la instrucción de ocultamiento del micrófono.
+
+
+## 2026-12-06 — cierre de triage Parte I
+- Se revisaron los 52 candidatos vigentes de Parte I; una omisión ya migrada a M10, 48 cubiertos/no técnicos y dos validaciones técnicas abiertas (GV50LAU y diodo LED de probador).
+- Se corrige el conteo anterior de 53, que provenía de una extracción previa.

@@ -344,3 +344,10 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - Parte VII: 231/231 candidatos automáticos revisados; 230 cubiertos/migrados o clasificados por especificidad/no universalidad; 1 retenido por privacidad/aviso.
 - PDF consolidado: primera pasada de 288 candidatos automáticos revisada en cinco lotes; se detectó el candidato de modelo GV50LAU (bloques 54–56), pendiente de confirmación operativa y ficha OEM. No se añadirá su pinout hasta resolver esa dependencia.
 - El triage de las demás partes Word continúa; no se declara terminada la migración integral.
+
+
+## Cierre del triage Parte I
+
+- 52/52 candidatos vigentes revisados.
+- 1 omisión confirmada (Datos de instalación) ya migrada a M10; 48 cubiertos/no técnicos; 2 validaciones técnicas pendientes: GV50Lau/GV50LAU frente a GV58LAU y función interna del diodo LED de probadores digitales.
+- El conteo de 53 de una versión previa se corrige a 52 según el artefacto vigente.

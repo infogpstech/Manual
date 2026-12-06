@@ -238,3 +238,12 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Confirmar cobertura o migración para 230 candidatos.
 - [x] Registrar el bloque 9 como pendiente de privacidad/aviso; no migrar el requisito de ocultamiento del micrófono.
 - **Estado:** triage textual completado; 231/231 clasificados.
+
+
+## MAN-PARIDAD-PARTE-I-001 — triage textual completado
+- [x] Revisar los 52 candidatos vigentes de Parte I.
+- [x] Confirmar una omisión ya migrada a M10: «Datos de instalación».
+- [x] Confirmar cobertura de 48 candidatos en M1/M2/M3/M4/M5/M7/M8/M10 o clasificarlos como elementos sin contenido técnico.
+- [ ] Validar GV50Lau/GV50LAU frente a GV58LAU y ficha OEM (tarea `MAN-PDF-GV50LAU-VALIDATION-001`).
+- [ ] Validar la afirmación sobre el diodo LED interno de probadores digitales antes de migrarla.
+- **Estado:** triage de 52/52 completado; dos validaciones técnicas abiertas.

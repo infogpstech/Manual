@@ -7,7 +7,7 @@ Informe base: `word_html_parity.tsv` del artefacto `fuentes-texto-trazabilidad`.
 
 ## Resultado del cotejo dirigido
 
-El informe automatizado marcó 53 bloques de Parte I como `POSIBLE_OMISION`. Esa etiqueta representa candidatos de similitud, no omisiones confirmadas. El contraste manual de los grupos de contenido revisados arroja:
+El artefacto vigente `word_html_parity.tsv` marca 52 bloques de Parte I como `POSIBLE_OMISION`; el total de 53 citado en una versión anterior de esta auditoría corresponde a una extracción previa y queda corregido. Esa etiqueta representa candidatos de similitud, no omisiones confirmadas. El contraste manual de los grupos de contenido revisados arroja:
 
 | Grupo de fuente | Estado en el manual | Decisión |
 |---|---|---|
@@ -43,3 +43,17 @@ El encabezado «1.2. Protocolo ante Unidades Obsoletas» aparece como bloque ais
 - Los grupos de herramientas, multímetro, probadores y modelos GPS revisados cuentan con contenido equivalente en M2/M5.
 - Las diferencias GV50Lau/GV58LAU y la explicación del diodo LED quedan abiertas para validación con documentación técnica primaria.
 - No se declara terminada la paridad de los 53 candidatos automatizados; esta auditoría registra los grupos revisados y las decisiones verificables. Continúa el cotejo de los demás candidatos y de las otras fuentes.
+
+
+## Cierre del triage de candidatos — 2026-12-06
+
+- Candidatos vigentes en `word_html_parity.tsv`: **52/52 revisados**.
+- **1 omisión confirmada ya migrada:** término «Datos de instalación» en M10.
+- **48 candidatos cubiertos** por M1/M2/M3/M4/M5/M7/M8/M10 o correspondientes a encabezados, dedicatorias, direcciones y elementos sin desarrollo técnico.
+- **2 validaciones técnicas pendientes:**
+  1. GV50Lau/GV50LAU: determinar si es un modelo distinto, alias o error de rotulación frente a GV58LAU; se agrupa con `MAN-PDF-GV50LAU-VALIDATION-001`.
+  2. Explicación interna del diodo LED en probadores digitales: no migrar como función universal sin ficha del probador exacto.
+- El encabezado «Protocolo ante Unidades Obsoletas» no tiene desarrollo asociado; no se inventa procedimiento.
+- M1 ya cubre sincronización de tiempo y trilateración con terminología corregida; M2 cubre los modelos/pinouts vigentes; M5 cubre las limitaciones y riesgos de probadores.
+
+**Estado:** triage de Parte I completado; dos validaciones técnicas permanecen abiertas, sin bloquear el triage de otras partes.

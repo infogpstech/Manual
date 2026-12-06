@@ -284,3 +284,8 @@ Se completaron cinco migraciones textuales en esta continuidad (M4 §4.4.5, M4 �
 ## Candidato pendiente de validación — GV50LAU
 
 Antes de seguir migrando modelos, validar si GV50LAU permanece en inventario/servicio. Si está vigente, migrar su pinout en una subsección independiente y condicionada a la versión; si está descontinuado, registrar su exclusión o referencia histórica. No publicar instrucciones de conexión sin confirmación OEM.
+
+
+## Parte I — triage completado
+
+Los 52 candidatos vigentes de Parte I quedaron revisados. La única omisión confirmada ya se migró a M10 («Datos de instalación»). Se mantienen dos validaciones técnicas sin migrar: GV50Lau/GV50LAU frente a GV58LAU y la explicación del diodo LED interno de probadores digitales. No se inventa contenido para el encabezado de unidades obsoletas que no tiene desarrollo fuente.

@@ -1771,3 +1771,11 @@
 - 230 cubiertos/migrados o clasificados como específicos/no universales; 1 retenido por privacidad/aviso (micrófono oculto).
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-VII-001.md`.
 - Siguiente prioridad: triage de otras fuentes Word y del PDF consolidado; el candidato GV50LAU sigue pendiente de confirmación operativa/OEM.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-I-001 — cierre de triage (2026-12-06)
+- 52/52 candidatos vigentes de Parte I revisados; el total anterior de 53 era de una extracción previa y se corrige.
+- 1 omisión confirmada (Datos de instalación) ya migrada a M10; 48 candidatos cubiertos o no técnicos.
+- 2 validaciones abiertas: GV50Lau/GV50LAU vs GV58LAU y explicación del diodo LED interno de probadores digitales.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-I-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-I-001.md`.
+- Siguiente prioridad: continuar triage de Parte III y resolver en paralelo las validaciones técnicas sin generalizar pinouts.
