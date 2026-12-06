@@ -1265,3 +1265,13 @@
 - La fuente menciona soldadura con estaño; su uso no se universaliza y queda subordinado al estándar mecánico automotriz de M4 y al procedimiento aprobado.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-PRE-001/modulo2.html`, blob `b696311eb5c4d193cd5a9d3bd47f80d542a2a1e6`; auditoría y plan creados.
 - Próximo: añadir la preparación previa sin modificar pinouts ni convertir la soldadura en método general.
+
+
+## MAN-CP-M2-SPK-PRE-001 — implementación de preparación previa del parlante (2026-12-06)
+- Commit de auditoría/respaldo: `15e849cae7d7027964ecb15507fac3c96fad9f1c`.
+- M2 §2.3.4 permite preparar previamente los conductores de señal junto al arnés para trabajos fuera del taller, usando el método aprobado para los conductores y sin universalizar soldadura con estaño.
+- Se conserva sin cambios la verificación conductor-pin y aislamiento individual.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-PRE-001/modulo2.html`, blob `b696311eb5c4d193cd5a9d3bd47f80d542a2a1e6`.
+- Diff: un párrafo añadido; Code Review focalizado PASS; sin cambios ajenos.
+- No se ejecutó navegador ni Beta; validación visual pendiente.
+- Siguiente: continuar cotejo de contenido faltante de las fuentes generales.

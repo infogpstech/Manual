@@ -1492,3 +1492,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — completar alcance del sensor de nivel de combustible en M2
 - M2 §2.3.6 precisa compatibilidad documentada para GV300W/GV310LAU, condicionada a revisión exacta, uso poco frecuente y variabilidad de instalación/calibración.
 - No se añaden pinouts ni parámetros genéricos.
+
+
+## 2026-12-06 — preparación previa del arnés del parlante
+- M2 §2.3.4 incorpora la preparación previa de los conductores de señal para trabajos fuera del taller, condicionada al método de unión aprobado.
+- No se universaliza la soldadura; se mantienen pinouts y contenido existente.

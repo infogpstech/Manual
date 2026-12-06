@@ -17,3 +17,14 @@ Añadir una oración al bloque de conexión que permita preparar previamente el 
 
 ## Estado
 AUDITORÍA COMPLETADA; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+- M2 §2.3.4 incorpora la preparación previa de los conductores de señal junto al arnés cuando el trabajo se realiza fuera del taller.
+- El método de unión queda condicionado a la técnica aprobada para los conductores; no se universaliza la soldadura con estaño.
+- Se conserva el párrafo siguiente de verificación conductor-pin y aislamiento individual sin modificaciones.
+- Diff: un párrafo añadido; sin cambios de pinouts, imágenes, IDs, enlaces, estilos, JavaScript ni otras secciones.
+- Code Review focalizado: PASS; al retirar el párrafo nuevo se recupera exactamente el archivo previo.
+- Inspección estática: PASS. No se ejecutó navegador ni Beta.
+
+**Estado:** MIGRACIÓN TEXTUAL COMPLETADA; validación visual/Beta pendiente.

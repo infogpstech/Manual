@@ -1986,3 +1986,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Brecha confirmada: preparación previa de los conductores de señal unidos al arnés cuando el trabajo se realiza fuera del taller.
 - La fuente menciona soldadura; su aplicación queda subordinada al estándar mecánico automotriz de M4 y al procedimiento aprobado.
 - Backup exacto: `documentos/gestion/respaldo_MAN-M2-SPK-PRE-001/modulo2.html`; auditoría y plan creados.
+
+
+### Cierre MAN-M2-SPK-PRE-001 — preparación previa del arnés del parlante (2026-12-06)
+- [x] Incorporar la preparación previa de conductores de señal junto al arnés para trabajos fuera del taller.
+- [x] Condicionar el método de unión al procedimiento aprobado; no universalizar soldadura.
+- [x] Mantener la verificación conductor-pin y aislamiento individual existente.
+- [x] Diff acotado y Code Review focalizado PASS.
+- [ ] Validación visual/Beta.
+- **Estado:** migración textual completada; validación visual pendiente.
