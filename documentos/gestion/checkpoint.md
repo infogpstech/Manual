@@ -844,3 +844,11 @@
 - Run `47685114685`: los artefactos `historical-pdf-media` (37), `docx-media-verified` (221) y `docx-media-nonstandard` (10) se publicaron correctamente; el job terminó FAILURE al preparar `manual-assets-current` porque un `src` con espacio estaba codificado como `%20`.
 - Respaldo workflow: blob `40d84ea73c404aa5650f172b167e164a76374e6a`.
 - Corrección: usar `urllib.parse.unquote` para decodificar el atributo `src` antes de obtener el nombre del archivo. Repetir el workflow y confirmar los tres artefactos.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
