@@ -359,3 +359,10 @@
 - `main` permanece protegida y sin escrituras.
 
 - Plan complementario actualizado: `30d9a8fba80b2589ada85c9f8684cc5a672ca895`; alcance limitado a retirar el pinout genérico y el caso L200 no validados de M7 §7.1, manteniendo las referencias descriptivas y la sección de motocicletas.
+
+
+## MAN-CP-MAN-ELECTRICAL-CONTENT-102-LOTE31-RELAY-REVIEW — implementación inicial (2026-12-06)
+- Implementación M7 §7.1 commit `a5c148f29a07292711a4c9a4cc9cfae78373017b`; respaldo previo exacto `fe0d8b4822591b8debeb35f95d15a429a4d8b935`.
+- Retirados el procedimiento genérico de puentes/señal negativa, el caso Mitsubishi L200 2025 y las figuras operativas de cableado asociadas. Se conserva explicación general de terminales, criterios de validación y bloque independiente de motocicletas.
+- Revisión del diff: cambios localizados en el bloque de configuración básica y dos figuras del caso L200. Falta revisión de referencias/enlaces y estructura HTML final, actualización de Beta/changelog y cierre documental.
+- No se ejecutó prueba OEM, vehículo ni Beta física.
