@@ -666,3 +666,13 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-VII-RELAY-CHATTER-001.md`.
 - **Backup:** M7 blob `26dad755f40d03a6dba967e23123c6d09deea433`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-VII-RELAY-CHATTER-001 — diagnóstico del relé
+- [x] Añadir explicación del zumbido/vibración por ciclo repetitivo de la bobina.
+- [x] Condicionar la corrección al diagrama y configuración real; sin inversión universal de terminales.
+- [x] Incorporar criterios de conmutación estable, ausencia de vibración/calentamiento y recuperación del circuito.
+- [x] Comparación exacta contra respaldo PASS; Code Review focalizado PASS.
+- [ ] Validación Beta visual/práctica pendiente.
+- **Implementación:** commit `63973e5c3e0af8fa024ff0a49a2a563cb90ac96a`.
+- **Estado:** migración textual implementada.
