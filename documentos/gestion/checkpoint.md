@@ -1286,3 +1286,10 @@
 - La migración integral sigue ABIERTA: triage de 231 candidatos Parte VII y paridad textual de 14 fuentes pendiente. La auditoría visual/editorial global no inicia hasta completar migración.
 - Rama protegida `main` no fue modificada. No se hizo merge ni force push.
 - Siguiente: continuar cotejo de brechas confirmadas en las fuentes generales y registrar cada cambio con respaldo y checkpoint.
+
+
+## MAN-CP-M3-RECEPTION-001 — auditoría de saludo y presentación (2026-12-06)
+- HEAD auditado: `b0bc5e09cf46774165ed499a8cae719e099cf6c6`; rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Parte II, párrafos 189–190, describe saludo cordial y presentación formal del técnico. M3 §3.1.3 no lo expresa antes de las verificaciones de recepción.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M3-RECEPTION-001/modulo3.html`, blob `cbaf01f78fe5bb4b45f7cd374f6036e9921dbfd7`; auditoría y plan creados.
+- Próximo: añadir un párrafo breve al inicio de §3.1.3 y registrar diff/Code Review.

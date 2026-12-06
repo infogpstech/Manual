@@ -2005,3 +2005,10 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Continuar triage de los 231 candidatos automáticos restantes de Parte VII.
 - [ ] Completar matriz textual de las 14 fuentes antes de auditoría editorial/visual global.
 - **Estado:** lote M2 completado; migración integral continúa abierta.
+
+
+### MAN-M3-RECEPTION-001 — saludo y presentación en la recepción
+- **Estado:** AUDITORÍA COMPLETADA; implementación pendiente.
+- Fuente: Parte II, párrafos 189–190. Destino: M3 §3.1.3.
+- Brecha confirmada: saludo al cliente y presentación formal del técnico como primer paso de recepción.
+- Backup exacto: `documentos/gestion/respaldo_MAN-M3-RECEPTION-001/modulo3.html`; auditoría y plan creados.
