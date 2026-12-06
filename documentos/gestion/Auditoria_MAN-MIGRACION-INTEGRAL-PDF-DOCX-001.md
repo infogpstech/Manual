@@ -146,3 +146,9 @@ Revisar el workflow de extracción y las herramientas ya existentes para produci
 - Se añadió a M8 §8.3 la explicación de estas causas y la medición de voltaje en reposo sin desconectar la batería.
 - El texto mantiene la derivación a taller/agencia para causas fuera del alcance GPS.
 - Backup: 9253ec5865d662d2ad2ae57d55162f21aef7c125; nueva versión: 8e2760edec760546ff3ef772affdaad57bae9bb1.
+
+## Cierre de cotejo PDF M4/M7 — 2026-12-06
+- Se completó el lote de medios y texto PDF pp.41–42 y 67–73. M4 incorpora el texto de extensión del arnés y dos imágenes; M7 añade contextos Yamaha WR155/Italika DM150 y QR recuperado.
+- El QR se decodificó como https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6 y se conserva como imagen escaneable más enlace.
+- Las imágenes Ford Territory y motocicleta restantes ya estaban representadas en M7; los XObjects sin contenido visible se documentan.
+- Migración del lote cerrada; Beta visual pendiente.

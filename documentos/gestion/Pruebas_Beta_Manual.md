@@ -848,3 +848,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Incorporar causas mecánicas relacionadas con compresión y sincronización.
 - [ ] Confirmar HTML5/Pages tras publicar el cambio.
 - [ ] Validar en Beta lectura y jerarquía de los nuevos subtítulos.
+
+### M4/M7 — cotejo de medios PDF páginas 41–73
+- [ ] Revisar en móvil y escritorio las dos nuevas figuras de M4: proporción, nitidez, contexto y pies.
+- [ ] Revisar la figura Yamaha WR155 y la figura Italika DM150 en M7.
+- [ ] Escanear el QR Yamaha WR155 desde el manual desplegado y confirmar que abre el video esperado.
+- [ ] Confirmar que las imágenes no generan desbordamiento horizontal.

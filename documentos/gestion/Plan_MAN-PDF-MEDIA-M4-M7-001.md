@@ -25,3 +25,9 @@ Los renders de página completa confirmaron que p.41 img001, p.68 img002 y p.73 
 
 ## Estado
 La extracción selectiva y los renders de página completa completaron en run `47679120901`. Se confirmó la correspondencia visual de los recursos existentes y se identificaron dos imágenes PDF nuevas para M4, el contexto Yamaha WR155 y el QR del video. Integración automática preparada; Beta visual pendiente.
+
+## Cierre de integración — 2026-12-06
+- Texto e imágenes de extensión/tendido del arnés de páginas 41–42 integrados en M4.
+- Yamaha WR155 e Italika DM150 identificados como ejemplos específicos en M7; QR de Yamaha recuperado del render PDF y enlazado.
+- Recursos restantes cotejados como duplicados de assets existentes o sin contenido visible en la página renderizada.
+- Migración del lote completada. Pendiente Beta visual móvil/escritorio y verificación de lectura del QR desplegado.

@@ -1091,3 +1091,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+## 2026-12-06 — migración PDF M4/M7 páginas 41–73
+- modulos/modulo4.html: añadido el bloque de extensión del arnés, puntos de localización y dos figuras originales PDF.
+- modulos/modulo7.html: añadidos contextos Yamaha WR155 e Italika DM150; QR recuperado y enlazado.
+- Assets: m4_puntos_conexion_arnes.jpg, m4_ruta_cableado_puerta_estribo.jpg, m7_yamaha_wr155_video_qr.png. SHA-256 QR: ca644a5e30dbea1508bb4d292ba5ab089e89266ad2318d4ed554086b46edc5ce.
+- Script de integración reproducible: scripts/integrar_medios_pdf_m4_m7.py.

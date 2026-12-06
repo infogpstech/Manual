@@ -26,3 +26,15 @@ Cotejo selectivo de medios exclusivos del PDF consolidado en páginas 41–42 y 
 - Los renders de página completa confirmaron tres XObjects sin contenido visible (p.41 img001, p.68 img002, p.73 img001). El recurso p.72 img002 sí corresponde a un QR visible; se decodificó como https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6.
 - Los recursos duplicados se documentan para evitar duplicación visual; los dos medios nuevos (p.41 img003 y p.42 img001) se mantienen pendientes de integración.
 - No se publica ningún pinout como universal; se conserva el contexto específico de la fuente y el modelo.
+
+## Cierre de cotejo PDF M4/M7 — MAN-PDF-MEDIA-M4-M7-001 (2026-12-06)
+- Se integró en M4 el texto PDF de extensión del arnés y los cuatro puntos de localización de conexiones (switch/Push Start, clúster, fusilera y posapié/estribo).
+- Se incorporaron las dos imágenes PDF que no estaban representadas:
+- m4_puntos_conexion_arnes.jpg — SHA-256 be107d2c711d39fdfa4f20443f1c50b05c92c8a600a8408901d2e4ba9467c43e.
+- m4_ruta_cableado_puerta_estribo.jpg — SHA-256 74b62e9560cd2b0349d7567d3b5dbb79df514a09248f0d4d7e82e18691bd6531.
+- M7 conserva los recursos Ford Territory y motocicleta que ya estaban representados. Se añadieron los contextos PDF Yamaha WR155 e Italika DM150 a sus figuras existentes.
+- El XObject QR de p.72 se extraía negro; el render de la página completa mostró el código legible. Se recuperó el QR mediante recorte de la página original renderizada y se vinculó al destino decodificado https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6. SHA-256 del PNG recuperado: ca644a5e30dbea1508bb4d292ba5ab089e89266ad2318d4ed554086b46edc5ce.
+- p.41 img001, p.68 img002 y p.73 img001 no aparecen como contenido visible en el render de sus páginas; se registran como recursos sin contenido visible. p.72 img002 queda recuperado como QR.
+- No se duplican los iconos, tablas, diagramas ni fotografías ya representados en M7.
+- Respaldo M4: af81f3369aabf9c5dd55c2707208a1a94f54cb61. Respaldo M7: 6e91dcab58b4af3c8fcdedaa6452687e596d860c.
+- Estado: migración de contenido y medios de este lote completada; Beta visual responsive pendiente.

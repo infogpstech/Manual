@@ -731,3 +731,10 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+## MAN-CP-PDF-MEDIA-M4-M7-001 — cierre (2026-12-06)
+- M4 incorpora extensión del arnés, cuatro puntos de localización y dos imágenes originales de PDF.
+- M7 incorpora los contextos Yamaha WR155 e Italika DM150; QR recuperado del render de p.72 y enlazado a https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6 (SHA-256 ca644a5e30dbea1508bb4d292ba5ab089e89266ad2318d4ed554086b46edc5ce).
+- Los recursos duplicados se mantienen representados por assets existentes; los XObjects negros no visibles en página render se documentan.
+- Migración de este lote completada; Beta visual pendiente.
+- Siguiente: inspeccionar 37 medios únicos de los dos PDF históricos y continuar cotejo del PDF consolidado.

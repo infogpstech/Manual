@@ -321,3 +321,9 @@ Base protegida: `main` (NO MODIFICAR).
 - Se detectó omisión en el diagnóstico externo de PDF p.115: el HTML solo enumeraba causas, sin desarrollar batería descargada, terminales defectuosas, batería dañada y compresión/sincronización.
 - M8 §8.3 incorpora esas descripciones y la comprobación inicial de voltaje en reposo sin desconectar la batería.
 - Backup M8: 9253ec5865d662d2ad2ae57d55162f21aef7c125; nueva versión 8e2760edec760546ff3ef772affdaad57bae9bb1.
+
+## MAN-PDF-MEDIA-M4-M7-001 — cierre de migración (2026-12-06)
+- Estado: migración textual y gráfica completada; Beta visual pendiente.
+- M4: añadidos extensión del arnés, cuatro puntos de localización, planificación de longitud y dos imágenes PDF originales.
+- M7: añadidos contextos Yamaha WR155 e Italika DM150; QR recuperado del render PDF y enlazado.
+- Recursos Ford Territory y motocicleta ya representados se mantienen sin duplicar; los XObjects negros no visibles en página se documentan.
