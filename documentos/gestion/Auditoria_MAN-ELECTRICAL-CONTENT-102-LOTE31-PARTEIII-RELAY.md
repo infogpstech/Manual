@@ -30,3 +30,16 @@ M7 §7.5 exige seleccionar el método según arquitectura eléctrica, documentac
 - Cambios productivos: ninguno.
 - Pruebas: no aplican; no hubo modificación de código.
 - Estado: EXCLUIDO POR DEPENDENCIA OEM/VARIANTE; decisión documentada.
+
+
+## Auditoría complementaria — discrepancia de publicación en M7 §7.1 (2026-12-06)
+
+- Archivo afectado: `modulos/modulo7.html`, bloque 7.1, líneas aproximadas 88–166 en HEAD auditado.
+- Respaldo previo exacto: blob `fe0d8b4822591b8debeb35f95d15a429a4d8b935`.
+- Hallazgo: M7 §7.1 mantiene un procedimiento genérico que ordena conectar 30 a ignición, puentear 30–85 y activar por señal negativa en 86. También publica una variante Mitsubishi L200 2025 con instrucciones de inversión de 30/87a y alimentación independiente de bobina, además de figuras asociadas.
+- Conflicto: la decisión original LOTE31 excluyó esa topología por falta de identificación suficiente de GPS/arnés/relé y documentación OEM exacta, pero el módulo ya conserva instrucciones equivalentes. §7.5, en cambio, exige validación específica y prohíbe extrapolar terminales o polaridad.
+- Riesgo: aplicación de un pinout no verificado, daño eléctrico o activación de bloqueo incompatible con la variante; contradicción editorial dentro del mismo módulo.
+- Dependencias: ficha/revisión GPS, arnés, referencia y diagrama del relé, año/motor/versión del vehículo y diagrama de servicio OEM. No disponibles en esta revisión.
+- Alcance propuesto: retirar de §7.1 las secuencias de conexión y diagramas operativos no validados; conservar explicación funcional general y remitir a §7.5. No alterar la sección independiente de motocicletas ni los diagramas descriptivos de terminales del relé.
+- Calibres/empalmes §2.5: M4 §§4.2–4.3 ya contienen técnicas de empalme, selección de terminal por calibre y criterios de cableado. No trasladar calibre 16/color café ni calibre 22 como asignaciones universales; confirmar especificación de corriente, aislamiento y arnés.
+- Estado de auditoría complementaria: hallazgo confirmado; implementación controlada requerida para eliminar la contradicción publicada.
