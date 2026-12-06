@@ -492,3 +492,10 @@
 - En móvil, reducir proporcionalmente y respetar el flujo original; evitar recortes, deformaciones y desbordamiento horizontal.
 - Tarea MAN-M7-IMG-LAYOUT-002 abierta: auditar las imágenes ya migradas y corregir su composición. No se afirma que la inspección visual de módulos esté completada.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece sin modificar.
+
+
+## MAN-CP-M7-SOURCE-CONTINUITY — continuación de cotejo (2026-12-06)
+- M7 commit 9017762629b967b446b6b2fbd0515fbd2fe8e857: se corrigió el orden de las figuras del caso Mitsubishi L200 GL 2025 para conservar la secuencia original: diagrama y después fotografía del montaje. Se conservaron ambas imágenes.
+- M7 commit 4860b9bd4ff00c0a2879ed1758abaaabb4299eaa: se corrigió el rango orientativo de apagado por bomba a 30 segundos–3 minutos, coincidente con el contenido original.
+- Sin eliminaciones de contenido ni recursos. Pendiente: completar incorporación binaria y maquetación individual de figuras de bomba, ignición, BCM, START y motocicletas, respetando dimensiones relativas, alineación y ubicación de origen; verificar móvil/escritorio sin scroll horizontal.
+- Rama: `redesign/manual-ux-2026-11-30`; `main` no se modifica.
