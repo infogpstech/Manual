@@ -655,3 +655,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Mostrar la fotografía junto a la tabla RY02 y el esquema F29, con pie y texto alternativo.
 - [ ] Revisar la visualización de la fotografía en móvil y escritorio y corregir la imagen que se ve negra.
 - [ ] Completar figuras faltantes de bomba, ignición, BCM, START, Kill Switch y CDI/ahogador.
+
+
+### Ford Territory 2025 — revisión de imágenes
+- [x] Detectar que el bloque negro estaba en el margen de la tabla RY02, no en la fotografía física de la fusilera.
+- [x] Aplicar recorte de presentación a la tabla RY02 sin reemplazar el archivo original.
+- [x] Confirmar que la fotografía física original de la fusilera se ve correctamente al inspeccionar el recurso original.
+- [ ] Incorporar la fotografía física original como asset independiente.
+- [ ] Comprobar RY02, F29 y fotografía física en navegador móvil y escritorio.
