@@ -1054,3 +1054,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ### MAN-PARTE-III-CABLES-002 — reintento de publicación
 - [ ] Confirmar push fast-forward del commit con M4 y dos PNG.
 - [ ] Confirmar registro actualizado de checkpoint y tareas.
+
+
+### MAN-MIGRACION-WDP-M4-M12-007 — validación del lote integrado
+- [x] Workflow de extracción 47698792160 SUCCESS.
+- [x] Verificar artefacto con las 11 relaciones OOXML y 11 archivos fuente no estándar.
+- [x] Verificar referencias y assets WDP en M7.
+- [x] Verificar texto, advertencia y dos imágenes de calibre/empalmes en M4.
+- [x] Confirmar commit de integración Dashcam M12.
+- [ ] Confirmar Pages build/deploy posterior a los commits M12/WDP/M4.
+- [ ] Revisar legibilidad y responsive de las figuras nuevas en Beta móvil y escritorio.
+- [ ] Continuar paridad semántica de las fuentes restantes antes de auditoría visual global.

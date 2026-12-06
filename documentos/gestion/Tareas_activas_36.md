@@ -474,3 +474,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Corregir import `os` faltante en el integrador.
 - [x] Cambiar los marcadores para que el commit final actualice checkpoint/tareas/Beta/changelog.
 - [ ] Repetir workflow y verificar push fast-forward con M4 y ambos PNG.
+
+
+## MAN-MIGRACION-WDP-M4-M12-007 — cierre de lote técnico y siguientes verificaciones
+- [x] Ejecutar extracción completa y publicar 11/11 medios WDP/WMF/EMF no estándar con contexto OOXML.
+- [x] Resolver las 11 relaciones por contexto y equivalencia; excluir duplicados, formularios diligenciados y logotipos.
+- [x] Verificar los tres recursos WDP integrados en M7 y sus referencias HTML.
+- [x] Integrar en M4 el texto de calibres 16/22, la advertencia y las dos figuras de Parte III.
+- [x] Confirmar la integración del manual Dashcam JC371 en M12.
+- [ ] Confirmar Pages build/deploy de los commits más recientes.
+- [ ] Continuar triage de texto y cobertura de las fuentes Word/PDF restantes; los conteos automáticos de POSIBLE_OMISION son candidatos, no omisiones confirmadas.
+- [ ] Tras completar la migración de las 14 fuentes, iniciar modo auditor/editor visual global.

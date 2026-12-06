@@ -1106,3 +1106,13 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-MIGRACION-WDP-M4-M12-007 — ejecución completa de extracción e integraciones (2026-12-06)
+- Workflow `47698792160`: SUCCESS; las 11 relaciones OOXML no estándar están registradas como REFERENCED y los 11 archivos originales aparecen en el artefacto, incluida Parte II `hdphoto2.wdp` que faltaba en la publicación anterior.
+- Contexto por párrafo verificado para todas las relaciones: Parte II rId13/rId16/rId19/rId25/rId28; Parte III rId23/rId25/rId27; Parte I rId17; Dashcam rId39; GPS ST rId8.
+- M7: tres WDP contextualmente pertinentes ya integrados y verificados en el HEAD: `m7_rele_carcasa_sellada.png`, `m7_probador_linea_brillo_alto.png`, `m7_reles_prolink_12v_24v.png`. Auditoría `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.
+- M4: contenido de calibres 16/22, advertencia de no sustituir el calibre del circuito de corte e imágenes `m4_calibres_cableado_referencia.png` y `m4_empalmes_escalonados.png` integrados; commit `34c190585928f3e3b2cfa01aa85fd141793d3e5f`.
+- M12: integración Dashcam JC371 publicada en commit `f7fa1cb5a54ecd20d55f3939135b650e6b9212cc`; se preservó la sección de consideraciones finales y las imágenes técnicas ya cotejadas.
+- El run de Pages `47698791505` SUCCESS es anterior a los commits M12/WDP/M4 más recientes; run posterior `47698959112` quedó WAITING. No se declara todavía validación de despliegue final.
+- La extracción de medios no estándar y las integraciones M4/M7/M12 quedan cerradas a nivel de migración técnica; sigue pendiente el cotejo semántico de texto de las 14 fuentes y las pruebas visuales Beta. No iniciar aún la auditoría visual global.

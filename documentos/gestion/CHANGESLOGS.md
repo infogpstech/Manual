@@ -1434,3 +1434,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — migrar calibres de cable y empalmes escalonados
 - M4 incorpora los calibres y advertencias documentados en Parte III, además de dos imágenes originales con hashes verificados.
+
+
+## 2026-12-06 — cierre de lote de medios DOCX no estándar y contenido M4/M7/M12
+- Extracción OOXML corregida y verificada: 11/11 recursos no estándar, con contexto de párrafo y relación.
+- M7 recibe tres imágenes WDP seleccionadas por contexto; se documentan las exclusiones por duplicidad, equivalencia o datos manuscritos.
+- M4 recibe contenido y figuras de calibres/empalmes de Parte III; M12 recibe el módulo de Dashcam JC371.
+- La validación final de Pages y Beta queda pendiente de los commits más recientes; la paridad textual de las 14 fuentes continúa abierta.
