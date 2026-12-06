@@ -1,0 +1,82 @@
+# Auditoría de alcance — MAN-MIGRACION-INTEGRAL-PDF-DOCX-001
+
+- Fecha: 2026-12-06.
+- Repositorio: `infogpstech/Manual`.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD auditado: `1d6c2805c609986fbe6af338eb8723beb97dcfeb`.
+- Base protegida: `main` (no modificar).
+- Alcance solicitado por el responsable: terminar primero la migración de todo el contenido de los PDF y Word existentes en el repositorio; solo después iniciar la auditoría/editoría comparativa de contenido, imágenes y presentación visual.
+
+## 1. Regla de secuencia
+
+1. Migración completa de contenido y recursos aplicables de todas las fuentes PDF/DOCX del inventario.
+2. Verificación de integridad fuente→manual, por documento, sección, bloque, tabla, lista, pie y figura.
+3. Solo cuando la matriz no tenga omisiones confirmadas sin resolver, iniciar modo auditor/editor: comparar texto, orden, imágenes, dimensiones relativas, orientación, alineación, ubicación, tablas, diagramas y aspecto general del manual con los originales.
+4. Corregir diferencias detectadas y repetir la inspección focalizada.
+
+No iniciar una auditoría visual global de cierre ni declarar integridad total antes de completar las fases 1 y 2. Las revisiones puntuales necesarias para integrar correctamente un recurso no equivalen a la auditoría comparativa final.
+
+## 2. Inventario de fuentes presentes en HEAD
+
+| Archivo | Git blob SHA | Bytes | Tratamiento |
+|---|---|---:|---|
+| `documentos/fuentes/Manual Borrador.pdf` | `2fb4f9e24421a53108803d5e1a4c140c560a8def` | 13,957,866 | Documento consolidado; cotejar contra las partes Word y registrar páginas/figuras que no estén representadas. |
+| `documentos/fuentes/Manual Borrador_parte I.docx` | `49f85292df0ae2eabe6e7ec538f9025ef462ce84` | 2,213,477 | Fuente Word principal, Parte I. |
+| `documentos/fuentes/Manual Borrador_parte II.docx` | `ca4b40a7f713224b93b77fc8923445afa6a94cf0` | 23,084,740 | Fuente Word principal, Parte II. |
+| `documentos/fuentes/Manual Borrador_parte III.docx` | `3d1e74284d2afffedefe45fd91a540a8b7f69047` | 19,950,742 | Fuente Word principal, Parte III. |
+| `documentos/fuentes/Manual Borrador_parte IV.docx` | `8cd3a2a4a845585b8d93b209df58bc72fbb9642e` | 22,324,821 | Fuente Word principal, Parte IV. |
+| `documentos/fuentes/Manual Borrador_parte V.docx` | `74d3f58116a5b4f46ab42037edec2c91a651e80c` | 23,977,682 | Fuente Word principal, Parte V. |
+| `documentos/fuentes/Manual Borrador_parte VI.docx` | `804fab4a4f43d580b198a750d0370ade2522cfed` | 22,243,863 | Fuente Word principal, Parte VI. |
+| `documentos/fuentes/Manual Borrador_parte VII.docx` | `a1804cb21d53d25f32bb5affb9dc0c79935a5c12` | 12,177,399 | Fuente Word principal, Parte VII. |
+| `documentos/fuentes/historico/Manual Borrador I.pdf` | `60b2ca325e36007d5d90df14514214547404542f` | 12,138,066 | PDF histórico; comparar versión, contenido e imágenes con fuentes vigentes antes de clasificar como duplicado/obsoleto. |
+| `documentos/fuentes/historico/Manual Borrador II.pdf` | `83c679ce6bbd59bce5535ac03589343b3ac1ef0b` | 23,833,842 | PDF histórico; comparar versión, contenido e imágenes con fuentes vigentes antes de clasificar como duplicado/obsoleto. |
+| `documentos/fuentes/GPS Tracker ST.docx` | `1db856a44cfb8308bf1c2f7ccf5c939341dafcdf` | 910,691 | Manual de dispositivo; migración de contenido aplicable a M11, sin depender de un visor PDF. |
+| `documentos/fuentes/GPS Tracker ST.pdf` | `a001354044c4ae7455106a6ca83dfd636952e9ef` | 223,269 | Cotejo de páginas, diagramas y disposición frente al DOCX y M11. |
+| `documentos/fuentes/Dashcam_JC371_Manual_v2.docx` | `f3af699eb8876715f2050c60f182b7ebf817ce67` | 11,023,868 | Manual de dispositivo; migración aplicable a M12, preservar discrepancias técnicas sin resolver por suposición. |
+| `documentos/fuentes/Dashcam_JC371_Manual_v2.pdf` | `bb02346bc6031acc13570008828f895fd8aeb853` | 6,007,090 | Cotejo de páginas, diagramas y disposición frente al DOCX y M12. |
+
+Total inventariado: **14 archivos (8 DOCX/PDF principales, 2 PDF históricos y 4 archivos de manuales de dispositivos)**. El inventario corresponde a las rutas PDF/DOC/DOCX existentes en el árbol Git consultado. Repetir verificación de SHA antes de usar extracciones antiguas.
+
+## 3. Hallazgos y dependencias
+
+- La migración Word de las siete partes sigue abierta; existen integraciones parciales en M1–M8 y lotes de contenido M7, pero los registros previos expresamente mantienen pendientes de paridad textual y de figuras.
+- El PDF consolidado debe cotejarse con las siete partes. No asumir que es idéntico a la versión Word vigente.
+- Los PDF históricos no pueden descartarse por su ubicación ni por similitud de nombre: primero se identifican diferencias textuales, gráficas y de versión. Toda exclusión debe justificarse en el registro interno.
+- GPS Tracker ST: auditoría previa identificó dos visores PDF en M11 que deben sustituirse por contenido HTML y recursos estáticos pertinentes. Verificar estado actual antes de editar.
+- Dashcam JC371: existe contenido M12 parcialmente integrado; quedan por cotejar todas las secciones y medios DOCX/PDF. La discrepancia de ubicación de montaje queda explícitamente pendiente y no se resuelve por inferencia.
+- M7: se han recuperado bloques textuales sobre bomba, ignición, Push Start, BCM, START y motocicletas; las figuras originales correspondientes aún no están todas incorporadas.
+- Los informes automáticos de similitud son únicamente candidatos; cada omisión, paráfrasis, duplicado o discrepancia exige cotejo humano contextual.
+- Mantener la trazabilidad de archivo, versión/hash, sección/página, párrafo/tabla/figura, destino de módulo y decisión editorial exclusivamente en documentos de gestión. El manual publicado no debe exponer nombres de archivos fuente ni identificadores internos.
+
+## 4. Criterios de clasificación por bloque
+
+Cada elemento fuente debe marcarse como:
+- **MIGRADO:** integrado en el destino adecuado, con sentido y detalle conservados.
+- **YA_CUBIERTO:** existe cobertura equivalente verificada; registrar el destino exacto y evitar duplicar.
+- **PARCIAL:** falta parte del procedimiento, detalle, tabla, nota, pie o recurso.
+- **PENDIENTE_DE_VALIDACION:** discrepancia técnica o aplicabilidad específica; conservar el contenido fuente y documentar la ambigüedad, sin inventar una solución.
+- **DUPLICADO_CONFIRMADO / OBSOLETO_CONFIRMADO:** solo con evidencia comparativa y justificación registrada antes de excluirlo.
+- **NO_APLICABLE:** solo con motivo explícito, verificable y trazable.
+
+La cobertura textual no implica cobertura de imágenes, ni viceversa. Un elemento no se marca migrado hasta registrar ambos aspectos cuando la fuente los contiene.
+
+## 5. Plan de ejecución de la migración
+
+- Lote A: reconciliar extracción/hash actual de las siete partes Word y generar la matriz de párrafos, tablas, listas, notas y pies de figura frente a M1–M12.
+- Lote B: revisar el PDF consolidado completo por páginas y cotejar cada diferencia frente a las partes Word vigentes; identificar recursos gráficos que no existan en DOCX o HTML.
+- Lote C: comparar los dos PDF históricos con las fuentes actuales; clasificar diferencias y migrar contenido histórico solo cuando siga vigente y no esté ya representado.
+- Lote D: completar manuales GPS Tracker ST y Dashcam JC371 en M11/M12, incluyendo figuras, tablas y recursos; retirar cualquier dependencia de visor PDF.
+- Lote E: resolver brechas confirmadas de Partes I–VII módulo por módulo; integrar figuras en su posición temática original, sin agrupar figuras independientes.
+- Lote F: consolidar matriz final de cobertura por fuente y comprobar que todos los bloques tengan estado y destino/justificación.
+
+## 6. Estado inicial de esta tarea
+
+- Estado: **ABIERTA — MIGRACIÓN PRIORITARIA**.
+- No hay evidencia suficiente para declarar que los 14 archivos estén completamente migrados.
+- El último artefacto de extracción conocido corresponde al run `46871152142`, HEAD `7d65df3026b7e5e9a103c1510f003fd8fae4a54d`, anterior al HEAD auditado `1d6c2805c609986fbe6af338eb8723beb97dcfeb`; por ello no se acepta como extracción verificada del HEAD actual.
+- En el run citado solo aparece el artefacto `fuentes-extraidas` de 167,212,039 bytes; no aparece el artefacto ligero `fuentes-texto-trazabilidad`. No descargar el ZIP voluminoso por defecto. Recuperar extracción selectiva o generar artefactos ligeros y verificables.
+- No iniciar aún el modo auditor/editor global de presentación. Las revisiones visuales puntuales necesarias para insertar correctamente una figura son parte de la migración, no el cierre visual.
+
+## 7. Próxima acción
+
+Revisar el workflow de extracción y las herramientas ya existentes para producir, desde el HEAD vigente, un manifiesto ligero y selectivo con texto, tablas, referencias de figuras y hashes por fuente. A continuación iniciar Lote A y continuar automáticamente con las omisiones confirmadas, sin esperar al cierre visual global.

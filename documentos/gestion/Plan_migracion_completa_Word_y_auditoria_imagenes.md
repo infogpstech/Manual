@@ -170,3 +170,12 @@ Cada módulo modificado tiene respaldo previo en `documentos/gestion/respaldo_pr
 ## Reconciliación textual — Parte II V.6–V.8 (2026-12-05)
 - La revisión directa de M3 confirma que el texto fuente de V.6 (testigos), V.7 (funciones eléctricas) y V.8 (aspectos/funcionalidades) ya está cubierto en el bloque previo a §3.1.7. No se añade texto duplicado.
 - Se detectan duplicados de medios en la fuente por SHA-256: image27=image29 e image28=image30. La auditoría visual se mantiene como fase separada; no se sustituye ni duplica ningún asset sin cotejo.
+
+
+## Reordenamiento obligatorio — migración integral antes de auditoría editorial/visual (2026-12-06)
+- Se establece el alcance ampliado a los 14 archivos PDF/DOCX presentes en `documentos/fuentes/`, incluidos los dos PDF históricos, el PDF consolidado y los manuales GPS Tracker ST y Dashcam JC371.
+- La secuencia ahora es: (1) migrar contenido de todas las fuentes, (2) verificar integridad y trazabilidad fuente→manual, (3) solo entonces iniciar la auditoría/editoría comparativa de texto, imágenes y aspecto visual, (4) corregir diferencias y validar.
+- La auditoría visual global de cierre no debe adelantarse a la migración. La inspección puntual necesaria para incorporar una figura correctamente sí forma parte de la migración.
+- Ninguna fuente histórica se descarta por nombre/ubicación: comparar primero y registrar duplicidad/obsolescencia con evidencia.
+- Referencia detallada e inventario/hash: `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`.
+- Estado: migración integral ABIERTA. No se declara paridad completa.

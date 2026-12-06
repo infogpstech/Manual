@@ -919,3 +919,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La figura vuelve a mostrar el recurso completo, dentro de un contenedor independiente y con proporción natural.
 - Respaldo previo: blob `e93a153508d801d67eafd0d5a0418a404bf59aef`. Inspección visual real móvil/escritorio pendiente.
 - La fotografía física de la fusilera continúa pendiente de integración binaria; no se añadió una referencia inexistente.
+
+
+## 2026-12-06 — MAN-MIGRACION-INTEGRAL-PDF-DOCX-001
+- Se formaliza la prioridad de completar primero la migración de todas las fuentes PDF/DOCX del repositorio y verificar integridad; la auditoría/editoría comparativa de contenido, imágenes y aspecto visual se ejecutará después.
+- Se inventariaron 14 archivos fuente en `documentos/fuentes/` y se registraron sus SHA Git y tamaños en `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`.
+- Se amplió el alcance para incluir PDF consolidado, PDF históricos, GPS Tracker ST y Dashcam JC371, además de las siete partes DOCX.
+- No se declara terminada ninguna migración global ni se descartan fuentes históricas sin cotejo.

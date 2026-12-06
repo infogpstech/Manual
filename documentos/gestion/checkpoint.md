@@ -535,3 +535,12 @@
 - Se actualizaron auditoría, plan, tareas, Beta y changelog en este mismo commit.
 - Pendiente: inspección visual en navegador móvil/escritorio; incorporación del binario original de la fotografía física Ford Territory; migración de las demás figuras fuente de M7.
 - Próximo: continuar la recuperación/cotejo de las figuras fuente faltantes y revisar cada composición sin agrupar imágenes independientes ni producir desplazamiento horizontal.
+
+
+## MAN-CP-MIGRACION-INTEGRAL-PDF-DOCX-001 — nueva secuencia obligatoria (2026-12-06)
+- HEAD antes del registro: `1d6c2805c609986fbe6af338eb8723beb97dcfeb`; rama `redesign/manual-ux-2026-11-30`; `main` no se modifica.
+- El responsable establece que primero debe completarse la migración de contenido de todos los PDF y Word del repositorio. Solo después de verificar la integridad total se iniciará el modo auditor/editor para comparar contenido, imágenes y aspecto del manual frente a los originales.
+- Inventario: 14 fuentes PDF/DOCX en `documentos/fuentes/`: siete DOCX de partes I–VII, PDF consolidado, dos PDF históricos, GPS Tracker ST DOCX/PDF y Dashcam JC371 DOCX/PDF. Hashes y tamaños registrados en `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`.
+- Estado: MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 ABIERTA y prioritaria. Las tareas visuales globales se posponen; inspecciones puntuales de recursos durante integración siguen permitidas.
+- El último artefacto conocido de extracción (run 46871152142, HEAD 7d65df3026b7e5e9a103c1510f003fd8fae4a54d) no corresponde al HEAD actual y no sirve para certificar la extracción actual.
+- Próximo: generar extracción ligera verificable desde el HEAD actual; crear matriz fuente→M1–M12 por bloques y medios; continuar la integración de omisiones confirmadas. No marcar contenido como omitido/obsoleto por similitud automática ni descartar fuentes históricas sin comparar.

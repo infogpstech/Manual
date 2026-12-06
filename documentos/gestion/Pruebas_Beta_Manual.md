@@ -709,3 +709,16 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar visualmente dimensiones relativas, alineación y proporción en navegador móvil/escritorio.
 - [ ] Confirmar incorporación de la fotografía física original image17 junto a RY02/F29; permanece pendiente mientras no esté publicado el binario.
 - Nota: revisión estática de HTML; no equivale a Beta visual real.
+
+
+## MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 — control de cierre de migración (2026-12-06)
+- [ ] Inventario y hashes de las 14 fuentes verificados contra HEAD vigente.
+- [ ] Extracción de texto, tablas, listas, notas, pies y figuras verificada por fuente.
+- [ ] Partes Word I–VII cotejadas íntegramente con M1–M12.
+- [ ] PDF consolidado cotejado íntegramente con las partes Word y el manual.
+- [ ] Dos PDF históricos comparados y clasificados con evidencia, sin exclusión por su nombre.
+- [ ] GPS Tracker ST DOCX/PDF migrado a M11 con texto y recursos pertinentes sin visor PDF.
+- [ ] Dashcam JC371 DOCX/PDF migrado a M12 con contenido y medios pertinentes; discrepancias preservadas.
+- [ ] Matriz final de cobertura sin omisiones confirmadas sin resolver.
+- **Regla de secuencia:** no iniciar la auditoría/editoría visual global hasta que los puntos de migración e integridad anteriores estén completos.
+- Las verificaciones de esta lista son puertas de control; no se marcan PASS sin evidencia trazable.

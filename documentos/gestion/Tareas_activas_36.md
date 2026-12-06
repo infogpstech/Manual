@@ -175,3 +175,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Inspección visual real móvil/escritorio pendiente.
 - [ ] Incorporar la fotografía física original de la fusilera (image17) cuando el binario esté disponible; no crear una ruta rota.
 - [ ] Continuar cotejo y migración de figuras originales restantes.
+
+
+## MAN-MIGRACION-INTEGRAL-PDF-DOCX-001 — prioridad y secuencia (2026-12-06)
+- **Estado:** ABIERTA — PRIORIDAD PRINCIPAL.
+- **Alcance:** los 14 PDF/DOCX del árbol `documentos/fuentes/`: siete DOCX de partes I–VII, PDF consolidado, dos PDF históricos, GPS Tracker ST DOCX/PDF y Dashcam JC371 DOCX/PDF.
+- **Requisito del responsable:** terminar primero la migración del contenido de todos los archivos fuente; después verificar integridad completa; solo entonces entrar en modo auditor/editor para comparar contenido, imágenes y aspecto visual contra PDF y Word.
+- **Criterio:** registrar por archivo/sección/página/bloque/tabla/figura el destino o justificación. Distinguir MIGRADO, YA_CUBIERTO, PARCIAL, PENDIENTE_DE_VALIDACION, DUPLICADO_CONFIRMADO, OBSOLETO_CONFIRMADO y NO_APLICABLE. Similitud automática no aprueba cobertura.
+- **Fuentes históricas:** no excluir por ser históricas; comparar antes de declarar duplicadas/obsoletas.
+- **Pendiente inicial:** extracción ligera actualizada desde HEAD `1d6c2805c609986fbe6af338eb8723beb97dcfeb`; el artefacto conocido run 46871152142 procede de HEAD anterior y no acredita el estado actual.
+- **Siguiente:** Lote A, matriz de cobertura de texto, tablas, listas, notas y figuras para siete partes Word frente a M1–M12; continuar luego PDF consolidado, PDFs históricos, ST y Dashcam.
+- Auditoría: `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md`; plan: `Plan_migracion_completa_Word_y_auditoria_imagenes.md`.
