@@ -686,3 +686,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Ampliar señal de ahogador/CDI y uso de relé de interfaz.
 - [ ] Integrar fotografías originales de mando, cableado, CDI/ahogador y recorrido del arnés.
 - [ ] Revisar visualmente el procedimiento completo en móvil y escritorio.
+
+
+## Requisito visual transversal — MAN-M7-IMG-LAYOUT-002 (2026-12-06)
+- [ ] Comparar cada grupo de figuras del módulo con su disposición original: dimensiones relativas, proporción, orientación, alineación, orden y posición respecto al texto.
+- [ ] Confirmar que imágenes originalmente separadas no estén agrupadas en galería/carrusel/fila horizontal.
+- [ ] En móvil, comprobar que las imágenes se adapten proporcionalmente, permanezcan completas y no generen scroll horizontal.
+- [ ] Revisar escritorio y móvil; registrar las diferencias y no marcar el bloque como aprobado sin inspección visual.
