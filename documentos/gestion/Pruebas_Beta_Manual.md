@@ -997,3 +997,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] El TSV registra usos y párrafo de contexto para las 11 relaciones.
 - [ ] Confirmar que rId13/rId23/rId25/rId27 quedan asociados a párrafos y texto legible.
 - [ ] Validar que el informe no clasifique como huérfano un recurso con relación presente y uso en el XML.
+
+
+### MAN-DASHCAM-PUSH-002 — concurrencia de publicación
+- [x] Confirmar que el run 47695257183 falló por rebase automático en CHANGESLOG.md.
+- [x] Verificar que el integrador ya no ejecuta pull/rebase.
+- [ ] Repetir el workflow desde el HEAD actualizado y confirmar push fast-forward de M12.
+- [ ] Confirmar que no se alteró main.
