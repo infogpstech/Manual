@@ -977,3 +977,11 @@
 - Commit workflow: `fab5a644dc1d7e2f2cb1d5faab59c35579d8524f`.
 - Pendiente: ejecutar el workflow, recuperar los párrafos de rId13/rId23/rId25/rId27 y decidir integración con base en el contexto real.
 - Se mantiene la restricción: no iniciar auditoría visual/editorial global hasta terminar la matriz de cobertura de las 14 fuentes.
+
+
+## MAN-CP-DASHCAM-PUSH-002 — corregir rebase interno del integrador (2026-12-06)
+- Run de extracción `47695257183`: extracción y paridad de las 14 fuentes se ejecutaron, pero el job terminó FAILURE en `Integrate Dashcam JC371 as module 12`.
+- Causa: `scripts/integrar_dashcam_jc371.py` todavía ejecutaba `git pull --rebase`; el rebase chocó con cambios concurrentes en `CHANGESLOGS.md`. El commit local `71a746c` no se publicó.
+- Corrección: retirar el pull/rebase interno y usar push fast-forward directo; si la rama avanzó, el paso falla de forma segura y se repite desde el HEAD remoto actual.
+- Commit de corrección: `b80e17c682876c1ad0df9546aa68e0c43b7ea81f`.
+- Siguiente: repetir el workflow y verificar el artefacto OOXML con contexto de párrafo. El commit local fallido no debe confundirse con una publicación remota.
