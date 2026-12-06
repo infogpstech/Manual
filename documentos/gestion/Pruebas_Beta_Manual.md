@@ -897,3 +897,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Run de extracción actualizado termina SUCCESS.
 - [ ] Confirmar artefactos `docx-media-verified` (221), `docx-media-nonstandard` (10) y `manual-assets-current`.
 - [ ] Comparar los 37 medios PDF históricos con DOCX y HTML actuales; documentar coincidencias exactas, equivalencias visuales y recursos exclusivos.
+
+
+### MAN-PDF-MEDIA-M4-M7-003
+- [ ] Integrar diagrama original PDF p.73 img003 en M7 junto a señal Shock.
+- [ ] Confirmar hash SHA-256 y tamaño del PNG copiado.
+- [ ] Confirmar pie conserva «No es necesario cortar ningún cable» y limita el ejemplo al circuito representado.
+- [ ] Verificar que el integrador es idempotente y que no duplica la figura.

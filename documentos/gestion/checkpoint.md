@@ -831,3 +831,10 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-PDF-MEDIA-M4-M7-003 — checkpoint (2026-12-06)
+- Hallazgo auditado: PDF p.73 img003 (PNG 69,768 bytes, SHA-256 `136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681`) contiene diagrama de relé con leyenda «No es necesario cortar ningún cable».
+- M7 tiene diagramas cercanos, pero no se ha demostrado equivalencia completa. Se considera posible omisión de imagen.
+- Próximo: integrar el recurso original en M7, validar hash/tamaño, agregar pie contextual y modificar integrador para reproducibilidad/idempotencia.
+- Respaldos: M7 blob `f21d46006616373981628e0140f3aac1afb3920b`; script blob `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.

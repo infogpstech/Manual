@@ -1703,3 +1703,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Publicadas desde el DOCX original image15 (Ford Territory 2025, RY02), image16 (Ford Territory 2025, F29 10 A) e image31 (Honda Africa Twin 2022, FUEL PUMP 10 A), convertidas a WebP sin recrear su contenido.
 - M7 incorpora contexto, texto alternativo, pies de figura, carga diferida y ajuste proporcional responsive. image17 permanece excluida.
 - Próximo: revisión visual en móvil/escritorio y continuar cotejo de Partes IV–VI.
+
+
+## MAN-PDF-MEDIA-M4-M7-003 — integrar diagrama PDF p.73
+- Estado: auditado, implementación pendiente.
+- Añadir el recurso original `p073_img003_xref617.png` a M7 junto al bloque de señal Shock, después del párrafo de interfaz y antes de los diagramas existentes.
+- Mantener la leyenda fuente «No es necesario cortar ningún cable» y aclarar que la figura solo corresponde a la configuración representada; no universalizar terminales.
+- Actualizar `scripts/integrar_medios_pdf_m4_m7.py` con validación de tamaño/SHA y operación idempotente.
+- Respaldo: M7 `f21d46006616373981628e0140f3aac1afb3920b`; script `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.

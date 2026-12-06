@@ -86,3 +86,15 @@ Se inspeccionaron los 14 recursos del artefacto `main-pdf-m4-m7-media` (run `476
 - El QR Yamaha fue recuperado de la página renderizada, decodifica a `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6` y coincide con el enlace ya publicado en M7.
 - El workflow de extracción finalizó SUCCESS (run `47678069602`) y Pages build/deploy para HEAD `c3c32fa9f1fc16d295655427adaa11130fab5450` finalizó SUCCESS (run `47683786933`).
 - **Estado del lote: PARCIALMENTE COTEJADO; no cerrar hasta resolver p.73 img003 y hacer la comparación visual global de orden/figuras en fase auditor/editor.**
+
+
+## Hallazgo de auditoría — PDF consolidado p.73 img003 (2026-12-06)
+- Fuente: `Manual Borrador.pdf`, página 73, XObject `p073_img003_xref617.png` (69,768 bytes; SHA-256 `136db1811ae1fa26c4f9bd5e94303a331ed1355e7d4910b91987d35d02687681`).
+- Contenido: diagrama de relé con las señales de ignición/apagado del GPS, terminales 30/85/86/87/87a y la leyenda «No es necesario cortar ningún cable».
+- M7 ya tiene dos diagramas de relé cercanos al párrafo sobre señal Shock/Italika DM150, pero no se ha demostrado que reproduzcan todas las leyendas y la configuración de esta figura. La similitud de función no basta para declarar equivalencia.
+- Hallazgo: posible omisión visual de un recurso fuente. Requiere migrar el PNG original a `assets/images` y ubicarlo junto al texto de señal Shock, con pie que limite el ejemplo a la configuración representada. No modificar ni generalizar terminales.
+- Archivo HTML afectado: `modulos/modulo7.html`, bloque de «Señal de ahogador (Shock)», inmediatamente después del párrafo que exige que el relé corresponda al diagrama exacto del CDI/GPS y antes de los diagramas de interfaz existentes.
+- Script reproducible afectado: `scripts/integrar_medios_pdf_m4_m7.py`; debe validar bytes y SHA-256 de la fuente antes de copiar el recurso y agregar la figura idempotentemente.
+- Respaldo previo a cambios: M7 blob `f21d46006616373981628e0140f3aac1afb3920b`; script blob `e0abe3e7547fecc81a503fb51b3a7924c0fce490`.
+- Riesgo: omitir la leyenda de «no cortar» pierde parte del contenido gráfico; interpretar el diagrama como universal puede inducir conexiones incorrectas. Mitigación: mantener texto/imagen originales y contexto explícito de configuración.
+- Estado: hallazgo auditado; implementación pendiente.

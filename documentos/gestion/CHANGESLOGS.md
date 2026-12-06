@@ -1184,3 +1184,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-05 — M7: figuras originales de bomba e ignición
 - Integradas tres figuras originales de Manual Borrador_parte V.docx (Ford Territory 2025 RY02/F29 y Honda Africa Twin 2022 FUEL PUMP).
 - Añadidos pies, texto alternativo y presentación responsive; image17 permanece pendiente de correspondencia.
+
+
+## 2026-12-06 — hallazgo adicional PDF M7 p.73
+- Se identificó una figura de relé p.73 img003 con leyenda «No es necesario cortar ningún cable» cuya equivalencia exacta no está demostrada por los diagramas M7 actuales.
+- Se registró como posible omisión y se preparó su integración en M7 con validación SHA-256 y contexto específico.
