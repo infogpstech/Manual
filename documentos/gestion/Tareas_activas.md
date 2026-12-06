@@ -1474,3 +1474,15 @@ No eliminar registros. Al superar 10,000 caracteres, abrir `Tareas_activas_2.md`
 - Parte IV: relé para motocicletas y dos imágenes fuente integrados en M4 con alcance condicionado al modelo.
 - Partes V–VI: Push Start, corte de bomba, señales de mando y CDI auditados; no convertir secuencias de prueba/corte ni pines de relé en guía universal. Mantener referencias de M7 y M9 y escalar los casos sin documentación OEM.
 - Próximo bloque: revisar brechas de contenido común en Partes II–VI frente a M2–M7, sin duplicar lo ya presente.
+
+
+## Rectificación y reapertura — preservación de fuente M7 (2026-12-06)
+
+Se revierte la decisión editorial que había marcado como cerrada la retirada del procedimiento de relés. La fuente primaria documentos/fuentes/Manual Borrador_parte III.docx contiene las instrucciones generales y el caso Mitsubishi L200 GL 2025, además de sus figuras. No debieron eliminarse.
+
+- Restitución M7 §7.1 y referencias de las imágenes 3–5: commit df51741ed3e58fa823e98a2fdeb65ea97b28ed9c.
+- Auditoría rectificada: b5b266ca85a8c9bdf930516f0ad966080b231fd5.
+- Plan rectificado: 438777fbbcf55033d6fd3a00695f7dd4294576c8.
+- MAN-SRC-007 permanece ABIERTA hasta completar cotejo de fuentes, procedimientos e imágenes de M7.
+- Pendiente: identificar e integrar las imágenes fuente que faltan para localizar e identificar relés y fusibles de bomba de combustible e ignición, señales de botones, Kill Switch/señal de ahogador, bloqueo de arranque, señales/circuitos relacionados con BCM y demás métodos de corte. Mantener cada ejemplo asociado a su modelo/versión y no sustituir imágenes originales por recreaciones.
+- Las correcciones de seguridad se añadirán como contexto complementario, nunca suprimiendo contenido fuente. No declarar Beta visual ni validación eléctrica/OEM sin ejecutarlas.
