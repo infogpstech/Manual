@@ -382,3 +382,11 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Recuperar contexto exacto de rId13, rId23, rId25 y rId27; cerrar decisión de imágenes de relés y pruebas eléctricas.
 - **Auditoría:** `Auditoria_MAN-HISTORICAL-PDF-CROSSCHECK-002.md`.
 - **Estado:** extracción completa; cotejo semántico pendiente de cuatro relaciones.
+
+
+## MAN-OOXML-CONTEXT-001 — ubicar medios WDP/WMF/EMF en el texto fuente (2026-12-06)
+- [x] Añadir extracción de contexto por párrafo para cada relación de medio no estándar.
+- [x] Registrar cantidad de usos y texto de los párrafos que contienen cada rId en el TSV OOXML.
+- [ ] Ejecutar workflow y revisar contexto exacto de rId13/rId23/rId25/rId27.
+- [ ] Resolver integración o exclusión de cada recurso con evidencia contextual.
+- **Estado:** instrumentación implementada; extracción/decisión pendientes.
