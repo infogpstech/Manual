@@ -2076,3 +2076,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - DOCX Parte I párrs.109–182 y PDF pp.5–8 no contienen figuras didácticas en los bloques M1 cotejados.
 - Los dos usos web de warning_icon.png se inspeccionaron como iconos de advertencia (triángulo amarillo/exclamación), no como figuras; CSS 34×34 px.
 - Las tablas M1 están envueltas en .table-scroll; se mantiene pendiente prueba visual responsive y teclado. Sin cambios productivos.
+
+
+## 2026-12-07 — mantenimiento del checkpoint
+- Se trasladaron los siete registros más antiguos de checkpoint.md a checkpoint_historico.md, conservando el contenido íntegro y manteniendo exactamente 30 registros recientes en checkpoint.md.
+- Histórico commit b066d343d3698c54d03ff16be8204652d649347a; checkpoint actualizado commit bc895f66d5ff490d587a1f0c607479ff3e2ed7fb.
