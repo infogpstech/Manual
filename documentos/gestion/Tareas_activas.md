@@ -2229,3 +2229,15 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Mantener restricciones OEM/seguridad y evitar duplicación de contenido o medios.
 - **Resultado:** 124/124 bloques clasificados; no se requiere cambio textual adicional en M1/M2/M3/M4/M7 por la Parte V.
 - [ ] Continuar con la revisión visual de medios de Parte V y las brechas documentales aún abiertas.
+
+
+
+
+## MAN-PARTE-VI-MEDIA-001 — extracción y cotejo visual de Parte VI
+- Fuente: `Manual Borrador_parte VI.docx`, blob `804fab4a4f43d580b198a750d0370ade2522cfed`.
+- Inventario: 30 referencias; 25 medios propios únicos y recursos repetidos entre partes.
+- Destinos candidatos: M2, M4, M7; confirmar con contexto y assets actuales.
+- Auditoría: `Auditoria_MAN-PARTE-VI-MEDIA-001.md`.
+- Plan: `Plan_MAN-PARTE-VI-MEDIA-001.md`.
+- Backup workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
+- Estado: auditoría/plan completados; extractor selectivo e inspección visual pendientes.

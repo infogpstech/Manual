@@ -1876,3 +1876,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se revisaron 28 candidatos PROBABLEMENTE_PRESENTE y 2 EXACTO.
 - Resultado acumulado: 124/124 bloques clasificados; no se detectó omisión textual adicional.
 - Próximo: revisar medios visuales retenidos de Parte V conforme a la matriz, sin integrar imágenes sin procedencia/contexto técnico suficiente.
+
+
+
+
+## 2026-12-07 — MAN-PARTE-VI-MEDIA-001 (inicio de auditoría)
+- Se registra el inventario de 30 referencias visuales de Parte VI, con 25 medios propios únicos y reutilizaciones entre fuentes.
+- Se respalda el workflow de extracción y se prepara la extracción selectiva con verificación de integridad y contexto.

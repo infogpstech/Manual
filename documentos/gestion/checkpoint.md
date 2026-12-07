@@ -2146,3 +2146,14 @@
 - No se confirmó una omisión textual adicional que requiera modificar HTML.
 - Las diferencias de procedimiento (pestillo de puerta, pruebas de señal, BCM, circuitos de bomba/relé y Shock) se mantienen sujetas a procedimiento OEM, compatibilidad y seguridad; no se replican pruebas exploratorias ni asignaciones universales.
 - Próxima prioridad: revisión de medios visuales de Parte V según `Matriz_imagenes_Parte_V.md`; verificar únicamente medios aún no resueltos y preservar los excluidos por marcas de agua, falta de identificación o ausencia de validación.
+
+
+
+
+## MAN-CP-MAN-PARTE-VI-MEDIA-001 — inicio de auditoría visual (2026-12-07)
+- HEAD de inicio: `8a0f9e285ff13d4a331d9b46a5d70890347b8d61`; rama `redesign/manual-ux-2026-11-30`; `main` permanece protegida.
+- Parte V: 124/124 bloques de paridad textual clasificados; revisión visual de sus 31 medios ya registrada en `Matriz_imagenes_Parte_V.md`. Los recursos retenidos permanecen excluidos por contexto, derechos o falta de validación OEM.
+- Parte VI: 30 referencias de medios identificadas en `docx_image_context.tsv`; 25 medios propios únicos y recursos reutilizados desde otras partes.
+- DOCX Parte VI Git blob: `804fab4a4f43d580b198a750d0370ade2522cfed`.
+- Backup exacto del workflow de extracción: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
+- Próximo: preparar extractor selectivo con verificación de tamaño/SHA-256, generar artefacto acotado e inspeccionar visualmente los medios antes de decidir integración.

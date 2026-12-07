@@ -1226,3 +1226,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar que image28 corresponde al arnés Yamaha WR155.
 - [x] Confirmar equivalencia visual con `m7_moto_kill_switch_arnes.png`; no duplicar.
 - [ ] Revisar en navegador móvil/escritorio el recurso existente y su pie contextual.
+
+
+
+
+## MAN-PARTE-VI-MEDIA-001 — figuras y recursos de Parte VI
+- [ ] Verificar figuras nuevas de M2/M4/M7 frente al contexto de origen.
+- [ ] Confirmar proporción, orden, posición junto al texto y ausencia de recortes en 360/390/768/1366 px.
+- [ ] Confirmar que recursos reutilizados entre partes no se publiquen duplicados.
+- [ ] Verificar que diagramas de relé/CDI, señales de apertura, antenas y micrófono no sugieran pinouts o conexiones universales.
