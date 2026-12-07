@@ -44,3 +44,13 @@ El mapa `docx_image_context.tsv` contiene 30 referencias en Parte VI, con 25 med
 5. Solo integrar figuras faltantes cuya correspondencia y procedencia estén demostradas; registrar respaldo, diff, Code Review y Beta.
 
 **Estado:** auditoría inicial completada; extracción selectiva e inspección visual pendientes.
+
+
+
+## Extractor selectivo preparado — 2026-12-07
+- Script: `scripts/extraer_medios_parte_vi.py`.
+- Workflow: `.github/workflows/extraccion-fuentes.yml`; el paso se ejecuta únicamente con `[part-vi-media-only]`.
+- El script valida el SHA Git del DOCX, agrupa referencias por miembro OOXML, comprueba bytes/SHA-256 contra `docx_image_context.tsv` y publica 25 medios únicos con manifest/contexto.
+- No modifica HTML, CSS, JS ni assets productivos; solo genera un artefacto de inspección.
+- Backup exacto del workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
+- Estado: extractor preparado; ejecución del workflow pendiente.

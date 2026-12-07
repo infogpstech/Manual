@@ -16,6 +16,7 @@ on:
       - "scripts/mapear_imagenes_docx.py"
       - "scripts/auditar_paridad_word_html.py"
       - "scripts/extraer_medios_fuentes.py"
+      - "scripts/extraer_medios_parte_vi.py"
       - "scripts/extraer_texto_fuentes.py"
       - "scripts/extraer_imagenes_fuentes_local.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
@@ -87,13 +88,24 @@ jobs:
           pip install python-docx pymupdf pillow pytesseract
       - name: Validate and test local deduplicating extractor
         run: |
-          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py scripts/integrar_medios_pdf_m4_m7.py scripts/integrar_medios_wdp_m7.py scripts/integrar_medios_parte_iii_m4.py scripts/integrar_medios_parte_iii_visuals.py scripts/integrar_parte_iv_ignition_cut_m7.py scripts/integrar_parte_iv_cut_ends_m7.py
+          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_medios_parte_vi.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py scripts/integrar_medios_pdf_m4_m7.py scripts/integrar_medios_wdp_m7.py scripts/integrar_medios_parte_iii_m4.py scripts/integrar_medios_parte_iii_visuals.py scripts/integrar_parte_iv_ignition_cut_m7.py scripts/integrar_parte_iv_cut_ends_m7.py
           python scripts/extraer_texto_fuentes.py --self-test
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
       - name: Extract DOCX and PDF text in source order
         run: python scripts/extraer_texto_fuentes.py
       - name: Map DOCX images to source paragraphs and tables
         run: python scripts/mapear_imagenes_docx.py
+      - name: Extract selective original media from Parte VI
+        if: ${{ contains(github.event.head_commit.message, '[part-vi-media-only]') }}
+        run: python scripts/extraer_medios_parte_vi.py
+      - name: Publish selective Parte VI media
+        if: ${{ contains(github.event.head_commit.message, '[part-vi-media-only]') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-vi-media-selective
+          path: extraccion/seleccionada/parte-vi-media/
+          if-no-files-found: error
+          retention-days: 5
       - name: Extract only Parte II image16 for focused visual comparison
         run: |
           python - <<'PY'

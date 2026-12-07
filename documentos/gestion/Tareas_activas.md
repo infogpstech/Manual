@@ -2241,3 +2241,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Plan: `Plan_MAN-PARTE-VI-MEDIA-001.md`.
 - Backup workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
 - Estado: auditoría/plan completados; extractor selectivo e inspección visual pendientes.
+
+
+
+### MAN-PARTE-VI-MEDIA-001 — extractor preparado (2026-12-07)
+- [x] Crear extractor selectivo con validación del SHA Git de Parte VI.
+- [x] Validar tamaño/SHA-256 de cada miembro usando el contexto OOXML generado.
+- [x] Agrupar las 30 referencias en 25 medios únicos.
+- [x] Aislar la extracción con `[parity-only][part-vi-media-only]`; no se modifican módulos ni assets.
+- [ ] Ejecutar workflow y revisar artifact.
+- [ ] Inspeccionar visualmente los 25 medios y cotejar con M1–M12.

@@ -13,3 +13,11 @@
 - DOCX Parte VI: Git blob `804fab4a4f43d580b198a750d0370ade2522cfed`.
 
 **Estado:** plan preparado; extractor pendiente.
+
+
+
+## Extractor selectivo
+- Script `scripts/extraer_medios_parte_vi.py` preparado para extraer los 25 miembros únicos de Parte VI.
+- Workflow aislado por etiqueta `[parity-only][part-vi-media-only]`; no ejecuta integradores productivos.
+- Se publicarán `manifest.tsv`, `contexto.tsv` y los bytes originales para inspección.
+- Próximo: revisar run/artifact, crear hojas de contacto y comparar los medios con M1–M12.

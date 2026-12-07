@@ -2157,3 +2157,13 @@
 - DOCX Parte VI Git blob: `804fab4a4f43d580b198a750d0370ade2522cfed`.
 - Backup exacto del workflow de extracción: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
 - Próximo: preparar extractor selectivo con verificación de tamaño/SHA-256, generar artefacto acotado e inspeccionar visualmente los medios antes de decidir integración.
+
+
+
+## MAN-CP-MAN-PARTE-VI-MEDIA-001 — extractor preparado (2026-12-07)
+- HEAD de inicio: `82f83ec85883ba6633017592d4304174151a8445`.
+- Script `scripts/extraer_medios_parte_vi.py` preparado: 25 medios únicos, 30 referencias; validación SHA Git del DOCX, tamaño y SHA-256 por medio.
+- Workflow `.github/workflows/extraccion-fuentes.yml` actualizado para ejecutar/publicar el artefacto solo con `[part-vi-media-only]`.
+- Backup exacto previo del workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
+- No se modifican módulos ni assets productivos.
+- Próximo: commit con `[parity-only][part-vi-media-only]`, revisar ejecución y artefacto.
