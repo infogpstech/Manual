@@ -610,3 +610,12 @@
 
 
 - Ampliación QA-VIS-051: inspeccionados los recortes de M1 320/360/390/430/768/1024/1440 px. El patrón de división de palabras con guion aparece en los siete; impacto visual mayor en 320/360 px. Sin cambios productivos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-FUENTE-HTML-PDF-059 (2026-12-07)
+- Se localizó y verificó `documentos/fuentes/manual/manual.html` (920,066 bytes) y sus 115 PNG asociados `manual001.png`–`manual115.png`.
+- El HTML reproduce páginas del documento original con imagen de página y texto posicionado como capa HTML. En varias páginas el PNG es blanco/casi blanco y el texto está en nodos HTML; por tanto, para cotejo visual se inspeccionan ambas capas y nunca se interpreta el PNG aislado.
+- Mapeo inicial: p.5 introducción; p.6 presaberes 1.1–1.2; p.7 conocimientos para instalación; p.8 términos; p.9 inicio de parte II. PNG 001 y 009–010 visualizados como prueba de que el método permite recuperar imágenes/ubicación original.
+- Desde este checkpoint, `documentos/fuentes/manual/manual.html` es fuente visual complementaria prioritaria junto a PDF/Word. Uso exclusivo de referencia, no plantilla para convertir o reemplazar el manual web actual.
+- Método alternativo documentado: fetch_file del HTML, localizar pageN-div y extraer el PNG asociado mediante encoding base64 para inspección directa. No se modificó código, contenido, imágenes ni fuentes.
+- M1 sigue abierto; M2 bloqueado. Continuar auditoría solo registrando hallazgos.

@@ -333,3 +333,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 
 
 - Ampliación QA-VIS-051: se revisaron los recortes de M1 en 320/360/390/430/768/1024/1440 px. La fragmentación tipográfica aparece en todos los anchos; se acentúa en los móviles más estrechos. Sin cambios productivos.
+
+
+## QA-VIS-052 — fuente HTML original como referencia de auditoría
+- Se localizó `documentos/fuentes/manual/manual.html` con 115 páginas y 115 PNG asociados. Se verificó la coexistencia de imágenes de página y texto HTML posicionado; los PNG casi blancos no implican ausencia de contenido.
+- Se utilizará para cotejar contenido y ubicación original de imágenes frente al manual web actual, junto con PDF/Word. No se utilizará como plantilla ni se convertirá el manual web al formato de la fuente.
+- Se documentó el método alternativo de extracción/visualización de PNG mediante GitHub base64 cuando falle el renderizador habitual.
+- Auditoría exclusivamente observacional: no se tocó código, contenido ni recursos productivos.

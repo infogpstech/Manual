@@ -372,3 +372,12 @@
 
 
 - [x] Ampliar QA-VIS-051 con inspección visual de 320/360/390/430/768/1024/1440 px; confirmar patrón de palabras fragmentadas en los siete anchos, más notorio en 320/360 px.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-052, fuente HTML convertida del PDF
+- [x] Localizar la fuente en la ruta real `documentos/fuentes/manual/manual.html` y verificar 115 páginas HTML más 115 PNG asociados.
+- [x] Verificar visualmente PNG de portada y páginas con imágenes (p.1, p.9–10) y comprobar que p.5–8 tienen texto como capa HTML aunque el PNG esté casi blanco.
+- [x] Registrar mapeo inicial de páginas originales: p.5 introducción; p.6 presaberes; p.7 conocimientos; p.8 términos; p.9 inicio de Parte II.
+- [x] Incorporar la fuente como referencia visual de ubicación/orden de imágenes y contenido, sin copiar su diseño ni sustituir el manual web actual.
+- [ ] Continuar cotejo M1 sección por sección con las capas de texto y PNG de la página fuente correspondiente.
+- **Restricción vigente:** auditoría observacional; registrar hallazgos únicamente. No resolver código ni modificar producción.

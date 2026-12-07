@@ -1435,3 +1435,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 - [x] Ampliar la revisión visual de QA-VIS-051 a 320/360/390/430/768/1024/1440 px; el patrón de fragmentación con guion aparece en todos, más notorio en 320/360 px.
+
+
+## QA-VIS-052 — fuente HTML de referencia visual del PDF
+- [x] Identificada `documentos/fuentes/manual/manual.html` y sus 115 PNG de página.
+- [x] Verificada la estructura combinada: imagen de página más texto HTML posicionado; algunas páginas tienen fondo PNG blanco y texto extraído en HTML.
+- [x] Método de inspección alternativo documentado para fallos de render PDF/Word: extraer PNG por base64 y revisar la capa de texto del pageN-div.
+- [ ] Utilizar esta referencia en el cotejo visual continuo de M1 y los módulos siguientes cuando corresponda, registrando discrepancias sin editar código.

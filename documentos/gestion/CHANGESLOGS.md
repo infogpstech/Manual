@@ -2297,3 +2297,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 
 - Se amplió QA-VIS-051 mediante inspección de las capturas M1 a 320/360/390/430/768/1024/1440 px; el patrón de fragmentación aparece en los siete anchos, más evidente en 320/360 px. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-052, incorporación de fuente HTML original del PDF
+- Localizado `documentos/fuentes/manual/manual.html` en `documentos/fuentes/manual/`, con 115 páginas y PNG asociados. Verificada la combinación de imagen de página y texto HTML posicionado.
+- Se inspeccionaron visualmente portada y páginas 9–10; se comprobó que páginas 5–8 tienen contenido textual en HTML aunque su PNG sea blanco. Se documentó método alternativo para consultar páginas/imágenes ante fallas de render.
+- La fuente se utilizará solo como referencia visual/contenido; no se copiará su diseño ni se sustituirá el manual web actual. Sin cambios productivos.
