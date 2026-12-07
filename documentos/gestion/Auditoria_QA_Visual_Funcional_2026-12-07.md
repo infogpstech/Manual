@@ -917,3 +917,24 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 - **Restricción aplicada:** no se modificó HTML, CSS, JavaScript, imágenes, contenido, estructura ni recursos productivos.
 
 **Nota de actualización de QA-VIS-030:** queda superada la limitación anterior respecto a la ausencia de capturas web: ahora sí se dispone de render real M1 generado por CI. Sigue vigente únicamente la falta de renders fuente PDF/Word necesarios para el cotejo visual comparativo completo.
+
+
+### QA-VIS-032 — el aviso «Importante» y la regla de fusibles usan el mismo icono de advertencia
+
+- **Módulo/sección:** M1, bloque 1.2; aviso «REGLA DE FUSIBLES» y aviso «Importante: la ubicación no es universal».
+- **Prioridad:** media.
+- **Estado:** pendiente de clasificación visual; no confirmado como discrepancia de fuente.
+- **Fuente:** PDF pp.7–8 y Word Parte I párrs.109–182. En los pasajes cotejados no se identificó una figura fuente que establezca un sistema de iconos para estos dos avisos.
+- **Web:** `modulos/modulo1.html`, líneas 234–235 y 303–304; ambos bloques utilizan `warning-box` y el mismo recurso `../assets/images/warning_icon.png` mediante `warning-icon`.
+- **Viewport/navegador:** capturas Chromium/Playwright del artefacto `qa-visual-manual-303`; revisión de escritorio 1440 px y móvil 390 px.
+- **Evidencia observada:** el aviso rotulado «Importante: la ubicación no es universal» y el aviso «REGLA DE FUSIBLES» presentan el mismo triángulo amarillo de advertencia y el mismo tratamiento visual. El primero comunica una nota de carácter orientativo; el segundo se presenta como regla/advertencia.
+- **Impacto:** la presentación actual no diferencia visualmente una nota importante de una advertencia, aunque el criterio editorial exige distinguir su función, color, tamaño y ubicación.
+- **Corrección requerida:** antes de cualquier corrección, definir y documentar la clasificación semántica de ambos avisos y contrastarla con el sistema visual general del manual. No cambiar iconos ni estilos durante esta auditoría.
+- **Dependencias o dudas:** las páginas fuente de M1 no muestran una figura equivalente; falta comprobar si existe una norma visual general aplicable a todas las partes y cotejarla con los triángulos de nota importante/advertencia del resto del manual. Mantener pendiente hasta completar ese contraste.
+
+### QA-VIS-031 — ampliación de métodos para recuperar la fuente visual
+
+- Se inspeccionó el artefacto de publicación GitHub Pages del HEAD actual (`github-pages-current-branch.zip`, run `47881529606`): contiene el sitio publicado, pero no incluye archivos PDF ni DOCX de fuente.
+- Se inspeccionó `fuentes-extraidas.zip`: incluye texto extraído y medios DOCX; los únicos renders del PDF consolidado incluidos son páginas 41, 42, 67, 68, 72 y 73. No hay renders de páginas 5–8 ni páginas renderizadas del Word Parte I.
+- Se buscó en la biblioteca de archivos por los nombres exactos `Manual Borrador.pdf` y `Manual Borrador_parte I.docx`; no se encontraron los originales. No se utilizaron presentaciones de capacitación ni documentos complementarios como sustitutos de las fuentes obligatorias.
+- Resultado: se agotaron las alternativas de artefactos y biblioteca disponibles en esta conexión para recuperar los renders de M1. La comparación fuente-web permanece pendiente; el trabajo de cotejo textual y la revisión visual del lado web continúan con la evidencia disponible.
