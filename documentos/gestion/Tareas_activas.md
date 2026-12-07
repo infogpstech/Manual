@@ -2165,4 +2165,4 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Excluir la asignación genérica +12 V/30/87a y pruebas con motor encendido.
 - [ ] Revisión visual Beta móvil/escritorio.
 - [x] Añadir la identificación textual de cada extremo con diagrama OEM e instrumento compatible, sin asignación universal de terminales.
-- Estado: texto y figura original integrados; Code Review focalizado PASS; Beta visual pendiente.
+- Estado: texto y figura original integrados; Code Review focalizado PASS tras corregir un separador de línea; Beta visual pendiente.

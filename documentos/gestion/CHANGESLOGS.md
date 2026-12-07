@@ -1817,3 +1817,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (paso textual de identificación)
 - M7 añade la identificación de cada extremo con diagrama OEM e instrumento compatible después de la separación/aislamiento.
 - Se excluyen asignaciones genéricas de terminales y criterios por color/posición.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (corrección de HTML)
+- Se corrige un salto de línea literal introducido en M7 durante la adición del paso de identificación; no cambia el texto ni la estructura de figuras.
