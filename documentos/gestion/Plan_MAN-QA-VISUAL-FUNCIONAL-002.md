@@ -515,3 +515,13 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - M11 cerrado mediante QA-VIS-080. Se comparó GPS Tracker ST.pdf (2 páginas), GPS Tracker ST.docx (3 páginas, con una página en blanco intermedia) y web en cuatro viewports.
 - Pinout de tabla y contenido de registro/pruebas coincide. El diagrama web no muestra la etiqueta del pin 87a azul que sí aparece en PDF. HTML contiene «\\n» literal antes de la primera imagen. Sticky se superpone en móvil/tablet.
 - M12 es la siguiente etapa: comparar modulos/modulo12.html con Dashcam_JC371_Manual_v2.docx y .pdf; incluye 19 acordeones y 29 imágenes.
+
+## Cierre de M12 — QA-VIS-088 (2026-12-07)
+- [x] Renderizar PDF JC371 y DOCX JC371; inspeccionar 15 páginas PDF y 16 páginas Word convertidas.
+- [x] Renderizar M12 web en 360/390/768/1366 px y expandir los 19 acordeones.
+- [x] Comparar texto, tablas, secuencia, diagramas, fotografías, cableado, pruebas y ubicación de figuras.
+- [x] Registrar hallazgos en la auditoría única como QA-VIS-081–087.
+- [x] Cerrar M12 en fase observacional, sin modificar el manual productivo.
+- **Resultado:** 29 referencias de imagen (28 archivos WebP únicos), 0 rotas, 0 alt ausentes/vacíos, 0 overflow, 0 errores JS/consola y 0 solicitudes fallidas. El sticky se superpone en 360/390/768 px.
+- **Siguiente fase:** consolidar hallazgos M1–M12 y preparar correcciones por prioridad únicamente cuando el responsable autorice la fase de implementación. Las pruebas Beta físicas permanecen pendientes.
+

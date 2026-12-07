@@ -362,16 +362,8 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - QA-VIS-066: comparación directa de PNG fuente p.14–15 con M2 2.3.4–2.3.6. Se identifican cuatro figuras sin referencia web: ubicación del parlante, buzzer, conjunto sensor de temperatura y sensor de nivel de combustible.
 - M2 continúa en auditoría; no se modificaron HTML/CSS/JS ni recursos.
 
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
 
-
-
-
-
-
-
-
-
-
-
-
-
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-BUZZER-SENSORES-073 (2026-12-07)
+- QA-VIS-067: cotejo textual de M2 2.3.5–2.3.6 con fuente p.15. Se confirma conservación de conexiones buzzer, módulo/configuración del sensor de temperatura y compatibilidad/variabilidad del sensor de combustible. Sin omisiones textuales sustantivas identificadas.
+- M2 continúa en auditoría; sin cambios productivos.

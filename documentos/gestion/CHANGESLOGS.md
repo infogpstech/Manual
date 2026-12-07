@@ -2490,3 +2490,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Coinciden prefijo R2 en IMEI/SIM, campos Serie 1/2 y pruebas con monitoreo limitadas a ubicación.
 - Defecto HTML: aparece «\\n» literal antes de la primera figura. M11 queda cerrado observacionalmente; M12 inicia con Dashcam JC371.
 - Artefacto 16116104021, SHA-256 91026bdfda8f54b2bcf1bed03733af82ff76abb54b24368303391958a79edf63.
+
+## 2026-12-07 — QA-VIS-088: cierre de auditoría visual M12 y corrección del identificador de capturas
+- Se renderizaron Dashcam_JC371_Manual_v2.pdf (15 páginas), Dashcam_JC371_Manual_v2.docx (16 páginas convertidas) y M12 web en 360/390/768/1366 px.
+- Se expandieron 19 acordeones; 29 referencias de imagen (28 WebP únicos), 0 rotas, 0 alt ausentes/vacíos, 0 overflow horizontal, 0 errores JS/consola y 0 solicitudes fallidas.
+- Se registraron QA-VIS-081–087: tabla de operación agrupada bajo accesorios, colores LED incorrectos, marcadores de paso duplicados, pares de imágenes fuente apilados, figura de comunicación celular duplicada/pixelada con texto alt repetido, encabezado 4.7 desplazado y solapamiento sticky.
+- M12 queda cerrado en fase observacional. No se modificó HTML, CSS, contenido ni imágenes productivas.
+- Se corrigió únicamente el auxiliar `scripts/qa/visual-m12.cjs`: nombres de captura `m11-*` pasan a `m12-*`. La lógica de navegación/captura y las rutas no cambian. Respaldo exacto previo conservado fuera del repositorio durante el cambio.
+- Evidencia inicial: run 47946450268, artifact 16116716375, SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46. Se ejecutará nuevamente el workflow tras el cambio del auxiliar.
+

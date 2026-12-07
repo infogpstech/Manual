@@ -1592,3 +1592,52 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Defecto HTML confirmado:** aparece literalmente el texto «\\n» entre el párrafo de 11.1 y la primera figura, visible en escritorio y móvil. Corresponde a una secuencia escapada insertada en el HTML, no a una separación visual intencional.
 - **Word fuente:** el render de DOCX produce una página 2 totalmente en blanco entre el pinout y la orden de trabajo; el PDF final no contiene esa página vacía. Registrar como artefacto de paginación del Word, no como contenido ausente en el manual web.
 - **Estado:** M11 CERRADO en fase observacional. Hallazgos abiertos para una etapa posterior de corrección: quitar «\\n» literal; completar en el diagrama web la nota del pin 87a azul; corregir sticky de navegación y revisar legibilidad móvil. No se modificó código, contenido ni recursos productivos.
+
+### QA-VIS-081 — M12, ubicación de la información de operación y jerarquía de secciones (2026-12-07)
+- **Fuentes:** Dashcam_JC371_Manual_v2.pdf, pp.2–6; Dashcam_JC371_Manual_v2.docx renderizado, pp.3–7. **Web:** `modulos/modulo12.html`.
+- La tabla de parámetros de operación (tensión de funcionamiento, temperaturas, protección ESD, subtensión/sobretensión y polaridad) corresponde a «03 / Información de operación» en PDF p.5 y Word p.6. En la web está dentro del acordeón «2.1 Accesorios», después de la lista de accesorios y su figura; no queda agrupada bajo un bloque de contenido propio de la sección 03.
+- Los rótulos «01 / Descripción General», «02 / Componentes», «03 / Información de operación» y «04 / Instalación» aparecen consecutivamente antes del primer acordeón 1.1. En las fuentes, cada encabezado precede directamente a su bloque correspondiente. La presentación web anticipa los rótulos y separa visualmente algunos encabezados de su contenido.
+- La diferencia afecta la ubicación y jerarquía, no la presencia de la tabla de parámetros: sus valores están presentes en la web. No se propone reubicar ni corregir durante esta fase.
+
+### QA-VIS-082 — M12, correspondencia cromática de los indicadores LED (2026-12-07)
+- **Fuentes:** PDF p.3; Word renderizado p.4. **Web:** acordeón «1.1 Descripción de funcionalidades», tabla «1.2 Indicación de luces LED».
+- La fuente diferencia los indicadores rojo, verde, azul y blanco y representa cada estado con círculos del color correspondiente (en blanco, círculos negros). En la tabla web, las secuencias de círculos se representan con el emoji rojo 🔴 para los cuatro grupos, incluidos Verde, Azul y Blanco.
+- La etiqueta textual de cada color se conserva, pero la codificación visual no corresponde al color del indicador descrito. Registrar como discrepancia de iconografía/color, sin sustituir símbolos en auditoría.
+
+### QA-VIS-083 — M12, numeración duplicada en los pasos de instalación (2026-12-07)
+- **Fuentes:** PDF p.8; Word renderizado p.9. **Web:** acordeón «4.4 Instalación», `modulos/modulo12.html`.
+- Los párrafos web muestran «①①Paso 1», «②②Paso 2» y «③③④④Paso 3». En las páginas fuente, los párrafos aparecen como «Paso 1», «Paso 2» y «Paso 3»; los números circulares se encuentran en las fotografías para identificar visualmente los puntos, no duplicados en el texto.
+- La duplicación es visible en la captura web de escritorio y en las capturas móviles. Los pasos 4–7 no presentan la misma duplicación textual. Registrar como duplicación de marcadores dentro del texto.
+
+### QA-VIS-084 — M12, disposición y escala relativa de fotografías de instalación (2026-12-07)
+- **Fuentes:** PDF p.8 / Word p.9 para los pasos 1 y 3; páginas siguientes para los pasos 4–7. **Web:** acordeón «4.4 Instalación».
+- En PDF p.8, las dos fotografías del paso 1 y las dos imágenes del paso 3 aparecen en pares, lado a lado. En web, cada recurso se presenta como figura independiente a ancho completo y en secuencia vertical, también en escritorio y tablet; no se conserva la composición horizontal de la fuente.
+- Recursos del paso 1: `dashcam_8c09147b56c4be58.webp` (811×542 px) y `dashcam_a34194db3bca250a.webp` (1055×663 px). A 1366 px de viewport cada uno se presenta a 760 px de ancho; a 768 px, a 670 px. Recursos del paso 3: `dashcam_39b8e7bb66776d66.webp` (805×501 px) y `dashcam_5ae87e54cd3ea729.webp` (908×532 px), con el mismo ancho de presentación. Las dimensiones físicas individuales de las figuras en la página fuente no están disponibles en la evidencia exportada; no se estiman.
+- En móvil la disposición vertical evita desbordamiento y es una adaptación legible, pero la diferencia de composición también se mantiene en escritorio/tablet, donde la fuente muestra pares horizontales. Registrar como diferencia de posición, alineación y escala relativa; no agrupar ni reordenar durante esta fase.
+
+### QA-VIS-085 — M12, duplicación y pérdida de contexto en la figura de comunicación celular (2026-12-07)
+- **Fuentes:** PDF p.12; Word renderizado p.13. **Web:** acordeón «3. Verificación de la comunicación celular».
+- La fuente muestra una figura compuesta: vista del equipo con las referencias de indicadores y una vista de la aplicación móvil dentro del marco del teléfono. En web se referencia dos veces consecutivas el mismo archivo `dashcam_3e069ce2677dd5c8.webp` (340×262 px), que contiene la captura de video, además del recurso `dashcam_fae3a425bd805255.webp` (855×566 px) para la vista del equipo. La captura de video queda duplicada y separada del contexto del teléfono.
+- El recurso de 340×262 px se amplía a 760×586 px en escritorio y 670×516 px en tablet, y la captura se observa pixelada. El tamaño y la ubicación de la captura dentro del teléfono fuente son menores; las dimensiones exactas de esa subfigura no están disponibles.
+- El párrafo web contiene antes de la explicación la cadena visible repetida «XC4000-07405Live VideoG4 Jing Gang Ao Gao Su…». Los atributos alt de las tres figuras repiten esa misma cadena y no describen de forma diferenciada los elementos gráficos. La fuente no contiene esa cadena como texto de procedimiento.
+- Registrar duplicación, ampliación con pérdida de nitidez, separación del conjunto gráfico y texto/alt no descriptivo. No sustituir ni retirar figuras durante la auditoría.
+
+### QA-VIS-086 — M12, encabezado 4.7 fuera de secuencia (2026-12-07)
+- **Fuentes:** PDF p.12; Word renderizado p.13. **Web:** `modulos/modulo12.html`.
+- En la fuente, «4.7 Pruebas de funcionamiento» aparece después de «4.6 Instalación de accesorios». En el HTML, el encabezado `<h3>4.7 Pruebas de funcionamiento</h3>` está colocado inmediatamente después del acordeón «4.2 Preparación de la instalación» y antes de «4.3 Diagrama», «Descripción de la instalación» y «4.4 Instalación». Los cuatro acordeones de verificación aparecen más adelante, después de «4.6 Instalación de accesorios».
+- El contenido de las cuatro verificaciones está presente, pero el encabezado 4.7 queda visualmente anticipado y separado de su bloque. Registrar como desplazamiento de encabezado/orden de lectura.
+
+### QA-VIS-087 — M12, superposición del control de navegación en móvil y tablet (2026-12-07)
+- **Evidencia:** Chromium/Playwright, captura focalizada del encabezado y mediciones DOM en 360×800, 390×844, 768×1024 y 1366×900.
+- En 360 px, el control «Contenido» ocupa x=12–139, y=8–56; el encabezado «12. Dashcam JC371» ocupa x=28–332, y=16–44. En 390 px, el control conserva x=12–139, y=8–56 y el encabezado ocupa x=28–362, y=16–44. En 768 px, el control ocupa x=12–139, y=8–56 y el encabezado x=29–739, y=16–46. Se confirma intersección geométrica en los tres viewports.
+- En escritorio 1366 px, el control no se superpone al encabezado. No se detectó overflow horizontal en ninguno de los cuatro tamaños.
+- Registrar como defecto responsive de navegación/encabezado. No se modifica CSS durante auditoría.
+
+### QA-VIS-088 — M12, cierre de comparación visual y métricas de render (2026-12-07)
+- **Fuentes:** Dashcam_JC371_Manual_v2.pdf (15 páginas) y Dashcam_JC371_Manual_v2.docx (16 páginas al convertir con LibreOffice). **Web:** `modulos/modulo12.html`.
+- Se inspeccionaron visualmente las 15 páginas PDF, las 16 páginas del render Word y las capturas web completas a 360, 390, 768 y 1366 px. La página 2 del Word contiene únicamente la frase final de la introducción; no es una página vacía ni contenido omitido por la web.
+- En cada viewport se expandieron los 19 acordeones. Se registraron 29 referencias de imagen y 28 archivos WebP únicos; 0 imágenes rotas, 0 atributos alt ausentes, 0 alt vacíos, 0 errores JavaScript, 0 errores de consola, 0 solicitudes fallidas y 0 overflow horizontal.
+- La evidencia automatizada confirma carga y proporción responsive de las imágenes; no equivale a una prueba manual de ampliación con el usuario ni a aceptación Beta en dispositivos físicos. Los hallazgos QA-VIS-081–087 permanecen abiertos para una fase posterior.
+- Workflow run `47946450268`, job `147073078125`, artifact `16116716375`, SHA-256 `8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46`. Las capturas de este primer artefacto se generaron desde M12, aunque sus nombres llevan erróneamente el prefijo `m11-`; se corrigió el auxiliar para que las siguientes capturas se identifiquen como M12.
+- **Estado:** M12 queda CERRADO en fase observacional. No se modificó el HTML, CSS, contenido ni recursos productivos. La corrección de los hallazgos queda fuera de esta tarea y requiere autorización expresa.
+

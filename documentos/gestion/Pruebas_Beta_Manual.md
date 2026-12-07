@@ -1681,3 +1681,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Renderizar Dashcam_JC371_Manual_v2.pdf y .docx.
 - [ ] Comparar 19 acordeones, 29 imágenes, diagramas, cableado, instalación y pruebas.
 - [ ] Renderizar M12 en cuatro viewports con todos los acordeones expandidos.
+
+## M12 — resultados de auditoría visual automatizada QA-VIS-088 (2026-12-07)
+- [x] Renderizar Dashcam_JC371_Manual_v2.pdf (15 páginas) y .docx (16 páginas convertidas).
+- [x] Comparar las 19 secciones/acordeones, las 29 referencias de imagen (28 archivos WebP únicos), tablas, diagramas, cableado, instalación y pruebas frente a las fuentes.
+- [x] Renderizar M12 en 360/390/768/1366 px con los 19 acordeones expandidos.
+- [x] Confirmar carga de las 29 referencias, cero imágenes rotas, cero alt ausentes/vacíos y cero overflow horizontal.
+- [ ] Verificar ampliación manual de imágenes, navegación con teclado y axe; no se consideran ejecutadas por el render visual.
+- [ ] Confirmar ubicación y montaje en entorno real autorizado; no se declara validada por esta auditoría.
+- **Hallazgos:** QA-VIS-081–087 en la auditoría única. La aceptación Beta física sigue pendiente y no bloquea el cierre de la auditoría observacional.
+- **Evidencia:** run 47946450268, artifact 16116716375 (SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46).
+
