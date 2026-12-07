@@ -1,14 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-VISUAL-SOURCE-039 (2026-12-07)
-- HEAD anterior: f3a6920d2cc9158335c2fc83e543c557f7ac0ab9; rama de trabajo exclusiva. `main` permanece sin cambios.
-- Se resolvió el bloqueo del render Word: run 47893102337/job 146888333452 SUCCESS. Artifact 16091319603 `qa-source-render-m1` (1.8 MB; SHA-256 51eb151d13f95cc2142e2d67251d44f91c37b290a204711dc0081a7c5959f833). Procedimiento: checkout de rama → LibreOffice headless DOCX→PDF → PyMuPDF PDF pp.5–8 a 2× y Word páginas que contienen párrafos 109–182 a 1.8× → mapa `word-page-paragraph-map.txt`.
-- Causa resuelta de run anterior: python-docx validaba medios DOCX y fallaba por CRC en `word/media/image5.png`. La versión actual lee solo `word/document.xml` con zipfile/lxml, evitando recorrer medios. El nuevo run confirma la corrección.
-- Se inspeccionaron visualmente renders PDF pp.5–8, Word Parte I páginas 6–9 y capturas web M1 desktop 1440 y móvil 390. QA-VIS-039 documenta el cotejo. En ese tramo no hay figuras didácticas fuente; el texto principal está presente; se confirman visualmente las diferencias editoriales ya registradas en QA-VIS-002/003/004/034. M1 sigue abierto.
-- Siguiente etapa obligatoria: M1 1.2.1–1.2.10. Renderizar PDF pp.32–33 y DOCX Parte III párrs.53–64,106–107,204–217,241–259; Parte VI 108–170; Parte VII 159–163,209–210,825–877,1072–1075,1222–1230,1266–1291. Comparar con web 1.2 a escritorio/móvil; no pasar a M2.
-- Sin modificaciones productivas ni a documentos fuente. Herramientas auxiliares QA únicamente en rama de trabajo.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-MERGE-040 (2026-12-07)
 - El workflow auxiliar separado para M1 1.2 no generó ejecución en el push de prueba; solo se inició Pages. Para evitar depender de un workflow recién agregado, se integra el job de render eléctrico como segundo job del workflow ya registrado y ejecutado `.github/workflows/qa-source-visual-m1.yml`.
 - Se amplían sus filtros a las fuentes Word Partes III, VI y VII. El nuevo job renderiza PDF pp.32–33 y fragmentos DOCX de los rangos registrados en QA-VIS-039. Se corrigen escapes del script para normalización de texto y saltos de línea.
@@ -229,3 +220,10 @@
 - Registradas omisiones de asignación específica del micrófono (rojo→pin 1 MICP; dorado→pin 2 AGND), detalles de antena/parlante, requisito del módulo de temperatura, ampliación CAN/BCM sin trazabilidad en la sección de sensores y figuras/triángulos amarillos ausentes.
 - QA-VIS-057 se complementa con la identificación visual de cada figura de antena, micrófono, parlante, buzzer y sensores.
 - M2 continúa abierto. No existe captura Chromium renderizada; no se afirma escala/posición/responsive. Sin cambios productivos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MODELOS-PERIFERICOS-068 (2026-12-07)
+- QA-VIS-061: cotejo de botón de pánico páginas fuente 55–57; texto mayormente conservado, con omisión de condición de pulsador dañado, condensaciones y referencia naranja añadida.
+- QA-VIS-062: diferencia de pin 10 GV300 (morado/línea blanca en fuente; morado/línea negra en web), omisión de puntos de conexión pin 6, precauciones GV58 omitidas y discrepancia sobre empalmes del conector GV75W.
+- Pendiente validación técnica independiente para discrepancias de conexión; no resolver ni modificar en fase de auditoría.
+- M2 continúa abierto; sin captura Chromium renderizada. Sin cambios productivos.

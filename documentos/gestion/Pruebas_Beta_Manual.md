@@ -1499,3 +1499,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Rastrear CAN/BCM añadido en sensor de combustible; la búsqueda no encontró esas expresiones en el pasaje fuente de sensores. Referencias separadas de CAN y BCM existen en otros contextos.
 - [x] Registrar figuras y triángulos amarillos visibles en las páginas fuente que no están referenciados en los bloques 2.3.2–2.3.6.
 - [ ] Revisar la presentación final y responsive en una captura Chromium M2 cuando exista evidencia disponible.
+
+
+## M2 — QA-VIS-061/062, botón de pánico y modelos/pines
+- [x] Comparar sección de botón de pánico con fuente pp.55–57; registrar condensaciones y adición de referencia naranja no expresada en esa sección.
+- [x] Verificar diferencia GV300 pin 10: fuente morado/línea blanca; web morado/línea negra.
+- [x] Verificar omisión en GV300 pin 6 de chasis/borne negativo de batería.
+- [x] Comparar precaución GV58: versiones sin conector, ausencia de fusible aéreo y secuencia de conexión negativa.
+- [x] Comparar procedimiento de conector GV75W; documentar discrepancia entre empalme directo indicado por fuente y desaconsejado por web, pendiente de validación.
+- [ ] Validar con responsable técnico/ficha OEM las discrepancias que afectan instrucciones de conexión; esta validación pertenece a la fase técnica posterior y no bloquea el registro de auditoría.

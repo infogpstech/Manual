@@ -56,3 +56,9 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - CAN/BCM: el texto añadido al bloque de sensor de combustible no aparece en ese pasaje fuente; referencias separadas existen en otros contextos (CAN page15 y BCM page69). Trazabilidad pendiente.
 - Imágenes: antena, micrófono/pinout/ubicaciones, parlante/cableado/ubicación, buzzer y sensores de temperatura/combustible, además de triángulos amarillos en páginas 9,10,12,13,14, no tienen referencias en los bloques M2 correspondientes.
 - Sin captura Chromium M2; posición/escala/responsive pendiente. Sin correcciones productivas.
+
+
+### QA-VIS-061/062 — botón de pánico y modelos/pines M2 (2026-12-07)
+- QA-VIS-061: páginas fuente 55–57 comparadas con 2.3.1; se conservan cuatro ubicaciones, pero M2 omite la condición de pulsador dañado, condensa detalles y añade «Naranja en la mayoría de modelos» sin que esa sección fuente lo indique.
+- QA-VIS-062: diferencia de pin 10 GV300 (fuente morado/línea blanca; web morado/línea negra); pin 6 omite chasis/borne negativo; GV58 omite precauciones de versiones sin conector y fusible aéreo; GV75W presenta diferencia sobre empalmes directos al arnés y protección contra humedad.
+- Mantener discrepancia GV75W sin resolver hasta validación técnica posterior. M2 sigue en auditoría; no modificar código.

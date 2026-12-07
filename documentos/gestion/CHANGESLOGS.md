@@ -2352,3 +2352,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se inspeccionaron visualmente las páginas fuente manual084–manual090 y se compararon con M2 2.3.2–2.3.6.
 - Se registraron diferencias textuales de antena, micrófono (asignación rojo→pin 1 MICP y dorado→pin 2 AGND), parlante y sensor de temperatura, además de contenido CAN/BCM añadido en el apartado de sensor de combustible sin correspondencia en ese pasaje fuente.
 - Se documentaron las fotografías, diagramas y triángulos amarillos ausentes de los bloques web. Sin cambios productivos ni captura Chromium.
+
+
+## 2026-12-07 — QA-VIS-061/062: botón de pánico y modelos/pines M2
+- Se cotejó el texto de botón de pánico con páginas 55–57 y se registraron condensaciones y referencia de color naranja añadida.
+- Se confirmó diferencia de color en pin 10 GV300 (fuente morado/línea blanca; web morado/línea negra) y omisión de los puntos de conexión del pin 6.
+- Se registraron omisiones de precauciones GV58 y discrepancia entre fuente y web sobre empalmes del conector GV75W. Pendiente validación técnica independiente; sin cambios productivos.

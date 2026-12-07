@@ -461,3 +461,15 @@ Registros trasladados desde `checkpoint.md` para conservar únicamente los 30 re
 - Próximo: consultar Actions para este nuevo SHA; si no se inicia automáticamente, la conexión disponible no ofrece dispatch manual. M1 abierto; M2 bloqueado.
 
 
+
+
+## Registro trasladado del checkpoint activo (2026-12-07)
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-VISUAL-SOURCE-039 (2026-12-07)
+- HEAD anterior: f3a6920d2cc9158335c2fc83e543c557f7ac0ab9; rama de trabajo exclusiva. `main` permanece sin cambios.
+- Se resolvió el bloqueo del render Word: run 47893102337/job 146888333452 SUCCESS. Artifact 16091319603 `qa-source-render-m1` (1.8 MB; SHA-256 51eb151d13f95cc2142e2d67251d44f91c37b290a204711dc0081a7c5959f833). Procedimiento: checkout de rama → LibreOffice headless DOCX→PDF → PyMuPDF PDF pp.5–8 a 2× y Word páginas que contienen párrafos 109–182 a 1.8× → mapa `word-page-paragraph-map.txt`.
+- Causa resuelta de run anterior: python-docx validaba medios DOCX y fallaba por CRC en `word/media/image5.png`. La versión actual lee solo `word/document.xml` con zipfile/lxml, evitando recorrer medios. El nuevo run confirma la corrección.
+- Se inspeccionaron visualmente renders PDF pp.5–8, Word Parte I páginas 6–9 y capturas web M1 desktop 1440 y móvil 390. QA-VIS-039 documenta el cotejo. En ese tramo no hay figuras didácticas fuente; el texto principal está presente; se confirman visualmente las diferencias editoriales ya registradas en QA-VIS-002/003/004/034. M1 sigue abierto.
+- Siguiente etapa obligatoria: M1 1.2.1–1.2.10. Renderizar PDF pp.32–33 y DOCX Parte III párrs.53–64,106–107,204–217,241–259; Parte VI 108–170; Parte VII 159–163,209–210,825–877,1072–1075,1222–1230,1266–1291. Comparar con web 1.2 a escritorio/móvil; no pasar a M2.
+- Sin modificaciones productivas ni a documentos fuente. Herramientas auxiliares QA únicamente en rama de trabajo.
+
+

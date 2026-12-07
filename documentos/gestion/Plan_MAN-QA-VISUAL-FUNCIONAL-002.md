@@ -393,3 +393,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se registraron: ausencia de figuras y triángulos amarillos; omisión de la asignación de micrófono rojo→pin 1 MICP y dorado→pin 2 AGND; diferencias en detalles de antena y alimentación/preparación del parlante; formulación de módulo de temperatura como posibilidad frente al requisito fuente; contenido CAN/BCM añadido en sensor de combustible sin correspondencia textual en esa sección.
 - La compatibilidad, ubicación y fijación de varios periféricos sí están recogidas; no clasificar todo el texto como omitido.
 - Sin captura Chromium M2; posición, escala y responsive siguen sin evidencia. No corregir durante auditoría.
+
+
+## QA-VIS-061/062 — cotejo complementario de M2 2.2 y 2.3.1 (2026-12-07)
+- Botón de pánico: cotejadas pp.55–57; se conservan los cuatro lugares sugeridos, pero M2 omite la condición de posible pulsador dañado, condensa detalles y añade «Naranja en la mayoría de modelos» sin respaldo explícito en esa sección.
+- GV300: diferencia confirmada en pin 10 (fuente morado/línea blanca; web morado/línea negra); pin 6 pierde la indicación de chasis o borne negativo de batería.
+- GV58LAU: M2 omite distinción de versiones y precaución fuente de ausencia de fusible aéreo/conectar negativo primero en versiones sin conector.
+- GV75W: fuente indica empalmes directos al arnés sin retirar conector y protección contra humedad; M2 desaconseja empalmes directos como solución general. Mantener como discrepancia que requiere validación, sin resolver.
