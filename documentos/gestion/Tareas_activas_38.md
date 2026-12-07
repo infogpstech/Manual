@@ -324,3 +324,12 @@
 - Run 47858867300 / artifact 16076068382: 230/230 PASS.
 - Verificados deep link M1, hash, apertura del acordeón destino, ubicación activa, retorno al índice, Enter/Espacio, autoavance contextual y ausencia de errores JS en escenarios ensayados.
 - No se da por probado el seguimiento del panel lateral durante scroll manual (QA-VIS-001) ni la apertura/cierre manual de los cuatro acordeones en todos los viewports. M1 permanece abierto.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-046, revisión de reporte responsive transversal
+- Run 47858867300, job 146767196119, artifact 16077667877: 149 ejecuciones, FAIL, 34 incidencias.
+- M1 no registra fallos de HTTP, overflow global, imágenes rotas, alt ausente ni JS; QA-VIS-033 sigue confirmado por la compresión visual de tabla 1.2.10 y aviso de scroll sin scroll real.
+- M4: dos figuras horizontales fuera de la expectativa fija de 260 px; pendiente cotejo fuente.
+- M7: grupos de imágenes con diferencia de alineación de 11 px, imágenes de alturas/proporciones distintas y seis iframes frente a cuatro esperados; pendiente cotejo fuente y validación de duplicaciones.
+- M11: tres figuras ST-907 visibles/cargadas en web frente a expectativa de dos del script; pendiente cotejo con documento complementario.
+- No tratar las 34 incidencias como defectos confirmados ni modificar recursos/código. M1 sigue abierto y mantiene prioridad secuencial.

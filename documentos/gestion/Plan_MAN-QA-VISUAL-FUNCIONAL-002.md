@@ -289,3 +289,11 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Artefacto 16076068382 del run 47858867300: report.md PASS 230/230.
 - M1: deep link, hash, expansión de acordeón, ubicación activa, retorno al índice, Enter/Espacio y autoavance contextual verificados. No hay excepciones JS en los escenarios M1.
 - Pendiente: scroll manual y sincronización del panel lateral (QA-VIS-001), prueba manual de los cuatro acordeones y visual responsive. No cierra M1.
+
+
+## QA-VIS-046 — revisión del reporte responsive automatizado (2026-12-07)
+- Run 47858867300/job 146767196119, artifact 16077667877: 149 ejecuciones, 34 incidencias, FAIL; cero errores de consola.
+- M1: 8 viewports con HTTP 200, sin overflow global, imágenes rotas, alt ausente ni errores JS. QA-VIS-033 confirmado por tabla 1.2.10 comprimida, sin scroll interno y con mensaje de desplazamiento visible.
+- M4/M7/M11: las señales del script se registran como pendientes de cotejo fuente. El test impone 260 px a imágenes de proporciones diversas, exige alineación de imágenes con tolerancia 1 px y espera exactamente dos figuras ST-907; estas expectativas deben contrastarse con la fuente antes de declarar defectos.
+- M7: seis iframes observados frente a cuatro esperados, con IDs repetidos y títulos/contextos distintos; revisar con fuente y no retirar.
+- Mantener la auditoría secuencial: M1 abierto; no iniciar M2 hasta resolver sus pendientes.

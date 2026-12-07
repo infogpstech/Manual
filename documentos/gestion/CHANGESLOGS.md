@@ -2261,3 +2261,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-045, automatización de navegación M1
 - Se descargó y revisó el artefacto 16076068382 del run 47858867300. report.md confirma 230/230 PASS, incluidos deep links, acordeón, retorno al índice, teclado y autoavance contextual M1.
 - QA-VIS-045 agregado al informe único; Pruebas Beta y plan separan los controles automatizados de los pendientes manuales. QA-VIS-001 sigue abierto. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-046 y actualización responsive M1
+- Se descargó y analizó el artefacto responsive 16077667877. El reporte marca FAIL (149 ejecuciones, 34 incidencias), sin errores de consola. M1 no tiene fallos de carga ni overflow global en ocho viewports; QA-VIS-033 sigue confirmado por compresión visual de tabla y mensaje de scroll sin scroll interno.
+- Se separaron señales automatizadas de defectos confirmados en M4/M7/M11; todos requieren cotejo directo con las fuentes antes de cambios.

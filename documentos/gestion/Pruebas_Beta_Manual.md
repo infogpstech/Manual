@@ -1389,3 +1389,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Abrir/cerrar manualmente cada uno de los cuatro acordeones de M1 y revisar sus estados en todos los viewports.
 - [ ] Verificar que el panel lateral siga la sección visible durante desplazamiento manual (QA-VIS-001); el informe automatizado no cubre esta condición.
 - **Resultado automatizado general:** 230/230 PASS. No equivale a aprobación visual/responsive completa ni a cierre de M1.
+
+
+## Resultados del QA responsive transversal — run 47858867300
+- [x] M1: verificados HTTP 200 y ausencia de overflow global, imágenes rotas, alt ausente y errores JS en 320/360/390/430/768/850/1024/1440 px.
+- [x] M1: confirmados iconos warning de 34×34 px en los ocho viewports.
+- [ ] M1: corregir en fase autorizada la tabla 1.2.10; a 320 px mide 238 px y a 390 px 308 px, sin scroll interno, pero con palabras partidas y filas excesivamente altas. El aviso de desplazamiento se muestra sin overflow.
+- [ ] M4/M7/M11: revisar las señales del reporte QA-VIS-046 contra PDF/Word antes de aceptar o descartar los 34 avisos del script.
+- **Resultado del job responsive:** FAIL, 149 ejecuciones y 34 incidencias; no hay errores de consola. Las incidencias se concentran en M4, M7 y M11; M1 no genera fallos en el reporte general, aunque QA-VIS-033 sigue confirmado por legibilidad.
