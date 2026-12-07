@@ -458,3 +458,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Resultados técnicos de render: 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow horizontal y 0 errores JS/consola.
 - QA-VIS-013 se cierra: las fotografías reales de baterías sí están en la imagen compuesta. QA-VIS-042 permanece por el orden de fotografías/diagramas.
 - M3 sigue abierto por diferencias de secuencia, Smart Key/voltaje, orden de medios, herramientas/relé y defectos responsive.
+
+
+## Cierre M3 y apertura M4 (2026-12-07)
+- M3 queda CERRADO mediante QA-VIS-072. La inspección visual renderizada cubrió PDF/HTML pp.20–35, Word Parte II párrs.155–259 y web en 360/390/768/1366 px.
+- QA-VIS-013 se cierra: la imagen compuesta m1_inspeccion_de_vehiculo_8.png contiene las dos fotografías reales de baterías. QA-VIS-042 sigue abierto por el orden distinto de fotos/diagramas.
+- La verificación cruzada localizó las herramientas manuales y la figura coaxial/fibra óptica en M5; el relé general 12/24 V permanece sin imagen equivalente identificada.
+- M4 es el siguiente módulo: arnés, conexiones, calibres, tendido, empalmes, encintado, terminales y periféricos. Fuentes previstas: PDF/HTML pp.10–12, 35–50 y 84–90; DOCX Parte III párrs.194–236 y Parte IV párrs.21–138.

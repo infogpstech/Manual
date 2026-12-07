@@ -9,7 +9,7 @@
 ### Estado
 - **M1: CERRADO — QA-VIS-055.**
 - **M2: CERRADO — QA-VIS-070.** Fuente HTML/PDF y Word Parte I renderizadas; web M2 capturada en móvil, tablet y escritorio. Los hallazgos quedan para fase de corrección posterior.
-- **M3: EN CURSO.** Continuar el cotejo visual y responsive de recepción, identificación del vehículo, inspección, encendido, baterías y verificación de voltaje.
+- **M3: CERRADO — QA-VIS-072.** Se completó el cotejo visual renderizado de PDF/HTML pp.20–35, Word Parte II párrs.155–259 y web M3 en 360/390/768/1366 px. Se revalidaron QA-VIS-010–013 y QA-VIS-042; las decisiones técnicas y editoriales pendientes quedan registradas, no bloquean el cierre observacional.
 
 ### Fuentes y alcance M3
 - **Rango DOCX confirmado:** Parte II, párrafos 155–259. El texto extraído contiene recepción, formulario, aproximación, identificación, aseguramiento del área, inspección y procedimiento de encendido; las imágenes fuente se ubican en párrafos 171–259.
@@ -34,12 +34,17 @@
 - QA-VIS-011/012 siguen pendientes de validación técnica. Las imágenes de ráchet, llaves métricas, palanca y relé de fuente p.20 requieren verificación cruzada con M4/M5.
 - Workflow run 47937089125; artefacto web 16111408977 (SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5); Word 16112502131 (SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6).
 
+### Cierre M3 y revisión cruzada
+- QA-VIS-013 se cierra: las dos fotografías reales de baterías están incluidas en m1_inspeccion_de_vehiculo_8.png.
+- Las herramientas de ratchet/llaves métricas/palanca y el gráfico coaxial/fibra óptica se localizaron en M5; no son omisiones globales.
+- La fotografía general del relé 12/24 V de fuente no se encontró en M3/M4/M5; queda pendiente como posible brecha de medio.
+- M3 queda CERRADO en fase observacional. QA-VIS-011/012 requieren aprobación técnica y QA-VIS-010/042 decisión editorial.
+
 ### Próximos pasos
-1. Inspeccionar modulos/modulo3.html, assets/css/style.css, recursos y navegación antes de cualquier cambio.
-2. Localizar las páginas físicas exactas del PDF y los párrafos/páginas Word Parte II; renderizar únicamente las páginas pertinentes.
-3. Capturar M3 web a 390, 768 y 1366 px, con acordeones expandidos; comprobar overflow, imágenes rotas/alt, alineación, proporciones, orden, recortes y navegación.
-4. Comparar fuente PDF/HTML, Word y web lado a lado; registrar hallazgos nuevos con IDs únicos en la auditoría única.
-5. Actualizar Beta, changelog y checkpoint; cerrar M3 solo cuando todas sus secciones y medios del alcance tengan evidencia renderizada.
+1. M3 cerrado mediante QA-VIS-072; no corregir hallazgos durante la fase observacional.
+2. Continuar con M4: arnés, conexiones, calibres, tendido, empalmes, encintado, terminales y periféricos.
+3. Revalidar QA-VIS-014–016 contra PDF/HTML, Word Parte III/IV y manual web; no asumir vigencia sin cotejo.
+4. Renderizar fuente y web M4 en 360/390/768/1366 px, actualizar Beta y checkpoint y continuar.
 
 ### Restricciones
 - No corregir durante la auditoría observacional.

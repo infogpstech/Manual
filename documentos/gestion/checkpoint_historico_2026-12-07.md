@@ -126,3 +126,37 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-INTRODUCCION-VISUAL-058 (2026-12-07)
+- QA-VIS-051: comparación visual de PDF p.5, Word Parte I p.6 y web M1 390/1440 px.
+- Los cuatro párrafos y su orden se conservan; el subtítulo «Propósito del manual» es editorial adicional. No hay figuras fuente en esa página.
+- Hallazgo: la web presenta fragmentación de palabras con guiones en cortes de línea, muy visible a 390 px y también presente a 1440 px. No se detectó pérdida o recorte de párrafos en el tramo inspeccionado.
+- Se registra únicamente el hallazgo; no se modifica HTML/CSS/JS, contenido ni recursos. No se determina causa CSS ni se propone como corrección ejecutada.
+- M1 sigue abierto; M2 no inicia. QA-VIS-001/002/003/004/024/025/029/033/034 y QA-VIS-041/044 permanecen activos, además de QA-VIS-051 y Beta manual.
+- Siguiente: continuar cotejo visual M1 con las evidencias fuente disponibles y registrar diferencias sin resolver código.
+
+
+- Ampliación QA-VIS-051: inspeccionados los recortes de M1 320/360/390/430/768/1024/1440 px. El patrón de división de palabras con guion aparece en los siete; impacto visual mayor en 320/360 px. Sin cambios productivos.
+
+
+
+
+
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-FUENTE-HTML-PDF-059 (2026-12-07)
+- Se localizó y verificó `documentos/fuentes/manual/manual.html` (920,066 bytes) y sus 115 PNG asociados `manual001.png`–`manual115.png`.
+- El HTML reproduce páginas del documento original con imagen de página y texto posicionado como capa HTML. En varias páginas el PNG es blanco/casi blanco y el texto está en nodos HTML; por tanto, para cotejo visual se inspeccionan ambas capas y nunca se interpreta el PNG aislado.
+- Mapeo inicial: p.5 introducción; p.6 presaberes 1.1–1.2; p.7 conocimientos para instalación; p.8 términos; p.9 inicio de parte II. PNG 001 y 009–010 visualizados como prueba de que el método permite recuperar imágenes/ubicación original.
+- Desde este checkpoint, `documentos/fuentes/manual/manual.html` es fuente visual complementaria prioritaria junto a PDF/Word. Uso exclusivo de referencia, no plantilla para convertir o reemplazar el manual web actual.
+- Método alternativo documentado: fetch_file del HTML, localizar pageN-div y extraer el PNG asociado mediante encoding base64 para inspección directa. No se modificó código, contenido, imágenes ni fuentes.
+- M1 sigue abierto; M2 bloqueado. Continuar auditoría solo registrando hallazgos.
+
+
+
+
+
+
+

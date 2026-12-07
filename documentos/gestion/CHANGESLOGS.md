@@ -2414,3 +2414,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registraron el solapamiento sticky con 3.1.6.1, las tarjetas de procedimiento estrechas en móvil y diferencias de secuencia/voltaje/Smart Key.
 - Workflow run 47937089125; web ID 16111408977, SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5; Word ID 16112502131, SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6.
 - M3 permanece en curso; no se modificó código, contenido ni recursos productivos.
+
+
+## 2026-12-07 — QA-VIS-072: cierre visual M3 y continuidad M4
+- M3 queda cerrado en la fase observacional tras renderizar PDF/HTML pp.20–35, Word Parte II párrs.155–259 y web a 360/390/768/1366 px.
+- Se confirmó que las fotos reales de baterías están presentes en la imagen compuesta; QA-VIS-013 se cierra. QA-VIS-042 permanece por el orden distinto de fotos/diagramas.
+- Se verificó que las imágenes de ratchet/llaves métricas/palanca y cable coaxial/fibra óptica están representadas en M5; no son omisiones globales. La imagen del relé general 12/24 V no se localizó en M3/M4/M5 y queda pendiente.
+- Se mantienen diferencias técnicas de Smart Key/voltaje y de secuencia de procedimiento, documentadas en QA-VIS-010/011/012.
+- Siguiente etapa: M4, arnés, conexiones, empalmes, terminales y periféricos. No se modificó el manual web.

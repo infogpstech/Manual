@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 EN CURSO (QA-VIS-071). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 EN CURSO (Tareas_activas_42). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-071.
+- **Última actualización:** 2026-12-07 — QA-VIS-072.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1485,3 +1485,10 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Herramientas (PDF p.20):** las imágenes web m1_inspeccion_de_vehiculo_1–3 cubren cinta aislante, fajillas, cinta doble cara, terminales y pegamento. La fuente también muestra llave de ráchet, juego de llaves métricas, palanca saca-seguro y relé, sin una imagen equivalente identificada en M3. Como esos elementos pueden pertenecer al módulo de herramientas/relés, dejar pendiente la verificación cruzada con M4/M5 antes de clasificar como omisión definitiva.
 - **Límite de módulo:** PDF p.35 introduce selección de relé y tipos de cable; la web M3 incluye un texto de selección de relé, mientras el detalle de tipos de cable corresponde a la transición hacia el módulo eléctrico siguiente. No ampliar el alcance de M3 sin cotejar M4.
 - **Estado:** M3 continúa EN CURSO. Se completó el render y la comparación inicial, pero quedan pendientes la revisión de secuencia, la validación técnica Smart Key/voltaje y la asignación cruzada de imágenes de herramientas/relé. No se modificó código, contenido ni recursos productivos.
+
+
+### QA-VIS-072 — verificación cruzada de medios M3/M4/M5 y cierre visual M3 (2026-12-07)
+- **Herramientas de fuente PDF p.20:** la web M3 muestra cinta aislante, fajillas, cinta doble cara, terminales y pegamento mediante m1_inspeccion_de_vehiculo_1–3. Las imágenes de llave de ráchet, juego de llaves métricas y palanca saca-seguro están representadas en M5 mediante m1_herramientas_necesarias_3.png. No son una omisión global; se documenta que la representación está distribuida entre M3 y M5.
+- **Cable coaxial/fibra óptica de fuente PDF p.35:** está representado en M5 mediante m5_cable_coaxial_fibra_optica.webp. No se considera una omisión global.
+- **Relé general 12/24 V:** la fuente p.20 y p.35 muestra un relé automotriz general. No se encontró una imagen equivalente en M3/M4/M5. M4 contiene moto_rele_pulso_negativo.webp, que representa un circuito de corte por pulso negativo para motocicleta, no el relé general de 12/24 V. Mantener esta figura como posible omisión pendiente de decidir en M4.
+- **Cierre M3:** todas las secciones y medios del alcance PDF pp.20–35, Word Parte II párrs.155–259 y manual web M3 cuentan con evidencia renderizada y comparación. M3 queda CERRADO en la fase observacional; QA-VIS-010/011/012 y QA-VIS-042 permanecen documentados para decisión editorial/técnica. QA-VIS-013 se cierra porque la fotografía compuesta de baterías sí está presente. No se modificó código ni contenido productivo.

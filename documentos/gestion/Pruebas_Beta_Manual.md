@@ -1574,3 +1574,19 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Resolver técnicamente secuencia Smart Key/voltaje con responsable/fabricante (QA-VIS-011/012).
 - [ ] Verificar si las imágenes de ráchet, llaves métricas, palanca y relé pertenecen a M3 o a M4/M5.
 - [ ] Corregir responsive y orden editorial en una fase autorizada posterior.
+
+
+## M3 — cierre de evidencia visual QA-VIS-072
+- [x] Fuente HTML/PDF pp.20–35 y Word Parte II párrs.155–259 renderizados.
+- [x] Manual web M3 capturado a 360, 390, 768 y 1366 px; 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow y 0 errores.
+- [x] Verificar que las fotos de baterías sí están presentes en la imagen compuesta; cerrar QA-VIS-013.
+- [x] Verificar cobertura cruzada de herramientas y cable coaxial/fibra óptica en M5.
+- [x] Registrar la posible ausencia del relé general 12/24 V y mantener QA-VIS-011/012/042 abiertos según corresponda.
+- [ ] Resolver diferencias de secuencia, Smart Key, voltaje y orden de figuras en fase autorizada.
+
+## M4 — preparación de auditoría visual
+- [ ] Renderizar HTML/PDF páginas fuente 10–12, 35–50 y 84–90; confirmar páginas exactas y correspondencia.
+- [ ] Renderizar Word Parte III párrs.194–236 y Parte IV párrs.21–138.
+- [ ] Capturar manual web M4 a 360, 390, 768 y 1366 px.
+- [ ] Comparar arnés, calibres, puntos de conexión, empalmes, encintado, terminales y periféricos.
+- [ ] Revalidar QA-VIS-014–016; revisar imágenes, responsive y pruebas.
