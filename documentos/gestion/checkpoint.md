@@ -319,3 +319,12 @@
 - No se modificó HTML/CSS/JS/assets. No se abrió navegador ni se tomaron capturas.
 - Pendientes: pruebas visuales reales móvil/escritorio, interacción de acordeones/navegación, teclado/foco/scroll, validaciones técnicas QA-VIS-024/025/026 y correcciones posteriores a auditoría.
 - Siguiente: completar inspección visual y funcional de M1 cuando exista entorno de navegador; no iniciar M2 mientras M1 siga abierto.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-INTRO-PRESABERES-027 — cotejo 1.1 (2026-12-07)
+- HEAD de inicio verificado: `5a188a0aafc8adb6b456b15743917355af3908b9`; rama `redesign/manual-ux-2026-11-30`; `main` sin modificaciones.
+- Cotejados propósito/introducción y 1.1 con PDF pp.5–6 y DOCX Parte I párrs.109–138.
+- QA-VIS-027 registra correspondencia fuente-web y cuatro ampliaciones a validar: reporte sin SIM/cobertura, LBS reducido a triangulación, garantía universal de corte remoto seguro y coherencia de lista GNSS.
+- No se localizaron figuras didácticas de fuente en los párrafos de 1.1; los medios tempranos del DOCX son preliminares/de portada.
+- Sin cambios HTML/CSS/JS/assets. Sin navegador ni consulta externa; no se declara aprobación visual ni validación técnica externa.
+- M1 continúa abierto. Pendiente: tablas/avisos, revisión funcional restante y evidencia visual real. M2 permanece bloqueado hasta cierre de M1.
