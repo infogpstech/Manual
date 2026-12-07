@@ -220,3 +220,13 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - Los originales sí existen en el repositorio: PDF `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e…); Word Parte I `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292…).
 - La búsqueda fallida fue únicamente en Library. No afirmar que los originales faltan del repositorio.
 - Falta resolver su descarga/renderizado local desde esta conexión para comparar PDF pp.5–8 y Word Parte I párrs.109–182. Continuar con alternativas técnicas internas, sin intervención del responsable y sin modificar documentos.
+
+
+## Criterios adicionales obligatorios incorporados el 2026-12-07
+
+- **Rótulos «referencia visual»:** buscar en todos los módulos web encabezados, títulos, subtítulos, pies o rótulos que anuncien «Imágenes para referencia visual», «Imagen para referencia visual» o equivalentes. Registrar ubicación y texto. La etiqueta debe desaparecer en la fase posterior de corrección porque todas las imágenes del repositorio son referencias visuales por su propia naturaleza. No retirar imágenes ni pies técnicos útiles. No editar durante la auditoría.
+- **Triángulo amarillo:** nota importante que exige atención, pero que no representa por sí misma un riesgo de daño al sistema eléctrico por ignorarla.
+- **Triángulo rojo:** advertencia cuyo incumplimiento puede causar daños al sistema eléctrico del vehículo.
+- Recursos de referencia: `assets/images/warning_icon.png` (amarillo, verificado) y `assets/images/warning_icon1.png` (segundo triángulo, categoría roja según indicación del responsable). Clasificar cada bloque por su consecuencia técnica y registrar las discrepancias sin cambiar iconos.
+- **Lock/Unlock:** comprobar uso independiente de `assets/images/m7_sleep_mode_locks.png` y `assets/images/m7_sleep_mode_unlocks.png`. Registrar ubicación, contexto, proporción, dimensiones, alineación y respuesta en móvil/escritorio. Nunca representar ambas funciones con la misma imagen.
+- Estos controles se agregan al recorrido de todos los módulos. La auditoría continúa sin implementar ni corregir recursos o contenido.
