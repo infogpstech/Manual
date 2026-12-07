@@ -1782,3 +1782,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARIDAD-PARTE-IV-001
 - Triage 20/20 de candidatos POSIBLE_OMISION de Parte IV: 11 cubiertos, cinco migrados, una referencia obsoleta y tres excluidos/bloqueados.
 - Se mantienen pendientes los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-SAFETY-001
+- M7 incorpora la precaución de separar y aislar los extremos cuando un procedimiento autorizado requiera interrumpir un conductor, y restaurar la continuidad con un conector/terminal aprobado si la identificación es incorrecta.

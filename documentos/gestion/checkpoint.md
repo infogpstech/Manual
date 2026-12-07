@@ -1979,3 +1979,12 @@
 - No se publica el pinout blanco/café 85/30 ni el esquema 30/87a sin validación específica; tampoco se migra la prueba de corte con motor encendido.
 - El triage de POSIBLE_OMISION está cerrado, pero los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE aún requieren revisión.
 - Siguiente prioridad: continuar la paridad textual de Parte IV y luego Parte V; auditoría visual global permanece aplazada.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-SAFETY-001 — migración textual (2026-12-07)
+- M7 backup previo: blob `07fe776f0c5bdc2c1f19091753150d9ff1a47fec`.
+- Fuente: Parte IV, párrafos 219 y 250.
+- Se añade la precaución de mantener separados y aislados los extremos de un conductor cuando un procedimiento autorizado requiera interrumpirlo.
+- Si el conductor no corresponde a la función buscada, M7 indica suspender la intervención y restaurar la continuidad con conector/terminal aprobado conforme al procedimiento del vehículo.
+- No se migran pruebas exploratorias con el motor encendido.
+- Beta visual/editorial pendiente.

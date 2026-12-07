@@ -1202,3 +1202,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Revisar 20 candidatos POSIBLE_OMISION de Parte IV.
 - [x] Verificar que los bloques excluidos/bloqueados no se conviertan en instrucciones universales.
 - [ ] Revisar la paridad textual de los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.
+
+
+### MAN-PARTE-IV-CUT-SAFETY-001 — aislamiento de extremos
+- [ ] Confirmar que la precaución esté condicionada a un procedimiento autorizado.
+- [ ] Verificar que los extremos se mantengan separados y aislados.
+- [ ] Confirmar la indicación de restaurar continuidad con un conector/terminal aprobado si el conductor no corresponde.
+- [ ] Revisar presentación en móvil y escritorio.

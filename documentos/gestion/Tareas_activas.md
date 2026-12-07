@@ -2125,3 +2125,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Bloquear dos configuraciones de relé sin contexto suficiente y excluir una prueba de corte con motor encendido.
 - [ ] Continuar triage de los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.
 - **Estado:** triage de posibles omisiones completado; paridad textual integral Parte IV sigue abierta.
+
+
+## MAN-PARTE-IV-CUT-SAFETY-001 — separación y aislamiento de extremos
+- [x] Confirmar la omisión de la precaución en M7.
+- [x] Añadir que ambos extremos deben mantenerse separados y aislados cuando un procedimiento autorizado requiera interrumpir el conductor.
+- [x] Añadir que, si el conductor no corresponde, se debe suspender la intervención y restaurar la continuidad con un conector/terminal aprobado.
+- [x] Excluir las pruebas exploratorias con motor encendido.
+- [ ] Revisión Beta editorial y visual en móvil/escritorio.
