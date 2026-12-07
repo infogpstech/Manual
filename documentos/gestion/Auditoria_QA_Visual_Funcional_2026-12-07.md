@@ -938,3 +938,17 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 - Se inspeccionó `fuentes-extraidas.zip`: incluye texto extraído y medios DOCX; los únicos renders del PDF consolidado incluidos son páginas 41, 42, 67, 68, 72 y 73. No hay renders de páginas 5–8 ni páginas renderizadas del Word Parte I.
 - Se buscó en la biblioteca de archivos por los nombres exactos `Manual Borrador.pdf` y `Manual Borrador_parte I.docx`; no se encontraron los originales. No se utilizaron presentaciones de capacitación ni documentos complementarios como sustitutos de las fuentes obligatorias.
 - Resultado: se agotaron las alternativas de artefactos y biblioteca disponibles en esta conexión para recuperar los renders de M1. La comparación fuente-web permanece pendiente; el trabajo de cotejo textual y la revisión visual del lado web continúan con la evidencia disponible.
+
+
+### QA-VIS-033 — tabla de ubicaciones eléctricas comprimida en móvil y aviso de desplazamiento sin desbordamiento
+
+- **Módulo/sección:** M1, 1.2.10 «Ubicación orientativa de los componentes eléctricos».
+- **Prioridad:** media.
+- **Estado:** confirmado por capturas responsive y correspondencia HTML/CSS.
+- **Fuente:** bloque web complementario; no existe tabla equivalente en PDF pp.5–8 ni en Word Parte I párrs.109–182. No registrar como omisión de la fuente.
+- **Web:** `modulos/modulo1.html`, líneas 287–302; `assets/css/style.css`, reglas `.control-table`, `.table-scroll`, `.table-scroll--wide .control-table` y `.table-scroll-hint`.
+- **Viewport/navegador:** Chromium/Playwright; capturas de M1 a 320 px y 390 px, además de las pruebas responsive del artefacto.
+- **Evidencia observada:** en 320 px la tabla de tres columnas reduce demasiado el ancho de cada celda; palabras de encabezados y datos se parten en fragmentos muy cortos y las filas adquieren gran altura. A 390 px persiste el ajuste excesivo y la legibilidad se reduce. El texto «Desliza horizontalmente para consultar las columnas» aparece debajo, pero el reporte de M1 indica que el ancho del documento coincide con el viewport y no hay overflow horizontal. La tabla está dentro de `.table-scroll`, pero la regla que impone `min-width:520px` solo se aplica a `.table-scroll--wide .control-table`; el HTML no asigna la clase `table-scroll--wide` a este wrapper.
+- **Impacto:** la tabla queda comprimida en vez de permitir una lectura cómoda mediante desplazamiento horizontal; el indicador invita a deslizar aunque el contenido no presenta el desbordamiento que activaría el scroll esperado.
+- **Corrección requerida:** en la fase posterior autorizada, aplicar a esta tabla el tratamiento responsive de tabla ancha y mostrar la indicación de desplazamiento únicamente cuando exista overflow real. No cambiar HTML/CSS durante esta auditoría.
+- **Dependencias o dudas:** revisar también la tabla del glosario en los mismos anchos para determinar si comparte el problema o si su estructura de dos columnas conserva legibilidad.
