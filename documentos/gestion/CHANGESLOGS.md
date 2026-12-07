@@ -2120,3 +2120,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - **Archivos:** auditoría única, `Tareas_activas_38.md`, `Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`, `checkpoint.md`.
 - **Cambios:** cotejo de tablas/avisos M1 y revisión estática de acordeones, navegación, búsqueda, accesibilidad y CSS responsive.
 - **Resultado:** sin cambios productivos. No se ejecutó prueba visual real: Chromium headless agotó el tiempo de espera al cargar el sitio remoto. M1 permanece abierto.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-029
+- **Archivos:** auditoría única, `Tareas_activas_38.md`, `Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`, `checkpoint.md`.
+- **Cambio:** registro de excepción local de alineación izquierda en `#m1-introduccion` frente a norma de texto justificado.
+- **Resultado:** hallazgo pendiente; no se modificó CSS ni contenido productivo.
