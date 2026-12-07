@@ -2126,3 +2126,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - **Archivos:** auditoría única, `Tareas_activas_38.md`, `Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`, `checkpoint.md`.
 - **Cambio:** registro de excepción local de alineación izquierda en `#m1-introduccion` frente a norma de texto justificado.
 - **Resultado:** hallazgo pendiente; no se modificó CSS ni contenido productivo.
+
+
+## 2026-12-07 — Aclaración de alcance MAN-QA-VISUAL-FUNCIONAL-002
+- Se formaliza que la fase actual es exclusivamente auditoría visual comparativa web vs PDF/Word.
+- Se prohíbe modificar código, estilos, recursos, imágenes, estructura o contenido del manual y aplicar correcciones durante la auditoría.
+- Los hallazgos se registran en el archivo único. La inspección estática no se contabiliza como comparación visual; sin renderizado real, el control visual queda pendiente.
