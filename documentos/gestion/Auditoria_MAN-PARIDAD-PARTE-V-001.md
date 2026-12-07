@@ -107,3 +107,16 @@ Se contrastaron los textos exactos del TSV fuente con M7 §§7.5 y 7.2, M4 y M1.
 - **Bloque 64:** M7 prioriza manual del propietario, diagrama de cableado y manual de servicio OEM. No se añade un portal externo específico como sustituto de documentación del modelo.
 
 **Resultado del lote:** cobertura funcional existente en el texto actual; las instrucciones fuente de prueba activa, aplicación de señales, colores/pines y corte genérico se mantienen fuera del manual por falta de universalidad y riesgo. Sin cambios productivos.
+
+
+
+## Segundo lote REVISAR_PARAFRASIS — bloques 65–124 (2026-12-07)
+
+- **Bloques 65–66:** M7 ya indica identificar el fusible/relé por diagrama y localizar el conductor asociado en la parte posterior de la fusilera; cualquier intervención queda condicionada a procedimiento OEM. No se migra la frase de corte genérico.
+- **Bloques 70–76:** M7 contempla las consecuencias de interrumpir fusibles, la evaluación del mando de bobina cuando corresponda, la distinción de terminales 85/86 y la verificación de polaridad. Los esquemas y variantes permanecen limitados al circuito exacto.
+- **Bloques 80 y 83:** M7 explica el posible control mediante BCM, incluye ejemplos de casos Toyota Tacoma/Buick Envision y aclara que no representan asignaciones universales. No se añade una regla general de corte positivo del BCM.
+- **Bloques 85–92:** M7 diferencia bloqueo de arranque de apagado durante marcha, identifica el cable mecánico como caso específico y distingue START de positivo del switch. Incluye esquemas de relé con y sin puente 30–85, alimentación derivada condicionada a capacidad, y precaución de conexión en positivo constante. No se extrapolan terminales.
+- **Bloques 95–110:** M7 contiene ubicación de fusileras de motocicleta condicionada al manual, Kill Switch, conductores de entrada/salida, seguimiento hacia CDI/ECU, verificación de calibre/recorrido y acceso a arnés de alta cilindrada. Las pruebas que puedan detener el motor durante identificación se excluyen.
+- **Bloques 114–124:** M7 contempla Shock, señal de apagado, riesgo de activación accidental, interfaz mediante relé, señal AC pulsante en algunos CDI y alternativa EFI/bomba. La referencia a borne negativo se mantiene como ejemplo condicionado al esquema; no se recomienda una conexión directa GPS→Shock.
+
+**Resultado del segundo lote:** los 35 candidatos restantes de REVISAR_PARAFRASIS quedan contrastados. La cobertura vigente preserva el sentido técnico con restricciones más precisas; no se confirma una omisión adicional que requiera cambio productivo.

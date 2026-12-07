@@ -2126,3 +2126,13 @@
 - Comportamientos de bomba: M7 ya presenta patrones tradicional, ignición y temporizado, condicionados al modelo.
 - Bloque 56 resuelto: el HTML contiene intervalo general 30 s–4 min y caso específico de relé 30 s–3 min.
 - Sin cambios en módulos productivos. Próximo: revisar lote 2 de los candidatos REVISAR_PARAFRASIS.
+
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — REVISAR_PARAFRASIS lote 2 (2026-12-07)
+- HEAD de inicio: `30077b1de147f0211f959e8d2a4aa38de38336c9`.
+- Se contrastaron los 35 candidatos restantes (bloques 65–124) con M7.
+- Cobertura confirmada: selección de fusible/relé y bobina; BCM en casos específicos; bloqueo de arranque y cable mecánico; Kill Switch, recorrido hacia CDI/ECU y acceso a arnés de motocicletas; Shock, señal AC y EFI.
+- Se mantienen restricciones contra cortes genéricos en BCM/fusilera, extrapolación de terminales, conexión directa GPS→Shock y pruebas que puedan apagar el motor durante la identificación.
+- Resultado acumulado: 70/70 candidatos REVISAR_PARAFRASIS revisados en dos lotes; sin omisión adicional que requiera modificación HTML.
+- Próximo: cotejar los 28 candidatos PROBABLEMENTE_PRESENTE y cerrar triage textual Parte V.

@@ -2207,3 +2207,14 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Contrastar bloques 60–61 y 64; no añadir garantías de ausencia de códigos ni fuentes externas como sustituto OEM.
 - [ ] Continuar lote 2 de REVISAR_PARAFRASIS.
 - **Estado:** lote 1 revisado; sin cambios de HTML/CSS/assets.
+
+
+
+### MAN-PARIDAD-PARTE-V-001 — REVISAR_PARAFRASIS, lote 2 (2026-12-07)
+- [x] Contrastar bloques 65–76 sobre fusileras, selección de circuito y bobina de relé.
+- [x] Contrastar bloques 80–92 sobre BCM, bloqueo de arranque, cable mecánico y configuraciones condicionadas de relé.
+- [x] Contrastar bloques 95–110 sobre motocicletas, Kill Switch y acceso al arnés.
+- [x] Contrastar bloques 114–124 sobre Shock, CDI, señal AC y EFI.
+- [x] Completar revisión de 70/70 candidatos REVISAR_PARAFRASIS.
+- [ ] Revisar los 28 candidatos PROBABLEMENTE_PRESENTE.
+- **Estado:** revisión semántica completa; sin cambios productivos por omisiones no confirmadas.

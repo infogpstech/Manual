@@ -1862,3 +1862,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Contraste de bloques Push Start, bomba, patrones de alimentación, tiempo de apagado y selección de fuentes.
 - Confirmada cobertura funcional existente en M7/M4; se mantienen excluidas pruebas activas y conexiones universales por color/pin.
 - Sin cambios productivos.
+
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (REVISAR_PARAFRASIS, lote 2)
+- Se contrastaron los 35 candidatos restantes de Parte V sobre fusibles/relés, BCM, bloqueo de arranque y motocicletas.
+- Se confirmó cobertura condicionada al modelo y se mantuvieron fuera instrucciones de intervención genéricas o pruebas de apagado exploratorias.
+- Resultado acumulado: 70/70 candidatos REVISAR_PARAFRASIS revisados; sin cambios HTML por este lote.

@@ -47,3 +47,13 @@
 - [x] Resolver bloque 56: M7 distingue intervalo general 30 s–4 min y caso de relé 30 s–3 min.
 - [x] Revisar bloques 60–61 y 64; se conserva el criterio OEM y no se generalizan cortes ni fuentes externas.
 - [ ] Continuar con el siguiente lote de candidatos REVISAR_PARAFRASIS.
+
+
+
+## Segundo lote REVISAR_PARAFRASIS
+- [x] Contrastar bloques 65–76 sobre acceso a fusilera, elección fusible/relé y bobina.
+- [x] Contrastar bloques 80–92 sobre BCM y bloqueo de arranque, incluyendo límites de los ejemplos y configuraciones de relé.
+- [x] Contrastar bloques 95–110 sobre Kill Switch, acceso al arnés y motocicletas.
+- [x] Contrastar bloques 114–124 sobre Shock, CDI, AC y EFI.
+- **Resultado:** 70/70 candidatos REVISAR_PARAFRASIS revisados en dos lotes; no se identifica una omisión que requiera cambio HTML.
+- **Siguiente:** cotejar los 28 candidatos PROBABLEMENTE_PRESENTE.
