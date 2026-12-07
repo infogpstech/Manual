@@ -1886,3 +1886,14 @@
 - Imagen 22 (coaxial/fibra) e imagen 26 (guantes) se reconocieron como equivalentes visuales existentes; no se duplican.
 - Las figuras nuevas mantienen el archivo original y reciben alt/pie contextual; no se alteraron los binarios.
 - QA visual móvil/escritorio pendiente. El hash del commit de integración se añadirá en el checkpoint de seguimiento.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — commit de integración verificado (2026-12-06)
+- Commit de integración generado por Actions: `6c3e22b9a7f8c396059b6075209b9791570941b0`.
+- Workflow run `47740334163`: **success**, 46 pasos completados, 0 fallos.
+- Integración: 11 archivos originales, 5 figuras en M3, 3 en M2 y 3 en M7.
+- Los pasos de validación de medios, verificación de referencias de imágenes del manual y publicación de assets terminaron correctamente.
+- El script comprobó SHA Git del DOCX, tamaño y SHA-256 de los 11 medios; los bytes copiados coinciden con los originales.
+- Imagen 22 (coaxial/fibra) e imagen 26 (guantes) no se duplicaron porque ya tienen equivalentes visuales.
+- Rama de trabajo HEAD: `6c3e22b9a7f8c396059b6075209b9791570941b0`; `main` continúa en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`, sin cambios.
+- Pendiente: QA visual/Beta en móvil y escritorio; revisar composición y legibilidad de las figuras nuevas.

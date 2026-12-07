@@ -71,3 +71,15 @@ El script tiene modo `--dry-run` para verificar DOCX, medios, hashes y cinco pun
 - QA visual/Beta móvil y escritorio sigue pendiente.
 
 **Estado:** 11 imágenes integradas; 2 equivalencias confirmadas; paridad visual de Parte III pendiente de Beta.
+
+
+## Verificación del commit de integración — 2026-12-06
+
+- Commit: `6c3e22b9a7f8c396059b6075209b9791570941b0`.
+- Workflow run `47740334163`: success; sin pasos fallidos.
+- Los 11 archivos añadidos son los originales extraídos del DOCX; el integrador verificó tamaño y SHA-256 antes de copiarlos.
+- M2/M3/M7 contienen las cinco agrupaciones de figuras esperadas; el workflow verificó las referencias de imágenes y publicó el inventario de assets actuales.
+- La rama base `main` permaneció intacta.
+- La aceptación visual manual/Beta sigue pendiente.
+
+**Estado:** integración técnica y verificación automatizada completadas; Beta visual pendiente.

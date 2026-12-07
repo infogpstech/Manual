@@ -304,3 +304,8 @@ Se abre `MAN-PARTE-III-MEDIA-001` para inspeccionar 13 candidatos sin coincidenc
 ## Parte III — integración de 11 medios originales
 
 La inspección visual determinó 11 imágenes independientes para integrar en M2, M3 y M7 y dos equivalencias visuales que no deben duplicarse. Se conserva la extracción original con hashes y contexto. La integración y su validación Beta siguen pendientes.
+
+
+## Parte III — integración visual
+
+La integración de 11 imágenes originales quedó en el commit `6c3e22b9a7f8c396059b6075209b9791570941b0`; workflow run `47740334163` terminó con success. Queda pendiente la aceptación visual manual/Beta en móvil y escritorio.

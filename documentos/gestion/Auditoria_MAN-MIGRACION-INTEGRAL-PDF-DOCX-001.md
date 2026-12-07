@@ -375,3 +375,12 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - Artefacto selectivo `parte-iii-media-selective` generado con integridad y contexto: 49 medios únicos, 58 contextos.
 - De los 13 candidatos sin coincidencia perceptual cercana, 11 figuras se seleccionaron para integración y 2 son equivalentes visuales ya representados.
 - Integración preparada en M2/M3/M7 mediante script verificable; pendiente de ejecución y Beta.
+
+
+## Parte III — integración visual verificada
+
+- Workflow run `47740334163` finalizó correctamente.
+- Commit: `6c3e22b9a7f8c396059b6075209b9791570941b0`.
+- Se integraron 11 medios originales en M2/M3/M7; los bytes fueron verificados por SHA-256.
+- 2 candidatos (coaxial/fibra y guantes) se clasificaron como equivalentes visuales existentes.
+- La verificación automatizada de referencias de imágenes pasó; Beta visual móvil/escritorio pendiente.

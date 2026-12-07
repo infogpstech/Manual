@@ -354,3 +354,11 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validar visualmente orden, proporción y legibilidad en móvil/escritorio.
 - Workflow run: 47740334163.
 - **Estado:** integración visual realizada; Beta pendiente.
+
+
+### MAN-PARTE-III-MEDIA-001 — integración verificada
+- [x] Workflow run `47740334163` finalizado con success.
+- [x] Commit de integración: `6c3e22b9a7f8c396059b6075209b9791570941b0`.
+- [x] Se integraron 11 imágenes originales con SHA-256 verificado: 5 en M3, 3 en M2 y 3 en M7.
+- [x] El workflow validó las referencias a imágenes del manual y publicó el artefacto de assets actuales.
+- [ ] QA visual/Beta móvil y escritorio.

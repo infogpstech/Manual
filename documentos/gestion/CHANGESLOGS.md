@@ -1726,3 +1726,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se integraron 11 imágenes originales en M2, M3 y M7 con SHA-256 verificado.
 - Dos figuras se clasificaron como equivalentes visuales existentes y no se duplicaron.
 - Se mantiene pendiente la validación Beta visual.
+
+
+## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (integración verificada)
+- Commit `6c3e22b9a7f8c396059b6075209b9791570941b0`; workflow run `47740334163` success.
+- 11 imágenes originales integradas en M2/M3/M7; 2 equivalentes visuales no duplicadas.
+- Referencias de imágenes verificadas automáticamente; Beta visual pendiente.

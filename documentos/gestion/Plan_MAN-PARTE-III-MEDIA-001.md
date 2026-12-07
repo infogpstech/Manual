@@ -42,3 +42,13 @@ La primera ejecución (`47738899788`) detectó que el paso selectivo estaba ante
 - [ ] Ejecutar Beta visual móvil/escritorio.
 
 **Estado:** integración implementada; Beta pendiente.
+
+
+## Verificación de ejecución
+
+- Commit generado: `6c3e22b9a7f8c396059b6075209b9791570941b0`.
+- Workflow run `47740334163`: success, 0 fallos.
+- Se copiaron 11 medios originales y se actualizaron M2/M3/M7; el inventario de imágenes referenciadas se generó correctamente.
+- Pendiente: Beta visual móvil/escritorio y revisión final de composición.
+
+**Estado:** integración completada; aceptación visual pendiente.
