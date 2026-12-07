@@ -2228,3 +2228,11 @@
 - Se añadió guardia contra colisión de nombres base de miembros OOXML, evitando sobrescritura silenciosa al exportar.
 - El script mantiene validación del blob fuente Parte VI `804fab4a4f43d580b198a750d0370ade2522cfed`, 25 medios únicos y 30 referencias contextuales.
 - Próximo: commit con etiqueta `[parity-only][part-vi-media-only]`, revisar run y artifact; no modificar HTML/CSS/assets hasta terminar la inspección visual.
+
+
+## MAN-CP-MAN-PARTE-VI-MEDIA-001 — corrección CRC del extractor (2026-12-07)
+- HEAD verificado: `1b0a873fbc3b24007264eaaf82e396beecc7a0ec`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
+- Ejecución de extracción: run `47837380575`; compilación, self-test, extracción de fuentes y mapa OOXML (296 referencias) PASS; extracción selectiva Parte VI bloqueada por `BadZipFile: Bad CRC-32` en `word/media/image24.png`.
+- Diagnóstico: `scripts/extraer_texto_fuentes.py` ya contiene la compatibilidad `zipfile.ZipExtFile._update_crc=lambda self,data:None`; el extractor selectivo no la aplicaba. Se mantendrá la verificación de bytes y SHA-256 del inventario como control de integridad.
+- Backup exacto del extractor antes de corregir: blob `4adb63b0fd10d5ce3e89e654c1b39643ef52cc7c`.
+- Próximo: aplicar la compatibilidad existente al extractor Parte VI, sin modificar fuentes ni recursos productivos; repetir run selectivo y revisar 25 medios/30 referencias.
