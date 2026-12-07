@@ -122,3 +122,9 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - No se localizaron «Ley de Ohm», «P = V × I», «PWM» ni la clasificación de señales analógicas/digitales en las siete partes principales/PDF. Manuales complementarios quedan excluidos como fuente para este cotejo.
 - Se detectó diferencia de fuente: DOCX Parte VII desarrolla alternador/sistema de carga (párrs.1266–1291), pero el texto extraído del PDF consolidado no contiene el término «alternador».
 - M1 sigue abierto: falta cotejo frase por frase, revisión visual de tablas/avisos y responsive. No avanzar a M2.
+
+
+## M1 — hallazgos adicionales de sección 1.2 (2026-12-07)
+- QA-VIS-024: se confirma que Ley de Ohm, P=V×I, PWM, clasificación analógica/digital y explicación del sentido de electrones no tienen correspondencia directa localizada en las siete fuentes principales/PDF. Aprobación técnica pendiente; no retirar durante auditoría.
+- QA-VIS-025: DOCX Parte VII, párrs.1266–1291, desarrolla diagnóstico de alternador/sistema de carga; el PDF consolidado no contiene ese bloque en su extracción textual. Prevalencia documental pendiente.
+- Mantener QA-VIS-023 abierto para cerrar la matriz completa de 1.2. M1 no está cerrado; no avanzar a M2.
