@@ -2505,3 +2505,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031 y establece alias de desambiguación sin reescribir registros previos.
 - Próxima fase: consolidar/priorizar backlog correctivo sin tocar producción hasta autorización expresa.
 
+## 2026-12-07 — MAN-QA-CORRECTIVO-001: matriz inicial del backlog M1–M12
+- Se creó `Matriz_backlog_correctivo_M1-M12.md` con grupos P1–P4, referencias QA, dependencias técnicas, fuentes no localizadas y controles Beta.
+- Se mantuvo la fase en análisis/planificación: no se modificó HTML, CSS, JavaScript, contenido ni recursos productivos.
+- Se registró que las decisiones técnicas de pines, alimentación, soldadura, medición de voltaje y prevalencia PDF/DOCX requieren validación autorizada antes de proponer cambios.

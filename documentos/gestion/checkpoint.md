@@ -26,29 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INICIO-077 (2026-12-07)
-- Inicio de continuidad verificado sobre HEAD `e5f68fe34f5749453e3af6e0ae0d5b0dbabfa245` en `redesign/manual-ux-2026-11-30`; `main` verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9` y no se modificará.
-- Normas vigentes leídas: `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`; README real del repositorio: `README.txt` (no existe README.md).
-- Estado recuperado: M1 cerrado visualmente (QA-VIS-055); M2 en curso (QA-VIS-056–069), con cotejo fuente y DOCX avanzado, pero falta evidencia Chromium renderizada móvil/escritorio para completar la inspección de posición, escala, recortes, flujo y responsive.
-- Se verificó que `documentos/fuentes/manual/manual.html` está disponible (915,074 caracteres en lectura UTF-8) y contiene páginas fuente con IDs `page9-div`–`page13-div` y `page84-div`–`page90-div`; se usará como fuente visual comparativa complementaria, no como plantilla ni sustituto del manual web.
-- Método disponible identificado: workflow `.github/workflows/qa-visual-manual.yml` con Playwright/Chromium y script `scripts/qa/visual-manual.cjs`; se preparará una ejecución focalizada para M2 y renderizar páginas fuente convertidas con texto posicionado y sus imágenes de fondo.
-- Fase actual observacional: no modificar HTML/CSS/JS, contenido ni recursos productivos. Los hallazgos existentes QA-VIS-056–069 se conservan sin corrección durante esta auditoría.
-- Próximo paso inmediato: obtener capturas Chromium del M2 web en móvil/escritorio y renders de páginas fuente pertinentes; inspeccionar visualmente los artefactos y registrar diferencias verificadas. Mantener M2 abierto hasta completar evidencia.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-HERRAMIENTA-078 (2026-12-07)
 - Commit de inicio: e55613013e825c4b214e6ad7141c4ad5d2e29f76.
 - Se preparó un flujo auxiliar aislado para obtener evidencia Chromium de M2 sin alterar HTML/CSS/JS ni recursos productivos: captura fuente HTML convertida pp.9–13 y 84–90, más M2 web en viewports 390, 768 y 1366 px con acordeones expandidos.
@@ -435,4 +412,10 @@
 - QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031; se definieron alias de desambiguación sin renumerar ni borrar historial.
 - Siguiente tarea MAN-QA-CORRECTIVO-001: consolidar y priorizar backlog M1–M12, identificar dependencias y validaciones técnicas requeridas. Fase de análisis/planificación solamente; no implementar sin autorización expresa.
 - main permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no se modificó.
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-MATRIZ-107 (2026-12-07)
+- Se creó `Matriz_backlog_correctivo_M1-M12.md` con priorización provisional P1–P4, dependencias, validaciones técnicas, hallazgos en espera de fuente y pruebas Beta pendientes.
+- `Tareas_activas_51.md` y `Plan_MAN-QA-CORRECTIVO-001.md` continúan en fase de análisis/planificación. No se aplicaron cambios productivos.
+- Pendiente: convertir la matriz en tareas atómicas por archivo y preparar lotes de implementación; detenerse antes de editar y solicitar autorización expresa.
+- HEAD anterior: e8aef5271e7562318237252e278070654adc389a; main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
 
