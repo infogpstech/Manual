@@ -1809,3 +1809,11 @@
 - Beta visual móvil/escritorio pendiente.
 - Auditoría: `Auditoria_MAN-PARTE-III-M6-DISASSEMBLY-001.md`; plan: `Plan_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
 - Siguiente: continuar el triage textual de Parte III con los candidatos no cubiertos; después cotejar Partes IV–VI.
+
+
+## MAN-CP-MAN-PARTE-III-M3-TACHOMETER-001 — inicio (2026-12-06)
+- HEAD de auditoría: `e067166158c9dc9b4aa1af0107749590048b843c`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Fuente: Parte III, párrafo 87; candidato 38. Destino M3, identificación del voltaje operativo.
+- Backup exacto M3: blob `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`.
+- Se añadirá únicamente la referencia al tacómetro como posible ubicación del indicador, manteniendo confirmación con multímetro.
+- Auditoría: `Auditoria_MAN-PARTE-III-M3-TACHOMETER-001.md`; plan: `Plan_MAN-PARTE-III-M3-TACHOMETER-001.md`.

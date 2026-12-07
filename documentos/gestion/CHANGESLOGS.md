@@ -1682,3 +1682,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se precisó la localización de fijaciones alrededor de manijas/portavasos y el registro de orientación/posición/fotografías para el reensamble.
 - Comparación contra backup: dos reemplazos de texto; sin cambios estructurales, visuales ni funcionales.
 - Code Review focalizado PASS; Beta visual pendiente.
+
+
+## 2026-12-06 — MAN-PARTE-III-M3-TACHOMETER-001 (auditoría)
+- Se detecta que M3 no menciona expresamente el tacómetro como posible ubicación del indicador de voltaje; se registra una ampliación puntual, manteniendo la confirmación con multímetro.

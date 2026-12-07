@@ -280,3 +280,14 @@ Base protegida: `main` (NO MODIFICAR).
 - [ ] Validación visual/Beta móvil y escritorio.
 - **Commit de implementación:** pendiente de publicación en este registro.
 - **Estado:** migración textual implementada; Beta pendiente.
+
+
+## MAN-PARTE-III-M3-TACHOMETER-001 — referencia al indicador de voltaje del tacómetro
+- **Fuente:** Parte III, párrafo 87; candidato 38 del cotejo Word→HTML.
+- **Destino:** M3, sección de identificación del voltaje operativo.
+- **Brecha:** M3 menciona voltímetro/indicador del tablero, pero no conserva expresamente que algunos vehículos pueden mostrarlo en el tacómetro.
+- **Cambio:** ampliar una frase; conservar multímetro como confirmación y no presentar el indicador como universal.
+- **Backup exacto M3:** blob `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`.
+- **Auditoría:** `Auditoria_MAN-PARTE-III-M3-TACHOMETER-001.md`.
+- **Plan:** `Plan_MAN-PARTE-III-M3-TACHOMETER-001.md`.
+- **Estado:** auditoría y plan completados; implementación pendiente.

@@ -1132,3 +1132,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 - [ ] MAN-PARTE-III-M6-DISASSEMBLY-001: revisar M6 §§6.2 y 6.5 en móvil/escritorio; comprobar lectura de instrucciones de fijaciones, orientación y fotografías de referencia.
+
+
+### MAN-PARTE-III-M3-TACHOMETER-001 — indicador de voltaje
+- [ ] Confirmar que la mención al tacómetro está condicionada a que el vehículo disponga de indicador de voltaje.
+- [ ] Confirmar que la lectura se presenta como referencia y se mantiene la comprobación con multímetro.
+- [ ] Revisar legibilidad de la sección M3 en móvil y escritorio.
