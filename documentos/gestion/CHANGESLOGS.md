@@ -2138,3 +2138,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - **Norma:** añadida a `documentos/gestion/Normas_repositorio.md` la regla de auditoría exclusivamente visual/comparativa, prohibiendo modificaciones del manual durante la fase.
 - **Auditoría:** registrado QA-VIS-030 para PDF pp.5–8, Word Parte I párrs.109–182 y M1 web.
 - **Resultado:** el cotejo visual lado a lado queda pendiente por falta de vistas renderizadas. No se modificó el manual productivo.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-031 — evidencia CI M1
+- Se recuperó el artefacto Chromium/Playwright del run 47858867300 con capturas reales de M1 en ocho anchos de 320 a 1440 px.
+- Las ocho pruebas de M1 reportan HTTP 200, sin overflow horizontal, dos imágenes cargadas, cero rotas/sin alt y cero errores JS/consola.
+- Se actualizó la auditoría única para reemplazar la limitación anterior de falta de captura web: ahora queda pendiente únicamente conseguir renders de las páginas PDF/Word correspondientes para la comparación lado a lado.
+- Se confirmó que los commits posteriores al render solo cambiaron documentación de gestión/históricos; no hubo cambios en código o assets productivos. Sin modificaciones al manual.
