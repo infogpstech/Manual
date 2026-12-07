@@ -400,3 +400,12 @@
 - El árbol Git recursivo confirma los originales: `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e24421a53108803d5e1a4c140c560a8def); Word Parte I `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292df0ae2eabe6e7ec538f9025ef462ce84).
 - La anotación anterior de búsqueda sin resultados en Library solo aplica a esa biblioteca, no al repositorio. La limitación es descargar/renderizar los binarios desde la conexión actual, no la ausencia de fuentes.
 - Continúa pendiente render PDF pp.5–8 y páginas Word Parte I párrs.109–182. Buscar alternativa local/automatizada sin pedir intervención y sin modificar fuentes/manual.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-ICONOGRAPHY-EDITORIAL-RULES (2026-12-07)
+
+- Se aclaró que «Imágenes para referencia visual» y rótulos equivalentes no deben aparecer en el manual web: todas las imágenes del repositorio son referencias visuales por su naturaleza. Se deben localizar y registrar; retirar esos rótulos solo en una fase de corrección autorizada. No retirar imágenes ni pies técnicos.
+- Criterio de triángulos: amarillo = nota importante que requiere atención; rojo = advertencia cuyo incumplimiento puede causar daño al sistema eléctrico del vehículo. `warning_icon.png` fue verificado visualmente como amarillo; `warning_icon1.png` es el segundo recurso, asignado a la categoría roja por indicación del responsable.
+- Se identificaron iconos independientes: `assets/images/m7_sleep_mode_locks.png` (Lock) y `assets/images/m7_sleep_mode_unlocks.png` (Unlock). Cada uno debe utilizarse para su función y revisarse en contexto, tamaño, proporción y alineación.
+- QA-VIS-032 debe reevaluarse con la clasificación semántica nueva; no se cambia el manual durante la auditoría.
+- Se actualizaron Normas, auditoría única, tareas y plan. Sin cambios a HTML/CSS/JS/assets ni documentos fuente. M1 continúa abierto; M2 bloqueado hasta cerrar M1.
