@@ -1424,3 +1424,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Resolver QA-VIS-024 con validación técnica independiente antes de aprobar o reformular «Use siempre Add-a-Fuse».
 - [ ] Corregir en fase autorizada QA-VIS-033: tabla 1.2.10 debe ser legible a 320–430 px; no debe mostrar indicación de desplazamiento si no existe scroll horizontal funcional.
 - **Resultado:** QA-VIS-050 completa la comparación observacional. No equivale a aprobación Beta de M1 ni cierra los hallazgos pendientes.
+
+
+## QA-VIS-051 — introducción general M1
+- [x] PDF p.5 y Word Parte I p.6 comparados con capturas web Chromium 390/1440 px.
+- [x] Cuatro párrafos y secuencia conservados; no se observan figuras fuente en esa página.
+- [ ] Revisar fragmentación de palabras con guiones al final de línea en otros viewports y evaluar legibilidad con revisión visual/manual.
+- [ ] Mantener cualquier corrección tipográfica o responsive fuera de la fase de auditoría, hasta autorización de implementación.
+- **Resultado:** hallazgo visual registrado; no equivale a corrección ni cierre de M1.

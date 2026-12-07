@@ -361,3 +361,11 @@
 - [ ] En fase de auditoría de cada módulo destino, cotejar las figuras de baterías (M3), conexiones/arnés y relé (módulo de instalación), fusibles/herramientas y diagnóstico de alternador (módulo correspondiente), verificando orden, proporción, pies y contexto.
 - [ ] Mantener QA-VIS-024 pendiente de validación técnica de «Use siempre Add-a-Fuse»; el cotejo visual no valida universalidad.
 - **Estado:** QA-VIS-050 registrado. M1 abierto; M2 bloqueado. Sin cambios productivos.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-051, introducción general M1
+- [x] Comparar visualmente PDF p.5 y Word Parte I p.6 con capturas web M1 390/1440 px.
+- [x] Confirmar que los cuatro párrafos conservan contenido y orden; identificar «Propósito del manual» como subtítulo editorial adicional.
+- [x] Registrar fragmentación visual de palabras mediante guiones en cortes de línea, especialmente en móvil; no se observa pérdida de párrafos en el tramo.
+- [ ] Verificar el patrón en otros anchos durante la siguiente revisión visual; mantener como hallazgo de legibilidad, sin modificar CSS ni contenido durante auditoría.
+- **Estado:** QA-VIS-051 registrado. Solo hallazgos; sin cambios productivos.

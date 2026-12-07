@@ -2288,3 +2288,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se documentó qué material fuente pertenece a preinstalación, arnés, fusibles, relés y diagnóstico, evitando clasificar como omisiones de M1 figuras de otros contextos.
 - Se confirmó visualmente la deficiencia responsive de la tabla 1.2.10 ya registrada en QA-VIS-033. Add-a-Fuse queda pendiente de validación técnica.
 - Se actualizaron informe único, tareas, Beta, plan y checkpoint. Sin cambios productivos ni modificaciones a main.
+
+
+## 2026-12-07 — QA-VIS-051, cotejo visual de la introducción general M1
+- Comparados PDF p.5, Word Parte I p.6 y capturas web M1 390/1440 px.
+- Se confirma conservación de los cuatro párrafos y su orden, junto con fragmentación de palabras mediante guiones en cortes de línea en la web, especialmente móvil.
+- Hallazgo incorporado al informe único, checkpoint, tareas, Beta y plan. No se realizaron cambios productivos.

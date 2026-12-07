@@ -323,3 +323,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se clasificaron las coincidencias temáticas sin equivalencia editorial directa: batería/serie-paralelo (preinstalación), fusibles, relés, arnés, alimentación y alternador (procedimientos de instalación/diagnóstico). No se consideran figuras omitidas en M1 por aparecer en otro contexto.
 - M1 1.2.10 conserva QA-VIS-033: tabla móvil estrecha, fragmentación de palabras y mensaje de scroll sin scroll interno real. La fase actual sigue siendo observacional; no se cambia código ni contenido.
 - Siguiente: mantener M1 abierto, resolver QA-VIS-024/025/033/034 y pruebas manuales; al llegar a los módulos de destino, hacer la comparación visual de las figuras fuente antes de aceptar el contenido.
+
+
+## QA-VIS-051 — cotejo visual de la introducción general M1 (2026-12-07)
+- PDF p.5 y Word Parte I p.6 comparados con capturas web 390/1440 px.
+- Los cuatro párrafos fuente se conservan en orden; «Propósito del manual» es un subtítulo editorial adicional. No hay figuras fuente en esa página.
+- La web fragmenta palabras con guiones al final de línea, con mayor impacto visual en móvil y presencia también en escritorio. Se registra como hallazgo tipográfico/responsive, sin atribuir causa técnica ni ejecutar corrección.
+- La auditoría continúa siendo observacional: solo registrar hallazgos, sin modificar código, estilos, recursos o contenido.

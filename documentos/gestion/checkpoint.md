@@ -598,3 +598,12 @@
 - QA-VIS-024/025/033/034 y Beta manual permanecen abiertos. M1 no se cierra; M2 sigue bloqueado por secuencia.
 - Sin cambios en HTML/CSS/JS, imágenes ni documentos fuente. Auditoría visual observacional; evidencia reutilizada desde `qa-source-render-m1-electrical.zip` y `qa-visual-manual-m1.zip`.
 - Siguiente prioridad: continuar cotejo visual M1 y cerrar los hallazgos abiertos con evidencia directa; después verificar manualmente la interfaz cuando haya navegador real. No iniciar M2.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-INTRODUCCION-VISUAL-058 (2026-12-07)
+- QA-VIS-051: comparación visual de PDF p.5, Word Parte I p.6 y web M1 390/1440 px.
+- Los cuatro párrafos y su orden se conservan; el subtítulo «Propósito del manual» es editorial adicional. No hay figuras fuente en esa página.
+- Hallazgo: la web presenta fragmentación de palabras con guiones en cortes de línea, muy visible a 390 px y también presente a 1440 px. No se detectó pérdida o recorte de párrafos en el tramo inspeccionado.
+- Se registra únicamente el hallazgo; no se modifica HTML/CSS/JS, contenido ni recursos. No se determina causa CSS ni se propone como corrección ejecutada.
+- M1 sigue abierto; M2 no inicia. QA-VIS-001/002/003/004/024/025/029/033/034 y QA-VIS-041/044 permanecen activos, además de QA-VIS-051 y Beta manual.
+- Siguiente: continuar cotejo visual M1 con las evidencias fuente disponibles y registrar diferencias sin resolver código.
