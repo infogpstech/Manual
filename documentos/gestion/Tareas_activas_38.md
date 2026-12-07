@@ -117,3 +117,9 @@
 - No se localizaron Ley de Ohm, P=V×I, PWM ni la clasificación analógica/digital en las siete fuentes principales. No usar los manuales complementarios para justificar esos contenidos.
 - Diferencia entre fuentes: DOCX Parte VII incluye diagnóstico del alternador/sistema de carga; el PDF consolidado extraído no contiene «alternador».
 - M1 permanece abierto; completar cotejo de 1.2 y revisión visual/responsive antes de M2.
+
+
+### Continuidad MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-024/025 (2026-12-07)
+- QA-VIS-024: contenido de M1 1.2.1–1.2.3 (Ley de Ohm, P=V×I, PWM, analógico/digital y sentido de electrones) sin correspondencia directa localizada en las siete fuentes principales/PDF; aprobación técnica pendiente.
+- QA-VIS-025: DOCX Parte VII párrs.1266–1291 desarrolla alternador/sistema de carga, pero el PDF consolidado no contiene ese bloque en su extracción textual; prevalencia documental pendiente.
+- QA-VIS-023 sigue abierto para completar trazabilidad de 1.2. M1 continúa bloqueando M2. Sin cambios productivos.
