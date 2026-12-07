@@ -2132,3 +2132,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se formaliza que la fase actual es exclusivamente auditoría visual comparativa web vs PDF/Word.
 - Se prohíbe modificar código, estilos, recursos, imágenes, estructura o contenido del manual y aplicar correcciones durante la auditoría.
 - Los hallazgos se registran en el archivo único. La inspección estática no se contabiliza como comparación visual; sin renderizado real, el control visual queda pendiente.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / norma de auditoría y QA-VIS-030
+- **Norma:** añadida a `documentos/gestion/Normas_repositorio.md` la regla de auditoría exclusivamente visual/comparativa, prohibiendo modificaciones del manual durante la fase.
+- **Auditoría:** registrado QA-VIS-030 para PDF pp.5–8, Word Parte I párrs.109–182 y M1 web.
+- **Resultado:** el cotejo visual lado a lado queda pendiente por falta de vistas renderizadas. No se modificó el manual productivo.
