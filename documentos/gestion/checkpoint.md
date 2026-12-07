@@ -379,3 +379,9 @@
 - El hint «Desliza horizontalmente» aparece, pero el documento no presenta overflow. HTML asigna `.table-scroll`; la regla CSS de `min-width:520px` requiere `.table-scroll--wide`, clase ausente en ese wrapper.
 - Es un defecto responsive de contenido complementario web; no una omisión fuente PDF/Word M1. No modificar CSS/HTML durante auditoría.
 - Próximo: revisar la tabla del glosario en móvil. M1 sigue abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-VISUAL-RECHECK-029 — alineación y glosario (2026-12-07)
+- Las capturas Chromium CI confirman que el propósito M1 aparece alineado a la izquierda en móvil 390 y escritorio 1440 px; QA-VIS-029 queda confirmado visualmente frente a la norma de justificación.
+- La tabla del glosario se revisó a 320/390 px: no se aprecia recorte lateral; términos y definiciones se envuelven en varias líneas. Sin nuevo hallazgo independiente; conservar observación de legibilidad para el cotejo de fuente.
+- Sin cambios productivos. M1 abierto y M2 bloqueado.
