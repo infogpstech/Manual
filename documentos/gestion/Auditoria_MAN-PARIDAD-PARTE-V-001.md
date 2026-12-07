@@ -93,3 +93,17 @@ Se contrastaron los textos fuente exactos del artefacto `word_html_parity.tsv` c
 Los demás candidatos se mantienen según el contraste registrado: M7 cubre nomenclaturas, acceso a fusilera, continuidad únicamente con circuito desenergizado y procedimiento OEM, recorrido del arnés por estribo, restricciones de bomba, y tiempo orientativo de apagado; M2 documenta la salida negativa sostenida; M4/M7 cubren Push Start y alternativas. No se incorpora la instrucción de cortar en cualquier punto accesible, seleccionar genéricamente fusible/relé, ni intervenir líneas sin diagrama.
 
 **Resultado final del lote:** 24/24 candidatos clasificados; ninguna omisión textual confirmada que requiera nuevo cambio de HTML. La figura image28 se resuelve por equivalencia visual. Se preservan las restricciones de seguridad y compatibilidad OEM.
+
+
+## Primer lote REVISAR_PARAFRASIS — bloques 2–64 (2026-12-07)
+
+Se contrastaron los textos exactos del TSV fuente con M7 §§7.5 y 7.2, M4 y M1. Los resultados se agrupan por procedimiento, no por similitud automática:
+
+- **Bloques 2–15 (Push Start):** M7 ya conserva la distinción entre señales única, doble y positiva; los ejemplos de GV310LAU/GV58LAU y ZNA Rich 6/Rich 7 se limitan al modelo/equipo correspondiente. Se mantiene la advertencia de que la señal directa no funciona en todos los vehículos. No migrar los pasos de la fuente que aplican una señal negativa de prueba con el motor encendido ni el empalme directo por color/pin: la redacción vigente exige diagrama OEM, compatibilidad de nivel/polaridad e interfaz aprobada.
+- **Bloques 19, 21–23 y 29 (bomba):** M7 diferencia fusible, relé y módulo de control, exige identificar la arquitectura y prioriza evaluación del mando de bobina solo cuando el diagrama confirme relé independiente. No publicar la afirmación general de que el relé es siempre el punto recomendado ni la instrucción de intervenir cualquier tramo de línea.
+- **Bloques 31, 33, 35–48 y 50 (comportamiento de alimentación):** M7 documenta patrones de bomba tradicional, alimentación tipo ignición y temporizada, con la advertencia expresa de que no son universales y deben cotejarse con diagrama y especificación. Se conservan los estados de encendido, apagado, IGN y desbloqueo sin convertirlos en una secuencia de prueba universal. La fuente incluye activación de controles y pruebas en condiciones que pueden variar por vehículo; no se amplía el procedimiento sin método OEM.
+- **Bloque 56:** M7 §7.5 contiene ambos alcances temporales: consideración general de 30 s–4 min y referencia de 30 s–3 min para el caso descrito de relé de bomba. Esto resuelve la aparente diferencia detectada en el lote POSIBLE_OMISION; no existe contradicción que requiera cambio.
+- **Bloques 60–61:** M7 no presenta el corte de ignición como universal ni garantiza ausencia de códigos; el método depende del circuito y autorización técnica. La selección del punto de intervención ya está cubierta.
+- **Bloque 64:** M7 prioriza manual del propietario, diagrama de cableado y manual de servicio OEM. No se añade un portal externo específico como sustituto de documentación del modelo.
+
+**Resultado del lote:** cobertura funcional existente en el texto actual; las instrucciones fuente de prueba activa, aplicación de señales, colores/pines y corte genérico se mantienen fuera del manual por falta de universalidad y riesgo. Sin cambios productivos.

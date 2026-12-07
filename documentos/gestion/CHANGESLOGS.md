@@ -1856,3 +1856,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se clasificaron 24/24 candidatos frente a M1/M2/M3/M4/M7.
 - No se confirmó omisión textual que requiera cambio HTML; image28 se clasificó como equivalente visual a la imagen Yamaha WR155 existente.
 - Se documentaron restricciones para no generalizar cortes, selección de fusibles/relés ni fuentes informales.
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (REVISAR_PARAFRASIS lote 1)
+- Contraste de bloques Push Start, bomba, patrones de alimentación, tiempo de apagado y selección de fuentes.
+- Confirmada cobertura funcional existente en M7/M4; se mantienen excluidas pruebas activas y conexiones universales por color/pin.
+- Sin cambios productivos.

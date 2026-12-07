@@ -2116,3 +2116,13 @@
 - Se mantienen bloqueadas las instrucciones universales de corte en punto arbitrario, selección genérica de fusible/relé y uso de fuentes informales como sustituto OEM.
 - M7 ya cubre condiciones de continuidad con circuito desenergizado, advertencias EPC, bomba, estribos y motocicletas; M2/M4 cubren salida negativa, Push Start y verificación de funciones.
 - Próxima actividad: revisar por lotes los 70 candidatos REVISAR_PARAFRASIS, seguido de 28 PROBABLEMENTE_PRESENTE. Priorizar brechas reales y no modificar texto que ya conserva el sentido de la fuente.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — REVISAR_PARAFRASIS lote 1 (2026-12-07)
+- HEAD de inicio: `0c6749fd1651cfd073224eeee7232311ab535b81`; rama `redesign/manual-ux-2026-11-30`; `main` permanece protegida.
+- Se contrastaron bloques 2–15, 19, 21–23, 29, 31, 33, 35–48, 50, 56, 60, 61 y 64 del TSV fuente con M7 §7.5, M7 §7.2, M4 y M1.
+- Push Start: cobertura existente para señales única/doble/positiva y ejemplos de equipo/vehículo. Se mantienen fuera pruebas de señal con motor encendido y conexiones universales por color/pin.
+- Bomba: M7 distingue fusible, relé y módulo, y limita selección del circuito a documentación OEM.
+- Comportamientos de bomba: M7 ya presenta patrones tradicional, ignición y temporizado, condicionados al modelo.
+- Bloque 56 resuelto: el HTML contiene intervalo general 30 s–4 min y caso específico de relé 30 s–3 min.
+- Sin cambios en módulos productivos. Próximo: revisar lote 2 de los candidatos REVISAR_PARAFRASIS.

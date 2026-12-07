@@ -2197,3 +2197,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Excluir afirmaciones universales sobre líneas que impiden el arranque, selección de fusible/relé y cortes en puntos arbitrarios.
 - [ ] Revisar los 70 candidatos REVISAR_PARAFRASIS y 28 PROBABLEMENTE_PRESENTE.
 - **Estado:** primer lote POSIBLE_OMISION cerrado; paridad textual de Parte V continúa abierta.
+
+
+### MAN-PARIDAD-PARTE-V-001 — REVISAR_PARAFRASIS, lote 1 (2026-12-07)
+- [x] Contrastar bloques 2–15 (Push Start) con M7 §7.5; no reintroducir prueba aplicando señal con motor encendido ni empalmes universales por color/pin.
+- [x] Contrastar bloques 19, 21–23 y 29 (bomba) con la identificación de fusible/relé/módulo y restricciones OEM de M7.
+- [x] Contrastar bloques 31, 33, 35–48 y 50 (patrones de alimentación) con la documentación actual de M7.
+- [x] Resolver bloque 56: M7 conserva el intervalo general 30 s–4 min y el caso de relé 30 s–3 min.
+- [x] Contrastar bloques 60–61 y 64; no añadir garantías de ausencia de códigos ni fuentes externas como sustituto OEM.
+- [ ] Continuar lote 2 de REVISAR_PARAFRASIS.
+- **Estado:** lote 1 revisado; sin cambios de HTML/CSS/assets.

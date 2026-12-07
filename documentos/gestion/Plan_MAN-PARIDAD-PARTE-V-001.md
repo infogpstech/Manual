@@ -38,3 +38,12 @@
 - [x] Retener instrucciones genéricas de corte/selección de circuito y fuentes informales que no sustituyen documentación OEM.
 - **Resultado:** no se confirma omisión textual que requiera modificar HTML en este lote.
 - **Siguiente:** revisar los 70 candidatos REVISAR_PARAFRASIS por lotes, priorizando posibles pérdidas de matiz, condición o secuencia operativa.
+
+
+## Primer lote REVISAR_PARAFRASIS (bloques 2–64)
+- [x] Contrastar bloques 2–15 de Push Start con M7 §7.5 y sus figuras.
+- [x] Contrastar bloques 19, 21–23 y 29 sobre bomba con la localización documental y criterios de selección de M7.
+- [x] Contrastar bloques 31, 33, 35–48 y 50 con los tres patrones de alimentación descritos en M7.
+- [x] Resolver bloque 56: M7 distingue intervalo general 30 s–4 min y caso de relé 30 s–3 min.
+- [x] Revisar bloques 60–61 y 64; se conserva el criterio OEM y no se generalizan cortes ni fuentes externas.
+- [ ] Continuar con el siguiente lote de candidatos REVISAR_PARAFRASIS.
