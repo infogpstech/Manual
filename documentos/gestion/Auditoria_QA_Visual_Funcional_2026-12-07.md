@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 CERRADO (QA-VIS-075); M7 EN CURSO (Tareas_activas_45). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 CERRADO (QA-VIS-075); M7 CERRADO (QA-VIS-076); M8 EN CURSO (Tareas_activas_46). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-075.
+- **Última actualización:** 2026-12-07 — QA-VIS-076.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1528,3 +1528,14 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - QA-VIS-020 confirmado: PDF índice108 p.33 y Word Parte VII p.27 establecen un mes o más y reemplazo por unidad REC cuando la unidad está descontinuada; web omite el umbral y la condición REC.
 - QA-VIS-021 se cierra como falso positivo: PDF índices100–103 (pp.25–28) sí respaldan desmontaje/reinstalación de paneles, control de clips/tornillos, limpieza y almacenamiento de piezas.
 - M6 CERRADO en fase observacional; no se modificó código ni contenido productivo.
+
+
+### QA-VIS-076 — M7, inspección visual renderizada y cierre observacional (2026-12-07)
+- **Fuentes renderizadas:** HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115 (33 páginas); Word Parte III párrs.242–270 (págs.16–18), Parte IV párrs.1–300 (págs.1–15), Parte V párrs.37–255 (págs.3–15) y Parte VI párrs.1–174 (págs.1–8), 39 páginas Word. **Web:** modulos/modulo7.html.
+- **Ejecución:** workflow run 47941852757, ambos jobs completados. Web artefacto 16113249254, SHA-256 4539762545b83e907d1aca0033ec9ee60aeae70c266d893e3431ecb2039fd5bb. Word artefacto 16114323798, SHA-256 4f84168603bc43dd20ec1fa77acee343b808e339b9ca1ae13db9ed110be69a17.
+- **Métricas web:** cuatro viewports (360×800, 390×844, 768×1024, 1366×900); cinco acordeones expandidos; 53 imágenes cargadas, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow horizontal, 0 errores JavaScript/consola y 0 solicitudes fallidas. Seis iframes de video, cuatro IDs únicos; no hay elementos video nativos.
+- **Videos:** los seis iframes aparecen como rectángulos negros en las capturas automatizadas; hay enlaces alternativos para abrir YouTube. La reproducción real no queda validada por la captura, aunque no se detectaron solicitudes fallidas.
+- **Responsive:** el control sticky «Contenido» se superpone con «Configuración básica para corte de ignición» en 360, 390 y 768 px; no en 1366 px. Las galerías horizontales con imágenes de proporciones muy distintas dejan espacios verticales excesivos en móvil, especialmente en secuencias de Ford Territory y bloqueo de arranque. Texto justificado/partido, sin overflow.
+- **Trazabilidad:** las fuentes PDF/Word renderizadas respaldan relé de cinco pines, configuración Mitsubishi L200 GL 2025, ejemplo Ford Escape 2013–2019, Ford Territory 2025, bomba de combustible, BCM, bloqueo de arranque, inmovilización en motocicletas y señales de encendido/seguros. Las advertencias web indican que ejemplos/modelos no deben generalizarse.
+- **Cierre de brecha de relé (QA-VIS-072):** M7 incluye m7_rele_carcasa_sellada.png y m7_reles_prolink_12v_24v.png, figuras de relé automotriz general 12/24 V. Se cierra la brecha de medio que no se había encontrado en M3/M4/M5.
+- **Estado:** M7 queda CERRADO en fase observacional. La disponibilidad/reproducción de videos y los defectos de galería/sticky quedan registrados para corrección o verificación posterior. No se modificó código productivo.

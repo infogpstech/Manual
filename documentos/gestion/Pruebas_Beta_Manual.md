@@ -1635,3 +1635,17 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Renderizar páginas fuente de relés, señales, corte de ignición, bomba, BCM y motocicletas.
 - [ ] Renderizar Word Parte III/IV/V/VI en rangos técnicos.
 - [ ] Capturar web M7 a 360/390/768/1366 px y revisar imágenes/videos.
+
+
+## M7 — cierre de evidencia visual QA-VIS-076
+- [x] Renderizar 33 páginas HTML/PDF y 39 páginas Word de Partes III/IV/V/VI.
+- [x] Capturar M7 web a 360/390/768/1366 px con cinco acordeones expandidos.
+- [x] Verificar 53 imágenes, cero rotas, cero alt ausentes, un alt vacío decorativo, cero overflow y cero errores.
+- [x] Registrar seis iframes (cuatro IDs únicos); capturas negras con enlaces alternativos, reproducción pendiente de verificación real.
+- [x] Confirmar imágenes de relé general 12/24 V en M7 y cerrar la brecha heredada QA-VIS-072.
+- [ ] Corregir solapamiento sticky y espacios verticales excesivos de galerías.
+
+## M8 — preparación
+- [ ] Renderizar páginas fuente 109–115 como contexto y capturar M8 web en cuatro viewports.
+- [ ] Verificar trazabilidad de los procedimientos de diagnóstico, reclamos y revisión técnica.
+- [ ] Contrastar referencias cruzadas con M4, M5, M6 y M7.

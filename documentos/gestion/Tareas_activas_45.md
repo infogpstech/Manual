@@ -13,7 +13,7 @@
 - **M4: CERRADO — QA-VIS-073.**
 - **M5: CERRADO — QA-VIS-074.**
 - **M6: CERRADO — QA-VIS-075.**
-- **M7: EN CURSO.** Señales, relés e inmovilización.
+- **M7: CERRADO — QA-VIS-076.** Se completó el cotejo visual renderizado de 33 páginas PDF/HTML, 39 páginas Word y web M7 en 360/390/768/1366 px.
 
 ### Fuentes y alcance M7
 - **HTML/PDF convertido:** índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115. La selección es inicial y debe ajustarse si el cotejo identifica páginas adicionales.
@@ -32,13 +32,20 @@
 7. Inmovilización en motocicletas, Kill Switch, CDI y bomba EFI.
 8. Condiciones para detener la intervención y advertencias de seguridad.
 
+### Evidencia y cierre M7 — QA-VIS-076
+- 33 páginas PDF/HTML y 39 páginas Word renderizadas; web M7 en cuatro viewports.
+- Web: 5 acordeones, 53 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores y 6 iframes (4 IDs únicos).
+- Los iframes se ven negros en capturas automatizadas; existen enlaces alternativos de YouTube, pero no se certifica reproducción.
+- Sticky «Contenido» se solapa con encabezado en 360/390/768 px; galerías horizontales presentan espacios verticales excesivos.
+- Trazabilidad confirmada para relés, L200, Escape, Territory, bomba, BCM, bloqueo de arranque, motocicletas y señales.
+- Se resuelve QA-VIS-072: M7 incorpora imágenes de relé general 12/24 V.
+- M7 queda CERRADO en fase observacional.
+
 ### Próximos pasos
-1. Inspeccionar modulos/modulo7.html, CSS, scripts, acordeones, imágenes y videos.
-2. Renderizar páginas HTML/PDF de la lista inicial y revisar su correspondencia real con las secciones M7.
-3. Renderizar Word Parte III/IV/V/VI en los rangos indicados y mapear páginas.
-4. Capturar M7 web a 360, 390, 768 y 1366 px; comprobar overflow, imágenes rotas/alt, videos, iframes, navegación, escala, orden y recortes.
-5. Comparar pines, señales, diagramas, ejemplos de vehículos y métodos de inmovilización con las fuentes; identificar adiciones y contradicciones.
-6. Registrar hallazgos con IDs únicos, actualizar Beta/changelog/checkpoint y continuar.
+1. M7 cerrado mediante QA-VIS-076; la reproducción de videos y el diseño de galerías quedan pendientes de verificación/corrección.
+2. Continuar con M8: configuración y diagnóstico, resolución de fallas, atención de reclamos y derivación técnica.
+3. Revisar el contenido M8 como material web ampliado; cotejar referencias con M6/M7 y páginas fuente 109–115, sin atribuirle una fuente inexistente.
+4. Renderizar M8 en 360/390/768/1366 px y actualizar Beta/checkpoint.
 
 ### Restricciones
 - No corregir durante la auditoría observacional.

@@ -2447,3 +2447,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Resultados: siete acordeones, dos imágenes, cero rotas, cero alt ausentes, un alt vacío decorativo, cero overflow y cero errores JS/consola.
 - QA-VIS-019/020 confirmados: falta método/figura del botón de pánico y umbral de un mes/condición REC. QA-VIS-021 se cierra por respaldo en PDF pp.25–28.
 - M6 cerrado en fase observacional; siguiente etapa M7, señales y relés.
+
+
+## 2026-12-07 — QA-VIS-076: cierre visual M7 y continuidad M8
+- Se renderizaron 33 páginas HTML/PDF, 39 páginas Word (Partes III/IV/V/VI) y M7 web a 360/390/768/1366 px.
+- Resultados: cinco acordeones, 53 imágenes cargadas, cero rotas, cero alt ausentes, un alt vacío decorativo, cero overflow/errores, seis iframes (cuatro IDs únicos).
+- Los reproductores se ven negros en las capturas automatizadas, aunque existen enlaces alternativos a YouTube; reproducción real pendiente de verificación.
+- Sticky se solapa en móvil/tablet y las galerías dejan espacios verticales excesivos. Se confirma trazabilidad de modelos/relés y se cierra la brecha del relé general 12/24 V (QA-VIS-072) por imágenes en M7.
+- M7 queda cerrado en fase observacional; siguiente etapa M8, configuración y diagnóstico.

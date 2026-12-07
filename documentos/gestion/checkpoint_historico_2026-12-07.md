@@ -252,3 +252,37 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-ESTRUCTURA-TABLAS-066 (2026-12-07)
+- QA-VIS-059: cotejo estructural/visual de M2 2.1–2.2. La fuente p.9 organiza introducción, clasificación/capacidades y unidades descontinuadas; la web distribuye esos temas entre los acordeones 2.1/2.2 y amplía la introducción. Los temas de capacidades se mantienen en cuatro grupos de lista.
+- En las páginas fuente 11–13, los pines GV300, pines comunes GV300, GV58 y GV75W aparecen en tablas; el HTML M2 los presenta como imágenes de referencia y listas de elementos, sin tablas HTML. Se registran cambios de formato/jerarquía, no omisiones automáticas: los 16 pines aparecen enumerados en las listas web y en el diagrama.
+- M2 continúa abierto. No hay captura Chromium M2; sin evaluación de maquetación final ni responsive. Sin cambios productivos.
+
+
+
+
+
+
+
+
+
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-PERIFERICOS-CONTENIDO-067 (2026-12-07)
+- QA-VIS-060: comparación textual y visual de páginas fuente manual084–manual090 con M2 2.3.2–2.3.6.
+- Registradas omisiones de asignación específica del micrófono (rojo→pin 1 MICP; dorado→pin 2 AGND), detalles de antena/parlante, requisito del módulo de temperatura, ampliación CAN/BCM sin trazabilidad en la sección de sensores y figuras/triángulos amarillos ausentes.
+- QA-VIS-057 se complementa con la identificación visual de cada figura de antena, micrófono, parlante, buzzer y sensores.
+- M2 continúa abierto. No existe captura Chromium renderizada; no se afirma escala/posición/responsive. Sin cambios productivos.
+
+
+
+
+
+
+
+
+
+
+

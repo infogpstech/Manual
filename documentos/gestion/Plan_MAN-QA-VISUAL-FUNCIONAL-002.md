@@ -483,3 +483,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - M6 queda CERRADO mediante QA-VIS-075. Evidencia: PDF/HTML pp.100–108, Word Parte VII párrs.555–721 y web 360/390/768/1366 px.
 - QA-VIS-019 confirma omisión del método/figura de seguir el cable del botón de pánico hasta el arnés GPS. QA-VIS-020 confirma omisión del umbral de un mes o más y del reemplazo por unidad REC. QA-VIS-021 se cierra: el contenido de desmontaje/reinstalación y limpieza está respaldado por PDF pp.25–28.
 - M7 es el siguiente módulo: señales, relés, corte de ignición, bomba de combustible, BCM, apertura de seguros y motocicletas. Fuentes previstas: HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115; Word Parte III/IV/V/VI.
+
+
+## Cierre M7 y apertura M8 (2026-12-07)
+- M7 queda CERRADO mediante QA-VIS-076. Evidencia: 33 páginas PDF/HTML, 39 páginas Word de Partes III/IV/V/VI y web a 360/390/768/1366 px.
+- Se confirma trazabilidad de relés, Mitsubishi L200, Ford Escape/Territory, bomba de combustible, BCM, bloqueo de arranque, motocicletas y señales. M7 incluye imágenes de relé general 12/24 V; se cierra la brecha QA-VIS-072.
+- M7 mantiene defectos visuales: sticky superpuesto en móvil/tablet, galerías con espacios verticales excesivos y reproductores iframe negros en captura automatizada (enlaces alternativos presentes).
+- M8 es el siguiente módulo: diagnóstico técnico, fallas comunes, revisión de unidad GPS y atención de reclamos. Se revisará como contenido web ampliado y se cotejarán referencias con M6/M7 y PDF/HTML índices109–115; no se presupone una fuente Word específica.
