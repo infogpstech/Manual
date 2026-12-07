@@ -1018,3 +1018,31 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - En los módulos siguientes, registrar archivo exacto, significado, posición en frase, tamaño/proporción, alineación y comportamiento responsive. M1 en el tramo ya revisado no contiene estos iconos en línea.
 
 **Límite de esta fase:** estos criterios se incorporan como normas para la auditoría y la corrección futura. No se ha modificado ningún módulo, imagen, estilo ni recurso productivo.
+
+
+### QA-VIS-036 — inventario inicial de iconografía por semántica y Lock/Unlock (2026-12-07)
+
+**Rótulos de imágenes — recorrido de los 12 módulos**
+- Se inspeccionaron los archivos HTML de modulos/modulo1.html a modulos/modulo12.html buscando «referencia visual», los dos recursos de triángulo y los iconos independientes Lock/Unlock.
+- No apareció el rótulo literal «Imágenes para referencia visual» en los módulos inspeccionados.
+- Apariciones que requieren criterio editorial, no eliminación automática:
+  - M4, línea 71: pie «Referencia visual de calibres citados en la fuente». Es un pie descriptivo que identifica el tema (calibres 16/22); conservar el dato técnico, valorar si puede quitarse únicamente la frase genérica «Referencia visual».
+  - M7, línea 108: «Referencia visual específica del GV58LAU» introduce un grupo de fotografías asociado a una variante concreta. El identificador GV58LAU aporta contexto técnico; revisar el encabezado para evitar anunciar la función obvia de las imágenes, sin perder la especificidad de modelo.
+  - M7, pies de figura de líneas 153, 185, 381, 534, 543, 616 y 643: describen qué componente, ubicación o comprobación muestra cada figura. No son automáticamente redundantes; conservar las descripciones técnicas necesarias.
+  - M5, línea 95: «referencia visual aproximada de la tensión» forma parte de una explicación sobre la lámpara incandescente y no es un rótulo de galería; no clasificar como el metatexto prohibido.
+- La búsqueda de código no sustituye una inspección visual completa de todos los módulos; registrar el resultado como recorrido estático preliminar.
+
+**Triángulos — usos observados**
+- warning_icon.png amarillo aparece en M1 líneas 235 y 304; M3 líneas 123 y 382. M3 línea 123 acompaña «IMPORTANTE» y línea 382 también acompaña «IMPORTANTE», usos coherentes preliminarmente con una nota que requiere atención.
+- warning_icon1.png aparece en M2 líneas 108, 230 y 292; M3 línea 73; M4 líneas 128, 158, 501 y 513; M5 líneas 65, 264, 346 y 406; M6 línea 184; M7 línea 34; M8 líneas 162, 234 y 280; M9 líneas 54, 141 y 166. El recurso rojo se usa de forma extendida en bloques «PRECAUCIÓN», «ADVERTENCIA» y «NOTA DE SEGURIDAD CRÍTICA».
+- La asignación semántica definitiva debe comprobarse leyendo cada bloque y determinando si ignorarlo puede dañar el sistema eléctrico del vehículo. La etiqueta «PRECAUCIÓN» por sí sola no determina el color. M2 alimentación 8–32/36 V, M2 secuencia de conexión y M2 conector dañado requieren valorar el riesgo descrito; M3 nota de transmisión manual y M4 intervención en circuitos críticos también deben conservar tratamiento de máxima advertencia cuando el incumplimiento pueda causar daño.
+- QA-VIS-032 en M1: los dos bloques siguen usando amarillo. «REGLA DE FUSIBLES» y «Importante: la ubicación no es universal» deben clasificarse por consecuencia técnica; no concluir que necesitan el mismo nivel solo porque hoy comparten icono.
+- No se sustituyó ningún icono.
+
+**Lock/Unlock — correspondencia verificada en M7**
+- M7 línea 239 usa assets/images/m7_sleep_mode_locks.png junto a «cierre remoto» (Lock).
+- M7 línea 343 usa assets/images/m7_sleep_mode_unlocks.png junto a «botón de apertura de seguros» (Unlock).
+- La correspondencia actual es independiente y semánticamente correcta en esos dos usos. Ambos recursos están integrados en línea y se deben revisar visualmente por tamaño, proporción, alineación y legibilidad móvil/escritorio en la pasada visual.
+- M7 líneas 594 y 596 usan m7_bloqueo_seguros_iconos.png como figura compuesta de estados de cierre/apertura. Es una figura independiente; no sustituye los iconos inline Lock/Unlock.
+
+**Estado:** inventario preliminar y clasificación pendiente. Sin cambios en HTML, CSS, JavaScript o imágenes. M1 continúa abierto; M2 permanece bloqueado hasta completar M1.
