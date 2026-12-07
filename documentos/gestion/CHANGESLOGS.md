@@ -2218,3 +2218,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Run 47894752310 SUCCESS; artifact 16094590575 con PDF pp.32–33 y páginas relevantes de DOCX Partes III/VI/VII.
 - Se clasificaron figuras de baterías, arneses, empalmes, ignición, fusibles, relés y alternador por su contexto operativo; no son imágenes que deban duplicarse en el bloque introductorio M1 1.2.
 - La tabla de ubicaciones 1.2.10 confirma compresión excesiva a 390 px (QA-VIS-033); el glosario móvil queda como observación de legibilidad. M1 sigue abierto; M2 bloqueado.
+
+
+## 2026-12-07 — ajuste de disparadores QA visual M1
+- Se limitaron los eventos push a cambios en los PDF/DOCX fuente que afectan la evidencia; los commits de gestión documental ya no repiten la conversión y render. Se conserva ejecución manual por workflow_dispatch.

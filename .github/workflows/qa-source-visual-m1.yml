@@ -6,13 +6,11 @@ on:
     branches:
       - redesign/manual-ux-2026-11-30
     paths:
-      - ".github/workflows/qa-source-visual-m1.yml"
       - "documentos/fuentes/Manual Borrador.pdf"
       - "documentos/fuentes/Manual Borrador_parte I.docx"
       - "documentos/fuentes/Manual Borrador_parte III.docx"
       - "documentos/fuentes/Manual Borrador_parte VI.docx"
       - "documentos/fuentes/Manual Borrador_parte VII.docx"
-      - "documentos/gestion/checkpoint.md"
   workflow_dispatch:
 
 permissions:

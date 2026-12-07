@@ -465,3 +465,9 @@
 - Se inspeccionaron las páginas renderizadas y capturas web M1 1440/390. QA-VIS-040 documenta clasificación de figuras: baterías de PDF p.33/Parte III p.4 están en preinstalación; imágenes de arnés/empalmes/ignición/fusibles/relés/alternador corresponden a procedimientos/diagnóstico. No se deben copiar a M1 fundamentos solo por similitud temática.
 - Confirmada la compresión móvil de tabla 1.2.10 (QA-VIS-033) y observación de glosario móvil. M1 abierto por tablas, avisos y navegación/interacción. M2 bloqueado.
 - No se modificó el manual productivo ni las fuentes. Herramientas auxiliares QA únicamente.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-TRIGGER-CLEANUP-041 (2026-12-07)
+- Tras validar los renders de M1 Parte I y 1.2, se retiran del filtro push los disparadores por cambios en checkpoint y en el propio workflow. Mantener únicamente los cuatro archivos fuente PDF/DOCX relevantes (Manual Borrador.pdf y Partes I/III/VI/VII) para evitar repetir renders por commits documentales.
+- El flujo conserva `workflow_dispatch` para ejecuciones manuales desde GitHub Actions. Los cambios de normas, auditoría, tareas o checkpoint ya no lanzan automáticamente renderizaciones costosas.
+- Resultado de la última ejecución de render: run 47894752310 SUCCESS, ambos jobs y artefactos publicados. M1 abierto; M2 bloqueado.
