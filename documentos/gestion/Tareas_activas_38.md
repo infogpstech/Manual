@@ -239,3 +239,14 @@
 - Confirmado mediante árbol Git recursivo que los originales sí existen en la rama: `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e…), y `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292…).
 - Corregir interpretación previa: la búsqueda en Library no los encontró, pero eso no significa que falten del repositorio. La tarea pendiente es obtener sus bytes/renderizados en entorno local para comparar PDF pp.5–8 y Word párrs.109–182. El conector actual rechaza PDF binario como UTF-8 y no habilitó descarga raw.
 - No pedir intervención al responsable. Continuar buscando un método automatizado/local usando los documentos versionados. Sin cambios al manual ni fuentes.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — aclaración editorial e iconográfica del responsable (2026-12-07)
+
+- **Rótulos de imágenes:** no deben aparecer en el manual web títulos/subtítulos como «Imágenes para referencia visual» ni expresiones equivalentes. Todas las imágenes del repositorio son por naturaleza referencias visuales; el rótulo es innecesario y debe retirarse en una fase posterior autorizada. No retirar imágenes ni pies que describan contenido técnico. Durante la auditoría, localizar y registrar las apariciones sin editarlas.
+- **Triángulo amarillo:** nota importante que requiere atención del técnico/usuario, pero que no implica por sí misma daño al sistema eléctrico si se ignora.
+- **Triángulo rojo:** advertencia cuyo incumplimiento u omisión puede causar daños al sistema eléctrico del vehículo.
+- Recursos identificados: `assets/images/warning_icon.png` (amarillo, verificado visualmente) y `assets/images/warning_icon1.png` (segundo recurso, categoría roja según el criterio del responsable).
+- **Lock/Unlock:** recursos independientes `assets/images/m7_sleep_mode_locks.png` y `assets/images/m7_sleep_mode_unlocks.png`. Usar cada imagen solo para su función; no compartir una misma imagen entre ambos iconos ni sustituirlos por genéricos.
+- Incorporar estos controles al recorrido de todos los módulos. Registrar archivo, contexto, ubicación, tamaño, proporción, alineación y presentación responsive. No realizar cambios productivos en esta fase.
+- QA-VIS-032 debe reevaluarse semánticamente con el criterio amarillo/rojo; no dar por hecho que ambos avisos de M1 requieren el mismo nivel.
