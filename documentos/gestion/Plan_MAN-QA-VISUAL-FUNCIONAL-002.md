@@ -400,3 +400,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - GV300: diferencia confirmada en pin 10 (fuente morado/línea blanca; web morado/línea negra); pin 6 pierde la indicación de chasis o borne negativo de batería.
 - GV58LAU: M2 omite distinción de versiones y precaución fuente de ausencia de fusible aéreo/conectar negativo primero en versiones sin conector.
 - GV75W: fuente indica empalmes directos al arnés sin retirar conector y protección contra humedad; M2 desaconseja empalmes directos como solución general. Mantener como discrepancia que requiere validación, sin resolver.
+
+
+## QA-VIS-063 — triángulos amarillos de precaución M2
+- Fuente p.12–13: triángulos amarillos de aproximadamente 75–80 px sobre página de 918 px, junto a marcos horizontales de aviso.
+- Web M2: `.warning-icon` se limita a 34×34 CSS px y el aviso utiliza recuadro gris con borde lateral. Se registra diferencia declarada de escala y tratamiento, sin captura renderizada.
+- No confundir este triángulo amarillo con iconografía roja de riesgo eléctrico; la función concreta se interpreta según el texto de cada precaución.

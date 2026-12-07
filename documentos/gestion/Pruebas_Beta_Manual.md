@@ -1508,3 +1508,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar precaución GV58: versiones sin conector, ausencia de fusible aéreo y secuencia de conexión negativa.
 - [x] Comparar procedimiento de conector GV75W; documentar discrepancia entre empalme directo indicado por fuente y desaconsejado por web, pendiente de validación.
 - [ ] Validar con responsable técnico/ficha OEM las discrepancias que afectan instrucciones de conexión; esta validación pertenece a la fase técnica posterior y no bloquea el registro de auditoría.
+
+
+## M2 — QA-VIS-063, marcadores de precaución
+- [x] Comparar triángulos amarillos de páginas fuente 12–13 con el recurso y la regla CSS de M2.
+- [x] Registrar tamaño CSS fijo 34×34 y diferencia de composición del aviso.
+- [ ] Comprobar visualmente en navegador la escala real, alineación y adaptación móvil/escritorio cuando exista captura Chromium.

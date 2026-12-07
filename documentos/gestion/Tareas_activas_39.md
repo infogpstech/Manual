@@ -11,7 +11,7 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 
 ### Estado
 - **M1: CERRADO — QA-VIS-055.** Comparados introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido páginas 5–9. Los hallazgos QA-VIS-001/002/003/004/024/025/029/032/033/034/041/044 y verificaciones Beta conservan sus estados individuales; no bloquean el cierre visual.
-- **M2: EN CURSO — QA-VIS-056–062.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
+- **M2: EN CURSO — QA-VIS-056–063.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
 - **Limitación M2:** no hay captura Chromium renderizada de M2 en la evidencia consultada. No afirmar posición final, escala CSS ni responsive. Continuar con DOCX/PDF y las secciones restantes para completar el cotejo.
 
 ### Próximos pasos
@@ -62,3 +62,9 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - QA-VIS-061: páginas fuente 55–57 comparadas con 2.3.1; se conservan cuatro ubicaciones, pero M2 omite la condición de pulsador dañado, condensa detalles y añade «Naranja en la mayoría de modelos» sin que esa sección fuente lo indique.
 - QA-VIS-062: diferencia de pin 10 GV300 (fuente morado/línea blanca; web morado/línea negra); pin 6 omite chasis/borne negativo; GV58 omite precauciones de versiones sin conector y fusible aéreo; GV75W presenta diferencia sobre empalmes directos al arnés y protección contra humedad.
 - Mantener discrepancia GV75W sin resolver hasta validación técnica posterior. M2 sigue en auditoría; no modificar código.
+
+
+### QA-VIS-063 — triángulos amarillos de precaución M2 (2026-12-07)
+- Fuente páginas 12–13: triángulo amarillo de aproximadamente 75–80 px sobre página de 918 px, junto a marcos de aviso.
+- Web: `.warning-icon` fijado a 34×34 CSS px; aviso dentro de recuadro gris con borde lateral. Diferencia estática registrada; tamaño renderizado/responsive pendiente de captura Chromium.
+- No equiparar estos triángulos amarillos a iconos rojos de riesgo eléctrico.

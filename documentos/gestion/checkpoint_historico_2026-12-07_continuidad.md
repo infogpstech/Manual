@@ -473,3 +473,12 @@ Registros trasladados desde `checkpoint.md` para conservar únicamente los 30 re
 - Sin modificaciones productivas ni a documentos fuente. Herramientas auxiliares QA únicamente en rama de trabajo.
 
 
+
+
+## Registro trasladado del checkpoint activo (2026-12-07)
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-MERGE-040 (2026-12-07)
+- El workflow auxiliar separado para M1 1.2 no generó ejecución en el push de prueba; solo se inició Pages. Para evitar depender de un workflow recién agregado, se integra el job de render eléctrico como segundo job del workflow ya registrado y ejecutado `.github/workflows/qa-source-visual-m1.yml`.
+- Se amplían sus filtros a las fuentes Word Partes III, VI y VII. El nuevo job renderiza PDF pp.32–33 y fragmentos DOCX de los rangos registrados en QA-VIS-039. Se corrigen escapes del script para normalización de texto y saltos de línea.
+- Se retira el workflow separado no ejecutado. El próximo push de checkpoint debe activar ambos jobs en el workflow conocido. M1 sigue abierto; M2 bloqueado.
+
+

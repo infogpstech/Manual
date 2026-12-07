@@ -2358,3 +2358,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se cotejó el texto de botón de pánico con páginas 55–57 y se registraron condensaciones y referencia de color naranja añadida.
 - Se confirmó diferencia de color en pin 10 GV300 (fuente morado/línea blanca; web morado/línea negra) y omisión de los puntos de conexión del pin 6.
 - Se registraron omisiones de precauciones GV58 y discrepancia entre fuente y web sobre empalmes del conector GV75W. Pendiente validación técnica independiente; sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-063: escala de triángulos amarillos M2
+- Se cotejaron los marcadores de precaución de las páginas fuente 12–13 con los avisos GV58/GV75W de M2.
+- El CSS web fija `.warning-icon` en 34×34 px; los triángulos fuente ocupan aproximadamente 75–80 px sobre página de 918 px y aparecen junto a marcos horizontales. Se registró diferencia estática de escala/tratamiento; sin captura Chromium ni cambios de CSS.

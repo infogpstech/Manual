@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–062). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–063). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-062.
+- **Última actualización:** 2026-12-07 — QA-VIS-063.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1387,3 +1387,12 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **GV75W:** la fuente p.13 indica cubrir correctamente todos los empalmes contra corrosión por humedad y señala realizar empalmes directos a los cables del arnés para garantizar continuidad eléctrica sin eliminar el conector de fábrica. M2 indica no realizar empalmes directos como solución general y suspender/consultar si el conector tiene holgura, daño o falso contacto. Las instrucciones difieren y pueden ser contradictorias; queda pendiente validación del responsable técnico/fuente OEM. No reinterpretar ni resolver en esta auditoría.
 - **GV75W ampliaciones:** la fuente p.13 menciona motocicletas, cuatrimotos y vehículos con partes expuestas a intemperie; M2 añade «maquinaria pesada» e IP67. IP67 y maquinaria pesada ya aparecen como contenido no respaldado en el pasaje cotejado en QA-VIS-007; se mantiene la trazabilidad y no se duplica como hallazgo nuevo.
 - **Estado:** QA-VIS-062 registra diferencias puntuales confirmadas. Sin cambios de código ni recursos.
+
+
+### QA-VIS-063 — escala y uso del triángulo amarillo en avisos de M2 (2026-12-07)
+- **Fuente visual:** páginas impresas 12–13 (manual012.png y manual013.png). En ambas páginas el triángulo amarillo con exclamación se presenta como marcador visual de una precaución junto a un bloque horizontal de aviso; en p.12 acompaña la precaución del GV58LAU y en p.13 la precaución del GV75W.
+- **Web:** `modulos/modulo2.html`, avisos de GV300, GV58LAU y GV75W; `assets/css/style.css`, regla global `.warning-icon` (width/height 34px, flex-basis 34px, object-fit contain).
+- **Evidencia:** el recurso web usa el mismo archivo `warning_icon1.png`, pero el CSS limita el marcador a 34×34 CSS px. En las imágenes fuente, el triángulo ocupa visualmente aproximadamente 75–80 px de ancho sobre una página de 918 px; el marcador web queda fijado a 34 px con independencia del ancho de contenido. Se registra diferencia de escala declarada y de tratamiento del aviso (la web integra el triángulo en un recuadro gris con borde lateral, la fuente lo coloca junto a un marco horizontal sin el mismo tratamiento).
+- **Clasificación semántica:** el triángulo fuente es amarillo con exclamación. No debe confundirse con iconos de riesgo eléctrico rojos ni asignársele una categoría técnica distinta sin verificar el texto que acompaña cada aviso. La fuente p.12 y p.13 lo vincula a precauciones concretas de GV58/GV75W.
+- **Alcance:** inspección directa de PNG fuente y lectura de regla CSS/HTML. No se dispone de captura Chromium, por lo que no se afirma la dimensión física final en pantalla ni su comportamiento responsive.
+- **Estado:** diferencia estática de tamaño CSS y composición registrada; sin cambios de estilo o recursos.
