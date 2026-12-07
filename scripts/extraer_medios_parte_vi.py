@@ -86,6 +86,17 @@ def extract_layout(archive: ZipFile) -> list[dict[str, str]]:
                 if child.tag.startswith(f"{{{NS['wp']}}}") and child.tag.rsplit("}", 1)[-1].startswith("wrap"):
                     wrap = child.tag.rsplit("}", 1)[-1]
                     break
+            src_rect = drawing.find(f".//{{{NS['a']}}}srcRect")
+            crop = {}
+            for key in ("l", "t", "r", "b"):
+                value = src_rect.attrib.get(key, "0") if src_rect is not None else "0"
+                crop[key] = f"{int(value) / 1000:.3f}" if value.lstrip("-").isdigit() else ""
+            if drawing.find(f".//{{{NS['a']}}}stretch") is not None:
+                fill_mode = "stretch"
+            elif drawing.find(f".//{{{NS['a']}}}tile") is not None:
+                fill_mode = "tile"
+            else:
+                fill_mode = ""
             for blip in drawing.iter(f"{{{NS['a']}}}blip"):
                 rid = blip.attrib.get(f"{{{NS['r']}}}embed", "")
                 media = relationships.get(rid, "")
@@ -111,6 +122,11 @@ def extract_layout(archive: ZipFile) -> list[dict[str, str]]:
                     "vertical_alineacion": v_align,
                     "vertical_offset_emu": v_offset,
                     "ajuste_texto": wrap,
+                    "relleno_imagen": fill_mode,
+                    "recorte_izquierda_pct": crop["l"],
+                    "recorte_superior_pct": crop["t"],
+                    "recorte_derecha_pct": crop["r"],
+                    "recorte_inferior_pct": crop["b"],
                     "distancia_superior_emu": drawing.attrib.get("distT", ""),
                     "distancia_inferior_emu": drawing.attrib.get("distB", ""),
                     "distancia_izquierda_emu": drawing.attrib.get("distL", ""),
