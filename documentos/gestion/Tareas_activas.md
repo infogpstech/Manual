@@ -2300,3 +2300,10 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Resolver los 10 medios Word no estándar (8 WDP, 2 WMF/EMF).
 - [ ] Continuar el cotejo de páginas vectoriales y diferencias textuales históricas.
 - **Estado:** lote de medios raster históricos completado; sin cambios productivos.
+
+
+### MAN-PARTE-VI-MEDIA-001 — integridad del extractor
+- [x] Añadir validación contra colisiones de nombres base para impedir sobrescritura de medios OOXML distintos.
+- [x] Respaldar el script original: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
+- [ ] Ejecutar extracción aislada de 25 medios y 30 contextos.
+- [ ] Inspeccionar visualmente cada recurso y cotejarlo con M1–M12.

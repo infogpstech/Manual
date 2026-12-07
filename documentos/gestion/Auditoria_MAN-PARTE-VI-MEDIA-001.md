@@ -54,3 +54,10 @@ El mapa `docx_image_context.tsv` contiene 30 referencias en Parte VI, con 25 med
 - No modifica HTML, CSS, JS ni assets productivos; solo genera un artefacto de inspección.
 - Backup exacto del workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
 - Estado: extractor preparado; ejecución del workflow pendiente.
+
+
+## Ajuste de integridad previo a la extracción — 2026-12-07
+- Respaldo exacto del script: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
+- Se añadió una comprobación de colisión de nombres base antes de escribir medios a la carpeta de salida. Evita que dos miembros OOXML distintos se sobrescriban aunque sus nombres de archivo coincidan.
+- La comprobación no modifica ni convierte los bytes fuente; el lote Parte VI debe seguir produciendo 25 medios únicos y 30 referencias.
+- Siguiente: ejecutar el workflow aislado con `[parity-only][part-vi-media-only]` y revisar el artefacto selectivo.

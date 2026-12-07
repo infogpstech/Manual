@@ -36,6 +36,11 @@ def main() -> None:
     if len(grouped) != EXPECTED_UNIQUE:
         fail(f"expected {EXPECTED_UNIQUE} unique media members, found {len(grouped)}")
 
+    # Avoid overwriting distinct OOXML members that share the same basename.
+    basenames = [Path(member).name for member in grouped]
+    if len(basenames) != len(set(basenames)):
+        fail("distinct media members collide on output basename; preserve unique names")
+
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = []
     with ZipFile(DOCX) as archive:

@@ -21,3 +21,9 @@
 - Workflow aislado por etiqueta `[parity-only][part-vi-media-only]`; no ejecuta integradores productivos.
 - Se publicarán `manifest.tsv`, `contexto.tsv` y los bytes originales para inspección.
 - Próximo: revisar run/artifact, crear hojas de contacto y comparar los medios con M1–M12.
+
+
+## Protección de salida
+- Se añadió una comprobación previa para detectar nombres base duplicados entre miembros OOXML; no se permite sobrescritura silenciosa.
+- Respaldo exacto: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
+- La extracción se ejecutará con etiqueta `[parity-only][part-vi-media-only]`; los integradores productivos quedan excluidos.

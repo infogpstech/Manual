@@ -1919,3 +1919,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Comparados por SHA-256 los 37 medios raster de los PDF históricos contra inventario DOCX y assets vigentes.
 - 37/37 coincidencias exactas; sin recursos históricos exclusivos ni cambios productivos.
 - Se mantiene pendiente el análisis de formatos Word no estándar y páginas vectoriales.
+
+
+## 2026-12-07 — MAN-PARTE-VI-MEDIA-001
+- Extractor selectivo reforzado con detección de colisiones de nombres de archivo antes de escribir medios OOXML.
+- Respaldo exacto del script previo: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
+- Pendiente ejecutar extracción aislada y comparar 25 medios/30 referencias.
