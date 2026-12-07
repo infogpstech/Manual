@@ -1,0 +1,52 @@
+# Registro de bloqueos y métodos de resolución — Manual
+
+- ID: MAN-DEV-BLOCKER-LOG-001
+- Vigencia: 2026-12-07 en adelante.
+- Repositorio: infogpstech/Manual
+- Rama: redesign/manual-ux-2026-11-30
+- Propósito: registro acumulativo de impedimentos de conexión, comunicación, herramientas, servicios, APIs, permisos, conversión, renderizado y ejecución.
+
+## Regla de continuidad
+
+Un impedimento no es una orden de detener el proyecto. Ante una falla, el agente debe diagnosticar la operación concreta, conservar el error, distinguir si es transitoria/configuración/formato/permisos/indisponibilidad, realizar reintentos controlados y cambiar de método o herramienta dentro de la misma sesión. Debe dividir el trabajo y continuar las actividades independientes. Si la operación sigue bloqueada, dejarla como NO RESUELTA con evidencia y continuar la siguiente actividad viable, sin simular éxito ni rebajar la calidad.
+
+Alternativas a evaluar según disponibilidad y permisos: GitHub REST/API, acciones/conectores disponibles, GitHub Actions, CLI, herramientas locales, extracción directa de blobs/archivos, lectura parcial, conversión de formatos, renderizadores alternativos y procesamiento por lotes. No asumir que una herramienta existe: comprobar primero sus acciones y esquemas.
+
+Por cada incidente registrar: ID BLK secuencial, fecha, tarea/fase, rama/commit, operación, síntoma/error exacto, causa comprobada (separada de hipótesis), herramientas/versiones, alternativas probadas, método que funcionó, pasos/comandos reproducibles, rutas/artefactos/hashes, resultado, limitaciones y próximo paso. Estados: RESUELTO, PARCIAL o NO RESUELTO. Nunca borrar incidentes; agregar actualizaciones fechadas.
+
+## Matriz rápida de diagnóstico
+
+| Bloqueo | Alternativas |
+|---|---|
+| Conexión/timeout | Reintento controlado, endpoint/acción alternativo, consultas pequeñas, continuar tareas offline |
+| Conector/herramienta ausente | Verificar acciones disponibles; usar API/CLI/lectura de archivos permitida |
+| Escritura GitHub | Consultar HEAD/permisos; blobs/tree/commit/update_ref con expected SHA; dividir cambios |
+| Workflow no inicia | Revisar trigger/paths/branch/SHA; integrar job en workflow conocido; workflow_dispatch si está disponible |
+| DOCX dañado | Leer word/document.xml con zipfile/lxml; convertir con LibreOffice; renderizar con PyMuPDF |
+| PDF no renderiza | PyMuPDF, Poppler u otro renderizador; convertir a formato intermedio |
+| Artefacto inaccesible | Verificar run/ID/URI; usar logs/metadatos o publicar evidencia reducida; no declarar cotejo visual sin imagen |
+| Archivo ausente | Consultar árbol real; localizar nombre equivalente existente; no inventar |
+| Memoria/contexto | Rangos, hashes, resúmenes y procesamiento secuencial sin reducir cobertura |
+| Permiso insuficiente | Continuar lectura/análisis; no eludir permisos; aislar solo la mutación no autorizada |
+
+## Incidentes iniciales
+
+### BLK-001 — CRC inválido en DOCX (RESUELTO)
+- Fecha: 2026-12-07. Run 47890510692 falló con BadZipFile: Bad CRC-32 for file 'word/media/image5.png' al abrir el paquete completo con python-docx.
+- Causa: la validación de medios incrustados ajenos al texto detenía la extracción.
+- Solución: extraer word/document.xml mediante Python zipfile y analizar con lxml.etree; convertir DOCX a PDF con LibreOffice headless; renderizar con PyMuPDF. Para localizar páginas, mapear párrafos del cuerpo por XPath /w:document/w:body/w:p, normalizar texto y buscarlo en el texto de cada página.
+- Evidencia: run 47893102337/job 146888333452 SUCCESS; artifact 16091319603 qa-source-render-m1; SHA-256 51eb151d13f95cc2142e2d67251d44f91c37b290a204711dc0081a7c5959f833.
+
+### BLK-002 — workflow independiente no inició (RESUELTO)
+- Fecha: 2026-12-07. El primer push de qa-source-visual-m1-electrical.yml no generó una ejecución verificable.
+- Solución: integrar el job como segundo job en qa-source-visual-m1.yml, workflow M1 ya ejecutado, ampliar los filtros a Partes III/VI/VII y retirar el workflow redundante.
+- Evidencia: run 47894752310, commit 5aa247dde0583414a8e7444a0aacf1baa24596ea; jobs 146894171973 y 146894172768 SUCCESS; artifact 16094590575; SHA-256 4fc10783d9a6b6ce4709a3078c55235f0e5856242f3adbb9b87388d27de597d9.
+
+### BLK-003 — README.md no existe (RESUELTO para lectura)
+- Fecha: 2026-12-07. El árbol raíz contiene README.txt, no README.md. Se consultó README.txt como documento disponible; no se creó un archivo alternativo.
+
+### BLK-004 — protección técnica de ramas no coincide con restricción operativa (PARCIAL)
+- Fecha: 2026-12-07. GitHub API reporta protected=false para rama de trabajo y main. Se mantuvo main intacta, se trabajó solo en la rama autorizada y se usó expected_sha al actualizar la rama. No cambiar protección sin autorización; queda pendiente configuración por responsable.
+
+## Continuidad
+Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas siguen disponibles y reutilizar el procedimiento. Cada incidente nuevo se agrega sin sobrescribir el historial.

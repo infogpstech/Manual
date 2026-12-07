@@ -194,3 +194,18 @@ La comparación visual renderizada del manual web contra el PDF y los documentos
 - Esta prioridad no autoriza cambios al contenido productivo durante la fase de auditoría. Solo se pueden añadir o ajustar herramientas auxiliares de QA en la rama de trabajo cuando sean necesarias para obtener evidencia; nunca modificar `main`.
 
 **Secuencia de evidencia mínima por sección:** (1) fuente PDF renderizada; (2) fuente Word renderizada cuando contenga la sección; (3) captura web de la sección a viewport de escritorio y móvil; (4) comparación lado a lado; (5) registro de hallazgos y referencias exactas. Si una fuente no contiene esa sección, registrar «sin equivalente en la fuente» con la comprobación realizada.
+
+
+## Norma obligatoria — continuidad ante fallas y registro de bloqueos (2026-12-07)
+
+El agente no debe detener el desarrollo o la auditoría por la primera falla de conexión, comunicación, servicio, API, herramienta, entorno, renderizador, descarga o permiso. Debe buscar activamente una manera alternativa de completar la operación o continuar el trabajo independiente, sin esperar una nueva instrucción del responsable.
+
+- Diagnosticar la falla concreta y distinguir causas transitorias, configuración, incompatibilidad, límites, indisponibilidad y permisos.
+- Realizar reintentos controlados y cambiar de método/herramienta cuando el método inicial no funcione. Considerar APIs/acciones alternativas, conectores disponibles, GitHub REST, GitHub Actions, CLI, herramientas locales, extracción directa de archivos/blobs, conversión de formatos y procesamiento por partes, según capacidades y permisos reales.
+- Dividir el trabajo y continuar inmediatamente las tareas independientes. Una limitación persistente puede dejar una operación pendiente, pero no debe paralizar el resto del proyecto.
+- Registrar en documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md la causa, síntomas, herramientas/versiones, comandos/pasos, alternativas probadas, método que funcionó, rutas/artefactos, evidencia, limitaciones y estado RESUELTO/PARCIAL/NO RESUELTO.
+- Reutilizar procedimientos registrados. Actualizar también la tarea, CHANGESLOGS.md y checkpoint.md; incluir checkpoint en cada commit.
+- Si ninguna alternativa permite resolver el bloqueo, dejarlo explícito, sin inventar resultados ni rebajar controles, y continuar la siguiente actividad ejecutable. No declarar éxito ficticio ni trasladar al usuario trabajo que pueda realizarse con medios disponibles.
+- Esta regla no autoriza eludir permisos, modificar ramas protegidas, alterar fuentes, reducir calidad, omitir pruebas ni incumplir el alcance de una fase.
+
+El registro es acumulativo: no eliminar ni sobrescribir incidentes. Las actualizaciones se agregan con fecha y referencia al ID original. Procedimiento e incidentes iniciales: documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md.

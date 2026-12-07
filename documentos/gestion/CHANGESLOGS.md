@@ -2227,3 +2227,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — verificación final de estado del repositorio
 - GitHub API confirma rama de trabajo HEAD 6f663e3753f88c700d8604d3a40f6f6f4aa3742b y main HEAD 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; main no fue modificada.
 - La API reporta `protected=false` para ambas ramas; se deja constancia sin alterar configuración. El README de raíz disponible es `README.txt`, no `README.md`.
+
+
+## 2026-12-07 — MAN-DEV-BLOCKER-LOG-001 y continuidad M1
+- Se creó Registro_bloqueos_y_metodos_resolucion.md con procedimientos reproducibles e incidentes BLK-001 a BLK-004.
+- Se incorporó a Normas_repositorio.md la regla de continuidad ante fallas de conexión, comunicación, herramientas y permisos. NORMAS_DESARROLLO.md no se modificó por su prohibición expresa.
+- Se continuó M1 inspeccionando los dos avisos triangulares de modulo1.html; QA-VIS-041 registra clasificación contextual pendiente. Sin cambios productivos.
