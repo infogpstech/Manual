@@ -19,3 +19,13 @@ Ampliar la frase existente para mencionar el tacómetro como una posible ubicaci
 - Solo se modificará la frase del indicador de voltaje; no tocar la toma de encendedor, la prohibición de estimar voltaje por brillo del probador, imágenes, estilos ni scripts.
 
 **Estado:** auditoría completada; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+
+- M3 amplía la referencia del indicador para incluir el tacómetro como posible ubicación, condicionada a que el vehículo disponga de esa función.
+- La lectura permanece como referencia y se mantiene la confirmación con multímetro.
+- Diff comparado con backup `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`: una sustitución de frase; sin cambios en estructura, estilos, imágenes ni scripts.
+- Code Review focalizado: PASS. Se conserva la prohibición de estimar el voltaje mediante el brillo del probador de línea.
+
+**Estado:** implementación textual completada; Beta visual pendiente.

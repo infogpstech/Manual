@@ -1686,3 +1686,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — MAN-PARTE-III-M3-TACHOMETER-001 (auditoría)
 - Se detecta que M3 no menciona expresamente el tacómetro como posible ubicación del indicador de voltaje; se registra una ampliación puntual, manteniendo la confirmación con multímetro.
+
+
+## 2026-12-06 — MAN-PARTE-III-M3-TACHOMETER-001 (implementación)
+- M3 conserva la referencia al indicador de voltaje en el tacómetro cuando el vehículo dispone de esa función.
+- Se mantiene la lectura como referencia y la confirmación con multímetro; no se usa el brillo del probador como medición.
+- Una sustitución de frase; Code Review focalizado PASS; Beta visual pendiente.

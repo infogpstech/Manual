@@ -1817,3 +1817,14 @@
 - Backup exacto M3: blob `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`.
 - Se añadirá únicamente la referencia al tacómetro como posible ubicación del indicador, manteniendo confirmación con multímetro.
 - Auditoría: `Auditoria_MAN-PARTE-III-M3-TACHOMETER-001.md`; plan: `Plan_MAN-PARTE-III-M3-TACHOMETER-001.md`.
+
+
+## MAN-CP-MAN-PARTE-III-M3-TACHOMETER-001 — implementación completada (2026-12-06)
+- HEAD documental de inicio: `369c7a602377146d17c7a65b1c8d665ca3ae0c90`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- M3 incluye el tacómetro como posible ubicación del indicador de voltaje, solo cuando el vehículo disponga de esa función.
+- La lectura se conserva como referencia y se confirma con multímetro; no se reintroduce la estimación por brillo del probador.
+- Backup exacto M3: blob `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`.
+- Diff: una sustitución de frase; sin cambios en estructura, estilos, imágenes ni scripts.
+- Code Review focalizado: PASS. Beta visual móvil/escritorio pendiente.
+- Auditoría: `Auditoria_MAN-PARTE-III-M3-TACHOMETER-001.md`; plan: `Plan_MAN-PARTE-III-M3-TACHOMETER-001.md`.
+- Siguiente: continuar triage de candidatos restantes de Parte III; revisar en paralelo las figuras originales y la paridad textual de las demás partes.

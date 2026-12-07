@@ -1138,3 +1138,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que la mención al tacómetro está condicionada a que el vehículo disponga de indicador de voltaje.
 - [ ] Confirmar que la lectura se presenta como referencia y se mantiene la comprobación con multímetro.
 - [ ] Revisar legibilidad de la sección M3 en móvil y escritorio.
+
+
+- [ ] MAN-PARTE-III-M3-TACHOMETER-001: comprobar en móvil/escritorio la lectura del apartado de voltaje y verificar que el tacómetro se presenta como opción dependiente del vehículo.

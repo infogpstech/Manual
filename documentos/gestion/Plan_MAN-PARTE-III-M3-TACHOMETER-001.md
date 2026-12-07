@@ -9,3 +9,15 @@
 **Backup:** blob `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`.
 
 **Estado:** listo para implementación.
+
+
+## Ejecución — 2026-12-06
+
+- [x] Mencionar el tacómetro como posible ubicación del indicador de voltaje.
+- [x] Condicionar la referencia a que el vehículo incorpore esa función.
+- [x] Mantener la confirmación con multímetro y la prohibición de estimar por brillo del probador.
+- [x] Comparar con backup exacto: una sustitución de frase, sin cambios ajenos.
+- [x] Code Review focalizado PASS.
+- [ ] Validación visual/Beta móvil y escritorio.
+
+**Estado:** implementación completada; Beta pendiente.

@@ -291,3 +291,12 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-PARTE-III-M3-TACHOMETER-001.md`.
 - **Plan:** `Plan_MAN-PARTE-III-M3-TACHOMETER-001.md`.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-III-M3-TACHOMETER-001 — 2026-12-06
+- [x] Incluir el tacómetro como posible ubicación del indicador de voltaje, cuando el vehículo disponga de esa función.
+- [x] Mantener la lectura como referencia y la confirmación con multímetro.
+- [x] Comparar contra backup M3 `8f6ffb03dcebec0b839d068f75ba330b0aa03fc6`; una sustitución de frase, sin cambios ajenos.
+- [x] Code Review focalizado PASS.
+- [ ] Validación visual/Beta móvil y escritorio.
+- **Estado:** migración textual implementada; Beta pendiente.
