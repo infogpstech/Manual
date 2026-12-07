@@ -205,3 +205,10 @@
 - En los ocho viewports: HTTP 200, sin overflow horizontal, dos imágenes cargadas, cero imágenes rotas/sin alt y cero errores JS/consola.
 - El render web sí está disponible; queda pendiente conseguir renders de PDF pp.5–8 y Word Parte I párrs.109–182 para comparar visualmente lado a lado. La extracción textual/inventario no sustituye esos renders.
 - La comparación entre el commit capturado y HEAD actual confirma que los cambios posteriores fueron documentales; no cambió el contenido productivo M1. Sin cambios en código/activos. M1 abierto; M2 bloqueado.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-032, clasificación de triángulos en M1 (2026-12-07)
+- Las capturas Chromium muestran que «REGLA DE FUSIBLES» y «Importante: la ubicación no es universal» utilizan el mismo `warning_icon.png` amarillo y el mismo tratamiento visual.
+- Se registra como clasificación pendiente, no como discrepancia confirmada de fuente: PDF pp.7–8 y Word Parte I párrs.109–182 no muestran figura equivalente que defina el icono.
+- Contrastar el sistema visual general de notas importantes y advertencias en el resto del manual antes de proponer cambios. No modificar iconos ni estilos durante la auditoría.
+- Se revisaron además los artefactos de Pages y extracción: no contienen originales PDF/DOCX ni renders M1. M1 sigue abierto; M2 bloqueado.
