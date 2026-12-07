@@ -212,3 +212,10 @@
 - Se registra como clasificación pendiente, no como discrepancia confirmada de fuente: PDF pp.7–8 y Word Parte I párrs.109–182 no muestran figura equivalente que defina el icono.
 - Contrastar el sistema visual general de notas importantes y advertencias en el resto del manual antes de proponer cambios. No modificar iconos ni estilos durante la auditoría.
 - Se revisaron además los artefactos de Pages y extracción: no contienen originales PDF/DOCX ni renders M1. M1 sigue abierto; M2 bloqueado.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-033, tabla 1.2.10 comprimida en móvil (2026-12-07)
+- Capturas Chromium de M1 a 320 y 390 px muestran la tabla de tres columnas excesivamente comprimida; encabezados y palabras se fragmentan en líneas muy cortas y las filas se alargan.
+- El mensaje «Desliza horizontalmente» aparece aunque el reporte de M1 no detecta overflow del documento. El wrapper HTML usa `.table-scroll`, mientras la regla CSS de ancho mínimo 520 px solo se aplica a `.table-scroll--wide .control-table`; la variante no está asignada a esta tabla.
+- Hallazgo responsive confirmado. La tabla es material complementario web, no una omisión de PDF pp.5–8/Word Parte I párrs.109–182.
+- Corrección solo en fase posterior autorizada; no modificar HTML/CSS durante auditoría. Revisar también el glosario móvil. M1 abierto; M2 bloqueado.
