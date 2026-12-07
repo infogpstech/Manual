@@ -860,3 +860,12 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 **Limitación de prueba:** se comprobó que existe Chromium en el entorno, pero no fue posible cargar el sitio remoto en el navegador headless (la carga agotó el tiempo de espera); tampoco existe copia local del sitio en el entorno de ejecución. No se capturaron screenshots ni se probaron interacciones reales. Viewports 360/390/768/1366 px, scroll táctil, foco real y apertura progresiva siguen pendientes. No declarar PASS visual/funcional.
 
 **Resultado:** cotejo de tablas/avisos y revisión estática de la lógica M1 documentados. M1 continúa abierto por diferencias editoriales QA-VIS-002/003, validaciones técnicas QA-VIS-024/025/026/027 y prueba visual/funcional real. No se modificó HTML/CSS/JS/assets.
+
+
+### QA-VIS-029 — alineación del bloque «Propósito del manual» frente a norma editorial (2026-12-07)
+- **Elemento:** `modulos/modulo1.html`, sección `#m1-introduccion`; regla `assets/css/style.css` identificada por comentario `MAN-UX-INTRO-IMG-001`.
+- **Evidencia:** la regla `#m1-introduccion{text-align:left}` establece alineación izquierda para los cuatro párrafos del propósito. La regla global `.text-block` establece `text-align:justify`. `Normas_repositorio.md` indica que el texto del manual debe presentarse justificado.
+- **Hallazgo:** excepción local de alineación izquierda que contradice el criterio editorial general vigente, salvo que exista una aprobación específica posterior que autorice esta excepción. La regla local prevalece en cascada sobre la regla general.
+- **Impacto:** inconsistencia de presentación respecto del resto de bloques de texto y posible incumplimiento de la norma de justificación.
+- **Acción registrada:** confirmar si la excepción fue aprobada expresamente. Si no existe aprobación, corregir en fase de implementación para que el bloque respete la justificación; no cambiar CSS durante esta auditoría.
+- **Estado:** hallazgo registrado, no corregido. M1 continúa abierto.
