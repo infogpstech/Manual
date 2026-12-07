@@ -1821,3 +1821,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (corrección de HTML)
 - Se corrige un salto de línea literal introducido en M7 durante la adición del paso de identificación; no cambia el texto ni la estructura de figuras.
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-IV-001 (cierre textual)
+- Se revisan los 36 candidatos REVISAR_PARAFRASIS y 26 PROBABLEMENTE_PRESENTE restantes.
+- Se confirma cobertura en M1/M2/M4/M7; se mantienen las exclusiones técnicas registradas.
+- La paridad textual de Parte IV queda cerrada; revisión visual global sigue aplazada hasta completar las 14 fuentes.

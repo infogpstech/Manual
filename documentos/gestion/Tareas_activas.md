@@ -2123,8 +2123,9 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Confirmar cinco migraciones/complementos en M7.
 - [x] Clasificar una referencia de página como obsoleta.
 - [x] Bloquear dos configuraciones de relé sin contexto suficiente y excluir una prueba de corte con motor encendido.
-- [ ] Continuar triage de los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.
-- **Estado:** triage de posibles omisiones completado; paridad textual integral Parte IV sigue abierta.
+- [x] Revisar los 36 candidatos REVISAR_PARAFRASIS y 26 PROBABLEMENTE_PRESENTE del artefacto actualizado.
+- [x] Confirmar cobertura en M1/M2/M4/M7 y documentar las exclusiones técnicas.
+- **Estado:** triage textual Parte IV completado; revisión visual global aplazada hasta terminar las 14 fuentes.
 
 
 ## MAN-PARTE-IV-CUT-SAFETY-001 — separación y aislamiento de extremos
