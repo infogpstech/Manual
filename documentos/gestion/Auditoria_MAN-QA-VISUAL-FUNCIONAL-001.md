@@ -249,3 +249,17 @@ La inspección de las hojas de contacto de medios de Parte V (31 recursos) y Par
 
 **Regla de auditoría:** una imagen fuente que no aparece en web no se marca automáticamente como omisión. Primero se determina si fue excluida por marca de agua, recorte, derechos, seguridad, falta de validación OEM o porque el contenido ya está cubierto por otro recurso equivalente. Toda exclusión debe quedar justificada en esta auditoría.
 
+
+
+### F-020 — Los doce módulos cargan con todos sus acordeones cerrados
+- **Prioridad:** ALTA. **Estado:** CONFIRMADO EN HTML/JS.
+- **Evidencia:** inspección de M1–M12: 66 botones `.accordion`, cero con clase `active` en el HTML inicial. Conteo actual: M1 4, M2 4, M3 1, M4 5, M5 4, M6 7, M7 5, M8 4, M9 5, M10 5, M11 3 y M12 19.
+- **Impacto:** al entrar a cualquier módulo sin hash, el lector ve todos los acordeones cerrados y debe abrir uno manualmente. El autoavance previamente validado (run `47485788240`) solo opera después de abrir un acordeón; la prueba anterior no cubre apertura inicial.
+- **Corrección requerida:** definir una regla de apertura inicial por contexto/origen, al menos para el primer tema cuando se entra al módulo sin fragmento, y mantener los enlaces profundos y el avance automático. Probar los doce módulos.
+
+### F-021 — README.txt mantiene un checklist histórico marcado completamente como terminado
+- **Prioridad:** MEDIA. **Estado:** CONFIRMADO.
+- **Evidencia:** `README.txt` presenta 18 secciones de objetivos con todas las casillas marcadas `[x]`, mientras que los registros vigentes mantienen migración de fuentes, medios de Parte VI, recortes Word y QA responsive pendientes.
+- **Impacto:** el README puede dar una impresión incorrecta de cierre y contradice el registro de tareas vigente.
+- **Corrección requerida:** después de cerrar la auditoría, actualizar el README para describir el estado real o convertir el checklist en un resumen de alcance sin marcar como terminadas actividades que aún están abiertas. `Tareas_activas_38.md` queda como registro maestro de estado.
+

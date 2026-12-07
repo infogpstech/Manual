@@ -1292,3 +1292,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 - [ ] Confirmar que las imágenes fuente con marcas de agua de Parte V no se muestran en M7 y que no se reinsertan sin alternativa autorizada.
 - [ ] Verificar que diagramas/pinouts retenidos de Parte VI sigan bloqueados hasta validación OEM; registrar por separado exclusiones intencionales y omisiones reales.
+
+- [ ] Confirmar estado inicial de acordeones en M1–M12: 66 botones, ninguno activo en HTML; validar apertura contextual sin hash y con hash.
+- [ ] Revisar `README.txt`: no debe presentar todas las tareas históricas como completadas mientras el registro maestro tenga pendientes.

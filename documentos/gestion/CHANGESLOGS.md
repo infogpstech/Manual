@@ -1956,3 +1956,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Addendum de auditoría Parte V: image24 es un icono de advertencia amarillo que M7 presenta en dos figuras de ancho completo; image14 coincide con Check Engine pero hereda 260 px; image13 es una cuadrícula de iconos recortados en Word y M7 conserva dos iconos individuales Lock/Unlock. Se registraron F-017 a F-019; sin cambios de código.
 
 - Addendum de clasificación de medios Parte V/VI: QR de Parte V sustituidos por players; imagen13/image9 de candados tratada como recorte de iconos; image14 Check Engine; image24/image3 triángulo amarillo; tablas/fusilera Ford Territory presentes; imágenes con marca de agua excluidas y diagramas/pinouts Parte VI retenidos por validación OEM/derechos.
+
+- Addendum de auditoría: inventario actual de 66 acordeones en M1–M12, cero activos al cargar; el avance automático previo no cubre la apertura inicial. Se registró F-020. README.txt mantiene 18 secciones con todas las casillas [x] pese a tareas abiertas; se registró F-021.

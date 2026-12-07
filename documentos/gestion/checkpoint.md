@@ -1,22 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARIDAD-PARTE-V-001 — extracción selectiva de image28
-- Se confirma el blob Git del DOCX Parte V: `74d3f58116a5b4f46ab42037edec2c91a651e80c`.
-- Workflow preparado para extraer únicamente `word/media/image28.png` (párrafo 246), con tamaño 2,529,195 bytes y SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
-- Extracción/publicación aislada por etiqueta `[part-v-image28-only]`; no se ejecutan integradores de contenido.
-- Próximo: disparar workflow, inspeccionar figura y decidir si existe equivalencia en M7.
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARIDAD-PARTE-V-001 — image28 revisada (2026-12-07)
 - Run de extracción selectiva `47829359578`, artifact ID `16064445803`, SUCCESS en los pasos de extracción/publicación.
 - image28: 2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
@@ -34,11 +17,15 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARIDAD-PARTE-V-001 — contraste HTML e image28 (2026-12-07)
 - La extracción selectiva `47829359578` confirmó image28 (2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`).
 - Comparación visual: equivalente a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155; no se duplica.
 - Contraste HTML: M7 ya cubre pulso negativo condicionado al esquema, restricciones de bomba, acceso posterior, continuidad con circuito desenergizado, recorrido por estribo y nomenclatura IG/IGN; M4 cubre límites Push Start y verificación final.
 - Pendiente cotejo exacto de bloques 52–54, 81–82, 88, 97, 108 y 112. Sin cambios en módulos en esta pasada.
+
+
 
 
 
@@ -72,6 +59,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARIDAD-PARTE-V-001 — REVISAR_PARAFRASIS lote 1 (2026-12-07)
 - HEAD de inicio: `0c6749fd1651cfd073224eeee7232311ab535b81`; rama `redesign/manual-ux-2026-11-30`; `main` permanece protegida.
 - Se contrastaron bloques 2–15, 19, 21–23, 29, 31, 33, 35–48, 50, 56, 60, 61 y 64 del TSV fuente con M7 §7.5, M7 §7.2, M4 y M1.
@@ -93,6 +82,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARIDAD-PARTE-V-001 — REVISAR_PARAFRASIS lote 2 (2026-12-07)
 - HEAD de inicio: `30077b1de147f0211f959e8d2a4aa38de38336c9`.
 - Se contrastaron los 35 candidatos restantes (bloques 65–124) con M7.
@@ -100,6 +91,8 @@
 - Se mantienen restricciones contra cortes genéricos en BCM/fusilera, extrapolación de terminales, conexión directa GPS→Shock y pruebas que puedan apagar el motor durante la identificación.
 - Resultado acumulado: 70/70 candidatos REVISAR_PARAFRASIS revisados en dos lotes; sin omisión adicional que requiera modificación HTML.
 - Próximo: cotejar los 28 candidatos PROBABLEMENTE_PRESENTE y cerrar triage textual Parte V.
+
+
 
 
 
@@ -134,6 +127,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — inicio de auditoría visual (2026-12-07)
 - HEAD de inicio: `8a0f9e285ff13d4a331d9b46a5d70890347b8d61`; rama `redesign/manual-ux-2026-11-30`; `main` permanece protegida.
 - Parte V: 124/124 bloques de paridad textual clasificados; revisión visual de sus 31 medios ya registrada en `Matriz_imagenes_Parte_V.md`. Los recursos retenidos permanecen excluidos por contexto, derechos o falta de validación OEM.
@@ -154,6 +149,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — extractor preparado (2026-12-07)
 - HEAD de inicio: `82f83ec85883ba6633017592d4304174151a8445`.
 - Script `scripts/extraer_medios_parte_vi.py` preparado: 25 medios únicos, 30 referencias; validación SHA Git del DOCX, tamaño y SHA-256 por medio.
@@ -161,6 +158,8 @@
 - Backup exacto previo del workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
 - No se modifican módulos ni assets productivos.
 - Próximo: commit con `[parity-only][part-vi-media-only]`, revisar ejecución y artefacto.
+
+
 
 
 
@@ -195,12 +194,16 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — corrección de image6 (2026-12-07)
 - La revisión directa del HTML confirmó que image6 ya está integrada en M7 como `m7_bomba_fusible_referencia_caja.png`, línea 550.
 - Coincide el tamaño (575,590 bytes) y SHA-256 fuente `21ad0b661a98668812d5ebcf6c46530955c15b3d1bca29ee9beb62956f86b7c6`.
 - Su orden ya es image5 → image6 → image7. Se cancela la inserción duplicada; no se modificó HTML.
 - La nota anterior que decía «sin referencia HTML» queda corregida.
 - Próximo: resolver image5 (marca de agua y procedencia) y confirmar SHA actual de image20/21/30; continuar Beta visual.
+
+
 
 
 
@@ -222,6 +225,8 @@
 - image7 (leyenda Kia) se conserva solo para reconocer «FUEL PUMP» con advertencia explícita de año/versión no identificados.
 - Backup M7: blob `59eefb9a024e21ba8092c8e12cc2d1bfc503caed`; blobs de assets previos registrados en la auditoría.
 - Próximo: aplicar cambio y ejecutar HTML5/QA responsive; después retomar MAN-PARTE-VI-MEDIA-001.
+
+
 
 
 
@@ -257,6 +262,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-HISTORICAL-PDF-MIGRATION-001 — 37 medios históricos reconciliados (2026-12-07)
 - HEAD de inicio: `41095d4ba5c218fdc5931c8c40717d23044e217a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
 - Artifact `historical-pdf-media`, run `47682674969`, artifact ID `16001766070`, 37 recursos.
@@ -264,6 +271,8 @@
 - 0 medios históricos raster exclusivos pendientes; no se crearon duplicados ni se modificaron módulos.
 - Se mantiene pendiente el cotejo de páginas vectoriales y diferencias textuales de PDF; no se declara paridad total de los PDF históricos.
 - Próximo: inspeccionar los 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF), sin convertir originales ni publicar recursos no validados.
+
+
 
 
 
@@ -294,12 +303,16 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — corrección CRC del extractor (2026-12-07)
 - HEAD verificado: `1b0a873fbc3b24007264eaaf82e396beecc7a0ec`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
 - Ejecución de extracción: run `47837380575`; compilación, self-test, extracción de fuentes y mapa OOXML (296 referencias) PASS; extracción selectiva Parte VI bloqueada por `BadZipFile: Bad CRC-32` en `word/media/image24.png`.
 - Diagnóstico: `scripts/extraer_texto_fuentes.py` ya contiene la compatibilidad `zipfile.ZipExtFile._update_crc=lambda self,data:None`; el extractor selectivo no la aplicaba. Se mantendrá la verificación de bytes y SHA-256 del inventario como control de integridad.
 - Backup exacto del extractor antes de corregir: blob `4adb63b0fd10d5ce3e89e654c1b39643ef52cc7c`.
 - Próximo: aplicar la compatibilidad existente al extractor Parte VI, sin modificar fuentes ni recursos productivos; repetir run selectivo y revisar 25 medios/30 referencias.
+
+
 
 
 
@@ -331,11 +344,15 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — registro de tarea y próximos cotejos (2026-12-07)
 - Tareas_activas.md actualizado en commit 54d3260de85f3361e455f366a4ad69a2f91663de con el resultado del run 47840500125 y el estado real de los 25 medios.
 - Extracción/integridad completadas; 4 correspondencias existentes confirmadas (3 por SHA y 1 por identidad de píxeles); 21 medios pendientes de cotejo individual.
 - No se han modificado módulos, CSS ni assets productivos.
 - Próximo: completar matriz Parte VI, comparar posición/dimensiones contra la fuente y continuar con las figuras no duplicadas.
+
+
 
 
 
@@ -364,9 +381,13 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — changelog actualizado (2026-12-07)
 - CHANGESLOGS.md actualizado en commit cd43aca101e7931fa2cc0ebb83313d8a09004ed1; registra el run 47840500125, la extracción 25/30 y las cuatro correspondencias preliminares.
 - Los 21 medios restantes siguen pendientes de cotejo individual; no hay integración productiva en este commit.
+
+
 
 
 
@@ -396,11 +417,15 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-LAYOUT-001 — ajuste del manifiesto de disposición (2026-12-07)
 - HEAD verificado: `08d88feb4db03dd1597fea2d1eade84d389c6507`; se añadió captura de `wp:extent`, inline/anchor, alineación/offset y ajuste de texto al extractor Parte VI en commit `08d88feb4db03dd1597fea2d1eade84d389c6507`.
 - Backup del script antes del cambio: blob `56f72881f667edb6a19532022a2038a23ebc0b89`.
 - Revisión estática detectó que los delimitadores del nuevo `layout.tsv` quedaron escapados como texto literal; se corregirán antes de utilizar el manifiesto. Run 47842492058 en ejecución; su artefacto no se aceptará hasta verificar el separador y los valores.
 - Próximo: corregir delimitadores, repetir extracción y validar 30 referencias, 25 medios y dimensiones/posiciones OOXML.
+
+
 
 
 
@@ -430,10 +455,14 @@
 
 
 
+
+
 ## MAN-CP-MAN-PARTE-VI-LAYOUT-003 — captura de recorte y relleno OOXML (2026-12-07)
 - Backup exacto de `scripts/extraer_medios_parte_vi.py`: blob `cb468f1849aa3f6bf0cfe9897b47fd5eddf5afcc`.
 - La inspección de layout.tsv mostró marcos cuya relación de aspecto difiere del raster; falta registrar `a:srcRect` y si Word utiliza relleno stretch/tile.
 - Se ampliará solo el manifiesto de extracción; no se cambiarán imágenes, HTML, CSS ni decisiones editoriales.
+
+
 
 
 
@@ -454,6 +483,8 @@
 - Revisión estática: PASS (seis iframes, cuatro IDs únicos, seis bloques, cero referencias `video_qr`).
 - Beta pendiente: pulsar Play en cuatro videos únicos y revisar móvil/escritorio. El QA anterior no verificó reproducción audiovisual real.
 - Auditoría y plan creados; tarea y pruebas Beta actualizadas.
+
+
 
 
 
@@ -485,11 +516,15 @@
 
 
 
+
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM — secuencia de figuras Ford Territory (2026-12-07)
 - Se amplía la auditoría única con F-014: el PDF p.67 presenta F29 antes de la secuencia de p.68; M7 HTML presenta RY02 primero y F29 después (líneas 503–508).
 - La tarea histórica `MAN-PDF-FORD-TERRITORY-CAPTION-001` ya registra la diferencia Word/M7 frente al PDF; falta confirmar directamente la secuencia DOCX.
 - No se modifica código ni se reordenan figuras durante la auditoría.
 - Auditoría: `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`; Beta y registro de tareas actualizados.
+
+
 
 
 
@@ -504,6 +539,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM-3 — iconos Parte V (2026-12-07)
 - Parte V image24 es un triángulo amarillo de advertencia; M7 lo presenta dos veces como `.m7-source-figure` con imagen al 100% de ancho (líneas 650, 653): F-017.
 - Parte V image14 coincide visualmente con `m7_testigo_motor.webp` (Check Engine), pero M7 hereda altura genérica de 260 px: F-018.
@@ -511,8 +548,16 @@
 - Auditoría, tareas, Beta y changelog actualizados. No se modifica código.
 
 
+
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM-4 — clasificación de medios Parte V/VI (2026-12-07)
 - Parte V/VI: image13/image9 es una hoja extraída de iconos Lock/Unlock afectada por recorte Word; M7 conserva iconos individuales.
 - Parte V image14 es Check Engine y coincide con `m7_testigo_motor.webp`; image24/Parte VI image3 es triángulo amarillo, presentado a ancho completo en dos figuras M7.
 - Parte V image5/image6 con marcas de agua no se referencian en M7; exclusión intencional. Parte VI circuitos/pinouts y antena/micrófono quedan sujetos a derechos/validación OEM.
 - Se amplía la única auditoría y se actualizan tareas/Beta/changelog. No se modifica código.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM-5 — apertura inicial y README (2026-12-07)
+- Inventario M1–M12: 66 acordeones, cero activos en HTML inicial; se confirma que entrar sin hash no abre un primer panel. Autoavance previo no cubre apertura inicial.
+- `README.txt` marca todas las 18 secciones de su checklist como completas pese a que tareas vigentes siguen abiertas; actualizar después de la auditoría.
+- Se amplía la auditoría única con F-020/F-021; tareas, Beta y changelog actualizados. Sin cambios de código.

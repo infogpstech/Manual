@@ -19,7 +19,7 @@
 - Alinear los 12 subtemas del panel lateral de M3 con bloques reales del contenido.
 - Representar subtemas importantes de todos los módulos en el panel lateral.
 - Mantener el panel lateral sticky/fijo y sincronizar tema activo con el contenido visible.
-- Abrir el contenido inicial/contextual sin clic innecesario; conservar enlaces profundos y avance automático sin saltos.
+- Abrir el contenido inicial/contextual sin clic innecesario; los 66 acordeones de M1–M12 están cerrados por defecto (cero activos); conservar enlaces profundos y avance automático sin saltos.
 - **Estado:** hallazgos confirmados; corrección posterior pendiente.
 
 ## P1 — MAN-UX-IMAGE-FIDELITY-001: dimensiones, recortes y composición
@@ -59,7 +59,7 @@
 - Confirmar GV50Lau/GV58LAU con fuente OEM.
 - Validar afirmación del LED interno del probador digital antes de publicarla.
 - Mantener pendientes medios no estándar y decisiones de privacidad/uso de micrófono hasta tener evidencia.
-- **Estado:** pendientes heredados; requieren reconciliación.
+- Actualizar `README.txt`: sus 18 secciones aparecen marcadas como completas y no reflejan las tareas abiertas actuales.\n- **Estado:** pendientes heredados; requieren reconciliación.
 
 ## Reglas de mantenimiento
 1. Incorporar nuevas tareas y cambios de estado solo en este registro maestro.
