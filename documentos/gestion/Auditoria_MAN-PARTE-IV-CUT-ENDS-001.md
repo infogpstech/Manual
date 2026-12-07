@@ -40,3 +40,11 @@ Auditoría inicial completada; inspección visual e integración pendientes.
 - No se considera que la fotografía determine por sí sola la función o el lado de cada extremo. Se excluye el mapeo genérico +12 V/terminales 30 y 87a del texto fuente; se mantiene la identificación condicionada al diagrama OEM y al instrumento/procedimiento autorizado.
 - No se detecta una equivalencia visual directa en el bloque de corte de ignición M7.
 - Backup exacto M7 antes de integrar: blob da8dc21d7e45ad5a91cf29ed6835beff04c04bb2.
+
+
+## Integración textual complementaria del paso de identificación — 2026-12-07
+- El párrafo fuente 263 indica identificar cada extremo con multímetro o probador de línea después de separarlos y aislarlos.
+- Se añade en M7 una instrucción contextual para identificar cada extremo con el diagrama OEM y un instrumento compatible, bajo el procedimiento aprobado.
+- Se excluye la asignación automática +12 V/terminales 30 y 87a de la fuente por carecer de contexto universal de vehículo/relé y por estar expresamente bloqueada en la auditoría.
+- No se añaden pruebas de corte con motor encendido ni identificación por color/posición.
+- Backup exacto de M7 antes de este complemento: blob `650757544b444bd251e5fb56d44bb36561694e66`.

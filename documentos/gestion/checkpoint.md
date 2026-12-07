@@ -2043,3 +2043,11 @@
 - Pages build del commit de integración: run `47826526938`, pendiente al registrar este checkpoint.
 - Beta visual móvil/escritorio sigue pendiente; no se declara verificada.
 - Siguiente tarea prioritaria: continuar triage de paridad textual Parte IV para candidatos `REVISAR_PARAFRASIS` y `PROBABLEMENTE_PRESENTE`.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — complemento textual (2026-12-07)
+- Backup M7 previo: blob `650757544b444bd251e5fb56d44bb36561694e66`.
+- Se añade después de la precaución de aislamiento la identificación de ambos extremos mediante diagrama OEM e instrumento compatible.
+- No se determina función por color/posición ni se publica mapeo universal +12 V/30/87a.
+- La figura image35 permanece inmediatamente después del texto, con CSS responsive existente.
+- Próximo: diff/Code Review focalizado y registro del commit.

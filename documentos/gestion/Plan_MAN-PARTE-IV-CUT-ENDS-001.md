@@ -21,3 +21,9 @@
 - El pie aclara que la imagen es ilustrativa y no determina por sí sola la función del conductor.
 - No se migra el mapeo universal de +12 V/terminales 30/87a ni se incorporan pruebas con motor encendido.
 - Revisión visual Beta en móvil/escritorio pendiente.
+
+
+## Complemento textual del paso de identificación — 2026-12-07
+- M7 incorpora la identificación de cada extremo después de la separación y aislamiento, condicionada al diagrama OEM y a un instrumento compatible.
+- Se conserva la figura original image35 junto al texto.
+- Se excluye la correspondencia genérica +12 V/30/87a; no se publican instrucciones de prueba de corte con motor encendido.

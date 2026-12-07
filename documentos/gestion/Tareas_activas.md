@@ -2164,4 +2164,5 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Añadir alt y pie que impiden interpretar la imagen como identificación universal del conductor.
 - [x] Excluir la asignación genérica +12 V/30/87a y pruebas con motor encendido.
 - [ ] Revisión visual Beta móvil/escritorio.
-- Estado: figura original integrada; Code Review focalizado PASS; Beta visual pendiente.
+- [x] Añadir la identificación textual de cada extremo con diagrama OEM e instrumento compatible, sin asignación universal de terminales.
+- Estado: texto y figura original integrados; Code Review focalizado PASS; Beta visual pendiente.

@@ -1812,3 +1812,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Commit de integración `5b92e5cd2633f968f70fc9daf2266583ef69dcb2`; workflow run `47826251466` SUCCESS.
 - Diff y referencia única de M7 revisados; CSS existente conserva proporción y adaptación responsive.
 - Code Review focalizado PASS; Beta visual móvil/escritorio pendiente.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (paso textual de identificación)
+- M7 añade la identificación de cada extremo con diagrama OEM e instrumento compatible después de la separación/aislamiento.
+- Se excluyen asignaciones genéricas de terminales y criterios por color/posición.
