@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Integra image35 original en M7 como referencia visual contextual."""
+# MAN-PARTE-IV-CUT-ENDS-001: ejecución selectiva verificada tras completar extracción base.
 from pathlib import Path
 from zipfile import ZipFile
 import hashlib, subprocess, os

@@ -2011,3 +2011,10 @@
 - Integrador `scripts/integrar_parte_iv_cut_ends_m7.py` y workflow preparados; la compilación sintáctica incluye el script.
 - Se dispara exclusivamente el paso `[part-iv-image35-only]`; el script valida el backup M7 y el DOCX antes de copiar la imagen.
 - Próximo: revisar run, commit generado, diff y resultados del Code Review.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — disparo del integrador (2026-12-07)
+- Commit de preparación `66395a2fdfe1753cdf6a08c3cf1ddfd33b233421` validado por workflow de extracción: SUCCESS; compilación sintáctica completada.
+- El commit de activación previo `9d0c203ef3645cef889dc676143496528f3f8cc0` ejecutó Pages correctamente, pero no disparó Extracción porque solo modificaba registros (filtro de rutas).
+- Se modifica únicamente un comentario de trazabilidad del script para incluir una ruta de código en el push y activar el workflow aislado.
+- El integrador sigue validando el blob original de M7 antes de escribir.

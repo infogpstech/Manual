@@ -2153,3 +2153,6 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 
 
 - **Ejecución selectiva preparada:** commit `66395a2fdfe1753cdf6a08c3cf1ddfd33b233421`; el siguiente commit activa solo la integración image35 en M7 mediante `[part-iv-image35-only]`.
+
+
+- Nota de ejecución: el push de activación anterior no disparó el workflow de extracción por el filtro de rutas; se prepara un push que incluye el script para ejecutar el paso selectivo.
