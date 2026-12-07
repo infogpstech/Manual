@@ -1250,3 +1250,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que las dos URLs de assets devuelven 404 tras publicación.
 - [ ] Verificar que image7 se mantiene con alt/pie de ejemplo Kia y advertencia de variante desconocida.
 - [ ] Revisar la sección de bomba en 360/390/768/1366 px para confirmar que no queda espacio vacío ni salto de composición.
+
+
+### MAN-M7-QR-VIDEO-EMBED-001 — reproductores en lugar de QR (2026-12-07)
+- [ ] Confirmar que M7 no referencia ni muestra imágenes `*_video_qr.png`.
+- [ ] Confirmar seis reproductores en las cinco posiciones fuente más el reproductor Sleep Mode existente, con cuatro IDs únicos.
+- [ ] Pulsar Play y verificar reproducción real de bomba tradicional, bomba tipo ignición, alimentación temporizada y métodos de apagado en motocicletas.
+- [ ] Confirmar los videos repetidos en ambos contextos (Sleep Mode/alimentación temporizada y Yamaha WR155/métodos de apagado) sin alterar sus destinos.
+- [ ] Verificar enlaces alternativos de YouTube cuando el reproductor no cargue.
+- [ ] Revisar proporción 16:9, orden, márgenes y ausencia de desbordamiento en 360/390/768/1366 px.
+- Nota: este requisito supersede el criterio anterior de conservar los QR como imágenes; los archivos originales permanecen en el repositorio, pero no se muestran en el manual.

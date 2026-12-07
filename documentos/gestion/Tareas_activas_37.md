@@ -362,3 +362,16 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Se integraron 11 imágenes originales con SHA-256 verificado: 5 en M3, 3 en M2 y 3 en M7.
 - [x] El workflow validó las referencias a imágenes del manual y publicó el artefacto de assets actuales.
 - [ ] QA visual/Beta móvil y escritorio.
+
+
+## MAN-M7-QR-VIDEO-EMBED-001 — reemplazo de QR por videos integrados
+- **Fase:** migración visual M7; prioridad alta solicitada el 2026-12-07.
+- **Requisito:** sustituir las cinco apariciones QR (bomba tradicional, bomba tipo ignición, alimentación temporizada, Yamaha WR155 y métodos de apagado en motocicletas) por reproductores en el mismo contexto. Mantener enlaces alternativos y orden original.
+- **Auditoría:** `Auditoria_MAN-M7-QR-VIDEO-EMBED-001.md`.
+- **Plan:** `Plan_MAN-M7-QR-VIDEO-EMBED-001.md`.
+- **Backup M7:** blob `f50a9e255459b886d662eed4ef3305057d512852`.
+- **Implementación:** seis reproductores en M7 (incluye Sleep Mode existente y dos contextos repetidos); cuatro IDs únicos; cero referencias HTML a QR. Los archivos QR originales permanecen en assets, sin uso en la página.
+- **CSS:** se reutiliza `.video-embed-block` responsive existente; sin cambios de estilos.
+- **Verificación estática:** PASS, 6 iframes, 4 IDs únicos, 6 bloques y 0 referencias `video_qr`.
+- **Pendiente Beta:** confirmar reproducción audiovisual real de los cuatro videos y revisar 360/390/768/1366 px. El QA anterior solo confirmó HTTP 200 y player ready, no playback.
+- **Estado:** implementación estática completada; aceptación de reproducción/Beta pendiente.

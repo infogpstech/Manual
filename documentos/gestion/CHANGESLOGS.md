@@ -1932,3 +1932,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Workflow 47840500125 SUCCESS: 25 medios únicos y 30 referencias contextuales en el artefacto 16068333613.
 - Triage visual preliminar: image2/image3/image9 coinciden por SHA-256 con assets M7; image24 es pixel-idéntica a un asset M1. Los otros 21 medios quedan pendientes de cotejo individual.
 - Sin cambios de HTML, CSS ni assets productivos.
+
+
+## 2026-12-07 — MAN-M7-QR-VIDEO-EMBED-001
+- `modulos/modulo7.html`: cinco apariciones QR sustituidas por reproductores en su contexto; los reproductores de bomba tradicional/ignición se reubicaron junto a sus explicaciones y se añadieron los contextos de alimentación temporizada y Yamaha WR155.
+- Se mantienen seis reproductores en M7 para cuatro IDs únicos, con enlaces alternativos de YouTube. Se eliminaron las referencias HTML a QR; los archivos fuente permanecen en assets.
+- Se reutiliza el CSS responsive existente; no se modifican estilos.
+- Verificación estática: seis iframes, cuatro IDs únicos, seis bloques y cero referencias QR. Reproducción manual y revisión Beta responsive pendientes.
