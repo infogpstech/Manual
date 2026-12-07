@@ -433,3 +433,11 @@
 - Se fijó la regla de no avanzar al módulo siguiente hasta clasificar todas las secciones y recursos del módulo actual. El trabajo se reanuda desde M1 para completar sus pendientes, conservando QA-VIS-002 a QA-VIS-004.
 - No se modificó HTML, CSS, JavaScript ni assets. Esta actualización documental no declara módulos cerrados ni pruebas visuales/Beta aprobadas.
 - Próximo paso: completar M1 de principio a fin en sus pendientes visuales/funcionales; después M2, M3 y sucesivos sin saltos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-COVERAGE-023 — M1 sección 1.2 (2026-12-07)
+- HEAD al inicio: 1d64c7339313d0771b0cc6f0586c2574dce973d2; rama de trabajo redesign/manual-ux-2026-11-30; main protegida y sin cambios.
+- Auditoría actualizada: commit e711926e6ba7f642f1bfef48dff12b5311f9e4e3. Plan actualizado: 19255d5f0a0682cc7fcdf6c0298d2bf243f11af8. Registro maestro actualizado: 6d45f167c64be6adfcd31277ef3c39526f0ba5ea. Changelog actualizado: f3c19b622dd183759b3bac9950d2e35873a39349.
+- M1: inspección estructural de cuatro acordeones, diez subsecciones en 1.2, dos tablas en 1.2, tabla de glosario y dos iconos de advertencia; sin formularios ni reproductores.
+- QA-VIS-023 registra una brecha de trazabilidad para 1.2.1–1.2.10: el cotejo M1 existente solo cita PDF pp.5–8 y DOCX Parte I párrs.109–182 y no mapea el bloque 1.2. Estado pendiente de evidencia, no omisión confirmada.
+- M1 sigue abierto; no se inicia M2 hasta localizar las fuentes exactas, completar cotejo y revisión visual/responsive de M1. No se modificó código, CSS, JavaScript ni assets.
