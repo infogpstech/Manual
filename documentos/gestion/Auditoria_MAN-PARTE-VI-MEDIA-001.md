@@ -61,3 +61,14 @@ El mapa `docx_image_context.tsv` contiene 30 referencias en Parte VI, con 25 med
 - Se añadió una comprobación de colisión de nombres base antes de escribir medios a la carpeta de salida. Evita que dos miembros OOXML distintos se sobrescriban aunque sus nombres de archivo coincidan.
 - La comprobación no modifica ni convierte los bytes fuente; el lote Parte VI debe seguir produciendo 25 medios únicos y 30 referencias.
 - Siguiente: ejecutar el workflow aislado con `[parity-only][part-vi-media-only]` y revisar el artefacto selectivo.
+
+
+## Ejecución de extracción selectiva — MAN-PARTE-VI-MEDIA-001 (2026-12-07)
+
+- Primer intento: run 47837380575 falló en image24.png por Bad CRC-32. Compilación, self-test, extracción de fuentes y mapa OOXML (296 referencias) finalizaron correctamente.
+- Diagnóstico: el extractor general aplica `zipfile.ZipExtFile._update_crc=lambda self,data:None`; el extractor selectivo no lo aplicaba. Se mantuvo la verificación independiente de longitud y SHA-256 contra el inventario.
+- Backup del script antes de corregir: blob 4adb63b0fd10d5ce3e89e654c1b39643ef52cc7c. Corrección aplicada: commit 5ee4cd3798578595f817b7964c7c5d7310122c64.
+- Segundo intento: run 47840500125 SUCCESS. Artefacto 16068333613 (`parte-vi-media-selective`), 25 medios únicos, 30 referencias contextuales, 22,154,141 bytes de medios; manifest/contexto publicados.
+- Inspección visual preliminar: hoja de contacto con los 25 medios revisada. Coincidencias confirmadas por SHA: image2.png → `m7_rele_ignicion_bobina_diagrama.png`; image3.png → `m7_advertencia_circuito.png`; image9.png → `m7_bloqueo_seguros_iconos.png`. image24.png es pixel-idéntica a `m1_modelos_de_gps_y_sus_funciones_5.png` (699×355), aunque difiere su hash de archivo.
+- Los otros 21 medios siguen pendientes de cotejo individual con los módulos y la ubicación exacta del párrafo/figura; no se autoriza su integración por similitud de tema o nombre. No se modificaron HTML/CSS/assets en esta actividad.
+- Estado: extracción e integridad PASS; cotejo visual preliminar parcial; migración gráfica Parte VI abierta.
