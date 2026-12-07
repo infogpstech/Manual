@@ -2070,3 +2070,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA-VIS-024 registra conceptos de M1 1.2.1–1.2.3 (Ley de Ohm, P=V×I, PWM, clasificación analógica/digital y sentido de electrones) sin correspondencia directa localizada en las siete fuentes principales/PDF; queda pendiente aprobación técnica.
 - QA-VIS-025 registra diferencia entre fuentes: DOCX Parte VII párrs.1266–1291 contiene diagnóstico del sistema de carga/alternador, mientras que el PDF consolidado no contiene ese bloque en su extracción textual.
 - M1 sigue abierto; no se modificó código ni recursos productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / inventario visual M1
+- DOCX Parte I párrs.109–182 y PDF pp.5–8 no contienen figuras didácticas en los bloques M1 cotejados.
+- Los dos usos web de warning_icon.png se inspeccionaron como iconos de advertencia (triángulo amarillo/exclamación), no como figuras; CSS 34×34 px.
+- Las tablas M1 están envueltas en .table-scroll; se mantiene pendiente prueba visual responsive y teclado. Sin cambios productivos.
