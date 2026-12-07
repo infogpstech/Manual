@@ -656,3 +656,12 @@
 - Resultado de las dos primeras actividades: limpieza lógica de auditorías y centralización de la auditoría vigente confirmadas; consolidación del registro de tareas confirmada. No se requiere repetir ni eliminar documentación histórica.
 - Sin cambios en HTML, CSS, JavaScript, assets ni fuentes. No se ejecutaron pruebas de código; se verificaron metadatos Git y contenido de gestión.
 - Próximo: continuar la auditoría visual/funcional MAN-QA-VISUAL-FUNCIONAL-001 desde los cotejos gráficos pendientes de las siete partes y los controles de navegación/funcionalidad.
+
+
+## MAN-CP-DOCS-AUDIT-RESET-002 — reinicio documental de auditorías (2026-12-07)
+- Orden expresa del responsable: eliminar todos los archivos de auditoría obsoletos del repositorio, incluidos respaldos/copias y mockups cuyo nombre identifica una auditoría.
+- Se eliminaron 175 archivos de auditoría identificados en todo el repositorio; se creó un único registro nuevo: `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`, sin reutilizar hallazgos anteriores.
+- La auditoría nueva inicia sin hallazgos ni estados heredados; todas las áreas de cobertura quedan pendientes de inspección directa contra el código y los documentos fuente actuales.
+- Se conservaron íntegros los registros de tareas, históricos de tareas, normas, changelog y checkpoints. Las menciones históricas a auditorías anteriores no constituyen evidencia técnica vigente.
+- La limpieza de auditorías y la unificación del registro de tareas quedan completadas. No se modificaron módulos, CSS, JavaScript ni assets productivos.
+- Próximo: ejecutar la auditoría visual/funcional nueva, documentando todos los hallazgos únicamente en el archivo recién creado.

@@ -5,15 +5,15 @@
 - **HEAD al consolidar:** `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`.
 - **Registro maestro vigente:** este archivo; `Tareas_activas.md` es el índice corto.
 - **Histórico:** `Tareas_activas_historico_2026-12-07.md` conserva íntegro el registro raíz anterior. `Tareas_activas_2.md` a `Tareas_activas_37.md` se conservan como registros históricos.
-- **Auditoría visual única:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Auditoría visual única:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - **Restricción:** la fase de auditoría no modifica código productivo.
 
-## P0 — MAN-QA-VISUAL-FUNCIONAL-001: auditoría integral PDF/DOCX vs web
-- **Estado:** ABIERTA; primera pasada parcial registrada.
+## P0 — MAN-QA-VISUAL-FUNCIONAL-002: auditoría visual y funcional desde cero
+- **Estado:** ABIERTA; auditoría nueva sin hallazgos evaluados.
 - Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
 - Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
 - **Registro único:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.\n- **Plan formal:** `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`.
-- **Dependencia:** completar cotejo de las siete partes y metadatos de recorte; no implementar correcciones durante la auditoría.
+- **Restricción:** no modificar código ni recursos productivos durante la auditoría.
 
 ## P1 — MAN-UX-NAV-STRUCTURE-001: jerarquía y lectura
 - Alinear los 12 subtemas del panel lateral de M3 con bloques reales del contenido.
@@ -50,7 +50,7 @@
 - Revisar la discrepancia de orden F29/RY02 Ford Territory: PDF presenta F29 antes de RY02; M7 presenta RY02 antes de F29. Confirmar directamente en el DOCX antes de decidir la secuencia.\n- Reconciliar estados antiguos antes de cerrar tareas.
 - **Estado:** ABIERTA; prioridad alta.
 
-## Estado consolidado de triage heredado\n- Parte I: triage textual completado; dos validaciones técnicas pendientes.\n- Parte II: ocho candidatos revisados; omisiones puntuales migradas; cotejo visual de formularios/órdenes pendiente.\n- Parte III: 91 candidatos revisados; 13 medios sin coincidencia perceptual cercana y Beta pendiente.\n- Parte IV: 20 candidatos de omisión y 62 adicionales revisados; algunos recursos bloqueados por falta de validación OEM.\n- Parte V: triage textual y 31 medios clasificados; playback y escala visual pendientes.\n- Parte VI: triage textual completado; 25 medios/30 referencias, 21 medios por cotejar y recortes Word pendientes.\n- Parte VII: 231 candidatos textuales triados; un bloque retenido por privacidad; cotejo gráfico pendiente.\n- Estos cierres textuales no cierran la paridad visual ni la migración integral.\n\n## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
+## Estado consolidado de triage heredado\n- Parte I: triage textual completado; dos validaciones técnicas pendientes.\n- Parte II: ocho candidatos revisados; omisiones puntuales migradas; cotejo visual de formularios/órdenes pendiente.\n- Parte III: 91 candidatos revisados; 13 medios sin coincidencia perceptual cercana y Beta pendiente.\n- Parte IV: 20 candidatos de omisión y 62 adicionales revisados; algunos recursos bloqueados por falta de validación OEM.\n- Parte V: triage textual y 31 medios clasificados; playback y escala visual pendientes.\n- Parte VI: triage textual completado; 25 medios/30 referencias, 21 medios por cotejar y recortes Word pendientes.\n- Parte VII: 231 candidatos textuales triados; un bloque retenido por privacidad; cotejo gráfico pendiente.\n- Estos registros históricos de tareas no se consideran evidencia de la auditoría nueva; todos los elementos deben verificarse de nuevo contra las fuentes y el código actuales.\n\n## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
 - Confirmar Play y salida real de video/audio de cuatro IDs únicos usados en seis reproductores M7.
 - Revisar enlaces alternativos y viewports 360/390/768/1024/1366 px.
 - **Estado:** integración estática completada; playback manual pendiente.
@@ -64,6 +64,6 @@
 ## Reglas de mantenimiento
 1. Incorporar nuevas tareas y cambios de estado solo en este registro maestro.
 2. No duplicar una tarea con otro ID; actualizar la existente y enlazar evidencia.
-3. Toda incidencia de esta auditoría se registra en un único archivo, no en auditorías por módulo.
-4. No borrar ni reescribir registros históricos.
+3. Toda incidencia de la auditoría vigente se registra exclusivamente en `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`; no crear auditorías paralelas por módulo.
+4. Conservar el historial de tareas; las auditorías obsoletas se eliminan por instrucción del responsable y no se recrean.
 5. Al cerrar una tarea, registrar commit, pruebas, resultado y siguiente dependencia.

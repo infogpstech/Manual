@@ -1969,3 +1969,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Auditorías: 174 archivos identificados en la raíz de gestión; la revisión visual/funcional actual usa un único informe activo. Los informes anteriores se mantienen como históricos para preservar trazabilidad y referencias.
 - Tareas: `Tareas_activas_38.md` ya centraliza las tareas vigentes; `Tareas_activas.md` es el índice y los registros previos se conservan como históricos. Se detectó que falta el archivo numerado `Tareas_activas_30.md` dentro de la secuencia descrita por el índice; queda pendiente verificar su destino histórico.
 - No se eliminó ningún archivo ni se modificó código productivo. Esta actividad confirma el trabajo de limpieza/consolidación que ya estaba aplicado en HEAD.
+
+
+## 2026-12-07 — MAN-CP-DOCS-AUDIT-RESET-002
+- Por orden directa del responsable se eliminaron 175 archivos de auditoría antiguos, incluidas copias en respaldos y el mockup de auditoría.
+- Se creó `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md` como único registro de la nueva auditoría visual/funcional. Comienza desde cero; no se copiaron hallazgos ni conclusiones previas.
+- Se actualizaron el registro maestro de tareas, su índice y checkpoint. Los registros históricos de tareas se conservaron.
+- No se modificó código productivo ni la rama protegida `main`.

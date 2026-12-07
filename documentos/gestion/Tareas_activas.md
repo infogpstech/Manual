@@ -9,7 +9,7 @@ El registro vigente de tareas es **[Tareas_activas_38.md](Tareas_activas_38.md)*
 - Las nuevas actividades se incorporan al registro maestro vigente; no crear listas paralelas para la misma tarea.
 
 ## Prioridad actual
-1. Completar `MAN-QA-VISUAL-FUNCIONAL-001` en `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`, sin modificar código.
+1. Completar `MAN-QA-VISUAL-FUNCIONAL-002` en `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`, sin modificar código.
 2. Cerrar paridad de contenido e imágenes de las siete partes Word frente al PDF.
 3. Clasificar las 34 incidencias del último QA responsive.
 4. Corregir posteriormente jerarquía de acordeones/panel lateral, escalas de iconos y discrepancias gráficas.
