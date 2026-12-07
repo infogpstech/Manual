@@ -123,3 +123,10 @@
 - QA-VIS-024: contenido de M1 1.2.1–1.2.3 (Ley de Ohm, P=V×I, PWM, analógico/digital y sentido de electrones) sin correspondencia directa localizada en las siete fuentes principales/PDF; aprobación técnica pendiente.
 - QA-VIS-025: DOCX Parte VII párrs.1266–1291 desarrolla alternador/sistema de carga, pero el PDF consolidado no contiene ese bloque en su extracción textual; prevalencia documental pendiente.
 - QA-VIS-023 sigue abierto para completar trazabilidad de 1.2. M1 continúa bloqueando M2. Sin cambios productivos.
+
+
+### Continuidad MAN-QA-VISUAL-FUNCIONAL-002 — inventario visual M1
+- Parte I DOCX párrs.109–182 y PDF pp.5–8 no contienen figuras didácticas para los bloques cotejados.
+- Se inspeccionaron los dos usos web de warning_icon.png: triángulo amarillo con exclamación, icono de advertencia, 34×34 px en CSS; no es figura editorial.
+- Las dos tablas web de M1 usan contenedor de scroll horizontal y ancho 100%; falta prueba en navegador para legibilidad, foco y scroll en 360/390/768/1366 px.
+- M1 sigue abierto; no avanzar a M2.
