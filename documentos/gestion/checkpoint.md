@@ -347,3 +347,11 @@
 - Solo comparar y registrar hallazgos en el archivo único de auditoría. No corregir, implementar ni modificar código, contenido web, estilos, imágenes, estructura o recursos.
 - La inspección de código/DOM no se considera evidencia de comparación visual. Los controles sin renderizado real permanecen pendientes.
 - Las correcciones pertenecen a una fase posterior, sujeta a autorización expresa. Continuar el cotejo fuente-web apartado por apartado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-VISUAL-030 — introducción M1 (2026-12-07)
+- Norma específica de auditoría visual comparativa incorporada a `Normas_repositorio.md` en commit `6d37202c0bfbb50b134b012da1926cb50bf31193`.
+- QA-VIS-030 registra el bloque M1: PDF pp.5–8, Word Parte I párrs.109–182 y `modulos/modulo1.html`.
+- Inventario Word Parte I: dos imágenes en párrafos preliminares 1 y 3; no se localizaron imágenes fuente en el cuerpo 109–182. Los dos warning del HTML son iconos.
+- No se pudo ejecutar comparación visual lado a lado: no hay render web ni render de páginas PDF/Word disponible en esta conexión. Pendiente evidencia visual real; sin PASS.
+- No se modificó código, estilos, contenido ni assets del manual. M1 abierto; M2 bloqueado.
