@@ -168,3 +168,11 @@
 - Inventario de Parte I: no se localizaron figuras didácticas en los párrafos de introducción/presaberes; los medios preliminares corresponden a portada.
 - Sin cambios productivos. La consulta externa técnica no está disponible; no se inventan fuentes.
 - Pendiente: cotejo final de tablas/avisos y comportamiento del contenido 1.1; revisar recursos globales y responsive de M1; obtener evidencia visual de navegador. M1 sigue abierto y M2 bloqueado.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-028, tablas/avisos y revisión estática M1 (2026-12-07)
+- Cotejadas tabla 1.2.10, tabla del glosario y dos iconos de advertencia. La tabla de ubicaciones es complementaria y orientativa; los triángulos son iconos, no figuras didácticas.
+- La regla universal «Use siempre Add-a-Fuse» permanece pendiente en QA-VIS-024; no se aprueba ni se convierte en instrucción general.
+- Revisión estática de acordeones, navegación, búsqueda, foco y CSS responsive completada; se identifican atributos ARIA, cierre Escape, ciclo Tab y scroll de tablas.
+- Chromium disponible, pero el sitio remoto no cargó en el tiempo de espera y no hay copia local. Sin capturas ni pruebas reales a 360/390/768/1366 px; no declarar PASS visual.
+- Sin cambios productivos. M1 sigue abierto por restituciones editoriales y validaciones técnicas/visuales pendientes; M2 continúa bloqueado.
