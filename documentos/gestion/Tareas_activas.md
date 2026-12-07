@@ -2179,3 +2179,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 
 
 - [x] Revisar image28.png (párrafo 246; 2,529,195 bytes; SHA-256 verificado): es visualmente equivalente a `m7_moto_kill_switch_arnes.png` en M7; no duplicar.
+
+
+### MAN-PARIDAD-PARTE-V-001 — revisión de cobertura y medios (2026-12-07)
+- [x] Inspeccionar image28.png y compararla con los assets actuales de M7.
+- [x] Confirmar equivalencia visual con `m7_moto_kill_switch_arnes.png`; no duplicar.
+- [x] Contrastar en HTML los bloques de pulso negativo, Push Start, bomba, fusilera, continuidad, estribo, Sleep Mode, nomenclatura y verificación final.
+- [ ] Cotejar el texto fuente exacto de los bloques 52–54, 81–82, 88, 97, 108 y 112.
+- **Estado:** revisión parcial; sin cambios de contenido por ausencia de omisiones confirmadas.

@@ -1220,3 +1220,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 - [ ] MAN-PARTE-IV-CUT-ENDS-001: confirmar en navegador real la carga de image35 en M7, proporción 1280:572, legibilidad del pie y adaptación en 360/390/768/1440 px.
+
+
+### MAN-PARIDAD-PARTE-V-001 — imagen image28
+- [x] Confirmar que image28 corresponde al arnés Yamaha WR155.
+- [x] Confirmar equivalencia visual con `m7_moto_kill_switch_arnes.png`; no duplicar.
+- [ ] Revisar en navegador móvil/escritorio el recurso existente y su pie contextual.

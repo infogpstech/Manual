@@ -19,3 +19,12 @@
 - [x] Extraer el PNG original y verificar tamaño/SHA-256.
 - [x] Inspeccionar la fotografía y comparar con los recursos de M7.
 - [x] Confirmar equivalencia visual con `m7_moto_kill_switch_arnes.png`; no duplicar.
+
+
+## Revisión del HTML y decisión sobre image28 — 2026-12-07
+
+- Se confirmó cobertura existente en M7 para el pulso negativo de motocicleta, con alcance limitado al esquema ilustrado.
+- Se contrastaron los apartados Push Start, bomba, fusilera, continuidad, recorrido por estribo, Sleep Mode, nomenclatura de ignición y verificación final.
+- image28 fue inspeccionada: coincide visualmente con la imagen Yamaha WR155 ya publicada en M7; se mantiene una sola copia.
+- No se confirmó una omisión textual nueva en esta pasada; no se modifica HTML ni assets.
+- Próximo: cotejar texto fuente exacto de los bloques abiertos y completar la clasificación de los 24 candidatos.

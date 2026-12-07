@@ -2098,3 +2098,10 @@
 - image28: 2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
 - Comparación visual: composición idéntica a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155. No se duplica.
 - Próximo: completar triage individual de los 24 POSIBLE_OMISION; prestar especial atención a bloques de continuidad, pruebas de señal, EPC/BCM y selección de circuitos.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — contraste HTML e image28 (2026-12-07)
+- La extracción selectiva `47829359578` confirmó image28 (2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`).
+- Comparación visual: equivalente a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155; no se duplica.
+- Contraste HTML: M7 ya cubre pulso negativo condicionado al esquema, restricciones de bomba, acceso posterior, continuidad con circuito desenergizado, recorrido por estribo y nomenclatura IG/IGN; M4 cubre límites Push Start y verificación final.
+- Pendiente cotejo exacto de bloques 52–54, 81–82, 88, 97, 108 y 112. Sin cambios en módulos en esta pasada.

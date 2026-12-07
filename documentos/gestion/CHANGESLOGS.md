@@ -1843,3 +1843,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (image28)
 - Se inspecciona image28 de Yamaha WR155 y se confirma equivalencia visual con `m7_moto_kill_switch_arnes.png` existente en M7.
 - Se evita duplicar el recurso; se mantiene la referencia contextual vigente.
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (contraste HTML/image28)
+- Se registró cobertura existente para varios candidatos POSIBLE_OMISION.
+- image28 se confirmó equivalente a la fotografía Yamaha WR155 ya publicada; no se añadió un duplicado.
+- No se modificó código, contenido de módulos ni assets.

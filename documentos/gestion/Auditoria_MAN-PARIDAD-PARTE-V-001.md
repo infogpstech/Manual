@@ -58,3 +58,18 @@ Revisar primero los 24 candidatos `POSIBLE_OMISION`, comparar con el HTML actual
 - Comparación visual con `assets/images/m7_moto_kill_switch_arnes.png`: coincide la misma composición, motocicleta, recuadro y ampliación del arnés. La imagen ya está integrada en M7 con alt y pie específico Yamaha WR155.
 - **Decisión:** equivalente visual existente; no duplicar ni insertar un segundo archivo.
 - El texto de M7 ya indica verificar el recorrido hacia CDI/ECU, calibre y función mediante diagrama, y no identificar por color.
+
+
+## Triage textual — contraste directo de HTML (2026-12-07)
+
+La inspección de los módulos actuales permite cerrar provisionalmente estos puntos de la lista POSIBLE_OMISION, sin alterar el contenido publicado:
+
+- **Bloque 6 (M7):** el bloque de relé para motocicleta ya describe el pulso negativo constante, la no utilización de 87a y que esa configuración no requiere cortar los cables originales. El alcance se limita al diagrama ilustrado; no debe extenderse a otros modelos.
+- **Bloques 16 y 18 (M4/M7):** M4 reconoce que Push Start depende de la arquitectura; M7 advierte que una señal directa no funciona en todos los vehículos. La bomba queda limitada por compatibilidad OEM y por las restricciones turbodiésel/LPG.
+- **Bloques 24, 26–30 (M3/M4/M7):** M7 conserva tiempo orientativo de apagado, localización por documentación, acceso posterior a fusilera, continuidad solo con circuito desenergizado y seguimiento variable por estribo. No se encontró motivo para duplicar esas instrucciones.
+- **Bloques 52–53:** M2/M7 contienen procedimiento de identificación de señales de cierre/apertura y Sleep Mode, con verificación por estado. El detalle de la fuente todavía debe cotejarse antes de cerrar equivalencia exacta.
+- **Bloques 54, 58, 62 y 68–69:** M7 ya contiene advertencias sobre testigos, restricciones de bomba, nomenclatura IG/IGN y criterios para diferenciar fusible/relé. Mantener pendiente la comprobación de la mención específica EPC y el alcance de cada frase de origen.
+- **Bloques 77 y 104:** M7 describe acceso posterior de fusilera y M4 incluye verificación final por funciones instaladas.
+- **Bloque 105:** image28 se inspeccionó y se determinó equivalente a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155; no duplicar.
+
+**Pendientes de cotejo exacto:** bloques 52–54, 81–82, 88, 97, 108 y 112. El bloque 105 queda resuelto por equivalencia visual. No se migran pruebas de corte con motor en marcha ni asignaciones genéricas sin diagrama OEM.
