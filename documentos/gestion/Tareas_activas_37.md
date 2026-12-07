@@ -343,3 +343,14 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 - **Corrección de YAML:** se detectó que el nombre del nuevo script quedó concatenado dentro de la ruta del integrador M4 y faltaba en py_compile. Se separan las dos rutas y se agrega el script a la compilación sintáctica antes de ejecutar el workflow.
+
+
+### Cierre MAN-PARTE-III-MEDIA-001
+- [x] Verificar integridad de los 11 medios originales seleccionados.
+- [x] Integrar batería serie/paralelo, indicador de voltaje y toma 12/24 V en M3.
+- [x] Integrar arnés GV300/GV58LAU en M2.
+- [x] Integrar vistas del relé/arnés GV58LAU en M7 con advertencia de especificidad.
+- [x] Clasificar imagen 22 (coaxial/fibra) e imagen 26 (guantes) como equivalentes visuales ya representados; no duplicar.
+- [ ] Validar visualmente orden, proporción y legibilidad en móvil/escritorio.
+- Workflow run: 47740334163.
+- **Estado:** integración visual realizada; Beta pendiente.

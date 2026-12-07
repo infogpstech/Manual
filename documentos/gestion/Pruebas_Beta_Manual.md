@@ -1164,3 +1164,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar las 3 fotografías de relé/arnés GV58LAU en M7.
 - [ ] Confirmar que imagen 22 e imagen 26 no se dupliquen porque ya existe cobertura visual equivalente.
 - [ ] Revisar en móvil y escritorio proporciones, orden, pies y legibilidad.
+
+
+### MAN-PARTE-III-MEDIA-001 — figuras integradas
+- [ ] Confirmar las dos figuras de baterías serie/paralelo en M3 y sus pies.
+- [ ] Confirmar indicador de voltaje y toma de corriente 12/24 V en M3.
+- [ ] Confirmar arnés GV300 y vistas de arnés GV58LAU en M2.
+- [ ] Confirmar las tres vistas de relé/arnés GV58LAU en M7 y su advertencia de especificidad.
+- [ ] Revisar que las figuras equivalentes de coaxial/fibra y guantes no se dupliquen.
+- [ ] Revisar proporción, orden, carga y legibilidad en móvil y escritorio.

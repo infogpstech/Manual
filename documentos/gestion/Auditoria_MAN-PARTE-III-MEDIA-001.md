@@ -60,3 +60,14 @@ Backup del workflow antes de esta integración: blob `27dbe1ce1ca755ee37a7ee3023
 El script tiene modo `--dry-run` para verificar DOCX, medios, hashes y cinco puntos de inserción antes de copiar. El modo `--apply` conserva los bytes originales y actualiza M2, M3, M7 y registros.
 
 **Estado:** clasificación visual terminada; integración automatizada pendiente.
+
+
+### Integración visual ejecutada por workflow
+- Se integraron 11 medios originales con bytes y SHA-256 verificados: 5 en M3, 3 en M2 y 3 en M7.
+- Dos candidatos adicionales se clasificaron como equivalentes visuales ya representados: imagen 22 (diagrama coaxial/fibra óptica en M5) e imagen 26 (guantes de trabajo en M5/M6). No se duplican.
+- Se conservaron las 11 imágenes como archivos originales en assets/images; no se recortaron, redibujaron ni recomprimieron.
+- Artefacto selectivo y contexto: workflow run 47740334163.
+- M2/M3/M7 incorporan figuras con alt y pies contextualizados; los diagramas GV300/GV58LAU quedan condicionados a variante y ficha OEM.
+- QA visual/Beta móvil y escritorio sigue pendiente.
+
+**Estado:** 11 imágenes integradas; 2 equivalencias confirmadas; paridad visual de Parte III pendiente de Beta.

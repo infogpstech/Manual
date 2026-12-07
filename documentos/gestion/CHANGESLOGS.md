@@ -1720,3 +1720,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — corrección de sintaxis del workflow de medios Parte III
 - Se corrige la ruta de script concatenada y se incluye el integrador visual en py_compile.
+
+
+## 2026-12-06 — integración visual Parte III
+- Se integraron 11 imágenes originales en M2, M3 y M7 con SHA-256 verificado.
+- Dos figuras se clasificaron como equivalentes visuales existentes y no se duplicaron.
+- Se mantiene pendiente la validación Beta visual.

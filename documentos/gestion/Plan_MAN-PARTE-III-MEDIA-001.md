@@ -32,3 +32,13 @@ La primera ejecución (`47738899788`) detectó que el paso selectivo estaba ante
 - Backup del workflow: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
 
 **Siguiente:** commit del script/workflow y ejecución del dry-run; luego integración y Code Review.
+
+
+### Ejecución de integración visual
+- [x] Verificar SHA-256 y tamaño de 11 imágenes fuente.
+- [x] Integrar 5 figuras en M3, 3 en M2 y 3 en M7.
+- [x] Clasificar imágenes 22 y 26 como equivalentes visuales ya representados.
+- [x] Mantener bytes originales, proporciones y contexto; no recrear ni recortar.
+- [ ] Ejecutar Beta visual móvil/escritorio.
+
+**Estado:** integración implementada; Beta pendiente.

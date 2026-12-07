@@ -1878,3 +1878,11 @@
 - Se detectó un error de edición en el filtro de rutas: el script visual quedó concatenado en la ruta del integrador M4 y faltaba en py_compile.
 - Corrección: rutas separadas y script añadido a py_compile; no se modifican las funciones del integrador.
 - Run disparado con commit `ee22859be8b2f14c4164302bc4128fc611fa3440` queda como intento previo; el siguiente commit vuelve a disparar la ejecución aislada.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — integración ejecutada
+- Workflow run: 47740334163; fuente DOCX verificada por SHA Git 3d1e74284d2afffedefe45fd91a540a8b7f69047.
+- Se copiaron 11 imágenes originales con SHA-256 verificado: 5 a M3, 3 a M2 y 3 a M7.
+- Imagen 22 (coaxial/fibra) e imagen 26 (guantes) se reconocieron como equivalentes visuales existentes; no se duplican.
+- Las figuras nuevas mantienen el archivo original y reciben alt/pie contextual; no se alteraron los binarios.
+- QA visual móvil/escritorio pendiente. El hash del commit de integración se añadirá en el checkpoint de seguimiento.
