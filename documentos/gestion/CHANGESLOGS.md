@@ -2108,3 +2108,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Inspeccionados modulos/modulo1.html, assets/css/style.css, assets/js/main.js, assets/js/navigation.js y referencias locales.
 - Sin IDs duplicados ni enlaces internos rotos en M1; dos tablas están contenidas en wrappers de scroll horizontal; dos iconos de advertencia usan escala CSS 34×34 px.
 - Los breakpoints y reglas focus-visible existen, pero no prueban el renderizado real. No se ejecutó navegador; QA visual móvil/escritorio permanece pendiente.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-027
+- **Archivos:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`, `Tareas_activas_38.md`, `Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`, `checkpoint.md`.
+- **Cambios:** registro de cotejo de introducción y presaberes M1 (PDF pp.5–6; DOCX Parte I párrs.109–138), correspondencias y ampliaciones que requieren validación de alcance.
+- **Resultado:** sin cambios en HTML, CSS, JavaScript ni recursos. M1 permanece abierto; QA visual y consulta técnica externa no ejecutados por falta de herramientas disponibles.
