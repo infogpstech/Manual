@@ -70,3 +70,11 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - QA-VIS-008: pin 6 de tierra pierde puntos de conexión fuente.
 - QA-VIS-009: se omite diferencia física entre versiones GV58LAU.
 - Figuras, recortes, escala y fuentes de periféricos/CAN-LIN pendientes.
+
+
+## Avance de M3 (2026-12-07)
+- Texto de preparación, formulario, recepción, inspección y comienzo de preinstalación cotejado con PDF pp. 20–35 y DOCX Parte II.
+- QA-VIS-010: secuencia de recepción reordenada y saludo duplicado.
+- QA-VIS-011: discrepancia interna de la fuente en secuencia Smart Key; la web remite al procedimiento OEM y queda pendiente validación técnica.
+- QA-VIS-012: la fuente propone estimar voltaje por brillo del probador de línea; la web lo prohíbe y prioriza multímetro; validar criterio técnico.
+- Figuras fuente image15/image16/image17 coinciden visualmente con los recursos web; las demás figuras y el formulario siguen pendientes.

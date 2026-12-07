@@ -2003,3 +2003,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registran QA-VIS-005 a QA-VIS-009: precauciones GV58LAU incompletas; contradicción fuente/web en conexión GV75W; afirmaciones IP67/maquinaria pesada sin respaldo en el pasaje; punto de tierra pin 6 incompleto; diferencia de versiones GV58LAU omitida.
 - Se mantiene como conforme la advertencia que distingue 8–36 V en texto fuente de 8–32 V en etiquetas GV300, condicionada a la revisión exacta.
 - Figuras y etiquetas requieren cotejo visual individual; periféricos y CAN/LIN deben cotejarse con sus fuentes respectivas. No se modificó código ni recursos productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo M3
+- Cotejados PDF pp. 20–35 y DOCX Parte II, párrafos 154–245: preparación, OT, recepción, inspección y comienzo de preinstalación.
+- Se registran QA-VIS-010 (orden de recepción reordenado y saludo duplicado), QA-VIS-011 (fuente inconsistente en secuencia Smart Key; web remite al OEM) y QA-VIS-012 (diferencia sobre usar brillo del probador de línea para estimar voltaje).
+- Verificación visual de tres figuras fuente: image15, image16 e image17 coinciden con las imágenes web de identificación del vehículo, aseguramiento del área e inspección visual interior.
+- Resto de imágenes, formulario OT, responsive y navegación quedan pendientes. Sin cambios de código ni assets productivos.

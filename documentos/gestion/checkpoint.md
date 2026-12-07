@@ -1,31 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — decisión de derechos (2026-12-07)
-- HEAD de inicio: `c5e957a64e2f3fe3e72d1ce5b37e7ad3ad2739f0`.
-- Inspección visual directa: image5 contiene marca de agua ManualsLib; image6 contiene marca de agua RustyAutos.
-- Ambas figuras estaban referenciadas en M7; no se encontraron referencias en M1–M12 fuera de M7.
-- Se decide retirarlas del HTML y borrar los assets de `assets/images/` para impedir publicación directa.
-- image7 (leyenda Kia) se conserva solo para reconocer «FUEL PUMP» con advertencia explícita de año/versión no identificados.
-- Backup M7: blob `59eefb9a024e21ba8092c8e12cc2d1bfc503caed`; blobs de assets previos registrados en la auditoría.
-- Próximo: aplicar cambio y ejecutar HTML5/QA responsive; después retomar MAN-PARTE-VI-MEDIA-001.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — cierre de reconciliación visual (2026-12-07)
 - HEAD de inicio: `b04eeea3fbfcaf8805e63d18afc46f1fd6adb36a`; rama de trabajo confirmada; `main` protegida.
 - 31/31 medios Parte V reconciliados contra contexto OOXML, inventario y M7.
@@ -504,3 +478,12 @@
 - Se conserva como conforme la advertencia sobre discrepancia de tensión 8–36 V en texto y 8–32 V en etiquetas, condicionada a la revisión exacta.
 - Figuras, etiquetas, periféricos y CAN/LIN quedan pendientes de cotejo visual/fuente. No se modificó código ni assets.
 - Próximo: continuar M3 y sus fuentes de recepción/identificación de vehículo.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3 — cotejo recepción y preinstalación (2026-12-07)
+- HEAD de inicio: `32058e865232503c9e93b1355ad2735e5d0f947c`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo textual M3 con PDF pp. 20–35 y DOCX Parte II, párrafos 154–245. Preparación, OT, recepción, inspección y comienzo de preinstalación revisados.
+- QA-VIS-010: orden de recepción reordenado y saludo duplicado; QA-VIS-011: fuente Smart Key internamente inconsistente, web remite a OEM; QA-VIS-012: diferencia técnica sobre estimar voltaje por brillo de probador de línea.
+- Tres imágenes fuente seleccionadas (image15–17) coinciden visualmente con recursos web de identificación, área de trabajo e inspección visual interior.
+- Resto de figuras, formulario OT, responsive y navegación pendientes. No se modificó HTML/CSS/JS/assets.
+- Próximo: continuar con M4 y sus fuentes correspondientes.

@@ -282,3 +282,66 @@ Continuar con el cotejo de M2 contra las secciones correspondientes de Parte I y
 
 ## 14. Próximo paso de auditoría
 Continuar con el cotejo de M3 y las fuentes de recepción/identificación del vehículo, manteniendo abiertos los hallazgos de M2 que requieren validación OEM.
+
+## 14. Cotejo de contenido y medios — Módulo 3 / Parte II (2026-12-07)
+
+**Fuentes cotejadas:** PDF consolidado, páginas 20–35; DOCX Parte II, párrafos 154–245 y contexto de imágenes asociado a recepción/inspección. La comparación textual cubre preparación, formulario, recepción, identificación, área de trabajo, inspección visual, encendido, comunicación con el cliente y la sección inicial de consideraciones preinstalación.
+
+### Resultados conformes
+- **Preparación logística:** la lista web incluye el dispositivo GPS, arnés, OT, herramientas, consumibles, terminales de tierra, relé de cinco pines y pulsador SOS, en correspondencia con DOCX Parte II, párrafos 154–165. La web desglosa algunos consumibles adicionales.
+- **Formulario y registro:** la web conserva el propósito de la orden, los datos del cliente/vehículo/equipo y la importancia de documentar el servicio (DOCX párrafos 170–179; PDF pp. 21–22). La comparación visual de todos los campos del formulario y de sus imágenes fuente queda pendiente.
+- **Inspección visual interior/exterior:** se conservan las verificaciones principales de paneles, parabrisas, asientos, alfombras, herramientas, llanta de repuesto, carrocería, luces, retrovisores, insignias y neumáticos (PDF pp. 30–31).
+- **Comunicación de resultados:** se conservan el informe de observaciones, la solicitud de contacto y la firma de conformidad del cliente (PDF p. 32).
+- **Imágenes verificadas visualmente:** las fuentes DOCX Parte II image15, image16 e image17 coinciden visualmente con `m3_identificacion_vehiculo.webp`, `m3_aseguramiento_area_trabajo.webp` y `m3_protocolo_inspeccion_visual_interior.webp`, respectivamente. Se conserva el contenido integrado, orden de pasos y rótulos principales de estas tres figuras.
+- **No desconectar la batería:** la advertencia general del PDF p. 32 se conserva en M3 y se amplía con condiciones de seguridad. No se registra como discrepancia.
+
+### QA-VIS-010 — La secuencia de recepción cambia y duplica el acercamiento al cliente
+- **Módulo/sección:** M3, recepción, aproximación inicial, identificación del vehículo y aseguramiento del área.
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** DOCX Parte II, párrafos 182–245; PDF pp. 23–27. La secuencia fuente inicia con aproximación al cliente (p. 23), continúa con identidad del vehículo (p. 24), área de trabajo (p. 25), inspección visual (p. 26) y encendido (p. 27).
+- **Web:** `modulos/modulo3.html`, líneas 155–229.
+- **Viewport/navegador:** cotejo textual/estructural estático.
+- **Evidencia observada:** la web presenta «Recepción del vehículo» con saludo inicial y disponibilidad/aseguramiento del área; después vuelve a presentar «Aproximación Inicial con el Cliente» y repite el saludo/presentación. Además, la confirmación de identidad aparece en 3.1.6.1, después de la inspección visual interior, mientras que en la fuente la identidad se confirma antes del aseguramiento del área y de la inspección.
+- **Impacto:** el flujo web puede hacer que se repita la interacción con el cliente y que la inspección visual preceda a la verificación formal de identidad del vehículo.
+- **Corrección requerida:** revisar el orden y eliminar la duplicación de saludo si no responde a una decisión editorial aprobada. Mantener el flujo operativo de identificación antes de la inspección, salvo validación expresa de un orden alternativo.
+- **Dependencias o dudas:** confirmar con el responsable si la nueva secuencia fue una adaptación intencional o una desviación accidental.
+
+### QA-VIS-011 — La fuente presenta dos secuencias distintas para el modo de ignición Smart Key
+- **Módulo/sección:** M3, procedimiento de encendido.
+- **Prioridad:** baja.
+- **Estado:** diferencia confirmada; decisión técnica pendiente.
+- **Fuente:** PDF p. 27. El texto indica una pulsación para el arranque Smart Key, mientras que el esquema de pasos describe dos pulsaciones para activar la ignición y comprobar los testigos.
+- **Web:** `modulos/modulo3.html`, líneas 249–270.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la web evita fijar un número universal de pulsaciones y remite a la secuencia del fabricante, separando el modo de ignición del arranque. Esto difiere de las dos indicaciones no coincidentes que aparecen en la fuente.
+- **Impacto:** la discrepancia original puede generar confusión; imponer un número fijo también puede resultar incorrecto para modelos distintos.
+- **Corrección requerida:** mantener la instrucción específica del fabricante y solicitar validación técnica para cerrar la discrepancia documental. No sustituirla por un número universal sin confirmar los modelos.
+- **Dependencias o dudas:** validar la secuencia por tipo de sistema Smart Key y fabricante.
+
+### QA-VIS-012 — Diferencia técnica sobre el uso del probador de línea para estimar voltaje
+- **Módulo/sección:** M3, verificación del voltaje en cabina.
+- **Prioridad:** alta.
+- **Estado:** confirmado; validación técnica pendiente.
+- **Fuente:** PDF p. 34, que propone observar el brillo/intensidad del probador de línea como referencia aproximada del voltaje.
+- **Web:** `modulos/modulo3.html`, líneas 297–300.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la web indica expresamente que no se determine el voltaje por el brillo del probador y prioriza la medición con multímetro configurado correctamente. Es una diferencia directa respecto del procedimiento fuente.
+- **Impacto:** cambia el método de identificación del voltaje y puede afectar decisiones posteriores sobre selección de componentes.
+- **Corrección requerida:** conservar el criterio web más restrictivo durante la auditoría y someter la diferencia a validación técnica documentada. No restituir el método basado en brillo sin aprobación y análisis de seguridad.
+- **Dependencias o dudas:** confirmar el método de medición autorizado por las normas técnicas vigentes y la documentación del fabricante del vehículo.
+
+### Cobertura visual pendiente de M3
+- Se verificaron visualmente tres figuras fuente seleccionadas: identificación del vehículo (image15), aseguramiento del área (image16) e inspección visual interior (image17). Las tres coinciden con los recursos web indicados arriba.
+- Pendiente cotejar las figuras fuente de aproximación al cliente, formulario/orden de trabajo, testigos del tablero, controles interiores/exteriores, baterías, voltaje y relé, incluyendo sus recortes, dimensiones relativas, rótulos, orden y contexto.
+- El inventario de imágenes fuente contiene formatos no estándar (WMF/EMF/WDP) en otras secciones; no se aprueba su omisión ni sustitución sin inspección individual.
+
+## 15. Estado de cobertura de M3
+- **Texto de recepción/inspección:** cotejado; QA-VIS-010 a QA-VIS-012 registrados.
+- **Imágenes fuente:** 3 coincidencias visuales confirmadas; el resto pendiente.
+- **Formulario de OT y campos:** cotejo visual pendiente.
+- **Consideraciones preinstalación:** cotejo textual parcial; páginas 32–35 incluidas en la revisión.
+- **Responsive y navegación en navegador:** pendiente.
+
+## 16. Próximo paso de auditoría
+Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 que requieren validación técnica ni dar por completada la comparación visual de todos sus recursos.

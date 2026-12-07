@@ -1312,3 +1312,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] M1: verificar que los apartados de conocimientos y glosario mantienen su orden y contenido íntegro al abrir/cerrar los acordeones.
 - [ ] M2: comparar visualmente las figuras de modelos, etiquetas GV300, arneses GV58LAU/GV75W y tablas de pines con las fuentes; revisar orden, recorte, proporción y legibilidad en 360/390/768/1440 px.
 - [ ] M2: comprobar que las advertencias específicas de GV58LAU y GV75W sean visibles, legibles y estén junto al modelo correspondiente; no ejecutar conexiones eléctricas como parte de la prueba visual.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — Módulo 3: recepción y preparación
+- [ ] Comparar en navegador las figuras fuente de aproximación al cliente, formulario de OT, testigos, inspección interior/exterior, baterías, voltaje y relé; registrar recortes, proporción, orden y legibilidad.
+- [ ] Confirmar que las figuras de identificación del vehículo, aseguramiento del área e inspección visual interior se muestran completas y legibles en 360/390/768/1440 px.
+- [ ] Comprobar el orden de los apartados de recepción: aproximación, identidad, aseguramiento del área, inspección y encendido; registrar si existe repetición de saludo.
+- [ ] Verificar que las advertencias sobre no desconectar la batería y el procedimiento Smart Key se lean correctamente; no ejecutar pruebas eléctricas como parte de la revisión visual.

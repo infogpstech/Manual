@@ -10850,3 +10850,31 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 
 
 
+
+
+## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — decisión de derechos (2026-12-07)
+- HEAD de inicio: `c5e957a64e2f3fe3e72d1ce5b37e7ad3ad2739f0`.
+- Inspección visual directa: image5 contiene marca de agua ManualsLib; image6 contiene marca de agua RustyAutos.
+- Ambas figuras estaban referenciadas en M7; no se encontraron referencias en M1–M12 fuera de M7.
+- Se decide retirarlas del HTML y borrar los assets de `assets/images/` para impedir publicación directa.
+- image7 (leyenda Kia) se conserva solo para reconocer «FUEL PUMP» con advertencia explícita de año/versión no identificados.
+- Backup M7: blob `59eefb9a024e21ba8092c8e12cc2d1bfc503caed`; blobs de assets previos registrados en la auditoría.
+- Próximo: aplicar cambio y ejecutar HTML5/QA responsive; después retomar MAN-PARTE-VI-MEDIA-001.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
