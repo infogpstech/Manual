@@ -1,7 +1,7 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — auditoría en curso; hallazgos QA-VIS-001 a QA-VIS-004 registrados.
+- **Estado:** ABIERTA — M1 en curso; hallazgos QA-VIS-001 a QA-VIS-033 registrados, con evidencia web M1 recuperada y comparación visual fuente-web aún pendiente.
 - **Inicio:** 2026-12-07.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
