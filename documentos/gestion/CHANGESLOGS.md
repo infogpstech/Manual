@@ -2081,3 +2081,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — mantenimiento del checkpoint
 - Se trasladaron los siete registros más antiguos de checkpoint.md a checkpoint_historico.md, conservando el contenido íntegro y manteniendo exactamente 30 registros recientes en checkpoint.md.
 - Histórico commit b066d343d3698c54d03ff16be8204652d649347a; checkpoint actualizado commit bc895f66d5ff490d587a1f0c607479ff3e2ed7fb.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-026
+- Se registró el requisito de evaluar la cobertura introductoria de electrónica vehicular y sistemas modernos de encendido en M1 1.2. La diferencia respecto del PDF/DOCX no se considera defecto por sí sola cuando se trata de ampliaciones didácticas correctas incorporadas después de la migración.
+- Se incluyeron como criterios DC/AC, magnitudes eléctricas, polaridad, sistemas nominales de 12/24 V, batería, alternador, regulación, distribución/protección y una explicación breve de encendido por llave, botón/Smart Key, tarjeta y arranque sin botón mediante autorización electrónica y pedal de freno.
+- La solicitud queda registrada para evaluación; no se modificó contenido productivo ni se implementaron todavía estas ampliaciones.

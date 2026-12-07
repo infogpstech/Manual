@@ -1,31 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-M7-QR-VIDEO-EMBED-001 — implementación de reproductores (2026-12-07)
-- HEAD de inicio: `391d2cc8a37f5d77d22dd50dd4f391ad96c6aa45`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
-- M7 respaldado antes de editar: blob `f50a9e255459b886d662eed4ef3305057d512852`.
-- Cinco QR sustituidos por reproductores en su contexto. Se conservan Sleep Mode y los videos repetidos en sus dos ubicaciones; seis iframes y cuatro IDs únicos.
-- CSS responsive existente reutilizado; sin cambios CSS. Archivos QR originales conservados en assets, sin referencias HTML.
-- Revisión estática: PASS (seis iframes, cuatro IDs únicos, seis bloques, cero referencias `video_qr`).
-- Beta pendiente: pulsar Play en cuatro videos únicos y revisar móvil/escritorio. El QA anterior no verificó reproducción audiovisual real.
-- Auditoría y plan creados; tarea y pruebas Beta actualizadas.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001 — auditoría integral y consolidación de gestión (2026-12-07)
 - HEAD de inicio: `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
 - No se modificó HTML, CSS, JavaScript ni assets. Esta etapa es de auditoría sin código.
@@ -369,3 +343,14 @@
 - Mantenimiento del checkpoint: se trasladaron los 7 registros más antiguos al histórico para cumplir el máximo de 30; archivo commit b066d343d3698c54d03ff16be8204652d649347a.
 
 - Changelog de mantenimiento del histórico actualizado en commit 53530c66c9704e4a82c09c39a5221dfb716691a3.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-QA-026 — requisito complementario de electrónica vehicular (2026-12-07)
+- HEAD verificado al inicio: `cf2905f9631be4359b4378c095e2f7739af33a07`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y no modificada.
+- Se amplió la auditoría única con QA-VIS-026 para evaluar la cobertura introductoria de electrónica vehicular y sistemas modernos de encendido.
+- Se aclaró el criterio editorial: las ampliaciones técnicas correctas incorporadas después de la migración se conservan aunque no aparezcan en el PDF/DOCX; la ausencia en la fuente no constituye por sí sola una omisión.
+- Se añadieron como requisitos de evaluación DC/AC, magnitudes eléctricas, polaridad, sistemas nominales 12/24 V, batería, alternador, regulación, distribución/protección y sistemas de encendido por llave, botón/Smart Key, tarjeta y activación sin botón mediante autorización electrónica/pedal de freno.
+- Restricción: requisito documentado únicamente; no se modificó HTML, CSS, JavaScript ni assets ni se implementaron aún los nuevos temas.
+- Pruebas: lectura de normas y registros; inspección estática del panel 1.2 en `modulos/modulo1.html`. Sin navegador ni prueba visual ejecutada.
+- Pendientes: cotejo detallado de 1.2.1–1.2.10; investigación técnica con fuentes fechadas; revisión del glosario y otros bloques M1; QA visual móvil/escritorio y evidencia de cierre.
+- Siguiente: continuar auditoría M1 sin avanzar a M2 hasta cerrar todas las verificaciones.

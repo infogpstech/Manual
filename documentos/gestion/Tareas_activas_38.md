@@ -130,3 +130,11 @@
 - Se inspeccionaron los dos usos web de warning_icon.png: triángulo amarillo con exclamación, icono de advertencia, 34×34 px en CSS; no es figura editorial.
 - Las dos tablas web de M1 usan contenedor de scroll horizontal y ancho 100%; falta prueba en navegador para legibilidad, foco y scroll en 360/390/768/1366 px.
 - M1 sigue abierto; no avanzar a M2.
+
+
+### Requisito derivado de auditoría — QA-VIS-026 / M1 1.2 (2026-12-07)
+- Registrar como criterio de evaluación y conservación las ampliaciones didácticas correctas de electrónica vehicular incorporadas después de la migración; la ausencia en el PDF/DOCX no basta para considerarlas defectos ni para retirarlas.
+- Evaluar cobertura breve de corriente DC/AC, magnitudes eléctricas, polaridad, sistemas nominales 12/24 V, batería, alternador, regulación y distribución/protección eléctrica.
+- Investigar y documentar de forma concisa el funcionamiento de encendido por llave, botón con Smart Key, tarjeta electrónica y arquitecturas modernas que autorizan/activan el arranque sin pulsar botón, incluyendo las que requieren pisar el freno.
+- No ejecutar todavía cambios de contenido derivados de este requisito. Primero registrar evidencia y fuentes técnicas en la auditoría única; conservar el contenido complementario correcto y señalar cualquier inexactitud por separado.
+- **Estado:** requisito registrado; pendiente de evaluación dentro del cierre de M1. M2 continúa bloqueado hasta completar M1.
