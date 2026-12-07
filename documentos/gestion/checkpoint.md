@@ -449,3 +449,10 @@
 - Auditoría QA-VIS-023 ampliada: M1 1.2 agrupa temas de varias partes; se documentan correspondencias para voltaje/baterías, fusibles/relés, alimentación/ignición, masa y alternador. Ley de Ohm, P=V×I, PWM y clasificación analógica/digital no se localizaron en las siete fuentes principales. Se registró diferencia PDF/DOCX sobre alternador.
 - Auditoría commit 11a8f282d442f21fa5010a3c3fa3064229a3d08f; plan commit d4cb6eb63b98aab4c277a3a6004b9af7ee0c045a; tareas commit a6638679b0730e6eb02bb7055fce97a6cf87ffd1; changelog commit 40bed2203561de505311aa8e0cab96a6da2f7ea6.
 - M1 sigue abierto; falta cotejo frase por frase, tablas/iconos y pruebas responsive. M2 no se inicia hasta cerrar M1. Sin cambios de código ni assets.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-QA-024-025 — hallazgos de M1 1.2 (2026-12-07)
+- HEAD al inicio: 10b65516987a91bea0a534b3dc5e424924f7a63e; rama redesign/manual-ux-2026-11-30; main protegida y sin cambios.
+- QA-VIS-024 y QA-VIS-025 agregados al informe: conceptos eléctricos sin correspondencia directa localizada en las siete fuentes principales; diferencia PDF/DOCX en alternador/sistema de carga.
+- Auditoría commit 1a6aec3dc39316e44f1f985cf6d942a2ce2636a9; plan commit aa3660b55be274cf9abe9a3615975e33f3cf5762; tareas commit 85e76c24d717e192e346b4f31a0181929028cda4; changelog commit 9db25a1b7207fc72663ec2c7e9208b4a44106243.
+- QA-VIS-023 permanece abierto para completar trazabilidad de todos los subapartados 1.2. M1 sigue abierto; no avanzar a M2. Sin cambios en código ni assets.
