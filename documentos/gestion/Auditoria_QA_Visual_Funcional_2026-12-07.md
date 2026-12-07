@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–060). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–062). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-060.
+- **Última actualización:** 2026-12-07 — QA-VIS-062.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.

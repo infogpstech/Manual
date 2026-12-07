@@ -5,7 +5,7 @@
 - **HEAD de inicio:** `fb2bcd14051d3cbe804fdbd3358fac93da68bd7c`.
 - **Fase:** auditoría documental/visual; sin cambios de código ni recursos productivos.
 - **Auditoría única:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
-- **Registro maestro:** `documentos/gestion/Tareas_activas_38.md`.
+- **Registro maestro:** `documentos/gestion/Tareas_activas_39.md`.
 
 ## Objetivo
 Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, verificando contenido, secuencia, recursos gráficos, jerarquía, navegación, comportamiento y adaptación responsive. Registrar únicamente hallazgos sustentados por evidencia actual.
