@@ -1126,3 +1126,13 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 **Estado**
 - QA-VIS-040: renderizado y clasificación visual de los fragmentos fuente mapeados para M1 1.2 completados. El bloque web no requiere trasladar las figuras procedimentales revisadas; las diferencias de contenido y validaciones técnicas permanecen en QA-VIS-024/025.
 - M1 continúa abierto por legibilidad responsive de tablas, validaciones de contenido, clasificación final de avisos y pruebas de navegación/interacción. M2 sigue bloqueado. Sin cambios productivos ni modificaciones a los documentos fuente.
+
+
+### QA-VIS-041 — clasificación contextual de avisos triangulares M1 (2026-12-07)
+- **Sección:** M1 1.2, fundamentos eléctricos y tabla 1.2.10.
+- **Evidencia web:** modulos/modulo1.html, líneas 235–243 y 302–305 en el HEAD inspeccionado. Ambos bloques utilizan ../assets/images/warning_icon.png, triángulo amarillo.
+- **Aviso A:** «REGLA DE FUSIBLES» indica «Micro2, Mini y JCASE son estándares modernos. Use siempre Add-a-Fuse». Se mantiene como contenido técnico cuestionado por QA-VIS-024; no se aprueba su universalidad ni se define aún el color final porque la validez del procedimiento y su consecuencia requieren validación técnica. El icono amarillo no debe interpretarse como aprobación del texto.
+- **Aviso B:** «Importante: la ubicación no es universal» señala variación por marca/modelo/año/versión y exige confirmar el diagrama antes de conectar o modificar circuitos. El título corresponde a una nota importante; la instrucción final previene una intervención incorrecta con posible daño eléctrico. Se requiere decisión contextual entre triángulo amarillo y rojo según el criterio normativo; no cambiar el recurso en auditoría.
+- **Clasificación:** pendiente de decisión final. La palabra «Importante» no basta para decidir color; aplicar el criterio por consecuencia técnica. Los dos bloques deben evaluarse por separado.
+- **Presentación:** el render web M1 1440/390 ya inspeccionado confirma los avisos como iconos funcionales junto al texto, no como fotografías o figuras didácticas. No se modificó HTML/CSS/assets.
+- **Relación:** QA-VIS-032 y QA-VIS-024. Próximo: cerrar clasificación semántica con evidencia técnica y revisar posición/tamaño responsive en navegador; conservar M1 abierto.

@@ -495,3 +495,9 @@
 - Se documentan BLK-001 a BLK-004 y la regla de diagnosticar, cambiar método y continuar tareas independientes sin simular resultados.
 - Continuación M1: inspección de modulo1.html líneas 235–243 y 302–305; QA-VIS-041 separa el cuestionamiento Add-a-Fuse de la nota de ubicación. Sin cambios productivos.
 - Siguiente: revisión de avisos, responsive, acordeones/navegación y QA-VIS-024/025. M1 abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-041-045 (2026-12-07)
+- Se agregó QA-VIS-041 al informe único: ambos avisos de M1 1.2 usan triángulo amarillo; «REGLA DE FUSIBLES» queda vinculado a QA-VIS-024 y la nota de ubicación requiere clasificación por consecuencia, no por el rótulo «Importante».
+- Evidencia: modulos/modulo1.html líneas 235–243 y 302–305; capturas web M1 desktop 1440 y móvil 390 ya inspeccionadas en el bloque QA-VIS-040.
+- No se cambió HTML, CSS, JS ni assets. Próximo: resolver clasificación contextual con evidencia técnica, revisar responsive/interacción de tablas, acordeones y panel lateral; M1 abierto, M2 bloqueado.

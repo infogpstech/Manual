@@ -2238,3 +2238,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / continuidad M1 tras registro de bloqueos
 - Se inspeccionaron los dos avisos triangulares de modulo1.html; ambos usan warning_icon.png amarillo. QA-VIS-041 mantiene pendiente la clasificación contextual; Add-a-Fuse sigue cuestionado en QA-VIS-024.
 - Sin cambios productivos. M1 abierto; M2 bloqueado.
+
+
+## 2026-12-07 — QA-VIS-041, avisos triangulares M1
+- Se registró que los dos avisos de M1 1.2 utilizan el triángulo amarillo. La clasificación final queda pendiente según consecuencia técnica; Add-a-Fuse sigue cuestionado por QA-VIS-024. No se modificó código productivo.
