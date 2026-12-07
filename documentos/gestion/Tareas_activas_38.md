@@ -333,3 +333,8 @@
 - M7: grupos de imágenes con diferencia de alineación de 11 px, imágenes de alturas/proporciones distintas y seis iframes frente a cuatro esperados; pendiente cotejo fuente y validación de duplicaciones.
 - M11: tres figuras ST-907 visibles/cargadas en web frente a expectativa de dos del script; pendiente cotejo con documento complementario.
 - No tratar las 34 incidencias como defectos confirmados ni modificar recursos/código. M1 sigue abierto y mantiene prioridad secuencial.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-047, accesibilidad automatizada M1
+- Run 47858867300/job 146767195828, artifact 16077167032: M1 390/1366 px, HTTP 200, 0 violaciones axe-core, 0 incomplete.
+- Se registra PASS automatizado; no sustituye revisión manual de lector de pantalla, contenido alternativo ni navegación completa. M1 permanece abierto.

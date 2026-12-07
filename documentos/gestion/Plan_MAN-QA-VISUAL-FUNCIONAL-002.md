@@ -297,3 +297,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - M4/M7/M11: las señales del script se registran como pendientes de cotejo fuente. El test impone 260 px a imágenes de proporciones diversas, exige alineación de imágenes con tolerancia 1 px y espera exactamente dos figuras ST-907; estas expectativas deben contrastarse con la fuente antes de declarar defectos.
 - M7: seis iframes observados frente a cuatro esperados, con IDs repetidos y títulos/contextos distintos; revisar con fuente y no retirar.
 - Mantener la auditoría secuencial: M1 abierto; no iniciar M2 hasta resolver sus pendientes.
+
+
+## QA-VIS-047 — accesibilidad automatizada M1
+- Artefacto 16077167032 del run 47858867300; axe-core en Chromium 390/1366 px.
+- M1: HTTP 200 en ambos tamaños, cero violaciones y cero nodos incomplete. PASS automatizado.
+- Límite: no reemplaza prueba manual de lector de pantalla, contenido alternativo ni interacción. M1 continúa abierto por otros hallazgos.

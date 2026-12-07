@@ -1198,3 +1198,13 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **M11 — imágenes ST-907:** el test esperaba exactamente dos figuras source-image-figure con src que incluya st907_; el HTML actual contiene tres figuras (dispositivo interno, diagrama de arnés y orden de trabajo), y la captura Chromium M11-390 muestra las tres cargadas y con pies. La incidencia es, como mínimo, una discrepancia entre la expectativa del script y el contenido web actual; revisar contra el documento fuente complementario antes de determinar si sobra o falta alguna figura. No eliminar ninguna.
 - **M7 — videos:** el test esperaba cuatro iframes pero encontró seis; aparecen dos IDs repetidos (qtF-RcteLsk e IfSSr1jprfs) con títulos/contextos distintos. El script también reporta diferencia de título/host respecto a su lista esperada. Revisar secuencia, duplicación intencional, título y correspondencia con las fuentes antes de corregir. No retirar ni reordenar videos durante auditoría.
 - **Conclusión:** 34 incidencias no equivalen a 34 defectos confirmados. M4/M7/M11 requieren comparación visual directa con sus fuentes y revisión del criterio automatizado. Esta continuación no altera su prioridad ni inicia la auditoría de esos módulos antes del cierre secuencial de M1.
+
+
+### QA-VIS-047 — accesibilidad automatizada M1 en móvil y escritorio (2026-12-07)
+- **Módulo/sección:** M1 completo, axe-core.
+- **Prioridad:** verificación de conformidad automatizada.
+- **Estado:** PASS en los dos viewports probados; revisión manual global de accesibilidad sigue abierta.
+- **Evidencia:** GitHub Actions run 47858867300, job 146767195828 (Chromium · axe-core WCAG), commit de prueba 77d4caf380e859a52d523e4957a4957d87caf1c9; artefacto 16077167032 qa-accessibility-manual-303.zip.
+- **Cobertura M1:** Chromium + axe-core en 390 px y 1366 px; HTTP 200 en ambos; cero violaciones axe-core, cero críticas, cero serias, cero moderadas, cero menores y cero nodos incomplete.
+- **Resultado:** la comprobación automatizada de accesibilidad de M1 no detectó violaciones en esos dos tamaños. Esto no acredita lector de pantalla, contraste perceptual en todos los estados, navegación manual completa ni calidad semántica del contenido.
+- **Conclusión:** M1 obtiene PASS en axe-core para 390/1366 px. No cerrar M1 por este resultado aislado; mantener QA-VIS-001, responsive de tabla y validaciones de contenido por separado.

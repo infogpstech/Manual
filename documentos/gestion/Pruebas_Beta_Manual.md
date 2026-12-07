@@ -1397,3 +1397,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] M1: corregir en fase autorizada la tabla 1.2.10; a 320 px mide 238 px y a 390 px 308 px, sin scroll interno, pero con palabras partidas y filas excesivamente altas. El aviso de desplazamiento se muestra sin overflow.
 - [ ] M4/M7/M11: revisar las señales del reporte QA-VIS-046 contra PDF/Word antes de aceptar o descartar los 34 avisos del script.
 - **Resultado del job responsive:** FAIL, 149 ejecuciones y 34 incidencias; no hay errores de consola. Las incidencias se concentran en M4, M7 y M11; M1 no genera fallos en el reporte general, aunque QA-VIS-033 sigue confirmado por legibilidad.
+
+
+## M1 — accesibilidad automatizada
+- [x] axe-core en Chromium a 390 y 1366 px: HTTP 200 y cero violaciones, cero incomplete (run 47858867300, job 146767195828, artifact 16077167032).
+- [ ] Completar revisión manual de lector de pantalla, navegación real con teclado y contenido alternativo; el PASS de axe-core no cubre por sí solo estas comprobaciones.

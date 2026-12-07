@@ -2266,3 +2266,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-046 y actualización responsive M1
 - Se descargó y analizó el artefacto responsive 16077667877. El reporte marca FAIL (149 ejecuciones, 34 incidencias), sin errores de consola. M1 no tiene fallos de carga ni overflow global en ocho viewports; QA-VIS-033 sigue confirmado por compresión visual de tabla y mensaje de scroll sin scroll interno.
 - Se separaron señales automatizadas de defectos confirmados en M4/M7/M11; todos requieren cotejo directo con las fuentes antes de cambios.
+
+
+## 2026-12-07 — QA-VIS-047, accesibilidad automatizada M1
+- Se descargó y revisó artifact 16077167032 del run 47858867300. M1 obtuvo cero violaciones axe-core e incomplete en 390/1366 px. El job general queda REVIEW por hallazgos en otros módulos; no se atribuyen a M1.
+- QA-VIS-047, Beta y checkpoint actualizados. Sin cambios productivos.
