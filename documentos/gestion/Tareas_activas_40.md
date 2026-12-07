@@ -37,3 +37,11 @@
 - Fuente p.9: GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp. Web: CalAmp se integra en la primera figura compuesta y GMT100 aparece en la segunda; orden invertido de los dos últimos grupos.
 - Fuente p.10: GV300W, GV310LAU, GV58LAU y GV75W; los cuatro modelos están representados en los recursos web.
 - Revisar dimensiones/alineación responsive en navegador; sin reordenar durante auditoría.
+
+
+### QA-VIS-069 — verificación DOCX del bloque de configuración estándar M2
+- Se revisaron las extracciones textuales de las siete partes DOCX originales (run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19).
+- No se localizaron las instrucciones generales de medir antes de cortar, cortar en diagonal conductores no utilizados ni conservar longitud de reserva.
+- Parte IV, párrafo 155, solo recomienda elegir la ubicación del botón de pánico antes de cortar/ajustar el cable del pulsador; no respalda el bloque general.
+- QA-VIS-064 queda complementado. No modificar el bloque durante auditoría.
+- Pendiente M2: inspección visual renderizada móvil/escritorio de posición, escala, flujo, recortes y responsive.

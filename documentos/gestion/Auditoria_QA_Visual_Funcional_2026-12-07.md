@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–068). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–069). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-065.
+- **Última actualización:** 2026-12-07 — QA-VIS-069.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1444,3 +1444,12 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Página 10 fuente:** muestra GV300W, GV310LAU, GV58LAU y GV75W. La web conserva los cuatro modelos en dos recursos: `_3.png` (GV300W, GV310LAU, GV58LAU) y `_4.png` (GV75W). La correspondencia de modelos y la agrupación general se conservan.
 - **Resultado:** se confirma inversión de orden CalAmp/GMT100 en p.9; no se detecta omisión de los cuatro modelos presentados en p.10. No se valora aquí el tamaño renderizado/responsive porque no se obtuvo captura Chromium.
 - **Estado:** diferencia de secuencia registrada; no se reordenaron imágenes ni se modificó HTML.
+
+
+### QA-VIS-069 — verificación DOCX de «Configuración de instalación estándar» M2 (2026-12-07)
+- Fuente: artefacto fuentes-texto-trazabilidad del run 47842603679, extracción textual de las siete partes DOCX; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19.
+- No se localizaron las instrucciones específicas del bloque web sobre medir antes de cortar, cortar en diagonal los conductores no utilizados ni conservar longitud de reserva en las siete extracciones.
+- Coincidencia parcial delimitada: Parte IV, párrafo 155, recomienda elegir cuidadosamente la ubicación del botón de pánico antes de cortar o ajustar el cable. El contexto es exclusivamente el cable del pulsador y no respalda las instrucciones generales del bloque M2.
+- Clasificación: contenido añadido sin trazabilidad localizada en PDF/HTML convertido ni en las siete extracciones DOCX. No es una demostración de error técnico. Mantener el contenido intacto durante auditoría.
+- Límite: verificación textual; no se inspeccionó el render visual de la página DOCX del párrafo 155. No se declara comparación visual renderizada M2.
+- Estado: QA-VIS-064 complementado. M2 continúa en auditoría por falta de inspección renderizada móvil/escritorio; los hallazgos no corregidos no bloquean por sí mismos el cierre.

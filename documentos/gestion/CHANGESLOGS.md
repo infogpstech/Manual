@@ -2389,3 +2389,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-068: secuencia de figuras de modelos GPS M2
 - Se compararon las figuras fuente p.9–10 con los recursos web de identificación de modelos. Se registró inversión del orden visual CalAmp/GMT100 en p.9; los cuatro modelos de p.10 están representados.
 - Sin cambios de HTML ni recursos.
+
+
+## 2026-12-07 — QA-VIS-069: cotejo DOCX de configuración estándar M2
+- Revisadas las extracciones textuales de las siete partes DOCX originales (artefacto run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19).
+- No se localizaron las instrucciones generales de medir antes de cortar, cortar en diagonal conductores no utilizados ni conservar longitud de reserva.
+- La coincidencia de Parte IV, párrafo 155, se limita al cable del botón de pánico y no respalda el bloque general.
+- Sin cambios productivos.

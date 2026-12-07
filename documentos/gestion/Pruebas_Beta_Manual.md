@@ -1546,3 +1546,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar página fuente 9 con recursos web de modelos; registrar inversión del orden CalAmp/GMT100.
 - [x] Confirmar correspondencia de GV300W, GV310LAU, GV58LAU y GV75W de fuente p.10 con recursos web.
 - [ ] Revisar tamaño, alineación y responsive de las figuras en captura Chromium móvil/escritorio.
+
+
+## M2 — QA-VIS-069, verificación DOCX del bloque de configuración estándar
+- [x] Revisar las extracciones textuales de las siete partes DOCX originales.
+- [x] Confirmar ausencia de las instrucciones generales de medir antes de cortar, corte diagonal de conductores no utilizados y longitud de reserva.
+- [x] Delimitar coincidencia parcial de Parte IV, párrafo 155, al cable del botón de pánico.
+- [ ] Comparación visual renderizada móvil/escritorio pendiente; no sustituir por extracción textual o inspección estática.

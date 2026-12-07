@@ -438,3 +438,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Fuente p.9 ordena GV55/GV100, GV300/GV300N/GV300L, GMT100 y CalAmp. La web agrupa GV55/GV300/CalAmp en la primera figura y coloca GMT100 en la segunda, invirtiendo los dos últimos grupos.
 - Fuente p.10: GV300W, GV310LAU, GV58LAU y GV75W; web conserva los cuatro modelos en dos recursos.
 - Tamaño responsive pendiente de captura renderizada; no reordenar durante auditoría.
+
+
+## Complemento M2 — QA-VIS-069
+- Las siete extracciones DOCX (artefacto run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19) no contienen las instrucciones generales del bloque «Configuración de instalación estándar».
+- Parte IV, párr.155, solo recomienda elegir la ubicación del botón de pánico antes de cortar/ajustar el cable de ese pulsador; no respalda el bloque general.
+- QA-VIS-064 complementado. Sin cambios web. Cierre M2 pendiente únicamente de evidencia visual renderizada móvil/escritorio, no de corregir hallazgos.
