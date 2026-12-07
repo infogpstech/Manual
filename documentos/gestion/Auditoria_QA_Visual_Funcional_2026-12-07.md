@@ -817,3 +817,26 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 **Limitación:** no se pudo abrir la web en un navegador ni capturar vistas reales en esta conexión. Por ello no se validan renderizado, recortes, superposiciones, ancho real, interacción, apertura de acordeones ni foco/scroll por teclado. La revisión estática no se considera prueba visual.
 
 **Estado:** QA estructural estático preliminar conforme en los puntos enumerados; prueba visual móvil/escritorio y comportamiento funcional en navegador pendientes. M1 no se cierra.
+
+
+### QA-VIS-027 — cotejo de introducción y presaberes M1 (2026-12-07)
+**Ámbito:** propósito del manual y bloque 1.1 «Presaberes» de `modulos/modulo1.html`.
+
+**Fuentes cotejadas:** PDF consolidado, p. 5 (Introducción) y p. 6 (Presaberes); DOCX Parte I, párrs. 109–138. La extracción del artefacto de trazabilidad confirma que los párrs. 109–113 contienen el encabezado «INTRODUCCIÓN» y espacios sin texto; la introducción sustantiva está presente en la capa de texto del PDF. El texto del propósito web conserva los cuatro párrafos fuente, sin pérdida sustantiva detectada.
+
+**Resultado de correspondencia:**
+- 1.1.1 ¿Qué es el Sistema de Rastreo GPS?: conserva las dos ideas fuente (no es solo navegación; apoya telemetría, gestión de flotas, recuperación de activos y monitoreo).
+- 1.1.2 Fundamentos de Funcionamiento: conserva sincronización temporal; cambia «triangulación» por «trilateración», precisión terminológica que se mantiene como corrección conceptual. Añade constelaciones GNSS y explicación extendida.
+- 1.1.3 Componentes: conserva módulo receptor, antenas GNSS/GSM y plataforma; amplía la descripción funcional y las condiciones de ubicación de antena.
+- 1.1.4 Diferenciación de usos: conserva navegación frente a rastreo/seguridad y los ejemplos de acciones remotas.
+- No se identificaron figuras didácticas asociadas a estos párrafos en el inventario de imágenes de la Parte I; los dos recursos gráficos tempranos del DOCX están en portada/elementos preliminares, no son figuras técnicas de 1.1.
+
+**Ampliaciones que requieren precisión técnica (no son omisiones de fuente):**
+1. «Sin SIM o cobertura, el equipo no reporta» es una formulación absoluta: debe distinguirse entre transmisión inmediata, almacenamiento local y reenvío posterior, según el modelo/configuración del rastreador. No modificar sin evidencia específica del equipo tratado.
+2. La frase que define LBS como «triangulación por antenas» no debe presentarse como método único de localización celular; el método depende de la red y del servicio (p. ej., identificación de celda o técnicas de estimación por varias estaciones). Mantener el concepto general hasta validar la terminología.
+3. «Inmovilización o apagado remoto del vehículo de forma segura» puede interpretarse como una garantía universal. La acción real depende del dispositivo, del circuito y del procedimiento de instalación aplicable; evitar generalizar la seguridad del corte.
+4. La mención «GNSS (GPS/GLONASS)» en la arquitectura de tres pilares es más estrecha que la lista de constelaciones presentada antes (GPS, GLONASS, Galileo y BeiDou). Revisar coherencia terminológica sin eliminar las constelaciones adicionales.
+
+**Clasificación:** cotejo fuente-web conforme en el contenido base; ampliaciones presentes que requieren validación de alcance. No se confirma omisión de contenido fuente ni necesidad de retirar ampliaciones. No se modificó HTML, CSS, JavaScript ni assets.
+
+**Limitación de validación externa:** no hay herramienta de consulta web externa disponible en esta conexión. No se atribuyen estas observaciones a fuentes externas ni se declaran verificadas externamente; quedan como consultas técnicas pendientes con el responsable/fuentes de fabricante.
