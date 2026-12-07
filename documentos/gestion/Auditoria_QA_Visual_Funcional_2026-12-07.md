@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–069). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 CERRADO (QA-VIS-070). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-069.
+- **Última actualización:** 2026-12-07 — QA-VIS-070.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1453,3 +1453,19 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - Clasificación: contenido añadido sin trazabilidad localizada en PDF/HTML convertido ni en las siete extracciones DOCX. No es una demostración de error técnico. Mantener el contenido intacto durante auditoría.
 - Límite: verificación textual; no se inspeccionó el render visual de la página DOCX del párrafo 155. No se declara comparación visual renderizada M2.
 - Estado: QA-VIS-064 complementado. M2 continúa en auditoría por falta de inspección renderizada móvil/escritorio; los hallazgos no corregidos no bloquean por sí mismos el cierre.
+
+
+### QA-VIS-070 — inspección visual renderizada completa de M2 (2026-12-07)
+- **Módulo/secciones:** M2, 2.1–2.4. **Web:** modulos/modulo2.html. **Fuente visual PDF:** documentos/fuentes/manual/manual.html, conversión HTML del PDF consolidado. **Fuente Word:** Manual Borrador_parte I.docx, párrafos 199–395.
+- **Renders HTML/PDF:** 15 páginas, 918×1188 px, fondos cargados: índices 9–13, 55–57 y 84–90. Los índices 9–13 corresponden a modelos/pines; 55–57 a botón de pánico; 84–90 a antena, micrófono, parlante, buzzer y sensores. En este último grupo la numeración impresa vuelve a 9–15.
+- **Renders Word:** Parte I, páginas 10–15, 1102×1426 px, correspondientes a párrafos 199–285 de M2 2.2. También se renderizaron páginas 4 (índice) y 16–17 (contexto posterior), no usadas como contenido M2. Mapa: artefacto qa-source-render-m2-word, run 47936007594, ID 16111492718, SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84.
+- **Capturas web:** viewports 390×844, 768×1024 y 1366×900; cuatro acordeones expandidos. En los tres tamaños: 21 imágenes cargadas, 0 rotas, 0 sin alt, 0 overflow horizontal, 0 errores JS y 0 errores de consola. Ancho documental igual al viewport.
+- **Hallazgo responsive nuevo:** el botón sticky «Contenido» se superpone al encabezado 2.3.6 al desplazarlo al inicio del viewport en móvil/tablet. Móvil 390 px: botón x=12–152/y=8–56; encabezado x=41–349/y=16–64. Tablet 768 px: botón x=12–152/y=8–56; encabezado x=49–719/y=16–40. En escritorio 1366 px el botón no se muestra y no hay solapamiento.
+- **Modelos/pines:** se revalidan inversión de orden CalAmp/GMT100 (QA-VIS-068) y representación de tablas fuente p.11–13 mediante diagramas/listas web (QA-VIS-059).
+- **Botón de pánico:** fuente pp.55–57 confirma las cuatro imágenes de botón/cableado/ubicaciones; la web contiene cuatro recursos, pero conserva orden DOM 1–3–2–4, diferencia ya delimitada en QA-VIS-061.
+- **Periféricos:** fuente HTML índices 84–90 muestra antena, micrófono/conexiones/ubicaciones, parlante/cableado, buzzer y sensores. Los bloques web 2.3.2–2.3.6 no referencian las figuras fuente inventariadas en QA-VIS-057/060/066. Es ausencia de referencias, no fallo de carga: las 21 imágenes referenciadas sí cargan.
+- **Sección 2.4 CAN/LIN:** no se localizó sección fuente equivalente de CAN/LIN/BCM. La fuente contiene menciones aisladas de CAN como precaución (entre ellas p.15 y p.17) y BCM en otro contexto (p.69); no se localizó explicación específica de LIN. Se registra como ampliación web sin correspondencia directa identificada.
+- **Lectura móvil:** texto justificado con división silábica automática y espacios interpalabra variables en líneas cortas. No causa overflow; queda como observación editorial.
+- **Evidencia:** workflow run 47936007594; artefacto web qa-visual-render-m2-6, ID 16112901093, SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed. Artefacto Word indicado arriba. Ambos jobs completados.
+- **Alcance/límite:** se cotejó fuente HTML/PDF en páginas relevantes y Word Parte I en páginas 10–15 identificadas por el plan. Para botón de pánico y periféricos se utilizó el render de manual.html; no se afirma render Word independiente de esas páginas.
+- **Estado:** inspección visual M2 CERRADA. Hallazgos QA-VIS-057/059/061/063/065/066/068/070 permanecen para fase posterior autorizada. No se modificaron HTML/CSS/JS, contenido ni recursos productivos.

@@ -1,0 +1,89 @@
+# Histórico de checkpoints archivados — 2026-12-07
+
+Registros trasladados desde checkpoint.md para conservar un máximo de 30 registros recientes, conforme a Normas_repositorio.md. No se elimina información histórica.
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-041-045 (2026-12-07)
+- Se agregó QA-VIS-041 al informe único: ambos avisos de M1 1.2 usan triángulo amarillo; «REGLA DE FUSIBLES» queda vinculado a QA-VIS-024 y la nota de ubicación requiere clasificación por consecuencia, no por el rótulo «Importante».
+- Evidencia: modulos/modulo1.html líneas 235–243 y 302–305; capturas web M1 desktop 1440 y móvil 390 ya inspeccionadas en el bloque QA-VIS-040.
+- No se cambió HTML, CSS, JS ni assets. Próximo: resolver clasificación contextual con evidencia técnica, revisar responsive/interacción de tablas, acordeones y panel lateral; M1 abierto, M2 bloqueado.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-BETA-CHECKS-046 (2026-12-07)
+- Se amplía Pruebas_Beta_Manual.md con cinco controles específicos de M1: tabla 1.2.10, glosario 1.4, cuatro acordeones, enlaces profundos/retorno, sincronización de panel al scroll y clasificación de triángulos.
+- Revisión estática adicional: main.js inicializa aria-expanded/aria-controls y contiene apertura progresiva del siguiente acordeón; navigation.js gestiona hash/popstate, apertura del panel por enlaces, menú móvil, Escape y ciclo de foco. La prueba real de interacción y scroll sigue pendiente, no se declara aprobada.
+- CSS de M1: .table-scroll--wide aplica min-width:520px, pero la tabla 1.2.10 usa solo .table-scroll; el problema responsive está registrado en QA-VIS-033. No se modifica código durante auditoría.
+- Siguiente: validar semántica de avisos, QA-VIS-024/025 y comportamiento en navegador/Beta cuando se disponga de entorno. M1 abierto; M2 bloqueado.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-PLAN-UPDATE-047 (2026-12-07)
+- Se actualiza el plan de auditoría para incluir el registro de bloqueos y QA-VIS-041. La prueba Beta M1 ahora incluye tabla 1.2.10, glosario, cuatro acordeones, navegación por hash/scroll y clasificación de triángulos.
+- HEAD registrado tras commits de esta continuidad: 5b04408bb064dcb4b97f681cff0c5940aa3e9383. Los commits anteriores incluyen 9ee632db (documento de bloqueos/norma), 91cbf8de (tarea transversal) y 9bb5f1f4 (QA-VIS-041).
+- No se modificó manual productivo ni fuentes. M1 abierto; M2 bloqueado.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDERS-CONTINUITY-048 (2026-12-07)
+- Se descargó y abrió el artefacto GitHub Actions 16094590575 qa-source-render-m1-electrical (run 47894752310; SHA-256 4fc10783d9a6b6ce4709a3078c55235f0e5856242f3adbb9b87388d27de597d9). ZIP de 22,143,437 bytes; herramientas de inspección local unzip y visor de imágenes.
+- Se inspeccionaron los renders fuente: PDF p.33 (1224×1584) y Word Parte III p.4 (1024×1448) contienen las mismas cuatro figuras de baterías, en orden diagramas serie/paralelo y luego fotografías serie/paralelo. Están bajo «Verificación del Sistema de Baterías» dentro de preinstalación; no corresponden a M1 fundamentos 1.2.4. QA-VIS-042 registra el cotejo y remite verificación de destino a M3.
+- Se inspeccionó Word Parte VII p.56: encabezado 2.5.7 y desarrollo de diagnóstico de alternador/carga, lista de causas y comienzo de medición de tensión. El PDF pp.32–33 no presenta ese desarrollo. M1 1.2.5 es una introducción que remite diagnóstico al módulo correspondiente; QA-VIS-043 mantiene pendiente la prevalencia de versiones y cotejo del módulo de destino.
+- QA-VIS-044: aviso «Importante: la ubicación no es universal» clasificado como advertencia roja según la norma por el riesgo de dañar circuitos al intervenir sin confirmar el diagrama; actualmente usa warning_icon.png amarillo. El aviso «Use siempre Add-a-Fuse» no se clasifica hasta validar técnicamente alcance y consecuencias. Sin cambios productivos.
+- Evidencia web de M1 usada: capturas Chromium del run 47858867300 (1440/390), previamente registradas en QA-VIS-040; no se generó nueva captura de navegador en esta continuación.
+- Siguiente: revisar visualmente M3 para el destino de las figuras de batería y el módulo de diagnóstico para alternador; cerrar QA-VIS-024/025, QA-VIS-033/034 y pruebas funcionales de M1. M1 abierto; M2 bloqueado.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-NAV-AUTOMATION-049 (2026-12-07)
+- Descargado y examinado artefacto 16076068382 qa-navigation-manual-303.zip del run 47858867300 (commit de prueba 77d4caf380e859a52d523e4957a4957d87caf1c9).
+- report.md: PASS, 230/230 comprobaciones. Para M1 confirma deep link HTTP 200, hash conservado, acordeón destino expandido, ubicación activa, retorno al índice, Enter/Espacio, autoavance al final del panel, no avance por clic/scroll ascendente, no cascada y conservación de foco/hash.
+- QA-VIS-045 registra la evidencia. QA-VIS-001 sigue abierto porque no se verificó sincronización del panel lateral con scroll manual. La apertura/cierre de los cuatro acordeones de M1 y la revisión visual responsive siguen pendientes.
+- Se actualizó Pruebas_Beta_Manual.md separando checks automatizados aprobados de verificaciones manuales restantes. No se modificó código ni recursos.
+- M1 abierto; M2 bloqueado.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RESPONSIVE-REPORT-050 (2026-12-07)
+- Descargado el artifact 16077667877 qa-visual-manual-303.zip del run 47858867300/job 146767196119. SHA-256 ZIP 0ff8c5cc76b70197696fa9caf73f37dd6cb2cab82a7a6e2bd79bd440fc388894.
+- Reporte: Chromium/Playwright, 149 ejecuciones, FAIL, 34 incidencias; cero errores de consola. En las 96 páginas productivas M1–M12: HTTP 200, sin overflow global, imágenes rotas ni alt ausente según métricas generales.
+- M1: ocho viewports (320/360/390/430/768/850/1024/1440) sin overflow global, imágenes rotas, alt ausente ni JS. Dos triángulos de 34×34. Tabla 1.2.10 a 320 px: 238 px de ancho; a 390 px: 308 px; no tiene scroll interno en ninguno de los dos casos. La captura 390 confirma palabras fragmentadas y filas altas; el mensaje «Desliza horizontalmente» aparece sin scroll real. QA-VIS-033 confirmado.
+- QA-VIS-046 registra 34 señales en M4/M7/M11, aún sin clasificar como defectos: M4 dos imágenes de 127/161 px frente a expectativa fija 260; M7 imágenes con alturas naturales diversas, dos grupos con 11 px de diferencia vertical y seis iframes frente a cuatro esperados; M11 muestra tres figuras ST-907 cargadas mientras el script espera dos. Se exige cotejo de fuentes antes de aceptar o descartar.
+- M1 sigue abierto por QA-VIS-001/002/003/004/024/025/029/033/034, clasificación de Add-a-Fuse, validación documental, responsive y pruebas manuales restantes. M2 bloqueado. Sin cambios productivos.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CHECKPOINT-051 (2026-12-07)
+- Último commit documental previo: b7c74a218629fb6338cbe0e642f2a96af2d7e421.
+- Se consolidan QA-VIS-042 a QA-VIS-046 y la actualización de QA-VIS-033 en el informe único. El artefacto fuente M1 eléctrico fue descargado e inspeccionado; se confirmaron visualmente las figuras PDF p.33 ↔ Word Parte III p.4 y el desarrollo Word Parte VII p.56.
+- QA-VIS-044: aviso de ubicación no universal debe usar triángulo rojo en la futura fase autorizada; el aviso Add-a-Fuse permanece sin clasificación hasta validación técnica.
+- QA-VIS-045: navegación M1 automatizada PASS 230/230; scroll manual del panel lateral y revisión manual de cuatro acordeones siguen pendientes.
+- QA-VIS-046: QA responsive FAIL con 34 señales, concentradas en M4/M7/M11. M1 no tiene fallos de carga, overflow global, alt ausente ni errores JS en 8 viewports; QA-VIS-033 sí permanece confirmado por compresión visual de tabla 1.2.10 y mensaje de scroll sin scroll interno.
+- No se modificaron HTML, CSS, JS, recursos ni fuentes. M1 sigue abierto; M2 bloqueado por secuencia de auditoría.
+- Próximo: cerrar los pendientes M1 QA-VIS-001/002/003/004/024/025/029/033/034 y completar Beta manual. Reutilizar artefactos y procedimientos ya registrados; no repetir extracción/renderizado.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-AXE-ACCESSIBILITY-052 (2026-12-07)
+- Descargado y revisado artefacto 16077167032 qa-accessibility-manual-303.zip, run 47858867300/job 146767195828.
+- axe-core/Chromium: M1 a 390 y 1366 px, HTTP 200, cero violaciones (críticas, serias, moderadas o menores) y cero incomplete. QA-VIS-047 registrado como PASS automatizado.
+- El job general quedó REVIEW por 4 violaciones moderadas en M6/M12 y nodos incomplete en otras páginas; no son hallazgos de M1. La revisión manual de lector de pantalla/teclado/contenido alternativo sigue pendiente.
+- M1 abierto por QA-VIS-001/002/003/004/024/025/029/033/034, clasificación de Add-a-Fuse y Beta manual. Sin cambios productivos.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CHECKPOINT-053 (2026-12-07)
+- Commit documental anterior: cc88b544a2322f9c9f631095ab924dee4204fd3c.
+- QA-VIS-047: M1 obtuvo PASS de axe-core en 390 y 1366 px, sin violaciones ni nodos incomplete. La revisión manual de accesibilidad sigue pendiente.
+- QA-VIS-045: navegación automatizada 230/230 PASS; no acredita scroll manual del panel lateral ni prueba individual de los cuatro acordeones.
+- QA-VIS-046: el QA responsive general falla por 34 señales de M4/M7/M11; M1 no reporta fallos generales de carga/overflow/alt/JS en ocho viewports. QA-VIS-033 sigue confirmado por compresión de tabla 1.2.10 y aviso de scroll sin overflow interno.
+- M1 sigue abierto; no iniciar M2. Próxima prioridad M1: revisión manual de navegación/scroll y cierre de las validaciones QA-VIS-001/002/003/004/024/025/029/033/034. Sin cambios productivos.
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-SKILLS-GLOSSARY-VISUAL-054 (2026-12-07)
+- Se reutilizaron los artefactos qa-source-render-m1.zip y qa-visual-manual-m1.zip; se inspeccionaron directamente renders PDF pp.7–8, Word Parte I pp.8–9 y capturas web M1 390/1440 px.
+- QA-VIS-048: 1.3 mantiene siete competencias y orden general; la web añade introducción/cierre y condensa detalles ya registrados en QA-VIS-002. 1.4 transforma doce definiciones numeradas fuente en tabla de dos columnas y agrega términos complementarios; se confirman diferencias QA-VIS-003. En móvil la tabla es alta/estrecha, sin recorte lateral observado.
+- No se identifican figuras fuente omitidas en las páginas cotejadas. No se modificó código, contenido ni recursos.
+- M1 permanece abierto por QA-VIS-001/002/003/004/024/025/029/033/034, avisos, validaciones técnicas y pruebas manuales. M2 bloqueado.
+
+

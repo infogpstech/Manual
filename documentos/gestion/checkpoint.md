@@ -1,86 +1,13 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-041-045 (2026-12-07)
-- Se agregó QA-VIS-041 al informe único: ambos avisos de M1 1.2 usan triángulo amarillo; «REGLA DE FUSIBLES» queda vinculado a QA-VIS-024 y la nota de ubicación requiere clasificación por consecuencia, no por el rótulo «Importante».
-- Evidencia: modulos/modulo1.html líneas 235–243 y 302–305; capturas web M1 desktop 1440 y móvil 390 ya inspeccionadas en el bloque QA-VIS-040.
-- No se cambió HTML, CSS, JS ni assets. Próximo: resolver clasificación contextual con evidencia técnica, revisar responsive/interacción de tablas, acordeones y panel lateral; M1 abierto, M2 bloqueado.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-BETA-CHECKS-046 (2026-12-07)
-- Se amplía Pruebas_Beta_Manual.md con cinco controles específicos de M1: tabla 1.2.10, glosario 1.4, cuatro acordeones, enlaces profundos/retorno, sincronización de panel al scroll y clasificación de triángulos.
-- Revisión estática adicional: main.js inicializa aria-expanded/aria-controls y contiene apertura progresiva del siguiente acordeón; navigation.js gestiona hash/popstate, apertura del panel por enlaces, menú móvil, Escape y ciclo de foco. La prueba real de interacción y scroll sigue pendiente, no se declara aprobada.
-- CSS de M1: .table-scroll--wide aplica min-width:520px, pero la tabla 1.2.10 usa solo .table-scroll; el problema responsive está registrado en QA-VIS-033. No se modifica código durante auditoría.
-- Siguiente: validar semántica de avisos, QA-VIS-024/025 y comportamiento en navegador/Beta cuando se disponga de entorno. M1 abierto; M2 bloqueado.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-PLAN-UPDATE-047 (2026-12-07)
-- Se actualiza el plan de auditoría para incluir el registro de bloqueos y QA-VIS-041. La prueba Beta M1 ahora incluye tabla 1.2.10, glosario, cuatro acordeones, navegación por hash/scroll y clasificación de triángulos.
-- HEAD registrado tras commits de esta continuidad: 5b04408bb064dcb4b97f681cff0c5940aa3e9383. Los commits anteriores incluyen 9ee632db (documento de bloqueos/norma), 91cbf8de (tarea transversal) y 9bb5f1f4 (QA-VIS-041).
-- No se modificó manual productivo ni fuentes. M1 abierto; M2 bloqueado.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDERS-CONTINUITY-048 (2026-12-07)
-- Se descargó y abrió el artefacto GitHub Actions 16094590575 qa-source-render-m1-electrical (run 47894752310; SHA-256 4fc10783d9a6b6ce4709a3078c55235f0e5856242f3adbb9b87388d27de597d9). ZIP de 22,143,437 bytes; herramientas de inspección local unzip y visor de imágenes.
-- Se inspeccionaron los renders fuente: PDF p.33 (1224×1584) y Word Parte III p.4 (1024×1448) contienen las mismas cuatro figuras de baterías, en orden diagramas serie/paralelo y luego fotografías serie/paralelo. Están bajo «Verificación del Sistema de Baterías» dentro de preinstalación; no corresponden a M1 fundamentos 1.2.4. QA-VIS-042 registra el cotejo y remite verificación de destino a M3.
-- Se inspeccionó Word Parte VII p.56: encabezado 2.5.7 y desarrollo de diagnóstico de alternador/carga, lista de causas y comienzo de medición de tensión. El PDF pp.32–33 no presenta ese desarrollo. M1 1.2.5 es una introducción que remite diagnóstico al módulo correspondiente; QA-VIS-043 mantiene pendiente la prevalencia de versiones y cotejo del módulo de destino.
-- QA-VIS-044: aviso «Importante: la ubicación no es universal» clasificado como advertencia roja según la norma por el riesgo de dañar circuitos al intervenir sin confirmar el diagrama; actualmente usa warning_icon.png amarillo. El aviso «Use siempre Add-a-Fuse» no se clasifica hasta validar técnicamente alcance y consecuencias. Sin cambios productivos.
-- Evidencia web de M1 usada: capturas Chromium del run 47858867300 (1440/390), previamente registradas en QA-VIS-040; no se generó nueva captura de navegador en esta continuación.
-- Siguiente: revisar visualmente M3 para el destino de las figuras de batería y el módulo de diagnóstico para alternador; cerrar QA-VIS-024/025, QA-VIS-033/034 y pruebas funcionales de M1. M1 abierto; M2 bloqueado.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-NAV-AUTOMATION-049 (2026-12-07)
-- Descargado y examinado artefacto 16076068382 qa-navigation-manual-303.zip del run 47858867300 (commit de prueba 77d4caf380e859a52d523e4957a4957d87caf1c9).
-- report.md: PASS, 230/230 comprobaciones. Para M1 confirma deep link HTTP 200, hash conservado, acordeón destino expandido, ubicación activa, retorno al índice, Enter/Espacio, autoavance al final del panel, no avance por clic/scroll ascendente, no cascada y conservación de foco/hash.
-- QA-VIS-045 registra la evidencia. QA-VIS-001 sigue abierto porque no se verificó sincronización del panel lateral con scroll manual. La apertura/cierre de los cuatro acordeones de M1 y la revisión visual responsive siguen pendientes.
-- Se actualizó Pruebas_Beta_Manual.md separando checks automatizados aprobados de verificaciones manuales restantes. No se modificó código ni recursos.
-- M1 abierto; M2 bloqueado.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RESPONSIVE-REPORT-050 (2026-12-07)
-- Descargado el artifact 16077667877 qa-visual-manual-303.zip del run 47858867300/job 146767196119. SHA-256 ZIP 0ff8c5cc76b70197696fa9caf73f37dd6cb2cab82a7a6e2bd79bd440fc388894.
-- Reporte: Chromium/Playwright, 149 ejecuciones, FAIL, 34 incidencias; cero errores de consola. En las 96 páginas productivas M1–M12: HTTP 200, sin overflow global, imágenes rotas ni alt ausente según métricas generales.
-- M1: ocho viewports (320/360/390/430/768/850/1024/1440) sin overflow global, imágenes rotas, alt ausente ni JS. Dos triángulos de 34×34. Tabla 1.2.10 a 320 px: 238 px de ancho; a 390 px: 308 px; no tiene scroll interno en ninguno de los dos casos. La captura 390 confirma palabras fragmentadas y filas altas; el mensaje «Desliza horizontalmente» aparece sin scroll real. QA-VIS-033 confirmado.
-- QA-VIS-046 registra 34 señales en M4/M7/M11, aún sin clasificar como defectos: M4 dos imágenes de 127/161 px frente a expectativa fija 260; M7 imágenes con alturas naturales diversas, dos grupos con 11 px de diferencia vertical y seis iframes frente a cuatro esperados; M11 muestra tres figuras ST-907 cargadas mientras el script espera dos. Se exige cotejo de fuentes antes de aceptar o descartar.
-- M1 sigue abierto por QA-VIS-001/002/003/004/024/025/029/033/034, clasificación de Add-a-Fuse, validación documental, responsive y pruebas manuales restantes. M2 bloqueado. Sin cambios productivos.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CHECKPOINT-051 (2026-12-07)
-- Último commit documental previo: b7c74a218629fb6338cbe0e642f2a96af2d7e421.
-- Se consolidan QA-VIS-042 a QA-VIS-046 y la actualización de QA-VIS-033 en el informe único. El artefacto fuente M1 eléctrico fue descargado e inspeccionado; se confirmaron visualmente las figuras PDF p.33 ↔ Word Parte III p.4 y el desarrollo Word Parte VII p.56.
-- QA-VIS-044: aviso de ubicación no universal debe usar triángulo rojo en la futura fase autorizada; el aviso Add-a-Fuse permanece sin clasificación hasta validación técnica.
-- QA-VIS-045: navegación M1 automatizada PASS 230/230; scroll manual del panel lateral y revisión manual de cuatro acordeones siguen pendientes.
-- QA-VIS-046: QA responsive FAIL con 34 señales, concentradas en M4/M7/M11. M1 no tiene fallos de carga, overflow global, alt ausente ni errores JS en 8 viewports; QA-VIS-033 sí permanece confirmado por compresión visual de tabla 1.2.10 y mensaje de scroll sin scroll interno.
-- No se modificaron HTML, CSS, JS, recursos ni fuentes. M1 sigue abierto; M2 bloqueado por secuencia de auditoría.
-- Próximo: cerrar los pendientes M1 QA-VIS-001/002/003/004/024/025/029/033/034 y completar Beta manual. Reutilizar artefactos y procedimientos ya registrados; no repetir extracción/renderizado.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-AXE-ACCESSIBILITY-052 (2026-12-07)
-- Descargado y revisado artefacto 16077167032 qa-accessibility-manual-303.zip, run 47858867300/job 146767195828.
-- axe-core/Chromium: M1 a 390 y 1366 px, HTTP 200, cero violaciones (críticas, serias, moderadas o menores) y cero incomplete. QA-VIS-047 registrado como PASS automatizado.
-- El job general quedó REVIEW por 4 violaciones moderadas en M6/M12 y nodos incomplete en otras páginas; no son hallazgos de M1. La revisión manual de lector de pantalla/teclado/contenido alternativo sigue pendiente.
-- M1 abierto por QA-VIS-001/002/003/004/024/025/029/033/034, clasificación de Add-a-Fuse y Beta manual. Sin cambios productivos.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CHECKPOINT-053 (2026-12-07)
-- Commit documental anterior: cc88b544a2322f9c9f631095ab924dee4204fd3c.
-- QA-VIS-047: M1 obtuvo PASS de axe-core en 390 y 1366 px, sin violaciones ni nodos incomplete. La revisión manual de accesibilidad sigue pendiente.
-- QA-VIS-045: navegación automatizada 230/230 PASS; no acredita scroll manual del panel lateral ni prueba individual de los cuatro acordeones.
-- QA-VIS-046: el QA responsive general falla por 34 señales de M4/M7/M11; M1 no reporta fallos generales de carga/overflow/alt/JS en ocho viewports. QA-VIS-033 sigue confirmado por compresión de tabla 1.2.10 y aviso de scroll sin overflow interno.
-- M1 sigue abierto; no iniciar M2. Próxima prioridad M1: revisión manual de navegación/scroll y cierre de las validaciones QA-VIS-001/002/003/004/024/025/029/033/034. Sin cambios productivos.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-SKILLS-GLOSSARY-VISUAL-054 (2026-12-07)
-- Se reutilizaron los artefactos qa-source-render-m1.zip y qa-visual-manual-m1.zip; se inspeccionaron directamente renders PDF pp.7–8, Word Parte I pp.8–9 y capturas web M1 390/1440 px.
-- QA-VIS-048: 1.3 mantiene siete competencias y orden general; la web añade introducción/cierre y condensa detalles ya registrados en QA-VIS-002. 1.4 transforma doce definiciones numeradas fuente en tabla de dos columnas y agrega términos complementarios; se confirman diferencias QA-VIS-003. En móvil la tabla es alta/estrecha, sin recorte lateral observado.
-- No se identifican figuras fuente omitidas en las páginas cotejadas. No se modificó código, contenido ni recursos.
-- M1 permanece abierto por QA-VIS-001/002/003/004/024/025/029/033/034, avisos, validaciones técnicas y pruebas manuales. M2 bloqueado.
-
+> Registros antiguos 041–050 archivados en checkpoint_historico_2026-12-07.md. Se conservan aquí los 30 registros más recientes.
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-PRESABERES-VISUAL-055 (2026-12-07)
 - Se inspeccionaron renders PDF p.6 y Word Parte I p.7, comparándolos con capturas Chromium web M1 390/1440 px.
 - QA-VIS-049: los cuatro apartados fuente 1.1.1–1.1.4 mantienen orden general en web. En 1.1.2 la fuente presenta dos viñetas («Triangulación» y «Sincronización de Tiempo»); la web amplía a tres bloques, sustituye el término por «Trilateración y cálculo de posición» y no explicita altitud en la frase de coordenadas. No hay figuras fuente omitidas en esa página.
 - QA-VIS-004 sigue pendiente de validación técnica; no se modificó contenido ni código.
 - M1 abierto; M2 bloqueado por secuencia.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CHECKPOINT-056 (2026-12-07)
@@ -93,6 +20,7 @@
 - Siguiente: completar cotejo visual de las subsecciones M1 1.2.1–1.2.10 frente a las fuentes que realmente contienen contenido equivalente, confirmar explícitamente las secciones que son ampliaciones web sin equivalente fuente y mantener abiertas las validaciones técnicas que requieran aprobación. No confundir secciones adicionales con omisiones del original.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-ELECTRONICA-VISUAL-057 (2026-12-07)
 - HEAD previo verificado: 1130c49c701a8ea1918906c9505b201eb3214325; `main` permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9. Solo se actualiza la rama de trabajo.
 - QA-VIS-050: cotejados visualmente los renders PDF pp.32–33, Word Parte III/VI/VII indicados en el informe y captura web M1 390 px (con referencia a 1440 px). Se revisaron las imágenes PNG completas de fuente y los tramos 1.2.1–1.2.10 de la captura web.
@@ -101,6 +29,7 @@
 - QA-VIS-024/025/033/034 y Beta manual permanecen abiertos. M1 no se cierra; M2 sigue bloqueado por secuencia.
 - Sin cambios en HTML/CSS/JS, imágenes ni documentos fuente. Auditoría visual observacional; evidencia reutilizada desde `qa-source-render-m1-electrical.zip` y `qa-visual-manual-m1.zip`.
 - Siguiente prioridad: continuar cotejo visual M1 y cerrar los hallazgos abiertos con evidencia directa; después verificar manualmente la interfaz cuando haya navegador real. No iniciar M2.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-INTRODUCCION-VISUAL-058 (2026-12-07)
@@ -115,6 +44,7 @@
 - Ampliación QA-VIS-051: inspeccionados los recortes de M1 320/360/390/430/768/1024/1440 px. El patrón de división de palabras con guion aparece en los siete; impacto visual mayor en 320/360 px. Sin cambios productivos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-FUENTE-HTML-PDF-059 (2026-12-07)
 - Se localizó y verificó `documentos/fuentes/manual/manual.html` (920,066 bytes) y sus 115 PNG asociados `manual001.png`–`manual115.png`.
 - El HTML reproduce páginas del documento original con imagen de página y texto posicionado como capa HTML. En varias páginas el PNG es blanco/casi blanco y el texto está en nodos HTML; por tanto, para cotejo visual se inspeccionan ambas capas y nunca se interpreta el PNG aislado.
@@ -122,6 +52,7 @@
 - Desde este checkpoint, `documentos/fuentes/manual/manual.html` es fuente visual complementaria prioritaria junto a PDF/Word. Uso exclusivo de referencia, no plantilla para convertir o reemplazar el manual web actual.
 - Método alternativo documentado: fetch_file del HTML, localizar pageN-div y extraer el PNG asociado mediante encoding base64 para inspección directa. No se modificó código, contenido, imágenes ni fuentes.
 - M1 sigue abierto; M2 bloqueado. Continuar auditoría solo registrando hallazgos.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-ESTRUCTURA-FUENTE-060 (2026-12-07)
@@ -132,10 +63,12 @@
 - M1 abierto; M2 bloqueado. Continuar registrando hallazgos, sin resolver código.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CONTROL-FUENTES-061 (2026-12-07)
 - Se verificó que las dos rutas del PDF consolidado (`documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf`) apuntan al mismo blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; no son versiones distintas.
 - QA-VIS-049 ya aporta render PDF p.6 y Word Parte I p.7 y confirma los cuatro temas/orden, pero no especifica la numeración individual. No se afirma que PDF/Word confirmen una de las jerarquías numéricas.
 - QA-VIS-053 permanece abierto como diferencia observada entre HTML convertido y web, sin prevalencia definida. No se modifica producción ni se inicia M2.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-COTEJO-COMPLEMENTARIO-062 (2026-12-07)
@@ -146,11 +79,13 @@
 - Siguiente: continuar los pendientes de M1 y sus controles Beta; no iniciar M2 hasta el cierre secuencial.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-CIERRE-M2-INICIO-063 (2026-12-07)
 - QA-VIS-055: auditoría visual M1 CERRADA. Se completó el cotejo registrado de introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido pp.5–9. Hallazgos correctivos, dudas técnicas y Beta permanecen abiertos individualmente y no bloquean el cierre visual.
 - QA-VIS-056: inicio de auditoría visual M2 con HTML convertido pp.9–13 y recursos web de modelos/pines. Se registró variación del orden CalAmp/GMT100 y posible diferencia en vistas de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W.
 - Las imágenes fuente manual011.png–manual013.png ya están disponibles en HEAD bbe1fed; se inspeccionaron junto con manual009.png/manual010.png. No se dispone de captura Chromium renderizada de M2, por lo que posición web y responsive permanecen pendientes.
 - No se modificó código, contenido web, CSS, imágenes ni fuentes. M1 cerrado; M2 activo.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-PERIFERICOS-064 (2026-12-07)
@@ -159,16 +94,19 @@
 - M2 continúa en curso. Sin captura Chromium renderizada; no se certifica posición ni responsive. Sin cambios productivos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-COTEJO-RECURSOS-065 (2026-12-07)
 - QA-VIS-058: ampliación de la comparación visual M2. Las etiquetas GV300W/GV300LAU que inicialmente parecían no reproducidas sí están en recursos separados `m2_etiqueta_gv300w_redacted.webp` y `m2_etiqueta_gv300lau.webp`; se corrige la observación provisional de QA-VIS-056.
 - Los recursos de arnés GV300/GV58 se relacionan visualmente con fuentes de la sección de ensamble de arnés (HTML p.40); su ubicación web dentro de M2 es una diferencia de contexto/orden frente a la fuente. El recurso GV58 con portafusible no tiene equivalente exacto identificado en páginas revisadas; registrar su contexto visual junto a la precaución fuente de ausencia de fusible aéreo.
 - QA-VIS-057 mantiene omisiones visuales en M2 2.3.2–2.3.6. Sin captura Chromium M2 y sin cambios productivos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-ESTRUCTURA-TABLAS-066 (2026-12-07)
 - QA-VIS-059: cotejo estructural/visual de M2 2.1–2.2. La fuente p.9 organiza introducción, clasificación/capacidades y unidades descontinuadas; la web distribuye esos temas entre los acordeones 2.1/2.2 y amplía la introducción. Los temas de capacidades se mantienen en cuatro grupos de lista.
 - En las páginas fuente 11–13, los pines GV300, pines comunes GV300, GV58 y GV75W aparecen en tablas; el HTML M2 los presenta como imágenes de referencia y listas de elementos, sin tablas HTML. Se registran cambios de formato/jerarquía, no omisiones automáticas: los 16 pines aparecen enumerados en las listas web y en el diagrama.
 - M2 continúa abierto. No hay captura Chromium M2; sin evaluación de maquetación final ni responsive. Sin cambios productivos.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-PERIFERICOS-CONTENIDO-067 (2026-12-07)
@@ -178,6 +116,7 @@
 - M2 continúa abierto. No existe captura Chromium renderizada; no se afirma escala/posición/responsive. Sin cambios productivos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MODELOS-PERIFERICOS-068 (2026-12-07)
 - QA-VIS-061: cotejo de botón de pánico páginas fuente 55–57; texto mayormente conservado, con omisión de condición de pulsador dañado, condensaciones y referencia naranja añadida.
 - QA-VIS-062: diferencia de pin 10 GV300 (morado/línea blanca en fuente; morado/línea negra en web), omisión de puntos de conexión pin 6, precauciones GV58 omitidas y discrepancia sobre empalmes del conector GV75W.
@@ -185,9 +124,11 @@
 - M2 continúa abierto; sin captura Chromium renderizada. Sin cambios productivos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-AVISOS-069 (2026-12-07)
 - QA-VIS-063: inspección de triángulos amarillos en páginas fuente 12–13 y avisos M2. CSS web fija .warning-icon en 34×34 px; la figura fuente ocupa aproximadamente 75–80 px sobre página de 918 px y se presenta junto a marco horizontal. Diferencia de escala/tratamiento registrada, sin captura Chromium.
 - M2 sigue en curso; no se modificó CSS ni HTML.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-TRAZABILIDAD-070 (2026-12-07)
@@ -195,9 +136,11 @@
 - M2 continúa abierto; no eliminar ni modificar contenido durante auditoría.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MICROFONO-PARLANTE-071 (2026-12-07)
 - QA-VIS-065: cotejo de M2 2.3.3–2.3.4 con fuente pp.10–14. Se documenta omisión de pinout específico de micrófono, diferencia en requisito de invisibilidad y redacción ampliada de autorización/confidencialidad; parlante conserva las cuatro asignaciones de conductores/pines y criterios principales de ubicación.
 - No se modificó HTML/CSS/JS ni recursos. M2 continúa en auditoría.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-FIGURAS-PERIFERICOS-072 (2026-12-07)
@@ -205,9 +148,11 @@
 - M2 continúa en auditoría; no se modificaron HTML/CSS/JS ni recursos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-BUZZER-SENSORES-073 (2026-12-07)
 - QA-VIS-067: cotejo textual de M2 2.3.5–2.3.6 con fuente p.15. Se confirma conservación de conexiones buzzer, módulo/configuración del sensor de temperatura y compatibilidad/variabilidad del sensor de combustible. Sin omisiones textuales sustantivas identificadas.
 - M2 continúa en auditoría; sin cambios productivos.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-ORDEN-MODELOS-074 (2026-12-07)
@@ -215,11 +160,13 @@
 - Sin captura Chromium responsive ni cambios productivos.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-DOCX-076 (2026-12-07)
 - QA-VIS-069: revisadas las siete extracciones DOCX del artefacto fuentes-texto-trazabilidad (run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19).
 - No se localizaron las instrucciones generales de medir antes de cortar, corte diagonal de conductores no utilizados ni longitud de reserva. Parte IV párr.155 solo aborda el cable del botón de pánico.
 - QA-VIS-064 complementado. Sin cambios productivos. M2 sigue en curso por falta de comparación renderizada móvil/escritorio.
 - HEAD de inicio: 13fc7fdae408f7189227606a6e5c0501accf0cf0; main continúa intacta en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INICIO-077 (2026-12-07)
@@ -232,11 +179,13 @@
 - Próximo paso inmediato: obtener capturas Chromium del M2 web en móvil/escritorio y renders de páginas fuente pertinentes; inspeccionar visualmente los artefactos y registrar diferencias verificadas. Mantener M2 abierto hasta completar evidencia.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-HERRAMIENTA-078 (2026-12-07)
 - Commit de inicio: e55613013e825c4b214e6ad7141c4ad5d2e29f76.
 - Se preparó un flujo auxiliar aislado para obtener evidencia Chromium de M2 sin alterar HTML/CSS/JS ni recursos productivos: captura fuente HTML convertida pp.9–13 y 84–90, más M2 web en viewports 390, 768 y 1366 px con acordeones expandidos.
 - El flujo publica capturas y métricas JSON como artefacto temporal de QA; no cambia contenido publicado. La inspección y clasificación de hallazgos se realizará después de revisar el artefacto.
 - Próximo: verificar ejecución del workflow, descargar/inspeccionar capturas reales y completar QA-VIS-070 con resultados concretos. Si falla el render, registrar causa y probar alternativa técnica antes de declarar bloqueo.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INSPECCION-079 (2026-12-07)
@@ -245,6 +194,7 @@
 - Inspección visual directa detectó que la barra fija del visor fuente se superponía a la parte superior de las páginas capturadas. Por tanto, esa primera tanda no se utilizará como evidencia comparativa definitiva de la zona superior; se corrige el script auxiliar para ocultar la barra durante el render y repetir la captura.
 - Observación preliminar de M2 móvil: el contenido se mantiene dentro del viewport; se observan cortes silábicos/guiones de línea por el texto justificado y secuencias de texto interrumpidas por imágenes insertadas en el flujo. Se verificará en la segunda tanda y se documentará con capturas puntuales.
 - No se modificó manual web ni recursos productivos. Próximo: repetir render sin superposición, inspeccionar páginas fuente y M2 web lado a lado y registrar QA-VIS-070.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-COMPARACION-080 (2026-12-07)
@@ -256,11 +206,13 @@
 - Sin cambios en HTML/CSS/JS productivo, contenido ni recursos. Próximo: revisar evidencia focalizada del encabezado 2.3.6, consolidar QA-VIS-070, actualizar tareas/Beta/changelog y checkpoint; decidir si M2 queda cerrado según el criterio de cobertura visual.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-FOCO-081 (2026-12-07)
 - Tercera ejecución Chromium: run 47935162914; artefacto 16112795168, SHA-256 462d0ee03b3f77c736a452f97a3373ef8f75aff7c49370b560ad41ae555d5bd4.
 - La captura focalizada de M2 §2.3.6 confirmó solapamiento del control sticky «Contenido» con el encabezado en móvil 390 px y tablet 768 px: botón x=12–152/y=8–56; encabezado x=41–349/y=16–64 en móvil y x=49–719/y=16–40 en tablet. En escritorio 1366 px el control no se muestra y no hay solapamiento. Hallazgo visual nuevo para registrar en QA-VIS-070; no corregir durante auditoría.
 - El render anterior cubría páginas fuente HTML 9–13 y 84–90, pero faltaba la fuente impresa pp.55–57 correspondiente al botón de pánico (QA-VIS-061). Se amplía el script auxiliar para renderizar también los índices HTML 55–57 antes de consolidar el cierre visual.
 - Las capturas M2 siguen sin overflow horizontal, con 21 imágenes cargadas y 0 errores de render/JavaScript. M2 permanece abierto hasta completar las fuentes de botón de pánico y registrar la evidencia.
+
 
 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-082 (2026-12-07)
@@ -269,6 +221,21 @@
 - Próximo: inspeccionar las páginas Word renderizadas, contrastarlas con la fuente HTML y M2 web, y después consolidar el cierre de M2. Mantener la fase observacional.
 
 
+
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-CODE-REVIEW-083 (2026-12-07)
 - Revisión del nuevo job de render DOCX detectó un escape doble en la expresión regular de normalización antes de aceptar el resultado; se corrige el patrón para reconocer espacios, tabulaciones y saltos de línea en el texto extraído.
 - La ejecución que contiene el patrón previo no se utilizará como evidencia si no localiza los párrafos objetivo; se repetirá con el flujo corregido. El código del manual y los documentos fuente no se modifican.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-CIERRE-084 (2026-12-07)
+- M2 queda CERRADO en la fase de auditoría visual tras completar QA-VIS-070. Se renderizaron fuente HTML/PDF (15 páginas: índices 9–13, 55–57 y 84–90), Word Parte I (páginas 10–15) y manual web M2 a 390, 768 y 1366 px.
+- Resultados web: cuatro acordeones expandidos, 21 imágenes cargadas, cero imágenes rotas/sin alt, cero overflow horizontal y cero errores JS/consola.
+- Hallazgo nuevo: el control sticky «Contenido» se solapa con el encabezado 2.3.6 en móvil/tablet. Las demás diferencias permanecen en QA-VIS-057/059/061/063/065/066/068/070. No se corrigió código productivo.
+- Evidencia web: run 47936007594, artefacto 16112901093, SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed. Evidencia Word: artefacto 16111492718, SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84.
+- Los auxiliares scripts/qa/visual-m2.cjs y .github/workflows/qa-visual-m2.yml se retiran después de completar la evidencia. main permanece intacta.
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-INICIO-085 (2026-12-07)
+- Siguiente etapa iniciada automáticamente: M3, continuación del mismo ciclo de auditoría visual comparativa.
+- Tarea activa: Tareas_activas_41.md. Fuentes previstas: PDF pp.20–35 y DOCX Parte II; web modulos/modulo3.html; utilizar documentos/fuentes/manual/manual.html para localizar y renderizar páginas exactas.
+- Antecedentes a revalidar: QA-VIS-010–013 y QA-VIS-042. No asumir que sus conclusiones siguen vigentes sin cotejo actual.
+- Próximo paso: inspección de M3 HTML/CSS/recursos y localización de páginas fuente PDF/Word antes de generar evidencia. No modificar código ni contenido productivo.

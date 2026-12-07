@@ -1471,10 +1471,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 ## M2 — QA-VIS-057, figuras de periféricos
-- [x] Inspeccionar visualmente las fuentes manual055/056 y manual084–090.
+- [x] Inspeccionar visualmente las fuentes manual055–057 y manual084–090.
 - [x] Comparar con el inventario de imágenes del HTML M2: los cuatro recursos de botón de pánico están presentes, con diferencia de orden en los tres primeros.
 - [x] Registrar ausencia de referencias gráficas para antena externa, micrófono, parlante, buzzer y sensores de temperatura/nivel de combustible.
-- [ ] Obtener captura renderizada M2 en móvil y escritorio para comprobar posición, escala, flujo de texto y responsive.
+- [x] Obtener y revisar capturas renderizadas M2 en móvil y escritorio; verificar posición, escala, flujo de texto y responsive (QA-VIS-070).
 - **Nota:** auditoría observacional; no insertar ni reordenar imágenes durante esta etapa.
 
 
@@ -1498,7 +1498,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar detalles de antena, preparación/alimentación del parlante y requisito del módulo de temperatura.
 - [x] Rastrear CAN/BCM añadido en sensor de combustible; la búsqueda no encontró esas expresiones en el pasaje fuente de sensores. Referencias separadas de CAN y BCM existen en otros contextos.
 - [x] Registrar figuras y triángulos amarillos visibles en las páginas fuente que no están referenciados en los bloques 2.3.2–2.3.6.
-- [ ] Revisar la presentación final y responsive en una captura Chromium M2 cuando exista evidencia disponible.
+- [x] Revisar presentación y responsive en capturas Chromium M2 a 390, 768 y 1366 px (QA-VIS-070).
 
 
 ## M2 — QA-VIS-061/062, botón de pánico y modelos/pines
@@ -1513,12 +1513,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## M2 — QA-VIS-063, marcadores de precaución
 - [x] Comparar triángulos amarillos de páginas fuente 12–13 con el recurso y la regla CSS de M2.
 - [x] Registrar tamaño CSS fijo 34×34 y diferencia de composición del aviso.
-- [ ] Comprobar visualmente en navegador la escala real, alineación y adaptación móvil/escritorio cuando exista captura Chromium.
+- [x] Comprobar visualmente escala, alineación y adaptación móvil/escritorio en capturas Chromium (QA-VIS-070).
 
 
 ## M2 — QA-VIS-064, configuración de instalación estándar
 - [x] Buscar las indicaciones del bloque en todo el HTML fuente convertido; no se localizaron coincidencias.
-- [ ] Contrastar con el DOCX original de la parte correspondiente para confirmar si existe redacción equivalente no reproducida en el HTML convertido.
+- [x] Contrastar el bloque con las extracciones DOCX de las siete partes; QA-VIS-069 delimita la coincidencia parcial de Parte IV, párrafo 155.
 
 
 ## M2 — QA-VIS-065, micrófono y parlante
@@ -1526,7 +1526,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar preparación/aislamiento de uniones, ubicación discreta y condiciones de confidencialidad del micrófono.
 - [x] Contrastar el texto de autorización del servicio con la norma editorial: titular del contrato/persona contratante indicada; no ampliar por iniciativa propia a terceros ni añadir requisitos legales.
 - [x] Confirmar las cuatro asignaciones del parlante (rojo/positivo, negro/GND, blanco/pin 9, azul/pin 10) y los criterios de ubicación.
-- [ ] Revisar en captura Chromium las posiciones, tamaños y correspondencia de las figuras fuente de estos periféricos; inventario de ausencias ya registrado en QA-VIS-057/060.
+- [x] Revisar posición y presentación en Chromium; la ausencia de figuras fuente en M2 se confirma en QA-VIS-070 y permanece registrada en QA-VIS-057/060.
 
 
 ## M2 — QA-VIS-066, figuras de parlante, buzzer y sensores
@@ -1539,17 +1539,27 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar conductores y referencia de salida del buzzer con fuente p.15.
 - [x] Confirmar módulo adicional/configuración del sensor de temperatura; fuente no define pinout en este apartado.
 - [x] Confirmar compatibilidad descrita para sensores de combustible (GV300W/GV310LAU), baja frecuencia y variabilidad de instalación.
-- [ ] Validar visualmente en navegador los bloques y figuras en sus viewports correspondientes cuando exista captura Chromium.
+- [x] Validar visualmente bloques y figuras en 390, 768 y 1366 px; figuras fuente ausentes permanecen registradas (QA-VIS-070).
 
 
 ## M2 — QA-VIS-068, figuras de identificación de modelos
 - [x] Comparar página fuente 9 con recursos web de modelos; registrar inversión del orden CalAmp/GMT100.
 - [x] Confirmar correspondencia de GV300W, GV310LAU, GV58LAU y GV75W de fuente p.10 con recursos web.
-- [ ] Revisar tamaño, alineación y responsive de las figuras en captura Chromium móvil/escritorio.
+- [x] Revisar tamaño, alineación y responsive de las figuras en capturas Chromium móvil/escritorio (QA-VIS-070).
 
 
 ## M2 — QA-VIS-069, verificación DOCX del bloque de configuración estándar
 - [x] Revisar las extracciones textuales de las siete partes DOCX originales.
 - [x] Confirmar ausencia de las instrucciones generales de medir antes de cortar, corte diagonal de conductores no utilizados y longitud de reserva.
 - [x] Delimitar coincidencia parcial de Parte IV, párrafo 155, al cable del botón de pánico.
-- [ ] Comparación visual renderizada móvil/escritorio pendiente; no sustituir por extracción textual o inspección estática.
+- [x] Comparación visual renderizada móvil/escritorio completada con fuente HTML/PDF y web M2; Word Parte I páginas 10–15 también renderizadas (QA-VIS-070).
+
+
+## M2 — QA-VIS-070, inspección visual renderizada completa
+- [x] Renderizar fuente HTML/PDF índices 9–13, 55–57 y 84–90; verificar 918×1188 px y carga de imágenes de fondo.
+- [x] Renderizar Word Parte I páginas 10–15 correspondientes a párrafos 199–285; salida 1102×1426 px.
+- [x] Capturar manual web M2 a 390×844, 768×1024 y 1366×900 con cuatro acordeones expandidos.
+- [x] Verificar 21 imágenes cargadas, cero rotas, cero alt ausentes, cero overflow y cero errores JS/consola.
+- [x] Comparar modelos, pines, botón de pánico y periféricos; actualizar trazabilidad sin duplicar QA-VIS-057/059/061/066/068.
+- [x] Registrar solapamiento del botón sticky «Contenido» con encabezado 2.3.6 en móvil/tablet.
+- [ ] Corregir el solapamiento y las diferencias visuales registradas en fase posterior autorizada; no modificar durante auditoría.

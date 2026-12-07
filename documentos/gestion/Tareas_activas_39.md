@@ -11,14 +11,14 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 
 ### Estado
 - **M1: CERRADO — QA-VIS-055.** Comparados introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido páginas 5–9. Los hallazgos QA-VIS-001/002/003/004/024/025/029/032/033/034/041/044 y verificaciones Beta conservan sus estados individuales; no bloquean el cierre visual.
-- **M2: EN CURSO — QA-VIS-056–068.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
-- **Limitación M2:** no hay captura Chromium renderizada de M2 en la evidencia consultada. No afirmar posición final, escala CSS ni responsive. Continuar con DOCX/PDF y las secciones restantes para completar el cotejo.
+- **M2: CERRADO — QA-VIS-070.** Comparación visual renderizada de fuente HTML/PDF (índices 9–13, 55–57 y 84–90), Word Parte I (páginas 10–15) y web M2 en 390/768/1366 px. Los hallazgos QA-VIS-056–070 permanecen trazados para corrección posterior.
+- **Resultado M2:** la limitación de captura quedó resuelta. El render permitió verificar responsive, imágenes, acordeones y solapamiento del control sticky. Las diferencias pendientes no bloquean el cierre visual conforme al criterio de esta tarea.
 
 ### Próximos pasos
-1. Completar el cotejo de M2 2.2 (modelos/pines) con PDF, Word y HTML convertido, incluidos recortes de etiquetas y tabla de pines.
-2. Continuar con M2 2.3 (periféricos: botón de pánico, antena, micrófono, parlante, buzzer y sensores) y verificar procedencia, orden y ubicación de cada figura.
-3. Obtener una vista renderizada de M2 móvil/escritorio mediante un método disponible; si no es posible, dejar la posición responsive expresamente pendiente y seguir auditando los recursos comparables.
-4. Registrar hallazgos en el único archivo de auditoría, actualizar Beta y checkpoint y continuar al siguiente bloque sin detenerse.
+1. M2 cerrado mediante QA-VIS-070; no corregir hallazgos durante la fase observacional.
+2. Continuar con M3: completar comparación visual renderizada de PDF/HTML, DOCX Parte II y manual web; verificar recepción, inspección del vehículo, encendido, baterías y voltaje.
+3. Revalidar QA-VIS-010–013 y QA-VIS-042 contra las fuentes y el estado actual, sin copiar conclusiones no verificadas.
+4. Registrar hallazgos nuevos en la auditoría única, actualizar Beta y checkpoint y continuar al siguiente módulo.
 
 ### Restricciones
 - No aplicar correcciones ni cambios productivos durante esta fase.
@@ -74,3 +74,7 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - El bloque posterior a 2.3.1 recomienda medir antes de cortar, cortar en diagonal los conductores no usados y conservar longitud de reserva.
 - No se encontraron coincidencias ni variantes textuales en todo el HTML fuente convertido. Pendiente cotejo DOCX para descartar redacción alternativa.
 - Mantener el contenido sin cambios hasta completar la evidencia; M2 continúa en auditoría.
+
+
+### Actualización de estado — cierre visual M2 (2026-12-07)
+M2 quedó cerrado mediante QA-VIS-070. La captura Chromium y el render de fuentes se obtuvieron con el flujo auxiliar QA; los hallazgos quedan para corrección posterior. La siguiente etapa secuencial es M3.

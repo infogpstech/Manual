@@ -2396,3 +2396,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se localizaron las instrucciones generales de medir antes de cortar, cortar en diagonal conductores no utilizados ni conservar longitud de reserva.
 - La coincidencia de Parte IV, párrafo 155, se limita al cable del botón de pánico y no respalda el bloque general.
 - Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-070: cierre de inspección visual renderizada M2
+- Se renderizaron 15 páginas del HTML convertido del PDF (índices 9–13, 55–57 y 84–90) con Chromium a 918×1188 px, y Word Parte I páginas 10–15 a 1102×1426 px mediante LibreOffice/PyMuPDF.
+- Se capturó M2 web a 390×844, 768×1024 y 1366×900. Los cuatro acordeones quedaron expandidos; 21 imágenes cargaron; no hubo imágenes rotas, alt ausentes, overflow horizontal ni errores JS/consola.
+- Se confirmó solapamiento del botón sticky «Contenido» con el encabezado 2.3.6 en móvil y tablet. Se mantienen los hallazgos de orden CalAmp/GMT100, tablas de pines, botón de pánico y ausencia de figuras periféricas ya trazados.
+- Se registró que 2.4 CAN/LIN no tiene sección fuente equivalente identificada; la fuente solo contiene menciones aisladas de CAN/BCM en otros contextos.
+- Artefactos: run 47936007594; web ID 16112901093 (SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed); Word ID 16111492718 (SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84).
+- M2 queda cerrado en fase observacional. No se modificó código, contenido ni recursos productivos; las correcciones quedan para fase posterior autorizada.

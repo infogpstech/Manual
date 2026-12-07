@@ -444,3 +444,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Las siete extracciones DOCX (artefacto run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19) no contienen las instrucciones generales del bloque «Configuración de instalación estándar».
 - Parte IV, párr.155, solo recomienda elegir la ubicación del botón de pánico antes de cortar/ajustar el cable de ese pulsador; no respalda el bloque general.
 - QA-VIS-064 complementado. Sin cambios web. Cierre M2 pendiente únicamente de evidencia visual renderizada móvil/escritorio, no de corregir hallazgos.
+
+
+## Cierre visual de M2 y continuidad M3 (2026-12-07)
+- M2 se cierra en auditoría visual mediante QA-VIS-070. Evidencia PDF/HTML: 15 páginas renderizadas (índices 9–13, 55–57 y 84–90); evidencia Word: Parte I páginas 10–15; evidencia web: 390, 768 y 1366 px.
+- Se confirma responsive sin overflow horizontal, carga correcta de 21 imágenes y cuatro acordeones expandidos. Se registra el solapamiento sticky del control «Contenido» con el encabezado 2.3.6 en móvil/tablet.
+- Los hallazgos permanecen en la auditoría única y no se corrigen durante esta fase.
+- Siguiente módulo: M3, fuente PDF pp.20–35 y DOCX Parte II, con QA-VIS-010–013 y QA-VIS-042 como antecedentes a revalidar.

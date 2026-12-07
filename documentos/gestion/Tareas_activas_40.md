@@ -9,7 +9,7 @@
 
 ### Estado
 - **M1: CERRADO — QA-VIS-055.** Hallazgos abiertos permanecen en sus registros individuales y no bloquean el cierre visual.
-- **M2: EN CURSO — QA-VIS-056–068.** Comparados los bloques de modelos y periféricos descritos en las entradas QA-VIS-056–068. Falta consolidar la evidencia de todas las secciones y no existe captura Chromium renderizada; no afirmar responsive ni posición final.
+- **M2: CERRADO — QA-VIS-070.** Se completó la comparación visual renderizada de M2 2.1–2.4 con fuente HTML/PDF y Word Parte I en los bloques correspondientes, más capturas web a 390, 768 y 1366 px. Los hallazgos permanecen para la fase de corrección autorizada; no bloquearon el cierre de auditoría.
 
 ### Continuación de hallazgos recientes
 ### QA-VIS-065 — micrófono y parlante M2 2.3.3–2.3.4 (2026-12-07)
@@ -44,4 +44,11 @@
 - No se localizaron las instrucciones generales de medir antes de cortar, cortar en diagonal conductores no utilizados ni conservar longitud de reserva.
 - Parte IV, párrafo 155, solo recomienda elegir la ubicación del botón de pánico antes de cortar/ajustar el cable del pulsador; no respalda el bloque general.
 - QA-VIS-064 queda complementado. No modificar el bloque durante auditoría.
-- Pendiente M2: inspección visual renderizada móvil/escritorio de posición, escala, flujo, recortes y responsive.
+- Cierre M2: QA-VIS-070 documenta renders HTML/PDF (índices 9–13, 55–57 y 84–90), Word Parte I (páginas 10–15) y web M2 (390/768/1366 px). Se confirmó solapamiento del botón sticky «Contenido» con el encabezado 2.3.6 en móvil/tablet; no se corrigió durante auditoría.
+
+
+### QA-VIS-070 — cierre visual de M2 (2026-12-07)
+- Fuente HTML/PDF: 15 páginas renderizadas (índices 9–13, 55–57, 84–90), 918×1188 px; Word Parte I páginas 10–15, 1102×1426 px.
+- Web M2: capturas 390×844, 768×1024 y 1366×900; cuatro acordeones abiertos; 21 imágenes cargadas; cero rotas/sin alt, cero overflow y cero errores JS/consola.
+- Solapamiento sticky confirmado en móvil/tablet entre «Contenido» y encabezado 2.3.6. Las diferencias de orden, figuras ausentes y texto justificado/guionado quedan registradas.
+- M2 queda CERRADO en fase observacional. Siguiente módulo: M3, con QA-VIS-010–013 y QA-VIS-042 como antecedentes a revalidar.
