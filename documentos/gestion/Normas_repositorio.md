@@ -157,3 +157,24 @@ Además del cotejo textual, la auditoría debe revisar y registrar de forma expl
 Cada hallazgo debe identificar: ID único; módulo y apartado; ubicación exacta en web; fuente PDF (página/figura) y Word (parte, página/párrafo/figura) cuando aplique; nombre de archivo del recurso; tipo (imagen/icono/diagrama/texto/título/navegación); dimensiones fuente y web; relación de aspecto; posición/alineación; ajuste de texto; viewport; descripción objetiva; impacto; clasificación (omisión, alteración, desplazamiento, escala, iconografía, navegación, metatexto, redundancia u otro); estado y recomendación para fase posterior. Si un dato no existe en la fuente o no puede medirse, registrar «no disponible» y explicar por qué.
 
 La auditoría sigue siendo exclusivamente de observación, cotejo y registro. Estos requisitos no autorizan a editar el contenido, las imágenes, los iconos, la navegación, los estilos ni el código del manual. Las correcciones se reservan para la fase posterior con autorización expresa.
+
+
+### Norma editorial e iconográfica adicional — referencias visuales, triángulos y Lock/Unlock (2026-12-07)
+
+**Referencias visuales**
+- Todas las imágenes incorporadas en el repositorio del manual tienen la función de referencia visual. Por ello, no debe explicarse esa función en títulos, subtítulos, encabezados, pies ni rótulos del manual web.
+- Expresiones como «Imágenes para referencia visual», «Imagen para referencia visual», «Imágenes de referencia» y equivalentes se consideran innecesarias y deben retirarse del manual web en la fase de corrección autorizada. No se trata solo de una redundancia estilística: esa etiqueta no debe formar parte del contenido publicado.
+- La regla no ordena retirar las imágenes ni sus pies técnicos útiles. Se conserva cualquier título o pie que identifique el objeto, componente, procedimiento o detalle técnico mostrado.
+
+**Iconografía de notas y advertencias**
+- Utilizar el triángulo amarillo para una nota importante que requiere la atención del técnico o usuario, pero cuya omisión no representa por sí misma el riesgo de daño al sistema eléctrico del vehículo.
+- Utilizar el triángulo rojo para una advertencia de seguridad cuyo incumplimiento u omisión puede causar daños en el sistema eléctrico del vehículo.
+- No intercambiar los significados ni aplicar el color por decoración. La clasificación depende del contexto y de la consecuencia técnica descrita.
+- En el inventario actual, `assets/images/warning_icon.png` corresponde al triángulo amarillo (verificado visualmente). `assets/images/warning_icon1.png` es el segundo recurso de triángulo; se registra para la categoría roja conforme al criterio indicado por el responsable. Al revisar el uso, confirmar que el contexto del bloque coincide con la categoría.
+- Durante esta auditoría solo se registran usos incorrectos o pendientes de clasificación; no sustituir recursos ni editar HTML/CSS.
+
+**Iconos Lock y Unlock**
+- Lock y Unlock son dos iconos independientes y deben representarse con sus respectivos archivos, no con una misma imagen reutilizada ni con un icono genérico.
+- Recursos identificados en `assets/images`: `m7_sleep_mode_locks.png` para Lock y `m7_sleep_mode_unlocks.png` para Unlock.
+- En cada aparición, comprobar correspondencia semántica, ubicación dentro del texto, tamaño, proporción, alineación y legibilidad en móvil/escritorio. No confundir estos iconos con fotografías o figuras didácticas.
+- Estas reglas son normativas para las próximas auditorías y para la futura fase de corrección. La fase actual sigue siendo exclusivamente de observación, cotejo y registro; no autoriza cambios productivos.
