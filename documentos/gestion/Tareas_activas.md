@@ -2176,3 +2176,6 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-V-001.md`.
 - Plan: `Plan_MAN-PARIDAD-PARTE-V-001.md`.
 - Estado: auditoría iniciada; sin cambios de contenido en módulos.
+
+
+- **Medio visual pendiente:** Parte V, image28.png, párrafo 246; 2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`. Extraer e inspeccionar antes de decidir su integración en M7.

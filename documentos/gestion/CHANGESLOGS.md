@@ -1832,3 +1832,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (inicio de auditoría)
 - Se registra el triage de Parte V: 124 bloques, con 24 candidatos POSIBLE_OMISION para revisión prioritaria.
 - Se documentan destinos M1/M2/M3/M4/M7 y riesgos de procedimientos de bomba, Push Start, BCM y motocicletas.
+
+
+## 2026-12-07 — QA responsive M7 (run 47827519079)
+- HTML5 conformance, axe-core WCAG y navegación/teclado finalizaron correctamente.
+- Chromium responsive falló: 149 ejecuciones, 32 incidencias; el log resumido no incluye detalle individual.
+- Se registra el resultado sin atribuirlo a image35; revisar reporte de forma selectiva antes de proponer correcciones.

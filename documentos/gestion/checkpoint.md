@@ -2075,3 +2075,12 @@
 - Parte V: 124 bloques en artefacto de paridad; 24 POSIBLE_OMISION, 70 REVISAR_PARAFRASIS, 28 PROBABLEMENTE_PRESENTE y 2 EXACTO.
 - Prioridad: revisar 24 POSIBLE_OMISION, contrastar M1/M2/M3/M4/M7 y evaluar medios faltantes.
 - No modificar contenido fuente hasta completar auditoría de cada candidato y verificar restricciones OEM/seguridad.
+
+
+## MAN-CP-QA-VISUAL-M7-001 — resultado de QA responsive (2026-12-07)
+- Run `47827519079` sobre commit `5a362b29a126ff03ff9f23211a8665560fae3154`: FAILED; 149 ejecuciones y 32 incidencias reportadas por el job Chromium responsive.
+- HTML5 conformance run `47827519013`: SUCCESS.
+- Navegación/teclado: SUCCESS; axe-core WCAG: SUCCESS.
+- El log resumido no enumera las 32 incidencias individualmente; no se atribuyen a image35 ni se declara que sean solo errores externos.
+- Pages run `47827516681`: SUCCESS.
+- Pendiente: revisar el reporte de QA de forma selectiva y crear correcciones independientes según incidencias confirmadas; no descargar el artefacto de 388 MB sin necesidad justificada.

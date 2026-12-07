@@ -8,3 +8,8 @@
 6. Actualizar auditoría, tarea, Beta, changelog y checkpoint; ejecutar revisión focalizada y continuar con la siguiente brecha.
 
 **Estado:** triage iniciado; sin cambios de contenido en módulos.
+
+
+## Medio visual image28
+- Extraer `word/media/image28.png` del DOCX Parte V, verificando SHA-256, tamaño y contexto OOXML del párrafo 246.
+- Inspeccionar la fotografía y comparar con los assets actuales de M7; integrar solo si no existe equivalencia y su contexto está confirmado.

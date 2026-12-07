@@ -42,3 +42,11 @@ Revisar primero los 24 candidatos `POSIBLE_OMISION`, comparar con el HTML actual
 - El bloque 88 no se debe publicar como regla general: la capacidad de impedir el arranque depende del circuito exacto y de la arquitectura del vehículo.
 
 **Estado:** auditoría iniciada; revisión individual de candidatos y medios visuales pendiente.
+
+
+## Hallazgo visual asociado al candidato 105 — 2026-12-07
+- Contexto OOXML de Parte V, párrafo 246: `word/media/image28.png`.
+- Contexto: fotografía relacionada con la localización de la salida del botón Kill Switch en el arnés principal de una Yamaha WR155.
+- Tamaño: 2,529,195 bytes; SHA-256: `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
+- El texto de M7 ya describe localizar la salida y seguir su recorrido hacia CDI/ECU, pero la correspondencia visual de image28 y su posible equivalencia con los recursos actuales aún no se ha inspeccionado.
+- Acción: extracción selectiva e inspección visual antes de decidir integración; no insertar hasta confirmar original, contexto y duplicados.
