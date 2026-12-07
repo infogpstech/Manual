@@ -992,3 +992,29 @@ La búsqueda adicional del árbol Git recursivo confirma que los documentos fuen
 **Corrección de alcance respecto a QA-VIS-031:** la anotación anterior sobre que la búsqueda en la biblioteca no recuperó los originales se refería únicamente a la biblioteca personal; no significa que los originales no existan en el repositorio. Los originales están disponibles en GitHub. La limitación real que persiste es la obtención de sus bytes/renderizados en el entorno de inspección: el conector GitHub permite consultar texto, pero rechaza los PDF binarios como UTF-8 y la descarga directa del raw no quedó habilitada en esta sesión. El artefacto de extracción sí contiene texto e inventario de medios, pero no las páginas fuente renderizadas M1. Se continúa buscando un método automatizado/local que use los archivos ya versionados, sin pedir intervención al responsable y sin modificar el manual ni las fuentes.
 
 No se debe volver a afirmar que los documentos fuente faltan del repositorio. Mantener pendiente únicamente el renderizado de PDF pp.5–8 y páginas Word que contienen Parte I párrs.109–182 para completar el cotejo visual lado a lado.
+
+
+### QA-VIS-035 — criterio editorial obligatorio para rótulos de imágenes (2026-12-07)
+
+**Requisito aclarado por el responsable:** no deben aparecer en el manual web títulos, subtítulos, encabezados o rótulos como «Imágenes para referencia visual», «Imagen para referencia visual» ni expresiones equivalentes. Todas las imágenes del repositorio ya cumplen la función de referencia visual; anunciar esa función no aporta información y ese rótulo debe retirarse en una fase de corrección posterior. No se debe interpretar como instrucción para retirar las imágenes ni los pies que identifiquen contenido técnico.
+
+- **Tipo:** criterio editorial obligatorio / metatexto innecesario.
+- **Alcance:** todos los módulos y apartados del manual web.
+- **Tratamiento de auditoría:** localizar y registrar cada aparición con ubicación exacta y texto literal. No eliminarla durante esta fase.
+- **Criterio de aceptación futuro:** no queda ningún encabezado o subtítulo que anuncie «referencia visual»; las imágenes técnicas y sus pies descriptivos útiles permanecen.
+
+### Norma iconográfica registrada para auditorías siguientes (2026-12-07)
+
+**Triángulos de nota importante y advertencia**
+- Amarillo: nota importante que requiere atención del técnico/usuario, sin que ignorarla implique por sí misma daño al sistema eléctrico del vehículo.
+- Rojo: advertencia cuya omisión o incumplimiento puede causar daños al sistema eléctrico del vehículo.
+- Recurso amarillo verificado visualmente: `assets/images/warning_icon.png`.
+- Segundo recurso de triángulo: `assets/images/warning_icon1.png`, asociado al tratamiento rojo conforme al criterio del responsable. La clasificación de cada bloque debe basarse en su consecuencia técnica, no en el color que actualmente tenga.
+- QA-VIS-032 permanece como observación: M1 usa el mismo triángulo amarillo en «REGLA DE FUSIBLES» e «Importante: la ubicación no es universal». La regla recién aclarada permite distinguir su importancia; todavía debe evaluarse el contenido concreto de cada aviso y registrar el uso correcto o incorrecto, sin corregirlo ahora.
+
+**Lock y Unlock**
+- Se verificaron en el árbol de `assets/images` dos recursos distintos: `m7_sleep_mode_locks.png` (Lock) y `m7_sleep_mode_unlocks.png` (Unlock).
+- Son iconos independientes; cada función debe utilizar su imagen específica. No reutilizar una sola imagen para ambas funciones ni sustituirlas por emoji/glifo genérico.
+- En los módulos siguientes, registrar archivo exacto, significado, posición en frase, tamaño/proporción, alineación y comportamiento responsive. M1 en el tramo ya revisado no contiene estos iconos en línea.
+
+**Límite de esta fase:** estos criterios se incorporan como normas para la auditoría y la corrección futura. No se ha modificado ningún módulo, imagen, estilo ni recurso productivo.
