@@ -198,3 +198,10 @@
 - La comparación visual lado a lado no pudo ejecutarse: sin navegador/capturas renderizadas del manual ni render de páginas PDF/Word en esta conexión. Extracción de texto, HTML o inventario no se contabilizan como prueba visual.
 - Pendiente obtener evidencia visual y cotejar orden, alineación, proporciones, legibilidad, márgenes, listas, advertencias e iconos y tabla de glosario.
 - No se modificó ningún archivo productivo del manual. M1 permanece abierto; M2 no inicia hasta completar auditoría visual.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-031, evidencia web M1 recuperada desde CI (2026-12-07)
+- Se recuperó el artefacto `qa-visual-manual-303` del workflow Chromium/Playwright (run 47858867300; commit 77d4caf), con capturas de M1 en 320, 360, 390, 430, 768, 850, 1024 y 1440 px.
+- En los ocho viewports: HTTP 200, sin overflow horizontal, dos imágenes cargadas, cero imágenes rotas/sin alt y cero errores JS/consola.
+- El render web sí está disponible; queda pendiente conseguir renders de PDF pp.5–8 y Word Parte I párrs.109–182 para comparar visualmente lado a lado. La extracción textual/inventario no sustituye esos renders.
+- La comparación entre el commit capturado y HEAD actual confirma que los cambios posteriores fueron documentales; no cambió el contenido productivo M1. Sin cambios en código/activos. M1 abierto; M2 bloqueado.
