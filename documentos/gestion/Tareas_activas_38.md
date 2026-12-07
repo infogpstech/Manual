@@ -283,3 +283,9 @@
 - Se confirma presencia del bloque introductorio, presaberes, competencias y glosario al final. No hay figuras didácticas fuente en PDF pp.5–8/Word párrs.109–182; triángulos web son iconos, no sustitutos de figuras.
 - Diferencias existentes QA-VIS-002/003/004/034 quedan sustentadas con evidencia visual: «Triangulación» vs «Trilateración», ampliaciones de presaberes, título 1.3 más extenso y glosario web en tabla con siete entradas adicionales y definiciones que requieren cotejo.
 - **Estado:** este bloque visual queda cotejado; M1 NO está cerrado. Siguiente: render y cotejo visual de 1.2.1–1.2.10 contra PDF pp.7, 32–33 y DOCX Partes III/VI/VII en rangos registrados en QA-VIS-039. M2 sigue bloqueado. Sin cambios productivos.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — preparación del render M1 1.2
+- El workflow separado no inició ejecución en el primer push; se integró el job como segundo job de `.github/workflows/qa-source-visual-m1.yml`, que ya tiene ejecución exitosa comprobada.
+- Fuentes previstas: PDF pp.32–33; Parte III párrs.53–64,106–107,204–217,241–259; Parte VI 108–170; Parte VII 159–163,209–210,825–877,1072–1075,1222–1230,1266–1291.
+- El siguiente commit documental activa el flujo combinado. No cerrar M1 ni comenzar M2 hasta comparar las páginas renderizadas con la web.

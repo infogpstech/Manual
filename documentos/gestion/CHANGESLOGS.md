@@ -2207,3 +2207,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se resolvió el renderizado de Word mediante lectura XML directa y conversión LibreOffice; run 47893102337 SUCCESS, artifact 16091319603.
 - Se compararon PDF pp.5–8, Word Parte I páginas 6–9 y capturas web M1 desktop 1440/móvil 390. No hay figuras didácticas fuente en el tramo; introducción, presaberes, competencias y glosario están presentes. Se mantienen diferencias de texto/definiciones ya registradas en QA-VIS-002/003/004/034.
 - Próxima etapa: cotejo visual de M1 1.2.1–1.2.10 con PDF pp.7,32–33 y DOCX Partes III/VI/VII. M1 abierto; M2 bloqueado. Sin cambios productivos.
+
+
+## 2026-12-07 — consolidación del workflow de renders M1
+- El flujo independiente de fuentes eléctricas no generó ejecución en su primer push; se integró como segundo job del workflow M1 ya registrado para asegurar ejecución y trazabilidad.
+- Se añadieron los DOCX Partes III/VI/VII a los filtros y se preparó el render PDF pp.32–33 y párrafos mapeados de 1.2. Se eliminará el workflow duplicado no ejecutado.

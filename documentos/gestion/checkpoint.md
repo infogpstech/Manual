@@ -451,3 +451,9 @@
 - Se inspeccionaron visualmente renders PDF pp.5–8, Word Parte I páginas 6–9 y capturas web M1 desktop 1440 y móvil 390. QA-VIS-039 documenta el cotejo. En ese tramo no hay figuras didácticas fuente; el texto principal está presente; se confirman visualmente las diferencias editoriales ya registradas en QA-VIS-002/003/004/034. M1 sigue abierto.
 - Siguiente etapa obligatoria: M1 1.2.1–1.2.10. Renderizar PDF pp.32–33 y DOCX Parte III párrs.53–64,106–107,204–217,241–259; Parte VI 108–170; Parte VII 159–163,209–210,825–877,1072–1075,1222–1230,1266–1291. Comparar con web 1.2 a escritorio/móvil; no pasar a M2.
 - Sin modificaciones productivas ni a documentos fuente. Herramientas auxiliares QA únicamente en rama de trabajo.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-MERGE-040 (2026-12-07)
+- El workflow auxiliar separado para M1 1.2 no generó ejecución en el push de prueba; solo se inició Pages. Para evitar depender de un workflow recién agregado, se integra el job de render eléctrico como segundo job del workflow ya registrado y ejecutado `.github/workflows/qa-source-visual-m1.yml`.
+- Se amplían sus filtros a las fuentes Word Partes III, VI y VII. El nuevo job renderiza PDF pp.32–33 y fragmentos DOCX de los rangos registrados en QA-VIS-039. Se corrigen escapes del script para normalización de texto y saltos de línea.
+- Se retira el workflow separado no ejecutado. El próximo push de checkpoint debe activar ambos jobs en el workflow conocido. M1 sigue abierto; M2 bloqueado.
