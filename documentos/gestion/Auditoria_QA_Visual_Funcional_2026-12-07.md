@@ -899,3 +899,21 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 **Hallazgo/pendiente registrado:** obtener vista renderizada del manual M1 y de las páginas fuente PDF 5–8 (y Word Parte I, párrafos 109–182) para efectuar comparación visual directa. Revisar específicamente el flujo de los bloques, las cajas de advertencia y los iconos, el formato de listas y la tabla del glosario. No asignar estado PASS visual hasta disponer de evidencia visual comparativa.
 
 **Restricción aplicada:** no se modificó HTML, CSS, JavaScript, imágenes, contenido ni estructura del manual. No se ejecutó corrección alguna. El bloque queda documentalmente cotejado, pero visualmente pendiente. M1 no puede cerrarse ni habilita el inicio de M2 mientras este control visual y los demás pendientes permanezcan sin resolver.
+
+
+## 11. Evidencia de renderizado real recuperada desde GitHub Actions — M1 (2026-12-07)
+
+### QA-VIS-031 — capturas reales del manual web M1 disponibles; paridad con fuente aún pendiente
+
+- **Alcance:** renderizado de `modulos/modulo1.html` en Chromium mediante Playwright, sin modificar el manual.
+- **Ejecución:** workflow `QA visual responsive del manual`, run `47858867300`, commit capturado `77d4caf380e859a52d523e4957a4957d87caf1c9`, artefacto `qa-visual-manual-303` (ID `16077667877`). Informe asociado: `resultados-qa-visual/report.md` y `report.json`.
+- **Cobertura M1:** ocho viewports de 320, 360, 390, 430, 768, 850, 1024 y 1440 px de ancho, altura de viewport 900 px. Las ocho respuestas fueron HTTP 200; el ancho del documento coincidió con el viewport; no se detectó desbordamiento horizontal; se cargaron dos imágenes; cero imágenes rotas; cero imágenes sin texto alternativo; cero errores JavaScript y cero errores de consola.
+- **Inspección de capturas:** en móvil se observa la navegación compacta y el contenido de M1 en una columna; en escritorio se observa el panel lateral junto al área principal. Se distinguen el propósito, los bloques 1.1, 1.2, 1.3 y la tabla 1.4; los dos recursos gráficos del bloque son iconos triangulares de advertencia. En las capturas revisadas no se aprecia recorte lateral ni desbordamiento del contenido.
+- **Vigencia del render:** la comparación Git entre el commit capturado y HEAD actual `892099d2a67d7de7374de204753bbcd9d5eb16c2` muestra únicamente cambios en documentación/gestión y eliminación de informes históricos; no se modificaron módulos, CSS, JavaScript ni assets productivos. Por tanto, las capturas representan el mismo contenido productivo que la rama actual para M1.
+- **Alcance de la evidencia:** esta ejecución acredita el renderizado web y el comportamiento responsive automatizado de M1 en los anchos indicados. No acredita por sí sola paridad con el PDF/Word ni reemplaza la comparación de sus páginas renderizadas.
+- **Evidencia fuente disponible:** el artefacto `fuentes-extraidas.zip` contiene el texto extraído del PDF y DOCX, medios extraídos de las siete partes y renders selectivos del PDF para páginas 41, 42, 67, 68, 72 y 73. No contiene renders de PDF pp.5–8 ni páginas renderizadas del Word Parte I para párrs.109–182. El inventario de medios de Parte I sigue indicando que las dos imágenes detectadas pertenecen a los párrafos preliminares 1 y 3, no al cuerpo de M1.
+- **Estado:** evidencia visual web OBTENIDA; comparación visual lado a lado web vs PDF/Word PENDIENTE por ausencia de renders de las páginas fuente correspondientes. No declarar paridad ni PASS visual global de M1. Mantener M1 abierto y M2 bloqueado.
+- **Siguiente comprobación:** aprovechar el render web recuperado como referencia estable; obtener/renderizar internamente las páginas fuente 5–8 del PDF y las páginas Word que contienen los párrafos 109–182, y completar el cotejo de márgenes, jerarquía, alineación, interlineado, espaciado, listas, tabla, iconos y ubicación. No modificar fuentes ni manual durante la auditoría.
+- **Restricción aplicada:** no se modificó HTML, CSS, JavaScript, imágenes, contenido, estructura ni recursos productivos.
+
+**Nota de actualización de QA-VIS-030:** queda superada la limitación anterior respecto a la ausencia de capturas web: ahora sí se dispone de render real M1 generado por CI. Sigue vigente únicamente la falta de renders fuente PDF/Word necesarios para el cotejo visual comparativo completo.
