@@ -259,3 +259,12 @@
 - Triángulo amarillo observado en M1 y M3; triángulo rojo (warning_icon1.png) observado en M2–M9. Clasificar cada bloque por consecuencia técnica: amarillo para nota importante que requiere atención; rojo cuando ignorar la advertencia puede dañar el sistema eléctrico. Las palabras «precaución» o «importante» por sí solas no deciden el color.
 - Lock/Unlock en M7 se corresponden correctamente en HTML: línea 239 usa m7_sleep_mode_locks.png para cierre; línea 343 usa m7_sleep_mode_unlocks.png para apertura. La figura compuesta m7_bloqueo_seguros_iconos.png es independiente.
 - QA-VIS-032 requiere clasificación contextual de los dos avisos M1. La inspección estática no sustituye revisión renderizada de tamaño/alineación responsive. Sin cambios productivos.
+
+ 
+### Prioridad principal — comparación visual de fuentes PDF/Word contra el manual web
+
+- La validación visual renderizada es el trabajo prioritario de cada módulo. Cotejar páginas fuente y web lado a lado para contenido, imágenes, orden, ubicación, escala, proporción, recorte, alineación, pies, títulos, tablas y flujo del texto.
+- HTML/CSS, texto extraído e inventarios solo sirven como apoyo; no sustituyen el cotejo visual.
+- No detenerse ante un bloqueo de acceso/renderizado: probar alternativas técnicas en la misma sesión. Documentar en auditoría y checkpoint la causa, solución, herramientas, comandos, rutas y limitaciones para que la siguiente sesión reutilice el procedimiento.
+- Se creó `.github/workflows/qa-source-visual-m1.yml` para renderizar PDF pp.5–8 y páginas Word relacionadas con párrafos 109–182. Ejecución #47890510692 pendiente de finalizar/inspeccionar.
+- M1 continúa abierto hasta cotejar visualmente las fuentes con capturas web. M2 no debe comenzar antes de cerrar M1.
