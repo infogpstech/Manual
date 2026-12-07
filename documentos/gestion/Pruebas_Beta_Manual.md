@@ -1308,3 +1308,5 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que el panel lateral genere su propia navegación por módulos/subtemas y que el elemento activo siga la sección visible al desplazarse manualmente.
 - [ ] Confirmar que el glosario permanezca al final de cada módulo; no tratar esta ubicación como defecto.
 - [ ] Repetir comprobaciones de navegación, estado activo y apertura/cierre del panel en móvil y escritorio.
+- [ ] M1: comprobar la legibilidad de la tabla del glosario y su desplazamiento horizontal a 360/390/768/1440 px.
+- [ ] M1: verificar que los apartados de conocimientos y glosario mantienen su orden y contenido íntegro al abrir/cerrar los acordeones.

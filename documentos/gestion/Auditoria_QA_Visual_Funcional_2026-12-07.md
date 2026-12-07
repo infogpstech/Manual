@@ -1,7 +1,7 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — auditoría en curso; primer hallazgo confirmado en navegación.
+- **Estado:** ABIERTA — auditoría en curso; hallazgos QA-VIS-001 a QA-VIS-004 registrados.
 - **Inicio:** 2026-12-07.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
@@ -69,7 +69,7 @@ Los siete DOCX representan partes de un mismo manual. No confundir los manuales 
 
 ## 5. Registro de hallazgos
 
-No hay hallazgos registrados todavía. Usar esta estructura:
+Los hallazgos vigentes se detallan a continuación. Mantener esta estructura para los siguientes registros:
 
 ### QA-VIS-XXX — [título breve]
 - **Módulo/sección:**
@@ -139,6 +139,61 @@ Esta aclaración prevalece al evaluar la estructura editorial y evita registrar 
 - **Corrección requerida:** en la fase de implementación, sincronizar el enlace activo con la sección realmente visible, sin romper enlaces profundos, navegación por hash, apertura de acordeones ni comportamiento móvil. No implementar durante esta auditoría.
 - **Dependencias o dudas:** comprobar en navegador la reproducción del estado y definir umbral/orden de prioridad cuando dos secciones estén simultáneamente visibles.
 
-## 10. Próximo paso de auditoría
 
-Completar el cotejo visual y estructural de M1 contra `documentos/fuentes/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador_parte I.docx`, incluyendo secuencia, texto, figuras, dimensiones relativas, recortes y contexto. Después continuar con M2 y las siguientes partes en orden. La conformidad preliminar de la portada/introducción/glosario no equivale al cierre de paridad de contenido.
+## 10. Cotejo de contenido — Módulo 1 / Parte I (2026-12-07)
+
+**Fuentes cotejadas:** `documentos/fuentes/Manual Borrador.pdf`, páginas 5–8; `documentos/fuentes/Manual Borrador_parte I.docx`, párrafos 109–182. El PDF consolidado de `documentos/Manual Borrador.pdf` y el de `documentos/fuentes/Manual Borrador.pdf` comparten el mismo blob. Se verificó la fuente textual y el contexto de medios; no hay referencias a imágenes fuente en los párrafos DOCX 109–182 correspondientes a M1.
+
+### Resultados conformes
+- **Introducción, PDF p. 5:** el texto de `#m1-introduccion` en M1 conserva los cuatro párrafos de la introducción fuente, en el mismo orden y con el mismo sentido. Además, el panel lateral de la portada presenta una síntesis y el enlace «Leer introducción»; la introducción completa se mantiene al inicio de M1.
+- **Presaberes, PDF p. 6:** se conservan los dos párrafos introductorios sobre el sistema de rastreo GPS y el contenido sobre el módulo receptor, antenas GNSS/GSM y plataforma de monitoreo.
+- **Diferenciación de usos:** la distinción fuente entre navegación y rastreo/seguridad aparece en M1, dentro de 1.1.4. El contenido adicional «GPS vs. Rastreador» no sustituye ese bloque.
+- **Ubicación del glosario:** «1.4. Glosario de términos operativos» está al final de M1, conforme a la instrucción editorial del responsable. No es una discrepancia aunque el DOCX ubique los términos antes de las partes posteriores del manual.
+- **Medios fuente:** no se identificaron imágenes en los pasajes fuente de las páginas 5–8/párrafos 109–182. No se registra una omisión gráfica en esos pasajes. Los iconos de advertencia de la sección adicional de fundamentos eléctricos no se consideran sustitutos de figuras fuente de estas páginas.
+
+### QA-VIS-002 — La sección de conocimientos para instalación condensa requisitos fuente
+- **Módulo/sección:** M1, «1.3. Conocimientos y habilidades básicas para la instalación».
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** Parte I DOCX, párrafos 140–163; PDF p. 7, «2. Conocimientos para la instalación de GPS».
+- **Web:** `modulos/modulo1.html`, líneas 316–329.
+- **Viewport/navegador:** cotejo textual estático; revisión visual responsive pendiente.
+- **Evidencia observada:** el bloque web conserva siete competencias, pero condensa o cambia detalles fuente: (1) en fundamentos eléctricos no explicita el flujo de energía, las conexiones seguras ni la prevención de sobrecargas; (2) sustituye la capacidad de operar vehículos manuales y automáticos para pruebas de seguridad/movilidad por conocer precauciones para trabajar con esas transmisiones; (3) generaliza la lista fuente de alicates, desarmadores y pelacables y agrega el probador de línea como herramienta destacada; (4) omite la mención explícita de B+, ACC e ignición como puntos de conexión recomendados por fabricante; (5) cambia la competencia de identificar y resolver fallas durante/después de la instalación y comprobar que los sistemas originales sigan funcionando por reconocer cuándo detener el trabajo y solicitar apoyo. Los puntos de seguridad y comunicación conservan su intención general.
+- **Impacto:** se reduce la precisión de los conocimientos y habilidades que la fuente exige al aspirante a técnico.
+- **Corrección requerida:** recuperar los detalles fuente omitidos y mantener las aclaraciones preventivas como complemento, sin sustituir las competencias originales ni introducir procedimientos nuevos.
+- **Dependencias o dudas:** confirmar que cualquier ampliación técnica respete las normas de seguridad y los procedimientos vigentes.
+
+### QA-VIS-003 — El glosario resume definiciones y cambia un término fuente
+- **Módulo/sección:** M1, «1.4. Glosario de términos operativos».
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** Parte I DOCX, párrafos 166–182; PDF p. 8, «3. Términos y conceptos claves».
+- **Web:** `modulos/modulo1.html`, líneas 334–359.
+- **Viewport/navegador:** cotejo textual estático; tabla responsive pendiente.
+- **Evidencia observada:** la tabla web conserva los conceptos principales, pero varias definiciones pierden datos operativos de la fuente: «Instalación nueva» omite la configuración del dispositivo; «Reinstalación» no menciona validar la vigencia de su configuración técnica; «Revisión preventiva» omite la firmeza de conexiones y los empalmes; «Bloqueo de motor» omite la referencia al relevador y a los circuitos de combustible/ignición; «Botón de pánico» no conserva que la alerta es silenciosa e inmediata y la envía el conductor; «Pruebas manuales» omite el uso del probador de línea y que se realizan antes y después; «Pruebas de plataforma» omite confirmar la ejecución de comandos (cortes/aperturas); «Orden de Trabajo» omite su función de autorización y el registro de materiales/estado final; «Datos de instalación» omite datos de contacto, ubicación, horario y tipo de servicio. Además, el término fuente «Ubicación (Pooling)» aparece como «Consulta de ubicación».
+- **Impacto:** el glosario pierde precisión operativa y deja de conservar algunos términos y atributos definidos en la fuente.
+- **Corrección requerida:** restituir los detalles y el término fuente que falten, manteniendo el glosario al final del módulo. Los conceptos adicionales (GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID) pueden permanecer como entradas complementarias si no desplazan ni alteran los términos originales.
+- **Dependencias o dudas:** ninguna para restituir la información textual; revisar después legibilidad y desplazamiento horizontal de la tabla.
+
+### QA-VIS-004 — Diferencia terminológica en el cálculo de posición satelital
+- **Módulo/sección:** M1, «1.1.2. Fundamentos de Funcionamiento».
+- **Prioridad:** baja.
+- **Estado:** confirmado; decisión técnica pendiente.
+- **Fuente:** Parte I DOCX, párrafo 122; PDF p. 6, donde se utiliza «Triangulación» y se mencionan latitud, longitud y altitud.
+- **Web:** `modulos/modulo1.html`, línea 48.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la web reemplaza el rótulo fuente «Triangulación» por «Trilateración y cálculo de posición», añade una explicación de por qué considera adecuado el segundo término y no explicita la altitud en esa frase.
+- **Impacto:** existe una modificación terminológica y una diferencia de alcance respecto del texto fuente.
+- **Corrección requerida:** mantener la discrepancia documentada y solicitar validación técnica antes de decidir la redacción final. No revertir ni consolidar la corrección terminológica por suposición; conservar la información fuente sobre las coordenadas.
+- **Dependencias o dudas:** aprobación del responsable técnico sobre el término y la formulación que debe publicarse.
+
+## 11. Estado de cobertura de M1
+- **Estructura editorial:** conforme preliminar, incluyendo introducción, navegación y posición final del glosario.
+- **Texto fuente páginas 5–8:** cotejado; hallazgos QA-VIS-002, QA-VIS-003 y QA-VIS-004 registrados.
+- **Medios fuente en páginas 5–8:** no se identificaron imágenes fuente en los pasajes correspondientes.
+- **Navegación dinámica:** QA-VIS-001 confirmado por inspección estática.
+- **Inspección visual en navegador y responsive móvil/escritorio:** pendiente.
+- **Cobertura de Parte I completa:** no cerrada; el resto de Parte I se cotejará con los módulos de destino (incluidos M2 y M5) según la secuencia del manual.
+
+## 12. Próximo paso de auditoría
+Continuar con el cotejo de M2 contra las secciones correspondientes de Parte I y las páginas del PDF, incluyendo modelos, funcionalidades, tablas, pines e imágenes. Mantener separados los hallazgos de M1 ya confirmados y las validaciones de navegador pendientes.

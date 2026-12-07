@@ -28,8 +28,9 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - [ ] Continuar el análisis de estructura módulo por módulo.
 
 ### Fase B — paridad de contenido y medios
-- [ ] Cotejar M1 con PDF y DOCX Parte I: texto, orden, figuras, formularios, dimensiones relativas, recortes y ubicación.
-- [ ] Repetir para M2–M10 con sus fuentes correspondientes.
+- [x] Cotejar M1 con PDF pp. 5–8 y DOCX Parte I párrafos 109–182: introducción, presaberes, conocimientos y glosario; registrar QA-VIS-002/003/004. Medios fuente de esos pasajes: ninguno identificado.
+- [ ] Completar cotejo de los demás bloques de Parte I en sus módulos de destino; M1 no cierra la paridad integral de Parte I.
+- [ ] Continuar con M2 y repetir para M3–M10 con sus fuentes correspondientes.
 - [ ] Mantener M11/M12 como manuales complementarios diferenciados.
 - [ ] Clasificar cada recurso como icono, fotografía, infografía, diagrama, formulario u otro.
 - [ ] Registrar toda omisión, duplicación o diferencia confirmada con evidencia precisa.
@@ -44,6 +45,14 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - [ ] Completar el cotejo de las siete partes y PDF.
 - [ ] Consolidar hallazgos y correcciones requeridas en el único informe.
 - [ ] Cerrar solo cuando cada área tenga evidencia y estado explícito.
+
+## Avance de M1 (2026-12-07)
+- Introducción PDF p. 5: coincide con el bloque introductorio web.
+- Presaberes PDF p. 6: contenido principal conservado; se registra una diferencia terminológica en «Triangulación/Trilateración».
+- Conocimientos PDF p. 7: se registran condensaciones/omisiones en QA-VIS-002.
+- Glosario PDF p. 8: se registran definiciones abreviadas y cambio de «Ubicación (Pooling)» en QA-VIS-003; la ubicación del glosario al final de M1 es correcta.
+- No se identificaron imágenes fuente en los pasajes de M1 cotejados.
+- Pruebas de navegador y responsive pendientes.
 
 ## Restricciones
 - No modificar HTML, CSS, JavaScript ni recursos productivos durante la auditoría.

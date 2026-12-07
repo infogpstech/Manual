@@ -1,33 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — inspección de 31 medios (2026-12-07)
-- HEAD de inicio: `f3c9d3651070a68dc2340132a1910c81e1bc82e9`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
-- Artefacto selectivo: run `47815186048`, artifact `16058340387`, 31 imágenes originales de Parte V.
-- Confirmadas coincidencias SHA exactas con assets para image4, image10–13, image18–19, image22–24 y image25–29. image28 es la Yamaha WR155 ya integrada; image29 QR se decodifica a `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`, video ya enlazado en M7.
-- Coincidencias de tamaño/contexto: image1–3 Push Start; image8–9 fusilera/BAIC X55; image20–21 Toyota Tacoma/Buick Envision; image30 Italika DM150. No se declara hash exacto para image20/21/30.
-- image15/16/31 ya están integradas como WebP con contexto de modelo/año; image14 está cubierta por la figura de testigo de motor.
-- image6 (marca de agua RustyAutos) no tiene referencia HTML; image17 queda retenida por falta de modelo/variante; image7 se mantiene solo como ejemplo de lectura de leyenda con advertencia.
-- **Discrepancia:** image5 (marca de agua ManualsLib) tiene referencia activa en M7 pese a la exclusión registrada en la matriz previa. Se deja sin modificar hasta resolver procedencia/derechos.
-- CSS M7 estático conserva `width:100%; height:auto; object-fit:contain` y max-height 75vh. Beta móvil/escritorio y escaneo físico QR pendientes.
-- Próximo: resolver image5; confirmar SHA image20/21/30; luego continuar con el siguiente pendiente de migración no bloqueado.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — corrección de image6 (2026-12-07)
 - La revisión directa del HTML confirmó que image6 ya está integrada en M7 como `m7_bomba_fusible_referencia_caja.png`, línea 550.
 - Coincide el tamaño (575,590 bytes) y SHA-256 fuente `21ad0b661a98668812d5ebcf6c46530955c15b3d1bca29ee9beb62956f86b7c6`.
@@ -539,3 +511,12 @@
 - No se modificó HTML, CSS, JavaScript ni recursos productivos. Pruebas: inspección estática focalizada; navegador físico y viewports pendientes.
 - Próximo paso: cotejar M1 contra PDF consolidado y DOCX Parte I; continuar secuencialmente con los módulos y partes restantes. La auditoría permanece abierta.
 - Este registro se incorpora en el mismo commit documental que actualiza auditoría, tareas, plan y pruebas Beta.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-CONTENT — cotejo de Parte I (2026-12-07)
+- HEAD de inicio: `874856a08252b23a8fc500f45ea6300d58582776`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo directo de M1 con PDF pp. 5–8 y DOCX Parte I párrafos 109–182. Introducción coincide; presaberes conservan contenido principal; no se identifican imágenes fuente en esos pasajes.
+- Se registran QA-VIS-002 (competencias condensadas), QA-VIS-003 (definiciones del glosario resumidas/cambio de término) y QA-VIS-004 (Triangulación/Trilateración pendiente de decisión técnica). QA-VIS-001 permanece vigente para scroll del panel.
+- La posición del glosario al final de M1 es correcta; no se registra como defecto.
+- Auditoría, plan, tareas, Beta y changelog actualizados. No se modificó HTML, CSS, JavaScript ni assets.
+- Próximo: continuar el cotejo de M2 con las secciones correspondientes de Parte I y el PDF; verificar después M1 en Beta móvil/escritorio.

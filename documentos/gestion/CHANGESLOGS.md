@@ -1990,3 +1990,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Corregido el índice de tareas para no afirmar que existe `Tareas_activas_30.md`; se verificó su ausencia en el árbol actual y en el árbol histórico consultado.
 - Se conserva todo el historial de tareas disponible sin reconstrucciones especulativas.
 - Cierre de limpieza documental: informes antiguos eliminados, un único archivo de auditoría nuevo y referencias vigentes actualizadas.
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo textual M1
+- Se cotejó M1 con PDF pp. 5–8 y DOCX Parte I, párrafos 109–182, usando el extracto textual de fuentes y el contexto de medios disponible; el blob DOCX de Parte I se mantiene identificado en la rama.
+- La introducción coincide con la fuente; el bloque de presaberes conserva el contenido principal. No se identificaron imágenes fuente en los pasajes de M1 cotejados.
+- Se registraron QA-VIS-002 (condensación de competencias), QA-VIS-003 (definiciones del glosario abreviadas y cambio de «Ubicación (Pooling)») y QA-VIS-004 (diferencia «Triangulación/Trilateración» pendiente de validación técnica).
+- Se confirma que el glosario al final de M1 es la ubicación editorial correcta. No se modificó código ni recursos productivos; Beta responsive sigue pendiente.
