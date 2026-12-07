@@ -250,3 +250,12 @@
 - **Lock/Unlock:** recursos independientes `assets/images/m7_sleep_mode_locks.png` y `assets/images/m7_sleep_mode_unlocks.png`. Usar cada imagen solo para su función; no compartir una misma imagen entre ambos iconos ni sustituirlos por genéricos.
 - Incorporar estos controles al recorrido de todos los módulos. Registrar archivo, contexto, ubicación, tamaño, proporción, alineación y presentación responsive. No realizar cambios productivos en esta fase.
 - QA-VIS-032 debe reevaluarse semánticamente con el criterio amarillo/rojo; no dar por hecho que ambos avisos de M1 requieren el mismo nivel.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-036, primer inventario iconográfico transversal (2026-12-07)
+
+- Recorrido estático de M1–M12: no se encontró el rótulo literal «Imágenes para referencia visual». Se localizaron expresiones descriptivas «Referencia visual» en pies de figura M4/M7 y un texto introductorio específico de variante GV58LAU en M7; distinguir encabezados redundantes de pies que aportan identificación técnica.
+- Los pies que identifican calibre, componente, ubicación o procedimiento no se deben retirar por contener la frase «referencia visual» si aportan contexto técnico. La prohibición se dirige al rótulo genérico que anuncia que las imágenes son para referencia visual.
+- Triángulo amarillo observado en M1 y M3; triángulo rojo (warning_icon1.png) observado en M2–M9. Clasificar cada bloque por consecuencia técnica: amarillo para nota importante que requiere atención; rojo cuando ignorar la advertencia puede dañar el sistema eléctrico. Las palabras «precaución» o «importante» por sí solas no deciden el color.
+- Lock/Unlock en M7 se corresponden correctamente en HTML: línea 239 usa m7_sleep_mode_locks.png para cierre; línea 343 usa m7_sleep_mode_unlocks.png para apertura. La figura compuesta m7_bloqueo_seguros_iconos.png es independiente.
+- QA-VIS-032 requiere clasificación contextual de los dos avisos M1. La inspección estática no sustituye revisión renderizada de tamaño/alineación responsive. Sin cambios productivos.
