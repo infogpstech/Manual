@@ -2281,3 +2281,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-049, cotejo visual de presaberes M1
 - Comparados PDF p.6, Word Parte I p.7 y capturas web 390/1440. Se confirma visualmente la ampliación y diferencia terminológica de 1.1.2 ya registrada en QA-VIS-004.
 - No se modificó código ni fuentes.
+
+
+## 2026-12-07 — QA-VIS-050, cotejo visual M1 1.2.1–1.2.10
+- Se inspeccionaron directamente los renders PNG de PDF pp.32–33 y Word Partes III, VI y VII, además de la captura Chromium móvil 390 px completa por tramos y referencia de escritorio 1440 px.
+- Se documentó qué material fuente pertenece a preinstalación, arnés, fusibles, relés y diagnóstico, evitando clasificar como omisiones de M1 figuras de otros contextos.
+- Se confirmó visualmente la deficiencia responsive de la tabla 1.2.10 ya registrada en QA-VIS-033. Add-a-Fuse queda pendiente de validación técnica.
+- Se actualizaron informe único, tareas, Beta, plan y checkpoint. Sin cambios productivos ni modificaciones a main.

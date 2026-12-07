@@ -1414,3 +1414,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] PDF p.6 / Word Parte I p.7 comparados con web 390/1440: estructura de cuatro apartados y orden general conservados.
 - [ ] Resolver QA-VIS-004: validar la terminología «Triangulación» / «Trilateración» y conservar la referencia fuente a latitud, longitud y altitud.
 - [ ] Revisar el alcance de los bloques adicionales «Constelaciones GNSS» sin sustituir el contenido fuente.
+
+
+## QA-VIS-050 — M1 1.2.1–1.2.10, comprobación visual y seguimiento
+- [x] Inspeccionar captura Chromium M1 390 px desde 1.2.1 hasta 1.2.10; consultar captura 1440 px para la presentación de escritorio.
+- [x] Cotejar renders PDF pp.32–33 y Word Parte III/VI/VII: separar material conceptual de M1 de procedimientos de preinstalación, arnés, fusibles, relés y diagnóstico.
+- [x] Confirmar que no corresponde declarar omitidas en M1 las figuras de baterías, fusibles, relés y arnés que pertenecen a etapas/procedimientos distintos.
+- [ ] Cuando se auditen los módulos de destino, comprobar la presencia y paridad de las figuras fuente: orden, proporción, resolución, recorte, pie y contexto semántico.
+- [ ] Resolver QA-VIS-024 con validación técnica independiente antes de aprobar o reformular «Use siempre Add-a-Fuse».
+- [ ] Corregir en fase autorizada QA-VIS-033: tabla 1.2.10 debe ser legible a 320–430 px; no debe mostrar indicación de desplazamiento si no existe scroll horizontal funcional.
+- **Resultado:** QA-VIS-050 completa la comparación observacional. No equivale a aprobación Beta de M1 ni cierra los hallazgos pendientes.

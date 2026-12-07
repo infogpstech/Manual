@@ -316,3 +316,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - PDF p.6 y Word Parte I p.7 comparados visualmente con capturas web 390/1440.
 - 1.1.1–1.1.4 conservan orden; 1.1.2 amplía dos viñetas fuente a tres bloques web, cambia «Triangulación» por «Trilateración» y no explicita altitud en la frase de coordenadas.
 - QA-VIS-004 sigue abierto para validación técnica; sin cambios productivos.
+
+
+## QA-VIS-050 — comparación visual de M1 1.2.1–1.2.10 (2026-12-07)
+- Se inspeccionaron visualmente los PNG de PDF pp.32–33 y Word Parte III/VI/VII, y la captura Chromium M1 móvil 390 px completa por tramos, con referencia de escritorio 1440 px.
+- Se clasificaron las coincidencias temáticas sin equivalencia editorial directa: batería/serie-paralelo (preinstalación), fusibles, relés, arnés, alimentación y alternador (procedimientos de instalación/diagnóstico). No se consideran figuras omitidas en M1 por aparecer en otro contexto.
+- M1 1.2.10 conserva QA-VIS-033: tabla móvil estrecha, fragmentación de palabras y mensaje de scroll sin scroll interno real. La fase actual sigue siendo observacional; no se cambia código ni contenido.
+- Siguiente: mantener M1 abierto, resolver QA-VIS-024/025/033/034 y pruebas manuales; al llegar a los módulos de destino, hacer la comparación visual de las figuras fuente antes de aceptar el contenido.

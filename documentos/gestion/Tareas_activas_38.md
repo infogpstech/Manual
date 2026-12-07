@@ -351,3 +351,13 @@
 - PDF p.6, Word Parte I p.7 y capturas web 390/1440 px inspeccionadas.
 - Los cuatro apartados 1.1.1–1.1.4 conservan el orden; 1.1.2 pasa de dos viñetas fuente a tres bloques explicativos web y cambia «Triangulación» por «Trilateración y cálculo de posición». La fuente explicita altitud y la web no la incluye en la frase revisada.
 - QA-VIS-004 permanece abierto para validación técnica; no se cambió contenido ni código.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-050, cotejo visual M1 1.2.1–1.2.10
+- [x] Inspeccionar visualmente renders PDF pp.32–33 y Word Parte III pp.3,4,6,12,13,16,17; Parte VI pp.5–8; Parte VII pp.8,9,33–35,37,47,50,51,56–58.
+- [x] Comparar los apartados 1.2.1–1.2.10 con la captura Chromium móvil 390 px y referencia escritorio 1440 px.
+- [x] Distinguir introducción conceptual web de procedimientos fuente: batería (preinstalación), fusibles, relé, arnés, alimentación y diagnóstico; no declarar figuras omitidas por mera semejanza temática.
+- [x] Confirmar en la captura móvil la tabla 1.2.10 con palabras fragmentadas, filas altas y aviso de desplazamiento sin scroll interno real; conservar QA-VIS-033 como hallazgo activo.
+- [ ] En fase de auditoría de cada módulo destino, cotejar las figuras de baterías (M3), conexiones/arnés y relé (módulo de instalación), fusibles/herramientas y diagnóstico de alternador (módulo correspondiente), verificando orden, proporción, pies y contexto.
+- [ ] Mantener QA-VIS-024 pendiente de validación técnica de «Use siempre Add-a-Fuse»; el cotejo visual no valida universalidad.
+- **Estado:** QA-VIS-050 registrado. M1 abierto; M2 bloqueado. Sin cambios productivos.
