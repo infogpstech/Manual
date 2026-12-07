@@ -490,3 +490,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se confirma trazabilidad de relés, Mitsubishi L200, Ford Escape/Territory, bomba de combustible, BCM, bloqueo de arranque, motocicletas y señales. M7 incluye imágenes de relé general 12/24 V; se cierra la brecha QA-VIS-072.
 - M7 mantiene defectos visuales: sticky superpuesto en móvil/tablet, galerías con espacios verticales excesivos y reproductores iframe negros en captura automatizada (enlaces alternativos presentes).
 - M8 es el siguiente módulo: diagnóstico técnico, fallas comunes, revisión de unidad GPS y atención de reclamos. Se revisará como contenido web ampliado y se cotejarán referencias con M6/M7 y PDF/HTML índices109–115; no se presupone una fuente Word específica.
+
+
+## Cierre M8 y apertura M9 (2026-12-07)
+- M8 queda CERRADO mediante QA-VIS-077. Evidencia: PDF/HTML índices109–115 y web 360/390/768/1366 px.
+- El capítulo fuente X «Revisión por falla» respalda el contenido M8. La tabla principal es horizontal en móvil con aviso visible; no hay overflow global. Sticky «Contenido» se solapa en móvil/tablet.
+- M9 es el siguiente módulo: casos especiales, híbridos/start-stop, vehículos restringidos, desinstalación y reactivación. Fuentes Word: Parte VI párrs.23–75 y Parte VII párrs.555–721; reutilizar evidencia PDF M6 pp.100–108 para desinstalación/reactivación. Investigar la sección 9.2 de parabrisas térmicos y la duplicación M6/M9.

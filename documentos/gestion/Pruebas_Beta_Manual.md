@@ -1649,3 +1649,17 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Renderizar páginas fuente 109–115 como contexto y capturar M8 web en cuatro viewports.
 - [ ] Verificar trazabilidad de los procedimientos de diagnóstico, reclamos y revisión técnica.
 - [ ] Contrastar referencias cruzadas con M4, M5, M6 y M7.
+
+
+## M8 — cierre de evidencia visual QA-VIS-077
+- [x] Renderizar PDF/HTML índices109–115 y capturar web a 360/390/768/1366 px.
+- [x] Verificar cuatro acordeones, tres tablas, tres iconos decorativos, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores.
+- [x] Confirmar que la tabla principal tiene scroll horizontal con aviso visible en móvil.
+- [x] Cotejar el capítulo X «Revisión por falla» y verificar límites de triage.
+- [ ] Corregir el solapamiento sticky en móvil/tablet.
+
+## M9 — preparación
+- [ ] Renderizar web M9 en cuatro viewports.
+- [ ] Comparar vehículos restringidos con Word Parte VI párrs.23–75.
+- [ ] Comparar desinstalación/reactivación con M6 y Word Parte VII párrs.555–721.
+- [ ] Revisar la sección 9.2 de parabrisas térmicos y la duplicación M6/M9.

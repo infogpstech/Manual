@@ -2455,3 +2455,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Los reproductores se ven negros en las capturas automatizadas, aunque existen enlaces alternativos a YouTube; reproducción real pendiente de verificación.
 - Sticky se solapa en móvil/tablet y las galerías dejan espacios verticales excesivos. Se confirma trazabilidad de modelos/relés y se cierra la brecha del relé general 12/24 V (QA-VIS-072) por imágenes en M7.
 - M7 queda cerrado en fase observacional; siguiente etapa M8, configuración y diagnóstico.
+
+
+## 2026-12-07 — QA-VIS-077: cierre visual M8 y continuidad M9
+- Se renderizaron PDF/HTML índices109–115 (7 páginas) y M8 web a 360/390/768/1366 px.
+- Resultados: cuatro acordeones, tres tablas, tres iconos de advertencia, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola.
+- La tabla principal usa scroll horizontal con aviso visible; el sticky se solapa con el encabezado inicial en móvil/tablet.
+- M8 coincide con el capítulo fuente X «Revisión por falla»; no se identificó DOCX específico.
+- M8 queda cerrado en fase observacional; siguiente etapa M9, casos especiales.

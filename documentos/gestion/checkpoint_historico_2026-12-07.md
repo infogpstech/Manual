@@ -286,3 +286,38 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MODELOS-PERIFERICOS-068 (2026-12-07)
+- QA-VIS-061: cotejo de botón de pánico páginas fuente 55–57; texto mayormente conservado, con omisión de condición de pulsador dañado, condensaciones y referencia naranja añadida.
+- QA-VIS-062: diferencia de pin 10 GV300 (morado/línea blanca en fuente; morado/línea negra en web), omisión de puntos de conexión pin 6, precauciones GV58 omitidas y discrepancia sobre empalmes del conector GV75W.
+- Pendiente validación técnica independiente para discrepancias de conexión; no resolver ni modificar en fase de auditoría.
+- M2 continúa abierto; sin captura Chromium renderizada. Sin cambios productivos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-AVISOS-069 (2026-12-07)
+- QA-VIS-063: inspección de triángulos amarillos en páginas fuente 12–13 y avisos M2. CSS web fija .warning-icon en 34×34 px; la figura fuente ocupa aproximadamente 75–80 px sobre página de 918 px y se presenta junto a marco horizontal. Diferencia de escala/tratamiento registrada, sin captura Chromium.
+- M2 sigue en curso; no se modificó CSS ni HTML.
+
+
+
+
+
+
+
+
+
+
+
+

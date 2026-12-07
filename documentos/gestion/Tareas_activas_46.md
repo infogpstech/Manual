@@ -14,7 +14,7 @@
 - **M5: CERRADO — QA-VIS-074.**
 - **M6: CERRADO — QA-VIS-075.**
 - **M7: CERRADO — QA-VIS-076.**
-- **M8: EN CURSO.** Configuración, diagnóstico y atención de reclamos.
+- **M8: CERRADO — QA-VIS-077.** Se completó el cotejo de PDF/HTML índices109–115 y web M8 en 360/390/768/1366 px.
 
 ### Fuentes y alcance M8
 - **Web:** modulos/modulo8.html.
@@ -32,13 +32,18 @@
 7. Uso de fusibles y relés: instrumento correcto, estado de energización, terminales 30/87a solo cuando el diagrama exacto lo permita.
 8. Escalamiento a responsable técnico y coordinación con Monitoreo.
 
+### Evidencia y cierre M8 — QA-VIS-077
+- PDF/HTML índices109–115 (7 páginas) corresponden al capítulo fuente X «Revisión por falla»; no se identificó DOCX específico para M8.
+- Web: 4 acordeones, 3 tablas, 3 iconos de advertencia, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola.
+- La tabla principal se desplaza horizontalmente en móvil y muestra el aviso correspondiente; no hay overflow del documento.
+- Sticky «Contenido» se solapa con el encabezado 8.1.1 en 360/390/768 px.
+- El contenido coincide con el capítulo fuente y refuerza las restricciones de triage; M8 queda CERRADO en fase observacional.
+
 ### Próximos pasos
-1. Inspeccionar modulos/modulo8.html, CSS, tablas, acordeones, imágenes y navegación.
-2. Renderizar HTML/PDF índices109–115 y capturar M8 a 360, 390, 768 y 1366 px.
-3. Comprobar overflow de tablas, scroll horizontal, imágenes rotas/alt, escala, orden, recortes y sticky.
-4. Verificar que las instrucciones de diagnóstico no contradigan las restricciones de M4/M5/M6/M7 ni conviertan ejemplos en asignaciones universales.
-5. Confirmar la trazabilidad de criterios de reemplazo, REC, señales IGN, fusibles y relés con las secciones fuente disponibles.
-6. Registrar hallazgos con IDs únicos, actualizar Beta/changelog/checkpoint y continuar.
+1. M8 cerrado mediante QA-VIS-077; no se identificó DOCX específico y se usó el capítulo fuente X PDF/HTML índices109–115.
+2. Continuar con M9: casos especiales, híbridos/start-stop, vehículos restringidos, desinstalación y reactivación.
+3. Revalidar la lista de modelos restringidos contra Word Parte VI párrs.23–75; comparar M9 §§9.4–9.5 con M6 y Word Parte VII párrs.555–721.
+4. Investigar la sección 9.2 sobre parabrisas térmicos, que parece incompleta; renderizar M9 en cuatro viewports.
 
 ### Restricciones
 - No corregir durante la auditoría observacional.

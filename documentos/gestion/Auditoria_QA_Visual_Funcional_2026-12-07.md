@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 CERRADO (QA-VIS-075); M7 CERRADO (QA-VIS-076); M8 EN CURSO (Tareas_activas_46). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 CERRADO (QA-VIS-075); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 CERRADO (QA-VIS-075); M7 CERRADO (QA-VIS-076); M8 CERRADO (QA-VIS-077); M9 EN CURSO (Tareas_activas_47). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-076.
+- **Última actualización:** 2026-12-07 — QA-VIS-077.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1539,3 +1539,14 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Trazabilidad:** las fuentes PDF/Word renderizadas respaldan relé de cinco pines, configuración Mitsubishi L200 GL 2025, ejemplo Ford Escape 2013–2019, Ford Territory 2025, bomba de combustible, BCM, bloqueo de arranque, inmovilización en motocicletas y señales de encendido/seguros. Las advertencias web indican que ejemplos/modelos no deben generalizarse.
 - **Cierre de brecha de relé (QA-VIS-072):** M7 incluye m7_rele_carcasa_sellada.png y m7_reles_prolink_12v_24v.png, figuras de relé automotriz general 12/24 V. Se cierra la brecha de medio que no se había encontrado en M3/M4/M5.
 - **Estado:** M7 queda CERRADO en fase observacional. La disponibilidad/reproducción de videos y los defectos de galería/sticky quedan registrados para corrección o verificación posterior. No se modificó código productivo.
+
+
+### QA-VIS-077 — M8, inspección visual renderizada y cierre observacional (2026-12-07)
+- **Fuentes renderizadas:** HTML/PDF índices 109–115 (7 páginas, 918×1188 px), capítulo fuente X «Revisión por falla». No se identificó un DOCX separado que contenga M8; no se atribuye el contenido a una fuente Word inexistente. **Web:** modulos/modulo8.html.
+- **Ejecución:** primer workflow 47943113409 falló únicamente porque el selector de encabezado del script apuntaba a un h2 inexistente; se corrigió a «8.1.1. Diagnóstico inicial». Reejecución 47943304746 completada. Artefacto 16115617635, SHA-256 514988e50e75fccfbf49d2ce07013c39cb550139dc26de1c45297c89593d5b5a.
+- **Métricas web:** cuatro viewports (360×800, 390×844, 768×1024, 1366×900); cuatro acordeones expandidos; tres tablas; 3 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos correspondientes a iconos decorativos de advertencia, 0 overflow horizontal, 0 errores JavaScript y 0 errores de consola.
+- **Tablas:** la tabla principal de fallas tiene 520 px y se desplaza horizontalmente en móvil; el aviso «Desliza horizontalmente para ver todas las columnas» es visible. Las otras dos tablas se ajustan al ancho. No se genera overflow del documento.
+- **Responsive:** el control sticky «Contenido» se superpone con «8.1.1. Diagnóstico inicial» en 360, 390 y 768 px; no en 1366 px. El texto móvil presenta justificación y división silábica marcada, sin desbordamiento.
+- **Trazabilidad:** el contenido M8 coincide con el capítulo fuente X, PDF índices109–115: diagnóstico inicial, unidad sin ubicación, pérdida de datos/alimentación, retrasos, fallas comunes, vehículo que no arranca tras bloqueo, movimiento con vehículo apagado, botón de pánico, periféricos, restauración de circuito y diagnóstico externo.
+- **Seguridad:** la web refuerza límites de triage coherentes con la fuente: no modificar circuitos antes de identificar la causa, no puentear, no desconectar batería como alternativa, no usar pinouts genéricos, no hacer continuidad en circuito energizado, no aumentar amperaje de fusible y escalar si persiste la falla. La referencia a M7 §7.5 se presenta como orientación, no asignación universal.
+- **Estado:** M8 queda CERRADO en fase observacional. No se modificó contenido productivo.
