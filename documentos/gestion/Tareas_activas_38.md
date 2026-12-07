@@ -1,0 +1,69 @@
+# Tareas activas 38 — registro consolidado del Manual
+
+- **Fecha:** 2026-12-07.
+- **Rama:** `redesign/manual-ux-2026-11-30`.
+- **HEAD al consolidar:** `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`.
+- **Registro maestro vigente:** este archivo; `Tareas_activas.md` es el índice corto.
+- **Histórico:** `Tareas_activas_historico_2026-12-07.md` conserva íntegro el registro raíz anterior. `Tareas_activas_2.md` a `Tareas_activas_37.md` se conservan como registros históricos.
+- **Auditoría visual única:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Restricción:** la fase de auditoría no modifica código productivo.
+
+## P0 — MAN-QA-VISUAL-FUNCIONAL-001: auditoría integral PDF/DOCX vs web
+- **Estado:** ABIERTA; primera pasada parcial registrada.
+- Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
+- Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
+- **Registro único:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Dependencia:** completar cotejo de las siete partes y metadatos de recorte; no implementar correcciones durante la auditoría.
+
+## P1 — MAN-UX-NAV-STRUCTURE-001: jerarquía y lectura
+- Alinear los 12 subtemas del panel lateral de M3 con bloques reales del contenido.
+- Representar subtemas importantes de todos los módulos en el panel lateral.
+- Mantener el panel lateral sticky/fijo y sincronizar tema activo con el contenido visible.
+- Abrir el contenido inicial/contextual sin clic innecesario; conservar enlaces profundos y avance automático sin saltos.
+- **Estado:** hallazgos confirmados; corrección posterior pendiente.
+
+## P1 — MAN-UX-IMAGE-FIDELITY-001: dimensiones, recortes y composición
+- Mantener infografías con el tamaño editorial actual y el mismo límite de presentación que las órdenes.
+- Calcular tamaño de fotografías/diagramas según proporción y posición fuente.
+- Obtener marco, recorte `a:srcRect`, relleno y orientación de figuras Word.
+- No aprobar raster extraído sin comparar el recorte visible en Word/PDF.
+- Conservar figuras compuestas y secuencias originales.
+- **Estado:** abierto; M4 pp.41–42 coincide en recurso/orden, escala global pendiente.
+
+## P1 — MAN-UX-ICON-CALLOUT-001: iconos y triángulos
+- Verificar Check Engine, EPC, Lock, Unlock y testigos como iconos.
+- Ajustar escala del Check Engine y triángulos según fuente.
+- Restituir el indicador amarillo de nota importante ausente en M4.
+- Mantener Lock/Unlock como recursos individuales y reconciliar notas contradictorias en matrices.
+- **Estado:** hallazgos registrados; implementación pendiente.
+
+## P1 — MAN-QA-RESPONSIVE-302-TRIAGE-001: 34 incidencias responsive
+- Revisar run `47846422017` (149 ejecuciones, 34 incidencias).
+- Clasificar por módulo, viewport, elemento, tipo y gravedad; separar avisos externos de YouTube.
+- Repetir QA tras la fase de correcciones.
+- **Estado:** workflow FAILURE; clasificación pendiente. axe-core y navegación/teclado SUCCESS.
+
+## P1 — MAN-MIGRACION-INTEGRAL-PDF-DOCX-001: paridad de contenido y medios
+- Continuar cotejo de siete fuentes Word y PDF consolidado; conteos automáticos no prueban cobertura.
+- Completar cotejo de 21 medios restantes de Parte VI (25 medios únicos extraídos; 30 referencias contextuales).
+- Resolver recortes y medios WDP/WMF/EMF y revisar páginas vectoriales/históricas.
+- Reconciliar estados antiguos antes de cerrar tareas.
+- **Estado:** ABIERTA; prioridad alta.
+
+## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
+- Confirmar Play y salida real de video/audio de cuatro IDs únicos usados en seis reproductores M7.
+- Revisar enlaces alternativos y viewports 360/390/768/1024/1366 px.
+- **Estado:** integración estática completada; playback manual pendiente.
+
+## P2 — MAN-PARIDAD-TECNICA-001: validaciones de fuente
+- Confirmar GV50Lau/GV58LAU con fuente OEM.
+- Validar afirmación del LED interno del probador digital antes de publicarla.
+- Mantener pendientes medios no estándar y decisiones de privacidad/uso de micrófono hasta tener evidencia.
+- **Estado:** pendientes heredados; requieren reconciliación.
+
+## Reglas de mantenimiento
+1. Incorporar nuevas tareas y cambios de estado solo en este registro maestro.
+2. No duplicar una tarea con otro ID; actualizar la existente y enlazar evidencia.
+3. Toda incidencia de esta auditoría se registra en un único archivo, no en auditorías por módulo.
+4. No borrar ni reescribir registros históricos.
+5. Al cerrar una tarea, registrar commit, pruebas, resultado y siguiente dependencia.

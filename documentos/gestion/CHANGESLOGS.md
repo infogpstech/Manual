@@ -1939,3 +1939,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se mantienen seis reproductores en M7 para cuatro IDs únicos, con enlaces alternativos de YouTube. Se eliminaron las referencias HTML a QR; los archivos fuente permanecen en assets.
 - Se reutiliza el CSS responsive existente; no se modifican estilos.
 - Verificación estática: seis iframes, cuatro IDs únicos, seis bloques y cero referencias QR. Reproducción manual y revisión Beta responsive pendientes.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-001 y reorganización documental
+- Se creó una única auditoría activa para comparar el PDF y las siete partes DOCX: `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`. Incluye hallazgos, evidencia, correcciones propuestas y plan de continuación; no se modificó código productivo.
+- Se consolidó el backlog en `Tareas_activas_38.md`; el registro raíz anterior se preservó íntegro como `Tareas_activas_historico_2026-12-07.md` y `Tareas_activas.md` pasó a ser índice.
+- Se compactó `checkpoint.md`: 240 registros antiguos trasladados a `checkpoint_historico.md`; se conservan 29 recientes y se añade el checkpoint de esta etapa (30 entradas activas).
+- Inventario de auditorías: 173 archivos `Auditoria*.md` más el registro acumulado `Auditoría.md`; los históricos se conservan. Esta revisión tiene un único archivo activo.
+- QA responsive run 47846422017: 149 ejecuciones, 34 incidencias; axe-core y navegación/teclado SUCCESS; responsive FAILURE.
+- No se realizaron cambios en HTML, CSS, JavaScript ni assets. La auditoría y validación manual siguen abiertas.

@@ -1260,3 +1260,23 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar enlaces alternativos de YouTube cuando el reproductor no cargue.
 - [ ] Revisar proporción 16:9, orden, márgenes y ausencia de desbordamiento en 360/390/768/1366 px.
 - Nota: este requisito supersede el criterio anterior de conservar los QR como imágenes; los archivos originales permanecen en el repositorio, pero no se muestran en el manual.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-001 — auditoría integral de fidelidad visual y funcional (2026-12-07)
+- [ ] Comparar las siete partes DOCX y el PDF consolidado con M1–M10; registrar por página/sección/figura.
+- [ ] Mantener M11 (GPS Tracker ST) y M12 (Dashcam) identificados como manuales complementarios.
+- [ ] Alinear la jerarquía M3: 12 subtemas del panel lateral frente a un único acordeón.
+- [ ] Verificar subtemas y tema activo en el panel lateral de todos los módulos.
+- [ ] Entrar a cada módulo sin fragmento y confirmar apertura contextual del primer tema; probar enlaces profundos y avance automático.
+- [ ] Desplazarse manualmente y confirmar que el tema resaltado sigue al contenido visible.
+- [ ] Comparar Check Engine, EPC, Lock y Unlock con Word/PDF: iconos individuales, escala y posición.
+- [ ] Comparar triángulos amarillos de nota/importante y rojos de advertencia; confirmar tamaño y contexto.
+- [ ] Verificar infografías y formularios/órdenes: tamaño editorial, proporción, legibilidad y posición fuente.
+- [ ] Para cada imagen Word, revisar marco, recorte, relleno, orientación y posición; no aprobar solo el raster extraído.
+- [ ] Revisar figuras compuestas y secuencias para que no se separen ni agrupen distinto a la fuente.
+- [ ] Revisar Orden de Instalación y Orden de Trabajo como documentos distintos y completos.
+- [ ] Verificar transiciones/animaciones y `prefers-reduced-motion` sin interrumpir lectura.
+- [ ] Probar cuatro videos únicos M7 con audio/video reales y enlaces alternativos.
+- [ ] Inspeccionar 360/390/768/1024/1366 px; sin desbordes, superposiciones ni imágenes deformadas.
+- [ ] Clasificar las 34 incidencias del run 47846422017 y separar defectos propios de avisos externos de YouTube.
+- Nota: el workflow responsive terminó FAILURE (149 ejecuciones, 34 incidencias); axe-core y navegación/teclado terminaron SUCCESS. La auditoría visual manual sigue ABIERTA.
