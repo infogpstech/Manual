@@ -115,3 +115,45 @@ La auditoría visual comparativa del manual web frente a los documentos fuente P
 - Continuar sistemáticamente con el siguiente apartado una vez registrado el actual. Al terminar el recorrido, consolidar los hallazgos para una fase posterior de corrección, que requiere autorización expresa del responsable.
 - Los hallazgos pueden describir una corrección recomendada para orientar la fase posterior, pero esa recomendación no autoriza a ejecutarla durante la auditoría.
 
+
+
+### Requisitos técnicos ampliados — auditoría visual, gráfica, editorial y de navegación (2026-12-07)
+
+Además del cotejo textual, la auditoría debe revisar y registrar de forma explícita los siguientes aspectos en cada módulo y apartado:
+
+**1. Imágenes y figuras**
+- Identificar cada recurso por nombre exacto de archivo y por su función/contenido (fotografía, captura, diagrama, esquema, ilustración o figura técnica). No confundir imágenes con iconos funcionales.
+- Comparar la imagen web con la figura correspondiente del PDF/Word: presencia, ausencia, sustitución, duplicación, orden, ubicación respecto del párrafo que explica, título/pie y referencias cruzadas.
+- Registrar dimensiones originales en píxeles cuando estén disponibles, dimensiones de presentación en la fuente (ancho/alto físico o relativo a página/columna/texto), dimensiones renderizadas en web y relación de aspecto (ancho:alto). Si no es posible medir un dato, anotarlo como no disponible; no estimarlo.
+- Registrar posición y alineación: izquierda, centro, derecha; junto al párrafo o separada; posición antes/después del texto; distancia/márgenes; relación con títulos, tablas y otras figuras.
+- Registrar el ajuste de texto de la fuente: en línea con el texto, cuadrado, estrecho/contorno, arriba y abajo, detrás/delante del texto, salto de línea u otra disposición identificable. Comparar el comportamiento equivalente en web y documentar cualquier cambio de flujo.
+- Registrar recorte, deformación, estiramiento, compresión, resolución insuficiente, pérdida de legibilidad, escala relativa incorrecta y desplazamiento. Indicar dónde debe ubicarse la figura y qué relación de tamaño debe conservar con el texto, tomando como referencia la fuente y sin inventar valores.
+- En móvil y escritorio, verificar que la adaptación conserve proporción, orientación, composición completa y contexto; registrar medidas de los viewports usados.
+
+**2. Iconos funcionales dentro del texto**
+- Inventariar y cotejar iconos integrados en líneas, párrafos, listas, tablas y leyendas, incluidos, entre otros, Lock, Unlock, Check Engine, EPC y cualquier testigo/indicador de tablero.
+- Registrar nombre del archivo o identificador del recurso, significado contextual, ubicación exacta dentro de la frase, orden, tamaño renderizado, proporción, alineación con la línea base, separación respecto de letras/palabras y legibilidad.
+- Comprobar que cada icono corresponda al testigo o función correcta y no se sustituya por una fotografía, emoji, glifo genérico o icono de significado distinto. Diferenciar los iconos de los elementos gráficos didácticos.
+- Registrar si el icono desplaza, corta, rompe o desbalancea la línea, si queda demasiado alto/bajo, si cambia el interlineado o si se separa indebidamente del texto al adaptarse a móvil.
+
+**3. Títulos y economía del lenguaje**
+- Revisar que los títulos describan con precisión el tema, sean breves y mantengan una jerarquía coherente con la fuente y con el contenido real.
+- Registrar títulos demasiado largos, excesivamente específicos, redundantes, repetitivos, vagos o que anticipen una explicación innecesaria. Favorecer economía del lenguaje sin alterar el concepto técnico.
+- Verificar numeración, nivel jerárquico, orden, consistencia de estilo y correspondencia entre título, índice/navegación y sección.
+
+**4. Navegación y estructura informativa**
+- Comparar índice, enlaces internos, navegación entre módulos, anclas, migas de pan y controles de retorno cuando existan en la fuente o sean parte de la interfaz web.
+- Verificar que el nombre y destino de cada enlace correspondan al módulo/sección correcta, que no existan enlaces rotos, destinos duplicados, etiquetas ambiguas ni discrepancias entre índice y encabezados.
+- Registrar orden, visibilidad, agrupación, ubicación, jerarquía, legibilidad y comportamiento responsive de la navegación, diferenciando contenido fuente de elementos propios de la interfaz web.
+
+**5. Pureza del contenido y eliminación de metatexto**
+- Detectar menciones innecesarias a los documentos fuente, archivos PDF/Word, capítulos de origen, material de referencia o instrucciones de consulta que describan el proceso de elaboración en lugar de enseñar el contenido técnico.
+- Detectar texto que hable de la estructura, diseño o decisiones de construcción del manual web, por ejemplo explicaciones de por qué se añadió una tabla, cómo se organizó la página o cómo debe usarse el propio manual, cuando no sea información técnica necesaria para el lector.
+- Registrar aclaraciones redundantes, obvias o innecesarias que no aporten una condición, riesgo o precisión técnica real.
+- Todas las imágenes del manual se consideran material de referencia visual por su propia naturaleza: expresiones como «imagen para referencia visual», «imagen de referencia» o equivalentes son redundantes, salvo que exista una distinción técnica concreta que el lector necesite conocer. Registrar y señalar cada aparición sin retirarla durante la auditoría.
+- Diferenciar instrucciones útiles para el trabajo técnico de metatexto editorial. No eliminar advertencias de seguridad, restricciones OEM ni aclaraciones necesarias para evitar errores operativos.
+
+**6. Registro obligatorio por hallazgo gráfico/editorial**
+Cada hallazgo debe identificar: ID único; módulo y apartado; ubicación exacta en web; fuente PDF (página/figura) y Word (parte, página/párrafo/figura) cuando aplique; nombre de archivo del recurso; tipo (imagen/icono/diagrama/texto/título/navegación); dimensiones fuente y web; relación de aspecto; posición/alineación; ajuste de texto; viewport; descripción objetiva; impacto; clasificación (omisión, alteración, desplazamiento, escala, iconografía, navegación, metatexto, redundancia u otro); estado y recomendación para fase posterior. Si un dato no existe en la fuente o no puede medirse, registrar «no disponible» y explicar por qué.
+
+La auditoría sigue siendo exclusivamente de observación, cotejo y registro. Estos requisitos no autorizan a editar el contenido, las imágenes, los iconos, la navegación, los estilos ni el código del manual. Las correcciones se reservan para la fase posterior con autorización expresa.
