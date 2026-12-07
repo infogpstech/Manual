@@ -2157,3 +2157,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se confirmó que la tabla 1.2.10 se comprime en 320/390 px, con fragmentación excesiva de palabras y filas altas. El hint de scroll aparece sin overflow horizontal real.
 - Causa observada en la estructura actual: el wrapper no usa la variante `.table-scroll--wide` a la que CSS aplica ancho mínimo de 520 px.
 - Se registra el hallazgo sin corregir código. La tabla es complemento web; no existe en los pasajes fuente M1 cotejados.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / confirmación visual QA-VIS-029
+- Las capturas Chromium M1 confirman alineación izquierda del bloque «Propósito del manual» a 390 y 1440 px, frente a la norma de texto justificado.
+- La tabla de glosario se revisó en 320/390 px sin recorte lateral aparente; se mantiene observación de legibilidad sin nuevo hallazgo independiente.
+- No se modificó CSS ni contenido productivo.
