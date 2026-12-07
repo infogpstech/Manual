@@ -27,3 +27,12 @@
 - Se añadió una comprobación previa para detectar nombres base duplicados entre miembros OOXML; no se permite sobrescritura silenciosa.
 - Respaldo exacto: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
 - La extracción se ejecutará con etiqueta `[parity-only][part-vi-media-only]`; los integradores productivos quedan excluidos.
+
+
+## Ejecución — 2026-12-07
+1. Extractor selectivo reforzado con el workaround CRC ya existente; controles de tamaño y SHA-256 conservados: completado.
+2. Workflow run 47840500125: SUCCESS; 25 medios únicos y 30 contextos extraídos al artefacto 16068333613: completado.
+3. Hoja de contacto de 25 medios generada y revisada: completado como triage preliminar.
+4. Coincidencias existentes confirmadas: image2, image3 e image9 por SHA-256; image24 por identidad de píxeles con m1_modelos_de_gps_y_sus_funciones_5.png: completado.
+5. Cotejo individual de los 21 medios restantes, matriz y verificación de posición/dimensiones: pendiente.
+6. Integración controlada de medios faltantes: pendiente; no se modifica producción hasta cerrar el cotejo.
