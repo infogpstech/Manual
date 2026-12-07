@@ -328,3 +328,10 @@
 - No se localizaron figuras didácticas de fuente en los párrafos de 1.1; los medios tempranos del DOCX son preliminares/de portada.
 - Sin cambios HTML/CSS/JS/assets. Sin navegador ni consulta externa; no se declara aprobación visual ni validación técnica externa.
 - M1 continúa abierto. Pendiente: tablas/avisos, revisión funcional restante y evidencia visual real. M2 permanece bloqueado hasta cierre de M1.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-TABLE-NAV-028 — tablas y revisión estática (2026-12-07)
+- HEAD de inicio: `38fe69f8e301ed8bdc0cd678a15f2bcbf1f0ba77`; rama de trabajo exclusiva; `main` intacta.
+- QA-VIS-028 documenta tabla complementaria de ubicaciones, tabla de glosario, dos iconos warning y revisión estática de acordeones/navegación/CSS.
+- Código contempla ARIA, Escape, foco/Tab, búsqueda asíncrona y scroll de tablas; sin navegador funcional. Chromium headless no pudo cargar el sitio remoto por timeout; sin screenshots ni viewport real.
+- Sin cambios en HTML/CSS/JS/assets. M1 abierto; pendientes de corrección editorial, validación técnica y prueba visual/funcional real. M2 bloqueado.
