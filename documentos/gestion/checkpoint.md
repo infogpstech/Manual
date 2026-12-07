@@ -2258,3 +2258,8 @@
 - Plan_MAN-PARTE-VI-MEDIA-001.md actualizado en commit ae451b537f0c33d33dce84431e10f2f93362e778.
 - Run 47840500125 SUCCESS; artefacto 16068333613, 25 medios/30 referencias.
 - Matriz individual y cotejo de 21 medios siguen pendientes; no se declara migración gráfica completa.
+
+
+## MAN-CP-MAN-PARTE-VI-MEDIA-001 — changelog actualizado (2026-12-07)
+- CHANGESLOGS.md actualizado en commit cd43aca101e7931fa2cc0ebb83313d8a09004ed1; registra el run 47840500125, la extracción 25/30 y las cuatro correspondencias preliminares.
+- Los 21 medios restantes siguen pendientes de cotejo individual; no hay integración productiva en este commit.
