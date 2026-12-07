@@ -338,3 +338,10 @@
 ### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-047, accesibilidad automatizada M1
 - Run 47858867300/job 146767195828, artifact 16077167032: M1 390/1366 px, HTTP 200, 0 violaciones axe-core, 0 incomplete.
 - Se registra PASS automatizado; no sustituye revisión manual de lector de pantalla, contenido alternativo ni navegación completa. M1 permanece abierto.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-048, cotejo visual M1 1.3 y 1.4
+- PDF pp.7–8, Word Parte I pp.8–9 y capturas web 390/1440 px inspeccionadas visualmente.
+- 1.3: siete competencias y orden general conservados; se confirman diferencias de contenido ya registradas en QA-VIS-002, más párrafo introductorio/cierre editorial adicionales. Sin figuras fuente omitidas.
+- 1.4: fuente presenta doce definiciones numeradas; web usa tabla de dos columnas y añade términos complementarios. Se confirman las pérdidas/cambio terminológico de QA-VIS-003. En móvil la tabla es alta y estrecha, sin recorte lateral observado.
+- Sin cambios productivos. M1 continúa abierto.

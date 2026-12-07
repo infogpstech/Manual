@@ -2271,3 +2271,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-047, accesibilidad automatizada M1
 - Se descargó y revisó artifact 16077167032 del run 47858867300. M1 obtuvo cero violaciones axe-core e incomplete en 390/1366 px. El job general queda REVIEW por hallazgos en otros módulos; no se atribuyen a M1.
 - QA-VIS-047, Beta y checkpoint actualizados. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-048, cotejo visual de competencias y glosario M1
+- Comparados los renders PDF pp.7–8 y Word Parte I pp.8–9 con capturas web M1 390/1440. Se documentó la estructura visual de 1.3 y 1.4 y se confirmó visualmente el contexto de QA-VIS-002/003.
+- Se reutilizaron artefactos existentes; no se modificaron fuentes ni código productivo.

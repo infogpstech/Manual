@@ -1402,3 +1402,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## M1 — accesibilidad automatizada
 - [x] axe-core en Chromium a 390 y 1366 px: HTTP 200 y cero violaciones, cero incomplete (run 47858867300, job 146767195828, artifact 16077167032).
 - [ ] Completar revisión manual de lector de pantalla, navegación real con teclado y contenido alternativo; el PASS de axe-core no cubre por sí solo estas comprobaciones.
+
+
+## QA-VIS-048 — cotejo visual de M1 1.3 y 1.4
+- [x] Comparación PDF p.7 / Word Parte I p.8 con web M1 390/1440: siete competencias en el mismo orden general; QA-VIS-002 conserva los detalles de contenido que deben restituirse.
+- [x] Comparación PDF p.8 / Word Parte I p.9 con tabla web: doce definiciones fuente, estructura convertida a tabla de dos columnas y términos adicionales; QA-VIS-003 conserva las diferencias de definición/terminología.
+- [ ] Restituir contenido fuente en fase autorizada y volver a validar legibilidad de glosario a 320/360/390/430/768/1024/1440 px.

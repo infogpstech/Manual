@@ -303,3 +303,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Artefacto 16077167032 del run 47858867300; axe-core en Chromium 390/1366 px.
 - M1: HTTP 200 en ambos tamaños, cero violaciones y cero nodos incomplete. PASS automatizado.
 - Límite: no reemplaza prueba manual de lector de pantalla, contenido alternativo ni interacción. M1 continúa abierto por otros hallazgos.
+
+
+## QA-VIS-048 — cotejo visual M1 1.3 y 1.4
+- Renders inspeccionados: PDF pp.7–8, Word Parte I pp.8–9; capturas web Chromium 390 y 1440 px.
+- 1.3: siete competencias y orden general conservados, pero la web incluye texto introductorio/cierre y condensa detalles ya registrados en QA-VIS-002. Sin figuras fuente omitidas.
+- 1.4: doce términos fuente presentados en lista numerada; web los convierte en tabla de dos columnas y añade entradas complementarias. Las pérdidas/cambio terminológico se mantienen en QA-VIS-003. La tabla móvil es larga y estrecha, sin recorte lateral observado.
+- M1 no se cierra: QA-VIS-002/003 continúan pendientes de corrección autorizada y validación Beta.
