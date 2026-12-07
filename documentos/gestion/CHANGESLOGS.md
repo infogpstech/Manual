@@ -1786,3 +1786,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-07 — MAN-PARTE-IV-CUT-SAFETY-001
 - M7 incorpora la precaución de separar y aislar los extremos cuando un procedimiento autorizado requiera interrumpir un conductor, y restaurar la continuidad con un conector/terminal aprobado si la identificación es incorrecta.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (auditoría inicial)
+- Se identifica image35.png como figura original adicional de Parte IV relacionada con identificación de extremos; extracción/inspección pendiente.

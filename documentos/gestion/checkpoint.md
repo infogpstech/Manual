@@ -1988,3 +1988,11 @@
 - Si el conductor no corresponde a la función buscada, M7 indica suspender la intervención y restaurar la continuidad con conector/terminal aprobado conforme al procedimiento del vehículo.
 - No se migran pruebas exploratorias con el motor encendido.
 - Beta visual/editorial pendiente.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — inicio (2026-12-07)
+- Fuente Parte IV DOCX blob: `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- Se detectó una figura adicional image35.png en el contexto de identificación de extremos del conductor (párrafo 263), 1,026,898 bytes, SHA-256 `ebf07867cc7bbbdf62e6c3401a43676f944209d3c565cd81ed63413d65edd72f`.
+- M7 no contiene una referencia a image35 ni el paso explícito de identificación de extremos después del aislamiento.
+- Backup exacto del workflow previo: blob `dd040d966c185de025e5a293530669f1e4cee929`.
+- Próximo: extraer image35 selectivamente, inspeccionar su contenido y verificar duplicados antes de integrarla.

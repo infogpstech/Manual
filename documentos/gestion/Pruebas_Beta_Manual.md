@@ -1209,3 +1209,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que los extremos se mantengan separados y aislados.
 - [ ] Confirmar la indicación de restaurar continuidad con un conector/terminal aprobado si el conductor no corresponde.
 - [ ] Revisar presentación en móvil y escritorio.
+
+
+### MAN-PARTE-IV-CUT-ENDS-001 — identificación de extremos
+- [ ] Inspeccionar image35.png y confirmar su contexto visual.
+- [ ] Confirmar integridad SHA-256 y dimensiones del original.
+- [ ] Verificar que M7 identifique ambos extremos solo con instrumento y diagrama del vehículo.
+- [ ] Confirmar que no se publique el pinout 30/87a sin validación específica.
+- [ ] Revisar proporción y legibilidad móvil/escritorio.

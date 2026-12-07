@@ -2133,3 +2133,11 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Añadir que, si el conductor no corresponde, se debe suspender la intervención y restaurar la continuidad con un conector/terminal aprobado.
 - [x] Excluir las pruebas exploratorias con motor encendido.
 - [ ] Revisión Beta editorial y visual en móvil/escritorio.
+
+
+## MAN-PARTE-IV-CUT-ENDS-001 — identificación segura de extremos y figura original
+- Fuente: Parte IV, párrafos 250–263; imagen35.png (1,026,898 bytes; SHA-256 `ebf07867cc7bbbdf62e6c3401a43676f944209d3c565cd81ed63413d65edd72f`), contexto OOXML párrafo 263.
+- M7 no contiene la identificación de los extremos después de aislar el conductor ni la figura original image35.
+- Alcance: extraer e inspeccionar la figura; conservar la indicación de separar/aislar extremos y usar instrumento/diagrama para identificarlos, sin migrar pinout 30/87a ni pruebas de corte con motor encendido.
+- Auditoría y plan: MAN-PARTE-IV-CUT-ENDS-001.
+- Estado: extracción visual selectiva pendiente.

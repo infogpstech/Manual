@@ -198,6 +198,48 @@ jobs:
           retention-days: 5
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
+      - name: Prepare selective Parte IV image35 for ignition-end identification
+        if: ${{ contains(github.event.head_commit.message, '[part-iv-image35-only]') }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib, subprocess, csv
+          docx=Path("documentos/fuentes/Manual Borrador_parte IV.docx")
+          expected_blob="8cd3a2a4a845585b8d93b209df58bc72fbb9642e"
+          actual_blob=subprocess.check_output(["git","hash-object",str(docx)],text=True).strip()
+          if actual_blob!=expected_blob:
+              raise SystemExit(f"BLOCKING: Parte IV DOCX changed: {actual_blob}")
+          member="word/media/image35.png"
+          expected_size=1026898
+          expected_sha="ebf07867cc7bbbdf62e6c3401a43676f944209d3c565cd81ed63413d65edd72f"
+          with ZipFile(docx) as z: data=z.read(member)
+          digest=hashlib.sha256(data).hexdigest()
+          if len(data)!=expected_size or digest!=expected_sha:
+              raise SystemExit(f"BLOCKING: image35 mismatch: bytes={len(data)} sha256={digest}")
+          context=Path("extraccion/docx_image_context.tsv")
+          rows=[]
+          with context.open(encoding="utf-8",newline="") as f:
+              for row in csv.DictReader(f,delimiter=chr(9)):
+                  if row["documento"]==docx.name and row["medio"]==member and row["indice_parrafo"]=="263":
+                      rows.append(row)
+          if len(rows)!=1:
+              raise SystemExit(f"BLOCKING: expected one image35 context, found {len(rows)}")
+          out=Path("extraccion/seleccionada/parte-iv-image35")
+          out.mkdir(parents=True,exist_ok=True)
+          (out/"parte-iv-image35.png").write_bytes(data)
+          with (out/"contexto.tsv").open("w",encoding="utf-8",newline="") as f:
+              w=csv.DictWriter(f,fieldnames=list(rows[0]),delimiter=chr(9));w.writeheader();w.writerows(rows)
+          print(f"PASS: image35 extracted; {len(data)} bytes; SHA-256 verified; context paragraph 263 confirmed")
+          PY
+      - name: Publish selective Parte IV image35
+        if: ${{ contains(github.event.head_commit.message, '[part-iv-image35-only]') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-iv-image35-selective
+          path: extraccion/seleccionada/parte-iv-image35/
+          if-no-files-found: error
+          retention-days: 5
       - name: Prepare selective Parte IV ignition-cut media
         run: |
           python - <<'PY'

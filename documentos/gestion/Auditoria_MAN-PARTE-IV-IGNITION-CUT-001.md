@@ -45,3 +45,9 @@
 - Se verificaron las dos referencias únicas, la existencia de ambos PNG y la coincidencia de tamaño/SHA-256 con la fuente.
 - El diff productivo se limitó a M7 y los dos assets originales; registros de auditoría, plan, Beta, tareas y checkpoint se actualizaron.
 - La prueba automatizada no sustituye la revisión visual real en navegador móvil/escritorio.
+
+
+## Figura adicional identificada — image35 (2026-12-07)
+- Parte IV, párrafo 263, acompaña la identificación de extremos del conductor mediante multímetro o probador de línea.
+- Tamaño 1,026,898 bytes; SHA-256 `ebf07867cc7bbbdf62e6c3401a43676f944209d3c565cd81ed63413d65edd72f`.
+- No se integra hasta inspeccionar visualmente su contenido y descartar equivalencia con assets actuales.
