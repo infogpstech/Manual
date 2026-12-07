@@ -11162,3 +11162,18 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Revisión estática: PASS (seis iframes, cuatro IDs únicos, seis bloques, cero referencias `video_qr`).
 - Beta pendiente: pulsar Play en cuatro videos únicos y revisar móvil/escritorio. El QA anterior no verificó reproducción audiovisual real.
 - Auditoría y plan creados; tarea y pruebas Beta actualizadas.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001 — auditoría integral y consolidación de gestión (2026-12-07)
+- HEAD de inicio: `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
+- No se modificó HTML, CSS, JavaScript ni assets. Esta etapa es de auditoría sin código.
+- Auditoría única: `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`; plan de continuación incluido dentro del mismo archivo.
+- Hallazgos confirmados: M3 presenta 12 subtemas del panel lateral dentro de un único acordeón; la mayoría de módulos no representa subtemas en el panel; el tema activo no sigue scroll manual; entrada general a módulos deja acordeones cerrados; nota importante de PDF p.41 pierde triángulo amarillo en M4.
+- Riesgos de escala: Check Engine usa regla genérica de 260 px; triángulos tienen 34×34 px; EPC 72×30 px y Lock/Unlock 24×24 px. Cotejo final de navegador pendiente.
+- Evidencia PDF visual: pp.41, 42, 67, 68, 72 y 73 (artifact 16068793649). Recursos M4 pp.41–42 coinciden; escala final pendiente.
+- Recortes DOCX: manifiesto Parte VI no incluye `a:srcRect` ni modo de relleno; cotejo global pendiente.
+- M7 QR: seis reproductores, cuatro IDs únicos; reproducción audiovisual pendiente.
+- QA responsive run 47846422017: FAILURE, 149 ejecuciones/34 incidencias; axe-core y navegación/teclado SUCCESS.
+- Registro raíz de tareas preservado en `Tareas_activas_historico_2026-12-07.md`; tareas vigentes consolidadas en `Tareas_activas_38.md`; 240 registros antiguos de checkpoint trasladados al histórico y 29 recientes conservados más esta entrada (30).
+- Las auditorías históricas se conservan; esta es la única auditoría activa para la revisión visual/funcional.
+- Próximo: completar cotejo de las siete partes DOCX/PDF y revisión manual responsive/funcional; no implementar código hasta cerrar auditoría.

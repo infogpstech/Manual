@@ -1,34 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001 — auditoría integral y consolidación de gestión (2026-12-07)
-- HEAD de inicio: `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
-- No se modificó HTML, CSS, JavaScript ni assets. Esta etapa es de auditoría sin código.
-- Auditoría única: `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`; plan de continuación incluido dentro del mismo archivo.
-- Hallazgos confirmados: M3 presenta 12 subtemas del panel lateral dentro de un único acordeón; la mayoría de módulos no representa subtemas en el panel; el tema activo no sigue scroll manual; entrada general a módulos deja acordeones cerrados; nota importante de PDF p.41 pierde triángulo amarillo en M4.
-- Riesgos de escala: Check Engine usa regla genérica de 260 px; triángulos tienen 34×34 px; EPC 72×30 px y Lock/Unlock 24×24 px. Cotejo final de navegador pendiente.
-- Evidencia PDF visual: pp.41, 42, 67, 68, 72 y 73 (artifact 16068793649). Recursos M4 pp.41–42 coinciden; escala final pendiente.
-- Recortes DOCX: manifiesto Parte VI no incluye `a:srcRect` ni modo de relleno; cotejo global pendiente.
-- M7 QR: seis reproductores, cuatro IDs únicos; reproducción audiovisual pendiente.
-- QA responsive run 47846422017: FAILURE, 149 ejecuciones/34 incidencias; axe-core y navegación/teclado SUCCESS.
-- Registro raíz de tareas preservado en `Tareas_activas_historico_2026-12-07.md`; tareas vigentes consolidadas en `Tareas_activas_38.md`; 240 registros antiguos de checkpoint trasladados al histórico y 29 recientes conservados más esta entrada (30).
-- Las auditorías históricas se conservan; esta es la única auditoría activa para la revisión visual/funcional.
-- Próximo: completar cotejo de las siete partes DOCX/PDF y revisión manual responsive/funcional; no implementar código hasta cerrar auditoría.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM — secuencia de figuras Ford Territory (2026-12-07)
 - Se amplía la auditoría única con F-014: el PDF p.67 presenta F29 antes de la secuencia de p.68; M7 HTML presenta RY02 primero y F29 después (líneas 503–508).
 - La tarea histórica `MAN-PDF-FORD-TERRITORY-CAPTION-001` ya registra la diferencia Word/M7 frente al PDF; falta confirmar directamente la secuencia DOCX.
@@ -354,3 +325,13 @@
 - Pruebas: lectura de normas y registros; inspección estática del panel 1.2 en `modulos/modulo1.html`. Sin navegador ni prueba visual ejecutada.
 - Pendientes: cotejo detallado de 1.2.1–1.2.10; investigación técnica con fuentes fechadas; revisión del glosario y otros bloques M1; QA visual móvil/escritorio y evidencia de cierre.
 - Siguiente: continuar auditoría M1 sin avanzar a M2 hasta cerrar todas las verificaciones.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-1.2-MAPPING — matriz individual (2026-12-07)
+- HEAD de inicio: `ff788914a677987da1993034fa3c6924c8909bc2`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
+- QA-VIS-023 ampliado con matriz individual de 1.2.1–1.2.10, citando páginas del PDF y párrafos de las Partes III, VI y VII.
+- QA-VIS-024 ampliado con validaciones pendientes: sentido convencional de corriente/electrones, carácter nominal de 12/24 V, rango analógico 0–12 V, alcance de PWM y regla Add-a-Fuse.
+- Se conserva la distinción entre contenido fuente, ampliaciones técnicas y diferencia PDF/DOCX sobre alternador. QA-VIS-026 sigue como requisito, no como implementación.
+- No se modificó HTML, CSS, JavaScript ni assets. No se ejecutó navegador; las pruebas visuales siguen pendientes.
+- Pendientes: validar técnicamente las afirmaciones; cotejar tablas/avisos y glosario; revisar los demás bloques de M1; pruebas móvil/escritorio y cierre con evidencia.
+- Siguiente: completar validaciones y revisión restante de M1 antes de M2.

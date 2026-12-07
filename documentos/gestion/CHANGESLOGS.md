@@ -2087,3 +2087,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró el requisito de evaluar la cobertura introductoria de electrónica vehicular y sistemas modernos de encendido en M1 1.2. La diferencia respecto del PDF/DOCX no se considera defecto por sí sola cuando se trata de ampliaciones didácticas correctas incorporadas después de la migración.
 - Se incluyeron como criterios DC/AC, magnitudes eléctricas, polaridad, sistemas nominales de 12/24 V, batería, alternador, regulación, distribución/protección y una explicación breve de encendido por llave, botón/Smart Key, tarjeta y arranque sin botón mediante autorización electrónica y pedal de freno.
 - La solicitud queda registrada para evaluación; no se modificó contenido productivo ni se implementaron todavía estas ampliaciones.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / matriz individual de M1 1.2
+- Se amplió QA-VIS-023 con trazabilidad individual de los diez subapartados: PDF p.7 y pp.32–33; DOCX Partes III, VI y VII con párrafos específicos para voltaje/baterías, ignición, fusibles, relés, masa y ubicaciones.
+- Se clasificaron correspondencias parciales, ampliaciones didácticas y diferencia documental del alternador. No se trató la ausencia en PDF/DOCX como defecto automático.
+- QA-VIS-024 incluye validaciones técnicas pendientes sobre corriente convencional/electrones, referencia 12/24 V, rango analógico 0–12 V, afirmación PWM y regla universal Add-a-Fuse.
+- QA-VIS-025 mantiene la diferencia PDF/DOCX sobre alternador; QA-VIS-026 conserva el requisito de electrónica básica y tipos modernos de encendido sin implementar cambios de contenido.
+- Sin cambios productivos ni pruebas visuales de navegador; M1 continúa abierto y bloquea M2.

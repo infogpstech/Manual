@@ -138,3 +138,10 @@
 - Investigar y documentar de forma concisa el funcionamiento de encendido por llave, botón con Smart Key, tarjeta electrónica y arquitecturas modernas que autorizan/activan el arranque sin pulsar botón, incluyendo las que requieren pisar el freno.
 - No ejecutar todavía cambios de contenido derivados de este requisito. Primero registrar evidencia y fuentes técnicas en la auditoría única; conservar el contenido complementario correcto y señalar cualquier inexactitud por separado.
 - **Estado:** requisito registrado; pendiente de evaluación dentro del cierre de M1. M2 continúa bloqueado hasta completar M1.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — avance del cotejo M1 1.2 (2026-12-07)
+- Se incorporó a QA-VIS-023 una matriz individual para 1.2.1–1.2.10 con fuentes PDF/DOCX y clasificación de correspondencias directas, parciales y ampliaciones.
+- Se identificaron pendientes técnicos concretos en QA-VIS-024: simplificación sobre sentido de corriente/electrones; referencia 12/24 V; rango analógico 0–12 V; prohibición general sobre PWM; instrucción universal Add-a-Fuse; alcance del sistema de carga.
+- La matriz no aprueba globalmente el contenido ni cierra M1. QA-VIS-025 sigue pendiente por diferencia PDF/DOCX sobre alternador y QA-VIS-026 queda como requisito de evaluación adicional, sin implementación.
+- Próximo: resolver validaciones técnicas documentales, cotejar frase por frase las tablas/avisos y revisar glosario/otros bloques de M1.
