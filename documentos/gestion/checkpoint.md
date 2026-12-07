@@ -1,30 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-HISTORICAL-PDF-MIGRATION-001 — 37 medios históricos reconciliados (2026-12-07)
-- HEAD de inicio: `41095d4ba5c218fdc5931c8c40717d23044e217a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
-- Artifact `historical-pdf-media`, run `47682674969`, artifact ID `16001766070`, 37 recursos.
-- Comparación SHA-256 individual: 37/37 coinciden exactamente con assets ya publicados en M1/M2/M7.
-- 0 medios históricos raster exclusivos pendientes; no se crearon duplicados ni se modificaron módulos.
-- Se mantiene pendiente el cotejo de páginas vectoriales y diferencias textuales de PDF; no se declara paridad total de los PDF históricos.
-- Próximo: inspeccionar los 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF), sin convertir originales ni publicar recursos no validados.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — extractor protegido y listo (2026-12-07)
 - HEAD de inicio: `deffead74535d5c7c3aab04c90a24c0c376812da`; rama `redesign/manual-ux-2026-11-30`.
 - Script `scripts/extraer_medios_parte_vi.py` respaldado en blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
@@ -467,3 +442,12 @@
 - Se amplía QA-VIS-012: las imágenes fuente 18 y 19 del probador de línea tampoco se utilizan en M3; su omisión debe quedar ligada a la validación técnica del método.
 - No se modificó código ni recursos productivos. Próximo: continuar M4 y mantener abiertas las decisiones editoriales/técnicas de M3.
 - Este registro se incorpora en el mismo commit documental que actualiza auditoría, tareas, plan y Beta.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4 — cotejo arnés y empalmes (2026-12-07)
+- HEAD de inicio: `f67c389eef8b95191cbcf6f755dea22918853ac7`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo de M4 con DOCX Parte III/IV: arnés, calibres 16/22, puntos de conexión, recorrido, empalmes, encintado y terminales.
+- Cuatro figuras fuente image39–42 coinciden visualmente con los recursos web (puntos de conexión, recorrido, calibres y empalmes escalonados).
+- QA-VIS-013: advertencia global anti-soldadura contradice el método fuente específico para micrófono; QA-VIS-014: detalles de conexión y ubicación de micrófono no aparecen en su sección; QA-VIS-015: «Norma Técnica» sin referencia identificada.
+- Resto de figuras, pruebas, periféricos y responsive pendientes. No se modificó HTML/CSS/JS/assets.
+- Próximo: continuar con M5 y fuentes de periféricos/pruebas.

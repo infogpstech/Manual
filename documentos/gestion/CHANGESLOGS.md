@@ -2010,3 +2010,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registran QA-VIS-010 (orden de recepción reordenado y saludo duplicado), QA-VIS-011 (fuente inconsistente en secuencia Smart Key; web remite al OEM) y QA-VIS-012 (diferencia sobre usar brillo del probador de línea para estimar voltaje).
 - Verificación visual de tres figuras fuente: image15, image16 e image17 coinciden con las imágenes web de identificación del vehículo, aseguramiento del área e inspección visual interior.
 - Resto de imágenes, formulario OT, responsive y navegación quedan pendientes. Sin cambios de código ni assets productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo M4
+- Cotejados DOCX Parte III/IV: arnés, conexiones, calibres 16/22, tendido, empalmes, encintado y terminales. La correspondencia textual se conserva en los puntos revisados.
+- Verificadas visualmente cuatro figuras fuente (image39–42): puntos de conexión, recorrido del arnés, calibres de cable y empalmes escalonados; coinciden con los recursos web.
+- Se registran QA-VIS-013 (contradicción de soldadura en micrófono), QA-VIS-014 (detalles de conexión/ubicación de micrófono omitidos) y QA-VIS-015 («Norma Técnica» sin referencia identificada).
+- Quedan pendientes imágenes de empalmes/terminales/relés/periféricos, pruebas, aceptación y responsive. Sin cambios de código ni recursos productivos.

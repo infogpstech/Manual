@@ -1322,3 +1322,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 - [ ] M3: decidir si la fotografía fuente de baterías reales en serie/paralelo (Parte III, imagen 14) debe acompañar a los esquemas web; registrar la aprobación de su omisión o incorporación.
 - [ ] M3: cotejar las imágenes fuente 18 y 19 del probador de línea con la decisión técnica registrada en QA-VIS-012.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — Módulo 4: arnés, empalmes y periféricos
+- [ ] Comparar visualmente las figuras fuente de empalme Wester Short, empalmes tipo T, terminales remachables, relé para motocicleta, micrófono y parlante con sus recursos web.
+- [ ] Verificar que la imagen de calibres conserve legibles las referencias cable café 16 y calibre 22, y que no se recorte ninguna flecha o rótulo.
+- [ ] Verificar las figuras de puntos de conexión, recorrido del arnés y empalmes escalonados en móvil/escritorio.
+- [ ] Confirmar legibilidad de la lista de verificación final, evidencia fotográfica y criterios de aceptación en 360/390/768/1440 px.

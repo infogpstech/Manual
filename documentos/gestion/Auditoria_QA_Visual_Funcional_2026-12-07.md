@@ -358,3 +358,69 @@ Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 
 - **Impacto:** se conserva la explicación conceptual, pero se pierde el ejemplo fotográfico de instalación física.
 - **Corrección requerida:** decidir si se incorpora la fotografía como complemento de los esquemas o si se aprueba formalmente su sustitución. No retirar los diagramas web.
 - **Dependencias o dudas:** confirmar si el material fotográfico debe conservarse por trazabilidad editorial o si los esquemas se consideran reemplazo suficiente.
+
+
+## 16. Cotejo de contenido y medios — Módulo 4 / Partes III–V (2026-12-07)
+
+**Fuentes cotejadas:** DOCX Parte III, párrafos 108–236 y 136–161; DOCX Parte IV, párrafos 1–138 y 140–171; PDF de las secciones de micrófono/parlante, páginas 84–87. Se revisó el contenido web de arnés, conexiones, calibre de cables, recorrido, empalmes, terminales, calidad de instalación y periféricos.
+
+### Resultados conformes
+- **Calibres:** la web conserva la asignación fuente de cable café calibre 16 para conexiones del relé/circuito de corte y calibre 22 para extensiones del arnés, además de la prohibición de sustituir calibre 16 por 22 en el circuito de corte y de respetar el código de colores (DOCX Parte III, párrafos 227–236).
+- **Puntos de conexión y recorrido:** se conservan los cuatro puntos de referencia (switch/Push Start, detrás del clúster, fusilera de cabina y posapié/estribo) y la planificación del recorrido (DOCX Parte III, párrafos 211–225).
+- **Distribución del arnés:** se conserva el criterio de seguir el arnés original, sujetar con fajillas, evitar calor, humedad, bordes y partes móviles, y distribuir unidad, alimentación, relé y botón de pánico para que no queden concentrados ni visibles (DOCX Parte III, párrafos 208 y 222–225).
+- **Empalmes y encintado:** la web conserva las técnicas Wester Short y tipo T, los criterios de derivación según calibre, los empalmes escalonados y las técnicas de encintado descritas en DOCX Parte IV, párrafos 21–67.
+- **Terminales:** se conservan las recomendaciones de terminales hembra, anillo/horquilla, crimpado y conexión a chasis/batería de DOCX Parte IV, párrafos 68–138. El detalle de configuración de terminales y pines de relé se encuentra también en M7, por lo que no se marca como omisión de M4.
+- **Medios cotejados visualmente:** cuatro imágenes de la fuente Parte III coinciden con los recursos web: image39 ↔ `m4_puntos_conexion_arnes.jpg`; image40 ↔ `m4_ruta_cableado_puerta_estribo.jpg`; image41 ↔ `m4_calibres_cableado_referencia.png`; image42 ↔ `m4_empalmes_escalonados.png`. Se conservan los rótulos de calibres 16/22 y el contenido de las fotografías de recorrido/empalmes.
+- **Limpieza:** el apartado web conserva los criterios fuente de higiene durante la instalación, retiro de residuos y entrega del vehículo limpio (DOCX Parte III, párrafos 136–161).
+
+### QA-VIS-013 — La prohibición general de soldadura contradice la fuente específica del micrófono
+- **Módulo/sección:** M4, bloque global posterior a 4.5 «Periféricos adicionales» y servicio de micrófono.
+- **Prioridad:** alta.
+- **Estado:** confirmado; validación técnica pendiente.
+- **Fuente:** PDF, páginas 84–86, «Servicio de Micrófono» y «Consideraciones de Instalación».
+- **Web:** `modulos/modulo4.html`, líneas 490–491 y 512–549.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la fuente recomienda empalmar los conductores del micrófono mediante soldadura con estaño, aislar cada unión y, si no es posible soldar, utilizar un empalme tipo «cola de rata». La web no conserva esa instrucción específica y añade una advertencia global que afirma que debe evitarse la soldadura automotriz y priorizar empalmes Western Union o terminales remachables.
+- **Impacto:** se presenta como prohibición general una modificación que contradice el método específico de la fuente para el micrófono. El rótulo «Norma Técnica» también atribuye carácter normativo a una recomendación sin identificar una norma externa.
+- **Corrección requerida:** solicitar validación técnica del método aplicable al micrófono y del alcance de la recomendación general. No extender una prohibición a todos los periféricos ni restaurar la soldadura sin confirmar el procedimiento aprobado. Diferenciar expresamente el método autorizado para micrófono del método para los demás empalmes.
+- **Dependencias o dudas:** aprobación técnica documentada y, si se invoca una norma externa, identificación de su referencia.
+
+### QA-VIS-014 — Se omiten detalles fuente de conexión y ubicación del micrófono
+- **Módulo/sección:** M4, «4.5. Periféricos adicionales — Micrófono».
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** PDF pp. 84–86: cable rojo a pin 1 (MICP), cable dorado a pin 2 (AGND), aislamiento individual, y ejemplos de ubicación oculta (esquina superior izquierda del parabrisas o panel de la luz de cabina).
+- **Web:** `modulos/modulo4.html`, líneas 490–491.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la web conserva la compatibilidad con GV300W/GV310LAU, la confidencialidad y la coordinación con Monitoreo, pero no incluye la asignación de los dos conductores del micrófono a sus pines ni los ejemplos fuente de ubicación discreta y protegida.
+- **Impacto:** el contenido específico del periférico queda incompleto en M4, aunque las funciones generales de pines de micrófono aparecen en el módulo de modelos.
+- **Corrección requerida:** recuperar los datos de conexión y ubicación de la fuente o enlazar de forma inequívoca al apartado donde estén desarrollados, evitando duplicar información sensible de ubicación más allá de lo necesario para el instalador.
+- **Dependencias o dudas:** confirmar que los pines y colores se mantengan para las revisiones GV300W/GV310LAU contempladas.
+
+### QA-VIS-015 — La afirmación «Norma Técnica» sobre Western Union no tiene respaldo identificado
+- **Módulo/sección:** M4, advertencia global al final de la página.
+- **Prioridad:** media.
+- **Estado:** confirmado; referencia normativa pendiente.
+- **Fuente:** DOCX Parte IV, párrafos 21–67, que describen Wester Short y empalmes tipo T; no se identifica una norma formal que obligue a priorizar Western Union.
+- **Web:** `modulos/modulo4.html`, líneas 516–549.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la web rotula «Norma Técnica» una recomendación de priorizar empalmes Western Union con cinta de alta tensión o terminales remachables, mientras que las fuentes describen Wester Short, empalmes tipo T y métodos específicos según la derivación.
+- **Impacto:** se puede interpretar como obligación normativa una recomendación que no cita documento, estándar ni autoridad técnica, y se mezclan nombres de técnicas diferentes.
+- **Corrección requerida:** identificar la norma o fuente que respalda esa afirmación; si no existe, cambiar el rótulo por «Recomendación de instalación» y no sustituir los métodos concretos descritos en la fuente.
+- **Dependencias o dudas:** referencia técnica que autorice el término «Norma Técnica» y el alcance del método recomendado.
+
+### Cobertura visual pendiente de M4
+- Se verificaron cuatro imágenes fuente de arnés, calibres, recorrido y empalmes escalonados. La correspondencia visual fue confirmada.
+- Pendiente cotejar las imágenes de empalmes Wester Short, derivaciones tipo T, terminales, relés, motocicleta y demás periféricos, además de las imágenes de evidencia fotográfica.
+- Pendiente validar la legibilidad de tablas/listas de comprobación, el orden de las figuras y la visualización en móvil/escritorio.
+- La comparación de la sección de micrófono se limita al texto; la figura fuente y su ubicación web requieren revisión visual adicional.
+
+## 17. Estado de cobertura de M4
+- **Texto de arnés, calibres, recorrido, empalmes y terminales:** cotejado parcialmente y conforme en los puntos indicados.
+- **Medios fuente:** cuatro coincidencias visuales confirmadas; el resto pendiente.
+- **Micrófono:** QA-VIS-013/014 registrados; método y detalles de conexión requieren validación.
+- **Rótulo «Norma Técnica»:** QA-VIS-015 registrado.
+- **Pruebas, aceptación, periféricos adicionales y responsive:** cotejo pendiente de cierre.
+
+## 18. Próximo paso de auditoría
+Continuar con M5 y las fuentes que correspondan a las funciones/periféricos y pruebas de instalación; mantener abiertos QA-VIS-013 a QA-VIS-015 hasta recibir validación técnica.

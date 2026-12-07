@@ -10891,3 +10891,30 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - CSS estático conserva proporción (`width:100%; height:auto; object-fit:contain`) y límite 75vh.
 - Beta visual móvil/escritorio y escaneo físico QR pendientes.
 - Próximo: continuar con la siguiente brecha no bloqueada de la migración integral; la validación OEM de GV50LAU/GV58LAU permanece pendiente.
+
+
+## MAN-CP-MAN-HISTORICAL-PDF-MIGRATION-001 — 37 medios históricos reconciliados (2026-12-07)
+- HEAD de inicio: `41095d4ba5c218fdc5931c8c40717d23044e217a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Artifact `historical-pdf-media`, run `47682674969`, artifact ID `16001766070`, 37 recursos.
+- Comparación SHA-256 individual: 37/37 coinciden exactamente con assets ya publicados en M1/M2/M7.
+- 0 medios históricos raster exclusivos pendientes; no se crearon duplicados ni se modificaron módulos.
+- Se mantiene pendiente el cotejo de páginas vectoriales y diferencias textuales de PDF; no se declara paridad total de los PDF históricos.
+- Próximo: inspeccionar los 10 medios DOCX no estándar (8 WDP y 2 WMF/EMF), sin convertir originales ni publicar recursos no validados.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
