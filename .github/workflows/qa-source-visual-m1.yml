@@ -33,8 +33,8 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import re, subprocess, fitz
-          from docx import Document
+          import re, subprocess, fitz, zipfile
+          from lxml import etree
 
           root = Path("documentos/fuentes")
           out = Path("qa-source-render/m1")
@@ -61,8 +61,14 @@ jobs:
           ], check=True, capture_output=True, text=True)
           converted = tmp / "Manual Borrador_parte I.pdf"
           word_pdf = fitz.open(converted)
-          doc = Document(docx_path)
-          paras = [p.text.strip() for p in doc.paragraphs]
+          # Leer solo word/document.xml. python-docx intenta validar también medios
+          # DOCX ajenos al texto y puede abortar si un recurso gráfico tiene CRC defectuoso.
+          with zipfile.ZipFile(docx_path) as z:
+              xml = etree.fromstring(z.read("word/document.xml"))
+          ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+          paras = []
+          for p in xml.xpath(".//w:body/w:p", namespaces=ns):
+              paras.append("".join(p.xpath(".//w:t/text()", namespaces=ns)).strip())
           targets = [(i + 1, t) for i, t in enumerate(paras) if 109 <= i + 1 <= 182 and t]
           norm = lambda s: re.sub(r"\s+", "", s).casefold()
           mapping = []
