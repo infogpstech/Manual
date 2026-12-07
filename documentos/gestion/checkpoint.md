@@ -412,3 +412,6 @@
 - Check Engine requiere revisión de escala en navegador; el cotejo PDF/DOCX, imágenes, recortes, responsive y playback de M7 siguen pendientes. No se modificó HTML/CSS/JS ni assets.
 - Se incorporó la aclaración del responsable: glosario al final de cada módulo; introducción breve en panel lateral de portada y completa al inicio de M1; tabla de contenido del PDF sustituida por navegación lateral propia y sincronizada.
 - Próximo paso: completar cotejo de M7 contra PDF/DOCX y evidencia visual; mantener auditoría abierta.
+
+- **QA estático M7 posterior al checkpoint:** 53 imágenes referenciadas y todas las rutas locales existentes; seis iframes/cuatro IDs de video; cero anclas locales rotas y cero IDs HTML duplicados. Cuatro recursos gráficos se reutilizan dos veces; pendiente validar si cada repetición responde al contexto fuente. No se ejecutó navegador ni playback.
+- **CI:** sin workflows push asociados al commit documental.

@@ -93,3 +93,5 @@
 - Check Engine se encuentra en un contenedor genérico y requiere comprobación de escala en navegador; no se confirma defecto sin evidencia visual.
 - El cotejo PDF/DOCX, imágenes, recortes, responsive y reproducción real de M7 sigue pendiente. No se modificó código ni assets.
 - Se incorporó expresamente la aclaración de estructura editorial: glosario al final; introducción breve en el panel lateral y completa al inicio de M1; navegación lateral propia en sustitución de la tabla de contenido del PDF.
+
+- QA estático M7: todas las rutas locales de las 53 imágenes comprobadas existen; seis reproductores con cuatro IDs; sin anclas rotas ni IDs duplicados. Las referencias repetidas quedan sujetas a cotejo contextual, no se eliminan durante auditoría.

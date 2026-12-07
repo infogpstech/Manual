@@ -2037,3 +2037,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Check Engine requiere confirmar escala en navegador; no se declara defecto sin evidencia.
 - No se completó aún el cotejo PDF/DOCX de M7, ni las pruebas responsive o de reproducción real. No se modificó código ni assets.
 - Se registró la aclaración estructural del responsable: glosario al final; introducción breve en panel lateral y completa al inicio de M1; navegación lateral propia en sustitución de la tabla de contenido del PDF.
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA estático complementario M7
+- Verificadas 53 referencias de imagen: todas las rutas locales existen en el árbol del repositorio.
+- Verificados seis iframes y cuatro IDs únicos; cero anclas locales rotas y cero IDs HTML duplicados.
+- Se identificaron cuatro recursos gráficos referenciados dos veces; las repeticiones quedan pendientes de cotejo contextual y no se consideran errores automáticos.
+- Sin workflows push asociados al commit documental. La comprobación no sustituye pruebas en navegador ni reproducción audiovisual real.

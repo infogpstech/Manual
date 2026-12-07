@@ -582,3 +582,15 @@ Continuar con M7 y cotejar relés, bloqueo, señales, configuraciones de vehícu
 
 ## 24. Próximo paso
 Completar el cotejo de M7 contra las secciones correspondientes del PDF consolidado y las partes Word, verificando especialmente los diagramas de relés, configuraciones particulares, señales, ejemplos de fusileras, iconos Lock/Unlock, Check Engine, triángulos y videos. Mantener QA-VIS-001 a QA-VIS-022 abiertos según sus dependencias y continuar con M8 solo después de completar esta comparación.
+
+
+### QA estático complementario de M7 — integridad de referencias
+- Se analizaron las referencias locales `src`/`href` de `modulos/modulo7.html` contra el árbol GitHub de la misma revisión.
+- **Imágenes:** 53 elementos `img`; todas las rutas locales referenciadas existen en el repositorio.
+- **Videos:** 6 elementos `iframe`; 4 IDs únicos de YouTube. Esta comprobación solo confirma el marcado y los destinos declarados, no la reproducción real.
+- **Anclas internas:** no se detectaron destinos locales inexistentes.
+- **IDs HTML:** no se detectaron IDs duplicados.
+- **Recursos repetidos:** `moto_rele_pulso_negativo.webp`, `m7_rele_interfaz_senal_positiva.png`, `m7_bloqueo_seguros_iconos.png` y `m7_advertencia_circuito.png` aparecen dos veces cada uno. La repetición no se clasifica automáticamente como error; se debe validar el contexto y la secuencia de cada aparición contra la fuente. QA-VIS-022 se mantiene centrado en la figura compuesta Lock/Unlock.
+- **CI:** no se encontraron ejecuciones de workflow asociadas al evento push para este commit documental.
+- **Alcance:** inspección estática únicamente; no sustituye comparación con PDF/DOCX, navegador responsive ni prueba de reproducción.
+

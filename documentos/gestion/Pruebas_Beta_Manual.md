@@ -1362,3 +1362,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Introducción breve en el panel lateral de portada y contenido completo al inicio de M1, después de la portada.
 - [ ] La tabla de contenido del PDF no se reproduce como página web; la sustituye la navegación propia del panel lateral.
 - [ ] El panel lateral mantiene navegación independiente y sincroniza el tema activo con el contenido visible.
+
+- [ ] Confirmar en M7 las cuatro parejas de recursos gráficos repetidos (`moto_rele_pulso_negativo.webp`, `m7_rele_interfaz_senal_positiva.png`, `m7_bloqueo_seguros_iconos.png`, `m7_advertencia_circuito.png`) contra la secuencia y contexto fuente; conservar repeticiones intencionales.
+- [ ] Verificar que las 53 referencias de imagen que actualmente resuelven localmente sigan cargando correctamente en navegador; la comprobación estática de rutas no valida descarga/renderizado real.
