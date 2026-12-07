@@ -2043,3 +2043,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Verificados seis iframes y cuatro IDs únicos; cero anclas locales rotas y cero IDs HTML duplicados.
 - Se identificaron cuatro recursos gráficos referenciados dos veces; las repeticiones quedan pendientes de cotejo contextual y no se consideran errores automáticos.
 - Sin workflows push asociados al commit documental. La comprobación no sustituye pruebas en navegador ni reproducción audiovisual real.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / control secuencial M1–M12
+- Se revisó el estado real del informe: los cotejos textuales M1–M6 existen en orden, pero no representan cierres integrales; M7 cuenta únicamente con inventario estructural y QA estático, sin cotejo completo PDF/DOCX.
+- Se agregó a la auditoría una matriz explícita M1–M12 y una regla de avance por puertas: terminar todas las secciones, medios, estructura, interacción y responsive del módulo actual antes de pasar al siguiente.
+- La reanudación vuelve a M1 para completar su cobertura visual/funcional pendiente; no se repiten ni eliminan los hallazgos textuales QA-VIS-002 a QA-VIS-021. M7 se mantiene preliminar y M8–M10 no iniciados.
+- No se modificó código, CSS, JavaScript ni recursos productivos. No se declara ningún módulo cerrado ni prueba visual/Beta aprobada por esta actualización documental.
