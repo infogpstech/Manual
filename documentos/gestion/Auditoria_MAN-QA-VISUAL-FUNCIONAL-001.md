@@ -229,3 +229,23 @@ El cotejo completo de las siete partes, recortes Word, reproducción audiovisual
 - **Evidencia web:** M7 usa `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` como iconos inline separados, clase `.remote-control-icon`, 24 px.
 - **Resultado:** la web no publica la cuadrícula como una sola imagen; conserva dos controles independientes, que es la interpretación funcional correcta.
 - **Corrección requerida:** mantener los dos iconos separados. Recuperar el recorte Word exacto para comprobar forma, posición y escala; no reintroducir la imagen compuesta extraída.
+
+
+## 5A. Clasificación específica de medios de Partes V y VI
+
+La inspección de las hojas de contacto de medios de Parte V (31 recursos) y Parte VI (25 medios únicos/30 referencias contextuales) permite fijar estas decisiones:
+
+| Recurso fuente | Tipo correcto | Estado en web / decisión |
+|---|---|---|
+| Parte V image10, image11, image12 e image29 | QR que enlazan a videos | Sus contextos M7 se sustituyeron por reproductores integrados; aceptación de playback sigue pendiente (F-012) |
+| Parte V image13 / Parte VI image9 | Hoja raster de iconos Lock/Unlock afectada por recorte Word | No publicar la hoja completa; M7 conserva iconos individuales (F-019) |
+| Parte V image14 | Icono Check Engine | Se conserva el mismo símbolo en `m7_testigo_motor.webp`; corregir escala (F-018) |
+| Parte V image24 / Parte VI image3 | Triángulo amarillo de advertencia | Es un icono, no una figura editorial; su presentación a ancho completo en M7 debe corregirse (F-017) |
+| Parte V image15/image16/image17 | Tablas/diagramas y fotografía de fusilera Ford Territory 2025 | Figuras presentes en M7; confirmar secuencia PDF vs DOCX antes de reordenar (F-014) |
+| Parte V image5/image6 | Referencias de fusibles con marcas de agua de terceros | No están referenciadas en el HTML actual; exclusión intencional pendiente de documentar con alternativa autorizada, no reinsertar tal cual |
+| Parte VI image1–3 y image14 | CDI, bobina, diagramas/fotografías de circuito y secuencia de ignición | Retenidos por validación OEM/seguridad; no importar automáticamente como procedimiento genérico |
+| Parte VI image20–22 | Antena GPS externa, cable y micrófono | Candidatos para M2; verificar derechos, marca/modelo y compatibilidad antes de publicar |
+| Parte VI image23–25 | Conductores, conectores y tablas de pines de micrófono | Bloqueados hasta disponer de ficha OEM del modelo/hardware exacto; no copiar pines/colores del borrador |
+
+**Regla de auditoría:** una imagen fuente que no aparece en web no se marca automáticamente como omisión. Primero se determina si fue excluida por marca de agua, recorte, derechos, seguridad, falta de validación OEM o porque el contenido ya está cubierto por otro recurso equivalente. Toda exclusión debe quedar justificada en esta auditoría.
+

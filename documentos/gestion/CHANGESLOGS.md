@@ -1954,3 +1954,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Addendum de auditoría: Parte II image15 coincide visualmente con la infografía M3 de identificación del vehículo; Parte IV image34/image36 coinciden con los recursos web de M7 y conservan composición/contexto. La escala renderizada continúa pendiente.
 
 - Addendum de auditoría Parte V: image24 es un icono de advertencia amarillo que M7 presenta en dos figuras de ancho completo; image14 coincide con Check Engine pero hereda 260 px; image13 es una cuadrícula de iconos recortados en Word y M7 conserva dos iconos individuales Lock/Unlock. Se registraron F-017 a F-019; sin cambios de código.
+
+- Addendum de clasificación de medios Parte V/VI: QR de Parte V sustituidos por players; imagen13/image9 de candados tratada como recorte de iconos; image14 Check Engine; image24/image3 triángulo amarillo; tablas/fusilera Ford Territory presentes; imágenes con marca de agua excluidas y diagramas/pinouts Parte VI retenidos por validación OEM/derechos.

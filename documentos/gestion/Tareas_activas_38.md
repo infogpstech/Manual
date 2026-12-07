@@ -46,7 +46,7 @@
 ## P1 — MAN-MIGRACION-INTEGRAL-PDF-DOCX-001: paridad de contenido y medios
 - Continuar cotejo de siete fuentes Word y PDF consolidado; conteos automáticos no prueban cobertura.
 - Completar cotejo de 21 medios restantes de Parte VI (25 medios únicos extraídos; 30 referencias contextuales).
-- Resolver recortes y medios WDP/WMF/EMF y revisar páginas vectoriales/históricas.
+- Resolver recortes y medios WDP/WMF/EMF y revisar páginas vectoriales/históricas.\n- Mantener excluidas las imágenes con marcas de agua de Parte V hasta contar con alternativa autorizada; no importar diagramas/pinouts de Parte VI sin validación OEM.
 - Revisar la discrepancia de orden F29/RY02 Ford Territory: PDF presenta F29 antes de RY02; M7 presenta RY02 antes de F29. Confirmar directamente en el DOCX antes de decidir la secuencia.\n- Reconciliar estados antiguos antes de cerrar tareas.
 - **Estado:** ABIERTA; prioridad alta.
 

@@ -1289,3 +1289,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que el triángulo amarillo de M7 se muestre como icono compacto junto a su texto, no como figura de ancho completo.
 - [ ] Verificar Check Engine como icono de tablero (Parte V image14) y no como figura de 260 px.
 - [ ] Confirmar que Lock/Unlock se mantengan como dos iconos independientes y no aparezca la cuadrícula extraída de image13.
+
+- [ ] Confirmar que las imágenes fuente con marcas de agua de Parte V no se muestran en M7 y que no se reinsertan sin alternativa autorizada.
+- [ ] Verificar que diagramas/pinouts retenidos de Parte VI sigan bloqueados hasta validación OEM; registrar por separado exclusiones intencionales y omisiones reales.
