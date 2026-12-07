@@ -1925,3 +1925,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Extractor selectivo reforzado con detección de colisiones de nombres de archivo antes de escribir medios OOXML.
 - Respaldo exacto del script previo: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
 - Pendiente ejecutar extracción aislada y comparar 25 medios/30 referencias.
+
+
+## 2026-12-07 — MAN-PARTE-VI-MEDIA-001
+- Se corrigió el extractor selectivo de Parte VI para aplicar el workaround CRC ya utilizado por el extractor general; se mantuvieron las verificaciones de tamaño y SHA-256.
+- Workflow 47840500125 SUCCESS: 25 medios únicos y 30 referencias contextuales en el artefacto 16068333613.
+- Triage visual preliminar: image2/image3/image9 coinciden por SHA-256 con assets M7; image24 es pixel-idéntica a un asset M1. Los otros 21 medios quedan pendientes de cotejo individual.
+- Sin cambios de HTML, CSS ni assets productivos.
