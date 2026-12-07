@@ -233,3 +233,9 @@
 - Referencias concretas como «Consultar el M5» se mantienen como referencias potencialmente útiles, no se clasifican automáticamente como metatexto.
 - En el tramo M1 no se identificaron Lock/Unlock/Check Engine/EPC en línea; los triángulos warning son iconos de aviso independientes. Inventario de esos iconos obligatorio en módulos posteriores donde aparezcan.
 - Navegación M1: etiquetas y acordeones presentes; el destino/interacción del índice global queda pendiente de validación funcional. M1 sigue abierto y M2 bloqueado.
+
+
+### Corrección de trazabilidad de fuentes M1 (2026-12-07)
+- Confirmado mediante árbol Git recursivo que los originales sí existen en la rama: `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e…), y `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292…).
+- Corregir interpretación previa: la búsqueda en Library no los encontró, pero eso no significa que falten del repositorio. La tarea pendiente es obtener sus bytes/renderizados en entorno local para comparar PDF pp.5–8 y Word párrs.109–182. El conector actual rechaza PDF binario como UTF-8 y no habilitó descarga raw.
+- No pedir intervención al responsable. Continuar buscando un método automatizado/local usando los documentos versionados. Sin cambios al manual ni fuentes.
