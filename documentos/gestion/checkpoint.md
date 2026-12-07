@@ -2004,3 +2004,10 @@
 - Inspección visual: PNG 1280 × 572, probador de línea aplicado a conductor del arnés; tamaño y SHA-256 verificados.
 - Backup M7: blob `da8dc21d7e45ad5a91cf29ed6835beff04c04bb2`.
 - Integrador y workflow aislado `[part-iv-image35-only]` preparados; siguiente paso: commit, ejecución, diff/Code Review.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — ejecución selectiva (2026-12-07)
+- Commit de preparación: `66395a2fdfe1753cdf6a08c3cf1ddfd33b233421`.
+- Integrador `scripts/integrar_parte_iv_cut_ends_m7.py` y workflow preparados; la compilación sintáctica incluye el script.
+- Se dispara exclusivamente el paso `[part-iv-image35-only]`; el script valida el backup M7 y el DOCX antes de copiar la imagen.
+- Próximo: revisar run, commit generado, diff y resultados del Code Review.

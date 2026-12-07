@@ -1795,3 +1795,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (preparación)
 - Inspeccionada image35: fotografía de probador de línea sobre conductor del arnés (1280 × 572 px); bytes y SHA-256 coinciden con el DOCX.
 - Preparada integración contextual en M7, excluyendo el mapeo universal +12 V/30/87a.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (integrador preparado)
+- Se incorpora integrador idempotente para publicar el PNG original image35 en M7, con controles de blob fuente/M7 y SHA-256.
+- El workflow incluye compilación del script y ejecución selectiva, sin activar otros integradores.

@@ -2150,3 +2150,6 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Preparar integrador con backup exacto de M7 y validación de bytes.
 - [ ] Ejecutar integración selectiva y revisar diff/Code Review.
 - [ ] Revisión visual Beta móvil/escritorio.
+
+
+- **Ejecución selectiva preparada:** commit `66395a2fdfe1753cdf6a08c3cf1ddfd33b233421`; el siguiente commit activa solo la integración image35 en M7 mediante `[part-iv-image35-only]`.
