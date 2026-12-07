@@ -9,7 +9,7 @@
 - **Restricción:** la fase de auditoría no modifica código productivo.
 
 ## P0 — MAN-QA-VISUAL-FUNCIONAL-002: auditoría visual y funcional desde cero
-- **Estado:** ABIERTA; auditoría en curso. Hallazgos confirmados QA-VIS-001 a QA-VIS-012. M1: texto PDF pp. 5–8 cotejado. M2: texto de modelos PDF pp. 9–13 cotejado. M3: texto de recepción/preinstalación PDF pp. 20–35 cotejado; tres figuras fuente verificadas visualmente. Quedan pendientes cotejos visuales, Beta y validaciones técnicas.
+- **Estado:** ABIERTA; auditoría en curso. Hallazgos confirmados QA-VIS-001 a QA-VIS-013. M1: texto PDF pp. 5–8 cotejado. M2: texto de modelos PDF pp. 9–13 cotejado. M3: texto de recepción/preinstalación PDF pp. 20–35 cotejado; tres figuras fuente verificadas visualmente. Quedan pendientes cotejos visuales, Beta y validaciones técnicas.
 - Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
 - Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
 - **Registro único:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.

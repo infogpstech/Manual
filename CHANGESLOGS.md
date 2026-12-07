@@ -7,3 +7,9 @@
 - Hallazgo QA-VIS-001: el estado activo de navegación no se sincroniza con el scroll manual; registrado para corrección posterior.
 - Se crea el plan formal `documentos/gestion/Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`.
 - No se modifican HTML, CSS, JavaScript ni recursos productivos. Prueba realizada: inspección estática focalizada. Pruebas de navegador y cotejo visual completo pendientes.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / complemento de medios M3
+- Se confirma que la fotografía fuente de baterías reales (Parte III, imagen 14) no aparece en M3; se registra QA-VIS-013.
+- Se amplía QA-VIS-012 con la omisión de las imágenes fuente 18 y 19 del probador de línea.
+- Se actualizan auditoría, tareas, plan, Beta y checkpoint. Sin cambios productivos.

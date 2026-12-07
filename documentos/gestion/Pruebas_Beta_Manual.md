@@ -1319,3 +1319,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que las figuras de identificación del vehículo, aseguramiento del área e inspección visual interior se muestran completas y legibles en 360/390/768/1440 px.
 - [ ] Comprobar el orden de los apartados de recepción: aproximación, identidad, aseguramiento del área, inspección y encendido; registrar si existe repetición de saludo.
 - [ ] Verificar que las advertencias sobre no desconectar la batería y el procedimiento Smart Key se lean correctamente; no ejecutar pruebas eléctricas como parte de la revisión visual.
+
+- [ ] M3: decidir si la fotografía fuente de baterías reales en serie/paralelo (Parte III, imagen 14) debe acompañar a los esquemas web; registrar la aprobación de su omisión o incorporación.
+- [ ] M3: cotejar las imágenes fuente 18 y 19 del probador de línea con la decisión técnica registrada en QA-VIS-012.

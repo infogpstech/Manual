@@ -1,34 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — cierre de reconciliación visual (2026-12-07)
-- HEAD de inicio: `b04eeea3fbfcaf8805e63d18afc46f1fd6adb36a`; rama de trabajo confirmada; `main` protegida.
-- 31/31 medios Parte V reconciliados contra contexto OOXML, inventario y M7.
-- image5/6/7 ya estaban referenciadas en M7 y mantienen su orden; marcas de agua preservadas como parte de los originales.
-- image17 se identifica por su contexto como Ford Territory 2025 y ya está integrada como WebP junto a las figuras RY02/F29.
-- image20, image21 e image30 verificadas por SHA-256 exacto contra los assets actuales (Toyota Tacoma, Buick Envision, Italika DM150).
-- image13 se conserva en sus dos contextos; image28 ya está integrada; image29 QR decodificado al video ya enlazado.
-- No se modificó HTML/CSS/assets en esta revisión; se corrigen los estados provisionales de la matriz.
-- CSS estático conserva proporción (`width:100%; height:auto; object-fit:contain`) y límite 75vh.
-- Beta visual móvil/escritorio y escaneo físico QR pendientes.
-- Próximo: continuar con la siguiente brecha no bloqueada de la migración integral; la validación OEM de GV50LAU/GV58LAU permanece pendiente.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-HISTORICAL-PDF-MIGRATION-001 — 37 medios históricos reconciliados (2026-12-07)
 - HEAD de inicio: `41095d4ba5c218fdc5931c8c40717d23044e217a`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
 - Artifact `historical-pdf-media`, run `47682674969`, artifact ID `16001766070`, 37 recursos.
@@ -487,3 +458,12 @@
 - Tres imágenes fuente seleccionadas (image15–17) coinciden visualmente con recursos web de identificación, área de trabajo e inspección visual interior.
 - Resto de figuras, formulario OT, responsive y navegación pendientes. No se modificó HTML/CSS/JS/assets.
 - Próximo: continuar con M4 y sus fuentes correspondientes.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002 — complemento visual M3 (2026-12-07)
+- HEAD verificado antes del commit: `442749a807497e116bae8ff7e060d8ca21da135b`; rama `redesign/manual-ux-2026-11-30`. `main` sin modificaciones.
+- Se inspeccionó la fotografía original de Parte III, imagen 14: muestra baterías reales instaladas en serie y en paralelo. M3 presenta esquemas, pero no referencia esa fotografía.
+- Se registra QA-VIS-013 para que el responsable decida si la fotografía debe añadirse como complemento o si su sustitución por esquemas queda aprobada.
+- Se amplía QA-VIS-012: las imágenes fuente 18 y 19 del probador de línea tampoco se utilizan en M3; su omisión debe quedar ligada a la validación técnica del método.
+- No se modificó código ni recursos productivos. Próximo: continuar M4 y mantener abiertas las decisiones editoriales/técnicas de M3.
+- Este registro se incorpora en el mismo commit documental que actualiza auditoría, tareas, plan y Beta.

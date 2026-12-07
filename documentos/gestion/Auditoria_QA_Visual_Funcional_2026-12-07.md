@@ -327,13 +327,13 @@ Continuar con el cotejo de M3 y las fuentes de recepción/identificación del ve
 - **Web:** `modulos/modulo3.html`, líneas 297–300.
 - **Viewport/navegador:** cotejo textual estático.
 - **Evidencia observada:** la web indica expresamente que no se determine el voltaje por el brillo del probador y prioriza la medición con multímetro configurado correctamente. Es una diferencia directa respecto del procedimiento fuente.
-- **Impacto:** cambia el método de identificación del voltaje y puede afectar decisiones posteriores sobre selección de componentes.
+- **Impacto:** cambia el método de identificación del voltaje y puede afectar decisiones posteriores sobre selección de componentes. Además, las imágenes fuente 18 y 19 del DOCX Parte III muestran el uso del probador de línea y no aparecen referenciadas en M3.
 - **Corrección requerida:** conservar el criterio web más restrictivo durante la auditoría y someter la diferencia a validación técnica documentada. No restituir el método basado en brillo sin aprobación y análisis de seguridad.
 - **Dependencias o dudas:** confirmar el método de medición autorizado por las normas técnicas vigentes y la documentación del fabricante del vehículo.
 
 ### Cobertura visual pendiente de M3
 - Se verificaron visualmente tres figuras fuente seleccionadas: identificación del vehículo (image15), aseguramiento del área (image16) e inspección visual interior (image17). Las tres coinciden con los recursos web indicados arriba.
-- Pendiente cotejar las figuras fuente de aproximación al cliente, formulario/orden de trabajo, testigos del tablero, controles interiores/exteriores, baterías, voltaje y relé, incluyendo sus recortes, dimensiones relativas, rótulos, orden y contexto.
+- Pendiente cotejar las figuras fuente de aproximación al cliente, formulario/orden de trabajo, testigos del tablero, controles interiores/exteriores, baterías, voltaje y relé, incluyendo sus recortes, dimensiones relativas, rótulos, orden y contexto. Se confirma que la fotografía de baterías de la Parte III, imagen 14, no está en M3: la web presenta esquemas de serie/paralelo, pero no la fotografía de las baterías instaladas en el vehículo.
 - El inventario de imágenes fuente contiene formatos no estándar (WMF/EMF/WDP) en otras secciones; no se aprueba su omisión ni sustitución sin inspección individual.
 
 ## 15. Estado de cobertura de M3
@@ -345,3 +345,16 @@ Continuar con el cotejo de M3 y las fuentes de recepción/identificación del ve
 
 ## 16. Próximo paso de auditoría
 Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 que requieren validación técnica ni dar por completada la comparación visual de todos sus recursos.
+
+### QA-VIS-013 — La fotografía fuente de baterías reales en serie/paralelo no está representada en M3
+
+- **Módulo/sección:** M3, verificación del sistema de baterías.
+- **Prioridad:** media.
+- **Estado:** omisión visual confirmada; decisión editorial pendiente.
+- **Fuente:** DOCX Parte III, imagen 14 (fotografía de dos baterías instaladas en serie y dos en paralelo).
+- **Web:** `modulos/modulo3.html`, líneas 282–294.
+- **Viewport/navegador:** cotejo estático de recursos y referencias HTML.
+- **Evidencia observada:** la fuente incluye una fotografía de instalación real con las etiquetas «Baterías en Serie» y «Baterías en Paralelo». M3 contiene un diagrama general y esquemas separados de conexión en serie y paralelo, pero no utiliza la fotografía original.
+- **Impacto:** se conserva la explicación conceptual, pero se pierde el ejemplo fotográfico de instalación física.
+- **Corrección requerida:** decidir si se incorpora la fotografía como complemento de los esquemas o si se aprueba formalmente su sustitución. No retirar los diagramas web.
+- **Dependencias o dudas:** confirmar si el material fotográfico debe conservarse por trazabilidad editorial o si los esquemas se consideran reemplazo suficiente.

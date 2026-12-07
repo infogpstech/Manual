@@ -78,3 +78,8 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - QA-VIS-011: discrepancia interna de la fuente en secuencia Smart Key; la web remite al procedimiento OEM y queda pendiente validación técnica.
 - QA-VIS-012: la fuente propone estimar voltaje por brillo del probador de línea; la web lo prohíbe y prioriza multímetro; validar criterio técnico.
 - Figuras fuente image15/image16/image17 coinciden visualmente con los recursos web; las demás figuras y el formulario siguen pendientes.
+
+
+## Complemento de M3 — revisión de medios (2026-12-07)
+- Se confirma que la fotografía de baterías reales en serie/paralelo (DOCX Parte III, imagen 14) no aparece en M3; la web utiliza esquemas explicativos. QA-VIS-013 registra la omisión y deja pendiente la decisión editorial.
+- Se amplía QA-VIS-012: las imágenes fuente 18 y 19 de uso del probador de línea tampoco están referenciadas en M3, en coherencia con el cambio del método de medición que requiere validación técnica.
