@@ -289,3 +289,8 @@ Antes de seguir migrando modelos, validar si GV50LAU permanece en inventario/ser
 ## Parte I — triage completado
 
 Los 52 candidatos vigentes de Parte I quedaron revisados. La única omisión confirmada ya se migró a M10 («Datos de instalación»). Se mantienen dos validaciones técnicas sin migrar: GV50Lau/GV50LAU frente a GV58LAU y la explicación del diodo LED interno de probadores digitales. No se inventa contenido para el encabezado de unidades obsoletas que no tiene desarrollo fuente.
+
+
+## Parte III — triage textual completado
+
+Los 91 candidatos textuales quedaron clasificados: 85 cubiertos/sin contenido independiente, cuatro migrados y dos retenidos por conflicto con precauciones técnicas. Se mantiene pendiente la revisión visual de 13 medios originales de Parte III y la validación Beta.

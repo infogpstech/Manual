@@ -1828,3 +1828,14 @@
 - Code Review focalizado: PASS. Beta visual móvil/escritorio pendiente.
 - Auditoría: `Auditoria_MAN-PARTE-III-M3-TACHOMETER-001.md`; plan: `Plan_MAN-PARTE-III-M3-TACHOMETER-001.md`.
 - Siguiente: continuar triage de candidatos restantes de Parte III; revisar en paralelo las figuras originales y la paridad textual de las demás partes.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-III-001 — cierre de triage textual (2026-12-06)
+- Fuente verificada: DOCX SHA `3d1e74284d2afffedefe45fd91a540a8b7f69047`; artefacto de extracción workflow `47674695819` (commit `656fe4793ac435fc7cd7e5742e19dc05b8a57caf`).
+- 91/91 candidatos textuales revisados: 85 cubiertos/sin contenido técnico independiente, 4 migrados y 2 retenidos por conflicto técnico.
+- M6 candidatos 92–94: commit `e067166158c9dc9b4aa1af0107749590048b843c`.
+- M3 candidato 38: commit `6e989bece93d5dfbfe91ddaf8a43e2e7a8f086fb`.
+- Candidatos retenidos: 40 (brillo del probador como estimación de voltaje) y 89 (lubricante aerosol sin compatibilidad identificada).
+- Candidatos 114 y 152 ya cubiertos en M4 y M7.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-III-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-III-001.md`.
+- Siguiente prioridad: cotejo visual de 13 medios originales de Parte III; después continuar Partes IV–VI.

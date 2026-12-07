@@ -1692,3 +1692,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3 conserva la referencia al indicador de voltaje en el tacómetro cuando el vehículo dispone de esa función.
 - Se mantiene la lectura como referencia y la confirmación con multímetro; no se usa el brillo del probador como medición.
 - Una sustitución de frase; Code Review focalizado PASS; Beta visual pendiente.
+
+
+## 2026-12-06 — cierre de triage textual Parte III
+- Se revisaron los 91 candidatos del cotejo Word→HTML: 85 cubiertos/sin contenido independiente, cuatro migrados y dos retenidos por conflicto técnico.
+- Queda pendiente el cotejo visual de 13 medios originales de Parte III.

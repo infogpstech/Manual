@@ -351,3 +351,12 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - 52/52 candidatos vigentes revisados.
 - 1 omisión confirmada (Datos de instalación) ya migrada a M10; 48 cubiertos/no técnicos; 2 validaciones técnicas pendientes: GV50Lau/GV50LAU frente a GV58LAU y función interna del diodo LED de probadores digitales.
 - El conteo de 53 de una versión previa se corrige a 52 según el artefacto vigente.
+
+
+## Parte III — cierre del triage textual (2026-12-06)
+
+- 91/91 candidatos textuales revisados: 85 cubiertos o sin contenido técnico independiente, 4 migrados y 2 retenidos por conflicto técnico (brillo del probador y lubricante genérico).
+- M6: candidatos 92–94 completados, commit `e067166158c9dc9b4aa1af0107749590048b843c`.
+- M3: candidato 38 completado, commit `6e989bece93d5dfbfe91ddaf8a43e2e7a8f086fb`.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-III-001.md`.
+- Pendiente: cotejo visual de 13 medios fuente de Parte III; el triage textual no equivale a paridad visual.

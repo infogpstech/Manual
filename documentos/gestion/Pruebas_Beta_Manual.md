@@ -1141,3 +1141,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 - [ ] MAN-PARTE-III-M3-TACHOMETER-001: comprobar en móvil/escritorio la lectura del apartado de voltaje y verificar que el tacómetro se presenta como opción dependiente del vehículo.
+
+
+### MAN-PARIDAD-PARTE-III-001 — cierre textual y seguimiento visual
+- [ ] Revisar en navegador móvil y escritorio M3 (indicador de voltaje), M6 (desmontaje) y M4/M7 (cobertura de arnés y relé).
+- [ ] Confirmar que la lectura del tacómetro siga condicionada a que el vehículo disponga de indicador y se confirme con multímetro.
+- [ ] Confirmar que no se use el brillo del probador como medición de voltaje.
+- [ ] Confirmar que no se recomiende lubricante genérico para clips.
+- [ ] Revisar las 13 figuras fuente de Parte III pendientes de coincidencia perceptual y su ubicación contextual.

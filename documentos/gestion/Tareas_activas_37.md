@@ -300,3 +300,16 @@ Base protegida: `main` (NO MODIFICAR).
 - [x] Code Review focalizado PASS.
 - [ ] Validación visual/Beta móvil y escritorio.
 - **Estado:** migración textual implementada; Beta pendiente.
+
+
+## MAN-PARIDAD-PARTE-III-001 — cierre del triage textual
+- [x] Revisar los 91 candidatos `REVISAR_PARAFRASIS` y `POSIBLE_OMISION` de Parte III.
+- [x] Confirmar cobertura equivalente en M2–M7 para 85 candidatos o clasificarlos como encabezados/sin contenido técnico independiente.
+- [x] Migrar la referencia al tacómetro como posible ubicación del indicador de voltaje en M3 (candidato 38).
+- [x] Completar localización de fijaciones y registro de orientación/fotografías en M6 (candidatos 92–94).
+- [x] Confirmar que los candidatos 114 (distribución diferenciada de componentes) y 152 (marcado de líneas de relé) ya están cubiertos en M4 y M7.
+- [x] Retener sin publicación genérica el candidato 40 (brillo del probador como medición) y el 89 (lubricante aerosol para clips), por conflicto con precauciones vigentes.
+- **Auditoría:** `Auditoria_MAN-PARIDAD-PARTE-III-001.md`.
+- **Plan:** `Plan_MAN-PARIDAD-PARTE-III-001.md`.
+- **Siguiente:** cotejo visual de los 13 medios originales de Parte III sin coincidencia perceptual cercana.
+- **Estado:** triage textual completado; paridad visual pendiente.
