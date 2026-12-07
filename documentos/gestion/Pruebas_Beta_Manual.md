@@ -1299,3 +1299,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Cerrar la revisión visual de los 13 medios de Parte III sin coincidencia perceptual cercana; confirmar si son equivalentes, faltantes o exclusiones justificadas.
 - [ ] Verificar los recursos gráficos de Parte VII y documentar el estado del único bloque retenido por privacidad.
 - [ ] Confirmar las dos validaciones técnicas pendientes de Parte I sin inferir modelo o comportamiento.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — estructura de portada y navegación
+- [ ] Confirmar que la portada sea la página inicial independiente y que la tabla de contenido del PDF no aparezca como página duplicada en el manual web.
+- [ ] Confirmar que el panel lateral de portada incluya la introducción breve y el enlace a la introducción completa.
+- [ ] Confirmar que la introducción completa aparezca al inicio de M1, inmediatamente después de la portada.
+- [ ] Confirmar que el panel lateral genere su propia navegación por módulos/subtemas y que el elemento activo siga la sección visible al desplazarse manualmente.
+- [ ] Confirmar que el glosario permanezca al final de cada módulo; no tratar esta ubicación como defecto.
+- [ ] Repetir comprobaciones de navegación, estado activo y apertura/cierre del panel en móvil y escritorio.

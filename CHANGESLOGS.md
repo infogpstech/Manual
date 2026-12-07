@@ -1,0 +1,9 @@
+# CHANGESLOGS — Manual
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002
+- Archivos documentales actualizados: `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`, `Tareas_activas_38.md`, `Pruebas_Beta_Manual.md`, `checkpoint.md` y `checkpoint_historico.md`.
+- Se incorporan los criterios editoriales sobre portada, introducción, navegación lateral y glosario.
+- Inspección estática inicial de `index.html`, `modulos/modulo1.html`, `assets/js/navigation.js` y `assets/css/style.css`.
+- Hallazgo QA-VIS-001: el estado activo de navegación no se sincroniza con el scroll manual; registrado para corrección posterior.
+- Se crea el plan formal `documentos/gestion/Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`.
+- No se modifican HTML, CSS, JavaScript ni recursos productivos. Prueba realizada: inspección estática focalizada. Pruebas de navegador y cotejo visual completo pendientes.

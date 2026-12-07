@@ -9,11 +9,13 @@
 - **Restricción:** la fase de auditoría no modifica código productivo.
 
 ## P0 — MAN-QA-VISUAL-FUNCIONAL-002: auditoría visual y funcional desde cero
-- **Estado:** ABIERTA; auditoría nueva sin hallazgos evaluados.
+- **Estado:** ABIERTA; auditoría en curso. Primer hallazgo confirmado: QA-VIS-001, estado activo del panel lateral no sincronizado con scroll manual.
 - Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
 - Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
 - **Registro único:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - **Plan formal:** `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Aclaración editorial obligatoria:** portada independiente; introducción resumida/enlazada en el panel lateral y desarrollada al inicio de M1 después de la portada; tabla de contenido del PDF sustituida por navegación lateral propia; el panel debe seguir la ubicación visible del usuario; glosario al final de los módulos es correcto.
+- **Avance inicial:** index.html y M1 muestran preliminarmente la disposición prevista. QA-VIS-001 confirma por inspección estática que navigation.js actualiza aria-current por hash/popstate, pero no sincroniza el scroll manual. Corrección reservada para la fase posterior.
 - **Restricción:** no modificar código ni recursos productivos durante la auditoría.
 
 ## P1 — MAN-UX-NAV-STRUCTURE-001: jerarquía y lectura
