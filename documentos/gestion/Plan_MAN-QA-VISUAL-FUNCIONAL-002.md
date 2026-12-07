@@ -114,3 +114,11 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - El informe vigente incorpora QA-VIS-023: la sección M1 1.2.1–1.2.10 no tiene páginas PDF ni párrafos DOCX trazados en el cotejo registrado (PDF pp.5–8 / DOCX Parte I párrs.109–182 solo acreditan los otros bloques revisados). Es una brecha de evidencia, no una omisión confirmada.
 - Inventario estructural de M1: cuatro acordeones, diez subsecciones en 1.2, dos tablas en 1.2, una tabla de glosario y dos iconos de advertencia; no se encontraron formularios ni reproductores.
 - M1 permanece abierto. Próximo: obtener el mapeo fuente de 1.2.1–1.2.10, cotejarlo y completar revisión visual/responsive antes de M2. No se modificó código ni assets.
+
+
+## M1 — trazabilidad de fundamentos eléctricos (2026-12-07)
+- Se consultó el artefacto fuentes-texto-trazabilidad del run 47842603679 (artifact 16070121595; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19) y se verificaron los blobs de las siete partes DOCX y del PDF en la rama.
+- La sección web M1 1.2 no existe como sección equivalente en Parte I; algunos temas tienen correspondencia distribuida en Parte III, VI y VII (voltaje/baterías, fusibles/relés, alimentación/ignición, tierra y alternador). Se documentaron rangos de párrafos y páginas en QA-VIS-023.
+- No se localizaron «Ley de Ohm», «P = V × I», «PWM» ni la clasificación de señales analógicas/digitales en las siete partes principales/PDF. Manuales complementarios quedan excluidos como fuente para este cotejo.
+- Se detectó diferencia de fuente: DOCX Parte VII desarrolla alternador/sistema de carga (párrs.1266–1291), pero el texto extraído del PDF consolidado no contiene el término «alternador».
+- M1 sigue abierto: falta cotejo frase por frase, revisión visual de tablas/avisos y responsive. No avanzar a M2.
