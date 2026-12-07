@@ -1,0 +1,100 @@
+name: QA visual de fuentes — M1
+
+on:
+  push:
+    branches:
+      - redesign/manual-ux-2026-11-30
+    paths:
+      - ".github/workflows/qa-source-visual-m1.yml"
+      - "documentos/fuentes/Manual Borrador.pdf"
+      - "documentos/fuentes/Manual Borrador_parte I.docx"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-source-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Obtener fuentes de la rama de trabajo
+        uses: actions/checkout@v4
+        with:
+          ref: redesign/manual-ux-2026-11-30
+
+      - name: Instalar renderizadores
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libreoffice poppler-utils
+          python -m pip install --upgrade pymupdf python-docx
+
+      - name: Renderizar páginas del PDF y páginas Word que contienen los párrafos 109–182
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re, subprocess, fitz
+          from docx import Document
+
+          root = Path("documentos/fuentes")
+          out = Path("qa-source-render/m1")
+          pdf_out = out / "pdf"
+          docx_out = out / "word"
+          pdf_out.mkdir(parents=True, exist_ok=True)
+          docx_out.mkdir(parents=True, exist_ok=True)
+
+          # PDF: numeración física de páginas solicitadas, no estimación por contenido.
+          pdf = fitz.open(root / "Manual Borrador.pdf")
+          for n in range(5, 9):
+              page = pdf[n - 1]
+              pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+              pix.save(pdf_out / f"pdf-pagina-{n:03}.png")
+              (pdf_out / f"pdf-pagina-{n:03}.txt").write_text(page.get_text("text"), encoding="utf-8")
+
+          # Word: convertir el DOCX original con LibreOffice y conservar solo páginas
+          # que contengan alguno de los párrafos numerados 109–182 del documento.
+          docx_path = root / "Manual Borrador_parte I.docx"
+          tmp = Path("qa-source-render/lo")
+          tmp.mkdir(parents=True, exist_ok=True)
+          subprocess.run([
+              "libreoffice", "--headless", "--convert-to", "pdf", "--outdir", str(tmp), str(docx_path)
+          ], check=True, capture_output=True, text=True)
+          converted = tmp / "Manual Borrador_parte I.pdf"
+          word_pdf = fitz.open(converted)
+          doc = Document(docx_path)
+          paras = [p.text.strip() for p in doc.paragraphs]
+          targets = [(i + 1, t) for i, t in enumerate(paras) if 109 <= i + 1 <= 182 and t]
+          norm = lambda s: re.sub(r"\s+", "", s).casefold()
+          mapping = []
+          selected = set()
+          for page_no, page in enumerate(word_pdf, 1):
+              page_text = norm(page.get_text("text"))
+              hits = []
+              for idx, txt in targets:
+                  probe = norm(txt)[:min(64, len(norm(txt)))]
+                  if len(probe) >= 18 and probe in page_text:
+                      hits.append(idx)
+              if hits:
+                  selected.add(page_no)
+                  mapping.append(f"Word PDF page {page_no}: paragraphs {min(hits)}–{max(hits)}; matches={','.join(map(str,hits))}")
+                  pix = page.get_pixmap(matrix=fitz.Matrix(1.8, 1.8), alpha=False)
+                  pix.save(docx_out / f"parte-I-pagina-{page_no:03}.png")
+                  (docx_out / f"parte-I-pagina-{page_no:03}.txt").write_text(page.get_text("text"), encoding="utf-8")
+          (out / "word-page-paragraph-map.txt").write_text(
+              "Paragraph indexes refer to python-docx document.paragraphs (1-based).\n" +
+              "\n".join(mapping) + "\n" +
+              f"Target paragraphs: 109–182. Rendered pages: {sorted(selected)}\n",
+              encoding="utf-8"
+          )
+          if not selected:
+              raise SystemExit("No Word pages matched paragraphs 109–182; inspect conversion/text mapping before relying on the render.")
+          print(f"PDF pages rendered: 5–8; Word pages rendered: {sorted(selected)}")
+          PY
+
+      - name: Publicar renders de fuentes M1
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-source-render-m1
+          path: qa-source-render/m1/
+          if-no-files-found: error
+          retention-days: 14
