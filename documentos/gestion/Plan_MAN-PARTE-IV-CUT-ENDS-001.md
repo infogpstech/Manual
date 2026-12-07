@@ -8,3 +8,9 @@
 6. Ejecutar HTML5, build y QA responsive; no declarar prueba visual manual sin inspección real.
 
 **Estado:** extracción selectiva en curso.
+
+
+## Preparación de integración — 2026-12-07
+- Script `scripts/integrar_parte_iv_cut_ends_m7.py` valida blob DOCX, backup M7, tamaño y SHA-256; inserta la figura una sola vez y actualiza registros.
+- Workflow compila el script y lo ejecuta solo con `[part-iv-image35-only]`.
+- El pie impide inferir función/polaridad del cable a partir de la fotografía.

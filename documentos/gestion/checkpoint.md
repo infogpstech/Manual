@@ -1996,3 +1996,11 @@
 - M7 no contiene una referencia a image35 ni el paso explícito de identificación de extremos después del aislamiento.
 - Backup exacto del workflow previo: blob `dd040d966c185de025e5a293530669f1e4cee929`.
 - Próximo: extraer image35 selectivamente, inspeccionar su contenido y verificar duplicados antes de integrarla.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — preparación de integración (2026-12-07)
+- HEAD verificado: `7c9cf415829e6167eff33995b50e3ae52acf1ef5`; rama `redesign/manual-ux-2026-11-30`.
+- Extracción selectiva run `47815186048`, artefacto ID `16057770927`, SUCCESS.
+- Inspección visual: PNG 1280 × 572, probador de línea aplicado a conductor del arnés; tamaño y SHA-256 verificados.
+- Backup M7: blob `da8dc21d7e45ad5a91cf29ed6835beff04c04bb2`.
+- Integrador y workflow aislado `[part-iv-image35-only]` preparados; siguiente paso: commit, ejecución, diff/Code Review.

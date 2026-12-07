@@ -23,3 +23,12 @@ La fuente describe que, después de separar y aislar los extremos del conductor,
 
 ## Estado
 Auditoría inicial completada; inspección visual e integración pendientes.
+
+
+## Inspección visual y diseño de integración — 2026-12-07
+- Artefacto selectivo run `47815186048`, ID `16057770927`; PNG 1,026,898 bytes, SHA-256 `ebf07867cc7bbbdf62e6c3401a43676f944209d3c565cd81ed63413d65edd72f`.
+- La fotografía (1280 × 572 px) muestra un probador de línea aplicado a un conductor del arnés, con la punta iluminada. Contexto OOXML: párrafo 263, después de separar y aislar extremos.
+- No se encontró equivalencia visual directa en el bloque de corte de ignición de M7.
+- Se integrará después de la precaución existente, con pie que exige diagrama OEM e instrumento compatible.
+- Se excluye la asignación genérica +12 V/30/87a y cualquier prueba de corte con motor encendido.
+- Backup M7: blob `da8dc21d7e45ad5a91cf29ed6835beff04c04bb2`.

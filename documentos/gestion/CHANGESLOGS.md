@@ -1790,3 +1790,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (auditoría inicial)
 - Se identifica image35.png como figura original adicional de Parte IV relacionada con identificación de extremos; extracción/inspección pendiente.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (preparación)
+- Inspeccionada image35: fotografía de probador de línea sobre conductor del arnés (1280 × 572 px); bytes y SHA-256 coinciden con el DOCX.
+- Preparada integración contextual en M7, excluyendo el mapeo universal +12 V/30/87a.

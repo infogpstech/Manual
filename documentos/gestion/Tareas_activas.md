@@ -2141,3 +2141,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Alcance: extraer e inspeccionar la figura; conservar la indicación de separar/aislar extremos y usar instrumento/diagrama para identificarlos, sin migrar pinout 30/87a ni pruebas de corte con motor encendido.
 - Auditoría y plan: MAN-PARTE-IV-CUT-ENDS-001.
 - Estado: extracción visual selectiva pendiente.
+
+
+### MAN-PARTE-IV-CUT-ENDS-001 — inspección e integración preparada
+- [x] Extraer image35.png con hash/tamaño y contexto OOXML verificados.
+- [x] Inspeccionar visualmente: fotografía de probador de línea sobre conductor del arnés.
+- [x] Confirmar que no es una asignación visual universal de extremos.
+- [x] Preparar integrador con backup exacto de M7 y validación de bytes.
+- [ ] Ejecutar integración selectiva y revisar diff/Code Review.
+- [ ] Revisión visual Beta móvil/escritorio.
