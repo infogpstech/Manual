@@ -255,3 +255,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - HEAD c63ba8b sustituye esa lectura por extracción XML directa de `word/document.xml` usando zipfile/lxml; revisar el nuevo run para validar la solución.
 - El workflow se configura para activarse también con cambios de `documentos/gestion/checkpoint.md`, de modo que el commit documental ejecute el código corregido.
 - Criterio de cierre sin cambios: artefacto fuente disponible, mapa de páginas Word revisado, páginas PDF/Word inspeccionadas y cotejo lado a lado con capturas web M1 desktop/móvil registrado. Si falla, diagnosticar el nuevo log y probar método alternativo.
+
+
+## Evidencia renderizada y avance — QA-VIS-039
+- Run 47893102337 SUCCESS; artifact 16091319603 `qa-source-render-m1`. PDF pp.5–8 y Word Parte I páginas 6–9 renderizados; mapa de párrafos incluido. La causa del fallo anterior (CRC en `word/media/image5.png` al abrir el paquete completo con python-docx) se evitó leyendo únicamente `word/document.xml` con zipfile/lxml.
+- Cotejo visual realizado contra capturas web M1 a 1440 y 390 px. Se registra en QA-VIS-039: bloque de introducción, presaberes, competencias y glosario presentes; no hay figuras didácticas fuente en el tramo; diferencias textuales/editoriales existentes permanecen abiertas.
+- Próxima fase de auditoría M1 1.2: renderizar PDF pp.32–33 y DOCX Partes III/VI/VII en los rangos de párrafos consignados en QA-VIS-039; contrastar tablas, avisos, diagramas y flujo visual. M1 no se cierra ni se inicia M2.

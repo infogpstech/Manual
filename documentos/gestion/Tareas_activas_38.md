@@ -275,3 +275,11 @@
 - HEAD posterior c63ba8b ya sustituye python-docx por lectura XML directa de `word/document.xml` con zipfile/lxml; ese cambio no había sido probado porque el run anterior se ejecutó en el commit precedente.
 - Se ajusta el disparador del workflow para que el checkpoint documental active la versión corregida. Próximo: ejecutar y descargar artefacto; comparar páginas fuente renderizadas con capturas web M1. No declarar PASS hasta cotejo visual real.
 - **Estado:** ABIERTA. M1 no cerrado; M2 bloqueado. Sin cambios productivos.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-039 / cotejo visual M1 introducción y Parte I (2026-12-07)
+- Render fuente completado: PDF pp.5–8 (1224×1584 px) y Word Parte I páginas 6–9 (1102×1426 px); LibreOffice convirtió el DOCX y PyMuPDF produjo PNG/TXT y mapa de párrafos.
+- Run 47893102337/job 146888333452 SUCCESS; artifact 16091319603 `qa-source-render-m1`. Web cotejada con capturas M1 1440 px y 390 px del artifact `qa-visual-manual-303`/run 47858867300.
+- Se confirma presencia del bloque introductorio, presaberes, competencias y glosario al final. No hay figuras didácticas fuente en PDF pp.5–8/Word párrs.109–182; triángulos web son iconos, no sustitutos de figuras.
+- Diferencias existentes QA-VIS-002/003/004/034 quedan sustentadas con evidencia visual: «Triangulación» vs «Trilateración», ampliaciones de presaberes, título 1.3 más extenso y glosario web en tabla con siete entradas adicionales y definiciones que requieren cotejo.
+- **Estado:** este bloque visual queda cotejado; M1 NO está cerrado. Siguiente: render y cotejo visual de 1.2.1–1.2.10 contra PDF pp.7, 32–33 y DOCX Partes III/VI/VII en rangos registrados en QA-VIS-039. M2 sigue bloqueado. Sin cambios productivos.

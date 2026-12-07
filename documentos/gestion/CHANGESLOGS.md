@@ -2201,3 +2201,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se inspeccionó el log del run 47890510692: la etapa DOCX falló por CRC defectuoso en `word/media/image5.png` al validar el paquete completo con python-docx; no se publicó artefacto.
 - Se confirmó que HEAD c63ba8b ya contiene lectura XML directa de `word/document.xml` con zipfile/lxml para evitar validar medios ajenos al texto. Se ajustó el disparador del workflow para ejecutar esta versión al actualizar checkpoint.
 - Sin cambios al manual productivo ni a las fuentes. La comparación visual queda pendiente del nuevo artefacto.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-039, primer cotejo visual M1 completado
+- Se resolvió el renderizado de Word mediante lectura XML directa y conversión LibreOffice; run 47893102337 SUCCESS, artifact 16091319603.
+- Se compararon PDF pp.5–8, Word Parte I páginas 6–9 y capturas web M1 desktop 1440/móvil 390. No hay figuras didácticas fuente en el tramo; introducción, presaberes, competencias y glosario están presentes. Se mantienen diferencias de texto/definiciones ya registradas en QA-VIS-002/003/004/034.
+- Próxima etapa: cotejo visual de M1 1.2.1–1.2.10 con PDF pp.7,32–33 y DOCX Partes III/VI/VII. M1 abierto; M2 bloqueado. Sin cambios productivos.
