@@ -1242,3 +1242,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Resolver image5 (marca de agua ManualsLib) y documentar la decisión de publicación.
 - [ ] Verificar que image17 no se presente como asignación de fusibles de un modelo no identificado.
 - [ ] Escanear image29 desde un dispositivo móvil y confirmar apertura del video de motocicletas; la decodificación estática ya coincide con el enlace M7.
+
+
+
+## MAN-PARTE-V-MEDIA-RECONCILE-001 — retiro de imágenes con marca de agua
+- [ ] Confirmar que M7 ya no carga image5/ManualsLib ni image6/RustyAutos.
+- [ ] Confirmar que las dos URLs de assets devuelven 404 tras publicación.
+- [ ] Verificar que image7 se mantiene con alt/pie de ejemplo Kia y advertencia de variante desconocida.
+- [ ] Revisar la sección de bomba en 360/390/768/1366 px para confirmar que no queda espacio vacío ni salto de composición.

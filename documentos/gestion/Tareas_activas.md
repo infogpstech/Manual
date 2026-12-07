@@ -2269,3 +2269,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Verificar tamaño y SHA-256 del recurso fuente; su posición respeta el orden image5 → image6 → image7.
 - [x] Cancelar la inserción duplicada prevista; no se modifica HTML ni asset.
 - **Estado:** discrepancia documental corregida; no requiere cambio productivo.
+
+
+
+## MAN-PARTE-V-MEDIA-RECONCILE-001 — exclusión de recursos con marca de agua
+- [x] Inspeccionar image5 y confirmar marca de agua ManualsLib.
+- [x] Inspeccionar image6 y confirmar marca de agua RustyAutos.
+- [x] Verificar que ambas estaban referenciadas en M7 y no en otros módulos.
+- [ ] Retirar ambas figuras de M7 y eliminar los assets publicados.
+- [ ] Mantener image7 con contexto Kia y advertencia de año/versión no identificados.
+- [ ] Ejecutar diff, HTML5 y QA responsive.

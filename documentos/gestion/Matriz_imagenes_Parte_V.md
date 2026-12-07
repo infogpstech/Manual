@@ -139,3 +139,12 @@ La revisión directa del HTML vigente corrige la nota anterior que indicaba que 
 - M7 ya lo referencia en la línea 550, entre `m7_bomba_fusible_diagrama_manual.png` (image5) y `m7_bomba_fusible_diagrama.png` (image7), respetando el orden fuente.
 - El alt y pie existentes describen la fotografía y advierten que se debe consultar la documentación del vehículo. No insertar una segunda copia ni modificar el HTML.
 - La anotación previa «sin referencia HTML vigente» queda **reemplazada por esta corrección**; el asset está integrado.
+
+
+
+## Resolución de image5 e image6 — 2026-12-07
+- image5 (1291×718): diagrama con marca de agua «ManualsLib.com»; se elimina la figura y el asset del repositorio.
+- image6 (927×550): fotografía Volvo con marca de agua «RustyAutos.com»; la comprobación directa confirmó que sí estaba referenciada en M7; se elimina la figura y el asset del repositorio.
+- Backup M7 previo: blob `59eefb9a024e21ba8092c8e12cc2d1bfc503caed`.
+- image7 se conserva solo para reconocer «FUEL PUMP» en una leyenda Kia sin año/versión identificados; alt/pie advierten que no es una asignación utilizable en otro vehículo.
+- No se sustituyen las imágenes excluidas por recursos aproximados.

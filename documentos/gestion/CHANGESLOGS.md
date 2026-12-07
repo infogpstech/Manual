@@ -1901,3 +1901,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — corrección de auditoría de image6 Parte V
 - Confirmado que image6 ya estaba integrada en M7 entre image5 e image7; no se añade duplicado ni se modifica el HTML.
 - Se corrige el estado anterior de la matriz y auditoría.
+
+
+
+## 2026-12-07 — MAN-PARTE-V-MEDIA-RECONCILE-001 (resolución de derechos)
+- Se identificaron marcas de agua ManualsLib y RustyAutos en dos figuras de M7.
+- Se decide retirar ambas referencias y archivos publicados; image7 permanece con alcance Kia explícito.
