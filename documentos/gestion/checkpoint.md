@@ -1,14 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-DIAG-038 (2026-12-07)
-- HEAD verificado al iniciar: c63ba8b5e5bdbde0634d2d79164ba23f4cac00a6, rama `redesign/manual-ux-2026-11-30`; `main` intacta.
-- Se consultó run 47890510692/job 146879157604: FAILURE. Checkout e instalación completados; el render falló al abrir DOCX con python-docx por `BadZipFile: Bad CRC-32 for file 'word/media/image5.png'`. No se publicó artefacto (0 artifacts).
-- El commit c63ba8b ya contiene la solución: extraer solo `word/document.xml` mediante zipfile/lxml, evitando validar medios corruptos que no son necesarios para extraer párrafos. Ese commit no disparó el workflow porque el filtro push no incluía archivos de gestión.
-- Se amplía el filtro push con `documentos/gestion/checkpoint.md`; este commit de checkpoint debe iniciar una ejecución con el código corregido. Reutilizar el workflow `.github/workflows/qa-source-visual-m1.yml`, revisar el artefacto `qa-source-render-m1` y el mapa `word-page-paragraph-map.txt`.
-- Pendiente inmediato: comprobar nuevo run y artefacto; comparar renders PDF pp.5–8 y Word párrs.109–182 contra capturas Chromium M1 desktop/móvil; registrar hallazgos en la auditoría única. Sin evidencia de fuente renderizada no hay PASS.
-- Sin cambios a HTML/CSS/JS/assets ni documentos fuente; M1 abierto, M2 bloqueado.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-TRIGGER-039 (2026-12-07)
 - Commit documental anterior: faa58c54a2d9f90d82f808177b4bf466d4f557dc. El workflow no apareció entre las ejecuciones asociadas a ese SHA; solo se observó Pages build. Se inspecciona el disparador en un commit separado para asegurar que GitHub registre la actualización del workflow.
 - Se conserva el filtro de checkpoint y se añade revisión identificable del workflow. El código de extracción XML directa de HEAD c63ba8b permanece vigente.
@@ -231,3 +222,9 @@
 - QA-VIS-058: ampliación de la comparación visual M2. Las etiquetas GV300W/GV300LAU que inicialmente parecían no reproducidas sí están en recursos separados `m2_etiqueta_gv300w_redacted.webp` y `m2_etiqueta_gv300lau.webp`; se corrige la observación provisional de QA-VIS-056.
 - Los recursos de arnés GV300/GV58 se relacionan visualmente con fuentes de la sección de ensamble de arnés (HTML p.40); su ubicación web dentro de M2 es una diferencia de contexto/orden frente a la fuente. El recurso GV58 con portafusible no tiene equivalente exacto identificado en páginas revisadas; registrar su contexto visual junto a la precaución fuente de ausencia de fusible aéreo.
 - QA-VIS-057 mantiene omisiones visuales en M2 2.3.2–2.3.6. Sin captura Chromium M2 y sin cambios productivos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-ESTRUCTURA-TABLAS-066 (2026-12-07)
+- QA-VIS-059: cotejo estructural/visual de M2 2.1–2.2. La fuente p.9 organiza introducción, clasificación/capacidades y unidades descontinuadas; la web distribuye esos temas entre los acordeones 2.1/2.2 y amplía la introducción. Los temas de capacidades se mantienen en cuatro grupos de lista.
+- En las páginas fuente 11–13, los pines GV300, pines comunes GV300, GV58 y GV75W aparecen en tablas; el HTML M2 los presenta como imágenes de referencia y listas de elementos, sin tablas HTML. Se registran cambios de formato/jerarquía, no omisiones automáticas: los 16 pines aparecen enumerados en las listas web y en el diagrama.
+- M2 continúa abierto. No hay captura Chromium M2; sin evaluación de maquetación final ni responsive. Sin cambios productivos.

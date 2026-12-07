@@ -1483,3 +1483,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Identificar que los recursos de arnés GV300/GV58 corresponden a figuras de la fuente de ensamble de arnés (p.40), aunque se ubican en el bloque de modelos de M2.
 - [x] Registrar el recurso GV58 con portafusible 5A como diferencia de contexto/procedencia pendiente junto a la precaución fuente de ausencia de fusible aéreo.
 - [ ] Obtener captura renderizada M2 para confirmar posición, escala y responsive.
+
+
+## M2 — QA-VIS-059, jerarquía y tablas de pines
+- [x] Comparar la estructura de la fuente p.9 con los acordeones 2.1/2.2 y las listas de capacidades web.
+- [x] Verificar que los pines 1–16 GV300 están enumerados en el HTML web; registrar el cambio de tablas fuente a listas/diagramas.
+- [x] Registrar la conversión de tablas fuente GV300/GV58/GV75W a listas y recursos gráficos web.
+- [ ] Revisar en captura Chromium M2 la legibilidad, proporción, espaciado y adaptación responsive de listas/diagramas.

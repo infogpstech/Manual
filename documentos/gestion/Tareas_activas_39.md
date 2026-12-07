@@ -39,3 +39,9 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - Los recursos de arnés GV300/GV58 corresponden visualmente a figuras de la fuente de ensamble de arnés (HTML p.40), pero se ubican dentro de los apartados de modelos de M2: registrar diferencia de contexto/ubicación.
 - El recurso GV58 con portafusible 5A no tiene equivalente exacto identificado en las páginas revisadas y aparece junto al aviso fuente de ausencia de fusible aéreo: registrar ambigüedad de contexto, sin interpretación técnica.
 - M2 sigue abierto; no hay captura Chromium renderizada. Continuar cotejo de las demás secciones y medios, sin corregir.
+
+
+### QA-VIS-059 — jerarquía y tablas M2 (2026-12-07)
+- La fuente p.9 presenta introducción, clasificación/capacidades y unidades descontinuadas; la web distribuye estos contenidos entre acordeones 2.1/2.2 y amplía la introducción.
+- Las tablas fuente de p.11–13 se representan en web con diagramas y listas. Se verificó que el HTML enumera los pines 1–16 GV300; se registra diferencia de formato/jerarquía, no omisión automática.
+- M2 sigue abierto. Pendiente captura Chromium para evaluar presentación final y responsive; continuar con el resto de secciones/medios.

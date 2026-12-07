@@ -380,3 +380,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se verificó que las vistas de etiquetas GV300W y GV300LAU sí están presentes como archivos web independientes; se descarta la sospecha provisional de omisión de QA-VIS-056.
 - Se identificó correspondencia de las imágenes de arnés GV300/GV58 con la sección fuente de ensamble de arnés (HTML p.40), aunque M2 las ubica dentro de las descripciones de modelo.
 - El recurso GV58 con portafusible 5A no tiene equivalente exacto identificado en las páginas fuente revisadas y se presenta junto al aviso de que la unidad no cuenta con fusible aéreo; registrar ambigüedad de contexto, sin resolverla.
+
+
+## QA-VIS-059 — estructura y tablas de M2 (2026-12-07)
+- Comparar jerarquía fuente p.9 (introducción, clasificación/capacidades, unidades descontinuadas) con la separación web en acordeones 2.1/2.2; registrar la expansión de la introducción y la conservación de cuatro grupos de capacidades.
+- Comparar tablas fuente de p.11–13 con la representación web mediante diagramas y listas. La web enumera los pines 1–16; la diferencia registrada es de formato/jerarquía, no una omisión automática.
+- No declarar validada la presentación final ni responsive sin captura Chromium M2.
