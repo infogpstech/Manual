@@ -1711,3 +1711,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (clasificación visual)
 - Se inspeccionaron los 13 candidatos de Parte III sin coincidencia perceptual cercana: 11 figuras independientes para integrar y 2 equivalentes visuales ya representados (coaxial/fibra y guantes).
 - Se preparó un script idempotente con validación SHA-256 para integrar las 11 imágenes originales en M2, M3 y M7.
+
+
+## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (ejecución preparada)
+- Se preparó un integrador idempotente que valida el DOCX y los 11 medios, añade figuras a M2/M3/M7 y actualiza registros.
+- La ejecución se aislará mediante las etiquetas `[parity-only][part-iii-media-only]`.

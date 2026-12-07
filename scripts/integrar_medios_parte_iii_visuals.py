@@ -167,7 +167,7 @@ def main(mode: str) -> None:
 
     if mode == "--dry-run":
         print("PASS: source DOCX and 11 original images verified; all five HTML insertion points valid.")
-        print(f"Existing insertion groups: {5 - sum((c1,c2,c3,c4,c5))}/5.")
+        print(f"Insertion groups to apply: {sum((c1,c2,c3,c4,c5))}/5.")
         return
 
     for source_name, (target_name, _, expected_sha) in MEDIA.items():

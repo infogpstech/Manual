@@ -1865,3 +1865,10 @@
 - Se creó `scripts/integrar_medios_parte_iii_visuals.py` para copiar y verificar los bytes originales y actualizar M2/M3/M7.
 - Backup del workflow previo a la nueva integración: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
 - Próximo: ejecutar validación `--dry-run`, integrar y registrar el commit generado por Actions.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — ejecución automatizada preparada
+- Commit de script/workflow: `5b884704d3ade7e3e5f4fe0abd0b2abf8b20a784`.
+- El workflow ejecutará el integrador solo cuando el mensaje incluya `[part-iii-media-only]`; `[parity-only]` excluye los demás integradores.
+- Se ajustó el mensaje del dry-run para informar los grupos pendientes de inserción.
+- Próximo: disparar la ejecución selectiva, verificar el dry-run y revisar el commit de imágenes generado por Actions.

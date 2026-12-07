@@ -337,3 +337,6 @@ Base protegida: `main` (NO MODIFICAR).
 - **Workflow:** `.github/workflows/extraccion-fuentes.yml`; backup exacto previo: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
 - **Criterios:** copiar bytes originales y verificar SHA-256; añadir alt/pies contextualizados; no universalizar conexiones GV300/GV58LAU.
 - **Estado:** inspección visual completada; integración automatizada pendiente de ejecución.
+
+
+- **Ejecución preparada:** commit `5b884704d3ade7e3e5f4fe0abd0b2abf8b20a784` contiene script y workflow. Siguiente commit de disparo usará `[parity-only][part-iii-media-only]` para ejecutar solo la validación e integración visual de Parte III.
