@@ -2145,3 +2145,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Las ocho pruebas de M1 reportan HTTP 200, sin overflow horizontal, dos imágenes cargadas, cero rotas/sin alt y cero errores JS/consola.
 - Se actualizó la auditoría única para reemplazar la limitación anterior de falta de captura web: ahora queda pendiente únicamente conseguir renders de las páginas PDF/Word correspondientes para la comparación lado a lado.
 - Se confirmó que los commits posteriores al render solo cambiaron documentación de gestión/históricos; no hubo cambios en código o assets productivos. Sin modificaciones al manual.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-032 y recuperación de fuente M1
+- Se registró que los avisos «REGLA DE FUSIBLES» e «Importante: la ubicación no es universal» comparten el mismo icono de advertencia; queda pendiente confirmar su clasificación frente a la convención general del manual.
+- Se inspeccionaron los artefactos Pages y de extracción, además de la biblioteca de archivos: no se recuperaron los renders fuente PDF pp.5–8 ni páginas Word Parte I 109–182.
+- Se mantiene la comparación visual fuente-web pendiente sin sustituir las fuentes por presentaciones. No se modificó el manual ni los documentos fuente.
