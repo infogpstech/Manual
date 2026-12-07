@@ -200,3 +200,17 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - Capturas CI M1 confirman alineación izquierda del propósito en 390 y 1440 px; QA-VIS-029 queda confirmado también visualmente frente a la norma de justificación.
 - Tabla 1.4 revisada a 320/390 px: sin recorte lateral aparente; texto envuelto en varias líneas. No se eleva un hallazgo separado en esta pasada; mantener observación para cotejo con render Word/PDF.
 - No modificar CSS ni tablas durante auditoría.
+
+
+## Requisitos ampliados de auditoría visual/editorial (2026-12-07)
+- Incorporar inventario de imágenes por nombre de archivo, tipo, tamaño fuente/render, relación de aspecto, posición, alineación, distancia al texto y ajuste de texto original (en línea, cuadrado, arriba/abajo, salto, delante/detrás), además de recortes, resolución y legibilidad.
+- Revisar iconos funcionales integrados en texto (Lock, Unlock, Check Engine, EPC y otros testigos): archivo, significado, posición dentro de frase, dimensiones, alineación con línea base, separación y comportamiento responsive.
+- Revisar títulos por economía del lenguaje y jerarquía; navegación/índice/enlaces; menciones innecesarias a PDF/Word; metatexto sobre estructura/diseño del manual y aclaraciones redundantes. La frase «imagen para referencia visual» se considera redundante salvo distinción técnica concreta.
+- Registrar dimensiones/propiedades no disponibles como tales, sin estimar. No implementar cambios durante auditoría.
+
+## QA-VIS-034 — M1, títulos y metatexto
+- Título web 1.3 («Conocimientos y habilidades básicas para la instalación») más extenso que títulos fuente; revisar si «1.3. Conocimientos y habilidades básicas» conserva sentido sin repetir contexto.
+- Revisar metatexto al cierre de 1.3 («Esta sección funciona como guía de conocimientos previos…») y 1.4 («Los términos describen actividades generales…»), que describen la organización del manual y no aportan contenido técnico.
+- Referencias concretas como «Consultar el M5» pueden ser útiles y no deben eliminarse automáticamente.
+- Navegación: índice global y enlaces de retorno identificados; interacción/destino del índice queda pendiente de prueba funcional.
+- No se identificaron iconos Lock/Unlock/Check Engine/EPC en el tramo M1 revisado. Mantener inventario para módulos posteriores. M1 abierto; M2 bloqueado.
