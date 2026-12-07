@@ -2148,7 +2148,7 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Inspeccionar visualmente: fotografía de probador de línea sobre conductor del arnés.
 - [x] Confirmar que no es una asignación visual universal de extremos.
 - [x] Preparar integrador con backup exacto de M7 y validación de bytes.
-- [ ] Ejecutar integración selectiva y revisar diff/Code Review.
+- [x] Ejecutar integración selectiva y revisar diff/Code Review.
 - [ ] Revisión visual Beta móvil/escritorio.
 
 
@@ -2164,4 +2164,4 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Añadir alt y pie que impiden interpretar la imagen como identificación universal del conductor.
 - [x] Excluir la asignación genérica +12 V/30/87a y pruebas con motor encendido.
 - [ ] Revisión visual Beta móvil/escritorio.
-- Estado: figura original integrada; verificación de código pendiente y Beta visual pendiente.
+- Estado: figura original integrada; Code Review focalizado PASS; Beta visual pendiente.

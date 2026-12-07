@@ -1217,3 +1217,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que M7 identifique ambos extremos solo con instrumento y diagrama del vehículo.
 - [ ] Confirmar que no se publique el pinout 30/87a sin validación específica.
 - [ ] Revisar proporción y legibilidad móvil/escritorio.
+
+
+- [ ] MAN-PARTE-IV-CUT-ENDS-001: confirmar en navegador real la carga de image35 en M7, proporción 1280:572, legibilidad del pie y adaptación en 360/390/768/1440 px.

@@ -2032,3 +2032,14 @@
 - Figura original integrada en M7 después de la precaución de separación/aislamiento, con alt y pie contextualizados.
 - No se migra asignación universal +12 V/30/87a ni prueba con motor encendido.
 - Pendiente: Code Review/diff y Beta visual móvil/escritorio.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — cierre técnico (2026-12-07)
+- Commit de integración: `5b92e5cd2633f968f70fc9daf2266583ef69dcb2`.
+- Workflow de extracción run `47826251466`: SUCCESS; integrador ejecutado sin pasos fallidos.
+- Diff revisado: solo se añadió la figura image35 después de la precaución existente y se actualizaron auditoría, plan, tarea, changelog y checkpoint.
+- M7 referencia el PNG una sola vez; la clase CSS existente mantiene `width:100%`, `height:auto`, `object-fit:contain` y `max-height:75vh`.
+- Code Review focalizado: PASS; no se alteró el procedimiento existente ni se publicó asignación universal +12 V/30/87a.
+- Pages build del commit de integración: run `47826526938`, pendiente al registrar este checkpoint.
+- Beta visual móvil/escritorio sigue pendiente; no se declara verificada.
+- Siguiente tarea prioritaria: continuar triage de paridad textual Parte IV para candidatos `REVISAR_PARAFRASIS` y `PROBABLEMENTE_PRESENTE`.

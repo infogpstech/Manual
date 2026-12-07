@@ -1806,3 +1806,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - PNG conservado sin transformación; tamaño y SHA-256 verificados.
 - No se publica el mapeo genérico +12 V/30/87a de la fuente.
 - Beta visual móvil/escritorio pendiente.
+
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (cierre técnico)
+- Commit de integración `5b92e5cd2633f968f70fc9daf2266583ef69dcb2`; workflow run `47826251466` SUCCESS.
+- Diff y referencia única de M7 revisados; CSS existente conserva proporción y adaptación responsive.
+- Code Review focalizado PASS; Beta visual móvil/escritorio pendiente.
