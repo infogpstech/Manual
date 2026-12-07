@@ -484,3 +484,64 @@ Continuar con M5 y las fuentes que correspondan a las funciones/periféricos y p
 
 ## 20. Próximo paso de auditoría
 Continuar con M6 y cotejar desmontaje, prevención de daños, limpieza, retiro y desinstalación contra sus fuentes, manteniendo QA-VIS-018 abierto para decisión editorial.
+
+## 20. Cotejo de contenido — Módulo 6 / Partes III y VII (2026-12-07)
+
+**Fuentes cotejadas:** PDF pp. 100–108; DOCX Parte VII, apartados VIII «Desinstalación» y IX «Reactivación»; y PDF pp. 101–103 para checklist/requisitos posteriores a la instalación. Se revisaron desmontaje, reinstalación de paneles, limpieza, almacenamiento, desinstalación y reactivación.
+
+### Resultados conformes
+- **Reinstalación de paneles:** M6 conserva la revisión de tornillos, clips, grapas, pines, alineación, conectores y ausencia de piezas flojas o deformadas (PDF p. 100).
+- **Higiene y limpieza:** el bloque de limpieza web conserva la retirada de residuos, herramientas, tornillos y materiales; la inspección de tablero, puertas, asientos, alfombras y consola; y la entrega del vehículo limpio (PDF pp. 100–101; DOCX Parte III, sección de higiene).
+- **Desinstalación:** la web conserva la necesidad de identificar unidad/accesorios, consultar OT y registros, no intervenir conductores por color, restaurar circuitos, documentar IMEI/SIM y notificar al centro de monitoreo (PDF pp. 104–107).
+- **Reactivación:** la web conserva la evaluación del estado/soporte del dispositivo, reprogramación por personal autorizado, reemplazo autorizado cuando corresponda, pruebas con monitoreo y actualización de OT (PDF p. 108).
+
+### QA-VIS-019 — Se omite el método fuente de localización mediante el botón de pánico y su figura
+- **Módulo/sección:** M6, «6.6. Desinstalación del dispositivo GPS — Preparación y localización».
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** PDF p. 104, apartado «Métodos para localizar el dispositivo GPS»; DOCX Parte VII, sección VIII, párrafos de localización.
+- **Web:** `modulos/modulo6.html`, líneas 177–184.
+- **Viewport/navegador:** cotejo textual y de inventario de imágenes.
+- **Evidencia observada:** la fuente explica como método recomendado identificar primero el botón de pánico y seguir cuidadosamente su cableado hasta el arnés principal del GPS; incluye una figura explicativa. La web menciona revisar OT/fotografías, consultar personal y localizar accesorios, pero no conserva ese método ni la figura.
+- **Impacto:** se pierde un método de localización concreto que puede facilitar la búsqueda de una unidad oculta.
+- **Corrección requerida:** incorporar el método de forma condicional («cuando exista botón de pánico instalado») y recuperar la figura fuente o una representación equivalente validada, manteniendo la advertencia de no seguir ni intervenir cables sin confirmar su función.
+- **Dependencias o dudas:** verificar la correspondencia de la figura fuente con el texto y mantener la condición de que el botón exista.
+
+### QA-VIS-020 — La reactivación omite el umbral temporal y las condiciones específicas de reemplazo con unidad REC
+- **Módulo/sección:** M6, «6.7. Reactivación del servicio GPS».
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** PDF p. 108, sección IX «Reactivación»; DOCX Parte VII, apartado IX.
+- **Web:** `modulos/modulo6.html`, líneas 204–224.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la fuente define la reactivación para servicios vencidos o suspendidos durante un mes o más; la web omite ese umbral. La fuente establece que una unidad descontinuada debe reemplazarse por una unidad REC (reprogramada y recuperada), y contempla una excepción autorizada para sustituir una unidad vigente por REC cuando no hay tiempo para reprogramar y existe disponibilidad. La web solo habla de reemplazo autorizado/compatibilidad y no conserva la condición REC ni esa excepción específica.
+- **Impacto:** se pierde el alcance temporal del procedimiento y la regla operativa para decidir entre reprogramación y reemplazo.
+- **Corrección requerida:** restituir el umbral de un mes o más y las condiciones de uso de unidad REC, incluyendo autorización, disponibilidad y compatibilidad. Mantener que el técnico no debe reprogramar por cuenta propia.
+- **Dependencias o dudas:** confirmar la vigencia del término REC y el flujo de autorización actual con el área responsable.
+
+### QA-VIS-021 — Se incorporan procedimientos de desmontaje sin correspondencia directa identificada en las fuentes cotejadas
+- **Módulo/sección:** M6, «6.1. Herramientas de Desmontaje», «6.2. Procedimiento General de Desmonte», «6.3. Prevención de Daños Estéticos» y «6.5. Retiro y Almacenamiento de Piezas».
+- **Prioridad:** baja.
+- **Estado:** contenido adicional confirmado; aprobación/trazabilidad pendiente.
+- **Fuente:** PDF pp. 100–103 describe reinstalación de paneles, checklist y requisitos de instalación en norma; en los pasajes cotejados no se encontró un procedimiento completo de desmontaje ni una sección independiente de almacenamiento.
+- **Web:** `modulos/modulo6.html`, líneas 1–169.
+- **Viewport/navegador:** cotejo textual/estructural estático.
+- **Evidencia observada:** la web incorpora un procedimiento detallado de desmontaje con herramientas Trim Tools, liberación gradual de clips, protección con cinta de enmascarar y almacenamiento de piezas en bandejas/recipientes. Estos pasos no aparecen desarrollados con ese nivel de detalle en las fuentes cotejadas.
+- **Impacto:** no se trata de una omisión, sino de contenido adicional que requiere identificar su origen y aprobación para asegurar que no contradiga procedimientos de fabricante.
+- **Corrección requerida:** mantenerlo identificado como ampliación hasta que el responsable confirme su fuente técnica/operativa; añadir referencia documental si existe. No retirar contenido seguro por el solo hecho de no aparecer en el PDF.
+- **Dependencias o dudas:** aprobación del responsable y, si corresponde, fuente de capacitación del fabricante.
+
+### Cobertura visual pendiente de M6
+- El PDF p. 104 incluye una figura del método de localización por botón de pánico que no aparece en el módulo web; QA-VIS-019 registra la omisión.
+- Las imágenes de herramientas Trim Tools y cualquier figura de reinstalación/almacenamiento requieren cotejo visual con los recursos fuente disponibles.
+- Pendiente revisión responsive de listas, advertencias y acordeones de desinstalación/reactivación.
+
+## 21. Estado de cobertura de M6
+- **Reinstalación y limpieza:** texto cotejado y conforme en los puntos indicados.
+- **Desinstalación:** texto cotejado; QA-VIS-019 registrado.
+- **Reactivación:** texto cotejado; QA-VIS-020 registrado.
+- **Contenido adicional de desmontaje/almacenamiento:** QA-VIS-021 registrado para trazabilidad.
+- **Figuras y responsive:** pendientes.
+
+## 22. Próximo paso de auditoría
+Continuar con M7 y cotejar relés, bloqueo, señales, configuraciones de vehículos y ejemplos documentados contra sus fuentes, manteniendo QA-VIS-019 a QA-VIS-021 abiertos.

@@ -100,3 +100,11 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - QA-VIS-017: contradicción entre M3 (no usar brillo para determinar voltaje) y M5 (brillo como referencia aproximada).
 - QA-VIS-018: duplicación de identificación coaxial/fibra óptica entre M4/M5 y desmontaje entre M5/M6; definir ubicación canónica.
 - Imágenes fuente y responsive pendientes.
+
+
+## Avance de M6 (2026-12-07)
+- Texto de reinstalación, limpieza, desinstalación y reactivación cotejado con PDF pp. 100–108 y DOCX Parte VII.
+- QA-VIS-019: omisión del método fuente de localización por botón de pánico y su figura.
+- QA-VIS-020: falta el umbral de un mes y las condiciones de reemplazo por unidad REC en reactivación.
+- QA-VIS-021: procedimiento detallado de desmontaje/almacenamiento es contenido adicional sin fuente directa identificada en los pasajes cotejados.
+- Figuras y responsive pendientes.

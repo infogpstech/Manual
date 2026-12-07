@@ -1,30 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-VI-MEDIA-001 — extracción recuperada y cotejo preliminar (2026-12-07)
-- HEAD previo de corrección: 1b0a873fbc3b24007264eaaf82e396beecc7a0ec; corrección de CRC en commit 5ee4cd3798578595f817b7964c7c5d7310122c64.
-- Run 47837380575 falló por CRC-32 en image24; se aplicó el workaround existente manteniendo controles de tamaño y SHA-256.
-- Run 47840500125 SUCCESS; artifact 16068333613 contiene 25 medios únicos/30 referencias, 22,154,141 bytes. Compilación, extracción y job completos.
-- Inspección preliminar: image2/image3/image9 coinciden por SHA con assets M7; image24 es pixel-idéntica a asset M1 (699×355). Los otros 21 medios requieren cotejo individual de contenido, módulo y posición.
-- Auditoría actualizada en commit a225459c9ed0d9f314472ff3d41f0b1a660fb00a. No se modificaron módulos ni assets productivos.
-- Siguiente: completar matriz individual Parte VI, confirmar correspondencias y posiciones en M2/M4/M7; integrar solo figuras faltantes con contexto demostrado.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — registro de tarea y próximos cotejos (2026-12-07)
 - Tareas_activas.md actualizado en commit 54d3260de85f3361e455f366a4ad69a2f91663de con el resultado del run 47840500125 y el estado real de los 25 medios.
 - Extracción/integridad completadas; 4 correspondencias existentes confirmadas (3 por SHA y 1 por identidad de píxeles); 21 medios pendientes de cotejo individual.
@@ -419,3 +394,11 @@
 - QA-VIS-016: medidas de desarmadores y sockets añadidas sin respaldo en el pasaje cotejado; QA-VIS-017: contradicción M3/M5 sobre brillo del probador de línea; QA-VIS-018: duplicación de coaxial/fibra y desmontaje entre módulos.
 - Imágenes fuente y responsive pendientes. No se modificó HTML/CSS/JS/assets.
 - Próximo: continuar con M6.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6 — cotejo desmontaje y desinstalación (2026-12-07)
+- HEAD de inicio: `eaf40455f3884f7297083cc06ffdf2ca990068fe`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo M6 con PDF pp. 100–108 y DOCX Parte VII: reinstalación, limpieza, desinstalación y reactivación.
+- QA-VIS-019: falta método y figura fuente de localización por botón de pánico; QA-VIS-020: omite umbral de un mes y reglas de unidad REC; QA-VIS-021: procedimientos de desmontaje/almacenamiento ampliados sin fuente directa identificada.
+- Figuras y responsive pendientes. No se modificó HTML/CSS/JS/assets.
+- Próximo: continuar con M7 (relés, bloqueo y señales).

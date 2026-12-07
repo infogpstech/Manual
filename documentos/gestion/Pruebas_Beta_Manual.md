@@ -1336,3 +1336,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Distinguir fotografías, ilustraciones didácticas e iconos de advertencia; verificar que ningún icono se presente como fotografía o figura técnica.
 - [ ] Revisar legibilidad de las advertencias del multímetro y probador de línea, especialmente las restricciones para CAN/LIN, airbags y módulos electrónicos.
 - [ ] Comprobar en móvil/escritorio la presentación de listas de herramientas, imágenes y advertencias en 360/390/768/1440 px.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — Módulo 6: desmontaje y desinstalación
+- [ ] Comparar las figuras de Trim Tools, localización del GPS por botón de pánico, reinstalación y almacenamiento con las fuentes; comprobar si falta la figura de localización de PDF p. 104.
+- [ ] Verificar que el procedimiento de desinstalación muestre claramente identificación de unidad/accesorios, restauración de circuitos, pruebas, OT, fotos y notificación a monitoreo.
+- [ ] Comprobar que la reactivación indique el umbral temporal, la condición de unidad REC y las autorizaciones correspondientes una vez validadas.
+- [ ] Revisar legibilidad de advertencias y listas de verificación en 360/390/768/1440 px.

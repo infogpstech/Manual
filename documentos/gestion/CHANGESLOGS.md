@@ -2023,3 +2023,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cotejados PDF pp. 14–20 y DOCX Parte II, párrafos 1–165: multímetro, probador de línea, desarmadores, cúter, pelacables, remachadora, otras herramientas y materiales.
 - Se registran QA-VIS-016 (medidas de desarmadores/cubos añadidas sin respaldo en el pasaje), QA-VIS-017 (criterios contradictorios M3/M5 sobre brillo del probador) y QA-VIS-018 (duplicación coaxial/fibra entre M4/M5 y desmontaje entre M5/M6).
 - Imágenes fuente de herramientas y seguridad pendientes de cotejo visual individual; responsive pendiente. Sin cambios de código ni assets.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo M6
+- Cotejados PDF pp. 100–108 y DOCX Parte VII: reinstalación, limpieza, desinstalación y reactivación.
+- Se registran QA-VIS-019 (falta método/figura de localización por botón de pánico), QA-VIS-020 (falta umbral de un mes y condiciones de reemplazo con unidad REC) y QA-VIS-021 (contenido adicional de desmontaje/almacenamiento sin fuente directa identificada en los pasajes).
+- Figuras y responsive pendientes. Sin cambios de código ni assets.
