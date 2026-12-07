@@ -8,7 +8,7 @@
 
 ### Estado
 - **M1–M10: CERRADOS** mediante QA-VIS-055, 070, 072, 073, 074, 075, 076, 077, 078 y 079.
-- **M11: EN CURSO.** Instalación de unidad GPS de respaldo ST-907.
+- **M11: CERRADO — QA-VIS-080.** Instalación de unidad GPS de respaldo ST-907.
 
 ### Fuentes y alcance M11
 - **Web:** modulos/modulo11.html.

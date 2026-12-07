@@ -2481,3 +2481,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Los índices PDF renderizados corresponden a contenido M7 y no respaldan directamente M10. No se identificó DOCX/PDF específico para fabricantes, glosario o control documental.
 - M10 queda cerrado con alcance limitado por ausencia de fuente directa. M11 inicia con las fuentes dedicadas GPS Tracker ST.pdf y GPS Tracker ST.docx.
 - Artefacto M10 16114089500, SHA-256 69522a2e7f3aabc748fd3f2f9ef3c0dc86ead98189583f7004d837f64f519144.
+
+
+## 2026-12-07 — QA-VIS-080: M11 cerrado y M12 iniciado
+- Renderizados GPS Tracker ST.pdf (2 páginas) y GPS Tracker ST.docx (3 páginas, página 2 en blanco); M11 web en cuatro viewports.
+- Tres acordeones, tres imágenes cargadas, cero rotas, cero overflow y cero errores JS/consola. Sticky se solapa en móvil/tablet.
+- Confirmado pinout: 86 rojo +12 V constante, 85 negro GND, 30 verde y 87a azul no se utilizan. La tabla web coincide, pero el diagrama web no muestra la referencia al pin 87a azul que sí aparece en PDF.
+- Coinciden prefijo R2 en IMEI/SIM, campos Serie 1/2 y pruebas con monitoreo limitadas a ubicación.
+- Defecto HTML: aparece «\\n» literal antes de la primera figura. M11 queda cerrado observacionalmente; M12 inicia con Dashcam JC371.
+- Artefacto 16116104021, SHA-256 91026bdfda8f54b2bcf1bed03733af82ff76abb54b24368303391958a79edf63.

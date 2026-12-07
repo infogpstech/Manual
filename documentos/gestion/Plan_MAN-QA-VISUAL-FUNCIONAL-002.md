@@ -509,3 +509,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 ## Cierre M10 y apertura M11 (2026-12-07)
 - M10 queda CERRADO mediante QA-VIS-079 con alcance limitado: se renderizó web y PDF/HTML contextual 66–73/94–98, pero esos índices corresponden a M7 y no son fuente directa de fabricantes/glosario/control documental. No se identificó DOCX/PDF específico para M10.
 - M11 es la siguiente etapa: cotejar modulos/modulo11.html con GPS Tracker ST.docx y GPS Tracker ST.pdf, incluyendo diagramas, pines, imágenes, independencia del ST-907 y pruebas.
+
+
+## Cierre M11 y apertura M12 (2026-12-07)
+- M11 cerrado mediante QA-VIS-080. Se comparó GPS Tracker ST.pdf (2 páginas), GPS Tracker ST.docx (3 páginas, con una página en blanco intermedia) y web en cuatro viewports.
+- Pinout de tabla y contenido de registro/pruebas coincide. El diagrama web no muestra la etiqueta del pin 87a azul que sí aparece en PDF. HTML contiene «\\n» literal antes de la primera imagen. Sticky se superpone en móvil/tablet.
+- M12 es la siguiente etapa: comparar modulos/modulo12.html con Dashcam_JC371_Manual_v2.docx y .pdf; incluye 19 acordeones y 29 imágenes.

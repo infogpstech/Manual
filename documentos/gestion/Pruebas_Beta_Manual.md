@@ -1671,7 +1671,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar ausencia de imágenes y cero errores/overflow.
 - [x] Registrar falta de fuente directa para fabricantes, glosario y control documental.
 
-## M11 — preparación
-- [ ] Renderizar GPS Tracker ST.pdf y GPS Tracker ST.docx.
-- [ ] Comparar contenido, diagramas, pines, imágenes y cableado con modulos/modulo11.html.
-- [ ] Renderizar M11 en cuatro viewports y expandir tres acordeones.
+## M11 — QA-VIS-080 (cerrado)
+- [x] Renderizar GPS Tracker ST.pdf y GPS Tracker ST.docx.
+- [x] Renderizar M11 en 360/390/768/1366 px y expandir tres acordeones.
+- [x] Verificar pinout, independencia, imágenes, orden de trabajo y pruebas con monitoreo.
+- [x] Registrar diagrama incompleto en la etiqueta del pin 87a, secuencia literal \\n y superposición sticky.
+
+## M12 — preparación
+- [ ] Renderizar Dashcam_JC371_Manual_v2.pdf y .docx.
+- [ ] Comparar 19 acordeones, 29 imágenes, diagramas, cableado, instalación y pruebas.
+- [ ] Renderizar M12 en cuatro viewports con todos los acordeones expandidos.

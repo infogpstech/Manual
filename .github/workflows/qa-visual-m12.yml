@@ -1,0 +1,73 @@
+name: QA visual renderizado M12 Dashcam JC371
+on:
+  push:
+    branches:
+      - redesign/manual-ux-2026-11-30
+    paths:
+      - '.github/workflows/qa-visual-m12.yml'
+      - 'scripts/qa/visual-m12.cjs'
+      - 'modulos/modulo12.html'
+      - 'documentos/fuentes/Dashcam_JC371_Manual_v2.docx'
+      - 'documentos/fuentes/Dashcam_JC371_Manual_v2.pdf'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render-m12:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: redesign/manual-ux-2026-11-30
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libreoffice
+          python -m pip install --upgrade pymupdf lxml
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Renderizar fuentes PDF y Word
+        run: |
+          mkdir -p resultados-qa-visual-m12/fuentes/pdf resultados-qa-visual-m12/fuentes/word resultados-qa-visual-m12/lo
+          libreoffice --headless --convert-to pdf --outdir resultados-qa-visual-m12/lo "documentos/fuentes/Dashcam_JC371_Manual_v2.docx"
+          python - <<'PY'
+          from pathlib import Path
+          import fitz, zipfile
+          from lxml import etree
+          out=Path("resultados-qa-visual-m12/fuentes")
+          for filename,label in [("documentos/fuentes/Dashcam_JC371_Manual_v2.pdf","pdf"),("resultados-qa-visual-m12/lo/Dashcam_JC371_Manual_v2.pdf","word")]:
+              doc=fitz.open(filename); target=out/label; target.mkdir(parents=True,exist_ok=True)
+              for n,page in enumerate(doc,1):
+                  page.get_pixmap(matrix=fitz.Matrix(1.5,1.5),alpha=False).save(target/f"pagina-{n:03}.png")
+                  (target/f"pagina-{n:03}.txt").write_text(page.get_text("text"),encoding="utf-8")
+              (target/"resumen.txt").write_text(f"Fuente: {filename}\nPáginas renderizadas: {len(doc)}\n",encoding="utf-8")
+          with zipfile.ZipFile("documentos/fuentes/Dashcam_JC371_Manual_v2.docx") as z:
+              xml=etree.fromstring(z.read("word/document.xml"))
+          ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+          paras=["".join(p.xpath(".//w:t/text()",namespaces=ns)).strip() for p in xml.xpath("/w:document/w:body/w:p",namespaces=ns)]
+          (out/"word-paragraphs.txt").write_text("\n".join(f"{i+1}: {p}" for i,p in enumerate(paras) if p),encoding="utf-8")
+          print("Dashcam JC371 PDF/Word renderizados; párrafos Word:",len(paras))
+          PY
+      - name: Iniciar servidor local
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-m12-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/manual-m12-http.log
+          exit 1
+      - name: Renderizar M12 web
+        run: node scripts/qa/visual-m12.cjs
+      - name: Publicar evidencia M12
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-visual-render-m12-dashcam-${{ github.run_number }}
+          path: resultados-qa-visual-m12/
+          if-no-files-found: error
+          retention-days: 14
