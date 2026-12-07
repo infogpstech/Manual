@@ -952,3 +952,12 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 - **Impacto:** la tabla queda comprimida en vez de permitir una lectura cómoda mediante desplazamiento horizontal; el indicador invita a deslizar aunque el contenido no presenta el desbordamiento que activaría el scroll esperado.
 - **Corrección requerida:** en la fase posterior autorizada, aplicar a esta tabla el tratamiento responsive de tabla ancha y mostrar la indicación de desplazamiento únicamente cuando exista overflow real. No cambiar HTML/CSS durante esta auditoría.
 - **Dependencias o dudas:** revisar también la tabla del glosario en los mismos anchos para determinar si comparte el problema o si su estructura de dos columnas conserva legibilidad.
+
+
+### Actualización de evidencia visual de QA-VIS-029 — alineación del propósito M1
+
+Las capturas reales del artefacto `qa-visual-manual-303` permiten confirmar visualmente la diferencia ya identificada en CSS: los párrafos de «Propósito del manual» aparecen alineados a la izquierda, con margen derecho irregular, tanto en móvil (390 px) como en escritorio (1440 px). La norma editorial general requiere texto justificado. Se mantiene QA-VIS-029 como hallazgo confirmado, sin modificación del CSS.
+
+### Revisión complementaria de la tabla del glosario M1 en móvil
+
+Se revisaron las capturas de 320 y 390 px de la tabla 1.4. El contenido permanece dentro del viewport y no se observa recorte lateral; los términos de la primera columna y las definiciones se distribuyen en varias líneas debido al ancho disponible. No se eleva una discrepancia independiente en esta pasada, pero la legibilidad de la tabla queda incluida en la comparación pendiente de renders fuente y debe revisarse nuevamente si se modifica el tratamiento responsive de tablas.
