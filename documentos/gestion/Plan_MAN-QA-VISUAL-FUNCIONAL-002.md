@@ -214,3 +214,9 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - Referencias concretas como «Consultar el M5» pueden ser útiles y no deben eliminarse automáticamente.
 - Navegación: índice global y enlaces de retorno identificados; interacción/destino del índice queda pendiente de prueba funcional.
 - No se identificaron iconos Lock/Unlock/Check Engine/EPC en el tramo M1 revisado. Mantener inventario para módulos posteriores. M1 abierto; M2 bloqueado.
+
+
+## Corrección de trazabilidad de documentos fuente M1 (2026-12-07)
+- Los originales sí existen en el repositorio: PDF `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e…); Word Parte I `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292…).
+- La búsqueda fallida fue únicamente en Library. No afirmar que los originales faltan del repositorio.
+- Falta resolver su descarga/renderizado local desde esta conexión para comparar PDF pp.5–8 y Word Parte I párrs.109–182. Continuar con alternativas técnicas internas, sin intervención del responsable y sin modificar documentos.
