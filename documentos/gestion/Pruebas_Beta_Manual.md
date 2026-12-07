@@ -1692,3 +1692,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - **Hallazgos:** QA-VIS-081–087 en la auditoría única. La aceptación Beta física sigue pendiente y no bloquea el cierre de la auditoría observacional.
 - **Evidencia:** run 47946450268, artifact 16116716375 (SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46).
 
+## M12 — reejecución de QA tras corregir el nombre de capturas (2026-12-07)
+- [x] Corregir el prefijo de archivos de evidencia para identificar M12 y no M11.
+- [x] Reejecutar workflow: run 47948110709, job 147078795375, SUCCESS.
+- [x] Confirmar cuatro capturas web M12 y cero fallos detectados.
+- **Artefacto:** 16116703377, `qa-visual-render-m12-dashcam-2`, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
+- La ampliación manual de imágenes, teclado/axe y aceptación en dispositivo físico continúan pendientes.
+

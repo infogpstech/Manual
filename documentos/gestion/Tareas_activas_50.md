@@ -30,3 +30,6 @@
 - No inventar especificaciones eléctricas, compatibilidades ni funciones que no aparezcan en el manual JC371.
 - No modificar contenido productivo durante auditoría observacional. Las correcciones de QA-VIS-081–087 requieren autorización expresa en una fase separada.
 - No modificar main.
+- **Adenda de evidencia:** auxiliar corregido y reejecutado; run 47948110709 SUCCESS, cuatro capturas M12, cero fallos, artifact 16116703377 (SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1).
+- Se registró QA-VIS-089 por colisiones históricas de IDs y se definieron alias de desambiguación sin reescribir registros previos.
+

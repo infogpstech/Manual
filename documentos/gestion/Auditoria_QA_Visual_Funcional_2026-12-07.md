@@ -1641,3 +1641,14 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - Workflow run `47946450268`, job `147073078125`, artifact `16116716375`, SHA-256 `8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46`. Las capturas de este primer artefacto se generaron desde M12, aunque sus nombres llevan erróneamente el prefijo `m11-`; se corrigió el auxiliar para que las siguientes capturas se identifiquen como M12.
 - **Estado:** M12 queda CERRADO en fase observacional. No se modificó el HTML, CSS, contenido ni recursos productivos. La corrección de los hallazgos queda fuera de esta tarea y requiere autorización expresa.
 
+### Adenda QA-VIS-088 — reejecución con nombres de captura corregidos (2026-12-07)
+- Se corrigieron únicamente los dos prefijos de captura en `scripts/qa/visual-m12.cjs`, de `m11-` a `m12-`. El respaldo exacto previo se conservó fuera del repositorio y el diff mostró solo dos sustituciones de prefijo.
+- `node --check` finalizó sin errores. El workflow posterior completó instalación, conversión PDF/Word, servidor local, render M12 y publicación de evidencia.
+- **Resultado:** run `47948110709`, job `147078795375`, SUCCESS; «Capturas web M12: 4», «Fallos detectados: 0». Artifact `16116703377`, `qa-visual-render-m12-dashcam-2`, SHA-256 `43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1`.
+- La lógica de captura no cambió; la inspección visual completa se conserva en el artefacto anterior 16116716375.
+
+### QA-VIS-089 — colisiones de identificadores en la auditoría única (2026-12-07)
+- Se detectaron identificadores reutilizados para encabezados distintos: QA-VIS-016 (M4 Western Union / M5 medidas de herramientas); QA-VIS-023 (hallazgo de trazabilidad / extracción / matriz); QA-VIS-024 (contenido eléctrico añadido / observaciones técnicas); QA-VIS-031 (capturas web / métodos para recuperar fuentes visuales).
+- No se eliminan ni reescriben registros históricos. Alias de desambiguación para referencias futuras: `QA-VIS-016-M4`, `QA-VIS-016-M5`; `QA-VIS-023-HALLAZGO`, `QA-VIS-023-EXTRACCION`, `QA-VIS-023-MATRIZ`; `QA-VIS-024-CONTENIDO`, `QA-VIS-024-OBSERVACIONES`; `QA-VIS-031-CAPTURAS`, `QA-VIS-031-METODOS`.
+- Continuar IDs nuevos desde QA-VIS-090 y verificar unicidad antes de agregarlos. La colisión es documental y no altera el estado técnico de los hallazgos.
+

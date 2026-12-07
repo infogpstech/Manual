@@ -525,3 +525,8 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - **Resultado:** 29 referencias de imagen (28 archivos WebP únicos), 0 rotas, 0 alt ausentes/vacíos, 0 overflow, 0 errores JS/consola y 0 solicitudes fallidas. El sticky se superpone en 360/390/768 px.
 - **Siguiente fase:** consolidar hallazgos M1–M12 y preparar correcciones por prioridad únicamente cuando el responsable autorice la fase de implementación. Las pruebas Beta físicas permanecen pendientes.
 
+## Adenda M12 — reejecución tras corregir el identificador de capturas (2026-12-07)
+- El auxiliar `scripts/qa/visual-m12.cjs` se modificó en dos literales de nombre de archivo, sin alterar lógica ni rutas. Respaldo previo conservado fuera del repositorio; diff de dos líneas y `node --check` sin errores.
+- Workflow run 47948110709, job render-m12 SUCCESS. Cuatro capturas web M12, cero fallos. Artifact 16116703377, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
+- Cierre observacional M1–M12 confirmado. Los defectos permanecen registrados; no se modificó el manual productivo.
+

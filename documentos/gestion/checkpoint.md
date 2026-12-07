@@ -26,26 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-DOCX-076 (2026-12-07)
-- QA-VIS-069: revisadas las siete extracciones DOCX del artefacto fuentes-texto-trazabilidad (run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19).
-- No se localizaron las instrucciones generales de medir antes de cortar, corte diagonal de conductores no utilizados ni longitud de reserva. Parte IV párr.155 solo aborda el cable del botón de pánico.
-- QA-VIS-064 complementado. Sin cambios productivos. M2 sigue en curso por falta de comparación renderizada móvil/escritorio.
-- HEAD de inicio: 13fc7fdae408f7189227606a6e5c0501accf0cf0; main continúa intacta en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INICIO-077 (2026-12-07)
 - Inicio de continuidad verificado sobre HEAD `e5f68fe34f5749453e3af6e0ae0d5b0dbabfa245` en `redesign/manual-ux-2026-11-30`; `main` verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9` y no se modificará.
 - Normas vigentes leídas: `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`; README real del repositorio: `README.txt` (no existe README.md).
@@ -448,4 +428,11 @@
 - Auditoría visual M1–M12 cerrada observacionalmente; QA-VIS-081–088 quedan en la auditoría única. Incidencias correctivas y aceptación Beta física siguen abiertas.
 - Próxima actividad sin alterar producción: consolidar y priorizar el backlog correctivo. La implementación requiere autorización expresa del responsable.
 - Commit anterior de cierre M12: cea02980951467808e233d77b80f34329c767a60. Rama main verificada en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no modificada.
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-INICIO-106 (2026-12-07)
+- Cierre M12 revalidado: run 47948110709 SUCCESS; 4 capturas M12, 0 fallos; artifact 16116703377, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
+- El script auxiliar cambió solo dos literales m11→m12; respaldo temporal exacto y diff revisado, node --check PASS. Sin cambios productivos.
+- QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031; se definieron alias de desambiguación sin renumerar ni borrar historial.
+- Siguiente tarea MAN-QA-CORRECTIVO-001: consolidar y priorizar backlog M1–M12, identificar dependencias y validaciones técnicas requeridas. Fase de análisis/planificación solamente; no implementar sin autorización expresa.
+- main permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no se modificó.
 

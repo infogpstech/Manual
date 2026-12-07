@@ -2499,3 +2499,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió únicamente el auxiliar `scripts/qa/visual-m12.cjs`: nombres de captura `m11-*` pasan a `m12-*`. La lógica de navegación/captura y las rutas no cambian. Respaldo exacto previo conservado fuera del repositorio durante el cambio.
 - Evidencia inicial: run 47946450268, artifact 16116716375, SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46. Se ejecutará nuevamente el workflow tras el cambio del auxiliar.
 
+## 2026-12-07 — QA auxiliar M12 revalidado y continuidad de backlog
+- `scripts/qa/visual-m12.cjs`: dos prefijos de salida `m11-` cambiados a `m12-`; diff revisado contra respaldo temporal exacto y `node --check` PASS.
+- GitHub Actions run 47948110709 SUCCESS; cuatro capturas M12, cero fallos; artifact 16116703377, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
+- QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031 y establece alias de desambiguación sin reescribir registros previos.
+- Próxima fase: consolidar/priorizar backlog correctivo sin tocar producción hasta autorización expresa.
+
