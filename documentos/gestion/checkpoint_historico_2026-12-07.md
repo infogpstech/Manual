@@ -321,3 +321,20 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-TRAZABILIDAD-070 (2026-12-07)
+- QA-VIS-064: el bloque «Configuración de instalación estándar» de M2 no tiene coincidencia localizada en el HTML fuente convertido tras buscar sus frases/variantes. Pendiente cotejo DOCX para descartar redacción alternativa.
+- M2 continúa abierto; no eliminar ni modificar contenido durante auditoría.
+
+
+
+
+
+
+
+
+
+
+
+

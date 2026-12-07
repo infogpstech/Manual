@@ -1658,8 +1658,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Cotejar el capítulo X «Revisión por falla» y verificar límites de triage.
 - [ ] Corregir el solapamiento sticky en móvil/tablet.
 
-## M9 — preparación
-- [ ] Renderizar web M9 en cuatro viewports.
-- [ ] Comparar vehículos restringidos con Word Parte VI párrs.23–75.
-- [ ] Comparar desinstalación/reactivación con M6 y Word Parte VII párrs.555–721.
-- [ ] Revisar la sección 9.2 de parabrisas térmicos y la duplicación M6/M9.
+## M9 — QA-VIS-078 (cerrado)
+- [x] Renderizar fuente PDF/HTML contextual y Word Parte VI/Parte VII.
+- [x] Renderizar web M9 en cuatro viewports y expandir los cinco acordeones.
+- [x] Confirmar 9.2 incompleto y sin desarrollo en Word consultado.
+- [x] Verificar lista de modelos, desinstalación y reactivación.
+- [x] Registrar omisión parcial del método del botón de pánico y solapamiento complementario M6/M9.
+
+## M10 — preparación
+- [ ] Localizar fuentes PDF/Word específicas de fabricantes, glosario y control documental.
+- [ ] Renderizar fuente contextual y web M10 a 360/390/768/1366 px.
+- [ ] Verificar contenido, precisión, referencias y control de versiones.

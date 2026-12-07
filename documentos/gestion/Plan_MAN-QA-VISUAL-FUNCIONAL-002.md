@@ -496,3 +496,11 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - M8 queda CERRADO mediante QA-VIS-077. Evidencia: PDF/HTML índices109–115 y web 360/390/768/1366 px.
 - El capítulo fuente X «Revisión por falla» respalda el contenido M8. La tabla principal es horizontal en móvil con aviso visible; no hay overflow global. Sticky «Contenido» se solapa en móvil/tablet.
 - M9 es el siguiente módulo: casos especiales, híbridos/start-stop, vehículos restringidos, desinstalación y reactivación. Fuentes Word: Parte VI párrs.23–75 y Parte VII párrs.555–721; reutilizar evidencia PDF M6 pp.100–108 para desinstalación/reactivación. Investigar la sección 9.2 de parabrisas térmicos y la duplicación M6/M9.
+
+
+## Cierre M9 y apertura M10 (2026-12-07)
+- M9 queda CERRADO mediante QA-VIS-078. Se cotejó Word Parte VI párrs.23–75 y Parte VII párrs.555–721, más contexto PDF/HTML índices100–108 y web en cuatro viewports.
+- 9.2 se registra como incompleto: solo presenta el título del caso de parabrisas térmico, sin desarrollo ni fuente Word localizada.
+- 9.3 coincide sustancialmente con la lista de modelos restringidos de Word Parte VI. 9.4/9.5 son versiones ampliadas de M6 §§6.6–6.7; conservan detalle específico y el umbral de un mes/REC.
+- La web no reproduce el método completo del botón de pánico de Word Parte VII pp.22–23 (seguir el cable hasta el arnés GPS).
+- M10 es la siguiente etapa: fabricantes, glosario y control documental. Fuentes específicas aún por localizar; índices PDF 66–73 y 94–98 son contexto, no atribución directa.

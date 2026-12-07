@@ -2463,3 +2463,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La tabla principal usa scroll horizontal con aviso visible; el sticky se solapa con el encabezado inicial en móvil/tablet.
 - M8 coincide con el capítulo fuente X «Revisión por falla»; no se identificó DOCX específico.
 - M8 queda cerrado en fase observacional; siguiente etapa M9, casos especiales.
+
+
+## 2026-12-07 — QA-VIS-078: M9 cerrado y M10 iniciado
+- Renderizados Word Parte VI párrs.23–75 y Parte VII párrs.555–721; PDF/HTML índices100–108 como contexto M6; web M9 a 360/390/768/1366.
+- Cinco acordeones, tres iconos cargados, cero imágenes rotas, cero overflow y cero errores JS/consola. Sticky se superpone en móvil/tablet.
+- 9.2 solo contiene un enunciado de caso de parabrisas térmico, sin desarrollo ni fuente Word localizada. Se registra como sección incompleta.
+- 9.3 coincide sustancialmente con la lista de modelos restringidos en Word Parte VI. 9.4 y 9.5 amplían contenidos resumidos en M6; no son duplicaciones completas.
+- Word Parte VII p.22–23 explica seguir el cable del botón de pánico hasta el arnés GPS; la web solo indica que puede ayudar a localizarlo. Omisión parcial registrada.
+- M9 queda cerrado observacionalmente. M10 inicia con investigación de fabricantes, glosario y control documental.
+- Artefactos: web 16114372972 (SHA-256 59ad863d2f36a16ad3581dc92bdf8fdd61a969d183bc4e6421729555cf5d40f3); Word 16116056979 (SHA-256 c90f361c7db155ea5e214e0ff015e7c366eb8aa1e122d3741c1fc34e73363dc6).

@@ -8,7 +8,7 @@
 
 ### Estado
 - **M1–M8: CERRADOS** mediante QA-VIS-055, 070, 072, 073, 074, 075, 076 y 077.
-- **M9: EN CURSO.** Casos especiales, vehículos restringidos, desinstalación y reactivación.
+- **M9: CERRADO — QA-VIS-078.** Casos especiales, vehículos restringidos, desinstalación y reactivación.
 
 ### Fuentes y alcance M9
 - **Web:** modulos/modulo9.html.
