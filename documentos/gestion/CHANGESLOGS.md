@@ -2294,3 +2294,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Comparados PDF p.5, Word Parte I p.6 y capturas web M1 390/1440 px.
 - Se confirma conservación de los cuatro párrafos y su orden, junto con fragmentación de palabras mediante guiones en cortes de línea en la web, especialmente móvil.
 - Hallazgo incorporado al informe único, checkpoint, tareas, Beta y plan. No se realizaron cambios productivos.
+
+
+- Se amplió QA-VIS-051 mediante inspección de las capturas M1 a 320/360/390/430/768/1024/1440 px; el patrón de fragmentación aparece en los siete anchos, más evidente en 320/360 px. Sin cambios productivos.

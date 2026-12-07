@@ -1262,3 +1262,8 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Clasificación:** hallazgo de legibilidad/maquetación responsive y tipográfica; no es discrepancia de contenido. No se prescribe ni ejecuta una solución durante esta fase.
 - **Alcance:** la evidencia permite confirmar el patrón en los viewports 390 y 1440 px; no determina por sí sola la regla CSS o el mecanismo exacto que produce los cortes. La comprobación de otros anchos y la corrección quedan pendientes para fases autorizadas.
 - **Resultado:** QA-VIS-051 queda registrado. La introducción conserva el contenido fuente, pero su presentación web fragmenta palabras; no cierra M1.
+
+
+#### Ampliación de evidencia QA-VIS-051 — revisión de anchos adicionales
+- Se inspeccionaron los recortes superiores de las capturas completas de M1 en 320, 360, 390, 430, 768 y 1024 px, además de la referencia 1440 px. El patrón de cortes con guion se observa en todos los anchos revisados; en 320/360 px la densidad de divisiones y el estrechamiento de la columna hacen más evidente la lectura fragmentada. En 768/1024/1440 px también hay divisiones de términos en los finales de línea, aunque la lectura general dispone de mayor ancho.
+- QA-VIS-051 queda sustentado en siete viewports (320/360/390/430/768/1024/1440). Las capturas son evidencia visual estática; no se infiere la causa CSS ni se ejecuta modificación.

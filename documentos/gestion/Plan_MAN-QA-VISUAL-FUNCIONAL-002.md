@@ -330,3 +330,6 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Los cuatro párrafos fuente se conservan en orden; «Propósito del manual» es un subtítulo editorial adicional. No hay figuras fuente en esa página.
 - La web fragmenta palabras con guiones al final de línea, con mayor impacto visual en móvil y presencia también en escritorio. Se registra como hallazgo tipográfico/responsive, sin atribuir causa técnica ni ejecutar corrección.
 - La auditoría continúa siendo observacional: solo registrar hallazgos, sin modificar código, estilos, recursos o contenido.
+
+
+- Ampliación QA-VIS-051: se revisaron los recortes de M1 en 320/360/390/430/768/1024/1440 px. La fragmentación tipográfica aparece en todos los anchos; se acentúa en los móviles más estrechos. Sin cambios productivos.

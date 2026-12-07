@@ -607,3 +607,6 @@
 - Se registra únicamente el hallazgo; no se modifica HTML/CSS/JS, contenido ni recursos. No se determina causa CSS ni se propone como corrección ejecutada.
 - M1 sigue abierto; M2 no inicia. QA-VIS-001/002/003/004/024/025/029/033/034 y QA-VIS-041/044 permanecen activos, además de QA-VIS-051 y Beta manual.
 - Siguiente: continuar cotejo visual M1 con las evidencias fuente disponibles y registrar diferencias sin resolver código.
+
+
+- Ampliación QA-VIS-051: inspeccionados los recortes de M1 320/360/390/430/768/1024/1440 px. El patrón de división de palabras con guion aparece en los siete; impacto visual mayor en 320/360 px. Sin cambios productivos.

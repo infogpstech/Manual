@@ -369,3 +369,6 @@
 - [x] Registrar fragmentación visual de palabras mediante guiones en cortes de línea, especialmente en móvil; no se observa pérdida de párrafos en el tramo.
 - [ ] Verificar el patrón en otros anchos durante la siguiente revisión visual; mantener como hallazgo de legibilidad, sin modificar CSS ni contenido durante auditoría.
 - **Estado:** QA-VIS-051 registrado. Solo hallazgos; sin cambios productivos.
+
+
+- [x] Ampliar QA-VIS-051 con inspección visual de 320/360/390/430/768/1024/1440 px; confirmar patrón de palabras fragmentadas en los siete anchos, más notorio en 320/360 px.

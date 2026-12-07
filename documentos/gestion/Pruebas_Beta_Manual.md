@@ -1432,3 +1432,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Revisar fragmentación de palabras con guiones al final de línea en otros viewports y evaluar legibilidad con revisión visual/manual.
 - [ ] Mantener cualquier corrección tipográfica o responsive fuera de la fase de auditoría, hasta autorización de implementación.
 - **Resultado:** hallazgo visual registrado; no equivale a corrección ni cierre de M1.
+
+
+- [x] Ampliar la revisión visual de QA-VIS-051 a 320/360/390/430/768/1024/1440 px; el patrón de fragmentación con guion aparece en todos, más notorio en 320/360 px.
