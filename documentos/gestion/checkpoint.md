@@ -415,3 +415,11 @@
 
 - **QA estático M7 posterior al checkpoint:** 53 imágenes referenciadas y todas las rutas locales existentes; seis iframes/cuatro IDs de video; cero anclas locales rotas y cero IDs HTML duplicados. Cuatro recursos gráficos se reutilizan dos veces; pendiente validar si cada repetición responde al contexto fuente. No se ejecutó navegador ni playback.
 - **CI:** sin workflows push asociados al commit documental.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-STATIC-QA — checkpoint complementario (2026-12-07)
+- Commit documental previo: `2c051fb14e22ad31861dab69e924c068f02583a5`; HEAD verificado al iniciar esta actualización; rama de trabajo exclusiva.
+- Resultado estático M7: 53 imágenes con rutas locales existentes; seis iframes y cuatro IDs de video; cero anclas locales rotas y cero IDs duplicados. Se registraron cuatro referencias gráficas repetidas para cotejo contextual.
+- No hay workflows push asociados a los commits documentales revisados. No se ejecutó navegador ni reproducción real; no se declara PASS visual ni audiovisual.
+- Los documentos de normas, repositorio y README.txt fueron leídos completos en esta sesión. No existe README.md en la raíz; la guía presente es README.txt. La norma vigente limita la auditoría a evidencia directa y exige registrar las limitaciones.
+- Próximo paso obligatorio: cotejar M7 contra PDF consolidado y las partes Word correspondientes; revisar figuras, recortes, orden, posición y composición antes de avanzar a M8. No modificar código ni assets durante la fase de auditoría.
