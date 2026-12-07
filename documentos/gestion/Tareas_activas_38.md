@@ -190,3 +190,11 @@
 - Prohibido modificar código, contenido web, CSS, JS, imágenes, estructura o recursos, así como implementar ampliaciones.
 - La inspección estática de código no cuenta como comparación visual ni como evidencia de aprobación visual.
 - Si no se puede visualizar el manual renderizado, dejar la comprobación visual pendiente y continuar con las comparaciones documentales que sí puedan verificarse. La implementación queda para una fase posterior con autorización expresa.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-030, comparación visual M1 (2026-12-07)
+- Bloque considerado: propósito/introducción, presaberes 1.1, conocimientos 1.3 y glosario 1.4; PDF pp.5–8 y Word Parte I párrs.109–182.
+- El inventario de medios Word ubica dos imágenes de Parte I en párrafos preliminares/portada (1 y 3), no en los párrafos 109–182. En HTML M1 hay dos iconos de advertencia; no son figuras fuente.
+- La comparación visual lado a lado no pudo ejecutarse: sin navegador/capturas renderizadas del manual ni render de páginas PDF/Word en esta conexión. Extracción de texto, HTML o inventario no se contabilizan como prueba visual.
+- Pendiente obtener evidencia visual y cotejar orden, alineación, proporciones, legibilidad, márgenes, listas, advertencias e iconos y tabla de glosario.
+- No se modificó ningún archivo productivo del manual. M1 permanece abierto; M2 no inicia hasta completar auditoría visual.
