@@ -159,3 +159,12 @@
 - Resultado estático: 14 IDs sin duplicados; 3 enlaces internos con destino válido; dos tablas con contenedores .table-scroll; iconos warning 34×34 px; scripts locales referenciados presentes en el árbol de rama.
 - La hoja CSS incluye breakpoints móvil/escritorio y estado focus-visible para .table-scroll; esto no sustituye pruebas de renderizado en navegador.
 - Sin cambios productivos. Prueba visual móvil/escritorio y pruebas reales de interacción/teclado pendientes; M1 sigue abierto.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-027, introducción y presaberes M1 (2026-12-07)
+- Cotejados propósito del manual y 1.1 contra PDF p.5–6 y DOCX Parte I párrs.109–138.
+- El texto base se conserva. La sustitución «triangulación» → «trilateración» es precisión conceptual; se mantiene.
+- Se registran como ampliaciones a validar: afirmación absoluta sobre SIM/cobertura y reportes; LBS como triangulación única; inmovilización/corte remoto «de forma segura» como garantía universal; consistencia de la lista GNSS.
+- Inventario de Parte I: no se localizaron figuras didácticas en los párrafos de introducción/presaberes; los medios preliminares corresponden a portada.
+- Sin cambios productivos. La consulta externa técnica no está disponible; no se inventan fuentes.
+- Pendiente: cotejo final de tablas/avisos y comportamiento del contenido 1.1; revisar recursos globales y responsive de M1; obtener evidencia visual de navegador. M1 sigue abierto y M2 bloqueado.
