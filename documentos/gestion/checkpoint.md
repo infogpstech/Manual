@@ -2018,3 +2018,9 @@
 - El commit de activación previo `9d0c203ef3645cef889dc676143496528f3f8cc0` ejecutó Pages correctamente, pero no disparó Extracción porque solo modificaba registros (filtro de rutas).
 - Se modifica únicamente un comentario de trazabilidad del script para incluir una ruta de código en el push y activar el workflow aislado.
 - El integrador sigue validando el blob original de M7 antes de escribir.
+
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — ajuste del filtro de rutas
+- El push `8013ea3150c272eb7a6fcb7740c080defb334dbb` no disparó el workflow de extracción: el nuevo integrador estaba en py_compile y en los pasos, pero faltaba en el filtro `paths`.
+- Se añade `scripts/integrar_parte_iv_cut_ends_m7.py` al filtro de rutas para que el próximo push active la ejecución aislada.
+- No se modifica el código funcional del integrador.
