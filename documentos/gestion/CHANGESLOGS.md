@@ -2174,3 +2174,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — corrección de trazabilidad de fuentes M1
 - Confirmado que el PDF consolidado y Word Parte I sí están versionados en el repositorio. Se corrigió el registro para distinguir la búsqueda fallida en Library de la disponibilidad real en GitHub.
 - Sigue pendiente obtener render de las páginas fuente M1 para cotejo visual; no se modificaron fuentes ni manual.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / criterios editoriales e iconográficos adicionales
+- Se precisó que rótulos como «Imágenes para referencia visual» no deben aparecer en el manual web; todas las imágenes ya cumplen esa función. Se deben registrar las apariciones y retirarlas únicamente en una fase de corrección autorizada, sin retirar imágenes ni pies técnicos útiles.
+- Se incorporó la semántica de triángulos: amarillo para nota importante que requiere atención; rojo para advertencia cuyo incumplimiento puede dañar el sistema eléctrico del vehículo.
+- Se identificaron los recursos `warning_icon.png` (amarillo) y `warning_icon1.png` (segundo triángulo, categoría roja según el criterio del responsable), además de iconos independientes `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` para Lock y Unlock.
+- Se actualizaron normas, auditoría única, tareas, plan y checkpoint. Solo cambios de gestión documental; no se modificaron módulos, código, estilos ni assets.
