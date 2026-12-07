@@ -8,6 +8,7 @@ on:
       - ".github/workflows/qa-source-visual-m1.yml"
       - "documentos/fuentes/Manual Borrador.pdf"
       - "documentos/fuentes/Manual Borrador_parte I.docx"
+      - "documentos/gestion/checkpoint.md"
   workflow_dispatch:
 
 permissions:

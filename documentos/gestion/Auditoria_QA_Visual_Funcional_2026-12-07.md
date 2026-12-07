@@ -1061,3 +1061,14 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - Para futuras sesiones: consultar el artefacto de esa ejecución o ejecutar el mismo workflow desde Actions; revisar primero `word-page-paragraph-map.txt`, después las imágenes fuente, y compararlas con capturas del HTML M1 en desktop y mobile. No reconstruir el proceso desde cero.
 
 **Límite:** el workflow es herramienta auxiliar de auditoría, no modifica páginas, estilos, imágenes ni contenido del manual. M1 permanece abierto y M2 bloqueado hasta concluir el cotejo visual.
+
+
+### QA-VIS-038 — diagnóstico y corrección del flujo de render de fuentes M1 (2026-12-07)
+
+- **Ejecución revisada:** GitHub Actions run 47890510692, job 146879157604, commit de ejecución `de8bc1cd8f79751bf6b75d5944cae7fddc7d8a40`.
+- **Resultado real:** FAILURE; el checkout y la instalación de LibreOffice/Poppler/PyMuPDF finalizaron correctamente. La etapa de render falló antes de publicar el artefacto; `qa-source-render-m1` no existe (cero artefactos).
+- **Causa confirmada en log:** `python-docx` intentó leer el paquete DOCX completo y lanzó `zipfile.BadZipFile: Bad CRC-32 for file 'word/media/image5.png'`. El fallo corresponde a un recurso gráfico embebido, no a la conversión PDF ni a la lectura del texto.
+- **Corrección auxiliar ya presente en HEAD posterior:** commit `c63ba8b5e5bdbde0634d2d79164ba23f4cac00a6` modifica el workflow para leer únicamente `word/document.xml` con `zipfile` + `lxml.etree`, evitando recorrer/validar medios ajenos al texto. La inspección del diff confirma que esta corrección aún no fue ejecutada: el run fallido usó el commit anterior.
+- **Siguiente ejecución:** se amplía el disparador push para incluir cambios en `documentos/gestion/checkpoint.md`; el commit documental de esta sesión permitirá ejecutar la versión corregida del workflow sin tocar fuentes ni contenido productivo.
+- **Evidencia pendiente:** obtener un run posterior al commit `c63ba8b...`, confirmar artefacto `qa-source-render-m1`, inspeccionar `word-page-paragraph-map.txt` y PNG de PDF pp.5–8/Word Parte I, y cotejarlos lado a lado con las capturas web M1 (desktop y móvil). No se declara comparación visual completada.
+- **Restricción respetada:** sin modificaciones a HTML, CSS, JavaScript, imágenes del manual ni documentos fuente; sin cambios en `main`. M1 abierto; M2 bloqueado.

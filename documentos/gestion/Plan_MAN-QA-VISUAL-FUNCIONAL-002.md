@@ -248,3 +248,10 @@ La comparación visual directa entre documentos fuente PDF/Word renderizados y e
 Cuando falte un render, investigar y probar soluciones en la misma sesión. Registrar la causa, el método que funcionó, herramientas, comandos, artefactos, rutas y limitaciones en el archivo único de auditoría y checkpoint. No dejar el bloqueo para que lo resuelva el usuario en otra interacción. La rama de trabajo permite herramientas auxiliares de QA; no se deben modificar los módulos productivos ni la rama protegida `main`.
 
 **Método M1 creado:** workflow `.github/workflows/qa-source-visual-m1.yml`, ejecución #47890510692. Produce PDF pp.5–8 y páginas Word que contengan párrafos 109–182. Inspeccionar artefacto `qa-source-render-m1` cuando concluya y usar `word-page-paragraph-map.txt` para ubicar páginas Word. No cerrar M1 hasta realizar el cotejo real.
+
+
+## Diagnóstico de la primera ejecución y reintento
+- Run 47890510692: FAILURE en etapa de render Word. El log identifica `BadZipFile: Bad CRC-32 for file 'word/media/image5.png'` lanzado por python-docx al leer el paquete DOCX completo.
+- HEAD c63ba8b sustituye esa lectura por extracción XML directa de `word/document.xml` usando zipfile/lxml; revisar el nuevo run para validar la solución.
+- El workflow se configura para activarse también con cambios de `documentos/gestion/checkpoint.md`, de modo que el commit documental ejecute el código corregido.
+- Criterio de cierre sin cambios: artefacto fuente disponible, mapa de páginas Word revisado, páginas PDF/Word inspeccionadas y cotejo lado a lado con capturas web M1 desktop/móvil registrado. Si falla, diagnosticar el nuevo log y probar método alternativo.

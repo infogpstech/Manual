@@ -427,3 +427,12 @@
 - Ejecución #47890510692 en curso al crear este checkpoint. Próximo paso obligatorio: consultar estado, descargar artefacto, inspeccionar renders, comparar con capturas web desktop/móvil y registrar hallazgos en la auditoría única.
 - Procedimiento reusable: abrir Actions → workflow «QA visual de fuentes — M1» → ejecución/artefacto `qa-source-render-m1`; o modificar el workflow/fuentes en la rama de trabajo para activar push. Mantener M1 abierto hasta evidencia comparativa. No iniciar M2.
 - No se cambió HTML/CSS/JS/assets ni documentos fuente; solo se agregó herramienta auxiliar QA y se actualiza gestión documental. `main` permanece protegida.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-DIAG-038 (2026-12-07)
+- HEAD verificado al iniciar: c63ba8b5e5bdbde0634d2d79164ba23f4cac00a6, rama `redesign/manual-ux-2026-11-30`; `main` intacta.
+- Se consultó run 47890510692/job 146879157604: FAILURE. Checkout e instalación completados; el render falló al abrir DOCX con python-docx por `BadZipFile: Bad CRC-32 for file 'word/media/image5.png'`. No se publicó artefacto (0 artifacts).
+- El commit c63ba8b ya contiene la solución: extraer solo `word/document.xml` mediante zipfile/lxml, evitando validar medios corruptos que no son necesarios para extraer párrafos. Ese commit no disparó el workflow porque el filtro push no incluía archivos de gestión.
+- Se amplía el filtro push con `documentos/gestion/checkpoint.md`; este commit de checkpoint debe iniciar una ejecución con el código corregido. Reutilizar el workflow `.github/workflows/qa-source-visual-m1.yml`, revisar el artefacto `qa-source-render-m1` y el mapa `word-page-paragraph-map.txt`.
+- Pendiente inmediato: comprobar nuevo run y artefacto; comparar renders PDF pp.5–8 y Word párrs.109–182 contra capturas Chromium M1 desktop/móvil; registrar hallazgos en la auditoría única. Sin evidencia de fuente renderizada no hay PASS.
+- Sin cambios a HTML/CSS/JS/assets ni documentos fuente; M1 abierto, M2 bloqueado.

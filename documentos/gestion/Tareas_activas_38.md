@@ -268,3 +268,10 @@
 - No detenerse ante un bloqueo de acceso/renderizado: probar alternativas técnicas en la misma sesión. Documentar en auditoría y checkpoint la causa, solución, herramientas, comandos, rutas y limitaciones para que la siguiente sesión reutilice el procedimiento.
 - Se creó `.github/workflows/qa-source-visual-m1.yml` para renderizar PDF pp.5–8 y páginas Word relacionadas con párrafos 109–182. Ejecución #47890510692 pendiente de finalizar/inspeccionar.
 - M1 continúa abierto hasta cotejar visualmente las fuentes con capturas web. M2 no debe comenzar antes de cerrar M1.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-038 / desbloqueo de render M1 (2026-12-07)
+- Se inspeccionó el log del run 47890510692. El render PDF se ejecutó; la etapa DOCX falló porque python-docx validó todo el paquete y encontró CRC defectuoso en `word/media/image5.png`.
+- HEAD posterior c63ba8b ya sustituye python-docx por lectura XML directa de `word/document.xml` con zipfile/lxml; ese cambio no había sido probado porque el run anterior se ejecutó en el commit precedente.
+- Se ajusta el disparador del workflow para que el checkpoint documental active la versión corregida. Próximo: ejecutar y descargar artefacto; comparar páginas fuente renderizadas con capturas web M1. No declarar PASS hasta cotejo visual real.
+- **Estado:** ABIERTA. M1 no cerrado; M2 bloqueado. Sin cambios productivos.

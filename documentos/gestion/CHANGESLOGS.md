@@ -2195,3 +2195,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se documentó la obligación de resolver impedimentos técnicos en la misma sesión y dejar un procedimiento reproducible en auditoría/checkpoint.
 - Se agregó el workflow auxiliar `.github/workflows/qa-source-visual-m1.yml` para renderizar PDF pp.5–8 y páginas Word asociadas a párrafos 109–182. Ejecución #47890510692 en curso.
 - No se modificaron módulos, estilos, imágenes ni contenido fuente.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / diagnóstico QA-VIS-038
+- Se inspeccionó el log del run 47890510692: la etapa DOCX falló por CRC defectuoso en `word/media/image5.png` al validar el paquete completo con python-docx; no se publicó artefacto.
+- Se confirmó que HEAD c63ba8b ya contiene lectura XML directa de `word/document.xml` con zipfile/lxml para evitar validar medios ajenos al texto. Se ajustó el disparador del workflow para ejecutar esta versión al actualizar checkpoint.
+- Sin cambios al manual productivo ni a las fuentes. La comparación visual queda pendiente del nuevo artefacto.
