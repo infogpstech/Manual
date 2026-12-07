@@ -289,3 +289,10 @@
 - El workflow separado no inició ejecución en el primer push; se integró el job como segundo job de `.github/workflows/qa-source-visual-m1.yml`, que ya tiene ejecución exitosa comprobada.
 - Fuentes previstas: PDF pp.32–33; Parte III párrs.53–64,106–107,204–217,241–259; Parte VI 108–170; Parte VII 159–163,209–210,825–877,1072–1075,1222–1230,1266–1291.
 - El siguiente commit documental activa el flujo combinado. No cerrar M1 ni comenzar M2 hasta comparar las páginas renderizadas con la web.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-040 / fuentes visuales M1 1.2
+- Render de fuentes completado: PDF pp.32–33; Parte III páginas Word 3,4,6,12,13,16,17; Parte VI 5–8; Parte VII 8,9,33,34,35,37,47,50,51,56,57,58. Run 47894752310 SUCCESS; artifact 16094590575 `qa-source-render-m1-electrical`.
+- Las figuras de baterías (PDF p.33/Parte III p.4), cableado, empalmes, relés, fusibles y alternador se clasificaron por su contexto operativo/preinstalación/diagnóstico; no se trasladan a M1 por semejanza temática. QA-VIS-040 documenta páginas y justificación.
+- La tabla 1.2.10 a 390 px confirma QA-VIS-033: tres columnas comprimidas y texto excesivamente fragmentado. El glosario móvil requiere revisión de legibilidad adicional.
+- **Estado:** M1 abierto. Siguiente: terminar revisión visual responsive de tablas/avisos, clasificación semántica de triángulos, navegación e interacción de acordeones; consolidar todos los hallazgos de M1 antes de iniciar M2. Sin cambios productivos.

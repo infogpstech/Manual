@@ -1095,3 +1095,34 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - QA-VIS-039: cotejo visual del bloque PDF pp.5–8 / Word Parte I párrs.109–182 / web M1 completado con evidencia renderizada. Esto no cierra M1: la sección web 1.2 «Fundamentos de Electrónica Vehicular» se nutre de otras páginas y partes DOCX y requiere renderizado/cotejo independiente.
 - Próximo bloque: M1 1.2.1–1.2.10. Fuentes mapeadas: PDF pp.7 y 32–33; DOCX Parte III párrs.53–64, 106–107, 204–217 y 241–259; Parte VI párrs.108–170; Parte VII párrs.159–163, 209–210, 825–877, 1072–1075, 1222–1230 y 1266–1291. El PDF p.7 ya está en el artefacto M1; las demás páginas/fragmentos deben renderizarse.
 - Sin cambios al contenido web, HTML/CSS/JS/assets ni fuentes. M1 abierto; M2 bloqueado.
+
+
+### QA-VIS-040 — comparación visual de fuentes para M1 1.2 Fundamentos de Electrónica Vehicular (2026-12-07)
+
+**Renders de fuentes y trazabilidad**
+- PDF consolidado: páginas físicas 32–33, 1224×1584 px, artefacto `qa-source-render-m1-electrical/pdf/pdf-pagina-032.png` y `pdf-pagina-033.png`.
+- DOCX Parte III: páginas Word 3, 4, 6, 12, 13, 16 y 17, correspondientes a rangos 53–64, 106–107, 204–217 y 241–259.
+- DOCX Parte VI: páginas Word 5–8, correspondientes a párrafos 108–170.
+- DOCX Parte VII: páginas Word 8, 9, 33, 34, 35, 37, 47, 50, 51, 56, 57 y 58, correspondientes a rangos 159–163, 209–210, 825–877, 1072–1075, 1222–1230 y 1266–1291.
+- Run 47894752310, commit `5aa247dde0583414a8e7444a0aacf1baa24596ea`, ambos jobs SUCCESS. Artifact 16094590575 `qa-source-render-m1-electrical` (22,143,437 bytes; SHA-256 `4fc10783d9a6b6ce4709a3078c55235f0e5856242f3adbb9b87388d27de597d9`). Incluye PNG/TXT y mapas por documento. Conversión LibreOffice headless y render PyMuPDF; extracción de párrafos desde `word/document.xml` con zipfile/lxml.
+- Web M1: capturas full-page del run 47858867300 a 1440 y 390 px, revisadas específicamente en `#m1_fundamentos_electronica` y tabla 1.2.10.
+
+**Cotejo gráfico y clasificación contextual**
+- PDF p.33 y DOCX Parte III p.4 muestran el mismo grupo de cuatro figuras de batería: dos diagramas de conexión en serie/paralelo y dos fotografías de baterías instaladas. Están dentro de «2. Verificación del Sistema de Baterías», en el bloque de consideraciones de preinstalación. No son figuras didácticas de la explicación general M1 1.2.4; corresponden al procedimiento/contexto de preinstalación y deben cotejarse en el módulo operativo correspondiente, no trasladarse a M1 por similitud temática. No se registra como omisión de imágenes en M1.
+- PDF p.32 contiene texto de identificación de voltaje y recomendación de no desconectar batería, además de una fotografía de comunicación con el cliente en el bloque anterior. Esta fotografía no ilustra magnitudes eléctricas y no debe insertarse en M1.
+- Parte III pp.6,12–13 y 16–17 muestran recursos de arneses, empalmes, puntos de conexión y relés en contextos de instalación; Parte VI pp.5–8 muestra fotografías de cableado, empalmes e identificación de alimentación/ignición; Parte VII pp.33–37 muestra fusibles y sus tipos, y pp.47,50–51,56–58 desarrolla diagnóstico de alimentación/sistema de carga/alternador. Son figuras y procedimientos de módulos operativos o de diagnóstico, no imágenes omitidas de los fundamentos introductorios M1 1.2.2/1.2.5/1.2.6/1.2.7/1.2.9. Mantener su cotejo en el módulo que desarrolla el procedimiento; no duplicarlas en M1.
+- Las páginas Word Parte VII 8–9 contienen reglas de alimentación, tierra, empalmes, instalación, antenas, accesorios y relés; el texto es procedimental y no contiene una figura que deba trasladarse a la explicación general M1.
+- En la captura web M1 1440, 1.2 es texto didáctico y un cuadro de aviso con triángulo amarillo; no contiene fotografías/diagramas de batería, arnés, fusibles o relés. El cuadro amarillo es un icono de aviso funcional, no un reemplazo de figura fuente. No se identifica una omisión gráfica de M1 en este bloque después de clasificar el contexto de las figuras fuente.
+
+**Diferencias y presentación web**
+- 1.2.1: el web incluye Ley de Ohm y P=V×I, que no aparecen en las fuentes principales localizadas; se mantienen como ampliación complementaria sujeta a QA-VIS-024, no como figura/texto fuente omitido.
+- 1.2.2/1.2.9: el web desarrolla PWM y clasificación analógica/digital; no se localizaron equivalentes textuales directos en los rangos fuente. «Use siempre Add-a-Fuse» continúa cuestionado por QA-VIS-024; no aprobar como regla universal.
+- 1.2.4: PDF p.33 y Parte III p.4 respaldan configuraciones de baterías en serie/paralelo, pero sus diagramas/fotografías están en el bloque de preinstalación; el web 1.2.4 es una explicación general y remite la tensión nominal al módulo de preinstalación. No duplicar imágenes.
+- 1.2.5: Parte VII pp.56–58 contiene el desarrollo de diagnóstico de alternador/sistema de carga; el PDF consolidado no tiene un desarrollo equivalente, diferencia de versión ya registrada en QA-VIS-025. El bloque web M1 es introductorio y no sustituye el procedimiento diagnóstico.
+- 1.2.6: Parte VII pp.33–37 muestra fotografías/diagramas de fusibles en el contexto de sustitución/diagnóstico. M1 remite el detalle de tipos y criterios a módulos posteriores; no se marca ausencia de estas figuras en M1.
+- Responsive: la captura web a 390 px confirma que la tabla 1.2.10 de tres columnas queda excesivamente comprimida; encabezados y términos se parten en líneas muy estrechas. Se confirma visualmente QA-VIS-033. El aviso «Desliza horizontalmente» aparece; el contenido de la tabla sigue dentro del viewport, pero la legibilidad es insuficiente para una consulta cómoda.
+- La tabla del glosario M1 a 390 px también ocupa una altura considerable y fuerza el ajuste de texto en columnas estrechas; no se aprecia recorte de filas, pero se conserva como observación responsive para revisar junto con QA-VIS-033. No se declara equivalencia de formato: la fuente presenta términos en lista y el web en tabla.
+
+**Estado**
+- QA-VIS-040: renderizado y clasificación visual de los fragmentos fuente mapeados para M1 1.2 completados. El bloque web no requiere trasladar las figuras procedimentales revisadas; las diferencias de contenido y validaciones técnicas permanecen en QA-VIS-024/025.
+- M1 continúa abierto por legibilidad responsive de tablas, validaciones de contenido, clasificación final de avisos y pruebas de navegación/interacción. M2 sigue bloqueado. Sin cambios productivos ni modificaciones a los documentos fuente.

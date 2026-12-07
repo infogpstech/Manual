@@ -2212,3 +2212,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — consolidación del workflow de renders M1
 - El flujo independiente de fuentes eléctricas no generó ejecución en su primer push; se integró como segundo job del workflow M1 ya registrado para asegurar ejecución y trazabilidad.
 - Se añadieron los DOCX Partes III/VI/VII a los filtros y se preparó el render PDF pp.32–33 y párrafos mapeados de 1.2. Se eliminará el workflow duplicado no ejecutado.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-040, render de fuentes M1 1.2
+- Run 47894752310 SUCCESS; artifact 16094590575 con PDF pp.32–33 y páginas relevantes de DOCX Partes III/VI/VII.
+- Se clasificaron figuras de baterías, arneses, empalmes, ignición, fusibles, relés y alternador por su contexto operativo; no son imágenes que deban duplicarse en el bloque introductorio M1 1.2.
+- La tabla de ubicaciones 1.2.10 confirma compresión excesiva a 390 px (QA-VIS-033); el glosario móvil queda como observación de legibilidad. M1 sigue abierto; M2 bloqueado.

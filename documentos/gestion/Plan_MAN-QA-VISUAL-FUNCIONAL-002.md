@@ -261,3 +261,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Run 47893102337 SUCCESS; artifact 16091319603 `qa-source-render-m1`. PDF pp.5–8 y Word Parte I páginas 6–9 renderizados; mapa de párrafos incluido. La causa del fallo anterior (CRC en `word/media/image5.png` al abrir el paquete completo con python-docx) se evitó leyendo únicamente `word/document.xml` con zipfile/lxml.
 - Cotejo visual realizado contra capturas web M1 a 1440 y 390 px. Se registra en QA-VIS-039: bloque de introducción, presaberes, competencias y glosario presentes; no hay figuras didácticas fuente en el tramo; diferencias textuales/editoriales existentes permanecen abiertas.
 - Próxima fase de auditoría M1 1.2: renderizar PDF pp.32–33 y DOCX Partes III/VI/VII en los rangos de párrafos consignados en QA-VIS-039; contrastar tablas, avisos, diagramas y flujo visual. M1 no se cierra ni se inicia M2.
+
+
+## QA-VIS-040 — render y clasificación de fuentes M1 1.2
+- Run 47894752310 SUCCESS; artifact 16094590575. Render PDF pp.32–33 y fragmentos Word Parte III/VI/VII. Los mapas por párrafo y PNG permiten reproducir el cotejo.
+- Las figuras de batería, cableado, empalmes, ignición, fusibles, relés y alternador se clasificaron según el contexto operativo/preinstalación/diagnóstico. No trasladar imágenes a M1 fundamentos solo por semejanza temática.
+- Captura web M1 a 390 px confirma compresión de tabla 1.2.10 y observación de legibilidad del glosario. Mantener QA-VIS-033 abierto.
+- Siguiente cierre M1: completar tabla/avisos, navegación e interacción, y validaciones QA-VIS-024/025. No iniciar M2 hasta completar todos los controles.
