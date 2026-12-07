@@ -409,3 +409,11 @@
 - Se identificaron iconos independientes: `assets/images/m7_sleep_mode_locks.png` (Lock) y `assets/images/m7_sleep_mode_unlocks.png` (Unlock). Cada uno debe utilizarse para su función y revisarse en contexto, tamaño, proporción y alineación.
 - QA-VIS-032 debe reevaluarse con la clasificación semántica nueva; no se cambia el manual durante la auditoría.
 - Se actualizaron Normas, auditoría única, tareas y plan. Sin cambios a HTML/CSS/JS/assets ni documentos fuente. M1 continúa abierto; M2 bloqueado hasta cerrar M1.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-036 (2026-12-07)
+
+- Recorrido estático de M1–M12: no aparece el rótulo literal «Imágenes para referencia visual». Se registraron pies descriptivos M4/M7 y un intro de grupo M7 para evaluar si la frase genérica puede retirarse sin perder información técnica.
+- Triángulo amarillo encontrado en M1/M3; triángulo rojo en M2–M9. Se debe clasificar cada aviso según si ignorarlo puede causar daño al sistema eléctrico, sin basarse solo en el rótulo «importante»/«precaución».
+- M7 usa m7_sleep_mode_locks.png con cierre remoto (línea 239) y m7_sleep_mode_unlocks.png con apertura (línea 343). La figura compuesta m7_bloqueo_seguros_iconos.png no reemplaza los dos iconos independientes.
+- QA-VIS-032 queda pendiente de clasificación contextual. Sin cambios al manual. M1 abierto; M2 bloqueado.
