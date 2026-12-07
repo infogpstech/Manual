@@ -2181,3 +2181,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se incorporó la semántica de triángulos: amarillo para nota importante que requiere atención; rojo para advertencia cuyo incumplimiento puede dañar el sistema eléctrico del vehículo.
 - Se identificaron los recursos `warning_icon.png` (amarillo) y `warning_icon1.png` (segundo triángulo, categoría roja según el criterio del responsable), además de iconos independientes `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` para Lock y Unlock.
 - Se actualizaron normas, auditoría única, tareas, plan y checkpoint. Solo cambios de gestión documental; no se modificaron módulos, código, estilos ni assets.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-036
+- Se hizo un inventario estático preliminar de rótulos de referencia visual, triángulos de advertencia y Lock/Unlock en M1–M12.
+- No se encontró el rótulo literal «Imágenes para referencia visual»; se separaron pies descriptivos útiles de metatexto genérico que deberá revisarse.
+- Se identificó uso de triángulo amarillo en M1/M3 y rojo en M2–M9; la clasificación final requiere leer cada aviso por su consecuencia técnica.
+- Se confirmó en M7 el uso de recursos distintos para Lock y Unlock. No se modificaron archivos productivos.
