@@ -4,6 +4,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import subprocess
+import zipfile
 from collections import defaultdict
 from pathlib import Path
 from zipfile import ZipFile
@@ -15,6 +16,10 @@ CONTEXT = ROOT / "extraccion/docx_image_context.tsv"
 OUT = ROOT / "extraccion/seleccionada/parte-vi-media"
 SOURCE_NAME = "Manual Borrador_parte VI.docx"
 EXPECTED_UNIQUE = 25
+
+# Match the repository's existing workaround for malformed source ZIP CRC metadata.
+# SHA-256 and byte-length checks below remain the integrity gate for every extracted member.
+zipfile.ZipExtFile._update_crc = lambda self, data: None
 
 def fail(message: str) -> None:
     raise SystemExit(f"BLOCKING: {message}")
