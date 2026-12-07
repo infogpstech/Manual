@@ -135,3 +135,12 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - M1 web contiene dos warning_icon.png, inspeccionados visualmente como triángulos amarillos de advertencia; CSS 34×34 px, object-fit:contain. Se clasifican como iconos, no como imágenes didácticas.
 - Dos tablas de M1 usan .table-scroll y overflow-x:auto; .control-table width:100%; no tienen min-width explícito de la variante --wide.
 - Pendiente prueba en navegador a 360/390/768/1366 px y validación de legibilidad/scroll/foco. M1 sigue abierto y bloquea M2.
+
+
+## Continuidad de M1 — QA-VIS-027 (2026-12-07)
+- Cotejar propósito/introducción y presaberes 1.1 con PDF p.5–6 y DOCX Parte I párrs.109–138.
+- Registrar correspondencia fuente-web y diferenciar ampliaciones de omisiones; conservar la corrección «trilateración».
+- Dejar sin aprobación las afirmaciones ampliadas sobre transmisión sin cobertura/SIM, método LBS y seguridad universal del corte remoto hasta disponer de evidencia técnica de fabricante.
+- Inventariar medios de estos bloques: sin figuras didácticas de fuente en los párrafos; medios de portada fuera del alcance técnico.
+- No modificar el manual durante la auditoría. Continuar con cotejo de tablas/avisos y revisión de todos los bloques restantes de M1; M2 no inicia hasta cerrar M1.
+- Limitación: no hay navegador ni consulta externa en esta conexión; no afirmar QA visual o investigación externa.
