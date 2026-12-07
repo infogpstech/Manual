@@ -1978,3 +1978,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se modificó código productivo ni la rama protegida `main`.
 
 - Corrección documental posterior al reset: se actualizaron referencias residuales en `Tareas_activas_38.md` para que apunten exclusivamente al nuevo archivo de auditoría; los antecedentes de tareas quedaron expresamente sujetos a revalidación.
+
+
+## 2026-12-07 — MAN-CP-CLEANUP-AUDIT-COPIES-003
+- Eliminadas 13 copias residuales de informes `Auditoría.md` ubicadas dentro de respaldos históricos.
+- Conservados los respaldos de código, planes de implementación, scripts auxiliares y registros históricos de tareas.
+- Normalizados saltos de línea y referencia de auditoría vigente en `Tareas_activas_38.md`.
+- No se modificó código productivo.

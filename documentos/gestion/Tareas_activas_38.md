@@ -5,14 +5,15 @@
 - **HEAD al consolidar:** `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`.
 - **Registro maestro vigente:** este archivo; `Tareas_activas.md` es el índice corto.
 - **Histórico:** `Tareas_activas_historico_2026-12-07.md` conserva íntegro el registro raíz anterior. `Tareas_activas_2.md` a `Tareas_activas_37.md` se conservan como registros históricos.
-- **Auditoría visual única:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+- **Auditoría visual única vigente:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - **Restricción:** la fase de auditoría no modifica código productivo.
 
 ## P0 — MAN-QA-VISUAL-FUNCIONAL-002: auditoría visual y funcional desde cero
 - **Estado:** ABIERTA; auditoría nueva sin hallazgos evaluados.
 - Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
 - Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
-- **Registro único:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.\n- **Plan formal:** `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Registro único:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+- **Plan formal:** `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`.
 - **Restricción:** no modificar código ni recursos productivos durante la auditoría.
 
 ## P1 — MAN-UX-NAV-STRUCTURE-001: jerarquía y lectura
@@ -46,11 +47,23 @@
 ## P1 — MAN-MIGRACION-INTEGRAL-PDF-DOCX-001: paridad de contenido y medios
 - Continuar cotejo de siete fuentes Word y PDF consolidado; conteos automáticos no prueban cobertura.
 - Completar cotejo de 21 medios restantes de Parte VI (25 medios únicos extraídos; 30 referencias contextuales).
-- Resolver recortes y medios WDP/WMF/EMF y revisar páginas vectoriales/históricas.\n- Mantener excluidas las imágenes con marcas de agua de Parte V hasta contar con alternativa autorizada; no importar diagramas/pinouts de Parte VI sin validación OEM.
-- Revisar la discrepancia de orden F29/RY02 Ford Territory: PDF presenta F29 antes de RY02; M7 presenta RY02 antes de F29. Confirmar directamente en el DOCX antes de decidir la secuencia.\n- Reconciliar estados antiguos antes de cerrar tareas.
+- Resolver recortes y medios WDP/WMF/EMF y revisar páginas vectoriales/históricas.
+- Mantener excluidas las imágenes con marcas de agua de Parte V hasta contar con alternativa autorizada; no importar diagramas/pinouts de Parte VI sin validación OEM.
+- Revisar la discrepancia de orden F29/RY02 Ford Territory: PDF presenta F29 antes de RY02; M7 presenta RY02 antes de F29. Confirmar directamente en el DOCX antes de decidir la secuencia.
+- Reconciliar estados antiguos antes de cerrar tareas.
 - **Estado:** ABIERTA; prioridad alta.
 
-## Historial de tareas y antecedentes pendientes de revalidación\n- Parte I: triage textual completado; dos validaciones técnicas pendientes.\n- Parte II: ocho candidatos revisados; omisiones puntuales migradas; cotejo visual de formularios/órdenes pendiente.\n- Parte III: 91 candidatos revisados; 13 medios sin coincidencia perceptual cercana y Beta pendiente.\n- Parte IV: 20 candidatos de omisión y 62 adicionales revisados; algunos recursos bloqueados por falta de validación OEM.\n- Parte V: triage textual y 31 medios clasificados; playback y escala visual pendientes.\n- Parte VI: triage textual completado; 25 medios/30 referencias, 21 medios por cotejar y recortes Word pendientes.\n- Parte VII: 231 candidatos textuales triados; un bloque retenido por privacidad; cotejo gráfico pendiente.\n- Estos registros históricos de tareas no se consideran evidencia de la auditoría nueva; todos los elementos deben verificarse de nuevo contra las fuentes y el código actuales.\n\n## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
+## Historial de tareas y antecedentes pendientes de revalidación
+- Parte I: triage textual completado; dos validaciones técnicas pendientes.
+- Parte II: ocho candidatos revisados; omisiones puntuales migradas; cotejo visual de formularios/órdenes pendiente.
+- Parte III: 91 candidatos revisados; 13 medios sin coincidencia perceptual cercana y Beta pendiente.
+- Parte IV: 20 candidatos de omisión y 62 adicionales revisados; algunos recursos bloqueados por falta de validación OEM.
+- Parte V: triage textual y 31 medios clasificados; playback y escala visual pendientes.
+- Parte VI: triage textual completado; 25 medios/30 referencias, 21 medios por cotejar y recortes Word pendientes.
+- Parte VII: 231 candidatos textuales triados; un bloque retenido por privacidad; cotejo gráfico pendiente.
+- Estos registros históricos de tareas no se consideran evidencia de la auditoría nueva; todos los elementos deben verificarse de nuevo contra las fuentes y el código actuales.
+
+## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
 - Confirmar Play y salida real de video/audio de cuatro IDs únicos usados en seis reproductores M7.
 - Revisar enlaces alternativos y viewports 360/390/768/1024/1366 px.
 - **Estado:** integración estática completada; playback manual pendiente.
@@ -59,7 +72,8 @@
 - Confirmar GV50Lau/GV58LAU con fuente OEM.
 - Validar afirmación del LED interno del probador digital antes de publicarla.
 - Mantener pendientes medios no estándar y decisiones de privacidad/uso de micrófono hasta tener evidencia.
-- Actualizar `README.txt`: sus 18 secciones aparecen marcadas como completas y no reflejan las tareas abiertas actuales.\n- **Estado:** pendientes heredados; requieren reconciliación.
+- Actualizar `README.txt`: sus 18 secciones aparecen marcadas como completas y no reflejan las tareas abiertas actuales.
+- **Estado:** pendientes heredados; requieren reconciliación.
 
 ## Reglas de mantenimiento
 1. Incorporar nuevas tareas y cambios de estado solo en este registro maestro.

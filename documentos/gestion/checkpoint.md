@@ -670,3 +670,12 @@
 - Se corrigieron las referencias residuales en el registro maestro de tareas: el único informe vigente es `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - Los detalles heredados de tareas se mantienen como historial y pendientes por revalidar; no se tratan como hallazgos actuales.
 - La auditoría nueva permanece sin hallazgos evaluados. No se modificó código productivo.
+
+
+## MAN-CP-CLEANUP-AUDIT-COPIES-003 — eliminación de copias residuales (2026-12-07)
+- Revisión recursiva de la rama encontró 13 copias residuales de `Auditoría.md` dentro de respaldos de implementaciones anteriores.
+- Se eliminaron únicamente esos documentos de auditoría; se conservaron los respaldos de código asociados para no destruir la trazabilidad técnica ni archivos fuente de comparación.
+- Se corrigieron saltos de línea literales y referencias del registro maestro de tareas para que la única auditoría vigente sea `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+- Los planes de implementación y scripts auxiliares con la palabra auditoría en su nombre no son informes de auditoría y se conservaron.
+- El historial de tareas se mantiene; la ausencia de `Tareas_activas_30.md` no se reconstruye porque no se ha recuperado un contenido verificable de ese archivo.
+- Próximo: completar la auditoría visual nueva cuando el responsable indique iniciar esa fase.
