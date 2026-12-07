@@ -2245,3 +2245,10 @@
 - Inspección preliminar: image2/image3/image9 coinciden por SHA con assets M7; image24 es pixel-idéntica a asset M1 (699×355). Los otros 21 medios requieren cotejo individual de contenido, módulo y posición.
 - Auditoría actualizada en commit a225459c9ed0d9f314472ff3d41f0b1a660fb00a. No se modificaron módulos ni assets productivos.
 - Siguiente: completar matriz individual Parte VI, confirmar correspondencias y posiciones en M2/M4/M7; integrar solo figuras faltantes con contexto demostrado.
+
+
+## MAN-CP-MAN-PARTE-VI-MEDIA-001 — registro de tarea y próximos cotejos (2026-12-07)
+- Tareas_activas.md actualizado en commit 54d3260de85f3361e455f366a4ad69a2f91663de con el resultado del run 47840500125 y el estado real de los 25 medios.
+- Extracción/integridad completadas; 4 correspondencias existentes confirmadas (3 por SHA y 1 por identidad de píxeles); 21 medios pendientes de cotejo individual.
+- No se han modificado módulos, CSS ni assets productivos.
+- Próximo: completar matriz Parte VI, comparar posición/dimensiones contra la fuente y continuar con las figuras no duplicadas.
