@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 EN CURSO (Tareas_activas_43). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 EN CURSO (Tareas_activas_44). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-073.
+- **Última actualización:** 2026-12-07 — QA-VIS-074.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1505,3 +1505,15 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Western Union (QA-VIS-016):** la web denomina «Norma Técnica» al empalme Western Union sin identificar norma, organismo ni referencia verificable. Word Parte IV y PDF muestran el método como técnica de empalme, no una referencia normativa formal. Se mantiene como afirmación normativa no sustentada.
 - **Relé general 12/24 V:** M4 incorpora moto_rele_pulso_negativo.webp para el circuito específico de motocicleta; no equivale al relé automotriz general de fuente p.20/p.35, que sigue sin imagen equivalente identificada (QA-VIS-072).
 - **Estado:** M4 queda CERRADO en la fase observacional. QA-VIS-014/015/016 y la brecha del relé permanecen registrados para validación/corrección posterior. No se modificó HTML/CSS/JS, contenido ni recursos productivos.
+
+
+### QA-VIS-074 — M5, inspección visual renderizada y cierre observacional (2026-12-07)
+- **Fuentes renderizadas:** HTML/PDF índices 14–20 (7 páginas, 918×1188 px); Word Parte II párrs.1–151 (páginas 1–5, 1102×1426 px). **Web:** modulos/modulo5.html.
+- **Ejecución:** workflow run 47939912950, ambos jobs completados. Artefacto web ID 16113247664, SHA-256 86f6828fcb92343dae1758138e9c8124dcb4ebabbe7c3cf85c29627f2166c0e0. Artefacto Word ID 16113971132, SHA-256 8a03b5a2237c58bbc5c9f639a5833fb97e0049b47d329e3298483b0814a5db91.
+- **Métricas web:** cuatro viewports (360×800, 390×844, 768×1024, 1366×900); cuatro acordeones expandidos; 33 imágenes cargadas, 0 rotas, 0 alt ausentes, 5 alt vacíos correspondientes a iconos decorativos de advertencia, 0 overflow horizontal, 0 errores JavaScript y 0 errores de consola.
+- **Responsive:** el control sticky «Contenido» se superpone al encabezado «Multímetro digital» en 360, 390 y 768 px; no se muestra ni se solapa en 1366 px. En el desplazamiento intermedio también puede cubrir parte del texto. La lectura móvil presenta justificación, división silábica y espacios interpalabra variables, sin overflow.
+- **Herramientas (QA-VIS-016):** M5 web agrega medidas Torx T20/T25/T30, hexagonales 4/5 y sockets 5.5/7/10 mm, además de la referencia Ford Escape 2008–2012. PDF pp.16–20 y Word Parte II párrs.1–151 no respaldan esas medidas ni ese modelo; la fuente indica que el tipo/tamaño depende de marca, modelo y año. Se clasifica como detalle añadido sin trazabilidad fuente, no como especificación validada.
+- **Probador de línea (QA-VIS-017):** M5 indica que la intensidad de una lámpara incandescente puede servir como referencia visual aproximada, con limitaciones y confirmación por multímetro; coincide con PDF p.15. Contradice la formulación más restrictiva de M3, que desaconseja inferir voltaje por brillo. Mantener discrepancia intermodular para decisión técnica.
+- **Duplicaciones (QA-VIS-018):** se descarta duplicación sustantiva. M4 explica identificación y protección de cables coaxiales/fibra; M5 desarrolla su estructura y precauciones al usar herramientas. M5 describe uso seguro de herramientas y preparación; M6 desarrolla el procedimiento real de desmontaje/reinstalación. Son contenidos complementarios con distinto propósito.
+- **Relé general 12/24 V:** PDF p.20 incluye su fotografía; M5 lo menciona en la lista de materiales, pero no referencia imagen equivalente. No se localizó en M3/M4/M5 una figura general del relé (QA-VIS-072); M4 solo incluye un esquema de relé para motocicleta.
+- **Estado:** M5 queda CERRADO en fase observacional. QA-VIS-016/017 y la brecha de la figura del relé quedan documentados para decisión/corrección posterior. No se modificó HTML/CSS/JS, contenido ni recursos productivos.

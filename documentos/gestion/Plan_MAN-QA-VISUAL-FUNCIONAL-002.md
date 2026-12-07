@@ -471,3 +471,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - M4 queda CERRADO mediante QA-VIS-073. Evidencia: HTML/PDF índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138; web a 360/390/768/1366 px.
 - Se confirma la brecha de medios/detalles en 4.5 periféricos, la contradicción de soldadura en micrófono y la afirmación normativa Western Union sin referencia. El relé general 12/24 V sigue sin imagen equivalente; M4 solo contiene un esquema específico para motocicleta.
 - M5 es el siguiente módulo: PDF pp.14–20 y Word Parte II párrs.1–151. Revalidar QA-VIS-016/017/018 y revisar ubicación canónica de contenido compartido con M4/M6.
+
+
+## Cierre M5 y apertura M6 (2026-12-07)
+- M5 queda CERRADO mediante QA-VIS-074. Evidencia: PDF/HTML pp.14–20, Word Parte II párrs.1–151 y web a 360/390/768/1366 px.
+- QA-VIS-016 confirma que los tamaños específicos y el ejemplo Ford Escape 2008–2012 no tienen respaldo en las fuentes. QA-VIS-017 confirma que M5 sigue la fuente p.15 sobre brillo aproximado, pero contradice M3. QA-VIS-018 se cierra como no duplicación sustantiva: los bloques M4/M5/M6 son complementarios.
+- M6 es el siguiente módulo: PDF pp.100–108 y Word Parte VII párrs.555–721; revalidar QA-VIS-019/020/021.

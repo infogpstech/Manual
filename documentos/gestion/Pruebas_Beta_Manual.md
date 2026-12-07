@@ -1605,3 +1605,19 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Capturar manual web M5 a 360, 390, 768 y 1366 px.
 - [ ] Revalidar QA-VIS-016/017/018: medidas de herramientas, método de voltaje y duplicación coaxial/fibra óptica/desmontaje.
 - [ ] Comparar todas las herramientas, imágenes y medidas con la fuente; revisar ubicación canónica de contenido compartido con M4/M6.
+
+
+## M5 — cierre de evidencia visual QA-VIS-074
+- [x] Renderizar HTML/PDF pp.14–20 y Word Parte II párrs.1–151.
+- [x] Capturar M5 web en 360, 390, 768 y 1366 px, con cuatro acordeones expandidos.
+- [x] Verificar 33 imágenes cargadas, cero rotas, cero alt ausentes, cinco alt vacíos decorativos, cero overflow y cero errores JS/consola.
+- [x] Registrar medidas de herramientas y referencia Ford Escape no respaldadas por fuente (QA-VIS-016).
+- [x] Confirmar que la guía de brillo del probador coincide con la fuente p.15 y contradice M3 (QA-VIS-017).
+- [x] Revalidar QA-VIS-018: contenidos M4/M5/M6 complementarios, no duplicados sustantivos.
+- [ ] Resolver medidas añadidas y discrepancia de voltaje en fase autorizada.
+
+## M6 — preparación de auditoría visual
+- [ ] Renderizar HTML/PDF pp.100–108 y Word Parte VII párrs.555–721.
+- [ ] Capturar manual web M6 a 360, 390, 768 y 1366 px.
+- [ ] Revalidar QA-VIS-019/020/021: método de localización por botón de pánico, figura, umbral de un mes, condiciones REC y contenido adicional.
+- [ ] Comparar desmontaje, restauración de circuitos, pruebas, documentación y reactivación.

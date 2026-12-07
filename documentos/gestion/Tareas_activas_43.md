@@ -11,7 +11,7 @@
 - **M2: CERRADO — QA-VIS-070.**
 - **M3: CERRADO — QA-VIS-072.**
 - **M4: CERRADO — QA-VIS-073.**
-- **M5: EN CURSO.** Seguridad y herramientas de instalación.
+- **M5: CERRADO — QA-VIS-074.** Se completó el cotejo visual renderizado de PDF/HTML pp.14–20, Word Parte II párrs.1–151 y web M5 en 360/390/768/1366 px. Las discrepancias quedan registradas para corrección posterior.
 
 ### Fuentes y alcance M5
 - **HTML/PDF convertido:** páginas 14–20, verificar contenido de cada página y medios.
@@ -23,6 +23,15 @@
 - **QA-VIS-016:** medidas Torx/hex y sockets 5.5/7/10 mm, incluida referencia Ford Escape 2008–2012, sin respaldo claro en el pasaje fuente.
 - **QA-VIS-017:** contradicción entre M3 (no usar brillo para determinar voltaje) y M5 (brillo como referencia aproximada).
 - **QA-VIS-018:** duplicación de identificación coaxial/fibra óptica entre M4/M5 y desmontaje entre M5/M6; definir ubicación canónica y alcance.
+
+### Evidencia y cierre M5 — QA-VIS-074
+- PDF/HTML pp.14–20: 7 páginas; Word Parte II párrs.1–151: páginas 1–5; web M5 en cuatro viewports.
+- Web: cuatro acordeones, 33 imágenes cargadas, 0 rotas, 0 alt ausentes, 5 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
+- QA-VIS-016 confirmado: tamaños específicos y Ford Escape 2008–2012 no respaldados por las fuentes.
+- QA-VIS-017 confirmado: brillo del probador coincide con PDF p.15 pero contradice M3; requiere decisión técnica.
+- QA-VIS-018 se cierra como no duplicación: los contenidos de coaxial/fibra y desmontaje tienen propósitos complementarios en M4/M5/M6.
+- Relé general 12/24 V mencionado en fuente y lista web, pero sin figura equivalente en M3/M4/M5.
+- M5 queda CERRADO en fase observacional.
 
 ### Próximos pasos
 1. Inspeccionar modulos/modulo5.html, assets/css/style.css, recursos, acordeones y navegación.

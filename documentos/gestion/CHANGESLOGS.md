@@ -2431,3 +2431,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA-VIS-014/015/016 se revalidan: contradicción de soldadura para micrófono, sección 4.5 sin imágenes/pinouts/ubicación de periféricos y afirmación «Norma Técnica» Western Union sin referencia.
 - M4 queda cerrado en fase observacional; no se modificó el manual web.
 - Siguiente etapa: M5, seguridad y herramientas; revalidar QA-VIS-016/017/018.
+
+
+## 2026-12-07 — QA-VIS-074: cierre visual M5 y continuidad M6
+- Se renderizaron PDF/HTML pp.14–20 (7 páginas), Word Parte II párrs.1–151 (páginas 1–5) y M5 web a 360/390/768/1366 px.
+- Resultados: cuatro acordeones, 33 imágenes cargadas, cero rotas, cero alt ausentes, cinco alt vacíos decorativos, cero overflow y cero errores JS/consola.
+- QA-VIS-016 se confirma: medidas Torx/hex/sockets y ejemplo Ford Escape 2008–2012 no aparecen en las fuentes.
+- QA-VIS-017 se confirma como discrepancia intermodular: M5 sigue la fuente p.15 sobre brillo aproximado; M3 presenta una restricción distinta.
+- QA-VIS-018 se cierra como no duplicación sustantiva: M4/M5/M6 presentan contenidos complementarios.
+- M5 queda cerrado en fase observacional; siguiente módulo M6, desmontaje, desinstalación y reactivación.

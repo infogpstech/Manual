@@ -1,19 +1,19 @@
-name: QA visual renderizado M5
+name: QA visual renderizado M6
 on:
   push:
     branches:
       - redesign/manual-ux-2026-11-30
     paths:
-      - '.github/workflows/qa-visual-m5.yml'
-      - 'scripts/qa/visual-m5.cjs'
-      - 'modulos/modulo5.html'
+      - '.github/workflows/qa-visual-m6.yml'
+      - 'scripts/qa/visual-m6.cjs'
+      - 'modulos/modulo6.html'
       - 'documentos/fuentes/manual/manual.html'
-      - 'documentos/fuentes/Manual Borrador_parte II.docx'
+      - 'documentos/fuentes/Manual Borrador_parte VII.docx'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  render-m5:
+  render-m6:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -31,24 +31,24 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Iniciar servidor local
         run: |
-          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-m5-http.log 2>&1 &
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-m6-http.log 2>&1 &
           for i in $(seq 1 30); do
             if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
             sleep 1
           done
-          cat /tmp/manual-m5-http.log
+          cat /tmp/manual-m6-http.log
           exit 1
-      - name: Renderizar fuente HTML y manual web M5
-        run: node scripts/qa/visual-m5.cjs
-      - name: Publicar evidencia M5
+      - name: Renderizar fuente HTML y manual web M6
+        run: node scripts/qa/visual-m6.cjs
+      - name: Publicar evidencia M6
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: qa-visual-render-m5-${{ github.run_number }}
-          path: resultados-qa-visual-m5/
+          name: qa-visual-render-m6-${{ github.run_number }}
+          path: resultados-qa-visual-m6/
           if-no-files-found: error
           retention-days: 14
-  render-m5-word:
+  render-m6-word:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -61,25 +61,25 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libreoffice
           python -m pip install --upgrade pymupdf lxml
-      - name: Renderizar Word Parte II (párrafos 1–151)
+      - name: Renderizar Word Parte VII (párrafos 555–721)
         run: |
           python - <<'PY'
           from pathlib import Path
           import re, subprocess, zipfile, fitz
           from lxml import etree
           base=Path("documentos/fuentes")
-          docx=base/"Manual Borrador_parte II.docx"
-          out=Path("resultados-qa-visual-m5/word")
+          docx=base/"Manual Borrador_parte VII.docx"
+          out=Path("resultados-qa-visual-m6/word")
           out.mkdir(parents=True,exist_ok=True)
-          tmp=Path("resultados-qa-visual-m5/lo")
+          tmp=Path("resultados-qa-visual-m6/lo")
           tmp.mkdir(parents=True,exist_ok=True)
           subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(tmp),str(docx)],check=True,capture_output=True,text=True)
-          pdf=fitz.open(tmp/"Manual Borrador_parte II.pdf")
+          pdf=fitz.open(tmp/"Manual Borrador_parte VII.pdf")
           with zipfile.ZipFile(docx) as package:
               xml=etree.fromstring(package.read("word/document.xml"))
           ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
           paras=["".join(p.xpath(".//w:t/text()",namespaces=ns)).strip() for p in xml.xpath("/w:document/w:body/w:p",namespaces=ns)]
-          targets=[(i,paras[i-1]) for i in range(1,min(151,len(paras))+1) if paras[i-1]]
+          targets=[(i,paras[i-1]) for i in range(555,min(721,len(paras))+1) if paras[i-1]]
           norm=lambda value:re.sub(r"\s+","",value).casefold()
           mapping=[];selected=set()
           for page_no,page in enumerate(pdf,1):
@@ -90,16 +90,16 @@ jobs:
               if hits:
                   selected.add(page_no)
                   mapping.append(f"Word PDF page {page_no}: paragraphs {min(hits)}–{max(hits)}; matches={','.join(map(str,hits))}")
-                  page.get_pixmap(matrix=fitz.Matrix(1.8,1.8),alpha=False).save(out/f"parte-II-pagina-{page_no:03}.png")
-                  (out/f"parte-II-pagina-{page_no:03}.txt").write_text(page.get_text("text"),encoding="utf-8")
-          (out/"word-page-paragraph-map.txt").write_text("Word body paragraphs (1-based). Target range 1–151.\n"+"\n".join(mapping)+"\nRendered pages: "+str(sorted(selected))+"\n",encoding="utf-8")
-          if not selected:raise SystemExit("No Word pages matched paragraphs 1–151.")
-          print(f"Word paragraphs 1–151: {len(targets)}; rendered pages: {sorted(selected)}")
+                  page.get_pixmap(matrix=fitz.Matrix(1.8,1.8),alpha=False).save(out/f"parte-VII-pagina-{page_no:03}.png")
+                  (out/f"parte-VII-pagina-{page_no:03}.txt").write_text(page.get_text("text"),encoding="utf-8")
+          (out/"word-page-paragraph-map.txt").write_text("Word body paragraphs (1-based). Target range 555–721.\n"+"\n".join(mapping)+"\nRendered pages: "+str(sorted(selected))+"\n",encoding="utf-8")
+          if not selected:raise SystemExit("No Word pages matched paragraphs 555–721.")
+          print(f"Word paragraphs 555–721: {len(targets)}; rendered pages: {sorted(selected)}")
           PY
-      - name: Publicar render Word M5
+      - name: Publicar render Word M6
         uses: actions/upload-artifact@v4
         with:
-          name: qa-source-render-m5-word
-          path: resultados-qa-visual-m5/word/
+          name: qa-source-render-m6-word
+          path: resultados-qa-visual-m6/word/
           if-no-files-found: error
           retention-days: 14

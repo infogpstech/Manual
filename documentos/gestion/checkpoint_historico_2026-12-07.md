@@ -189,3 +189,35 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-COTEJO-COMPLEMENTARIO-062 (2026-12-07)
+- QA-VIS-054: cotejo dirigido de M1 1.2.8–1.2.10 con las páginas 5–9 de `documentos/fuentes/manual/manual.html` y revisión estática del HTML/CSS web.
+- 1.2.8–1.2.10 no tienen bloque/figuras equivalentes en las páginas fuente 5–8; se clasifican como ampliaciones editoriales web. La página 9 inicia Parte II y sus cuatro dispositivos no se trasladan a M1.
+- 1.2.10 usa tabla de tres columnas y aviso contextual; QA-VIS-033 ya confirma compresión y ausencia de scroll interno funcional en móvil. No se generó captura nueva ni se probó interacción manual.
+- QA-VIS-024 y QA-VIS-044 permanecen abiertos. M1 sigue ABIERTA; M2 bloqueado. Sin cambios en HTML/CSS/JS/assets ni documentos fuente.
+- Siguiente: continuar los pendientes de M1 y sus controles Beta; no iniciar M2 hasta el cierre secuencial.
+
+
+
+
+
+
+
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-CIERRE-M2-INICIO-063 (2026-12-07)
+- QA-VIS-055: auditoría visual M1 CERRADA. Se completó el cotejo registrado de introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido pp.5–9. Hallazgos correctivos, dudas técnicas y Beta permanecen abiertos individualmente y no bloquean el cierre visual.
+- QA-VIS-056: inicio de auditoría visual M2 con HTML convertido pp.9–13 y recursos web de modelos/pines. Se registró variación del orden CalAmp/GMT100 y posible diferencia en vistas de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W.
+- Las imágenes fuente manual011.png–manual013.png ya están disponibles en HEAD bbe1fed; se inspeccionaron junto con manual009.png/manual010.png. No se dispone de captura Chromium renderizada de M2, por lo que posición web y responsive permanecen pendientes.
+- No se modificó código, contenido web, CSS, imágenes ni fuentes. M1 cerrado; M2 activo.
+
+
+
+
+
+
+
+
+
