@@ -11,7 +11,7 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 
 ### Estado
 - **M1: CERRADO — QA-VIS-055.** Comparados introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido páginas 5–9. Los hallazgos QA-VIS-001/002/003/004/024/025/029/032/033/034/041/044 y verificaciones Beta conservan sus estados individuales; no bloquean el cierre visual.
-- **M2: EN CURSO — QA-VIS-056–067.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
+- **M2: EN CURSO — QA-VIS-056–068.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
 - **Limitación M2:** no hay captura Chromium renderizada de M2 en la evidencia consultada. No afirmar posición final, escala CSS ni responsive. Continuar con DOCX/PDF y las secciones restantes para completar el cotejo.
 
 ### Próximos pasos
@@ -95,3 +95,9 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - Se conserva la necesidad de módulo adicional y configuración del sensor de temperatura; la fuente no define pinout en ese apartado.
 - Se conservan GV300W/GV310LAU, baja frecuencia y variabilidad del sensor de combustible. Sin omisión textual sustantiva identificada.
 - Figuras ausentes: QA-VIS-066. Sin cambios de código durante auditoría.
+
+
+### QA-VIS-068 — figuras de modelos GPS M2 2.1 (2026-12-07)
+- Fuente p.9: GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp. Web: CalAmp se integra en la primera figura compuesta y GMT100 aparece en la segunda; orden invertido de los dos últimos grupos.
+- Fuente p.10: GV300W, GV310LAU, GV58LAU y GV75W; los cuatro modelos están representados en los recursos web.
+- Revisar dimensiones/alineación responsive en navegador; sin reordenar durante auditoría.

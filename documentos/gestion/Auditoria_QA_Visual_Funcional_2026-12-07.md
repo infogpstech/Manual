@@ -1,7 +1,7 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–067). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–068). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
 - **Última actualización:** 2026-12-07 — QA-VIS-065.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
@@ -1435,3 +1435,12 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Sensor de nivel de combustible:** la fuente indica capacidad de integración en GV300W y GV310LAU, uso poco frecuente y variación según sensor, instalación y calibración. M2 conserva modelos, baja frecuencia y ausencia de procedimiento universal, y amplía la consulta a documentación del sensor/vehículo. No se detecta omisión sustantiva en el texto cotejado.
 - **Figuras:** las fotografías del buzzer, conjunto sensor de temperatura y sensor de nivel están identificadas como ausentes de los bloques web en QA-VIS-066; no duplicar el registro gráfico.
 - **Estado:** cotejo textual completado para estos apartados. La comparación se basa en HTML convertido y PNG de la fuente; no se declara cotejo DOCX original ni validación funcional del hardware. Sin cambios productivos.
+
+
+### QA-VIS-068 — secuencia de figuras de modelos GPS M2 2.1 (2026-12-07)
+- **Fuente visual:** páginas impresas 9–10 (manual009.png y manual010.png). **Web:** `modulos/modulo2.html`, bloque de identificación/introducción de modelos y recursos `m1_modelos_de_gps_y_sus_funciones_1.png` a `_4.png`.
+- **Página 9 fuente:** secuencia de izquierda a derecha: GV55/GV100, GV300/GV300N/GV300L, GMT100 y CalAmp.
+- **Web:** la primera figura compuesta muestra GV55/GV100, GV300 y CalAmp; la segunda figura muestra GMT100. Por tanto, CalAmp aparece antes de GMT100 en el orden visual web, invirtiendo el orden de los dos últimos grupos respecto de la fuente.
+- **Página 10 fuente:** muestra GV300W, GV310LAU, GV58LAU y GV75W. La web conserva los cuatro modelos en dos recursos: `_3.png` (GV300W, GV310LAU, GV58LAU) y `_4.png` (GV75W). La correspondencia de modelos y la agrupación general se conservan.
+- **Resultado:** se confirma inversión de orden CalAmp/GMT100 en p.9; no se detecta omisión de los cuatro modelos presentados en p.10. No se valora aquí el tamaño renderizado/responsive porque no se obtuvo captura Chromium.
+- **Estado:** diferencia de secuencia registrada; no se reordenaron imágenes ni se modificó HTML.

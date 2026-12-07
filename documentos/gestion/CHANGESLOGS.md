@@ -2384,3 +2384,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-067: buzzer y sensores M2
 - Se cotejaron las secciones 2.3.5–2.3.6 con fuente p.15. Se confirmó conservación del pinout de buzzer, módulo/configuración de temperatura y compatibilidad/variabilidad del sensor de combustible.
 - No se detectaron omisiones textuales sustantivas en estos apartados; las figuras ausentes siguen registradas en QA-VIS-066. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-068: secuencia de figuras de modelos GPS M2
+- Se compararon las figuras fuente p.9–10 con los recursos web de identificación de modelos. Se registró inversión del orden visual CalAmp/GMT100 en p.9; los cuatro modelos de p.10 están representados.
+- Sin cambios de HTML ni recursos.

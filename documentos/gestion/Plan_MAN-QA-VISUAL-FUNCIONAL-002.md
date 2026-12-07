@@ -432,3 +432,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Temperatura: se conserva módulo adicional y configuración/asociación; fuente no especifica pinout en el pasaje, por lo que M2 no debía inventarlo.
 - Nivel de combustible: se conservan GV300W/GV310LAU, baja frecuencia y variación de instalación/calibración; sin omisión textual sustantiva identificada.
 - Las figuras ausentes permanecen en QA-VIS-066.
+
+
+## QA-VIS-068 — orden de figuras de modelos GPS M2
+- Fuente p.9 ordena GV55/GV100, GV300/GV300N/GV300L, GMT100 y CalAmp. La web agrupa GV55/GV300/CalAmp en la primera figura y coloca GMT100 en la segunda, invirtiendo los dos últimos grupos.
+- Fuente p.10: GV300W, GV310LAU, GV58LAU y GV75W; web conserva los cuatro modelos en dos recursos.
+- Tamaño responsive pendiente de captura renderizada; no reordenar durante auditoría.

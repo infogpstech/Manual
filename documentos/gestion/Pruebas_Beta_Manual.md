@@ -1540,3 +1540,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar módulo adicional/configuración del sensor de temperatura; fuente no define pinout en este apartado.
 - [x] Confirmar compatibilidad descrita para sensores de combustible (GV300W/GV310LAU), baja frecuencia y variabilidad de instalación.
 - [ ] Validar visualmente en navegador los bloques y figuras en sus viewports correspondientes cuando exista captura Chromium.
+
+
+## M2 — QA-VIS-068, figuras de identificación de modelos
+- [x] Comparar página fuente 9 con recursos web de modelos; registrar inversión del orden CalAmp/GMT100.
+- [x] Confirmar correspondencia de GV300W, GV310LAU, GV58LAU y GV75W de fuente p.10 con recursos web.
+- [ ] Revisar tamaño, alineación y responsive de las figuras en captura Chromium móvil/escritorio.
