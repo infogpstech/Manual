@@ -1896,3 +1896,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - image29 QR decodificado al video de motocicletas ya enlazado; image28 duplicado visual confirmado.
 - Detectada discrepancia entre matriz y HTML para image5 (marca de agua ManualsLib); queda pendiente de procedencia/derechos.
 - CSS M7 revisado estáticamente; Beta real pendiente.
+
+
+## 2026-12-07 — corrección de auditoría de image6 Parte V
+- Confirmado que image6 ya estaba integrada en M7 entre image5 e image7; no se añade duplicado ni se modifica el HTML.
+- Se corrige el estado anterior de la matriz y auditoría.

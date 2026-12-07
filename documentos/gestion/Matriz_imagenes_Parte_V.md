@@ -130,3 +130,12 @@ Se contrastó el ZIP selectivo `parte-v-m7-media-selective` (run `47815186048`, 
 - La revisión de CSS es estática; no sustituye captura en navegador ni Beta en dispositivo físico.
 
 **Resultado:** la correspondencia de la mayoría de los 31 medios está confirmada. La tarea visual no se cierra mientras la discrepancia de image5 (marca de agua y referencia activa) no tenga resolución de procedencia/derechos. image17 permanece retenida por identificación insuficiente; image6 no se referencia; image7 se conserva solo como ejemplo de lectura con advertencia.
+
+
+## Corrección de verificación HTML — image6 (2026-12-07)
+
+La revisión directa del HTML vigente corrige la nota anterior que indicaba que image6 no tenía referencia:
+- `image6.png` corresponde exactamente al asset `assets/images/m7_bomba_fusible_referencia_caja.png` (575,590 bytes; SHA-256 fuente `21ad0b661a98668812d5ebcf6c46530955c15b3d1bca29ee9beb62956f86b7c6`).
+- M7 ya lo referencia en la línea 550, entre `m7_bomba_fusible_diagrama_manual.png` (image5) y `m7_bomba_fusible_diagrama.png` (image7), respetando el orden fuente.
+- El alt y pie existentes describen la fotografía y advierten que se debe consultar la documentación del vehículo. No insertar una segunda copia ni modificar el HTML.
+- La anotación previa «sin referencia HTML vigente» queda **reemplazada por esta corrección**; el asset está integrado.

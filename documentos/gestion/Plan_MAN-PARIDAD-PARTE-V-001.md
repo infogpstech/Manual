@@ -78,3 +78,10 @@
 - [ ] Resolver image5: marca de agua ManualsLib y referencia activa en M7; obtener procedencia/derechos o determinar la acción documentada.
 - [ ] Confirmar identidad binaria por SHA de image20/21/30 contra los assets actuales (la coincidencia disponible es por tamaño/contexto).
 - [ ] Beta visual de M7 en móvil/escritorio y escaneo del QR desde dispositivo real.
+
+
+## Corrección de estado — image6
+- [x] Verificar referencia HTML existente: M7 línea 550 usa `m7_bomba_fusible_referencia_caja.png`.
+- [x] Confirmar tamaño y SHA-256 de fuente contra el inventario.
+- [x] Confirmar posición entre image5 e image7.
+- No se requiere implementación adicional; no duplicar la figura.

@@ -2262,3 +2262,10 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - **Hallazgo pendiente:** image5 tiene marca de agua ManualsLib y continúa referenciada en M7 pese a la decisión previa de exclusión; requiere resolver procedencia/derechos antes de cerrar. image17 se mantiene retenida por falta de identificación suficiente.
 - **Pendiente:** confirmar SHA actual de image20/21/30; completar Beta visual móvil/escritorio y escaneo físico del QR.
 - **Estado:** revisión visual parcial completada; no se modificó HTML/CSS/assets.
+
+
+### Corrección MAN-PARTE-V-MEDIA-RECONCILE-001 — image6 ya integrada (2026-12-07)
+- [x] Confirmar que image6 ya tiene referencia HTML en M7 (línea 550) mediante `m7_bomba_fusible_referencia_caja.png`.
+- [x] Verificar tamaño y SHA-256 del recurso fuente; su posición respeta el orden image5 → image6 → image7.
+- [x] Cancelar la inserción duplicada prevista; no se modifica HTML ni asset.
+- **Estado:** discrepancia documental corregida; no requiere cambio productivo.
