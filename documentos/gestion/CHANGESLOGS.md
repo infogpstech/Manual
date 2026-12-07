@@ -1958,3 +1958,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Addendum de clasificación de medios Parte V/VI: QR de Parte V sustituidos por players; imagen13/image9 de candados tratada como recorte de iconos; image14 Check Engine; image24/image3 triángulo amarillo; tablas/fusilera Ford Territory presentes; imágenes con marca de agua excluidas y diagramas/pinouts Parte VI retenidos por validación OEM/derechos.
 
 - Addendum de auditoría: inventario actual de 66 acordeones en M1–M12, cero activos al cargar; el avance automático previo no cubre la apertura inicial. Se registró F-020. README.txt mantiene 18 secciones con todas las casillas [x] pese a tareas abiertas; se registró F-021.
+
+- Se formalizó el plan de fase `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`; el único archivo de auditoría continúa siendo `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`. No se modifica código.

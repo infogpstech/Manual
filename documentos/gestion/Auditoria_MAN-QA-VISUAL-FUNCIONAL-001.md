@@ -153,7 +153,7 @@ Los documentos `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf` 
 8. Mantener hallazgos, correcciones y cierres en este mismo archivo; no crear auditorías por módulo.
 9. No iniciar cambios de código hasta cerrar y revisar el inventario de hallazgos.
 
-## 7. Limpieza de auditorías y registros
+Plan formal de fase: `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`.\n\n## 7. Limpieza de auditorías y registros
 
 - El inventario actual contiene 173 archivos `Auditoria*.md` en gestión, además del registro acumulado `Auditoría.md`.
 - Los informes existentes se conservan como evidencia histórica; no se eliminan ni mueven porque existen referencias cruzadas y las normas exigen preservar trazabilidad.

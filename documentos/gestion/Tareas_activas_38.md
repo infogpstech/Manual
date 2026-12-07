@@ -12,7 +12,7 @@
 - **Estado:** ABIERTA; primera pasada parcial registrada.
 - Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
 - Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
-- **Registro único:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Registro único:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.\n- **Plan formal:** `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`.
 - **Dependencia:** completar cotejo de las siete partes y metadatos de recorte; no implementar correcciones durante la auditoría.
 
 ## P1 — MAN-UX-NAV-STRUCTURE-001: jerarquía y lectura
