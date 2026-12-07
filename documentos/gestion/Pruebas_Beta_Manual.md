@@ -1310,3 +1310,5 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Repetir comprobaciones de navegación, estado activo y apertura/cierre del panel en móvil y escritorio.
 - [ ] M1: comprobar la legibilidad de la tabla del glosario y su desplazamiento horizontal a 360/390/768/1440 px.
 - [ ] M1: verificar que los apartados de conocimientos y glosario mantienen su orden y contenido íntegro al abrir/cerrar los acordeones.
+- [ ] M2: comparar visualmente las figuras de modelos, etiquetas GV300, arneses GV58LAU/GV75W y tablas de pines con las fuentes; revisar orden, recorte, proporción y legibilidad en 360/390/768/1440 px.
+- [ ] M2: comprobar que las advertencias específicas de GV58LAU y GV75W sean visibles, legibles y estén junto al modelo correspondiente; no ejecutar conexiones eléctricas como parte de la prueba visual.

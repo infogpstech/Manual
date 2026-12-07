@@ -60,3 +60,13 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - No copiar hallazgos de informes históricos eliminados sin verificarlos.
 - No inferir contenido fuente ni aprobar figuras sin cotejo directo.
 - Actualizar tareas, pruebas Beta, changelog y checkpoint al registrar avances.
+
+
+## Avance de M2 (2026-12-07)
+- Cotejo textual PDF pp. 9–13 y DOCX Parte I, párrafos 199–395: texto de modelos y tablas de pines revisado.
+- QA-VIS-005: precauciones específicas GV58LAU incompletas en web.
+- QA-VIS-006: contradicción de método de conexión GV75W entre fuente y web; decisión técnica pendiente.
+- QA-VIS-007: IP67 y uso en maquinaria pesada añadidos sin respaldo en el pasaje fuente cotejado.
+- QA-VIS-008: pin 6 de tierra pierde puntos de conexión fuente.
+- QA-VIS-009: se omite diferencia física entre versiones GV58LAU.
+- Figuras, recortes, escala y fuentes de periféricos/CAN-LIN pendientes.

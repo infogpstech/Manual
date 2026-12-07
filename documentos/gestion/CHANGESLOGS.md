@@ -1996,3 +1996,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La introducción coincide con la fuente; el bloque de presaberes conserva el contenido principal. No se identificaron imágenes fuente en los pasajes de M1 cotejados.
 - Se registraron QA-VIS-002 (condensación de competencias), QA-VIS-003 (definiciones del glosario abreviadas y cambio de «Ubicación (Pooling)») y QA-VIS-004 (diferencia «Triangulación/Trilateración» pendiente de validación técnica).
 - Se confirma que el glosario al final de M1 es la ubicación editorial correcta. No se modificó código ni recursos productivos; Beta responsive sigue pendiente.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo textual M2
+- Cotejados PDF pp. 9–13 y DOCX Parte I, párrafos 199–395: clasificación de unidades, modelos GV300, GV58LAU, GV75W y tablas de pines.
+- Se registran QA-VIS-005 a QA-VIS-009: precauciones GV58LAU incompletas; contradicción fuente/web en conexión GV75W; afirmaciones IP67/maquinaria pesada sin respaldo en el pasaje; punto de tierra pin 6 incompleto; diferencia de versiones GV58LAU omitida.
+- Se mantiene como conforme la advertencia que distingue 8–36 V en texto fuente de 8–32 V en etiquetas GV300, condicionada a la revisión exacta.
+- Figuras y etiquetas requieren cotejo visual individual; periféricos y CAN/LIN deben cotejarse con sus fuentes respectivas. No se modificó código ni recursos productivos.

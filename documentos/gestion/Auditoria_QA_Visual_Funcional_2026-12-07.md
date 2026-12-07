@@ -197,3 +197,88 @@ Esta aclaración prevalece al evaluar la estructura editorial y evita registrar 
 
 ## 12. Próximo paso de auditoría
 Continuar con el cotejo de M2 contra las secciones correspondientes de Parte I y las páginas del PDF, incluyendo modelos, funcionalidades, tablas, pines e imágenes. Mantener separados los hallazgos de M1 ya confirmados y las validaciones de navegador pendientes.
+
+## 12. Cotejo de contenido — Módulo 2 / Parte I (2026-12-07)
+
+**Fuentes cotejadas:** PDF consolidado, páginas 9–13; DOCX Parte I, párrafos 199–395 y tablas 1–5. La comparación textual se apoya en el extracto de fuente y en el contexto OOXML de imágenes. La inspección visual individual de las figuras y etiquetas permanece pendiente.
+
+### Resultados conformes
+- La introducción de Parte II y la clasificación de capacidades/telemetría (PDF p. 9; DOCX párrafos 199–208) se reflejan en la arquitectura de hardware de M2.
+- El apartado de unidades descontinuadas conserva el criterio de reemplazo por modelo vigente y el reporte a Central de Monitoreo y a un superior (PDF p. 9; M2 líneas 97–103).
+- Los modelos GV300W y GV310LAU se identifican correctamente. La web incluye la advertencia sobre la diferencia de rango de alimentación: texto fuente 8–36 V frente a etiquetas de variantes 8–32 V, y exige validar modelo/revisión exactos (M2 líneas 108–120). Esta discrepancia de la fuente está explicitada; no se registra como defecto web.
+- La guía de conexión rápida y las asignaciones principales del conector GV300 se conservan en la lista de pines de M2, incluidos los pines 1–16, sus funciones y la indicación de aislar conductores no utilizados.
+- Las tablas de colores GV58LAU y GV75W mantienen las asignaciones principales de la fuente.
+
+### QA-VIS-005 — Se omiten precauciones específicas del modelo GV58LAU
+- **Módulo/sección:** M2, «Modelo GV58LAU».
+- **Prioridad:** alta.
+- **Estado:** confirmado.
+- **Fuente:** PDF p. 12, precaución del GV58LAU; DOCX Parte I, contexto de GV58LAU e imágenes 9–11.
+- **Web:** `modulos/modulo2.html`, líneas 182–239.
+- **Viewport/navegador:** cotejo textual estático; presentación responsive pendiente.
+- **Evidencia observada:** la fuente indica expresamente que la unidad no cuenta con fusible aéreo y que, en las versiones sin conector, debe conectarse primero la terminal negativa del GPS. La web reemplaza esa advertencia por una indicación genérica de seguir la secuencia del fabricante y no establece una regla universal por color; no conserva la ausencia de fusible aéreo ni la condición específica de las versiones sin conector.
+- **Impacto:** se pierde una precaución particular del modelo y una condición relevante para reconocer la protección del circuito.
+- **Corrección requerida:** conservar la advertencia específica de ausencia de fusible aéreo y la condición de versión sin conector, redactándolas con el alcance exacto de la fuente y sin convertirlas en una regla universal para otras revisiones.
+- **Dependencias o dudas:** validar el alcance de la secuencia de conexión con la ficha técnica/revisión del equipo antes de publicar la redacción final.
+
+### QA-VIS-006 — La instrucción web para GV75W contradice el procedimiento de la fuente
+- **Módulo/sección:** M2, «Modelo GV75W (Waterproof)».
+- **Prioridad:** alta.
+- **Estado:** confirmado; requiere decisión técnica del responsable.
+- **Fuente:** PDF p. 13, precaución GV75W; DOCX Parte I, párrafos 391–395 y tabla 5.
+- **Web:** `modulos/modulo2.html`, líneas 290–300.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la fuente indica cubrir los empalmes contra la humedad y describe una vulnerabilidad de contacto en el conector de fábrica; prescribe empalmar directamente los cables del arnés sin eliminar el conector. La web indica lo contrario como criterio general: no eliminar el conector ni realizar empalmes directos y suspender la instalación para consultar por un reemplazo.
+- **Impacto:** existe una contradicción directa entre dos instrucciones operativas para el mismo modelo; el técnico recibiría indicaciones incompatibles.
+- **Corrección requerida:** no cambiar el procedimiento durante esta auditoría. Solicitar decisión técnica documentada sobre la vigencia y alcance de la instrucción fuente y de la restricción web. No generalizar la decisión a otros modelos o revisiones.
+- **Dependencias o dudas:** confirmación del fabricante o del responsable técnico sobre la vulnerabilidad, la revisión del conector y el método de conexión autorizado.
+
+### QA-VIS-007 — Se añaden especificaciones del GV75W no acreditadas por la fuente cotejada
+- **Módulo/sección:** M2, descripción del modelo GV75W.
+- **Prioridad:** media.
+- **Estado:** confirmado; validación OEM pendiente.
+- **Fuente:** PDF p. 13 y DOCX Parte I, párrafos 391–394.
+- **Web:** `modulos/modulo2.html`, líneas 254–257.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la fuente describe uso en motocicletas, cuatrimotos y vehículos expuestos a la intemperie, con resistencia a humedad, polvo y vibraciones. La web añade «maquinaria pesada» y una clasificación «IP67», que no aparecen en el pasaje fuente cotejado.
+- **Impacto:** se publican usos y una clasificación de protección que pueden interpretarse como especificaciones confirmadas del equipo.
+- **Corrección requerida:** verificar esos datos con documentación oficial del modelo y revisión exactos. Si no existe respaldo OEM, retirar únicamente las afirmaciones añadidas y conservar la descripción original.
+- **Dependencias o dudas:** ficha técnica oficial GV75W y confirmación de variante.
+
+### QA-VIS-008 — La descripción del pin de tierra GV300 pierde el punto de conexión indicado en la fuente
+- **Módulo/sección:** M2, pines comunes de la serie GV300, pin 6.
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** PDF p. 12 y DOCX Parte I, tabla 3: conexión directa al chasis o al borne negativo de la batería.
+- **Web:** `modulos/modulo2.html`, líneas 137–145.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la fuente especifica el punto de conexión; la web resume la indicación como «se conecta a tierra del vehículo» sin conservar los dos puntos fuente.
+- **Impacto:** se pierde precisión en la descripción de la conexión negativa.
+- **Corrección requerida:** restituir la referencia al chasis o al borne negativo de la batería, manteniendo el alcance de la fuente y sin convertirlo en una asignación universal para todos los vehículos.
+- **Dependencias o dudas:** verificar la redacción con el procedimiento de instalación aplicable.
+
+### QA-VIS-009 — Se omite la diferencia entre versiones GV58LAU con y sin conector desmontable
+- **Módulo/sección:** M2, «Modelo GV58LAU».
+- **Prioridad:** media.
+- **Estado:** confirmado.
+- **Fuente:** PDF p. 12 y DOCX Parte I, párrafo 368.
+- **Web:** `modulos/modulo2.html`, líneas 182–185.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la fuente diferencia las versiones iniciales sin conector desmontable de las versiones modernas con arnés directo. La web describe de forma general los cables integrados al chasis, sin conservar esa evolución entre versiones.
+- **Impacto:** el lector puede asumir que todas las revisiones tienen la misma configuración física.
+- **Corrección requerida:** recuperar la distinción por versión y mantener la instrucción de verificar el equipo exacto antes de intervenir.
+- **Dependencias o dudas:** identificar las variantes documentadas en la ficha técnica correspondiente.
+
+### Cobertura visual de M2 — pendiente
+- DOCX Parte I identifica medios para unidades descontinuadas (image3), modelos en uso (image4/image5), GV300 (image6/image7/image8), GV58LAU (image9–image11) y GV75W (image12). M2 contiene figuras y etiquetas relacionadas, pero no se declara equivalencia visual confirmada hasta cotejar cada recurso fuente con la figura web en contexto.
+- Pendiente comparar orden, recorte visible, proporción, nitidez, escala y ubicación de cada figura, además de tablas y etiquetas.
+- El bloque 2.3 de periféricos y 2.4 de CAN/LIN requiere cotejo con las fuentes de sus respectivos contenidos; no se considera cubierto por las páginas 9–13 de Parte I.
+
+## 13. Estado de cobertura de M2
+- **Texto modelos/GV300/GV58LAU/GV75W:** cotejado parcialmente; QA-VIS-005 a QA-VIS-009 registrados.
+- **Figuras, etiquetas, tablas y recortes:** pendientes de cotejo visual individual.
+- **Periféricos y CAN/LIN:** pendiente localizar y cotejar sus fuentes correspondientes.
+- **Pruebas responsive:** pendientes.
+
+## 14. Próximo paso de auditoría
+Continuar con el cotejo de M3 y las fuentes de recepción/identificación del vehículo, manteniendo abiertos los hallazgos de M2 que requieren validación OEM.

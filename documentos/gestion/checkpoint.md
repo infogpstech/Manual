@@ -1,30 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — corrección de image6 (2026-12-07)
-- La revisión directa del HTML confirmó que image6 ya está integrada en M7 como `m7_bomba_fusible_referencia_caja.png`, línea 550.
-- Coincide el tamaño (575,590 bytes) y SHA-256 fuente `21ad0b661a98668812d5ebcf6c46530955c15b3d1bca29ee9beb62956f86b7c6`.
-- Su orden ya es image5 → image6 → image7. Se cancela la inserción duplicada; no se modificó HTML.
-- La nota anterior que decía «sin referencia HTML» queda corregida.
-- Próximo: resolver image5 (marca de agua y procedencia) y confirmar SHA actual de image20/21/30; continuar Beta visual.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — decisión de derechos (2026-12-07)
 - HEAD de inicio: `c5e957a64e2f3fe3e72d1ce5b37e7ad3ad2739f0`.
 - Inspección visual directa: image5 contiene marca de agua ManualsLib; image6 contiene marca de agua RustyAutos.
@@ -520,3 +495,12 @@
 - La posición del glosario al final de M1 es correcta; no se registra como defecto.
 - Auditoría, plan, tareas, Beta y changelog actualizados. No se modificó HTML, CSS, JavaScript ni assets.
 - Próximo: continuar el cotejo de M2 con las secciones correspondientes de Parte I y el PDF; verificar después M1 en Beta móvil/escritorio.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-TEXT — cotejo de modelos y pines (2026-12-07)
+- HEAD de inicio: `312302bccda9878ee9f85f835986ecee19eabcc6`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo textual de M2 con PDF pp. 9–13 y DOCX Parte I, párrafos 199–395. Se revisaron modelos descontinuados, GV300, GV58LAU, GV75W y tablas de pines.
+- Hallazgos QA-VIS-005 a QA-VIS-009: precauciones GV58LAU incompletas; contradicción sobre empalmes GV75W; IP67/maquinaria pesada sin respaldo en el pasaje fuente; detalle de conexión de tierra pin 6 omitido; variantes físicas GV58LAU no diferenciadas.
+- Se conserva como conforme la advertencia sobre discrepancia de tensión 8–36 V en texto y 8–32 V en etiquetas, condicionada a la revisión exacta.
+- Figuras, etiquetas, periféricos y CAN/LIN quedan pendientes de cotejo visual/fuente. No se modificó código ni assets.
+- Próximo: continuar M3 y sus fuentes de recepción/identificación de vehículo.

@@ -10823,3 +10823,30 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 
 
 
+
+
+## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — corrección de image6 (2026-12-07)
+- La revisión directa del HTML confirmó que image6 ya está integrada en M7 como `m7_bomba_fusible_referencia_caja.png`, línea 550.
+- Coincide el tamaño (575,590 bytes) y SHA-256 fuente `21ad0b661a98668812d5ebcf6c46530955c15b3d1bca29ee9beb62956f86b7c6`.
+- Su orden ya es image5 → image6 → image7. Se cancela la inserción duplicada; no se modificó HTML.
+- La nota anterior que decía «sin referencia HTML» queda corregida.
+- Próximo: resolver image5 (marca de agua y procedencia) y confirmar SHA actual de image20/21/30; continuar Beta visual.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

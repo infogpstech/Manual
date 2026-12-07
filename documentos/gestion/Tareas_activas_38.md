@@ -9,13 +9,14 @@
 - **Restricción:** la fase de auditoría no modifica código productivo.
 
 ## P0 — MAN-QA-VISUAL-FUNCIONAL-002: auditoría visual y funcional desde cero
-- **Estado:** ABIERTA; auditoría en curso. Hallazgos confirmados QA-VIS-001 a QA-VIS-004. M1: cotejo de contenido de PDF pp. 5–8/DOCX párrafos 109–182 completado; inspección Beta pendiente.
+- **Estado:** ABIERTA; auditoría en curso. Hallazgos confirmados QA-VIS-001 a QA-VIS-009. M1: texto PDF pp. 5–8/DOCX párrafos 109–182 cotejado. M2: texto de modelos PDF pp. 9–13/DOCX párrafos 199–395 cotejado; visual, periféricos y CAN/LIN pendientes.
 - Comparar el PDF consolidado y las siete partes Word con M1–M10. Mantener M11/M12 como manuales complementarios diferenciados.
 - Revisar contenido, jerarquía, fotografías, iconos, triángulos, infografías, formularios, órdenes, dimensiones, recortes Word, posición, proporción, secuencia, acordeones, navegación, animaciones y videos.
 - **Registro único:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - **Plan formal:** `Plan_MAN-QA-VISUAL-FUNCIONAL-002.md`.
 - **Aclaración editorial obligatoria:** portada independiente; introducción resumida/enlazada en el panel lateral y desarrollada al inicio de M1 después de la portada; tabla de contenido del PDF sustituida por navegación lateral propia; el panel debe seguir la ubicación visible del usuario; glosario al final de los módulos es correcto.
 - **Avance M1:** introducción coincide con PDF p. 5; presaberes cotejados con p. 6; conocimientos y glosario presentan diferencias registradas en QA-VIS-002/003; cambio «Triangulación/Trilateración» en QA-VIS-004. La ubicación final del glosario es correcta. No se identificaron medios fuente en esos pasajes.
+- **M2:** QA-VIS-005/006/007/008/009 registran precauciones GV58LAU omitidas, contradicción de conexión GV75W, especificaciones añadidas sin respaldo, punto de tierra incompleto y diferencia de versiones GV58LAU omitida. Requieren validación/corrección en fase posterior.
 - **Navegación:** QA-VIS-001 confirma por inspección estática que navigation.js actualiza aria-current por hash/popstate, pero no sincroniza el scroll manual. Corrección reservada para la fase posterior.
 - **Restricción:** no modificar código ni recursos productivos durante la auditoría.
 
