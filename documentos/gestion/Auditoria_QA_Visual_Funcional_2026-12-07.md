@@ -981,3 +981,14 @@ Se revisaron las capturas de 320 y 390 px de la tabla 1.4. El contenido permanec
 - **Recomendación para fase posterior:** valorar la reducción del título 1.3 y retirar/reformular únicamente las frases que describen la arquitectura editorial del manual, conservando las referencias internas concretas y toda advertencia técnica necesaria. No modificar el contenido durante la auditoría.
 
 **Nota de alcance:** esta revisión corresponde al contenido editorial y a la navegación de M1. No cierra la comparación gráfica fuente-web pendiente ni habilita M2.
+
+
+### Corrección de trazabilidad de fuentes — PDF y Word originales sí existen en el repositorio
+
+La búsqueda adicional del árbol Git recursivo confirma que los documentos fuente están versionados en la rama de trabajo:
+- PDF consolidado: `documentos/Manual Borrador.pdf` y copia en `documentos/fuentes/Manual Borrador.pdf`, blob `2fb4f9e24421a53108803d5e1a4c140c560a8def`, 13,957,866 bytes.
+- Word Parte I: `documentos/fuentes/Manual Borrador_parte I.docx`, blob `49f85292df0ae2eabe6e7ec538f9025ef462ce84`, 2,213,477 bytes.
+
+**Corrección de alcance respecto a QA-VIS-031:** la anotación anterior sobre que la búsqueda en la biblioteca no recuperó los originales se refería únicamente a la biblioteca personal; no significa que los originales no existan en el repositorio. Los originales están disponibles en GitHub. La limitación real que persiste es la obtención de sus bytes/renderizados en el entorno de inspección: el conector GitHub permite consultar texto, pero rechaza los PDF binarios como UTF-8 y la descarga directa del raw no quedó habilitada en esta sesión. El artefacto de extracción sí contiene texto e inventario de medios, pero no las páginas fuente renderizadas M1. Se continúa buscando un método automatizado/local que use los archivos ya versionados, sin pedir intervención al responsable y sin modificar el manual ni las fuentes.
+
+No se debe volver a afirmar que los documentos fuente faltan del repositorio. Mantener pendiente únicamente el renderizado de PDF pp.5–8 y páginas Word que contienen Parte I párrs.109–182 para completar el cotejo visual lado a lado.
