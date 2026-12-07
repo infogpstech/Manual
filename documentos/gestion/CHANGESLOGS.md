@@ -2151,3 +2151,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró que los avisos «REGLA DE FUSIBLES» e «Importante: la ubicación no es universal» comparten el mismo icono de advertencia; queda pendiente confirmar su clasificación frente a la convención general del manual.
 - Se inspeccionaron los artefactos Pages y de extracción, además de la biblioteca de archivos: no se recuperaron los renders fuente PDF pp.5–8 ni páginas Word Parte I 109–182.
 - Se mantiene la comparación visual fuente-web pendiente sin sustituir las fuentes por presentaciones. No se modificó el manual ni los documentos fuente.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-033 — tabla M1 móvil
+- Se confirmó que la tabla 1.2.10 se comprime en 320/390 px, con fragmentación excesiva de palabras y filas altas. El hint de scroll aparece sin overflow horizontal real.
+- Causa observada en la estructura actual: el wrapper no usa la variante `.table-scroll--wide` a la que CSS aplica ancho mínimo de 520 px.
+- Se registra el hallazgo sin corregir código. La tabla es complemento web; no existe en los pasajes fuente M1 cotejados.
