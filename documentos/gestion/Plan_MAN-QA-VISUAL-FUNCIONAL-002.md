@@ -194,3 +194,9 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - El hint de desplazamiento se muestra, pero no se detecta overflow del documento. El wrapper carece de clase `.table-scroll--wide`, única variante a la que CSS aplica `min-width:520px`.
 - Registrar como defecto responsive de un complemento web, no como omisión de la fuente M1. En implementación futura, usar ancho mínimo/scroll real y condicionar el hint al overflow.
 - No modificar código durante auditoría. Próximo: revisar la tabla del glosario a 320/390 px y seguir manteniendo M1 abierto.
+
+
+## Actualización visual de QA-VIS-029 y glosario
+- Capturas CI M1 confirman alineación izquierda del propósito en 390 y 1440 px; QA-VIS-029 queda confirmado también visualmente frente a la norma de justificación.
+- Tabla 1.4 revisada a 320/390 px: sin recorte lateral aparente; texto envuelto en varias líneas. No se eleva un hallazgo separado en esta pasada; mantener observación para cotejo con render Word/PDF.
+- No modificar CSS ni tablas durante auditoría.
