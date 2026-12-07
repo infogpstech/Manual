@@ -1960,3 +1960,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Addendum de auditoría: inventario actual de 66 acordeones en M1–M12, cero activos al cargar; el avance automático previo no cubre la apertura inicial. Se registró F-020. README.txt mantiene 18 secciones con todas las casillas [x] pese a tareas abiertas; se registró F-021.
 
 - Se formalizó el plan de fase `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`; el único archivo de auditoría continúa siendo `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`. No se modifica código.
+
+- Addendum de estado heredado: se incorporó a la auditoría y al registro maestro el resumen de triage textual de Partes I–VII. Se distingue expresamente el cierre textual de la paridad visual, que continúa abierta.

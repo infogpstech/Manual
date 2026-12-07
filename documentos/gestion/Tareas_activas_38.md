@@ -50,7 +50,7 @@
 - Revisar la discrepancia de orden F29/RY02 Ford Territory: PDF presenta F29 antes de RY02; M7 presenta RY02 antes de F29. Confirmar directamente en el DOCX antes de decidir la secuencia.\n- Reconciliar estados antiguos antes de cerrar tareas.
 - **Estado:** ABIERTA; prioridad alta.
 
-## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
+## Estado consolidado de triage heredado\n- Parte I: triage textual completado; dos validaciones técnicas pendientes.\n- Parte II: ocho candidatos revisados; omisiones puntuales migradas; cotejo visual de formularios/órdenes pendiente.\n- Parte III: 91 candidatos revisados; 13 medios sin coincidencia perceptual cercana y Beta pendiente.\n- Parte IV: 20 candidatos de omisión y 62 adicionales revisados; algunos recursos bloqueados por falta de validación OEM.\n- Parte V: triage textual y 31 medios clasificados; playback y escala visual pendientes.\n- Parte VI: triage textual completado; 25 medios/30 referencias, 21 medios por cotejar y recortes Word pendientes.\n- Parte VII: 231 candidatos textuales triados; un bloque retenido por privacidad; cotejo gráfico pendiente.\n- Estos cierres textuales no cierran la paridad visual ni la migración integral.\n\n## P2 — MAN-M7-QR-PLAYBACK-001: reproducción audiovisual
 - Confirmar Play y salida real de video/audio de cuatro IDs únicos usados en seis reproductores M7.
 - Revisar enlaces alternativos y viewports 360/390/768/1024/1366 px.
 - **Estado:** integración estática completada; playback manual pendiente.

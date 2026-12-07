@@ -1295,3 +1295,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 - [ ] Confirmar estado inicial de acordeones en M1–M12: 66 botones, ninguno activo en HTML; validar apertura contextual sin hash y con hash.
 - [ ] Revisar `README.txt`: no debe presentar todas las tareas históricas como completadas mientras el registro maestro tenga pendientes.
+
+- [ ] Cerrar la revisión visual de los 13 medios de Parte III sin coincidencia perceptual cercana; confirmar si son equivalentes, faltantes o exclusiones justificadas.
+- [ ] Verificar los recursos gráficos de Parte VII y documentar el estado del único bloque retenido por privacidad.
+- [ ] Confirmar las dos validaciones técnicas pendientes de Parte I sin inferir modelo o comportamiento.

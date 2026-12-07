@@ -263,3 +263,23 @@ La inspección de las hojas de contacto de medios de Parte V (31 recursos) y Par
 - **Impacto:** el README puede dar una impresión incorrecta de cierre y contradice el registro de tareas vigente.
 - **Corrección requerida:** después de cerrar la auditoría, actualizar el README para describir el estado real o convertir el checklist en un resumen de alcance sin marcar como terminadas actividades que aún están abiertas. `Tareas_activas_38.md` queda como registro maestro de estado.
 
+
+
+## 5B. Estado heredado de paridad textual por parte — reconciliado con auditorías previas
+
+La siguiente tabla resume el estado de los triages ya documentados. Estos cierres son de candidatos textuales, no equivalen a paridad visual ni a aceptación Beta:
+
+| Parte | Estado textual documentado | Pendiente relevante para esta auditoría |
+|---|---|---|
+| I | Triage completado; 52 candidatos automáticos revisados; 1 omisión migrada a M10 | 2 validaciones técnicas (GV50Lau/GV58LAU y referencia de probadores); cotejo visual de recursos |
+| II | 8 candidatos revisados; omisiones puntuales de recepción/interacción migradas | Verificar formularios, órdenes e imágenes en su tamaño/posición de fuente |
+| III | 91 candidatos revisados; 4 ampliaciones migradas y 2 retenidas por conflicto técnico | 13 medios sin coincidencia perceptual cercana; cotejo individual de recursos y Beta |
+| IV | 20 candidatos POSIBLE_OMISION y 62 candidatos adicionales revisados; algunos bloqueados por falta de modelo/diagrama | Cotejo visual de secuencias y figuras; no generalizar recursos bloqueados |
+| V | 24 candidatos POSIBLE_OMISION y 35 de paráfrasis revisados; 31 medios clasificados como integrados/equivalentes/repetidos o excluidos justificadamente | Playback de QR reemplazados, tamaño de iconos y verificación final de las exclusiones por marca de agua |
+| VI | Triage textual completado; 25 medios únicos y 30 referencias contextuales en extracción selectiva | 21 medios restantes por cotejar; recortes Word, marcos y validación OEM/licencias |
+| VII | 231/231 candidatos textuales triados; 230 cubiertos/migrados o clasificados y 1 retenido por privacidad | Cotejo gráfico y resolución documentada del único bloque retenido |
+
+Fuentes de este resumen: `Auditoria_MAN-PARIDAD-PARTE-I-001.md` a `Auditoria_MAN-PARIDAD-PARTE-VII-001.md`, `Auditoria_MAN-MIGRACION-INTEGRAL-PDF-DOCX-001.md` y matrices de imágenes. Los estados deben contrastarse con la rama actual antes de cerrar una tarea.
+
+**Regla:** la cobertura textual no prueba que la imagen correspondiente esté presente, en su recorte correcto, con tamaño/posición fieles. Del mismo modo, un medio presente no prueba que el procedimiento textual esté completo.
+
