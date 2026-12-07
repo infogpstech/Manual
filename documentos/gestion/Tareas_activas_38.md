@@ -95,3 +95,11 @@
 - Se incorporó expresamente la aclaración de estructura editorial: glosario al final; introducción breve en el panel lateral y completa al inicio de M1; navegación lateral propia en sustitución de la tabla de contenido del PDF.
 
 - QA estático M7: todas las rutas locales de las 53 imágenes comprobadas existen; seis reproductores con cuatro IDs; sin anclas rotas ni IDs duplicados. Las referencias repetidas quedan sujetas a cotejo contextual, no se eliminan durante auditoría.
+
+
+### Continuidad MAN-QA-VISUAL-FUNCIONAL-002 — corrección de secuencia (2026-12-07)
+- Se verificó que el informe vigente contiene cotejos textuales M1–M6 en orden, pero sus cierres visuales/funcionales siguen pendientes; M7 solo tiene inventario estructural/estático y no comparación completa PDF/DOCX.
+- Se establece una puerta de avance estricta: completar primero todos los pendientes de M1, después M2 y así consecutivamente. No se inicia el siguiente módulo mientras el anterior tenga secciones o recursos sin clasificar.
+- Próxima acción: retomar M1 y completar imágenes/medios, secuencia, tablas/formularios si existen, navegación, interacción y responsive. Los hallazgos existentes se conservan y no se duplican.
+- M8–M10 no iniciados en esta auditoría. M11/M12 siguen como manuales complementarios separados.
+- Restricción vigente: sin cambios de HTML/CSS/JS/assets durante auditoría.
