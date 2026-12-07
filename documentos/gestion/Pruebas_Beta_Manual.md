@@ -1122,3 +1122,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que la continuidad solo se pruebe con el circuito desenergizado.
 - [ ] Confirmar que se sustituya por el mismo formato y capacidad; sin puentes ni mayor amperaje.
 - [ ] Revisar legibilidad en móvil y escritorio.
+
+
+### MAN-PARTE-III-M6-DISASSEMBLY-001 — desmontaje y reensamble
+- [ ] Confirmar que M6 indique revisar tapas y tornillos alrededor de manijas, portavasos y accesorios.
+- [ ] Confirmar que la orientación y posición original de piezas, clips y tornillos pueda documentarse mediante fotografías cuando sea necesario.
+- [ ] Verificar que la advertencia sobre lubricantes genéricos se mantenga y no recomiende aerosoles de forma universal.
+- [ ] Revisar legibilidad de M6 §6.2 y §6.5 en móvil y escritorio.

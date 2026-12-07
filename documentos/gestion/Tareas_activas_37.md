@@ -257,3 +257,15 @@ Base protegida: `main` (NO MODIFICAR).
 - **Auditoría:** `Auditoria_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md`.
 - **Plan:** `Plan_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md`.
 - **Estado:** pendiente de identificar el probador exacto; no bloquea el triage de otras partes.
+
+
+## MAN-PARTE-III-M6-DISASSEMBLY-001 — completar detalles del desmontaje
+- **Fuente:** Parte III, párrafos 175–177 (candidatos 92–94 del informe Word→HTML).
+- **Destino:** M6 §§6.2 y 6.5.
+- **Hallazgo:** falta especificar manijas/portavasos al localizar tapas y tornillos, conservar orientación/posición original de piezas y fotografiar paneles, clips y tornillos para el reensamble.
+- **Cobertura existente:** M6 ya contempla tornillos ocultos, liberación gradual de clips, fotografía de orientación de conectores y almacenamiento ordenado.
+- **Backup exacto M6:** blob `a5fc86155170e2c22e2f5e6087f539d6146df82d`.
+- **Auditoría:** `Auditoria_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
+- **Plan:** `Plan_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
+- **Discrepancia relacionada:** Parte III, párrafo 172 sugiere lubricante en aerosol para clips rígidos; M6 prohíbe lubricantes genéricos. No añadirlo como recomendación general sin identificar producto compatible.
+- **Estado:** auditoría y plan completados; implementación pendiente.

@@ -1787,3 +1787,13 @@
 - No migrar sin marca/modelo y ficha técnica del instrumento.
 - Auditoría y plan: `Auditoria_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md` y `Plan_MAN-PART-I-DIGITAL-TESTER-LED-VALIDATION-001.md`.
 - El triage de otras partes continúa.
+
+
+## MAN-CP-MAN-PARTE-III-M6-DISASSEMBLY-001 — inicio de implementación (2026-12-06)
+- HEAD auditado: `89f906966e5e0b827c7e98aaefda6db20958d836`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Fuente: Parte III, párrafos 175–177; candidatos 92–94. Destino M6 §§6.2 y 6.5.
+- Respaldo exacto M6: blob `a5fc86155170e2c22e2f5e6087f539d6146df82d`.
+- Omisiones: localización de tapas/fijaciones alrededor de manijas y portavasos; registro de orientación/posición de piezas; fotografías de paneles, clips y tornillos.
+- Párrafo 172: sugerencia de lubricante en aerosol en conflicto con la prohibición vigente de lubricantes genéricos; no generalizar.
+- Auditoría: `Auditoria_MAN-PARTE-III-M6-DISASSEMBLY-001.md`; plan: `Plan_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
+- Próximo: aplicar únicamente las dos ampliaciones textuales, comparar contra backup y realizar Code Review focalizado.

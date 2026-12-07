@@ -1670,3 +1670,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — validación pendiente de probador digital LED
 - Se abre revisión de la afirmación de Parte I sobre la función interna del diodo LED en probadores digitales. No se incorporará como característica universal sin identificar el modelo exacto y su ficha técnica.
 - La discrepancia GV50Lau/GV50LAU se agrupa con la validación de modelo ya abierta.
+
+
+## 2026-12-06 — MAN-PARTE-III-M6-DISASSEMBLY-001 (auditoría)
+- Se identifican omisiones puntuales en M6: localización de fijaciones alrededor de manijas/portavasos y registro de orientación/posición/fotografías de piezas durante el desmontaje.
+- Se registra la discrepancia sobre lubricante en aerosol para clips rígidos; se mantiene la precaución actual de no usar lubricantes genéricos.
