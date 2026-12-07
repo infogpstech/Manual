@@ -1,0 +1,29 @@
+# Auditoría MAN-PARTE-IV-IGNITION-CUT-001 — ubicación y figuras del corte de ignición
+
+- Fecha: 2026-12-07.
+- Rama: `redesign/manual-ux-2026-11-30`; base protegida `main`.
+- Fuente: `documentos/fuentes/Manual Borrador_parte IV.docx`, blob Git `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- Destino: M7, procedimiento de identificación y corte de ignición en vehículos con llave.
+- Evidencia de extracción: artefacto `fuentes-texto-trazabilidad`, run `47740334163`; cotejo de texto fuente→HTML y del manifiesto de assets.
+
+## Hallazgos confirmados
+
+1. Parte IV, párrafo 229: indica una distancia mínima de 20 cm desde el conector más cercano para realizar el corte y facilitar la instalación, reduciendo el riesgo de dañar el arnés original. M7 no contiene la medida ni una indicación equivalente.
+2. Parte IV, párrafo 230: describe como ubicaciones alternativas el reverso de la fusilera de cabina, detrás del clúster, detrás del radio o del módulo de control del aire acondicionado. M7 contiene orientación general, pero no conserva completa esta lista dentro del procedimiento de corte.
+3. Parte IV, párrafo 232: contiene la figura original `image34.png` (998,173 bytes; SHA-256 `3cd143097b273cb310b0b3bec7cfd439eaca4874274f17470079cf67ed53080f`), asociada a la separación respecto del switch y a la identificación de los extremos.
+4. Parte IV, párrafo 265: documenta el caso Ford Escape 2013–2019 con llave y tres posibles zonas de localización del conductor de ignición: switch, detrás del módulo de control del clima y fusilera detrás de la guantera. M7 no contiene este ejemplo.
+5. El mismo párrafo contiene la figura original `image36.png` (702,303 bytes; SHA-256 `83fd187790f3114fe0bed1dddabea66bf84fe6fec4fa9c811db87f573b1796d4`).
+
+## Inspección del módulo y riesgos
+
+- M4 blob actual: `2a677c59a1dca8d718e3c08489de54f5ebc740e0`.
+- M7 blob actual: `7e26eaa46f3e4274d2f0d4ddae6a77103a74e1b6`.
+- Búsqueda literal en M4/M7: no aparecen «20 cm», «distancia mínima de 20» ni «Ford Escape 2013».
+- El texto de Parte IV también contiene una prueba de corte con motor encendido y asignaciones de relé 30/87a. No se incorporan en esta tarea como procedimiento general: requieren auditoría técnica específica y no son necesarias para conservar el criterio de ubicación ni el ejemplo visual.
+- La figura image34 debe revisarse para identificar qué detalles muestra; image36 debe confirmarse como figura contextual del Ford Escape. No se insertará ninguna figura antes de verificar sus bytes, dimensiones, contenido y equivalencia con assets actuales.
+
+## Respaldo y estado
+
+- Backup previo del workflow de extracción: se crea como blob Git antes de modificar el workflow.
+- No se modifican todavía M4 ni M7.
+- **Resultado:** dos brechas textuales/visuales confirmadas; inspección de los binarios originales pendiente.

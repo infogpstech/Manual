@@ -1737,3 +1737,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-DOCX-NONSTANDARD-OOXML-003
 - Se actualiza `Tareas_activas.md` para resolver la referencia WDP pendiente de Parte II mediante el contexto OOXML recuperado.
 - Se confirma la integración de tres medios WDP únicos en M7 y la exclusión justificada de duplicados/formularios; Beta visual continúa pendiente.
+
+
+## 2026-12-07 — MAN-PARTE-IV-IGNITION-CUT-001 (auditoría inicial)
+- Se registran dos brechas textuales en M7: distancia de 20 cm desde el conector y ejemplo Ford Escape 2013–2019.
+- Se identifican dos figuras originales de Parte IV por tamaño y SHA-256; su inspección visual queda pendiente.
+- No se modifica M4 ni M7 durante esta fase.

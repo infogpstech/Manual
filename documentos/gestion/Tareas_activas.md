@@ -2078,3 +2078,14 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Cerrar los 231 candidatos automáticos de Parte VII mediante revisión humana.
 - [ ] Completar trazabilidad textual y gráfica de las 14 fuentes.
 - **Estado:** migración integral ABIERTA; prioridad actual, información faltante confirmada y discrepancias OEM.
+
+## MAN-PARTE-IV-IGNITION-CUT-001 — completar ubicación y figuras del corte de ignición
+- **Fuente:** `Manual Borrador_parte IV.docx`, blob Git `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- **Destino:** M7, apartado de identificación y corte de ignición con llave.
+- **Brechas confirmadas:** el módulo no conserva la distancia mínima de 20 cm respecto del conector más cercano; tampoco contiene el ejemplo Ford Escape 2013–2019 con llave ni sus dos figuras originales de Parte IV.
+- **Medios fuente:** `word/media/image34.png` (998,173 bytes; SHA-256 `3cd143097b273cb310b0b3bec7cfd439eaca4874274f17470079cf67ed53080f`, contexto párrafo 232) y `word/media/image36.png` (702,303 bytes; SHA-256 `83fd187790f3114fe0bed1dddabea66bf84fe6fec4fa9c811db87f573b1796d4`, contexto párrafo 277).
+- **Auditoría:** `Auditoria_MAN-PARTE-IV-IGNITION-CUT-001.md`.
+- **Plan:** `Plan_MAN-PARTE-IV-IGNITION-CUT-001.md`.
+- **Alcance inicial:** extraer y revisar visualmente ambos binarios; confirmar equivalencias actuales; integrar únicamente los originales exclusivos junto al texto correspondiente. No alterar/recrear/recortar los archivos fuente.
+- **Restricciones:** no migrar como procedimiento genérico la prueba de corte con motor encendido ni el pinout de relé 30/87a sin revisión técnica específica. No extrapolar el ejemplo Ford Escape a otros modelos/años.
+- **Estado:** auditoría inicial completada; extracción visual selectiva pendiente.

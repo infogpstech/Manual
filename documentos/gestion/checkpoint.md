@@ -1908,3 +1908,13 @@
 - Los tres WDP únicos aprobados están presentes en assets y M7; las relaciones restantes tienen decisión de integración o exclusión documentada.
 - Se actualiza `Tareas_activas.md` para cerrar la brecha de trazabilidad/migración binaria; no se marca Beta visual como completada.
 - Próxima prioridad normativa: continuar la migración y cotejo de contenido fuente pendiente de las 14 fuentes; mantener la auditoría visual global para después de completar esa migración.
+
+
+## MAN-CP-MAN-PARTE-IV-IGNITION-CUT-001 — inicio de auditoría (2026-12-07)
+- HEAD de inicio: `027a304c6db310611b6504ddfff9e53deaca5234`; rama de trabajo `redesign/manual-ux-2026-11-30`.
+- `main` protegida y sin modificaciones.
+- Se verificó el DOCX Parte IV: blob Git `8cd3a2a4a845585b8d93b209df58bc72fbb9642e`.
+- Brechas confirmadas: distancia de 20 cm desde el conector más cercano (párrafo 229), ubicaciones alternativas (párrafo 230) y ejemplo Ford Escape 2013–2019 (párrafo 265).
+- Dos figuras originales por inspeccionar: image34.png (998,173 bytes; SHA-256 `3cd143097b273cb310b0b3bec7cfd439eaca4874274f17470079cf67ed53080f`) e image36.png (702,303 bytes; SHA-256 `83fd187790f3114fe0bed1dddabea66bf84fe6fec4fa9c811db87f573b1796d4`).
+- M7 no contiene actualmente los textos «20 cm» ni «Ford Escape 2013»; no se modifica M7 en esta fase.
+- Próximo: extracción selectiva, inspección visual de los dos binarios y cotejo de duplicados antes de integrar.
