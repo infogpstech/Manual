@@ -32,3 +32,11 @@ Auditoría inicial completada; inspección visual e integración pendientes.
 - Se integrará después de la precaución existente, con pie que exige diagrama OEM e instrumento compatible.
 - Se excluye la asignación genérica +12 V/30/87a y cualquier prueba de corte con motor encendido.
 - Backup M7: blob `da8dc21d7e45ad5a91cf29ed6835beff04c04bb2`.
+
+## Inspección visual de image35 — 2026-12-07
+- La imagen original es una fotografía horizontal (1280 × 572 px) de un probador de línea aplicado a un conductor dentro del arnés, con la punta iluminada.
+- El contexto OOXML confirma su asociación con el paso posterior a separar y aislar los extremos (párrafo 263).
+- Tamaño (1,026,898 bytes) y SHA-256 coinciden con el DOCX; se conserva el PNG original, sin recorte, conversión ni recomposición.
+- No se considera que la fotografía determine por sí sola la función o el lado de cada extremo. Se excluye el mapeo genérico +12 V/terminales 30 y 87a del texto fuente; se mantiene la identificación condicionada al diagrama OEM y al instrumento/procedimiento autorizado.
+- No se detecta una equivalencia visual directa en el bloque de corte de ignición M7.
+- Backup exacto M7 antes de integrar: blob da8dc21d7e45ad5a91cf29ed6835beff04c04bb2.

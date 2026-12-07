@@ -14,3 +14,10 @@
 - Script `scripts/integrar_parte_iv_cut_ends_m7.py` valida blob DOCX, backup M7, tamaño y SHA-256; inserta la figura una sola vez y actualiza registros.
 - Workflow compila el script y lo ejecuta solo con `[part-iv-image35-only]`.
 - El pie impide inferir función/polaridad del cable a partir de la fotografía.
+
+## Resultado de implementación — 2026-12-07
+- Integrada la fotografía PNG original image35 en M7, inmediatamente después de la precaución de separación y aislamiento.
+- Se conserva la composición completa de 1280 × 572 px y los bytes originales; SHA-256 verificado.
+- El pie aclara que la imagen es ilustrativa y no determina por sí sola la función del conductor.
+- No se migra el mapeo universal de +12 V/terminales 30/87a ni se incorporan pruebas con motor encendido.
+- Revisión visual Beta en móvil/escritorio pendiente.

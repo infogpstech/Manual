@@ -2024,3 +2024,11 @@
 - El push `8013ea3150c272eb7a6fcb7740c080defb334dbb` no disparó el workflow de extracción: el nuevo integrador estaba en py_compile y en los pasos, pero faltaba en el filtro `paths`.
 - Se añade `scripts/integrar_parte_iv_cut_ends_m7.py` al filtro de rutas para que el próximo push active la ejecución aislada.
 - No se modifica el código funcional del integrador.
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — implementación (2026-12-07)
+- M7 backup exacto: blob da8dc21d7e45ad5a91cf29ed6835beff04c04bb2.
+- image35 inspeccionada: fotografía de probador de línea sobre conductor de arnés, 1280 × 572 px.
+- Tamaño 1,026,898 bytes y SHA-256 ebf07867cc7bbbdf62e6c3401a43676f944209d3c565cd81ed63413d65edd72f verificados contra DOCX.
+- Figura original integrada en M7 después de la precaución de separación/aislamiento, con alt y pie contextualizados.
+- No se migra asignación universal +12 V/30/87a ni prueba con motor encendido.
+- Pendiente: Code Review/diff y Beta visual móvil/escritorio.

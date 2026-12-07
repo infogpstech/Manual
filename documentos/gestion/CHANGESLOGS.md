@@ -1800,3 +1800,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (integrador preparado)
 - Se incorpora integrador idempotente para publicar el PNG original image35 en M7, con controles de blob fuente/M7 y SHA-256.
 - El workflow incluye compilación del script y ejecución selectiva, sin activar otros integradores.
+
+## 2026-12-07 — MAN-PARTE-IV-CUT-ENDS-001 (integración)
+- M7 incorpora la fotografía original image35 de un probador de línea aplicado al arnés, con alt y pie que condicionan su interpretación al diagrama OEM y al procedimiento autorizado.
+- PNG conservado sin transformación; tamaño y SHA-256 verificados.
+- No se publica el mapeo genérico +12 V/30/87a de la fuente.
+- Beta visual móvil/escritorio pendiente.

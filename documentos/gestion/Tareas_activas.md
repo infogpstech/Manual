@@ -2156,3 +2156,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 
 
 - Nota de ejecución: el push de activación anterior no disparó el workflow de extracción por el filtro de rutas; se prepara un push que incluye el script para ejecutar el paso selectivo.
+
+### Cierre MAN-PARTE-IV-CUT-ENDS-001 — figura e identificación contextual
+- [x] Inspeccionar image35 y confirmar que muestra un probador de línea sobre un conductor del arnés.
+- [x] Verificar tamaño y SHA-256 del PNG original contra el DOCX.
+- [x] Integrar la figura completa en M7, después de la precaución de separación/aislamiento.
+- [x] Añadir alt y pie que impiden interpretar la imagen como identificación universal del conductor.
+- [x] Excluir la asignación genérica +12 V/30/87a y pruebas con motor encendido.
+- [ ] Revisión visual Beta móvil/escritorio.
+- Estado: figura original integrada; verificación de código pendiente y Beta visual pendiente.
