@@ -176,3 +176,14 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - La ejecución corresponde al commit 77d4caf; la comparación Git con HEAD actual confirma que después solo cambiaron documentos de gestión/históricos, no el manual productivo.
 - Falta el render de PDF pp.5–8 y de las páginas Word correspondientes a Parte I párrs.109–182. Por tanto, queda pendiente la comparación visual fuente-web; no declarar paridad ni PASS.
 - Continuar buscando alternativas de renderizado local/automatizado de las fuentes, sin pedir al responsable archivos ni intervención y sin modificar el manual o las fuentes.
+
+
+## QA-VIS-032 — clasificación de avisos M1
+- En el render web, el aviso «Importante: la ubicación no es universal» y «REGLA DE FUSIBLES» utilizan el mismo triángulo amarillo `warning_icon.png`.
+- Mantenerlo como cuestión pendiente de clasificación: las fuentes M1 no contienen una figura equivalente para confirmar el tratamiento. Comparar con la convención de triángulos de nota importante y advertencia en otras partes del manual.
+- No cambiar recursos ni CSS durante la auditoría.
+
+## Búsqueda adicional de fuentes visuales M1
+- El artefacto GitHub Pages del HEAD actual no contiene PDF/DOCX fuente. El artefacto de extracción contiene texto y medios, y renders PDF selectivos únicamente de páginas 41, 42, 67, 68, 72 y 73; no hay renders M1.
+- La búsqueda de los dos nombres fuente exactos en la biblioteca de archivos no recuperó los originales. No sustituirlos por presentaciones o manuales complementarios.
+- Continuar el cotejo M1 con evidencia disponible y mantener pendiente la paridad visual fuente-web. M1 abierto; M2 bloqueado.
