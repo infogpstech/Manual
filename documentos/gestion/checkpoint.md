@@ -1,29 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-REPO-STATE-042 (2026-12-07)
-- Verificación final de ramas por GitHub API: rama de trabajo HEAD 6f663e3753f88c700d8604d3a40f6f6f4aa3742b; `main` HEAD 9371492ebe968f9b4f6913d1d6f5e319c5e063e9, sin cambios realizados. La API informa `protected=false` tanto para la rama de trabajo como para `main`; aunque la instrucción del responsable es tratar `main` como protegida y no modificarla, la protección técnica no aparece activada en GitHub. No cambiar configuración sin autorización.
-- El repositorio no contiene `README.md` en la raíz; el documento existente es `README.txt`, que se consultó para arquitectura y checklist.
-- Estado de los renders: run 47893102337 SUCCESS (PDF pp.5–8/Word Parte I); run 47894752310 SUCCESS (PDF pp.32–33/Word Partes III/VI/VII). QA-VIS-039 y QA-VIS-040 registrados. M1 abierto; M2 bloqueado.
-
-
-## MAN-CP-MAN-DEV-BLOCKER-LOG-001-043 (2026-12-07)
-- Se crea documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md con procedimiento acumulativo e incidentes BLK-001 a BLK-004.
-- BLK-001 CRC DOCX: RESUELTO con extracción directa de word/document.xml mediante zipfile/lxml + LibreOffice/PyMuPDF; run 47893102337 SUCCESS.
-- BLK-002 workflow eléctrico sin ejecución: RESUELTO integrando el job al workflow M1 conocido; run 47894752310 SUCCESS.
-- BLK-003 README.md ausente: RESUELTO para lectura usando README.txt.
-- BLK-004 API informa protected=false en main y rama de trabajo: PARCIAL; main permanece intacta, no se cambia configuración sin autorización.
-- Se agrega regla de continuidad en Normas_repositorio.md. NORMAS_DESARROLLO.md no se modifica por prohibición expresa.
-- Continuación M1: inspección de modulos/modulo1.html identifica dos avisos con warning_icon.png amarillo; QA-VIS-041 registra clasificación contextual pendiente. No hay cambios productivos.
-- Próximo: cerrar clasificación de avisos, responsive de tablas, navegación/acordeones y QA-VIS-024/025. M1 abierto; M2 bloqueado.
-
-
-## MAN-CP-MAN-DEV-BLOCKER-LOG-001-M1-CONTINUITY-044 (2026-12-07)
-- Registro de bloqueos y norma de continuidad creados en commit 9ee632db21294600ec7917e0915db815a4f68bc5.
-- Se documentan BLK-001 a BLK-004 y la regla de diagnosticar, cambiar método y continuar tareas independientes sin simular resultados.
-- Continuación M1: inspección de modulo1.html líneas 235–243 y 302–305; QA-VIS-041 separa el cuestionamiento Add-a-Fuse de la nota de ubicación. Sin cambios productivos.
-- Siguiente: revisión de avisos, responsive, acordeones/navegación y QA-VIS-024/025. M1 abierto; M2 bloqueado.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-041-045 (2026-12-07)
 - Se agregó QA-VIS-041 al informe único: ambos avisos de M1 1.2 usan triángulo amarillo; «REGLA DE FUSIBLES» queda vinculado a QA-VIS-024 y la nota de ubicación requiere clasificación por consecuencia, no por el rótulo «Importante».
 - Evidencia: modulos/modulo1.html líneas 235–243 y 302–305; capturas web M1 desktop 1440 y móvil 390 ya inspeccionadas en el bloque QA-VIS-040.
