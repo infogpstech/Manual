@@ -840,3 +840,23 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 **Clasificación:** cotejo fuente-web conforme en el contenido base; ampliaciones presentes que requieren validación de alcance. No se confirma omisión de contenido fuente ni necesidad de retirar ampliaciones. No se modificó HTML, CSS, JavaScript ni assets.
 
 **Limitación de validación externa:** no hay herramienta de consulta web externa disponible en esta conexión. No se atribuyen estas observaciones a fuentes externas ni se declaran verificadas externamente; quedan como consultas técnicas pendientes con el responsable/fuentes de fabricante.
+
+
+### QA-VIS-028 — tablas, advertencias y revisión estática funcional M1 (2026-12-07)
+**Elementos:** tabla de ubicaciones 1.2.10, tabla de glosario 1.4, dos iconos `warning_icon.png`, `main.js`, `navigation.js`, `image-layout.js` y reglas CSS relacionadas.
+
+**Cotejo de contenido y recursos:**
+- La tabla de ubicaciones 1.2.10 es material explicativo complementario; no existe una tabla equivalente en PDF p.6 ni DOCX Parte I párrs.114–138. Las siete filas expresan ubicaciones habituales orientativas y se acompañan de una advertencia de variación por marca/modelo/año. No se marca como omisión ni como sustitución de una figura fuente.
+- La tabla del glosario corresponde al bloque 1.4 cotejado en QA-VIS-003. Sus definiciones todavía requieren recuperar los detalles fuente listados allí; el hecho de que use scroll no altera ese resultado editorial.
+- Los dos usos de `warning_icon.png` son iconos de advertencia (triángulo con exclamación), no figuras didácticas ni fotografías. CSS define 34×34 px y `object-fit:contain`; mantener la clasificación como icono.
+- La advertencia de 1.2.10 sobre ubicaciones no universales es coherente con el carácter orientativo de la tabla. La regla «Use siempre Add-a-Fuse» permanece cuestionada en QA-VIS-024: no está respaldada por las fuentes principales y no debe convertirse en regla universal sin validación específica.
+
+**Revisión estática de interacción/accesibilidad:**
+- `main.js`: los cuatro botones de acordeón se inicializan con `aria-expanded` y `aria-controls`; el botón nativo conserva activación por teclado; los enlaces con fragmento abren el panel asociado. Existe comportamiento de apertura progresiva del siguiente acordeón al avanzar por el contenido; su efecto real de desplazamiento no puede aprobarse sin navegador.
+- `navigation.js`: crea índice por módulo y enlaces a acordeones, carga índice de búsqueda de forma asíncrona, y gestiona apertura/cierre del panel móvil, Escape, foco inicial/restauración y ciclo de Tab. La consulta de búsqueda permanece deshabilitada hasta finalizar la carga del índice, comportamiento previsto por el código.
+- `image-layout.js`: agrupa secuencias de imágenes y clasifica figuras individuales según proporción/contexto. M1 no contiene bloques `.img-container` en los pasajes revisados, por lo que no hay una transformación de figuras que verificar en este módulo.
+- CSS: acordeones a ancho completo, foco visible, paneles con padding responsive, contenedores de tablas con desplazamiento horizontal y breakpoint de navegación móvil/escritorio. No se encontraron declaraciones duplicadas de los bloques principales de navegación en el rango inspeccionado.
+
+**Limitación de prueba:** se comprobó que existe Chromium en el entorno, pero no fue posible cargar el sitio remoto en el navegador headless (la carga agotó el tiempo de espera); tampoco existe copia local del sitio en el entorno de ejecución. No se capturaron screenshots ni se probaron interacciones reales. Viewports 360/390/768/1366 px, scroll táctil, foco real y apertura progresiva siguen pendientes. No declarar PASS visual/funcional.
+
+**Resultado:** cotejo de tablas/avisos y revisión estática de la lógica M1 documentados. M1 continúa abierto por diferencias editoriales QA-VIS-002/003, validaciones técnicas QA-VIS-024/025/026/027 y prueba visual/funcional real. No se modificó HTML/CSS/JS/assets.
