@@ -2163,3 +2163,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Las capturas Chromium M1 confirman alineación izquierda del bloque «Propósito del manual» a 390 y 1440 px, frente a la norma de texto justificado.
 - La tabla de glosario se revisó en 320/390 px sin recorte lateral aparente; se mantiene observación de legibilidad sin nuevo hallazgo independiente.
 - No se modificó CSS ni contenido productivo.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / requisitos ampliados y QA-VIS-034
+- Se ampliaron en la norma los controles de imágenes, iconos funcionales en línea, dimensiones, relaciones de aspecto, ajuste de texto, alineación, navegación, economía del lenguaje y metatexto editorial.
+- Se registró el título extenso de M1 1.3 y dos frases metatextuales al cierre de 1.3/1.4 para revisión editorial futura.
+- Se distinguieron las referencias internas concretas útiles de las frases que describen la estructura del manual. No se modificó contenido productivo.
