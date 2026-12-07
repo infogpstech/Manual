@@ -176,3 +176,9 @@
 - Revisión estática de acordeones, navegación, búsqueda, foco y CSS responsive completada; se identifican atributos ARIA, cierre Escape, ciclo Tab y scroll de tablas.
 - Chromium disponible, pero el sitio remoto no cargó en el tiempo de espera y no hay copia local. Sin capturas ni pruebas reales a 360/390/768/1366 px; no declarar PASS visual.
 - Sin cambios productivos. M1 sigue abierto por restituciones editoriales y validaciones técnicas/visuales pendientes; M2 continúa bloqueado.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-029, alineación del bloque introductorio M1 (2026-12-07)
+- Se detectó que `#m1-introduccion` fuerza `text-align:left`, mientras la regla general `.text-block` y `Normas_repositorio.md` requieren texto justificado.
+- Confirmar si la excepción fue aprobada; si no, corregirla en la fase posterior de implementación. No modificar CSS durante auditoría.
+- Estado: pendiente de resolución. M1 sigue abierto.
