@@ -1976,3 +1976,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se creó `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md` como único registro de la nueva auditoría visual/funcional. Comienza desde cero; no se copiaron hallazgos ni conclusiones previas.
 - Se actualizaron el registro maestro de tareas, su índice y checkpoint. Los registros históricos de tareas se conservaron.
 - No se modificó código productivo ni la rama protegida `main`.
+
+- Corrección documental posterior al reset: se actualizaron referencias residuales en `Tareas_activas_38.md` para que apunten exclusivamente al nuevo archivo de auditoría; los antecedentes de tareas quedaron expresamente sujetos a revalidación.

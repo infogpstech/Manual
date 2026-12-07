@@ -665,3 +665,8 @@
 - Se conservaron íntegros los registros de tareas, históricos de tareas, normas, changelog y checkpoints. Las menciones históricas a auditorías anteriores no constituyen evidencia técnica vigente.
 - La limpieza de auditorías y la unificación del registro de tareas quedan completadas. No se modificaron módulos, CSS, JavaScript ni assets productivos.
 - Próximo: ejecutar la auditoría visual/funcional nueva, documentando todos los hallazgos únicamente en el archivo recién creado.
+
+## MAN-CP-DOCS-AUDIT-RESET-002-RECONCILE — corrección de referencias vigentes (2026-12-07)
+- Se corrigieron las referencias residuales en el registro maestro de tareas: el único informe vigente es `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+- Los detalles heredados de tareas se mantienen como historial y pendientes por revalidar; no se tratan como hallazgos actuales.
+- La auditoría nueva permanece sin hallazgos evaluados. No se modificó código productivo.
