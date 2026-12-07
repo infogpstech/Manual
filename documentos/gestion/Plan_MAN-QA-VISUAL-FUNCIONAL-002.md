@@ -144,3 +144,10 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - Inventariar medios de estos bloques: sin figuras didácticas de fuente en los párrafos; medios de portada fuera del alcance técnico.
 - No modificar el manual durante la auditoría. Continuar con cotejo de tablas/avisos y revisión de todos los bloques restantes de M1; M2 no inicia hasta cerrar M1.
 - Limitación: no hay navegador ni consulta externa en esta conexión; no afirmar QA visual o investigación externa.
+
+
+## QA-VIS-028 — tablas, iconos y revisión estática M1
+- Clasificar la tabla de ubicaciones como ampliación orientativa y no como figura fuente omitida; conservar advertencia de variación por modelo.
+- Confirmar que `warning_icon.png` es icono de advertencia y no imagen didáctica. Revisar la regla Add-a-Fuse junto con QA-VIS-024, sin aprobar universalidad.
+- Inspeccionar estáticamente acordeones, navegación, carga del índice, foco/teclado y contenedores de tabla. Registrar expresamente que la revisión de código no reemplaza la prueba de navegador.
+- Pendiente: obtener renderizado real móvil/escritorio y verificar interacción/scroll/foco. No cerrar M1 ni iniciar M2 hasta resolver pendientes.
