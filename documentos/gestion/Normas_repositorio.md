@@ -162,9 +162,9 @@ La auditoría sigue siendo exclusivamente de observación, cotejo y registro. Es
 ### Norma editorial e iconográfica adicional — referencias visuales, triángulos y Lock/Unlock (2026-12-07)
 
 **Referencias visuales**
-- Todas las imágenes incorporadas en el repositorio del manual tienen la función de referencia visual. Por ello, no debe explicarse esa función en títulos, subtítulos, encabezados, pies ni rótulos del manual web.
-- Expresiones como «Imágenes para referencia visual», «Imagen para referencia visual», «Imágenes de referencia» y equivalentes se consideran innecesarias y deben retirarse del manual web en la fase de corrección autorizada. No se trata solo de una redundancia estilística: esa etiqueta no debe formar parte del contenido publicado.
-- La regla no ordena retirar las imágenes ni sus pies técnicos útiles. Se conserva cualquier título o pie que identifique el objeto, componente, procedimiento o detalle técnico mostrado.
+- Todas las imágenes incorporadas en el repositorio del manual tienen la función de referencia visual. Por ello, no deben utilizarse títulos, subtítulos, encabezados o rótulos genéricos para anunciar esa función.
+- Expresiones como «Imágenes para referencia visual», «Imagen para referencia visual», «Imágenes de referencia» y equivalentes se consideran innecesarias y deben retirarse del manual web en la fase de corrección autorizada. No se trata solo de una redundancia estilística: esos rótulos genéricos no deben formar parte del contenido publicado.
+- Esta regla se aplica al título o subtítulo que presenta un conjunto de imágenes. No ordena retirar pies de figura ni descripciones que identifiquen el objeto, componente, procedimiento, modelo o detalle técnico mostrado; esas descripciones se conservan cuando aportan contexto útil.
 
 **Iconografía de notas y advertencias**
 - Utilizar el triángulo amarillo para una nota importante que requiere la atención del técnico o usuario, pero cuya omisión no representa por sí misma el riesgo de daño al sistema eléctrico del vehículo.
