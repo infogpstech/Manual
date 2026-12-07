@@ -482,3 +482,14 @@ Registros trasladados desde `checkpoint.md` para conservar únicamente los 30 re
 - Se retira el workflow separado no ejecutado. El próximo push de checkpoint debe activar ambos jobs en el workflow conocido. M1 sigue abierto; M2 bloqueado.
 
 
+
+
+## Registro trasladado del checkpoint activo (2026-12-07)
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-ELECTRICAL-RENDERS-040 (2026-12-07)
+- Commit de inicio del render eléctrico: 5aa247dde0583414a8e7444a0aacf1baa24596ea. Run 47894752310 SUCCESS; jobs 146894171973 (M1 1.2) y 146894172768 (Parte I, repetido), artifact 16094590575 `qa-source-render-m1-electrical` (22,143,437 bytes; SHA-256 4fc10783d9a6b6ce4709a3078c55235f0e5856242f3adbb9b87388d27de597d9).
+- Render: PDF pp.32–33; Parte III páginas 3,4,6,12,13,16,17; Parte VI pp.5–8; Parte VII pp.8,9,33,34,35,37,47,50,51,56,57,58. Mapas por párrafo y PNG/TXT en artifact. El flujo combinado ya funciona.
+- Se inspeccionaron las páginas renderizadas y capturas web M1 1440/390. QA-VIS-040 documenta clasificación de figuras: baterías de PDF p.33/Parte III p.4 están en preinstalación; imágenes de arnés/empalmes/ignición/fusibles/relés/alternador corresponden a procedimientos/diagnóstico. No se deben copiar a M1 fundamentos solo por similitud temática.
+- Confirmada la compresión móvil de tabla 1.2.10 (QA-VIS-033) y observación de glosario móvil. M1 abierto por tablas, avisos y navegación/interacción. M2 bloqueado.
+- No se modificó el manual productivo ni las fuentes. Herramientas auxiliares QA únicamente.
+
+

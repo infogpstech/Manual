@@ -2363,3 +2363,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-063: escala de triángulos amarillos M2
 - Se cotejaron los marcadores de precaución de las páginas fuente 12–13 con los avisos GV58/GV75W de M2.
 - El CSS web fija `.warning-icon` en 34×34 px; los triángulos fuente ocupan aproximadamente 75–80 px sobre página de 918 px y aparecen junto a marcos horizontales. Se registró diferencia estática de escala/tratamiento; sin captura Chromium ni cambios de CSS.
+
+
+## 2026-12-07 — QA-VIS-064: trazabilidad del bloque de configuración estándar M2
+- Se buscó el contenido de «Configuración de instalación estándar» en todo el HTML fuente convertido; no se encontraron coincidencias de las indicaciones de medidas, corte diagonal o longitud de reserva.
+- Se registró como contenido añadido sin trazabilidad localizada, pendiente de cotejo DOCX. No se modificó el bloque.

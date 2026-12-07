@@ -1514,3 +1514,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar triángulos amarillos de páginas fuente 12–13 con el recurso y la regla CSS de M2.
 - [x] Registrar tamaño CSS fijo 34×34 y diferencia de composición del aviso.
 - [ ] Comprobar visualmente en navegador la escala real, alineación y adaptación móvil/escritorio cuando exista captura Chromium.
+
+
+## M2 — QA-VIS-064, configuración de instalación estándar
+- [x] Buscar las indicaciones del bloque en todo el HTML fuente convertido; no se localizaron coincidencias.
+- [ ] Contrastar con el DOCX original de la parte correspondiente para confirmar si existe redacción equivalente no reproducida en el HTML convertido.

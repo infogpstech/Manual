@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–063). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–064). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-063.
+- **Última actualización:** 2026-12-07 — QA-VIS-064.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1396,3 +1396,11 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Clasificación semántica:** el triángulo fuente es amarillo con exclamación. No debe confundirse con iconos de riesgo eléctrico rojos ni asignársele una categoría técnica distinta sin verificar el texto que acompaña cada aviso. La fuente p.12 y p.13 lo vincula a precauciones concretas de GV58/GV75W.
 - **Alcance:** inspección directa de PNG fuente y lectura de regla CSS/HTML. No se dispone de captura Chromium, por lo que no se afirma la dimensión física final en pantalla ni su comportamiento responsive.
 - **Estado:** diferencia estática de tamaño CSS y composición registrada; sin cambios de estilo o recursos.
+
+
+### QA-VIS-064 — bloque «Configuración de instalación estándar» sin correspondencia localizada en fuente convertida (2026-12-07)
+- **Web:** `modulos/modulo2.html`, bloque inmediatamente posterior a 2.3.1 «Botón de pánico» y anterior a 2.3.2 «Antena GPS externa».
+- **Contenido web:** medir ubicación antes de cortar cables; separar conductores no utilizados y cortarlos en ángulo diagonal para evitar contactos accidentales; conservar longitud de reserva para futuras expansiones o mantenimiento.
+- **Fuente consultada:** búsqueda en todo el HTML convertido `documentos/fuentes/manual/manual.html` de expresiones y variantes «tomar medidas precisas», «antes de cortar», «cortados en ángulo», «ángulo diagonal», «cables no utilizados», «longitud de reserva», «reserva de cable», «futuras expansiones» y «contactos accidentales». No se localizaron coincidencias.
+- **Resultado:** el bloque no tiene una correspondencia textual identificada en el HTML fuente consultado y aparece como apartado independiente entre botón de pánico y antena. Se registra como contenido añadido sin trazabilidad localizada, no como error técnico confirmado. Pendiente cotejo del DOCX fuente correspondiente para descartar una redacción alternativa no reproducida en el HTML convertido.
+- **Estado:** pendiente de evidencia Word; no eliminar ni reescribir durante auditoría.

@@ -406,3 +406,8 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Fuente p.12–13: triángulos amarillos de aproximadamente 75–80 px sobre página de 918 px, junto a marcos horizontales de aviso.
 - Web M2: `.warning-icon` se limita a 34×34 CSS px y el aviso utiliza recuadro gris con borde lateral. Se registra diferencia declarada de escala y tratamiento, sin captura renderizada.
 - No confundir este triángulo amarillo con iconografía roja de riesgo eléctrico; la función concreta se interpreta según el texto de cada precaución.
+
+
+## QA-VIS-064 — bloque de configuración estándar M2
+- Se buscó el contenido del bloque «Configuración de instalación estándar» en todo el HTML fuente convertido y no se encontraron coincidencias textuales de sus indicaciones (medidas previas, corte diagonal de conductores, longitud de reserva).
+- Se clasifica como contenido añadido sin trazabilidad localizada, pendiente de cotejo DOCX antes de calificarlo como no respaldado.
