@@ -2050,3 +2050,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se agregó a la auditoría una matriz explícita M1–M12 y una regla de avance por puertas: terminar todas las secciones, medios, estructura, interacción y responsive del módulo actual antes de pasar al siguiente.
 - La reanudación vuelve a M1 para completar su cobertura visual/funcional pendiente; no se repiten ni eliminan los hallazgos textuales QA-VIS-002 a QA-VIS-021. M7 se mantiene preliminar y M8–M10 no iniciados.
 - No se modificó código, CSS, JavaScript ni recursos productivos. No se declara ningún módulo cerrado ni prueba visual/Beta aprobada por esta actualización documental.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / M1, cobertura de sección 1.2
+- La inspección completa del HTML de M1 identificó diez subsecciones de fundamentos eléctricos sin trazabilidad PDF/DOCX en el cotejo M1 registrado (PDF pp.5–8; DOCX Parte I párrs.109–182). Se registra QA-VIS-023 como pendiente de evidencia, no como omisión confirmada.
+- Inventario estático: cuatro acordeones, dos tablas en 1.2, tabla de glosario, dos iconos de advertencia; sin formularios ni reproductores. La presentación responsive y la correspondencia visual de iconos/tablas siguen pendientes.
+- M1 permanece abierto y bloquea el avance a M2. Sin cambios en código, estilos ni recursos productivos.
