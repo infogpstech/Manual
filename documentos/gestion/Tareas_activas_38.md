@@ -296,3 +296,18 @@
 - Las figuras de baterías (PDF p.33/Parte III p.4), cableado, empalmes, relés, fusibles y alternador se clasificaron por su contexto operativo/preinstalación/diagnóstico; no se trasladan a M1 por semejanza temática. QA-VIS-040 documenta páginas y justificación.
 - La tabla 1.2.10 a 390 px confirma QA-VIS-033: tres columnas comprimidas y texto excesivamente fragmentado. El glosario móvil requiere revisión de legibilidad adicional.
 - **Estado:** M1 abierto. Siguiente: terminar revisión visual responsive de tablas/avisos, clasificación semántica de triángulos, navegación e interacción de acordeones; consolidar todos los hallazgos de M1 antes de iniciar M2. Sin cambios productivos.
+
+
+## P0 — MAN-DEV-BLOCKER-LOG-001: registro de bloqueos y continuidad operativa
+- **Estado:** norma incorporada y registro inicial creado.
+- **Documento:** documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md.
+- **Requisito:** no detener la ejecución por fallas de conexión, comunicación, herramienta, servicio, renderizador o permiso; diagnosticar, probar alternativas verificables, continuar actividades independientes y registrar el método que resolvió el problema. Si persiste, dejarlo como bloqueo concreto sin paralizar el proyecto ni simular éxito.
+- **Norma actualizada:** Normas_repositorio.md. NORMAS_DESARROLLO.md no se modifica porque contiene una prohibición expresa de edición.
+- **Incidentes iniciales:** BLK-001 CRC DOCX resuelto con extracción XML directa + LibreOffice/PyMuPDF; BLK-002 workflow no disparado resuelto integrando el job al workflow conocido; BLK-003 README.md ausente resuelto usando README.txt; BLK-004 protección de ramas API false permanece parcial, sin modificar main.
+- **Mantenimiento:** registro acumulativo; actualizar tarea, changelog y checkpoint en cada nuevo incidente y commit.
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — continuación M1 tras registrar bloqueos
+- Se inspeccionó modulos/modulo1.html: el aviso «REGLA DE FUSIBLES» usa warning_icon.png amarillo y prescribe «Use siempre Add-a-Fuse»; la validez técnica universal permanece cuestionada en QA-VIS-024.
+- El aviso «Importante: la ubicación no es universal» también usa el triángulo amarillo. Su texto exige confirmar el diagrama antes de intervenir; clasificar definitivamente el nivel de advertencia según la consecuencia técnica, sin cambiar el icono durante auditoría.
+- La tabla 1.2.10 sigue en tres columnas y wrapper .table-scroll; el defecto responsive a 390 px está confirmado en QA-VIS-033. El glosario mantiene observación de legibilidad móvil.
+- **Siguiente:** terminar clasificación semántica de los avisos, revisión visual/funcional de acordeones y navegación, y validación de contenido QA-VIS-024/025. M1 permanece abierto; M2 bloqueado.

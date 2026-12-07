@@ -2233,3 +2233,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se creó Registro_bloqueos_y_metodos_resolucion.md con procedimientos reproducibles e incidentes BLK-001 a BLK-004.
 - Se incorporó a Normas_repositorio.md la regla de continuidad ante fallas de conexión, comunicación, herramientas y permisos. NORMAS_DESARROLLO.md no se modificó por su prohibición expresa.
 - Se continuó M1 inspeccionando los dos avisos triangulares de modulo1.html; QA-VIS-041 registra clasificación contextual pendiente. Sin cambios productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / continuidad M1 tras registro de bloqueos
+- Se inspeccionaron los dos avisos triangulares de modulo1.html; ambos usan warning_icon.png amarillo. QA-VIS-041 mantiene pendiente la clasificación contextual; Add-a-Fuse sigue cuestionado en QA-VIS-024.
+- Sin cambios productivos. M1 abierto; M2 bloqueado.

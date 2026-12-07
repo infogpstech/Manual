@@ -488,3 +488,10 @@
 - Se agrega regla de continuidad en Normas_repositorio.md. NORMAS_DESARROLLO.md no se modifica por prohibición expresa.
 - Continuación M1: inspección de modulos/modulo1.html identifica dos avisos con warning_icon.png amarillo; QA-VIS-041 registra clasificación contextual pendiente. No hay cambios productivos.
 - Próximo: cerrar clasificación de avisos, responsive de tablas, navegación/acordeones y QA-VIS-024/025. M1 abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-DEV-BLOCKER-LOG-001-M1-CONTINUITY-044 (2026-12-07)
+- Registro de bloqueos y norma de continuidad creados en commit 9ee632db21294600ec7917e0915db815a4f68bc5.
+- Se documentan BLK-001 a BLK-004 y la regla de diagnosticar, cambiar método y continuar tareas independientes sin simular resultados.
+- Continuación M1: inspección de modulo1.html líneas 235–243 y 302–305; QA-VIS-041 separa el cuestionamiento Add-a-Fuse de la nota de ubicación. Sin cambios productivos.
+- Siguiente: revisión de avisos, responsive, acordeones/navegación y QA-VIS-024/025. M1 abierto; M2 bloqueado.
