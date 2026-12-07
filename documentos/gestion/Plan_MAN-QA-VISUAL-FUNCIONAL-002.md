@@ -168,3 +168,11 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - Registrar que las dos imágenes del inventario Word de Parte I están en los párrafos preliminares 1 y 3; no se localizaron medios fuente en los párrafos 109–182. Los iconos warning del HTML son iconos, no imágenes fuente.
 - Comparación visual directa pendiente por falta de vista renderizada web y renders PDF/Word. No usar inspección estática como sustituto.
 - No modificar manual. M1 abierto y M2 bloqueado hasta evidencia visual comparativa y resolución de pendientes.
+
+
+## QA-VIS-031 — recuperar evidencia visual del manual web M1
+- Recuperadas desde GitHub Actions las capturas reales de M1 generadas con Chromium/Playwright en ocho anchos (320–1440 px). El informe registra HTTP 200, cero overflow horizontal, dos imágenes cargadas, cero imágenes rotas/sin alt y cero errores JS/consola.
+- Se inspeccionaron capturas móvil y escritorio: navegación compacta en móvil y panel lateral en escritorio; no se aprecia recorte lateral del contenido.
+- La ejecución corresponde al commit 77d4caf; la comparación Git con HEAD actual confirma que después solo cambiaron documentos de gestión/históricos, no el manual productivo.
+- Falta el render de PDF pp.5–8 y de las páginas Word correspondientes a Parte I párrs.109–182. Por tanto, queda pendiente la comparación visual fuente-web; no declarar paridad ni PASS.
+- Continuar buscando alternativas de renderizado local/automatizado de las fuentes, sin pedir al responsable archivos ni intervención y sin modificar el manual o las fuentes.
