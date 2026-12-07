@@ -386,3 +386,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Comparar jerarquía fuente p.9 (introducción, clasificación/capacidades, unidades descontinuadas) con la separación web en acordeones 2.1/2.2; registrar la expansión de la introducción y la conservación de cuatro grupos de capacidades.
 - Comparar tablas fuente de p.11–13 con la representación web mediante diagramas y listas. La web enumera los pines 1–16; la diferencia registrada es de formato/jerarquía, no una omisión automática.
 - No declarar validada la presentación final ni responsive sin captura Chromium M2.
+
+
+## QA-VIS-060 — cotejo detallado de periféricos M2 (2026-12-07)
+- Fuente visual/textual: páginas impresas 9–15 del HTML convertido (manual084–manual090), comparadas con 2.3.2–2.3.6 de M2.
+- Se registraron: ausencia de figuras y triángulos amarillos; omisión de la asignación de micrófono rojo→pin 1 MICP y dorado→pin 2 AGND; diferencias en detalles de antena y alimentación/preparación del parlante; formulación de módulo de temperatura como posibilidad frente al requisito fuente; contenido CAN/BCM añadido en sensor de combustible sin correspondencia textual en esa sección.
+- La compatibilidad, ubicación y fijación de varios periféricos sí están recogidas; no clasificar todo el texto como omitido.
+- Sin captura Chromium M2; posición, escala y responsive siguen sin evidencia. No corregir durante auditoría.

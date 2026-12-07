@@ -1490,3 +1490,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificar que los pines 1–16 GV300 están enumerados en el HTML web; registrar el cambio de tablas fuente a listas/diagramas.
 - [x] Registrar la conversión de tablas fuente GV300/GV58/GV75W a listas y recursos gráficos web.
 - [ ] Revisar en captura Chromium M2 la legibilidad, proporción, espaciado y adaptación responsive de listas/diagramas.
+
+
+## M2 — QA-VIS-060, cotejo detallado de periféricos
+- [x] Inspeccionar visualmente manual084–manual090: antena, micrófono, pinout MICP/AGND, ubicaciones, parlante, conexión, buzzer y sensores.
+- [x] Comparar asignación fuente del micrófono (rojo→pin 1 MICP; dorado→pin 2 AGND) con texto M2 y registrar su ausencia.
+- [x] Comparar detalles de antena, preparación/alimentación del parlante y requisito del módulo de temperatura.
+- [x] Rastrear CAN/BCM añadido en sensor de combustible; la búsqueda no encontró esas expresiones en el pasaje fuente de sensores. Referencias separadas de CAN y BCM existen en otros contextos.
+- [x] Registrar figuras y triángulos amarillos visibles en las páginas fuente que no están referenciados en los bloques 2.3.2–2.3.6.
+- [ ] Revisar la presentación final y responsive en una captura Chromium M2 cuando exista evidencia disponible.

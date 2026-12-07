@@ -2346,3 +2346,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró la diferencia entre la jerarquía de fuente p.9 y la distribución web en acordeones 2.1/2.2.
 - Se compararon las tablas fuente de p.11–13 con listas/diagramas web; se verificó que los pines 1–16 GV300 aparecen enumerados, por lo que el hallazgo se limita a cambio de formato/jerarquía.
 - Sin captura Chromium M2; no se evaluó maquetación responsive. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-060: cotejo detallado de periféricos M2
+- Se inspeccionaron visualmente las páginas fuente manual084–manual090 y se compararon con M2 2.3.2–2.3.6.
+- Se registraron diferencias textuales de antena, micrófono (asignación rojo→pin 1 MICP y dorado→pin 2 AGND), parlante y sensor de temperatura, además de contenido CAN/BCM añadido en el apartado de sensor de combustible sin correspondencia en ese pasaje fuente.
+- Se documentaron las fotografías, diagramas y triángulos amarillos ausentes de los bloques web. Sin cambios productivos ni captura Chromium.

@@ -452,3 +452,12 @@ Registros trasladados desde `checkpoint.md` para conservar únicamente los 30 re
 - Sin cambios a HTML/CSS/JS/assets ni documentos fuente; M1 abierto, M2 bloqueado.
 
 
+
+
+## Registro trasladado del checkpoint activo (2026-12-07)
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-TRIGGER-039 (2026-12-07)
+- Commit documental anterior: faa58c54a2d9f90d82f808177b4bf466d4f557dc. El workflow no apareció entre las ejecuciones asociadas a ese SHA; solo se observó Pages build. Se inspecciona el disparador en un commit separado para asegurar que GitHub registre la actualización del workflow.
+- Se conserva el filtro de checkpoint y se añade revisión identificable del workflow. El código de extracción XML directa de HEAD c63ba8b permanece vigente.
+- Próximo: consultar Actions para este nuevo SHA; si no se inicia automáticamente, la conexión disponible no ofrece dispatch manual. M1 abierto; M2 bloqueado.
+
+

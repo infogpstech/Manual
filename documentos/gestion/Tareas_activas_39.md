@@ -45,3 +45,14 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - La fuente p.9 presenta introducción, clasificación/capacidades y unidades descontinuadas; la web distribuye estos contenidos entre acordeones 2.1/2.2 y amplía la introducción.
 - Las tablas fuente de p.11–13 se representan en web con diagramas y listas. Se verificó que el HTML enumera los pines 1–16 GV300; se registra diferencia de formato/jerarquía, no omisión automática.
 - M2 sigue abierto. Pendiente captura Chromium para evaluar presentación final y responsive; continuar con el resto de secciones/medios.
+
+
+### QA-VIS-060 — cotejo textual/visual de periféricos M2 (2026-12-07)
+- Fuente: manual.html, páginas impresas 9–15 (manual084–manual090); inspección visual de las siete páginas y comparación con M2 2.3.2–2.3.6.
+- Antena: M2 no conserva explícitamente conector tipo F roscado ni su procedimiento de ajuste.
+- Micrófono: falta asignación fuente rojo→pin 1 MICP y dorado→pin 2 AGND; la redacción genérica de no usar colores/pinout puede entrar en conflicto con la referencia específica. Se registró también la diferencia de recomendación de soldadura/cola de rata y la adición de «representante formalmente autorizado» en la coordinación del servicio.
+- Parlante: M2 conserva pines y colores, pero no reproduce claramente alimentación preferente desde arnés GPS ni preparación previa soldada de señales.
+- Temperatura: fuente presenta módulo adicional como requisito; M2 lo formula como posibilidad.
+- CAN/BCM: el texto añadido al bloque de sensor de combustible no aparece en ese pasaje fuente; referencias separadas existen en otros contextos (CAN page15 y BCM page69). Trazabilidad pendiente.
+- Imágenes: antena, micrófono/pinout/ubicaciones, parlante/cableado/ubicación, buzzer y sensores de temperatura/combustible, además de triángulos amarillos en páginas 9,10,12,13,14, no tienen referencias en los bloques M2 correspondientes.
+- Sin captura Chromium M2; posición/escala/responsive pendiente. Sin correcciones productivas.

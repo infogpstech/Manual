@@ -1,11 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-TRIGGER-039 (2026-12-07)
-- Commit documental anterior: faa58c54a2d9f90d82f808177b4bf466d4f557dc. El workflow no apareció entre las ejecuciones asociadas a ese SHA; solo se observó Pages build. Se inspecciona el disparador en un commit separado para asegurar que GitHub registre la actualización del workflow.
-- Se conserva el filtro de checkpoint y se añade revisión identificable del workflow. El código de extracción XML directa de HEAD c63ba8b permanece vigente.
-- Próximo: consultar Actions para este nuevo SHA; si no se inicia automáticamente, la conexión disponible no ofrece dispatch manual. M1 abierto; M2 bloqueado.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-VISUAL-SOURCE-039 (2026-12-07)
 - HEAD anterior: f3a6920d2cc9158335c2fc83e543c557f7ac0ab9; rama de trabajo exclusiva. `main` permanece sin cambios.
 - Se resolvió el bloqueo del render Word: run 47893102337/job 146888333452 SUCCESS. Artifact 16091319603 `qa-source-render-m1` (1.8 MB; SHA-256 51eb151d13f95cc2142e2d67251d44f91c37b290a204711dc0081a7c5959f833). Procedimiento: checkout de rama → LibreOffice headless DOCX→PDF → PyMuPDF PDF pp.5–8 a 2× y Word páginas que contienen párrafos 109–182 a 1.8× → mapa `word-page-paragraph-map.txt`.
@@ -228,3 +222,10 @@
 - QA-VIS-059: cotejo estructural/visual de M2 2.1–2.2. La fuente p.9 organiza introducción, clasificación/capacidades y unidades descontinuadas; la web distribuye esos temas entre los acordeones 2.1/2.2 y amplía la introducción. Los temas de capacidades se mantienen en cuatro grupos de lista.
 - En las páginas fuente 11–13, los pines GV300, pines comunes GV300, GV58 y GV75W aparecen en tablas; el HTML M2 los presenta como imágenes de referencia y listas de elementos, sin tablas HTML. Se registran cambios de formato/jerarquía, no omisiones automáticas: los 16 pines aparecen enumerados en las listas web y en el diagrama.
 - M2 continúa abierto. No hay captura Chromium M2; sin evaluación de maquetación final ni responsive. Sin cambios productivos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-PERIFERICOS-CONTENIDO-067 (2026-12-07)
+- QA-VIS-060: comparación textual y visual de páginas fuente manual084–manual090 con M2 2.3.2–2.3.6.
+- Registradas omisiones de asignación específica del micrófono (rojo→pin 1 MICP; dorado→pin 2 AGND), detalles de antena/parlante, requisito del módulo de temperatura, ampliación CAN/BCM sin trazabilidad en la sección de sensores y figuras/triángulos amarillos ausentes.
+- QA-VIS-057 se complementa con la identificación visual de cada figura de antena, micrófono, parlante, buzzer y sensores.
+- M2 continúa abierto. No existe captura Chromium renderizada; no se afirma escala/posición/responsive. Sin cambios productivos.
