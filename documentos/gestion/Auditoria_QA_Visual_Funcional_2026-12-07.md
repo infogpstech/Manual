@@ -881,3 +881,21 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 **Criterio de evidencia:** una inspección de código o del DOM no equivale a una comparación visual. Los QA-VIS-028 y anteriores que describen inspección estática se conservan como notas auxiliares de contexto, pero no se considerarán evidencia de aprobación visual. No afirmar que se realizó una comparación visual de pantalla si no se dispone de renderizado real. Si el renderizado no está disponible, dejar el bloque pendiente de inspección visual, sin sustituirlo por revisión de código.
 
 **Flujo de trabajo:** continuar con el siguiente bloque fuente-web, comparar visualmente, registrar hallazgos en esta auditoría única y seguir con el bloque siguiente. Al terminar el recorrido de módulos, entregar el inventario consolidado de hallazgos. La corrección de los hallazgos corresponde a una fase posterior y solo cuando el responsable autorice expresamente la implementación.
+
+
+### QA-VIS-030 — inicio de cotejo visual M1, bloque de introducción (PDF pp. 5–8 / Word Parte I / web M1) — 2026-12-07
+
+**Alcance del bloque:** propósito/introducción, presaberes 1.1, conocimientos y habilidades 1.3, glosario 1.4 y elementos visuales asociados en `modulos/modulo1.html`.
+
+**Fuentes y correspondencia documental consultadas:**
+- PDF consolidado: páginas 5–8; la p.5 contiene la introducción y las pp.6–8 desarrollan presaberes, conocimientos para instalación y términos clave.
+- Word Parte I: los párrafos 109–182 corresponden a introducción, presaberes, conocimientos y glosario. El inventario de medios de Parte I sitúa las dos imágenes detectadas en los párrafos 1 y 3 (portada/elementos preliminares), no en el cuerpo de los párrafos 109–182.
+- Web: `modulos/modulo1.html` presenta el propósito, acordeón 1.1, acordeón 1.3 y tabla de glosario 1.4. La correspondencia textual ya se registra en QA-VIS-027 y los cotejos previos de 1.3/1.4.
+
+**Observación de medios:** en el inventario de medios Word de Parte I no se localizaron imágenes insertadas en los párrafos de contenido 109–182. Las dos imágenes de Parte I aparecen asociadas a los elementos preliminares/portada. En el HTML de M1 se observan dos recursos `warning_icon.png` dentro de cajas de advertencia; son iconos de advertencia añadidos a la presentación web, no fotografías ni figuras fuente identificadas en esos párrafos. Esta comprobación de inventario no acredita su tamaño, alineación ni aspecto visual renderizado.
+
+**Estado de la comparación visual:** NO EJECUTADA / PENDIENTE. En esta conexión no se dispone de navegador o captura del manual web renderizado ni de render de las páginas PDF/Word que permita comparar lado a lado dimensiones, alineación, orden, márgenes, proporciones, legibilidad y ubicación. La lectura de HTML, extracción textual, inventario de assets y revisión estática no se consideran comparación visual. No se concluye que el diseño coincida ni que exista defecto visual confirmado.
+
+**Hallazgo/pendiente registrado:** obtener vista renderizada del manual M1 y de las páginas fuente PDF 5–8 (y Word Parte I, párrafos 109–182) para efectuar comparación visual directa. Revisar específicamente el flujo de los bloques, las cajas de advertencia y los iconos, el formato de listas y la tabla del glosario. No asignar estado PASS visual hasta disponer de evidencia visual comparativa.
+
+**Restricción aplicada:** no se modificó HTML, CSS, JavaScript, imágenes, contenido ni estructura del manual. No se ejecutó corrección alguna. El bloque queda documentalmente cotejado, pero visualmente pendiente. M1 no puede cerrarse ni habilita el inicio de M2 mientras este control visual y los demás pendientes permanezcan sin resolver.
