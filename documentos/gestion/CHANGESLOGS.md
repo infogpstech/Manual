@@ -2169,3 +2169,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se ampliaron en la norma los controles de imágenes, iconos funcionales en línea, dimensiones, relaciones de aspecto, ajuste de texto, alineación, navegación, economía del lenguaje y metatexto editorial.
 - Se registró el título extenso de M1 1.3 y dos frases metatextuales al cierre de 1.3/1.4 para revisión editorial futura.
 - Se distinguieron las referencias internas concretas útiles de las frases que describen la estructura del manual. No se modificó contenido productivo.
+
+
+## 2026-12-07 — corrección de trazabilidad de fuentes M1
+- Confirmado que el PDF consolidado y Word Parte I sí están versionados en el repositorio. Se corrigió el registro para distinguir la búsqueda fallida en Library de la disponibilidad real en GitHub.
+- Sigue pendiente obtener render de las páginas fuente M1 para cotejo visual; no se modificaron fuentes ni manual.
