@@ -103,3 +103,9 @@
 - Próxima acción: retomar M1 y completar imágenes/medios, secuencia, tablas/formularios si existen, navegación, interacción y responsive. Los hallazgos existentes se conservan y no se duplican.
 - M8–M10 no iniciados en esta auditoría. M11/M12 siguen como manuales complementarios separados.
 - Restricción vigente: sin cambios de HTML/CSS/JS/assets durante auditoría.
+
+
+### Continuidad MAN-QA-VISUAL-FUNCIONAL-002 — M1, sección 1.2 (2026-12-07)
+- QA-VIS-023: los diez subapartados de «1.2. Fundamentos de Electrónica Vehicular» carecen de trazabilidad de fuente en el cotejo documentado (PDF pp.5–8 / DOCX Parte I párrs.109–182). Se clasifica como pendiente de evidencia, no como omisión confirmada.
+- Inventario estático M1: cuatro acordeones; diez subapartados en 1.2; dos tablas en 1.2, tabla de glosario y dos iconos de advertencia; sin formularios ni iframes.
+- M1 sigue abierto. No iniciar M2 hasta mapear/cotejar 1.2.1–1.2.10 y completar la cobertura visual/funcional de M1.
