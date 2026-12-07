@@ -219,3 +219,8 @@
 - El mensaje «Desliza horizontalmente» aparece aunque el reporte de M1 no detecta overflow del documento. El wrapper HTML usa `.table-scroll`, mientras la regla CSS de ancho mínimo 520 px solo se aplica a `.table-scroll--wide .control-table`; la variante no está asignada a esta tabla.
 - Hallazgo responsive confirmado. La tabla es material complementario web, no una omisión de PDF pp.5–8/Word Parte I párrs.109–182.
 - Corrección solo en fase posterior autorizada; no modificar HTML/CSS durante auditoría. Revisar también el glosario móvil. M1 abierto; M2 bloqueado.
+
+
+### Actualización visual — QA-VIS-029 y tabla de glosario M1 (2026-12-07)
+- Las capturas CI de M1 confirman visualmente que «Propósito del manual» aparece alineado a la izquierda en 390 y 1440 px, en contradicción con la norma editorial de texto justificado. QA-VIS-029 permanece confirmado; no modificar CSS durante auditoría.
+- La tabla del glosario se revisó a 320/390 px: permanece dentro del viewport, sin recorte lateral evidente; los términos y definiciones se envuelven en varias líneas. Se mantiene como observación de legibilidad, sin nuevo hallazgo independiente.
