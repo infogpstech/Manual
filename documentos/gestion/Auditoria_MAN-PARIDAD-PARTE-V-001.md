@@ -50,3 +50,11 @@ Revisar primero los 24 candidatos `POSIBLE_OMISION`, comparar con el HTML actual
 - Tamaño: 2,529,195 bytes; SHA-256: `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
 - El texto de M7 ya describe localizar la salida y seguir su recorrido hacia CDI/ECU, pero la correspondencia visual de image28 y su posible equivalencia con los recursos actuales aún no se ha inspeccionado.
 - Acción: extracción selectiva e inspección visual antes de decidir integración; no insertar hasta confirmar original, contexto y duplicados.
+
+
+## Inspección visual de image28 — 2026-12-07
+- Artefacto selectivo run `47829359578`, artifact ID `16064445803`; extracción de `word/media/image28.png` completada con tamaño 2,529,195 bytes y SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
+- La imagen muestra una Yamaha WR155 con la zona del arnés señalada y una ampliación de los conductores/conectores.
+- Comparación visual con `assets/images/m7_moto_kill_switch_arnes.png`: coincide la misma composición, motocicleta, recuadro y ampliación del arnés. La imagen ya está integrada en M7 con alt y pie específico Yamaha WR155.
+- **Decisión:** equivalente visual existente; no duplicar ni insertar un segundo archivo.
+- El texto de M7 ya indica verificar el recorrido hacia CDI/ECU, calibre y función mediante diagrama, y no identificar por color.

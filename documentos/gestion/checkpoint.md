@@ -2091,3 +2091,10 @@
 - Workflow preparado para extraer únicamente `word/media/image28.png` (párrafo 246), con tamaño 2,529,195 bytes y SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
 - Extracción/publicación aislada por etiqueta `[part-v-image28-only]`; no se ejecutan integradores de contenido.
 - Próximo: disparar workflow, inspeccionar figura y decidir si existe equivalencia en M7.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — image28 revisada (2026-12-07)
+- Run de extracción selectiva `47829359578`, artifact ID `16064445803`, SUCCESS en los pasos de extracción/publicación.
+- image28: 2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
+- Comparación visual: composición idéntica a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155. No se duplica.
+- Próximo: completar triage individual de los 24 POSIBLE_OMISION; prestar especial atención a bloques de continuidad, pruebas de señal, EPC/BCM y selección de circuitos.

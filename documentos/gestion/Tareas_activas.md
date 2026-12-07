@@ -2178,4 +2178,4 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - Estado: auditoría iniciada; sin cambios de contenido en módulos.
 
 
-- **Medio visual pendiente:** Parte V, image28.png, párrafo 246; 2,529,195 bytes; SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`. Extraer e inspeccionar antes de decidir su integración en M7.
+- [x] Revisar image28.png (párrafo 246; 2,529,195 bytes; SHA-256 verificado): es visualmente equivalente a `m7_moto_kill_switch_arnes.png` en M7; no duplicar.

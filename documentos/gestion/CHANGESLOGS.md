@@ -1838,3 +1838,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - HTML5 conformance, axe-core WCAG y navegación/teclado finalizaron correctamente.
 - Chromium responsive falló: 149 ejecuciones, 32 incidencias; el log resumido no incluye detalle individual.
 - Se registra el resultado sin atribuirlo a image35; revisar reporte de forma selectiva antes de proponer correcciones.
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (image28)
+- Se inspecciona image28 de Yamaha WR155 y se confirma equivalencia visual con `m7_moto_kill_switch_arnes.png` existente en M7.
+- Se evita duplicar el recurso; se mantiene la referencia contextual vigente.
