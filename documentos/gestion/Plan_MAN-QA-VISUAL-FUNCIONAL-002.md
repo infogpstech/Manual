@@ -230,3 +230,12 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - Recursos de referencia: `assets/images/warning_icon.png` (amarillo, verificado) y `assets/images/warning_icon1.png` (segundo triángulo, categoría roja según indicación del responsable). Clasificar cada bloque por su consecuencia técnica y registrar las discrepancias sin cambiar iconos.
 - **Lock/Unlock:** comprobar uso independiente de `assets/images/m7_sleep_mode_locks.png` y `assets/images/m7_sleep_mode_unlocks.png`. Registrar ubicación, contexto, proporción, dimensiones, alineación y respuesta en móvil/escritorio. Nunca representar ambas funciones con la misma imagen.
 - Estos controles se agregan al recorrido de todos los módulos. La auditoría continúa sin implementar ni corregir recursos o contenido.
+
+
+## QA-VIS-036 — inventario inicial de iconografía transversal
+
+- Se revisaron estáticamente los doce HTML de módulos para localizar rótulos genéricos de referencia visual, iconos de advertencia y Lock/Unlock.
+- No se halló el texto literal «Imágenes para referencia visual». Se anotaron frases de pies M4/M7 y un texto introductorio de grupo M7 para evaluar economía editorial sin borrar contexto técnico.
+- Se identificó el uso de triángulo amarillo en M1/M3 y triángulo rojo en M2–M9. La revisión semántica debe determinar, bloque por bloque, si omitir la indicación puede dañar el sistema eléctrico; no usar las etiquetas «importante» o «precaución» como único criterio.
+- En M7, m7_sleep_mode_locks.png aparece con cierre remoto y m7_sleep_mode_unlocks.png con apertura de seguros. Ambos usos son independientes y coherentes en el HTML; falta comprobar su presentación renderizada.
+- Mantener QA-VIS-032 abierto para revisar los dos avisos M1. No modificar iconos ni contenido.
