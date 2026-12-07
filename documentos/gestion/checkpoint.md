@@ -1,21 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM-2 — cotejo visual Parte II y IV (2026-12-07)
-- Parte II image15 (1047×1203) coincide en contenido/composición con `m3_identificacion_vehiculo.webp` de M3; tamaño renderizado pendiente.
-- Parte IV image34 (1280×573) coincide visualmente con `m7_corte_ignicion_ubicacion_arnes_parte_iv.png`; image36 (886×571) coincide con `m7_ford_escape_2013_2019_ubicaciones_ignicion.png` y se conserva como composición única de tres vistas.
-- Auditoría única F-015/F-016 actualizada; tareas, Beta y changelog actualizados. No se modifica código.
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM-3 — iconos Parte V (2026-12-07)
 - Parte V image24 es un triángulo amarillo de advertencia; M7 lo presenta dos veces como `.m7-source-figure` con imagen al 100% de ancho (líneas 650, 653): F-017.
 - Parte V image14 coincide visualmente con `m7_testigo_motor.webp` (Check Engine), pero M7 hereda altura genérica de 260 px: F-018.
@@ -326,3 +310,12 @@
 - Sin cambios en HTML/CSS/JS/assets. No se ejecutó navegador ni investigación externa por falta de herramientas disponibles en la conexión; ambas validaciones siguen pendientes.
 - Pendientes: resolver técnicamente QA-VIS-024/025/026; inspeccionar visualmente M1 en móvil/escritorio; revisar acordeones, navegación, tablas e iconos; cerrar M1 con evidencia.
 - Siguiente: completar la auditoría funcional/visual restante de M1 antes de iniciar M2.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-STATIC-QA — inspección estructural (2026-12-07)
+- HEAD de inicio: `feedd27f51783013c9c52c00822274b5f88797a5`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
+- QA estático de M1: 14 IDs sin duplicados, tres enlaces internos válidos, dos tablas con wrappers de scroll, dos iconos de advertencia con tamaño CSS 34×34 px y scripts locales presentes.
+- CSS contiene breakpoints móviles/escritorio y foco visible en los contenedores de tablas; no se considera evidencia de renderizado visual real.
+- No se modificó HTML/CSS/JS/assets. No se abrió navegador ni se tomaron capturas.
+- Pendientes: pruebas visuales reales móvil/escritorio, interacción de acordeones/navegación, teclado/foco/scroll, validaciones técnicas QA-VIS-024/025/026 y correcciones posteriores a auditoría.
+- Siguiente: completar inspección visual y funcional de M1 cuando exista entorno de navegador; no iniciar M2 mientras M1 siga abierto.

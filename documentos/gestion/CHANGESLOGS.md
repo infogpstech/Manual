@@ -2102,3 +2102,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cotejado glosario contra PDF p.8 y DOCX Parte I párrs.166–182; QA-VIS-003 mantiene omisiones de precisión y diferencia terminológica «Ubicación (Pooling)».
 - Se confirma que las entradas complementarias de telemática no desplazan el glosario fuente y que su ubicación al final de M1 es correcta.
 - No hubo cambios productivos. No se ejecutó navegador ni investigación externa; se registra como limitación, no como prueba aprobada.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA estructural estático M1
+- Inspeccionados modulos/modulo1.html, assets/css/style.css, assets/js/main.js, assets/js/navigation.js y referencias locales.
+- Sin IDs duplicados ni enlaces internos rotos en M1; dos tablas están contenidas en wrappers de scroll horizontal; dos iconos de advertencia usan escala CSS 34×34 px.
+- Los breakpoints y reglas focus-visible existen, pero no prueban el renderizado real. No se ejecutó navegador; QA visual móvil/escritorio permanece pendiente.

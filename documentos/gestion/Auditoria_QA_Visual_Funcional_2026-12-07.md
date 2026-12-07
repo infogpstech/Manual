@@ -799,3 +799,21 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 - La trazabilidad de 1.2.1–1.2.10 está individualizada; siguen pendientes las validaciones técnicas de QA-VIS-024 y la decisión documental QA-VIS-025.
 - No se ejecutó prueba visual real de navegador móvil/escritorio en esta sesión: las herramientas de navegador/automatización visual no están disponibles en la conexión activa. La inspección HTML/CSS no se presenta como aprobación visual. Mantener pendiente la evidencia en viewports 360/390/768/1366 px y revisión de teclado/foco/scroll de tablas e iconos.
 - La consulta externa de fuentes técnicas no está disponible mediante las herramientas conectadas en esta sesión. No se inventan referencias ni se afirma una investigación externa realizada; las afirmaciones que requieren fuente técnica externa quedan pendientes de verificación documentada antes de implementar.
+
+
+## 14. QA estructural estático de M1 — HTML, CSS y navegación (2026-12-07)
+
+**Archivos inspeccionados:** `modulos/modulo1.html`, `assets/css/style.css`, `assets/js/main.js`, `assets/js/navigation.js`, `assets/images/warning_icon.png`, `assets/js/image-layout.js`.
+
+**Resultados de inspección estática:**
+- HTML M1: 14 identificadores; no se encontraron IDs duplicados.
+- Enlaces internos: 3 destinos de fragmento analizados; todos resuelven a un ID existente.
+- Tablas: 2 tablas en M1 (ubicación de componentes y glosario). Los bloques tabulares están contenidos en áreas con desplazamiento horizontal; `.table-scroll` limita el ancho al contenedor, usa `overflow-x:auto`, desplazamiento táctil y un estado `:focus-visible`.
+- Iconos de advertencia: 2 referencias a `warning_icon.png`; CSS declara 34×34 px, `flex: 0 0 34px` y `object-fit:contain`. La clasificación como icono (no figura) se conserva.
+- Responsive: la hoja central contiene reglas para breakpoints móviles y escritorio (incluye max-width 700/850 px y min-width 851 px), además de reducción de movimiento. La existencia de media queries no demuestra por sí sola la calidad visual del resultado.
+- Scripts locales referenciados: `main.js`, `navigation.js` e `image-layout.js`; sus archivos existen en el árbol de la rama.
+- No se encontraron destinos de fragmento internos rotos en el HTML de M1.
+
+**Limitación:** no se pudo abrir la web en un navegador ni capturar vistas reales en esta conexión. Por ello no se validan renderizado, recortes, superposiciones, ancho real, interacción, apertura de acordeones ni foco/scroll por teclado. La revisión estática no se considera prueba visual.
+
+**Estado:** QA estructural estático preliminar conforme en los puntos enumerados; prueba visual móvil/escritorio y comportamiento funcional en navegador pendientes. M1 no se cierra.

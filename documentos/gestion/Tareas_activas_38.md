@@ -152,3 +152,10 @@
 - Se completó la comparación del glosario contra PDF p.8 y DOCX Parte I párrs.166–182. QA-VIS-003 conserva los detalles fuente que deben restituirse: configuración, vigencia técnica, empalmes, firmeza de conexiones, relevador/circuitos, alerta silenciosa e inmediata, término «Ubicación (Pooling)», probador de línea/antes-después, ejecución de comandos, autorización/estado final y datos de contacto/ubicación/horario/servicio.
 - Las entradas complementarias GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID pueden conservarse; glosario al final de M1 es estructura correcta.
 - No se modificó contenido productivo. Prueba visual de navegador y consulta externa técnica no disponibles en la conexión activa; quedan explícitamente pendientes y no se declaran aprobadas.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA estructural estático M1 (2026-12-07)
+- Inspeccionados HTML, CSS central, scripts de acordeones/navegación e inventario de recursos de M1.
+- Resultado estático: 14 IDs sin duplicados; 3 enlaces internos con destino válido; dos tablas con contenedores .table-scroll; iconos warning 34×34 px; scripts locales referenciados presentes en el árbol de rama.
+- La hoja CSS incluye breakpoints móvil/escritorio y estado focus-visible para .table-scroll; esto no sustituye pruebas de renderizado en navegador.
+- Sin cambios productivos. Prueba visual móvil/escritorio y pruebas reales de interacción/teclado pendientes; M1 sigue abierto.
