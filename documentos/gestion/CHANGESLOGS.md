@@ -2064,3 +2064,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se localizaron Ley de Ohm, P=V×I, PWM ni clasificación analógica/digital en las siete partes principales/PDF. Se excluyen manuales complementarios como evidencia para el manual principal.
 - Se documenta una diferencia PDF/DOCX en alternador: DOCX Parte VII párrs.1266–1291 desarrolla diagnóstico del sistema de carga; el PDF extraído no contiene el término.
 - M1 sigue abierto; sin cambios productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-024 y QA-VIS-025
+- QA-VIS-024 registra conceptos de M1 1.2.1–1.2.3 (Ley de Ohm, P=V×I, PWM, clasificación analógica/digital y sentido de electrones) sin correspondencia directa localizada en las siete fuentes principales/PDF; queda pendiente aprobación técnica.
+- QA-VIS-025 registra diferencia entre fuentes: DOCX Parte VII párrs.1266–1291 contiene diagnóstico del sistema de carga/alternador, mientras que el PDF consolidado no contiene ese bloque en su extracción textual.
+- M1 sigue abierto; no se modificó código ni recursos productivos.
