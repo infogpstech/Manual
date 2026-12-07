@@ -2252,3 +2252,9 @@
 - Extracción/integridad completadas; 4 correspondencias existentes confirmadas (3 por SHA y 1 por identidad de píxeles); 21 medios pendientes de cotejo individual.
 - No se han modificado módulos, CSS ni assets productivos.
 - Próximo: completar matriz Parte VI, comparar posición/dimensiones contra la fuente y continuar con las figuras no duplicadas.
+
+
+## MAN-CP-MAN-PARTE-VI-MEDIA-001 — plan de extracción actualizado (2026-12-07)
+- Plan_MAN-PARTE-VI-MEDIA-001.md actualizado en commit ae451b537f0c33d33dce84431e10f2f93362e778.
+- Run 47840500125 SUCCESS; artefacto 16068333613, 25 medios/30 referencias.
+- Matriz individual y cotejo de 21 medios siguen pendientes; no se declara migración gráfica completa.
