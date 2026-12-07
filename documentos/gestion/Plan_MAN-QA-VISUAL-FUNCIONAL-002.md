@@ -128,3 +128,10 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - QA-VIS-024: se confirma que Ley de Ohm, P=V×I, PWM, clasificación analógica/digital y explicación del sentido de electrones no tienen correspondencia directa localizada en las siete fuentes principales/PDF. Aprobación técnica pendiente; no retirar durante auditoría.
 - QA-VIS-025: DOCX Parte VII, párrs.1266–1291, desarrolla diagnóstico de alternador/sistema de carga; el PDF consolidado no contiene ese bloque en su extracción textual. Prevalencia documental pendiente.
 - Mantener QA-VIS-023 abierto para cerrar la matriz completa de 1.2. M1 no está cerrado; no avanzar a M2.
+
+
+## M1 — inventario visual de figuras, iconos y tablas (2026-12-07)
+- Parte I DOCX párrs.109–182 y PDF pp.5–8 no contienen figuras didácticas asociadas a los bloques cotejados; los medios de Parte I se ubican en portada y secciones posteriores.
+- M1 web contiene dos warning_icon.png, inspeccionados visualmente como triángulos amarillos de advertencia; CSS 34×34 px, object-fit:contain. Se clasifican como iconos, no como imágenes didácticas.
+- Dos tablas de M1 usan .table-scroll y overflow-x:auto; .control-table width:100%; no tienen min-width explícito de la variante --wide.
+- Pendiente prueba en navegador a 360/390/768/1366 px y validación de legibilidad/scroll/foco. M1 sigue abierto y bloquea M2.
