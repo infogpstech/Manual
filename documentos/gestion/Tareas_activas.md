@@ -2167,3 +2167,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Revisión visual Beta móvil/escritorio.
 - [x] Añadir la identificación textual de cada extremo con diagrama OEM e instrumento compatible, sin asignación universal de terminales.
 - Estado: texto y figura original integrados; Code Review focalizado PASS tras corregir un separador de línea; Beta visual pendiente.
+
+
+## MAN-PARIDAD-PARTE-V-001 — triage de contenido fuente
+- Fuente: `Manual Borrador_parte V.docx`; evidencia inicial `fuentes-texto-trazabilidad`, run `47815186048`.
+- Inventario: 124 bloques; 24 POSIBLE_OMISION, 70 REVISAR_PARAFRASIS, 28 PROBABLEMENTE_PRESENTE y 2 EXACTO.
+- Prioridad: revisar primero los 24 candidatos POSIBLE_OMISION en M1/M2/M3/M4/M7 y revisar medios fuente faltantes.
+- Auditoría: `Auditoria_MAN-PARIDAD-PARTE-V-001.md`.
+- Plan: `Plan_MAN-PARIDAD-PARTE-V-001.md`.
+- Estado: auditoría iniciada; sin cambios de contenido en módulos.

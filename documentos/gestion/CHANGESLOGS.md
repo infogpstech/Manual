@@ -1827,3 +1827,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se revisan los 36 candidatos REVISAR_PARAFRASIS y 26 PROBABLEMENTE_PRESENTE restantes.
 - Se confirma cobertura en M1/M2/M4/M7; se mantienen las exclusiones técnicas registradas.
 - La paridad textual de Parte IV queda cerrada; revisión visual global sigue aplazada hasta completar las 14 fuentes.
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (inicio de auditoría)
+- Se registra el triage de Parte V: 124 bloques, con 24 candidatos POSIBLE_OMISION para revisión prioritaria.
+- Se documentan destinos M1/M2/M3/M4/M7 y riesgos de procedimientos de bomba, Push Start, BCM y motocicletas.
