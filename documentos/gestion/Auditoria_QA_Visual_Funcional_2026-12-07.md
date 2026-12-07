@@ -594,3 +594,38 @@ Completar el cotejo de M7 contra las secciones correspondientes del PDF consolid
 - **CI:** no se encontraron ejecuciones de workflow asociadas al evento push para este commit documental.
 - **Alcance:** inspección estática únicamente; no sustituye comparación con PDF/DOCX, navegador responsive ni prueba de reproducción.
 
+
+
+## 25. Corrección obligatoria del control secuencial y cobertura por módulo (2026-12-07)
+
+La revisión del historial de esta auditoría confirma que existen cotejos textuales registrados para M1–M6, en ese orden. Sin embargo, esos cotejos no equivalen al cierre integral de cada módulo: en todos permanecen verificaciones visuales, de medios, interacción o responsive. M7 solo tiene inventario estructural/estático y **no** tiene todavía cotejo completo contra el PDF y los DOCX. Por tanto, no se debe interpretar que M1–M6 quedaron aprobados ni que M7 puede darse por auditado.
+
+### Regla de avance obligatoria
+
+1. Retomar la cobertura pendiente desde **M1**, sin borrar ni repetir innecesariamente los cotejos textuales ya documentados. Completar primero las áreas pendientes de M1.
+2. Cerrar la matriz de M1 con evidencia por sección/subsección y continuar con M2, M3 y sucesivamente, sin saltos.
+3. Para cada módulo, recorrer desde el primer bloque visible hasta el último, incluidos glosario y contenido final. No basta con comprobar encabezados o una muestra de secciones.
+4. Para cada bloque, contrastar el texto web con las secciones correspondientes del PDF consolidado y de los DOCX fuente aplicables. Registrar la referencia exacta de cada fuente; si una parte Word no corresponde al bloque, dejarlo explícito y justificarlo.
+5. Cotejar individualmente imágenes, iconos, fotografías, diagramas, infografías, tablas, formularios, órdenes, pies, recortes, proporción, dimensiones visibles, ubicación y secuencia. Distinguir los iconos de las imágenes didácticas y mantener los criterios del apartado 3.
+6. Revisar acordeones, enlaces, panel lateral, animaciones, estados y responsive móvil/escritorio dentro del mismo módulo. Registrar por separado lo que requiera prueba en navegador o Beta.
+7. Un módulo solo puede marcarse **completo** cuando todos sus bloques estén clasificados como conformes, discrepancia confirmada o pendiente de evidencia con causa documentada. Un pendiente no puede ocultarse bajo un estado de conformidad general.
+8. Solo después de cerrar el módulo actual se inicia el siguiente. Está prohibido adelantar inventarios o auditorías de módulos posteriores mientras queden secciones sin recorrer del módulo en curso, salvo una dependencia técnica imprescindible que se registre y no sustituya la secuencia principal.
+
+### Matriz de secuencia y estado real
+
+| Orden | Módulo | Evidencia ya registrada en esta auditoría | Estado de cierre | Siguiente acción secuencial |
+|---:|---|---|---|---|
+| 1 | M1 | Cotejo textual PDF pp. 5–8 / DOCX Parte I; QA-VIS-002 a 004 | **Abierto** | Completar inventario/cotejo visual y funcional de todo M1; confirmar que no haya otros bloques o medios sin revisar |
+| 2 | M2 | Cotejo textual PDF pp. 9–13 / DOCX Parte I; QA-VIS-005 a 009 | **Abierto** | No avanzar hasta cerrar M1; después completar etiquetas, figuras, arneses, tablas y responsive de M2 |
+| 3 | M3 | Cotejo textual PDF pp. 20–35 / DOCX Parte II; tres figuras cotejadas; QA-VIS-010 a 013 | **Abierto** | Completar figuras restantes, OT/formularios, secuencia e interacción y responsive cuando corresponda |
+| 4 | M4 | Cotejo textual Partes III–V; cuatro figuras image39–42 cotejadas; QA-VIS-014 a 016 | **Abierto** | Completar el resto de figuras, periféricos, pruebas, aceptación y responsive |
+| 5 | M5 | Cotejo textual PDF pp. 14–20 / DOCX Parte II, párrs. 1–165; QA-VIS-016 a 018 | **Abierto** | Cotejar individualmente herramientas, materiales, seguridad, figuras y responsive |
+| 6 | M6 | Cotejo textual PDF pp. 100–108 / DOCX Parte VII; QA-VIS-019 a 021 | **Abierto** | Completar figuras, secuencias, acordeones, desinstalación/reactivación y responsive |
+| 7 | M7 | Inventario HTML y verificación estática de rutas/IDs solamente; QA-VIS-022 | **No cotejado con fuentes** | Esperar cierre de M1–M6; luego realizar comparación completa PDF/DOCX, sin tomar el inventario como aprobación |
+| 8–10 | M8–M10 | No hay cotejo dentro de esta auditoría vigente | **No iniciados** | Auditar consecutivamente tras cerrar M7 |
+
+M11 y M12 se mantienen identificados como manuales complementarios independientes, conforme al alcance del registro maestro; no se deben confundir con las siete partes del manual principal ni utilizarlos para saltar M8–M10.
+
+### Punto exacto de reanudación
+
+**La próxima inspección es M1, desde su primera sección y recorriendo únicamente los elementos que aún no tengan evidencia completa.** Los hallazgos textuales QA-VIS-002 a QA-VIS-004 se conservan; no se vuelven a crear. La auditoría de M7 queda en estado preliminar y su cotejo con fuentes se pospone hasta completar los módulos anteriores. No modificar HTML, CSS, JavaScript ni recursos productivos durante esta fase.
