@@ -441,3 +441,11 @@
 - M1: inspección estructural de cuatro acordeones, diez subsecciones en 1.2, dos tablas en 1.2, tabla de glosario y dos iconos de advertencia; sin formularios ni reproductores.
 - QA-VIS-023 registra una brecha de trazabilidad para 1.2.1–1.2.10: el cotejo M1 existente solo cita PDF pp.5–8 y DOCX Parte I párrs.109–182 y no mapea el bloque 1.2. Estado pendiente de evidencia, no omisión confirmada.
 - M1 sigue abierto; no se inicia M2 hasta localizar las fuentes exactas, completar cotejo y revisión visual/responsive de M1. No se modificó código, CSS, JavaScript ni assets.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-SOURCE-MAP — trazabilidad de 1.2 (2026-12-07)
+- HEAD al inicio: 33b341ce5d2bdfd47975b7c3322f9058fe5e663a; rama redesign/manual-ux-2026-11-30; main protegida y sin cambios.
+- Fuente textual verificada: run 47842603679, artifact 16070121595, SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19. Se comprobaron los blobs actuales del PDF y las siete partes DOCX en la rama.
+- Auditoría QA-VIS-023 ampliada: M1 1.2 agrupa temas de varias partes; se documentan correspondencias para voltaje/baterías, fusibles/relés, alimentación/ignición, masa y alternador. Ley de Ohm, P=V×I, PWM y clasificación analógica/digital no se localizaron en las siete fuentes principales. Se registró diferencia PDF/DOCX sobre alternador.
+- Auditoría commit 11a8f282d442f21fa5010a3c3fa3064229a3d08f; plan commit d4cb6eb63b98aab4c277a3a6004b9af7ee0c045a; tareas commit a6638679b0730e6eb02bb7055fce97a6cf87ffd1; changelog commit 40bed2203561de505311aa8e0cab96a6da2f7ea6.
+- M1 sigue abierto; falta cotejo frase por frase, tablas/iconos y pruebas responsive. M2 no se inicia hasta cerrar M1. Sin cambios de código ni assets.
