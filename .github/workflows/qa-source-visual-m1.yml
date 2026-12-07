@@ -1,4 +1,5 @@
 name: QA visual de fuentes — M1
+# Revisión de disparador para reejecutar el render tras el diagnóstico QA-VIS-038.
 
 on:
   push:

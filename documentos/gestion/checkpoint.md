@@ -436,3 +436,9 @@
 - Se amplía el filtro push con `documentos/gestion/checkpoint.md`; este commit de checkpoint debe iniciar una ejecución con el código corregido. Reutilizar el workflow `.github/workflows/qa-source-visual-m1.yml`, revisar el artefacto `qa-source-render-m1` y el mapa `word-page-paragraph-map.txt`.
 - Pendiente inmediato: comprobar nuevo run y artefacto; comparar renders PDF pp.5–8 y Word párrs.109–182 contra capturas Chromium M1 desktop/móvil; registrar hallazgos en la auditoría única. Sin evidencia de fuente renderizada no hay PASS.
 - Sin cambios a HTML/CSS/JS/assets ni documentos fuente; M1 abierto, M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-TRIGGER-039 (2026-12-07)
+- Commit documental anterior: faa58c54a2d9f90d82f808177b4bf466d4f557dc. El workflow no apareció entre las ejecuciones asociadas a ese SHA; solo se observó Pages build. Se inspecciona el disparador en un commit separado para asegurar que GitHub registre la actualización del workflow.
+- Se conserva el filtro de checkpoint y se añade revisión identificable del workflow. El código de extracción XML directa de HEAD c63ba8b permanece vigente.
+- Próximo: consultar Actions para este nuevo SHA; si no se inicia automáticamente, la conexión disponible no ofrece dispatch manual. M1 abierto; M2 bloqueado.
