@@ -2095,3 +2095,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA-VIS-024 incluye validaciones técnicas pendientes sobre corriente convencional/electrones, referencia 12/24 V, rango analógico 0–12 V, afirmación PWM y regla universal Add-a-Fuse.
 - QA-VIS-025 mantiene la diferencia PDF/DOCX sobre alternador; QA-VIS-026 conserva el requisito de electrónica básica y tipos modernos de encendido sin implementar cambios de contenido.
 - Sin cambios productivos ni pruebas visuales de navegador; M1 continúa abierto y bloquea M2.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo M1 1.3 y glosario
+- Cotejados 1.3 contra PDF p.7 y DOCX Parte I párrs.140–163; se registran diferencias en detalles de competencias que QA-VIS-002 ya identificaba.
+- Cotejado glosario contra PDF p.8 y DOCX Parte I párrs.166–182; QA-VIS-003 mantiene omisiones de precisión y diferencia terminológica «Ubicación (Pooling)».
+- Se confirma que las entradas complementarias de telemática no desplazan el glosario fuente y que su ubicación al final de M1 es correcta.
+- No hubo cambios productivos. No se ejecutó navegador ni investigación externa; se registra como limitación, no como prueba aprobada.

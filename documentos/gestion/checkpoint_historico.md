@@ -11177,3 +11177,10 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Registro raíz de tareas preservado en `Tareas_activas_historico_2026-12-07.md`; tareas vigentes consolidadas en `Tareas_activas_38.md`; 240 registros antiguos de checkpoint trasladados al histórico y 29 recientes conservados más esta entrada (30).
 - Las auditorías históricas se conservan; esta es la única auditoría activa para la revisión visual/funcional.
 - Próximo: completar cotejo de las siete partes DOCX/PDF y revisión manual responsive/funcional; no implementar código hasta cerrar auditoría.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM — secuencia de figuras Ford Territory (2026-12-07)
+- Se amplía la auditoría única con F-014: el PDF p.67 presenta F29 antes de la secuencia de p.68; M7 HTML presenta RY02 primero y F29 después (líneas 503–508).
+- La tarea histórica `MAN-PDF-FORD-TERRITORY-CAPTION-001` ya registra la diferencia Word/M7 frente al PDF; falta confirmar directamente la secuencia DOCX.
+- No se modifica código ni se reordenan figuras durante la auditoría.
+- Auditoría: `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`; Beta y registro de tareas actualizados.

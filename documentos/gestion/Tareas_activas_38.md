@@ -145,3 +145,10 @@
 - Se identificaron pendientes técnicos concretos en QA-VIS-024: simplificación sobre sentido de corriente/electrones; referencia 12/24 V; rango analógico 0–12 V; prohibición general sobre PWM; instrucción universal Add-a-Fuse; alcance del sistema de carga.
 - La matriz no aprueba globalmente el contenido ni cierra M1. QA-VIS-025 sigue pendiente por diferencia PDF/DOCX sobre alternador y QA-VIS-026 queda como requisito de evaluación adicional, sin implementación.
 - Próximo: resolver validaciones técnicas documentales, cotejar frase por frase las tablas/avisos y revisar glosario/otros bloques de M1.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — cotejo textual M1, 1.3 y glosario (2026-12-07)
+- Se completó la comparación de 1.3 contra PDF p.7 y DOCX Parte I párrs.140–163. QA-VIS-002 conserva diferencias en fundamentos eléctricos, competencias de transmisión, herramientas, puntos B+/ACC/IGN, aislamiento y diagnóstico.
+- Se completó la comparación del glosario contra PDF p.8 y DOCX Parte I párrs.166–182. QA-VIS-003 conserva los detalles fuente que deben restituirse: configuración, vigencia técnica, empalmes, firmeza de conexiones, relevador/circuitos, alerta silenciosa e inmediata, término «Ubicación (Pooling)», probador de línea/antes-después, ejecución de comandos, autorización/estado final y datos de contacto/ubicación/horario/servicio.
+- Las entradas complementarias GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID pueden conservarse; glosario al final de M1 es estructura correcta.
+- No se modificó contenido productivo. Prueba visual de navegador y consulta externa técnica no disponibles en la conexión activa; quedan explícitamente pendientes y no se declaran aprobadas.

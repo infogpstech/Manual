@@ -1,24 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM — secuencia de figuras Ford Territory (2026-12-07)
-- Se amplía la auditoría única con F-014: el PDF p.67 presenta F29 antes de la secuencia de p.68; M7 HTML presenta RY02 primero y F29 después (líneas 503–508).
-- La tarea histórica `MAN-PDF-FORD-TERRITORY-CAPTION-001` ya registra la diferencia Word/M7 frente al PDF; falta confirmar directamente la secuencia DOCX.
-- No se modifica código ni se reordenan figuras durante la auditoría.
-- Auditoría: `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`; Beta y registro de tareas actualizados.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-001-ADDENDUM-2 — cotejo visual Parte II y IV (2026-12-07)
 - Parte II image15 (1047×1203) coincide en contenido/composición con `m3_identificacion_vehiculo.webp` de M3; tamaño renderizado pendiente.
 - Parte IV image34 (1280×573) coincide visualmente con `m7_corte_ignicion_ubicacion_arnes_parte_iv.png`; image36 (886×571) coincide con `m7_ford_escape_2013_2019_ubicaciones_ignicion.png` y se conserva como composición única de tres vistas.
@@ -335,3 +316,13 @@
 - No se modificó HTML, CSS, JavaScript ni assets. No se ejecutó navegador; las pruebas visuales siguen pendientes.
 - Pendientes: validar técnicamente las afirmaciones; cotejar tablas/avisos y glosario; revisar los demás bloques de M1; pruebas móvil/escritorio y cierre con evidencia.
 - Siguiente: completar validaciones y revisión restante de M1 antes de M2.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-1.3-GLOSSARY — cotejo textual (2026-12-07)
+- HEAD de inicio: `0d658d2cd6aca0dea5d5e3a29dec2445da8e8924`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
+- Se completó cotejo textual de 1.3 con PDF p.7 / DOCX Parte I párrs.140–163 y del glosario 1.4 con PDF p.8 / DOCX Parte I párrs.166–182.
+- QA-VIS-002 y QA-VIS-003 conservan diferencias textuales concretas que deberán corregirse después de la auditoría, sin eliminar las competencias ni definiciones fuente.
+- Las entradas técnicas complementarias del glosario pueden conservarse; la ubicación del glosario al final de M1 es correcta.
+- Sin cambios en HTML/CSS/JS/assets. No se ejecutó navegador ni investigación externa por falta de herramientas disponibles en la conexión; ambas validaciones siguen pendientes.
+- Pendientes: resolver técnicamente QA-VIS-024/025/026; inspeccionar visualmente M1 en móvil/escritorio; revisar acordeones, navegación, tablas e iconos; cerrar M1 con evidencia.
+- Siguiente: completar la auditoría funcional/visual restante de M1 antes de iniciar M2.

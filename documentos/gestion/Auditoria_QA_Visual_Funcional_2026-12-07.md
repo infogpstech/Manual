@@ -751,3 +751,51 @@ La revisión de las fuentes de extracción del run 47842603679 / artifact 160701
 - **1.2.6–1.2.10:** las explicaciones deben seguir siendo introductorias. Las ubicaciones son orientativas y las denominaciones BAT+/ACC/IGN describen funciones, no colores universales. No sustituir procedimientos de conexión ni reglas de seguridad de los módulos canónicos.
 - **Restricción transversal:** no recomendar desconectar la batería; la explicación de baterías, voltajes o sistemas de carga no debe alterar esta instrucción del manual.
 
+
+
+## 13. Cotejo textual detallado — M1, 1.3 y 1.4 (2026-12-07)
+
+### 13.1 Conocimientos y habilidades básicas para la instalación
+**Fuente:** PDF p. 7 y DOCX Parte I, párrs. 140–163.  
+**Web:** `modulos/modulo1.html`, bloque «1.3. Conocimientos y habilidades básicas para la instalación».
+
+La web mantiene siete competencias y su orden general, pero no conserva todos los matices de la fuente:
+
+1. **Fundamentos de electricidad:** la fuente exige comprender voltaje, corriente y resistencia, el flujo de energía, conexiones seguras y prevención de sobrecargas. La web conserva las magnitudes y el comportamiento general de circuitos, pero no explicita conexiones seguras ni sobrecargas.
+2. **Sistema eléctrico y mecánico:** la fuente pide reconocer batería, caja de fusibles y sistemas de arranque, además de saber operar transmisiones manuales y automáticas para pruebas de seguridad y movilidad. La web sustituye la competencia de operación por conocer precauciones para trabajar con ambas transmisiones. No es una equivalencia literal; recuperar el alcance fuente sin añadir una exigencia de conducción ajena al procedimiento operativo.
+3. **Herramientas:** la fuente enumera alicates, desarmadores y pelacables, y destaca el multímetro para validar señales antes de empalmar. La web generaliza las herramientas manuales/de diagnóstico y añade el probador de línea y referencia a M5. Mantener los ejemplos fuente y el contenido adicional compatible.
+4. **Diagramas:** la fuente nombra explícitamente B+, ACC e ignición como puntos recomendados por el fabricante. La web habla de diagramas y documentación técnica, pero no conserva esos tres ejemplos de forma expresa.
+5. **Seguridad:** ambas versiones conservan la prevención de cortocircuitos y daños a módulos. La fuente destaca el aislamiento correcto de cada conexión; la web lo expresa como conexiones correctamente protegidas. Correspondencia conceptual, con detalle fuente que debe restituirse.
+6. **Comunicación/documentación:** la fuente pide interacción profesional, reporte del estado inicial y documentación mediante órdenes de trabajo o fotografías. La web conserva interacción, OT y evidencias; correspondencia general conforme.
+7. **Diagnóstico:** la fuente exige identificar y resolver fallas durante o después de la instalación y asegurar que los sistemas originales sigan operando. La web cambia parte de esa competencia por reconocer cuándo detener el trabajo y solicitar apoyo. La precaución adicional puede mantenerse como complemento, pero no sustituir la competencia fuente.
+
+**Resultado:** cotejo textual completado para 1.3; QA-VIS-002 permanece confirmado y requiere recuperar los detalles fuente indicados en la fase de corrección. No se modificó el manual durante esta auditoría.
+
+### 13.2 Glosario de términos operativos
+**Fuente:** PDF p. 8 y DOCX Parte I, párrs. 166–182.  
+**Web:** `modulos/modulo1.html`, tabla «1.4. Glosario de términos operativos».
+
+- **Instalación nueva:** la web omite que el proceso incluye la configuración inicial del dispositivo.
+- **Desinstalación:** conserva el retiro del equipo/periféricos y la restauración del sistema eléctrico; correspondencia general.
+- **Reinstalación:** omite validar la vigencia de la configuración técnica del equipo.
+- **Traspaso:** conserva retiro, traslado a otro vehículo y actualización de datos; correspondencia general.
+- **Revisión por falla:** la fuente incluye equipo y calidad de señal; la web amplía a instalación y comunicación. Mantener los conceptos fuente y la ampliación si se define sin reemplazarlos.
+- **Revisión preventiva:** la web incluye conexiones, cableado, batería de respaldo y funciones, pero omite la revisión de empalmes y la firmeza de conexiones expresamente citadas en la fuente.
+- **Bloqueo de motor:** la fuente especifica el relevador y la interrupción de circuitos de combustible o ignición para detener el vehículo remotamente. La web lo resume como inmovilización mediante sistema de control validado; debe restituir la definición operativa fuente sin convertirla en instrucción de conexión universal.
+- **Apertura de seguros:** conserva integración con cierre centralizado y comando remoto; correspondencia general.
+- **Botón de pánico (SOS):** la fuente especifica alerta silenciosa e inmediata enviada por el conductor. La web conserva el envío al centro de monitoreo, pero omite «silenciosa e inmediata» y el rol del conductor.
+- **Ubicación (Pooling):** la web cambia el término fuente por «Consulta de ubicación». Registrar la diferencia terminológica y conservar el término de la fuente junto con una aclaración comprensible, sujeto a revisión editorial.
+- **Pruebas manuales:** la fuente menciona probador de línea y validación antes y después de la instalación. La web generaliza herramientas, señales y funcionamiento; faltan el instrumento y los dos momentos.
+- **Pruebas de plataforma:** la fuente incluye recepción de ubicación, eventos y ejecución de comandos (cortes/aperturas). La web conserva ubicación/eventos/funciones habilitadas, pero no explicita la ejecución de comandos.
+- **Orden de Trabajo (OT):** la fuente define el documento como autorización y registro de cliente, vehículo, materiales y estado final. La web enumera datos y trabajo efectuado, pero omite el carácter de autorización y el estado final.
+- **Datos de instalación:** la web mantiene la información técnica/logística y compatibilidad, pero omite mencionar expresamente datos de contacto, ubicación, horario y tipo de servicio.
+
+Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID no desplazan términos de la fuente y pueden conservarse como vocabulario complementario, sujeto a la validación terminológica/técnica ya registrada. La ubicación del glosario al final de M1 es correcta por instrucción del responsable y no constituye hallazgo.
+
+**Resultado:** cotejo textual del glosario completado; QA-VIS-003 permanece confirmado y requiere restitución de los detalles fuente enumerados. No se alteró HTML ni contenido productivo.
+
+### 13.3 Alcance de validaciones aún pendientes de M1
+- Los cotejos textuales de introducción/presaberes (PDF pp. 5–6), 1.3 (PDF p. 7) y 1.4 (PDF p. 8) están realizados. Los detalles omitidos se mantienen como hallazgos para la fase de corrección.
+- La trazabilidad de 1.2.1–1.2.10 está individualizada; siguen pendientes las validaciones técnicas de QA-VIS-024 y la decisión documental QA-VIS-025.
+- No se ejecutó prueba visual real de navegador móvil/escritorio en esta sesión: las herramientas de navegador/automatización visual no están disponibles en la conexión activa. La inspección HTML/CSS no se presenta como aprobación visual. Mantener pendiente la evidencia en viewports 360/390/768/1366 px y revisión de teclado/foco/scroll de tablas e iconos.
+- La consulta externa de fuentes técnicas no está disponible mediante las herramientas conectadas en esta sesión. No se inventan referencias ni se afirma una investigación externa realizada; las afirmaciones que requieren fuente técnica externa quedan pendientes de verificación documentada antes de implementar.
