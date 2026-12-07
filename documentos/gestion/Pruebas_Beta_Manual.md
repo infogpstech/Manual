@@ -1184,8 +1184,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 
 ### MAN-PARTE-IV-IGNITION-CUT-001 — ubicación y figuras del corte de ignición
-- [ ] Confirmar que M7 conserve la distancia mínima de 20 cm desde el conector más cercano.
-- [ ] Confirmar que las ubicaciones alternativas de la fusilera, clúster, radio y módulo de clima estén contextualizadas.
-- [ ] Verificar la figura original de separación del corte y su relación con el procedimiento.
-- [ ] Verificar la figura original del ejemplo Ford Escape 2013–2019 y su pie contextual.
+- [x] Confirmar que M7 conserve la distancia mínima de 20 cm desde el conector más cercano.
+- [x] Confirmar que las ubicaciones alternativas de la fusilera, clúster, radio y módulo de clima estén contextualizadas.
+- [x] Verificar la figura original de separación del corte y su relación con el procedimiento.
+- [x] Verificar la figura original del ejemplo Ford Escape 2013–2019 y su pie contextual.
 - [ ] Comprobar proporción, orden, legibilidad y ausencia de recorte en móvil y escritorio.

@@ -1943,3 +1943,10 @@
 - Script: `scripts/integrar_parte_iv_ignition_cut_m7.py`, valida DOCX, hashes, contexto OOXML y backup M7 antes de editar.
 - Backup exacto workflow previo: blob `7678de5026fbd711998496e4d347fdd1f0e7432f`.
 - Siguiente: ejecutar únicamente este integrador con etiquetas `[parity-only][part-iv-ignition-media-only]`.
+
+## MAN-CP-MAN-PARTE-IV-IGNITION-CUT-001 — implementación (2026-12-07)
+- M7 backup exacto previo: blob 7e26eaa46f3e4274d2f0d4ddae6a77103a74e1b6.
+- Se integran los originales image34 (1280 × 573) e image36 (886 × 571), con tamaño y SHA-256 comprobados contra el DOCX.
+- M7 conserva el criterio de 20 cm, ubicaciones alternativas y el ejemplo Ford Escape 2013–2019; ambas figuras permanecen independientes y en orden.
+- No se migra la prueba de corte con motor encendido ni el pinout 30/87a genérico.
+- Beta visual móvil/escritorio pendiente.

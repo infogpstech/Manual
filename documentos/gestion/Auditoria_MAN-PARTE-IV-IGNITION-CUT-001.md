@@ -27,3 +27,11 @@
 - Backup previo del workflow de extracción: se crea como blob Git antes de modificar el workflow.
 - No se modifican todavía M4 ni M7.
 - **Resultado:** dos brechas textuales/visuales confirmadas; inspección de los binarios originales pendiente.
+
+## Inspección visual e integración (2026-12-07)
+- image34: fotografía original de arnés/conexiones detrás del tablero junto a la fusilera; 1280 × 573 px, RGB. Se conserva completa.
+- image36: diagrama original de Ford Escape 2013–2019 con tres ubicaciones numeradas; 886 × 571 px, RGBA. Se conserva completo.
+- Tamaños y SHA-256 coinciden con el DOCX; no se transforman ni recortan los PNG.
+- Ambas figuras se integran en M7, en orden y junto al texto correspondiente.
+- Se excluye de este lote la prueba de corte con motor encendido y el pinout 30/87a genérico por requerir revisión técnica independiente.
+- Backup M7 previo: blob 7e26eaa46f3e4274d2f0d4ddae6a77103a74e1b6.

@@ -25,3 +25,9 @@
 - No recortar, recrear, sustituir ni reordenar arbitrariamente las imágenes originales.
 
 **Estado:** fase 1 pendiente de extracción selectiva.
+
+## Resultado de implementación (2026-12-07)
+- Integrados los dos PNG originales con bytes, tamaño y SHA-256 verificados.
+- Añadida la distancia de 20 cm, las ubicaciones alternativas y el ejemplo Ford Escape 2013–2019 con sus figuras originales.
+- Se conserva la composición completa, proporción y orden de ambas figuras.
+- Beta visual real en móvil/escritorio permanece pendiente.
