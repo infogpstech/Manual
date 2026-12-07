@@ -385,3 +385,12 @@
 - Las capturas Chromium CI confirman que el propósito M1 aparece alineado a la izquierda en móvil 390 y escritorio 1440 px; QA-VIS-029 queda confirmado visualmente frente a la norma de justificación.
 - La tabla del glosario se revisó a 320/390 px: no se aprecia recorte lateral; términos y definiciones se envuelven en varias líneas. Sin nuevo hallazgo independiente; conservar observación de legibilidad para el cotejo de fuente.
 - Sin cambios productivos. M1 abierto y M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-EDITORIAL-NAV-034 — revisión editorial y navegación (2026-12-07)
+- Se amplió `Normas_repositorio.md` con requisitos técnicos para imágenes (nombre, tipo, medidas, relación de aspecto, posición, alineación, ajuste de texto y viewport), iconos funcionales en línea (Lock/Unlock/Check Engine/EPC), títulos/economía del lenguaje, navegación, metatexto y aclaraciones redundantes.
+- QA-VIS-034 registra título web 1.3 más extenso que los títulos fuente y dos frases metatextuales en cierres de 1.3 y 1.4 que describen la organización del manual. Se distinguen de referencias concretas útiles como «Consultar el M5».
+- M1 no presenta Lock/Unlock/Check Engine/EPC en línea en el tramo revisado; los triángulos warning son iconos independientes ya clasificados.
+- Navegación HTML M1: botón Contenido, índice global `manual-toc`, retorno al índice principal, acordeones 1.1–1.4 y retorno al inicio. La interacción/destino real del índice queda pendiente de prueba funcional.
+- Los párrafos 109–182 de Parte I no tienen figuras fuente en el inventario; por ello no hay medidas/proporciones fuente para comparar en ese bloque. La comparación visual fuente-web sigue pendiente; M1 abierto; M2 bloqueado.
+- No se modificó el manual ni documentos fuente.
