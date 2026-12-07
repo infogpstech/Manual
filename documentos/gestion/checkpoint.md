@@ -26,24 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-ORDEN-MODELOS-074 (2026-12-07)
-- QA-VIS-068: comparación visual de modelos M2 p.9–10. Se registra inversión de orden CalAmp/GMT100 en el bloque web; GV300W, GV310LAU, GV58LAU y GV75W están representados.
-- Sin captura Chromium responsive ni cambios productivos.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-DOCX-076 (2026-12-07)
 - QA-VIS-069: revisadas las siete extracciones DOCX del artefacto fuentes-texto-trazabilidad (run 47842603679; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19).
 - No se localizaron las instrucciones generales de medir antes de cortar, corte diagonal de conductores no utilizados ni longitud de reserva. Parte IV párr.155 solo aborda el cable del botón de pánico.
@@ -460,4 +442,10 @@
 - Primer artefacto: run 47946450268, artifact 16116716375, SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46. Sus capturas corresponden a M12 aunque sus nombres tienen prefijo m11; se corrigió el auxiliar para próximos renders.
 - No se modificó el manual productivo ni los documentos fuente. Los hallazgos quedan reservados para una fase correctiva con autorización expresa; la aceptación Beta física sigue pendiente.
 - HEAD verificado antes del commit: 62bf8c6986eec29d079fdc18a9d7493d88726894; main: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-MAESTRO-105 (2026-12-07)
+- Se actualizó `Tareas_activas.md` para apuntar a `Tareas_activas_50.md`, que es el registro vigente tras el cierre M12. El maestro anterior apuntaba incorrectamente a Tareas_activas_39.md y conservaba M2 como tarea actual.
+- Auditoría visual M1–M12 cerrada observacionalmente; QA-VIS-081–088 quedan en la auditoría única. Incidencias correctivas y aceptación Beta física siguen abiertas.
+- Próxima actividad sin alterar producción: consolidar y priorizar el backlog correctivo. La implementación requiere autorización expresa del responsable.
+- Commit anterior de cierre M12: cea02980951467808e233d77b80f34329c767a60. Rama main verificada en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no modificada.
 

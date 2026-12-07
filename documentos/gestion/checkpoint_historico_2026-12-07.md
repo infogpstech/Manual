@@ -367,3 +367,9 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-BUZZER-SENSORES-073 (2026-12-07)
 - QA-VIS-067: cotejo textual de M2 2.3.5–2.3.6 con fuente p.15. Se confirma conservación de conexiones buzzer, módulo/configuración del sensor de temperatura y compatibilidad/variabilidad del sensor de combustible. Sin omisiones textuales sustantivas identificadas.
 - M2 continúa en auditoría; sin cambios productivos.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-ORDEN-MODELOS-074 (2026-12-07)
+- QA-VIS-068: comparación visual de modelos M2 p.9–10. Se registra inversión de orden CalAmp/GMT100 en el bloque web; GV300W, GV310LAU, GV58LAU y GV75W están representados.
+- Sin captura Chromium responsive ni cambios productivos.
