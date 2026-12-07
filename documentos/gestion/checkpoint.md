@@ -340,3 +340,10 @@
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-TEXT-ALIGN-029 — alineación introductoria (2026-12-07)
 - Se registra QA-VIS-029: `#m1-introduccion` fuerza alineación izquierda y contradice el criterio global de texto justificado de `Normas_repositorio.md`, salvo aprobación específica.
 - No se modifica CSS. Pendiente confirmar autorización y resolver en fase posterior. M1 permanece abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-SCOPE-ONLY-AUDIT — alcance corregido (2026-12-07)
+- El responsable confirmó que la fase actual es exclusivamente auditoría visual comparativa del manual web frente a PDF y Word.
+- Solo comparar y registrar hallazgos en el archivo único de auditoría. No corregir, implementar ni modificar código, contenido web, estilos, imágenes, estructura o recursos.
+- La inspección de código/DOM no se considera evidencia de comparación visual. Los controles sin renderizado real permanecen pendientes.
+- Las correcciones pertenecen a una fase posterior, sujeta a autorización expresa. Continuar el cotejo fuente-web apartado por apartado.
