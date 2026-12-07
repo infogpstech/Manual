@@ -373,7 +373,7 @@ Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 
 - **Medios cotejados visualmente:** cuatro imágenes de la fuente Parte III coinciden con los recursos web: image39 ↔ `m4_puntos_conexion_arnes.jpg`; image40 ↔ `m4_ruta_cableado_puerta_estribo.jpg`; image41 ↔ `m4_calibres_cableado_referencia.png`; image42 ↔ `m4_empalmes_escalonados.png`. Se conservan los rótulos de calibres 16/22 y el contenido de las fotografías de recorrido/empalmes.
 - **Limpieza:** el apartado web conserva los criterios fuente de higiene durante la instalación, retiro de residuos y entrega del vehículo limpio (DOCX Parte III, párrafos 136–161).
 
-### QA-VIS-013 — La prohibición general de soldadura contradice la fuente específica del micrófono
+### QA-VIS-014 — La prohibición general de soldadura contradice la fuente específica del micrófono
 - **Módulo/sección:** M4, bloque global posterior a 4.5 «Periféricos adicionales» y servicio de micrófono.
 - **Prioridad:** alta.
 - **Estado:** confirmado; validación técnica pendiente.
@@ -385,7 +385,7 @@ Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 
 - **Corrección requerida:** solicitar validación técnica del método aplicable al micrófono y del alcance de la recomendación general. No extender una prohibición a todos los periféricos ni restaurar la soldadura sin confirmar el procedimiento aprobado. Diferenciar expresamente el método autorizado para micrófono del método para los demás empalmes.
 - **Dependencias o dudas:** aprobación técnica documentada y, si se invoca una norma externa, identificación de su referencia.
 
-### QA-VIS-014 — Se omiten detalles fuente de conexión y ubicación del micrófono
+### QA-VIS-015 — Se omiten detalles fuente de conexión y ubicación del micrófono
 - **Módulo/sección:** M4, «4.5. Periféricos adicionales — Micrófono».
 - **Prioridad:** media.
 - **Estado:** confirmado.
@@ -397,7 +397,7 @@ Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 
 - **Corrección requerida:** recuperar los datos de conexión y ubicación de la fuente o enlazar de forma inequívoca al apartado donde estén desarrollados, evitando duplicar información sensible de ubicación más allá de lo necesario para el instalador.
 - **Dependencias o dudas:** confirmar que los pines y colores se mantengan para las revisiones GV300W/GV310LAU contempladas.
 
-### QA-VIS-015 — La afirmación «Norma Técnica» sobre Western Union no tiene respaldo identificado
+### QA-VIS-016 — La afirmación «Norma Técnica» sobre Western Union no tiene respaldo identificado
 - **Módulo/sección:** M4, advertencia global al final de la página.
 - **Prioridad:** media.
 - **Estado:** confirmado; referencia normativa pendiente.
@@ -418,9 +418,9 @@ Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 
 ## 17. Estado de cobertura de M4
 - **Texto de arnés, calibres, recorrido, empalmes y terminales:** cotejado parcialmente y conforme en los puntos indicados.
 - **Medios fuente:** cuatro coincidencias visuales confirmadas; el resto pendiente.
-- **Micrófono:** QA-VIS-013/014 registrados; método y detalles de conexión requieren validación.
-- **Rótulo «Norma Técnica»:** QA-VIS-015 registrado.
+- **Micrófono:** QA-VIS-014/014 registrados; método y detalles de conexión requieren validación.
+- **Rótulo «Norma Técnica»:** QA-VIS-016 registrado.
 - **Pruebas, aceptación, periféricos adicionales y responsive:** cotejo pendiente de cierre.
 
 ## 18. Próximo paso de auditoría
-Continuar con M5 y las fuentes que correspondan a las funciones/periféricos y pruebas de instalación; mantener abiertos QA-VIS-013 a QA-VIS-015 hasta recibir validación técnica.
+Continuar con M5 y las fuentes que correspondan a las funciones/periféricos y pruebas de instalación; mantener abiertos QA-VIS-014 a QA-VIS-016 hasta recibir validación técnica.

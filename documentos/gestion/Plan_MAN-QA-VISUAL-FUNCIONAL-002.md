@@ -88,7 +88,7 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 ## Avance de M4 (2026-12-07)
 - Se cotejó texto de arnés, calibres 16/22, puntos de conexión, tendido, empalmes, encintado y terminales contra DOCX Parte III/IV.
 - Se verificaron visualmente cuatro imágenes fuente: puntos de conexión (image39), recorrido del arnés (image40), calibres (image41) y empalmes escalonados (image42); coinciden con los recursos web.
-- QA-VIS-013: advertencia general contra soldadura contradice la recomendación fuente específica para micrófono.
-- QA-VIS-014: faltan detalles de conexión y ubicación del micrófono en su sección web.
-- QA-VIS-015: «Norma Técnica» sobre Western Union carece de referencia normativa identificada.
+- QA-VIS-014: advertencia general contra soldadura contradice la recomendación fuente específica para micrófono.
+- QA-VIS-015: faltan detalles de conexión y ubicación del micrófono en su sección web.
+- QA-VIS-016: «Norma Técnica» sobre Western Union carece de referencia normativa identificada.
 - Resto de imágenes, pruebas, periféricos y responsive pendientes.

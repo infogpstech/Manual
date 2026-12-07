@@ -1,29 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-VI-MEDIA-001 — extractor protegido y listo (2026-12-07)
-- HEAD de inicio: `deffead74535d5c7c3aab04c90a24c0c376812da`; rama `redesign/manual-ux-2026-11-30`.
-- Script `scripts/extraer_medios_parte_vi.py` respaldado en blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
-- Se añadió guardia contra colisión de nombres base de miembros OOXML, evitando sobrescritura silenciosa al exportar.
-- El script mantiene validación del blob fuente Parte VI `804fab4a4f43d580b198a750d0370ade2522cfed`, 25 medios únicos y 30 referencias contextuales.
-- Próximo: commit con etiqueta `[parity-only][part-vi-media-only]`, revisar run y artifact; no modificar HTML/CSS/assets hasta terminar la inspección visual.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — corrección CRC del extractor (2026-12-07)
 - HEAD verificado: `1b0a873fbc3b24007264eaaf82e396beecc7a0ec`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
 - Ejecución de extracción: run `47837380575`; compilación, self-test, extracción de fuentes y mapa OOXML (296 referencias) PASS; extracción selectiva Parte VI bloqueada por `BadZipFile: Bad CRC-32` en `word/media/image24.png`.
@@ -448,6 +424,14 @@
 - HEAD de inicio: `f67c389eef8b95191cbcf6f755dea22918853ac7`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
 - Cotejo de M4 con DOCX Parte III/IV: arnés, calibres 16/22, puntos de conexión, recorrido, empalmes, encintado y terminales.
 - Cuatro figuras fuente image39–42 coinciden visualmente con los recursos web (puntos de conexión, recorrido, calibres y empalmes escalonados).
-- QA-VIS-013: advertencia global anti-soldadura contradice el método fuente específico para micrófono; QA-VIS-014: detalles de conexión y ubicación de micrófono no aparecen en su sección; QA-VIS-015: «Norma Técnica» sin referencia identificada.
+- QA-VIS-014: advertencia global anti-soldadura contradice el método fuente específico para micrófono; QA-VIS-015: detalles de conexión y ubicación de micrófono no aparecen en su sección; QA-VIS-016: «Norma Técnica» sin referencia identificada.
 - Resto de figuras, pruebas, periféricos y responsive pendientes. No se modificó HTML/CSS/JS/assets.
 - Próximo: continuar con M5 y fuentes de periféricos/pruebas.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002 — corrección de identificadores de hallazgos (2026-12-07)
+- HEAD previo: `24899828b2b9fd79c2714228eff5c7318f12ef82`; rama `redesign/manual-ux-2026-11-30`; `main` sin modificaciones.
+- Se detectó colisión de IDs: QA-VIS-013 estaba asignado tanto a la fotografía de baterías omitida en M3 como a la soldadura del micrófono en M4.
+- Se conserva QA-VIS-013 para M3 y se renumeran los hallazgos de M4: micrófono/soldadura QA-VIS-014, detalles de conexión/ubicación QA-VIS-015 y rótulo «Norma Técnica» QA-VIS-016.
+- Se actualizaron auditoría, tareas, plan y changelog para mantener trazabilidad única. Sin cambios en código ni recursos productivos.
+- Este registro documenta la corrección en el mismo commit.

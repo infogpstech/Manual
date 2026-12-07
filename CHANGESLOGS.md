@@ -13,3 +13,8 @@
 - Se confirma que la fotografía fuente de baterías reales (Parte III, imagen 14) no aparece en M3; se registra QA-VIS-013.
 - Se amplía QA-VIS-012 con la omisión de las imágenes fuente 18 y 19 del probador de línea.
 - Se actualizan auditoría, tareas, plan, Beta y checkpoint. Sin cambios productivos.
+
+
+## 2026-12-07 — Corrección de identificadores QA
+- Se resuelve la colisión del ID QA-VIS-013: se conserva para la fotografía de baterías omitida en M3; los hallazgos de micrófono y empalmes de M4 pasan a QA-VIS-014, QA-VIS-015 y QA-VIS-016.
+- Se sincronizan auditoría, tareas, plan y checkpoint. Sin cambios productivos.
