@@ -1926,3 +1926,11 @@
 - Se añade una extracción de solo dos PNG originales de Parte IV; valida SHA Git del DOCX, tamaño, SHA-256 y contexto OOXML antes de publicar el artefacto.
 - No se modifica M4/M7 ni se integran imágenes en esta fase.
 - Próximo: revisar el artefacto selectivo, confirmar contenido/duplicados y definir integración mínima.
+
+
+
+## MAN-MEDIA-FUEL-IGNITION-001 — integración de figuras originales
+- Medios extraídos de Manual Borrador_parte V.docx y publicados como WebP en assets/images: ford-territory-2025-rele-encendido-ry02.webp, ford-territory-2025-fusible-encendido-f29.webp y honda-africa-twin-2022-fusible-bomba-combustible.webp.
+- M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
+- image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
+- Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
