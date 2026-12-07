@@ -2218,3 +2218,14 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Completar revisión de 70/70 candidatos REVISAR_PARAFRASIS.
 - [ ] Revisar los 28 candidatos PROBABLEMENTE_PRESENTE.
 - **Estado:** revisión semántica completa; sin cambios productivos por omisiones no confirmadas.
+
+
+
+### MAN-PARIDAD-PARTE-V-001 — cierre de triage textual (2026-12-07)
+- [x] Revisar 24/24 candidatos POSIBLE_OMISION.
+- [x] Revisar 70/70 candidatos REVISAR_PARAFRASIS.
+- [x] Revisar 28/28 candidatos PROBABLEMENTE_PRESENTE.
+- [x] Confirmar los 2 candidatos EXACTO.
+- [x] Mantener restricciones OEM/seguridad y evitar duplicación de contenido o medios.
+- **Resultado:** 124/124 bloques clasificados; no se requiere cambio textual adicional en M1/M2/M3/M4/M7 por la Parte V.
+- [ ] Continuar con la revisión visual de medios de Parte V y las brechas documentales aún abiertas.

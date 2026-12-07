@@ -1869,3 +1869,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se contrastaron los 35 candidatos restantes de Parte V sobre fusibles/relés, BCM, bloqueo de arranque y motocicletas.
 - Se confirmó cobertura condicionada al modelo y se mantuvieron fuera instrucciones de intervención genéricas o pruebas de apagado exploratorias.
 - Resultado acumulado: 70/70 candidatos REVISAR_PARAFRASIS revisados; sin cambios HTML por este lote.
+
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (cierre de triage textual)
+- Se revisaron 28 candidatos PROBABLEMENTE_PRESENTE y 2 EXACTO.
+- Resultado acumulado: 124/124 bloques clasificados; no se detectó omisión textual adicional.
+- Próximo: revisar medios visuales retenidos de Parte V conforme a la matriz, sin integrar imágenes sin procedencia/contexto técnico suficiente.

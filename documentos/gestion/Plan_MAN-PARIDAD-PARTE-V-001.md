@@ -57,3 +57,13 @@
 - [x] Contrastar bloques 114–124 sobre Shock, CDI, AC y EFI.
 - **Resultado:** 70/70 candidatos REVISAR_PARAFRASIS revisados en dos lotes; no se identifica una omisión que requiera cambio HTML.
 - **Siguiente:** cotejar los 28 candidatos PROBABLEMENTE_PRESENTE.
+
+
+
+## Cierre de triage textual
+- [x] Revisar 24/24 POSIBLE_OMISION.
+- [x] Revisar 70/70 REVISAR_PARAFRASIS en dos lotes.
+- [x] Revisar 28/28 PROBABLEMENTE_PRESENTE y confirmar su correspondencia con títulos, secciones y contenido de M1/M2/M3/M4/M7.
+- [x] Confirmar 2 bloques EXACTO como coincidencias directas en el inventario de paridad.
+- **Resultado:** 124/124 bloques clasificados; no se identifica una omisión textual adicional que requiera modificación HTML en Parte V.
+- **Siguiente:** revisar la matriz visual de Parte V y los medios aún retenidos por procedencia, identificación de modelo o correspondencia contextual; no integrar figuras excluidas o sin respaldo OEM.

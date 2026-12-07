@@ -2136,3 +2136,13 @@
 - Se mantienen restricciones contra cortes genéricos en BCM/fusilera, extrapolación de terminales, conexión directa GPS→Shock y pruebas que puedan apagar el motor durante la identificación.
 - Resultado acumulado: 70/70 candidatos REVISAR_PARAFRASIS revisados en dos lotes; sin omisión adicional que requiera modificación HTML.
 - Próximo: cotejar los 28 candidatos PROBABLEMENTE_PRESENTE y cerrar triage textual Parte V.
+
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — cierre de triage textual (2026-12-07)
+- HEAD de inicio de cierre: `25f7217200572c96db9ac7238492efcf8d4b82ec`.
+- Se revisaron los 28 candidatos PROBABLEMENTE_PRESENTE contra M1/M2/M3/M4/M7.
+- Resultado acumulado Parte V: 24 POSIBLE_OMISION + 70 REVISAR_PARAFRASIS + 28 PROBABLEMENTE_PRESENTE + 2 EXACTO = 124/124 bloques clasificados.
+- No se confirmó una omisión textual adicional que requiera modificar HTML.
+- Las diferencias de procedimiento (pestillo de puerta, pruebas de señal, BCM, circuitos de bomba/relé y Shock) se mantienen sujetas a procedimiento OEM, compatibilidad y seguridad; no se replican pruebas exploratorias ni asignaciones universales.
+- Próxima prioridad: revisión de medios visuales de Parte V según `Matriz_imagenes_Parte_V.md`; verificar únicamente medios aún no resueltos y preservar los excluidos por marcas de agua, falta de identificación o ausencia de validación.

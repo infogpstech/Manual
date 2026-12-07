@@ -120,3 +120,21 @@ Se contrastaron los textos exactos del TSV fuente con M7 §§7.5 y 7.2, M4 y M1.
 - **Bloques 114–124:** M7 contempla Shock, señal de apagado, riesgo de activación accidental, interfaz mediante relé, señal AC pulsante en algunos CDI y alternativa EFI/bomba. La referencia a borne negativo se mantiene como ejemplo condicionado al esquema; no se recomienda una conexión directa GPS→Shock.
 
 **Resultado del segundo lote:** los 35 candidatos restantes de REVISAR_PARAFRASIS quedan contrastados. La cobertura vigente preserva el sentido técnico con restricciones más precisas; no se confirma una omisión adicional que requiera cambio productivo.
+
+
+
+## Cierre de 28 candidatos PROBABLEMENTE_PRESENTE — 2026-12-07
+
+Se revisaron los 28 registros restantes contra las secciones actuales de M1/M2/M3/M4/M7. La clasificación automática correspondía mayoritariamente a encabezados, subtítulos o párrafos con coincidencia semántica; la comprobación directa confirma:
+
+- **Bloques 1, 17, 20, 25, 32, 38, 41, 55, 57 y 59:** títulos/encabezados y divisiones temáticas de Push Start, bomba, tipos de alimentación y corte de ignición; están reflejados en la estructura de M7.
+- **Bloques 39 y 40:** descripción de la alimentación tipo ignición, caída ligera de tensión durante arranque y comportamiento en IGN; presente en M7 §7.5.
+- **Bloques 49 y 51:** cierre de puertas y espera para reposo; M7 contiene la espera de 2–3 minutos como referencia del flujo, pero para otros vehículos exige el tiempo de reposo OEM. No se mantiene el accionamiento forzado del pestillo con herramienta; se reemplazó por procedimiento de servicio y no forzar el mecanismo.
+- **Bloques 63 y 67:** localización de fusileras y lectura de diagramas; presente en M7 con caja interior/compartimiento motor y validación de orientación/variante.
+- **Bloque 79:** encabezado del corte al BCM; M7 contiene la sección y limita los casos documentados a variantes concretas, sin publicar un corte universal.
+- **Bloques 84, 90 y 91:** bloqueo de arranque y configuraciones de relé; M7 diferencia START de positivo del switch, describe el puente 30–85 únicamente para el esquema correspondiente y condiciona la derivación de alimentación GPS a la capacidad del circuito.
+- **Bloques 93, 94, 96, 109 y 111:** encabezados y accesos de motocicleta; M7 conserva el apartado, la ubicación de fusilera como ejemplo no universal y desmontaje condicionado al modelo.
+- **Bloques 113, 117 y 119:** encabezado Shock, advertencia de apagado accidental y referencia negativa; M7 prohíbe conexión directa GPS→Shock, requiere interfaz/diagrama y limita la referencia de masa al esquema específico.
+- **Bloque 120:** encabezado del método de bomba en motocicletas; M7 cubre EFI/bomba como alternativa sujeta a diagrama y autorización técnica.
+
+**Resultado:** 28/28 candidatos PROBABLEMENTE_PRESENTE revisados; no se identificó pérdida de contenido que requiera nueva migración. Los encabezados fuente están integrados en la estructura actual o se presentan con una formulación más clara, y las diferencias de procedimiento se deben a restricciones técnicas registradas.
