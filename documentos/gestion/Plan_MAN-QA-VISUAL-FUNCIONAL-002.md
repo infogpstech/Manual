@@ -187,3 +187,10 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - El artefacto GitHub Pages del HEAD actual no contiene PDF/DOCX fuente. El artefacto de extracción contiene texto y medios, y renders PDF selectivos únicamente de páginas 41, 42, 67, 68, 72 y 73; no hay renders M1.
 - La búsqueda de los dos nombres fuente exactos en la biblioteca de archivos no recuperó los originales. No sustituirlos por presentaciones o manuales complementarios.
 - Continuar el cotejo M1 con evidencia disponible y mantener pendiente la paridad visual fuente-web. M1 abierto; M2 bloqueado.
+
+
+## QA-VIS-033 — tabla M1 1.2.10 en móvil
+- Confirmada compresión de la tabla de tres columnas a 320 y 390 px: encabezados y palabras se parten en fragmentos estrechos, con filas muy altas.
+- El hint de desplazamiento se muestra, pero no se detecta overflow del documento. El wrapper carece de clase `.table-scroll--wide`, única variante a la que CSS aplica `min-width:520px`.
+- Registrar como defecto responsive de un complemento web, no como omisión de la fuente M1. En implementación futura, usar ancho mínimo/scroll real y condicionar el hint al overflow.
+- No modificar código durante auditoría. Próximo: revisar la tabla del glosario a 320/390 px y seguir manteniendo M1 abierto.
