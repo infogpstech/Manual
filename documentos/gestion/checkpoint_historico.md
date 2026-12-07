@@ -10662,6 +10662,19 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - Backup exacto del M7 con el defecto: blob `c7a2208758fb2c5ad75203c89af78d4f18c5d91c`.
 - Los workflows HTML5, QA visual y Pages del commit previo están en ejecución; sus resultados se revisarán tras la corrección.
 
+## MAN-CP-ARCHIVE-2026-12-07-003 — registro previo a cotejo visual Parte II/IV
+- Se traslada íntegramente un registro antiguo para mantener 30 entradas activas tras añadir el addendum F-015/F-016.
+
+## MAN-CP-MAN-PARIDAD-PARTE-IV-001 — cierre del triage textual (2026-12-07)
+- Evidencia: artefacto `fuentes-texto-trazabilidad`, run `47815186048`.
+- Se revisaron 62 candidatos restantes: 36 `REVISAR_PARAFRASIS` y 26 `PROBABLEMENTE_PRESENTE`.
+- M1/M2/M4/M7 cubren los conceptos de alimentación BAT+, señales ACC/IGN/START, botón de pánico, empalmes/encintado, terminales, conexiones a chasis/batería y relé de motocicletas.
+- El paso de identificación de extremos y image35 quedó integrado en M7 en commits `5b92e5cd2633f968f70fc9daf2266583ef69dcb2` y `93e80feb1cf83d833e2c6466b38cf6f79b45db50`, con corrección de salto de línea en `5a362b29a126ff03ff9f23211a8665560fae3154`.
+- No se requieren más cambios de código en Parte IV por estos candidatos; no se publican prueba con motor encendido ni pinout universal +12 V/30/87a.
+- Próxima prioridad: iniciar cotejo de Parte V según la matriz de fuentes.
+
+
+
 
 
 

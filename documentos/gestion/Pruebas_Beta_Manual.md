@@ -1282,3 +1282,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - Nota: el workflow responsive terminó FAILURE (149 ejecuciones, 34 incidencias); axe-core y navegación/teclado terminaron SUCCESS. La auditoría visual manual sigue ABIERTA.
 
 - [ ] Comparar el orden de las figuras Ford Territory 2025 F29, RY02 y fotografía de fusilera entre PDF, DOCX y M7; no reordenar hasta confirmar la fuente primaria.
+
+- [ ] Confirmar escala y posición en móvil/escritorio de la infografía Parte II image15 / M3 identificación del vehículo; conservar la composición completa.
+- [ ] Confirmar escala y posición de las figuras Parte IV image34 y image36 en M7; image36 debe permanecer como una sola composición de tres vistas.

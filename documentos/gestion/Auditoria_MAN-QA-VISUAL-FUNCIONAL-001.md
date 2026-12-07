@@ -192,3 +192,18 @@ El cotejo completo de las siete partes, recortes Word, reproducción audiovisual
 - **Antecedente:** `Tareas_activas_36.md`, tarea `MAN-PDF-FORD-TERRITORY-CAPTION-001`, ya registra la diferencia PDF (F29→RY02) frente a Word/M7 (RY02→F29) y mantiene pendiente su revisión en auditoría visual.
 - **Impacto:** el orden de consulta puede no coincidir con el PDF consolidado. No se debe reordenar sin verificar la secuencia exacta del DOCX primario y el contexto de cada imagen.
 - **Corrección requerida:** abrir la parte Word correspondiente, confirmar el orden y decidir una secuencia canónica. Registrar la decisión en esta auditoría antes de cualquier cambio.
+
+
+### F-015 — Infografía de identificación del vehículo de Parte II coincide con M3
+- **Prioridad:** INFORMATIVA. **Estado:** CONTENIDO/COMPOSICIÓN CONFORMES; escala final pendiente.
+- **Evidencia DOCX:** Parte II, recurso `image15.png`, 1047×1203 px, artifact selectivo `16068473300`.
+- **Evidencia web:** `assets/images/m3_identificacion_vehiculo.webp`, referenciada en M3 como infografía de identificación con marca, modelo, color, año, placa y VIN.
+- **Resultado:** composición visual, seis pasos, vehículo y bloque de regla de servicio coinciden con la fuente. No es una fotografía; debe conservarse como infografía.
+- **Corrección requerida:** no cambiar el contenido ni sustituirlo por imágenes individuales. Confirmar que el tamaño renderizado se mantenga equivalente al de las órdenes y que el bloque inferior siga legible en móvil.
+
+### F-016 — Figuras de ignición de Parte IV conservan composición y contexto
+- **Prioridad:** INFORMATIVA. **Estado:** COINCIDENCIA VISUAL/CONTEXTUAL CONFIRMADA; escala final pendiente.
+- **Evidencia DOCX:** Parte IV image34 (1280×573 px), ubicada junto a la explicación de la localización del corte; image36 (886×571 px), composición del Ford Escape 2013–2019 con tres acercamientos.
+- **Evidencia web:** image34 coincide visualmente con `m7_corte_ignicion_ubicacion_arnes_parte_iv.png`; image36 coincide con `m7_ford_escape_2013_2019_ubicaciones_ignicion.png`. M7 las presenta después de los textos de contexto correspondientes.
+- **Resultado:** se conserva la composición de tres vistas de image36 como una sola figura, no como tres imágenes independientes.
+- **Corrección requerida:** no reemplazar ni dividir estas figuras. Confirmar ancho, alto relativo, orden y legibilidad frente al Word/PDF en escritorio y móvil.

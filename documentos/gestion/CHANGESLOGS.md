@@ -1950,3 +1950,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se realizaron cambios en HTML, CSS, JavaScript ni assets. La auditoría y validación manual siguen abiertas.
 
 - Addendum MAN-QA-VISUAL-FUNCIONAL-001: se registró la diferencia de orden de las figuras Ford Territory 2025 (PDF F29→RY02; M7 RY02→F29); la secuencia DOCX debe confirmarse antes de corregir.
+
+- Addendum de auditoría: Parte II image15 coincide visualmente con la infografía M3 de identificación del vehículo; Parte IV image34/image36 coinciden con los recursos web de M7 y conservan composición/contexto. La escala renderizada continúa pendiente.

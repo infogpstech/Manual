@@ -28,7 +28,7 @@
 - Obtener marco, recorte `a:srcRect`, relleno y orientación de figuras Word.
 - No aprobar raster extraído sin comparar el recorte visible en Word/PDF.
 - Conservar figuras compuestas y secuencias originales.
-- **Estado:** abierto; M4 pp.41–42 coincide en recurso/orden, escala global pendiente.
+- **Estado:** abierto; M4 pp.41–42, Parte II image15 y Parte IV image34/image36 coinciden visualmente en recurso/composición/contexto; escala global pendiente.
 
 ## P1 — MAN-UX-ICON-CALLOUT-001: iconos y triángulos
 - Verificar Check Engine, EPC, Lock, Unlock y testigos como iconos.
