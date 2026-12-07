@@ -2307,3 +2307,15 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Respaldar el script original: blob `b7126644a9b33c36d882c1a191365ded8b9b4f7d`.
 - [ ] Ejecutar extracción aislada de 25 medios y 30 contextos.
 - [ ] Inspeccionar visualmente cada recurso y cotejarlo con M1–M12.
+
+
+### MAN-PARTE-VI-MEDIA-001 — extracción y revisión preliminar (2026-12-07)
+- [x] Corregir la lectura del ZIP con la compatibilidad CRC ya usada por el extractor general, conservando controles de longitud y SHA-256.
+- [x] Ejecutar el workflow selectivo: run 47840500125 SUCCESS; artefacto 16068333613.
+- [x] Extraer 25 medios únicos y 30 referencias contextuales; manifest y contexto generados.
+- [x] Revisar hoja de contacto de los 25 medios.
+- [x] Confirmar coincidencias: image2 → m7_rele_ignicion_bobina_diagrama.png; image3 → m7_advertencia_circuito.png; image9 → m7_bloqueo_seguros_iconos.png; image24 pixel-idéntica a m1_modelos_de_gps_y_sus_funciones_5.png (699×355).
+- [ ] Cotejar individualmente los 21 medios restantes con el contenido y las posiciones de M2/M4/M7.
+- [ ] Crear Matriz_imagenes_Parte_VI.md con decisión, hash, dimensiones, contexto fuente y destino para cada medio.
+- [ ] Integrar únicamente las figuras faltantes, originales y técnicamente publicables; preservar posición relativa, tamaño, orientación y secuencia.
+- **Estado:** extracción e integridad completadas; cotejo visual parcial; migración gráfica abierta.
