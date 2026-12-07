@@ -294,3 +294,8 @@ Los 52 candidatos vigentes de Parte I quedaron revisados. La única omisión con
 ## Parte III — triage textual completado
 
 Los 91 candidatos textuales quedaron clasificados: 85 cubiertos/sin contenido independiente, cuatro migrados y dos retenidos por conflicto con precauciones técnicas. Se mantiene pendiente la revisión visual de 13 medios originales de Parte III y la validación Beta.
+
+
+## Parte III — medios originales
+
+Se abre `MAN-PARTE-III-MEDIA-001` para inspeccionar 13 candidatos sin coincidencia perceptual cercana. La extracción selectiva preserva bytes, hash y contexto; no se declarará paridad visual hasta comparar las figuras con los assets actuales y revisar su ubicación.

@@ -1149,3 +1149,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que no se use el brillo del probador como medición de voltaje.
 - [ ] Confirmar que no se recomiende lubricante genérico para clips.
 - [ ] Revisar las 13 figuras fuente de Parte III pendientes de coincidencia perceptual y su ubicación contextual.
+
+
+### MAN-PARTE-III-MEDIA-001 — cotejo de imágenes fuente
+- [ ] Confirmar integridad SHA-256 de cada medio extraído de Parte III.
+- [ ] Comparar las 13 figuras sin coincidencia perceptual cercana con los recursos existentes de M1–M12.
+- [ ] Confirmar que las imágenes originales no se recorten, recreen ni sustituyan.
+- [ ] Revisar orden, proporción, alineación y ubicación contextual en escritorio y móvil.

@@ -360,3 +360,11 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - M3: candidato 38 completado, commit `6e989bece93d5dfbfe91ddaf8a43e2e7a8f086fb`.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-III-001.md`.
 - Pendiente: cotejo visual de 13 medios fuente de Parte III; el triage textual no equivale a paridad visual.
+
+
+## Parte III — inicio de cotejo visual de medios
+
+- La revisión textual 91/91 quedó cerrada, pero 13 medios originales de Parte III siguen sin coincidencia perceptual cercana.
+- Se abrió `MAN-PARTE-III-MEDIA-001` para extracción selectiva, inspección visual y eventual integración contextual.
+- El workflow verifica SHA del DOCX, tamaño y SHA-256 de cada medio; conserva índice y contexto de párrafos.
+- Auditoría: `Auditoria_MAN-PARTE-III-MEDIA-001.md`; plan: `Plan_MAN-PARTE-III-MEDIA-001.md`.

@@ -1839,3 +1839,12 @@
 - Candidatos 114 y 152 ya cubiertos en M4 y M7.
 - Auditoría: `Auditoria_MAN-PARIDAD-PARTE-III-001.md`; plan: `Plan_MAN-PARIDAD-PARTE-III-001.md`.
 - Siguiente prioridad: cotejo visual de 13 medios originales de Parte III; después continuar Partes IV–VI.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — inicio de cotejo visual (2026-12-06)
+- HEAD de inicio: `c3c8479ac12b939307c5d42d7db04b48886ffc3c`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Fuente Parte III DOCX SHA Git: `3d1e74284d2afffedefe45fd91a540a8b7f69047`.
+- Auditoría global: 13 medios de Parte III sin coincidencia perceptual cercana; el triage textual 91/91 no cierra la paridad visual.
+- Se añade al workflow una extracción selectiva de medios originales con hash/contexto; backup del workflow: blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
+- Auditoría: `Auditoria_MAN-PARTE-III-MEDIA-001.md`; plan: `Plan_MAN-PARTE-III-MEDIA-001.md`.
+- Siguiente: ejecutar extracción, inspeccionar los medios y comparar con los recursos actuales sin recrear ni alterar los originales.

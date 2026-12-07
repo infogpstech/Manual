@@ -313,3 +313,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARIDAD-PARTE-III-001.md`.
 - **Siguiente:** cotejo visual de los 13 medios originales de Parte III sin coincidencia perceptual cercana.
 - **Estado:** triage textual completado; paridad visual pendiente.
+
+
+## MAN-PARTE-III-MEDIA-001 — extracción selectiva y cotejo visual de imágenes originales
+- **Fuente:** `Manual Borrador_parte III.docx`, SHA Git `3d1e74284d2afffedefe45fd91a540a8b7f69047`.
+- **Hallazgo:** la auditoría perceptual identificó 13 medios de Parte III sin coincidencia cercana; la cobertura textual no demuestra paridad visual.
+- **Acción:** extraer los medios originales de Parte III con integridad SHA-256 y contexto de párrafos, en un artefacto selectivo separado del ZIP completo.
+- **Workflow:** `.github/workflows/extraccion-fuentes.yml`; backup blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
+- **Auditoría:** `Auditoria_MAN-PARTE-III-MEDIA-001.md`.
+- **Plan:** `Plan_MAN-PARTE-III-MEDIA-001.md`.
+- **Regla:** no recrear, recortar, alterar ni sustituir imágenes originales. Comparar cada figura con los assets reales de M1–M12 y mantener su orden/contexto.
+- **Estado:** extracción selectiva preparada; inspección visual e integración pendientes.

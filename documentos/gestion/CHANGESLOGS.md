@@ -1697,3 +1697,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — cierre de triage textual Parte III
 - Se revisaron los 91 candidatos del cotejo Word→HTML: 85 cubiertos/sin contenido independiente, cuatro migrados y dos retenidos por conflicto técnico.
 - Queda pendiente el cotejo visual de 13 medios originales de Parte III.
+
+
+## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (preparación)
+- Se añade extracción selectiva de los medios originales de Parte III, con verificación de SHA-256 y contexto de párrafos, evitando descargar el artefacto completo de 255 MB.
