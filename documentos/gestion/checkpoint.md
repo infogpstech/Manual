@@ -423,3 +423,13 @@
 - No hay workflows push asociados a los commits documentales revisados. No se ejecutó navegador ni reproducción real; no se declara PASS visual ni audiovisual.
 - Los documentos de normas, repositorio y README.txt fueron leídos completos en esta sesión. No existe README.md en la raíz; la guía presente es README.txt. La norma vigente limita la auditoría a evidencia directa y exige registrar las limitaciones.
 - Próximo paso obligatorio: cotejar M7 contra PDF consolidado y las partes Word correspondientes; revisar figuras, recortes, orden, posición y composición antes de avanzar a M8. No modificar código ni assets durante la fase de auditoría.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-SEQUENTIAL-001 — corrección de secuencia (2026-12-07)
+- HEAD verificado al inicio: `7a9a1b8ec93ef130471cb12790bbda4349d67f83`; rama `redesign/manual-ux-2026-11-30`. La rama protegida `main` no se modificó.
+- Se leyeron las normas vigentes y README.txt (no existe README.md en la raíz). El registro maestro vigente es Tareas_activas_38.md.
+- Auditoría actualizada: commit `a403223870184a0f98351af1ef5dbd654d6fe906`. Se confirma que M1–M6 tienen cotejos textuales secuenciales, pero cobertura visual/funcional incompleta; M7 solo tiene inventario estático; M8–M10 no iniciados.
+- Registro de tareas actualizado: commit `942f94b147fe92b12caae5bd89763a050045b322`. Changelog actualizado: commit `5443403e637ffec6aaa9c665cf6061d584b217f0`.
+- Se fijó la regla de no avanzar al módulo siguiente hasta clasificar todas las secciones y recursos del módulo actual. El trabajo se reanuda desde M1 para completar sus pendientes, conservando QA-VIS-002 a QA-VIS-004.
+- No se modificó HTML, CSS, JavaScript ni assets. Esta actualización documental no declara módulos cerrados ni pruebas visuales/Beta aprobadas.
+- Próximo paso: completar M1 de principio a fin en sus pendientes visuales/funcionales; después M2, M3 y sucesivos sin saltos.
