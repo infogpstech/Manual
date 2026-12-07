@@ -4,7 +4,7 @@ El registro vigente de tareas es **[Tareas_activas_38.md](Tareas_activas_38.md)*
 
 - `Tareas_activas_38.md` reúne las tareas abiertas y sus dependencias.
 - El contenido anterior de este archivo raíz se conserva íntegramente en `Tareas_activas_historico_2026-12-07.md`.
-- `Tareas_activas_2.md` a `Tareas_activas_37.md` se conservan como registros históricos de sesiones y cambios de estado; no se eliminan.
+- `Tareas_activas_2.md` a `Tareas_activas_29.md` y `Tareas_activas_31.md` a `Tareas_activas_37.md` se conservan como registros históricos de sesiones y cambios de estado. `Tareas_activas_30.md` no aparece en el árbol actual ni en el árbol histórico consultado; su contenido no se reconstruye por suposición.
 - Los estados antiguos o contradictorios deben reconciliarse contra GitHub y evidencia reciente antes de cerrar una tarea.
 - Las nuevas actividades se incorporan al registro maestro vigente; no crear listas paralelas para la misma tarea.
 

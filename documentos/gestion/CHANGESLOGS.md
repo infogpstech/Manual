@@ -1985,3 +1985,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Conservados los respaldos de código, planes de implementación, scripts auxiliares y registros históricos de tareas.
 - Normalizados saltos de línea y referencia de auditoría vigente en `Tareas_activas_38.md`.
 - No se modificó código productivo.
+
+## 2026-12-07 — MAN-CP-TASK-HISTORY-RECONCILE-004
+- Corregido el índice de tareas para no afirmar que existe `Tareas_activas_30.md`; se verificó su ausencia en el árbol actual y en el árbol histórico consultado.
+- Se conserva todo el historial de tareas disponible sin reconstrucciones especulativas.
+- Cierre de limpieza documental: informes antiguos eliminados, un único archivo de auditoría nuevo y referencias vigentes actualizadas.

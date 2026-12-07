@@ -4,7 +4,7 @@
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **HEAD al consolidar:** `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`.
 - **Registro maestro vigente:** este archivo; `Tareas_activas.md` es el índice corto.
-- **Histórico:** `Tareas_activas_historico_2026-12-07.md` conserva íntegro el registro raíz anterior. `Tareas_activas_2.md` a `Tareas_activas_37.md` se conservan como registros históricos.
+- **Histórico:** `Tareas_activas_historico_2026-12-07.md` conserva íntegro el registro raíz anterior. `Tareas_activas_2.md` a `Tareas_activas_29.md` y `Tareas_activas_31.md` a `Tareas_activas_37.md` se conservan como registros históricos. `Tareas_activas_30.md` no existe en el árbol actual ni en el árbol histórico consultado; no se inventa ni se reconstruye su contenido.
 - **Auditoría visual única vigente:** `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - **Restricción:** la fase de auditoría no modifica código productivo.
 

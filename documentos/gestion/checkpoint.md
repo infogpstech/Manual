@@ -679,3 +679,10 @@
 - Los planes de implementación y scripts auxiliares con la palabra auditoría en su nombre no son informes de auditoría y se conservaron.
 - El historial de tareas se mantiene; la ausencia de `Tareas_activas_30.md` no se reconstruye porque no se ha recuperado un contenido verificable de ese archivo.
 - Próximo: completar la auditoría visual nueva cuando el responsable indique iniciar esa fase.
+
+## MAN-CP-TASK-HISTORY-RECONCILE-004 — reconciliación del índice histórico (2026-12-07)
+- Se corrigió el rango documental del historial: están presentes los archivos numerados 2–29 y 31–38; falta `Tareas_activas_30.md`.
+- La búsqueda del árbol histórico consultado tampoco recuperó ese archivo. Se conserva la secuencia real sin inventar un documento vacío ni reconstruir contenido.
+- El índice y el registro maestro ahora describen exactamente los archivos existentes. Los registros de tareas disponibles y el histórico raíz permanecen conservados.
+- Limpieza de auditorías: queda un único informe vigente; las copias residuales en respaldos fueron eliminadas.
+- La etapa de limpieza documental queda cerrada. La auditoría visual nueva es una etapa posterior, no iniciada en esta operación.
