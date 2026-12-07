@@ -89,7 +89,7 @@ jobs:
               for p in xml.xpath("/w:document/w:body/w:p", namespaces=ns)
           ]
           targets = [(i, paragraphs[i-1]) for i in range(199, min(395, len(paragraphs))+1) if paragraphs[i-1]]
-          normalize = lambda value: re.sub(r"\\s+", "", value).casefold()
+          normalize = lambda value: re.sub(r"\s+", "", value).casefold()
           mapping, selected = [], set()
           for page_no, page in enumerate(word_pdf, 1):
               page_text = normalize(page.get_text("text"))
