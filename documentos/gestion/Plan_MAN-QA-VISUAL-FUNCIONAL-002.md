@@ -360,3 +360,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Reutilizar el hallazgo QA-VIS-033 para la tabla 1.2.10: no duplicar el defecto ni declarar corregido el scroll sin prueba real.
 - Mantener separados QA-VIS-024 (Add-a-Fuse pendiente de validación técnica) y QA-VIS-044 (aviso de ubicación con clasificación roja requerida). No cambiar iconos durante auditoría.
 - Evidencia limitada a inspección estática de HTML/CSS y capturas anteriores QA-VIS-033/050; no se creó render nuevo ni se ejecutó prueba manual. M1 sigue abierto.
+
+
+## Corrección del criterio de cierre por módulo — instrucción expresa del responsable (2026-12-07)
+- La auditoría visual es observacional: comparar el manual web contra las fuentes y registrar hallazgos. No resolver, corregir ni implementar durante esta fase.
+- **Cierre por módulo:** se cierra cuando todas sus secciones y medios dentro del alcance fueron comparados con las fuentes disponibles y los hallazgos quedaron registrados. La existencia de defectos, discrepancias técnicas, tareas correctivas o pruebas Beta pendientes no bloquea el cierre de la auditoría visual.
+- Las incidencias permanecen abiertas con su prioridad/estado individual y se atienden en una fase de corrección separada. Las comprobaciones no realizadas se identifican expresamente; no se declaran aprobadas.
+- **M1:** cerrado visualmente por QA-VIS-055. **M2:** auditoría visual iniciada por QA-VIS-056; falta cotejo renderizado de M2 y de las secciones restantes.

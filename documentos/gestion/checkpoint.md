@@ -1,20 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-SOURCE-REPO-AVAILABLE (2026-12-07)
-- El árbol Git recursivo confirma los originales: `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e24421a53108803d5e1a4c140c560a8def); Word Parte I `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292df0ae2eabe6e7ec538f9025ef462ce84).
-- La anotación anterior de búsqueda sin resultados en Library solo aplica a esa biblioteca, no al repositorio. La limitación es descargar/renderizar los binarios desde la conexión actual, no la ausencia de fuentes.
-- Continúa pendiente render PDF pp.5–8 y páginas Word Parte I párrs.109–182. Buscar alternativa local/automatizada sin pedir intervención y sin modificar fuentes/manual.
-
-
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-ICONOGRAPHY-EDITORIAL-RULES (2026-12-07)
-
-- Se aclaró que «Imágenes para referencia visual» y rótulos equivalentes no deben aparecer en el manual web: todas las imágenes del repositorio son referencias visuales por su naturaleza. Se deben localizar y registrar; retirar esos rótulos solo en una fase de corrección autorizada. No retirar imágenes ni pies técnicos.
-- Criterio de triángulos: amarillo = nota importante que requiere atención; rojo = advertencia cuyo incumplimiento puede causar daño al sistema eléctrico del vehículo. `warning_icon.png` fue verificado visualmente como amarillo; `warning_icon1.png` es el segundo recurso, asignado a la categoría roja por indicación del responsable.
-- Se identificaron iconos independientes: `assets/images/m7_sleep_mode_locks.png` (Lock) y `assets/images/m7_sleep_mode_unlocks.png` (Unlock). Cada uno debe utilizarse para su función y revisarse en contexto, tamaño, proporción y alineación.
-- QA-VIS-032 debe reevaluarse con la clasificación semántica nueva; no se cambia el manual durante la auditoría.
-- Se actualizaron Normas, auditoría única, tareas y plan. Sin cambios a HTML/CSS/JS/assets ni documentos fuente. M1 continúa abierto; M2 bloqueado hasta cerrar M1.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-036 (2026-12-07)
 
 - Recorrido estático de M1–M12: no aparece el rótulo literal «Imágenes para referencia visual». Se registraron pies descriptivos M4/M7 y un intro de grupo M7 para evaluar si la frase genérica puede retirarse sin perder información técnica.
@@ -245,3 +230,10 @@
 - 1.2.10 usa tabla de tres columnas y aviso contextual; QA-VIS-033 ya confirma compresión y ausencia de scroll interno funcional en móvil. No se generó captura nueva ni se probó interacción manual.
 - QA-VIS-024 y QA-VIS-044 permanecen abiertos. M1 sigue ABIERTA; M2 bloqueado. Sin cambios en HTML/CSS/JS/assets ni documentos fuente.
 - Siguiente: continuar los pendientes de M1 y sus controles Beta; no iniciar M2 hasta el cierre secuencial.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-CIERRE-M2-INICIO-063 (2026-12-07)
+- QA-VIS-055: auditoría visual M1 CERRADA. Se completó el cotejo registrado de introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido pp.5–9. Hallazgos correctivos, dudas técnicas y Beta permanecen abiertos individualmente y no bloquean el cierre visual.
+- QA-VIS-056: inicio de auditoría visual M2 con HTML convertido pp.9–13 y recursos web de modelos/pines. Se registró variación del orden CalAmp/GMT100 y posible diferencia en vistas de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W.
+- Las imágenes fuente manual011.png–manual013.png ya están disponibles en HEAD bbe1fed; se inspeccionaron junto con manual009.png/manual010.png. No se dispone de captura Chromium renderizada de M2, por lo que posición web y responsive permanecen pendientes.
+- No se modificó código, contenido web, CSS, imágenes ni fuentes. M1 cerrado; M2 activo.

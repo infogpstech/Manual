@@ -1462,3 +1462,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] En navegador real, probar el scroll horizontal interno de 1.2.10 a 320/360/390/430/768/1024/1440 px y verificar foco/teclado; QA-VIS-033 sigue abierto.
 - [ ] Resolver por validación técnica la clasificación del aviso Add-a-Fuse (QA-VIS-024) y aplicar en fase autorizada la clasificación roja ya registrada para el aviso de ubicación (QA-VIS-044).
 - **Nota:** esta ampliación fue inspección estática dirigida; no equivale a una nueva captura ni a una prueba interactiva.
+
+
+## Estado de auditoría visual por módulo — 2026-12-07
+- [x] M1: auditoría visual comparativa cerrada y hallazgos consolidados en QA-VIS-055.
+- [ ] M2: continuar comparación visual de secciones, recursos y posición renderizada; QA-VIS-056 es un avance parcial, no cierre.
+- **Separación de estados:** las incidencias M1 y las verificaciones Beta pendientes permanecen en sus listas individuales. No bloquean el cierre de la auditoría visual M1 ni el inicio de M2. No se ejecutaron correcciones ni pruebas de procedimientos eléctricos.

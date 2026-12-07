@@ -2321,3 +2321,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se amplió el cotejo de M1 1.2.8–1.2.10 con las páginas 5–9 del HTML fuente convertido y el marcado/CSS vigente.
 - Se clasificaron las tres subsecciones como ampliaciones web sin figuras equivalentes en páginas fuente 5–8; la p.9 inicia Parte II y sus imágenes no deben trasladarse a M1.
 - Se mantuvieron abiertos QA-VIS-033 (tabla sin scroll interno real), QA-VIS-024 (Add-a-Fuse) y QA-VIS-044 (clasificación roja del aviso de ubicación). Sin cambios productivos ni pruebas de navegador nuevas.
+
+
+## 2026-12-07 — QA-VIS-055 / QA-VIS-056: cierre visual M1 e inicio M2
+- Se registró QA-VIS-055: M1 cerrado como auditoría visual tras completar cotejos de introducción, presaberes, competencias, glosario, fundamentos eléctricos y referencia HTML. Las incidencias existentes permanecen abiertas para una fase independiente de corrección.
+- Se registró QA-VIS-056: comparación visual inicial de páginas fuente 9–13 y recursos de imagen de M2. Se anotaron agrupación/orden de unidades descontinuadas, diferencia de acercamiento de etiquetas GV300 y correspondencias de conectores, mapa de pines, GV58 B1 y GV75W.
+- Las imágenes fuente manual011.png–manual013.png ya están disponibles y fueron inspeccionadas. No se dispone de captura Chromium M2; posición web y responsive siguen pendientes. Sin cambios productivos.

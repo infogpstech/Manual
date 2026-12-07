@@ -1,0 +1,26 @@
+# Registro de tareas activas — continuación 39
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — auditoría visual comparativa por módulos
+- **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Fase:** auditoría observacional; no modificar ni corregir código, contenido, estilos, imágenes o estructura.
+- **Auditoría única:** `Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+- **Normas:** `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`.
+
+### Criterio de cierre vigente
+La auditoría visual consiste en comparar el manual web con las fuentes y registrar hallazgos. Un módulo se cierra cuando todas sus secciones y medios dentro del alcance fueron comparados y los hallazgos quedaron documentados. No se exige corregir incidencias, validar decisiones técnicas ni completar pruebas Beta para cerrar la auditoría visual. Las correcciones se ejecutarán en una fase posterior autorizada. Toda evidencia no obtenida debe declararse como pendiente, nunca aprobarse por suposición.
+
+### Estado
+- **M1: CERRADO — QA-VIS-055.** Comparados introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido páginas 5–9. Los hallazgos QA-VIS-001/002/003/004/024/025/029/032/033/034/041/044 y verificaciones Beta conservan sus estados individuales; no bloquean el cierre visual.
+- **M2: EN CURSO — QA-VIS-056.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
+- **Limitación M2:** no hay captura Chromium renderizada de M2 en la evidencia consultada. No afirmar posición final, escala CSS ni responsive. Continuar con DOCX/PDF y las secciones restantes para completar el cotejo.
+
+### Próximos pasos
+1. Completar el cotejo de M2 2.2 (modelos/pines) con PDF, Word y HTML convertido, incluidos recortes de etiquetas y tabla de pines.
+2. Continuar con M2 2.3 (periféricos: botón de pánico, antena, micrófono, parlante, buzzer y sensores) y verificar procedencia, orden y ubicación de cada figura.
+3. Obtener una vista renderizada de M2 móvil/escritorio mediante un método disponible; si no es posible, dejar la posición responsive expresamente pendiente y seguir auditando los recursos comparables.
+4. Registrar hallazgos en el único archivo de auditoría, actualizar Beta y checkpoint y continuar al siguiente bloque sin detenerse.
+
+### Restricciones
+- No aplicar correcciones ni cambios productivos durante esta fase.
+- No bloquear el cierre de un módulo por defectos que ya estén registrados.
+- No iniciar implementación hasta una fase posterior con autorización expresa.
