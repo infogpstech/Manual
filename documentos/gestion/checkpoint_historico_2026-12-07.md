@@ -221,3 +221,34 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-PERIFERICOS-064 (2026-12-07)
+- QA-VIS-057: cotejo visual de periféricos M2. Las imágenes fuente manual055–056 contienen cuatro vistas del botón de pánico; M2 tiene cuatro recursos equivalentes, pero el orden DOM de los tres primeros difiere de la secuencia visual fuente.
+- Se inspeccionaron manual084–090: antena externa, cableado/terminales y ubicaciones del micrófono, parlante, buzzer y sensores de temperatura/combustible. Estos recursos gráficos aparecen en la fuente, pero no se encuentran referenciados en el HTML de M2; se registran como omisiones visuales por sección.
+- M2 continúa en curso. Sin captura Chromium renderizada; no se certifica posición ni responsive. Sin cambios productivos.
+
+
+
+
+
+
+
+
+
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-COTEJO-RECURSOS-065 (2026-12-07)
+- QA-VIS-058: ampliación de la comparación visual M2. Las etiquetas GV300W/GV300LAU que inicialmente parecían no reproducidas sí están en recursos separados `m2_etiqueta_gv300w_redacted.webp` y `m2_etiqueta_gv300lau.webp`; se corrige la observación provisional de QA-VIS-056.
+- Los recursos de arnés GV300/GV58 se relacionan visualmente con fuentes de la sección de ensamble de arnés (HTML p.40); su ubicación web dentro de M2 es una diferencia de contexto/orden frente a la fuente. El recurso GV58 con portafusible no tiene equivalente exacto identificado en páginas revisadas; registrar su contexto visual junto a la precaución fuente de ausencia de fusible aéreo.
+- QA-VIS-057 mantiene omisiones visuales en M2 2.3.2–2.3.6. Sin captura Chromium M2 y sin cambios productivos.
+
+
+
+
+
+
+
+
+
+

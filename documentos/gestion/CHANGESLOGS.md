@@ -2440,3 +2440,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA-VIS-017 se confirma como discrepancia intermodular: M5 sigue la fuente p.15 sobre brillo aproximado; M3 presenta una restricción distinta.
 - QA-VIS-018 se cierra como no duplicación sustantiva: M4/M5/M6 presentan contenidos complementarios.
 - M5 queda cerrado en fase observacional; siguiente módulo M6, desmontaje, desinstalación y reactivación.
+
+
+## 2026-12-07 — QA-VIS-075: cierre visual M6 y continuidad M7
+- Renderizados PDF/HTML pp.100–108, Word Parte VII párrs.555–721 (páginas principales 22–28) y web M6 a 360/390/768/1366 px.
+- Resultados: siete acordeones, dos imágenes, cero rotas, cero alt ausentes, un alt vacío decorativo, cero overflow y cero errores JS/consola.
+- QA-VIS-019/020 confirmados: falta método/figura del botón de pánico y umbral de un mes/condición REC. QA-VIS-021 se cierra por respaldo en PDF pp.25–28.
+- M6 cerrado en fase observacional; siguiente etapa M7, señales y relés.

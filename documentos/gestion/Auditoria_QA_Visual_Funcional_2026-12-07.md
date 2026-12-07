@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 EN CURSO (Tareas_activas_44). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 CERRADO (QA-VIS-074); M6 CERRADO (QA-VIS-075); M7 EN CURSO (Tareas_activas_45). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-074.
+- **Última actualización:** 2026-12-07 — QA-VIS-075.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1517,3 +1517,14 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Duplicaciones (QA-VIS-018):** se descarta duplicación sustantiva. M4 explica identificación y protección de cables coaxiales/fibra; M5 desarrolla su estructura y precauciones al usar herramientas. M5 describe uso seguro de herramientas y preparación; M6 desarrolla el procedimiento real de desmontaje/reinstalación. Son contenidos complementarios con distinto propósito.
 - **Relé general 12/24 V:** PDF p.20 incluye su fotografía; M5 lo menciona en la lista de materiales, pero no referencia imagen equivalente. No se localizó en M3/M4/M5 una figura general del relé (QA-VIS-072); M4 solo incluye un esquema de relé para motocicleta.
 - **Estado:** M5 queda CERRADO en fase observacional. QA-VIS-016/017 y la brecha de la figura del relé quedan documentados para decisión/corrección posterior. No se modificó HTML/CSS/JS, contenido ni recursos productivos.
+
+
+### QA-VIS-075 — M6, inspección visual renderizada y cierre observacional (2026-12-07)
+- Fuentes: HTML/PDF índices 100–108 (9 páginas); Word Parte VII párrs.555–721, páginas principales 22–28. Página Word 14 se capturó por coincidencia repetida del párrafo 635; el bloque continuo relevante es pp.22–28. Web: modulos/modulo6.html.
+- Workflow 47940841920, ambos jobs completados. Web artefacto 16113868693, SHA-256 1c91b97d7d0319498ac0da9054a42889acf63bcb50bdb38fbfb5983fa0b2445d. Word artefacto 16113781932, SHA-256 14f6f197fa53e3f4aded0d5f2c5d4f306de8472a64c9a9084d057a2f0fd86795.
+- Web: 4 viewports, 7 acordeones, 2 imágenes cargadas, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow y 0 errores JS/consola.
+- Sticky «Contenido» se superpone con «Preparación y localización» en 360/390/768 px y puede cubrir texto al desplazarse; no se solapa en 1366 px.
+- QA-VIS-019 confirmado: PDF índice104 p.29 y Word Parte VII p.22 incluyen método/figura para localizar el botón de pánico y seguir su cable hasta el arnés GPS; web no explica el método ni incluye la figura.
+- QA-VIS-020 confirmado: PDF índice108 p.33 y Word Parte VII p.27 establecen un mes o más y reemplazo por unidad REC cuando la unidad está descontinuada; web omite el umbral y la condición REC.
+- QA-VIS-021 se cierra como falso positivo: PDF índices100–103 (pp.25–28) sí respaldan desmontaje/reinstalación de paneles, control de clips/tornillos, limpieza y almacenamiento de piezas.
+- M6 CERRADO en fase observacional; no se modificó código ni contenido productivo.

@@ -1621,3 +1621,17 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Capturar manual web M6 a 360, 390, 768 y 1366 px.
 - [ ] Revalidar QA-VIS-019/020/021: método de localización por botón de pánico, figura, umbral de un mes, condiciones REC y contenido adicional.
 - [ ] Comparar desmontaje, restauración de circuitos, pruebas, documentación y reactivación.
+
+
+## M6 — cierre de evidencia visual QA-VIS-075
+- [x] Renderizar HTML/PDF pp.100–108 y Word Parte VII párrs.555–721.
+- [x] Capturar web a 360/390/768/1366 px con siete acordeones expandidos.
+- [x] Verificar 2 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow y 0 errores.
+- [x] Confirmar omisión del método/figura del botón de pánico y del umbral de un mes/condición REC (QA-VIS-019/020).
+- [x] Cerrar QA-VIS-021: el procedimiento de desmontaje/almacenamiento tiene respaldo en PDF pp.25–28.
+- [ ] Corregir QA-VIS-019/020 en fase autorizada.
+
+## M7 — preparación
+- [ ] Renderizar páginas fuente de relés, señales, corte de ignición, bomba, BCM y motocicletas.
+- [ ] Renderizar Word Parte III/IV/V/VI en rangos técnicos.
+- [ ] Capturar web M7 a 360/390/768/1366 px y revisar imágenes/videos.

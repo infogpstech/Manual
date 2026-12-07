@@ -477,3 +477,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - M5 queda CERRADO mediante QA-VIS-074. Evidencia: PDF/HTML pp.14–20, Word Parte II párrs.1–151 y web a 360/390/768/1366 px.
 - QA-VIS-016 confirma que los tamaños específicos y el ejemplo Ford Escape 2008–2012 no tienen respaldo en las fuentes. QA-VIS-017 confirma que M5 sigue la fuente p.15 sobre brillo aproximado, pero contradice M3. QA-VIS-018 se cierra como no duplicación sustantiva: los bloques M4/M5/M6 son complementarios.
 - M6 es el siguiente módulo: PDF pp.100–108 y Word Parte VII párrs.555–721; revalidar QA-VIS-019/020/021.
+
+
+## Cierre M6 y apertura M7 (2026-12-07)
+- M6 queda CERRADO mediante QA-VIS-075. Evidencia: PDF/HTML pp.100–108, Word Parte VII párrs.555–721 y web 360/390/768/1366 px.
+- QA-VIS-019 confirma omisión del método/figura de seguir el cable del botón de pánico hasta el arnés GPS. QA-VIS-020 confirma omisión del umbral de un mes o más y del reemplazo por unidad REC. QA-VIS-021 se cierra: el contenido de desmontaje/reinstalación y limpieza está respaldado por PDF pp.25–28.
+- M7 es el siguiente módulo: señales, relés, corte de ignición, bomba de combustible, BCM, apertura de seguros y motocicletas. Fuentes previstas: HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115; Word Parte III/IV/V/VI.
