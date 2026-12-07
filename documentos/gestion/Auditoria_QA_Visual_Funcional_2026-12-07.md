@@ -1,7 +1,7 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–066). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–067). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
 - **Última actualización:** 2026-12-07 — QA-VIS-065.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
@@ -1426,3 +1426,12 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Resultado:** el texto está presente, pero faltan las figuras fuente de ubicación del parlante, buzzer, conjunto de temperatura y sensor de nivel. QA-VIS-057/060 ya registraban ausencia gráfica general; este registro precisa la identificación y función de cada figura, sin duplicar su inventario.
 - **Criterio:** distinguir la ilustración didáctica de ubicación de las fotografías de componentes; no tratarlas como iconos ni sustituirlas por iconografía genérica.
 - **Estado:** ausencia visual confirmada por comparación directa de PNG fuente y HTML web estático. No se modificaron imágenes.
+
+
+### QA-VIS-067 — cotejo de buzzer y sensores M2 2.3.5–2.3.6 (2026-12-07)
+- **Fuente:** HTML convertido, página impresa 15 (manual090.png), apartados «Buzzer o zumbador», «Sensor de temperatura» y «Sensores de nivel de combustible». **Web:** `modulos/modulo2.html`, secciones 2.3.5 y 2.3.6.
+- **Buzzer:** la fuente especifica cable negro a negativo/GND y cable rojo a salida programable, habitualmente pin 7, cable café. M2 conserva ambos conductores, la salida programable y la referencia pin 7/café, pero la presenta como referencia condicionada a confirmación de diagrama, polaridad, configuración y capacidad eléctrica de la unidad/revisión. No se detecta omisión del pinout fuente; se registra la ampliación cautelar.
+- **Sensor de temperatura:** la fuente indica medición/registro de temperatura y que la integración requiere módulo adicional además del sensor; el módulo y sensor deben configurarse y asociarse al GPS. M2 conserva la función, contempla interfaz/módulo adicional y exige compatibilidad/configuración/asociación en plataforma. La fuente deja la conexión según programación del GPS y no aporta pinout en este pasaje; M2 tampoco inventa una asignación de pines.
+- **Sensor de nivel de combustible:** la fuente indica capacidad de integración en GV300W y GV310LAU, uso poco frecuente y variación según sensor, instalación y calibración. M2 conserva modelos, baja frecuencia y ausencia de procedimiento universal, y amplía la consulta a documentación del sensor/vehículo. No se detecta omisión sustantiva en el texto cotejado.
+- **Figuras:** las fotografías del buzzer, conjunto sensor de temperatura y sensor de nivel están identificadas como ausentes de los bloques web en QA-VIS-066; no duplicar el registro gráfico.
+- **Estado:** cotejo textual completado para estos apartados. La comparación se basa en HTML convertido y PNG de la fuente; no se declara cotejo DOCX original ni validación funcional del hardware. Sin cambios productivos.

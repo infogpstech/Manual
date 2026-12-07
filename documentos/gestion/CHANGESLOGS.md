@@ -2379,3 +2379,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-066: figuras de periféricos M2
 - Comparadas páginas fuente 14–15 con M2 2.3.4–2.3.6. Se identificaron cuatro figuras sin referencia web: ubicación del parlante, buzzer, conjunto de sensor de temperatura y sensor de nivel de combustible.
 - Se precisó la diferencia entre ilustración didáctica y fotografías de componentes. No se modificaron recursos ni HTML.
+
+
+## 2026-12-07 — QA-VIS-067: buzzer y sensores M2
+- Se cotejaron las secciones 2.3.5–2.3.6 con fuente p.15. Se confirmó conservación del pinout de buzzer, módulo/configuración de temperatura y compatibilidad/variabilidad del sensor de combustible.
+- No se detectaron omisiones textuales sustantivas en estos apartados; las figuras ausentes siguen registradas en QA-VIS-066. Sin cambios productivos.

@@ -1533,3 +1533,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Inspeccionar PNG fuente p.14–15 e identificar ilustración de ubicación del parlante y fotografías de buzzer, conjunto de temperatura y sensor de nivel.
 - [x] Inspeccionar HTML de M2 2.3.4–2.3.6; no se encontraron referencias de imagen dentro de los bloques.
 - [ ] En fase autorizada, restituir las cuatro figuras originales en su contexto y verificar proporción/ubicación responsive; no sustituir fotografías por iconos.
+
+
+## M2 — QA-VIS-067, buzzer y sensores
+- [x] Comparar conductores y referencia de salida del buzzer con fuente p.15.
+- [x] Confirmar módulo adicional/configuración del sensor de temperatura; fuente no define pinout en este apartado.
+- [x] Confirmar compatibilidad descrita para sensores de combustible (GV300W/GV310LAU), baja frecuencia y variabilidad de instalación.
+- [ ] Validar visualmente en navegador los bloques y figuras en sus viewports correspondientes cuando exista captura Chromium.

@@ -425,3 +425,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Fuente p.15: fotografía del conjunto sensor de temperatura (módulo/cableado/sonda) y fotografía del sensor de nivel de combustible.
 - M2 2.3.4–2.3.6 no contiene referencias de imagen dentro de esos bloques. QA-VIS-057/060 conservan el registro general; este punto identifica cada figura y su función.
 - Diferenciar ilustración didáctica y fotografías de componentes; no reemplazar por iconos.
+
+
+## QA-VIS-067 — buzzer y sensores M2
+- Buzzer: se conservan negro→GND y rojo→salida programable, referencia habitual pin 7/café; M2 añade confirmación por diagrama exacto y revisión.
+- Temperatura: se conserva módulo adicional y configuración/asociación; fuente no especifica pinout en el pasaje, por lo que M2 no debía inventarlo.
+- Nivel de combustible: se conservan GV300W/GV310LAU, baja frecuencia y variación de instalación/calibración; sin omisión textual sustantiva identificada.
+- Las figuras ausentes permanecen en QA-VIS-066.
