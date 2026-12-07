@@ -578,3 +578,13 @@
 - QA-VIS-049: los cuatro apartados fuente 1.1.1–1.1.4 mantienen orden general en web. En 1.1.2 la fuente presenta dos viñetas («Triangulación» y «Sincronización de Tiempo»); la web amplía a tres bloques, sustituye el término por «Trilateración y cálculo de posición» y no explicita altitud en la frase de coordenadas. No hay figuras fuente omitidas en esa página.
 - QA-VIS-004 sigue pendiente de validación técnica; no se modificó contenido ni código.
 - M1 abierto; M2 bloqueado por secuencia.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CHECKPOINT-056 (2026-12-07)
+- Commits documentales recientes: fa6e96b5a5ecea48fd068fc4cfeb5c522b230a9b (QA-VIS-048) y c7d15962a43c95af9ba99d7a132ed0b5b34c65e7 (QA-VIS-049).
+- QA-VIS-048: cotejados renders PDF pp.7–8, Word Parte I pp.8–9 y capturas web 390/1440 px. M1 1.3 conserva siete competencias y orden general, con condensaciones ya descritas en QA-VIS-002; M1 1.4 convierte doce definiciones numeradas en tabla de dos columnas y agrega términos complementarios, con pérdidas/cambio de términos ya descritos en QA-VIS-003. Sin figuras fuente omitidas en estas páginas.
+- QA-VIS-049: cotejados PDF p.6, Word Parte I p.7 y web 390/1440. M1 1.1 conserva cuatro apartados; 1.1.2 amplía dos viñetas fuente a tres bloques, cambia «Triangulación» por «Trilateración» y no explicita altitud en la frase de coordenadas. QA-VIS-004 sigue pendiente de validación técnica.
+- Evidencia fuente reutilizada: qa-source-render-m1.zip; evidencia web: qa-visual-manual-m1.zip y qa-visual-manual-303.zip. No se repitieron renders ni capturas. Se inspeccionaron directamente los PNG de fuente y web.
+- Sin cambios en HTML/CSS/JS, imágenes ni documentos fuente. Fase de auditoría exclusivamente observacional.
+- M1 continúa abierto: QA-VIS-001/002/003/004/024/025/029/033/034, QA-VIS-041/044 y pruebas manuales siguen pendientes. M2 permanece bloqueado.
+- Siguiente: completar cotejo visual de las subsecciones M1 1.2.1–1.2.10 frente a las fuentes que realmente contienen contenido equivalente, confirmar explícitamente las secciones que son ampliaciones web sin equivalente fuente y mantener abiertas las validaciones técnicas que requieran aprobación. No confundir secciones adicionales con omisiones del original.
