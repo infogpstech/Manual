@@ -1716,3 +1716,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (ejecución preparada)
 - Se preparó un integrador idempotente que valida el DOCX y los 11 medios, añade figuras a M2/M3/M7 y actualiza registros.
 - La ejecución se aislará mediante las etiquetas `[parity-only][part-iii-media-only]`.
+
+
+## 2026-12-06 — corrección de sintaxis del workflow de medios Parte III
+- Se corrige la ruta de script concatenada y se incluye el integrador visual en py_compile.

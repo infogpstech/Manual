@@ -1872,3 +1872,9 @@
 - El workflow ejecutará el integrador solo cuando el mensaje incluya `[part-iii-media-only]`; `[parity-only]` excluye los demás integradores.
 - Se ajustó el mensaje del dry-run para informar los grupos pendientes de inserción.
 - Próximo: disparar la ejecución selectiva, verificar el dry-run y revisar el commit de imágenes generado por Actions.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — corrección de configuración del workflow
+- Se detectó un error de edición en el filtro de rutas: el script visual quedó concatenado en la ruta del integrador M4 y faltaba en py_compile.
+- Corrección: rutas separadas y script añadido a py_compile; no se modifican las funciones del integrador.
+- Run disparado con commit `ee22859be8b2f14c4164302bc4128fc611fa3440` queda como intento previo; el siguiente commit vuelve a disparar la ejecución aislada.

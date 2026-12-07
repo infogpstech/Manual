@@ -340,3 +340,6 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 - **Ejecución preparada:** commit `5b884704d3ade7e3e5f4fe0abd0b2abf8b20a784` contiene script y workflow. Siguiente commit de disparo usará `[parity-only][part-iii-media-only]` para ejecutar solo la validación e integración visual de Parte III.
+
+
+- **Corrección de YAML:** se detectó que el nombre del nuevo script quedó concatenado dentro de la ruta del integrador M4 y faltaba en py_compile. Se separan las dos rutas y se agrega el script a la compilación sintáctica antes de ejecutar el workflow.
