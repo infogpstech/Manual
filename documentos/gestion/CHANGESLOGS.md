@@ -2222,3 +2222,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-07 — ajuste de disparadores QA visual M1
 - Se limitaron los eventos push a cambios en los PDF/DOCX fuente que afectan la evidencia; los commits de gestión documental ya no repiten la conversión y render. Se conserva ejecución manual por workflow_dispatch.
+
+
+## 2026-12-07 — verificación final de estado del repositorio
+- GitHub API confirma rama de trabajo HEAD 6f663e3753f88c700d8604d3a40f6f6f4aa3742b y main HEAD 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; main no fue modificada.
+- La API reporta `protected=false` para ambas ramas; se deja constancia sin alterar configuración. El README de raíz disponible es `README.txt`, no `README.md`.

@@ -471,3 +471,9 @@
 - Tras validar los renders de M1 Parte I y 1.2, se retiran del filtro push los disparadores por cambios en checkpoint y en el propio workflow. Mantener únicamente los cuatro archivos fuente PDF/DOCX relevantes (Manual Borrador.pdf y Partes I/III/VI/VII) para evitar repetir renders por commits documentales.
 - El flujo conserva `workflow_dispatch` para ejecuciones manuales desde GitHub Actions. Los cambios de normas, auditoría, tareas o checkpoint ya no lanzan automáticamente renderizaciones costosas.
 - Resultado de la última ejecución de render: run 47894752310 SUCCESS, ambos jobs y artefactos publicados. M1 abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-REPO-STATE-042 (2026-12-07)
+- Verificación final de ramas por GitHub API: rama de trabajo HEAD 6f663e3753f88c700d8604d3a40f6f6f4aa3742b; `main` HEAD 9371492ebe968f9b4f6913d1d6f5e319c5e063e9, sin cambios realizados. La API informa `protected=false` tanto para la rama de trabajo como para `main`; aunque la instrucción del responsable es tratar `main` como protegida y no modificarla, la protección técnica no aparece activada en GitHub. No cambiar configuración sin autorización.
+- El repositorio no contiene `README.md` en la raíz; el documento existente es `README.txt`, que se consultó para arquitectura y checklist.
+- Estado de los renders: run 47893102337 SUCCESS (PDF pp.5–8/Word Parte I); run 47894752310 SUCCESS (PDF pp.32–33/Word Partes III/VI/VII). QA-VIS-039 y QA-VIS-040 registrados. M1 abierto; M2 bloqueado.
