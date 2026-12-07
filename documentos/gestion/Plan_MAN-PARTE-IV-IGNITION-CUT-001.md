@@ -24,10 +24,18 @@
 - No publicar el pinout de relé 30/87a como instrucción universal.
 - No recortar, recrear, sustituir ni reordenar arbitrariamente las imágenes originales.
 
-**Estado:** fase 1 pendiente de extracción selectiva.
+**Estado actualizado:** migración textual y gráfica implementada; inspección visual Beta móvil/escritorio pendiente.
 
 ## Resultado de implementación (2026-12-07)
 - Integrados los dos PNG originales con bytes, tamaño y SHA-256 verificados.
 - Añadida la distancia de 20 cm, las ubicaciones alternativas y el ejemplo Ford Escape 2013–2019 con sus figuras originales.
 - Se conserva la composición completa, proporción y orden de ambas figuras.
 - Beta visual real en móvil/escritorio permanece pendiente.
+
+
+## Verificación final automatizada
+- Workflow run `47813044576`: SUCCESS, sin pasos fallidos.
+- Integrador aislado ejecutado bajo `[parity-only][part-iv-ignition-media-only]`.
+- M7 final: blob `97ea05ac10a4156426e05a70968cf5dbf42a8c90`.
+- Se verificó una referencia HTML por cada PNG, ambos binarios presentes y SHA-256 fuente validado.
+- La revisión de navegador móvil/escritorio continúa pendiente.

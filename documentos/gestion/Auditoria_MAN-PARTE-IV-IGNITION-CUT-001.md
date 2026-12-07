@@ -35,3 +35,13 @@
 - Ambas figuras se integran en M7, en orden y junto al texto correspondiente.
 - Se excluye de este lote la prueba de corte con motor encendido y el pinout 30/87a genérico por requerir revisión técnica independiente.
 - Backup M7 previo: blob 7e26eaa46f3e4274d2f0d4ddae6a77103a74e1b6.
+
+
+## Verificación de implementación — 2026-12-07
+
+- Commit de integración: `ad25f49796738d7ad1d10f79ad5502b66960cb71`.
+- Workflow run `47813044576`: SUCCESS; sin pasos fallidos.
+- M7 blob posterior: `97ea05ac10a4156426e05a70968cf5dbf42a8c90`.
+- Se verificaron las dos referencias únicas, la existencia de ambos PNG y la coincidencia de tamaño/SHA-256 con la fuente.
+- El diff productivo se limitó a M7 y los dos assets originales; registros de auditoría, plan, Beta, tareas y checkpoint se actualizaron.
+- La prueba automatizada no sustituye la revisión visual real en navegador móvil/escritorio.

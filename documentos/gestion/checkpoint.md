@@ -1950,3 +1950,14 @@
 - M7 conserva el criterio de 20 cm, ubicaciones alternativas y el ejemplo Ford Escape 2013–2019; ambas figuras permanecen independientes y en orden.
 - No se migra la prueba de corte con motor encendido ni el pinout 30/87a genérico.
 - Beta visual móvil/escritorio pendiente.
+
+
+## MAN-CP-MAN-PARTE-IV-IGNITION-CUT-001 — cierre técnico (2026-12-07)
+- Commit de integración: `ad25f49796738d7ad1d10f79ad5502b66960cb71`.
+- Commit de registro/checkpoint: pendiente de publicación en esta actualización.
+- Workflow run `47813044576`: SUCCESS, 0 pasos fallidos.
+- M7 final blob: `97ea05ac10a4156426e05a70968cf5dbf42a8c90`.
+- Dos figuras originales publicadas: image34 (1280 × 573) e image36 (886 × 571); bytes sin transformar, SHA-256 verificados.
+- Texto y figuras contextualizados en M7; referencias HTML únicas y assets presentes.
+- La revisión visual en navegador móvil/escritorio no se declara completada; queda como tarea Beta.
+- `main` permanece intacta en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.

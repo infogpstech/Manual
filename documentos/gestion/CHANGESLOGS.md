@@ -1765,3 +1765,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — migrar calibres de cable y empalmes escalonados
 - M4 incorpora los calibres y advertencias documentados en Parte III, además de dos imágenes originales con hashes verificados.
+
+
+## 2026-12-07 — MAN-PARTE-IV-IGNITION-CUT-001 (integración)
+- Commit `ad25f49796738d7ad1d10f79ad5502b66960cb71`; workflow run `47813044576` SUCCESS.
+- M7 incorpora la distancia mínima de 20 cm, las ubicaciones alternativas y el caso específico Ford Escape 2013–2019.
+- Se integran los dos PNG originales image34/image36, sin recorte ni transformación; SHA-256 y referencias verificados.
+- Beta visual móvil/escritorio permanece pendiente.
