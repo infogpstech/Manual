@@ -646,3 +646,13 @@
 - Se registran pendientes gráficos específicos: 13 medios de Parte III sin coincidencia perceptual cercana; 21 medios de Parte VI sin cotejo individual; recortes Word sin `a:srcRect`; recursos de Parte VII por revisar.
 - Los cierres de triage textual no se consideran cierre de paridad visual.
 - Tareas, Beta y changelog actualizados. Sin cambios de código.
+
+
+## MAN-CP-DOCS-CLEANUP-TASKS-001 — verificación de limpieza y unificación documental (2026-12-07)
+- HEAD remoto contrastado al iniciar: `df92ef2b8a750075f2cdba9e37b624804b2b842b`; rama `redesign/manual-ux-2026-11-30`. La rama base `main` no se modificó.
+- Auditorías: inventario de 174 archivos en la raíz de gestión (173 archivos con prefijo `Auditoria` más `Auditoría.md`). La auditoría visual/funcional vigente para esta fase está centralizada en `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`; los informes restantes se conservan como evidencia histórica y referencias cruzadas. No se borran ni mueven registros históricos.
+- Tareas: la unificación ya está aplicada en `Tareas_activas_38.md`; `Tareas_activas.md` funciona como índice maestro corto y `Tareas_activas_historico_2026-12-07.md` conserva el registro anterior. Los archivos numerados anteriores permanecen como históricos.
+- Verificación adicional: el inventario actual no contiene `Tareas_activas_30.md`, aunque el índice describe el rango 2–37; se deja como discrepancia documental por reconciliar, sin crear un archivo vacío ni alterar el histórico.
+- Resultado de las dos primeras actividades: limpieza lógica de auditorías y centralización de la auditoría vigente confirmadas; consolidación del registro de tareas confirmada. No se requiere repetir ni eliminar documentación histórica.
+- Sin cambios en HTML, CSS, JavaScript, assets ni fuentes. No se ejecutaron pruebas de código; se verificaron metadatos Git y contenido de gestión.
+- Próximo: continuar la auditoría visual/funcional MAN-QA-VISUAL-FUNCIONAL-001 desde los cotejos gráficos pendientes de las siete partes y los controles de navegación/funcionalidad.

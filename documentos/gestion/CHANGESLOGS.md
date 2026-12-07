@@ -1962,3 +1962,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se formalizó el plan de fase `Plan_MAN-QA-VISUAL-FUNCIONAL-001.md`; el único archivo de auditoría continúa siendo `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`. No se modifica código.
 
 - Addendum de estado heredado: se incorporó a la auditoría y al registro maestro el resumen de triage textual de Partes I–VII. Se distingue expresamente el cierre textual de la paridad visual, que continúa abierta.
+
+
+## 2026-12-07 — MAN-CP-DOCS-CLEANUP-TASKS-001
+- Se contrastó el estado remoto de la rama `redesign/manual-ux-2026-11-30` con el registro maestro y el checkpoint.
+- Auditorías: 174 archivos identificados en la raíz de gestión; la revisión visual/funcional actual usa un único informe activo. Los informes anteriores se mantienen como históricos para preservar trazabilidad y referencias.
+- Tareas: `Tareas_activas_38.md` ya centraliza las tareas vigentes; `Tareas_activas.md` es el índice y los registros previos se conservan como históricos. Se detectó que falta el archivo numerado `Tareas_activas_30.md` dentro de la secuencia descrita por el índice; queda pendiente verificar su destino histórico.
+- No se eliminó ningún archivo ni se modificó código productivo. Esta actividad confirma el trabajo de limpieza/consolidación que ya estaba aplicado en HEAD.
