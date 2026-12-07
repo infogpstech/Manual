@@ -2251,3 +2251,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-07 — actualización del plan MAN-QA-VISUAL-FUNCIONAL-002
 - Se incorporó el nuevo registro de bloqueos y el procedimiento de continuidad; QA-VIS-041 y los controles Beta M1 quedan reflejados en el plan. Sin cambios productivos.
+
+
+## 2026-12-07 — continuación M1 QA-VIS-042 a QA-VIS-044
+- Se inspeccionaron renders fuente PDF p.33, Word Parte III p.4 y Word Parte VII p.56 desde el artefacto 16094590575. Se documentó la composición de las figuras de batería, el alcance de diagnóstico de alternador y la clasificación contextual del aviso de ubicación.
+- QA-VIS-042/043/044 agregados a la auditoría única; pruebas Beta y plan actualizados. Sin cambios a código, recursos o fuentes.

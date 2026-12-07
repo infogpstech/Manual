@@ -1373,3 +1373,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] M1: verificar apertura/cierre de los cuatro acordeones, enlaces profundos, retorno al inicio y sincronización del panel lateral al hacer scroll manual.
 - [ ] M1: revisar en navegador real la posición, tamaño y alineación de los dos iconos de triángulo; cotejar su color con la consecuencia técnica de cada aviso.
 - [ ] M1: confirmar que el aviso de fusibles no se interprete como obligación universal hasta que QA-VIS-024 tenga resolución técnica documentada.
+
+
+## M1 — actualización de clasificación y evidencia fuente (2026-12-07)
+- [ ] En fase autorizada, cambiar el triángulo del aviso «Importante: la ubicación no es universal» a warning_icon1.png (rojo), porque omitir la consulta del diagrama antes de intervenir puede causar daño eléctrico. No modificar durante auditoría.
+- [ ] Validar técnicamente la instrucción «Use siempre Add-a-Fuse» antes de definir si corresponde nota amarilla, advertencia roja o reformulación del bloque.
+- [ ] M3: localizar «Verificación del Sistema de Baterías» y comparar las cuatro figuras PDF p.33 / Word Parte III p.4 (dos diagramas serie/paralelo y dos fotografías), verificando orden, tamaño, proporción, recorte, pies y presentación en 360/390/768/1440 px.
+- [ ] Módulo de diagnóstico: cotejar Word Parte VII p.56 y pp.57–58 «Diagnóstico del sistema de carga y del alternador» con el módulo web de destino; resolver la diferencia de versión respecto del PDF consolidado.

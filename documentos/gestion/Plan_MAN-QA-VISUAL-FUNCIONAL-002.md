@@ -276,3 +276,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - QA-VIS-041: los dos avisos de M1 1.2 usan triángulo amarillo; la clasificación debe decidirse por consecuencia técnica. Add-a-Fuse permanece sin aprobación universal bajo QA-VIS-024.
 - La inspección estática de main.js/navigation.js y CSS identifica lógica de acordeones, hash, menú/foco y tabla 1.2.10; no reemplaza navegador real. Los controles específicos se añadieron a Pruebas_Beta_Manual.md.
 - M1 continúa abierto. Próximo: cerrar validaciones técnicas QA-VIS-024/025, clasificación de avisos, legibilidad de tablas y prueba real de navegación/acordeones. M2 bloqueado.
+
+
+## Continuación M1 — cotejo visual de fuentes y triángulos (2026-12-07)
+- QA-VIS-042: inspección directa de PDF p.33 (1224×1584) y Word Parte III p.4 (1024×1448). Coinciden en dos diagramas serie/paralelo arriba y dos fotografías de baterías abajo, con pies integrados. Son figuras de preinstalación; no se duplican en M1. La paridad web debe comprobarse en M3.
+- QA-VIS-043: Word Parte VII p.56 muestra visualmente el apartado 2.5.7 de diagnóstico de alternador; el PDF consolidado pp.32–33 no lo incluye. M1 1.2.5 es introductorio y remite el diagnóstico al módulo correspondiente. QA-VIS-025 permanece pendiente de prevalencia de fuentes y cotejo del módulo destino.
+- QA-VIS-044: el aviso de ubicación no universal debe ser rojo por el riesgo de dañar circuitos al intervenir sin confirmar el diagrama; Add-a-Fuse queda sin clasificación hasta validar su alcance. No cambiar recursos durante auditoría.
+- No se modificó código ni fuentes. M1 permanece abierto por QA-VIS-024/025, QA-VIS-033/034, navegación, acordeones y responsive.

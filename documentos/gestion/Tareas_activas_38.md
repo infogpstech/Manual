@@ -311,3 +311,10 @@
 - El aviso «Importante: la ubicación no es universal» también usa el triángulo amarillo. Su texto exige confirmar el diagrama antes de intervenir; clasificar definitivamente el nivel de advertencia según la consecuencia técnica, sin cambiar el icono durante auditoría.
 - La tabla 1.2.10 sigue en tres columnas y wrapper .table-scroll; el defecto responsive a 390 px está confirmado en QA-VIS-033. El glosario mantiene observación de legibilidad móvil.
 - **Siguiente:** terminar clasificación semántica de los avisos, revisión visual/funcional de acordeones y navegación, y validación de contenido QA-VIS-024/025. M1 permanece abierto; M2 bloqueado.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — continuación M1: cotejo visual y clasificación contextual (2026-12-07)
+- **QA-VIS-042:** inspeccionados directamente los renders fuente PDF p.33 y Word Parte III p.4. Ambos presentan dos diagramas (serie/paralelo) y dos fotografías reales en el mismo orden y composición. Corresponden al bloque operativo de preinstalación «Verificación del Sistema de Baterías», no a la explicación general M1 1.2.4. No duplicar en M1; confirmar su destino y presentación en M3.
+- **QA-VIS-043:** Word Parte VII p.56 muestra «2.5.7. Diagnóstico del sistema de carga y del alternador» con lista de causas y medición; PDF consolidado pp.32–33 no presenta ese desarrollo. M1 1.2.5 es introductorio y remite diagnóstico al módulo correspondiente. Se mantiene QA-VIS-025 por prevalencia documental y cotejo del módulo de destino.
+- **QA-VIS-044:** el aviso de ubicación no universal requiere triángulo rojo porque omitir la consulta del diagrama antes de intervenir puede dañar el circuito; hoy usa amarillo. La regla «Use siempre Add-a-Fuse» queda sin clasificación hasta validar técnicamente su alcance y consecuencia (QA-VIS-024).
+- **Restricción:** auditoría observacional; no se modificaron módulos, estilos, scripts, iconos ni documentos fuente. M1 abierto; M2 no inicia hasta cerrar M1.

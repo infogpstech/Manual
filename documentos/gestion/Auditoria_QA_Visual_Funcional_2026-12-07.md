@@ -1136,3 +1136,35 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Clasificación:** pendiente de decisión final. La palabra «Importante» no basta para decidir color; aplicar el criterio por consecuencia técnica. Los dos bloques deben evaluarse por separado.
 - **Presentación:** el render web M1 1440/390 ya inspeccionado confirma los avisos como iconos funcionales junto al texto, no como fotografías o figuras didácticas. No se modificó HTML/CSS/assets.
 - **Relación:** QA-VIS-032 y QA-VIS-024. Próximo: cerrar clasificación semántica con evidencia técnica y revisar posición/tamaño responsive en navegador; conservar M1 abierto.
+
+
+### QA-VIS-042 — cotejo gráfico de las figuras de baterías y su ubicación editorial (2026-12-07)
+- **Módulo/sección:** M1 1.2.4 frente a la sección de preinstalación de Parte III; destino operativo por confirmar en M3.
+- **Prioridad:** media.
+- **Estado:** cotejo visual de fuentes completado; clasificación contextual conforme; validación de destino web pendiente dentro de la auditoría de M3.
+- **Fuentes:** PDF consolidado p.33 y DOCX Parte III p.4, sección «2. Verificación del Sistema de Baterías».
+- **Renders inspeccionados:** qa-source-render-m1-electrical/pdf/pdf-pagina-033.png (1224×1584 px) y qa-source-render-m1-electrical/word/Manual_Borrador_parte_III/pagina-004.png (1024×1448 px). Artefacto 16094590575, run 47894752310, SHA-256 4fc10783d9a6b6ce4709a3078c55235f0e5856242f3adbb9b87388d27de597d9.
+- **Evidencia visual:** ambos documentos fuente presentan la misma composición: dos diagramas en la franja superior (serie a la izquierda y paralelo a la derecha), seguidos por dos fotografías de instalaciones reales en la franja inferior, con rótulos «Baterías en Serie» y «Baterías en Paralelo». Las proporciones de los diagramas son distintas por la geometría de cada conexión; las fotografías son horizontales, con esquinas redondeadas y rótulos superpuestos en la parte inferior. El orden y la agrupación son consistentes entre PDF y Word. En Word el bloque inicia después del texto de preinstalación que continúa de la página anterior; el PDF presenta la sección como página 33.
+- **Contraste con M1 web:** el apartado 1.2.4 de M1 es una explicación general de función, bornes, terminales y ubicación de batería; no desarrolla el procedimiento de verificación de baterías de 12/24 V ni la conexión en serie/paralelo. Las cuatro figuras pertenecen al apartado operativo de preinstalación «Verificación del Sistema de Baterías», no son imágenes omitidas de la explicación introductoria M1. QA-VIS-040 ya las había clasificado en ese contexto; esta inspección confirma visualmente la correspondencia PDF↔Word.
+- **Impacto/corrección requerida:** no duplicar las cuatro figuras en M1 por similitud temática. Verificar en M3 el destino, secuencia, tamaño, recorte, proporción y pies de estas mismas figuras antes de aprobar la paridad de preinstalación.
+- **Limitaciones:** no se ejecutó una nueva captura de navegador en esta continuación; se conserva como evidencia web la captura M1 1440/390 del run 47858867300, inspeccionada y documentada en QA-VIS-040. La comprobación de M3 sigue pendiente.
+
+### QA-VIS-043 — alcance visual del contenido de alternador entre PDF, Word y M1 (2026-12-07)
+- **Módulo/sección:** M1 1.2.5 «Sistema de carga y alternador».
+- **Prioridad:** media.
+- **Estado:** diferencia de versiones fuente confirmada; prevalencia documental pendiente.
+- **Fuente PDF:** página 32 incluye identificación del voltaje operativo y la advertencia de mantener el sistema energizado durante la instalación; la página 33 inicia «Verificación del Sistema de Baterías». No contiene el desarrollo «Diagnóstico del sistema de carga y del alternador» en el tramo visual revisado.
+- **Fuente Word:** Parte VII, página 56, sección «2.5.7. Diagnóstico del sistema de carga y del alternador». El render presenta texto, lista de causas (alternador, regulador, correa, conexiones, terminales, cableado/fusibles, carga inteligente y batería) y el encabezado «Medición de la tensión de carga» al final. La página pertenece al bloque de diagnóstico, no a la explicación introductoria de M1.
+- **Evidencia web:** modulos/modulo1.html, líneas 259–262, ofrece una descripción introductoria del funcionamiento del alternador y del sistema de carga, reconoce estrategias inteligentes y remite el diagnóstico detallado al módulo correspondiente. No se observó que el texto de M1 pretenda sustituir el procedimiento de Parte VII.
+- **Resultado:** la redacción introductoria de M1 tiene correspondencia temática con el desarrollo Word, pero el PDF consolidado no muestra el mismo bloque. No puede declararse omisión web ni decidir qué versión fuente prevalece sin confirmación documental. Mantener QA-VIS-025 abierto; cotejar la sección de diagnóstico en su módulo de destino.
+- **Corrección requerida:** no agregar, retirar ni trasladar el procedimiento de diagnóstico a M1. Registrar la discrepancia de versiones y verificar el módulo que contiene el procedimiento completo. No modificar fuentes.
+
+### QA-VIS-044 — clasificación contextual de los dos triángulos de M1 (2026-12-07)
+- **Módulo/sección:** M1 1.2, avisos en líneas 234–244 y 303–306 de modulos/modulo1.html.
+- **Prioridad:** media.
+- **Estado:** clasificación parcial; el primer aviso requiere validación técnica.
+- **Criterio normativo aplicado:** amarillo para una nota que requiere atención sin que omitirla implique por sí mismo daño al sistema eléctrico; rojo cuando omitir la advertencia o incumplirla puede ocasionar daño al sistema eléctrico.
+- **Aviso «Importante: la ubicación no es universal» (líneas 303–306):** el texto ordena confirmar la función del circuito en el diagrama antes de conectar o modificarlo. Si se omite esta comprobación, puede intervenirse un circuito equivocado y causar daño eléctrico. Conforme al criterio, su función es de advertencia roja, no de nota amarilla. En el HTML actual usa warning_icon.png (amarillo). Registrar discrepancia de iconografía para la fase de corrección; no cambiar el recurso durante auditoría.
+- **Aviso «REGLA DE FUSIBLES» (líneas 234–244):** «Use siempre Add-a-Fuse» es una instrucción universal no respaldada por las fuentes principales localizadas. El texto no describe qué daño resultaría de omitir la indicación y tampoco delimita las condiciones en que el accesorio es apropiado. No asignar color por su título o por la palabra «regla»: mantener clasificación pendiente de validación técnica y revisión del contenido bajo QA-VIS-024. No aprobar la recomendación universal ni sustituir el icono durante esta fase.
+- **Presentación visual:** ambos recursos son iconos funcionales compactos de 34×34 CSS px, no fotografías ni figuras didácticas. La captura web existente a 1440/390 muestra el mismo icono amarillo en ambos bloques; no se obtuvo nueva captura en esta continuación.
+- **Corrección requerida:** en fase autorizada, cambiar el aviso de ubicación al recurso rojo warning_icon1.png; decidir el tratamiento del aviso Add-a-Fuse solo después de validar el contenido técnico y su consecuencia. No implementar ahora.
