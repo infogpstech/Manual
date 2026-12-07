@@ -1961,3 +1961,12 @@
 - Texto y figuras contextualizados en M7; referencias HTML únicas y assets presentes.
 - La revisión visual en navegador móvil/escritorio no se declara completada; queda como tarea Beta.
 - `main` permanece intacta en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+
+
+## MAN-CP-MAN-PARTE-IV-MOTO-RELAY-001 — migración textual (2026-12-07)
+- M7 backup previo: blob `97ea05ac10a4156426e05a70968cf5dbf42a8c90`.
+- Fuente: Parte IV, sección 2.9; se cotejaron los párrafos sobre relé de pulso negativo.
+- Se añade junto al diagrama original que 87a no se utiliza en esta configuración, que no se corta el conductor original y que la referencia negativa recomendada es el borne negativo de la batería.
+- La configuración queda condicionada al diagrama exacto del vehículo y del GPS; no se universalizan terminales ni polaridad.
+- No se migra la prueba exploratoria de apagado con motor encendido.
+- Próximo: comprobar diff, HTML y build de Pages; Beta visual queda pendiente.

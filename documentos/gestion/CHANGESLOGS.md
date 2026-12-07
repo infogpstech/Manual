@@ -1772,3 +1772,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M7 incorpora la distancia mínima de 20 cm, las ubicaciones alternativas y el caso específico Ford Escape 2013–2019.
 - Se integran los dos PNG originales image34/image36, sin recorte ni transformación; SHA-256 y referencias verificados.
 - Beta visual móvil/escritorio permanece pendiente.
+
+
+## 2026-12-07 — MAN-PARTE-IV-MOTO-RELAY-001
+- M7 completa la configuración específica de pulso negativo en motocicletas: terminal 87a sin uso, sin corte del conductor original y referencia negativa recomendada.
+- Se mantiene validación obligatoria del esquema exacto; no se generaliza la configuración.

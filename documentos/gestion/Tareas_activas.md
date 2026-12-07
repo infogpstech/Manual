@@ -2106,3 +2106,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Confirmar las dos referencias HTML únicas y su ubicación contextual.
 - [ ] Revisión visual Beta en móvil y escritorio.
 - Estado: migración textual/gráfica implementada; Beta visual pendiente.
+
+
+## MAN-PARTE-IV-MOTO-RELAY-001 — completar configuración de pulso negativo
+- [x] Confirmar que M7 contiene el diagrama original de relé de pulso negativo.
+- [x] Restituir que 87a no se utiliza en la configuración ilustrada.
+- [x] Restituir que no se corta el conductor original de apagado en esa configuración.
+- [x] Incorporar la recomendación fuente de referencia negativa desde el borne de batería, condicionada a la configuración.
+- [x] Añadir advertencia para verificar polaridad, función de terminales y compatibilidad con el diagrama exacto.
+- [ ] Revisión Beta editorial y visual del bloque en M7.

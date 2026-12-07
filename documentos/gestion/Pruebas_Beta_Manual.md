@@ -1189,3 +1189,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificar la figura original de separación del corte y su relación con el procedimiento.
 - [x] Verificar la figura original del ejemplo Ford Escape 2013–2019 y su pie contextual.
 - [ ] Comprobar proporción, orden, legibilidad y ausencia de recorte en móvil y escritorio.
+
+
+### MAN-PARTE-IV-MOTO-RELAY-001 — configuración de pulso negativo
+- [ ] Confirmar que la mención de 87a sin uso esté limitada al diagrama específico.
+- [ ] Confirmar que no se indique cortar el conductor original en la configuración ilustrada.
+- [ ] Verificar que la referencia negativa desde batería esté condicionada al esquema exacto.
+- [ ] Revisar legibilidad, orden y pie de figura en móvil y escritorio.
