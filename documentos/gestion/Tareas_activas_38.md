@@ -182,3 +182,11 @@
 - Se detectó que `#m1-introduccion` fuerza `text-align:left`, mientras la regla general `.text-block` y `Normas_repositorio.md` requieren texto justificado.
 - Confirmar si la excepción fue aprobada; si no, corregirla en la fase posterior de implementación. No modificar CSS durante auditoría.
 - Estado: pendiente de resolución. M1 sigue abierto.
+
+
+### Aclaración de alcance — MAN-QA-VISUAL-FUNCIONAL-002 (2026-12-07)
+- La tarea actual es exclusivamente auditoría visual comparativa del manual web contra PDF y documentos Word.
+- Registrar hallazgos únicamente en el archivo único de auditoría; no corregirlos durante esta fase.
+- Prohibido modificar código, contenido web, CSS, JS, imágenes, estructura o recursos, así como implementar ampliaciones.
+- La inspección estática de código no cuenta como comparación visual ni como evidencia de aprobación visual.
+- Si no se puede visualizar el manual renderizado, dejar la comprobación visual pendiente y continuar con las comparaciones documentales que sí puedan verificarse. La implementación queda para una fase posterior con autorización expresa.
