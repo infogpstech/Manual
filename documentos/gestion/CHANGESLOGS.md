@@ -2188,3 +2188,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se encontró el rótulo literal «Imágenes para referencia visual»; se separaron pies descriptivos útiles de metatexto genérico que deberá revisarse.
 - Se identificó uso de triángulo amarillo en M1/M3 y rojo en M2–M9; la clasificación final requiere leer cada aviso por su consecuencia técnica.
 - Se confirmó en M7 el uso de recursos distintos para Lock y Unlock. No se modificaron archivos productivos.
+
+ 
+## 2026-12-07 — prioridad de comparación visual / workflow de renders M1
+- Se estableció la comparación visual directa PDF/Word contra el manual web como prioridad general obligatoria de auditoría.
+- Se documentó la obligación de resolver impedimentos técnicos en la misma sesión y dejar un procedimiento reproducible en auditoría/checkpoint.
+- Se agregó el workflow auxiliar `.github/workflows/qa-source-visual-m1.yml` para renderizar PDF pp.5–8 y páginas Word asociadas a párrafos 109–182. Ejecución #47890510692 en curso.
+- No se modificaron módulos, estilos, imágenes ni contenido fuente.
