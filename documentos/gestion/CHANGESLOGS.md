@@ -2056,3 +2056,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La inspección completa del HTML de M1 identificó diez subsecciones de fundamentos eléctricos sin trazabilidad PDF/DOCX en el cotejo M1 registrado (PDF pp.5–8; DOCX Parte I párrs.109–182). Se registra QA-VIS-023 como pendiente de evidencia, no como omisión confirmada.
 - Inventario estático: cuatro acordeones, dos tablas en 1.2, tabla de glosario, dos iconos de advertencia; sin formularios ni reproductores. La presentación responsive y la correspondencia visual de iconos/tablas siguen pendientes.
 - M1 permanece abierto y bloquea el avance a M2. Sin cambios en código, estilos ni recursos productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / trazabilidad de M1 1.2 con las siete fuentes
+- Se inspeccionó el artefacto textual del run 47842603679 (artifact 16070121595; SHA-256 981d64e6e6563f7000d72b20e6aaaacf7a8d24d6bb768cf3ed4120ec327ffc19) y se verificaron los blobs actuales del PDF y siete DOCX.
+- La sección web M1 1.2 agrupa temas distribuidos entre Partes III, VI y VII, no una sección equivalente de Parte I. QA-VIS-023 detalla correspondencias por subapartado y contenido que no se localizó en las fuentes principales.
+- No se localizaron Ley de Ohm, P=V×I, PWM ni clasificación analógica/digital en las siete partes principales/PDF. Se excluyen manuales complementarios como evidencia para el manual principal.
+- Se documenta una diferencia PDF/DOCX en alternador: DOCX Parte VII párrs.1266–1291 desarrolla diagnóstico del sistema de carga; el PDF extraído no contiene el término.
+- M1 sigue abierto; sin cambios productivos.
