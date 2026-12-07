@@ -2327,3 +2327,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró QA-VIS-055: M1 cerrado como auditoría visual tras completar cotejos de introducción, presaberes, competencias, glosario, fundamentos eléctricos y referencia HTML. Las incidencias existentes permanecen abiertas para una fase independiente de corrección.
 - Se registró QA-VIS-056: comparación visual inicial de páginas fuente 9–13 y recursos de imagen de M2. Se anotaron agrupación/orden de unidades descontinuadas, diferencia de acercamiento de etiquetas GV300 y correspondencias de conectores, mapa de pines, GV58 B1 y GV75W.
 - Las imágenes fuente manual011.png–manual013.png ya están disponibles y fueron inspeccionadas. No se dispone de captura Chromium M2; posición web y responsive siguen pendientes. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-057: auditoría visual de periféricos M2
+- Se compararon las imágenes fuente manual055/056 y manual084–090 con el inventario visual de M2.
+- Se confirmó que los cuatro sujetos del botón de pánico están presentes, pero el orden DOM de los tres primeros difiere de la secuencia fuente.
+- Se registraron omisiones de imágenes/diagramas en antena externa, micrófono, parlante, buzzer y sensores de temperatura/combustible. No se modificó el HTML ni se incorporaron recursos.
+- La posición responsive de M2 queda pendiente por falta de captura Chromium renderizada.

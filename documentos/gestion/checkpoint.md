@@ -1,13 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-QA-VIS-036 (2026-12-07)
-
-- Recorrido estático de M1–M12: no aparece el rótulo literal «Imágenes para referencia visual». Se registraron pies descriptivos M4/M7 y un intro de grupo M7 para evaluar si la frase genérica puede retirarse sin perder información técnica.
-- Triángulo amarillo encontrado en M1/M3; triángulo rojo en M2–M9. Se debe clasificar cada aviso según si ignorarlo puede causar daño al sistema eléctrico, sin basarse solo en el rótulo «importante»/«precaución».
-- M7 usa m7_sleep_mode_locks.png con cierre remoto (línea 239) y m7_sleep_mode_unlocks.png con apertura (línea 343). La figura compuesta m7_bloqueo_seguros_iconos.png no reemplaza los dos iconos independientes.
-- QA-VIS-032 queda pendiente de clasificación contextual. Sin cambios al manual. M1 abierto; M2 bloqueado.
-
- 
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002 — PRIORIDAD DE COTEJO VISUAL Y RENDER M1 (2026-12-07)
 
 - Norma prioritaria: comparación lado a lado de PDF/Word renderizados frente al manual web renderizado, para comprobar contenido y fidelidad gráfica. HTML, CSS y texto extraído no reemplazan evidencia visual.
@@ -237,3 +229,9 @@
 - QA-VIS-056: inicio de auditoría visual M2 con HTML convertido pp.9–13 y recursos web de modelos/pines. Se registró variación del orden CalAmp/GMT100 y posible diferencia en vistas de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W.
 - Las imágenes fuente manual011.png–manual013.png ya están disponibles en HEAD bbe1fed; se inspeccionaron junto con manual009.png/manual010.png. No se dispone de captura Chromium renderizada de M2, por lo que posición web y responsive permanecen pendientes.
 - No se modificó código, contenido web, CSS, imágenes ni fuentes. M1 cerrado; M2 activo.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-PERIFERICOS-064 (2026-12-07)
+- QA-VIS-057: cotejo visual de periféricos M2. Las imágenes fuente manual055–056 contienen cuatro vistas del botón de pánico; M2 tiene cuatro recursos equivalentes, pero el orden DOM de los tres primeros difiere de la secuencia visual fuente.
+- Se inspeccionaron manual084–090: antena externa, cableado/terminales y ubicaciones del micrófono, parlante, buzzer y sensores de temperatura/combustible. Estos recursos gráficos aparecen en la fuente, pero no se encuentran referenciados en el HTML de M2; se registran como omisiones visuales por sección.
+- M2 continúa en curso. Sin captura Chromium renderizada; no se certifica posición ni responsive. Sin cambios productivos.

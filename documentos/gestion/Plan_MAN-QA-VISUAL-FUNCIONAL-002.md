@@ -367,3 +367,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - **Cierre por módulo:** se cierra cuando todas sus secciones y medios dentro del alcance fueron comparados con las fuentes disponibles y los hallazgos quedaron registrados. La existencia de defectos, discrepancias técnicas, tareas correctivas o pruebas Beta pendientes no bloquea el cierre de la auditoría visual.
 - Las incidencias permanecen abiertas con su prioridad/estado individual y se atienden en una fase de corrección separada. Las comprobaciones no realizadas se identifican expresamente; no se declaran aprobadas.
 - **M1:** cerrado visualmente por QA-VIS-055. **M2:** auditoría visual iniciada por QA-VIS-056; falta cotejo renderizado de M2 y de las secciones restantes.
+
+
+## QA-VIS-057 — M2, figuras de periféricos (2026-12-07)
+- Se cotejaron visualmente las páginas fuente manual055/056 y manual084–090 con el inventario de imágenes de M2.
+- Botón de pánico: los cuatro sujetos visuales están representados, pero los tres primeros aparecen en orden DOM distinto al de la fuente.
+- Antena, micrófono, parlante, buzzer y sensores de temperatura/combustible: las fuentes contienen imágenes/diagramas en sus apartados; no hay referencias equivalentes en el HTML de M2. Registrar como omisiones visuales confirmadas.
+- No se dispone de captura renderizada M2; no evaluar aún ubicación final, escala ni responsive. No incorporar recursos durante la auditoría.

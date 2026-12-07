@@ -1468,3 +1468,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] M1: auditoría visual comparativa cerrada y hallazgos consolidados en QA-VIS-055.
 - [ ] M2: continuar comparación visual de secciones, recursos y posición renderizada; QA-VIS-056 es un avance parcial, no cierre.
 - **Separación de estados:** las incidencias M1 y las verificaciones Beta pendientes permanecen en sus listas individuales. No bloquean el cierre de la auditoría visual M1 ni el inicio de M2. No se ejecutaron correcciones ni pruebas de procedimientos eléctricos.
+
+
+## M2 — QA-VIS-057, figuras de periféricos
+- [x] Inspeccionar visualmente las fuentes manual055/056 y manual084–090.
+- [x] Comparar con el inventario de imágenes del HTML M2: los cuatro recursos de botón de pánico están presentes, con diferencia de orden en los tres primeros.
+- [x] Registrar ausencia de referencias gráficas para antena externa, micrófono, parlante, buzzer y sensores de temperatura/nivel de combustible.
+- [ ] Obtener captura renderizada M2 en móvil y escritorio para comprobar posición, escala, flujo de texto y responsive.
+- **Nota:** auditoría observacional; no insertar ni reordenar imágenes durante esta etapa.

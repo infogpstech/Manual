@@ -24,3 +24,11 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - No aplicar correcciones ni cambios productivos durante esta fase.
 - No bloquear el cierre de un módulo por defectos que ya estén registrados.
 - No iniciar implementación hasta una fase posterior con autorización expresa.
+
+
+### QA-VIS-057 — periféricos M2 (2026-12-07)
+- Fuentes visuales: HTML convertido manual055/056 (botón de pánico) y manual084–090 (antena, micrófono, parlante, buzzer y sensores).
+- Botón de pánico: los cuatro sujetos de la fuente existen en web, pero el orden DOM de los tres primeros no coincide con la secuencia visual fuente.
+- Antena externa, micrófono, parlante, buzzer y sensores de temperatura/nivel de combustible: imágenes/diagramas presentes en las páginas fuente y sin referencias equivalentes en el HTML de M2. Hallazgo visual confirmado.
+- Sin captura Chromium M2; posición/escala/responsive pendientes. No se realizan correcciones.
+- **Siguiente:** continuar el cotejo de M2, rastrear los recursos de periféricos contra los DOCX correspondientes y revisar las secciones restantes. M1 permanece cerrado.
