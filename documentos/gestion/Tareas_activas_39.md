@@ -32,3 +32,10 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - Antena externa, micrófono, parlante, buzzer y sensores de temperatura/nivel de combustible: imágenes/diagramas presentes en las páginas fuente y sin referencias equivalentes en el HTML de M2. Hallazgo visual confirmado.
 - Sin captura Chromium M2; posición/escala/responsive pendientes. No se realizan correcciones.
 - **Siguiente:** continuar el cotejo de M2, rastrear los recursos de periféricos contra los DOCX correspondientes y revisar las secciones restantes. M1 permanece cerrado.
+
+
+### QA-VIS-058 — refinamiento de recursos GV300/GV58 (2026-12-07)
+- Las vistas de etiquetas GV300W/GV300LAU sí están presentes en archivos web independientes; la sospecha provisional de omisión de QA-VIS-056 queda descartada.
+- Los recursos de arnés GV300/GV58 corresponden visualmente a figuras de la fuente de ensamble de arnés (HTML p.40), pero se ubican dentro de los apartados de modelos de M2: registrar diferencia de contexto/ubicación.
+- El recurso GV58 con portafusible 5A no tiene equivalente exacto identificado en las páginas revisadas y aparece junto al aviso fuente de ausencia de fusible aéreo: registrar ambigüedad de contexto, sin interpretación técnica.
+- M2 sigue abierto; no hay captura Chromium renderizada. Continuar cotejo de las demás secciones y medios, sin corregir.

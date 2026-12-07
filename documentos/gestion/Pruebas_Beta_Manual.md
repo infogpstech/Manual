@@ -1476,3 +1476,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Registrar ausencia de referencias gráficas para antena externa, micrófono, parlante, buzzer y sensores de temperatura/nivel de combustible.
 - [ ] Obtener captura renderizada M2 en móvil y escritorio para comprobar posición, escala, flujo de texto y responsive.
 - **Nota:** auditoría observacional; no insertar ni reordenar imágenes durante esta etapa.
+
+
+## M2 — QA-VIS-058, refinamiento de recursos GV300/GV58
+- [x] Confirmar que las vistas de etiquetas GV300W/GV300LAU están presentes en dos recursos web independientes; retirar la sospecha provisional de omisión.
+- [x] Identificar que los recursos de arnés GV300/GV58 corresponden a figuras de la fuente de ensamble de arnés (p.40), aunque se ubican en el bloque de modelos de M2.
+- [x] Registrar el recurso GV58 con portafusible 5A como diferencia de contexto/procedencia pendiente junto a la precaución fuente de ausencia de fusible aéreo.
+- [ ] Obtener captura renderizada M2 para confirmar posición, escala y responsive.

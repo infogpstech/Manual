@@ -374,3 +374,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Botón de pánico: los cuatro sujetos visuales están representados, pero los tres primeros aparecen en orden DOM distinto al de la fuente.
 - Antena, micrófono, parlante, buzzer y sensores de temperatura/combustible: las fuentes contienen imágenes/diagramas en sus apartados; no hay referencias equivalentes en el HTML de M2. Registrar como omisiones visuales confirmadas.
 - No se dispone de captura renderizada M2; no evaluar aún ubicación final, escala ni responsive. No incorporar recursos durante la auditoría.
+
+
+## QA-VIS-058 — refinamiento del inventario visual M2 (2026-12-07)
+- Se verificó que las vistas de etiquetas GV300W y GV300LAU sí están presentes como archivos web independientes; se descarta la sospecha provisional de omisión de QA-VIS-056.
+- Se identificó correspondencia de las imágenes de arnés GV300/GV58 con la sección fuente de ensamble de arnés (HTML p.40), aunque M2 las ubica dentro de las descripciones de modelo.
+- El recurso GV58 con portafusible 5A no tiene equivalente exacto identificado en las páginas fuente revisadas y se presenta junto al aviso de que la unidad no cuenta con fusible aéreo; registrar ambigüedad de contexto, sin resolverla.

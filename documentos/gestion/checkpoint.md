@@ -1,15 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002 — PRIORIDAD DE COTEJO VISUAL Y RENDER M1 (2026-12-07)
-
-- Norma prioritaria: comparación lado a lado de PDF/Word renderizados frente al manual web renderizado, para comprobar contenido y fidelidad gráfica. HTML, CSS y texto extraído no reemplazan evidencia visual.
-- Se resolvió el bloqueo de acceso binario creando una herramienta auxiliar en la rama de trabajo: `.github/workflows/qa-source-visual-m1.yml`. GitHub Actions tiene acceso al PDF y DOCX fuente; el flujo convierte Word a PDF con LibreOffice y renderiza mediante PyMuPDF.
-- PDF objetivo: páginas 5–8. Word objetivo: páginas que contengan párrafos 109–182 de `Manual Borrador_parte I.docx`. El artefacto `qa-source-render-m1` debe incluir PNG/TXT y `word-page-paragraph-map.txt`.
-- Ejecución #47890510692 en curso al crear este checkpoint. Próximo paso obligatorio: consultar estado, descargar artefacto, inspeccionar renders, comparar con capturas web desktop/móvil y registrar hallazgos en la auditoría única.
-- Procedimiento reusable: abrir Actions → workflow «QA visual de fuentes — M1» → ejecución/artefacto `qa-source-render-m1`; o modificar el workflow/fuentes en la rama de trabajo para activar push. Mantener M1 abierto hasta evidencia comparativa. No iniciar M2.
-- No se cambió HTML/CSS/JS/assets ni documentos fuente; solo se agregó herramienta auxiliar QA y se actualiza gestión documental. `main` permanece protegida.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-DIAG-038 (2026-12-07)
 - HEAD verificado al iniciar: c63ba8b5e5bdbde0634d2d79164ba23f4cac00a6, rama `redesign/manual-ux-2026-11-30`; `main` intacta.
 - Se consultó run 47890510692/job 146879157604: FAILURE. Checkout e instalación completados; el render falló al abrir DOCX con python-docx por `BadZipFile: Bad CRC-32 for file 'word/media/image5.png'`. No se publicó artefacto (0 artifacts).
@@ -235,3 +225,9 @@
 - QA-VIS-057: cotejo visual de periféricos M2. Las imágenes fuente manual055–056 contienen cuatro vistas del botón de pánico; M2 tiene cuatro recursos equivalentes, pero el orden DOM de los tres primeros difiere de la secuencia visual fuente.
 - Se inspeccionaron manual084–090: antena externa, cableado/terminales y ubicaciones del micrófono, parlante, buzzer y sensores de temperatura/combustible. Estos recursos gráficos aparecen en la fuente, pero no se encuentran referenciados en el HTML de M2; se registran como omisiones visuales por sección.
 - M2 continúa en curso. Sin captura Chromium renderizada; no se certifica posición ni responsive. Sin cambios productivos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-COTEJO-RECURSOS-065 (2026-12-07)
+- QA-VIS-058: ampliación de la comparación visual M2. Las etiquetas GV300W/GV300LAU que inicialmente parecían no reproducidas sí están en recursos separados `m2_etiqueta_gv300w_redacted.webp` y `m2_etiqueta_gv300lau.webp`; se corrige la observación provisional de QA-VIS-056.
+- Los recursos de arnés GV300/GV58 se relacionan visualmente con fuentes de la sección de ensamble de arnés (HTML p.40); su ubicación web dentro de M2 es una diferencia de contexto/orden frente a la fuente. El recurso GV58 con portafusible no tiene equivalente exacto identificado en páginas revisadas; registrar su contexto visual junto a la precaución fuente de ausencia de fusible aéreo.
+- QA-VIS-057 mantiene omisiones visuales en M2 2.3.2–2.3.6. Sin captura Chromium M2 y sin cambios productivos.

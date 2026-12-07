@@ -2334,3 +2334,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se confirmó que los cuatro sujetos del botón de pánico están presentes, pero el orden DOM de los tres primeros difiere de la secuencia fuente.
 - Se registraron omisiones de imágenes/diagramas en antena externa, micrófono, parlante, buzzer y sensores de temperatura/combustible. No se modificó el HTML ni se incorporaron recursos.
 - La posición responsive de M2 queda pendiente por falta de captura Chromium renderizada.
+
+
+## 2026-12-07 — QA-VIS-058: refinamiento de recursos GV300/GV58 en M2
+- Se confirmó que las dos vistas de etiquetas GV300W/GV300LAU están presentes como recursos web separados; se corrige la sospecha provisional de QA-VIS-056.
+- Se identificó que las imágenes de arnés GV300/GV58 corresponden a la sección fuente de ensamble de arnés (p.40), aunque aparecen dentro del bloque de modelos M2.
+- Se registró la ambigüedad visual del arnés GV58 con portafusible 5A junto al texto fuente de ausencia de fusible aéreo. Sin cambios productivos.
