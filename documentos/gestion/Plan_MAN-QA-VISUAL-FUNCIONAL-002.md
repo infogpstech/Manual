@@ -108,3 +108,9 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - QA-VIS-020: falta el umbral de un mes y las condiciones de reemplazo por unidad REC en reactivación.
 - QA-VIS-021: procedimiento detallado de desmontaje/almacenamiento es contenido adicional sin fuente directa identificada en los pasajes cotejados.
 - Figuras y responsive pendientes.
+
+
+## Reanudación secuencial M1 — cobertura pendiente (2026-12-07)
+- El informe vigente incorpora QA-VIS-023: la sección M1 1.2.1–1.2.10 no tiene páginas PDF ni párrafos DOCX trazados en el cotejo registrado (PDF pp.5–8 / DOCX Parte I párrs.109–182 solo acreditan los otros bloques revisados). Es una brecha de evidencia, no una omisión confirmada.
+- Inventario estructural de M1: cuatro acordeones, diez subsecciones en 1.2, dos tablas en 1.2, una tabla de glosario y dos iconos de advertencia; no se encontraron formularios ni reproductores.
+- M1 permanece abierto. Próximo: obtener el mapeo fuente de 1.2.1–1.2.10, cotejarlo y completar revisión visual/responsive antes de M2. No se modificó código ni assets.
