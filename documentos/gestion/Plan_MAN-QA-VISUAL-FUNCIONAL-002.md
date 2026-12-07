@@ -418,3 +418,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Fuente p.12: servicio solicitado por cliente, discreción y comunicación únicamente con titular del contrato. M2 amplía a «representante formalmente autorizado», «personal autorizado» y «normativa aplicable», expresiones que deben cotejarse con la norma editorial del proyecto.
 - Fuente pp.12–14: parlante rojo/positivo, negro/GND, blanco/pin 9 morado y azul/pin 10 morado línea negra. Web conserva la asignación y los criterios principales de ubicación.
 - Las figuras ausentes siguen trazadas en QA-VIS-057/060; no duplicar.
+
+
+## QA-VIS-066 — detalle de figuras fuente ausentes en M2
+- Fuente p.14: ilustración de ubicación del parlante detrás del tablero y fotografía del buzzer.
+- Fuente p.15: fotografía del conjunto sensor de temperatura (módulo/cableado/sonda) y fotografía del sensor de nivel de combustible.
+- M2 2.3.4–2.3.6 no contiene referencias de imagen dentro de esos bloques. QA-VIS-057/060 conservan el registro general; este punto identifica cada figura y su función.
+- Diferenciar ilustración didáctica y fotografías de componentes; no reemplazar por iconos.

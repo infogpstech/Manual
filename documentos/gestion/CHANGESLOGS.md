@@ -2374,3 +2374,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se compararon las páginas fuente 10–14 con M2 2.3.3–2.3.4. Se registró omisión de la asignación de micrófono rojo→MICP pin 1 y dorado→AGND pin 2, diferencia en el requisito de ocultamiento y ampliación de la redacción de autorización/confidencialidad.
 - Se confirmó que M2 conserva las asignaciones fuente del parlante (rojo/positivo, negro/GND, blanco/pin 9, azul/pin 10) y los criterios principales de ubicación.
 - No se modificó código ni recursos.
+
+
+## 2026-12-07 — QA-VIS-066: figuras de periféricos M2
+- Comparadas páginas fuente 14–15 con M2 2.3.4–2.3.6. Se identificaron cuatro figuras sin referencia web: ubicación del parlante, buzzer, conjunto de sensor de temperatura y sensor de nivel de combustible.
+- Se precisó la diferencia entre ilustración didáctica y fotografías de componentes. No se modificaron recursos ni HTML.

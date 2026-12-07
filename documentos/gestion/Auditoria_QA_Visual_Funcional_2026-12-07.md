@@ -1,7 +1,7 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–065). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–066). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
 - **Última actualización:** 2026-12-07 — QA-VIS-065.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
@@ -1416,3 +1416,13 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Parlante — ubicación:** fuente pp.13–14 recomienda detrás de paneles plásticos, sujeto al bastidor/tubo metálico fijo del tablero, con propagación de sonido, sin interferir con piezas móviles ni acceso a diagnóstico/mantenimiento. La web conserva los criterios principales y añade precauciones de interferencia con airbags, dirección y pedales; estas ampliaciones se registran como añadidas, no como omisión.
 - **Imágenes:** la fuente de estos apartados contiene figuras/recursos gráficos asociados a antena, micrófono, parlante y sus conexiones. La ausencia de referencias a esas figuras en el HTML de M2 ya está registrada en QA-VIS-057/060; no duplicar hallazgos de inventario aquí.
 - **Estado:** discrepancias y preservación de contenido documentadas. Sin cambios productivos. La comparación se realizó con el HTML convertido y sus PNG de página; no se declara cotejo del DOCX original.
+
+
+### QA-VIS-066 — figuras fuente de parlante, buzzer y sensores M2 (2026-12-07)
+- **Fuente visual:** páginas impresas 14–15 (manual089.png y manual090.png), inspeccionadas directamente.
+- **Página 14:** ilustración didáctica de ubicación del parlante detrás del tablero y fotografía del buzzer/zumbador.
+- **Página 15:** fotografía del conjunto de sensor de temperatura (módulo/cableado y sonda) y fotografía del sensor de nivel de combustible tipo sonda.
+- **Web:** `modulos/modulo2.html`, secciones 2.3.4–2.3.6. La inspección de los bloques HTML no encontró etiquetas de imagen ni referencias a recursos que reproduzcan estas cuatro figuras.
+- **Resultado:** el texto está presente, pero faltan las figuras fuente de ubicación del parlante, buzzer, conjunto de temperatura y sensor de nivel. QA-VIS-057/060 ya registraban ausencia gráfica general; este registro precisa la identificación y función de cada figura, sin duplicar su inventario.
+- **Criterio:** distinguir la ilustración didáctica de ubicación de las fotografías de componentes; no tratarlas como iconos ni sustituirlas por iconografía genérica.
+- **Estado:** ausencia visual confirmada por comparación directa de PNG fuente y HTML web estático. No se modificaron imágenes.

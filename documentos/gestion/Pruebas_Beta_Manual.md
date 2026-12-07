@@ -1527,3 +1527,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Contrastar el texto de autorización del servicio con la norma editorial: titular del contrato/persona contratante indicada; no ampliar por iniciativa propia a terceros ni añadir requisitos legales.
 - [x] Confirmar las cuatro asignaciones del parlante (rojo/positivo, negro/GND, blanco/pin 9, azul/pin 10) y los criterios de ubicación.
 - [ ] Revisar en captura Chromium las posiciones, tamaños y correspondencia de las figuras fuente de estos periféricos; inventario de ausencias ya registrado en QA-VIS-057/060.
+
+
+## M2 — QA-VIS-066, figuras de parlante, buzzer y sensores
+- [x] Inspeccionar PNG fuente p.14–15 e identificar ilustración de ubicación del parlante y fotografías de buzzer, conjunto de temperatura y sensor de nivel.
+- [x] Inspeccionar HTML de M2 2.3.4–2.3.6; no se encontraron referencias de imagen dentro de los bloques.
+- [ ] En fase autorizada, restituir las cuatro figuras originales en su contexto y verificar proporción/ubicación responsive; no sustituir fotografías por iconos.

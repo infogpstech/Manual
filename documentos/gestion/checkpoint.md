@@ -222,3 +222,8 @@
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MICROFONO-PARLANTE-071 (2026-12-07)
 - QA-VIS-065: cotejo de M2 2.3.3–2.3.4 con fuente pp.10–14. Se documenta omisión de pinout específico de micrófono, diferencia en requisito de invisibilidad y redacción ampliada de autorización/confidencialidad; parlante conserva las cuatro asignaciones de conductores/pines y criterios principales de ubicación.
 - No se modificó HTML/CSS/JS ni recursos. M2 continúa en auditoría.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-FIGURAS-PERIFERICOS-072 (2026-12-07)
+- QA-VIS-066: comparación directa de PNG fuente p.14–15 con M2 2.3.4–2.3.6. Se identifican cuatro figuras sin referencia web: ubicación del parlante, buzzer, conjunto sensor de temperatura y sensor de nivel de combustible.
+- M2 continúa en auditoría; no se modificaron HTML/CSS/JS ni recursos.
