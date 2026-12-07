@@ -1732,3 +1732,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Commit `6c3e22b9a7f8c396059b6075209b9791570941b0`; workflow run `47740334163` success.
 - 11 imágenes originales integradas en M2/M3/M7; 2 equivalentes visuales no duplicadas.
 - Referencias de imágenes verificadas automáticamente; Beta visual pendiente.
+
+
+## 2026-12-07 — MAN-DOCX-NONSTANDARD-OOXML-003
+- Se actualiza `Tareas_activas.md` para resolver la referencia WDP pendiente de Parte II mediante el contexto OOXML recuperado.
+- Se confirma la integración de tres medios WDP únicos en M7 y la exclusión justificada de duplicados/formularios; Beta visual continúa pendiente.

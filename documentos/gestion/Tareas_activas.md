@@ -1803,8 +1803,12 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Inspeccionar los 8 WDP, 1 WMF y 1 EMF del artefacto `docx-media-nonstandard`.
 - [x] Confirmar duplicados visuales: logotipo, símbolo de advertencia, formulario anotado, giro de llave/tablero, selector de cambios, probador de línea y pareja de relés.
 - [x] Documentar que el formulario ST-907 llenado no se publica; M11 contiene la versión limpia.
-- [ ] Verificar relaciones OOXML de `Manual Borrador_parte II.docx` para resolver `hdphoto1.wdp` (relé gris) sin contexto de párrafo.
-- [ ] Cerrar migración Word cuando el último recurso esté resuelto.
+- [x] Verificar relaciones OOXML de los medios WDP/WMF/EMF en todas las partes DOCX.
+- [x] Resolver `Manual Borrador_parte_II__hdphoto1.wdp`: relación `rId13`, párrafo OOXML 151, bajo «Relay 12v o 24V»; se integró como `m7_rele_carcasa_sellada.png` en M7.
+- [x] Resolver `hdphoto2.wdp` (`rId16`): duplicado binario del icono de advertencia de Parte I; no se duplica.
+- [x] Confirmar los tres recursos WDP exclusivos integrados en M7 y las exclusiones justificadas en `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.
+- [ ] Revisión visual/Beta de las figuras WDP en M7.
+- **Estado:** trazabilidad OOXML y migración binaria resueltas; Beta visual pendiente.
 
 
 ## MAN-DOCX-NONSTANDARD-MEDIA-001 — auditoría de relaciones OOXML

@@ -1897,3 +1897,14 @@
 - Imagen 22 (coaxial/fibra) e imagen 26 (guantes) no se duplicaron porque ya tienen equivalentes visuales.
 - Rama de trabajo HEAD: `6c3e22b9a7f8c396059b6075209b9791570941b0`; `main` continúa en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`, sin cambios.
 - Pendiente: QA visual/Beta en móvil y escritorio; revisar composición y legibilidad de las figuras nuevas.
+
+
+## MAN-CP-DOCX-NONSTANDARD-OOXML-003 — cierre de trazabilidad OOXML (2026-12-07)
+- HEAD de trabajo verificado antes del registro: `2ee9a614559c9db4cabcc7d5a729d450925d50c8`; rama `redesign/manual-ux-2026-11-30`.
+- `main` permanece en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se modifica.
+- Se contrastó la tarea pendiente antigua con `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md` y el árbol actual de Git.
+- Parte II `rId13` / `hdphoto1.wdp` está contextualizado en párrafo 151 y su figura `m7_rele_carcasa_sellada.png` existe y está referenciada en M7.
+- Parte II `rId16` / `hdphoto2.wdp` es duplicado SHA-256 del icono de advertencia ya representado; exclusión justificada.
+- Los tres WDP únicos aprobados están presentes en assets y M7; las relaciones restantes tienen decisión de integración o exclusión documentada.
+- Se actualiza `Tareas_activas.md` para cerrar la brecha de trazabilidad/migración binaria; no se marca Beta visual como completada.
+- Próxima prioridad normativa: continuar la migración y cotejo de contenido fuente pendiente de las 14 fuentes; mantener la auditoría visual global para después de completar esa migración.

@@ -1173,3 +1173,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar las tres vistas de relé/arnés GV58LAU en M7 y su advertencia de especificidad.
 - [ ] Revisar que las figuras equivalentes de coaxial/fibra y guantes no se dupliquen.
 - [ ] Revisar proporción, orden, carga y legibilidad en móvil y escritorio.
+
+
+### MAN-DOCX-NONSTANDARD-OOXML-003 — verificación de cierre técnico
+- [x] Confirmar la relación `rId13` con el contexto «Relay 12v o 24V».
+- [x] Confirmar que `m7_rele_carcasa_sellada.png` existe y está referenciada en M7.
+- [x] Confirmar que `hdphoto2.wdp` (`rId16`) es duplicado del icono de advertencia.
+- [x] Confirmar presencia y referencias de los tres WDP únicos aprobados en M7.
+- [ ] Revisar visualmente proporción, legibilidad y ubicación de las figuras en móvil y escritorio.

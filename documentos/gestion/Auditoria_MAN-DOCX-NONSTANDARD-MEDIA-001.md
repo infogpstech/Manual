@@ -32,3 +32,14 @@ Inspección visual de los 10 recursos DOCX no estándar publicados en el artefac
 ## Auditoría de relaciones OOXML pendiente
 - Se añade verificación de relaciones de todos los medios WDP/WMF/EMF, incluyendo parts document.xml, headers, footers y otros XML. El artefacto indicará REFERENCED, RELATION_UNUSED u ORPHAN_NO_RELATION.
 - Objetivo: resolver `Manual Borrador_parte_II__hdphoto1.wdp` antes de cerrar la migración Word.
+
+
+## Resolución final de la relación pendiente — 2026-12-07
+
+La revisión de `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md` resuelve el único recurso que la primera auditoría había dejado sin contexto:
+- Parte II `rId13`, `word/media/hdphoto1.wdp`, párrafo OOXML 151, bajo «Relay 12v o 24V» / «Otros materiales utilizados».
+- La imagen del relé gris se integró en M7 como `m7_rele_carcasa_sellada.png`; el asset y su referencia se verificaron en el HEAD actual.
+- Parte II `rId16`, `hdphoto2.wdp`, se identifica como duplicado SHA-256 del icono de advertencia ya publicado y no requiere un asset adicional.
+- Los recursos no estándar restantes cuentan con equivalencia visual o exclusión documentada.
+
+**Resultado:** no queda pendiente la recuperación de contexto OOXML ni la migración binaria del relé gris. La inspección visual Beta de las figuras permanece abierta.
