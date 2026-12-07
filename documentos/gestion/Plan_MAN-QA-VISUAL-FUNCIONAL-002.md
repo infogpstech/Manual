@@ -157,3 +157,7 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - Verificar si existe aprobación expresa para la alineación izquierda de `#m1-introduccion`.
 - Si no existe, ajustar en implementación la regla local para respetar el texto justificado requerido por `Normas_repositorio.md`.
 - No alterar CSS durante la auditoría; mantener el hallazgo abierto hasta resolución.
+
+
+## Restricción de alcance confirmada por el responsable (2026-12-07)
+Esta etapa es exclusivamente una auditoría visual comparativa del manual web contra PDF y Word. Se deben registrar los hallazgos en el archivo único de auditoría y continuar con el siguiente bloque. No modificar código, contenido web, estilos, recursos, imágenes ni estructura. No aplicar correcciones ni implementar ampliaciones. La revisión estática de código no sustituye la comparación visual del renderizado. Si no se dispone de vista renderizada, dejar ese control pendiente y no declararlo aprobado. La implementación solo podrá comenzar en una fase posterior con autorización expresa.
