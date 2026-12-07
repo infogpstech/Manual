@@ -1046,3 +1046,18 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - M7 líneas 594 y 596 usan m7_bloqueo_seguros_iconos.png como figura compuesta de estados de cierre/apertura. Es una figura independiente; no sustituye los iconos inline Lock/Unlock.
 
 **Estado:** inventario preliminar y clasificación pendiente. Sin cambios en HTML, CSS, JavaScript o imágenes. M1 continúa abierto; M2 permanece bloqueado hasta completar M1.
+
+ 
+### QA-VIS-037 — prioridad general de comparación visual y procedimiento reproducible para M1 (2026-12-07)
+
+**Prioridad:** la comparación visual directa de páginas fuente renderizadas (PDF/Word) contra el manual web pasa a ser la actividad principal de cada módulo. La inspección estática y la extracción de texto son apoyo, no sustitutos.
+
+**Impedimento investigado y vía de resolución**
+- Causa anterior: el conector GitHub devuelve texto UTF-8 para archivos fuente, pero rechaza PDF/DOCX binarios al intentar leerlos como texto; el flujo de extracción existente solo renderizaba PDF pp.41, 42, 67, 68, 72 y 73, no las pp.5–8 de M1.
+- Solución aplicada: se añadió el flujo auxiliar de QA `.github/workflows/qa-source-visual-m1.yml` en la rama de trabajo. El flujo descarga el repositorio en GitHub Actions, instala LibreOffice y PyMuPDF, renderiza PDF pp.5–8 y convierte `Manual Borrador_parte I.docx` a PDF para identificar/renderizar páginas que contengan los párrafos Word 109–182. Publica el artefacto `qa-source-render-m1`.
+- Reproducibilidad: el workflow se activa al modificar el workflow o las fuentes objetivo en la rama `redesign/manual-ux-2026-11-30`; también admite `workflow_dispatch`. Pasos internos: checkout de la rama, instalación `libreoffice`/ `poppler-utils`, `pip install pymupdf python-docx`, render PDF mediante PyMuPDF (2x), conversión DOCX con `libreoffice --headless --convert-to pdf`, búsqueda de páginas Word con texto de párrafos 109–182 y render de páginas coincidentes (1.8x).
+- Artefacto esperado: carpeta `pdf/` con PNG y TXT de pp.5–8; carpeta `word/` con PNG y TXT de páginas Word que coinciden con los párrafos objetivo; `word-page-paragraph-map.txt` registra la relación página/párrafo.
+- Estado al registrar: ejecución GitHub Actions #47890510692 en curso. No declarar todavía que las páginas Word/PDF se han renderizado ni que la comparación M1 está completada hasta descargar, inspeccionar y cotejar el artefacto.
+- Para futuras sesiones: consultar el artefacto de esa ejecución o ejecutar el mismo workflow desde Actions; revisar primero `word-page-paragraph-map.txt`, después las imágenes fuente, y compararlas con capturas del HTML M1 en desktop y mobile. No reconstruir el proceso desde cero.
+
+**Límite:** el workflow es herramienta auxiliar de auditoría, no modifica páginas, estilos, imágenes ni contenido del manual. M1 permanece abierto y M2 bloqueado hasta concluir el cotejo visual.
