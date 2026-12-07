@@ -151,3 +151,9 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - Confirmar que `warning_icon.png` es icono de advertencia y no imagen didáctica. Revisar la regla Add-a-Fuse junto con QA-VIS-024, sin aprobar universalidad.
 - Inspeccionar estáticamente acordeones, navegación, carga del índice, foco/teclado y contenedores de tabla. Registrar expresamente que la revisión de código no reemplaza la prueba de navegador.
 - Pendiente: obtener renderizado real móvil/escritorio y verificar interacción/scroll/foco. No cerrar M1 ni iniciar M2 hasta resolver pendientes.
+
+
+## QA-VIS-029 — consistencia de alineación editorial M1
+- Verificar si existe aprobación expresa para la alineación izquierda de `#m1-introduccion`.
+- Si no existe, ajustar en implementación la regla local para respetar el texto justificado requerido por `Normas_repositorio.md`.
+- No alterar CSS durante la auditoría; mantener el hallazgo abierto hasta resolución.
