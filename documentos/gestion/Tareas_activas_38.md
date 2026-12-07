@@ -224,3 +224,12 @@
 ### Actualización visual — QA-VIS-029 y tabla de glosario M1 (2026-12-07)
 - Las capturas CI de M1 confirman visualmente que «Propósito del manual» aparece alineado a la izquierda en 390 y 1440 px, en contradicción con la norma editorial de texto justificado. QA-VIS-029 permanece confirmado; no modificar CSS durante auditoría.
 - La tabla del glosario se revisó a 320/390 px: permanece dentro del viewport, sin recorte lateral evidente; los términos y definiciones se envuelven en varias líneas. Se mantiene como observación de legibilidad, sin nuevo hallazgo independiente.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — requisitos ampliados y QA-VIS-034 (2026-12-07)
+- La norma `Normas_repositorio.md` amplió los controles obligatorios: inventario de imágenes por nombre y tipo; dimensiones fuente/web y relación de aspecto; posición/alineación; ajuste de texto (en línea, cuadrado, arriba/abajo, salto, delante/detrás); escala, recorte y legibilidad; iconos funcionales en línea (Lock, Unlock, Check Engine, EPC); títulos y economía del lenguaje; navegación; metatexto, menciones innecesarias a fuentes y aclaraciones redundantes.
+- Cada hallazgo gráfico/editorial debe incluir módulo/apartado, ubicación web, referencia PDF/Word, recurso, dimensiones, proporción, posición, alineación, ajuste de texto, viewport, impacto, estado y recomendación. Datos no disponibles deben declararse como tales, nunca estimarse.
+- QA-VIS-034: el título web 1.3 es más extenso que los títulos fuente combinados; revisar economía del lenguaje. Se registran como metatexto a revisar las frases finales de 1.3 («Esta sección funciona como guía…») y 1.4 («Los términos describen actividades generales…»), que describen la distribución editorial del manual y no enseñan conceptos operativos.
+- Referencias concretas como «Consultar el M5» se mantienen como referencias potencialmente útiles, no se clasifican automáticamente como metatexto.
+- En el tramo M1 no se identificaron Lock/Unlock/Check Engine/EPC en línea; los triángulos warning son iconos de aviso independientes. Inventario de esos iconos obligatorio en módulos posteriores donde aparezcan.
+- Navegación M1: etiquetas y acordeones presentes; el destino/interacción del índice global queda pendiente de validación funcional. M1 sigue abierto y M2 bloqueado.
