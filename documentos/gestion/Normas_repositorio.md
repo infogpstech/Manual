@@ -178,3 +178,19 @@ La auditoría sigue siendo exclusivamente de observación, cotejo y registro. Es
 - Recursos identificados en `assets/images`: `m7_sleep_mode_locks.png` para Lock y `m7_sleep_mode_unlocks.png` para Unlock.
 - En cada aparición, comprobar correspondencia semántica, ubicación dentro del texto, tamaño, proporción, alineación y legibilidad en móvil/escritorio. No confundir estos iconos con fotografías o figuras didácticas.
 - Estas reglas son normativas para las próximas auditorías y para la futura fase de corrección. La fase actual sigue siendo exclusivamente de observación, cotejo y registro; no autoriza cambios productivos.
+
+ 
+## Norma general prioritaria — comparación visual directa con documentos fuente (2026-12-07)
+
+La comparación visual renderizada del manual web contra el PDF y los documentos Word originales es la prioridad principal y obligatoria de la auditoría de cada módulo. El objetivo es validar fidelidad de contenido y presentación: texto íntegro, secuencia, títulos, tablas, imágenes, iconos, ubicación, tamaño, proporción, recorte, alineación, pies, referencias cruzadas, saltos, márgenes y comportamiento visual.
+
+- **No basta** con revisar HTML/CSS, texto extraído, inventarios de archivos, metadatos o capturas del sitio por separado. Estos recursos sirven para localizar elementos, pero no sustituyen el cotejo visual lado a lado de páginas renderizadas de la fuente y capturas del manual web.
+- Para cada sección, localizar las páginas exactas del PDF y las páginas/fragmentos de Word correspondientes; renderizar ambas fuentes cuando existan y capturar el manual web en tamaños relevantes. Registrar qué fuente se utilizó y su ubicación exacta.
+- Comparar el contenido textual y gráfico en el orden en que aparece, así como la correspondencia entre cada imagen fuente y la imagen web. Comprobar presencia/ausencia, sustituciones, duplicados, secuencia, posición respecto del texto, tamaño relativo, proporción, orientación, recorte, nitidez, legibilidad, alineación y pies.
+- Las observaciones deben apoyarse en evidencia visual identificable: archivo, página, viewport, captura/render y descripción concreta. No declarar equivalencia visual cuando falte el render de la fuente.
+- **Resolución obligatoria de impedimentos:** si no se puede obtener o renderizar un documento, no detener la auditoría ni trasladar la solución a la siguiente interacción. Investigar y probar alternativas técnicas dentro de la misma sesión: GitHub Actions, artefactos, extracción de blobs, renderizadores PDF/DOCX, conversión Word a PDF, herramientas de línea de comandos y otros medios disponibles. Elegir el método viable y completar la comparación siempre que sea técnicamente posible.
+- Si se resuelve un impedimento, documentar en la auditoría única y en el checkpoint: causa, solución exacta, herramientas/paquetes, comandos o flujo reproducible, rutas de entrada/salida, limitaciones y resultado. La siguiente sesión debe comenzar reutilizando ese procedimiento y no repetir la investigación desde cero.
+- Si tras probar alternativas reales persiste una limitación, registrar pruebas realizadas y causa concreta, mantener el módulo abierto y continuar con las secciones que sí puedan cotejarse. Nunca sustituir la comparación visual por una suposición.
+- Esta prioridad no autoriza cambios al contenido productivo durante la fase de auditoría. Solo se pueden añadir o ajustar herramientas auxiliares de QA en la rama de trabajo cuando sean necesarias para obtener evidencia; nunca modificar `main`.
+
+**Secuencia de evidencia mínima por sección:** (1) fuente PDF renderizada; (2) fuente Word renderizada cuando contenga la sección; (3) captura web de la sección a viewport de escritorio y móvil; (4) comparación lado a lado; (5) registro de hallazgos y referencias exactas. Si una fuente no contiene esa sección, registrar «sin equivalente en la fuente» con la comprobación realizada.
