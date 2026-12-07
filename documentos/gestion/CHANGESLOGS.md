@@ -1952,3 +1952,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Addendum MAN-QA-VISUAL-FUNCIONAL-001: se registró la diferencia de orden de las figuras Ford Territory 2025 (PDF F29→RY02; M7 RY02→F29); la secuencia DOCX debe confirmarse antes de corregir.
 
 - Addendum de auditoría: Parte II image15 coincide visualmente con la infografía M3 de identificación del vehículo; Parte IV image34/image36 coinciden con los recursos web de M7 y conservan composición/contexto. La escala renderizada continúa pendiente.
+
+- Addendum de auditoría Parte V: image24 es un icono de advertencia amarillo que M7 presenta en dos figuras de ancho completo; image14 coincide con Check Engine pero hereda 260 px; image13 es una cuadrícula de iconos recortados en Word y M7 conserva dos iconos individuales Lock/Unlock. Se registraron F-017 a F-019; sin cambios de código.

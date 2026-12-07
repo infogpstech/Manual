@@ -32,9 +32,9 @@
 
 ## P1 — MAN-UX-ICON-CALLOUT-001: iconos y triángulos
 - Verificar Check Engine, EPC, Lock, Unlock y testigos como iconos.
-- Ajustar escala del Check Engine y triángulos según fuente.
+- Ajustar escala del Check Engine y triángulos según fuente; el triángulo amarillo de M7 está en dos figuras de ancho completo y debe tratarse como icono.
 - Restituir el indicador amarillo de nota importante ausente en M4.
-- Mantener Lock/Unlock como recursos individuales y reconciliar notas contradictorias en matrices.
+- Mantener Lock/Unlock como recursos individuales (la extracción compuesta image13 no debe publicarse) y reconciliar notas contradictorias en matrices.
 - **Estado:** hallazgos registrados; implementación pendiente.
 
 ## P1 — MAN-QA-RESPONSIVE-302-TRIAGE-001: 34 incidencias responsive

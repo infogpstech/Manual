@@ -1285,3 +1285,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 - [ ] Confirmar escala y posición en móvil/escritorio de la infografía Parte II image15 / M3 identificación del vehículo; conservar la composición completa.
 - [ ] Confirmar escala y posición de las figuras Parte IV image34 y image36 en M7; image36 debe permanecer como una sola composición de tres vistas.
+
+- [ ] Verificar que el triángulo amarillo de M7 se muestre como icono compacto junto a su texto, no como figura de ancho completo.
+- [ ] Verificar Check Engine como icono de tablero (Parte V image14) y no como figura de 260 px.
+- [ ] Confirmar que Lock/Unlock se mantengan como dos iconos independientes y no aparezca la cuadrícula extraída de image13.

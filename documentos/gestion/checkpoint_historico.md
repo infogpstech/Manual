@@ -10673,6 +10673,18 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - No se requieren más cambios de código en Parte IV por estos candidatos; no se publican prueba con motor encendido ni pinout universal +12 V/30/87a.
 - Próxima prioridad: iniciar cotejo de Parte V según la matriz de fuentes.
 
+## MAN-CP-ARCHIVE-2026-12-07-004 — registro previo a cotejo de iconos Parte V
+- Se traslada íntegramente un registro antiguo para mantener 30 entradas activas tras añadir F-017 a F-019.
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — inicio de auditoría (2026-12-07)
+- HEAD de inicio: `4cd8934385c12ab65ff0a35e4760ac818b63f4aa`; rama de trabajo `redesign/manual-ux-2026-11-30`.
+- Parte IV: triage textual de 62 candidatos restantes registrado como completado; migración de imagen35 y texto de identificación en M7 integrada.
+- Parte V: 124 bloques en artefacto de paridad; 24 POSIBLE_OMISION, 70 REVISAR_PARAFRASIS, 28 PROBABLEMENTE_PRESENTE y 2 EXACTO.
+- Prioridad: revisar 24 POSIBLE_OMISION, contrastar M1/M2/M3/M4/M7 y evaluar medios faltantes.
+- No modificar contenido fuente hasta completar auditoría de cada candidato y verificar restricciones OEM/seguridad.
+
+
+
 
 
 

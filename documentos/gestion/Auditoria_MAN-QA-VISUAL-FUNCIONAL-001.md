@@ -207,3 +207,25 @@ El cotejo completo de las siete partes, recortes Word, reproducción audiovisual
 - **Evidencia web:** image34 coincide visualmente con `m7_corte_ignicion_ubicacion_arnes_parte_iv.png`; image36 coincide con `m7_ford_escape_2013_2019_ubicaciones_ignicion.png`. M7 las presenta después de los textos de contexto correspondientes.
 - **Resultado:** se conserva la composición de tres vistas de image36 como una sola figura, no como tres imágenes independientes.
 - **Corrección requerida:** no reemplazar ni dividir estas figuras. Confirmar ancho, alto relativo, orden y legibilidad frente al Word/PDF en escritorio y móvil.
+
+
+### F-017 — El triángulo amarillo de advertencia se presenta como figura de ancho completo
+- **Prioridad:** ALTA. **Estado:** DISCREPANCIA DE PRESENTACIÓN CONFIRMADA EN CSS/HTML.
+- **Evidencia fuente:** Parte V `image24.png` es un icono triangular amarillo de advertencia, no una infografía ni una fotografía.
+- **Evidencia web:** M7 inserta `m7_advertencia_circuito.png` como `figure.img-container.m7-source-figure` en dos ubicaciones (`modulo7.html`, líneas 650 y 653). La regla `.m7-source-figure img` establece `width:100%`; por tanto el icono puede ocupar el ancho completo del contenido.
+- **Impacto:** el triángulo pierde su función de indicador compacto y altera la composición/flujo de lectura frente a Word/PDF.
+- **Corrección requerida:** presentarlo como icono dentro del llamado de texto correspondiente, con tamaño proporcional a la fuente. No escalarlo como figura editorial ni convertirlo en una infografía.
+
+### F-018 — Check Engine coincide con el icono fuente, pero conserva escala de imagen genérica
+- **Prioridad:** ALTA. **Estado:** IDENTIDAD CONFIRMADA; ESCALA DESPROPORCIONADA POR REGLA GENÉRICA.
+- **Evidencia fuente:** Parte V `image14.png` es el símbolo amarillo Check Engine.
+- **Evidencia web:** `m7_testigo_motor.webp` conserva visualmente el mismo símbolo; M7 lo inserta en `.img-container` genérico (línea 601), que hereda la altura editorial global de 260 px.
+- **Impacto:** el contenido es correcto, pero su tratamiento no corresponde a un icono de tablero.
+- **Corrección requerida:** mantener el recurso y darle dimensiones/alineación de icono, calculadas con el tamaño relativo de Word/PDF.
+
+### F-019 — La extracción compuesta Lock/Unlock se evita en la versión web
+- **Prioridad:** INFORMATIVA. **Estado:** ESTRATEGIA DE REPRESENTACIÓN CONFORME; cotejo de recorte pendiente.
+- **Evidencia fuente:** Parte V `image13.png` extraída en bruto contiene una cuadrícula de varios iconos de candado. La matriz documenta que Word mostraba iconos individuales mediante recorte del marco.
+- **Evidencia web:** M7 usa `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png` como iconos inline separados, clase `.remote-control-icon`, 24 px.
+- **Resultado:** la web no publica la cuadrícula como una sola imagen; conserva dos controles independientes, que es la interpretación funcional correcta.
+- **Corrección requerida:** mantener los dos iconos separados. Recuperar el recorte Word exacto para comprobar forma, posición y escala; no reintroducir la imagen compuesta extraída.
