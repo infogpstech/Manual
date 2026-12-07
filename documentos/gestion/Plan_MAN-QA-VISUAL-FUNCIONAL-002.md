@@ -283,3 +283,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - QA-VIS-043: Word Parte VII p.56 muestra visualmente el apartado 2.5.7 de diagnóstico de alternador; el PDF consolidado pp.32–33 no lo incluye. M1 1.2.5 es introductorio y remite el diagnóstico al módulo correspondiente. QA-VIS-025 permanece pendiente de prevalencia de fuentes y cotejo del módulo destino.
 - QA-VIS-044: el aviso de ubicación no universal debe ser rojo por el riesgo de dañar circuitos al intervenir sin confirmar el diagrama; Add-a-Fuse queda sin clasificación hasta validar su alcance. No cambiar recursos durante auditoría.
 - No se modificó código ni fuentes. M1 permanece abierto por QA-VIS-024/025, QA-VIS-033/034, navegación, acordeones y responsive.
+
+
+## QA-VIS-045 — prueba automatizada de navegación M1 (2026-12-07)
+- Artefacto 16076068382 del run 47858867300: report.md PASS 230/230.
+- M1: deep link, hash, expansión de acordeón, ubicación activa, retorno al índice, Enter/Espacio y autoavance contextual verificados. No hay excepciones JS en los escenarios M1.
+- Pendiente: scroll manual y sincronización del panel lateral (QA-VIS-001), prueba manual de los cuatro acordeones y visual responsive. No cierra M1.

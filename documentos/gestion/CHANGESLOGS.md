@@ -2256,3 +2256,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — continuación M1 QA-VIS-042 a QA-VIS-044
 - Se inspeccionaron renders fuente PDF p.33, Word Parte III p.4 y Word Parte VII p.56 desde el artefacto 16094590575. Se documentó la composición de las figuras de batería, el alcance de diagnóstico de alternador y la clasificación contextual del aviso de ubicación.
 - QA-VIS-042/043/044 agregados a la auditoría única; pruebas Beta y plan actualizados. Sin cambios a código, recursos o fuentes.
+
+
+## 2026-12-07 — QA-VIS-045, automatización de navegación M1
+- Se descargó y revisó el artefacto 16076068382 del run 47858867300. report.md confirma 230/230 PASS, incluidos deep links, acordeón, retorno al índice, teclado y autoavance contextual M1.
+- QA-VIS-045 agregado al informe único; Pruebas Beta y plan separan los controles automatizados de los pendientes manuales. QA-VIS-001 sigue abierto. Sin cambios productivos.

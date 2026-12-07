@@ -318,3 +318,9 @@
 - **QA-VIS-043:** Word Parte VII p.56 muestra «2.5.7. Diagnóstico del sistema de carga y del alternador» con lista de causas y medición; PDF consolidado pp.32–33 no presenta ese desarrollo. M1 1.2.5 es introductorio y remite diagnóstico al módulo correspondiente. Se mantiene QA-VIS-025 por prevalencia documental y cotejo del módulo de destino.
 - **QA-VIS-044:** el aviso de ubicación no universal requiere triángulo rojo porque omitir la consulta del diagrama antes de intervenir puede dañar el circuito; hoy usa amarillo. La regla «Use siempre Add-a-Fuse» queda sin clasificación hasta validar técnicamente su alcance y consecuencia (QA-VIS-024).
 - **Restricción:** auditoría observacional; no se modificaron módulos, estilos, scripts, iconos ni documentos fuente. M1 abierto; M2 no inicia hasta cerrar M1.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-045, navegación automatizada M1
+- Run 47858867300 / artifact 16076068382: 230/230 PASS.
+- Verificados deep link M1, hash, apertura del acordeón destino, ubicación activa, retorno al índice, Enter/Espacio, autoavance contextual y ausencia de errores JS en escenarios ensayados.
+- No se da por probado el seguimiento del panel lateral durante scroll manual (QA-VIS-001) ni la apertura/cierre manual de los cuatro acordeones en todos los viewports. M1 permanece abierto.

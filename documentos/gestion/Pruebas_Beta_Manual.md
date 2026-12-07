@@ -1380,3 +1380,12 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Validar técnicamente la instrucción «Use siempre Add-a-Fuse» antes de definir si corresponde nota amarilla, advertencia roja o reformulación del bloque.
 - [ ] M3: localizar «Verificación del Sistema de Baterías» y comparar las cuatro figuras PDF p.33 / Word Parte III p.4 (dos diagramas serie/paralelo y dos fotografías), verificando orden, tamaño, proporción, recorte, pies y presentación en 360/390/768/1440 px.
 - [ ] Módulo de diagnóstico: cotejar Word Parte VII p.56 y pp.57–58 «Diagnóstico del sistema de carga y del alternador» con el módulo web de destino; resolver la diferencia de versión respecto del PDF consolidado.
+
+
+## M1 — resultado de navegación automatizada (2026-12-07)
+- [x] Enlace profundo M1 conserva hash y expande el acordeón destino (run 47858867300, artifact 16076068382, report.md PASS).
+- [x] Navegación M1: Enter abre acordeón, Espacio cierra, retorno al índice funciona y no se registran excepciones JS en los escenarios ensayados.
+- [x] Autoavance: abre el siguiente panel al llegar al final, no por clic ni al desplazarse hacia arriba; no abre paneles en cascada y conserva foco/hash.
+- [ ] Abrir/cerrar manualmente cada uno de los cuatro acordeones de M1 y revisar sus estados en todos los viewports.
+- [ ] Verificar que el panel lateral siga la sección visible durante desplazamiento manual (QA-VIS-001); el informe automatizado no cubre esta condición.
+- **Resultado automatizado general:** 230/230 PASS. No equivale a aprobación visual/responsive completa ni a cierre de M1.

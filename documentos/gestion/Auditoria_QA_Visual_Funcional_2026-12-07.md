@@ -1168,3 +1168,15 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Aviso «REGLA DE FUSIBLES» (líneas 234–244):** «Use siempre Add-a-Fuse» es una instrucción universal no respaldada por las fuentes principales localizadas. El texto no describe qué daño resultaría de omitir la indicación y tampoco delimita las condiciones en que el accesorio es apropiado. No asignar color por su título o por la palabra «regla»: mantener clasificación pendiente de validación técnica y revisión del contenido bajo QA-VIS-024. No aprobar la recomendación universal ni sustituir el icono durante esta fase.
 - **Presentación visual:** ambos recursos son iconos funcionales compactos de 34×34 CSS px, no fotografías ni figuras didácticas. La captura web existente a 1440/390 muestra el mismo icono amarillo en ambos bloques; no se obtuvo nueva captura en esta continuación.
 - **Corrección requerida:** en fase autorizada, cambiar el aviso de ubicación al recurso rojo warning_icon1.png; decidir el tratamiento del aviso Add-a-Fuse solo después de validar el contenido técnico y su consecuencia. No implementar ahora.
+
+
+### QA-VIS-045 — prueba automatizada de navegación, acordeones y teclado M1 (2026-12-07)
+- **Módulo/sección:** navegación general y M1, enlaces profundos, acordeones y controles de retorno.
+- **Prioridad:** media.
+- **Estado:** pruebas automatizadas ejecutadas con PASS; cobertura manual restante abierta.
+- **Evidencia:** GitHub Actions run 47858867300, commit de prueba 77d4caf380e859a52d523e4957a4957d87caf1c9; artefacto 16076068382, qa-navigation-manual-303.zip. El informe report.md indica PASS, 230/230 comprobaciones.
+- **Pruebas M1 verificadas:** deep link a M1 responde HTTP 200 y conserva hash; el enlace profundo expande el acordeón; marca la ubicación activa; el módulo ofrece retorno al índice; Enter abre el acordeón; Espacio lo cierra; retorno al índice funciona; no hay excepciones JavaScript en los escenarios M1. También se verificó apertura automática del siguiente acordeón al llegar al final del panel, sin cascada, sin abrir por clic, sin avance al desplazarse hacia arriba y con conservación de foco/hash.
+- **Pruebas globales relevantes:** generación del índice de 12 módulos y 90 enlaces, enlaces profundos M1–M12, retorno al índice, menú móvil, foco/teclado, Escape y reduced-motion. El resultado general fue 230/230 PASS.
+- **Límite:** el artefacto no acredita la prueba manual de apertura/cierre de los cuatro acordeones de M1 ni que el panel lateral siga el contenido al desplazarse manualmente. QA-VIS-001 permanece abierto; tampoco reemplaza la inspección visual responsive de los paneles.
+- **Conclusión:** se acredita la navegación automatizada y los controles de teclado ensayados; no declarar M1 cerrado ni dar por verificada la sincronización de scroll manual.
+
