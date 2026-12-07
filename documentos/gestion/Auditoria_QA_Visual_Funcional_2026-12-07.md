@@ -672,3 +672,29 @@ El cotejo no puede pasar a M2 hasta resolver la trazabilidad de 1.2.1–1.2.10 y
 **Conclusión provisional:** 1.2 no es una sección fuente de Parte I. Es una agrupación web de temas distribuidos entre varias partes, con algunos conceptos ampliados que no se localizaron en las siete fuentes principales. Se debe mantener la distinción entre (a) contenido respaldado por otra parte, (b) contenido ampliado sin correspondencia localizada y (c) diferencias entre PDF y DOCX. No se declara omisión ni aprobación final. El responsable deberá decidir posteriormente si la sección funciona como síntesis introductoria autorizada o si duplica desarrollos que deben permanecer en sus módulos canónicos.
 
 **Pendiente para cerrar M1:** cotejar frase por frase los puntos anteriores, revisar las dos tablas y los dos iconos de advertencia contra las figuras/contextos fuente, y comprobar que el contenido no sustituya ni duplique procesos desarrollados en módulos posteriores. Mantener M2 bloqueado hasta cerrar este control y las pruebas visuales/responsive de M1.
+
+
+### QA-VIS-024 — Se incorporan conceptos eléctricos específicos sin correspondencia directa localizada en las siete fuentes principales
+- **Módulo/sección:** M1, «1.2.1. Magnitudes Eléctricas», «1.2.2. Señales Críticas» y «1.2.3. Cómo funciona el sistema eléctrico del vehículo».
+- **Prioridad:** media.
+- **Estado:** confirmado como contenido adicional sin fuente directa localizada; aprobación técnica pendiente.
+- **Fuente:** PDF consolidado y DOCX Partes I–VII, verificados mediante el artefacto textual del run 47842603679 / artifact 16070121595.
+- **Web:** modulos/modulo1.html, líneas aproximadas 174–248.
+- **Viewport/navegador:** inspección estática de texto; no se ejecutó navegador.
+- **Evidencia observada:** M1 presenta la fórmula de potencia P = V × I, la Ley de Ohm V = I × R, una clasificación de señales analógicas (0–12 V) y digitales (ON/OFF o 0/1), y una afirmación específica sobre señales PWM de luces modernas y su uso para reporte de ignición. También explica el sentido convencional de corriente y el movimiento de electrones. En la extracción completa del PDF y de las siete partes DOCX principales no se localizaron las expresiones «Ley de Ohm», «P = V × I», «PWM», ni la clasificación de señales analógicas/digitales o una explicación equivalente del sentido de electrones. Algunas ideas generales sobre voltaje/corriente/resistencia sí aparecen en PDF p. 7 y en contenidos de preinstalación, pero no acreditan esas fórmulas ni las afirmaciones específicas.
+- **Impacto:** el lector recibe contenido didáctico técnico que no tiene trazabilidad directa en las fuentes principales; la afirmación 0–12 V y la prohibición sobre PWM requieren precisión y aprobación para evitar generalizaciones.
+- **Corrección requerida:** aportar referencia técnica aprobada o registrar formalmente estos puntos como ampliación autorizada. No retirar ni modificar contenido durante la auditoría; no usar los manuales complementarios Dashcam/GPS Tracker ST como sustituto de las siete fuentes principales.
+- **Dependencias o dudas:** aprobación del responsable técnico sobre exactitud, alcance y formulación de las afirmaciones; especialmente el rango analógico y la relación PWM/ignición.
+
+### QA-VIS-025 — Diferencia entre PDF y DOCX sobre el sistema de carga y el alternador
+- **Módulo/sección:** M1, «1.2.5. Sistema de carga y alternador».
+- **Prioridad:** media.
+- **Estado:** diferencia entre fuentes confirmada; prevalencia documental pendiente.
+- **Fuente:** DOCX Parte VII, párrs. 1266–1291, «2.5.7. Diagnóstico del sistema de carga y del alternador». En el texto extraído del PDF consolidado de 115 páginas no se localizó el término «alternador» ni el desarrollo de diagnóstico del sistema de carga.
+- **Web:** modulos/modulo1.html, líneas aproximadas 259–263.
+- **Viewport/navegador:** inspección estática de texto; no se ejecutó navegador.
+- **Evidencia observada:** el DOCX Parte VII desarrolla causas de falla del alternador, regulador, correa, conexiones, terminales, cableado y estrategias de carga inteligente; además describe medición de tensión y corriente de carga. El PDF consolidado no contiene ese bloque en su extracción textual. M1 web ofrece una explicación general del alternador y del sistema de carga, sin reproducir el procedimiento diagnóstico detallado.
+- **Impacto:** el PDF y el DOCX no presentan el mismo alcance para este tema; no puede decidirse la paridad usando solo una de las dos fuentes.
+- **Corrección requerida:** conservar el bloque web durante la auditoría y solicitar confirmación de cuál versión fuente prevalece o si el DOCX Parte VII constituye una ampliación aprobada. Registrar después el mapeo de contenido correspondiente; no completar ni eliminar por suposición.
+- **Dependencias o dudas:** validación documental del responsable sobre la versión maestra y el alcance aprobado de Parte VII.
+
