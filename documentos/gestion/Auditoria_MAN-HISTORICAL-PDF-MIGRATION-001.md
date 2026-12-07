@@ -119,3 +119,12 @@ Se descargó el artefacto corregido `historical-pdf-media` del run `47682674969`
 - El diagrama PDF consolidado p.73 img003, no perteneciente al conjunto histórico de 37, se integró como `m7_moto_rele_sin_corte.png` y conserva la leyenda «No es necesario cortar ningún cable».
 - Los cuatro recursos oscuros de p.41/p.68/p.72/p.73 se contrastaron contra renders completos: no aparecen como contenido visible. No se descartaron figuras visibles.
 - Estado: medios PDF históricos y lote PDF M4/M7 migrados. La revisión global de presentación se mantiene para la fase auditor/editor.
+
+
+## Cierre de cotejo SHA de 37 medios históricos (2026-12-07)
+
+- Artifact `historical-pdf-media`, run `47682674969`, ID `16001766070`: 37 medios originales.
+- Los 37 SHA-256 coinciden con recursos ya publicados en M1/M2/M7.
+- La comparación con el inventario DOCX y el manifiesto actual no detectó recursos exclusivos.
+- No se migran duplicados ni se crean archivos nuevos.
+- Los PDF históricos quedan cubiertos en su componente de medios raster extraídos; la revisión de páginas vectoriales y diferencias textuales continúa en la tarea global.

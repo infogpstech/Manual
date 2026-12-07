@@ -62,3 +62,12 @@ Determinar qué contenido textual y gráfico de los dos PDF históricos sigue vi
 - Se integraron dos imágenes originales en M7: fotografía del interruptor de encendido histórico II p.25 y diagrama de relé del PDF consolidado p.73.
 - Se verificaron páginas completas 41/42/67/68/72/73; los cuatro recursos oscuros extraídos no aparecen como figuras visibles.
 - La migración de los medios PDF queda completada; los ajustes de orden/presentación pasan a la fase auditor/editor.
+
+
+## Cierre del lote de medios PDF históricos
+- [x] Recuperar el artefacto selectivo de 37 medios.
+- [x] Comparar SHA-256 individual con 221 medios DOCX y assets vigentes.
+- [x] Confirmar 37/37 coincidencias exactas con recursos de M1/M2/M7.
+- [x] Confirmar que no hay medio histórico exclusivo que requiera publicación.
+- **Resultado:** lote de medios históricos cerrado; no se modifican HTML/assets.
+- **Siguiente:** resolver formatos Word no estándar (8 WDP, 2 WMF/EMF) y continuar la matriz global de trazabilidad.

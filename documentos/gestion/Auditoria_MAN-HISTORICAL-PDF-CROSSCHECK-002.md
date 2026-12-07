@@ -61,3 +61,17 @@ La auditoría OOXML identifica 11 relaciones, todas con estado `REFERENCED`. El 
 - Ningún diagrama de relé, fusilera, encendido o cableado debe presentarse como pinout universal.
 - No se publican formularios con datos personales manuscritos.
 - No se altera el contenido de las fuentes originales.
+
+
+## Cierre de comparación SHA de los PDF históricos — 2026-12-07
+
+Se comparó el índice de 37 medios del artefacto `historical-pdf-media` (run `47682674969`, artifact `16001766070`) contra el inventario de medios DOCX y el manifiesto de assets vigentes:
+
+- 37/37 archivos tienen coincidencia SHA-256 exacta con un asset existente de M1, M2 o M7.
+- 0 medios históricos exclusivos pendientes de migración.
+- No se detectó recurso histórico sin correspondencia ni se creó un asset duplicado.
+- La comparación se realizó por SHA-256; el nombre de archivo no se utilizó como criterio de identidad.
+- Las coincidencias se distribuyen entre M1 (11 recursos) y M2/M7 (26 recursos), de acuerdo con el `indice.tsv` del artefacto.
+- Los elementos vectoriales de páginas sin archivo raster independiente permanecen fuera del conteo de los 37 medios; no se deben confundir con archivos faltantes.
+
+**Estado:** cotejo de los 37 medios históricos completado; sin cambios productivos.

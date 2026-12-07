@@ -2289,3 +2289,14 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Verificar CSS estático de las figuras M7.
 - [ ] Beta visual móvil/escritorio y escaneo físico QR.
 - **Estado:** migración/reconciliación visual de Parte V completada; aceptación Beta pendiente.
+
+
+
+### MAN-HISTORICAL-PDF-MIGRATION-001 — cierre de 37 medios históricos
+- [x] Recuperar e inspeccionar el artefacto selectivo de 37 recursos.
+- [x] Comparar cada SHA-256 contra inventario DOCX y assets M1–M12.
+- [x] Confirmar 37/37 coincidencias exactas con assets publicados en M1/M2/M7.
+- [x] Confirmar que no hay medios exclusivos pendientes de migración.
+- [ ] Resolver los 10 medios Word no estándar (8 WDP, 2 WMF/EMF).
+- [ ] Continuar el cotejo de páginas vectoriales y diferencias textuales históricas.
+- **Estado:** lote de medios raster históricos completado; sin cambios productivos.

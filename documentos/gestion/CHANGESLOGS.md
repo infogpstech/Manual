@@ -1913,3 +1913,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Reconciliados 31/31 medios con contexto OOXML y HTML M7.
 - Corregidos estados provisionales: image6 e image17 ya estaban integradas; image20/21/30 tienen SHA-256 exacto; image13 aparece en dos contextos fuente; image29 QR enlaza al video ya integrado.
 - Sin cambios productivos; Beta visual pendiente.
+
+
+## 2026-12-07 — MAN-HISTORICAL-PDF-MIGRATION-001
+- Comparados por SHA-256 los 37 medios raster de los PDF históricos contra inventario DOCX y assets vigentes.
+- 37/37 coincidencias exactas; sin recursos históricos exclusivos ni cambios productivos.
+- Se mantiene pendiente el análisis de formatos Word no estándar y páginas vectoriales.
