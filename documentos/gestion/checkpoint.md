@@ -254,3 +254,10 @@
 - Cotejo visual directo: fuente páginas impresas 9–13 y 9–15 (índices HTML 9–13 y 84–90) contra M2 2.1–2.4. Se revalidan diferencias de secuencia CalAmp/GMT100 (QA-VIS-068), representación de tablas de pines como imágenes/listas (QA-VIS-059) y ausencia en M2 2.3.2–2.3.6 de las figuras de antena, micrófono, parlante, buzzer y sensores ya inventariadas en QA-VIS-057/060/066. No se duplican IDs ni se cambian hallazgos previos.
 - La captura móvil muestra texto justificado con división silábica automática y separación irregular de palabras en líneas cortas; es un aspecto visual observable, sin modificación CSS en esta fase. Se añade comprobación puntual del botón sticky de navegación frente al encabezado 2.3.6 para evitar inferir solapamiento a partir de la captura full-page.
 - Sin cambios en HTML/CSS/JS productivo, contenido ni recursos. Próximo: revisar evidencia focalizada del encabezado 2.3.6, consolidar QA-VIS-070, actualizar tareas/Beta/changelog y checkpoint; decidir si M2 queda cerrado según el criterio de cobertura visual.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-FOCO-081 (2026-12-07)
+- Tercera ejecución Chromium: run 47935162914; artefacto 16112795168, SHA-256 462d0ee03b3f77c736a452f97a3373ef8f75aff7c49370b560ad41ae555d5bd4.
+- La captura focalizada de M2 §2.3.6 confirmó solapamiento del control sticky «Contenido» con el encabezado en móvil 390 px y tablet 768 px: botón x=12–152/y=8–56; encabezado x=41–349/y=16–64 en móvil y x=49–719/y=16–40 en tablet. En escritorio 1366 px el control no se muestra y no hay solapamiento. Hallazgo visual nuevo para registrar en QA-VIS-070; no corregir durante auditoría.
+- El render anterior cubría páginas fuente HTML 9–13 y 84–90, pero faltaba la fuente impresa pp.55–57 correspondiente al botón de pánico (QA-VIS-061). Se amplía el script auxiliar para renderizar también los índices HTML 55–57 antes de consolidar el cierre visual.
+- Las capturas M2 siguen sin overflow horizontal, con 21 imágenes cargadas y 0 errores de render/JavaScript. M2 permanece abierto hasta completar las fuentes de botón de pánico y registrar la evidencia.

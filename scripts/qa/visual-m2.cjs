@@ -1,5 +1,5 @@
 const fs=require('node:fs'),path=require('node:path'),{chromium}=require('playwright');
-const OUT=path.join(process.cwd(),'resultados-qa-visual-m2'),SOURCE_PAGES=[9,10,11,12,13,84,85,86,87,88,89,90];
+const OUT=path.join(process.cwd(),'resultados-qa-visual-m2'),SOURCE_PAGES=[9,10,11,12,13,55,56,57,84,85,86,87,88,89,90];
 const VIEWPORTS=[{name:'mobile-390',width:390,height:844},{name:'tablet-768',width:768,height:1024},{name:'desktop-1366',width:1366,height:900}];
 const results={sourcePages:[],web:[],generatedAt:new Date().toISOString()};
 (async()=>{fs.mkdirSync(path.join(OUT,'fuente-html'),{recursive:true});fs.mkdirSync(path.join(OUT,'manual-web'),{recursive:true});const browser=await chromium.launch({headless:true});try{
