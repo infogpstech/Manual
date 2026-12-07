@@ -353,3 +353,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se verificó que las dos rutas del PDF consolidado tienen el mismo blob SHA; no existe evidencia de dos PDF diferentes.
 - La evidencia ya registrada de PDF p.6 y Word Parte I p.7 confirma temas y secuencia, pero no documenta la numeración individual. La diferencia numérica se mantiene entre HTML convertido y web, sin decidir cuál jerarquía prevalece.
 - No modificar código ni contenido; M1 continúa abierto y M2 sigue bloqueado.
+
+
+## QA-VIS-054 — cotejo complementario de M1 1.2.8–1.2.10 (2026-12-07)
+- Inspeccionar la capa HTML fuente p.5–9 y el marcado actual de M1. Confirmar 1.2.8–1.2.10 como ampliaciones editoriales web sin equivalentes directos/figuras en páginas fuente 5–8; p.9 corresponde a Parte II.
+- Reutilizar el hallazgo QA-VIS-033 para la tabla 1.2.10: no duplicar el defecto ni declarar corregido el scroll sin prueba real.
+- Mantener separados QA-VIS-024 (Add-a-Fuse pendiente de validación técnica) y QA-VIS-044 (aviso de ubicación con clasificación roja requerida). No cambiar iconos durante auditoría.
+- Evidencia limitada a inspección estática de HTML/CSS y capturas anteriores QA-VIS-033/050; no se creó render nuevo ni se ejecutó prueba manual. M1 sigue abierto.

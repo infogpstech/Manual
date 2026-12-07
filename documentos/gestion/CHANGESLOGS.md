@@ -2315,3 +2315,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se verificó que `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` apuntan al mismo blob SHA; no son versiones distintas.
 - QA-VIS-049 confirma que PDF p.6 y Word Parte I p.7 contienen los cuatro temas en el mismo orden, pero su registro no explicita la numeración individual. Se mantiene abierta la diferencia observada entre HTML convertido y web sin atribuir prevalencia ni afirmar divergencia PDF/Word.
 - Auditoría observacional; sin cambios productivos. M1 sigue abierto y M2 bloqueado.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / QA-VIS-054
+- Se amplió el cotejo de M1 1.2.8–1.2.10 con las páginas 5–9 del HTML fuente convertido y el marcado/CSS vigente.
+- Se clasificaron las tres subsecciones como ampliaciones web sin figuras equivalentes en páginas fuente 5–8; la p.9 inicia Parte II y sus imágenes no deben trasladarse a M1.
+- Se mantuvieron abiertos QA-VIS-033 (tabla sin scroll interno real), QA-VIS-024 (Add-a-Fuse) y QA-VIS-044 (clasificación roja del aviso de ubicación). Sin cambios productivos ni pruebas de navegador nuevas.

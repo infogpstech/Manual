@@ -391,3 +391,10 @@
 - [x] Reconsultar evidencia QA-VIS-049: PDF p.6 y Word Parte I p.7 confirman temas y secuencia, pero no consignan en el registro la numeración individual.
 - [ ] Determinar prevalencia de numeración solo con evidencia explícita de los renders PDF/Word; mientras tanto, conservar la diferencia como observación HTML-web y no afirmar discrepancia confirmada PDF/Word. No renumerar ni corregir durante auditoría.
 - **Estado:** hallazgo de estructura/numeración abierto; sin cambios productivos.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — continuación M1 / QA-VIS-054 (2026-12-07)
+- **Avance:** cotejo complementario de 1.2.8–1.2.10 con páginas 5–9 de `documentos/fuentes/manual/manual.html` y revisión estática de `modulos/modulo1.html`/CSS.
+- **Resultado:** 1.2.8–1.2.10 son ampliaciones editoriales web sin bloque/figuras equivalentes en páginas fuente 5–8. La página 9 pertenece a Parte II; sus cuatro dispositivos no deben moverse a M1. QA-VIS-033 permanece confirmado para la tabla 1.2.10; QA-VIS-024 y QA-VIS-044 siguen abiertos por clasificación técnica de avisos.
+- **Limitación:** no se generó nueva captura de navegador ni se probó scroll manual; se reutiliza evidencia renderizada registrada en QA-VIS-033/050. No se declara cierre visual ni funcional de M1.
+- **Siguiente:** completar pendientes de M1 QA-VIS-001/002/003/004/024/025/029/033/034/044 y controles manuales Beta. No iniciar M2 antes de resolver el cierre secuencial de M1.

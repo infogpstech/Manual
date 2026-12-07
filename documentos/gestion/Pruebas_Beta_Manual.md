@@ -1454,3 +1454,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 - [x] Control de fuente QA-VIS-053: confirmar que las dos rutas del PDF consolidado son el mismo archivo (SHA idéntico); no contarlas como dos versiones.
 - [ ] No validar la numeración del HTML convertido frente a PDF/Word hasta que la evidencia visual de esos renders muestre explícitamente la numeración. Mantener como observación abierta, sin cambios productivos.
+
+
+## QA-VIS-054 — seguimiento complementario M1 1.2.8–1.2.10
+- [x] Revisar la capa de texto de la fuente HTML p.5–9 y confirmar que 1.2.8–1.2.10 no tienen equivalentes directos ni figuras dedicadas en páginas fuente 5–8; p.9 inicia Parte II.
+- [x] Confirmar en el HTML web que 1.2.8/1.2.9 son texto/listas y 1.2.10 es tabla de tres columnas con aviso contextual.
+- [ ] En navegador real, probar el scroll horizontal interno de 1.2.10 a 320/360/390/430/768/1024/1440 px y verificar foco/teclado; QA-VIS-033 sigue abierto.
+- [ ] Resolver por validación técnica la clasificación del aviso Add-a-Fuse (QA-VIS-024) y aplicar en fase autorizada la clasificación roja ya registrada para el aviso de ubicación (QA-VIS-044).
+- **Nota:** esta ampliación fue inspección estática dirigida; no equivale a una nueva captura ni a una prueba interactiva.
