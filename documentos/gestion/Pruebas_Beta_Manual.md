@@ -1590,3 +1590,18 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Capturar manual web M4 a 360, 390, 768 y 1366 px.
 - [ ] Comparar arnés, calibres, puntos de conexión, empalmes, encintado, terminales y periféricos.
 - [ ] Revalidar QA-VIS-014–016; revisar imágenes, responsive y pruebas.
+
+
+## M4 — cierre de evidencia visual QA-VIS-073
+- [x] Renderizar HTML/PDF índices 10–12, 35–50 y 84–90 (26 páginas) y Word Parte III párrs.194–236 / Parte IV párrs.21–138 (14 páginas).
+- [x] Capturar M4 web en 360, 390, 768 y 1366 px, con cinco acordeones expandidos.
+- [x] Verificar 24 imágenes cargadas, cero rotas, cero alt ausentes, cuatro alt vacíos decorativos, cero overflow y cero errores JS/consola.
+- [x] Revalidar QA-VIS-014–016: contradicción soldadura/micrófono, sección 4.5 sin imágenes ni pinouts/ubicaciones y «Norma Técnica» Western Union sin referencia.
+- [x] Registrar solapamiento sticky y mantener relé general 12/24 V como posible brecha de medio.
+- [ ] Corregir hallazgos en una fase autorizada y con validación técnica.
+
+## M5 — preparación de auditoría visual
+- [ ] Renderizar fuente HTML/PDF pp.14–20 y Word Parte II párrs.1–151.
+- [ ] Capturar manual web M5 a 360, 390, 768 y 1366 px.
+- [ ] Revalidar QA-VIS-016/017/018: medidas de herramientas, método de voltaje y duplicación coaxial/fibra óptica/desmontaje.
+- [ ] Comparar todas las herramientas, imágenes y medidas con la fuente; revisar ubicación canónica de contenido compartido con M4/M6.

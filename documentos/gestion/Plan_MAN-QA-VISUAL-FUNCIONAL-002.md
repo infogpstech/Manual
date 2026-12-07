@@ -465,3 +465,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - QA-VIS-013 se cierra: la imagen compuesta m1_inspeccion_de_vehiculo_8.png contiene las dos fotografías reales de baterías. QA-VIS-042 sigue abierto por el orden distinto de fotos/diagramas.
 - La verificación cruzada localizó las herramientas manuales y la figura coaxial/fibra óptica en M5; el relé general 12/24 V permanece sin imagen equivalente identificada.
 - M4 es el siguiente módulo: arnés, conexiones, calibres, tendido, empalmes, encintado, terminales y periféricos. Fuentes previstas: PDF/HTML pp.10–12, 35–50 y 84–90; DOCX Parte III párrs.194–236 y Parte IV párrs.21–138.
+
+
+## Cierre M4 y apertura M5 (2026-12-07)
+- M4 queda CERRADO mediante QA-VIS-073. Evidencia: HTML/PDF índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138; web a 360/390/768/1366 px.
+- Se confirma la brecha de medios/detalles en 4.5 periféricos, la contradicción de soldadura en micrófono y la afirmación normativa Western Union sin referencia. El relé general 12/24 V sigue sin imagen equivalente; M4 solo contiene un esquema específico para motocicleta.
+- M5 es el siguiente módulo: PDF pp.14–20 y Word Parte II párrs.1–151. Revalidar QA-VIS-016/017/018 y revisar ubicación canónica de contenido compartido con M4/M6.

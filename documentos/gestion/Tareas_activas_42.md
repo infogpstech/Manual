@@ -10,7 +10,7 @@
 - **M1: CERRADO — QA-VIS-055.**
 - **M2: CERRADO — QA-VIS-070.**
 - **M3: CERRADO — QA-VIS-072.**
-- **M4: EN CURSO.** Arnés, conexiones, calibres, tendido, empalmes, encintado, terminales y periféricos.
+- **M4: CERRADO — QA-VIS-073.** Se completó el cotejo visual renderizado de PDF/HTML índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138; y web M4 en 360/390/768/1366 px. Los hallazgos permanecen para validación/corrección posterior, sin bloquear el cierre observacional.
 
 ### Fuentes y alcance M4
 - **HTML/PDF convertido:** índices de página 10–12 (pinout de accesorios de audio), 35–50 (relés, cables, arnés y conexiones) y 84–90 (micrófono, parlante, buzzer y sensores). Confirmar el contenido real de cada página en el render.
@@ -23,6 +23,13 @@
 - **QA-VIS-015:** faltan detalles de conexión y ubicación del micrófono en su sección web.
 - **QA-VIS-016:** afirmación «Norma Técnica» sobre Western Union sin referencia normativa identificada.
 - **QA-VIS-072:** imagen del relé general 12/24 V no localizada en M3/M4/M5; M4 debe verificar si existe un recurso específico.
+
+### Evidencia y cierre M4 — QA-VIS-073
+- 26 páginas fuente HTML/PDF renderizadas; 14 páginas Word renderizadas; 5 acordeones web expandidos en cuatro viewports.
+- Web: 24 imágenes cargadas, 0 rotas, 0 alt ausentes, 4 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
+- QA-VIS-014/015/016 confirmados: contradicción sobre soldadura del micrófono, periféricos 4.5 sin imágenes/pinouts/ubicación y afirmación «Norma Técnica» Western Union sin referencia.
+- El relé general 12/24 V sigue sin imagen equivalente; el diagrama de relé de motocicleta no es equivalente.
+- M4 queda CERRADO en fase observacional; no se corrigen hallazgos durante esta fase.
 
 ### Próximos pasos
 1. Inspeccionar modulos/modulo4.html, assets/css/style.css, recursos, acordeones y navegación.

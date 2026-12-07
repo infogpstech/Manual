@@ -2422,3 +2422,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se verificó que las imágenes de ratchet/llaves métricas/palanca y cable coaxial/fibra óptica están representadas en M5; no son omisiones globales. La imagen del relé general 12/24 V no se localizó en M3/M4/M5 y queda pendiente.
 - Se mantienen diferencias técnicas de Smart Key/voltaje y de secuencia de procedimiento, documentadas en QA-VIS-010/011/012.
 - Siguiente etapa: M4, arnés, conexiones, empalmes, terminales y periféricos. No se modificó el manual web.
+
+
+## 2026-12-07 — QA-VIS-073: cierre visual M4 y continuidad M5
+- Se renderizaron 26 páginas HTML/PDF (índices 10–12, 35–50 y 84–90), 14 páginas Word (Parte III párrs.194–236 y Parte IV párrs.21–138) y M4 web a 360/390/768/1366 px.
+- Resultados web: cinco acordeones expandidos, 24 imágenes cargadas, cero rotas, cero alt ausentes, cuatro alt vacíos decorativos, cero overflow y cero errores JS/consola.
+- Se confirma solapamiento sticky en el encabezado de distribución/tendido en móvil/tablet.
+- QA-VIS-014/015/016 se revalidan: contradicción de soldadura para micrófono, sección 4.5 sin imágenes/pinouts/ubicación de periféricos y afirmación «Norma Técnica» Western Union sin referencia.
+- M4 queda cerrado en fase observacional; no se modificó el manual web.
+- Siguiente etapa: M5, seguridad y herramientas; revalidar QA-VIS-016/017/018.

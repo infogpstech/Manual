@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 EN CURSO (Tareas_activas_42). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M1 CERRADO (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 CERRADO (QA-VIS-072); M4 CERRADO (QA-VIS-073); M5 EN CURSO (Tareas_activas_43). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-072.
+- **Última actualización:** 2026-12-07 — QA-VIS-073.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1492,3 +1492,16 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Cable coaxial/fibra óptica de fuente PDF p.35:** está representado en M5 mediante m5_cable_coaxial_fibra_optica.webp. No se considera una omisión global.
 - **Relé general 12/24 V:** la fuente p.20 y p.35 muestra un relé automotriz general. No se encontró una imagen equivalente en M3/M4/M5. M4 contiene moto_rele_pulso_negativo.webp, que representa un circuito de corte por pulso negativo para motocicleta, no el relé general de 12/24 V. Mantener esta figura como posible omisión pendiente de decidir en M4.
 - **Cierre M3:** todas las secciones y medios del alcance PDF pp.20–35, Word Parte II párrs.155–259 y manual web M3 cuentan con evidencia renderizada y comparación. M3 queda CERRADO en la fase observacional; QA-VIS-010/011/012 y QA-VIS-042 permanecen documentados para decisión editorial/técnica. QA-VIS-013 se cierra porque la fotografía compuesta de baterías sí está presente. No se modificó código ni contenido productivo.
+
+
+### QA-VIS-073 — M4, inspección visual renderizada y cierre observacional (2026-12-07)
+- **Fuentes renderizadas:** HTML/PDF índices 10–12, 35–50 y 84–90 (26 páginas, 918×1188 px); Word Parte III párrs.194–236 (páginas 11–15) y Parte IV párrs.21–138 (páginas 1–9), 14 páginas Word de 1102×1426 px. **Web:** modulos/modulo4.html.
+- **Ejecución:** workflow run 47938971258, ambos jobs completados. Artefacto web ID 16112996856, SHA-256 ac0c7ac883d41cb19ad25010f69c97d49ad98f0c96d476d544f50e2ef0054cab. Artefacto Word ID 16113161667, SHA-256 9464d7a3688fd0e7ff8704b1bbe52e2558fa81c157d9dca63588db0e4ee08e33.
+- **Métricas web:** cuatro viewports (360×800, 390×844, 768×1024, 1366×900); cinco acordeones expandidos; 24 imágenes cargadas, 0 rotas, 0 alt ausentes, 4 alt vacíos correspondientes a iconos decorativos de advertencia, 0 overflow horizontal, 0 errores JavaScript y 0 errores de consola.
+- **Responsive:** el control sticky «Contenido» se superpone al encabezado «Distribución, tendido y protección del cableado» en 360, 390 y 768 px; no se muestra ni se solapa en 1366 px. La lectura móvil presenta justificación, división silábica y espacios interpalabra variables; no produce overflow.
+- **Arnés y cableado:** el texto y las figuras web de calibres 16/22 AWG, puntos de conexión, tendido, empalmes, encintado y terminales tienen correspondencia con las páginas PDF/Word renderizadas. La referencia de calibre 16 para circuito de relé/corte y calibre 22 para extensión del arnés se mantiene; el contenido web añade advertencias de compatibilidad y protección.
+- **Periféricos (QA-VIS-015):** la sección web 4.5 es textual y no referencia imágenes. La fuente PDF índices 84–90 contiene imágenes y detalles de conexión/ubicación para micrófono y parlante, además de buzzer y sensores. En web, el micrófono se limita a privacidad/compatibilidad y no incluye pinout rojo MICP/pin 1 y dorado AGND/pin 2 ni ubicaciones bajo parasol/panel de luces; el parlante no incluye el detalle de pines 9/10 ni ubicación detrás del tablero. Buzzer, sensor de temperatura y nivel de combustible tampoco tienen sus figuras fuente. Se confirma la brecha de contenido y medios.
+- **Soldadura (QA-VIS-014):** PDF p.85 recomienda soldadura con estaño para los cables del micrófono y contempla empalme tipo cola de rata si no es posible; la web presenta una advertencia general para evitar soldadura en automotriz. Contradicción confirmada; requiere decisión técnica, no corregir por inferencia.
+- **Western Union (QA-VIS-016):** la web denomina «Norma Técnica» al empalme Western Union sin identificar norma, organismo ni referencia verificable. Word Parte IV y PDF muestran el método como técnica de empalme, no una referencia normativa formal. Se mantiene como afirmación normativa no sustentada.
+- **Relé general 12/24 V:** M4 incorpora moto_rele_pulso_negativo.webp para el circuito específico de motocicleta; no equivale al relé automotriz general de fuente p.20/p.35, que sigue sin imagen equivalente identificada (QA-VIS-072).
+- **Estado:** M4 queda CERRADO en la fase observacional. QA-VIS-014/015/016 y la brecha del relé permanecen registrados para validación/corrección posterior. No se modificó HTML/CSS/JS, contenido ni recursos productivos.
