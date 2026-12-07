@@ -26,26 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-HERRAMIENTA-078 (2026-12-07)
-- Commit de inicio: e55613013e825c4b214e6ad7141c4ad5d2e29f76.
-- Se preparó un flujo auxiliar aislado para obtener evidencia Chromium de M2 sin alterar HTML/CSS/JS ni recursos productivos: captura fuente HTML convertida pp.9–13 y 84–90, más M2 web en viewports 390, 768 y 1366 px con acordeones expandidos.
-- El flujo publica capturas y métricas JSON como artefacto temporal de QA; no cambia contenido publicado. La inspección y clasificación de hallazgos se realizará después de revisar el artefacto.
-- Próximo: verificar ejecución del workflow, descargar/inspeccionar capturas reales y completar QA-VIS-070 con resultados concretos. Si falla el render, registrar causa y probar alternativa técnica antes de declarar bloqueo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INSPECCION-079 (2026-12-07)
 - Workflow QA visual M2 ejecutado: run 47934538966; job de render completado y artefacto 16112170139 publicado (SHA-256 af1777d9d6994202837bf599908306fd42cba8d3867a7549c2f14f305e4d35fc).
 - Primera salida: 12 páginas fuente (IDs 9–13 y 84–90), cada una 918×1188 px; tres capturas web (390, 768 y 1366 px). Métricas web: 4/4 acordeones expandidos, 21 imágenes cargadas, 0 imágenes rotas, 0 overflow horizontal, 0 errores JS y 0 errores de consola en los tres viewports.
@@ -418,4 +398,10 @@
 - `Tareas_activas_51.md` y `Plan_MAN-QA-CORRECTIVO-001.md` continúan en fase de análisis/planificación. No se aplicaron cambios productivos.
 - Pendiente: convertir la matriz en tareas atómicas por archivo y preparar lotes de implementación; detenerse antes de editar y solicitar autorización expresa.
 - HEAD anterior: e8aef5271e7562318237252e278070654adc389a; main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-ATOMIZACION-108 (2026-12-07)
+- Se creó `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`, desglosando hallazgos por archivo, IDs, dependencias y secuencia de lotes.
+- La matriz M1–M12 y la lista atómica se consideran entregables de análisis completados; la matriz sigue siendo provisional hasta revisar decisiones técnicas y dependencias con el responsable.
+- Pendiente: validar decisiones técnicas P1, construir lotes finales y solicitar autorización antes de modificar producción. No hubo cambios productivos.
+- HEAD anterior: f5d262c2246222784636eca25cfcf2cb296f0d07; main continúa sin cambios.
 

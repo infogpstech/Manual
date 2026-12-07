@@ -45,7 +45,7 @@
 
 ### Entregables de esta fase
 - [x] Matriz consolidada de hallazgos no resueltos, prioridad, dependencia, decisión técnica requerida y evidencia: `Matriz_backlog_correctivo_M1-M12.md`.
-- [ ] Lista de cambios atómicos por archivo, sin aplicar cambios.
+- [x] Lista de cambios atómicos por archivo, sin aplicar cambios: `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`.
 - [x] Plan de fase y criterios de prioridad documentados en `Plan_MAN-QA-CORRECTIVO-001.md`; el plan de implementación por lotes sigue pendiente de validar con el responsable.
 - [ ] Solicitud de autorización expresa antes de modificar archivos productivos.
 

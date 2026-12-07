@@ -392,3 +392,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Método disponible identificado: workflow `.github/workflows/qa-visual-manual.yml` con Playwright/Chromium y script `scripts/qa/visual-manual.cjs`; se preparará una ejecución focalizada para M2 y renderizar páginas fuente convertidas con texto posicionado y sus imágenes de fondo.
 - Fase actual observacional: no modificar HTML/CSS/JS, contenido ni recursos productivos. Los hallazgos existentes QA-VIS-056–069 se conservan sin corrección durante esta auditoría.
 - Próximo paso inmediato: obtener capturas Chromium del M2 web en móvil/escritorio y renders de páginas fuente pertinentes; inspeccionar visualmente los artefactos y registrar diferencias verificadas. Mantener M2 abierto hasta completar evidencia.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-HERRAMIENTA-078 (2026-12-07)
+- Commit de inicio: e55613013e825c4b214e6ad7141c4ad5d2e29f76.
+- Se preparó un flujo auxiliar aislado para obtener evidencia Chromium de M2 sin alterar HTML/CSS/JS ni recursos productivos: captura fuente HTML convertida pp.9–13 y 84–90, más M2 web en viewports 390, 768 y 1366 px con acordeones expandidos.
+- El flujo publica capturas y métricas JSON como artefacto temporal de QA; no cambia contenido publicado. La inspección y clasificación de hallazgos se realizará después de revisar el artefacto.
+- Próximo: verificar ejecución del workflow, descargar/inspeccionar capturas reales y completar QA-VIS-070 con resultados concretos. Si falla el render, registrar causa y probar alternativa técnica antes de declarar bloqueo.
