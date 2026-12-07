@@ -417,3 +417,13 @@
 - Triángulo amarillo encontrado en M1/M3; triángulo rojo en M2–M9. Se debe clasificar cada aviso según si ignorarlo puede causar daño al sistema eléctrico, sin basarse solo en el rótulo «importante»/«precaución».
 - M7 usa m7_sleep_mode_locks.png con cierre remoto (línea 239) y m7_sleep_mode_unlocks.png con apertura (línea 343). La figura compuesta m7_bloqueo_seguros_iconos.png no reemplaza los dos iconos independientes.
 - QA-VIS-032 queda pendiente de clasificación contextual. Sin cambios al manual. M1 abierto; M2 bloqueado.
+
+ 
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002 — PRIORIDAD DE COTEJO VISUAL Y RENDER M1 (2026-12-07)
+
+- Norma prioritaria: comparación lado a lado de PDF/Word renderizados frente al manual web renderizado, para comprobar contenido y fidelidad gráfica. HTML, CSS y texto extraído no reemplazan evidencia visual.
+- Se resolvió el bloqueo de acceso binario creando una herramienta auxiliar en la rama de trabajo: `.github/workflows/qa-source-visual-m1.yml`. GitHub Actions tiene acceso al PDF y DOCX fuente; el flujo convierte Word a PDF con LibreOffice y renderiza mediante PyMuPDF.
+- PDF objetivo: páginas 5–8. Word objetivo: páginas que contengan párrafos 109–182 de `Manual Borrador_parte I.docx`. El artefacto `qa-source-render-m1` debe incluir PNG/TXT y `word-page-paragraph-map.txt`.
+- Ejecución #47890510692 en curso al crear este checkpoint. Próximo paso obligatorio: consultar estado, descargar artefacto, inspeccionar renders, comparar con capturas web desktop/móvil y registrar hallazgos en la auditoría única.
+- Procedimiento reusable: abrir Actions → workflow «QA visual de fuentes — M1» → ejecución/artefacto `qa-source-render-m1`; o modificar el workflow/fuentes en la rama de trabajo para activar push. Mantener M1 abierto hasta evidencia comparativa. No iniciar M2.
+- No se cambió HTML/CSS/JS/assets ni documentos fuente; solo se agregó herramienta auxiliar QA y se actualiza gestión documental. `main` permanece protegida.
