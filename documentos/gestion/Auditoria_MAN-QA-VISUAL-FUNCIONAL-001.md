@@ -183,3 +183,12 @@ Los documentos `GPS Tracker ST.docx/.pdf` y `Dashcam_JC371_Manual_v2.docx/.pdf` 
 No se declara paridad total ni aprobación visual. Se confirmaron defectos de estructura/navegación, pérdida de indicador gráfico en M4 y riesgos de escala de iconos. Se verificaron coincidencias de dos figuras fuente M4 y la sustitución estática de QR por reproductores en M7.
 
 El cotejo completo de las siete partes, recortes Word, reproducción audiovisual y validación manual siguen abiertos. No se modificó código productivo en esta etapa.
+
+
+### F-014 — Orden de las referencias Ford Territory 2025 difiere entre PDF y Word/M7
+- **Prioridad:** MEDIA. **Estado:** PENDIENTE DE CONFIRMACIÓN DIRECTA EN DOCX.
+- **Evidencia PDF:** página 67 presenta primero la tabla/esquema F29; la página 68 continúa con la fotografía física de la fusilera y la referencia RY02.
+- **Evidencia web:** `modulos/modulo7.html`, líneas 503–508, presenta primero la tabla RY02, luego la figura F29 y después la fotografía física de la fusilera.
+- **Antecedente:** `Tareas_activas_36.md`, tarea `MAN-PDF-FORD-TERRITORY-CAPTION-001`, ya registra la diferencia PDF (F29→RY02) frente a Word/M7 (RY02→F29) y mantiene pendiente su revisión en auditoría visual.
+- **Impacto:** el orden de consulta puede no coincidir con el PDF consolidado. No se debe reordenar sin verificar la secuencia exacta del DOCX primario y el contexto de cada imagen.
+- **Corrección requerida:** abrir la parte Word correspondiente, confirmar el orden y decidir una secuencia canónica. Registrar la decisión en esta auditoría antes de cualquier cambio.

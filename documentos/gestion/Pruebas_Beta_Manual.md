@@ -1280,3 +1280,5 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Inspeccionar 360/390/768/1024/1366 px; sin desbordes, superposiciones ni imágenes deformadas.
 - [ ] Clasificar las 34 incidencias del run 47846422017 y separar defectos propios de avisos externos de YouTube.
 - Nota: el workflow responsive terminó FAILURE (149 ejecuciones, 34 incidencias); axe-core y navegación/teclado terminaron SUCCESS. La auditoría visual manual sigue ABIERTA.
+
+- [ ] Comparar el orden de las figuras Ford Territory 2025 F29, RY02 y fotografía de fusilera entre PDF, DOCX y M7; no reordenar hasta confirmar la fuente primaria.

@@ -10653,4 +10653,15 @@ Se trasladan 224 registros antiguos desde checkpoint.md al histórico, mantenien
 - La figura image35 permanece inmediatamente después del texto, con CSS responsive existente.
 - Próximo: diff/Code Review focalizado y registro del commit.
 
+## MAN-CP-ARCHIVE-2026-12-07-002 — registro previo a addendum de auditoría
+- Se traslada íntegramente un registro antiguo para mantener 30 entradas activas tras añadir el addendum F-014.
+
+## MAN-CP-MAN-PARTE-IV-CUT-ENDS-001 — corrección de salto de línea (2026-12-07)
+- Code Review del commit `93e80feb1cf83d833e2c6466b38cf6f79b45db50` detectó que el complemento textual introdujo los caracteres literales `\\n` en el HTML en lugar de un salto de línea.
+- Se corrige únicamente ese separador; contenido, figura y orden permanecen sin cambios.
+- Backup exacto del M7 con el defecto: blob `c7a2208758fb2c5ad75203c89af78d4f18c5d91c`.
+- Los workflows HTML5, QA visual y Pages del commit previo están en ejecución; sus resultados se revisarán tras la corrección.
+
+
+
 

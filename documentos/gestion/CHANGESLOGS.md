@@ -1948,3 +1948,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Inventario de auditorías: 173 archivos `Auditoria*.md` más el registro acumulado `Auditoría.md`; los históricos se conservan. Esta revisión tiene un único archivo activo.
 - QA responsive run 47846422017: 149 ejecuciones, 34 incidencias; axe-core y navegación/teclado SUCCESS; responsive FAILURE.
 - No se realizaron cambios en HTML, CSS, JavaScript ni assets. La auditoría y validación manual siguen abiertas.
+
+- Addendum MAN-QA-VISUAL-FUNCIONAL-001: se registró la diferencia de orden de las figuras Ford Territory 2025 (PDF F29→RY02; M7 RY02→F29); la secuencia DOCX debe confirmarse antes de corregir.
