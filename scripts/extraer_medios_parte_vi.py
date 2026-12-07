@@ -191,7 +191,7 @@ def main() -> None:
                 writer.writerow({field: row.get(field, "") for field in fields})
     with (OUT / "layout.tsv").open("w", encoding="utf-8", newline="") as stream:
         fields = list(layout_rows[0])
-        writer = csv.DictWriter(stream, fieldnames=fields, delimiter="\\t", lineterminator="\\n")
+        writer = csv.DictWriter(stream, fieldnames=fields, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows(layout_rows)
     print(f"PASS: {len(layout_rows)} Word layout references; {len(manifest)} unique Parte VI media files; {sum(int(x['bytes']) for x in manifest)} bytes; hashes and {sum(int(x['referencias']) for x in manifest)} contexts verified")
