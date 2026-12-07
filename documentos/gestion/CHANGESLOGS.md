@@ -1762,3 +1762,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se incorporan tres recursos originales de Parte II/III: relé de carcasa sellada, probador de línea con brillo alto y pareja de relés ProLink.
 - Se conservan exclusiones justificadas de logotipos, formularios diligenciados, duplicados y figuras equivalentes de M3.
 - Auditoría contextual y hashes: `Auditoria_MAN-DOCX-NONSTANDARD-OOXML-003.md`.
+
+## 2026-12-06 — migrar calibres de cable y empalmes escalonados
+- M4 incorpora los calibres y advertencias documentados en Parte III, además de dos imágenes originales con hashes verificados.
