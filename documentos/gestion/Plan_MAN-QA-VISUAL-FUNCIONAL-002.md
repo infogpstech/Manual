@@ -268,3 +268,11 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Las figuras de batería, cableado, empalmes, ignición, fusibles, relés y alternador se clasificaron según el contexto operativo/preinstalación/diagnóstico. No trasladar imágenes a M1 fundamentos solo por semejanza temática.
 - Captura web M1 a 390 px confirma compresión de tabla 1.2.10 y observación de legibilidad del glosario. Mantener QA-VIS-033 abierto.
 - Siguiente cierre M1: completar tabla/avisos, navegación e interacción, y validaciones QA-VIS-024/025. No iniciar M2 hasta completar todos los controles.
+
+
+## Continuidad operativa y bloqueos (2026-12-07)
+- MAN-DEV-BLOCKER-LOG-001: nuevo registro acumulativo documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md y norma de continuidad incorporada a Normas_repositorio.md.
+- BLK-001/002 resueltos con extracción OOXML directa y consolidación del workflow M1; BLK-003 resuelto usando README.txt; BLK-004 parcial por protección técnica de ramas desactivada, sin modificar main.
+- QA-VIS-041: los dos avisos de M1 1.2 usan triángulo amarillo; la clasificación debe decidirse por consecuencia técnica. Add-a-Fuse permanece sin aprobación universal bajo QA-VIS-024.
+- La inspección estática de main.js/navigation.js y CSS identifica lógica de acordeones, hash, menú/foco y tabla 1.2.10; no reemplaza navegador real. Los controles específicos se añadieron a Pruebas_Beta_Manual.md.
+- M1 continúa abierto. Próximo: cerrar validaciones técnicas QA-VIS-024/025, clasificación de avisos, legibilidad de tablas y prueba real de navegación/acordeones. M2 bloqueado.

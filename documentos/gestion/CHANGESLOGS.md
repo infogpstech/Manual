@@ -2247,3 +2247,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — ampliación de pruebas Beta M1
 - Se añadieron verificaciones específicas de tabla 1.2.10, glosario, acordeones, navegación por hash, sincronización del panel y triángulos. Permanecen pendientes de ejecución en navegador real.
 - Inspección estática de main.js/navigation.js/CSS confirma estructura y lógica declarada, pero no sustituye la prueba interactiva. QA-VIS-033 sigue abierto.
+
+
+## 2026-12-07 — actualización del plan MAN-QA-VISUAL-FUNCIONAL-002
+- Se incorporó el nuevo registro de bloqueos y el procedimiento de continuidad; QA-VIS-041 y los controles Beta M1 quedan reflejados en el plan. Sin cambios productivos.
