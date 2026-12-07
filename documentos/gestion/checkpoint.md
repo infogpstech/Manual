@@ -367,3 +367,5 @@
 - M1 permanece abierto por QA-VIS-023/024/025 y responsive pendiente. No se inicia M2. Sin cambios en HTML/CSS/JS/assets.
 
 - Mantenimiento del checkpoint: se trasladaron los 7 registros más antiguos al histórico para cumplir el máximo de 30; archivo commit b066d343d3698c54d03ff16be8204652d649347a.
+
+- Changelog de mantenimiento del histórico actualizado en commit 53530c66c9704e4a82c09c39a5221dfb716691a3.
