@@ -109,3 +109,11 @@
 - QA-VIS-023: los diez subapartados de «1.2. Fundamentos de Electrónica Vehicular» carecen de trazabilidad de fuente en el cotejo documentado (PDF pp.5–8 / DOCX Parte I párrs.109–182). Se clasifica como pendiente de evidencia, no como omisión confirmada.
 - Inventario estático M1: cuatro acordeones; diez subapartados en 1.2; dos tablas en 1.2, tabla de glosario y dos iconos de advertencia; sin formularios ni iframes.
 - M1 sigue abierto. No iniciar M2 hasta mapear/cotejar 1.2.1–1.2.10 y completar la cobertura visual/funcional de M1.
+
+
+### Continuidad MAN-QA-VISUAL-FUNCIONAL-002 — trazabilidad de M1 1.2 (2026-12-07)
+- Se inspeccionó el artefacto de extracción textual run 47842603679 / artifact 16070121595 y se verificaron los blobs actuales del PDF y las siete partes DOCX.
+- La sección web M1 1.2 agrupa temas con correspondencias distribuidas entre Partes III, VI y VII; no corresponde a una sección equivalente de Parte I. QA-VIS-023 conserva el mapeo por subapartado y las diferencias pendientes.
+- No se localizaron Ley de Ohm, P=V×I, PWM ni la clasificación analógica/digital en las siete fuentes principales. No usar los manuales complementarios para justificar esos contenidos.
+- Diferencia entre fuentes: DOCX Parte VII incluye diagnóstico del alternador/sistema de carga; el PDF consolidado extraído no contiene «alternador».
+- M1 permanece abierto; completar cotejo de 1.2 y revisión visual/responsive antes de M2.
