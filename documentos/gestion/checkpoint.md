@@ -627,3 +627,9 @@
 - Páginas 5–8 del HTML fuente no tienen imágenes de contenido visibles; PNG casi blanco con texto HTML posicionado. Página 9 sí contiene cuatro imágenes de GPS, pertenecientes a Parte II.
 - La fuente HTML se mantiene como referencia visual adicional, no plantilla ni reemplazo del manual web. Sin cambios productivos.
 - M1 abierto; M2 bloqueado. Continuar registrando hallazgos, sin resolver código.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-CONTROL-FUENTES-061 (2026-12-07)
+- Se verificó que las dos rutas del PDF consolidado (`documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf`) apuntan al mismo blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; no son versiones distintas.
+- QA-VIS-049 ya aporta render PDF p.6 y Word Parte I p.7 y confirma los cuatro temas/orden, pero no especifica la numeración individual. No se afirma que PDF/Word confirmen una de las jerarquías numéricas.
+- QA-VIS-053 permanece abierto como diferencia observada entre HTML convertido y web, sin prevalencia definida. No se modifica producción ni se inicia M2.

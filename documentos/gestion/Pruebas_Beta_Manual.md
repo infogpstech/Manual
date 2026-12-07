@@ -1450,3 +1450,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Fuente HTML p.8: glosario «3. Términos y conceptos claves»; web: 1.4.
 - [ ] Resolver prevalencia de numeración comparando PDF y Word vigentes; no realizar correcciones durante la auditoría.
 - [x] Páginas 5–8 sin imágenes de contenido; p.9 con cuatro GPS de Parte II.
+
+
+- [x] Control de fuente QA-VIS-053: confirmar que las dos rutas del PDF consolidado son el mismo archivo (SHA idéntico); no contarlas como dos versiones.
+- [ ] No validar la numeración del HTML convertido frente a PDF/Word hasta que la evidencia visual de esos renders muestre explícitamente la numeración. Mantener como observación abierta, sin cambios productivos.

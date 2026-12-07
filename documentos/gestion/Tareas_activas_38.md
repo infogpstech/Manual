@@ -387,5 +387,7 @@
 - [x] Comparar visualmente/textualmente las capas HTML y páginas PNG fuente 6–8 con las secciones web equivalentes.
 - [x] Registrar correspondencias: fuente 1.1–1.4 frente a web 1.1.1–1.1.4; fuente 2.1 (siete competencias) frente a web 1.3; fuente «3. Términos...» frente a web 1.4.
 - [x] Verificar que las páginas fuente 5–8 no incluyen figuras de contenido; no registrar imágenes omitidas en estos apartados. Página 9 incluye cuatro GPS rotulados y se reserva para auditoría de Parte II.
-- [ ] Cotejar esta jerarquía con PDF Manual Borrador.pdf y Word vigentes para determinar si se trata de diferencia entre versiones o reestructuración editorial web. No renumerar ni corregir durante auditoría.
+- [x] Verificar que las dos rutas del PDF consolidado apuntan al mismo blob SHA; no constituyen versiones independientes.
+- [x] Reconsultar evidencia QA-VIS-049: PDF p.6 y Word Parte I p.7 confirman temas y secuencia, pero no consignan en el registro la numeración individual.
+- [ ] Determinar prevalencia de numeración solo con evidencia explícita de los renders PDF/Word; mientras tanto, conservar la diferencia como observación HTML-web y no afirmar discrepancia confirmada PDF/Word. No renumerar ni corregir durante auditoría.
 - **Estado:** hallazgo de estructura/numeración abierto; sin cambios productivos.

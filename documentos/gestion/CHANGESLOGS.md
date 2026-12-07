@@ -2309,3 +2309,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El HTML fuente convertido presenta presaberes 1.1–1.4 en p.6, competencias bajo 2.1 en p.7 y glosario como capítulo 3 en p.8; la web reorganiza estos contenidos como 1.1.1–1.1.4, 1.3 y 1.4.
 - Se registró diferencia de jerarquía/numeración y se dejó pendiente determinar prevalencia con PDF/Word vigentes. Se comprobó que p.5–8 no contienen imágenes de contenido y que p.9 sí contiene cuatro GPS rotulados (Parte II).
 - Sin cambios productivos; auditoría observacional.
+
+
+## 2026-12-07 — QA-VIS-053, control cruzado de rutas del PDF
+- Se verificó que `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` apuntan al mismo blob SHA; no son versiones distintas.
+- QA-VIS-049 confirma que PDF p.6 y Word Parte I p.7 contienen los cuatro temas en el mismo orden, pero su registro no explicita la numeración individual. Se mantiene abierta la diferencia observada entre HTML convertido y web sin atribuir prevalencia ni afirmar divergencia PDF/Word.
+- Auditoría observacional; sin cambios productivos. M1 sigue abierto y M2 bloqueado.

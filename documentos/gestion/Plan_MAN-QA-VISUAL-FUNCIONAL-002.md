@@ -347,3 +347,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se confirma correspondencia temática, pero la numeración/jerarquía no es idéntica. Pendiente cotejar PDF y Word vigentes antes de atribuirlo a una versión u otra.
 - Páginas 5–8 del HTML no contienen imágenes de contenido; p.9 tiene cuatro GPS rotulados, material de Parte II.
 - Solo registro de hallazgo; sin correcciones de código ni contenido.
+
+
+### Control de versiones de QA-VIS-053 (2026-12-07)
+- Se verificó que las dos rutas del PDF consolidado tienen el mismo blob SHA; no existe evidencia de dos PDF diferentes.
+- La evidencia ya registrada de PDF p.6 y Word Parte I p.7 confirma temas y secuencia, pero no documenta la numeración individual. La diferencia numérica se mantiene entre HTML convertido y web, sin decidir cuál jerarquía prevalece.
+- No modificar código ni contenido; M1 continúa abierto y M2 sigue bloqueado.
