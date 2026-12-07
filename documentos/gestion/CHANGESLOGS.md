@@ -2473,3 +2473,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Word Parte VII p.22–23 explica seguir el cable del botón de pánico hasta el arnés GPS; la web solo indica que puede ayudar a localizarlo. Omisión parcial registrada.
 - M9 queda cerrado observacionalmente. M10 inicia con investigación de fabricantes, glosario y control documental.
 - Artefactos: web 16114372972 (SHA-256 59ad863d2f36a16ad3581dc92bdf8fdd61a969d183bc4e6421729555cf5d40f3); Word 16116056979 (SHA-256 c90f361c7db155ea5e214e0ff015e7c366eb8aa1e122d3741c1fc34e73363dc6).
+
+
+## 2026-12-07 — QA-VIS-079: M10 cerrado y M11 iniciado
+- Renderizados índices PDF/HTML 66–73 y 94–98 como contexto (13 páginas) y web M10 en cuatro viewports.
+- Cinco acordeones, cero imágenes, cero overflow y cero errores JS/consola. Sticky se superpone en móvil/tablet; el glosario ocupa 4466 px a 360 px.
+- Los índices PDF renderizados corresponden a contenido M7 y no respaldan directamente M10. No se identificó DOCX/PDF específico para fabricantes, glosario o control documental.
+- M10 queda cerrado con alcance limitado por ausencia de fuente directa. M11 inicia con las fuentes dedicadas GPS Tracker ST.pdf y GPS Tracker ST.docx.
+- Artefacto M10 16114089500, SHA-256 69522a2e7f3aabc748fd3f2f9ef3c0dc86ead98189583f7004d837f64f519144.

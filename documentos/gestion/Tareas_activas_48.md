@@ -8,7 +8,7 @@
 
 ### Estado
 - **M1–M9: CERRADOS** mediante QA-VIS-055, 070, 072, 073, 074, 075, 076, 077 y 078.
-- **M10: EN CURSO.** Fabricantes, glosario y control documental.
+- **M10: CERRADO — QA-VIS-079 (alcance limitado por ausencia de fuente directa).** Fabricantes, glosario y control documental.
 
 ### Fuentes y alcance M10
 - **Web:** modulos/modulo10.html.

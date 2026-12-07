@@ -504,3 +504,8 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - 9.3 coincide sustancialmente con la lista de modelos restringidos de Word Parte VI. 9.4/9.5 son versiones ampliadas de M6 §§6.6–6.7; conservan detalle específico y el umbral de un mes/REC.
 - La web no reproduce el método completo del botón de pánico de Word Parte VII pp.22–23 (seguir el cable hasta el arnés GPS).
 - M10 es la siguiente etapa: fabricantes, glosario y control documental. Fuentes específicas aún por localizar; índices PDF 66–73 y 94–98 son contexto, no atribución directa.
+
+
+## Cierre M10 y apertura M11 (2026-12-07)
+- M10 queda CERRADO mediante QA-VIS-079 con alcance limitado: se renderizó web y PDF/HTML contextual 66–73/94–98, pero esos índices corresponden a M7 y no son fuente directa de fabricantes/glosario/control documental. No se identificó DOCX/PDF específico para M10.
+- M11 es la siguiente etapa: cotejar modulos/modulo11.html con GPS Tracker ST.docx y GPS Tracker ST.pdf, incluyendo diagramas, pines, imágenes, independencia del ST-907 y pruebas.

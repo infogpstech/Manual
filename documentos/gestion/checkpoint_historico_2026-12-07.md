@@ -338,3 +338,21 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MICROFONO-PARLANTE-071 (2026-12-07)
+- QA-VIS-065: cotejo de M2 2.3.3–2.3.4 con fuente pp.10–14. Se documenta omisión de pinout específico de micrófono, diferencia en requisito de invisibilidad y redacción ampliada de autorización/confidencialidad; parlante conserva las cuatro asignaciones de conductores/pines y criterios principales de ubicación.
+- No se modificó HTML/CSS/JS ni recursos. M2 continúa en auditoría.
+
+
+
+
+
+
+
+
+
+
+
+
+

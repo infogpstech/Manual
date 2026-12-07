@@ -1665,7 +1665,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificar lista de modelos, desinstalación y reactivación.
 - [x] Registrar omisión parcial del método del botón de pánico y solapamiento complementario M6/M9.
 
-## M10 — preparación
-- [ ] Localizar fuentes PDF/Word específicas de fabricantes, glosario y control documental.
-- [ ] Renderizar fuente contextual y web M10 a 360/390/768/1366 px.
-- [ ] Verificar contenido, precisión, referencias y control de versiones.
+## M10 — QA-VIS-079 (cerrado)
+- [x] Renderizar índices PDF/HTML contextuales 66–73 y 94–98.
+- [x] Renderizar M10 web a 360/390/768/1366 px y expandir cinco acordeones.
+- [x] Confirmar ausencia de imágenes y cero errores/overflow.
+- [x] Registrar falta de fuente directa para fabricantes, glosario y control documental.
+
+## M11 — preparación
+- [ ] Renderizar GPS Tracker ST.pdf y GPS Tracker ST.docx.
+- [ ] Comparar contenido, diagramas, pines, imágenes y cableado con modulos/modulo11.html.
+- [ ] Renderizar M11 en cuatro viewports y expandir tres acordeones.

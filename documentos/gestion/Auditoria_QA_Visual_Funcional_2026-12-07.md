@@ -1565,3 +1565,14 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Fuentes no localizadas:** no se encontró en los Word consultados un desarrollo de parabrisas térmicos/malla metálica. La evidencia PDF/HTML 100–108 corresponde al contexto M6 «Desinstalación y reactivación», no se atribuye como fuente de 9.2.
 - **Estado:** M9 queda CERRADO en fase observacional. Hallazgos abiertos para decisión posterior: 9.2 incompleto/no trazado; completar el método del botón de pánico y figura; revisar solapamiento editorial M6/M9 sin borrar el detalle específico. No se modificó contenido productivo.
 
+
+
+### QA-VIS-079 — M10, render visual y revisión de trazabilidad (2026-12-07)
+- **Fuentes contextuales renderizadas:** HTML/PDF índices 66–73 y 94–98 (13 páginas, 918×1188 px). **Web:** modulos/modulo10.html. No se identificó Word fuente específico para fabricantes, glosario o control documental.
+- **Ejecución:** workflow run 47945151004, job render-m10 completado. Artefacto web/contextual 16114089500, SHA-256 69522a2e7f3aabc748fd3f2f9ef3c0dc86ead98189583f7004d837f64f519144.
+- **Métricas web:** cuatro viewports 360×800, 390×844, 768×1024 y 1366×900; cinco acordeones expandidos; 0 imágenes (M10 no contiene etiquetas img); 0 rotas, 0 overflow horizontal, 0 errores JavaScript/consola y 0 solicitudes fallidas.
+- **Responsive:** sticky «Contenido» se superpone al encabezado 10. Fabricantes en 360/390/768 px; no aparece en 1366 px. El texto justificado se parte con guiones en columnas estrechas, especialmente en 360 px. El glosario 10.4 es extenso (panel 4466 px en 360; 4044 px en 390), pero no genera overflow. No se detectaron imágenes que auditar en este módulo.
+- **Trazabilidad:** los índices 66–73 y 94–98 corresponden a contenido técnico de relés, corte de ignición/BCM, motocicletas, documentación y monitoreo (bloques M7), no constituyen fuente directa de los apartados 10.1–10.5. No se atribuyen como respaldo de fabricantes, glosario o control documental.
+- **10.1–10.3:** las indicaciones VAG, Toyota/Lexus y BMW/Mini están redactadas como precauciones generales y remiten a documentación oficial/modelo específico. No se encontraron fuentes de fabricante que permitan validar ejemplos concretos, diagramas o particularidades; no generalizar.
+- **10.4–10.5:** glosario y control documental se encuentran presentes en web, pero no hay una fuente DOCX/PDF específica identificada para cotejar definiciones, lista completa de términos ni reglas de versión. Mantener como contenido sin trazabilidad documental confirmada, no como omisión de contenido fuente.
+- **Estado:** M10 queda CERRADO en fase observacional con alcance limitado por ausencia de fuente directa. No se modificó contenido productivo.
