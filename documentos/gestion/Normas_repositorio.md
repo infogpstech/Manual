@@ -99,3 +99,19 @@ La prioridad del trabajo es completar e integrar el contenido pendiente de los d
 - La presentación responsive debe evitar el desbordamiento y el desplazamiento horizontal de la página o del grupo de imágenes. En móvil, las imágenes deben reducirse proporcionalmente y disponerse según el flujo original, normalmente una debajo de otra cuando así aparecen en la fuente; nunca forzar una fila horizontal desplazable para mostrar varias figuras.
 - La revisión de fidelidad debe comparar directamente la página/fragmento original con la previsualización del módulo en escritorio y móvil. Comprobar tamaño relativo, alineación, separación, orden, ubicación junto a su explicación y ausencia de recortes o scroll horizontal.
 - Si el diseño web no puede reproducir exactamente una dimensión física de página, conservar la relación de tamaño y la jerarquía visual relativas del original, sin inventar una composición nueva. Registrar la limitación en auditoría y no marcar la migración visual como completa hasta verificarla.
+
+
+## Norma específica — auditoría visual comparativa del manual (2026-12-07)
+
+La auditoría visual comparativa del manual web frente a los documentos fuente PDF y Word es una fase de observación, cotejo y registro. **No es una fase de corrección, implementación ni desarrollo.**
+
+- Comparar el manual web renderizado, apartado por apartado, con la sección correspondiente de los PDF y documentos Word fuente.
+- Revisar presencia y ausencia de contenido, orden, ubicación, alineación, dimensiones y proporciones relativas, legibilidad y correspondencia de textos, imágenes, iconos, tablas, diagramas, advertencias y demás elementos visuales.
+- Distinguir fotografías, capturas, diagramas e imágenes didácticas de iconos funcionales o decorativos. No clasificar un icono como imagen fuente ni exigir que se reproduzca como fotografía.
+- Registrar cada diferencia, omisión, alteración, duplicación o ampliación en el archivo único de auditoría, indicando ubicación en el manual web, referencia precisa al documento fuente y descripción objetiva del hallazgo.
+- No modificar HTML, CSS, JavaScript, imágenes, recursos, estructura, estilos ni contenido del manual durante esta fase. No aplicar correcciones, no implementar ampliaciones y no crear cambios productivos derivados de los hallazgos.
+- La inspección de código, DOM o estructura no sustituye la comparación visual del contenido renderizado. Si no se puede acceder a la vista real del manual, registrar la comprobación visual como pendiente; no declararla aprobada ni inferir su resultado.
+- No alterar ni corregir los documentos PDF o Word fuente.
+- Continuar sistemáticamente con el siguiente apartado una vez registrado el actual. Al terminar el recorrido, consolidar los hallazgos para una fase posterior de corrección, que requiere autorización expresa del responsable.
+- Los hallazgos pueden describir una corrección recomendada para orientar la fase posterior, pero esa recomendación no autoriza a ejecutarla durante la auditoría.
+
