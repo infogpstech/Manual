@@ -394,3 +394,9 @@
 - Navegación HTML M1: botón Contenido, índice global `manual-toc`, retorno al índice principal, acordeones 1.1–1.4 y retorno al inicio. La interacción/destino real del índice queda pendiente de prueba funcional.
 - Los párrafos 109–182 de Parte I no tienen figuras fuente en el inventario; por ello no hay medidas/proporciones fuente para comparar en ese bloque. La comparación visual fuente-web sigue pendiente; M1 abierto; M2 bloqueado.
 - No se modificó el manual ni documentos fuente.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-SOURCE-REPO-AVAILABLE (2026-12-07)
+- El árbol Git recursivo confirma los originales: `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf` (13,957,866 bytes; blob 2fb4f9e24421a53108803d5e1a4c140c560a8def); Word Parte I `documentos/fuentes/Manual Borrador_parte I.docx` (2,213,477 bytes; blob 49f85292df0ae2eabe6e7ec538f9025ef462ce84).
+- La anotación anterior de búsqueda sin resultados en Library solo aplica a esa biblioteca, no al repositorio. La limitación es descargar/renderizar los binarios desde la conexión actual, no la ausencia de fuentes.
+- Continúa pendiente render PDF pp.5–8 y páginas Word Parte I párrs.109–182. Buscar alternativa local/automatizada sin pedir intervención y sin modificar fuentes/manual.
