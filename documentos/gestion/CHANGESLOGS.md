@@ -1849,3 +1849,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró cobertura existente para varios candidatos POSIBLE_OMISION.
 - image28 se confirmó equivalente a la fotografía Yamaha WR155 ya publicada; no se añadió un duplicado.
 - No se modificó código, contenido de módulos ni assets.
+
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-V-001 (cierre POSIBLE_OMISION)
+- Se clasificaron 24/24 candidatos frente a M1/M2/M3/M4/M7.
+- No se confirmó omisión textual que requiera cambio HTML; image28 se clasificó como equivalente visual a la imagen Yamaha WR155 existente.
+- Se documentaron restricciones para no generalizar cortes, selección de fusibles/relés ni fuentes informales.

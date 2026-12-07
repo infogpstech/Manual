@@ -28,3 +28,13 @@
 - image28 fue inspeccionada: coincide visualmente con la imagen Yamaha WR155 ya publicada en M7; se mantiene una sola copia.
 - No se confirmó una omisión textual nueva en esta pasada; no se modifica HTML ni assets.
 - Próximo: cotejar texto fuente exacto de los bloques abiertos y completar la clasificación de los 24 candidatos.
+
+
+
+## Cierre del lote POSIBLE_OMISION
+- [x] Cotejar los 24 textos candidatos contra los módulos destino.
+- [x] Clasificar bloques 52–54, 81–82, 88, 97, 104, 105, 108 y 112.
+- [x] Confirmar equivalencia visual image28 con el recurso Yamaha WR155 existente; no duplicar.
+- [x] Retener instrucciones genéricas de corte/selección de circuito y fuentes informales que no sustituyen documentación OEM.
+- **Resultado:** no se confirma omisión textual que requiera modificar HTML en este lote.
+- **Siguiente:** revisar los 70 candidatos REVISAR_PARAFRASIS por lotes, priorizando posibles pérdidas de matiz, condición o secuencia operativa.

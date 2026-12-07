@@ -2187,3 +2187,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Contrastar en HTML los bloques de pulso negativo, Push Start, bomba, fusilera, continuidad, estribo, Sleep Mode, nomenclatura y verificación final.
 - [ ] Cotejar el texto fuente exacto de los bloques 52–54, 81–82, 88, 97, 108 y 112.
 - **Estado:** revisión parcial; sin cambios de contenido por ausencia de omisiones confirmadas.
+
+
+
+### MAN-PARIDAD-PARTE-V-001 — cierre de POSIBLE_OMISION (2026-12-07)
+- [x] Revisar y clasificar los 24 candidatos POSIBLE_OMISION frente a M1/M2/M3/M4/M7.
+- [x] Confirmar que las instrucciones de bomba, fusilera, continuidad, estribo, señales de cierre, EPC, ignición y motocicletas están cubiertas o retenidas justificadamente.
+- [x] Confirmar que image28 es equivalente visual a `m7_moto_kill_switch_arnes.png`; no duplicar.
+- [x] Excluir afirmaciones universales sobre líneas que impiden el arranque, selección de fusible/relé y cortes en puntos arbitrarios.
+- [ ] Revisar los 70 candidatos REVISAR_PARAFRASIS y 28 PROBABLEMENTE_PRESENTE.
+- **Estado:** primer lote POSIBLE_OMISION cerrado; paridad textual de Parte V continúa abierta.

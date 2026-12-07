@@ -73,3 +73,23 @@ La inspección de los módulos actuales permite cerrar provisionalmente estos pu
 - **Bloque 105:** image28 se inspeccionó y se determinó equivalente a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155; no duplicar.
 
 **Pendientes de cotejo exacto:** bloques 52–54, 81–82, 88, 97, 108 y 112. El bloque 105 queda resuelto por equivalencia visual. No se migran pruebas de corte con motor en marcha ni asignaciones genéricas sin diagrama OEM.
+
+
+
+## Cierre del triage de los 24 candidatos POSIBLE_OMISION — 2026-12-07
+
+Se contrastaron los textos fuente exactos del artefacto `word_html_parity.tsv` con el contenido HTML vigente y sus secciones relacionadas:
+
+- **Bloques 52–53:** corresponden a identificar qué conductor pierde alimentación y cuál vuelve a energizarse al desbloquear. M7 §7.2.2 ya contempla la verificación de doble estado y la identificación mediante diagrama; la fuente no autoriza un corte por sí sola. **Cubierto; no duplicar.**
+- **Bloques 54 y 82:** advertencia EPC/testigos y posibles códigos almacenados. M7 explica testigos EPC/avería y remite al diagnóstico autorizado. **Cubierto.**
+- **Bloque 81:** la fuente sugiere recurrir a comunidades técnicas cuando no hay diagramas públicos. M7 exige documentación del modelo y detener la intervención si no existe diagrama fiable. **No migrar la sugerencia de fuentes informales como sustituto OEM.**
+- **Bloque 88:** la fuente afirma que cualquiera de las líneas mencionadas puede impedir el arranque. La capacidad depende del circuito y arquitectura exactos. **Retenido; no publicar como regla universal.**
+- **Bloque 97:** verificación de comportamiento antes de intervenir. M7 prohíbe cortes exploratorios y exige identificación inequívoca y método autorizado. **Cubierto por restricción vigente.**
+- **Bloque 104:** verificación del conductor antes del corte. M4 y M7 exigen validar función, comportamiento y compatibilidad antes de cualquier intervención. **Cubierto.**
+- **Bloque 108:** acceso a cableado en motocicletas de alta cilindrada. M7 ya describe desmontaje condicionado de tanque, paneles y asientos según el modelo. **Cubierto.**
+- **Bloque 112:** métodos alternativos en motocicletas de sistema básico. M7 ya contempla ignición, Kill Switch, Shock y EFI, sujetos a diagrama y variante exactos. **Cubierto; no duplicar.**
+- **Bloque 105 / image28:** la extracción visual confirmó equivalencia con `assets/images/m7_moto_kill_switch_arnes.png`, que ya está integrada y contextualizada como Yamaha WR155. **No duplicar.**
+
+Los demás candidatos se mantienen según el contraste registrado: M7 cubre nomenclaturas, acceso a fusilera, continuidad únicamente con circuito desenergizado y procedimiento OEM, recorrido del arnés por estribo, restricciones de bomba, y tiempo orientativo de apagado; M2 documenta la salida negativa sostenida; M4/M7 cubren Push Start y alternativas. No se incorpora la instrucción de cortar en cualquier punto accesible, seleccionar genéricamente fusible/relé, ni intervenir líneas sin diagrama.
+
+**Resultado final del lote:** 24/24 candidatos clasificados; ninguna omisión textual confirmada que requiera nuevo cambio de HTML. La figura image28 se resuelve por equivalencia visual. Se preservan las restricciones de seguridad y compatibilidad OEM.

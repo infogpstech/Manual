@@ -2105,3 +2105,14 @@
 - Comparación visual: equivalente a `assets/images/m7_moto_kill_switch_arnes.png`, ya contextualizada como Yamaha WR155; no se duplica.
 - Contraste HTML: M7 ya cubre pulso negativo condicionado al esquema, restricciones de bomba, acceso posterior, continuidad con circuito desenergizado, recorrido por estribo y nomenclatura IG/IGN; M4 cubre límites Push Start y verificación final.
 - Pendiente cotejo exacto de bloques 52–54, 81–82, 88, 97, 108 y 112. Sin cambios en módulos en esta pasada.
+
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — cierre POSIBLE_OMISION (2026-12-07)
+- HEAD de referencia: `1a8d6f32d5135435ab5156d9d7538847eeffef17`; `main` permanece intacta.
+- Se completó el contraste individual de 24/24 candidatos POSIBLE_OMISION de Parte V.
+- No se confirmó una omisión textual nueva que requiera cambio de HTML.
+- image28 (Yamaha WR155) coincide visualmente con `m7_moto_kill_switch_arnes.png` ya publicada; no se duplica.
+- Se mantienen bloqueadas las instrucciones universales de corte en punto arbitrario, selección genérica de fusible/relé y uso de fuentes informales como sustituto OEM.
+- M7 ya cubre condiciones de continuidad con circuito desenergizado, advertencias EPC, bomba, estribos y motocicletas; M2/M4 cubren salida negativa, Push Start y verificación de funciones.
+- Próxima actividad: revisar por lotes los 70 candidatos REVISAR_PARAFRASIS, seguido de 28 PROBABLEMENTE_PRESENTE. Priorizar brechas reales y no modificar texto que ya conserva el sentido de la fuente.
