@@ -1563,3 +1563,14 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparar modelos, pines, botón de pánico y periféricos; actualizar trazabilidad sin duplicar QA-VIS-057/059/061/066/068.
 - [x] Registrar solapamiento del botón sticky «Contenido» con encabezado 2.3.6 en móvil/tablet.
 - [ ] Corregir el solapamiento y las diferencias visuales registradas en fase posterior autorizada; no modificar durante auditoría.
+
+
+## M3 — QA-VIS-071, evidencia visual renderizada
+- [x] Renderizar fuente HTML/PDF pp.20–35 (16 páginas) y Word Parte II, párrafos 155–259 (páginas Word 6–15).
+- [x] Capturar manual web M3 en 360, 390, 768 y 1366 px, con acordeón principal expandido.
+- [x] Verificar 38 imágenes cargadas, cero rotas, cero alt ausentes, tres alt vacíos decorativos, cero overflow y cero errores JS/consola.
+- [x] Revisar sección de baterías: las dos fotografías reales están en imagen compuesta; cerrar QA-VIS-013 y mantener diferencia de orden QA-VIS-042.
+- [x] Registrar solapamiento sticky y tarjetas estrechas en móvil (QA-VIS-071).
+- [ ] Resolver técnicamente secuencia Smart Key/voltaje con responsable/fabricante (QA-VIS-011/012).
+- [ ] Verificar si las imágenes de ráchet, llaves métricas, palanca y relé pertenecen a M3 o a M4/M5.
+- [ ] Corregir responsive y orden editorial en una fase autorizada posterior.

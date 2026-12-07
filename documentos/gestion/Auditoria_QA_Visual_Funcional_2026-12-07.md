@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 CERRADO (QA-VIS-070). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 CERRADO (QA-VIS-070); M3 EN CURSO (QA-VIS-071). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-070.
+- **Última actualización:** 2026-12-07 — QA-VIS-071.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1469,3 +1469,19 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Evidencia:** workflow run 47936007594; artefacto web qa-visual-render-m2-6, ID 16112901093, SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed. Artefacto Word indicado arriba. Ambos jobs completados.
 - **Alcance/límite:** se cotejó fuente HTML/PDF en páginas relevantes y Word Parte I en páginas 10–15 identificadas por el plan. Para botón de pánico y periféricos se utilizó el render de manual.html; no se afirma render Word independiente de esas páginas.
 - **Estado:** inspección visual M2 CERRADA. Hallazgos QA-VIS-057/059/061/063/065/066/068/070 permanecen para fase posterior autorizada. No se modificaron HTML/CSS/JS, contenido ni recursos productivos.
+
+
+### QA-VIS-071 — M3, inspección visual renderizada y revalidación de hallazgos (2026-12-07)
+- **Fuentes renderizadas:** HTML/PDF páginas 20–35 (16 páginas, 918×1188 px); Word Parte II páginas 6–15 (10 páginas, 1102×1426 px), correspondientes a párrafos 155–259. **Web:** modulos/modulo3.html.
+- **Ejecución:** workflow run 47937089125, ambos jobs completados. Artefacto web ID 16111408977, SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5. Artefacto Word ID 16112502131, SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6.
+- **Métricas web:** cuatro viewports (360×800, 390×844, 768×1024, 1366×900); un acordeón principal expandido; 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos correspondientes a iconos decorativos de advertencia, 0 overflow horizontal, 0 errores JavaScript y 0 errores de consola.
+- **Responsive:** el control sticky «Contenido» se superpone al encabezado 3.1.6.1 en 360, 390 y 768 px; no se muestra ni se solapa en 1366 px. Las tarjetas de pasos de procedimiento conservan dos columnas en móvil; la columna de texto queda excesivamente estrecha y, cuando el paso no tiene imagen (Smart Key), se reserva igualmente una columna de medios vacía. El resultado son líneas muy cortas, división silábica y tarjetas innecesariamente altas, especialmente a 360 px.
+- **Galerías horizontales:** los grupos de imágenes de materiales, inspección y voltaje se desplazan horizontalmente y muestran indicación para deslizar; no generan overflow del documento. En móvil solo se ve parte de la imagen hasta desplazar el contenedor, comportamiento que debe conservar una indicación clara.
+- **Orden del procedimiento:** la fuente PDF pp.23–32 sitúa aproximación/saludo, identificación, aseguramiento del área, inspección interior/exterior y reporte al cliente antes del bloque de baterías/voltaje de pp.33–34. La web antepone aseguramiento del área al saludo, mueve la identificación después de la inspección visual y coloca baterías/voltaje/selección de relé antes de inspección interior/exterior y reporte. Se confirma la diferencia de secuencia de QA-VIS-010; el saludo repetido en infografía y texto también aparece en la fuente, por lo que no se atribuye como duplicación exclusiva de la web.
+- **Smart Key (QA-VIS-011):** Word Parte II p.13 indica una pulsación en el texto, mientras el esquema muestra una secuencia distinta; la web evita fijar un número universal y remite a las indicaciones del fabricante. Diferencia confirmada, pendiente de validación técnica, no corregir por inferencia.
+- **Voltaje (QA-VIS-012):** PDF p.34 recomienda interpretar el brillo del probador de línea; la web desaconseja inferir voltaje por brillo y remite al multímetro. Las dos fotos del probador de línea de la fuente no están en M3 web; la web muestra tablero, toma de encendedor y accesorio 12/24 V. Se registra como diferencia de seguridad/técnica que requiere aprobación del responsable/fabricante.
+- **Baterías (QA-VIS-013):** se cierra la afirmación de ausencia de fotografías. M3 sí referencia m1_inspeccion_de_vehiculo_8.png, una imagen compuesta que contiene las dos fotografías reales (serie y paralelo), además de los dos diagramas separados. La imagen compuesta puede requerir desplazamiento horizontal en móvil.
+- **Baterías (QA-VIS-042):** el material está presente, pero cambia el orden: la fuente PDF p.33 y Word Parte III p.4 presentan primero los diagramas (serie y paralelo) y después las fotografías; la web presenta primero la imagen compuesta de fotografías y luego los diagramas, además en orden paralelo/serie. Mantener la diferencia para decisión editorial; no registrar como ausencia de imágenes.
+- **Herramientas (PDF p.20):** las imágenes web m1_inspeccion_de_vehiculo_1–3 cubren cinta aislante, fajillas, cinta doble cara, terminales y pegamento. La fuente también muestra llave de ráchet, juego de llaves métricas, palanca saca-seguro y relé, sin una imagen equivalente identificada en M3. Como esos elementos pueden pertenecer al módulo de herramientas/relés, dejar pendiente la verificación cruzada con M4/M5 antes de clasificar como omisión definitiva.
+- **Límite de módulo:** PDF p.35 introduce selección de relé y tipos de cable; la web M3 incluye un texto de selección de relé, mientras el detalle de tipos de cable corresponde a la transición hacia el módulo eléctrico siguiente. No ampliar el alcance de M3 sin cotejar M4.
+- **Estado:** M3 continúa EN CURSO. Se completó el render y la comparación inicial, pero quedan pendientes la revisión de secuencia, la validación técnica Smart Key/voltaje y la asignación cruzada de imágenes de herramientas/relé. No se modificó código, contenido ni recursos productivos.

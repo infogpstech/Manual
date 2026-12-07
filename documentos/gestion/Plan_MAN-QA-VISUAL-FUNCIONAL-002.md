@@ -451,3 +451,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se confirma responsive sin overflow horizontal, carga correcta de 21 imágenes y cuatro acordeones expandidos. Se registra el solapamiento sticky del control «Contenido» con el encabezado 2.3.6 en móvil/tablet.
 - Los hallazgos permanecen en la auditoría única y no se corrigen durante esta fase.
 - Siguiente módulo: M3, fuente PDF pp.20–35 y DOCX Parte II, con QA-VIS-010–013 y QA-VIS-042 como antecedentes a revalidar.
+
+
+## Avance M3 — evidencia inicial QA-VIS-071 (2026-12-07)
+- Se renderizaron PDF/HTML pp.20–35, Word Parte II párrafos 155–259 (páginas 6–15) y manual web M3 en 360, 390, 768 y 1366 px.
+- Resultados técnicos de render: 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow horizontal y 0 errores JS/consola.
+- QA-VIS-013 se cierra: las fotografías reales de baterías sí están en la imagen compuesta. QA-VIS-042 permanece por el orden de fotografías/diagramas.
+- M3 sigue abierto por diferencias de secuencia, Smart Key/voltaje, orden de medios, herramientas/relé y defectos responsive.

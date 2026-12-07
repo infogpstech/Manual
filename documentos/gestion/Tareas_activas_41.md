@@ -26,6 +26,14 @@
 - QA-VIS-013: fotografía fuente de baterías reales en serie/paralelo ausente en M3.
 - QA-VIS-042: correspondencia y ubicación editorial de figuras de baterías; las fuentes PDF/DOCX ya se renderizaron, pero debe cotejarse el destino y la presentación web M3.
 
+### Evidencia obtenida — QA-VIS-071 (2026-12-07)
+- Render HTML/PDF pp.20–35: 16 páginas, 918×1188 px.
+- Render Word Parte II, párrafos 155–259: páginas 6–15, 1102×1426 px.
+- Render web M3: 360, 390, 768 y 1366 px; 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
+- Hallazgos confirmados: sticky «Contenido» cubre 3.1.6.1 en móvil/tablet; tarjetas de pasos demasiado estrechas en 360/390; secuencia de recepción/identificación/baterías difiere de fuente; fotos de baterías sí están presentes en imagen compuesta y QA-VIS-013 se cierra; orden de fotos/diagramas difiere (QA-VIS-042).
+- QA-VIS-011/012 siguen pendientes de validación técnica. Las imágenes de ráchet, llaves métricas, palanca y relé de fuente p.20 requieren verificación cruzada con M4/M5.
+- Workflow run 47937089125; artefacto web 16111408977 (SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5); Word 16112502131 (SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6).
+
 ### Próximos pasos
 1. Inspeccionar modulos/modulo3.html, assets/css/style.css, recursos y navegación antes de cualquier cambio.
 2. Localizar las páginas físicas exactas del PDF y los párrafos/páginas Word Parte II; renderizar únicamente las páginas pertinentes.

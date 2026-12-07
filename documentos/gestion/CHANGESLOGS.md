@@ -2405,3 +2405,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró que 2.4 CAN/LIN no tiene sección fuente equivalente identificada; la fuente solo contiene menciones aisladas de CAN/BCM en otros contextos.
 - Artefactos: run 47936007594; web ID 16112901093 (SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed); Word ID 16111492718 (SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84).
 - M2 queda cerrado en fase observacional. No se modificó código, contenido ni recursos productivos; las correcciones quedan para fase posterior autorizada.
+
+
+## 2026-12-07 — QA-VIS-071: evidencia renderizada inicial de M3
+- Se renderizaron 16 páginas del HTML convertido del PDF (pp.20–35) y Word Parte II (párrafos 155–259, páginas Word 6–15).
+- Se capturó M3 web a 360, 390, 768 y 1366 px. Los 38 recursos de imagen cargaron, sin errores JS/consola ni overflow; tres alt vacíos son iconos decorativos de advertencia.
+- Se confirmó que las fotografías reales de baterías están presentes en una imagen compuesta; se cierra la ausencia reportada en QA-VIS-013. Se mantiene QA-VIS-042 por el orden distinto de fotografías y diagramas.
+- Se registraron el solapamiento sticky con 3.1.6.1, las tarjetas de procedimiento estrechas en móvil y diferencias de secuencia/voltaje/Smart Key.
+- Workflow run 47937089125; web ID 16111408977, SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5; Word ID 16112502131, SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6.
+- M3 permanece en curso; no se modificó código, contenido ni recursos productivos.

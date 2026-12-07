@@ -111,3 +111,18 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-ELECTRONICA-VISUAL-057 (2026-12-07)
+- HEAD previo verificado: 1130c49c701a8ea1918906c9505b201eb3214325; `main` permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9. Solo se actualiza la rama de trabajo.
+- QA-VIS-050: cotejados visualmente los renders PDF pp.32–33, Word Parte III/VI/VII indicados en el informe y captura web M1 390 px (con referencia a 1440 px). Se revisaron las imágenes PNG completas de fuente y los tramos 1.2.1–1.2.10 de la captura web.
+- La sección 1.2 web es una síntesis conceptual ampliada; las fuentes de batería, fusibles, relés, arnés, alimentación y alternador pertenecen a procedimientos concretos. No se trasladan ni se declaran omitidas en M1 por similitud temática. Queda pendiente comprobar su paridad en los módulos de destino.
+- QA-VIS-033 se mantiene confirmado: tabla 1.2.10 móvil con palabras fragmentadas, columnas comprimidas/filas altas y aviso de desplazamiento sin scroll interno real.
+- QA-VIS-024/025/033/034 y Beta manual permanecen abiertos. M1 no se cierra; M2 sigue bloqueado por secuencia.
+- Sin cambios en HTML/CSS/JS, imágenes ni documentos fuente. Auditoría visual observacional; evidencia reutilizada desde `qa-source-render-m1-electrical.zip` y `qa-visual-manual-m1.zip`.
+- Siguiente prioridad: continuar cotejo visual M1 y cerrar los hallazgos abiertos con evidencia directa; después verificar manualmente la interfaz cuando haya navegador real. No iniciar M2.
+
+
+
+
+
