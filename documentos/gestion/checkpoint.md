@@ -1918,3 +1918,11 @@
 - Dos figuras originales por inspeccionar: image34.png (998,173 bytes; SHA-256 `3cd143097b273cb310b0b3bec7cfd439eaca4874274f17470079cf67ed53080f`) e image36.png (702,303 bytes; SHA-256 `83fd187790f3114fe0bed1dddabea66bf84fe6fec4fa9c811db87f573b1796d4`).
 - M7 no contiene actualmente los textos «20 cm» ni «Ford Escape 2013»; no se modifica M7 en esta fase.
 - Próximo: extracción selectiva, inspección visual de los dos binarios y cotejo de duplicados antes de integrar.
+
+
+## MAN-CP-MAN-PARTE-IV-IGNITION-CUT-001 — extracción selectiva preparada (2026-12-07)
+- Commit documental de auditoría/plan: `ef67f65a7bc4cecccaa9fc8a70e4f306b5c348e8`.
+- Backup exacto del workflow previo: blob `0b5b8f4c03938820d3ffc439a744e36605deb2e8`.
+- Se añade una extracción de solo dos PNG originales de Parte IV; valida SHA Git del DOCX, tamaño, SHA-256 y contexto OOXML antes de publicar el artefacto.
+- No se modifica M4/M7 ni se integran imágenes en esta fase.
+- Próximo: revisar el artefacto selectivo, confirmar contenido/duplicados y definir integración mínima.

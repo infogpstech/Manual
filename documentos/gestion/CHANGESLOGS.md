@@ -1743,3 +1743,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registran dos brechas textuales en M7: distancia de 20 cm desde el conector y ejemplo Ford Escape 2013–2019.
 - Se identifican dos figuras originales de Parte IV por tamaño y SHA-256; su inspección visual queda pendiente.
 - No se modifica M4 ni M7 durante esta fase.
+
+
+## 2026-12-07 — extracción selectiva de figuras Parte IV
+- Workflow actualizado para extraer solo image34.png e image36.png, con validación del DOCX, bytes, SHA-256 y contexto de párrafo.
+- El artefacto de revisión es independiente del ZIP completo de fuentes.
