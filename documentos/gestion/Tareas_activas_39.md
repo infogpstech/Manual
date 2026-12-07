@@ -11,7 +11,7 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 
 ### Estado
 - **M1: CERRADO — QA-VIS-055.** Comparados introducción, presaberes, competencias, glosario, fundamentos 1.2.1–1.2.10 y HTML convertido páginas 5–9. Los hallazgos QA-VIS-001/002/003/004/024/025/029/032/033/034/041/044 y verificaciones Beta conservan sus estados individuales; no bloquean el cierre visual.
-- **M2: EN CURSO — QA-VIS-056–064.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
+- **M2: EN CURSO — QA-VIS-056–065.** Comparación visual de páginas fuente 9–13 y recursos web. Se detectó diferencia de agrupación/orden CalAmp/GMT100 y de acercamiento de etiquetas GV300; se identificaron equivalentes para conectores, mapa de pines, GV58 B1 y GV75W. Los PNG fuente manual009–manual013 fueron inspeccionados.
 - **Limitación M2:** no hay captura Chromium renderizada de M2 en la evidencia consultada. No afirmar posición final, escala CSS ni responsive. Continuar con DOCX/PDF y las secciones restantes para completar el cotejo.
 
 ### Próximos pasos
@@ -74,3 +74,11 @@ La auditoría visual consiste en comparar el manual web con las fuentes y regist
 - El bloque posterior a 2.3.1 recomienda medir antes de cortar, cortar en diagonal los conductores no usados y conservar longitud de reserva.
 - No se encontraron coincidencias ni variantes textuales en todo el HTML fuente convertido. Pendiente cotejo DOCX para descartar redacción alternativa.
 - Mantener el contenido sin cambios hasta completar la evidencia; M2 continúa en auditoría.
+
+
+### QA-VIS-065 — micrófono y parlante M2 2.3.3–2.3.4 (2026-12-07)
+- Fuente pp.10–11: micrófono rojo→pin 1 MICP; dorado→pin 2 AGND/cable gris línea negra. La web no conserva la asignación específica como referencia.
+- Fuente p.11 exige micrófono oculto/no visible y firmemente sujeto; web mantiene ubicación protegida y captación, pero suaviza la condición de invisibilidad.
+- Fuente p.12 limita comunicación del servicio al titular del contrato y establece discreción/confidencialidad. Web añade representante formalmente autorizado, personal autorizado y «normativa aplicable»; cotejar con norma editorial vigente.
+- Parlante: las cuatro conexiones fuente (rojo/positivo, negro/GND, blanco/pin 9, azul/pin 10) y criterios principales de ubicación se conservan.
+- No modificar el manual durante auditoría; imágenes ya trazadas en QA-VIS-057/060.

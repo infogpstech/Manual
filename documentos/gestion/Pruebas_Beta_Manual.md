@@ -1519,3 +1519,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## M2 — QA-VIS-064, configuración de instalación estándar
 - [x] Buscar las indicaciones del bloque en todo el HTML fuente convertido; no se localizaron coincidencias.
 - [ ] Contrastar con el DOCX original de la parte correspondiente para confirmar si existe redacción equivalente no reproducida en el HTML convertido.
+
+
+## M2 — QA-VIS-065, micrófono y parlante
+- [x] Comparar asignación de micrófono (rojo→MICP pin 1; dorado→AGND pin 2) y registrar que M2 no la conserva como referencia específica.
+- [x] Comparar preparación/aislamiento de uniones, ubicación discreta y condiciones de confidencialidad del micrófono.
+- [x] Contrastar el texto de autorización del servicio con la norma editorial: titular del contrato/persona contratante indicada; no ampliar por iniciativa propia a terceros ni añadir requisitos legales.
+- [x] Confirmar las cuatro asignaciones del parlante (rojo/positivo, negro/GND, blanco/pin 9, azul/pin 10) y los criterios de ubicación.
+- [ ] Revisar en captura Chromium las posiciones, tamaños y correspondencia de las figuras fuente de estos periféricos; inventario de ausencias ya registrado en QA-VIS-057/060.

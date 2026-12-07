@@ -1,9 +1,9 @@
 # Auditoría QA visual y funcional — Manual
 
 - **ID:** MAN-QA-VISUAL-FUNCIONAL-002
-- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–064). La auditoría global continúa con los módulos restantes.
+- **Estado:** ABIERTA — M1 CERRADO dentro de su alcance auditado (QA-VIS-055); M2 EN CURSO (QA-VIS-056–065). La auditoría global continúa con los módulos restantes.
 - **Inicio:** 2026-12-07.
-- **Última actualización:** 2026-12-07 — QA-VIS-064.
+- **Última actualización:** 2026-12-07 — QA-VIS-065.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Alcance:** auditoría manual del manual web frente al manual fuente consolidado en PDF y sus siete documentos DOCX.
 - **Restricción:** no modificar HTML, CSS, JavaScript ni recursos productivos durante esta etapa.
@@ -1404,3 +1404,15 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - **Fuente consultada:** búsqueda en todo el HTML convertido `documentos/fuentes/manual/manual.html` de expresiones y variantes «tomar medidas precisas», «antes de cortar», «cortados en ángulo», «ángulo diagonal», «cables no utilizados», «longitud de reserva», «reserva de cable», «futuras expansiones» y «contactos accidentales». No se localizaron coincidencias.
 - **Resultado:** el bloque no tiene una correspondencia textual identificada en el HTML fuente consultado y aparece como apartado independiente entre botón de pánico y antena. Se registra como contenido añadido sin trazabilidad localizada, no como error técnico confirmado. Pendiente cotejo del DOCX fuente correspondiente para descartar una redacción alternativa no reproducida en el HTML convertido.
 - **Estado:** pendiente de evidencia Word; no eliminar ni reescribir durante auditoría.
+
+
+### QA-VIS-065 — cotejo de micrófono y parlante M2 2.3.3–2.3.4 (2026-12-07)
+- **Fuente:** HTML convertido, páginas impresas 9–14 (manual084.png–manual089.png), apartados «Servicio de Micrófono» y «Parlante». **Web:** `modulos/modulo2.html`, secciones 2.3.3 y 2.3.4.
+- **Micrófono — conexiones omitidas:** la fuente p.10 especifica cable rojo del micrófono al pin 1 (MICP) y cable dorado al pin 2 (AGND), correspondiente al cable gris con línea negra del arnés. La web indica identificar terminales mediante diagrama oficial y no inferir por color, pero no conserva la asignación fuente como referencia específica para GV300W/GV310LAU.
+- **Micrófono — preparación:** fuente p.10–11 recomienda soldadura con estaño y, si no es posible, empalme tipo «cola de rata», con aislamiento individual completo. La web menciona ambos métodos, pero condiciona su uso a procedimiento/estándar aprobado y no mantiene la recomendación fuente como instrucción directa. Se registra diferencia de formulación, no se determina aquí qué estándar debe prevalecer.
+- **Micrófono — ubicación:** la fuente p.11 recomienda esquina superior izquierda del parabrisas o panel central de la luz de cabina; exige que no quede visible, que permanezca oculto y firmemente sujeto. La web conserva las dos ubicaciones, pero formula el criterio como ubicación protegida y captación adecuada, sin reproducir con la misma claridad el requisito «NO debe quedar visible a simple vista».
+- **Micrófono — condiciones del servicio:** fuente p.12 indica que es funcionalidad adicional instalada únicamente a solicitud del cliente, exige discreción y confidencialidad, y limita la comunicación al titular del contrato, sin revelar instalación/ubicación a terceros. La web añade «representante formalmente autorizado», «personal autorizado» y referencia a «normativa aplicable», y formula la autorización de forma más amplia que la fuente. La norma editorial vigente exige coordinar exclusivamente con el titular del contrato o persona contratante indicada y no añadir requisitos/interpretaciones legales no presentes. Registrar como diferencia de alcance y terminología; no reinterpretar ni corregir durante auditoría.
+- **Parlante — conexiones:** fuente pp.12–13 identifica rojo a positivo, negro a GND, blanco a pin 9 (morado) y azul a pin 10 (morado con línea negra). La web conserva estas cuatro referencias y las limita correctamente como asignación específica que debe confirmarse para el modelo/revisión.
+- **Parlante — ubicación:** fuente pp.13–14 recomienda detrás de paneles plásticos, sujeto al bastidor/tubo metálico fijo del tablero, con propagación de sonido, sin interferir con piezas móviles ni acceso a diagnóstico/mantenimiento. La web conserva los criterios principales y añade precauciones de interferencia con airbags, dirección y pedales; estas ampliaciones se registran como añadidas, no como omisión.
+- **Imágenes:** la fuente de estos apartados contiene figuras/recursos gráficos asociados a antena, micrófono, parlante y sus conexiones. La ausencia de referencias a esas figuras en el HTML de M2 ya está registrada en QA-VIS-057/060; no duplicar hallazgos de inventario aquí.
+- **Estado:** discrepancias y preservación de contenido documentadas. Sin cambios productivos. La comparación se realizó con el HTML convertido y sus PNG de página; no se declara cotejo del DOCX original.

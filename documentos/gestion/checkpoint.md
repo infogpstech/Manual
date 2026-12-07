@@ -1,11 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-TRIGGER-CLEANUP-041 (2026-12-07)
-- Tras validar los renders de M1 Parte I y 1.2, se retiran del filtro push los disparadores por cambios en checkpoint y en el propio workflow. Mantener únicamente los cuatro archivos fuente PDF/DOCX relevantes (Manual Borrador.pdf y Partes I/III/VI/VII) para evitar repetir renders por commits documentales.
-- El flujo conserva `workflow_dispatch` para ejecuciones manuales desde GitHub Actions. Los cambios de normas, auditoría, tareas o checkpoint ya no lanzan automáticamente renderizaciones costosas.
-- Resultado de la última ejecución de render: run 47894752310 SUCCESS, ambos jobs y artefactos publicados. M1 abierto; M2 bloqueado.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-REPO-STATE-042 (2026-12-07)
 - Verificación final de ramas por GitHub API: rama de trabajo HEAD 6f663e3753f88c700d8604d3a40f6f6f4aa3742b; `main` HEAD 9371492ebe968f9b4f6913d1d6f5e319c5e063e9, sin cambios realizados. La API informa `protected=false` tanto para la rama de trabajo como para `main`; aunque la instrucción del responsable es tratar `main` como protegida y no modificarla, la protección técnica no aparece activada en GitHub. No cambiar configuración sin autorización.
 - El repositorio no contiene `README.md` en la raíz; el documento existente es `README.txt`, que se consultó para arquitectura y checklist.
@@ -223,3 +217,8 @@
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-TRAZABILIDAD-070 (2026-12-07)
 - QA-VIS-064: el bloque «Configuración de instalación estándar» de M2 no tiene coincidencia localizada en el HTML fuente convertido tras buscar sus frases/variantes. Pendiente cotejo DOCX para descartar redacción alternativa.
 - M2 continúa abierto; no eliminar ni modificar contenido durante auditoría.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-MICROFONO-PARLANTE-071 (2026-12-07)
+- QA-VIS-065: cotejo de M2 2.3.3–2.3.4 con fuente pp.10–14. Se documenta omisión de pinout específico de micrófono, diferencia en requisito de invisibilidad y redacción ampliada de autorización/confidencialidad; parlante conserva las cuatro asignaciones de conductores/pines y criterios principales de ubicación.
+- No se modificó HTML/CSS/JS ni recursos. M2 continúa en auditoría.

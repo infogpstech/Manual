@@ -2368,3 +2368,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-064: trazabilidad del bloque de configuración estándar M2
 - Se buscó el contenido de «Configuración de instalación estándar» en todo el HTML fuente convertido; no se encontraron coincidencias de las indicaciones de medidas, corte diagonal o longitud de reserva.
 - Se registró como contenido añadido sin trazabilidad localizada, pendiente de cotejo DOCX. No se modificó el bloque.
+
+
+## 2026-12-07 — QA-VIS-065: cotejo de micrófono y parlante M2
+- Se compararon las páginas fuente 10–14 con M2 2.3.3–2.3.4. Se registró omisión de la asignación de micrófono rojo→MICP pin 1 y dorado→AGND pin 2, diferencia en el requisito de ocultamiento y ampliación de la redacción de autorización/confidencialidad.
+- Se confirmó que M2 conserva las asignaciones fuente del parlante (rojo/positivo, negro/GND, blanco/pin 9, azul/pin 10) y los criterios principales de ubicación.
+- No se modificó código ni recursos.

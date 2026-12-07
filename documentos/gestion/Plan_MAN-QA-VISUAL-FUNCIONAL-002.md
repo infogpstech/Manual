@@ -411,3 +411,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 ## QA-VIS-064 — bloque de configuración estándar M2
 - Se buscó el contenido del bloque «Configuración de instalación estándar» en todo el HTML fuente convertido y no se encontraron coincidencias textuales de sus indicaciones (medidas previas, corte diagonal de conductores, longitud de reserva).
 - Se clasifica como contenido añadido sin trazabilidad localizada, pendiente de cotejo DOCX antes de calificarlo como no respaldado.
+
+
+## QA-VIS-065 — micrófono y parlante M2
+- Fuente pp.10–11: micrófono rojo→pin 1 MICP; dorado→pin 2 AGND/cable gris línea negra. M2 no conserva la asignación específica como referencia y suaviza el requisito de micrófono oculto/no visible.
+- Fuente p.12: servicio solicitado por cliente, discreción y comunicación únicamente con titular del contrato. M2 amplía a «representante formalmente autorizado», «personal autorizado» y «normativa aplicable», expresiones que deben cotejarse con la norma editorial del proyecto.
+- Fuente pp.12–14: parlante rojo/positivo, negro/GND, blanco/pin 9 morado y azul/pin 10 morado línea negra. Web conserva la asignación y los criterios principales de ubicación.
+- Las figuras ausentes siguen trazadas en QA-VIS-057/060; no duplicar.
