@@ -364,3 +364,11 @@
 - El artefacto de fuentes aporta texto, medios DOCX y renders PDF selectivos pp.41,42,67,68,72,73; no aporta renders PDF pp.5–8 ni páginas Word Parte I 109–182. La paridad visual comparativa sigue pendiente por ese lado de la evidencia.
 - QA-VIS-031 añadido a la auditoría única. No se modificó el manual ni los documentos fuente. M1 sigue abierto; M2 bloqueado.
 - Próximo: resolver renderizado de las páginas fuente por un método automatizado/local disponible y continuar el cotejo visual M1.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-CALLOUT-032 — clasificación de iconos (2026-12-07)
+- QA-VIS-032: en el render web M1, «REGLA DE FUSIBLES» y «Importante: la ubicación no es universal» comparten el mismo triángulo amarillo `warning_icon.png`.
+- Clasificación pendiente, no defecto confirmado: las fuentes PDF pp.7–8 y Word Parte I párrs.109–182 no muestran figura equivalente. Contrastar con la convención general de nota importante vs advertencia en otros módulos.
+- Se revisó el artefacto Pages actual: no contiene PDF/DOCX fuente. `fuentes-extraidas.zip` contiene texto/medios y solo renders PDF selectivos pp.41,42,67,68,72,73. La búsqueda exacta en Library no encontró los originales.
+- No se utilizaron presentaciones ni manuales complementarios como sustitutos. La paridad visual fuente-web M1 sigue pendiente; el render web M1 ya está recuperado.
+- Sin cambios al manual ni a las fuentes. M1 abierto; M2 bloqueado.
