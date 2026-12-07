@@ -619,3 +619,11 @@
 - Desde este checkpoint, `documentos/fuentes/manual/manual.html` es fuente visual complementaria prioritaria junto a PDF/Word. Uso exclusivo de referencia, no plantilla para convertir o reemplazar el manual web actual.
 - Método alternativo documentado: fetch_file del HTML, localizar pageN-div y extraer el PNG asociado mediante encoding base64 para inspección directa. No se modificó código, contenido, imágenes ni fuentes.
 - M1 sigue abierto; M2 bloqueado. Continuar auditoría solo registrando hallazgos.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-ESTRUCTURA-FUENTE-060 (2026-12-07)
+- QA-VIS-053: el HTML convertido de la fuente presenta p.6 «I-PRESABERES» con cuatro temas numerados 1.1–1.4; la web los numera 1.1.1–1.1.4. Fuente p.7 ubica siete competencias bajo 2.1; web las presenta como 1.3. Fuente p.8 titula glosario «3. Términos y conceptos claves»; web lo presenta como 1.4.
+- La correspondencia temática y orden se conserva, pero la jerarquía/numeración difiere. No se decide prevalencia hasta cotejar PDF Manual Borrador y Word vigentes.
+- Páginas 5–8 del HTML fuente no tienen imágenes de contenido visibles; PNG casi blanco con texto HTML posicionado. Página 9 sí contiene cuatro imágenes de GPS, pertenecientes a Parte II.
+- La fuente HTML se mantiene como referencia visual adicional, no plantilla ni reemplazo del manual web. Sin cambios productivos.
+- M1 abierto; M2 bloqueado. Continuar registrando hallazgos, sin resolver código.

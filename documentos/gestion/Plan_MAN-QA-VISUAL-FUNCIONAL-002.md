@@ -340,3 +340,10 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - Se utilizará para cotejar contenido y ubicación original de imágenes frente al manual web actual, junto con PDF/Word. No se utilizará como plantilla ni se convertirá el manual web al formato de la fuente.
 - Se documentó el método alternativo de extracción/visualización de PNG mediante GitHub base64 cuando falle el renderizador habitual.
 - Auditoría exclusivamente observacional: no se tocó código, contenido ni recursos productivos.
+
+
+## QA-VIS-053 — jerarquía/numeración del HTML fuente y M1
+- La fuente HTML muestra p.6 con presaberes 1.1–1.4; web M1 los numera 1.1.1–1.1.4. Las siete competencias aparecen bajo 2.1 en p.7 fuente y bajo 1.3 en web. El glosario figura como capítulo 3 en p.8 fuente y 1.4 en web.
+- Se confirma correspondencia temática, pero la numeración/jerarquía no es idéntica. Pendiente cotejar PDF y Word vigentes antes de atribuirlo a una versión u otra.
+- Páginas 5–8 del HTML no contienen imágenes de contenido; p.9 tiene cuatro GPS rotulados, material de Parte II.
+- Solo registro de hallazgo; sin correcciones de código ni contenido.

@@ -1442,3 +1442,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificada la estructura combinada: imagen de página más texto HTML posicionado; algunas páginas tienen fondo PNG blanco y texto extraído en HTML.
 - [x] Método de inspección alternativo documentado para fallos de render PDF/Word: extraer PNG por base64 y revisar la capa de texto del pageN-div.
 - [ ] Utilizar esta referencia en el cotejo visual continuo de M1 y los módulos siguientes cuando corresponda, registrando discrepancias sin editar código.
+
+
+## QA-VIS-053 — diferencia de jerarquía entre HTML fuente y web M1
+- [x] Fuente HTML p.6: 1.1–1.4; web: 1.1.1–1.1.4 (mismos ejes temáticos, distinto nivel jerárquico).
+- [x] Fuente HTML p.7: siete competencias bajo 2.1; web: competencias en 1.3.
+- [x] Fuente HTML p.8: glosario «3. Términos y conceptos claves»; web: 1.4.
+- [ ] Resolver prevalencia de numeración comparando PDF y Word vigentes; no realizar correcciones durante la auditoría.
+- [x] Páginas 5–8 sin imágenes de contenido; p.9 con cuatro GPS de Parte II.

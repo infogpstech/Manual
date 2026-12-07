@@ -2303,3 +2303,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Localizado `documentos/fuentes/manual/manual.html` en `documentos/fuentes/manual/`, con 115 páginas y PNG asociados. Verificada la combinación de imagen de página y texto HTML posicionado.
 - Se inspeccionaron visualmente portada y páginas 9–10; se comprobó que páginas 5–8 tienen contenido textual en HTML aunque su PNG sea blanco. Se documentó método alternativo para consultar páginas/imágenes ante fallas de render.
 - La fuente se utilizará solo como referencia visual/contenido; no se copiará su diseño ni se sustituirá el manual web actual. Sin cambios productivos.
+
+
+## 2026-12-07 — QA-VIS-053, diferencia de jerarquía y numeración de M1
+- El HTML fuente convertido presenta presaberes 1.1–1.4 en p.6, competencias bajo 2.1 en p.7 y glosario como capítulo 3 en p.8; la web reorganiza estos contenidos como 1.1.1–1.1.4, 1.3 y 1.4.
+- Se registró diferencia de jerarquía/numeración y se dejó pendiente determinar prevalencia con PDF/Word vigentes. Se comprobó que p.5–8 no contienen imágenes de contenido y que p.9 sí contiene cuatro GPS rotulados (Parte II).
+- Sin cambios productivos; auditoría observacional.

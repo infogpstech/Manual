@@ -381,3 +381,11 @@
 - [x] Incorporar la fuente como referencia visual de ubicación/orden de imágenes y contenido, sin copiar su diseño ni sustituir el manual web actual.
 - [ ] Continuar cotejo M1 sección por sección con las capas de texto y PNG de la página fuente correspondiente.
 - **Restricción vigente:** auditoría observacional; registrar hallazgos únicamente. No resolver código ni modificar producción.
+
+
+### QA-VIS-053 — jerarquía y numeración del HTML fuente frente a M1
+- [x] Comparar visualmente/textualmente las capas HTML y páginas PNG fuente 6–8 con las secciones web equivalentes.
+- [x] Registrar correspondencias: fuente 1.1–1.4 frente a web 1.1.1–1.1.4; fuente 2.1 (siete competencias) frente a web 1.3; fuente «3. Términos...» frente a web 1.4.
+- [x] Verificar que las páginas fuente 5–8 no incluyen figuras de contenido; no registrar imágenes omitidas en estos apartados. Página 9 incluye cuatro GPS rotulados y se reserva para auditoría de Parte II.
+- [ ] Cotejar esta jerarquía con PDF Manual Borrador.pdf y Word vigentes para determinar si se trata de diferencia entre versiones o reestructuración editorial web. No renumerar ni corregir durante auditoría.
+- **Estado:** hallazgo de estructura/numeración abierto; sin cambios productivos.
