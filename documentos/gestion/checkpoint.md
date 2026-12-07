@@ -2198,3 +2198,16 @@
 - image7 (leyenda Kia) se conserva solo para reconocer «FUEL PUMP» con advertencia explícita de año/versión no identificados.
 - Backup M7: blob `59eefb9a024e21ba8092c8e12cc2d1bfc503caed`; blobs de assets previos registrados en la auditoría.
 - Próximo: aplicar cambio y ejecutar HTML5/QA responsive; después retomar MAN-PARTE-VI-MEDIA-001.
+
+
+## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — cierre de reconciliación visual (2026-12-07)
+- HEAD de inicio: `b04eeea3fbfcaf8805e63d18afc46f1fd6adb36a`; rama de trabajo confirmada; `main` protegida.
+- 31/31 medios Parte V reconciliados contra contexto OOXML, inventario y M7.
+- image5/6/7 ya estaban referenciadas en M7 y mantienen su orden; marcas de agua preservadas como parte de los originales.
+- image17 se identifica por su contexto como Ford Territory 2025 y ya está integrada como WebP junto a las figuras RY02/F29.
+- image20, image21 e image30 verificadas por SHA-256 exacto contra los assets actuales (Toyota Tacoma, Buick Envision, Italika DM150).
+- image13 se conserva en sus dos contextos; image28 ya está integrada; image29 QR decodificado al video ya enlazado.
+- No se modificó HTML/CSS/assets en esta revisión; se corrigen los estados provisionales de la matriz.
+- CSS estático conserva proporción (`width:100%; height:auto; object-fit:contain`) y límite 75vh.
+- Beta visual móvil/escritorio y escaneo físico QR pendientes.
+- Próximo: continuar con la siguiente brecha no bloqueada de la migración integral; la validación OEM de GV50LAU/GV58LAU permanece pendiente.

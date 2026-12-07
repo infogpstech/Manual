@@ -85,3 +85,14 @@
 - [x] Confirmar tamaño y SHA-256 de fuente contra el inventario.
 - [x] Confirmar posición entre image5 e image7.
 - No se requiere implementación adicional; no duplicar la figura.
+
+
+## Cierre de reconciliación visual Parte V
+- [x] Verificar los 31 medios fuente con el contexto OOXML.
+- [x] Confirmar assets exactos y equivalencias visuales, incluyendo image20/21/30 por SHA-256.
+- [x] Confirmar image5/6/7 y image17 referenciadas correctamente en M7 con las limitaciones de modelo que corresponden.
+- [x] Confirmar image13 en ambos contextos fuente y M7.
+- [x] Decodificar image29 y confirmar el video de motocicletas ya enlazado.
+- [x] Revisar CSS estático `.m7-source-figure` para proporción y adaptación.
+- **Resultado:** 31/31 medios reconciliados; no se requieren cambios productivos en este lote.
+- [ ] Beta visual móvil/escritorio y escaneo físico del QR.

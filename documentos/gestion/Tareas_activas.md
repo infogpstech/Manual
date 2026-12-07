@@ -2279,3 +2279,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [ ] Retirar ambas figuras de M7 y eliminar los assets publicados.
 - [ ] Mantener image7 con contexto Kia y advertencia de año/versión no identificados.
 - [ ] Ejecutar diff, HTML5 y QA responsive.
+
+
+### Cierre MAN-PARTE-V-MEDIA-RECONCILE-001 — medios Parte V (2026-12-07)
+- [x] Reconciliar 31/31 medios con el contexto OOXML, inventario, assets y M7.
+- [x] Confirmar image5/6/7 integradas en orden, preservando originales y marcas de agua.
+- [x] Confirmar image13 en sus dos usos fuente, image17 en el ejemplo Ford Territory 2025, y image20/21/30 por SHA-256 exacto.
+- [x] Confirmar image28 como figura Yamaha WR155 ya integrada y image29 como QR al video ya enlazado.
+- [x] Verificar CSS estático de las figuras M7.
+- [ ] Beta visual móvil/escritorio y escaneo físico QR.
+- **Estado:** migración/reconciliación visual de Parte V completada; aceptación Beta pendiente.

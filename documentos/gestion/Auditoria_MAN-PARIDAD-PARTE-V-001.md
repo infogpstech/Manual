@@ -160,3 +160,19 @@ La revisión directa del HTML vigente corrige la nota anterior que indicaba que 
 - M7 ya lo referencia en la línea 550, entre `m7_bomba_fusible_diagrama_manual.png` (image5) y `m7_bomba_fusible_diagrama.png` (image7), respetando el orden fuente.
 - El alt y pie existentes describen la fotografía y advierten que se debe consultar la documentación del vehículo. No insertar una segunda copia ni modificar el HTML.
 - La anotación previa «sin referencia HTML vigente» queda **reemplazada por esta corrección**; el asset está integrado.
+
+
+## Cierre corregido de la reconciliación visual Parte V — 2026-12-07
+
+La revisión directa de los contextos OOXML, del HTML M7 y de los blobs actuales corrige los estados provisionales anteriores:
+
+- **image5 e image6:** ambas están referenciadas en M7 como `m7_bomba_fusible_diagrama_manual.png` y `m7_bomba_fusible_referencia_caja.png`, en el mismo orden que la fuente. Las marcas de agua forman parte de los originales; se conservan sin recorte/retocado. No se omiten por esa razón.
+- **image7:** está referenciada como `m7_bomba_fusible_diagrama.png`; el texto M7 advierte que el año/versión del ejemplo Kia no está identificado y que solo sirve para reconocer una denominación, no para asignar un circuito.
+- **image13:** es una lámina única usada en dos contextos del DOCX; M7 la referencia en ambos pasos. No sustituirla por iconos separados ni eliminar una de las referencias.
+- **image17:** el contexto OOXML identifica el ejemplo como Ford Territory 2025; M7 ya la incorpora como `ford-territory-2025-fusilera-fisica.webp`, junto a las tablas RY02/F29. No queda retenida por falta de modelo.
+- **image20, image21 e image30:** SHA-256 de los assets actuales verificados contra el inventario fuente; las tres coincidencias son exactas: Toyota Tacoma, Buick Envision e Italika DM150, respectivamente.
+- **image29:** SHA-256 exacto; el QR decodifica a `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`, destino que ya está enlazado/embebido en M7.
+- **image6:** se confirma integrada en la línea 550; no requiere inserción adicional. La nota previa que proponía insertarla por falta de referencia queda anulada por esta comprobación.
+- image14 está representada por el testigo de motor M7; image15/16/31 se integraron como figuras WebP con contexto de modelo/año. image24 reutiliza el icono de advertencia existente; image28 es equivalente exacto a la figura Yamaha WR155 existente.
+
+**Resultado corregido:** los 31 medios de Parte V están integrados, cubiertos por equivalencia, repetidos intencionalmente según contexto, o justificados como duplicado de un recurso existente. No se requiere modificar HTML/CSS/assets en este lote. La Beta visual y el escaneo físico de QR siguen pendientes.

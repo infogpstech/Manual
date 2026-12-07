@@ -1907,3 +1907,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARTE-V-MEDIA-RECONCILE-001 (resolución de derechos)
 - Se identificaron marcas de agua ManualsLib y RustyAutos en dos figuras de M7.
 - Se decide retirar ambas referencias y archivos publicados; image7 permanece con alcance Kia explícito.
+
+
+## 2026-12-07 — cierre corregido de medios Parte V
+- Reconciliados 31/31 medios con contexto OOXML y HTML M7.
+- Corregidos estados provisionales: image6 e image17 ya estaban integradas; image20/21/30 tienen SHA-256 exacto; image13 aparece en dos contextos fuente; image29 QR enlaza al video ya integrado.
+- Sin cambios productivos; Beta visual pendiente.
