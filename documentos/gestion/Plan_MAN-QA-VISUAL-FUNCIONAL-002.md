@@ -239,3 +239,12 @@ Esta etapa es exclusivamente una auditoría visual comparativa del manual web co
 - Se identificó el uso de triángulo amarillo en M1/M3 y triángulo rojo en M2–M9. La revisión semántica debe determinar, bloque por bloque, si omitir la indicación puede dañar el sistema eléctrico; no usar las etiquetas «importante» o «precaución» como único criterio.
 - En M7, m7_sleep_mode_locks.png aparece con cierre remoto y m7_sleep_mode_unlocks.png con apertura de seguros. Ambos usos son independientes y coherentes en el HTML; falta comprobar su presentación renderizada.
 - Mantener QA-VIS-032 abierto para revisar los dos avisos M1. No modificar iconos ni contenido.
+
+ 
+## Prioridad principal y procedimiento de desbloqueo de renders (2026-12-07)
+
+La comparación visual directa entre documentos fuente PDF/Word renderizados y el manual web renderizado es la prioridad principal de la auditoría. Se debe validar contenido, orden, figuras, posición, escala, proporción, recorte, pies, títulos, tablas, alineación y flujo del texto. El código fuente y el texto extraído son apoyo, no evidencia suficiente de equivalencia visual.
+
+Cuando falte un render, investigar y probar soluciones en la misma sesión. Registrar la causa, el método que funcionó, herramientas, comandos, artefactos, rutas y limitaciones en el archivo único de auditoría y checkpoint. No dejar el bloqueo para que lo resuelva el usuario en otra interacción. La rama de trabajo permite herramientas auxiliares de QA; no se deben modificar los módulos productivos ni la rama protegida `main`.
+
+**Método M1 creado:** workflow `.github/workflows/qa-source-visual-m1.yml`, ejecución #47890510692. Produce PDF pp.5–8 y páginas Word que contengan párrafos 109–182. Inspeccionar artefacto `qa-source-render-m1` cuando concluya y usar `word-page-paragraph-map.txt` para ubicar páginas Word. No cerrar M1 hasta realizar el cotejo real.
