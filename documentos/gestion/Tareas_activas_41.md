@@ -12,6 +12,7 @@
 - **M3: EN CURSO.** Continuar el cotejo visual y responsive de recepción, identificación del vehículo, inspección, encendido, baterías y verificación de voltaje.
 
 ### Fuentes y alcance M3
+- **Rango DOCX confirmado:** Parte II, párrafos 155–259. El texto extraído contiene recepción, formulario, aproximación, identificación, aseguramiento del área, inspección y procedimiento de encendido; las imágenes fuente se ubican en párrafos 171–259.
 - PDF consolidado: pp.20–35, según el plan MAN-QA-VISUAL-FUNCIONAL-002.
 - Word: Manual Borrador_parte II.docx, fragmentos que contienen recepción, aproximación al cliente, identificación del vehículo, inspección, encendido y preparación del vehículo.
 - Web: modulos/modulo3.html y sus recursos referenciados.

@@ -87,3 +87,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - M1 permanece abierto por QA-VIS-001/002/003/004/024/025/029/033/034, avisos, validaciones técnicas y pruebas manuales. M2 bloqueado.
 
 
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-PRESABERES-VISUAL-055 (2026-12-07)
+- Se inspeccionaron renders PDF p.6 y Word Parte I p.7, comparándolos con capturas Chromium web M1 390/1440 px.
+- QA-VIS-049: los cuatro apartados fuente 1.1.1–1.1.4 mantienen orden general en web. En 1.1.2 la fuente presenta dos viñetas («Triangulación» y «Sincronización de Tiempo»); la web amplía a tres bloques, sustituye el término por «Trilateración y cálculo de posición» y no explicita altitud en la frase de coordenadas. No hay figuras fuente omitidas en esa página.
+- QA-VIS-004 sigue pendiente de validación técnica; no se modificó contenido ni código.
+- M1 abierto; M2 bloqueado por secuencia.
+
+
+
