@@ -2115,3 +2115,13 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Incorporar la recomendación fuente de referencia negativa desde el borne de batería, condicionada a la configuración.
 - [x] Añadir advertencia para verificar polaridad, función de terminales y compatibilidad con el diagrama exacto.
 - [ ] Revisión Beta editorial y visual del bloque en M7.
+
+
+## MAN-PARIDAD-PARTE-IV-001 — triage de posibles omisiones
+- [x] Revisar 20/20 candidatos POSIBLE_OMISION de Parte IV.
+- [x] Confirmar 11 bloques cubiertos por el contenido vigente.
+- [x] Confirmar cinco migraciones/complementos en M7.
+- [x] Clasificar una referencia de página como obsoleta.
+- [x] Bloquear dos configuraciones de relé sin contexto suficiente y excluir una prueba de corte con motor encendido.
+- [ ] Continuar triage de los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.
+- **Estado:** triage de posibles omisiones completado; paridad textual integral Parte IV sigue abierta.

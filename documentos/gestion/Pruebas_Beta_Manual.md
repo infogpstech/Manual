@@ -1196,3 +1196,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que no se indique cortar el conductor original en la configuración ilustrada.
 - [ ] Verificar que la referencia negativa desde batería esté condicionada al esquema exacto.
 - [ ] Revisar legibilidad, orden y pie de figura en móvil y escritorio.
+
+
+### MAN-PARIDAD-PARTE-IV-001 — triage de contenido
+- [x] Revisar 20 candidatos POSIBLE_OMISION de Parte IV.
+- [x] Verificar que los bloques excluidos/bloqueados no se conviertan en instrucciones universales.
+- [ ] Revisar la paridad textual de los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.

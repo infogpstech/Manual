@@ -384,3 +384,8 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - Se integraron 11 medios originales en M2/M3/M7; los bytes fueron verificados por SHA-256.
 - 2 candidatos (coaxial/fibra y guantes) se clasificaron como equivalentes visuales existentes.
 - La verificación automatizada de referencias de imágenes pasó; Beta visual móvil/escritorio pendiente.
+
+
+## Parte IV — triage de candidatos de posible omisión (2026-12-07)
+
+Se revisaron 20/20 candidatos POSIBLE_OMISION del informe automático. El resultado fue 11 bloques cubiertos, cinco migraciones/complementos, una referencia de página obsoleta y tres exclusiones/bloqueos por riesgo o falta de contexto técnico. No se declara cerrada la paridad textual integral de Parte IV: siguen pendientes los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.

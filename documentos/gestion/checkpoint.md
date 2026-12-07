@@ -1970,3 +1970,12 @@
 - La configuración queda condicionada al diagrama exacto del vehículo y del GPS; no se universalizan terminales ni polaridad.
 - No se migra la prueba exploratoria de apagado con motor encendido.
 - Próximo: comprobar diff, HTML y build de Pages; Beta visual queda pendiente.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-IV-001 — triage 20/20 (2026-12-07)
+- Se revisaron los 20 candidatos POSIBLE_OMISION del informe Word→HTML de Parte IV.
+- Resultado: 11 cubiertos, cinco migrados/completados, una referencia de página obsoleta y tres excluidos/bloqueados por riesgo o falta de contexto técnico.
+- Las migraciones están registradas en MAN-PARTE-IV-IGNITION-CUT-001 y MAN-PARTE-IV-MOTO-RELAY-001.
+- No se publica el pinout blanco/café 85/30 ni el esquema 30/87a sin validación específica; tampoco se migra la prueba de corte con motor encendido.
+- El triage de POSIBLE_OMISION está cerrado, pero los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE aún requieren revisión.
+- Siguiente prioridad: continuar la paridad textual de Parte IV y luego Parte V; auditoría visual global permanece aplazada.

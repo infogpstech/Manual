@@ -1777,3 +1777,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARTE-IV-MOTO-RELAY-001
 - M7 completa la configuración específica de pulso negativo en motocicletas: terminal 87a sin uso, sin corte del conductor original y referencia negativa recomendada.
 - Se mantiene validación obligatoria del esquema exacto; no se generaliza la configuración.
+
+
+## 2026-12-07 — MAN-PARIDAD-PARTE-IV-001
+- Triage 20/20 de candidatos POSIBLE_OMISION de Parte IV: 11 cubiertos, cinco migrados, una referencia obsoleta y tres excluidos/bloqueados.
+- Se mantienen pendientes los candidatos REVISAR_PARAFRASIS y PROBABLEMENTE_PRESENTE.
