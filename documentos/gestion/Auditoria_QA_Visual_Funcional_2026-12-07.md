@@ -869,3 +869,15 @@ Las entradas adicionales GNSS, trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCI
 - **Impacto:** inconsistencia de presentación respecto del resto de bloques de texto y posible incumplimiento de la norma de justificación.
 - **Acción registrada:** confirmar si la excepción fue aprobada expresamente. Si no existe aprobación, corregir en fase de implementación para que el bloque respete la justificación; no cambiar CSS durante esta auditoría.
 - **Estado:** hallazgo registrado, no corregido. M1 continúa abierto.
+ 
+
+### Aclaración de alcance obligatoria — auditoría exclusivamente visual y comparativa (2026-12-07)
+**Instrucción del responsable del proyecto:** esta fase es únicamente una auditoría visual/documental del manual web frente a los documentos fuente PDF y Word. Su objetivo es comparar, identificar diferencias y registrar hallazgos; no ejecutar correcciones ni desarrollo.
+
+**Actividades permitidas:** observar el manual web renderizado y cotejarlo apartado por apartado con el PDF y los DOCX; comprobar presencia, ausencia, orden, ubicación, proporción/tamaño relativo, alineación, legibilidad y correspondencia de textos, imágenes, iconos, tablas, diagramas y demás elementos; registrar cada diferencia en este único archivo de auditoría con ubicación web, referencia exacta de la fuente, descripción y clasificación del hallazgo.
+
+**Actividades prohibidas durante esta fase:** modificar HTML, CSS, JavaScript, imágenes, recursos, componentes, estilos, estructura o contenido del manual; aplicar correcciones; implementar ampliaciones; refactorizar; crear mockups como sustituto de la comparación; alterar los documentos fuente. No se debe pasar a implementación aunque un defecto parezca sencillo.
+
+**Criterio de evidencia:** una inspección de código o del DOM no equivale a una comparación visual. Los QA-VIS-028 y anteriores que describen inspección estática se conservan como notas auxiliares de contexto, pero no se considerarán evidencia de aprobación visual. No afirmar que se realizó una comparación visual de pantalla si no se dispone de renderizado real. Si el renderizado no está disponible, dejar el bloque pendiente de inspección visual, sin sustituirlo por revisión de código.
+
+**Flujo de trabajo:** continuar con el siguiente bloque fuente-web, comparar visualmente, registrar hallazgos en esta auditoría única y seguir con el bloque siguiente. Al terminar el recorrido de módulos, entregar el inventario consolidado de hallazgos. La corrección de los hallazgos corresponde a una fase posterior y solo cuando el responsable autorice expresamente la implementación.
