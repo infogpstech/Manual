@@ -1797,3 +1797,15 @@
 - Párrafo 172: sugerencia de lubricante en aerosol en conflicto con la prohibición vigente de lubricantes genéricos; no generalizar.
 - Auditoría: `Auditoria_MAN-PARTE-III-M6-DISASSEMBLY-001.md`; plan: `Plan_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
 - Próximo: aplicar únicamente las dos ampliaciones textuales, comparar contra backup y realizar Code Review focalizado.
+
+
+## MAN-CP-MAN-PARTE-III-M6-DISASSEMBLY-001 — implementación completada (2026-12-06)
+- HEAD documental de inicio: `b2d44d76d6f7e95debb7bf8b83b56742da7efb33`; rama `redesign/manual-ux-2026-11-30`; `main` protegida sin cambios.
+- M6 §6.2: ejemplos de fijaciones alrededor de manijas, portavasos y accesorios; uso de desarmador condicionado al diseño de la tapa.
+- M6 §6.5: conservar orientación/posición y tomar fotografías de paneles, clips y tornillos cuando sea necesario.
+- Backup exacto M6: blob `a5fc86155170e2c22e2f5e6087f539d6146df82d`.
+- Diff: dos reemplazos de texto; estructura HTML, estilos, imágenes y scripts sin cambios.
+- Code Review focalizado: PASS. No se recomienda lubricante genérico.
+- Beta visual móvil/escritorio pendiente.
+- Auditoría: `Auditoria_MAN-PARTE-III-M6-DISASSEMBLY-001.md`; plan: `Plan_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
+- Siguiente: continuar el triage textual de Parte III con los candidatos no cubiertos; después cotejar Partes IV–VI.

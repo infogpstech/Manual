@@ -26,3 +26,15 @@ Destino: `modulos/modulo6.html`, §6.2 y §6.5.
 - Riesgo de regresión: duplicar instrucciones fotográficas existentes o sugerir lubricantes incompatibles; el cambio debe mantenerse limitado a los puntos anteriores.
 
 **Estado:** auditoría completada; implementación pendiente.
+
+
+## Implementación y Code Review — 2026-12-06
+
+- M6 §6.2: se añadieron los ejemplos de manijas, portavasos y accesorios al localizar fijaciones ocultas; se condicionó el uso de desarmador pequeño a tapas diseñadas para esa herramienta.
+- M6 §6.5: se incorporó el registro previo de orientación/posición y las fotografías de paneles, clips y tornillos cuando sean necesarias.
+- Comparación con respaldo exacto `a5fc86155170e2c22e2f5e6087f539d6146df82d`: dos reemplazos de texto; no se modificaron etiquetas, estructura, estilos, imágenes ni scripts.
+- Revisión estructural estática: conteos de etiquetas div, p, li, ol, ul, button, section y figure sin cambios respecto del respaldo.
+- Code Review focalizado: PASS. Las ampliaciones son coherentes con M5 (uso de herramientas adecuadas) y M6 (liberación gradual, documentación y almacenamiento).
+- No se recomienda lubricante genérico; se conserva la advertencia vigente. No se realizó prueba visual en navegador/dispositivo; queda en Beta.
+
+**Estado:** migración textual completada; Beta visual pendiente.

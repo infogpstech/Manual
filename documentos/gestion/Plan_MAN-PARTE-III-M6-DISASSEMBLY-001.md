@@ -17,3 +17,15 @@ Completar en M6 los detalles de localización de fijaciones, orientación de pie
 **Criterio de aceptación:** los detalles de los párrafos 175–177 están representados sin duplicar el texto existente y sin contradecir la precaución sobre lubricantes.
 
 **Estado:** listo para implementación.
+
+
+## Ejecución — 2026-12-06
+
+- [x] Ampliar localización de tapas/fijaciones alrededor de manijas, portavasos y accesorios.
+- [x] Añadir documentación de orientación/posición original y fotografías de paneles, clips y tornillos.
+- [x] Mantener la restricción de no aplicar lubricantes genéricos.
+- [x] Comparar con respaldo exacto: dos reemplazos de texto, sin cambios estructurales ni ajenos.
+- [x] Code Review focalizado: PASS.
+- [ ] Validación visual/Beta móvil y escritorio.
+
+**Estado:** implementación textual completada; Beta pendiente.

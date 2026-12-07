@@ -269,3 +269,14 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-III-M6-DISASSEMBLY-001.md`.
 - **Discrepancia relacionada:** Parte III, párrafo 172 sugiere lubricante en aerosol para clips rígidos; M6 prohíbe lubricantes genéricos. No añadirlo como recomendación general sin identificar producto compatible.
 - **Estado:** auditoría y plan completados; implementación pendiente.
+
+
+### Cierre MAN-PARTE-III-M6-DISASSEMBLY-001 — 2026-12-06
+- [x] Añadir referencias a manijas, portavasos y accesorios al localizar fijaciones ocultas.
+- [x] Incorporar registro de orientación/posición original y fotografías de paneles, clips y tornillos.
+- [x] Mantener el criterio de no aplicar lubricantes genéricos sin validar compatibilidad.
+- [x] Comparar contra backup exacto M6 `a5fc86155170e2c22e2f5e6087f539d6146df82d`; dos reemplazos de texto, cero cambios estructurales.
+- [x] Code Review focalizado PASS.
+- [ ] Validación visual/Beta móvil y escritorio.
+- **Commit de implementación:** pendiente de publicación en este registro.
+- **Estado:** migración textual implementada; Beta pendiente.

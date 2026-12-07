@@ -1675,3 +1675,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — MAN-PARTE-III-M6-DISASSEMBLY-001 (auditoría)
 - Se identifican omisiones puntuales en M6: localización de fijaciones alrededor de manijas/portavasos y registro de orientación/posición/fotografías de piezas durante el desmontaje.
 - Se registra la discrepancia sobre lubricante en aerosol para clips rígidos; se mantiene la precaución actual de no usar lubricantes genéricos.
+
+
+## 2026-12-06 — MAN-PARTE-III-M6-DISASSEMBLY-001 (implementación)
+- Archivo: `modulos/modulo6.html`, §§6.2 y 6.5.
+- Se precisó la localización de fijaciones alrededor de manijas/portavasos y el registro de orientación/posición/fotografías para el reensamble.
+- Comparación contra backup: dos reemplazos de texto; sin cambios estructurales, visuales ni funcionales.
+- Code Review focalizado PASS; Beta visual pendiente.

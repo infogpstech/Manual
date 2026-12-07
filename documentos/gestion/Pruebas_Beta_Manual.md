@@ -1129,3 +1129,6 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar que la orientación y posición original de piezas, clips y tornillos pueda documentarse mediante fotografías cuando sea necesario.
 - [ ] Verificar que la advertencia sobre lubricantes genéricos se mantenga y no recomiende aerosoles de forma universal.
 - [ ] Revisar legibilidad de M6 §6.2 y §6.5 en móvil y escritorio.
+
+
+- [ ] MAN-PARTE-III-M6-DISASSEMBLY-001: revisar M6 §§6.2 y 6.5 en móvil/escritorio; comprobar lectura de instrucciones de fijaciones, orientación y fotografías de referencia.
