@@ -2167,3 +2167,15 @@
 - Backup exacto previo del workflow: blob `f8efde51edf4397c03201132b38c26f566312f8b`.
 - No se modifican módulos ni assets productivos.
 - Próximo: commit con `[parity-only][part-vi-media-only]`, revisar ejecución y artefacto.
+
+
+## MAN-CP-MAN-PARTE-V-MEDIA-RECONCILE-001 — inspección de 31 medios (2026-12-07)
+- HEAD de inicio: `f3c9d3651070a68dc2340132a1910c81e1bc82e9`; rama `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Artefacto selectivo: run `47815186048`, artifact `16058340387`, 31 imágenes originales de Parte V.
+- Confirmadas coincidencias SHA exactas con assets para image4, image10–13, image18–19, image22–24 y image25–29. image28 es la Yamaha WR155 ya integrada; image29 QR se decodifica a `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`, video ya enlazado en M7.
+- Coincidencias de tamaño/contexto: image1–3 Push Start; image8–9 fusilera/BAIC X55; image20–21 Toyota Tacoma/Buick Envision; image30 Italika DM150. No se declara hash exacto para image20/21/30.
+- image15/16/31 ya están integradas como WebP con contexto de modelo/año; image14 está cubierta por la figura de testigo de motor.
+- image6 (marca de agua RustyAutos) no tiene referencia HTML; image17 queda retenida por falta de modelo/variante; image7 se mantiene solo como ejemplo de lectura de leyenda con advertencia.
+- **Discrepancia:** image5 (marca de agua ManualsLib) tiene referencia activa en M7 pese a la exclusión registrada en la matriz previa. Se deja sin modificar hasta resolver procedencia/derechos.
+- CSS M7 estático conserva `width:100%; height:auto; object-fit:contain` y max-height 75vh. Beta móvil/escritorio y escaneo físico QR pendientes.
+- Próximo: resolver image5; confirmar SHA image20/21/30; luego continuar con el siguiente pendiente de migración no bloqueado.

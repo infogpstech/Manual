@@ -93,3 +93,40 @@
 - image15 e image16 publicadas en M7 como figuras separadas con alt y pies; no son diagramas universales.
 - image31 (Honda Africa Twin 2022, FUEL PUMP 10 A) también está integrada en su contexto EFI.
 - image17 permanece retenida. image5/image6 continúan excluidas por marcas de agua. No modificar el DOCX fuente.
+
+
+## Reconciliación visual de los 31 medios — 2026-12-07
+
+Se contrastó el ZIP selectivo `parte-v-m7-media-selective` (run `47815186048`, artifact `16058340387`) con el inventario de medios, el manifiesto de assets y las referencias HTML vigentes de M7.
+
+| Medio | Resultado verificado | Estado en M7 |
+|---|---|---|
+| image1.jpg–image3.jpeg | Coinciden en tamaño con las tres figuras Push Start de señal única, doble y positiva. | Integradas en M7; referencias específicas por tipo de señal. |
+| image4.png | Coincidencia SHA-256 exacta con `m7_rele_interfaz_senal_positiva.png`. | Integrada como diagrama de interfaz positiva. |
+| image5.png | Diagrama con marca de agua ManualsLib; asset presente y referencia HTML activa en M7. | **Discrepancia abierta:** la matriz previa lo clasificó para exclusión por marca de agua, pero M7 aún lo muestra. Requiere resolver procedencia/derechos antes de declarar el lote cerrado. |
+| image6.png | Fotografía con marca de agua RustyAutos; asset en repositorio, sin referencia HTML vigente. | Excluida de la interfaz; conservar el registro de procedencia. |
+| image7.png | Leyenda de fusibles Kia sin año/versión identificados; asset y referencia HTML presentes. | M7 lo limita a reconocer la denominación «FUEL PUMP» y advierte que no identifica un circuito aplicable a otro vehículo. Mantener esa limitación visible. |
+| image8.jpeg | Coincide en tamaño con `m7_bomba_fusible_parte_posterior.jpeg`; contexto de parte posterior de fusilera. | Integrada en M7. |
+| image9.jpg | Coincide en tamaño con `m7_bomba_cableado_baic_x55.jpg`; ejemplo BAIC X55. | Integrada con identificación explícita del modelo y sin ruta universal. |
+| image10.png–image12.png | Coincidencias SHA-256 exactas con los tres QR de bomba tradicional, tipo ignición y alimentación temporizada. | Integradas; sus destinos corresponden a los videos ya embebidos. |
+| image13.png | Lámina compuesta de iconos de bloqueo/desbloqueo; no se publica como collage. | Se conservan los iconos individuales en M7; no duplicar. |
+| image14.png | Icono de testigo de motor. | Cubierto por la figura contextualizada de testigo en M7. |
+| image15.png–image16.png | Tablas de relé/fusible Ford Territory 2025; ya integradas como recursos WebP separados. | Integradas con modelo/año y referencias RY02/F29 limitadas al ejemplo. |
+| image17.png | Fotografía de fusilera sin identificación legible suficiente de modelo/variante. | Retenida; no se incorpora como asignación ni ejemplo identificable. |
+| image18.png | Coincidencia SHA-256 exacta con `m7_rele_ignicion_bobina_diagrama.png`. | Integrada como diagrama de bobina, con condiciones OEM. |
+| image19.png | Coincidencia SHA-256 exacta con `m7_ford_territory_hibrido_bobina_corte.png`. | Integrada como ejemplo Ford Territory híbrido, no universal. |
+| image20.jpg–image21.jpg | Tamaños coincidentes con las fotografías M7 de Toyota Tacoma y Buick Envision; referencias actuales de M7 mantienen ambos modelos. | Integradas como casos BCM específicos. El manifiesto de extracción usado no aporta SHA actual para confirmar identidad binaria; conservar como coincidencia por tamaño/contexto, no declarar hash exacto. |
+| image22.png–image23.png | Coincidencias SHA-256 exactas con los recursos de bloqueo de arranque/cable mecánico y diagrama de relé START. | Integradas con alcance de ejemplo y restricciones por esquema. |
+| image24.png | Duplicado exacto del icono de advertencia existente. | Reutilizar el recurso común; no duplicar. |
+| image25.png–image27.png | Coincidencias SHA-256 exactas con fusilera de motocicleta, mando Kill Switch y conductores de entrada/salida. | Integradas; la función se condiciona al modelo y al diagrama. |
+| image28.png | Coincidencia SHA-256 exacta con `m7_moto_kill_switch_arnes.png`; Yamaha WR155. | Integrada; no duplicar. |
+| image29.png | Coincidencia SHA-256 exacta con `m7_moto_kill_switch_video_qr.png`. Decodificación local del QR: `https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6`. | Integrada y enlazada al mismo video de referencia de motocicletas en M7. La disponibilidad/reproducción real sigue en Beta. |
+| image30.jpg | Tamaño coincidente con `m7_moto_cdi_senal_apagado.jpg`; ejemplo de señal Shock en Italika DM150. | Integrada con marca/modelo del ejemplo. No declarar SHA exacto con el manifiesto anterior. |
+| image31.png | Honda Africa Twin 2022, FUEL PUMP 10 A; ya integrada como WebP con modelo/año. | Integrada como ejemplo exclusivo de esa variante. |
+
+### Revisión estática de presentación
+- Las figuras M7 usan `.m7-source-figure`: ancho máximo 100 %, imagen `width:100%; height:auto; object-fit:contain`, límite de altura 75vh y pie legible.
+- La regla específica evita que la altura editorial fija de `.img-container img` deforme estas figuras.
+- La revisión de CSS es estática; no sustituye captura en navegador ni Beta en dispositivo físico.
+
+**Resultado:** la correspondencia de la mayoría de los 31 medios está confirmada. La tarea visual no se cierra mientras la discrepancia de image5 (marca de agua y referencia activa) no tenga resolución de procedencia/derechos. image17 permanece retenida por identificación insuficiente; image6 no se referencia; image7 se conserva solo como ejemplo de lectura con advertencia.

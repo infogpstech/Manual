@@ -1889,3 +1889,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-PARTE-VI-MEDIA-001 (extractor selectivo)
 - Se añade un extractor de medios originales de Parte VI con validación de SHA Git, tamaño y SHA-256.
 - Se actualiza el workflow para publicar un artefacto de 25 medios únicos y su contexto bajo etiqueta aislada; no se modifican módulos ni assets.
+
+
+## 2026-12-07 — MAN-PARTE-V-MEDIA-RECONCILE-001
+- Revisión de 31 medios originales Parte V contra inventario, assets y M7.
+- image29 QR decodificado al video de motocicletas ya enlazado; image28 duplicado visual confirmado.
+- Detectada discrepancia entre matriz y HTML para image5 (marca de agua ManualsLib); queda pendiente de procedencia/derechos.
+- CSS M7 revisado estáticamente; Beta real pendiente.

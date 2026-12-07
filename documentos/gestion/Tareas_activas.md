@@ -2251,3 +2251,14 @@ Se revierte la decisión editorial que había marcado como cerrada la retirada d
 - [x] Aislar la extracción con `[parity-only][part-vi-media-only]`; no se modifican módulos ni assets.
 - [ ] Ejecutar workflow y revisar artifact.
 - [ ] Inspeccionar visualmente los 25 medios y cotejar con M1–M12.
+
+
+
+## MAN-PARTE-V-MEDIA-RECONCILE-001 — reconciliación visual de medios Parte V
+- **Fuente:** Parte V DOCX, artefacto selectivo `parte-v-m7-media-selective`, run `47815186048`, artifact `16058340387`.
+- **Destino:** M7 §7.5 y subsecciones de Push Start, bomba, ignición, bloqueo de arranque y motocicletas.
+- **Auditoría:** adenda visual en `Auditoria_MAN-PARIDAD-PARTE-V-001.md` y `Matriz_imagenes_Parte_V.md`.
+- **Resultado:** 31 medios inspeccionados; la mayoría están integrados o justificados como duplicados/exclusiones. image29 se decodifica al video de motocicletas ya enlazado.
+- **Hallazgo pendiente:** image5 tiene marca de agua ManualsLib y continúa referenciada en M7 pese a la decisión previa de exclusión; requiere resolver procedencia/derechos antes de cerrar. image17 se mantiene retenida por falta de identificación suficiente.
+- **Pendiente:** confirmar SHA actual de image20/21/30; completar Beta visual móvil/escritorio y escaneo físico del QR.
+- **Estado:** revisión visual parcial completada; no se modificó HTML/CSS/assets.

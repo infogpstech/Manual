@@ -67,3 +67,14 @@
 - [x] Confirmar 2 bloques EXACTO como coincidencias directas en el inventario de paridad.
 - **Resultado:** 124/124 bloques clasificados; no se identifica una omisión textual adicional que requiera modificación HTML en Parte V.
 - **Siguiente:** revisar la matriz visual de Parte V y los medios aún retenidos por procedencia, identificación de modelo o correspondencia contextual; no integrar figuras excluidas o sin respaldo OEM.
+
+
+## Revisión visual Parte V — resultado de reconciliación
+- [x] Inspeccionar 31 medios originales del artefacto selectivo.
+- [x] Cruzar SHA-256 y tamaños con el inventario y manifiesto de assets.
+- [x] Verificar referencias HTML M7 y límites por modelo en pies/textos.
+- [x] Decodificar image29 y confirmar que apunta al video de motocicletas ya enlazado.
+- [x] Revisar CSS `.m7-source-figure` para proporción, ancho y altura.
+- [ ] Resolver image5: marca de agua ManualsLib y referencia activa en M7; obtener procedencia/derechos o determinar la acción documentada.
+- [ ] Confirmar identidad binaria por SHA de image20/21/30 contra los assets actuales (la coincidencia disponible es por tamaño/contexto).
+- [ ] Beta visual de M7 en móvil/escritorio y escaneo del QR desde dispositivo real.

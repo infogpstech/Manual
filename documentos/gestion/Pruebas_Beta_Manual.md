@@ -1235,3 +1235,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Confirmar proporción, orden, posición junto al texto y ausencia de recortes en 360/390/768/1366 px.
 - [ ] Confirmar que recursos reutilizados entre partes no se publiquen duplicados.
 - [ ] Verificar que diagramas de relé/CDI, señales de apertura, antenas y micrófono no sugieran pinouts o conexiones universales.
+
+
+## M7 — Parte V, medios originales
+- [ ] Confirmar en navegador que las figuras Push Start, bomba, ignición, BCM, bloqueo de arranque y motocicletas conservan orden, proporción y pies.
+- [ ] Resolver image5 (marca de agua ManualsLib) y documentar la decisión de publicación.
+- [ ] Verificar que image17 no se presente como asignación de fusibles de un modelo no identificado.
+- [ ] Escanear image29 desde un dispositivo móvil y confirmar apertura del video de motocicletas; la decodificación estática ya coincide con el enlace M7.

@@ -138,3 +138,16 @@ Se revisaron los 28 registros restantes contra las secciones actuales de M1/M2/M
 - **Bloque 120:** encabezado del método de bomba en motocicletas; M7 cubre EFI/bomba como alternativa sujeta a diagrama y autorización técnica.
 
 **Resultado:** 28/28 candidatos PROBABLEMENTE_PRESENTE revisados; no se identificó pérdida de contenido que requiera nueva migración. Los encabezados fuente están integrados en la estructura actual o se presentan con una formulación más clara, y las diferencias de procedimiento se deben a restricciones técnicas registradas.
+
+
+## Adenda visual Parte V — reconciliación de 31 medios (2026-12-07)
+
+- Se inspeccionó el artefacto selectivo de 31 medios y se cruzó con `web_assets_manifest.tsv`, el árbol Git actual y M7.
+- Coincidencias SHA-256 exactas confirmadas: image4, image10–13, image18–19, image22–24 y image25–29. image28 corresponde a Yamaha WR155; image29 decodifica al video ya enlazado en M7.
+- Coincidencias por tamaño y contexto: image1–3 (Push Start), image8–9 (fusilera/BAIC X55), image20–21 (Toyota Tacoma/Buick Envision) e image30 (Italika DM150). Para image20/21/30 no se declara hash exacto porque el manifiesto disponible no aporta su SHA actual.
+- image15/16/31 ya están integradas como figuras separadas y contextualizadas por modelo/año; image14 queda cubierta por el testigo de motor de M7.
+- image17 continúa retenida por falta de identificación de modelo/variante. image6, con marca de agua RustyAutos, no tiene referencia HTML vigente. image7 se usa únicamente para reconocer una denominación de leyenda y M7 advierte que no identifica un circuito universal.
+- **Hallazgo de consistencia:** image5, con marca de agua ManualsLib, está referenciada en M7 aunque la matriz previa la había clasificado para exclusión. No se modifica ni se elimina en esta pasada; queda pendiente resolver procedencia/derechos y decidir mediante tarea auditada.
+- CSS estático de M7 confirma proporción conservada y ajuste responsive mediante `.m7-source-figure`; Beta real sigue pendiente.
+
+**Estado:** revisión visual fuente→asset avanzada; cierre bloqueado únicamente por image5 y la confirmación de image20/21/30 por hash, además de Beta visual.
