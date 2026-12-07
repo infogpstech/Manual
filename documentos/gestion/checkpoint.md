@@ -355,3 +355,12 @@
 - Inventario Word Parte I: dos imágenes en párrafos preliminares 1 y 3; no se localizaron imágenes fuente en el cuerpo 109–182. Los dos warning del HTML son iconos.
 - No se pudo ejecutar comparación visual lado a lado: no hay render web ni render de páginas PDF/Word disponible en esta conexión. Pendiente evidencia visual real; sin PASS.
 - No se modificó código, estilos, contenido ni assets del manual. M1 abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-RENDER-CI-031 — evidencia web recuperada (2026-12-07)
+- Se recuperó el artefacto `qa-visual-manual-303` del workflow `QA visual responsive del manual`, run 47858867300, commit 77d4caf380e859a52d523e4957a4957d87caf1c9, artifact 16077667877.
+- Chromium/Playwright generó capturas de M1 en 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Ocho respuestas HTTP 200; cero overflow horizontal; dos imágenes cargadas; cero rotas; cero sin alt; cero errores JS/consola.
+- Se revisaron capturas móvil 390 y escritorio 1440. El render web M1 ya está disponible. El compare Git 77d4caf...892099d confirma que los commits posteriores solo cambiaron documentación/gestión y borraron informes históricos; no cambiaron módulos, estilos, scripts ni assets.
+- El artefacto de fuentes aporta texto, medios DOCX y renders PDF selectivos pp.41,42,67,68,72,73; no aporta renders PDF pp.5–8 ni páginas Word Parte I 109–182. La paridad visual comparativa sigue pendiente por ese lado de la evidencia.
+- QA-VIS-031 añadido a la auditoría única. No se modificó el manual ni los documentos fuente. M1 sigue abierto; M2 bloqueado.
+- Próximo: resolver renderizado de las páginas fuente por un método automatizado/local disponible y continuar el cotejo visual M1.
