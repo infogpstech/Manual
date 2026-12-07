@@ -456,3 +456,11 @@
 - QA-VIS-024 y QA-VIS-025 agregados al informe: conceptos eléctricos sin correspondencia directa localizada en las siete fuentes principales; diferencia PDF/DOCX en alternador/sistema de carga.
 - Auditoría commit 1a6aec3dc39316e44f1f985cf6d942a2ce2636a9; plan commit aa3660b55be274cf9abe9a3615975e33f3cf5762; tareas commit 85e76c24d717e192e346b4f31a0181929028cda4; changelog commit 9db25a1b7207fc72663ec2c7e9208b4a44106243.
 - QA-VIS-023 permanece abierto para completar trazabilidad de todos los subapartados 1.2. M1 sigue abierto; no avanzar a M2. Sin cambios en código ni assets.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-VISUAL-INVENTORY — iconos y tablas (2026-12-07)
+- HEAD al inicio: 95a96b9f80909a5519fcda3fa3be18cbaf817025; rama redesign/manual-ux-2026-11-30; main protegida y sin cambios.
+- Se inspeccionaron los dos iconos warning_icon.png de M1: triángulo amarillo de advertencia, no figura didáctica; CSS 34×34 px. Parte I párrs.109–182 / PDF pp.5–8 no contienen figuras didácticas para los bloques cotejados.
+- Las tablas de M1 usan .table-scroll y overflow-x:auto; falta prueba real a 360/390/768/1366 px y verificación de foco/legibilidad.
+- Auditoría commit 3b4d20af77cb62626050724a76fc03b3321afb8d; plan commit 8c4b6a802a6d6b2f25adf0e9ddfd88e9f39c3843; tareas commit a7e0a1057639f16a24cd96f385fd719abc447f79; changelog commit 90406757c0fa7d4c94931aaa996a752c2a598634.
+- M1 permanece abierto por QA-VIS-023/024/025 y responsive pendiente. No se inicia M2. Sin cambios en HTML/CSS/JS/assets.
