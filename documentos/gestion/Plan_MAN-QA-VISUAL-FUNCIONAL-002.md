@@ -161,3 +161,10 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 
 ## Restricción de alcance confirmada por el responsable (2026-12-07)
 Esta etapa es exclusivamente una auditoría visual comparativa del manual web contra PDF y Word. Se deben registrar los hallazgos en el archivo único de auditoría y continuar con el siguiente bloque. No modificar código, contenido web, estilos, recursos, imágenes ni estructura. No aplicar correcciones ni implementar ampliaciones. La revisión estática de código no sustituye la comparación visual del renderizado. Si no se dispone de vista renderizada, dejar ese control pendiente y no declararlo aprobado. La implementación solo podrá comenzar en una fase posterior con autorización expresa.
+
+
+## QA-VIS-030 — cotejo visual de introducción M1
+- Alcance: PDF pp.5–8, Word Parte I párrs.109–182 y web `modulos/modulo1.html`.
+- Registrar que las dos imágenes del inventario Word de Parte I están en los párrafos preliminares 1 y 3; no se localizaron medios fuente en los párrafos 109–182. Los iconos warning del HTML son iconos, no imágenes fuente.
+- Comparación visual directa pendiente por falta de vista renderizada web y renders PDF/Word. No usar inspección estática como sustituto.
+- No modificar manual. M1 abierto y M2 bloqueado hasta evidencia visual comparativa y resolución de pendientes.
