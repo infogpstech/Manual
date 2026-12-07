@@ -324,3 +324,6 @@ Base protegida: `main` (NO MODIFICAR).
 - **Plan:** `Plan_MAN-PARTE-III-MEDIA-001.md`.
 - **Regla:** no recrear, recortar, alterar ni sustituir imágenes originales. Comparar cada figura con los assets reales de M1–M12 y mantener su orden/contexto.
 - **Estado:** extracción selectiva preparada; inspección visual e integración pendientes.
+
+
+- Incidencia de extracción: workflow run `47738899788` falló porque el paso selectivo precedía a la creación del inventario. Se reubica después de `extraer_medios_fuentes.py`; no hubo discrepancia de hashes ni modificación de fuentes.

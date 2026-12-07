@@ -194,6 +194,8 @@ jobs:
           path: extraccion/seleccionada/parte-v-m7-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Extract embedded PDF images and audit DOCX media
+        run: python scripts/extraer_medios_fuentes.py
       - name: Prepare selective Parte III media for visual parity review
         run: |
           python - <<'PY'
@@ -268,8 +270,6 @@ jobs:
           path: extraccion/seleccionada/parte-iii-media/
           if-no-files-found: error
           retention-days: 5
-      - name: Extract embedded PDF images and audit DOCX media
-        run: python scripts/extraer_medios_fuentes.py
       - name: Prepare unique embedded images from device PDFs
         run: |
           python - <<'PY'

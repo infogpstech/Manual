@@ -16,3 +16,8 @@ Revisar las 13 imágenes originales de Parte III que no obtuvieron coincidencia 
 Workflow previo: blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
 
 **Estado:** workflow preparado; extracción y cotejo visual pendientes.
+
+
+## Corrección de workflow
+
+La primera ejecución (`47738899788`) detectó que el paso selectivo estaba antes de la generación del inventario. Se movió después de `extraer_medios_fuentes.py`. El siguiente run debe confirmar que se publica el artefacto `parte-iii-media-selective`.

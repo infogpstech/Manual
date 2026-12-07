@@ -1701,3 +1701,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (preparación)
 - Se añade extracción selectiva de los medios originales de Parte III, con verificación de SHA-256 y contexto de párrafos, evitando descargar el artefacto completo de 255 MB.
+
+
+## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (corrección de workflow)
+- Se corrige el orden del paso selectivo: ahora se ejecuta después de crear `inventario_medios_fuentes.tsv`.
+- El run previo falló por secuenciación; no se detectó corrupción de medios ni discrepancia del hash del DOCX.

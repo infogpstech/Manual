@@ -1848,3 +1848,11 @@
 - Se añade al workflow una extracción selectiva de medios originales con hash/contexto; backup del workflow: blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
 - Auditoría: `Auditoria_MAN-PARTE-III-MEDIA-001.md`; plan: `Plan_MAN-PARTE-III-MEDIA-001.md`.
 - Siguiente: ejecutar extracción, inspeccionar los medios y comparar con los recursos actuales sin recrear ni alterar los originales.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — corrección del workflow (2026-12-06)
+- Primer run: `47738899788`, fallo en `Prepare selective Parte III media` porque el inventario aún no existía.
+- Causa: el paso se ejecutaba antes de `extraer_medios_fuentes.py`; el log confirma `FileNotFoundError: extraccion/inventario_medios_fuentes.tsv`.
+- Corrección: mover el paso selectivo después de generar el inventario; los pasos previos y la verificación del DOCX pasaron.
+- No se alteró el documento fuente ni los medios.
+- Siguiente: commit de corrección y rerun `[parity-only]`.

@@ -30,3 +30,13 @@ Backup exacto del workflow: blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
 6. Si el formato no es compatible con el navegador, documentar la conversión técnica necesaria sin alterar ni descartar el original.
 
 **Estado:** preparación de extracción selectiva; inspección visual e integración pendientes.
+
+
+## Corrección de orden del workflow — 2026-12-06
+
+- Ejecución `47738899788` falló en la etapa selectiva porque el paso se ubicó antes de `extraer_medios_fuentes.py`, que es quien crea `inventario_medios_fuentes.tsv`.
+- La verificación del DOCX y los pasos previos finalizaron correctamente; el error fue de orden de ejecución, no de integridad de los medios.
+- Se reubica la extracción selectiva inmediatamente después de generar el inventario y antes de preparar los demás artefactos.
+- No se modifica el DOCX ni se cambia el contenido del extractor.
+
+**Estado:** corrección de workflow preparada; rerun pendiente.
