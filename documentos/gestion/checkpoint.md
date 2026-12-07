@@ -372,3 +372,10 @@
 - Se revisó el artefacto Pages actual: no contiene PDF/DOCX fuente. `fuentes-extraidas.zip` contiene texto/medios y solo renders PDF selectivos pp.41,42,67,68,72,73. La búsqueda exacta en Library no encontró los originales.
 - No se utilizaron presentaciones ni manuales complementarios como sustitutos. La paridad visual fuente-web M1 sigue pendiente; el render web M1 ya está recuperado.
 - Sin cambios al manual ni a las fuentes. M1 abierto; M2 bloqueado.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M1-TABLE-033 — tabla 1.2.10 responsive (2026-12-07)
+- QA-VIS-033 confirmado en capturas Chromium M1 de 320 y 390 px: tabla de tres columnas comprimida; encabezados y términos se parten en fragmentos, filas excesivamente altas.
+- El hint «Desliza horizontalmente» aparece, pero el documento no presenta overflow. HTML asigna `.table-scroll`; la regla CSS de `min-width:520px` requiere `.table-scroll--wide`, clase ausente en ese wrapper.
+- Es un defecto responsive de contenido complementario web; no una omisión fuente PDF/Word M1. No modificar CSS/HTML durante auditoría.
+- Próximo: revisar la tabla del glosario en móvil. M1 sigue abierto; M2 bloqueado.
