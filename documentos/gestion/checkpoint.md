@@ -1934,3 +1934,12 @@
 - M7 incorpora las tres figuras en contexto, con texto alternativo, pies, carga diferida y proporción conservada mediante CSS responsive.
 - image17 continúa excluida; revisión visual Beta móvil/escritorio pendiente.
 - Integración reproducible desde el flujo de extracción; no se publican asignaciones universales.
+
+
+## MAN-CP-MAN-PARTE-IV-IGNITION-CUT-001 — integrador preparado (2026-12-07)
+- Artefacto selectivo `parte-iv-ignition-media-selective`, run `47811936404`, publicado correctamente.
+- Inspección visual: image34 es una fotografía de arnés/conexiones detrás del tablero (1280 × 573); image36 es un diagrama de Ford Escape 2013–2019 con tres ubicaciones (886 × 571).
+- Se conserva la composición completa y se integran como figuras independientes; no hay recreación ni recorte.
+- Script: `scripts/integrar_parte_iv_ignition_cut_m7.py`, valida DOCX, hashes, contexto OOXML y backup M7 antes de editar.
+- Backup exacto workflow previo: blob `7678de5026fbd711998496e4d347fdd1f0e7432f`.
+- Siguiente: ejecutar únicamente este integrador con etiquetas `[parity-only][part-iv-ignition-media-only]`.

@@ -34,6 +34,7 @@ on:
       - "scripts/integrar_medios_wdp_m7.py"
       - "scripts/integrar_medios_parte_iii_m4.py"
       - "scripts/integrar_medios_parte_iii_visuals.py"
+      - "scripts/integrar_parte_iv_ignition_cut_m7.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -55,7 +56,7 @@ jobs:
           pip install python-docx pymupdf pillow pytesseract
       - name: Validate and test local deduplicating extractor
         run: |
-          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py scripts/integrar_medios_pdf_m4_m7.py scripts/integrar_medios_wdp_m7.py scripts/integrar_medios_parte_iii_m4.py scripts/integrar_medios_parte_iii_visuals.py
+          python -m py_compile scripts/extraer_texto_fuentes.py scripts/extraer_medios_fuentes.py scripts/extraer_imagenes_fuentes_local.py scripts/integrar_st907_sin_pdf.py scripts/integrar_dashcam_jc371.py scripts/auditar_paridad_word_html.py scripts/integrar_infografia_m3.py scripts/integrar_imagenes_recepcion_m3.py scripts/integrar_imagenes_seguridad_m3.py scripts/integrar_imagenes_vectoriales_m3.py scripts/integrar_formato_orden_trabajo_m3.py scripts/integrar_herramientas_m5.py scripts/integrar_iconos_sleep_mode_m7.py scripts/integrar_medios_pdf_m4_m7.py scripts/integrar_medios_wdp_m7.py scripts/integrar_medios_parte_iii_m4.py scripts/integrar_medios_parte_iii_visuals.py scripts/integrar_parte_iv_ignition_cut_m7.py
           python scripts/extraer_texto_fuentes.py --self-test
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
       - name: Extract DOCX and PDF text in source order
@@ -578,6 +579,9 @@ jobs:
       - name: Integrate Part III cable gauges and staggered splices into M4
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_medios_parte_iii_m4.py
+      - name: Integrate Part IV ignition location figures into M7
+        if: ${{ contains(github.event.head_commit.message, '[part-iv-ignition-media-only]') }}
+        run: python scripts/integrar_parte_iv_ignition_cut_m7.py
       - name: Validate original Part III visual media
         if: ${{ contains(github.event.head_commit.message, '[part-iii-media-only]') }}
         run: python scripts/integrar_medios_parte_iii_visuals.py --dry-run
