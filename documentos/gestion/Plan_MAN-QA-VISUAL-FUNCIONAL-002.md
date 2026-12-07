@@ -92,3 +92,11 @@ Cotejar el manual web actual con el PDF consolidado y las siete partes DOCX, ver
 - QA-VIS-015: faltan detalles de conexión y ubicación del micrófono en su sección web.
 - QA-VIS-016: «Norma Técnica» sobre Western Union carece de referencia normativa identificada.
 - Resto de imágenes, pruebas, periféricos y responsive pendientes.
+
+
+## Avance de M5 (2026-12-07)
+- Texto de multímetro, probador de línea, desarmadores, cúter, pelacables, remachadora, herramientas y materiales cotejado con PDF pp. 14–20 y DOCX Parte II.
+- QA-VIS-016: medidas Torx/hex y sockets 5.5/7/10 mm, incluida referencia Ford Escape 2008–2012, sin respaldo en el pasaje fuente.
+- QA-VIS-017: contradicción entre M3 (no usar brillo para determinar voltaje) y M5 (brillo como referencia aproximada).
+- QA-VIS-018: duplicación de identificación coaxial/fibra óptica entre M4/M5 y desmontaje entre M5/M6; definir ubicación canónica.
+- Imágenes fuente y responsive pendientes.

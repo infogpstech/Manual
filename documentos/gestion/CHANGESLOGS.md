@@ -2017,3 +2017,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Verificadas visualmente cuatro figuras fuente (image39–42): puntos de conexión, recorrido del arnés, calibres de cable y empalmes escalonados; coinciden con los recursos web.
 - Se registran QA-VIS-013 (contradicción de soldadura en micrófono), QA-VIS-014 (detalles de conexión/ubicación de micrófono omitidos) y QA-VIS-015 («Norma Técnica» sin referencia identificada).
 - Quedan pendientes imágenes de empalmes/terminales/relés/periféricos, pruebas, aceptación y responsive. Sin cambios de código ni recursos productivos.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / cotejo M5
+- Cotejados PDF pp. 14–20 y DOCX Parte II, párrafos 1–165: multímetro, probador de línea, desarmadores, cúter, pelacables, remachadora, otras herramientas y materiales.
+- Se registran QA-VIS-016 (medidas de desarmadores/cubos añadidas sin respaldo en el pasaje), QA-VIS-017 (criterios contradictorios M3/M5 sobre brillo del probador) y QA-VIS-018 (duplicación coaxial/fibra entre M4/M5 y desmontaje entre M5/M6).
+- Imágenes fuente de herramientas y seguridad pendientes de cotejo visual individual; responsive pendiente. Sin cambios de código ni assets.

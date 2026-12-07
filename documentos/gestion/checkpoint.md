@@ -1,29 +1,5 @@
 # Checkpoint de continuidad — Manual
 
-## MAN-CP-MAN-PARTE-VI-MEDIA-001 — corrección CRC del extractor (2026-12-07)
-- HEAD verificado: `1b0a873fbc3b24007264eaaf82e396beecc7a0ec`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y sin cambios.
-- Ejecución de extracción: run `47837380575`; compilación, self-test, extracción de fuentes y mapa OOXML (296 referencias) PASS; extracción selectiva Parte VI bloqueada por `BadZipFile: Bad CRC-32` en `word/media/image24.png`.
-- Diagnóstico: `scripts/extraer_texto_fuentes.py` ya contiene la compatibilidad `zipfile.ZipExtFile._update_crc=lambda self,data:None`; el extractor selectivo no la aplicaba. Se mantendrá la verificación de bytes y SHA-256 del inventario como control de integridad.
-- Backup exacto del extractor antes de corregir: blob `4adb63b0fd10d5ce3e89e654c1b39643ef52cc7c`.
-- Próximo: aplicar la compatibilidad existente al extractor Parte VI, sin modificar fuentes ni recursos productivos; repetir run selectivo y revisar 25 medios/30 referencias.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-PARTE-VI-MEDIA-001 — extracción recuperada y cotejo preliminar (2026-12-07)
 - HEAD previo de corrección: 1b0a873fbc3b24007264eaaf82e396beecc7a0ec; corrección de CRC en commit 5ee4cd3798578595f817b7964c7c5d7310122c64.
 - Run 47837380575 falló por CRC-32 en image24; se aplicó el workaround existente manteniendo controles de tamaño y SHA-256.
@@ -435,3 +411,11 @@
 - Se conserva QA-VIS-013 para M3 y se renumeran los hallazgos de M4: micrófono/soldadura QA-VIS-014, detalles de conexión/ubicación QA-VIS-015 y rótulo «Norma Técnica» QA-VIS-016.
 - Se actualizaron auditoría, tareas, plan y changelog para mantener trazabilidad única. Sin cambios en código ni recursos productivos.
 - Este registro documenta la corrección en el mismo commit.
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5 — cotejo herramientas y seguridad (2026-12-07)
+- HEAD de inicio: `f54312f699fb868673b953e4d5d050bb25127bb4`; rama `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Cotejo textual M5 con PDF pp. 14–20 y DOCX Parte II, párrafos 1–165: herramientas de medición, corte, pelado, remachado y materiales.
+- QA-VIS-016: medidas de desarmadores y sockets añadidas sin respaldo en el pasaje cotejado; QA-VIS-017: contradicción M3/M5 sobre brillo del probador de línea; QA-VIS-018: duplicación de coaxial/fibra y desmontaje entre módulos.
+- Imágenes fuente y responsive pendientes. No se modificó HTML/CSS/JS/assets.
+- Próximo: continuar con M6.

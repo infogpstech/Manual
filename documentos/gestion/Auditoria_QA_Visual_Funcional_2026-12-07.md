@@ -424,3 +424,63 @@ Continuar con M4 y sus fuentes correspondientes, sin cerrar los hallazgos de M3 
 
 ## 18. Próximo paso de auditoría
 Continuar con M5 y las fuentes que correspondan a las funciones/periféricos y pruebas de instalación; mantener abiertos QA-VIS-014 a QA-VIS-016 hasta recibir validación técnica.
+
+## 18. Cotejo de contenido — Módulo 5 / Parte II y Parte III (2026-12-07)
+
+**Fuentes cotejadas:** PDF pp. 14–20; DOCX Parte II, párrafos 1–165; y para prevención de cables/desmontaje, DOCX Parte III, párrafos 108–193. Se revisaron multímetro, probador de línea, desarmadores, cúter, pelacables, remachadora, otras herramientas, materiales, medidas de seguridad y prevención de cortocircuitos.
+
+### Resultados conformes
+- **Multímetro:** se conserva la medición de voltaje, resistencia y continuidad y se amplían las precauciones para medición de corriente en serie, evitando conectar el amperímetro directamente entre bornes de batería (PDF p. 14).
+- **Probador de línea:** la descripción de probadores digitales e incandescentes, limitaciones para pulsos negativos y necesidad de confirmar mediciones críticas con multímetro corresponde a PDF p. 15. La web incorpora advertencias adicionales para CAN/LIN, airbags y salidas electrónicas.
+- **Cúter, pelacables y remachadora:** se conserva la función, el uso correcto y las precauciones descritas en PDF pp. 17–19.
+- **Materiales de instalación:** la lista web mantiene GPS, arnés, OT, herramientas, cinta/cinchos, terminales de tierra, relé de cinco pines y pulsador SOS, en correspondencia con PDF p. 20 y DOCX Parte II, párrafos 154–165.
+- **No desconectar batería:** la advertencia se conserva y se repite en los apartados de prevención, de acuerdo con el criterio del manual fuente.
+
+### QA-VIS-016 — Se añaden medidas de herramientas y compatibilidad de vehículo sin respaldo en el pasaje fuente
+- **Módulo/sección:** M5, «5.1. Herramientas y Equipo de Medición — Desarmadores».
+- **Prioridad:** media.
+- **Estado:** confirmado; referencia técnica pendiente.
+- **Fuente:** PDF p. 16 y DOCX Parte II, párrafos 1–34.
+- **Web:** `modulos/modulo5.html`, línea 40.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** la web añade puntas Torx y hexagonales, cubos de 5.5 mm (asociados a Ford Escape 2008–2012), 7 mm y 10 mm. El pasaje fuente solo identifica Phillips y planos, indica que las medidas varían según marca/modelo/año y describe el uso de herramientas plásticas.
+- **Impacto:** se publican medidas y una compatibilidad de modelo/año como referencia concreta sin respaldo en la fuente cotejada.
+- **Corrección requerida:** aportar una fuente técnica para las medidas y la referencia Ford Escape; si no existe, conservar la formulación general de la fuente y no presentar esas medidas como requisito.
+- **Dependencias o dudas:** referencia de servicio específica por modelo/año.
+
+### QA-VIS-017 — Contradicción interna sobre estimar voltaje mediante el brillo del probador de línea
+- **Módulo/sección:** M5, «Probador de línea», en relación con M3 «Verificación del voltaje en cabina».
+- **Prioridad:** alta.
+- **Estado:** confirmado.
+- **Fuente:** PDF p. 15 y p. 34; la fuente permite usar el brillo como referencia aproximada.
+- **Web:** `modulos/modulo5.html`, líneas 93–100, frente a `modulos/modulo3.html`, línea 300.
+- **Viewport/navegador:** cotejo textual estático.
+- **Evidencia observada:** M5 indica que la lámpara incandescente puede ofrecer una referencia visual aproximada de tensión según su intensidad, mientras que M3 indica expresamente que no se determine el voltaje por el brillo del probador y prioriza el multímetro.
+- **Impacto:** el manual web ofrece dos criterios distintos sobre el mismo método de comprobación.
+- **Corrección requerida:** unificar el criterio técnico entre M3 y M5 y aclarar que la lectura visual no sustituye la medición con multímetro. Mantener las restricciones para circuitos electrónicos sensibles y no recomendar una prueba que no esté autorizada para el circuito concreto.
+- **Dependencias o dudas:** validación del responsable técnico sobre el alcance permitido del probador incandescente.
+
+### QA-VIS-018 — Se repiten bloques de contenido entre M4, M5 y M6
+- **Módulo/sección:** M5, «5.4. Prevención de Cortocircuito y Manejo de Herramientas», en relación con M4 y M6.
+- **Prioridad:** baja.
+- **Estado:** confirmado.
+- **Fuente:** DOCX Parte III, párrafos 108–131 (cables coaxiales/fibra óptica), 163–193 (desmontaje de paneles) y 136–161 (higiene/limpieza).
+- **Web:** M4, «Identificación de cables especiales y circuitos sensibles»; M5, líneas 317–387; M6, «6.1 Herramientas de Desmontaje» y «6.2 Procedimiento General de Desmonte».
+- **Viewport/navegador:** cotejo estructural/textual estático.
+- **Evidencia observada:** M5 vuelve a desarrollar la identificación de coaxial/fibra óptica que ya aparece en M4 y añade un bloque completo de técnicas para desmontar plásticos que también tiene un módulo propio en M6. Los criterios de limpieza se desarrollan además en M4 y M6.
+- **Impacto:** el lector puede encontrar instrucciones repetidas en distintos módulos, con riesgo de divergencias cuando se actualice una sola copia.
+- **Corrección requerida:** definir un módulo canónico para el desarrollo completo de cada tema y dejar en los otros módulos una advertencia breve o referencia cruzada. No eliminar los recordatorios de seguridad necesarios.
+- **Dependencias o dudas:** decisión editorial sobre ubicación canónica de identificación de cables, desmontaje y limpieza.
+
+### Cobertura visual pendiente de M5
+- Se identificaron recursos para puntas de desarmador, multímetro, probador de línea, cúter, pelacables, remachadora, ropa/EPP, prevención de cortocircuitos, cables especiales y desmontaje.
+- No se completó el cotejo individual de las imágenes fuente de herramientas contra cada recurso web; se mantiene pendiente la revisión de exactitud, tipo de recurso (fotografía/ilustración/icono), recorte, proporción, orden y legibilidad.
+- El rótulo `warning-icon` se utiliza como icono de advertencia y no debe confundirse con una figura didáctica del manual.
+
+## 19. Estado de cobertura de M5
+- **Texto de herramientas y seguridad:** cotejado parcialmente; QA-VIS-016/017/018 registrados.
+- **Imágenes y diagramas:** inventariados; cotejo visual individual pendiente.
+- **Responsive y Beta:** pendiente.
+
+## 20. Próximo paso de auditoría
+Continuar con M6 y cotejar desmontaje, prevención de daños, limpieza, retiro y desinstalación contra sus fuentes, manteniendo QA-VIS-018 abierto para decisión editorial.

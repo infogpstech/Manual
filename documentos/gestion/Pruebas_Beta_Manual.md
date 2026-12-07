@@ -1329,3 +1329,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que la imagen de calibres conserve legibles las referencias cable café 16 y calibre 22, y que no se recorte ninguna flecha o rótulo.
 - [ ] Verificar las figuras de puntos de conexión, recorrido del arnés y empalmes escalonados en móvil/escritorio.
 - [ ] Confirmar legibilidad de la lista de verificación final, evidencia fotográfica y criterios de aceptación en 360/390/768/1440 px.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — Módulo 5: herramientas y seguridad
+- [ ] Comparar individualmente las imágenes fuente de desarmadores, multímetro, probador de línea, cúter, pelacables, remachadora y otros materiales con sus recursos web.
+- [ ] Distinguir fotografías, ilustraciones didácticas e iconos de advertencia; verificar que ningún icono se presente como fotografía o figura técnica.
+- [ ] Revisar legibilidad de las advertencias del multímetro y probador de línea, especialmente las restricciones para CAN/LIN, airbags y módulos electrónicos.
+- [ ] Comprobar en móvil/escritorio la presentación de listas de herramientas, imágenes y advertencias en 360/390/768/1440 px.
