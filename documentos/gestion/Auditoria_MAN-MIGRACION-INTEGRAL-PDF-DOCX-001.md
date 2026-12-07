@@ -368,3 +368,10 @@ Se revisaron los primeros 60 de los 231 candidatos automáticos de Parte VII. Se
 - Se abrió `MAN-PARTE-III-MEDIA-001` para extracción selectiva, inspección visual y eventual integración contextual.
 - El workflow verifica SHA del DOCX, tamaño y SHA-256 de cada medio; conserva índice y contexto de párrafos.
 - Auditoría: `Auditoria_MAN-PARTE-III-MEDIA-001.md`; plan: `Plan_MAN-PARTE-III-MEDIA-001.md`.
+
+
+## Parte III — inspección de medios originales
+
+- Artefacto selectivo `parte-iii-media-selective` generado con integridad y contexto: 49 medios únicos, 58 contextos.
+- De los 13 candidatos sin coincidencia perceptual cercana, 11 figuras se seleccionaron para integración y 2 son equivalentes visuales ya representados.
+- Integración preparada en M2/M3/M7 mediante script verificable; pendiente de ejecución y Beta.

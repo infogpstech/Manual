@@ -1156,3 +1156,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Comparar las 13 figuras sin coincidencia perceptual cercana con los recursos existentes de M1–M12.
 - [ ] Confirmar que las imágenes originales no se recorten, recreen ni sustituyan.
 - [ ] Revisar orden, proporción, alineación y ubicación contextual en escritorio y móvil.
+
+
+### MAN-PARTE-III-MEDIA-001 — revisión de imágenes originales
+- [ ] Verificar las 5 figuras nuevas de M3 (baterías, voltímetro y toma 12/24 V).
+- [ ] Verificar las 3 figuras de M2 (arnés GV300 y GV58LAU) y sus advertencias de variante.
+- [ ] Verificar las 3 fotografías de relé/arnés GV58LAU en M7.
+- [ ] Confirmar que imagen 22 e imagen 26 no se dupliquen porque ya existe cobertura visual equivalente.
+- [ ] Revisar en móvil y escritorio proporciones, orden, pies y legibilidad.

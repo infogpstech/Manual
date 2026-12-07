@@ -299,3 +299,8 @@ Los 91 candidatos textuales quedaron clasificados: 85 cubiertos/sin contenido in
 ## Parte III — medios originales
 
 Se abre `MAN-PARTE-III-MEDIA-001` para inspeccionar 13 candidatos sin coincidencia perceptual cercana. La extracción selectiva preserva bytes, hash y contexto; no se declarará paridad visual hasta comparar las figuras con los assets actuales y revisar su ubicación.
+
+
+## Parte III — integración de 11 medios originales
+
+La inspección visual determinó 11 imágenes independientes para integrar en M2, M3 y M7 y dos equivalencias visuales que no deben duplicarse. Se conserva la extracción original con hashes y contexto. La integración y su validación Beta siguen pendientes.

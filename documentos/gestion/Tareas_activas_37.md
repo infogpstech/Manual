@@ -327,3 +327,13 @@ Base protegida: `main` (NO MODIFICAR).
 
 
 - Incidencia de extracción: workflow run `47738899788` falló porque el paso selectivo precedía a la creación del inventario. Se reubica después de `extraer_medios_fuentes.py`; no hubo discrepancia de hashes ni modificación de fuentes.
+
+
+## MAN-PARTE-III-MEDIA-001 — selección visual e integración de medios
+- **Fuente verificada:** Parte III DOCX SHA Git `3d1e74284d2afffedefe45fd91a540a8b7f69047`; artefacto selectivo run `47739108297`.
+- **Resultado visual:** de los 13 candidatos sin coincidencia perceptual cercana, 11 son figuras independientes que faltan y se integrarán; imagen 22 (coaxial/fibra) e imagen 26 (guantes) son equivalentes visuales ya representados en M5/M6.
+- **Destino:** 5 figuras en M3 (baterías, indicador de voltaje y toma 12/24 V), 3 en M2 (arnés GV300 y GV58LAU) y 3 en M7 (vistas del relé/arnés GV58LAU).
+- **Script:** `scripts/integrar_medios_parte_iii_visuals.py`.
+- **Workflow:** `.github/workflows/extraccion-fuentes.yml`; backup exacto previo: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
+- **Criterios:** copiar bytes originales y verificar SHA-256; añadir alt/pies contextualizados; no universalizar conexiones GV300/GV58LAU.
+- **Estado:** inspección visual completada; integración automatizada pendiente de ejecución.

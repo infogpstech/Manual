@@ -40,3 +40,23 @@ Backup exacto del workflow: blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
 - No se modifica el DOCX ni se cambia el contenido del extractor.
 
 **Estado:** corrección de workflow preparada; rerun pendiente.
+
+
+## Inspección visual de los 13 candidatos — 2026-12-06
+
+La revisión individual del artefacto selectivo identificó 11 figuras independientes que no están representadas por un asset equivalente y 2 equivalencias visuales:
+- **Integrar (11):** image12.jpeg e image13.jpeg (diagramas de baterías en paralelo/serie); image15.png (tablero con indicador de voltaje); image16.jpeg e image17.png (toma de corriente y accesorio 12/24 V); image35.jpeg e image36.png (arnés GV58LAU); image37.png (diagrama de conexiones del arnés GV300); image48.png, image49.png e image50.png (vistas del relé/arnés GV58LAU).
+- **Equivalente (2):** image22.png corresponde visualmente a la comparación coaxial/fibra ya representada en M5; image26.jpeg muestra guantes de trabajo equivalentes a la figura de guantes existente en M5/M6. No duplicar.
+- Los 11 medios que se integrarán se copiaron directamente del DOCX con tamaños y SHA-256 contrastados con el inventario; el workflow volverá a verificar el SHA Git del DOCX.
+- La imagen de conexiones GV300 incluye una leyenda +12 V; su pie advierte que es el ejemplo ilustrado y exige verificar el rango del equipo en la etiqueta/ficha OEM.
+- Las fotos de relé/arnés GV58LAU se presentan como referencia de una variante, no como esquema universal.
+
+## Integración preparada
+
+Script: `scripts/integrar_medios_parte_iii_visuals.py`.  
+Workflow: `.github/workflows/extraccion-fuentes.yml`.  
+Backup del workflow antes de esta integración: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
+
+El script tiene modo `--dry-run` para verificar DOCX, medios, hashes y cinco puntos de inserción antes de copiar. El modo `--apply` conserva los bytes originales y actualiza M2, M3, M7 y registros.
+
+**Estado:** clasificación visual terminada; integración automatizada pendiente.

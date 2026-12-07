@@ -1856,3 +1856,12 @@
 - Corrección: mover el paso selectivo después de generar el inventario; los pasos previos y la verificación del DOCX pasaron.
 - No se alteró el documento fuente ni los medios.
 - Siguiente: commit de corrección y rerun `[parity-only]`.
+
+
+## MAN-CP-MAN-PARTE-III-MEDIA-001 — selección visual (2026-12-06)
+- Extracción selectiva completada en workflow run `47739108297`: 49 medios únicos, 58 contextos de párrafo; 11 candidatos seleccionados para integración y 2 clasificados como equivalentes visuales.
+- 11 imágenes: 5 M3 (baterías serie/paralelo, indicador de voltaje, toma 12/24 V), 3 M2 (arnés GV300/GV58LAU), 3 M7 (relé GV58LAU).
+- Imagen 22 equivalente a la figura coaxial/fibra de M5; imagen 26 equivalente a los guantes ya mostrados en M5/M6. No duplicar.
+- Se creó `scripts/integrar_medios_parte_iii_visuals.py` para copiar y verificar los bytes originales y actualizar M2/M3/M7.
+- Backup del workflow previo a la nueva integración: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
+- Próximo: ejecutar validación `--dry-run`, integrar y registrar el commit generado por Actions.

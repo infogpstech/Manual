@@ -1706,3 +1706,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (corrección de workflow)
 - Se corrige el orden del paso selectivo: ahora se ejecuta después de crear `inventario_medios_fuentes.tsv`.
 - El run previo falló por secuenciación; no se detectó corrupción de medios ni discrepancia del hash del DOCX.
+
+
+## 2026-12-06 — MAN-PARTE-III-MEDIA-001 (clasificación visual)
+- Se inspeccionaron los 13 candidatos de Parte III sin coincidencia perceptual cercana: 11 figuras independientes para integrar y 2 equivalentes visuales ya representados (coaxial/fibra y guantes).
+- Se preparó un script idempotente con validación SHA-256 para integrar las 11 imágenes originales en M2, M3 y M7.

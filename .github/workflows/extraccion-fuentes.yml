@@ -32,7 +32,8 @@ on:
       - "scripts/integrar_medios_bomba_ignicion_m7.py"
       - "scripts/integrar_medios_pdf_m4_m7.py"
       - "scripts/integrar_medios_wdp_m7.py"
-      - "scripts/integrar_medios_parte_iii_m4.py"
+      - "scripts/integrar_medios_parte_iii_m4.py scripts/integrar_medios_parte_iii_visuals.py"
+      - "scripts/integrar_medios_parte_iii_visuals.py"
       - "documentos/fuentes/**"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
@@ -499,6 +500,22 @@ jobs:
       - name: Integrate Part III cable gauges and staggered splices into M4
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_medios_parte_iii_m4.py
+      - name: Validate original Part III visual media
+        if: ${{ contains(github.event.head_commit.message, '[part-iii-media-only]') }}
+        run: python scripts/integrar_medios_parte_iii_visuals.py --dry-run
+      - name: Integrate original Part III figures into M2, M3 and M7
+        if: ${{ contains(github.event.head_commit.message, '[part-iii-media-only]') }}
+        run: |
+          python scripts/integrar_medios_parte_iii_visuals.py --apply
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modulos/modulo2.html modulos/modulo3.html modulos/modulo7.html assets/images/m3_baterias_paralelo_fuente.jpeg assets/images/m3_baterias_serie_fuente.jpeg assets/images/m3_indicador_voltaje_tablero_fuente.png assets/images/m3_toma_encendedor_fuente.jpeg assets/images/m3_accesorio_toma_12_24v_fuente.png assets/images/m2_arnes_gv58lau_conector_fuente.jpeg assets/images/m2_arnes_gv58lau_fusible_fuente.png assets/images/m2_arnes_gv300_conexiones_fuente.png assets/images/m7_rele_gv58lau_vista_inferior_fuente.png assets/images/m7_rele_gv58lau_vista_lateral_fuente.png assets/images/m7_rele_gv58lau_conjunto_fuente.png documentos/gestion/Auditoria_MAN-PARTE-III-MEDIA-001.md documentos/gestion/Plan_MAN-PARTE-III-MEDIA-001.md documentos/gestion/Tareas_activas_37.md documentos/gestion/checkpoint.md documentos/gestion/CHANGESLOGS.md documentos/gestion/Pruebas_Beta_Manual.md
+          if git diff --cached --quiet; then
+            echo "Part III original media already integrated."
+          else
+            git commit -m "docs(manual): integrate original part three media"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: fuentes-extraidas

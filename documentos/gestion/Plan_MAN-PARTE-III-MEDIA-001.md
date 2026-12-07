@@ -21,3 +21,14 @@ Workflow previo: blob `ad409925a7992fe9ab4c73bc5511298748869d3e`.
 ## Corrección de workflow
 
 La primera ejecución (`47738899788`) detectó que el paso selectivo estaba antes de la generación del inventario. Se movió después de `extraer_medios_fuentes.py`. El siguiente run debe confirmar que se publica el artefacto `parte-iii-media-selective`.
+
+
+## Clasificación y ejecución preparada
+
+- 13 candidatos inspeccionados: 11 figuras independientes seleccionadas para integración; 2 equivalentes visuales (coaxial/fibra y guantes) no se duplican.
+- Destinos: 5 figuras M3, 3 M2 y 3 M7.
+- Se creó el script idempotente `scripts/integrar_medios_parte_iii_visuals.py` con verificación de SHA Git del DOCX, SHA-256/tamaño de cada medio y anclas HTML.
+- Workflow: se ejecutará solo con etiqueta `[part-iii-media-only]`; los demás integradores quedan excluidos mediante `[parity-only]`.
+- Backup del workflow: blob `27dbe1ce1ca755ee37a7ee302349492c52a0aea0`.
+
+**Siguiente:** commit del script/workflow y ejecución del dry-run; luego integración y Code Review.
