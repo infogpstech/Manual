@@ -310,3 +310,9 @@ Cuando falte un render, investigar y probar soluciones en la misma sesión. Regi
 - 1.3: siete competencias y orden general conservados, pero la web incluye texto introductorio/cierre y condensa detalles ya registrados en QA-VIS-002. Sin figuras fuente omitidas.
 - 1.4: doce términos fuente presentados en lista numerada; web los convierte en tabla de dos columnas y añade entradas complementarias. Las pérdidas/cambio terminológico se mantienen en QA-VIS-003. La tabla móvil es larga y estrecha, sin recorte lateral observado.
 - M1 no se cierra: QA-VIS-002/003 continúan pendientes de corrección autorizada y validación Beta.
+
+
+## QA-VIS-049 — cotejo visual de presaberes M1
+- PDF p.6 y Word Parte I p.7 comparados visualmente con capturas web 390/1440.
+- 1.1.1–1.1.4 conservan orden; 1.1.2 amplía dos viñetas fuente a tres bloques web, cambia «Triangulación» por «Trilateración» y no explicita altitud en la frase de coordenadas.
+- QA-VIS-004 sigue abierto para validación técnica; sin cambios productivos.

@@ -2276,3 +2276,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — QA-VIS-048, cotejo visual de competencias y glosario M1
 - Comparados los renders PDF pp.7–8 y Word Parte I pp.8–9 con capturas web M1 390/1440. Se documentó la estructura visual de 1.3 y 1.4 y se confirmó visualmente el contexto de QA-VIS-002/003.
 - Se reutilizaron artefactos existentes; no se modificaron fuentes ni código productivo.
+
+
+## 2026-12-07 — QA-VIS-049, cotejo visual de presaberes M1
+- Comparados PDF p.6, Word Parte I p.7 y capturas web 390/1440. Se confirma visualmente la ampliación y diferencia terminológica de 1.1.2 ya registrada en QA-VIS-004.
+- No se modificó código ni fuentes.

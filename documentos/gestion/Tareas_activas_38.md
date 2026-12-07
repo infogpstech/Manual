@@ -345,3 +345,9 @@
 - 1.3: siete competencias y orden general conservados; se confirman diferencias de contenido ya registradas en QA-VIS-002, más párrafo introductorio/cierre editorial adicionales. Sin figuras fuente omitidas.
 - 1.4: fuente presenta doce definiciones numeradas; web usa tabla de dos columnas y añade términos complementarios. Se confirman las pérdidas/cambio terminológico de QA-VIS-003. En móvil la tabla es alta y estrecha, sin recorte lateral observado.
 - Sin cambios productivos. M1 continúa abierto.
+
+
+### MAN-QA-VISUAL-FUNCIONAL-002 — QA-VIS-049, cotejo visual M1 presaberes
+- PDF p.6, Word Parte I p.7 y capturas web 390/1440 px inspeccionadas.
+- Los cuatro apartados 1.1.1–1.1.4 conservan el orden; 1.1.2 pasa de dos viñetas fuente a tres bloques explicativos web y cambia «Triangulación» por «Trilateración y cálculo de posición». La fuente explicita altitud y la web no la incluye en la frase revisada.
+- QA-VIS-004 permanece abierto para validación técnica; no se cambió contenido ni código.

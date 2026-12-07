@@ -1408,3 +1408,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Comparación PDF p.7 / Word Parte I p.8 con web M1 390/1440: siete competencias en el mismo orden general; QA-VIS-002 conserva los detalles de contenido que deben restituirse.
 - [x] Comparación PDF p.8 / Word Parte I p.9 con tabla web: doce definiciones fuente, estructura convertida a tabla de dos columnas y términos adicionales; QA-VIS-003 conserva las diferencias de definición/terminología.
 - [ ] Restituir contenido fuente en fase autorizada y volver a validar legibilidad de glosario a 320/360/390/430/768/1024/1440 px.
+
+
+## QA-VIS-049 — cotejo visual de presaberes M1
+- [x] PDF p.6 / Word Parte I p.7 comparados con web 390/1440: estructura de cuatro apartados y orden general conservados.
+- [ ] Resolver QA-VIS-004: validar la terminología «Triangulación» / «Trilateración» y conservar la referencia fuente a latitud, longitud y altitud.
+- [ ] Revisar el alcance de los bloques adicionales «Constelaciones GNSS» sin sustituir el contenido fuente.
