@@ -2084,3 +2084,10 @@
 - El log resumido no enumera las 32 incidencias individualmente; no se atribuyen a image35 ni se declara que sean solo errores externos.
 - Pages run `47827516681`: SUCCESS.
 - Pendiente: revisar el reporte de QA de forma selectiva y crear correcciones independientes según incidencias confirmadas; no descargar el artefacto de 388 MB sin necesidad justificada.
+
+
+## MAN-CP-MAN-PARIDAD-PARTE-V-001 — extracción selectiva de image28
+- Se confirma el blob Git del DOCX Parte V: `74d3f58116a5b4f46ab42037edec2c91a651e80c`.
+- Workflow preparado para extraer únicamente `word/media/image28.png` (párrafo 246), con tamaño 2,529,195 bytes y SHA-256 `7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f`.
+- Extracción/publicación aislada por etiqueta `[part-v-image28-only]`; no se ejecutan integradores de contenido.
+- Próximo: disparar workflow, inspeccionar figura y decidir si existe equivalencia en M7.

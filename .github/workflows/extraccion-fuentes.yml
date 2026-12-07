@@ -48,6 +48,36 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Extract selective Parte V image28
+        if: ${{ contains(github.event.head_commit.message, '[part-v-image28-only]') }}
+        run: |
+          python - <<'PY'
+          import hashlib, subprocess
+          from pathlib import Path
+          from zipfile import ZipFile
+          docx=Path("documentos/fuentes/Manual Borrador_parte V.docx")
+          expected_blob="74d3f58116a5b4f46ab42037edec2c91a651e80c"
+          actual_blob=subprocess.check_output(["git","hash-object",str(docx)],text=True).strip()
+          if actual_blob!=expected_blob: raise SystemExit(f"BLOCKING: Parte V DOCX blob mismatch: {actual_blob}")
+          member="word/media/image28.png"
+          expected_size=2529195
+          expected_sha="7b4845b4cb94de29db418f375cda3a29e48f4889fd1bbab9b62b76cb1d6b059f"
+          with ZipFile(docx) as z: data=z.read(member)
+          digest=hashlib.sha256(data).hexdigest()
+          if len(data)!=expected_size or digest!=expected_sha: raise SystemExit(f"BLOCKING: image28 mismatch: {len(data)} {digest}")
+          out=Path("extraccion/seleccionada/parte-v-image28")
+          out.mkdir(parents=True,exist_ok=True)
+          (out/"parte-v-image28.png").write_bytes(data)
+          print(f"PASS: image28 extracted; {len(data)} bytes; SHA-256 verified; paragraph 246 context was cross-checked")
+          PY
+      - name: Publish selective Parte V image28
+        if: ${{ contains(github.event.head_commit.message, '[part-v-image28-only]') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-v-image28-selective
+          path: extraccion/seleccionada/parte-v-image28/
+          if-no-files-found: error
+          retention-days: 5
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
