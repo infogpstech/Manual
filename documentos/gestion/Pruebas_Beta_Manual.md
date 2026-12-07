@@ -1365,3 +1365,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 - [ ] Confirmar en M7 las cuatro parejas de recursos gráficos repetidos (`moto_rele_pulso_negativo.webp`, `m7_rele_interfaz_senal_positiva.png`, `m7_bloqueo_seguros_iconos.png`, `m7_advertencia_circuito.png`) contra la secuencia y contexto fuente; conservar repeticiones intencionales.
 - [ ] Verificar que las 53 referencias de imagen que actualmente resuelven localmente sigan cargando correctamente en navegador; la comprobación estática de rutas no valida descarga/renderizado real.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — M1, verificación pendiente para Beta/navegador real
+- [ ] M1: comprobar tabla 1.2.10 en 320/360/390/430/768/1024/1440 px; verificar scroll horizontal interno, encabezados, foco del contenedor y legibilidad sin overflow global.
+- [ ] M1: comprobar glosario 1.4 en 320/360/390/430/768/1024/1440 px; verificar ancho de columnas, cortes de palabras, altura de filas y ausencia de recorte.
+- [ ] M1: verificar apertura/cierre de los cuatro acordeones, enlaces profundos, retorno al inicio y sincronización del panel lateral al hacer scroll manual.
+- [ ] M1: revisar en navegador real la posición, tamaño y alineación de los dos iconos de triángulo; cotejar su color con la consecuencia técnica de cada aviso.
+- [ ] M1: confirmar que el aviso de fusibles no se interprete como obligación universal hasta que QA-VIS-024 tenga resolución técnica documentada.

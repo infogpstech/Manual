@@ -2242,3 +2242,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-07 — QA-VIS-041, avisos triangulares M1
 - Se registró que los dos avisos de M1 1.2 utilizan el triángulo amarillo. La clasificación final queda pendiente según consecuencia técnica; Add-a-Fuse sigue cuestionado por QA-VIS-024. No se modificó código productivo.
+
+
+## 2026-12-07 — ampliación de pruebas Beta M1
+- Se añadieron verificaciones específicas de tabla 1.2.10, glosario, acordeones, navegación por hash, sincronización del panel y triángulos. Permanecen pendientes de ejecución en navegador real.
+- Inspección estática de main.js/navigation.js/CSS confirma estructura y lógica declarada, pero no sustituye la prueba interactiva. QA-VIS-033 sigue abierto.
