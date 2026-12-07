@@ -1343,3 +1343,22 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar que el procedimiento de desinstalación muestre claramente identificación de unidad/accesorios, restauración de circuitos, pruebas, OT, fotos y notificación a monitoreo.
 - [ ] Comprobar que la reactivación indique el umbral temporal, la condición de unidad REC y las autorizaciones correspondientes una vez validadas.
 - [ ] Revisar legibilidad de advertencias y listas de verificación en 360/390/768/1440 px.
+
+
+## MAN-QA-VISUAL-FUNCIONAL-002 — Módulo 7: señales, relés e inmovilización
+- [ ] Cotejar texto, diagramas y configuraciones de relés con las páginas y apartados fuente correspondientes; distinguir esquema ilustrativo de aplicación validada por vehículo.
+- [ ] Comparar las fotografías de relés/arneses GV58LAU y las configuraciones particulares con la secuencia, recorte, proporción y contexto de la fuente.
+- [ ] Revisar el orden y la composición de los ejemplos Ford Territory 2025 (RY02, F29 y fotografía de fusilera); no reordenar hasta confirmar la fuente primaria.
+- [ ] Verificar Push Start, bomba de combustible, ignición, BCM y bloqueo de arranque: cada imagen debe conservar su contexto y no sugerir conexiones universales.
+- [ ] Revisar Lock/Unlock: mantener los iconos individuales donde corresponda y determinar si la figura compuesta `m7_bloqueo_seguros_iconos.png` repetida dos veces en 7.2.2 es intencional o duplicada.
+- [ ] Confirmar que Check Engine se presente como icono compacto y que los triángulos/avisos sean iconos junto al texto, no figuras ampliadas.
+- [ ] Revisar las figuras de motocicletas y Kill Switch, conservando secuencia, proporción, pie y contexto del modelo.
+- [ ] Probar seis instancias de video y cuatro IDs únicos; confirmar reproducción real de audio/video, enlaces alternativos y proporción 16:9.
+- [ ] Revisar acordeones, panel lateral y navegación activa en 360/390/768/1024/1366/1440 px.
+- [ ] No modificar código ni recursos durante la auditoría; registrar evidencia y hallazgos únicamente en el informe único.
+
+## Criterio estructural aclarado por el responsable (2026-12-07)
+- [ ] Glosario al final de cada módulo: ubicación correcta, no es incidencia.
+- [ ] Introducción breve en el panel lateral de portada y contenido completo al inicio de M1, después de la portada.
+- [ ] La tabla de contenido del PDF no se reproduce como página web; la sustituye la navegación propia del panel lateral.
+- [ ] El panel lateral mantiene navegación independiente y sincroniza el tema activo con el contenido visible.

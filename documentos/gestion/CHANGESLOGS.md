@@ -2029,3 +2029,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cotejados PDF pp. 100–108 y DOCX Parte VII: reinstalación, limpieza, desinstalación y reactivación.
 - Se registran QA-VIS-019 (falta método/figura de localización por botón de pánico), QA-VIS-020 (falta umbral de un mes y condiciones de reemplazo con unidad REC) y QA-VIS-021 (contenido adicional de desmontaje/almacenamiento sin fuente directa identificada en los pasajes).
 - Figuras y responsive pendientes. Sin cambios de código ni assets.
+
+
+## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002 / inspección preliminar M7
+- Inventario estático de `modulos/modulo7.html`: cinco acordeones principales, seis instancias de video con cuatro IDs únicos y recursos de relés, señales, Push Start, bomba, BCM y motocicletas.
+- QA-VIS-022: el mismo recurso compuesto `m7_bloqueo_seguros_iconos.png` aparece dos veces en 7.2.2; la pertinencia de la repetición queda pendiente de cotejo con la fuente.
+- Check Engine requiere confirmar escala en navegador; no se declara defecto sin evidencia.
+- No se completó aún el cotejo PDF/DOCX de M7, ni las pruebas responsive o de reproducción real. No se modificó código ni assets.
+- Se registró la aclaración estructural del responsable: glosario al final; introducción breve en panel lateral y completa al inicio de M1; navegación lateral propia en sustitución de la tabla de contenido del PDF.

@@ -14,3 +14,5 @@ El registro vigente de tareas es **[Tareas_activas_38.md](Tareas_activas_38.md)*
 3. Clasificar las 34 incidencias del último QA responsive.
 4. Corregir posteriormente jerarquía de acordeones/panel lateral, escalas de iconos y discrepancias gráficas.
 5. Confirmar reproducción audiovisual real de videos M7.
+
+- Aclaración editorial vigente: glosario al final de cada módulo; introducción breve en el panel lateral de portada y completa al inicio de M1; navegación lateral independiente en sustitución de la tabla de contenido del PDF. No registrar estas decisiones como defectos.

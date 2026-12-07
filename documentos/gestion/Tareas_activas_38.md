@@ -25,7 +25,7 @@
 - Representar subtemas importantes de todos los módulos en el panel lateral.
 - Mantener el panel lateral sticky/fijo y sincronizar tema activo con el contenido visible.
 - Abrir el contenido inicial/contextual sin clic innecesario; los 66 acordeones de M1–M12 están cerrados por defecto (cero activos); conservar enlaces profundos y avance automático sin saltos.
-- **Estado:** hallazgos confirmados; corrección posterior pendiente.
+- **Estado:** hallazgos confirmados; corrección posterior pendiente. La estructura editorial aclarada el 2026-12-07 (glosario al final, introducción en panel y comienzo de M1, navegación lateral en sustitución de la tabla de contenido PDF) es requisito válido, no incidencia.
 
 ## P1 — MAN-UX-IMAGE-FIDELITY-001: dimensiones, recortes y composición
 - Mantener infografías con el tamaño editorial actual y el mismo límite de presentación que las órdenes.
@@ -85,3 +85,11 @@
 3. Toda incidencia de la auditoría vigente se registra exclusivamente en `documentos/gestion/Auditoria_QA_Visual_Funcional_2026-12-07.md`; no crear auditorías paralelas por módulo.
 4. Conservar el historial de tareas; las auditorías obsoletas se eliminan por instrucción del responsable y no se recrean.
 5. Al cerrar una tarea, registrar commit, pruebas, resultado y siguiente dependencia.
+
+
+### Continuidad MAN-QA-VISUAL-FUNCIONAL-002 — M7 (2026-12-07)
+- Se realizó inventario estático de `modulos/modulo7.html`: cinco acordeones principales, secciones de relés/señales/ignición/START/bomba/BCM/motocicletas, seis instancias de reproductor y cuatro IDs de video únicos.
+- QA-VIS-022 registra que el mismo recurso compuesto `m7_bloqueo_seguros_iconos.png` se referencia dos veces en el apartado 7.2.2; debe compararse con la fuente antes de decidir si corresponde mantener una o ambas apariciones.
+- Check Engine se encuentra en un contenedor genérico y requiere comprobación de escala en navegador; no se confirma defecto sin evidencia visual.
+- El cotejo PDF/DOCX, imágenes, recortes, responsive y reproducción real de M7 sigue pendiente. No se modificó código ni assets.
+- Se incorporó expresamente la aclaración de estructura editorial: glosario al final; introducción breve en el panel lateral y completa al inicio de M1; navegación lateral propia en sustitución de la tabla de contenido del PDF.

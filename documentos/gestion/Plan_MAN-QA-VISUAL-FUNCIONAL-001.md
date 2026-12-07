@@ -3,7 +3,7 @@
 - **Fecha:** 2026-12-07.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Fase:** auditoría y documentación de hallazgos; sin cambios de código.
-- **Auditoría única:** `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- **Auditoría única:** `Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - **Registro maestro:** `Tareas_activas_38.md`.
 
 ## Objetivo
@@ -56,7 +56,15 @@ Verificar que el manual web reproduzca fielmente el manual consolidado PDF y sus
 
 ## Restricciones
 - No modificar HTML, CSS, JavaScript ni assets durante esta fase.
-- No crear auditorías separadas por módulo; ampliar `Auditoria_MAN-QA-VISUAL-FUNCIONAL-001.md`.
+- No crear auditorías separadas por módulo; ampliar `Auditoria_QA_Visual_Funcional_2026-12-07.md`.
 - No eliminar ni sobrescribir auditorías históricas.
 - No importar imágenes con marcas de agua ni diagramas/pinouts bloqueados sin la validación requerida.
 - Las correcciones se implementarán en una fase posterior, con respaldo, auditoría específica, revisión y pruebas.
+
+
+## Aclaración de estructura editorial obligatoria (2026-12-07)
+- El glosario se conserva al final de cada módulo; esta ubicación es correcta.
+- La introducción breve permanece en el panel lateral de la portada y la introducción completa al inicio de M1, inmediatamente después de la portada.
+- La tabla de contenido del PDF no se replica como página del manual web: la sustituye la navegación propia del panel lateral.
+- El panel lateral mantiene navegación independiente por módulos/subtemas y debe sincronizar el elemento activo con la sección visible.
+- Estas decisiones no se registrarán como defectos por diferir de la paginación o tabla de contenido del PDF.

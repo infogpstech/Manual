@@ -402,3 +402,13 @@
 - QA-VIS-019: falta método y figura fuente de localización por botón de pánico; QA-VIS-020: omite umbral de un mes y reglas de unidad REC; QA-VIS-021: procedimientos de desmontaje/almacenamiento ampliados sin fuente directa identificada.
 - Figuras y responsive pendientes. No se modificó HTML/CSS/JS/assets.
 - Próximo: continuar con M7 (relés, bloqueo y señales).
+
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-PRELIMINAR — inventario estructural (2026-12-07)
+- HEAD de inicio verificado: `96e7f8d3b9a854e8cb45411ab684be35ff8e70d9`; rama `redesign/manual-ux-2026-11-30`; rama base `main` consultada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9` y no modificada.
+- Se verificó el estado remoto de la rama de trabajo; el HEAD real era posterior al registrado en el resumen de tareas previo. No se realizó reset ni se sobrescribieron cambios.
+- Se inspeccionó estáticamente `modulos/modulo7.html`: cinco acordeones principales, seis instancias de video/cuatro IDs únicos, inventario de recursos de relés, señales, Push Start, bomba, BCM y motocicletas.
+- QA-VIS-022 registra la referencia duplicada del recurso compuesto `m7_bloqueo_seguros_iconos.png` en 7.2.2; queda pendiente contrastarla con la fuente antes de recomendar una corrección.
+- Check Engine requiere revisión de escala en navegador; el cotejo PDF/DOCX, imágenes, recortes, responsive y playback de M7 siguen pendientes. No se modificó HTML/CSS/JS ni assets.
+- Se incorporó la aclaración del responsable: glosario al final de cada módulo; introducción breve en panel lateral de portada y completa al inicio de M1; tabla de contenido del PDF sustituida por navegación lateral propia y sincronizada.
+- Próximo paso: completar cotejo de M7 contra PDF/DOCX y evidencia visual; mantener auditoría abierta.

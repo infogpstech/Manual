@@ -545,3 +545,40 @@ Continuar con M6 y cotejar desmontaje, prevención de daños, limpieza, retiro y
 
 ## 22. Próximo paso de auditoría
 Continuar con M7 y cotejar relés, bloqueo, señales, configuraciones de vehículos y ejemplos documentados contra sus fuentes, manteniendo QA-VIS-019 a QA-VIS-021 abiertos.
+
+## 23. Inspección estructural preliminar — Módulo 7 (2026-12-07)
+
+**Alcance de esta pasada:** inventario estático del HTML y de los recursos referenciados en `modulos/modulo7.html`. Esta revisión no se declara como cotejo completo contra el PDF/DOCX ni como aprobación visual en navegador: los archivos fuente binarios no pudieron extraerse en texto mediante la conexión GitHub disponible en esta sesión. No se atribuyen omisiones ni diferencias de contenido a la fuente sin esa comparación.
+
+### Estructura observada
+- El módulo presenta cinco acordeones principales: configuración/conexión de relés; identificación avanzada de conductores y señales; identificación IGN; identificación START; métodos de apagado remoto.
+- Dentro de los paneles se encuentran apartados de relés, corte de ignición, señales, caja de fusibles, Push Start, bomba de combustible, BCM, bloqueo de arranque y motocicletas.
+- Se identifican fotografías, diagramas, iconos de bloqueo/desbloqueo, advertencias y reproductores de video. Los elementos de advertencia usan el recurso `warning_icon1.png` con la clase `warning-icon`; no deben clasificarse como figuras didácticas.
+- Se identifican seis instancias de reproductor con cuatro identificadores de video distintos: `qtF-RcteLsk`, `gukqmK_ywoU`, `Cn7qpCiL9WU` e `IfSSr1jprfs`. La repetición de algunos videos corresponde a contextos diferentes y no se registra como duplicación defectuosa sin revisar la intención fuente.
+
+### QA-VIS-022 — Repetición del mismo recurso compuesto de iconos Lock/Unlock
+- **Módulo/sección:** M7, apartado 7.2.2, procedimiento de verificación de doble estado.
+- **Prioridad:** baja; revisión visual/editorial.
+- **Estado:** duplicación de referencia confirmada en HTML; pertinencia de la repetición pendiente.
+- **Web:** `modulos/modulo7.html`; el mismo archivo `m7_bloqueo_seguros_iconos.png` aparece dos veces en el mismo bloque, con pies de figura equivalentes.
+- **Evidencia observada:** ambas figuras referencian exactamente el mismo recurso compuesto, cuyo texto alternativo describe varios estados de cierre/apertura de seguros. En otras partes del módulo también existen recursos separados para los iconos de cierre y apertura (`m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png`).
+- **Impacto:** posible repetición visual innecesaria y riesgo de confundir una lámina compuesta con los iconos individuales requeridos para representar Lock y Unlock.
+- **Acción requerida:** comparar la figura con la fuente primaria y revisar su función en contexto. Mantener los iconos Lock/Unlock individuales donde corresponda. No retirar la figura compuesta ni cambiar el HTML durante la auditoría.
+- **Dependencias:** cotejo del recurso fuente, su secuencia y su ubicación en PDF/DOCX.
+
+### Verificaciones visuales aún pendientes
+- Confirmar que el testigo Check Engine (`m7_testigo_motor.webp`) se presente como icono compacto y no como fotografía/figura ampliada. En el HTML se encuentra dentro de un contenedor genérico, sin una clase específica de escala de testigo; esto requiere medición en navegador antes de clasificarlo como defecto.
+- Revisar las figuras de relés, arneses, Ford Territory, Push Start, bomba, BCM, bloqueo de arranque y motocicletas contra el recorte, proporción, secuencia y posición de las fuentes.
+- Confirmar que los triángulos de advertencia y los avisos se mantengan como iconos junto a su texto, no como imágenes de ancho completo.
+- Probar los seis reproductores, audio/video reales y enlaces alternativos en navegador.
+- Verificar M7 en 360/390/768/1024/1366/1440 px; no se dispone de evidencia visual de navegador en esta pasada.
+
+### Estado de cobertura de M7
+- **Inventario HTML y recursos:** realizado parcialmente.
+- **Cotejo textual PDF/DOCX:** pendiente.
+- **Cotejo individual de imágenes y recortes:** pendiente.
+- **Responsive, reproducción audiovisual y navegación:** pendiente.
+- **Código y recursos productivos:** sin modificaciones.
+
+## 24. Próximo paso
+Completar el cotejo de M7 contra las secciones correspondientes del PDF consolidado y las partes Word, verificando especialmente los diagramas de relés, configuraciones particulares, señales, ejemplos de fusileras, iconos Lock/Unlock, Check Engine, triángulos y videos. Mantener QA-VIS-001 a QA-VIS-022 abiertos según sus dependencias y continuar con M8 solo después de completar esta comparación.
