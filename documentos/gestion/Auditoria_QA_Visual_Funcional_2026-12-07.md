@@ -629,3 +629,26 @@ M11 y M12 se mantienen identificados como manuales complementarios independiente
 ### Punto exacto de reanudación
 
 **La próxima inspección es M1, desde su primera sección y recorriendo únicamente los elementos que aún no tengan evidencia completa.** Los hallazgos textuales QA-VIS-002 a QA-VIS-004 se conservan; no se vuelven a crear. La auditoría de M7 queda en estado preliminar y su cotejo con fuentes se pospone hasta completar los módulos anteriores. No modificar HTML, CSS, JavaScript ni recursos productivos durante esta fase.
+
+
+### QA-VIS-023 — La sección 1.2 de M1 no tiene trazabilidad de fuente en el cotejo registrado
+- **Módulo/sección:** M1, «1.2. Fundamentos de Electrónica Vehicular», subapartados 1.2.1 a 1.2.10.
+- **Prioridad:** alta para cobertura de auditoría.
+- **Estado:** pendiente de evidencia; no es una omisión de contenido confirmada.
+- **Fuente:** el cotejo M1 vigente cita PDF pp. 5–8 y DOCX Parte I, párrafos 109–182. Ese rango se utilizó para introducción, presaberes, conocimientos y glosario; el informe no identifica páginas ni párrafos fuente para los diez subapartados de 1.2.
+- **Web:** modulos/modulo1.html, bloque #m1_fundamentos_electronica, aproximadamente líneas 169–313.
+- **Viewport/navegador:** inspección estructural del HTML; no se ejecutó navegador en esta pasada.
+- **Evidencia observada:** el bloque contiene diez subapartados (magnitudes, señales, sistema eléctrico, batería, alternador, distribución/fusibles, relés, masa, tipos de alimentación y ubicación de componentes), dos tablas (control-table) y dos avisos que incluyen warning_icon.png. El cotejo textual registrado para M1 no aporta trazabilidad a páginas PDF/párrafos DOCX que cubran este bloque.
+- **Impacto:** no se puede afirmar paridad ni detectar ampliaciones no documentadas de esta parte de M1 hasta identificar la fuente exacta. Tampoco se puede clasificar como contenido adicional sin verificar las siete partes y el PDF.
+- **Corrección requerida:** localizar y registrar la correspondencia exacta de cada subapartado 1.2.1–1.2.10 con el PDF y el/los DOCX aplicables; comparar texto, tablas, advertencias e imágenes. Si algún contenido no aparece en las fuentes, mantenerlo provisionalmente y documentar su carácter complementario y aprobación; no eliminarlo ni reescribirlo durante la auditoría.
+- **Dependencias o dudas:** disponer de extracción verificable de PDF/DOCX con páginas, párrafos, tablas y figuras; confirmar si el contenido proviene de una de las siete partes o de una ampliación aprobada.
+
+### Inventario estructural/visual de M1 — primera pasada de cobertura pendiente
+- modulos/modulo1.html contiene cuatro acordeones principales: 1.1 Presaberes, 1.2 Fundamentos de Electrónica Vehicular, 1.3 Conocimientos y habilidades básicas y 1.4 Glosario.
+- El apartado 1.2 incluye diez subsecciones, dos tablas y dos avisos con icono de advertencia. El glosario 1.4 incluye una tabla adicional. No se encontraron formularios ni reproductores en M1.
+- Los dos recursos warning_icon.png se presentan con clase warning-icon dentro de avisos; se clasifican como iconos funcionales de advertencia, no como fotografías ni figuras didácticas. Su apariencia, escala y correspondencia exacta con la fuente quedan pendientes de cotejo visual.
+- Las tablas utilizan contenedores table-scroll con indicación de desplazamiento horizontal. La estructura estática es observable, pero su legibilidad, foco, desplazamiento y ausencia de overflow deben probarse en móvil y escritorio.
+- No se declara M1 cerrado: QA-VIS-002/003/004 siguen vigentes; QA-VIS-023 deja pendiente la trazabilidad de 1.2; responsive, escala de iconos y revisión visual completa de las tablas/avisos siguen pendientes.
+
+### Continuidad M1 — punto de control
+El cotejo no puede pasar a M2 hasta resolver la trazabilidad de 1.2.1–1.2.10 y completar la clasificación visual/funcional de todos los elementos de M1. La inspección estructural de esta pasada no sustituye el cotejo con las fuentes ni la prueba responsive.
