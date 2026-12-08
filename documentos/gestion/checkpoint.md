@@ -630,3 +630,10 @@
 - El HTML contiene dos recursos físicos con extensiones distintas (`ford-territory-2025-fusilera-fisica.png` y `ford-territory-2025-fusilera-fisica.webp`); no se elimina ninguno hasta cotejar sus bytes/figuras fuente. La composición combinada RY02/F29 está integrada y las WEBP antiguas RY02/F29 no se referencian.
 - La implementación M7 de tres grupos accesibles se mantiene. Se corrigió el cierre sintáctico del objeto de métricas en `scripts/qa/visual-manual.cjs` y el split de clases para reconocer `image-sequence--m7`.
 - El QA Chromium posterior a este ajuste determinará la aceptación; la auditoría visual global M7 sigue abierta.
+
+
+## MAN-M7-IMG-001 — reparación final del callback QA (2026-12-08)
+
+- El run `48106914239`, job `147621042796`, detectó un cierre prematuro del callback `page.evaluate` en `scripts/qa/visual-manual.cjs` (SyntaxError: Missing catch or finally after try).
+- Se retiró el cierre extra después de las métricas M7; el `return` queda dentro del callback y el bloque `try/catch` exterior conserva su estructura.
+- El próximo run debe validar sintaxis, tres grupos M7 y métricas de Ford/iconografía antes de aceptar la implementación.
