@@ -11404,3 +11404,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadió el registro de pertenencias, daños preexistentes y evidencia inicial con autorización del cliente y cuidado de datos personales.
 - Cambio limitado a texto; imágenes y referencias permanecen intactas. Evidencia: `Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
 - Checkpoint único actualizado en el mismo commit.
+
+
+## 2026-12-08 — ajuste de MAN-M3-RECEPTION-CONTENT-001 para evitar duplicación
+- El cotejo confirmó que M3 §3.1.5 ya contiene los ocho grupos de inspección interior, pertenencias y evidencia fotográfica.
+- §3.1.7 se ajustó para remitir a §3.1.5 y conservar únicamente el complemento de herramientas y llanta de repuesto de Parte III.
+- Las imágenes y referencias gráficas permanecen intactas. Auditoría: `Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
+- Checkpoint único actualizado en el mismo commit.

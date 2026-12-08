@@ -1202,3 +1202,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Cambio de código limitado al contenido textual; no se modificaron medios ni referencias gráficas.
 - Evidencia: `documentos/gestion/Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
 - La cobertura restante y las validaciones finales siguen el orden del plan rector; esta entrada no declara migración completa.
+
+
+## Actualización de ejecución — MAN-M3-RECEPTION-CONTENT-001 (2026-12-08)
+- Cotejo estructural: los ocho grupos de inspección interior, pertenencias y evidencia fotográfica ya estaban presentes en M3 §3.1.5.
+- Para evitar duplicación, §3.1.7 remite a §3.1.5 y conserva los elementos adicionales de Parte III: kit de herramientas y llanta de repuesto.
+- No se modificaron imágenes ni referencias gráficas. Verificación estática documentada en `documentos/gestion/Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
