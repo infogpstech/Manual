@@ -12104,3 +12104,14 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M12: alt del logotipo corregido y metatexto reformulado. Commit `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
 - Revisión manual focalizada de HTML, orden visual de imágenes y estructura. Sin suites largas ni nuevo PASS automatizado.
 - Registro: `Implementacion_MAN-IMPL-M7-M12-001.md`.
+
+
+## 2026-12-08 — implementación MAN-IMPL-M1-M12-002
+
+- M1: cotejo de páginas fuente 5–8 completado. Se confirmó la presencia de los 14 términos originales, las siete competencias y los temas de presaberes; no se requirió modificar el módulo. La afirmación «Use siempre Add-a-Fuse» no se encuentra en los módulos actuales.
+- M6: composición de las figuras de páginas fuente 38–39 corregida para recuperar alineación y contexto por paso. Se conservaron las ocho imágenes y el orden de las cinco figuras intervenidas.
+- Archivos: `modulos/modulo6.html`, `assets/css/style.css`.
+- Commits M6: HTML `15d3ddaf359050a45ba05ab781d3b416eb61d022`; CSS `cbeae0058ccb6a57c0b8cf8010a696c0d51c2db6`.
+- Revisión estática: referencias de imágenes, balance de 54 elementos li y 25 div, y reglas responsive hasta 850 px comprobados. No se ejecutaron suites automatizadas ni se declara PASS de renderizado; queda pendiente la inspección visual web en móvil/escritorio.
+- Registro: `Implementacion_MAN-IMPL-M1-M12-002.md`; tareas adicionales en `Tareas_activas_2.md`.
+- Rama `main` sin modificaciones.
