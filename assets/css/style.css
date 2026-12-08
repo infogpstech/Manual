@@ -472,6 +472,38 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  min-width:0;
  margin:20px auto;
 }
+/* MAN-M2-IMG-ORDER-001 — recortes no destructivos del recurso compuesto existente para respetar GV55 → GV300 → GMT100 → CalAmp */
+.m2-models-overview--legacy{
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:8px;
+}
+.m2-models-overview--legacy .m2-models-overview__crop{
+ position:relative;
+ overflow:hidden;
+ min-width:0;
+}
+.m2-models-overview--legacy .m2-models-overview__crop--legacy{
+ grid-column:span 2;
+ aspect-ratio:1.85;
+}
+.m2-models-overview--legacy .m2-models-overview__crop--calamp{
+ aspect-ratio:.92;
+}
+.m2-models-overview--legacy .m2-models-overview__crop img{
+ position:absolute;
+ top:50%;
+ left:0;
+ width:150%;
+ max-width:none;
+ max-height:none;
+ height:auto;
+ margin:0;
+ transform:translateY(-50%);
+}
+.m2-models-overview--legacy .m2-models-overview__crop--calamp img{
+ left:-200%;
+ width:300%;
+}
 .m2-models-overview__figure{
  display:flex;
  align-items:center;
@@ -763,6 +795,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m2-models-overview,.m2-models-overview--compact{
   grid-template-columns:minmax(0,2fr) minmax(0,.8fr);
   gap:6px;
+ }
+ .m2-models-overview--legacy{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:4px;
  }
  .m2-models-overview__figure img,
  .m2-models-overview--compact .m2-models-overview__figure img,
