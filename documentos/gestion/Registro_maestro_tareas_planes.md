@@ -977,3 +977,86 @@ Los planes históricos pueden registrar decisiones de no modificar contenido, no
 - Validar JavaScript con reglas objetivas como no-undef y globals de navegador realmente usados; no añadir dependencias runtime ni modificar comportamiento productivo por defecto.
 - Para carga lenta, probar drawer mientras aria-busy=true, cierre Escape antes de resolver fetch, restauración de foco y carga progresiva del TOC.
 - Para imágenes, verificar rutas, carga HTTP, bytes/hash, dimensiones, alt y referencia única. No asumir que el conteo de referencias equivale a contenido correcto.
+
+## Hallazgos y requisitos únicos trasladados desde auditorías
+
+### M1 — competencias, glosario y fundamentos
+- Las siete competencias deben conservar los detalles fuente: flujo de energía, conexiones seguras y prevención de sobrecargas; capacidad de operar transmisiones manuales/automáticas para pruebas autorizadas; herramientas fuente y uso del multímetro para validar señales antes de empalmar; puntos B+/ACC/IGN según fabricante; identificación/resolución de fallas y verificación de sistemas originales.
+- Las 14 definiciones del glosario fuente deben cotejarse una por una. Entre los atributos a conservar están configuración inicial, restauración del sistema original, vigencia de configuración, actualización de datos en plataforma, alcance de revisión por falla/preventiva, integración GPS/cierre centralizado, alerta SOS silenciosa/inmediata y coordenadas en tiempo real sobre plataforma. No asumir que los 18 términos web sustituyen los 14 fuente.
+- En M1 §1.2, «Use siempre Add-a-Fuse» es una recomendación universal sin respaldo localizado; no aprobarla ni eliminarla sin decisión técnica. Separar afirmaciones fuente, síntesis y ampliación didáctica.
+- La tabla de ubicaciones M1 §1.2.10 no debe atribuir a todos los vehículos ubicaciones que la fuente solo presenta como puntos de acceso de un procedimiento concreto. La tabla móvil debe conservar legibilidad y scroll interno real.
+- La introducción móvil presenta cortes de palabras con guion que fragmentan la lectura; clasificar como defecto tipográfico/responsive, distinto de paridad de contenido.
+- La diferencia entre HTML fuente convertido y página web (jerarquía 1.1–1.4 frente a 1.1.1–1.1.4, y glosario como lista frente a tabla) no establece por sí sola qué versión prevalece.
+
+### M2 — correcciones de orden y medios integrados
+- Botón de pánico: conservar orden fuente pulsador redondo, rectangular, empalme/cableado y pulsador instalado. El orden DOM se corrigió a _2, _1, _3, _4.
+- Antena, micrófono, parlante, buzzer y sensores tenían omisiones gráficas confirmadas; posteriormente se extrajeron e integraron 14 medios originales desde Partes I, VI y VII, con hashes y dimensiones en el manifiesto fuente. El conector de 16 pines duplicado entre Parte I y Parte VI se mantiene una sola vez.
+- El orden del micrófono debe seguir fuente: accesorio, conductores, conector de 16 pines, tabla MICP/AGND y dos ubicaciones.
+- El arnés GV300 procede de la sección de ensamble de arnés, aunque se colocó históricamente en bloque de modelos/pines; la figura del portafusible GV58 marcado 5A puede parecer contradictoria con la afirmación de que la unidad no tiene fusible aéreo. Mantener su contexto y no inferir función.
+- La fuente de modelos presenta una secuencia GV55/GV100, GV300, GMT100, CalAmp; la web agrupó recursos de manera distinta. La solución debe preservar identidad y orden fuente sin recortar/recrear imágenes para ocultar discrepancias.
+- Las tablas de pines fuente se representan en web como listas/diagramas. El cambio de formato no constituye por sí solo omisión si todos los datos y su contexto están presentes.
+- El bloque «Configuración de instalación estándar» permanece sujeto a decisión por tres instrucciones sin respaldo literal localizado: medir ubicación oculta del GPS antes de cortar; cortar diagonalmente conductores no utilizados; reservar cable para futuras expansiones. La fuente solo respalda elegir ubicación del botón de pánico antes de ajustar su cable, aislar conductores no utilizados y dimensionar longitud suficiente/adicional según puntos y recorrido de la instalación actual. No extrapolar esas coincidencias parciales.
+- CAN/LIN/BCM: la fuente respalda riesgo de dañar salidas lógicas BCM/ECU y redes multiplexadas/CAN, pero no explica en esos párrafos par trenzado ni control universal de seguros por BCM. No publicar esas ampliaciones como especificación sin fuente/aprobación.
+
+### M3 — batería, recepción y disposición de figuras
+- Las cuatro figuras de batería (diagramas serie/paralelo y fotografías reales) corresponden a M3, no a M1. Orden fuente: diagramas serie→paralelo primero; fotografías serie→paralelo después. No duplicar ni mover a M1.
+- La recepción debe distinguir identificación, discrepancias, aseguramiento del área, saludo/presentación, inspección interior/exterior, encendido y comunicación al cliente; no fusionar etapas distintas ni repetir saludos sin decisión.
+- El formulario de OT debe poder ampliarse para leer campos pequeños y no redistribuir datos personales sin confirmar anonimización/autorización.
+- Las secuencias Smart Key contradictorias se resuelven remitiendo al manual OEM; no establecer número universal de pulsaciones.
+- El offset del botón sticky debe cubrir encabezados h2/h3/h4 sin ID en móvil/tablet; M2 tiene un encabezado específico que requiere ancla/offset.
+- Los diagramas de batería deben conservar proporción original, captions y alt descriptivos; en móvil se presentan en una columna y en escritorio/tablet ancho en dos columnas.
+
+### M4–M7 — calidad, seguridad y trazabilidad
+- M4: el método Wester Short no debe incorporar longitud fija de pelado de 4–5 cm si no está respaldada; conservar longitud necesaria y protección completa del empalme.
+- M4: el contenido sobre terminal 85/30, expansión de terminal con probador y modificación de terminal redonda no debe generalizarse hasta validar configuración/herramienta exactas.
+- M4: distinguir «norma técnica» de recomendación; no atribuir a estándar formal una técnica de empalme sin referencia identificable.
+- M5: la imagen de comparación coaxial/fibra óptica debe ser figura independiente de fuente; no importar métodos de medición por brillo o pruebas incandescentes que no estén validadas.
+- M6: los lubricantes/aerosoles genéricos para clips rígidos no se recomiendan sin producto y compatibilidad OEM confirmados.
+- M7: una imagen compuesta Lock/Unlock repetida no debe duplicarse; los iconos individuales lock/unlock se conservan junto a la acción correspondiente.
+- M7: secuencias Ford Territory RY02/F29/fusilera y BCM Toyota/Buick deben apilarse en móvil/tablet cuando las relaciones de aspecto generan grandes huecos; conservar composición fuente en escritorio y no recortar.
+- M7: el método de localizar ignición mediante botón de pánico y la figura deben permanecer vinculados al contexto fuente; no convertirlo en regla de ubicación universal.
+- M7: los QR y videos deben conservar sus contextos de origen; un frame HTTP 200, playerReady o iframe visible no prueba reproducción real. La Beta debe pulsar Play y confirmar audio/video.
+- M7: la prueba invasiva de cortar cable sospechoso e intentar arrancar debe mantenerse fuera de procedimientos generales; cualquier diagnóstico de ignición es no invasivo y remite a documentación OEM.
+- M7: la información de fusibles debe distinguir fusible/relé/módulo, formatos físicos y procedimiento de prueba; no publicar tablas universales de color/amperaje ni simular pestillos.
+- M7: la figura de relé image8 de Parte II no está identificada suficientemente; no asociarla a pinout 30/85/86/87/87a sin ficha legible.
+
+### M8–M12 — requisitos recuperados de auditorías
+- M8: no atribuir automáticamente no-arranque, pérdida de ubicación, descarga de batería o fallas de accesorios al GPS. El flujo inicial registra síntomas y condiciones, inspecciona visualmente y deriva a Monitoreo/técnico; no ejecuta reparación de circuitos.
+- M9: vehículos no convencionales requieren evaluación previa, diferenciando factibilidad de ubicación GPS y factibilidad de bloqueo; detener si falta documentación o si implica sistemas HV/propulsión.
+- M10: afirmaciones específicas VAG/Toyota/Lexus/BMW/Mini sin fuente OEM deben permanecer como consultas o redactarse como criterios generales, no especificaciones.
+- M11 ST-907: añadir «pin 87a: cable azul» al alt/pie si se describe la etiqueta, pero no afirmar uso/no uso del pin. La fuente identifica pin 30 como «no se utiliza»; no extrapolar esa condición a 87a.
+- M12 JC371: tabla de parámetros debe pertenecer a «Información de operación», encabezados 01–06 en secuencia, patrones LED rojo/verde/azul/blanco, marcadores de pasos sin duplicación, fotos de pasos agrupadas dos columnas en tablet/escritorio y una en móvil, figura de app/equipo única con límite de escala y sección 4.7 después de 4.6.
+- M12: tabla LED requiere ancho mínimo y scroll interno accesible en móvil para evitar compresión/palabras partidas; contraste, encabezados semánticos y estados decorativos deben distinguirse.
+- M12: la ubicación de montaje se contradice entre texto y paso 6 (inferior central frente a superior central detrás del retrovisor); no elegir sin fuente OEM.
+
+### Hallazgos responsive y de navegación trasladados desde auditorías
+- El enlace activo del panel debe seguir el elemento visible al hacer scroll manual; limitar destinos observados al pathname actual y mapear acordeones/subtítulos, sin duplicar los listeners hashchange/popstate existentes.
+- El control sticky de «Contenido» se superpone con encabezados en móvil/tablet; el offset común debe incluir encabezados h2/h3/h4, incluso los que no tienen ID. No corregir cada título con IDs artificiales salvo que el ID tenga propósito de navegación.
+- La tabla eléctrica M1 debe usar ancho mínimo/scroll interno cuando corresponda; los avisos de desplazamiento solo se muestran si el overflow se mide realmente. El glosario que cabe en el viewport no debe mostrar un hint falso.
+- M1: conservar los cuatro párrafos de propósito y su orden. La alineación y las abreviaciones editoriales propuestas por auditoría requieren aprobación editorial, no se aplican automáticamente.
+- Iconografía: distinguir nota importante de precaución por consecuencia. Una advertencia de riesgo eléctrico puede requerir icono de peligro; no cambiar el icono de un aviso cuyo contenido técnico todavía no esté validado.
+- Las galerías Ford Territory y BCM deben mantener relación de aspecto y secuencia; en viewports ≤850 px apilar si la fila produce huecos excesivos.
+- M2 sticky: el encabezado 2.3.6 necesitaba un ID y offset propio; posteriormente la regla común debe cubrir también encabezados sin ID.
+- C09 identifica causa común de offset en M3/M4/M7/M8/M9/M11: encabezados h2/h3/h4 sin ID quedan bajo el botón sticky. El cambio común debe probar cada encabezado real, no solo el primer elemento.
+- M12: tabla LED y figura de app requieren scroll interno/escala controlada; la página completa no debe desbordarse.
+- Los reportes QA deben conservar discrepancias entre PASS automatizado, inspección visual, accesibilidad axe incomplete, reproducción externa y Beta física. No convertir un tipo de evidencia en otro.
+
+## Registro de consultas y contradicciones derivadas de auditorías
+- CONS-017 — privacidad del micrófono: los registros antiguos exigen tratar el servicio solo con titular/contratante y no mencionar micrófono a conductores/terceros; otras revisiones exigen aviso/consentimiento o base legal y prohíben captación encubierta. Contradicción sustantiva. No redactar política de audio ni instrucción de ocultamiento hasta que el responsable defina política aprobada y marco aplicable.
+- CONS-018 — GV58 sin conector: fuente indica primero terminal negativa para versiones sin conector; la web evita una secuencia universal. Requiere confirmar alcance exacto por revisión.
+- CONS-019 — GV75W conector: fuente menciona empalme directo/aislamiento contra humedad; web prohíbe eliminar conector y empalmar. Resolver con ficha OEM y responsable técnico.
+- CONS-020 — GV300/GV310: texto 8–36 V frente a etiquetas que indican 8–32 V; confirmar variante y ficha exacta.
+- CONS-021 — GV75W pines: fuente visual muestra 11 conductores y el texto web documenta cuatro; verificar revisión/fuente antes de cambiar.
+- CONS-022 — M1 Add-a-Fuse: no hay respaldo fuente localizado para «Use siempre»; decidir si se retira, limita o se aporta ficha/criterio OEM.
+- CONS-023 — M1 y Parte VII alternador: el DOCX incluye desarrollo y PDF consolidado no; determinar fuente vigente/prevalencia.
+- CONS-024 — M3 Smart Key: existen secuencias distintas en presentaciones/fuentes; mantener remisión OEM hasta validación por modelo.
+- CONS-025 — probador de línea: resolver conflicto entre brillo como estimación fuente y prohibición web de usar brillo como medida; no publicar umbral ni procedimiento hasta aprobación.
+- CONS-026 — M4 terminales: pinout 85/30, expansión de terminal con probador y modificación de terminal redonda requieren ficha del equipo/herramienta.
+- CONS-027 — M4 «norma técnica» Wester Short: aportar estándar identificable o reformular como técnica descrita por la fuente, sin atribución normativa.
+- CONS-028 — M7 relé 87a/motocicletas: no inferir uso/no uso por color, diagrama de otro modelo o una fuente parcial; confirmar relé/GPS/arnés/vehículo.
+- CONS-029 — M7 Ford Territory/BCM: conservar alcance exacto de año/versión y origen de imagen; no generalizar.
+- CONS-030 — M12 JC371 montaje: inferior central vs superior central detrás del retrovisor; solicitar manual OEM o responsable técnico.
+- CONS-031 — formulario de recepción: confirmar datos ficticios/anonimizados antes de mantener o distribuir la imagen.
+- CONS-032 — CAN/LIN/BCM: fuente adicional requerida para par trenzado, funciones BCM y afirmaciones específicas.
+- CONS-033 — figura/relé Parte II image8: identificar fabricante, modelo y número de terminales antes de usar en M7.
+- CONS-034 — medios con marcas de agua: resolver procedencia/licencia antes de mantener/publicar; no recortar marca de agua para eludirla.
