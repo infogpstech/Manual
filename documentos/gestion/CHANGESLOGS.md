@@ -11597,3 +11597,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2: clasificación separada de localización, telemetría/sensores, control/seguridad y audio; botón SOS, inmovilizador/paro y apertura remota con conceptos propios. Icono GND junto a Pin 6; galerías en columna; retirada de frase del buzzer indicada por el responsable.
 - M3: formularios y registro OT en acordeones independientes, mapa conceptual, nota de seguridad manual reubicada y acordeones individuales para secciones principales; navegación preserva contexto lateral y abre paneles antecesores.
 - Revisión estática. Las pruebas de navegador/responsive y aceptación Beta quedan separadas y pendientes.
+
+
+## 2026-12-08 — CAN Bus en Presaberes y orden de figuras del botón de pánico
+- M1: se incorporó una explicación conceptual de CAN Bus y BCM en Presaberes, sin publicar pinouts, valores o instrucciones de conexión no respaldadas. Se añadió el término al glosario.
+- M2: se retiró el acordeón CAN/LIN de la sección de periféricos y se conservaron las cuatro figuras de botón de pánico en orden fuente con captions individuales y disposición vertical.
+- Revisión estática; QA visual y responsive se reservan para la etapa final.

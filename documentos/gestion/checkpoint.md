@@ -290,3 +290,12 @@
 - M3 mantiene formularios y registro de OT en acordeones estáticos separados, el mapa conceptual y la nota de seguridad reubicada. main.js convierte los encabezados de las demás secciones M3 en acordeones individuales antes de inicializar los listeners, conservando los IDs.
 - Se mantienen los cambios de navegación por anclas y persistencia de contexto del panel lateral.
 - Revisión estática; los acordeones dinámicos requieren validación funcional en navegador/CI. No se declara QA visual ni Beta.
+
+
+## Incorporación de CAN Bus a Presaberes y correspondencia de figuras M2 — 2026-12-08
+
+- Se trasladó el apartado de redes CAN/LIN desde M2 a Presaberes M1, donde se explica CAN Bus como red de comunicación entre módulos, se contextualiza el BCM y se aclara que no es una alimentación, masa ni señal convencional para conectar un rastreador.
+- La explicación evita pinouts, niveles eléctricos, topologías o asignaciones específicas no respaldadas; la integración queda condicionada a documentación OEM e interfaz compatible.
+- Se añadió CAN Bus al glosario.
+- Las cuatro figuras del botón de pánico se agruparon en una sola galería vertical, conservando el orden documentado: pulsador redondo, pulsador rectangular, empalme/cableado y ubicación instalada. Cada figura tiene un pie que la vincula con su contenido.
+- Revisión estática; no se ejecutó navegador ni prueba responsive.
