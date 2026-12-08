@@ -1328,3 +1328,53 @@
 - No se ejecutaron suites largas. Este registro no afirma PASS automatizado nuevo.
 - Rama protegida `main` sin cambios. La rama de trabajo continúa divergida: 4 commits detrás y 3585 delante según comparación con `main`; no se hizo merge, rebase ni actualización de base.
 - Registros detallados: `Implementacion_MAN-IMPL-M2-M3-001.md`, `Implementacion_MAN-IMPL-M4-M6-001.md`, `Implementacion_MAN-IMPL-M7-M12-001.md`.
+
+
+## Checkpoint MAN-IMPL-M1-M12-002 — continuidad e implementación — 2026-12-08
+
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`.
+- Rama protegida: `main`; sin modificaciones.
+- Comparación al registrar este checkpoint: rama divergida, 3,592 commits ahead y 4 behind; no se realizó merge, rebase ni actualización de `main`.
+- Normativa revisada: `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`; README disponible en el repositorio: `README.txt` (no se encontró `README.md` en la raíz).
+- Estado de la fase: continuidad de implementación módulo por módulo M1→M12.
+
+### M1 — cotejo de fuente
+- Comparadas páginas 5–8 de `documentos/fuentes/manual/manual.html` con `modulos/modulo1.html`.
+- Introducción, temas de presaberes, siete competencias y 14 términos originales del glosario están presentes.
+- Dos iconos amarillos y uno rojo conservados; no se detectaron figuras fuente independientes omitidas.
+- «Use siempre Add-a-Fuse» no aparece en M1 ni en M2–M12 actuales; el pendiente previo no se reproduce.
+- Resultado: sin cambio productivo necesario en M1. Registro `MAN-M1-SOURCE-001` en `Tareas_activas_2.md`.
+
+### M6 — implementación visual
+- Cotejadas directamente las páginas fuente 38–39.
+- Reubicadas las imágenes `m2_prevencion_de_corto_circuito_11.png`, `_12.png`, `_13.png`, `_15.png` y `_16.png` junto a los pasos correspondientes; se recuperó la alineación fuente derecha/izquierda y las secuencias centradas.
+- Se conservaron ocho elementos img en M6, el orden de las cinco figuras intervenidas y las advertencias amarilla y roja.
+- HTML commit: `15d3ddaf359050a45ba05ab781d3b416eb61d022`.
+- CSS commit: `cbeae0058ccb6a57c0b8cf8010a696c0d51c2db6`.
+- Respaldo HTML: `e9a976a3c1331ac5fe1627dcb175caff5ddb2ca7`; respaldo CSS: `28e127eac429437d2aac311391b0f278874a5e47`.
+- Revisión estática: 54 li abiertos/cerrados, 25 div abiertos/cerrados, referencias de imágenes preservadas; CSS móvil apila figuras hasta 850 px.
+- No se ejecutaron suites automatizadas ni se declara PASS visual renderizado. Pendiente: capturas y revisión de M6 web a 390 px y escritorio.
+
+### Gestión y trazabilidad
+- Estados de tareas M4–M11 actualizados: commit `29b223775ff7a000bc059138e31438308bd1ae5b`.
+- Continuación de tareas por límite de 10,000 caracteres: `Tareas_activas_2.md`, commit `f2fa77efa53f79b4a9d52bef670a5e026d3387e5`.
+- Registro de implementación: `Implementacion_MAN-IMPL-M1-M12-002.md`, commit `0891c6dd3ffa26997b41ebebc4db3f0334253c57`.
+- Changelog: commit `b44af0b4ab21a61657b405eb81fc0896b861f7f0`.
+
+### Estado restante M1–M12
+- M1: cotejo completado; sin cambios.
+- M2: validación OEM de ubicación de micrófono y criterio operativo pendientes; no inferir ubicaciones.
+- M3: composición de recepción y discrepancia del probador de línea pendientes de evidencia/decisión técnica.
+- M4–M5: correcciones previas implementadas y tareas editoriales/duplicación actualizadas.
+- M6: disposición de figuras implementada; inspección del render web pendiente.
+- M7–M9: correcciones previas implementadas; tareas editoriales y de secuencia actualizadas.
+- M10: conciliación de glosario/ampliaciones pendiente; historial editorial ya retirado.
+- M11: procedencia aprobada del contenido ST-907 pendiente; metatexto corregido.
+- M12: fuente OEM JC371 y alt genéricos/duplicados pendientes; alt del logotipo corregido.
+
+### Próxima ejecución
+1. Completar la revisión renderizada de M6 en escritorio y móvil, sin repetir suites largas.
+2. Continuar M7→M12 por las tareas aún abiertas, priorizando brechas de fuente implementables y sin bloquearse por dependencias OEM.
+3. Mantener M2/M3 pendientes solo en los puntos que requieren evidencia externa o decisión técnica; continuar las tareas independientes.
+4. Actualizar tareas, changelog y checkpoint en cada bloque de trabajo y conservar `main` intacta.
+
