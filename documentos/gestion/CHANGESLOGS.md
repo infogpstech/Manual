@@ -11974,3 +11974,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Comparadas páginas fuente 075–076; no hay imágenes técnicas que trasladar.
 - Añadido QA Chromium en siete viewports para verificar las tres advertencias rojas y su composición responsive.
+
+## 2026-12-08 — MAN-M10-VISUAL-001
+
+- Iniciada auditoría de M10 frente a las páginas fuente 66–73 y 94–98.
+- Documentada la brecha entre el HTML sin imágenes y las páginas fuente con figuras; la correspondencia de varias imágenes con M10/M6/M7 sigue por confirmar.
+- El workflow de renderizado M10 ahora se activa al actualizar la auditoría/plan.

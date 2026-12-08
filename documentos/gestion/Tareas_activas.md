@@ -84,3 +84,9 @@
 - M9 conserva tres advertencias rojas por riesgo eléctrico/equipo; no se agregan imágenes sin respaldo.
 - Auditoría: `Auditoria_MAN-M9-VISUAL-001.md`; plan: `Plan_MAN-M9-VISUAL-001.md`.
 - Próximo paso: revisar artifact `qa-m9-visual` en siete viewports.
+## MAN-M10-VISUAL-001 — cotejo de páginas fuente y M10 web
+- Estado: auditoría iniciada; mapa de figuras pendiente.
+- M10 web tiene cuatro acordeones y cero imágenes. La prueba de renderizado incluye páginas fuente 66–73 y 94–98, con material de fusileras, relés, QR, conectores y arneses.
+- La pertenencia de esas figuras a M10 no está confirmada; varias pueden corresponder a M6/M7. No insertar ni duplicar hasta verificar el contexto.
+- Auditoría: `Auditoria_MAN-M10-VISUAL-001.md`; plan: `Plan_MAN-M10-VISUAL-001.md`.
+- Próximo paso: revisar artifact `qa-visual-render-m10` tras el push y mapear páginas a secciones.

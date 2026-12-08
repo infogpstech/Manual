@@ -1608,3 +1608,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Páginas fuente 075–076 vacías; no se añaden figuras sin respaldo.
 - QA Chromium focalizado en siete viewports pendiente; tres advertencias rojas por riesgo eléctrico/equipo.
+
+
+### MAN-M10-VISUAL-001 — auditoría de correspondencia fuente (2026-12-08)
+
+- M10 web contiene cuatro acordeones y cero imágenes; las páginas fuente usadas por la prueba contienen QR, fusilera, relés y arneses.
+- La pertenencia de las figuras a M10 no está confirmada; no se insertan recursos hasta mapearlos a una sección y fabricante.
+- Workflow `qa-visual-m10.yml` activado por el registro de auditoría; renderizado pendiente.

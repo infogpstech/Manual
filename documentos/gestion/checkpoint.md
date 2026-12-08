@@ -1031,3 +1031,11 @@
 - Inspeccionadas las páginas fuente 075–076; ambas aparecen en blanco, sin figuras técnicas.
 - M9 contiene tres bloques de advertencia roja; se añadió QA focalizado para verificar cinco acordeones, visibilidad y proporción de iconos, carga y overflow.
 - Estado: revisión estática completada; QA pendiente.
+
+## MAN-M10-VISUAL-001 — inicio de auditoría (2026-12-08)
+
+- M10 web: cuatro acordeones, cero imágenes.
+- La prueba de M10 referencia páginas fuente 66–73 y 94–98; estas contienen QR, testigos, fusilera Ford, relés, conectores y arneses.
+- Se detectó una brecha potencial, pero no se confirmó que las 13 páginas pertenezcan todas a M10; algunas pueden corresponder a M6/M7.
+- Se añadió el documento de auditoría/plan y se amplió el trigger de `qa-visual-m10.yml` para ejecutar el renderizado al registrar esta tarea.
+- Estado: auditoría estática; renderizado comparativo pendiente.

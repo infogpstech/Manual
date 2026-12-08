@@ -8,6 +8,8 @@ on:
       - 'scripts/qa/visual-m10.cjs'
       - 'modulos/modulo10.html'
       - 'documentos/fuentes/manual/manual.html'
+      - 'documentos/gestion/Auditoria_MAN-M10-VISUAL-001.md'
+      - 'documentos/gestion/Plan_MAN-M10-VISUAL-001.md'
   workflow_dispatch:
 permissions:
   contents: read
