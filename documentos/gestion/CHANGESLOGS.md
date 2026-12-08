@@ -11501,3 +11501,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadieron tres candidatos de omisión sujetos a verificación DOCX: figuras de fusilera Volvo p.63 (M7-IMG-006), fusilera con relés p.68 (M7-IMG-007) y bobina de alta Italika Z125 p.74 (M7-IMG-008).
 - Se conserva la distinción de modelos: la figura Italika DM150 de M7 no sustituye la figura Z125 de la fuente.
 - Sin cambios HTML/CSS/JS ni recursos. Checkpoint incluido en este commit.
+
+
+## 2026-12-08 — Continuidad M7 y verificación de HEAD
+
+- Archivo: `documentos/gestion/checkpoint.md`.
+- Referencia: HEAD previo `30f02df1b90f7fd6e43e475f5193aeefb084797b`, rama `redesign/manual-ux-2026-11-30`.
+- Se actualiza la referencia de continuidad y se registra el alcance de la revisión documental y las comprobaciones pendientes de M7. No se modificó contenido productivo.

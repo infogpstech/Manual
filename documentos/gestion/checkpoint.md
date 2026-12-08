@@ -34,3 +34,16 @@
 - Nuevos candidatos sujetos a cotejo DOCX: M7-IMG-006 (dos figuras de fusilera Volvo, p.63); M7-IMG-007 (fotografía de fusilera con relés, p.68); M7-IMG-008 (bobina de alta Italika Z125, p.74).
 - La imagen web Italika DM150/ahogador no es equivalente a la figura de bobina Z125. No sustituir ni generalizar por similitud de marca.
 - M7 permanece abierto: falta confirmar los candidatos con DOCX Parte V, capturar la vista web en escritorio/móvil y completar el mapeo de las imágenes restantes. No se modificó contenido productivo.
+
+
+## Verificación de continuidad de sesión — 2026-12-08
+
+- Rama comprobada: `redesign/manual-ux-2026-11-30`; HEAD al inicio: `30f02df1b90f7fd6e43e475f5193aeefb084797b`.
+- Commit HEAD: `docs(m7): registrar cotejo de fuentes y figuras faltantes` (2026-12-08T13:33:17Z). La rama existe y el acceso de escritura está disponible.
+- Se releyeron las normas vigentes `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`, `README.txt`, el checkpoint, el plan rector, el registro de bloqueos, el registro maestro, la lista Beta y la auditoría M7.
+- Se confirma que la actividad documentada más reciente sigue siendo la auditoría M7. No se modificó `main`, ni contenido productivo, HTML, CSS, JavaScript o recursos.
+- Se confirma que `Manual Borrador_parte V.docx` existe en `documentos/fuentes/` (blob `74d3f58116a5b4f46ab42037edec2c91a651e80c`). La comparación visual DOCX y las capturas renderizadas de la web no se pudieron realizar en esta sesión; no se declara paridad ni cierre de M7.
+- Se consultaron los artefactos de QA existentes sin descargar el artefacto visual de 387 MB, de acuerdo con la norma de gestión de memoria. La evidencia anterior de Chromium sigue siendo válida para sus comprobaciones, pero no sustituye las capturas requeridas para cotejo visual.
+- Hallazgos M7 abiertos: M7-IMG-001/002/003/005; candidatos pendientes de confirmar con DOCX: M7-IMG-006/007/008. M7-IMG-004 documenta expectativa obsoleta del test. La auditoría única conserva los detalles.
+- Próximo paso: obtener/renderizar la Parte V DOCX y capturas reales de M7 en escritorio y móvil; completar el cotejo individual y registrar solo diferencias respaldadas. Mantener la auditoría como observación y registro, sin corregir el manual. Continuar con M8 únicamente cuando se complete la etapa M7 conforme a las normas.
+- `main`: sin modificaciones.
