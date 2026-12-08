@@ -11378,3 +11378,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-08 — MAN-CORR-C11: verificación explícita del scroll LED
 - Se incorpora al reporte el ancho real de tabla/wrapper y una aserción de scroll interno en 390/768 px; QA repetido pendiente.
+
+## 2026-12-08 — reestructuración documental de gestión
+- Se creó `Registro_maestro_tareas_planes.md` como registro operativo unificado y se convirtió `Tareas_activas.md` en índice único.
+- Se desmarcaron las casillas completadas de `Pruebas_Beta_Manual.md`; los resultados históricos quedan como evidencia pendiente de revalidación.
+- Se contrastó HEAD `1bc634a44fe08e6534dcec28cd1efcc4741e617c` con checkpoint C12 previo y se registró el avance M3 sin QA confirmado.
+- Los documentos históricos se conservan para trazabilidad. La migración exhaustiva de todos los planes y tareas heredados queda expresamente pendiente.
+- Solo documentación; sin cambios a código ni a `main`.

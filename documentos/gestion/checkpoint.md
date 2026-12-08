@@ -17868,3 +17868,15 @@
 - **C12 M3:** QA-VIS-042 fuente PDF p.33/Word Parte III p.4 confirma diagramas serie→paralelo arriba y fotos serie izquierda/paralelo derecha abajo. Web tenía foto compuesta primero y diagramas paralelo→serie. Se reordena y agrupa sin duplicar fotos.
 - **QA C12:** script Chromium M3 390/768/1366 añadido; pendiente.
 - **C07/BLK-006/QA-VIS-090:** permanecen bloqueados por validación técnica.
+
+
+## MAN-CP-REESTRUCTURACION-DOCUMENTAL-2026-12-08 (2026-12-08)
+- **Tipo de sesión:** reorganización documental y rectificación de procesos; autorización expresa de no modificar código productivo ni `main`.
+- **HEAD auditado antes de este commit documental:** `1bc634a44fe08e6534dcec28cd1efcc4741e617c`. La rama base `main` permaneció en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`.
+- **Diferencia detectada:** el checkpoint previo terminaba en C12-INICIO-170 con HEAD `5c0571d1d9e999e7c2a1014e13bde086c80f0cd1`; después se incorporó el commit `1bc634a` con orden de figuras de batería M3, CSS responsive y job Chromium dedicado. El resultado QA de ese job no está confirmado en el checkpoint.
+- **Documentación leída:** `README.txt` (no existe README.md en la raíz), `documentos/gestion/checkpoint.md`, `Tareas_activas.md`, `Tareas_activas_66.md`, `Pruebas_Beta_Manual.md`, auditorías y planes C06/C12 y plan de batería Parte III.
+- **Reestructuración:** se creó `Registro_maestro_tareas_planes.md` como registro operativo único; `Tareas_activas.md` ahora funciona como índice. Los registros numerados y planes originales se conservan temporalmente como evidencia histórica para no perder trazabilidad.
+- **Estados:** se retiraron las marcas [x] de la lista Beta. Los cierres históricos se mantienen como evidencia, pero se clasifican para revalidación; bloqueos y contradicciones se elevaron a decisiones administrativas pendientes.
+- **Pendiente explícito:** migrar línea por línea todos los archivos numerados de tareas y planes heredados; no se declara completa esa cobertura. Verificar C11 QA final, C12 job Chromium y pruebas Beta en despliegue real.
+- **Restricción:** no se modificaron HTML, CSS, JavaScript, imágenes, scripts productivos ni `main`. Solo archivos de documentación de gestión.
+- **Siguiente paso:** continuar la consolidación exhaustiva del backlog heredado, empezando por comparar los planes de mayor prioridad y todos los IDs contra el HEAD actual; después revisar los resultados QA pendientes C11/C12.
