@@ -11554,13 +11554,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se mantuvieron los recursos originales sin sustituirlos por imágenes de otros modelos; la inspección renderizada posterior sigue siendo obligatoria.
 
 
-## 2026-12-08 — recuperación de figuras fuente y contenido M7
-- Se recuperaron y añadieron las figuras Volvo, la fotografía de fusilera con relés y la composición Italika Z125 desde las fuentes Word/PDF.
-- Se incorporó el ejemplo Volvo al bloque de identificación de fusibles/relés, la fotografía de fusilera al apartado «Relé frente a fusible» y la subsección independiente de corte a la bobina de alta Z125, separada del método de ahogador (Shock).
-- Se mantuvieron los recursos originales sin sustituirlos por imágenes de otros modelos; la inspección renderizada posterior sigue siendo obligatoria.
 
 
-## 2026-12-08 — recuperación de figuras fuente y contenido M7
-- Se recuperaron y añadieron las figuras Volvo, la fotografía de fusilera con relés y la composición Italika Z125 desde las fuentes Word/PDF.
-- Se incorporó el ejemplo Volvo al bloque de identificación de fusibles/relés, la fotografía de fusilera al apartado «Relé frente a fusible» y la subsección independiente de corte a la bobina de alta Z125, separada del método de ahogador (Shock).
-- Se mantuvieron los recursos originales sin sustituirlos por imágenes de otros modelos; la inspección renderizada posterior sigue siendo obligatoria.
+
+
