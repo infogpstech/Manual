@@ -43,3 +43,13 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 - QR/YouTube: no aplica.
 - Sin cambios productivos de imágenes en M4; los recursos existentes coinciden con las fuentes.
 - Continuar con M5 y revisar allí el diagrama coaxial/fibra óptica y el inventario de herramientas/materiales.
+
+
+## MAN-M4-VISUAL-001 — cotejo adicional de página 40 (2026-12-08)
+
+- La inspección directa de `manual040.png` revela dos fotografías del arnés GV58LAU y un diagrama de conexiones del arnés GV300, dispuestos como dos imágenes en la fila superior y el diagrama debajo.
+- En `modulos/modulo4.html` no estaban presentes esas tres referencias; la auditoría previa de 24 imágenes/21 rutas no las había contado. Los recursos correspondientes ya existen en `assets/images/` y también se utilizan en M2: `m2_arnes_gv58lau_conector_fuente.jpeg`, `m2_arnes_gv58lau_fusible_fuente.png`, `m2_arnes_gv300_conexiones_fuente.png`.
+- Corrección: se añadieron las dos fotografías como secuencia horizontal accesible y el diagrama como figura independiente a ancho completo, antes de «Selección de cables y terminales». Se conserva el uso en M2; no se mueven ni eliminan recursos.
+- Inventario actualizado esperado: 27 elementos `img`, 24 rutas únicas en M4 (tres recursos compartidos con M2).
+- Se detectó además que `.warning-icon` fijaba ancho y alto en 34 px, deformando la relación natural (1798×1963). Se cambió a ancho de 34 px y alto automático para preservar proporción.
+- QA Chromium focalizado de M4 pendiente; el reporte general anterior mostraba cero imágenes rotas y cero overflow en M4, pero cuatro iconos con relación de aspecto incorrecta.

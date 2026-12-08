@@ -927,3 +927,12 @@
 - Cinco fallos: las aserciones M3 esperaban 13 encabezados/15 enlaces, pero el HTML actual contiene 14 encabezados etiquetados y dos acordeones (16 enlaces); además, la prueba medía el foco antes de esperar el TOC listo y el `requestAnimationFrame` de `openMenu()`.
 - El resto de navegación, deep links, teclado, búsqueda, drawer, retorno al índice y controles de módulos pasó.
 - Se actualizó `scripts/qa/navigation-manual.cjs` para derivar conteos del HTML fuente y esperar estado/foco antes de evaluar la reapertura. No se cambia `navigation.js`; el re-test queda pendiente.
+
+## MAN-M4-VISUAL-001 — inicio de corrección visual (2026-12-08)
+
+- Cotejo visual directo de páginas fuente 40–52 con M4 HTML.
+- Detectadas tres referencias ausentes de página 40: dos fotografías del arnés GV58LAU y un diagrama de conexiones GV300. Recursos existentes reutilizables en M2.
+- Añadidas las dos fotografías en una secuencia horizontal y el diagrama en una fila independiente a ancho completo.
+- Se corrigió la relación de aspecto de `.warning-icon` global para evitar deformación.
+- Se añadió QA Chromium focalizado en siete anchos con capturas e informe.
+- Estado: implementación aplicada; QA visual M4 pendiente.

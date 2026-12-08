@@ -6,3 +6,14 @@
 4. Ejecutar QA de navegación/estructura y revisar el módulo en Chromium.
 
 La discrepancia de soldadura del micrófono se mantiene separada hasta cotejar el documento fuente específico.
+
+
+## MAN-M4-VISUAL-001 — recuperación de figuras de página 40
+
+1. Añadir las dos fotografías del arnés GV58LAU en una secuencia horizontal accesible.
+2. Añadir el diagrama de conexiones GV300 debajo, en una fila propia a ancho disponible.
+3. Corregir la proporción natural de los iconos de advertencia globales.
+4. Ejecutar Chromium en siete anchos; comprobar inventario de 27 imágenes, carga, alt, orden de figuras, accesibilidad de la secuencia, tamaño del diagrama, iconos y ausencia de overflow.
+5. Revisar capturas móvil/escritorio y registrar resultados.
+
+Criterios: dos fotos juntas; diagrama debajo y ancho completo; cero recursos rotos/alt ausentes/overflow; warning icons sin deformación.

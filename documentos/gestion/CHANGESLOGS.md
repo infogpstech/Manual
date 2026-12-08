@@ -11903,3 +11903,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Actualizado el test del sub-TOC M3 para aceptar los 14 encabezados fuente etiquetados y los dos acordeones actuales, sin fijar un conteo obsoleto.
 - Corregida la sincronización de la prueba de reapertura del drawer: espera TOC listo, buscador habilitado y foco aplicado tras requestAnimationFrame.
 - No se modifica el comportamiento productivo de `navigation.js`; re-test pendiente.
+
+## 2026-12-08 — MAN-M4-VISUAL-001
+
+- Recuperadas en M4 las dos fotografías del arnés GV58LAU y el diagrama GV300 de la página 40 que faltaban en el HTML.
+- Las fotografías se muestran en una secuencia horizontal accesible; el diagrama ocupa una fila independiente a ancho disponible.
+- Los iconos de advertencia conservan su relación de aspecto natural mediante altura automática.
+- Agregado QA Chromium M4 en siete viewports con capturas e informe.

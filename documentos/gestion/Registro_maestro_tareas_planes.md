@@ -1533,3 +1533,11 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Artifact `qa-m3-battery-sequence-427`, ID `16197344574`, commit probado `80c19f7f4b839467ca447f1eb878eb733225b00f`: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores JS.
 - Capturas reconciliadas con el DOM productivo del commit exacto. Code Review del alcance implementado PASS; M2 sin cambios HTML y sus pruebas responsive PASS.
 - Pendientes independientes: VIS-005 (Word Parte III) y VIS-009 (decisión técnica probador).
+
+
+### MAN-M4-VISUAL-001 — completar figuras fuente de página 40 (2026-12-08)
+
+- Cotejo de páginas fuente 40–52 encontró tres referencias omitidas en M4 HTML: dos fotos de arnés GV58LAU y diagrama GV300 de página 40.
+- Añadidas con secuencia horizontal para las fotos y figura independiente para el diagrama. Los recursos compartidos con M2 se reutilizan, sin mover ni eliminar.
+- Corregida la relación de aspecto de los iconos de advertencia globales.
+- QA Chromium focalizado en siete viewports pendiente.

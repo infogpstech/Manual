@@ -43,3 +43,9 @@
 - Respaldos Git: módulo3 blob `987c66e9287149325077c7cd6f786e280efae248`; CSS blob `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
 - Estado de M2: inventario previo de 36 imágenes/33 rutas y siete galerías/18 figuras conservado; sin nueva causa de overflow confirmada en esta inspección.
 - Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. QA Chromium detectó que image-layout.js convertía automáticamente los cinco contenedores en una galería horizontal. Se agregó data-image-layout="static" para excluirlos del agrupamiento. Re-test PASS en siete anchos; sin overflow, imágenes rotas ni alt ausentes. M2 PASS en ocho anchos, con siete galerías y 18 figuras.
+## MAN-M4-VISUAL-001 — completar correspondencia visual de M4
+- Estado: implementación aplicada; QA Chromium focalizado pendiente.
+- Hallazgo nuevo: faltaban en el HTML las dos fotos de arnés GV58LAU y el diagrama de conexiones GV300 de la página 40 de la fuente. Se incorporaron con su orden visual original.
+- Se ajustó `.warning-icon` para conservar la proporción natural.
+- Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`; plan: `Plan_MAN-M4-UX-CHECKLIST-001.md` (anexo MAN-M4-VISUAL-001).
+- Próximo paso: revisar el artefacto `qa-m4-visual` en siete viewports y corregir cualquier incidencia real.
