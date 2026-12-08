@@ -258,6 +258,39 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  m9-visual-focused:
+    name: Chromium · auditoría visual M9
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Playwright
+        run: npm install --no-save --no-package-lock playwright
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Iniciar servidor HTTP local
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-m9-visual-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/manual-m9-visual-http.log
+          exit 1
+      - name: Verificar advertencias y composición responsive M9
+        run: node scripts/qa/m9-visual-layout.cjs
+      - name: Publicar capturas e informe M9
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-m9-visual-${{ github.run_number }}
+          path: resultados-qa-m9-visual/
+          if-no-files-found: error
+          retention-days: 14
+
   m8-visual-focused:
     name: Chromium · auditoría visual M8
     runs-on: ubuntu-latest

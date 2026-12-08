@@ -1025,3 +1025,9 @@
 - Artifact inicial `qa-m8-visual-434` descartado para evaluación de tamaño: los iconos estaban dentro de cuatro acordeones cerrados y se midieron 0×0.
 - Actualizado el script para expandir los cuatro paneles y exigir dimensiones visibles, proporción natural y cero overflow.
 - Re-test Chromium pendiente.
+
+## MAN-M9-VISUAL-001 — inicio de auditoría visual (2026-12-08)
+
+- Inspeccionadas las páginas fuente 075–076; ambas aparecen en blanco, sin figuras técnicas.
+- M9 contiene tres bloques de advertencia roja; se añadió QA focalizado para verificar cinco acordeones, visibilidad y proporción de iconos, carga y overflow.
+- Estado: revisión estática completada; QA pendiente.

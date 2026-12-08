@@ -78,3 +78,9 @@
 - Los iconos rojos se conservan por el riesgo de daño eléctrico/instrumental descrito.
 - Auditoría: `Auditoria_MAN-M8-VISUAL-001.md`; plan: `Plan_MAN-M8-VISUAL-001.md`.
 - Próximo paso: revisar artifact `qa-m8-visual` en siete viewports.
+## MAN-M9-VISUAL-001 — auditoría visual y responsive de casos especiales
+- Estado: auditoría visual completada; QA Chromium focalizado pendiente.
+- Fuente: páginas 075–076, ambas sin figuras técnicas.
+- M9 conserva tres advertencias rojas por riesgo eléctrico/equipo; no se agregan imágenes sin respaldo.
+- Auditoría: `Auditoria_MAN-M9-VISUAL-001.md`; plan: `Plan_MAN-M9-VISUAL-001.md`.
+- Próximo paso: revisar artifact `qa-m9-visual` en siete viewports.

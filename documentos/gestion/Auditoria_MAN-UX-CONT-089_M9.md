@@ -28,3 +28,9 @@ Cotejo textual de la sección 6.5.6 del documento fuente `documentos/fuentes/man
 
 ## Verificación
 Revisión estática del bloque modificado y comparación textual con las páginas 75–76. No se ejecutó navegador ni prueba responsive; quedan para la etapa visual posterior.
+
+
+## Complemento visual — MAN-M9-VISUAL-001 (2026-12-08)
+
+- Las páginas fuente 075–076 se inspeccionaron visualmente; ambas están en blanco y no contienen figuras técnicas.
+- M9 mantiene tres advertencias rojas por riesgo de daño eléctrico/equipo. Se añadió QA Chromium focalizado para verificar su visibilidad y proporción.

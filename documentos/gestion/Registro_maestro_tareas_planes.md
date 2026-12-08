@@ -1602,3 +1602,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Páginas 109–115 cotejadas; tres advertencias relevantes y ningún diagrama técnico faltante. Rectángulo azul de página 115 sin contenido interpretable, no se replica.
 - QA Chromium focalizado en siete viewports pendiente.
+
+
+### MAN-M9-VISUAL-001 — auditoría visual (2026-12-08)
+
+- Páginas fuente 075–076 vacías; no se añaden figuras sin respaldo.
+- QA Chromium focalizado en siete viewports pendiente; tres advertencias rojas por riesgo eléctrico/equipo.

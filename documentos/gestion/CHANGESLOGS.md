@@ -11969,3 +11969,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — corrección QA M8
 
 - Se corrigió el script M8 para expandir los cuatro acordeones antes de medir iconos; el artifact previo no se acepta como prueba visual porque registraba dimensiones 0×0.
+
+## 2026-12-08 — MAN-M9-VISUAL-001
+
+- Comparadas páginas fuente 075–076; no hay imágenes técnicas que trasladar.
+- Añadido QA Chromium en siete viewports para verificar las tres advertencias rojas y su composición responsive.
