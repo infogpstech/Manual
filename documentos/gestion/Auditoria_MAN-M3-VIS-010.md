@@ -42,3 +42,9 @@ Fuentes visuales: `documentos/fuentes/manual/manual030.png`, `manual031.png`, `m
 - Cotejar p.35 y confirmar que las figuras de relé quedan en su sección propia.
 
 M3 permanece abierto hasta completar QA y la comprobación de medios originales.
+
+
+## Refinamiento y bloqueo del extractor
+- Las figuras _16–_19 y _21/_22 reciben `loading="lazy"` y `decoding="async"` para reducir carga inicial sin alterar su orden ni proporción; HTML commit `cb917bb8e89a647b91d9a451e2bd77d882866dbd`.
+- El extractor se desbloqueó del conteo CSS obsoleto (tres capas legítimas) en `512203920cf30989f407cbc295bfc3b500a42d7e`; luego se sincronizó su ALT17 con el texto accesible vigente en `2260f82018fbce2219a2ac61facd39e2859b4400`.
+- Run de extracción anterior `48190565031` falló en la validación del alt de image17, no en la extracción de medios. El nuevo run `48190983497` está pendiente de resultado.
