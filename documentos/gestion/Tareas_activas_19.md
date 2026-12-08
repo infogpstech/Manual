@@ -5,7 +5,6 @@ Rama de trabajo: `redesign/manual-ux-2026-11-30`
 Rama base protegida: `main` (NO MODIFICAR).
 
 ## MAN-UX114/117-TABLE-SCROLL-HINT — señal visual de tablas desplazables
-- Estado: IMPLEMENTACIÓN EN CURSO; QA Chromium pendiente.
 - Hallazgo: las tablas M8/M10 se desplazan correctamente, pero en móvil no indican visualmente que se puede deslizar para consultar las columnas ocultas.
 - Añadir el texto «Desliza horizontalmente para ver todas las columnas.» debajo de las tablas, solo en móvil.
 - Replicar la indicación en mockups M8/M10.
@@ -16,7 +15,6 @@ Rama base protegida: `main` (NO MODIFICAR).
 
 
 ### Cierre MAN-UX114/117-TABLE-SCROLL-HINT — 2026-12-03
-- Estado: COMPLETADA.
 - Commit: 00ccd61b8a5c967931a6246a62ae12994a96fb6a.
 - Chromium run 47111390734 SUCCESS: 67 ejecuciones/0 incidencias; navegación 105/105; axe SUCCESS; Pages 47111388237 SUCCESS.
 - M8/M10 y mockups: hint visible en 360/390, oculto en 768/1366; sin overflow.
