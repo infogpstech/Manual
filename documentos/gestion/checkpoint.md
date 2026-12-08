@@ -1282,3 +1282,13 @@
 - Changelog de inicio de implementación: commit `a26a47e24c2bcd6f899cdfca81ccb305d888bf49`.
 - Estado de implementación productiva: aún sin cambios M2/M3; pendientes técnicos bloqueados por evidencia OEM/Word/decisión técnica, no por falta de ejecución.
 - Se mantiene la prioridad M2→M3; no avanzar a M4 antes de resolver o documentar formalmente la disposición de los bloqueos M2/M3.
+
+## Avance productivo de implementación — MAN-IMPL-M2-M3-001 — 2026-12-08
+
+- Registro: `documentos/gestion/Implementacion_MAN-IMPL-M2-M3-001.md`.
+- M2 implementado en `modulos/modulo2.html` §2.3.3: advertencia sobre validación OEM de ubicación y ruta del micrófono frente a zonas de despliegue de airbags. Se preservó la galería y su orden (6 figuras de micrófono; 18 figuras M2 totales). Commit `50e0cb5f33cc95a709a8c61f95ea39f1907babe8`.
+- M3 implementado en `modulos/modulo3.html` §3.1.7: verificación explícita de testigos con ignición activa antes del arranque, seguida de arranque OEM y registro posterior de testigos persistentes. Se mantuvo Smart Key condicionado a variante OEM. Commit `e5589b846747cef739171e12287e8e6087763524`.
+- Inspección manual de código: M2 nota anterior a galería y orden de imágenes de ubicación preservado; M3 secuencia de comprobación/arranque/registro y diagramas serie→paralelo confirmada.
+- No se ejecutaron pruebas largas; no se declara nuevo PASS automatizado.
+- Pendientes: M2 ubicación OEM por vehículo; M3 contradicción técnica del probador de línea y composición de recepción frente a Word Parte III.
+- Próximo módulo: M4.
