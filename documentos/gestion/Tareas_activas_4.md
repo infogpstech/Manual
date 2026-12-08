@@ -64,3 +64,11 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - M10: quedan tres acordeones formativos después de retirar control documental y glosario duplicado; la prueba esperaba cinco. El test de runtime informó tres IDs únicos y cero incidencias.
 - Cambios en scripts/workflow: .github/workflows/qa-visual-manual.yml, scripts/qa/m6-visual-layout.cjs, scripts/qa/m12-structure-visual.cjs y scripts/qa/navigation-manual.cjs.
 - Estado: correcciones de expectativas implementadas; re-ejecución automática pendiente. No declarar PASS hasta obtener el nuevo resultado.
+
+
+## MAN-IMPL-M11-IMG-002 — referencia del arnés ST-907 (2026-12-08)
+
+- Estado: IMPLEMENTADO; QA posterior pendiente.
+- Se integró imagen st907_referencia_arnes2.png en el acordeón 11.2, después de la tabla de pines. Alt y pie identifican el pin 87a en azul.
+- No se asigna función a los pines 30/87a; se conserva la advertencia de verificar la variante exacta.
+- Pendiente: foto frontal/posterior original del equipo ST-907 en Word fuente. No sustituir con st907_dispositivo_interno.jpeg sin confirmar correspondencia.

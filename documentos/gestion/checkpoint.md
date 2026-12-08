@@ -1619,3 +1619,13 @@
 - BLK-018 documenta el límite de sustitución binaria M11/M12; BLK-017 documenta el límite de render del PNG M7.
 - No se ejecutaron suites automatizadas nuevas; las verificaciones estáticas no equivalen a PASS visual.
 - Archivos de continuidad: `Tareas_activas.md`, `Tareas_activas_2.md`, `Tareas_activas_3.md`, `Tareas_activas_4.md`, auditorías M2/M3/M7/M10/M11/M12, `Registro_bloqueos_y_metodos_resolucion.md`, implementación y changelog.
+
+
+## Checkpoint MAN-IMPL-M1-M12-006B — restitución de figura de arnés M11 — 2026-12-08
+
+- HEAD de inicio: 6b8cd7ac3bde44c4cd19f6cac9b428870575a671. Rama redesign/manual-ux-2026-11-30; main protegida.
+- M11: se integró assets/images/imagen st907_referencia_arnes2.png en el acordeón 11.2, después de la tabla de pines, con alt y pie que identifican el pin 87a en azul.
+- La tabla mantiene 86 rojo (+12 V), 85 negro (GND, no se utiliza), 30 verde y 87a azul; la fuente no especifica la función de 30/87a y no se infiere.
+- Se conservan st907_dispositivo_interno.png y st907_orden_trabajo.webp. La foto frontal/posterior adicional del Word continúa pendiente; no se usó st907_dispositivo_interno.jpeg como sustituto.
+- Respaldo HTML previo: 0e46d95da44336d60bf895eec4092595822f8d45. QA M11 renderizado/sticky posterior pendiente.
+- No se modificaron documentos fuente, recursos originales ni main.

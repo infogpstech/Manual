@@ -35,3 +35,9 @@
 - Se sincronizaron expectativas de QA con la estructura actual de M6, M7, M10 y M12: inventarios de imágenes/secuencias, figura duplicada retirada, acordeones actuales y alt vacío de icono decorativo.
 - La prueba M12 permite alt vacío solo para warning-icon dentro de .warning-box con texto; no relaja alt de imágenes informativas.
 - Re-ejecución pendiente; los resultados previos no se declaran PASS.
+
+
+## 2026-12-08 — MAN-IMPL-M11-IMG-002
+- Se restituyó la figura original del arnés ST-907 después de la tabla de pines, con alt y pie que identifican el pin 87a en azul.
+- Se conserva la advertencia: la fuente no especifica la función de los pines 30/87a. La fotografía frontal/posterior adicional del equipo sigue pendiente.
+- QA posterior pendiente.

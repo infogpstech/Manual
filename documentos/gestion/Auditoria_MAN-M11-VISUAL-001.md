@@ -60,3 +60,15 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - La tabla M11 se corrigió; se retiró del HTML el diagrama web que atribuía «no se utiliza» a los pines 30 y 87a. El recurso gráfico se conserva en `assets/images`, pero ya no se muestra para evitar una asignación incorrecta.
 - Commit de trazabilidad del pinout: `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
 - La web conserva la fotografía interna del equipo y la orden de trabajo. El Word fuente contiene además una fotografía frontal/posterior del dispositivo que no está representada todavía; la tarea visual sigue parcial hasta integrar el recurso original. No usar sustitutos.
+
+
+## MAN-M11-IMG-002 — restituir referencia visual del arnés ST-907 (2026-12-08)
+
+- Ubicación: acordeón 11.2, inmediatamente después de la tabla de asignación de pines y antes de la advertencia sobre conexiones.
+- Recurso: assets/images/imagen st907_referencia_arnes2.png, existente en el repositorio y visualmente inspeccionado. La figura identifica los conductores por pin/color; el pin 87a aparece en azul, coincidente con la tabla vigente.
+- Corrección implementada: se integró la figura con alt descriptivo y pie «Arnés ST-907: identificación visual de los conductores, incluido el pin 87a en azul».
+- Se mantiene explícitamente que la función de los pines 30 y 87a no está especificada por la fuente; la figura no se usa para inferir funciones ni para autorizar conexiones.
+- El recurso interno st907_dispositivo_interno.png y la orden st907_orden_trabajo.webp permanecen sin cambios. No se incorporó st907_dispositivo_interno.jpeg como sustituto porque no se confirmó que corresponda a la fotografía frontal/posterior faltante.
+- Pendiente: la fotografía frontal/posterior adicional del equipo presente en Word fuente continúa sin representarse. No usar sustitutos.
+- Respaldo del HTML previo: 0e46d95da44336d60bf895eec4092595822f8d45. QA visual M11 y sticky-offset posterior a este cambio: pendiente.
+- Estado: figura del arnés IMPLEMENTADA; M11 sigue PARCIAL por fotografía frontal/posterior.
