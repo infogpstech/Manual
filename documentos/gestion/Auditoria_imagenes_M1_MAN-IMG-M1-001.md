@@ -49,3 +49,12 @@ El texto «Use siempre Add-a-Fuse» en el bloque de fusibles no aparece localiza
 - Figuras de contenido fuente: no hay figuras M1 publicadas; páginas de referencia 5–8 no permiten cotejo visual.
 - QR en M1: no se identificaron.
 - Pendiente: QA de navegador responsive de esta corrección y continuación con M2.
+
+## Rectificación del inventario M1 y QA global (2026-12-08)
+
+- El inventario anterior de dos elementos `img` quedó desactualizado. El HTML actual `modulos/modulo1.html`, blob `25412ed5d6e3799b389b86010d7d0de4832dbdc4`, contiene tres iconos:
+  - Dos triángulos amarillos `warning_icon.png`, líneas 60 y 71, junto a notas importantes sobre red CAN y secuencias de encendido.
+  - Un triángulo rojo `warning_icon1.png`, línea 149, junto a la advertencia de intervención del sistema eléctrico.
+- Los tres iconos están acompañados por texto; `alt=""` es apropiado para su función decorativa.
+- La regla global conserva 34 px de ancho y altura automática, manteniendo la proporción natural. El run global `48134449441` terminó con `chromium-responsive` success.
+- No se ejecutó un job focalizado de geometría M1 en el run nuevo. El QA responsive global está aprobado; se conserva pendiente la decisión técnica/editorial registrada sobre la afirmación «Use siempre Add-a-Fuse».
