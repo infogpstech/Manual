@@ -2,19 +2,19 @@
 
 ## MAN-M3-VISUAL-001 — Auditoría visual y corrección de M3
 - Fase: implementación posterior a auditoría registrada.
-- Estado: VIS-005 implementado usando dos recortes SVG de las fotografías originales de PDF p.23; pendiente QA renderizado responsive. VIS-009 continúa abierto por decisión técnica del probador de línea.
+- Estado: VIS-005 y VIS-009 implementados; QA renderizado responsive pendiente. VIS-005 recupera las dos fotos fuente de p.23; VIS-009 recupera las dos fotos de p.34 y alinea el texto con el criterio de brillo aproximado descrito en el PDF y Word Parte III.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
 - Requisitos iniciales: comparar el módulo con `documentos/fuentes/manual/manual.html` y sus páginas PNG; mantener correspondencia de contenido, figuras, textos dentro de imágenes, tamaño, proporción, alineación, orden y contexto; convertir QR a reproductores YouTube en el módulo donde existan; conservar el glosario al final.
 - Requisitos derivados: flujo conceptual con Inicio y Fin; integrar figuras de encendido de la página 27; ordenar consideraciones de preinstalación después del inicio de instalación; corregir numeración interna; no resolver sin decisión la discrepancia de probador de línea.
 - Auditoría: `Auditoria_MAN-M3-VISUAL-001.md`.
 - Plan: `Plan_MAN-M3-VISUAL-001.md`.
-- Implementado: MAN-M3-VIS-001 a 005. QA: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores. Capturas del commit productivo revisadas; procedencia reconciliada.
+- Implementado: MAN-M3-VIS-001 a 005 y MAN-M3-VIS-009. QA: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores. Capturas del commit productivo revisadas; procedencia reconciliada.
 
 ## MAN-M3-VOLTAGE-CONFLICT-001 — discrepancia de probador de línea
-- Fase: consulta técnica pendiente.
-- Estado: abierto; no modificar contenido ni figuras hasta decisión técnica.
-- Evidencia: página fuente 34, texto M3 actual y registro maestro (contradicción con M5).
-- Siguiente paso: conservar criterio vigente y solicitar decisión documentada.
+- Fase: implementación.
+- Estado: COMPLETADO — la fuente PDF p.34 y Word Parte III confirman que el brillo del probador es una referencia aproximada; se retiró la prohibición absoluta, se añadió el matiz de medición/verificación y se recuperaron las dos fotografías fuente.
+- La contradicción identificada era entre la redacción web anterior y la fuente p.34; el módulo M5 no contiene una indicación de brillo que requiera modificación.
+- Commits: M3 HTML `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS `c175b59325192a674cf1c9d27d1147dd5caaa003`.
 
 ## MAN-M3-QA-PROVENANCE-001 — reconciliar capturas Chromium
 - Fase: QA.
@@ -63,9 +63,10 @@
 - Auditoría: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
 
 ## MAN-M11-VISUAL-001 — completar figuras estáticas del ST-907
-- Estado: pendiente de auditoría e implementación.
-- Evidencia: reporte `qa-visual-manual-429`, artifact `16199791582`; ocho resoluciones registran que faltan dos imágenes estáticas accesibles del ST-907.
-- Siguiente paso: comparar el HTML M11 con las fuentes Parte XI y localizar las dos imágenes correctas antes de insertarlas; no usar sustitutos aproximados.
+- Estado: PARCIAL — fuente ST-907 localizada y pinout corregido; cotejo visual de recursos pendiente.
+- La web conserva la foto del interior del equipo y la orden de trabajo. El Word fuente también contiene una fotografía frontal/posterior del dispositivo que no se ha integrado todavía; no se usará un sustituto aproximado.
+- El diagrama web que asignaba «no se utiliza» a los pines 30 y 87a se retiró del HTML (el archivo se conserva en assets). La fuente marca únicamente el pin 85 como no utilizado.
+- Siguiente paso: incorporar la fotografía frontal/posterior original cuando exista una vía de escritura binaria al repositorio y verificar el inventario final.
 
 ## MAN-M7-VISUAL-001 — auditoría visual de relés, fusibles y Kill Switch
 - Estado: revisión responsive completada.
@@ -170,10 +171,13 @@
 - QA visual M11 aprobado en cuatro viewports.
 
 ## MAN-M12-SOURCE-001 — trazabilidad de la guía OEM JC371
-- Estado: ABIERTO.
-- Hallazgo: no se encontró JC371/Dashcam/Jimi IoT en `manual.html`; no se puede validar la posición y secuencia de las 28 imágenes contra esa fuente.
-- Acción propuesta: identificar la guía OEM aprobada de la JC371 y cotejar todas las figuras, diagramas y pasos contra su página/posición original.
-- Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
+- Estado: COMPLETADO — guía OEM JC371 localizada y cotejada mediante el paquete de extracción de fuentes.
+- Se verificaron las secciones 2.1, 4.1–4.7, 5 y 6.1 contra `Dashcam_JC371_Manual_v2.pdf/.docx`. La web contiene los escenarios de SIM/IMEI y el prefijo `Dash`; también conserva las advertencias de vehículos gasolina, OBD2, cámaras opcionales y accesorios no instalables.
+- La figura de limpiaparabrisas es parte de la fuente OEM (imagen 20) y está colocada junto al paso de selección de ubicación; su alt ya describe el contenido real.
+- El diagrama de 4.3 también aparece en la fuente OEM (imagen 8) y está rotulado JC450. Se conserva con advertencia de verificación del arnés/variante.
+- La contradicción de ubicación (zona inferior central frente a zona superior detrás del retrovisor) existe en la propia fuente; la web la señala sin elegir por suposición.
+- Pendiente separado: privacidad de la orden de trabajo rellenada (MAN-M12-PRIVACY-001).
+- Evidencia: `Auditoria_MAN-M12-VISUAL-001.md` y paquete `fuentes-texto-trazabilidad`/`fuentes-extraidas`.
 
 ## MAN-M12-IMG-001 — alt genéricos y no descriptivos
 - Estado: COMPLETADO — 18 descripciones alternativas actualizadas tras inspeccionar los recursos originales; se eliminaron los alt genéricos.
