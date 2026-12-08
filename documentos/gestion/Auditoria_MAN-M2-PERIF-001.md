@@ -117,3 +117,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Página 13 (manual013.png): fuente presenta tabla y, debajo, etiqueta de GV75W junto a la unidad. Web usa la composición existente `m1_modelos_de_gps_y_sus_funciones_11.png`, que conserva ambos elementos juntos. La posición respecto al texto y advertencia requiere validación del render.
 - La inspección directa de `manual009.png`–`manual013.png` ya se realizó; la revisión HTML confirma que M2 ocupa páginas fuente 9–13 y que el módulo siguiente inicia en página 14.
 - Estado: M2 ABIERTO. Pendiente QA Chromium de la corrección nueva, comparar posición exacta de figuras _5–_6, _8, _11 y arneses adicionales con Word Parte II/PDF y revisar todo el módulo a escala de escritorio y móvil.
+
+
+## MAN-M2-IMG-ORDER-002 — corrección de conteo DOM y posición de advertencias (2026-12-08)
+- QA del primer intento de recorte: FAIL en 8/8 anchos por 16 aserciones de conteo DOM; el reporte confirmó cero overflow y proporciones correctas, pero el recurso _1 estaba referenciado dos veces como `img`. Se cambió el segmento CalAmp a pseudo-elemento CSS con `background-image`, manteniendo una sola etiqueta `img` por recurso _1/_2 y etiqueta accesible para el recorte.
+- Commit HTML/CSS: `e94bd26a7515992f1f1291607534e99d8d5c1996` / `9c41c20ee9c26aaeda0f71e7dd8decf8321f2fb7`. QA de esta revisión aún en curso al momento del registro.
+- Cotejo de fuente páginas 12–13: las advertencias amarillas se muestran debajo de las imágenes de GV58LAU y GV75W. CORREGIDO en HTML commit `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`: warning GV58 debajo de la composición _8 y vistas de arnés; warning GV75 debajo de la composición _11.
+- No se sustituyeron imágenes. M2 permanece abierto hasta completar QA posterior y validar visualmente los recortes y la posición de advertencias.
