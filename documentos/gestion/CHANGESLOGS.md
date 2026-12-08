@@ -12219,3 +12219,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se habilitó carga diferida y decodificación asíncrona para seis figuras de inspección interior/exterior.
 - El script de integración M3 ahora admite tres capas CSS previstas y valida el alt descriptivo vigente de la infografía image17, evitando bloqueos por expectativas obsoletas.
 - HTML `cb917bb8e89a647b91d9a451e2bd77d882866dbd`; script `512203920cf30989f407cbc295bfc3b500a42d7e` y `2260f82018fbce2219a2ac61facd39e2859b4400`.
+
+
+## 2026-12-08 — MAN-M3-VIS-011
+- QA de baterías actualizado para reflejar la fuente: diagramas juntos, fotografía compuesta _8 una sola vez, vistas exteriores verticales, interior 2×2 y secuencia de voltaje. Se registró que el fallo anterior era por aserciones obsoletas.
+- Se corrigió el alt del relé para describir tensiones nominales distintas y se actualizó el extractor para validar alts por términos semánticos.
+- Commits: QA `08bae8a9f5649037e8b2d9a4a4b725374ac988a0`, HTML `8f82e7d129a699e98399cb4e97ef592c2ff436b9` / `5a4c958809926e00476c360d0ad75d3c04771be7`, extractor `a116844a166a14973a5fad72e90e921b6a5f4e78`.
+- Nuevas pruebas Chromium y extracción de fuentes pendientes.
