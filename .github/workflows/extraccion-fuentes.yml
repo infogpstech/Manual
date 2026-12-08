@@ -247,6 +247,9 @@ jobs:
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
 
+      - name: Restore original discontinued GPS model composition in M2
+        if: ${{ contains(github.event.head_commit.message, '[m2-models-source-order]') }}
+        run: python scripts/integrar_modelos_originales_m2.py
       - name: Integrate original peripheral media into M2
         if: ${{ contains(github.event.head_commit.message, '[m2-peripherals-media-only]') }}
         run: python scripts/integrar_perifericos_m2.py
