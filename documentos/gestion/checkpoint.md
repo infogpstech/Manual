@@ -108,3 +108,11 @@
 - **Alternativa de captura local intentada:** se intentó clonar la rama para abrir M7 en Chromium local; la conexión a `github.com` falló por resolución DNS (`Could not resolve host`). No se obtuvieron capturas web renderizadas de escritorio/móvil. La inspección estática del HTML no sustituye esa evidencia.
 - **Alcance de esta continuidad:** solo lectura, verificación de GitHub y diagnóstico de acceso a evidencia. Sin cambios en HTML, CSS, JavaScript, imágenes ni otros recursos productivos. Sin modificación de `main`.
 - **Siguiente paso obligatorio:** conseguir capturas renderizadas focalizadas de M7 en escritorio y móvil sobre el HEAD vigente (mediante un artefacto selectivo/ligero o una sesión de navegador disponible), cotejar ubicación, proporción, dimensiones, orden, alineación y relación con el texto; después pasar a la fase de corrección autorizada para los hallazgos confirmados y repetir QA focalizado. Mantener M7 abierto y no avanzar a M8 hasta completar el cierre visual.
+
+
+## QA focalizado M7 — extracción de medios del Word fuente (2026-12-08)
+
+- Se añadió al workflow `.github/workflows/qa-visual-manual.yml` el job `m7-source-media-extract`, que extrae `word/media/*` de `documentos/fuentes/Manual Borrador_parte VII.docx` y publica un artefacto pequeño con índice SHA-256. Commit de workflow: `259e953c74d52a0df80c6f4dda2a068fb0485e88`.
+- La fuente DOCX existe en la rama; blob SHA `a1804cb21d53d25f32bb5affb9dc0c79935a5c12` (base64 consultado, 16,507,141 caracteres). El método evita descargar el artefacto general de QA visual.
+- Se debe comprobar el YAML final y el nombre interpolado del artefacto en la siguiente actualización; después revisar los medios extraídos y localizar los recursos originales de Volvo, fusilera y Z125. No se han añadido imágenes sustitutas ni se han modificado recursos productivos.
+- M7 permanece abierto hasta completar la cobertura de fuente, correcciones aprobadas y verificación renderizada focalizada.
