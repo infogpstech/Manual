@@ -43,3 +43,11 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - Job de offset sticky M1–M12 también success.
 - El resultado de estructura/figuras no sustituye el cotejo visual contra el manual OEM, ni certifica por sí solo la calidad descriptiva de cada alt.
 - Estado general M12: QA técnico parcial aprobado; auditoría visual de fuente abierta hasta localizar la guía OEM.
+
+## Implementación M12 — alt y metatexto — 2026-12-08
+
+- En `modulos/modulo12.html`, la imagen `dashcam_f13fc07518582860.webp` conserva su ubicación y ahora tiene alt «Logotipo de Tracklink.» en lugar del párrafo de consideraciones finales.
+- Se corrigió la comilla duplicada del atributo alt.
+- Se reformuló el párrafo metatextual sobre «Este manual constituye una guía…» como instrucción directa para configuraciones no contempladas.
+- Inventario: 28 imágenes antes/después.
+- Commit final: `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
