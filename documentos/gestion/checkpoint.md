@@ -172,3 +172,5 @@
 - Se detectó una segunda ejecución del job de incorporación que añadió una repetición de los registros de gestión (commit `d15895c`); se depurarán las entradas duplicadas en la siguiente actualización de auditoría/checkpoint. No se duplicaron los recursos ni las inserciones HTML.
 
 - Se depuró la auditoría M7 para conservar una sola sección «Implementación de brechas de fuente M7»; se eliminaron dos repeticiones generadas por la ejecución duplicada del job. Commit: `0c3a9391cc6fc78bc3e53f456dc6c1ac10dc47ba`.
+
+- Se depuró `documentos/gestion/CHANGESLOGS.md` para conservar una sola entrada de recuperación de figuras fuente y contenido M7. Commit: `dca91b2f4e81ee32acaef6eeaab615253b0cf0c5`.
