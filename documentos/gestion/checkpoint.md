@@ -1378,3 +1378,75 @@
 3. Mantener M2/M3 pendientes solo en los puntos que requieren evidencia externa o decisión técnica; continuar las tareas independientes.
 4. Actualizar tareas, changelog y checkpoint en cada bloque de trabajo y conservar `main` intacta.
 
+
+
+## Checkpoint MAN-IMPL-M1-M12-003 — continuación de implementación — 2026-12-08
+
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`.
+- Rama protegida: `main`; sin modificaciones.
+- Comparación con `main`: divergida, 3,609 commits ahead y 4 behind. No se realizó merge, rebase ni actualización de la rama protegida.
+- Fuentes normativas revisadas: `documentos/gestion/NORMAS_DESARROLLO.md` y `documentos/gestion/Normas_repositorio.md`. README disponible: `README.txt`; no se encontró `README.md` en la raíz.
+- Estado de fase: implementación módulo por módulo M1–M12, continuando desde las tareas abiertas.
+
+### M1 — cotejo completo
+- Comparadas páginas 5–8 de la fuente con `modulos/modulo1.html`.
+- Los 14 términos de la página 8 están presentes en el glosario M1, incluido «Ubicación (Pooling)» y «Pruebas de Plataforma».
+- Las siete competencias, los temas de presaberes y los avisos visuales se conservan.
+- La afirmación «Use siempre Add-a-Fuse» no aparece en los módulos actuales.
+- Resultado: sin cambio productivo necesario.
+
+### M3 — recepción del vehículo (VIS-005)
+- PDF p.23 confirma dos fotografías independientes: saludo/presentación y entrega de llaves.
+- Se retiró la infografía web de cuatro pasos y se recuperaron las dos fotos fuente mediante SVG inline con viewBox separados sobre `manual023.png`. Solo se muestran los recortes; el archivo de página completo no se muestra ni se elimina.
+- El apartado se alineó a los dos pasos de la fuente; se retiraron pasos adicionales no presentes en esa página y contenido documental duplicado con 3.1.4.
+- HTML commit: `93201e0b078f20527d7f69f38d84ac078b19ef91`.
+- CSS commit: `c4cd2a860d40a3814eef9276d5ba5083796aa22e`.
+- Revisión estática: 2 SVG, 2 referencias al PNG fuente, 54 li y 64 div balanceados.
+- QA del render en escritorio/móvil y límites de recorte pendiente; no se declara PASS visual.
+- VIS-009 (probador de línea) sigue abierto por decisión técnica pendiente.
+
+### M6 — composición de figuras
+- Figuras de páginas fuente 38–39 reubicadas junto a sus pasos; ocho imágenes conservadas.
+- HTML commit `15d3ddaf359050a45ba05ab781d3b416eb61d022`; CSS commit `cbeae0058ccb6a57c0b8cf8010a696c0d51c2db6`.
+- QA renderizado de escritorio y móvil pendiente.
+
+### M7 — secuencia de relé y recursos Ford
+- Página fuente 45 confirma secuencia GV58LAU conjunto → lateral → inferior; corrección anterior coincide.
+- Cotejo Ford PNG/WEBP sigue abierto. WebP inspeccionado; PNG no pudo reconstruirse mediante recuperación segmentada del conector. No se sustituyeron ni modificaron los recursos.
+- Evidencia y método alternativo registrados en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md` y BLK-015.
+
+### M10 — glosario duplicado
+- Se retiró el acordeón 10.4 (19 entradas) porque los 14 términos fuente, incluida «Ubicación (Pooling)», están en M1.
+- Se conservaron los tres apartados de fabricantes; su trazabilidad frente a la fuente continúa abierta.
+- Commit `7fa73d98fc333d155f296b3704acb4fa1fe92aae`; 3 paneles y 9 div balanceados.
+
+### M12 — alts y advertencias
+- Se inspeccionaron 18 recursos y se actualizaron sus alts; cero duplicados no vacíos en la revisión.
+- Diagrama 4.3 rotulado JC450 dentro de la guía JC371: se añadió advertencia roja para no aplicar sus conexiones a JC371 sin validación OEM. El recurso se conserva.
+- Figura de limpiaparabrisas cercana al paso de ubicación de cámara: alt corregido; ubicación pendiente.
+- Orden de trabajo con datos personales/vehiculares rellenados: revisión de privacidad pendiente para confirmar datos ficticios o anonimizar.
+- Guía OEM JC371 no localizada en la fuente del manual.
+- Commit `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`; 29 img/29 alt, 57 div balanceados.
+
+### Registros y commits de esta continuación
+- Tareas originales actualizadas: `b529c78bfca30026299985f9964c867d98689d2f`.
+- Tareas_activas_2 dividida para respetar 10,000 caracteres: `b3962cc109257037c9db68c68928577de7ec253e`.
+- Tareas_activas_3 creada: `4c78f21f9a4728bd35cb4d285ad30a39fae8273b`.
+- Auditoría M3: `c34e97a6c089bcdfbf77d6f975e91d38bf371bd7`.
+- Auditoría M7: `f793bedaf5fafe0ccec42f25842cfd981ff22bde`.
+- Auditoría M10: `706ccc52a07ad1af7320663c59e2b3f74f32c340`.
+- Auditoría M12: `c558efad6db6bed53d105ca3eaea3e0601869667`.
+- Registro de bloqueos/métodos: `f580b3048d3b5a476f8fff80903891895a131fb5`.
+- Informe de implementación: `941904dcf03a665d6991d1c1773e9b57c7080dcb`.
+- Changelog: `35343499dea3a72ed29b25258d135aefdd9b1aec`.
+
+### Pendientes y siguiente paso
+1. Completar previsualización renderizada de M3 y M6 en escritorio/móvil; no declarar PASS sin capturas.
+2. Resolver M2 (micrófono) y M11/M12 (ST-907/JC371) solo con fuentes OEM aprobadas.
+3. Resolver M3 VIS-009 con criterio técnico aprobado.
+4. Completar cotejo Ford PNG/WEBP M7 por una vía que permita inspeccionar el PNG íntegro.
+5. Completar trazabilidad de fabricantes M10 y revisar la figura de limpiaparabrisas y la privacidad del formulario M12.
+6. Continuar módulo por módulo sin bloquear tareas independientes; actualizar tareas, auditorías, changelog y checkpoint.
+
+- No se ejecutaron suites automatizadas nuevas; los resultados de revisión estática no equivalen a aprobación visual.
+- `main` permanece intacta.
