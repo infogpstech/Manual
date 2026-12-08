@@ -119,7 +119,7 @@ def main():
     subprocess.run(["git", "config", "user.name", "github-actions[bot]"], cwd=ROOT, check=True)
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], cwd=ROOT, check=True)
     subprocess.run(["git", "commit", "-m", "fix(m2): restaurar composición original de modelos GPS [skip ci]"], cwd=ROOT, check=True)
-    subprocess.run(["git", "push", "origin", f"HEAD:{run('git','branch','--show-current')}"], cwd=ROOT, check=True)
+    subprocess.run(["git", "push", "origin", "HEAD:redesign/manual-ux-2026-11-30"], cwd=ROOT, check=True)
     print(f"PASS: {TARGET_NAME} verificada e integrada ({width}x{height}, SHA-256 {digest}); cambios y checkpoint publicados.")
 
 if __name__ == "__main__":
