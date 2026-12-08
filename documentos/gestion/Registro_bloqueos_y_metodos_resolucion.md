@@ -136,3 +136,11 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Solución: actualizada la regla posterior para apilar texto e imágenes y mantener el par de imágenes de transmisión en dos columnas internas; ampliada la prueba para comprobar el número de columnas.
 - Hallazgo adicional: el badge INICIO se partía por el ancho de 38 px; se aumentó a 44 px y se ajustaron conectores.
 - Estado: código corregido; re-test Chromium pendiente.
+
+
+
+### BLK-015 — recuperación de fotografía Ford PNG y extracción de fotos fuente M3 (2026-12-08)
+
+- **M3 — método alternativo resuelto en código:** las dos fotografías originales de recepción están incrustadas en la página fuente `manual023.png`, no como archivos independientes. Para conservar los píxeles originales sin recrearlas, se añadieron dos SVG inline con `viewBox` separados que recortan únicamente las regiones de las fotos. El método mantiene el archivo de página completo fuera de la vista y muestra solo cada fotografía; requiere revisión final del render para confirmar límites de recorte y responsive.
+- **M7 — bloqueo abierto:** el PNG `ford-territory-2025-fusilera-fisica.png` no pudo recuperarse en una sola respuesta base64 del conector. Se intentó lectura segmentada por rangos de línea; aunque se obtuvieron segmentos hasta más de 80,000 líneas, no se reconstruyó un PNG verificable. La versión WebP se inspeccionó, pero no sustituye la comparación con el PNG.
+- **Decisión:** no reemplazar, comprimir ni eliminar el PNG; no asumir que el WebP es equivalente. Próxima alternativa: obtener el archivo completo mediante una vía de descarga/materialización o un checkout local del repositorio y comparar dimensiones, encuadre y contenido.
