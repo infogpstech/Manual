@@ -12017,3 +12017,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M6: revisión directa de manual038.png y manual039.png; cinco figuras de desmontaje en orden lógico. Se registró diferencia entre la composición escalonada de la fuente y la disposición apilada web, además de ausencia del triángulo amarillo junto a la nota de daños accidentales en §6.5.
 - Se mantiene el icono rojo de §6.6 por riesgo eléctrico. QA técnico M6 MAN-M6-VISUAL-001 PASS; auditoría visual general sigue abierta.
 - Actualizados registros de auditoría, tareas activas y checkpoint. Sin cambios productivos.
+
+## 2026-12-08 — auditoría M7, páginas fuente 44–46
+
+- Inspección visual directa de manual044.png, manual045.png y manual046.png.
+- Registrado MAN-M7-VISUAL-011: las tres fotografías GV58LAU aparecen en orden inverso y sin agrupación común respecto de la página fuente 45.
+- Registrado MAN-M7-EDIT-001: metatexto en captions y referencias genéricas a la fuente/manual.
+- QA focalizado M7 previo PASS en ocho viewports y 59 imágenes; auditoría integral y prueba Beta de reproducción QR/video continúan abiertas.
+- Actualizados registro M7, tareas activas y checkpoint. Sin cambios productivos.
