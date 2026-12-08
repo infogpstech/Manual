@@ -11574,3 +11574,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La redacción conserva inspección inicial, suspensión y escalamiento; no añade procedimientos invasivos ni conexiones genéricas.
 - Auditoría y plan: `Auditoria_MAN-UX-CONT-089_M8.md` y `Plan_MAN-UX-CONT-089_M8.md`.
 - Revisión estática; QA visual/responsive queda para la fase posterior. Checkpoint incluido en el commit.
+
+
+## 2026-12-08 — MAN-UX-CONT-089: completar localización y reactivación en M6
+- Fuente: `documentos/fuentes/manual/manual.html`, páginas 104 y 108.
+- `modulos/modulo6.html`: se añadió el método de localización mediante botón de pánico instalado y se precisó la reactivación de un mes o más, preferencia REC y excepción autorizada de sustitución.
+- La figura de localización no se sustituyó por una imagen aproximada; la correspondencia de los medios Parte VI sigue pendiente.
+- Auditoría y plan: `Auditoria_MAN-UX-CONT-089_M6.md` y `Plan_MAN-UX-CONT-089_M6.md`.
+- Revisión estática; sin navegador ni QA visual. Checkpoint incluido en el commit.

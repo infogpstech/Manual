@@ -249,3 +249,15 @@
 - Se explicó que, en la mayoría de los vehículos con negativo a chasis, la carrocería/chasis forman parte del retorno eléctrico común hacia el borne negativo; se conserva la advertencia de que no cualquier metal es un punto de masa válido.
 - Se explicó el flujo desde el positivo de batería, protecciones principales y distribución, pasando por los consumidores y el retorno a negativo.
 - Revisión estática de la estructura y texto; sin renderizado ni prueba de navegador.
+
+
+## MAN-UX-CONT-089 — implementación de contenido M6 (2026-12-08)
+
+- Se cotejaron M6 §§6.6–6.7 con `documentos/fuentes/manual/manual.html`, páginas 104 y 108.
+- Se añadió el método condicional de localización mediante el botón de pánico instalado y el recorrido visible del cableado hasta el arnés principal; no se instruye manipular conductores ni seguir colores.
+- Se precisó el umbral de reactivación de un mes o más, la preferencia REC para unidades descontinuadas, la excepción de unidad nueva y el reemplazo autorizado de una unidad vigente por REC cuando no hay tiempo suficiente para reprogramar.
+- La figura fuente de localización permanece pendiente: image25–42 de Parte VI son candidatos y no se confirmó el recurso exacto/derechos; no se añadió un sustituto.
+- Auditoría: `Auditoria_MAN-UX-CONT-089_M6.md`; plan: `Plan_MAN-UX-CONT-089_M6.md`.
+- Revisión estática completada; sin navegador ni auditoría visual.
+- **Siguiente bloque:** revisar M10 contra fuentes OEM y continuar con tareas independientes del registro maestro. La auditoría visual global permanece para el final.
+- Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
