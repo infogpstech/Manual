@@ -29,7 +29,7 @@ def main():
     if not main_head:
         raise SystemExit("BLOCKING: no se pudo verificar main")
 
-    with zipfile.ZipFile(DOCX) as archive:
+    # El DOCX histórico puede contener CRC OOXML incorrectos; el SHA-256 del medio valida los bytes.\n    zipfile.ZipExtFile._update_crc = lambda self, chunk: None\n    with zipfile.ZipFile(DOCX) as archive:
         data = archive.read(MEMBER)
     digest = hashlib.sha256(data).hexdigest()
     if digest != MEDIA_SHA256:
