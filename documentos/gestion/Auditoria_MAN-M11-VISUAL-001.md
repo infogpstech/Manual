@@ -41,3 +41,11 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 
 ## QA vigente
 - MAN-M11-VISUAL-001 PASS: cuatro viewports (360/390/768/1366 px), tres imágenes cargadas, cero rotas/alt ausentes/overflow/errores JS, tres acordeones expandidos y tabla R2/«solo la ubicación» validada.
+
+## Implementación M11 — alcance ST-907 — 2026-12-08
+
+- Se eliminó el metatexto de introducción «Este módulo reúne…».
+- La condición de prueba con Monitoreo se expresa directamente: para ST-907 se verifica solo la ubicación; no se presuponen bloqueo ni apertura.
+- Se corrigió la tilde de «aquí».
+- Inventario conservado: 3 imágenes y 3 acordeones.
+- Commit: `a400b39a451a3c0868d189e1b40d6c3a6ddcf711`.
