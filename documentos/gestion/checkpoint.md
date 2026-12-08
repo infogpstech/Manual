@@ -2217,3 +2217,5 @@
 - Pendiente real M2: página 9. El recurso web `_1.png` es una composición de GV55/GV100, GV300/GV300L/GV300N y CalAmp; `_2.png` contiene GMT100. La fuente Word Parte I image3 contiene los cuatro grupos en secuencia GV55/GV100 → GV300 → GMT100 → CalAmp. No se recortará ni duplicará la imagen compuesta a ciegas; falta recuperar/renderizar la imagen fuente exacta y decidir una disposición fiel sin crear duplicados visibles.
 - La auditoría de periféricos confirmó carga y geometría, pero no certifica por sí sola la posición semántica de cada imagen en todas las páginas de M2.
 - Próximo paso inmediato: recuperar evidencia original de página 9 y resolverla en HTML/CSS; después completar el cotejo imagen por imagen del resto de M2 y repetir QA visual integral antes de cerrar el módulo.
+
+- Registro de tareas actualizado tras el PASS de Chromium M2 en commit `ec3f691c77e531c63082bee69cf43640b62ae80a`.
