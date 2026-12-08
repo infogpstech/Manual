@@ -174,3 +174,5 @@
 - Se reforzó el job focalizado para validar dos apariciones EPC, el orden Volvo→Kia y que la subsección Italika Z125 tenga encabezado propio y no permanezca anidada en una lista. Commit: `7bf1f1a7d4d6635785d9fc5b4d1c7d03edc87ba4`.
 
 - **M7-IMG-007 — deduplicación de imagen:** se confirmó por comparación visual que la fotografía fuente p.68 es la misma composición que `ford-territory-2025-fusilera-fisica.webp` (755×947 px), ya presente en el ejemplo Ford. Se reutiliza el mismo recurso en el contexto «Relé frente a fusible», con clase de ubicación propia y caption que identifica Ford Territory 2025; no se mantiene una segunda copia PNG idéntica. Commit: `0e78c777c1d6bfc4effdc21d3fff8a3f0dc339d9`.
+
+- Se eliminó el PNG duplicado `m7_fusilera_reles_foto_fuente.png`; la ubicación p.68 reutiliza la fotografía existente del Ford Territory 2025, manteniendo una sola fuente de imagen. Commit: `654373741de17a347533bfec8799eb95dfc7fe7e`.
