@@ -337,3 +337,13 @@
 ## Ajuste de compatibilidad ESLint — 2026-12-08
 
 - ESLint detectó que sessionStorage no estaba declarado como global en la configuración del proyecto. Se cambió el acceso a window.sessionStorage, manteniendo los bloques try/catch para entornos que bloqueen el almacenamiento.
+
+
+## Reorganización del contenido de voltaje y baterías M3 — 2026-12-08
+
+- Se transformaron los rótulos romanos que estaban incrustados en párrafos en encabezados y subsecciones legibles: identificación de voltaje, inspección de baterías, serie/paralelo, verificación en cabina y selección de relé.
+- Se conservó la advertencia de no desconectar la batería como paso general, la restricción de no conducir el vehículo para apagar testigos y la prohibición de probar circuitos SRS/airbag con herramientas no autorizadas.
+- Se aclaró que 12 V y 24 V son sistemas nominales y que la inspección debe confirmar la configuración real.
+- Los diagramas de baterías en serie y paralelo ahora se apilan en una sola columna también en escritorio, evitando presentación horizontal y desplazamiento lateral. Se conserva el orden fuente: serie y luego paralelo, seguido de la figura fotográfica compuesta.
+- Se reestructuraron los métodos de verificación en cabina como lista y se mantuvieron las referencias a indicador de tablero, toma de corriente y multímetro.
+- Revisión estática; no se ejecutó navegador ni QA responsive.
