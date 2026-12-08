@@ -18,3 +18,8 @@
 ## 2026-12-07 — Corrección de identificadores QA
 - Se resuelve la colisión del ID QA-VIS-013: se conserva para la fotografía de baterías omitida en M3; los hallazgos de micrófono y empalmes de M4 pasan a QA-VIS-014, QA-VIS-015 y QA-VIS-016.
 - Se sincronizan auditoría, tareas, plan y checkpoint. Sin cambios productivos.
+
+
+## 2026-12-08 — MAN-IMPL-M1-M12-005A
+- M7-IMG-011: se retiraron el párrafo Honda duplicado y la figura Ford WEBP mal asignada; se conservaron la imagen Honda correcta, el PNG Ford y el texto técnico sobre relé frente a fusible.
+- Verificación estática de referencias y conservación de contenido. QA de navegador posterior pendiente.

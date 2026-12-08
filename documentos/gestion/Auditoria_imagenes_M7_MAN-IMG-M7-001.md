@@ -498,3 +498,14 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - La concatenación del archivo completo en una sola ejecución excedió el límite RPC y no produjo un PNG verificable. No se modificó el archivo ni se utilizó el WebP como reemplazo.
 - La diferencia de dimensiones conocidas (PNG 1068×1658; WebP 755×947) impide asumir que ambos son equivalentes o que solo cambia la compresión.
 - Estado: BLOQUEADO. Mantener ambos recursos hasta disponer de descarga/materialización binaria completa y cotejo visual.
+
+
+## M7-IMG-011 — duplicación y figura Ford mal asignada en el bloque Honda (2026-12-08)
+
+- Ubicación: modulos/modulo7.html, bloque «Cómo reconocer el fusible o relé de ignición», antes de «Consideraciones sobre la bobina del relé de ignición».
+- Hallazgo: el bloque repetía el texto que presenta la fusilera Honda Africa Twin 2022 y añadía una segunda figura con el recurso ford-territory-2025-fusilera-fisica.webp y pie/alt de Ford. El ejemplo Honda ya tiene su imagen correcta en el paso «Sistema EFI» anterior; el ejemplo Ford conserva su propia fotografía PNG en su sección.
+- Corrección: se retiraron únicamente el párrafo Honda repetido y la figura Ford mal asignada. Se conservó el párrafo «Relé frente a fusible», el resto del procedimiento, la imagen Honda original del bloque Sistema EFI y la fotografía PNG del ejemplo Ford. No se eliminó ningún archivo de assets ni se modificó CSS.
+- Respaldo: blob previo da8eebd36b427b050ce3e15d2f68ea89674e37a7.
+- Verificación estática: 1 referencia a la imagen Honda correcta; 0 referencias al WEBP Ford incorrecto; 1 referencia al PNG Ford; texto técnico «Relé frente a fusible» conservado.
+- QA visual focalizado posterior: pendiente; la evidencia previa de M7 no certifica este cambio.
+- Estado: IMPLEMENTADO; QA visual pendiente.

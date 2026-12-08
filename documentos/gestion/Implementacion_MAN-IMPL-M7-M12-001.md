@@ -73,3 +73,12 @@ Verificación: 28 imágenes antes/después; alt exacto y atributo bien formado. 
 - No se modificaron fuentes originales ni `main`.
 - La verificación fue manual/estática; no se declara PASS automatizado nuevo.
 - Pendientes no resueltos por falta de fuente/decisión: cotejo OEM de contenido JC371 en M12, y validaciones editoriales/técnicas residuales indicadas en las auditorías de cada módulo.
+
+
+## Continuidad MAN-M7-IMG-011 — retirar figura duplicada/mal asignada (2026-12-08)
+
+- Archivo: modulos/modulo7.html.
+- Respaldo: blob previo da8eebd36b427b050ce3e15d2f68ea89674e37a7.
+- Se retiraron del bloque posterior Honda la repetición textual sobre la fusilera y la figura Ford WEBP mal asignada. La figura Honda correcta permanece en el paso Sistema EFI; la fotografía PNG Ford permanece en el ejemplo Ford Territory.
+- Se conservó el texto técnico «Relé frente a fusible». No se eliminó ningún archivo de assets ni se modificó CSS.
+- Verificación estática: una referencia a la imagen Honda correcta, cero referencias al WEBP Ford incorrecto, una referencia al PNG Ford y texto técnico conservado. No se ejecutó QA de navegador posterior; pendiente.

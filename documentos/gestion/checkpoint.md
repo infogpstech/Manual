@@ -1540,3 +1540,13 @@
 6. M12: confirmar si los datos de la orden de trabajo son ficticios o publicar una copia anonimizada.
 - No se ejecutaron suites automatizadas nuevas; las verificaciones estáticas no equivalen a PASS visual.
 - No se modificó `main`.
+
+
+## Checkpoint MAN-IMPL-M1-M12-005A — corrección M7 — 2026-12-08
+
+- Rama: redesign/manual-ux-2026-11-30. HEAD previo: 38237845bdae57ae62b50d22f3ef5ee2c1da6551. main permanece protegida.
+- M7: se retiraron el párrafo Honda repetido y la figura Ford WEBP mal asignada del bloque posterior. Se conservan la figura Honda correcta del paso Sistema EFI, la fotografía PNG del ejemplo Ford y el texto «Relé frente a fusible».
+- Respaldo de modulos/modulo7.html: da8eebd36b427b050ce3e15d2f68ea89674e37a7.
+- Verificación estática: 1 referencia Honda correcta, 0 referencias Ford WEBP, 1 referencia Ford PNG; ningún recurso binario eliminado. QA de navegador posterior pendiente.
+- Pendiente: cotejo PNG Ford completo, QA visual M7, recortes SVG M3, figura ST-907 M11 y privacidad M12.
+- No se modificaron documentos fuente ni main.

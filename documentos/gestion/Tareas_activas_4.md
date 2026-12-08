@@ -32,3 +32,12 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Parte VI menciona BMW, Mercedes-Benz y Porsche en la recomendación de no intervenir sistemas de bloqueo sin método comprobado.
 - No se localizaron Toyota/Lexus ni Mini en el texto extraído de las partes I–VII. Los apartados web de esos fabricantes siguen siendo advertencias generales y no instrucciones de conexión.
 - No se eliminaron esos apartados sin autorización; mantener la revisión abierta hasta confirmar si son ampliaciones aprobadas o deben retirarse.
+
+
+## MAN-IMPL-M1-M12-005 — M7 (2026-12-08)
+
+- Estado: IMPLEMENTADO; QA focalizado pendiente.
+- M7-IMG-011: se retiraron del bloque posterior Honda la repetición textual y la figura Ford WEBP mal asignada. Se conserva la imagen Honda correcta en «Sistema EFI» y la fotografía PNG del ejemplo Ford.
+- No se eliminaron archivos de assets ni se modificó CSS.
+- Verificación estática: 1 referencia Honda correcta, 0 referencias al WEBP Ford incorrecto, 1 referencia PNG Ford y texto «Relé frente a fusible» conservado.
+- Pendiente independiente: comparación del PNG Ford (4,045,294 bytes) con el WEBP (119,906 bytes); el payload PNG no pudo visualizarse por el límite de transporte.
