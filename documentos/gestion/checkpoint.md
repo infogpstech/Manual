@@ -1206,3 +1206,10 @@
 - Auditoría M10 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `48332ba1c029c07d2d66bc9ce636f33074183775`.
 - Sin cambios productivos ni modificaciones a `main`.
+
+## Continuidad — M11 (2026-12-08)
+
+- M11 QA visual MAN-M11-VISUAL-001 PASS en 360/390/768/1366 px; tres recursos cargados (interior ST-907, diagrama de arnés y formulario), cero rotas/alt ausentes/overflow/errores JS. Se validaron tabla de pines, prefijo R2 y alcance «solo la ubicación».
+- La fuente `manual.html` no contiene referencias ST-907/CrediQ/R2; se registra `MAN-M11-SOURCE-001` para identificar la fuente aprobada de esta ampliación y sus tres imágenes.
+- Nuevo hallazgo `MAN-M11-EDIT-001`: metatexto «Este módulo reúne…» y «la nota de la fuente indica…». Conservar la instrucción operativa, eliminar autorreferencias y mencionar solo el alcance técnico.
+- Commit de auditoría M11: `7cf01d55a4e378509901873437b6b5a4da59eb3e`.
