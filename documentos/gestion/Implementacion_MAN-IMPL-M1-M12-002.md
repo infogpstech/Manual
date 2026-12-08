@@ -166,3 +166,10 @@ No se modificó `main`; no se realizaron merge ni rebase.
 - Se probaron lecturas base64 por rangos: 1,000/2,000 líneas y bloques individuales de 10,000/18,000 líneas devuelven fragmentos, pero la reconstrucción completa en una sola ejecución excede el límite RPC.
 - No se obtuvo una imagen PNG verificable ni se sustituyó por el WebP. Se mantienen ambos recursos sin cambios.
 - Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, BLK-017.
+
+
+### M12 — mitigación de privacidad del formulario
+- Como no se pudo confirmar que los valores fueran ficticios, se añadió un SVG superpuesto que oculta identidad, contacto, dirección, datos del vehículo, seriales y SIM/IMEI; se conservan las etiquetas y los recuadros de registro.
+- Se eliminó el texto duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo al acordeón final.
+- HTML commits `de3077661876f0669c2fef7c8e2c2376a5bc22d4` y `92ff112ceea10c1243088cf091c48d1282003ca4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
+- Límite residual: el WebP original permanece accesible en assets; el SVG protege la vista del manual, pero no elimina la exposición del archivo directo. MAN-M12-PRIVACY-001 sigue parcial hasta reemplazo/retirada binaria segura o confirmación de que los datos son ficticios.
