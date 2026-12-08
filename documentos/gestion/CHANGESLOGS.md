@@ -12194,3 +12194,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se eliminó la duplicación de la etiqueta `img` del recurso _1: el segmento CalAmp se representa mediante pseudo-elemento CSS con el mismo recurso de fondo y etiqueta accesible. HTML/CSS: `e94bd26a7515992f1f1291607534e99d8d5c1996`, `9c41c20ee9c26aaeda0f71e7dd8decf8321f2fb7`.
 - Se reubicaron las advertencias GV58LAU y GV75W después de sus figuras correspondientes para seguir la secuencia visual de las páginas fuente 12–13. HTML: `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`.
 - QA inicial del recorte detectó únicamente duplicación DOM (16 incidencias en ocho anchos); el ajuste está aplicado y pendiente de nueva validación Chromium.
+
+
+## 2026-12-08 — MAN-M2-SOURCE-VIS-004
+- Se retiraron dos fotografías suplementarias del arnés GV58LAU y un párrafo asociado que no aparecen en la estructura de la fuente PDF/HTML de M2. Se conservó la imagen compuesta _8 y la advertencia quedó debajo de ella, como en la fuente.
+- HTML: `c36df390910c19597d04a1cf4c27bedffd921fd0`. QA focalizado pendiente de repetir tras el retiro.
