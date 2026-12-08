@@ -1098,3 +1098,9 @@
 - Se añadió `MAN-M5-CONT-001` a `Tareas_activas.md` para resolver la ubicación del texto de desmontaje de páginas 38–39 frente a las figuras ya reubicadas en M6.
 - Commit de tarea: `8db539eac9f95ccc4dc51aa18ddb07253543ee80`.
 - Sin cambios productivos; `main` permanece intacta.
+
+## Registro de changelog M5 (2026-12-08)
+
+- Registro M5 agregado a `CHANGESLOGS.md`.
+- Commit de changelog: `f4bd87743a6bd15cd6a73d854036281fd7034d67`.
+- Se conserva el estado de auditoría, sin cambios en HTML/CSS/JS/assets ni en `main`.
