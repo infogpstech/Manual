@@ -12033,3 +12033,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Run global 48134449441: Chromium M8 y chromium-responsive success.
 - Registrado MAN-M8-EDIT-001 por dos referencias editoriales al propio manual/fuente. La corrección queda para fase autorizada.
 - Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
+
+## 2026-12-08 — auditoría M9
+
+- Cotejo visual de páginas fuente 75–76: no contienen figuras técnicas; no se añadieron recursos no respaldados.
+- QA visual MAN-M9-VISUAL-001 PASS en siete viewports, tres iconos rojos 34×37.11 px, cinco acordeones expandidos, cero rotas/alt ausentes/overflow/errores JS.
+- Registrado MAN-M9-EDIT-001 por referencias editoriales a la fuente y al propio manual.
+- Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
