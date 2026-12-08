@@ -60,7 +60,7 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 
 - Estado: ABIERTO.
 - Fuente p.45: se verificó visualmente la secuencia GV58LAU conjunto → lateral → inferior; coincide con la corrección implementada.
-- Pendiente: comparar PNG (1068×1658) y WebP (755×947). El WebP se inspeccionó; el PNG se leyó en bloques base64 de hasta 18,000 líneas, pero la concatenación completa excede el límite RPC. No se reconstruyó ni modificó el PNG; no sustituirlo por el WebP.
+- Pendiente: comparar PNG (1068×1658) y WebP (755×947). Se recuperó el PNG completo como base64 (5.48 MB), pero el visor rechaza el data URI por límite RPC y no hay materialización local; no se pudo inspeccionar. No modificar ni sustituir.
 - Continuación: usar una vía de extracción/inspección que conserve el PNG completo; no sustituirlo por el WebP sin comparar su contenido.
 
 ## MAN-M3-VIS-009 — probador de línea
