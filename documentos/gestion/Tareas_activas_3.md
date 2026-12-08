@@ -109,3 +109,15 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - La figura 4.3 es la imagen 8 de la fuente OEM y está rotulada JC450; se conserva con advertencia de verificación del arnés/variante.
 - La contradicción de ubicación (zona inferior central frente a zona superior detrás del retrovisor) existe en la propia fuente; la web la señala sin escoger una por suposición.
 - La orden de trabajo de la fuente contiene datos rellenados; la vista web quedó anonimizada mediante SVG y el recurso original se conserva.
+
+
+## MAN-M3-VIS-010 — implementación de composición fuente (2026-12-08)
+- **Estado:** IMPLEMENTADO; QA responsive posterior pendiente.
+- PDF/HTML fuente páginas 30, 31, 33 y 34 inspeccionadas.
+- p.30: cuatro recursos interiores _16–_19 organizados en cuadrícula 2×2.
+- p.31: vistas exteriores _21/_22 apiladas verticalmente como en fuente; eliminado hint de scroll.
+- p.33: diagramas serie/paralelo juntos; fotografía compuesta _8 se utiliza una sola vez, sin duplicación.
+- p.34: secuencia corregida tablero → adaptador → toma → probador bajo/intenso; relay sigue bajo su encabezado.
+- HTML/CSS: `0d851abdcddc71ebb08cbee1dd1a6c14b3aee9c2`, `556a2391b9d6652488d362dd29d193aed8c45874`.
+- Extractor: commit `512203920cf30989f407cbc295bfc3b500a42d7e` permite las tres capas CSS previstas; workflow extracción run `48190565031` en curso.
+- Pendiente: QA Chromium ocho viewports, inspección capturas y recuperación de medios originales para reemplazar recortes SVG de p.23/p.34 si la extracción los proporciona.
