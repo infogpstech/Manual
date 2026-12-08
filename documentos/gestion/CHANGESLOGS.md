@@ -11411,3 +11411,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - §3.1.7 se ajustó para remitir a §3.1.5 y conservar únicamente el complemento de herramientas y llanta de repuesto de Parte III.
 - Las imágenes y referencias gráficas permanecen intactas. Auditoría: `Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
 - Checkpoint único actualizado en el mismo commit.
+
+
+## 2026-12-08 — MAN-IMG-M1-001: revisión de imágenes M1
+- M1 contiene dos iconos de aviso; se verificaron identidad, color, uso semántico y referencias.
+- Se detectó deformación leve por regla cuadrada 34×34 px; se añadió `.warning-icon--m1` con altura automática para preservar proporción 1798×1963.
+- Páginas 5–8 del HTML fuente son marcadores repetidos y no permiten cotejo visual de figuras; M1 no contiene figuras técnicas de contenido.
+- Auditoría: `Auditoria_imagenes_M1_MAN-IMG-M1-001.md`. Checkpoint actualizado.

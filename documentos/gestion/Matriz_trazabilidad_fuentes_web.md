@@ -2116,3 +2116,18 @@ La revisión de `modulos/modulo7.html` confirma las referencias, atributos alter
 - Cobertura presente. No generalizar colores, calibres ni ubicaciones de conexiones; prevalecen diagramas OEM y especificaciones de la variante.
 - Ajuste M5: clips rígidos no deben forzarse ni lubricarse con productos genéricos; utilizar solo método/producto compatible aprobado para el material.
 - Estado: Code Review/HTMLParser PASS; Beta práctica pendiente.
+
+
+## Reconciliación de migración textual — cierre de contenido trazable (2026-12-08)
+
+La cobertura textual de las fuentes I–VII y los manuales de dispositivo se considera migrada para los contenidos verificables y publicables. Los elementos no incorporados no se tratan como omisiones pendientes de copiar automáticamente: permanecen bloqueados cuando dependen de identificación OEM/firmware, aprobación técnica, discrepancias entre versiones o datos contradictorios.
+
+- Parte I: competencias y glosario de M1 restituidos; detalles de periféricos y hardware de M2 completados con trazabilidad. Las afirmaciones sin fuente directa (p. ej. «Use siempre Add-a-Fuse», comandos genéricos y datos extendidos) permanecen sujetas a decisión.
+- Parte II: recepción, identidad, encendido, inspección interior, pertenencias, evidencia, funciones y comunicación están cubiertos en M3. §3.1.7 remite a §3.1.5 para evitar duplicación y conserva herramientas/llanta de repuesto como complemento de Parte III.
+- Parte III: preinstalación, baterías, herramientas, cableado, desmontaje, arnés, empalmes, higiene y limpieza están distribuidos en M3–M6 con las restricciones de seguridad documentadas.
+- Partes IV–VI: procedimientos de instalación, señales, bloqueo, periféricos y particularidades por modelo están integrados en M2/M4/M7/M9 dentro del alcance validado. Pinouts, relés, LED y variantes sin ficha OEM exacta siguen bloqueados.
+- Parte VII: checklist de instalación/aceptación, desinstalación, reactivación y diagnóstico están integrados en M4/M6/M8/M9. Valores contradictorios, procedimientos invasivos y pruebas dependientes de fabricante no se generalizan.
+- GPS Tracker ST y Dashcam JC371: contenido estructural y procedimientos identificables están integrados en M11/M12; la ubicación JC371 contradictoria y estados LED dependientes de modelo siguen como decisiones técnicas, no como texto a inventar.
+- PDF históricos: cobertura y diferencias de versión registradas; no se reintroducen procedimientos obsoletos ni se asume que el PDF sea la única versión maestra.
+
+**Criterio de transición:** los contenidos verificables están migrados; los bloqueos técnicos permanecen registrados y no impiden iniciar la fase de imágenes. Se inicia revisión secuencial M1→M12, sin mezclarla con la migración textual. Los QR de YouTube se resolverán dentro del módulo que los contenga.

@@ -1208,3 +1208,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Cotejo estructural: los ocho grupos de inspección interior, pertenencias y evidencia fotográfica ya estaban presentes en M3 §3.1.5.
 - Para evitar duplicación, §3.1.7 remite a §3.1.5 y conserva los elementos adicionales de Parte III: kit de herramientas y llanta de repuesto.
 - No se modificaron imágenes ni referencias gráficas. Verificación estática documentada en `documentos/gestion/Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
+
+
+## MAN-IMG-M1-001 — verificación de imágenes M1 (2026-12-08)
+- Dos iconos de aviso inspeccionados: amarillo para nota importante y rojo para advertencia de posible daño eléctrico.
+- Se corrigió la proporción en M1 con altura automática; se conserva ancho 34 px.
+- El HTML de referencia tiene marcadores vacíos en páginas 5–8; no hay figuras técnicas M1 que comparar. «Use siempre Add-a-Fuse» sigue como observación editorial sin respaldo directo, sin alteración en esta tarea.
+- Auditoría: `documentos/gestion/Auditoria_imagenes_M1_MAN-IMG-M1-001.md`.

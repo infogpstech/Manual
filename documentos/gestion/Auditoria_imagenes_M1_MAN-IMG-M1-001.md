@@ -1,0 +1,51 @@
+# Verificación de imágenes — M1
+
+- Fecha: 2026-12-08.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- Módulo: M1.
+- Fase: verificación de imágenes posterior a la migración textual.
+- Alcance: elementos gráficos presentes en `modulos/modulo1.html`; no se revisan módulos posteriores en esta actividad.
+
+## Inventario del módulo
+
+M1 contiene dos elementos `img`, ambos iconos de aviso:
+- `assets/images/warning_icon.png`: triángulo amarillo con signo de exclamación.
+- `assets/images/warning_icon1.png`: triángulo rojo con signo de exclamación.
+
+Ambos archivos son PNG válidos, 1798 × 1963 px, con proporción aproximada 0.916:1. Los iconos se usan dentro de bloques de aviso acompañados por texto, por lo que `alt=""` es correcto como recurso decorativo y no duplica la información textual.
+
+## Correspondencia semántica y ubicación
+
+1. El icono amarillo acompaña «REGLA DE FUSIBLES». Su uso corresponde a una nota importante que requiere atención.
+2. El icono rojo acompaña «Importante: la ubicación no es universal» y la instrucción de confirmar el circuito en el diagrama eléctrico antes de intervenir. La advertencia se relaciona con el riesgo de daño al sistema eléctrico si se ignora.
+
+La asignación de colores coincide con el criterio del proyecto: amarillo para notas importantes; rojo para advertencias cuya omisión puede provocar daños eléctricos.
+
+## Hallazgo dimensional y corrección
+
+La regla general `.warning-icon` fijaba ambos recursos en 34 × 34 px. Como el archivo fuente tiene proporción 1798:1963, esa regla deformaba ligeramente el triángulo al forzar una altura cuadrada.
+
+Corrección aplicada solo a M1:
+- Se añadió la clase `.warning-icon--m1` a los dos iconos.
+- Se conserva el ancho de 34 px y el espacio flex de 34 px.
+- La altura pasa a `auto`, manteniendo la proporción original (aprox. 37.1 px a 34 px de ancho).
+- No se cambiaron colores, archivos, orden ni contenido de los avisos.
+
+## Comparación con fuente
+
+El HTML de referencia contiene 115 páginas. Las páginas 5–8, que incluyen la introducción, presaberes, competencias y glosario de M1, apuntan a PNG de 4,946 bytes con el mismo SHA de marcador `86198cf2377bcb49ce9d61f5cdf5984548e822bf`; la página 5 inspeccionada es un marcador prácticamente vacío. Por tanto, esas páginas no aportan evidencia visual fiable para cotejar figuras del M1.
+
+M1 no contiene figuras técnicas de contenido que requieran correspondencia fuente→web; sus únicos recursos gráficos son los dos iconos de aviso. Se registra la limitación del HTML fuente sin inventar equivalencias visuales.
+
+## Observación editorial no modificada
+
+El texto «Use siempre Add-a-Fuse» en el bloque de fusibles no aparece localizado literalmente en las fuentes DOCX/PDF revisadas y está registrado como afirmación universal sin respaldo directo. Se conserva sin alteración en esta fase; requiere decisión editorial/técnica separada. No se interpreta como fallo del icono amarillo.
+
+## Resultado
+
+- Inventario de imágenes M1: completado.
+- Identidad, color y semántica de iconos: verificados.
+- Proporción corregida en código.
+- Figuras de contenido fuente: no hay figuras M1 publicadas; páginas de referencia 5–8 no permiten cotejo visual.
+- QR en M1: no se identificaron.
+- Pendiente: QA de navegador responsive de esta corrección y continuación con M2.
