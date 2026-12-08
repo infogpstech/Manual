@@ -91,3 +91,9 @@
 - `modulos/modulo11.html`: se eliminó el contenedor paralelo de figuras; la vista del dispositivo acompaña el texto introductorio y el diagrama del arnés se ubica después del bloque 11.1.
 - `assets/css/style.css`: se añadieron reglas específicas M11 para flotado proporcional del dispositivo en escritorio y apilado móvil; el arnés se centra debajo del bloque. Sin cambios en reglas compartidas ni otros módulos.
 - Se conservaron los recursos originales, alt, pies, texto técnico y pinout. QA render comparativo y Code Review pendientes.
+
+
+## 2026-12-08 — MAN-M10-TRACE-002 / ajuste de páginas de QA
+- `scripts/qa/visual-m10.cjs`: SOURCE_PAGES ajustado de 66–73/94–98 a 66 y 75, las dos páginas con menciones contextuales de fabricantes localizadas en la extracción completa.
+- El reporte JSON/TXT ahora identifica explícitamente que p.66 pertenece al contexto VAG de M7 y p.75 al contexto de alta gama de M9; no se presentan como fuente exclusiva de M10.
+- No se modificó `modulos/modulo10.html`, imágenes ni estilos. Render actualizado pendiente.

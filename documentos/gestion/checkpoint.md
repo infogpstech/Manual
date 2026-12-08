@@ -1740,3 +1740,13 @@
 - Respaldo exacto de `scripts/qa/visual-m10.cjs`: `documentos/gestion/respaldo/2026-12-08_MAN-M10-TRACE-002/visual-m10.cjs`, blob SHA `380142f291ce6ad4ceaff384ce7a3cdd2ad14ab4`; original `380142f291ce6ad4ceaff384ce7a3cdd2ad14ab4`.
 - Se inspeccionó el script completo y se confirmó que SOURCE_PAGES=[66–73,94–98] mezclaba páginas de M7/M3 con contenido sin relación directa a M10.
 - Próximo paso: ajustar el conjunto a las páginas contextuales pertinentes 66 y 75, dejando explícito que no son una fuente exclusiva del módulo M10; re-renderizar y verificar.
+
+
+## Checkpoint MAN-M10-TRACE-002 — corrección de páginas contextuales en QA (2026-12-08)
+
+- HEAD base: `05edf1ad9917a663e0781193befadbb3609f8bcf`; respaldo exacto previo del script registrado en `documentos/gestion/respaldo/2026-12-08_MAN-M10-TRACE-002/visual-m10.cjs`.
+- La búsqueda en la extracción completa confirma que Parte V p.66 menciona Audi/Volkswagen/Mercedes-Benz/BMW en la sección de bomba temporizada; Parte VI p.75 contiene la precaución de vehículos de alta gama con BMW/Mercedes-Benz/Porsche.
+- Toyota, Lexus, Mini y Seat no aparecen en el texto extraído de Partes I–VII ni en el PDF completo consultado.
+- `visual-m10.cjs` deja de renderizar el conjunto ajeno 66–73/94–98 y ahora captura p.66 y p.75 como contextos de fabricante, identificados expresamente como referencias de M7/M9, no como fuente exclusiva de M10.
+- La web M10 permanece en tres acordeones, sin imágenes ni tablas. No se insertan recursos de M7/M9 ni se eliminan apartados sin decisión editorial.
+- QA render actualizado pendiente; después se documentará la inspección visual de 360/390/768/1366 px.

@@ -1,7 +1,8 @@
 const fs=require('node:fs'),path=require('node:path'),{chromium}=require('playwright');
-const OUT=path.join(process.cwd(),'resultados-qa-visual-m10'),SOURCE_PAGES=[66,67,68,69,70,71,72,73,94,95,96,97,98];
+const OUT=path.join(process.cwd(),'resultados-qa-visual-m10'),SOURCE_PAGES=[66,75];
+const SOURCE_CONTEXT_NOTE='P.66: contexto VAG de Parte V (contenido operativo de M7); p.75: contexto de vehículos de alta gama de Parte VI (precauciones de M9). Son referencias cruzadas de fabricantes, no páginas exclusivas de M10.';
 const VIEWPORTS=[{name:'mobile-360',width:360,height:800},{name:'mobile-390',width:390,height:844},{name:'tablet-768',width:768,height:1024},{name:'desktop-1366',width:1366,height:900}];
-const results={sourcePages:[],web:[],generatedAt:new Date().toISOString()};
+const results={sourcePages:[],sourceContextNote:SOURCE_CONTEXT_NOTE,web:[],generatedAt:new Date().toISOString()};
 (async()=>{fs.mkdirSync(path.join(OUT,'fuente-html'),{recursive:true});fs.mkdirSync(path.join(OUT,'manual-web'),{recursive:true});const browser=await chromium.launch({headless:true});try{
 const source=await browser.newPage({viewport:{width:1366,height:1200},deviceScaleFactor:1}),sourceErrors=[];source.on('pageerror',e=>sourceErrors.push(e.message));
 const sr=await source.goto('http://127.0.0.1:4173/documentos/fuentes/manual/manual.html',{waitUntil:'domcontentloaded',timeout:60000});if(!sr||sr.status()!==200)throw Error('manual.html HTTP '+(sr?.status()??'sin respuesta'));
@@ -21,5 +22,5 @@ await page.screenshot({path:path.join(OUT,'manual-web','m10-section-evaluacion-'
 results.web.push({viewport:vp,...metrics,focus,pageErrors,failedRequests,consoleErrors});await page.close();}
 fs.writeFileSync(path.join(OUT,'evidencia-m10.json'),JSON.stringify(results,null,2));
 const failures=[];for(const w of results.web){if(w.brokenImages.length)failures.push(w.viewport.name+': '+w.brokenImages.length+' imágenes rotas');if(w.horizontalOverflow)failures.push(w.viewport.name+': overflow '+w.documentWidth+'>'+w.viewportWidth);if(w.pageErrors.length)failures.push(w.viewport.name+': JS '+w.pageErrors.join(' | '));if(w.accordionCount===0)failures.push(w.viewport.name+': no hay acordeones');}
-fs.writeFileSync(path.join(OUT,'resultado.txt'),'Páginas fuente renderizadas: '+results.sourcePages.length+'\nCapturas web M10: '+results.web.length+'\nFallos detectados: '+failures.length+'\n'+failures.join('\n')+'\n');console.log(fs.readFileSync(path.join(OUT,'resultado.txt'),'utf8'));if(failures.length)process.exitCode=1;
+fs.writeFileSync(path.join(OUT,'resultado.txt'),'Páginas fuente contextuales renderizadas: '+results.sourcePages.length+'\n'+SOURCE_CONTEXT_NOTE+'\nCapturas web M10: '+results.web.length+'\nFallos detectados: '+failures.length+'\n'+failures.join('\n')+'\n');console.log(fs.readFileSync(path.join(OUT,'resultado.txt'),'utf8'));if(failures.length)process.exitCode=1;
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
