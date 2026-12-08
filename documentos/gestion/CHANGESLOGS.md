@@ -2736,3 +2736,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadió galería responsive en 2.3.2–2.3.6; no se modificaron textos ni datos técnicos.
 - Manifiesto de trazabilidad: Manifest_medios_MAN-CORR-C05.tsv.
 - QA visual integrado pendiente antes del cierre final.
+
+## 2026-12-08 — MAN-CORR-C05: 14 figuras originales incorporadas a M2
+- Commit automático verificado: 42c8df0f606bd3361d59c279a7de3c5b55d7352b.
+- Workflow extracción 47971849430 finalizó SUCCESS.
+- Se integraron 14 recursos fuente originales en seis galerías para antena, micrófono, parlante, buzzer y sensores; manifiesto con SHA-256 y dimensiones.
+- El orden de las cuatro figuras del botón de pánico coincide con la fuente.
+- Sin cambios en textos técnicos, pinouts ni documentos fuente.
+- Pendiente QA visual integrado en 390/768/1366 px; C05 sigue abierta.

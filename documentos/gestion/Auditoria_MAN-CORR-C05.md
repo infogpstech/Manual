@@ -82,3 +82,14 @@ El script scripts/integrar_perifericos_m2.py valida hashes Git de las fuentes y 
 - La web ahora presenta figuras en los apartados 2.3.2–2.3.6. No se cambiaron instrucciones, colores, pines ni compatibilidades.
 - Galerías responsive CSS: dos columnas adaptables en escritorio/tablet ancho y una columna en móvil; object-fit:contain y límites de altura, sin alterar archivos fuente.
 - Pendiente: revisar render real en 390/768/1366 px y confirmar que no haya solapamiento con el sticky (MAN-CORR-A02).
+
+
+## Resultado de integración automatizada — 2026-12-08
+
+- Workflow 47971849430: SUCCESS.
+- Commit: 42c8df0f606bd3361d59c279a7de3c5b55d7352b.
+- Se añadieron 14 medios originales, 6 galerías y 14 referencias HTML; cada recurso aparece una vez y su hash/dimensiones constan en Manifest_medios_MAN-CORR-C05.tsv.
+- Se conservó una sola copia del conector de 16 pines duplicado entre Partes I y VI.
+- El orden de micrófono sigue la fuente: accesorio, conductores, conector de 16 pines, tabla MICP/AGND y dos ubicaciones.
+- Se corrigió el orden del botón de pánico en la fase previa.
+- C05 no se cierra todavía: falta validar render integrado a 390/768/1366 px, altura/alineación de figuras, ausencia de overflow y relación con el control sticky.

@@ -675,3 +675,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - **Siguiente tarea:** MAN-CORR-A02 — inspeccionar y corregir el solapamiento del control sticky «Contenido» con encabezados en móvil/tablet. Antes de editar: auditar selectores y módulos afectados, crear respaldos exactos, preparar checkpoint de inicio y aislar el cambio.
 - **Estado:** planificación completada; implementación aún no iniciada. Las decisiones técnicas de conexiones/medición/soldadura/Smart Key/alternador/JC371 siguen bloqueadas individualmente hasta validación autorizada.
 - **HEAD anterior:** a0caa44815a63a8c3c9d6837f5ffabff2297c0d8. `main` debe permanecer en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-QA-CORRECTIVO-002-TRAZABILIDAD-113 (2026-12-07)
+- **Ajuste realizado:** se fortaleció la matriz de trazabilidad del backlog para mostrar cada identificador QA-VIS-001–090 de forma individual, no solo mediante rangos abreviados.
+- Se conservaron las colisiones como alias: QA-VIS-016-M4/M5, QA-VIS-023-HALLAZGO/EXTRACCION/MATRIZ, QA-VIS-024-CONTENIDO/OBSERVACIONES y QA-VIS-031-CAPTURAS/METODOS.
+- Se distinguieron defectos accionables de registros de procedimiento, evidencia y cierre observacional; no se generaron tareas correctivas ficticias.
+- **Tarea principal:** MAN-QA-CORRECTIVO-002, backlog y plan por fases.
+- **Siguiente tarea:** MAN-CORR-A02, inspección focalizada y corrección del solapamiento sticky/encabezados en móvil/tablet, con respaldo y checkpoint de inicio antes de modificar código.
+- HEAD anterior: 7c6b8826839f3b6390f631e0fe4f21956a932c01; main permanece intacta.

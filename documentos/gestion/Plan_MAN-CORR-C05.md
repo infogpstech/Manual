@@ -52,3 +52,10 @@ El repositorio expone PNG de páginas completas, no los objetos gráficos indivi
 - HTML: imágenes distribuidas junto a sus apartados 2.3.2–2.3.6; textos y pinouts no alterados.
 - CSS: galerías grid responsive; una columna en móvil, imágenes completas y proporción preservada.
 - Pendiente: QA visual integrado y verificación de sticky; no cerrar C05 hasta completar ese control.
+
+
+## Estado de implementación
+- Integración automática completada en commit 42c8df0f606bd3361d59c279a7de3c5b55d7352b.
+- Workflow de extracción finalizó SUCCESS.
+- 14 medios originales y 6 galerías integradas con manifiesto de hashes/dimensiones.
+- **Pendiente para aceptación:** QA visual del sitio integrado en 390/768/1366 px; revisar orden, tamaño, captions, overflow, sticky y accesibilidad. C05 permanece abierta.

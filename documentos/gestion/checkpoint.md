@@ -26,14 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-002-TRAZABILIDAD-113 (2026-12-07)
-- **Ajuste realizado:** se fortaleció la matriz de trazabilidad del backlog para mostrar cada identificador QA-VIS-001–090 de forma individual, no solo mediante rangos abreviados.
-- Se conservaron las colisiones como alias: QA-VIS-016-M4/M5, QA-VIS-023-HALLAZGO/EXTRACCION/MATRIZ, QA-VIS-024-CONTENIDO/OBSERVACIONES y QA-VIS-031-CAPTURAS/METODOS.
-- Se distinguieron defectos accionables de registros de procedimiento, evidencia y cierre observacional; no se generaron tareas correctivas ficticias.
-- **Tarea principal:** MAN-QA-CORRECTIVO-002, backlog y plan por fases.
-- **Siguiente tarea:** MAN-CORR-A02, inspección focalizada y corrección del solapamiento sticky/encabezados en móvil/tablet, con respaldo y checkpoint de inicio antes de modificar código.
-- HEAD anterior: 7c6b8826839f3b6390f631e0fe4f21956a932c01; main permanece intacta.
-
 ## MAN-CP-MAN-CORR-A02-INICIO-114 (2026-12-07)
 - **Tarea:** MAN-CORR-A02, Fase 1 UX transversal, corrección del solapamiento del control sticky «Contenido» con encabezados en móvil/tablet.
 - **Autorización:** recibida del responsable al indicar «Bien, continua» después de que MAN-CORR-A02 fuera identificada expresamente como siguiente tarea.
@@ -357,7 +349,7 @@
 - **HEAD anterior:** 711091ba18a9f03c93373cbfba8aee30636460bd. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
 
-## MAN-CP-MAN-CORR-C05-IMPLEMENTACION-139 (2026-12-08)
+## MAN-CP-MAN-CORR-C05-IMPLEMENTACION-143 (2026-12-08)
 - **Tarea realizada:** MAN-CORR-C05 — incorporar figuras originales de periféricos M2 y conservar el orden del botón de pánico.
 - **Archivos:** modulos/modulo2.html, assets/css/style.css, 14 recursos assets/images/m2_* y documentos/gestion/Manifest_medios_MAN-CORR-C05.tsv.
 - **Fuentes:** DOCX Parte I/VI/VII; blobs verificados y hashes individuales en el manifiesto.
@@ -367,3 +359,14 @@
 - **Verificación:** hashes, dimensiones, referencias y colisiones PASS. Render visual integrado pendiente.
 - **Siguiente paso:** ejecutar QA visual M2 a 390/768/1366 px y corregir cualquier desajuste antes de cerrar C05.
 - **HEAD anterior:** 2a217756532075c1847cdc1e527c82344f21ca09. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
+## MAN-CP-MAN-CORR-C05-POSTINTEGRACION-144 (2026-12-08)
+- **Tarea:** MAN-CORR-C05 — incorporación de figuras originales de periféricos M2.
+- **Commit de implementación:** 42c8df0f606bd3361d59c279a7de3c5b55d7352b.
+- **Workflow de extracción:** 47971849430 — SUCCESS; script validó blobs fuente, SHA-256, formatos y dimensiones, incorporó 14 medios, actualizó HTML/CSS, manifiesto y registros, y publicó commit.
+- **Archivos:** modulos/modulo2.html, assets/css/style.css, 14 assets/images/m2_*, Manifest_medios_MAN-CORR-C05.tsv, auditoría, plan, tarea, changelog y checkpoint.
+- **Verificación estática:** 14 filas de manifiesto, 14 figuras, 6 galerías; cada recurso se referencia exactamente una vez. Los DOCX/PDF fuente permanecen intactos.
+- **Tarea realizada:** restituir figuras de antena, micrófono, parlante, buzzer y sensores; mantener orden del botón de pánico.
+- **Siguiente paso:** ejecutar QA visual integrado a 390/768/1366 px y corregir desajustes de galería/scroll/teclado antes de cerrar C05.
+- **HEAD anterior:** 42c8df0f606bd3361d59c279a7de3c5b55d7352b. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+

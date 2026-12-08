@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** ORDEN DEL BOTÓN CORREGIDO; 14 MEDIOS ORIGINALES IDENTIFICADOS Y VERIFICADOS; integración automatizada preparada.
+- **Estado:** 14 FIGURAS ORIGINALES INCORPORADAS; validación visual integrada y QA responsive pendientes.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-C05-INICIO-136.
 
 ### Hallazgos y acciones
@@ -60,7 +60,7 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - **DOCX Parte I:** image8.png — conector principal GV300 de 16 pines, párrafo 281.
 - **DOCX Parte VI:** image20.jpeg (antena), image21.png (conector GPS), image22.png (micrófono), image23.png (conductores rojo/dorado), image25.png (tabla MICP/AGND).
 - **DOCX Parte VII:** image1.png e image2.png (ubicaciones de micrófono), image4.jpg (parlante), image5.png (cableado), image7.png (ubicación), image8.png (buzzer), image9.jpeg (temperatura), image10.jpeg (nivel de combustible).
-- El medio image24 de Parte VI es duplicado del image8 de Parte I; se incorporará una sola copia. El recurso image6 de Parte VII no aparece entre medios únicos verificados y no se duplicará sin evidencia de diferencia.
+- El medio image24 de Parte VI es duplicado del image8 de Parte I; se incorporó una sola copia. El recurso image6 de Parte VII no aparece entre medios únicos verificados y no se duplicará sin evidencia de diferencia.
 - **Método:** script scripts/integrar_perifericos_m2.py verifica hash Git de los DOCX, SHA-256 de cada medio, dimensiones y formato; integra HTML/CSS y actualiza checkpoint/manifiesto en el mismo commit.
 - El workflow ejecuta este integrador solo con el marcador [m2-peripherals-media-only] y mantiene [parity-only] para omitir los demás integradores productivos.
 
@@ -84,3 +84,11 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - El botón de pánico conserva el orden corregido redondo → rectangular → empalme → instalado.
 - CSS usa galerías responsive de dos columnas cuando hay ancho suficiente y una columna en móvil; imágenes con proporción original, sin recorte.
 - Verificación automatizada de hashes, dimensiones, referencias HTML y colisiones: PASS. Prueba de render integrado pendiente.
+
+
+### Estado tras la integración automatizada
+- Workflow de extracción 47971849430: SUCCESS. El integrador ejecutó extracción, validación de hashes, inserción HTML/CSS, manifiesto y commit automático.
+- Commit de implementación: 42c8df0f606bd3361d59c279a7de3c5b55d7352b.
+- 14 archivos fuente añadidos, 6 galerías y 14 figuras referenciadas exactamente una vez.
+- No se altera contenido técnico ni documentos DOCX/PDF.
+- Falta QA visual integrado a 390/768/1366 px, verificación de la posición respecto al sticky y revisión de accesibilidad; C05 permanece abierta hasta completar estas pruebas.
