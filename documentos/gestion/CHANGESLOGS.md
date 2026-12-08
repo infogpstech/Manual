@@ -12213,3 +12213,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3 HTML/CSS commits `0d851abdcddc71ebb08cbee1dd1a6c14b3aee9c2` y `556a2391b9d6652488d362dd29d193aed8c45874`.
 - Se corrige extractor M3 para aceptar tres capas CSS legítimas, commit `512203920cf30989f407cbc295bfc3b500a42d7e`.
 - QA responsive y extracción de medios originales pendientes.
+
+
+## 2026-12-08 — Refinamiento M3 y extractor
+- Se habilitó carga diferida y decodificación asíncrona para seis figuras de inspección interior/exterior.
+- El script de integración M3 ahora admite tres capas CSS previstas y valida el alt descriptivo vigente de la infografía image17, evitando bloqueos por expectativas obsoletas.
+- HTML `cb917bb8e89a647b91d9a451e2bd77d882866dbd`; script `512203920cf30989f407cbc295bfc3b500a42d7e` y `2260f82018fbce2219a2ac61facd39e2859b4400`.
