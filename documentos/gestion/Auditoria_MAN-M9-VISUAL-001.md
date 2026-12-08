@@ -21,3 +21,16 @@ Cotejo de las páginas fuente 075–076 (`manual075.png`, `manual076.png`) con `
 - Chromium PASS en siete viewports, cinco acordeones expandidos.
 - Tres iconos rojos visibles de 34×37.11 px, proporción natural preservada; cero imágenes rotas/alt ausentes, cero overflow y cero errores JS/consola.
 - MAN-M9-VISUAL-001 completada.
+
+## MAN-M9-EDIT-001 — referencias a la fuente y al manual (2026-12-08)
+
+- HTML actual: `modulos/modulo9.html`, blob `f884c1531583441a0eedf3d30440c64ae74ab9e2`.
+- Línea 145 aprox.: «la fuente disponible no define una…»; el lector no necesita una explicación sobre las limitaciones de la fuente. Debe indicarse directamente qué datos o pasos requiere el procedimiento interno, sin inventar datos ausentes.
+- Línea 164 aprox.: «La fuente establece preferencia por unidades REC…»; mantener el criterio técnico únicamente si está validado por el procedimiento vigente, pero eliminar la mención a la fuente.
+- Línea 169 aprox.: «cumpla las normas del manual»; reemplazar por el nombre de la norma o procedimiento operativo aplicable, o una instrucción directa.
+- Las referencias al manual del vehículo, documentación OEM, procedimiento interno vigente y Centro de Monitoreo son referencias operativas necesarias; no se consideran metatexto sobre la estructura del manual web.
+- Estado: ABIERTO para fase de corrección autorizada. Sin cambios productivos.
+
+## QA visual vigente
+- MAN-M9-VISUAL-001 PASS en siete viewports; cinco acordeones expandidos, tres iconos rojos visibles a 34×37.11 px, cero imágenes rotas/alt ausentes, cero overflow y cero errores JS/consola.
+- Las páginas fuente 75–76 no aportan figuras técnicas; no se añadieron imágenes sin respaldo.
