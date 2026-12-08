@@ -256,3 +256,43 @@ jobs:
           path: resultados-qa-m3/
           if-no-files-found: error
           retention-days: 14
+
+  m7-source-media-extract:
+    name: M7 · extraer medios fuente Parte VII
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extraer imágenes incrustadas del Word fuente
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib, json
+          source = Path('documentos/fuentes/Manual Borrador_parte VII.docx')
+          output = Path('m7-source-media')
+          output.mkdir(parents=True, exist_ok=True)
+          if not source.is_file():
+              raise SystemExit(f'No existe la fuente esperada: {source}')
+          entries = []
+          with ZipFile(source) as archive:
+              for item in archive.infolist():
+                  if item.filename.startswith('word/media/') and not item.is_dir():
+                      data = archive.read(item)
+                      name = Path(item.filename).name
+                      (output / name).write_bytes(data)
+                      entries.append({'source': item.filename, 'file': name, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()})
+          (output / 'index.json').write_text(json.dumps({'source': str(source), 'source_sha256': hashlib.sha256(source.read_bytes()).hexdigest(), 'media_count': len(entries), 'media': entries}, ensure_ascii=False, indent=2), encoding='utf-8')
+          print(f'M7_SOURCE_MEDIA: {len(entries)} archivos extraídos')
+          for item in entries:
+              print(f"{item['file']} | {item['bytes']} bytes | {item['sha256']}")
+          if not entries:
+              raise SystemExit('El DOCX no contiene medios en word/media/')
+          PY
+      - name: Publicar medios fuente extraídos
+        uses: actions/upload-artifact@v4
+        with:
+          name: m7-source-media-\${{ github.run_number }}
+          path: m7-source-media/
+          if-no-files-found: error
+          retention-days: 14
