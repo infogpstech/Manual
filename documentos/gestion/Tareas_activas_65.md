@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** IMPLEMENTACIÓN PARCIAL — orden del botón de pánico corregido. Incorporación de figuras individuales bloqueada por extracción de fuente.
+- **Estado:** ORDEN DEL BOTÓN CORREGIDO; 14 MEDIOS ORIGINALES IDENTIFICADOS Y VERIFICADOS; integración automatizada preparada.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-C05-INICIO-136.
 
 ### Hallazgos y acciones
@@ -54,3 +54,12 @@
 
 ### Siguiente tarea
 Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individuales y completar su incorporación. No saltar a C06 mientras C05 siga parcialmente bloqueada.
+
+
+### Mapeo de medios originales confirmado
+- **DOCX Parte I:** image8.png — conector principal GV300 de 16 pines, párrafo 281.
+- **DOCX Parte VI:** image20.jpeg (antena), image21.png (conector GPS), image22.png (micrófono), image23.png (conductores rojo/dorado), image25.png (tabla MICP/AGND).
+- **DOCX Parte VII:** image1.png e image2.png (ubicaciones de micrófono), image4.jpg (parlante), image5.png (cableado), image7.png (ubicación), image8.png (buzzer), image9.jpeg (temperatura), image10.jpeg (nivel de combustible).
+- El medio image24 de Parte VI es duplicado del image8 de Parte I; se incorporará una sola copia. El recurso image6 de Parte VII no aparece entre medios únicos verificados y no se duplicará sin evidencia de diferencia.
+- **Método:** script scripts/integrar_perifericos_m2.py verifica hash Git de los DOCX, SHA-256 de cada medio, dimensiones y formato; integra HTML/CSS y actualiza checkpoint/manifiesto en el mismo commit.
+- El workflow ejecuta este integrador solo con el marcador [m2-peripherals-media-only] y mantiene [parity-only] para omitir los demás integradores productivos.

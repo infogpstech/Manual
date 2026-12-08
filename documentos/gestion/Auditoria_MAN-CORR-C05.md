@@ -62,3 +62,14 @@ Para incorporar las figuras pendientes se requiere extracción verificable desde
 - Orden DOM corregido a m2_boton_de_panico_2.png (redondo), _1.png (rectangular), _3.png (empalme), _4.png (instalado).
 - Verificación estática: las cuatro imágenes y sus textos alternativos siguen asociados; no se modificaron textos, pinouts, colores, CSS, JS ni otras secciones.
 - Las figuras originales individuales de 2.3.2–2.3.6 siguen pendientes por extracción fiel. C05 permanece abierta.
+
+
+## Mapeo de extracción — artefacto DOCX verificado
+
+Se descargó y revisó el artefacto docx-media-verified del workflow 47840500125 y su índice contextual. Se inspeccionaron hojas de contacto de Parte I, VI y VII. Se identificaron 14 medios originales únicos:
+- Parte I: image8.png, conector GV300 de 16 posiciones (párrafo 281).
+- Parte VI: image20.jpeg, image21.png, image22.png, image23.png, image25.png (antena, conector, micrófono, conductores y tabla MICP/AGND).
+- Parte VII: image1.png, image2.png, image4.jpg, image5.png, image7.png, image8.png, image9.jpeg, image10.jpeg (ubicaciones de micrófono, parlante, cableado, ubicación, buzzer y sensores).
+- Parte VI image24 se registra como duplicado exacto de Parte I image8; se reutiliza una sola vez. Parte VII image6 no aparece como medio único verificado y no se añade sin demostrar que aporta una figura distinta.
+
+El script scripts/integrar_perifericos_m2.py valida hashes Git de las fuentes y SHA-256 individual de cada medio, conserva bytes originales, genera manifiesto con dimensiones y coloca figuras junto a las secciones 2.3.2–2.3.6. No se modifica texto técnico ni documentos fuente.

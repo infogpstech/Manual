@@ -19,6 +19,7 @@ on:
       - "scripts/extraer_medios_parte_vi.py"
       - "scripts/extraer_texto_fuentes.py"
       - "scripts/extraer_imagenes_fuentes_local.py"
+      - "scripts/integrar_perifericos_m2.py"
       - "scripts/integrar_iconos_sleep_mode_m7.py"
       - "scripts/integrar_infografia_m3.py"
       - "scripts/integrar_imagenes_recepcion_m3.py"
@@ -36,7 +37,7 @@ on:
       - "scripts/integrar_medios_parte_iii_m4.py"
       - "scripts/integrar_medios_parte_iii_visuals.py"
       - "scripts/integrar_parte_iv_ignition_cut_m7.py"
-      - "scripts/integrar_parte_iv_cut_ends_m7.py"
+      - "scripts/integrar_parte_iv_cut_ends_m7.py scripts/integrar_perifericos_m2.py"
       - "documentos/fuentes/**"
       - "modulos/modulo2.html"
   workflow_dispatch:
@@ -242,6 +243,10 @@ jobs:
           retention-days: 5
       - name: Extract embedded PDF images and audit DOCX media
         run: python scripts/extraer_medios_fuentes.py
+
+      - name: Integrate original peripheral media into M2
+        if: ${{ contains(github.event.head_commit.message, '[m2-peripherals-media-only]') }}
+        run: python scripts/integrar_perifericos_m2.py
       - name: Prepare selective Parte IV image35 for ignition-end identification
         if: ${{ contains(github.event.head_commit.message, '[part-iv-image35-only]') }}
         run: |

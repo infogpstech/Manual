@@ -639,3 +639,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - `Tareas_activas_51.md` y `Plan_MAN-QA-CORRECTIVO-001.md` continúan en fase de análisis/planificación. No se aplicaron cambios productivos.
 - Pendiente: convertir la matriz en tareas atómicas por archivo y preparar lotes de implementación; detenerse antes de editar y solicitar autorización expresa.
 - HEAD anterior: e8aef5271e7562318237252e278070654adc389a; main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-ATOMIZACION-108 (2026-12-07)
+- Se creó `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`, desglosando hallazgos por archivo, IDs, dependencias y secuencia de lotes.
+- La matriz M1–M12 y la lista atómica se consideran entregables de análisis completados; la matriz sigue siendo provisional hasta revisar decisiones técnicas y dependencias con el responsable.
+- Pendiente: validar decisiones técnicas P1, construir lotes finales y solicitar autorización antes de modificar producción. No hubo cambios productivos.
+- HEAD anterior: f5d262c2246222784636eca25cfcf2cb296f0d07; main continúa sin cambios.

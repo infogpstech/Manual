@@ -26,12 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-001-ATOMIZACION-108 (2026-12-07)
-- Se creó `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`, desglosando hallazgos por archivo, IDs, dependencias y secuencia de lotes.
-- La matriz M1–M12 y la lista atómica se consideran entregables de análisis completados; la matriz sigue siendo provisional hasta revisar decisiones técnicas y dependencias con el responsable.
-- Pendiente: validar decisiones técnicas P1, construir lotes finales y solicitar autorización antes de modificar producción. No hubo cambios productivos.
-- HEAD anterior: f5d262c2246222784636eca25cfcf2cb296f0d07; main continúa sin cambios.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-001-LOTES-109 (2026-12-07)
 - Se completó la propuesta de lotes 0–4 en `Plan_MAN-QA-CORRECTIVO-001.md`: decisiones técnicas, modelos/conexiones, contenido/medios, UX compartida y Beta.
 - `Tareas_activas_51.md` marca como preparados matriz, lista atómica y lotes propuestos. No se modificó producción.
@@ -358,4 +352,14 @@
 - **Tarea realizada en este commit:** trigger de extracción documentado y habilitado; aún no se incorporan figuras.
 - **Siguiente paso:** esperar el run de extracción, descargar artefacto, materializarlo, inspeccionar candidatos y mapear recursos.
 - **HEAD anterior:** 36db08e2b4425e6cfcb961d22ca24f01f79ce8be. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-MAPEO-140 (2026-12-08)
+- **Tarea:** MAN-CORR-C05 — extracción y mapeo de figuras originales de periféricos M2.
+- **Método:** artefactos docx-media-verified y fuentes-texto-trazabilidad; se inspeccionaron hojas de contacto y el índice docx_image_context.tsv.
+- **Selección:** 14 medios originales únicos de DOCX Partes I, VI y VII; hashes/dimensiones comprobados en índice. Parte VI image24 es duplicado exacto de Parte I image8 y se reutiliza una sola vez. Parte VII image6 no aparece como medio único verificado y queda excluido hasta demostrar diferencia.
+- **Integrador:** scripts/integrar_perifericos_m2.py valida blob Git de cada DOCX, SHA-256 de cada miembro, formato y dimensiones; incorpora recursos y galerías y actualiza el manifiesto/checkpoint en el mismo commit.
+- **Workflow:** extraccion-fuentes.yml valida sintaxis e invoca el integrador solo con [m2-peripherals-media-only]; [parity-only] evita los integradores de otros módulos.
+- **Tarea realizada:** selección/mapeo de medios y preparación del integrador; aún no se incorporan imágenes productivas en este commit.
+- **Siguiente paso:** ejecutar el workflow dedicado, revisar el commit generado y ejecutar QA visual responsive de M2.
+- **HEAD anterior:** 1c08ec79e6f2672f7d9e3369815da06c6c510540. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

@@ -2711,3 +2711,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se localizó el extractor existente scripts/extraer_medios_fuentes.py y el workflow que publica docx-media-verified (221 medios verificados por tamaño/hash) con inventario/contexto.
 - .github/workflows/extraccion-fuentes.yml ahora incluye modulos/modulo2.html como ruta de disparo; el siguiente commit usa [parity-only] para evitar integradores productivos.
 - No se añaden imágenes en esta fase. Próximo: inspeccionar el artefacto y mapear los medios originales de periféricos M2.
+
+## 2026-12-08 — MAN-CORR-C05: extracción verificada de figuras originales
+- Se descargaron los artefactos docx-media-verified y fuentes-texto-trazabilidad del workflow 47840500125.
+- Hojas de contacto e índice contextual permitieron identificar 14 medios originales únicos de Parte I/VI/VII para antena, micrófono, parlante, buzzer y sensores.
+- Parte VI image24 es duplicado exacto de Parte I image8; se reutiliza una sola copia. Parte VII image6 no aparece como medio único verificado y se mantiene fuera hasta validar su diferencia.
+- Se preparó scripts/integrar_perifericos_m2.py para validar hash Git de fuentes, SHA-256, dimensiones y formato, incorporar medios y actualizar registros en un commit.
+- Workflow ahora valida e invoca el integrador con marcador dedicado y [parity-only].

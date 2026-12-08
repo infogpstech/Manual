@@ -36,3 +36,11 @@ Restituir la secuencia fuente del botón de pánico e incorporar las figuras ori
 
 ## Limitación actual
 El repositorio expone PNG de páginas completas, no los objetos gráficos individuales. No se improvisará un recorte ni se publicará una página completa como sustituto de las figuras. C05 permanece abierta hasta resolver la extracción fiel.
+
+
+## Extracción original — selección verificada
+- Artefacto docx-media-verified y contexto docx_image_context.tsv inspeccionados.
+- Seleccionados 14 medios originales únicos de Parte I/VI/VII, con hash SHA-256 y párrafo fuente.
+- Duplicado image24 de Parte VI se resuelve reutilizando image8 de Parte I; image6 de Parte VII queda fuera hasta verificar si es único.
+- Script integrador valida hash de los DOCX y de cada imagen, incorpora assets/HTML/CSS y actualiza el manifiesto/checkpoint.
+- Siguiente: ejecutar el workflow con marcador dedicado; después revisar render real en 390/768/1366.
