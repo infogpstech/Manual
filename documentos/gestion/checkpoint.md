@@ -507,3 +507,10 @@
 - **HEAD anterior:** 2a7a8691f6a77cd584e6422e9ca682ff0bd9d78f. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
 - **Corrección de CI:** el filtro `on.push.paths` del workflow QA no incluía los nuevos scripts focalizados. Se añadieron `scripts/qa/m2-peripherals.cjs` y `scripts/qa/sticky-heading-offset.cjs` para que futuras modificaciones a las pruebas ejecuten el workflow.
 - **C09:** primera ejecución geométrica 284/284 PASS (mínimo 31 px); dos avisos compute-pressure de YouTube documentados. Script regex corregido; se requiere reejecutar job.
+
+
+## MAN-CP-MAN-CORR-C09-RETEST-159 (2026-12-08)
+- **HEAD anterior:** f59cf05d954c132f823333e214fb622f27cf18ef. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **Test harness:** regexes de sticky-heading-offset.cjs corregidas en 2a7a869; filtro de rutas actualizado en f59cf05 para incluir ambos scripts focalizados.
+- **Disparo CI:** el commit de solo script/workflow no generó el run esperado; se añade comentario CSS documentando la regla C09 para activar QA responsive por el patrón assets/css/**.
+- **Siguiente paso:** verificar nueva ejecución Chromium sticky-heading-offset; conservar como bloqueante cualquier error de página distinto del aviso YouTube clasificado.
