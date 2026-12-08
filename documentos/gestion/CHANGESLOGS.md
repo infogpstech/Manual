@@ -2700,3 +2700,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Antena, micrófono, parlante, buzzer y sensores: figuras fuente confirmadas ausentes en M2; no hay recursos individuales equivalentes en assets/images. Los PNG disponibles son páginas completas, por lo que la extracción fiel debe resolverse antes de publicar.
 - Se crearon Auditoria_MAN-CORR-C05.md, Plan_MAN-CORR-C05.md y Tareas_activas_65.md; maestro y backlog actualizados.
 - No se modificó código ni recursos productivos en este commit. Próximo: respaldo exacto y corrección acotada del orden del botón de pánico.
+
+## 2026-12-07 — MAN-CORR-C05: orden de imágenes del botón de pánico M2
+- modulos/modulo2.html respaldado (SHA 47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde).
+- Secuencia corregida a pulsador redondo (_2), rectangular (_1), empalme (_3) e instalado (_4), conforme a manual055–056.
+- Verificación estática PASS: imágenes/alt conservados; solo reordenamiento DOM, sin cambios técnicos.
+- Figuras individuales faltantes de antena, micrófono, parlante, buzzer y sensores continúan pendientes de extracción fiel desde DOCX/PDF; C05 permanece abierta.

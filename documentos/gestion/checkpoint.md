@@ -26,13 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-001-INICIO-106 (2026-12-07)
-- Cierre M12 revalidado: run 47948110709 SUCCESS; 4 capturas M12, 0 fallos; artifact 16116703377, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
-- El script auxiliar cambió solo dos literales m11→m12; respaldo temporal exacto y diff revisado, node --check PASS. Sin cambios productivos.
-- QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031; se definieron alias de desambiguación sin renumerar ni borrar historial.
-- Siguiente tarea MAN-QA-CORRECTIVO-001: consolidar y priorizar backlog M1–M12, identificar dependencias y validaciones técnicas requeridas. Fase de análisis/planificación solamente; no implementar sin autorización expresa.
-- main permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no se modificó.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-001-MATRIZ-107 (2026-12-07)
 - Se creó `Matriz_backlog_correctivo_M1-M12.md` con priorización provisional P1–P4, dependencias, validaciones técnicas, hallazgos en espera de fuente y pruebas Beta pendientes.
 - `Tareas_activas_51.md` y `Plan_MAN-QA-CORRECTIVO-001.md` continúan en fase de análisis/planificación. No se aplicaron cambios productivos.
@@ -352,4 +345,14 @@
 - **Tarea realizada en este commit:** auditoría focalizada y checkpoint; no se modifica HTML/CSS ni recursos productivos.
 - **Siguiente paso inmediato:** crear respaldo exacto de modulo2.html; reordenar los cuatro recursos del botón de pánico y dejar registrado el bloqueo de extracción de figuras individuales. Buscar método verificable de extracción sin modificar los documentos fuente.
 - **HEAD anterior:** 6d4a297845c1adc455a90d29afee19899385c63d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-IMPLEMENTACION-137 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-C05 — reordenamiento de las cuatro imágenes del botón de pánico M2.
+- **Archivo:** modulos/modulo2.html.
+- **Respaldo exacto:** SHA `47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde`.
+- **Cambio:** secuencia DOM pasa de _1, _3, _2, _4 a _2 (pulsador redondo), _1 (rectangular), _3 (empalme), _4 (instalado), igual que la fuente.
+- **Verificación estática:** cuatro imágenes únicas y alt conservados; solo se reordenó el bloque. Sin cambios en texto, pinouts, CSS, JS u otros módulos.
+- **Limitación:** no se ejecutó previsualización Chromium del sitio integrado; el cambio solo altera orden DOM. La extracción de figuras individuales para 2.3.2–2.3.6 sigue pendiente y bloquea cierre de C05.
+- **Siguiente paso:** resolver extracción fiel de las figuras fuente individuales desde DOCX/PDF sin alterar documentos ni recrear imágenes.
+- **HEAD anterior:** 70633b167839984fe8365bde599045b72b080702. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

@@ -622,3 +622,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Auditoría visual M1–M12 cerrada observacionalmente; QA-VIS-081–088 quedan en la auditoría única. Incidencias correctivas y aceptación Beta física siguen abiertas.
 - Próxima actividad sin alterar producción: consolidar y priorizar el backlog correctivo. La implementación requiere autorización expresa del responsable.
 - Commit anterior de cierre M12: cea02980951467808e233d77b80f34329c767a60. Rama main verificada en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no modificada.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-INICIO-106 (2026-12-07)
+- Cierre M12 revalidado: run 47948110709 SUCCESS; 4 capturas M12, 0 fallos; artifact 16116703377, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
+- El script auxiliar cambió solo dos literales m11→m12; respaldo temporal exacto y diff revisado, node --check PASS. Sin cambios productivos.
+- QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031; se definieron alias de desambiguación sin renumerar ni borrar historial.
+- Siguiente tarea MAN-QA-CORRECTIVO-001: consolidar y priorizar backlog M1–M12, identificar dependencias y validaciones técnicas requeridas. Fase de análisis/planificación solamente; no implementar sin autorización expresa.
+- main permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no se modificó.

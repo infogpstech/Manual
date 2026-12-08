@@ -54,3 +54,11 @@ Para incorporar las figuras pendientes se requiere extracción verificable desde
 - Figuras periféricas: omisiones confirmadas; la extracción de recursos individuales está bloqueada hasta disponer de un método fiel y verificable.
 - No se certifica diseño responsive de las nuevas figuras porque aún no existen en la web.
 - No se modifica contenido técnico, pinouts ni fuentes durante esta auditoría.
+
+
+## Resultado de implementación parcial — 2026-12-07
+
+- Respaldo exacto de modulos/modulo2.html: SHA `47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde`.
+- Orden DOM corregido a m2_boton_de_panico_2.png (redondo), _1.png (rectangular), _3.png (empalme), _4.png (instalado).
+- Verificación estática: las cuatro imágenes y sus textos alternativos siguen asociados; no se modificaron textos, pinouts, colores, CSS, JS ni otras secciones.
+- Las figuras originales individuales de 2.3.2–2.3.6 siguen pendientes por extracción fiel. C05 permanece abierta.

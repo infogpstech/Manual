@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** AUDITORÍA COMPLETADA; orden del botón de pánico listo para implementación. Incorporación de figuras individuales bloqueada por extracción de fuente.
+- **Estado:** IMPLEMENTACIÓN PARCIAL — orden del botón de pánico corregido. Incorporación de figuras individuales bloqueada por extracción de fuente.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-C05-INICIO-136.
 
 ### Hallazgos y acciones
@@ -37,6 +37,12 @@
 - modulos/modulo2.html: respaldar y reordenar únicamente los cuatro img-container del botón de pánico a _2, _1, _3, _4.
 - No modificar CSS, JavaScript, textos, pinouts ni otros módulos.
 - La restitución de figuras individuales se ejecutará en una continuación de C05 cuando exista extracción verificable.
+
+### Resultado de implementación parcial
+- Respaldo exacto: modulos/modulo2.html SHA 47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde.
+- Orden DOM actualizado de _1, _3, _2, _4 a _2, _1, _3, _4; cada recurso y alt permanecen asociados correctamente.
+- Verificación estática: cuatro referencias únicas en orden fuente; no se modificaron textos, pinouts, colores, CSS, JavaScript ni otras secciones.
+- No se declara cierre ni PASS responsive de figuras aún no incorporadas.
 
 ### Criterios de aceptación
 1. Orden visual del botón de pánico coincide con fuente: redondo, rectangular, empalme, instalado.

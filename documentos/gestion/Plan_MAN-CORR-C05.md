@@ -7,7 +7,12 @@
 ## Objetivo
 Restituir la secuencia fuente del botón de pánico e incorporar las figuras originales faltantes de antena, micrófono, parlante, buzzer y sensores, sin recrear recursos ni modificar instrucciones técnicas.
 
-## Fase inmediata
+## Fase inmediata — completada
+1. Respaldo exacto de modulos/modulo2.html: SHA 47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde.
+2. Orden de figuras corregido a _2, _1, _3, _4.
+3. Recursos y alt verificados; diff acotado al bloque de imágenes del botón.
+
+## Fase inmediata — registro ejecutado
 1. Crear respaldo exacto de modulos/modulo2.html.
 2. Reordenar los cuatro contenedores de botón de pánico a: m2_boton_de_panico_2.png (redondo), _1.png (rectangular), _3.png (empalme), _4.png (instalado).
 3. Verificar que cada alt y recurso sigan asociados al sujeto correcto.
