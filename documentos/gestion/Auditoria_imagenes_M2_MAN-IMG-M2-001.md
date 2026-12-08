@@ -79,3 +79,12 @@ Los tres avisos de M2 utilizan el triángulo rojo para precauciones sobre alimen
 - Web previa: \`m1_modelos_de_gps_y_sus_funciones_3.png\` y \`_4.png\` estaban como dos \`.img-container\` adyacentes; \`image-layout.js\` los convertía en una secuencia horizontal. En la captura de 390 px aparecía el hint «Desliza horizontalmente» y el GV75W quedaba fuera del primer campo visible; en escritorio el grupo no mostraba ambos recursos completos en el ancho del contenido.
 - Corrección: ambos recursos completos pasan a un segundo \`.m2-models-overview\` estático, misma cuadrícula 2:1; sin recortes, sin secuencia y con proporción natural.
 - QA ahora exige dos grupos, dos imágenes por grupo y una sola referencia de cada recurso \`_1.png\` a \`_4.png\`, sin scroll interno en ocho anchos.
+
+
+## Resultado QA M2 — ajuste de proporción (2026-12-08)
+
+- Run \`48174686692\`, job \`147861457868\`, artefacto \`16224805532\`.
+- Las ocho anchuras confirmaron cero overflow global, cero scroll interno en ambos grupos, carga de los cuatro recursos, dos grupos de dos imágenes y galerías/figuras esperadas.
+- Fallaron únicamente tres comprobaciones de proporción: 768, 850 y 1440 px. Causa: \`width:100%\` combinado con \`max-height:240px\` estiraba la imagen vertical GV75W (\`_4.png\`) al limitar su altura.
+- Corrección: \`width:auto; max-width:100%; height:auto; max-height:240px\`, centrando la imagen en su columna. Así se limita la altura sin deformar el recurso.
+- No se modifica ningún archivo de imagen ni el HTML. Repetir QA completo y revisar capturas 390/1440.

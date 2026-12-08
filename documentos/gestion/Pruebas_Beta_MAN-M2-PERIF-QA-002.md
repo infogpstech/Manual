@@ -33,3 +33,11 @@ Rama: `redesign/manual-ux-2026-11-30`
 - [ ] En 320/360/390/430/768/850/1024/1440 px: ambos grupos cargan dos imágenes, proporción preservada y scroll interno igual a cero.
 - [ ] Confirmar que cada archivo \`_1.png\` a \`_4.png\` aparece exactamente una vez.
 - [ ] Revisar capturas enfocadas de ambos grupos a 390 y 1440 px.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — ajuste de proporción M2
+
+- [x] Ambos grupos sin scroll interno en ocho anchos.
+- [x] Cuatro recursos cargados una sola vez.
+- [ ] Corregir y verificar proporción de GV75W a 768/850/1440.
+- [ ] Repetir QA completo y revisar capturas focalizadas.

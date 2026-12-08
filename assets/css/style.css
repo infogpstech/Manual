@@ -482,7 +482,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 .m2-models-overview__figure img{
  display:block;
- width:100%;
+ width:auto;
  max-width:100%;
  height:auto;
  max-height:240px;

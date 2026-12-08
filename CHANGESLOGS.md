@@ -342,3 +342,10 @@
 - Se reorganizan como segundo grupo estático 2:1, sin recorte, junto con la primera corrección de los modelos iniciales.
 - QA ahora valida dos grupos y cuatro recursos, una sola referencia por archivo, proporción, cero scroll interno y capturas a 390/1440 px.
 - El run 48174198394 es previo a esta ampliación y no cierra M2.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · ajuste de proporción M2
+- Primer QA de dos grupos: sin overflow global/interno y cuatro imágenes cargadas en ocho anchos.
+- Se detectó estiramiento del GV75W en 768/850/1440 por ancho forzado y altura máxima.
+- CSS ajustado a \`width:auto\` y \`max-width:100%\` para preservar proporción, con altura automática y máximo de 240 px.
+- Evidencia del fallo: run 48174686692, artefacto 16224805532. Reejecución pendiente.

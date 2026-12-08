@@ -2113,3 +2113,12 @@
 - QA se amplía a dos grupos y cuatro recursos (\`_1\` a \`_4\`), cada uno una sola vez; captura de ambos grupos a 390/1440 px y comprobación en ocho anchos.
 - El run \`48174198394\` corresponde al commit anterior y no se considera QA final de M2 porque no incluía la corrección del segundo grupo.
 - Siguiente paso: revisar el nuevo run y sus capturas; no cerrar M2 hasta validar ambos grupos.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — M2 ajuste de proporción (2026-12-08)
+
+- HEAD previo: \`0d65cc8f03be5b7ea83519fca72b5e70fa904630\`.
+- Run \`48174686692\`, artefacto \`16224805532\`: 8 viewports, tres fallos de proporción en la imagen GV75W \`_4.png\` (768/850/1440); no hubo overflow global ni interno, y las cuatro imágenes cargaron.
+- Causa: \`width:100%\` junto con \`max-height:240px\` deformaba la imagen vertical.
+- Corrección CSS: \`width:auto; max-width:100%; height:auto; max-height:240px\`. No se recortan ni modifican imágenes.
+- Próximo paso: ejecutar CSS conformance y QA M2 nuevamente; inspeccionar cuatro capturas de grupos a 390/1440 y cerrar solo si proporción queda preservada.

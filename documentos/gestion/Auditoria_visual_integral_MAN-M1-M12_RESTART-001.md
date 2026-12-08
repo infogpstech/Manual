@@ -159,3 +159,11 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 
 - Se detecta el mismo patrón de scroll interno en el segundo grupo de unidades (página fuente 10): el compuesto \`_3.png\` y la unidad \`_4.png\` estaban en una secuencia horizontal.
 - Se agrupan como segundo \`.m2-models-overview\` estático. QA se amplía para verificar ambos grupos y los cuatro recursos originales, cada uno una sola vez, en ocho anchos.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M2, corrección de escala (2026-12-08)
+
+- QA run \`48174686692\`: 8 viewports, sin overflow horizontal de página ni scroll interno de los dos grupos; los cuatro recursos cargan una sola vez.
+- Tres fallos de proporción (768/850/1440) limitados a la imagen vertical GV75W por la combinación \`width:100%\` + \`max-height:240px\`.
+- Se corrige CSS a \`width:auto; max-width:100%; height:auto; max-height:240px\`; debe mantener proporción natural en todas las columnas.
+- No se altera HTML ni se recortan imágenes. QA completo pendiente.

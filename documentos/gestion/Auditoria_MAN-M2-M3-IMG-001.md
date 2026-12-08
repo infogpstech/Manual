@@ -112,3 +112,11 @@
 - Página 10 de la fuente HTML presenta GV300W, GV310LAU, GV58LAU y GV75W en un mismo bloque.
 - La web tenía dos \`.img-container\` consecutivos (\`_3.png\` y \`_4.png\`) que se convertían en secuencia horizontal. En móvil aparecía el aviso de deslizar y el GV75W no quedaba visible junto al compuesto.
 - Ambos recursos pasan a un segundo grupo estático \`.m2-models-overview\`, 2:1, completos y sin recorte. La misma prueba ahora valida los dos grupos de modelos.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — QA de proporción M2 (2026-12-08)
+
+- Primer QA de dos grupos: 8 viewports; 5 pasaron todas las aserciones. Los 8 confirmaron cero overflow global e interno y carga de las cuatro imágenes.
+- Fallos restantes: proporción del GV75W \`_4.png\` a 768/850/1440 px por \`width:100%\` junto con \`max-height:240px\`.
+- Se cambia a \`width:auto; max-width:100%; height:auto; max-height:240px\` para conservar relación intrínseca y limitar altura sin estirar.
+- Run \`48174686692\`, artefacto \`16224805532\`. Reejecución pendiente.

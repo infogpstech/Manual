@@ -303,3 +303,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Se aplica la misma corrección: segundo grupo estático 2:1, dos imágenes completas, sin recortes ni secuencia.
 - QA actualizado: dos grupos, cuatro recursos originales, una referencia por archivo, ocho anchos y capturas individuales de ambos grupos.
 - Próximo paso: ejecutar el nuevo workflow y revisar las cuatro capturas focalizadas.
+
+
+### MAN-AUDIT-M1-M12-RESTART-001 — M2 ajuste final de proporción (2026-12-08)
+
+- QA 8 anchos confirmó que ambos grupos ya no generan scroll interno ni overflow de página; los cuatro recursos cargan.
+- Tres fallos restantes (768/850/1440) corresponden a la proporción del GV75W por \`max-height\` combinado con ancho forzado.
+- CSS corregido a ancho automático, máximo del contenedor, altura automática y límite de altura; falta repetir QA y revisar capturas.
