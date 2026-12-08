@@ -2305,3 +2305,5 @@
 - El extractor volvió a bloquearse por una validación literal del alt de image17 pese a que el contenido ya estaba actualizado. Se sustituyó por validación de términos semánticos en script commit `a116844a166a14973a5fad72e90e921b6a5f4e78`.
 - Alt del relé corregido para no afirmar que ambos relés son de 24 V: HTML commit `5a4c958809926e00476c360d0ad75d3c04771be7`.
 - QA y extracción nuevos pendientes en el último commit. M3 sigue abierto.
+
+- Auditoría MAN-M3-VIS-011 actualizada en commit `f26f79ecf4537ef0e53c4a6a8ea53640a2e12b21`; pendientes de re-test quedan registrados.
