@@ -2234,3 +2234,9 @@
 - Registro de tareas para MAN-M2-IMG-ORDER-001 actualizado en commit `96903994b9b3452c59bc2e114d48e3fec30711d3`; QA renderizado de esta nueva implementación sigue pendiente.
 
 - Changelog M2 actualizado en commit `c352855c11c15bb3864c40ac90f16522c81e7747`; nueva ejecución Chromium focalizada para la corrección de recortes está pendiente.
+
+
+## Checkpoint MAN-M2-IMG-ORDER-002 — ajuste del recorte sin duplicar referencias de imagen (2026-12-08)
+- QA del cambio anterior: run `48187963363`, job M2, FAIL en 8 viewports por 16 aserciones del script: esperaba exactamente dos elementos `img` por grupo y una sola referencia por cada recurso _1–_4. No detectó overflow ni pérdida de proporción; el fallo fue la duplicación DOM del recurso _1 al representar CalAmp.
+- Corrección: commit HTML `e94bd26a7515992f1f1291607534e99d8d5c1996`; commit CSS `9c41c20ee9c26aaeda0f71e7dd8decf8321f2fb7`. Se deja una sola etiqueta `img` para el recurso _1 y se dibuja el segmento CalAmp con pseudo-elemento CSS usando el mismo archivo como fondo, con `role=img` y etiqueta accesible. Así se mantiene la secuencia visual y el conteo de recursos originales sin duplicar nodos `img`.
+- QA nuevo pendiente para confirmar el conteo exacto, carga del fondo, orden visual y ausencia de overflow. No reutilizar el PASS previo como validación de esta revisión.
