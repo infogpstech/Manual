@@ -1287,3 +1287,12 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - M7-IMG-005: posible omisión del triángulo amarillo mostrado en p.70 junto al diagrama de relé. M7 tiene dos referencias amarillas a `m7_advertencia_circuito.png` en los bloques posteriores de motocicletas; el bloque del cable mecánico/diagrama alrededor de la línea 643 no presenta una referencia amarilla adyacente. Confirmar con DOCX y captura web antes de corregir.
 - Correspondencias de contenido verificadas a nivel de archivo: fotografía del cable mecánico p.70 ↔ `m7_bloqueo_arranque_cable_mecanico.png`; diagrama de relé p.70 ↔ `m7_rele_ignicion_bobina_diagrama.png`. Su tamaño/posición renderizados permanecen sin medir.
 - No se modificó HTML, CSS, JavaScript ni recursos. La verificación de M7 continúa; después sigue M8.
+
+
+## Complemento de cotejo de medios M7 — 2026-12-08
+
+- Se documentaron correspondencias de contenido a nivel de archivo entre PDF p.63–65, p.67 y p.70–74 y sus recursos web; los SHA y rutas se encuentran en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`. Estas correspondencias no certifican posición/tamaño en navegador.
+- M7-IMG-006: posible omisión de fotografía de fusilera/leyenda Volvo y figura de distribución de p.63; no se encontró Volvo entre las 52 referencias `img` de M7.
+- M7-IMG-007: posible omisión de fotografía de fusilera con relés de p.68; las fotos de relés web localizadas no tienen la misma composición.
+- M7-IMG-008: posible omisión de fotografía de bobina de alta Italika Z125 de p.74; la imagen web de Italika DM150 corresponde a otro modelo y función, no es equivalente.
+- Los tres candidatos requieren cotejo del DOCX Parte V y decisión documentada antes de cualquier incorporación. Sin cambios productivos.

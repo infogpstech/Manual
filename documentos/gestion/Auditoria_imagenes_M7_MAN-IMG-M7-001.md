@@ -158,3 +158,63 @@ La p.66 (`manual066.png`) contiene dos referencias visuales EPC: una etiqueta EP
 ### Límites de esta actualización
 
 El cotejo figura por figura de las 52 imágenes no está terminado. Se registran únicamente las correspondencias y diferencias respaldadas por las páginas fuente renderizadas, los archivos visualizados y las referencias HTML inspeccionadas. La secuencia siguiente es completar el mapeo individual restante de M7, obtener capturas web a viewports de escritorio y móvil, cotejar el DOCX aplicable y después continuar con M8. Los cinco contextos QR y los seis iframes (cinco QR más Sleep Mode) se mantienen conforme a la rectificación histórica; la reproducción real continúa pendiente de Beta.
+
+
+## Cotejo individual adicional — páginas 63–74 (2026-12-08)
+
+### Correspondencias de contenido confirmadas a nivel de archivo
+
+La comparación directa entre las páginas PDF renderizadas y los recursos de imagen permitió identificar estas correspondencias:
+
+| Fuente PDF | Recurso del repositorio | SHA del recurso | Observación |
+|---|---|---|---|
+| p.63, esquema de relé con señal positiva y aviso de no cortar | `m7_rele_interfaz_senal_positiva.png` | `fba8f374192e2b29ff6c8014505e3fe48dfeb1e7` | Coincide el contenido del esquema. |
+| p.64, leyenda Kia FUEL PUMP | `m7_bomba_fusible_diagrama.png` | `6fc742157e05a12b86b1dc6ad788173c74396a82` | Coincide la leyenda y el señalamiento. |
+| p.64, fotografía de conectores/cableado detrás de fusilera | `m7_bomba_fusible_parte_posterior.jpeg` | `9a0b2cf97f896c7a7451038ab9d7896d07b9c9f5` | Coincide la fotografía. |
+| p.65, fotografía del habitáculo rojo y arnés | `m7_bomba_cableado_baic_x55.jpg` | `18e265ef0919fc497c94b9e522e8d815e421a0e4` | Coincide la composición fotográfica. |
+| p.67, tabla RY02 | `ford-territory-2025-rele-encendido-ry02.webp` | `7d953d10a47beb036076d958bc78071c2dfa6235` | Coincide la tabla y el resaltado. |
+| p.67, tabla F29 y distribución de fusilera | `ford-territory-2025-fusible-encendido-f29.webp` | `b19f4e8c2f52bbd8e1998db7f9e5217533ce10aa` | Coincide la tabla y el esquema de ubicación. |
+| p.70, fotografía del cable mecánico | `m7_bloqueo_arranque_cable_mecanico.png` | `687f6dab750439c502a5f1d8bb95a07677848bc0` | Coincide la fotografía. |
+| p.70, esquema de relé | `m7_rele_ignicion_bobina_diagrama.png` | `0c87c205c0b7c7900fae9b45428d3ebf884bd364` | Coincide el contenido del esquema. |
+| p.71, conjunto de fusilera bajo asiento | `m7_moto_ignicion_fusilera.png` | `29bee7d598b2d5143c307478e70046b1a1b7837d` | Coincide la composición. |
+| p.71, mando Kill Switch | `m7_moto_kill_switch_mando.png` | `87154cc22437addea4b4bd45c49db96f8bd91492` | Coincide la fotografía. |
+| p.71, conductores de entrada/salida del botón | `m7_moto_kill_switch_cables.png` | `a0f5b6e02c28abb655733640b6d6c7037321fa35` | Coincide la fotografía anotada. |
+| p.72, arnés de Yamaha WR155 | `m7_moto_kill_switch_arnes.png` | `03228e4e5e4aeef0b69026746c941aa672689edf` | Coincide la composición fotográfica. |
+| p.73, conector y señal de apagado | `m7_moto_cdi_senal_apagado.jpg` | `7424c0a8a436bd6206dc4c0893787b56d7de812d` | Coincide la fotografía de conector/arnés; confirmar el texto de modelo en DOCX. |
+| p.74, fusilera Honda Africa Twin 2022 | `honda-africa-twin-2022-fusible-bomba-combustible.webp` | `2a397a72b0f658e566da466472deef0935ab4499` | Coincide la fotografía y la leyenda FUEL PUMP. |
+
+Estas correspondencias acreditan identidad/contenido de archivos, no tamaño, posición o presentación renderizada en el sitio. Para estas últimas comprobaciones siguen faltando capturas web y render Word.
+
+### M7-IMG-006 — posibles figuras de fusilera Volvo omitidas
+
+- **Fuente:** PDF p.63, `manual063.png`, SHA `27e14484bb9383c1d6f8f8c67bfb1682bdc0c05a`.
+- **Contenido:** fotografía de una fusilera/leyenda Volvo y figura de distribución de fusibles/relés.
+- **Web:** no se encontró mención a Volvo en `modulos/modulo7.html` ni una imagen Volvo identificable entre sus 52 referencias `img`. Los ejemplos web localizados son Kia, Ford Territory, Ford Escape y Honda, con contextos distintos.
+- **Impacto/clasificación:** posible omisión de dos elementos gráficos fuente o decisión editorial no documentada.
+- **Dimensiones y ubicación renderizada:** no disponibles.
+- **Consulta necesaria:** comprobar la Parte V DOCX y la trazabilidad histórica para determinar si las dos figuras se conservaron, fueron sustituidas por una equivalencia autorizada o quedaron omitidas. No incorporar por suposición.
+- **Estado:** abierto, pendiente de cotejo DOCX.
+
+### M7-IMG-007 — posible fotografía de fusilera con relés omitida
+
+- **Fuente:** PDF p.68, `manual068.png`, SHA `c08630aac2c0cc8a7e78b7e112b855a77b4fd7c4`.
+- **Contenido:** fotografía vertical de una fusilera con varios relés señalados.
+- **Web:** no se identificó una fotografía con la misma composición entre las 52 referencias `img` de M7. Las imágenes de relés ProLink/GV58LAU y las fotografías de la parte posterior de una fusilera muestran objetos y contextos diferentes.
+- **Impacto/clasificación:** posible omisión de fotografía fuente; no confundirla con diagramas o fotografías de relés independientes.
+- **Dimensiones y ubicación renderizada:** no disponibles.
+- **Consulta necesaria:** cotejar el DOCX Parte V y las fuentes de extracción antes de determinar si la figura debe estar en M7 o si existe una decisión de exclusión documentada.
+- **Estado:** abierto, pendiente de cotejo DOCX.
+
+### M7-IMG-008 — posible omisión de figura de bobina Italika Z125
+
+- **Fuente:** PDF p.74, `manual074.png`, SHA `49e2e04657bddba0513e1d2ab569fb917c5ba8b5`.
+- **Contenido:** fotografía compuesta titulada «Corte de bobina de alta Italika Z125», con la bobina y el arnés señalados.
+- **Web:** no se encontró referencia a Z125 en `modulos/modulo7.html`. La figura `m7_moto_cdi_senal_apagado.jpg` está vinculada en su pie a un caso Italika DM150/ahogador (Shock), por lo que no se considera equivalente a la imagen de bobina de alta Z125.
+- **Impacto/clasificación:** posible omisión de figura de modelo específico; sustituirla por una imagen de otro modelo alteraría el contexto.
+- **Dimensiones y ubicación renderizada:** no disponibles.
+- **Consulta necesaria:** confirmar si la figura Z125 aparece en el DOCX Parte V y preservar su contexto exacto si corresponde. No reutilizar la imagen DM150 como sustituto.
+- **Estado:** abierto, pendiente de cotejo DOCX.
+
+### Alcance pendiente
+
+Las páginas 63–74 se han revisado visualmente como fuente PDF y se han confirmado varias correspondencias a nivel de archivo. Los hallazgos M7-IMG-006/007/008 son candidatos sujetos a confirmación con Word; no se consideran omisiones definitivas. La captura web de escritorio/móvil y la medición de tamaño, proporción y posición permanecen pendientes. No se modificó contenido productivo.

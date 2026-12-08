@@ -11494,3 +11494,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se agregó M7-IMG-005 por posible omisión del triángulo amarillo de p.70; requiere cotejo Word y captura web antes de cualquier corrección.
 - Se verificaron a nivel de archivo la fotografía de cable mecánico y el diagrama de relé de p.70. No se certificó presentación renderizada del sitio.
 - Sin cambios productivos. Checkpoint incluido en este commit.
+
+
+## 2026-12-08 — ampliación del cotejo de imágenes M7
+- Se registraron correspondencias de contenido entre fuentes PDF p.63–65, p.67 y p.70–74 y los recursos web asociados, con SHA de cada recurso en la auditoría M7.
+- Se añadieron tres candidatos de omisión sujetos a verificación DOCX: figuras de fusilera Volvo p.63 (M7-IMG-006), fusilera con relés p.68 (M7-IMG-007) y bobina de alta Italika Z125 p.74 (M7-IMG-008).
+- Se conserva la distinción de modelos: la figura Italika DM150 de M7 no sustituye la figura Z125 de la fuente.
+- Sin cambios HTML/CSS/JS ni recursos. Checkpoint incluido en este commit.

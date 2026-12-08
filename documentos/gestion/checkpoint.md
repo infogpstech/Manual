@@ -26,3 +26,11 @@
 - **Estado de M7:** cotejo de las 52 imágenes aún parcial; QR: cinco contextos convertidos y un reproductor Sleep Mode preexistente, cuatro IDs únicos; reproducción real Play/audio/video pendiente Beta.
 - **Siguiente paso:** completar el mapeo individual de imágenes e iconos restantes de M7, conseguir capturas renderizadas de la web y cotejar el DOCX aplicable; registrar los hallazgos sin corregir el manual. Después continuar M8.
 - **Rama protegida `main`:** sin modificaciones.
+
+
+## Continuidad de cotejo individual M7 — evidencia adicional (2026-12-08)
+
+- Se confirmaron a nivel de archivo correspondencias para el esquema de relé p.63; fusilera Kia y cableado p.64; foto de arnés p.65; tablas Ford Territory p.67; cable mecánico/diagrama de relé p.70; fusilera y Kill Switch p.71; arnés Yamaha p.72; conector p.73; fusilera Honda Africa Twin p.74. Detalle y SHA en la auditoría única M7.
+- Nuevos candidatos sujetos a cotejo DOCX: M7-IMG-006 (dos figuras de fusilera Volvo, p.63); M7-IMG-007 (fotografía de fusilera con relés, p.68); M7-IMG-008 (bobina de alta Italika Z125, p.74).
+- La imagen web Italika DM150/ahogador no es equivalente a la figura de bobina Z125. No sustituir ni generalizar por similitud de marca.
+- M7 permanece abierto: falta confirmar los candidatos con DOCX Parte V, capturar la vista web en escritorio/móvil y completar el mapeo de las imágenes restantes. No se modificó contenido productivo.
