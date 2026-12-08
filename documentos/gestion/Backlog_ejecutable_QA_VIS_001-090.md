@@ -75,11 +75,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: recuperar los atributos completos de las 14 definiciones fuente (montaje/configuración, periféricos y estado original, vigencia de configuración, actualización en plataforma, diagnóstico/señal, empalmes/firmeza, relay/combustible/ignición, cierre centralizado, alerta silenciosa inmediata, coordenadas/Pooling, probador antes/después, comandos, autorización/materiales/estado final OT y datos de contacto/ubicación/horario/tipo de servicio). Mantener siete entradas técnicas complementarias al final.
 - Aceptación: 14 términos fuente completos y en orden; «Ubicación (Pooling)» exacto; complementos preservados; tabla responsive sin overflow de página.
 
-**MAN-CORR-B03 — Resolver terminología GNSS**
+**MAN-CORR-B03 — Resolver terminología GNSS (BLOQUEADA)**
 - QA: 004, 049.
 - Archivo: `modulos/modulo1.html`.
-- Acción: solicitar decisión técnica entre el término fuente «Triangulación» y el texto web «Trilateración»; conservar mención de latitud, longitud y altitud según aprobación.
-- Aceptación: decisión documentada y terminología uniforme; no cambiar por criterio unilateral.
+- Acción: no editar hasta recibir aprobación técnica. La fuente usa «Triangulación»; la web usa «Trilateración», término más preciso para el cálculo GNSS basado en distancias. Propuesta: mantener trilateración, mencionar el término de la fuente si se desea y explicitar latitud, longitud y altitud.
+- Aceptación: decisión técnica escrita; HTML modificado solo después de aprobación. Siguiente tarea ejecutable: MAN-CORR-B04.
 
 **MAN-CORR-B04 — Cotejar y aprobar contenido eléctrico añadido**
 - QA: 023-HALLAZGO, 023-EXTRACCION, 023-MATRIZ, 024-CONTENIDO, 024-OBSERVACIONES, 026, 040, 050, 054.

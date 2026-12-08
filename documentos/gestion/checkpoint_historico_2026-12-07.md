@@ -571,3 +571,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Web: 4 acordeones, 3 tablas, 3 iconos de advertencia, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola. Tabla principal con scroll horizontal y aviso visible en móvil.
 - Sticky se solapa con 8.1.1 en 360/390/768. M8 corresponde al capítulo X «Revisión por falla»; no se identificó DOCX específico.
 - Web artefacto 16115617635 SHA-256 514988e50e75fccfbf49d2ce07013c39cb550139dc26de1c45297c89593d5b5a.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M9-INICIO-100 (2026-12-07)
+- M9 iniciado; tarea activa Tareas_activas_47.md. Web modulos/modulo9.html.
+- Fuentes: Word Parte VI párrs.23–75 (casos especiales/modelos restringidos); Word Parte VII párrs.555–721 y PDF M6 pp.100–108 (desinstalación/reactivación).
+- Revisar 9.2 «parabrisas térmicos» (aparenta título sin desarrollo) y duplicación M6/M9 §§6.6–6.7 / 9.4–9.5.
+- Capturar 360/390/768/1366 px. No modificar código productivo durante fase observacional.

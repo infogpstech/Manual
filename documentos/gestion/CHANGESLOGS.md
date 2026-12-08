@@ -2659,3 +2659,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Respaldo 445240b1d1557297855a0a066de01fd8778be8c5; archivo actualizado 4960333488d81084d8ddc3d23bafcb2032ca8fb8.
 - Code Review PASS; mockup 390/768/1366 PASS, sin overflow de página; hint visible solo cuando hay scroll.
 - Próxima tarea: MAN-CORR-B03 — resolver «Triangulación»/«Trilateración».
+
+## 2026-12-07 — MAN-CORR-B03: decisión terminológica GNSS pendiente
+- QA-VIS-004/049: fuente PDF/DOCX usa «Triangulación» y coordenadas latitud/longitud/altitud; web usa «Trilateración» y omite altitud en la frase.
+- Se documentó que trilateración es el término técnico preciso para el cálculo basado en distancias; se propone conservar la precisión técnica y mencionar la terminología fuente.
+- La tarea queda BLOQUEADA hasta aprobación del responsable; no se modifica HTML.
+- Siguiente tarea ejecutable: MAN-CORR-B04, matriz de trazabilidad de ampliaciones eléctricas M1.

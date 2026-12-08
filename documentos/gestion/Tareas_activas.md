@@ -1,8 +1,9 @@
 # Registro maestro de tareas — Manual
 
-El registro vigente de tareas es **[Tareas_activas_60.md](Tareas_activas_60.md)**.
+El registro vigente de tareas es **[Tareas_activas_61.md](Tareas_activas_61.md)**.
 
-- Tareas_activas_60.md contiene MAN-CORR-B02: restaurar definiciones del glosario y «Ubicación (Pooling)» M1.
+- Tareas_activas_61.md registra MAN-CORR-B03: terminología GNSS bloqueada por decisión técnica; no se modificó HTML.
+- Tareas_activas_60.md conserva MAN-CORR-B02: 14 definiciones fuente restauradas, «Ubicación (Pooling)» y tabla responsive; mockup PASS.
 - Tareas_activas_59.md conserva MAN-CORR-B01: siete competencias restauradas desde PDF/DOCX; mockup PASS.
 - Tareas_activas_58.md conserva MAN-CORR-A06: galerías M7 responsive, figura duplicada retirada y fallback de video añadido; mockup PASS, reproducción real pendiente.
 - Tareas_activas_57.md conserva MAN-CORR-A05: clasificación de avisos M1/M2 e iconos proporcionales; mockup PASS, integración del sitio completo pendiente por red.
@@ -11,6 +12,6 @@ El registro vigente de tareas es **[Tareas_activas_60.md](Tareas_activas_60.md)*
 - Tareas_activas_54.md conserva MAN-CORR-A01: navegación activa sincronizada con scroll; mockup PASS, integración del sitio completo pendiente por red.
 - Tareas_activas_53.md conserva MAN-CORR-A02: offset sticky implementado y mockup verificado; integración del sitio completo pendiente por red. QA-VIS-076 registra solapamiento en M7.
 - Tareas_activas_52.md conserva MAN-QA-CORRECTIVO-002: backlog QA-VIS-001–090 y plan por fases.
-- Siguiente tarea posterior: MAN-CORR-B03 — resolver terminología GNSS.
+- **Siguiente tarea ejecutable:** MAN-CORR-B04 — matriz de trazabilidad de ampliaciones eléctricas M1.
 - Rama de trabajo: redesign/manual-ux-2026-11-30.
 - Rama base: main — NO MODIFICAR.

@@ -26,15 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M9-INICIO-100 (2026-12-07)
-- M9 iniciado; tarea activa Tareas_activas_47.md. Web modulos/modulo9.html.
-- Fuentes: Word Parte VI párrs.23–75 (casos especiales/modelos restringidos); Word Parte VII párrs.555–721 y PDF M6 pp.100–108 (desinstalación/reactivación).
-- Revisar 9.2 «parabrisas térmicos» (aparenta título sin desarrollo) y duplicación M6/M9 §§6.6–6.7 / 9.4–9.5.
-- Capturar 360/390/768/1366 px. No modificar código productivo durante fase observacional.
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M9-CIERRE-M10-INICIO-101 (2026-12-07)
 - M9 cerrado mediante QA-VIS-078; workflow 47943983075 completado. Evidencia Word Parte VI párrs.23–75 (págs.1–4), Parte VII párrs.555–721 (págs.14 y 22–28), PDF/HTML índices100–108 contextual y web M9 a 360/390/768/1366.
 - M9: cinco acordeones, tres iconos decorativos cargados, cero imágenes rotas, cero overflow y cero errores JS/consola. Sticky se superpone a «Evaluación previa» en 360/390/768.
@@ -323,4 +314,16 @@
 - **Limitación:** render integrado del sitio completo pendiente por falta de red; mockup focalizado PASS.
 - **Siguiente tarea:** MAN-CORR-B03 — resolver terminología GNSS («Triangulación»/«Trilateración») mediante decisión técnica documentada.
 - **HEAD anterior:** 1d088e19858d5de7cc1589c5a28667b1e2e79131. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B03-BLOQUEO-131 (2026-12-07)
+- **Tarea evaluada:** MAN-CORR-B03 — diferencia terminológica GNSS «Triangulación» (fuente) / «Trilateración» (web).
+- **Hallazgo:** QA-VIS-004, corroborado visualmente por QA-VIS-049.
+- **Fuente:** PDF p.6 y DOCX Parte I p.7/párrafo 122; usan «Triangulación» y mencionan latitud, longitud y altitud.
+- **Web:** modulos/modulo1.html línea 48 usa «Trilateración y cálculo de posición», añade explicación por distancias/tiempo de llegada y constelaciones GNSS, pero omite altitud en la frase de coordenadas.
+- **Validación técnica:** el cálculo GNSS/GPS basado en distancias a satélites se denomina técnicamente trilateración; «triangulación» es el término de la fuente, pero no describe con la misma precisión el método geométrico basado en distancias. La redacción final también debe restituir latitud, longitud y altitud.
+- **Decisión:** NO modificar el texto hasta recibir aprobación del responsable técnico sobre la formulación que se publicará. Propuesta para aprobación: «Trilateración y cálculo de posición» como término técnico; indicar que la fuente utiliza «triangulación» si se desea conservar trazabilidad, y explicitar latitud, longitud y altitud.
+- **Tarea realizada:** auditoría y propuesta técnica documentadas. No se modifica código.
+- **Estado:** BLOQUEADA por decisión técnica requerida; no se marca como completada.
+- **Siguiente tarea ejecutable:** MAN-CORR-B04 — matriz de trazabilidad de contenido eléctrico añadido en M1; clasificar cada afirmación como fuente directa, complemento aprobado o pendiente de aprobación, sin modificar contenido no validado.
+- **HEAD anterior:** 6ecccac8e79521e12e419ded3e464519fd17628d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
