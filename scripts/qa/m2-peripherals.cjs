@@ -7,6 +7,7 @@ const WIDTHS = [320, 360, 390, 430, 768, 850, 1024, 1440];
 const EXPECTED_GALLERY_COUNT = 7;
 const EXPECTED_FIGURE_COUNT = 18;
 const EXPECTED_ACCORDION_COUNT = 3;
+const EXPECTED_MODEL_OVERVIEW_GROUP_COUNT = 2;
 const EXPECTED_MODEL_OVERVIEW_IMAGE_COUNT = 2;
 const failures = [];
 const results = [];
@@ -51,18 +52,22 @@ const results = [];
           return images.length > 0 && images.every(image => image.complete && image.naturalWidth > 0);
         }, { timeout: 30000 });
 
-        // Evidencia enfocada del grupo inicial de modelos GPS.
+        // Evidencia enfocada de los dos grupos de modelos GPS.
         if (width === 390 || width === 1440) {
-          const modelOverview = page.locator('.m2-models-overview');
-          if (await modelOverview.count() !== 1) {
-            failures.push(width + 'px: falta el grupo estático de modelos GPS');
+          const modelOverviews = page.locator('.m2-models-overview');
+          const modelOverviewCount = await modelOverviews.count();
+          if (modelOverviewCount !== EXPECTED_MODEL_OVERVIEW_GROUP_COUNT) {
+            failures.push(width + 'px: se esperaban ' + EXPECTED_MODEL_OVERVIEW_GROUP_COUNT + ' grupos estáticos de modelos GPS y se encontraron ' + modelOverviewCount);
           } else {
-            await modelOverview.evaluate(element => element.scrollIntoView({ block: 'center', behavior: 'instant' }));
-            await page.screenshot({
-              path: path.join(OUTPUT, 'm2-model-overview-' + width + '.png'),
-              fullPage: false,
-              animations: 'disabled'
-            });
+            for (let index = 0; index < modelOverviewCount; index++) {
+              const modelOverview = modelOverviews.nth(index);
+              await modelOverview.evaluate(element => element.scrollIntoView({ block: 'center', behavior: 'instant' }));
+              await page.screenshot({
+                path: path.join(OUTPUT, 'm2-model-overview-' + (index + 1) + '-' + width + '.png'),
+                fullPage: false,
+                animations: 'disabled'
+              });
+            }
           }
         }
 
@@ -135,30 +140,31 @@ const results = [];
               opacity: style.opacity
             };
           });
-          const modelOverviewElement = document.querySelector('.m2-models-overview');
-          const modelOverviewImages = modelOverviewElement
-            ? Array.from(modelOverviewElement.querySelectorAll('img')).map(image => {
-                const rect = image.getBoundingClientRect();
-                return {
-                  src: image.getAttribute('src'),
-                  loaded: image.complete && image.naturalWidth > 0,
-                  naturalWidth: image.naturalWidth,
-                  naturalHeight: image.naturalHeight,
-                  width: Number(rect.width.toFixed(2)),
-                  height: Number(rect.height.toFixed(2)),
-                  aspectError: image.naturalWidth && image.naturalHeight && rect.height
-                    ? Math.abs((rect.width / rect.height) / (image.naturalWidth / image.naturalHeight) - 1)
-                    : null
-                };
-              })
-            : [];
-          const modelOverview = modelOverviewElement ? {
-            clientWidth: modelOverviewElement.clientWidth,
-            scrollWidth: modelOverviewElement.scrollWidth,
-            imageCount: modelOverviewImages.length,
-            inImageSequence: Boolean(modelOverviewElement.closest('.image-sequence')),
-            images: modelOverviewImages
-          } : null;
+          const modelOverviewElements = Array.from(document.querySelectorAll('.m2-models-overview'));
+          const modelOverviews = modelOverviewElements.map((element, groupIndex) => {
+            const images = Array.from(element.querySelectorAll('img')).map(image => {
+              const rect = image.getBoundingClientRect();
+              return {
+                src: image.getAttribute('src'),
+                loaded: image.complete && image.naturalWidth > 0,
+                naturalWidth: image.naturalWidth,
+                naturalHeight: image.naturalHeight,
+                width: Number(rect.width.toFixed(2)),
+                height: Number(rect.height.toFixed(2)),
+                aspectError: image.naturalWidth && image.naturalHeight && rect.height
+                  ? Math.abs((rect.width / rect.height) / (image.naturalWidth / image.naturalHeight) - 1)
+                  : null
+              };
+            });
+            return {
+              groupIndex,
+              clientWidth: element.clientWidth,
+              scrollWidth: element.scrollWidth,
+              imageCount: images.length,
+              inImageSequence: Boolean(element.closest('.image-sequence')),
+              images
+            };
+          });
           const microphoneImages = allImages.filter(image => (image.src || '').includes('m2_microfono_'));
           const caption = document.querySelector('.m2-peripheral-gallery[aria-label="Figura fuente del sensor de temperatura"] figcaption');
           const temperatureText = Array.from(document.querySelectorAll('.text-block p')).find(paragraph =>
@@ -175,7 +181,7 @@ const results = [];
             images,
             allImages,
             allImageCount: allImages.length,
-            modelOverview,
+            modelOverviews,
             microphoneImages,
             microphoneImagesVisible: microphoneImages.length >= 4 && microphoneImages.every(image =>
               image.loaded && image.width > 0 && image.height > 0 && image.display !== 'none' &&
@@ -191,11 +197,11 @@ const results = [];
         if (metrics.galleryCount !== EXPECTED_GALLERY_COUNT || metrics.figureCount !== EXPECTED_FIGURE_COUNT) failures.push(`${width}px: galerías/figuras esperadas ${EXPECTED_GALLERY_COUNT}/${EXPECTED_FIGURE_COUNT}; obtenidas ${metrics.galleryCount}/${metrics.figureCount}`);
         if (metrics.images.length !== EXPECTED_FIGURE_COUNT || metrics.images.some(image => !image.loaded || !image.alt?.trim())) failures.push(`${width}px: imágenes de galería no cargadas o sin texto alternativo`);
         if (metrics.allImageCount !== metrics.allImages.length || metrics.allImages.some(image => !image.loaded || image.width <= 0 || image.height <= 0)) failures.push(`${width}px: hay imágenes del documento sin cargar o sin dimensiones renderizadas`);
-        if (!metrics.modelOverview || metrics.modelOverview.imageCount !== EXPECTED_MODEL_OVERVIEW_IMAGE_COUNT) failures.push(width + 'px: el grupo de modelos debe mostrar exactamente ' + EXPECTED_MODEL_OVERVIEW_IMAGE_COUNT + ' imágenes originales');
-        if (metrics.modelOverview && (metrics.modelOverview.scrollWidth > metrics.modelOverview.clientWidth + 1 || metrics.modelOverview.inImageSequence)) failures.push(width + 'px: el grupo de modelos tiene scroll interno o fue convertido en secuencia horizontal');
-        if (metrics.modelOverview && (metrics.modelOverview.images.some(image => !image.loaded || image.width <= 0 || image.height <= 0 || image.aspectError === null || image.aspectError > 0.02) ||
-            metrics.modelOverview.images.filter(image => (image.src || '').includes('m1_modelos_de_gps_y_sus_funciones_1.png')).length !== 1 ||
-            metrics.modelOverview.images.filter(image => (image.src || '').includes('m1_modelos_de_gps_y_sus_funciones_2.png')).length !== 1)) failures.push(width + 'px: las dos imágenes de modelos deben cargarse una sola vez y conservar proporción');
+        if (!metrics.modelOverviews || metrics.modelOverviews.length !== EXPECTED_MODEL_OVERVIEW_GROUP_COUNT) failures.push(width + 'px: se requieren dos grupos de modelos GPS');
+        if (metrics.modelOverviews && metrics.modelOverviews.some(group => group.imageCount !== EXPECTED_MODEL_OVERVIEW_IMAGE_COUNT)) failures.push(width + 'px: cada grupo debe mostrar exactamente dos imágenes originales');
+        if (metrics.modelOverviews && metrics.modelOverviews.some(group => group.scrollWidth > group.clientWidth + 1 || group.inImageSequence)) failures.push(width + 'px: un grupo de modelos tiene scroll interno o fue convertido en secuencia horizontal');
+        if (metrics.modelOverviews && metrics.modelOverviews.some(group => group.images.some(image => !image.loaded || image.width <= 0 || image.height <= 0 || image.aspectError === null || image.aspectError > 0.02))) failures.push(width + 'px: las imágenes de modelos no cargan o pierden proporción');
+        if (metrics.modelOverviews && ['m1_modelos_de_gps_y_sus_funciones_1.png','m1_modelos_de_gps_y_sus_funciones_2.png','m1_modelos_de_gps_y_sus_funciones_3.png','m1_modelos_de_gps_y_sus_funciones_4.png'].some(file => metrics.modelOverviews.flatMap(group => group.images).filter(image => (image.src || '').includes(file)).length !== 1)) failures.push(width + 'px: cada uno de los cuatro recursos de modelos debe aparecer una sola vez');
         if (!metrics.microphoneImagesVisible) failures.push(`${width}px: una o más figuras del micrófono no son visibles ${JSON.stringify(metrics.microphoneImages)}`);
         if (!metrics.temperatureTextFound || !metrics.temperatureCaption?.toLowerCase().includes('requiere el módulo adicional')) failures.push(`${width}px: discrepancia en el texto del sensor de temperatura`);
         if (pageErrors.length) failures.push(`${width}px: errores JavaScript ${pageErrors.join(' | ')}`);

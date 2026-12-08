@@ -24,3 +24,12 @@ Rama: `redesign/manual-ux-2026-11-30`
 - [ ] Chromium 320/360/390/430/768/850/1024/1440: dos imágenes cargadas, proporción preservada, sin secuencia ni scroll interno/global.
 - [ ] Inspeccionar capturas enfocadas de modelos a 390 y 1440 px.
 - Resultado final pendiente de QA y revisión visual.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — QA de dos grupos de modelos M2
+
+- [x] Primer grupo (página fuente 9): GV55/GV100, GV300, CalAmp y GMT100; dos imágenes originales completas, sin duplicación ni recorte.
+- [x] Segundo grupo (página fuente 10): GV300W, GV310LAU, GV58LAU y GV75W; dos imágenes originales completas, sin secuencia horizontal.
+- [ ] En 320/360/390/430/768/850/1024/1440 px: ambos grupos cargan dos imágenes, proporción preservada y scroll interno igual a cero.
+- [ ] Confirmar que cada archivo \`_1.png\` a \`_4.png\` aparece exactamente una vez.
+- [ ] Revisar capturas enfocadas de ambos grupos a 390 y 1440 px.

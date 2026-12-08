@@ -335,3 +335,10 @@
 - No se modifican las galerías de periféricos ni los documentos fuente.
 - Backups: módulo2 \`01eef5bea88d250213e8d1b5615d0d9f9b4cf60f\`; CSS \`8440ad63507985c427530fa2b7a7da8f6b7d07e8\`; script QA \`55a7abe047f2dbdc002b2c6646af208f3154b967\`.
 - QA posterior pendiente.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · segundo grupo de unidades M2
+- Se detectó que las imágenes \`_3.png\` y \`_4.png\` también formaban una secuencia horizontal y requerían desplazamiento.
+- Se reorganizan como segundo grupo estático 2:1, sin recorte, junto con la primera corrección de los modelos iniciales.
+- QA ahora valida dos grupos y cuatro recursos, una sola referencia por archivo, proporción, cero scroll interno y capturas a 390/1440 px.
+- El run 48174198394 es previo a esta ampliación y no cierra M2.

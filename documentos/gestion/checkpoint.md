@@ -2102,3 +2102,14 @@
 - Backups: módulo2 \`01eef5bea88d250213e8d1b5615d0d9f9b4cf60f\`; CSS \`8440ad63507985c427530fa2b7a7da8f6b7d07e8\`; QA \`55a7abe047f2dbdc002b2c6646af208f3154b967\`.
 - No se modifican periféricos, pinouts, videos ni QR. Glosario sigue al final de M12.
 - Siguiente paso: revisar Actions y capturas; cerrar M2 antes de M3.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — M2 segundo grupo (2026-12-08)
+
+- HEAD previo: \`c7a825d3282b6504fa8e4fa6ca635bd82428da0f\`.
+- La primera corrección M2 eliminó el duplicado/scroll del grupo de la página 9.
+- Revisión adicional de la página 10 revela que el grupo \`_3.png\` + \`_4.png\` también se convertía en secuencia horizontal: a 390 px aparece el hint de deslizar y el GV75W queda fuera de vista.
+- Implementación: convertirlo en segundo \`.m2-models-overview\` estático 2:1, con ambos recursos completos y sin recorte.
+- QA se amplía a dos grupos y cuatro recursos (\`_1\` a \`_4\`), cada uno una sola vez; captura de ambos grupos a 390/1440 px y comprobación en ocho anchos.
+- El run \`48174198394\` corresponde al commit anterior y no se considera QA final de M2 porque no incluía la corrección del segundo grupo.
+- Siguiente paso: revisar el nuevo run y sus capturas; no cerrar M2 hasta validar ambos grupos.

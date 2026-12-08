@@ -105,3 +105,10 @@
 - La reauditoría confirma que \`_1.png\` ya contiene GV55/GV100, GV300/GV300L/GV300N y CalAmp; \`_2.png\` contiene GMT100. La repetición no es necesaria para conservar el contenido.
 - Se reemplaza el grupo de tres referencias por dos imágenes completas, sin recortes, en cuadrícula estática 2:1. Alt de la primera imagen actualizado para describir todos los modelos del compuesto.
 - Se elimina CSS de recorte y se amplía Chromium para validar conteo exacto, carga, proporción, ausencia de secuencia/scroll y capturas enfocadas.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — segundo grupo de unidades (2026-12-08)
+
+- Página 10 de la fuente HTML presenta GV300W, GV310LAU, GV58LAU y GV75W en un mismo bloque.
+- La web tenía dos \`.img-container\` consecutivos (\`_3.png\` y \`_4.png\`) que se convertían en secuencia horizontal. En móvil aparecía el aviso de deslizar y el GV75W no quedaba visible junto al compuesto.
+- Ambos recursos pasan a un segundo grupo estático \`.m2-models-overview\`, 2:1, completos y sin recorte. La misma prueba ahora valida los dos grupos de modelos.

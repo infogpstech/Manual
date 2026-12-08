@@ -153,3 +153,9 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - Corrección: dos figuras completas, \`_1.png\` y \`_2.png\`, una referencia por archivo, cuadrícula estática 2:1, ancho máximo 900 px, \`height:auto\` y \`object-fit:contain\`. Sin recortes ni secuencia horizontal.
 - QA ampliado en \`scripts/qa/m2-peripherals.cjs\`: 8 viewports, dos imágenes exactas, proporción, ausencia de scroll interno y capturas de grupo a 390/1440 px.
 - Estado: implementación realizada; QA y revisión visual posteriores pendientes.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — ampliación de corrección M2 (2026-12-08)
+
+- Se detecta el mismo patrón de scroll interno en el segundo grupo de unidades (página fuente 10): el compuesto \`_3.png\` y la unidad \`_4.png\` estaban en una secuencia horizontal.
+- Se agrupan como segundo \`.m2-models-overview\` estático. QA se amplía para verificar ambos grupos y los cuatro recursos originales, cada uno una sola vez, en ocho anchos.

@@ -295,3 +295,11 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Implementación: el grupo queda con dos imágenes completas, \`_1.png\` y \`_2.png\`, una sola referencia por recurso, en cuadrícula estática 2:1 sin recorte ni scroll.
 - QA M2 ampliado para verificar las dos imágenes, su proporción y ausencia de overflow interno/global en 8 anchos.
 - Próximo paso: ejecutar Actions, inspeccionar capturas 390/1440 y corregir cualquier diferencia demostrada antes de cerrar M2.
+
+
+### MAN-AUDIT-M1-M12-RESTART-001 — M2, segundo grupo de modelos (2026-12-08)
+
+- También se detectó scroll horizontal en el grupo GV300W/GV310LAU/GV58LAU/GV75W de la fuente p.10.
+- Se aplica la misma corrección: segundo grupo estático 2:1, dos imágenes completas, sin recortes ni secuencia.
+- QA actualizado: dos grupos, cuatro recursos originales, una referencia por archivo, ocho anchos y capturas individuales de ambos grupos.
+- Próximo paso: ejecutar el nuevo workflow y revisar las cuatro capturas focalizadas.

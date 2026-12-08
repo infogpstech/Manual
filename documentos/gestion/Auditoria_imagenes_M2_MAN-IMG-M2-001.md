@@ -71,3 +71,11 @@ Los tres avisos de M2 utilizan el triángulo rojo para precauciones sobre alimen
 - La solución conserva completos ambos archivos originales, elimina la repetición, evita el recorte y no genera \`.image-sequence\` ni scroll interno. En móvil las imágenes se reducen proporcionalmente dentro del ancho disponible.
 - Respaldo exacto antes de implementar: \`modulos/modulo2.html\` blob \`01eef5bea88d250213e8d1b5615d0d9f9b4cf60f\`; \`assets/css/style.css\` blob \`8440ad63507985c427530fa2b7a7da8f6b7d07e8\`; \`scripts/qa/m2-peripherals.cjs\` blob \`55a7abe047f2dbdc002b2c6646af208f3154b967\`.
 - QA ampliado: 8 anchos (320, 360, 390, 430, 768, 850, 1024, 1440); valida dos imágenes originales, una referencia por archivo, proporción, ausencia de secuencia/scroll interno y capturas enfocadas a 390/1440 px. Ejecución pendiente.
+
+
+## Segundo grupo de modelos GPS — reauditoría (2026-12-08)
+
+- Fuente HTML página 10: GV300W, GV310LAU, GV58LAU y GV75W aparecen como conjunto de modelos vigentes.
+- Web previa: \`m1_modelos_de_gps_y_sus_funciones_3.png\` y \`_4.png\` estaban como dos \`.img-container\` adyacentes; \`image-layout.js\` los convertía en una secuencia horizontal. En la captura de 390 px aparecía el hint «Desliza horizontalmente» y el GV75W quedaba fuera del primer campo visible; en escritorio el grupo no mostraba ambos recursos completos en el ancho del contenido.
+- Corrección: ambos recursos completos pasan a un segundo \`.m2-models-overview\` estático, misma cuadrícula 2:1; sin recortes, sin secuencia y con proporción natural.
+- QA ahora exige dos grupos, dos imágenes por grupo y una sola referencia de cada recurso \`_1.png\` a \`_4.png\`, sin scroll interno en ocho anchos.
