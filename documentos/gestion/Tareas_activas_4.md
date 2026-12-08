@@ -127,3 +127,17 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - El dispositivo acompaña el bloque introductorio; el arnés se presenta debajo del bloque 11.1, en el orden observado en PDF/Word p.1.
 - No se modificaron tabla de pines, advertencias ni recursos originales.
 - Pendiente: inspección comparativa en 390/768/1366 px y validación del flujo responsive.
+
+
+### MAN-M11-LAYOUT-005 — cierre de composición
+- QA render PASS, run 48159504758, artifact 16213064155; cuatro viewports, cuatro imágenes, cero rotas/overflow/errores.
+- PDF/Word p.1 cotejados: dispositivo junto al texto; arnés debajo del bloque 11.1. Web conserva orden y proporción.
+- HTML5/CSS conformance PASS; Code Review PASS. Cierre del alcance visual.
+- Privacidad del formulario de orden de trabajo sigue como pendiente independiente.
+
+### MAN-M10-TRACE-002 — trazabilidad de fabricantes
+- Extracción completa de PDF y Word Partes I–VII revisada desde artifact 16214746499.
+- Parte V p.82 / PDF p.66: Audi, Volkswagen, Mercedes-Benz y BMW, contexto M7.
+- Parte VI p.34 / PDF p.75: BMW, Mercedes-Benz y Porsche, contexto M9.
+- Toyota, Lexus, Mini y Seat no localizados en texto fuente. No retirar ni modificar las ampliaciones sin decisión editorial.
+- El render M10 se ajustó a páginas contextuales 66 y 75; esperar resultado del run 48160079099. No añadir imágenes de M7/M9 a M10.

@@ -115,3 +115,15 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - QA técnico del artefacto: cuatro viewports (360/390/768/1366), cuatro imágenes cargadas, cero rotas, cero overflow, cero errores JS/consola; heading sin solapamiento. Estos resultados confirman estabilidad de carga, no fidelidad de composición.
 - Privacidad pendiente independiente: `st907_orden_trabajo.webp` continúa exponiendo el formulario fuente con identificadores; no se declara resuelto.
 
+
+
+## MAN-M11-LAYOUT-005 — QA visual posterior y Code Review (2026-12-08)
+
+- Evidencia: run 48159504758, job 147807892986 SUCCESS, artifact 16213064155 (`qa-visual-render-m11-st907-35`), commit `3cab5b367a92985460f99b087b23beefb4b2b382`.
+- Comparación directa: PDF p.1 y Word p.1 muestran el dispositivo junto al texto explicativo y el arnés debajo del bloque de recomendaciones. La captura web desktop 1366 px reproduce esa secuencia: dispositivo flotado a la izquierda del texto inicial; arnés centrado después del acordeón 11.1 y antes de 11.2. En móvil 390 px, dispositivo centrado antes del texto y arnés centrado después del bloque 11.1; el orden de lectura se conserva.
+- Dimensiones DOM del dispositivo: 190×320 px (1366), 220×320 px (768), 194×320 px (390), 176×299 px (360). Arnés: 560×377 px (1366/768), 334×225 px (390), 304×205 px (360). Las imágenes conservan su proporción intrínseca y se cargan una vez.
+- QA: cuatro viewports 360/390/768/1366; cuatro imágenes cargadas, cero rotas, cero overflow, cero errores JS/consola; encabezado sin solapamiento.
+- HTML5 conformance run 48159504549 SUCCESS; CSS conformance run 48159504937 SUCCESS.
+- Code Review: PASS. Diff limitado a `modulos/modulo11.html` y reglas nuevas específicas `.m11-device-figure` / `.m11-harness-figure` en `assets/css/style.css`; no se modificaron reglas compartidas, pinout, advertencias, fuentes ni otros módulos.
+- Resultado: MAN-M11-LAYOUT-005 CERRADO para composición y presentación visual. La tarea previa MAN-M11-LAYOUT-004 se conserva como antecedente corregido; su interpretación de fuente no se reutiliza.
+- Pendiente independiente: privacidad de `st907_orden_trabajo.webp`; el recurso público sigue mostrando un formulario completado y no se ha confirmado si los datos son ficticios.

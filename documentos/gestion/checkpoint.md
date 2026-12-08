@@ -1750,3 +1750,12 @@
 - `visual-m10.cjs` deja de renderizar el conjunto ajeno 66–73/94–98 y ahora captura p.66 y p.75 como contextos de fabricante, identificados expresamente como referencias de M7/M9, no como fuente exclusiva de M10.
 - La web M10 permanece en tres acordeones, sin imágenes ni tablas. No se insertan recursos de M7/M9 ni se eliminan apartados sin decisión editorial.
 - QA render actualizado pendiente; después se documentará la inspección visual de 360/390/768/1366 px.
+
+
+## Checkpoint MAN-M11-LAYOUT-005 — cierre visual (2026-12-08)
+
+- Commit productivo: `3cab5b367a92985460f99b087b23beefb4b2b382`.
+- QA render M11 run 48159504758 / artifact 16213064155: PASS en 360/390/768/1366 px; cuatro imágenes, cero rotas, cero overflow y cero errores JS/consola.
+- Comparación visual PDF/Word p.1: dispositivo junto al texto inicial y arnés debajo del bloque explicativo. Web reproduce el orden en escritorio y móvil; proporción de recursos conservada.
+- HTML5 run 48159504549 PASS; CSS conformance run 48159504937 PASS; Code Review PASS, alcance limitado a HTML M11 y CSS específico.
+- MAN-M11-LAYOUT-005 cerrado para composición. Privacidad del formulario rellenado sigue abierta.

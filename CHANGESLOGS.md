@@ -97,3 +97,15 @@
 - `scripts/qa/visual-m10.cjs`: SOURCE_PAGES ajustado de 66–73/94–98 a 66 y 75, las dos páginas con menciones contextuales de fabricantes localizadas en la extracción completa.
 - El reporte JSON/TXT ahora identifica explícitamente que p.66 pertenece al contexto VAG de M7 y p.75 al contexto de alta gama de M9; no se presentan como fuente exclusiva de M10.
 - No se modificó `modulos/modulo10.html`, imágenes ni estilos. Render actualizado pendiente.
+
+
+## 2026-12-08 — MAN-M11-LAYOUT-005 / cierre visual
+- M11: cotejo PDF/Word p.1 con web en 360/390/768/1366 px; dispositivo junto al texto y arnés debajo del bloque 11.1.
+- QA render run 48159504758 artifact 16213064155 PASS: cuatro imágenes cargadas, cero rotas/overflow/errores. HTML5/CSS conformance PASS y Code Review PASS.
+- Composición M11 cerrada. Privacidad del formulario rellenado permanece abierta.
+
+## 2026-12-08 — MAN-M10-TRACE-002 / trazabilidad de fabricantes
+- Extracción completa de PDF/Word ejecutada con éxito (run 48157394134, artifact 16214746499).
+- Se confirmó contexto VAG en Parte V p.82/PDF p.66 y contexto BMW/Mercedes/Porsche en Parte VI p.34/PDF p.75. Toyota/Lexus/Mini/Seat no localizados en texto fuente.
+- El contenido M10 permanece sin cambios; se ajustó el script QA para renderizar las páginas contextuales 66 y 75 y evitar asignar páginas de M3/M7 como fuente directa.
+- QA M10 actualizado pendiente de resultado.

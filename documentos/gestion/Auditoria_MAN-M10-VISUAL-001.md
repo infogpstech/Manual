@@ -108,3 +108,16 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - M10 web: tres acordeones (VAG, Toyota/Lexus, BMW/Mini), sin imágenes ni tablas. Render en cuatro viewports PASS, cero overflow/roturas/errores.
 - Siguiente método: extraer texto de todos los Word/PDF fuente y generar índice con número de página, método de OCR, tablas y medios. Buscar términos de fabricante y cotejar página antes de cambiar M10.
 - Estado: fuente exacta M10 NO LOCALIZADA; sin cambios de contenido hasta obtener evidencia.
+
+
+## MAN-M10-TRACE-002 — cotejo exhaustivo de texto y contexto visual (2026-12-08)
+
+- Fuente de extracción: workflow `Extraccion de fuentes del manual`, run 48157394134 SUCCESS; artifact `fuentes-texto-trazabilidad`, ID 16214746499. Incluye texto extraído de Manual Borrador.pdf y Word Partes I–VII, con índice de imágenes y coincidencias Word→HTML.
+- Hallazgos textuales confirmados:
+  - Parte V, párrafo 82 y PDF p.66: menciona Audi, Volkswagen, Mercedes-Benz y BMW en el contexto de bomba de combustible con alimentación temporizada. El procedimiento detallado y sus figuras pertenecen al bloque de instalación/corte de M7; no constituyen una sección independiente M10.
+  - Parte VI, párrafo 34 y PDF p.75: menciona BMW, Mercedes-Benz y Porsche dentro de una precaución general para vehículos de alta gama/exóticos cuando no existe un método de bloqueo comprobado; el contexto pertenece a M9.
+  - No se localizaron Toyota, Lexus, Mini ni Seat en el texto de las Partes I–VII ni en la extracción textual del PDF completo. Seat solo aparece en el encabezado web «Grupo VAG (Volkswagen, Audi, Seat)», sin mención fuente localizada.
+- Implicación editorial: los apartados M10.1–10.3 son ampliaciones precautorias de la web; solo Audi/VW/BMW tienen menciones fuente relacionadas, pero en otros módulos y contextos. Toyota/Lexus, Mini y Seat no tienen respaldo textual localizado. No retirar ni reescribir sin decisión editorial; conservar su carácter de precaución general y no presentarlos como procedimientos OEM.
+- Cotejo visual: el artefacto anterior 16212423284 capturó páginas 66–73 y 94–98, que mezclan material de M7/M3 y no prueban omisiones gráficas de M10. El HTML M10 contiene tres acordeones de texto, sin imágenes ni tablas. Las capturas mobile 390 y desktop 1366 muestran tarjetas legibles, secuencia coherente y sin overflow. No se identifican figuras de M10 que deban añadirse; no duplicar diagramas de M7/M9.
+- Corrección auxiliar: `scripts/qa/visual-m10.cjs` se actualizó para renderizar únicamente páginas contextuales 66 y 75, y rotularlas como referencias cruzadas de M7/M9, no como páginas fuente exclusivas de M10. Run actualizado 48160079099 en ejecución al registrar esta nota; completar evidencia y resultado en la siguiente actualización.
+- Estado: paridad gráfica M10 sin omisiones identificables; trazabilidad de las ampliaciones por marca parcialmente no sustentada y requiere decisión editorial. No se modificó el contenido productivo de M10.
