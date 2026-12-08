@@ -14,3 +14,15 @@
 - **Siguiente paso:** completar cotejo imagen por imagen de M7 y sus iconos; registrar todos los hallazgos restantes. Después continuar M8. No modificar código durante auditoría visual.
 - **Commits:** checkpoint actualizado en cada commit.
 - **Rama protegida `main`:** sin modificaciones.
+
+
+## Continuidad de auditoría — verificación de HEAD y evidencia M7 (2026-12-08)
+
+- **HEAD verificado antes de este checkpoint:** `b42746f618f4fabc6198349a055cc841c0329c21`; commit `docs(m7): registrar EPC y expectativa de QA`. El blob de `checkpoint.md` seguía siendo `1e26bdae115eff0c5ce496d9b31f121226b0c9d3`, sin actualizarse en ese commit; se corrige ahora la continuidad documental.
+- **Plan operativo:** la migración documental precede a la verificación de imágenes módulo por módulo. M7 se encuentra en la etapa de verificación de imágenes posterior a la migración registrada; no se reinicia la migración ni se modifica código durante esta auditoría.
+- **Fuentes PDF:** páginas 63–74 renderizadas e inspeccionadas mediante `fetch_file(encoding="base64")`; hashes y método reproducible registrados en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- **Evidencia adicional:** M7-IMG-003 confirmado (EPC gráfico no referenciado en M7 aunque `EPC_CHECK.png` existe); M7-IMG-005 agregado por posible triángulo amarillo omitido en p.70. Fotografía del cable mecánico y diagrama de relé de p.70 identificados en sus recursos web.
+- **Limitación:** no se obtuvo captura renderizada del sitio en escritorio/móvil ni render Word en esta sesión; no se declara paridad visual completa. Las dimensiones de presentación y los viewports de esta comparación quedan no disponibles.
+- **Estado de M7:** cotejo de las 52 imágenes aún parcial; QR: cinco contextos convertidos y un reproductor Sleep Mode preexistente, cuatro IDs únicos; reproducción real Play/audio/video pendiente Beta.
+- **Siguiente paso:** completar el mapeo individual de imágenes e iconos restantes de M7, conseguir capturas renderizadas de la web y cotejar el DOCX aplicable; registrar los hallazgos sin corregir el manual. Después continuar M8.
+- **Rama protegida `main`:** sin modificaciones.

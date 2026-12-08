@@ -11486,3 +11486,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — hallazgos M7 EPC y expectativa QA de videos
 - M7: la fuente p.66 muestra EPC junto al testigo de motor; la web solo incluye el texto EPC y la imagen del testigo motor. Posible omisión gráfica registrada como BLK-009.
 - El test de videos espera cuatro iframes, pero M7 conserva seis contextos válidos (cinco QR + Sleep Mode) y cuatro IDs únicos. Registrar corrección de la expectativa del test (BLK-010); no eliminar reproductores.
+
+
+## 2026-12-08 — continuidad de auditoría visual M7
+- Se registró evidencia de render directo de las páginas fuente PDF 63–74 y sus SHA en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- Se confirmó la brecha gráfica EPC en M7: el recurso `EPC_CHECK.png` existe, pero no está referenciado en `modulo7.html`; se mantiene M7-IMG-003.
+- Se agregó M7-IMG-005 por posible omisión del triángulo amarillo de p.70; requiere cotejo Word y captura web antes de cualquier corrección.
+- Se verificaron a nivel de archivo la fotografía de cable mecánico y el diagrama de relé de p.70. No se certificó presentación renderizada del sitio.
+- Sin cambios productivos. Checkpoint incluido en este commit.

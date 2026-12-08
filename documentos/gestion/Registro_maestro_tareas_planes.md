@@ -1278,3 +1278,12 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Fuente visual p.66 muestra EPC junto al testigo del motor; web menciona EPC en texto y presenta el testigo del motor, pero no se localiza recurso gráfico EPC independiente. Hallazgo BLK-009.
 - El QA automatizado exige cuatro iframes; el estado aceptado documenta seis contextos (cinco QR convertidos + Sleep Mode) y cuatro IDs únicos. Registrar ajuste del test, no eliminar reproductores. BLK-010.
 - Auditoría M7 continúa abierta; sin cambios productivos.
+
+
+## Complemento de evidencia — MAN-IMG-M7-001 (2026-12-08)
+
+- La inspección visual directa de las páginas PDF 63–74 quedó documentada con hashes en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`. El render de la fuente se obtuvo mediante `fetch_file(encoding="base64")`; no se obtuvo captura renderizada del sitio ni del DOCX en esta sesión, por lo que no se declara equivalencia visual completa.
+- M7-IMG-003: se confirma que p.66 contiene EPC gráfico; M7 usa `m7_testigo_motor.webp` y texto EPC, pero no referencia `assets/images/EPC_CHECK.png`, recurso que sí existe en el repositorio.
+- M7-IMG-005: posible omisión del triángulo amarillo mostrado en p.70 junto al diagrama de relé. M7 tiene dos referencias amarillas a `m7_advertencia_circuito.png` en los bloques posteriores de motocicletas; el bloque del cable mecánico/diagrama alrededor de la línea 643 no presenta una referencia amarilla adyacente. Confirmar con DOCX y captura web antes de corregir.
+- Correspondencias de contenido verificadas a nivel de archivo: fotografía del cable mecánico p.70 ↔ `m7_bloqueo_arranque_cable_mecanico.png`; diagrama de relé p.70 ↔ `m7_rele_ignicion_bobina_diagrama.png`. Su tamaño/posición renderizados permanecen sin medir.
+- No se modificó HTML, CSS, JavaScript ni recursos. La verificación de M7 continúa; después sigue M8.

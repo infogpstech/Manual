@@ -108,3 +108,53 @@ La página visual fuente 66 muestra el indicador EPC en dos ubicaciones junto al
 ### Hallazgo M7-IMG-004 — prueba automatizada de embeds con expectativa obsoleta
 
 El job de QA espera cuatro iframes exactos; la auditoría histórica MAN-M7-QR-VIDEO-EMBED-001 y el código actual documentan seis: cinco contextos QR convertidos y el reproductor Sleep Mode preexistente. Cuatro IDs únicos, con repeticiones contextuales válidas. Registrar la necesidad de actualizar el criterio del test en la fase de QA, sin eliminar reproductores ni alterar el código productivo durante esta auditoría.
+
+
+## Inspección visual directa complementaria — páginas 63–74 (2026-12-08)
+
+### Método y alcance de la sesión
+
+Se recuperaron las páginas PNG originales mediante `fetch_file` con `encoding: "base64"` y se visualizaron directamente. Este método evitó la limitación de las rutas binarias de GitHub Fetch. También se visualizaron recursos individuales del repositorio y se cotejaron sus referencias en `modulos/modulo7.html`.
+
+Páginas fuente renderizadas e inspeccionadas:
+- p.63 `manual063.png` — SHA `27e14484bb9383c1d6f8f8c67bfb1682bdc0c05a`.
+- p.64 `manual064.png` — SHA `687080bfa0b70413167c8671508df47cae0571ce`.
+- p.65 `manual065.png` — SHA `8a55dbf9055c26be89a3a30d34536201a7f6e586`.
+- p.66 `manual066.png` — SHA `07a72da98dbe0a8b5b3a9f5ea20239a7481f1685`.
+- p.67 `manual067.png` — SHA `5db714290ca4592b1e8e80b1bc97a5e302600668`.
+- p.68 `manual068.png` — SHA `c08630aac2c0cc8a7e78b7e112b855a77b4fd7c4`.
+- p.69 `manual069.png` — SHA `439fd89a82d0d69c3ee4e7160bd72690110a49f5`.
+- p.70 `manual070.png` — SHA `68c4e396a454cd552bee15316b2a07e4406025f3`.
+- p.71 `manual071.png` — SHA `ada6850378a9718b73691422cff275cde822d124`.
+- p.72 `manual072.png` — SHA `2e7d5df5b487bb494e3c7adb6f8f6e2fc6ebeba6`.
+- p.73 `manual073.png` — SHA `b70fc148528f91c99000d4e4bb2e45906589eccc`.
+- p.74 `manual074.png` — SHA `49e2e04657bddba0513e1d2ab569fb917c5ba8b5`.
+
+La revisión permitió localizar diagramas de relé, fusileras, arneses, ejemplos de motocicletas, cinco contextos QR documentados históricamente, iconos Lock/Unlock, EPC y triángulos de advertencia. Esta inspección de las fuentes no sustituye la captura renderizada del módulo web. No se obtuvo en esta sesión una captura del navegador para escritorio/móvil ni el render correspondiente del DOCX; por ello no se declara paridad visual completa y esos datos quedan como no disponibles.
+
+### Correspondencias de recursos verificadas a nivel de archivo
+
+- La fotografía fuente de p.70 del cable mecánico coincide en contenido con `assets/images/m7_bloqueo_arranque_cable_mecanico.png` (SHA `687f6dab750439c502a5f1d8bb95a07677848bc0`), referenciada en M7 alrededor de la línea 643. La ubicación y escala renderizadas en web siguen pendientes de captura.
+- El diagrama de relé de p.70 coincide en contenido con `assets/images/m7_rele_ignicion_bobina_diagrama.png` (SHA `0c87c205c0b7c7900fae9b45428d3ebf884bd364`). La presentación renderizada sigue pendiente.
+- `assets/images/m7_advertencia_circuito.png` (SHA `7bf02631e95bf3f79c3cb17e78051ed12fab71b8`) es un triángulo amarillo. En M7 se referencia dos veces, alrededor de las líneas 650 y 653.
+- `assets/images/warning_icon.png` (SHA `31a64c3601f644cda91b3b2b2358d28c7f5de32e`) es amarillo; `assets/images/warning_icon1.png` (SHA `fe1e9f005f0c9e44abd81290afbd5bfae349ae30`) es rojo. El recurso rojo de la línea 34 acompaña una advertencia técnica general; no se contabiliza como sustituto automático de los triángulos amarillos de la fuente.
+
+### M7-IMG-003 — EPC: confirmación del recurso no incorporado
+
+La p.66 (`manual066.png`) contiene dos referencias visuales EPC: una etiqueta EPC y otra junto al símbolo de avería del motor. En M7, alrededor de las líneas 599–601, se encuentra `m7_testigo_motor.webp` (SHA `96effad4fee578dc9abc95b58b71b97d71468da2`) y la mención textual EPC, pero no una imagen EPC independiente. El recurso `assets/images/EPC_CHECK.png` sí existe (SHA `611ba93b95f1ba3e7086ea00b5059d7ac1826f16`), aunque no está referenciado en `modulos/modulo7.html`. Se confirma la brecha de representación gráfica ya registrada; no se modifica el HTML durante la auditoría.
+
+### M7-IMG-005 — posible omisión de triángulo amarillo en el contexto de p.70
+
+- **Módulo/apartado:** M7, bloque de relé y referencia de cable mecánico.
+- **Fuente:** PDF, p.70, `manual070.png`; triángulo amarillo situado debajo del diagrama de relé.
+- **Web:** `modulos/modulo7.html`, bloque de cable mecánico/diagrama alrededor de la línea 643.
+- **Recursos:** `m7_advertencia_circuito.png` (amarillo; dos referencias en M7, líneas aproximadas 650 y 653); `warning_icon1.png` (rojo; línea 34, en un bloque distinto).
+- **Descripción:** la fuente p.70 muestra un triángulo amarillo junto al diagrama de relé. En el bloque web que contiene la fotografía del cable mecánico y el diagrama no se localiza una referencia amarilla adyacente. Las dos referencias amarillas encontradas aparecen posteriormente, en los bloques de motocicletas. El icono rojo general de la línea 34 tiene otro color y contexto, por lo que no se considera equivalencia.
+- **Dimensiones fuente/web, relación de aspecto renderizada, márgenes y viewport:** no disponibles; no se obtuvo captura del navegador.
+- **Impacto/clasificación:** posible omisión de iconografía de advertencia; requiere confirmar la correspondencia exacta con el fragmento Word y la captura web antes de corregir.
+- **Recomendación para fase posterior:** verificar la figura/advertencia de p.70 en el DOCX y la vista web; si se confirma la omisión, recuperar el triángulo amarillo en el contexto original, sin alterar el significado del bloque.
+- **Estado:** hallazgo abierto; sin cambios productivos.
+
+### Límites de esta actualización
+
+El cotejo figura por figura de las 52 imágenes no está terminado. Se registran únicamente las correspondencias y diferencias respaldadas por las páginas fuente renderizadas, los archivos visualizados y las referencias HTML inspeccionadas. La secuencia siguiente es completar el mapeo individual restante de M7, obtener capturas web a viewports de escritorio y móvil, cotejar el DOCX aplicable y después continuar con M8. Los cinco contextos QR y los seis iframes (cinco QR más Sleep Mode) se mantienen conforme a la rectificación histórica; la reproducción real continúa pendiente de Beta.
