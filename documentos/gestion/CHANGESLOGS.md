@@ -12002,3 +12002,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - M8 y M9: Chromium PASS en siete viewports; iconos visibles con proporción natural, acordeones expandidos, sin overflow.
 - M11: Chromium PASS en cuatro viewports; tres imágenes cargadas, dos de hardware y una de formulario diferenciada; tabla de pines y registro R2 validados.
+
+## 2026-12-08 — auditoría M5
+
+- Revisión M5 contra manual.html páginas 20 y 36–39.
+- Confirmado inventario de 29 elementos img / 26 rutas únicas y correspondencia de herramientas y figura coaxial/fibra óptica.
+- Registrado MAN-M5-CONT-001: texto de desmontaje de páginas 38–39 permanece en M5 mientras las imágenes de procedimiento fueron reubicadas en M6; el texto no se encontró en M6.
+- QA responsive general falló en workflow 48130173808 (149 ejecuciones, 84 incidencias); no se declara cierre de QA M5.
+- Actualizados auditoría M5, tareas activas y checkpoint. No se modificó contenido productivo.
