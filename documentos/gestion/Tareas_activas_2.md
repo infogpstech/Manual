@@ -29,6 +29,7 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Respaldo CSS: blob `28e127eac429437d2aac311391b0f278874a5e47`.
 - Implementación: figura de herramientas `m2_prevencion_de_corto_circuito_11.png` alineada a la derecha; detalle `_12.png` trasladado junto a Inspección Visual y alineado a la izquierda; secuencia `_13.png` ubicada después de Aplicación de Fuerza; figura `_15.png` junto a Desconexión de Periféricos; secuencia `_16.png` junto a Almacenamiento de piezas.
 - Orden DOM de figuras conservado: 11 → 12 → 13 → 15 → 16. Los recursos no se sustituyeron ni eliminaron.
+- Verificación estática 2026-12-08: los ocho recursos referenciados existen. `warning_icon.png` (amarillo) acompaña «Importante» y `warning_icon1.png` (rojo) acompaña «PRECAUCIÓN»; ambos usan `alt=""` de forma intencional porque el texto contiguo comunica el significado.
 - Responsive: reglas específicas apilan las figuras flotantes y amplían las secuencias al ancho disponible hasta 850 px; las secuencias no usan carrusel ni scroll horizontal.
 - Verificación estática: 8 imágenes antes/después; referencias de los cinco recursos intervenidos una vez cada una; 54 etiquetas `li` abiertas/cerradas; 25 `div` abiertos/cerrados.
 - Commits: módulo `15d3ddaf359050a45ba05ab781d3b416eb61d022`; CSS `cbeae0058ccb6a57c0b8cf8010a696c0d51c2db6`.
