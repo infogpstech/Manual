@@ -14594,3 +14594,12 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [x] Capturas móvil 390 px y escritorio 1440 px inspeccionadas.
 - Evidencia: run `48131318690`, artifact `qa-m6-visual-430`, ID `16199247726`.
 - Alcance puntual cerrado; auditoría integral de M6 sigue abierta.
+
+## MAN-M7-VISUAL-001 — revalidación renderizada y geometría pendiente (2026-12-08)
+
+- [x] Captura de ocho viewports (320/360/390/430/768/850/1024/1440 px).
+- [x] 59 imágenes cargadas; cero rotas, alt ausentes y overflow.
+- [x] EPC inline, figuras Volvo/Z125 y proporción del icono de advertencia verificados.
+- [ ] Verificar tres grupos 4/2/4: fila horizontal en escritorio, apilado vertical hasta 850 px, orden y hint.
+- [ ] Comparar PNG y WEBP de fotografía física Ford contra la fuente; no eliminar sin evidencia.
+- Evidencia: run `48131318690`, artifact `qa-rendered-m7-430`, ID `16200122627`. La auditoría visual integral M7 permanece abierta.

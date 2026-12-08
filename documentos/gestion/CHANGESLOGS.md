@@ -11933,3 +11933,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Añadida y verificada la figura del botón de pánico de página 104 en M6.
 - Chromium PASS en siete viewports; siete imágenes, cero rotas/alt ausentes/overflow; capturas móvil y escritorio revisadas.
+
+## 2026-12-08 — MAN-M7-VISUAL-001 / QA geométrico
+
+- Capturas M7 de ocho viewports; 59 imágenes, cero rotas/alt ausentes/overflow.
+- Añadidas aserciones al workflow para verificar tres grupos de figuras (4/2/4), horizontal en escritorio y vertical en móvil/tablet, orden y hint responsive.
+- Se conserva sin decisión la posible duplicación entre PNG y WEBP de fusilera Ford; no se eliminan recursos sin cotejo visual.

@@ -419,3 +419,12 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - El HTML actual conserva dos recursos físicos de fusilera con nombres/extensiones distintos: `ford-territory-2025-fusilera-fisica.png` y `ford-territory-2025-fusilera-fisica.webp`. No se confirma que sean duplicados visuales; no eliminar ninguno hasta comparar los archivos fuente. La captura anterior cuenta una referencia WEBP con la clase QA dedicada.
 - La iconografía de riesgo ya cumple la regla: la precaución de positivo constante/picos de tensión utiliza `warning_icon1.png` rojo; la advertencia de variación de motocicletas utiliza `m7_advertencia_circuito.png` amarillo. No requiere sustitución.
 - La ausencia de grupos en el render 397 (`m7ImageSequences=0`) se corrigió envolviendo tres secuencias accesibles en el HTML. La validación de responsive y teclado está en curso en run 402; no cerrar M7-IMG-001 hasta su resultado.
+
+## Captura renderizada M7 y refuerzo de QA geométrico — 2026-12-08
+
+- Run `48131318690`, job `M7 · capturas renderizadas focalizadas`, artifact `qa-rendered-m7-430`, ID `16200122627`.
+- Ocho viewports: 320, 360, 390, 430, 768, 850, 1024 y 1440 px. La captura registra 59 imágenes, cero rotas, cero alt ausentes y cero overflow horizontal; los EPC inline cargan a 19 × 19 px, los dos recursos Volvo y la figura Z125 están presentes, y el triángulo de advertencia conserva proporción natural.
+- El HTML presenta tres secuencias M7 con 4, 2 y 4 figuras, respectivamente. CSS define fila horizontal en escritorio y apilado vertical hasta 850 px. Se amplía el job de captura para comprobar geometría real: cantidad de figuras por grupo, dirección flex, orden/filas y visibilidad del hint por viewport. La nueva aserción debe pasar en la siguiente ejecución antes de cerrar M7-IMG-001.
+- M7-IMG-009: se conserva la fotografía física PNG en el ejemplo Ford y la referencia WEBP posterior; son archivos distintos y no se ha demostrado que sean duplicados visuales. No eliminar hasta comparar ambos recursos y la fuente.
+- M7-IMG-010: semántica de advertencias ya correcta: rojo junto a la precaución sobre positivo constante/picos; amarillo para la variación de sistemas de motocicleta.
+- Capturas inspeccionadas: móvil 390 px y escritorio 1440 px. La auditoría visual completa de M7 continúa abierta.

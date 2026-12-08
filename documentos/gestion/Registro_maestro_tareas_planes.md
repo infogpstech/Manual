@@ -1571,3 +1571,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Artifact `16199247726`: Chromium PASS en siete viewports, 7 imágenes, cero rotas/alt ausentes/overflow; figura de botón de pánico correctamente ubicada.
 - Capturas 390 px y 1440 px revisadas; tarea cerrada.
+
+### MAN-M7-VISUAL-001 — refuerzo de QA de secuencias (2026-12-08)
+
+- Captura actual: run `48131318690`, artifact `16200122627`; 8 viewports, 59 imágenes, cero rotas/alt ausentes/overflow.
+- El job M7 ahora medirá las tres secuencias (4/2/4), dirección flex según breakpoint, orden vertical/horizontal y hint.
+- Pendiente ejecutar la nueva aserción y comparar las dos fotos físicas Ford (PNG/WEBP) antes de concluir si hay duplicación.

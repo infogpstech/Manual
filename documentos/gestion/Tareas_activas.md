@@ -54,3 +54,10 @@
 - Estado: completado. QA Chromium PASS en siete viewports; artifact `qa-m6-visual-430`, ID `16199247726`.
 - Siete imágenes cargadas; cero rotas/alt ausentes/overflow; figura fuente de página 104 ubicada en el bloque correcto; warning icon proporcional.
 - Capturas 390 px y 1440 px revisadas.
+
+## MAN-M7-VISUAL-001 — auditoría renderizada y secuencias de figuras
+- Estado: auditoría de fuente y recuperación de brechas implementada; validación geométrica responsive pendiente.
+- Captura actual: run `48131318690`, artifact `qa-rendered-m7-430`, ID `16200122627`; ocho viewports, 59 imágenes, cero rotas/alt ausentes/overflow; EPC inline, figuras Volvo/Z125 y warning icon con proporción correcta.
+- Tres grupos de imágenes contienen 4/2/4 figuras. Se amplió el job de Chromium para comprobar fila horizontal en escritorio, apilado vertical hasta 850 px, orden de imágenes y hints.
+- Pendiente: ejecutar el nuevo test, revisar ambos archivos de fotografía física Ford antes de decidir si existe duplicación y completar cotejo de todas las páginas fuente.
+- Auditoría: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.

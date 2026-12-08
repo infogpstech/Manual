@@ -972,3 +972,11 @@
 - Siete imágenes cargadas, cero rotas, alt ausentes u overflow; botón de pánico en la ubicación prevista y con texto alternativo.
 - Advertencias sin deformación; capturas móvil 390 px y escritorio 1440 px revisadas.
 - MAN-M6-VISUAL-001 cerrada. QA general M5 sigue pendiente de resultado.
+
+## MAN-M7-VISUAL-001 — captura renderizada y QA geométrico (2026-12-08)
+
+- Run `48131318690`, artifact `qa-rendered-m7-430`, ID `16200122627`.
+- Ocho viewports (320–1440); 59 imágenes, cero rotas/alt ausentes/overflow; EPC inline 19×19; figuras Volvo/Z125 presentes; advertencia 34×37 con proporción correcta.
+- Tres secuencias HTML de 4/2/4 figuras. Se agregó al workflow la comprobación geométrica de orientación/orden/hints por viewport; re-ejecución pendiente.
+- M7-IMG-009 sigue sin decisión sobre la posible equivalencia visual entre dos archivos de fotografía física Ford; conservar ambos hasta cotejo. M7-IMG-010 ya cumple la semántica rojo/amarillo.
+- Auditoría integral M7 abierta.
