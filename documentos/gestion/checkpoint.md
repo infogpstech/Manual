@@ -2275,3 +2275,14 @@
 - `main` permanece intacta; todos los cambios se aplicaron a `redesign/manual-ux-2026-11-30`.
 
 - Changelog de cierre M2 actualizado en `79e70ece3f60884b650e9818d35ae1287562c93f`; comenzar M3 desde el checkpoint de pendientes ya existente.
+
+
+## Checkpoint MAN-M3-VIS-010 — implementación de orden y composición (2026-12-08)
+- Fuente visual inspeccionada: `manual030.png`, `manual031.png`, `manual033.png`, `manual034.png` y `manual035.png`.
+- HTML M3 commit `0d851abdcddc71ebb08cbee1dd1a6c14b3aee9c2`; CSS commit `556a2391b9d6652488d362dd29d193aed8c45874`.
+- Página 30: las cuatro figuras interiores _16–_19 ahora se organizan en una cuadrícula 2×2, conservando el orden y sin carrusel/scroll.
+- Página 31: las vistas exteriores _21/_22 pasan a una pila vertical que coincide con la fuente; se elimina la indicación de deslizar horizontalmente.
+- Página 33: diagramas de serie/paralelo en dos columnas de escritorio y una columna en móvil; el compuesto _8 de las dos fotos de baterías se referencia una sola vez, sin duplicación ni recortes falsos.
+- Página 34: secuencia DOM corregida a tablero → adaptador 12/24 V → toma de corriente → probador (luz tenue/intensa); tablero ocupa fila completa, adaptador/toma comparten fila y el probador se presenta como pareja. El relé permanece bajo su encabezado propio.
+- Se corrigió `scripts/integrar_infografia_m3.py` en commit `512203920cf30989f407cbc295bfc3b500a42d7e`: ahora acepta las tres capas CSS existentes (base, móvil y límite global) sin bloquear por conteo legítimo. La extracción de fuentes está ejecutándose en run `48190565031`; etapa de auditoría DOCX/PDF en curso.
+- QA responsive M3 pendiente después de estos cambios; M3 no está cerrado. Las dos fotografías de recepción p.23 y el par de probador p.34 siguen usando recortes SVG de páginas fuente hasta recuperar/confirmar medios originales.
