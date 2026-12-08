@@ -612,3 +612,13 @@
 - Plan: crear tres regiones accesibles con `aria-label`, validar 3 grupos y su respuesta por viewport; además retirar foto física Ford duplicada y aplicar triángulo rojo en la precaución eléctrica.
 - Auditoría/plan: addendum en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
 - Implementación y captura QA pendientes.
+
+
+## MAN-M7-IMG-001/010 — implementación de distribución e iconografía (2026-12-08)
+
+- Se modificó `modulos/modulo7.html`: tres grupos accesibles de imágenes (4 elementos de relés generales, 2 de Mitsubishi L200 y 4 de Kill Switch/empalmes) con orden documental conservado; el CSS mantiene fila horizontal en escritorio y apilado vertical en ≤850 px.
+- La composición Ford `ford-territory-2025-rele-encendido-ry02.png` aparece una vez, sin las dos WEBP antiguas, y la fotografía física `ford-territory-2025-fusilera-fisica.webp` aparece una sola vez; se conserva sin duplicar.
+- La precaución sobre positivo constante/picos de tensión ahora usa el triángulo rojo `warning_icon1.png`; la advertencia de variación entre motocicletas permanece amarilla.
+- Se actualizó `scripts/qa/visual-manual.cjs` para verificar 3 grupos, layout responsive M7 (fila en escritorio, columna en móvil), inventario Ford y semántica de color.
+- Respaldos: M7 HTML `dd3170f227c27d091edf7bc314ff52ee61f77d06`; QA `18f5f18f814bae3ba3a5378caf6227c8cb18be54`.
+- Captura M7 posterior y QA responsive pendientes.

@@ -78,7 +78,8 @@
        </li>
       </ul>
      </div>
-     <div class="img-container">
+     <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: identificación y componentes de relés" tabindex="0">
+<div class="img-container">
       <img src="../assets/images/m2_configuracion_del_relee_1.png" alt="Relé automotriz Bosch con numeración y diagrama de sus terminales impreso en la carcasa."/>
      </div>
      <div class="img-container">
@@ -86,6 +87,8 @@
      </div>
 <figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_carcasa_sellada.png" alt="Relé automotriz de carcasa sellada, mostrado en la sección fuente sobre relés de 12 V o 24 V." loading="lazy" decoding="async"/><figcaption>Ejemplo físico de relé incluido en la fuente. La tensión y la disposición de terminales deben confirmarse en el marcado del componente.</figcaption></figure>
 <figure class="img-container m7-source-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>La fuente muestra dos relés con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique siempre el marcado y diagrama del relé específico.</figcaption></figure>
+</div>
+<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
      <div class="text-block">
       <h2>Configuración básica para corte de ignición</h2>
       <p>La siguiente configuración corresponde al procedimiento general y se utiliza en muchos vehículos cuya arquitectura eléctrica coincide con este esquema. Puede emplearse para interrumpir la alimentación de ignición o de la bomba de combustible, siempre que el circuito y el tipo de señal hayan sido identificados para el vehículo atendido. No debe asumirse como una conexión universal: existen modelos que requieren una configuración distinta, como el caso particular de la Mitsubishi L200 GL 2025 con encendido de llave que se explica más adelante.</p>
@@ -142,12 +145,15 @@
       <h3>Configuración especial: Mitsubishi L200 GL 2025 con encendido de llave</h3>
       <p>En algunos modelos es necesario modificar la configuración del relé según las características del circuito de ignición. Como caso particular se presenta la Mitsubishi L200 GL modelo 2025 con encendido de llave, donde la señal que llega al switch de encendido corresponde a una señal negativa. Debido a esta característica, no se realiza el puente entre los pines 30 y 86. Esta variante no debe generalizarse a otras versiones, años o modelos de L200.</p>
       <p>En esta configuración particular, los pines 85 y 30 ya no comparten un puente; por ello, la alimentación de la bobina debe ser independiente, recomendablemente mediante un positivo constante, según el diagrama representado. También cambia la disposición de las conexiones de 30 y 87a respecto de la configuración general. Identifique y señalice correctamente la línea que proviene del switch y la que continúa hacia el circuito de arranque para evitar invertirlas. Para distinguirlas, retire parcialmente el aislante y marque únicamente un conductor, preferentemente el correspondiente al pin 30.</p>
-      <div class="img-container">
+      <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: configuración especial de relé Mitsubishi L200" tabindex="0">
+<div class="img-container">
        <img src="../assets/images/m2_configuracion_del_relee_5.png" alt="Diagrama de la configuración especial del relé para Mitsubishi L200 GL 2025 con encendido de llave." loading="lazy" decoding="async"/>
       </div>
       <div class="img-container">
        <img src="../assets/images/m2_configuracion_del_relee_4.png" alt="Ejemplo físico de un relé y su cableado correspondiente a la configuración especial documentada para Mitsubishi L200 2025." loading="lazy" decoding="async"/>
       </div>
+</div>
+<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
       <p><strong>Importante:</strong> esta ilustración representa el caso específico de la Mitsubishi L200 GL 2025 con encendido de llave. Antes de aplicarlo, confirme que el vehículo corresponde a esa versión y que el cableado coincide con el diagrama correspondiente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
       <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_probador_linea_brillo_alto.png" alt="Probador de línea encendido durante una comprobación sobre el cableado del vehículo." loading="lazy" decoding="async"/><figcaption>Referencia visual de la comprobación del brillo del probador de línea descrita en la fuente.</figcaption></figure>
@@ -180,7 +186,8 @@
      En algunos modelos de motocicletas, el apagado se realiza enviando un pulso negativo al botón corta corriente, o a la bobina de alta, cabe aclarar que, si bien el apagado podría funcionar sin el relay, se recomienda utilizar el relay para aislar la señal de GPS y la del apagado de la moto, de lo contrario podría ocurrir apagados inesperados.
      A continuación, una configuración sobre el caso de motos con apagado con negativo
      </div>
-     <figure class="img-container m7-source-figure">
+     <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: sistema Kill Switch y empalmes de motocicleta" tabindex="0">
+<figure class="img-container m7-source-figure">
       <img src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho del manillar de una motocicleta con el interruptor Kill Switch identificado." loading="lazy" decoding="async"/>
       <figcaption>Referencia visual del Kill Switch en el mando derecho. La función y los conductores deben confirmarse con el diagrama de la motocicleta atendida.</figcaption>
      </figure>
@@ -194,6 +201,8 @@
      <div class="img-container">
       <img src="../assets/images/m2_empalmes_2.png" alt="Interruptor corta corriente de motocicleta integrado en el conjunto de mandos del manillar."/>
      </div>
+</div>
+<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
      <div class="text-block">
       Funcionamiento: Como se puede observar en el diagrama, el pin 87a ya no se utiliza, debido a que en este caso lo que necesitamos enviar un pulso negativo contante al sistema de apagado de la motocicleta, en este caso ya no es necesario realizar ningún corte en los cables de la motocicleta.
      Se recomienda tomar la señal negativa de la batería de la motocicleta, esto es para minimizar problemas.
@@ -654,7 +663,7 @@
        <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bloqueo_arranque_rele_start.png" alt="Diagrama original de relé para el caso de bloqueo de arranque mediante señal START." loading="lazy" decoding="async"><figcaption>Configuración ilustrada para el caso de START; confirmar siempre el diagrama del vehículo y del relé.</figcaption></figure>
        <p>Cuando el punto confirmado es la alimentación positiva del switch de encendido, el esquema descrito contempla un puente entre 30 y 85, con el positivo que llega al switch en el punto 30 y el conductor que continúa hacia el cilindro de encendido en 87a. En esa misma configuración puede evaluarse derivar la alimentación positiva del GPS desde el conductor conectado a 87a, únicamente si el circuito y su capacidad de carga lo permiten.</p>
        <p><strong>Precaución:</strong> si se interviene un positivo constante, la línea permanece energizada. El procedimiento descrito indica conectar primero el conductor de 87a hacia el cilindro del switch y después la alimentación al terminal 30, para reducir el riesgo de picos de tensión durante la instalación. Aplique esta secuencia solo cuando coincida con el diagrama exacto del vehículo y del relé; no la extrapole a otros circuitos ni a otras variantes.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_advertencia_circuito.png" alt="Símbolo de advertencia incluido en el material de referencia." loading="lazy" decoding="async"><figcaption>Símbolo de advertencia utilizado junto a la precaución de intervención.</figcaption></figure>
+       <figure class="img-container m7-source-figure"><img src="../assets/images/warning_icon1.png" alt="Símbolo de advertencia incluido en el material de referencia." loading="lazy" decoding="async"><figcaption>Símbolo de advertencia utilizado junto a la precaución de intervención.</figcaption></figure>
        <h3>Motocicletas</h3>
        <p>Los sistemas pueden utilizar circuitos de ignición, botón de apagado (Kill Switch), señal de ahogador (Shock) o gestión electrónica EFI. La arquitectura cambia entre modelos; no aplicar conexiones genéricas. Consultar el diagrama exacto y validar el método antes de intervenir.</p>
        <figure class="img-container m7-source-figure"><img src="../assets/images/m7_advertencia_circuito.png" alt="Símbolo de advertencia incluido en el material de referencia." loading="lazy" decoding="async"><figcaption>Advertencia: la configuración eléctrica de las motocicletas varía entre modelos.</figcaption></figure>
