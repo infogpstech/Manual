@@ -153,3 +153,19 @@ Registrar cada diferencia visual detectada, corregir las que no estén justifica
 ## Registro de ejecución
 
 Mantener la evidencia de auditorías, hallazgos, cobertura de migración, decisiones y verificaciones en los documentos de gestión definidos para el proyecto. No convertir este plan en una lista de estados ni duplicar el registro maestro: este documento establece el método y la secuencia de implementación.
+
+
+## Aclaración operativa de secuencia — 2026-12-08
+
+La ejecución debe priorizar la **migración del contenido documental**. No se iniciará una auditoría visual general de imágenes como actividad previa que retrase la migración. Se utilizarán los inventarios, matrices y hallazgos históricos ya consolidados para incorporar el contenido fuente completo, en orden y en el módulo que corresponda.
+
+Una vez concluida la migración del contenido, se realizará la **verificación de imágenes módulo por módulo**, contrastando cada imagen del módulo con las fuentes y su contexto. En cada módulo se identificarán también los códigos QR. Cuando un QR corresponda a un video de YouTube, se decodificará y validará su destino y se convertirá en un reproductor integrado y reproducible dentro del mismo módulo, en el lugar correspondiente; no se dejará como enlace externo principal. Los QR se resolverán durante la revisión del módulo que los contiene, no como una etapa separada que interrumpa la migración.
+
+Secuencia de ejecución aplicable:
+1. Migrar íntegramente el contenido de las fuentes a los módulos correspondientes, aprovechando el trabajo y la trazabilidad ya existentes.
+2. Cerrar la cobertura de texto, tablas, notas, advertencias y demás contenido documental.
+3. Verificar las imágenes módulo por módulo, registrando identidad, ubicación, proporción, dimensiones, alineación, contexto y correspondencia con la fuente.
+4. En cada módulo, aplicar la regla QR a los códigos que aparezcan allí: verificar el destino y embeber el video de YouTube en el contexto correspondiente.
+5. Continuar con las demás tareas del plan y efectuar la auditoría visual comparativa final como última fase.
+
+Esta aclaración concreta la prioridad operativa del plan del 8 de diciembre y debe prevalecer al organizar la ejecución de las actividades.

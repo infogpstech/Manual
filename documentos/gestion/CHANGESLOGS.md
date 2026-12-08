@@ -11390,3 +11390,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - C12 M3: run 47987599617/job 147211756054 FAIL, tres incidencias en 390/768/1366; artifact 16135162528 pendiente de inspección detallada.
 - QA visual global del mismo run FAIL. M2 focalizado, navegación/teclado, M12, sticky y axe-core SUCCESS; HTML5/CSS SUCCESS; render M11 SUCCESS.
 - No se modificó código; el siguiente paso es revisar el artifact y registrar las aserciones fallidas.
+
+
+## 2026-12-08 — aclaración de prioridad de ejecución
+- Se concreta la secuencia operativa del plan: primero migración completa de contenido; después verificación de imágenes módulo por módulo.
+- Los QR se resuelven durante la revisión del módulo donde aparecen; los QR de YouTube deben convertirse en reproductores integrados y reproducibles en contexto.
+- La auditoría visual global comparativa permanece como última fase.
+- Checkpoint actualizado en el mismo commit.
