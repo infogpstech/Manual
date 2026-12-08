@@ -30,7 +30,7 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Estado: PARCIAL.
 - Parte V menciona Audi, Volkswagen, Mercedes-Benz y BMW en el contexto de bombas de combustible con alimentación temporizada.
 - Parte VI menciona BMW, Mercedes-Benz y Porsche en la recomendación de no intervenir sistemas de bloqueo sin método comprobado.
-- No se localizaron Toyota/Lexus ni Mini en el texto extraído de las partes I–VII. Los apartados web de esos fabricantes siguen siendo advertencias generales y no instrucciones de conexión.
+- No se localizaron Toyota/Lexus ni Mini en el texto extraído de las partes I–VII. Se aclaró en M10 que los tres apartados son precauciones generales, no procedimientos por marca/modelo ni sustituyen documentación OEM; no incluyen instrucciones de conexión.
 - No se eliminaron esos apartados sin autorización; mantener la revisión abierta hasta confirmar si son ampliaciones aprobadas o deben retirarse.
 
 
