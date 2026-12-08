@@ -1338,3 +1338,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Se corrigió la asociación incorrecta entre cobertura móvil 2G y recepción GNSS; se retiraron afirmaciones universales sobre antena obligatoria en GV310LAU/GV300W y el conector tipo F no verificado.
 - La compatibilidad y el conector quedan sujetos a ficha OEM de la variante/revisión exactas. No añadir longitudes ni ubicaciones concretas sin esa fuente.
 - Auditoría: `Auditoria_MAN-SRC-097_M2-ANTENA.md`; matriz UX035 actualizada.
+
+
+## MAN-SRC-097 — discrepancia de ubicación Dashcam JC371 (2026-12-08)
+
+- La fuente OEM `Dashcam_JC371_Manual_v2.docx` contiene dos ubicaciones distintas (parte inferior central y parte superior central detrás del retrovisor).
+- M12 ahora declara la contradicción y condiciona la fijación y el recorrido final del cable a confirmación de Jimi IoT para la variante/revisión exactas; conserva la exigencia de no obstruir cámara 2 ni visibilidad del conductor.
+- No se escoge una ubicación universal sin aclaración OEM. Auditoría: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`.

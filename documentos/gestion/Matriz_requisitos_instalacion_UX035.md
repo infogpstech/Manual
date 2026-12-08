@@ -100,3 +100,7 @@ El checklist fuente de Parte VII §8.8 ya está incorporado en `modulos/modulo4.
 
 ## Actualización de cobertura — MAN-SRC-097 (2026-12-08, antena GPS)
 M2 §2.3.2 ya cubre orientación general, obstáculos metálicos, fijación y preservación del cable. Se corrigió la confusión entre recepción GNSS y transmisión por red móvil, y se retiraron afirmaciones universales sobre necesidad de antena y tipo de conector. La cobertura se clasifica como parcial hasta incorporar fichas OEM de cada variante que se publique.
+
+
+## Actualización de cobertura — MAN-SRC-097 (2026-12-08, JC371)
+El manual OEM JC371 contiene dos indicaciones de montaje contradictorias: parte inferior central del parabrisas y parte superior central detrás del retrovisor. M12 ahora declara la discrepancia y condiciona la fijación/recorrido final a confirmación de Jimi IoT para la variante y revisión exactas. No se selecciona una ubicación universal. Auditoría: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`.

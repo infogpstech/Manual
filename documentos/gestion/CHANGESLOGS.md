@@ -11686,3 +11686,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se condicionó compatibilidad/obligatoriedad y conector a ficha OEM exacta; se mantienen criterios generales de recepción y cuidado del cable.
 - Auditoría y plan: `Auditoria_MAN-SRC-097_M2-ANTENA.md`, `Plan_MAN-SRC-097_M2-ANTENA.md`.
 - Matriz y registro maestro actualizados; sin QA visual. Checkpoint incluido.
+
+
+## 2026-12-08 — MAN-SRC-097: documentar discrepancia de montaje JC371
+- La fuente OEM JC371 presenta dos ubicaciones distintas para la unidad; M12 ahora exige confirmación de Jimi IoT para la variante exacta antes de fijar base y cerrar cableado.
+- No se eligió una ubicación universal; se mantiene la protección del campo de visión.
+- Auditoría/plan: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`, `Plan_MAN-SRC-097_M12-UBICACION-JC371.md`.
+- Matriz y registro maestro actualizados; revisión estática, sin QA visual. Checkpoint incluido.

@@ -420,3 +420,12 @@
 - Auditoría: `Auditoria_MAN-SRC-097_M2-ANTENA.md`; plan: `Plan_MAN-SRC-097_M2-ANTENA.md`.
 - Revisión estática; sin navegador ni QA visual.
 - **Siguiente bloque:** revisar los accesorios/periféricos M2 y determinar qué contenido puede respaldarse con fuentes disponibles; lo que requiera pinout OEM queda bloqueado.
+
+
+## MAN-SRC-097 — discrepancia de montaje Dashcam JC371 (2026-12-08)
+
+- Se cotejó M12 §4.4 con el manual OEM `Dashcam_JC371_Manual_v2.docx`, SHA `f3af699eb8876715f2050c60f182b7ebf817ce67`.
+- La fuente contiene dos ubicaciones incompatibles (inferior central y superior central detrás del retrovisor); M12 ahora declara la discrepancia y exige confirmación de Jimi IoT para variante/revisión exactas antes de fijar la base.
+- Se condicionó el recorrido del cable al punto confirmado y se conservó la protección del campo de visión de cámara 2 y del conductor.
+- Auditoría: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`; plan: `Plan_MAN-SRC-097_M12-UBICACION-JC371.md`.
+- Revisión estática; sin QA visual.
