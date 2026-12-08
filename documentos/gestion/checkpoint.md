@@ -492,3 +492,13 @@
 - Se conservan las verificaciones de orden, agrupación, carga, alt, overflow y errores JS/consola.
 - Commit de auditoría/plan: `36199ca79dd494b0df165e8f5f0d3faaf6a3fe69`.
 - Resultado Chromium posterior pendiente.
+
+
+## MAN-NAV-QA-001 — prueba de formulario M3 (2026-12-08)
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD: `f0b5576df79c501108b87de2aee16ba8d141d432`.
+- Run `48100545365`, job `147598373012`, artefacto `16183554900`: timeout en `navigation-manual.cjs:120`.
+- Causa: el test abría el acordeón padre, pero el enlace está dentro del acordeón hijo `m3-formularios-recepcion`, que quedaba cerrado.
+- Auditoría: `Auditoria_MAN-NAV-QA-001.md`; plan: `Plan_MAN-NAV-QA-001.md`.
+- Respaldo del script: blob `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`; HTML M3: `7bc6cb89d16ebc6ed863a6eb09df991509408684`.
+- Estado: auditoría/plan registrados; implementación del test y nueva ejecución pendientes. No modificar HTML ni navegación productiva.

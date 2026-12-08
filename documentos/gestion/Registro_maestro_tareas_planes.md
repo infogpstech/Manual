@@ -1380,3 +1380,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M3-BATTERY-QA-001 — implementación del test:** se alineó la expectativa de columnas con el diseño vertical y se separaron las comprobaciones de captions para las fotografías de serie y paralelo. No se modificó presentación productiva; PASS pendiente del siguiente run Chromium.
+
+
+### MAN-NAV-QA-001 — corregir apertura del formulario en prueba de navegación
+- La prueba abre el acordeón padre, pero no el hijo `m3-formularios-recepcion` que contiene el enlace de ampliación; produce timeout falso.
+- Acción: abrir ambos niveles en orden y mantener las aserciones de seguridad/accesibilidad del enlace.
+- Auditoría/plan: `Auditoria_MAN-NAV-QA-001.md`, `Plan_MAN-NAV-QA-001.md`.
+- Estado: auditoría/plan registrados; implementación y Chromium pendientes.
