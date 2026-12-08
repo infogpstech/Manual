@@ -74,6 +74,21 @@ document.addEventListener("DOMContentLoaded", () => {
   sidebar.insertBefore(searchResults, sidebar.firstChild);
   sidebar.insertBefore(searchForm, searchResults);
 
+  const sidebarStateKey = "manual-sidebar-context-v1";
+  const readSidebarState = () => {
+    try { return JSON.parse(sessionStorage.getItem(sidebarStateKey) || "{}"); }
+    catch { return {}; }
+  };
+  const saveSidebarState = (patch = {}) => {
+    try {
+      const previous = readSidebarState();
+      sessionStorage.setItem(sidebarStateKey, JSON.stringify({
+        ...previous,
+        scrollTop: sidebar.scrollTop,
+        ...patch
+      }));
+    } catch { /* La navegación sigue funcionando si el almacenamiento no está disponible. */ }
+  };
   const isMobileNav = () => window.matchMedia("(max-width: 850px)").matches;
   sidebar.setAttribute("aria-hidden", isMobileNav() ? "true" : "false");
 
@@ -97,8 +112,16 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.add("manual-menu-open");
     sidebar.setAttribute("aria-hidden", "false");
     updateToggleState(true);
-    const firstControl = searchInput.disabled ? sidebar.querySelector("a[href]") : searchInput;
-    if (firstControl) firstControl.focus();
+    const state = readSidebarState();
+    const rememberedLink = state.lastLinkText
+      ? Array.from(sidebar.querySelectorAll(".toc-list a")).find(link => link.textContent.trim() === state.lastLinkText)
+      : null;
+    const firstControl = rememberedLink || (searchInput.disabled ? sidebar.querySelector("a[href]") : searchInput);
+    requestAnimationFrame(() => {
+      if (typeof state.scrollTop === "number") sidebar.scrollTop = state.scrollTop;
+      if (firstControl) firstControl.focus({ preventScroll: true });
+      if (typeof state.scrollTop === "number") sidebar.scrollTop = state.scrollTop;
+    });
   };
   toggle.addEventListener("click", () => {
     if (sidebar.classList.contains("is-open")) closeMenu(true);
@@ -148,22 +171,26 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
     let focusTarget = target;
-    const containingPanel = target.classList.contains("panel") ? target : target.closest(".panel");
-    if (containingPanel) {
-      const button = containingPanel.previousElementSibling;
-      if (button && button.classList.contains("accordion")) {
-        button.classList.add("active");
-        button.setAttribute("aria-expanded", "true");
-        containingPanel.style.display = "block";
-        if (target === containingPanel) focusTarget = button;
-      }
-    } else if (target.classList.contains("accordion")) {
-      const panel = target.nextElementSibling;
-      if (panel && panel.classList.contains("panel")) {
+    if (target.classList.contains("accordion")) {
+      const ownPanel = target.nextElementSibling;
+      if (ownPanel?.classList.contains("panel")) {
         target.classList.add("active");
         target.setAttribute("aria-expanded", "true");
-        panel.style.display = "block";
+        ownPanel.style.display = "block";
       }
+    }
+    let containingPanel = target.classList.contains("panel") ? target : target.closest(".panel");
+    while (containingPanel) {
+      const button = containingPanel.previousElementSibling;
+      if (button?.classList.contains("accordion")) {
+        button.classList.add("active");
+        button.setAttribute("aria-expanded", "true");
+        if (containingPanel.id) button.setAttribute("aria-controls", containingPanel.id);
+        containingPanel.style.display = "block";
+        if (target === containingPanel) focusTarget = button;
+        window.dispatchEvent(new CustomEvent("manual:accordion-opened", { detail: { button } }));
+      }
+      containingPanel = containingPanel.parentElement?.closest(".panel") || null;
     }
     const scrollTarget = moveFocus ? focusTarget : target;
     requestAnimationFrame(() => {
@@ -510,7 +537,7 @@ document.addEventListener("DOMContentLoaded", () => {
     loadingNotice.remove();
     toc.setAttribute("aria-busy", "false");
     searchInput.disabled = false;
-    initializeScrollTracking();
+    initializeScrollTracking();\n    const savedSidebarState = readSidebarState();\n    if (typeof savedSidebarState.scrollTop === "number") sidebar.scrollTop = savedSidebarState.scrollTop;
     const unavailable = results.filter(result => !result.document).map(result => result.number);
     if (unavailable.length) {
       const notice = document.createElement("p");

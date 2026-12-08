@@ -481,3 +481,12 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 /* Evita ampliar la figura de distribución Volvo recortada desde la fuente p.63 */
 .m7-volvo-distribution img{width:100%;max-width:432px;height:auto}
+
+
+/* M3 — mapa conceptual del flujo de recepción e instalación */
+.m3-concept-map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0;align-items:stretch}
+.m3-concept-map__node{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0;padding:14px;border:1px solid var(--border);border-radius:8px;background:var(--surface-soft);text-align:left}
+.m3-concept-map__node strong{color:var(--primary);font-size:.96rem}
+.m3-concept-map__node span{font-size:.88rem;color:var(--muted);line-height:1.45}
+@media(max-width:760px){.m3-concept-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.m3-concept-map__node{padding:11px}}
+@media(max-width:420px){.m3-concept-map{grid-template-columns:1fr}}

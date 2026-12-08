@@ -261,3 +261,14 @@
 - Revisión estática completada; sin navegador ni auditoría visual.
 - **Siguiente bloque:** revisar M10 contra fuentes OEM y continuar con tareas independientes del registro maestro. La auditoría visual global permanece para el final.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
+
+
+## Implementación de estructura y navegación M3 — 2026-12-08
+
+- Se separaron los formularios de recepción y el registro de la Orden de Trabajo en dos acordeones propios dentro del contenido de M3.
+- Se sustituyó el resumen lineal del proceso por un mapa conceptual responsive de seis etapas: recepción, documentación, preparación, instalación, verificación y cierre.
+- Se reubicó la nota de seguridad para transmisión manual desde el bloque de materiales hacia el procedimiento de encendido, donde corresponde al contexto de las pruebas.
+- Se ajustó la navegación por anclas para abrir todos los acordeones antecesores, incluidos paneles anidados, no solo el panel más cercano.
+- Se añadió persistencia de contexto del panel lateral mediante sessionStorage: conserva la posición de desplazamiento y el último tema seleccionado entre visitas y navegación entre módulos. Si el almacenamiento está bloqueado, la navegación sigue operativa.
+- Se conserva el comportamiento de apertura progresiva de acordeones existente en main.js.
+- Revisión estática del HTML, JavaScript y CSS; no se ejecutó navegador ni prueba responsive.
