@@ -26,27 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INSPECCION-079 (2026-12-07)
-- Workflow QA visual M2 ejecutado: run 47934538966; job de render completado y artefacto 16112170139 publicado (SHA-256 af1777d9d6994202837bf599908306fd42cba8d3867a7549c2f14f305e4d35fc).
-- Primera salida: 12 páginas fuente (IDs 9–13 y 84–90), cada una 918×1188 px; tres capturas web (390, 768 y 1366 px). Métricas web: 4/4 acordeones expandidos, 21 imágenes cargadas, 0 imágenes rotas, 0 overflow horizontal, 0 errores JS y 0 errores de consola en los tres viewports.
-- Inspección visual directa detectó que la barra fija del visor fuente se superponía a la parte superior de las páginas capturadas. Por tanto, esa primera tanda no se utilizará como evidencia comparativa definitiva de la zona superior; se corrige el script auxiliar para ocultar la barra durante el render y repetir la captura.
-- Observación preliminar de M2 móvil: el contenido se mantiene dentro del viewport; se observan cortes silábicos/guiones de línea por el texto justificado y secuencias de texto interrumpidas por imágenes insertadas en el flujo. Se verificará en la segunda tanda y se documentará con capturas puntuales.
-- No se modificó manual web ni recursos productivos. Próximo: repetir render sin superposición, inspeccionar páginas fuente y M2 web lado a lado y registrar QA-VIS-070.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-COMPARACION-080 (2026-12-07)
 - Segunda ejecución Chromium completada: run 47934861813; artefacto 16111052688, SHA-256 640d0cefe2466be7dce437fbe6ed9d11a84b4959a786523f8fa349c5b1c552ec.
 - Se corrigió la superposición de la barra fija del visor fuente ocultando `.toolbar` únicamente en la página de captura. Las 12 páginas fuente (índices 9–13 y 84–90) se renderizaron completas a 918×1188 px y ya permiten leer simultáneamente la imagen de fondo y el texto HTML posicionado.
@@ -404,4 +383,10 @@
 - La matriz M1–M12 y la lista atómica se consideran entregables de análisis completados; la matriz sigue siendo provisional hasta revisar decisiones técnicas y dependencias con el responsable.
 - Pendiente: validar decisiones técnicas P1, construir lotes finales y solicitar autorización antes de modificar producción. No hubo cambios productivos.
 - HEAD anterior: f5d262c2246222784636eca25cfcf2cb296f0d07; main continúa sin cambios.
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-LOTES-109 (2026-12-07)
+- Se completó la propuesta de lotes 0–4 en `Plan_MAN-QA-CORRECTIVO-001.md`: decisiones técnicas, modelos/conexiones, contenido/medios, UX compartida y Beta.
+- `Tareas_activas_51.md` marca como preparados matriz, lista atómica y lotes propuestos. No se modificó producción.
+- Estado de salida de esta fase: backlog desambiguado y planificado; implementación bloqueada hasta autorización expresa y resolución de decisiones P1.
+- HEAD anterior: ab57b03c0431fdbc7944dcb71bf306278e28fe9c; main sin cambios.
 

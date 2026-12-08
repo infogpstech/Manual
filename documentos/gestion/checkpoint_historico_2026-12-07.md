@@ -400,3 +400,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Se preparó un flujo auxiliar aislado para obtener evidencia Chromium de M2 sin alterar HTML/CSS/JS ni recursos productivos: captura fuente HTML convertida pp.9–13 y 84–90, más M2 web en viewports 390, 768 y 1366 px con acordeones expandidos.
 - El flujo publica capturas y métricas JSON como artefacto temporal de QA; no cambia contenido publicado. La inspección y clasificación de hallazgos se realizará después de revisar el artefacto.
 - Próximo: verificar ejecución del workflow, descargar/inspeccionar capturas reales y completar QA-VIS-070 con resultados concretos. Si falla el render, registrar causa y probar alternativa técnica antes de declarar bloqueo.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-INSPECCION-079 (2026-12-07)
+- Workflow QA visual M2 ejecutado: run 47934538966; job de render completado y artefacto 16112170139 publicado (SHA-256 af1777d9d6994202837bf599908306fd42cba8d3867a7549c2f14f305e4d35fc).
+- Primera salida: 12 páginas fuente (IDs 9–13 y 84–90), cada una 918×1188 px; tres capturas web (390, 768 y 1366 px). Métricas web: 4/4 acordeones expandidos, 21 imágenes cargadas, 0 imágenes rotas, 0 overflow horizontal, 0 errores JS y 0 errores de consola en los tres viewports.
+- Inspección visual directa detectó que la barra fija del visor fuente se superponía a la parte superior de las páginas capturadas. Por tanto, esa primera tanda no se utilizará como evidencia comparativa definitiva de la zona superior; se corrige el script auxiliar para ocultar la barra durante el render y repetir la captura.
+- Observación preliminar de M2 móvil: el contenido se mantiene dentro del viewport; se observan cortes silábicos/guiones de línea por el texto justificado y secuencias de texto interrumpidas por imágenes insertadas en el flujo. Se verificará en la segunda tanda y se documentará con capturas puntuales.
+- No se modificó manual web ni recursos productivos. Próximo: repetir render sin superposición, inspeccionar páginas fuente y M2 web lado a lado y registrar QA-VIS-070.

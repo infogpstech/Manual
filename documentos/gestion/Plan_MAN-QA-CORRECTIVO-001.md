@@ -32,3 +32,22 @@ Convertir los hallazgos de la auditoría visual M1–M12 en un backlog único, d
 - No cerrar hallazgos por el mero hecho de cerrar la auditoría del módulo.
 - No afirmar que las pruebas manuales o físicas se ejecutaron si no hay evidencia.
 - Cualquier implementación posterior requiere autorización expresa del responsable.
+
+## Lotes de implementación propuestos (no autorizados todavía)
+
+| Lote | Alcance | Archivos principales | Condición de entrada | Verificación de salida |
+|---|---|---|---|---|
+| 0 — decisiones técnicas | Resolver discrepancias de pinout/modelo, medición de voltaje, soldadura de micrófono y prevalencia PDF/DOCX | Sin cambios productivos; actas/decisiones en gestión | Respuesta técnica del responsable y/o fuente OEM vigente | Cada decisión tiene fuente, alcance por modelo y criterio de aceptación |
+| 1 — modelos, conexiones y periféricos | Aplicar solo decisiones aprobadas en GV58LAU/GV75W/GV300, botón de pánico, micrófono, parlante, buzzer y sensores | `modulos/modulo2.html`, `modulos/modulo3.html`, `modulos/modulo4.html`, `modulos/modulo5.html`, recursos `assets/images/` | Lote 0 cerrado para cada procedimiento afectado; recursos fuente identificados | Comparación contra respaldo, revisión de pinout/texto/figuras y render focalizado |
+| 2 — contenido y medios de procedimientos | Restaurar únicamente contenido/figuras confirmados; resolver secuencias, umbrales, diagramas y duplicaciones | `modulos/modulo1.html`, `modulos/modulo6.html`, `modulos/modulo9.html`, `modulos/modulo11.html`, `modulos/modulo12.html` | Fuente precisa y decisión editorial/técnica para cada hallazgo | Cotejo visual fuente-web en móvil/escritorio y revisión de orden, escala, proporción y contexto |
+| 3 — UX compartida | Corregir navegación activa, sticky, tablas, iconos, galerías y espaciado; separar defectos por componente real | `assets/js/navigation.js`, `assets/css/style.css`, módulos afectados | Causa común demostrada; cambios agrupados por selector/componente, no por apariencia superficial | Regresión en 360/390/768/1366 px; teclado y enlaces; sin overflow ni solapamiento |
+| 4 — Beta y cierre | Validación manual de interacción, ampliación, accesibilidad y aceptación en entorno autorizado | `Pruebas_Beta_Manual.md` y evidencias por módulo | Lotes 1–3 integrados y entorno Beta disponible | Evidencia por navegador/dispositivo, criterios PASS/FAIL y pendientes explícitos |
+
+### Reglas de secuenciación
+- Un módulo no se modifica antes de resolver las decisiones técnicas que afectan a sus instrucciones.
+- Los cambios de contenido/figuras se mantienen separados de CSS/JS global para poder atribuir regresiones.
+- No se combinarán en un mismo lote correcciones de contenido no relacionado con ajustes visuales globales.
+- Cada lote tendrá respaldo exacto de los archivos afectados, diff acotado, Code Review, comprobación local proporcional y checkpoint incluido en el commit.
+- Si una fuente o decisión sigue pendiente, el lote correspondiente se mantiene bloqueado y se continúa con otro lote independiente.
+- El inicio de cualquier lote requiere autorización expresa; esta tabla es planificación, no autorización de ejecución.
+

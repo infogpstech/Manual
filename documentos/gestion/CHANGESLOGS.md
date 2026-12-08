@@ -2513,3 +2513,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-QA-CORRECTIVO-001: lista de cambios atómicos por archivo
 - Se creó `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`, que desglosa los hallazgos por archivo, referencias QA, dependencias técnicas y orden sugerido de lotes.
 - No se editó ningún archivo productivo. La fase permanece en análisis y planificación, pendiente de validación del responsable y autorización expresa.
+
+## 2026-12-07 — MAN-QA-CORRECTIVO-001: lotes y dependencias definidos
+- Se documentaron lotes 0–4: decisiones técnicas; modelos/conexiones; contenido/medios; UX compartida; aceptación Beta.
+- Se actualizó Tareas_activas_51.md: matriz, lista atómica y lotes propuestos completados como planificación. La ejecución de cualquier lote sigue bloqueada hasta autorización expresa.
