@@ -65,3 +65,8 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 - Cuatro iconos de advertencia conservan la proporción natural: 34×37.1 px para la relación de origen 1798×1963.
 - Capturas móvil 390 px y escritorio 1440 px revisadas; se confirma el orden de dos fotos y diagrama.
 - Estado: MAN-M4-VISUAL-001 completada.
+
+
+## Alineación con QA general — 2026-12-08
+
+- Las tres figuras recuperadas de página 40 (dos fotos de arnés y diagrama GV300) tienen escalas propias por proporción y no deben cumplir el valor genérico de 260 px. Se añadieron como excepciones explícitas al inventario de imágenes generales, manteniendo la validación específica del trabajo MAN-M4-VISUAL-001.

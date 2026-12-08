@@ -11939,3 +11939,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Capturas M7 de ocho viewports; 59 imágenes, cero rotas/alt ausentes/overflow.
 - Añadidas aserciones al workflow para verificar tres grupos de figuras (4/2/4), horizontal en escritorio y vertical en móvil/tablet, orden y hint responsive.
 - Se conserva sin decisión la posible duplicación entre PNG y WEBP de fusilera Ford; no se eliminan recursos sin cotejo visual.
+
+## 2026-12-08 — actualización QA visual general
+
+- Corregidas aserciones obsoletas de M3: cuatro pasos reales, seis imágenes de paso, diagrama aparte, EPC inline y búsqueda de manual OEM en el bloque completo.
+- Ajustada medición de tablas sin wrapper para no marcar como overflow una tabla que cabe en su contenedor.
+- Añadidas excepciones explícitas de escala para figuras M3/M4, manteniendo sus pruebas focalizadas.
+- Registrado hallazgo M11: faltan dos imágenes estáticas accesibles del ST-907, pendiente de comparación con Parte XI.

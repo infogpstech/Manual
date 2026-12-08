@@ -988,3 +988,10 @@
 - Commit de ajuste: `efdc3f59b7523eb8cbe72325b11d99fb4f57a0d7`; nueva ejecución de QA visual en cola.
 - No se han cambiado recursos ni HTML de M7 en esta etapa. La comparación de PNG/WEBP de la fotografía física Ford sigue pendiente antes de decidir si existe duplicación.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; proteger `main`.
+
+## QA visual general — actualización de aserciones (2026-12-08)
+
+- Reporte `qa-visual-manual-429`, artifact `16199791582`: 84 fallos; 68 se repetían en M3 por aserciones obsoletas y 8 corresponden a M11 por dos figuras ST-907 ausentes. M4 registraba tres figuras nuevas con altura propia.
+- Se actualizaron las aserciones M3 a la estructura vigente (4 pasos, 6 imágenes, EPC inline, diagrama separado, alturas proporcionales, sección OEM completa) y el cálculo del ancho de tablas sin wrapper.
+- Se añadieron excepciones explícitas para figuras M3/M4 con reglas de escala específicas, cubiertas por QA focalizado.
+- Pendiente re-ejecutar el reporte general; M11 queda como hallazgo nuevo y separado.

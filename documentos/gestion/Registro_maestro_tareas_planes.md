@@ -1577,3 +1577,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Captura actual: run `48131318690`, artifact `16200122627`; 8 viewports, 59 imágenes, cero rotas/alt ausentes/overflow.
 - El job M7 ahora medirá las tres secuencias (4/2/4), dirección flex según breakpoint, orden vertical/horizontal y hint.
 - Pendiente ejecutar la nueva aserción y comparar las dos fotos físicas Ford (PNG/WEBP) antes de concluir si hay duplicación.
+
+
+### QA visual general — corrección de aserciones y hallazgo M11 (2026-12-08)
+
+- Alineado `visual-manual.cjs` con la estructura actual de M3/M4; re-test general pendiente.
+- Reporte `qa-visual-manual-429` señala ocho fallos M11 por dos imágenes estáticas del ST-907 ausentes; tarea `MAN-M11-VISUAL-001` abierta para verificar recursos exactos de Parte XI.

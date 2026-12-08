@@ -28,7 +28,7 @@
 - Estado: cerrado. Chromium PASS 233/233 en siete resoluciones y escenarios; artifact `qa-navigation-manual-428`, ID `16199090413`, run `48128022647`. La prueba actualizada deriva el conteo del sub-TOC desde el HTML y espera el foco tras requestAnimationFrame; no se modificó navigation.js.
 
 ## Siguiente módulo
-- M4: iniciar auditoría visual después de cerrar los hallazgos corregibles de M3, sin rehacer M1/M2.
+- M7: iniciar auditoría visual después de cerrar las correcciones visuales de M4, M5 y M6. Mantener abiertos por separado los asuntos de decisión técnica de M3.
 
 ## MAN-M2-M3-IMG-001 — corrección responsive de imágenes M2/M3
 - Fase: auditoría registrada; implementación visual M3.
@@ -61,3 +61,8 @@
 - Tres grupos de imágenes contienen 4/2/4 figuras. Se amplió el job de Chromium para comprobar fila horizontal en escritorio, apilado vertical hasta 850 px, orden de imágenes y hints.
 - Pendiente: ejecutar el nuevo test, revisar ambos archivos de fotografía física Ford antes de decidir si existe duplicación y completar cotejo de todas las páginas fuente.
 - Auditoría: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+
+## MAN-M11-VISUAL-001 — completar figuras estáticas del ST-907
+- Estado: pendiente de auditoría e implementación.
+- Evidencia: reporte `qa-visual-manual-429`, artifact `16199791582`; ocho resoluciones registran que faltan dos imágenes estáticas accesibles del ST-907.
+- Siguiente paso: comparar el HTML M11 con las fuentes Parte XI y localizar las dos imágenes correctas antes de insertarlas; no usar sustitutos aproximados.

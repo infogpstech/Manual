@@ -165,3 +165,12 @@
 - Revisión de código: cambios productivos limitados a M3, CSS específico y opt-out acotado de `image-layout.js`; M2 HTML no cambió. El cambio de agrupamiento se verificó con M2 Chromium PASS en ocho anchos y siete galerías/18 figuras.
 - HTML5 conformance PASS y GitHub Pages build/deploy PASS.
 - Hallazgos residuales: MAN-M3-VIS-005 requiere contraste de la composición de recepción con Word Parte III; MAN-M3-VIS-009 conserva la discrepancia técnica del probador de línea y no se modifica sin decisión técnica. La auditoría general no se declara cerrada.
+
+
+## Alineación de QA general con la estructura vigente — 2026-12-08
+
+- El reporte general `qa-visual-manual-429` registró 84 incidencias: 68 repetidas en M3 por expectativas obsoletas (seis pasos cuando el HTML tiene cuatro, selector EPC anterior, diagrama de referencia contado como paso, alturas rígidas de 100/120/260 px y búsqueda de «manual OEM» solo en el encabezado); una comprobación de tabla tomaba ancho 0 cuando no existía wrapper, aunque la tabla cabía en su padre.
+- Se actualizó `scripts/qa/visual-manual.cjs` para reflejar los cuatro pasos y seis imágenes reales, el EPC inline actual, el diagrama separado, las figuras con altura/proporción propias y el texto de la sección completa. La tabla usa el ancho real de su padre cuando no requiere scroll.
+- Los párrafos de cuerpo se validan como hijos directos del bloque y con longitud suficiente, excluyendo etiquetas y microtextos de componentes que deliberadamente usan alineación distinta.
+- Las tres figuras añadidas a M4 y las figuras de M3/M4 con reglas de tamaño específicas quedan registradas como excepciones explícitas y siguen cubiertas por sus pruebas focalizadas.
+- Incidencias restantes del reporte: ocho repeticiones M11 por ausencia de dos imágenes estáticas ST-907; se registran como tarea separada para la auditoría de M11, no se ocultan.
