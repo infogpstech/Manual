@@ -17880,3 +17880,11 @@
 - **Pendiente explícito:** migrar línea por línea todos los archivos numerados de tareas y planes heredados; no se declara completa esa cobertura. Verificar C11 QA final, C12 job Chromium y pruebas Beta en despliegue real.
 - **Restricción:** no se modificaron HTML, CSS, JavaScript, imágenes, scripts productivos ni `main`. Solo archivos de documentación de gestión.
 - **Siguiente paso:** continuar la consolidación exhaustiva del backlog heredado, empezando por comparar los planes de mayor prioridad y todos los IDs contra el HEAD actual; después revisar los resultados QA pendientes C11/C12.
+
+
+## MAN-CP-REESTRUCTURACION-DOCUMENTAL-COMMIT-2026-12-08
+- Commit documental de consolidación: `8cb5bedb00a78aaa00c8ea0cdad260ecb7371a86`.
+- Archivos incluidos: `Registro_maestro_tareas_planes.md`, `Tareas_activas.md`, `Pruebas_Beta_Manual.md`, `checkpoint.md` y `CHANGESLOGS.md`.
+- La rama avanzó mediante commit documental; HEAD verificado al iniciar este registro: `8cb5bedb00a78aaa00c8ea0cdad260ecb7371a86`.
+- `main` verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se realizó ninguna operación de escritura sobre ella.
+- No se modificó código ni se ejecutaron pruebas de producto. La validación de esta etapa es documental y de publicación Git.
