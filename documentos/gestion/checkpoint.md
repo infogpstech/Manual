@@ -220,3 +220,12 @@
 - Revisión estática realizada; sin navegador ni QA visual. La auditoría visual global continúa pospuesta.
 - **Siguiente bloque:** continuar cotejo de M6 y M10 contra las fuentes específicas disponibles; no ampliar por inferencia.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
+
+
+## Implementación de contenido inicial y glosario — 2026-12-08
+
+- Se reorganizó el bloque 1.1 de presaberes en una secuencia pedagógica: definición de GPS/GNSS, diferencia entre navegación integrada y GPS Tracker, flujo GNSS–red celular–plataforma, LBS/A-GPS e identificadores, y funciones de rastreo.
+- Se incorporaron los tipos de encendido solicitados: llave física, arranque por pedal/crank en motocicletas, botón PST/Push-Start/Keyless/Smart Key y Hands-Free Start. Se distinguió el arranque por botón del sistema manos libres y se mantuvo la condición de seguir el procedimiento del fabricante.
+- Se añadió al glosario Unidad PRO/ST-907, Dashcam JC371, unidad recuperada, unidad obsoleta, custodia por cliente, custodia por Tracklink, Roadlink, Transtack y Roadlink Pro. Para Roadlink y Transtack se evita inventar el alcance funcional; se remite a la orden y documentación vigente. Roadlink Pro especifica la instalación de unidad principal + ST-907 en ubicaciones ocultas distintas.
+- Precisión técnica aplicada al contexto hondureño: se distingue el posicionamiento GNSS por satélites de la transmisión por red celular; LBS se describe como estimación aproximada cuando el equipo lo soporta. No se afirma que las antenas celulares sustituyan universalmente al GNSS.
+- Alcance: modificación de modulos/modulo1.html; no se ha ejecutado todavía una prueba de renderizado. Las siguientes implementaciones deben abordar la jerarquía de Fundamentos de Electrónica Vehicular, las fichas de capacidades/periféricos del módulo 2 y la estructura/acordeones del módulo 3.
