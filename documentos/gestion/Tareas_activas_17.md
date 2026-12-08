@@ -5,7 +5,6 @@ Rama de trabajo: `redesign/manual-ux-2026-11-30`
 Rama base protegida: `main` (NO MODIFICAR).
 
 ## MAN-UX114/117 — inspección visual comparativa M1–M10
-- Estado: COMPLETADA — cierre visual M1–M10 registrado el 2026-12-03.
 - Dependencias: MAN-UX110/111 M3, MAN-UX114/117 M8 tabla, MAN-UX-AUD-128 M5 figura y MAN-UX-AUD-039 presentaciones completadas con Chromium.
 - Objetivo: revisar las capturas Chromium de mockups y páginas productivas M1–M10 en 390 y 1366 px; comprobar correspondencia de imágenes/texto, alineación de encabezados, párrafos, tarjetas, tablas, avisos, legibilidad y ausencia de superposiciones/overflow.
 - Evidencia base: QA run 47108360094, artefacto 15719253558 (67 ejecuciones, 0 fallos); axe run integrado SUCCESS; navegación/teclado SUCCESS; Pages run 47108357506 SUCCESS.
@@ -43,7 +42,6 @@ Rama base protegida: `main` (NO MODIFICAR).
 
 
 ### Cierre MAN-UX114/117 — inspección visual comparativa M1–M10 — 2026-12-03
-- Estado: COMPLETADA; no se detectaron defectos de composición que justifiquen cambios en HTML/CSS/JS.
 - HEAD revisado: 98eba40cfd1dc2fcd06c37430ee015c5dee11f51; QA Chromium run 47111390734, artefacto 15722008638.
 - Se revisaron las capturas de mockups M1–M10 y páginas productivas M1–M10 en 390 y 1366 px; se usaron hojas de contacto del conjunto y aperturas individuales para validar composición, imágenes, tablas, avisos, tarjetas y legibilidad.
 - QA: responsive 67/67 PASS; navegación/teclado 105/105 PASS; axe sin violaciones; Pages run 47111388237 SUCCESS. Las páginas productivas no presentan imágenes rotas, alt ausentes, overflow horizontal ni errores JS/locales.
