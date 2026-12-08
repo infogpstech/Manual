@@ -1255,3 +1255,9 @@
 - M1 tiene actualmente tres iconos, no dos: dos amarillos en líneas 60/71 (red CAN y secuencias de encendido) y uno rojo en línea 149 (riesgo de intervención eléctrica). Todos están acompañados por texto y tienen alt vacío decorativo.
 - QA responsive global `48134449441` PASS; pendiente de decisión técnica/editorial la afirmación «Use siempre Add-a-Fuse».
 - Commit de rectificación M1: `dcbb8bffe2c34069d2095a440e23e45be0eac1ea`.
+
+## Registro final M1/M5 y changelog (2026-12-08)
+
+- Rectificación de inventario M1 y actualización QA M5 agregadas a `CHANGESLOGS.md`.
+- Commit de changelog: `cc167fa2054e0c36258b78051202d2de3c0a435f`.
+- Los registros de continuidad de M1–M12 quedan actualizados hasta el módulo 12. La auditoría visual OEM de M12 permanece abierta por falta de la guía JC371.
