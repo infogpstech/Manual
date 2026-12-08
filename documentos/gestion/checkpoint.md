@@ -116,3 +116,5 @@
 - La fuente DOCX existe en la rama; blob SHA `a1804cb21d53d25f32bb5affb9dc0c79935a5c12` (base64 consultado, 16,507,141 caracteres). El método evita descargar el artefacto general de QA visual.
 - Se debe comprobar el YAML final y el nombre interpolado del artefacto en la siguiente actualización; después revisar los medios extraídos y localizar los recursos originales de Volvo, fusilera y Z125. No se han añadido imágenes sustitutas ni se han modificado recursos productivos.
 - M7 permanece abierto hasta completar la cobertura de fuente, correcciones aprobadas y verificación renderizada focalizada.
+
+- Ajuste posterior: se corrigió la expresión `${{ github.run_number }}` del nombre de artefacto para evitar que quedara escapada como texto literal. Commit: `9b169f767804f80dd1ac3d8f335727477fbb2053`. El siguiente paso es comprobar que el push generó el job y descargar únicamente el artefacto `m7-source-media-*`.
