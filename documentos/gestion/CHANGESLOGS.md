@@ -11608,3 +11608,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — Corrección de sintaxis de navigation.js
 - CI detectó secuencias de salto de línea literales en la restauración del panel lateral. Se corrigió la sintaxis antes de repetir pruebas.
 - Se registran como incidencias independientes el salto de jerarquía de encabezados en M6 y el archivo de tareas M11 ausente que bloquea el integrador ST-907.
+
+
+## 2026-12-08 — MAN-SRC-090: preparar extracción trazable de fuentes
+- Se añadió una nota documental no funcional a `scripts/extraer_texto_fuentes.py` para disparar el workflow de extracción en modo `[parity-only]`.
+- Objetivo: extraer texto/tablas/medios de Partes I–VII para cotejar el checklist 8.8 y los recursos pendientes de M6.
+- Sin cambios en HTML productivo ni en fuentes originales; checkpoint incluido.

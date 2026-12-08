@@ -306,3 +306,12 @@
 - La ejecución CI detectó que la restauración del panel lateral había quedado insertada con secuencias de salto de línea literales en navigation.js, provocando un error de sintaxis.
 - Se corrigió la secuencia y se mantiene el guardado/restauración de scroll y tema activo.
 - La misma ejecución reportó un error HTML5 independiente en M6 (h3 directamente después de h1), y el flujo de extracción falló porque el script intenta actualizar un archivo Tareas_activas_36.md inexistente. Ambos quedan registrados para corregirse por separado.
+
+
+## MAN-SRC-090 — extracción documental para completar contenido (2026-12-08)
+
+- Se preparó una ejecución de `.github/workflows/extraccion-fuentes.yml` para recuperar texto, tablas, referencias de imágenes y medios de las Partes Word I–VII.
+- El disparador es un cambio documental no funcional en `scripts/extraer_texto_fuentes.py`; el mensaje del commit llevará `[parity-only]` para omitir integradores automáticos y evitar cambios productivos ajenos a la extracción.
+- Objetivo: obtener `fuentes-texto-trazabilidad` y `docx-media-verified` para cotejar el checklist fuente 8.8 de Parte VII, validar el conteo exacto de puntos y recuperar la figura de localización M6 sin usar sustitutos.
+- M4 §20 sigue siendo una brecha confirmada por `Matriz_requisitos_instalacion_UX035.md`: actualmente no contiene el checklist 8.8 completo; la nota de cierre histórica en `Consolidacion_prioridades_UX.md` no coincide con el HTML vigente.
+- No se modifican fuentes DOCX/PDF ni contenido productivo en este commit.

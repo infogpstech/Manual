@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Extrae texto PDF/DOCX en orden; los medios DOCX se guardan por separado."""
+# MAN-SRC-090: mantener trazabilidad de párrafos, tablas y medios para cotejar la cobertura fuente antes de cerrar la migración.
 from __future__ import annotations
 import csv,hashlib,io,os,re,shutil,zipfile,sys,tempfile
 from pathlib import Path
