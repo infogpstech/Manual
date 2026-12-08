@@ -63,11 +63,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 
 ### Paquete B — M1: fidelidad de contenido y fundamentos
 
-**MAN-CORR-B01 — Restituir competencias de instalación**
+**MAN-CORR-B01 — Restituir competencias de instalación M1**
 - QA: 002.
-- Archivo: `modulos/modulo1.html`, bloque de conocimientos para instalación.
-- Acción: restituir los detalles fuente de fundamentos eléctricos, operación de vehículos manuales/automáticos, herramientas, puntos B+/ACC/ignición y detección/resolución de fallas.
-- Aceptación: todos los atributos fuente quedan representados sin convertirlos en requisitos nuevos ni cambiar el sentido.
+- Archivo: `modulos/modulo1.html`, acordeón 1.3.
+- Acción: recuperar desde PDF p.7/DOCX Parte I p.8 los siete títulos y detalles completos: V/A/Ω, flujo de energía y sobrecargas; operación de transmisiones manual/automática para pruebas; alicates/desarmadores/pelacables y multímetro; diagramas y puntos B+/ACC/Ignición; seguridad ECU/aislamiento; reporte inicial/OT/fotografías; diagnóstico y comprobación de sistemas originales. Mantener las aclaraciones web solo como complemento.
+- Aceptación: siete competencias completas y en orden, sin omitir detalles fuente ni añadir procedimientos o especificaciones nuevas.
 
 **MAN-CORR-B02 — Restituir glosario y terminología fuente**
 - QA: 003.

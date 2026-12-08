@@ -2633,3 +2633,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Seis iframes, cuatro IDs únicos y seis fallbacks; reproducción real pendiente de validación externa.
 - Sticky M7 permanece bajo MAN-CORR-A02.
 - Próxima tarea: MAN-CORR-B01.
+
+## 2026-12-07 — Inicio MAN-CORR-B01: competencias de instalación M1
+- Se descargaron y cotejaron el texto extraído y las páginas renderizadas de PDF p.7 y DOCX Parte I p.8; se confirmaron las omisiones/reemplazos en las siete competencias.
+- Se definió restaurar títulos y detalles fuente y mantener las aclaraciones web únicamente como complemento.
+- Se crearon Auditoria_MAN-CORR-B01.md, Plan_MAN-CORR-B01.md y Tareas_activas_59.md; backlog y maestro actualizados.
+- No se modificó código productivo en este commit. Próximo: respaldo exacto y edición del acordeón 1.3.

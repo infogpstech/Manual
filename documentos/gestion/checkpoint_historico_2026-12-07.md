@@ -538,3 +538,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - 7 acordeones, 2 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores.
 - QA-VIS-019: falta método/figura de localización por botón de pánico. QA-VIS-020: falta umbral de un mes o más y unidad REC. QA-VIS-021 se cierra por respaldo en PDF pp.25–28.
 - Web artefacto 16113868693 SHA-256 1c91b97d7d0319498ac0da9054a42889acf63bcb50bdb38fbfb5983fa0b2445d. Word artefacto 16113781932 SHA-256 14f6f197fa53e3f4aded0d5f2c5d4f306de8472a64c9a9084d057a2f0fd86795.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-INICIO-096 (2026-12-07)
+- M7 iniciado; tarea activa Tareas_activas_45.md. Web modulos/modulo7.html.
+- Fuentes provisionales: HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115; Word Part III/IV/V/VI.
+- Auditar relés, señales, corte de ignición, bomba, BCM, apertura de seguros, motocicletas, imágenes y videos.
+- No modificar código productivo durante la fase observacional.

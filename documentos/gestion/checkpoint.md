@@ -26,17 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-INICIO-096 (2026-12-07)
-- M7 iniciado; tarea activa Tareas_activas_45.md. Web modulos/modulo7.html.
-- Fuentes provisionales: HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115; Word Part III/IV/V/VI.
-- Auditar relés, señales, corte de ignición, bomba, BCM, apertura de seguros, motocicletas, imágenes y videos.
-- No modificar código productivo durante la fase observacional.
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-CIERRE-097 (2026-12-07)
 - M7 CERRADO por QA-VIS-076. Evidencia: 33 páginas PDF/HTML, 39 páginas Word (Partes III/IV/V/VI), web 360/390/768/1366.
 - Web: 5 acordeones, 53 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores; 6 iframes, 4 IDs únicos. Los reproductores aparecen negros en capturas automatizadas, con enlaces alternativos de YouTube.
@@ -314,4 +303,16 @@
 - **Limitación:** render completo del sitio y reproducción real pendientes por falta de red.
 - **Siguiente tarea:** MAN-CORR-B01 — restituir las competencias de instalación M1 con trazabilidad de la fuente.
 - **HEAD anterior:** e419ec1b95a65eea4e9f0bc02bd9c89b0886f3cc. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B01-INICIO-127 (2026-12-07)
+- **Tarea:** MAN-CORR-B01 — restituir las competencias de instalación M1 con trazabilidad a la fuente DOCX/PDF.
+- **Fase:** 2 — M1: contenido y trazabilidad didáctica. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgo:** QA-VIS-002, confirmado.
+- **Fuentes verificadas:** PDF consolidado, página 7; DOCX Parte I, página renderizada 8, párrafos 140–163. Artefacto textual run 47842603679 / artifact 16070121595; artefacto render run 47893102337 / artifact 16091319603. SHA PDF 2fb4f9e24421a53108803d5e1a4c140c560a8def; SHA DOCX I 49f85292df0ae2eabe6e7ec538f9025ef462ce84.
+- **Contenido fuente:** siete competencias: fundamentos eléctricos (V, A, Ω, flujo de energía, conexiones seguras y sobrecargas); familiaridad eléctrica/mecánica y operación de transmisiones manual/automática para pruebas de seguridad/movilidad; herramientas manuales (alicates, desarmadores, pelacables) y multímetro para validar señales antes de empalmes; lectura de diagramas/mapas y puntos B+, ACC, Ignición del fabricante; prevención de cortocircuitos, daños ECU y accidentes, con aislamiento; trato profesional, estado inicial y documentación mediante OT/fotografías; diagnóstico y resolución de fallas durante/después, manteniendo sistemas originales funcionales.
+- **Diferencia web:** conserva siete viñetas, pero omite o reemplaza esos detalles por formulaciones generales. El probador de línea, referencia M5, restricciones por color universal y detención/solicitud de apoyo son aclaraciones añadidas que pueden permanecer solo como complemento, no como sustituto.
+- **Cambio planificado:** reemplazar el párrafo introductorio por el sentido fuente; restaurar cada título y descripción completa; mantener aclaraciones preventivas actuales al final de la competencia correspondiente, claramente como complemento. No introducir pasos de instalación nuevos ni especificaciones eléctricas universales.
+- **Tarea realizada en este commit:** auditoría de contenido y cotejo directo PDF/DOCX; checkpoint de inicio. No se modifica HTML todavía.
+- **Siguiente paso inmediato:** crear respaldo exacto de modulos/modulo1.html; reconstruir las siete competencias desde la fuente y comparar línea por línea; mockup/lectura en 390 y 1366 px.
+- **HEAD anterior:** c54635651a8a5ae2fb945c8365ceed787b2bc85a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
