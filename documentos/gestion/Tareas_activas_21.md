@@ -11,7 +11,6 @@ Rama base protegida: main (NO MODIFICAR).
 - MAN-UX-SIDEBAR-INTRO-001: COMPLETADA; introducción del sidebar justificada en escritorio y drawer móvil.
 
 ## MAN-UX-NAV-INDEX-001 — prueba de retorno al índice en escritorio
-- Estado: COMPLETADA. Chromium navigation run 47120405152: 110/110 PASS; retorno desktop desde M1 al índice con sidebar visible, TOC 10 grupos/60 enlaces, sin overflow ni errores JS.
 - La suite existente valida índice 360/1366, TOC, deep links M1–M10, retorno móvil, teclado y paginación (105/105 PASS).
 - Falta una aserción específica: abrir un módulo desde el TOC en viewport 1366, volver al índice y comprobar sidebar visible, TOC cargado y sin pérdida de estado.
 - Próximo paso: respaldar scripts/qa/navigation-manual.cjs, añadir el caso Playwright sin tocar código productivo y dejar que el push active el workflow QA.
@@ -26,7 +25,6 @@ Rama base protegida: main (NO MODIFICAR).
 ### MAN-UX-NAV-INDEX-001 — prueba desktop implementada
 - Se añade un caso Playwright que abre M1 desde el TOC a 1366 px, vuelve al índice y comprueba sidebar visible, TOC 10 grupos, enlaces y ausencia de overflow/errores JS.
 - Respaldo exacto previo: blob 6fc876b9bd3a50d511445c7ef6483f8e29074a6a.
-- Estado: test implementado; workflow Chromium automático pendiente.
 
 
 ### Próxima tarea — MAN-UX-IMG-LOCK-001 — corrección visual M7
