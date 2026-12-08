@@ -12093,3 +12093,14 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M6: se añadió almacenamiento ordenado de piezas y la nota de daños accidentales con triángulo amarillo, manteniendo el triángulo rojo eléctrico y el orden de figuras. Commit `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
 - Inspección manual focalizada de código e imágenes; no se ejecutaron suites largas ni se afirma PASS automatizado nuevo.
 - Registro: `Implementacion_MAN-IMPL-M4-M6-001.md`.
+
+## 2026-12-08 — implementación productiva M7–M12 (MAN-IMPL-M7-M12-001)
+
+- M7: orden de vistas GV58LAU corregido a conjunto→lateral→inferior y agrupado en secuencia accesible. Commit `20c3d95ef7651d9a2c0868ee0277187040d26b6f`.
+- M8: metatexto de medición puntual reemplazado por redacción directa. Commit `0e8131e23dc947ebc54bcccb323e4a87427f019d`.
+- M9: corregido cierre de acordeón, estructura div balanceada y referencias editoriales retiradas. Commit `f464b2630bbd595e2eaf4b57cc10efb9410fdd9e`.
+- M10: historial de versiones trasladado a gestión; sección 10.5 retirada del módulo formativo. Commit `9fad5aca2d5ed5e15ec29ffed88ba2530cb26bad`.
+- M11: alcance de pruebas ST-907 aclarado como verificación de ubicación únicamente. Commit `a400b39a451a3c0868d189e1b40d6c3a6ddcf711`.
+- M12: alt del logotipo corregido y metatexto reformulado. Commit `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
+- Revisión manual focalizada de HTML, orden visual de imágenes y estructura. Sin suites largas ni nuevo PASS automatizado.
+- Registro: `Implementacion_MAN-IMPL-M7-M12-001.md`.
