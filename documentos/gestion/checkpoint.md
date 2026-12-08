@@ -184,3 +184,5 @@
 - Se añadió la regla CSS `.m7-volvo-distribution img` con `max-width:432px`; el diagrama se reduce en móvil según el contenedor y conserva su resolución nativa en escritorio. Commit: `76f2d64552f843f0c607a51e56444bcfa790db84`.
 
 - **Limpieza de QA:** retirado el job temporal `m7-source-media-extract` y su permiso `contents: write` tras recuperar e incorporar los recursos. El job permanente `m7-rendered-evidence` conserva capturas focalizadas y ahora mide dimensiones renderizadas/nativas; valida que el diagrama Volvo (432 px nativos) no se amplíe en escritorio. Commit: `af92161185ffbd8e4e532a357c5afc6474a8f34a`.
+
+- **Matriz responsive M7:** se amplió el job focalizado de dos viewports a los ocho anchos normativos 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Se mantienen capturas completas solo en 390 y 1440 para controlar el tamaño del artefacto; las ocho anchuras ejecutan las mismas aserciones de carga, overflow, figuras, iconos y proporciones. Commit: `5cfa28b6a80105db44ab7ab90430835ce358bbb8`.
