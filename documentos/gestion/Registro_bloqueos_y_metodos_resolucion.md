@@ -73,3 +73,13 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Las comprobaciones de carga, alt y overflow de M5/M6 pasan en 320/360/390/430/768/850/1024/1440 px. La prueba específica de figura/leyenda M5 también pasa en esos ocho anchos.
 - No corregir durante la fase de auditoría visual, que es exclusivamente de observación y registro. Incorporar como tarea de corrección posterior, preservando la proporción natural y revisando los usos en todos los módulos afectados.
 - Estado: ABIERTO; no bloquea continuar la inspección de M7.
+
+
+### Ampliación BLK-007 — icono M7 (ABIERTO)
+- Fecha: 2026-12-08. Se añade `modulos/modulo7.html` línea 34: `warning_icon1.png` 1798×1963 renderizado a 34×34 px, con deformación de proporción. Corregir junto con los casos M5/M6 en la fase posterior, revisando todos los usos globales.
+
+### BLK-008 — galerías mixtas M7 desalineadas en móvil (ABIERTO)
+- Fecha: 2026-12-08. QA Chromium run 48062029944, artefacto 16167643432, commit probado `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- M7 §7.1, viewport 390 px: grupo 1 de cuatro imágenes alcanza scrollWidth 2692 px en un contenedor de 308 px; grupo 2 de cuatro imágenes alcanza 2934 px. En ambos hay diferencia vertical de 11 px entre dos filas de imágenes. Los contenedores sí tienen role=region, aria-label, tabindex=0 y aviso móvil; el documento no presenta overflow global.
+- Impacto: recorrido horizontal extenso y composición no alineada en móvil. Revisar separación de grupos, orden y estrategia responsive sin perder la relación con el texto ni recortar las figuras.
+- Estado: ABIERTO; no se modificó código durante auditoría.

@@ -59,3 +59,43 @@ Se rectifica el conteo preliminar de cuatro QR fuente indicado arriba. La audito
 Por tanto, los seis iframes actuales no representan seis QR: son cinco contextos de QR convertidos más un reproductor Sleep Mode preexistente. Se conservan reproductores separados cuando el mismo video se utiliza en dos contextos diferentes. El test del run 48062029944 que esperaba cuatro iframes exactos utiliza una expectativa obsoleta; no debe usarse para concluir que sobran reproductores.
 
 La auditoría histórica indica que los destinos/IDs fueron cotejados y que la implementación preservó los cinco contextos fuente. Aun así, la reproducción real no fue certificada: el registro previo marca `playbackVerified=false` y deja pendiente la prueba Beta de Play/audio/video. La asociación por página que se había inferido en esta revisión se retira como no confirmada; el mapeo por contexto de la auditoría histórica prevalece.
+
+
+## Suplemento de inspección visual y QA responsive — M7 (2026-12-08)
+
+### Fuentes revisadas
+
+Se inspeccionaron las páginas visuales de referencia 63–74: diagramas de relé, fusileras/leyendas de fusibles, arneses, puntos de conexión, Kill Switch, ejemplo Yamaha WR155, ejemplo Honda Africa Twin 2022, iconografía EPC/testigo de motor y advertencias. Las páginas 75–76 son imágenes vacías de marcador y no aportan figuras para M7. La comparación detallada figura por figura con cada bloque web sigue en curso; no se declara equivalencia completa solo por haber inspeccionado las páginas.
+
+### QA Chromium del sitio productivo
+
+- Evidencia: run 48062029944, artefacto 16167643432, commit probado `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- Viewports: 320, 360, 390, 430, 768, 850, 1024 y 1440 px.
+- En los ocho anchos: HTTP 200; 52 imágenes cargadas; cero imágenes rotas; cero imágenes sin atributo alt; cero overflow horizontal del documento.
+- Lock y Unlock son recursos independientes y están insertados en línea: `m7_sleep_mode_locks.png` y `m7_sleep_mode_unlocks.png`. El CSS los presenta a 24 px de alto; el ancho observado es 19 px. Su tamaño y separación requieren cotejo final de legibilidad con la página fuente.
+- El test general terminó FAIL por múltiples módulos. En M7, además del aviso cuadrado, las comprobaciones detectan grupos de imágenes con filas desalineadas y alturas variables; se documentan abajo.
+
+### Hallazgo M7-IMG-001 — grupos mixtos de relés/motocicletas
+
+En el viewport móvil de 390 px, los grupos de «7.1. Configuración y Conexión de Relés» presentan:
+- Grupo 1: `m2_configuracion_del_relee_1.png` (202×260), `m2_configuracion_del_relee_2.png` (249×260), `m7_rele_carcasa_sellada.png` (960×1426) y `m7_reles_prolink_12v_24v.png` (1201×1117). El contenedor mide 308 px y su contenido horizontal alcanza 2692 px; dos imágenes quedan 11 px más abajo que las otras.
+- Grupo 2: `moto_kill_switch_referencia.webp` (1039×589), `moto_rele_pulso_negativo.webp` (1135×1329), `m2_empalmes_1.png` (222×260) y `m2_empalmes_2.png` (458×260). El contenedor mide 308 px y su contenido alcanza 2934 px; también hay una diferencia de 11 px entre las filas.
+- Ambos contenedores tienen `role=region`, nombre accesible, `tabindex=0` y aviso móvil «Desliza horizontalmente…»; el documento no presenta overflow global. Sin embargo, las imágenes de gran tamaño requieren desplazamiento horizontal extenso y las filas no quedan alineadas. Se recomienda revisar su agrupación/maquetación móvil en la fase de corrección.
+
+En escritorio (1440 px), los mismos grupos conservan galerías horizontales con contenido de 2704 y 2946 px respectivamente. Los grupos 4 y 5 de relés y los grupos Ford/BCM de §7.5 presentan secuencias distintas y no se deben fusionar con estos hallazgos.
+
+### Hallazgo M7-IMG-002 — proporción del triángulo de advertencia
+
+El icono rojo `warning_icon1.png` de la línea 34 de `modulos/modulo7.html` se renderiza a 34×34 px. El recurso fuente mide 1798×1963 px (proporción 0.916:1), por lo que la caja cuadrada lo deforma. Se incorpora a BLK-007, junto con los casos ya identificados en M5/M6. No se corrigió durante la auditoría.
+
+### Videos y QR
+
+Se mantiene la rectificación de cinco contextos QR convertidos más el reproductor Sleep Mode preexistente: seis iframes, cuatro IDs únicos. El registro histórico cotejó los destinos; la prueba Beta de reproducción real sigue pendiente (Play/audio/video). El QA automatizado que exige cuatro iframes exactos no representa la estructura aceptada.
+
+### Estado de M7
+
+- Inventario de rutas y carga responsive: completado estáticamente/Chromium.
+- Cotejo visual de las 52 imágenes, iconos funcionales y correspondencia fuente→web: parcial.
+- QR/IDs: cotejo histórico disponible; reproducción real Beta pendiente.
+- Hallazgos abiertos: M7-IMG-001 y M7-IMG-002.
+- No se modificó código productivo durante esta auditoría.

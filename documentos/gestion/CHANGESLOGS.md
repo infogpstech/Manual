@@ -11474,3 +11474,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió el conteo preliminar: son cinco apariciones QR en cinco contextos, con cuatro IDs únicos; el sexto iframe es el reproductor Sleep Mode preexistente.
 - La auditoría histórica MAN-M7-QR-VIDEO-EMBED-001 documenta el cotejo de destinos y la conservación de duplicados contextuales. Reproducción real en Beta pendiente.
 - El test que espera cuatro iframes exactos no refleja el estado aceptado de seis reproductores; no se modifica código durante la auditoría.
+
+
+## 2026-12-08 — suplemento de auditoría M7
+- QA Chromium: 52 imágenes cargadas, sin roturas/alt ausentes/overflow global en ocho anchos; páginas fuente 63–74 inspeccionadas.
+- Dos grupos mixtos de §7.1 requieren revisión móvil: 2692/2934 px de scrollWidth en 390 px y diferencia vertical de 11 px entre filas (BLK-008).
+- Icono rojo 34×34 distorsionado respecto de la proporción original 1798×1963 (ampliación BLK-007).
+- QR: cinco contextos convertidos más Sleep Mode preexistente; seis iframes, cuatro IDs. Playback Beta pendiente.

@@ -1264,3 +1264,11 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Se rectifica el conteo preliminar: la auditoría histórica `MAN-M7-QR-VIDEO-EMBED-001` (commit `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`) documentó cinco apariciones QR en cinco contextos y cuatro IDs únicos.
 - Los seis iframes actuales son cinco reproductores que sustituyen los contextos QR más el video Sleep Mode preexistente. Se conservan duplicados de ID cuando aparecen en contextos diferentes.
 - Destinos/IDs cotejados en auditoría histórica; reproducción real Play/audio/video sigue pendiente Beta. El test que esperaba cuatro iframes exactos está obsoleto.
+
+
+## MAN-IMG-M7-002 — QA responsive y hallazgos visuales iniciales (2026-12-08)
+- 52/52 imágenes cargadas, sin roturas, alt ausentes ni overflow global en ocho anchos; páginas visuales fuente 63–74 inspeccionadas.
+- Dos grupos mixtos en §7.1 tienen scrollWidth 2692/2934 px en viewport 390 px y desalineación vertical de 11 px entre filas. Controles accesibles presentes; corrección responsive pendiente (BLK-008).
+- Icono de advertencia rojo 34×34 frente a proporción fuente 1798×1963; añadir a BLK-007.
+- QR: cinco contextos convertidos y un reproductor Sleep Mode preexistente; cuatro IDs únicos. Reproducción real Beta pendiente.
+- Auditoría: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`. Sin cambios de código.
