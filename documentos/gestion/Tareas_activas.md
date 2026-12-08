@@ -155,3 +155,16 @@
 - Acción propuesta: trasladar el historial al registro de gestión/versionado o retirarlo del contenido formativo web.
 - Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-EDIT-001.
 - QA responsive M10 aprobado; estos pendientes son de contenido/editorial.
+
+## MAN-M11-SOURCE-001 — trazabilidad documental ST-907
+- Estado: ABIERTO.
+- Hallazgo: no se encontró ST-907, CrediQ, R2 ni el formulario/arnés específico en `documentos/fuentes/manual/manual.html`.
+- Acción propuesta: identificar y registrar el documento de origen aprobado que respalda el contenido, las tres imágenes, la asignación de pines y el alcance de monitoreo.
+- Evidencia: `Auditoria_MAN-M11-VISUAL-001.md`, sección MAN-M11-SOURCE-001.
+
+## MAN-M11-EDIT-001 — metatexto ST-907
+- Estado: ABIERTO.
+- Hallazgo: «Este módulo reúne únicamente…» y «la nota de la fuente indica…».
+- Acción propuesta: expresar directamente las condiciones operativas y eliminar referencias a la estructura del manual o procedencia documental.
+- Evidencia: `Auditoria_MAN-M11-VISUAL-001.md`, sección MAN-M11-EDIT-001.
+- QA visual M11 aprobado en cuatro viewports.
