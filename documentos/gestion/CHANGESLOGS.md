@@ -12078,3 +12078,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se evitó alterar instrucciones técnicas sin fuente suficiente. La implementación productiva continuará al desbloquear esas dependencias.
 - Plan: `Plan_IMPLEMENTACION_CORRECCIONES_M2-M12_001.md`.
 - Commits: plan `78d94555f845935d306442428a724e32e0dbd5b4`; tareas `d693cf4785a4ae0fdcaa260b502ecc8dd59f767a`; checkpoint `5f1b02d87e944ed92d5867e59f19ec5c6ca2000f`.
+
+## 2026-12-08 — implementación productiva M2 y M3 (MAN-IMPL-M2-M3-001)
+
+- M2: se añadió advertencia de seguridad en §2.3.3 para validar por OEM la ubicación y el recorrido del micrófono respecto a airbags. Se mantuvo el orden de las seis imágenes de la galería. Commit `50e0cb5f33cc95a709a8c61f95ea39f1907babe8`.
+- M3: se explicitó la verificación de testigos en posición de ignición antes del arranque, conservando la remisión OEM de Smart Key y el registro posterior de testigos persistentes. Commit `e5589b846747cef739171e12287e8e6087763524`.
+- Code review manual focalizado: posiciones de inserción, referencias de imágenes, orden de figuras y secuencia textual comprobados. Sin ejecución de suites largas ni afirmación de PASS automatizado.
+- Registro detallado: `Implementacion_MAN-IMPL-M2-M3-001.md`.
