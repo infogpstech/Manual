@@ -72,3 +72,13 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 
 - QA focalizado de M2 (commit `97bde11`): falló en 768, 850 y 1440 px por distorsión de proporción de la figura vertical GV75W. Causa identificada y corrección CSS aplicada en commit siguiente; repetir QA antes de cerrar.
 - Sigue abierta la comparación de orden y ubicación de todas las figuras con Word/PDF; no cerrar M2.
+
+
+## MAN-M2-IMG-RESTART-001 — modelos GPS en una fila sin scroll horizontal
+- Estado: IMPLEMENTADO; QA renderizado pendiente.
+- Commit CSS: `14ab878b743cfad5bd4774b1c981f6c18ebfa1d6`.
+- Se cambió `.m2-models-overview--compact` de una columna a dos columnas proporcionales (2fr/0.8fr), de modo que los modelos actuales GV300W/GV310LAU/GV58LAU y GV75W se muestran en una fila. Los modelos obsoletos _1/_2 también conservan su fila horizontal.
+- En pantallas de hasta 600 px se mantienen dos columnas, con gap de 6 px y altura máxima de imagen de 150 px; en escritorio, 220 px. Se preserva la proporción y se limita cada imagen al ancho de su columna.
+- No se agregó scroll horizontal, carrusel ni sustitución de imágenes. _5/_6 siguen lado a lado.
+- Pendiente: Chromium responsive en 320/360/390/430/600/768/850/1024/1440 px; confirmar cero overflow y legibilidad. Ajustar si las mediciones lo requieren.
+- M2 sigue abierto por el orden de página 9 y el cotejo visual completo de figuras con las fuentes.
