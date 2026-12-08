@@ -56,7 +56,7 @@
 - Capturas 390 px y 1440 px revisadas.
 
 ## MAN-M7-VISUAL-001 — auditoría renderizada y secuencias de figuras
-- Estado: QA geométrico de secuencias PASS y orden GV58LAU cotejado con p.45. Auditoría visual integral y comparación de los recursos Ford PNG/WEBP siguen abiertos; la descarga segmentada del PNG no produjo una imagen verificable.
+- Estado: QA geométrico de secuencias PASS y orden GV58LAU cotejado con p.45. Auditoría visual integral y comparación de los recursos Ford PNG/WEBP siguen abiertos; se recuperó el PNG completo en base64 (5.48 MB), pero el visor rechaza el data URI por límite RPC y no existe materialización local; el cotejo visual sigue pendiente.
 - Captura actual: run `48131318690`, artifact `qa-rendered-m7-430`, ID `16200122627`; ocho viewports, 59 imágenes, cero rotas/alt ausentes/overflow; EPC inline, figuras Volvo/Z125 y warning icon con proporción correcta.
 - Tres grupos de imágenes (4/2/4) verificados con Chromium: columna hasta 850 px, fila desde 1024 px, orden conservado e hints ocultos; PASS en ocho viewports, artifact `qa-rendered-m7-432` ID `16198883476`.
 - Pendiente: comparar ambos archivos de fotografía física Ford (PNG 1068×1658 / WEBP 755×947) y completar cotejo de todas las páginas fuente.
@@ -158,11 +158,11 @@
 - QA responsive M10 aprobado; estos pendientes son de contenido/editorial.
 
 ## MAN-M11-SOURCE-001 — trazabilidad documental ST-907
-- Estado: ABIERTO.
-- Hallazgo: no se encontró ST-907, CrediQ, R2 ni el formulario/arnés específico en `documentos/fuentes/manual/manual.html`.
-- Acción propuesta: identificar y registrar el documento de origen aprobado que respalda el contenido, las tres imágenes, la asignación de pines y el alcance de monitoreo.
-- Evidencia: `Auditoria_MAN-M11-VISUAL-001.md`, sección MAN-M11-SOURCE-001.
-
+- Estado: COMPLETADO — fuente ST-907 recuperada y cotejada.
+- Fuentes: `GPS Tracker ST.pdf/.docx`, recuperadas del paquete de trazabilidad.
+- Se confirmaron el uso en vehículos financiados por CrediQ, compatibilidad GV58LAU/GV310LAU, alimentación +12 V/GND, ubicación oculta y separada, prefijo R2 para IMEI/SIM y prueba de Monitoreo limitada a ubicación.
+- El pinout se corrigió: pin 85 no se utiliza; pin 30 y 87a no tienen función especificada en el texto fuente. El diagrama web con asignación incorrecta se retiró del HTML.
+- Pendiente visual independiente: fotografía frontal/posterior original no integrada (MAN-M11-VISUAL-001).
 ## MAN-M11-EDIT-001 — metatexto ST-907
 - Estado: COMPLETADO — alcance operativo expresado directamente en M11.
 - Hallazgo: «Este módulo reúne únicamente…» y «la nota de la fuente indica…».
