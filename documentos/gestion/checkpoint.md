@@ -2230,3 +2230,5 @@
 - M2 sigue abierto hasta inspeccionar las nuevas capturas y terminar el cotejo integral de imágenes del módulo.
 
 - Auditoría ampliada a páginas fuente 9–13 y discrepancias de presentación registradas en commit `f5daacb69c301e2fa6bebcf3329452dd0f699628`; M2 continúa abierto.
+
+- Registro de tareas para MAN-M2-IMG-ORDER-001 actualizado en commit `96903994b9b3452c59bc2e114d48e3fec30711d3`; QA renderizado de esta nueva implementación sigue pendiente.
