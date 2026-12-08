@@ -14603,3 +14603,15 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [ ] Verificar tres grupos 4/2/4: fila horizontal en escritorio, apilado vertical hasta 850 px, orden y hint.
 - [ ] Comparar PNG y WEBP de fotografía física Ford contra la fuente; no eliminar sin evidencia.
 - Evidencia: run `48131318690`, artifact `qa-rendered-m7-430`, ID `16200122627`. La auditoría visual integral M7 permanece abierta.
+
+## MAN-M7-IMG-001 — validación geométrica de secuencias (2026-12-08)
+
+- [x] Tres grupos con 4/2/4 figuras.
+- [x] Orden de figuras conservado.
+- [x] Apilado vertical en 320/360/390/430/768/850 px.
+- [x] Distribución horizontal en 1024/1440 px.
+- [x] Hints hermanos presentes y ocultos según CSS.
+- [x] 59 imágenes cargadas; cero rotas, alt ausentes y overflow.
+- [x] Icono de advertencia conserva proporción.
+- Evidencia: run `48132452293`, artifact `qa-rendered-m7-432`, ID `16198883476`.
+- Pendiente separado: comparación visual de fotografías Ford PNG/WEBP y cotejo integral de la fuente.

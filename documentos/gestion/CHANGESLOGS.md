@@ -11946,3 +11946,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Ajustada medición de tablas sin wrapper para no marcar como overflow una tabla que cabe en su contenedor.
 - Añadidas excepciones explícitas de escala para figuras M3/M4, manteniendo sus pruebas focalizadas.
 - Registrado hallazgo M11: faltan dos imágenes estáticas accesibles del ST-907, pendiente de comparación con Parte XI.
+
+## 2026-12-08 — M7-IMG-001 / secuencias responsive verificadas
+
+- Chromium PASS en ocho viewports; tres secuencias 4/2/4, apiladas en móvil/tablet y horizontales en escritorio, orden conservado.
+- 59 imágenes, cero rotas/alt ausentes/overflow; warning icon proporcional.
+- Artifact `qa-rendered-m7-432`, ID `16198883476`, run `48132452293`.
+- Queda abierta la comparación visual de fotografías Ford PNG/WEBP y el cotejo integral de la fuente.

@@ -428,3 +428,13 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - M7-IMG-009: se conserva la fotografía física PNG en el ejemplo Ford y la referencia WEBP posterior; son archivos distintos y no se ha demostrado que sean duplicados visuales. No eliminar hasta comparar ambos recursos y la fuente.
 - M7-IMG-010: semántica de advertencias ya correcta: rojo junto a la precaución sobre positivo constante/picos; amarillo para la variación de sistemas de motocicleta.
 - Capturas inspeccionadas: móvil 390 px y escritorio 1440 px. La auditoría visual completa de M7 continúa abierta.
+
+## Resultado de QA geométrico M7 — PASS (2026-12-08)
+
+- Commit de código probado: `efdc3f59b7523eb8cbe72325b11d99fb4f57a0d7`.
+- Run: `48132452293`; job «M7 · capturas renderizadas focalizadas»; artifact `qa-rendered-m7-432`, ID `16198883476`.
+- PASS en ocho viewports (320, 360, 390, 430, 768, 850, 1024 y 1440 px).
+- Las tres secuencias contienen exactamente 4, 2 y 4 figuras, conservan el orden, usan `column` hasta 850 px y `row` desde 1024 px; los hints hermanos existen y permanecen ocultos conforme al CSS.
+- En todos los viewports: 59 imágenes, cero rotas, cero alt ausentes, cero overflow horizontal; icono de advertencia 34×37 px con error de proporción 0.00027.
+- Se confirma M7-IMG-001 (agrupación y orientación responsive) corregido y verificado. EPC inline, recursos Volvo/Z125, composición Ford y advertencias mantienen los controles de integridad previos.
+- Pendiente de la auditoría visual integral: cotejar el resto de las figuras contra páginas fuente y comparar visualmente los archivos PNG (1068×1658) y WEBP (755×947) de la fotografía física Ford antes de decidir si son recursos distintos o duplicación. No eliminar ninguno sin evidencia.

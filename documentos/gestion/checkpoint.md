@@ -995,3 +995,12 @@
 - Se actualizaron las aserciones M3 a la estructura vigente (4 pasos, 6 imágenes, EPC inline, diagrama separado, alturas proporcionales, sección OEM completa) y el cálculo del ancho de tablas sin wrapper.
 - Se añadieron excepciones explícitas para figuras M3/M4 con reglas de escala específicas, cubiertas por QA focalizado.
 - Pendiente re-ejecutar el reporte general; M11 queda como hallazgo nuevo y separado.
+
+## MAN-M7-VISUAL-001 — QA geométrico PASS (2026-12-08)
+
+- Run `48132452293`, job M7 capturas renderizadas; artifact `qa-rendered-m7-432`, ID `16198883476`.
+- PASS en 320/360/390/430/768/850/1024/1440 px.
+- Tres grupos de figuras con 4/2/4 elementos: apilados verticalmente hasta 850 px y horizontales en escritorio; orden conservado e hints hermanos presentes/ocultos.
+- 59 imágenes; cero rotas, alt ausentes u overflow. Warning icon 34×37 px con proporción natural.
+- M7-IMG-001 cerrado. Auditoría M7 sigue abierta para cotejo integral de imágenes fuente y comparación de dos fotografías Ford PNG/WEBP antes de resolver posible duplicación.
+- Commit con cambios de workflow: `efdc3f59b7523eb8cbe72325b11d99fb4f57a0d7`; HEAD documental actual se registra tras este checkpoint.

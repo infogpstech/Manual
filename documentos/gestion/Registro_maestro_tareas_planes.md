@@ -1583,3 +1583,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Alineado `visual-manual.cjs` con la estructura actual de M3/M4; re-test general pendiente.
 - Reporte `qa-visual-manual-429` señala ocho fallos M11 por dos imágenes estáticas del ST-907 ausentes; tarea `MAN-M11-VISUAL-001` abierta para verificar recursos exactos de Parte XI.
+
+### MAN-M7-IMG-001 — cierre de secuencias responsive (2026-12-08)
+
+- Chromium PASS ocho viewports; grupos 4/2/4, vertical hasta 850 px y horizontal en escritorio, orden/hints verificados.
+- 59 imágenes, cero rotas/alt ausentes/overflow; icono de advertencia proporcional.
+- Artifact `16198883476`, run `48132452293`.
+- Auditoría visual integral M7 y comparación de archivos Ford PNG/WEBP continúan pendientes.
