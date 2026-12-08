@@ -1446,3 +1446,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 ## MAN-IMG-M5/M6-QA-002 — corrección de proporción de advertencias
 - M5: cinco iconos y M6: un icono pasan a usar altura automática con clase específica, manteniendo ancho de 34 px y proporción fuente 1798×1963.
 - No se altera CSS global ni iconografía de otros módulos. QA responsive pendiente.
+
+
+## MAN-M3-IMG-016-017 — completar infografías de recepción/inspección
+- La infografía de aseguramiento del área ya estaba integrada; la infografía del protocolo de inspección visual interior estaba disponible en assets y CSS pero no tenía referencia en M3.
+- Se insertó una vez antes del inicio del procedimiento de instalación, junto al contexto de inspección visual interior, con alt descriptivo.
+- QA Chromium pendiente.
+- Auditoría/plan: `Auditoria_Plan_MAN-M3-IMG-016-017.md`.

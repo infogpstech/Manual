@@ -732,3 +732,10 @@
 - M5: cinco triángulos y M6: un triángulo ahora usan `.warning-icon--m5m6` con `height:auto`, conservando el ancho base de 34 px y la proporción original 1798×1963.
 - No se modificó la regla global ni la iconografía de otros módulos.
 - Producción: `eae13c1efad09c9a2ab2f3d33550893ef0aa4ff4`. QA Chromium responsive pendiente.
+
+
+## MAN-M3-IMG-016-017 — integración de infografía pendiente (2026-12-08)
+
+- Se integró `m3_protocolo_inspeccion_visual_interior.webp` antes de `m3-inicio-procedimiento-instalacion`, en el contexto de inspección visual interior. La infografía de aseguramiento del área ya estaba integrada.
+- Ambas infografías quedan con una referencia única, alt descriptivo y estilos específicos existentes.
+- Producción: integración registrada en el commit de esta tarea; QA Chromium pendiente.

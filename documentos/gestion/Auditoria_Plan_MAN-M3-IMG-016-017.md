@@ -22,3 +22,11 @@
 - Las dos imágenes se integran una vez, en el orden previsto por la fuente.
 - No se duplican figuras ni se modifica el texto técnico existente.
 - M3 carga ambas imágenes en escritorio y móvil sin overflow ni errores.
+
+
+## Integración MAN-M3-IMG-016-017 — image17 (2026-12-08)
+
+- La infografía `m3_protocolo_inspeccion_visual_interior.webp` estaba disponible en assets y tenía reglas CSS específicas, pero no estaba referenciada en M3.
+- Se insertó una sola vez antes del encabezado `m3-inicio-procedimiento-instalacion`, en el contexto de la inspección visual interior, con alt descriptivo y carga diferida.
+- La infografía de aseguramiento del área (image16) ya estaba integrada; se conserva sin duplicar.
+- Verificación estática: una referencia image16 y una referencia image17; ancla única; CSS específico existente. QA Chromium pendiente.
