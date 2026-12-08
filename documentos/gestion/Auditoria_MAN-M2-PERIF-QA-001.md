@@ -46,3 +46,7 @@ No hay evidencia de que las figuras excedentes sean contenido erróneo: las 18 r
 
 ## Limitación
 La comparación de imágenes en esta tarea se apoya en la auditoría M2 ya existente y en la comprobación de rutas de archivo. La aceptación visual manual y Beta física siguen siendo verificaciones distintas.
+
+
+## Addendum de implementación
+La primera actualización de conteo permitió que Chromium cargara las 18 imágenes y verificara 7 galerías. El run `48101064295`, job `147600206969`, falló únicamente porque el test exigía 4 acordeones; el HTML contiene 3 secciones principales y las 3 se expandieron. Se añade `EXPECTED_ACCORDION_COUNT=3`; el contenido productivo permanece intacto.

@@ -1390,3 +1390,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-NAV-QA-001 — implementación:** el test abre padre e hijo `m3-formularios-recepcion` antes de validar el enlace ampliado. Se conserva el resto de las aserciones; nuevo resultado Chromium pendiente.
+
+
+**MAN-M2-PERIF-QA-001 — refinamiento:** el HTML vigente contiene 3 acordeones principales, todos expandidos. El test ahora usa `EXPECTED_ACCORDION_COUNT=3`; se mantiene toda la cobertura. Run 48101064295 confirmó 18 imágenes cargadas, 7 galerías, cero overflow, offset y caption correctos; PASS final pendiente.

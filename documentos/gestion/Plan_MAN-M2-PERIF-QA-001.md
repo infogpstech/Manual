@@ -26,3 +26,7 @@ Solo se cierra con el job M2 en SUCCESS, ocho viewports completados y todas las 
 
 ## Exclusiones
 No editar `modulos/modulo2.html`, CSS, imágenes, pinouts, instrucciones eléctricas ni textos de privacidad.
+
+
+## Ajuste adicional confirmado
+La jerarquía vigente de M2 tiene 3 acordeones principales (2.1, 2.2 y 2.3). El run `48101064295` confirmó 3/3 expandidos y el test falló únicamente porque esperaba 4. Añadir `EXPECTED_ACCORDION_COUNT = 3`; no cambiar el HTML ni reducir la cobertura de expansión.

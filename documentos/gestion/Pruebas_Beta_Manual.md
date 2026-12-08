@@ -14543,3 +14543,10 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [ ] Revisar y clasificar las incidencias del QA visual global (run 47987599617); el fallo global no invalida los jobs focalizados que sí terminaron SUCCESS.
 - [ ] Tras una futura corrección autorizada, repetir QA M3 y QA visual global.
 
+
+
+## M2 — MAN-M2-PERIF-QA-001, actualización de criterios (2026-12-08)
+- [ ] Validar 3 acordeones principales expandidos (2.1, 2.2 y 2.3), no cuatro; la estructura vigente del HTML contiene exactamente esos tres.
+- [ ] Validar 7 galerías y 18 figuras periféricas cargadas con alt en 320/360/390/430/768/850/1024/1440 px.
+- [ ] Cero overflow, errores JS/consola; caption de módulo adicional correcto y separación del encabezado 2.3.6 frente al control sticky.
+- **Evidencia previa:** run 48101064295/job 147600206969 confirmó las métricas visuales y falló únicamente por el conteo antiguo de cuatro acordeones. Repetir tras la actualización del test.

@@ -511,3 +511,11 @@
 - Se conservan las aserciones del enlace original, `target`, `noopener noreferrer`, accesibilidad y apertura del WebP.
 - Commit de auditoría/plan: `3239b8e380a6f1123689198a3245223b0f129434`.
 - Resultado del job de navegación en nuevo run pendiente.
+
+
+## MAN-M2-PERIF-QA-001 — ajuste de jerarquía del test (2026-12-08)
+
+- Run `48101064295`, job `147600206969`, artefacto `16186881682`: 8/8 viewports; 18/18 imágenes cargadas con alt, 7 galerías, cero overflow, caption de temperatura correcto, offset sticky PASS, cero errores JS/consola.
+- Único fallo: el test exigía 4 acordeones, pero el HTML actual tiene 3 secciones principales (2.1 Introducción Técnica, 2.2 Arquitectura de Hardware, 2.3 Instalación de Periféricos), todas expandidas. Se actualiza el contrato a 3; no se modifica HTML.
+- Se actualiza también el registro histórico de Beta que aún indicaba 4 acordeones/14 figuras/6 galerías.
+- Estado: segunda corrección del test; nueva ejecución Chromium pendiente.

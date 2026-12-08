@@ -11726,3 +11726,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se mantienen las validaciones de seguridad y accesibilidad del enlace. No se modificó el HTML ni el diseño del módulo.
 - Auditoría/plan: `Auditoria_MAN-NAV-QA-001.md`, `Plan_MAN-NAV-QA-001.md`.
 - Respaldo del script: `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`. Chromium pendiente.
+
+
+## 2026-12-08 — MAN-M2-PERIF-QA-001: alinear conteo de acordeones
+- La jerarquía actual de M2 contiene tres acordeones principales (2.1, 2.2 y 2.3); el test ahora exige 3/3 expandidos.
+- La ejecución anterior confirmó 18 imágenes cargadas con alt, 7 galerías, cero overflow, caption/offset correctos y cero errores JS/consola en ocho viewports; el único fallo fue la expectativa antigua de cuatro acordeones.
+- No se modificó el HTML ni el diseño productivo.

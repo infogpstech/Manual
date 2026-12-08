@@ -6,6 +6,7 @@ const OUTPUT = path.join(process.cwd(), 'resultados-qa-m2');
 const WIDTHS = [320, 360, 390, 430, 768, 850, 1024, 1440];
 const EXPECTED_GALLERY_COUNT = 7;
 const EXPECTED_FIGURE_COUNT = 18;
+const EXPECTED_ACCORDION_COUNT = 3;
 const failures = [];
 const results = [];
 
@@ -99,7 +100,7 @@ const results = [];
         });
 
         if (metrics.horizontalOverflow) failures.push(`${width}px: overflow ${metrics.documentWidth}>${metrics.viewportWidth}`);
-        if (metrics.accordionCount !== 4 || metrics.expandedAccordionCount !== 4) failures.push(`${width}px: no se expandieron los cuatro acordeones`);
+        if (metrics.accordionCount !== EXPECTED_ACCORDION_COUNT || metrics.expandedAccordionCount !== EXPECTED_ACCORDION_COUNT) failures.push(`${width}px: se esperaban ${EXPECTED_ACCORDION_COUNT} acordeones expandidos; obtenidos ${metrics.accordionCount}/${metrics.expandedAccordionCount}`);
         if (metrics.galleryCount !== EXPECTED_GALLERY_COUNT || metrics.figureCount !== EXPECTED_FIGURE_COUNT) failures.push(`${width}px: galerías/figuras esperadas ${EXPECTED_GALLERY_COUNT}/${EXPECTED_FIGURE_COUNT}; obtenidas ${metrics.galleryCount}/${metrics.figureCount}`);
         if (metrics.images.length !== EXPECTED_FIGURE_COUNT || metrics.images.some(image => !image.loaded || !image.alt?.trim())) failures.push(`${width}px: imágenes no cargadas o sin texto alternativo`);
         if (!metrics.temperatureTextFound || !metrics.temperatureCaption?.toLowerCase().includes('requiere el módulo adicional')) failures.push(`${width}px: discrepancia en el texto del sensor de temperatura`);
