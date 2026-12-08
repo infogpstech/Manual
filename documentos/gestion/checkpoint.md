@@ -801,3 +801,10 @@
 - Se reforzó la restauración: al abrir el panel, primero se resuelve el enlace que coincide con el hash de la página actual; después se usa href/hash guardado y, como último recurso, etiqueta.
 - Evita depender exclusivamente del estado persistido cuando el navegador restaura el hash por historial/recarga.
 - Producción: commit `83d2a556c3741742fba008e5c9143353be72f611`; QA Chromium pendiente.
+
+
+## MAN-NAV-003 — aislamiento de contexto entre módulos (2026-12-08)
+
+- La restauración por href/hash/etiqueta guardados queda condicionada al mismo número de módulo. Al entrar a otro módulo sin hash, no se reactiva un tema antiguo; se usa el contexto inicial del módulo actual.
+- El hash actual de la página conserva prioridad.
+- Producción: commit `1b50fed7adf967a8dea81fd0b6b5a94375a6bb0a`; QA Chromium pendiente.

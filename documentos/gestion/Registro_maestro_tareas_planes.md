@@ -1484,3 +1484,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-NAV-003 — prioridad del hash:** la reapertura resuelve primero el enlace del hash actual, después href/hash persistido y finalmente etiqueta. QA Chromium pendiente.
+
+
+**MAN-NAV-003 — aislamiento entre módulos:** el href/hash/etiqueta persistidos solo se restauran si corresponden al módulo actual; se evita marcar como activo un tema de otra página. QA pendiente.

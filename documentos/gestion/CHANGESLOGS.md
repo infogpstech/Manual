@@ -11817,3 +11817,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - La restauración del panel prioriza el hash actual de la página antes del href/hash guardado, para respetar historial y recargas.
 - QA pendiente.
+
+
+## 2026-12-08 — MAN-NAV-003, aislamiento entre módulos
+
+- Evitada la restauración de un tema anterior cuando el usuario entra a un módulo distinto sin hash. El contexto guardado se aplica solo dentro del mismo módulo.
+- QA pendiente.
