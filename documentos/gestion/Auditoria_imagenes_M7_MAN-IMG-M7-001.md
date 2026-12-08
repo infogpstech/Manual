@@ -481,3 +481,12 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - Inventario: 59 imágenes antes/después.
 - Verificación manual: índices HTML confirman el orden fuente y la secuencia tiene un solo contenedor.
 - Commit: `20c3d95ef7651d9a2c0868ee0277187040d26b6f`.
+
+
+
+## Continuidad de cotejo M7 — página fuente 45 y fotografía Ford — 2026-12-08
+
+- Se inspeccionó visualmente `manual045.png`: la fuente muestra diagrama de relé y tres fotografías GV58LAU en el orden conjunto → vista lateral → vista inferior. La secuencia web ya coincide con ese orden por MAN-M7-VISUAL-011.
+- La comparación del par Ford continúa abierta: `ford-territory-2025-fusilera-fisica.webp` (755×947) pudo inspeccionarse; el PNG (1068×1658) excede la respuesta directa del conector. Se intentó recuperar por rangos base64 hasta más de 80,000 líneas, pero el conjunto incompleto no produjo una imagen verificable.
+- No se modificó ni sustituyó ninguno de los dos recursos Ford. No usar el WebP como reemplazo del PNG hasta comparar su contenido.
+- Estado: orden GV58LAU completado; cotejo Ford y auditoría visual integral siguen abiertos.
