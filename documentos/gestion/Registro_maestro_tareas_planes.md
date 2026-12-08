@@ -102,10 +102,12 @@
 - Referencias: `Auditoria_MAN-CORR-C11.md`, `Plan_MAN-CORR-C11.md`.
 
 ### MAN-CORR-C12 — secuencia de figuras de batería M3
-- Estado: IMPLEMENTACIÓN EN HEAD; QA PENDIENTE.
+- Estado: IMPLEMENTACIÓN EN HEAD; QA ESPECÍFICO FAIL, NO CERRAR.
 - HEAD contiene el orden corregido: diagramas serie→paralelo y después fotografía compuesta serie izquierda/paralelo derecha; CSS responsive y workflow Chromium específico.
-- El commit `1bc634a44fe08e6534dcec28cd1efcc4741e617c` no incluye resultado de ejecución del workflow; no declarar PASS.
-- Próximo paso: revisar el workflow `m3-battery-sequence`, capturas y reporte en 390/768/1366; corregir solo incidencias atribuibles.
+- Run 47987599617, job 147211756054: FAIL en 390/768/1366, tres incidencias. Artifact `qa-m3-battery-sequence-331`, ID 16135162528. El log resumido no expone los detalles por viewport; revisar `report.json` y capturas antes de atribuir causa.
+- El QA visual global del mismo run también falló; el job Chromium M2, navegación/teclado, M12, sticky M1–M12 y axe-core finalizaron SUCCESS.
+- HTML5 run 47987599565 SUCCESS; CSS run 47987599621 SUCCESS; render M11 run 47987599619 SUCCESS.
+- Próximo paso: descargar/revisar artifact 16135162528, identificar las tres aserciones fallidas y registrar causa. Esta sesión no autoriza modificar código, por lo que cualquier corrección deberá quedar para una sesión de implementación.
 - Referencias: `Auditoria_MAN-CORR-C12.md`, `Plan_MAN-CORR-C12.md`.
 
 ### MAN-CONTENT-PARITY-PART-III-001 — advertencia de batería

@@ -17888,3 +17888,13 @@
 - La rama avanzó mediante commit documental; HEAD verificado al iniciar este registro: `8cb5bedb00a78aaa00c8ea0cdad260ecb7371a86`.
 - `main` verificada en `9371492ebe968f9b4f6913d1d6f5e319c5e063e9`; no se realizó ninguna operación de escritura sobre ella.
 - No se modificó código ni se ejecutaron pruebas de producto. La validación de esta etapa es documental y de publicación Git.
+
+
+## MAN-CP-MAN-CORR-C12-QA-RESULTADO-2026-12-08
+- **HEAD probado:** `1bc634a44fe08e6534dcec28cd1efcc4741e617c` (commit C12).
+- **QA específico M3:** run `47987599617`, job `147211756054`, FAIL; 3 viewports (390/768/1366), 3 incidencias. Artifact `qa-m3-battery-sequence-331`, ID `16135162528`. El log solo resume el conteo; los detalles están en `report.json` y capturas del artifact, pendientes de inspección.
+- **QA visual global:** run `47987599617`, job chromium-responsive FAIL. No declarar aprobación global.
+- **Jobs PASS en el mismo run:** M2 focalizado, navegación/teclado, estructura M12, sticky M1–M12 y axe-core WCAG.
+- **Otros workflows:** HTML5 run `47987599565` SUCCESS; CSS run `47987599621` SUCCESS; render M11 run `47987599619` SUCCESS.
+- **Restricción de sesión:** solo documentación. No se cambia código para resolver las incidencias M3/globales.
+- **Siguiente paso exacto:** inspeccionar artifact `16135162528`, identificar las tres aserciones fallidas y actualizar el registro; las correcciones de código quedan fuera de esta sesión.

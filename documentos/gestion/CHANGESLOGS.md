@@ -11385,3 +11385,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se contrastó HEAD `1bc634a44fe08e6534dcec28cd1efcc4741e617c` con checkpoint C12 previo y se registró el avance M3 sin QA confirmado.
 - Los documentos históricos se conservan para trazabilidad. La migración exhaustiva de todos los planes y tareas heredados queda expresamente pendiente.
 - Solo documentación; sin cambios a código ni a `main`.
+
+## 2026-12-08 — registro de QA posterior a C12
+- C12 M3: run 47987599617/job 147211756054 FAIL, tres incidencias en 390/768/1366; artifact 16135162528 pendiente de inspección detallada.
+- QA visual global del mismo run FAIL. M2 focalizado, navegación/teclado, M12, sticky y axe-core SUCCESS; HTML5/CSS SUCCESS; render M11 SUCCESS.
+- No se modificó código; el siguiente paso es revisar el artifact y registrar las aserciones fallidas.

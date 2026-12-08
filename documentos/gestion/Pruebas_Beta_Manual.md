@@ -14536,3 +14536,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 
 ## Reinicio administrativo de estado — 2026-12-08
 Todas las casillas anteriormente marcadas se han desmarcado por instrucción administrativa. Los resultados automatizados históricos se conservan como evidencia descriptiva, pero cada prueba queda pendiente de revalidación sobre el HEAD/despliegue correspondiente. El registro operativo único es `Registro_maestro_tareas_planes.md`.
+
+
+## Evidencia CI posterior al commit C12 — 2026-12-08
+- [ ] Revisar artifact M3 `qa-m3-battery-sequence-331` (run 47987599617, artifact 16135162528); el job específico falló en 390/768/1366 con tres incidencias. No inferir la causa sin abrir `report.json` y capturas.
+- [ ] Revisar y clasificar las incidencias del QA visual global (run 47987599617); el fallo global no invalida los jobs focalizados que sí terminaron SUCCESS.
+- [ ] Tras una futura corrección autorizada, repetir QA M3 y QA visual global.
+
