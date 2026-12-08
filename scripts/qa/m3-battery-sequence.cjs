@@ -25,7 +25,8 @@ const failures=[],results=[];
      const pair=document.querySelector('.m3-battery-diagram-pair');
      const series=document.querySelector('img[src*="m3_baterias_serie_fuente"]');
      const parallel=document.querySelector('img[src*="m3_baterias_paralelo_fuente"]');
-     const photos=document.querySelector('img[src*="m1_inspeccion_de_vehiculo_8"]');
+     const seriesPhoto=document.querySelector('.m3-battery-photo-crop--series img');
+     const parallelPhoto=document.querySelector('.m3-battery-photo-crop--parallel img');
      const after=(a,b)=>!!(a&&b&&(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING));
      const columns=pair?getComputedStyle(pair).gridTemplateColumns.split(' ').filter(Boolean).length:0;
      const figures=pair?Array.from(pair.querySelectorAll('figure')):[];
@@ -35,14 +36,15 @@ const failures=[],results=[];
       pairContainsBoth:!!(pair&&pair.contains(series)&&pair.contains(parallel)),pairColumns:columns,figureCount:figures.length,
       seriesCaption:series?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       parallelCaption:parallel?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
-      photoCaption:photos?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
+      seriesPhotoCaption:seriesPhoto?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
+      parallelPhotoCaption:parallelPhoto?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       imageCount:images.length,brokenImages:images.filter(x=>!x.complete||x.naturalWidth===0).map(x=>x.getAttribute('src')),
       missingAlt:images.filter(x=>{const alt=x.getAttribute('alt');const decorative=alt===''&&x.classList.contains('warning-icon');return !x.hasAttribute('alt')||(!decorative&&!alt.trim());}).map(x=>x.getAttribute('src')),
       overflow:document.documentElement.scrollWidth>innerWidth,documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth};
     });
     if(m.pairCount!==1||!m.pairContainsBoth||m.figureCount!==2||!m.seriesFirst||!m.parallelBeforePhotos)failures.push(`${width}px: orden/agrupación incorrectos`);
-    if(m.pairColumns!==(width<=640?1:2))failures.push(`${width}px: columnas responsive incorrectas (${m.pairColumns})`);
-    if(!m.seriesCaption.includes('serie')||!m.parallelCaption.includes('paralelo')||!m.photoCaption.includes('serie')||!m.photoCaption.includes('paralelo'))failures.push(`${width}px: captions incompletos`);
+    if(m.pairColumns!==1)failures.push(`${width}px: se esperaba una sola columna para los diagramas (${m.pairColumns})`);
+    if(!m.seriesCaption.includes('serie')||!m.parallelCaption.includes('paralelo')||!m.seriesPhotoCaption.includes('serie')||!m.parallelPhotoCaption.includes('paralelo'))failures.push(`${width}px: captions incompletos o no corresponden a cada figura`);
     if(m.brokenImages.length||m.missingAlt.length)failures.push(`${width}px: imágenes rotas/alt ausente ${JSON.stringify({broken:m.brokenImages,missingAlt:m.missingAlt})}`);
     if(m.overflow)failures.push(`${width}px: overflow horizontal`);
     if(pageErrors.length||consoleErrors.length)failures.push(`${width}px: errores JS/consola ${JSON.stringify({pageErrors,consoleErrors})}`);

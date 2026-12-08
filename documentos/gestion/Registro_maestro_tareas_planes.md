@@ -1377,3 +1377,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Acción: cambiar expectativa a una columna y validar captions de las dos fotografías por separado. No cambiar HTML/CSS/medios.
 - Auditoría/plan: `Auditoria_MAN-M3-BATTERY-QA-001.md`, `Plan_MAN-M3-BATTERY-QA-001.md`.
 - Estado: auditoría y plan registrados; implementación y nueva prueba pendientes.
+
+
+**MAN-M3-BATTERY-QA-001 — implementación del test:** se alineó la expectativa de columnas con el diseño vertical y se separaron las comprobaciones de captions para las fotografías de serie y paralelo. No se modificó presentación productiva; PASS pendiente del siguiente run Chromium.

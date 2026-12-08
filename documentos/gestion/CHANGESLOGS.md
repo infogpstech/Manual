@@ -11711,3 +11711,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Auditoría/plan: `Auditoria_MAN-M2-PERIF-QA-001.md`, `Plan_MAN-M2-PERIF-QA-001.md`.
 - Respaldo del script: `ea16adabbc96cff6ee73634cfe300a743d175944`.
 - Resultado Chromium pendiente.
+
+
+## 2026-12-08 — MAN-M3-BATTERY-QA-001: alinear test con diseño vigente
+- El test ahora verifica una sola columna para los diagramas de baterías en móvil, tablet y escritorio, tal como define el CSS.
+- Se validan por separado los pies de las fotografías de instalación en serie y en paralelo; ya no se exige que un solo pie describa ambas.
+- No se modificó HTML, CSS ni recursos productivos.
+- Auditoría/plan: `Auditoria_MAN-M3-BATTERY-QA-001.md`, `Plan_MAN-M3-BATTERY-QA-001.md`.
+- Respaldo: `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`. Resultado Chromium pendiente.

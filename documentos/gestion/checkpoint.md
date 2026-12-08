@@ -482,3 +482,13 @@
 - Auditoría: `Auditoria_MAN-M3-BATTERY-QA-001.md`; plan: `Plan_MAN-M3-BATTERY-QA-001.md`.
 - Respaldo script: blob `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`; HTML `7bc6cb89d16ebc6ed863a6eb09df991509408684`; CSS `b8187d691c058d5a66ed10a11e4c361c6622385e`.
 - Fase: auditoría y plan; pendiente implementación del test y nueva ejecución Chromium. No se modifica diseño productivo.
+
+
+## MAN-M3-BATTERY-QA-001 — ajuste del contrato del test (2026-12-08)
+
+- Se modificó únicamente `scripts/qa/m3-battery-sequence.cjs`; respaldo blob `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`.
+- La aserción responsive ahora espera una columna en los tres anchos, conforme a `assets/css/style.css` y al diseño registrado en checkpoint.
+- El test consulta por separado las fotos `.m3-battery-photo-crop--series` y `.m3-battery-photo-crop--parallel`, validando cada caption contra su conexión.
+- Se conservan las verificaciones de orden, agrupación, carga, alt, overflow y errores JS/consola.
+- Commit de auditoría/plan: `36199ca79dd494b0df165e8f5f0d3faaf6a3fe69`.
+- Resultado Chromium posterior pendiente.
