@@ -565,3 +565,10 @@
 - No se modificaron HTML, CSS, identificadores ni rutas.
 - Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`; commit de auditoría `fafb1d790593edc4d421786c166c6c2808b12729`.
 - QA Chromium de navegación pendiente.
+
+
+## Cierre MAN-M2-PRIVACY-001 — 2026-12-08
+
+- Se alineó el texto de confidencialidad de M2 §2.3.3 con la fuente HTML p.87: la restricción se limita a información sobre la instalación del micrófono frente a terceros/personas ajenas al servicio; se conserva la comunicación exclusiva con el titular del contrato, privada y sin terceros.
+- Revalidación posterior al cambio: run `48102552764`, job `147605480651`, artefacto `16187710990`; PASS en ocho viewports. 3 acordeones expandidos, 7 galerías, 18 figuras cargadas con alt, cero overflow, caption correcto, sticky gap 31–32 px en 320–850 px y cero errores JS/consola.
+- MAN-M2-PRIVACY-001 cerrada. MAN-M2-PERIF-QA-001 cerrada. MAN-M2-PERIFÉRICOS-001 permanece parcialmente abierta por datos OEM de antena y validación de ubicaciones de micrófono.

@@ -1409,3 +1409,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Acción: incluir todos los encabezados M3 descendientes del panel raíz, conservando acordeones y orden documental.
 - Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`.
 - Estado: auditoría/plan registrados; implementación y Chromium pendientes.
+
+
+**MAN-M2-PRIVACY-001 — cierre:** redacción de privacidad alineada con fuente HTML p.87. QA posterior PASS en run `48102552764`, job `147605480651`, artefacto `16187710990` (8/8 viewports, cero incidencias). Subtarea cerrada; permanecen pendientes las dependencias OEM de antena y ubicaciones de micrófono de la tarea general M2.

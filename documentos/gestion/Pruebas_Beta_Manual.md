@@ -14546,7 +14546,8 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 
 
 ## M2 — MAN-M2-PERIF-QA-001, actualización de criterios (2026-12-08)
-- [ ] Validar 3 acordeones principales expandidos (2.1, 2.2 y 2.3), no cuatro; la estructura vigente del HTML contiene exactamente esos tres.
-- [ ] Validar 7 galerías y 18 figuras periféricas cargadas con alt en 320/360/390/430/768/850/1024/1440 px.
-- [ ] Cero overflow, errores JS/consola; caption de módulo adicional correcto y separación del encabezado 2.3.6 frente al control sticky.
-- **Evidencia previa:** run 48101064295/job 147600206969 confirmó las métricas visuales y falló únicamente por el conteo antiguo de cuatro acordeones. Repetir tras la actualización del test.
+- [x] 3 acordeones principales expandidos (2.1, 2.2 y 2.3).
+- [x] 7 galerías y 18 figuras periféricas cargadas con alt en 320/360/390/430/768/850/1024/1440 px.
+- [x] Cero overflow, errores JS/consola; caption de módulo adicional correcto y separación del encabezado 2.3.6 frente al control sticky.
+- **Resultado inicial:** PASS, run 48101768219, job 147602692231, artefacto 16185722213.
+- **Revalidación tras MAN-M2-PRIVACY-001:** PASS, run 48102552764, job 147605480651, artefacto 16187710990. Ocho viewports, cero incidencias.
