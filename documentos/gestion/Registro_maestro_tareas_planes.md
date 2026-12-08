@@ -1387,3 +1387,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Acción: abrir ambos niveles en orden y mantener las aserciones de seguridad/accesibilidad del enlace.
 - Auditoría/plan: `Auditoria_MAN-NAV-QA-001.md`, `Plan_MAN-NAV-QA-001.md`.
 - Estado: auditoría/plan registrados; implementación y Chromium pendientes.
+
+
+**MAN-NAV-QA-001 — implementación:** el test abre padre e hijo `m3-formularios-recepcion` antes de validar el enlace ampliado. Se conserva el resto de las aserciones; nuevo resultado Chromium pendiente.

@@ -11719,3 +11719,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se modificó HTML, CSS ni recursos productivos.
 - Auditoría/plan: `Auditoria_MAN-M3-BATTERY-QA-001.md`, `Plan_MAN-M3-BATTERY-QA-001.md`.
 - Respaldo: `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`. Resultado Chromium pendiente.
+
+
+## 2026-12-08 — MAN-NAV-QA-001: abrir acordeón interno en prueba M3
+- El test de navegación abre ahora el acordeón hijo `m3-formularios-recepcion` después del padre, que es donde realmente se encuentra el enlace de ampliación.
+- Se mantienen las validaciones de seguridad y accesibilidad del enlace. No se modificó el HTML ni el diseño del módulo.
+- Auditoría/plan: `Auditoria_MAN-NAV-QA-001.md`, `Plan_MAN-NAV-QA-001.md`.
+- Respaldo del script: `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`. Chromium pendiente.

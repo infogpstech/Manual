@@ -502,3 +502,12 @@
 - Auditoría: `Auditoria_MAN-NAV-QA-001.md`; plan: `Plan_MAN-NAV-QA-001.md`.
 - Respaldo del script: blob `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`; HTML M3: `7bc6cb89d16ebc6ed863a6eb09df991509408684`.
 - Estado: auditoría/plan registrados; implementación del test y nueva ejecución pendientes. No modificar HTML ni navegación productiva.
+
+
+## MAN-NAV-QA-001 — implementación del test de formulario M3 (2026-12-08)
+
+- Se modificó únicamente `scripts/qa/navigation-manual.cjs`; respaldo blob `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`.
+- La prueba ahora abre el acordeón padre y después el hijo `m3-formularios-recepcion` antes de esperar el enlace de ampliación.
+- Se conservan las aserciones del enlace original, `target`, `noopener noreferrer`, accesibilidad y apertura del WebP.
+- Commit de auditoría/plan: `3239b8e380a6f1123689198a3245223b0f129434`.
+- Resultado del job de navegación en nuevo run pendiente.
