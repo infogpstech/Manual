@@ -180,3 +180,5 @@
 - Se ajustó el job de incorporación/QA para no volver a crear la copia PNG de la fotografía p.68 y para contar el elemento por su clase de ubicación `.m7-relay-fuse-photo`. Commit: `f3d0fa17b24e3722409b8d87aa1926ac3feb1cf5`.
 
 - **Calidad de imagen Volvo:** la captura de escritorio mostró que el recorte de distribución (432×252 px) se ampliaba a casi 988 px. Se añadió la clase `.m7-volvo-distribution` para limitarlo a su ancho nativo en escritorio y al ancho disponible en móvil, evitando ampliación borrosa. Commit: `b7b8cb4823e80818fefd41f145650411f154b27a`.
+
+- Se añadió la regla CSS `.m7-volvo-distribution img` con `max-width:432px`; el diagrama se reduce en móvil según el contenedor y conserva su resolución nativa en escritorio. Commit: `76f2d64552f843f0c607a51e56444bcfa790db84`.
