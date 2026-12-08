@@ -766,3 +766,11 @@
 - Se documentaron precondiciones de encendido y registro de testigos; Smart Key remite al OEM, sin número universal de pulsaciones.
 - Se añadieron tres encabezados al sub-TOC M3 y se actualizó QA para 13 encabezados + 2 acordeones (15 enlaces).
 - QA Chromium de navegación, imágenes y responsive pendiente.
+
+
+## MAN-M4-SOLDER-SCOPE-001 — alcance de advertencia (2026-12-08)
+
+- Se aclaró que la advertencia sobre soldadura se refiere a empalmes generales del arnés y no constituye una prohibición absoluta.
+- Se documentó la excepción específica de M2 §2.3.3 para micrófono: conductores esmaltados con puntas estañadas, soldadura recomendada, aislamiento individual y cola de rata como alternativa condicionada cuando no se puede soldar.
+- No se generalizan terminales, pines ni métodos del micrófono a otros circuitos.
+- Producción: commit `3ea87164b04913d7051438e91e649e79705f9cec`; QA HTML5/Chromium pendiente.

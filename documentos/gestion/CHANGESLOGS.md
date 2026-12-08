@@ -11789,3 +11789,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Añadida confirmación de marca/modelo/color/año/placa/VIN y manejo de discrepancias antes de intervenir.
 - Reubicadas las infografías de identidad e inspección visual; Smart Key condicionado a OEM.
 - Sub-TOC M3 actualizado a 15 enlaces. QA Chromium pendiente.
+
+
+## 2026-12-08 — MAN-M4-SOLDER-SCOPE-001
+
+- Delimitado el alcance de la advertencia de soldadura en M4: no es prohibición absoluta y reconoce el procedimiento específico de micrófono de M2 §2.3.3, con soldadura recomendada, aislamiento individual y alternativa condicionada de cola de rata.
+- Sin extrapolar el método a otros circuitos. QA pendiente.

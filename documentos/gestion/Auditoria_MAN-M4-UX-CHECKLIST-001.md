@@ -10,3 +10,11 @@ M4 contiene un checklist canónico post-instalación de cinco bloques y 27 punto
 
 ## Verificación
 Cambio estático aplicado en `modulos/modulo4.html`; QA Chromium pendiente.
+
+
+## MAN-M4-SOLDER-SCOPE-001 — resolución de alcance (2026-12-08)
+
+- Se cotejó el requisito del registro maestro y se delimitó la advertencia de M4 a empalmes generales del arnés.
+- Se agregó una referencia explícita al procedimiento específico de micrófono de M2 §2.3.3: conductores esmaltados con puntas estañadas, soldadura recomendada, aislamiento individual y cola de rata como alternativa condicionada.
+- La excepción se limita a ese periférico/procedimiento; no constituye método universal ni contradice las recomendaciones generales de vibración del arnés.
+- QA pendiente.
