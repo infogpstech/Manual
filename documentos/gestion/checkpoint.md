@@ -150,22 +150,12 @@
 - El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.
 
 
-## Recuperación de figuras fuente y brechas de contenido M7 — 2026-12-08
 
-- Se incorporaron cuatro recursos recuperados de las fuentes: fotografía/leyenda Volvo (Parte V `image6.png`), distribución Volvo recortada de la página fuente 63, fotografía de fusilera con relés (Parte V `image17.png`) y composición de bobina de alta Italika Z125 (Parte VI `image1.png`).
-- M7 incluye ahora el ejemplo Volvo en la localización de fusibles/relés de bomba, la fotografía de fusilera en «Relé frente a fusible» y una subsección independiente «Corte a la alimentación de la bobina de alta (Italika Z125)», con la advertencia de compatibilidad para motocross 2T.
-- Los recursos se extraen del DOCX con validación CRC omitida por corrupción parcial del paquete; las imágenes seleccionadas se decodifican y se revisan visualmente antes de su incorporación. La figura de distribución Volvo se recorta de `manual063.png` conservando la composición original.
-- El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.
 
 - **Corrección de formato tras la incorporación automática:** se eliminó la secuencia literal `\\n` que quedó entre la figura Kia y el título «Ejemplo Volvo»; ahora existe un salto de línea HTML normal. Commit: `6b4daa6a042aae6a95ebc4f5f0a21b9cfc16ebec`.
 
 
-## Recuperación de figuras fuente y brechas de contenido M7 — 2026-12-08
 
-- Se incorporaron cuatro recursos recuperados de las fuentes: fotografía/leyenda Volvo (Parte V `image6.png`), distribución Volvo recortada de la página fuente 63, fotografía de fusilera con relés (Parte V `image17.png`) y composición de bobina de alta Italika Z125 (Parte VI `image1.png`).
-- M7 incluye ahora el ejemplo Volvo en la localización de fusibles/relés de bomba, la fotografía de fusilera en «Relé frente a fusible» y una subsección independiente «Corte a la alimentación de la bobina de alta (Italika Z125)», con la advertencia de compatibilidad para motocross 2T.
-- Los recursos se extraen del DOCX con validación CRC omitida por corrupción parcial del paquete; las imágenes seleccionadas se decodifican y se revisan visualmente antes de su incorporación. La figura de distribución Volvo se recorta de `manual063.png` conservando la composición original.
-- El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.
 
 - **QA renderizado inicial (run 347):** el navegador devolvió HTTP 200 en móvil 390×844 y escritorio 1440×1000, 52 imágenes cargadas, 0 rotas, 0 overflow, 0 secuencias horizontales M7, triángulo rojo 34×37 px (proporción corregida) e icono EPC 19×19 px. El job falló únicamente porque el test trató el `alt=""` intencional del icono decorativo `warning_icon1.png` como alt ausente. Se corrigió la regla: solo se considera faltante el atributo `alt` inexistente; un alt vacío es válido para imagen decorativa.
 - Se amplió el job focalizado para comprobar además la composición Ford única, ausencia de WEBP antiguos, dos figuras Volvo, foto de fusilera, imagen Z125, EPC cargado y diferencia de proporción del triángulo ≤0.02. Se añadió guard de idempotencia al job de incorporación para evitar commits duplicados. Commit del workflow: `76b9e94287d0c27d6c31379ed6919148bf7754bc`.
