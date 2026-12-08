@@ -1490,3 +1490,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **QA MAN-M3/M4:** la batería visual verifica secuencia de recepción, identidad, infografías, ocho componentes y remisión OEM en M3; en M4 valida 5 grupos/27 puntos del checklist y la excepción específica de soldadura del micrófono. Ejecución pendiente.
+
+
+**QA MAN-M3:** la comprobación de remisión Smart Key ahora verifica directamente la presencia de «Smart Key» y «manual OEM» en el mismo bloque.

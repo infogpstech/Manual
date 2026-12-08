@@ -11829,3 +11829,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Añadidas aserciones de contenido y orden de recepción M3, así como integridad del checklist y alcance de soldadura M4.
 - Ejecutar Chromium en los viewports de la batería responsive.
+
+
+## 2026-12-08 — QA MAN-M3, ajuste de aserción
+
+- Simplificada la validación de remisión OEM para Smart Key; se evita una regex innecesaria.

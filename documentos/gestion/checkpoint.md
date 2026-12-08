@@ -815,3 +815,9 @@
 - `scripts/qa/visual-manual.cjs` ahora valida el orden de los nueve bloques principales de recepción M3, los seis datos de identidad, detención ante discrepancias, las tres infografías, el alt con ocho componentes y remisión OEM para Smart Key.
 - Añadida validación M4 del checklist único (5 grupos/27 puntos), remisión única al bloque 5 y alcance específico de soldadura para micrófono.
 - Producción de QA: commit `9de8a69d0312c757aded1e3c62ae1d3c23e0fc9d`; ejecución Chromium pendiente.
+
+
+## QA MAN-M3 — ajuste de aserción Smart Key (2026-12-08)
+
+- Se simplificó la aserción de QA para verificar presencia conjunta de «Smart Key» y «manual OEM» en el bloque de encendido, evitando un patrón de expresión regular innecesariamente complejo.
+- Producción: commit `3c3e6d9e49f36a38198815d205ef50aa27ebc2ec`; QA Chromium pendiente.
