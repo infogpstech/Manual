@@ -7,7 +7,7 @@
 - Prioridad: media.
 - Rama: redesign/manual-ux-2026-11-30.
 - Base protegida: main — NO MODIFICAR.
-- Estado: IMPLEMENTACIÓN TEXTUAL COMPLETADA; pie de temperatura armonizado con la fuente; QA focalizado responsive M2 pendiente de resultado Chromium.
+- Estado: COMPLETADA en alcance M2. QA focalizado PASS 8/8; HTML5 PASS; navegación/teclado PASS 230/230; axe M2 0 violaciones y contraste incomplete revisado manualmente.
 - Checkpoint de inicio: MAN-CP-MAN-CORR-C06-INICIO-149.
 
 ### Requisitos iniciales
@@ -80,3 +80,26 @@ Evaluar la trazabilidad de las tres instrucciones del bloque «Configuración de
 
 ### Siguiente paso
 Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabrir C07 únicamente cuando se reciba aprobación o fuente verificable.
+
+
+## MAN-CORR-C08 — corregir solapamiento del botón sticky «Contenido» con el encabezado 2.3.6
+- Fecha: 2026-12-08.
+- Fase: 3 — M2.
+- Prioridad: media.
+- Estado: IMPLEMENTACIÓN ACOTADA; QA Chromium focalizado pendiente.
+- Hallazgo: QA-VIS-070, M2 móvil/tablet.
+- Archivos: `modulos/modulo2.html`, `assets/css/style.css`, `scripts/qa/m2-peripherals.cjs`.
+- Auditoría: Auditoria_MAN-CORR-C08.md.
+- Plan: Plan_MAN-CORR-C08.md.
+
+### Requisitos
+1. El botón sticky no debe cubrir el encabezado 2.3.6 al navegar hacia él en 320/360/390/430/768/850 px.
+2. El offset se aplica solo al encabezado M2 afectado; no cambiar el resto de módulos.
+3. Conservar texto, orden, imágenes, seis galerías y 14 figuras.
+4. QA debe medir geometría real y mantener las comprobaciones M2 ya existentes.
+
+### Implementación
+- Añadido ID `m2-sensores-temperatura-nivel` al encabezado 2.3.6.
+- Regla específica móvil `scroll-margin-top:4.5rem` para ese ID.
+- El script focalizado mide gap entre el encabezado y el borde inferior del botón; falla si es menor de 8 px.
+- `node --check`: PASS. QA Chromium posterior al commit pendiente.

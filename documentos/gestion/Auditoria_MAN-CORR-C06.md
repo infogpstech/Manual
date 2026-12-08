@@ -76,3 +76,12 @@
 - **Respaldo exacto previo:** `modulos/modulo2.html` blob SHA `bd44aa3b6b157d362ed56039f0df0114736b3015`; el workflow de QA previo tiene blob SHA `3bcbc85eb438ffc269665a1c621bd54e60690463`.
 - **QA focalizado:** se incorporó una verificación Chromium independiente para ocho anchos (320, 360, 390, 430, 768, 850, 1024 y 1440 px). Comprueba cuatro acordeones expandidos, seis galerías, 14 figuras, carga y texto alternativo, ausencia de overflow, consistencia del pie y errores JavaScript/consola. Resultado CI pendiente al crear este checkpoint.
 - **Limitación:** Playwright no está instalado en el entorno local; se validó la sintaxis del script con `node --check`. La ejecución Chromium se realiza en el job dedicado de GitHub Actions, sin sustituir la inspección visual ni depender del resultado para continuar tareas independientes.
+
+
+## 6. Resultado de QA focalizado y cierre — 2026-12-08
+- Workflow `47980716636`, job `147189082274`: **QA M2 PASS, 8 viewports, 0 incidencias**. Artifact `16132575942` (`qa-m2-peripherals-318`).
+- Viewports: 320/360/390/430/768/850/1024/1440 px; HTTP 200, ancho documental igual al viewport, cero overflow, seis galerías, 14 figuras, 14 imágenes cargadas, alt no vacío, pie de temperatura consistente, cero errores JS/consola.
+- HTML5/conformidad: run `47980716720` SUCCESS; Stylelint 0 warnings/errores de parseo; ESLint 0 errores/warnings.
+- Navegación/teclado: job `147189082570` PASS, 230/230.
+- axe-core: job `147189081993` SUCCESS; M2 tuvo 0 violaciones en 390 y 1366 px. Regla `color-contrast` quedó incomplete en 4 nodos a 390 px y 3 a 1366 px porque el motor no pudo determinar el fondo por superposición. Revisión manual: texto `#646a70` sobre blanco `#ffffff` = 5.47:1; texto heredado `#25282b` sobre blanco = 14.82:1. Ambos superan 4.5:1.
+- C06 se cierra en su alcance M2. El workflow visual global y el resto de módulos conservan su propio estado; sus incidencias no se atribuyen a C06 sin evidencia específica.

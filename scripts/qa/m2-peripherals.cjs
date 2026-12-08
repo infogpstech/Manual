@@ -41,6 +41,34 @@ const results = [];
           return images.length === 14 && images.every(image => image.complete && image.naturalWidth > 0);
         }, null, { timeout: 30000 });
 
+        let stickyHeadingLayout = null;
+        if (width <= 850) {
+          const heading = page.locator('#m2-sensores-temperatura-nivel');
+          if (await heading.count() !== 1) {
+            failures.push(`${width}px: falta el ancla del encabezado 2.3.6`);
+          } else {
+            await heading.evaluate(element => element.scrollIntoView({ block: 'start', behavior: 'instant' }));
+            await page.waitForTimeout(80);
+            stickyHeadingLayout = await page.evaluate(() => {
+              const target = document.querySelector('#m2-sensores-temperatura-nivel');
+              const toggle = document.querySelector('.manual-nav-toggle');
+              if (!target || !toggle || getComputedStyle(toggle).display === 'none') return null;
+              const headingRect = target.getBoundingClientRect();
+              const toggleRect = toggle.getBoundingClientRect();
+              return {
+                headingTop: Math.round(headingRect.top),
+                toggleBottom: Math.round(toggleRect.bottom),
+                gap: Math.round(headingRect.top - toggleRect.bottom),
+                togglePosition: getComputedStyle(toggle).position,
+                overlap: headingRect.top < toggleRect.bottom + 8
+              };
+            });
+            if (!stickyHeadingLayout || stickyHeadingLayout.overlap) {
+              failures.push(`${width}px: el botón sticky «Contenido» se superpone al encabezado 2.3.6 (${JSON.stringify(stickyHeadingLayout)})`);
+            }
+          }
+        }
+
         const metrics = await page.evaluate(() => {
           const documentWidth = Math.max(document.documentElement.scrollWidth, document.body.scrollWidth);
           const galleries = document.querySelectorAll('.m2-peripheral-gallery');
@@ -77,7 +105,7 @@ const results = [];
         if (consoleErrors.length) failures.push(`${width}px: errores de consola ${consoleErrors.join(' | ')}`);
 
         await page.screenshot({ path: path.join(OUTPUT, `m2-${width}.png`), fullPage: true, animations: 'disabled' });
-        results.push({ width, httpStatus: response?.status(), ...metrics, pageErrors, consoleErrors });
+        results.push({ width, httpStatus: response?.status(), ...metrics, stickyHeadingLayout, pageErrors, consoleErrors });
       } catch (error) {
         failures.push(`${width}px: ${error.message}`);
         results.push({ width, error: error.message, pageErrors, consoleErrors });

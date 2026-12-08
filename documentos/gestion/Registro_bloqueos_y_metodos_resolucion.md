@@ -50,3 +50,11 @@ Por cada incidente registrar: ID BLK secuencial, fecha, tarea/fase, rama/commit,
 
 ## Continuidad
 Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas siguen disponibles y reutilizar el procedimiento. Cada incidente nuevo se agrega sin sobrescribir el historial.
+
+
+### BLK-005 — workflow de extracción ejecutó integración ajena al cambio y falló por auditoría ausente (PARCIAL)
+- Fecha: 2026-12-08. El commit `38f036d7bcf374f197db3e99a4d48d8825d361cf` modificó `modulos/modulo2.html` sin el marcador `[parity-only]`; el workflow `.github/workflows/extraccion-fuentes.yml` ejecutó etapas de integración no relacionadas.
+- Fallo concreto: job 147189083952, run 47980717077, step «Replace ST-907 PDF viewers with extracted static images». `FileNotFoundError` para `documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`.
+- Verificación: el directorio `documentos/gestion/` contiene `Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, pero no el archivo de auditoría esperado. No se creó una auditoría ficticia ni se ejecutó la integración ST-907.
+- Alternativa inmediata: los commits posteriores que solo requieren extracción/paridad usarán `[parity-only]` para omitir integradores automáticos. La ausencia de la auditoría queda pendiente de la tarea ST-907; no afecta las pruebas focalizadas M2.
+- Estado: PARCIAL; evitar disparar integradores ajenos hasta que la tarea fuente complete la auditoría correspondiente.

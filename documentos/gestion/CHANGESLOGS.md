@@ -2786,3 +2786,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-CORR-C07: auditoría de trazabilidad de configuración estándar
 - Se documentaron tres instrucciones y sus coincidencias parciales en Parte IV ¶155, Parte I ¶318 y Parte III ¶213/220.
 - El bloque se conserva sin cambios; la implementación queda bloqueada hasta fuente técnica o aprobación escrita.
+
+
+## 2026-12-08 — Cierre MAN-CORR-C06 y corrección responsive MAN-CORR-C08
+- C06: QA focalizado M2 PASS en ocho anchos, seis galerías/14 figuras, 14 imágenes cargadas con alt, cero overflow y errores JS/consola. HTML5 PASS; navegación 230/230; axe M2 0 violaciones; contraste incomplete revisado manualmente.
+- C08: añadido ID al encabezado 2.3.6 y scroll-margin-top específico de 4.5rem en móvil para evitar que el botón sticky «Contenido» lo cubra.
+- scripts/qa/m2-peripherals.cjs ahora comprueba separación geométrica ≥8 px en móvil/tablet además de los criterios visuales previos. QA posterior al commit pendiente.

@@ -427,3 +427,10 @@ Un paquete se cierra solo cuando:
 - QA-VIS-064/069 quedan asociados a MAN-CORR-C07: el cotejo de fuentes se completó, pero las tres instrucciones del bloque estándar no tienen respaldo íntegro. Conservar el contenido hasta aprobación; no reabrir IDs ni duplicar hallazgos.
 - MAN-CORR-C06 incorpora una corrección puntual del pie de temperatura y QA Chromium focalizado M2 en ocho anchos. No confundir el FAIL global de 99 incidencias con fallos M2; revisar el job focalizado y la evidencia de cada viewport.
 - C07 permanece bloqueada para cambios productivos por dependencia de aprobación técnica. Continuar con la siguiente tarea independiente no bloqueada.
+
+
+## 7. Continuidad MAN-CORR-C08 — 2026-12-08
+- QA-VIS-070: solapamiento sticky del botón «Contenido» con encabezado 2.3.6 asignado a MAN-CORR-C08.
+- Causa: el h3 2.3.6 carecía de ID y no recibía el scroll-margin-top del breakpoint móvil.
+- Implementación acotada: ID único, offset 4.5rem y prueba geométrica en seis anchos ≤850 px. No cambiar offsets globales ni navegación de otros módulos.
+- C06 queda cerrada con QA M2 focalizado PASS; C07 continúa bloqueada por aprobación técnica.

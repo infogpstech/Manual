@@ -1532,7 +1532,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 ## M2 — QA-VIS-066, figuras de parlante, buzzer y sensores
 - [x] Inspeccionar PNG fuente p.14–15 e identificar ilustración de ubicación del parlante y fotografías de buzzer, conjunto de temperatura y sensor de nivel.
 - [x] Inspeccionar HTML de M2 2.3.4–2.3.6; no se encontraron referencias de imagen dentro de los bloques.
-- [ ] En fase autorizada, restituir las cuatro figuras originales en su contexto y verificar proporción/ubicación responsive; no sustituir fotografías por iconos.
+- [x] Restituir las figuras originales en su contexto y verificar proporción/ubicación responsive; 14 figuras en seis galerías y QA M2 PASS en ocho viewports (C05/C06).
 
 
 ## M2 — QA-VIS-067, buzzer y sensores
@@ -1562,7 +1562,8 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificar 21 imágenes cargadas, cero rotas, cero alt ausentes, cero overflow y cero errores JS/consola.
 - [x] Comparar modelos, pines, botón de pánico y periféricos; actualizar trazabilidad sin duplicar QA-VIS-057/059/061/066/068.
 - [x] Registrar solapamiento del botón sticky «Contenido» con encabezado 2.3.6 en móvil/tablet.
-- [ ] Corregir el solapamiento y las diferencias visuales registradas en fase posterior autorizada; no modificar durante auditoría.
+- [x] Corregir el solapamiento sticky del encabezado 2.3.6 mediante MAN-CORR-C08; verificación geométrica Chromium pendiente.
+- [ ] Revisar diferencias visuales restantes registradas, fuera del alcance de C08.
 
 
 ## M3 — QA-VIS-071, evidencia visual renderizada
@@ -1718,3 +1719,19 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Registrar las tres instrucciones sin respaldo directo en `Auditoria_MAN-CORR-C07.md`.
 - [x] Conservar el bloque sin cambios; no se recibió aprobación técnica.
 - [ ] Obtener fuente técnica o aprobación escrita antes de modificar las instrucciones.
+
+
+## M2 — cierre MAN-CORR-C06 (2026-12-08)
+- [x] Corregir pie de figura de temperatura para coincidir con el requisito de módulo adicional (Parte VII ¶118–120).
+- [x] QA Chromium focalizado 320/360/390/430/768/850/1024/1440: 8/8 PASS, 0 incidencias.
+- [x] Cuatro acordeones expandidos; seis galerías; 14 figuras; 14 imágenes cargadas y con alt; cero overflow; cero errores JS/consola.
+- [x] HTML5 run 47980716720 SUCCESS; navegación/teclado 230/230 PASS.
+- [x] axe M2 0 violaciones en 390/1366; revisión manual de nodos incomplete color-contrast: 5.47:1 y 14.82:1.
+- **Evidencia:** run 47980716636, artifact 16132575942.
+
+## M2 — MAN-CORR-C08, offset del encabezado 2.3.6
+- [x] Confirmar causa: el encabezado 2.3.6 no tenía ID y no recibía el scroll-margin-top móvil aplicado a objetivos identificados.
+- [x] Añadir ID único y offset específico de 4.5rem dentro del breakpoint ≤850 px.
+- [ ] Verificar con Chromium que el gap entre encabezado y botón sticky sea ≥8 px en seis anchos móviles/tablet.
+- **Respaldo CSS previo:** blob 377129f57d2c64446cc270e485e0dae5cb69dfd4.
+- **Respaldo HTML previo:** blob 6b6ba36df8fa01ee4ec57d58b8f8d9c665364c98.

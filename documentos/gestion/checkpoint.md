@@ -457,3 +457,13 @@
 - **Registros actualizados:** Tareas_activas.md, Tareas_activas_66.md, Auditoria/Plan C06, Auditoria/Plan C07, Pruebas_Beta_Manual.md, CHANGESLOGS.md y backlog QA-VIS.
 - **Siguiente paso:** revisar job Chromium focalizado de M2; si PASS, cerrar C06. C07 queda bloqueada por aprobación. Continuar con siguiente tarea independiente de fase 3.
 - **README:** la raíz contiene `README.txt`, no `README.md`; se leyó el documento disponible. Normas vigentes consultadas completas. No se modificó `main`.
+
+
+## MAN-CP-MAN-CORR-C08-INICIO-153 (2026-12-08)
+- **HEAD anterior:** 38f036d7bcf374f197db3e99a4d48d8825d361cf. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C06 cerrada:** QA focalizado run 47980716636/job 147189082274 PASS 8/8; seis galerías, 14 figuras, 14 imágenes cargadas/alt, cero overflow y errores JS/consola. Artifact 16132575942. HTML5 run 47980716720 SUCCESS; navegación 230/230 PASS; axe M2 0 violaciones; contraste incomplete revisado manualmente (5.47:1/14.82:1).
+- **C07:** auditoría de fuentes completa; implementación bloqueada por aprobación técnica. Bloque estándar intacto.
+- **C08 inicio:** QA-VIS-070 documenta solapamiento del botón sticky «Contenido» con el encabezado M2 2.3.6. Causa: h3 sin ID, fuera del selector móvil scroll-margin-top. Respaldos: HTML blob 6b6ba36df8fa01ee4ec57d58b8f8d9c665364c98; CSS blob 377129f57d2c64446cc270e485e0dae5cb69dfd4; script QA blob 0bd4cdc0f5e4c4644bb97d28d5189d6db2e9c818.
+- **Implementación:** ID único al h3, offset específico 4.5rem en ≤850 px y aserción geométrica con gap mínimo 8 px en seis anchos.
+- **BLK-005:** workflow extracción run 47980717077 falló por falta de `Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md` al ejecutar integración ST-907 no relacionada. Los siguientes commits usan marcador `[parity-only]` para evitar integradores ajenos; no se creó evidencia ficticia.
+- **Siguiente paso:** ejecutar QA Chromium actualizado y revisar capturas; después continuar la siguiente tarea independiente no bloqueada. README raíz disponible es README.txt; main intacta.

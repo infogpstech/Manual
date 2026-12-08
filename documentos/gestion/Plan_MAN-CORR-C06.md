@@ -17,7 +17,7 @@ Completar la fidelidad textual de los periféricos M2 con datos explícitos de l
 6. 2.3.6: cambiar «puede requerir» por «requiere» módulo adicional en temperatura y conservar configuración/asociación; no inventar conexión del arnés ni calibración.
 7. 2.4: mantener en estado pendiente las afirmaciones CAN/LIN/BCM sin trazabilidad directa; no modificarlas hasta aprobación escrita.
 8. Comparar diff contra respaldo; verificar que imágenes/galerías y 14 recursos se conservan; Code Review de texto, etiquetas y estructura. **Verificación estática PASS:** seis galerías, 14 figuras intactas; contenido actualizado solo en bloques definidos.
-9. Ejecutar QA focalizado de M2 en Chromium a 320/360/390/430/768/850/1024/1440 px; comprobar cuatro acordeones, seis galerías, 14 figuras, carga/alt, overflow y coherencia del pie de temperatura. La validación automatizada es evidencia complementaria; inspección visual móvil/escritorio y revisión del diff siguen siendo obligatorias.
+9. QA focalizado M2 PASS en 320/360/390/430/768/850/1024/1440 px: cuatro acordeones, seis galerías, 14 figuras, carga/alt, overflow y pie de temperatura. HTML5 PASS; navegación 230/230 PASS; axe M2 0 violaciones. Contraste incomplete revisado manualmente (5.47:1 y 14.82:1).
 10. Actualizar auditoría, tarea, backlog, changelog y checkpoint en el commit final; limpiar respaldo.
 
 ## Aceptación
@@ -29,3 +29,7 @@ Completar la fidelidad textual de los periféricos M2 con datos explícitos de l
 
 ## Siguiente tarea
 MAN-CORR-C07 — rastrear fuente/aprobación del bloque de configuración estándar sin fuente localizada.
+
+
+## Cierre — 2026-12-08
+MAN-CORR-C06 completada para M2. Evidencia y resultados detallados en Auditoria_MAN-CORR-C06.md y Pruebas_Beta_Manual.md. La auditoría global de otros módulos conserva su propio estado y no bloquea este cierre focalizado.
