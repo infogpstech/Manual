@@ -48,3 +48,10 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - Las figuras _16–_19 y _21/_22 reciben `loading="lazy"` y `decoding="async"` para reducir carga inicial sin alterar su orden ni proporción; HTML commit `cb917bb8e89a647b91d9a451e2bd77d882866dbd`.
 - El extractor se desbloqueó del conteo CSS obsoleto (tres capas legítimas) en `512203920cf30989f407cbc295bfc3b500a42d7e`; luego se sincronizó su ALT17 con el texto accesible vigente en `2260f82018fbce2219a2ac61facd39e2859b4400`.
 - Run de extracción anterior `48190565031` falló en la validación del alt de image17, no en la extracción de medios. El nuevo run `48190983497` está pendiente de resultado.
+
+
+## MAN-M3-VIS-011 — actualización de QA y accesibilidad
+- QA focalizado de imágenes M3 PASS en run `48190983531`; QA baterías FAIL por aserciones antiguas que esperaban una sola columna, dos imágenes recortadas _8 y dos captions separados. La fuente PDF p.33 muestra diagramas en conjunto y un solo compuesto fotográfico, por lo que se actualizó el test en vez de revertir el layout correcto.
+- Script QA actualizado en commit `08bae8a9f5649037e8b2d9a4a4b725374ac988a0` para validar la fuente p.30–34 y la foto _8 una sola vez.
+- Se añadió etiqueta accesible al compuesto y se corrigió el alt del relé para reflejar que las dos unidades tienen tensiones nominales distintas: HTML `8f82e7d129a699e98399cb4e97ef592c2ff436b9`, `5a4c958809926e00476c360d0ad75d3c04771be7`.
+- Extractor actualizado a validación semántica de alt, commit `a116844a166a14973a5fad72e90e921b6a5f4e78`; nuevos QA/extracción pendientes.
