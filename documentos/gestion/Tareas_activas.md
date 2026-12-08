@@ -142,3 +142,16 @@
 - Acción propuesta: mantener solo criterios técnicos validados y expresarlos directamente; referir el procedimiento operativo aplicable cuando corresponda.
 - Evidencia: `Auditoria_MAN-M9-VISUAL-001.md`, sección MAN-M9-EDIT-001.
 - QA visual MAN-M9-VISUAL-001: PASS; la tarea editorial no bloquea el cierre visual.
+
+## MAN-M10-SOURCE-001 — conciliar contenido de M10 con la fuente
+- Estado: ABIERTO.
+- Hallazgo: glosario web de 19 entradas frente a 14 en p.8; falta «Pruebas de Plataforma» como entrada independiente; existen ampliaciones y definiciones reescritas. Los apartados de fabricantes no se localizaron con esos títulos en el HTML fuente consultado.
+- Acción propuesta: conciliar el glosario y documentar qué apartados de fabricantes son ampliaciones aprobadas de la versión web.
+- Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-SOURCE-001.
+
+## MAN-M10-EDIT-001 — control documental dentro del manual de consulta
+- Estado: ABIERTO.
+- Hallazgo: sección 10.5 y tabla de versiones describen el historial editorial del PDF y del sitio web.
+- Acción propuesta: trasladar el historial al registro de gestión/versionado o retirarlo del contenido formativo web.
+- Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-EDIT-001.
+- QA responsive M10 aprobado; estos pendientes son de contenido/editorial.
