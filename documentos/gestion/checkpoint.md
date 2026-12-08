@@ -1788,3 +1788,12 @@
 - Respaldo exacto del script: `documentos/gestion/respaldo/2026-12-08_MAN-M2-PERIF-QA-002/m2-peripherals.cjs`, blob SHA `929e142d1f96e5c5f0ae62fd444b85251db944cb`; original `929e142d1f96e5c5f0ae62fd444b85251db944cb`.
 - Hallazgo: el script marca loading eager solo para imágenes de galerías y no espera `decode()` de todas las imágenes; además, la captura fullPage se genera después de desplazarse al ancla de temperatura, sin una captura enfocada de la sección de micrófono.
 - Próximo paso: forzar carga/decodificación de todas las imágenes, registrar métricas globales y capturar el servicio de micrófono en viewport móvil/escritorio. No modificar contenido productivo M2 hasta validar si el defecto está en la página o solo en la evidencia.
+
+
+## Checkpoint MAN-M2-PERIF-QA-002 — instrumentación corregida (2026-12-08)
+
+- Script `scripts/qa/m2-peripherals.cjs` actualizado sobre el respaldo exacto `documentos/gestion/respaldo/2026-12-08_MAN-M2-PERIF-QA-002/m2-peripherals.cjs`.
+- Ahora fuerza `loading=eager`, decodifica todas las imágenes del documento y espera `complete/naturalWidth`; el informe separa imágenes de galerías y total de imágenes.
+- Se agregaron métricas de visibilidad real (dimensiones, display, visibility y opacity) para las figuras del micrófono, además de capturas de viewport enfocadas en el encabezado de servicio y ubicación a 390/1440 px.
+- La captura fullPage regresa al inicio antes de generarse, para evitar que el desplazamiento de la prueba sticky altere la evidencia.
+- Pendiente: ejecutar el workflow y revisar las capturas enfocadas. Sin cambios productivos en M2.

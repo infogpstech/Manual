@@ -123,3 +123,9 @@
 - El formulario OEM se conserva en SVG accesible con máscaras; el logotipo y los diagramas se muestran en su secuencia.
 - QA run 48159504574 artifact 16214002891 PASS en 390/768/1366; cero imágenes rotas, alt ausentes, overflow o errores.
 - Se cierra MAN-M12-VISUAL-001 para paridad gráfica. El riesgo de privacidad por el WebP original de la orden de trabajo accesible por URL directa permanece abierto.
+
+
+## 2026-12-08 — MAN-M2-PERIF-QA-002
+- `scripts/qa/m2-peripherals.cjs`: la carga/decodificación ahora abarca todas las imágenes del documento, no solo las 18 figuras de galería.
+- Se agregaron comprobaciones de visibilidad y dimensiones de las figuras de micrófono, y capturas enfocadas de servicio/ubicación a 390 y 1440 px.
+- La captura fullPage vuelve al inicio después de la prueba sticky. Sin cambios productivos M2; ejecución pendiente.

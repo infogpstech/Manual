@@ -36,13 +36,37 @@ const results = [];
           if (await accordion.getAttribute('aria-expanded') !== 'true') await accordion.click();
         }
 
-        await page.locator('.m2-peripheral-gallery img').evaluateAll(images => {
-          images.forEach(image => { image.loading = 'eager'; });
+        // Forzar carga y decodificación de todas las imágenes del documento, no solo las 18 figuras de galería.
+        await page.evaluate(async () => {
+          const images = Array.from(document.images);
+          images.forEach(image => {
+            image.loading = 'eager';
+            image.decoding = 'sync';
+          });
+          await Promise.all(images.map(image => image.decode().catch(() => null)));
         });
-        await page.waitForFunction(expectedCount => {
-          const images = Array.from(document.querySelectorAll('.m2-peripheral-gallery img'));
-          return images.length === expectedCount && images.every(image => image.complete && image.naturalWidth > 0);
-        }, EXPECTED_FIGURE_COUNT, { timeout: 30000 });
+        await page.waitForFunction(() => {
+          const images = Array.from(document.images);
+          return images.length > 0 && images.every(image => image.complete && image.naturalWidth > 0);
+        }, { timeout: 30000 });
+
+        // Evidencia enfocada de la sección de micrófono para evitar falsos blancos en capturas fullPage.
+        if (width === 390 || width === 1440) {
+          const microphoneHeading = page.locator('h3').filter({ hasText: '2.3.3. Servicio de micrófono' }).first();
+          if (await microphoneHeading.count() !== 1) {
+            failures.push(`${width}px: falta el encabezado del servicio de micrófono`);
+          } else {
+            await microphoneHeading.evaluate(element => element.scrollIntoView({ block: 'start', behavior: 'instant' }));
+            await page.screenshot({ path: path.join(OUTPUT, `m2-microphone-intro-${width}.png`), fullPage: false, animations: 'disabled' });
+          }
+          const locationHeading = page.locator('h4').filter({ hasText: 'Ubicación y fijación' }).first();
+          if (await locationHeading.count() !== 1) {
+            failures.push(`${width}px: falta el encabezado de ubicación del micrófono`);
+          } else {
+            await locationHeading.evaluate(element => element.scrollIntoView({ block: 'start', behavior: 'instant' }));
+            await page.screenshot({ path: path.join(OUTPUT, `m2-microphone-location-${width}.png`), fullPage: false, animations: 'disabled' });
+          }
+        }
 
         let stickyHeadingLayout = null;
         if (width <= 850) {
@@ -81,6 +105,21 @@ const results = [];
             loaded: image.complete && image.naturalWidth > 0,
             alt: image.getAttribute('alt')
           }));
+          const allImages = Array.from(document.images).map(image => {
+            const style = getComputedStyle(image);
+            const rect = image.getBoundingClientRect();
+            return {
+              src: image.getAttribute('src'),
+              loaded: image.complete && image.naturalWidth > 0,
+              alt: image.getAttribute('alt'),
+              width: Math.round(rect.width),
+              height: Math.round(rect.height),
+              display: style.display,
+              visibility: style.visibility,
+              opacity: style.opacity
+            };
+          });
+          const microphoneImages = allImages.filter(image => (image.src || '').includes('m2_microfono_'));
           const caption = document.querySelector('.m2-peripheral-gallery[aria-label="Figura fuente del sensor de temperatura"] figcaption');
           const temperatureText = Array.from(document.querySelectorAll('.text-block p')).find(paragraph =>
             paragraph.textContent.includes('La integración de este periférico requiere un módulo adicional')
@@ -94,6 +133,13 @@ const results = [];
             galleryCount: galleries.length,
             figureCount: figures.length,
             images,
+            allImages,
+            allImageCount: allImages.length,
+            microphoneImages,
+            microphoneImagesVisible: microphoneImages.length >= 4 && microphoneImages.every(image =>
+              image.loaded && image.width > 0 && image.height > 0 && image.display !== 'none' &&
+              image.visibility !== 'hidden' && Number(image.opacity) > 0
+            ),
             temperatureCaption: caption?.textContent?.trim() || null,
             temperatureTextFound: !!temperatureText
           };
@@ -102,11 +148,14 @@ const results = [];
         if (metrics.horizontalOverflow) failures.push(`${width}px: overflow ${metrics.documentWidth}>${metrics.viewportWidth}`);
         if (metrics.accordionCount !== EXPECTED_ACCORDION_COUNT || metrics.expandedAccordionCount !== EXPECTED_ACCORDION_COUNT) failures.push(`${width}px: se esperaban ${EXPECTED_ACCORDION_COUNT} acordeones expandidos; obtenidos ${metrics.accordionCount}/${metrics.expandedAccordionCount}`);
         if (metrics.galleryCount !== EXPECTED_GALLERY_COUNT || metrics.figureCount !== EXPECTED_FIGURE_COUNT) failures.push(`${width}px: galerías/figuras esperadas ${EXPECTED_GALLERY_COUNT}/${EXPECTED_FIGURE_COUNT}; obtenidas ${metrics.galleryCount}/${metrics.figureCount}`);
-        if (metrics.images.length !== EXPECTED_FIGURE_COUNT || metrics.images.some(image => !image.loaded || !image.alt?.trim())) failures.push(`${width}px: imágenes no cargadas o sin texto alternativo`);
+        if (metrics.images.length !== EXPECTED_FIGURE_COUNT || metrics.images.some(image => !image.loaded || !image.alt?.trim())) failures.push(`${width}px: imágenes de galería no cargadas o sin texto alternativo`);
+        if (metrics.allImageCount !== metrics.allImages.length || metrics.allImages.some(image => !image.loaded || image.width <= 0 || image.height <= 0)) failures.push(`${width}px: hay imágenes del documento sin cargar o sin dimensiones renderizadas`);
+        if (!metrics.microphoneImagesVisible) failures.push(`${width}px: una o más figuras del micrófono no son visibles ${JSON.stringify(metrics.microphoneImages)}`);
         if (!metrics.temperatureTextFound || !metrics.temperatureCaption?.toLowerCase().includes('requiere el módulo adicional')) failures.push(`${width}px: discrepancia en el texto del sensor de temperatura`);
         if (pageErrors.length) failures.push(`${width}px: errores JavaScript ${pageErrors.join(' | ')}`);
         if (consoleErrors.length) failures.push(`${width}px: errores de consola ${consoleErrors.join(' | ')}`);
 
+        await page.evaluate(() => window.scrollTo(0, 0));
         await page.screenshot({ path: path.join(OUTPUT, `m2-${width}.png`), fullPage: true, animations: 'disabled' });
         results.push({ width, httpStatus: response?.status(), ...metrics, stickyHeadingLayout, pageErrors, consoleErrors });
       } catch (error) {
