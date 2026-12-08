@@ -1092,3 +1092,9 @@
 - Hallazgo nuevo `MAN-M5-CONT-001`: el texto «Técnicas para desarmar plásticos» (apartados 1.1–1.6, M5 líneas aprox. 359–405) sigue en M5, aunque cuatro figuras relacionadas fueron trasladadas a M6. El texto equivalente no está en el HTML M6 actual. Registrar como discrepancia de estructura/contenido abierta, sin modificar módulos durante la auditoría.
 - QA responsive: workflow `48130173808`, job `chromium-responsive` falló con 149 ejecuciones y 84 incidencias; no se declara M5 aprobado por ese run. La evidencia focalizada anterior de M5 (ocho anchos) corresponde a un commit anterior a la corrección actual.
 - Commit de auditoría M5: `313b303fe2da35871a6e1f3103befd7d60c62b1a`.
+
+## Registro de tarea M5/M6 (2026-12-08)
+
+- Se añadió `MAN-M5-CONT-001` a `Tareas_activas.md` para resolver la ubicación del texto de desmontaje de páginas 38–39 frente a las figuras ya reubicadas en M6.
+- Commit de tarea: `8db539eac9f95ccc4dc51aa18ddb07253543ee80`.
+- Sin cambios productivos; `main` permanece intacta.
