@@ -14,3 +14,21 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Estado: MÉTODO RESUELTO.
 - Se recuperó `fuentes-texto-trazabilidad.zip` para localizar y cotejar texto de las partes Word I–VII y las guías ST-907/JC371. Para comprobar medios se extrajeron únicamente las imágenes necesarias de `fuentes-extraidas.zip`; no se usó el resultado de pruebas de Actions como criterio de aceptación.
 - Este método permitió confirmar el pinout ST-907, la figura JC450 y la figura de limpiaparabrisas JC371. Para futuras consultas, buscar primero en el paquete de texto; descargar el paquete grande de medios solo cuando una imagen concreta sea crítica y extraer únicamente los archivos requeridos.
+
+
+## MAN-M2-SOURCE-001 — ubicación y servicio de micrófono
+
+- Estado: COMPLETADO.
+- Part VI confirma compatibilidad GV300W/GV310LAU y conexión: rojo a MICP, dorado a AGND.
+- Part VII confirma dos ubicaciones: esquina superior izquierda del parabrisas y panel central de la luz de cabina; exige ocultamiento, fijación firme, captación adecuada, instalación a solicitud del cliente y confidencialidad.
+- Las imágenes web de ambas ubicaciones coinciden con los recursos originales image1/image2 de Part VII.
+- Advertencia de airbags y validación por vehículo conservada.
+- Auditoría: `Auditoria_MAN-M2-PERIF-001.md`.
+
+## MAN-M10-SOURCE-001 — trazabilidad de fabricantes
+
+- Estado: PARCIAL.
+- Parte V menciona Audi, Volkswagen, Mercedes-Benz y BMW en el contexto de bombas de combustible con alimentación temporizada.
+- Parte VI menciona BMW, Mercedes-Benz y Porsche en la recomendación de no intervenir sistemas de bloqueo sin método comprobado.
+- No se localizaron Toyota/Lexus ni Mini en el texto extraído de las partes I–VII. Los apartados web de esos fabricantes siguen siendo advertencias generales y no instrucciones de conexión.
+- No se eliminaron esos apartados sin autorización; mantener la revisión abierta hasta confirmar si son ampliaciones aprobadas o deben retirarse.
