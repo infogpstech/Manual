@@ -11801,3 +11801,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Corregido el caso en que el enlace recordado no recibía `aria-current` al reabrir después de una recarga. El panel ahora reactiva el tema guardado antes de restaurar su visibilidad.
 - El buscador mantiene el foco inicial.
+
+
+## 2026-12-08 — MAN-M3-RECEPTION-SEQ-002, precisión editorial
+
+- Renombrada la sección de herramientas/llanta como revisión complementaria y corregida la referencia cruzada a §3.1.6.

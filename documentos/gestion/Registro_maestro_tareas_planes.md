@@ -1475,3 +1475,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-NAV-003 — ajuste tras QA:** al reabrir el drawer, `openMenu()` reaplica `aria-current` al enlace recordado por href antes de posicionarlo. Se conserva el buscador como primer foco. Nueva ejecución Chromium pendiente.
+
+
+**MAN-M3-RECEPTION-SEQ-002 — precisión editorial:** §3.1.8 pasa a «Revisión complementaria del interior» y remite la inspección visual inicial a §3.1.6, evitando duplicidad y referencia rota.

@@ -781,3 +781,10 @@
 - El QA tras recarga mostró que el panel podía abrirse sin volver a aplicar `aria-current` al enlace recordado. Se corrigió `openMenu()` para reactivar el enlace resuelto por href antes de restaurar su visibilidad.
 - Se conserva el buscador como primer foco; el tema contextual queda destacado y visible.
 - Producción: commit `c9a09e9d3aaecf2a33a86a11b0caf0fa04ee2e7e`; nueva validación Chromium pendiente.
+
+
+## MAN-M3-RECEPTION-SEQ-002 — precisión de referencia interna (2026-12-08)
+
+- Se renombró el apartado 3.1.8 a «Revisión complementaria del interior» porque ahora contiene herramientas y llanta de repuesto, no la inspección visual inicial.
+- Se corrigió la referencia cruzada a §3.1.6, donde quedó el protocolo visual y su infografía.
+- Producción: commit `c4b5313db9ecb11efa0610cf9c2bba7e3c1e37d1`; QA pendiente.
