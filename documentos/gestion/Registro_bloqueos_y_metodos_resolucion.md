@@ -175,4 +175,5 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Las funciones GitHub disponibles permiten crear/actualizar archivos de texto, pero no ofrecen una vía segura para materializar un árbol Git completo con blobs binarios; `create_tree` no acepta el SHA del commit ni el nombre de la rama como `base_tree_sha`.
 - M11: la foto frontal/posterior ST-907 extraída del Word no se puede incorporar como JPEG sin esa vía binaria.
 - M12: se añadió una máscara SVG a la vista web para ocultar datos del formulario, pero el WebP original sigue accesible en assets. La mitigación no elimina la exposición de la ruta directa.
+- Se intentó obtener un checkout local superficial para recuperar el tree SHA; `git ls-remote` falló por resolución DNS de `github.com`, por lo que no hay red local para clonar/materializar.
 - Cierre requerido: reemplazo/retirada binaria del original M12 y carga de la foto M11 por un mecanismo de Git que preserve el árbol existente; no incrustar base64 ni eliminar recursos originales sin autorización.
