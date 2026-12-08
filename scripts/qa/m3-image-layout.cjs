@@ -9,8 +9,29 @@ const results = [];
 
 (async () => {
   fs.mkdirSync(OUTPUT, { recursive: true });
+  fs.mkdirSync(path.join(OUTPUT, 'fuentes'), { recursive: true });
   const browser = await chromium.launch({ headless: true });
   try {
+    const sourcePage = await browser.newPage({ viewport: { width: 1366, height: 1200 }, deviceScaleFactor: 1 });
+    const sourceResponse = await sourcePage.goto('http://127.0.0.1:4173/documentos/fuentes/manual/manual.html', {
+      waitUntil: 'domcontentloaded',
+      timeout: 60000
+    });
+    if (!sourceResponse || sourceResponse.status() !== 200) failures.push('manual.html fuente: HTTP ' + (sourceResponse?.status() ?? 'sin respuesta'));
+    else {
+      await sourcePage.addStyleTag({ content: '.toolbar{display:none!important;}' });
+      for (const pageNumber of [23, 34]) {
+        const sourceLocator = sourcePage.locator('#page' + pageNumber + '-div');
+        if (await sourceLocator.count() !== 1) {
+          failures.push('No existe la página fuente ' + pageNumber);
+          continue;
+        }
+        await sourceLocator.scrollIntoViewIfNeeded();
+        await sourceLocator.screenshot({ path: path.join(OUTPUT, 'fuentes', 'manual-' + String(pageNumber).padStart(3, '0') + '.png') });
+      }
+    }
+    await sourcePage.close();
+
     for (const width of WIDTHS) {
       const page = await browser.newPage({ viewport: { width, height: 1000 }, deviceScaleFactor: 1 });
       const pageErrors = [];
@@ -34,6 +55,7 @@ const results = [];
         }));
         await page.locator('img').evaluateAll(images => images.forEach(image => { image.loading = 'eager'; }));
         await page.evaluate(async () => Promise.all(Array.from(document.images).map(image => image.decode().catch(() => null))));
+        await page.waitForFunction(() => Array.from(document.images).every(image => image.complete && image.naturalWidth > 0), undefined, { timeout: 30000 });
 
         const metrics = await page.evaluate(() => {
           const materials = Array.from(document.querySelectorAll('.img-container.img-m3-materials'));
@@ -67,6 +89,34 @@ const results = [];
               left: Math.round(box.left)
             };
           });
+          const sourceFigures = Array.from(document.querySelectorAll('.m3-source-steps .m3-source-photo')).map(figure => {
+            const svg = figure.querySelector('svg');
+            const image = svg?.querySelector('image');
+            const rect = figure.getBoundingClientRect();
+            const style = getComputedStyle(figure);
+            return {
+              viewBox: svg?.getAttribute('viewBox') || null,
+              href: image?.getAttribute('href') || image?.getAttribute('xlink:href') || null,
+              width: Math.round(rect.width),
+              height: Math.round(rect.height),
+              top: Math.round(rect.top + scrollY),
+              float: style.float
+            };
+          });
+          const testerFigures = Array.from(document.querySelectorAll('.m3-tester-photo-pair .m3-tester-photo')).map(figure => {
+            const svg = figure.querySelector('svg');
+            const image = svg?.querySelector('image');
+            const rect = figure.getBoundingClientRect();
+            return {
+              viewBox: svg?.getAttribute('viewBox') || null,
+              href: image?.getAttribute('href') || image?.getAttribute('xlink:href') || null,
+              width: Math.round(rect.width),
+              height: Math.round(rect.height),
+              top: Math.round(rect.top + scrollY)
+            };
+          });
+          const testerGrid = document.querySelector('.m3-tester-photo-pair');
+          const testerGridStyle = testerGrid ? getComputedStyle(testerGrid) : null;
           const epc = document.querySelector('img.m3-epc-inline-icon');
           const paragraph = epc?.closest('p');
           const epcRect = epc?.getBoundingClientRect();
@@ -80,6 +130,9 @@ const results = [];
             contentWidth: Math.round(contentWidth),
             materials: materialMetrics,
             functions: functionMetrics,
+            sourceFigures,
+            testerFigures,
+            testerGridColumns: testerGridStyle?.gridTemplateColumns || null,
             epc: epc && epcRect ? {
               count: document.querySelectorAll('img.m3-epc-inline-icon').length,
               loaded: epc.complete && epc.naturalWidth > 0,
@@ -111,12 +164,38 @@ const results = [];
             metrics.epc.hasContainer || metrics.epc.height > metrics.epc.lineHeight + 0.5) {
           failures.push(`${width}px: icono EPC no cumple el tamaño inline ${JSON.stringify(metrics.epc)}`);
         }
+        if (metrics.sourceFigures.length !== 2 ||
+            metrics.sourceFigures.some((figure, index) => !figure.href?.includes('manual023.png') ||
+              figure.width <= 0 || figure.height <= 0 ||
+              figure.viewBox !== (index === 0 ? '34 349 430 258' : '38 675 430 220'))) {
+          failures.push(`${width}px: recortes de recepción no coinciden con las dos fotografías de p.23 ${JSON.stringify(metrics.sourceFigures)}`);
+        }
+        if (metrics.testerFigures.length !== 2 ||
+            metrics.testerFigures.some(figure => !figure.href?.includes('manual034.png') || figure.width <= 0 || figure.height <= 0)) {
+          failures.push(`${width}px: pareja del probador no coincide con las dos fotografías de p.34 ${JSON.stringify(metrics.testerFigures)}`);
+        }
+        if (metrics.testerFigures.length === 2) {
+          const [first, second] = metrics.testerFigures;
+          if (width <= 850 && second.top < first.top + first.height - 2) failures.push(`${width}px: las fotos del probador no se apilan en móvil`);
+          if (width > 850 && Math.abs(first.top - second.top) > 2) failures.push(`${width}px: las fotos del probador no comparten fila en escritorio`);
+        }
         if (metrics.horizontalOverflow) failures.push(`${width}px: scroll horizontal ${metrics.documentWidth}>${metrics.viewportWidth}`);
         if (metrics.brokenImages.length || metrics.missingAlt.length) {
           failures.push(`${width}px: imágenes rotas o sin atributo alt ${JSON.stringify({ broken: metrics.brokenImages, missingAlt: metrics.missingAlt })}`);
         }
         if (pageErrors.length || consoleErrors.length) failures.push(`${width}px: errores JS/consola ${JSON.stringify({ pageErrors, consoleErrors })}`);
 
+        if (width === 390 || width === 1440) {
+          const receptionSteps = page.locator('.m3-source-steps');
+          const testerPair = page.locator('.m3-tester-photo-pair');
+          if (await receptionSteps.count() === 1) {
+            await receptionSteps.screenshot({ path: path.join(OUTPUT, `m3-reception-${width}.png`) });
+          } else failures.push(`${width}px: falta la secuencia visual de recepción`);
+          if (await testerPair.count() === 1) {
+            await testerPair.screenshot({ path: path.join(OUTPUT, `m3-tester-pair-${width}.png`) });
+          } else failures.push(`${width}px: falta la pareja visual del probador`);
+        }
+        await page.evaluate(() => window.scrollTo(0, 0));
         await page.screenshot({
           path: path.join(OUTPUT, `m3-images-${width}.png`),
           fullPage: true,

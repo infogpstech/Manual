@@ -129,3 +129,9 @@
 - `scripts/qa/m2-peripherals.cjs`: la carga/decodificación ahora abarca todas las imágenes del documento, no solo las 18 figuras de galería.
 - Se agregaron comprobaciones de visibilidad y dimensiones de las figuras de micrófono, y capturas enfocadas de servicio/ubicación a 390 y 1440 px.
 - La captura fullPage vuelve al inicio después de la prueba sticky. Sin cambios productivos M2; ejecución pendiente.
+
+
+## 2026-12-08 — MAN-M3-SOURCE-CROPS-001
+- `scripts/qa/m3-image-layout.cjs`: añadido render de páginas fuente 23/34, métricas de recortes SVG y capturas enfocadas de recepción/probador en 390/1440 px.
+- Se comprueba el orden, los viewBox, la referencia a la página fuente, la visibilidad y el comportamiento responsive de la pareja del probador.
+- Sin cambios productivos M3; QA pendiente.

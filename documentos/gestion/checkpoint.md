@@ -1806,3 +1806,12 @@
 - Respaldo exacto de `scripts/qa/m3-image-layout.cjs`: `documentos/gestion/respaldo/2026-12-08_MAN-M3-SOURCE-CROPS-001/m3-image-layout.cjs`, blob SHA `868cdce1d4b7a93a97d291f7d8004d853a101d5d`; original `868cdce1d4b7a93a97d291f7d8004d853a101d5d`.
 - El script actual valida materiales, figuras 14/15 y EPC, pero no renderiza las páginas fuente 23/34 ni inspecciona los dos grupos SVG nuevos.
 - Próximo paso: ampliar el QA para renderizar las fuentes 23/34, capturar las secciones web correspondientes y medir orden/proporción responsive de las figuras; sin cambiar el contenido productivo.
+
+
+## Checkpoint MAN-M3-SOURCE-CROPS-001 — QA de recortes fuente instrumentado (2026-12-08)
+
+- Script `scripts/qa/m3-image-layout.cjs` ampliado sobre el respaldo exacto registrado en `documentos/gestion/respaldo/2026-12-08_MAN-M3-SOURCE-CROPS-001/m3-image-layout.cjs`.
+- Ahora renderiza `manual.html` p.23 y p.34, y captura los grupos SVG de recepción y probador a 390/1440 px.
+- Verifica dos recortes p.23 con sus viewBox y referencias a `manual023.png`; verifica dos recortes p.34 con referencias a `manual034.png`, apilado móvil y dos columnas de escritorio.
+- Se fuerza carga y decodificación de todas las imágenes antes de medir y capturar.
+- Ejecución pendiente. Sin cambios productivos en M3.
