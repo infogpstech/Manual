@@ -108,3 +108,12 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - No se aplica una corrección productiva por ahora: el cotejo estático no demuestra una omisión de figuras fuente. Se amplió \`.github/workflows/qa-source-visual-m1.yml\` para renderizar PDF/Word y capturar M1 web a 1366 y 390 px, midiendo carga, ubicación de iconos, proporción, paneles y overflow.
 - Estado M1: auditoría de inventario y contexto de figuras fuente completada; comparación renderizada PDF/Word/web pendiente de inspección manual de los artefactos. No declarar paridad visual ni avanzar a M2 hasta revisar esas capturas.
 - Respaldo exacto del workflow previo: blob \`41061be74b71229d101439ae823673af5bc253db\`. No se modificó HTML/CSS/JS productivo ni los documentos fuente.
+
+
+## Diagnóstico de primera ejecución del render web M1 (2026-12-08)
+
+- Run: \`48171075775\`; job \`render-m1-web\` (\`147848898352\`) falló antes de ejecutar Chromium.
+- Causa: el bloque Node recibió una plantilla literal escapada (\`\\\`\`) en la propiedad \`path\` de la captura; Node informó \`SyntaxError: Unterminated template\`.
+- No se generaron capturas ni métricas y no se considera prueba visual ejecutada/aprobada.
+- Corrección acotada: construir el nombre de archivo por concatenación (\`'m1-' + viewport.name + '.png'\`), sin cambiar las aserciones ni el contenido productivo.
+- Backup exacto previo del workflow: blob \`d6e2630b99059d40fd0fb08329b706b4f25f01bc\`.

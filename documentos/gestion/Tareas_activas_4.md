@@ -260,3 +260,8 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - M1 web contiene tres iconos de aviso dentro de sus bloques; no hay figuras técnicas independientes en el contenido fuente HTML p.5–8. No se modificó contenido productivo.
 - Se amplió \`.github/workflows/qa-source-visual-m1.yml\` para generar renders PDF/Word y capturas web M1 escritorio/móvil con métricas de imagen y overflow.
 - Próximo paso: revisar visualmente los artefactos de fuente y web; registrar cualquier diferencia demostrada, implementar solo las correcciones necesarias y cerrar M1 antes de pasar a M2.
+
+
+### MAN-AUDIT-M1-M12-RESTART-001 — ajuste del render web
+- Run 48171075775, job render-m1-web: FALLÓ por sintaxis del script de captura (plantilla literal escapada); no se produjo evidencia ni se declara QA.
+- Se corrige el nombre de captura por concatenación de cadenas. Repetir el workflow y revisar el artefacto antes de cerrar M1.

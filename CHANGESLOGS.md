@@ -297,3 +297,10 @@
 - Se añadió el disparador documental de la auditoría M1 y un job Chromium que captura el módulo en escritorio (1366 px) y móvil (390 px).
 - El manifiesto comprueba tres iconos de aviso, carga, pertenencia a sus bloques, proporción intrínseca, paneles expandidos, ausencia de overflow de página y errores de consola.
 - No se modificó contenido productivo ni las fuentes. Inspección manual de capturas pendiente.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · corrección de sintaxis del render M1
+- Archivo: \`.github/workflows/qa-source-visual-m1.yml\`.
+- Run 48171075775: job render-m1-web falló antes de Chromium por un backtick escapado en la ruta de captura.
+- Se sustituye la plantilla escapada por concatenación de cadenas. No se cambian las aserciones ni los archivos productivos.
+- Backup exacto: blob \`d6e2630b99059d40fd0fb08329b706b4f25f01bc\`. Reejecución pendiente.

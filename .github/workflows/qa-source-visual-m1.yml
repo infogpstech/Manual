@@ -321,7 +321,7 @@ jobs:
               assert.equal(metrics.document.horizontalOverflow, false, 'M1 no debe desbordar horizontalmente');
               assert(metrics.panels.every(panel => panel.visible), 'Todos los paneles M1 deben quedar visibles para la captura');
               await page.screenshot({
-                path: \`qa-source-render/m1-web/m1-\${viewport.name}.png\`,
+                path: 'qa-source-render/m1-web/m1-' + viewport.name + '.png',
                 fullPage: true,
                 animations: 'disabled'
               });

@@ -2047,3 +2047,12 @@
 - No se modificaron módulos HTML, CSS/JS productivos, imágenes ni documentos fuente. No se declara M1 cerrado: falta inspeccionar manualmente las capturas PDF/Word/web generadas por Actions.
 - Siguiente paso: revisar los artefactos focalizados de M1; corregir únicamente diferencias visuales confirmadas y completar M1 antes de iniciar M2.
 - \`main\` permanece sin cambios.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — corrección del render M1 (2026-12-08)
+
+- HEAD previo: \`34127209de6a587cd16d22880b095a71f4fb68e7\`; rama \`redesign/manual-ux-2026-11-30\`.
+- Run \`48171075775\`: los jobs de render PDF/Word continúan en curso; el job web falló en compilación Node por un backtick escapado en la ruta de captura.
+- No se obtuvo evidencia visual web ni se marca aprobado el QA M1.
+- Se corrige únicamente el script del workflow para construir el nombre de captura mediante concatenación. Backup exacto: workflow blob \`d6e2630b99059d40fd0fb08329b706b4f25f01bc\`.
+- M1 sigue abierto hasta completar renders de fuente, capturas web y revisión visual manual.
