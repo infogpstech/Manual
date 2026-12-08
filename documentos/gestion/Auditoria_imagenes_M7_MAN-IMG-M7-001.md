@@ -490,3 +490,11 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - La comparación del par Ford continúa abierta: `ford-territory-2025-fusilera-fisica.webp` (755×947) pudo inspeccionarse; el PNG (1068×1658) excede la respuesta directa del conector. Se intentó recuperar por rangos base64 hasta más de 80,000 líneas, pero el conjunto incompleto no produjo una imagen verificable.
 - No se modificó ni sustituyó ninguno de los dos recursos Ford. No usar el WebP como reemplazo del PNG hasta comparar su contenido.
 - Estado: orden GV58LAU completado; cotejo Ford y auditoría visual integral siguen abiertos.
+
+
+## Nuevo intento de recuperación del PNG Ford — 2026-12-08
+
+- La lectura segmentada de 1,000 y 2,000 líneas devuelve fragmentos base64 parciales válidos; los rangos de 10,000 y 18,000 líneas también se pudieron consultar individualmente.
+- La concatenación del archivo completo en una sola ejecución excedió el límite RPC y no produjo un PNG verificable. No se modificó el archivo ni se utilizó el WebP como reemplazo.
+- La diferencia de dimensiones conocidas (PNG 1068×1658; WebP 755×947) impide asumir que ambos son equivalentes o que solo cambia la compresión.
+- Estado: BLOQUEADO. Mantener ambos recursos hasta disponer de descarga/materialización binaria completa y cotejo visual.
