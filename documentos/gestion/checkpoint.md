@@ -2178,3 +2178,13 @@
 - QA pendiente: render comparativo de fuente/web a móvil y escritorio, inspección de carga, proporción y overflow. No se declara PASS visual.
 - Próximo paso: validar la composición renderizada y ajustar solo si la evidencia detecta diferencias; después continuar con el siguiente módulo pendiente.
 - main permanece intacta.
+
+
+## Checkpoint MAN-M2-SOURCE-VIS-001 — cotejo visual páginas 9–11 (2026-12-08)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` intacta.
+- Fuente visual: `manual.html` y páginas renderizadas `manual009.png`–`manual011.png`.
+- Página 10 corregida: grupo `_3/_4` ahora sigue la disposición vertical de la fuente, con GV75W debajo y reducido proporcionalmente.
+- Página 11 corregida: `_5/_6` permanece en pareja horizontal (igual que la fuente) y se ubica inmediatamente después de la explicación del conector/pines, antes del bloque de etiquetas.
+- Página 9 abierta: `_1.png` contiene tres modelos y CalAmp antes de GMT100, aunque la fuente ordena GMT100 antes de CalAmp. Falta extraer medios individuales de `Manual Borrador_parte II.docx`; no alterar por conjetura.
+- Estado M2: implementación parcial de fidelidad visual; no cerrar hasta resolver página 9 y revisar la representación renderizada de los cambios.
+- Archivos tocados: `modulos/modulo2.html`, `assets/css/style.css`, auditoría M2, tareas, changelog y checkpoint.

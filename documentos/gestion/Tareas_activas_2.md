@@ -60,3 +60,11 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Backups exactos: HTML acad51b33026b1ca87dc638201157a8812ec5ed0; CSS 4cbe029fe3d43c2589e2fbdc526e89f807207246.
 - QA estático posterior y comparación visual fuente/web pendientes; no se afirma PASS renderizado.
 - main no se modifica.
+
+
+## MAN-M2-SOURCE-VIS-001 — fidelidad de ubicación de imágenes (2026-12-08)
+- Fase: auditoría visual comparativa e implementación correctiva.
+- Fuente: `documentos/fuentes/manual/manual.html`, páginas renderizadas 9–11; DOCX Parte II pendiente de extracción de medios.
+- Hallazgos y correcciones: página 10, grupo `_3/_4` apilado como fuente (GV300W/GV310LAU/GV58LAU arriba, GV75W debajo); página 11, pareja `_5/_6` reubicada junto a su explicación de pines y antes del bloque de etiquetas.
+- Pendiente: página 9 presenta orden interno incorrecto por composición de `_1.png` (GV55, GV300, CalAmp) frente a GMT100 en `_2.png`; extraer los medios originales individuales de Parte II antes de cambiar/recrear la composición.
+- Estado: correcciones de páginas 10–11 aplicadas; discrepancia de página 9 ABIERTA. No declarar M2 visualmente cerrado.

@@ -70,3 +70,13 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Respaldo exacto previo de CSS: blob 4cbe029fe3d43c2589e2fbdc526e89f807207246.
 - Criterio responsive: dos columnas persistentes con minmax(0,1fr); cada imagen limita su ancho al de la columna y mantiene height:auto. No se introduce carrusel ni scroll horizontal.
 - Pendiente: inspección visual comparativa contra la página fuente renderizada en escritorio y móvil; no se declara paridad visual hasta revisar esa evidencia.
+
+
+## MAN-M2-SOURCE-VIS-001 — cotejo de posición de figuras con páginas fuente 9–11 (2026-12-08)
+
+- Fuente visual cotejada: `documentos/fuentes/manual/manual.html` y sus páginas renderizadas `manual009.png`, `manual010.png` y `manual011.png` (PDF de 115 páginas representado en HTML).
+- Página 9: la fuente presenta cuatro unidades en orden GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp, en una misma línea. En la web, `_1.png` contiene GV55, GV300 y CalAmp dentro de una sola imagen compuesta, mientras `_2.png` contiene GMT100. Aunque cada recurso aparece una vez, la secuencia interna no coincide con la fuente. Hallazgo ABIERTO: localizar/extractar los medios individuales originales de `Manual Borrador_parte II.docx` antes de reorganizar o recortar; no invertir las dos imágenes ni recrear recursos por suposición.
+- Página 10: la fuente presenta el grupo GV300W/GV310LAU/GV58LAU en la parte superior y GV75W debajo. La web tenía `_3.png` y `_4.png` en dos columnas, alterando esa relación vertical. CORREGIDO: segundo grupo en una columna, imagen compuesta principal arriba y GV75W debajo, a menor ancho, conservando proporción y sin scroll horizontal.
+- Página 11: las imágenes 1 y 2 del conector (recursos web `_5.png` y `_6.png`) aparecen juntas, en dos columnas, después del texto «DESCRIPCIONES DE LOS PINES (SERIE GV300)» y antes de la guía/tablas. La web las tenía después de las fotografías ampliadas de etiquetas, separadas de su explicación. CORREGIDO: pareja trasladada inmediatamente después del párrafo que explica el conector y su infografía, antes de la advertencia complementaria y del bloque «Identificación de etiquetas».
+- Word Parte II: el archivo fuente está presente en el repositorio, pero la extracción de sus medios originales no se completó en esta revisión. La página HTML/PDF permite confirmar la disposición, no resolver el orden de los elementos dentro de la imagen compuesta de página 9.
+- No se modificaron ni eliminaron imágenes originales. La página 9 permanece abierta hasta recuperar los medios individuales y cotejarlos con el Word.
