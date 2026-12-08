@@ -1797,3 +1797,12 @@
 - Se agregaron métricas de visibilidad real (dimensiones, display, visibility y opacity) para las figuras del micrófono, además de capturas de viewport enfocadas en el encabezado de servicio y ubicación a 390/1440 px.
 - La captura fullPage regresa al inicio antes de generarse, para evitar que el desplazamiento de la prueba sticky altere la evidencia.
 - Pendiente: ejecutar el workflow y revisar las capturas enfocadas. Sin cambios productivos en M2.
+
+
+## Checkpoint MAN-M3-SOURCE-CROPS-001 — respaldo previo a ampliar QA visual (2026-12-08)
+
+- HEAD base: `e6bcdfc6e7c4ff72637e7ae21e0911d5ec354051`; rama `redesign/manual-ux-2026-11-30`.
+- M3 mantiene pendientes de QA visual de los recortes SVG de PDF p.23 (recepción) y p.34 (probador de línea), además de MAN-M3-EDIT-001 (numeración).
+- Respaldo exacto de `scripts/qa/m3-image-layout.cjs`: `documentos/gestion/respaldo/2026-12-08_MAN-M3-SOURCE-CROPS-001/m3-image-layout.cjs`, blob SHA `868cdce1d4b7a93a97d291f7d8004d853a101d5d`; original `868cdce1d4b7a93a97d291f7d8004d853a101d5d`.
+- El script actual valida materiales, figuras 14/15 y EPC, pero no renderiza las páginas fuente 23/34 ni inspecciona los dos grupos SVG nuevos.
+- Próximo paso: ampliar el QA para renderizar las fuentes 23/34, capturar las secciones web correspondientes y medir orden/proporción responsive de las figuras; sin cambiar el contenido productivo.

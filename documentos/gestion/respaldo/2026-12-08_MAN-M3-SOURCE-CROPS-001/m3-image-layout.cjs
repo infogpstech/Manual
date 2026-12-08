@@ -1,0 +1,153 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const { chromium } = require('playwright');
+
+const WIDTHS = [320, 360, 390, 430, 768, 1024, 1440];
+const OUTPUT = path.join(process.cwd(), 'resultados-qa-m3-images');
+const failures = [];
+const results = [];
+
+(async () => {
+  fs.mkdirSync(OUTPUT, { recursive: true });
+  const browser = await chromium.launch({ headless: true });
+  try {
+    for (const width of WIDTHS) {
+      const page = await browser.newPage({ viewport: { width, height: 1000 }, deviceScaleFactor: 1 });
+      const pageErrors = [];
+      const consoleErrors = [];
+      page.on('pageerror', error => pageErrors.push(error.message));
+      page.on('console', message => {
+        if (message.type() === 'error') consoleErrors.push(message.text());
+      });
+      try {
+        const response = await page.goto('http://127.0.0.1:4173/modulos/modulo3.html', {
+          waitUntil: 'networkidle',
+          timeout: 60000
+        });
+        if (response?.status() !== 200) failures.push(`${width}px: HTTP ${response?.status()}`);
+
+        await page.locator('.accordion').evaluateAll(buttons => buttons.forEach(button => {
+          button.classList.add('active');
+          button.setAttribute('aria-expanded', 'true');
+          const panel = button.nextElementSibling;
+          if (panel?.classList.contains('panel')) panel.style.display = 'block';
+        }));
+        await page.locator('img').evaluateAll(images => images.forEach(image => { image.loading = 'eager'; }));
+        await page.evaluate(async () => Promise.all(Array.from(document.images).map(image => image.decode().catch(() => null))));
+
+        const metrics = await page.evaluate(() => {
+          const materials = Array.from(document.querySelectorAll('.img-container.img-m3-materials'));
+          const functions = Array.from(document.querySelectorAll('.img-container.img-m3-functions'));
+          const materialMetrics = materials.map(container => {
+            const image = container.querySelector('img');
+            const rect = image?.getBoundingClientRect();
+            const box = container.getBoundingClientRect();
+            return {
+              src: image?.getAttribute('src'),
+              loaded: !!image && image.complete && image.naturalWidth > 0,
+              width: rect ? Math.round(rect.width) : 0,
+              height: rect ? Math.round(rect.height) : 0,
+              containerWidth: Math.round(box.width),
+              maxHeight: image ? getComputedStyle(image).maxHeight : null,
+              top: Math.round(box.top + scrollY),
+              left: Math.round(box.left)
+            };
+          });
+          const functionMetrics = functions.map(container => {
+            const image = container.querySelector('img');
+            const rect = image?.getBoundingClientRect();
+            const box = container.getBoundingClientRect();
+            return {
+              src: image?.getAttribute('src'),
+              loaded: !!image && image.complete && image.naturalWidth > 0,
+              width: rect ? Math.round(rect.width) : 0,
+              height: rect ? Math.round(rect.height) : 0,
+              containerWidth: Math.round(box.width),
+              top: Math.round(box.top + scrollY),
+              left: Math.round(box.left)
+            };
+          });
+          const epc = document.querySelector('img.m3-epc-inline-icon');
+          const paragraph = epc?.closest('p');
+          const epcRect = epc?.getBoundingClientRect();
+          const lineHeight = paragraph ? parseFloat(getComputedStyle(paragraph).lineHeight) : 0;
+          const docWidth = Math.max(document.documentElement.scrollWidth, document.body.scrollWidth);
+          const contentWidth = document.querySelector('main')?.getBoundingClientRect().width || document.documentElement.clientWidth;
+          return {
+            viewportWidth: innerWidth,
+            documentWidth: docWidth,
+            horizontalOverflow: docWidth > innerWidth + 1,
+            contentWidth: Math.round(contentWidth),
+            materials: materialMetrics,
+            functions: functionMetrics,
+            epc: epc && epcRect ? {
+              count: document.querySelectorAll('img.m3-epc-inline-icon').length,
+              loaded: epc.complete && epc.naturalWidth > 0,
+              height: Math.round(epcRect.height * 100) / 100,
+              lineHeight: Math.round(lineHeight * 100) / 100,
+              insideParagraph: !!paragraph,
+              hasContainer: !!epc.closest('.img-container')
+            } : null,
+            brokenImages: Array.from(document.images).filter(image => !image.complete || image.naturalWidth === 0).map(image => image.getAttribute('src')),
+            missingAlt: Array.from(document.images).filter(image => !image.hasAttribute('alt')).map(image => image.getAttribute('src'))
+          };
+        });
+
+        if (metrics.materials.length !== 3) failures.push(`${width}px: se esperaban 3 imágenes de materiales; hay ${metrics.materials.length}`);
+        if (metrics.materials.some(image => !image.loaded || image.height > 140 || image.width > metrics.contentWidth || !image.src)) {
+          failures.push(`${width}px: materiales sin cargar o fuera de escala ${JSON.stringify(metrics.materials)}`);
+        }
+        if (metrics.materials.some((image, index, all) => index > 0 && image.top <= all[index - 1].top)) {
+          failures.push(`${width}px: materiales no están apilados en filas independientes`);
+        }
+        if (metrics.functions.length !== 2) failures.push(`${width}px: se esperaban 2 figuras de funciones; hay ${metrics.functions.length}`);
+        if (metrics.functions.some(image => !image.loaded || Math.abs(image.width - image.containerWidth) > 2 || image.width > metrics.contentWidth + 1)) {
+          failures.push(`${width}px: imágenes 14/15 no ocupan el ancho de su fila ${JSON.stringify(metrics.functions)}`);
+        }
+        if (metrics.functions.length === 2 && metrics.functions[1].top <= metrics.functions[0].top) {
+          failures.push(`${width}px: imágenes 14 y 15 no están en filas distintas`);
+        }
+        if (!metrics.epc || metrics.epc.count !== 1 || !metrics.epc.loaded || !metrics.epc.insideParagraph ||
+            metrics.epc.hasContainer || metrics.epc.height > metrics.epc.lineHeight + 0.5) {
+          failures.push(`${width}px: icono EPC no cumple el tamaño inline ${JSON.stringify(metrics.epc)}`);
+        }
+        if (metrics.horizontalOverflow) failures.push(`${width}px: scroll horizontal ${metrics.documentWidth}>${metrics.viewportWidth}`);
+        if (metrics.brokenImages.length || metrics.missingAlt.length) {
+          failures.push(`${width}px: imágenes rotas o sin atributo alt ${JSON.stringify({ broken: metrics.brokenImages, missingAlt: metrics.missingAlt })}`);
+        }
+        if (pageErrors.length || consoleErrors.length) failures.push(`${width}px: errores JS/consola ${JSON.stringify({ pageErrors, consoleErrors })}`);
+
+        await page.screenshot({
+          path: path.join(OUTPUT, `m3-images-${width}.png`),
+          fullPage: true,
+          animations: 'disabled'
+        });
+        results.push({ width, httpStatus: response?.status(), ...metrics, pageErrors, consoleErrors });
+      } catch (error) {
+        failures.push(`${width}px: ${error.message}`);
+        results.push({ width, error: error.message, pageErrors, consoleErrors });
+      } finally {
+        await page.close();
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+
+  const report = {
+    generatedAt: new Date().toISOString(),
+    module: 'M3 image layout',
+    viewportWidths: WIDTHS,
+    executions: results.length,
+    failures: failures.length,
+    status: failures.length ? 'FAIL' : 'PASS',
+    failureDetails: failures,
+    results
+  };
+  fs.writeFileSync(path.join(OUTPUT, 'report.json'), JSON.stringify(report, null, 2));
+  console.log(`QA imágenes M3 ${report.status}: ${results.length} viewports, ${failures.length} incidencias.`);
+  if (failures.length) process.exitCode = 1;
+})().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});
