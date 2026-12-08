@@ -1393,3 +1393,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M2-PERIF-QA-001 — refinamiento:** el HTML vigente contiene 3 acordeones principales, todos expandidos. El test ahora usa `EXPECTED_ACCORDION_COUNT=3`; se mantiene toda la cobertura. Run 48101064295 confirmó 18 imágenes cargadas, 7 galerías, cero overflow, offset y caption correctos; PASS final pendiente.
+
+
+**MAN-M3-BATTERY-QA-001 — ajuste del selector:** se corrigió la variable usada para verificar que el diagrama paralelo preceda a las fotografías (`seriesPhoto`); el run anterior falló por una referencia no definida del test. Nueva ejecución pendiente.

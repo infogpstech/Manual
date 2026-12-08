@@ -32,7 +32,7 @@ const failures=[],results=[];
      const figures=pair?Array.from(pair.querySelectorAll('figure')):[];
      const images=Array.from(document.images);
      return {pairCount:document.querySelectorAll('.m3-battery-diagram-pair').length,
-      seriesFirst:after(series,parallel),parallelBeforePhotos:after(parallel,photos),
+      seriesFirst:after(series,parallel),parallelBeforePhotos:after(parallel,seriesPhoto),
       pairContainsBoth:!!(pair&&pair.contains(series)&&pair.contains(parallel)),pairColumns:columns,figureCount:figures.length,
       seriesCaption:series?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       parallelCaption:parallel?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',

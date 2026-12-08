@@ -519,3 +519,11 @@
 - Único fallo: el test exigía 4 acordeones, pero el HTML actual tiene 3 secciones principales (2.1 Introducción Técnica, 2.2 Arquitectura de Hardware, 2.3 Instalación de Periféricos), todas expandidas. Se actualiza el contrato a 3; no se modifica HTML.
 - Se actualiza también el registro histórico de Beta que aún indicaba 4 acordeones/14 figuras/6 galerías.
 - Estado: segunda corrección del test; nueva ejecución Chromium pendiente.
+
+
+## MAN-M3-BATTERY-QA-001 — corrección del selector de orden (2026-12-08)
+
+- Run `48101064295`, job `147600207976`, artefacto `16185207528`: FAIL 3/3 por `ReferenceError: photos is not defined` dentro del propio test, introducido al separar las referencias de fotos.
+- Se corrige `parallelBeforePhotos` para comparar el diagrama paralelo con la fotografía de serie, que es la primera figura fotográfica después de ambos diagramas. El test sigue verificando los pies de serie y paralelo por separado.
+- Solo se modifica `scripts/qa/m3-battery-sequence.cjs`; sin cambios en HTML/CSS/medios.
+- Resultado del nuevo job pendiente.

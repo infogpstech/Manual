@@ -11732,3 +11732,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La jerarquía actual de M2 contiene tres acordeones principales (2.1, 2.2 y 2.3); el test ahora exige 3/3 expandidos.
 - La ejecución anterior confirmó 18 imágenes cargadas con alt, 7 galerías, cero overflow, caption/offset correctos y cero errores JS/consola en ocho viewports; el único fallo fue la expectativa antigua de cuatro acordeones.
 - No se modificó el HTML ni el diseño productivo.
+
+
+## 2026-12-08 — MAN-M3-BATTERY-QA-001: corregir referencia del test
+- Se reemplazó la referencia obsoleta `photos` por `seriesPhoto` en la comprobación de orden diagrama paralelo→fotografías. El fallo previo era un ReferenceError dentro del test, no del manual.
+- Se mantienen la columna única y los captions independientes. Sin cambios productivos.
