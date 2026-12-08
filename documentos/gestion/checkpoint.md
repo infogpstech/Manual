@@ -676,3 +676,13 @@
 - Run M7 `48107286134`, job `147622369719`, artefacto `16187739282`: en los ocho viewports se detectan 3 grupos M7, 59 imágenes cargadas, cero rotas/alt ausentes y cero overflow; Ford composition=1/legacy=0, Volvo=2, foto física etiquetada=1, Z125=1, EPC=2, advertencia con proporción correcta.
 - El job falló únicamente porque `.github/workflows/qa-visual-manual.yml` todavía exigía `m7ImageSequences===0`, incompatible con las tres secuencias accesibles aprobadas. Se actualizó la expectativa a exactamente 3.
 - El job `chromium-responsive` de ese run continúa ejecutándose; su resultado queda pendiente.
+
+
+## MAN-M7-IMG-001 — ajuste de QA por grupos reales y proporción de iconos (2026-12-08)
+
+- El informe responsive run `48107286134`, artefacto `16187264751`, muestra 4 grupos totales: 3 `.image-sequence--m7` nuevos y 1 grupo `.image-sequence` preexistente de GV58LAU. La aserción M7 se ajustó para contar solo los tres grupos M7, sin confundir el grupo preexistente.
+- En escritorio, los elementos `div.img-container` y `figure.m7-source-figure` de dos secuencias tenían un desfase vertical de 11 px por el padding de las figuras. Se igualó borde/padding y `box-sizing` para alinear las imágenes.
+- La comprobación general de altura fija de 260 px no aplica a imágenes fuente M7 con proporciones diferentes; M7 queda excluido de esa regla y mantiene límites responsive por altura.
+- La validación de iconos de advertencia ahora compara cada icono contra su propia proporción natural: el triángulo rojo 34×37 y el amarillo 34×34 son ambos válidos.
+- El resto de las 146 incidencias del run 402 pertenece a aserciones de otros módulos y queda registrado para sus tareas respectivas; no se atribuyen a M7.
+- Repetir QA responsive y captura M7 para confirmar los ajustes.
