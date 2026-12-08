@@ -263,40 +263,46 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Extraer imágenes incrustadas del Word fuente
+      - name: Localizar fuente Word de las figuras M7 y extraer sus medios
         run: |
           python3 - <<'PY'
           from pathlib import Path
           from zipfile import ZipFile, ZipExtFile
+          from xml.etree import ElementTree as ET
           import hashlib, json
-          source = Path('documentos/fuentes/Manual Borrador_parte VII.docx')
+          ZipExtFile._update_crc = lambda self, data: None
+          source_dir = Path('documentos/fuentes')
           output = Path('m7-source-media')
           output.mkdir(parents=True, exist_ok=True)
-          if not source.is_file():
-              raise SystemExit(f'No existe la fuente esperada: {source}')
-          entries = []
-          errors = []
-          # El DOCX fuente tiene CRC defectuoso en algunos medios. Se omite
-          # la comprobación CRC de ZipExtFile y se registra cada archivo para
-          # validarlo por separado después de extraerlo.
-          ZipExtFile._update_crc = lambda self, data: None
-          with ZipFile(source) as archive:
-              for item in archive.infolist():
-                  if item.filename.startswith('word/media/') and not item.is_dir():
-                      try:
-                          data = archive.read(item)
-                          name = Path(item.filename).name
-                          (output / name).write_bytes(data)
-                          entries.append({'source': item.filename, 'file': name, 'bytes': len(data), 'zip_crc32_expected': item.CRC, 'sha256': hashlib.sha256(data).hexdigest(), 'crc_validation': 'bypassed; verify decoded image'})
-                      except Exception as error:
-                          errors.append({'source': item.filename, 'error': repr(error)})
-          (output / 'index.json').write_text(json.dumps({'source': str(source), 'source_sha256': hashlib.sha256(source.read_bytes()).hexdigest(), 'media_count': len(entries), 'media': entries, 'errors': errors, 'crc_validation': 'bypassed; extracted files require independent image validation'}, ensure_ascii=False, indent=2), encoding='utf-8')
-          print(f'M7_SOURCE_MEDIA: {len(entries)} archivos extraídos')
-          for item in entries:
-              print(f"{item['file']} | {item['bytes']} bytes | {item['sha256']}")
-          print(f'M7_SOURCE_MEDIA_ERRORS: {len(errors)}')
-          if not entries:
-              raise SystemExit('No se pudo extraer ningún medio del DOCX')
+          terms = ['volvo', 'z125', 'bobina de alta', 'fusilera', 'relay de ignición']
+          scans, extracted, errors = [], [], []
+          for source in sorted(source_dir.glob('Manual Borrador_parte*.docx')):
+              try:
+                  with ZipFile(source) as archive:
+                      xml = archive.read('word/document.xml')
+                      root = ET.fromstring(xml)
+                      text = ' '.join(node.text or '' for node in root.iter()).lower()
+                      matched = [term for term in terms if term in text]
+                      scans.append({'source': source.name, 'matched_terms': matched})
+                      if not matched:
+                          continue
+                      for item in archive.infolist():
+                          if item.filename.startswith('word/media/') and not item.is_dir():
+                              try:
+                                  data = archive.read(item)
+                                  name = source.stem.replace(' ', '_') + '__' + Path(item.filename).name
+                                  (output / name).write_bytes(data)
+                                  extracted.append({'source_docx': source.name, 'source_media': item.filename, 'file': name, 'bytes': len(data), 'zip_crc32_expected': item.CRC, 'sha256': hashlib.sha256(data).hexdigest(), 'crc_validation': 'bypassed; verify decoded image'})
+                              except Exception as error:
+                                  errors.append({'source_docx': source.name, 'source_media': item.filename, 'error': repr(error)})
+              except Exception as error:
+                  errors.append({'source_docx': source.name, 'error': repr(error)})
+          index = {'terms': terms, 'scanned_docx': scans, 'media_count': len(extracted), 'media': extracted, 'errors': errors, 'crc_validation': 'bypassed; extracted files require independent image validation'}
+          (output / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding='utf-8')
+          print('M7_SOURCE_DOCX_SCAN:', json.dumps(scans, ensure_ascii=False))
+          print(f'M7_SOURCE_MEDIA: {len(extracted)} archivos; errores: {len(errors)}')
+          if not scans:
+              raise SystemExit('No se encontraron documentos Word Parte I–VII')
           PY
       - name: Publicar medios fuente extraídos
         uses: actions/upload-artifact@v4
