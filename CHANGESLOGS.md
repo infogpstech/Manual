@@ -243,3 +243,5 @@
 - Se modificó `assets/css/style.css` para permitir filas flexibles y eliminar el scroll horizontal de `.image-sequence` y `.inspection-image-pair`; los recursos conservan su orden.
 - Infografías y formularios/órdenes identificados admiten altura máxima de 90vh.
 - Estado QA: pendiente inspección visual Chromium; este registro no declara PASS.
+
+- Ajuste de revisión MAN-IMG-LAYOUT-004A: se corrigió el ancho de contenedor de figuras >65% y se limitó al 95% el ancho de las secuencias de figuras pequeñas/medianas. QA render pendiente.

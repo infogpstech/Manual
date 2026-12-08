@@ -1953,3 +1953,10 @@
 - No se modifican HTML de módulos ni recursos gráficos. Se conservan secuencia DOM y textos alternativos.
 - Validación realizada en esta etapa: revisión estática de reglas y lógica. No se ejecutó Chromium ni se inspeccionaron capturas nuevas; no declarar corrección visual aprobada.
 - Próximo paso: ejecutar previsualización focalizada M2 en 320/390/768/1024/1440 px; después revisar M5 y M7 con sus grupos históricos y continuar módulo por módulo.
+
+
+## Ajuste MAN-IMG-LAYOUT-004A — ancho de figura grande y límite de fila (2026-12-08)
+- Se detectó en revisión estática que una figura individual clasificada >65% podía recibir dos reducciones consecutivas (80% del ancho y luego 80% del contenedor). Se corrigió para que su contenedor ocupe el ancho útil y la imagen quede exactamente al 80%, centrada.
+- Los grupos compuestos únicamente por figuras medianas/pequeñas quedan limitados al 95% del ancho útil; los grupos con una figura grande mantienen el contenedor al 100% para centrarla al 80%.
+- Respaldo exacto de `assets/js/image-layout.js` previo al ajuste: blob `7b33fd4a09ca215286d6ebe9b2999c52377b944a`.
+- Esta es una corrección de revisión estática; la inspección Chromium responsive sigue pendiente.

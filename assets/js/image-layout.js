@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (ratio > 0.65) {
       figure.classList.add("figure-layout-large");
       imageWidth = width * 0.8;
-      slotWidth = grouped ? width : imageWidth;
+      slotWidth = width;
     } else if (ratio > 0.5) {
       figure.classList.add("figure-layout-medium");
       imageWidth = width * 0.5;
@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const width = availableWidth(parent);
     if (!width) return;
     await Promise.all(figures.map(figure => imageReady(figure.querySelector("img"))));
-    figures.forEach(figure => sizeFigure(figure, width, Boolean(sequence)));
+    figures.forEach(figure => sizeFigure(figure, width, Boolean(sequence)));\n    if (sequence) {\n      const hasLargeFigure = figures.some(figure => figure.classList.contains("figure-layout-large"));\n      sequence.style.width = hasLargeFigure ? "100%" : "95%";\n      sequence.style.maxWidth = hasLargeFigure ? "100%" : "95%";\n      sequence.style.marginInline = "auto";\n    }
   };
 
   parents.forEach(parent => {

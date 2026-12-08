@@ -215,3 +215,5 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Archivos: assets/js/image-layout.js y assets/css/style.css. Respaldos exactos registrados como blobs Git en checkpoint.
 - Inspección M2: siete galerías/18 figuras según QA previo; no se acreditó paridad completa con la fuente en esta sesión. Se utiliza M2 como primer módulo afectado por la regla común. Revisar también M5 y M7, donde existen mediciones históricas de galerías desbordadas.
 - QA pendiente: previsualización Chromium en 320/390/768/1024/1440 px; revisar distribución, centrado, altura de infografías, cero scroll horizontal del documento y de las galerías, orden y proporción de cada figura. No declarar PASS hasta inspección de capturas.
+
+- Revisión estática adicional MAN-IMG-LAYOUT-004A: corregido el doble escalado de figuras grandes y establecido límite del 95% para filas de figuras medianas/pequeñas. Chromium pendiente.
