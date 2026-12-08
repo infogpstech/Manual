@@ -1179,3 +1179,18 @@ Rutas de las copias históricas revisadas:
 - documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-DETAIL-007/documentos__gestion__Tareas_activas.md
 
 La consolidación de la primera etapa cubre 66 registros de tareas (incluido el histórico consolidado), 286 planes, 21 auditorías y 13 copias históricas de registros. Las fichas no contienen campos de estado ni casillas de seguimiento. Los archivos originales se mantienen como fuentes hasta la limpieza de la segunda etapa.
+
+## Estructura documental resultante tras la consolidación
+
+La segunda etapa retiró de esta rama los documentos fuente ya sustituidos por este registro maestro:
+
+- 66 archivos de registros de tareas, incluido el histórico consolidado.
+- 286 archivos de planes de implementación.
+- 21 archivos de auditoría.
+- 13 copias históricas de registros de tareas alojadas en carpetas de respaldo.
+
+Total retirado: 386 archivos. Sus requisitos, hallazgos, restricciones, referencias de fuente y consultas de decisión quedaron integrados en este documento. Las rutas y nombres de origen conservados en el inventario anterior sirven como trazabilidad histórica; no representan archivos todavía disponibles ni enlaces activos.
+
+El documento central de gestión es ahora Registro_maestro_tareas_planes.md. Se conservaron los demás documentos y respaldos de gestión que no eran registros de tareas, planes ni auditorías, así como los archivos fuente y los materiales del manual. No se modificaron archivos de código, HTML, CSS, JavaScript, assets ni funcionalidades.
+
+Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
