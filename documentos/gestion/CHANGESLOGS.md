@@ -11620,3 +11620,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió el destino obsoleto Tareas_activas_36.md del integrador ST-907: cuando falta el archivo histórico, la anotación se incorpora al registro maestro consolidado. El workflow ahora incluye ese registro en el commit automático.
 - M6: el encabezado de reinstalación pasa a h2 para corregir el salto de jerarquía h1→h3 detectado por Nu HTML Checker.
 - La ejecución previa también detectó y motivó la corrección de sintaxis en navigation.js.
+
+
+## 2026-12-08 — Complemento de Fundamentos de Electrónica Vehicular M1
+- Se eliminó la duplicación de la explicación de arquitectura/recorrido eléctrico.
+- Se añadieron formatos físicos de fusibles sin asignar amperajes, colores o funciones de circuito universales.
+- Se amplió la explicación de la tensión variable en sistemas de carga inteligente sin fijar valores de referencia no respaldados.
+- Se mantiene pendiente CONS-022 sobre Add-a-Fuse.

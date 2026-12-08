@@ -323,3 +323,12 @@
 - El flujo de extracción ST-907 fallaba porque su integrador intentaba modificar Tareas_activas_36.md, archivo histórico que ya no existe tras la consolidación. Se ajustó el integrador para registrar esa anotación en Registro_maestro_tareas_planes.md y se actualizó el git add del workflow.
 - Se corrigió el primer encabezado h3 de M6 a h2 para no saltar del h1 de página a nivel 3 en la jerarquía semántica.
 - Estos cambios corrigen fallos de automatización/semántica detectados; no constituyen auditoría visual.
+
+
+## Complemento de Fundamentos de Electrónica Vehicular — 2026-12-08
+
+- Se eliminó un bloque duplicado de arquitectura eléctrica que había quedado repetido en la transición de la sección 1.2. Se conserva una sola explicación de arquitectura y recorrido de energía.
+- Se retiró la explicación introductoria del sentido convencional de corriente/electrones por ser un concepto básico que no corresponde al alcance solicitado para este apartado.
+- Se amplió el apartado de batería para explicar que los sistemas de carga inteligente pueden variar la tensión según las condiciones del vehículo, sin publicar un rango universal.
+- Se añadieron formatos físicos de fusibles (Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade, JCASE y PAL), sin asignar colores, amperajes o circuitos protegidos de forma universal.
+- La consulta CONS-022 sobre Add-a-Fuse se mantiene pendiente; no se repone la recomendación universal retirada.

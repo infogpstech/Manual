@@ -1302,3 +1302,8 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - CI: navigation.js tenía saltos de línea escapados como texto; corregido en el commit 64e9f0c.
 - CI: el flujo ST-907 apuntaba a Tareas_activas_36.md, ausente del árbol consolidado; se actualizó a Registro_maestro_tareas_planes.md como destino alternativo.
 - CI: M6 presentaba h3 inmediatamente después de h1; corregido a h2.
+
+
+## Nota de ejecución M1 — 2026-12-08
+- Se retiró la duplicación de arquitectura eléctrica y se incorporó una clasificación descriptiva de formatos físicos de fusibles sin extrapolar amperajes, colores o circuitos protegidos.
+- Se conserva pendiente la decisión CONS-022 sobre el alcance de Add-a-Fuse.
