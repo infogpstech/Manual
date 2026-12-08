@@ -324,3 +324,14 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Evidencia: run 48175178327, job 147863191320, artifact 16223878738; CSS 48175178461; HTML5 48175178414.
 - Nota: el job responsive global del run 48175178327 sigue ejecutándose; se registrará por separado.
 - Siguiente módulo: M3.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M3 reauditoría desde fuente p.23 (2026-12-08)
+
+- [x] Confirmar que las páginas 14–20 corresponden a M5 y no a M3.
+- [x] Revisar visualmente páginas fuente 23–35.
+- [x] Detectar dos SVG recortados desde \`manual023.png\` (recepción) y dos desde \`manual034.png\` (probador).
+- [x] Localizar los originales de probador en Word Parte III: image19 (bajo) e image18 (alto).
+- [ ] Extraer todos los medios originales de Word Parte II para localizar las dos fotos de recepción p.23.
+- [ ] Reemplazar recortes por originales, sin alterar ubicación ni orden.
+- [ ] Revisar los demás grupos de imágenes p.24–35 y cerrar M3 con QA visual/responsive.

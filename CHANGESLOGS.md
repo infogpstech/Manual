@@ -358,3 +358,11 @@
 - HTML5 y CSS conformance PASS.
 - Evidencia: run 48175178327, artifact 16223878738.
 - M2 cerrado; siguiente etapa M3.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · preparación de auditoría M3
+- Se confirma el alcance M3 en páginas fuente 23–35; páginas14–20 se reservan para M5.
+- Se detectan cuatro SVG inline que recortan páginas completas (dos de recepción p.23 y dos de probador p.34).
+- Se localizan los originales del probador en Word Parte III (image19 bajo, image18 alto).
+- Se añade al workflow de extracción la publicación verificable de todos los medios de Word Parte II para localizar las fotos originales de recepción.
+- Sin cambios todavía en el módulo web M3; auditoría en curso.

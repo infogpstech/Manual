@@ -239,3 +239,19 @@
 - Texto web: «Para evitar duplicar esa lista, esta sección complementa la revisión con los elementos específicos de preparación indicados en la fuente».
 - No se identifica en el texto extraído de Word Parte III; describe una decisión editorial de organización y menciona la fuente, no el procedimiento del técnico.
 - Clasificación: metatexto / referencia al documento fuente. Estado ABIERTO para fase de corrección autorizada. Mantener los elementos técnicos de la revisión complementaria; reformular sin aludir a duplicación ni a fuente.
+
+
+## Reauditoría desde el inicio del M3 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+### Alcance correcto de fuentes
+- Las páginas 14–20 de \`manual.html\` pertenecen a la sección «III - Herramientas y equipamiento técnico», que corresponde al módulo web M5 («Seguridad y herramientas»), no al M3. La correspondencia se confirmó al revisar \`modulo5.html\` y \`scripts/integrar_herramientas_m5.py\`; no se deben mover esas imágenes a M3. Se reservan para la auditoría de M5.
+- El alcance visual del M3 comienza en la página fuente 23 («Recepción del vehículo») y continúa hasta la 35. Se revisaron las páginas 23–35 y la captura web completa \`m3-images-1440.png\`.
+
+### Hallazgos de imágenes y método
+- La web actual conserva las posiciones de las dos fotos de recepción de la página 23, pero las implementa como dos SVG inline que usan \`manual023.png\` con viewBox \`34 349 430 258\` y \`38 675 430 220\`. Son recortes de la página completa, no archivos originales independientes.
+- La web conserva las dos fotos de probador de línea de la página 34, pero las implementa como dos SVG inline que usan \`manual034.png\` con viewBox \`50 908 410 218\` y \`454 908 434 218\`. También son recortes.
+- El reporte web previo \`qa-m3-image-layout\`, run \`48162724041\`, artefacto \`16217406698\`: 7 viewports (320, 360, 390, 430, 768, 1024, 1440), sin overflow global, sin imágenes rotas, sin alt vacíos y sin errores de página/consola. Detectó explícitamente los cuatro recortes en \`sourceFigures\` y \`testerFigures\`.
+- En la extracción verificada de Word Parte III, \`image19.png\` es la foto de brillo tenue (izquierda en fuente p.34) y \`image18.png\` la de brillo intenso (derecha). Son los originales, no recortes; deben reemplazar los SVG inline conservando el mismo orden y ubicación.
+- Las fotos originales de recepción de la página 23 aún deben localizarse en los medios de Word Parte II. Para evitar reutilizar recortes, se añade a \`extraccion-fuentes.yml\` un paso condicionado \`[m3-part-ii-media-full]\` que publica todos los medios originales verificados de Parte II con \`indice.tsv\` y \`contexto_parrafos.tsv\`.
+- El resto de imágenes de las páginas 24–33 y 35 está presente en la web y en la posición temática correspondiente; no se detectaron imágenes rotas ni alt ausentes. La auditoría visual detallada de los grupos de encendido, tablero, batería, relé y cableado se continuará antes de cerrar M3.
+- No se implementa aún el reemplazo de imágenes: primero se inspecciona el artefacto completo de Parte II y se registra la correspondencia exacta de las fotos de recepción.

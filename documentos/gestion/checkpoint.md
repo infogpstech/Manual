@@ -2134,3 +2134,16 @@
 - M2 queda CERRADO. El job responsive global del run \`48175178327\` permanece en ejecución y se documentará al terminar.
 - No se modificaron periféricos, videos ni QR; glosario de M12 permanece intacto al final.
 - Siguiente módulo: M3, comenzar auditoría desde su primera página fuente.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — inicio M3 (2026-12-08)
+
+- HEAD previo: \`64cb159e7fec120337807c6f233db8c3111cf1b8\`; M2 cerrado con QA focalizado PASS.
+- M3 fuente correcta: páginas 23–35. Las páginas 14–20 pertenecen a M5 («Seguridad y herramientas»); no mover sus recursos a M3.
+- M3 web \`modulo3.html\` coincide con el commit del artefacto visual \`48162724041\`; módulo sin cambios desde esa captura.
+- Fuente HTML páginas 23–35 revisada visualmente.
+- Hallazgos: dos fotos de recepción p.23 y dos fotos de probador p.34 se muestran mediante SVG inline con recortes de \`manual023.png\` y \`manual034.png\`. La norma exige preferir los medios originales, no recortes de páginas.
+- Word Parte III ya extraído: \`image19.png\` = probador de brillo tenue (izquierda); \`image18.png\` = brillo intenso (derecha). Originales disponibles para reemplazo.
+- Fotos originales de recepción p.23 pendientes de localizar en medios Word Parte II. Se añade extracción completa y verificada de Parte II, condicionada por el tag \`[m3-part-ii-media-full]\`.
+- Reporte visual anterior: run \`48162724041\`, artifact \`16217406698\`; 7 viewports, sin overflow, imágenes rotas, alt vacíos ni errores, pero reporta cuatro figuras recortadas.
+- Siguiente paso: ejecutar extracción Parte II, inspeccionar contexto e imágenes, reemplazar los cuatro recortes por originales cuando estén localizados y repetir QA M3.

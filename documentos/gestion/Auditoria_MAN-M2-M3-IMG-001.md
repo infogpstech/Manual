@@ -131,3 +131,12 @@
 - Error máximo de proporción: 0.000284. CSS conformance \`48175178461\` y HTML5 \`48175178414\`: PASS.
 - No se modificaron las galerías de periféricos, los videos ni los QR.
 - M2 queda cerrado. Siguiente módulo: M3, auditoría visual desde la primera página fuente que le corresponde.
+
+
+## MAN-M3-VIS-RESTART-001 — recortes de páginas fuente (2026-12-08)
+
+- El alcance M3 comienza en la página fuente 23; páginas 14–20 corresponden a M5 («Seguridad y herramientas»), confirmado en \`modulo5.html\` y \`integrar_herramientas_m5.py\`.
+- El M3 web conserva cuatro imágenes como SVG inline recortados de páginas completas: dos de \`manual023.png\` (recepción) y dos de \`manual034.png\` (probador de línea).
+- Los originales de probador están en Word Parte III: \`image19.png\` = brillo tenue/izquierda; \`image18.png\` = brillo intenso/derecha.
+- Fotos originales de recepción p.23 pendientes de localizar en medios Word Parte II. Se añade extracción completa verificada con artifact \`parte-ii-media-full\`.
+- Reporte previo M3: run \`48162724041\`, artifact \`16217406698\`, sin errores técnicos ni overflow; la reauditoría visual detecta el incumplimiento de no recortar imágenes fuente.

@@ -178,3 +178,13 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - HTML5 y CSS conformance: PASS.
 - M2 queda cerrado en auditoría visual y responsive. El job responsive global permanece en ejecución como comprobación transversal.
 - Próximo módulo: M3.
+
+
+## Inicio de auditoría M3 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+- M2 cerrado con QA focalizado PASS.
+- M3 fuente: páginas 23–35. Páginas 14–20 corresponden a M5, no se trasladan a M3.
+- Revisión web M3 confirma cuatro SVG inline que recortan páginas fuente: dos de recepción (p.23) y dos del probador (p.34).
+- Word Parte III aporta los originales de probador image19 (bajo) e image18 (alto); pendiente reemplazo sin recorte.
+- Fotos de recepción p.23 pendientes de localizar en medios Word Parte II; se añade publicación selectiva y verificada de medios completos para auditarlos.
+- QA M3 previo PASS en 7 anchos y sin errores técnicos; auditoría visual nueva permanece abierta hasta reemplazar/validar originales.

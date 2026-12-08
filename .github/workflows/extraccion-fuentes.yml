@@ -40,6 +40,9 @@ on:
       - "scripts/integrar_parte_iv_cut_ends_m7.py scripts/integrar_perifericos_m2.py"
       - "documentos/fuentes/**"
       - "modulos/modulo2.html"
+      - "modulos/modulo3.html"
+      - "modulos/modulo5.html"
+      - "documentos/gestion/Auditoria_MAN-M3-VISUAL-001.md"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
 # MAN-UX115: [parity-only] skips image integrators and emits Word-to-HTML candidate report.
@@ -441,6 +444,85 @@ jobs:
           path: extraccion/seleccionada/parte-iii-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Prepare full Parte II media for M3 source audit
+        if: ${{ contains(github.event.head_commit.message, '[m3-part-ii-media-full]') }}
+        run: |
+          python - <<'PY'
+          import csv
+          import hashlib
+          import subprocess
+          from pathlib import Path
+          from shutil import copy2
+
+          docx = Path("documentos/fuentes/Manual Borrador_parte II.docx")
+          expected_git_blob = "ca4b40a7f713224b93b77fc8923445afa6a94cf0"
+          actual_git_blob = subprocess.check_output(
+              ["git", "hash-object", str(docx)], text=True
+          ).strip()
+          if actual_git_blob != expected_git_blob:
+              raise SystemExit(f"BLOCKING: Parte II DOCX changed: {actual_git_blob}")
+
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          context = Path("extraccion/docx_image_context.tsv")
+          source_dir = Path("extraccion/Manual_Borrador_parte_II.docx_media")
+          output = Path("extraccion/seleccionada/parte-ii-media-full")
+          if not source_dir.is_dir():
+              raise SystemExit(f"Missing extracted Parte II media directory: {source_dir}")
+          output.mkdir(parents=True, exist_ok=True)
+
+          selected = []
+          seen = set()
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["documento"] != docx.name or row["tipo"] != "DOCX_MEDIA":
+                      continue
+                  source = Path(row["medio"])
+                  if not source.is_file():
+                      raise SystemExit(f"Missing original Parte II media: {source}")
+                  data = source.read_bytes()
+                  digest = hashlib.sha256(data).hexdigest()
+                  if len(data) != int(row["bytes"]) or digest != row["sha256"]:
+                      raise SystemExit(f"BLOCKING: media integrity mismatch: {source}")
+                  if source.as_posix() in seen:
+                      continue
+                  seen.add(source.as_posix())
+                  target_name = source.name
+                  copy2(source, output / target_name)
+                  selected.append({**row, "archivo_publicado": target_name})
+
+          if not selected:
+              raise SystemExit("No Parte II DOCX media found")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(selected)
+
+          context_rows = []
+          with context.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["documento"] == docx.name:
+                      context_rows.append(row)
+          if not context_rows:
+              raise SystemExit("No source paragraph context found for Parte II")
+          with (output / "contexto_parrafos.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(context_rows[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(context_rows)
+
+          print(
+              f"PASS: Parte II media {len(selected)} unique files; "
+              f"{len(context_rows)} source contexts; original bytes and SHA-256 verified"
+          )
+          PY
+      - name: Publish full Parte II media artifact for M3 source audit
+        if: ${{ contains(github.event.head_commit.message, '[m3-part-ii-media-full]') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: parte-ii-media-full
+          path: extraccion/seleccionada/parte-ii-media-full/
+          if-no-files-found: error
+          retention-days: 5
+
       - name: Prepare unique embedded images from device PDFs
         run: |
           python - <<'PY'
