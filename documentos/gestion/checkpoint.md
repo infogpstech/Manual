@@ -26,12 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-001-MATRIZ-107 (2026-12-07)
-- Se creó `Matriz_backlog_correctivo_M1-M12.md` con priorización provisional P1–P4, dependencias, validaciones técnicas, hallazgos en espera de fuente y pruebas Beta pendientes.
-- `Tareas_activas_51.md` y `Plan_MAN-QA-CORRECTIVO-001.md` continúan en fase de análisis/planificación. No se aplicaron cambios productivos.
-- Pendiente: convertir la matriz en tareas atómicas por archivo y preparar lotes de implementación; detenerse antes de editar y solicitar autorización expresa.
-- HEAD anterior: e8aef5271e7562318237252e278070654adc389a; main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-001-ATOMIZACION-108 (2026-12-07)
 - Se creó `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`, desglosando hallazgos por archivo, IDs, dependencias y secuencia de lotes.
 - La matriz M1–M12 y la lista atómica se consideran entregables de análisis completados; la matriz sigue siendo provisional hasta revisar decisiones técnicas y dependencias con el responsable.
@@ -355,4 +349,13 @@
 - **Limitación:** no se ejecutó previsualización Chromium del sitio integrado; el cambio solo altera orden DOM. La extracción de figuras individuales para 2.3.2–2.3.6 sigue pendiente y bloquea cierre de C05.
 - **Siguiente paso:** resolver extracción fiel de las figuras fuente individuales desde DOCX/PDF sin alterar documentos ni recrear imágenes.
 - **HEAD anterior:** 70633b167839984fe8365bde599045b72b080702. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-EXTRACCION-138 (2026-12-07)
+- **Tarea:** MAN-CORR-C05 — preparar extracción fiel de medios individuales desde DOCX/PDF.
+- **Método localizado:** scripts/extraer_medios_fuentes.py + workflow .github/workflows/extraccion-fuentes.yml; produce inventario, contexto y artefacto docx-media-verified (221 medios verificados por tamaño/hash).
+- **Cambio del workflow:** se añade modulos/modulo2.html a paths para que la actualización del módulo pueda disparar la extracción. Se usará mensaje [parity-only] para evitar integradores productivos.
+- **Objetivo:** identificar medios de Parte I/VI correspondientes a antena, micrófono, parlante, buzzer y sensores, revisar el contexto, y extraer únicamente los recursos originales verificados.
+- **Tarea realizada en este commit:** trigger de extracción documentado y habilitado; aún no se incorporan figuras.
+- **Siguiente paso:** esperar el run de extracción, descargar artefacto, materializarlo, inspeccionar candidatos y mapear recursos.
+- **HEAD anterior:** 36db08e2b4425e6cfcb961d22ca24f01f79ce8be. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

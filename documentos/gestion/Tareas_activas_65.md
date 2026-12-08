@@ -28,10 +28,10 @@
 - M2 no tiene referencias de imagen en esos bloques. No hay archivos individuales de estas figuras en assets/images.
 - Se conservan las asignaciones/pinouts y las cautelas existentes; no se añaden instrucciones de instalación ni se alteran detalles técnicos en esta tarea.
 
-### Bloqueo de extracción de figuras
-- El repositorio contiene las páginas completas manual084.png–manual090.png y el HTML convertido; no se encontraron imágenes individuales equivalentes en assets/images.
-- No insertar las páginas completas como figuras de contenido ni fabricar/recrear las imágenes.
-- Buscar y documentar un método reproducible para extraer los objetos gráficos originales del DOCX/PDF conservando su integridad. Hasta entonces, registrar cada figura pendiente y no declarar C05 cerrado.
+### Extracción de figuras — método encontrado, ejecución pendiente
+- El repositorio incluye scripts/extraer_medios_fuentes.py y el workflow Extraccion de fuentes del manual, que extrae medios DOCX/PDF, valida hashes y publica el artefacto docx-media-verified con contexto e inventario.
+- El workflow se actualiza para ejecutarse también cuando cambia modulos/modulo2.html. Se usará el evento [parity-only] para omitir integradores productivos y generar únicamente los artefactos de extracción/paridad.
+- No insertar páginas completas como figuras de contenido ni fabricar/recrear imágenes. La extracción debe mapear cada medio al contexto del DOCX, revisar dimensiones/hash y cotejarlo visualmente antes de incorporarlo.
 
 ### Alcance de implementación inmediata
 - modulos/modulo2.html: respaldar y reordenar únicamente los cuatro img-container del botón de pánico a _2, _1, _3, _4.

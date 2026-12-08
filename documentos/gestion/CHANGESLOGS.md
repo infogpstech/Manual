@@ -2706,3 +2706,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Secuencia corregida a pulsador redondo (_2), rectangular (_1), empalme (_3) e instalado (_4), conforme a manual055–056.
 - Verificación estática PASS: imágenes/alt conservados; solo reordenamiento DOM, sin cambios técnicos.
 - Figuras individuales faltantes de antena, micrófono, parlante, buzzer y sensores continúan pendientes de extracción fiel desde DOCX/PDF; C05 permanece abierta.
+
+## 2026-12-07 — MAN-CORR-C05: habilitar extracción verificable de medios fuente
+- Se localizó el extractor existente scripts/extraer_medios_fuentes.py y el workflow que publica docx-media-verified (221 medios verificados por tamaño/hash) con inventario/contexto.
+- .github/workflows/extraccion-fuentes.yml ahora incluye modulos/modulo2.html como ruta de disparo; el siguiente commit usa [parity-only] para evitar integradores productivos.
+- No se añaden imágenes en esta fase. Próximo: inspeccionar el artefacto y mapear los medios originales de periféricos M2.

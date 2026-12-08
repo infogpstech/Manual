@@ -631,3 +631,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - QA-VIS-089 registra colisiones históricas de IDs 016, 023, 024 y 031; se definieron alias de desambiguación sin renumerar ni borrar historial.
 - Siguiente tarea MAN-QA-CORRECTIVO-001: consolidar y priorizar backlog M1–M12, identificar dependencias y validaciones técnicas requeridas. Fase de análisis/planificación solamente; no implementar sin autorización expresa.
 - main permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no se modificó.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-MATRIZ-107 (2026-12-07)
+- Se creó `Matriz_backlog_correctivo_M1-M12.md` con priorización provisional P1–P4, dependencias, validaciones técnicas, hallazgos en espera de fuente y pruebas Beta pendientes.
+- `Tareas_activas_51.md` y `Plan_MAN-QA-CORRECTIVO-001.md` continúan en fase de análisis/planificación. No se aplicaron cambios productivos.
+- Pendiente: convertir la matriz en tareas atómicas por archivo y preparar lotes de implementación; detenerse antes de editar y solicitar autorización expresa.
+- HEAD anterior: e8aef5271e7562318237252e278070654adc389a; main permanece 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.

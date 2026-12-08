@@ -38,6 +38,7 @@ on:
       - "scripts/integrar_parte_iv_ignition_cut_m7.py"
       - "scripts/integrar_parte_iv_cut_ends_m7.py"
       - "documentos/fuentes/**"
+      - "modulos/modulo2.html"
   workflow_dispatch:
  # MAN-UX-TOOLS-IMG-001 retry: only reject partial relocation, not original group.
 # MAN-UX115: [parity-only] skips image integrators and emits Word-to-HTML candidate report.
