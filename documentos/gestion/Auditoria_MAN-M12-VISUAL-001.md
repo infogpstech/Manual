@@ -63,7 +63,7 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - La imagen de la orden de trabajo `dashcam_82ecc4246868fd65.webp` contiene campos personales/vehiculares rellenados. Se abrió revisión de privacidad para confirmar que los datos sean ficticios o reemplazar el recurso por una copia anonimizada; no se reprodujeron los datos en el alt.
 - Inventario tras el cambio: 29 etiquetas img (28 recursos originales y el icono de advertencia), 29 atributos alt, cero duplicados no vacíos y cero patrones genéricos revisados.
 - Commit: `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`.
-- La guía OEM JC371 continúa sin estar localizada en las fuentes del manual; la auditoría de correspondencia total de figuras permanece abierta.
+- En la auditoría inicial no se localizó la guía OEM JC371; posteriormente se recuperó mediante el paquete de trazabilidad y se cotejó. La trazabilidad principal queda cerrada; privacidad del formulario y render final permanecen pendientes.
 
 
 
