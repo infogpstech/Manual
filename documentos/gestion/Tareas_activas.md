@@ -44,8 +44,8 @@
 ## MAN-M4-VISUAL-001 — completar correspondencia visual de M4
 - Estado: completado. QA Chromium PASS en siete viewports (320–1440 px), artifact `qa-m4-visual-429`, ID `16198098516`. 27 imágenes cargadas, cero rotas/alt ausentes/overflow; secuencia de fotos y diagrama en el orden fuente; iconos con proporción natural. Capturas móvil/escritorio revisadas.
 ## MAN-M6-VISUAL-001 — recuperar figura de localización del botón de pánico
-- Estado: implementación aplicada; QA Chromium focalizado pendiente.
-- Fuente: `manual104.png`; recurso correspondiente: `m2_boton_de_panico_5.png`.
-- Se insertó después del párrafo que describe el botón como referencia para localizar el arnés GPS.
-- Auditoría: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`; plan: `Plan_MAN-UX-CONT-089_M6.md` (anexo MAN-M6-VISUAL-001).
-- Próximo paso: revisar artefacto `qa-m6-visual` en siete viewports.
+- Estado: alcance de recuperación de figura y QA responsive cerrado; auditoría visual integral de M6 continúa abierta.
+- Fuente: `manual104.png`; recurso `m2_boton_de_panico_5.png`, verificado visualmente y presente una sola vez después del párrafo contextual en 6.6.
+- QA Chromium PASS en siete viewports (320–1440 px), run `48131318690`, artifact `qa-m6-visual-430` ID `16199247726`: 7 imágenes, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola; triángulo 34 × 37.1 px sin deformación.
+- Capturas móvil 390 px y escritorio 1440 px revisadas.
+- Auditoría: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`; plan: `Plan_MAN-UX-CONT-089_M6.md`.

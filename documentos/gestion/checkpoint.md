@@ -954,3 +954,13 @@
 - Se mantiene el recurso fuente sin modificaciones; alt y pie descriptivos.
 - QA Chromium específico en siete anchos añadido al workflow.
 - Estado: implementación aplicada; QA pendiente.
+
+## MAN-M6-VISUAL-001 — QA responsive completado (2026-12-08)
+
+- Run `48131318690`, job Chromium auditoría visual M6; artifact `qa-m6-visual-430`, ID `16199247726`.
+- PASS en siete anchos: 320/360/390/430/768/1024/1440 px.
+- Siete imágenes presentes; seis recursos esperados únicos y cargados; cero rotas, alt ausentes, overflow horizontal o errores JS/consola.
+- `m2_boton_de_panico_5.png` aparece una vez, después del párrafo contextual de localización del arnés, con alt descriptivo; render 151 × 260 px.
+- Warning icon: 34 × 37.1 px, proporción natural conservada.
+- Capturas móvil 390 px y escritorio 1440 px revisadas. Alcance de recuperación de figura cerrado; auditoría integral M6 sigue abierta.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin cambios.

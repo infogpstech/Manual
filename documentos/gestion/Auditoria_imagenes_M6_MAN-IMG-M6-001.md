@@ -56,3 +56,13 @@ El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de r
 - Inventario esperado: 7 imágenes M6 (las seis previas más el detalle del botón).
 - La regla global de `.warning-icon` ya conserva la proporción natural 1798×1963; no se requiere un override adicional.
 - QA Chromium focalizado en siete anchos pendiente.
+
+## MAN-M6-VISUAL-001 — validación Chromium y revisión de capturas (2026-12-08)
+
+- Resultado: **PASS**. Run `48131318690`, job Chromium «auditoría visual M6», artifact `qa-m6-visual-430`, ID `16199247726`.
+- Se probaron siete viewports: 320, 360, 390, 430, 768, 1024 y 1440 px.
+- En cada viewport: siete imágenes en el inventario, seis recursos esperados presentes una vez, todas cargadas; cero imágenes rotas, cero alt ausentes, cero overflow horizontal y cero errores JS/consola.
+- La imagen `m2_boton_de_panico_5.png` aparece una sola vez en 6.6, dentro del bloque correcto, después del párrafo contextual; carga y conserva alt descriptivo. Tamaño renderizado comprobado: 151 × 260 px.
+- El triángulo rojo conserva proporción natural: 34 × 37.1 px, frente a 34 × 37.12 px esperados.
+- Capturas revisadas: `m6-visual-390.png` y `m6-visual-1440.png`; composición sin desbordamiento y figura en posición contextual correcta.
+- Se cierra MAN-M6-VISUAL-001 para el alcance de recuperación de la figura y su QA responsive. La auditoría visual completa de M6 continúa abierta para cotejar el resto del contenido contra todas las páginas fuente y resolver cualquier omisión adicional.

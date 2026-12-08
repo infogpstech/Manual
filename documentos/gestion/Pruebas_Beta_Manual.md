@@ -14583,3 +14583,14 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [x] Cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola en el run inicial 48122172036.
 - [ ] Re-test después del ajuste del badge INICIO y del apilado de pasos de encendido en móvil.
 - [ ] Inspección final de capturas actualizadas y Code Review.
+
+## MAN-M6-VISUAL-001 — revalidación Chromium (2026-12-08)
+
+- [x] Siete viewports: 320/360/390/430/768/1024/1440 px.
+- [x] Inventario de siete imágenes; seis recursos esperados únicos y cargados.
+- [x] Cero imágenes rotas, alt ausentes, overflow horizontal y errores JS/consola.
+- [x] Figura del botón de pánico única, con alt y en el bloque contextual correcto.
+- [x] Icono triangular conserva proporción natural.
+- [x] Capturas móvil 390 px y escritorio 1440 px inspeccionadas.
+- Evidencia: run `48131318690`, artifact `qa-m6-visual-430`, ID `16199247726`.
+- Alcance puntual cerrado; auditoría integral de M6 sigue abierta.

@@ -1558,3 +1558,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Página fuente 104 cotejada con `m2_boton_de_panico_5.png`; recurso incorporado al bloque de localización del arnés en M6.
 - QA Chromium focalizado en siete anchos pendiente; warning icon con proporción natural corregida globalmente.
+
+### MAN-M6-VISUAL-001 — QA responsive y cierre del alcance puntual (2026-12-08)
+
+- Chromium PASS en siete viewports; run `48131318690`, artifact `qa-m6-visual-430` ID `16199247726`.
+- Siete imágenes presentes; cero rotas, alt ausentes, overflow o errores JS/consola.
+- Figura de botón de pánico única, cargada y en contexto; icono triangular sin deformación.
+- Capturas 390/1440 px revisadas. Cierre de recuperación puntual; auditoría integral de M6 permanece abierta.

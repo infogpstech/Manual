@@ -11921,3 +11921,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Recuperada en M6 la figura del botón de pánico de página 104, reutilizando `m2_boton_de_panico_5.png` después del texto de localización del arnés.
 - Añadido QA Chromium focalizado en siete viewports para verificar ubicación, inventario, carga, alt, advertencias y overflow.
 - La corrección global de iconos mantiene la proporción natural de advertencias en M5/M6.
+
+## 2026-12-08 — cierre MAN-M6-VISUAL-001 (QA responsive)
+
+- QA Chromium PASS en siete viewports (320–1440 px), run `48131318690`, artifact `qa-m6-visual-430` ID `16199247726`.
+- Figura del botón de pánico presente una vez y correctamente ubicada; siete imágenes cargadas, cero rotas/alt ausentes/overflow/errores.
+- Icono de advertencia conserva su proporción natural. Capturas 390 y 1440 px revisadas.
+- Se cierra la recuperación puntual de la figura; la auditoría general M6 sigue abierta.

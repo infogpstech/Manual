@@ -37,3 +37,11 @@ Revisión estática del HTML y del diff. La revisión de la figura y la auditor�
 5. Revisar capturas móvil/escritorio y registrar resultados.
 
 Criterios: figura de fuente presente una vez y en el bloque correcto; cero imágenes rotas/alt ausentes/overflow; triángulo sin deformación.
+
+## Resultado MAN-M6-VISUAL-001 — 2026-12-08
+
+- QA Chromium PASS en 320/360/390/430/768/1024/1440 px; run `48131318690`, artifact `16199247726`.
+- Siete imágenes presentes, seis recursos esperados únicos y cargados; cero rotas, alt ausentes, overflow o errores JS/consola.
+- Figura del botón de pánico única, cargada, con alt y en el bloque contextual correcto (151 × 260 px).
+- Icono de advertencia sin deformación (34 × 37.1 px); capturas 390 y 1440 px revisadas.
+- Se cierra el alcance de recuperación de la figura. La auditoría general de M6 permanece abierta para cotejo integral de contenido e imágenes.
