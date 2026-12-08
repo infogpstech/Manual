@@ -2252,3 +2252,5 @@
 - QA Chromium de orden de modelos aprobado y capturas móvil/escritorio inspeccionadas; auditoría `1775ac47d322c5c851e4cc8b7452b5dc40649bb1`, tareas `4686e19d9047dd88c1031e3dc1f3f62f7bc7368a`. Sigue pendiente el render de advertencias reposicionadas.
 
 - QA final focalizado de M2 tras reubicación de advertencias: PASS en 8 viewports; auditoría `0785c8de8ab1f1ae3329f99fced9c20bafbcffdd`, tareas `2d96b1ea6dee8c188fe94af6969fec1a547f38e0`. M2 mantiene pendiente solo la comprobación de los medios complementarios de arnés contra Word Parte II y la revisión visual integral final.
+
+- Se corrigió la trazabilidad de fuente: M2 corresponde a Word Parte I, no Parte II; auditoría `87b177febdd8d8762035d34e502869aa1412ccf6`, tareas `de253712437cfd85af24998635902030429e88f8`. Pendiente contrastar arneses complementarios GV58LAU con Parte I.
