@@ -1124,3 +1124,9 @@
 - Se añadió `MAN-M6-VISUAL-002` a tareas activas: diferencia de composición de figuras frente a páginas 38–39 y ausencia del triángulo amarillo en M6 §6.5.
 - Se precisó `MAN-M5-CONT-001`: M6 sí contiene equivalentes conceptuales; M5 conserva una duplicación. Se agregó metatexto adicional en M5.
 - Commit de tareas: `1f81968f5f6927edc583c22d4348787423928b7d`.
+
+## Registro changelog M5/M6 (2026-12-08)
+
+- Auditoría M5/M6 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `fc29d86391f52b84e6267169960804e4e6f0a3ec`.
+- Rama protegida `main` sin modificaciones; no se cambiaron recursos ni archivos productivos.
