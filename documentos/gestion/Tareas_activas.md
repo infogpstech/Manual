@@ -186,3 +186,24 @@
 - Hallazgo: alt repetidos entre imágenes distintas en pasos 5 y 7; el logotipo Tracklink tiene un alt que reproduce el texto de Consideraciones finales.
 - Acción propuesta: individualizar los alt y describir el logotipo o marcarlo decorativo si corresponde.
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
+
+
+## Fase de implementación MAN-IMPL-M2-M12-001 — inicio 2026-12-08
+
+- Plan: `documentos/gestion/Plan_IMPLEMENTACION_CORRECCIONES_M2-M12_001.md`.
+- Orden obligatorio: M2, M3, M4, M5, M6, M7, M8, M9, M10, M11 y M12.
+- Requisito transversal: orden de texto, pasos, imágenes y diagramas fiel al PDF/Word o `manual.html`; el responsive puede cambiar el apilado, nunca invertir la secuencia fuente.
+- Verificación: revisión manual focalizada de código y recursos, comparación con respaldo exacto, diff y Code Review manual. Evitar suites largas y no depender de Actions para avanzar.
+
+### M2 — MAN-M2-PERIF-QA-001 / ubicación del micrófono
+- Estado: BLOQUEADO POR VALIDACIÓN OEM Y CRITERIO OPERATIVO.
+- Las dos imágenes de ubicación están presentes; no se modifica su posición ni se convierten en instrucciones universales sin confirmar las zonas de despliegue de airbags por modelo/variante.
+- Para implementar se requiere fuente OEM aplicable y criterio aprobado sobre ubicación del micrófono y tratamiento del audio/aviso de privacidad.
+- No se detectó otra omisión de imágenes ni defecto actual de orden en las siete galerías/18 figuras.
+
+### M3 — MAN-M3-VIS-005 / recepción
+- Estado: BLOQUEADO HASTA CONTRASTAR WORD PARTE III.
+- La página 23 del PDF presenta dos fotografías independientes y la web usa una infografía vertical. No sustituir ni eliminar elementos hasta verificar si Word Parte III amplía o conserva esa composición.
+- MAN-M3-VIS-009 permanece BLOQUEADO por contradicción técnica del probador de línea con M5. No insertar las dos fotografías ni cambiar el criterio hasta decisión técnica aprobada.
+- Los hallazgos visuales principales MAN-M3-VIS-001–004 ya están implementados y documentados; no repetir cambios ni alterar la secuencia ya corregida.
+
