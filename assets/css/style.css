@@ -576,3 +576,25 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* MAN-M4-VISUAL-001 — diagrama del arnés a ancho disponible, sin deformación */
 .img-container.m4-assembly-source-diagram{display:block;clear:both;width:100%;max-width:100%;margin:16px auto}
 .img-container.m4-assembly-source-diagram img{display:block;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;margin:0 auto}
+
+
+/* MAN-M3-VIS-005 — fotografías fuente independientes de la recepción (PDF p.23) */
+.m3-source-steps{margin:0;padding-left:1.35rem}
+.m3-source-steps>li{display:flow-root;margin:0 0 1.2rem}
+.m3-source-photo{
+ float:left;
+ display:block;
+ width:min(100%,430px);
+ max-width:48%;
+ margin:0 18px 12px 0;
+ overflow:hidden
+}
+.m3-source-photo svg{display:block;width:100%;height:auto}
+@media(max-width:850px){
+ .m3-source-photo{
+  float:none;
+  width:min(100%,430px);
+  max-width:100%;
+  margin:16px auto
+ }
+}
