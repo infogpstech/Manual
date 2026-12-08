@@ -653,3 +653,11 @@
 - M3: 12 enlaces únicos (10 encabezados con `data-toc-label` + 2 acordeones). Los enlaces primero y último abren paneles antecesores y enfocan el encabezado destino.
 - Buscador como primer foco; Tab y backdrop restauran foco correctamente; drawer móvil sin overflow.
 - MAN-NAV-002 cerrada. La regresión del índice lateral M3 queda corregida.
+
+
+## Rectificación M7 — estado de imágenes Ford e iconografía (2026-12-08)
+
+- La composición Ford combinada ya está implementada (1 PNG); las dos imágenes WEBP separadas RY02/F29 no se referencian.
+- Se mantienen dos recursos físicos de fusilera con extensiones distintas (.png y .webp); no se elimina ninguno sin comparación visual directa de los archivos.
+- Los colores de advertencia ya son correctos: rojo para riesgo eléctrico (warning_icon1.png), amarillo para variación de configuración de motocicletas (m7_advertencia_circuito.png).
+- Las tres secuencias accesibles de imágenes ya están implementadas; QA responsive M7 en run 402 pendiente.

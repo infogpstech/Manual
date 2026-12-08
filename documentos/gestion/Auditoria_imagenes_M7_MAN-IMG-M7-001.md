@@ -411,3 +411,11 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 4. Añadir comprobación global de una sola fotografía física Ford Territory.
 5. Retirar la segunda referencia duplicada a `ford-territory-2025-fusilera-fisica.webp` y cambiar el primer triángulo de precaución eléctrica a `warning_icon1.png` rojo; conservar amarillo en la advertencia de variación de motocicletas.
 6. Repetir captura M7 y responsive QA en los ocho viewports.
+
+
+## Rectificación de observaciones M7-IMG-009/010 — 2026-12-08
+
+- La composición combinada Ford `ford-territory-2025-rele-encendido-ry02.png` ya está presente una vez; los dos archivos WEBP separados RY02/F29 no aparecen en el HTML vigente. El requisito de reemplazo combinado está implementado.
+- El HTML actual conserva dos recursos físicos de fusilera con nombres/extensiones distintos: `ford-territory-2025-fusilera-fisica.png` y `ford-territory-2025-fusilera-fisica.webp`. No se confirma que sean duplicados visuales; no eliminar ninguno hasta comparar los archivos fuente. La captura anterior cuenta una referencia WEBP con la clase QA dedicada.
+- La iconografía de riesgo ya cumple la regla: la precaución de positivo constante/picos de tensión utiliza `warning_icon1.png` rojo; la advertencia de variación de motocicletas utiliza `m7_advertencia_circuito.png` amarillo. No requiere sustitución.
+- La ausencia de grupos en el render 397 (`m7ImageSequences=0`) se corrigió envolviendo tres secuencias accesibles en el HTML. La validación de responsive y teclado está en curso en run 402; no cerrar M7-IMG-001 hasta su resultado.
