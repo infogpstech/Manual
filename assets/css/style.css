@@ -435,3 +435,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .image-sequence>.img-container.m2-model-order-crop--rear img{
  left:calc(var(--manual-editorial-image-height) * -1.8457);
 }
+
+
+/* MAN-CORR-C05 — figuras originales de periféricos M2 */
+.m2-peripheral-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;width:100%;max-width:900px;margin:20px auto;align-items:start}
+.m2-peripheral-figure{min-width:0;margin:0;padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);text-align:center}
+.m2-peripheral-figure img{display:block;width:auto;height:auto;max-width:100%;max-height:45vh;object-fit:contain;margin:0 auto;border-radius:4px}
+.m2-peripheral-figure figcaption{margin:8px 0 0;color:var(--muted);font-size:.86rem;line-height:1.45;text-align:left}

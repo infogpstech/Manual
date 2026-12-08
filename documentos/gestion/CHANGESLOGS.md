@@ -2728,3 +2728,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El primer run extrajo y verificó los medios sin errores; la integración se detuvo en git diff --check por una línea en blanco extra al final del changelog. No se publicó ningún archivo.
 - Se corrigió la terminación del changelog y se ajustó el orden de figuras de micrófono para seguir la fuente.
 - Próximo: reejecutar el integrador y revisar QA visual.
+
+
+## 2026-12-08 — MAN-CORR-C05: incorporación de figuras originales M2
+- 14 medios originales extraídos de DOCX Partes I, VI y VII con validación de hashes y dimensiones.
+- Se incorporaron figuras de antena, micrófono, pinout MICP/AGND, ubicaciones, parlante, cableado, ubicación, buzzer y sensores.
+- Se añadió galería responsive en 2.3.2–2.3.6; no se modificaron textos ni datos técnicos.
+- Manifiesto de trazabilidad: Manifest_medios_MAN-CORR-C05.tsv.
+- QA visual integrado pendiente antes del cierre final.

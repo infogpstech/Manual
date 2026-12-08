@@ -26,15 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-002-PLAN-112 (2026-12-07)
-- **Tarea realizada:** MAN-QA-CORRECTIVO-002. Se convirtió la auditoría QA-VIS-001–090 en tareas ejecutables, agrupadas por paquetes A–G, con archivos, acciones, dependencias y criterios de aceptación.
-- **Plan creado:** `Plan_MAN-QA-CORRECTIVO-002.md`, fases 0–7: decisiones técnicas; UX transversal; M1; M2; M3–M5; M6–M10; M11–M12; Beta/accesibilidad.
-- **Backlog:** `Backlog_ejecutable_QA_VIS_001-090.md`. Los registros de proceso/evidencia/cierre no se convirtieron artificialmente en defectos; alias QA-VIS-016/023/024/031 conservados.
-- **Archivos de gestión actualizados:** `Tareas_activas_52.md`, `Tareas_activas.md`, `CHANGESLOGS.md`. Sin cambios productivos ni modificaciones a Word/PDF fuente.
-- **Siguiente tarea:** MAN-CORR-A02 — inspeccionar y corregir el solapamiento del control sticky «Contenido» con encabezados en móvil/tablet. Antes de editar: auditar selectores y módulos afectados, crear respaldos exactos, preparar checkpoint de inicio y aislar el cambio.
-- **Estado:** planificación completada; implementación aún no iniciada. Las decisiones técnicas de conexiones/medición/soldadura/Smart Key/alternador/JC371 siguen bloqueadas individualmente hasta validación autorizada.
-- **HEAD anterior:** a0caa44815a63a8c3c9d6837f5ffabff2297c0d8. `main` debe permanecer en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-002-TRAZABILIDAD-113 (2026-12-07)
 - **Ajuste realizado:** se fortaleció la matriz de trazabilidad del backlog para mostrar cada identificador QA-VIS-001–090 de forma individual, no solo mediante rangos abreviados.
 - Se conservaron las colisiones como alias: QA-VIS-016-M4/M5, QA-VIS-023-HALLAZGO/EXTRACCION/MATRIZ, QA-VIS-024-CONTENIDO/OBSERVACIONES y QA-VIS-031-CAPTURAS/METODOS.
@@ -365,3 +356,14 @@
 - **Siguiente paso:** reejecutar workflow dedicado y comprobar commit, manifiesto, referencias y QA responsive.
 - **HEAD anterior:** 711091ba18a9f03c93373cbfba8aee30636460bd. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
+
+## MAN-CP-MAN-CORR-C05-IMPLEMENTACION-139 (2026-12-08)
+- **Tarea realizada:** MAN-CORR-C05 — incorporar figuras originales de periféricos M2 y conservar el orden del botón de pánico.
+- **Archivos:** modulos/modulo2.html, assets/css/style.css, 14 recursos assets/images/m2_* y documentos/gestion/Manifest_medios_MAN-CORR-C05.tsv.
+- **Fuentes:** DOCX Parte I/VI/VII; blobs verificados y hashes individuales en el manifiesto.
+- **Extracción:** 14 medios originales verificados; no se modificaron los DOCX/PDF. El conector de 16 pines repetido entre Partes I/VI se integró una sola vez.
+- **Presentación:** galerías responsive en 2.3.2–2.3.6; imágenes completas, proporción conservada, una columna móvil y varias columnas cuando el ancho lo permite.
+- **Contenido técnico:** sin cambios en textos, pines, colores, compatibilidades ni procedimientos.
+- **Verificación:** hashes, dimensiones, referencias y colisiones PASS. Render visual integrado pendiente.
+- **Siguiente paso:** ejecutar QA visual M2 a 390/768/1366 px y corregir cualquier desajuste antes de cerrar C05.
+- **HEAD anterior:** 2a217756532075c1847cdc1e527c82344f21ca09. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.

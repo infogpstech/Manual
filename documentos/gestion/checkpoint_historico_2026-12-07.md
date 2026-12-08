@@ -664,3 +664,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Se reconciliaron planes heredados: MAN-UX-TEST-086/UX013, revisión manual de grupos de imágenes, privacidad de image11, MAN-UX-EDT-141 y recursos OEM M10 pendientes. MAN-UX-SAFETY-011 y MAN-ELECTRICAL-CONTENT-102 están cerradas; no reabrir.
 - No se modificó producción. La fase sigue en análisis/planificación, pendiente de validación técnica y autorización expresa.
 - HEAD anterior: 0c1c5dded1995725b0557fd6e10047a0c55217cc; main permanece sin cambios.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-QA-CORRECTIVO-002-PLAN-112 (2026-12-07)
+- **Tarea realizada:** MAN-QA-CORRECTIVO-002. Se convirtió la auditoría QA-VIS-001–090 en tareas ejecutables, agrupadas por paquetes A–G, con archivos, acciones, dependencias y criterios de aceptación.
+- **Plan creado:** `Plan_MAN-QA-CORRECTIVO-002.md`, fases 0–7: decisiones técnicas; UX transversal; M1; M2; M3–M5; M6–M10; M11–M12; Beta/accesibilidad.
+- **Backlog:** `Backlog_ejecutable_QA_VIS_001-090.md`. Los registros de proceso/evidencia/cierre no se convirtieron artificialmente en defectos; alias QA-VIS-016/023/024/031 conservados.
+- **Archivos de gestión actualizados:** `Tareas_activas_52.md`, `Tareas_activas.md`, `CHANGESLOGS.md`. Sin cambios productivos ni modificaciones a Word/PDF fuente.
+- **Siguiente tarea:** MAN-CORR-A02 — inspeccionar y corregir el solapamiento del control sticky «Contenido» con encabezados en móvil/tablet. Antes de editar: auditar selectores y módulos afectados, crear respaldos exactos, preparar checkpoint de inicio y aislar el cambio.
+- **Estado:** planificación completada; implementación aún no iniciada. Las decisiones técnicas de conexiones/medición/soldadura/Smart Key/alternador/JC371 siguen bloqueadas individualmente hasta validación autorizada.
+- **HEAD anterior:** a0caa44815a63a8c3c9d6837f5ffabff2297c0d8. `main` debe permanecer en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.

@@ -73,3 +73,12 @@ Se descargó y revisó el artefacto docx-media-verified del workflow 47840500125
 - Parte VI image24 se registra como duplicado exacto de Parte I image8; se reutiliza una sola vez. Parte VII image6 no aparece como medio único verificado y no se añade sin demostrar que aporta una figura distinta.
 
 El script scripts/integrar_perifericos_m2.py valida hashes Git de las fuentes y SHA-256 individual de cada medio, conserva bytes originales, genera manifiesto con dimensiones y coloca figuras junto a las secciones 2.3.2–2.3.6. No se modifica texto técnico ni documentos fuente.
+
+
+## Resultado de extracción e integración — 2026-12-08
+- Se localizaron medios originales en DOCX Parte I (párrafo 281), Parte VI (párrafos 254–289) y Parte VII (párrafos 12–126).
+- Se incorporaron 14 archivos originales con validación de blob de fuente, SHA-256, formato y dimensiones; el manifiesto individual está en Manifest_medios_MAN-CORR-C05.tsv.
+- El duplicado del conector de 16 pines entre Parte I y Parte VI se conserva una sola vez.
+- La web ahora presenta figuras en los apartados 2.3.2–2.3.6. No se cambiaron instrucciones, colores, pines ni compatibilidades.
+- Galerías responsive CSS: dos columnas adaptables en escritorio/tablet ancho y una columna en móvil; object-fit:contain y límites de altura, sin alterar archivos fuente.
+- Pendiente: revisar render real en 390/768/1366 px y confirmar que no haya solapamiento con el sticky (MAN-CORR-A02).

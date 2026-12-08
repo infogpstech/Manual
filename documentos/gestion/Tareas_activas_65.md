@@ -75,3 +75,12 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - El primer intento llegó a la integración y falló por un espacio en blanco extra al final de CHANGESLOGS.md; no se generó commit ni se publicó ningún asset.
 - Se corrigió la escritura del changelog para conservar una sola nueva línea final.
 - Se ajustó el orden de las figuras de micrófono para seguir la secuencia fuente: micrófono, conductores, conector de 16 pines, tabla MICP/AGND y ubicaciones.
+
+
+### Resultado de incorporación de figuras originales
+- Se extrajeron y verificaron 14 medios originales desde DOCX Parte I, Parte VI y Parte VII; cada archivo conserva bytes fuente y SHA-256 registrado en Manifest_medios_MAN-CORR-C05.tsv.
+- Se integraron en 2.3.2–2.3.6: antena y conector; micrófono, conductores, tabla MICP/AGND y dos ubicaciones; parlante, cableado y ubicación; buzzer; sensor de temperatura y sensor de nivel.
+- El conector principal de 16 pines duplicado entre Partes I/VI se incorporó una sola vez. No se alteraron los documentos fuente.
+- El botón de pánico conserva el orden corregido redondo → rectangular → empalme → instalado.
+- CSS usa galerías responsive de dos columnas cuando hay ancho suficiente y una columna en móvil; imágenes con proporción original, sin recorte.
+- Verificación automatizada de hashes, dimensiones, referencias HTML y colisiones: PASS. Prueba de render integrado pendiente.

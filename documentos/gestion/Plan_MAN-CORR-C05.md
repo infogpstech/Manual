@@ -44,3 +44,11 @@ El repositorio expone PNG de páginas completas, no los objetos gráficos indivi
 - Duplicado image24 de Parte VI se resuelve reutilizando image8 de Parte I; image6 de Parte VII queda fuera hasta verificar si es único.
 - Script integrador valida hash de los DOCX y de cada imagen, incorpora assets/HTML/CSS y actualiza el manifiesto/checkpoint.
 - Siguiente: ejecutar el workflow con marcador dedicado; después revisar render real en 390/768/1366.
+
+
+## Resultado de extracción e integración
+- Método: extracción directa de miembros OOXML desde DOCX, con SHA-256 y hash Git de cada fuente.
+- Medios: 14 imágenes originales incorporadas; manifest con origen, párrafo, dimensiones, bytes y hash.
+- HTML: imágenes distribuidas junto a sus apartados 2.3.2–2.3.6; textos y pinouts no alterados.
+- CSS: galerías grid responsive; una columna en móvil, imágenes completas y proporción preservada.
+- Pendiente: QA visual integrado y verificación de sticky; no cerrar C05 hasta completar ese control.
