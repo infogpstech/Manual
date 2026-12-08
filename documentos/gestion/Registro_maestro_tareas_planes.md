@@ -22,87 +22,66 @@
 ## 2. Registro activo unificado
 
 ### MAN-CORR-A06 — galerías y videos M7
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: se retiró una figura compuesta duplicada Lock/Unlock, se conservaron los iconos individuales, se ajustaron galerías responsive y se añadió fallback a seis iframes.
-- Pendiente real: probar reproducción de los cuatro videos externos con conexión real y validar el sitio desplegado. Los mockups focalizados no equivalen a render integrado.
+- Evidencia histórica: se retiró una figura compuesta duplicada Lock/Unlock, se conservaron los iconos individuales, se ajustaron galerías responsive y se añadió fallback a seis iframes. real: probar reproducción de los cuatro videos externos con conexión real y validar el sitio desplegado. Los mockups focalizados no equivalen a render integrado.
 - Referencias: `Auditoria_MAN-CORR-A06.md`, `Plan_MAN-CORR-A06.md`, checkpoint A06.
 
 ### MAN-CORR-B01 — competencias M1
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: restauración de siete competencias desde PDF/DOCX.
-- Pendiente: cotejo final de la versión actual y QA de contenido/visual; no asumir cierre solo por el registro histórico.
+- Evidencia histórica: restauración de siete competencias desde PDF/DOCX.: cotejo final de la versión actual y QA de contenido/visual; no asumir cierre solo por el registro histórico.
 - Referencias: `Auditoria_MAN-CORR-B01.md`, `Plan_MAN-CORR-B01.md`.
 
 ### MAN-CORR-B02 — definiciones M1
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: 14 definiciones restauradas y tabla responsive.
-- Pendiente: revalidar trazabilidad y presentación en HEAD actual.
+- Evidencia histórica: 14 definiciones restauradas y tabla responsive.: revalidar trazabilidad y presentación en HEAD actual.
 - Referencias: `Auditoria_MAN-CORR-B02.md`, `Plan_MAN-CORR-B02.md`.
 
 ### MAN-CORR-B03 — terminología GNSS
-- Estado: DECISIÓN ADMINISTRATIVA PENDIENTE.
 - Conflicto: la propuesta de terminología y el respaldo de fuente/norma no permiten una modificación inequívoca sin decisión técnica.
 - Acción: conservar el texto actual hasta recibir decisión explícita; no resolver por inferencia.
 - Referencias: `Auditoria_MAN-CORR-B03.md`, `Plan_MAN-CORR-B03.md`, `Decision_GNSS_B03.md`.
 
 ### MAN-CORR-B04 — trazabilidad M1 §1.2
-- Estado: DECISIÓN ADMINISTRATIVA PENDIENTE.
 - Conflicto: matriz de trazabilidad y criterio de aprobación técnica requieren resolución del responsable.
 - Acción: no cambiar contenido sujeto a aprobación.
 - Referencias: `Auditoria_MAN-CORR-B04.md`, `Plan_MAN-CORR-B04.md`.
 
 ### MAN-CORR-B05 — alternador
-- Estado: DECISIÓN ADMINISTRATIVA PENDIENTE.
 - Conflicto: la fuente PDF/DOCX no permite determinar por sí sola el criterio definitivo.
 - Acción: mantener el contenido vigente hasta aprobación.
 - Referencias: `Auditoria_MAN-CORR-B05.md`, `Plan_MAN-CORR-B05.md`, `Decision_Alternador_B05.md`.
 
 ### MAN-CORR-C05 — medios de periféricos M2
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: 14 medios originales integrados en seis galerías; QA focalizado M2 en ocho anchos y navegación/teclado 230/230 PASS.
-- Pendiente: revalidar el estado actual si se modifica contenido/estilo relacionado; no extrapolar el PASS M2 a QA global.
+- Evidencia histórica: 14 medios originales integrados en seis galerías; QA focalizado M2 en ocho anchos y navegación/teclado 230/230 PASS.: revalidar el estado actual si se modifica contenido/estilo relacionado; no extrapolar el PASS M2 a QA global.
 - Referencias: `Auditoria_MAN-CORR-C05.md`, `Plan_MAN-CORR-C05.md`, manifiesto de medios.
 
 ### MAN-CORR-C06 — fidelidad textual periféricos M2
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: ajustes de antena, micrófono, parlante y temperatura; buzzer/nivel combustible conservados.
-- Pendiente: el registro indica QA focalizado previo PASS, pero revalidar contra HEAD actual antes de cerrar administrativamente.
+- Evidencia histórica: ajustes de antena, micrófono, parlante y temperatura; buzzer/nivel combustible conservados.: el registro indica QA focalizado previo PASS, pero revalidar contra HEAD actual antes de cerrar administrativamente.
 - Dependencia: CAN/LIN/BCM permanece sin fuente directa/aprobación; no modificar.
 - Referencias: `Auditoria_MAN-CORR-C06.md`, `Plan_MAN-CORR-C06.md`.
 
 ### MAN-CORR-C07 — «Configuración de instalación estándar»
-- Estado: DECISIÓN ADMINISTRATIVA PENDIENTE / BLOQUEADA.
 - No se localizó respaldo directo para medir ubicación oculta del GPS antes de cortar, cortar conductores no usados en diagonal ni reservar cable para futuras expansiones.
 - La fuente sí respalda identificar funciones y aislar conductores no utilizados, y dimensionar cable según recorrido/puntos definidos.
 - Acción: conservar íntegro el bloque actual hasta aprobación escrita o fuente verificable. No eliminar ni reescribir por ausencia de evidencia.
 - Referencias: `Auditoria_MAN-CORR-C07.md`, `Plan_MAN-CORR-C07.md`, BLK-005.
 
 ### MAN-CORR-C08 — sticky M2
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: QA Chromium 8/8 y gap 31–32 px en viewports móviles/tablet.
-- Pendiente: conservar evidencia y revalidar si cambia el selector compartido; no asumir QA global.
+- Evidencia histórica: QA Chromium 8/8 y gap 31–32 px en viewports móviles/tablet.: conservar evidencia y revalidar si cambia el selector compartido; no asumir QA global.
 - Referencias: `Auditoria_MAN-CORR-C08.md`, `Plan_MAN-CORR-C08.md`.
 
 ### MAN-CORR-C09 — offset sticky h1–h4
-- Estado administrativo: PENDIENTE DE VERIFICACIÓN.
-- Evidencia histórica: QA M1–M12, 24 páginas, 448 encabezados, gap mínimo 31 px; evidencia M11 focus.overlap=false.
-- Pendiente: revalidación después de cambios posteriores en módulos/estilos.
+- Evidencia histórica: QA M1–M12, 24 páginas, 448 encabezados, gap mínimo 31 px; evidencia M11 focus.overlap=false.: revalidación después de cambios posteriores en módulos/estilos.
 - Referencias: `Auditoria_MAN-CORR-C09.md`, `Plan_MAN-CORR-C09.md`.
 
 ### MAN-CORR-C10 — pin 87a / ST-907 M11
-- Estado parcial: corrección descriptiva/HTML PENDIENTE DE REVALIDACIÓN; decisión técnica BLOQUEADA.
 - Evidencia histórica: alt y pie identifican pin 87a como cable azul; literal \n retirado; QA M11 4/4.
 - BLK-006: la fuente no confirma que pin 87a no se utilice. No cambiar tabla ni advertencia sin ficha OEM o aprobación escrita.
 - Referencias: `Auditoria_MAN-CORR-C10.md`, `Plan_MAN-CORR-C10.md`.
 
 ### MAN-CORR-C11 — estructura/figuras M12 JC371
-- Estado: PENDIENTE DE VERIFICACIÓN.
 - Evidencia histórica: estructura, tablas, LED, marcadores, pares de fotos, figura celular y accesibilidad corregidos; QA final 390/768/1366 y repetición de axe/scroll LED no deben presumirse aprobados hasta localizar el resultado final.
 - Próximo paso: ejecutar/revisar Chromium M12 a 390/768/1366; confirmar tabla LED con ancho mínimo 760 px y scroll interno; repetir axe.
 - Referencias: `Auditoria_MAN-CORR-C11.md`, `Plan_MAN-CORR-C11.md`.
 
 ### MAN-CORR-C12 — secuencia de figuras de batería M3
-- Estado: IMPLEMENTACIÓN EN HEAD; QA ESPECÍFICO FAIL, NO CERRAR.
 - HEAD contiene el orden corregido: diagramas serie→paralelo y después fotografía compuesta serie izquierda/paralelo derecha; CSS responsive y workflow Chromium específico.
 - Run 47987599617, job 147211756054: FAIL en 390/768/1366, tres incidencias. Artifact `qa-m3-battery-sequence-331`, ID 16135162528. El log resumido no expone los detalles por viewport; revisar `report.json` y capturas antes de atribuir causa.
 - El QA visual global del mismo run también falló; el job Chromium M2, navegación/teclado, M12, sticky M1–M12 y axe-core finalizaron SUCCESS.
@@ -111,7 +90,6 @@
 - Referencias: `Auditoria_MAN-CORR-C12.md`, `Plan_MAN-CORR-C12.md`.
 
 ### MAN-CONTENT-PARITY-PART-III-001 — advertencia de batería
-- Estado: PLAN EXISTENTE; DECISIÓN/IMPLEMENTACIÓN PENDIENTE DE CONFIRMACIÓN.
 - El plan exige mantener el mandato de no desconectar la batería, describir riesgos como dependientes del modelo y no generalizar el ejemplo Honda.
 - Contradicción potencial: existe contenido de advertencia en M3 y también un plan de inserción/ajuste; comparar texto actual, fuente y aprobación antes de ejecutar. No duplicar advertencias.
 - Referencia: `Plan_MAN-CONTENT-PARITY-PART-III-001-BATERIA.md`.
