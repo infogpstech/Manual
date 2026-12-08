@@ -148,3 +148,12 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - La imagen2 aparece dos veces en el Word; se conserva una sola aparición web para evitar duplicar la misma fotografía, mientras se mantiene el diagrama de pines `imagen st907_referencia_arnes2.png` como recurso técnico separado y la vista interna actual como vista complementaria.
 - No se modificó ni reemplazó la fotografía interna actual, el diagrama de pines ni el formulario de orden. El PDF p.1 también contiene dos fotos separadas; la imagen Word compuesta se eligió como representación de esa fuente.
 - QA visual y comprobación de carga pendientes. La privacidad del formulario de orden continúa abierta.
+
+
+## Corrección MAN-M11-IMG-002 — retirar recurso fuera del alcance de fuentes (2026-12-08)
+
+- La figura añadida `st907_referencia_arnes.webp` procede del documento complementario `GPS Tracker ST`, no de `Manual Borrador.pdf`, `Manual Borrador_parte I–VII.docx` ni `manual.html`, que son las únicas fuentes delimitadas para esta auditoría.
+- La captura comparativa de la página 1 del PDF y Word del Manual Borrador muestra que el dispositivo y el diagrama de conexiones ya están presentes en la web mediante `st907_dispositivo_interno.png` y `imagen st907_referencia_arnes2.png`.
+- Se retira la figura complementaria del HTML para no incorporar contenido de una fuente externa al alcance. El archivo de recurso no se elimina del repositorio; solo deja de mostrarse en M11.
+- Backup exacto del HTML antes de retirar: blob `8deb99adf1eb64ae92874b633f19306c41a2e2e1`; versión previa verificada restaurada desde commit `bc6dd6fe043633e8a6adc422da877b04343b12bf`, blob `5d028464557f6e45ca16f10a2675da4a00f9760f`. Comparación byte a byte: el HTML restaurado coincide exactamente con la versión previa a la inserción.
+- La QA M11 del commit anterior (`48170246849`, artifact `16222266345`) había pasado con la figura extra; la QA posterior a esta reversión queda pendiente. El hallazgo de foto faltante se cierra como NO APLICA al conjunto de fuentes definido.

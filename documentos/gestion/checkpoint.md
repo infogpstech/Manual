@@ -2056,3 +2056,12 @@
 - No se obtuvo evidencia visual web ni se marca aprobado el QA M1.
 - Se corrige únicamente el script del workflow para construir el nombre de captura mediante concatenación. Backup exacto: workflow blob \`d6e2630b99059d40fd0fb08329b706b4f25f01bc\`.
 - M1 sigue abierto hasta completar renders de fuente, capturas web y revisión visual manual.
+
+
+## Checkpoint MAN-M11-IMG-002 — reversión por alcance de fuente (2026-12-08)
+
+- HEAD previo: `97b3c16c5638ea1887274567b3b4cb24ac6b5d58`; backup exacto del HTML con figura adicional: blob `8deb99adf1eb64ae92874b633f19306c41a2e2e1`.
+- Se retiró la figura `st907_referencia_arnes.webp` porque procede del documento complementario `GPS Tracker ST`, no del conjunto delimitado (`Manual Borrador.pdf`, Word Parte I–VII, `manual.html`).
+- `modulos/modulo11.html` se restauró exactamente al contenido del commit `bc6dd6fe043633e8a6adc422da877b04343b12bf`, blob `5d028464557f6e45ca16f10a2675da4a00f9760f`; comparación byte a byte PASS.
+- PDF/Word Manual Borrador p.1 ya muestran el dispositivo y el diagrama de conexiones; ambos están representados en web. No hay omisión fuente confirmada en M11 por este recurso.
+- QA M11 posterior a la reversión pendiente. El formulario de orden con datos personales continúa como hallazgo de privacidad separado.

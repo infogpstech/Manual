@@ -339,3 +339,9 @@
 - Se añadió `st907_referencia_arnes.webp` (composición Word dispositivo+arnés) después de la introducción y antes de 11.1. La imagen fuente Word estaba repetida dos veces; se muestra una sola vez en web para evitar duplicación.
 - Se conserva la vista interna adicional y el diagrama de pines; no se sustituyen entre sí. QA visual pendiente.
 - La exposición pública del formulario de orden de trabajo sigue pendiente de anonimización/decisión.
+
+
+## MAN-M11-IMG-002 — corrección de alcance (2026-12-08)
+- Se retiró `st907_referencia_arnes.webp` del HTML porque procede del documento complementario `GPS Tracker ST`, no de las fuentes autorizadas para esta auditoría.
+- El dispositivo y diagrama de conexiones ya están representados con recursos que corresponden al Manual Borrador. Se conserva el archivo de imagen en assets sin referencia productiva.
+- HTML restaurado byte a byte al blob previo `5d028464557f6e45ca16f10a2675da4a00f9760f`; QA posterior pendiente.

@@ -304,3 +304,8 @@
 - Run 48171075775: job render-m1-web falló antes de Chromium por un backtick escapado en la ruta de captura.
 - Se sustituye la plantilla escapada por concatenación de cadenas. No se cambian las aserciones ni los archivos productivos.
 - Backup exacto: blob \`d6e2630b99059d40fd0fb08329b706b4f25f01bc\`. Reejecución pendiente.
+
+
+## 2026-12-08 — MAN-M11-IMG-002 / reversión por alcance de fuente
+- Se retiró del HTML la imagen complementaria `st907_referencia_arnes.webp` porque no pertenece al conjunto de fuentes Manual Borrador solicitado.
+- El HTML se restauró byte a byte a la versión previa a la inserción. No se eliminó el asset del repositorio. QA posterior pendiente.
