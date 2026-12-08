@@ -12180,3 +12180,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — Corrección geométrica pendiente de revalidación M2
 - Se corrige la restricción simultánea de ancho porcentual y altura máxima de GV75W que deformaba la imagen a 768/850/1440 px. Se cambia a dimensiones automáticas con límites máximos y object-fit:contain.
 - No se considera cierre visual del módulo: sigue pendiente corregir la composición de modelos descontinuados de la página 9 y completar cotejo integral con fuentes.
+
+
+## 2026-12-08 — MAN-M2-IMG-RESTART-001 / MAN-M2-IMG-ORDER-001
+- Los grupos de modelos obsoletos y actuales se adaptan a una sola fila horizontal sin scroll, con imágenes proporcionales y reglas compactas para móvil.
+- El orden de modelos obsoletos se corrige según la página 9: GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp. Se conservan los recursos originales _1 y _2; el recurso compuesto _1 se muestra en dos ventanas CSS no destructivas para ubicar GMT100 antes de CalAmp, sin generar ni reemplazar archivos de imagen.
+- Archivos productivos: `modulos/modulo2.html` y `assets/css/style.css`. Commits: HTML `ba0504098497c1ee40c0dec38cdad717aa5d2aa6`, CSS `12a322402078d99cae6f0364fcafea30fa03d0ba`.
+- QA anterior del layout de modelos: PASS en ocho viewports, cero overflow y proporciones preservadas; corresponde al estado anterior a la separación CSS del recurso _1. Repetir QA para esta última modificación antes de aprobarla.
+- Checkpoint: `8558fce38c0770af8614f43f720ca2b451ff6e20`. Auditoría fuente 9–13: `f5daacb69c301e2fa6bebcf3329452dd0f699628`.
