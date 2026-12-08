@@ -4,7 +4,7 @@
 **Fuente:** Manual Borrador_parte VII.docx, sección 7, 8.8 y 8.9.  
 **Rama:** redesign/manual-ux-2026-11-30  
 **Commit de auditoría inicial:** 31ae406c6ed998fd0256cf00f55254d7872b8a3f  
-**Estado:** matriz documental completada; implementación pendiente de aprobación editorial y validaciones técnicas señaladas.
+**Estado:** matriz documental completada; implementación parcial. Checklist fuente 8.8 incorporado en M4 el 2026-12-08; permanecen brechas técnicas/OEM y de cobertura de antenas/periféricos.
 
 ## Criterio de lectura
 - **Parcial:** existe contenido relacionado, pero no cubre todos los requisitos o está disperso.
@@ -83,3 +83,7 @@ El checklist 8.8 quedó incorporado una sola vez en M4 sección 20. Consta de ci
 | Parte II image17.png | Infografía de inspección interior | M3 referencia m1_inspeccion_de_vehiculo_17.png | Correspondencia semántica; identidad binaria pendiente |
  
 **Discrepancia técnica:** la fuente textual de M2 indica 8–36 V, mientras las etiquetas GV300LAU/GV300W muestran 8–32 V. No presentar un rango universal. Verificar ficha OEM de la versión exacta antes de conectar.
+
+
+## Actualización de implementación — MAN-SRC-097 (2026-12-08)
+El checklist fuente de Parte VII §8.8 ya está incorporado en `modulos/modulo4.html`, dentro de «Estándares de Calidad y Protocolo de Entrega», después de las tres fotos de certificación. Consta de cinco bloques y 27 puntos (6/6/5/5/5). Se conserva como checklist único de cierre; no se replica en M3/M6/M8. La ubicación de la unidad y de relés se redactó sin recomendar ocultamiento universal. Auditoría: `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`.

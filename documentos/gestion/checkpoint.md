@@ -355,3 +355,14 @@
 - Se evita mover contenido de una sección siguiente: el agrupamiento se detiene cuando encuentra el próximo encabezado M3, tanto dentro del mismo bloque como en el siguiente contenedor.
 - Los formularios y el registro de OT conservan sus acordeones estáticos independientes.
 - Revisión estática del algoritmo; requiere prueba funcional con Chromium para confirmar la agrupación de cada sección.
+
+
+## MAN-SRC-097 — checklist de aceptación post-instalación M4 (2026-12-08)
+
+- Se extrajo y verificó directamente §8.8 de `Manual Borrador_parte VII.docx`, SHA `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`: cinco bloques y 27 puntos (6/6/5/5/5).
+- Se incorporó el checklist único en M4 §4.4 «Estándares de Calidad y Protocolo de Entrega», inmediatamente después de las tres fotos de certificación.
+- Se adaptaron dos frases para evitar recomendaciones universales de ocultamiento; se conservaron los condicionales «cuando aplique».
+- Se actualizó `Matriz_requisitos_instalacion_UX035.md` y el registro maestro; la nota histórica que daba el checklist por incorporado no coincidía con el HTML previo.
+- Auditoría: `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`; plan: `Plan_MAN-SRC-097_M4-CHECKLIST.md`.
+- Verificación estática: 27 puntos en cinco bloques. Sin navegador ni QA visual; estos se reservan para la etapa final.
+- **Siguiente bloque:** continuar con las brechas de cobertura fuente restantes (antena GPS, accesorios/periféricos y ubicación/fijación) sin introducir pinouts ni procedimientos OEM no aprobados.

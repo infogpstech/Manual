@@ -11644,3 +11644,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - main.js ahora agrupa junto a cada acordeón M3 las imágenes y avisos hermanos asociados, deteniéndose ante el siguiente encabezado principal.
 - Se mantiene el acceso por anclas y los acordeones de formularios/OT.
 - Validación funcional en Chromium pendiente.
+
+
+## 2026-12-08 — MAN-SRC-097: incorporar checklist 8.8 en M4
+- Fuente Word Parte VII §8.8 verificada: cinco bloques, 27 puntos (6/6/5/5/5).
+- Se incorporó el checklist único después de las fotos de certificación en M4 §4.4; no se duplicó en M3/M6/M8.
+- Ajustes editoriales: ubicación GPS conforme a procedimiento aprobado; relés instalados/protegidos/asegurados, sin recomendar ocultamiento universal.
+- Matriz UX035 y registro maestro actualizados; auditoría/plan registrados.
+- Revisión estática y conteo PASS; sin QA visual en esta fase. Checkpoint incluido en el commit.

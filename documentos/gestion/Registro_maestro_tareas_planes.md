@@ -1307,3 +1307,13 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 ## Nota de ejecución M1 — 2026-12-08
 - Se retiró la duplicación de arquitectura eléctrica y se incorporó una clasificación descriptiva de formatos físicos de fusibles sin extrapolar amperajes, colores o circuitos protegidos.
 - Se conserva pendiente la decisión CONS-022 sobre el alcance de Add-a-Fuse.
+
+
+## MAN-SRC-097 — cobertura de requisitos generales y checklist 8.8 (actualización 2026-12-08)
+
+- **Estado del checklist 8.8:** implementado en M4 §4.4 «Estándares de Calidad y Protocolo de Entrega», después de las tres fotografías de certificación. Fuente directa: `Manual Borrador_parte VII.docx`, §8.8, SHA `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`.
+- **Cobertura:** cinco bloques, 27 puntos (6/6/5/5/5), con «cuando aplique» conservado. Es el único checklist final; no se replica en M3/M6/M8.
+- **Ajuste de seguridad editorial:** «oculta» se adaptó a ubicación conforme al procedimiento aprobado; relés/componentes se describen como instalados, protegidos y asegurados.
+- **Evidencia:** `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`, `Plan_MAN-SRC-097_M4-CHECKLIST.md`, matriz UX035 actualizada.
+- **Pruebas:** conteo estático PASS (27 puntos; 5 bloques); sin QA visual, que permanece para la fase final.
+- **Pendiente de MAN-SRC-097:** brechas de antena GPS y periféricos/accesorios permanecen sujetas a fuentes específicas y validación OEM; no añadir pinouts ni procedimientos universales.
