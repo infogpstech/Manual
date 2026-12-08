@@ -169,3 +169,10 @@
 - Se inspeccionaron los renders fuente `manual035.png` y `manual036.png`. Se corrigió la trazabilidad del diagrama coaxial/fibra óptica a p.35; las imágenes de conectores amarillos y cables entrelazados de p.36 corresponden a los recursos `_9` y `_10` de M5.
 - Se registró la figura del relé ProLink de p.35 como contenido relacionado con M7 y el metatexto «Aunque este tema se detallará más adelante» en M5.
 - Captura web M5 pendiente; sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M6-VISUAL-002 / cierre de cotejo
+- Se compararon las páginas fuente 38–39 con las capturas web M6 de 390/1440 px.
+- Se confirma orden, composición y correspondencia de figuras de desmontaje; nota amarilla en el bloque de daños accidentales y triángulo rojo reservado para riesgo eléctrico.
+- QA run 48162724041, artifact 16219190560 PASS en siete viewports; 8 imágenes, cero rotas/alt ausentes/overflow/errores.
+- Se cierra MAN-M6-VISUAL-002 para el alcance visual; sin cambios productivos durante la auditoría.

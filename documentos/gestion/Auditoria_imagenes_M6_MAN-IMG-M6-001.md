@@ -102,3 +102,15 @@ El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de r
 - Inventario actual: 8 imágenes, incluye el nuevo icono amarillo. No se modificaron ni sustituyeron las fotografías.
 - Commit M6: `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
 - Registro global: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
+
+
+## MAN-M6-VISUAL-002 — cotejo postimplementación y cierre de composición (2026-12-08)
+
+- Fuente renderizada e inspeccionada: `manual038.png` y `manual039.png` (HTML fuente `manual.html`, páginas 38–39). Capturas web: artifact `qa-m6-visual-477`, ID `16219190560`, `m6-visual-390.png` y `m6-visual-1440.png`.
+- Página 38: la herramienta plástica aparece en la zona superior derecha y la fotografía del borde/moldura debajo hacia la izquierda. La captura web de escritorio conserva esa relación y el orden; en móvil se apilan sin overflow.
+- Página 39: se conserva el orden de las tres fotografías de retiro de cubierta, el panel de fusibles/conectores debajo y la secuencia de tres fotografías del tablero después. La nota con triángulo amarillo aparece tras la secuencia y antes de la reinstalación, como en la fuente. En móvil las figuras se adaptan al ancho disponible sin desbordamiento; la lectura mantiene el orden.
+- El triángulo amarillo `warning_icon.png` está junto a la nota de daños accidentales; el rojo `warning_icon1.png` permanece en la advertencia eléctrica de §6.6. No se intercambian significados.
+- QA Chromium run `48162724041`, job `147819261994`, artifact `qa-m6-visual-477`: PASS en 320/360/390/430/768/1024/1440 px; 8 imágenes, cero rotas, cero alt ausentes, cero overflow y cero errores JS/consola. Ambos triángulos se renderizan a 34×37.1 px, proporción natural del recurso 1798×1963.
+- La prueba focalizada no registra dimensiones DOM individuales de todas las figuras; las medidas específicas no disponibles se dejan sin estimar. La inspección visual de capturas 390/1440 confirma proporción y composición.
+- Estado: MAN-M6-VISUAL-002 CERRADO para composición, orden, iconografía y presentación responsive. No se modificó contenido productivo en esta revisión.
+documentos/gestion/Auditoria_imagenes_M6_MAN-IMG-M6-001.md

@@ -1858,3 +1858,12 @@
 - Se corrigió la referencia errónea de página del diagrama coaxial/fibra: pertenece a p.35. M5 contiene la foto de arnés y el diagrama; el relé ProLink se representa en M7. Las figuras de conectores amarillos y cables entrelazados de p.36 están en M5 como `_9` y `_10`.
 - Hallazgo MAN-M5-EDIT-002: frase «Aunque este tema se detallará más adelante» y segunda persona «puedes observar» en M5; queda para revisión editorial. No se modifica HTML/CSS productivo.
 - La captura web M5 actual no se ha inspeccionado aún; el cotejo de esta etapa queda PARCIAL y no se declara cierre visual.
+
+
+## Checkpoint MAN-M6-VISUAL-002 — cotejo fuente/web completado (2026-12-08)
+
+- HEAD previo: `303677dc9be0af0ea5bafbbd429e89b7ad25b4e4`; rama `redesign/manual-ux-2026-11-30`.
+- Fuentes `manual038.png` y `manual039.png` comparadas visualmente con M6 web en 390/1440 px, artifact `qa-m6-visual-477` ID `16219190560`.
+- Se confirma orden y composición: herramientas y moldura p.38; tres fotos de cubierta, panel de fusibles y tres fotos de tablero p.39. El triángulo amarillo aparece después de la secuencia y antes de reinstalación; el rojo queda en la advertencia eléctrica.
+- QA PASS en 7 viewports, 8 imágenes, cero rotas/alt ausentes/overflow/errores. MAN-M6-VISUAL-002 cerrado para composición e iconografía.
+- M5 siguiente: fuentes p.35–36 ya inspeccionadas; falta capturar y comparar la web actual a 390/1440 px. Hallazgo MAN-M5-EDIT-002 en revisión editorial.

@@ -106,12 +106,11 @@
 - QA: el workflow general `48130173808` falló en `chromium-responsive` (149 ejecuciones, 84 incidencias); se requiere diagnóstico y ejecución focalizada posterior para M5/M6.
 
 ## MAN-M6-VISUAL-002 — composición de figuras e icono amarillo
-- Estado: IMPLEMENTACIÓN APLICADA — disposición corregida; pendiente inspección del render web en escritorio y móvil.
-- Hallazgos: distribución web centrada/apilada distinta de la composición escalonada de páginas fuente 38–39; falta triángulo amarillo junto a la nota de daños accidentales en M6 §6.5.
+- Estado: CERRADO — composición de las figuras e icono amarillo cotejados con páginas fuente 38–39 y capturas web 390/1440 px.
+- Resultado: la disposición actual reproduce el orden y la relación espacial de las figuras fuente; el triángulo amarillo está junto a la nota de daños accidentales y el rojo permanece en la advertencia eléctrica.
 - Evidencia: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`, sección MAN-M6-VISUAL-002.
-- Acción propuesta: decidir si se aproxima la composición de la fuente; añadir el recurso amarillo `warning_icon.png` junto a la nota de §6.5, conservando el rojo de §6.6 para el riesgo eléctrico.
-- Restricción: no implementar durante la auditoría actual.
-- QA técnico anterior MAN-M6-VISUAL-001: PASS responsive en siete viewports; no cierra la equivalencia de composición.
+- Evidencia: run `48162724041`, artifact `qa-m6-visual-477` ID `16219190560`; PASS en siete viewports. Capturas 390/1440 px inspeccionadas.
+- Se cierra el alcance visual de MAN-M6-VISUAL-002. No se modificó HTML/CSS/JS durante el cotejo.
 
 ## Aclaración MAN-M5-CONT-001
 - M6 sí contiene la versión reorganizada del contenido conceptual de desmontaje en 6.1 y 6.2. El hallazgo es la duplicación porque M5 conserva el bloque original 1.1–1.6.
@@ -252,3 +251,8 @@
 - Página 36: conectores amarillos y cables entrelazados coinciden con `m2_prevencion_de_corto_circuito_9.png` y `_10.png` en M5.
 - M5 §Identificación de Cables contiene «Aunque este tema se detallará más adelante» y «puedes observar»; se registra como revisión editorial, sin cambiar el contenido durante la auditoría.
 - Estado: ABIERTO hasta completar comparación con captura web de M5 en escritorio/móvil y decidir el tratamiento editorial conforme a la fuente.
+
+
+## MAN-M5-SRC-001 — avance de cotejo de fuentes M5 (2026-12-08)
+- Páginas fuente 35–36 renderizadas e inspeccionadas. Se corrigió la referencia del diagrama coaxial/fibra a p.35; conectores amarillos y cables entrelazados de p.36 coinciden con recursos M5.
+- Pendiente: captura web M5 de escritorio/móvil y cierre del cotejo visual; MAN-M5-EDIT-002 permanece abierto para revisión editorial.
