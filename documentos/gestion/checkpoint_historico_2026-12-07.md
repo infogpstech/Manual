@@ -655,3 +655,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - `Tareas_activas_51.md` marca como preparados matriz, lista atómica y lotes propuestos. No se modificó producción.
 - Estado de salida de esta fase: backlog desambiguado y planificado; implementación bloqueada hasta autorización expresa y resolución de decisiones P1.
 - HEAD anterior: ab57b03c0431fdbc7944dcb71bf306278e28fe9c; main sin cambios.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-RECONCILIACION-110 (2026-12-07)
+- QA-VIS-090 registra una contradicción de fuente y web sobre ubicación de montaje JC371: «inferior central» en PDF p.7/Word p.8 frente a «superior central detrás del retrovisor» en diagrama y paso 6 PDF p.9/Word p.10.
+- Se añadió la decisión P1 a la matriz, lista atómica, plan y pruebas Beta. No seleccionar una ubicación por inferencia.
+- Se reconciliaron planes heredados: MAN-UX-TEST-086/UX013, revisión manual de grupos de imágenes, privacidad de image11, MAN-UX-EDT-141 y recursos OEM M10 pendientes. MAN-UX-SAFETY-011 y MAN-ELECTRICAL-CONTENT-102 están cerradas; no reabrir.
+- No se modificó producción. La fase sigue en análisis/planificación, pendiente de validación técnica y autorización expresa.
+- HEAD anterior: 0c1c5dded1995725b0557fd6e10047a0c55217cc; main permanece sin cambios.

@@ -26,13 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-001-RECONCILIACION-110 (2026-12-07)
-- QA-VIS-090 registra una contradicción de fuente y web sobre ubicación de montaje JC371: «inferior central» en PDF p.7/Word p.8 frente a «superior central detrás del retrovisor» en diagrama y paso 6 PDF p.9/Word p.10.
-- Se añadió la decisión P1 a la matriz, lista atómica, plan y pruebas Beta. No seleccionar una ubicación por inferencia.
-- Se reconciliaron planes heredados: MAN-UX-TEST-086/UX013, revisión manual de grupos de imágenes, privacidad de image11, MAN-UX-EDT-141 y recursos OEM M10 pendientes. MAN-UX-SAFETY-011 y MAN-ELECTRICAL-CONTENT-102 están cerradas; no reabrir.
-- No se modificó producción. La fase sigue en análisis/planificación, pendiente de validación técnica y autorización expresa.
-- HEAD anterior: 0c1c5dded1995725b0557fd6e10047a0c55217cc; main permanece sin cambios.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-002-PLAN-112 (2026-12-07)
 - **Tarea realizada:** MAN-QA-CORRECTIVO-002. Se convirtió la auditoría QA-VIS-001–090 en tareas ejecutables, agrupadas por paquetes A–G, con archivos, acciones, dependencias y criterios de aceptación.
 - **Plan creado:** `Plan_MAN-QA-CORRECTIVO-002.md`, fases 0–7: decisiones técnicas; UX transversal; M1; M2; M3–M5; M6–M10; M11–M12; Beta/accesibilidad.
@@ -364,4 +357,11 @@
 - **Tarea realizada:** revisión del script y corrección del punto de inserción; no se modifican imágenes fuente ni documentos.
 - **Siguiente paso:** revisar ejecución del workflow [m2-peripherals-media-only], el commit generado y QA visual.
 - **HEAD anterior:** 8009243d480a8c3a1868f08961ec9f82e330f18b. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-INTEGRADOR-142 (2026-12-08)
+- **Tarea:** MAN-CORR-C05 — corregir validación final del integrador.
+- **Resultado de run anterior:** extracción de fuentes PASS (752 filas, 0 errores); el integrador llegó a git diff --check y falló por una línea en blanco extra al final de CHANGESLOGS.md. No hubo commit ni assets publicados.
+- **Corrección:** el script ahora elimina espacios finales y deja una única nueva línea; se ordena la galería de micrófono como en la fuente (micrófono, conductores, conector 16 pines, tabla MICP/AGND, ubicaciones).
+- **Siguiente paso:** reejecutar workflow dedicado y comprobar commit, manifiesto, referencias y QA responsive.
+- **HEAD anterior:** 711091ba18a9f03c93373cbfba8aee30636460bd. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

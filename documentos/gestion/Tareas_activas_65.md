@@ -69,3 +69,9 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - Se contrastó el cierre de cada bloque 2.3.2–2.3.6 con la indentación real del HTML y se ajustó el localizador de inserción para no invadir el siguiente apartado.
 - La hoja de estilos confirma que existen las variables --border, --surface y --muted utilizadas por la galería.
 - El workflow compila el integrador con py_compile antes de ejecutarlo. La primera ejecución con el localizador anterior puede fallar; el commit de corrección vuelve a disparar el workflow con el script corregido.
+
+
+### Ajustes posteriores a primera ejecución
+- El primer intento llegó a la integración y falló por un espacio en blanco extra al final de CHANGESLOGS.md; no se generó commit ni se publicó ningún asset.
+- Se corrigió la escritura del changelog para conservar una sola nueva línea final.
+- Se ajustó el orden de las figuras de micrófono para seguir la secuencia fuente: micrófono, conductores, conector de 16 pines, tabla MICP/AGND y ubicaciones.

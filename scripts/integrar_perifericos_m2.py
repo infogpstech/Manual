@@ -50,8 +50,8 @@ FIGURES = {
     "microphone": [
         ("m2_microfono_gv300w_gv310lau.png", "Micrófono externo con cable, correspondiente al accesorio descrito para GV300W y GV310LAU.", "Micrófono externo de referencia para los modelos indicados en la fuente."),
         ("m2_microfono_conductores_micp_agnd.png", "Detalle de los conductores esmaltados rojo y dorado del micrófono.", "Conductores de referencia del micrófono; consulte la asignación MICP/AGND de la unidad y revisión exactas."),
-        ("m2_microfono_pinout_micp_agnd.png", "Tabla fuente de asignación de los pines MICP y AGND del conector.", "Tabla de referencia MICP/AGND y pines. No extrapolar a otras variantes."),
         ("m2_conector_gv300_pines_1_16.png", "Vista de los dos grupos de pines del conector principal de 16 posiciones.", "Conector principal de 16 pines mostrado en la fuente; identifique la orientación y la revisión exactas."),
+        ("m2_microfono_pinout_micp_agnd.png", "Tabla fuente de asignación de los pines MICP y AGND del conector.", "Tabla de referencia MICP/AGND y pines. No extrapolar a otras variantes."),
         ("m2_microfono_ubicacion_parabrisas.png", "Ejemplo de ubicación del micrófono en la esquina superior izquierda del parabrisas.", "Primera ubicación de referencia para el micrófono, sujeta a evaluación del vehículo."),
         ("m2_microfono_ubicacion_luz_cabina.png", "Ejemplo de ubicación del micrófono en el panel central de la luz de cabina.", "Segunda ubicación de referencia para el micrófono, sujeta a espacio y compatibilidad del vehículo."),
     ],
@@ -248,7 +248,7 @@ def update_records(rows, previous_head, main_head):
 - Manifiesto de trazabilidad: Manifest_medios_MAN-CORR-C05.tsv.
 - QA visual integrado pendiente antes del cierre final.
 """
-    log_path.write_text(log + "\n", encoding="utf-8")
+    log_path.write_text(log.rstrip() + "\n", encoding="utf-8")
 
 def main():
     previous_head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()

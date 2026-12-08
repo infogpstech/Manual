@@ -2723,3 +2723,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se ajustó el localizador del cierre de los bloques HTML 2.3.2–2.3.6 a la indentación real, evitando inserciones fuera de sección.
 - Se verificó que las variables CSS utilizadas existen y que el workflow ejecuta py_compile antes de la integración.
 - Próximo: ejecutar/revisar workflow dedicado y QA visual responsive.
+
+## 2026-12-08 — MAN-CORR-C05: corrección del integrador tras QA
+- El primer run extrajo y verificó los medios sin errores; la integración se detuvo en git diff --check por una línea en blanco extra al final del changelog. No se publicó ningún archivo.
+- Se corrigió la terminación del changelog y se ajustó el orden de figuras de micrófono para seguir la fuente.
+- Próximo: reejecutar el integrador y revisar QA visual.
