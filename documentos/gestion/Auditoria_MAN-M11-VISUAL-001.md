@@ -84,3 +84,11 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - QA render M11 run 48154587113: PASS en cuatro viewports (360, 390, 768 y 1366 px), cuatro imágenes cargadas, cero rotas, cero overflow y cero errores de página/consola.
 - Privacidad: st907_orden_trabajo.webp muestra un formulario rellenado con datos de vehículo e identificadores (motor/chasis/series, además de fecha/número de orden). No se reproducen valores. No se ha confirmado que sean ficticios y el recurso original está accesible en el repositorio público. Hallazgo abierto hasta confirmar datos de prueba o preparar una copia anonimizada y resolver el acceso al original.
 - Estado: paridad visual de imágenes COMPLETA; pinout corregido con discrepancia documentada; privacidad PENDIENTE.
+
+
+## QA M11 posterior a la corrección de pinout — 2026-12-08
+
+- Workflow render M11 run 48155733462, artifact qa-visual-render-m11-st907-33: PASS en mobile 360, mobile 390, tablet 768 y desktop 1366 px.
+- Cuatro imágenes presentes y cargadas; cero rotas, cero overflow horizontal y cero errores de página/consola. El arnés se renderiza a 278×187, 308×207, 670×451 y 760×511 px, respectivamente, sin deformación.
+- Sticky offset run 48155733631, job 147794435433: PASS. Verifica caption del arnés, pin85 GND, pin30 no utilizado, pin87a azul y discrepancia PDF/Word, además de ausencia de saltos de línea literales.
+- M11 queda con paridad visual de imágenes aprobada. Privacidad del formulario st907_orden_trabajo.webp permanece pendiente por identificadores de vehículo/dispositivo en recurso público.

@@ -1660,3 +1660,14 @@
 - QA render M11 run 48154587113: PASS, cuatro viewports, cuatro imágenes cargadas, cero rotas/overflow/errores.
 - Privacidad M11 pendiente: formulario rellenado con identificadores de vehículo/dispositivo y orden; autenticidad no confirmada y recurso original público.
 - No se modificaron los documentos fuente ni main.
+
+
+## Checkpoint MAN-IMPL-M1-M12-007B — validación final M11 — 2026-12-08
+
+- HEAD de inicio: 719f1828859f24b2854d43d776681e0b9f09bb27. Rama redesign/manual-ux-2026-11-30; main protegida.
+- M11: QA render run 48155733462 PASS en 4 viewports; 4 imágenes cargadas, cero rotas, cero overflow y cero errores. QA sticky-offset run 48155733631 job 147794435433 PASS.
+- Fuente cotejada: Word p.1/p.3 y PDF p.1/p.2. La fuente contiene una vista del dispositivo, un arnés y el formulario; no existe una foto frontal/posterior adicional.
+- Pinout: 85 negro GND, 86 rojo +12 V, 30 verde no se utiliza; discrepancia del 87a azul entre PDF y Word registrada sin inferir función.
+- M11: paridad visual cerrada. Privacidad del formulario st907_orden_trabajo.webp abierta hasta confirmar que los identificadores son ficticios o resolver la exposición del original público.
+- El run general 48155733631 continúa con navegación, M12, axe-core y responsive en progreso; no se declara suite global completa.
+- No se modificaron documentos fuente ni main.

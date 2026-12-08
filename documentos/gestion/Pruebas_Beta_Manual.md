@@ -14615,3 +14615,11 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [x] Icono de advertencia conserva proporción.
 - Evidencia: run `48132452293`, artifact `qa-rendered-m7-432`, ID `16198883476`.
 - Pendiente separado: comparación visual de fotografías Ford PNG/WEBP y cotejo integral de la fuente.
+
+
+## M11 — revalidación de imágenes y pinout (2026-12-08)
+
+- Fuente: Word GPS Tracker ST.docx (p.1 y p.3) y PDF GPS Tracker ST.pdf (p.1 y p.2). Se verificó una vista del dispositivo, un diagrama de arnés y el formulario; no existe fotografía frontal/posterior adicional.
+- QA visual M11 run 48155733462: PASS en 4 viewports (360/390/768/1366 px), 4 imágenes cargadas, 0 rotas, 0 overflow y 0 errores de página/consola.
+- QA sticky-offset run 48155733631, job 147794435433: PASS con la tabla corregida: pin85 negro GND, pin86 rojo +12 V, pin30 verde no utilizado y discrepancia documentada del pin87a azul entre PDF y Word.
+- La privacidad del formulario rellenado sigue abierta; no se ha confirmado que los identificadores de vehículo/dispositivo sean ficticios y el recurso original permanece público.

@@ -57,3 +57,8 @@
 - Se cotejaron las páginas fuente Word/PDF de ST-907: una vista del dispositivo, una imagen del arnés y un formulario. Se cerró como no aplicable el falso pendiente de una fotografía frontal/posterior adicional.
 - Se corrigió el pinout: 85 negro GND, 86 rojo +12 V, 30 verde no se utiliza; discrepancia PDF/Word para pin87a azul documentada.
 - QA render M11 PASS en cuatro viewports. La privacidad del formulario rellenado permanece pendiente por exposición del recurso original público.
+
+
+## 2026-12-08 — MAN-IMPL-M11-SOURCE-003 QA
+- M11: render visual aprobado en 4 viewports, 4 imágenes cargadas, cero rotas/overflow/errores; sticky-offset aprobado con el pinout corregido.
+- La fuente no contiene foto frontal/posterior adicional. La privacidad del formulario rellenado permanece abierta.
