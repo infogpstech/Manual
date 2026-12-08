@@ -292,7 +292,7 @@ jobs:
       - name: Publicar medios fuente extraídos
         uses: actions/upload-artifact@v4
         with:
-          name: m7-source-media-\${{ github.run_number }}
+          name: m7-source-media-${{ github.run_number }}
           path: m7-source-media/
           if-no-files-found: error
           retention-days: 14
