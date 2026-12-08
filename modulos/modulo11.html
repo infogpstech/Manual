@@ -46,7 +46,7 @@
         <button class="accordion" type="button">11.2. Alimentación y asignación de pines</button>
         <div class="panel" id="m11-conexiones">
           <div class="text-block">
-            <p>La documentación del ST-907 identifica dos conexiones que se utilizan y dos conductores que no deben conectarse. Confirme la identificación del pin y el color directamente en el arnés antes de intervenir.</p>
+            <p>La fuente ST-907 identifica el pin 86 como alimentación constante (+12 V) y el pin 85 como negativo (GND) no utilizado. Los pines 30 y 87a se identifican por color, pero la documentación consultada no especifica su función; confirme el pinout de la variante exacta antes de intervenir.</p>
             <div class="table-scroll" role="region" aria-label="Asignación de pines del ST-907" tabindex="0">
               <table class="control-table" id="st907-pinout">
                 <thead>
@@ -54,20 +54,21 @@
                 </thead>
                 <tbody>
                   <tr><td>86</td><td>Rojo</td><td>Alimentación constante positiva de +12 V.</td></tr>
-                  <tr><td>85</td><td>Negro</td><td>Negativo (GND).</td></tr>
-                  <tr><td>30</td><td>Verde</td><td><strong>No se utiliza.</strong></td></tr>
-                  <tr><td>87a</td><td>Azul</td><td><strong>No se utiliza.</strong></td></tr>
+                  <tr><td>85</td><td>Negro</td><td>Negativo (GND). <strong>No se utiliza.</strong></td></tr>
+                  <tr><td>30</td><td>Verde</td><td>Conductor identificado por la fuente; función no especificada.</td></tr>
+                  <tr><td>87a</td><td>Azul</td><td>Conductor identificado por la fuente; función no especificada.</td></tr>
                 </tbody>
               </table>
             </div>
             <p class="table-scroll-hint">Desliza horizontalmente para consultar la tabla completa.</p>
+            <p><strong>Alimentación independiente:</strong> Obtenga +12 V y GND de puntos distintos, separados de las conexiones de alimentación de la unidad principal.</p>
             <div class="warning-box">
+              <img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/>
               <div>
-                <strong>Alimentación independiente</strong>
-                <p>El positivo debe ser constante y seguro. Obtenga +12 V y GND de puntos distintos, separados de las conexiones de alimentación de la unidad principal. No utilice los pines 30 (verde) ni 87a (azul).</p>
+                <strong>Precaución sobre los pines</strong>
+                <p>La fuente identifica el pin 85 (negro, GND) como no utilizado. No conecte este conductor. La función de los pines 30 (verde) y 87a (azul) no está especificada en la documentación consultada; no les asigne una función ni realice conexiones por suposición.</p>
               </div>
             </div>
-            <figure class="source-image-figure"><img src="../assets/images/imagen%20st907_referencia_arnes2.png" alt="Diagrama del arnés ST-907: pin 85 negro (GND), pin 86 rojo (+12 V), pin 30 verde y cable azul del pin 87a." loading="lazy"><figcaption>Diagrama de conexiones del arnés ST-907. Pin 87a: cable azul.</figcaption></figure>
             </div>
             </div>
 
