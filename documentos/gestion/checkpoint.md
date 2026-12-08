@@ -2246,3 +2246,5 @@
 - Cotejo fuente: `manual012.png` y `manual013.png`. En ambas páginas la advertencia amarilla aparece después de las figuras/tabla del modelo, no antes.
 - Implementación: commit HTML `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`. La advertencia de GV58LAU se trasladó después de la composición _8 y las dos vistas de arnés complementarias; la advertencia de GV75W se trasladó después de la imagen compuesta _11. No se reemplazaron imágenes ni se alteró su contenido.
 - Pendiente: QA HTML5/Chromium posterior a este commit y revisión visual de las capturas para confirmar orden, lectura y ausencia de espacios vacíos.
+
+- Auditoría refinada y changelog actualizados en commits `9884728dc7957a0dd72a7a885a0a9f704b84149f` y `4615544bdde43a6fa02390b61a45a3fb701f5363`; checkpoint conserva los commits de implementación anteriores.
