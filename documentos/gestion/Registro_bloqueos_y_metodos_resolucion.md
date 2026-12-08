@@ -157,8 +157,8 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 
 ### BLK-017 — límite RPC en recuperación completa del PNG Ford M7 (2026-12-08)
 
-- Los rangos base64 de 1,000/2,000 líneas y bloques individuales de 10,000/18,000 líneas se recuperan; la concatenación completa en una sola ejecución excede el límite RPC.
-- No se obtuvo un PNG verificable, no se modificó el archivo y no se reemplazó por el WebP. Mantener ambos recursos.
+- Se recuperó el PNG completo mediante una sola lectura base64 de 90,000 líneas (5,483,623 caracteres; 1068×1658), pero el visor de imágenes rechaza el data URI completo por límite RPC y los fragmentos parciales no son imágenes válidas.
+- El WebP es 755×947; las proporciones difieren. No se obtuvo cotejo visual, no se modificó el archivo y no se reemplazó por el WebP. Mantener ambos recursos.
 - Próxima alternativa: descarga/materialización binaria completa o checkout local que permita comparar las imágenes completas.
 
 
