@@ -52,6 +52,6 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - MAN-M3-EDIT-001: dos encabezados principales comparten numeración 3.1.3. Confirmar numeración exacta en Parte III antes de modificar.
 
 ### M12 — privacidad de orden de trabajo
-- Estado: ABIERTO.
-- La inspección visual confirma campos rellenados de identidad/contacto/dirección y datos de vehículo/dispositivo; no se ha confirmado que sean ficticios.
-- Confirmar documentalmente que los datos son de prueba o preparar una copia anonimizada. No alterar el documento OEM ni divulgar valores.
+- Estado: COMPLETADO.
+- No se pudo confirmar que los valores fueran ficticios; la presentación web ahora los oculta mediante un SVG superpuesto, conserva etiquetas y campos y reemplaza los identificadores Dash por valores genéricos.
+- El recurso OEM original permanece intacto en assets; no se divulgaron valores personales ni identificadores.
