@@ -30,7 +30,7 @@ La fila horizontal adopta la altura de la imagen más alta. La captura móvil 39
 - Word Parte V p.8: el ejemplo Ford Territory se presenta como una composición vertical/mixta de tablas, esquema y fotografía.
 - Word Parte V p.10: los dos ejemplos BCM se muestran lado a lado en escritorio.
 - Decisión responsive: en viewports ≤850 px, apilar verticalmente las secuencias formadas exclusivamente por m7-source-figure; en escritorio conservar la disposición horizontal. Esto elimina la altura compartida por imágenes con proporciones distintas sin recortar ni deformar.
-- Las imágenes se muestran con max-width:100%, max-height:55vh y object-fit:contain. El hint de desplazamiento horizontal se oculta para la variante apilada.
+- Las imágenes se muestran con max-width:100%, max-height:40vh y object-fit:contain. El hint de desplazamiento horizontal se oculta para la variante apilada.
 
 ## 3. Videos
 
@@ -44,3 +44,17 @@ QA-VIS-076 registra solapamiento del botón sticky «Contenido» con encabezados
 
 ## Estado
 Auditoría y cotejo Word/PDF/web completados. Implementación autorizada; ningún archivo productivo modificado en este documento.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldos exactos:** modulos/modulo7.html SHA `337fb01e4a7752602aed660ff2178c0f8ba6f0e1`; assets/css/style.css SHA `756bc8018217b265f1bde4e6722e504e0f0f0331`; assets/js/image-layout.js SHA `e3ab9c3baa9cec1187c6ce1a79aa16f8603625ca`.
+- **HTML:** se retiró la segunda aparición de m7_bloqueo_seguros_iconos.png; permanece una copia. Los iconos individuales Lock/Unlock siguen presentes. Se añadió fallback YouTube al primer iframe.
+- **Video tras cambio:** seis iframes, cuatro IDs únicos y seis enlaces fallback. No se eliminaron IDs repetidos por contexto.
+- **JS:** image-layout.js añade image-sequence--m7 cuando todos los elementos agrupados son m7-source-figure y cambia el aria-label a «Secuencia de imágenes» para no indicar desplazamiento horizontal en la variante móvil.
+- **CSS:** en viewports ≤850 px las secuencias M7 se apilan verticalmente; imágenes completas, max-width 100%, max-height 40vh y object-fit contain. En escritorio conservan galería horizontal, con max-width 80vw y max-height 40vh.
+- **Code Review estático:** PASS; los grupos mixtos y secuencias de otros módulos no reciben el modificador; no se alteran las imágenes fuente, captions ni orden.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 con dimensiones fuente de Ford Territory y BCM. En 390/768/1366 px: Ford sequence 854/1209/416 px; BCM 624/934/416 px. documentElement.scrollWidth coincide con viewport. Capturas móvil y escritorio inspeccionadas.
+- **Comparación:** la captura QA móvil previa muestra espacio vacío bajo la imagen Ford RY02 por altura compartida de fila; el mockup apilado elimina ese espacio y presenta cada imagen en su propia fila.
+- **Videos:** la captura de QA anterior registró 6 iframes, 0 solicitudes fallidas y 0 errores JS/consola, pero reproductores negros. El fallback queda disponible; reproducción real requiere prueba externa y no se declara PASS.
+- **Limitación:** mockup focalizado PASS; render integrado del sitio completo pendiente por falta de red. El sticky M7 continúa bajo MAN-CORR-A02.

@@ -530,3 +530,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Fuentes: HTML/PDF pp.100–108; Word Parte VII párrs.555–721; web modulos/modulo6.html.
 - Revalidar QA-VIS-019/020/021, especialmente localización por botón de pánico, figura, umbral de un mes, uso de unidad REC y contenido adicional.
 - No modificar código ni recursos productivos durante la fase observacional.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6-CIERRE-095 (2026-12-07)
+- M6 CERRADO por QA-VIS-075. Evidencia: PDF/HTML pp.100–108, Word Parte VII párrs.555–721 (páginas principales 22–28), web 360/390/768/1366.
+- 7 acordeones, 2 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores.
+- QA-VIS-019: falta método/figura de localización por botón de pánico. QA-VIS-020: falta umbral de un mes o más y unidad REC. QA-VIS-021 se cierra por respaldo en PDF pp.25–28.
+- Web artefacto 16113868693 SHA-256 1c91b97d7d0319498ac0da9054a42889acf63bcb50bdb38fbfb5983fa0b2445d. Word artefacto 16113781932 SHA-256 14f6f197fa53e3f4aded0d5f2c5d4f306de8472a64c9a9084d057a2f0fd86795.

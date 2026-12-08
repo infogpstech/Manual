@@ -26,17 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6-CIERRE-095 (2026-12-07)
-- M6 CERRADO por QA-VIS-075. Evidencia: PDF/HTML pp.100–108, Word Parte VII párrs.555–721 (páginas principales 22–28), web 360/390/768/1366.
-- 7 acordeones, 2 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores.
-- QA-VIS-019: falta método/figura de localización por botón de pánico. QA-VIS-020: falta umbral de un mes o más y unidad REC. QA-VIS-021 se cierra por respaldo en PDF pp.25–28.
-- Web artefacto 16113868693 SHA-256 1c91b97d7d0319498ac0da9054a42889acf63bcb50bdb38fbfb5983fa0b2445d. Word artefacto 16113781932 SHA-256 14f6f197fa53e3f4aded0d5f2c5d4f306de8472a64c9a9084d057a2f0fd86795.
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-INICIO-096 (2026-12-07)
 - M7 iniciado; tarea activa Tareas_activas_45.md. Web modulos/modulo7.html.
 - Fuentes provisionales: HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115; Word Part III/IV/V/VI.
@@ -312,4 +301,17 @@
 - **Tarea realizada en este commit:** auditoría focalizada de HTML, JS, CSS y artefactos PDF/Word; checkpoint de inicio. No se modifica código todavía.
 - **Siguiente paso inmediato:** crear respaldos exactos de modulo7.html, style.css e image-layout.js; añadir modifier image-sequence--m7 para secuencias compuestas solo por figuras fuente M7; apilar dichas secuencias en móvil/tablet con imágenes proporcionales; retirar figura duplicada y añadir fallback faltante.
 - **HEAD anterior:** a1b7128dfbbd88725b69664972385c15688cb92f. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A06-IMPLEMENTACION-126 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A06 — galerías M7, figura Lock/Unlock duplicada y fallback de video.
+- **Archivos:** modulos/modulo7.html, assets/css/style.css, assets/js/image-layout.js.
+- **Respaldos exactos:** modulo7.html SHA `337fb01e4a7752602aed660ff2178c0f8ba6f0e1`; style.css SHA `756bc8018217b265f1bde4e6722e504e0f0f0331`; image-layout.js SHA `e3ab9c3baa9cec1187c6ce1a79aa16f8603625ca`.
+- **HTML:** figura compuesta m7_bloqueo_seguros_iconos.png reducida de dos copias a una; iconos individuales Lock/Unlock preservados. Añadido fallback YouTube al primer iframe.
+- **JS/CSS:** image-layout.js marca grupos solo M7 con image-sequence--m7; en ≤850 px se apilan verticalmente y ocultan hint horizontal; imágenes max-width100%, max-height40vh, object-fit:contain. En escritorio conservan galería horizontal, max-width80vw y max-height40vh.
+- **Video:** 6 iframes, 4 IDs únicos, 6 fallback links; IDs repetidos conservados por contexto. Reproducción real no validada; artifact previo mostró reproductores negros, sin solicitudes fallidas ni errores JS/consola.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 con relaciones de aspecto fuente en 390/768/1366. Alturas Ford 854/1209/416 px; BCM 624/934/416 px; sin overflow de página. Capturas inspeccionadas.
+- **Code Review estático:** PASS; secuencias mixtas y otros módulos no reciben el modifier; captions, orden y fuentes intactos.
+- **Limitación:** render completo del sitio y reproducción real pendientes por falta de red.
+- **Siguiente tarea:** MAN-CORR-B01 — restituir las competencias de instalación M1 con trazabilidad de la fuente.
+- **HEAD anterior:** e419ec1b95a65eea4e9f0bc02bd9c89b0886f3cc. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

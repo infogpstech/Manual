@@ -2623,3 +2623,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se actualizó A02 para registrar el solapamiento sticky adicional observado en M7.
 - Se crearon Auditoria_MAN-CORR-A06.md, Plan_MAN-CORR-A06.md y Tareas_activas_58.md; backlog y maestro actualizados.
 - No se modificó código productivo en este commit. Próximo: respaldos exactos e implementación.
+
+## 2026-12-07 — MAN-CORR-A06: galerías y videos M7
+- modulos/modulo7.html: figura compuesta Lock/Unlock duplicada reducida a una; fallback añadido al primer iframe. Se conservan iconos individuales y seis videos.
+- assets/js/image-layout.js: grupos formados solo por m7-source-figure reciben image-sequence--m7.
+- assets/css/style.css: M7 apila secuencias en ≤850 px, imágenes con max-height40vh y object-fit:contain; escritorio horizontal con límite 40vh.
+- Respaldos exactos: modulo7.html 337fb01e4a7752602aed660ff2178c0f8ba6f0e1; style.css 756bc8018217b265f1bde4e6722e504e0f0f0331; image-layout.js e3ab9c3baa9cec1187c6ce1a79aa16f8603625ca.
+- Mockup Playwright/Chromium con relaciones de aspecto fuente a 390/768/1366: sin overflow; galerías responsive; capturas revisadas.
+- Seis iframes, cuatro IDs únicos y seis fallbacks; reproducción real pendiente de validación externa.
+- Sticky M7 permanece bajo MAN-CORR-A02.
+- Próxima tarea: MAN-CORR-B01.

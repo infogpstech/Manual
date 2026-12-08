@@ -61,7 +61,13 @@ document.addEventListener("DOMContentLoaded", () => {
           .replace(/\s+/g, " ")
           .trim();
         sequenceNumber += 1;
-        sequence.setAttribute("aria-label", `Imágenes relacionadas: ${contextTitle} (grupo ${sequenceNumber})`);
+        const isM7SourceSequence = group.every(figure => figure.classList.contains("m7-source-figure"));
+        if (isM7SourceSequence) {
+          sequence.classList.add("image-sequence--m7");
+          sequence.setAttribute("aria-label", `Secuencia de imágenes: ${contextTitle} (grupo ${sequenceNumber})`);
+        } else {
+          sequence.setAttribute("aria-label", `Imágenes relacionadas: ${contextTitle} (grupo ${sequenceNumber})`);
+        }
         sequence.tabIndex = 0;
         group[0].before(sequence);
         group.forEach(figure => {
