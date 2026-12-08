@@ -128,3 +128,10 @@
 - Hallazgo: referencias editoriales a la fuente y captions «referencia visual» en varias figuras de M7.
 - Acción propuesta: redactar captions directos que describan lo mostrado; conservar advertencias técnicas y limitaciones de compatibilidad.
 - Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, sección MAN-M7-EDIT-001.
+
+## MAN-M8-EDIT-001 — metatexto editorial en diagnóstico
+- Estado: ABIERTO.
+- Hallazgo: M8 contiene «En la configuración descrita en este manual» y «La fuente documenta una lectura puntual…».
+- Acción propuesta: reformular directamente las condiciones técnicas, conservar la limitación de que 0,58 mA es un ejemplo puntual y no una especificación universal.
+- Evidencia: `Auditoria_MAN-M8-VISUAL-001.md`, sección MAN-M8-EDIT-001.
+- Nota QA: MAN-M8-VISUAL-001 completada con Chromium PASS en siete viewports; la tarea editorial no bloquea el cierre visual.
