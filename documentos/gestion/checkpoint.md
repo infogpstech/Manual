@@ -404,3 +404,9 @@
 - Auditoría: `Auditoria_MAN-SRC-097_M4-M5-CIRCUITOS.md`; plan: `Plan_MAN-SRC-097_M4-M5-CIRCUITOS.md`.
 - Revisión estática; sin navegador ni QA visual. Sin valores, pinouts ni procedimientos OEM universales.
 - **Siguiente bloque:** actualizar matriz/registro maestro y continuar con las brechas de antena/periféricos sujetas a fuentes OEM.
+
+
+## Actualización del registro maestro y matriz UX035 (2026-12-08)
+- Se sincronizaron `Registro_maestro_tareas_planes.md` y `Matriz_requisitos_instalacion_UX035.md` con las implementaciones M4 checklist 8.8, M4/M5 tierra-empalmes-seguridad, M6 localización/reactivación, M8 fallas de relé/corto a tierra, M9 vehículos especiales y QA-VIS-016 M4/M5.
+- MAN-SRC-097 no se declara completamente cerrado: quedan antena GPS y accesorios/periféricos sujetos a documentación OEM verificable. M10 permanece sin ampliación específica de fabricantes por ausencia de fuentes OEM.
+- El orden se mantiene contenido/implementación primero y auditoría visual global al final.

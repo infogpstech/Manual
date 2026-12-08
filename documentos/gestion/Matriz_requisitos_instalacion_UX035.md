@@ -87,3 +87,12 @@ El checklist 8.8 quedó incorporado una sola vez en M4 sección 20. Consta de ci
 
 ## Actualización de implementación — MAN-SRC-097 (2026-12-08)
 El checklist fuente de Parte VII §8.8 ya está incorporado en `modulos/modulo4.html`, dentro de «Estándares de Calidad y Protocolo de Entrega», después de las tres fotos de certificación. Consta de cinco bloques y 27 puntos (6/6/5/5/5). Se conserva como checklist único de cierre; no se replica en M3/M6/M8. La ubicación de la unidad y de relés se redactó sin recomendar ocultamiento universal. Auditoría: `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`.
+
+
+## Actualización de cobertura — MAN-SRC-097 (2026-12-08, M4/M5)
+- §7.3 Alimentación: M4 explicita que la fuente debe soportar el consumo combinado de GPS y accesorios, validado con datos técnicos y documentación del vehículo.
+- §7.4 Tierra: M4 exige punto aprobado, superficie conductora limpia y libre de pintura/óxido/grasas/aislantes, firmeza y ausencia de tensión mecánica.
+- §7.5 Empalmes: M4 explicita aislamiento individual, ausencia de filamentos expuestos y prevención de contacto accidental con otros conductores o chasis.
+- §7.1 Seguridad: M5 reúne criterios de suspensión por falta de diagrama, circuito desconocido, método de prueba no autorizado y posible intervención de redes/sistemas críticos o alta tensión.
+- §8.8: checklist único de 27 puntos ya incorporado en M4 según actualización anterior.
+- Permanecen parciales/bloqueados: antena GPS (requiere especificaciones del fabricante para montaje/cableado) y periféricos/accesorios (requieren pinout, compatibilidad y procedimiento por modelo). No añadir procedimientos genéricos.

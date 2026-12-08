@@ -1317,3 +1317,16 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - **Evidencia:** `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`, `Plan_MAN-SRC-097_M4-CHECKLIST.md`, matriz UX035 actualizada.
 - **Pruebas:** conteo estático PASS (27 puntos; 5 bloques); sin QA visual, que permanece para la fase final.
 - **Pendiente de MAN-SRC-097:** brechas de antena GPS y periféricos/accesorios permanecen sujetas a fuentes específicas y validación OEM; no añadir pinouts ni procedimientos universales.
+
+
+## MAN-SRC-097 — actualización de cobertura de requisitos generales (2026-12-08)
+
+- **M4 §8.8:** checklist único post-instalación implementado: cinco bloques, 27 puntos, después de las fotos de certificación. Sin duplicación en M3/M6/M8.
+- **M4 §7.3–7.5:** alimentación validada por consumo combinado ya presente; tierra ampliada con punto aprobado/superficie limpia/firmeza/sin tensión; empalmes ampliados con aislamiento individual, sin filamentos expuestos ni contacto accidental.
+- **M5 §7.1:** criterios de suspensión añadidos ante falta de diagrama, circuito desconocido, método no autorizado, sistemas de seguridad/redes y alta tensión.
+- **M6 §8/9 fuente:** localización condicional por botón de pánico, umbral de reactivación de un mes, preferencia REC y excepción autorizada implementados; figura fuente de localización pendiente de extracción/correspondencia exacta.
+- **M8:** causas de terminales de relé defectuosas y circuito expuesto/corto a tierra añadidas.
+- **M9:** límites de bloqueo >36 V, ubicación con circuito 12–36 V compatible, alta gama y encendido avanzado añadidos.
+- **M4/M5 QA-VIS-016:** se retiró la etiqueta normativa universal de Western Union y las medidas de cubos sin respaldo.
+- **Pendientes de fuente OEM:** antena GPS, periféricos (buzzer, sensores, parlante/micrófono) y fabricantes M10. No publicar pinouts ni especificaciones no verificadas.
+- Evidencias: auditorías/planes MAN-SRC-097 M4 checklist, M4-M5 circuitos, M6, M8, M9 y QA-VIS-016 M4/M5.
