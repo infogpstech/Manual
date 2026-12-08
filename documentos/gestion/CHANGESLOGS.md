@@ -11863,3 +11863,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Ajustado el tamaño del badge INICIO/FIN para evitar salto de línea en móvil.
 - Corregido el breakpoint móvil de las tarjetas del procedimiento de encendido: texto e imágenes se apilan en una columna; la prueba QA ahora verifica la estructura y el desbordamiento.
 - Re-test Chromium pendiente.
+
+## 2026-12-08 — MAN-M2-M3-IMG-001 / auditoría inicial
+
+- Revisadas las imágenes y reglas de presentación de M2/M3. M2 conserva su inventario y galerías previamente auditados.
+- Registrados tres hallazgos M3: figuras 1–3 con altura editorial genérica, EPC dentro de un contenedor de cuadrícula y figuras 14–15 sin ancho completo específico.
+- Se documentaron requisitos, dependencias, respaldos Git y criterios de aceptación antes de modificar código.
+- Implementación y verificación visual responsive pendientes.

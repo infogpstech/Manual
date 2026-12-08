@@ -1,0 +1,30 @@
+# Plan de implementación — MAN-M2-M3-IMG-001
+
+- Fecha: 2026-12-08.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de inicio: `50e40ad8f08aae5533a5a9ace938948f220a0117`.
+- Auditoría: `Auditoria_MAN-M2-M3-IMG-001.md`.
+- Alcance: correcciones de presentación de imágenes en M3 y protección de la presentación actual de M2.
+
+## Fases
+
+1. Aplicar clases específicas a las imágenes M3 de materiales (1–3) y funciones/controles (14–15); no modificar sus fuentes ni su orden.
+2. Convertir EPC_CHECK.png en imagen inline dentro del párrafo «Indicador EPC», sin contenedor independiente.
+3. Añadir reglas CSS específicas, centralizadas y sin duplicados: materiales con altura compacta/ancho automático; figuras 14–15 a ancho disponible; EPC inline con altura ligada a la línea.
+4. Comparar HTML/CSS contra los blobs de respaldo; revisar diff y dependencias para confirmar que no se modificaron reglas globales ni M2.
+5. Verificación focalizada del HTML: referencias de imágenes conservadas, un solo EPC en su contexto, filas independientes para 14/15, sin wrappers de galería horizontal ni estilos de overflow-x.
+6. Inspección visual disponible y registro transparente. La captura real Chromium en móvil/escritorio queda pendiente si el entorno de navegador no está disponible; no declararla ejecutada.
+
+## Criterios de aceptación
+
+- Imágenes 1–3 en una columna, con altura reducida, ancho automático y proporción intacta.
+- EPC_CHECK.png integrado en el texto, sin contenedor que ocupe una columna o fila independiente y sin superar la altura de línea.
+- Imágenes 14 y 15 en filas separadas, cada una a ancho disponible, sin scroll horizontal.
+- M2 sin cambios productivos y sin regresión en sus siete galerías/18 figuras.
+- Diff limitado a M3 y CSS específico; contenido e imágenes fuente intactos.
+
+## Exclusiones
+
+- No modificar `main`, los documentos fuente, los textos técnicos ni la estructura de navegación.
+- No cambiar estilos globales ni galería de periféricos M2.
+- No declarar QA Chromium ni inspección de capturas como realizados si no se ejecutan.

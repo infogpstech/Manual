@@ -1,0 +1,51 @@
+# Auditoría visual — MAN-M2-M3-IMG-001
+
+- Fecha: 2026-12-08.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de inicio: `50e40ad8f08aae5533a5a9ace938948f220a0117`.
+- Alcance: presentación responsive de imágenes en M2 y M3; correcciones prioritarias de M3 solicitadas por el responsable.
+- Fuentes web: `documentos/fuentes/manual/manual.html`; auditoría previa M2 `Auditoria_imagenes_M2_MAN-IMG-M2-001.md`; auditoría visual previa M3 `Auditoria_MAN-M3-VISUAL-001.md`.
+- Archivos inspeccionados: `modulos/modulo2.html`, `modulos/modulo3.html`, `assets/css/style.css`.
+- Estado: auditoría estática de estructura y reglas CSS; la comparación visual renderizada de esta nueva tarea queda pendiente de captura web lado a lado y no se declara aprobada.
+
+## Evidencia y estado de M2
+
+- `modulos/modulo2.html`: 36 elementos `img`, 33 rutas únicas; las referencias inspeccionadas existen. La auditoría previa registra siete galerías de periféricos y 18 figuras con correspondencia contextual, además de QA responsive previo PASS en ocho anchos.
+- Los grupos de imágenes de periféricos están diseñados como galerías y no deben alterarse por esta corrección.
+- No se confirmó en esta inspección una nueva omisión de imágenes ni una causa concreta de scroll horizontal en M2. Se conserva el HTML/CSS de M2 y sus hallazgos pendientes previos (validación OEM de ubicaciones de micrófono y política de privacidad).
+- Requisito de protección: cualquier regla nueva debe limitarse a clases de M3 y no modificar la galería `.m2-peripheral-gallery`, `.m2-peripheral-figure` ni las reglas globales de imágenes.
+
+## Hallazgos M3
+
+### MAN-M2-M3-IMG-001-A — grupo de materiales demasiado alto
+- Archivo: `modulos/modulo3.html`, líneas aproximadas 63–71.
+- Elementos: `m1_inspeccion_de_vehiculo_1.png`, `_2.png`, `_3.png`.
+- Estado: cada figura usa un `.img-container` genérico; hereda `height:var(--manual-editorial-image-height)` (260 px) de `assets/css/style.css` y no tiene límite de altura específico.
+- Riesgo: ocupa demasiado espacio vertical y puede producir una presentación desproporcionada para imágenes de apoyo.
+- Requisito: conservar una figura por fila, ancho automático, altura reducida, `max-width:100%`, proporción original y sin contenedor/flujo horizontal.
+
+### MAN-M2-M3-IMG-001-B — EPC como bloque independiente
+- Archivo: `modulos/modulo3.html`, líneas aproximadas 253–264; CSS líneas 352–371 y 288–290.
+- Estado: `EPC_CHECK.png` está dentro de `.dashboard-warning-layout__epc` y `.img-container.img-testigo-epc`; aunque el archivo tiene límite de 30 px de alto, el contenedor participa en una columna propia de la cuadrícula.
+- Riesgo: el indicador se separa del texto que lo menciona y reserva espacio de layout que no corresponde a un icono inline.
+- Requisito: insertar la imagen directamente en el párrafo de «Indicador EPC», sin `.img-container` ni wrapper; tamaño proporcional a la línea de texto, alineación vertical y sin exceder la altura de línea.
+
+### MAN-M2-M3-IMG-001-C — figuras 14 y 15 sin escala de ancho completo
+- Archivo: `modulos/modulo3.html`, líneas aproximadas 277–282.
+- Elementos: `m1_inspeccion_de_vehiculo_14.png` y `m1_inspeccion_de_vehiculo_15.png`.
+- Estado: están en contenedores separados, pero heredan la altura fija de 260 px y ancho automático de la normalización global.
+- Requisito: mantener cada figura en una fila horizontal independiente; la imagen debe ocupar el ancho disponible del contenido, mantener proporción (`height:auto`, `object-fit:contain`) y nunca crear desplazamiento horizontal.
+
+## Dependencias y límites
+
+- No modificar los documentos fuente ni la rama protegida `main`.
+- No cambiar reglas globales de `.img-container`, `img`, `.image-sequence` o galerías M2.
+- El icono EPC conserva su significado y texto; solo cambia su composición visual.
+- No se elimina ni sustituye ninguna imagen.
+- No se ha generado una captura Chromium nueva en esta fase de auditoría; no afirmar validación visual de producción sin ella.
+
+## Respaldo Git previo a implementación
+
+- `modulos/modulo3.html`: blob `987c66e9287149325077c7cd6f786e280efae248`.
+- `assets/css/style.css`: blob `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
+- Los blobs anteriores son respaldos inmutables exactos del HEAD inicial y se utilizarán para comparar el diff.

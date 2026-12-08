@@ -873,3 +873,12 @@
 - Corregida la regla móvil posterior que mantenía las tarjetas de encendido en dos columnas; ahora texto e imágenes se apilan a una columna hasta 700 px. Se conserva el par de imágenes manual/automática dentro de su bloque.
 - QA actualizado para comprobar desbordamiento de badges y número de columnas de los pasos por viewport.
 - Re-test Chromium pendiente.
+
+## MAN-M2-M3-IMG-001 — inicio de tarea (2026-12-08)
+
+- HEAD inicial verificado: `50e40ad8f08aae5533a5a9ace938948f220a0117`; rama `redesign/manual-ux-2026-11-30`.
+- Normas, README, tareas activas, Beta, auditorías M2/M3 y archivos productivos revisados.
+- Auditoría: `Auditoria_MAN-M2-M3-IMG-001.md`; plan: `Plan_MAN-M2-M3-IMG-001.md`.
+- Respaldos Git exactos: M3 `987c66e9287149325077c7cd6f786e280efae248`; CSS `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
+- Alcance: M3 imágenes 1–3, icono EPC, imágenes 14–15; proteger HTML y galerías de M2.
+- Fase actual: implementación pendiente; no se han modificado archivos productivos.
