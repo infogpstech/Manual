@@ -12062,3 +12062,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Registrados 10 alt genéricos/insuficientes, alt largos duplicados en pasos 5 y 7, y logotipo Tracklink con alt incorrecto.
 - Run 48134449441: estructura/figuras M12 y chromium-responsive success; la prueba no reemplaza el cotejo visual OEM.
 - Actualizados auditoría M12, tareas activas y checkpoint. Sin cambios productivos.
+
+## 2026-12-08 — rectificación final M1/M5
+
+- M1: se actualizó el inventario de dos a tres iconos (dos amarillos y uno rojo); responsive global PASS en run 48134449441.
+- M5: se actualizó el estado de QA global tras el run 48134449441; responsive general PASS, con cotejo geométrico focalizado pendiente.
+- Se conservan los hallazgos de contenido/editorial M1 y M5 como tareas abiertas.
