@@ -14562,3 +14562,13 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [ ] Inspeccionar proporción, alineación, recorte, pies y legibilidad de figuras fuente en 390/768/1366 px.
 - [ ] Reconciliar la procedencia de capturas del artefacto focalizado; no aceptar capturas cuyo DOM no corresponda al HTML productivo del commit.
 - [ ] Mantener abierta la discrepancia técnica sobre el brillo del probador hasta decisión documentada.
+
+
+## MAN-M3-VISUAL-001 — implementación aplicada; QA pendiente
+- [ ] Confirmar flujo de ocho nodos INICIO→01–06→FIN y disposición 8 columnas escritorio / 1 columna tablet-móvil.
+- [ ] Confirmar carga única de las siete figuras de encendido y alt descriptivo.
+- [ ] Confirmar tabla C1 con cuatro posiciones y orden correcto.
+- [ ] Confirmar preinstalación después del inicio de instalación.
+- [ ] Confirmar una columna para diagramas de baterías, serie antes de paralelo y pies correspondientes.
+- [ ] Confirmar cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola en 390/768/1366 px.
+- [ ] Inspeccionar las capturas y comprobar que correspondan al HTML productivo del commit.

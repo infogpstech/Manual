@@ -31,3 +31,10 @@
 - Cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS en los viewports probados.
 - El diff no altera contenido ajeno al alcance.
 - La discrepancia de brillo del probador y el estado de QA visual global permanecen explícitos si no se resuelven.
+
+
+## Estado de implementación — 2026-12-08
+
+- Fases 1–4 implementadas en HTML/CSS: flujo progresivo, figuras de encendido y tabla C1, bloque de preinstalación reubicado y numeración corregida.
+- Fase 5: script Chromium ampliado; ejecución pendiente tras el commit.
+- Fases 6–7: revisión de diff y evidencia visual productiva pendientes.

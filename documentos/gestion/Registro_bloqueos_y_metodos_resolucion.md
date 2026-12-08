@@ -114,3 +114,10 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Causa comprobada: fallo interno del endpoint GraphQL del conector durante `create_tree`; no hay evidencia de rechazo de permisos ni conflicto de SHA.
 - Alternativa prevista: GitHub Contents REST mediante `create_file`/`update_file` en la rama autorizada, verificando el commit SHA y el HEAD después de cada escritura. No utilizar force push ni tocar `main`.
 - Estado: PARCIAL hasta confirmar una escritura REST y la verificación posterior de la referencia.
+
+
+### Resolución BLK-012 — escritura multiarchivo GitHub (RESUELTO, 2026-12-08)
+- Se repitió la operación con `create_blob` → `create_tree` → `create_commit` → `update_ref` en la rama autorizada.
+- Resultado: commit documental `a76de9f0e816265877f5300a9ae600ce64d29ac9`, actualización de referencia confirmada con `expected_sha` coincidente.
+- El método de árboles multiarchivo volvió a responder correctamente; no fue necesario cambiar a Contents API. No se utilizó force push ni se modificó `main`.
+- El incidente queda resuelto; reutilizar este flujo y verificar siempre el HEAD antes de actualizar la referencia.

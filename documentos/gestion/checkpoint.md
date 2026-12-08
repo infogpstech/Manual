@@ -1,836 +1,140 @@
-# Checkpoint único — ejecución del plan general de implementación
-
-## MAN-CP-PLAN-MANUAL-WEB-IMAGENES-M7-002 — 2026-12-08
-
-- **Estado:** M1, M2, M4, M5 revisados; M3 parcial con dos hallazgos; M6 cotejado y QA responsive registrado; M7 inventariado y QA responsive ejecutado, cotejo visual parcial.
-- **Plan rector:** `documentos/gestion/Plan_general_implementacion_manual_web.md`.
-- **Rama:** `redesign/manual-ux-2026-11-30`.
-- **HEAD anterior:** `7a674e1e8050cdddd4cbc6f8af8827ed622ead54`.
-- **M5/M6:** QA en ocho anchos; sin imágenes rotas, alt ausentes ni overflow. Hallazgo BLK-007: cinco iconos M5 y uno M6 deformados a 34×34 frente a proporción 1798×1963.
-- **M7:** 52/52 imágenes cargadas; cero rotas, cero alt ausentes y cero overflow global en ocho anchos. Se inspeccionaron visualmente las páginas fuente 63–74. Hallazgo M7-IMG-003: el EPC de p.66 aparece como texto pero no se localiza su recurso gráfico independiente en web. M7-IMG-004: test de embeds espera cuatro iframes aunque existen seis válidos (cinco contextos QR + Sleep Mode).
-- **M7-IMG-001:** dos galerías mixtas de relés/motocicletas alcanzan 2692/2934 px de contenido horizontal en móvil 390 px y tienen diferencia vertical de 11 px entre filas; aunque cuentan con región accesible y aviso de desplazamiento, requieren corrección responsive posterior.
-- **M7-IMG-002:** icono rojo 34×34 px frente a proporción original 1798×1963; se suma a BLK-007.
-- **QR M7:** cinco contextos QR convertidos más un reproductor Sleep Mode preexistente; seis iframes, cuatro IDs únicos. Destinos cotejados históricamente; reproducción real Beta pendiente. El test que espera cuatro iframes exactos está obsoleto.
-- **Siguiente paso:** completar cotejo imagen por imagen de M7 y sus iconos; registrar todos los hallazgos restantes. Después continuar M8. No modificar código durante auditoría visual.
-- **Commits:** checkpoint actualizado en cada commit.
-- **Rama protegida `main`:** sin modificaciones.
-
-
-## Continuidad de auditoría — verificación de HEAD y evidencia M7 (2026-12-08)
-
-- **HEAD verificado antes de este checkpoint:** `b42746f618f4fabc6198349a055cc841c0329c21`; commit `docs(m7): registrar EPC y expectativa de QA`. El blob de `checkpoint.md` seguía siendo `1e26bdae115eff0c5ce496d9b31f121226b0c9d3`, sin actualizarse en ese commit; se corrige ahora la continuidad documental.
-- **Plan operativo:** la migración documental precede a la verificación de imágenes módulo por módulo. M7 se encuentra en la etapa de verificación de imágenes posterior a la migración registrada; no se reinicia la migración ni se modifica código durante esta auditoría.
-- **Fuentes PDF:** páginas 63–74 renderizadas e inspeccionadas mediante `fetch_file(encoding="base64")`; hashes y método reproducible registrados en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
-- **Evidencia adicional:** M7-IMG-003 confirmado (EPC gráfico no referenciado en M7 aunque `EPC_CHECK.png` existe); M7-IMG-005 agregado por posible triángulo amarillo omitido en p.70. Fotografía del cable mecánico y diagrama de relé de p.70 identificados en sus recursos web.
-- **Limitación:** no se obtuvo captura renderizada del sitio en escritorio/móvil ni render Word en esta sesión; no se declara paridad visual completa. Las dimensiones de presentación y los viewports de esta comparación quedan no disponibles.
-- **Estado de M7:** cotejo de las 52 imágenes aún parcial; QR: cinco contextos convertidos y un reproductor Sleep Mode preexistente, cuatro IDs únicos; reproducción real Play/audio/video pendiente Beta.
-- **Siguiente paso:** completar el mapeo individual de imágenes e iconos restantes de M7, conseguir capturas renderizadas de la web y cotejar el DOCX aplicable; registrar los hallazgos sin corregir el manual. Después continuar M8.
-- **Rama protegida `main`:** sin modificaciones.
-
-
-## Continuidad de cotejo individual M7 — evidencia adicional (2026-12-08)
-
-- Se confirmaron a nivel de archivo correspondencias para el esquema de relé p.63; fusilera Kia y cableado p.64; foto de arnés p.65; tablas Ford Territory p.67; cable mecánico/diagrama de relé p.70; fusilera y Kill Switch p.71; arnés Yamaha p.72; conector p.73; fusilera Honda Africa Twin p.74. Detalle y SHA en la auditoría única M7.
-- Nuevos candidatos sujetos a cotejo DOCX: M7-IMG-006 (dos figuras de fusilera Volvo, p.63); M7-IMG-007 (fotografía de fusilera con relés, p.68); M7-IMG-008 (bobina de alta Italika Z125, p.74).
-- La imagen web Italika DM150/ahogador no es equivalente a la figura de bobina Z125. No sustituir ni generalizar por similitud de marca.
-- M7 permanece abierto: falta confirmar los candidatos con DOCX Parte V, capturar la vista web en escritorio/móvil y completar el mapeo de las imágenes restantes. No se modificó contenido productivo.
-
-
-## Verificación de continuidad de sesión — 2026-12-08
-
-- Rama comprobada: `redesign/manual-ux-2026-11-30`; HEAD al inicio: `30f02df1b90f7fd6e43e475f5193aeefb084797b`.
-- Commit HEAD: `docs(m7): registrar cotejo de fuentes y figuras faltantes` (2026-12-08T13:33:17Z). La rama existe y el acceso de escritura está disponible.
-- Se releyeron las normas vigentes `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`, `README.txt`, el checkpoint, el plan rector, el registro de bloqueos, el registro maestro, la lista Beta y la auditoría M7.
-- Se confirma que la actividad documentada más reciente sigue siendo la auditoría M7. No se modificó `main`, ni contenido productivo, HTML, CSS, JavaScript o recursos.
-- Se confirma que `Manual Borrador_parte V.docx` existe en `documentos/fuentes/` (blob `74d3f58116a5b4f46ab42037edec2c91a651e80c`). La comparación visual DOCX y las capturas renderizadas de la web no se pudieron realizar en esta sesión; no se declara paridad ni cierre de M7.
-- Se consultaron los artefactos de QA existentes sin descargar el artefacto visual de 387 MB, de acuerdo con la norma de gestión de memoria. La evidencia anterior de Chromium sigue siendo válida para sus comprobaciones, pero no sustituye las capturas requeridas para cotejo visual.
-- Hallazgos M7 abiertos: M7-IMG-001/002/003/005; candidatos pendientes de confirmar con DOCX: M7-IMG-006/007/008. M7-IMG-004 documenta expectativa obsoleta del test. La auditoría única conserva los detalles.
-- Próximo paso: obtener/renderizar la Parte V DOCX y capturas reales de M7 en escritorio y móvil; completar el cotejo individual y registrar solo diferencias respaldadas. Mantener la auditoría como observación y registro, sin corregir el manual. Continuar con M8 únicamente cuando se complete la etapa M7 conforme a las normas.
-- `main`: sin modificaciones.
-
-
-## Registro de impedimento de evidencia M7 — 2026-12-08
-
-- Se agrega BLK-011 al registro acumulativo: en esta sesión no se logró materializar el DOCX Parte V ni obtener capturas web reales. La descarga directa falló por resolución DNS; el artefacto QA visual disponible ocupa 387,414,984 bytes y no se descargó. El artefacto pequeño recuperado corresponde a M1, no a M7.
-- No se declara paridad visual ni cierre de M7. M7-IMG-006/007/008 continúan como candidatos pendientes de cotejo Word; M7-IMG-001/002/003/005 permanecen abiertos conforme a la auditoría.
-- Próximo paso: materializar/renderizar Parte V mediante el procedimiento BLK-001, obtener capturas reales del sitio en escritorio y móvil, completar cotejo M7 y luego avanzar M8. No modificar el manual durante la auditoría.
-- HEAD al inicio de este registro: `2a0e78b310bcc13d927f705144ad67c05478adb0`; rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
-
-
-## Rectificación de fuente prioritaria para M7 — 2026-12-08
-
-- Se localizó `documentos/fuentes/manual/manual.html` (blob `c2727b9ef46d6fd9f78c4e6ebd6eac3185fbc035`, 920,066 bytes): HTML del mismo manual PDF. Contiene las páginas fuente 63–74 con imágenes de página `manual063.png`–`manual074.png` y texto extraído/posicionado.
-- Esta fuente HTML es la primera referencia para cotejar información, orden y distribución de figuras de M7. No se requiere renderizar PDF/Word cuando el HTML contiene la información. Consultar los originales solo ante ausencia, contradicción o necesidad de validar procedencia.
-- El Manual web conserva su propia estructura, navegación, animaciones y funciones. No se exige copiar la maquetación del HTML fuente; se cotejan contenido, identidad/contexto/orden de figuras y relación con el texto.
-- BLK-011 queda superado como bloqueo de acceso a la fuente. La auditoría M7 continúa abierta por el cotejo detallado; M7-IMG-006/007/008 deben verificarse primero contra el HTML fuente.
-- El análisis textual preliminar de páginas 63–74 no es prueba de paridad ni constituye hallazgos por sí solo.
-- Próximo paso: cotejar directamente cada sección y figura del HTML fuente con M7, actualizar la matriz de cobertura y registrar solo diferencias comprobadas. Mantener la fase como auditoría sin cambios productivos.
-- La rama protegida main permanece intacta.
-
-
-## Resultado de cotejo directo HTML fuente — M7-IMG-006/007/008 — 2026-12-08
-
-- El cotejo de `documentos/fuentes/manual/manual.html` con `modulos/modulo7.html` confirma tres brechas gráficas: dos figuras de fusilera Volvo en p.63 (M7-IMG-006), fotografía vertical de fusilera con varios relés en p.68 (M7-IMG-007) y figura compuesta de bobina de alta Italika Z125 en p.74 (M7-IMG-008).
-- No se identifican Volvo ni Z125 entre las imágenes/contenido del M7 web; las imágenes de otras marcas/modelos no son equivalentes. La imagen de Italika DM150/ahogador no sustituye la Z125.
-- Estos tres hallazgos dejan de estar pendientes de cotejo DOCX y pasan a ser brechas fuente confirmadas. La ubicación final y cobertura textual deben registrarse al completar la matriz de migración.
-- M7 permanece en auditoría; no se realizaron cambios de código, imágenes ni contenido productivo.
-
-
-## Continuidad M7 — cotejo semántico de páginas 63–74 (2026-12-08)
-
-- **Fuente prioritaria:** `documentos/fuentes/manual/manual.html`; se inspeccionó el texto extraído de las páginas 63, 68 y 74 y se contrastó con el bloque actual de `modulos/modulo7.html`.
-- **M7-IMG-006:** contexto funcional precisado en 7.5, corte a bomba de combustible / localización del fusible o relé. Las dos figuras Volvo de p.63 siguen ausentes; revisar selección histórica antes de migrar.
-- **M7-IMG-007:** contexto funcional precisado en corte de ignición, comparación «Relay vs Fusible» y bobina del relé. La fotografía vertical de fusilera de p.68 sigue ausente.
-- **M7-IMG-008:** se confirma brecha de texto además de imagen. La fuente p.74 incluye una subsección independiente «Corte a la alimentación de la bobina de alta»; M7 solo contiene una mención general a señal AC dentro del bloque de ahogador (Shock), sin conservar todo el procedimiento ni la figura Italika Z125. Registrar como brecha de migración de texto e imagen.
-- **Iconografía:** locks/unlocks y testigo de motor sí tienen referencias gráficas; EPC solo aparece como texto y no tiene imagen independiente entre las 52 referencias.
-- **Estado:** auditoría en curso; no se modificó código, contenido productivo ni recursos. Próximo paso: cotejar el resto de las figuras y los contenidos de las páginas fuente restantes de M7, después validar presentación responsive.
-
-
-
-## Auditoría de cobertura de imágenes M7 — páginas fuente 63–74 (2026-12-08)
-
-- Se completó la inspección visual de las doce páginas fuente `manual063.png`–`manual074.png` enlazadas desde `documentos/fuentes/manual/manual.html`; se agregó matriz de cobertura y contexto en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
-- Hallazgos confirmados: M7-IMG-006 (dos figuras Volvo ausentes), M7-IMG-007 (fotografía de fusilera con relés ausente), M7-IMG-008 (figura y subsección Italika Z125 ausentes) y M7-IMG-009 (composición Ford Territory dividida en dos WEBP y mal distribuida).
-- La composición Ford correcta existe como `assets/images/ford-territory-2025-rele-encendido-ry02.png`, SHA `ced0b044cff9eb331ade7944ece423d838bee1c5`; contiene RY02, F29 y el esquema de ubicación en una sola figura. Corrección solicitada, aún no aplicada.
-- Correspondencias de fuente de páginas 64–66 y 70–74 identificadas a nivel de recurso; ubicación, escala y secuencia renderizadas requieren captura web.
-- Se revisó el run Chromium 48062029944: job responsive FAIL (149 ejecuciones, 99 incidencias globales); el informe previo registra en M7 52 imágenes cargadas, sin roturas/alt ausentes/overflow global en ocho anchos, pero dos galerías horizontales extensas y filas desalineadas, además del icono rojo deformado.
-- No se descargó el artefacto visual de 387 MB. Por tanto, no se declara cierre de QA visual renderizado ni paridad completa. La auditoría fuente 63–74 sí queda inspeccionada; la fase M7 continúa hasta obtener y revisar capturas de escritorio/móvil y verificar correcciones.
-- HEAD de inicio de esta continuidad: 36e636722c033d6b1a69974cbc31d5960e829e58. Commit de carga de usuario preservado; `main` permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 y no se modifica.
-- Próximo paso: completar la inspección visual renderizada de M7 con evidencia focalizada de capturas, corregir los hallazgos aprobados en fase de implementación y repetir QA responsive de las áreas afectadas. No avanzar a M8 hasta cerrar M7.
-
-
-## Continuidad de sesión y verificación de evidencia renderizada — 2026-12-08
-
-- **HEAD verificado de la rama:** `9479ebb5d976665d2aa4d666c9b6ab9aec33c648` (`docs(m7): completar matriz visual de fuentes y registrar hallazgo Ford`). La comparación `ad23f5d...HEAD` confirma dos commits posteriores al punto de continuidad previo; la comparación `9479ebb...redesign/manual-ux-2026-11-30` devuelve identical. Rama de trabajo confirmada; no se escribirá en `main`.
-- **Normativa y contexto:** se consultaron las normas `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`, el plan general, el registro maestro, el checkpoint, la auditoría M7 y el README disponible. En esta rama existe `README.txt`; `README.md` no se encontró en la raíz.
-- **Auditoría fuente M7:** la matriz de páginas 63–74 y los hallazgos M7-IMG-001/002/003/005/006/007/008/009 están registrados en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`. La revisión de fuentes queda completa; la QA visual renderizada no está cerrada.
-- **Evidencia Chromium disponible:** run `48062029944`, sobre commit `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`, no sobre el HEAD actual. El job `chromium-responsive` terminó FAIL (149 ejecuciones, 99 incidencias globales); sus logs confirman la publicación de 151 archivos en `qa-visual-manual-336` (387,414,984 bytes). Los informes previos describen para M7 ocho viewports, 52 imágenes cargadas, cero rotas, cero alt ausentes y cero overflow global, pero galerías horizontales extensas y triángulo rojo deformado. No se descargó el ZIP masivo ni se atribuyó ese resultado al HEAD actual.
-- **Alternativa de captura local intentada:** se intentó clonar la rama para abrir M7 en Chromium local; la conexión a `github.com` falló por resolución DNS (`Could not resolve host`). No se obtuvieron capturas web renderizadas de escritorio/móvil. La inspección estática del HTML no sustituye esa evidencia.
-- **Alcance de esta continuidad:** solo lectura, verificación de GitHub y diagnóstico de acceso a evidencia. Sin cambios en HTML, CSS, JavaScript, imágenes ni otros recursos productivos. Sin modificación de `main`.
-- **Siguiente paso obligatorio:** conseguir capturas renderizadas focalizadas de M7 en escritorio y móvil sobre el HEAD vigente (mediante un artefacto selectivo/ligero o una sesión de navegador disponible), cotejar ubicación, proporción, dimensiones, orden, alineación y relación con el texto; después pasar a la fase de corrección autorizada para los hallazgos confirmados y repetir QA focalizado. Mantener M7 abierto y no avanzar a M8 hasta completar el cierre visual.
-
-
-## QA focalizado M7 — extracción de medios del Word fuente (2026-12-08)
-
-- Se añadió al workflow `.github/workflows/qa-visual-manual.yml` el job `m7-source-media-extract`, que extrae `word/media/*` de `documentos/fuentes/Manual Borrador_parte VII.docx` y publica un artefacto pequeño con índice SHA-256. Commit de workflow: `259e953c74d52a0df80c6f4dda2a068fb0485e88`.
-- La fuente DOCX existe en la rama; blob SHA `a1804cb21d53d25f32bb5affb9dc0c79935a5c12` (base64 consultado, 16,507,141 caracteres). El método evita descargar el artefacto general de QA visual.
-- Se debe comprobar el YAML final y el nombre interpolado del artefacto en la siguiente actualización; después revisar los medios extraídos y localizar los recursos originales de Volvo, fusilera y Z125. No se han añadido imágenes sustitutas ni se han modificado recursos productivos.
-- M7 permanece abierto hasta completar la cobertura de fuente, correcciones aprobadas y verificación renderizada focalizada.
-
-- Ajuste posterior: se corrigió la expresión `${{ github.run_number }}` del nombre de artefacto para evitar que quedara escapada como texto literal. Commit: `9b169f767804f80dd1ac3d8f335727477fbb2053`. El siguiente paso es comprobar que el push generó el job y descargar únicamente el artefacto `m7-source-media-*`.
-
-- **BLK-012 — extracción DOCX con CRC defectuoso (PARCIAL):** el job `m7-source-media-extract` falló al leer `word/media/image3.png` con `BadZipFile: Bad CRC-32`. Se ajustó el extractor para omitir la verificación CRC de `ZipExtFile`, registrar el CRC esperado y SHA-256 de cada archivo, aislar errores por medio y exigir validación independiente de imagen. Commit del ajuste: `9555b4e3335aafe6398f19c76826708f02828a2c`. No se considerará válido ningún medio solo por haberse extraído.
-
-- **Resultado extracción preliminar:** el DOCX `Manual Borrador_parte VII.docx` produjo 23 imágenes válidas como archivos decodificables, pero la inspección de la hoja de contacto confirmó que corresponden a dashcam/arneses y no a las figuras M7 buscadas. No se incorporó ninguna. Artefacto `m7-source-media-341`, ID `16177525770` (11.98 MB). Se amplió el job para escanear todas las Partes Word I–VII por texto y extraer solo los medios de las fuentes que contengan Volvo, Z125, bobina de alta, fusilera o relay de ignición. Commit: `8aa6f484644b0af25d84ba8dc98de4a883f84a93`.
-
-- **Correcciones M7 implementadas:** se reemplazaron las dos figuras WEBP separadas de Ford Territory por una sola composición PNG `ford-territory-2025-rele-encendido-ry02.png` en el contexto conjunto RY02/F29, antes de la fotografía física de la fusilera. Se incorporó el recurso existente `EPC_CHECK.png` inline junto a la mención EPC y se asignó una clase específica al triángulo rojo para corregir su proporción sin cambiar la regla global. Commit: `bec121369db851a818a5e85237dcdb4b0989127a`. Pendiente inspección renderizada focalizada.
-
-- **Corrección responsive M7:** `assets/js/image-layout.js` ya no convierte grupos consecutivos `.m7-source-figure` en galerías horizontales con scroll. Cada figura se conserva como bloque independiente, en su orden DOM, con proporción y flujo vertical; no se agrupan imágenes independientes ni se crea el aviso de desplazamiento horizontal. Commit: `e6c6b37633502740d2f861ee8117a787757f6220`. Pendiente validación renderizada en móvil/escritorio.
-
-- **Estilo de iconografía M7:** se añadió `.warning-icon--m7` con altura natural y proporción del PNG (1798:1963), y `.m7-inline-indicator` para alinear EPC en la línea de texto sin aplicar los márgenes/visualización globales de imágenes. Commit: `993d2bdf79af41cabcc74397ee758da3acb373f0`. Pendiente inspección real en navegador.
-
-- **Extracción ampliada y acotada:** el escaneo de las siete Partes Word encontró coincidencias relevantes en Parte V (`relay de ignición`) y Parte VI (`bobina de alta`); las Partes III/IV/VII solo coincidieron con el término genérico `fusilera`. El primer artefacto de 97.9 MB se conserva como evidencia de diagnóstico, pero no se descargará por su tamaño. Se restringió la siguiente extracción a `Volvo`, `Z125`, `bobina de alta` y `relay de ignición` para evitar medios ajenos. Commit: `c40eaa16b95a5ff8fc8401ce85ed60fcc15ef4f7`.
-
-- Se agregó el job `m7-rendered-evidence` a `.github/workflows/qa-visual-manual.yml`. Captura el M7 desplegado en viewports 390×844 y 1440×1000, expande los apartados, espera la carga de imágenes y registra dimensiones, alt, roturas, overflow, secuencias M7, triángulo rojo e icono EPC. Artefacto selectivo `qa-rendered-m7-*`, sin descargar el ZIP global. Commit: `7b326f8915fcfddb315847f30ffecba8c8ff07d0`.
-
-- **Corrección de falso fallo QA M7 (BLK-010):** `scripts/qa/visual-manual.cjs` ahora comprueba los seis contextos iframe documentados, preserva sus títulos y orden, y valida los cuatro IDs únicos; los contextos repetidos de Sleep Mode y Yamaha no se cuentan como IDs adicionales ni se eliminan. Commit: `11ea963e38b15c2798884fcaf55dee61cb26f263`.
-
-- **Fuentes visuales recuperadas:** inspección directa de `manual063.png`, `manual068.png` y `manual074.png` confirmó: p.63 contiene la foto/leyenda Volvo y una figura de distribución Volvo; p.68 contiene la fotografía vertical de fusilera con relés; p.74 contiene la composición Italika Z125. La Parte V DOCX aporta `image6.png` (Volvo), `image17.png` (fusilera p.68); Parte VI aporta `image1.png` (Z125). Se agregó al extractor un recorte focalizado de la figura de distribución Volvo desde la página fuente 63, conservando la imagen de origen y registrando dimensiones esperadas 918×1188. Commit: `ad791daae6524fc20aa6177288bd47ff701b70c9`.
-
-- Se preparó el job `m7-source-media-extract` para incorporar en un único commit controlado los cuatro recursos fuente recuperados, las inserciones M7 y las actualizaciones de auditoría/changelog/checkpoint. El job tiene permiso `contents: write` limitado a ese job, hace checkout explícito de `redesign/manual-ux-2026-11-30` y empuja únicamente a esa rama; `main` no es destino. Commit de workflow: `b52f9094802db5ec9bae1fecd3eea3224463ad67`. La ejecución y el SHA del commit generado deben verificarse antes de dar por incorporados los recursos.
-
-- Se corrigió el salto de línea usado por el script de inserción Volvo en el job de incorporación: el HTML recibirá un salto real y no los caracteres literales `\\n`. Commit: `847dbf01d340eefc2e39930234bb80f137714355`.
-
-
-## Recuperación de figuras fuente y brechas de contenido M7 — 2026-12-08
-
-- Se incorporaron cuatro recursos recuperados de las fuentes: fotografía/leyenda Volvo (Parte V `image6.png`), distribución Volvo recortada de la página fuente 63, fotografía de fusilera con relés (Parte V `image17.png`) y composición de bobina de alta Italika Z125 (Parte VI `image1.png`).
-- M7 incluye ahora el ejemplo Volvo en la localización de fusibles/relés de bomba, la fotografía de fusilera en «Relé frente a fusible» y una subsección independiente «Corte a la alimentación de la bobina de alta (Italika Z125)», con la advertencia de compatibilidad para motocross 2T.
-- Los recursos se extraen del DOCX con validación CRC omitida por corrupción parcial del paquete; las imágenes seleccionadas se decodifican y se revisan visualmente antes de su incorporación. La figura de distribución Volvo se recorta de `manual063.png` conservando la composición original.
-- El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.
-
-
-
-
-- **Corrección de formato tras la incorporación automática:** se eliminó la secuencia literal `\\n` que quedó entre la figura Kia y el título «Ejemplo Volvo»; ahora existe un salto de línea HTML normal. Commit: `6b4daa6a042aae6a95ebc4f5f0a21b9cfc16ebec`.
-
-
-
-
-- **QA renderizado inicial (run 347):** el navegador devolvió HTTP 200 en móvil 390×844 y escritorio 1440×1000, 52 imágenes cargadas, 0 rotas, 0 overflow, 0 secuencias horizontales M7, triángulo rojo 34×37 px (proporción corregida) e icono EPC 19×19 px. El job falló únicamente porque el test trató el `alt=""` intencional del icono decorativo `warning_icon1.png` como alt ausente. Se corrigió la regla: solo se considera faltante el atributo `alt` inexistente; un alt vacío es válido para imagen decorativa.
-- Se amplió el job focalizado para comprobar además la composición Ford única, ausencia de WEBP antiguos, dos figuras Volvo, foto de fusilera, imagen Z125, EPC cargado y diferencia de proporción del triángulo ≤0.02. Se añadió guard de idempotencia al job de incorporación para evitar commits duplicados. Commit del workflow: `76b9e94287d0c27d6c31379ed6919148bf7754bc`.
-- Se detectó una segunda ejecución del job de incorporación que añadió una repetición de los registros de gestión (commit `d15895c`); se depurarán las entradas duplicadas en la siguiente actualización de auditoría/checkpoint. No se duplicaron los recursos ni las inserciones HTML.
-
-- Se depuró la auditoría M7 para conservar una sola sección «Implementación de brechas de fuente M7»; se eliminaron dos repeticiones generadas por la ejecución duplicada del job. Commit: `0c3a9391cc6fc78bc3e53f456dc6c1ac10dc47ba`.
-
-- Se depuró `documentos/gestion/CHANGESLOGS.md` para conservar una sola entrada de recuperación de figuras fuente y contenido M7. Commit: `dca91b2f4e81ee32acaef6eeaab615253b0cf0c5`.
-
-- **QA renderizado run 353:** móvil 390×844 y escritorio 1440×1000: HTTP 200, 57 imágenes cargadas, 0 rotas, 0 overflow horizontal, 0 galerías M7, triángulo rojo 34×37 px con error de proporción 0.00027, EPC 19×19 px y cargado, Ford composición única y sin WEBP antiguos, foto de fusilera 1 y Z125 1. El job falló por una expresión regular sobreescapada que reportó 0 figuras Volvo pese a que ambas rutas están en el DOM y cargan; se corrigió la expresión y se añadieron coordenadas/medidas por figura al informe. Commit: `f44d419f049b95a2733c3f231d8f8202e6c7c452`.
-
-- **Ajuste editorial tras inspección de capturas M7:** la primera captura ubicó Z125 dentro de la lista de métodos, con sangría y bajo el encabezado de Yamaha WR155. Se convirtió en subsección independiente «Italika Z125 — corte a la bobina de alta», fuera de la lista, y se añadió el diagrama de configuración de relé de la fuente. La nota amarilla queda al final de la subsección. Commit: `96d86b2ea275f36750291b6718b81ab6021a3991`. Repetir captura focalizada para certificar posición final.
-
-- **Orden de fuentes M7 y EPC:** se reubicó «Ejemplo Volvo» antes de «Ejemplo Kia» para respetar la secuencia de las páginas fuente 63→64. Se añadió el segundo EPC inline junto al testigo de avería del motor, conservando la primera aparición en el texto de comportamiento de la bomba. Commit: `0eaedd4473cb6cf5e9fad6336036cfc6532fe4a0`.
-
-- Se reforzó el job focalizado para validar dos apariciones EPC, el orden Volvo→Kia y que la subsección Italika Z125 tenga encabezado propio y no permanezca anidada en una lista. Commit: `7bf1f1a7d4d6635785d9fc5b4d1c7d03edc87ba4`.
-
-- **M7-IMG-007 — deduplicación de imagen:** se confirmó por comparación visual que la fotografía fuente p.68 es la misma composición que `ford-territory-2025-fusilera-fisica.webp` (755×947 px), ya presente en el ejemplo Ford. Se reutiliza el mismo recurso en el contexto «Relé frente a fusible», con clase de ubicación propia y caption que identifica Ford Territory 2025; no se mantiene una segunda copia PNG idéntica. Commit: `0e78c777c1d6bfc4effdc21d3fff8a3f0dc339d9`.
-
-- Se eliminó el PNG duplicado `m7_fusilera_reles_foto_fuente.png`; la ubicación p.68 reutiliza la fotografía existente del Ford Territory 2025, manteniendo una sola fuente de imagen. Commit: `654373741de17a347533bfec8799eb95dfc7fe7e`.
-
-- Se ajustó el job de incorporación/QA para no volver a crear la copia PNG de la fotografía p.68 y para contar el elemento por su clase de ubicación `.m7-relay-fuse-photo`. Commit: `f3d0fa17b24e3722409b8d87aa1926ac3feb1cf5`.
-
-- **Calidad de imagen Volvo:** la captura de escritorio mostró que el recorte de distribución (432×252 px) se ampliaba a casi 988 px. Se añadió la clase `.m7-volvo-distribution` para limitarlo a su ancho nativo en escritorio y al ancho disponible en móvil, evitando ampliación borrosa. Commit: `b7b8cb4823e80818fefd41f145650411f154b27a`.
-
-- Se añadió la regla CSS `.m7-volvo-distribution img` con `max-width:432px`; el diagrama se reduce en móvil según el contenedor y conserva su resolución nativa en escritorio. Commit: `76f2d64552f843f0c607a51e56444bcfa790db84`.
-
-- **Limpieza de QA:** retirado el job temporal `m7-source-media-extract` y su permiso `contents: write` tras recuperar e incorporar los recursos. El job permanente `m7-rendered-evidence` conserva capturas focalizadas y ahora mide dimensiones renderizadas/nativas; valida que el diagrama Volvo (432 px nativos) no se amplíe en escritorio. Commit: `af92161185ffbd8e4e532a357c5afc6474a8f34a`.
-
-- **Matriz responsive M7:** se amplió el job focalizado de dos viewports a los ocho anchos normativos 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Se mantienen capturas completas solo en 390 y 1440 para controlar el tamaño del artefacto; las ocho anchuras ejecutan las mismas aserciones de carga, overflow, figuras, iconos y proporciones. Commit: `5cfa28b6a80105db44ab7ab90430835ce358bbb8`.
-
-
-## Cambio de prioridad: implementación de contenido antes de auditoría visual — 2026-12-08
-
-- **Instrucción vigente del responsable:** suspender el avance de la auditoría visual global y priorizar la incorporación del contenido fuente faltante y las tareas de implementación pendientes. La auditoría visual comparativa se conserva como última fase del plan general; no debe desplazar la migración de contenido.
-- **HEAD verificado al iniciar esta fase:** `00f041cd43c7751d5d8d9841ed584202c71cb1be`, rama `redesign/manual-ux-2026-11-30`. `main` permanece protegida y no se modifica.
-- **Estado de M7 contenido:** el HEAD actual ya contiene las inserciones de Volvo, la composición Ford Territory única, EPC y la subsección independiente Italika Z125; estas son incorporaciones de contenido/medios, no una declaración de cierre de QA visual.
-- **Siguiente bloque de contenido:** MAN-UX-CONT-089, cotejo de densidad/cobertura fuente en M6/M8/M9/M10. No ampliar por inferencia: cada inserción debe estar respaldada por una fuente concreta.
-- **Brecha fuente confirmada para M9:** páginas 75–76 de `documentos/fuentes/manual/manual.html` contienen criterios no reflejados completamente en `modulos/modulo9.html`: restricción de bloqueo cuando el sistema de accesorios supera 36 V; evaluación separada del servicio de ubicación con circuito compatible de 12–36 V; limitación de bloqueo para determinadas arquitecturas de alta gama; y advertencia de no asumir que una línea aparentemente asociada al encendido es un punto de bloqueo válido. La ficha del dispositivo y el procedimiento OEM deben prevalecer para confirmar compatibilidad.
-- **Respaldo de producción previo a la edición M9:** `modulos/modulo9.html`, blob SHA `7f52b43672d498732fcb455256e4c277bb566302`; actualización aplicada en el commit `ecbddc360c92a58f671f327a2a0ecea617f49fc8`.
-- **Alcance excluido en esta fase:** capturas, QA visual comparativo, ajustes de imagen y cierre de M7. Se retomarán después de completar contenido y las tareas de implementación priorizadas.
-- **Próximo paso inmediato:** completar la cobertura textual M9 con los criterios omitidos de las páginas 75–76, registrar la auditoría de contenido, el plan y el changelog en el mismo commit de implementación; después continuar el cotejo fuente de M6/M8/M10.
-
-
-## MAN-UX-CONT-089 — implementación de contenido M9 (2026-12-08)
-
-- Se completó el cotejo textual de M9 §9.1 con `documentos/fuentes/manual/manual.html`, sección fuente 6.5.6, páginas 75–76.
-- Se incorporaron las restricciones para bloqueo remoto en sistemas de accesorios superiores a 36 V, el criterio condicionado de ubicación GPS con circuito compatible de 12–36 V, las cautelas para arquitecturas de alta gama y el límite de no asumir una línea de ignición aparente como punto de bloqueo.
-- Se añadió validación explícita de la ficha del GPS y del procedimiento OEM; el rango 12–36 V no se presenta como compatibilidad automática y no se recomienda conexión directa genérica a batería.
-- Archivos: `modulos/modulo9.html`, `documentos/gestion/Auditoria_MAN-UX-CONT-089_M9.md`, `documentos/gestion/Plan_MAN-UX-CONT-089_M9.md`, `documentos/gestion/CHANGESLOGS.md`.
-- Revisión estática del contenido y del bloque HTML; sin ejecución de navegador ni QA responsive. No se realizó auditoría visual.
-- **Siguiente bloque:** cotejar cobertura de M6, M8 y M10 con sus fuentes, continuar incorporando omisiones confirmadas y posponer auditoría visual global hasta concluir contenido y las tareas de implementación priorizadas.
-- Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
-
-
-## MAN-UX-CONT-089 — implementación de contenido M8 (2026-12-08)
-
-- Se cotejaron las páginas 109–115 de `documentos/fuentes/manual/manual.html` con M8. El módulo ya contenía los principales bloques de revisión por falla; no se duplicaron.
-- Se añadieron dos causas fuente que faltaban explícitamente en el apartado de no-arranque: terminales de relé defectuosas y circuito expuesto/corto a tierra por aislamiento dañado o contacto con chasis.
-- La redacción limita la actuación a reconocer la condición, suspender la prueba y derivar a personal autorizado; no agrega puentes, pinouts ni reparaciones exploratorias.
-- Auditoría: `Auditoria_MAN-UX-CONT-089_M8.md`; plan: `Plan_MAN-UX-CONT-089_M8.md`.
-- Revisión estática realizada; sin navegador ni QA visual. La auditoría visual global continúa pospuesta.
-- **Siguiente bloque:** continuar cotejo de M6 y M10 contra las fuentes específicas disponibles; no ampliar por inferencia.
-- Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
-
-
-## Implementación de contenido inicial y glosario — 2026-12-08
-
-- Se reorganizó el bloque 1.1 de presaberes en una secuencia pedagógica: definición de GPS/GNSS, diferencia entre navegación integrada y GPS Tracker, flujo GNSS–red celular–plataforma, LBS/A-GPS e identificadores, y funciones de rastreo.
-- Se incorporaron los tipos de encendido solicitados: llave física, arranque por pedal/crank en motocicletas, botón PST/Push-Start/Keyless/Smart Key y Hands-Free Start. Se distinguió el arranque por botón del sistema manos libres y se mantuvo la condición de seguir el procedimiento del fabricante.
-- Se añadió al glosario Unidad PRO/ST-907, Dashcam JC371, unidad recuperada, unidad obsoleta, custodia por cliente, custodia por Tracklink, Roadlink, Transtack y Roadlink Pro. Para Roadlink y Transtack se evita inventar el alcance funcional; se remite a la orden y documentación vigente. Roadlink Pro especifica la instalación de unidad principal + ST-907 en ubicaciones ocultas distintas.
-- Precisión técnica aplicada al contexto hondureño: se distingue el posicionamiento GNSS por satélites de la transmisión por red celular; LBS se describe como estimación aproximada cuando el equipo lo soporta. No se afirma que las antenas celulares sustituyan universalmente al GNSS.
-- Alcance: modificación de modulos/modulo1.html; no se ha ejecutado todavía una prueba de renderizado. Las siguientes implementaciones deben abordar la jerarquía de Fundamentos de Electrónica Vehicular, las fichas de capacidades/periféricos del módulo 2 y la estructura/acordeones del módulo 3.
-
-
-## Implementación de clasificación y periféricos M2 — 2026-12-08
-
-- Se amplió y reorganizó «Clasificación y capacidades» en categorías diferenciadas: localización y seguimiento, telemetría y sensores, funciones de control y seguridad, y comunicación/audio.
-- Apertura de puertas se trasladó al concepto de telemetría/sensores como estado de puertas; apertura remota de seguros quedó separada como función de control. Botón SOS e inmovilizador/paro de motor tienen sus propias definiciones.
-- La figura m1_modelos_de_gps_y_sus_funciones_7.png dejó de presentarse como imagen grande independiente y ahora se usa como icono inline del concepto GND/masa/negativo en el Pin 6.
-- Se retiró literalmente la frase indicada por el responsable en el apartado del buzzer. Se conserva el resto de la referencia fuente sin esa coletilla.
-- Las galerías de periféricos M2 se configuraron en una sola columna para apilar figuras y evitar que la composición genere desplazamiento horizontal por imágenes lado a lado.
-- Revisión estática de las modificaciones; no se ejecutó todavía navegador ni prueba responsive.
-
-
-## Reorganización de Fundamentos de Electrónica Vehicular — 2026-12-08
-
-- Se retiró del inicio del apartado 1.2 la repetición de magnitudes eléctricas y conceptos elementales (voltaje, corriente, potencia, Ley de Ohm y clasificación básica de señales), ya que el usuario indicó que estos conocimientos deben ser presaberes y no el contenido central de esta sección.
-- Se reorganizó la jerarquía para comenzar por la arquitectura y el recorrido de la energía; después batería, sistema de carga, chasis/masa, distribución y protección, relés, tipos de alimentación/señales y ubicación de componentes.
-- Se amplió la explicación de sistemas nominales de 12 V y 24 V sin presentar una tensión de operación universal.
-- Se explicó que, en la mayoría de los vehículos con negativo a chasis, la carrocería/chasis forman parte del retorno eléctrico común hacia el borne negativo; se conserva la advertencia de que no cualquier metal es un punto de masa válido.
-- Se explicó el flujo desde el positivo de batería, protecciones principales y distribución, pasando por los consumidores y el retorno a negativo.
-- Revisión estática de la estructura y texto; sin renderizado ni prueba de navegador.
-
-
-## MAN-UX-CONT-089 — implementación de contenido M6 (2026-12-08)
-
-- Se cotejaron M6 §§6.6–6.7 con `documentos/fuentes/manual/manual.html`, páginas 104 y 108.
-- Se añadió el método condicional de localización mediante el botón de pánico instalado y el recorrido visible del cableado hasta el arnés principal; no se instruye manipular conductores ni seguir colores.
-- Se precisó el umbral de reactivación de un mes o más, la preferencia REC para unidades descontinuadas, la excepción de unidad nueva y el reemplazo autorizado de una unidad vigente por REC cuando no hay tiempo suficiente para reprogramar.
-- La figura fuente de localización permanece pendiente: image25–42 de Parte VI son candidatos y no se confirmó el recurso exacto/derechos; no se añadió un sustituto.
-- Auditoría: `Auditoria_MAN-UX-CONT-089_M6.md`; plan: `Plan_MAN-UX-CONT-089_M6.md`.
-- Revisión estática completada; sin navegador ni auditoría visual.
-- **Siguiente bloque:** revisar M10 contra fuentes OEM y continuar con tareas independientes del registro maestro. La auditoría visual global permanece para el final.
-- Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
-
-
-## Implementación de estructura y navegación M3 — 2026-12-08
-
-- Se separaron los formularios de recepción y el registro de la Orden de Trabajo en dos acordeones propios dentro del contenido de M3.
-- Se sustituyó el resumen lineal del proceso por un mapa conceptual responsive de seis etapas: recepción, documentación, preparación, instalación, verificación y cierre.
-- Se reubicó la nota de seguridad para transmisión manual desde el bloque de materiales hacia el procedimiento de encendido, donde corresponde al contexto de las pruebas.
-- Se ajustó la navegación por anclas para abrir todos los acordeones antecesores, incluidos paneles anidados, no solo el panel más cercano.
-- Se añadió persistencia de contexto del panel lateral mediante sessionStorage: conserva la posición de desplazamiento y el último tema seleccionado entre visitas y navegación entre módulos. Si el almacenamiento está bloqueado, la navegación sigue operativa.
-- Se conserva el comportamiento de apertura progresiva de acordeones existente en main.js.
-- Revisión estática del HTML, JavaScript y CSS; no se ejecutó navegador ni prueba responsive.
-
-
-## QA-VIS-016-M4/M5 — corrección de afirmaciones sin respaldo (2026-12-08)
-
-- M4: se retiró la etiqueta «Norma Técnica» para Western Union y se sustituyó por un criterio de selección dependiente de la aplicación y del procedimiento aprobado.
-- M5: se retiraron las medidas 5.5/7/10 mm y la asociación a Ford Escape 2008–2012 por falta de respaldo verificable en las fuentes consultadas; se conserva la selección por tamaño real de fijación y documentación del vehículo.
-- Auditoría: `Auditoria_QA-VIS-016_M4-M5.md`; plan: `Plan_QA-VIS-016_M4-M5.md`.
-- Revisión estática; sin navegador ni QA visual.
-- **Siguiente tarea independiente:** continuar con el resto de P2 del backlog y con las implementaciones seguras no bloqueadas por decisiones OEM. La auditoría visual final sigue al término del plan.
-
-
-## Consolidación acumulativa de implementaciones M1–M3 — 2026-12-08
-
-- Se consolidó el contenido de presaberes y glosario M1 en el árbol vigente, junto con la reorganización de Fundamentos de Electrónica Vehicular. La explicación GNSS evita resolver la consulta pendiente de terminología y conserva latitud, longitud y altitud.
-- Se consolidó la clasificación de capacidades M2, separando localización, telemetría/sensores, control/seguridad y audio. Se corrigió el uso del icono GND, se retiró la frase indicada del buzzer y las galerías se apilan en una columna.
-- M3 mantiene formularios y registro de OT en acordeones estáticos separados, el mapa conceptual y la nota de seguridad reubicada. main.js convierte los encabezados de las demás secciones M3 en acordeones individuales antes de inicializar los listeners, conservando los IDs.
-- Se mantienen los cambios de navegación por anclas y persistencia de contexto del panel lateral.
-- Revisión estática; los acordeones dinámicos requieren validación funcional en navegador/CI. No se declara QA visual ni Beta.
-
-
-## Incorporación de CAN Bus a Presaberes y correspondencia de figuras M2 — 2026-12-08
-
-- Se trasladó el apartado de redes CAN/LIN desde M2 a Presaberes M1, donde se explica CAN Bus como red de comunicación entre módulos, se contextualiza el BCM y se aclara que no es una alimentación, masa ni señal convencional para conectar un rastreador.
-- La explicación evita pinouts, niveles eléctricos, topologías o asignaciones específicas no respaldadas; la integración queda condicionada a documentación OEM e interfaz compatible.
-- Se añadió CAN Bus al glosario.
-- Las cuatro figuras del botón de pánico se agruparon en una sola galería vertical, conservando el orden documentado: pulsador redondo, pulsador rectangular, empalme/cableado y ubicación instalada. Cada figura tiene un pie que la vincula con su contenido.
-- Revisión estática; no se ejecutó navegador ni prueba responsive.
-
-
-## Corrección de sintaxis de navegación — 2026-12-08
-
-- La ejecución CI detectó que la restauración del panel lateral había quedado insertada con secuencias de salto de línea literales en navigation.js, provocando un error de sintaxis.
-- Se corrigió la secuencia y se mantiene el guardado/restauración de scroll y tema activo.
-- La misma ejecución reportó un error HTML5 independiente en M6 (h3 directamente después de h1), y el flujo de extracción falló porque el script intenta actualizar un archivo Tareas_activas_36.md inexistente. Ambos quedan registrados para corregirse por separado.
-
-
-## MAN-SRC-090 — extracción documental para completar contenido (2026-12-08)
-
-- Se preparó una ejecución de `.github/workflows/extraccion-fuentes.yml` para recuperar texto, tablas, referencias de imágenes y medios de las Partes Word I–VII.
-- El disparador es un cambio documental no funcional en `scripts/extraer_texto_fuentes.py`; el mensaje del commit llevará `[parity-only]` para omitir integradores automáticos y evitar cambios productivos ajenos a la extracción.
-- Objetivo: obtener `fuentes-texto-trazabilidad` y `docx-media-verified` para cotejar el checklist fuente 8.8 de Parte VII, validar el conteo exacto de puntos y recuperar la figura de localización M6 sin usar sustitutos.
-- M4 §20 sigue siendo una brecha confirmada por `Matriz_requisitos_instalacion_UX035.md`: actualmente no contiene el checklist 8.8 completo; la nota de cierre histórica en `Consolidacion_prioridades_UX.md` no coincide con el HTML vigente.
-- No se modifican fuentes DOCX/PDF ni contenido productivo en este commit.
-
-
-## Correcciones de automatización y semántica M6 — 2026-12-08
-
-- CI confirmó que el error JavaScript de navigation.js fue corregido; la nueva ejecución de HTML5 está en curso.
-- El flujo de extracción ST-907 fallaba porque su integrador intentaba modificar Tareas_activas_36.md, archivo histórico que ya no existe tras la consolidación. Se ajustó el integrador para registrar esa anotación en Registro_maestro_tareas_planes.md y se actualizó el git add del workflow.
-- Se corrigió el primer encabezado h3 de M6 a h2 para no saltar del h1 de página a nivel 3 en la jerarquía semántica.
-- Estos cambios corrigen fallos de automatización/semántica detectados; no constituyen auditoría visual.
-
-
-## Complemento de Fundamentos de Electrónica Vehicular — 2026-12-08
-
-- Se eliminó un bloque duplicado de arquitectura eléctrica que había quedado repetido en la transición de la sección 1.2. Se conserva una sola explicación de arquitectura y recorrido de energía.
-- Se retiró la explicación introductoria del sentido convencional de corriente/electrones por ser un concepto básico que no corresponde al alcance solicitado para este apartado.
-- Se amplió el apartado de batería para explicar que los sistemas de carga inteligente pueden variar la tensión según las condiciones del vehículo, sin publicar un rango universal.
-- Se añadieron formatos físicos de fusibles (Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade, JCASE y PAL), sin asignar colores, amperajes o circuitos protegidos de forma universal.
-- La consulta CONS-022 sobre Add-a-Fuse se mantiene pendiente; no se repone la recomendación universal retirada.
-
-
-## Ajuste de compatibilidad ESLint — 2026-12-08
-
-- ESLint detectó que sessionStorage no estaba declarado como global en la configuración del proyecto. Se cambió el acceso a window.sessionStorage, manteniendo los bloques try/catch para entornos que bloqueen el almacenamiento.
-
-
-## Reorganización del contenido de voltaje y baterías M3 — 2026-12-08
-
-- Se transformaron los rótulos romanos que estaban incrustados en párrafos en encabezados y subsecciones legibles: identificación de voltaje, inspección de baterías, serie/paralelo, verificación en cabina y selección de relé.
-- Se conservó la advertencia de no desconectar la batería como paso general, la restricción de no conducir el vehículo para apagar testigos y la prohibición de probar circuitos SRS/airbag con herramientas no autorizadas.
-- Se aclaró que 12 V y 24 V son sistemas nominales y que la inspección debe confirmar la configuración real.
-- Los diagramas de baterías en serie y paralelo ahora se apilan en una sola columna también en escritorio, evitando presentación horizontal y desplazamiento lateral. Se conserva el orden fuente: serie y luego paralelo, seguido de la figura fotográfica compuesta.
-- Se reestructuraron los métodos de verificación en cabina como lista y se mantuvieron las referencias a indicador de tablero, toma de corriente y multímetro.
-- Revisión estática; no se ejecutó navegador ni QA responsive.
-
-
-## Ajuste de agrupación de acordeones M3 — 2026-12-08
-
-- Se amplió la agrupación dinámica de secciones para incluir también las figuras, avisos y bloques hermanos que aparecen inmediatamente después del bloque de texto de cada encabezado, hasta el siguiente tema principal.
-- Se evita mover contenido de una sección siguiente: el agrupamiento se detiene cuando encuentra el próximo encabezado M3, tanto dentro del mismo bloque como en el siguiente contenedor.
-- Los formularios y el registro de OT conservan sus acordeones estáticos independientes.
-- Revisión estática del algoritmo; requiere prueba funcional con Chromium para confirmar la agrupación de cada sección.
-
-
-## MAN-SRC-097 — checklist de aceptación post-instalación M4 (2026-12-08)
-
-- Se extrajo y verificó directamente §8.8 de `Manual Borrador_parte VII.docx`, SHA `a1804cb21d53d25f32bb5affb9dc0c79935a5c12`: cinco bloques y 27 puntos (6/6/5/5/5).
-- Se incorporó el checklist único en M4 §4.4 «Estándares de Calidad y Protocolo de Entrega», inmediatamente después de las tres fotos de certificación.
-- Se adaptaron dos frases para evitar recomendaciones universales de ocultamiento; se conservaron los condicionales «cuando aplique».
-- Se actualizó `Matriz_requisitos_instalacion_UX035.md` y el registro maestro; la nota histórica que daba el checklist por incorporado no coincidía con el HTML previo.
-- Auditoría: `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`; plan: `Plan_MAN-SRC-097_M4-CHECKLIST.md`.
-- Verificación estática: 27 puntos en cinco bloques. Sin navegador ni QA visual; estos se reservan para la etapa final.
-- **Siguiente bloque:** continuar con las brechas de cobertura fuente restantes (antena GPS, accesorios/periféricos y ubicación/fijación) sin introducir pinouts ni procedimientos OEM no aprobados.
-
-
-## Corrección del índice lateral de M3 — 2026-12-08
-
-- El índice de navegación ahora enumera los encabezados principales M3 como subtemas del acordeón de inspección, además de los acordeones independientes de formularios y Orden de Trabajo.
-- Los enlaces mantienen los IDs de encabezado y abren todos los paneles antecesores, incluidos los acordeones creados dinámicamente.
-- Se evita repetir la lista global de subtítulos dentro de cada acordeón; los temas M3 aparecen una sola vez y en orden documental.
-- Revisión estática de la construcción del índice; validación funcional en Chromium pendiente.
-
-
-## Asignación de IDs reales a acordeones — 2026-12-08
-
-- Se detectó que el índice generaba IDs en una copia parseada del HTML, pero esos IDs no existían en el documento visible. Se asignan los mismos IDs secuenciales a los acordeones reales al cargar el módulo, para que los enlaces del índice apunten a elementos existentes.
-- En M3, los subtemas usan IDs de encabezado o panel ya presentes; el acordeón exterior mantiene el primer ID secuencial.
-
-
-## Separación de fotografías reales de baterías M3 — 2026-12-08
-
-- La imagen compuesta de baterías en serie/paralelo se presenta ahora como dos figuras independientes apiladas verticalmente. Se reutiliza el archivo fuente con recorte CSS: mitad izquierda para serie y mitad derecha para paralelo.
-- Se conservan pies y textos alternativos individuales para distinguir cada instalación real. Los diagramas eléctricos siguen apilados en una sola columna antes de las fotografías.
-- No se alteró el archivo de imagen original; la separación se realiza en presentación para mantener trazabilidad con el recurso fuente.
-- Revisión estática; falta validar el recorte y el comportamiento responsive con Chromium.
-
-
-## Corrección de destino de enlaces M3 — 2026-12-08
-
-- Los enlaces del índice a formularios y Orden de Trabajo apuntan ahora al ID real de su panel (m3-formularios-recepcion / m3-registro-orden-trabajo), no a IDs generados solo en la copia de análisis del HTML.
-- El destino se resuelve al panel hermano del botón; los encabezados de secciones continúan usando sus IDs estables.
-
-
-## MAN-SRC-097 — completar criterios de tierra, empalmes y seguridad (2026-12-08)
-
-- M4: se añadió selección de punto de tierra aprobado, superficie conductora limpia y libre de pintura/óxido/grasa/aislantes, fijación firme y ausencia de tensión mecánica.
-- M4: se explicitó aislamiento individual de empalmes, ausencia de filamentos expuestos y prevención de contacto accidental con otros conductores/chasis.
-- M5: se añadieron criterios de suspensión ante falta de diagrama, señal desconocida, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión.
-- Auditoría: `Auditoria_MAN-SRC-097_M4-M5-CIRCUITOS.md`; plan: `Plan_MAN-SRC-097_M4-M5-CIRCUITOS.md`.
-- Revisión estática; sin navegador ni QA visual. Sin valores, pinouts ni procedimientos OEM universales.
-- **Siguiente bloque:** actualizar matriz/registro maestro y continuar con las brechas de antena/periféricos sujetas a fuentes OEM.
-
-
-## Actualización del registro maestro y matriz UX035 (2026-12-08)
-- Se sincronizaron `Registro_maestro_tareas_planes.md` y `Matriz_requisitos_instalacion_UX035.md` con las implementaciones M4 checklist 8.8, M4/M5 tierra-empalmes-seguridad, M6 localización/reactivación, M8 fallas de relé/corto a tierra, M9 vehículos especiales y QA-VIS-016 M4/M5.
-- MAN-SRC-097 no se declara completamente cerrado: quedan antena GPS y accesorios/periféricos sujetos a documentación OEM verificable. M10 permanece sin ampliación específica de fabricantes por ausencia de fuentes OEM.
-- El orden se mantiene contenido/implementación primero y auditoría visual global al final.
-
-
-## MAN-SRC-097 — corrección de antena GNSS/GPS en M2 (2026-12-08)
-
-- M2 §2.3.2: se eliminó la asociación entre baja cobertura 2G y necesidad de antena GPS externa; GNSS y comunicación móvil se explican como subsistemas distintos.
-- Se retiró la afirmación universal de antena obligatoria para GV310LAU, la recomendación general para GV300W y el conector tipo F sin ficha OEM visible.
-- Se mantiene orientación general, obstáculos metálicos, fijación y preservación del cable; compatibilidad/conector quedan condicionados a ficha OEM exacta.
-- Auditoría: `Auditoria_MAN-SRC-097_M2-ANTENA.md`; plan: `Plan_MAN-SRC-097_M2-ANTENA.md`.
-- Revisión estática; sin navegador ni QA visual.
-- **Siguiente bloque:** revisar los accesorios/periféricos M2 y determinar qué contenido puede respaldarse con fuentes disponibles; lo que requiera pinout OEM queda bloqueado.
-
-
-## MAN-SRC-097 — discrepancia de montaje Dashcam JC371 (2026-12-08)
-
-- Se cotejó M12 §4.4 con el manual OEM `Dashcam_JC371_Manual_v2.docx`, SHA `f3af699eb8876715f2050c60f182b7ebf817ce67`.
-- La fuente contiene dos ubicaciones incompatibles (inferior central y superior central detrás del retrovisor); M12 ahora declara la discrepancia y exige confirmación de Jimi IoT para variante/revisión exactas antes de fijar la base.
-- Se condicionó el recorrido del cable al punto confirmado y se conservó la protección del campo de visión de cámara 2 y del conductor.
-- Auditoría: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`; plan: `Plan_MAN-SRC-097_M12-UBICACION-JC371.md`.
-- Revisión estática; sin QA visual.
-
-
-## MAN-NAV-001 — auditoría de regresión del índice lateral (2026-12-08)
-
-- Rama: `redesign/manual-ux-2026-11-30`; HEAD previo verificado: `b9c2ca0fdda861300e633b6e7ac7eaecfdc65ae6`.
-- Auditoría/plan: `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`.
-- Hallazgo confirmado en `assets/js/main.js:3`: expresión regular con doble escape impide reconocer `/modulos/modulo3.html`, por lo que no se crean los acordeones dinámicos de las subsecciones M3 y el índice pierde esos subtemas.
-- `assets/js/navigation.js:5` revisado; la expresión que identifica el módulo está correctamente escapada y no se modificará. CSS del panel no presenta ocultamiento global en escritorio.
-- Commit de auditoría: `bd81251b12bd790f6f808dd89ccac024536174a5`.
-- Respaldo por blobs inmutables: main.js `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`; navigation.js `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`; style.css `b8187d691c058d5a66ed10a11e4c361c6622385e`.
-- Siguiente paso: corregir únicamente la expresión de M3, comparar contra respaldo y actualizar changelog/checkpoint. No modificar `main`.
-
-
-## MAN-NAV-001 — corrección del índice lateral M3 (2026-12-08)
-
-- **Rama:** `redesign/manual-ux-2026-11-30`; no se modificó `main`.
-- **Auditoría/plan:** `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`.
-- **Causa:** `assets/js/main.js:3` contenía una expresión regular con doble escape del punto; no reconocía `/modulos/modulo3.html` y omitía la inicialización de los acordeones dinámicos de M3.
-- **Corrección:** se cambió únicamente la expresión regular a `/modulo3\.html$/i`. No se modificaron CSS, `navigation.js`, HTML ni rutas.
-- **Respaldo:** blob original de `main.js` `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`. Comparación contra ese blob: una sola línea modificada, exactamente la expresión regular.
-- **Verificación:** patrón corregido coincide con `/modulos/modulo3.html`; patrón defectuoso no coincide (Node.js: PASS). Se confirmó que M3 contiene el panel raíz y 12 IDs de encabezados M3. No se ejecutó Chromium ni QA responsive.
-- **Commits de esta tarea:** auditoría `bd81251b12bd790f6f808dd89ccac024536174a5`; checkpoint de auditoría `bff72bf4034503495deab7ee3e51245fcf97892b`; corrección `f7a99d12f9acfcc17750a9250148826635189456`; changelog `23ba0bb2ee9aad9933e0a293a52290621050cfc3`; registro maestro `c11b9ca19abf946edb40a36c86c8b121a4b484ec`.
-- **Limitación de validación:** se intentó descargar el archivo para `node --check`, pero el entorno no resolvió `raw.githubusercontent.com`; no se declara comprobación de sintaxis completa ni prueba de navegador. La verificación de la expresión regular sí se ejecutó localmente.
-- **Siguiente trabajo del plan general:** retomar las brechas de cobertura de accesorios/periféricos M2 sujetas a documentación OEM verificable; mantener M7 y su cotejo visual según el checkpoint, sin declarar cerrada la auditoría visual global.
-
-
-## MAN-M2-PERIF-QA-001 — inicio de corrección de expectativas QA (2026-12-08)
-
-- Rama: `redesign/manual-ux-2026-11-30`; HEAD verificado: `3ad25527de2fcbfe48c45be5d7077fe18b9445ba`; rama protegida `main` sin modificaciones.
-- Se retoma MAN-M2-PERIFÉRICOS-001 según la continuidad posterior a MAN-NAV-001.
-- Auditoría: `Auditoria_MAN-M2-PERIF-QA-001.md`; plan: `Plan_MAN-M2-PERIF-QA-001.md`.
-- Hallazgo: el test `scripts/qa/m2-peripherals.cjs` espera 14 imágenes/6 galerías, pero M2 contiene 18 figuras/7 galerías válidas. Run 48097972129/job 147589190414 falló por timeout del predicado imposible en 8/8 viewports; no registró errores JS/consola.
-- Respaldo del test: blob `ea16adabbc96cff6ee73634cfe300a743d175944`. HTML M2: `5a2b531689bbc9bcf9885d23e922de5529bf967d`. Auditoría de imágenes: `441f214842c12b800b4e1431fccd25e7ce47e8fb`.
-- Fase actual: auditoría y diseño completados; pendiente commit de implementación, reejecución Chromium y cierre con evidencia. Sin cambios productivos en esta fase.
-
-
-## MAN-M2-PERIF-QA-001 — implementación del ajuste de conteo (2026-12-08)
-
-- Se modificó únicamente `scripts/qa/m2-peripherals.cjs`; respaldo blob `ea16adabbc96cff6ee73634cfe300a743d175944`.
-- Se declararon expectativas únicas de 7 galerías y 18 figuras, reutilizadas en la espera de carga y las aserciones de métricas. No se redujeron ni retiraron controles de carga, alt, overflow, acordeones, caption, offset o errores.
-- Comparación de alcance: únicamente las expectativas 14/6 fueron sustituidas por constantes 18/7; HTML, CSS, imágenes y contenido productivo permanecen intactos.
-- Commit de auditoría/plan/inicio: `636735f96491ef1ac12bb2e81ba56089cad5d576`.
-- Estado: implementación preparada; pendiente resultado del workflow Chromium sobre este commit.
-
-
-## MAN-M3-BATTERY-QA-001 — inicio de ajuste del test de baterías (2026-12-08)
-
-- Rama: `redesign/manual-ux-2026-11-30`; HEAD verificado: `c8e409b2c04a1fc357b11d4b850d2cdd9ccd8f41`; `main` intacta.
-- Run Chromium: `48100545365`, job `147598373178`, artefacto `16186176009`; FAIL 3 viewports/5 incidencias.
-- Hallazgos: test esperaba dos columnas en escritorio aunque CSS y checkpoint definen una sola columna; además consultaba solo el pie de la primera foto y exigía que mencionara serie y paralelo simultáneamente, aunque son dos figuras con pies independientes.
-- Auditoría: `Auditoria_MAN-M3-BATTERY-QA-001.md`; plan: `Plan_MAN-M3-BATTERY-QA-001.md`.
-- Respaldo script: blob `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`; HTML `7bc6cb89d16ebc6ed863a6eb09df991509408684`; CSS `b8187d691c058d5a66ed10a11e4c361c6622385e`.
-- Fase: auditoría y plan; pendiente implementación del test y nueva ejecución Chromium. No se modifica diseño productivo.
-
-
-## MAN-M3-BATTERY-QA-001 — ajuste del contrato del test (2026-12-08)
-
-- Se modificó únicamente `scripts/qa/m3-battery-sequence.cjs`; respaldo blob `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`.
-- La aserción responsive ahora espera una columna en los tres anchos, conforme a `assets/css/style.css` y al diseño registrado en checkpoint.
-- El test consulta por separado las fotos `.m3-battery-photo-crop--series` y `.m3-battery-photo-crop--parallel`, validando cada caption contra su conexión.
-- Se conservan las verificaciones de orden, agrupación, carga, alt, overflow y errores JS/consola.
-- Commit de auditoría/plan: `36199ca79dd494b0df165e8f5f0d3faaf6a3fe69`.
-- Resultado Chromium posterior pendiente.
-
-
-## MAN-NAV-QA-001 — prueba de formulario M3 (2026-12-08)
-
-- Rama: `redesign/manual-ux-2026-11-30`; HEAD: `f0b5576df79c501108b87de2aee16ba8d141d432`.
-- Run `48100545365`, job `147598373012`, artefacto `16183554900`: timeout en `navigation-manual.cjs:120`.
-- Causa: el test abría el acordeón padre, pero el enlace está dentro del acordeón hijo `m3-formularios-recepcion`, que quedaba cerrado.
-- Auditoría: `Auditoria_MAN-NAV-QA-001.md`; plan: `Plan_MAN-NAV-QA-001.md`.
-- Respaldo del script: blob `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`; HTML M3: `7bc6cb89d16ebc6ed863a6eb09df991509408684`.
-- Estado: auditoría/plan registrados; implementación del test y nueva ejecución pendientes. No modificar HTML ni navegación productiva.
-
-
-## MAN-NAV-QA-001 — implementación del test de formulario M3 (2026-12-08)
-
-- Se modificó únicamente `scripts/qa/navigation-manual.cjs`; respaldo blob `9930f89e44ee33858ed3e18c26a2c9c09e0d8569`.
-- La prueba ahora abre el acordeón padre y después el hijo `m3-formularios-recepcion` antes de esperar el enlace de ampliación.
-- Se conservan las aserciones del enlace original, `target`, `noopener noreferrer`, accesibilidad y apertura del WebP.
-- Commit de auditoría/plan: `3239b8e380a6f1123689198a3245223b0f129434`.
-- Resultado del job de navegación en nuevo run pendiente.
-
-
-## MAN-M2-PERIF-QA-001 — ajuste de jerarquía del test (2026-12-08)
-
-- Run `48101064295`, job `147600206969`, artefacto `16186881682`: 8/8 viewports; 18/18 imágenes cargadas con alt, 7 galerías, cero overflow, caption de temperatura correcto, offset sticky PASS, cero errores JS/consola.
-- Único fallo: el test exigía 4 acordeones, pero el HTML actual tiene 3 secciones principales (2.1 Introducción Técnica, 2.2 Arquitectura de Hardware, 2.3 Instalación de Periféricos), todas expandidas. Se actualiza el contrato a 3; no se modifica HTML.
-- Se actualiza también el registro histórico de Beta que aún indicaba 4 acordeones/14 figuras/6 galerías.
-- Estado: segunda corrección del test; nueva ejecución Chromium pendiente.
-
-
-## MAN-M3-BATTERY-QA-001 — corrección del selector de orden (2026-12-08)
-
-- Run `48101064295`, job `147600207976`, artefacto `16185207528`: FAIL 3/3 por `ReferenceError: photos is not defined` dentro del propio test, introducido al separar las referencias de fotos.
-- Se corrige `parallelBeforePhotos` para comparar el diagrama paralelo con la fotografía de serie, que es la primera figura fotográfica después de ambos diagramas. El test sigue verificando los pies de serie y paralelo por separado.
-- Solo se modifica `scripts/qa/m3-battery-sequence.cjs`; sin cambios en HTML/CSS/medios.
-- Resultado del nuevo job pendiente.
-
-
-## Cierre MAN-M2-PERIF-QA-001 y continuidad de contenido (2026-12-08)
-
-- QA focalizado M2 PASS: run `48101768219`, job `147602692231`, artefacto `16185722213`; 8/8 viewports (320–1440 px), 3 acordeones expandidos, 7 galerías, 18 imágenes cargadas con alt, cero overflow, caption de módulo adicional correcto, offset sticky 31–32 px en 320–850 px y cero errores JS/consola.
-- Conteos históricos 4 acordeones/6 galerías/14 figuras quedan obsoletos; el HTML vigente tiene 3/7/18.
-- Próxima implementación M2: MAN-M2-PRIVACY-001. El texto de privacidad del micrófono amplía «terceros o personas ajenas al servicio» a «conductores, usuarios» sin respaldo en la fuente HTML p.87. Ajustar solo ese alcance.
-- Auditoría y plan combinados: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`.
-- MAN-M2-PERIFÉRICOS-001 no se cierra en bloque: compatibilidad/conector de antena y ubicaciones del micrófono siguen condicionados a documentación OEM/validación de vehículo.
-
-
-## MAN-M2-PRIVACY-001 — implementación del ajuste de confidencialidad (2026-12-08)
-
-- Archivo: `modulos/modulo2.html`; respaldo blob `5a2b531689bbc9bcf9885d23e922de5529bf967d`.
-- Se limitó la frase a «información sobre la instalación del micrófono a terceros o personas ajenas al servicio», conforme a la fuente HTML p.87. Se conserva la comunicación exclusiva con el titular del contrato, privada y sin terceros.
-- No se añadieron restricciones para conductores/usuarios, representantes autorizados, normas ni interpretaciones legales no documentadas.
-- Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`; commit de auditoría `e9360eda60c5dbcdf66f6db953d5412088032ef6`.
-- QA M2 posterior al cambio pendiente.
-
-
-## MAN-NAV-002 — subíndice M3 omite encabezados anidados (2026-12-08)
-
-- Run `48101974746`, job `147603423719`: la prueba de navegación avanzó hasta buscar `m3-inicio-procedimiento-instalacion` en `.toc-sublist` y falló por timeout.
-- Causa: `navigation.js` filtra los encabezados M3 a los que tienen como panel más cercano el panel raíz, excluyendo encabezados dentro de paneles secundarios.
-- El índice general sí aparece; falta parte del subíndice M3. Se corregirá el generador para incluir todos los `h2[id^='m3-']` descendientes del panel raíz, manteniendo acordeones y orden documental.
-- Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`.
-- Respaldo `navigation.js`: blob `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`.
-- Estado: auditoría/plan; implementación y QA Chromium pendientes.
-
-
-## MAN-NAV-002 — implementación del subíndice M3 completo (2026-12-08)
-
-- Archivo: `assets/js/navigation.js`; respaldo blob `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`.
-- Se retiró el filtro que limitaba los encabezados `h2[id^='m3-']` al panel raíz directo. Ahora se incluyen todos los encabezados descendientes del panel raíz M3, incluidos los ubicados en paneles secundarios.
-- Se conserva la recopilación de acordeones secundarios y el orden documental de ambos tipos de entradas.
-- No se modificaron HTML, CSS, identificadores ni rutas.
-- Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`; commit de auditoría `fafb1d790593edc4d421786c166c6c2808b12729`.
-- QA Chromium de navegación pendiente.
-
-
-## Cierre MAN-M2-PRIVACY-001 — 2026-12-08
-
-- Se alineó el texto de confidencialidad de M2 §2.3.3 con la fuente HTML p.87: la restricción se limita a información sobre la instalación del micrófono frente a terceros/personas ajenas al servicio; se conserva la comunicación exclusiva con el titular del contrato, privada y sin terceros.
-- Revalidación posterior al cambio: run `48102552764`, job `147605480651`, artefacto `16187710990`; PASS en ocho viewports. 3 acordeones expandidos, 7 galerías, 18 figuras cargadas con alt, cero overflow, caption correcto, sticky gap 31–32 px en 320–850 px y cero errores JS/consola.
-- MAN-M2-PRIVACY-001 cerrada. MAN-M2-PERIF-QA-001 cerrada. MAN-M2-PERIFÉRICOS-001 permanece parcialmente abierta por datos OEM de antena y validación de ubicaciones de micrófono.
-
-
-## MAN-NAV-002 — ampliación tras QA Chromium 396 (2026-12-08)
-
-- Run `48102910679`, job `147606748956`: 223/230 PASS, 7 fallos.
-- El subíndice M3 debe incluir 10 encabezados h2/h3/h4 con `data-toc-label` y dos acordeones secundarios (12 enlaces). La implementación actual aún omite el h3 `m3-formulario-tracklink` y usa texto visible en lugar de `data-toc-label`.
-- El test debe comparar encabezados por separado de los dos enlaces de acordeón.
-- Se detectaron dos problemas de foco: `aria-busy=false` se publica antes de habilitar el buscador, y el cierre por backdrop no siempre devuelve foco al toggle.
-- Auditoría/plan actualizados: `Auditoria_Plan_MAN-NAV-002.md`.
-- Próximo paso: implementar los tres ajustes (encabezados/etiquetas, estado listo del buscador, foco del backdrop) y repetir Chromium. No modificar HTML ni CSS.
-
-
-## MAN-NAV-002 — implementación completa de TOC y foco (2026-12-08)
-
-- Se modificaron `assets/js/navigation.js` y `scripts/qa/navigation-manual.cjs`; respaldo nav `82aa6e56d8cee2272ddb4aeefcaacd12980b8c79`, respaldo test `5cccde37b58e2f40580be214ad526856e2c5eec2`.
-- El subíndice M3 incluye ahora h2/h3/h4 con ID `m3-*` y `data-toc-label`, más los dos acordeones internos; las etiquetas usan `data-toc-label`.
-- La prueba compara los 10 encabezados contra la fuente por separado de los dos enlaces de acordeón (12 entradas únicas en total).
-- El buscador se habilita antes de marcar el TOC como listo (`aria-busy=false`).
-- El clic en backdrop restaura foco al toggle; clic en control externo dirige foco a ese control.
-- Auditoría ampliada: `Auditoria_Plan_MAN-NAV-002.md`; commit audit `2fbf19d0f5a5263ffd2bafb5a13d8b9427aa11c8`.
-- Chromium navegación/teclado posterior pendiente.
-
-
-## MAN-M7-IMG-010 — continuación de QA visual y correcciones puntuales (2026-12-08)
-
-- Captura M7 actual: run `48103950197`, job `147610468941`, artefacto `16186954747`; 8 viewports, 59 imágenes cargadas, cero rotas/alt ausentes y cero overflow.
-- M7-IMG-009: composición combinada Ford RY02/F29 ya implementada y confirmada (composition=1, legacy=0); se detecta una segunda referencia duplicada a la fotografía física Ford. Conservar solo la primera.
-- M7-IMG-010: el triángulo de la precaución sobre positivo constante/picos de tensión debe ser rojo `warning_icon1.png`; el triángulo de variación entre motocicletas y la nota de motocross permanecen amarillos.
-- EPC: dos iconos cargados a 19×19; Volvo: dos figuras; Z125: una composición y encabezado independiente; icono de advertencia mantiene proporción 34×37.
-- Auditoría y plan de corrección añadidos a `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
-- Siguiente paso: retirar foto duplicada, aplicar triángulo rojo en la precaución eléctrica, actualizar QA focalizado y repetir captura. La auditoría global M7 permanece abierta.
-
-
-## MAN-M7-IMG-001 — restaurar agrupación semántica de imágenes (2026-12-08)
-
-- El render M7 reporta `m7ImageSequences=0`, aunque el test y el plan identifican tres pares que deben formar grupos semánticos: configuración de relé 1/2, configuración de relé 4/5 y empalmes 1/2.
-- CSS `.image-sequence--m7` ya define escritorio horizontal y móvil/tablet vertical. El test debe respetar esa excepción y no exigir hint visible a 390 px.
-- Plan: crear tres regiones accesibles con `aria-label`, validar 3 grupos y su respuesta por viewport; además retirar foto física Ford duplicada y aplicar triángulo rojo en la precaución eléctrica.
-- Auditoría/plan: addendum en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
-- Implementación y captura QA pendientes.
-
-
-## MAN-M7-IMG-001/010 — implementación de distribución e iconografía (2026-12-08)
-
-- Se modificó `modulos/modulo7.html`: tres grupos accesibles de imágenes (4 elementos de relés generales, 2 de Mitsubishi L200 y 4 de Kill Switch/empalmes) con orden documental conservado; el CSS mantiene fila horizontal en escritorio y apilado vertical en ≤850 px.
-- La composición Ford `ford-territory-2025-rele-encendido-ry02.png` aparece una vez, sin las dos WEBP antiguas, y la fotografía física `ford-territory-2025-fusilera-fisica.webp` aparece una sola vez; se conserva sin duplicar.
-- La precaución sobre positivo constante/picos de tensión ahora usa el triángulo rojo `warning_icon1.png`; la advertencia de variación entre motocicletas permanece amarilla.
-- Se actualizó `scripts/qa/visual-manual.cjs` para verificar 3 grupos, layout responsive M7 (fila en escritorio, columna en móvil), inventario Ford y semántica de color.
-- Respaldos: M7 HTML `dd3170f227c27d091edf7bc314ff52ee61f77d06`; QA `18f5f18f814bae3ba3a5378caf6227c8cb18be54`.
-- Captura M7 posterior y QA responsive pendientes.
-
-
-## Rectificación M7-IMG-010 y reparación del QA visual (2026-12-08)
-
-- La revisión del HTML vigente confirma que la semántica de advertencias ya es correcta: la precaución eléctrica utiliza `warning_icon1.png` rojo y la variación de configuración de motocicletas utiliza `m7_advertencia_circuito.png` amarillo. No se cambia ninguno.
-- El HTML contiene dos recursos físicos con extensiones distintas (`ford-territory-2025-fusilera-fisica.png` y `ford-territory-2025-fusilera-fisica.webp`); no se elimina ninguno hasta cotejar sus bytes/figuras fuente. La composición combinada RY02/F29 está integrada y las WEBP antiguas RY02/F29 no se referencian.
-- La implementación M7 de tres grupos accesibles se mantiene. Se corrigió el cierre sintáctico del objeto de métricas en `scripts/qa/visual-manual.cjs` y el split de clases para reconocer `image-sequence--m7`.
-- El QA Chromium posterior a este ajuste determinará la aceptación; la auditoría visual global M7 sigue abierta.
-
-
-## MAN-M7-IMG-001 — reparación final del callback QA (2026-12-08)
-
-- El run `48106914239`, job `147621042796`, detectó un cierre prematuro del callback `page.evaluate` en `scripts/qa/visual-manual.cjs` (SyntaxError: Missing catch or finally after try).
-- Se retiró el cierre extra después de las métricas M7; el `return` queda dentro del callback y el bloque `try/catch` exterior conserva su estructura.
-- El próximo run debe validar sintaxis, tres grupos M7 y métricas de Ford/iconografía antes de aceptar la implementación.
-
-
-## MAN-M3-IMG-016-017 — desbloqueo de integración de infografías (2026-12-08)
-
-- Run extracción `48102552759`, job `147605480921`: medios DOCX image16/image17 extraídos y SHA verificados; integración detenida porque `ANCHOR17` apuntaba al ID antiguo `m3-procedimiento-estandar-inspeccion`.
-- El HTML actual utiliza `m3-inicio-procedimiento-instalacion` una vez; no hay referencias a `infografia_m3_16.png` ni `infografia_m3_17.png`.
-- Se actualizó `scripts/integrar_infografia_m3.py` para usar el ancla actual. Auditoría/plan: `Auditoria_Plan_MAN-M3-IMG-016-017.md`.
-- Siguiente paso: workflow de integración automática, validar las dos figuras y registrar el commit generado. No modificar el texto M3 ni la rama `main`.
-
-
-## Cierre MAN-NAV-002 — 2026-12-08
-
-- QA Chromium run `48107286134`, job `147622369619`, artefacto `16189036243`: **230/230 PASS**, cero fallos.
-- M3: 12 enlaces únicos (10 encabezados con `data-toc-label` + 2 acordeones). Los enlaces primero y último abren paneles antecesores y enfocan el encabezado destino.
-- Buscador como primer foco; Tab y backdrop restauran foco correctamente; drawer móvil sin overflow.
-- MAN-NAV-002 cerrada. La regresión del índice lateral M3 queda corregida.
-
-
-## Rectificación M7 — estado de imágenes Ford e iconografía (2026-12-08)
-
-- La composición Ford combinada ya está implementada (1 PNG); las dos imágenes WEBP separadas RY02/F29 no se referencian.
-- Se mantienen dos recursos físicos de fusilera con extensiones distintas (.png y .webp); no se elimina ninguno sin comparación visual directa de los archivos.
-- Los colores de advertencia ya son correctos: rojo para riesgo eléctrico (warning_icon1.png), amarillo para variación de configuración de motocicletas (m7_advertencia_circuito.png).
-- Las tres secuencias accesibles de imágenes ya están implementadas; QA responsive M7 en run 402 pendiente.
-
-
-## MAN-M3-IMG-016-017 — corrección de ruta de medios seleccionados (2026-12-08)
-
-- Run extracción `48107591003`, job `147623464547`: ancla17 corregida, pero la integración se detuvo en comparación SHA de image17.
-- La comparación demostró que el script leía `extraccion/Manual Borrador_parte II.docx_media/image17.png`, mientras el workflow ya había extraído y validado el medio correcto en `extraccion/seleccionada/parte-ii-image17.png` (SHA256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`).
-- Se alinearon las rutas MEDIA16/MEDIA17 del script con los dos medios selectivos validados por el workflow; no se modifican los SHA esperados ni se omite la validación.
-- Próximo paso: repetir extracción e integración, comprobar que image16/17 se inserten una vez y que el script genere los dos WEBP.
-
-
-## MAN-M7-IMG-001 — actualizar aserción de captura dedicada (2026-12-08)
-
-- Run M7 `48107286134`, job `147622369719`, artefacto `16187739282`: en los ocho viewports se detectan 3 grupos M7, 59 imágenes cargadas, cero rotas/alt ausentes y cero overflow; Ford composition=1/legacy=0, Volvo=2, foto física etiquetada=1, Z125=1, EPC=2, advertencia con proporción correcta.
-- El job falló únicamente porque `.github/workflows/qa-visual-manual.yml` todavía exigía `m7ImageSequences===0`, incompatible con las tres secuencias accesibles aprobadas. Se actualizó la expectativa a exactamente 3.
-- El job `chromium-responsive` de ese run continúa ejecutándose; su resultado queda pendiente.
-
-
-## MAN-M7-IMG-001 — ajuste de QA por grupos reales y proporción de iconos (2026-12-08)
-
-- El informe responsive run `48107286134`, artefacto `16187264751`, muestra 4 grupos totales: 3 `.image-sequence--m7` nuevos y 1 grupo `.image-sequence` preexistente de GV58LAU. La aserción M7 se ajustó para contar solo los tres grupos M7, sin confundir el grupo preexistente.
-- En escritorio, los elementos `div.img-container` y `figure.m7-source-figure` de dos secuencias tenían un desfase vertical de 11 px por el padding de las figuras. Se igualó borde/padding y `box-sizing` para alinear las imágenes.
-- La comprobación general de altura fija de 260 px no aplica a imágenes fuente M7 con proporciones diferentes; M7 queda excluido de esa regla y mantiene límites responsive por altura.
-- La validación de iconos de advertencia ahora compara cada icono contra su propia proporción natural: el triángulo rojo 34×37 y el amarillo 34×34 son ambos válidos.
-- El resto de las 146 incidencias del run 402 pertenece a aserciones de otros módulos y queda registrado para sus tareas respectivas; no se atribuyen a M7.
-- Repetir QA responsive y captura M7 para confirmar los ajustes.
-
-
-## MAN-M7-IMG-001 — corrección del filtro de grupos M7 (2026-12-08)
-
-- El QA reportó cuatro regiones totales: una secuencia genérica preexistente de GV58LAU y tres regiones específicas `.image-sequence--m7`.
-- El filtro M7 tenía un escape doble en `split`; se corrigió para reconocer el nombre de clase y contar únicamente las tres secuencias M7.
-- El siguiente run validará también la alineación de imágenes tras igualar padding/borde y la proporción natural de iconos.
-
-
-## MAN-M3-IMG-016-017 — corregir comparación inversa de inserción (2026-12-08)
-
-- Run `48108343261`, job `147626147235`: las extracciones selectivas image16 e image17 pasan sus SHA256 y se generan en `extraccion/seleccionada/`; la integración se bloquea en la comparación inversa de image17.
-- Causa: después de insertar image16, el script comparaba el HTML con image17 retirada contra `original_html`, por lo que también detectaba como cambio la inserción válida de image16. Además, la reconstrucción del ancla17 todavía restauraba el ID antiguo.
-- Se corrigió la comparación para usar el HTML intermedio previo a cada inserción y se cambió la inserción de image17 a `INSERT17 + ANCHOR17`, preservando el encabezado actual `m3-inicio-procedimiento-instalacion` sin añadir un cierre de contenedor extra.
-- Próximo paso: repetir el workflow; verificar ambos recursos una sola vez, CSS y commit automático.
-
-
-## MAN-NAV-003 — persistencia del contexto del panel lateral (2026-12-08)
-
-- Auditoría: `Auditoria_MAN-NAV-003_CONTEXTO-PERSISTENTE.md`; plan: `Plan_MAN-NAV-003_CONTEXTO-PERSISTENTE.md`.
-- Hallazgo: `saveSidebarState()` está declarada pero nunca se invoca; `openMenu()` lee `lastLinkText` que nunca se escribe. Solo se restaura `scrollTop`, no el tema activo.
-- Objetivo: guardar href/hash/módulo/etiqueta/scroll del tema actual, y restaurarlo al abrir el drawer, recargar o navegar entre módulos, sin alterar CSS ni contenido.
-- Implementación y QA Chromium pendientes.
-
-
-## MAN-NAV-003 — implementación de contexto persistente (2026-12-08)
-
-- `assets/js/navigation.js`: el enlace activo guarda href absoluto, módulo, hash y etiqueta; el scroll del panel conserva su posición. TOC y búsqueda guardan el destino antes de navegar.
-- Al abrir el drawer, se resuelve el tema por href, se desplaza dentro del panel hasta hacerlo visible y se enfoca sin mover la página. Si el módulo inicia sin hash, se selecciona el primer tema visible como contexto inicial.
-- `scripts/qa/navigation-manual.cjs`: añadidas aserciones para persistencia del tema, reapertura del panel y recarga.
-- QA Chromium pendiente; no declarar la tarea cerrada hasta PASS.
-
-
-## MAN-M4-UX-CHECKLIST-001 — implementación (2026-12-08)
-
-- Se eliminó la repetición de cinco puntos de limpieza al final de §4.4.5; ahora remite al bloque 5 del checklist único de 27 puntos.
-- Se corrigió la redacción que presentaba «ocultar» unidad GPS/relés como requisito universal. La ubicación se define por procedimiento aprobado, instalación, protección y acceso de mantenimiento.
-- La recomendación específica de soldadura para micrófono sigue pendiente de cotejo directo de fuente; no se generalizó.
-- Producción: commit `e5bd585ed44dbbe40c6e1f085fb09aaa4d8d67da`; QA Chromium pendiente.
-
-
-## MAN-IMG-M5/M6-QA-002 — corrección dimensional (2026-12-08)
-
-- M5: cinco triángulos y M6: un triángulo ahora usan `.warning-icon--m5m6` con `height:auto`, conservando el ancho base de 34 px y la proporción original 1798×1963.
-- No se modificó la regla global ni la iconografía de otros módulos.
-- Producción: `eae13c1efad09c9a2ab2f3d33550893ef0aa4ff4`. QA Chromium responsive pendiente.
-
-
-## MAN-M3-IMG-016-017 — integración de infografía pendiente (2026-12-08)
-
-- Se integró `m3_protocolo_inspeccion_visual_interior.webp` antes de `m3-inicio-procedimiento-instalacion`, en el contexto de inspección visual interior. La infografía de aseguramiento del área ya estaba integrada.
-- Ambas infografías quedan con una referencia única, alt descriptivo y estilos específicos existentes.
-- Producción: integración registrada en el commit de esta tarea; QA Chromium pendiente.
-
-
-## MAN-NAV-003 — refinamiento de foco y contexto (2026-12-08)
-
-- El primer foco del drawer se mantiene en el buscador, conforme al criterio de accesibilidad ya validado por MAN-NAV-002.
-- El enlace del tema recordado se destaca con `aria-current`, se desplaza a la zona visible del panel y no exige que el usuario lo vuelva a localizar; el foco inicial permanece en el buscador.
-- Se ajustó la prueba de reapertura para comprobar visibilidad/selección del tema y foco inicial en el buscador.
-- QA Chromium de navegación pendiente de nueva ejecución.
-
-
-## MAN-M3-RECEPTION-SEQ-002 — auditoría y plan de secuencia (2026-12-08)
-
-- Cotejo directo de páginas fuente 23–28: aproximación/saludo y llaves/documentos; identidad; asegurar área; inspección visual interior; encendido; testigos/funciones eléctricas.
-- HTML actual invierte área y aproximación, no presenta bloque explícito de identidad, y la infografía interior estaba colocada después de comunicación de resultados.
-- Se preparó plan para reorganizar recepción, añadir identidad (seis campos y discrepancias), reubicar infografía y documentar precondiciones de encendido. Smart Key permanece sujeto al OEM, sin número fijo de pulsaciones.
-- Muestra de OT completada no se publicará sin fuente anonimizada/autorización.
-- Auditoría: `Auditoria_MAN-M3-RECEPTION-SEQ-002.md`; plan: `Plan_MAN-M3-RECEPTION-SEQ-002.md`. Implementación pendiente.
-
-
-## MAN-M3-RECEPTION-SEQ-002 — implementación de secuencia (2026-12-08)
-
-- Se ordenó M3 según páginas fuente 23–28: aproximación → identidad → asegurar área → inspección visual interior → encendido/verificación inicial → inspección complementaria → exterior → comunicación → inicio de instalación.
-- Se incorporó el bloque de identidad con marca, modelo, color, año, placa y VIN, comparación OT/documentos/vehículo físico y detención/registro/reporte ante discrepancias.
-- Se reubicaron las infografías de identidad, área e inspección en su contexto fuente. La infografía interior ya no queda al final, junto al inicio de instalación.
-- Se documentaron precondiciones de encendido y registro de testigos; Smart Key remite al OEM, sin número universal de pulsaciones.
-- Se añadieron tres encabezados al sub-TOC M3 y se actualizó QA para 13 encabezados + 2 acordeones (15 enlaces).
-- QA Chromium de navegación, imágenes y responsive pendiente.
-
-
-## MAN-M4-SOLDER-SCOPE-001 — alcance de advertencia (2026-12-08)
-
-- Se aclaró que la advertencia sobre soldadura se refiere a empalmes generales del arnés y no constituye una prohibición absoluta.
-- Se documentó la excepción específica de M2 §2.3.3 para micrófono: conductores esmaltados con puntas estañadas, soldadura recomendada, aislamiento individual y cola de rata como alternativa condicionada cuando no se puede soldar.
-- No se generalizan terminales, pines ni métodos del micrófono a otros circuitos.
-- Producción: commit `3ea87164b04913d7051438e91e649e79705f9cec`; QA HTML5/Chromium pendiente.
-
-
-## MAN-NAV-003 — restauración explícita del enlace activo (2026-12-08)
-
-- El QA tras recarga mostró que el panel podía abrirse sin volver a aplicar `aria-current` al enlace recordado. Se corrigió `openMenu()` para reactivar el enlace resuelto por href antes de restaurar su visibilidad.
-- Se conserva el buscador como primer foco; el tema contextual queda destacado y visible.
-- Producción: commit `c9a09e9d3aaecf2a33a86a11b0caf0fa04ee2e7e`; nueva validación Chromium pendiente.
-
-
-## MAN-M3-RECEPTION-SEQ-002 — precisión de referencia interna (2026-12-08)
-
-- Se renombró el apartado 3.1.8 a «Revisión complementaria del interior» porque ahora contiene herramientas y llanta de repuesto, no la inspección visual inicial.
-- Se corrigió la referencia cruzada a §3.1.6, donde quedó el protocolo visual y su infografía.
-- Producción: commit `c4b5313db9ecb11efa0610cf9c2bba7e3c1e37d1`; QA pendiente.
-
-
-## MAN-M3-RECEPTION-SEQ-002 — alt accesible de inspección interior (2026-12-08)
-
-- El alt de la infografía interior ahora enumera los ocho componentes visibles y el registro de pertenencias/evidencia, sin limitarse a indicar «ocho grupos».
-- Producción: commit `6d0e52feffad775eaf8053efcbca19def3240642`; QA responsive pendiente.
-
-
-## MAN-NAV-003 — prioridad del hash actual (2026-12-08)
-
-- Se reforzó la restauración: al abrir el panel, primero se resuelve el enlace que coincide con el hash de la página actual; después se usa href/hash guardado y, como último recurso, etiqueta.
-- Evita depender exclusivamente del estado persistido cuando el navegador restaura el hash por historial/recarga.
-- Producción: commit `83d2a556c3741742fba008e5c9143353be72f611`; QA Chromium pendiente.
-
-
-## MAN-NAV-003 — aislamiento de contexto entre módulos (2026-12-08)
-
-- La restauración por href/hash/etiqueta guardados queda condicionada al mismo número de módulo. Al entrar a otro módulo sin hash, no se reactiva un tema antiguo; se usa el contexto inicial del módulo actual.
-- El hash actual de la página conserva prioridad.
-- Producción: commit `1b50fed7adf967a8dea81fd0b6b5a94375a6bb0a`; QA Chromium pendiente.
-
-
-## QA MAN-M3/M4 — cobertura de contenido (2026-12-08)
-
-- `scripts/qa/visual-manual.cjs` ahora valida el orden de los nueve bloques principales de recepción M3, los seis datos de identidad, detención ante discrepancias, las tres infografías, el alt con ocho componentes y remisión OEM para Smart Key.
-- Añadida validación M4 del checklist único (5 grupos/27 puntos), remisión única al bloque 5 y alcance específico de soldadura para micrófono.
-- Producción de QA: commit `9de8a69d0312c757aded1e3c62ae1d3c23e0fc9d`; ejecución Chromium pendiente.
-
-
-## QA MAN-M3 — ajuste de aserción Smart Key (2026-12-08)
-
-- Se simplificó la aserción de QA para verificar presencia conjunta de «Smart Key» y «manual OEM» en el bloque de encendido, evitando un patrón de expresión regular innecesariamente complejo.
-- Producción: commit `3c3e6d9e49f36a38198815d205ef50aa27ebc2ec`; QA Chromium pendiente.
-
-
-## MAN-M3-VISUAL-001 — auditoría visual M3 completada / 2026-12-08
-
-- HEAD auditado: `66e819c8e68b8b9f6cb3708359120e4475781fae`; rama `redesign/manual-ux-2026-11-30`; módulos 1 y 2 no modificados.
-- Fuente cotejada visualmente: `documentos/fuentes/manual/manual.html`, páginas 23–35, con PNG `manual023.png`–`manual035.png`.
-- Método visual de fuente: `fetch_file(encoding=base64)` → quitar whitespace del base64 → renderizar como data URL PNG. El método permite revisar la página original aunque el HTML fuente tenga texto posicionado sobre la imagen de página.
-- Hallazgos principales: mapa conceptual sin Inicio/Fin/conectores; siete figuras de encendido de p.27 sin referencia en el HTML productivo; bloque de voltaje/baterías/relé ubicado antes de testigos y antes de inspección/comunicación, cuando la fuente lo coloca tras el inicio de instalación; numeración interna errónea en subtítulos de carrocería e informe de observaciones.
-- Correspondencias observadas: infografías p.24–26, testigos/funciones p.28–29, inspección interior/exterior p.30–31, comunicación p.32 y baterías p.33. Página 34 conserva una discrepancia técnica no resuelta sobre el brillo del probador; no se cambia por suposición. Coaxial/fibra se distribuye entre M4 (texto) y M5 (figura/explicación); evitar duplicar sin decisión.
-- QR: no se identifican QR en M3, páginas 23–35.
-- QA: artifact `16193502192` / run `48117230975` reporta PASS para la prueba focalizada de baterías (390/768/1366, sin imágenes rotas, alt ausentes, overflow ni errores); sus capturas contienen recursos no referenciados por el HTML productivo del SHA revisado, por lo que no se aceptan como evidencia de paridad visual global. Reconciliación pendiente.
-- Docs de gestión: `Auditoria_MAN-M3-VISUAL-001.md`, `Plan_MAN-M3-VISUAL-001.md`, `Tareas_activas.md`, `Pruebas_Beta_Manual.md`, `Registro_maestro_tareas_planes.md` y changelog actualizados.
-- Fase siguiente autorizada por el responsable: implementación de hallazgos M3-VIS-001 a 004; después prueba focalizada y Code Review. La discrepancia M3-VIS-009 y la regresión del índice lateral siguen abiertas.
+# Auditoría visual comparativa — MAN-M3-VISUAL-001
+
+- Fecha: 2026-12-08.
+- Repositorio: `infogpstech/Manual`.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD auditado: `66e819c8e68b8b9f6cb3708359120e4475781fae`.
+- Fuente principal: `documentos/fuentes/manual/manual.html`, páginas fuente 23–35 y sus imágenes `manual023.png`–`manual035.png`.
+- Fuente complementaria: PDF consolidado equivalente; Word Parte III queda como contraste complementario donde sea necesario.
+- Archivos web auditados: `modulos/modulo3.html`, `assets/css/style.css`, recursos de `assets/images/` y prueba focalizada `scripts/qa/m3-battery-sequence.cjs`.
+- Estado: auditoría visual de contenido y figuras realizada en el alcance accesible; responsive de la producción pendiente de evidencia Chromium válida. No se modificó contenido productivo durante esta fase.
+
+## Método y evidencia visual
+
+1. Se inspeccionó la capa HTML de `manual.html` y se visualizaron las páginas PNG originales 23–35. Método reproducible: recuperar cada `documentos/fuentes/manual/manualNNN.png` con `fetch_file` en `encoding: base64`, quitar saltos de línea del base64 y renderizar el resultado como `data:image/png;base64,...`.
+2. Se cotejaron las figuras fuente con los recursos reales del repositorio, sus nombres, dimensiones en píxeles, proporciones y posición semántica en el HTML M3.
+3. Se revisó el artefacto focalizado `qa-m3-battery-sequence-420`, run `48117230975`, commit probado `9de8a69d0312c757aded1e3c62ae1d3c23e0fc9d`, artifact `16193502192`. Su `report.json` registra PASS en 390/768/1366 px, 32 imágenes, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola para las aserciones de batería. Sin embargo, las capturas contienen figuras de encendido que no están referenciadas en el HTML productivo `modulos/modulo3.html` (blob `6bd913ba32d93682a21bb48dabbdf6c82c846f4d`). Por esta discrepancia, el artefacto sirve para validar las aserciones específicas de batería, pero no se acepta como evidencia visual íntegra de la página productiva en el HEAD auditado. La causa de esta discrepancia queda pendiente de reproducir.
+4. La fuente HTML presenta páginas como imágenes de página con texto HTML posicionado. Por ello, las dimensiones individuales de cada objeto gráfico dentro de la página fuente no siempre están disponibles como metadato independiente; cuando no pueden separarse, se registra la dimensión de la página renderizada y se indica «no disponible» para la figura individual.
+
+## Hallazgos
+
+### MAN-M3-VIS-001 — mapa conceptual sin progresión visual
+- Ubicación web: `modulos/modulo3.html`, líneas 36–43; estilos `assets/css/style.css`, bloque `.m3-concept-map` desde línea 491.
+- Fuente: resumen del proceso previo a la secuencia de recepción, PDF/HTML fuente, págs. 23–35.
+- Estado actual: seis tarjetas independientes (Recepción, Documentación, Preparación, Instalación, Verificación y Cierre); no existe nodo de inicio, nodo final diferenciado ni conectores que expresen dirección y continuidad.
+- Clasificación: diagrama incompleto / secuencia visual.
+- Impacto: el lector ve categorías paralelas, no un proceso de ejecución ordenado.
+- Recomendación: sustituir por un flujo semántico ordenado con Inicio, etapas numeradas, conectores y Cierre/Fin; escritorio y móvil deben mantener la misma secuencia.
+
+### MAN-M3-VIS-002 — figuras del procedimiento de encendido ausentes
+- Ubicación web: `modulos/modulo3.html`, sección `#m3-encendido-verificacion-inicial`, desde línea 184.
+- Fuente: página 27 (`manual027.png`), cuatro etapas visuales y referencia inferior de posiciones de llave.
+- Recursos existentes sin referencia en el HTML productivo: `m3_freno_estacionamiento.webp` (600×400), `m3_cambio_manual_velocidades.webp` (628×437), `m3_selector_cambios.webp` (1200×675), `m3_pedal_freno_arranque.webp` (768×576), `m3_giro_llave_y_testigos.webp` (1226×356), `m3_boton_start_stop.webp` (626×417) y `m1_inspeccion_de_vehiculo_7.png` (diagrama C1 y tabla de posiciones; 807×241).
+- Estado actual: el texto menciona freno, transmisión, pedal, ignición y Smart Key, pero la página productiva no incorpora esas siete figuras. Los estilos `.procedure-steps` y `.procedure-step__media` ya existen, pero no se aplican a esta sección.
+- Clasificación: omisión de figuras / pérdida de apoyo visual.
+- Impacto: el procedimiento no conserva la composición didáctica de la página fuente.
+- Recomendación: integrar las figuras en el orden de los cuatro pasos y conservar el diagrama C1/tabla Lock–Accesorios–Ignición–Start. No recrear ni sustituir los recursos existentes.
+
+### MAN-M3-VIS-003 — bloque de preinstalación desplazado
+- Ubicación web: comienza en `modulos/modulo3.html`, línea 190, con «III. Identificación del voltaje de operación» y continúa con baterías, voltaje en cabina y selección del relé; termina antes de la verificación de testigos.
+- Fuente: páginas 32–35. La página 32 cierra comunicación e inicio del procedimiento; la sección de consideraciones de preinstalación y el bloque de voltaje/baterías continúan después.
+- Estado actual: el bloque de voltaje y baterías aparece inmediatamente después del encendido y antes de testigos, inspección interior/exterior, comunicación y comienzo de instalación.
+- Clasificación: desplazamiento / orden pedagógico.
+- Impacto: interrumpe la secuencia de recepción y adelanta las consideraciones de preinstalación.
+- Recomendación: ubicar el bloque después de «3.1.11. Inicio de la instalación», bajo un encabezado de consideraciones de preinstalación; mantener testigos y funciones en la secuencia de recepción de las págs. 28–29.
+
+### MAN-M3-VIS-004 — numeración interna inconsistente
+- Ubicación web: `modulos/modulo3.html`, línea 326, subtítulo «3.1.8.1. Revisión de la Carrocería»; línea 348, «3.1.9.1. Informe de Observaciones».
+- Fuente: págs. 30–32 y jerarquía actual del módulo.
+- Estado actual: ambos subtítulos usan el número del apartado anterior.
+- Clasificación: numeración / jerarquía editorial.
+- Impacto: referencias internas confusas.
+- Recomendación: alinear con sus apartados contenedores: 3.1.9.1 para carrocería y 3.1.10.1 para informe de observaciones.
+
+### MAN-M3-VIS-005 — composición de la recepción distinta a la página fuente
+- Ubicación web: recurso `m3_procedimiento_recepcion_vehiculo.webp` (842×1264), asociado a la aproximación con el cliente.
+- Fuente: página 23, que muestra dos fotografías independientes (acercamiento/saludo y entrega de llaves).
+- Estado actual: la web utiliza una infografía vertical de cuatro paneles con textos y fotografías. Incluye imágenes relacionadas con la fuente, pero su composición y número de pasos visuales difieren.
+- Clasificación: composición / ampliación visual.
+- Impacto: posible divergencia entre dos pasos de la fuente y cuatro acciones visuales en la infografía web.
+- Recomendación: contrastar con Word Parte III antes de alterar el recurso. No retirar textos ni paneles sin comprobar que no aporten contenido fuente válido.
+
+### MAN-M3-VIS-006 — figuras de testigos y habitáculo
+- Ubicación web: sección de verificación de testigos y funciones, antes de `#m3-inspeccion-interior-vehiculo`.
+- Fuente: págs. 28–29.
+- Estado actual: se encuentran `m3_testigos_tablero_compacto.webp`, el indicador EPC, el diagrama del habitáculo y las imágenes de funciones/controles. El EPC es un complemento adicional; no aparece en el conjunto de siete testigos de la página 28.
+- Clasificación: correspondencia gráfica / ampliación.
+- Impacto: no se observa omisión de los siete testigos principales; el EPC debe mantenerse claramente diferenciado del Check Engine.
+- Recomendación: conservar la distinción semántica EPC/Check Engine y revisar alineación/tamaño en captura de producción.
+
+### MAN-M3-VIS-007 — inspección interior, exterior y comunicación
+- Ubicación web: `#m3-inspeccion-interior-vehiculo`, `#m3-inspeccion-exterior-vehiculo`, `#m3-comunicacion-resultados-cliente` y `#m3-inicio-procedimiento-instalacion`.
+- Fuente: págs. 30–32.
+- Estado actual: las figuras de interior (imágenes 16–19), el par exterior (21–22) y la fotografía de comunicación (23) están referenciadas. La imagen de comunicación coincide visualmente con la fotografía de la página 32. La figura 19 agrupa los dos diagramas de asiento/herramientas en un solo recurso compuesto.
+- Clasificación: cotejo gráfico.
+- Resultado: correspondencia visual observada en las fuentes revisadas; dimensiones individuales de los objetos en el PNG de página: no disponibles.
+
+### MAN-M3-VIS-008 — baterías serie/paralelo
+- Ubicación web: bloque de baterías, figuras `m3_baterias_serie_fuente.jpeg`, `m3_baterias_paralelo_fuente.jpeg` y dos recortes de `m1_inspeccion_de_vehiculo_8.png`.
+- Fuente: página 33.
+- Estado actual: los diagramas serie y paralelo están en el orden correcto y la fotografía compuesta se divide en dos figuras con recortes específicos y pies individuales.
+- Clasificación: cotejo gráfico.
+- Resultado: correspondencia observada con los dos diagramas y las dos fotografías de la fuente. QA focalizado reporta una columna en 390/768/1366 px, cero imágenes rotas, cero alt ausentes y cero overflow; las capturas requieren reconciliación de procedencia antes de usarse como prueba visual global.
+
+### MAN-M3-VIS-009 — diferencia de criterio y figuras de probador de línea
+- Ubicación web: bloque «Verificación del voltaje en la cabina», línea de texto que prohíbe determinar voltaje por el brillo del probador.
+- Fuente: página 34, que muestra dos fotografías comparativas de brillo del probador.
+- Estado actual: las dos fotografías comparativas no están presentes en M3; la web advierte que no se determine el voltaje por el brillo del probador.
+- Clasificación: omisión visual / discrepancia técnica.
+- Impacto: existe una contradicción documentada en `Registro_maestro_tareas_planes.md` entre la interpretación de M3 y el uso del brillo como referencia aproximada en M5.
+- Recomendación: mantener el hallazgo abierto y solicitar decisión técnica. No incorporar las figuras ni cambiar el texto por suposición; conservar la advertencia vigente hasta resolver la contradicción.
+
+### MAN-M3-VIS-010 — relé y contenido de coaxial/fibra óptica
+- Ubicación web: imagen de relés en M3; texto breve sobre coaxial/fibra en M4; figura `m5_cable_coaxial_fibra_optica.webp` en M5.
+- Fuente: página 35.
+- Estado actual: el relé está presente en M3; las definiciones breves aparecen en M4 y la figura comparativa con explicación ampliada aparece en M5.
+- Clasificación: distribución entre módulos.
+- Impacto: el contenido no está perdido, pero la figura no está junto a la mención breve de M4. La explicación ampliada de M5 aporta contexto propio.
+- Recomendación: conservar trazabilidad y revisar la continuidad M4→M5; no duplicar la figura sin una decisión editorial.
+
+### MAN-M3-VIS-011 — QR y video
+- Fuente: páginas 23–35.
+- Estado actual: no se identifica QR ni instrucción de escanear un código para abrir video en estas páginas; M3 tampoco contiene QR ni reproductor YouTube.
+- Resultado: no aplica conversión de QR a reproductor en M3. La regla se verificará en el módulo donde aparezca cada QR.
+
+## Estado por secciones fuente
+
+| Fuente | Resultado del cotejo |
+|---|---|
+| p.23 | Infografía web de recepción; composición distinta, requiere contraste Word |
+| p.24 | Infografía de identidad presente |
+| p.25 | Infografía de aseguramiento presente |
+| p.26 | Infografía de inspección visual presente |
+| p.27 | Omisión confirmada de siete figuras del procedimiento de encendido |
+| p.28 | Testigos, diagrama del habitáculo y advertencia presentes; EPC es adicional |
+| p.29 | Imágenes de funciones y controles presentes |
+| p.30 | Imágenes de inspección interior presentes |
+| p.31 | Dos figuras de inspección exterior presentes |
+| p.32 | Comunicación e inicio de instalación presentes |
+| p.33 | Diagramas y fotografías de baterías presentes |
+| p.34 | Figuras comparativas del probador omitidas; discrepancia técnica abierta |
+| p.35 | Relé en M3; texto y figura de cables distribuidos en M4/M5 |
+
+## Pendientes y límites
+
+- Capturar el HTML productivo del HEAD auditado a 390/768/1366 px y reconciliarlo con los artefactos existentes; no usar capturas que no correspondan al DOM de la revisión.
+- Confirmar en Word Parte III la composición de recepción de la página 23 y la procedencia de los recursos de encendido.
+- Registrar dimensiones renderizadas de figuras web en navegador; no inferirlas desde el tamaño original del archivo.
+- Resolver la discrepancia de probador de línea mediante decisión técnica.
+- La revisión M3 no implica aprobación global del módulo ni cierre de navegación lateral.
+
+
+## Implementación MAN-M3-VISUAL-001 — 2026-12-08
+
+- Mapa: sustituidas seis tarjetas aisladas por ocho nodos conectados (INICIO, 01–06, FIN), con flujo horizontal en escritorio y vertical en tablet/móvil.
+- Encendido p.27: integrados freno de estacionamiento (600×400), transmisión manual (628×437), selector automático (1200×675), pedal (768×576), llave/testigos (1226×356), botón Start/Stop (626×417) y diagrama C1 (807×241). La tabla Lock/Accesorios/Ignición/Start se presenta además como tabla HTML accesible.
+- Orden: trasladado el bloque de voltaje/baterías/relé a una nueva sección «3.2. Consideraciones de preinstalación», después de «3.1.11. Inicio de la instalación».
+- Numeración: corregidos los subtítulos de carrocería e informe de observaciones.
+- QA: ampliado `m3-battery-sequence.cjs` para validar flujo, siete figuras, tabla y orden de preinstalación en 390/768/1366 px. Ejecución posterior al commit pendiente.
+- Respaldos exactos previos: HTML `6bd913ba32d93682a21bb48dabbdf6c82c846f4d`; CSS `14553585905b1c50563589c2eba33ce1feb9607f`; QA `bba9709744d01a396e68bc78877b2e58b6bc6b08`.
+- No se cambió la discrepancia del probador de línea, los módulos 1/2, las fuentes ni la rama main.

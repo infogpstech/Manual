@@ -42,3 +42,8 @@
 - Se confirma una nueva diferencia de orden: el bloque de identificación de voltaje/baterías/relé aparece antes de la verificación de testigos y antes de la inspección interior/exterior, mientras que la fuente lo presenta después del inicio del procedimiento de instalación (págs. 32–35).
 - Las figuras de encendido de la página 27 siguen ausentes de las referencias del HTML productivo, aunque los recursos están disponibles en `assets/images/`.
 - La auditoría visual consolidada y el estado de los hallazgos actuales se mantienen en `Auditoria_MAN-M3-VISUAL-001.md`.
+
+
+## Implementación posterior — 2026-12-08
+
+Los hallazgos vigentes de la secuencia se implementaron en MAN-M3-VISUAL-001: se incorporaron las figuras de encendido de p.27 y se trasladó el bloque de preinstalación al final de la secuencia de recepción/inicio de instalación. El mapa y la numeración se registran en la auditoría visual consolidada. La validación Chromium queda pendiente.

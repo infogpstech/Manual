@@ -1504,3 +1504,11 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Hallazgos: mapa sin secuencia; siete figuras de encendido de p.27 sin referencias productivas; preinstalación desplazada antes del resto de recepción; numeración interna incorrecta; discrepancia técnica de probador p.34 abierta; contenido coaxial/fibra distribuido entre M4/M5.
 - Alcance autorizado: corregir mapa, figuras de encendido, orden de preinstalación y numeración. No modificar módulos 1/2, fuentes ni main.
 - QA visual productivo pendiente de reconciliar por discrepancia de procedencia del artefacto 16193502192.
+
+
+### MAN-M3-VISUAL-001 — implementación de hallazgos 1–4 (2026-12-08)
+
+- Implementación productiva: mapa progresivo de ocho nodos; siete recursos gráficos de encendido y tabla de posiciones; preinstalación reubicada tras inicio de instalación; numeración interna corregida.
+- Archivos: `modulos/modulo3.html`, `assets/css/style.css`, `scripts/qa/m3-battery-sequence.cjs`.
+- Respaldos previos: HTML `6bd913ba32d93682a21bb48dabbdf6c82c846f4d`; CSS `14553585905b1c50563589c2eba33ce1feb9607f`; script QA `bba9709744d01a396e68bc78877b2e58b6bc6b08`.
+- Estado: implementación aplicada; QA focalizado y Code Review pendientes.

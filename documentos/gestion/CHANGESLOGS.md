@@ -11842,3 +11842,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Identificados siete recursos de encendido existentes que no estaban referenciados en el HTML productivo.
 - No se modificó contenido productivo durante la fase de auditoría.
 - Plan y tareas derivados registrados; correcciones autorizadas para la fase siguiente.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-001 / implementación
+
+- `modulos/modulo3.html`: mapa conceptual convertido en flujo de ocho nodos con Inicio, seis etapas y Fin; integradas las siete figuras del procedimiento de encendido y la tabla de posiciones de llave; bloque de preinstalación trasladado después del inicio de instalación; corregida numeración de subtítulos.
+- `assets/css/style.css`: conectores del flujo, adaptación vertical para tablet/móvil, composición responsive de figuras de encendido y tabla de posiciones.
+- `scripts/qa/m3-battery-sequence.cjs`: añadidas aserciones de flujo, imágenes, tabla y orden de secciones.
+- QA Chromium pendiente de ejecución y revisión visual de capturas.

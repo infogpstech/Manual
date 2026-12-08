@@ -29,6 +29,16 @@ const failures=[],results=[];
      const parallelPhoto=document.querySelector('.m3-battery-photo-crop--parallel img');
      const after=(a,b)=>!!(a&&b&&(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING));
      const columns=pair?getComputedStyle(pair).gridTemplateColumns.split(' ').filter(Boolean).length:0;
+     const flow=document.querySelector('.m3-process-flow');
+     const flowSteps=flow?Array.from(flow.querySelectorAll('.m3-process-flow__step')):[];
+     const flowBadges=flowSteps.map(step=>step.querySelector('.m3-process-flow__number')?.textContent.trim()||'');
+     const flowColumns=flow?getComputedStyle(flow).gridTemplateColumns.split(' ').filter(Boolean).length:0;
+     const requiredIgnition=['m3_freno_estacionamiento.webp','m3_cambio_manual_velocidades.webp','m3_selector_cambios.webp','m3_pedal_freno_arranque.webp','m3_giro_llave_y_testigos.webp','m3_boton_start_stop.webp','m1_inspeccion_de_vehiculo_7.png'];
+     const ignitionImages=requiredIgnition.map(src=>{const found=Array.from(document.querySelectorAll('img')).filter(img=>(img.getAttribute('src')||'').includes(src));return {src,count:found.length,loaded:found.length===1&&found[0].complete&&found[0].naturalWidth>0,alt:found[0]?.getAttribute('alt')||''};});
+     const startInstall=document.getElementById('m3-inicio-procedimiento-instalacion');
+     const preinstall=document.getElementById('m3-consideraciones-preinstalacion');
+     const preinstallAfter=!!(startInstall&&preinstall&&(startInstall.compareDocumentPosition(preinstall)&Node.DOCUMENT_POSITION_FOLLOWING));
+     const keyRows=Array.from(document.querySelectorAll('.m3-key-position-table tbody tr')).map(row=>row.innerText.trim());
      const figures=pair?Array.from(pair.querySelectorAll('figure')):[];
      const images=Array.from(document.images);
      return {pairCount:document.querySelectorAll('.m3-battery-diagram-pair').length,
@@ -38,12 +48,18 @@ const failures=[],results=[];
       parallelCaption:parallel?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       seriesPhotoCaption:seriesPhoto?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       parallelPhotoCaption:parallelPhoto?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
+      flowStepCount:flowSteps.length,flowBadges,flowColumns,ignitionImages,preinstallAfter,keyRows,
       imageCount:images.length,brokenImages:images.filter(x=>!x.complete||x.naturalWidth===0).map(x=>x.getAttribute('src')),
       missingAlt:images.filter(x=>{const alt=x.getAttribute('alt');const decorative=alt===''&&x.classList.contains('warning-icon');return !x.hasAttribute('alt')||(!decorative&&!alt.trim());}).map(x=>x.getAttribute('src')),
       overflow:document.documentElement.scrollWidth>innerWidth,documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth};
     });
     if(m.pairCount!==1||!m.pairContainsBoth||m.figureCount!==2||!m.seriesFirst||!m.parallelBeforePhotos)failures.push(`${width}px: orden/agrupación incorrectos`);
     if(m.pairColumns!==1)failures.push(`${width}px: se esperaba una sola columna para los diagramas (${m.pairColumns})`);
+    const expectedFlow=['INICIO','01','02','03','04','05','06','FIN'];
+    if(m.flowStepCount!==8||JSON.stringify(m.flowBadges)!==JSON.stringify(expectedFlow))failures.push(`${width}px: mapa conceptual incompleto o fuera de orden ${JSON.stringify(m.flowBadges)}`);
+    if(m.flowColumns!==(width>1100?8:1))failures.push(`${width}px: distribución incorrecta del mapa (${m.flowColumns} columnas)`);
+    if(m.ignitionImages.some(x=>x.count!==1||!x.loaded||!x.alt.trim()))failures.push(`${width}px: faltan figuras de encendido o no cargan ${JSON.stringify(m.ignitionImages)}`);
+    if(!m.preinstallAfter||m.keyRows.length!==4)failures.push(`${width}px: orden de preinstalación o tabla de posiciones incorrecto`);
     if(!m.seriesCaption.includes('serie')||!m.parallelCaption.includes('paralelo')||!m.seriesPhotoCaption.includes('serie')||!m.parallelPhotoCaption.includes('paralelo'))failures.push(`${width}px: captions incompletos o no corresponden a cada figura`);
     if(m.brokenImages.length||m.missingAlt.length)failures.push(`${width}px: imágenes rotas/alt ausente ${JSON.stringify({broken:m.brokenImages,missingAlt:m.missingAlt})}`);
     if(m.overflow)failures.push(`${width}px: overflow horizontal`);
