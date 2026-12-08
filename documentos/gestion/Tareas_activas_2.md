@@ -100,3 +100,10 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Se conserva el recurso original _1 y _2; _1 se muestra mediante dos ventanas CSS no destructivas y GMT100 queda entre los segmentos. Cuatro grupos en una sola fila sin scroll horizontal.
 - Checkpoint: `331a5689c09a304131e9f1ec3c04b7bf03e9f9ab`; auditoría fuente 9–13: `f5daacb69c301e2fa6bebcf3329452dd0f699628`.
 - Pendiente: inspeccionar capturas Chromium del nuevo orden en ocho viewports; verificar que el recorte no corte etiquetas, modelos ni arneses. No cerrar M2 hasta completar el cotejo de las figuras restantes.
+
+
+## MAN-M2-IMG-ORDER-002 — QA aprobado del orden de modelos
+- PASS Chromium focalizado en 320/360/390/430/768/850/1024/1440 px; cero overflow, dos `img` por grupo, recursos _1–_4 sin duplicados DOM y proporción preservada.
+- Capturas móvil 390 px y escritorio 1440 px inspeccionadas: secuencia obsoletos GV55/GV100 → GV300 → GMT100 → CalAmp completa; modelos actuales GV300W/GV310LAU/GV58LAU/GV75W en una fila.
+- Workflow run `48188518103`, artifact `qa-m2-peripherals-500`; auditoría PASS registrada en `1775ac47d322c5c851e4cc8b7452b5dc40649bb1`.
+- Pendiente final de M2: render del último cambio de posición de advertencias (commit `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`) y cotejo de imágenes complementarias de arnés con Word Parte II. No cerrar antes de esa validación.
