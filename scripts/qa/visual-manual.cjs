@@ -197,33 +197,37 @@ const results=[]; const failures=[];
    {id:'qtF-RcteLsk',title:'Video: identificación de líneas y Sleep Mode'},
    {id:'gukqmK_ywoU',title:'Video: bomba de combustible — método tradicional'},
    {id:'Cn7qpCiL9WU',title:'Video: bomba de combustible — método tipo ignición'},
+   {id:'qtF-RcteLsk',title:'Video: alimentación temporizada de la bomba'},
+   {id:'IfSSr1jprfs',title:'Video: ejemplo Yamaha WR155 — método de apagado'},
    {id:'IfSSr1jprfs',title:'Video: métodos de apagado en motocicletas'}
   ];
+  const expectedUniqueIds=[...new Set(expectedEmbeds.map(item=>item.id))];
   const page=await browser.newPage({viewport:{width:1366,height:900},deviceScaleFactor:1});
   const embedResponses=new Map(),consoleErrors=[],consoleErrorDetails=[];
    page.on('console',m=>{if(m.type()==='error'){const location=m.location();consoleErrors.push(m.text());consoleErrorDetails.push({type:m.type(),text:m.text(),url:location.url||null,lineNumber:location.lineNumber??null,columnNumber:location.columnNumber??null});}});
   page.on('response',response=>{const url=response.url();if(url.includes('youtube-nocookie.com/embed/')){const id=new URL(url).pathname.split('/').pop();embedResponses.set(id,response.status());}});
   try{
    const response=await page.goto('http://127.0.0.1:4173/modulos/modulo7.html',{waitUntil:'domcontentloaded',timeout:60000});
-   const frameWaiters=expectedEmbeds.map(item=>page.waitForEvent('framenavigated',{predicate:frame=>frame.url().startsWith('https://www.youtube-nocookie.com/embed/'+item.id),timeout:30000}).then(()=>true).catch(()=>false));
+   const frameWaiters=expectedUniqueIds.map(id=>page.waitForEvent('framenavigated',{predicate:frame=>frame.url().startsWith('https://www.youtube-nocookie.com/embed/'+id),timeout:30000}).then(()=>true).catch(()=>false));
    const buttons=page.locator('.accordion');
    for(let i=0;i<await buttons.count();i++){const button=buttons.nth(i);if(await button.getAttribute('aria-expanded')!=='true')await button.click();}
    const iframeData=await page.locator('iframe[src*="youtube-nocookie.com/embed/"]').evaluateAll(frames=>frames.map(frame=>({src:frame.src,title:frame.title,loading:frame.loading})));
    const ids=iframeData.map(frame=>{try{return new URL(frame.src).pathname.split('/').pop()}catch{return ''}});
    const uniqueIds=new Set(ids);
    if(response?.status()!==200)failures.push('M7 embeds: página local HTTP '+(response?.status()??'sin respuesta'));
-   if(iframeData.length!==expectedEmbeds.length)failures.push('M7 embeds: se esperaban 4 iframes YouTube, hay '+iframeData.length);
-   if(uniqueIds.size!==expectedEmbeds.length||expectedEmbeds.some(item=>!ids.includes(item.id)))failures.push('M7 embeds: IDs faltantes, duplicados o inesperados '+JSON.stringify(ids));
-   if(iframeData.some((frame,index)=>frame.title!==expectedEmbeds[index]?.title||new URL(frame.src).hostname!=='www.youtube-nocookie.com'))failures.push('M7 embeds: título u host no coincide con el registro esperado '+JSON.stringify(iframeData));
+   if(iframeData.length!==expectedEmbeds.length)failures.push('M7 embeds: se esperaban 6 contextos iframe, hay '+iframeData.length);
+   if(uniqueIds.size!==expectedUniqueIds.length||expectedUniqueIds.some(id=>!ids.includes(id)))failures.push('M7 embeds: IDs únicos faltantes o inesperados '+JSON.stringify(ids));
+   if(iframeData.some((frame,index)=>frame.title!==expectedEmbeds[index]?.title||new URL(frame.src).hostname!=='www.youtube-nocookie.com'||new URL(frame.src).pathname.split('/').pop()!==expectedEmbeds[index]?.id))failures.push('M7 embeds: título, ID u host no coincide con el contexto esperado '+JSON.stringify(iframeData));
    await page.locator('iframe[src*="youtube-nocookie.com/embed/"]').evaluateAll(frames=>frames.forEach(frame=>frame.loading='eager'));
    const navigationResults=await Promise.all(frameWaiters);
    const frameResults=[];
-   for(const item of expectedEmbeds){
-    const frameUrl='https://www.youtube-nocookie.com/embed/'+item.id;
+   for(const id of expectedUniqueIds){
+    const item=expectedEmbeds.find(candidate=>candidate.id===id);
+    const frameUrl='https://www.youtube-nocookie.com/embed/'+id;
     let frameLoaded=false,frameError=null,videoElementCount=0,playerError='';
     try{
      const frame=page.frames().find(candidate=>candidate.url().startsWith(frameUrl));
-     if(!frame||!navigationResults[expectedEmbeds.indexOf(item)])throw new Error('frame no completó la navegación externa');
+     if(!frame||!navigationResults[expectedUniqueIds.indexOf(id)])throw new Error('frame no completó la navegación externa');
      await frame.waitForLoadState('domcontentloaded',{timeout:30000});
      frameLoaded=true;
      videoElementCount=await frame.locator('video').count().catch(()=>0);
