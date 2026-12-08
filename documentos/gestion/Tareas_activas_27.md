@@ -8,8 +8,7 @@ Fecha: 2026-12-03.
 ## MAN-IMG-HORIZONTAL-GROUPS-002 — cierre QA global de grupos de imágenes
 - **Estado:** IMPLEMENTACIÓN VISUAL Y ACCESIBILIDAD PASS; revisión visual manual de grupos M1–M11 pendiente.
 - Responsive run 47166943252: 67/67 PASS, 0 incidencias; navegación/teclado 115/115 PASS; GitHub Pages SUCCESS.
-- Axe reportó inicialmente 10 violaciones moderadas `landmark-unique` por etiquetas ARIA repetidas en grupos de M2, M3, M4, M5 y M7. Se corrigieron con etiquetas contextuales únicas por página en `assets/js/image-layout.js` y aserción en `scripts/qa/visual-manual.cjs`. Run final 47200306280: axe-core PASS, responsive 69/69 PASS y navegación/teclado PASS.
-- Pendiente: completar cotejo visual manual de todos los grupos M1–M11 y revisar los casos axe incomplete. Las pruebas automatizadas y Pages ya están en PASS.
+- Axe reportó inicialmente 10 violaciones moderadas `landmark-unique` por etiquetas ARIA repetidas en grupos de M2, M3, M4, M5 y M7. Se corrigieron con etiquetas contextuales únicas por página en `assets/js/image-layout.js` y aserción en `scripts/qa/visual-manual.cjs`. Run final 47200306280: axe-core PASS, responsive 69/69 PASS y navegación/teclado PASS.: completar cotejo visual manual de todos los grupos M1–M11 y revisar los casos axe incomplete. Las pruebas automatizadas y Pages ya están en PASS.
 - Respaldos previos: `image-layout.js` blob 9311e0f5d4d6156f657e3ea37c4c2851633a1423; QA previo blob 45f5ddf2a17146e09201e5cf772d89f61512d915.
 
 ## MAN-MODULE-ST907-BACKUP-001 — M11 instalación GPS de respaldo ST-907
@@ -76,7 +75,6 @@ Fecha: 2026-12-03.
 - Run `47196707030`, artefacto `qa-visual-manual-99` ID `15770507675`: las dos aserciones M3 ya pasan; quedan dos fallos M11 por listeners adicionales de `requestfailed` en pruebas por página (módulos y presentaciones) que no aplicaban el filtro PDF.
 - Causa identificada en `scripts/qa/visual-manual.cjs`: listeners adicionales alrededor de líneas 86 y 172.
 - Respaldo previo: blob no versionado `85c81927a0aa2598aca749bedaa725e123aee81c`. Se aplica el mismo filtro decodificado a ambos listeners; respuestas HTTP >=400 siguen bloqueando.
-- Estado: corrección implementada; nuevo Actions pendiente. No cerrar hasta 69/69 PASS.
 
 
 ## MAN-WORD-MIGRATION-002 — lote 2B: conservación de filamentos en M5
@@ -116,8 +114,7 @@ Fecha: 2026-12-03.
 - **Estado:** fase automatizada PASS; revisión visual manual M1–M11 pendiente.
 - Auditoría: `Auditoria_MAN-IMG-GROUPS-AUDIT-003.md`; plan: `Plan_MAN-IMG-GROUPS-AUDIT-003.md`.
 - Evidencia: run 47197732692, artefacto qa-visual-manual-102 (69/69 PASS); run 47198210320, artefacto qa-visual-manual-103 (69/69 PASS).
-- M3 Check Engine/EPC: composición sin scroll horizontal, con dimensiones responsive y sin overflow del documento. Grupos de imágenes con nombres accesibles e indicaciones de scroll.
-- Pendiente cotejo visual y semántico de todos los grupos M1–M11. No cerrar con QA automatizado únicamente.
+- M3 Check Engine/EPC: composición sin scroll horizontal, con dimensiones responsive y sin overflow del documento. Grupos de imágenes con nombres accesibles e indicaciones de scroll. cotejo visual y semántico de todos los grupos M1–M11. No cerrar con QA automatizado únicamente.
 
 
 ## Resultados de cierre QA — 2026-12-03
