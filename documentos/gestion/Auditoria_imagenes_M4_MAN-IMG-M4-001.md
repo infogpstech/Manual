@@ -88,3 +88,10 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 - Dimensiones, relación de aspecto, alineación y viewport: no aplicables al hallazgo textual; no se registran medidas visuales no disponibles.
 - Estado: ABIERTO para fase de corrección autorizada. No se modificó HTML, CSS, JavaScript, imágenes ni recursos durante esta auditoría.
 - Evidencia de M4 conservada: 27 elementos `img`; QA Chromium PASS en 320/360/390/430/768/1024/1440 px, artifact `qa-m4-visual-429` (ID `16198098516`), capturas 390 y 1440 px revisadas. El HTML M4 y `assets/css/style.css` no figuran entre los cambios de los 14 commits posteriores al commit probado `bbec1dd14b71df3ab49025508f8add45483c4ebd`; por tanto, la evidencia focalizada sigue correspondiendo al código actual.
+
+
+## Revalidación Chromium MAN-M4-VISUAL-001 — 2026-12-08
+
+- Run `48162724041`, artifact `qa-m4-visual-477`, ID `16218935612`: PASS en 320/360/390/430/768/1024/1440 px.
+- 27 imágenes cargadas, cero rotas, alt ausentes, overflow o errores JS/consola. Las tres figuras recuperadas de la página fuente 40 (dos fotografías del arnés GV58LAU y diagrama de conexiones GV300) permanecen una vez cada una y en el orden esperado; los cuatro iconos de advertencia conservan su proporción natural.
+- Este resultado revalida la presentación responsive. MAN-M4-EDIT-001 ya fue implementada y no se reabre.

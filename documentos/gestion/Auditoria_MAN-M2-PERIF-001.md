@@ -41,3 +41,19 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Inspección visual directa de fullPage en 390 y 1440 px: las figuras del micrófono y sus dos ubicaciones aparecen completas y en el orden correcto. La evidencia anterior con cajas blancas se descarta como captura incompleta.
 - El cotejo con Word Part VI/VII mantiene compatibilidad limitada a GV300W/GV310LAU, rojo MICP pin 1, dorado AGND pin 2 y las dos ubicaciones como referencias sujetas a evaluación del vehículo. La advertencia de airbag, cubiertas y recorrido del cable permanece.
 - Resultado: MAN-M2-PERIF-QA-001 y QA-002 CERRADOS para contenido fuente y presentación visual. No se modificó HTML, CSS ni imágenes productivas de M2.
+
+
+## MAN-M2-EDIT-001 — metatexto sobre procedencia documental (2026-12-08)
+
+- Ubicación: `modulos/modulo2.html`, sección `2.3.3. Servicio de micrófono`, párrafo introductorio.
+- Evidencia: captura Chromium `m2-microphone-intro-390.png`, artifact `qa-m2-peripherals-477` (ID `16218815661`), viewport 390 px; el párrafo contiene «La Parte VI menciona como compatibles los modelos GV300W y GV310LAU».
+- Clasificación: metatexto / referencia innecesaria al documento fuente.
+- Impacto: la explicación describe la procedencia editorial en lugar de presentar directamente la condición de compatibilidad.
+- Recomendación para fase de corrección: conservar la limitación a GV300W y GV310LAU y su validación con ficha técnica/revisión exacta, pero expresar el dato directamente, sin mencionar la Parte VI. No modificar durante esta auditoría.
+- Estado: ABIERTO para fase de corrección autorizada.
+
+## MAN-M2-PERIF-QA-002 — revalidación Chromium (2026-12-08)
+
+- Run `48162724041`, artifact `qa-m2-peripherals-477`, ID `16218815661`: PASS en 320/360/390/430/768/850/1024/1440 px.
+- 37 imágenes del documento cargadas, 18 figuras en 7 galerías, cinco imágenes de micrófono visibles y decodificadas; cero roturas, overflow o errores JS/consola. Capturas enfocadas de servicio y ubicación en 390/1440 px inspeccionadas.
+- El hallazgo MAN-M2-EDIT-001 es editorial y no afecta el resultado geométrico del QA.

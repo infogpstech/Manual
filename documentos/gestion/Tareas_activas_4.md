@@ -162,3 +162,15 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - QA run 48162302164 artifact 16219375298 PASS en ocho anchos (320–1440 px): 37 imágenes cargadas, 18 figuras/7 galerías, cinco imágenes de micrófono visibles, cero overflow/errores.
 - El artefacto anterior con cajas blancas se descarta como evidencia incompleta; el nuevo fullPage muestra las imágenes cargadas.
 - Sin cambios productivos M2. No aplicar ubicaciones como regla universal ni extrapolar pinout a otras revisiones.
+
+
+## MAN-M3-SOURCE-CROPS-001 — QA comparativo cerrado (2026-12-08)
+
+- Estado: CERRADO para correspondencia, recorte y presentación responsive de las fotografías de recepción p.23 y probador p.34.
+- Evidencia: run `48162724041`, artifact `16217406698`; PASS en siete viewports (320–1440 px), capturas fuente y web inspeccionadas manualmente.
+- Se conserva abierto MAN-M3-EDIT-001 por numeración duplicada pendiente de cotejo exacto con Word Parte III. No cambiar la numeración por inferencia.
+
+## MAN-M2-EDIT-001 — metatexto detectado
+
+- Estado: ABIERTO para fase de corrección autorizada.
+- M2 §2.3.3 contiene «La Parte VI menciona como compatibles…». Conservar los modelos y la condición de compatibilidad, pero eliminar la referencia metatextual al documento fuente en una fase posterior.

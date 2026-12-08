@@ -1825,3 +1825,15 @@
 - Inspección manual fullPage 390/1440: micrófono, conductores, pinout y dos ubicaciones aparecen correctamente. La captura anterior con espacios blancos era un falso negativo por decodificación incompleta.
 - M2 periféricos queda cerrado para cotejo de contenido y visual. No se modificó HTML/CSS productivo.
 - Siguiente etapa: completar QA de recortes fuente M3 p.23/p.34 mediante el script `m3-image-layout.cjs` actualizado en el commit `edcf3951bff45f40ec96d4a5d48ae068ccb40bd1`.
+
+
+## Checkpoint MAN-M3-SOURCE-CROPS-001 — resultado de comparación visual (2026-12-08)
+
+- HEAD auditado: `edcf3951bff45f40ec96d4a5d48ae068ccb40bd1`; rama `redesign/manual-ux-2026-11-30`.
+- QA M3 run `48162724041`, job `147819262069`, artifact `qa-m3-image-layout-477` ID `16217406698`: PASS en 320/360/390/430/768/1024/1440 px.
+- Se renderizaron páginas fuente 23 y 34 de `documentos/fuentes/manual/manual.html` y se compararon con capturas web 390/1440 px. Las dos fotografías de p.23 y las dos de p.34 coinciden con sus recortes web; orden, proporción, contexto y comportamiento responsive verificados.
+- M3 QA de baterías: job `147819262035` SUCCESS. M2 periféricos: job `147819261646` SUCCESS en ocho anchos; 37 imágenes cargadas y cinco imágenes de micrófono visibles.
+- M4, M6, M8, M9 y M12: jobs focalizados SUCCESS; M7 capturas renderizadas SUCCESS; navegación/teclado y sticky offset SUCCESS.
+- M2 §2.3.3: se registra MAN-M2-EDIT-001 por la mención metatextual «La Parte VI menciona…»; conservar compatibilidad GV300W/GV310LAU y retirar referencia documental en fase de corrección.
+- MAN-M3-EDIT-001 sigue ABIERTO: la numeración 3.1.3 debe cotejarse con Word Parte III antes de corregir.
+- El job general `chromium-responsive` seguía en ejecución; no se declara PASS global. No se realizaron cambios productivos al manual.

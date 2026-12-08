@@ -214,3 +214,14 @@
 - Estado: ABIERTO. Las imágenes de las páginas 22–24 confirman el orden de formulario, aproximación y confirmación de identidad, pero no muestran por sí solas el texto de numeración del Word. No renumerar ni mover secciones hasta cotejar el encabezado exacto de la Parte III.
 
 - QA visual de los dos SVG: PENDIENTE. No se obtuvo una captura web del HTML actual en escritorio/móvil; por tanto, no se declara aprobado el recorte ni el flujo responsive.
+
+
+## QA comparativo de recortes fuente — MAN-M3-SOURCE-CROPS-001 (2026-12-08)
+
+- Commit probado: `edcf3951bff45f40ec96d4a5d48ae068ccb40bd1`; run `48162724041` (workflow 477); artifact `qa-m3-image-layout-477`, ID `16217406698`.
+- La fuente `documentos/fuentes/manual/manual.html` se renderizó en Chromium: páginas 23 y 34 (`fuentes/manual-023.png`, `fuentes/manual-034.png`). El mismo job capturó las secciones web en 390 y 1440 px.
+- Página 23: las dos fotografías fuente (saludo/presentación y entrega de llaves) se corresponden con dos SVG separados, en el mismo orden y contexto. Los `viewBox` son `34 349 430 258` y `38 675 430 220`; en 1440 px se muestran a 430 px de ancho y en 390 px se adaptan a 260 px sin deformación ni overflow.
+- Página 34: las dos fotografías del probador se corresponden con los recortes SVG basados en `manual034.png`, conservan el orden y se muestran en dos columnas en 1440 px y apiladas en 390 px.
+- Chromium PASS en 320/360/390/430/768/1024/1440 px: cuatro recortes, referencias a los PNG fuente, dimensiones positivas, disposición responsive esperada, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola.
+- Capturas inspeccionadas: `m3-reception-390.png`, `m3-reception-1440.png`, `m3-tester-pair-390.png`, `m3-tester-pair-1440.png`; identidad y composición de las fotografías confirmadas.
+- Estado: QA visual de recortes M3 CERRADO. MAN-M3-EDIT-001 continúa ABIERTO: confirmar la numeración de los encabezados duplicados contra Word Parte III antes de cambiarla. No se modificó HTML/CSS productivo durante esta revisión.

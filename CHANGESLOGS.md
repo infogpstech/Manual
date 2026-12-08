@@ -142,3 +142,17 @@
 - Se corrigió la evidencia automatizada para decodificar todas las imágenes y registrar las 37 imágenes de documento; las cinco figuras de micrófono quedaron visibles en las capturas completas.
 - Cotejo Partes VI/VII confirmado. No hubo cambios productivos en HTML/CSS/medios.
 - Se cierra el alcance de contenido y presentación visual de M2; el pinout queda limitado a los modelos/revisiones documentados.
+
+
+## 2026-12-08 — MAN-M3-SOURCE-CROPS-001 / QA comparativo
+- `scripts/qa/m3-image-layout.cjs` ejecutado en run `48162724041`, artifact `16217406698`: PASS en siete viewports.
+- Se renderizaron páginas fuente HTML 23/34 y se inspeccionaron capturas web a 390/1440 px. Fotografías de recepción y probador conservan identidad, orden, recorte proporcional y flujo responsive.
+- Se cierra el QA visual de los recortes M3. La numeración duplicada queda abierta para cotejo exacto con Word Parte III.
+
+## 2026-12-08 — MAN-M2-EDIT-001
+- Se registra la mención metatextual «La Parte VI menciona…» en M2 §2.3.3. Se conserva como requisito la compatibilidad limitada a GV300W/GV310LAU y la verificación de ficha técnica; corrección reservada para fase autorizada.
+
+## 2026-12-08 — revalidación QA run 48162724041
+- M2 periféricos PASS en ocho viewports; 37 imágenes, cinco imágenes de micrófono visibles y cero overflow/errores.
+- M4, M6, M8, M9, M12, M3 baterías, M7 focalizado, navegación/teclado y sticky offset: jobs PASS.
+- QA global responsive aún en ejecución al registrar esta entrada; no se declara resultado global.
