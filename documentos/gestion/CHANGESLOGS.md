@@ -12154,3 +12154,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se retiró el bloque duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo al acordeón final.
 - El WebP original se conserva intacto en assets y sigue accesible por ruta directa; por ello la tarea de privacidad permanece PARCIAL hasta una sustitución/retirada binaria segura o confirmación de datos ficticios.
 - Commits: HTML `de3077661876f0669c2fef7c8e2c2376a5bc22d4`, `92ff112ceea10c1243088cf091c48d1282003ca4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
+
+
+## 2026-12-08 — M6 validación estática y M10 alcance de fabricantes
+
+- M6: los ocho recursos referenciados existen; icono amarillo acompaña «Importante» y rojo «PRECAUCIÓN». Los alt vacíos son intencionales porque el texto adyacente comunica el significado. QA render pendiente.
+- M10: la introducción aclara que los apartados son advertencias generales y no procedimientos específicos por fabricante/modelo. Toyota/Lexus y Mini siguen sin respaldo textual localizado en Partes I–VII.
+- Commit M10: `35f2699a5cabd420101d40821574b56b69ce6aee`.
