@@ -140,3 +140,11 @@
 - Se preparó el job `m7-source-media-extract` para incorporar en un único commit controlado los cuatro recursos fuente recuperados, las inserciones M7 y las actualizaciones de auditoría/changelog/checkpoint. El job tiene permiso `contents: write` limitado a ese job, hace checkout explícito de `redesign/manual-ux-2026-11-30` y empuja únicamente a esa rama; `main` no es destino. Commit de workflow: `b52f9094802db5ec9bae1fecd3eea3224463ad67`. La ejecución y el SHA del commit generado deben verificarse antes de dar por incorporados los recursos.
 
 - Se corrigió el salto de línea usado por el script de inserción Volvo en el job de incorporación: el HTML recibirá un salto real y no los caracteres literales `\\n`. Commit: `847dbf01d340eefc2e39930234bb80f137714355`.
+
+
+## Recuperación de figuras fuente y brechas de contenido M7 — 2026-12-08
+
+- Se incorporaron cuatro recursos recuperados de las fuentes: fotografía/leyenda Volvo (Parte V `image6.png`), distribución Volvo recortada de la página fuente 63, fotografía de fusilera con relés (Parte V `image17.png`) y composición de bobina de alta Italika Z125 (Parte VI `image1.png`).
+- M7 incluye ahora el ejemplo Volvo en la localización de fusibles/relés de bomba, la fotografía de fusilera en «Relé frente a fusible» y una subsección independiente «Corte a la alimentación de la bobina de alta (Italika Z125)», con la advertencia de compatibilidad para motocross 2T.
+- Los recursos se extraen del DOCX con validación CRC omitida por corrupción parcial del paquete; las imágenes seleccionadas se decodifican y se revisan visualmente antes de su incorporación. La figura de distribución Volvo se recorta de `manual063.png` conservando la composición original.
+- El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.

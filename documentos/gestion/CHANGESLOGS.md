@@ -11546,3 +11546,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Run Chromium 48062029944: responsive FAIL (149 ejecuciones, 99 incidencias globales). Evidencia anterior de M7: 52 imágenes cargadas y sin roturas/alt ausentes/overflow global en ocho anchos; persisten galerías extensas/desalineadas y deformación del triángulo rojo.
 - No se descargó el artefacto visual de 387 MB. La inspección de capturas renderizadas del DOM web escritorio/móvil sigue pendiente; no se declara M7 cerrado. Sin cambios en HTML/CSS/JS ni recursos productivos.
 - HEAD de partida: 36e636722c033d6b1a69974cbc31d5960e829e58; commit documental únicamente; rama protegida `main` sin cambios.
+
+
+## 2026-12-08 — recuperación de figuras fuente y contenido M7
+- Se recuperaron y añadieron las figuras Volvo, la fotografía de fusilera con relés y la composición Italika Z125 desde las fuentes Word/PDF.
+- Se incorporó el ejemplo Volvo al bloque de identificación de fusibles/relés, la fotografía de fusilera al apartado «Relé frente a fusible» y la subsección independiente de corte a la bobina de alta Z125, separada del método de ahogador (Shock).
+- Se mantuvieron los recursos originales sin sustituirlos por imágenes de otros modelos; la inspección renderizada posterior sigue siendo obligatoria.
