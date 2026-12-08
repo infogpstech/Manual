@@ -255,6 +255,39 @@
 /* MAN-UX106 — jerarquía semántica de subsecciones M6 */
 h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
+/* MAN-M6-VISUAL-002 — disposición de figuras según las páginas fuente 38–39 */
+.m6-source-figure-tools{max-width:44%}
+.m6-source-figure-detail{max-width:40%}
+.m6-source-figure-connectors{max-width:40%}
+.img-container.m6-source-figure-row{
+ clear:both;
+ float:none;
+ width:80%;
+ max-width:80%;
+ margin:18px auto;
+ text-align:center
+}
+.img-container.m6-source-figure-row img{
+ display:block;
+ width:100%;
+ height:auto;
+ max-width:100%;
+ max-height:none;
+ object-fit:contain;
+ margin:0 auto
+}
+.m6-source-procedure>li::after{content:"";display:block;clear:both}
+@media(max-width:850px){
+ .m6-source-figure-tools,.m6-source-figure-detail,.m6-source-figure-connectors{
+  float:none;
+  width:auto;
+  max-width:100%;
+  margin:16px auto
+ }
+ .img-container.m6-source-figure-row{width:100%;max-width:100%;margin:16px auto}
+ .img-container.m6-source-figure-row img{width:auto;height:auto;max-width:100%}
+}
+
 
 /* MAN-UX109 — búsqueda global en el panel lateral */
 .manual-search{margin:0 0 14px;padding:0 0 14px;border-bottom:1px solid var(--border)}
